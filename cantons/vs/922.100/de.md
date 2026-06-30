@@ -3,19 +3,15 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "de"
-version: "2025-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/922.100/versions/3504/show_as_json"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-922.100
+Ausführungsreglement zum Jagdgesetz (ReKJSG)
 
-Ausführungsreglement zum Jagdgesetz
-
-(ReKJSG)
-
-vom 16.06.2021 (Stand 01.07.2025)
+vom 16.06.2021 (Stand 01.07.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -147,7 +143,7 @@ verordnet:[^1]
 
 <sup>1</sup> Jeder Wildhüter ist einem Bereichsleiter unterstellt.
 
-<sup>2</sup> Jede Sprachregion verfügt über spezialisierte Wildhüter, welche den Bereichsleiter unterstützen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Arbeitsweise der Wildhut wird durch eine interne Weisung geregelt.
 
@@ -303,7 +299,7 @@ verordnet:[^1]
 
 <sup>2</sup> Die Verwendung des Magazins in Originalkonfiguration ist bei Handrepetierern gestattet.
 
-<sup>2<sup>bis</sup></sup> Doppelbüchsen mit gezogenem Lauf von mindestens 7 Millimetern (Kaliber) sind für die Spezialjagd auf Wildschweine erlaubt. \*
+<sup>2bis</sup> Doppelbüchsen mit gezogenem Lauf von mindestens 7 Millimetern (Kaliber) sind für die Spezialjagd auf Wildschweine erlaubt. \*
 
 <sup>3</sup> Das Kaliber der Flinten beträgt 12 bis 20. Diese ein- oder zweiläufigen Waffen dürfen maximal zwei Patronen aufnehmen können.
 
@@ -349,13 +345,13 @@ verordnet:[^1]
 
 <sup>5</sup> Optische Geräte wie Ferngläser, Fernrohre, Zielfernrohre oder Distanzmesser sind gestattet. \*
 
-<sup>5<sup>bis</sup></sup> Während der 24 Stunden des erlaubten Jagdtages ist das Mitführen und Verwenden von optischen Geräten wie Nachtsichtgeräten und Wärmebildkameras, elektronischen Tonwiedergabegeräten zum Anlocken von Tieren, Elektroschockgeräten, künstlichen Lichtquellen, Spiegeln oder anderen blendenden Gegenstände sowie Infrarotsystemen, Laservisieren oder Nachtsichtzielgeräten und Kombinationen von Geräten mit ähnlichen Funktionen sowie unbemannten zivilen Luftfahrzeugen, insbesondere Drohnen, sowohl für den Jäger als auch für Begleitpersonen verboten. \*
+<sup>5bis</sup> Während der 24 Stunden des erlaubten Jagdtages ist das Mitführen und Verwenden von optischen Geräten wie Nachtsichtgeräten und Wärmebildkameras, elektronischen Tonwiedergabegeräten zum Anlocken von Tieren, Elektroschockgeräten, künstlichen Lichtquellen, Spiegeln oder anderen blendenden Gegenstände sowie Infrarotsystemen, Laservisieren oder Nachtsichtzielgeräten und Kombinationen von Geräten mit ähnlichen Funktionen sowie unbemannten zivilen Luftfahrzeugen, insbesondere Drohnen, sowohl für den Jäger als auch für Begleitpersonen verboten. \*
 
 <sup>6</sup> Das Erstellen und/oder Benutzen von Hochsitzen zu Jagdzwecken ist verboten. \*
 
 <sup>7</sup> Während der Jagdausübung ist die Verwendung von Wildtierkameras (Fotofallen) verboten.
 
-<sup>8</sup> Unter Vorbehalt gegeteiliger Bestimmungen, ist das Erstellen und/oder Benutzen von festen Ansitzposten zu Jagdzwecken verboten. Der Jäger darf zur Errichtung eines vorübergehenden Postens nur das vor Ort vorhandene natürliche Material verwenden (ohne Einsatz von Nägeln und Schrauben). Eine Blache darf nur als Abdeckung zum Schutz vor Witterungseinflüssen verwendet werden. Die Errichtung eines solchen Postens gibt keinerlei Anrecht auf dessen exklusive Nutzung. Dagegen ist der Jäger, der diesen erstellt hat, zum Rückbau des Postens nach Abschluss der Jagd verpflichtet. Vorbehalten bleiben im Übrigen die baupolizeilichen Vorschriften. \*
+<sup>8</sup> Unter Vorbehalt gegenteiliger Bestimmungen, ist das Erstellen und/oder Benutzen von festen Ansitzposten zu Jagdzwecken verboten. Der Jäger darf zur Errichtung eines vorübergehenden Postens nur das vor Ort vorhandene natürliche Material verwenden (ohne Einsatz von Nägeln und Schrauben). Eine Blache darf nur als Abdeckung zum Schutz vor Witterungseinflüssen verwendet werden. Die Errichtung eines solchen Postens gibt keinerlei Anrecht auf dessen exklusive Nutzung. Dagegen ist der Jäger, der diesen erstellt hat, zum Rückbau des Postens nach Abschluss der Jagd verpflichtet. Vorbehalten bleiben im Übrigen die baupolizeilichen Vorschriften. \*
 
 <sup>9</sup> Das Mitführen und vorübergehende Aufstellen von Biwakzelten im freien Jagdgebiet ist gestattet. Vorbehalten bleiben andere diesbezügliche gesetzliche Bestimmungen (Forst, Raumplanung, Gemeindereglemente, usw.).
 
@@ -369,7 +365,7 @@ verordnet:[^1]
 - b) für die Jagd auf Raufusshühner und Waldschnepfen, einen Vorsteh- oder Apportierhund;
 - c) für die Baujagd auf Kleinraubwild einen Dackel oder Terrier;
 - d) für die Jagd auf Wasserwild, einen Hund, der aus dem Wasser apportiert;
-- e) für die Spezialjagd auf Wildschweine alle Hunderassen die in der Schweiz für die Jagd anerkannt sind.
+- e) \* für die Spezialjagd auf Wildschweine alle Hunderassen, die in der Schweiz für die Jagd anerkannt sind.
 
 <sup>2</sup> Der periodische Beschluss spezifiziert die besonderen Bestimmungen. Bestehen Zweifel über die Geeignetheit eines Hundes entscheidet die DJFW.
 
@@ -382,7 +378,7 @@ verordnet:[^1]
 <sup>1</sup> Mit Ausnahme von Sonderfällen, die eine Bewilligung der DJFW erfordern, ist das Trainieren von Jagdhunden den Jägern, die im vergangenen Jahr ein Patent gelöst haben, sowie Jungjägern, die ihre Jagdausbildung bestanden haben, gestattet:
 
 - a) in den auf der Jagdkarte eingezeichneten Gebieten für das Trainieren von Jagdhunden;
-- b) \* vom 1. bis 31. August: in allen Gebieten, die für die Jagd offen sind, am Dienstag, Donnerstag, Samstag und Sonntag. Der Jäger muss seinen Hund begleiten und hat alles zu unternehmen diesen wieder nach Hause zurückzubringen. Jagen Hunde unbeaufsichtigt herum, ist der Jäger strafbar;
+- b) \* vom 1. bis 31. August: in allen Gebieten, die für die Jagd offen sind, am Dienstag, Donnerstag, Samstag und Sonntag. Der Jäger muss seinen Hund begleiten und hat alles zu unternehmen, diesen wieder nach Hause zurückzubringen. Jagen Hunde unbeaufsichtigt herum, ist der Jäger strafbar;
 - c) \* das Trainieren von Vorstehhunden ist erst ab dem 15. August erlaubt.
 
 <sup>2</sup> Hat sich der Hund aus dem Trainingsgebiet entfernt, muss der Jäger dem Wildhüter oder der Polizei Meldung erstatten.
@@ -395,7 +391,7 @@ verordnet:[^1]
 
 ###### Art. 36 Schweisshunde, offizielle Liste und Verwendung zur Jagdausübung
 
-<sup>1</sup> Zur Nachsuche berechtigt sind Nachsuchegespanne (bestehend aus einem geprüften und für den entsprechenden Einsatz geeigneten Schweisshund mit einem jagdberechtigten und waffentragenden Hundeführer) welche folgende Anforderungen erfüllen: \*
+<sup>1</sup> Zur Nachsuche berechtigt sind Nachsuchegespanne (bestehend aus einem geprüften und für den entsprechenden Einsatz geeigneten Schweisshund mit einem jagdberechtigten und waffentragenden Hundeführer), welche folgende Anforderungen erfüllen: \*
 
 - a) im laufenden Jahr eine von der DJFW anerkannte Schweisshundeprüfung bestanden hat, oder
 - b) \* den Nachweis über die Teilnahme an einem vom KWJV organisierten Wiederholungskurs erbringt, welcher innert 3 Jahren seit der Prüfung oder dem letzten Wiederholungskurs absolviert wurde, oder
@@ -407,7 +403,7 @@ verordnet:[^1]
 
 <sup>4</sup> Nur die auf der offiziellen Liste aufgeführten Schweisshundeführer dürfen für sich und andere Jäger Nachsuchen durchführen. Sie verpflichten sich damit, auf Anfrage einer jagdberechtigten Person die Nachsuche durchzuführen. \*
 
-<sup>5</sup> Der Jäger der einen Schweisshund besitzt, der eine der Voraussetzungen für den Einsatz des Hundes gemäss Absatz 1 dieses Artikels erfüllt, aber nicht auf der Liste aufgeführt sein will, darf nur für sich selber oder die Mitglieder seiner Jagdgruppe Nachsuchen durchführen.
+<sup>5</sup> Der Jäger, der einen Schweisshund besitzt, der eine der Voraussetzungen für den Einsatz des Hundes gemäss Absatz 1 dieses Artikels erfüllt, aber nicht auf der Liste aufgeführt sein will, darf nur für sich selber oder die Mitglieder seiner Jagdgruppe Nachsuchen durchführen. \*
 
 <sup>6</sup> Während der Hochjagd muss der Schweisshund an der kurzen Leine geführt werden.
 
@@ -462,33 +458,41 @@ verordnet:[^1]
 <sup>3</sup> Beim irrtümlichen Abschuss eines geschützten oder nicht erlaubten Wildes durch den Inhaber eines Patentes, für welches die betroffene Wildart erlaubt ist und sofern eine korrekte Selbstanzeige erfolgt, werden folgende Pauschalen erhoben: \*
 
 - a) während der Hochjagd:
-  -  Abschuss einer melken Gämsgeiss:
-  -  Abschuss eines Gämskitzes:
-  -  Abschuss eines nicht erlaubten Gämsjährlings (mit Kontingentverlust):
-  -  Abschuss eines nicht erlaubten Gämsjährlings (ohne Kontingentverlust):
-  -  Abschuss einer 2,5 jährigen Gämse (mit Kontingentverlust):
-  -  Abschuss einer 2,5 jährigen Gämse (ohne Kontingentverlust):
-  -  Abschuss einer Gämse aus einer Kategorie, über die der Jäger nicht mehr verfügt:
-  -  Abschuss einer melken Rehgeiss:
-  -  Abschuss eines Rehkitzes:
-  -  Abschuss eines Rehbocks ohne Geweih oder mit einer mittleren Geweihlänge bis und mit 5cm:
-  -  Abschuss eines Rehbocks mit einer mittleren Geweihlänge über 5cm und bis und mit 15cm:
-  -  Abschuss eines Rehbocks mit einer mittleren Geweihlänge über 15cm:
-  -  Abschuss einer 3. Hirschkuh/eines 3. Schmaltiers:
-  -  Abschuss eines starken Spiessers mit einer mittleren Geweihlänge über 25cm und bis und mit 30cm:
-  -  Abschuss eines starken Spiessers mit einer mittleren Geweihlänge über 30cm und bis und mit 35cm:
-  -  Abschuss eines starken Spiessers mit einer mittleren Geweihlänge über 35cm:
-  -  Abschuss einer melken Bache:
+  - 1. Abschuss einer melken Gämsgeiss: Fr. 300.-
+  - 2. Abschuss eines Gämskitzes: Fr. 200.-
+  - 3. \* Abschuss eines nicht erlaubten Gämsjährlings (mit Kontingentverlust): Fr. 100.-
+
+3<sup>bis</sup>. \* Abschuss eines nicht erlaubten Gämsjährlings (ohne Kontingentverlust): Fr. 200.-
+
+3<sup>ter</sup>. \* Abschuss einer 2,5 jährigen Gämse (mit Kontingentverlust): Fr. 100.-
+
+3<sup>quater</sup> \* Abschuss einer 2,5 jährigen Gämse (ohne Kontingentverlust): Fr. 200.-
+
+- 4. Abschuss einer Gämse aus einer Kategorie, über die der Jäger nicht mehr verfügt: Fr. 200.-
+- 5. Abschuss einer melken Rehgeiss: Fr. 250.-
+- 6. Abschuss eines Rehkitzes: Fr. 200.-
+
+6<sup>bis</sup>. \* Abschuss eines Rehbocks ohne Geweih oder mit einer mittleren Geweihlänge bis und mit 5cm: Fr. 250.-
+
+6<sup>ter</sup>. \* Abschuss eines Rehbocks mit einer mittleren Geweihlänge über 5cm und bis und mit 15cm: Fr. 300.-
+
+6<sup>quater</sup>. \* Abschuss eines Rehbocks mit einer mittleren Geweihlänge über 15cm: Fr. 350.-
+
+- 7. Abschuss einer 3. Hirschkuh/eines 3. Schmaltiers: Fr. 500.-
+- 8. \* Abschuss eines starken Spiessers mit einer mittleren Geweihlänge über 25cm und bis und mit 30cm: Fr. 750.-
+- 9. \* Abschuss eines starken Spiessers mit einer mittleren Geweihlänge über 30cm und bis und mit 35cm: Fr. 1'000.-
+- 10. \* Abschuss eines starken Spiessers mit einer mittleren Geweihlänge über 35cm: Fr. 1'250.-
+- 11. Abschuss einer melken Bache: Fr. 250.-
 - b) während der Rehbockjagd:
-  -  Abschuss einer melken oder nicht melken Rehgeiss:
-  -  Abschuss eines Rehkitzes:
-  -  Abschuss einer melken Bache:
-- c) \* …
+  - 1. Abschuss einer melken oder nicht melken Rehgeiss: Fr. 300.-
+  - 2. Abschuss eines Rehkitzes: Fr. 200.-
+  - 3. Abschuss einer melken Bache: Fr. 250.-
+- c) \*…
 - d) während der Spezialjagd auf Wildschweine (Patent S):
-  -  Abschuss einer melken Bache:
-- e) während der Steinwildregulation:
-  -  Abschuss einer melken Geiss:
-  -  Abschuss eines Steinkitzes:
+  - 1. Abschuss einer melken Bache: Fr. 250.-
+- e) \* während der Steinwildregulierung gelten die Pauschalen gemäss der zugehörigen Weisung über die Regulierungsjagd auf Steinwild (WRJS).
+  - 1. \*…
+  - 2. \*…
 
 <sup>4</sup> In allen anderen Fällen wird für den Abschuss eines geschützten oder nicht erlaubten Wildes eine Busse ausgesprochen und der Jäger bezahlt zusätzlich für das erlegte Wild den vom Staatsrat festgesetzten Fleischwert (ganzes Tier ausgeworfen im Fell).
 
@@ -516,7 +520,7 @@ verordnet:[^1]
 
 <sup>3</sup> Während der Niederjagd ist es gestattet, sich am Vorabend des Jagdtages ab 18.00 Uhr mit der Waffe in seine Jagdunterkunft zu begeben. Zu diesem Zweck ist die Benutzung von Motorfahrzeugen erlaubt, solange die Strasse für alle offen ist.
 
-<sup>4</sup> Waffen müssen während der Verschiebung mit einem Transportmittel entladen und in einer geschlossenen Schutzhülle aufbewahrt werden. Beim Fehlen einer Schutzhülle muss die Waffe ausser Funktion gesetzt werden.
+<sup>4</sup> Bei Verschiebungen mit einem Transportmittel müssen Waffen gemäss den im periodischen Beschluss enthaltenen Bestimmungen transportiert werden. \*
 
 <sup>5</sup> Die Tatsache, dass ein Jäger mehrere Patentarten gelöst hat, erlaubt es ihm nicht, gleichzeitig 2 unterschiedliche Waffentypen (Büchse und Flinte) mit sich zu führen.
 
@@ -708,178 +712,206 @@ verordnet:[^1]
 
 <sup>2</sup> Die Übergangsfrist betreffend der Erlaubnis zur Verwendung von bleihaltiger Munition zur Ausübung der Jagd mit Büchsen gemäss Artikel 30 Abstand 1 Buchstabe d dieses Reglements wird basierend auf der revidierten eidg. Jagdverordnung verlängert. Das Verbot tritt auf den 1. Januar 2030 in Kraft.
 
-CSW RO/AGS 2021-075
+# T5 Übergangsbestimmung der Änderung vom 17. Juni 2026 \*
 
-# Änderungstabelle - Nach Beschluss
+###### Art. T5-1 \* Anpassungen der Bestimmungen und Übergangsbestimmungen
 
-| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
-|---|---|---|---|---|
-| 16.06.2021 | 25.06.2021 | Erlass | Erstfassung | RO/AGS 2021-075 |
-| 28.06.2022 | 08.07.2022 | Art. 29 Abs. 1 | geändert | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 29 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 30 Abs. 1, a) | geändert | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 32 Abs. 5 | geändert | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 32 Abs. 5<sup>bis</sup> | eingefügt | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 34 Abs. 1, b) | geändert | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 34 Abs. 1, c) | eingefügt | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 44 Abs. 3 | geändert | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 44 Abs. 3, a), 6<sup>bis</sup>. | eingefügt | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 44 Abs. 3, a), 6<sup>ter</sup>. | eingefügt | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 44 Abs. 3, a), 6<sup>quater</sup>. | eingefügt | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 44 Abs. 3, a), 8. | geändert | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 44 Abs. 3, a), 9. | geändert | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 44 Abs. 3, a), 10. | geändert | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 44 Abs. 3, c), 2<sup>bis</sup>. | eingefügt | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 44 Abs. 3, c), 2<sup>ter</sup>. | eingefügt | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 44 Abs. 3, c), 2<sup>quater</sup>. | eingefügt | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. 64 Abs. 2 | geändert | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Titel T1 | eingefügt | RO/AGS 2022-059 |
-| 28.06.2022 | 08.07.2022 | Art. T1-1 | eingefügt | RO/AGS 2022-059 |
-| 14.06.2023 | 01.07.2023 | Titel 1 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 1 Abs. 1 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 1 Abs. 2 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 1 Abs. 4 | aufgehoben | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 2 Abs. 1 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 2 Abs. 2 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 2 Abs. 2, a) | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 2 Abs. 2, b) | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 2 Abs. 2, e) | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 2 Abs. 3 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 2 Abs. 4 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 2 Abs. 4, a) | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 2 Abs. 4, b) | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 2 Abs. 4, c) | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 2 Abs. 5 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 3 Abs. 1 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 4 | Titel geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 4 Abs. 3 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 5 Abs. 2, a) | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 5 Abs. 2, b) | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 5 Abs. 3 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 5 Abs. 4 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 5 Abs. 5 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 5 Abs. 6 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 6 Abs. 1 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 6 Abs. 3 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 6 Abs. 4 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 7 Abs. 1, a) | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 7 Abs. 1, c) | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 25 Abs. 1 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 32 Abs. 8 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 33 | Titel geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 33 Abs. 3 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 43 Abs. 1 | geändert | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. 44 Abs. 3, a), 3<sup>bis</sup>. | eingefügt | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Titel T2 | eingefügt | RO/AGS 2023-073 |
-| 14.06.2023 | 01.07.2023 | Art. T2-1 | eingefügt | RO/AGS 2023-073 |
-| 19.06.2024 | 01.07.2024 | Art. 32 Abs. 6 | geändert | RO/AGS 2024-070 |
-| 19.06.2024 | 01.07.2024 | Art. 32 Abs. 8 | geändert | RO/AGS 2024-070 |
-| 19.06.2024 | 01.07.2024 | Art. 32 Abs. 10 | eingefügt | RO/AGS 2024-070 |
-| 19.06.2024 | 01.07.2024 | Art. 43 Abs. 1 | geändert | RO/AGS 2024-070 |
-| 19.06.2024 | 01.07.2024 | Art. 46 Abs. 1 | geändert | RO/AGS 2024-070 |
-| 19.06.2024 | 01.07.2024 | Art. 49 Abs. 5 | eingefügt | RO/AGS 2024-070 |
-| 19.06.2024 | 01.07.2024 | Art. 57 Abs. 1 | geändert | RO/AGS 2024-070 |
-| 19.06.2024 | 01.07.2024 | Titel T3 | eingefügt | RO/AGS 2024-070 |
-| 19.06.2024 | 01.07.2024 | Art. T3-1 | eingefügt | RO/AGS 2024-070 |
-| 18.06.2025 | 01.07.2025 | Art. 29 Abs. 4 | geändert | RO/AGS 2025-066 |
-| 18.06.2025 | 01.07.2025 | Art. 30 Abs. 1, d) | geändert | RO/AGS 2025-066 |
-| 18.06.2025 | 01.07.2025 | Art. 30 Abs. 1, e) | eingefügt | RO/AGS 2025-066 |
-| 18.06.2025 | 01.07.2025 | Art. 36 Abs. 1 | geändert | RO/AGS 2025-066 |
-| 18.06.2025 | 01.07.2025 | Art. 36 Abs. 1, b) | geändert | RO/AGS 2025-066 |
-| 18.06.2025 | 01.07.2025 | Art. 36 Abs. 2 | geändert | RO/AGS 2025-066 |
-| 18.06.2025 | 01.07.2025 | Art. 36 Abs. 4 | geändert | RO/AGS 2025-066 |
-| 18.06.2025 | 01.07.2025 | Art. 44 Abs. 3, a), 3. | geändert | RO/AGS 2025-066 |
-| 18.06.2025 | 01.07.2025 | Art. 44 Abs. 3, a), 3<sup>bis</sup>. | geändert | RO/AGS 2025-066 |
-| 18.06.2025 | 01.07.2025 | Art. 44 Abs. 3, a), 3<sup>ter</sup>. | eingefügt | RO/AGS 2025-066 |
-| 18.06.2025 | 01.07.2025 | Art. 44 Abs. 3, a), 3<sup>quater</sup> | eingefügt | RO/AGS 2025-066 |
-| 18.06.2025 | 01.07.2025 | Art. 44 Abs. 3, c) | aufgehoben | RO/AGS 2025-066 |
-| 18.06.2025 | 01.07.2025 | Titel T4 | eingefügt | RO/AGS 2025-066 |
-| 18.06.2025 | 01.07.2025 | Art. T4-1 | eingefügt | RO/AGS 2025-066 |
+<sup>1</sup> Die Übergangsfrist für die Validierung der Mindestanforderungen an die von der DJFW anerkannten Fähigkeiten von Hunden gemäss den Bestimmungen von Artikel 33 dieser Verordnung wird um ein Jahr verlängert. Die Umsetzung dieser Bestimmung tritt mit der Jagderöffnung 2027-2028 in Kraft.
 
-# Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Beschluss
 
-| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
-|---|---|---|---|---|
-| Erlass | 16.06.2021 | 25.06.2021 | Erstfassung | RO/AGS 2021-075 |
-| Titel 1 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 1 Abs. 1 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 1 Abs. 2 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 1 Abs. 4 | 14.06.2023 | 01.07.2023 | aufgehoben | RO/AGS 2023-073 |
-| Art. 2 Abs. 1 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 2 Abs. 2 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 2 Abs. 2, a) | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 2 Abs. 2, b) | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 2 Abs. 2, e) | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 2 Abs. 3 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 2 Abs. 4 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 2 Abs. 4, a) | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 2 Abs. 4, b) | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 2 Abs. 4, c) | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 2 Abs. 5 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 3 Abs. 1 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 4 | 14.06.2023 | 01.07.2023 | Titel geändert | RO/AGS 2023-073 |
-| Art. 4 Abs. 3 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 5 Abs. 2, a) | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 5 Abs. 2, b) | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 5 Abs. 3 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 5 Abs. 4 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 5 Abs. 5 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 5 Abs. 6 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 6 Abs. 1 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 6 Abs. 3 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 6 Abs. 4 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 7 Abs. 1, a) | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 7 Abs. 1, c) | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 25 Abs. 1 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 29 Abs. 1 | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
-| Art. 29 Abs. 2<sup>bis</sup> | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
-| Art. 29 Abs. 4 | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
-| Art. 30 Abs. 1, a) | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
-| Art. 30 Abs. 1, d) | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
-| Art. 30 Abs. 1, e) | 18.06.2025 | 01.07.2025 | eingefügt | RO/AGS 2025-066 |
-| Art. 32 Abs. 5 | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
-| Art. 32 Abs. 5<sup>bis</sup> | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
-| Art. 32 Abs. 6 | 19.06.2024 | 01.07.2024 | geändert | RO/AGS 2024-070 |
-| Art. 32 Abs. 8 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 32 Abs. 8 | 19.06.2024 | 01.07.2024 | geändert | RO/AGS 2024-070 |
-| Art. 32 Abs. 10 | 19.06.2024 | 01.07.2024 | eingefügt | RO/AGS 2024-070 |
-| Art. 33 | 14.06.2023 | 01.07.2023 | Titel geändert | RO/AGS 2023-073 |
-| Art. 33 Abs. 3 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 34 Abs. 1, b) | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
-| Art. 34 Abs. 1, c) | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
-| Art. 36 Abs. 1 | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
-| Art. 36 Abs. 1, b) | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
-| Art. 36 Abs. 2 | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
-| Art. 36 Abs. 4 | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
-| Art. 43 Abs. 1 | 14.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-073 |
-| Art. 43 Abs. 1 | 19.06.2024 | 01.07.2024 | geändert | RO/AGS 2024-070 |
-| Art. 44 Abs. 3 | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
-| Art. 44 Abs. 3, a), 3. | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
-| Art. 44 Abs. 3, a), 3<sup>bis</sup>. | 14.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-073 |
-| Art. 44 Abs. 3, a), 3<sup>bis</sup>. | 18.06.2025 | 01.07.2025 | geändert | RO/AGS 2025-066 |
-| Art. 44 Abs. 3, a), 3<sup>ter</sup>. | 18.06.2025 | 01.07.2025 | eingefügt | RO/AGS 2025-066 |
-| Art. 44 Abs. 3, a), 3<sup>quater</sup> | 18.06.2025 | 01.07.2025 | eingefügt | RO/AGS 2025-066 |
-| Art. 44 Abs. 3, a), 6<sup>bis</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
-| Art. 44 Abs. 3, a), 6<sup>ter</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
-| Art. 44 Abs. 3, a), 6<sup>quater</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
-| Art. 44 Abs. 3, a), 8. | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
-| Art. 44 Abs. 3, a), 9. | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
-| Art. 44 Abs. 3, a), 10. | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
-| Art. 44 Abs. 3, c) | 18.06.2025 | 01.07.2025 | aufgehoben | RO/AGS 2025-066 |
-| Art. 44 Abs. 3, c), 2<sup>bis</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
-| Art. 44 Abs. 3, c), 2<sup>ter</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
-| Art. 44 Abs. 3, c), 2<sup>quater</sup>. | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
-| Art. 46 Abs. 1 | 19.06.2024 | 01.07.2024 | geändert | RO/AGS 2024-070 |
-| Art. 49 Abs. 5 | 19.06.2024 | 01.07.2024 | eingefügt | RO/AGS 2024-070 |
-| Art. 57 Abs. 1 | 19.06.2024 | 01.07.2024 | geändert | RO/AGS 2024-070 |
-| Art. 64 Abs. 2 | 28.06.2022 | 08.07.2022 | geändert | RO/AGS 2022-059 |
-| Titel T1 | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
-| Art. T1-1 | 28.06.2022 | 08.07.2022 | eingefügt | RO/AGS 2022-059 |
-| Titel T2 | 14.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-073 |
-| Art. T2-1 | 14.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-073 |
-| Titel T3 | 19.06.2024 | 01.07.2024 | eingefügt | RO/AGS 2024-070 |
-| Art. T3-1 | 19.06.2024 | 01.07.2024 | eingefügt | RO/AGS 2024-070 |
-| Titel T4 | 18.06.2025 | 01.07.2025 | eingefügt | RO/AGS 2025-066 |
-| Art. T4-1 | 18.06.2025 | 01.07.2025 | eingefügt | RO/AGS 2025-066 |
+| Beschluss |  | Inkrafttreten |  | Element |  | Änderung |  | Quelle Publikation |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 16.06.2021 |  | 25.06.2021 |  | Erlass |  | Erstfassung |  | RO/AGS 2021-075 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 29 Abs. 1 |  | geändert |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 29 Abs. 2<sup>bis</sup> |  | eingefügt |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 30 Abs. 1, a) |  | geändert |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 32 Abs. 5 |  | geändert |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 32 Abs. 5<sup>bis</sup> |  | eingefügt |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 34 Abs. 1, b) |  | geändert |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 34 Abs. 1, c) |  | eingefügt |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 44 Abs. 3 |  | geändert |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 44 Abs. 3, a), 6<sup>bis</sup>. |  | eingefügt |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 44 Abs. 3, a), 6<sup>ter</sup>. |  | eingefügt |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 44 Abs. 3, a), 6<sup>quater</sup>. |  | eingefügt |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 44 Abs. 3, a), 8. |  | geändert |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 44 Abs. 3, a), 9. |  | geändert |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 44 Abs. 3, a), 10. |  | geändert |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 44 Abs. 3, c), 2<sup>bis</sup>. |  | eingefügt |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 44 Abs. 3, c), 2<sup>ter</sup>. |  | eingefügt |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 44 Abs. 3, c), 2<sup>quater</sup>. |  | eingefügt |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. 64 Abs. 2 |  | geändert |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Titel T1 |  | eingefügt |  | RO/AGS 2022-059 |  |
+| 28.06.2022 |  | 08.07.2022 |  | Art. T1-1 |  | eingefügt |  | RO/AGS 2022-059 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Titel 1 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 1 Abs. 1 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 1 Abs. 2 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 1 Abs. 4 |  | aufgehoben |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 2 Abs. 1 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 2 Abs. 2 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 2 Abs. 2, a) |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 2 Abs. 2, b) |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 2 Abs. 2, e) |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 2 Abs. 3 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 2 Abs. 4 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 2 Abs. 4, a) |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 2 Abs. 4, b) |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 2 Abs. 4, c) |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 2 Abs. 5 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 3 Abs. 1 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 4 |  | Titel geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 4 Abs. 3 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 5 Abs. 2, a) |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 5 Abs. 2, b) |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 5 Abs. 3 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 5 Abs. 4 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 5 Abs. 5 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 5 Abs. 6 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 6 Abs. 1 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 6 Abs. 3 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 6 Abs. 4 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 7 Abs. 1, a) |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 7 Abs. 1, c) |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 25 Abs. 1 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 32 Abs. 8 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 33 |  | Titel geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 33 Abs. 3 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 43 Abs. 1 |  | geändert |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. 44 Abs. 3, a), 3<sup>bis</sup>. |  | eingefügt |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Titel T2 |  | eingefügt |  | RO/AGS 2023-073 |  |
+| 14.06.2023 |  | 01.07.2023 |  | Art. T2-1 |  | eingefügt |  | RO/AGS 2023-073 |  |
+| 19.06.2024 |  | 01.07.2024 |  | Art. 32 Abs. 6 |  | geändert |  | RO/AGS 2024-070 |  |
+| 19.06.2024 |  | 01.07.2024 |  | Art. 32 Abs. 8 |  | geändert |  | RO/AGS 2024-070 |  |
+| 19.06.2024 |  | 01.07.2024 |  | Art. 32 Abs. 10 |  | eingefügt |  | RO/AGS 2024-070 |  |
+| 19.06.2024 |  | 01.07.2024 |  | Art. 43 Abs. 1 |  | geändert |  | RO/AGS 2024-070 |  |
+| 19.06.2024 |  | 01.07.2024 |  | Art. 46 Abs. 1 |  | geändert |  | RO/AGS 2024-070 |  |
+| 19.06.2024 |  | 01.07.2024 |  | Art. 49 Abs. 5 |  | eingefügt |  | RO/AGS 2024-070 |  |
+| 19.06.2024 |  | 01.07.2024 |  | Art. 57 Abs. 1 |  | geändert |  | RO/AGS 2024-070 |  |
+| 19.06.2024 |  | 01.07.2024 |  | Titel T3 |  | eingefügt |  | RO/AGS 2024-070 |  |
+| 19.06.2024 |  | 01.07.2024 |  | Art. T3-1 |  | eingefügt |  | RO/AGS 2024-070 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Art. 29 Abs. 4 |  | geändert |  | RO/AGS 2025-066 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Art. 30 Abs. 1, d) |  | geändert |  | RO/AGS 2025-066 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Art. 30 Abs. 1, e) |  | eingefügt |  | RO/AGS 2025-066 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Art. 36 Abs. 1 |  | geändert |  | RO/AGS 2025-066 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Art. 36 Abs. 1, b) |  | geändert |  | RO/AGS 2025-066 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Art. 36 Abs. 2 |  | geändert |  | RO/AGS 2025-066 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Art. 36 Abs. 4 |  | geändert |  | RO/AGS 2025-066 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Art. 44 Abs. 3, a), 3. |  | geändert |  | RO/AGS 2025-066 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Art. 44 Abs. 3, a), 3<sup>bis</sup>. |  | geändert |  | RO/AGS 2025-066 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Art. 44 Abs. 3, a), 3<sup>ter</sup>. |  | eingefügt |  | RO/AGS 2025-066 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Art. 44 Abs. 3, a), 3<sup>quater</sup> |  | eingefügt |  | RO/AGS 2025-066 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Art. 44 Abs. 3, c) |  | aufgehoben |  | RO/AGS 2025-066 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Titel T4 |  | eingefügt |  | RO/AGS 2025-066 |  |
+| 18.06.2025 |  | 01.07.2025 |  | Art. T4-1 |  | eingefügt |  | RO/AGS 2025-066 |  |
+| 17.06.2026 |  | 01.07.2026 |  | Art. 11 Abs. 2 |  | aufgehoben |  | RO/AGS 2026-074 |  |
+| 17.06.2026 |  | 01.07.2026 |  | Art. 32 Abs. 8 |  | geändert |  | RO/AGS 2026-074 |  |
+| 17.06.2026 |  | 01.07.2026 |  | Art. 33 Abs. 1, e) |  | geändert |  | RO/AGS 2026-074 |  |
+| 17.06.2026 |  | 01.07.2026 |  | Art. 34 Abs. 1, b) |  | geändert |  | RO/AGS 2026-074 |  |
+| 17.06.2026 |  | 01.07.2026 |  | Art. 36 Abs. 1 |  | geändert |  | RO/AGS 2026-074 |  |
+| 17.06.2026 |  | 01.07.2026 |  | Art. 36 Abs. 5 |  | geändert |  | RO/AGS 2026-074 |  |
+| 17.06.2026 |  | 01.07.2026 |  | Art. 44 Abs. 3, e) |  | geändert |  | RO/AGS 2026-074 |  |
+| 17.06.2026 |  | 01.07.2026 |  | Art. 44 Abs. 3, e), 1. |  | aufgehoben |  | RO/AGS 2026-074 |  |
+| 17.06.2026 |  | 01.07.2026 |  | Art. 44 Abs. 3, e), 2. |  | aufgehoben |  | RO/AGS 2026-074 |  |
+| 17.06.2026 |  | 01.07.2026 |  | Art. 47 Abs. 4 |  | geändert |  | RO/AGS 2026-074 |  |
+| 17.06.2026 |  | 01.07.2026 |  | Titel T5 |  | eingefügt |  | RO/AGS 2026-074 |  |
+| 17.06.2026 |  | 01.07.2026 |  | Art. T5-1 |  | eingefügt |  | RO/AGS 2026-074 |  |
+
+Änderungstabelle - Nach Artikel
+
+| Element |  | Beschluss |  | Inkrafttreten |  | Änderung |  | Quelle Publikation |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Erlass |  | 16.06.2021 |  | 25.06.2021 |  | Erstfassung |  | RO/AGS 2021-075 |  |
+| Titel 1 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 1 Abs. 1 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 1 Abs. 2 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 1 Abs. 4 |  | 14.06.2023 |  | 01.07.2023 |  | aufgehoben |  | RO/AGS 2023-073 |  |
+| Art. 2 Abs. 1 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 2 Abs. 2 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 2 Abs. 2, a) |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 2 Abs. 2, b) |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 2 Abs. 2, e) |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 2 Abs. 3 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 2 Abs. 4 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 2 Abs. 4, a) |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 2 Abs. 4, b) |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 2 Abs. 4, c) |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 2 Abs. 5 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 3 Abs. 1 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 4 |  | 14.06.2023 |  | 01.07.2023 |  | Titel geändert |  | RO/AGS 2023-073 |  |
+| Art. 4 Abs. 3 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 5 Abs. 2, a) |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 5 Abs. 2, b) |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 5 Abs. 3 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 5 Abs. 4 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 5 Abs. 5 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 5 Abs. 6 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 6 Abs. 1 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 6 Abs. 3 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 6 Abs. 4 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 7 Abs. 1, a) |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 7 Abs. 1, c) |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 11 Abs. 2 |  | 17.06.2026 |  | 01.07.2026 |  | aufgehoben |  | RO/AGS 2026-074 |  |
+| Art. 25 Abs. 1 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 29 Abs. 1 |  | 28.06.2022 |  | 08.07.2022 |  | geändert |  | RO/AGS 2022-059 |  |
+| Art. 29 Abs. 2<sup>bis</sup> |  | 28.06.2022 |  | 08.07.2022 |  | eingefügt |  | RO/AGS 2022-059 |  |
+| Art. 29 Abs. 4 |  | 18.06.2025 |  | 01.07.2025 |  | geändert |  | RO/AGS 2025-066 |  |
+| Art. 30 Abs. 1, a) |  | 28.06.2022 |  | 08.07.2022 |  | geändert |  | RO/AGS 2022-059 |  |
+| Art. 30 Abs. 1, d) |  | 18.06.2025 |  | 01.07.2025 |  | geändert |  | RO/AGS 2025-066 |  |
+| Art. 30 Abs. 1, e) |  | 18.06.2025 |  | 01.07.2025 |  | eingefügt |  | RO/AGS 2025-066 |  |
+| Art. 32 Abs. 5 |  | 28.06.2022 |  | 08.07.2022 |  | geändert |  | RO/AGS 2022-059 |  |
+| Art. 32 Abs. 5<sup>bis</sup> |  | 28.06.2022 |  | 08.07.2022 |  | eingefügt |  | RO/AGS 2022-059 |  |
+| Art. 32 Abs. 6 |  | 19.06.2024 |  | 01.07.2024 |  | geändert |  | RO/AGS 2024-070 |  |
+| Art. 32 Abs. 8 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 32 Abs. 8 |  | 19.06.2024 |  | 01.07.2024 |  | geändert |  | RO/AGS 2024-070 |  |
+| Art. 32 Abs. 8 |  | 17.06.2026 |  | 01.07.2026 |  | geändert |  | RO/AGS 2026-074 |  |
+| Art. 32 Abs. 10 |  | 19.06.2024 |  | 01.07.2024 |  | eingefügt |  | RO/AGS 2024-070 |  |
+| Art. 33 |  | 14.06.2023 |  | 01.07.2023 |  | Titel geändert |  | RO/AGS 2023-073 |  |
+| Art. 33 Abs. 1, e) |  | 17.06.2026 |  | 01.07.2026 |  | geändert |  | RO/AGS 2026-074 |  |
+| Art. 33 Abs. 3 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 34 Abs. 1, b) |  | 28.06.2022 |  | 08.07.2022 |  | geändert |  | RO/AGS 2022-059 |  |
+| Art. 34 Abs. 1, b) |  | 17.06.2026 |  | 01.07.2026 |  | geändert |  | RO/AGS 2026-074 |  |
+| Art. 34 Abs. 1, c) |  | 28.06.2022 |  | 08.07.2022 |  | eingefügt |  | RO/AGS 2022-059 |  |
+| Art. 36 Abs. 1 |  | 18.06.2025 |  | 01.07.2025 |  | geändert |  | RO/AGS 2025-066 |  |
+| Art. 36 Abs. 1 |  | 17.06.2026 |  | 01.07.2026 |  | geändert |  | RO/AGS 2026-074 |  |
+| Art. 36 Abs. 1, b) |  | 18.06.2025 |  | 01.07.2025 |  | geändert |  | RO/AGS 2025-066 |  |
+| Art. 36 Abs. 2 |  | 18.06.2025 |  | 01.07.2025 |  | geändert |  | RO/AGS 2025-066 |  |
+| Art. 36 Abs. 4 |  | 18.06.2025 |  | 01.07.2025 |  | geändert |  | RO/AGS 2025-066 |  |
+| Art. 36 Abs. 5 |  | 17.06.2026 |  | 01.07.2026 |  | geändert |  | RO/AGS 2026-074 |  |
+| Art. 43 Abs. 1 |  | 14.06.2023 |  | 01.07.2023 |  | geändert |  | RO/AGS 2023-073 |  |
+| Art. 43 Abs. 1 |  | 19.06.2024 |  | 01.07.2024 |  | geändert |  | RO/AGS 2024-070 |  |
+| Art. 44 Abs. 3 |  | 28.06.2022 |  | 08.07.2022 |  | geändert |  | RO/AGS 2022-059 |  |
+| Art. 44 Abs. 3, a), 3. |  | 18.06.2025 |  | 01.07.2025 |  | geändert |  | RO/AGS 2025-066 |  |
+| Art. 44 Abs. 3, a), 3<sup>bis</sup>. |  | 14.06.2023 |  | 01.07.2023 |  | eingefügt |  | RO/AGS 2023-073 |  |
+| Art. 44 Abs. 3, a), 3<sup>bis</sup>. |  | 18.06.2025 |  | 01.07.2025 |  | geändert |  | RO/AGS 2025-066 |  |
+| Art. 44 Abs. 3, a), 3<sup>ter</sup>. |  | 18.06.2025 |  | 01.07.2025 |  | eingefügt |  | RO/AGS 2025-066 |  |
+| Art. 44 Abs. 3, a), 3<sup>quater</sup> |  | 18.06.2025 |  | 01.07.2025 |  | eingefügt |  | RO/AGS 2025-066 |  |
+| Art. 44 Abs. 3, a), 6<sup>bis</sup>. |  | 28.06.2022 |  | 08.07.2022 |  | eingefügt |  | RO/AGS 2022-059 |  |
+| Art. 44 Abs. 3, a), 6<sup>ter</sup>. |  | 28.06.2022 |  | 08.07.2022 |  | eingefügt |  | RO/AGS 2022-059 |  |
+| Art. 44 Abs. 3, a), 6<sup>quater</sup>. |  | 28.06.2022 |  | 08.07.2022 |  | eingefügt |  | RO/AGS 2022-059 |  |
+| Art. 44 Abs. 3, a), 8. |  | 28.06.2022 |  | 08.07.2022 |  | geändert |  | RO/AGS 2022-059 |  |
+| Art. 44 Abs. 3, a), 9. |  | 28.06.2022 |  | 08.07.2022 |  | geändert |  | RO/AGS 2022-059 |  |
+| Art. 44 Abs. 3, a), 10. |  | 28.06.2022 |  | 08.07.2022 |  | geändert |  | RO/AGS 2022-059 |  |
+| Art. 44 Abs. 3, c) |  | 18.06.2025 |  | 01.07.2025 |  | aufgehoben |  | RO/AGS 2025-066 |  |
+| Art. 44 Abs. 3, c), 2<sup>bis</sup>. |  | 28.06.2022 |  | 08.07.2022 |  | eingefügt |  | RO/AGS 2022-059 |  |
+| Art. 44 Abs. 3, c), 2<sup>ter</sup>. |  | 28.06.2022 |  | 08.07.2022 |  | eingefügt |  | RO/AGS 2022-059 |  |
+| Art. 44 Abs. 3, c), 2<sup>quater</sup>. |  | 28.06.2022 |  | 08.07.2022 |  | eingefügt |  | RO/AGS 2022-059 |  |
+| Art. 44 Abs. 3, e) |  | 17.06.2026 |  | 01.07.2026 |  | geändert |  | RO/AGS 2026-074 |  |
+| Art. 44 Abs. 3, e), 1. |  | 17.06.2026 |  | 01.07.2026 |  | aufgehoben |  | RO/AGS 2026-074 |  |
+| Art. 44 Abs. 3, e), 2. |  | 17.06.2026 |  | 01.07.2026 |  | aufgehoben |  | RO/AGS 2026-074 |  |
+| Art. 46 Abs. 1 |  | 19.06.2024 |  | 01.07.2024 |  | geändert |  | RO/AGS 2024-070 |  |
+| Art. 47 Abs. 4 |  | 17.06.2026 |  | 01.07.2026 |  | geändert |  | RO/AGS 2026-074 |  |
+| Art. 49 Abs. 5 |  | 19.06.2024 |  | 01.07.2024 |  | eingefügt |  | RO/AGS 2024-070 |  |
+| Art. 57 Abs. 1 |  | 19.06.2024 |  | 01.07.2024 |  | geändert |  | RO/AGS 2024-070 |  |
+| Art. 64 Abs. 2 |  | 28.06.2022 |  | 08.07.2022 |  | geändert |  | RO/AGS 2022-059 |  |
+| Titel T1 |  | 28.06.2022 |  | 08.07.2022 |  | eingefügt |  | RO/AGS 2022-059 |  |
+| Art. T1-1 |  | 28.06.2022 |  | 08.07.2022 |  | eingefügt |  | RO/AGS 2022-059 |  |
+| Titel T2 |  | 14.06.2023 |  | 01.07.2023 |  | eingefügt |  | RO/AGS 2023-073 |  |
+| Art. T2-1 |  | 14.06.2023 |  | 01.07.2023 |  | eingefügt |  | RO/AGS 2023-073 |  |
+| Titel T3 |  | 19.06.2024 |  | 01.07.2024 |  | eingefügt |  | RO/AGS 2024-070 |  |
+| Art. T3-1 |  | 19.06.2024 |  | 01.07.2024 |  | eingefügt |  | RO/AGS 2024-070 |  |
+| Titel T4 |  | 18.06.2025 |  | 01.07.2025 |  | eingefügt |  | RO/AGS 2025-066 |  |
+| Art. T4-1 |  | 18.06.2025 |  | 01.07.2025 |  | eingefügt |  | RO/AGS 2025-066 |  |
+| Titel T5 |  | 17.06.2026 |  | 01.07.2026 |  | eingefügt |  | RO/AGS 2026-074 |  |
+| Art. T5-1 |  | 17.06.2026 |  | 01.07.2026 |  | eingefügt |  | RO/AGS 2026-074 |  |
 
 [^1]: In diesem Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
