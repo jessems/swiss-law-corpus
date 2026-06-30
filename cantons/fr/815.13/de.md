@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "815.13"
 title: "Verordnung über die Unterstützung von Massnahmen der Gemeinden im Energiebereich"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/815.13/versions/7910/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/815.13/versions/8544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34471"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Unterstützung von Massnahmen der Gemeinden im Energiebereich
 
-vom 18.12.2023 (Fassung in Kraft getreten am 01.01.2024)
+vom 18.12.2023 (Fassung in Kraft getreten am 01.07.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -74,7 +74,7 @@ beschliesst:
 
 <sup>4</sup> Die Beiträge werden erst ausgezahlt, nachdem das AfE die erforderlichen Unterlagen erhalten und geprüft hat.
 
-<sup>5</sup> Die Gesuche können bis spätestens am 31. Dezember 2025 eingereicht werden oder bis die dafür bereitgestellten Mittel aufgebraucht sind.
+<sup>5</sup> Die Gesuche können bis am 1. Dezember 2026 eingereicht werden oder bis die dafür bereitgestellten Mittel aufgebraucht sind.
 
 ###### Art. 7 Finanzierung
 
@@ -93,9 +93,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 18.12.2023 | Erlass | Grunderlass | 01.01.2024 | 2023_125 |
+| 31.03.2026 | Art. 6 Abs. 5 | geändert | 01.07.2026 | 2026_033 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 18.12.2023 | 01.01.2024 | 2023_125 |
+| Art. 6 Abs. 5 | geändert | 31.03.2026 | 01.07.2026 | 2026_033 |
