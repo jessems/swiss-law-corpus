@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.12"
 title: "Gerichtskostenverordnung"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/260736/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/263547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15607"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 941.12
 
 Gerichtskostenverordnung
-vom 9. Dezember 2010 (Stand 1. März 2012)
+vom 9. Dezember 2010 (Stand 1. Juli 2026)
 
 Kantonsgericht und Verwaltungsgericht des Kantons St.Gallen
 erlassen
@@ -28,7 +28,6 @@ Art. 1
 Geltungsbereich
 
 1
-
 Dieser Erlass gilt für die amtlichen Kosten3, die Gerichtskosten4 und die Verfahrenskosten5 vor:
 a) den Gerichten und den von diesen gewählten Behörden;
 b) der Staatsanwaltschaft.
@@ -44,7 +43,6 @@ Kostenvorschüsse und Sicherheits­leistungen
 
 Vorschüsse und Sicherheitsleistungen werden erhoben, wenn das Gesetz solche
 vorsieht.
-
 2
 
 In der Verwaltungsrechtspflege6 werden bei der Bemessung insbesondere die voraussichtliche Gebühr und die Art des Falls berücksichtigt.
@@ -52,11 +50,11 @@ In der Verwaltungsrechtspflege6 werden bei der Bemessung insbesondere die voraus
 
 In der Zivil- und Strafrechtspflege werden Vorschüsse und Sicherheitsleistungen
 nach den Bestimmungen der eidgenössischen Prozessgesetze7 bemessen.
-
 1
 sGS 941.1.
 2	Abgekürzt GKV. Im Amtsblatt veröffentlicht am 27. Dezember 2010, ABl 2010, 4042 ff.; in
-Vollzug ab 1. Januar 2011. Geändert durch Nachtrag vom 29. Dezember 2011, nGS 47–29.
+Vollzug ab 1. Januar 2011. Geändert durch Nachtrag vom 29. Dezember 2011, nGS 47–29;
+II. Nachtrag vom 5. Dezember 2025, nGS 2026-001.
 3
 Art. 94 ff. VRP, sGS 951.1.
 4
@@ -94,24 +92,21 @@ Gebühren­bemessung
 
 Mit der Entscheidgebühr wird der Aufwand des Gerichtes und der Staatsanwaltschaft als Pauschale abgegolten. Dies gilt sinn­gemäss für die Gebühr des Verfahrens
 vor den Schlichtungs­behörden.
-
 2
-
 Enthält dieser Erlass einen Mindest- und einen Höchstansatz, werden bei der Gebührenbemessung berücksichtigt:
 a) die Art des Falls;
 b) die finanziellen Interessen der Beteiligten;
 c) die Umtriebe;
 d) die finanziellen Verhältnisse des oder der Kostenpflichtigen;
 e) die Art der Prozessführung der Beteiligten.
+
 Art. 5
 
 Unterschreitung des Ansatzes
 
 1
-
 Der nach Massgabe dieses Erlasses anzuwendende Gebührenansatz kann unterschritten werden, wenn dieser ein offensichtliches Missverhältnis zwischen Gebühr
 und Aufwand des Gerichtes zur Folge hat oder der Aufwand aussergewöhnlich gering ist.
-
 2
 
 Ist der Aufwand vernachlässigbar gering, kann von einer Gebühr Umgang genommen werden.
@@ -141,65 +136,66 @@ Die Entscheidgebühren betragen:
 
 Ziff.
 
+Fr.
+
 1	Verwaltungsrekurskommission und Versicherungsgericht
 11	Einzelrichterin oder Einzelrichter; Präsidentin oder
 Präsident
 111	Zwischenentscheid, verfahrensleitende Verfügung,
-Abschreibungsverfügung und Ähnliches . . . . . . . . .
+Abschreibungsverfügung und Ähnliches . . . . . . . .
 112
-Endentscheid . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Endentscheid  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 12
 Abteilung oder Kammer
 121	Zwischenentscheid, verfahrensleitende Verfügungen
-und Ähnliches  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+und Ähnliches  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 122
-Endentscheid . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Endentscheid  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+200.– bis 2 000.–
+400.– bis 4 000.–
+
 2
 Verwaltungsgericht
 21	Einzelrichterin oder Einzelrichter; Präsidentin oder
 Präsident
 211	Zwischenentscheid, verfahrensleitende Verfügung,
-Abschreibungsverfügung und Ähnliches  . . . . . . . .
+Abschreibungsverfügung und Ähnliches . . . . . . . .
 212
-Endentscheid . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Endentscheid  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 22
 Gericht
 221	Zwischenentscheid, verfahrensleitende Verfügung
-und Ähnliches  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+und Ähnliches  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 222
-Endentscheid . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Endentscheid  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+200.– bis 2 000.–
+400.– bis 4 000.–
+
 3
 Anwaltskammer
 31
 Präsidentin oder Präsident
 311	Zwischenentscheid, verfahrensleitende Verfügung
-und Ähnliches  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+und Ähnliches  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 312
-Endentscheid . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Endentscheid  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 32
 Kammer
 321	Zwischenentscheid, verfahrensleitende Verfügung
-und Ähnliches  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+und Ähnliches  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 322
-Endentscheid . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Endentscheid  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Fr.
-
-200.– bis 2 000.–
-400.– bis 4 000.–
+300.– bis 3 000.–
+500.– bis 15 000.–
 
 300.– bis 3 000.–
 500.– bis 15 000.–
 
 200.– bis 2 000.–
 400.– bis 4 000.–
-
-300.– bis 3 000.–
-500.– bis 15 000.–
-
-200.– bis 2 000.–
-400.– bis 4 000.–
-
 300.– bis 3 000.–
 500.– bis 6 000.–
 
@@ -215,19 +211,18 @@ a) Schlichtungsbehörden
 
 Die Gebühren für Verfahren vor dem Vermittlungsamt und den Schlichtungsstellen,
 soweit nicht Kostenlosigkeit vorgeschrieben ist9, betragen:
-
 Ziff.
-
-Fr.
-
-Erteilung der Klagebewilligung10 . . . . . . . . . . . . . . .
-Urteilsvorschlag11 und Entscheid12 3��������������������������
-Einigung13, Säumnis der klagenden Partei14
-und Rückzug des Schlichtungsgesuchs15 . . . . . . . . .
 
 1
 2
 3
+
+Erteilung der Klagebewilligung10 . . . . . . . . . . . . . . . .
+Urteilsvorschlag11 und Entscheid12  . . . . . . . . . . . . . .
+Einigung13, Säumnis der klagenden Partei14
+und Rückzug des Schlichtungsgesuchs15 . . . . . . . . . .
+
+Fr.
 
 200.– bis 1 000.–
 300.– bis 1 000.–
@@ -246,16 +241,13 @@ b) Zivilgerichte Grundsätze
 1
 
 Die Entscheidgebühr wird für Zwischen- und Endentscheide erhoben. Vorbehalten bleiben Verfahren, in denen Kostenlosigkeit vorgeschrieben ist.
-
 2
 
 Die Kosten für vorsorgliche Massnahmen können separat oder zusammen mit
 den Kosten der Hauptsache erhoben werden.
-
 3
 
 Der Aufwand für prozessleitende Verfügungen wird in der Regel mit der Entscheidgebühr des Endentscheids abgegolten.
-
 4
 
 Eine separate Entscheidgebühr kann namentlich für die folgenden prozessleitenden Verfügungen erhoben werden:
@@ -310,7 +302,6 @@ Abschreibung des Verfahrens.25
 
 Bei Entscheiden über Revisionsgesuche, Entscheiden des Einzelrichters für Schiedsgerichtssachen sowie des Kantonsgerichtes betreffend Hinterlegung des Schiedsspruchs und Bescheinigung dessen Vollstreckbarkeit gilt der Tarif für prozessleitende Verfügungen.
 Art. 10 26
-
 1
 
 Entscheidgebühren
@@ -319,44 +310,42 @@ Die Entscheidgebühren betragen:
 
 Ziff.
 
-Fr.
-
 1
 Kreisgericht
 11	Einzelrichterin oder Einzelrichter; Präsidentin oder
 Präsident
 111
-Endentscheide und Zwischenentscheide27����������������
-Prozessleitende Verfügungen und Summarentscheide28
+Endentscheide und Zwischenentscheide27 . . . . . . . .
 112
+Prozessleitende Verfügungen und Summarentscheide28
 12
 Kollegialgericht
 121
-Endentscheide und Zwischenentscheide . . . . . . . . .
-122	Prozessleitende Verfügungen (Kollegialgericht) . . .
+Endentscheide und Zwischenentscheide  . . . . . . . . .
+122	Prozessleitende Verfügungen (Kollegialgericht)  . . .
 123	
 Prozessleitende Verfügungen und vorsorgliche
 Massnahmen (verfahrensleitende Richterin oder
-verfahrensleitender Richter)  . . . . . . . . . . . . . . . . . .
+verfahrensleitender Richter)  . . . . . . . . . . . . . . . . . . .
 2
 Kantonsgericht
 21	Einzelrichterin oder Einzelrichter; Präsidentin oder
 Präsident
 211
-Endentscheide und Zwischenentscheide . . . . . . . . .
+Endentscheide und Zwischenentscheide  . . . . . . . . .
 212	
 Prozessleitende Verfügungen und vorsorgliche
-Massnahmen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Massnahmen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 22
 Kammer
 221
-Endentscheide und Zwischenentscheide . . . . . . . . .
+Endentscheide und Zwischenentscheide  . . . . . . . . .
 222
-Prozessleitende Verfügungen (Kammer) . . . . . . . . .
+Prozessleitende Verfügungen (Kammer)  . . . . . . . . .
 223	
 Prozessleitende Verfügungen und vorsorgliche
 Massnahmen (verfahrensleitende Richterin oder
-verfahrensleitender Richter)  . . . . . . . . . . . . . . . . . .
+verfahrensleitender Richter)  . . . . . . . . . . . . . . . . . . .
 22
 23
 24
@@ -364,6 +353,8 @@ verfahrensleitender Richter)  . . . . . . . . . . . . . . . . . .
 26
 27
 28
+
+Fr.
 
 500.– bis 5 000.–
 200.– bis 3 000.–
@@ -397,16 +388,16 @@ Handelsgericht
 31	Präsidentin oder Präsident; prozessleitende Richterin oder prozessleitender Richter
 311	
 Prozessleitende Verfügungen und vorsorgliche
-Massnahmen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Massnahmen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 312
-Entscheide nach Art. 11 Abs. 2 EG-ZPO  . . . . . . . . .
+Entscheide nach Art. 11 Abs. 2 EG-ZPO . . . . . . . . . .
 
 300.– bis 3 000.–
 300.– bis 3 000.–
 
 32
 Gericht
-321	Endentscheide und Zwischenentscheide . . . . . . . . .
+321	Endentscheide und Zwischenentscheide  . . . . . . . . .
 322
 Prozessleitende Verfügungen  . . . . . . . . . . . . . . . . . .
 
@@ -422,9 +413,9 @@ Streitwert
 Die Entscheidgebühren für Zwischen- und Endentscheide werden abhängig vom
 Streitwert wie folgt erhöht:
 a)	bei einem Streitwert über
-Fr. 50 000.– bis Fr. 100 000.–  . . . . . . . . . . . . . . . . . . auf höchstens 200 Prozent
+Fr. 50 000.– bis Fr. 100 000.–  . . . . . . . . . . . . . . . . . .  auf höchstens 200 Prozent
 b)	bei einem Streitwert über
-Fr. 100 000.– bis Fr. 250 000.–  . . . . . . . . . . . . . . . . . auf höchstens 300 Prozent
+Fr. 100 000.– bis Fr. 250 000.–  . . . . . . . . . . . . . . . . .  auf höchstens 300 Prozent
 c)	bei einem Streitwert von
 je weiteren Fr. 250 000.– . . . . . . . . . . . . . . . . . . . . . .
 je weitere 100 Prozent
@@ -465,12 +456,10 @@ Grundsätze
 
 Die Entscheidgebühr wird für instanzabschliessende schriftliche Entscheide er­
 hoben.
-
 2
 
 Der Aufwand des Gerichtes für verfahrensleitende Verfügungen und Beschlüsse
 wird in der Regel mit der Gebühr für den instanzabschliessenden Entscheid abgegolten.
-
 3
 
 Eine separate Gebühr kann insbesondere erhoben werden für verfahrensleitende
@@ -500,16 +489,12 @@ Fr.
 
 Kreisgericht
 Einzelgericht
-Verfügung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Urteil  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Verfügung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Urteil  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Kollegialgericht
 Verfügung (Verfahrensleitung)  . . . . . . . . . . . . . . . .
-Beschluss  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Urteil  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-200.– bis 2 000.–
-500.– bis 5 000.–
-500.– bis 15 000.–
+Beschluss  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Urteil  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 2
 21
@@ -518,8 +503,8 @@ Urteil  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 Anklagekammer
 Verfügung (Verfahrensleitung)  . . . . . . . . . . . . . . . .
-Beschluss  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Urteil  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Beschluss  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Urteil  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 200.– bis 2 000.–
 500.– bis 5 000.–
@@ -532,8 +517,8 @@ Urteil  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 Kantonsgericht
 Verfügung (Verfahrensleitung)  . . . . . . . . . . . . . . . .
-Beschluss  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Urteil  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Beschluss  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Urteil  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 200.– bis 2 000.–
 500.– bis 5 000.–
@@ -545,6 +530,9 @@ Urteil  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 200.– bis 2 000.–
 500.– bis 5 000.–
+200.– bis 2 000.–
+500.– bis 5 000.–
+500.– bis 15 000.–
 
 Art. 94 StPO, SR 312.0.
 Art. 125 Abs. 2 und Art. 383 Abs. 1 StPO, SR 312.0.
@@ -569,7 +557,6 @@ Begründung
 
 Soweit eine Eröffnung ohne Begründung erfolgt, enthält der Entscheid je einen
 Gebührenansatz für die begründete und nicht begründete Ausfertigung. Der Ansatz für den nicht begründeten Entscheid ist ein Drittel tiefer.
-
 2
 
 Bei Entscheiden des Kreis- oder Kantonsgerichtes, die von Gesetzes wegen zu
@@ -588,7 +575,6 @@ Gebühren werden erhoben für:
 a) schriftlich eröffnete Verfügungen und Entscheide;
 b)	schriftliche Anträge, soweit sie nicht Beschwerden gegen eigene Entscheide betreffen;
 c) mündliche Vertretung der Anklage.
-
 2
 
 Art. 4 bis 6 und 16 dieses Erlasses werden sachgemäss angewendet.
@@ -601,30 +587,30 @@ Die Gebühren in der Erwachsenenstrafrechtspflege betragen:
 
 Ziff.
 
-Fr.
-
 1	
 Verfügung, Entscheid oder Antrag, wenn keine
-andere Gebühr festgesetzt ist  . . . . . . . . . . . . . . . . . .
+andere Gebühr festgesetzt ist  . . . . . . . . . . . . . . . . . . .
 2
-Ausstandsentscheid . . . . . . . . . . . . . . . . . . . . . . . . . .
+Ausstandsentscheid . . . . . . . . . . . . . . . . . . . . . . . . . . .
 3
-Nichtanhandnahmeverfügung  . . . . . . . . . . . . . . . .
+Nichtanhandnahmeverfügung  . . . . . . . . . . . . . . . . .
 4
-Sistierungsverfügung . . . . . . . . . . . . . . . . . . . . . . . . .
+Sistierungsverfügung . . . . . . . . . . . . . . . . . . . . . . . . . .
 5
-Einstellungsverfügung . . . . . . . . . . . . . . . . . . . . . . . .
+Einstellungsverfügung . . . . . . . . . . . . . . . . . . . . . . . . .
 6
-Strafbefehl  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Strafbefehl  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 7
-Anklage  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Anklage  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 8
-Schlussbericht  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Schlussbericht  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 33
 
 8
 
 Fassung gemäss Nachtrag.
+
+Fr.
 
 50.– bis
 300.– bis
@@ -635,34 +621,34 @@ Fassung gemäss Nachtrag.
 300.– bis
 300.– bis
 
-1000.–
-3000.–
-1000.–
-1000.–
-3000.–
-3000.–
-3000.–
-3000.–
+1 000.–
+3 000.–
+1 000.–
+1 000.–
+3 000.–
+3 000.–
+3 000.–
+3 000.–
 
 941.12
+Ziff.
+
 9
 10
 11
 
-Vertretung der Anklage vor Gericht . . . . . . . . . . . . .
+Vertretung der Anklage vor Gericht  . . . . . . . . . . . . .
 Schriftlicher Antrag im Gerichtsverfahren  . . . . . . .
 Antrag im Rechtsmittelverfahren  . . . . . . . . . . . . . .
 
 Art. 20
 1
 
-300.– bis
-300.– bis
-300.– bis
+Fr.
 
-6000.–
-1000.–
-1000.–
+300.– bis 6 000.–
+300.– bis 1 000.–
+300.– bis 1 000.–
 
 b) Jugendstrafrechts­pflege
 
@@ -670,31 +656,31 @@ Die Gebühren in der Jugendstrafrechtspflege betragen:
 
 Ziff.
 
-Fr.
-
 1	
 Verfügung, Entscheid oder Antrag, wenn keine
-andere Gebühr festgesetzt ist  . . . . . . . . . . . . . . . . . .
+andere Gebühr festgesetzt ist  . . . . . . . . . . . . . . . . . . .
 2
-Ausstandsentscheid . . . . . . . . . . . . . . . . . . . . . . . . . .
+Ausstandsentscheid . . . . . . . . . . . . . . . . . . . . . . . . . . .
 3
-Nichtanhandnahmeverfügung  . . . . . . . . . . . . . . . .
+Nichtanhandnahmeverfügung  . . . . . . . . . . . . . . . . .
 4
-Sistierungsverfügung . . . . . . . . . . . . . . . . . . . . . . . . .
+Sistierungsverfügung . . . . . . . . . . . . . . . . . . . . . . . . . .
 5
-Einstellungsverfügung . . . . . . . . . . . . . . . . . . . . . . . .
+Einstellungsverfügung . . . . . . . . . . . . . . . . . . . . . . . . .
 6
-Strafbefehl  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Strafbefehl  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 7
-Anklage oder Schlussbericht . . . . . . . . . . . . . . . . . . .
+Anklage oder Schlussbericht  . . . . . . . . . . . . . . . . . . .
 8
-Schlussbericht  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Schlussbericht  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 9
-Vertretung der Anklage vor Gericht . . . . . . . . . . . . .
+Vertretung der Anklage vor Gericht  . . . . . . . . . . . . .
 10
 Schriftlicher Antrag im Gerichtsverfahren  . . . . . . .
 11
-Antrag im Rechtsmittelverfahren . . . . . . . . . . . . . . .
+Antrag im Rechtsmittelverfahren  . . . . . . . . . . . . . . .
+
+Fr.
 
 50.– bis
 100.– bis
@@ -708,15 +694,15 @@ Antrag im Rechtsmittelverfahren . . . . . . . . . . . . . . .
 100.– bis
 100.– bis
 
-1000.–
-3000.–
-1000.–
-1000.–
-3000.–
-3000.–
-3000.–
-3000.–
-6000.–
+1 000.–
+3 000.–
+1 000.–
+1 000.–
+3 000.–
+3 000.–
+3 000.–
+3 000.–
+6 000.–
 500.–
 500.–
 
@@ -734,7 +720,6 @@ Art. 22
 Amtliche Verteidigung und Vertretung des Kindes
 
 1
-
 Die Kosten für die amtliche Verteidigung34, die unentgeltliche Verbeiständung35
 und die Vertretung des Kindes36 richten sich nach dem Anwaltsgesetz vom 11. November 199337 und der Honorarordnung für Rechtsanwälte und Rechtsagenten
 vom 22. April 1994 38.
@@ -759,12 +744,11 @@ a) Zeugen und Auskunfts­personen
 1
 
 Zeugen und Auskunftspersonen werden nach Massgabe des ausgewiesenen Verdienstausfalls oder nach Zeitaufwand entschädigt.
-
 2
 
 Bei Entschädigung nach Zeitaufwand beträgt diese:
-a) bei einem Zeitaufwand bis vier Stunden  . . . . . . . . . . . . . . . . . . . . . .
-b) bei einem Zeitaufwand über vier Stunden . . . . . . . . . . . . . . . . . . . . .
+a) bei einem Zeitaufwand bis vier Stunden  . . . . . . . . . . . . . . . . . . . . . . .
+b) bei einem Zeitaufwand über vier Stunden . . . . . . . . . . . . . . . . . . . . . .
 
 Fr.
 
@@ -775,7 +759,6 @@ Fr.
 
 Für die Entschädigung von ausgewiesenen Spesen wird die Spesenverordnung
 vom 6. Dezember 200439 sachgemäss angewendet.
-
 Art. 24
 
 b) Sach­verständige sowie Übersetzerinnen und Übersetzer
@@ -826,7 +809,6 @@ Grundsatz
 Kanzleigebühren werden erhoben, wenn die entsprechenden Leistungen nicht
 ­Bestandteil des ordentlichen Geschäftsgangs eines Verfahrens sind.
 Art. 28
-
 1
 
 Ansätze
@@ -837,48 +819,47 @@ Ziff.
 
 Fr.
 
-1	Ausfertigung, Abschrift oder Auszug von Schriftstücken, je Seite  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 			 5.–
+1	Ausfertigung, Abschrift oder Auszug von Schriftstücken, je Seite  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 			 5.–
 2
 Kopien
 21
-bis fünf Fotokopien, je Fotokopie  . . . . . . . . . . . . . . 			 1.–
+bis fünf Fotokopien, je Fotokopie  . . . . . . . . . . . . . . . 			 1.–
 22
-für jede weitere Fotokopie  . . . . . . . . . . . . . . . . . . . . 			 –.50
+für jede weitere Fotokopie  . . . . . . . . . . . . . . . . . . . . . 			 –.50
 23
-je Datenträger  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 			 30.–
+je Datenträger  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 			 30.–
 24
-Bereitstellung der Daten  . . . . . . . . . . . . . . . . . . . . . 
+Bereitstellung der Daten  . . . . . . . . . . . . . . . . . . . . . . 
 80.– je Stunde,
 
-höchstens 2000.–
-3	
-Bescheinigung der Vollstreckbarkeit und andere
-Bescheinigungen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . 			 20.–
+höchstens 2 000.–
+3	Bescheinigung der Vollstreckbarkeit und andere
+Bescheinigungen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 			 20.–
 4
 Geldverkehr und Depots für Drittpersonen
 41
-Grundgebühr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Grundgebühr  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 10.– bis
 200.–
 42
-für jede Auszahlung . . . . . . . . . . . . . . . . . . . . . . . . . . 			 6.–
+für jede Auszahlung . . . . . . . . . . . . . . . . . . . . . . . . . . . 			 6.–
 5	Einsichtgabe in Akten oder Auskunft über deren
 Inhalt an Gesuchstellerin oder Gesuchsteller ohne
-Parteistellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 50.– bis
 500.–
+Parteistellung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 6
-Mahnung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Mahnung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 10.– bis
 50.–
 7
 Genehmigung der Formulare im Mietrecht 41
 71
 Genehmigung ohne Berichtigung  . . . . . . . . . . . . . . 			 50.–
+72
 Verweigerung oder Genehmigung nach Berichtigung
 100.– bis
 300.–
-72
 Art. 29
 
 Verzugszins
@@ -887,7 +868,6 @@ Verzugszins
 
 Für Kosten nach diesem Erlass, die aufgrund eines rechtskräftigen Urteils oder
 Entscheids geschuldet sind, ist im Fall einer Betreibung ein Verzugszins von 5 Prozent geschuldet.
-
 2
 
 Der Verzugszins wird ab dem Zeitpunkt der ersten Mahnung berechnet.
@@ -909,32 +889,56 @@ Art. 112 ZPO, SR 272.
 VI. Prüfungs- und Bewilligungsgebühren für Rechts­anwältinnen und
 Rechtsanwälte, Rechtsagentinnen und Rechtsagenten sowie Notarinnen
 und Notare
-Art. 30
+Art. 30 43
 
 Prüfungsgebühr
 
 1
 
 Die Prüfungsgebühren betragen:
-a) für Rechtsanwältinnen und Rechtsanwälte  . . . . . . . . . . . . . . . . . . . .
-b) für Rechtsagentinnen und Rechtsagenten  . . . . . . . . . . . . . . . . . . . . .
-c) für Notarinnen und Notare (Beurkundungsrecht)  . . . . . . . . . . . . .
-
 Fr.
-
-2200.–
-1800.–
-800.–
-
+a) für die Anwaltsprüfung  . . . . . . . . . . . . . . . . . . . . . . . . . . 			2 200.–
+b) für die Rechtsagentenprüfung  . . . . . . . . . . . . . . . . . . . . 			1 800.–
+c) für die Prüfung über das Beurkundungsrecht  . . . . . . . 			800.–
+d)	für die Eignungsprüfung und das Gespräch zur Prüfung der beruflichen Fähigkeiten (Prüfungsgespräch)
+für Anwältinnen und Anwälte aus Mitgliedstaaten
+der Europäischen Union oder der Europäischen Frei500.– bis 1 100.–
+handelsassoziation  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2
 
-Für eine Ergänzungsprüfung wird die Hälfte des Ansatzes nach Abs. 1 dieser Bestimmung erhoben.
-
+Für eine Wiederholung des schriftlichen Teils der Anwalts- oder Rechtsagentenprüfung wird die Hälfte des Ansatzes nach Abs. 1 Bst. a und b dieser Bestimmung
+erhoben.
 3
 
-Die Gebühr ist mit der Anmeldung zur Prüfung zu entrichten. Bei Rückzug der
-Anmeldung vor der schriftlichen Prüfung werden 80 Prozent, bei Rückzug vor der
-mündlichen Prüfung 50 Prozent der Gebühr zurückerstattet.
+Die Gebühr ist mit der Anmeldung zur Prüfung zu entrichten.
+
+4
+
+Bei Rückzug der Anmeldung bis zehn Tage vor dem mündlichen Teil oder der
+Nachprüfung des schriftlichen Teils der Anwalts- oder Rechtsagentenprüfung werden 80 Prozent, bei späterem Rückzug 50 Prozent der Prüfungsgebühr zurück­
+erstattet.
+5
+
+Bei Nichtzulassung zum schriftlichen Teil der Anwalts- oder Rechtsagentenprüfung werden 50 Prozent der Prüfungsgebühr zurückerstattet.
+6
+
+Bei Rückzug der Anmeldung bis zehn Tage vor der Prüfung über das Beurkundungsrecht oder der Eignungsprüfung und des Prüfungsgesprächs für Anwältinnen und Anwälte aus Mitgliedstaaten der Europäischen Union oder der Europäischen Freihandelsassoziation werden 80 Prozent, bei späterem Rückzug 50 Prozent
+der Prüfungsgebühr zurückerstattet.
+
+7
+
+Die Gebühr für die schriftlich begründete Verfügung der Prüfungskommission
+nach Art. 19 bis Abs. 2 des Prüfungs- und Bewilligungsreglements für Rechtsanwältinnen und Rechtsanwälte sowie Rechtsagentinnen und Rechtsagenten vom 22. April 199444 beträgt Fr. 300.– bis 3 000.–.
+
+43
+44
+
+12
+
+Fassung gemäss II. Nachtrag.
+sGS 963.73.
+
+941.12
 Art. 31
 
 Bewilligungsgebühren
@@ -943,30 +947,9 @@ Bewilligungsgebühren
 
 Die Bewilligungsgebühren betragen:
 a)	für den Eintrag in das Anwaltsregister, das Notariatsregister oder die
-öffentliche Anwaltsliste  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+öffentliche Anwaltsliste  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 b) für die Rechtspraktikantenbewilligung  . . . . . . . . . . . . . . . . . . . . . . .
-c) für die Disziplinarbescheinigung  . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-VII. Schlussbestimmungen
-Art. 32
-
-43
-
-Art. 33
-
-Aufhebung bisherigen Rechts
-
-1
-
-Der Gerichtskostentarif vom 19. Mai 200944 wird auf­gehoben.
-
-43
-44
-
-12
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 44–92 (sGS 941.12).
+c) für die Disziplinarbescheinigung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Fr.
 
@@ -974,7 +957,19 @@ Fr.
 100.–
 50.–
 
-941.12
+VII. Schlussbestimmungen
+Art. 32
+
+45
+
+Art. 33
+
+Aufhebung bisherigen Rechts
+
+1
+
+Der Gerichtskostentarif vom 19. Mai 200946 wird auf­gehoben.
+
 Art. 34
 1
 
@@ -984,7 +979,7 @@ Dieser Erlass wird ab 1. Januar 2011 auf alle Verfahren angewendet.
 
 2
 
-Vorbehalten bleiben Verfahren, für die bei Vollzugsbeginn dieses Erlasses übergangsrechtlich das Zivilprozessgesetz vom 20. Dezember 199045 oder das Strafprozessgesetz vom 1. Juli 199946 angewendet wird. Auf diese Verfahren wird das bisherige Recht angewendet.
+Vorbehalten bleiben Verfahren, für die bei Vollzugsbeginn dieses Erlasses übergangsrechtlich das Zivilprozessgesetz vom 20. Dezember 199047 oder das Strafprozessgesetz vom 1. Juli 199948 angewendet wird. Auf diese Verfahren wird das bisherige Recht angewendet.
 Art. 35
 1
 
@@ -994,7 +989,11 @@ Dieser Erlass wird ab 1. Januar 2011 angewendet.
 
 45
 46
+47
+48
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 44–92 (sGS 941.12).
 nGS 42–80 (sGS 961.2).
 nGS 42–31 (sGS 962.1).
 
