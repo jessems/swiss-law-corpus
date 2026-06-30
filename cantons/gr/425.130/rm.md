@@ -3,1242 +3,414 @@ jurisdiction: "GR"
 number: "425.130"
 title: "Verordnung über die Handelsmittelschule"
 lang: "rm"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/242178/rm"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/263020/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8865"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-425.130
+Ordinaziun davart la scola media commerziala \* (OSMC)
 
-Ordinaziun davart la scola media commerziala * (OSMC)
-dals 08-11-2011 (versiun dals 01-08-2023)
+dals 08-11-2011 (versiun dals 01-07-2026)
 
-sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 19 da la lescha
-davart las scolas medias en il chantun Grischun2),
+sa basond sin l'art. 45 al. 1 da la constituziun chantunala[^1] e sin l'art. 19 da la lescha davart las scolas medias en il chantun Grischun[^2],
+
 relaschada da la regenza ils 8 da november 2011
 
-1. Disposiziuns generalas
-Art. 1
-Champ d'applicaziun
-1
-Questa ordinaziun regla la promoziun da semester, las cundiziuns per far cun
-success l'attestat federal da qualificaziun da commerzianta/commerziant sco er la
-maturitad professiunala per las scolas medias commerzialas che porschan la
-maturitad professiunala da la direcziun economia e servetschs, tip economia, e che
-vegnan manadas tenor las disposiziuns dal dretg federal. *
-2
-Reglaments da scolas medias privatas che divergeschan da disposiziuns da questa
-ordinaziun basegnan l'approvaziun da la regenza.
-3
-Uschenavant che questa ordinaziun na cuntegna naginas regulaziuns expressivas,
-vegnan applitgadas confurm al senn las disposiziuns da l'ordinaziun davart il
-gimnasi3) sco er las disposiziuns federalas davart la furmaziun fundamentala
-professiunala.
-Art. 2
-Durada da la scolaziun
-1
-La scolaziun dura fin a l'acquist da l'attestat federal da qualificaziun da
-commerzianta/commerziant cun maturitad professiunala per regla 4 onns. Ella è
-dividida en ina furmaziun scolastica a temp cumplain da 3 onns ed en in praticum da
-manaschi lung dad 1 onn che sto vegnir absolvì suenter la furmaziun scolastica. *
+# 1. Disposiziuns generalas
 
-1)
-2)
-3)
+###### Art. 1 Champ d'applicaziun
 
-DG 110.100
-DG 425.000
-DG 425.050
+<sup>1</sup> Questa ordinaziun regla la promoziun da semester, las cundiziuns per far cun success l'attestat federal da qualificaziun da commerzianta/commerziant sco er la maturitad professiunala per las scolas medias commerzialas che porschan la maturitad professiunala da la direcziun economia e servetschs, tip economia, e che vegnan manadas tenor las disposiziuns dal dretg federal. \*
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>2</sup> Reglaments da scolas medias privatas che divergeschan da disposiziuns da questa ordinaziun basegnan l'approvaziun da la regenza.
 
-1
+<sup>3</sup> Uschenavant che questa ordinaziun na cuntegna naginas regulaziuns expressivas, vegnan applitgadas confurm al senn las disposiziuns da l'ordinaziun davart il gimnasi[^3] sco er las disposiziuns federalas davart la furmaziun fundamentala professiunala.
 
-425.130
-Art. 3
-Plan d'instrucziun
-1
-Instruì vegni tenor ils plans d'instrucziun ch'èn concepids tenor las directivas dal
-dretg federal ed approvads da la regenza. *
+###### Art. 2 Durada da la scolaziun
 
-2. Promoziun
-Art. 4
-Roms da promoziun
-1
-Ils roms da promoziun èn:
-1. * ils roms dal sectur da basa: emprima lingua naziunala (Deutsch, rumantsch /
-Deutsch, italiano); segunda lingua naziunala (tedesco, franzos, talian); terza
-lingua (englais); matematica;
-2. * ils roms dal sectur central: finanzas e contabilitad; economia e dretg;
-3. * ils roms dal sectur cumplementar: istorgia e politica; tecnica ed ambient;
-4. * ils roms d'instrucziun supplementars d'enconuschientschas da la professiun,
-che cumpiglian ils dus roms pratica professiunala (champs da cumpetenza
-d'agir B fin D) e cumpetenzas digitalas (champ da cumpetenza d'agir E), sco
-er sport.
-Art. 5
-Promoziun da semester
-1
-La promoziun en il proxim semester ha lieu, sche – il medem mument: *
-1. * en ils roms da maturitad professiunala instruids dal sectur da basa, dal sectur
-central e dal sectur cumplementar tenor l'artitgel 4 alinea 1 cifras 1–3:
-a)
-la media da tut las notas da promoziun importa almain 4,0;
-b)
-la differenza da las notas da promoziun insuffizientas tar la nota 4 na
-surpassa tut en tut betg la valur da 2,0; e
-c)
-betg dapli che duas notas da promoziun èn sut 4,0;
-2. * en tut ils roms da promoziun instruids tenor l'artitgel 4 alinea 1 cifras 1–4:
-a)
-la media da tut las notas da promoziun importa almain 4,0;
-b)
-la differenza da las notas da promoziun insuffizientas tar la nota 4 na
-surpassa tut en tut betg la valur da 2,0; e
-c)
-betg dapli che trais notas da promoziun èn sut 4,0.
-2
-Tgi che n'ademplescha betg questas premissas, vegn promovì provisoricamain.
-Suenter ina promoziun provisorica ston las cundiziuns da promoziun vegnir
-ademplidas en il proxim attestat. Uschiglio ston vegnir repetids ils ultims dus
-semesters.
-3
-Fin a la terminaziun da la scolaziun èsi pussaivel da repeter maximalmain ina giada
-in onn d'instrucziun. *
+<sup>1</sup> La scolaziun dura fin a l'acquist da l'attestat federal da qualificaziun da commerzianta/commerziant cun maturitad professiunala per regla 4 onns. Ella è dividida en ina furmaziun scolastica a temp cumplain da 3 onns ed en in praticum da manaschi lung dad 1 onn che sto vegnir absolvì suenter la furmaziun scolastica. \*
 
-2
+###### Art. 3 Plan d'instrucziun
 
-425.130
-3. Examen da maturitad professiunala *
-Art. 6
-Termin dals examens finals da la maturitad professiunala *
-1
-Ils examens finals da la maturitad professiunala en scrit ed a bucca han lieu avant
-las vacanzas da stad a la fin dal 3. onn da scolaziun. L'examen final a scrit en il rom
-matematica vegn absolvì in onn avant. *
-2
-Il termin dals examens finals da la maturitad professiunala fixescha l'Uffizi per la
-furmaziun media-superiura, quai resguardond las prescripziuns da la
-Confederaziun. *
-Art. 7
-Admissiun
-1
-Sch'i n'è betg avant maun ina permissiun excepziunala da l'Uffizi per la furmaziun
-media-superiura che concerna la frequentaziun da la scola, pretenda l'admissiun la
-frequentaziun d'ina scola media commerziala en il chantun Grischun durant almain
-ils 2 ultims onns avant la terminaziun da la part scolastica da la furmaziun ed almain
-ina promoziun provisorica en l'ultim semester avant ils examens finals da la
-maturitad professiunala. *
-Art. 8
-Integraziun da las scolas autas spezialisadas
-1
-Las scolas autas spezialisadas ston sa participar adequatamain a la realisaziun dals
-examens finals da la maturitad professiunala. *
-Art. 9
-Roms d'examen
-1
-Examinadas en scrit vegnan l'emprima lingua naziunala, la segunda lingua
-naziunala, la terza lingua (englais), matematica, finanzas e contabilitad sco er
-economia e dretg. La durada dals examens sa drizza tenor las disposiziuns dal dretg
-federal. *
-2
-Ils examens a bucca duran 15 minutas. Examinadas vegnan l'emprima lingua
-naziunala, la segunda lingua naziunala sco er la terza lingua (englais). *
-3
-…*
-Art. 10
-Notas da la maturitad professiunala *
-1
-Las notas da la maturitad professiunala vegnan dadas tenor las disposiziuns dal
-dretg federal. *
-1. * …
-2. * …
-1bis
-La direcziun da la scola relascha in reglament davart il lavurar en moda
-interdisciplinara. Quel cuntegna ils concepts per realisar ils moduls davart il lavurar
-en moda interdisciplinara en tut ils roms sco er davart la lavur da project
-interdisciplinara che vegn terminada cun ina preschentaziun durant il praticum da
-manaschi lung dad 1 onn. *
-3
+<sup>1</sup> Instruì vegni tenor ils plans d'instrucziun ch'èn concepids tenor las directivas dal dretg federal ed approvads da la regenza. \*
 
-425.130
-2
+# 2. Promoziun
 
-Diploms da linguas estras ch'èn renconuschids da l'uffizi federal cumpetent pon
-esser ina part da la nota da la maturitad professiunala en ils roms correspundents. La
-direcziun da scola relascha in reglament respectiv. *
-3
-La nota totala da la maturitad professiunala è la media da tut las notas che quintan,
-arrundada sin ina cifra suenter il comma. *
-Art. 11
-Certificat da notas provisoric *
-1
-Il certificat da notas provisoric vegn emess tras la scola media commerziala
-immediatamain suenter avair absolvì ils examens finals da la maturitad professiunala
-e cuntegna las notas da la maturitad professiunala, danor la nota definitiva per la
-lavur interdisciplinara. Ils diploms da linguas estras acquistads vegnan
-menziunads. *
+###### Art. 4 Roms da promoziun
 
-4. Furmaziun pratica professiunala e procedura da
-qualificaziun *
-Art. 12
-Praticum lung *
-1
-L'Uffizi per la furmaziun media-superiura relascha – suenter avair consultà las
-organisaziuns cumpetentas dal mund da lavur, l'Uffizi per la furmaziun
-professiunala sco er las direcziuns da scola – directivas concernent la concepziun dal
-praticum da manaschi lung dad 1 onn. *
-2
-Las emprendistas ed ils emprendists tschertgan sezs lur plazza da praticum. La
-scola sustegna las emprendistas ed ils emprendists a tschertgar ina plazza da
-praticum.
-3
-Durant il praticum lung vegnan las emprendistas ed ils emprendists accumpagnads
-d'ina persuna d'instrucziun da la scola, ch'è er responsabla per valitar la
-preschentaziun da la lavur da project interdisciplinara durant il praticum lung. *
-4
-Durant il praticum lung vegnan las emprendistas ed ils emprendists preparads da la
-scola per il sectur da qualificaziun enconuschientschas da la professiun e savida
-generala da la procedura da qualificaziun. *
-Art. 13
-Valitaziun da las prestaziuns e procedura da qualificaziun *
-1
-La valitaziun da las prestaziuns e la procedura da qualificaziun han lieu tenor las
-disposiziuns dal dretg federal. *
-1. * …
-2. * …
-3. * …
-4. * …
-2
-…*
+<sup>1</sup> Ils roms da promoziun èn:
 
-4
+- 1. \* ils roms dal sectur da basa: emprima lingua naziunala (Deutsch, rumantsch / Deutsch, italiano); segunda lingua naziunala (tedesco, franzos, talian); englais; matematica;
+- 2. \* ils roms dal sectur central: finanzas e contabilitad; economia e dretg;
+- 3. \* ils roms dal sectur cumplementar: istorgia e politica; tecnica ed ambient;
+- 4. \* ils roms d'instrucziun supplementars d'enconuschientschas da la professiun, che cumpiglian ils dus roms pratica professiunala (champs da cumpetenza d'agir B fin D) e cumpetenzas digitalas (champ da cumpetenza d'agir E), sco er sport.
 
-425.130
-5. Attestat federal da qualificaziun e maturitad professiunala
-Art. 14
-Attestat federal da qualificaziun
-1
-Tgi che terminescha cun success la procedura da qualificaziun che vegn valitada
-tenor las disposiziuns da la Confederaziun e ch'è necessaria per l'attestat federal da
-qualificaziun,
-survegn
-l'attestat
-federal
-da
-qualificaziun
-da
-commerzianta/commerziant. *
-2
-…*
-3
-…*
-Art. 15
-Normas da reussida per la maturitad professiunala *
-1
-La reussida da l'examen da maturitad professiunala sa drizza tenor las disposiziuns
-dal dretg federal. *
-Art. 15a *
-Cumissiuns d'examen
-1
-Directamain suenter la terminaziun dals examens finals da la maturitad
-professiunala sa raduna la cumissiun scolastica d'examen tenor l'artitgel 30 alinea 1
-da l'Ordinaziun davart il gimnasi 4) sin invitaziun da la direcziun dals examens da la
-scola media commerziala. Ella validescha las notas dals examens finals sco er las
-notas da la maturitad professiunala. *
-1bis
-Cura che la nota per la lavur da project interdisciplinara è avant maun,
-constatescha la direcziun dals examens da la scola media commerziala, sche las
-premissas per reussir l'examen da la maturitad professiunala èn ademplidas e
-communitgescha quai en scrit a las scolaras pertutgadas ed als scolars pertutgads. *
-2
-Suenter la terminaziun da la procedura da qualificaziun per l'attestat federal da
-qualificaziun eruescha la direcziun dals examens ils resultats da l'examen per las
-proceduras da qualificaziun e constatescha, sche la procedura da qualificaziun vala
-sco reussida u sco betg reussida. *
-3
-Las decisiuns da la direcziun dals examens da la scola media commerziala sco er
-da la direcziun dals examens per las proceduras da qualificaziun pon vegnir
-contestadas tar il departament entaifer 10 dis. *
-Art. 16
-Repetiziun dals examens *
-1
-Per repeter ils examens valan las disposiziuns dal dretg federal. *
-2
-…*
-Art. 17 *
+<sup>2</sup> Las notas cuntanschidas en ils roms da promoziun vegnan resguardadas en quels semesters che tals vegnan instruids. \*
 
-4)
+###### Art. 5 Promoziun da semester
 
-…
+<sup>1</sup> La promoziun en il proxim semester ha lieu, sche – il medem mument: \*
 
-DG 425.050
+- 1. \* en ils roms da maturitad professiunala instruids dal sectur da basa, dal sectur central e dal sectur cumplementar tenor l'artitgel 4 alinea 1 cifras 1–3:
+  - a) la media da tut las notas da promoziun importa almain 4,0;
+  - b) la differenza da las notas da promoziun insuffizientas tar la nota 4 na surpassa tut en tut betg la valur da 2,0; e
+  - c) betg dapli che duas notas da promoziun èn sut 4,0;
+- 2. \* en tut ils roms da promoziun instruids tenor l'artitgel 4 alinea 1 cifras 1–4:
+  - a) la media da tut las notas da promoziun importa almain 4,0;
+  - b) la differenza da las notas da promoziun insuffizientas tar la nota 4 na surpassa tut en tut betg la valur da 2,0; e
+  - c) betg dapli che trais notas da promoziun èn sut 4,0.
 
-5
+<sup>2</sup> Tgi che n'ademplescha betg questas premissas, vegn promovì ina giada provisoricamain. Tgi che n'ademplescha – suenter ina promoziun provisorica fin al cumenzament dals examens finals da la maturitad professiunala – in'ulteriura giada betg las cundiziuns da promoziun, sto repeter ils ultims dus semesters; tgi che n'ademplescha ina terza giada betg las cundiziuns da promoziun, vegn exclus da la scola media commerziala. \*
 
-425.130
-6. Disposiziuns finalas
-Art. 18
-Execuziun
-1
-L'execuziun è chaussa da l'uffizi.
-Art. 19 *
+<sup>3</sup> … \*
 
-…
+<sup>4</sup> L'ultim semester avant ils examens finals da la maturitad professiunala na datti nagina decisiun da promoziun. \*
 
-Art. 20
-Entrada en vigur, aboliziun dal dretg vertent
-1
-Questa ordinaziun entra en vigur retroactivamain per il 1. d'avust 2011 e remplazza
-l'ordinaziun davart la scola media commerziala en il chantun Grischun (OSMC) dals
-25 da zercladur 20025).
+# 3. Examen da maturitad professiunala \*
 
-5)
+###### Art. 6 Termin dals examens finals da la maturitad professiunala \*
 
-6
+<sup>1</sup> Ils examens finals da la maturitad professiunala en scrit ed a bucca han lieu avant las vacanzas da stad a la fin dal 3. onn da scolaziun. L'examen final a scrit en il rom matematica vegn absolvì in onn avant. \*
 
-CUL 2003, FUC 3090 e CUL 2004, FUC 2773
+<sup>2</sup> Il termin dals examens finals a bucca da la maturitad professiunala fixescha l'Uffizi da scolas medias e furmaziun terziara, quai resguardond las prescripziuns da la Confederaziun. \*
 
-425.130
+###### Art. 7 Admissiun
+
+<sup>1</sup> Sch'i n'è betg avant maun ina permissiun excepziunala da l'Uffizi da scolas medias e furmaziun terziara che concerna la frequentaziun da la scola, dovri per l'admissiun la frequentaziun d'ina scola media commerziala en il chantun Grischun durant almain ils 2 ultims onns avant la terminaziun da la part scolastica da la furmaziun ed almain ina promoziun provisorica il penultim semester avant ils examens finals da la maturitad professiunala. \*
+
+<sup>2</sup> Tgi che na dumogna betg l'examen da maturitad professiunala, dastga repeter ina giada l'examen da maturitad professiunala, independentamain dal fatg, sche l'instrucziun da preparaziun vegn frequentada danovamain. \*
+
+###### Art. 8 Integraziun da las scolas autas spezialisadas
+
+<sup>1</sup> Las scolas autas spezialisadas ston vegnir integradas adequatamain en la preparaziun e realisaziun dals examens finals da la maturitad professiunala. \*
+
+###### Art. 9 Roms d'examen
+
+<sup>1</sup> Examinads en scrit vegnan l'emprima lingua naziunala, la segunda lingua naziunala, englais, matematica, finanzas e contabilitad sco er economia e dretg. La durada dals examens sa drizza tenor las disposiziuns dal dretg federal. \*
+
+<sup>2</sup> Examinads a bucca vegnan l'emprima lingua naziunala, la segunda lingua naziunala sco er englais. Ils examens a bucca duran 15 minutas. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> La preparaziun e validaziun dals examens finals en scrit, ch'èn unifitgads per mintga direcziun, sco er la determinaziun dals meds auxiliars admess sa drizzan tenor las disposiziuns da l'Ordinaziun chantunala davart la maturitad professiunala[^4]. \*
+
+###### Art. 10 Notas da la maturitad professiunala \*
+
+<sup>1</sup> Las notas da la maturitad professiunala vegnan dadas tenor las disposiziuns dal dretg federal. \*
+
+- 1. \*…
+- 2. \*…
+
+<sup>1bis</sup> La direcziun da la scola relascha in reglament davart il lavurar en moda interdisciplinara, che cuntegna las disposiziuns per lavurs interdisciplinaras en ils roms da tut ils secturs d'instrucziun e per la lavur da project interdisciplinara. En spezial regla quest reglament la durada da preschentaziuns a bucca, inclusiv discussiuns fundadas, sco er la valitaziun. \*
+
+<sup>2</sup> Diploms da linguas estras pon esser in element da la nota da la maturitad professiunala en ils roms correspundents tenor las disposiziuns da l'Ordinaziun chantunala davart la maturitad professiunala[^5]. La direcziun da la scola regla ils detagls. \*
+
+<sup>3</sup> … \*
+
+###### Art. 11 Certificat da notas provisoric \*
+
+<sup>1</sup> Il certificat da notas provisoric vegn emess tras la scola media commerziala immediatamain suenter avair absolvì ils examens finals da la maturitad professiunala e cuntegna las notas da la maturitad professiunala. Ils diploms da linguas estras acquistads vegnan menziunads. \*
+
+# 4. Furmaziun pratica professiunala e procedura da qualificaziun \*
+
+###### Art. 12 Praticum lung \*
+
+<sup>1</sup> L'Uffizi da scolas medias e furmaziun terziara relascha – suenter avair consultà las organisaziuns cumpetentas dal mund da lavur, l'Uffizi per la furmaziun professiunala sco er las direcziuns da scola – directivas concernent la concepziun dal praticum da manaschi lung dad 1 onn. \*
+
+<sup>2</sup> Las emprendistas ed ils emprendists tschertgan sezs lur plazza da praticum. La scola sustegna las emprendistas ed ils emprendists a tschertgar ina plazza da praticum.
+
+<sup>3</sup> Durant il praticum lung vegnan las emprendistas ed ils emprendists accumpagnads d'ina persuna d'instrucziun da la scola. \*
+
+<sup>4</sup> Durant il praticum lung vegnan las emprendistas ed ils emprendists preparads da la scola per il sectur da qualificaziun enconuschientschas da la professiun e savida generala da la procedura da qualificaziun. \*
+
+###### Art. 13 Valitaziun da las prestaziuns e procedura da qualificaziun \*
+
+<sup>1</sup> La valitaziun da las prestaziuns e la procedura da qualificaziun han lieu tenor las disposiziuns dal dretg federal. \*
+
+- 1. \*…
+- 2. \*…
+- 3. \*…
+- 4. \*…
+
+<sup>2</sup> … \*
+
+# 5. Attestat federal da qualificaziun e maturitad professiunala
+
+###### Art. 14 Attestat federal da qualificaziun
+
+<sup>1</sup> Tgi che terminescha cun success la procedura da qualificaziun che vegn valitada tenor las disposiziuns da la Confederaziun e ch'è necessaria per l'attestat federal da qualificaziun, survegn l'attestat federal da qualificaziun da commerzianta/commerziant. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+###### Art. 15 Normas da reussida per la maturitad professiunala \*
+
+<sup>1</sup> La reussida da l'examen da maturitad professiunala sa drizza tenor las disposiziuns dal dretg federal. \*
+
+###### Art. 15a \* Cumissiuns d'examen
+
+<sup>1</sup> Directamain suenter la terminaziun dals examens finals da la maturitad professiunala sa raduna la cumissiun scolastica d'examen tenor l'artitgel 30 alinea 1 da l'Ordinaziun davart il gimnasi[^6] sin invitaziun da la direcziun dals examens da la scola media commerziala. Ella validescha las notas dals examens finals sco er las notas da la maturitad professiunala. \*
+
+<sup>1bis</sup> La direcziun dals examens da la scola media commerziala constatescha, sche las premissas per reussir l'examen da la maturitad professiunala èn ademplidas e communitgescha quai en scrit a las scolaras pertutgadas ed als scolars pertutgads. \*
+
+<sup>2</sup> Suenter la terminaziun da la procedura da qualificaziun per l'attestat federal da qualificaziun eruescha la direcziun dals examens ils resultats da l'examen per las proceduras da qualificaziun e constatescha, sche la procedura da qualificaziun vala sco reussida u sco betg reussida. \*
+
+<sup>3</sup> Las decisiuns da la direcziun dals examens da la scola media commerziala sco er da la direcziun dals examens per las proceduras da qualificaziun pon vegnir contestadas tar il departament entaifer 10 dis. \*
+
+###### Art. 16 Repetiziun dals examens \*
+
+<sup>1</sup> Per repeter ils examens valan las disposiziuns dal dretg federal. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Sco preparaziun per la repetiziun dals examens finals da la maturitad professiunala èsi pussaivel da repeter ina giada l'ultim onn d'instrucziun da la furmaziun scolastica en quels roms, en ils quals la nota finala era stada insuffizienta tar l'emprima emprova. Las cundiziuns da promoziun èn suspendidas durant la repetiziun da l'onn d'instrucziun. \*
+
+###### Art. 17 \*…
+
+# 6. Disposiziuns finalas
+
+###### Art. 18 Execuziun
+
+<sup>1</sup> L'execuziun è chaussa da l'uffizi.
+
+###### Art. 19 \*…
+
+###### Art. 20 Entrada en vigur, aboliziun dal dretg vertent
+
+<sup>1</sup> Questa ordinaziun entra en vigur retroactivamain per il 1. d'avust 2011 e remplazza l'ordinaziun davart la scola media commerziala en il chantun Grischun (OSMC) dals 25 da zercladur 2002[^7].
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-08-11-2011
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-05-07-2016
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-25-06-2019
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
 
-Entrada en vigur
-01-08-2011
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-
-Element
-relasch
-titel dal relasch
-Art. 1 al. 1
-Art. 3 al. 1
-Art. 4 al. 1, 1.
-Art. 4 al. 1, 2.
-Art. 4 al. 1, 3.
-Art. 4 al. 1, 4.
-Art. 5 al. 1
-Art. 5 al. 3
-Art. 6 al. 2
-Art. 7 al. 1
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 3
-Art. 10
-Art. 10 al. 1
-Art. 10 al. 1, 1.
-Art. 10 al. 1, 2.
-Art. 10 al. 2
-Art. 10 al. 3
-Art. 11
-Art. 11 al. 1
-Art. 13 al. 1
-Art. 13 al. 1, 1.
-Art. 13 al. 1, 2.
-Art. 13 al. 1, 3.
-Art. 13 al. 1, 4.
-Art. 14 al. 1
-Art. 14 al. 2
-Art. 14 al. 3
-Art. 15
-Art. 15 al. 1
-Art. 15a
-Art. 16
-Art. 16 al. 1
-Art. 16 al. 2
-Art. 19 al. 1
-Art. 4 al. 1, 3.
-Art. 5 al. 1
-Art. 5 al. 1, 1.
-Art. 5 al. 1, 2.
-Art. 7 al. 1
-Art. 10 al. 1bis
-Art. 11 al. 1
-Art. 12 al. 3
-Art. 13 al. 2
-Art. 14 al. 1
-Art. 15a al. 1
-Art. 15a al. 1bis
-Art. 15a al. 2
-Art. 15a al. 3
-Art. 17 al. 1
-Art. 17 al. 2
-Art. 19
-Art. 1 al. 1
-Art. 2 al. 1
-Art. 4 al. 1, 1.
-Art. 4 al. 1, 4.
-Titel 3.
-Art. 6
-
-Modificaziun
-emprima versiun
-midada
-midada
-midada
-midada
-midada
-midada
-integraziun
-midada
-integraziun
-midada
-midada
-midada
-midada
-aboliziun
-midada dal titel
-midada
-aboliziun
-aboliziun
-midada
-integraziun
-midada dal titel
-midada
-midada
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-midada
-integraziun
-integraziun
-midada dal titel
-midada
-integraziun
-midada dal titel
-midada
-aboliziun
-midada
-midada
-midada
-integraziun
-integraziun
-midada
-integraziun
-midada
-midada
-aboliziun
-midada
-midada
-integraziun
-midada
-midada
-midada
-midada
-aboliziun
-midada
-midada
-midada
-midada
-midada
-midada dal titel
-
-Publicaziun en la CUL
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2016-016
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2019-009
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-
-7
-
-425.130
-Conclus
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-04-07-2023
-
-8
-
-Entrada en vigur
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-
-Element
-Art. 6 al. 1
-Art. 6 al. 2
-Art. 7 al. 1
-Art. 8 al. 1
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 10
-Art. 10 al. 1
-Art. 10 al. 1bis
-Art. 10 al. 2
-Art. 10 al. 3
-Art. 11 al. 1
-Titel 4.
-Art. 12
-Art. 12 al. 1
-Art. 12 al. 3
-Art. 12 al. 4
-Art. 13
-Art. 13 al. 1
-Art. 14 al. 1
-Art. 14 al. 2
-Art. 14 al. 3
-Art. 15a al. 1
-Art. 15a al. 1bis
-Art. 15a al. 2
-Art. 15a al. 3
-Art. 17
-Art. 4 al. 1, 4.
-
-Modificaziun
-midada
-midada
-midada
-midada
-midada
-midada
-midada dal titel
-midada
-midada
-midada
-midada
-midada
-midada
-midada dal titel
-midada
-midada
-integraziun
-midada dal titel
-midada
-midada
-aboliziun
-aboliziun
-midada
-midada
-midada
-midada
-aboliziun
-midada
-
-Publicaziun en la CUL
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-020
-2023-023
-
-425.130
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 08-11-2011 | 01-08-2011 | relasch | emprima versiun | - |
+| 05-07-2016 | 01-08-2016 | titel dal relasch | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 1 al. 1 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 3 al. 1 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 4 al. 1, 1. | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 4 al. 1, 2. | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 4 al. 1, 3. | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 4 al. 1, 4. | integraziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 5 al. 1 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 5 al. 3 | integraziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 6 al. 2 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 7 al. 1 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 9 al. 1 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 9 al. 2 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 9 al. 3 | aboliziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 10 | midada dal titel | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 10 al. 1 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 10 al. 1, 1. | aboliziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 10 al. 1, 2. | aboliziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 10 al. 2 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 10 al. 3 | integraziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 11 | midada dal titel | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 11 al. 1 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 13 al. 1 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 13 al. 1, 1. | aboliziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 13 al. 1, 2. | aboliziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 13 al. 1, 3. | aboliziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 13 al. 1, 4. | aboliziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 14 al. 1 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 14 al. 2 | integraziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 14 al. 3 | integraziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 15 | midada dal titel | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 15 al. 1 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 15a | integraziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 16 | midada dal titel | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 16 al. 1 | midada | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 16 al. 2 | aboliziun | 2016-016 |
+| 05-07-2016 | 01-08-2016 | Art. 19 al. 1 | midada | 2016-016 |
+| 25-06-2019 | 01-08-2019 | Art. 4 al. 1, 3. | midada | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 5 al. 1 | midada | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 5 al. 1, 1. | integraziun | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 5 al. 1, 2. | integraziun | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 7 al. 1 | midada | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 10 al. 1<sup>bis</sup> | integraziun | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 11 al. 1 | midada | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 12 al. 3 | midada | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 13 al. 2 | aboliziun | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 14 al. 1 | midada | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 15a al. 1 | midada | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 15a al. 1<sup>bis</sup> | integraziun | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 15a al. 2 | midada | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 15a al. 3 | midada | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 17 al. 1 | midada | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 17 al. 2 | midada | 2019-009 |
+| 25-06-2019 | 01-08-2019 | Art. 19 | aboliziun | 2019-009 |
+| 06-06-2023 | 01-08-2023 | Art. 1 al. 1 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 2 al. 1 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 4 al. 1, 1. | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 4 al. 1, 4. | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Titel 3. | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 6 | midada dal titel | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 6 al. 1 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 6 al. 2 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 7 al. 1 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 8 al. 1 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 9 al. 1 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 9 al. 2 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 10 | midada dal titel | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 10 al. 1 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 10 al. 1<sup>bis</sup> | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 10 al. 2 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 10 al. 3 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 11 al. 1 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Titel 4. | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 12 | midada dal titel | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 12 al. 1 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 12 al. 3 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 12 al. 4 | integraziun | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 13 | midada dal titel | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 13 al. 1 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 14 al. 1 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 14 al. 2 | aboliziun | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 14 al. 3 | aboliziun | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 15a al. 1 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 15a al. 1<sup>bis</sup> | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 15a al. 2 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 15a al. 3 | midada | 2023-020 |
+| 06-06-2023 | 01-08-2023 | Art. 17 | aboliziun | 2023-020 |
+| 04-07-2023 | 01-08-2023 | Art. 4 al. 1, 4. | midada | 2023-023 |
+| 23-06-2026 | 01-07-2026 | Art. 4 al. 1, 1. | midada | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 4 al. 2 | integraziun | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 5 al. 2 | midada | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 5 al. 3 | aboliziun | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 5 al. 4 | integraziun | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 6 al. 2 | midada | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 7 al. 1 | midada | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 7 al. 2 | integraziun | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 8 al. 1 | midada | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 9 al. 1 | midada | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 9 al. 2 | midada | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 9 al. 4 | integraziun | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 10 al. 1<sup>bis</sup> | midada | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 10 al. 2 | midada | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 10 al. 3 | aboliziun | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 11 al. 1 | midada | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 12 al. 3 | midada | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 15a al. 1<sup>bis</sup> | midada | 2026-015 |
+| 23-06-2026 | 01-07-2026 | Art. 16 al. 3 | integraziun | 2026-015 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-titel dal relasch
-Art. 1 al. 1
-Art. 1 al. 1
-Art. 2 al. 1
-Art. 3 al. 1
-Art. 4 al. 1, 1.
-Art. 4 al. 1, 1.
-Art. 4 al. 1, 2.
-Art. 4 al. 1, 3.
-Art. 4 al. 1, 3.
-Art. 4 al. 1, 4.
-Art. 4 al. 1, 4.
-Art. 4 al. 1, 4.
-Art. 5 al. 1
-Art. 5 al. 1
-Art. 5 al. 1, 1.
-Art. 5 al. 1, 2.
-Art. 5 al. 3
-Titel 3.
-Art. 6
-Art. 6 al. 1
-Art. 6 al. 2
-Art. 6 al. 2
-Art. 7 al. 1
-Art. 7 al. 1
-Art. 7 al. 1
-Art. 8 al. 1
-Art. 9 al. 1
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 2
-Art. 9 al. 3
-Art. 10
-Art. 10
-Art. 10 al. 1
-Art. 10 al. 1
-Art. 10 al. 1, 1.
-Art. 10 al. 1, 2.
-Art. 10 al. 1bis
-Art. 10 al. 1bis
-Art. 10 al. 2
-Art. 10 al. 2
-Art. 10 al. 3
-Art. 10 al. 3
-Art. 11
-Art. 11 al. 1
-Art. 11 al. 1
-Art. 11 al. 1
-Titel 4.
-Art. 12
-Art. 12 al. 1
-Art. 12 al. 3
-Art. 12 al. 3
-Art. 12 al. 4
-Art. 13
-Art. 13 al. 1
-Art. 13 al. 1
-Art. 13 al. 1, 1.
-Art. 13 al. 1, 2.
-Art. 13 al. 1, 3.
 
-Conclus
-08-11-2011
-05-07-2016
-05-07-2016
-06-06-2023
-06-06-2023
-05-07-2016
-05-07-2016
-06-06-2023
-05-07-2016
-05-07-2016
-25-06-2019
-05-07-2016
-06-06-2023
-04-07-2023
-05-07-2016
-25-06-2019
-25-06-2019
-25-06-2019
-05-07-2016
-06-06-2023
-06-06-2023
-06-06-2023
-05-07-2016
-06-06-2023
-05-07-2016
-25-06-2019
-06-06-2023
-06-06-2023
-05-07-2016
-06-06-2023
-05-07-2016
-06-06-2023
-05-07-2016
-05-07-2016
-06-06-2023
-05-07-2016
-06-06-2023
-05-07-2016
-05-07-2016
-25-06-2019
-06-06-2023
-05-07-2016
-06-06-2023
-05-07-2016
-06-06-2023
-05-07-2016
-05-07-2016
-25-06-2019
-06-06-2023
-06-06-2023
-06-06-2023
-06-06-2023
-25-06-2019
-06-06-2023
-06-06-2023
-06-06-2023
-05-07-2016
-06-06-2023
-05-07-2016
-05-07-2016
-05-07-2016
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 08-11-2011 | 01-08-2011 | emprima versiun | - |
+| titel dal relasch | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 1 al. 1 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 1 al. 1 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 2 al. 1 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 3 al. 1 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 4 al. 1, 1. | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 4 al. 1, 1. | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 4 al. 1, 1. | 23-06-2026 | 01-07-2026 | midada | 2026-015 |
+| Art. 4 al. 1, 2. | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 4 al. 1, 3. | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 4 al. 1, 3. | 25-06-2019 | 01-08-2019 | midada | 2019-009 |
+| Art. 4 al. 1, 4. | 05-07-2016 | 01-08-2016 | integraziun | 2016-016 |
+| Art. 4 al. 1, 4. | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 4 al. 1, 4. | 04-07-2023 | 01-08-2023 | midada | 2023-023 |
+| Art. 4 al. 2 | 23-06-2026 | 01-07-2026 | integraziun | 2026-015 |
+| Art. 5 al. 1 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 5 al. 1 | 25-06-2019 | 01-08-2019 | midada | 2019-009 |
+| Art. 5 al. 1, 1. | 25-06-2019 | 01-08-2019 | integraziun | 2019-009 |
+| Art. 5 al. 1, 2. | 25-06-2019 | 01-08-2019 | integraziun | 2019-009 |
+| Art. 5 al. 2 | 23-06-2026 | 01-07-2026 | midada | 2026-015 |
+| Art. 5 al. 3 | 05-07-2016 | 01-08-2016 | integraziun | 2016-016 |
+| Art. 5 al. 3 | 23-06-2026 | 01-07-2026 | aboliziun | 2026-015 |
+| Art. 5 al. 4 | 23-06-2026 | 01-07-2026 | integraziun | 2026-015 |
+| Titel 3. | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 6 | 06-06-2023 | 01-08-2023 | midada dal titel | 2023-020 |
+| Art. 6 al. 1 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 6 al. 2 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 6 al. 2 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 6 al. 2 | 23-06-2026 | 01-07-2026 | midada | 2026-015 |
+| Art. 7 al. 1 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 7 al. 1 | 25-06-2019 | 01-08-2019 | midada | 2019-009 |
+| Art. 7 al. 1 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 7 al. 1 | 23-06-2026 | 01-07-2026 | midada | 2026-015 |
+| Art. 7 al. 2 | 23-06-2026 | 01-07-2026 | integraziun | 2026-015 |
+| Art. 8 al. 1 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 8 al. 1 | 23-06-2026 | 01-07-2026 | midada | 2026-015 |
+| Art. 9 al. 1 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 9 al. 1 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 9 al. 1 | 23-06-2026 | 01-07-2026 | midada | 2026-015 |
+| Art. 9 al. 2 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 9 al. 2 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 9 al. 2 | 23-06-2026 | 01-07-2026 | midada | 2026-015 |
+| Art. 9 al. 3 | 05-07-2016 | 01-08-2016 | aboliziun | 2016-016 |
+| Art. 9 al. 4 | 23-06-2026 | 01-07-2026 | integraziun | 2026-015 |
+| Art. 10 | 05-07-2016 | 01-08-2016 | midada dal titel | 2016-016 |
+| Art. 10 | 06-06-2023 | 01-08-2023 | midada dal titel | 2023-020 |
+| Art. 10 al. 1 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 10 al. 1 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 10 al. 1, 1. | 05-07-2016 | 01-08-2016 | aboliziun | 2016-016 |
+| Art. 10 al. 1, 2. | 05-07-2016 | 01-08-2016 | aboliziun | 2016-016 |
+| Art. 10 al. 1<sup>bis</sup> | 25-06-2019 | 01-08-2019 | integraziun | 2019-009 |
+| Art. 10 al. 1<sup>bis</sup> | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 10 al. 1<sup>bis</sup> | 23-06-2026 | 01-07-2026 | midada | 2026-015 |
+| Art. 10 al. 2 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 10 al. 2 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 10 al. 2 | 23-06-2026 | 01-07-2026 | midada | 2026-015 |
+| Art. 10 al. 3 | 05-07-2016 | 01-08-2016 | integraziun | 2016-016 |
+| Art. 10 al. 3 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 10 al. 3 | 23-06-2026 | 01-07-2026 | aboliziun | 2026-015 |
+| Art. 11 | 05-07-2016 | 01-08-2016 | midada dal titel | 2016-016 |
+| Art. 11 al. 1 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 11 al. 1 | 25-06-2019 | 01-08-2019 | midada | 2019-009 |
+| Art. 11 al. 1 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 11 al. 1 | 23-06-2026 | 01-07-2026 | midada | 2026-015 |
+| Titel 4. | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 12 | 06-06-2023 | 01-08-2023 | midada dal titel | 2023-020 |
+| Art. 12 al. 1 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 12 al. 3 | 25-06-2019 | 01-08-2019 | midada | 2019-009 |
+| Art. 12 al. 3 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 12 al. 3 | 23-06-2026 | 01-07-2026 | midada | 2026-015 |
+| Art. 12 al. 4 | 06-06-2023 | 01-08-2023 | integraziun | 2023-020 |
+| Art. 13 | 06-06-2023 | 01-08-2023 | midada dal titel | 2023-020 |
+| Art. 13 al. 1 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 13 al. 1 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 13 al. 1, 1. | 05-07-2016 | 01-08-2016 | aboliziun | 2016-016 |
+| Art. 13 al. 1, 2. | 05-07-2016 | 01-08-2016 | aboliziun | 2016-016 |
+| Art. 13 al. 1, 3. | 05-07-2016 | 01-08-2016 | aboliziun | 2016-016 |
+| Art. 13 al. 1, 4. | 05-07-2016 | 01-08-2016 | aboliziun | 2016-016 |
+| Art. 13 al. 2 | 25-06-2019 | 01-08-2019 | aboliziun | 2019-009 |
+| Art. 14 al. 1 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 14 al. 1 | 25-06-2019 | 01-08-2019 | midada | 2019-009 |
+| Art. 14 al. 1 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 14 al. 2 | 05-07-2016 | 01-08-2016 | integraziun | 2016-016 |
+| Art. 14 al. 2 | 06-06-2023 | 01-08-2023 | aboliziun | 2023-020 |
+| Art. 14 al. 3 | 05-07-2016 | 01-08-2016 | integraziun | 2016-016 |
+| Art. 14 al. 3 | 06-06-2023 | 01-08-2023 | aboliziun | 2023-020 |
+| Art. 15 | 05-07-2016 | 01-08-2016 | midada dal titel | 2016-016 |
+| Art. 15 al. 1 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 15a | 05-07-2016 | 01-08-2016 | integraziun | 2016-016 |
+| Art. 15a al. 1 | 25-06-2019 | 01-08-2019 | midada | 2019-009 |
+| Art. 15a al. 1 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 15a al. 1<sup>bis</sup> | 25-06-2019 | 01-08-2019 | integraziun | 2019-009 |
+| Art. 15a al. 1<sup>bis</sup> | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 15a al. 1<sup>bis</sup> | 23-06-2026 | 01-07-2026 | midada | 2026-015 |
+| Art. 15a al. 2 | 25-06-2019 | 01-08-2019 | midada | 2019-009 |
+| Art. 15a al. 2 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 15a al. 3 | 25-06-2019 | 01-08-2019 | midada | 2019-009 |
+| Art. 15a al. 3 | 06-06-2023 | 01-08-2023 | midada | 2023-020 |
+| Art. 16 | 05-07-2016 | 01-08-2016 | midada dal titel | 2016-016 |
+| Art. 16 al. 1 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
+| Art. 16 al. 2 | 05-07-2016 | 01-08-2016 | aboliziun | 2016-016 |
+| Art. 16 al. 3 | 23-06-2026 | 01-07-2026 | integraziun | 2026-015 |
+| Art. 17 | 06-06-2023 | 01-08-2023 | aboliziun | 2023-020 |
+| Art. 17 al. 1 | 25-06-2019 | 01-08-2019 | midada | 2019-009 |
+| Art. 17 al. 2 | 25-06-2019 | 01-08-2019 | midada | 2019-009 |
+| Art. 19 | 25-06-2019 | 01-08-2019 | aboliziun | 2019-009 |
+| Art. 19 al. 1 | 05-07-2016 | 01-08-2016 | midada | 2016-016 |
 
-Entrada en vigur
-01-08-2011
-01-08-2016
-01-08-2016
-01-08-2023
-01-08-2023
-01-08-2016
-01-08-2016
-01-08-2023
-01-08-2016
-01-08-2016
-01-08-2019
-01-08-2016
-01-08-2023
-01-08-2023
-01-08-2016
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2016
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2016
-01-08-2023
-01-08-2016
-01-08-2019
-01-08-2023
-01-08-2023
-01-08-2016
-01-08-2023
-01-08-2016
-01-08-2023
-01-08-2016
-01-08-2016
-01-08-2023
-01-08-2016
-01-08-2023
-01-08-2016
-01-08-2016
-01-08-2019
-01-08-2023
-01-08-2016
-01-08-2023
-01-08-2016
-01-08-2023
-01-08-2016
-01-08-2016
-01-08-2019
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2019
-01-08-2023
-01-08-2023
-01-08-2023
-01-08-2016
-01-08-2023
-01-08-2016
-01-08-2016
-01-08-2016
-
-Modificaziun
-emprima versiun
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-integraziun
-midada
-midada
-midada
-midada
-integraziun
-integraziun
-integraziun
-midada
-midada dal titel
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-aboliziun
-midada dal titel
-midada dal titel
-midada
-midada
-aboliziun
-aboliziun
-integraziun
-midada
-midada
-midada
-integraziun
-midada
-midada dal titel
-midada
-midada
-midada
-midada
-midada dal titel
-midada
-midada
-midada
-integraziun
-midada dal titel
-midada
-midada
-aboliziun
-aboliziun
-aboliziun
-
-Publicaziun en la CUL
-2016-016
-2016-016
-2023-020
-2023-020
-2016-016
-2016-016
-2023-020
-2016-016
-2016-016
-2019-009
-2016-016
-2023-020
-2023-023
-2016-016
-2019-009
-2019-009
-2019-009
-2016-016
-2023-020
-2023-020
-2023-020
-2016-016
-2023-020
-2016-016
-2019-009
-2023-020
-2023-020
-2016-016
-2023-020
-2016-016
-2023-020
-2016-016
-2016-016
-2023-020
-2016-016
-2023-020
-2016-016
-2016-016
-2019-009
-2023-020
-2016-016
-2023-020
-2016-016
-2023-020
-2016-016
-2016-016
-2019-009
-2023-020
-2023-020
-2023-020
-2023-020
-2019-009
-2023-020
-2023-020
-2023-020
-2016-016
-2023-020
-2016-016
-2016-016
-2016-016
-
-9
-
-425.130
-Element
-Art. 13 al. 1, 4.
-Art. 13 al. 2
-Art. 14 al. 1
-Art. 14 al. 1
-Art. 14 al. 1
-Art. 14 al. 2
-Art. 14 al. 2
-Art. 14 al. 3
-Art. 14 al. 3
-Art. 15
-Art. 15 al. 1
-Art. 15a
-Art. 15a al. 1
-Art. 15a al. 1
-Art. 15a al. 1bis
-Art. 15a al. 1bis
-Art. 15a al. 2
-Art. 15a al. 2
-Art. 15a al. 3
-Art. 15a al. 3
-Art. 16
-Art. 16 al. 1
-Art. 16 al. 2
-Art. 17
-Art. 17 al. 1
-Art. 17 al. 2
-Art. 19
-Art. 19 al. 1
-
-10
-
-Conclus
-05-07-2016
-25-06-2019
-05-07-2016
-25-06-2019
-06-06-2023
-05-07-2016
-06-06-2023
-05-07-2016
-06-06-2023
-05-07-2016
-05-07-2016
-05-07-2016
-25-06-2019
-06-06-2023
-25-06-2019
-06-06-2023
-25-06-2019
-06-06-2023
-25-06-2019
-06-06-2023
-05-07-2016
-05-07-2016
-05-07-2016
-06-06-2023
-25-06-2019
-25-06-2019
-25-06-2019
-05-07-2016
-
-Entrada en vigur
-01-08-2016
-01-08-2019
-01-08-2016
-01-08-2019
-01-08-2023
-01-08-2016
-01-08-2023
-01-08-2016
-01-08-2023
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2019
-01-08-2023
-01-08-2019
-01-08-2023
-01-08-2019
-01-08-2023
-01-08-2019
-01-08-2023
-01-08-2016
-01-08-2016
-01-08-2016
-01-08-2023
-01-08-2019
-01-08-2019
-01-08-2019
-01-08-2016
-
-Modificaziun
-aboliziun
-aboliziun
-midada
-midada
-midada
-integraziun
-aboliziun
-integraziun
-aboliziun
-midada dal titel
-midada
-integraziun
-midada
-midada
-integraziun
-midada
-midada
-midada
-midada
-midada
-midada dal titel
-midada
-aboliziun
-aboliziun
-midada
-midada
-aboliziun
-midada
-
-Publicaziun en la CUL
-2016-016
-2019-009
-2016-016
-2019-009
-2023-020
-2016-016
-2023-020
-2016-016
-2023-020
-2016-016
-2016-016
-2016-016
-2019-009
-2023-020
-2019-009
-2023-020
-2019-009
-2023-020
-2019-009
-2023-020
-2016-016
-2016-016
-2016-016
-2023-020
-2019-009
-2019-009
-2019-009
-2016-016
+[^1]: DG 110.100
+[^2]: DG 425.000
+[^3]: DG 425.050
+[^4]: DG 430.400
+[^5]: DG 430.400
+[^6]: DG 425.050
+[^7]: CUL 2003, FUC 3090 e CUL 2004, FUC 2773
