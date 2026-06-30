@@ -4,7 +4,7 @@ number: "575.111"
 title: "Verordnung über das Bestattungs- und Friedhofwesen"
 lang: "de"
 version: "2026-07-01"
-source: "https://www.lexfind.ch/tolv/260958/de"
+source: "https://www.lexfind.ch/tolv/265197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17346"
 format: "pdf"
 ---
@@ -77,7 +77,7 @@ Reglemente
 Die Stimmberechtigten der Gemeinde erlassen ein Friedhofreglement, bezeichnen darin die öffentlichen Friedhöfe und regeln damit insbesondere:
 a) Einrichtung und Betrieb einer allfälligen Aufbahrungsstelle;
 b) Gestaltung und Benützung der öffentlichen Friedhöfe;
-Grundzüge der Gebührenregelung.
+c) Grundzüge der Gebührenregelung.
 2
 Der Gemeinderat regelt den Vollzug, insbesondere:
 a) Bestellung einer allfälligen Friedhofkommission, mit der Befugnis, dem
@@ -252,6 +252,7 @@ IV. Graböffnungen
 
 Grabesruhe
 
+1
 Die Grabesruhe beträgt bei Erdbestattung zwanzig Jahre, bei Urnenbestattung
 zehn Jahre.
 2
@@ -260,7 +261,6 @@ Grabesruhe im Einzelfall verkürzen.
 3
 Wird ein Grab nach Ablauf der Sperrfrist geöffnet und ist die Leiche nicht
 vollständig verwest, so erfolgt in der Regel eine Wiederbeisetzung.
-1
 
 4
 
@@ -358,6 +358,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 1990 in Kraft. 17 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 1
+
 GS 18-16 und Änderungen vom 15. Dezember 1998 (GS 19-350), vom 12. November 2003
 (Zivilstandsverordnung, GS 20-438); vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22131u), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und
 vom 14. April 2026 (GS 28-3).
