@@ -4,8 +4,8 @@ sr: "510.518.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/854_854_854"
 title: "Verordnung vom 2. Mai 1990 über den Schutz militärischer Anlagen (Anlageschutzverordnung)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/854_854_854/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1990-854_854_854-20240101-de-xml-4.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/854_854_854/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1990-854_854_854-20260701-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über den Schutz militärischer Anlagen
 
 (Anlageschutzverordnung)
 
-vom 2. Mai 1990 (Stand am 1. Januar 2024)
+vom 2. Mai 1990 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -58,20 +58,20 @@ Militärische Anlagen im Sinne des Gesetzes sind:
 Es werden die folgenden Schutzzonen mit den dazugehörenden Schutzmassnahmen unterschieden:
 
 - a. *Schutzzone 1*
-- [tab]
+-
   Anlagen, Anlagenteile und Areale, die in der Regel von aussen her wahrnehmbar und teilweise frei zugänglich sind. Die verwaltende Stelle kann folgende Massnahmen anordnen:
   - 1. Umzäunung/Gebäudehärtung;
   - 2. Überwachung;
   - 3. Schutz vor Sabotage.
 - b. *Schutzzone 2*
-- [tab]
+-
   Anlagen und Anlagenteile, die in der Regel von aussen her nicht wahrnehmbar sind, von Unbefugten nicht betreten werden können und deren Zerstörung oder Beschädigung den Betrieb und/oder den Zweck der Anlage selbst oder anderer Anlagen bzw. Teilen davon oder die Auftragserfüllung von Teilen der Armee gefährdet. Die verwaltende Stelle hat folgende Massnahmen anzuordnen:
   - 1. spezielle Bezeichnung von Anlagen und Anlagenteilen mit Zugang über Zutrittskontrolle und Kontrollführung über alle Zutritte;
   - 2. Zutritt nur nach Identifizierung und mit Zutrittsbewilligung;
   - 3. Schutz vor Sabotage;
   - 4. Überwachung oder Bewachung als Regelfall.
 - c. *Schutzzone 3*
-- [tab]
+-
   Anlagen und Anlagenteile, die von aussen her nicht wahrnehmbar sind und deren Zerstörung oder Beschädigung die Auftragserfüllung des Bundesrates, der Armee oder wesentlicher Teile davon nachhaltig gefährdet. Die verwaltende Stelle hat folgende Massnahmen anzuordnen:
   - 1. spezielle Bezeichnung von Anlagen oder Anlagenteilen in der Schutzzone 2 mit zusätzlichen Schutzmassnahmen;
   - 2. Kontrollführung über alle Zutritte;
@@ -127,7 +127,7 @@ Der Waffengebrauch richtet sich nach der Verordnung vom 26. Oktober 1994[^9] üb
 
 ###### Art. 8 Amtliche Vermessung von Anlagen
 
-<sup>1</sup> Die amtliche Vermessung erfasst die allgemein wahrnehmbaren militärischen Anlagen oder Anlagenteile. Als Grundeigentümerin oder Baurechtsnehmerin ist die Schweizerische Eidgenossenschaft aufzuführen. Nicht wahrnehmbare Anlagen oder Anlagenteile dürfen in den Bestandteilen der amtlichen Vermessung weder erfasst noch dargestellt werden.[^10]
+<sup>1</sup> Die amtliche Vermessung erfasst die allgemein wahrnehmbaren militärischen Anlagen oder Anlagenteile. Als Grundeigentümerin oder Baurechtsnehmerin ist die Schweizerische Eidgenossenschaft aufzuführen. Nicht wahrnehmbare Anlagen oder Anlagenteile dürfen in den Bestandteilen der amtlichen Vermessung und in weiteren Geobasisdatensätzen des Bundesrechts der Zugangsberechtigungsstufen A oder B weder erfasst noch dargestellt werden.[^10]
 
 <sup>2</sup> Angaben über den Zweck militärischer Anlagen dürfen weder erfasst noch weitergegeben werden.
 
@@ -190,9 +190,9 @@ Der Chef der Armee erlässt Weisungen zum Schutz der militärischen Anlagen und 
 [^7]: Ausdruck gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005 (AS 2005 2347).
 [^8]: Fassung gemäss Art. 19 der V vom 26. Okt. 1994 über die Polizeibefugnisse der Armee, in Kraft seit 1. Jan. 1995 (AS 1995 40).
 [^9]: SR 510.32
-[^10]: Fassung gemäss Anhang Ziff. 5 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^10]: Fassung gemäss Anhang Ziff. 3 der V vom 15. Okt. 2025, in Kraft seit 1. Juli 2026 (AS 2025 659).
 [^11]: Ausdruck gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005 (AS 2005 2347).
 [^12]: SR 700
 [^13]: Ausdruck gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005 (AS 2005 2347).
 [^14]: Ausdruck gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005 (AS 2005 2347). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^15]: [AS 1950 1477, 1962 889]
+[^15]: [AS 1950 1477; 1962 889]
