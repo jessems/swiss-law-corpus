@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "815.13"
 title: "Verordnung über die Unterstützung von Massnahmen der Gemeinden im Energiebereich"
 lang: "fr"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/815.13/versions/7910/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/815.13/versions/8544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34471"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance pour une subvention en faveur des actions énergétiques des communes
 
-du 18.12.2023 (version entrée en vigueur le 01.01.2024)
+du 18.12.2023 (version entrée en vigueur le 01.07.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -74,7 +74,7 @@ Arrête:
 
 <sup>4</sup> Les subventions ne sont versées qu'après la réception et le contrôle par le SdE des documents nécessaires.
 
-<sup>5</sup> Les demandes peuvent être déposées au plus tard jusqu'au 31 décembre 2025, ou à épuisement des disponibilités financières qui lui sont dédiées.
+<sup>5</sup> Les demandes peuvent être déposées au plus tard jusqu'au 1<sup>er</sup> décembre 2026, ou à épuisement des disponibilités financières qui lui sont dédiées.
 
 ###### Art. 7 Financement
 
@@ -93,9 +93,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 18.12.2023 | Acte | acte de base | 01.01.2024 | 2023_125 |
+| 31.03.2026 | Art. 6 al. 5 | modifié | 01.07.2026 | 2026_033 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 18.12.2023 | 01.01.2024 | 2023_125 |
+| Art. 6 al. 5 | modifié | 31.03.2026 | 01.07.2026 | 2026_033 |
