@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Verordnung vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (VTS)"
 short: "VTS"
 lang: "de"
-version: "2026-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20260430/de/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20260430-de-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20260701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die technischen Anforderungen <br>an Strassenfahrzeuge
 
 (VTS)
 
-vom 19. Juni 1995 (Stand am 30. April 2026)
+vom 19. Juni 1995 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -6199,7 +6199,7 @@ Anhang 13
 [^435]: Eingefügt durch Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3525).
 [^436]: Eingefügt durch Ziff. I der V vom 30. Juni 2004 (AS 2004 3525). Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2109).
 [^437]: Eingefügt durch Ziff. I der V vom 5. April 2017 (AS 2017 2651). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. April 2022 (AS 2022 14).
-[^438]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. April 2022 bis zum 31. Dez. 2030 (AS 2022 14).
+[^438]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. April 2022 bis zum 31. Dez. 2030, ab dem 1. Juli 2026 unbefristet (AS 2022 14; 2026 226 Ziff. III).
 [^439]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).
 [^440]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2109).
 [^441]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5133).

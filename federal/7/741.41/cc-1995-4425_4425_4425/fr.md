@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)"
 short: "OETV"
 lang: "fr"
-version: "2026-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20260430/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20260430-fr-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20260701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant les exigences techniques requises pour les véhicules r
 
 (OETV)
 
-du 19 juin 1995 (État le 30 avril 2026)
+du 19 juin 1995 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -6214,7 +6214,7 @@ Annexe 13
 [^433]: Introduite par le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 3525).
 [^434]: Introduite par le ch. I de l’O du 30 juin 2004 (RO 2004 3525). Abrogée par le ch. I de l’O du 28 mars 2007, avec effet au 1er juil. 2007 (RO 2007 2109).
 [^435]: Introduit par le ch. I de l’O du 5 avr. 2017 (RO 2017 2651) Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 1er avr. 2022 (RO 2022 14).
-[^436]: Introduit par le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 1er avr. 2022 au 31 déc. 2030 (RO 2022 14).
+[^436]: Introduit par le ch. I de l’O du 17 déc. 2021, en vigueur du 1er avr. 2022 au 31 déc. 2030, prolongé pour une durée indéterminée à partir du 1er juil. 2026 (RO 2022 14; 2026 226 ch. III).
 [^437]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5133).
 [^438]: Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007 (RO 2007 2109).
 [^439]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5133).
