@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "916.125.2"
 title: "RÈGLEMENT sur les vins vaudois"
 lang: "fr"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245652/fr"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/261089/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18379"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.09.2024 (Actuelle)
-Document généré le : 03.09.2024
+Entrée en vigueur dès le 01.07.2026 (Actuelle)
+Document généré le : 07.07.2026
 
 RÈGLEMENT
 sur les vins vaudois
@@ -596,7 +596,7 @@ Art. 21
 
 Procédés de vinification
 
-Principe 2, 5
+Principe 2, 5, 11
 
 1 Les procédés de vinification doivent correspondre aux pratiques et traitements œnologiques admis
 
@@ -610,6 +610,7 @@ suisses de classe équivalente est admis.
 
 vins rouges suisses de classe équivalente.
 
+3bis Le coupage des vins est interdit pour les vins de l'AOC Lavaux.
 4 L'utilisation de morceaux ou de copeaux de chêne à des fins d'aromatisation ainsi que l'édulcoration
 
 sont interdites pour les vins d'appellation d'origine contrôlée.
@@ -656,20 +657,21 @@ Teneur en acidité volatile 5, 8
 
 ont, soit subi une période de vieillissement d'au moins deux ans, soit été élaborés selon des méthodes
 particulières, ne peuvent avoir une teneur en acidité volatile supérieure à :
-a.
-
-2
-5
-8
-
-pour les vins blancs, rouges et rosés, 20 milliéquivalents par litre ou 1.2 g/l exprimé en acide
-acétique ;
 
 Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
 Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
+11 Modifié par le règlement du 01.07.2026 entré en vigueur le 01.07.2026
+8
 Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+2
+5
 
 9
+
+a.
+
+pour les vins blancs, rouges et rosés, 20 milliéquivalents par litre ou 1.2 g/l exprimé en acide
+acétique ;
 
 b.
 
@@ -1491,6 +1493,72 @@ Rétribution 10
 
 1 L'article 57 de la loi sur l'organisation du Conseil d'État s'applique par analogie.
 
+Titre Vb
+
+Art. 58e
+
+Soutien aux vignobles en forte pente ou en terrasses (art.
+41 LV) 11
+Principe 11
+
+1 Le service en charge de l'agriculture peut allouer des aides financières pour le vignoble en forte pente
+
+ou en terrasses au sens des articles 9 et 9a de la loi.
+
+2 Les aides financières sont destinées à soutenir l'entretien des parcelles plantées en vigne, les
+
+infrastructures et les frais de production.
+
+3 La loi sur les subventions (LSubv) s'applique pour le surplus.
+
+Art. 58f
+
+Vignoble soutenu 11
+
+1 Seules les parcelles plantées en vignes sises sur le territoire cantonal peuvent bénéficier du soutien.
+2 Pour être soutenues, les vignes en terrasses doivent en outre remplir les critères de l'Ordonnance sur
+
+les paiements directs versés dans l'agriculture.
+
+Art. 58g
+
+Bénéficiaires 11
+
+1 Les bénéficiaires sont les exploitants qui bénéficient de paiements directs pour surfaces viticoles en
+
+pente au sens de l'Ordonnance sur les paiements directs versés dans l'agriculture (OPD) et dont le
+domicile et le centre d'exploitation sont situés dans le Canton de Vaud.
+
+Art. 58h
+
+Montant 11
+
+1 Le montant de l'aide s'élève au maximum à 30% des contributions fédérales prévues par l'OPD et
+
+versées pour les surfaces viticoles en pente.
+
+10
+11
+
+Modifié par le règlement du 28.08.2024 entré en vigueur le 01.09.2024
+Modifié par le règlement du 01.07.2026 entré en vigueur le 01.07.2026
+
+21
+
+Art. 58i
+
+Modalités de versement 11
+
+1 Le versement des aides a lieu sous la forme d'un paiement unique à la fin de l'année en cours.
+
+Art. 58j
+
+Demande d'octroi 11
+
+1 La demande d'octroi de l'aide est régie par les articles 37 et 38 du règlement d'application de la loi sur
+
+l'agriculture vaudoise.
+
 Titre VI
 
 Art. 59
@@ -1532,14 +1600,6 @@ en vigueur du règlement modifiant le règlement du 27 mai 2009 sur les vins vau
 autorisée lorsqu'elle a fait l'objet d'un long usage paisible et que la qualité du vin est égale ou
 supérieure à une AOC.
 
-10
-8
-
-Modifié par le règlement du 28.08.2024 entré en vigueur le 01.09.2024
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-
-21
-
 Art. 61
 
 Abrogation
@@ -1553,6 +1613,14 @@ règlement du 19 juin 1985 sur les appellations d'origine des vins vaudois
 -
 
 règlement du 21 août 1985 concernant la mise dans le commerce des vins vaudois
+
+11
+8
+
+Modifié par le règlement du 01.07.2026 entré en vigueur le 01.07.2026
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+
+22
 
 -
 
@@ -1584,7 +1652,7 @@ Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
 Modifié par le règlement du 28.06.2013 entré en vigueur le 01.07.2013
 Modifié par le règlement du 13.07.2018 entré en vigueur le 13.07.2018
 
-22
+23
 
 Liste des cépages_2018
 
