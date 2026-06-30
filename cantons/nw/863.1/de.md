@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "863.1"
 title: "Gesetz über die Märkte und das Reisendengewerbe"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/863.1/versions/677/show_as_json"
+version: "2026-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/863.1/versions/1514/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Märkte und das Reisendengewerbe \*
 
 (Markt- und Reisendengesetz, MRG)
 
-vom 01.06.2005 (Stand 01.01.2016)
+vom 01.06.2005 (Stand 01.07.2026)
 
 Der Landrat von Nidwalden,
 
@@ -80,7 +80,7 @@ beschliesst:
 
 <sup>1</sup> Die Bewilligung und die Bewilligungsfreiheit für ein Reisendengewerbe begründen keinen Anspruch, öffentlichen Grund über den Gemeingebrauch hinaus oder fremden privaten Grund zu benützen.
 
-<sup>2</sup> Die Bewilligung für den Sondergebrauch an öffentlichen Wegen, Strassen und Plätzen richtet sich nach der Planungs- und Baugesetzgebung[^3] sowie der Strassengesetzgebung[^4]. \*
+<sup>2</sup> Bewilligungen für den gesteigerten Gemeingebrauch oder den Sondergebrauch an öffentlichen Strassen, Plätzen und Wegen richten sich nach der Strassengesetzgebung[^3]. \*
 
 ###### Art. 10 Aufsicht
 
@@ -104,16 +104,16 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- 1. Gesetz vom 24. April 1938 betreffend den Hausierverkehr, das Verfahren bei Ausverkäufen und die Bekämpfung unlauteren Geschäftsgebarens[^5];
-- 2. Gesetz vom 25. April 1976 über Handel, Gewerbe und Industrie (Gewerbegesetz)[^6];
-- 3. Verordnung vom 26. Februar 1949 betreffend die Ausverkäufe und die Ausnahmeverkäufe[^7];
-- 4. Verordnung vom 7. Oktober 1857 über den Marktverkehr[^8].
+- 1. Gesetz vom 24. April 1938 betreffend den Hausierverkehr, das Verfahren bei Ausverkäufen und die Bekämpfung unlauteren Geschäftsgebarens[^4];
+- 2. Gesetz vom 25. April 1976 über Handel, Gewerbe und Industrie (Gewerbegesetz)[^5];
+- 3. Verordnung vom 26. Februar 1949 betreffend die Ausverkäufe und die Ausnahmeverkäufe[^6];
+- 4. Verordnung vom 7. Oktober 1857 über den Marktverkehr[^7].
 
 ###### Art. 14 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^9] fest.
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^8] fest.
 
 A 2005, 840, 1258
 
@@ -125,6 +125,7 @@ A 2005, 840, 1258
 | 21.05.2014 | 01.01.2015 | Erlasstitel | geändert | A 2014, 874, 2227, 2228 |
 | 21.05.2014 | 01.01.2015 | Art. 9 Abs. 2 | geändert | A 2014, 874, 2227, 2228 |
 | 27.05.2015 | 01.01.2016 | Art. 11 | aufgehoben | A 2015, 881, 1338 |
+| 26.11.2025 | 01.07.2026 | Art. 9 Abs. 2 | geändert | 2026-024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -133,14 +134,14 @@ A 2005, 840, 1258
 | Erlass | 01.06.2005 | 01.09.2005 | Erstfassung | A 2005, 840, 1258 |
 | Erlasstitel | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
 | Art. 9 Abs. 2 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
+| Art. 9 Abs. 2 | 26.11.2025 | 01.07.2026 | geändert | 2026-024 |
 | Art. 11 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 
 [^1]: SR 943.1
 [^2]: SR 943.1
-[^3]: NG 611.1
-[^4]: NG 622.1
-[^5]: A 1938, 328; 1940, 390; 1958, 403
-[^6]: A 1976, 556; A 1987, 673 (nicht in Kraft getreten)
-[^7]: A 1949, 129
-[^8]: A 1857, 259; GB 1890, Bd. 1, 259
-[^9]: Datum des Inkrafttretens: 1. September 2005
+[^3]: NG 622.1
+[^4]: A 1938, 328; 1940, 390; 1958, 403
+[^5]: A 1976, 556; A 1987, 673 (nicht in Kraft getreten)
+[^6]: A 1949, 129
+[^7]: A 1857, 259; GB 1890, Bd. 1, 259
+[^8]: Datum des Inkrafttretens: 1. September 2005
