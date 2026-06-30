@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/413"
 title: "Ordinanza del 26 giugno 2019 sugli impianti di trasporto in condotta di combustibili o carburanti liquidi o gassosi (Ordinanza sugli impianti di trasporto in condotta, OITC)"
 short: "OITC"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2019-413-20250701-it-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2019-413-20260701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli impianti di trasporto in condotta di combustibili o carburant
 
 (Ordinanza sugli impianti di trasporto in condotta, OITC)
 
-del 26 giugno 2019 (Stato 1° luglio 2025)
+del 26 giugno 2019 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -152,7 +152,8 @@ I piani del progetto comprendono:
 - c. i piani della linea di condotta in scala 1:1000 o 1:500;
 - d. i piani degli oggetti;
 - e. le planimetrie, i piani degli edifici e di sistemazione dei dintorni degli impianti accessori;
-- f. uno schema dell’impianto meccanico.
+- f. uno schema dell’impianto meccanico;
+- g.[^7] per i progetti fuori delle zone edificabili: i piani dai quali risulti la delimitazione di eventuali edifici nuovi o demoliti ai sensi dell’articolo 25*a* capoverso 1 dell’ordinanza del 28 giugno 2000[^8] sulla pianificazione del territorio e di eventuali superfici impermeabilizzate nuove o demolite ai sensi dell’articolo 25*a* capoverso 2 dell’ordinanza sulla pianificazione del territorio.
 
 ###### Art. 12 Contenuto dei piani della linea e delle planimetrie
 
@@ -160,7 +161,7 @@ I piani comprendono in particolare:
 
 - a. la posizione e la copertura in scala esatta della condotta e degli impianti accessori, comprese le costruzioni sopraelevate, i terrapieni ecc., in rapporto agli altri oggetti situati a una distanza di al massimo 100 m da ambo i lati dell’impianto di trasporto in condotta; devono parimenti essere indicati gli altri oggetti più lontani aventi un’importanza particolare per l’approvazione dei piani;
 - b. i confini e i numeri delle parcelle, la loro appartenenza al Cantone e al Comune, il nome e l’indirizzo del proprietario;
-- c. le distanze di sicurezza secondo l’articolo 12 capoverso 1 lettere b e c OSITC[^7] e i perimetri di protezione secondo l’articolo 16 OSITC;
+- c. le distanze di sicurezza secondo l’articolo 12 capoverso 1 lettere b e c OSITC[^9] e i perimetri di protezione secondo l’articolo 16 OSITC;
 - d. i rinvii ai piani della linea e alle planimetrie;
 - e. i dati tecnici dei tubi e degli elementi di montaggio come il materiale da costruzione dei tubi, le dimensioni e le guaine protettive di questi ultimi;
 - f. la pressione d’esercizio massima ammissibile secondo l’articolo 3;
@@ -207,11 +208,18 @@ Per la trattazione di una domanda di approvazione dei piani, l’UFE applica di 
 
 Se per completare la documentazione da allegare alla domanda, elaborare le varianti di progetto o concludere le trattative con le autorità e gli oppositori l’impresa necessita di un periodo superiore ai tre mesi, la procedura può essere sospesa finché è richiesta la riapertura.
 
-###### Art. 17a[^8] Notifiche al servizio cantonale di vigilanza sulle misurazioni
+###### Art. 17a[^10] Obblighi di notifica
 
-<sup>1</sup> L’UFE informa il servizio cantonale di vigilanza sulle misurazioni in merito all’apertura di una procedura d’approvazione dei piani.
+<sup>1</sup> L’UFE informa l’Ufficio federale di topografia (swisstopo) in merito alla conclusione di una procedura di approvazione dei piani trasmettendo la decisione di approvazione dei piani e i piani richiesti da swisstopo.
 
-<sup>2</sup> L’impresa è tenuta a informare tale servizio entro un termine di 20 giorni in merito alle modifiche di suoi impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale.
+<sup>2</sup>
+
+Nel caso di costruzioni e impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale o della misurazione nazionale, l’impresa è tenuta a comunicare a swisstopo entro 20 giorni, allegando i piani richiesti da swisstopo:
+
+- a. l’inizio dei lavori; e
+- b. il completamento dei lavori.
+
+<sup>3</sup> Se il progetto è situato in tutto o in parte fuori delle zone edificabili, l’impresa trasmette sotto forma di geodati i piani di cui all’articolo 11 lettera g approvati con decisione passata in giudicato all’autorità cantonale competente di cui all’articolo 25 capoverso 2 della legge del 22 giugno 1979[^11] sulla pianificazione del territorio contestualmente alla comunicazione a swisstopo del completamento dei lavori.
 
 # Sezione 3: Esame tecnico degli impianti di trasporto in condotta
 
@@ -230,7 +238,7 @@ Prima di eseguire i lavori, l’impresa sottopone per esame all’IFO la seguent
 
 <sup>2</sup> L’IFO, se necessario, può richiedere documentazione supplementare.
 
-<sup>3</sup> L’IFO esamina la documentazione per verificarne la conformità alle regole della tecnica secondo l’articolo 3 OSITC[^9], ai piani approvati e all’autorizzazione d’esercizio e comunica all’impresa l’esito del suo esame.
+<sup>3</sup> L’IFO esamina la documentazione per verificarne la conformità alle regole della tecnica secondo l’articolo 3 OSITC[^12], ai piani approvati e all’autorizzazione d’esercizio e comunica all’impresa l’esito del suo esame.
 
 # Sezione 4: Costruzione
 
@@ -295,7 +303,7 @@ La domanda è corredata dei documenti seguenti:
 
 <sup>1</sup> L’impresa presenta all’UFE la domanda per la messa in esercizio dell’impianto o di singole parti dell’impianto al termine della costruzione o dopo la modifica dell’impianto di trasporto in condotta.
 
-<sup>2</sup> La domanda di autorizzazione deve contenere la conferma secondo cui i servizi d’intervento interessati sono stati informati in merito alla costruzione o alla modifica dell’impianto di trasporto in condotta.[^10]
+<sup>2</sup> La domanda di autorizzazione deve contenere la conferma secondo cui i servizi d’intervento interessati sono stati informati in merito alla costruzione o alla modifica dell’impianto di trasporto in condotta.[^13]
 
 <sup>3</sup> L’UFE rilascia l’autorizzazione in presenza di un’autorizzazione d’esercizio generale, se sono soddisfatte le condizioni di cui all’articolo 30 capoverso 2 lettere a e b LITC e dopo il superamento del collaudo tecnico secondo l’articolo 22. Inoltre ordina i necessari adeguamenti del regolamento d’esercizio secondo l’articolo 26.
 
@@ -317,7 +325,7 @@ Sono considerate modifiche tecniche esigue:
 
 <sup>2</sup>
 
-Comprende in particolare le seguenti indicazioni sull’organizzazione dell’impresa:[^11]
+Comprende in particolare le seguenti indicazioni sull’organizzazione dell’impresa:[^14]
 
 - a. l’organigramma;
 - b. le competenze e le responsabilità per le singole parti dell’impianto;
@@ -332,8 +340,8 @@ Comprende in particolare le seguenti indicazioni sull’esercizio dell’impiant
 - b. l’esercizio e la manutenzione delle stazioni e dei diversi segmenti della condotta;
 - c. gli elenchi degli obblighi per il controllo e la manutenzione di stazioni e condotte;
 - d. il concetto per l’informazione ai proprietari e ai Comuni interessati;
-- e.[^12] l’organizzazione delle riparazioni in caso di avarie;
-- f.[^13] ...
+- e.[^15] l’organizzazione delle riparazioni in caso di avarie;
+- f.[^16] ...
 - g. le procedure in caso di lavori edili eseguiti da terzi;
 - h. l’elenco dei materiali per le riparazioni.
 
@@ -347,7 +355,7 @@ Comprende in particolare le seguenti indicazioni sull’impianto di trasporto in
 - d. l’elenco delle regolamentazioni speciali a livello operativo;
 - e. le prescrizioni relative al controllo e alla manutenzione di condotte, tracciati e impianti accessori;
 - f. le disposizioni di sicurezza per l’esercizio e la manutenzione degli impianti;
-- g.[^14] la documentazione delle misure adottate per proteggere dalle ciberminacce gli impianti di trasporto in condotta (art. 39*a* OSITC[^15]).
+- g.[^17] la documentazione delle misure adottate per proteggere dalle ciberminacce gli impianti di trasporto in condotta (art. 39*a* OSITC[^18]).
 
 ###### Art. 27 Piani d’esecuzione
 
@@ -449,7 +457,7 @@ Sono considerati lavori di costruzione ai sensi dell’articolo 28 LITC:
 
 ###### Art. 35 Abrogazione di un altro atto normativo
 
-L’ordinanza del 2 febbraio 2000[^16] sugli impianti di trasporto in condotta è abrogata.
+L’ordinanza del 2 febbraio 2000[^19] sugli impianti di trasporto in condotta è abrogata.
 
 ###### Art. 36 Modifica di altri atti normativi
 
@@ -477,7 +485,7 @@ Allegato
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^17]
+...[^20]
 
 [^1]: RS 746.1
 [^2]: Nuovo testo giusta la cifra I dell’O del 24 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 276).
@@ -485,14 +493,17 @@ I seguenti atti normativi sono modificati come segue:
 [^4]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 385).
 [^5]: RS 746.12
 [^6]: RS 814.012
-[^7]: RS 746.12
-[^8]: Introdotto dall’all. n. 14 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^7]: Introdotta dall’appendice n. 11 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^8]: RS 700.1
 [^9]: RS 746.12
-[^10]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
-[^11]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 385).
-[^12]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
-[^13]: Abrogata dall’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, con effetto dal 1° lug. 2021 (RU 2021 348).
-[^14]: Introdotta dalla cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 385).
-[^15]: RS 746.12
-[^16]: [RU 2000 746; 2006 4889 all. 2 n. 4; 2008 2745 all. n. 4; 2013 749 III; 2015 4791 all. n. 1]
-[^17]: Le mod. possono consultate alla RU 2019 2205.
+[^10]: Introdotto dall’all. n. 14 dell’O del 23 ago. 2023 (RU 2023 529). Nuovo testo giusta l’appendice n. 11 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^11]: RS 700
+[^12]: RS 746.12
+[^13]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
+[^14]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 385).
+[^15]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
+[^16]: Abrogata dall’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, con effetto dal 1° lug. 2021 (RU 2021 348).
+[^17]: Introdotta dalla cifra I dell’O del 21 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 385).
+[^18]: RS 746.12
+[^19]: [RU 2000 746; 2006 4889 all. 2 n. 4; 2008 2745 all. n. 4; 2013 749 III; 2015 4791 all. n. 1]
+[^20]: Le mod. possono consultate alla RU 2019 2205.
