@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.102"
 title: "Reglement über die Archivierung der Gerichtsakten"
 lang: "de"
-version: "2002-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.102/versions/1653/show_as_json"
+version: "2026-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.102/versions/3662/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19193"
 format: "lexwork"
 ---
@@ -13,11 +13,13 @@ format: "lexwork"
 
 Reglement<br>über die Archivierung der Gerichtsakten
 
-vom 05.09.2001 (Stand 01.02.2002)
+vom 05.09.2001 (Stand 01.07.2026)
 
 Das Kantonsgericht
 
-eingesehen Artikel 29 des Gesetzes über die Gerichtsbehörden 27. Juni 2000,
+eingesehen Artikel 44 Absatz 1 des Gesetzes über die Rechtspflege vom 11. Februar 2009 (RPflG);
+
+eingesehen das Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung vom 9. Oktober 2008 (GIDA); \*
 
 beschliesst:
 
@@ -29,15 +31,18 @@ beschliesst:
 
 - a) der Gemeinderichter;
 - b) der Polizeigerichte;
-- c) der Strafuntersuchungsrichter;
+- c) \* …
 - d) der Bezirksrichter;
 - e) des Jugendgerichts;
 - f) der Kreisgerichte;
-- g) des kantonalen Untersuchungsrichters;
-- h) der Staatsanwälte;
-- i) des Kantonsgerichts.
+- g) \* …
+- h) \* …
+- i) \* des Kantonsgerichts;
+- j) \* des Zwangsmassnahmen- sowie Straf- und Massnahmenvollzugsgerichts.
 
 <sup>2</sup> Im weiteren regelt es die Einsichtnahme in das Archivgut der Gerichtsbehörden durch Dritte.
+
+<sup>3</sup> Für laufende Fälle ist das Verfahrensrecht vorbehalten. \*
 
 ###### Art. 2 Grundsatz
 
@@ -45,13 +50,13 @@ beschliesst:
 
 ###### Art. 3 Begriffe
 
-<sup>1</sup> Als Akten gelten alle zu Papier gebrachten Daten.
+<sup>1</sup> Als Dokumente gelten alle Akten der Justizbehörden, alle anderen Informationen, die auf irgendeinem Medium aufgezeichnet sind, sowie alle zusätzlichen Werkzeuge und Daten, die für das Verständnis und die Nutzung der Informationen erforderlich sind. \*
 
-<sup>2</sup> Die auf elektronischen Datenträgern erfassten Daten werden durch das Gesetz über den Schutz von Personendaten geregelt.
+<sup>2</sup> … \*
 
-<sup>3</sup> Als Archivgut der Gerichtsbehörden gelten Dossiers von abgeschlossenen Verfahren sowie Akten, die für die Geschichte der in Artikel 1 aufgeführten Gerichtsbehörden von Nutzen sind und von diesen nicht mehr dauernd benötigt werden.
+<sup>3</sup> Als Archivgut der Gerichtsbehörden gelten Dossiers von abgeschlossenen Verfahren sowie Akten, die für die Geschichte der in Artikel 1 aufgeführten Gerichtsbehörden von Nutzen sind und von diesen nach Ablauf der gesetzlichen und administrativen Nutzungsdauer nicht mehr dauernd benötigt werden . \*
 
-<sup>4</sup> Archivwürdig sind Akten, die von juristischer oder administrativer Bedeutung sind oder die einen hohen Informationswert aufweisen.
+<sup>4</sup> Archivwürdig sind Akten, die von juristischer oder administrativer Bedeutung sind oder die einen hohen Informationswert aufweisen. \*
 
 # 2 Archivierung und Sicherung der Unterlagen
 
@@ -63,7 +68,7 @@ beschliesst:
 
 <sup>3</sup> Die Kollegialbehörden bezeichnen einen Verantwortlichen für die Führung der Archive.
 
-<sup>4</sup> Für die Führung der Archive entsprechend den Grundsätzen des vorliegenden Reglements sind grundsätzlich die Kanzleien der verschiedenen Instanzen oder ein von der zuständigen Behörde dafür bezeichneter Gerichtsschreiber verantwortlich.
+<sup>4</sup> Für die Führung der Archive entsprechend den Grundsätzen des vorliegenden Reglements sind grundsätzlich die Kanzleien der verschiedenen Instanzen oder ein von der zuständigen Behörde dafür bezeichneter Gerichtsschreiber verantwortlich. \*
 
 ###### Art. 5 Aufsicht
 
@@ -71,20 +76,20 @@ beschliesst:
 
 - a) kontrolliert die Anwendung dieses Reglements durch die betreffenden Behörden;
 - b) erlässt alle zu seiner Vollziehung erforderlichen Massnahmen;
-- c) konsultiert soweit erforderlich das Kantonsarchiv als beratendes Organ.
+- c) \* konsultiert das Staatsarchiv des Kantons Wallis als Beratungs- und Unterstützungsorgan.
 
 <sup>2</sup> Hinsichtlich der Gemeinderichter und der Polizeigerichte wird diese Aufsicht durch die Bezirksrichter ausgeübt.
 
 ###### Art. 6 Prozessakten
 
-<sup>1</sup> Dauernd aufbewahrt werden sämtliche Prozessakten, die nicht an die Parteien zurückgesandt werden:
+<sup>1</sup> Dauernd aufbewahrt werden sämtliche Prozessakten: \*
 
 - a) die Rechtsschriften;
 - b) die im Laufe der Instruktion erhobenen Beweise;
 - c) die prozessleitenden Verfügungen und Beschlüsse;
 - d) das Urteil.
 
-<sup>2</sup> Die Akten einer mit Strafbefehl abgeschlossenen Strafuntersuchung werden nach dreissig Jahren vernichtet.
+<sup>2</sup> Für Prozessakten betreffend Rechtsöffnung ist die Rückgabe der Akten an die Parteien ab Rechtskraft des Urteils möglich. \*
 
 ###### Art. 7 Andere Unterlagen
 
@@ -96,7 +101,7 @@ beschliesst:
 
 <sup>1</sup> Die Sitzgemeinden haben den Gerichtsbehörden Archivlokale zur Verfügung zu stellen.
 
-<sup>2</sup> Diese Lokale sind eigens der Archivierung vorzubehalten und so einzurichten, dass die Sicherheit und der einwandfreie Erhalt der Akten sichergestellt ist.
+<sup>2</sup> Diese Lokale sind eigens der Archivierung vorzubehalten und so einzurichten, dass die Sicherheit (Feuer, Wasser, Diebstahl) und der einwandfreie Erhalt der Akten sichergestellt ist (Temperatur, Feuchtigkeit). \*
 
 <sup>3</sup> Sie haben genügend Platz für mehrere Jahre sowie einen Ort für die Einsichtnahme aufzuweisen.
 
@@ -104,13 +109,19 @@ beschliesst:
 
 ###### Art. 9 Überführung ins Kantonsarchiv
 
-<sup>1</sup> Nach 50 Jahren kann das Archivgut ins Kantonsarchiv überführt werden. Die betreffende Gerichtsbehörde hat jeder Überführung ein detailliertes Inventar in zwei Exemplaren beizugeben. Nach Einregistrierung des Archivguts ist ein Exemplar des Inventars vom Kantonsarchivar zu unterzeichnen und an die betreffende Gerichtsbehörde zurückzuschicken.
+<sup>1</sup> Nach 30 Jahren muss das Archivgut ins Kantonsarchiv überführt werden. \*
+
+<sup>2</sup> Die Entscheidung über die endgültige Aufbewahrung oder Vernichtung wird in enger Zusammenarbeit zwischen den Gerichten und dem Staatsarchiv Wallis getroffen; die Kriterien für die Probenahme werden in einer Richtlinie festgelegt. \*
+
+<sup>3</sup> Dokumente, die nicht an das Staatsarchiv Wallis abgeliefert wurden, werden nach Ablauf der Aufbewahrungsfristen vernichtet. Jede Vernichtung von Dokumenten wird durch Entsorgungslisten dokumentiert und von den Gerichten und dem Staatsarchiv bestätigt. \*
+
+<sup>4</sup> Jede Lieferung muss von einem detaillierten Inventar begleitet werden, das von der betreffenden Justizbehörde in zwei Exemplaren erstellt wird. Nach der Registrierung der Ablieferung wird ein vom Staatsarchiv Wallis abgezeichnetes Exemplar an die betreffende Justizbehörde zurückgeschickt. \*
 
 # 3 Zugänglichkeit des Archivguts
 
 ###### Art. 10 Schutzfrist
 
-<sup>1</sup> Nach Ablauf der Schutzfrist von 50 Jahren kann das Archivgut von jedermann eingesehen werden. Diese Frist kann von der zuständigen Gerichtsbehörde verlängert werden, wenn ein überwiegendes schutzwürdiges öffentliches oder privates Interesse der Einsichtnahme durch Dritte entgegensteht.
+<sup>1</sup> Die Einsichtnahme in das Archivgut ist in den Artikeln 43 und 44 des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und die Archivierung (GIDA) geregelt. \*
 
 ###### Art. 11 Berechnung der Schutzfrist
 
@@ -123,7 +134,7 @@ beschliesst:
 <sup>1</sup> Einsicht während der Schutzfrist kann insbesondere gewährt werden, wenn:
 
 - a) die Einwilligung der betroffenen Personen vorliegt;
-- b) die betroffenen Personen seit mehr als zehn Jahren tot sind;
+- b) \* die betroffenen Personen seit mehr als 10 Jahren tot sind;
 - c) die Unterlagen der Öffentlichkeit bereits zugänglich sind und keine neuen Gründe gegen die Einsichtnahme vorliegen.
 
 <sup>2</sup> Zur Wahrung des Persönlichkeitsschutzes oder des Schutzes wichtiger öffentlicher oder privater Interessen kann die Einsichtnahme beschränkt werden, insbesondere wenn die Verhandlungen unter Ausschluss der Öffentlichkeit stattgefunden haben sowie bei Dossiers des Jugendgerichts.
@@ -132,18 +143,21 @@ beschliesst:
 
 <sup>1</sup> Findmittel wie Sachregister und Inventare, die den Zugang zum Archivgut ermöglichen, sind frei zugänglich.
 
-###### Art. 14 Gesuch um Einsichtnahme
+###### Art. 14 Gesuch um Einsichtnahme während der Sperrfrist \*
 
-<sup>1</sup> Für die Einsichtnahme ist ein begründetes schriftliches Gesuch an die betreffende Gerichtsbehörde oder den Inhaber des Archivguts zu richten.
+<sup>1</sup> Für die Einsichtnahme ist ein begründetes schriftliches Gesuch unter Verwendung des dafür vorgesehenen Formulars an das Staatsarchiv des Kantons Wallis zu richten, wobei Folgendes klar anzugeben ist: \*
+
+- a) \* die betreffenden Dokumente;
+- b) \* die Begründung des Gesuchs.
 
 <sup>2</sup> Das Gesuch enthält:
 
 - a) die Personalien des Gesuchstellers;
 - b) Angaben über den Zweck der Nachforschungen sowie eine möglichst genaue Bezeichnung des Archivguts, in das Einsichtnahme gewünscht wird.
 
-###### Art. 15 Entscheid
+###### Art. 15 Entscheid der zuständigen Gerichtsbehörde \*
 
-<sup>1</sup> Die zuständige Gerichtsbehörde entscheidet über das Gesuch. Sie versieht die Bewilligung zur Einsichtnahme mit den notwendigen Auflagen und Bedingungen. Bei Kollegialbehörden entscheidet deren Präsident.
+<sup>1</sup> Die zuständige Gerichtsbehörde entscheidet über das Gesuch, das ihr vom Staatsarchiv des Kantons Wallis unter Beifügung der erforderlichen Auflagen und Bedingungen übermittelt wurde. Bei einer Kollegialbehörde entscheidet deren Präsident. \*
 
 <sup>2</sup> Die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege sind anwendbar.
 
@@ -179,9 +193,67 @@ CSW RO/AGS 2002 f 148 | d 115
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 05.09.2001 | 01.02.2002 | Erlass | Erstfassung | RO/AGS 2002 f 148 \| d 115 |
+| 09.04.2026 | 01.07.2026 | Art. 15 Abs. 1 | geändert | CSW RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Ingress | geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 1 Abs. 1, c) | aufgehoben | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 1 Abs. 1, g) | aufgehoben | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 1 Abs. 1, h) | aufgehoben | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 1 Abs. 3 | eingefügt | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 3 Abs. 1 | geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 3 Abs. 2 | aufgehoben | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 3 Abs. 3 | geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 3 Abs. 4 | geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 4 Abs. 4 | geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 5 Abs. 1, c) | geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 6 Abs. 1 | geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 6 Abs. 2 | geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 8 Abs. 2 | geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 9 Abs. 1 | geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 9 Abs. 2 | eingefügt | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 9 Abs. 3 | eingefügt | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 9 Abs. 4 | eingefügt | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 10 Abs. 1 | geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 12 Abs. 1, b) | geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 14 | Titel geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 14 Abs. 1 | geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 14 Abs. 1, a) | eingefügt | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 14 Abs. 1, b) | eingefügt | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 15 | Titel geändert | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 15 Abs. 1 | geändert | RO/AGS 2026-097 |
+| 24.08.2026 | 01.07.2026 | Art. 1 Abs. 1, i) | geändert | RO/AGS 2026-122 |
+| 24.08.2026 | 01.07.2026 | Art. 1 Abs. 1, j) | eingefügt | RO/AGS 2026-122 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 05.09.2001 | 01.02.2002 | Erstfassung | RO/AGS 2002 f 148 \| d 115 |
+| Ingress | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
+| Art. 1 Abs. 1, c) | 09.04.2026 | 01.07.2026 | aufgehoben | RO/AGS 2026-097 |
+| Art. 1 Abs. 1, g) | 09.04.2026 | 01.07.2026 | aufgehoben | RO/AGS 2026-097 |
+| Art. 1 Abs. 1, h) | 09.04.2026 | 01.07.2026 | aufgehoben | RO/AGS 2026-097 |
+| Art. 1 Abs. 1, i) | 24.08.2026 | 01.07.2026 | geändert | RO/AGS 2026-122 |
+| Art. 1 Abs. 1, j) | 24.08.2026 | 01.07.2026 | eingefügt | RO/AGS 2026-122 |
+| Art. 1 Abs. 3 | 09.04.2026 | 01.07.2026 | eingefügt | RO/AGS 2026-097 |
+| Art. 3 Abs. 1 | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
+| Art. 3 Abs. 2 | 09.04.2026 | 01.07.2026 | aufgehoben | RO/AGS 2026-097 |
+| Art. 3 Abs. 3 | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
+| Art. 3 Abs. 4 | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
+| Art. 4 Abs. 4 | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
+| Art. 5 Abs. 1, c) | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
+| Art. 6 Abs. 1 | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
+| Art. 6 Abs. 2 | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
+| Art. 8 Abs. 2 | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
+| Art. 9 Abs. 1 | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
+| Art. 9 Abs. 2 | 09.04.2026 | 01.07.2026 | eingefügt | RO/AGS 2026-097 |
+| Art. 9 Abs. 3 | 09.04.2026 | 01.07.2026 | eingefügt | RO/AGS 2026-097 |
+| Art. 9 Abs. 4 | 09.04.2026 | 01.07.2026 | eingefügt | RO/AGS 2026-097 |
+| Art. 10 Abs. 1 | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
+| Art. 12 Abs. 1, b) | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
+| Art. 14 | 09.04.2026 | 01.07.2026 | Titel geändert | RO/AGS 2026-097 |
+| Art. 14 Abs. 1 | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
+| Art. 14 Abs. 1, a) | 09.04.2026 | 01.07.2026 | eingefügt | RO/AGS 2026-097 |
+| Art. 14 Abs. 1, b) | 09.04.2026 | 01.07.2026 | eingefügt | RO/AGS 2026-097 |
+| Art. 15 | 09.04.2026 | 01.07.2026 | Titel geändert | RO/AGS 2026-097 |
+| Art. 15 Abs. 1 | 09.04.2026 | 01.07.2026 | geändert | CSW RO/AGS 2026-097 |
+| Art. 15 Abs. 1 | 09.04.2026 | 01.07.2026 | geändert | RO/AGS 2026-097 |
