@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2026-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20260301/de/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20260301-de-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20260701-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des BAKOM <br>über Fernmeldedienste und Adressierungselemente<sup>[^1]</sup>
 
-vom 9. Dezember 1997 (Stand am 1. März 2026)
+vom 9. Dezember 1997 (Stand am 1. Juli 2026)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -37,11 +37,11 @@ Anhang 1
 
 (Art. 1)
 
-# Technische und administrative Vorschriften zu den Fernmeldediensten<sup>[^7]</sup>
+# Technische und administrative Vorschriften zu den Fernmeldediensten[^7]
 
 - 1. Technische und administrative Vorschriften betreffend die Verwaltung und Bereitstellung von Verzeichnisdaten der Anbieterinnen des öffentlichen Telefondienstes (Ausgabe 7)
 - 2. Technische und administrative Vorschriften betreffend die Dienstqualität der Grundversorgung ( Ausgabe 10 )
-- 3. Technische und administrative Vorschriften betreffend die Leitweglenkung und die Standortidentifikation der Notrufe ( Ausgabe 19 )
+- 3. Technische und administrative Vorschriften betreffend die Leitweglenkung und die Standortidentifikation der Notrufe ( Ausgabe 20 )
 - 4. Technische und administrative Vorschriften betreffend Schnittstellen von Fernmeldenetzen und -diensten (Ausgabe 7)
 - 5. …
 - 6. Technische und administrative Vorschriften betreffend die Eigenschaften von Schnittstellen der Grundversorgung ( Ausgabe 8 )
