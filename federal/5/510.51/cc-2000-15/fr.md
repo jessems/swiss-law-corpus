@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/15"
 title: "Ordonnance du 13 décembre 1999 concernant la procédure d'approbation des plans de constructions militaires (Ordonnance concernant l'approbation des plans de constructions militaires, OAPCM)"
 short: "OAPCM"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-15-20240101-fr-xml-4.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2000-15-20260701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la procédure d’approbation des plans de construction
 
 (Ordonnance concernant l’approbation des plans de constructions militaires, OAPCM)
 
-du 13 décembre 1999 (État le 1<sup>er</sup> janvier 2024)
+du 13 décembre 1999 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -141,7 +141,8 @@ La demande doit, en particulier, contenir les données et les documents suivants
 - m. les demandes de défrichement accompagnées des données requises par les directives prévues à l’art. 5 de l’ordonnance du 30 novembre 1992 sur les forêts[^13];
 - n. le classement dans le plan sectoriel militaire;
 - o.[^14] le rapport sur les résultats, ainsi que les propositions écrites d’une procédure de participation qui a, le cas échéant, déjà été exécutée (art. 13, al. 2);
-- p. les règlements d’exploitation nécessaires dans le cadre de projets relevant du plan sectoriel.
+- p. les règlements d’exploitation nécessaires dans le cadre de projets relevant du plan sectoriel;
+- q.[^15] pour les projets situés hors de la zone à bâtir: des plans indiquant la délimitation des bâtiments nouveaux ou supprimés conformément à l’art. 25*a*, al. 1, de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire (OAT)[^16], ainsi que des surfaces imperméabilisées nouvelles ou supprimées conformément à l’art. 25*a*, al. 2, OAT.
 
 ###### Art. 10 Piquetage et profils
 
@@ -169,7 +170,7 @@ L’autorité d’approbation soumet simultanément les documents de la demande 
 
 ###### Art. 13 Participation de la population concernée
 
-<sup>1</sup> Durant le délai de mise à l’enquête, la population concernée a l’occasion de soumettre des propositions par écrit à l’autorité d’approbation.[^15]
+<sup>1</sup> Durant le délai de mise à l’enquête, la population concernée a l’occasion de soumettre des propositions par écrit à l’autorité d’approbation.[^17]
 
 <sup>2</sup> L’autorité d’approbation peut renoncer à lancer une procédure de participation si le requérant démontre que la population concernée a déjà pu participer de manière appropriée et que les conditions ne se sont, entre-temps, pas considérablement modifiées.
 
@@ -177,11 +178,11 @@ L’autorité d’approbation soumet simultanément les documents de la demande 
 
 ###### Art. 14 Opposition
 
-<sup>1</sup> Une opposition peut être déposée auprès de l’autorité d’approbation durant le délai de mise à l’enquête.[^16]
+<sup>1</sup> Une opposition peut être déposée auprès de l’autorité d’approbation durant le délai de mise à l’enquête.[^18]
 
 <sup>2</sup> Les oppositions doivent être déposées par écrit et faire état des conclusions et des faits qui les motivent.
 
-<sup>3</sup> Au terme du délai de mise à l’enquête, l’autorité d’approbation transmet à la commune, en lui fixant un délai pour prendre position, les éventuelles oppositions et propositions émises par la population.[^17]
+<sup>3</sup> Au terme du délai de mise à l’enquête, l’autorité d’approbation transmet à la commune, en lui fixant un délai pour prendre position, les éventuelles oppositions et propositions émises par la population.[^19]
 
 ###### Art. 15 Prise de position des communes concernées
 
@@ -189,7 +190,7 @@ L’autorité d’approbation soumet simultanément les documents de la demande 
 
 <sup>2</sup> Elle s’y prononce sur la demande, sur les oppositions, ainsi que sur les propositions faites par la population.
 
-<sup>3</sup> ...[^18]
+<sup>3</sup> ...[^20]
 
 ###### Art. 16 Prise de position des cantons concernés
 
@@ -203,7 +204,7 @@ L’autorité d’approbation soumet au requérant les prises de position, les o
 
 ###### Art. 18 Consultation des autorités fédérales
 
-<sup>1</sup> La procédure de consultation et d’élimination des divergences est régie par les art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^19].
+<sup>1</sup> La procédure de consultation et d’élimination des divergences est régie par les art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^21].
 
 <sup>2</sup> L’autorité d’approbation soumet aux autorités fédérales les prises de position des cantons et des communes, ainsi que les oppositions et les propositions de la population. Les autorités fédérales prennent position dans un délai d’un mois.
 
@@ -211,7 +212,7 @@ L’autorité d’approbation soumet au requérant les prises de position, les o
 
 <sup>1</sup> Pour des raisons majeures, l’autorité d’approbation peut prolonger les délais de consultation.
 
-<sup>2</sup> Les délais divergents prévus dans l’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement[^20] sont réservés.
+<sup>2</sup> Les délais divergents prévus dans l’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement[^22] sont réservés.
 
 ## Section 4 Instruction et procédure de conciliation
 
@@ -239,13 +240,13 @@ L’autorité d’approbation soumet au requérant les prises de position, les o
 
 <sup>2</sup> Les adaptations majeures de projets durant la procédure d’approbation doivent être soumises aux personnes concernées avant la prise de décision portant sur l’approbation des plans.
 
-# Chapitre 4[^21] Procédure d’expropriation
+# Chapitre 4[^23] Procédure d’expropriation
 
 ## Section 1 Procédure combinée d’expropriation
 
 ###### Art. 23
 
-<sup>1</sup> La procédure combinée d’expropriation s’applique conformément aux art. 28 à 35 LEx[^22].
+<sup>1</sup> La procédure combinée d’expropriation s’applique conformément aux art. 28 à 35 LEx[^24].
 
 <sup>2</sup> Le requérant remet à l’autorité d’approbation les documents nécessaires en vertu de l’art. 28 LEx. Après avoir procédé à un examen, l’autorité d’approbation demande éventuellement des compléments.
 
@@ -257,13 +258,13 @@ Abrogés
 
 ###### Art. 26a
 
-S’il s’agit d’approuver une expropriation sans approbation de plans, l’autorité d’approbation mène la procédure autonome d’expropriation conformément aux art. 36 à 41 LEx[^23].
+S’il s’agit d’approuver une expropriation sans approbation de plans, l’autorité d’approbation mène la procédure autonome d’expropriation conformément aux art. 36 à 41 LEx[^25].
 
 ## Section 3 Procédures de conciliation et d’estimation
 
 ###### Art. 27
 
-Une fois la décision d’approbation des plans entrée en force, les procédures de conciliation et d’estimation sont menées au besoin devant la commission fédérale d’estimation conformément aux art. 45 à 54 ou 64 à 75 LEx[^24].
+Une fois la décision d’approbation des plans entrée en force, les procédures de conciliation et d’estimation sont menées au besoin devant la commission fédérale d’estimation conformément aux art. 45 à 54 ou 64 à 75 LEx[^26].
 
 ###### Art. 28
 
@@ -282,7 +283,7 @@ Abrogé
 Cette décision doit contenir notamment:
 
 - a. les décisions concernant les consultations et les oppositions et, le cas échéant, la décision concernant l’impact sur l’environnement;
-- b.[^25] ...
+- b.[^27] ...
 - c. les conditions et les charges qui découlent de consultations ou de séances de conciliation, relatives notamment à la conception technique, aux mesures visant à protéger la santé des travailleurs et à assurer leur sécurité*,*à l’exécution de la construction, aux mesures de protection durant la construction et aux travaux de remise en état;
 - d. les charges relatives au contrôle des constructions et à l’exploitation;
 - e. les comptes rendus exposant comment les propositions de la population ont été prises en considération.
@@ -305,11 +306,11 @@ La décision doit être notifiée par pli recommandé:
 
 ###### Art. 31 Début de la construction
 
-<sup>1</sup> La réalisation d’un projet de construction soumis à autorisation ne peut pas débuter avant que la décision d’approbation des plans soit entrée en force.[^26]
+<sup>1</sup> La réalisation d’un projet de construction soumis à autorisation ne peut pas débuter avant que la décision d’approbation des plans soit entrée en force.[^28]
 
 <sup>2</sup>
 
-L’autorité d’approbation peut accorder des dérogations avec l’approbation des plans:[^27]
+L’autorité d’approbation peut accorder des dérogations avec l’approbation des plans:[^29]
 
 - a. si les parties ont approuvé le début anticipé de la construction;
 - b. si les oppositions semblent vouées à l’échec et si le requérant peut garantir la remise en état des lieux, ou
@@ -319,23 +320,30 @@ L’autorité d’approbation peut accorder des dérogations avec l’approbatio
 
 Les adaptations ultérieures du projet doivent être soumises à l’autorité d’approbation. En cas de modifications importantes, celle-ci ordonne une nouvelle procédure d’approbation des plans.
 
-###### Art. 32a[^28] Annonces au service cantonal du cadastre
+###### Art. 32a[^30] Devoirs d’annonce
 
-<sup>1</sup> L’autorité d’approbation informe le service cantonal du cadastre de l’ouverture d’une procédure d’approbation des plans.
+<sup>1</sup> L’autorité compétente pour l’approbation informe l’Office fédéral de topographie (swisstopo) de la clôture d’une procédure d’approbation des plans en lui transmettant la décision d’approbation des plans et les plans dont swisstopo a besoin.
 
-<sup>2</sup> Le maître d’ouvrage informe le service cantonal du cadastre, dans un délai de 20 jours après la fin des travaux de construction, de toute modification de ses constructions et installations rendant nécessaire une mise à jour de la mensuration officielle.
+<sup>2</sup>
+
+Pour les constructions et les installations qui nécessitent une mise à jour de la mensuration officielle ou de la mensuration nationale, le maître d’ouvrage informe swisstopo dans un délai de 20 jours, en lui remettant les plans de planification dont il a besoin:
+
+- a. du début des travaux, et
+- b. de l’achèvement des travaux.
+
+<sup>3</sup> Si un projet se situe en tout ou en partie hors de la zone à bâtir, le maître d’ouvrage transmet en même temps que l’information à swisstopo de l’achèvement des travaux, les plans en vigueur visés à l’art. 9, let. q, sous forme de géodonnées, à l’autorité cantonale compétente visée à l’art. 25, al. 2, de la loi du 22 juin 1979 sur l’aménagement du territoire[^31].
 
 # Chapitre 6 Dispositions finales
 
 ###### Art. 33 Abrogation du droit en vigueur
 
-L’ordonnance du 25 septembre 1995 concernant la procédure d’octroi des permis de construire militaires[^29] est abrogée.
+L’ordonnance du 25 septembre 1995 concernant la procédure d’octroi des permis de construire militaires[^32] est abrogée.
 
 ###### Art. 34 Disposition transitoire
 
 Le nouveau droit est applicable aux phases des procédures en cours lors de l’entrée en vigueur de la présente ordonnance si lesdites phases sont, selon l’ancien droit, encore nécessaires bien que n’ayant pas encore débuté.
 
-###### Art. 34a[^30] Disposition transitoire de la modification du 19 août 2020
+###### Art. 34a[^33] Disposition transitoire de la modification du 19 août 2020
 
 Les procédures d’expropriation ouvertes avant l’entrée en vigueur de la présente modification et qui sont encore pendantes à l’entrée en vigueur sont régies par l’ancien droit.
 
@@ -357,19 +365,22 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2000.
 [^12]: RS 814.012
 [^13]: RS 921.01
 [^14]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^15]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^16]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^17]: Introduit par le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^18]: Abrogé par le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, avec effet au 1er janv. 2021 (RO 2020 3995).
-[^19]: RS 172.010
-[^20]: RS 814.011
-[^21]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^22]: RS 711
-[^23]: RS 711
+[^15]: Introduite par l’annexe ch. 2 de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^16]: RS 700.1
+[^17]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^18]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^19]: Introduit par le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^20]: Abrogé par le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, avec effet au 1er janv. 2021 (RO 2020 3995).
+[^21]: RS 172.010
+[^22]: RS 814.011
+[^23]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
 [^24]: RS 711
-[^25]: Abrogée par le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, avec effet au 1er janv. 2021 (RO 2020 3995).
-[^26]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^27]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^28]: Introduit par l’annexe ch. 2 de l’O du 21 mai 2008 (RO 2008 2745). Nouvelle teneur selon l’annexe ch. 4 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
-[^29]: [RO 1995 4784]
-[^30]: Introduit par le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^25]: RS 711
+[^26]: RS 711
+[^27]: Abrogée par le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, avec effet au 1er janv. 2021 (RO 2020 3995).
+[^28]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^29]: Nouvelle teneur selon le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^30]: Introduit par l’annexe ch. 2 de l’O du 21 mai 2008 (RO 2008 2745). Nouvelle teneur selon l’annexe ch. 2 de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^31]: RS 700
+[^32]: [RO 1995 4784]
+[^33]: Introduit par le ch. I 2 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
