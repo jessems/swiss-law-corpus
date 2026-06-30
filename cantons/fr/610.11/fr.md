@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.11"
 title: "Ausführungsreglement zum Gesetz über den Finanzhaushalt des Staates"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257153/fr"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/261176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4936"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 610.11
 Règlement d'exécution de la loi sur les finances de l'Etat
 (RFE)
-du 12.03.1996 (version entrée en vigueur le 01.01.2026)
+du 12.03.1996 (version entrée en vigueur le 01.07.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 25 novembre 1994 sur les finances de l'Etat (LFE);
@@ -24,7 +24,7 @@ Arrête:
 Dispositions générales
 
 Art. 1
-Champ d'application (art. 2 al. 1 et 2 LFE)
+Champ d'application (art. 2 al. 1 et 2 LFE 1))
 1
 La législation sur les finances de l'Etat s'applique à la gestion des finances
 de l'ensemble des organes de l'Etat, y compris à celle des établissements érigés en personnes morales, des organes de l'ordre judiciaire et des organes de
@@ -42,6 +42,10 @@ e) les Etablissements de Bellechasse.
 4
 Le Secrétariat du Grand Conseil et la Chancellerie d'Etat exercent, en matière financière, les attributions d'une Direction.
 
+1)
+
+RSF 610.1
+
 1
 
 610.11
@@ -49,13 +53,13 @@ Le Secrétariat du Grand Conseil et la Chancellerie d'Etat exercent, en matière
 Finances de l'Etat – R
 
 Art. 2
-Application partielle (art. 2 al. 3 LFE)
+Application partielle (art. 2 al. 3 LFE 2))
 1
 L'autorité qui décide de l'octroi d'une aide financière peut en subordonner
 l'allocation au respect, par le bénéficiaire, des principes de la gestion financière, des principes de la comptabilité et des règles en matière de contrôle des
-comptes, énoncés dans la loi sur les finances de l'Etat.
+comptes, énoncés dans la loi sur les finances de l'Etat 3).
 Art. 2a
-Trésorier d'Etat (art. 46 al. 2 LFE)
+Trésorier d'Etat (art. 46 al. 2 LFE 4))
 1
 Le chef de l'Administration des finances porte le titre de trésorier d'Etat.
 2
@@ -63,16 +67,16 @@ Le chef de l'Administration des finances porte le titre de trésorier d'Etat.
 Principes de la politique et de la gestion financières
 
 Art. 3
-Politique financière (art. 3 LFE)
+Politique financière (art. 3 LFE 5))
 1
 Le degré d'autofinancement est considéré comme suffisant lorsque l'excédent de revenus du compte de résultats, avant amortissements du patrimoine
 administratif et avant attributions ou prélèvements sur les fonds, les financements spéciaux et le capital propre, couvre au moins 80 % des dépenses
 nettes d'investissements.
 2
 Les charges financières de l'Etat consacrées au service de la dette (intérêts
-passifs) ne doivent en principe pas dépasser 10% des impôts cantonaux.
+passifs) ne doivent en principe pas dépasser 10 % des impôts cantonaux.
 Art. 4
-Légalité (art. 4 LFE)
+Légalité (art. 4 LFE 6))
 1
 Les Directions, établissements et services vérifient pour toute dépense
 l'existence d'une base légale suffisante.
@@ -86,29 +90,42 @@ d) des ordonnances ou arrêtés du Conseil d'Etat lorsqu'ils ont trait aux
 moyens en personnel, en locaux et en matériel nécessaires à l'activité
 administrative. Toutefois, ces actes ne constituent pas une base légale
 suffisante pour engager des dépenses destinées à une construction nouvelle.
-Art. 5
-Evaluation financière (art. 8 LFE)
-1
-Pour l'évaluation financière des projets de lois, l'estimation des dépenses répétitives (notamment personnel, location, dépenses de fonctionnement) doit
-porter sur les cinq premières années d'application.
+2)
+3)
+4)
+5)
+6)
+
+RSF 610.1
+RSF 610.1
+RSF 610.1
+RSF 610.1
+RSF 610.1
+
 2
 
 610.11
 
 Finances de l'Etat – R
 
+Art. 5
+Evaluation financière (art. 8 LFE 7))
+1
+Pour l'évaluation financière des projets de lois, l'estimation des dépenses répétitives (notamment personnel, location, dépenses de fonctionnement) doit
+porter sur les cinq premières années d'application.
+2
 La même règle s'applique aux décrets et arrêtés, à moins que leur durée de
 validité ne soit plus courte.
-2
-
 3
-3.1
 
 Comptabilité
+
+3.1
+
 Dispositions générales
 
 Art. 6
-Principes (art. 11 al. 2 LFE)
+Principes (art. 11 al. 2 LFE 8))
 1
 La comptabilité est établie selon les principes généraux suivants:
 a) annualité: le budget et les comptes sont établis pour l'année civile;
@@ -120,14 +137,32 @@ d) publicité: le budget et les comptes sont publiés;
 e) unité: un seul budget et un seul compte doivent consigner toutes les dépenses et toutes les recettes de l'Etat faisant partie du périmètre de
 consolidation fixé;
 f)
-clarté: chaque rubrique de la comptabilité doit être libellée de façon intelligible et non équivoque;
-g) exactitude: les montants inscrits au budget doivent être estimés rigoureusement. La comptabilisation doit se faire sur les positions comptables adéquates et conformément au budget;
-h) sincérité: la comptabilité ne doit contenir aucune donnée fictive ou dénaturée;
+g)
+
+h)
 i)
+
+7)
+8)
+
+clarté: chaque rubrique de la comptabilité doit être libellée de façon intelligible et non équivoque;
+exactitude: les montants inscrits au budget doivent être estimés rigoureusement. La comptabilisation doit se faire sur les positions comptables adéquates et conformément au budget;
+sincérité: la comptabilité ne doit contenir aucune donnée fictive ou dénaturée;
 produit brut: les dépenses et les recettes doivent figurer au budget et
 dans les comptes à leur montant brut. Les opérations de compensation
 entre les dépenses et les recettes sont interdites;
+
+RSF 610.1
+RSF 610.1
+
+3
+
+610.11
+
+Finances de l'Etat – R
+
 j)
+
 échéance: les dépenses doivent être comptabilisées au plus tard à la date
 où elles sont échues. Les recettes doivent être comptabilisées à la date
 où elles sont facturées, à l'exception des subventions, qui peuvent être
@@ -136,15 +171,7 @@ comptabilisées en règle générale selon le principe de délimitation des
 impôts;
 k) spécialité qualitative: un crédit ne peut être affecté qu'au but pour lequel
 il est octroyé. La disposition relative au transfert de crédit est réservée;
-
-3
-
-610.11
-
-Finances de l'Etat – R
-
 l)
-
 spécialité quantitative: une dépense ne peut être engagée que jusqu'à
 concurrence du montant arrêté dans le budget. Demeurent réservées les
 dispositions relatives au dépassement de crédit et au crédit supplémentaire;
@@ -165,37 +192,46 @@ Pièces justificatives
 1
 Chaque opération comptable doit être fondée sur une pièce justificative, munie du visa de contrôle ou d'une validation électronique de la personne compétente.
 Art. 7a
-Annexes aux comptes (art. 12 let. e LFE)
+Annexes aux comptes (art. 12 let. e LFE 9))
 1
 Les annexes aux comptes de l'Etat contiennent notamment:
 a) une description des règles régissant la présentation des comptes et des
 informations sur les dérogations au modèle comptable harmonisé
 (MCH2);
 b) les statistiques par nature et fonctionnelle ainsi qu'une série d'indicateurs statistiques de référence;
-c) la liste des crédits supplémentaires ratifiés par le Grand Conseil;
-d) l'état du capital propre;
-e) le tableau des immobilisations;
-f)
-le tableau des investissements en cours;
-g) le tableau des provisions;
-h) l'inventaire des actions, parts sociales, prêts et participations;
-i)
-des informations complémentaires relatives aux participations de
-250'000 francs et plus;
+9)
+
+RSF 610.1
+
 4
 
 610.11
 
 Finances de l'Etat – R
 
+c)
+d)
+e)
+f)
+g)
+h)
+i)
 j)
 k)
 
+la liste des crédits supplémentaires ratifiés par le Grand Conseil;
+l'état du capital propre;
+le tableau des immobilisations;
+le tableau des investissements en cours;
+le tableau des provisions;
+l'inventaire des actions, parts sociales, prêts et participations;
+des informations complémentaires relatives aux participations de
+250'000 francs et plus;
 la liste des fonds et fondations;
 la liste des principaux engagements hors bilan ainsi que des informations complémentaires relatives aux entités qui y figurent.
 
 Art. 7b
-Réévaluation du patrimoine financier (art. 18 al. 7 LFE)
+Réévaluation du patrimoine financier (art. 18 al. 7 LFE 10))
 1
 Les éléments du patrimoine financier font l'objet d'une réévaluation, à la
 hausse ou à la baisse, au minimum tous les trois ans.
@@ -208,34 +244,22 @@ La réévaluation se fait en principe selon la valeur vénale à la date de réf
 Comptes de l'Etat
 
 Art. 8
-Investissements (art. 21 LFE) – Définition
+Investissements (art. 21 LFE 11)) – Définition
 1
 L'investissement est une dépense qui accroît la valeur du patrimoine administratif. Elle permet l'usage nouveau ou accru d'un bien sur plusieurs années.
 Art. 9
-Investissements (art. 21 LFE) – Limite
+Investissements (art. 21 LFE 12)) – Limite
 1
 Seuls les investissements dont le montant excède, par objet, 250'000 francs
 sont portés au débit du compte des investissements. Les investissements d'un
 montant moins élevé sont portés au débit du compte de résultats.
-Art. 9a
 
-Opérations extraordinaires (art. 19 al. 3 let. c et 20 al. 3 let. c
-LFE)
-1
-Peuvent être considérés comme extraordinaires les charges ou revenus, respectivement les dépenses ou recettes, non budgétisés atteignant 1 million de
-francs au minimum.
-2
-Ce montant est adaptable périodiquement par l'Administration des finances
-en fonction du renchérissement.
-Art. 10
-Imputations internes (art. 26 LFE)
-1
-Les imputations internes ont pour but une meilleure comparaison des coûts
-et une facturation plus précise à des tiers.
-2
-Les prestations effectuées entre les unités administratives de l'Etat doivent
-être comptabilisées dans les rubriques relatives aux imputations internes (39
-et 49).
+RSF 610.1
+RSF 610.1
+12)
+RSF 610.1
+10)
+11)
 
 5
 
@@ -243,6 +267,25 @@ et 49).
 
 Finances de l'Etat – R
 
+Art. 9a
+
+Opérations extraordinaires (art. 19 al. 3 let. c et 20 al. 3 let. c
+LFE 13))
+1
+Peuvent être considérés comme extraordinaires les charges ou revenus, respectivement les dépenses ou recettes, non budgétisés atteignant 1 million de
+francs au minimum.
+2
+Ce montant est adaptable périodiquement par l'Administration des finances
+en fonction du renchérissement.
+Art. 10
+Imputations internes (art. 26 LFE 14))
+1
+Les imputations internes ont pour but une meilleure comparaison des coûts
+et une facturation plus précise à des tiers.
+2
+Les prestations effectuées entre les unités administratives de l'Etat doivent
+être comptabilisées dans les rubriques relatives aux imputations internes (39
+et 49).
 Art. 11
 Comptabilité analytique
 1
@@ -251,7 +294,7 @@ une gestion économique de certaines tâches.
 2
 L'Administration des finances est informée avant l'introduction d'une comptabilité analytique.
 Art. 12
-Amortissements (art. 27 LFE)
+Amortissements (art. 27 LFE 15))
 1
 Les biens du patrimoine administratif sont en règle générale amortis sur leur
 valeur résiduelle au terme de l'année courante.
@@ -292,9 +335,25 @@ ments
 
 Equipements informatiques
 
+4
+
 40
 
-4
+RSF 610.1
+RSF 610.1
+15)
+RSF 610.1
+13)
+14)
+
+6
+
+610.11
+
+Finances de l'Etat – R
+Genres de biens
+
+Taux (%) Durée (années)
 
 Immobilisations incorporelles, dont brevets,
 concessions d'utilisation et logiciels
@@ -316,7 +375,7 @@ Terrains non bâtis, alpages, forêts, vignes
 pas d'amortissement
 
 Art. 13
-Provisions (art. 28 LFE)
+Provisions (art. 28 LFE 16))
 1
 Peut faire l'objet de provisions notamment une dépense qui résulte d'un engagement existant dont le montant dépasse 100'000 francs mais dont toutes
 les modalités ne sont pas encore arrêtées.
@@ -324,16 +383,10 @@ les modalités ne sont pas encore arrêtées.
 Le recours à des provisions présentant le caractère de réserve peut être exceptionnellement autorisé par le Conseil d'Etat. Ces provisions doivent être
 inscrites de manière explicite aux comptes et ne peuvent être utilisées qu'en
 conformité avec le but fixé lors de leur constitution.
-Art. 13a Préfinancements (art. 28a LFE)
+Art. 13a Préfinancements (art. 28a LFE 17))
 1
 Le préfinancement porte sur un investissement ou une subvention d'investissements.
-
-6
-
-610.11
-
-Finances de l'Etat – R
-
+2
 Il ne se justifie que pour des projets dont le coût est de 5 millions de francs
 au moins.
 3
@@ -343,21 +396,33 @@ Le préfinancement est dissout lorsque le but visé est atteint ou lorsque le
 projet pour lequel il a été constitué est abandonné. L'abandon du projet est
 décidé par le Conseil d'Etat, notamment si aucune dépense n'a été engagée
 dans un délai de sept ans après l'adoption de la base légale spécifique.
-2
-
 4
 
 Crédit d'engagement
 
 Art. 14
-Base de calcul (art. 30 LFE)
+Base de calcul (art. 30 LFE 18))
 1
 La somme des charges du dernier compte de résultats (résultat total) et des
 dépenses du dernier compte des investissements arrêtés par le Grand Conseil
 sert de base de calcul à l'obligation de recourir à la présentation d'un crédit
 d'engagement.
+
+RSF 610.1
+RSF 610.1
+18)
+RSF 610.1
+16)
+17)
+
+7
+
+610.11
+
+Finances de l'Etat – R
+
 Art. 15
-Crédit additionnel (art. 33 LFE)
+Crédit additionnel (art. 33 LFE 19))
 1
 La demande de crédit additionnel porte uniquement sur la dépense supplémentaire nette, soit après déduction des participations.
 Art. 16
@@ -380,13 +445,6 @@ Ce solde est bloqué et mis en réserve sur un compte d'attente.
 Le Conseil d'Etat décide, sur le préavis de la Direction concernée ou, le cas
 échéant, de la commission de bâtisse, de l'utilisation éventuelle de la réserve
 constituée sur le compte d'attente.
-
-7
-
-610.11
-
-Finances de l'Etat – R
-
 5
 
 Crédit budgétaire, budget et comptes de l'Etat
@@ -394,7 +452,7 @@ Crédit budgétaire, budget et comptes de l'Etat
 Art. 18
 
 Crédit supplémentaire (art. 35, 45 al. 2 let. d et 46 al. 1 let. d
-LFE)
+LFE 20))
 1
 La demande de crédit supplémentaire porte uniquement sur la dépense supplémentaire nette. Elle doit être dûment justifiée.
 2
@@ -407,11 +465,25 @@ Les dépassements de crédits portant sur des charges liées correspondant
 aux rubriques du plan comptable mentionnées dans l'annexe 1 peuvent aussi
 être compensés par une augmentation de revenus par rapport aux prévisions
 budgétaires.
-3
+
+19)
+20)
+
+RSF 610.1
+RSF 610.1
+
+8
+
+610.11
+
+Finances de l'Etat – R
+
 Chaque Direction transmet à l'Administration des finances ses projets d'arrêtés portant demandes de crédits supplémentaires au moins dix jours avant
 leur inscription à l'ordre du jour de la séance du Conseil d'Etat.
+3
+
 Art. 19
-Report de crédit (art. 37 LFE)
+Report de crédit (art. 37 LFE 21))
 1
 Un crédit ne peut être reporté que si les conditions suivantes sont réunies:
 a) le crédit porte sur une dépense d'investissements, d'entretien, de transformation ou liée à un projet prévue au budget;
@@ -427,13 +499,6 @@ peut être autorisé. En cas de différend, le Conseil d'Etat tranche.
 4
 Les reports de crédits font l'objet d'une demande dûment justifiée adressée à
 l'Administration des finances avant la fin de l'année civile.
-
-8
-
-610.11
-
-Finances de l'Etat – R
-
 Art. 20
 Transfert de crédit
 1
@@ -447,14 +512,28 @@ b) elle est inférieure à 25'000 francs;
 c) elle reste dans les limites du budget du groupe de comptes;
 d) elle a fait l'objet d'une demande écrite préalable.
 Art. 21
-Budget – Justification (art. 39 et 40 al. 2 LFE)
+Budget – Justification (art. 39 et 40 al. 2 LFE 22))
 1
 Chaque dépense et chaque recette fait l'objet d'une justification.
-2
+
+21)
+22)
+
+RSF 610.1
+RSF 610.1
+
+9
+
+610.11
+
+Finances de l'Etat – R
+
 Les justificatifs du budget explicitent les raisons des écarts entre le budget
 de l'année sous examen et celui de l'année précédente.
+2
+
 Art. 22
-Budget – Dépenses indispensables (art. 40 al. 3 LFE)
+Budget – Dépenses indispensables (art. 40 al. 3 LFE 23))
 1
 Sont considérés comme des dépenses indispensables à l'activité administrative:
 a) les charges de personnel;
@@ -462,7 +541,7 @@ b) les charges de fonctionnement indispensables à la poursuite des activités �
 c) les intérêts passifs.
 2
 Ces montants ne peuvent dépasser ceux qui ont été inscrits au dernier budget adopté par le Grand Conseil.
-Art. 22a Indicateurs conjoncturels (art. 40b al. 4 LFE)
+Art. 22a Indicateurs conjoncturels (art. 40b al. 4 LFE 24))
 1
 Lors de la fixation de ses objectifs budgétaires, le Conseil d'Etat prend en
 considération l'évolution de la situation conjoncturelle et de l'emploi ainsi que
@@ -473,19 +552,11 @@ de l'évolution du produit intérieur brut national et cantonal.
 3
 Il évalue la situation sur le marché du travail en se fondant sur le taux de
 chômage cantonal et le nombre de demandeurs d'emploi inscrits dans le canton.
-
-9
-
-610.11
-
-Finances de l'Etat – R
-
+4
 Il prend aussi en considération l'estimation des revenus fiscaux du Service
 cantonal des contributions et la statistique des salaires de la Caisse cantonale
 de compensation AVS.
-4
-
-Art. 22b Dérogations à la règle de l'équilibre (art. 40b al. 4 LFE)
+Art. 22b Dérogations à la règle de l'équilibre (art. 40b al. 4 LFE 25))
 1
 Il peut être dérogé à la règle de l'équilibre du budget lorsqu'au moins une
 des conditions suivantes est remplie:
@@ -494,27 +565,13 @@ trimestre précédent est négatif durant deux trimestres consécutifs;
 b) le taux de chômage ou le taux de demandeurs d'emploi dans le canton
 dépasse respectivement 5 et 7 %;
 c) la variation annuelle des revenus fiscaux et des salaires est négative.
-Art. 22c Besoins financiers exceptionnels (art. 40c al. 2 let. a LFE)
-1
-Peuvent être considérés comme exceptionnels les besoins financiers découlant à la fois d'événements ou situations:
-a) uniques, ou à tout le moins extrêmement rares;
-b) échappant au contrôle des autorités cantonales;
-c) pour lesquels il a été impossible de constituer des préfinancements ou
-des provisions;
-d) présentant une importance majeure pour le canton et sa population.
-Art. 22d Recettes extraordinaires (art. 40d al. 3 LFE)
-1
-Sont considérées comme extraordinaires les recettes non budgétisées supérieures à 1 % du total des revenus, avant imputations internes, provenant:
-a) de la vente de participations financières;
-b) de la vente d'éléments du patrimoine financier;
-c) des legs et dons;
-d) d'autres rentrées exceptionnelles et uniques.
-Art. 23
-Base de calcul des centimes additionnels (art. 41 al. 6 LFE)
-1
-Les centimes additionnels peuvent affecter l'impôt sur le revenu et la fortune
-des personnes physiques, l'impôt sur le bénéfice et le capital des personnes
-morales, l'impôt minimal ainsi que l'impôt sur le bénéfice en capital.
+
+RSF 610.1
+RSF 610.1
+25)
+RSF 610.1
+23)
+24)
 
 10
 
@@ -522,8 +579,29 @@ morales, l'impôt minimal ainsi que l'impôt sur le bénéfice en capital.
 
 Finances de l'Etat – R
 
+Art. 22c Besoins financiers exceptionnels (art. 40c al. 2 let. a LFE 26))
+1
+Peuvent être considérés comme exceptionnels les besoins financiers découlant à la fois d'événements ou situations:
+a) uniques, ou à tout le moins extrêmement rares;
+b) échappant au contrôle des autorités cantonales;
+c) pour lesquels il a été impossible de constituer des préfinancements ou
+des provisions;
+d) présentant une importance majeure pour le canton et sa population.
+Art. 22d Recettes extraordinaires (art. 40d al. 3 LFE 27))
+1
+Sont considérées comme extraordinaires les recettes non budgétisées supérieures à 1 % du total des revenus, avant imputations internes, provenant:
+a) de la vente de participations financières;
+b) de la vente d'éléments du patrimoine financier;
+c) des legs et dons;
+d) d'autres rentrées exceptionnelles et uniques.
+Art. 23
+Base de calcul des centimes additionnels (art. 41 al. 6 LFE 28))
+1
+Les centimes additionnels peuvent affecter l'impôt sur le revenu et la fortune
+des personnes physiques, l'impôt sur le bénéfice et le capital des personnes
+morales, l'impôt minimal ainsi que l'impôt sur le bénéfice en capital.
 Art. 24
-Comptes de l'Etat (art. 42 al. 4 LFE)
+Comptes de l'Etat (art. 42 al. 4 LFE 29))
 1
 Des dépenses et des recettes de l'année en cours peuvent être comptabilisées
 dans le compte de l'année écoulée jusqu'à la date fixée dans les directives de
@@ -536,12 +614,29 @@ Art. 24a Crédits pluriannuels par groupe de prestations
 1
 Le Conseil d'Etat peut, dans le cadre du plan financier, octroyer aux unités
 administratives gérées par prestations des crédits portant sur plusieurs années.
-2
+
+RSF 610.1
+RSF 610.1
+28)
+RSF 610.1
+29)
+RSF 610.1
+26)
+27)
+
+11
+
+610.11
+
+Finances de l'Etat – R
+
 Les crédits pluriannuels octroyés par le Conseil d'Etat ne lient pas le Grand
 Conseil. Celui-ci se prononce sur les budgets annuels soumis par l'unité administrative.
 3
 L'unité administrative établit ses budgets annuels en respectant le cadre posé
 par les crédits pluriannuels.
+2
+
 Art. 24b Crédit supplémentaire
 1
 Le dépassement de crédit prévisible entraînant une péjoration du solde des
@@ -565,26 +660,22 @@ c) la charge est supérieure à 5000 francs.
 Les règles suivantes sont en outre applicables:
 a) la constitution et la dissolution des provisions sont soumises préalablement à l'Administration des finances par les Directions concernées. Le
 Conseil d'Etat tranche les différends;
-11
-
-610.11
-
-Finances de l'Etat – R
-
-b)
-c)
-
-la création et la dissolution des provisions sont enregistrées dans la
+b) la création et la dissolution des provisions sont enregistrées dans la
 comptabilité financière;
-les provisions qui n'ont pas été utilisées pour réaliser l'objectif prévu
+c) les provisions qui n'ont pas été utilisées pour réaliser l'objectif prévu
 sont dissoutes au plus tard trois ans après leur création.
-
 Art. 24d Transfert de crédit
 1
 Les transferts de moyens financiers entre prestations à l'intérieur d'un même
 groupe de prestations sont autorisés aux conditions suivantes:
 a) le solde des charges et revenus du groupe de prestations concerné ne
 doit pas être péjoré par rapport au budget;
+12
+
+610.11
+
+Finances de l'Etat – R
+
 b) la Direction concernée donne son accord;
 c) l'Administration des finances est informée.
 2
@@ -605,7 +696,7 @@ L'Administration des finances peut autoriser l'amortissement analytique de
 certaines prestations de service importantes et durables.
 5b
 
-Fonds d'infrastructures (art. 42abis LFE)
+Fonds d'infrastructures (art. 42abis LFE 30))
 
 Art. 24f Dotation maximale du fonds d'infrastructures
 1
@@ -614,24 +705,27 @@ francs.
 Art. 24g Utilisation du fonds d'infrastructures
 1
 Les moyens du fonds d'infrastructures contribuent au financement de projets
-relatifs à la mobilité ou à la formation.
+relatifs à la mobilité, à la formation ou au climat.
 2
 Ils peuvent exceptionnellement être utilisés pour des projets stratégiques
 dans d'autres domaines.
-
-12
-
-610.11
-
-Finances de l'Etat – R
-
+3
 Seuls les projets présentant un coût à la charge de l'Etat de 20 millions de
 francs au moins peuvent bénéficier du fonds d'infrastructures.
 4
 Le Conseil d'Etat réexamine l'allocation des moyens du fonds d'infrastructures dans le cadre du plan financier de législature. Il procède aux éventuels
 ajustements qui s'imposent et en informe la Commission des finances et de
 gestion.
-3
+
+30)
+
+RSF 610.1
+
+13
+
+610.11
+
+Finances de l'Etat – R
 
 6
 6.1
@@ -654,7 +748,7 @@ global de la dépense se rapportant à un seul objet.
 2
 Le fractionnement des coûts d'un même objet, pour se maintenir dans les limites de compétences, est prohibé.
 Art. 27
-Compétences – En général (art. 44 al. 2 let. i LFE)
+Compétences – En général (art. 44 al. 2 let. i LFE 31))
 1
 Le Conseil d'Etat engage toute dépense qui n'est pas expressément de la
 compétence d'une autre autorité.
@@ -664,18 +758,25 @@ d'attributions de mandats sont réservées.
 Art. 28
 
 Compétences – Charges de fonctionnement (art. 44 al. 3 et 45 al.
-3 LFE)
+3 LFE 32))
 1
-Les Directions sont compétentes pour engager les charges de fonctionnement nouvelles au sens de l'article 23 LFE ou celles qui appartiennent à la
+Les Directions sont compétentes pour engager les charges de fonctionnement nouvelles au sens de l'article 23 LFE 33) ou celles qui appartiennent à la
 classe 31 du plan comptable «Biens, services, marchandises et autres charges
 d'exploitation» dont la somme excède 50'000 francs.
 2
 Les services sont compétents pour engager toutes les autres charges de fonctionnement.
+3
 Les établissements sont compétents pour engager toutes leurs charges de
 fonctionnement, dans les limites fixées par la Direction dont ils dépendent.
-3
 
-13
+RSF 610.1
+RSF 610.1
+33)
+RSF 610.1
+31)
+32)
+
+14
 
 610.11
 
@@ -684,7 +785,7 @@ Finances de l'Etat – R
 Art. 29
 
 Compétences – Dépenses d'investissements (art. 44 al. 3 et 45 al.
-3 LFE)
+3 LFE 34))
 1
 La compétence d'engager une dépense d'investissement appartient:
 a) au Conseil d'Etat, lorsque la somme est supérieure à 100'000 francs;
@@ -724,13 +825,18 @@ compétences financières prévues aux articles 28 et 29.
 2
 Une Direction peut en tout temps retirer, totalement ou partiellement, les
 compétences financières qu'elle a déléguées à un service ou à un établissement.
-3
-La décision de retrait est portée à la connaissance de l'Administration des finances et de l'Inspection des finances.
-14
+34)
+
+RSF 610.1
+
+15
 
 610.11
 
 Finances de l'Etat – R
+
+La décision de retrait est portée à la connaissance de l'Administration des finances et de l'Inspection des finances.
+3
 
 6.2
 
@@ -774,7 +880,7 @@ Spécimen de signatures
 1
 Chaque autorité compétente en matière financière remet un spécimen des signatures à l'Administration des finances et à l'Inspection des finances.
 
-15
+16
 
 610.11
 
@@ -785,12 +891,14 @@ Finances de l'Etat – R
 Gestion financière
 
 Art. 38
-Direction des finances (art. 46 al. 1 LFE) – Directives (let. a et c)
+
+Direction des finances (art. 46 al. 1 LFE 35)) – Directives (let. a et
+c)
 1
 Le plan financier, le budget, les comptes de l'Etat, le plan comptable, les demandes de crédits supplémentaires et d'engagement sont élaborés conformément aux instructions émises par la Direction des finances.
 Art. 39
 
-Direction des finances (art. 46 al. 1 LFE) – Conservation des
+Direction des finances (art. 46 al. 1 LFE 36)) – Conservation des
 pièces comptables (let. a)
 1
 Les établissements et services conservent en règle générale leurs comptabilités et pièces comptables pendant cinq ans. Cette durée s'étend à six ans pour
@@ -800,39 +908,51 @@ la poste et aux banques doivent conserver les documents y relatifs durant dix
 ans.
 Art. 40
 
-Direction des finances (art. 46 al. 1 LFE) – Examen des incidences financières (let. e)
+Direction des finances (art. 46 al. 1 LFE 37)) – Examen des incidences financières (let. e)
 1
 Les projets de lois, de décrets, d'ordonnances ainsi que d'arrêtés, de contrats
 ou de conventions avec incidences financières doivent être soumis à l'Administration des finances au moins dix jours avant la date limite d'inscription à
 l'ordre du jour du Conseil d'Etat.
 Art. 41
 
-Direction des finances (art. 46 al. 1 LFE) – Service des paiements (let. f)
+Direction des finances (art. 46 al. 1 LFE 38)) – Service des paiements (let. f)
 1
 L'Administration des finances assure le service des paiements de l'Etat. Elle
 peut déléguer cette tâche à certains établissements et, à cet effet, leur accorder des avances de liquidités.
 Art. 42
-Direction des finances (art. 46 al. 1 LFE) – Liquidités (let. g)
+Direction des finances (art. 46 al. 1 LFE 39)) – Liquidités (let. g)
 1
 L'Administration des finances s'informe régulièrement de l'état des comptes
 postaux et des comptes bancaires des établissements et services.
 2
 Les fonds disponibles doivent lui être versés sans délai.
-Art. 43
 
-Direction des finances (art. 46 al. 1 LFE) – Blocage de paiements
-(let. g)
-1
-Lorsque la situation de trésorerie l'exige, la Direction des finances peut décider le blocage momentané des crédits de paiements.
+RSF 610.1
+RSF 610.1
+37)
+RSF 610.1
+38)
+RSF 610.1
+39)
+RSF 610.1
+35)
+36)
 
-16
+17
 
 610.11
 
 Finances de l'Etat – R
 
+Art. 43
+
+Direction des finances (art. 46 al. 1 LFE 40)) – Blocage de paiements (let. g)
+1
+Lorsque la situation de trésorerie l'exige, la Direction des finances peut décider le blocage momentané des crédits de paiements.
 Art. 44
-Direction des finances (art. 46 al. 1 LFE) – Autorisation (let. k)
+
+Direction des finances (art. 46 al. 1 LFE 41)) – Autorisation (let.
+k)
 1
 La création d'un service de caisse et de comptabilité, l'ouverture d'un
 compte postal ou d'un compte bancaire ont lieu avec l'accord de l'Administration des finances.
@@ -841,29 +961,49 @@ La double validation est exigée pour tous les mouvements intervenant sur
 ces comptes.
 Art. 45
 
-Etablissements et services (art. 47 al. 1 LFE) – Planification (let.
-a)
+Etablissements et services (art. 47 al. 1 LFE 42)) – Planification
+(let. a)
 1
 Les établissements et services procèdent à la planification de leurs engagements financiers et s'efforcent de répartir leurs dépenses de fonctionnement et
 d'investissements sur toute l'année.
 Art. 46
 
-Etablissements et services (art. 47 al. 1 LFE) – Pièces justificatives (let. b)
+Etablissements et services (art. 47 al. 1 LFE 43)) – Pièces justificatives (let. b)
 1
 La comptabilisation des dépenses et l'exécution des paiements se font sur le
 vu de factures, situations et décomptes originaux établis par les entreprises,
 fournisseurs et maîtres d'état.
 Art. 47
 
-Etablissements et services (art. 47 al. 1 LFE) – Séparation de
+Etablissements et services (art. 47 al. 1 LFE 44)) – Séparation de
 fonctions (let. c)
 1
 Au sein d'un établissement ou d'un service, les fonctions de caissier et de
 comptable doivent, en principe, être assumées par des personnes différentes.
 2
 Celui qui donne l'ordre de paiement ne peut assumer les fonctions de caissier ou de comptable.
+
+RSF 610.1
+RSF 610.1
+42)
+RSF 610.1
+43)
+RSF 610.1
+44)
+RSF 610.1
+40)
+41)
+
+18
+
+610.11
+
+Finances de l'Etat – R
+
 Art. 48
-Etablissements et services (art. 47 al. 1 LFE) – Contrôle (let. c)
+
+Etablissements et services (art. 47 al. 1 LFE 45)) – Contrôle (let.
+c)
 1
 Les établissements et services tiennent un contrôle de leurs engagements financiers au moyen des documents de base, soit notamment des contrats, commandes, adjudications et promesses de subvention.
 2
@@ -873,30 +1013,23 @@ Ils tiennent, pour chaque crédit d'engagement, un contrôle qui porte notamment
 a) le solde du crédit;
 b) l'état des dépenses engagées et leurs échéances probables;
 c) le volume total des paiements effectués.
-
-17
-
-610.11
-
-Finances de l'Etat – R
-
 7
 
 Contrôle des finances
 
 Art. 49
-Adjudications et achats importants (art. 51 al. 1 let. f LFE)
+Adjudications et achats importants (art. 51 al. 1 let. f LFE 46))
 1
 Sont considérés comme importants les adjudications et les achats de matériel et d'équipement d'un coût supérieur à 200'000 francs.
 Art. 50
-Obligation d'informer (art. 52 LFE)
+Obligation d'informer (art. 52 LFE 47))
 1
 Les décisions du Grand Conseil et du Conseil d'Etat, publiées ou non publiées, ayant une portée financière doivent être transmises par le Secrétariat
 du Grand Conseil ou la Chancellerie d'Etat à l'Inspection des finances.
 2
 Les modalités de cette transmission d'informations sont réglées avec l'Inspection des finances.
 Art. 51
-Rapports de contrôle (art. 53 LFE)
+Rapports de contrôle (art. 53 LFE 48))
 1
 Les rapports de l'Inspection des finances sont adressés à la Commission des
 finances et de gestion, au Conseil d'Etat, à la Direction concernée, à la Direction des finances, à l'Administration des finances et, à moins qu'il n'en résulte
@@ -907,8 +1040,23 @@ adressés au conseiller d'Etat-Directeur suppléant.
 Le rapport de contrôle est signé par l'inspecteur qui a effectué la révision. Il
 est visé par le chef de l'Inspection des finances, qui certifie ainsi en avoir pris
 connaissance et en approuver la teneur.
+RSF 610.1
+RSF 610.1
+47)
+RSF 610.1
+48)
+RSF 610.1
+45)
+46)
+
+19
+
+610.11
+
+Finances de l'Etat – R
+
 Art. 52
-Découverte d'irrégularités (art. 55 LFE)
+Découverte d'irrégularités (art. 55 LFE 49))
 1
 Les mesures conservatoires peuvent consister en un blocage des paiements,
 une suppression du droit à la signature, une mise en sécurité de données et de
@@ -929,27 +1077,13 @@ Art. 55
 Abrogations
 1
 Sont abrogés:
-a)
-
-l'arrêté du 7 mai 1990 concernant les crédits d'engagement (RSF
+a) l'arrêté du 7 mai 1990 concernant les crédits d'engagement (RSF
 610.15);
-18
-
-610.11
-
-Finances de l'Etat – R
-
-b)
-
-c)
-d)
-
-l'arrêté du 14 septembre 1992 concernant l'indexation et l'utilisation des
+b) l'arrêté du 14 septembre 1992 concernant l'indexation et l'utilisation des
 montants disponibles dans les crédits d'engagement et les adjudications
 (RSF 610.16);
-l'arrêté du 1er juillet 1975 concernant les directives générales pour l'exécution du budget de l'Etat (RSF 611.31);
-l'arrêté du 25 mars 1986 concernant les rapports de contrôle de l'Inspection des finances (RSF 614.21).
-
+c) l'arrêté du 1er juillet 1975 concernant les directives générales pour l'exécution du budget de l'Etat (RSF 611.31);
+d) l'arrêté du 25 mars 1986 concernant les rapports de contrôle de l'Inspection des finances (RSF 614.21).
 Art. 56
 Entrée en vigueur
 1
@@ -961,10 +1095,14 @@ ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
 Annexe 2:
 
+49)
+
 Liste des charges liées au sens de l'article 18 al. 2bis
 Compétences financières (section 6)
 
-19
+RSF 610.1
+
+20
 
 610.11
 
@@ -1125,7 +1263,7 @@ modifié
 modifié
 modifié
 
-20
+21
 
 Entrée en
 vigueur
@@ -1279,6 +1417,7 @@ Elément touché
 15.12.2025
 15.12.2025
 15.12.2025
+31.03.2026
 
 Art. 13a
 Art. 14
@@ -1321,6 +1460,7 @@ Art. 35 al. 3
 Art. 36 al. 1
 Art. 44 al. 2
 Annexe 2
+Art. 24g al. 1
 
 Type de
 modification
@@ -1365,6 +1505,7 @@ modifié
 modifié
 modifié
 contenu modifié
+modifié
 
 Entrée en
 vigueur
@@ -1409,13 +1550,13 @@ vigueur
 01.01.2026
 01.01.2026
 01.01.2026
+01.07.2026
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.1996
-01.01.2003
 
 Source (ROF depuis 2002)
 
@@ -1460,30 +1601,28 @@ Source (ROF depuis 2002)
 2025_104
 2025_104
 2025_104
+2026_033
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 1
 
 Type de
 modification
 acte de base
-modifié
 
 Adoption
 12.03.1996
-14.11.2002
 
-21
+22
 
 BL/AGS 1996 f 149 / d 151
-2002_120
 
 610.11
 
 Finances de l'Etat – R
 Elément touché
+Art. 1
 Art. 1
 Art. 1
 Art. 1
@@ -1532,9 +1671,8 @@ Art. 24e
 Section 5b
 Art. 24f
 Art. 24g
+Art. 24g al. 1
 Section 6
-Art. 25 al. 1
-Art. 28
 
 Type de
 modification
@@ -1542,18 +1680,10 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
-introduit
 modifié
 modifié
-introduit
 modifié
 modifié
 modifié
@@ -1562,6 +1692,13 @@ introduit
 introduit
 modifié
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -1569,6 +1706,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -1586,11 +1725,11 @@ introduit
 introduit
 introduit
 introduit
-modifié
 modifié
 modifié
 
 Adoption
+14.11.2002
 04.02.2003
 18.05.2005
 04.11.2014
@@ -1639,14 +1778,14 @@ Adoption
 21.12.2010
 21.12.2010
 21.12.2010
+31.03.2026
 21.12.2010
-15.12.2025
-14.11.2002
 
-22
+23
 
 Entrée en
 vigueur
+01.01.2003
 01.01.2003
 01.06.2005
 01.01.2015
@@ -1695,11 +1834,11 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2011
+01.07.2026
 01.01.2011
-01.01.2026
-01.01.2003
 
 Source (ROF depuis 2002)
+2002_120
 2003_029
 2005_049
 2014_080
@@ -1748,14 +1887,15 @@ Source (ROF depuis 2002)
 2010_161
 2010_161
 2010_161
+2026_033
 2010_161
-2025_104
-2002_120
 
 610.11
 
 Finances de l'Etat – R
 Elément touché
+Art. 25 al. 1
+Art. 28
 Art. 28
 Art. 29
 Art. 29 al. 2
@@ -1797,6 +1937,8 @@ Type de
 modification
 modifié
 modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -1836,6 +1978,8 @@ Adoption
 
 Source (ROF depuis 2002)
 
+15.12.2025
+14.11.2002
 21.12.2010
 14.11.2002
 06.10.2025
@@ -1872,6 +2016,8 @@ Source (ROF depuis 2002)
 
 Entrée en
 vigueur
+01.01.2026
+01.01.2003
 01.01.2011
 01.01.2003
 01.11.2025
@@ -1918,8 +2064,10 @@ vigueur
 2025_074
 2025_104
 
-23
+24
 
+2025_104
+2002_120
 2010_161
 2002_120
 2025_074
