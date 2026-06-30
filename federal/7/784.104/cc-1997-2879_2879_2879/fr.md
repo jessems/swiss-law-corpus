@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Ordonnance du 6 octobre 1997 sur les ressources d'adressage dans le domaine des télécommunications (ORAT)"
 short: "ORAT"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20230901-fr-xml-8.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20260701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les ressources d’adressage <br>dans le domaine des téléco
 
 (ORAT)
 
-du 6 octobre 1997 (État le 1<sup>er</sup> septembre 2023)
+du 6 octobre 1997 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -572,53 +572,69 @@ Les numéros courts sont en principe constitués de trois chiffres, dont le prem
 
 <sup>2</sup> Les autres fournisseurs de services de télécommunication doivent offrir l’accès aux numéros courts à leurs clients au plus tard à la date de mise en service communiquée.
 
-###### Art. 28[^102] Services d’appel d’urgence
+###### Art. 28[^102] Service d’urgence
 
 <sup>1</sup>
 
-Des numéros courts sont disponibles pour les services d’appel d’urgence suivants:
+Un numéro court est disponible pour chacun des services d’urgence suivants:
 
-- a. numéro d’urgence européen;
+- a. appel d’urgence européen;
 - b. police, appel d’urgence;
 - c. feu, appel d’urgence;
-- d. sanitaire, appel d’urgence;
-- e. secours téléphonique pour les adultes;
-- f. secours téléphonique pour les enfants et les jeunes;
-- g. intoxication, appel d’urgence.
+- d. sanitaire, appel d’urgence.
 
-<sup>2</sup> Les services d’appel d’urgence doivent être exploités par des organisations reconnues par les autorités compétentes.
+<sup>2</sup> Les numéros courts sont attribués à des organisations reconnues par les autorités compétentes.
 
-###### Art. 29[^103] Services de sauvetage aérien
+<sup>3</sup> Si un identificateur reconnu au niveau international ou spécifique au pays (URN) est disponible, l’OFCOM l’attribue au service en accord avec les organisations visées à l’al. 2.
+
+<sup>4</sup> Il publie la liste des identificateurs attribués.
+
+###### Art. 28a[^103] Services d’aide et de conseil
+
+<sup>1</sup>
+
+Un numéro court est disponible pour chacun des services d’aide et de conseil suivants:
+
+- a. aide aux adultes;
+- b. aide aux enfants et aux jeunes;
+- c. aide aux victimes;
+- d. aide en cas d’intoxication.
+
+<sup>2</sup> Les numéros courts sont attribués à des organisations reconnues par les autorités compétentes.
+
+<sup>3</sup> L’art. 28, al. 3 et 4, s’applique par analogie.
+
+###### Art. 29[^104] Services de sauvetage aérien
 
 L’OFCOM peut attribuer un numéro court à quiconque entend fournir des services d’utilité générale de sauvetage aérien qui exigent l’intervention immédiate de spécialistes sur place.
 
 ###### Art. 30 Services d’information en matière de sécurité
 
-<sup>1</sup> L’OFCOM peut attribuer un numéro court à quiconque entend fournir des services d’information destinés à la sécurité publique dans le but d’informer ou de conseiller les appelants lors de situations de danger concrètes. [^104]
+<sup>1</sup> L’OFCOM peut attribuer un numéro court à quiconque entend fournir des services d’information destinés à la sécurité publique dans le but d’informer ou de conseiller les appelants lors de situations de danger concrètes. [^105]
 
 <sup>2</sup> Lors du dépôt de sa requête, le fournisseur doit établir de manière vraisemblable que son service enregistrera au moins un million d’appels par année.
 
-<sup>3</sup> Si le nombre d’appels exigé n’est pas atteint durant deux années civiles consécutives, le numéro court peut être révoqué.[^105]
+<sup>3</sup> Si le nombre d’appels exigé n’est pas atteint durant deux années civiles consécutives, le numéro court peut être révoqué.[^106]
 
-<sup>4</sup> …[^106]
+<sup>4</sup> …[^107]
 
-###### Art. 31[^107]
+###### Art. 31[^108]
 
-###### Art. 31a[^108] Services de renseignements sur les annuaires
+###### Art. 31a[^109] Services de renseignements sur les annuaires
 
 <sup>1</sup> L’OFCOM peut attribuer un numéro court à quiconque entend fournir des services de renseignements sur les annuaires suisses des clients au service téléphonique public.
 
-<sup>1bis</sup> Le numéro attribué peut servir à la fourniture de services connexes offerts en sus des services de renseignements. L’OFCOM fixe les services connexes autorisés.[^109]
+<sup>1bis</sup> Le numéro attribué peut servir à la fourniture de services connexes offerts en sus des services de renseignements. L’OFCOM fixe les services connexes autorisés.[^110]
 
-<sup>2</sup> Lors du dépôt de sa requête, le fournisseur doit établir de manière vraisemblable que son service enregistrera un nombre d’appels par année correspondant au moins à 1 % du total des appels annuels sur les numéros courts attribués pour fournir des services de renseignements sur les annuaires. [^110]
+<sup>2</sup> Lors du dépôt de sa requête, le fournisseur doit établir de manière vraisemblable que son service enregistrera un nombre d’appels par année correspondant au moins à 1 % du total des appels annuels sur les numéros courts attribués pour fournir des services de renseignements sur les annuaires. [^111]
 
-<sup>3</sup> Si le nombre d’appels exigé n’est pas atteint durant deux années civiles consécutives, le numéro court peut être révoqué.[^111]
+<sup>3</sup> Si le nombre d’appels exigé n’est pas atteint durant deux années civiles consécutives, le numéro court peut être révoqué.[^112]
 
-<sup>3bis</sup> …[^112]
+<sup>3bis</sup> …[^113]
 
 <sup>4</sup> L’OFCOM édicte les prescriptions techniques et administratives nécessaires.
 
-###### Art. 31b[^113] Numéros courts pour les services harmonisés au niveau européen
+###### Art. 31b[^114] Numéros courts pour les services harmonisés au niveau européen
 
 <sup>1</sup> L’OFCOM peut attribuer un numéro court à quiconque veut fournir un service avec un numéro de ce type reconnu par la CEPT et harmonisé au niveau européen.
 
@@ -626,25 +642,25 @@ L’OFCOM peut attribuer un numéro court à quiconque entend fournir des servic
 
 <sup>3</sup> Les numéros courts pour les services harmonisés au niveau européen peuvent revêtir un format autre que celui énoncé à l’art. 26 en ce qui concerne le nombre de chiffres.
 
-<sup>3bis</sup> Les communications à destination des numéros courts pour des services à valeur sociale harmonisés au niveau européen doivent être gratuites pour l’appelant. [^114]
+<sup>3bis</sup> … [^115]
 
 <sup>4</sup> L’OFCOM peut édicter des conditions d’utilisation pour les numéros courts utilisés pour fournir des services harmonisés au niveau européen.
 
-###### Art. 32[^115] Annuaire et service de commutation pour malvoyants et personnes à mobilité réduite
+###### Art. 32[^116] Annuaire et service de commutation pour malvoyants et personnes à mobilité réduite
 
-L’accès à l’annuaire et au service de commutation pour malvoyants et personnes à mobilité réduite au sens de l’art. 15, al. 1, let. f, de l’ordonnance du 9 mars 2007 sur les services de télécommunication[^116] doit être assuré par le biais de numéros courts.
+L’accès à l’annuaire et au service de commutation pour malvoyants et personnes à mobilité réduite au sens de l’art. 15, al. 1, let. f, de l’ordonnance du 9 mars 2007 sur les services de télécommunication[^117] doit être assuré par le biais de numéros courts.
 
-###### Art. 33[^117] Libre choix du fournisseur des liaisons nationales et internationales
+###### Art. 33[^118] Libre choix du fournisseur des liaisons nationales et internationales
 
 Sur demande, l’OFCOM peut attribuer à un fournisseur de services de télécommunication des numéros courts pour le libre choix du fournisseur des liaisons nationales et internationales.
 
 ###### Art. 34 Obligation d’informer
 
-<sup>1</sup> Les titulaires de numéros courts doivent communiquer à l’OFCOM, pour la fin de chaque année civile, le nombre d’appels reçus par année. Sont exceptés les titulaires de numéros courts pour le libre choix du fournisseur au sens de l’art. 33.[^118]
+<sup>1</sup> Les titulaires de numéros courts doivent communiquer à l’OFCOM, pour la fin de chaque année civile, le nombre d’appels reçus par année. Sont exceptés les titulaires de numéros courts pour le libre choix du fournisseur au sens de l’art. 33.[^119]
 
 <sup>2</sup> L’OFCOM peut exiger du fournisseur de services de télécommunication par l’intermédiaire duquel le titulaire du numéro court propose son service qu’il lui remette une attestation du nombre annuel d’appels reçus.
 
-# Chapitre 3 Ressources d’adressage du plan de numérotation X.121[^119] (DNIC)
+# Chapitre 3 Ressources d’adressage du plan de numérotation X.121[^120] (DNIC)
 
 ###### Art. 35 Attribution
 
@@ -663,13 +679,13 @@ La demande doit contenir les indications suivantes:
 
 <sup>4</sup> L’OFCOM pourra partager effectivement un DNIC entre plusieurs titulaires à partir du moment où 75 pour cent des DNIC attribués à la Suisse seront occupés.
 
-<sup>5</sup> Il traite les demandes d’attribution de dixièmes de DNIC dans l’ordre d’arrivée et pour autant que les DNIC attribués à la Suisse soient encore disponibles.[^120]
+<sup>5</sup> Il traite les demandes d’attribution de dixièmes de DNIC dans l’ordre d’arrivée et pour autant que les DNIC attribués à la Suisse soient encore disponibles.[^121]
 
 ###### Art. 36 Réattribution
 
 Tout DNIC ou dixième de DNIC attribué peut être immédiatement réattribué par l’OFCOM à un autre titulaire avec l’accord du titulaire actuel.
 
-# Chapitre 4 Autres ressources d’adressage[^121]
+# Chapitre 4 Autres ressources d’adressage[^122]
 
 ###### Art. 37 Attribution d’un nom d’ADMD
 
@@ -683,13 +699,13 @@ Tout DNIC ou dixième de DNIC attribué peut être immédiatement réattribué p
 
 ###### Art. 38 Attribution d’un nom de PRMD
 
-<sup>1</sup> L’OFCOM attribue au requérant le nom de PRMD requis si ce nom n’a pas encore été attribué en Suisse.[^122]
+<sup>1</sup> L’OFCOM attribue au requérant le nom de PRMD requis si ce nom n’a pas encore été attribué en Suisse.[^123]
 
 <sup>2</sup> Il n’examine pas si le requérant a le droit d’utiliser le nom requis.
 
 ###### Art. 39 Attribution d’un nom de RDN
 
-<sup>1</sup> L’OFCOM attribue au requérant le nom de RDN requis si ce nom n’a pas encore été attribué en Suisse.[^123]
+<sup>1</sup> L’OFCOM attribue au requérant le nom de RDN requis si ce nom n’a pas encore été attribué en Suisse.[^124]
 
 <sup>2</sup> Il n’examine pas si le requérant a le droit d’utiliser le nom requis.
 
@@ -706,9 +722,9 @@ S’il entend exploiter un first level DSA, il est tenu de:
 
 ###### Art. 40 Attribution d’adresses NSAP
 
-<sup>1</sup> L’OFCOM peut attribuer au requérant une adresse NSAP selon le format ISO-DCC ou le format ISO-ICD tels qu’ils sont définis dans la recommandation UIT-T X.213[^124]/ISO/IEC 8348[^125].
+<sup>1</sup> L’OFCOM peut attribuer au requérant une adresse NSAP selon le format ISO-DCC ou le format ISO-ICD tels qu’ils sont définis dans la recommandation UIT-T X.213[^125]/ISO/IEC 8348[^126].
 
-<sup>2</sup> L’attribution des adresses NSAP selon le format ISO-DCC se fonde sur la norme suisse SN 074 020[^126].
+<sup>2</sup> L’attribution des adresses NSAP selon le format ISO-DCC se fonde sur la norme suisse SN 074 020[^127].
 
 <sup>3</sup> L’attribution des adresses NSAP selon le format ISO-ICD se fonde sur les prescriptions techniques et administratives de l’OFCOM.
 
@@ -718,11 +734,11 @@ S’il entend exploiter un first level DSA, il est tenu de:
 
 <sup>2</sup> Il est responsable du caractère unique des adresses NSAP attribuées dans son domaine d’adresses.
 
-<sup>3</sup> Il ne peut communiquer qu’avec des systèmes dont les adresses NSAP ont été légitimement attribuées au sein de la hiérarchie d’adresses NSAP mentionnée dans la recommandation UIT-T X.213[^127] ¦ ISO/IEC 8348[^128], annexe A.[^129]
+<sup>3</sup> Il ne peut communiquer qu’avec des systèmes dont les adresses NSAP ont été légitimement attribuées au sein de la hiérarchie d’adresses NSAP mentionnée dans la recommandation UIT-T X.213[^128] ¦ ISO/IEC 8348[^129], annexe A.[^130]
 
 ###### Art. 42 Attribution d’un ICD
 
-<sup>1</sup> Quiconque désire utiliser un code ICD selon la norme 6523 de l’ISO/IEC[^130] doit en faire la demande à l’OFCOM.[^131]
+<sup>1</sup> Quiconque désire utiliser un code ICD selon la norme 6523 de l’ISO/IEC[^131] doit en faire la demande à l’OFCOM.[^132]
 
 <sup>2</sup> Si la demande remplit les conditions requises, l’OFCOM la transmet à l’organisme international compétent pour l’attribution.
 
@@ -733,74 +749,74 @@ S’il entend exploiter un first level DSA, il est tenu de:
 L’OFCOM attribue au requérant un identificateur d’objet qui dépend des branches attribuées à la Suisse lorsque:
 
 - a. celui-ci est utilisé conformément aux normes internationales;
-- b. le requérant ne s’est pas vu attribuer un autre identificateur d’objet suisse de même type.[^132]
+- b. le requérant ne s’est pas vu attribuer un autre identificateur d’objet suisse de même type.[^133]
 
-<sup>2</sup> Il définit la structure des identificateurs d’objet qui dépendent des branches attribuées à la Suisse.[^133]
+<sup>2</sup> Il définit la structure des identificateurs d’objet qui dépendent des branches attribuées à la Suisse.[^134]
 
-<sup>3</sup> L’attribution des identificateurs d’objets se fonde sur la recommandation UIT-T X.680[^134] ¦ ISO/IEC 8824[^135] ainsi que sur les prescriptions de l’OFCOM.[^136]
+<sup>3</sup> L’attribution des identificateurs d’objets se fonde sur la recommandation UIT-T X.680[^135] ¦ ISO/IEC 8824[^136] ainsi que sur les prescriptions de l’OFCOM.[^137]
 
 ###### Art. 44 Attribution d’un IIN
 
-<sup>1</sup> Quiconque désire utiliser un code IIN selon la recommandation E.118 de l’UIT-T[^137] doit en faire la demande à l’OFCOM.[^138]
+<sup>1</sup> Quiconque désire utiliser un code IIN selon la recommandation E.118 de l’UIT-T[^138] doit en faire la demande à l’OFCOM.[^139]
 
 <sup>2</sup> Si la demande remplit les conditions requises, l’OFCOM la transmet à l’organisme international compétent pour l’attribution.
 
-###### Art. 45[^139] Attribution d’un ISPC
+###### Art. 45[^140] Attribution d’un ISPC
 
 <sup>1</sup> Sur demande, l’OFCOM attribue un ISPC à quiconque offre un service de télécommunication international public interconnecté avec des services internationaux équivalents.
 
-<sup>1bis</sup> Il peut attribuer un ISPC à l’exploitant d’un réseau radio privé GSM-R lorsque celui-ci n’offre aucun service de télécommunication international public.[^140]
+<sup>1bis</sup> Il peut attribuer un ISPC à l’exploitant d’un réseau radio privé GSM-R lorsque celui-ci n’offre aucun service de télécommunication international public.[^141]
 
 <sup>2</sup> Il traite les demandes d’attribution d’ISPC dans l’ordre d’arrivée des requêtes, jusqu’à épuisement des ISPC attribués à la Suisse.
 
-<sup>3</sup> L’attribution des ISPC se fonde sur la recommandation Q.708 de l’UIT-T[^141].
+<sup>3</sup> L’attribution des ISPC se fonde sur la recommandation Q.708 de l’UIT-T[^142].
 
 ###### Art. 46 Attribution d’un NSPC
 
 <sup>1</sup> L’OFCOM attribue et gère les points sémaphores nationaux du réseau intermédiaire (NI=11).
 
-<sup>2</sup> L’exploitant d’une installation de télécommunication gère les points sémaphores de son propre réseau (NI=10) selon la recommandation Q.705 de l’UIT-T[^142].
+<sup>2</sup> L’exploitant d’une installation de télécommunication gère les points sémaphores de son propre réseau (NI=10) selon la recommandation Q.705 de l’UIT-T[^143].
 
-###### Art. 47[^143] Attribution d’un MNC
+###### Art. 47[^144] Attribution d’un MNC
 
 <sup>1</sup>
 
-Sur demande, l’OFCOM attribue à un fournisseur de services de télécommunication un Mobile Network Code (MNC) selon la recommandation E.212 de l’UIT-T[^144], pour autant que ce fournisseur:
+Sur demande, l’OFCOM attribue à un fournisseur de services de télécommunication un Mobile Network Code (MNC) selon la recommandation E.212 de l’UIT-T[^145], pour autant que ce fournisseur:
 
 - a. dispose d’une concession de radiocommunication GSM, UMTS, LTE ou pour une technique de téléphonie mobile comparable, ou qu’il
-- b. ait conclu avec le titulaire d’une concession de radiocommunication visée à la let. a un accord en vue de l’utilisation du réseau suisse de téléphonie mobile de ce dernier (itinérance nationale).[^145]
+- b. ait conclu avec le titulaire d’une concession de radiocommunication visée à la let. a un accord en vue de l’utilisation du réseau suisse de téléphonie mobile de ce dernier (itinérance nationale).[^146]
 
-<sup>1bis</sup> L’OFCOM peut attribuer un MNC à l’exploitant d’un réseau de télécommunication lorsque cela est nécessaire pour identifier le réseau dans le cadre de l’interconnexion avec des fournisseurs suisses ou étrangers.[^146]
+<sup>1bis</sup> L’OFCOM peut attribuer un MNC à l’exploitant d’un réseau de télécommunication lorsque cela est nécessaire pour identifier le réseau dans le cadre de l’interconnexion avec des fournisseurs suisses ou étrangers.[^147]
 
-<sup>2</sup> Il peut attribuer un MNC à l’exploitant d’un réseau radio privé GSM-R lorsque celui-ci n’offre aucun service de télécommunication.[^147]
+<sup>2</sup> Il peut attribuer un MNC à l’exploitant d’un réseau radio privé GSM-R lorsque celui-ci n’offre aucun service de télécommunication.[^148]
 
-<sup>2bis</sup> Il peut attribuer un MNC à un organe visé à l’art. 47, al. 1, LTC pour accomplir les tâches qui lui incombent dans le cadre des prestations de sécurité; si plusieurs réseaux partiels sont construits pour effectuer ces tâches, le MNC doit être utilisé en commun.[^148]
+<sup>2bis</sup> Il peut attribuer un MNC à un organe visé à l’art. 47, al. 1, LTC pour accomplir les tâches qui lui incombent dans le cadre des prestations de sécurité; si plusieurs réseaux partiels sont construits pour effectuer ces tâches, le MNC doit être utilisé en commun.[^149]
 
-<sup>3</sup> Il traite les demandes d’attribution d’un MNC dans l’ordre d’arrivée des requêtes, jusqu’à épuisement des MNC attribués à la Suisse.[^149]
+<sup>3</sup> Il traite les demandes d’attribution d’un MNC dans l’ordre d’arrivée des requêtes, jusqu’à épuisement des MNC attribués à la Suisse.[^150]
 
-###### Art. 47a[^150]
+###### Art. 47a[^151]
 
-###### Art. 47b[^151] Attribution d’un T-MNC pour les réseaux de radiocommunication PMR/PAMR
+###### Art. 47b[^152] Attribution d’un T-MNC pour les réseaux de radiocommunication PMR/PAMR
 
-<sup>1</sup> Sur demande, l’OFCOM attribue à quiconque offre un service de télécommunication un Tetra Mobile Network Code selon la norme ETS 300 392-1 de l’ETSI[^152].
+<sup>1</sup> Sur demande, l’OFCOM attribue à quiconque offre un service de télécommunication un Tetra Mobile Network Code selon la norme ETS 300 392-1 de l’ETSI[^153].
 
 <sup>2</sup> Il traite les demandes d’attribution de T-MNC dans l’ordre d’arrivée des requêtes, jusqu’à épuisement des T-MNC attribués à la Suisse.
 
-###### Art. 47c[^153] Attribution d’un indicatif d’appel pour la transmission de données sur les fréquences des radiocommunications à usage général
+###### Art. 47c[^154] Attribution d’un indicatif d’appel pour la transmission de données sur les fréquences des radiocommunications à usage général
 
-Sur demande, l’OFCOM attribue un indicatif d’appel selon l’appendice 42 du règlement des radiocommunications du 17 novembre 1995[^154] pour la transmission de données sur les fréquences des radiocommunications à usage général, comme l’exige le protocole de transmission de données par paquets (*packet radio*).
+Sur demande, l’OFCOM attribue un indicatif d’appel selon l’appendice 42 du règlement des radiocommunications du 17 novembre 1995[^155] pour la transmission de données sur les fréquences des radiocommunications à usage général, comme l’exige le protocole de transmission de données par paquets (*packet radio*).
 
-###### Art. 47d[^155] Attribution d’indicatifs d’appel et d’identifications <br>pour les radiocommunications maritimes et rhénanes
+###### Art. 47d[^156] Attribution d’indicatifs d’appel et d’identifications <br>pour les radiocommunications maritimes et rhénanes
 
-Sur demande, l’OFCOM attribue un indicatif d’appel et des identifications pour l’utilisation d’installations de radiocommunication au sens de l’art. 36, al. 1 et 2, de l’ordonnance du 18 novembre 2020 sur l’utilisation du spectre des fréquences de radiocommunication (OUS)[^156] pour la navigation en mer et sur le Rhin.
+Sur demande, l’OFCOM attribue un indicatif d’appel et des identifications pour l’utilisation d’installations de radiocommunication au sens de l’art. 36, al. 1 et 2, de l’ordonnance du 18 novembre 2020 sur l’utilisation du spectre des fréquences de radiocommunication (OUS)[^157] pour la navigation en mer et sur le Rhin.
 
-###### Art. 47e[^157] Attribution d’indicatifs d’appel <br>pour les radiocommunications aéronautiques
+###### Art. 47e[^158] Attribution d’indicatifs d’appel <br>pour les radiocommunications aéronautiques
 
-Sur demande, l’OFCOM attribue un indicatif d’appel pour l’utilisation d’installations de radiocommunication au sens de l’art. 36, al. 3, OUS[^158] en vue de participer aux radiocommunications aéronautiques.
+Sur demande, l’OFCOM attribue un indicatif d’appel pour l’utilisation d’installations de radiocommunication au sens de l’art. 36, al. 3, OUS[^159] en vue de participer aux radiocommunications aéronautiques.
 
-###### Art. 47f[^159] Attribution d’indicatifs d’appel pour les radioamateurs
+###### Art. 47f[^160] Attribution d’indicatifs d’appel pour les radioamateurs
 
-<sup>1</sup> Sur demande, l’OFCOM attribue à des personnes physiques et à des associations de radioamateurs un indicatif d’appel selon l’art. 19 et l’appendice 42 du règlement des radiocommunications du 17 novembre 1995[^160] et selon l’art. 44 OUS[^161] en vue de participer au service de radioamateurs.
+<sup>1</sup> Sur demande, l’OFCOM attribue à des personnes physiques et à des associations de radioamateurs un indicatif d’appel selon l’art. 19 et l’appendice 42 du règlement des radiocommunications du 17 novembre 1995[^161] et selon l’art. 44 OUS[^162] en vue de participer au service de radioamateurs.
 
 <sup>2</sup>
 
@@ -815,11 +831,11 @@ Les personnes physiques qui demandent à l’OFCOM un indicatif d’appel pour l
 
 ###### Art. 48 Attribution d’un code de prestataire
 
-Sur demande, l’OFCOM attribue un code de prestataire selon la recommandation T.35 de l’UIT-T[^162].
+Sur demande, l’OFCOM attribue un code de prestataire selon la recommandation T.35 de l’UIT-T[^163].
 
-###### Art. 49[^163] Attribution d’un code d’exploitant
+###### Art. 49[^164] Attribution d’un code d’exploitant
 
-<sup>1</sup> Quiconque désire utiliser un code d’exploitant selon la recommandation M.1400[^164] de l’UIT-T doit en faire la demande à l’OFCOM.
+<sup>1</sup> Quiconque désire utiliser un code d’exploitant selon la recommandation M.1400[^165] de l’UIT-T doit en faire la demande à l’OFCOM.
 
 <sup>2</sup> Si la demande remplit les conditions requises, l’OFCOM la transmet à l’organisme international compétent pour l’attribution.
 
@@ -843,17 +859,13 @@ Toute ressource d’adressage attribuée peut être immédiatement réattribuée
 
 <sup>2</sup> Il est habilité à conclure des accords internationaux portant sur des questions techniques ou administratives relatives à la présente ordonnance.
 
-<sup>3</sup> …[^165]
+<sup>3</sup> …[^166]
 
-## Section 2 Dispositions transitoires
+## Section 2 …
 
-###### Art. 53[^166]
+###### Art. 53[^167]
 
-###### Art. 54[^167] Numéros courts
-
-<sup>1</sup> Les numéros 1600, 161, 162 et 164 peuvent rester en service jusqu’à ce que les titulaires renoncent à les exploiter, mais au plus tard jusqu’au 31 décembre 2022. Ils doivent être utilisés conformément à la décision d’attribution. Si le nombre de 500 000 appels n’est pas atteint durant une année civile, le numéro concerné peut être révoqué. Les numéros ne peuvent être ni repris ni transférés à d’autres titulaires.
-
-<sup>2</sup> Les fournisseurs de services de dépannage qui sont titulaires du numéro 140 doivent cesser l’exploitation de ce numéro d’ici au 31 décembre 2025. Ils informent les personnes appelant ce numéro de sa prochaine mise hors service, mais n’ont pas le droit de leur indiquer un numéro de remplacement.[^168]
+###### Art. 54[^168]
 
 ###### Art. 54a[^169]
 
@@ -904,7 +916,9 @@ ICD (International Code Designator): désignation du format d’une adresse NSAP
 
 identificateur d’objet (Objektbezeichner, object identifier): valeur numérique permettant d’identifier avec précision un élément d’information utilisé lors d’un processus de communication.
 
-IEC (International Électrotechnical Commission): Commission électrotechnique internationale.
+IEC (International Electrotechnical Commission): Commission électrotechnique internationale.
+
+IETF (International Engineering Task Force): organisme de normalisation qui développe et promeut des normes Internet.
 
 IIN (Issuer Identifier Number): numéro identificateur d’entités émettrices de cartes internationales de facturation des télécommunications correspondant à la recommandation E.118 de l’UIT-T<sup>a</sup> et à la norme 7812-2 de l’ISO<sup>b</sup>.
 
@@ -934,11 +948,15 @@ RDN (Relative Distinguished Name). Noms de RDN: noms des inscriptions dans l’a
 
 Réseau intermédiaire (Zwischennetz, rete intermedia): réseau utilisé pour le découplage des réseaux de signalisation SS7 (Signalling System Number 7) selon les recommandations de la série Q.700 de l’UIT-T<sup>a</sup>.
 
+RFC (Requests for Comments): série de documents techniques et organisationnels concernant Internet publiée par RFC-Editor.
+
 SMS (Short Message Service): service permettant aux usagers d’échanger des messages contenant des textes courts, généralement à partir d’une installation terminale de téléphonie mobile.
 
 T-MNC (Tetra Mobile Network Code): code identifiant un réseau de radiocommunication PMR/PAMR selon la norme ETS 300 392-1 de l’ETSI.
 
 UIT-T: secteur de la normalisation de l’Union internationale des télécommunications.
+
+URN (Uniform Resource Name): identificateur uniforme de ressource pour les services d’urgence et les autres services connus, selon la RFC 5031 de l’IETF.
 
 - <sup>a</sup> Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
 - <sup>b</sup> Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20
@@ -1044,73 +1062,73 @@ UIT-T: secteur de la normalisation de l’Union internationale des télécommuni
 [^99]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5845).
 [^100]: Introduit par le ch. I de l’O du 19 fév. 2003, en vigueur depuis le 1er mars 2003 (RO 2003 397).
 [^101]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2003, en vigueur depuis le 1er mars 2003 (RO 2003 397).
-[^102]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
-[^103]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
-[^104]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5845).
-[^105]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4173).
-[^106]: Abrogé par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4173).
-[^107]: Abrogé par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 4775).
-[^108]: Introduit par le ch. I de l’O du 31 oct. 2001, en vigueur depuis le 15 nov. 2001 (RO 2001 2726).
-[^109]: Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 1039).
-[^110]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5845).
-[^111]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2003, en vigueur depuis le 1er mars 2003 (RO 2003 397).
-[^112]: Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039). Abrogé par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4173).
-[^113]: Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005 (RO 2005 691).
-[^114]: Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5845).
-[^115]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
-[^116]: RS 784.101.1
-[^117]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
+[^102]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
+[^103]: Introduit par l’annexe ch. 2 de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
+[^104]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
+[^105]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5845).
+[^106]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4173).
+[^107]: Abrogé par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4173).
+[^108]: Abrogé par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 4775).
+[^109]: Introduit par le ch. I de l’O du 31 oct. 2001, en vigueur depuis le 15 nov. 2001 (RO 2001 2726).
+[^110]: Introduit par le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 1039).
+[^111]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5845).
+[^112]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2003, en vigueur depuis le 1er mars 2003 (RO 2003 397).
+[^113]: Introduit par le ch. I de l’O du 9 mars 2007 (RO 2007 1039). Abrogé par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4173).
+[^114]: Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005 (RO 2005 691).
+[^115]: Introduit par le ch. I de l’O du 4 nov. 2009 (RO 2009 5845). Abrogé par l’annexe ch. 2 de l’O du 6 mai 2026, avec effet au 1er juil. 2026 (RO 2026 243).
+[^116]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
+[^117]: RS 784.101.1
 [^118]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
-[^119]: Recommandation de l’UIT-T. Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20.
-[^120]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1093).
-[^121]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
+[^119]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
+[^120]: Recommandation de l’UIT-T. Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20.
+[^121]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1093).
 [^122]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
 [^123]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
-[^124]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20.
-[^125]: Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
-[^126]: Cette norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^127]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20.
-[^128]: Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
-[^129]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999 (RO 1999 378).
-[^130]: Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
-[^131]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999 (RO 1999 378).
-[^132]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001, en vigueur depuis le 15 nov. 2001 (RO 2001 2726).
+[^124]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
+[^125]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20.
+[^126]: Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
+[^127]: Cette norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^128]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20.
+[^129]: Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
+[^130]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999 (RO 1999 378).
+[^131]: Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
+[^132]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999 (RO 1999 378).
 [^133]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001, en vigueur depuis le 15 nov. 2001 (RO 2001 2726).
-[^134]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20.
-[^135]: Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
-[^136]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005 (RO 2005 691).
-[^137]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
-[^138]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999 (RO 1999 378).
+[^134]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001, en vigueur depuis le 15 nov. 2001 (RO 2001 2726).
+[^135]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20.
+[^136]: Cette norme peut être obtenue auprès du Secrétariat central de l’Organisation internationale de normalisation, 1, rue de Varembé, 1211 Genève 20.
+[^137]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005 (RO 2005 691).
+[^138]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
 [^139]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999 (RO 1999 378).
-[^140]: Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005 (RO 2005 691).
-[^141]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
+[^140]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999 (RO 1999 378).
+[^141]: Introduit par le ch. I de l’O du 19 janv. 2005, en vigueur depuis le 1er fév. 2005 (RO 2005 691).
 [^142]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
-[^143]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999 (RO 1999 378).
-[^144]: Cette recommandation peut être téléchargée gratuitement sur le site Internet de l’Union internationale des télécommunications à l’adresse www.itu.int ou être obtenue gratuitement auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20.
-[^145]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4173).
-[^146]: Introduit par le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4173).
-[^147]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4775).
-[^148]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
-[^149]: Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er mars 2003 (RO 2003 4775).
-[^150]: Introduit par le ch. I de l’O du 14 déc. 1998 (RO 1999 378). Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6243).
-[^151]: Introduit par le ch. I de l’O du 31 oct. 2001, en vigueur depuis le 15 nov. 2001 (RO 2001 2726).
-[^152]: Cette norme peut être obtenue auprès de l’Institut européen des normes de télécommunication, 650, route des Lucioles, 06921 Sophia Antipolis, France.
-[^153]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6581).
-[^154]: RS 0.784.403.1
-[^155]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
-[^156]: RS 784.102.1
-[^157]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
-[^158]: RS 784.102.1
-[^159]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
-[^160]: RS 0.784.403.1
-[^161]: RS 784.102.1
-[^162]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
-[^163]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1093).
-[^164]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève.
-[^165]: Abrogé par le ch. I de l’O du 9 mars 2007, avec effet au 1er avr. 2007 (RO 2007 1039).
-[^166]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6243).
-[^167]: Nouvelle teneur selon le ch. I de l’O du 7 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4051).
-[^168]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
+[^143]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
+[^144]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999 (RO 1999 378).
+[^145]: Cette recommandation peut être téléchargée gratuitement sur le site Internet de l’Union internationale des télécommunications à l’adresse www.itu.int ou être obtenue gratuitement auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20.
+[^146]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4173).
+[^147]: Introduit par le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4173).
+[^148]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4775).
+[^149]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
+[^150]: Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er mars 2003 (RO 2003 4775).
+[^151]: Introduit par le ch. I de l’O du 14 déc. 1998 (RO 1999 378). Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6243).
+[^152]: Introduit par le ch. I de l’O du 31 oct. 2001, en vigueur depuis le 15 nov. 2001 (RO 2001 2726).
+[^153]: Cette norme peut être obtenue auprès de l’Institut européen des normes de télécommunication, 650, route des Lucioles, 06921 Sophia Antipolis, France.
+[^154]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6581).
+[^155]: RS 0.784.403.1
+[^156]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
+[^157]: RS 784.102.1
+[^158]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
+[^159]: RS 784.102.1
+[^160]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6243).
+[^161]: RS 0.784.403.1
+[^162]: RS 784.102.1
+[^163]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève 20
+[^164]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1093).
+[^165]: Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève.
+[^166]: Abrogé par le ch. I de l’O du 9 mars 2007, avec effet au 1er avr. 2007 (RO 2007 1039).
+[^167]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6243).
+[^168]: Abrogé par l’annexe ch. 2 de l’O du 6 mai 2026, avec effet au 1er juil. 2026 (RO 2026 243).
 [^169]: Introduit par le ch. I de l’O du 5 avr. 2000 (RO 2000 1093). Abrogé le ch. I de l’O du 9 mars 2007, avec effet au 1er avr. 2007 (RO 2007 1039).
 [^170]: Abrogés le ch. I de l’O du 9 mars 2007, avec effet au 1er avr. 2007 (RO 2007 1039).
 [^171]: Introduit par le ch. I de l’O du 19 déc. 2001 (RO 2002 273). Abrogé le ch. I de l’O du 9 mars 2007, avec effet au 1er avr. 2007 (RO 2007 1039).
