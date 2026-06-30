@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "121.110"
 title: "Verordnung zum Bürgerrechtsgesetz"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.110/versions/6403/show_as_json"
+version: "2026-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.110/versions/6801/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4448"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Bürgerrechtsgesetz
 
 (BüRV)
 
-Vom 12. Dezember 2017 (Stand 1. Oktober 2024)
+Vom 12. Dezember 2017 (Stand 1. Juli 2026)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -300,15 +300,11 @@ beschliesst:
 
 ###### § 30 Kantonale Gebühren
 
-<sup>1</sup> Das Migrationsamt erhebt von Ausländerinnen und Ausländern für die Aufnahme in das Bürgerrecht folgende Gebühren:
+<sup>1</sup> … \*
 
-- a) Personen bis 25 Jahre:
-- b) Personen über 25 Jahre:
-- c) Familien:
+<sup>2</sup> … \*
 
-<sup>2</sup> Das Migrationsamt erhebt von Schweizer Bürgerinnen und Bürgern für die Aufnahme in das Bürgerrecht folgende Gebühren (Einzelpersonen und Familien): Fr. 150. \*
-
-<sup>3</sup> Die Gebühren können in Ausnahmefällen bis zum doppelten Betrag erhöht oder bis zur Hälfte reduziert werden, wenn die Behandlung des Geschäfts einen erheblich über oder unter dem Durchschnitt liegenden Arbeitsaufwand erfordert.
+<sup>3</sup> … \*
 
 <sup>4</sup> … \*
 
@@ -316,27 +312,11 @@ beschliesst:
 
 <sup>6</sup> Für den Erlass der übrigen bürgerrechtlichen Verfügungen erhebt das Migrationsamt je nach Zeitaufwand: Fr. 100 bis 300.
 
-###### § 30a \* Erlass der kantonalen Gebühren
+###### § 30a \* …
 
-<sup>1</sup> Personen, die aufgrund von Erwerbsarmut, der Wahrnehmung von Betreuungsaufgaben, einer erstmaligen formalen Ausbildung oder wegen einer körperlichen, geistigen oder psychischen Behinderung oder einer schweren oder lang andauernden Krankheit Leistungen der Sozialhilfe beziehen, können einen Erlass der kantonalen Gebühren beantragen.
+###### § 31 \* …
 
-<sup>2</sup> Personen, die Ergänzungsleistungen beziehen, können einen hälftigen Erlass der kantonalen Gebühren beantragen.
-
-<sup>3</sup> Ein Gebührenerlass gemäss Abs. 1 oder 2 ist nur bei der erstmaligen Gesuchseinreichung möglich.
-
-<sup>4</sup> Will sich ein Ehepaar oder ein gleichgeschlechtliches Paar in eingetragener Partnerschaft von den Gebühren befreien lassen, so müssen die Kriterien gemäss Abs. 1 oder 2 von beiden Personen erfüllt werden.
-
-<sup>5</sup> Ausländerinnen und Ausländer, die in der Schweiz geboren sind, sowie Schweizer Bürgerinnen und Bürger werden bis zur Vollendung des 19. Lebensjahres bei der erstmaligen Gesuchseinreichung von den Gebühren gemäss § 30 Abs. 1 und 2 befreit.
-
-<sup>6</sup> Ist bei verheirateten oder in eingetragener Partnerschaft lebenden Paaren eine Person gemäss Abs. 5 von den Gebühren befreit, so trägt die andere die Gebühren für Einzelpersonen.
-
-###### § 31 Vorauszahlung
-
-<sup>1</sup> Das Migrationsamt bzw. die Bürgergemeinde, deren Bürgerrecht betroffen ist, setzt zur Vorauszahlung der Gebühren eine angemessene Frist. Wird die Vorauszahlung nicht innert Frist geleistet, so fällt das Gesuch dahin. Von den Gebühren befreite Personen sind im Umfang dieser Befreiung von der Vorauszahlungspflicht ausgenommen. \*
-
-###### § 32 Rückerstattung der kantonalen Gebühren
-
-<sup>1</sup> Wird ein Gesuch vor dem Erlass einer Verfügung zurückgezogen, so werden die dem Migrationsamt bezahlten Gebühren entsprechend dem Stand des Verfahrens zurückerstattet.
+###### § 32 \* …
 
 *Schlussbestimmung*
 
@@ -362,6 +342,12 @@ KB 16.12.2017
 | 12.01.2021 | 01.01.2021 | § 30a | eingefügt | KB 16.01.2021 |
 | 12.01.2021 | 01.01.2021 | § 31 Abs. 1 | geändert | KB 16.01.2021 |
 | 03.09.2024 | 01.10.2024 | § 30 Abs. 2 | geändert | KB 07.09.2024 |
+| 31.03.2026 | 01.07.2026 | § 30 Abs. 1 | aufgehoben | KB 04.04.2026 |
+| 31.03.2026 | 01.07.2026 | § 30 Abs. 2 | aufgehoben | KB 04.04.2026 |
+| 31.03.2026 | 01.07.2026 | § 30 Abs. 3 | aufgehoben | KB 04.04.2026 |
+| 31.03.2026 | 01.07.2026 | § 30a | aufgehoben | KB 04.04.2026 |
+| 31.03.2026 | 01.07.2026 | § 31 | aufgehoben | KB 04.04.2026 |
+| 31.03.2026 | 01.07.2026 | § 32 | aufgehoben | KB 04.04.2026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -375,11 +361,17 @@ KB 16.12.2017
 | § 11 Abs. 2, lit. f) | 12.01.2021 | 01.01.2021 | eingefügt | KB 16.01.2021 |
 | § 11 Abs. 3 | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
 | § 15 Abs. 2 | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
+| § 30 Abs. 1 | 31.03.2026 | 01.07.2026 | aufgehoben | KB 04.04.2026 |
 | § 30 Abs. 2 | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
 | § 30 Abs. 2 | 03.09.2024 | 01.10.2024 | geändert | KB 07.09.2024 |
+| § 30 Abs. 2 | 31.03.2026 | 01.07.2026 | aufgehoben | KB 04.04.2026 |
+| § 30 Abs. 3 | 31.03.2026 | 01.07.2026 | aufgehoben | KB 04.04.2026 |
 | § 30 Abs. 4 | 12.01.2021 | 01.01.2021 | aufgehoben | KB 16.01.2021 |
 | § 30 Abs. 5 | 12.01.2021 | 01.01.2021 | aufgehoben | KB 16.01.2021 |
 | § 30a | 12.01.2021 | 01.01.2021 | eingefügt | KB 16.01.2021 |
+| § 30a | 31.03.2026 | 01.07.2026 | aufgehoben | KB 04.04.2026 |
+| § 31 | 31.03.2026 | 01.07.2026 | aufgehoben | KB 04.04.2026 |
 | § 31 Abs. 1 | 12.01.2021 | 01.01.2021 | geändert | KB 16.01.2021 |
+| § 32 | 31.03.2026 | 01.07.2026 | aufgehoben | KB 04.04.2026 |
 
 [^1]: SG 121.100.
