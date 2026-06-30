@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257269/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. Januar 2026)
+vom 6. April 2004 (Stand 1. Juli 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 4sexies Absatz 3, 4septies Absatz 4, 4octies Absatz 3,
@@ -410,15 +410,11 @@ Das Kantonsgebiet wird in Bezug auf die Sicherheitspolizei in folgende Polizeire
 a. * Polizeiregion Stadt Luzern
 b. * Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1. * …
-2. * Ebikon: Ebikon, Buchrain, Dierikon, Gisikon, Root
-3. * Meggen: Meggen, Adligenswil, Meierskappel, Udligenswil
+2. * Ebikon: Ebikon, Adligenswil, Buchrain, Dierikon, Gisikon, Meggen, Meierskappel, Root, Udligenswil
+3. * …
 4. * …
 5.
 Weggis: Weggis, Greppen, Vitznau
-c. * Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden
-und Gemeindeteilen:
-1.
-Reussbühl: Ortsteil Littau von Luzern
 1
 
 13
@@ -426,6 +422,7 @@ Reussbühl: Ortsteil Littau von Luzern
 SRL Nr. 73a
 
 8
+c. *
 
 d. *
 
@@ -438,6 +435,10 @@ g.
 h.
 
 Nr. 351
+Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden
+und Gemeindeteilen:
+1.
+Reussbühl: Ortsteil Littau von Luzern
 2.
 Emmenbrücke: Emmen
 3. * Rothenburg: Rothenburg
@@ -481,6 +482,10 @@ Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden:
 4.
 Sörenberg: Flühli
 
+Nr. 351
+
+9
+
 4 Dienstgrade
 § 10
 
@@ -488,10 +493,6 @@ Grundsätze
 Den Angestellten, welche die in § 11 aufgeführten Funktionen bei der Luzerner Polizei
 ausüben, können bestimmte Dienstgrade zugewiesen werden.
 1
-
-Nr. 351
-
-9
 
 2
 
@@ -560,16 +561,16 @@ zuweisen. *
 Der Dienstgrad der Kommandantin oder des Kommandanten wird von der Vorsteherin
 oder vom Vorsteher des Justiz- und Sicherheitsdepartementes festgelegt.
 
+10
+
+Nr. 351
+
 § 12
 
 Dienstgrade bei einer Funktionsänderung
 Werden Angestellte infolge Veränderung ihrer beruflichen Tätigkeit in eine tiefere
 Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad.
 1
-
-10
-
-Nr. 351
 
 2
 
@@ -603,6 +604,14 @@ Bewilligungsvoraussetzungen nach § 30 des Gesetzes über die Luzerner Polizei z
 Juristische Personen haben Änderungen ihres Personalbestands der Luzerner Polizei
 unaufgefordert innert zehn Tagen zu melden.
 
+14
+
+SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 351
+
+11
+
 7 Schlussbestimmungen
 § 15
 
@@ -610,30 +619,21 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
 Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 199815,
-1
-
-14
-15
-
-SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-G 1998 244 (SRL Nr. 351)
-
-Nr. 351
 b.
-
 Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über
 die Kantonspolizei vom 16. Dezember 200316.
+1
 
 § 16
 1
 
+15
 16
-
-11
 
 Inkrafttreten
 Die Verordnung tritt am 1. Mai 2004 in Kraft. Sie ist zu veröffentlichen.
 
+G 1998 244 (SRL Nr. 351)
 G 2003 410 (SRL Nr. 352)
 
 12
@@ -695,13 +695,13 @@ Ingress
 § 9 Abs. 1, b.
 § 9 Abs. 1, b., 1.
 § 9 Abs. 1, b., 2.
+§ 9 Abs. 1, b., 2.
+§ 9 Abs. 1, b., 3.
 § 9 Abs. 1, b., 3.
 § 9 Abs. 1, b., 4.
 § 9 Abs. 1, b., 4.
 § 9 Abs. 1, c.
 § 9 Abs. 1, c., 3.
-§ 9 Abs. 1, c., 3.
-§ 9 Abs. 1, d.
 
 Beschlussdatum
 06.04.2004
@@ -757,13 +757,13 @@ Beschlussdatum
 22.03.2016
 10.11.2020
 18.08.2025
+26.05.2026
 10.11.2020
+26.05.2026
 07.01.2025
 18.08.2025
 22.03.2016
 15.12.2009
-22.03.2016
-22.03.2016
 
 Inkrafttreten
 01.05.2004
@@ -819,13 +819,13 @@ Inkrafttreten
 01.06.2016
 01.01.2021
 01.12.2025
+01.07.2026
 01.01.2021
+01.07.2026
 01.01.2025
 01.12.2025
 01.06.2016
 01.01.2010
-01.06.2016
-01.06.2016
 
 Änderung
 Erstfassung
@@ -885,7 +885,7 @@ geändert
 geändert
 aufgehoben
 geändert
-geändert
+aufgehoben
 geändert
 geändert
 
@@ -943,16 +943,18 @@ G 2009 369
 G 2016 69
 G 2020-085
 G 2025-073
+2026-031
 G 2020-085
+2026-031
 G 2025-002
 G 2025-073
 G 2016 69
 G 2009 460
-G 2016 69
-G 2016 69
 
 Nr. 351
 Element
+§ 9 Abs. 1, c., 3.
+§ 9 Abs. 1, d.
 § 9 Abs. 1, e., 1.
 § 9 Abs. 1, e., 2.
 § 9 Abs. 1, e., 3.
@@ -981,6 +983,8 @@ Titel 5
 Beschlussdatum
 22.03.2016
 22.03.2016
+22.03.2016
+22.03.2016
 09.12.2008
 09.12.2020
 04.12.2012
@@ -1004,6 +1008,8 @@ Beschlussdatum
 14.12.2010
 
 Inkrafttreten
+01.06.2016
+01.06.2016
 01.06.2016
 01.06.2016
 01.01.2009
@@ -1040,6 +1046,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1054,6 +1062,8 @@ eingefügt
 eingefügt
 
 Fundstelle G
+G 2016 69
+G 2016 69
 G 2016 69
 G 2016 69
 G 2008 476
@@ -1418,6 +1428,8 @@ Beschlussdatum
 18.11.2025
 18.11.2025
 18.11.2025
+26.05.2026
+26.05.2026
 
 15
 Inkrafttreten
@@ -1444,6 +1456,8 @@ Inkrafttreten
 01.01.2026
 01.01.2026
 01.01.2026
+01.07.2026
+01.07.2026
 
 Element
 § 3b
@@ -1469,6 +1483,8 @@ Element
 § 8a Abs. 1
 § 10 Abs. 3
 § 11 Abs. 2
+§ 9 Abs. 1, b., 2.
+§ 9 Abs. 1, b., 3.
 
 Änderung
 eingefügt
@@ -1494,6 +1510,8 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 
 Fundstelle G
 G 2022-081
@@ -1519,3 +1537,5 @@ G 2025-084
 G 2025-084
 G 2025-084
 G 2025-084
+2026-031
+2026-031
