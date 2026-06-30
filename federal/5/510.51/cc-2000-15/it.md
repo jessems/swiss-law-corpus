@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/15"
 title: "Ordinanza del 13 dicembre 1999 concernente la procedura di approvazione dei piani per costruzioni e impianti militari (Ordinanza concernente l'approvazione dei piani di costruzioni militari, OAPCM)"
 short: "OAPCM"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2000-15-20240101-it-xml-4.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2000-15-20260701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la procedura di approvazione dei piani<br>per costruzio
 
 (Ordinanza concernente l’approvazione dei piani di costruzioni <br>militari, OAPCM)
 
-del 13 dicembre 1999 (Stato 1° gennaio 2024)
+del 13 dicembre 1999 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -141,7 +141,8 @@ La domanda deve contenere segnatamente le indicazioni e i documenti seguenti:
 - m. le domande di dissodamento con le indicazioni secondo le direttive giusta l’articolo 5 dell’ordinanza del 30 novembre 1992[^13] sulle foreste;
 - n. l’inserimento nel piano settoriale Militare;
 - o.[^14] il rapporto sui risultati, nonché le proposte scritte di un’eventuale procedura di consultazione già eseguita (art. 13 cpv. 2);
-- p. i regolamenti di utilizzazione necessari nell’ambito di progetti rilevanti in materia di piano settoriale.
+- p. i regolamenti di utilizzazione necessari nell’ambito di progetti rilevanti in materia di piano settoriale;
+- q.[^15] per i progetti fuori delle zone edificabili: i piani dai quali risulti la delimitazione di eventuali edifici nuovi o demoliti ai sensi dell’articolo 25*a* capoverso 1 dell’ordinanza del 28 giugno 2000[^16] sulla pianificazione del territorio e di eventuali superfici impermeabilizzate nuove o demolite ai sensi dell’articolo 25*a* capoverso 2 dell’ordinanza sulla pianificazione del territorio.
 
 ###### Art. 10 Picchettamento e profili
 
@@ -169,7 +170,7 @@ L’autorità competente per l’approvazione dei piani invia la documentazione 
 
 ###### Art. 13 Partecipazione della popolazione interessata
 
-<sup>1</sup> Durante il periodo di deposito pubblico dei piani, la popolazione interessata ha la possibilità di sottoporre proposte per scritto all’autorità competente per l’approvazione dei piani.[^15]
+<sup>1</sup> Durante il periodo di deposito pubblico dei piani, la popolazione interessata ha la possibilità di sottoporre proposte per scritto all’autorità competente per l’approvazione dei piani.[^17]
 
 <sup>2</sup> L’autorità competente per l’approvazione dei piani può rinunciare all’esecuzione di una procedura di partecipazione, se il richiedente prova che la popolazione interessata ha potuto partecipare già prima in modo adeguato e che nel frattempo le condizioni non si sono modificate considerevolmente.
 
@@ -177,11 +178,11 @@ L’autorità competente per l’approvazione dei piani invia la documentazione 
 
 ###### Art. 14 Opposizioni
 
-<sup>1</sup> Entro il termine di deposito pubblico dei piani può essere fatta opposizione all’autorità competente per l’approvazione dei piani.[^16]
+<sup>1</sup> Entro il termine di deposito pubblico dei piani può essere fatta opposizione all’autorità competente per l’approvazione dei piani.[^18]
 
 <sup>2</sup> Le opposizioni devono essere presentate per scritto e devono contenere le conclusioni e la motivazione.
 
-<sup>3</sup> Allo scadere del termine di deposito pubblico dei piani, l’autorità competente per l’approvazione dei piani trasmette al Comune eventuali opposizioni e proposte ricevute dalla popolazione e impartisce al Comune un termine per la presentazione di un parere.[^17]
+<sup>3</sup> Allo scadere del termine di deposito pubblico dei piani, l’autorità competente per l’approvazione dei piani trasmette al Comune eventuali opposizioni e proposte ricevute dalla popolazione e impartisce al Comune un termine per la presentazione di un parere.[^19]
 
 ###### Art. 15 Parere dei Comuni interessati
 
@@ -189,7 +190,7 @@ L’autorità competente per l’approvazione dei piani invia la documentazione 
 
 <sup>2</sup> Nel suo parere, il Comune si pronuncia sulla domanda, sulle opposizioni ricevute, nonché sulle proposte della popolazione.
 
-<sup>3</sup> ...[^18]
+<sup>3</sup> ...[^20]
 
 ###### Art. 16 Parere dei Cantoni interessati
 
@@ -203,7 +204,7 @@ L’autorità competente per l’approvazione dei piani sottopone al richiedente
 
 ###### Art. 18 Consultazione delle autorità specializzate della Confederazione
 
-<sup>1</sup> La procedura di consultazione e la procedura di eliminazione delle divergenze si fondano sugli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^19] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>1</sup> La procedura di consultazione e la procedura di eliminazione delle divergenze si fondano sugli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^21] sull’organizzazione del Governo e dell’Amministrazione.
 
 <sup>2</sup> L’autorità competente per l’approvazione dei piani sottopone alle autorità specializzate della Confederazione i pareri dei Cantoni e dei Comuni, nonché le opposizioni e le proposte della popolazione. Le autorità specializzate si esprimono in modo definitivo entro un mese.
 
@@ -211,7 +212,7 @@ L’autorità competente per l’approvazione dei piani sottopone al richiedente
 
 <sup>1</sup> Per motivi importanti l’autorità competente per l’approvazione dei piani può prorogare i termini di consultazione.
 
-<sup>2</sup> Sono fatti salvi i termini derogatori secondo l’ordinanza del 19 ottobre 1988[^20] concernente l’esame dell’impatto sull’ambiente.
+<sup>2</sup> Sono fatti salvi i termini derogatori secondo l’ordinanza del 19 ottobre 1988[^22] concernente l’esame dell’impatto sull’ambiente.
 
 ## Sezione 4: Procedura d’istruzione e di conciliazione
 
@@ -239,13 +240,13 @@ L’autorità competente per l’approvazione dei piani sottopone al richiedente
 
 <sup>2</sup> Gli adattamenti importanti del progetto durante la procedura di approvazione dei piani devono essere annunciati agli interessati prima della decisione di approvazione dei piani.
 
-# Capitolo 4:[^21] Procedura di espropriazione
+# Capitolo 4:[^23] Procedura di espropriazione
 
 ## Sezione 1: Procedura di espropriazione combinata
 
 ###### Art. 23
 
-<sup>1</sup> La procedura di espropriazione combinata è retta dagli articoli 28–35 LEspr[^22].
+<sup>1</sup> La procedura di espropriazione combinata è retta dagli articoli 28–35 LEspr[^24].
 
 <sup>2</sup> Il richiedente trasmette all’autorità competente per l’approvazione dei piani la documentazione necessaria secondo l’articolo 28 LEspr. Dopo averla esaminata, se del caso, l’autorità citata chiede di completare la documentazione.
 
@@ -257,13 +258,13 @@ Abrogati
 
 ###### Art. 26a
 
-Se devono essere autorizzate espropriazioni senza approvazione dei piani, l’autorità competente per l’approvazione dei piani svolge la procedura di espropriazione autonoma secondo gli articoli 36–41 LEspr[^23].
+Se devono essere autorizzate espropriazioni senza approvazione dei piani, l’autorità competente per l’approvazione dei piani svolge la procedura di espropriazione autonoma secondo gli articoli 36–41 LEspr[^25].
 
 ## Sezione 3: Procedura di conciliazione e di stima
 
 ###### Art. 27
 
-Dopo il passaggio in giudicato di un’approvazione dei piani è svolta, se necessario, la procedura di conciliazione e di stima davanti alla Commissione federale di stima secondo gli articoli 45–54 o 64–75 LEspr[^24].
+Dopo il passaggio in giudicato di un’approvazione dei piani è svolta, se necessario, la procedura di conciliazione e di stima davanti alla Commissione federale di stima secondo gli articoli 45–54 o 64–75 LEspr[^26].
 
 ###### Art. 28
 
@@ -282,7 +283,7 @@ Abrogato
 La decisione contiene segnatamente:
 
 - a. le decisioni sulle richieste risultanti da consultazioni e opposizioni nonché eventualmente la decisione sull’impatto ambientale;
-- b.[^25] ...
+- b.[^27] ...
 - c. le condizioni e gli oneri che risultano da consultazioni o udienze di conciliazione, in particolare per quanto riguarda gli aspetti tecnici, le misure per la protezione della salute e della sicurezza dei lavoratori, l’esecuzione dei lavori, le misure di protezione durante i lavori e il ripristino dei luoghi nello stato originale;
 - d. le condizioni concernenti il controllo dei lavori di costruzione e l’esercizio;
 - e. le indicazioni di come sono state considerate le proposte della popolazione.
@@ -305,11 +306,11 @@ La decisione è notificata con invio raccomandato:
 
 ###### Art. 31 Inizio dei lavori
 
-<sup>1</sup> La realizzazione di un progetto soggetto all’approvazione può iniziare soltanto quando la decisione di approvazione dei piani è passata in giudicato.[^26]
+<sup>1</sup> La realizzazione di un progetto soggetto all’approvazione può iniziare soltanto quando la decisione di approvazione dei piani è passata in giudicato.[^28]
 
 <sup>2</sup>
 
-Con l’approvazione dei piani, l’autorità competente per l’approvazione dei piani può consentire eccezioni quando:[^27]
+Con l’approvazione dei piani, l’autorità competente per l’approvazione dei piani può consentire eccezioni quando:[^29]
 
 - a. gli interessati hanno acconsentito ad anticipare l’inizio dei lavori;
 - b. le opposizioni sembrano non avere alcuna possibilità di successo e il richiedente può assicurare il ripristino nello stato originale;
@@ -319,23 +320,30 @@ Con l’approvazione dei piani, l’autorità competente per l’approvazione de
 
 Gli adattamenti ulteriori del progetto devono essere sottoposti all’autorità competente per l’approvazione dei piani. Essa ordina una nuova procedura di approvazione dei piani qualora si tratti di adattamenti importanti.
 
-###### Art. 32a[^28] Notifiche al servizio cantonale di vigilanza sulle misurazioni
+###### Art. 32a[^30] Obblighi di notifica
 
-<sup>1</sup> L’autorità competente per l’approvazione dei piani informa il servizio cantonale di vigilanza sulle misurazioni in merito all’apertura di una procedura di approvazione dei piani.
+<sup>1</sup> L’autorità competente per l’approvazione informa l’Ufficio federale di topografia (swisstopo) in merito alla conclusione di una procedura di approvazione dei piani trasmettendo la decisione di approvazione dei piani e i piani richiesti da swisstopo.
 
-<sup>2</sup> Il committente informa entro 20 giorni dalla conclusione dei lavori il servizio cantonale di vigilanza sulle misurazioni in merito a modifiche delle proprie costruzioni e dei propri impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale.
+<sup>2</sup>
+
+Nel caso di costruzioni e impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale o della misurazione nazionale, il committente è tenuto a comunicare a swisstopo entro 20 giorni, allegando i piani richiesti da swisstopo:
+
+- a. l’inizio dei lavori; e
+- b. il completamento dei lavori.
+
+<sup>3</sup> Se il progetto è situato in tutto o in parte fuori delle zone edificabili, il committente trasmette sotto forma di geodati i piani di cui all’articolo 9 lettera q approvati con decisione passata in giudicato all’autorità cantonale competente di cui all’articolo 25 capoverso 2 della legge del 22 giugno 1979[^31] sulla pianificazione del territorio contestualmente alla comunicazione a swisstopo del completamento dei lavori.
 
 # Capitolo 6: Disposizioni finali
 
 ###### Art. 33 Diritto previgente: abrogazione
 
-L’ordinanza del 25 settembre 1995[^29] concernente la procedura d’autorizzazione per costruzioni e impianti militari è abrogata.
+L’ordinanza del 25 settembre 1995[^32] concernente la procedura d’autorizzazione per costruzioni e impianti militari è abrogata.
 
 ###### Art. 34 Disposizione transitoria
 
 Alle fasi delle procedure in sospeso al momento dell’entrata in vigore della presente ordinanza è applicabile il nuovo diritto, se esse sono necessarie secondo il vecchio diritto, ma non hanno ancora avuto inizio.
 
-###### Art. 34a[^30] Disposizione transitoria della modifica del 19 agosto 2020
+###### Art. 34a[^33] Disposizione transitoria della modifica del 19 agosto 2020
 
 Le procedure di espropriazione avviate prima dell’entrata in vigore della presente modifica e ancora pendenti sono concluse conformemente al diritto previgente.
 
@@ -344,32 +352,35 @@ Le procedure di espropriazione avviate prima dell’entrata in vigore della pres
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
 [^1]: RS 510.10
-[^2]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^3]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^4]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^2]: Nuovo testo giusta la cifra I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^3]: Nuovo testo giusta la cifra I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^4]: Nuovo testo giusta la cifra I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
 [^5]: RS 711
-[^6]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^6]: Nuovo testo giusta la cifra I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
 [^7]: RS 700
 [^8]: RS 510.518
 [^9]: RS 814.011
-[^10]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^10]: Nuovo testo giusta la cifra I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
 [^11]: RS 814.011
 [^12]: RS 814.012
 [^13]: RS 921.01
-[^14]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^15]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^16]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^17]: Introdotto dal n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^18]: Abrogato dal n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, con effetto dal 1° gen. 2021 (RU 2020 3995).
-[^19]: RS 172.010
-[^20]: RS 814.011
-[^21]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^22]: RS 711
-[^23]: RS 711
+[^14]: Nuovo testo giusta la cifra I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^15]: Introdotta dall’appendice n. 2 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^16]: RS 700.1
+[^17]: Nuovo testo giusta la cifra I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^18]: Nuovo testo giusta la cifra I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^19]: Introdotto dalla I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^20]: Abrogato dalla I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, con effetto dal 1° gen. 2021 (RU 2020 3995).
+[^21]: RS 172.010
+[^22]: RS 814.011
+[^23]: Nuovo testo giusta la cifra I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
 [^24]: RS 711
-[^25]: Abrogata dal n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, con effetto dal 1° gen. 2021 (RU 2020 3995).
-[^26]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^27]: Nuovo testo giusta il n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^28]: Introdotto dall’all. n. 2 all’O del 21 mag. 2008 (RU 2008 2745). Nuovo testo giusta l’all. n. 4 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
-[^29]: [RU 1995 4784]
-[^30]: Introdotto dal n. I 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^25]: RS 711
+[^26]: RS 711
+[^27]: Abrogata dalla cifra I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, con effetto dal 1° gen. 2021 (RU 2020 3995).
+[^28]: Nuovo testo giusta la cifra I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^29]: Nuovo testo giusta la cifra I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^30]: Introdotto dall’all. n. 2 dell’O del 21 mag. 2008 (RU 2008 2745). Nuovo testo giusta l’appendice n. 2 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^31]: RS 700
+[^32]: [RU 1995 4784]
+[^33]: Introdotto dalla cifra I n. 2 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
