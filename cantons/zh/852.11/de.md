@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.11"
 title: "Kinder- und Jugendhilfeverordnung"
 lang: "de"
-version: "2020-08-01"
-source: "https://zh.odat.ch/cc/852.11-110.html"
+version: "2026-07-01"
+source: "https://zh.odat.ch/cc/852.11-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22679"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -101,9 +101,9 @@ Zu den Kosten der kantonalen Jugendhilfestellen gemäss § 35 in Verbindung mit 
 
 <sup>2</sup> Die Gemeinde leistet Akontozahlungen im Umfang von je 50% des Beitrags gemäss Abs. 1 bis 31. Januar und bis 31. Juli.
 
-<sup>3</sup> Die Abrechnung des Rechnungsjahres erfolgt bis 30. Juni des Folgejahres. Für die Berechnung der Gemeindebeiträge ist der Einwohnerbestand massgebend, den das statistische Amt per 31. Dezember des Vorjahres erhoben hat.
+<sup>3</sup> Die Abrechnung des Rechnungsjahres erfolgt bis 30. Juni des Folgejahres. Für die Berechnung der Gemeindebeiträge ist der Einwohnerbestand massgebend, den das Amt für Statistik und Daten per 31. Dezember des Vorjahres erhoben hat.[^7]
 
-###### § 8[^7] Ausgabenkompetenz
+###### § 8[^8] Ausgabenkompetenz
 
 <sup>1</sup> Das Amt entscheidet im Rahmen der Ausgabenkompetenzen des Regierungsrates endgültig über die Abgeltung
 
@@ -129,7 +129,7 @@ Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung v
 
 ###### § 11 Revision
 
-<sup>1</sup> Die Kontrolle des Zahlungsverkehrs und der Rechnungslegung für Aufträge aus dem Bereich des Kindesschutzes ist Aufgabe der zuständigen Kindes- und Erwachsenenschutzbehörde.[^8]
+<sup>1</sup> Die Kontrolle des Zahlungsverkehrs und der Rechnungslegung für Aufträge aus dem Bereich des Kindesschutzes ist Aufgabe der zuständigen Kindes- und Erwachsenenschutzbehörde.[^9]
 
 <sup>2</sup> Verwaltet eine Jugendhilfestelle treuhänderisch Mittel von Dritten, bestimmen diese, wer die Prüfung ihrer Rechnungen vorzunehmen hat.
 
@@ -137,21 +137,20 @@ Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung v
 
 *Gebühren*
 
-| § 12.<sup>[^3]</sup> Die Gebühren betragen für: |  |
-|---|---|
-| a. Gutachten und Berichte im Auftrag von KESB oder Gerichten | Fr. 130 pro Stunde Aufwand, |
-| b. Anhörungen von Kindern im Auftrag von KESB oder Gerichten | Fr. 130 pro Stunde Aufwand, |
-| c. die vorübergehende Betreuung von Kindern vor Ort bei notfall- bedingter Abwesenheit der Eltern | Fr. 30 pro Stunde Aufwand, |
-| d. die Beratung beim Erarbeiten von Unterhaltsverträgen und Elternvereinbarungen | Fr. 130 pro zusätzliche Stunde, |
-| falls der Zeitaufwand die folgenden Grenzen übersteigt: |  |
-| 1. Beratung für ein gemeinsames Kind: | 10 Stunden, |
-| 2. Beratung für zwei gemeinsame Kinder: 15 | Stunden, |
-| 3. Beratung für drei oder mehr gemeinsame Kinder: 20 | Stunden, |
-| e. Abklärungen und Berichte in Adoptionsverfahren | Fr. 130 pro Stunde Aufwand, |
-| f. Eignungsbescheinigungen und Bewilligungen in Adoptionsverfahren | Fr. 500, |
-| g. die Beratung gemäss § 14 b KJHG | Fr. 130 pro Stunde, |
-| h. die Erteilung und Erneuerung von Bewilligungen gemäss § 18 b KJHG | Fr. 500, |
-| i. die Erteilung und Erneuerung von Bewilligungen gemäss § 32 KJHG | Fr. 300. |
+| § 12.<sup>[^3]</sup> Die Gebühren betragen für: a. Gutachten und Berichte im Auftrag von KESB oder Gerichten |  | Fr. 130 pro Stunde Aufwand, |
+|---|---|---|
+| b. | Anhörungen von Kindern im Auftrag von KESB oder Gerichten | Fr. 130 pro Stunde Aufwand, |
+| c. | die vorübergehende Betreuung von Kindern vor Ort bei notfall- bedingter Abwesenheit der Eltern | Fr. 30 pro Stunde Aufwand, |
+| d. | die Beratung beim Erarbeiten von Unterhaltsverträgen und Elternvereinbarungen | Fr. 130 pro zusätzliche Stunde, |
+|  | falls der Zeitaufwand die folgenden Grenzen übersteigt: |  |
+|  | 1. Beratung für ein gemeinsames Kind: | 10 Stunden, |
+|  | 2. Beratung für zwei gemeinsame Kinder: 15 | Stunden, |
+|  | 3. Beratung für drei oder mehr gemeinsame Kinder: 20 | Stunden, |
+| e. | Abklärungen und Berichte in Adoptionsverfahren | Fr. 130 pro Stunde Aufwand, |
+| f. | Eignungsbescheinigungen und Bewilligungen in Adoptionsverfahren | Fr. 500, |
+| g. | die Beratung gemäss § 14 b KJHG | Fr. 130 pro Stunde, |
+| h. | die Erteilung und Erneuerung von Bewilligungen gemäss § 18 b KJHG | Fr. 500, |
+| i. | die Erteilung und Erneuerung von Bewilligungen gemäss § 32 KJHG | Fr. 300. |
 
 ###### § 13 Einkommens- und vermögensabhängige Gebühren
 
@@ -185,5 +184,6 @@ Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung v
 [^4]: LS 852.1.
 [^5]: Eingefügt durch RRB vom 27. Mai 2020 (OS 75, 381; ABl 2020-06-05). In Kraft seit 1. August 2020.
 [^6]: SR 210.
-[^7]: Fassung gemäss RRB vom 14. März 2018 (OS 73, 171; ABl 2018-03-23). In Kraft seit 1. Juni 2018.
-[^8]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 621; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^7]: Fassung gemäss RRB vom 25. März 2026 (OS 81, 310; ABl 2026-04-17). In Kraft seit 1. Juli 2026.
+[^8]: Fassung gemäss RRB vom 14. März 2018 (OS 73, 171; ABl 2018-03-23). In Kraft seit 1. Juni 2018.
+[^9]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 621; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
