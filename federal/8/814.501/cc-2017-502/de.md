@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Strahlenschutzverordnung vom 26. April 2017 (StSV)"
 short: "StSV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-502-20220101-de-xml-14.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2017-502-20260701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Strahlenschutzverordnung
 
 (StSV)
 
-vom 26. April 2017 (Stand am 1. Januar 2022)
+vom 26. April 2017 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -206,8 +206,13 @@ Das Eidgenössische Nuklearsicherheitsinspektorat (ENSI) ist Bewilligungsbehörd
 - b. Versuche mit radioaktiven Stoffen im Rahmen von erdwissenschaftlichen Untersuchungen nach Artikel 35 KEG;
 - c. die Ein- und die Ausfuhr radioaktiver Stoffe für oder aus Kernanlagen;
 - d. den Transport radioaktiver Stoffe von und zu Kernanlagen;
-- e. die Abgabe von radioaktiven Abfällen aus Kernanlagen an die Umwelt;
-- f.[^19] die Abklinglagerung radioaktiver Abfälle aus Kernanlagen sowie alle damit im Zusammenhang stehenden Tätigkeiten.
+- e.[^19] die Abgabe von radioaktiven Abfällen aus Kernanlagen an die Umwelt sowie alle damit im Zusammenhang stehenden Transporte;
+- f.[^20] die Abklinglagerung radioaktiver Abfälle aus Kernanlagen sowie alle damit im Zusammenhang stehenden Tätigkeiten;
+- g.[^21]
+  den Umgang mit radioaktiven Abfällen nach Artikel 2 Absatz 1 Buchstabe c KEG, bei denen absehbar ist, dass sie:
+  - 1. nach den Artikeln 111–116 dieser Verordnung an die Umwelt abgegeben werden können,
+  - 2. der Abklinglagerung nach Artikel 117 dieser Verordnung zugeführt werden können, oder
+  - 3. die Voraussetzungen für eine Befreiung nach Artikel 106 dieser Verordnung erfüllen.
 
 ###### Art. 12 Bewilligungsgesuche
 
@@ -296,7 +301,7 @@ Folgende Daten, welche die Bewilligungsinhaberin oder den Bewilligungsinhaber be
 - e. Adressen für die elektronische Kommunikation;
 - f. Betriebskategorie;
 - g. Angaben nach Artikel 179 Absatz 3 zu den Strahlenschutz-Sachverständigen;
-- h. Unternehmens-Identifikationsnummer (UID) nach dem Bundesgesetz vom 18. Juni 2010[^20] über die Unternehmens-Identifikationsnummer;
+- h. Unternehmens-Identifikationsnummer (UID) nach dem Bundesgesetz vom 18. Juni 2010[^22] über die Unternehmens-Identifikationsnummer;
 - i. Suva-Kundennummer.
 
 <sup>4</sup> Überdies können in der Datenbank technische Angaben über Strahlungsquellen gespeichert werden.
@@ -400,7 +405,7 @@ Medizinische Expositionen gelten unter Vorbehalt der Artikel 28 und 29 grundsät
 
 <sup>2</sup> Die Rechtfertigung bestehender diagnostischer oder therapeutischer Verfahren ist zu überprüfen, sobald neue wichtige Erkenntnisse über die Wirksamkeit oder die Folgen der Verfahren vorliegen.
 
-<sup>3</sup> Die KSR erarbeitet in Zusammenarbeit mit den betroffenen Berufs- und Fachverbänden Empfehlungen zur Rechtfertigung der Verfahren nach den Absätzen 1 und 2 und veröffentlicht diese.[^21]
+<sup>3</sup> Die KSR erarbeitet in Zusammenarbeit mit den betroffenen Berufs- und Fachverbänden Empfehlungen zur Rechtfertigung der Verfahren nach den Absätzen 1 und 2 und veröffentlicht diese.[^23]
 
 ###### Art. 29 Rechtfertigung der individuellen Anwendung
 
@@ -583,9 +588,9 @@ Das Qualitätshandbuch muss mindestens eine detaillierte Beschreibung der folgen
 
 ###### Art. 44 Bewilligungen
 
-<sup>1</sup> Die Durchführung von Forschungsprojekten mit Anwendung von Strahlungsquellen am Menschen bedarf einer Bewilligung nach Artikel 45 des Humanforschungsgesetzes vom 30. September 2011[^22] (HFG).
+<sup>1</sup> Die Durchführung von Forschungsprojekten mit Anwendung von Strahlungsquellen am Menschen bedarf einer Bewilligung nach Artikel 45 des Humanforschungsgesetzes vom 30. September 2011[^24] (HFG).
 
-<sup>2</sup> Für die Durchführung von klinischen Versuchen mit Heilmitteln, die ionisierende Strahlen aussenden können, ist zudem eine Bewilligung nach Artikel 54 des Heilmittelgesetzes vom 15. Dezember 2000[^23] (HMG) erforderlich.
+<sup>2</sup> Für die Durchführung von klinischen Versuchen mit Heilmitteln, die ionisierende Strahlen aussenden können, ist zudem eine Bewilligung nach Artikel 54 des Heilmittelgesetzes vom 15. Dezember 2000[^25] (HMG) erforderlich.
 
 ###### Art. 45 Dosisrichtwerte und Dosisberechnung
 
@@ -601,7 +606,7 @@ Das Qualitätshandbuch muss mindestens eine detaillierte Beschreibung der folgen
 
 ###### Art. 46 Inverkehrbringen und Anwendung
 
-<sup>1</sup> Für das Inverkehrbringen von Radiopharmazeutika und deren Anwendung am Menschen gelten die Bestimmungen des HMG[^24].
+<sup>1</sup> Für das Inverkehrbringen von Radiopharmazeutika und deren Anwendung am Menschen gelten die Bestimmungen des HMG[^26].
 
 <sup>2</sup>
 
@@ -632,11 +637,11 @@ Radiopharmazeutika müssen als solche gekennzeichnet sein. Ihre Beschriftung mus
 
 <sup>2</sup> Das BAG kann jederzeit Proben erheben, um festzustellen, ob die Anforderungen nach Artikel 46 noch erfüllt sind. Es kann dafür spezialisierte Laboratorien beiziehen.
 
-<sup>3</sup> Das EDI kann Anforderungen an die Zubereitung und an die Anwendung von Radiopharmazeutika festlegen; dabei berücksichtigt es nationale und internationale Richtlinien sowie die Empfehlungen von Fachgesellschaften, insbesondere der European Association of Nuclear Medicine (EANM)[^25] oder der Schweizerischen Gesellschaft für Radiopharmazie / Radiopharmazeutische Chemie (SGRRC)[^26].
+<sup>3</sup> Das EDI kann Anforderungen an die Zubereitung und an die Anwendung von Radiopharmazeutika festlegen; dabei berücksichtigt es nationale und internationale Richtlinien sowie die Empfehlungen von Fachgesellschaften, insbesondere der European Association of Nuclear Medicine (EANM)[^27] oder der Schweizerischen Gesellschaft für Radiopharmazie / Radiopharmazeutische Chemie (SGRRC)[^28].
 
 ###### Art. 48 Fachkommission für Radiopharmazeutika
 
-<sup>1</sup> Die Fachkommission für Radiopharmazeutika (FKRP) ist eine ständige Verwaltungskommission im Sinne von Artikel 8*a* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^27] (RVOV).
+<sup>1</sup> Die Fachkommission für Radiopharmazeutika (FKRP) ist eine ständige Verwaltungskommission im Sinne von Artikel 8*a* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^29] (RVOV).
 
 <sup>2</sup>
 
@@ -644,7 +649,7 @@ Sie berät das Eidgenössische Departement des Innern (EDI), das Schweizerische 
 
 - a. Sie erarbeitet Gutachten zu Gesuchen um Zulassung von Radiopharmazeutika.
 - b. Sie erarbeitet Gutachten zu sicherheitsrelevanten Fragestellungen im Zusammenhang mit Radiopharmazeutika.
-- c. Sie berät das EDI bei der Anpassung von Anhang 1 der Arzneimittelverordnung vom 21. September 2018[^28].[^29]
+- c. Sie berät das EDI bei der Anpassung von Anhang 1 der Arzneimittelverordnung vom 21. September 2018[^30].[^31]
 
 <sup>3</sup> Sie besteht aus Fachleuten der Wissenschaftsbereiche Nuklearmedizin, Pharmazie, Chemie und Strahlenschutz.
 
@@ -751,7 +756,7 @@ Bei beruflich strahlenexponiertem Flugpersonal muss die Strahlenexposition bei d
 
 ###### Art. 55 Medizinische Überwachung
 
-<sup>1</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss medizinische Abklärungen nach Artikel 11*a* der Verordnung vom 19. Dezember 1983[^30] über die Unfallverhütung (VUV) durchführen lassen.
+<sup>1</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss medizinische Abklärungen nach Artikel 11*a* der Verordnung vom 19. Dezember 1983[^32] über die Unfallverhütung (VUV) durchführen lassen.
 
 <sup>2</sup> Die Suva kann Arbeitnehmende den Vorschriften über die arbeitsmedizinische Vorsorge nach den Artikeln 70–89 VUV unterstellen.
 
@@ -986,7 +991,7 @@ Im zentralen Dosisregister werden die folgenden Daten beruflich strahlenexponier
 
 - a. Namen, Vornamen und frühere Namen;
 - b. Geburtsdatum;
-- c.[^31] AHV-Nummer;
+- c.[^33] AHV-Nummer;
 - d. Geschlecht;
 - e. Name, Adresse und UID des Betriebs;
 - f. im In- und im Ausland ermittelte Dosiswerte;
@@ -1013,7 +1018,7 @@ Auf die Daten im zentralen Dosisregister haben direkten elektronischen Zugriff:
 
 ###### Art. 76 Verwendung der Daten für Forschungsprojekte
 
-<sup>1</sup> Das BAG kann die im zentralen Dosisregister gespeicherten Personendaten für Forschungsprojekte über Strahlenwirkungen und Strahlenschutz verwenden oder Dritten auf Gesuch hin zur Verfügung stellen. Die Bestimmungen des HFG[^32] sind anwendbar.
+<sup>1</sup> Das BAG kann die im zentralen Dosisregister gespeicherten Personendaten für Forschungsprojekte über Strahlenwirkungen und Strahlenschutz verwenden oder Dritten auf Gesuch hin zur Verfügung stellen. Die Bestimmungen des HFG[^34] sind anwendbar.
 
 <sup>2</sup>
 
@@ -1196,7 +1201,7 @@ Das EDI regelt im Einvernehmen mit dem ENSI die Anforderungen an den Umgang mit 
 
 ###### Art. 90 Anforderungen an Messmittel für ionisierende Strahlung
 
-Messmittel für ionisierende Strahlung unterstehen der Messmittelverordnung vom 15. Februar 2006[^33] und den im Einvernehmen mit dem EDI und dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) erlassenen Ausführungsbestimmungen des Eidgenössischen Justiz- und Polizeidepartements (EJPD).
+Messmittel für ionisierende Strahlung unterstehen der Messmittelverordnung vom 15. Februar 2006[^35] und den im Einvernehmen mit dem EDI und dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) erlassenen Ausführungsbestimmungen des Eidgenössischen Justiz- und Polizeidepartements (EJPD).
 
 ###### Art. 91 Anforderungen an die Verwendung von Messmitteln für ionisierende Strahlung
 
@@ -1227,7 +1232,7 @@ Das EDI regelt im Einvernehmen mit dem ENSI:
 
 <sup>2</sup> Die Herstellerin oder der Hersteller sowie die Lieferantin oder der Lieferant einer geschlossenen hoch radioaktiven Quelle nach Artikel 96 müssen sicherstellen, dass diese durch eine eindeutige Nummer identifiziert werden kann. Diese Nummer muss auf der Quelle und auf dem Quellenbehälter eingraviert oder eingeprägt werden.
 
-<sup>3</sup> Aus der Kennzeichnung müssen Radionuklid, Aktivität, Herstellungs- und Messdatum und gegebenenfalls die Klassifikation nach ISO-Norm 2919[^34] ersichtlich oder ableitbar sein.
+<sup>3</sup> Aus der Kennzeichnung müssen Radionuklid, Aktivität, Herstellungs- und Messdatum und gegebenenfalls die Klassifikation nach ISO-Norm 2919[^36] ersichtlich oder ableitbar sein.
 
 <sup>4</sup> Die Aufsichtsbehörde kann Ausnahmen von den Absätzen 1–3 gewähren, wenn sich keine Kennzeichnung anbringen lässt oder wenn wiederverwendbare Quellenbehälter verwendet werden.
 
@@ -1235,7 +1240,7 @@ Das EDI regelt im Einvernehmen mit dem ENSI:
 
 <sup>1</sup> Jede geschlossene radioaktive Quelle muss vor dem Inverkehrbringen auf Dichtheit und Kontaminationsfreiheit geprüft werden. Diese Prüfung hat durch eine für diese Tätigkeit akkreditierte oder von der Aufsichtsbehörde anerkannte Stelle zu geschehen.
 
-<sup>2</sup> Die Quellenkapselung geschlossener radioaktiver Quellen, deren Aktivität oberhalb des hundertfachen Werts der Bewilligungsgrenze liegt, muss für die vorgesehene Anwendung den Anforderungen der ISO-Norm 2919[^35] genügen und entsprechend klassifiziert sein.
+<sup>2</sup> Die Quellenkapselung geschlossener radioaktiver Quellen, deren Aktivität oberhalb des hundertfachen Werts der Bewilligungsgrenze liegt, muss für die vorgesehene Anwendung den Anforderungen der ISO-Norm 2919[^37] genügen und entsprechend klassifiziert sein.
 
 <sup>3</sup> Die Aufsichtsbehörde kann in begründeten Fällen Ausnahmen von den Absätzen 1 und 2 zulassen oder zusätzliche Qualitätsprüfungen verlangen.
 
@@ -1324,7 +1329,7 @@ In der Zollanmeldung für die Ein-, Aus- oder Durchfuhr müssen folgende Angaben
 
 - a. die genaue Warenbezeichnung;
 - b. die Radionuklide (bei Nuklidgemischen sind die drei Nuklide mit den tiefsten Werten der Bewilligungsgrenze anzugeben);
-- c. die Gesamtaktivität pro Radionuklid in Bq[^36];
+- c. die Gesamtaktivität pro Radionuklid in Bq[^38];
 - d. die Nummer der Bewilligung der Empfängerin oder des Empfängers (bei Einfuhr) oder der Absenderin oder des Absenders (bei Ausfuhr) in der Schweiz.
 
 <sup>3</sup> Die Einlagerin oder der Einlagerer muss für jede einzelne Einlagerung von radioaktivem Material in ein offenes Zolllager oder in ein Zollfreilager der Zollstelle eine Bewilligung nach Artikel 28 StSG vorlegen.
@@ -1352,7 +1357,7 @@ Besteht eine erhöhte Wahrscheinlichkeit, dass in Materialien zur Verwertung ode
 Von der Bewilligungspflicht und der Aufsicht befreit wird der Umgang mit:
 
 - a. Material, das nach den Artikeln 111–116 an die Umwelt abgegeben wurde;
-- b. Material, das nach der Strahlenschutzverordnung vom 22. Juni 1994[^37] befreit oder an die Umwelt abgegeben wurde;
+- b. Material, das nach der Strahlenschutzverordnung vom 22. Juni 1994[^39] befreit oder an die Umwelt abgegeben wurde;
 - c. Material aus einer bewilligungspflichtigen Tätigkeit, das nach Artikel 106 befreit wurde;
 - d. NORM, die nach Artikel 169 an die Umwelt abgegeben wurden.
 
@@ -1489,7 +1494,7 @@ Die Bewilligungsbehörde kann Bedingungen für die Verwertung von radioaktiven A
 
 <sup>1</sup>
 
-Brennbare radioaktive Abfälle können mit Zustimmung der Bewilligungsbehörde in Anlagen zur thermischen Behandlung von Abfällen nach der Abfallverordnung vom 4. Dezember 2015[^38] verbrannt werden, wenn:
+Brennbare radioaktive Abfälle können mit Zustimmung der Bewilligungsbehörde in Anlagen zur thermischen Behandlung von Abfällen nach der Abfallverordnung vom 4. Dezember 2015[^40] verbrannt werden, wenn:
 
 - a. durch eine Überwachung der Aktivitätskonzentration oder eine Berechnung der möglichen Kontamination der Verbrennungsrückstände die Einhaltung der Befreiungsgrenze nachgewiesen werden kann;
 - b. die radioaktiven Abfälle nur die Radionuklide H-3 oder C-14 enthalten; und
@@ -1514,7 +1519,7 @@ Die Abfälle nach den Absätzen 1 und 2 sind während der Abklingzeit:
 
 <sup>4</sup> Vor der Befreiung muss sichergestellt werden, dass Artikel 106 beziehungsweise 112 oder 115 eingehalten wird.
 
-<sup>5</sup> Die Bewilligungsbehörde legt die technischen Anforderungen für Abklinglager und die damit im Zusammenhang stehenden Tätigkeiten fest.[^39]
+<sup>5</sup> Die Bewilligungsbehörde legt die technischen Anforderungen für Abklinglager und die damit im Zusammenhang stehenden Tätigkeiten fest.[^41]
 
 ###### Art. 118 Gase, Staub, Aerosole und Flüssigkeiten
 
@@ -1658,7 +1663,7 @@ Die Bewilligungsinhaberinnen und -inhaber müssen Störfälle wie folgt rechtzei
 
 <sup>2</sup> Die Aufsichtsbehörde leitet an die betroffenen Behörden diejenigen Informationen zu den Störfällen weiter, die für den Vollzug einer Aufgabe erforderlich sind.
 
-<sup>3</sup> Das ENSI meldet der IAEO die Einstufung eines Störfalls nach der Internationalen Bewertungsskala für nukleare Ereignisse (INES)[^40] ab der Stufe 2.
+<sup>3</sup> Das ENSI meldet der IAEO die Einstufung eines Störfalls nach der Internationalen Bewertungsskala für nukleare Ereignisse (INES)[^42] ab der Stufe 2.
 
 ###### Art. 129 Untersuchung und Berichterstattung der Bewilligungsinhaberinnen und -inhaber
 
@@ -1693,13 +1698,13 @@ Ein Notfall ist ein Störfall nach Artikel 122 oder ein anderes Ereignis mit erh
 
 <sup>1</sup> In Notfall-Expositionssituationen gilt für Personen aus der Bevölkerung ein Referenzwert von 100 mSv im ersten Jahr.
 
-<sup>2</sup> Der für bevölkerungsschutzrelevante Ereignisse von nationaler Tragweite zuständige Bundesstab Bevölkerungsschutz (BSTB) nach Artikel 2 Absatz 1 der Verordnung vom 2. März 2018[^41] über den Bundesstab Bevölkerungsschutz (VBSTB) kann dem Bundesrat situationsspezifisch einen tiefen Referenzwert beantragen.[^42]
+<sup>2</sup> Der für bevölkerungsschutzrelevante Ereignisse von nationaler Tragweite zuständige Bundesstab Bevölkerungsschutz (BSTB) nach Artikel 2 Absatz 1 der Verordnung vom 2. März 2018[^43] über den Bundesstab Bevölkerungsschutz (VBSTB) kann dem Bundesrat situationsspezifisch einen tiefen Referenzwert beantragen.[^44]
 
 ###### Art. 134 Referenzwerte für verpflichtete Personen
 
 <sup>1</sup> In Notfall-Expositionssituationen gilt für verpflichtete Personen ein einsatzbedingter Referenzwert von 50 mSv pro Jahr.
 
-<sup>2</sup> Der BSTB[^43] kann beim Bundesrat situationsspezifisch tiefere Referenzwerte für bestimmte Tätigkeiten der verpflichteten Personen beantragen.
+<sup>2</sup> Der BSTB[^45] kann beim Bundesrat situationsspezifisch tiefere Referenzwerte für bestimmte Tätigkeiten der verpflichteten Personen beantragen.
 
 <sup>3</sup> Zur Rettung von Menschenleben, zur Vermeidung schwerer Gesundheitsschäden durch Strahlung oder um Katastrophen abzuwenden, gilt ein Referenzwert von 250 mSv pro Jahr.
 
@@ -1711,9 +1716,9 @@ Ein Notfall ist ein Störfall nach Artikel 122 oder ein anderes Ereignis mit erh
 
 <sup>2</sup> Das BAG erarbeitet in Zusammenarbeit mit dem BABS die Strahlenschutzstrategie für den nationalen Notfallplan. Diese muss auf Referenzwerten basieren. Für Kernkraftwerkszenarien liefert das ENSI die notwendigen Grundlagen.
 
-<sup>3</sup> Das BABS sorgt zusammen mit dem BAG für die Vorbereitungen der Probenahme- und Messorganisation nach Artikel 4*a* der Verordnung vom 17. Oktober 2007[^44] über die Nationale Alarmzentrale (VNAZ).
+<sup>3</sup> Das BABS sorgt zusammen mit dem BAG für die Vorbereitungen der Probenahme- und Messorganisation nach Artikel 4*a* der Verordnung vom 17. Oktober 2007[^46] über die Nationale Alarmzentrale (VNAZ).
 
-<sup>4</sup> Das BAG ist verantwortlich für die Vorbereitung der zum Schutz der Gesundheit der Bevölkerung erforderlichen Massnahmen. Vorbehalten bleiben die Vorbereitungen zu den Schutzmassnahmen während der Akutphase nach der VBSTB[^45].
+<sup>4</sup> Das BAG ist verantwortlich für die Vorbereitung der zum Schutz der Gesundheit der Bevölkerung erforderlichen Massnahmen. Vorbehalten bleiben die Vorbereitungen zu den Schutzmassnahmen während der Akutphase nach der VBSTB[^47].
 
 <sup>5</sup> Das BAG sorgt für den Erhalt des Wissens über die Behandlung stark bestrahlter Personen.
 
@@ -1725,13 +1730,13 @@ Ein Notfall ist ein Störfall nach Artikel 122 oder ein anderes Ereignis mit erh
 
 <sup>2</sup> Sie zieht bei der Vorbereitung von Notfallschutzmassnahmen die zuständigen kantonalen Stellen und Ereignisdienste bei und informiert sie über die getroffenen Massnahmen.
 
-<sup>3</sup> Für die Warnung und Alarmierung sowie die Vorbereitung und Durchführung von Schutzmassnahmen für den Fall erhöhter Radioaktivität in der Umgebung von Kernanlagen gelten die Notfallschutzverordnung vom 20. Oktober 2010[^46] sowie die Alarmierungs- und Sicherheitsfunkverordnung vom 18. August 2010[^47].
+<sup>3</sup> Für die Warnung und Alarmierung sowie die Vorbereitung und Durchführung von Schutzmassnahmen für den Fall erhöhter Radioaktivität in der Umgebung von Kernanlagen gelten die Notfallschutzverordnung vom 20. Oktober 2010[^48] sowie die Alarmierungs- und Sicherheitsfunkverordnung vom 18. August 2010[^49].
 
 ## 3. Kapitel: Bewältigung
 
 ###### Art. 137 Meldepflicht
 
-Das BAG meldet der Weltgesundheitsorganisation (WHO) einen Notfall nach den Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 2005[^48].
+Das BAG meldet der Weltgesundheitsorganisation (WHO) einen Notfall nach den Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 2005[^50].
 
 ###### Art. 138 Informationspflicht
 
@@ -1739,15 +1744,15 @@ Die Aufsichtsbehörde sorgt für die rechtzeitige Information über Notfälle be
 
 ###### Art. 139 Ermittlung der Strahlendosen
 
-<sup>1</sup> Das BAG ist für die Berechnung, Bilanzierung und Überprüfung der Strahlendosen der Bevölkerung verantwortlich. In der Akutphase eines Ereignisses übernimmt diese Aufgabe die NAZ nach der Bevölkerungsschutzverordnung vom 11. November 2020[^49].[^50]
+<sup>1</sup> Das BAG ist für die Berechnung, Bilanzierung und Überprüfung der Strahlendosen der Bevölkerung verantwortlich. In der Akutphase eines Ereignisses übernimmt diese Aufgabe die NAZ nach der Bevölkerungsschutzverordnung vom 11. November 2020[^51].[^52]
 
 <sup>2</sup> Für vereinfachte Dosisberechnungen gelten die Dosisfaktoren nach den Anhängen 5 und 6.
 
 ###### Art. 140 Führung in der Notfall-Expositionssituation
 
-<sup>1</sup> Für die Führung in der Notfall-Expositionssituation ist der BSTB nach der VBSTB[^51] zuständig. Er berücksichtigt dabei die Umsetzung der Notfallvorsorge nach Artikel 135.
+<sup>1</sup> Für die Führung in der Notfall-Expositionssituation ist der BSTB nach der VBSTB[^53] zuständig. Er berücksichtigt dabei die Umsetzung der Notfallvorsorge nach Artikel 135.
 
-<sup>2</sup> Im Ereignisfall setzt die NAZ die Probenahme- und Messorganisation nach Artikel 4*a* Absatz 4 VNAZ[^52] ein.
+<sup>2</sup> Im Ereignisfall setzt die NAZ die Probenahme- und Messorganisation nach Artikel 4*a* Absatz 4 VNAZ[^54] ein.
 
 <sup>3</sup> Das BAG unterstützt die NAZ bei der Erarbeitung der Messprogramme.
 
@@ -1812,7 +1817,7 @@ Zur erforderlichen Ausrüstung gehören insbesondere:
 
 <sup>1</sup> Bei erhöhter Radioaktivität sind die verpflichteten Personen gegen Unfall und Krankheit versichert.
 
-<sup>2</sup> Gewährleisten die obligatorische Unfallversicherung und die bisherigen privaten Versicherungen keinen genügenden Versicherungsschutz, so garantiert der Bund die Leistungen entsprechend den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^53] über die Militärversicherung. Für den Vollzug kann soweit erforderlich die Militärversicherung beigezogen werden.
+<sup>2</sup> Gewährleisten die obligatorische Unfallversicherung und die bisherigen privaten Versicherungen keinen genügenden Versicherungsschutz, so garantiert der Bund die Leistungen entsprechend den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^55] über die Militärversicherung. Für den Vollzug kann soweit erforderlich die Militärversicherung beigezogen werden.
 
 <sup>3</sup> Entstehen den verpflichteten Personen und Unternehmen aus ihrer Tätigkeit ungedeckte Kosten, so werden sie dafür durch den Bund entschädigt. Das VBS legt die finanzielle Abwicklung fest.
 
@@ -1970,7 +1975,7 @@ Die anerkannten Radonmessstellen sind verpflichtet:
 
 <sup>1</sup> Radonfachpersonen unterstützen und beraten Bauherrinnen und Bauherren, Baufachleute, Gebäudeeigentümerinnen und Gebäudeeigentümer und weitere interessierte Personen bei der Umsetzung von präventiven Radonschutzmassnahmen und von Radonsanierungen nach dem Stand der Technik.
 
-<sup>2</sup> Das BAG führt eine Liste, in der in der Schweiz tätige, nach Artikel 183 Buchstabe c aus- und fortgebildete Radonfachpersonen auf Antrag aufgenommen werden. Es veröffentlicht die Liste[^54] und aktualisiert sie regelmässig.
+<sup>2</sup> Das BAG führt eine Liste, in der in der Schweiz tätige, nach Artikel 183 Buchstabe c aus- und fortgebildete Radonfachpersonen auf Antrag aufgenommen werden. Es veröffentlicht die Liste[^56] und aktualisiert sie regelmässig.
 
 ###### Art. 162 Radondatenbank
 
@@ -1981,7 +1986,7 @@ Die anerkannten Radonmessstellen sind verpflichtet:
 In der zentralen Radondatenbank werden zu einzelnen Gebäuden folgende Daten gespeichert:
 
 - a. Standort (Koordinaten, Parzellennummer);
-- b. eidgenössischer Gebäudeidentifikator (EGID) und Wohnungsidentifikator (EWID) nach der Verordnung vom 31. Mai 2000[^55] über das eidgenössische Gebäude- und Wohnungsregister;
+- b. eidgenössischer Gebäudeidentifikator (EGID) und Wohnungsidentifikator (EWID) nach der Verordnung vom 31. Mai 2000[^57] über das eidgenössische Gebäude- und Wohnungsregister;
 - c. Raumangaben;
 - d. Messdaten;
 - e. Sanierungsdaten;
@@ -2261,7 +2266,7 @@ Die Anforderungen des EDI an die Aus- und Fortbildung im Strahlenschutz werden i
 - e. Tierärztinnen und Tierärzte;
 - f. Medizinphysikerinnen und Medizinphysiker;
 - g. Radiopharmazeutinnen und Radiopharmazeuten;
-- h. diplomierte Radiologiefachfrauen und Radiologiefachmänner[^56] mit einem Abschluss einer höheren Fachschule (HF) oder einer Fachhochschule (FH);
+- h. diplomierte Radiologiefachfrauen und Radiologiefachmänner[^58] mit einem Abschluss einer höheren Fachschule (HF) oder einer Fachhochschule (FH);
 - i. medizinische Praxisassistentinnen und Praxisassistenten EFZ;
 - j. übriges medizinisches Personal;
 - k. diplomierte Dentalhygienikerinnen und Dentalhygieniker HF;
@@ -2278,7 +2283,7 @@ Die folgenden Personen erfüllen, wenn sie eine entsprechende vom EDI geregelte 
 - b. Zahnärztinnen und Zahnärzte sowie Tierärztinnen und Tierärzte mit einem entsprechenden eidgenössischen Diplom;
 - c. Medizinphysikerinnen und Medizinphysiker;
 - d. Radiopharmazeutinnen und Radiopharmazeuten;
-- e. diplomierte Radiologiefachfrauen und Radiologiefachmänner[^57] HF/FH.
+- e. diplomierte Radiologiefachfrauen und Radiologiefachmänner[^59] HF/FH.
 
 ###### Art. 183 Kategorien von aus- und fortbildungspflichtigen Personen in Bereichen ausserhalb der Medizin
 
@@ -2309,9 +2314,9 @@ Das BAG beaufsichtigt die Betriebe, die nicht von der Suva oder dem ENSI beaufsi
 Das ENSI beaufsichtigt:
 
 - a. die Kernanlagen;
-- b. die erdwissenschaftlichen Untersuchungen nach Artikel 35 KEG[^58];
+- b. die erdwissenschaftlichen Untersuchungen nach Artikel 35 KEG[^60];
 - c. den Empfang und den Versand radioaktiver Stoffe in oder aus Kernanlagen;
-- d.[^59] die Abklinglagerung radioaktiver Abfälle aus Kernanlagen sowie alle damit im Zusammenhang stehenden Tätigkeiten.
+- d.[^61] die Abklinglagerung radioaktiver Abfälle aus Kernanlagen sowie alle damit im Zusammenhang stehenden Tätigkeiten.
 
 <sup>4</sup> Die Suva beaufsichtigt die Industrie- und Gewerbebetriebe.
 
@@ -2319,7 +2324,7 @@ Das ENSI beaufsichtigt:
 
 ###### Art. 185 Archivierungs- und Auskunftspflicht der Aufsichtsbehörden
 
-<sup>1</sup> Die Archivierung von Unterlagen zur Bewilligungserteilung, zu Bewilligungsanpassungen sowie zur Aufsicht richtet sich nach dem Archivierungsgesetz vom 26. Juni 1998[^60].
+<sup>1</sup> Die Archivierung von Unterlagen zur Bewilligungserteilung, zu Bewilligungsanpassungen sowie zur Aufsicht richtet sich nach dem Archivierungsgesetz vom 26. Juni 1998[^62].
 
 <sup>2</sup> Die Aufsichtsbehörden stellen den Bewilligungsbehörden auf Anfrage jederzeit die benötigten Unterlagen zur Verfügung.
 
@@ -2364,7 +2369,7 @@ Das BAG kann Dritte mit den Kontrollen beauftragen, insbesondere:
 
 <sup>6</sup> Die Oberzolldirektion erlässt im Einvernehmen mit den Bewilligungsbehörden interne Weisungen für die Kontrolle der Ein-, Aus- und Durchfuhr von radioaktivem Material.
 
-<sup>7</sup> Das Bundesamt für Zoll und Grenzsicherheit[^61] kann auf Anfrage die Daten aus den Zollanmeldungen an die Bewilligungs- und die Aufsichtsbehörden weitergeben.
+<sup>7</sup> Das Bundesamt für Zoll und Grenzsicherheit[^63] kann auf Anfrage die Daten aus den Zollanmeldungen an die Bewilligungs- und die Aufsichtsbehörden weitergeben.
 
 ### 2. Abschnitt: Überwachung der ionisierenden Strahlung und der Radioaktivität in der Umwelt
 
@@ -2404,7 +2409,7 @@ Das BAG kann Dritte mit den Kontrollen beauftragen, insbesondere:
 
 <sup>1</sup> Das ENSI, die Suva, die NAZ, die Kantone sowie die beteiligten Laboratorien stellen dem BAG die aus der Überwachung anfallenden Daten interpretiert zur Verfügung.
 
-<sup>2</sup> Basierend auf den Resultaten des Probenahme- und Messprogramms nach Artikel 193 beurteilt das BAG die radiologische Lage. Es berechnet und überprüft die von der Bevölkerung akkumulierten Dosen. Vorbehalten bleiben in Notfall-Expositionssituationen die Bestimmungen der VBSTB[^62].
+<sup>2</sup> Basierend auf den Resultaten des Probenahme- und Messprogramms nach Artikel 193 beurteilt das BAG die radiologische Lage. Es berechnet und überprüft die von der Bevölkerung akkumulierten Dosen. Vorbehalten bleiben in Notfall-Expositionssituationen die Bestimmungen der VBSTB[^64].
 
 <sup>3</sup> Das BAG ermittelt die Strahlenexposition der Bevölkerung nach den Anhängen <br>3–6.
 
@@ -2432,7 +2437,7 @@ Das BAZL beaufsichtigt die Luftfahrzeugbetreiberinnen und -betreiber hinsichtlic
 
 ###### Art. 198
 
-<sup>1</sup> Die KSR ist eine ständige Verwaltungskommission im Sinne von Artikel 8*a* Absatz 2 RVOV[^63].
+<sup>1</sup> Die KSR ist eine ständige Verwaltungskommission im Sinne von Artikel 8*a* Absatz 2 RVOV[^65].
 
 <sup>2</sup>
 
@@ -2444,7 +2449,7 @@ Sie berät den Bundesrat, das EDI, das UVEK, das VBS, das ENSI, die interessiert
   - 1. Auslegung und Auswertung internationaler Empfehlungen auf dem Gebiet des Strahlenschutzes im Hinblick auf ihre Anwendung in der Schweiz;
   - 2. Erarbeitung und Weiterentwicklung einheitlicher Grundsätze für die Anwendung der Strahlenschutzvorschriften;
   - 3. Radioaktivität in der Umwelt, Ergebnisse der Überwachung, Interpretation der Ergebnisse und daraus für die Bevölkerung resultierende Strahlendosen.
-- c. Sie erarbeitet in Zusammenarbeit mit den betroffenen Berufs- und Fachverbänden Empfehlungen zur Rechtfertigung von diagnostischen oder therapeutischen Verfahren nach Artikel 28 Absätze 1 und 2 und veröffentlicht diese.[^64]
+- c. Sie erarbeitet in Zusammenarbeit mit den betroffenen Berufs- und Fachverbänden Empfehlungen zur Rechtfertigung von diagnostischen oder therapeutischen Verfahren nach Artikel 28 Absätze 1 und 2 und veröffentlicht diese.[^66]
 - d Sie erarbeitet im Auftrag des Bundesrates oder der Aufsichtsbehörden Berichte und Stellungnahmen.
 
 <sup>3</sup> Sie besteht aus Fachleuten der Wissenschaft und der Industrie.
@@ -2473,7 +2478,7 @@ Nach Artikel 44 Absatz 1 Buchstabe f StSG wird bestraft, wer:
 
 ###### Art. 200 Aufhebung eines anderen Erlasses
 
-Die Strahlenschutzverordnung vom 22. Juni 1994[^65] wird aufgehoben.
+Die Strahlenschutzverordnung vom 22. Juni 1994[^67] wird aufgehoben.
 
 ###### Art. 201 Änderung anderer Erlasse
 
@@ -3398,9 +3403,9 @@ Die Erläuterungen zu den einzelnen Spalten und eine Zusammenstellung der Fussno
 - 1 Radionuklid; m: metastabil. Ein Tochternuklid mit einer Halbwertszeit von weniger als 10 Minuten ist nach dem Schrägstrich angegeben.
 - 2 Halbwertszeit: s: Sekunde; min: Minute; h: Stunde; d: Tag; a: Jahr; E: Exponentialdarstellung. Quelle: International Commission on Radiological Protection, ICRP 107. Dort nicht aufgeführte, einzelne Nuklide: IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 August 2011; Table III-2A.
 - 3 Zerfallsart/Strahlung: α: Alphastrahlung; β+, β-: Betastrahlung; ec: Elektroneneinfang; it: isomeric transition; fs: spontane Spaltung. Für «/Strahlung» ist bei jedem Radionuklid «/ph» angegeben, wenn der Zerfall unter Emission von Photonenstrahlung (γ oder Röntgen) mit einer Energie von mehr als 10<sup>-4</sup> MeV pro Zerfall erfolgt.
-- **4, 5** **Dosiskoeffizient für die effektive Folgedosis infolge einer Inhalation (Einatmen) bzw. einer Ingestion (Essen, Trinken) eines Radionuklids für Erwachsene [Quelle: IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 August 2011;****Tabelle III-2A Spalte e(g)****<sub>5 µm</sub>****für Inhalation und Spalte e(g) für Ingestion****Dort nicht aufgeführte, einzelne Nuklide: International Commission on Radiological Protection,****«****ICRP Database of Dose Coefficients: Workers and Members of the Public», unter der Rubrik «Free Educational CD Downloads» du site http://www.icrp.org/.**
+- **4, 5** **Dosiskoeffizient für die effektive Folgedosis infolge einer Inhalation (Einatmen) bzw. einer Ingestion (Essen, Trinken) eines Radionuklids für Erwachsene [Quelle: IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 August 2011;****Tabelle III-2A Spalte e(g)****<sub>5 µm</sub>****für Inhalation und Spalte e(g) für Ingestion.****Dort nicht aufgeführte, einzelne Nuklide: International Commission on Radiological Protection,****«****ICRP Database of Dose Coefficients: Workers and Members of the Public», unter der Rubrik «Free Educational CD Downloads» der Seite** **http://www.icrp.org/** **.**
 - 4 Dosiskoeffizient für die effektive Folgedosis infolge einer Inhalation eines Radionuklids. Die Inhalation von 1 Bq führt höchstens zur angegebenen effektiven Folgedosis in Sv. Der angegebene Wert entspricht dem Maximalwert für die verschiedenen Aufnahmearten (oder -geschwindigkeiten) von den Lungen ins Blut (F, M oder S), mit einem AMAD von 5 µm
-- Anmerkung: Für 12 Radionuklide [Nb-91, Nb-91m, Nb-92m, Te-119m, <br> Nd-140, Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209] sind die *e*<sub>inh</sub>-Werte weder in den IAEA BSS noch auf der CD1 ICRP aufgeführt. Die Werte für diese Radionuklide waren für die StSV vom 22. Juni 1994[^66] dem Bericht NRPB-R245 von 1991 entnommen worden. Da diese Quelle nicht mehr aktuell ist und diese Radionuklide nur von geringer Bedeutung sind, wird in dieser Verordnung auf die Angabe der Dosiskoeffizienten für diese zwölf Radionuklide verzichtet.
+- Anmerkung: Für 12 Radionuklide [Nb-91, Nb-91m, Nb-92m, Te-119m, <br> Nd-140, Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209] sind die *e*<sub>inh</sub>-Werte weder in den IAEA BSS noch auf der CD1 ICRP aufgeführt. Die Werte für diese Radionuklide waren für die StSV vom 22. Juni 1994[^68] dem Bericht NRPB-R245 von 1991 entnommen worden. Da diese Quelle nicht mehr aktuell ist und diese Radionuklide nur von geringer Bedeutung sind, wird in dieser Verordnung auf die Angabe der Dosiskoeffizienten für diese zwölf Radionuklide verzichtet.
 - 5 Dosiskoeffizient für die effektive Folgedosis infolge einer Ingestion eines Radionuklids. Die Ingestion von 1 Bq führt höchstens zur angegebenen effektiven Folgedosis in Sv.
 - Anmerkung: Für 12 Radionuklide (wie bei *e*<sub>inh</sub>) sind die *e*<sub>ing</sub>-Werte weder in den IAEA BSS der noch auf der CD1 ICRP aufgeführt. Die Werte für diese Radionuklide waren für die StSV vom 22. Juni 1994 dem Bericht NRPB-R245 von 1991 entnommen worden. Da diese Quelle nicht mehr aktuell ist und diese Radionuklide nur von geringer Bedeutung sind, wird in dieser Verordnung auf die Angabe der Dosiskoeffizienten für diese zwölf Radionuklide verzichtet.
 - **6–8** **Dosiskoeffizient für externe Bestrahlung [Quelle: Petoussi et al., GSF-Bericht 7/93, Forschungszentrum für Umwelt und Gesundheit GmbH, Neuherberg]. Falls das Tochternuklid eine Halbwertszeit von weniger als 10 Minuten hat, ist die Summe der Dosiskoeffizienten von Mutter und Tochter angegeben.**
@@ -3958,7 +3963,7 @@ Immissionsgrenzwerte für die Luft (IG<sub>Lf</sub>):
 |---|---|---|---|---|
 |  | Erw. | 10 j | KK | **Minimum** |
 | HTO | 2,2E+03 | 2,3E+03 | 3,1E+03 | 2,2E+03 |
-| C-14 (org[^67]) | 6,8E+01 | 6,7E+01 | 9,3E+01 | 6,7E+01 |
+| C-14 (org[^69]) | 6,8E+01 | 6,7E+01 | 9,3E+01 | 6,7E+01 |
 | Na-22 | 2,7E+01 | 2,0E+01 | 1,9E+01 | 1,9E+01 |
 | Na-24 | 6,4E+01 | 5,1E+01 | 4,8E+01 | 4,8E+01 |
 | Mn-54 | 2,5E+01 | 2,1E+01 | 2,3E+01 | 2,1E+01 |
@@ -3967,7 +3972,7 @@ Immissionsgrenzwerte für die Luft (IG<sub>Lf</sub>):
 | Br-82 | 4,7E+01 | 3,8E+01 | 3,9E+01 | 3,8E+01 |
 | Sr-90/Y-90 | 1,1E+00 | 1,0E+00 | 1,3E+00 | 1,0E+00 |
 | Tc-99m | 1,4E+03 | 1,2E+03 | 1,1E+03 | 1,1E+03 |
-| I-131 (el[^68]) | 2,0E+00 | 1,1E+00 | 9,3E-01 | 9,3E-01 |
+| I-131 (el[^70]) | 2,0E+00 | 1,1E+00 | 9,3E-01 | 9,3E-01 |
 | Cs-137/Ba-137m | 8,5E+00 | 1,4E+01 | 2,7E+01 | 8,5E+00 |
 | Pu-239 | 7,9E-04 | 1,2E-03 | 1,9E-03 | 7,9E-04 |
 
@@ -4077,7 +4082,7 @@ Anhang 9
 
 # Aktivitätswerte zur Definition geschlossener hoch radioaktiver Quellen
 
-Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Aktivitätswert dem D-Wert der IAEO-Veröffentlichung «Dangerous quantities of radioactive material (D values)» (gefährliche Mengen von radioaktivem Material (D-Werte)) (EPR-D-VALUES 2006)[^69].
+Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Aktivitätswert dem D-Wert der IAEO-Veröffentlichung «Dangerous quantities of radioactive material (D values)» (gefährliche Mengen von radioaktivem Material (D-Werte)) (EPR-D-VALUES 2006)[^71].
 
 | Radionuklid | Aktivitätswert (TBq) |
 |---|---|
@@ -4091,7 +4096,7 @@ Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Akt
 | Ir-192 | 8×10<sup>-2</sup> |
 | Pm-147 | 4×10<sup>1</sup> |
 | Pu-238 | 6×10<sup>-2</sup> |
-| Pu-239/Be[^70] | 6×10<sup>-2</sup> |
+| Pu-239/Be[^72] | 6×10<sup>-2</sup> |
 | Ra-226 | 4×10<sup>-2</sup> |
 | Se-75 | 2×10<sup>-1</sup> |
 | Sr-90 (Y-90) | 1×10<sup>0</sup> |
@@ -4108,7 +4113,7 @@ Anhang 10
 
 | Zonentyp | Oberflächenkontamination *K*<sub>O</sub> | Luftkontamination *K*<sub>L</sub> |
 |---|---|---|
-| 0 | *K*<sub>O</sub> < 1<sup>.</sup>CS[^71] | *K*<sub>L</sub> < 0,05<sup>.</sup>CA[^72] |
+| 0 | *K*<sub>O</sub> < 1<sup>.</sup>CS[^73] | *K*<sub>L</sub> < 0,05<sup>.</sup>CA[^74] |
 | I | *K*<sub>O</sub> < 1<sup>.</sup>CS | 0,05<sup>.</sup>CA ≤ *K*<sub>L</sub> < 0,1<sup>.</sup>CA |
 | II | 1.CS ≤ *K*<sub>O</sub> < 10.CS | 0,05.CA ≤ *K*<sub>L</sub> < 0,1.CA |
 | III | 10.CS ≤ *K*<sub>O</sub> < 100.CS | 0,1.CA ≤ *K*<sub>L</sub> < 10.CA |
@@ -4134,78 +4139,80 @@ Anhang 11
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^73]
+...[^75]
 
 [^1]: SR 814.50
 [^2]: SR 832.20
 [^3]: NORM = Naturally occurring radioactive material
 [^4]: Eingefügt durch Ziff. II der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
-[^5]: SR 0.741.621. Die Anhänge zum ADR werden nicht in der AS veröffentlicht. Sie sind gratis einsehbar auf den Internetseiten der Wirtschaftskommission der Vereinten Nationen (UN) für Europa (UNECE, ECE) unter www.unece.org > Legal Instruments and Recommendations > ADR; Separatdrucke können gegen Entgelt bezogen werden beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern.
+[^5]: SR 0.741.621. Die Anhänge zum ADR werden nicht in der AS veröffentlicht. Sie sind gratis einsehbar auf den Internetseiten der Wirtschaftskommission der Vereinten Nationen (UN) für Europa (UNECE, ECE) unter: www.unece.org > Legal Instruments and Recommendations > ADR; Separatdrucke können gegen Entgelt bezogen werden beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern.
 [^6]: SR 741.621
-[^7]: SR 0.742.403.12. Die Anhänge zur RID werden nicht in der AS veröffentlicht. Sie sind gratis einsehbar auf den Internetseiten der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr unter www.otif.org > Veröffentlichungen > RID; Separatabdrucke können gegen Entgelt bezogen werden beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern.
+[^7]: SR 0.742.403.12. Die Anhänge zur RID werden nicht in der AS veröffentlicht. Sie sind gratis einsehbar auf den Internetseiten der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr unter: www.otif.org > Veröffentlichungen > RID; Separatabdrucke können gegen Entgelt bezogen werden beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern.
 [^8]: SR 742.412
 [^9]: SR 748.411
 [^10]: SR 747.224.141
-[^11]: SR 0.748.0. Dieser Anhang wird nicht in der AS veröffentlicht. Er kann gratis eingesehen werden auf den Internetseiten des Bundesamtes für Zivilluftfahrt (BAZL) unter www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales Recht sowie gegen Entgelt bezogen werden bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université Montréal, Québec, Canada H3C 5H7).
-[^12]: Die technischen Vorschriften werden nicht in der AS veröffentlicht. Sie können gratis eingesehen werden auf den Internetseiten des Bundesamtes für Zivilluftfahrt (BAZL) unter www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales Recht sowie gegen Entgelt bezogen werden bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université Montréal, Québec, Canada H3C 5H7). Sie können auch bei den Informationsstellen der Landesflughäfen in französischer und englischer Sprache gratis eingesehen werden. Sie werden nicht ins Deutsche und Italienische übersetzt.
-[^13]: International Organization for Standardization. Die in dieser Verordnung genannten technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden. Sie können gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^11]: SR 0.748.0. Dieser Anhang wird nicht in der AS veröffentlicht. Er kann gratis eingesehen werden auf den Internetseiten des Bundesamtes für Zivilluftfahrt (BAZL) unter: www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales Recht sowie gegen Entgelt bezogen werden bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université Montréal, Québec, Canada H3C 5H7).
+[^12]: Die technischen Vorschriften werden nicht in der AS veröffentlicht. Sie können gratis eingesehen werden auf den Internetseiten des Bundesamtes für Zivilluftfahrt (BAZL) unter: www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales Recht sowie gegen Entgelt bezogen werden bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université Montréal, Québec, Canada H3C 5H7). Sie können auch bei den Informationsstellen der Landesflughäfen in französischer und englischer Sprache gratis eingesehen werden. Sie werden nicht ins Deutsche und Italienische übersetzt.
+[^13]: International Organization for Standardization. Die in dieser Verordnung genannten technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden. Sie können gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^14]: ISO 3157, Ausgabe 1991-11, Radioaktive Leuchtfarbe für Zeitmessgeräte, Spezifikation.
 [^15]: SN ISO 4168, Ausgabe 2003-09, Zeitmessgeräte – Bedingungen für die Durchführung von Kontrollen an Radiolumineszenzbeschichtungen.
 [^16]: Sv = Sievert; mSv = Millisievert; µSv = Mikrosievert
 [^17]: SR 732.1
 [^18]: SR 732.1
-[^19]: Eingefügt durch Ziff. II der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
-[^20]: SR 431.03
-[^21]: www.ksr-cpr.ch
-[^22]: SR 810.30
-[^23]: SR 812.21
-[^24]: SR 812.21
-[^25]: Diese Empfehlungen können in englischer Sprache kostenlos abgerufen werden auf den Internetseiten der EANM unter www.eanm.org.
-[^26]: Diese Empfehlungen können kostenlos abgerufen werden auf den Internetseiten der SGRRC unter www.sgrrc.ch.
-[^27]: SR 172.010.1
-[^28]: SR 812.212.21
-[^29]: Fassung gemäss Anhang 6 Ziff. II 4 der Arzneimittelverordnung vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3577).
-[^30]: SR 832.30
-[^31]: Fassung gemäss Anhang Ziff. II 31 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
-[^32]: SR 810.30
-[^33]: SR 941.210
-[^34]: ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe – Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden. Sie können gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^35]: ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe – Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden. Sie können gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^36]: Bq = Becquerel
-[^37]: [AS 1994 1947; 1995 4959 Ziff. II 2; 1996 2129; 2000 107, 934, 2894; 2001 3294 Ziff. II 7, 2005 601 Anhang 7 Ziff. 3, 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44, 5651, 2008 3153 Art. 10 Ziff. 2, 5747 Anhang Ziff. 22, 2010 5191 Art. 20 Ziff. 4, 5395 Anhang 2 Ziff. II 3, 2011 5227 Ziff. I 2.7; 2012 7065 Ziff. I 5, 7157, 2013 3041 Ziff. I 5, 3407 Anhang 6 Ziff. 3]
-[^38]: SR 814.600
-[^39]: Eingefügt durch Ziff. II der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
-[^40]: Die Bewertungsskala kann eingesehen werden auf der Website des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI) unter: www.ensi.ch > Notfallschutz INES-Stufen.
-[^41]: SR 520.17
-[^42]: Fassung gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093).
-[^43]: Ausdruck gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093). Die Änd. wurde im ganzen Erlass berücksichtigt.
-[^44]: [AS 2007 4953; 2010 5395 Anhang 2 Ziff. II 2, 2018 1093 Anhang 2 Ziff. II 2 4953 Anhang 5 Ziff. II 2. AS 2020 5087 Anhang 3 Ziff. I 3]. Siehe heute: die V vom 11. November 2020 über den Bevölkerungsschutz (SR 520.12).
-[^45]: SR 520.17. Ausdruck gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093). Die Änd. wurde im ganzen Erlass berücksichtigt.
-[^46]: [AS 2010 5191; 2018 4335. AS 2018 4953 Anhang 5 Ziff. I]. Siehe heute: die V vom 14. Nov. 2018 (SR 732.33).
-[^47]: [AS 2010 5179, 5191 Art. 20 Ziff. 2; 2013 4475; 2017 605; 2018 4953 Anhang 5 Ziff. II 1. AS 2020 5087 Anhang 3 Ziff. I 1]. Siehe heute: die V vom 11. November 2020 über den Bevölkerungsschutz (SR 520.12).
-[^48]: SR 0.818.103
-[^49]: SR 520.12
-[^50]: Fassung gemäss Anhang 3 Ziff. II 8 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
-[^51]: SR 520.17
-[^52]: [AS 2007 4953; 2010 5395 Anhang 2 Ziff. II 2, 2018 1093 Anhang 2 Ziff. II 2 4953 Anhang 5 Ziff. II 2. AS 2020 5087 Anhang 3 Ziff. I 3]. Siehe heute: die V vom 11. November 2020 über den Bevölkerungsschutz (SR 520.12).
-[^53]: SR 833.1
-[^54]: Die Liste kann auf der Internetseite des BAG gratis eingesehen werden unter: www.ch-radon.ch > Beratung durch Radonfachpersonen.
-[^55]: [AS 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 Anhang Ziff. 7, 2012 4707. AS 2017 3459 Anhang 2 Ziff. I]. Siehe heute: die V vom 9. Juni 2017 (SR 431.841).
-[^56]: Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Nov. 2017 angepasst.
-[^57]: Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Nov. 2017 angepasst.
-[^58]: SR 732.1
-[^59]: Eingefügt durch Ziff. II der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
-[^60]: SR 152.1
-[^61]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^62]: SR 520.17
-[^63]: SR 172.010.1
-[^64]: www.ksr-cpr.ch
-[^65]: [AS 1994 1947; 1995 4959 Ziff. II 2, 1996 2129; 2000 107, 934, 2894; 2001 3294 Ziff. II 7, 2005 601 Anhang 7 Ziff. 3, 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44, 5651, 2008 3153 Art. 10 Ziff. 2, 5747 Anhang Ziff. 22, 2010 5191 Art. 20 Ziff. 4, 5395 Anhang 2 Ziff. II 3, 2011 5227 Ziff. I 2.7, 2012 7065 Ziff. I 5, 7157, 2013 3041 Ziff. I 5, 3407 Anhang 6 Ziff. 3]
-[^66]: [AS 1994 1947; 1995 4959 Ziff. II 2; 1996 2129; 2000 107, 934 2894; 2001 3294 Ziff. II 7; 2005 601 Anhang 7 Ziff. 3 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44 5651; 2008 3153 Art. 10 Ziff. 2 5747 Anhang Ziff. 22; 2010 5191 Art. 20 Ziff. 4 5395 Anhang 2 Ziff. II 3; 2011 5227 Ziff. I 2.7; 2012 7065 Ziff. I 5 7157; 2013 3041 Ziff. I 5 3407 Anhang 6 Ziff. 3]
-[^67]: org = organisch
-[^68]: el = elementar
-[^69]: Die in dieser Verordnung genannten Veröffentlichungen der IAEO können in englischer Sprache kostenlos abgerufen werden auf den Internetseiten der IAEO unter www.iaea.org > Publications.
-[^70]: Angegeben ist die Aktivität des alphastrahlenden Radionuklids.
-[^71]: Richtwert (Bq/cm2) für Oberflächenkontamination nach Anhang 3 Spalte 12; gemittelt über 100 cm2.
-[^72]: Richtwert (Bq/m3) für Daueraktivität in der Luft nach Anhang 3 Spalte 11.
-[^73]: Die Änderungen können unter AS 2017 4261 konsultiert werden.
+[^19]: Fassung gemäss Ziff. II der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 302).
+[^20]: Eingefügt durch Ziff. II der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
+[^21]: Eingefügt durch Ziff. II der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 302).
+[^22]: SR 431.03
+[^23]: www.ksr-cpr.ch
+[^24]: SR 810.30
+[^25]: SR 812.21
+[^26]: SR 812.21
+[^27]: Diese Empfehlungen können in englischer Sprache kostenlos abgerufen werden auf den Internetseiten der EANM unter: www.eanm.org .
+[^28]: Diese Empfehlungen können kostenlos abgerufen werden auf den Internetseiten der SGRRC unter: www.sgrrc.ch .
+[^29]: SR 172.010.1
+[^30]: SR 812.212.21
+[^31]: Fassung gemäss Anhang 6 Ziff. II 4 der Arzneimittelverordnung vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3577).
+[^32]: SR 832.30
+[^33]: Fassung gemäss Anhang Ziff. II 31 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^34]: SR 810.30
+[^35]: SR 941.210
+[^36]: ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe – Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden. Sie können gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^37]: ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe – Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden. Sie können gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^38]: Bq = Becquerel
+[^39]: [AS 1994 1947; 1995 4959 Ziff. II 2; 1996 2129; 2000 107, 934, 2894; 2001 3294 Ziff. II 7, 2005 601 Anhang 7 Ziff. 3, 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44, 5651, 2008 3153 Art. 10 Ziff. 2, 5747 Anhang Ziff. 22, 2010 5191 Art. 20 Ziff. 4, 5395 Anhang 2 Ziff. II 3, 2011 5227 Ziff. I 2.7; 2012 7065 Ziff. I 5, 7157, 2013 3041 Ziff. I 5, 3407 Anhang 6 Ziff. 3]
+[^40]: SR 814.600
+[^41]: Eingefügt durch Ziff. II der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
+[^42]: Die Bewertungsskala kann eingesehen werden auf der Website des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI) unter: www.ensi.ch > Notfallschutz INES-Stufen.
+[^43]: SR 520.17
+[^44]: Fassung gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093).
+[^45]: Ausdruck gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^46]: [AS 2007 4953; 2010 5395 Anhang 2 Ziff. II 2, 2018 1093 Anhang 2 Ziff. II 2 4953 Anhang 5 Ziff. II 2. AS 2020 5087 Anhang 3 Ziff. I 3]. Siehe heute: die V vom 11. November 2020 über den Bevölkerungsschutz (SR 520.12).
+[^47]: SR 520.17. Ausdruck gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^48]: [AS 2010 5191; 2018 4335. AS 2018 4953 Anhang 5 Ziff. I]. Siehe heute: die V vom 14. Nov. 2018 (SR 732.33).
+[^49]: [AS 2010 5179, 5191 Art. 20 Ziff. 2; 2013 4475; 2017 605; 2018 4953 Anhang 5 Ziff. II 1. AS 2020 5087 Anhang 3 Ziff. I 1]. Siehe heute: die V vom 11. November 2020 über den Bevölkerungsschutz (SR 520.12).
+[^50]: SR 0.818.103
+[^51]: SR 520.12
+[^52]: Fassung gemäss Anhang 3 Ziff. II 8 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
+[^53]: SR 520.17
+[^54]: [AS 2007 4953; 2010 5395 Anhang 2 Ziff. II 2, 2018 1093 Anhang 2 Ziff. II 2 4953 Anhang 5 Ziff. II 2. AS 2020 5087 Anhang 3 Ziff. I 3]. Siehe heute: die V vom 11. November 2020 über den Bevölkerungsschutz (SR 520.12).
+[^55]: SR 833.1
+[^56]: Die Liste kann auf der Internetseite des BAG gratis eingesehen werden unter: www.ch-radon.ch > Beratung durch Radonfachpersonen.
+[^57]: [AS 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 Anhang Ziff. 7, 2012 4707. AS 2017 3459 Anhang 2 Ziff. I]. Siehe heute: die V vom 9. Juni 2017 (SR 431.841).
+[^58]: Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Nov. 2017 angepasst.
+[^59]: Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Nov. 2017 angepasst.
+[^60]: SR 732.1
+[^61]: Eingefügt durch Ziff. II der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
+[^62]: SR 152.1
+[^63]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^64]: SR 520.17
+[^65]: SR 172.010.1
+[^66]: www.ksr-cpr.ch
+[^67]: [AS 1994 1947; 1995 4959 Ziff. II 2, 1996 2129; 2000 107, 934, 2894; 2001 3294 Ziff. II 7, 2005 601 Anhang 7 Ziff. 3, 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44, 5651, 2008 3153 Art. 10 Ziff. 2, 5747 Anhang Ziff. 22, 2010 5191 Art. 20 Ziff. 4, 5395 Anhang 2 Ziff. II 3, 2011 5227 Ziff. I 2.7, 2012 7065 Ziff. I 5, 7157, 2013 3041 Ziff. I 5, 3407 Anhang 6 Ziff. 3]
+[^68]: [AS 1994 1947; 1995 4959 Ziff. II 2; 1996 2129; 2000 107, 934 2894; 2001 3294 Ziff. II 7; 2005 601 Anhang 7 Ziff. 3 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44 5651; 2008 3153 Art. 10 Ziff. 2 5747 Anhang Ziff. 22; 2010 5191 Art. 20 Ziff. 4 5395 Anhang 2 Ziff. II 3; 2011 5227 Ziff. I 2.7; 2012 7065 Ziff. I 5 7157; 2013 3041 Ziff. I 5 3407 Anhang 6 Ziff. 3]
+[^69]: org = organisch
+[^70]: el = elementar
+[^71]: Die in dieser Verordnung genannten Veröffentlichungen der IAEO können in englischer Sprache kostenlos abgerufen werden auf den Internetseiten der IAEO unter: www.iaea.org > Publications.
+[^72]: Angegeben ist die Aktivität des alphastrahlenden Radionuklids.
+[^73]: Richtwert (Bq/cm2) für Oberflächenkontamination nach Anhang 3 Spalte 12; gemittelt über 100 cm2.
+[^74]: Richtwert (Bq/m3) für Daueraktivität in der Luft nach Anhang 3 Spalte 11.
+[^75]: Die Änderungen können unter AS 2017 4261 konsultiert werden.
