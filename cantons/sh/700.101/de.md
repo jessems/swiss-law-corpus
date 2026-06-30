@@ -3,1692 +3,589 @@ jurisdiction: "SH"
 number: "700.101"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257427/de"
+version: "2026-07-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/700.101/versions/2121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14622"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Schaffhausen
 
 700.101
 
 Verordnung zum Baugesetz
+
 (BauV)
-Vom 15. Dezember 1998 (Stand 1. Januar 2026)
+
+Vom 15.12.1998 (Stand 01.07.2026)
+
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 80 des Gesetzes über die Raumplanung und das öffentliche
-Baurecht im Kanton Schaffhausen (Baugesetz) vom 1. Dezember 1997
-(BauG),
+
+gestützt auf Art. 80 des Gesetzes über die Raumplanung und das öffentliche Baurecht im Kanton Schaffhausen (Baugesetz) vom 1. Dezember 1997 (BauG),
+
 beschliesst:
 
-1 Richtplanung
-§ 1
+# 1 Richtplanung
 
-Mitwirkung der Bevölkerung
+###### § 1 Mitwirkung der Bevölkerung
 
-Der Richtplanentwurf ist in allen Gemeinden während 60 Tagen öffentlich
-aufzulegen. Das Baudepartement macht die Planauflage sowie die inhaltlichen Schwerpunkte des Entwurfs öffentlich bekannt.
-1
+<sup>1</sup> Der Richtplanentwurf ist in allen Gemeinden während 60 Tagen öffentlich aufzulegen. Das Baudepartement macht die Planauflage sowie die inhaltlichen Schwerpunkte des Entwurfs öffentlich bekannt.
 
-Während der Auflagefrist kann sich jedermann beim Baudepartement zum
-Richtplanentwurf äussern.
-2
+<sup>2</sup> Während der Auflagefrist kann sich jedermann beim Baudepartement zum Richtplanentwurf äussern.
 
-§ 2
+###### § 2 Bereinigung
 
-Bereinigung
+<sup>1</sup> Das Baudepartement fasst die Ergebnisse der Anhörung gemäss Art. 4 Abs. 2 BauG sowie die Einwendungen und Stellungnahmen der Bevölkerung in einem öffentlich zugänglichen Bericht zusammen.
 
-Das Baudepartement fasst die Ergebnisse der Anhörung gemäss Art. 4
-Abs. 2 BauG sowie die Einwendungen und Stellungnahmen der Bevölkerung in einem öffentlich zugänglichen Bericht zusammen.
-1
+<sup>2</sup> Der Regierungsrat entscheidet über die eingegangenen Einwendungen und erlässt den bereinigten Richtplanentwurf.
 
-Der Regierungsrat entscheidet über die eingegangenen Einwendungen
-und erlässt den bereinigten Richtplanentwurf.
-2
+###### § 3 Fachstelle
 
-§ 3
+<sup>1</sup> Kantonale Fachstelle gemäss Art. 31 des Bundesgesetzes über die Raumplanung ist das Planungs- und Naturschutzamt des Baudepartementes.
 
-Fachstelle
+# 2 Erschliessung
 
-Kantonale Fachstelle gemäss Art. 31 des Bundesgesetzes über die Raumplanung ist das Planungs- und Naturschutzamt des Baudepartementes.
-1
+## 2.1 Nachweis der Erschliessung
 
-1
-* Änderungstabellen am Schluss des Erlasses
+###### § 4 Grundsatz
 
-700.101
+<sup>1</sup> Ein Grundstück kann nach den Vorschriften des Bundes, des Kantons und der Gemeinde überbaut werden, wenn im Sinne der nachfolgenden Bestimmungen auf den Zeitpunkt der Bauvollendung oder, soweit erforderlich, bereits für den Baubeginn:
 
-Kanton Schaffhausen
+- a) eine hinreichende, rechtlich gesicherte Zufahrt besteht
+- b) die Versorgung mit Energie sowie mit hygienisch einwandfreiem Trinkwasser und mit genügend Löschwasser gesichert ist
+- c) die einwandfreie Abwasser- und Abfallbeseitigung gewährleistet ist
 
-2 Erschliessung
-2.1 Nachweis der Erschliessung
-§ 4
+<sup>2</sup> Die Bauherrschaft hat sich darüber bei der Einreichung des Baugesuchs auszuweisen.
 
-Grundsatz
+###### § 5 Zeitliche Verzögerungen
 
-Ein Grundstück kann nach den Vorschriften des Bundes, des Kantons und
-der Gemeinde überbaut werden, wenn im Sinne der nachfolgenden Bestimmungen auf den Zeitpunkt der Bauvollendung oder, soweit erforderlich, bereits für den Baubeginn:
-1
+<sup>1</sup> Die Bewilligungsbehörde kann eine Baubewilligung auch dann erteilen, wenn die Voraussetzungen gemäss § 4 wegen Verzögerungen, die nicht die Bauherrschaft zu vertreten hat, nicht zeitgerecht erfüllt werden können. Die zeitliche Verzögerung darf sich jedoch nicht über mehr als zwei Jahre erstrecken.
 
-a)
-b)
-c)
+<sup>2</sup> Die Baubewilligung ist mit entsprechenden Auflagen zu verknüpfen, die vor Baubeginn im Grundbuch anzumerken sind (Art. 71 BauG).
 
-eine hinreichende, rechtlich gesicherte Zufahrt besteht
-die Versorgung mit Energie sowie mit hygienisch einwandfreiem
-Trinkwasser und mit genügend Löschwasser gesichert ist
-die einwandfreie Abwasser- und Abfallbeseitigung gewährleistet ist
+<sup>3</sup> Der Bauherrschaft kann die finanzielle Sicherstellung der noch zu erfüllenden Erschliessungsaufgaben auferlegt werden.
 
-Die Bauherrschaft hat sich darüber bei der Einreichung des Baugesuchs
-auszuweisen.
-2
+###### § 6 \* Grundsätze
 
-§ 5
+<sup>1</sup> Zufahrten sind Verbindungen von Grundstücken und darauf bestehenden oder vorgesehenen Bauten und Anlagen mit dem Strassennetz der Groberschliessung; nicht unter diesen Begriff fallen die von der Zufahrt zur Haustüre führenden Eingänge.
 
-Zeitliche Verzögerungen
+<sup>2</sup> Jede Zufahrt ist mindestens als Notzufahrt auszugestalten, die den Notfalleinsatz öffentlicher Dienste jederzeit gewährleistet. Die Notzufahrt besteht in einem Zufahrtsweg oder einer entsprechend ausgestalteten tragfähigen Fahrspur. Auf eine Notzufahrt kann verzichtet werden, soweit der Notfalleinsatz der öffentlichen Dienste anderweitig gewährleistet ist.
 
-Die Bewilligungsbehörde kann eine Baubewilligung auch dann erteilen,
-wenn die Voraussetzungen gemäss § 4 wegen Verzögerungen, die nicht die
-Bauherrschaft zu vertreten hat, nicht zeitgerecht erfüllt werden können. Die
-zeitliche Verzögerung darf sich jedoch nicht über mehr als zwei Jahre erstrecken.
-1
+###### § 7 \* Besondere Anforderungen
 
-Die Baubewilligung ist mit entsprechenden Auflagen zu verknüpfen, die vor
-Baubeginn im Grundbuch anzumerken sind (Art. 71 BauG).
-2
+<sup>1</sup> Zufahrten sind hinreichend, wenn sie:
 
-Der Bauherrschaft kann die finanzielle Sicherstellung der noch zu erfüllenden Erschliessungsaufgaben auferlegt werden.
-3
+- a) baulich und verkehrstechnisch der zu erwartenden Beanspruchung genügen oder ein mit zunehmender Beanspruchung erforderlicher Ausbau möglich ist
+- b) ihre Benützung auch durch Motorfahrzeuge rechtlich gesichert ist und die Mittel der öffentlichen Dienste fachgerecht eingesetzt werden können
+- c) in reinen Wohnzonen bis zu 10 Wohneinheiten eine Fahrbahnbreite von mindestens 3.0 m aufweisen, über 10 Wohneinheiten bis zu 30 Wohneinheiten eine Fahrbahnbreite von mindestens 4.0 m und über 30 Wohneinheiten eine Fahrbahnbreite von mindestens 4.5 m aufweisen
+- d) in den übrigen Zonen eine Fahrbahnbreite von mindestens 4.5 m aufweisen
 
-§ 6*
+<sup>2</sup> Erfordert die geordnete Verkehrsabwicklung, in Ergänzung zu den vorstehenden Anforderungen, die Anordnung von Ausweichstellen oder breitere Kurven, werden deren Lage und Gestaltung je nach der Länge der Zufahrt, dem zu erwartenden Verkehr und den örtlichen Verhältnissen festgelegt.
 
-Grundsätze
+<sup>3</sup> Für Bauten und Anlagen mit grossem Verkehrsaufkommen, wie bei Dienstleistungs- und Gewerbebetrieben, Industrieanlagen und Grossparkanlagen, werden die Anforderungen an die Zugänglichkeit im Einzelfall festgelegt.
 
-Zufahrten sind Verbindungen von Grundstücken und darauf bestehenden
-oder vorgesehenen Bauten und Anlagen mit dem Strassennetz der Groberschliessung; nicht unter diesen Begriff fallen die von der Zufahrt zur Haustüre führenden Eingänge.
-1
+###### § 7<sup>bis</sup> \* Erleichterungen
 
-2
+<sup>1</sup> Wenn es aufgrund der tatsächlichen Verhältnisse unerlässlich ist, kann die Bewilligungsbehörde im Einzelfall unter Vorbehalt der Notzufahrt oder einer anderweitigen Gewährleistung der Notfalleinsätze geringere Anforderungen stellen, insbesondere:
 
-Kanton Schaffhausen
+- a) bei Hanglagen
+- b) im Interesse von Objekten des Natur- und Heimatschutzes
+- c) bei landwirtschaftlichen Gebäuden sowie anderen Bauten und Anlagen ausserhalb der Bauzonen
+- d) bei gemeinschaftlichen Parkierungslösungen
+- e) bei separat geführter Rad- oder Fusswegerschliessung
+- f) in Fussgängerzonen
 
-700.101
+###### § 7<sup>ter</sup> \* Verkehrsberuhigung
 
-Jede Zufahrt ist mindestens als Notzufahrt auszugestalten, die den Notfalleinsatz öffentlicher Dienste jederzeit gewährleistet. Die Notzufahrt besteht
-in einem Zufahrtsweg oder einer entsprechend ausgestalteten tragfähigen
-Fahrspur. Auf eine Notzufahrt kann verzichtet werden, soweit der Notfalleinsatz der öffentlichen Dienste anderweitig gewährleistet ist.
-2
+<sup>1</sup> Zufahrten können in der Weise erstellt werden, dass Verkehrsführung und bauliche Gestaltung die Fahrzeuglenker zu zurückhaltender Fahrweise zwingen.
 
-§ 7*
-1
+<sup>2</sup> Das Strassenverkehrsrecht und die Anforderungen an die Notzufahrt bleiben vorbehalten.
 
-Besondere Anforderungen
+###### § 8 Wasserversorgung: Grundsatz
 
-Zufahrten sind hinreichend, wenn sie:
+<sup>1</sup> Die Voraussetzung der Versorgung mit Trink- und Löschwasser ist erfüllt, wenn das Grundstück an die Wasserversorgung der Gemeinde angeschlossen werden kann und die Zuleitung des Wassers mit 4 bar Druck sichergestellt ist.
 
-a)
-b)
-c)
+###### § 9 Wasserversorgung: Andere Trinkwasserversorgung
 
-d)
+<sup>1</sup> Die Baubewilligungsbehörde kann eine von § 8 abweichende Trinkwasserversorgung gestatten, wenn die Bauherrschaft mit einem auf ihre Kosten erstellten Gutachten des Interkantonalen Labors nachweist, dass das in Aussicht genommene ausreichend vorhandene Trinkwasser hygienisch einwandfrei ist. \*
 
-baulich und verkehrstechnisch der zu erwartenden Beanspruchung
-genügen oder ein mit zunehmender Beanspruchung erforderlicher
-Ausbau möglich ist
-ihre Benützung auch durch Motorfahrzeuge rechtlich gesichert ist und
-die Mittel der öffentlichen Dienste fachgerecht eingesetzt werden
-können
-in reinen Wohnzonen bis zu 10 Wohneinheiten eine Fahrbahnbreite
-von mindestens 3.0 m aufweisen, über 10 Wohneinheiten bis zu
-30 Wohneinheiten eine Fahrbahnbreite von mindestens 4.0 m und
-über 30 Wohneinheiten eine Fahrbahnbreite von mindestens 4.5 m
-aufweisen
-in den übrigen Zonen eine Fahrbahnbreite von mindestens 4.5 m aufweisen
+###### § 10 Wasserversorgung: Anderer Brandschutz
 
-Erfordert die geordnete Verkehrsabwicklung, in Ergänzung zu den vorstehenden Anforderungen, die Anordnung von Ausweichstellen oder breitere
-Kurven, werden deren Lage und Gestaltung je nach der Länge der Zufahrt,
-dem zu erwartenden Verkehr und den örtlichen Verhältnissen festgelegt.
-2
+<sup>1</sup> Die Baubewilligungsbehörde kann einen von § 8 abweichenden Brandschutz gestatten, wenn die Bauherrschaft nachweist, dass die vorgesehenen Löschvorrichtungen den Anforderungen der Verordnung über den Brandschutz (Brandschutzverordnung) entsprechen.
 
-Für Bauten und Anlagen mit grossem Verkehrsaufkommen, wie bei Dienstleistungs- und Gewerbebetrieben, Industrieanlagen und Grossparkanlagen,
-werden die Anforderungen an die Zugänglichkeit im Einzelfall festgelegt.
-3
+###### § 11 Energieversorgung
 
-§ 7bis *
+<sup>1</sup> Die Voraussetzung der Versorgung mit Energie ist erfüllt, wenn die auf dem Grundstück vorgesehenen Bauten und Anlagen ausreichend mit Energie versorgt werden können.
 
-Erleichterungen
+<sup>2</sup> Bei der Verwendung von leitungsgebundener Energie für zonenkonforme oder standortgebundene Bauten und Anlagen ausserhalb des Baugebiets hat die Bauherrschaft bei der Einreichung des Baugesuchs mit einer Bestätigung des Energieversorgungsunternehmens nachzuweisen, dass das Leitungsnetz dem zusätzlichen Energieverbrauch genügt.
 
-Wenn es aufgrund der tatsächlichen Verhältnisse unerlässlich ist, kann die
-Bewilligungsbehörde im Einzelfall unter Vorbehalt der Notzufahrt oder einer
-anderweitigen Gewährleistung der Notfalleinsätze geringere Anforderungen
-stellen, insbesondere:
-1
+###### § 12 Abwasserbeseitigung: Grundsatz
 
-a)
-b)
-c)
+<sup>1</sup> Die Voraussetzung der einwandfreien Abwasserbeseitigung ist erfüllt, wenn das Grundstück über eine bestehende Kanalisation der Gemeinde an die Abwasserreinigungsanlage angeschlossen werden kann.
 
-bei Hanglagen
-im Interesse von Objekten des Natur- und Heimatschutzes
-bei landwirtschaftlichen Gebäuden sowie anderen Bauten und Anlagen ausserhalb der Bauzonen
-3
+###### § 13 Abwasserbeseitigung: Sonderfälle
 
-700.101
-d)
-e)
-f)
-§ 7ter *
+<sup>1</sup> Bei Bauten und Anlagen ausserhalb des Bereichs öffentlicher Kanalisation ordnet das Baudepartement nach Anhörung des Interkantonalen Labors in der Baubewilligung die dem Stand der Technik entsprechenden Massnahmen zur Beseitigung des Abwassers an. \*
 
-Kanton Schaffhausen
+###### § 14 Abfallbeseitigung
 
-bei gemeinschaftlichen Parkierungslösungen
-bei separat geführter Rad- oder Fusswegerschliessung
-in Fussgängerzonen
-Verkehrsberuhigung
+<sup>1</sup> Die Voraussetzung der einwandfreien Abfallbeseitigung ist erfüllt, wenn das Grundstück an den Abfallsammeldienst der Gemeinde angeschlossen ist.
 
-Zufahrten können in der Weise erstellt werden, dass Verkehrsführung und
-bauliche Gestaltung die Fahrzeuglenker zu zurückhaltender Fahrweise zwingen.
-1
+<sup>2</sup> Ist das Grundstück nicht an den Abfallsammeldienst angeschlossen, so hat sich die Bauherrschaft über eine andere einwandfreie Abfallbeseitigung auszuweisen.
 
-Das Strassenverkehrsrecht und die Anforderungen an die Notzufahrt bleiben vorbehalten.
-2
+## 2.2 Aufgaben der Gemeinden
 
-§ 8
+###### § 15 Erschliessungsplanung: Richtpläne
 
-Wasserversorgung: Grundsatz
+<sup>1</sup> Die Richtpläne der Gemeinden (Art. 28 BauG) legen die Erschliessung der Baugebiete gemäss Zonenplan durch Strassen sowie Wasser-, Abwasser- und Energieleitungen fest.
 
-Die Voraussetzung der Versorgung mit Trink- und Löschwasser ist erfüllt,
-wenn das Grundstück an die Wasserversorgung der Gemeinde angeschlossen werden kann und die Zuleitung des Wassers mit 4 bar Druck sichergestellt ist.
-1
+<sup>2</sup> Im Richtplan ist aufzuzeigen, welche Gebiete in welchem Zeitpunkt erschlossen werden sollen. Dabei sind namentlich die bauliche Entwicklung und ihre Auswirkungen auf die Gemeinde, die Möglichkeit der Erschliessung durch öffentliche Verkehrsmittel, die Nachfrage nach Bauland sowie die finanziellen Möglichkeiten der Gemeinde zu berücksichtigen.
 
-§ 9
+<sup>3</sup> Bei einer erheblichen Änderung des Zonenplans hat der Gemeinderat den Erschliessungsrichtplan den neuen Verhältnissen anzupassen. Fehlt ein solcher Plan, ist er bei der nächsten Änderung des Zonenplans, spätestens aber bis Ende 2003 zu erlassen. Erschliessungsrichtpläne sind dem Baudepartement zur Kenntnis zu bringen.
 
-Wasserversorgung: Andere Trinkwasserversorgung
+###### § 16 Erschliessungsplanung: Übersicht über den Stand der Erschliessung
 
-Die Baubewilligungsbehörde kann eine von § 8 abweichende Trinkwasserversorgung gestatten, wenn die Bauherrschaft mit einem auf ihre Kosten erstellten Gutachten des Interkantonalen Labors nachweist, dass das in Aussicht genommene ausreichend vorhandene Trinkwasser hygienisch
-einwandfrei ist. *
-1
+<sup>1</sup> Für die zeitgerechte Erfüllung der Erschliessungsaufgaben erstellt der Gemeinderat eine Übersicht über den Stand der Erschliessung, welche von jedermann eingesehen werden kann.
 
-§ 10
+<sup>2</sup> Die Übersicht zeigt die Teile der Bauzone, die aufgrund von rechtskräftigen Baulinien-, Quartier- oder Landumlegungsplänen und vorhandener Erschliessung baureif sind oder bei zielstrebiger Umsetzung des Erschliessungsrichtplans voraussichtlich innert fünf Jahren baureif gemacht werden können.
 
-Wasserversorgung: Anderer Brandschutz
+<sup>3</sup> Bei einer Änderung des Zonenplans ist dem Baudepartement im Rahmen der Vorprüfung (Art. 6 Abs. 2 BauG) eine nachgeführte Übersicht über den Stand der Erschliessung einzureichen.
 
-Die Baubewilligungsbehörde kann einen von § 8 abweichenden Brandschutz gestatten, wenn die Bauherrschaft nachweist, dass die vorgesehenen
-Löschvorrichtungen den Anforderungen der Verordnung über den Brandschutz (Brandschutzverordnung) entsprechen.
-1
+###### § 17 Erschliessung ausserhalb der Bauzonen
 
-§ 11
+<sup>1</sup> Die Gemeinden und andere öffentlichrechtliche Körperschaften haben den Anschluss von Grundstücken, die ausserhalb der Bauzonen liegen, an ihre Erschliessungsanlagen zu verweigern.
 
-Energieversorgung
+<sup>2</sup> Vorbehalten bleiben Sonderregelungen für zonenkonforme oder standortgebundene Bauten und Anlagen.
 
-Die Voraussetzung der Versorgung mit Energie ist erfüllt, wenn die auf
-dem Grundstück vorgesehenen Bauten und Anlagen ausreichend mit Energie versorgt werden können.
-1
+## 2.3 Private Erschliessung
 
-4
+###### § 18 Fälligkeit der Kostenanteile
 
-Kanton Schaffhausen
+<sup>1</sup> Die Kostenanteile gemäss Art. 29 Abs. 2 BauG der Gemeinde und der Grundeigentümerinnen und Grundeigentümer, deren Grundstücke im Perimeter der vorzeitig erstellten Erschliessungsanlagen liegen, werden ohne Zins zur Zahlung fällig:
 
-700.101
+- a) für einzelne Grundeigentümerinnen und Grundeigentümer: mit dem Beginn der baulichen Nutzung der Grundstücke
+- b) für die Gemeinde und die übrigen Grundeigentümerinnen und Grundeigentümer, die ihre Grundstücke in der Zwischenzeit noch nicht baulich genutzt haben: bei Erreichen der im Richtplan vorgesehenen Erschliessungsetappe, spätestens aber nach Ablauf von zehn Jahren
 
-Bei der Verwendung von leitungsgebundener Energie für zonenkonforme
-oder standortgebundene Bauten und Anlagen ausserhalb des Baugebiets
-hat die Bauherrschaft bei der Einreichung des Baugesuchs mit einer Bestätigung des Energieversorgungsunternehmens nachzuweisen, dass das Leitungsnetz dem zusätzlichen Energieverbrauch genügt.
-2
+<sup>2</sup> Der Gemeinderat weist die eingenommenen Beiträge unverzüglich denjenigen Grundeigentümerinnen und Grundeigentümern zu, welche die vorzeitige Erschliessung finanziert haben.
 
-§ 12
+# 3 Schutz der Gesundheit
 
-Abwasserbeseitigung: Grundsatz
+###### § 19 Räume im Erdboden
 
-Die Voraussetzung der einwandfreien Abwasserbeseitigung ist erfüllt,
-wenn das Grundstück über eine bestehende Kanalisation der Gemeinde an
-die Abwasserreinigungsanlage angeschlossen werden kann.
-1
+<sup>1</sup> Räume, die in den Erdboden hinabreichen, dürfen nicht als Wohn- und Schlafräume genutzt werden, wenn nicht wenigstens eine Seite vollständig frei liegt.
 
-§ 13
+###### § 20 Wohn- und Arbeitsräume
 
-Abwasserbeseitigung: Sonderfälle
+<sup>1</sup> Zum Aufenthalt von Menschen bestimmte Räume müssen den Anforderungen des Gesundheitsschutzes entsprechen, namentlich in Bezug auf Raum-, Wohnungs- und Fenstergrössen, Besonnung, Belichtung, Belüftung, Trockenheit, Wärmedämmung und Schallschutz.
 
-Bei Bauten und Anlagen ausserhalb des Bereichs öffentlicher Kanalisation
-ordnet das Baudepartement nach Anhörung des Interkantonalen Labors in
-der Baubewilligung die dem Stand der Technik entsprechenden Massnahmen zur Beseitigung des Abwassers an. *
-1
+# 4 Diverse Bestimmungen \*
 
-§ 14
+###### § 20<sup>bis</sup> \* Standortnachweis Mobilfunk
 
-Abfallbeseitigung
+<sup>1</sup> Der gesuchstellende Mobilfunkbetreiber hat in einem Abdeckungsplan den Suchkreis für einen neuen Standort auszuweisen.
 
-Die Voraussetzung der einwandfreien Abfallbeseitigung ist erfüllt, wenn
-das Grundstück an den Abfallsammeldienst der Gemeinde angeschlossen
-ist.
-1
+<sup>2</sup> Liegt der Suchkreis sowohl in einer reinen Wohnzone, Dorf-, Kern- oder Altstadtzone als auch in einer weiteren Bauzone, ist für jede Parzelle der weiteren Bauzone der Nachweis zu erbringen, dass der Standort nicht erhältlich ist.
 
-Ist das Grundstück nicht an den Abfallsammeldienst angeschlossen, so hat
-sich die Bauherrschaft über eine andere einwandfreie Abfallbeseitigung auszuweisen.
-2
+<sup>3</sup> Liegt der Suchkreis sowohl in einer reinen Wohnzone, Dorf-, Kern- oder Altstadtzone als auch in einer Nichtbauzone, ist kein Nachweis zu erbringen.
 
-2.2 Aufgaben der Gemeinden
-§ 15
+<sup>4</sup> Liegt der Suchkreis vollständig in einer reinen Wohnzone, Dorf-, Kern- oder Altstadtzone, ist kein Nachweis zu erbringen.
 
-Erschliessungsplanung: Richtpläne
+###### § 20<sup>ter</sup> \* Standortevaluation Mobilfunk
 
-Die Richtpläne der Gemeinden (Art. 28 BauG) legen die Erschliessung der
-Baugebiete gemäss Zonenplan durch Strassen sowie Wasser-, Abwasserund Energieleitungen fest.
-1
+<sup>1</sup> Verlangt die zuständige Baubewilligungsbehörde eine Standortevaluation, hat der gesuchstellende Mobilfunkbetreiber drei Standorte abzuklären.
 
-Im Richtplan ist aufzuzeigen, welche Gebiete in welchem Zeitpunkt
-erschlossen werden sollen. Dabei sind namentlich die bauliche Entwicklung
-und ihre Auswirkungen auf die Gemeinde, die Möglichkeit der Erschliessung
-durch öffentliche Verkehrsmittel, die Nachfrage nach Bauland sowie die finanziellen Möglichkeiten der Gemeinde zu berücksichtigen.
-2
+<sup>2</sup> Eine Standortevaluation entfällt, wenn ein bestehender Standort genutzt werden kann.
 
-5
+###### § 20<sup>quater</sup> \* Meldung Solaranlagen
 
-700.101
+<sup>1</sup> Meldungen von baubewilligungsfreien Solaranlagen haben mit dem im Internet aufgeschalteten Meldeformular zu erfolgen.
 
-Kanton Schaffhausen
+<sup>2</sup> Das Formular ist im Doppel 30 Tage vor Baubeginn der kommunalen Baubehörde einzureichen.
 
-Bei einer erheblichen Änderung des Zonenplans hat der Gemeinderat den
-Erschliessungsrichtplan den neuen Verhältnissen anzupassen. Fehlt ein solcher Plan, ist er bei der nächsten Änderung des Zonenplans, spätestens
-aber bis Ende 2003 zu erlassen. Erschliessungsrichtpläne sind dem Baudepartement zur Kenntnis zu bringen.
-3
+<sup>3</sup> Beizulegen ist mindestens ein Situationsplan im Doppel mit der eingezeichneten Solaranlage.
 
-§ 16
+<sup>4</sup> Für die Meldungen von baubewilligungsfreien Solaranlagen werden keine Gebühren erhoben.
 
-Erschliessungsplanung: Übersicht über den Stand der
-Erschliessung
+<sup>5</sup> … \*
 
-Für die zeitgerechte Erfüllung der Erschliessungsaufgaben erstellt der
-Gemeinderat eine Übersicht über den Stand der Erschliessung, welche von
-jedermann eingesehen werden kann.
-1
+###### § 20<sup>quinquies</sup> \* Baubewilligungsfreie Vorhaben
 
-Die Übersicht zeigt die Teile der Bauzone, die aufgrund von rechtskräftigen
-Baulinien-, Quartier- oder Landumlegungsplänen und vorhandener
-Erschliessung baureif sind oder bei zielstrebiger Umsetzung des Erschliessungsrichtplans voraussichtlich innert fünf Jahren baureif gemacht werden
-können.
-2
+<sup>1</sup> In reinen, nicht überlagerten Wohnzonen und in Arbeitszonen (Gewerbe- und Industriezonen) sind bewilligungsfrei:
 
-Bei einer Änderung des Zonenplans ist dem Baudepartement im Rahmen
-der Vorprüfung (Art. 6 Abs. 2 BauG) eine nachgeführte Übersicht über den
-Stand der Erschliessung einzureichen.
-3
+- a) Kleinstbauten bis 8 m³
+- b) Unterhalts-, Instandstellungs- und Reparaturarbeiten
+- c) bauliche Massnahmen im Innern
+- d) Gartenmöblierung und Kinderspielgeräte
 
-§ 17
+###### § 20<sup>sexies</sup> \* Meldung Wärmepumpen
 
-Erschliessung ausserhalb der Bauzonen
+<sup>1</sup> Meldungen von baubewilligungsfreien Wärmepumpen haben mit dem im Internet aufgeschalteten Meldeformular zu erfolgen.
 
-Die Gemeinden und andere öffentlichrechtliche Körperschaften haben den
-Anschluss von Grundstücken, die ausserhalb der Bauzonen liegen, an ihre
-Erschliessungsanlagen zu verweigern.
-1
+<sup>2</sup> Das Formular mit den Nachweisen zur Einhaltung der umweltrechtlichen und anderen rechtlichen Vorgaben ist im Doppel 30 Tage vor Baubeginn der kommunalen Baubehörde einzureichen. Diese prüft die einzureichenden Unterlagen, insbesondere bei aussen aufgestellten Luft/Wasser-Wärmepumpen die Einhaltung des Vorsorgeprinzips im Rahmen des Lärmschutznachweises. \*
 
-Vorbehalten bleiben Sonderregelungen
-standortgebundene Bauten und Anlagen.
-2
+<sup>3</sup> Mit der Meldung für eine Luft/Wasser-Wärmepumpe sind folgende Unterlagen einzureichen: \*
 
-für
+- a Meldeformular wärmetechnische Anlage;
+- b Situationsplan mit eingetragener Wärmepumpe;
+- c Lärmschutznachweis einschliesslich Situationsplan mit vermassten Abständen der Lärmquelle zum massgebenden Empfangspunkt;
+- d Grundrisse des Gebäudes mit Angaben zur Raumnutzung (Beurteilung der Eigenbeschallung);
+- e technisches Datenblatt der gewählten Wärmepumpe;
+- f bei aussen aufgestellten Luft/Wärmepumpen einfache Skizzen, Fotos oder Pläne der projektierten Anlage; und
+- g Energienachweis Haustechnik (EN-Formulare).
 
-zonenkonforme
+<sup>4</sup> Mit der Meldung für eine Sole/Wasser-Wärmepumpe sind folgende Unterlagen einzureichen: \*
 
-oder
+- a Meldeformular wärmetechnische Anlage;
+- b Situationsplan mit eingetragener Wärmepumpe und den Standorten der Erdwärmesonden;
+- c Gesuch um Erteilung der gewässerschutzrechtlichen Bewilligung;
+- d technisches Datenblatt der gewählten Wärmepumpe; und
+- e Energienachweis Haustechnik (EN-Formulare).
 
-2.3 Private Erschliessung
-§ 18
+# 5 Zuständigkeiten \*
 
-Fälligkeit der Kostenanteile
+###### § 21 \* Zuständigkeit für Rebhütten und andere Kleinbauten \*
 
-Die Kostenanteile gemäss Art. 29 Abs. 2 BauG der Gemeinde und der
-Grundeigentümerinnen und Grundeigentümer, deren Grundstücke im Perimeter der vorzeitig erstellten Erschliessungsanlagen liegen, werden ohne
-Zins zur Zahlung fällig:
-1
+<sup>1</sup> Das Planungs- und Naturschutzamt ist zuständig für die Bewilligung von Rebhütten und anderen Kleinbauten ausserhalb der Bauzonen und ausserhalb des Waldes wie erdverlegte Leitungen, Kleinantennenanlagen und dergleichen.
 
-a)
+<sup>2</sup> Als Rebhütten gelten eingeschossige Bauten mit einer Grundfläche von höchstens 12 m² und einem gedeckten Vorplatz von höchstens 1 m Tiefe, welche ausschliesslich als Abstellraum für Material und Geräte zur Bewirtschaftung eines Rebgrundstückes sowie als Unterstand für Personen zum vorübergehenden Schutz gegen Witterungseinflüsse dienen. Einrichtungen für Wohnzwecke sowie die dauernde Einlagerung von Spritz- und Imprägnierungsmitteln, anderer chemischer Stoffe oder Heizöl und dergleichen sind nicht erlaubt.
 
-6
+<sup>3</sup> Das Planungs- und Naturschutzamt hat die Baubewilligung mit entsprechenden Bedingungen und Auflagen zu verknüpfen, insbesondere mit der Auflage, dass Rebhütten, welche nicht mehr dem ursprünglichen Zweck dienen, ohne Entschädigungsanspruch zu entfernen sind.
 
-für einzelne Grundeigentümerinnen und Grundeigentümer: mit dem
-Beginn der baulichen Nutzung der Grundstücke
+###### § 21<sup>bis</sup> \* Aufsichtsbehörde gemäss Zweitwohnungsgesetz
 
-Kanton Schaffhausen
-b)
+<sup>1</sup> Das Planungs- und Naturschutzamt ist Aufsichtsbehörde gemäss Art. 15 des Bundesgesetzes über Zweitwohnungen vom 20. März 2015 (Zweitwohnungsgesetz).
 
-700.101
+###### § 22 \* Zuständigkeit gemäss Art. 57 BauG \*
 
-für die Gemeinde und die übrigen Grundeigentümerinnen und Grundeigentümer, die ihre Grundstücke in der Zwischenzeit noch nicht baulich genutzt haben: bei Erreichen der im Richtplan vorgesehenen
-Erschliessungsetappe, spätestens aber nach Ablauf von zehn Jahren
+<sup>1</sup> Das Planungs- und Naturschutzamt ist zuständig für die Erteilung von Ausnahmebewilligungen sowie von Bewilligungen gemäss Art. 57 Abs. 1 BauG.
 
-Der Gemeinderat weist die eingenommenen Beiträge unverzüglich denjenigen Grundeigentümerinnen und Grundeigentümern zu, welche die vorzeitige
-Erschliessung finanziert haben.
-2
+<sup>3</sup> Das Planungs- und Naturschutzamt bzw. die nach Art. 66 Abs. 1 BauG zuständige Behörde entscheidet, ob ein Bauvorhaben der Umweltverträglichkeitsprüfung unterliegt.
 
-3 Schutz der Gesundheit
-§ 19
+###### § 22<sup>bis</sup> \* Zuständigkeit gemäss Mehrwertausgleichsgesetz (MAG)
 
-Räume im Erdboden
+<sup>1</sup> Das Baudepartement ist zuständiges Departement im Sinne von Art. 5 Abs. 1 und Art. 7 Abs. 2 des Mehrwertausgleichsgesetzes (MAG).
 
-Räume, die in den Erdboden hinabreichen, dürfen nicht als Wohn- und
-Schlafräume genutzt werden, wenn nicht wenigstens eine Seite vollständig
-frei liegt.
-1
+<sup>2</sup> Das Planungs- und Naturschutzamt ist zuständig für die Verfügung der Mehrwertabgabe (Art. 5 Abs. 1 MAG) und für den Eintrag des Pfandrechts im Grundbuch (Art. 7 Abs. 2 MAG).
 
-§ 20
+###### § 22<sup>ter</sup> \*
 
-Wohn- und Arbeitsräume
+<sup>1</sup> Das Baudepartement vertritt bei Rohrleitungsanlagen, die dem Bundesrecht unterstehen, die kantonalen Interessen gegenüber den Bundesbehörden. Das kantonale Bauinspektorat ist zuständig für die Erteilung der Bewilligung für Bau und Betrieb von Rohrleitungsanlagen gemäss Art. 42 Abs. 1 des eidgenössischen Rohrleitungsgesetzes (RLG)[^1].
 
-Zum Aufenthalt von Menschen bestimmte Räume müssen den Anforderungen des Gesundheitsschutzes entsprechen, namentlich in Bezug auf Raum-,
-Wohnungs- und Fenstergrössen, Besonnung, Belichtung, Belüftung, Trockenheit, Wärmedämmung und Schallschutz.
-1
+<sup>2</sup> Das Baudepartement übt die Aufsicht über Rohrleitungsanlagen mit kantonaler Bewilligung gemäss Art. 32 Abs. 1 der eidgenössischen Rohrleitungsverordnung (RLV)[^2] aus.
 
-4 Diverse Bestimmungen *
-§ 20bis *
+<sup>3</sup> Die zuständige Behörde kann Dritte, die über die erforderliche Fachkompetenz verfügen, beiziehen.
 
-Standortnachweis Mobilfunk
+<sup>4</sup> Kantonale Alarmstelle im Sinne von Art. 32 Abs. 2 RLG1) zur Meldung einer undichten Anlage ist die Einsatz- und Verkehrsleitzentrale der Schaffhauser Polizei.
 
-Der gesuchstellende Mobilfunkbetreiber hat in einem Abdeckungsplan den
-Suchkreis für einen neuen Standort auszuweisen.
-1
+<sup>5</sup> Die Verfahren für die Bau- bzw. die Betriebsbewilligung richten sich nach dem ordentlichen kantonalen Recht im Sinne von Art. 57 ff. BauG.
 
-Liegt der Suchkreis sowohl in einer reinen Wohnzone, Dorf-, Kern- oder
-Altstadtzone als auch in einer weiteren Bauzone, ist für jede Parzelle der
-weiteren Bauzone der Nachweis zu erbringen, dass der Standort nicht erhältlich ist.
-2
+# 6 Übertragung von Bewilligungskompetenzen \*
 
-Liegt der Suchkreis sowohl in einer reinen Wohnzone, Dorf-, Kern- oder
-Altstadtzone als auch in einer Nichtbauzone, ist kein Nachweis zu erbringen.
-3
+###### § 23 Gesuch \*
 
-Liegt der Suchkreis vollständig in einer reinen Wohnzone, Dorf-, Kern- oder
-Altstadtzone, ist kein Nachweis zu erbringen.
-4
+<sup>1</sup> Der Gemeinderat hat das Gesuch um Übertragung der Zuständigkeit für die Bewilligung von industriellen, gewerblichen und landwirtschaftlichen Bauvorhaben, Bauten und Anlagen mit grosser Personenbelegung oder Einstellhallen für Motorfahrzeuge, Tiefgaragen und Garagen für gewerbliche Zwecke beim Baudepartement einzureichen. Ein auf konkrete Bauvorhaben beschränktes Gesuch ist nicht zulässig. \*
 
-7
+<sup>2</sup> Das Gesuch hat insbesondere folgende Unterlagen zu enthalten:
 
-700.101
-§ 20ter *
+- a) ein Organigramm, aus dem die Abläufe bei der Bearbeitung der Baugesuche ersichtlich sind, namentlich die anstelle des Baudepartementes auszuübenden Koordinationsaufgaben gemäss Art. 66 BauG
+- b) eine Liste des mit der Bearbeitung von Baugesuchen beauftragten Fachpersonals, unter Beilage der Pflichtenhefte und allfälliger Leistungsaufträge
+- c) bei der Übertragung von Vollzugsaufgaben im Sinne von Art. 82 BauG die Leistungsvereinbarung mit einer für mehrere Gemeinden tätigen Bauverwaltung oder den Vertrag mit der privatrechtlich organisierten Fachstelle
 
-Kanton Schaffhausen
-Standortevaluation Mobilfunk
+<sup>3</sup> Das Baudepartement prüft das Gesuch, holt allenfalls nötige Zusatzinformationen ein und stellt dem Regierungsrat Antrag. \*
 
-Verlangt die zuständige Baubewilligungsbehörde eine Standortevaluation,
-hat der gesuchstellende Mobilfunkbetreiber drei Standorte abzuklären.
-1
+###### § 24 \* Antrag
 
-Eine Standortevaluation entfällt, wenn ein bestehender Standort genutzt
-werden kann.
-2
+<sup>1</sup> Der Antrag des Baudepartementes an den Regierungsrat enthält eine Stellungnahme zum Gesuch, die für eine ordnungsgemässe Durchführung der Bewilligungsverfahren nötigen Bedingungen und Auflagen sowie eine mit der gesuchstellenden Gemeinde getroffene Regelung über die Entschädigung der im Baubewilligungsverfahren mitwirkenden kantonalen Fachstellen.
 
-§ 20quater * Meldung Solaranlagen
-Meldungen von baubewilligungsfreien Solaranlagen haben mit dem im Internet aufgeschalteten Meldeformular zu erfolgen.
-1
+###### § 25 Veröffentlichung des Beschlusses \*
 
-Das Formular ist im Doppel 30 Tage vor Baubeginn der kommunalen Baubehörde einzureichen.
-2
+<sup>1</sup> Beschlüsse des Regierungsrates über die Erweiterung der Baubewilligungskompetenz von Gemeinden werden im Amtsblatt veröffentlicht und in die kantonale Gesetzessammlung aufgenommen.
 
-Beizulegen ist mindestens ein Situationsplan im Doppel mit der eingezeichneten Solaranlage.
-3
+###### § 26 Aufsicht \*
 
-Für die Meldungen von baubewilligungsfreien Solaranlagen werden keine
-Gebühren erhoben.
-4
+<sup>1</sup> Der Gemeinderat erstattet dem Baudepartement jährlich Bericht über die von ihm erteilten Bewilligungen für Bauvorhaben gemäss Art. 57 Abs. 1 lit. c–f BauG.
 
-5
+<sup>2</sup> Das Baudepartement ordnet die zur Beseitigung von allfälligen Mängeln nötigen Massnahmen an.
 
-…*
+<sup>3</sup> Zeigt sich der Gemeinderat nicht in der Lage, schwerwiegende Mängel innert der angesetzten Frist zu beheben, beantragt das Baudepartement dem Regierungsrat den Entzug der übertragenen Bewilligungskompetenz.
 
-§ 20quinquies *
+###### § 27 \* Rückgabe der Bewilligungskompetenz \*
 
-Baubewilligungsfreie Vorhaben
+<sup>1</sup> Die übertragene Bewilligungskompetenz kann unter Einhaltung einer zweijährigen Anzeigefrist an das Baudepartement zurückgegeben werden.
 
-In reinen, nicht überlagerten Wohnzonen und in Arbeitszonen (Gewerbeund Industriezonen) sind bewilligungsfrei:
-1
+# 6a Abbruchprämie nach Artikel 5a RPG \*
 
-a)
-b)
-c)
-d)
+###### § 27<sup>bis</sup> \* Grundsatz
 
-Kleinstbauten bis 8 m³
-Unterhalts-, Instandstellungs- und Reparaturarbeiten
-bauliche Massnahmen im Innern
-Gartenmöblierung und Kinderspielgeräte
+<sup>1</sup> Der Kanton entrichtet eine Abbruchprämie nach Artikel 5a des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 (Raumplanungsgesetz; RPG; SR 700.00).
 
-§ 20sexies * Meldung Wärmepumpen
-Meldungen von baubewilligungsfreien Wärmepumpen haben mit dem im
-Internet aufgeschalteten Meldeformular zu erfolgen.
-1
+<sup>2</sup> Die Gewährung der Abbruchprämie bezweckt einen Anreiz zur Erreichung der Stabilisierungsziele nach Artikel 25b der Raumplanungsverordnung vom 28. Juni 2000.
 
-Das Formular mit den Nachweisen zur Einhaltung der umweltrechtlichen
-und anderen rechtlichen Vorgaben ist im Doppel 30 Tage vor Baubeginn der
-kommunalen Baubehörde einzureichen. Diese prüft die einzureichenden Unterlagen, insbesondere bei aussen aufgestellten Luft/Wasser-Wärmepumpen die Einhaltung des Vorsorgeprinzips im Rahmen des Lärmschutznachweises. *
-2
+<sup>3</sup> Die Bestimmungen zur Abbruchprämie sind auf Gesuche um Gewährung einer Abbruchprämie anwendbar, die ab dem 1. Juli 2026 eingereicht werden.
 
-8
+<sup>4</sup> Die Abbruchprämie deckt ausschliesslich die Kosten, die dem Abbruch einer Baute oder Anlage sowie der Entsiegelung einer Fläche unmittelbar zuzurechnen sind. Nicht prämienberechtigt sind insbesondere Aufwendungen für die Entsorgung von Spezialabfällen sowie Altlasten.
 
-Kanton Schaffhausen
+<sup>5</sup> Die Ausrichtung der Abbruchprämie ist davon abhängig, dass der Bewilligungsentscheid im Sinne von Art. 57 Baugesetz Rechtskraft erlangt.
 
-700.101
+<sup>6</sup> Die Finanzierung der Abbruchprämie erfolgt primär aus dem Mehrwertausgleichsfonds nach Art. 6 Abs. 2 des kantonalen Mehrwertausgleichsgesetzes vom 2. Juli 2018, darüber hinaus mit allgemeinen Kantonsmitteln.
 
-Mit der Meldung für eine Luft/Wasser-Wärmepumpe sind folgende Unterlagen einzureichen: *
-3
+###### § 27<sup>ter</sup> \* Ausschlussgründe
 
-a
-b
-c
-d
-e
-f
-g
+<sup>1</sup> Kein Anspruch auf eine Abbruchprämie besteht insbesondere, wenn:
 
-Meldeformular wärmetechnische Anlage;
-Situationsplan mit eingetragener Wärmepumpe;
-Lärmschutznachweis einschliesslich Situationsplan mit vermassten
-Abständen der Lärmquelle zum massgebenden Empfangspunkt;
-Grundrisse des Gebäudes mit Angaben zur Raumnutzung (Beurteilung der Eigenbeschallung);
-technisches Datenblatt der gewählten Wärmepumpe;
-bei aussen aufgestellten Luft/Wärmepumpen einfache Skizzen, Fotos
-oder Pläne der projektierten Anlage; und
-Energienachweis Haustechnik (EN-Formulare).
+- a) eine anderweitige gesetzliche Pflicht zur Tragung der Beseitigungskosten für die Baute oder Anlage besteht;
+- b) anstelle der beseitigten Baute oder Anlage ein Ersatzneubau ohne landwirtschaftliche oder touristische Nutzung erstellt wird;
+- oder
+- c) vor dem 1. Juli 2026 mit dem Abbruch begonnen wurde.
 
-Mit der Meldung für eine Sole/Wasser-Wärmepumpe sind folgende Unterlagen einzureichen: *
-4
+###### § 27<sup>quater</sup> \* Verfahren
 
-a
-b
-c
-d
-e
+<sup>1</sup> Über die Abbruchprämie entscheidet das Planungs- und Naturschutzamt im Verfahren zur Erteilung von Ausnahmebewilligungen sowie von Bewilligungen nach Art. 57 Baugesetz.
 
-Meldeformular wärmetechnische Anlage;
-Situationsplan mit eingetragener Wärmepumpe und den Standorten
-der Erdwärmesonden;
-Gesuch um Erteilung der gewässerschutzrechtlichen Bewilligung;
-technisches Datenblatt der gewählten Wärmepumpe; und
-Energienachweis Haustechnik (EN-Formulare).
+<sup>2</sup> Das Gesuch um Gewährung einer Abbruchprämie ist Bestandteil des Baugesuchs für den Abbruch der Baute oder Anlage beziehungsweise des Abbruchgesuchs.
 
-5 Zuständigkeiten *
-§ 21 *
+<sup>3</sup> Das Gesuch um Gewährung einer Abbruchprämie hat die für die Beurteilung des Anspruchs erforderlichen Unterlagen zu enthalten, insbesondere:
 
-Zuständigkeit für Rebhütten und andere Kleinbauten *
+- a) Angaben zu den abzubrechenden Bauten und Anlagen sowie zu den zu entsiegelnden Flächen;
+- b) eine Beschreibung der vorgesehenen Massnahmen;
+- c) mindestens eine Offerte eines qualifizierten Unternehmens zu den voraussichtlichen Abbruch- und Entsiegelungskosten oder alternativ – insbesondere bei kleineren Abbruchvorhaben – eine Kostenschätzung.
 
-Das Planungs- und Naturschutzamt ist zuständig für die Bewilligung von
-Rebhütten und anderen Kleinbauten ausserhalb der Bauzonen und ausserhalb des Waldes wie erdverlegte Leitungen, Kleinantennenanlagen und dergleichen.
-1
+###### § 27<sup>quinquies</sup> \* Bemessung
 
-Als Rebhütten gelten eingeschossige Bauten mit einer Grundfläche von
-höchstens 12 m² und einem gedeckten Vorplatz von höchstens 1 m Tiefe,
-welche ausschliesslich als Abstellraum für Material und Geräte zur Bewirtschaftung eines Rebgrundstückes sowie als Unterstand für Personen zum
-vorübergehenden Schutz gegen Witterungseinflüsse dienen. Einrichtungen
-für Wohnzwecke sowie die dauernde Einlagerung von Spritz- und Imprägnierungsmitteln, anderer chemischer Stoffe oder Heizöl und dergleichen
-sind nicht erlaubt.
-2
+<sup>1</sup> Die Höhe der Abbruchprämie wird auf Grundlage der eingereichten Offerten beziehungsweise Kostenschätzungen sowie allfälligen Vergleichsofferten bemessen.
 
-9
+<sup>2</sup> Das Planungs- und Naturschutzamt kann zur Beurteilung des Anspruchs und zur Bemessung der Abbruchprämie ergänzende Unterlagen sowie Vergleichsofferten verlangen.
 
-700.101
+<sup>3</sup> Das Planungs- und Naturschutzamt regelt die Einzelheiten der Bemessung der Abbruchprämie und des Vollzugs.
 
-Kanton Schaffhausen
+###### § 27<sup>sexies</sup> \* Auszahlung
 
-Das Planungs- und Naturschutzamt hat die Baubewilligung mit entsprechenden Bedingungen und Auflagen zu verknüpfen, insbesondere mit der
-Auflage, dass Rebhütten, welche nicht mehr dem ursprünglichen Zweck dienen, ohne Entschädigungsanspruch zu entfernen sind.
-3
+<sup>1</sup> Die Abbruchprämie wird fällig, sobald der prämienberechtigte Abbruch ordnungsgemäss abgeschlossen ist. Dies setzt voraus, dass die Baute oder Anlage vollständig zurückgebaut beziehungsweise die Fläche vollständig entsiegelt worden ist und allfällige Auflagen im Zusammenhang mit dem bewilligten Abbruch erfüllt worden sind.
 
-§ 21bis *
+<sup>2</sup> Das Planungs- und Naturschutzamt erteilt nach Eintritt der Fälligkeit und Prüfung der Voraussetzungen die Freigabe zur Auszahlung; die Auszahlung erfolgt anschliessend.
 
-Aufsichtsbehörde gemäss Zweitwohnungsgesetz
+# 7 Schlussbestimmungen \*
 
-Das Planungs- und Naturschutzamt ist Aufsichtsbehörde gemäss Art. 15
-des Bundesgesetzes über Zweitwohnungen vom 20. März 2015 (Zweitwohnungsgesetz).
-1
+###### § 28 Aufhebung bisherigen Rechts
 
-§ 22 *
+<sup>1</sup> Die folgenden Erlasse werden aufgehoben:
 
-Zuständigkeit gemäss Art. 57 BauG *
+- a) die Verordnung betreffend die Erschliessung von Grundstücken für die Überbauung (Erschliessungsverordnung) vom 6. April 1971
+- b) die Verordnung zum Bundesgesetz über die Raumplanung vom 22. Juli 1979 (Raumplanungsverordnung) vom 14. Dezember 1982
+- c) die Verordnung betreffend den Bau von Rebhütten ausserhalb der Bauzonen vom 14. Mai 1974
+- d) der Beschluss des Regierungsrates über die Zuständigkeit für die Bewilligung von Garagen vom 23. November 1982
+- e) der Beschluss des Regierungsrates über die Zuständigkeit für die Bewilligung von Bauvorhaben gemäss Art. 61 Abs. 1 des Baugesetzes vom 15. November 1983
 
-Das Planungs- und Naturschutzamt ist zuständig für die Erteilung von Ausnahmebewilligungen sowie von Bewilligungen gemäss Art. 57 Abs. 1 BauG.
-1
+###### § 29 Inkrafttreten
 
-Das Planungs- und Naturschutzamt bzw. die nach Art. 66 Abs. 1 BauG zuständige Behörde entscheidet, ob ein Bauvorhaben der Umweltverträglichkeitsprüfung unterliegt.
-3
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-§ 22bis *
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
 
-Zuständigkeit gemäss Mehrwertausgleichsgesetz (MAG)
+# A1 Anhang 1: Skizzen zum Anhang Baugesetz (Baubegriffe und Messweisen, Art. 27 BauG)
 
-Das Baudepartement ist zuständiges Departement im Sinne von Art. 5
-Abs. 1 und Art. 7 Abs. 2 des Mehrwertausgleichsgesetzes (MAG).
-1
+###### § A1-1 Zu Ziffer 2: Gebäude:
 
-Das Planungs- und Naturschutzamt ist zuständig für die Verfügung der
-Mehrwertabgabe (Art. 5 Abs. 1 MAG) und für den Eintrag des Pfandrechts
-im Grundbuch (Art. 7 Abs. 2 MAG).
-2
+<sup>1</sup> Anbaute / Kleinbaute:
 
-§ 22ter *
-Das Baudepartement vertritt bei Rohrleitungsanlagen, die dem Bundesrecht unterstehen, die kantonalen Interessen gegenüber den Bundesbehörden. Das kantonale Bauinspektorat ist zuständig für die Erteilung der Bewilligung für Bau und Betrieb von Rohrleitungsanlagen gemäss Art. 42 Abs. 1
-des eidgenössischen Rohrleitungsgesetzes (RLG)1).
-1
+[Bild]
 
-Das Baudepartement übt die Aufsicht über Rohrleitungsanlagen mit kantonaler Bewilligung gemäss Art. 32 Abs. 1 der eidgenössischen Rohrleitungsverordnung (RLV)2) aus.
-2
+<sup>2</sup> Fassadenlinie:
 
-1)
-2)
+[Bild]
 
-10
+###### § A1-2 Gebäudeteile
 
-SR 746.1.
-SR 746.11.
+<sup>1</sup> Projizierte Fassadenlinie:
 
-Kanton Schaffhausen
+[Bild]
 
-700.101
+<sup>2</sup> Fassadenflucht und Fassadenlinie, Ebenes Gelände:
 
-Die zuständige Behörde kann Dritte, die über die erforderliche Fachkompetenz verfügen, beiziehen.
-3
+[Bild]
 
-Kantonale Alarmstelle im Sinne von Art. 32 Abs. 2 RLG1) zur Meldung einer undichten Anlage ist die Einsatz- und Verkehrsleitzentrale der Schaffhauser Polizei.
-4
+<sup>3</sup> Fassadenflucht und Fassadenlinie, Geneigtes Gelände:
 
-Die Verfahren für die Bau- bzw. die Betriebsbewilligung richten sich nach
-dem ordentlichen kantonalen Recht im Sinne von Art. 57 ff. BauG.
-5
+[Bild]
 
-6 Übertragung von Bewilligungskompetenzen *
-§ 23
+<sup>4</sup> Vorspringende Gebäudeteile, Schnitt:
 
-Gesuch *
+[Bild]
 
-Der Gemeinderat hat das Gesuch um Übertragung der Zuständigkeit für
-die Bewilligung von industriellen, gewerblichen und landwirtschaftlichen Bauvorhaben, Bauten und Anlagen mit grosser Personenbelegung oder Einstellhallen für Motorfahrzeuge, Tiefgaragen und Garagen für gewerbliche
-Zwecke beim Baudepartement einzureichen. Ein auf konkrete Bauvorhaben
-beschränktes Gesuch ist nicht zulässig. *
-1
+<sup>5</sup> Vorspringende Gebäudeteile, Seitenansicht:
 
-2
+[Bild]
 
-Das Gesuch hat insbesondere folgende Unterlagen zu enthalten:
+<sup>6</sup> Rückspringende und unbedeutende rückspringende Gebäudeteile:
 
-a)
-b)
-c)
+[Bild]
 
-ein Organigramm, aus dem die Abläufe bei der Bearbeitung der Baugesuche ersichtlich sind, namentlich die anstelle des Baudepartementes auszuübenden Koordinationsaufgaben gemäss Art. 66 BauG
-eine Liste des mit der Bearbeitung von Baugesuchen beauftragten
-Fachpersonals, unter Beilage der Pflichtenhefte und allfälliger Leistungsaufträge
-bei der Übertragung von Vollzugsaufgaben im Sinne von Art. 82
-BauG die Leistungsvereinbarung mit einer für mehrere Gemeinden
-tätigen Bauverwaltung oder den Vertrag mit der privatrechtlich organisierten Fachstelle
+###### § A1-3 Längenbegriffe, Längendmasse
 
-Das Baudepartement prüft das Gesuch, holt allenfalls nötige Zusatzinformationen ein und stellt dem Regierungsrat Antrag. *
-3
+<sup>1</sup> Gebäudelänge und Gebäudebreite:
 
-11
+[Bild]
 
-700.101
-§ 24 *
+###### § A1-4 Höhenbegriffe, Höhenmasse
 
-Kanton Schaffhausen
-Antrag
+<sup>1</sup> Gesamthöhe:
 
-Der Antrag des Baudepartementes an den Regierungsrat enthält eine Stellungnahme zum Gesuch, die für eine ordnungsgemässe Durchführung der
-Bewilligungsverfahren nötigen Bedingungen und Auflagen sowie eine mit
-der gesuchstellenden Gemeinde getroffene Regelung über die Entschädigung der im Baubewilligungsverfahren mitwirkenden kantonalen Fachstellen.
-1
+[Bild]
 
-§ 25
+<sup>2</sup> Fassadenhöhe:
 
-Veröffentlichung des Beschlusses *
+[Bild]
 
-Beschlüsse des Regierungsrates über die Erweiterung der Baubewilligungskompetenz von Gemeinden werden im Amtsblatt veröffentlicht und in
-die kantonale Gesetzessammlung aufgenommen.
-1
+<sup>3</sup> Kniestockhöhe:
 
-§ 26
+[Bild]
 
-Aufsicht *
+<sup>4</sup> Lichte Höhe:
 
-Der Gemeinderat erstattet dem Baudepartement jährlich Bericht über die
-von ihm erteilten Bewilligungen für Bauvorhaben gemäss Art. 57 Abs. 1
-lit. c–f BauG.
-1
+[Bild]
 
-Das Baudepartement ordnet die zur Beseitigung von allfälligen Mängeln
-nötigen Massnahmen an.
-2
+###### § A1-5 Geschosse
 
-Zeigt sich der Gemeinderat nicht in der Lage, schwerwiegende Mängel innert der angesetzten Frist zu beheben, beantragt das Baudepartement dem
-Regierungsrat den Entzug der übertragenen Bewilligungskompetenz.
-3
+<sup>1</sup> Geschosse und Geschosszahl:
 
-§ 27 *
+[Bild]
 
-Rückgabe der Bewilligungskompetenz *
+<sup>2</sup> Untergerschosse:
 
-Die übertragene Bewilligungskompetenz kann unter Einhaltung einer zweijährigen Anzeigefrist an das Baudepartement zurückgegeben werden.
-1
+[Bild]
 
-7 Schlussbestimmungen *
-§ 28
-1
+<sup>3</sup> Dachgeschosse:
 
-Die folgenden Erlasse werden aufgehoben:
+[Bild]
 
-a)
-b)
-12
+<sup>4</sup> Attikageschosse:
 
-Aufhebung bisherigen Rechts
-die Verordnung betreffend die Erschliessung von Grundstücken für
-die Überbauung (Erschliessungsverordnung) vom 6. April 1971
-die Verordnung zum Bundesgesetz über die Raumplanung vom
-22. Juli 1979 (Raumplanungsverordnung) vom 14. Dezember 1982
+[Bild]
 
-Kanton Schaffhausen
-c)
-d)
-e)
+###### § A1-6 Abstände und Abstandsbereiche
 
-die Verordnung betreffend den Bau von Rebhütten ausserhalb der
-Bauzonen vom 14. Mai 1974
-der Beschluss des Regierungsrates über die Zuständigkeit für die Bewilligung von Garagen vom 23. November 1982
-der Beschluss des Regierungsrates über die Zuständigkeit für die Bewilligung von Bauvorhaben gemäss Art. 61 Abs. 1 des Baugesetzes
-vom 15. November 1983
+<sup>1</sup> Abstände und Abstandsbereiche:
 
-§ 29
-1
+[Bild]
 
-700.101
+<sup>2</sup> Bebaubarer Bereich und Baubereich:
 
-Inkrafttreten
+[Bild]
 
-Diese Verordnung tritt am 1. Januar 1999 in Kraft.
+###### § A1-7 Nutzungsziffern
 
-Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
-2
+<sup>1</sup> Anrechenbare Grundstücksfläche:
 
-A1 Anhang 1: Skizzen zum Anhang Baugesetz (Baubegriffe und
-Messweisen, Art. 27 BauG)
-§ A1-1
+[Bild]
 
-Zu Ziffer 2: Gebäude:
+<sup>2</sup> Geschossflächenziffer:
 
-1
+[Bild]
 
-Anbaute / Kleinbaute:
+<sup>3</sup> Baumassenziffer:
 
-3)
+[Bild]
 
-Amtsblatt 1998, S. 1811.
+<sup>4</sup> Anrechenbare Gebäudefläche:
 
-13
-
-700.101
-2
-
-Kanton Schaffhausen
-
-Fassadenlinie:
-
-§ A1-2
-
-Gebäudeteile
-
-1
-
-Projizierte Fassadenlinie:
-
-2
-
-Fassadenflucht und Fassadenlinie, Ebenes Gelände:
-
-14
-
-Kanton Schaffhausen
-3
-
-Fassadenflucht und Fassadenlinie, Geneigtes Gelände:
-
-4
-
-Vorspringende Gebäudeteile, Schnitt:
-
-5
-
-Vorspringende Gebäudeteile, Seitenansicht:
-
-700.101
-
-15
-
-700.101
-6
-
-Rückspringende und unbedeutende rückspringende Gebäudeteile:
-
-§ A1-3
-1
-
-16
-
-Kanton Schaffhausen
-
-Längenbegriffe, Längendmasse
-
-Gebäudelänge und Gebäudebreite:
-
-Kanton Schaffhausen
-§ A1-4
-1
-
-700.101
-
-Höhenbegriffe, Höhenmasse
-
-Gesamthöhe:
-
-17
-
-700.101
-2
-
-Fassadenhöhe:
-
-3
-
-Kniestockhöhe:
-
-4
-
-Lichte Höhe:
-
-18
-
-Kanton Schaffhausen
-
-Kanton Schaffhausen
-§ A1-5
-
-700.101
-
-Geschosse
-
-1
-
-Geschosse und Geschosszahl:
-
-2
-
-Untergerschosse:
-
-19
-
-700.101
-3
-
-20
-
-Dachgeschosse:
-
-Kanton Schaffhausen
-
-Kanton Schaffhausen
-4
-
-Attikageschosse:
-
-§ A1-6
-1
-
-700.101
-
-Abstände und Abstandsbereiche
-
-Abstände und Abstandsbereiche:
-
-21
-
-700.101
-2
-
-Kanton Schaffhausen
-
-Bebaubarer Bereich und Baubereich:
-
-§ A1-7
-
-Nutzungsziffern
-
-1
-
-Anrechenbare Grundstücksfläche:
-
-2
-
-Geschossflächenziffer:
-
-22
-
-Kanton Schaffhausen
-3
-
-Baumassenziffer:
-
-4
-
-Anrechenbare Gebäudefläche:
-
-700.101
-
-23
-
-700.101
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-15.12.1998
-
-01.01.1999
-
-Erlass
-
-Erstfassung
+[Bild]
 
 Abl. 1998, S. 1811
 
-19.02.2008
-
-01.03.2008
-
-§6
-
-totalrevidiert
-
-Abl. 2008, S. 245
-
-19.02.2008
-
-01.03.2008
-
-§7
-
-totalrevidiert
-
-Abl. 2008, S. 245
-
-19.02.2008
-
-01.03.2008
-
-§ 7bis
-
-eingefügt
-
-Abl. 2008, S. 245
-
-19.02.2008
-
-01.03.2008
-
-§ 7ter
-
-eingefügt
-
-Abl. 2008, S. 245
-
-02.09.2008
-
-01.10.2008
-
-§ 22
-
-totalrevidiert
-
-Abl. 2008, S. 1249
-
-11.05.2010
-
-01.07.2010
-
-§ 9 Abs. 1
-
-geändert
-
-Abl. 2010, S. 726
-
-11.05.2010
-
-01.07.2010
-
-§ 13 Abs. 1
-
-geändert
-
-Abl. 2010, S. 726
-
-14.12.2010
-
-01.01.2011
-
-Titel 4
-
-geändert
-
-Abl. 2010, S. 1817
-
-14.12.2010
-
-01.01.2011
-
-§ 20bis
-
-eingefügt
-
-Abl. 2010, S. 1817
-
-14.12.2010
-
-01.01.2011
-
-§ 20ter
-
-eingefügt
-
-Abl. 2010, S. 1817
-
-14.12.2010
-
-01.01.2011
-
-§ 20quater
-
-eingefügt
-
-Abl. 2010, S. 1817
-
-14.12.2010
-
-01.01.2011
-
-§ 21
-
-totalrevidiert
-
-Abl. 2010, S. 1817
-
-15.12.2015
-
-01.01.2016
-
-§ 21bis
-
-eingefügt
-
-Abl. 2015, S. 1979
-
-27.09.2016
-
-01.10.2016
-
-§ 23 Abs. 1
-
-geändert
-
-Abl. 2016, S. 1519
-
-27.09.2016
-
-01.10.2016
-
-§ 23 Abs. 3
-
-geändert
-
-Abl. 2016, S. 1519
-
-27.09.2016
-
-01.10.2016
-
-§ 27
-
-totalrevidiert
-
-Abl. 2016, S. 1519
-
-11.12.2018
-
-01.01.2019
-
-§ 20quater
-
-totalrevidiert
-
-Abl. 2018, S. 2123
-
-11.12.2018
-
-01.01.2019
-
-§ 20quinquies
-
-eingefügt
-
-Abl. 2018, S. 2123
-
-11.12.2018
-
-01.01.2019
-
-Titel 5
-
-eingefügt
-
-Abl. 2018, S. 2123
-
-11.12.2018
-
-01.01.2019
-
-§ 21
-
-Titel geändert
-
-Abl. 2018, S. 2123
-
-11.12.2018
-
-01.01.2019
-
-§ 22
-
-Titel geändert
-
-Abl. 2018, S. 2123
-
-11.12.2018
-
-01.01.2019
-
-§ 22bis
-
-eingefügt
-
-Abl. 2018, S. 2123
-
-11.12.2018
-
-01.01.2019
-
-Titel 6
-
-eingefügt
-
-Abl. 2018, S. 2123
-
-11.12.2018
-
-01.01.2019
-
-§ 23
-
-Titel geändert
-
-Abl. 2018, S. 2123
-
-11.12.2018
-
-01.01.2019
-
-§ 24
-
-totalrevidiert
-
-Abl. 2018, S. 2123
-
-11.12.2018
-
-01.01.2019
-
-§ 25
-
-Titel geändert
-
-Abl. 2018, S. 2123
-
-11.12.2018
-
-01.01.2019
-
-§ 26
-
-Titel geändert
-
-Abl. 2018, S. 2123
-
-11.12.2018
-
-01.01.2019
-
-§ 27
-
-Titel geändert
-
-Abl. 2018, S. 2123
-
-11.12.2018
-
-01.01.2019
-
-Titel 7
-
-geändert
-
-Abl. 2018, S. 2123
-
-06.12.2022
-
-01.01.2023
-
-§ 22ter
-
-eingefügt
-
-Abl. 2022, S. 2226
-
-28.11.2023
-
-01.01.2024
-
-§ 20sexies
-
-eingefügt
-
-Abl. 2023, S. 2068
-
-24
-
-700.101
-
-Kanton Schaffhausen
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-09.09.2025
-
-01.01.2026
-
-§ 20quater Abs. 5
-
-eingefügt
-
-2025-20
-
-09.09.2025
-
-01.01.2026
-
-§ 20sexies Abs. 2
-
-geändert
-
-2025-20
-
-09.09.2025
-
-01.01.2026
-
-§ 20sexies Abs. 3
-
-eingefügt
-
-2025-20
-
-09.09.2025
-
-01.01.2026
-
-§ 20sexies Abs. 4
-
-eingefügt
-
-2025-20
-
-02.12.2025
-
-01.01.2026
-
-§ 20
-
-aufgehoben
-
-2025-31
-
-quater
-
-Abs. 5
-
-25
-
-700.101
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-15.12.1998
-
-01.01.1999
-
-Erstfassung
-
-Abl. 1998, S. 1811
-
-§6
-
-19.02.2008
-
-01.03.2008
-
-totalrevidiert
-
-Abl. 2008, S. 245
-
-§7
-
-19.02.2008
-
-01.03.2008
-
-totalrevidiert
-
-Abl. 2008, S. 245
-
-§ 7bis
-
-19.02.2008
-
-01.03.2008
-
-eingefügt
-
-Abl. 2008, S. 245
-
-§ 7ter
-
-19.02.2008
-
-01.03.2008
-
-eingefügt
-
-Abl. 2008, S. 245
-
-§ 9 Abs. 1
-
-11.05.2010
-
-01.07.2010
-
-geändert
-
-Abl. 2010, S. 726
-
-§ 13 Abs. 1
-
-11.05.2010
-
-01.07.2010
-
-geändert
-
-Abl. 2010, S. 726
-
-Titel 4
-
-14.12.2010
-
-01.01.2011
-
-geändert
-
-Abl. 2010, S. 1817
-
-§ 20bis
-
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-Abl. 2010, S. 1817
-
-§ 20ter
-
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-Abl. 2010, S. 1817
-
-§ 20quater
-
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-Abl. 2010, S. 1817
-
-§ 20quater
-
-11.12.2018
-
-01.01.2019
-
-totalrevidiert
-
-Abl. 2018, S. 2123
-
-§ 20quater Abs. 5
-
-09.09.2025
-
-01.01.2026
-
-eingefügt
-
-2025-20
-
-§ 20quater Abs. 5
-
-02.12.2025
-
-01.01.2026
-
-aufgehoben
-
-2025-31
-
-§ 20quinquies
-
-11.12.2018
-
-01.01.2019
-
-eingefügt
-
-Abl. 2018, S. 2123
-
-§ 20sexies
-
-28.11.2023
-
-01.01.2024
-
-eingefügt
-
-Abl. 2023, S. 2068
-
-§ 20sexies Abs. 2
-
-09.09.2025
-
-01.01.2026
-
-geändert
-
-2025-20
-
-§ 20sexies Abs. 3
-
-09.09.2025
-
-01.01.2026
-
-eingefügt
-
-2025-20
-
-§ 20sexies Abs. 4
-
-09.09.2025
-
-01.01.2026
-
-eingefügt
-
-2025-20
-
-Titel 5
-
-11.12.2018
-
-01.01.2019
-
-eingefügt
-
-Abl. 2018, S. 2123
-
-§ 21
-
-14.12.2010
-
-01.01.2011
-
-totalrevidiert
-
-Abl. 2010, S. 1817
-
-§ 21
-
-11.12.2018
-
-01.01.2019
-
-Titel geändert
-
-Abl. 2018, S. 2123
-
-§ 21bis
-
-15.12.2015
-
-01.01.2016
-
-eingefügt
-
-Abl. 2015, S. 1979
-
-§ 22
-
-02.09.2008
-
-01.10.2008
-
-totalrevidiert
-
-Abl. 2008, S. 1249
-
-§ 22
-
-11.12.2018
-
-01.01.2019
-
-Titel geändert
-
-Abl. 2018, S. 2123
-
-§ 22bis
-
-11.12.2018
-
-01.01.2019
-
-eingefügt
-
-Abl. 2018, S. 2123
-
-ter
-
-§ 22
-
-06.12.2022
-
-01.01.2023
-
-eingefügt
-
-Abl. 2022, S. 2226
-
-Titel 6
-
-11.12.2018
-
-01.01.2019
-
-eingefügt
-
-Abl. 2018, S. 2123
-
-§ 23
-
-11.12.2018
-
-01.01.2019
-
-Titel geändert
-
-Abl. 2018, S. 2123
-
-§ 23 Abs. 1
-
-27.09.2016
-
-01.10.2016
-
-geändert
-
-Abl. 2016, S. 1519
-
-§ 23 Abs. 3
-
-27.09.2016
-
-01.10.2016
-
-geändert
-
-Abl. 2016, S. 1519
-
-§ 24
-
-11.12.2018
-
-01.01.2019
-
-totalrevidiert
-
-Abl. 2018, S. 2123
-
-26
-
-700.101
-
-Kanton Schaffhausen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 25
-
-11.12.2018
-
-01.01.2019
-
-Titel geändert
-
-Abl. 2018, S. 2123
-
-§ 26
-
-11.12.2018
-
-01.01.2019
-
-Titel geändert
-
-Abl. 2018, S. 2123
-
-§ 27
-
-27.09.2016
-
-01.10.2016
-
-totalrevidiert
-
-Abl. 2016, S. 1519
-
-§ 27
-
-11.12.2018
-
-01.01.2019
-
-Titel geändert
-
-Abl. 2018, S. 2123
-
-Titel 7
-
-11.12.2018
-
-01.01.2019
-
-geändert
-
-Abl. 2018, S. 2123
-
-27
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 15.12.1998 | 01.01.1999 | Erlass | Erstfassung | Abl. 1998, S. 1811 |
+| 19.02.2008 | 01.03.2008 | § 6 | totalrevidiert | Abl. 2008, S. 245 |
+| 19.02.2008 | 01.03.2008 | § 7 | totalrevidiert | Abl. 2008, S. 245 |
+| 19.02.2008 | 01.03.2008 | § 7<sup>bis</sup> | eingefügt | Abl. 2008, S. 245 |
+| 19.02.2008 | 01.03.2008 | § 7<sup>ter</sup> | eingefügt | Abl. 2008, S. 245 |
+| 02.09.2008 | 01.10.2008 | § 22 | totalrevidiert | Abl. 2008, S. 1249 |
+| 11.05.2010 | 01.07.2010 | § 9 Abs. 1 | geändert | Abl. 2010, S. 726 |
+| 11.05.2010 | 01.07.2010 | § 13 Abs. 1 | geändert | Abl. 2010, S. 726 |
+| 14.12.2010 | 01.01.2011 | Titel 4 | geändert | Abl. 2010, S. 1817 |
+| 14.12.2010 | 01.01.2011 | § 20<sup>bis</sup> | eingefügt | Abl. 2010, S. 1817 |
+| 14.12.2010 | 01.01.2011 | § 20<sup>ter</sup> | eingefügt | Abl. 2010, S. 1817 |
+| 14.12.2010 | 01.01.2011 | § 20<sup>quater</sup> | eingefügt | Abl. 2010, S. 1817 |
+| 14.12.2010 | 01.01.2011 | § 21 | totalrevidiert | Abl. 2010, S. 1817 |
+| 15.12.2015 | 01.01.2016 | § 21<sup>bis</sup> | eingefügt | Abl. 2015, S. 1979 |
+| 27.09.2016 | 01.10.2016 | § 23 Abs. 1 | geändert | Abl. 2016, S. 1519 |
+| 27.09.2016 | 01.10.2016 | § 23 Abs. 3 | geändert | Abl. 2016, S. 1519 |
+| 27.09.2016 | 01.10.2016 | § 27 | totalrevidiert | Abl. 2016, S. 1519 |
+| 11.12.2018 | 01.01.2019 | § 20<sup>quater</sup> | totalrevidiert | Abl. 2018, S. 2123 |
+| 11.12.2018 | 01.01.2019 | § 20<sup>quinquies</sup> | eingefügt | Abl. 2018, S. 2123 |
+| 11.12.2018 | 01.01.2019 | Titel 5 | eingefügt | Abl. 2018, S. 2123 |
+| 11.12.2018 | 01.01.2019 | § 21 | Titel geändert | Abl. 2018, S. 2123 |
+| 11.12.2018 | 01.01.2019 | § 22 | Titel geändert | Abl. 2018, S. 2123 |
+| 11.12.2018 | 01.01.2019 | § 22<sup>bis</sup> | eingefügt | Abl. 2018, S. 2123 |
+| 11.12.2018 | 01.01.2019 | Titel 6 | eingefügt | Abl. 2018, S. 2123 |
+| 11.12.2018 | 01.01.2019 | § 23 | Titel geändert | Abl. 2018, S. 2123 |
+| 11.12.2018 | 01.01.2019 | § 24 | totalrevidiert | Abl. 2018, S. 2123 |
+| 11.12.2018 | 01.01.2019 | § 25 | Titel geändert | Abl. 2018, S. 2123 |
+| 11.12.2018 | 01.01.2019 | § 26 | Titel geändert | Abl. 2018, S. 2123 |
+| 11.12.2018 | 01.01.2019 | § 27 | Titel geändert | Abl. 2018, S. 2123 |
+| 11.12.2018 | 01.01.2019 | Titel 7 | geändert | Abl. 2018, S. 2123 |
+| 06.12.2022 | 01.01.2023 | § 22<sup>ter</sup> | eingefügt | Abl. 2022, S. 2226 |
+| 28.11.2023 | 01.01.2024 | § 20<sup>sexies</sup> | eingefügt | Abl. 2023, S. 2068 |
+| 09.09.2025 | 01.01.2026 | § 20<sup>quater</sup> Abs. 5 | eingefügt | 2025-20 |
+| 09.09.2025 | 01.01.2026 | § 20<sup>sexies</sup> Abs. 2 | geändert | 2025-20 |
+| 09.09.2025 | 01.01.2026 | § 20<sup>sexies</sup> Abs. 3 | eingefügt | 2025-20 |
+| 09.09.2025 | 01.01.2026 | § 20<sup>sexies</sup> Abs. 4 | eingefügt | 2025-20 |
+| 02.12.2025 | 01.01.2026 | § 20<sup>quater</sup> Abs. 5 | aufgehoben | 2025-31 |
+| 30.06.2026 | 01.07.2026 | Titel 6a | eingefügt | 2026-20 |
+| 30.06.2026 | 01.07.2026 | § 27<sup>bis</sup> | eingefügt | 2026-20 |
+| 30.06.2026 | 01.07.2026 | § 27<sup>ter</sup> | eingefügt | 2026-20 |
+| 30.06.2026 | 01.07.2026 | § 27<sup>quater</sup> | eingefügt | 2026-20 |
+| 30.06.2026 | 01.07.2026 | § 27<sup>quinquies</sup> | eingefügt | 2026-20 |
+| 30.06.2026 | 01.07.2026 | § 27<sup>sexies</sup> | eingefügt | 2026-20 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.12.1998 | 01.01.1999 | Erstfassung | Abl. 1998, S. 1811 |
+| § 6 | 19.02.2008 | 01.03.2008 | totalrevidiert | Abl. 2008, S. 245 |
+| § 7 | 19.02.2008 | 01.03.2008 | totalrevidiert | Abl. 2008, S. 245 |
+| § 7<sup>bis</sup> | 19.02.2008 | 01.03.2008 | eingefügt | Abl. 2008, S. 245 |
+| § 7<sup>ter</sup> | 19.02.2008 | 01.03.2008 | eingefügt | Abl. 2008, S. 245 |
+| § 9 Abs. 1 | 11.05.2010 | 01.07.2010 | geändert | Abl. 2010, S. 726 |
+| § 13 Abs. 1 | 11.05.2010 | 01.07.2010 | geändert | Abl. 2010, S. 726 |
+| Titel 4 | 14.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1817 |
+| § 20<sup>bis</sup> | 14.12.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1817 |
+| § 20<sup>ter</sup> | 14.12.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1817 |
+| § 20<sup>quater</sup> | 14.12.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1817 |
+| § 20<sup>quater</sup> | 11.12.2018 | 01.01.2019 | totalrevidiert | Abl. 2018, S. 2123 |
+| § 20<sup>quater</sup> Abs. 5 | 09.09.2025 | 01.01.2026 | eingefügt | 2025-20 |
+| § 20<sup>quater</sup> Abs. 5 | 02.12.2025 | 01.01.2026 | aufgehoben | 2025-31 |
+| § 20<sup>quinquies</sup> | 11.12.2018 | 01.01.2019 | eingefügt | Abl. 2018, S. 2123 |
+| § 20<sup>sexies</sup> | 28.11.2023 | 01.01.2024 | eingefügt | Abl. 2023, S. 2068 |
+| § 20<sup>sexies</sup> Abs. 2 | 09.09.2025 | 01.01.2026 | geändert | 2025-20 |
+| § 20<sup>sexies</sup> Abs. 3 | 09.09.2025 | 01.01.2026 | eingefügt | 2025-20 |
+| § 20<sup>sexies</sup> Abs. 4 | 09.09.2025 | 01.01.2026 | eingefügt | 2025-20 |
+| Titel 5 | 11.12.2018 | 01.01.2019 | eingefügt | Abl. 2018, S. 2123 |
+| § 21 | 14.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1817 |
+| § 21 | 11.12.2018 | 01.01.2019 | Titel geändert | Abl. 2018, S. 2123 |
+| § 21<sup>bis</sup> | 15.12.2015 | 01.01.2016 | eingefügt | Abl. 2015, S. 1979 |
+| § 22 | 02.09.2008 | 01.10.2008 | totalrevidiert | Abl. 2008, S. 1249 |
+| § 22 | 11.12.2018 | 01.01.2019 | Titel geändert | Abl. 2018, S. 2123 |
+| § 22<sup>bis</sup> | 11.12.2018 | 01.01.2019 | eingefügt | Abl. 2018, S. 2123 |
+| § 22<sup>ter</sup> | 06.12.2022 | 01.01.2023 | eingefügt | Abl. 2022, S. 2226 |
+| Titel 6 | 11.12.2018 | 01.01.2019 | eingefügt | Abl. 2018, S. 2123 |
+| § 23 | 11.12.2018 | 01.01.2019 | Titel geändert | Abl. 2018, S. 2123 |
+| § 23 Abs. 1 | 27.09.2016 | 01.10.2016 | geändert | Abl. 2016, S. 1519 |
+| § 23 Abs. 3 | 27.09.2016 | 01.10.2016 | geändert | Abl. 2016, S. 1519 |
+| § 24 | 11.12.2018 | 01.01.2019 | totalrevidiert | Abl. 2018, S. 2123 |
+| § 25 | 11.12.2018 | 01.01.2019 | Titel geändert | Abl. 2018, S. 2123 |
+| § 26 | 11.12.2018 | 01.01.2019 | Titel geändert | Abl. 2018, S. 2123 |
+| § 27 | 27.09.2016 | 01.10.2016 | totalrevidiert | Abl. 2016, S. 1519 |
+| § 27 | 11.12.2018 | 01.01.2019 | Titel geändert | Abl. 2018, S. 2123 |
+| Titel 6a | 30.06.2026 | 01.07.2026 | eingefügt | 2026-20 |
+| § 27<sup>bis</sup> | 30.06.2026 | 01.07.2026 | eingefügt | 2026-20 |
+| § 27<sup>ter</sup> | 30.06.2026 | 01.07.2026 | eingefügt | 2026-20 |
+| § 27<sup>quater</sup> | 30.06.2026 | 01.07.2026 | eingefügt | 2026-20 |
+| § 27<sup>quinquies</sup> | 30.06.2026 | 01.07.2026 | eingefügt | 2026-20 |
+| § 27<sup>sexies</sup> | 30.06.2026 | 01.07.2026 | eingefügt | 2026-20 |
+| Titel 7 | 11.12.2018 | 01.01.2019 | geändert | Abl. 2018, S. 2123 |
+
+[^1]: SR 746.1.
+[^2]: SR 746.11.
+[^3]: Amtsblatt 1998, S. 1811.
