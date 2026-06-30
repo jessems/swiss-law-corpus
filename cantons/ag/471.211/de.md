@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "471.211"
 title: "Verordnung über Ausbildungsbeiträge"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/251055/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1301"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über Ausbildungsbeiträge (Stipendienverordnung, StipV)
-Vom 2. Mai 2007 (Stand 1. Juli 2024)
+Vom 2. Mai 2007 (Stand 1. Juli 2026)
 
 Der Regierungsrat des Kanton Aargau,
 gestützt auf die §§ 4 Abs. 2, 6 Abs. 3, 7 Abs. 3, 11 Abs. 5, 12 Abs. 2, 15 Abs. 4, 17
@@ -211,7 +211,7 @@ c)
 im Total der Einkünfte enthaltene Unterhaltskosten selbstbewohnter Liegenschaften,
 d)
 maximal Fr. 30'000.– der Einkünfte des Stiefelternteils,
-e) * Fr. 4'500.– pro Elternteil und Fr. 2'250.– pro Kind,
+e) * Fr. 6'000.– pro Elternteil und Fr. 3'000.– pro Kind,
 f)
 Beiträge im Haupterwerb Selbstständiger an die Säule 3a gemäss Steuerveranlagung, wenn beim Geschäftseinkommen keine Beiträge an die 2. Säule berücksichtigt sind,
 g)
@@ -243,7 +243,6 @@ c)
 die in der Steuerveranlagung anerkannten krankheits-, unfall-, invaliditäts- und
 behinderungsbedingten Kosten.
 2 Weitere unvermeidbare Kosten können anerkannt werden. Diese müssen mit Belegen nachgewiesen sein.
-
 6
 
 471.211
@@ -273,8 +272,7 @@ a)
 ein allfälliger Elternbeitrag gemäss § 24 Abs. 2,
 b)
 tatsächlich erzielte und zumutbarerweise erzielbare Einkünfte der gesuchstellenden Person und ihrer Partnerin oder ihres Partners,
-bbis) * im Vollzeitstudium an Hochschulen bei der gesuchstellenden Person pauschal
-Fr. 3'000.– zuzüglich des Fr. 9'000.– übersteigenden Anteils eigener Einkünfte,
+bbis) * im Vollzeitstudium an Hochschulen und an höheren Fachschulen bei der gesuchstellenden Person pauschal Fr. 3'000.– zuzüglich des Fr. 14'000.– übersteigenden Anteils eigener Einkünfte,
 c) * weitere Einkünfte wie Erwerbsersatz, Unterhaltsbeiträge, Renten und Ergänzungsleistungen, wenn ein eigener Haushalt anerkannt wird,
 cbis) * Prämienverbilligung Krankenkasse, wenn der gesuchstellenden Person ein eigener Anspruch zugestanden und ein eigener Haushalt anerkannt wird,
 d)
@@ -283,7 +281,6 @@ Leistungen und Zuwendungen Dritter, namentlich von Privatpersonen, Gemeinden und
 Kind Unterhaltsbeiträge zu leisten haben oder ihrem Kind diese Beiträge auch nach
 dessen Volljährigkeit bezahlen, seit der behördlichen oder gerichtlichen Festlegung
 spürbar verbessert, werden zumutbar höhere Beiträge angerechnet. *
-
 7
 
 471.211
@@ -835,6 +832,10 @@ Beschluss
 18.05.2022
 24.04.2024
 24.04.2024
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
 
 14
 
@@ -870,6 +871,10 @@ Inkrafttreten
 01.07.2022
 01.07.2024
 01.07.2024
+01.07.2026
+01.07.2026
+01.07.2026
+01.07.2026
 
 Element
 § 37 Abs. 5
@@ -903,6 +908,10 @@ Anhang 1
 § 37 Abs. 1
 § 37 Abs. 1
 Anhang 1
+§ 21 Abs. 2
+§ 21 Abs. 2, lit. e)
+§ 27 Abs. 1, lit. bbis)
+Anhang 1
 
 Änderung
 geändert
@@ -933,6 +942,10 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+Inhalt geändert
+geändert
 geändert
 geändert
 Inhalt geändert
@@ -969,6 +982,10 @@ AGS Fundstelle
 2022/12-08
 2024/05-04
 2024/05-04
+2026/05-09
+2026/05-09
+2026/05-09
+2026/05-09
 
 471.211
 Änderungstabelle - Nach Paragraph
@@ -1015,7 +1032,9 @@ Erlass
 § 21 Abs. 1, lit. f)
 § 21 Abs. 1, lit. g)
 § 21 Abs. 2
+§ 21 Abs. 2
 § 21 Abs. 2, lit. bbis)
+§ 21 Abs. 2, lit. e)
 § 21 Abs. 2, lit. e)
 § 22 Abs. 1
 § 23 Abs. 1
@@ -1028,15 +1047,13 @@ Erlass
 § 27 Abs. 1
 § 27 Abs. 1, lit. bbis)
 § 27 Abs. 1, lit. bbis)
+§ 27 Abs. 1, lit. bbis)
 § 27 Abs. 1, lit. c)
 § 27 Abs. 1, lit. cbis)
 § 27 Abs. 2
 § 30 Abs. 1
 § 30 Abs. 1, lit. a)
 § 30 Abs. 1, lit. d)
-§ 30 Abs. 1, lit. e)
-§ 30 Abs. 1, lit. f)
-§ 30 Abs. 3
 
 Beschluss
 02.05.2007
@@ -1081,8 +1098,10 @@ Beschluss
 02.04.2014
 02.04.2014
 02.04.2014
+01.04.2026
 18.05.2022
 18.05.2022
+01.04.2026
 02.04.2014
 02.04.2014
 02.04.2014
@@ -1094,12 +1113,10 @@ Beschluss
 02.04.2014
 02.04.2014
 18.05.2022
+01.04.2026
 02.04.2014
 18.05.2022
 09.05.2018
-02.04.2014
-02.04.2014
-02.04.2014
 02.04.2014
 02.04.2014
 02.04.2014
@@ -1147,8 +1164,10 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.07.2026
 01.08.2023
 01.08.2023
+01.07.2026
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1160,12 +1179,10 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2023
+01.07.2026
 01.08.2014
 01.08.2023
 01.08.2018
-01.08.2014
-01.08.2014
-01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1213,19 +1230,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
 geändert
 eingefügt
 geändert
@@ -1233,7 +1237,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 
 AGS Fundstelle
@@ -1279,8 +1296,10 @@ AGS Fundstelle
 2014/3-16
 2014/3-16
 2014/3-16
+2026/05-09
 2022/12-10
 2022/12-10
+2026/05-09
 2014/3-16
 2014/3-16
 2014/3-16
@@ -1292,12 +1311,10 @@ AGS Fundstelle
 2014/3-16
 2014/3-16
 2022/12-10
+2026/05-09
 2014/3-16
 2022/12-10
 2018/4-20
-2014/3-16
-2014/3-16
-2014/3-16
 2014/3-16
 2014/3-16
 2014/3-16
@@ -1306,6 +1323,9 @@ AGS Fundstelle
 
 471.211
 Element
+§ 30 Abs. 1, lit. e)
+§ 30 Abs. 1, lit. f)
+§ 30 Abs. 3
 § 30 Abs. 3, lit. a)
 § 30 Abs. 3, lit. d)
 § 32 Abs. 1
@@ -1337,10 +1357,14 @@ Element
 § 43 Abs. 3
 Anhang 1
 Anhang 1
+Anhang 1
 
 16
 
 Beschluss
+02.04.2014
+02.04.2014
+02.04.2014
 02.04.2014
 02.04.2014
 02.04.2014
@@ -1372,8 +1396,12 @@ Beschluss
 09.05.2018
 02.04.2014
 24.04.2024
+01.04.2026
 
 Inkrafttreten
+01.08.2014
+01.08.2014
+01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1405,9 +1433,13 @@ Inkrafttreten
 01.08.2018
 01.08.2014
 01.07.2024
+01.07.2026
 
 Änderung
 geändert
+eingefügt
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1436,10 +1468,14 @@ geändert
 geändert
 aufgehoben
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2014/3-16
+2014/3-16
+2014/3-16
 2014/3-16
 2014/3-16
 2014/3-16
@@ -1471,9 +1507,10 @@ AGS Fundstelle
 2018/4-20
 2014/3-16
 2024/05-04
+2026/05-09
 
 471.211
-Anhang 1 (Stand 1. Juli 2024)
+Anhang 1 (Stand 1. Juli 2026)
 1.
 
 Grundbedarf für den Lebensunterhalt pro Jahr
@@ -1484,49 +1521,49 @@ Haushaltsgrösse folgende Grundbedarfe angerechnet:
 
 Fr.
 
-12'372.–
+12'732.–
 
 2 Personen
 
 Fr.
 
-18'924.–
+19'488.–
 
 3 Personen
 
 Fr.
 
-23'016.–
+23'688.–
 
 4 Personen
 
 Fr.
 
-26'472.–
+27'252.–
 
 5 Personen
 
 Fr.
 
-29'940.–
+30'816.–
 
 6 Personen
 
 Fr.
 
-32'448.–
+33'408.–
 
 7 Personen
 
 Fr.
 
-34'956.–
+36'000.–
 
 Für jede weitere Person zusätzlich
 
 Fr.
 
-2'508.–
+2'592.–
 
 2.
 
@@ -1703,6 +1740,7 @@ Fr.
 1'500.–
 
 471.211
+
 4.
 
 Notwendige Mehrkosten für Verpflegung am Ausbildungsort für
