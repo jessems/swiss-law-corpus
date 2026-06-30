@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "652.1"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/652.1/versions/1075/show_as_json"
+version: "2026-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/652.1/versions/1513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12494"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Förderung des öffentlichen Verkehrs \*
 
 (Verkehrsgesetz, ÖVG)
 
-vom 29.01.1997 (Stand 01.01.2016)
+vom 29.01.1997 (Stand 01.07.2026)
 
 Der Landrat von Nidwalden,
 
@@ -241,7 +241,7 @@ beschliesst:
 
 ###### Art. 31 Bauliche Anlagen für Buslinien
 
-<sup>1</sup> Das Bewilligungsverfahren für die Erstellung von Haltebuchten, Haltestellen und Wartehäuschen richtet sich nach der Bau-[^10] und Strassengesetzgebung[^11].
+<sup>1</sup> Das Bewilligungsverfahren für die Erstellung von Bushaltestellen einschliesslich Wartehäuschen richtet sich nach der Strassengesetzgebung[^10]. \*
 
 <sup>2</sup> Die Kosten für die Erstellung von Haltebuchten und Haltestellen an Kantonsstrassen ausserorts sind vom Kanton, an Kantonsstrassen innerorts sowie an Gemeindestrassen von der Gemeinde zu tragen.
 
@@ -281,9 +281,9 @@ beschliesst:
 
 ###### Art. 31d \* Aufteilung der Restkosten
 
-<sup>1</sup> Die anrechenbaren Kosten werden nach Abzug des Kantonsbeitrages gemäss Art. 26 EBG[^12] aufgeteilt.
+<sup>1</sup> Die anrechenbaren Kosten werden nach Abzug des Kantonsbeitrages gemäss Art. 26 EBG[^11] aufgeteilt.
 
-<sup>2</sup> Die Restkosten werden in der Regel zu 70 Prozent auf die Bahn und zu 30 Prozent auf die Träger der Strassenbaulast gemäss Strassengesetz[^13] aufgeteilt.
+<sup>2</sup> Die Restkosten werden in der Regel zu 70 Prozent auf die Bahn und zu 30 Prozent auf die Träger der Strassenbaulast gemäss Strassengesetz[^12] aufgeteilt.
 
 <sup>3</sup> Bei Privatstrassen trägt die Gemeinde den Anteil der Strasse an den Restkosten.
 
@@ -311,7 +311,7 @@ beschliesst:
 
 <sup>2</sup> Es tritt rückwirkend auf den 1. Januar 1997 in Kraft.
 
-<sup>3</sup> Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 26. April 1987 über die Förderung des öffentlichen Verkehrs (Verkehrsgesetz)[^14].
+<sup>3</sup> Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 26. April 1987 über die Förderung des öffentlichen Verkehrs (Verkehrsgesetz)[^13].
 
 A 1997, 155, 626
 
@@ -349,6 +349,7 @@ A 1997, 155, 626
 | 23.09.2015 | 01.01.2016 | Art. 30 | totalrevidiert | A 2015, 1505, 2102 |
 | 23.09.2015 | 01.01.2016 | Art. 30a | eingefügt | A 2015, 1505, 2102 |
 | 23.09.2015 | 01.01.2016 | Art. 30b | eingefügt | A 2015, 1505, 2102 |
+| 26.11.2025 | 01.07.2026 | Art. 31 Abs. 1 | geändert | 2026-024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -376,6 +377,7 @@ A 1997, 155, 626
 | Art. 30 | 23.09.2015 | 01.01.2016 | totalrevidiert | A 2015, 1505, 2102 |
 | Art. 30a | 23.09.2015 | 01.01.2016 | eingefügt | A 2015, 1505, 2102 |
 | Art. 30b | 23.09.2015 | 01.01.2016 | eingefügt | A 2015, 1505, 2102 |
+| Art. 31 Abs. 1 | 26.11.2025 | 01.07.2026 | geändert | 2026-024 |
 | Titel 3.3 | 11.03.2009 | 01.06.2009 | eingefügt | A 2009, 397, 948 |
 | Art. 31a | 11.03.2009 | 01.06.2009 | eingefügt | A 2009, 397, 948 |
 | Art. 31b | 11.03.2009 | 01.06.2009 | eingefügt | A 2009, 397, 948 |
@@ -394,8 +396,7 @@ A 1997, 155, 626
 [^7]: SR 742.101
 [^8]: SR 151.3
 [^9]: SR 742.101
-[^10]: NG 611.1
-[^11]: NG 622.1
-[^12]: SR 742.101
-[^13]: NG 622.1
-[^14]: A 1987, 683
+[^10]: NG 622.1
+[^11]: SR 742.101
+[^12]: NG 622.1
+[^13]: A 1987, 683
