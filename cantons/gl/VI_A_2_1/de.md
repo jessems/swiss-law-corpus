@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/2/1"
 title: "Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/2/1/versions/2434/show_as_json"
+version: "2026-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/2/1/versions/2435/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7568"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden \*
 
 (Finanzausgleichsgesetz, FAG)
 
-Vom 02.05.2010 (Stand 01.01.2024)
+Vom 02.05.2010 (Stand 01.07.2026)
 
 Die Landsgemeinde,
 
@@ -127,6 +127,12 @@ erlässt:
 
 <sup>3</sup> Die Ausgleichsbeiträge werden den Gemeinden ohne Zweckbindung ausgerichtet. \*
 
+# 4a. Berichterstattung \*
+
+###### Art. 12a \* Wirksamkeitsbericht
+
+<sup>1</sup> Der Regierungsrat erstattet dem Landrat alle vier Jahre Bericht über die Wirksamkeit dieses Gesetzes und beantragt nötigenfalls Massnahmen.
+
 # 5. Übergangs- und Schlussbestimmungen
 
 ###### Art. 13 Übergangsregelung
@@ -201,6 +207,8 @@ SBE XI/5 333
 | 07.05.2023 | 01.01.2024 | Art. 6 Abs. 1 | geändert | SBE 2023 25 |
 | 07.05.2023 | 01.01.2024 | Art. 6 Abs. 3 | aufgehoben | SBE 2023 25 |
 | 07.05.2023 | 01.01.2024 | Art. 10 Abs. 1 | geändert | SBE 2023 25 |
+| 07.05.2023 | 01.07.2026 | Titel 4a. | eingefügt | SBE 2023 25 |
+| 07.05.2023 | 01.07.2026 | Art. 12a | eingefügt | SBE 2023 25 |
 | 07.05.2023 | 01.01.2024 | Art. 13b | eingefügt | SBE 2023 25 |
 
 # Änderungstabelle - Nach Artikel
@@ -231,6 +239,8 @@ SBE XI/5 333
 | Art. 10a | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
 | Art. 12 Abs. 1 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
 | Art. 12 Abs. 3 | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
+| Titel 4a. | 07.05.2023 | 01.07.2026 | eingefügt | SBE 2023 25 |
+| Art. 12a | 07.05.2023 | 01.07.2026 | eingefügt | SBE 2023 25 |
 | Art. 13a | 05.05.2019 | 01.01.2020 | eingefügt | SBE 2019 23 |
 | Art. 13b | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 25 |
 
