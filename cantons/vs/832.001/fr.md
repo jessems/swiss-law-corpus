@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.001"
 title: "Ausführungsverordnung über die Beschränkung der Zulassung von Ärzten zur Abrechnung zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "fr"
-version: "2025-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/3485/show_as_json"
+version: "2026-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/3637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>d'application sur la limitation de l'admission des médecins à fa
 
 (OALAM)
 
-du 23.04.2025 (état 01.05.2025)
+du 23.04.2025 (état 01.07.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -65,6 +65,7 @@ ordonne:
 |---|---|
 | Cardiologie | 15.5 |
 | Radiologie | 40.2 |
+| Ophtalmologie \* | 37 |
 
 <sup>2</sup> L'admission à facturer à la charge de l'AOS est refusée sitôt que le nombre maximal est atteint.
 
@@ -154,9 +155,11 @@ RCV RO/AGS 2025-046
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 23.04.2025 | 01.05.2025 | Acte législatif | première version | RO/AGS 2025-046 |
+| 08.07.2026 | 01.07.2026 | Art. 5 al. 1, Tableau, "Ophtalmologie" | introduit | RO/AGS 2026-091 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 23.04.2025 | 01.05.2025 | première version | RO/AGS 2025-046 |
+| Art. 5 al. 1, Tableau, "Ophtalmologie" | 08.07.2026 | 01.07.2026 | introduit | RO/AGS 2026-091 |
