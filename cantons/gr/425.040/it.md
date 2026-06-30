@@ -3,106 +3,65 @@ jurisdiction: "GR"
 number: "425.040"
 title: "Verordnung über die Aufsichtskommission im Mittelschulwesen"
 lang: "it"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/242174/it"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/263276/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8902"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-425.040
+Ordinanza sulla Commissione di vigilanza per le scuole medie superiori
 
-Ordinanza sulla Commissione di vigilanza per le scuole
-medie superiori
-del 1 marzo 2005 (stato 1 marzo 2005)
+del 1 marzo 2005 (stato 1 luglio 2026)
 
 emanata dal Governo il 1° marzo 2005
-visti l'art. 2 cpv. 1 n. 1 e l'art. 19 della legge concernente le scuole medie del Cantone dei Grigioni1)
-Art. 1
-Composizione
-1
-La Commissione di vigilanza è composta da nove membri eletti dal Governo. Detiene la presidenza il capo dell'ufficio competente per le scuole medie superiori. Nella composizione della Commissione si deve tenere adeguatamente conto delle tre
-aree linguistiche del Cantone.
-2
-Per dibattere affari la Commissione può far capo a direttori delle scuole medie superiori o ad altri specialisti.
-3
-Per il resto trovano applicazione le disposizioni dell'ordinanza per i dipendenti in
-servizio parziale del Cantone dei Grigioni.
-Art. 2
-Compiti
-1
-La Commissione vigila sugli esami di ammissione e sugli esami finali alle scuole
-medie superiori. Effettua visite durante le lezioni e consiglia l'ufficio nel settore delle scuole medie superiori.
-2
-I membri della Commissione rendono conto all'ufficio riguardo alla vigilanza sugli
-esami e alle visite durante le lezioni.
-Art. 3
-Sedute, attuariato
-1
-La Commissione si riunisce su invito del suo presidente o su richiesta di tre membri che devono indicare l'ordine del giorno.
-2
-L'ufficio provvede alla stesura del verbale e all'attuariato.
 
-1)
+visti l'art. 2 cpv. 1 n. 1 e l'art. 19 della legge concernente le scuole medie del Cantone dei Grigioni[^1]
 
-CSC 425.000
+###### Art. 1 Composizione
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>1</sup> La Commissione di vigilanza è composta da almeno cinque membri nominati dal Governo. Detiene la presidenza il capo dell'ufficio competente per le scuole medie superiori. Nella composizione della Commissione si deve tenere adeguatamente conto delle tre aree linguistiche del Cantone. \*
 
-1
+<sup>2</sup> Per dibattere affari la Commissione può far capo a direttori delle scuole medie superiori o ad altri specialisti.
 
-425.040
-Art. 4
-Abrogazione del diritto previgente
-1
-Il Regolamento per la Commissione dell'educazione del 27 ottobre 1998 2) viene
-abrogato con l'entrata in vigore della presente ordinanza.
-Art. 5
-Entrata in vigore
-1
-La presente ordinanza entra in vigore il 1° marzo 2005.
+<sup>3</sup> Per il resto trovano applicazione le disposizioni dell'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni.
 
-2)
+###### Art. 2 Compiti
 
-2
+<sup>1</sup> La Commissione vigila sugli esami di ammissione e sugli esami finali alle scuole medie superiori. Effettua visite durante le lezioni e consiglia l'ufficio nel settore delle scuole medie superiori.
 
-AGS 1998, 4177
+<sup>2</sup> I membri della Commissione rendono conto all'ufficio riguardo alla vigilanza sugli esami e alle visite durante le lezioni.
 
-425.040
+<sup>3</sup> La Commissione sostiene l'Ufficio nell'accompagnamento dello sviluppo e della garanzia della qualità nelle scuole medie superiori nonché nella verifica periodica del raggiungimento degli obiettivi dei mandati di prestazioni conferiti alle scuole medie superiori private. \*
+
+###### Art. 3 Sedute, attuariato
+
+<sup>1</sup> La Commissione si riunisce su invito del suo presidente o su richiesta di tre membri che devono indicare l'ordine del giorno.
+
+<sup>2</sup> L'ufficio provvede alla stesura del verbale e all'attuariato.
+
+###### Art. 4 Abrogazione del diritto previgente
+
+<sup>1</sup> Il Regolamento per la Commissione dell'educazione del 27 ottobre 1998[^2] viene abrogato con l'entrata in vigore della presente ordinanza.
+
+###### Art. 5 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore il 1° marzo 2005.
 
 Tabella modifiche - Secondo decisione
-Decisione
-01.03.2005
 
-Entrata in vigore
-01.03.2005
-
-Elemento
-atto normativo
-
-Cambiamento
-prima versione
-
-Rimando AGS
--
-
-3
-
-425.040
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 01.03.2005 | 01.03.2005 | atto normativo | prima versione | - |
+| 23.06.2026 | 01.07.2026 | Art. 1 cpv. 1 | modifica | 2026-014 |
+| 23.06.2026 | 01.07.2026 | Art. 2 cpv. 3 | introduzione | 2026-014 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
 
-4
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 01.03.2005 | 01.03.2005 | prima versione | - |
+| Art. 1 cpv. 1 | 23.06.2026 | 01.07.2026 | modifica | 2026-014 |
+| Art. 2 cpv. 3 | 23.06.2026 | 01.07.2026 | introduzione | 2026-014 |
 
-Decisione
-01.03.2005
-
-Entrata in vigore
-01.03.2005
-
-Cambiamento
-prima versione
-
-Rimando AGS
--
+[^1]: CSC 425.000
+[^2]: AGS 1998, 4177
