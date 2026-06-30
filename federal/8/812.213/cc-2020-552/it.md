@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/552"
 title: "Ordinanza del 1° luglio 2020 relativa ai dispositivi medici (ODmed)"
 short: "ODmed"
 lang: "it"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/552/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2020-552-20231101-it-xml-26.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/552/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2020-552-20260701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa ai dispositivi medici
 
 (ODmed)
 
-del 1° luglio 2020 (Stato 1° novembre 2023)
+del 1° luglio 2020 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -113,7 +113,7 @@ Nella presente ordinanza si intende per:
 - c. *messa in servizio:* momento in cui un dispositivo pronto per l’uso, diverso da un dispositivo oggetto di sperimentazione clinica, è reso disponibile all’utilizzatore finale per essere utilizzato per la prima volta sul mercato svizzero secondo la sua destinazione d’uso;
 - d. *manutenzione:* misure quali assistenza tecnica, aggiornamenti di software, ispezione, riparazione, preparazione per il primo utilizzo e ricondizionamento per il riutilizzo, il mantenimento o il ripristino dello stato funzionante di un dispositivo;
 - e. *ricondizionamento**:* processo eseguito su un dispositivo usato per consentirne un riutilizzo sicuro, comprendente la pulizia, la disinfezione, la sterilizzazione e procedure simili, in particolare l’imballaggio, il trasporto e l’immagazzinamento, nonché i test e il ripristino della sicurezza tecnica e funzionale del dispositivo usato;
-- *f.*[^10] *fabbricante:* ogni persona fisica o giuridica che fabbrica o rimette a nuovo un dispositivo oppure lo fa progettare, fabbricare o rimettere a nuovo, e lo commercializza apponendovi il suo nome o marchio; sono fatte salve le precisazioni e le deroghe riportate all’articolo 16 paragrafi 1 e 2 del regolamento (UE) 2017/745[^11] relativo ai dispositivi medici (UE-MDR);
+- *f.*[^10] *fabbricante*: ogni persona fisica o giuridica che fabbrica o rimette a nuovo un dispositivo oppure lo fa progettare, fabbricare o rimettere a nuovo, e lo commercializza apponendovi il suo nome o marchio; sono fatte salve le precisazioni e le deroghe riportate all’articolo 16 paragrafi 1 e 2 del regolamento (UE) 2017/745[^11] relativo ai dispositivi medici (UE-MDR);
 - g. *mandatario:* ogni persona fisica o giuridica stabilita in Svizzera che riceve dal fabbricante, avente sede all’estero, un mandato scritto che la autorizza ad agire per conto del fabbricante in relazione a determinate attività per adempiere obblighi del fabbricante derivanti dalla presente ordinanza;
 - h. *importatore:* ogni persona fisica o giuridica stabilita in Svizzera che immette in commercio sul mercato svizzero un dispositivo proveniente dall’estero;
 - i. *distributore*: ogni persona fisica o giuridica nella catena di fornitura, diversa dal fabbricante o dall’importatore, che mette a disposizione sul mercato svizzero un dispositivo fino al momento della messa in servizio;
@@ -276,7 +276,7 @@ L’informazione sul dispositivo può limitarsi a meno di tre lingue ufficiali o
 
 <sup>4</sup> Gli obblighi e le modalità connessi all’identificazione e alla registrazione dei dispositivi sono retti dagli articoli 27, 29 e dall’allegato VI UE-MDR, tenendo conto delle modifiche a tale allegato che la Commissione europea apporta mediante atti delegati[^48].
 
-<sup>5</sup> ...[^49]
+<sup>5</sup> Le informazioni sull’UDI devono essere registrate presso Swissmedic secondo le disposizioni dell’UE-MDR di cui al capoverso 4.[^49]
 
 ## Sezione 3: Obblighi di notifica e informazioni
 
@@ -741,15 +741,15 @@ Gli altri obblighi del distributore prima e dopo la messa a disposizione sul mer
 
 ###### Art. 55
 
-<sup>1</sup> Entro tre mesi dalla prima volta che hanno immesso in commercio un dispositivo, i fabbricanti o i loro mandatari e gli importatori registrano presso Swissmedic le necessarie indicazioni di cui all’allegato VI parte A punto 1 UE-MDR[^97]*.*[^98]
+<sup>1</sup> Prima di immettere in commercio un dispositivo per la prima volta, i fabbricanti o i loro mandatari e gli importatori registrano presso Swissmedic le necessarie indicazioni di cui all’allegato VI parte A punto 1 UE-MDR.[^97]
 
 <sup>2</sup> Le modifiche delle indicazioni devono essere notificate a Swissmedic dall’operatore economico interessato entro una settimana.
 
 <sup>3</sup> Ulteriori obblighi e modalità riguardanti la registrazione sono retti dagli articoli 30 paragrafo 3 e 31 UE-MDR.
 
-<sup>4</sup> Swissmedic verifica le indicazioni notificate dagli operatori economici e attribuisce loro un numero di registrazione unico svizzero (CHRN).[^99]
+<sup>4</sup> Swissmedic verifica le indicazioni notificate dagli operatori economici e attribuisce loro un numero di registrazione unico svizzero (CHRN).[^98]
 
-<sup>5</sup> Chi immette in commercio per la prima volta sistemi e kit procedurali secondo l’articolo 11 registra presso Swissmedic entro tre mesi dall’immissione in commercio del sistema o del kit procedurale il proprio nome e l’indirizzo al quale può essere contattato. Se è richiesto un mandatario secondo l’articolo 51 capoverso 5, anche il nome e l’indirizzo di quest’ultimo devono essere registrati presso Swissmedic.
+<sup>5</sup> Chi immette in commercio per la prima volta sistemi e kit procedurali secondo l’articolo 11 registra presso Swissmedic prima dell’immissione in commercio del sistema o del kit procedurale il proprio nome e l’indirizzo al quale può essere contattato. Se è richiesto un mandatario secondo l’articolo 51 capoverso 5, anche il nome e l’indirizzo di quest’ultimo devono essere registrati presso Swissmedic.[^99]
 
 # Capitolo 7: Sorveglianza sui dispositivi
 
@@ -1327,24 +1327,26 @@ I prodotti che rientrano nel gruppo di prodotti di cui all’allegato 1 e per i 
 
 <sup>4</sup> ...[^165]
 
-###### Art. 108[^166] Notifica di dispositivi, sistemi e kit procedurali
+###### Art. 108[^166] Notifica e registrazione di dispositivi, sistemi e kit procedurali[^167]
 
 <sup>1</sup>
 
 Fino all’entrata in vigore dell’articolo 17 capoverso 5, alle persone con sede in Svizzera rimangono applicabili i seguenti obblighi di notifica:
 
-- a. ai fabbricanti nonché alle persone che assemblano sistemi o kit procedurali secondo l’articolo 22 paragrafi 1 e 3 UE-MDR[^167]: gli obblighi di notifica di cui all’articolo 6 capoversi 1 e 4 dell’ordinanza del 17 ottobre 2001[^168] relativa ai dispositivi medici;
+- a. ai fabbricanti nonché alle persone che assemblano sistemi o kit procedurali secondo l’articolo 22 paragrafi 1 e 3 UE-MDR[^168]: gli obblighi di notifica di cui all’articolo 6 capoversi 1 e 4 dell’ordinanza del 17 ottobre 2001[^169] relativa ai dispositivi medici;
 - b. alle persone che immettono in commercio dispositivi medici di cui all’articolo 2 capoverso 1 dell’ordinanza del 17 ottobre 2001 relativa ai dispositivi medici: gli obblighi di notifica di cui all’articolo 6 capoversi 3 e 4 dell’ordinanza del 17 ottobre 2001 relativa ai dispositivi medici.
 
-<sup>2</sup> ...[^169]
+<sup>2</sup> La registrazione presso Swissmedic ai sensi dell’articolo 17 capoverso 5 per i dispositivi, i sistemi e i kit procedurali immessi in commercio dal 1° luglio 2026 deve essere effettuata entro il 31 dicembre 2026.[^170]
 
-###### Art. 109[^170]
+<sup>3</sup> La registrazione presso Swissmedic ai sensi dell’articolo 17 capoverso 5 per i dispositivi immessi in commercio dal 26 novembre 2017 secondo l’articolo 22*a*dell’ordinanza del 17 ottobre 2001[^171] relativa ai dispositivi medici nonché per i dispositivi, i sistemi e i kit procedurali immessi in commercio dal 26 maggio 2021 deve essere effettuata immediatamente se per gli stessi il fabbricante, il mandatario oppure la persona che combina il sistema o il kit procedurale ai sensi dell’articolo 22 paragrafi 1 e 3 UE-MDR deve notificare un incidente grave secondo l’articolo 66 capoverso 1 lettera a, un’azione correttiva di sicurezza secondo l’articolo 66 capoverso 1 lettera b o presentare un rapporto sulle tendenze secondo l’articolo 66 capoverso 2.[^172]
+
+###### Art. 109[^173]
 
 ###### Art. 110 Entrata in vigore
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 26 maggio 2021.
 
-<sup>2</sup> Gli articoli 17 capoverso 5 e 108 capoverso 2 entrano in vigore in un secondo tempo.[^171]
+<sup>2</sup> ...[^174]
 
 Allegato 1
 
@@ -1365,7 +1367,7 @@ Allegato 2
 
 # Equivalenze terminologiche
 
-Le espressioni qui appresso dell’UE-MDR[^172] hanno nella presente ordinanza gli equivalenti seguenti:
+Le espressioni qui appresso dell’UE-MDR[^175] hanno nella presente ordinanza gli equivalenti seguenti:
 
 | Unione europea | Svizzera |
 |---|---|
@@ -1433,7 +1435,7 @@ Allegato 3
 
 ## 1 Diritto UE
 
-Se nella presente ordinanza si rimanda a disposizioni dell’UE-MDR[^173] che, a loro volta, rimandano alle seguenti normative UE, valgono le seguenti versioni:
+Se nella presente ordinanza si rimanda a disposizioni dell’UE-MDR[^176] che, a loro volta, rimandano alle seguenti normative UE, valgono le seguenti versioni:
 
 - 1. 1 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2021/1962, GU L 400 del 12.11.2021, pag. 16.
 - 1.2 Regolamento (UE) n. 207/2012 della Commissione, del 9 marzo 2012, relativo alle istruzioni per l’uso elettroniche dei dispositivi medici (GU L 72 del 10.3.2012, pag. 28);
@@ -1441,7 +1443,7 @@ Se nella presente ordinanza si rimanda a disposizioni dell’UE-MDR[^173] che, a
 
 ## 2 Diritto Svizzero
 
-Se la presente ordinanza rimanda a disposizioni dell’UE-MDR[^174] che, a loro volta, rimandano alle seguenti normative UE, in luogo di tali normative si applica il seguente diritto svizzero:
+Se la presente ordinanza rimanda a disposizioni dell’UE-MDR[^177] che, a loro volta, rimandano alle seguenti normative UE, in luogo di tali normative si applica il seguente diritto svizzero:
 
 | Diritto UE | Diritto svizzero |
 |---|---|
@@ -1449,21 +1451,21 @@ Se la presente ordinanza rimanda a disposizioni dell’UE-MDR[^174] che, a loro 
 | 2. Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.4.2004, pag. 1 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici |
 | 3. Regolamento (CE) n. 1394/2007 del Parlamento europeo e del Consiglio, del 13 novembre 2007, sui medicinali per terapie avanzate recante modifica della direttiva 2001/83/CE e del regolamento (CE) n. 726/2004, GU L 324 del 10.12.2007, pag. 121 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici |
 | 4. Regolamento (UE) 2017/746 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medico-diagnostici in vitro e che abroga la direttiva 98/79/CE e la decisione 2010/227/UE della Commissione, GU L 117 del 5.5.2017, pag. 176 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici |
-| 5. Direttiva 85/374/CEE del Consiglio del 25 luglio 1985 relativa al ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati Membri in materia di responsabilità per danno da prodotti difettosi, GU L 210 del 7.8.1985, pag. 29 | [tab]Legge federale del 18 giugno 1993[^175] sulla responsabilità per danno da prodotti |
-| 6. Direttiva 2014/30/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica (rifusione), GU L 96 del 29.3.2014, pag. 79 | [tab]Ordinanza del 25 novembre 2015[^176] sulla compatibilità elettromagnetica |
-| 7. Direttiva 2006/42/CE del Parlamento europeo e del Consiglio, del 17 maggio 2006, relativa alle macchine e che modifica la direttiva 95/16/CE (rifusione), GU L 157 del 9.6.2006, pag. 24 | [tab]Ordinanza del 2 aprile 2008[^177] sulle macchine |
-| 8. Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio del 30 novembre 2009, sui prodotti cosmetici, GU L 324 del 22.12.2009, pag. 59 | [tab]Ordinanza del DFI del 16 dicembre 2016[^178] sui cosmetici |
-| 9. Direttiva 2004/23/CE del Parlamento europeo e del Consiglio, del 31 marzo 2004, sulla definizione di norme di qualità e di sicurezza per la donazione, l’approvvigionamento, il controllo, la lavorazione, la conservazione, lo stoccaggio e la distribuzione di tessuti e cellule umani, GU L 102 del 7.4.2004, pag. 48 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici e legge dell’8 ottobre 2004[^179] sui trapianti |
+| 5. Direttiva 85/374/CEE del Consiglio del 25 luglio 1985 relativa al ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati Membri in materia di responsabilità per danno da prodotti difettosi, GU L 210 del 7.8.1985, pag. 29 | [tab]Legge federale del 18 giugno 1993[^178] sulla responsabilità per danno da prodotti |
+| 6. Direttiva 2014/30/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica (rifusione), GU L 96 del 29.3.2014, pag. 79 | [tab]Ordinanza del 25 novembre 2015[^179] sulla compatibilità elettromagnetica |
+| 7. Direttiva 2006/42/CE del Parlamento europeo e del Consiglio, del 17 maggio 2006, relativa alle macchine e che modifica la direttiva 95/16/CE (rifusione), GU L 157 del 9.6.2006, pag. 24 | [tab]Ordinanza del 2 aprile 2008[^180] sulle macchine |
+| 8. Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio del 30 novembre 2009, sui prodotti cosmetici, GU L 324 del 22.12.2009, pag. 59 | [tab]Ordinanza del DFI del 16 dicembre 2016[^181] sui cosmetici |
+| 9. Direttiva 2004/23/CE del Parlamento europeo e del Consiglio, del 31 marzo 2004, sulla definizione di norme di qualità e di sicurezza per la donazione, l’approvvigionamento, il controllo, la lavorazione, la conservazione, lo stoccaggio e la distribuzione di tessuti e cellule umani, GU L 102 del 7.4.2004, pag. 48 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici e legge dell’8 ottobre 2004[^182] sui trapianti |
 | 10. Direttiva 2002/98/CE del Parlamento europeo e del Consiglio, del 27 gennaio 2003, che stabilisce norme di qualità e di sicurezza per la raccolta, il controllo, la lavorazione, la conservazione e la distribuzione del sangue umano e dei suoi componenti e che modifica la direttiva 2001/83/CE, GU L 33 dell’8.2.2003, pag. 30 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici e legge dell’8 ottobre 2004 sui trapianti |
-| 11. Regolamento (CE) n. 178/2002 del Parlamento europeo e del Consiglio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali della legislazione alimentare, istituisce l’Autorità europea per la sicurezza alimentare e fissa procedure nel campo della sicurezza alimentare, GU L 31 del 1.2.2002, pag. 1 | [tab]Legge del 20 giugno 2014[^180] sulle derrate alimentari |
-| 12. Regolamento (UE) n. 1025/2012 del Parlamento europeo e del Consiglio, del 25 ottobre 2012, sulla normazione europea, che modifica le direttive 89/686/CEE e 93/15/CEE del Consiglio nonché le direttive 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE e 2009/105/CE del Parlamento europeo e del Consiglio e che abroga la decisione 87/95/CEE del Consiglio e la decisione n. 1673/2006/CE del Parlamento europeo e del Consiglio, GU L 316 del 14.11.2012, pag. 12 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici e legge federale del 6 ottobre 1995[^181] sugli ostacoli tecnici al commercio |
-| 13. Regolamento (CE) n. 45/2001 del Parlamento europeo e del Consiglio, del 18 dicembre 2000, concernente la tutela delle persone fisiche in relazione al trattamento dei dati personali da parte delle istituzioni e degli organismi comunitari, nonché la libera circolazione di tali dati, GU L 8 del 12.1.2001, pag. 1 | [tab]Legge federale del 25 settembre 2020[^182] sulla protezione dei dati |
-| 14. Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93, GU L 218 del 13.8.2008, pag. 30 | [tab]Legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio e legge federale del 12 giugno 2009[^183] sulla sicurezza dei prodotti |
-| 15. Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1 | [tab]Legge del 15 dicembre 2000[^184] sui prodotti chimici |
-| 16. Regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, del 22 maggio 2012, relativo alla messa a disposizione sul mercato e all’uso dei biocidi, GU L 167 del 27.6.2012, pag. 1 | [tab]Ordinanza del 18 maggio 2005[^185] sui biocidi |
-| 17. Direttiva 80/181/CEE del Consiglio, del 20 dicembre 1979, per il ravvicinamento delle legislazioni degli Stati Membri relative alle unità di misura che abroga la direttiva 71/354/CEE, GU L 39 del 15.2.1980, pag. 40 | [tab]Legge federale del 17 giugno 2011[^186] sulla metrologia |
-| 18. Direttiva 2013/59/Euratom del Consiglio, del 5 dicembre 2013, che stabilisce norme fondamentali di sicurezza relative alla protezione contro i pericoli derivanti dall’esposizione alle radiazioni ionizzanti, e che abroga le direttive 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom e 2003/122/Euratom, GU L 13 del 17.1.2014, pag. 1 | [tab]Legge federale del 22 marzo 1991[^187] sulla radioprotezione |
-| 19. Direttiva 2004/10/CE del Parlamento europeo e del Consiglio, dell’11 febbraio 2004, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative all’applicazione dei principi di buona pratica di laboratorio e al controllo della loro applicazione per le prove sulle sostanze chimiche, GU L 50 del 20.2.2004, pag. 44 | [tab]Ordinanza del 18 maggio 2005[^188] <br>sulla buona prassi di laboratorio |
+| 11. Regolamento (CE) n. 178/2002 del Parlamento europeo e del Consiglio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali della legislazione alimentare, istituisce l’Autorità europea per la sicurezza alimentare e fissa procedure nel campo della sicurezza alimentare, GU L 31 del 1.2.2002, pag. 1 | [tab]Legge del 20 giugno 2014[^183] sulle derrate alimentari |
+| 12. Regolamento (UE) n. 1025/2012 del Parlamento europeo e del Consiglio, del 25 ottobre 2012, sulla normazione europea, che modifica le direttive 89/686/CEE e 93/15/CEE del Consiglio nonché le direttive 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE e 2009/105/CE del Parlamento europeo e del Consiglio e che abroga la decisione 87/95/CEE del Consiglio e la decisione n. 1673/2006/CE del Parlamento europeo e del Consiglio, GU L 316 del 14.11.2012, pag. 12 | [tab]Legge del 15 dicembre 2000 sugli agenti terapeutici e legge federale del 6 ottobre 1995[^184] sugli ostacoli tecnici al commercio |
+| 13. Regolamento (CE) n. 45/2001 del Parlamento europeo e del Consiglio, del 18 dicembre 2000, concernente la tutela delle persone fisiche in relazione al trattamento dei dati personali da parte delle istituzioni e degli organismi comunitari, nonché la libera circolazione di tali dati, GU L 8 del 12.1.2001, pag. 1 | [tab]Legge federale del 25 settembre 2020[^185] sulla protezione dei dati |
+| 14. Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93, GU L 218 del 13.8.2008, pag. 30 | [tab]Legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio e legge federale del 12 giugno 2009[^186] sulla sicurezza dei prodotti |
+| 15. Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1 | [tab]Legge del 15 dicembre 2000[^187] sui prodotti chimici |
+| 16. Regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, del 22 maggio 2012, relativo alla messa a disposizione sul mercato e all’uso dei biocidi, GU L 167 del 27.6.2012, pag. 1 | [tab]Ordinanza del 18 maggio 2005[^188] sui biocidi |
+| 17. Direttiva 80/181/CEE del Consiglio, del 20 dicembre 1979, per il ravvicinamento delle legislazioni degli Stati Membri relative alle unità di misura che abroga la direttiva 71/354/CEE, GU L 39 del 15.2.1980, pag. 40 | [tab]Legge federale del 17 giugno 2011[^189] sulla metrologia |
+| 18. Direttiva 2013/59/Euratom del Consiglio, del 5 dicembre 2013, che stabilisce norme fondamentali di sicurezza relative alla protezione contro i pericoli derivanti dall’esposizione alle radiazioni ionizzanti, e che abroga le direttive 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom e 2003/122/Euratom, GU L 13 del 17.1.2014, pag. 1 | [tab]Legge federale del 22 marzo 1991[^190] sulla radioprotezione |
+| 19. Direttiva 2004/10/CE del Parlamento europeo e del Consiglio, dell’11 febbraio 2004, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative all’applicazione dei principi di buona pratica di laboratorio e al controllo della loro applicazione per le prove sulle sostanze chimiche, GU L 50 del 20.2.2004, pag. 44 | [tab]Ordinanza del 18 maggio 2005[^191] <br>sulla buona prassi di laboratorio |
 | 20. Direttiva 90/385/CEE del Consiglio, del 20 giugno 1990, per il ravvicinamento delle legislazioni degli Stati Membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17. | [tab]Ordinanza relativa ai dispositivi medici del 17 ottobre 2001 |
 | 21. Direttiva 93/42/CEE del Consiglio, del 14 giugno 1993, concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1. | [tab]Ordinanza relativa ai dispositivi medici del 17 ottobre 2001 |
 
@@ -1471,7 +1473,7 @@ Allegato 4
 
 (art. 4 cpv. 2, 17 cpv. 4, 19 cpv. 1 lett. c, 20 cpv. 1, 23, 25 cpv. 3, 29 cpv. 2, 45 cpv. 2, 46 cpv. 3, 47 cpv. 1 e 98 cpv. 2 lett. b)
 
-# Atti della Commissione europea direttamente applicabili secondo l’UE-MDR[^189]
+# Atti della Commissione europea direttamente applicabili secondo l’UE-MDR[^192]
 
 Nell’applicazione della presente ordinanza gli atti emanati sulla base delle disposizioni dell’UE-MDR sotto elencate sono direttamente applicabili in Svizzera nella rispettiva versione vincolante per gli Stati membri dell’UE:
 
@@ -1536,8 +1538,8 @@ I dispositivi a lunga permanenza possono essere utilizzati da infermieri diploma
 [^7]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^8]: Introdotta dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^9]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
-[^10]: Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
-[^11]: Regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medici, che modifica la direttiva 2001/83/CE, il regolamento (CE) n. 178/2002 e il regolamento (CE) n. 1223/2009 e che abroga le direttive 90/385/CEE e 93/42/CEE del Consiglio; GU L 117 del 5.5.2017, pag. 1; modificato da ultimo dal regolamento (UE) 2023/607, GU L 80 del 20.3.2023, pag. 24.
+[^10]: Nuovo testo giusta l’all. dell’O del 20 nov. 2024 (Obbligo di registrazione dei dispositivi), in vigore dal 1° lug. 2026 (RU 2024 742).
+[^11]: Regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medici, che modifica la direttiva 2001/83/CE, il regolamento (CE) n. 178/2002 e il regolamento (CE) n. 1223/2009 e che abroga le direttive 90/385/CEE e 93/42/CEE del Consiglio; GU L 117 del 5.5.2017, pag. 1; modificato da ultimo dal regolamento (UE) 2024/1860, GU L, 2024/1860, 9.7.2024.
 [^12]: Introdotta dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^13]: Cfr. allegato 4.
 [^14]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
@@ -1551,31 +1553,31 @@ I dispositivi a lunga permanenza possono essere utilizzati da infermieri diploma
 [^22]: Introdotto dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^23]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^24]: Abrogato dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, con effetto dal 26 mag. 2022 (RU 2022 291).
-[^25]: Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
-[^26]: Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^25]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^26]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
 [^27]: RS 819.14
 [^28]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f .
 [^29]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^30]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^31]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^32]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^33]: Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^33]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
 [^34]: RS 810.306
 [^35]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^36]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^37]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio; versione della GU L 218 del 13.8.2008, pag. 30.
 [^38]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
-[^39]: Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^39]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
 [^40]: Cfr. art. 4 cpv. 1 lett. f, nota a piè di pagina.
 [^41]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^42]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^43]: Cfr. nota a piè di pagina relativa all’art 4 cpv. 1 lett. f.
-[^44]: Acronimo di «Unique Device Identification».
-[^45]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^46]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^47]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^44]: Acronimo di «Unique Device I dentification».
+[^45]: Nuovo testo giusta la cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^46]: Nuovo testo giusta la cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^47]: Nuovo testo giusta la cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^48]: Cfr. allegato 4.
-[^49]: Non ancora in vigore (art. 110 cpv. 2).
+[^49]: Nuovo testo giusta l’all. dell’O del 20 nov. 2024 (Obbligo di registrazione dei dispositivi), in vigore dal 1° lug. 2026 (RU 2024 742).
 [^50]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^51]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^52]: Cfr. allegato 4.
@@ -1584,7 +1586,7 @@ I dispositivi a lunga permanenza possono essere utilizzati da infermieri diploma
 [^55]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^56]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^57]: Cfr. art. 4 cpv. 1 lett. f, nota a piè di pagina.
-[^58]: Introdotto dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro (RU 2022 291). Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^58]: Introdotto dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro (RU 2022 291). Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
 [^59]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^60]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^61]: Cfr. allegato 4.
@@ -1593,10 +1595,10 @@ I dispositivi a lunga permanenza possono essere utilizzati da infermieri diploma
 [^64]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^65]: Cfr. allegato 4.
 [^66]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
-[^67]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^68]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^67]: Introdotto dalla cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^68]: Nuovo testo giusta la cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^69]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^70]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^70]: Nuovo testo giusta la cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^71]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^72]: Cfr. allegato 4.
 [^73]: RS 812.212.1
@@ -1618,28 +1620,28 @@ I dispositivi a lunga permanenza possono essere utilizzati da infermieri diploma
 [^89]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^90]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^91]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^92]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^93]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^92]: Introdotto dalla cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^93]: Introdotto dalla cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^94]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^95]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^96]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^97]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^96]: Nuovo testo giusta la cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^97]: Nuovo testo giusta l’all. dell’O del 20 nov. 2024 (Obbligo di registrazione dei dispositivi), in vigore dal 1° lug. 2026 (RU 2024 742).
 [^98]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
-[^99]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
+[^99]: Nuovo testo giusta l’all. dell’O del 20 nov. 2024 (Obbligo di registrazione dei dispositivi), in vigore dal 1° lug. 2026 (RU 2024 742).
 [^100]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^101]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^102]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^103]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^104]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^104]: Nuovo testo giusta la cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^105]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^106]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
-[^107]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^107]: Nuovo testo giusta la cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^108]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^109]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^110]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^111]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^112]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^113]: Abrogato dal n. I dell’O del 19 mag. 2021, con effetto dal 26 mag. 2021 (RU 2021 281).
+[^111]: Nuovo testo giusta la cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^112]: Introdotto dalla cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^113]: Abrogato dalla cifra I dell’O del 19 mag. 2021, con effetto dal 26 mag. 2021 (RU 2021 281).
 [^114]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^115]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^116]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
@@ -1651,16 +1653,16 @@ I dispositivi a lunga permanenza possono essere utilizzati da infermieri diploma
 [^122]: Introdotto dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^123]: Introdotto dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^124]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^125]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^125]: Introdotto dalla cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^126]: Introdotto dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^127]: RS 235.11
-[^128]: Nuovo testo giusta l’all. 2 n. II 101 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^129]: Nuovo testo giusta l’all. 2 n. II 101 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^128]: Nuovo testo giusta l’all. 2 cifra II n. 101 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^129]: Nuovo testo giusta l’all. 2 cifra II n. 101 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^130]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^131]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^132]: Nuovo testo giusta l’all. 2 n. II 101 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^132]: Nuovo testo giusta l’all. 2 cifra II n. 101 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^133]: RS 235.1
-[^134]: Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^134]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
 [^135]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^136]: Regolamento (UE) n. 207/2012 della Commissione, del 9 marzo 2012, relativo alle istruzioni per l’uso elettroniche dei dispositivi medici; versione della GU L 72 del 10.03.2012, pag. 28.
 [^137]: Regolamento (UE) n. 722/2012 della Commissione, dell’8 agosto 2012 relativo ai requisiti particolari per quanto riguarda i requisiti di cui alle direttive 90/385/CEE e 93/42/CEE del Consiglio per i dispositivi medici impiantabili attivi e i dispositivi medici fabbricati con tessuti d’origine animale; versione della GU L 212 del 9.8.2012, pag. 3.
@@ -1668,51 +1670,54 @@ I dispositivi a lunga permanenza possono essere utilizzati da infermieri diploma
 [^139]: Introdotto dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^140]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
 [^141]: Cfr. allegato 4.
-[^142]: [RU 2001 3487;2004 4037 n. I 5 II cpv. 2; 2008 4377 all. 5 n. 2; 2010 1215, 2749 n. I 7; 2015 999; 2017 5935; 2019 999 art. 28 cpv. 2; 2020 2975]
+[^142]: [RU 2001 3487;2004 4037 cifra I n. 5 II cpv. 2; 2008 4377 all. 5 n. 2; 2010 1215, 2749 cifra I n. 7; 2015 999; 2017 5935; 2019 999 art. 28 cpv. 2; 2020 2975]
 [^143]: [RU 2006 3679]
-[^144]: Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^144]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
 [^145]: Cfr. art. 4 cpv. 1 lett. f, nota a piè di pagina.
-[^146]: Introdotto dal n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
-[^147]: Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^146]: Introdotto dalla cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^147]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
 [^148]: Cfr. art. 4 cpv. 1 lett. f, nota a piè di pagina.
 [^149]: Cfr. nota a piè di pagina relativa all’art. 99 n. 1.
 [^150]: Cfr. nota a piè di pagina relativa all’art. 99 n. 1.
-[^151]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^151]: Introdotto dalla cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^152]: Introdotto dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^153]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^154]: Introdotto dal n. I dell’O del 19 mag. 2021 (RU 2021 281). Abrogato dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, con effetto dal 26 mag. 2022 (RU 2022 291).
+[^154]: Introdotto dalla cifra I dell’O del 19 mag. 2021 (RU 2021 281). Abrogato dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, con effetto dal 26 mag. 2022 (RU 2022 291).
 [^155]: Abrogato dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, con effetto dal 26 mag. 2022 (RU 2022 291).
-[^156]: Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^156]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
 [^157]: Cfr. art. 4 cpv. 1 lett. f, nota a piè di pagina.
 [^158]: RS 810.306
 [^159]: Cfr. nota a piè di pagina relativa all’art. 99 n. 1.
 [^160]: Cfr. art. 4 cpv. 1 lett. f, nota a piè di pagina.
-[^161]: Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
-[^162]: Introdotto dal n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
-[^163]: Introdotto dal n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
-[^164]: Introdotto dal n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^161]: Nuovo testo giusta la cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^162]: Introdotto dalla cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^163]: Introdotto dalla cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^164]: Introdotto dalla cifra I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
 [^165]: Abrogato dall’all. 5 n. 1 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, con effetto dal 26 mag. 2022 (RU 2022 291).
-[^166]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^167]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^168]: Cfr. nota a piè di pagina relativa all’art. 99 n. 1.
-[^169]: Entra in vigore posteriormente (art. 110 cpv. 2).
-[^170]: Abrogato dal n. I dell’O del 19 mag. 2021, con effetto dal 26 mag. 2021 (RU 2021 281).
-[^171]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^172]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^173]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^174]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
-[^175]: RS 221.112.944
-[^176]: RS 734.5
-[^177]: RS 819.14
-[^178]: RS 817.023.31
-[^179]: RS 810.21
-[^180]: RS 817.0
-[^181]: RS 946.51
-[^182]: RS 235.1
-[^183]: RS 930.11
-[^184]: RS 813.1
-[^185]: RS 813.12
-[^186]: RS 941.20
-[^187]: RS 814.50
-[^188]: RS 813.112.1
-[^189]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^166]: Nuovo testo giusta la cifra I dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^167]: Nuovo testo giusta l’all. dell’O del 20 nov. 2024 (Obbligo di registrazione dei dispositivi), in vigore dal 1° lug. 2026 (RU 2024 742).
+[^168]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^169]: Cfr. nota a piè di pagina relativa all’art. 99 n. 1.
+[^170]: Nuovo testo giusta l’all. dell’O del 20 nov. 2024 (Obbligo di registrazione dei dispositivi), in vigore dal 1° lug. 2026 (RU 2024 742).
+[^171]: RU 2017 5935
+[^172]: Introdotto dall’all. dell’O del 20 nov. 2024 (Obbligo di registrazione dei dispositivi), in vigore dal 1° lug. 2026 (RU 2024 742).
+[^173]: Abrogato dalla cifra I dell’O del 19 mag. 2021, con effetto dal 26 mag. 2021 (RU 2021 281).
+[^174]: Abrogato dall’all. dell’O del 20 nov. 2024 (Obbligo di registrazione dei dispositivi), con effetto dal 1° lug. 2026 (RU 2024 742).
+[^175]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^176]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^177]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
+[^178]: RS 221.112.944
+[^179]: RS 734.5
+[^180]: RS 819.14
+[^181]: RS 817.023.31
+[^182]: RS 810.21
+[^183]: RS 817.0
+[^184]: RS 946.51
+[^185]: RS 235.1
+[^186]: RS 930.11
+[^187]: RS 813.1
+[^188]: RS 813.12
+[^189]: RS 941.20
+[^190]: RS 814.50
+[^191]: RS 813.112.1
+[^192]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. f.
