@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Verordnung vom 25. Februar 1998 über das Kriegsmaterial (Kriegsmaterialverordnung, KMV)"
 short: "KMV"
 lang: "de"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20250301/de/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20250301-de-xml-1.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20260701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Kriegsmaterial
 
 (Kriegsmaterialverordnung, KMV)
 
-vom 25. Februar 1998 (Stand am 1. März 2025)
+vom 25. Februar 1998 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -348,7 +348,7 @@ Gesuche, die zum Zeitpunkt des Inkrafttretens der Änderungen vom 19. September 
 
 ###### Art. 25 …
 
-<sup>1</sup> und <sup>2</sup> …[^74]
+<sup>1 und <sup>2</sup></sup> …[^74]
 
 <sup>3</sup> …[^75]
 
@@ -415,9 +415,9 @@ Anmerkung: <br>Die in dieser Liste als Anhang zur Kriegsmaterialverordnung aufge
 
 Anhang 2
 
-(Art. 6 und 7)
+(Art. 6 Abs. 2, 7 und 9*e* Abs. 2)
 
-# Liste der Länder, für die nach den Artikeln 6 und 7 KMV <br>keine Einzelbewilligungen erforderlich sind
+# Liste der Staaten, für die keine Einzelbewilligungen erforderlich sind
 
 Argentinien
 
@@ -425,9 +425,13 @@ Australien
 
 Belgien
 
+Bulgarien
+
 Dänemark
 
 Deutschland
+
+Estland
 
 Finnland
 
@@ -435,9 +439,9 @@ Frankreich
 
 Griechenland
 
-Grossbritannien
-
 Irland
+
+Island
 
 Italien
 
@@ -445,7 +449,15 @@ Japan
 
 Kanada
 
+Kroatien
+
+Lettland
+
+Litauen
+
 Luxemburg
+
+Malta
 
 Neuseeland
 
@@ -459,15 +471,25 @@ Polen
 
 Portugal
 
+Rumänien
+
 Schweden
+
+Slowakei
+
+Slowenien
 
 Spanien
 
-Tschechische Republik
+Tschechien
 
 Ungarn
 
-USA
+Vereinigte Staaten
+
+Vereinigtes Königreich
+
+Zypern
 
 Anhang 3
 
