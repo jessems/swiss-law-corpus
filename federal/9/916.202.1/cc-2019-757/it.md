@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/757"
 title: "Ordinanza dell'UFAG del 29 novembre 2019 concernente le misure fitosanitarie per l'agricoltura e l'ortoflorovivaismo esercitato a titolo professionale (OMF-UFAG)"
 short: "OMF-UFAG"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2019-757-20250701-it-xml-1.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2019-757-20260701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFAG<br>concernente le misure fitosanitarie per l’agricoltura
 
 (OMF-UFAG)
 
-del 29 novembre 2019 (Stato 1° luglio 2025)
+del 29 novembre 2019 (Stato 1° luglio 2026)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 
@@ -134,32 +134,15 @@ Allegato 2
 
 # Merci temporaneamente escluse dal divieto d’importazione, condizioni d’importazione e durata dell’esclusione dal divieto d’importazione
 
-## 1 Patate originarie dell’Egitto
+## 1 Tuberi di Solanum tuberosum L. originari dell’Egitto non destinati alla coltivazione
 
 ### 1.1 Esclusione temporanea dal divieto d’importazione
 
-L’importazione di tuberi di *Solanum tuberosum*L. (patate) originarie dell’Egitto è temporaneamente esclusa dal divieto d’importazione se le patate:
+I tuberi di *Solanum tuberosum* L. originari dell’Egitto non destinati alla coltivazione sono temporaneamente esclusi dal divieto d’importazione, purché siano soddisfatti i requisiti di cui agli articoli 1–8 e agli allegati I e II del regolamento di esecuzione (UE) 2025/1289[^13].
 
-- a. non sono destinate alla coltivazione;
-- b. provengono da zone iscritte nell’elenco delle zone indenni da organismi nocivi stilato dall’Egitto in conformità della norma internazionale per le misure fitosanitarie n. 4 dell’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) (ISPM n. 4)<sup>[^13]</sup> e riconosciute come tali dall’Unione europea ai sensi dell’articolo 1 paragrafo 2 della decisione di esecuzione 2011/787/UE<sup>[^14]</sup>;
-- c. oltre alle esigenze fissate nell’allegato 3 OSalV-DEFR-DATEC[^15] per i tuberi di *Solanum tuberosum* L., soddisfano i requisiti di cui ai numeri 1 e 2 dell’allegato della decisione di esecuzione 2011/787/UE.
+### 1.2 Riesame dell’esclusione dal divieto d’importazione
 
-### 1.2 Esclusione dalla lista delle zone indenni da organismi nocivi
-
-Se in occasione dei controlli eseguiti in Egitto prima dell’esportazione conformemente al numero 2.1 dell’allegato della decisione di esecuzione 2011/787/UE o dei controlli all’importazione di cui al numero 1.4 si riscontra un’infestazione da *Ralstonia solanacearum* (Smith) Yabuuchi *et al.*, per le patate provenienti dalla zona d’origine interessata si applica nuovamente un divieto d’importazione almeno fino a quando la zona in questione non sia considerata nuovamente indenne da organismi nocivi sulla scorta dei risultati delle ispezioni condotte dall’Egitto.
-
-### 1.3 Notifica di una partita
-
-La data prevista di arrivo di una partita di patate originarie dell’Egitto, la sua quantità e il luogo di ricarico della partita nell’UE devono essere notificati con almeno una settimana di anticipo al Servizio fitosanitario federale (SFF).
-
-### 1.4 Controllo all’importazione
-
-- 1.4.1 In occasione del controllo fitosanitario all’importazione prescritto dall’articolo 43 capoverso 1 OSalV le patate originarie dell’Egitto sono sottoposte a ispezioni conformemente ai numeri 4 e 5 dell’allegato della decisione di esecuzione 2011/787/UE.
-- 1.4.2 Le partite di patate per le quali dai documenti di accompagnamento di cui all’articolo 46 capoverso 2 OSalV risulta che sono state sottoposte a un controllo fitosanitario completo nell’UE possono essere importate in Svizzera senza controllo da parte del SFF.
-
-### 1.5 Durata dell’esclusione dal divieto d’importazione
-
-L’esclusione dal divieto d’importazione è riesaminata al più tardi il 31 dicembre 2026.
+L’esclusione dal divieto d’importazione è riesaminata al più tardi il 30 novembre 2029.
 
 Allegato 3
 
@@ -171,7 +154,7 @@ Allegato 3
 
 ### 1.1 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione di *Epitrix cucumeris* (Harris), *Epitrix papa* sp. n., *Epitrix subcrinita* (Lec.) ed *Epitrix tuberis* (Gentner) si applicano gli articoli 1–5 e gli allegati I e II della decisione di esecuzione 2012/270/UE[^16].
+Per prevenire l’introduzione e la diffusione di *Epitrix cucumeris* (Harris), *Epitrix papa* sp. n., *Epitrix subcrinita* (Lec.) ed *Epitrix tuberis* (Gentner) si applicano gli articoli 1–5 e gli allegati I e II della decisione di esecuzione 2012/270/UE[^14].
 
 ### 1.2 Disposizioni speciali
 
@@ -182,7 +165,7 @@ Per prevenire l’introduzione e la diffusione di *Epitrix cucumeris* (Harris), 
 
 ### 2.1 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione di specie di lumache del genere *Pomacea* (Perry) si applicano gli articoli 1–10 e l’allegato del regolamento di esecuzione (UE) 2024/2013[^17].
+Per prevenire l’introduzione e la diffusione di specie di lumache del genere *Pomacea* (Perry) si applicano gli articoli 1–10 e l’allegato del regolamento di esecuzione (UE) 2024/2013[^15].
 
 ### 2.2 Disposizioni speciali
 
@@ -195,7 +178,7 @@ Per prevenire l’introduzione e la diffusione di specie di lumache del genere *
 
 ### 3.1 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione del *Meloidogyne graminicola*(Golden & Birchfield) si applicano gli articoli 1–11 e gli allegati 1 e 3 del regolamento di esecuzione (UE) 2022/1372[^18].
+Per prevenire l’introduzione e la diffusione del *Meloidogyne graminicola*(Golden & Birchfield) si applicano gli articoli 1–11 e gli allegati 1 e 3 del regolamento di esecuzione (UE) 2022/1372[^16].
 
 ### 3.2 Disposizioni speciali
 
@@ -211,7 +194,7 @@ Per prevenire l’introduzione e la diffusione del *Meloidogyne graminicola*(Gol
 
 ### 4.1 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione di *Chloridea virescens, Homona magnanima*Dyakonov*, Resseliella citrifrugis* e *Spodoptera**ornithogalli* si applicano gli articoli 1 e 2 e l’allegato del regolamento di esecuzione (UE) 2022/1941[^19].
+Per prevenire l’introduzione e la diffusione di *Chloridea virescens, Homona magnanima*Dyakonov*, Resseliella citrifrugis* e *Spodoptera**ornithogalli* si applicano gli articoli 1 e 2 e l’allegato del regolamento di esecuzione (UE) 2022/1941[^17].
 
 ### 4.2 Disposizioni speciali
 
@@ -224,13 +207,13 @@ A condizione che si possa escludere la diffusione di *Chloridea virescens, Homon
 
 ### 5.1 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione del Tomato brown rugose fruit virus (ToBRFV) valgono i requisiti validi per il ToBRFV elencati nell’allegato IV, parti F e I, e nell’allegato V, parti E e H, del regolamento di esecuzione (UE) 2019/2072[^20].
+Per prevenire l’introduzione e la diffusione del Tomato brown rugose fruit virus (ToBRFV) valgono i requisiti validi per il ToBRFV elencati nell’allegato IV, parti F e I, e nell’allegato V, parti E e H, del regolamento di esecuzione (UE) 2019/2072[^18].
 
 Allegato 4
 
 (art. 4)
 
-# Misure speciali adottate in caso di rischio fitosanitario elevato per impedire l’introduzione e la diffusione di organismi da quarantena di cui all’allegato 1 OSalV‑DEFR‑DATEC<sup>[^21]</sup>
+# Misure speciali adottate in caso di rischio fitosanitario elevato per impedire l’introduzione e la diffusione di organismi da quarantena di cui all’allegato 1 OSalV‑DEFR‑DATEC<sup>[^19]</sup>
 
 ## 1 ...
 
@@ -238,7 +221,7 @@ Allegato 4
 
 ### 2.1 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione di *Xylella fastidiosa* (Wells et al.) si applicano gli articoli 1, 2 paragrafi 1–7 e 3–34 nonché gli allegati 1–4 del regolamento di esecuzione (UE) 2020/1201[^22].
+Per prevenire l’introduzione e la diffusione di *Xylella fastidiosa* (Wells *et al.*) si applicano gli articoli 1, 2 paragrafi 1–7 e 3–34 nonché gli allegati 1–4 del regolamento di esecuzione (UE) 2020/1201[^20].
 
 ### 2.2 Disposizioni speciali
 
@@ -257,7 +240,7 @@ Per prevenire l’introduzione e la diffusione di *Xylella fastidiosa* (Wells et
 
 ### 3.1 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione di Phyllosticta citricarpa (McAlpine) Van der Aa si applicano gli articoli 1–4, 5 paragrafo 2 6, 8, 9 e 11 nonché gli allegati I–IV del regolamento di esecuzione (UE) 2022/632[^23].
+Per prevenire l’introduzione e la diffusione di *Phyllosticta citricarpa* (McAlpine) Van der Aa si applicano gli articoli 1–4, 5 paragrafo 2, 6, 8, 9 e 11 nonché gli allegati I–V del regolamento di esecuzione (UE) 2022/632[^21].
 
 ### 3.2 Disposizioni speciali
 
@@ -268,7 +251,7 @@ Per prevenire l’introduzione e la diffusione di Phyllosticta citricarpa (McAlp
 
 ### 4.1 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione di *Spodoptera frugiperda* (Smith) si applicano gli articoli 1–12 nonché gli allegati 1 e 2 del regolamento di esecuzione (UE) 2023/1134[^24].
+Per prevenire l’introduzione e la diffusione di *Spodoptera frugiperda* (Smith) si applicano gli articoli 1–12 nonché gli allegati 1 e 2 del regolamento di esecuzione (UE) 2023/1134[^22].
 
 ### 4.2 Disposizioni speciali
 
@@ -283,7 +266,7 @@ Per prevenire l’introduzione e la diffusione di *Spodoptera frugiperda* (Smith
 
 ### 5.1 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione di Aromia bungii (Faldermann) si applicano gli articoli 1–13 della decisione di esecuzione (UE) 2018/1503[^25].
+Per prevenire l’introduzione e la diffusione di Aromia bungii (Faldermann) si applicano gli articoli 1–13 della decisione di esecuzione (UE) 2018/1503[^23].
 
 ### 5.2 Disposizioni speciali
 
@@ -297,7 +280,7 @@ Per prevenire l’introduzione e la diffusione di Aromia bungii (Faldermann) si 
 
 ### 6.1 Misure per l’eradicazione e la prevenzione della diffusione
 
-Per l’eradicazione e la prevenzione della diffusione di *Clavibacter sepedonicus* (Spieckermann & Kotthoff 1914) Nouioui et al. 2018 si applicano gli articoli 1–8 nonché gli allegati I–V del regolamento di esecuzione (UE) 2022/1194[^26].
+Per l’eradicazione e la prevenzione della diffusione di *Clavibacter sepedonicus* (Spieckermann & Kotthoff 1914) Nouioui et al. 2018 si applicano gli articoli 1–8 nonché gli allegati I–V del regolamento di esecuzione (UE) 2022/1194[^24].
 
 ### 6.2 Disposizioni speciali
 
@@ -310,7 +293,7 @@ Per l’eradicazione e la prevenzione della diffusione di *Clavibacter sepedonic
 
 ### 7.1 Misure per l’eradicazione e la prevenzione della diffusione
 
-Per l’eradicazione e la prevenzione della diffusione di *Globodera pallida* (Stone) Behrens e *Globodera rostochiensis* (Wollenweber) Behrens si applicano gli articoli 1–12 nonché gli allegati I–V del regolamento di esecuzione (UE) 2022/1192[^27].
+Per l’eradicazione e la prevenzione della diffusione di *Globodera pallida* (Stone) Behrens e *Globodera rostochiensis* (Wollenweber) Behrens si applicano gli articoli 1–12 nonché gli allegati I–V del regolamento di esecuzione (UE) 2022/1192[^25].
 
 ### 7.2 Disposizioni speciali
 
@@ -326,7 +309,7 @@ Per l’eradicazione e la prevenzione della diffusione di *Globodera pallida* (S
 
 ### 8.1 Misure per l’eradicazione e la prevenzione della diffusione
 
-Per l’eradicazione e la prevenzione della diffusione di *Ralstonia solanacearum* (Smith 1896) Yabuuchi et al. 1996 emend. Safni et al. 2014si applicano gli articoli 1–7 nonché gli allegati I–VI del regolamento di esecuzione (UE) 2022/1193[^28].
+Per l’eradicazione e la prevenzione della diffusione di *Ralstonia solanacearum* (Smith 1896) Yabuuchi et al. 1996 emend. Safni et al. 2014si applicano gli articoli 1–7 nonché gli allegati I–VI del regolamento di esecuzione (UE) 2022/1193[^26].
 
 ### 8.2 Disposizioni speciali
 
@@ -338,7 +321,7 @@ Per l’eradicazione e la prevenzione della diffusione di *Ralstonia solanacearu
 
 ### 9.1 Misure per l’eradicazione e la prevenzione della diffusione
 
-Per l’eradicazione e la prevenzione della diffusione di *Synchytrium endobioticum*(Schilbersky) Percival si applicano gli articoli 1–9 nonché gli allegati I–IV del regolamento di esecuzione (UE) 2022/1195[^29].
+Per l’eradicazione e la prevenzione della diffusione di *Synchytrium endobioticum*(Schilbersky) Percival si applicano gli articoli 1–9 nonché gli allegati I–IV del regolamento di esecuzione (UE) 2022/1195[^27].
 
 ### 9.2 Disposizioni speciali
 
@@ -346,24 +329,121 @@ Per l’eradicazione e la prevenzione della diffusione di *Synchytrium endobioti
 - 9.2.2 La revoca delle aree delimitate di cui all’articolo 5 del regolamento di esecuzione (UE) 2022/1195 va attuata in collaborazione con il SFF.
 - 9.2.3 Per le relazioni secondo gli articoli 3 paragrafo 3 e 8 paragrafo 3 del regolamento di esecuzione (UE) 2022/1195 si applicano le prescrizioni e i termini stabiliti dal SFF. Quest’ultimo comunica le prescrizioni e i termini ai Cantoni in forma adeguata.
 
+## 10 Popillia japonica Newman
+
+### 10.1 Misure per l’eradicazione e la prevenzione della diffusione
+
+- 10.1.1 Rilevamenti all’interno e all’esterno di aree delimitate
+
+<sup>1</sup> Il servizio cantonale competente effettua rilevamenti annuali basati sul rischio relativi alla presenza di *Popillia japonica* Newman conformemente al mandato di sorveglianza del territorio del SFF.
+
+<sup>2</sup> Per il resoconto sui rilevamenti effettuati a cadenza annuale si applicano le prescrizioni e i termini stabiliti dal SFF.
+
+- 10.1.2 Definizione di aree delimitate
+
+<sup>1</sup> Qualora la presenza di *Popillia japonica* Newman sia ufficialmente confermata, il servizio cantonale competente determina quanto prima l’entità dell’infestazione mediante l’utilizzo di trappole con esche per *Popillia japonica* Newman e definisce immediatamente un’area delimitata ai fini dell’eradicazione dell’organismo nocivo.
+
+<sup>2</sup> L’area delimitata è costituita da:
+
+- a. una zona infestata, comprendente la zona in cui è stata ufficialmente confermata la presenza di *Popillia japonica* Newman, circondata da un’area larga almeno 1 km;
+- b. una zona cuscinetto larga almeno 5 km oltre i confini della zona infetta.
+
+<sup>3</sup> Nella definizione dell’area delimitata, il servizio cantonale competente tiene conto dei principi scientifici, della biologia di *Popillia japonica* Newman, dell’entità dell’infestazione, della particolare distribuzione delle piante ospiti nell’area interessata, della topografia e delle prove dell’insediamento di *Popillia japonica* Newman.
+
+<sup>4</sup> Può derogare alle disposizioni di cui al capoverso 2 sulla base dei criteri di cui al capoverso 3 e d’intesa con l’UFAG.
+
+<sup>5</sup> Con il sostegno del SFF, sensibilizza la popolazione all’interno delle aree delimitate in merito alla minaccia rappresentata da *Popillia japonica*Newman e la informa sulle misure adottate ai fini dell’eradicazione di *Popillia japonica*Newman e della prevenzione della sua ulteriore diffusione al di fuori di tali aree. I servizi cantonali competenti e il SFF assicurano che la popolazione e le aziende siano informate in merito alla definizione delle aree delimitate e alle misure adottate.
+
+- 10.1.3 Deroga all’obbligo di definire aree delimitate
+
+Il servizio cantonale competente può, d’intesa con l’UFAG, non definire un’area delimitata se sono soddisfatte le condizioni seguenti:
+
+- a. vi sono prove del fatto che *Popillia japonica*Newman non si è moltiplicata;
+- b.
+  vi sono prove del fatto che:
+  - 1. *Popillia japonica*Newman è stata introdotta nell’area con i vegetali su cui è stata trovata e che questi vegetali erano infestati prima di essere introdotti nell’area in questione, oppure
+  - 2. si tratta di un ritrovamento isolato, che presumibilmente non porterà a un insediamento.
+- 10.1.4 Revoca della delimitazione
+
+Il servizio cantonale competente può revocare la delimitazione se, sulla base dei rilevamenti di cui al numero 10.1.1, la presenza di *Popillia japonica* Newman non è stata rilevata nell’area delimitata per almeno tre anni consecutivi.
+
+- 10.1.5 Misure per l’eradicazione e la prevenzione della diffusione
+
+<sup>1</sup> Nelle zone infestate il servizio cantonale competente adotta le seguenti misure di eradicazione:
+
+- a.
+  contro gli adulti di *Popillia japonica* Newman: tutte le misure opportune ed efficaci per l’area al fine di raggiungere l’obiettivo, ma almeno una delle seguenti misure:
+  - 1. cattura di massa con trappole ed esche,
+  - 2. strategia di attrazione e abbattimento,
+  - 3. trattamento dei vegetali con un insetticida,
+  - 4. controllo biologico;
+- b.
+  contro le larve di *Popillia japonica*Newman: tutte le misure opportune ed efficaci per l’area al fine di raggiungere l’obiettivo, ma almeno due delle seguenti misure:
+  - 1. trattamenti adeguati del suolo in cui sono presenti larve di*Popillia japonica* Newman,
+  - 2. controllo biologico, ad esempio con nematodi entomopatogeni,
+  - 3. divieto di irrigazione di aree verdi nel periodo in cui gli adulti di *Popillia japonica* Newman escono dal suolo e nel periodo di volo dal 1° giugno al 30 settembre,
+  - 4. lavorazione meccanica del suolo mediante fresatura per distruggere le larve nei periodi opportuni dell’anno.
+
+<sup>2</sup> Nelle zone infestate adotta le seguenti misure ai fini della prevenzione della diffusione:
+
+- a.
+  degli adulti di *Popillia japonica* Newman dal 1° giugno al 30 settembre: divieto di trasportare fuori dalla zona infestata la vegetazione tagliata non trattata ricavata dalla manutenzione del verde, ad eccezione di:
+  - 1. materiale vegetale trasportato in veicoli chiusi o in un altro modo a prova di insetto e stoccato e trasformato in un impianto chiuso al di fuori della zona infestata,
+  - 2.
+    materiale vegetale che prima del trasporto dalla zona infestata:
+    - – viene triturato a una dimensione di al massimo 5 centimetri, oppure
+    - – è stato sottoposto a una misura fitosanitaria comparabile a quella della triturazione e il suo trattamento è stato autorizzato dal servizio cantonale competente d’intesa con il SFF;
+- b.
+  delle larve di *Popillia japonica*Newman:
+  - 1.
+    divieto di trasportare lo strato superficiale del suolo fino a una profondità di 30 centimetri al di fuori della zona infestata; il servizio cantonale competente può concedere deroghe, purché sia garantito che:
+    - – lo stoccaggio del suolo avvenga sotto la sua supervisione in modo da escludere qualsiasi diffusione di *Popillia japonica* Newman, ad esempio coprendolo per impedire ai coleotteri di fuggire, e durante il trasporto vengano adottate tutte le misure necessarie per evitare la diffusione di *Popillia japonica* Newman, oppure
+    - – il suolo sia stato trattato in modo da uccidere con certezza uova, larve e pupe,
+  - 2. divieto di trasportare materiale di compostaggio al di fuori della zona infestata, a meno che tale materiale non provenga da impianti dotati di box di fermentazione a temperatura controllata e di installazioni per la setacciatura del compost finito.
+
+<sup>3</sup> Sono vietati il trasporto e la commercializzazione al di fuori della zona infestata di tappeti erbosi prodotti all’interno di quest’ultima.
+
+<sup>4</sup> Il trasporto e la commercializzazione di graminacee ornamentali (*Poaceae*) con radici in terriccio o in un substrato di coltivazione costituito da sostanze organiche solide sono consentiti solo se le graminacee ornamentali sono state prodotte e stoccate esclusivamente in strutture a prova di insetto (rete anti-insetti con dimensione delle maglie di al massimo 5 mm). È esclusa la sottofamiglia *Bambusoideae*; per questa si applicano le condizioni di cui al capoverso 5.
+
+<sup>5</sup> Il trasporto e la commercializzazione di tutti gli altri vegetali con radici in terriccio o in un substrato di coltivazione costituito da sostanze organiche solide, ad eccezione delle piante acquatiche e delle piante in coltura tissutale, sono consentiti solo se è soddisfatta una delle seguenti condizioni:
+
+- a. la produzione e lo stoccaggio provvisorio dei vegetali avvengono in un’infrastruttura a prova di insetto (finestre e porte con rete anti-insetti con dimensione delle maglie di al massimo 5 mm);
+- b. le radici vengono lavate e il terriccio o il substrato di coltivazione viene rimosso completamente;
+- c. dal 1° giugno al 30 settembre i vasi con vegetali sono mantenuti privi di malerbe; i vasi sono posizionati su una superficie sigillata, impenetrabile per le larve dell’organismo nocivo e per le radici, oppure su tavoli da lavoro rialzati dal suolo;
+- d. i vegetali in pieno campo sono coltivati in modo che tra il 1° giugno e il 30 settembre il suolo sopra le zolle di terriccio dei vegetali sia mantenuto privo di malerbe.
+
+<sup>6</sup> L’assenza di malerbe nel terriccio o nel substrato di coltivazione di cui al capoverso 5 deve essere garantita dal 1° giugno al 30 settembre anche in caso di stoccaggio temporaneo dei vegetali, purché questi si trovino nella zona infetta.
+
+<sup>7</sup> Le misure di cui al capoverso 5 si applicano solo se il trasporto o la commercializzazione dei vegetali è previsto nei prossimi due anni.
+
+<sup>8</sup> Se l’azienda, in virtù dell’articolo 76 o 89 OSalV, è omologata al rilascio di passaporti fitosanitari e si trova nella zona infestata, il suolo è anche sottoposto una volta all’anno a un controllo ufficiale fino a una profondità di 30 centimetri per constatare l’eventuale presenza di *Popillia japonica*Newman.
+
+<sup>9</sup> Il servizio cantonale competente assicura che la vegetazione tagliata non trattata ricavata dalla manutenzione del verde venga trasportata fuori dalla zona cuscinetto solo se è stata trattata in modo da escludere la diffusione di *Popillia japonica* Newman.
+
+<sup>10</sup> Il servizio cantonale competente può, d’intesa con l’UFAG, derogare alle misure o ai divieti di cui ai capoversi 1–9, a condizione che adotti misure compensative conformi allo stato attuale delle conoscenze scientifiche.
+
+<sup>11</sup> Se le aziende di cui all’articolo 76 OSalV sono interessate dalle misure di cui ai capoversi 1–3, la competenza per l’attuazione delle misure spetta al SFF. È fatto salvo l’articolo 13 capoverso 4 lettere a e b OSalV.
+
+<sup>12</sup> Se un’area delimitata interessa più Cantoni o un Paese confinante, il servizio cantonale competente dispone le misure di cui ai capoversi 1–3 d’intesa con il SFF.
+
 Allegato 5
 
 (art. 5)
 
 # Merci per le quali si applica un divieto d’importazione preventivo da determinati Stati terzi a causa del rischio fitosanitario elevato
 
-- 1 Le merci per le quali si applica un divieto d’importazione preventivo a causa del rischio fitosanitario elevato sono elencate nell’allegato del regolamento di esecuzione (UE) 2018/2019[^30].
-- 2 Le merci escluse dal divieto di importazione ai sensi dell’allegato del regolamento di esecuzione (UE) 2018/2019 ed elencate nell’allegato del regolamento di esecuzione (UE) 2020/1213[^31] sono escluse dal divieto di importazione solo se sono state adottate le misure elencate nel regolamento di esecuzione (UE) 2020/1213.
+- 1 Le merci per le quali si applica un divieto d’importazione preventivo a causa del rischio fitosanitario elevato sono elencate nell’allegato del regolamento di esecuzione (UE) 2018/2019[^28].
+- 2 Le merci escluse dal divieto d’importazione ai sensi dell’allegato del regolamento di esecuzione (UE) 2018/2019 ed elencate nell’allegato del regolamento di esecuzione (UE) 2020/1213[^29] sono escluse dal divieto di importazione solo se sono state adottate le misure elencate nel regolamento di esecuzione (UE) 2020/1213.
 
 Allegato 6
 
 (art. 5*a*)
 
-# Misure adottate da Paesi terzi che garantiscono lo stesso livello di protezione fitosanitaria previsto dal rispetto delle condizioni stabilite nell’allegato 7 dell’OSalV-DEFR-DATEC<sup>[^32]</sup>
+# Misure adottate da Paesi terzi che garantiscono lo stesso livello di protezione fitosanitaria previsto dal rispetto delle condizioni stabilite nell’allegato 7 dell’OSalV-DEFR-DATEC<sup>[^30]</sup>
 
 ## 1 Misure relative ai frutti di Citrus sinensis Pers. originari di Israele, in considerazione dei rischi derivanti dalla Thaumatotibia leucotreta
 
-Le misure adottate da Israele relative ai frutti di *Citrus sinensis* Pers. conformemente all’allegato del regolamento di esecuzione (UE) 2022/1659[^33] sono considerate equivalenti al rispetto delle condizioni supplementari che i frutti devono soddisfare per l’importazione conformemente all’allegato 7 n. 62.1 lettera d OSalV-DEFR-DATEC.
+Le misure adottate da Israele relative ai frutti di *Citrus sinensis* Pers. conformemente all’allegato del regolamento di esecuzione (UE) 2022/1659[^31] sono considerate equivalenti al rispetto delle condizioni supplementari che i frutti devono soddisfare per l’importazione conformemente all’allegato 7 n. 62.1 lettera d OSalV-DEFR-DATEC.
 
 [^1]: RS 916.20
 [^2]: Nuovo testo giusta la cifra I dell’O dell’UFAG del 26 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 397).
@@ -377,24 +457,22 @@ Le misure adottate da Israele relative ai frutti di *Citrus sinensis* Pers. conf
 [^10]: RS 916.201
 [^11]: RS 0.916.20
 [^12]: RS 0.916.026.81
-[^13]: La norma ISPM n. 4 «Requirements for the establishment of pest free areas» (versione del 29.5.2017) può essere consultata gratuitamente su: www.ippc.int > Core Activities > Standard Setting > Adopted Standards
-[^14]: Decisione di esecuzione 2011/787/UE della Commissione, del 29 novembre 2011, che autorizza temporaneamente gli Stati membri a prendere misure urgenti contro la diffusione di Ralstonia solanacearum (Smith) Yabuuchi et al. nei confronti dell’Egitto, versione GU L 319 del 2.12.2011, pag. 112.
-[^15]: RS 916.201
-[^16]: Decisione di esecuzione 2012/270/UE della Commissione, del 16 maggio 2012, relativa alle misure d’emergenza per impedire l’introduzione e la diffusione nell’Unione di Epitrix cucumeris (Harris), Epitrix papa sp. n., Epitrix subcrinita (Lec.) ed Epitrix tuberis (Gentner), GU L 132 del 23.5.2012, pag. 18; modificata da ultimo dalla decisione di esecuzione 2018/5/UE della Commissione, de 3.1.2018, GU L 2 del 5.1.2018, pag. 11.
-[^17]: Regolamento di esecuzione (UE) 2024/2013 della Commissione, del 23 luglio 2024, relativo a misure per prevenire l’insediamento e la diffusione nel territorio dell’Unione di Pomacea (Perry) e per la sua eradicazione e che abroga la decisione di esecuzione 2012/697/UE, versione della GU L 2024/2013, 26.7.2024.
-[^18]: Regolamento di esecuzione (UE) 2022/1372 della Commissione, del 5 agosto 2022, relativo a misure temporanee per prevenire l’ingresso, lo spostamento, la diffusione, la moltiplicazione e il rilascio nell’Unione di Meloidogyne graminicola (Golden & Birchfield), versione della GU L 206 dell’8.8.2022, pag. 16.
-[^19]: Regolamento di esecuzione (UE) 2022/1941 della Commissione, del 13 ottobre 2022, relativo al divieto di introduzione, spostamento, detenzione, moltiplicazione o rilascio di determinati organismi nocivi a norma dell’articolo 30, paragrafo 1, del regolamento (UE) 2016/2031 del Parlamento europeo e del Consiglio, GU L 268 del 14.10.2022, pag. 13, modificato da ultimo dal regolamento di esecuzione (UE) 2025/356, GU L 2025/356, 21.2.2025.
-[^20]: Regolamento di esecuzione (UE) 2019/2072 della Commissione, del 28 novembre 2019, che stabilisce condizioni uniformi per l’attuazione del regolamento (UE) 2016/2031 del Parlamento europeo e del Consiglio per quanto riguarda le misure di protezione contro gli organismi nocivi per le piante e che abroga il regolamento (CE) n. 690/2008 della Commissione e modifica il regolamento di esecuzione (UE) 2018/2019 della Commissione, GU L 319 del 10.12.2019, pag. 1, modificato da ultimo dal regolamento di esecuzione (UE) 2024/2970, GU L 2024/2970, 2.12.2024.
-[^21]: RS 916.201
-[^22]: Regolamento di esecuzione (UE) 2020/1201 della Commissione, del 14 agosto 2020, relativo alle misure per prevenire l’introduzione e la diffusione nell’Unione della Xylella fastidiosa (Wells et al.), GU L 269 del 17.8.2020, pag. 2, modificato da ultimo dal regolamento di esecuzione (UE) 2024/2507, GU L 2024/2507, 27.9.2024.
-[^23]: Regolamento di esecuzione (UE) 2022/632 della Commissione, del’ 13 aprile 2021, che stabilisce misure temporanee per quanto concerne frutti specificati originari dell’Argentina, del Brasile, del Sud Africa, dell’Uruguay e dello Zimbabwe per impedire l’introduzione e la diffusione nell’Unione dell’organismo nocivo Phyllosticta citricarpa (McAlpine) Van der Aa, GU L 117 del 19.4.2022, pag. 11.
-[^24]: Regolamento di esecuzione (UE) 2023/1134 della Commissione, dell’8 giugno 2023, relativo a misure per prevenire l’introduzione, l’insediamento e la diffusione nel territorio dell’Unione di Spodoptera frugiperda (Smith), che modifica il regolamento di esecuzione (UE) 2019/2072 e abroga la decisione di esecuzione (UE) 2018/638, versione della GU L 149, 9.6.2023, pag. 62.
-[^25]: Decisione di esecuzione (UE) 2018/1503 della Commissione, dell’8 ottobre 2018, che stabilisce misure per evitare l’introduzione e la diffusione nell’Unione dell’Aromia bungii (Faldermann), GU L 254 del 10.10.2018, pag. 9.
-[^26]: Regolamento di esecuzione (UE) 2022/1194 della Commissione, dell’11 luglio 2022, che istituisce misure per eradicare l’organismo nocivo Clavibacter sepedonicus (Spieckermann & Kotthoff 1914) Nouioui et al. 2018 e prevenirne la diffusione, GU L 185 del 12.7.2022, pag. 47, modificato da ultimo dal regolamento di esecuzione (UE) 2024/2636, GU L 2024/2636, 9.10.2024.
-[^27]: Regolamento di esecuzione (UE) 2022/1192 della Commissione, dell’11 luglio 2022, che istituisce misure per eradicare gli organismi nocivi Globodera pallida (Stone) Behrens e Globodera rostochiensis (Wollenweber) Behrens e prevenirne la diffusione, GU L 185 del 12.7.2022, pag. 12, modificato da ultimo dal regolamento di esecuzione (UE) 2024/2060, GU L 2024/2060, 30.7.2024.
-[^28]: Regolamento di esecuzione (UE) 2022/1193 della Commissione, dell’11 luglio 2022, che istituisce misure per eradicare l’organismo nocivo Ralstonia solanacearum (Smith 1896) Yabuuchi et al. 1996 emend. Safni et al. 2014 e prevenirne la diffusione, GU L 185 del 12.7.2022, pag. 27, modificato da ultimo dal regolamento di esecuzione (UE) 2024/2632, GU L 2024/2632, 8.10.2024.
-[^29]: Regolamento di esecuzione (UE) 2022/1195 della Commissione, dell’11 luglio 2022, che istituisce misure per eradicare l’organismo nocivo Synchytrium endobioticum (Schilbersky) Percival e prevenirne la diffusione, GU L 185 del 12.7.2022, pag. 65, modificato da ultimo dal regolamento di esecuzione (UE) 2024/2382, GU L 2024/2382, 9.9.2024.
-[^30]: Regolamento di esecuzione (UE) 2018/2019 della Commissione, del 18 dicembre 2018, che istituisce un elenco provvisorio di piante, prodotti vegetali o altri oggetti ad alto rischio, ai sensi dell’articolo 42 del regolamento (UE) 2016/2031, e un elenco di piante per le quali non sono richiesti certificati fitosanitari per l’introduzione nell’Unione, ai sensi dell’articolo 73 di detto regolamento, GU L 323 del 19.12.2018, pag. 10; modificato da ultimo dal regolamento di esecuzione (UE) 2025/312, GU L 2025/312, 17.2.2025.
-[^31]: Regolamento di esecuzione (UE) 2020/1213 della Commissione, del 21 agosto 2020, relativo alle misure fitosanitarie per l’introduzione nell’Unione di alcune piante, alcuni prodotti vegetali e altri oggetti che sono stati rimossi dall’allegato del regolamento di esecuzione (UE) 2018/2019, GU L 275 del 24.8.2020, pag. 5; modificato da ultimo dal regolamento di esecuzione (UE) 2024/2931, GU L 2024/2931, 28.11.2024.
-[^32]: RS 916.201
-[^33]: Regolamento di esecuzione (UE) 2022/1659 della Commissione, del 27 settembre 2022, relativo a prescrizioni equivalenti per l’introduzione nell’Unione di frutti di Citrus sinensis Pers. originari di Israele in considerazione dei rischi posti da Thaumatotibia leucotreta, GU L 250 del 28.9.2022, pag. 1.
+[^13]: Regolamento di esecuzione (UE) 2025/1289 della Commissione, del 2 luglio 2025, che stabilisce misure temporanee per quanto concerne i tuberi di Solanum tuberosum L., eccetto quelli destinati all’impianto, originari dell’Egitto, per prevenire l’introduzione di Ralstonia solanacearum (Smith) Yabuuchi et al. emend. Safni et al. nel territorio dell’Unione, modifica il regolamento di esecuzione (UE) 2019/2072 e abroga la decisione di esecuzione 2011/787/UE, versione della GU L, 2025/1289, 3.7.2025.
+[^14]: Decisione di esecuzione 2012/270/UE della Commissione, del 16 maggio 2012, relativa alle misure d’emergenza per impedire l’introduzione e la diffusione nell’Unione di Epitrix cucumeris (Harris), Epitrix papa sp. n., Epitrix subcrinita (Lec.) ed Epitrix tuberis (Gentner), GU L 132 del 23.5.2012, pag. 18; modificata da ultimo dalla decisione di esecuzione 2018/5/UE della Commissione, de 3.1.2018, GU L 2 del 5.1.2018, pag. 11.
+[^15]: Regolamento di esecuzione (UE) 2024/2013 della Commissione, del 23 luglio 2024, relativo a misure per prevenire l’insediamento e la diffusione nel territorio dell’Unione di Pomacea (Perry) e per la sua eradicazione e che abroga la decisione di esecuzione 2012/697/UE, versione della GU L 2024/2013, 26.7.2024.
+[^16]: Regolamento di esecuzione (UE) 2022/1372 della Commissione, del 5 agosto 2022, relativo a misure temporanee per prevenire l’ingresso, lo spostamento, la diffusione, la moltiplicazione e il rilascio nell’Unione di Meloidogyne graminicola (Golden & Birchfield), versione della GU L 206 dell’8.8.2022, pag. 16.
+[^17]: Regolamento di esecuzione (UE) 2022/1941 della Commissione, del 13 ottobre 2022, relativo al divieto di introduzione, spostamento, detenzione, moltiplicazione o rilascio di determinati organismi nocivi a norma dell’articolo 30, paragrafo 1, del regolamento (UE) 2016/2031 del Parlamento europeo e del Consiglio, GU L 268 del 14.10.2022, pag. 13, modificato da ultimo dal regolamento di esecuzione (UE) 2025/356, GU L 2025/356, 21.2.2025.
+[^18]: Regolamento di esecuzione (UE) 2019/2072 della Commissione, del 28 novembre 2019, che stabilisce condizioni uniformi per l’attuazione del regolamento (UE) 2016/2031 del Parlamento europeo e del Consiglio per quanto riguarda le misure di protezione contro gli organismi nocivi per le piante e che abroga il regolamento (CE) n. 690/2008 della Commissione e modifica il regolamento di esecuzione (UE) 2018/2019 della Commissione, GU L 319 del 10.12.2019, pag. 1, modificato da ultimo dal regolamento di esecuzione (UE) 2024/2970, GU L 2024/2970, 2.12.2024.
+[^19]: RS 916.201
+[^20]: Regolamento di esecuzione (UE) 2020/1201 della Commissione, del 14 agosto 2020, relativo alle misure per prevenire l’introduzione e la diffusione nell’Unione della Xylella fastidiosa (Wells et al.), GU L 269 del 17.8.2020, pag. 2; modificato da ultimo dal regolamento di esecuzione (UE) 2025/2231, GU L, 2025/2231, 3.11.2025.
+[^21]: Regolamento di esecuzione (UE) 2022/632 della Commissione, del 13 aprile 2022, che stabilisce misure temporanee per quanto concerne frutti specificati originari dell’Argentina, del Brasile, del Sud Africa, dell’Uruguay e dello Zimbabwe per impedire l’introduzione e la diffusione nel territorio dell’Unione dell’organismo nocivo Phyllosticta citricarpa (McAlpine) Van der Aa, GU L 117 del 19.4.2022, pag. 11; modificato da ultimo dal regolamento di esecuzione (UE) 2025/505, GU L, 2025/505, 20.3.2025.
+[^22]: Regolamento di esecuzione (UE) 2023/1134 della Commissione, dell’8 giugno 2023, relativo a misure per prevenire l’introduzione, l’insediamento e la diffusione nel territorio dell’Unione di Spodoptera frugiperda (Smith), che modifica il regolamento di esecuzione (UE) 2019/2072 e abroga la decisione di esecuzione (UE) 2018/638, GU L 149 del 9.6.2023, pag. 62; modificato da ultimo dal regolamento di esecuzione (UE) 2025/2408, GU L, 2025/2408, 2.12.2025.
+[^23]: Decisione di esecuzione (UE) 2018/1503 della Commissione, dell’8 ottobre 2018, che stabilisce misure per evitare l’introduzione e la diffusione nell’Unione dell’Aromia bungii (Faldermann), GU L 254 del 10.10.2018, pag. 9.
+[^24]: Regolamento di esecuzione (UE) 2022/1194 della Commissione, dell’11 luglio 2022, che istituisce misure per eradicare l’organismo nocivo Clavibacter sepedonicus (Spieckermann & Kotthoff 1914) Nouioui et al. 2018 e prevenirne la diffusione, GU L 185 del 12.7.2022, pag. 47, modificato da ultimo dal regolamento di esecuzione (UE) 2024/2636, GU L 2024/2636, 9.10.2024.
+[^25]: Regolamento di esecuzione (UE) 2022/1192 della Commissione, dell’11 luglio 2022, che istituisce misure per eradicare gli organismi nocivi Globodera pallida (Stone) Behrens e Globodera rostochiensis (Wollenweber) Behrens e prevenirne la diffusione, GU L 185 del 12.7.2022, pag. 12, modificato da ultimo dal regolamento di esecuzione (UE) 2024/2060, GU L 2024/2060, 30.7.2024.
+[^26]: Regolamento di esecuzione (UE) 2022/1193 della Commissione, dell’11 luglio 2022, che istituisce misure per eradicare l’organismo nocivo Ralstonia solanacearum (Smith 1896) Yabuuchi et al. 1996 emend. Safni et al. 2014 e prevenirne la diffusione, GU L 185 del 12.7.2022, pag. 27, modificato da ultimo dal regolamento di esecuzione (UE) 2024/2632, GU L 2024/2632, 8.10.2024.
+[^27]: Regolamento di esecuzione (UE) 2022/1195 della Commissione, dell’11 luglio 2022, che istituisce misure per eradicare l’organismo nocivo Synchytrium endobioticum (Schilbersky) Percival e prevenirne la diffusione, GU L 185 del 12.7.2022, pag. 65, modificato da ultimo dal regolamento di esecuzione (UE) 2024/2382, GU L 2024/2382, 9.9.2024.
+[^28]: Regolamento di esecuzione (UE) 2018/2019 della Commissione, del 18 dicembre 2018, che istituisce un elenco provvisorio di piante, prodotti vegetali o altri oggetti ad alto rischio, ai sensi dell’articolo 42 del regolamento (UE) 2016/2031, e un elenco di piante per le quali non sono richiesti certificati fitosanitari per l’introduzione nell’Unione, ai sensi dell’articolo 73 di detto regolamento, GU L 323 del 19.12.2018, pag. 10; modificato da ultimo dal regolamento di esecuzione (UE) 2026/152, GU L, 2026/152, 23.1.2026.
+[^29]: Regolamento di esecuzione (UE) 2020/1213 della Commissione, del 21 agosto 2020, relativo alle misure fitosanitarie per l’introduzione nell’Unione di alcune piante, alcuni prodotti vegetali e altri oggetti che sono stati rimossi dall’allegato del regolamento di esecuzione (UE) 2018/2019, GU L 275 del 24.8.2020, pag. 5; modificato da ultimo dal regolamento di esecuzione (UE) 2026/152, GU L, 2026/152, 23.1.2026.
+[^30]: RS 916.201
+[^31]: Regolamento di esecuzione (UE) 2022/1659 della Commissione, del 27 settembre 2022, relativo a prescrizioni equivalenti per l’introduzione nell’Unione di frutti di Citrus sinensis Pers. originari di Israele in considerazione dei rischi posti da Thaumatotibia leucotreta, GU L 250 del 28.9.2022, pag. 1.
