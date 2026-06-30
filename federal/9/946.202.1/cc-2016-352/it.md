@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordinanza del 3 giugno 2016 sul controllo dei beni utilizzabili a fini civili e militari, dei beni militari speciali e dei beni strategici (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2025-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20251115/it/xml/fedlex-data-admin-ch-eli-cc-2016-352-20251115-it-xml-1.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2016-352-20260701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul controllo dei beni utilizzabili a fini civili e militari, <br>d
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
 
-del 3 giugno 2016 (Stato 15 novembre 2025)
+del 3 giugno 2016 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -413,9 +413,9 @@ Ungheria
 
 Allegato 7
 
-(art. 12 cpv. 1)
+(art. 12 cpv. 1, art. 13 e art. 24 cpv. 4 lett. a)
 
-# Elenco degli Stati di cui all’articolo 12 capoverso 1
+# Elenco degli Stati per i quali può essere rilasciata un’autorizzazione generale ordinaria d’esportazione
 
 Argentina
 
@@ -429,9 +429,17 @@ Bulgaria
 
 Canada
 
-Corea (Sud)
+Cechia
+
+Cipro
+
+Corea del Sud
+
+Croazia
 
 Danimarca
+
+Estonia
 
 Finlandia
 
@@ -445,9 +453,17 @@ Grecia
 
 Irlanda
 
+Islanda
+
 Italia
 
+Lettonia
+
+Lituania
+
 Lussemburgo
+
+Malta
 
 Norvegia
 
@@ -461,11 +477,15 @@ Portogallo
 
 Regno Unito
 
-Repubblica ceca
+Romania
+
+Slovacchia
+
+Slovenia
 
 Spagna
 
-Stati Uniti d’America
+Stati Uniti
 
 Svezia
 
