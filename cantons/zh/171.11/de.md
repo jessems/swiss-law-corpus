@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.11"
 title: "Kantonsratsreglement"
 lang: "de"
-version: "2022-07-01"
-source: "https://zh.odat.ch/cc/171.11-117.html"
+version: "2026-07-01"
+source: "https://zh.odat.ch/cc/171.11-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22463"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,7 +28,7 @@ beschliesst:
 
 <sup>2</sup> Das älteste und das jüngste anwesende Kantonsratsmitglied eröffnen die konstituierende Sitzung. Sie halten ihre Ansprachen in alphabetischer Reihenfolge.
 
-<sup>3</sup> Das Kantonsratsmitglied, das bei der Eröffnung als erstes spricht, leitet die Erwahrung des Wahlergebnisses.
+<sup>3</sup> Das Kantonsratsmitglied, das bei der Eröffnung als erstes spricht, ist für die Feststellung der Konstituierung zuständig.[^3]
 
 <sup>4</sup> Das Kantonsratsmitglied, das bei der Eröffnung als zweites spricht, leitet die Wahl der Kantonsratspräsidentin oder des Kantonsratspräsidenten. Zu diesem Zweck bezeichnet es vorläufig zwei Mitglieder des Ratsbüros und vier Stimmenzählerinnen oder Stimmenzähler.
 
@@ -37,15 +37,14 @@ beschliesst:
 Die konstituierende Sitzung hat folgenden Ablauf:
 
 - a. Rede des ältesten und des jüngsten anwesenden Kantonsratsmitglieds,
-- b. Erwahrung des Wahlergebnisses,
+- b. [^3] Feststellung der Konstituierung des Kantonsrates,
 - c. Leistung des Amtsgelübdes der Mitglieder des Kantonsrates und des Regierungsrates,
 - d. Wahl der Kantonsratspräsidentin oder des Kantonsratspräsidenten,
 - e. Wahl der ersten und zweiten Vizepräsidentin oder des ersten und zweiten Vizepräsidenten,
 - f. Wahl der drei Kantonsratssekretärinnen oder -sekretäre,
 - g. Kenntnisnahme der von den Fraktionen bezeichneten Präsidentinnen und Präsidenten,
 - h. Wahl der weiteren Mitglieder der Geschäftsleitung gemäss § 20 Abs. 2 KRG,
-- i. Wahl der Stimmenzählerinnen und Stimmenzähler,
-- j. Feststellung der Konstituierung des Kantonsrates.
+- i. Wahl der Stimmenzählerinnen und Stimmenzähler.
 
 ###### § 3 Sitzungszeiten
 
@@ -75,7 +74,7 @@ Die konstituierende Sitzung hat folgenden Ablauf:
 
 ###### § 6 Information der Öffentlichkeit
 
-<sup>1</sup> Der Kantonsrat und seine Organe informieren die Öffentlichkeit mittels Medienkonferenzen sowie Mitteilungen und übertragen die Kantonsratsdebatten in Bild und Ton. Sie nutzen dafür die digitalen Plattformen des Kantonsrates.[^3]
+<sup>1</sup> Der Kantonsrat und seine Organe informieren die Öffentlichkeit mittels Medienkonferenzen sowie Mitteilungen und übertragen die Kantonsratsdebatten in Bild und Ton. Sie nutzen dafür die digitalen Plattformen des Kantonsrates.[^4]
 
 <sup>2</sup> Die Einladungen zu den Kantonsratssitzungen werden zusätzlich im Amtsblatt des Kantons Zürich veröffentlicht.
 
@@ -109,7 +108,7 @@ Die konstituierende Sitzung hat folgenden Ablauf:
 
 <sup>1</sup> Wird ein Antrag auf Ausschluss der Öffentlichkeit gemäss § 7 Abs. 3 KRG gestellt, hat nur Zutritt zum Rathaus, wer eine Funktion im Ratsbetrieb innehat.
 
-<sup>2</sup> Im Zusammenhang mit Massnahmen betreffend die Zürcher Kantonalbank gemäss Art. 109 KV[^4] kann die Geschäftsleitung die Einladung und Beratung des Kantonsrates als geheim erklären.
+<sup>2</sup> Im Zusammenhang mit Massnahmen betreffend die Zürcher Kantonalbank gemäss Art. 109 KV[^5] kann die Geschäftsleitung die Einladung und Beratung des Kantonsrates als geheim erklären.
 
 # 2. Teil: Organe
 
@@ -124,7 +123,8 @@ Die Geschäftsleitung nimmt die Aufgaben gemäss Kantonsratsgesetz wahr und
 - c. entscheidet über die Sistierungsgesuche der Kommissionen zu den ihnen zugeteilten Geschäften,
 - d. legt verfahrens- und organisationsrelevante Fragen aus,
 - e. entscheidet über Zuständigkeitskonflikte zwischen den Organen des Kantonsrates,
-- f. bestimmt die Delegationen und Vertretungen in internationalen und interkantonalen Vereinigungen, g prüft den Bericht und Antrag des Regierungsrates über die gegen die Kantonsratswahlen erhobenen Rekurse und stellt dem Kantonsrat Antrag.
+- f. bestimmt die Delegationen und Vertretungen in internationalen und interkantonalen Vereinigungen,
+- g. [^3] prüft anhand des Berichts des Regierungsrates über die Wahlen, ob die Wahl der Mehrheit der Mitglieder rechtskräftig ist, und beantragt dem Kantonsrat, sofern diese Voraussetzung erfüllt ist, die Feststellung seiner Konstituierung.
 
 ###### § 12 Verfahren bei Informationszugangsgesuchen
 
@@ -134,7 +134,7 @@ Die Geschäftsleitung nimmt die Aufgaben gemäss Kantonsratsgesetz wahr und
 
 ###### § 13 Rechnungslegung
 
-Die Geschäftsleitung wendet bezüglich Rechnungslegung das Gesetz über Controlling und Rechnungslegung vom 9. Januar 2006[^5] und die entsprechenden Ausführungserlasse des Regierungsrates an.
+Die Geschäftsleitung wendet bezüglich Rechnungslegung das Gesetz über Controlling und Rechnungslegung vom 9. Januar 2006[^6] und die entsprechenden Ausführungserlasse des Regierungsrates an.
 
 ###### § 14 Unterzeichnung der Schriftstücke
 
@@ -281,7 +281,7 @@ Jede Aufsichtskommission zählt elf Mitglieder, einschliesslich der Kommissionsp
 - a. zur Festlegung des Budgets,
 - b. zur Bewilligung von Nachtragskreditbegehren,
 - c. zur Genehmigung der Jahresrechnung und der konsolidierten Rechnung,
-- d. zu Anträgen des Regierungsrates, die dem mittelfristigen Ausgleich der Rechnung im Sinne von Art. 56 Abs. 3 KV[^4] dienen,
+- d. zu Anträgen des Regierungsrates, die dem mittelfristigen Ausgleich der Rechnung im Sinne von Art. 56 Abs. 3 KV[^5] dienen,
 - e. zur Festsetzung des Steuerfusses,
 - f. zur Genehmigung des Tätigkeitsberichts der Finanzkontrolle,
 - g. zu Geschäften betreffend den Lotteriefonds.
@@ -304,7 +304,7 @@ Jede Aufsichtskommission zählt elf Mitglieder, einschliesslich der Kommissionsp
 
 <sup>2</sup> Die Sachkommissionen und die Justizkommission setzen die Vorgaben der Finanzkommission um und stellen ihr spätestens bis am Montag der zehnten Woche nach Überweisung des Budgetentwurfs Antrag.
 
-<sup>3</sup> Stimmen die Anträge der Sachkommissionen oder der Justizkommission nicht mit denjenigen der Finanzkommission überein, lädt die Finanzkommission das zuständige Mitglied des Regierungsrates oder des obersten Gerichts zur mündlichen Stellungnahme ein. Sie kann dazu eine Delegation der Sachkommission oder der Justizkommission anhören.[^6]
+<sup>3</sup> Stimmen die Anträge der Sachkommissionen oder der Justizkommission nicht mit denjenigen der Finanzkommission überein, lädt die Finanzkommission das zuständige Mitglied des Regierungsrates oder des obersten Gerichts zur mündlichen Stellungnahme ein. Sie kann dazu eine Delegation der Sachkommission oder der Justizkommission anhören.[^7]
 
 <sup>4</sup> Folgt die Finanzkommission dem Antrag der zuständigen Sachkommission oder der Justizkommission nicht, ergänzt sie ihren Antrag mit dem Antrag der Sachkommission oder der Justizkommission.
 
@@ -319,7 +319,7 @@ Will der Regierungsrat einen Indikator eines Leistungsgruppenbudgets neu schaffe
 - a. den Regierungsrat und seine Verwaltung,
 - b. die Beauftragte oder den Beauftragten für den Datenschutz, die Ombudsperson und deren Verwaltung,
 - c. die anerkannten kirchlichen Körperschaften und die anerkannten Religionsgemeinschaften,
-- d. die anderen Träger öffentlicher Aufgaben gemäss Art. 57 KV[^4], soweit sie nicht einer anderen Aufsichtskommission zugewiesen sind.
+- d. die anderen Träger öffentlicher Aufgaben gemäss Art. 57 KV[^5], soweit sie nicht einer anderen Aufsichtskommission zugewiesen sind.
 
 <sup>2</sup> Sie stellt dem Kantonsrat Antrag zu Motionen und Postulaten, die mit dem Geschäftsbericht des Regierungsrates zur Abschreibung beantragt werden.
 
@@ -388,7 +388,7 @@ Die Redaktionskommission prüft nach dem Abschluss der ersten Lesung im Kantonsr
 
 <sup>2</sup> Die Fraktionen bezeichnen die entsprechenden Mitarbeitenden und melden diese der Verwaltungsdelegation.
 
-<sup>3</sup> Die Bestimmungen über das Amtsgeheimnis gemäss § 51 des Personalgesetzes vom 27. September 1998[^7] für die Mitarbeitenden der Parlamentsdienste gelten sinngemäss für die Mitarbeitenden der Fraktionssekretariate.
+<sup>3</sup> Die Bestimmungen über das Amtsgeheimnis gemäss § 51 des Personalgesetzes vom 27. September 1998[^8] für die Mitarbeitenden der Parlamentsdienste gelten sinngemäss für die Mitarbeitenden der Fraktionssekretariate.
 
 <sup>4</sup> Wird die Einhaltung des Amtsgeheimnisses nicht gewährleistet, kann die Geschäftsleitung die Zustellung der Kommissionsunterlagen an die Mitarbeitenden der Fraktionssekretariate verweigern.
 
@@ -472,7 +472,7 @@ Der Schriftverkehr zwischen dem Kantonsrat, seinen Organen und den kantonalen Be
 
 <sup>2</sup> Die Kantonsratspräsidentin oder der Kantonsratspräsident kann das Rederecht auf das antragstellende Kantonsratsmitglied und je ein Mitglied jeder Fraktion beschränken.
 
-<sup>3</sup> Der Kantonsrat kann bis zum Ende der Behandlung eines Beratungsgegenstandes auf seine Beschlüsse zurückkommen, wenn mindestens 20 Kantonsratsmitglieder den Antrag unterstützen.[^8]
+<sup>3</sup> Der Kantonsrat kann bis zum Ende der Behandlung eines Beratungsgegenstandes auf seine Beschlüsse zurückkommen, wenn mindestens 20 Kantonsratsmitglieder den Antrag unterstützen.[^9]
 
 ## 4. Abschnitt: Redeordnung
 
@@ -706,14 +706,15 @@ Das Geschäftsreglement des Kantonsrates vom 15. März 1999 wird aufgehoben.
 
 ###### § 82 Inkrafttreten
 
-Dieses Reglement tritt zusammen mit dem Kantonsratsgesetz vom 25. März 2019 in Kraft[^9].
+Dieses Reglement tritt zusammen mit dem Kantonsratsgesetz vom 25. März 2019 in Kraft[^10].
 
 [^1]: OS 74, 423; Begründung siehe ABl 2019-05-24.
 [^2]: LS 171.1.
-[^3]: Fassung gemäss KRB vom 14. März 2022 (OS 77, 257; ABl 2021-07-09). In Kraft seit 1. Juli 2022.
-[^4]: LS 101.
-[^5]: LS 611.
-[^6]: Fassung gemäss KRB vom 14. März 2022 (OS 77, 255; ABl 2021-06-11). In Kraft seit 1. Juli 2022.
-[^7]: LS 177.10.
-[^8]: Eingefügt durch KRB vom 14. März 2022 (OS 77, 257; ABl 2021-07-09). In Kraft seit 1. Juli 2022.
-[^9]: Inkrafttreten: 1. Mai 2020.
+[^3]: Fassung gemäss KRB vom 24. November 2025 (OS 81, 263; ABl 2025-07-18). In Kraft seit 1. Juli 2026.
+[^4]: Fassung gemäss KRB vom 14. März 2022 (OS 77, 257; ABl 2021-07-09). In Kraft seit 1. Juli 2022.
+[^5]: LS 101.
+[^6]: LS 611.
+[^7]: Fassung gemäss KRB vom 14. März 2022 (OS 77, 255; ABl 2021-06-11). In Kraft seit 1. Juli 2022.
+[^8]: LS 177.10.
+[^9]: Eingefügt durch KRB vom 14. März 2022 (OS 77, 257; ABl 2021-07-09). In Kraft seit 1. Juli 2022.
+[^10]: Inkrafttreten: 1. Mai 2020.
