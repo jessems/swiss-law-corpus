@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Nuclear Energy Ordinance of 10 December 2004 (NEO)"
 short: "NEO"
 lang: "en"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20250701/en/xml/fedlex-data-admin-ch-eli-cc-2005-68-20250701-en-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20260701/en/xml/fedlex-data-admin-ch-eli-cc-2005-68-20260701-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Nuclear Energy Ordinance
 
 (NEO)
 
-of 10 December 2004 (Status as of 1 July 2025)
+of 10 December 2004 (Last amended on 1 July 2026)
 
 The Federal Council,
 
@@ -222,7 +222,7 @@ The documents must provide all the necessary information for assessing the appli
 - f. the conditions of purchase or sale;
 - g. transport, in particular evidence of compliance with the requirements on the carriage of dangerous goods;
 - h.[^17] the owners of a nuclear installation that are liable in accordance with Article 2 letter b of the Nuclear Energy Public Liability Act of 13 June 2008[^18];
-- i.[^19] proof of cover in accordance with den Articles 1 letter c und 2 paragraph 3 of the Nuclear Energy Public Liability Ordinance of 25 March 2015[^20].
+- i.[^19] proof of cover in accordance with Articles 1 letter c and 2 paragraph 3 of the Nuclear Energy Public Liability Ordinance of 25 March 2015[^20].
 
 <sup>3</sup>
 
@@ -345,7 +345,9 @@ They must submit the following documentation:
 - f. decommissioning plan or project for the monitoring period and plan for closure of the installation;
 - g. report on compliance of the project with the general licence requirements.
 
-<sup>3</sup> ENSI shall regulate the type, content, presentation and number of required application documents in guidelines.[^30]
+<sup>2bis</sup> For activities outside construction zones, the application must in particular include plans clearly showing the boundaries of any new or removed buildings in accordance with Article 25*a* paragraph 1 of the Spatial Planning Ordinance of 28 June 2000[^30] and any new or removed areas of soil sealing in accordance with Article 25*a* paragraph 2 of the Spatial Planning Ordinance.[^31]
+
+<sup>3</sup> ENSI shall regulate the type, content, presentation and number of required application documents in guidelines.[^32]
 
 ###### Art. 25 Quality management programme
 
@@ -355,13 +357,13 @@ They must submit the following documentation:
 
 <sup>3</sup> Applicants must have their quality management programme periodically examined by external auditors – and modified where necessary – in accordance with current industry standards.
 
-<sup>4</sup> ENSI shall specify the detailed requirements on quality management programmes in guidelines.[^31]
+<sup>4</sup> ENSI shall specify the detailed requirements on quality management programmes in guidelines.[^33]
 
 ###### Art. 26 Permits
 
 <sup>1</sup>
 
-For buildings and system components that require a permit in accordance with the conditions of the construction licence, ENSI shall grant permits:[^32]
+For buildings and system components that require a permit in accordance with the conditions of the construction licence, ENSI shall grant permits:[^34]
 
 - a. for the construction of building structures including embedded attachment elements and the installation of reinforcement bars or the assembly of steel constructions and for the methodology applied for modifications to the original structure and subsequently installed fastening elements;
 - b. for the manufacture of the main mechanical components;
@@ -369,7 +371,7 @@ For buildings and system components that require a permit in accordance with the
 
 <sup>2</sup> To obtain the necessary permit, applicants must submit all the documentation necessary for the assessment as aforementioned in Annex 4.
 
-<sup>3</sup> ENSI shall regulate the type, content, presentation and number of required application documents in guidelines.[^33]
+<sup>3</sup> ENSI shall regulate the type, content, presentation and number of required application documents in guidelines.[^35]
 
 ###### Art. 27 Construction documentation
 
@@ -379,9 +381,22 @@ For buildings and system components that require a permit in accordance with the
 
 <sup>3</sup> All modifications carried out on the installation, including decommissioning or closure, must be documented.
 
-<sup>4</sup> The licence holder must hand over all documentation to ENSI after the installation has been decommissioned, or after it has been closed or the period of observation has expired to the Department.[^34]
+<sup>4</sup> The licence holder must hand over all documentation to ENSI after the installation has been decommissioned, or after it has been closed or the period of observation has expired to the Department.[^36]
 
-<sup>5</sup> ENSI shall specify the detailed requirements on documentation and archiving in guidelines.[^35]
+<sup>5</sup> ENSI shall specify the detailed requirements on documentation and archiving in guidelines.[^37]
+
+###### Art. 27a[^38] Reporting obligations
+
+<sup>1</sup> The SFOE shall inform the Federal Office of Topography (swisstopo) that a construction licence procedure has been completed by forwarding the construction licence and the required plans.
+
+<sup>2</sup>
+
+In the case of buildings and installations that require an update to the official cadastral survey or national survey, the licence holder shall provide swisstopo with the following information within 20 days and enclose the required plans:
+
+- a. the start of construction; and
+- b. the completion of construction.
+
+<sup>3</sup> Where activities are situated wholly or partly outside construction zones, the licence holder shall, at the same time as informing swisstopo that construction has been completed, submit the legally binding plans referred to in Article 24 paragraph 2<sup>bis</sup> to the cantonal authority responsible in accordance with Article 25 paragraph 2 of the Spatial Planning Act of 22 June 1979[^39]. The plans shall be submitted in the form of geodata.
 
 ## Section 3 Operating Licence
 
@@ -396,7 +411,7 @@ Applications for an operating licence must be accompanied by the following docum
 - c. evidence of insurance cover;
 - d. the report on compliance of the installation with the requirements of the general licence and the construction licence.
 
-<sup>2</sup> ENSI shall regulate the type, content, presentation and number of required application documents in guidelines.[^36]
+<sup>2</sup> ENSI shall regulate the type, content, presentation and number of required application documents in guidelines.[^40]
 
 ###### Art. 29 Permits
 
@@ -414,7 +429,7 @@ The operating licence shall require permits for the following stages of the comm
 
 <sup>2</sup> To obtain the necessary permit, applicants must submit the documentation necessary for the assessment as aforementioned in Annex 4.
 
-<sup>3</sup> ENSI shall regulate the type, content, presentation and number of required application documents in guidelines.[^37]
+<sup>3</sup> ENSI shall regulate the type, content, presentation and number of required application documents in guidelines.[^41]
 
 ###### Art. 30 Requirements concerning organisation
 
@@ -440,7 +455,7 @@ The organisation of the installation must be structured in such a manner that it
 
 <sup>4</sup> The licence holder must designate a position for technical operation of the installation that is provided with the necessary competencies and resources, and that is responsible for decisions relating to safety and security.
 
-<sup>5</sup> ENSI shall specify the detailed requirements on the organisation in guidelines.[^38]
+<sup>5</sup> ENSI shall specify the detailed requirements on the organisation in guidelines.[^42]
 
 ###### Art. 31 Quality management system for operation
 
@@ -468,9 +483,9 @@ The licence holder must define systematic programmes for the maintenance of safe
 
 <sup>4</sup> All maintenance and repair work must be documented and the outcome periodically evaluated. Programmes must be supplemented as necessary.
 
-###### Art. 32a[^39] Reliability assessments
+###### Art. 32a[^43] Reliability assessments
 
-<sup>1</sup> The regular reliability assessments on persons who carry out functions that are essential for nuclear safety and the security of the nuclear installation are governed by the Ordinance of 8 November 2023[^40] on Personnel Security Screening (PSSO).
+<sup>1</sup> The regular reliability assessments on persons who carry out functions that are essential for nuclear safety and the security of the nuclear installation are governed by the Ordinance of 8 November 2023[^44] on Personnel Security Screening (PSSO).
 
 <sup>2</sup> The costs of the assessments are borne by the instigating body in accordance with Article 15 paragraph 4 letter a PSSO.
 
@@ -494,15 +509,15 @@ The licence holder must carry out systematic security assessments for the follow
 - a. security concept;
 - b. physical protection measures.
 
-<sup>3</sup> ENSI shall specify the detailed requirements on systematic safety and security assessments in guidelines.[^41]
+<sup>3</sup> ENSI shall specify the detailed requirements on systematic safety and security assessments in guidelines.[^45]
 
-###### Art. 33a[^42] Comprehensive systematic safety assessments for nuclear installations other than nuclear power plants
+###### Art. 33a[^46] Comprehensive systematic safety assessments for nuclear installations other than nuclear power plants
 
 <sup>1</sup> The holder of an operating licence for a nuclear installation other than a nuclear power plant must carry out a comprehensive systematic safety assessment every ten years in addition to the systematic safety assessments in accordance with Article 33 paragraph 1.
 
 <sup>2</sup> ENSI shall specify the detailed requirements on the comprehensive systematic safety assessment in guidelines.
 
-###### Art. 34[^43] Comprehensive safety reviews for nuclear power plants
+###### Art. 34[^47] Comprehensive safety reviews for nuclear power plants
 
 <sup>1</sup> The holder of an operating licence for a nuclear power plant must carry out a comprehensive safety review every 10 years (Periodic Safety Review, PSR).
 
@@ -521,7 +536,7 @@ For this purpose it must:
 
 <sup>5</sup> ENSI shall specify the detailed requirements on periodical safety reviews in guidelines. It may provide relief for nuclear power plants for the period following their being definitively taken out of service or exempt them entirely from the obligation to submit a PSR.
 
-###### Art. 34a[^44] Proof of safety for long-term operations
+###### Art. 34a[^48] Proof of safety for long-term operations
 
 <sup>1</sup>
 
@@ -542,7 +557,7 @@ Proof of safety for long-term operations shall comprise the following informatio
 
 <sup>3</sup> With the aid of the said programme for managing ageing, the licence holder must document the inspection of the installation from the point of view of the effects of ageing, and the programme must be periodically updated in accordance with the current status of the installation.
 
-<sup>4</sup> ENSI shall specify the methods and scope of the ageing management programme in guidelines.[^45]
+<sup>4</sup> ENSI shall specify the methods and scope of the ageing management programme in guidelines.[^49]
 
 ###### Art. 36 Monitoring the state of the art in science and technology and the operating experience in comparable installations
 
@@ -561,11 +576,11 @@ The licence holder must monitor technological developments, including those rela
 
 ###### Art. 37 Periodical reporting
 
-<sup>1</sup> In accordance with Annex 5, the licence holder must submit reports to ENSI for the purpose of assessing the status and operation of the installation.[^46]
+<sup>1</sup> In accordance with Annex 5, the licence holder must submit reports to ENSI for the purpose of assessing the status and operation of the installation.[^50]
 
-<sup>2</sup> ENSI shall regulate the type, content, presentation and number of required reports in guidelines.[^47]
+<sup>2</sup> ENSI shall regulate the type, content, presentation and number of required reports in guidelines.[^51]
 
-###### Art. 38[^48] Reporting obligations in the area of nuclear safety
+###### Art. 38[^52] Reporting obligations in the area of nuclear safety
 
 <sup>1</sup>
 
@@ -598,13 +613,13 @@ They must report the following events and findings to ENSI:
 
 <sup>5</sup> ENSI shall regulate the reporting procedure in accordance with paragraphs 1 and 2 and the method of classification of events and findings in accordance with paragraph 3 in guidelines.
 
-###### Art. 39[^49] Reporting obligations in the area of security
+###### Art. 39[^53] Reporting obligations in the area of security
 
 <sup>1</sup>
 
 The holder of an operating licence must in particular report the following activities to ENSI before they are carried out:
 
-- a.[^50] …
+- a.[^54] …
 - b. security-related exercises with the involvement of military, cantonal or municipal authorities;
 - c. extraordinary security-related activities.
 
@@ -651,7 +666,7 @@ The following modifications are generally regarded as modifications that do not 
 
 <sup>4</sup> For modifications of technical specifications, the licence holder must also explain the method and technical criteria that have been used for assessing the impacts of the modifications on the safety of the installation.
 
-<sup>5</sup> ENSI shall regulate the type, content, presentation and number of required application documents in guidelines.[^51]
+<sup>5</sup> ENSI shall regulate the type, content, presentation and number of required application documents in guidelines.[^55]
 
 ###### Art. 41 Documentation
 
@@ -661,9 +676,9 @@ The following modifications are generally regarded as modifications that do not 
 
 <sup>3</sup> All documentation must be securely archived until completion of the decommissioning, or until closure of the installation or expiry of the specified monitoring period.
 
-<sup>4</sup> The licence holder must hand over all documentation to ENSI after the installation has been decommissioned, or to the Department after closure of the installation or expiry of the monitoring period.[^52]
+<sup>4</sup> The licence holder must hand over all documentation to ENSI after the installation has been decommissioned, or to the Department after closure of the installation or expiry of the monitoring period.[^56]
 
-<sup>5</sup> ENSI shall specify the detailed requirements on documentation and its archiving in guidelines.[^53]
+<sup>5</sup> ENSI shall specify the detailed requirements on documentation and its archiving in guidelines.[^57]
 
 ###### Art. 42 Updating of plan or project concerning decommissioning and closure
 
@@ -683,7 +698,7 @@ Updating is also required if:
 
 <sup>2</sup> The licence holder may only resume operation with a reactor output of more than 5 percent after the necessary measures have been taken.
 
-###### Art. 44[^54] Criteria for provisional taking out of service and backfitting of nuclear power plants
+###### Art. 44[^58] Criteria for provisional taking out of service and backfitting of nuclear power plants
 
 <sup>1</sup>
 
@@ -728,14 +743,14 @@ The decommissioning order specifies the following details:
 
 The decommissioning order sets forth the need for a permit especially for the following activities:
 
-- a.[^55] procedure for the clearance measurement of resulting materials;
+- a.[^59] procedure for the clearance measurement of resulting materials;
 - b. conditioning of resulting radioactive waste;
-- c.[^56] demolition of buildings after their decontamination and clearance measurement;
+- c.[^60] demolition of buildings after their decontamination and clearance measurement;
 - d. non-nuclear use of installations after completion of the decommissioning process;
 - e. repeal of security measures;
 - f. in the case of decommissioning of nuclear power plants, disassembly of the reactor vessel and its surrounding building elements.
 
-###### Art. 48[^57] Reporting procedure for decommissioning
+###### Art. 48[^61] Reporting procedure for decommissioning
 
 The organisation required to carry out decommissioning must report to ENSI once a year on the status of decommissioning of the installation, and must also submit a final report after completion of the process.
 
@@ -766,15 +781,15 @@ For the purpose of management and disposal, radioactive waste is classified in t
 - b. alphatoxic waste: waste in which the content of alpha emitters exceeds 20,000 becquerels per gram of conditioned waste;
 - c. low and intermediate level waste: all other radioactive waste.
 
-###### Art. 51a[^58] Material composition of radioactive waste
+###### Art. 51a[^62] Material composition of radioactive waste
 
 Radioactive waste may contain chemically toxic and chemically reactive substances, provided this is compatible with safe disposal.
 
-###### Art. 51a<sup>bis</sup>[^59] Exceptions to the obligation to manage and dispose of nuclear waste
+###### Art. 51a<sup>bis</sup>[^63] Exceptions to the obligation to manage and dispose of nuclear waste
 
 The following are not subject to the obligation to manage and dispose of nuclear waste in accordance with Article 31 NEA:
 
-- a. low-level radioactive waste that may be discharged into the environment in accordance with Articles 111–116 RPO[^60];
+- a. low-level radioactive waste that may be discharged into the environment in accordance with Articles 111–116 RPO[^64];
 - b. radioactive waste that may be placed in decay storage in accordance with Article 117 RPO.
 
 ###### Art. 52 Waste management programme
@@ -797,17 +812,17 @@ Those required to manage radioactive waste must include the following informatio
 
 <sup>2</sup> The waste management programme must be updated every five years.
 
-<sup>3</sup> ENSI and the Federal Office are responsible for reviewing and monitoring compliance with the waste management programme.[^61]
+<sup>3</sup> ENSI and the Federal Office are responsible for reviewing and monitoring compliance with the waste management programme.[^65]
 
 ## Section 2 Clearance Measurement and Conditioning
 
 ###### Art. 53 Clearance measurement of materials
 
-<sup>1</sup> Any person intending to remove materials from controlled zones of a nuclear installation must carry out a clearance measurement with appropriate quality assurance and document it.[^62]
+<sup>1</sup> Any person intending to remove materials from controlled zones of a nuclear installation must carry out a clearance measurement with appropriate quality assurance and document it.[^66]
 
-<sup>2</sup> Quantities of material weighing more than 1,000 kilograms or with a volume greater than a cubic metre must be reported to ENSI at least 10 days prior to removal from the nuclear installation, and the required documentation must be submitted.[^63]
+<sup>2</sup> Quantities of material weighing more than 1,000 kilograms or with a volume greater than a cubic metre must be reported to ENSI at least 10 days prior to removal from the nuclear installation, and the required documentation must be submitted.[^67]
 
-<sup>3</sup> ENSI shall specify the detailed requirements on clearance measurement and reporting in guidelines.[^64]
+<sup>3</sup> ENSI shall specify the detailed requirements on clearance measurement and reporting in guidelines.[^68]
 
 ###### Art. 54 Conditioning
 
@@ -817,7 +832,7 @@ Those required to manage radioactive waste must include the following informatio
 
 <sup>3</sup> Each waste package must be labelled and provided with documentation that describes production, composition and properties. This documentation must be retained and handed over to the company that is to carry out the further waste management operations.
 
-<sup>4</sup> For the production of a conditioned waste package a type or individual permit issued by ENSI is necessary.[^65]
+<sup>4</sup> For the production of a conditioned waste package a type or individual permit issued by ENSI is necessary.[^69]
 
 <sup>5</sup>
 
@@ -828,7 +843,15 @@ Applications must be accompanied by all documents that are necessary for assessm
 - c. the quality assurance;
 - d. the documentation.
 
-<sup>6</sup> ENSI shall specify the detailed requirements on conditioning and application documents in guidelines.[^66]
+<sup>6</sup> ENSI shall specify the detailed requirements on conditioning and application documents in guidelines.[^70]
+
+###### Art. 54a[^71] Exemptions from the conditioning obligation
+
+Radioactive waste need not be conditioned if it is conceivable that:
+
+- a. it may be discharged into the environment as set out in Articles 111–116 RPO[^72];
+- b. it may be placed in decay storage as set out in Article 117 RPO; or
+- c. it meets the requirements for clearance set out in Article 106 RPO.
 
 ## Section 3 Handling Radioactive Waste
 
@@ -841,9 +864,17 @@ The Federal Office is the competent authority for:
 - a. issuing licences for handling radioactive waste;
 - b. approving the agreement concerning the return of radioactive waste in accordance with Article 34 paragraph 3 letter d and paragraph 4 of the Nuclear Energy Act.
 
-<sup>2</sup> The special competence under Article 11 paragraph 2 letter f RPO[^67] is reserved.[^68]
+<sup>2</sup> …[^73]
 
-<sup>3</sup> The Department is responsible for concluding the agreement under international law in accordance with Article 34 paragraph 3 letter a NEA in the case of the export of low and intermediate-level waste for conditioning purposes.[^69]
+<sup>3</sup> The Department is responsible for concluding the agreement under international law in accordance with Article 34 paragraph 3 letter a NEA in the case of the export of low and intermediate-level waste for conditioning purposes.[^74]
+
+###### Art. 55a[^75] Exemptions from the licensing obligation
+
+The handling of radioactive waste shall be exempt from the licensing obligation under Article 34 paragraph 1 NEA if it is conceivable or has already been established that:
+
+- a. it may be discharged into the environment as set out in Articles 111–116 RPO[^76];
+- b. it may be placed in decay storage as set out in Article 117 RPO; or
+- c. it meets the requirements for clearance set out in Article 106 RPO.
 
 ###### Art. 56 Application and related documentation
 
@@ -1026,7 +1057,7 @@ This documentation must contain the following:
 
 # Chapter 6 Procedures, Information and Promotion
 
-###### Art. 73[^70] Review by ENSI
+###### Art. 73[^77] Review by ENSI
 
 ENSI shall review applications submitted for licences and approvals in accordance with Articles 49 to 63 of the Nuclear Energy Act.
 
@@ -1046,13 +1077,13 @@ The following are not published or presented for public consultation:
 - a. applications for permits in accordance with Articles 26, 29, 40 and 47 of this Ordinance, and Article 36, paragraph 1 letter b, Nuclear Energy Act;
 - b. applications for type or individual approvals in accordance with Article 54, paragraph 4.
 
-<sup>2</sup> ENSI shall if applicable transmit the application to the specialist departments of the Confederation for review. For this it shall set an appropriate deadline.[^71]
+<sup>2</sup> ENSI shall if applicable transmit the application to the specialist departments of the Confederation for review. For this it shall set an appropriate deadline.[^78]
 
 <sup>3</sup> The precondition for granting a permit is that the requirements of an underlying licence or order continue to be met and that the conditions specified in the licence or order are taken into account.
 
-<sup>4</sup> …[^72]
+<sup>4</sup> …[^79]
 
-###### Art. 76[^73] Obligation to provide information about special events and findings relating to nuclear safety
+###### Art. 76[^80] Obligation to provide information about special events and findings relating to nuclear safety
 
 <sup>1</sup>
 
@@ -1067,7 +1098,7 @@ ENSI shall notify the general public without delay of any special events and fin
 
 <sup>1</sup> Within the scope of approved credits, the supervisory authorities shall support projects in the area of applied research, educational activities and the training of personnel in the areas of safety and security of nuclear installations and nuclear waste management.
 
-<sup>2</sup> Their support shall take the form of financial aid or the assistance provided by personnel from the Federal Office or ENSI.[^74]
+<sup>2</sup> Their support shall take the form of financial aid or the assistance provided by personnel from the Federal Office or ENSI.[^81]
 
 # Chapter 7 Criminal Provisions and Final Provisions
 
@@ -1083,10 +1114,10 @@ The Department may amend Annexes 2 and 6 on the basis of decisions taken by expo
 
 The following Ordinances are repealed:
 
-- 1. Ordinance of 11 July 1979[^75] on the General Licensing Procedure for Nuclear Installations with Site Licence;
-- 2. Ordinance of 27 November 1989[^76] on Preparatory Measures;
-- 3. Atomic Energy Ordinance of 18 January 1984[^77];
-- 4. Ordinance of 14 March 1983[^78] on the Supervision of Nuclear Installations.
+- 1. Ordinance of 11 July 1979[^82] on the General Licensing Procedure for Nuclear Installations with Site Licence;
+- 2. Ordinance of 27 November 1989[^83] on Preparatory Measures;
+- 3. Atomic Energy Ordinance of 18 January 1984[^84];
+- 4. Ordinance of 14 March 1983[^85] on the Supervision of Nuclear Installations.
 
 ###### Art. 81 Amendments to current legislation
 
@@ -1096,7 +1127,7 @@ Amendments to current legislation are dealt with in Annex 7.
 
 For the specification of the scope of backfitting activities in nuclear installations that were commissioned prior to the enactment of the Nuclear Energy Act, the requirements and principles laid down in Articles 7 to 12 must be met in accordance with Article 22 paragraph 2 letter g of the Nuclear Energy Act.
 
-###### Art. 82a[^79] Transitional provision to the Amendment of 26 April 2017
+###### Art. 82a[^86] Transitional provision to the Amendment of 26 April 2017
 
 ENSI may on request extend the deadline for submission of the PSR with proof of safety for long-term operations in accordance with Article 34 paragraph 4 in conjunction with Article 34 paragraph 3 until the end of 2019 at the latest.
 
@@ -1114,7 +1145,7 @@ In this Ordinance:
 
 - a. *Finding* means the identification of a condition of components that may have an impact on safety but have not given rise to an event.
 - b. *Event* means an occurrence in the operation of a installation or during transport that may have an impact on safety.
-- c. *Clearance measurement* means proof of clearance from mandatory licensing and supervision in accordance with Article 106 RPO[^80].
+- c. *Clearance measurement* means proof of clearance from mandatory licensing and supervision in accordance with Article 106 RPO[^87].
 - d. *Maintenance* means all measures to preserve and restore the required condition of equipment and systems, and to determine and assess their current status.
 - e. *Core cooling*means the removal of heat from the reactor core via cooling systems in order to ensure that the design temperature of all core components is not exceeded.
 - f. *Core damage frequency* means the frequency per annum of damage to the reactor core caused by accidents as calculated by a probabilistic safety analysis.
@@ -1439,7 +1470,7 @@ Annex 7
 
 The following ordinances are amended as indicated:
 
-…[^81]
+…[^88]
 
 [^1]: SR 732.1
 [^2]: Amended by Annex 6 No II 2 of the Safeguards Ordinance of 21 March 2012, in force since 1 May 2012 (AS 2012 1703).
@@ -1470,55 +1501,62 @@ The following ordinances are amended as indicated:
 [^27]: Amended by Annex 11 No 4 of the Radiological Protection Ordinance of 26 April 2017, in force since 1 Jan. 2018 (AS 2017 4261).
 [^28]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 [^29]: Repealed by No I of the O of 1. Nov. 2017, with effect from 1 Jan. 2018 (AS 2017 7107).
-[^30]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^31]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+[^30]: SR 700.1
+[^31]: Inserted by Annex No 6 of the O of 15 Oct. 2025, in force since 1 July 2026 (AS 2025 659).
 [^32]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 [^33]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 [^34]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 [^35]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 [^36]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 [^37]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^38]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^39]: Originally Art. 33a. Inserted by Annex 8 No II 7 of the O of 8 Nov. 2023 on Personnel Security Screening, in force since 1 Jan. 2024 (AS 2023 736).
-[^40]: SR 128.31
+[^38]: Inserted by Annex No 6 of the O of 15 Oct. 2025, in force since 1 July 2026 (AS 2025 659).
+[^39]: SR 700
+[^40]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 [^41]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^42]: Inserted by No I of the O of 21 May 2025, in force since 1 July 2025 (AS 2025 384).
-[^43]: Amended by No I of the O of 26 April 2017, in force since 1 June 2017 (AS 2017 2829).
-[^44]: Inserted by No I of the O of 26 April 2017, in force since 1 June 2017 (AS 2017 2829).
+[^42]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+[^43]: Originally Art. 33a. Inserted by Annex 8 No II 7 of the O of 8 Nov. 2023 on Personnel Security Screening, in force since 1 Jan. 2024 (AS 2023 736).
+[^44]: SR 128.31
 [^45]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^46]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^47]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^48]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+[^46]: Inserted by No I of the O of 21 May 2025, in force since 1 July 2025 (AS 2025 384).
+[^47]: Amended by No I of the O of 26 April 2017, in force since 1 June 2017 (AS 2017 2829).
+[^48]: Inserted by No I of the O of 26 April 2017, in force since 1 June 2017 (AS 2017 2829).
 [^49]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^50]: Repealed by No I of the O of 31 May 2024, with effect from 1 July 2024 (AS 2024 280).
+[^50]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 [^51]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 [^52]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 [^53]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^54]: Amended by No I of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
-[^55]: Amended by No I of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
-[^56]: Amended by No I of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
+[^54]: Repealed by No I of the O of 31 May 2024, with effect from 1 July 2024 (AS 2024 280).
+[^55]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+[^56]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 [^57]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^58]: Inserted by No I of the O of 31 May 2024, in force since 1 July 2024 (AS 2024 280).
-[^59]: Originally Art. 51a. Inserted by No I of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
-[^60]: SR 814.501
+[^58]: Amended by No I of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
+[^59]: Amended by No I of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
+[^60]: Amended by No I of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
 [^61]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^62]: Amended by No I of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
-[^63]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^64]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+[^62]: Inserted by No I of the O of 31 May 2024, in force since 1 July 2024 (AS 2024 280).
+[^63]: Originally Art. 51a. Inserted by No I of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
+[^64]: SR 814.501
 [^65]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^66]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^67]: SR 814.501
-[^68]: Inserted by No I of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
-[^69]: Inserted by No I of the O of 29 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 765).
+[^66]: Amended by No I of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
+[^67]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+[^68]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+[^69]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 [^70]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^71]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^72]: Repealed by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, with effect from 1 Jan. 2009 (AS 2008 5747).
-[^73]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^74]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
-[^75]: [AS 1979 972]
-[^76]: [AS 1989 2476]
-[^77]: [AS 1984 209; 1987 546, 1484; 1991 1450; 1993 901 Annex No 10; 1994 140; 1995 4959; 1996 2243 No I 65; 1997 2128; 2002 349 Art. 29]
-[^78]: [AS 1983 283]
-[^79]: Inserted by No I of the O of 26 April 2017, in force since 1 June 2017 (AS 2017 2829).
-[^80]: SR 814.501
-[^81]: The amendments may be consulted under AS 2005 601.
+[^71]: Inserted by No I of the O of 27 May 2026, in force since 1 July 2026 (AS 2026 302).
+[^72]: SR 814.501
+[^73]: Inserted by No I of the O of 7 Dec. 2018 (AS 2019 183). Repealed by No I of the O of 27 May 2026, with effect from 1 July 2026 (AS 2026 302).
+[^74]: Inserted by No I of the O of 29 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 765).
+[^75]: Inserted by No I of the O of 27 May 2026, in force since 1 July 2026 (AS 2026 302).
+[^76]: SR 814.501
+[^77]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+[^78]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+[^79]: Repealed by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, with effect from 1 Jan. 2009 (AS 2008 5747).
+[^80]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+[^81]: Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+[^82]: [AS 1979 972]
+[^83]: [AS 1989 2476]
+[^84]: [AS 1984 209; 1987 546, 1484; 1991 1450; 1993 901 Annex No 10; 1994 140; 1995 4959; 1996 2243 No I 65; 1997 2128; 2002 349 Art. 29]
+[^85]: [AS 1983 283]
+[^86]: Inserted by No I of the O of 26 April 2017, in force since 1 June 2017 (AS 2017 2829).
+[^87]: SR 814.501
+[^88]: The amendments may be consulted under AS 2005 601.
