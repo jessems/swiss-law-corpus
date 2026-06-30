@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/2"
 title: "Personalverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/2/versions/2660/show_as_json"
+version: "2026-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/2/versions/2661/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7508"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalverordnung
 
 (PV)
 
-Vom 06.07.2017 (Stand 01.01.2025)
+Vom 06.07.2017 (Stand 01.07.2026)
 
 Der Regierungsrat,
 
@@ -917,15 +917,15 @@ erlässt:
 
 ### 4.3.3. Inkonvenienzen
 
-###### Art. 88 Nacht-, Sonntags- und Schichtdienst
+###### Art. 88 Abend-, Nacht-, Samstags-, Sonntags- und Schichtdienst \*
 
-<sup>1</sup> Die angestellte Person, die mit einer gewissen Regelmässigkeit über eine längere Zeitspanne ausserhalb des Arbeitszeitrahmens (Art. 59) angeordneten Nacht- oder Sonntagsdienst (inkl. Feiertage) leistet oder ihre Arbeit im Schichtdienst erbringt, hat Anspruch auf eine Zulage pro Arbeitsstunde.
+<sup>1</sup> Die angestellte Person, die ausserhalb des Arbeitszeitrahmens (Art. 59) angeordnete Abend- und Nachtarbeit oder Samstags- und Sonntagsarbeit (inkl. Feiertage) leistet oder ihre Arbeit im Schichtdienst erbringt, hat Anspruch auf eine Zulage pro Arbeitsstunde. \*
 
 <sup>2</sup> Die Höhe der Zulage richtet sich nach dem Anhang.
 
 <sup>3</sup> Anstelle der Zulage pro Arbeitsstunde können Pauschalen gemäss Anhang ausgerichtet werden.
 
-<sup>4</sup> Vorgesetzte Personen haben keinen Anspruch auf zusätzliche Vergütung. Ausnahmen regelt der Anhang.
+<sup>4</sup> … \*
 
 ###### Art. 89 Bereitschaftsdienst
 
@@ -933,7 +933,7 @@ erlässt:
 
 <sup>2</sup> Die Höhe der Entschädigung richtet sich nach dem Anhang.
 
-<sup>3</sup> Vorgesetzte Personen haben keinen Anspruch auf zusätzliche Vergütung. Ausnahmen regelt der Anhang.
+<sup>3</sup> … \*
 
 ###### Art. 90 Erfassung und Ausrichtung
 
@@ -1302,20 +1302,23 @@ erlässt:
 
 <sup>1</sup> Pauschale Pikett- und Inkonvenienzentschädigung gemäss den Artikeln 88 und 89:
 
-- a. Sozialdienst: 160 Fr./Woche;
-- b. Staatsanwaltschaft: 250 Fr./Monat;
-- c. Umwelt und Energie: 200 Fr./Monat;
-- d. \* Wildhüter: 200 Fr./Monat für Pikettentschädigung, 200 Fr./Monat für Nacht- und Sonntagsarbeit;
-- d1. \* Fischereiaufseher: 120 Fr./Monat für Nacht- und Sonntagsarbeit;
-- e. Winterpikett Strassenunterhalt: 21 Fr./Tag;
-- f. Bereitschaftsdienst Lawinenzentrale (für die Monate November bis April): 200 Fr./Monat;
-- g. Gefängnisaufsicht: 21 Fr./Tag;
-- h. unvorhersehbare Arbeitseinsätze (Naturereignisse, Unfälle) ausserhalb der üblichen Arbeitszeit Strassenunterhalt: 21 Fr./Einsatz.
+- a. \* Sozialdienst:
+- b. \* Staatsanwaltschaft:
+- c. \* Umwelt und Energie:
+- d. \* Wildhüter:
+- d1. \* Fischereiaufseher:
+- e. \* Winterpikett Strassenunterhalt:
+- f. \* Bereitschaftsdienst Lawinenzentrale (für die Monate November bis April):
+- g. \* Gefängnisaufsicht:
+- h. \* unvorhersehbare Arbeitseinsätze (Naturereignisse, Unfälle) ausserhalb der üblichen Arbeitszeit Strassenunterhalt:
+- i. \* Informatik:
+
+<sup>1a</sup> An Wochenenden und Feiertagen erhöhen sich die Tagespauschalen gemäss Absatz 1 um 10 Franken pro Tag. \*
 
 <sup>2</sup> Lohnzuschläge gemäss Artikel 88:
 
-- a. angeordnete Abend- und Nachtarbeit (zwischen 20 und 6 Uhr): 7 Fr./Stunde;
-- b. angeordnete Arbeit an Samstagen, Sonn- und Feiertagen: 7 Fr./Stunde.
+- a. \* angeordnete Abend- und Nachtarbeit (zwischen 20 und 6 Uhr): 8.50 Fr./Stunde;
+- b. \* angeordnete Arbeit an Samstagen, Sonn- und Feiertagen: 8.50 Fr./Stunde.
 
 # A2. Anhang: Personelle Ereignisse mit dienstlichem Charakter \*
 
@@ -1323,12 +1326,12 @@ erlässt:
 
 <sup>1</sup> Maximalbeträge für personelle Ereignisse mit dienstlichem Charakter gemäss Artikel 114a:
 
-- a. Personalanlässe (Ausflüge, Weihnachtsessen und Ähnliches): 150 Fr. pro angestellte Person und Jahr;
+- a. \* Personalanlässe und weitere Massnahmen zugunsten des Personals: 150 Fr. pro angestellte Person und Jahr;
 - b. Eintrittsgeschenk: 50 Fr.;
 - c. Dienstjubiläum ab dem vollendeten 10. Dienstjahr alle 5 Jahre: Mittagessen, Apéro oder dergleichen mit der vorgesetzten Stelle: 150 Fr. insgesamt;
 - d. Dienstjubiläumgsgeschenk ab dem vollendeten 20. Dienstjahr alle 5 Jahre: Kosten für Apéro und Geschenk, organisiert durch die Hauptabteilung Personal und Organisation;
 - e. Pensionierungsgeschenk: 300 Fr.;
-- f. längere Krankheit oder Unfall: 50 Fr. für Karte und Geschenk;
+- f. \* längere Krankheit oder Unfall: 80 Fr. für Karte und Geschenk;
 - g. Todesfall einer angestellten Person: Kosten für Kondolenzschreiben, Todesanzeige, Spende und Kranz (in Rücksprache mit der Staatskanzlei).
 
 SBE 2017 12
@@ -1439,6 +1442,25 @@ SBE 2017 12
 | 20.02.2024 | 01.03.2024 | Art. A2-1 | eingefügt | SBE 2024 06 |
 | 30.04.2024 | 01.06.2024 | Art. A1-2 Abs. 1, d1. | eingefügt | SBE 2024 08 |
 | 13.08.2024 | 01.01.2025 | Art. 10 Abs. 1, a. | geändert | SBE 2024 30 |
+| 02.07.2026 | 01.07.2026 | Art. 88 | Sachüberschrift geänd. | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. 88 Abs. 1 | geändert | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. 88 Abs. 4 | aufgehoben | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. 89 Abs. 3 | aufgehoben | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 1, a. | geändert | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 1, b. | geändert | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 1, c. | geändert | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 1, d. | geändert | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 1, d1. | geändert | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 1, e. | geändert | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 1, f. | geändert | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 1, g. | geändert | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 1, h. | geändert | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 1, i. | eingefügt | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 1a | eingefügt | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 2, a. | geändert | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A1-2 Abs. 2, b. | geändert | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A2-1 Abs. 1, a. | geändert | SBE 2026 30 |
+| 02.07.2026 | 01.07.2026 | Art. A2-1 Abs. 1, f. | geändert | SBE 2026 30 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1506,6 +1528,10 @@ SBE 2017 12
 | Art. 81 Abs. 2 | 20.02.2024 | 01.03.2024 | geändert | SBE 2024 06 |
 | Art. 84 Abs. 3 | 20.02.2024 | 01.03.2024 | geändert | SBE 2024 06 |
 | Art. 85 Abs. 3 | 20.02.2024 | 01.03.2024 | aufgehoben | SBE 2024 06 |
+| Art. 88 | 02.07.2026 | 01.07.2026 | Sachüberschrift geänd. | SBE 2026 30 |
+| Art. 88 Abs. 1 | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
+| Art. 88 Abs. 4 | 02.07.2026 | 01.07.2026 | aufgehoben | SBE 2026 30 |
+| Art. 89 Abs. 3 | 02.07.2026 | 01.07.2026 | aufgehoben | SBE 2026 30 |
 | Art. 90 Abs. 1 | 09.06.2020 | 01.01.2021 | geändert | SBE 2020 23 |
 | Art. 90 Abs. 2 | 20.02.2024 | 01.03.2024 | geändert | SBE 2024 06 |
 | Art. 92 Abs. 1 | 20.02.2024 | 01.03.2024 | geändert | SBE 2024 06 |
@@ -1542,10 +1568,25 @@ SBE 2017 12
 | Art. 127 | 20.02.2024 | 01.03.2024 | eingefügt | SBE 2024 06 |
 | Art. A1-1 Abs. 1, a., 3. | 10.12.2019 | 01.01.2020 | eingefügt | SBE 2019 39 |
 | Art. A1-1 Abs. 1, c. | 20.02.2024 | 01.03.2024 | aufgehoben | SBE 2024 06 |
+| Art. A1-2 Abs. 1, a. | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
+| Art. A1-2 Abs. 1, b. | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
+| Art. A1-2 Abs. 1, c. | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
 | Art. A1-2 Abs. 1, d. | 20.02.2024 | 01.03.2024 | geändert | SBE 2024 06 |
+| Art. A1-2 Abs. 1, d. | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
 | Art. A1-2 Abs. 1, d1. | 30.04.2024 | 01.06.2024 | eingefügt | SBE 2024 08 |
+| Art. A1-2 Abs. 1, d1. | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
+| Art. A1-2 Abs. 1, e. | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
+| Art. A1-2 Abs. 1, f. | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
+| Art. A1-2 Abs. 1, g. | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
+| Art. A1-2 Abs. 1, h. | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
+| Art. A1-2 Abs. 1, i. | 02.07.2026 | 01.07.2026 | eingefügt | SBE 2026 30 |
+| Art. A1-2 Abs. 1a | 02.07.2026 | 01.07.2026 | eingefügt | SBE 2026 30 |
+| Art. A1-2 Abs. 2, a. | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
+| Art. A1-2 Abs. 2, b. | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
 | Titel A2. | 20.02.2024 | 01.03.2024 | eingefügt | SBE 2024 06 |
 | Art. A2-1 | 20.02.2024 | 01.03.2024 | eingefügt | SBE 2024 06 |
+| Art. A2-1 Abs. 1, a. | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
+| Art. A2-1 Abs. 1, f. | 02.07.2026 | 01.07.2026 | geändert | SBE 2026 30 |
 
 [^1]: GS II A/6/1
 [^2]: GS II C/1/1
