@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2010-350-20251201-de-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2010-350-20260701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Inverkehrbringen von nach ausländischen technischen Vo
 
 (Verordnung über das Inverkehrbringen von Produkten <br>nach ausländischen Vorschriften, VIPaV)
 
-vom 19. Mai 2010 (Stand am 1. Dezember 2025)
+vom 19. Mai 2010 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -78,7 +78,7 @@ Vom Grundsatz nach Artikel 16*a* Absatz 1 THG ausgenommen sind:
   - 3.[^25] …
   - 4. dem Edelmetallkontrollgesetz vom 20. Juni 1933[^26] unterstellte Waren, welche die Vorschriften betreffend Feingehalte und betreffend die Bezeichnung, Kennzeichnung und materielle Zusammensetzung nach den Artikeln 1–3 und 5–21 des Edelmetallkontrollgesetzes nicht erfüllen,
   - 5.[^27]
-    die folgenden Geräte, welche die technischen Vorschriften gemäss den Artikeln 3–8 sowie den Anhängen 1.3, 1.15, 1.16, 1.18, 1.21, 2.14, 2.15 und 3.2 der Energieeffizienzverordnung vom 1. November 2017[^28] nicht einhalten:[^29]
+    die folgenden Geräte, welche die technischen Vorschriften gemäss den Artikeln 3–8 sowie den Anhängen 1.3, 1.15, 1.16, 1.18, 1.21, 2.14 und 2.15 der Energieeffizienzverordnung vom 1. November 2017[^28] nicht einhalten:[^29]
     - –[^30] …
     - – netzbetriebene Haushaltswäschetrockner
     - – bei Warmwasserbereitern und Warmwasserspeichern: elektrische konventionelle Warmwasserbereiter mit einem Speichervolumen von ≥ 150 Litern und Warmwasserspeicher mit einem Speichervolumen von ≤ 500 Litern
@@ -88,23 +88,23 @@ Vom Grundsatz nach Artikel 16*a* Absatz 1 THG ausgenommen sind:
     - –[^31] …
     - – netzbetriebene gewerbliche Kochfelder, offene Gratinier- oder Warmhalte-Öfen mit starker Oberhitze (Salamander) und Fritteusen
     - – netzbetriebene gewerbliche Geschirrspüler
-    - – netzbetriebene Haushaltskaffeemaschinen,
-  - 6.[^32] der Verordnung vom 4. Juni 2010[^33] über die Deklaration von Holz und Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2–4 der genannten Verordnung nicht erfüllen,
-  - 7.[^34] …
-  - 8.[^35] der Pelzdeklarationsverordnung vom 7. Dezember 2012[^36] unterstellte Pelze und Pelzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2*a*–7 der genannten Verordnung nicht erfüllen,
-  - 9.[^37] andere Elektrizitätszähler als Wirkenergiezähler, für die das Eidgenössische Justiz- und Polizeidepartement gestützt auf Artikel 33 der Messmittelverordnung vom 15. Februar 2006[^38] Bestimmungen erlassen hat, insbesondere Elektrizitätszähler für die Blindenergiemessung, die Leistungsmessung oder die Lastgangbildung,
-  - 10.[^39] naturbelassene Holzpellets und -briketts, sofern sie die Anforderungen nach Anhang 5 Ziffer 32 LRV nicht erfüllen,
-  - 11.[^40] kosmetische Mittel, welche die Anforderungen nach Artikel 6 Absatz 1 der Verordnung des EDI vom 16. Dezember 2016[^41] über kosmetische Mittel nicht erfüllen,
-  - 12.[^42] Tabakfabrikate und Ersatzprodukte, deren Kleinhandelsverpackung nicht nach Artikel 16 Absatz 1 Buchstaben a und b des Tabaksteuergesetzes vom 21. März 1969[^43], in Verbindung mit Artikel 31 der Tabaksteuerverordnung vom 14. Oktober 2009[^44], die Angabe des Kleinhandelspreises in Schweizer Franken sowie die Firmenbezeichnung oder die Reversnummer des inländischen Herstellers oder des Importeurs tragen,
-  - 13.[^45] Nikotinprodukte ohne Tabak zum oralen Gebrauch nach Artikel 3 Buchstabe d des Tabakproduktegesetzes vom 1. Oktober 2021[^46] (TabPG) und elektronische Zigaretten nach Artikel 3 Buchstabe f TabPG ohne Nikotin, deren Verpackung keinen Warnhinweis nach Artikel 14 Absatz 1 Buchstaben b oder e TabPG trägt,
-  - 14.[^47] gleichartige Produkte nach Artikel 2 der Tabakprodukteverordnung vom 28. August 2024[^48] (TabPV), deren Verpackung keinen Warnhinweis aus der Einstufung nach Artikel 3 TabPV und keinen Warnhinweis nach Artikel 13 TabPV trägt.
+    - –[^32] …
+  - 6.[^33] der Verordnung vom 4. Juni 2010[^34] über die Deklaration von Holz und Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2–4 der genannten Verordnung nicht erfüllen,
+  - 7.[^35] …
+  - 8.[^36] der Pelzdeklarationsverordnung vom 7. Dezember 2012[^37] unterstellte Pelze und Pelzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2*a*–7 der genannten Verordnung nicht erfüllen,
+  - 9.[^38] andere Elektrizitätszähler als Wirkenergiezähler, für die das Eidgenössische Justiz- und Polizeidepartement gestützt auf Artikel 33 der Messmittelverordnung vom 15. Februar 2006[^39] Bestimmungen erlassen hat, insbesondere Elektrizitätszähler für die Blindenergiemessung, die Leistungsmessung oder die Lastgangbildung,
+  - 10.[^40] naturbelassene Holzpellets und -briketts, sofern sie die Anforderungen nach Anhang 5 Ziffer 32 LRV nicht erfüllen,
+  - 11.[^41] kosmetische Mittel, welche die Anforderungen nach Artikel 6 Absatz 1 der Verordnung des EDI vom 16. Dezember 2016[^42] über kosmetische Mittel nicht erfüllen,
+  - 12.[^43] Tabakfabrikate und Ersatzprodukte, deren Kleinhandelsverpackung nicht nach Artikel 16 Absatz 1 Buchstaben a und b des Tabaksteuergesetzes vom 21. März 1969[^44], in Verbindung mit Artikel 31 der Tabaksteuerverordnung vom 14. Oktober 2009[^45], die Angabe des Kleinhandelspreises in Schweizer Franken sowie die Firmenbezeichnung oder die Reversnummer des inländischen Herstellers oder des Importeurs tragen,
+  - 13.[^46] Nikotinprodukte ohne Tabak zum oralen Gebrauch nach Artikel 3 Buchstabe d des Tabakproduktegesetzes vom 1. Oktober 2021[^47] (TabPG) und elektronische Zigaretten nach Artikel 3 Buchstabe f TabPG ohne Nikotin, deren Verpackung keinen Warnhinweis nach Artikel 14 Absatz 1 Buchstaben b oder e TabPG trägt,
+  - 14.[^48] gleichartige Produkte nach Artikel 2 der Tabakprodukteverordnung vom 28. August 2024[^49] (TabPV), deren Verpackung keinen Warnhinweis aus der Einstufung nach Artikel 3 TabPV und keinen Warnhinweis nach Artikel 13 TabPV trägt.
 
 ###### Art. 3 Überprüfung der Ausnahmen gemäss Artikel 2
 
 Die Ausnahmen in Artikel 2 werden überprüft:
 
 - a. von demjenigen Departement, in dessen Zuständigkeit die entsprechende schweizerische technische Vorschrift fällt, wenn die Europäische Union (EU) in den in Artikel 2 genannten Bereichen neue harmonisierte Vorschriften erlässt oder bestehende harmonisierte Vorschriften ändert;
-- b. vom Bundesrat auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)[^49] alle fünf Jahre.
+- b. vom Bundesrat auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)[^50] alle fünf Jahre.
 
 # 3. Abschnitt: Lebensmittel
 
@@ -132,7 +132,7 @@ Das Gesuch muss enthalten:
 
 <sup>3</sup> Als Nachweis nach Absatz 2 Buchstabe e gilt eine Erklärung der Gesuchstellerin oder des Gesuchstellers, dass das Lebensmittel den massgebenden technischen Vorschriften nach Artikel 16*a* Absatz 1 Buchstabe a THG entspricht; die entsprechenden Rechtserlasse sind mit der amtlichen Fundstelle anzugeben.
 
-<sup>4</sup> Das Gesuch muss in einer Amtssprache des Bundes abgefasst sein. Die Daten und Unterlagen können auf Englisch abgefasst und statt auf Papier auf einem elektronischen Datenträger eingereicht werden. Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^50] kann von den massgebenden technischen Vorschriften eine Übersetzung in eine Amtssprache des Bundes oder in Englisch verlangen.
+<sup>4</sup> Das Gesuch muss in einer Amtssprache des Bundes abgefasst sein. Die Daten und Unterlagen können auf Englisch abgefasst und statt auf Papier auf einem elektronischen Datenträger eingereicht werden. Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^51] kann von den massgebenden technischen Vorschriften eine Übersetzung in eine Amtssprache des Bundes oder in Englisch verlangen.
 
 ###### Art. 5 Prüfung auf Vollständigkeit
 
@@ -152,10 +152,10 @@ Das Gesuch muss enthalten:
 
 Vorbehalten bleiben:
 
-- a. die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 1992[^51];
-- b. die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai 1997[^52].
+- a. die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 1992[^52];
+- b. die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai 1997[^53].
 
-###### Art. 6a[^53] Produktinformation für in der Schweiz nach ausländischen technischen Vorschriften hergestellte und in Verkehr gebrachte Lebensmittel
+###### Art. 6a[^54] Produktinformation für in der Schweiz nach ausländischen technischen Vorschriften hergestellte und in Verkehr gebrachte Lebensmittel
 
 Wird ein Lebensmittel in der Schweiz nach ausländischen technischen Vorschriften hergestellt und in Verkehr gebracht, so muss die Angabe nach Artikel 16*e* Absatz 1 Buchstabe b THG mit folgender Information ergänzt werden:
 
@@ -172,7 +172,7 @@ Wird ein Lebensmittel in der Schweiz nach ausländischen technischen Vorschrifte
 
 <sup>4</sup> Die Abweisung eines Gesuchs erfolgt als Einzelverfügung; sie wird dem SECO mitgeteilt.
 
-<sup>5</sup> Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom 20. Dezember 1968[^54] über das Verwaltungsverfahren.
+<sup>5</sup> Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom 20. Dezember 1968[^55] über das Verwaltungsverfahren.
 
 ###### Art. 8 Inhalt von Allgemeinverfügungen
 
@@ -208,13 +208,13 @@ Die Allgemeinverfügung gilt für gleichartige Lebensmittel:
 
 <sup>2</sup> Werden die einer Allgemeinverfügungen über Lebensmittel zugrunde liegenden technischen Vorschriften in einer Weise geändert, dass öffentliche Interessen nach Artikel 4 Absatz 4 Buchstaben a–e THG gefährdet sind, so widerruft das BLV die Allgemeinverfügung.
 
-###### Art. 10a[^55] Ausschluss von Bewilligungen für bestimmte landwirtschaftliche Erzeugnisse
+###### Art. 10a[^56] Ausschluss von Bewilligungen für bestimmte landwirtschaftliche Erzeugnisse
 
 Herstellern in der Schweiz wird für die folgenden landwirtschaftlichen Erzeugnisse keine Bewilligung nach Artikel 16*c* THG erteilt:
 
-- a. landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die nach der Berg- und Alp-Verordnung vom 25. Mai 2011[^56] gekennzeichnet werden;
-- b.[^57] Wein, der unter die Verordnung des EDI vom 16. Dezember 2016[^58] über Getränke fällt;
-- c. Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 1997[^59] gekennzeichnet werden.
+- a. landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die nach der Berg- und Alp-Verordnung vom 25. Mai 2011[^57] gekennzeichnet werden;
+- b.[^58] Wein, der unter die Verordnung des EDI vom 16. Dezember 2016[^59] über Getränke fällt;
+- c. Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 1997[^60] gekennzeichnet werden.
 
 ###### Art. 11 Gebühren
 
@@ -292,21 +292,21 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>1</sup> Gesundheitsbezogene Angaben für nach Artikel 16*a* Absatz 1 THG in Verkehr gebrachte Lebensmittel richten sich bis zum 31. Dezember 2010 nach den Anforderungen der Lebensmittelgesetzgebung.
 
-<sup>1bis</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.[^60]
+<sup>1bis</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.[^61]
 
-<sup>1ter</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.[^61]
+<sup>1ter</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.[^62]
 
-<sup>1quater</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.[^62]
+<sup>1quater</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.[^63]
 
-<sup>1quinquies</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2015 verlängert.[^63]
+<sup>1quinquies</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2015 verlängert.[^64]
 
-<sup>1sexies</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2017 verlängert.[^64]
+<sup>1sexies</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2017 verlängert.[^65]
 
-<sup>2</sup> Energieeffizienzvorschriften für netzbetriebene, elektrische Normmotoren im Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember 1998[^65].
+<sup>2</sup> Energieeffizienzvorschriften für netzbetriebene, elektrische Normmotoren im Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember 1998[^66].
 
-<sup>3</sup> Nach dem Inkrafttreten von Artikel 6*a* dürfen Lebensmittel, die nach bisherigem Recht gekennzeichnet sind, noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.[^66]
+<sup>3</sup> Nach dem Inkrafttreten von Artikel 6*a* dürfen Lebensmittel, die nach bisherigem Recht gekennzeichnet sind, noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.[^67]
 
-<sup>4</sup> Kosmetische Mittel, welche die Anforderungen nach Artikel 6 Absatz 1 der Verordnung des EDI vom 16. Dezember 2016[^67] über kosmetische Mittel nicht erfüllen, dürfen noch bis zum 31. Dezember 2025 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.[^68]
+<sup>4</sup> Kosmetische Mittel, welche die Anforderungen nach Artikel 6 Absatz 1 der Verordnung des EDI vom 16. Dezember 2016[^68] über kosmetische Mittel nicht erfüllen, dürfen noch bis zum 31. Dezember 2025 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.[^69]
 
 ###### Art. 20 Inkrafttreten
 
@@ -322,7 +322,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^69]
+…[^70]
 
 [^1]: SR 946.51
 [^2]: SR 814.81
@@ -352,44 +352,45 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^26]: SR 941.31
 [^27]: Fassung gemäss Ziff. III der V vom 24. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 280).
 [^28]: SR 730.02
-[^29]: Fassung gemäss Ziff. IV der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 382).
+[^29]: Fassung gemäss Ziff. III der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 300).
 [^30]: Aufgehoben durch Ziff. I der V vom 29. März 2023, mit Wirkung seit 1. März 2024 (AS 2023 179).
 [^31]: Aufgehoben durch Ziff. IV der V vom 21. Mai 2025, mit Wirkung seit 1. Juli 2025 (AS 2025 382).
-[^32]: Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
-[^33]: SR 944.021
-[^34]: Eingefügt durch Ziff. I 4 der V vom 29. Juni 2011 über Anpassungen von Verordnungen im Umweltbereich (AS 2011 3379). Aufgehoben durch Ziff. III der V vom 11. April 2018, mit Wirkung seit 1. Jan. 2023 (AS 2018 1687).
-[^35]: Eingefügt durch Art. 13 der Pelzdeklarationsverordnung vom 7. Dez. 2012 (AS 2013 579). Fassung gemäss Ziff. II der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
-[^36]: SR 944.022
-[^37]: Eingefügt durch Ziff. I der V vom 26. Aug. 2015, in Kraft seit 1. Okt. 2015 (AS 2014 3121).
-[^38]: SR 941.210
-[^39]: Eingefügt durch Ziff. III der V vom 14. Okt. 2015, in Kraft seit 16. Nov. 2015 (AS 2015 4171).
-[^40]: Eingefügt durch Ziff. II der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 9). Berichtigung vom 19. Sept. 2024 (AS 2024 509).
-[^41]: SR 817.023.31
-[^42]: Eingefügt durch Anhang 4 Ziff. II 8 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491, 509).
-[^43]: SR 641.31
-[^44]: SR 641.311
-[^45]: Eingefügt durch Anhang 4 Ziff. II 8 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491, 509).
-[^46]: SR 818.32
-[^47]: Eingefügt durch Anhang 4 Ziff. II 8 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491, 509).
-[^48]: SR 818.321
-[^49]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^50]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^51]: SR 232.11
-[^52]: SR 910.12
-[^53]: Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2017 (AS 2016 2701).
-[^54]: SR 172.021
-[^55]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5821).
-[^56]: SR 910.19
-[^57]: Fassung gemäss Ziff. I der V vom 12. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2631).
-[^58]: SR 817.022.12
-[^59]: SR 910.18
-[^60]: Eingefügt durch Ziff. III der V vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010 (AS 2010 4611).
-[^61]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5821).
-[^62]: Eingefügt durch Ziff. II der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6809).
-[^63]: Eingefügt durch Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3669).
-[^64]: Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2016 (AS 2016 2701).
-[^65]: SR 730.01
-[^66]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4421).
-[^67]: SR 817.023.31
-[^68]: Eingefügt durch Ziff. II der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 9).
-[^69]: Die Änd. können unter AS 2010 2631 konsultiert werden.
+[^32]: Aufgehoben durch Ziff. III der V vom 27. Mai 2026, mit Wirkung seit 1. Juli 2026 (AS 2026 300).
+[^33]: Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
+[^34]: SR 944.021
+[^35]: Eingefügt durch Ziff. I 4 der V vom 29. Juni 2011 über Anpassungen von Verordnungen im Umweltbereich (AS 2011 3379). Aufgehoben durch Ziff. III der V vom 11. April 2018, mit Wirkung seit 1. Jan. 2023 (AS 2018 1687).
+[^36]: Eingefügt durch Art. 13 der Pelzdeklarationsverordnung vom 7. Dez. 2012 (AS 2013 579). Fassung gemäss Ziff. II der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^37]: SR 944.022
+[^38]: Eingefügt durch Ziff. I der V vom 26. Aug. 2015, in Kraft seit 1. Okt. 2015 (AS 2014 3121).
+[^39]: SR 941.210
+[^40]: Eingefügt durch Ziff. III der V vom 14. Okt. 2015, in Kraft seit 16. Nov. 2015 (AS 2015 4171).
+[^41]: Eingefügt durch Ziff. II der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 9). Berichtigung vom 19. Sept. 2024 (AS 2024 509).
+[^42]: SR 817.023.31
+[^43]: Eingefügt durch Anhang 4 Ziff. II 8 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491, 509).
+[^44]: SR 641.31
+[^45]: SR 641.311
+[^46]: Eingefügt durch Anhang 4 Ziff. II 8 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491, 509).
+[^47]: SR 818.32
+[^48]: Eingefügt durch Anhang 4 Ziff. II 8 der Tabakprodukteverordnung vom 28. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 491, 509).
+[^49]: SR 818.321
+[^50]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^51]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^52]: SR 232.11
+[^53]: SR 910.12
+[^54]: Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2017 (AS 2016 2701).
+[^55]: SR 172.021
+[^56]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5821).
+[^57]: SR 910.19
+[^58]: Fassung gemäss Ziff. I der V vom 12. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2631).
+[^59]: SR 817.022.12
+[^60]: SR 910.18
+[^61]: Eingefügt durch Ziff. III der V vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010 (AS 2010 4611).
+[^62]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5821).
+[^63]: Eingefügt durch Ziff. II der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6809).
+[^64]: Eingefügt durch Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3669).
+[^65]: Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2016 (AS 2016 2701).
+[^66]: SR 730.01
+[^67]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4421).
+[^68]: SR 817.023.31
+[^69]: Eingefügt durch Ziff. II der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 9).
+[^70]: Die Änd. können unter AS 2010 2631 konsultiert werden.
