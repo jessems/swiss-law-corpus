@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2025-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20250210/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20250210-it-xml-5.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20260701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 10 febbraio 2025)
+del 16 gennaio 2019 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -168,10 +168,10 @@ Allegato 1
 | 222. 1. Parcheggio su una corsia ciclabile (art. 19 cpv. 2 lett. d ONC) fino a 60 minuti | 120 |
 | 2. Fermata su una corsia ciclabile ostacolando la circolazione dei ciclisti (art. 40 cpv. 3 ONC) | 80 |
 | 223. Parcheggio sulla carreggiata attigua a una corsia ciclabile (art. 19 cpv. 2 lett. d ONC) fino a 60 minuti | 120 |
-| 224. 1. Parcheggio sulle rotaie di una tranvia o di una ferrovia su strada (art. 19 cpv. 2 lett. a e 25 cpv. 5 ONC) fino a 60 minuti | 120 |
-| 2. Fermata sulle rotaie di una tranvia o di una ferrovia su strada (art. 25 cpv. 5 ONC) | 80 |
-| 225. 1. Parcheggio a meno di 1,5 m dalla rotaia più vicina di una tranvia o di una ferrovia su strada (art. 19 cpv. 2 lett. a e 25 cpv. 5 ONC) fino a 60 minuti | 120 |
-| 2. Fermata a meno di 1,5 m dalla rotaia più vicina di una tranvia o di una ferrovia su strada (art. 25 cpv. 5 ONC) | 80 |
+| 224. 1. Parcheggio sulle rotaie del tram (art. 19 cpv. 2 lett. a e 25 cpv. 5 ONC) fino a 60 minuti | 120 |
+| 2. Fermata sulle rotaie del tram (art. 25 cpv. 5 ONC) | 80 |
+| 225. 1. Parcheggio a meno di 1,5 m dalla rotaia più vicina del tram (art. 19 cpv. 2 lett. a e 25 cpv. 5 ONC) fino a 60 minuti | 120 |
+| 2. Fermata a meno di 1,5 m dalla rotaia più vicina del tram (art. 25 cpv. 5 ONC) | 80 |
 | 226. 1. Parcheggio su una corsia d’emergenza di un’autostrada (art. 36 cpv. 3 ONC) fino a 60 minuti | 120 |
 | 2. Fermata su una corsia d’emergenza di un’autostrada, salvo in casi di necessità (art. 36 cpv. 3 ONC) | 80 |
 | 227. 1. Parcheggio su una corsia d’emergenza di una semiautostrada (art. 36 cpv. 3 ONC) fino a 60 minuti | 120 |
@@ -324,7 +324,7 @@ Allegato 1
 | 23. «Ciclopista e strada pedonale» (2.63, 2.63.1; art. 27 cpv. 1 e 43 cpv. 2 LCStr) | 100 |
 | 24. «Divieto di circolazione per i rimorchi eccettuati i semirimorchi e i rimorchi ad asse centrale» (2.09.1; art. 27 cpv. 1 LCStr e art. 19 cpv. 1 lett. f<sup>bis</sup> OSStr) | 100 |
 | 25. Inosservanza del segnale «Divieto di sorpasso per gli autocarri» sulle autostrade (2.45; art. 27 cpv. 1 LCStr e art. 26 cpv. 2 OSStr) | 100 |
-| 305. Circolare sul tracciato di una tranvia (art. 27 cpv. 1 e 43 cpv. 1 LCStr) | 60 |
+| 305. Circolare sul tracciato del tram (art. 27 cpv. 1 e 43 cpv. 1 LCStr) | 60 |
 | 306. 1. Inosservanza dell’ordine di preselezione non rispettando la freccia di direzione demarcata sulla carreggiata (art. 27 cpv. 1 LCStr e art. 74 cpv. 2 OSStr) | 100 |
 | 2. Inosservanza dell’ordine di preselezione non rispettando la freccia con i contorni dei segnali luminosi (art. 27 cpv. 1 LCStr e art. 68 cpv. 1<sup>bis</sup> OSStr) | 100 |
 | 3. Non seguire la corsia nella direzione indicata dalla freccia (incluso eventuale oltrepassare una linea di sicurezza che delimita le corsie nella medesima direzione [6.01]; art. 27 cpv. 1 LCStr, art. 73 cpv. 6 lett. a e art. 74 cpv. 1 e 2 OSStr) | 100 |
@@ -341,10 +341,12 @@ Allegato 1
 | 313. 1. Omissione di portare il casco di protezione quale conducente di motoveicoli, di quadricicli leggeri a motore, di quadricicli a motore e di tricicli a motore (art. 3*b*ONC) | 60 |
 | 2. Trasporto di fanciulli di età inferiore ai 12 anni senza casco di protezione su motoveicoli, quadricicli leggeri a motore, quadricicli a motore e tricicli a motore (art. 3*b* cpv. 1 ONC) | 60 |
 | 314. 1. Non utilizzare la corsia più a destra di una strada a più corsie, tranne in caso di sorpasso, preselezione, circolazione in colonne parallele o all’interno di località (art. 8 cpv. 1 ONC) | 60 |
-| 2. Superare veicoli sulla destra, su una strada a più corsie, nelle località (art. 8 cpv. 3 ONC) | 140 |
+| 2. Sorpassare a destra con manovre di uscita e di rientro su strade principali e secondarie a più corsie (art. 8 cpv. 3 ONC) | 140 |
 | 3. Sorpassare a destra con manovre di uscita e di rientro su autostrade e semiautostrade a più corsie (art. 36 cpv. 5 ONC) | 250 |
+| 4. Superamento sulla destra non ammesso su strade principali e secondarie a più corsie (art. 8 cpv. 3 ONC) | 100 |
+| 5. Superamento sulla destra non ammesso su autostrade e semiautostrade a più corsie (art. 36 cpv. 5 ONC) | 200 |
 | 315. Cambiare corsia, per sorpassare, su un tratto di strada che serve alla preselezione (art. 13 cpv. 3 ONC) | 100 |
-| 316. Fermata o parcheggio sul margine sinistro della carreggiata sebbene a destra non vi siano rotaie di una tranvia o di una ferrovia su strada, non sia segnalato un divieto di parcheggio o di fermata e la strada sia larga (art. 18 cpv. 1 e 19 cpv. 2 lett. a ONC) | 60 |
+| 316. Fermata o parcheggio sul margine sinistro della carreggiata sebbene a destra non vi siano rotaie del tram, non sia segnalato un divieto di parcheggio o di fermata e la strada sia larga (art. 18 cpv. 1 e 19 cpv. 2 lett. a ONC) | 60 |
 | 317. Lasciare il veicolo senza togliere le chiavi di contatto (art. 22 cpv. 1 ONC) | 60 |
 | 318. 1. Non collocare il segnale di veicolo fermo (art. 23 cpv. 2 ONC) | 60 |
 | 2. Collocare il segnale di veicolo fermo non conformemente alle prescrizioni (art. 23 cpv. 2 ONC) | 40 |
@@ -401,6 +403,7 @@ Allegato 1
 | 340. Arrestarsi con un veicolo a motore su un’autostrada o semiautostrada, se il veicolo a motore si è fermato sulla corsia di emergenza o su un posto di fermata per veicoli di panna a causa della mancanza di carburante o di energia elettrica (art. 29 LCStr) | 120 |
 | 341. Oltrepassare o passare sopra una linea di sicurezza nelle località (art. 34 cpv. 2 LCStr e art. 73 cpv. 6 lett. a OSStr) | 140 |
 | 342. Oltrepassare o passare sopra una superficie vietata al traffico nelle località (art. 27 cpv. 1 LCStr e art. 78 OSStr) | 140 |
+| 343. Circolare a sinistra di un’isola spartitraffico, una superficie vietata al traffico o un ostacolo al centro della carreggiata (art. 7 ONC) | 100 |
 | 4. Conducenti di veicoli a motore: prescrizioni sulla costruzione e l’equipaggiamento |  |
 | 400. Mancanza a bordo |  |
 | 1. del triangolo di sicurezza (art. 90 cpv. 2 OETV[^13]) | 40 |
@@ -470,7 +473,7 @@ Allegato 1
 | 1. «Divieto generale di circolazione nelle due direzioni» (2.01; art. 27 cpv. 1 LCStr e art. 18 cpv. 1 OSStr) | 30 |
 | 2. «Divieto di accesso» (2.02; art. 27 cpv. 1 LCStr e art. 18 cpv. 3 OSStr) | 30 |
 | 3. «Divieto di circolazione per i velocipedi e i ciclomotori» (2.05; art. 27 cpv. 1 LCStr e art. 19 cpv. 1 lett. c OSStr) | 30 |
-| 4. «Divieto di circolazione per i ciclomotori» (2.06; art. 27 cpv. 1 LCStr e art. 19 cpv. 1 lett. c OSStr) | 30 |
+| 4. «Divieto di circolazione per i ciclomotori» (2.06; art. 27 cpv. 1 LCStr, art. 19 cpv. 1 lett. c e art. 64*a* cpv. 2 e 4 OSStr) | 30 |
 | 5. «Direzione a destra» (2.32; art. 27 cpv. 1 LCStr e art. 24 cpv. 1 lett. a OSStr) | 30 |
 | 6. «Direzione a sinistra» (2.33; art. 27 cpv. 1 LCStr e art. 24 cpv. 1 lett. a OSStr) | 30 |
 | 7. «Ostacolo da scansare a destra» (2.34; art. 27 cpv. 1 LCStr e art. 24 cpv. 1 lett. b OSStr) | 30 |
@@ -509,6 +512,7 @@ Allegato 1
 | 623. Inosservanza dell’obbligo di dare la precedenza sui passaggi pedonali (art. 33 LCStr, art. 6 cpv. 1 e 2 ONC) | 40 |
 | 624. Impiego, durante la guida, di un telefono senza dispositivo «mani libere» (art. 3 cpv. 1 ONC) | 40 |
 | 625. Superamento della velocità massima consentita o segnalata da parte di persone su ciclomotori, dopo la detrazione del margine di incertezza dovuto alla misura e agli apparecchi definito dall’USTRA (art. 27 cpv. 1 LCStr, art. 4*a*cpv. 1 e 42 cpv. 4 ONC, art. 22 cpv. 1, 22*a*, 22*b* cpv. 2 e 22*c* cpv. 1 OSStr) | 30 |
+| 626. Circolare a sinistra di un’isola spartitraffico, una superficie vietata al traffico o un ostacolo al centro della carreggiata (art. 7 ONC) | 30 |
 | 7. Ciclisti, ciclomotoristi e conducenti di risciò elettrici; prescrizioni concernenti la costruzione e l’equipaggiamento e disposizioni amministrative |  |
 | 700. 1. ... |  |
 | 2. Uso di un ciclomotore o di un risciò elettrico senza targa o senza contrassegno valido benché sia stata stipulata l’assicurazione (art. 90 e 94 cpv. 6 OAC; art. 176 cpv. 4 OETV) | 60 |

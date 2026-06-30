@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2025-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20250210/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20250210-de-xml-5.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20260701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 10. Februar 2025)
+vom 16. Januar 2019 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -341,8 +341,10 @@ Anhang 1
 | 313. 1. Nichttragen des Schutzhelmes durch die Führerin oder den Führer von Motorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen (Art. 3*b*VRV) | 60 |
 | 2. Mitführen eines Kindes unter 12 Jahren ohne Helm auf Motorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen (Art. 3*b* Abs. 1 VRV) | 60 |
 | 314. 1. Nichtbenützen des äussersten Fahrstreifens rechts auf Strassen mit mehreren Fahrstreifen, sofern nicht überholt, eingespurt, in parallelen Kolonnen oder innerorts gefahren wird (Art. 8 Abs. 1 VRV) | 60 |
-| 2. Rechtsüberholen durch Ausschwenken und Wiedereinbiegen auf Strassen mit mehreren Fahrstreifen innerorts <br>(Art. 8 Abs. 3 VRV) | 140 |
+| 2. Rechtsüberholen durch Ausschwenken und Wiedereinbiegen auf Haupt- und Nebenstrassen mit mehreren Fahrstreifen (Art. 8 Abs. 3 VRV) | 140 |
 | 3. Rechtsüberholen durch Ausschwenken und Wiedereinbiegen auf Autobahnen und Autostrassen mit mehreren Fahrstreifen <br>(Art. 36 Abs. 5 VRV) | 250 |
+| 4. Unzulässiges Rechtsvorbeifahren auf Haupt- und Nebenstrassen mit mehreren Fahrstreifen (Art. 8 Abs. 3 VRV) | 100 |
+| 5. Unzulässiges Rechtsvorbeifahren auf Autobahnen und Autostrassen mit mehreren Fahrstreifen (Art. 36 Abs. 5 VRV) | 200 |
 | 315. Wechseln auf andern Fahrstreifen zum Überholen auf Einspurstrecke (Art. 13 Abs. 3 VRV) | 100 |
 | 316. Halten oder Parkieren auf der linken Strassenseite, obwohl rechts kein Strassenbahngeleise verläuft, kein Parkverbot oder Halteverbot signalisiert und die Strasse breit ist (Art. 18 Abs. 1 und 19 Abs. 2 Bst. a VRV) | 60 |
 | 317. Verlassen des Fahrzeuges, ohne den Zündungsschlüssel wegzunehmen (Art. 22 Abs. 1 VRV) | 60 |
@@ -401,6 +403,7 @@ Anhang 1
 | 340. Stehenbleiben mit einem Motorfahrzeug auf Autobahnen und Autostrassen, wenn das Motorfahrzeug auf dem Pannenstreifen oder auf einem Abstellplatz für Pannenfahrzeuge wegen Mangel an Treibstoff oder elektrischer Energie zum Stillstand gekommen ist (Art. 29 SVG) | 120 |
 | 341. Überfahren oder Überqueren einer Sicherheitslinie innerorts (Art. 34 Abs. 2 SVG und Art. 73 Abs. 6 Bst. a SSV) | 140 |
 | 342. Überfahren oder Überqueren einer Sperrfläche innerorts (Art. 27 Abs. 1 SVG und Art. 78 SSV) | 140 |
+| 343. Linkseitiges Umfahren einer Verkehrsinsel, einer Sperrfläche oder eines Hindernisses in der Mitte der Fahrbahn (Art. 7 VRV) | 100 |
 | 4. Motorfahrzeugführerinnen und ‑führer, Bau- und Ausrüstungsvorschriften |  |
 | 400. Nichtmitführen |  |
 | 1. des Pannendreiecks (Art. 90 Abs. 2 VTS[^13]) | 40 |
@@ -470,7 +473,7 @@ Anhang 1
 | 1. «Allgemeines Fahrverbot in beiden Richtungen» (2.01; Art. 27 Abs. 1 SVG und Art. 18 Abs. 1 SSV) | 30 |
 | 2. «Einfahrt verboten» (2.02; Art. 27 Abs. 1 SVG und Art. 18 Abs. 3 SSV) | 30 |
 | 3. «Verbot für Fahrräder und Motorfahrräder» (2.05; Art. 27 Abs. 1 SVG und Art. 19 Abs. 1 Bst. c SSV) | 30 |
-| 4. «Verbot für Motorfahrräder» (2.06; Art. 27 Abs. 1 SVG und Art. 19 Abs. 1 Bst. c SSV) | 30 |
+| 4. «Verbot für Motorfahrräder» (2.06; Art. 27 Abs. 1 SVG, Art. 19 Abs. 1 Bst. c sowie Art. 64*a* Abs. 2 und 4 SSV) | 30 |
 | 5. «Fahrtrichtung rechts» (2.32; Art. 27 Abs. 1 SVG und Art. 24 Abs. 1 Bst. a SSV) | 30 |
 | 6. «Fahrtrichtung links» (2.33; Art. 27 Abs. 1 SVG und Art. 24 Abs. 1 Bst. a SSV) | 30 |
 | 7. «Hindernis rechts umfahren» (2.34; Art. 27 Abs. 1 SVG und Art. 24 Abs. 1 Bst. b SSV) | 30 |
@@ -509,6 +512,7 @@ Anhang 1
 | 623. Nichtgewähren des Vortritts bei Fussgängerstreifen (Art. 33 SVG, Art. 6 Abs. 1 und 2 VRV) | 40 |
 | 624. Verwenden eines Telefons ohne Freisprecheinrichtung während der Fahrt (Art. 3 Abs. 1 VRV) | 40 |
 | 625. Überschreiten der allgemeinen oder signalisierten Höchstgeschwindigkeit durch Personen auf Motorfahrrädern nach Abzug der vom ASTRA festgelegten Geräte- und Messunsicherheit (Art. 27 Abs. 1 SVG, Art. 4*a* Abs. 1 und 42 Abs. 4 VRV, Art. 22 Abs. 1, 22*a*, 22*b* Abs. 2 und 22*c* Abs. 1 SSV) | 30 |
+| 626. Linkseitiges Umfahren einer Verkehrsinsel, einer Sperrfläche oder eines Hindernisses in der Mitte der Fahrbahn (Art. 7 VRV) | 30 |
 | 7. Radfahrerinnen und Radfahrer sowie Führerinnen und Führer von Motorfahrrädern und Elektro-Rikschas, Bau- und Ausrüstungsvorschriften und administrative Bestimmungen |  |
 | 700. 1. … |  |
 | 2. Benützen eines Motorfahrrades oder einer Elektro-Rikscha ohne Kontrollschild oder ohne gültige Vignette bei bestehender Versicherung (Art. 90 und 94 Abs. 6 VZV; Art. 176 Abs. 4 VTS) | 60 |
