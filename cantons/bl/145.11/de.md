@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2026-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/4386/show_as_json"
+version: "2026-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/4460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dienstordnung<br>der Sicherheitsdirektion
 
 (Do SID)
 
-Vom 17.12.2024 (Stand 01.01.2026)
+Vom 17.12.2024 (Stand 01.07.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -158,7 +158,8 @@ beschliesst:
 - c. Kriminalpolizei;
 - d. Verkehrspolizei;
 - e. Planung und Einsatz;
-- f. Kommandobereiche.
+- f. \* Betriebsmanagement;
+- g. \* Polizeitechnik.
 
 ###### § 17 Aufgaben
 
@@ -367,12 +368,16 @@ GS 2024.076
 | 17.12.2024 | 01.01.2025 | Erlass | Erstfassung | GS 2024.076 |
 | 16.12.2025 | 01.01.2026 | § 26 Abs. 1, Bst. b. | geändert | GS 2025.079 |
 | 16.12.2025 | 01.01.2026 | § 26 Abs. 1, Bst. b., 2. | geändert | GS 2025.079 |
+| 28.04.2026 | 01.07.2026 | § 16 Abs. 1, Bst. f. | geändert | 2026.020 |
+| 28.04.2026 | 01.07.2026 | § 16 Abs. 1, Bst. g. | eingefügt | 2026.020 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.12.2024 | 01.01.2025 | Erstfassung | GS 2024.076 |
+| § 16 Abs. 1, Bst. f. | 28.04.2026 | 01.07.2026 | geändert | 2026.020 |
+| § 16 Abs. 1, Bst. g. | 28.04.2026 | 01.07.2026 | eingefügt | 2026.020 |
 | § 26 Abs. 1, Bst. b. | 16.12.2025 | 01.01.2026 | geändert | GS 2025.079 |
 | § 26 Abs. 1, Bst. b., 2. | 16.12.2025 | 01.01.2026 | geändert | GS 2025.079 |
 
