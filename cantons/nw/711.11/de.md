@@ -1,25 +1,25 @@
 ---
 jurisdiction: "NW"
 number: "711.11"
-title: "Vollzugsverordnung zum Gesundheitsgesetz"
+title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2025-12-31"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/711.11/versions/1404/show_as_json"
+version: "2026-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/711.11/versions/1522/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32145"
 format: "lexwork"
 ---
 
 711.11
 
-Vollzugsverordnung<br>zum Gesundheitsgesetz
+Verordnung<br>zum Gesundheitsgesetz \*
 
 (Gesundheitsverordnung, GesV)
 
-vom 03.02.2009 (Stand 31.12.2025)
+vom 03.02.2009 (Stand 01.07.2026)
 
 Der Regierungsrat von Nidwalden,
 
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 21–23, 40, 62, 78 und 91 des Gesetzes vom 30. Mai 2007 zur Erhaltung und Förderung der Gesundheit (Gesundheitsgesetz, GesG)[^1],
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 21–23, 40, 62, 78 und 91 des Gesetzes vom 30. Mai 2007 zur Erhaltung und Förderung der Gesundheit (Gesundheitsgesetz, GesG)[^1], \*
 
 beschliesst:
 
@@ -35,15 +35,7 @@ beschliesst:
 - 2. als Psychotherapeutin oder Psychotherapeut gemäss Psychologieberufegesetz (PsyG)[^3];
 - 3. in einem Gesundheitsberuf gemäss Gesundheitsberufegesetz (GesBG)[^4];
 - 4. als weitere Leistungserbringer gemäss Krankenversicherungsgesetz (KVG)[^5];
-- 5. in weiteren Berufen mit besonderem Gefährdungspotential gemäss Art. 21 GesG[^6]:
-  -  Akupunkteurinnen und Akupunkteure;
-  -  Dentalhygienikerinnen und Dentalhygieniker;
-  -  Drogistinnen und Drogisten;
-  -  Homöopathinnen und Homöopathen;
-  -  Naturheilpraktikerinnen und Naturheilpraktiker mit höherer Fachprüfung (HFP);
-  -  Podologinnen und Podologen;
-  -  Therapeutinnen und Therapeuten der traditionellen chinesischen Medizin (TCM);
-  -  medizinische Masseurinnen und medizinische Masseure.
+- 5. \* in einem Beruf gemäss der interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^6] (Art. 12ter i.V.m. Art. A1-1), der im Nationalen Register der nicht-universitären Gesundheitsberufe (NAREG) aufgeführt ist.
 
 <sup>2</sup> Die Berufsausübungsbewilligung kann nur einer natürlichen Person erteilt werden.
 
@@ -67,7 +59,7 @@ beschliesst:
 - 5. Nachweis über die Absolvierung der verlangten praktischen Tätigkeit nach Ausbildungsabschluss;
 - 5a. \* Nachweis hinreichender Deutschkenntnisse für die dem Medizinalberufe-[^7], dem Psychologieberufe-[^8] und dem Gesundheitsberufegesetz[^9] unterstehenden Gesundheitsfachpersonen;
 - 6. \* Angaben und Zeugnisse betreffend die bisherige Tätigkeit einschliesslich der Unbedenklichkeitserklärung vorgängiger Bewilligungsbehörden;
-- 7. aktueller Auszug aus dem Zentralstrafregister;
+- 7. \* höchstens drei Monate alter Auszug aus dem Strafregister;
 - 8. Nachweis über den Abschluss einer Berufshaftpflichtversicherung, die das spezifische Berufsrisiko hinreichend abdeckt.
 
 <sup>2</sup> Inhaberinnen und Inhaber eines ausländischen Diploms oder Fähigkeitsausweises haben auf Verlangen der Bewilligungsinstanz zusätzlich folgende Unterlagen einzureichen:
@@ -91,7 +83,10 @@ beschliesst:
 
 ###### § 5 Meldung
 
-<sup>1</sup> Gesundheitsfachpersonen haben der Bewilligungsinstanz die Aufnahme der Tätigkeit, das Praxisdomizil sowie dessen Änderung, Namensänderungen und die definitive Aufgabe der beruflichen Tätigkeit binnen 30 Tagen zu melden.
+<sup>1</sup> Gesundheitsfachpersonen haben der Bewilligungsinstanz innert 30 Tagen zu melden: \*
+
+- 1. \* die Aufnahme ihrer Tätigkeit, das Praxisdomizil sowie dessen Änderung, Namensänderungen und die definitive Aufgabe der beruflichen Tätigkeit;
+- 2. \* Änderungen von Sachverhalten, die Voraussetzung für die Bewilligungserteilung sind.
 
 ## 1.3 Stellvertretung
 
@@ -99,9 +94,9 @@ beschliesst:
 
 <sup>1</sup> Wer eine Stellvertretung übernimmt, muss in der Regel dieselben Voraussetzungen erfüllen wie diejenige Gesundheitsfachperson, die vertreten wird.
 
-<sup>2</sup> Erfolgt die Stellvertretung durch eine Gesundheitsfachperson, die im Kanton bereits eine entsprechende Berufsausübungsbewilligung hat, genügt eine Meldung an die Bewilligungsinstanz mit den Angaben über die Personalien und die Zeitdauer der Stellvertretung.
+<sup>2</sup> Erfolgt die Stellvertretung durch eine Gesundheitsfachperson, die im Kanton über eine entsprechende Berufsausübungsbewilligung verfügt, hat die vertretene Gesundheitsfachperson der Bewilligungsinstanz die Personalien und die Zeitdauer der Stellvertretung zu melden. \*
 
-<sup>3</sup> Erfolgt die Stellvertretung durch eine Gesundheitsfachperson, die in einem anderen Kanton eine entsprechende Berufsausübungsbewilligung hat, sind zusätzlich Kopien der Diplome und der Berufsausübungsbewilligung des anderen Kantons einzureichen.
+<sup>3</sup> Erfolgt die Stellvertretung durch eine Gesundheitsfachperson, die in einem anderen Kanton über eine entsprechende Berufsausübungsbewilligung verfügt, hat die vertretene Gesundheitsfachperson der Bewilligungsinstanz die Bewilligung einzureichen und die Zeitdauer der Stellvertretung bekanntzugeben. \*
 
 ## 1.4 Bewilligungsvoraussetzungen
 
@@ -121,82 +116,31 @@ beschliesst:
 
 ### 1.4.3 Weitere Berufe mit besonderem Gefährdungspotenzial
 
-###### § 9 Akupunkteurinnen und Akupunkteure
+###### § 9 Voraussetzungen 1. Allgemein \*
 
-<sup>1</sup> Eine Berufsausübungsbewilligung als Akupunkteurin beziehungsweise Akupunkteur erhält, wer über eine vom Amt anerkannte Ausbildung verfügt.
+<sup>1</sup> Für die Berufe der interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^17] (Art. 12ter i.V.m. Art. A1-1) gelten die Voraussetzungen für den Abschluss gemäss Art. A1-1. \*
 
-<sup>2</sup> Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung mit mindestens 1500 Stunden direkten Unterrichts (Präsenzzeit), die hinreichende Kenntnisse unter anderem in den folgenden Gebieten vermittelt:
+<sup>2–5</sup> … \*
 
-- 1. Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene und Psychosomatik, System und Gesetzgebung des Gesundheitswesens (mindestens 500 Stunden);
-- 2. Anamnese, Befunderhebung, Meridiansysteme, Elementenlehre, Lokalisation und saubere Nadeltechnik nach den Regeln der Akupunktur (mindestens 1'000 Stunden).
+###### § 9a \* 2. Naturheilpraktikerinnen und Naturheilpraktiker
 
-<sup>3</sup> … \*
+<sup>1</sup> Naturheilpraktikerinnen und Naturheilpraktiker haben über ein eidgenössisches Diplom zu verfügen.
 
-<sup>4</sup> Das Amt berücksichtigt bei der Anerkennung der Ausbildung die Anforderungen der Berufsverbände.
+<sup>2</sup> Inhaberinnen oder Inhaber eines Zertifikats der Organisation der Arbeitswelt Alternativmedizin Schweiz (Zertifikat OdA AM) erhalten eine auf fünf Jahre befristete Berufsausübungsbewilligung.
 
-<sup>5</sup> Das Amt kann andere gleichwertige Ausbildungsgänge anerkennen.
+###### § 9b \* 3. Podologinnen und Podologen
 
-###### § 10 \* …
+<sup>1</sup> Podologinnen und Podologen haben über eine eidgenössische höhere Fachprüfung zu verfügen.
 
-###### § 11 Dentalhygienikerinnen und Dentalhygieniker
+<sup>2</sup> Das selbständige Erbringen von Leistungen für Risikogruppen, das Erstellen von fachlich komplexen Behandlungsplänen und die Interpretation von fachlich komplexen ärztlichen Diagnosen und Verordnungen ist Bewilligungsinhaberinnen und -inhabern vorbehalten, die über einen der folgenden Nachweise verfügen:
 
-<sup>1</sup> Eine Berufsausübungsbewilligung als Dentalhygienikerin beziehungsweise Dentalhygieniker erhält, wer die eidgenössische höhere Fachprüfung bestanden hat.
+- 1. den eidgenössischen Fähigkeitsausweis als diplomierte Podologin HF oder diplomierter Podologe HF;
+- 2. ein vom Schweizerischen Podologen-Verband anerkanntes Diplom; oder
+- 3. einen vom Schweizerischen Roten Kreuz als gleichwertig anerkannten ausländischen Fähigkeitsausweis.
 
-<sup>2</sup> … \*
+<sup>3</sup> Der Begriff «Risikogruppen» richtet sich nach der Definition der Risikogruppen des Schweizerischen Podologen-Verbands.
 
-<sup>3</sup> Über die Anerkennung gleichwertiger ausländischer Diplome und Ausweise entscheidet das Schweizerische Rote Kreuz. \*
-
-###### § 12 Drogistinnen und Drogisten
-
-<sup>1</sup> Eine Berufsausübungsbewilligung erhält, wer das eidgenössische Diplom als Drogistin oder Drogist mit Diplom der Höheren Fachschule erworben hat.
-
-<sup>2</sup> Über die Anerkennung gleichwertiger ausländischer Diplome und Ausweise entscheidet das Staatssekretariat für Bildung, Forschung und Innovation (SBFI). \*
-
-###### § 13 Homöopathinnen und Homöopathen
-
-<sup>1</sup> Eine Berufsausübungsbewilligung als Homöopathin beziehungsweise Homöopath erhält, wer über eine vom Amt anerkannte Ausbildung verfügt.
-
-<sup>2</sup> Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung mit mindestens 1'200 Stunden direkten Unterrichts in Theorie und Praxis (Präsenzzeit), die hinreichende Kenntnisse unter anderem in den folgenden Gebieten vermittelt:
-
-- 1. Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, Psychosomatik, System und Gesetzgebung des Gesundheitswesens (mindestens 500 Stunden);
-- 2. Anamnese, Symptomatologie, Hierarchisierung und Repertorisation nach den Regeln der Homöopathie.
-
-<sup>3</sup> … \*
-
-<sup>4</sup> Bei Personen mit einem Abschluss in Pharmazie, in einem Beruf der Gesundheitspflege oder mit einem ausländischen Diplom kann das Amt andere Ausbildungen ganz oder teilweise anerkennen, wenn diese gleichwertig sind.
-
-###### § 14 \* Naturheilpraktikerinnen und Naturheilpraktiker HFP
-
-<sup>1</sup> Eine Berufsausübungsbewilligung als Naturheilpraktikerin beziehungsweise Naturheilpraktiker HFP erhält, wer das eidgenössische Diplom als Naturheilpraktikerin beziehungsweise Naturheilpraktiker HFP erworben hat.
-
-<sup>2</sup> Über die Anerkennung gleichwertiger ausländischer Diplome und Ausweise entscheidet das Schweizerische Rote Kreuz.
-
-###### § 15 \* …
-
-###### § 16 \* Podologinnen und Podologen
-
-<sup>1</sup> Eine Berufsausübungsbewilligung als Podologin beziehungsweise Podologe erhält, wer die eidgenössische höhere Fachprüfung bestanden hat.
-
-<sup>2</sup> Über die Anerkennung gleichwertiger ausländischer Diplome und Ausweise entscheidet das Schweizerische Rote Kreuz.
-
-###### § 17–18 \* …
-
-###### § 19 Therapeutinnen und Therapeuten der TCM
-
-<sup>1</sup> Eine Berufsausübungsbewilligung als Therapeutin beziehungsweise Therapeut der Traditionellen Chinesischen Medizin (TCM) erhält, wer über eine vom Amt anerkannte Ausbildung verfügt.
-
-<sup>2</sup> Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung mit mindestens 1'500 Stunden direkten Unterrichts (Präsenzzeit), die hinreichende Kenntnisse unter anderem in den folgenden Gebieten vermittelt:
-
-- 1. Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, Psychosomatik, Heilkräuterkunde, System und Gesetzgebung des Gesundheitswesens (mindestens 600 Stunden);
-- 2. Anamnese, Feststellung von Krankheiten und Verletzungen sowie anderen gesundheitlichen Störungen, Meridiansysteme, Elementenlehre und Therapieformen nach den Regeln der TCM.
-
-<sup>3</sup> … \*
-
-###### § 19a \* Medizinische Masseurinnen und Masseure EFA
-
-<sup>1</sup> Eine Berufsausübungsbewilligung als medizinische Masseurin beziehungsweise medizinischer Masseur EFA erhält, wer den eidgenössischen Fachausweis als medizinische Masseurin beziehungsweise medizinischer Masseur EFA erworben hat.
-
-<sup>2</sup> Über die Anerkennung gleichwertiger ausländischer Diplome und Ausweise entscheidet das Schweizerische Rote Kreuz.
+###### § 10–19a \* …
 
 ## 1.5 Besondere Bestimmungen
 
@@ -227,19 +171,12 @@ beschliesst:
 - 2. Pflegeheime und Pflegeabteilungen;
 - 3. Geburtshäuser.
 
-<sup>2</sup> Das Amt erteilt die Betriebsbewilligung für folgende Organisationen und Einrichtungen gemäss KVG[^17]:
+<sup>2</sup> Das Amt erteilt die Betriebsbewilligung für weitere Organisationen und Einrichtungen als Leistungserbringer gemäss KVG[^18]. \*
 
-- 1. Organisationen der Krankenpflege und Hilfe zu Hause (Spitex);
-- 2. Organisationen der Ergotherapie;
-- 3. Laboratorien;
-- 4. Abgabestellen für Mittel und Gegenstände;
-- 5. Transport- und Rettungsunternehmen;
-- 6. Heilbäder.
-
-<sup>3</sup> Das Amt erteilt auf Antrag der Kantonsapothekerin beziehungsweise des Kantonsapothekers die Betriebsbewilligung für:
+<sup>3</sup> Es erteilt mit Unterstützung der Kantonsapothekerin oder dem Kantonsapotheker die Betriebsbewilligung für: \*
 
 - 1. Öffentliche Apotheken, Spitalapotheken, Heimapotheken sowie im Versandhandel von Heilmitteln tätige Unternehmen;
-- 2. Privatapotheken von Medizinalpersonen im humanmedizinischen Bereich;
+- 2. \* Privatapotheken von Medizinalpersonen sowie von Naturheilpraktikerinnen und Naturheilpraktikern mit eidgenössischem Diplom im humanmedizinischen Bereich;
 - 3. Drogerien;
 - 4. Betriebe, welche Blut oder Blutprodukte nur lagern.
 
@@ -252,10 +189,10 @@ beschliesst:
 
 <sup>1</sup> Mit dem Gesuch sind in der Regel folgende Unterlagen bei der Bewilligungsinstanz einzureichen:
 
-- 1. Berufsausübungsbewilligung beziehungsweise tabellarischer Lebenslauf, aktueller Auszug aus dem Zentralstrafregister und Diplom oder Fähigkeitszeugnis der fachtechnisch verantwortlichen Personen;
+- 1. \* Berufsausübungsbewilligung;
 - 2. Nachweis über den Einsatz von fachlich hinreichend ausgebildetem Personal;
 - 3. Pläne der Räumlichkeiten und Einrichtungen unter Angabe der beabsichtigten Nutzung;
-- 4. bei den Organisationen und Einrichtungen gemäss KVG[^18] ist das Genügen der Anforderungen gemäss KVV[^19] schriftlich nachzuweisen.
+- 4. \* …
 
 <sup>2</sup> Die Bewilligungsinstanz kann bei Bedarf weitere Unterlagen verlangen.
 
@@ -317,7 +254,7 @@ beschliesst:
 
 ###### § 30 Fachtechnisch verantwortliche Person
 
-<sup>1</sup> Jede öffentliche Apotheke muss von einer oder mehreren fachtechnisch verantwortlichen Personen geleitet werden. Diese müssen im Besitz einer Berufsausübungsbewilligung sein. Die Stellvertretung richtet sich nach Art. 22 GesG[^20] und § 6.
+<sup>1</sup> Jede öffentliche Apotheke muss von einer oder mehreren fachtechnisch verantwortlichen Personen geleitet werden. Diese müssen im Besitz einer Berufsausübungsbewilligung sein. Die Stellvertretung richtet sich nach Art. 22 GesG[^19] und § 6.
 
 <sup>2</sup> Folgende Arbeiten sind von der fachtechnisch verantwortlichen Person persönlich vorzunehmen oder zu überwachen:
 
@@ -365,7 +302,7 @@ beschliesst:
 
 ###### § 33a \* Datenaustausch
 
-<sup>1</sup> Der Datenaustausch gemäss Art. 86 GesG[^21] umfasst die folgenden Informationen:
+<sup>1</sup> Der Datenaustausch gemäss Art. 86 GesG[^20] umfasst die folgenden Informationen:
 
 - 1. Name und Vorname;
 - 2. Adresse, Wohnort und Wohnkanton;
@@ -419,13 +356,13 @@ beschliesst:
 
 ###### § 38 Meldepflicht
 
-<sup>1</sup> Spitäler und Heime, die keine Spital- oder Heimapotheke führen, sondern lediglich Heilmittel für ihre Patientinnen und Patienten verwalten oder auf ärztliches Rezept hin in einer öffentlichen Apotheke beschaffen, haben diese Tätigkeit gemäss Art. 23 GesG[^22] der Bewilligungsinstanz zu melden.
+<sup>1</sup> Spitäler und Heime, die keine Spital- oder Heimapotheke führen, sondern lediglich Heilmittel für ihre Patientinnen und Patienten verwalten oder auf ärztliches Rezept hin in einer öffentlichen Apotheke beschaffen, haben diese Tätigkeit gemäss Art. 23 GesG[^21] der Bewilligungsinstanz zu melden.
 
 ### 2.3.4 Privatapotheken
 
 ###### § 39 Verantwortung
 
-<sup>1</sup> Die Abgabe von Heilmitteln in Privatapotheken gemäss Art. 84 GesG[^23] hat unter der unmittelbaren Aufsicht und Verantwortung der Medizinalperson zu erfolgen.
+<sup>1</sup> Die Abgabe von Heilmitteln in Privatapotheken gemäss Art. 84 GesG[^22] hat unter der unmittelbaren Aufsicht und Verantwortung der Medizinalperson zu erfolgen.
 
 ###### § 40 Räumlichkeiten und Einrichtungen
 
@@ -458,7 +395,7 @@ beschliesst:
 
 <sup>1</sup> Die Drogerien sind mit Bewilligung des Amtes befugt:
 
-- 1. Arzneimitteln der Abgabekategorie D und E sowie nicht verschreibungspflichtige Medizinprodukte vorrätig zu halten und abzugeben. Vorbehalten bleibt Art. 85 Abs. 1 GesG[^24];
+- 1. Arzneimitteln der Abgabekategorie D und E sowie nicht verschreibungspflichtige Medizinprodukte vorrätig zu halten und abzugeben. Vorbehalten bleibt Art. 85 Abs. 1 GesG[^23];
 - 2. im Rahmen ihrer Abgabekompetenz Arzneimittel nach eigener Formel und nach Formula officinalis herzustellen und an die eigene Kundschaft abzugeben;
 - 3. unblutige Körperfunktionsmessungen im Bereich der Gesundheitsvorsorge vorzunehmen, sofern sie in der Lage sind, die Tätigkeiten nach dem aktuellen Stand der Wissenschaft auszuführen. Bei pathologischen Werten ist die Kundschaft auf die nötige ärztliche Beurteilung hinzuweisen.
 
@@ -470,11 +407,11 @@ beschliesst:
 
 <sup>1</sup> Das Amt ist zuständig für:
 
-- 1. die Umsetzung der nationalen Programme gemäss Art. 5 Abs. 2 des eidgenössischen Epidemiengesetzes (EpG)[^25];
+- 1. die Umsetzung der nationalen Programme gemäss Art. 5 Abs. 2 des eidgenössischen Epidemiengesetzes (EpG)[^24];
 - 2. die Vorbereitungsmassnahmen gemäss Art. 8 EpG;
 - 3. die Erhebung des Anteils der geimpften Personen und die regelmässige Information des Bundes über die Impfungsrate gemäss Art. 24 EpG;
 - 4. die Desinfektion und Entwesung insbesondere von Transportmitteln und Waren gemäss Art. 48 EpG;
-- 5. die Erarbeitung von Notfallplänen gemäss Art. 2 der eidgenössischen Epidemienverordnung (EpV)[^26];
+- 5. die Erarbeitung von Notfallplänen gemäss Art. 2 der eidgenössischen Epidemienverordnung (EpV)[^25];
 - 6. die Information gemäss Art. 21 Abs. 1 lit. a EpG i.V.m. Art. 35 EpV;
 - 7. die Überprüfung des Impfstatus von Kindern und Jugendlichen gemäss Art. 21 Abs. 1 lit. b EpG i.V.m. Art. 36 EpV;
 - 8. die Sicherstellung der Durchführbarkeit von Massenimpfungen gemäss Art. 37 EpV;
@@ -485,15 +422,15 @@ beschliesst:
 
 <sup>1</sup> Die Kantonsärztin oder der Kantonsarzt ist insbesondere zuständig für:
 
-- 1. den Informationsaustausch gemäss Art. 10 Abs. 2 EpG[^27];
+- 1. den Informationsaustausch gemäss Art. 10 Abs. 2 EpG[^26];
 - 2. den Betrieb von Systemen zur Früherkennung und Überwachung von übertragbaren Krankheiten gemäss Art. 11 EpG;
 - 3. den Betrieb der kantonalen Meldestelle gemäss Art. 12 Abs. 1 lit. a EpG;
 - 4. die Anordnung von Massnahmen gemäss Art. 33–38 EpG;
-- 5. die Anordnung von Massnahmen bei besonderer Gefährdung der öffentlichen Gesundheit gemäss Art. 69 EpV[^28].
+- 5. die Anordnung von Massnahmen bei besonderer Gefährdung der öffentlichen Gesundheit gemäss Art. 69 EpV[^27].
 
 ###### § 43c Kantonspolizei
 
-<sup>1</sup> Die Kantonspolizei ist die für die Ausstellung der erforderlichen internationalen Leichentransportbewilligung (Leichenpass) zuständige Instanz gemäss Art. 70 EpV[^29].
+<sup>1</sup> Die Kantonspolizei ist die für die Ausstellung der erforderlichen internationalen Leichentransportbewilligung (Leichenpass) zuständige Instanz gemäss Art. 70 EpV[^28].
 
 # 3 Heilmittel
 
@@ -505,7 +442,7 @@ beschliesst:
 
 <sup>3</sup> Ein nicht als Dauerrezept gekennzeichnetes Rezept darf bis zu einem Jahr repetiert werden, ausser es betreffe verschärft verschreibungspflichtige Arzneimittel oder von der Betäubungsmittelkontrolle teilweise ausgenommene Mittel wie Benzodiazepine. Die verordnende Fachperson kann eine Wiederholung durch einen entsprechenden Vermerk untersagen.
 
-<sup>4</sup> Vorbehalten bleiben die Bestimmungen der Tierarzneimittelverordnung[^30].
+<sup>4</sup> Vorbehalten bleiben die Bestimmungen der Tierarzneimittelverordnung[^29].
 
 ###### § 45 Inverkehrbringen von Medizinprodukten
 
@@ -515,13 +452,13 @@ beschliesst:
 
 ###### § 45a \* Versandhandel
 
-<sup>1</sup> Die Kantonsapothekerin oder der Kantonsapotheker erteilt gemäss Art. 27 HMG[^31] und Art. 54 f. VAM[^32] die Bewilligung für den Versandhandel mit Arzneimitteln.
+<sup>1</sup> Die Kantonsapothekerin oder der Kantonsapotheker erteilt gemäss Art. 27 HMG[^30] und Art. 54 f. VAM[^31] die Bewilligung für den Versandhandel mit Arzneimitteln.
 
 # 4 Transplantationen
 
 ###### § 46 Unabhängige Instanz
 
-<sup>1</sup> Für die Zustimmung zur Entnahme regenerierbarer Gewebe oder Zellen bei urteilsunfähigen oder unmündigen Personen gemäss Art. 13 Abs. 2 Bst. i) des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen vom 8. Oktober 2004 (Transplantationsgesetz)[^33] ist das Kantonsgerichtspräsidium nach Anhören der Kantonsärztin oder des Kantonsarztes im summarischen Verfahren zuständig.
+<sup>1</sup> Für die Zustimmung zur Entnahme regenerierbarer Gewebe oder Zellen bei urteilsunfähigen oder unmündigen Personen gemäss Art. 13 Abs. 2 Bst. i) des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen vom 8. Oktober 2004 (Transplantationsgesetz)[^32] ist das Kantonsgerichtspräsidium nach Anhören der Kantonsärztin oder des Kantonsarztes im summarischen Verfahren zuständig.
 
 ###### § 47 Pflichten der Spitäler
 
@@ -529,7 +466,7 @@ beschliesst:
 
 - 1. Ernennung der für die lokale Koordination zuständigen Person und deren Meldung an die Nationale Zuteilungsstelle;
 - 2. Organisation und Durchführung der erforderlichen Fort- und Weiterbildungsprogramme;
-- 3. Definition und Sicherstellung von Prozessen im Sinne von Art. 45 Abs. 1 der Transplantationsverordnung[^34];
+- 3. Definition und Sicherstellung von Prozessen im Sinne von Art. 45 Abs. 1 der Transplantationsverordnung[^33];
 - 4. adäquate Information in Abstimmung mit Bund und Kanton;
 - 5. Vollzug weiterer ihnen vom Kanton übertragenen Aufgaben.
 
@@ -537,7 +474,7 @@ beschliesst:
 
 ###### § 48 Gebühren
 
-<sup>1</sup> Die Gebühren richten sich nach der Gebührengesetzgebung[^35].
+<sup>1</sup> Die Gebühren richten sich nach der Gebührengesetzgebung[^34].
 
 ###### § 48a \* Übergangsbestimmungen zur Änderung vom 28. Juni 2016
 
@@ -555,8 +492,8 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- 1. die Vollziehungsverordnung vom 25. Juni 1932 über die Durchführung des Bundesgesetzes betreffend Massnahmen gegen die Tuberkulose[^36];
-- 2. das Reglement vom 8. August 1949 über den Verkehr mit Heilmitteln[^37].
+- 1. die Vollziehungsverordnung vom 25. Juni 1932 über die Durchführung des Bundesgesetzes betreffend Massnahmen gegen die Tuberkulose[^35];
+- 2. das Reglement vom 8. August 1949 über den Verkehr mit Heilmitteln[^36].
 
 ###### § 50 Inkrafttreten
 
@@ -599,30 +536,114 @@ A 2009, 201
 | 10.12.2019 | 01.01.2020 | § 45a | eingefügt | A 2019, 2218 |
 | 10.12.2019 | 01.01.2020 | § 48b | eingefügt | A 2019, 2218 |
 | 02.09.2025 | 31.12.2025 | § 24 Abs. 1 | geändert | 2025-034 |
+| 09.06.2026 | 01.07.2026 | Erlasstitel | geändert | 2026-028 |
+| 09.06.2026 | 01.07.2026 | Ingress | geändert | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 1 Abs. 1, 5. | geändert | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 1 Abs. 1, 5., a) | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 1 Abs. 1, 5., b) | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 1 Abs. 1, 5., c) | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 1 Abs. 1, 5., d) | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 1 Abs. 1, 5., e) | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 1 Abs. 1, 5., f) | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 1 Abs. 1, 5., g) | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 1 Abs. 1, 5., h) | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 3 Abs. 1, 7. | geändert | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 5 Abs. 1 | geändert | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 5 Abs. 1, 1. | eingefügt | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 5 Abs. 1, 2. | eingefügt | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 6 Abs. 2 | geändert | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 6 Abs. 3 | geändert | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 9 | Titel geändert | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 9 Abs. 1 | geändert | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 9 Abs. 2 | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 9 Abs. 4 | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 9 Abs. 5 | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 9a | eingefügt | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 9b | eingefügt | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 11 | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 12 | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 13 | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 14 | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 16 | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 19 | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 19a | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 22 Abs. 2 | geändert | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 22 Abs. 2, 1. | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 22 Abs. 2, 2. | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 22 Abs. 2, 3. | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 22 Abs. 2, 4. | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 22 Abs. 2, 5. | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 22 Abs. 2, 6. | aufgehoben | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 22 Abs. 3 | geändert | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 22 Abs. 3, 2. | geändert | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 23 Abs. 1, 1. | geändert | 2026-028 |
+| 09.06.2026 | 01.07.2026 | § 23 Abs. 1, 4. | aufgehoben | 2026-028 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.02.2009 | 01.03.2009 | Erstfassung | A 2009, 201 |
+| Erlasstitel | 09.06.2026 | 01.07.2026 | geändert | 2026-028 |
+| Ingress | 09.06.2026 | 01.07.2026 | geändert | 2026-028 |
 | § 1 Abs. 1 | 10.12.2019 | 01.01.2020 | geändert | A 2019, 2218 |
+| § 1 Abs. 1, 5. | 09.06.2026 | 01.07.2026 | geändert | 2026-028 |
+| § 1 Abs. 1, 5., a) | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 1 Abs. 1, 5., b) | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 1 Abs. 1, 5., c) | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 1 Abs. 1, 5., d) | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 1 Abs. 1, 5., e) | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 1 Abs. 1, 5., f) | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 1 Abs. 1, 5., g) | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 1 Abs. 1, 5., h) | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
 | § 3 Abs. 1, 5a. | 10.12.2019 | 01.01.2020 | eingefügt | A 2019, 2218 |
 | § 3 Abs. 1, 6. | 10.12.2019 | 01.01.2020 | geändert | A 2019, 2218 |
+| § 3 Abs. 1, 7. | 09.06.2026 | 01.07.2026 | geändert | 2026-028 |
+| § 5 Abs. 1 | 09.06.2026 | 01.07.2026 | geändert | 2026-028 |
+| § 5 Abs. 1, 1. | 09.06.2026 | 01.07.2026 | eingefügt | 2026-028 |
+| § 5 Abs. 1, 2. | 09.06.2026 | 01.07.2026 | eingefügt | 2026-028 |
+| § 6 Abs. 2 | 09.06.2026 | 01.07.2026 | geändert | 2026-028 |
+| § 6 Abs. 3 | 09.06.2026 | 01.07.2026 | geändert | 2026-028 |
 | Titel 1.4.1 | 10.12.2019 | 01.01.2020 | geändert | A 2019, 2218 |
 | § 7 | 10.12.2019 | 01.01.2020 | totalrevidiert | A 2019, 2218 |
+| § 9 | 09.06.2026 | 01.07.2026 | Titel geändert | 2026-028 |
+| § 9 Abs. 1 | 09.06.2026 | 01.07.2026 | geändert | 2026-028 |
+| § 9 Abs. 2 | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
 | § 9 Abs. 3 | 10.12.2019 | 01.01.2020 | aufgehoben | A 2019, 2218 |
+| § 9 Abs. 4 | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 9 Abs. 5 | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 9a | 09.06.2026 | 01.07.2026 | eingefügt | 2026-028 |
+| § 9b | 09.06.2026 | 01.07.2026 | eingefügt | 2026-028 |
 | § 10 | 10.12.2019 | 01.01.2020 | aufgehoben | A 2019, 2218 |
+| § 11 | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
 | § 11 Abs. 2 | 10.12.2019 | 01.01.2020 | aufgehoben | A 2019, 2218 |
 | § 11 Abs. 3 | 28.06.2016 | 01.07.2016 | geändert | A 2016, 1202 |
+| § 12 | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
 | § 12 Abs. 2 | 10.12.2019 | 01.01.2020 | geändert | A 2019, 2218 |
+| § 13 | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
 | § 13 Abs. 3 | 10.12.2019 | 01.01.2020 | aufgehoben | A 2019, 2218 |
 | § 14 | 10.12.2019 | 01.01.2020 | totalrevidiert | A 2019, 2218 |
+| § 14 | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
 | § 15 | 10.12.2019 | 01.01.2020 | aufgehoben | A 2019, 2218 |
 | § 16 | 28.06.2016 | 01.07.2016 | totalrevidiert | A 2016, 1202 |
+| § 16 | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
 | § 17 | 10.12.2019 | 01.01.2020 | aufgehoben | A 2019, 2218 |
 | § 18 | 10.12.2019 | 01.01.2020 | aufgehoben | A 2019, 2218 |
+| § 19 | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
 | § 19 Abs. 3 | 10.12.2019 | 01.01.2020 | aufgehoben | A 2019, 2218 |
 | § 19a | 10.12.2019 | 01.01.2020 | totalrevidiert | A 2019, 2218 |
+| § 19a | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 22 Abs. 2 | 09.06.2026 | 01.07.2026 | geändert | 2026-028 |
+| § 22 Abs. 2, 1. | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 22 Abs. 2, 2. | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 22 Abs. 2, 3. | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 22 Abs. 2, 4. | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 22 Abs. 2, 5. | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 22 Abs. 2, 6. | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
+| § 22 Abs. 3 | 09.06.2026 | 01.07.2026 | geändert | 2026-028 |
+| § 22 Abs. 3, 2. | 09.06.2026 | 01.07.2026 | geändert | 2026-028 |
+| § 23 Abs. 1, 1. | 09.06.2026 | 01.07.2026 | geändert | 2026-028 |
+| § 23 Abs. 1, 4. | 09.06.2026 | 01.07.2026 | aufgehoben | 2026-028 |
 | § 24 Abs. 1 | 02.09.2025 | 31.12.2025 | geändert | 2025-034 |
 | Titel 2.2a | 16.12.2014 | 01.01.2015 | eingefügt | A 2014, 2365 |
 | § 26a | 16.12.2014 | 01.01.2015 | eingefügt | A 2014, 2365 |
@@ -639,7 +660,7 @@ A 2009, 201
 [^3]: SR 935.81
 [^4]: SR 811.21
 [^5]: SR 832.10
-[^6]: NG 711.1
+[^6]: NG 311.5
 [^7]: SR 811.11
 [^8]: SR 935.81
 [^9]: SR 811.21
@@ -650,24 +671,23 @@ A 2009, 201
 [^14]: SR 832.10
 [^15]: SR 832.10
 [^16]: SR 832.102
-[^17]: SR 832.10
+[^17]: NG 311.5
 [^18]: SR 832.10
-[^19]: SR 832.102
+[^19]: NG 711.1
 [^20]: NG 711.1
 [^21]: NG 711.1
 [^22]: NG 711.1
 [^23]: NG 711.1
-[^24]: NG 711.1
-[^25]: SR 818.101
-[^26]: SR 818.101.1
-[^27]: SR 818.101
+[^24]: SR 818.101
+[^25]: SR 818.101.1
+[^26]: SR 818.101
+[^27]: SR 818.101.1
 [^28]: SR 818.101.1
-[^29]: SR 818.101.1
-[^30]: SR 812.212.27
-[^31]: SR 812.21
-[^32]: SR 812.212.21
-[^33]: SR 810.21
-[^34]: SR 810.211
-[^35]: NG 265.5; NG 265.51
-[^36]: A 1932, 288
-[^37]: A 1949, 564
+[^29]: SR 812.212.27
+[^30]: SR 812.21
+[^31]: SR 812.212.21
+[^32]: SR 810.21
+[^33]: SR 810.211
+[^34]: NG 265.5; NG 265.51
+[^35]: A 1932, 288
+[^36]: A 1949, 564
