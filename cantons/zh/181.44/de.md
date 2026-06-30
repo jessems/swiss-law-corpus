@@ -1,226 +1,356 @@
 ---
 jurisdiction: "ZH"
 number: "181.44"
-title: "Verordnung über die Führung des Pfarrarchivs und der kirchlichen Register"
+title: "Verordnung über das Kirchgemeindearchiv, das Pfarrarchiv und die kirchlichen Register"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/134245/de"
+version: "2026-07-01"
+source: "https://zh.odat.ch/cc/181.44-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24022"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Führung des Pfarrarchivs und der kirchlichen Register – V
+Verordnung über das Kirchgemeindearchiv, das Pfarrarchiv und die kirchlichen Register (Archiv- und Registerverordnung, ARVO)
 
-181.44
+(vom 25. März 2026)[^1][^2]
 
-Verordnung
-über die Führung des Pfarrarchivs und der kirchlichen
-Register
-(vom 4. Juli 1973)1
-Der Kirchenrat beschliesst:
-A. Grundsätzliches
-§ 1. 1 Zu den Gemeindearchiven im Sinne der staatlichen Verord- Geltungsbereich
-nung über die Gemeindearchive vom 21. April 1960 gehört neben dem
-Archiv der Kirchgemeinde das Pfarrarchiv. Seinen Inhalt bezeichnet
-Art. 123 der Kirchenordnung.
-2 Im Rahmen der erwähnten Rechtsgrundlagen regelt diese Verordnung gestützt auf Art. 124 der Kirchenordnung Einzelheiten über
-die Führung des Pfarrarchivs und der kirchlichen Register.
+Der Kirchenrat,
 
-B. Archivführung
-§ 2. 1 Einteilung und Aufbewahrung des Pfarrarchivs sowie Ge- Archivordnung
-staltung und Führung des Archivverzeichnisses richten sich nach der
-Verordnung über die Gemeindearchive und den zusätzlichen Anleitungen des Staatsarchivs.
-2 Werden die Archive der Kirchgemeinde und des Pfarramtes im
-gleichen Raum untergebracht, so sind sie ihren Verzeichnissen gemäss
-getrennt zu halten.
-§ 3. 1 In Kirchgemeinden mit mehreren Pfarrstellen bezeichnet Pfarrarchiv und
-der Pfarrkonvent gemäss Kirchenordnung den für das Pfarrarchiv ver- Amtsakten
-antwortlichen Archivführer.
-2 Alle weiteren Pfarrer haben für ihre Pfarrstelle die Amtsakten in
-dem von Art. 123 Abs. 3 der Kirchenordnung vorgeschriebenen Umfang gemäss den geltenden Archivgrundsätzen aufzubewahren. Über
-den Umfang der Amtsakten orientiert ein von der Kirchenratskanzlei
-nach Bedarf herausgegebenes Verzeichnis.
-§ 4. 1 Die Bezirkskirchenpflege visitiert während ihrer Amtsdauer Aufsicht
-mindestens einmal das Pfarrarchiv und die Amtsakten jedes Pfarrers.
-Im Visitationsbericht über die Pfarrer ist ein Hinweis darüber aufzunehmen.
-1. 10. 16 - 94
+gestützt auf Art. 95 Abs. 3 der Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich vom 17. März 2009 (KO)[^3],
 
-1
+beschliesst:
 
-181.44
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Führung des Pfarrarchivs und der kirchlichen Register – V
+###### § 1 Geltungsbereich
 
-2 Beim Freiwerden einer Pfarrstelle ist durch einen Vertreter der
-Bezirkskirchenpflege im Beisein des Pfarrers und eines Mitgliedes der
-Kirchenpflege das Pfarrarchiv abzunehmen. Das Abnahmeprotokoll
-ist von allen drei Beteiligten zu unterzeichnen und dem Kirchenrat
-vom ordnungsgemässen Zustand Kenntnis zu geben. Diese Regelung
-gilt entsprechend für die Amtsakten. Für das Abnahmeprotokoll stellt
-die Kirchenratskanzlei Formulare zur Verfügung. Bei Neubesetzung
-der Pfarrstelle erklärt der neue Amtsinhaber der Bezirkskirchenpflege
-gegenüber mit seiner Unterschrift, das Archiv bzw. die Amtsakten
-protokollgemäss übernommen zu haben.
-3 Zeigen sich bei einer Kontrolle von Archiv oder Amtsakten Mängel, so sind diese innerhalb einer von der Bezirkskirchenpflege festzusetzenden Frist nach den allgemein gültigen Grundsätzen zu beheben.
-Treten Unklarheiten auf, so sind vom Staatsarchiv die erforderlichen
-Weisungen einzuholen.
+Diese Verordnung regelt:
 
-Vakanzen
+- a. die Organisation und die Führung des Kirchgemeindearchivs sowie seine Bestandteile,
+- b. die Organisation und die Führung des Pfarrarchivs sowie seine Bestandteile,
+- c. die Führung, die Inhalte und die Gestaltung der kirchlichen Register.
 
-§ 5. 1 Bis zur Wiederbesetzung einer Pfarrstelle trägt die Kirchenpflege die Verantwortung für Bestand und Weiterführung des Pfarrarchivs bzw. der Amtsakten.
-2 In Kirchgemeinden mit zwei Pfarrstellen führt nach erfolgter Abnahme der verbleibende Pfarrer das Pfarrarchiv weiter, bei mehr als
-zwei Pfarrstellen hat der Pfarrkonvent unverzüglich einen neuen Verantwortlichen zu bezeichnen.
+###### § 2 Kirchgemeinschaften und Kirchgemeindeverbände
 
-Aufhebung
-einer Pfarrstelle
+<sup>1</sup> Als Kirchgemeinden im Sinn dieser Verordnung gelten auch Kirchgemeinschaften gemäss Art. 178 Abs. 1 KO.
 
-§ 6. Wird eine Pfarrstelle aufgehoben, so sind die Amtsakten nach
-den gültigen Aufbewahrungsgrundsätzen ins Pfarrarchiv zu legen und
-veraltete oder sonst wertlose Duplikate zu vernichten. Brauchbare Duplikate von Büchern oder amtlichen Erlassen, an denen weder die Kirchenpflege noch die verbleibenden Pfarrer Interesse zeigen, sind der
-Kirchenratskanzlei zurückzuschicken.
+<sup>2</sup> Auf Kirchgemeindeverbände sind §§ 3–8 und 12–15 sinngemäss anwendbar.
 
-Neue
-Pfarrarchive
+###### § 3 Anwendbares Recht – a. Archive
 
-§ 7. Bei Aufteilung einer Kirchgemeinde verbleibt das bestehende
-Pfarrarchiv der Stammgemeinde, während die der neuen Kirchgemeinde
-zugeteilten Pfarrer ihre Amtsakten behalten. Die Pfarrer der neuen
-Kirchgemeinde haben das Recht, jederzeit ins alte Pfarrarchiv Einblick zu nehmen. In Zweifelsfällen sind im Teilungsbeschluss nähere
-Bestimmungen vorzusehen. Das neue Pfarrarchiv wird mit dem Datum
-eröffnet, an dem der Teilungsbeschluss in Kraft tritt.
+Soweit diese Verordnung keine Regelung enthält, sind auf die Kirchgemeinde- und die Pfarrarchive die Bestimmungen des Archivgesetzes und der Archivverordnung subsidiär anwendbar.
 
-2
+###### § 4 b. Informationsverwaltung
 
-Führung des Pfarrarchivs und der kirchlichen Register – V
+<sup>1</sup> Soweit diese Verordnung keine Regelung enthält, richtet sich die Informationsverwaltung nach dem Gesetz über die Information und den Datenschutz[^4], nach der Verordnung über die Information und den Datenschutz[^5] sowie nach der Verordnung über die Informationsverwaltung und -sicherheit[^6].
 
-181.44
+<sup>2</sup> Sie umfasst in zeitlicher Hinsicht die Phasen Laufende Ablage, Ruhende Ablage und Archiv.
 
-C. Kirchliche Register
-§ 8. 1 In jeder Kirchgemeinde ist das Pfarramt für die Führung Kirchliche
-folgender offizieller Register verantwortlich: Taufregister, Konfirman- Register
-denregister, Konvertitenregister, Trauregister und Abdankungsregister.
-2 In kleinen Kirchgemeinden können Konfirmanden- und Konvertitenregister kombiniert werden.
-§ 9. 1 In Kirchgemeinden mit mehr als einem Pfarrer obliegt die Registerführung
-Verantwortung für die kirchlichen Register demjenigen Pfarrer, der
-das Pfarrarchiv betreut.
-2 Jeder Pfarrer, der in einer Kirchgemeinde eine kirchliche Handlung vollzieht, hat dem am Eintragungsort für die Registerführung
-Verantwortlichen die nötigen Meldungen zu erstatten.
-§ 10.4 Taufen, Trauungen und Konfirmationen werden in der Ort der
-Kirchgemeinde am Ort des Vollzuges, Abdankungen in der Kirch- Eintragung
-gemeinde am letzten Wohnsitz des Verstorbenen ins kirchliche Regis- a. Grundsatz
-ter eingetragen.
-§ 10 a.3 1 Taufen, Konfirmationen und Trauungen, die durch Pfarr- b. Ausnahmen
-ämter in Institutionen, Pfarrämter mit gemischter Trägerschaft und
-Pfarrämter der Gesamtkirchlichen Dienste sowie in Einrichtungen gemäss § 5 Abs. 1 lit. b der Verordnung über die Seelsorge in Institutionen2 erfolgen, werden in die kirchlichen Register in der Kirchgemeinde
-am Wohnsitz der betreffenden Person eingetragen.
-2 Besteht kein Wohnsitz ausserhalb einer Institution oder einer Einrichtung gemäss § 5 Abs. 1 lit. b der Verordnung über die Seelsorge in
-Institutionen2 oder in einer Kirchgemeinde der Landeskirche, so werden
-Taufen, Konfirmationen, Trauungen und Abdankungen in die Register
-der Kirchgemeinde eingetragen, auf deren Gebiet die Institution, die
-Einrichtung gemäss § 5 Abs. 1 lit. b der Verordnung über die Seelsorge
-in Institutionen2, das Pfarramt mit gemischter Trägerschaft oder das
-Pfarramt der Gesamtkirchlichen Dienste liegt.
-3 Das Pfarramt am Universitätsspital Zürich führt ein Taufregister.
-In dieses werden eingetragen:
-a. Taufen durch das Pfarramt am Universitätsspital Zürich,
-b. Taufen durch ein Pfarramt in einem Spital, sofern keine Eintragung
-gemäss Abs. 1 und 2 erfolgen kann.
-4 Keine Eintragung gemäss § 10 Abs. 1 erfolgt bei Handlungen, die
-von Pfarrerinnen und Pfarrern einer Kirchgemeinschaft vollzogen und
-in die kirchlichen Register dieser Kirchgemeinschaft eingetragen werden.
+###### § 5 c. Informationszugang
 
-1. 10. 16 - 94
+Die in den Kirchgemeindearchiven und in den Pfarrarchiven vorhandenen Informationen sind öffentlich zugänglich, soweit der Zugang nicht nach dem Gesetz über die Information und den Datenschutz sowie nach dem Archivgesetz[^7] zum Schutz vor unrechtmässiger Einsichtnahme eingeschränkt ist.
 
-3
+###### § 6 Anbietepflicht
 
-181.44
+<sup>1</sup> Informationen, die für die Aufgabenerfüllung der Kirchgemeinde oder des Pfarramtes nicht mehr benötigt werden und deren Aufbewahrungspflicht in der Ruhenden Ablage abgelaufen ist, werden dem Kirchgemeindearchiv oder dem Pfarrarchiv angeboten.
 
-Führung des Pfarrarchivs und der kirchlichen Register – V
+<sup>2</sup> Bieten öffentliche Organe gemäss § 3 Abs. 1 des Gesetzes über die Information und den Datenschutz sowie das Pfarramt dem zuständigen Archiv Informationen zur Bewertung an, sind Pfarrerinnen, Pfarrer, Angestellte und Mitglieder der öffentlichen Organe, die einem Amts- oder Berufsgeheimnis gemäss Art. 320 und 321 des Schweizerischen Strafgesetzbuches[^8] sowie Art. 22 und 101 KO unterstehen, vom Amts- und Berufsgeheimnis entbunden.
 
-5 Kirchliche Handlungen, die ausserhalb der Landeskirche vollzogen,
-nach dem dortigen Recht aber nicht eingetragen werden, können in den
-kirchlichen Registern der Kirchgemeinde am Wohnsitz eines an der
-Handlung beteiligten Gemeindemitglieds festgehalten werden.
+<sup>3</sup> Die gemäss §§ 12 Abs. 1 und 18 Abs. 2 zuständigen Personen bewerten die dem Archiv angebotenen Unterlagen gemäss den Richtlinien des Staatsarchivs. Sie protokollieren ihre Bewertungsentscheide.
 
-Eintragungspflichtige
-Handlungen
+###### § 7 Archivorganisation und -führung
 
-§ 11. 1 In die Register der evangelisch-reformierten Kirchgemeinden und der französischen Kirchgemeinschaften Winterthur und Zürich
-werden nur Handlungen eingetragen, die von einem nach Massgabe
-der Kirchenordnung zum Vollzug kirchlicher Handlungen berechtigten Pfarrer oder Stellvertreter vorgenommen werden.
-2 Vom Pfarrer oder Prediger einer evangelischen Freikirche oder
-Gemeinschaft vollzogene kirchliche Handlungen werden eingetragen,
-sofern ein gleichzeitig der Landeskirche angehörendes Gemeindeglied,
-oder bei Abdankungen dessen Erben, einen entsprechenden Wunsch
-äussern.
-3 Für «ökumenische Trauungen» gelten die vom Kirchenrat herausgegebenen Weisungen.
+Die Kirchgemeinden und Pfarrämter organisieren und führen die Laufende und die Ruhende Ablage sowie ihr Archiv gemäss dieser Verordnung. Sie beachten die Vorgaben und Empfehlungen des Staatsarchivs und des Kirchenrates.
 
-Änderungen
-und Nachträge
+###### § 8 Aufsicht
 
-§ 12. Vorgenommene Eintragungen dürfen nicht gelöscht werden. Es darf in keinem Register radiert werden. Sind Fehler unterlaufen oder erfolgen spätere Änderungen, z. B. in der Person von Paten
-oder zufolge gesetzlich bewilligter Namensänderung usw., so ist dies in
-der Regel und in jedem Fall auf Wunsch der Betroffenen durch Nachtrag in Form einer Fussnote zu vermerken. Auf jedem Registerblatt ist
-unten für derartige Nachträge Raum freizulassen.
+<sup>1</sup> Die Bezirkskirchenpflegen visitieren und beaufsichtigen die Kirchgemeindearchive, die Pfarrarchive und die kirchlichen Register gemäss der Verordnung über die Aufsicht und die Visitation in den Kirchgemeinden. Sie informieren das Staatsarchiv in geeigneter Weise mindestens jährlich über das Ergebnis ihrer Visitationen.
 
-Rechtswirkung
+<sup>2</sup> Das Staatsarchiv übt die fachliche Aufsicht über die Kirchgemeindearchive und die Pfarrarchive aus.
 
-§ 13. In kirchlichen Registern eingetragene Handlungen gelten
-als richtig und kirchlich rechtsgültig erfolgt, sofern nicht das Gegenteil
-nachgewiesen werden kann.
+###### § 9 Zusammenschluss von Kirchgemeinden
 
-Auszüge
+<sup>1</sup> Beim Zusammenschluss von Kirchgemeinden werden die Kirchgemeindearchive, die Pfarrarchive und die kirchlichen Register auf den Zeitpunkt des Zusammenschlusses geschlossen sowie das Kirchgemeindearchiv, das Pfarrarchiv und die kirchlichen Register unter dem Namen der zusammengeschlossenen Kirchgemeinde neu eröffnet.
 
-§ 14. 1 Auszüge sind auf Wunsch der beteiligten Personen vom
-Pfarrer jederzeit und gebührenfrei auszustellen.
-2 An staatliche Amtsstellen und Gerichte im Kanton Zürich sowie
-an Pfarrämter und Behörden aller dem Schweizerischen Evangelischen
-Kirchenbund angeschlossenen Kirchen sind Auszüge auf Wunsch und
-gegen Begründung kostenlos abzugeben.
-3 In Auszügen ist im Falle von Nachträgen (Namensänderungen usw.)
-nur der letztgültige Text des Registereintrages aufzunehmen, sofern
-Betroffene selbst oder deren Erben nicht ausdrücklich den vollständigen Text verlangen.
+<sup>2</sup> Die geschlossenen Kirchgemeindearchive, Pfarrarchive und kirchlichen Register bilden getrennt zu haltende Bestandteile der neu eröffneten Archive.
 
-Formulare,
-Archivierung
+###### § 10 Aufteilung von Kirchgemeinden
 
-§ 15. Für sämtliche Register sind die durch die Kirchenratskanzlei zu beziehenden einheitlichen Formulare zu verwenden. Abgeschlossene Registerbände bleiben Bestandteil des Pfarrarchivs.
+<sup>1</sup> Bei der Aufteilung einer Kirchgemeinde verbleiben deren Kirchgemeindearchiv, deren Pfarrarchiv und deren kirchliche Register bei einer der neuen Kirchgemeinden und werden von dieser fortgeführt. Können sich die beteiligen Kirchgemeinden nicht einigen, so entscheidet der Kirchenrat.
 
-4
+<sup>2</sup> Das Kirchgemeindearchiv, das Pfarrarchiv und die kirchlichen Register der weiteren beteiligten Kirchgemeinden werden auf den Zeitpunkt der Aufteilung der Kirchgemeinde neu eröffnet.
 
-Führung des Pfarrarchivs und der kirchlichen Register – V
+<sup>3</sup> Die Kirchenpflegen der weiteren beteiligten Kirchgemeinden und die von diesen bezeichneten Personen sowie die Pfarrerinnen und Pfarrer der weiteren beteiligten Kirchgemeinden können gemäss § 13 in die Archive und kirchlichen Register Einblick nehmen, die bei der Kirchgemeinde gemäss Abs. 1 verblieben sind.
 
-181.44
+# 2. Abschnitt: Kirchgemeindearchiv
 
-§ 16. 1 Der Visitator der Bezirkskirchenpflege prüft in jeder Amts- Aufsicht
-dauer mindestens einmal die kirchlichen Register und nimmt darauf in
-seinem Visitationsbericht Bezug.
-2 Stellt er Mängel fest, so hat der verantwortliche Pfarrer diese innerhalb einer von der Bezirkskirchenpflege festzusetzenden Frist zu beheben. Im Falle von Unklarheiten sind erforderliche Weisungen von der
-Kirchenratskanzlei einzuholen.
+###### § 11 Aktenplan
 
-D. Schlussbestimmung
-§ 17. 1 Diese Verordnung tritt am 1. Oktober 1973 in Kraft.
-Inkrafttreten
-2 Sie ersetzt alle ihr widersprechenden früheren Bestimmungen und
-Weisungen.
+<sup>1</sup> Die Kirchenpflege verwendet für die Informationsverwaltung den vom Staatsarchiv zur Verfügung gestellten Aktenplan für evangelisch-reformierte Kirchgemeinden.
 
-Übergangsbestimmungen zur Änderung vom 20. April 2016
-(OS 71, 283)
-1 Führen Pfarrämter in Institutionen, Pfarrämter mit gemischter
-Trägerschaft und die Pfarrämter der Gesamtkirchlichen Dienste kirchliche Register, so werden diese mit dem Inkrafttreten von § 10 a geschlossen. Vorbehalten bleibt § 10 a Abs. 3.
-2 Die geschlossenen kirchlichen Register verbleiben im Archiv des
-betreffenden Pfarramts.
+<sup>2</sup> Sie ordnet die Laufende und die Ruhende Ablage sowie das Kirchgemeindearchiv nach dem Aktenplan gemäss Abs. 1. Ältere Bestände werden in der bestehenden Ordnung belassen.
 
-1
+###### § 12 Zuständigkeit
 
-OS 71, 278.
-LS 181.50.
-3 Eingefügt durch B vom 20. April 2016 (OS 71, 283; ABl 2016-06-10). In Kraft
-seit 1. September 2016.
-4 Fassung gemäss B vom 20. April 2016 (OS 71, 283; ABl 2016-06-10). In Kraft
-seit 1. September 2016.
-2
+<sup>1</sup> Die Kirchenpflege bestimmt eine für die Informationsverwaltung der Kirchgemeinde verantwortliche Person.
 
-1. 10. 16 - 94
+<sup>2</sup> Die Person gemäss Abs. 1
 
-5
+- a. übt die Fachverantwortung für die drei Phasen der Informationsverwaltung gemäss § 4 Abs. 2 aus und ist insoweit gegenüber den Behörden sowie den Pfarrerinnen, Pfarrern und Angestellten der Kirchgemeinde weisungsberechtigt,
+- b. ist für das Kirchgemeindearchiv verantwortlich, soweit nicht die Kirchenpflege aufgrund der Kirchgemeindeordnung und des übergeordneten Rechts zuständig ist,
+- c. kann im Einvernehmen mit der Kirchenpflege Angestellte der Kirchgemeinde oder Dritte für die Führung des Kirchgemeindearchivs beiziehen,
+- d. regelt und überwacht den Zugang zum Kirchgemeindearchiv.
+
+<sup>3</sup> Entfällt bei der Person gemäss Abs. 1 die Verantwortung für die Informationsverwaltung oder das Kirchgemeindearchiv, bestimmt die Kirchenpflege unverzüglich eine Nachfolge.
+
+###### § 13 Archivzugang
+
+Der Zugang zum Kirchgemeindearchiv ist der Person gemäss § 12 Abs. 1 vorbehalten. Sie kann Behördenmitglieder und Mitarbeitende der Kirchgemeinde bezeichnen, die unbeaufsichtigt Zugang zum Kirchgemeindearchiv haben. Sie weist diese auf die Grundsätze der Bearbeitung von Personendaten und besonderen Personendaten sowie auf die gesetzlichen Schutzfristen hin.
+
+###### § 14 Bestandteile
+
+Bestandteile des Kirchgemeindearchivs bilden insbesondere:
+
+- a. die Kirchgemeindeordnung sowie die Gemeinde- und Behördenerlasse,
+- b. die Protokolle der Kirchgemeindeversammlung oder des Kirchgemeindeparlaments, der Kirchenpflege, der Rechnungsprüfungskommission, des Gemeindekonvents und von Kommissionen,
+- c. Budgets und Jahresrechnungen der Kirchgemeinde sowie Jahresrechnungen der Pfarramtskassen,
+- d. Verträge und Leistungsvereinbarungen der Kirchgemeinde,
+- e. wichtige strategische und organisatorische Unterlagen,
+- f. Unterlagen und Pläne zu den kirchlichen Liegenschaften,
+- g. Unterlagen zur Personalführung, zum Gemeindeaufbau und zum Gemeindeleben.
+- h. ausgewählte Unterlagen zu religionspädagogischen Angeboten, zum Konfirmationsunterricht und zu Angeboten im Bereich der Erwachsenenbildung,
+- i. ausgewählte Predigten und Unterlagen zu den Gottesdiensten,
+- j. Unterlagen von historischem oder religiösem Wert.
+
+###### § 15 Reglement
+
+<sup>1</sup> Soweit erforderlich, erlässt die Kirchenpflege ein Reglement betreffend die Informationsverwaltung und die Archivführung.
+
+<sup>2</sup> Dieses regelt insbesondere die Zuständigkeiten und Abläufe bezüglich der Informationsverwaltung und des Kirchgemeindearchivs sowie die Bewirtschaftung von Informationen entlang der drei Phasen der Informationsverwaltung gemäss § 4 Abs. 2.
+
+# 3. Abschnitt: Pfarrarchiv
+
+###### § 16 Archivordnung
+
+Die Bestände des Pfarrarchivs und des Kirchgemeindearchivs sind getrennt zu halten.
+
+###### § 17 Aktenplan
+
+<sup>1</sup> Das Pfarramt verwendet für die Informationsverwaltung den Aktenplan der Kirchgemeinde.
+
+<sup>2</sup> Es ordnet die Laufende und die Ruhende Ablage sowie das Pfarrarchiv nach dem Aktenplan der Kirchgemeinde.
+
+###### § 18 Zuständigkeit – a. Grundsatz
+
+<sup>1</sup> Pfarrerinnen und Pfarrer führen die Laufende und die Ruhende Ablage für die bei ihnen vorhandenen Informationen nach den Weisungen der Person gemäss § 12 Abs. 1.
+
+<sup>2</sup> Der Pfarrkonvent bestimmt aus seiner Mitte eine gewählte Pfarrerin oder einen gewählten Pfarrer, die oder der für das Pfarrarchiv verantwortlich ist. In Kirchgemeinden mit nur einer gewählten Pfarrerin oder einem gewählten Pfarrer obliegt dieser oder diesem die Verantwortung für das Pfarrarchiv.
+
+<sup>3</sup> Die Pfarrerin oder der Pfarrer gemäss Abs. 2
+
+- a. ist gegenüber den weiteren Pfarrerinnen und Pfarrern in der Kirchgemeinde in Belangen des Pfarrarchivs weisungsberechtigt, unter Vorbehalt von § 12 Abs. 2 lit. a,
+- b. kann im Einvernehmen mit der Kirchenpflege Angestellte der Kirchgemeinde oder Dritte für die Führung des Pfarrarchivs beiziehen,
+- c. regelt und überwacht den Zugang zum Pfarrarchiv.
+
+###### § 19 b. Vakanzen
+
+<sup>1</sup> Sind in einer Kirchgemeinde keine gewählten Pfarrerinnen und Pfarrer tätig, ist die Kirchenpflege für das Pfarrarchiv verantwortlich, bis wieder eine gewählte Pfarrerin oder ein gewählter Pfarrer das Amt antritt. Die Kirchenpflege bezeichnet ein Mitglied aus ihrer Mitte als zuständig.
+
+<sup>2</sup> Sind in einer Kirchgemeinde zwei gewählte Pfarrerinnen und Pfarrer tätig und gibt die zuständige Pfarrerin oder der zuständige Pfarrer die Verantwortung für das Pfarrarchiv ab, übernimmt die andere Pfarrerin oder der andere Pfarrer die Verantwortung für das Pfarrarchiv.
+
+<sup>3</sup> Sind in einer Kirchgemeinde mehr als zwei gewählte Pfarrerinnen und Pfarrer tätig und gibt die zuständige Pfarrerin oder der zuständige Pfarrer die Verantwortung für das Pfarrarchiv ab, bestimmt der Pfarrkonvent aus seiner Mitte unverzüglich eine Nachfolge.
+
+###### § 20 Archivzugang
+
+Der Zugang zum Pfarrarchiv ist der Pfarrerin oder dem Pfarrer gemäss § 18 Abs. 2 vorbehalten. Sie oder er kann Behördenmitglieder und Mitarbeitende der Kirchgemeinde bezeichnen, die unbeaufsichtigt Zugang zum Pfarrarchiv haben. Sie oder er weist diese auf die Grundsätze der Bearbeitung von Personendaten und besonderen Personendaten, auf die gesetzlichen Schutzfristen und auf das Berufsgeheimnis hin.
+
+###### § 21 Bestandteile
+
+Bestandteile des Pfarrarchivs bilden insbesondere:
+
+- a. die kirchlichen Register gemäss Art. 96 Abs. 2 lit. a KO sowie die zugehörigen Unterlagen,
+- b. Personal- und Familienregister oder Kartotheken sowie wichtige Briefwechsel und Akten in pfarramtlichen Angelegenheiten,
+- c. die Protokolle des Pfarrkonvents.
+
+# 4. Abschnitt: Kirchliche Register
+
+###### § 22 Bestand
+
+Die kirchlichen Register sind gemäss Art. 96 Abs. 2 lit. a KO:
+
+- a. das Taufregister,
+- b. das Konfirmationsregister,
+- c. das Trauregister,
+- d. das Abdankungsregister.
+
+###### § 23 Kirchliche Handlungen
+
+Zu den kirchlichen Handlungen gemäss dieser Verordnung zählen:
+
+- a. die Taufe,
+- b. die Konfirmation,
+- c. die Trauung,
+- d. die Abdankung,
+- e. die Segnung gemäss Art. 48 KO.
+
+###### § 24 Registerführung – a. Zuständigkeit
+
+<sup>1</sup> Der Person, die gemäss §§ 18 und 19 für das Pfarrarchiv verantwortlich ist, obliegt die Verantwortung für die Führung der kirchlichen Register. Sie ist für die Vollständigkeit und Richtigkeit der Einträge in den kirchlichen Registern besorgt. Sie ist bezüglich der Führung der kirchlichen Register weisungsberechtigt.
+
+<sup>2</sup> Die Person gemäss Abs. 1 kann für die Führung der kirchlichen Register im Einvernehmen mit der Kirchenpflege Angestellte der Kirchgemeinde beiziehen.
+
+###### § 25 b. Verfahren
+
+<sup>1</sup> Die kirchlichen Register werden im Mitgliederregister gemäss Art. 28 a Abs. 1 KO geführt.
+
+<sup>2</sup> Erfolgte kirchliche Handlungen werden fortlaufend und unverzüglich in die kirchlichen Register eingetragen.
+
+<sup>3</sup> Segnungen gemäss Art. 48 KO werden gesondert erfasst und bilden Teil des Taufregisters.
+
+###### § 26 c. Ausdrucke
+
+<sup>1</sup> Die Einträge in die kirchlichen Register werden in der Regel alle drei Monate, mindestens aber am Ende des Kalenderjahres ausgedruckt.
+
+<sup>2</sup> Die Gestaltung der Ausdrucke richtet sich nach den Vorgaben des Kirchenrates.
+
+###### § 27 d. Registerbände
+
+<sup>1</sup> Die Ausdrucke gemäss § 26 Abs. 1 werden getrennt nach den kirchlichen Registern als Registerbände gebunden.
+
+<sup>2</sup> Die Ausdrucke mehrerer oder aller kirchlichen Register können ausnahmsweise zusammen in einem Registerband gebunden werden, wenn die Zahl der kirchlichen Handlungen in einer Kirchgemeinde gering ist. Ein solcher Registerband wird entsprechend gekennzeichnet.
+
+<sup>3</sup> Jeder Registerband enthält ein Personenverzeichnis und eine Statistik der betreffenden kirchlichen Handlungen pro Kalenderjahr.
+
+###### § 28 Registerinhalte – a. Taufregister
+
+<sup>1</sup> Das Taufregister beinhaltet folgende Angaben:
+
+- a. Vornamen, Name, Geburtsdatum, Geschlecht, Wohnsitz und Kirchgemeinde am Wohnsitz der getauften Person,
+- b. Kirchgemeinde und Datum der Taufe sowie Ort der Taufe innerhalb der Kirchgemeinde,
+- c. Vornamen, Name, Ledigname, Geburtsdatum und Wohnsitz von Mutter und Vater beziehungsweise beider Elternteile der getauften Person,
+- d. Vornamen, Name, Ledigname, Geburtsdatum und Wohnsitz der Patinnen und Paten,
+- e. Vorname und Name der Pfarrerin, des Pfarrers oder der Person gemäss § 32 Abs. 1 lit. c, die oder der getauft hat,
+- f. Taufspruch und Bibelstelle des Taufspruchs.
+
+<sup>2</sup> Bei Segnungen gemäss Art. 48 KO werden die Angaben gemäss Abs. 1 sinngemäss erfasst.
+
+###### § 29 b. Konfirmationsregister
+
+Das Konfirmationsregister beinhaltet folgende Angaben:
+
+- a. Vornamen, Name, Geburtsdatum, Geschlecht, Wohnsitz und Kirchgemeinde am Wohnsitz der konfirmierten Person,
+- b. Kirchgemeinde und Datum der Konfirmation, Ort der Konfirmation innerhalb der Kirchgemeinde und Taufdatum,
+- c. Vornamen, Name und Ledigname von Mutter und Vater beziehungsweise beider Elternteile der konfirmierten Person,
+- d. Vorname und Name der Pfarrerin, des Pfarrers oder der Person gemäss § 32 Abs. 1 lit. c, die oder der konfirmiert hat,
+- e. Konfirmationsspruch und Bibelstelle des Konfirmationsspruchs.
+
+###### § 30 c. Trauregister
+
+Das Trauregister beinhaltet folgende Angaben:
+
+- a. Vornamen, Name, Ledigname, Geburtsdatum, Geschlecht, Wohnsitz und Kirchgemeinde am Wohnsitz beider Teile des Ehepaars,
+- b. Datum und Ort der Ziviltrauung sowie Nummer des Ziviltrauscheins,
+- c. Kirchgemeinde und Datum der Trauung sowie Ort der Trauung innerhalb der Kirchgemeinde,
+- d. Vornamen, Name und Ledigname von Mutter und Vater beziehungsweise beider Elternteile des Ehepaars,
+- e. Vorname und Name der Pfarrerin, des Pfarrers oder der Person gemäss § 32 Abs. 1 lit. c, die oder der getraut hat,
+- f. Trauspruch und Bibelstelle des Trauspruchs.
+
+###### § 31 d. Abdankungsregister
+
+Das Abdankungsregister beinhaltet folgende Angaben:
+
+- a. Vornamen, Name, Ledigname, Geburtsdatum, Geschlecht, Todesdatum, Alter, letzter Wohnsitz und Kirchgemeinde am letzten Wohnsitz der verstorbenen Person,
+- b. Kirchgemeinde und Datum der Abdankung sowie Ort der Abdankung innerhalb der Kirchgemeinde,
+- c. Vorname und Name der Pfarrerin, des Pfarrers oder der Person gemäss § 32 Abs. 1 lit. c, die oder der die Abdankung gehalten hat.
+
+###### § 32 Eintragungspflichtige Handlungen
+
+<sup>1</sup> In die kirchlichen Register werden kirchliche Handlungen eingetragen, die vorgenommen wurden:
+
+- a. von Pfarrerinnen und Pfarrern, die in einer Mitgliedskirche der Evangelisch-reformierten Kirche Schweiz ordiniert und zum Pfarramt in dieser Kirche zugelassen wurden,
+- b. von Pfarrerinnen und Pfarrern, die, soweit von dieser Kirche vorgesehen, über die Ordination in einer evangelischen Kirche im Ausland verfügen, die Mitglied der Gemeinschaft Evangelischer Kirchen in Europa GEKE oder der Weltgemeinschaft Reformierter Kirchen WGRK ist, und zum Pfarramt in dieser Kirche zugelassen wurden,
+- c. von einer nach Massgabe der Kirchenordnung zum Vollzug kirchlicher Handlungen berechtigten Personen.
+
+<sup>2</sup> Von Pfarrerinnen, Pfarrern, Predigerinnen oder Predigern evangelischer Werke, Gemeinschaften, Migrationskirchen und Freikirchen vollzogene kirchliche Handlungen werden in die kirchlichen Register eingetragen, wenn die Person, an der die kirchliche Handlung vollzogen wurde, Mitglied der Landeskirche ist und dies wünscht. Bei Abdankungen erfolgt ein Eintrag im Abdankungsregister, wenn die verstorbene Person Mitglied der Landeskirche war und die Angehörigen dies wünschen.
+
+<sup>3</sup> Trauungen, die von evangelisch-reformierten Pfarrerinnen und Pfarrern zusammen mit einer oder einem Geistlichen einer anderen Religionsgemeinschaft vollzogen wurden, werden unabhängig vom Eintrag in ein Register der betreffenden Religionsgemeinschaft gemäss §§ 33 und 34 im Trauregister eingetragen.
+
+###### § 33 Ort der Eintragung – a. Grundsatz
+
+Taufen, Trauungen und Konfirmationen werden in der Kirchgemeinde am Ort des Vollzugs, Abdankungen in der Kirchgemeinde am letzten Wohnsitz der verstorbenen Person in die kirchlichen Register eingetragen.
+
+###### § 34 b. Ausnahmen
+
+<sup>1</sup> Taufen, Konfirmationen und Trauungen, die durch Pfarrämter in Institutionen, Pfarrämter mit gemischter Trägerschaft und Pfarrämter der Gesamtkirchlichen Dienste sowie in Einrichtungen gemäss § 5 Abs. 1 lit. b der Verordnung über die Seelsorge in Institutionen erfolgen, werden in die kirchlichen Register in der Kirchgemeinde am Wohnsitz der betreffenden Person eingetragen.
+
+<sup>2</sup> Besteht kein Wohnsitz ausserhalb einer Institution oder einer Einrichtung gemäss § 5 Abs. 1 lit. b der Verordnung über die Seelsorge in Institutionen oder in einer Kirchgemeinde der Landeskirche, werden kirchliche Handlungen in die Register der Kirchgemeinde eingetragen, auf deren Gebiet die Institution, die Einrichtung gemäss § 5 Abs. 1 lit. b der Verordnung über die Seelsorge in Institutionen, das Pfarramt mit gemischter Trägerschaft oder das Pfarramt der Gesamtkirchlichen Dienste liegt.
+
+<sup>3</sup> Das Pfarramt am Universitätsspital Zürich führt ein Taufregister. In dieses werden eingetragen:
+
+- a. Taufen durch das Pfarramt am Universitätsspital Zürich,
+- b. Taufen durch ein Pfarramt in einem Spital, sofern keine Eintragung gemäss Abs. 1 und 2 erfolgen kann.
+
+<sup>4</sup> Kirchlichen Handlungen, die Pfarrerinnen und Pfarrer einer Kirchgemeinschaft an Mitgliedern einer Kirchgemeinschaft vollzogen haben, werden in die kirchlichen Register der Kirchgemeinschaft eingetragen, der das betreffende Mitglied angehört.
+
+<sup>5</sup> Kirchliche Handlungen, die Pfarrerinnen, Pfarrer und Personen gemäss § 32 Abs. 1 lit. c ausserhalb der Landeskirche vollzogen haben und die nach dem dortigen Recht nicht in ein kirchliches Register eingetragen werden, können in die kirchlichen Register der Kirchgemeinde am Wohnsitz der Person eingetragen werden, an der die Handlung vollzogen wurde. Verfügt diese Person über keinen Wohnsitz im Gebiet der Landeskirche, erfolgt der Eintrag in die kirchlichen Register am Ort, an dem die Pfarrerin, der Pfarrer oder die Personen gemäss § 32 Abs. 1 lit. c in der Landeskirche ihren Tätigkeitsschwerpunkt hat.
+
+<sup>6</sup> Abdankungen, die Pfarrerinnen, Pfarrer und Personen gemäss § 32 Abs. 1 lit. c an Personen vollzogen haben, die ihren Wohnsitz im Gebiet der Landeskirche hatten, nicht Mitglied der Landeskirche waren und keinen Bezug zur Kirchgemeinde am Wohnsitz aufwiesen, können in das kirchliche Register der Kirchgemeinde am Ort des Vollzugs eingetragen werden.
+
+###### § 35 Melde- und Mitteilungspflicht
+
+<sup>1</sup> Pfarrerinnen, Pfarrer und Personen gemäss § 32 Abs. 1 lit. c, die eine gemäss § 32 eintragungspflichtige kirchliche Handlung vollziehen, melden diese unverzüglich der Kirchgemeinde am Eintragungsort der kirchlichen Handlung unter Mitteilung der Angaben gemäss §§ 28–31.
+
+<sup>2</sup> Ist der Eintragungsort der kirchlichen Handlung nicht die Kirchgemeinde am Wohnsitz der Person, an der die kirchliche Handlung vollzogen wurde, teilen Pfarrerinnen, Pfarrer und Personen gemäss § 32 Abs. 1 lit. c die gemäss § 32 eintragungspflichtige Handlung der Kirchgemeinde am Wohnsitz dieser Person mit. Die Mitteilung beinhaltet mindestens Vornamen, Name, Geschlecht und Geburtsdatum dieser Person sowie die kirchliche Handlung.
+
+###### § 36 Berichtigungen, Nachträge und Änderungen
+
+<sup>1</sup> Abgeschlossene Einträge dürfen in den kirchlichen Registern nicht überschrieben, gelöscht oder durchgestrichen werden. In den Ausdrucken der kirchlichen Register und in den handschriftlich geführten Registern darf nicht radiert werden.
+
+<sup>2</sup> Die Berichtigung von fehlerhaften Registereinträgen, Nachträge zu abgeschlossenen Registereinträgen und anderweitige Änderungen von Registereinträgen erfolgen als Fussnote oder auf andere geeignete Weise in den im Mitgliederregister geführten Registern sowie in den Ausdrucken der kirchlichen Register und in den handschriftlich geführten Registern. Auf jedem Registerblatt ist hierfür Raum freizulassen.
+
+<sup>3</sup> Berichtigungen, Nachträge und Änderungen in den kirchlichen Registern erfolgen von Amtes wegen oder auf Antrag einer betroffenen Person.
+
+###### § 37 Rechtswirkung
+
+<sup>1</sup> Die in kirchlichen Registern eingetragenen kirchlichen Handlungen gelten als richtig und rechtsgültig erfolgt, sofern nicht das Gegenteil nachgewiesen werden kann.
+
+<sup>2</sup> Bei den gemäss § 25 Abs. 1 im Mitgliederregister geführten kirchlichen Registern ist die gemäss § 26 Abs. 1 ausgedruckte Fassung der kirchlichen Register massgebend.
+
+###### § 38 Auszüge
+
+<sup>1</sup> Pfarrerinnen und Pfarrer bestätigen die Taufe auf einem Taufschein, die Trauung auf einem Trauschein.
+
+<sup>2</sup> Im Übrigen erhalten Personen, die in einem kirchlichen Register verzeichnet sind, auf Gesuch einen Auszug des sie betreffenden Registereintrags. Darüber hinaus werden Auszüge aus den kirchlichen Registern im Rahmen von § 5 ausgestellt.
+
+<sup>3</sup> Die Auszüge gemäss Abs. 1 und 2 werden kostenlos ausgestellt.
+
+<sup>4</sup> Die Gestaltung der Auszüge aus den kirchlichen Registern richtet sich nach den Vorgaben des Kirchenrates.
+
+###### § 39 Archivierung
+
+<sup>1</sup> Die Ausdrucke der Registereinträge gemäss § 26 Abs. 1 verbleiben so lange in der Ruhenden Ablage, bis sie zu Registerbänden gebunden sind.
+
+<sup>2</sup> Die gemäss § 25 Abs. 1 im Mitgliederregister geführten kirchlichen Regester und die Registerbände gemäss § 27 werden in das Pfarrarchiv übernommen. Sie werden im Pfarrarchiv unbefristet aufbewahrt.
+
+<sup>3</sup> Kirchliche Register, die in das Pfarrarchiv übernommen wurden, dürfen für Berichtigungen, Nachträge und Änderungen gemäss § 36 Abs. 1 und 2 bearbeitet werden.
+
+# 5. Abschnitt: Übergangsbestimmungen
+
+###### § 40 Registerführung im Mitgliederregister
+
+<sup>1</sup> Die kirchlichen Register werden spätestens zwei Jahre nach Inkrafttreten dieser Verordnung ab Beginn des nächstfolgenden Kalenderjahres gemäss § 25 Abs. 1 im Mitgliederregister geführt.
+
+<sup>2</sup> Die bisherigen kirchlichen Register werden auf den Zeitpunkt gemäss Abs. 1 geschlossen, zu Registerbänden gebunden und in das Pfarrarchiv übernommen.
+
+###### § 41 Aktenplan
+
+Verwendet die Kirchenpflege für die Informationsverwaltung einen anderen als den in neuester Fassung vom Staatsarchiv zur Verfügung gestellten Aktenplan für evangelisch-reformierte Kirchgemeinden, setzt sie § 11 bei der nächsten Neuordnung der Laufenden Ablage um.
+
+[^1]: OS 81, 264; Begründung siehe ABl 2026-04-02.
+[^2]: Inkrafttreten: 1. Juli 2026.
+[^3]: LS 181.10.
+[^4]: LS 170.4.
+[^5]: LS 170.41.
+[^6]: LS 170.8.
+[^7]: LS 170.6.
+[^8]: SR 311.0.
