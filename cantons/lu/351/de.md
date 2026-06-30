@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2026-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/4579/show_as_json"
+version: "2026-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/4797/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Luzerner Polizei \*
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.01.2026)
+vom 06.04.2004 (Stand 01.07.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -203,8 +203,8 @@ beschliesst:
 - a. \* Polizeiregion Stadt Luzern
 - b. \* Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
   -  …
-  -  Ebikon: Ebikon, Buchrain, Dierikon, Gisikon, Root
-  -  Meggen: Meggen, Adligenswil, Meierskappel, Udligenswil
+  -  Ebikon: Ebikon, Adligenswil, Buchrain, Dierikon, Gisikon, Meggen, Meierskappel, Root, Udligenswil
+  -  …
   -  …
   -  Weggis: Weggis, Greppen, Vitznau
 - c. \* Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
@@ -377,7 +377,9 @@ G 2004 293
 | § 9 Abs. 1, b. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 9 Abs. 1, b., 1. | 10.11.2020 | 01.01.2021 | aufgehoben | G 2020-085 |
 | § 9 Abs. 1, b., 2. | 18.08.2025 | 01.12.2025 | geändert | G 2025-073 |
+| § 9 Abs. 1, b., 2. | 26.05.2026 | 01.07.2026 | geändert | 2026-031 |
 | § 9 Abs. 1, b., 3. | 10.11.2020 | 01.01.2021 | geändert | G 2020-085 |
+| § 9 Abs. 1, b., 3. | 26.05.2026 | 01.07.2026 | aufgehoben | 2026-031 |
 | § 9 Abs. 1, b., 4. | 07.01.2025 | 01.01.2025 | geändert | G 2025-002 |
 | § 9 Abs. 1, b., 4. | 18.08.2025 | 01.12.2025 | aufgehoben | G 2025-073 |
 | § 9 Abs. 1, c. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
@@ -495,6 +497,8 @@ G 2004 293
 | 18.11.2025 | 01.01.2026 | § 8a Abs. 1 | geändert | G 2025-084 |
 | 18.11.2025 | 01.01.2026 | § 10 Abs. 3 | geändert | G 2025-084 |
 | 18.11.2025 | 01.01.2026 | § 11 Abs. 2 | geändert | G 2025-084 |
+| 26.05.2026 | 01.07.2026 | § 9 Abs. 1, b., 2. | geändert | 2026-031 |
+| 26.05.2026 | 01.07.2026 | § 9 Abs. 1, b., 3. | aufgehoben | 2026-031 |
 
 [^1]: SRL Nr. 350
 [^2]: SRL Nr. 51
