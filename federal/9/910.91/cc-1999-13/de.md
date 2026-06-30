@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Verordnung vom 7. Dezember 1998 über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung, LBV)"
 short: "LBV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1999-13-20240101-de-xml-8.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1999-13-20260701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über landwirtschaftliche Begriffe und die Anerkennung von Betrie
 
 (Landwirtschaftliche Begriffsverordnung, LBV)
 
-vom 7. Dezember 1998 (Stand am 1. Januar 2024)
+vom 7. Dezember 1998 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -272,19 +272,19 @@ Flächen nach Absatz 1 Buchstaben d und e zählen zur landwirtschaftlichen Nutzf
 
 Flächen mit Solaranlagen zählen zur landwirtschaftlichen Nutzfläche, wenn:
 
-- a. die Solaranlagen eine der Voraussetzungen nach Artikel 32*c* Absatz 1 Buchstabe a oder c der Raumplanungsverordnung vom 28. Juni 2000[^45] (RPV) erfüllen; und
+- a.[^45] die Solaranlagen eine der Voraussetzungen nach Artikel 24<sup>ter</sup> Absatz 2 des Raumplanungsgesetz vom 22. Juni 1979[^46] oder Artikel 32*c* Absatz 1 der Raumplanungsverordnung vom 28. Juni 2000[^47] erfüllen; und
 - b.
   der Bewirtschafter oder die Bewirtschafterin nachweist, dass:
   - 1. es sich um eigene oder mit schriftlichem Vertrag gepachtete Flächen nach Artikel 14 Absatz 1 Buchstabe a, d oder e handelt, und
-  - 2. für die Solaranlagen rechtskräftige Baubewilligungen vorliegen.[^46]
+  - 2. für die Solaranlagen rechtskräftige Baubewilligungen vorliegen.[^48]
 
-###### Art. 17[^47] Flächen im Ausland
+###### Art. 17[^49] Flächen im Ausland
 
 <sup>1</sup>
 
 Im Ausland gelegene Flächen gelten als landwirtschaftliche Nutzfläche eines Betriebes, wenn:
 
-- a. sie in der ausländischen Grenzzone nach Artikel 43 des Zollgesetzes vom 18. März 2005[^48] liegen;
+- a. sie in der ausländischen Grenzzone nach Artikel 43 des Zollgesetzes vom 18. März 2005[^50] liegen;
 - b. die Voraussetzungen zur zollfreien Einfuhr der auf dieser Fläche erzeugten Produkte erfüllt sind; und
 - c. das Betriebszentrum in der schweizerischen Grenzzone liegt.
 
@@ -292,26 +292,26 @@ Im Ausland gelegene Flächen gelten als landwirtschaftliche Nutzfläche eines Be
 
 <sup>3</sup> Bei Abtretung einer angestammten Fläche kann diese durch eine gleich grosse, bisher nicht angestammt gewesene Fläche ersetzt werden, sofern die abgetretene Fläche nicht an einen Produzenten übergeht, der einen Betrieb in der schweizerischen Grenzzone bewirtschaftet.
 
-<sup>4</sup> Die Kantone führen ein Verzeichnis der angestammten und der übrigen Flächen im Ausland, die von einem Betrieb in der Schweiz bewirtschaftet werden.[^49]
+<sup>4</sup> Die Kantone führen ein Verzeichnis der angestammten und der übrigen Flächen im Ausland, die von einem Betrieb in der Schweiz bewirtschaftet werden.[^51]
 
 ###### Art. 18 Ackerfläche
 
 <sup>1</sup> Als Ackerfläche gilt die Fläche, welche in eine Fruchtfolge einbezogen ist. Sie setzt sich aus der offenen Ackerfläche und den Kunstwiesen zusammen.
 
-<sup>2</sup> Als offene Ackerfläche gilt die Fläche, auf der einjährige Acker-, Gemüse- und Beerenkulturen sowie einjährige Gewürz- und Medizinalpflanzen angebaut werden. Buntbrache, Rotationsbrache, Säume auf Ackerland sowie auf offener Ackerfläche angelegte Nützlingsstreifen zählen zur offenen Ackerfläche.[^50]
+<sup>2</sup> Als offene Ackerfläche gilt die Fläche, auf der einjährige Acker-, Gemüse- und Beerenkulturen sowie einjährige Gewürz- und Medizinalpflanzen angebaut werden. Buntbrache, Rotationsbrache, Säume auf Ackerland sowie auf offener Ackerfläche angelegte Nützlingsstreifen zählen zur offenen Ackerfläche.[^52]
 
 <sup>3</sup> Als Kunstwiese gilt die als Wiese angesäte Fläche, die innerhalb einer Fruchtfolge während mindestens einer Vegetationsperiode bewirtschaftet wird.
 
-###### Art. 18a[^51] Hauptkultur
+###### Art. 18a[^53] Hauptkultur
 
 <sup>1</sup> Die Hauptkultur ist die Kultur, die den Boden während der Vegetationsperiode am längsten beansprucht und spätestens am 1. Juni angelegt ist.
 
 <sup>2</sup>
 
-Kann die Hauptkultur aufgrund von Schäden durch höhere Gewalt nach Artikel 106 Absätze 2 Buchstaben f und g sowie 3 DZV[^52] nicht geerntet werden und wird sie nach dem 1. Juni umgebrochen, so gilt die anschliessend angelegte Kultur als Hauptkultur, wenn sie:
+Kann die Hauptkultur aufgrund von Schäden durch höhere Gewalt nach Artikel 106 Absätze 2 Buchstaben f und g sowie 3 DZV[^54] nicht geerntet werden und wird sie nach dem 1. Juni umgebrochen, so gilt die anschliessend angelegte Kultur als Hauptkultur, wenn sie:
 
 - a. bis spätestens Ende Juni angelegt wird; und
-- b. ordentlich geerntet werden kann.[^53]
+- b. ordentlich geerntet werden kann.[^55]
 
 <sup>3</sup>
 
@@ -319,23 +319,23 @@ Eine nach dem 1. Juni angelegte Kultur gilt nur dann als Hauptkultur, wenn sie:
 
 - a. die erste Kultur seit der Ernte der Hauptkultur im Vorjahr ist;
 - b. bis spätestens Ende Juni angelegt wird; und
-- c. ordentlich geerntet werden kann.[^54]
+- c. ordentlich geerntet werden kann.[^56]
 
 ###### Art. 19 Dauergrünfläche
 
-<sup>1</sup> Als Dauergrünfläche gilt die mit Gräsern und Kräutern bewachsene Fläche ausserhalb der Sömmerungsflächen (Art. 24). Sie besteht seit mehr als sechs Jahren als Dauerwiese oder als Dauerweide.[^55]
+<sup>1</sup> Als Dauergrünfläche gilt die mit Gräsern und Kräutern bewachsene Fläche ausserhalb der Sömmerungsflächen (Art. 24). Sie besteht seit mehr als sechs Jahren als Dauerwiese oder als Dauerweide.[^57]
 
 <sup>2</sup> Als Dauerwiese gilt die Fläche, die jährlich mindestens ein Mal zur Futtergewinnung gemäht wird.
 
 <sup>3</sup> Als Dauerweide gilt die Fläche mit ausschliesslicher Weidenutzung. Verbuschte oder unproduktive Teile einer Weide sind nicht anrechenbar. Anrechenbar sind hingegen die Weideflächen von Waldweiden ausserhalb der Sömmerungsfläche.
 
-<sup>4</sup> Als Waldweiden gelten die bestockten Weiden (Wytweiden) nach Artikel 2 der Waldverordnung vom 30. November 1992[^56].
+<sup>4</sup> Als Waldweiden gelten die bestockten Weiden (Wytweiden) nach Artikel 2 der Waldverordnung vom 30. November 1992[^58].
 
 <sup>5</sup>
 
 Heuwiesen im Sömmerungsgebiet gehören zur Dauergrünfläche, wenn:
 
-- a.[^57] sie jährlich gemäht werden und diese Nutzung auf ununterbrochener, langjähriger Tradition beruht; und
+- a.[^59] sie jährlich gemäht werden und diese Nutzung auf ununterbrochener, langjähriger Tradition beruht; und
 - b. das geerntete Raufutter zur Winterfütterung auf dem Betrieb verwendet wird.
 
 <sup>6</sup>
@@ -346,7 +346,7 @@ Flächen, die nicht jährlich gemäht werden, sonst aber die Voraussetzungen fü
 - b. ihre Nutzung nicht gefährlich ist; und
 - c. es sich um eigene oder gepachtete Flächen handelt.
 
-<sup>7</sup> Als Dauergrünfläche gilt auch eine gepflegte Selve von Edelkastanien mit einer geschlossenen Grasnarbe und mit höchstens 50 Bäumen je Hektare.[^58]
+<sup>7</sup> Als Dauergrünfläche gilt auch eine gepflegte Selve von Edelkastanien mit einer geschlossenen Grasnarbe und mit höchstens 50 Bäumen je Hektare.[^60]
 
 ###### Art. 20 Grünfläche
 
@@ -367,9 +367,9 @@ Als Dauerkulturen gelten:
 - c. mehrjährige Beerenkulturen;
 - d. mehrjährige Gewürz- und Medizinalpflanzen;
 - e. Hopfen;
-- f.[^59] mehrjährige Gemüsekulturen wie Spargel, Rhabarber und Pilze im Freiland;
+- f.[^61] mehrjährige Gemüsekulturen wie Spargel, Rhabarber und Pilze im Freiland;
 - g. gärtnerische Freilandkulturen wie Baumschulen und Forstgärten ausserhalb des Waldareals;
-- h.[^60] gepflegte Selven von Edelkastanien mit höchstens 100 Bäumen je Hektare;
+- h.[^62] gepflegte Selven von Edelkastanien mit höchstens 100 Bäumen je Hektare;
 - i. mehrjährige Kulturen wie Christbäume und Chinaschilf (Miscanthus).
 
 <sup>2</sup>
@@ -378,7 +378,7 @@ Als Obstanlagen gelten geschlossene Anlagen mit folgenden Pflanzendichten:
 
 - a. mindestens 300 Bäume je Hektare bei Äpfeln, Birnen, Zwetschgen, Pflaumen, Quitten, Kiwis, Holunder, Kaki, Feigen, Haselnuss, Mandeln und Oliven;
 - b. mindestens 200 Bäume je Hektare bei Aprikosen und Pfirsichen;
-- c. mindestens 100 Bäume je Hektare bei Kirschen, Nussbäumen und Edelkastanien ausserhalb von Selven.[^61]
+- c. mindestens 100 Bäume je Hektare bei Kirschen, Nussbäumen und Edelkastanien ausserhalb von Selven.[^63]
 
 ###### Art. 23 Hecken, Ufer- und Feldgehölze
 
@@ -406,19 +406,19 @@ Als Sömmerungsfläche gelten:
 - b. die Sömmerungsweiden;
 - c. die Heuwiesen, deren Ertrag für die Zufütterung während der Sömmerung verwendet wird.
 
-<sup>2</sup> Die Flächen im Sömmerungsgebiet nach Artikel 1 Absatz 2 der Landwirtschaftlichen Zonen-Verordnung vom 7. Dezember 1998[^62] gelten als Sömmerungsflächen, auch wenn sie anders genutzt werden.
+<sup>2</sup> Die Flächen im Sömmerungsgebiet nach Artikel 1 Absatz 2 der Landwirtschaftlichen Zonen-Verordnung vom 7. Dezember 1998[^64] gelten als Sömmerungsflächen, auch wenn sie anders genutzt werden.
 
 ###### Art. 25 Gemeinschaftsweiden
 
 Gemeinschaftsweiden sind Flächen im Eigentum von öffentlich-rechtlichen oder privat-rechtlichen Körperschaften, die traditionell von verschiedenen Tierhaltern oder Tierhalterinnen gemeinsam als Weide genutzt werden und die zu einem Gemeinschaftsweidebetrieb (Art. 8) gehören.
 
-###### Art. 26[^63] Sömmerungsweiden
+###### Art. 26[^65] Sömmerungsweiden
 
 Als Sömmerungsweiden gelten die Flächen mit ausschliesslicher Weidenutzung, die der Sömmerung von Tieren dienen und die zu einem Sömmerungsbetrieb (Art. 9) gehören.
 
 ## 4. Abschnitt: Nutztiere
 
-###### Art. 27[^64]
+###### Art. 27[^66]
 
 <sup>1</sup> Für die Umrechnung der landwirtschaftlichen Nutztiere der verschiedenen Kategorien in Grossvieheinheiten (GVE) oder raufutterverzehrende Grossvieheinheiten (RGVE) gelten die Faktoren im Anhang.
 
@@ -426,7 +426,7 @@ Als Sömmerungsweiden gelten die Flächen mit ausschliesslicher Weidenutzung, di
 
 <sup>3</sup> Weitere Faktoren können im Bedarfsfall vom Bundesamt für Landwirtschaft aufgrund der Stickstoff- und Phosphor-Ausscheidung der Tiere festgelegt werden.
 
-## 5. Abschnitt:[^65] Futtermittel
+## 5. Abschnitt:[^67] Futtermittel
 
 ###### Art. 28 Grundfutter
 
@@ -442,40 +442,40 @@ Als Grundfutter gelten:
 
 ###### Art. 29 Kraftfutter
 
-Als Kraftfutter gelten alle Futtermittel nach Artikel 3 Absatz l der Futtermittel-Verordnung vom 26. Oktober 2011[^66], die nicht unter Artikel 28 fallen.
+Als Kraftfutter gelten alle Futtermittel nach Artikel 3 Absatz l der Futtermittel-Verordnung vom 26. Oktober 2011[^68], die nicht unter Artikel 28 fallen.
 
-# 3. Kapitel: Anerkennung der Betriebs- und Gemeinschaftsformen, Flächenüberprüfung[^67]
+# 3. Kapitel: Anerkennung der Betriebs- und Gemeinschaftsformen, Flächenüberprüfung[^69]
 
-###### Art. 29a[^68] Anerkennung der Betriebsformen (Art. 6–9), der Betriebsgemeinschaften (Art. 10), der Betriebszweiggemeinschaften (Art. 12)
+###### Art. 29a[^70] Anerkennung der Betriebsformen (Art. 6–9), der Betriebsgemeinschaften (Art. 10), der Betriebszweiggemeinschaften (Art. 12)
 
-<sup>1</sup> Betriebe ab einem Mindestarbeitsbedarf von 0,20 SAK, Gemeinschaftsweidebetriebe und Sömmerungsbetriebe sowie Betriebs- und Betriebszweiggemeinschaften müssen von der zuständigen kantonalen Amtsstelle anerkannt sein.[^69]
+<sup>1</sup> Betriebe ab einem Mindestarbeitsbedarf von 0,20 SAK, Gemeinschaftsweidebetriebe und Sömmerungsbetriebe sowie Betriebs- und Betriebszweiggemeinschaften müssen von der zuständigen kantonalen Amtsstelle anerkannt sein.[^71]
 
-<sup>2</sup> Auf einem landwirtschaftlichen Gewerbe nach dem Bundesgesetz vom 4. Oktober 1991[^70] über das bäuerliche Bodenrecht (BGBB) kann nur ein Betrieb anerkannt werden.
+<sup>2</sup> Auf einem landwirtschaftlichen Gewerbe nach dem Bundesgesetz vom 4. Oktober 1991[^72] über das bäuerliche Bodenrecht (BGBB) kann nur ein Betrieb anerkannt werden.
 
-<sup>3</sup> Die Miete oder Pacht einer Stallung nach Artikel 6 Absatz 2<sup>bis</sup> bedarf der Zustimmung durch die nach Artikel 32 zuständige Stelle.[^71]
+<sup>3</sup> Die Miete oder Pacht einer Stallung nach Artikel 6 Absatz 2<sup>bis</sup> bedarf der Zustimmung durch die nach Artikel 32 zuständige Stelle.[^73]
 
-###### Art. 29b[^72] Anerkennung bei Betriebsteilungen
+###### Art. 29b[^74] Anerkennung bei Betriebsteilungen
 
 Betriebe, die aus der Aufteilung eines bestehenden Betriebes hervorgehen, können anerkannt werden, wenn:
 
 - a.
   der aufgeteilte Betrieb:
-  - 1. bisher mehrere Gewerbe nach BGBB[^73] umfasste und entsprechend dieser Gewerbe aufgeteilt wird, oder
+  - 1. bisher mehrere Gewerbe nach BGBB[^75] umfasste und entsprechend dieser Gewerbe aufgeteilt wird, oder
   - 2. ein Gewerbe umfasste, das mit Zustimmung der zuständigen Stelle definitiv in mehrere Gewerbe aufgeteilt wird; und
 - b.
   während mindestens fünf Jahren:
   - 1. die Bewirtschafter nicht Gesamteigentümer, Miteigentümer oder gemeinsam Pächter von Land, Gebäuden oder Einrichtungen des aufgeteilten Betriebes sind, und
   - 2. jeder Bewirtschafter alleine Eigentümer seines Pächtervermögens ist und den Betrieb als Selbstbewirtschafter führt.
 
-###### Art. 30 Anerkennungsverfahren[^74]
+###### Art. 30 Anerkennungsverfahren[^76]
 
-<sup>1</sup> Die Anerkennungsgesuche sind mit den nötigen Unterlagen dem zuständigen Kanton einzureichen. Der Kanton prüft, ob die Voraussetzungen nach den Artikeln 6–12 erfüllt sind.[^75]
+<sup>1</sup> Die Anerkennungsgesuche sind mit den nötigen Unterlagen dem zuständigen Kanton einzureichen. Der Kanton prüft, ob die Voraussetzungen nach den Artikeln 6–12 erfüllt sind.[^77]
 
 <sup>2</sup> Der Anerkennungsentscheid gilt ab dem Datum der Gesuchseinreichung. Wurde für eine Gemeinschaftsform ein späterer Vertragsbeginn vereinbart, so gilt der Anerkennungsentscheid ab dem Datum des Vertragsbeginns.
 
-<sup>3</sup> …[^76]
+<sup>3</sup> …[^78]
 
-###### Art. 30a[^77] Überprüfung der Anerkennung
+###### Art. 30a[^79] Überprüfung der Anerkennung
 
 <sup>1</sup> Die Kantone prüfen periodisch, ob die Betriebe und Gemeinschaften die Voraussetzungen noch erfüllen. Ist dies nicht der Fall, so widerrufen sie die ausdrückliche oder stillschweigende Anerkennung. Der Kanton entscheidet, ab welchem Datum der Widerruf gilt.
 
@@ -489,7 +489,7 @@ Die Kantone überprüfen die Anerkennung der Gemeinschaften insbesondere beim We
   - 1. in gemeinsamem Eigentum (Miteigentum) halten, oder
   - 2. gemeinsam pachten.
 
-<sup>3</sup> Massgebend für die Beurteilung der Verhältnisse nach Absatz 2 Buchstabe b sind die Eigentums-, Pacht- und Nutzungsverhältnisse bezüglich der Flächen und Gebäude sowie die Anteile am Ertragswert der Grundstücke und Produktionsstätten ohne Wohnungen. Die Ertragswerte der gemeinsam erstellten, gekauften oder gepachteten Gebäude werden anteilsmässig den beteiligten Bewirtschaftern und Bewirtschafterinnen angerechnet.[^78]
+<sup>3</sup> Massgebend für die Beurteilung der Verhältnisse nach Absatz 2 Buchstabe b sind die Eigentums-, Pacht- und Nutzungsverhältnisse bezüglich der Flächen und Gebäude sowie die Anteile am Ertragswert der Grundstücke und Produktionsstätten ohne Wohnungen. Die Ertragswerte der gemeinsam erstellten, gekauften oder gepachteten Gebäude werden anteilsmässig den beteiligten Bewirtschaftern und Bewirtschafterinnen angerechnet.[^80]
 
 ###### Art. 31 Überprüfung von Flächenangaben und Flächenabgrenzungen
 
@@ -501,11 +501,11 @@ Die Kantone überprüfen die Anerkennung der Gemeinschaften insbesondere beim We
 
 ###### Art. 32 Zuständigkeit
 
-<sup>1</sup> Zuständig für die Anerkennung der Betriebs- und Gemeinschaftsformen und die Überprüfung der Flächen ist der Kanton, in dessen Gebiet der Betrieb, der Gemeinschaftsweidebetrieb, der Sömmerungsbetrieb, die Betriebs- oder Betriebszweiggemeinschaft oder die Fläche liegt.[^79]
+<sup>1</sup> Zuständig für die Anerkennung der Betriebs- und Gemeinschaftsformen und die Überprüfung der Flächen ist der Kanton, in dessen Gebiet der Betrieb, der Gemeinschaftsweidebetrieb, der Sömmerungsbetrieb, die Betriebs- oder Betriebszweiggemeinschaft oder die Fläche liegt.[^81]
 
 <sup>2</sup> Besteht zwischen Betrieben in verschiedenen Kantonen eine Abhängigkeit, so ist für die Prüfung und Anerkennung derjenige Kanton zuständig, in dem sich das Betriebszentrum des grösseren Betriebes befindet.
 
-<sup>3</sup> Schliessen sich Betriebe aus verschiedenen Kantonen zu einer Betriebsgemeinschaft oder einer Betriebszweiggemeinschaft zusammen, so ist für die Anerkennung derjenige Kanton zuständig, in dem sich das Mitglied befindet, das die Gemeinschaft gegen aussen vertritt.[^80]
+<sup>3</sup> Schliessen sich Betriebe aus verschiedenen Kantonen zu einer Betriebsgemeinschaft oder einer Betriebszweiggemeinschaft zusammen, so ist für die Anerkennung derjenige Kanton zuständig, in dem sich das Mitglied befindet, das die Gemeinschaft gegen aussen vertritt.[^82]
 
 # 4. Kapitel: Schlussbestimmungen
 
@@ -515,9 +515,9 @@ Die Kantone überprüfen die Anerkennung der Gemeinschaften insbesondere beim We
 
 <sup>2</sup> Das Bundesamt für Landwirtschaft beaufsichtigt den Vollzug.
 
-###### Art. 34[^81]
+###### Art. 34[^83]
 
-###### Art. 34a[^82] Übergangsbestimmung zur Änderung vom 26. November 2003
+###### Art. 34a[^84] Übergangsbestimmung zur Änderung vom 26. November 2003
 
 Die bis am 31. Dezember 2003 anerkannten Tierhaltungsgemeinschaften sind den Betriebszweiggemeinschaften nach Artikel 12 gleichgestellt.
 
@@ -547,7 +547,7 @@ Anhang
 | 2.1.1 über 900 Tage alt | 0,70 |
 | 2.1.2 über 180 Tage bis 900 Tage alt | 0,50 |
 | 2.1.3 bis 180 Tage alt | 0,30 |
-| **2.2****Widerristhöhe bis 148 cm** | [tab] |
+| **2.2****Widerristhöhe bis 148 cm** |  |
 | 2.2.1 über 900 Tage alt | 0,35 |
 | 2.2.2 über 180 Tage bis 900 Tage alt | 0,25 |
 | 2.2.3 bis 180 Tage alt | 0,15 |
@@ -632,43 +632,45 @@ Anhang
 [^40]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
 [^41]: SR 221.213.2
 [^42]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5869).
-[^43]: Das Merkblatt ist abrufbar unter: www.blw.admin.ch/de/direktzahlungen-uebersicht.
+[^43]: Das Merkblatt ist abrufbar unter: www.blw.admin.ch/de/direktzahlungen-uebersicht .
 [^44]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 753).
-[^45]: SR 700.1
-[^46]: Eingefügt durch Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 699).
-[^47]: Fassung gemäss Anhang 4 Ziff. 50 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^48]: SR 631.0
-[^49]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 699).
-[^50]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 699).
-[^51]: Eingefügt durch Anhang Ziff. 3 der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
-[^52]: SR 910.13
-[^53]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 699).
-[^54]: Eingefügt durch Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 699).
-[^55]: Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-[^56]: SR 921.01
-[^57]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
-[^58]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3315).
-[^59]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
-[^60]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
-[^61]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 753).
-[^62]: SR 912.1
-[^63]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
-[^64]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
-[^65]: Fassung gemäss Anhang Ziff. 3 der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
-[^66]: SR 916.307
-[^67]: Ursprünglich vor Art. 30. Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4525).
-[^68]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
-[^69]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
-[^70]: SR 211.412.11
-[^71]: Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-[^72]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
-[^73]: SR 211.412.11
-[^74]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
-[^75]: Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-[^76]: Aufgehoben durch Ziff. I der V vom 9. Juni 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 2493).
-[^77]: Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-[^78]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
-[^79]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
-[^80]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
-[^81]: Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4873).
-[^82]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
+[^45]: Fassung gemäss Anhang Ziff. 13 der V vom 15. Okt. 2025, in Kraft seit 1. Juli 2026 (AS 2025 659).
+[^46]: SR 700
+[^47]: SR 700.1
+[^48]: Eingefügt durch Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 699).
+[^49]: Fassung gemäss Anhang 4 Ziff. 50 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^50]: SR 631.0
+[^51]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 699).
+[^52]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 699).
+[^53]: Eingefügt durch Anhang Ziff. 3 der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^54]: SR 910.13
+[^55]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 699).
+[^56]: Eingefügt durch Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 699).
+[^57]: Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+[^58]: SR 921.01
+[^59]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
+[^60]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3315).
+[^61]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
+[^62]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
+[^63]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 753).
+[^64]: SR 912.1
+[^65]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
+[^66]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
+[^67]: Fassung gemäss Anhang Ziff. 3 der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 264).
+[^68]: SR 916.307
+[^69]: Ursprünglich vor Art. 30. Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4525).
+[^70]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
+[^71]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
+[^72]: SR 211.412.11
+[^73]: Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+[^74]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
+[^75]: SR 211.412.11
+[^76]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
+[^77]: Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+[^78]: Aufgehoben durch Ziff. I der V vom 9. Juni 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 2493).
+[^79]: Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+[^80]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
+[^81]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3901).
+[^82]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
+[^83]: Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4873).
+[^84]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
