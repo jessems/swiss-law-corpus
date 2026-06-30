@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "837.21"
 title: "Verordnung über die Tripartite Kommission (TPK) für die Regionalen Arbeitsvermittlungszentren (RAV)"
 lang: "de"
-version: "2003-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/837.21/versions/3634/show_as_json"
+version: "2026-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/837.21/versions/4482/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3468"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Tripartite Kommission (TPK) für die Regionalen Arbeitsvermittlungszentren (RAV)
 
-Vom 07.01.2003 (Stand 01.01.2003)
+Vom 07.01.2003 (Stand 01.07.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -25,8 +25,8 @@ beschliesst:
 
 <sup>1</sup> Vorschlagsberechtigte Organisationen für die Wahl der Mitglieder der TPK sind:
 
-- a. für die Vertreterinnen und Vertreter von Arbeitgebendenorganisationen: die Wirtschaftskammer Baselland, die Handelskammer beider Basel und die Basler Gesellschaft für Personal-Management;
-- b. für die Vertreterinnen und Vertreter von Arbeitnehmendenorganisationen: der Gewerkschaftsbund Baselland, die Christliche Gewerkschaftsvereinigung Nordwestschweiz und der Kaufmännische Verband Baselland;
+- a. \* für die Vertreterinnen und Vertreter von Arbeitgebendenorganisationen: die Wirtschaftskammer Baselland, die Handelskammer beider Basel und der Arbeitgeberverband Region Basel;
+- b. \* für die Vertreterinnen und Vertreter von Arbeitnehmendenorganisationen: der Gewerkschaftsbund beider Basel, die Gewerkschaft Syna und der Kaufmännische Verband Baselland;
 - c. für die Vertreterinnen und Vertreter der politischen Gemeinden: der Verband Basellandschaftlicher Gemeinden.
 
 <sup>2</sup> Verliert ein Mitglied die Funktion, aufgrund welcher es gewählt worden ist, so scheidet es aus der TPK aus.
@@ -87,12 +87,16 @@ GS 34.0788
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 07.01.2003 | 01.01.2003 | Erlass | Erstfassung | GS 34.0788 |
+| 23.06.2026 | 01.07.2026 | § 1 Abs. 1, Bst. a. | geändert | 2026.026 |
+| 23.06.2026 | 01.07.2026 | § 1 Abs. 1, Bst. b. | geändert | 2026.026 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 07.01.2003 | 01.01.2003 | Erstfassung | GS 34.0788 |
+| § 1 Abs. 1, Bst. a. | 23.06.2026 | 01.07.2026 | geändert | 2026.026 |
+| § 1 Abs. 1, Bst. b. | 23.06.2026 | 01.07.2026 | geändert | 2026.026 |
 
 [^1]: SGS 100
 [^2]: SGS 837
