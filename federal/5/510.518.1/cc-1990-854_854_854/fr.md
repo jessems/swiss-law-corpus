@@ -4,8 +4,8 @@ sr: "510.518.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/854_854_854"
 title: "Ordonnance du 2 mai 1990 concernant la protection des ouvrages militaires (Ordonnance sur la protection des ouvrages)"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/854_854_854/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1990-854_854_854-20240101-fr-xml-4.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/854_854_854/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-1990-854_854_854-20260701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>concernant la protection des ouvrages militaires
 
 (Ordonnance sur la protection des ouvrages)
 
-du 2 mai 1990 (État le 1<sup>er</sup> janvier 2024)
+du 2 mai 1990 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -127,7 +127,7 @@ Le recours aux armes se fonde sur l’ordonnance du 26 octobre 1994 concernant l
 
 ###### Art. 8 Mensurations officielles des ouvrages
 
-<sup>1</sup> La mensuration officielle saisit les ouvrages ou les parties d’ouvrages militaires normalement visibles. Il y a lieu de mentionner la Confédération suisse en sa qualité de propriétaire foncier ou de détenteur du droit de superficie. Les ouvrages ou les parties d’ouvrages qui ne sont pas visibles ne doivent ni être saisis ni être représentés dans les éléments de la mensuration officielle.[^10]
+<sup>1</sup> La mensuration officielle saisit les ouvrages ou les parties d’ouvrages militaires normalement visibles. Il y a lieu de mentionner la Confédération suisse en sa qualité de propriétaire foncier ou de détenteur du droit de superficie. Les ouvrages ou les parties d’ouvrages qui ne sont pas visibles ne doivent ni être saisis ni être représentés dans les éléments de la mensuration officielle et dans d’autres jeux de géodonnées de base relevant du droit fédéral et soumis aux niveaux d’accès A ou B.[^10]
 
 <sup>2</sup> Aucune indication sur l’affectation des ouvrages militaires ne doit être enregistrée ni transmise à des tiers.
 
@@ -190,7 +190,7 @@ Le chef de l’Armée émet des directives pour la protection des ouvrages milit
 [^7]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2347).
 [^8]: Nouvelle teneur selon le l’art. 19 de l’O du 26 oct. 1994 concernant les pouvoirs de police de l’armée, en vigueur depuis le 1er janv. 1995 (RS 510.32).
 [^9]: RS 510.32
-[^10]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^10]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
 [^11]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2347).
 [^12]: RS 700
 [^13]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2347).

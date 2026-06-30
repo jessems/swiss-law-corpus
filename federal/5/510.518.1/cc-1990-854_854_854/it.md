@@ -4,8 +4,8 @@ sr: "510.518.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/854_854_854"
 title: "Ordinanza del 2 maggio 1990 concernente la protezione delle opere militari"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/854_854_854/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1990-854_854_854-20240101-it-xml-4.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/854_854_854/20260701/it/xml/fedlex-data-admin-ch-eli-cc-1990-854_854_854-20260701-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>concernente la protezione delle opere militari
 
-del 2 maggio 1990 (Stato 1° gennaio 2024)
+del 2 maggio 1990 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -125,7 +125,7 @@ L’uso delle armi si fonda sull’ordinanza del 26 ottobre 1994[^8] concernente
 
 ###### Art. 8 Misurazione ufficiale delle opere
 
-<sup>1</sup> La misurazione ufficiale comprende le opere militari o le parti d’opera generalmente visibili. La Confederazione Svizzera va indicata come proprietaria fondiaria o titolare del diritto di superficie. Le opere o le parti d’opera non visibili non possono né essere registrate né figurare nelle componenti della misurazione ufficiale.[^9]
+<sup>1</sup> La misurazione ufficiale comprende le opere militari o le parti d’opera generalmente visibili. La Confederazione Svizzera va indicata come proprietaria fondiaria o titolare del diritto di superficie. Le opere o le parti d’opera non visibili non possono né essere registrate né figurare nelle componenti della misurazione ufficiale né in altri set di geodati di base di diritto federale dei livelli di autorizzazione all’accesso A o B.[^9]
 
 <sup>2</sup> Informazioni sullo scopo militare delle opere non possono essere né registrate né trasmesse a terzi.
 
@@ -180,16 +180,16 @@ Il capo dell'esercito emana istruzioni per la protezione delle opere militari e 
 <sup>2</sup> La presente ordinanza entra in vigore il 1° gennaio 1991.
 
 [^1]: RS 510.518
-[^2]: Nuova espr. giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347). Di detta mod. é stato tenuto conto in tutto il presente testo.
+[^2]: Nuova espr. giusta la cifra I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347). Di detta mod. é stato tenuto conto in tutto il presente testo.
 [^3]: RS 311.0
-[^4]: Nuovo testo giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347).
-[^5]: Nuova espr. giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347). Di detta mod. é stato tenuto conto in tutto il presente testo.
-[^6]: Nuova espr. giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347).
+[^4]: Nuovo testo giusta la cifra I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347).
+[^5]: Nuova espr. giusta la cifra I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347). Di detta mod. é stato tenuto conto in tutto il presente testo.
+[^6]: Nuova espr. giusta la cifra I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347).
 [^7]: Nuovo testo giusta l’art. 19 dell’O del 26 ott. 1994 concernente i poteri di polizia dell’esercito, in vigore dal 1o gen. 1995 (RU 1995 40).
 [^8]: RS 510.32
-[^9]: Nuovo testo giusta il n. 5 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
-[^10]: Nuova espr. giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347).
+[^9]: Nuovo testo giusta l’appendice n. 3 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^10]: Nuova espr. giusta la cifra I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347).
 [^11]: RS 700
-[^12]: Nuova espr. giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347).
-[^13]: Nuova espr. giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347). Di detta mod. é stato tenuto conto in tutto il presente testo.
-[^14]: [RU 1950 1488, 1962 931]
+[^12]: Nuova espr. giusta la cifra I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347).
+[^13]: Nuova espr. giusta la cifra I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347). Di detta mod. é stato tenuto conto in tutto il presente testo.
+[^14]: [RU 1950 1488; 1962 931]
