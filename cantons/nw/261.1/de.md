@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.1"
 title: "Gesetz über die Gerichte und die Justizbehörden"
 lang: "de"
-version: "2026-02-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/261.1/versions/1467/show_as_json"
+version: "2026-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/261.1/versions/1515/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gerichte und die Justizbehörden
 
 (Gerichtsgesetz, GerG)
 
-vom 09.06.2010 (Stand 01.02.2026)
+vom 09.06.2010 (Stand 01.07.2026)
 
 Der Landrat von Nidwalden,
 
@@ -827,9 +827,7 @@ beschliesst:
 - 1. die Kantonspolizei geeignete Schutzmassnahmen für Personen treffen, die ausserhalb eines Verfahrens gefährdet sind;
 - 2. die Justiz- und Sicherheitsdirektion gefährdete Personen insbesondere mit einer Legende im Sinne von Art. 288 Abs. 1 StPO[^60] und den dafür notwendigen Urkunden ausstatten.
 
-###### Art. 93 Amtliche Sachverständige
-
-<sup>1</sup> Für die Durchführung von Legalinspektionen gemäss Art. 253 StPO[^61] bei aussergewöhnlichen Todesfällen ist die Kantonsärztin oder der Kantonsarzt oder ausnahmsweise eine im Kanton zur Ausübung des Arztberufes berechtigte Person beizuziehen.
+###### Art. 93 \* …
 
 ### 6.3.4 Zwangsmassnahmen
 
@@ -839,7 +837,7 @@ beschliesst:
 
 <sup>2</sup> Die Befugnis ist in folgenden Punkten den Polizeioffizierinnen und Polizeioffizieren vorbehalten:
 
-- 1. die Anordnung einer vorläufigen Festnahme von Personen für mehr als drei Stunden bei der Begehung einer Übertretung (Art. 219 Abs. 5 StPO[^62]);
+- 1. die Anordnung einer vorläufigen Festnahme von Personen für mehr als drei Stunden bei der Begehung einer Übertretung (Art. 219 Abs. 5 StPO[^61]);
 - 2. die Anordnung der Observation im Ermittlungsverfahren an öffentlichen Orten (Art. 282 f. StPO);
 - 3. der Erlass von Vorführ- und Festnahmebefehlen;
 - 4. die Führung einer verdeckt ermittelnden Person (Art. 291 StPO).
@@ -863,11 +861,11 @@ beschliesst:
 
 ###### Art. 102 Strafvollzug
 
-<sup>1</sup> Der Vollzug von Strafen und Massnahmen richtet sich unter Vorbehalt abweichender Bestimmungen in diesem Gesetz nach dem Gesetz über den Straf- und Massnahmenvollzug (Strafvollzugsgesetz, StVG)[^63].
+<sup>1</sup> Der Vollzug von Strafen und Massnahmen richtet sich unter Vorbehalt abweichender Bestimmungen in diesem Gesetz nach dem Gesetz über den Straf- und Massnahmenvollzug (Strafvollzugsgesetz, StVG)[^62].
 
 ###### Art. 103 Meldung der Entscheide
 
-<sup>1</sup> Rechtskräftige Strafbefehle und Strafurteile sind unter Vorbehalt der eidgenössischen Verordnung über die Mitteilung kantonaler Strafentscheide (Mitteilungsverordnung)[^64] binnen 10 Tagen nach Eintritt der Rechtskraft zu melden:
+<sup>1</sup> Rechtskräftige Strafbefehle und Strafurteile sind unter Vorbehalt der eidgenössischen Verordnung über die Mitteilung kantonaler Strafentscheide (Mitteilungsverordnung)[^63] binnen 10 Tagen nach Eintritt der Rechtskraft zu melden:
 
 - 1. der Gerichtskasse, wenn sie:
   -  auf eine unbedingte oder teilbedingte Geldstrafe oder auf eine Busse lauten;
@@ -879,15 +877,15 @@ beschliesst:
   -  der Bewährungshilfe;
   -  einer Weisung;
 - 3. der zuständigen Verwaltungsbehörde beim Vollzug von Nebenstrafen;
-- 4. der kantonalen Koordinationsstelle nach der Gesetzgebung über das automatisierte Strafregister[^65].
+- 4. der kantonalen Koordinationsstelle nach der Gesetzgebung über das automatisierte Strafregister[^64].
 
 <sup>2</sup> Der Strafvollzugsbehörde sind der Strafregisterauszug und auf deren Verlangen die Strafakten zuzustellen.
 
 ###### Art. 104 Nachträgliche Entscheide
 
-<sup>1</sup> Das Gericht, welches das erstinstanzliche Urteil gefällt hat, trifft auch die einer gerichtlichen Behörde übertragenen selbständigen nachträglichen Entscheide, vorbehalten bleiben die folgenden Entscheide, für die gestützt auf Art. 363 Abs. 1 StPO[^66] die Präsidentin oder der Präsident zuständig ist:
+<sup>1</sup> Das Gericht, welches das erstinstanzliche Urteil gefällt hat, trifft auch die einer gerichtlichen Behörde übertragenen selbständigen nachträglichen Entscheide, vorbehalten bleiben die folgenden Entscheide, für die gestützt auf Art. 363 Abs. 1 StPO[^65] die Präsidentin oder der Präsident zuständig ist:
 
-- 1. die Verlängerung der Zahlungsfrist, die Herabsetzung des Tagessatzes oder der Busse oder die Anordnung von gemeinnütziger Arbeit (Art. 36 Abs. 3 und Art 106 Abs. 5 StGB[^67]);
+- 1. die Verlängerung der Zahlungsfrist, die Herabsetzung des Tagessatzes oder der Busse oder die Anordnung von gemeinnütziger Arbeit (Art. 36 Abs. 3 und Art 106 Abs. 5 StGB[^66]);
 - 2. die Umwandlung der gemeinnützigen Arbeit in eine Geld- oder Freiheitsstrafe (Art. 39 StGB);
 - 3. die Verlängerung der Probezeit bei bedingter Entlassung (Art. 62 Abs. 4 StGB);
 - 4. die Verlängerung der ambulanten Massnahmen (Art. 63 Abs. 4 StGB);
@@ -899,7 +897,7 @@ beschliesst:
 
 <sup>3</sup> Hat die Staatsanwaltschaft im Strafbefehlsverfahren entschieden, trifft sie auch die nachträglichen Entscheide.
 
-<sup>4</sup> Die Strafvollzugsbehörde ist zuständig für selbständige nachträgliche Entscheide, die im Strafgesetzbuch vorgesehen und nicht dem Gericht vorbehalten sind; ihre Verfügungen können von der Staatsanwaltschaft mittels Beschwerde angefochten werden, wenn sie Vollzugsöffnungen gemäss Art. 75a Abs. 2 StGB[^68] gegenüber verwahrten, stationär therapeutisch behandelten oder zu lebenslänglicher Freiheitsstrafe verurteilten Personen betreffen. \*
+<sup>4</sup> Die Strafvollzugsbehörde ist zuständig für selbständige nachträgliche Entscheide, die im Strafgesetzbuch vorgesehen und nicht dem Gericht vorbehalten sind; ihre Verfügungen können von der Staatsanwaltschaft mittels Beschwerde angefochten werden, wenn sie Vollzugsöffnungen gemäss Art. 75a Abs. 2 StGB[^67] gegenüber verwahrten, stationär therapeutisch behandelten oder zu lebenslänglicher Freiheitsstrafe verurteilten Personen betreffen. \*
 
 <sup>5</sup> Die Jugendanwaltschaft ist zuständig für die nachträglichen Entscheide betreffend den Vollzug von Strafen und Massnahmen gegen Jugendliche, welche in der Bundesgesetzgebung vorgesehen und nicht dem Gericht vorbehalten sind.
 
@@ -912,13 +910,13 @@ beschliesst:
 - 1. sich dem Vollzug entziehen könnte; oder
 - 2. erneut eine schwere Straftat begehen könnte.
 
-<sup>2</sup> Sie führt in sinngemässer Anwendung von Art. 224 StPO[^69] ein Haftverfahren durch und beantragt dem Zwangsmassnahmengericht die Anordnung der Sicherheitshaft. Das Verfahren richtet sich sinngemäss nach den Art. 225 und 226 StPO.
+<sup>2</sup> Sie führt in sinngemässer Anwendung von Art. 224 StPO[^68] ein Haftverfahren durch und beantragt dem Zwangsmassnahmengericht die Anordnung der Sicherheitshaft. Das Verfahren richtet sich sinngemäss nach den Art. 225 und 226 StPO.
 
 ###### Art. 104b \* Sicherheitshaft während des Gerichtsverfahrens
 
 <sup>1</sup> Die Verfahrensleitung des für den nachträglichen Entscheid zuständigen Gerichts kann die verurteilte Person unter den Voraussetzungen von Art. 104a Abs. 1 festnehmen lassen.
 
-<sup>2</sup> Sie führt in sinngemässer Anwendung von Art. 224 StPO[^70] ein Haftverfahren durch und beantragt dem Zwangsmassnahmengericht die Anordnung der Sicherheitshaft. Das Verfahren richtet sich sinngemäss nach den Art. 225 und 226 StPO.
+<sup>2</sup> Sie führt in sinngemässer Anwendung von Art. 224 StPO[^69] ein Haftverfahren durch und beantragt dem Zwangsmassnahmengericht die Anordnung der Sicherheitshaft. Das Verfahren richtet sich sinngemäss nach den Art. 225 und 226 StPO.
 
 <sup>3</sup> Bei vorbestehender Sicherheitshaft richtet sich das Verfahren sinngemäss nach Art. 227 StPO.
 
@@ -926,7 +924,7 @@ beschliesst:
 
 ###### Art. 105 Teilung eingezogener Vermögenswerte
 
-<sup>1</sup> Die Oberstaatsanwältin oder der Oberstaatsanwalt ist die zuständige Behörde für die Stellungnahmen und weiteren Informationen zuhanden der Bundesbehörden, die Geltendmachung von Rückerstattungsansprüchen und das Ergreifen von Rechtsmitteln gemäss den Bestimmungen des Bundesgesetzes über die Teilung eingezogener Vermögenswerte (TEVG)[^71].
+<sup>1</sup> Die Oberstaatsanwältin oder der Oberstaatsanwalt ist die zuständige Behörde für die Stellungnahmen und weiteren Informationen zuhanden der Bundesbehörden, die Geltendmachung von Rückerstattungsansprüchen und das Ergreifen von Rechtsmitteln gemäss den Bestimmungen des Bundesgesetzes über die Teilung eingezogener Vermögenswerte (TEVG)[^70].
 
 <sup>2</sup> Rechtskräftige Einziehungsentscheide gemäss Art. 6 Abs. 1 TEVG sind von der verfügenden Behörde direkt an die zuständigen Bundesbehörden zu melden und der Oberstaatsanwältin oder dem Oberstaatsanwalt zur Kenntnisnahme zuzustellen.
 
@@ -938,7 +936,7 @@ beschliesst:
 
 ###### Art. 107 Zuständigkeit, Verfahren
 
-<sup>1</sup> Zuständigkeit und Verfahren für Begnadigungsgesuche richten sich nach der Landratsgesetzgebung[^72].
+<sup>1</sup> Zuständigkeit und Verfahren für Begnadigungsgesuche richten sich nach der Landratsgesetzgebung[^71].
 
 <sup>2</sup> Begnadigungsgesuche hemmen den Vollzug des rechtskräftigen Urteils nicht. Die Vollzugsbehörde kann aus wichtigen Gründen den Vollzug aufschieben.
 
@@ -950,104 +948,104 @@ beschliesst:
 
 ###### Art. 109 Änderung bisherigen Rechts 1. Behördengesetz
 
-<sup>1</sup> Das Gesetz vom 25. April 1971 über die kantonalen und kommunalen Behörden (Behördengesetz)[^73] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 25. April 1971 über die kantonalen und kommunalen Behörden (Behördengesetz)[^72] wird wie folgt geändert: …
 
 ###### Art. 110 2. Haftungsgesetz
 
-<sup>1</sup> Das Gesetz vom 25. April 1971 über die Haftung des Gemeinwesens und seiner Funktionäre (Haftungsgesetz)[^74] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 25. April 1971 über die Haftung des Gemeinwesens und seiner Funktionäre (Haftungsgesetz)[^73] wird wie folgt geändert: …
 
 ###### Art. 111 3. Entschädigungsgesetz
 
-<sup>1</sup> Das Gesetz vom 17. Dezember 2008 über die Entschädigung der Behörden (Entschädigungsgesetz)[^75] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 17. Dezember 2008 über die Entschädigung der Behörden (Entschädigungsgesetz)[^74] wird wie folgt geändert: …
 
 ###### Art. 112 4. Gemeindegesetz
 
-<sup>1</sup> Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz)[^76] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz)[^75] wird wie folgt geändert: …
 
 ###### Art. 113 5. Einführungsgesetz zum Zivilgesetzbuch
 
-<sup>1</sup> Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch)[^77] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch)[^76] wird wie folgt geändert: …
 
 ###### Art. 114 6. Persönlichkeitsschutzgesetz
 
-<sup>1</sup> Das Gesetz vom 25. Juni 2008 zum Schutz der Persönlichkeit (Persönlichkeitsschutzgesetz)[^78] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 25. Juni 2008 zum Schutz der Persönlichkeit (Persönlichkeitsschutzgesetz)[^77] wird wie folgt geändert: …
 
 ###### Art. 115 7. Verwaltungsrechtspflegeverordnung
 
-<sup>1</sup> Die Verordnung vom 8. Februar 1985 über das Verwaltungsverfahren und die Verwaltungsrechtspflege (Verwaltungsrechtspflegeverordnung)[^79] wird wie folgt geändert: …
+<sup>1</sup> Die Verordnung vom 8. Februar 1985 über das Verwaltungsverfahren und die Verwaltungsrechtspflege (Verwaltungsrechtspflegeverordnung)[^78] wird wie folgt geändert: …
 
 ###### Art. 116 8. Kantonales Anwaltsgesetz
 
-<sup>1</sup> Das Gesetz vom 4. Februar 2004 über die Ausübung des Anwaltsberufes (Kantonales Anwaltsgesetz)[^80] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 4. Februar 2004 über die Ausübung des Anwaltsberufes (Kantonales Anwaltsgesetz)[^79] wird wie folgt geändert: …
 
 ###### Art. 117 9. Beurkundungsgesetz
 
-<sup>1</sup> Das Gesetz vom 27. April 1969 über die öffentlichen Beurkundungen (Beurkundungsgesetz)[^81] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 27. April 1969 über die öffentlichen Beurkundungen (Beurkundungsgesetz)[^80] wird wie folgt geändert: …
 
 ###### Art. 118 10. Strafvollzugsgesetz
 
-<sup>1</sup> Das Gesetz vom 25. Oktober 2006 über den Straf- und Massnahmenvollzug (Strafvollzugsgesetz, StVG)[^82] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 25. Oktober 2006 über den Straf- und Massnahmenvollzug (Strafvollzugsgesetz, StVG)[^81] wird wie folgt geändert: …
 
 ###### Art. 119 11. Gefängnisgesetz
 
-<sup>1</sup> Das Gesetz vom 25. Oktober 2006 über das kantonale Gefängnis (Gefängnisgesetz)[^83] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 25. Oktober 2006 über das kantonale Gefängnis (Gefängnisgesetz)[^82] wird wie folgt geändert: …
 
 ###### Art. 120 12. Naturschutzgesetz
 
-<sup>1</sup> Das Gesetz vom 4. Februar 2004 über den Natur- und Landschaftsschutz (Naturschutzgesetz)[^84] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 4. Februar 2004 über den Natur- und Landschaftsschutz (Naturschutzgesetz)[^83] wird wie folgt geändert: …
 
 ###### Art. 121 13. Steuergesetz
 
-<sup>1</sup> Das Gesetz vom 22. März 2000 über die Steuern des Kantons und der Gemeinden (Steuergesetz)[^85] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 22. März 2000 über die Steuern des Kantons und der Gemeinden (Steuergesetz)[^84] wird wie folgt geändert: …
 
 ###### Art. 122 14. Einführungsverordnung zur Bundesgesetzgebung über die Luftfahrt
 
-<sup>1</sup> Die Einführungsverordnung vom 24. September 1997 zur Bundesgesetzgebung über die Luftfahrt[^86] wird wie folgt geändert: …
+<sup>1</sup> Die Einführungsverordnung vom 24. September 1997 zur Bundesgesetzgebung über die Luftfahrt[^85] wird wie folgt geändert: …
 
 ###### Art. 123 15. Kantonale Lebensmittelverordnung
 
-<sup>1</sup> Die Einführungsverordnung vom 18. Dezember 1996 zur Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände (Kantonale Lebensmittelverordnung)[^87] wird wie folgt geändert: …
+<sup>1</sup> Die Einführungsverordnung vom 18. Dezember 1996 zur Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände (Kantonale Lebensmittelverordnung)[^86] wird wie folgt geändert: …
 
 ###### Art. 124 16. Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht
 
-<sup>1</sup> Das Einführungsgesetz vom 23. Oktober 1994 zum Bundesgesetz über das bäuerliche Bodenrecht[^88] wird wie folgt geändert: …
+<sup>1</sup> Das Einführungsgesetz vom 23. Oktober 1994 zum Bundesgesetz über das bäuerliche Bodenrecht[^87] wird wie folgt geändert: …
 
 ###### Art. 125 17. Pachtverordnung
 
-<sup>1</sup> Die Einführungsverordnung vom 24. Juni 1987 zum Bundesgesetz über die landwirtschaftliche Pacht (Pachtverordnung)[^89] wird wie folgt geändert: …
+<sup>1</sup> Die Einführungsverordnung vom 24. Juni 1987 zum Bundesgesetz über die landwirtschaftliche Pacht (Pachtverordnung)[^88] wird wie folgt geändert: …
 
 ###### Art. 126 18. Polizeigesetz
 
-<sup>1</sup> Das Gesetz vom 26. April 1987 über das Polizeiwesen (Polizeigesetz)[^90] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 26. April 1987 über das Polizeiwesen (Polizeigesetz)[^89] wird wie folgt geändert: …
 
 ###### Art. 127 19. Polizeiverordnung
 
-<sup>1</sup> Die Vollziehungsverordnung vom 28. Oktober 1987 zum Gesetz über das Polizeiwesen (Polizeiverordnung)[^91] wird wie folgt geändert: …
+<sup>1</sup> Die Vollziehungsverordnung vom 28. Oktober 1987 zum Gesetz über das Polizeiwesen (Polizeiverordnung)[^90] wird wie folgt geändert: …
 
 ###### Art. 128 Anpassung von Verweisen
 
-<sup>1</sup> In folgenden Bestimmungen wird neu auf die Schweizerische Zivilprozessordnung (ZPO)[^92] verwiesen: Art. 34 Abs. 5 Enteignungsgesetz und § 8 Abs. 1 Enteignungsverordnung.
+<sup>1</sup> In folgenden Bestimmungen wird neu auf die Schweizerische Zivilprozessordnung (ZPO)[^91] verwiesen: Art. 34 Abs. 5 Enteignungsgesetz und § 8 Abs. 1 Enteignungsverordnung.
 
-<sup>2</sup> In folgenden Bestimmungen wird neu auf die Schweizerische Strafprozessordnung (StPO)[^93] verwiesen: § 38 Abs. 2 Vermessungsverordnung, Art. 82 Abs. 2 Volksschulgesetz, Art. 38 Abs. 2 Kantonales Berufsbildungsgesetz, Art. 29 Abs. 2 Mittelschulgesetz, Art. 258 Abs. 1 und Art. 272 Abs. 2 Steuergesetz, Art. 38 Abs. 4 Kantonales Jagdgesetz und § 60 Abs. 2 Fischereiverordnung.
+<sup>2</sup> In folgenden Bestimmungen wird neu auf die Schweizerische Strafprozessordnung (StPO)[^92] verwiesen: § 38 Abs. 2 Vermessungsverordnung, Art. 82 Abs. 2 Volksschulgesetz, Art. 38 Abs. 2 Kantonales Berufsbildungsgesetz, Art. 29 Abs. 2 Mittelschulgesetz, Art. 258 Abs. 1 und Art. 272 Abs. 2 Steuergesetz, Art. 38 Abs. 4 Kantonales Jagdgesetz und § 60 Abs. 2 Fischereiverordnung.
 
 ###### Art. 129 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- 1. Gesetz vom 28. April 1968 über die Organisation und das Verfahren der Gerichte (Gerichtsgesetz)[^94];
-- 2. Gesetz vom 20. Oktober 1999 über den Zivilprozess (Zivilprozessordnung)[^95];
-- 3. Verordnung vom 11. Januar 1989 über den Strafprozess (Strafprozessordnung)[^96];
-- 4. Vollziehungsverordnung vom 10. April 1926 zum Bundesgesetz betreffend das Urheberrecht an Werken der Literatur und Kunst[^97];
-- 5. Einführungsverordnung vom 17. April 1990 zum Bundesgesetz gegen den unlauteren Wettbewerb[^98];
-- 6. Einführungsverordnung vom 12. Juli 1937 zum Bundesgesetz über die Banken und Sparkassen[^99].
+- 1. Gesetz vom 28. April 1968 über die Organisation und das Verfahren der Gerichte (Gerichtsgesetz)[^93];
+- 2. Gesetz vom 20. Oktober 1999 über den Zivilprozess (Zivilprozessordnung)[^94];
+- 3. Verordnung vom 11. Januar 1989 über den Strafprozess (Strafprozessordnung)[^95];
+- 4. Vollziehungsverordnung vom 10. April 1926 zum Bundesgesetz betreffend das Urheberrecht an Werken der Literatur und Kunst[^96];
+- 5. Einführungsverordnung vom 17. April 1990 zum Bundesgesetz gegen den unlauteren Wettbewerb[^97];
+- 6. Einführungsverordnung vom 12. Juli 1937 zum Bundesgesetz über die Banken und Sparkassen[^98].
 
 <sup>2</sup> Der Kanton Nidwalden tritt von folgenden Konkordaten zurück:
 
-- 1. Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit[^100];
-- 2. Konkordat vom 26. April 1974, 8./9. November 1974 über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen[^101];
-- 3. Konkordat vom 5. November 1992 über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen[^102];
-- 4. Konkordat vom 28. Oktober 1971 über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche[^103];
-- 5. Konkordat vom 10. März 1977 über die Vollstreckung von Zivilurteilen[^104].
+- 1. Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit[^99];
+- 2. Konkordat vom 26. April 1974, 8./9. November 1974 über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen[^100];
+- 3. Konkordat vom 5. November 1992 über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen[^101];
+- 4. Konkordat vom 28. Oktober 1971 über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche[^102];
+- 5. Konkordat vom 10. März 1977 über die Vollstreckung von Zivilurteilen[^103].
 
 ###### Art. 130 Übergangsbestimmungen
 
@@ -1079,7 +1077,7 @@ beschliesst:
 
 <sup>2</sup> Es tritt am 1. Januar 2011 in Kraft.
 
-<sup>3</sup> Art. 130 tritt gemäss Art. 24 des Wahl- und Abstimmungsgesetzes[^105] in Kraft.
+<sup>3</sup> Art. 130 tritt gemäss Art. 24 des Wahl- und Abstimmungsgesetzes[^104] in Kraft.
 
 A 2010,1031, 1575
 
@@ -1147,6 +1145,7 @@ A 2010,1031, 1575
 | 22.10.2025 | 01.02.2026 | Art. 4a | eingefügt | 2026-006 |
 | 22.10.2025 | 01.02.2026 | Art. 40a | eingefügt | 2026-006 |
 | 22.10.2025 | 01.02.2026 | Art. 47a | eingefügt | 2026-006 |
+| 25.03.2026 | 01.07.2026 | Art. 93 | aufgehoben | 2026-027 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1194,6 +1193,7 @@ A 2010,1031, 1575
 | Art. 83a | 11.06.2014 | 01.11.2014 | eingefügt | A 2014, 1085, 1578 |
 | Art. 85 Abs. 3, 3. | 14.12.2011 | 01.01.2013 | geändert | A 2011, 1743, A 2012, 558 |
 | Art. 88 Abs. 2, 3. | 29.06.2016 | 01.01.2017 | geändert | A 2016, 1193, 1604 |
+| Art. 93 | 25.03.2026 | 01.07.2026 | aufgehoben | 2026-027 |
 | Art. 96 | 19.02.2025 | 01.07.2025 | aufgehoben | 2025-026 |
 | Art. 97 | 19.02.2025 | 01.07.2025 | aufgehoben | 2025-026 |
 | Art. 98 | 19.02.2025 | 01.07.2025 | aufgehoben | 2025-026 |
@@ -1274,47 +1274,46 @@ A 2010,1031, 1575
 [^59]: SR 831.20
 [^60]: SR 312.0
 [^61]: SR 312.0
-[^62]: SR 312.0
-[^63]: NG 273.3
-[^64]: SR 312.3
-[^65]: SR 311.0; SR 331; NG 263.11
-[^66]: SR 312.0
+[^62]: NG 273.3
+[^63]: SR 312.3
+[^64]: SR 311.0; SR 331; NG 263.11
+[^65]: SR 312.0
+[^66]: SR 311.0
 [^67]: SR 311.0
-[^68]: SR 311.0
+[^68]: SR 312.0
 [^69]: SR 312.0
-[^70]: SR 312.0
-[^71]: SR 312.4
-[^72]: NG 151.1
-[^73]: NG 161.1
-[^74]: NG 161.2
-[^75]: NG 161.3
-[^76]: NG 171.1
-[^77]: NG 211.1
-[^78]: NG 211.2
-[^79]: NG 265.1
-[^80]: NG 267.1
-[^81]: NG 268.1
-[^82]: NG 273.3
-[^83]: NG 273.4
-[^84]: NG 331.1
-[^85]: NG 521.1
-[^86]: NG 655.1
-[^87]: NG 717.1
-[^88]: NG 825.1
-[^89]: NG 825.3
-[^90]: NG 911.1
-[^91]: NG 911.11
-[^92]: SR 272
-[^93]: SR 312.0
-[^94]: A 1968, 517
-[^95]: A 1999, 1495
-[^96]: A 1989, 37
-[^97]: A 1926, 177
-[^98]: A 1990, 655
-[^99]: RRB Nr. 1248 vom 12. Juli 1937
-[^100]: A 1970, 579
-[^101]: A 1975, 1206
-[^102]: A 1995, 2006
-[^103]: A 1972, 1426
-[^104]: A 1992 1584
-[^105]: NG 132.2
+[^70]: SR 312.4
+[^71]: NG 151.1
+[^72]: NG 161.1
+[^73]: NG 161.2
+[^74]: NG 161.3
+[^75]: NG 171.1
+[^76]: NG 211.1
+[^77]: NG 211.2
+[^78]: NG 265.1
+[^79]: NG 267.1
+[^80]: NG 268.1
+[^81]: NG 273.3
+[^82]: NG 273.4
+[^83]: NG 331.1
+[^84]: NG 521.1
+[^85]: NG 655.1
+[^86]: NG 717.1
+[^87]: NG 825.1
+[^88]: NG 825.3
+[^89]: NG 911.1
+[^90]: NG 911.11
+[^91]: SR 272
+[^92]: SR 312.0
+[^93]: A 1968, 517
+[^94]: A 1999, 1495
+[^95]: A 1989, 37
+[^96]: A 1926, 177
+[^97]: A 1990, 655
+[^98]: RRB Nr. 1248 vom 12. Juli 1937
+[^99]: A 1970, 579
+[^100]: A 1975, 1206
+[^101]: A 1995, 2006
+[^102]: A 1972, 1426
+[^103]: A 1992 1584
+[^104]: NG 132.2
