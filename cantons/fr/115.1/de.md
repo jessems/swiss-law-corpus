@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/8106/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/8369/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Ausübung der politischen Rechte
 
 (PRG)
 
-vom 06.04.2001 (Fassung in Kraft getreten am 01.01.2024)
+vom 06.04.2001 (Fassung in Kraft getreten am 01.07.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -80,7 +80,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinde, in der eine Person ihre Ausweispapiere mit der Absicht dauernden Verbleibens hinterlegt hat, stellt den politischen Wohnsitz dar.
 
-<sup>2</sup> Personen, die den politischen Wohnsitz nach Ablauf der Frist für den Erhalt des Stimm- oder Wahlmaterials wechseln, müssen in den im Ausführungsreglement aufgeführten Fällen eine amtliche Bestätigung vorlegen, die bescheinigt, dass sie nicht mehr im Stimmregister ihrer früheren Wohnsitzgemeinde eingetragen sind. Sie können der Gemeindebehörde auch das bereits erhaltene Material zurückgeben.
+<sup>2</sup> Personen, die den politischen Wohnsitz nach Ablauf der Frist für den Erhalt des Stimmmaterials wechseln, müssen in den im Ausführungsreglement aufgeführten Fällen eine amtliche Bestätigung vorlegen, die bescheinigt, dass sie nicht mehr im Stimmregister ihrer früheren Wohnsitzgemeinde eingetragen sind. Sie können der Gemeindebehörde auch das bereits erhaltene Material zurückgeben.
 
 <sup>3</sup> Wer den politischen Wohnsitz wechselt und nicht im Stimmregister der neuen Wohnsitzgemeinde eingetragen ist, übt das Stimmrecht in der früheren Wohnsitzgemeinde aus.
 
@@ -120,7 +120,7 @@ beschliesst:
 
 ###### Art. 7 Bestellung
 
-<sup>1</sup> Spätestens beim Versand des Stimm- oder Wahlmaterials bestellt der Gemeinderat ein Wahlbüro, das sich aus Personen zusammensetzt, die in der Gemeinde stimmberechtigt sind. Er kann Ersatzmitglieder bezeichnen.
+<sup>1</sup> Spätestens beim Versand des Stimmmaterials bestellt der Gemeinderat ein Wahlbüro, das sich aus Personen zusammensetzt, die in der Gemeinde stimmberechtigt sind. Er kann Ersatzmitglieder bezeichnen.
 
 <sup>2</sup> Der Gemeinderat trägt den in der Gemeinde vertretenen Parteien und Wählergruppen angemessen Rechnung. Diese können innerhalb der im Ausführungsreglement zu diesem Gesetz festgesetzten Fristen Vorschläge unterbreiten.
 
@@ -188,12 +188,12 @@ beschliesst:
 
 <sup>2</sup> Ist dieses Gesetz auf Abstimmungen in Gemeindeverbänden, die sich über mehrere Bezirke erstrecken, sinngemäss anwendbar, so ist die Oberamtfrau oder der Oberamtmann des Sitzes des Verbandes zuständig.
 
-###### Art. 12 Stimm- und Wahlmaterial
+###### Art. 12 Stimmmaterial
 
 <sup>1</sup> Vor jedem eidgenössischen, kantonalen oder kommunalen Urnengang erhält jede stimmberechtigte Person von der Gemeindeschreiberei:
 
 - a) den Stimmrechtsausweis mit einem Code oder einer anderen elektronischen Lösung, die das Stimmrecht bescheinigt, und den im Ausführungsreglement aufgeführten Angaben;
-- b) das im Ausführungsreglement vorgesehene Stimm- und Informationsmaterial.
+- b) das in diesem Gesetz und seinem Ausführungsreglement vorgesehene Stimm- und Informationsmaterial.
 
 <sup>2</sup> Die Stimmberechtigten müssen das Stimmmaterial innerhalb der folgenden Fristen erhalten:
 
@@ -280,17 +280,21 @@ beschliesst:
 
 <sup>2</sup> Die stimmende Person wird registriert, und auf dem Stimmmaterial wird der Gemeindestempel angebracht. Anschliessend übergibt sie ihren Stimmrechtsausweis einer Stimmenzählerin oder einem Stimmenzähler; diese oder dieser nennt ihren Namen.
 
-<sup>3</sup> Die stimmberechtigte Person legt das Stimmcouvert, das den Stimmzettel oder die Wahlliste enthält, selbst in die Urne.
+<sup>3</sup> Die stimmberechtigte Person legt das Stimmcouvert selbst in die Urne; dieses enthält:
+
+- a) für die Abstimmungen den Stimmzettel;
+- b) für die Wahlen nach dem Proporzsystem eine amtliche Wahlliste (Art. 58 Abs. 1);
+- c) für die Wahlen nach dem Majorzsystem den amtlichen Wahlzettel (Art. 37a).
 
 ###### Art. 18 Vorzeitige Stimmabgabe – Grundsatz
 
 <sup>1</sup> Jede stimmberechtigte Person kann ihr Stimmrecht brieflich oder durch Abgabe bei der Gemeinde vorzeitig ausüben, sobald sie das Stimmmaterial erhalten hat.
 
-<sup>2</sup> Sie muss auf dem Stimmrechtsausweis unterschreiben, andernfalls ist die Stimme ungültig.
+<sup>2</sup> Sie muss auf dem Stimmrechtsausweis unterschreiben, andernfalls wird die Stimme nicht berücksichtigt.
 
-<sup>2<sup>bis</sup></sup> Schreibunfähige können ihren Stimmzettel oder ihre Wahlliste von einer handlungsfähigen Person ihrer Wahl ausfüllen und den Stimmrechtsausweis unterschreiben lassen. Diese setzt gut leserlich ihren Namen, Vornamen und ihre vollständige Adresse zu ihrer Unterschrift.
+<sup>2<sup>bis</sup></sup> Schreibunfähige können ihren Stimmzettel, ihre amtliche Wahlliste oder ihren amtlichen Wahlzettel von einer handlungsfähigen Person ihrer Wahl ausfüllen und den Stimmrechtsausweis unterschreiben lassen. Diese setzt gut leserlich ihren Namen, Vornamen und ihre vollständige Adresse zu ihrer Unterschrift.
 
-<sup>3</sup> Das verschlossene Antwortcouvert mit dem Stimmrechtsausweis und dem Stimmcouvert, das lediglich den Stimmzettel oder die Wahlliste enthält, muss:
+<sup>3</sup> Das verschlossene Antwortcouvert mit dem Stimmrechtsausweis und dem Stimmcouvert, das lediglich den Stimmzettel, die amtliche Wahlliste oder den amtlichen Wahlzettel enthält, muss:
 
 - a) entweder rechtzeitig der Post übergeben werden, so dass es vor der Schliessung des Urnengangs beim Wahlbüro eintrifft; die Portokosten gehen grundsätzlich zu Lasten der stimmberechtigten Person; nicht oder ungenügend frankierte Couverts werden zurückgewiesen;
 - b) oder bis spätestens vor der Öffnung des Stimmlokals am Sonntag bei der Gemeindeschreiberei oder an einem vom Gemeinderat bezeichneten Ort abgegeben werden.
@@ -343,13 +347,13 @@ beschliesst:
 
 ###### Art. 22 Auszählung – Grundsatz
 
-<sup>1</sup> Nach der Schliessung des Urnengangs öffnet das Wahlbüro unverzüglich die Urnen und beginnt mit der Auszählung der Stimmzettel oder Wahllisten.
+<sup>1</sup> Nach der Schliessung des Urnengangs öffnet das Wahlbüro unverzüglich die Urnen und beginnt mit der Auszählung der Stimmzettel, der amtlichen Wahllisten oder der amtlichen Wahlzettel.
 
-<sup>2</sup> Mit der Auszählung der abgegebenen oder brieflich eingegangenen Stimmzettel oder Wahllisten kann jedoch am Morgen des Abstimmungssonntags begonnen werden.
+<sup>2</sup> Mit der Auszählung der abgegebenen oder brieflich eingegangenen Stimmzettel, amtlichen Wahllisten oder amtlichen Wahlzettel kann jedoch am Morgen des Abstimmungssonntags begonnen werden.
 
-<sup>3</sup> Das Wahlbüro entscheidet über die Gültigkeit der Stimmzettel oder Wahllisten.
+<sup>3</sup> Das Wahlbüro entscheidet über die Gültigkeit der Stimmzettel, der amtlichen Wahllisten oder der amtlichen Wahlzettel.
 
-<sup>4</sup> Die Zahl der Stimmenden entspricht der Zahl der eingegangenen Stimmzettel oder Wahllisten.
+<sup>4</sup> Die Zahl der Stimmenden entspricht der Zahl der eingegangenen Stimmzettel, amtlichen Wahllisten oder amtlichen Wahlzettel.
 
 ###### Art. 22a Auszählung – Sicherheitsmassnahmen bei vorzeitiger Auszählung
 
@@ -360,19 +364,27 @@ beschliesst:
 
 <sup>2</sup> Jedes Verlassen des Lokals und jede Kontaktaufnahme mit Drittpersonen muss im Protokoll erwähnt werden.
 
-###### Art. 22b Auszählung – Verwendung optischer Lesegeräte a) Bewilligung
+###### Art. 22b Auszählung – Verwendung technischer Mittel a) Bewilligung
 
-<sup>1</sup> Die Gemeinden können mit Bewilligung der Staatskanzlei bei Abstimmungen der Gemeinde, des Kantons oder des Bundes für die Auszählung der Stimmzettel optische Lesegeräte einsetzen.
+<sup>1</sup> Die Gemeinden können mit Bewilligung der Staatskanzlei bei Abstimmungen der Gemeinde, des Kantons oder des Bundes für die Auszählung der Stimmzettel und der amtlichen Wahlzettel technische Mittel einsetzen.
 
-###### Art. 22c Auszählung – Verwendung optischer Lesegeräte b) Stimmzettel
+###### Art. 22c Auszählung – Verwendung technischer Mittel b) Stimmzettel
 
-<sup>1</sup> Die mit optischen Lesegeräten kompatiblen Stimmzettel werden von den betroffenen Gemeinden hergestellt und zwar so, dass bei der Stimmabgabe keine Verwechslungen entstehen.
+<sup>1</sup> Die mit technischen Mitteln kompatiblen Stimmzettel werden von den betroffenen Gemeinden hergestellt, und zwar so, dass bei der Stimmabgabe keine Verwechslungen entstehen.
 
 <sup>2</sup> Alle kommunalen, kantonalen und eidgenössischen Abstimmungsvorlagen werden so weit möglich auf demselben Stimmzettel aufgeführt.
 
 <sup>3</sup> Die Probeabzüge werden der Staatskanzlei zur Genehmigung unterbreitet. Dasselbe gilt für die endgültigen Stimmzettel, von denen einige Exemplare der Staatskanzlei vorgelegt werden müssen, bevor sie an die Stimmberechtigten verschickt werden.
 
 <sup>4</sup> Die Herstellungs- und Druckkosten für diese Stimmzettel gehen zu Lasten der Gemeinden. Die Kosten für einen eventuellen Neudruck trägt das Gemeinwesen, das dafür verantwortlich ist.
+
+###### Art. 22d Auszählung – Verwendung technischer Mittel c) Amtliche Wahlzettel
+
+<sup>1</sup> Die amtlichen Wahlzettel werden vom zuständigen Organ nach Artikel 58 Abs. 1a erstellt.
+
+<sup>2</sup> Sie werden gemäss Artikel 37b und dem Ausführungsreglement erstellt, das ihre Kompatibilität mit den verwendeten technischen Mitteln gewährleistet.
+
+<sup>3</sup> Die Herstellungs- und Druckkosten der amtlichen Wahlzettel richten sich nach Artikel 38.
 
 ###### Art. 23 Leere und ungültige Stimmzettel
 
@@ -409,6 +421,20 @@ beschliesst:
 - i) falls sie gedruckt sind, die Namen und Vornamen von Kandidatinnen und Kandidaten verschiedener eingereichter Listen enthalten oder nicht in der genauen Reihenfolge der Namen und Vornamen eine der offiziellen Listen wiedergeben;
 - j) ein Zeichen enthalten, das bestimmt oder geeignet ist, die stimmende Person zu identifizieren;
 - k) in mehreren Exemplaren im selben Couvert abgegeben werden, aber nicht gleichlautend sind.
+
+###### Art. 24a Leere oder ungültige amtliche Wahlzettel
+
+<sup>1</sup> Bei Wahlen nach dem Majorzsystem werden als leere amtliche Wahlzettel jene Wahlzettel erklärt, die keine Stimmen enthalten, d. h., wenn sie:
+
+- a) kein angekreuztes Kästchen enthalten, wenn es sich um amtliche Wahlzettel zum Ankreuzen handelt;
+- b) keinen Namen enthalten, wenn es sich um amtliche Wahlzettel zum Ausfüllen handelt.
+- c) kein angekreuztes Kästchen und keinen Namen enthalten, wenn es sich um amtliche Wahlzettel zum Ankreuzen und Ausfüllen handelt.
+
+<sup>2</sup> Amtliche Wahlzettel sind ungültig, wenn sie:
+
+- a) sinngemäss eine der Ungültigkeitsbedingungen gemäss Artikel 24 Abs. 2 Bst. a, b, c, d, e, g, h, i, j und k erfüllen;
+- b) mehr angekreuzte Kästchen enthalten als Sitze zu besetzen sind, wenn es sich um amtliche Wahlzettel zum Ankreuzen handelt;
+- c) eine grössere Zahl angekreuzter Kästchen und hinzugefügter Namen enthalten als die Zahl der freien Sitze, wenn es sich um amtliche Wahlzettel zum Ankreuzen und Ausfüllen handelt.
 
 ###### Art. 25 Ungültige Stimmen
 
@@ -531,7 +557,18 @@ beschliesst:
 
 # 3 Wahlen
 
-## 3.1 Wahllisten
+## 3.1 Wahllisten und amtliche Wahlzettel
+
+###### Art. 35a Wahllisten
+
+<sup>1</sup> Die Wahllisten werden von den Parteien, den Wählergruppen oder den Kandidatinnen und Kandidaten erstellt.
+
+<sup>2</sup> Sie werden nach Bereinigung, Ersatz und Berichtigung nach Artikel 56 und 57 gemäss Artikel 58 endgültig.
+
+<sup>3</sup> Die endgültigen Wahllisten dienen:
+
+- a) zur Stimmabgabe durch die Stimmberechtigten bei Wahlen nach dem Proporzsystem gemäss Artikel 68; sie werden dann als amtliche Wahllisten zugelassen;
+- b) zur Ausarbeitung der amtlichen Wahlzettel bei Wahlen nach dem Majorzsystem gemäss Artikel 37a, 37b, 37c und 37d.
 
 ###### Art. 36 Bezeichnung und ausschliessliche Verwendung der Listen
 
@@ -563,26 +600,56 @@ beschliesst:
 
 <sup>4</sup> Bei kantonalen und Gemeindewahlen kann gegen den Entscheid gemäss den Artikeln 150 ff. Beschwerde geführt werden.
 
-###### Art. 38 Druck der Wahllisten
+###### Art. 37a Amtlicher Wahlzettel – Grundsätze
 
-<sup>1</sup> Bei den kantonalen Wahlen organisiert der Staat den Druck der Wahllisten und übernimmt die Druckkosten.
+<sup>1</sup> Wer bei Wahlen nach dem Majorzsystem von seinem Stimmrecht Gebrauch macht, wählt mit einem amtlichen Wahlzettel.
+
+<sup>2</sup> Der amtliche Wahlzettel hat die Form eines amtlichen Wahlzettels zum Ankreuzen bei Wahlen, die gemäss den ordentlichen Bestimmungen stattfinden, und die Form eines amtlichen Wahlzettels zum Ankreuzen, eines amtlichen Wahlzettels zum Ausfüllen oder eines amtlichen Wahlzettels zum Ankreuzen und Ausfüllen bei offenen Wahlen oder bei Wahlen, die gemäss den Bestimmungen über die offene Wahl ablaufen.
+
+###### Art. 37b Amtlicher Wahlzettel – Amtlicher Wahlzettel zum Ankreuzen
+
+<sup>1</sup> Der amtliche Wahlzettel zum Ankreuzen enthält jede Liste in der Reihenfolge der Nummer, mit der sie gemäss Artikel 58 versehen wurde. Jede Liste enthält die Kandidatinnen und Kandidaten in der Reihenfolge, in der sie auf ihrer Liste stehen.
+
+<sup>2</sup> Der amtliche Wahlzettel zum Ankreuzen kann bei den Listen derjenigen Parteien oder Wählergruppen, die ein Bündnis eingegangen sind, einen Hinweis auf den Bündnisnamen enthalten.
+
+<sup>3</sup> Das Ausführungsreglement kann Präzisierungen über die Gestaltung des amtlichen Wahlzettels zum Ankreuzen enthalten. Die Kompatibilität mit den technischen Mitteln muss gewährleistet sein.
+
+###### Art. 37c Amtlicher Wahlzettel – Amtlicher Wahlzettel zum Ausfüllen
+
+<sup>1</sup> Der amtliche Wahlzettel zum Ausfüllen ist leer und enthält so viele auszufüllende Linien, wie Sitze zu besetzen sind.
+
+<sup>2</sup> Das Ausführungsreglement kann Präzisierungen über die Gestaltung des amtlichen Wahlzettels zum Ausfüllen enthalten.
+
+###### Art. 37d Amtlicher Wahlzettel – Amtlicher Wahlzettel zum Ankreuzen und Ausfüllen
+
+<sup>1</sup> Der amtliche Wahlzettel zum Ankreuzen und Ausfüllen enthält so viele kandidierende Personen zum Ankreuzen und auszufüllende Linien, wie Sitze zu besetzen sind.
+
+<sup>2</sup> Das Ausführungsreglement kann Präzisierungen über die Gestaltung des amtlichen Wahlzettels zum Ankreuzen und Ausfüllen enthalten.
+
+###### Art. 38 Druck der amtlichen Wahllisten und der amtlichen Wahlzettel
+
+<sup>1</sup> Bei den kantonalen Wahlen organisiert und finanziert der Staat den Druck der amtlichen Wahllisten und der amtlichen Wahlzettel.
 
 <sup>2</sup> …
 
-<sup>3</sup> Bei den Gemeindewahlen entscheidet der Gemeinderat, ob die Gemeinde:
+<sup>3</sup> Bei den Gemeindewahlen nach dem Proporzsystem entscheidet der Gemeinderat, ob die Gemeinde:
 
-- a) für den Druck der Wahllisten sorgt;
+- a) für den Druck der amtlichen Wahllisten sorgt;
 - b) die Druckkosten vollständig oder teilweise übernimmt.
 
-###### Art. 39 Inhalt der Wahllisten
+<sup>4</sup> Bei den Gemeindewahlen nach dem Majorzsystem organisieren und finanzieren die Gemeinden den Druck der amtlichen Wahlzettel.
 
-<sup>1</sup> Die den Stimmberechtigten ausgehändigten leeren und gedruckten Listen müssen die im Ausführungsreglement aufgeführten Angaben enthalten.
+###### Art. 39 Inhalt der amtlichen Wahllisten und der amtlichen Wahlzettel
 
-###### Art. 40 Verteilung der Wahllisten
+<sup>1</sup> Die den Stimmberechtigten ausgehändigten leeren amtlichen Listen, gedruckten Listen und amtlichen Wahlzettel müssen die im Ausführungsreglement aufgeführten Angaben enthalten.
 
-<sup>1</sup> Bei kantonalen Wahlen verteilen die Gemeinden die eingereichten Wahllisten und tragen die dadurch entstehenden Kosten.
+###### Art. 40 Verteilung der amtlichen Wahllisten und der amtlichen Wahlzettel
 
-<sup>2</sup> Bei Gemeindewahlen können die politischen Parteien oder Wählergruppen ihre Wahllisten durch die Gemeinde auf deren Kosten verteilen lassen.
+<sup>1</sup> Bei kantonalen Wahlen verteilen die Gemeinden die eingereichten amtlichen Wahllisten und tragen die dadurch entstehenden Kosten.
+
+<sup>2</sup> Bei Gemeindewahlen nach dem Proporzsystem können die politischen Parteien oder Wählergruppen ihre amtlichen Wahllisten durch die Gemeinde auf deren Kosten verteilen lassen.
+
+<sup>2a</sup> Die Gemeinden verteilen die amtlichen Wahlzettel und tragen die dadurch entstandenen Kosten.
 
 <sup>3</sup> Für die Verteilung auf Kosten der Gemeinde müssen die von den Parteien oder Wählergruppen gedruckten Wahllisten spätestens am Montag der vierten Woche vor dem für die Wahl festgesetzten Sonntag und bei einem zweiten Wahlgang spätestens am Dienstag der zweiten Woche vor dem für die Wahl festgesetzten Sonntag um 12 Uhr eingereicht werden.
 
@@ -742,7 +809,7 @@ beschliesst:
 
 ###### Art. 55 Mehrfachkandidatur
 
-<sup>1</sup> Bei Wahlen nach dem Proporzsystem wird der auf mehreren Listen aufgeführte Name einer Person unverzüglich auf sämtlichen Listen gestrichen.
+<sup>1</sup> Wird der Name einer Person auf mehreren Listen aufgeführt, so wird der Name dieser Person unverzüglich auf sämtlichen Listen gestrichen.
 
 <sup>2</sup> Werden die Listen für die Grossratswahlen im gleichen Kreis eingereicht, so wird der Name von der Oberamtfrau oder vom Oberamtmann gestrichen; werden sie in verschiedenen Kreisen eingereicht, so wird der Name von der Staatskanzlei gestrichen.
 
@@ -778,11 +845,13 @@ beschliesst:
 
 <sup>5</sup> Wird die Liste nicht innerhalb der Frist nach Absatz 2 ergänzt oder bereinigt, so wird sie auf die gültigen und den formellen Anforderungen entsprechenden Kandidaturen beschränkt.
 
-###### Art. 58 Endgültige Wahllisten, Ordnungsnummer
+###### Art. 58 Endgültige Wahllisten, Ordnungsnummer und amtlicher Wahlzettel
 
-<sup>1</sup> Nachdem die Streichungen, Ergänzungen und Bereinigungen vorgenommen wurden, erstellt das zuständige Organ die endgültigen Kandidatenlisten und versieht sie mit einer Nummer. Diese Listen sind die amtlichen Listen.
+<sup>1</sup> Nachdem die Streichungen, Ergänzungen und Bereinigungen vorgenommen wurden, erstellt das zuständige Organ nach Artikel 57 Abs. 1 die endgültigen Wahllisten und versieht sie mit einer Nummer. Diese Listen sind die amtlichen Listen, wenn sie zur Stimmabgabe dienen.
 
-<sup>2</sup> Die Veröffentlichung von nichtamtlichen Listen ist verboten.
+<sup>1a</sup> Bei einer Wahl nach dem Majorzsystem erstellt das zuständige Organ den amtlichen Wahlzettel anhand der endgültigen Wahllisten.
+
+<sup>2</sup> Die Veröffentlichung von Wahllisten oder von Wahlzetteln, die keine amtlichen Wahllisten und amtlichen Wahlzettel sind, ist verboten.
 
 ###### Art. 58a Kantonales Wahlbüro
 
@@ -1092,7 +1161,7 @@ beschliesst:
 
 ###### Art. 82 Gewählte
 
-<sup>1</sup> Die Personen, die ihre Wahl angenommen haben, werden für gewählt erklärt.
+<sup>1</sup> Die Personen, die ihre Wahl angenommen haben, werden für gewählt erklärt; wenn jedoch ihre Zahl grösser ist als die Zahl der freien Sitze, gilt die Regel des relativen Mehrs.
 
 <sup>2</sup> Die nicht gewählten Personen werden in der Reihenfolge ihrer Stimmenzahl in das Protokoll eingetragen.
 
@@ -1140,19 +1209,19 @@ beschliesst:
 
 ###### Art. 86 Stimmabgabe
 
-<sup>1</sup> Wer von seinem Stimmrecht Gebrauch macht, kann entweder mit einer leeren oder einer gedruckten Liste wählen.
+<sup>1</sup> Die Person, die von ihrem Stimmrecht Gebrauch macht, vergibt ihre Stimmen den Kandidatinnen und Kandidaten, indem sie auf dem amtlichen Wahlzettel zum Ankreuzen handschriftlich das Kästchen neben deren Namen ankreuzt.
 
-<sup>2</sup> Wer eine leere Liste verwendet, muss diese handschriftlich ganz oder teilweise ausfüllen.
+<sup>2</sup> …
 
-<sup>3</sup> Wer eine gedruckte Liste verwendet, kann darauf eigenhändig Namen streichen oder Namen anderer Personen eintragen.
+<sup>3</sup> …
 
-<sup>4</sup> Es ist verboten, den Namen einer Person mehr als einmal auf einer Liste aufzuführen. Die Wiederholung des Namens gilt als nicht geschrieben.
+<sup>4</sup> …
 
 ###### Art. 87 Stimmenzahl
 
 <sup>1</sup> Wer von seinem Stimmrecht Gebrauch macht, verfügt über so viele Stimmen, als im betreffenden Wahlkreis Personen zu wählen sind.
 
-<sup>2</sup> Die Namen der überzähligen Personen werden vom Schluss der Liste ausgehend und gegebenenfalls von links nach rechts gestrichen.
+<sup>2</sup> …
 
 ###### Art. 88 Auszählung der Stimmen
 
@@ -1164,7 +1233,7 @@ beschliesst:
 
 ###### Art. 89 Ermittlung der im ersten Wahlgang gewählten Personen
 
-<sup>1</sup> Im ersten Wahlgang ist gewählt, wer das absolute Mehr der gültigen Listen erreicht hat, wobei die Enthaltungen und die leeren Listen nicht gezählt werden.
+<sup>1</sup> Im ersten Wahlgang ist gewählt, wer das absolute Mehr der gültigen amtlichen Wahlzettel zum Ankreuzen erreicht hat, wobei die Enthaltungen und die leeren amtlichen Wahlzettel zum Ankreuzen nicht gezählt werden.
 
 <sup>2</sup> Haben im ersten Wahlgang mehr Kandidatinnen und Kandidaten das absolute Mehr erreicht, als Sitze zu besetzen sind, so sind nach Massgabe der zu besetzenden Sitze die Personen mit den meisten Stimmen gewählt.
 
@@ -1174,25 +1243,33 @@ beschliesst:
 
 <sup>1</sup> Verbleiben nach dem ersten Wahlgang noch freie Sitze, so wird ein zweiter Wahlgang durchgeführt, der grundsätzlich 21 Tage nach dem ersten stattfindet.
 
-<sup>2</sup> Am zweiten Wahlgang können die im ersten Wahlgang nicht gewählten Personen teilnehmen, wobei ihre Zahl die doppelte Zahl der noch zu besetzenden Sitze nicht überschreiten darf. Übersteigt sie diese Zahl, so werden die Personen mit den wenigsten Stimmen gestrichen.
+<sup>2</sup> Am zweiten Wahlgang können die im ersten Wahlgang nicht gewählten Personen teilnehmen, wobei ihre Zahl die doppelte Zahl der noch zu besetzenden Sitze nicht überschreiten darf. Übersteigt sie diese Zahl, so werden die Personen mit den wenigsten Stimmen gestrichen. Der Rückzug der Kandidatur einer Person, die für den zweiten Wahlgang zugelassen ist, hat keine Auswirkung auf den Platz der ihr nachfolgenden Personen.
 
 <sup>3</sup> Haben mehrere Personen, die für die Teilnahme am zweiten Wahlgang in Frage kommen, dieselbe Stimmenzahl erreicht, so werden jedoch alle zugelassen, selbst wenn die doppelte Zahl der noch zu besetzenden Sitze dadurch überschritten wird.
 
-<sup>4</sup> Am zweiten Wahlgang können nur die Personen teilnehmen, deren Stimmenzahl im ersten Wahlgang mehr als 5 % der Zahl der gültigen Wahllisten betragen hat.
+<sup>4</sup> Am zweiten Wahlgang können nur die Personen teilnehmen, deren Stimmenzahl im ersten Wahlgang mehr als 5 % der Zahl der gültigen amtlichen Wahlzettel zum Ankreuzen betragen hat.
+
+<sup>5</sup> Die Kandidatur einer Person, die am ersten Wahlgang nicht teilgenommen hatte, ist nur zulässig, um eine Kandidatin oder einen Kandidaten zu ersetzen, die oder der nicht mehr wählbar ist und die Stimmenzahl nach Artikel 90 Abs. 4 erreicht hat.
 
 ###### Art. 91 Zweiter Wahlgang – Einreichung der Wahllisten
 
-<sup>1</sup> Die zum zweiten Wahlgang zugelassenen Personen können ihre Kandidatur zurückziehen. Sie müssen dies bis spätestens am Mittwoch der dritten Woche vor der Wahl um 12 Uhr mitteilen:
+<sup>1</sup> Für die Teilnahme am zweiten Wahlgang muss eine neue Liste eingereicht werden. Nur die politischen Parteien und Wählergruppen, die am ersten Wahlgang teilgenommen haben, können eine solche Wahlliste einreichen.
 
-- a) der Staatskanzlei bei den Ständerats- und Staatsratswahlen;
-- b) dem Oberamt bei der Wahl der Oberamtfrau oder des Oberamtmanns;
-- c) der Gemeindeschreiberei bei den Gemeinderatswahlen.
+- a) …
+- b) …
+- c) …
 
-<sup>2</sup> Die Unterzeichnerinnen und Unterzeichner der Liste, auf der die verzichtende Person figurierte, können bis spätestens am Freitag der dritten Woche vor dem Wahltag um 12 Uhr einen Ersatz vorschlagen. Die Unterzeichnerinnen und Unterzeichner der für den ersten Wahlgang eingereichten Liste, deren Unterschrift nicht mehr eingeholt werden kann, können ersetzt werden.
+<sup>1a</sup> Eine Liste für den zweiten Wahlgang kann auch einreichen, wer die Bedingungen von Artikel 90 Abs. 2‒4 erfüllt.
 
-<sup>2<sup>bis</sup></sup> Für die Personen, die im ersten Wahlgang nicht gewählt wurden und die Stimmenzahl nach Artikel 90 Abs. 4 nicht erreicht haben, können keine Ersatzvorschläge gemacht werden.
+<sup>2</sup> Die Bestimmungen über die Einreichung der Wahllisten für den ersten Wahlgang gelten auch für die Einreichung der Wahllisten für den zweiten Wahlgang. Davon ausgenommen ist Artikel 85, wenn alle Kandidatinnen und Kandidaten auf der Wahlliste am ersten Wahlgang teilgenommen haben. Die Listen müssen bis spätestens am Mittwoch der dritten Woche vor dem Wahltag um 12 Uhr eingereicht werden.
 
-<sup>3</sup> Die Mitteilungen zur Bereinigung der Ersatzkandidaturen müssen bis spätestens am Freitag der dritten Woche vor dem Wahltag um 18 Uhr erfolgen. Andernfalls wird die als Ersatz vorgeschlagene Person gestrichen.
+<sup>2<sup>bis</sup></sup> …
+
+<sup>3</sup> Die Mitteilungen zur Bereinigung der Kandidaturen müssen bis spätestens am Mittwoch der dritten Woche vor dem Wahltag um 18 Uhr erfolgen.
+
+###### Art. 91a Zweiter Wahlgang – Amtlicher Wahlzettel
+
+<sup>1</sup> Wer von seinem Stimmrecht Gebrauch macht, tut dies auch im zweiten Wahlgang mit einem amtlichen Wahlzettel.
 
 ###### Art. 92 Zweiter Wahlgang – Ermittlung der gewählten Personen
 
@@ -1230,7 +1307,7 @@ beschliesst:
 
 <sup>2</sup> Ist die Zahl der Kandidatinnen und Kandidaten aller eingereichten Listen gleich gross oder kleiner als die Zahl der zu besetzenden Sitze, so wird eine Wahl gemäss den Bestimmungen über die offene Wahl durchgeführt.
 
-<sup>3</sup> Die eingereichten Listen bleiben gültig. Sie werden gemäss den ordentlichen Bestimmungen gedruckt und verteilt.
+<sup>3</sup> Die eingereichten Listen bleiben gültig.
 
 ###### Art. 96 Gesamterneuerungswahlen – Zweiter Wahlgang
 
@@ -1252,9 +1329,23 @@ beschliesst:
 
 <sup>1</sup> Wurde keine Liste eingereicht, so können die Stimmberechtigten für jede wählbare Person stimmen.
 
+###### Art. 98a Stimmabgabe
+
+<sup>1</sup> Das Stimmrecht wird durch die Verwendung der amtlichen Wahlzettel wahrgenommen; die wie folgt zur Verfügung gestellt werden:
+
+- a) bei offenen Wahlen ohne Kandidatinnen oder Kandidaten in Form eines einzigen amtlichen Wahlzettels zum Ausfüllen, der die Anzahl Linien enthält, die der Anzahl der zu besetzenden Sitze entspricht;
+- b) bei offenen Wahlen mit so vielen Kandidatinnen und Kandidaten wie Sitze zu besetzen sind mit einem amtlichen Wahlzettel zum Ankreuzen und einem amtlichen Wahlzettel zum Ausfüllen;
+- c) bei offenen Wahlen mit weniger Kandidatinnen und Kandidaten als Sitze zu besetzen sind mit einem amtlichen Wahlzettel zum Ankreuzen und Ausfüllen.
+
+<sup>2</sup> Die Person, die von ihrem Stimmrecht Gebrauch macht, vergibt ihre Stimmen, indem sie den amtlichen Wahlzettel handschriftlich ganz oder teilweise ausfüllt.
+
+<sup>3</sup> Es ist verboten, den Namen einer Person mehr als einmal auf demselben amtlichen Wahlzettel aufzuführen; dies gilt sowohl beim Ausfüllen als auch beim Ankreuzen. Die Wiederholung des Namens gilt als nicht geschrieben.
+
+<sup>4</sup> Im Falle von überzähligen Kandidatinnen und Kandidaten werden die Namen bei den amtlichen Wahlzetteln zum Ausfüllen vom Schluss ausgehend gestrichen. Bei amtlichen Wahlzetteln zum Ankreuzen ist Artikel 25 Abs. 1 Bst. a anwendbar. Bei amtlichen Wahlzetteln zum Ankreuzen und Ausfüllen ist Artikel 24 Abs. 2 Bst. c anwendbar.
+
 ###### Art. 99 Erster Wahlgang
 
-<sup>1</sup> Im ersten Wahlgang werden alle wählbaren Personen für gewählt erklärt, die das absolute Mehr der gültigen Listen erreicht haben, wobei die Enthaltungen und die leeren Listen nicht gezählt werden.
+<sup>1</sup> Im ersten Wahlgang werden die wählbaren Personen als gewählt erklärt, die das absolute Mehr der gültigen amtlichen Wahlzettel erreicht haben, wobei die Enthaltungen und die leeren amtlichen Wahlzettel nicht gezählt werden.
 
 <sup>2</sup> Die Personen, die das absolute Mehr erreicht haben, werden unverzüglich informiert:
 
@@ -1263,7 +1354,7 @@ beschliesst:
 
 <sup>3</sup> Die Personen, die das absolute Mehr erreicht haben, müssen bis spätestens an dem auf den Urnengang folgenden Mittwoch um 12 Uhr erklären, ob sie die Wahl annehmen. Bleibt die Erklärung aus, so gilt die Wahl als abgelehnt.
 
-<sup>4</sup> Das Wahlbüro streicht die Namen der Personen, die die Wahl ablehnen, und der nicht wählbaren Personen.
+<sup>4</sup> Das Wahlbüro streicht die Namen der Personen, welche die Wahl ablehnen, und der nicht wählbaren Personen von den amtlichen Wahlzetteln.
 
 <sup>5</sup> Wenn mehr Personen das absolute Mehr erreicht haben und die Wahl annehmen, als Personen zu wählen sind, so werden nach Massgabe der zu besetzenden Sitze diejenigen Personen mit den wenigsten Stimmen nicht berücksichtigt. Bei Stimmengleichheit entscheidet das Los, das von folgenden Personen gezogen wird:
 
@@ -1766,7 +1857,9 @@ beschliesst:
 
 <sup>3</sup> Der Gemeinderat veröffentlicht das Abstimmungsergebnis im Amtsblatt.
 
-## 4a Berechnung der Fristen
+## 4a …
+
+# 4b Berechnung der Fristen
 
 ###### Art. 144a Berechnung und Einhaltung der Fristen
 
@@ -2218,6 +2311,74 @@ BL/AGS 2001 f 138 / d 141
 | 24.03.2023 | Art. 152a | eingefügt | 01.06.2023 | 2023_038 |
 | 17.05.2023 | Art. 91 | Titel geändert | 01.06.2023 | 2023_042 |
 | 10.10.2023 | Art. 136h Abs. 1 | geändert | 01.01.2024 | 2023_083 |
+| 27.03.2025 | Art. 3 Abs. 2 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 7 Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 12 | Titel geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 12 Abs. 1, b) | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 17 Abs. 3 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 17 Abs. 3, a) | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 17 Abs. 3, b) | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 17 Abs. 3, c) | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 18 Abs. 2 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 18 Abs. 2<sup>bis</sup> | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 18 Abs. 3 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 22 Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 22 Abs. 2 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 22 Abs. 3 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 22 Abs. 4 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 22b | Titel geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 22b Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 22c | Titel geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 22c Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 22d | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 23 | Titel geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 24a | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Abschnitt 3.1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 35a | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 37a | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 37b | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 37c | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 37d | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 38 | Titel geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 38 Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 38 Abs. 3 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 38 Abs. 3, a) | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 38 Abs. 4 | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 39 | Titel geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 39 Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 40 | Titel geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 40 Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 40 Abs. 2 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 40 Abs. 2a | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 55 Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 58 | Titel geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 58 Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 58 Abs. 1a | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 58 Abs. 2 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 82 Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 86 Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 86 Abs. 2 | aufgehoben | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 86 Abs. 3 | aufgehoben | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 86 Abs. 4 | aufgehoben | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 87 Abs. 2 | aufgehoben | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 89 Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 90 Abs. 2 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 90 Abs. 4 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 90 Abs. 5 | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 91 | Titel geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 91 Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 91 Abs. 1, a) | aufgehoben | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 91 Abs. 1, b) | aufgehoben | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 91 Abs. 1, c) | aufgehoben | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 91 Abs. 1a | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 91 Abs. 2 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 91 Abs. 2<sup>bis</sup> | aufgehoben | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 91 Abs. 3 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 91a | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 95 Abs. 3 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 98a | eingefügt | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 99 Abs. 1 | geändert | 01.07.2026 | 2025_018 |
+| 27.03.2025 | Art. 99 Abs. 4 | geändert | 01.07.2026 | 2025_018 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2236,6 +2397,7 @@ BL/AGS 2001 f 138 / d 141
 | Art. 2b | eingefügt | 16.03.2005 | 01.01.2006 | 2005_026 |
 | Art. 2b | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 2b | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 3 Abs. 2 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Abschnitt 1.2 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 4 | geändert | 16.03.2005 | 01.01.2006 | 2005_026 |
 | Art. 4 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
@@ -2243,6 +2405,7 @@ BL/AGS 2001 f 138 / d 141
 | Art. 4 Abs. 1 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 4 Abs. 1<sup>bis</sup> | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 5 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 7 Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 7 Abs. 2 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 7 Abs. 4 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 7 Abs. 5 | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
@@ -2257,24 +2420,44 @@ BL/AGS 2001 f 138 / d 141
 | Art. 9a | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 10 Abs. 3 | geändert | 21.08.2020 | 01.01.2021 | 2020_098 |
 | Art. 11 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 12 | Titel geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 12 Abs. 1, a) | geändert | 24.03.2023 | 01.01.2024 | 2023_038 |
+| Art. 12 Abs. 1, b) | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 12 Abs. 5 | eingefügt | 24.03.2023 | 01.01.2024 | 2023_038 |
 | Art. 12 Abs. 6 | eingefügt | 24.03.2023 | 01.01.2024 | 2023_038 |
 | Art. 12a | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 12b | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 17 Abs. 3 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 17 Abs. 3, a) | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 17 Abs. 3, b) | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 17 Abs. 3, c) | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 18 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 18 | geändert | 15.12.2015 | 01.04.2016 | 2015_144 |
 | Art. 18 | Titel geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 18 Abs. 2 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 18 Abs. 2<sup>bis</sup> | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 18 Abs. 3 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 18 Abs. 3, b) | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 18 Abs. 5 | aufgehoben | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 18a | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 19a | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 22 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 22 Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 22 Abs. 2 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 22 Abs. 3 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 22 Abs. 4 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 22a | eingefügt | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 22b | eingefügt | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 22b | Titel geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 22b Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 22c | eingefügt | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 22c | Titel geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 22c Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 22d | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 23 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 23 | Titel geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 24 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 24a | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 25a | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 25b | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 25c | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
@@ -2282,9 +2465,26 @@ BL/AGS 2001 f 138 / d 141
 | Art. 27 Abs. 1 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 28 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 34 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Abschnitt 3.1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 35a | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 36 | geändert | 11.09.2014 | 01.01.2015 | 2014_071 |
 | Art. 37 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
+| Art. 37a | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 37b | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 37c | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 37d | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 38 | Titel geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 38 Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 38 Abs. 2 | aufgehoben | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 38 Abs. 3 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 38 Abs. 3, a) | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 38 Abs. 4 | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 39 | Titel geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 39 Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 40 | Titel geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 40 Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 40 Abs. 2 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 40 Abs. 2a | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 43 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 46a | eingefügt | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Art. 47 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
@@ -2301,9 +2501,14 @@ BL/AGS 2001 f 138 / d 141
 | Art. 52b | eingefügt | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 52b | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 54 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 55 Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 56 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 57 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 58 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 58 | Titel geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 58 Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 58 Abs. 1a | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 58 Abs. 2 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 58a | eingefügt | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 59 | geändert | 11.09.2014 | 01.01.2015 | 2014_071 |
 | Art. 62 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
@@ -2325,26 +2530,50 @@ BL/AGS 2001 f 138 / d 141
 | Art. 80 Abs. 3 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Abschnitt 3.3.2.6 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 82 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 82 Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 82 Abs. 3 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 84 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 85 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 85 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 86 Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 86 Abs. 2 | aufgehoben | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 86 Abs. 3 | aufgehoben | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 86 Abs. 4 | aufgehoben | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 87 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 87 Abs. 2 | aufgehoben | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 89 | geändert | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 89 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 89 Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 90 | geändert | 07.09.2006 | 01.10.2006 | 2006_090 |
 | Art. 90 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 90 Abs. 2 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 90 Abs. 4 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 90 Abs. 5 | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 91 | geändert | 07.09.2006 | 01.10.2006 | 2006_090 |
 | Art. 91 | Titel geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 91 | Titel geändert | 24.03.2023 | 01.01.2024 | 2023_038 |
 | Art. 91 | Titel geändert | 17.05.2023 | 01.06.2023 | 2023_042 |
+| Art. 91 | Titel geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 91 Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 91 Abs. 1, a) | aufgehoben | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 91 Abs. 1, b) | aufgehoben | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 91 Abs. 1, c) | aufgehoben | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 91 Abs. 1a | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 91 Abs. 2 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 91 Abs. 2<sup>bis</sup> | aufgehoben | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 91 Abs. 3 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 91a | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 93 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 94 Abs. 5 | geändert | 07.09.2021 | 01.12.2021 | 2021_107 |
 | Art. 95 Abs. 2 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 95 Abs. 3 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 96 Abs. 2 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 97 Abs. 3 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Abschnitt 3.3.3.3 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 98a | eingefügt | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 99 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
+| Art. 99 Abs. 1 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
+| Art. 99 Abs. 4 | geändert | 27.03.2025 | 01.07.2026 | 2025_018 |
 | Art. 99 Abs. 5 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 100 Abs. 5 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 101 Abs. 2 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
