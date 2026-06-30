@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902"
 title: "Ordonnance du 23 novembre 1983 sur la construction et l'exploitation des chemins de fer (Ordonnance sur les chemins de fer, OCF)"
 short: "OCF"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20240701-fr-xml-9.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20260701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la construction et l’exploitation<br>des chemins de fer
 
 (Ordonnance sur les chemins de fer, OCF)
 
-du 23 novembre 1983 (État le 1<sup>er</sup> juillet 2024)
+du 23 novembre 1983 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -429,13 +429,20 @@ L’entretien sera organisé de manière que:
 
 <sup>2</sup> Pour le reste, l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports[^121] est applicable.[^122]
 
-###### Art. 15<sup>bis</sup>[^123] Annonces au service cantonal du cadastre
+###### Art. 15<sup>bis</sup>[^123] Devoirs d’annonce
 
-<sup>1</sup> L’OFT informe le service cantonal du cadastre de l’ouverture d’une procédure d’approbation des plans.
+<sup>1</sup> L’OFT informe l’Office fédéral de topographie (swisstopo) de la clôture d’une procédure d’approbation des plans en lui transmettant la décision d’approbation des plans et les plans dont swisstopo a besoin.
 
-<sup>2</sup> Les gestionnaires d’infrastructure informent ce service dans un délai de 20 jours de toute modification de leurs ouvrages et installations rendant nécessaire une mise à jour de la mensuration officielle.
+<sup>2</sup>
 
-# Chapitre 1a[^124] Interopérabilité
+Pour les constructions et les installations qui nécessitent une mise à jour de la mensuration officielle ou de la mensuration nationale, le gestionnaire d’infrastructure informe swisstopo dans un délai de 20 jours, en lui remettant les plans dont il a besoin:
+
+- a. du début des travaux, et
+- b. de l’achèvement des travaux.
+
+<sup>3</sup> Si un projet se situe en tout ou en partie hors de la zone à bâtir, le gestionnaire d’infrastructure transmet en même temps que l’information à swisstopo de l’achèvement des travaux, les plans en vigueur visés à l’art. 3, al. 3<sup>bis</sup>, OPAPIF[^124], sous forme de géodonnées, à l’autorité cantonale compétente visée à l’art. 25, al. 2, de la loi du 22 juin 1979 sur l’aménagement du territoire[^125].
+
+# Chapitre 1a[^126] Interopérabilité
 
 ## Section 1 Dispositions générales
 
@@ -443,18 +450,18 @@ L’entretien sera organisé de manière que:
 
 <sup>1</sup>
 
-Les dispositions du présent chapitre sont applicables à la construction et à l’exploitation:[^125]
+Les dispositions du présent chapitre sont applicables à la construction et à l’exploitation:[^127]
 
 - a. des tronçons à voie normale, dans la mesure où ils ne figurent pas à l’annexe 5 (tronçons interopérables);
-- b.[^126] des véhicules utilisés sur les tronçons interopérables, à l’exception des véhicules spéciaux (art. 56 à 58).
+- b.[^128] des véhicules utilisés sur les tronçons interopérables, à l’exception des véhicules spéciaux (art. 56 à 58).
 
 <sup>2</sup> Pour les tronçons interopérables ne faisant pas partie du réseau principal interopérable conformément à l’annexe 6, il suffit d’attester le respect des spécifications techniques d’interopérabilité (STI) dans la mesure nécessaire pour garantir la circulation de véhicules qui y satisfont. L’OFT édicte des directives sur l’attestation en question.
 
 <sup>3</sup> Dans la mesure où l’interopérabilité l’exige, l’OFT décide à partir de quand quels tronçons et quels véhicules doivent satisfaire à certaines exigences des STI.
 
-###### Art. 15b[^127] Exigences essentielles, dispositions d’exécution techniques (art. 23f, al. 1, LCdF)
+###### Art. 15b[^129] Exigences essentielles, dispositions d’exécution techniques (art. 23f, al. 1, LCdF)
 
-<sup>1</sup> Les exigences essentielles auxquelles doivent satisfaire le système ferroviaire, les sous-systèmes et les constituants d’interopérabilité, y compris leurs interfaces, sont régies par l’annexe III de la directive (UE) 2016/797[^128].
+<sup>1</sup> Les exigences essentielles auxquelles doivent satisfaire le système ferroviaire, les sous-systèmes et les constituants d’interopérabilité, y compris leurs interfaces, sont régies par l’annexe III de la directive (UE) 2016/797[^130].
 
 <sup>2</sup>
 
@@ -465,34 +472,34 @@ En tenant compte du droit international, l’OFT édicte:
 
 <sup>3</sup> Dans la mesure où il n’y a ni cas particulier ni dérogations autorisées aux STI, les STI priment sur les autres dispositions de la présente ordonnance.
 
-###### Art. 15c[^129] Mise en service des sous-systèmes (art. 23c, al. 1, LCdF)
+###### Art. 15c[^131] Mise en service des sous-systèmes (art. 23c, al. 1, LCdF)
 
-Les nouveaux sous-systèmes des domaines de l’infrastructure, de l’énergie, du contrôle-commande, de la signalisation et des véhicules (sous-systèmes de nature structurelle au sens de l’annexe II de la directive [UE] 2016/797[^130]) ne peuvent être mis en exploitation que si l’OFT a délivré une autorisation d’exploiter l’installation ferroviaire ou le véhicule dont ils font partie.[^131]
+Les nouveaux sous-systèmes des domaines de l’infrastructure, de l’énergie, du contrôle-commande, de la signalisation et des véhicules (sous-systèmes de nature structurelle au sens de l’annexe II de la directive [UE] 2016/797[^132]) ne peuvent être mis en exploitation que si l’OFT a délivré une autorisation d’exploiter l’installation ferroviaire ou le véhicule dont ils font partie.[^133]
 
-###### Art. 15d[^132] Véhicules modifiés (art. 23c<sup>bis</sup> LCdF)
+###### Art. 15d[^134] Véhicules modifiés (art. 23c<sup>bis</sup> LCdF)
 
-La mise sur le marché d’un véhicule modifié de manière substantielle au sens de l’art. 21, par. 12, de la directive (UE) 2016/797[^133] et de l’art. 16 du règlement d’exécution (UE) 2018/545[^134] requiert une autorisation.
+La mise sur le marché d’un véhicule modifié de manière substantielle au sens de l’art. 21, par. 12, de la directive (UE) 2016/797[^135] et de l’art. 16 du règlement d’exécution (UE) 2018/545[^136] requiert une autorisation.
 
-###### Art. 15e Dérogations aux STI (art. 23f, al. 3, LCdF)[^135]
+###### Art. 15e Dérogations aux STI (art. 23f, al. 3, LCdF)[^137]
 
-<sup>1</sup> Les constructions, les réaménagements et les renouvellements sont soumis aux STI sauf motif dérogatoire prévu à l’art. 7 de la directive (UE) 2016/797[^136].[^137]
+<sup>1</sup> Les constructions, les réaménagements et les renouvellements sont soumis aux STI sauf motif dérogatoire prévu à l’art. 7 de la directive (UE) 2016/797[^138].[^139]
 
-<sup>2</sup> Sur demande, l’OFT peut admettre des dérogations à certaines exigences des STI dans les cas visés à l’art. 7, par. 1, de la directive (UE) 2016/797.[^138]
+<sup>2</sup> Sur demande, l’OFT peut admettre des dérogations à certaines exigences des STI dans les cas visés à l’art. 7, par. 1, de la directive (UE) 2016/797.[^140]
 
-<sup>3</sup> …[^139]
+<sup>3</sup> …[^141]
 
-<sup>4</sup> En ce qui concerne les véhicules, l’OFT peut admettre des dérogations aux STI si le respect de celles-ci n’est pas requis pour l’utilisation sur des tronçons interopérables et si le requérant fournit l’attestation prévue à l’art. 5, al. 2.[^140]
+<sup>4</sup> En ce qui concerne les véhicules, l’OFT peut admettre des dérogations aux STI si le respect de celles-ci n’est pas requis pour l’utilisation sur des tronçons interopérables et si le requérant fournit l’attestation prévue à l’art. 5, al. 2.[^142]
 
-###### Art. 15e<sup>bis</sup>[^141] Évaluation de la conformité des constituants d’interopérabilité (art. 23j LCdF)
+###### Art. 15e<sup>bis</sup>[^143] Évaluation de la conformité des constituants d’interopérabilité (art. 23j LCdF)
 
 L’évaluation de la conformité des constituants d’interopérabilité est régie:
 
-- a. par l’art. 10 de la directive (UE) 2016/797[^142];
+- a. par l’art. 10 de la directive (UE) 2016/797[^144];
 - b. par les STI;
-- c. par les art. 4 et 5 et l’annexe I de la décision 2010/713/UE[^143], et
-- d. par l’annexe V du règlement d’exécution (UE) 2019/250[^144].
+- c. par les art. 4 et 5 et l’annexe I de la décision 2010/713/UE[^145], et
+- d. par l’annexe V du règlement d’exécution (UE) 2019/250[^146].
 
-###### Art. 15e<sup>ter</sup>[^145] Attestation de la conformité des constituants d’interopérabilité avec les STI (art. 23j, al. 1, LCdF)
+###### Art. 15e<sup>ter</sup>[^147] Attestation de la conformité des constituants d’interopérabilité avec les STI (art. 23j, al. 1, LCdF)
 
 <sup>1</sup> Une attestation de la conformité aux STI délivrée par un organisme notifié (art. 15*r*) est requise pour chaque constituant d’interopérabilité.
 
@@ -500,31 +507,31 @@ L’évaluation de la conformité des constituants d’interopérabilité est r�
 
 ###### Art. 15f Registre de l’infrastructure (art. 23l LCdF)
 
-<sup>1</sup> Le service d’attribution des sillons tient un registre des informations requises pour la circulation sur l’infrastructure qui satisfait aux exigences de l’annexe du règlement d’exécution (UE) 2019/777[^146] (registre de l’infrastructure).[^147]
+<sup>1</sup> Le service d’attribution des sillons tient un registre des informations requises pour la circulation sur l’infrastructure qui satisfait aux exigences de l’annexe du règlement d’exécution (UE) 2019/777[^148] (registre de l’infrastructure).[^149]
 
 <sup>2</sup> Les gestionnaires d’infrastructure sont tenus d’inscrire dans le registre de l’infrastructure les indications requises pour l’accès au réseau.
 
-<sup>3</sup> L’OFT édicte des directives sur la tenue du registre, notamment sur la délimitation du réseau. Après consultation de l’OFT et des gestionnaires d’infrastructure, le service d’attribution des sillons règle les détails de la transmission des informations. Il veille à ce que les propriétaires et les exploitants des installations de transbordement dédiées au transport combiné et des voies de raccordement soient informés.[^148]
+<sup>3</sup> L’OFT édicte des directives sur la tenue du registre, notamment sur la délimitation du réseau. Après consultation de l’OFT et des gestionnaires d’infrastructure, le service d’attribution des sillons règle les détails de la transmission des informations. Il veille à ce que les propriétaires et les exploitants des installations de transbordement dédiées au transport combiné et des voies de raccordement soient informés.[^150]
 
 ###### Art. 15g Registre européen des types de véhicules ferroviaires autorisés (art. 23l LCdF)
 
-<sup>1</sup> L’OFT fournit au registre européen des types de véhicules ferroviaires autorisés les données visées à l’annexe II de la décision d’exécution 2011/665/UE[^149] dans les délais indiqués à l’annexe I de ladite décision d’exécution.[^150]
+<sup>1</sup> L’OFT fournit au registre européen des types de véhicules ferroviaires autorisés les données visées à l’annexe II de la décision d’exécution 2011/665/UE[^151] dans les délais indiqués à l’annexe I de ladite décision d’exécution.[^152]
 
-<sup>2</sup> Le registre est accessible aux autorités nationales de sécurité et à l’ERA. Il est rendu accessible au public dès que l’ERA a validé les données.[^151]
+<sup>2</sup> Le registre est accessible aux autorités nationales de sécurité et à l’ERA. Il est rendu accessible au public dès que l’ERA a validé les données.[^153]
 
-## Section 2[^152] Équipement ERTMS au sol (art. 23g LCdF)
+## Section 2[^154] Équipement ERTMS au sol (art. 23g LCdF)
 
 ###### Art. 15h
 
-Quiconque souhaite soumettre à appel d’offres un équipement *European Rail Traffic Management System* (ERTMS) à installer au sol doit, dans les cas visés à l’art. 18, par. 6, 3<sup>e</sup> phrase, de la directive (UE) 2016/797[^153], obtenir l’accord de l’OFT en ce qui concerne les spécifications ERTMS.
+Quiconque souhaite soumettre à appel d’offres un équipement *European Rail Traffic Management System* (ERTMS) à installer au sol doit, dans les cas visés à l’art. 18, par. 6, 3<sup>e</sup> phrase, de la directive (UE) 2016/797[^155], obtenir l’accord de l’OFT en ce qui concerne les spécifications ERTMS.
 
-## Section 3 Dossier de sécurité[^154]
+## Section 3 Dossier de sécurité[^156]
 
-###### Art. 15i[^155] Dossier de sécurité des véhicules (art. 23c<sup>bis</sup>, al. 4, LCdF)
+###### Art. 15i[^157] Dossier de sécurité des véhicules (art. 23c<sup>bis</sup>, al. 4, LCdF)
 
-Pour attester la sécurité du projet et sa conformité aux prescriptions, l’entreprise ferroviaire doit disposer des documents visés à l’art. 21, par. 3, de la directive (UE) 2016/797[^156] ainsi qu’aux art. 28 à 30 et à l’annexe 1 du règlement d’exécution (UE) 2018/545[^157].
+Pour attester la sécurité du projet et sa conformité aux prescriptions, l’entreprise ferroviaire doit disposer des documents visés à l’art. 21, par. 3, de la directive (UE) 2016/797[^158] ainsi qu’aux art. 28 à 30 et à l’annexe 1 du règlement d’exécution (UE) 2018/545[^159].
 
-###### Art. 15i<sup>bis</sup>[^158] Rapports d’examen d’experts
+###### Art. 15i<sup>bis</sup>[^160] Rapports d’examen d’experts
 
 <sup>1</sup>
 
@@ -536,13 +543,13 @@ Si, dans les projets de haute importance pour la sécurité, les exigences ci-ap
 
 <sup>2</sup> L’OFT peut déterminer dans une directive les rapports d’examen d’experts qui sont requis régulièrement.
 
-###### Art. 15i<sup>ter</sup>[^159] Déclarations de conformité des constituants d’interopérabilité
+###### Art. 15i<sup>ter</sup>[^161] Déclarations de conformité des constituants d’interopérabilité
 
-Pour attester qu’un constituant d’interopérabilité a été exécuté conformément aux prescriptions, le gestionnaire d’infrastructure ou le détenteur du véhicule doit disposer des déclarations «CE» visées à l’art. 9 de la directive (UE) 2016/797[^160] ainsi qu’à l’annexe I du règlement d’exécution (UE) 2019/250[^161].
+Pour attester qu’un constituant d’interopérabilité a été exécuté conformément aux prescriptions, le gestionnaire d’infrastructure ou le détenteur du véhicule doit disposer des déclarations «CE» visées à l’art. 9 de la directive (UE) 2016/797[^162] ainsi qu’à l’annexe I du règlement d’exécution (UE) 2019/250[^163].
 
-## Section 4 Autorisation d’exploiter[^162]
+## Section 4 Autorisation d’exploiter[^164]
 
-###### Art. 15j[^163] Attestations requises (art. 23c, al. 5, et 23c<sup>bis</sup>, al. 4, LCdF)
+###### Art. 15j[^165] Attestations requises (art. 23c, al. 5, et 23c<sup>bis</sup>, al. 4, LCdF)
 
 <sup>1</sup>
 
@@ -555,37 +562,37 @@ Le requérant joint à sa demande d’autorisation d’exploiter:
 
 Il joint en outre à sa demande d’autorisation d’exploiter une installation ferroviaire:
 
-- a. les documents visés à l’art. 18, par. 4, let. a à c, de la directive (UE) 2016/797[^164];
+- a. les documents visés à l’art. 18, par. 4, let. a à c, de la directive (UE) 2016/797[^166];
 - b. pour les équipements ERTMS au sol: l’accord de l’OFT visée à l’art. 15*h*.
 
-###### Art. 15k[^165] Évaluation de la conformité des sous-systèmes (art. 23j LCdF)
+###### Art. 15k[^167] Évaluation de la conformité des sous-systèmes (art. 23j LCdF)
 
 L’évaluation de la conformité des sous-systèmes est régie:
 
-- a. par l’art. 15 et l’annexe IV de la directive (UE) 2016/797[^166];
+- a. par l’art. 15 et l’annexe IV de la directive (UE) 2016/797[^168];
 - b. par les STI;
-- c. par l’art. 6 et l’annexe I de la décision 2010/713/UE[^167], et
-- d. par les annexes IV et V du règlement d’exécution (UE) 2019/250[^168].
+- c. par l’art. 6 et l’annexe I de la décision 2010/713/UE[^169], et
+- d. par les annexes IV et V du règlement d’exécution (UE) 2019/250[^170].
 
-###### Art. 15k<sup>bis</sup>[^169] Attestations de conformité des sous-systèmes aux STI (art. 23j, al. 1, LCdF)
+###### Art. 15k<sup>bis</sup>[^171] Attestations de conformité des sous-systèmes aux STI (art. 23j, al. 1, LCdF)
 
 <sup>1</sup> Une attestation de conformité aux STI établie par un organisme notifié (art. 15*r*) est requise pour tout sous-système structurel.
 
 <sup>2</sup> Elle doit attester que les sous-systèmes et leurs interfaces satisfont aux exigences essentielles, dans la mesure où celles-ci sont concrétisées par les STI.
 
-###### Art. 15l Attestation de conformité concernant les règles nationales notifiées[^170]
+###### Art. 15l Attestation de conformité concernant les règles nationales notifiées[^172]
 
 <sup>1</sup> Une attestation de conformité établie par un organisme désigné est requise pour tout sous-système de nature structurelle installé ou utilisé sur les tronçons du réseau principal interopérable visé à l’annexe 6.
 
-<sup>2</sup> Elle atteste que le sous-système et ses interfaces satisfont aux exigences essentielles, dans la mesure où celles-ci sont concrétisées dans des règles nationales notifiées.[^171]
+<sup>2</sup> Elle atteste que le sous-système et ses interfaces satisfont aux exigences essentielles, dans la mesure où celles-ci sont concrétisées dans des règles nationales notifiées.[^173]
 
-###### Art. 15m[^172]
+###### Art. 15m[^174]
 
-###### Art. 15n[^173] Déclaration de conformité des sous-systèmes structurels
+###### Art. 15n[^175] Déclaration de conformité des sous-systèmes structurels
 
-Afin d’attester que l’exécution est conforme aux prescriptions, le requérant présente à l’OFT les déclarations «CE» de vérification au sens de l’art. 15, par. 2, de la directive (UE) 2016/797[^174] et des annexes II et III du règlement d’exécution (UE) 2019/250[^175] concernant les sous-systèmes structurels visés à l’annexe II, ch. 1, let. a, de la directive (UE) 2016/797.
+Afin d’attester que l’exécution est conforme aux prescriptions, le requérant présente à l’OFT les déclarations «CE» de vérification au sens de l’art. 15, par. 2, de la directive (UE) 2016/797[^176] et des annexes II et III du règlement d’exécution (UE) 2019/250[^177] concernant les sous-systèmes structurels visés à l’annexe II, ch. 1, let. a, de la directive (UE) 2016/797.
 
-###### Art. 15o[^176] Validité d’autorisations européennes et étrangères
+###### Art. 15o[^178] Validité d’autorisations européennes et étrangères
 
 <sup>1</sup> Quiconque entend mettre un véhicule sur le marché en Suisse et dans l’Union européenne doit obtenir une autorisation de l’ERA, si un traité international le prévoit.
 
@@ -595,11 +602,11 @@ Afin d’attester que l’exécution est conforme aux prescriptions, le requéra
 
 <sup>4</sup> Pour les véhicules soumis à des dispositions nationales complémentaires, le respect des STI et des exigences nationales correspondantes n’est pas vérifié dans la mesure où il découle de l’autorisation d’exploiter ou de la vérification de l’ERA ou d’une autorité étrangère.
 
-###### Art. 15p Vérifications de l’OFT relatives à l’infrastructure[^177]
+###### Art. 15p Vérifications de l’OFT relatives à l’infrastructure[^179]
 
 <sup>1</sup>
 
-L’OFT vérifie si le requérant a présenté tous les documents requis pour le dossier de sécurité de l’infrastructure. Il vérifie en particulier:[^178]
+L’OFT vérifie si le requérant a présenté tous les documents requis pour le dossier de sécurité de l’infrastructure. Il vérifie en particulier:[^180]
 
 - a. si les attestations certifiant que l’objet de la demande et ses interfaces respectent les exigences essentielles, y compris toutes les STI et les prescriptions complémentaires nationales;
 - b. si de ce fait la conformité aux prescriptions et la sécurité du système global est intégralement attestée.
@@ -613,32 +620,32 @@ L’OFT vérifie le dossier de sécurité par sondage en fonction des risques. I
 - a. les rapports d’examen d’experts;
 - b. la compatibilité technique et la sécurité de l’intégration de l’objet de la demande dans le système global.
 
-###### Art. 15p<sup>bis</sup>[^179] Vérifications de l’OFT relatives aux véhicules
+###### Art. 15p<sup>bis</sup>[^181] Vérifications de l’OFT relatives aux véhicules
 
-L’OFT vérifie, conformément à l’art. 21, par. 8, de la directive (UE) 2016/797[^180], si le requérant a présenté tous les documents requis pour le dossier de sécurité des véhicules; en particulier:[^181]
+L’OFT vérifie, conformément à l’art. 21, par. 8, de la directive (UE) 2016/797[^182], si le requérant a présenté tous les documents requis pour le dossier de sécurité des véhicules; en particulier:[^183]
 
-- a. il vérifie si la demande est complète conformément à l’art. 32 du règlement d’exécution (UE) 2018/545[^182];
+- a. il vérifie si la demande est complète conformément à l’art. 32 du règlement d’exécution (UE) 2018/545[^184];
 - b. il évalue la demande conformément aux art. 38 à 40 ainsi qu’aux annexes II et III du règlement d’exécution (UE) 2018/545;
 - c. il classe les problèmes conformément à l’art. 41 du règlement d’exécution (UE) 2018/545 et procède, en cas de doutes fondés, selon l’art. 42 dudit règlement d’exécution;
 - d. il décide conformément aux art. 43, par. 1 à 6, et 45 à 49 du règlement d’exécution (UE) 2018/545.
 
 ###### Art. 15q Décision de l’OFT
 
-<sup>1</sup> L’OFT statue dans les quatre mois suivant la réception de tous les documents requis pour la demande.[^183]
+<sup>1</sup> L’OFT statue dans les quatre mois suivant la réception de tous les documents requis pour la demande.[^185]
 
 <sup>2</sup> Les décisions sur les demandes d’autorisation d’exploiter un véhicule peuvent faire l’objet d’une opposition du requérant auprès de l’OFT dans un délai d’un mois. L’OFT statue sur l’opposition dans un délai de deux mois.
 
 <sup>3</sup> Si l’OFT ne statue pas sur une demande d’autorisation d’exploiter un véhicule dans un délai de cinq mois après que le requérant a déclaré que ladite demande était complète, le requérant est autorisé à mettre en service le véhicule en question.
 
-###### Art. 15q<sup>bis</sup>[^184] Non-respect des exigences essentielles
+###### Art. 15q<sup>bis</sup>[^186] Non-respect des exigences essentielles
 
 <sup>1</sup> Si une entreprise de transport ferroviaire constate qu’un véhicule ne satisfait pas aux exigences essentielles, elle prend les mesures nécessaires.
 
 <sup>2</sup> Si elle a des raisons de supposer que le véhicule ne satisfaisait pas aux exigences avant même l’octroi de l’autorisation de mise sur le marché, elle en informe l’OFT et l’ERA.
 
-# Chapitre 1b[^185] Organismes de contrôle indépendants
+# Chapitre 1b[^187] Organismes de contrôle indépendants
 
-## Section 1 Organismes notifiés et organismes internes accrédités[^186]
+## Section 1 Organismes notifiés et organismes internes accrédités[^188]
 
 ###### Art. 15r Exigences
 
@@ -646,10 +653,10 @@ L’OFT vérifie, conformément à l’art. 21, par. 8, de la directive (UE) 201
 
 Pour le domaine considéré, les organismes notifiés sont tenus:
 
-- a. d’être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^187] et de justifier d’une assurance contre les effets de la responsabilité civile, ou
+- a. d’être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^189] et de justifier d’une assurance contre les effets de la responsabilité civile, ou
 - b. d’être reconnus par la Suisse dans le cadre d’un accord international et de justifier d’une assurance valable en Suisse contre les effets de la responsabilité civile.
 
-<sup>2</sup> Au surplus, les art. 30 à 34 de la directive (UE) 2016/797[^188] s’appliquent aux organismes notifiés.[^189]
+<sup>2</sup> Au surplus, les art. 30 à 34 de la directive (UE) 2016/797[^190] s’appliquent aux organismes notifiés.[^191]
 
 ###### Art. 15s Droits et obligations
 
@@ -657,18 +664,18 @@ Pour le domaine considéré, les organismes notifiés sont tenus:
 
 Les organismes notifiés ont les droits et les obligations prévus:
 
-- a. aux art. 34, 36, par. 1, 41 et 42 ainsi qu’à l’annexe IV de la directive (UE) 2016/797[^190];
-- b. à l’art. 34, par. 6, du règlement (UE) 2016/796[^191];
+- a. aux art. 34, 36, par. 1, 41 et 42 ainsi qu’à l’annexe IV de la directive (UE) 2016/797[^192];
+- b. à l’art. 34, par. 6, du règlement (UE) 2016/796[^193];
 - c. dans les STI, et
-- d. dans la décision 2010/713/UE[^192].[^193]
+- d. dans la décision 2010/713/UE[^194].[^195]
 
-<sup>1bis</sup> Ils participent aux travaux du groupe sectoriel visé à l’art. 44 de la directive (UE) 2016/797.[^194]
+<sup>1bis</sup> Ils participent aux travaux du groupe sectoriel visé à l’art. 44 de la directive (UE) 2016/797.[^196]
 
 <sup>2</sup> Dans les cas explicitement prévus, ils informent immédiatement l’OFT de la restriction, de la suspension, de la suppression ou du refus d’octroi d’attestations de conformité et de la mise en circulation de constituants d’interopérabilité ou de sous-systèmes non conformes.
 
-###### Art. 15s<sup>bis</sup>[^195] Organismes internes accrédités
+###### Art. 15s<sup>bis</sup>[^197] Organismes internes accrédités
 
-Les exigences et les obligations applicables aux organismes internes accrédités sont régies par l’art. 35 de la directive (UE) 2016/797[^196].
+Les exigences et les obligations applicables aux organismes internes accrédités sont régies par l’art. 35 de la directive (UE) 2016/797[^198].
 
 ## Section 2 Organismes d’évaluation des risques, organismes désignés et experts
 
@@ -678,11 +685,11 @@ Les exigences et les obligations applicables aux organismes internes accrédité
 
 <sup>2</sup> Ils doivent justifier d’une formation appropriée et avoir réalisé ou examiné des objets comparables à l’objet examiné.
 
-<sup>3</sup> Les organismes d’évaluation des risques doivent en outre satisfaire aux exigences de l’annexe II du règlement d’exécution (UE) n° 402/2013[^197].[^198]
+<sup>3</sup> Les organismes d’évaluation des risques doivent en outre satisfaire aux exigences de l’annexe II du règlement d’exécution (UE) n° 402/2013[^199].[^200]
 
-<sup>4</sup> L’art. 12 du règlement d’exécution (UE) n° 402/2013 s’applique aux organismes d’évaluation des risques consultés pour des modifications qui concernent exclusivement le marché national.[^199]
+<sup>4</sup> L’art. 12 du règlement d’exécution (UE) n° 402/2013 s’applique aux organismes d’évaluation des risques consultés pour des modifications qui concernent exclusivement le marché national.[^201]
 
-<sup>5</sup> Les organismes désignés doivent en outre satisfaire aux exigences de l’art. 45, par. 1, de la directive (UE) 2016/797[^200].[^201]
+<sup>5</sup> Les organismes désignés doivent en outre satisfaire aux exigences de l’art. 45, par. 1, de la directive (UE) 2016/797[^202].[^203]
 
 ###### Art. 15u Indépendance
 
@@ -690,23 +697,23 @@ Les exigences et les obligations applicables aux organismes internes accrédité
 
 <sup>2</sup> Elles doivent être indépendantes dans leur prise de décision. Elles ne doivent notamment pas être soumises à des instructions à ce sujet et leur rétribution ne doit pas dépendre du résultat.
 
-<sup>3</sup> Les organismes d’évaluation des risques doivent en outre satisfaire aux exigences du chap. 4.1 de la norme ISO/IEC 17020:2012[^202].[^203]
+<sup>3</sup> Les organismes d’évaluation des risques doivent en outre satisfaire aux exigences du chap. 4.1 de la norme ISO/IEC 17020:2012[^204].[^205]
 
-###### Art. 15u<sup>bis</sup>[^204] Obligations des organismes désignés
+###### Art. 15u<sup>bis</sup>[^206] Obligations des organismes désignés
 
-Les organismes désignés ont les obligations prévues à l’art. 45, par. 2 et 3, de la directive (UE) 2016/797[^205].[^206]
+Les organismes désignés ont les obligations prévues à l’art. 45, par. 2 et 3, de la directive (UE) 2016/797[^207].[^208]
 
 ###### Art. 15v Reconnaissance
 
-<sup>1</sup> Les organismes d’évaluation des risques qui souhaitent effectuer des évaluations de la sécurité conformément à l’art. 5*m*, al. 4, doivent être reconnus par l’OFT ou accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^207].[^208]
+<sup>1</sup> Les organismes d’évaluation des risques qui souhaitent effectuer des évaluations de la sécurité conformément à l’art. 5*m*, al. 4, doivent être reconnus par l’OFT ou accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^209].[^210]
 
 <sup>2</sup> Les organismes désignés qui établissent des attestations de conformité conformément à l’art. 15*l*, al. 2, doivent être reconnus par l’OFT.
 
 <sup>3</sup> Par sa reconnaissance, l’OFT constate que l’organisme d’évaluation des risques ou l’organisme désigné satisfait aux exigences spécialisées applicables dans des domaines définis.
 
-<sup>4</sup> La reconnaissance est valable dix ans au plus pour les organismes désignés et cinq ans au plus pour les organismes d’évaluation des risques. Elle est renouvelable aux conditions de son octroi.[^209]
+<sup>4</sup> La reconnaissance est valable dix ans au plus pour les organismes désignés et cinq ans au plus pour les organismes d’évaluation des risques. Elle est renouvelable aux conditions de son octroi.[^211]
 
-<sup>5</sup> Il retire la reconnaissance si les conditions de son octroi ne sont plus remplies.[^210]
+<sup>5</sup> Il retire la reconnaissance si les conditions de son octroi ne sont plus remplies.[^212]
 
 <sup>6</sup> Il publie une liste des organismes et de leurs domaines d’examen.
 
@@ -735,7 +742,7 @@ L’OFT vérifie pour chaque projet:
 - c. si l’indépendance est garantie, et
 - d. si les rapports d’évaluation de la sécurité, les attestations de la conformité d’organismes reconnus ou les rapports d’examen d’experts répondent aux exigences, et ce, par sondages en fonction des risques.
 
-# Chapitre 2 Ouvrages et installations[^211]
+# Chapitre 2 Ouvrages et installations[^213]
 
 ## Section 1 Caractéristiques géométriques de la voie
 
@@ -753,7 +760,7 @@ Le tracé des lignes de chemins de fer sera choisi de manière à permettre une 
 
 ## Section 2 Distances de sécurité
 
-###### Art. 18[^212] Profil d’espace libre, autres espaces
+###### Art. 18[^214] Profil d’espace libre, autres espaces
 
 <sup>1</sup> Le profil d’espace libre enveloppe l’espace déterminé par le gabarit limite des obstacles et les espaces de sécurité mentionnés à l’annexe 1.
 
@@ -773,7 +780,7 @@ Les espaces de sécurité du profil d’espace libre sont les suivants:
 
 <sup>5</sup> Les entreprises ferroviaires fixent, pour les parties interconnectées du réseau ferroviaire, le profil d’espace libre correspondant à l’utilisation prévue et le soumettent à l’approbation de l’OFT.
 
-###### Art. 19[^213] Distances entre et à côté des voies
+###### Art. 19[^215] Distances entre et à côté des voies
 
 <sup>1</sup>
 
@@ -794,15 +801,15 @@ Si des espaces de sécurité supplémentaires sont nécessaires, les distances m
 - a. pour les espaces de sécurité destinés aux voyageurs qui doivent embarquer et débarquer entre les véhicules;
 - b. pour les voies de débord, les voies longeant un quai de chargement et les voies de raccordement.
 
-###### Art. 20[^214]
+###### Art. 20[^216]
 
-###### Art. 21 Distances sur les quais[^215]
+###### Art. 21 Distances sur les quais[^217]
 
-<sup>1</sup> Les pylônes, mâts et autres constructions seront implantés sur les quais de manière à entraver le moins possible le trafic des voyageurs et le transbordement des bagages et des envois postaux.[^216]
+<sup>1</sup> Les pylônes, mâts et autres constructions seront implantés sur les quais de manière à entraver le moins possible le trafic des voyageurs et le transbordement des bagages et des envois postaux.[^218]
 
 <sup>2</sup> Aux endroits où les voyageurs montent dans les trains ou en descendent régulièrement, un espace supplémentaire doit leur être réservé entre le gabarit limite des obstacles et les obstacles de grande longueur.
 
-<sup>3</sup> La distance entre le bord du quai et le gabarit limite des obstacles doit être aussi faible que possible.[^217]
+<sup>3</sup> La distance entre le bord du quai et le gabarit limite des obstacles doit être aussi faible que possible.[^219]
 
 ###### Art. 22 Signaux limites de garage
 
@@ -812,7 +819,7 @@ Dans les gares, les points à partir desquels les croisements peuvent s’effect
 
 <sup>1</sup> Lorsqu’une route est construite parallèlement à une voie ferrée, ou vice versa, il faut prévoir une distance suffisante entre le bord de la chaussée et l’axe de la voie la plus proche.
 
-<sup>2</sup> …[^218]
+<sup>2</sup> …[^220]
 
 <sup>3</sup> La voie ferrée sera délimitée de façon visible par rapport à la chaussée parallèle.
 
@@ -820,7 +827,7 @@ Dans les gares, les points à partir desquels les croisements peuvent s’effect
 
 Aucun arbre aucun poteau ou aucune construction ne résistant pas suffisamment au vent et aux agents atmosphériques ne doit se trouver à proximité des voies ferrées s’il y a risque de chute sur celles-ci.
 
-## Section 3 Infrastructure, ouvrages d’art et dispositifs de protection[^219]
+## Section 3 Infrastructure, ouvrages d’art et dispositifs de protection[^221]
 
 ###### Art. 25 Infrastructure
 
@@ -834,7 +841,7 @@ L’infrastructure sera conçue en fonction du trafic prévisible et pour une lo
 
 <sup>3</sup> Sur les ponts, le ballastage de la voie sera semblable à celui des tronçons adjacents.
 
-###### Art. 27[^220] Ouvrages à proximité, au-dessus et au-dessous du chemin de fer
+###### Art. 27[^222] Ouvrages à proximité, au-dessus et au-dessous du chemin de fer
 
 <sup>1</sup> Les ouvrages à proximité, au-dessus et au-dessous du chemin de fer doivent être construits et protégés de manière à garantir une protection appropriée des passagers ainsi que des utilisateurs de l’ouvrage contre les dangers provoqués par des véhicules ferroviaires qui ont déraillé et quittent la voie.
 
@@ -846,7 +853,7 @@ L’infrastructure sera conçue en fonction du trafic prévisible et pour une lo
 
 <sup>5</sup> Les installations de transport par conduites à proximité, au-dessus et au-dessous du chemin de fer doivent être réalisées de manière à ce que les actions statiques, dynamiques, électriques ou électrochimiques n’affectent pas la sécurité du chemin de fer.
 
-###### Art. 28[^221] Tunnels, autres installations ferroviaires souterraines et galeries
+###### Art. 28[^223] Tunnels, autres installations ferroviaires souterraines et galeries
 
 <sup>1</sup> Dans les tunnels, les autres installations ferroviaires souterraines et les galeries, il y a lieu de prendre des mesures spécifiques de sauvetage des personnes.
 
@@ -856,19 +863,19 @@ L’infrastructure sera conçue en fonction du trafic prévisible et pour une lo
 
 Des mesures de protection appropriées seront prises contre les dangers et les effets nuisibles du courant électrique.
 
-###### Art. 30[^222]
+###### Art. 30[^224]
 
 ## Section 4 Superstructure
 
-###### Art. 31[^223] Construction de la voie et matériel de voie
+###### Art. 31[^225] Construction de la voie et matériel de voie
 
-Le DETEC[^224] désigne les règlements, normes et cahiers des charges qui s’appliquent aux matériaux de superstructure et à leur mise en œuvre.
+Le DETEC[^226] désigne les règlements, normes et cahiers des charges qui s’appliquent aux matériaux de superstructure et à leur mise en œuvre.
 
 ###### Art. 32 Branchements
 
 <sup>1</sup> Les branchements doivent garantir un guidage irréprochable ainsi qu’un roulement régulier et sans à-coups des roues de tous les véhicules.
 
-<sup>2</sup> …[^225]
+<sup>2</sup> …[^227]
 
 ###### Art. 33 Crémaillères
 
@@ -880,13 +887,13 @@ Le DETEC[^224] désigne les règlements, normes et cahiers des charges qui s’a
 
 ###### Art. 34 Généralités
 
-<sup>1</sup> Les gares seront aménagées de manière que les voies de circulation puissent être parcourues à la vitesse autorisée sur le tronçon.[^226]
+<sup>1</sup> Les gares seront aménagées de manière que les voies de circulation puissent être parcourues à la vitesse autorisée sur le tronçon.[^228]
 
-<sup>2</sup> Dans les gares, la déclivité des voies sur lesquelles les trains sont formés ou disloqués ou sur lesquelles des véhicules sont garés ne doit pas dépasser 2 ‰.[^227]
+<sup>2</sup> Dans les gares, la déclivité des voies sur lesquelles les trains sont formés ou disloqués ou sur lesquelles des véhicules sont garés ne doit pas dépasser 2 ‰.[^229]
 
 <sup>3</sup> Les accès aux quais seront, si possible, aménagés de manière que les voyageurs ne soient pas obligés de traverser les voies.
 
-<sup>4</sup> Les quais doivent être conçus et équipés pour qu’ils puissent être utilisés en sécurité par le public.[^228]
+<sup>4</sup> Les quais doivent être conçus et équipés pour qu’ils puissent être utilisés en sécurité par le public.[^230]
 
 <sup>5</sup> Les noms des gares doivent être apposés de manière bien visible pour les voyageurs.
 
@@ -902,7 +909,7 @@ Les extrémités des voies seront munies de butoirs.
 
 <sup>3</sup> Dans l’aménagement des bâtiments, il sera tenu compte des dangers dus aux lignes de contact.
 
-## Section 6[^229] Protection et signalisation des passages à niveau
+## Section 6[^231] Protection et signalisation des passages à niveau
 
 ###### Art. 37 Définition
 
@@ -920,7 +927,7 @@ Aucun passage à niveau n’est admis sur les tronçons et dans les gares où la
 
 ###### Art. 37c Signaux et installations
 
-<sup>1</sup> Les passages à niveau doivent être équipés d’installations de barrières ou de demi-barrières.[^230]
+<sup>1</sup> Les passages à niveau doivent être équipés d’installations de barrières ou de demi-barrières.[^232]
 
 <sup>2</sup> Lorsque les passages à niveau sont équipés de demi-barrières, les trottoirs doivent être munis de barrières.
 
@@ -928,58 +935,58 @@ Aucun passage à niveau n’est admis sur les tronçons et dans les gares où la
 
 Les dérogations suivantes sont possibles par rapport à l’al. 1:
 
-- a.[^231] aux passages à niveau où la mise en place de barrières ou de demi-barrières génère des coûts disproportionnés et où la circulation des piétons est inexistante ou faible, les barrières ou demi-barrières peuvent être remplacées d’un côté de la voie par des signaux à feux clignotants et de l’autre par une installation de demi-barrières;
-- b.[^232] aux passages à niveau où le trafic routier est faible, on admet des installations de signaux à feux clignotants ou des installations de barrières à ouverture sur demande;
-- b<sup>bis</sup>.[^233] les passages à niveau situés sur des tronçons à voie unique où le trafic routier est très faible et où les conditions de visibilité sont suffisantes peuvent être équipés d’installations de signaux lumineux sans barrière qui assurent l’arrêt du trafic routier de façon sûre en cas de défaillance;
-- c.[^234]
+- a.[^233] aux passages à niveau où la mise en place de barrières ou de demi-barrières génère des coûts disproportionnés et où la circulation des piétons est inexistante ou faible, les barrières ou demi-barrières peuvent être remplacées d’un côté de la voie par des signaux à feux clignotants et de l’autre par une installation de demi-barrières;
+- b.[^234] aux passages à niveau où le trafic routier est faible, on admet des installations de signaux à feux clignotants ou des installations de barrières à ouverture sur demande;
+- b<sup>bis</sup>.[^235] les passages à niveau situés sur des tronçons à voie unique où le trafic routier est très faible et où les conditions de visibilité sont suffisantes peuvent être équipés d’installations de signaux lumineux sans barrière qui assurent l’arrêt du trafic routier de façon sûre en cas de défaillance;
+- c.[^236]
   si les conditions de visibilité sont suffisantes ou si les véhicules ferroviaires émettent des signaux d’avertissement appropriés en cas de conditions de visibilité temporairement insuffisantes, les passages à niveau peuvent être signalés par des croix de Saint-André seules à condition que:
   - 1. la route ou le chemin ne soit ouvert qu’à la circulation des piétons et que celle-ci soit faible, ou que
   - 2. la circulation routière soit faible et le trafic ferroviaire lent, ou que
   - 3. la route ou le chemin serve exclusivement à l’exploitation agricole (chemin agricole), qu’elle ne desserve pas de bien-fonds habité et qu’elle ne soit ouverte, vu la signalisation, qu’à un cercle limité de personnes; le gestionnaire de l’infrastructure doit instruire ces personnes en la matière;
-- d.[^235] aux passages à niveau qui sont parcourus selon les dispositions d’exploitation des tramways formulées dans les prescriptions suisses de circulation des trains, il est suffisant de poser le signal «Tramway ou chemin de fer routier» visé à l’art. 10, al. 4, de l’ordonnance du 5 septembre 1979 sur la signalisation routière[^236]; si nécessaire, ce signal doit être complété par des installations de signaux lumineux;
-- e.[^237] lorsque les voies servent uniquement aux mouvements de manœuvre, aucun signal ni installation n’est nécessaire si la circulation routière est réglée par le personnel d’exploitation lors de l’exécution de mouvements de manœuvre.
+- d.[^237] aux passages à niveau qui sont parcourus selon les dispositions d’exploitation des tramways formulées dans les prescriptions suisses de circulation des trains, il est suffisant de poser le signal «Tramway ou chemin de fer routier» visé à l’art. 10, al. 4, de l’ordonnance du 5 septembre 1979 sur la signalisation routière[^238]; si nécessaire, ce signal doit être complété par des installations de signaux lumineux;
+- e.[^239] lorsque les voies servent uniquement aux mouvements de manœuvre, aucun signal ni installation n’est nécessaire si la circulation routière est réglée par le personnel d’exploitation lors de l’exécution de mouvements de manœuvre.
 
 <sup>4</sup>
 
 Au lieu de signaux à feux clignotants, des signaux lumineux peuvent être utilisés, lorsque le passage à niveau:
 
 - a. est équipé d’une installation de passage à niveau sans barrière et se trouve à une intersection où le trafic routier est réglé par des signaux lumineux, ou
-- b. est équipé des deux côtés de la voie d’une installation de barrières ou de barrières à ouverture sur demande.[^238]
+- b. est équipé des deux côtés de la voie d’une installation de barrières ou de barrières à ouverture sur demande.[^240]
 
-<sup>4bis</sup> Aux passages à niveau munis de demi-barrières, les signaux à feux clignotants peuvent être complétés par des signaux lumineux à condition que le passage à niveau se trouve à une intersection où le trafic routier est réglé par des signaux lumineux.[^239]
+<sup>4bis</sup> Aux passages à niveau munis de demi-barrières, les signaux à feux clignotants peuvent être complétés par des signaux lumineux à condition que le passage à niveau se trouve à une intersection où le trafic routier est réglé par des signaux lumineux.[^241]
 
-<sup>5</sup> …[^240]
+<sup>5</sup> …[^242]
 
 <sup>6</sup> La pose des signaux avancés et des marques routières nécessaires pour garantir la sécurité du passage à niveau est régie par l’OSR.
 
-###### Art. 37d[^241] Installations de passage à niveau
+###### Art. 37d[^243] Installations de passage à niveau
 
 Les art. 38 et 39 s’appliquent aux installations de commande et de protection de passages à niveau. Font exception les installations de signaux lumineux complétant les passages à niveau conformément à l’art. 37*c*, al. 3, let. d.
 
-###### Art. 37e[^242]
+###### Art. 37e[^244]
 
-###### Art. 37f[^243] Mesures de remplacement lors de la suppression de passages à niveau
+###### Art. 37f[^245] Mesures de remplacement lors de la suppression de passages à niveau
 
-Si la suppression d’un passage à niveau entraîne l’impraticabilité d’une partie du réseau de chemins pédestres inscrit dans les plans cantonaux, le remplacement se fait conformément à l’art. 7 de la loi fédérale du 4 octobre 1985 sur les chemins pour piétons et les chemins de randonnée pédestre<sup>[^244]</sup>.
+Si la suppression d’un passage à niveau entraîne l’impraticabilité d’une partie du réseau de chemins pédestres inscrit dans les plans cantonaux, le remplacement se fait conformément à l’art. 7 de la loi fédérale du 4 octobre 1985 sur les chemins pour piétons et les chemins de randonnée pédestre<sup>[^246]</sup>.
 
-## Section 7 Installations de sécurité et applications télématiques[^245]
+## Section 7 Installations de sécurité et applications télématiques[^247]
 
-###### Art. 38[^246] Principes
+###### Art. 38[^248] Principes
 
 <sup>1</sup> Les installations de sécurité et les applications télématiques doivent être conçues, construites, exploitées et entretenues de manière à permettre une exploitation ferroviaire sûre et fiable.
 
 <sup>2</sup> Pour les applications télématiques, seules celles qui sont directement liées à la sécurité et à la fiabilité de l’exploitation ferroviaire sont soumises aux dispositions de la présente section.
 
-<sup>3</sup> Les installations de sécurité et les applications télématiques peuvent faire partie intégrante aussi bien de l’infrastructure que des véhicules. Les caractéristiques, l’exploitation et l’entretien de ces installations de sécurité ainsi que de ces applications télématiques doivent être coordonnés.[^247]
+<sup>3</sup> Les installations de sécurité et les applications télématiques peuvent faire partie intégrante aussi bien de l’infrastructure que des véhicules. Les caractéristiques, l’exploitation et l’entretien de ces installations de sécurité ainsi que de ces applications télématiques doivent être coordonnés.[^249]
 
 <sup>4</sup>
 
 Afin de garantir la sécurité des chemins de fer ou pour atteindre d’autres objectifs d’ordre supérieur, l’OFT peut décider:
 
 - a. quels tronçons et quels véhicules doivent être équipés de quels genres d’installations de sécurité et d’applications télématiques;
-- b. dans quelle mesure les installations de sécurité et les applications télématiques doivent être compatibles avec d’autres installations ou applications et avec les véhicules.[^248]
+- b. dans quelle mesure les installations de sécurité et les applications télématiques doivent être compatibles avec d’autres installations ou applications et avec les véhicules.[^250]
 
-###### Art. 39[^249] Installations de sécurité
+###### Art. 39[^251] Installations de sécurité
 
 <sup>1</sup> Les convois sur les installations de voies doivent être commandés et protégés par des installations de sécurité.
 
@@ -1003,7 +1010,7 @@ Les installations de sécurité servent en particulier à:
 - e. le contrôle de l’état libre de la voie et la localisation des convois;
 - f. la commande et la protection d’installations de passages à niveau.
 
-###### Art. 40[^250] Dispositifs de contrôle des trains
+###### Art. 40[^252] Dispositifs de contrôle des trains
 
 <sup>1</sup> Pour contrôler si les véhicules satisfont aux exigences d’une exploitation sûre, les gestionnaires d’infrastructure peuvent avoir recours à des dispositifs de contrôle des trains. Ces dispositifs surveillent les trains à leur passage pour déceler des irrégularités telles que boîtes chaudes, freins enrayés, déplacements de charge, surcharges, dépassements de gabarit, foyers d’incendie, fuites de produits chimiques, forces de pression inadmissibles du pantographe et autres.
 
@@ -1011,9 +1018,9 @@ Les installations de sécurité servent en particulier à:
 
 <sup>3</sup> Les gestionnaires d’infrastructure du réseau à voie normale coordonnent la planification, la construction et l’exploitation de leurs dispositifs de contrôle des trains. Ils établissent un concept pour l’ensemble du réseau et le soumettent à l’OFT pour approbation.
 
-## Section 8 Systèmes d’avertissement des personnes sur les voies et aux abords de celles-ci[^251]
+## Section 8 Systèmes d’avertissement des personnes sur les voies et aux abords de celles-ci[^253]
 
-###### Art. 41[^252]
+###### Art. 41[^254]
 
 <sup>1</sup>
 
@@ -1024,24 +1031,24 @@ Les systèmes d’avertissement des personnes effectuant des travaux sur et aux 
 
 <sup>2</sup> Pour les systèmes mobiles d’avertissement, une autorisation d’exploiter de l’OFT est requise.
 
-## Section 9 Installations électriques[^253]
+## Section 9 Installations électriques[^255]
 
-###### Art. 42[^254] Exigences de sécurité
+###### Art. 42[^256] Exigences de sécurité
 
-<sup>1</sup> Les installations électriques des chemins de fer et les éléments électriques des installations de trolleybus doivent être planifiés, construits, exploités et entretenus de sorte que les personnes et les objets ne soient pas mis en danger dans des conditions d’exploitation conformes aux prescriptions ou en cas de perturbations prévisibles. Les installations électriques sont décrites plus en détail à l’annexe 4.[^255]
+<sup>1</sup> Les installations électriques des chemins de fer et les éléments électriques des installations de trolleybus doivent être planifiés, construits, exploités et entretenus de sorte que les personnes et les objets ne soient pas mis en danger dans des conditions d’exploitation conformes aux prescriptions ou en cas de perturbations prévisibles. Les installations électriques sont décrites plus en détail à l’annexe 4.[^257]
 
 <sup>2</sup> Il y a lieu de prendre toutes les mesures de protection proportionnées propres à éviter les mises en danger.
 
 <sup>3</sup> Les exigences de sécurité et d’exploitation ferroviaire l’emportent sur d’autres exigences, notamment esthétiques.
 
-###### Art. 43[^256] Exigences en matière de prévention des perturbations
+###### Art. 43[^258] Exigences en matière de prévention des perturbations
 
 Les installations électriques et les installations ou éléments d’installations qui y sont raccordés doivent être planifiés, construits, exploités et entretenus de sorte que, dans toutes les situations d’exploitation:
 
 - a. l’exploitation d’autres installations et dispositifs électrotechniques ne soit pas perturbée de manière inacceptable;
 - b. leur propre exploitation ne soit pas perturbée de manière inacceptable par d’autres installations et dispositifs électrotechniques.
 
-###### Art. 44[^257] Planification et construction
+###### Art. 44[^259] Planification et construction
 
 Les dispositions de la présente ordonnance et ses dispositions d’exécution sont applicables aux installations et éléments d’installations électriques suivants:
 
@@ -1049,11 +1056,11 @@ Les dispositions de la présente ordonnance et ses dispositions d’exécution s
 - b. installations de distribution du courant de traction;
 - c. installations de la ligne de contact;
 - d. installations de retour du courant de traction et de mise à la terre;
-- e.[^258] autres installations électriques spécifiquement ferroviaires;
+- e.[^260] autres installations électriques spécifiquement ferroviaires;
 - f. technique de protection et installations de la technique de télésurveillance et d’acquisition de données;
-- g.[^259] …
+- g.[^261] …
 
-###### Art. 45[^260] Travaux sur des installations électriques ou à proximité de telles installations
+###### Art. 45[^262] Travaux sur des installations électriques ou à proximité de telles installations
 
 <sup>1</sup> Le personnel n’est autorisé à effectuer des travaux sur des installations électriques ou à proximité de telles installations que s’il est protégé contre les dangers du courant électrique. Il y a notamment lieu de mettre les installations en court-circuit et d’effectuer la mise à la terre ou la connexion avec le conducteur de retour de manière à éviter tout risque.
 
@@ -1061,23 +1068,23 @@ Les dispositions de la présente ordonnance et ses dispositions d’exécution s
 
 <sup>3</sup> Lors de la planification et de l’exécution des travaux, il faut respecter des distances de sécurité et des mesures de sécurité particulières.
 
-###### Art. 46[^261] Exploitation et entretien des installations électriques
+###### Art. 46[^263] Exploitation et entretien des installations électriques
 
 <sup>1</sup> L’exploitant responsable d’une installation électrique (exploitant) en garantit l’exploitation en toute sécurité et l’entretien; il garantit également l’exploitation en toute sécurité et l’entretien des équipements électriques requis à cet effet.
 
-<sup>2</sup> Il rend tous les documents de service techniques nécessaires à l’exploitation de l’installation accessibles de manière appropriée et veille à leur praticabilité ainsi qu’à leur convivialité. Sur demande, il les met à la disposition de l’OFT. Les documents de service qui s’écartent des prescriptions souveraines doivent être présentés pour approbation à l’OFT au moins trois mois avant l’entrée en vigueur prévue.[^262]
+<sup>2</sup> Il rend tous les documents de service techniques nécessaires à l’exploitation de l’installation accessibles de manière appropriée et veille à leur praticabilité ainsi qu’à leur convivialité. Sur demande, il les met à la disposition de l’OFT. Les documents de service qui s’écartent des prescriptions souveraines doivent être présentés pour approbation à l’OFT au moins trois mois avant l’entrée en vigueur prévue.[^264]
 
 <sup>3</sup> Il veille à ce que des mises en danger soient évitées grâce à des instructions, des mesures de précaution et des attestations. Il documente ces instructions, mesures de précaution et attestations et les présente à l’OFT à la demande de celui-ci.
 
 <sup>4</sup> Il fixe les mesures de protection propres à éviter toute mise en danger en accord avec les tiers qui interviennent sur ses installations électriques ou à proximité de celles-ci.
 
-# Chapitre 3[^263] Véhicules
+# Chapitre 3[^265] Véhicules
 
 ## Section 1 Exigences essentielles
 
 ###### Art. 47
 
-<sup>1</sup> Les véhicules doivent être conçus, construits, exploités et entretenus de façon à permettre, sur l’infrastructure en question, une exploitation ferroviaire sûre, fiable et limitant l’usure.[^264]
+<sup>1</sup> Les véhicules doivent être conçus, construits, exploités et entretenus de façon à permettre, sur l’infrastructure en question, une exploitation ferroviaire sûre, fiable et limitant l’usure.[^266]
 
 <sup>2</sup> Le gabarit des véhicules et des chargements se détermine d’après le contour de référence prévu à l’annexe 1.
 
@@ -1103,7 +1110,7 @@ Les dispositions de la présente ordonnance et ses dispositions d’exécution s
 
 <sup>1</sup> Les éléments et les systèmes électriques des véhicules doivent être conçus, construits, exploités et entretenus de sorte que les personnes et les objets ne soient pas mis en danger dans des conditions d’exploitation conformes aux prescriptions ou en cas de perturbations prévisibles.
 
-<sup>2</sup> Les véhicules moteurs et les voitures de commande doivent être équipés d’un dispositif de sécurité et d’un système de contrôle de la marche des trains. Ils doivent être coordonnés avec les installations de sécurité et les applications télématiques. Les exigences applicables aux installations de sécurité et aux applications télématiques à bord des véhicules sont régies par les art. 38 et 39.[^265]
+<sup>2</sup> Les véhicules moteurs et les voitures de commande doivent être équipés d’un dispositif de sécurité et d’un système de contrôle de la marche des trains. Ils doivent être coordonnés avec les installations de sécurité et les applications télématiques. Les exigences applicables aux installations de sécurité et aux applications télématiques à bord des véhicules sont régies par les art. 38 et 39.[^267]
 
 ###### Art. 51 Éléments et systèmes mécaniques
 
@@ -1117,7 +1124,7 @@ Les dispositions de la présente ordonnance et ses dispositions d’exécution s
 
 <sup>2</sup> L’effort de freinage doit être fixé en fonction du coefficient moyen d’adhérence existant entre la roue et le rail.
 
-<sup>3</sup> L’action du frein ne doit pas être entravée par l’usure, le jeu ni d’autres systèmes. Les freins doivent être vérifiables à l’arrêt.[^266]
+<sup>3</sup> L’action du frein ne doit pas être entravée par l’usure, le jeu ni d’autres systèmes. Les freins doivent être vérifiables à l’arrêt.[^268]
 
 <sup>4</sup> Un frein d’immobilisation doit empêcher une dérive inopinée des véhicules.
 
@@ -1138,7 +1145,7 @@ Les dispositions de la présente ordonnance et ses dispositions d’exécution s
 La sécurité des véhicules et des convois des chemins de fer à crémaillère contre le risque de déraillement doit être garantie dans tous les cas extrêmes pouvant se produire sur l’ensemble du tronçon. Il y a lieu de respecter notamment les exigences concernant:
 
 - a. la sécurité anti-déraillement;
-- b. l’engrènement.[^267]
+- b. l’engrènement.[^269]
 
 <sup>2</sup>
 
@@ -1184,7 +1191,7 @@ Pour les véhicules des tramways, le DETEC fixe les exigences spéciales dans le
 
 ###### Art. 58 Véhicules à vapeur et véhicules historiques
 
-<sup>1</sup> Les véhicules à vapeur et les véhicules historiques doivent être exploités et entretenus de manière à permettre une exploitation ferroviaire sûre de l’infrastructure sur laquelle ils circulent. Les entités responsables de l’entretien des véhicules ne sont pas soumises à l’obligation d’être certifiées.[^268]
+<sup>1</sup> Les véhicules à vapeur et les véhicules historiques doivent être exploités et entretenus de manière à permettre une exploitation ferroviaire sûre de l’infrastructure sur laquelle ils circulent. Les entités responsables de l’entretien des véhicules ne sont pas soumises à l’obligation d’être certifiées.[^270]
 
 <sup>2</sup> Les véhicules à vapeur doivent être conçus, construits, exploités et entretenus de sorte que les dangers spécifiques aux chaudières et aux récipients d’air comprimé soient pris en compte.
 
@@ -1200,11 +1207,11 @@ Pour les véhicules des tramways, le DETEC fixe les exigences spéciales dans le
 
 ## Section 1 Préalables
 
-###### Art. 71[^269] Espaces de sécurité destinés aux activités d’exploitation
+###### Art. 71[^271] Espaces de sécurité destinés aux activités d’exploitation
 
 Lors de la planification, de la construction et de la transformation d’ouvrages et d’installations, les espaces de sécurité destinés aux activités d’exploitation conformément aux règles de circulation édictées par l’OFT en vertu de l’art. 17, al. 3, LCdF doivent être prévus en vue d’une exploitation ferroviaire sûre, fiable et développable.
 
-###### Art. 72[^270] Personnel d’exploitation des gares
+###### Art. 72[^272] Personnel d’exploitation des gares
 
 La dotation des gares en personnel d’exploitation dépend des exigences en matière de réglementation et de sécurisation de la circulation des trains et des mouvements de manœuvre. Il y a lieu de tenir compte notamment des exigences en matière de sécurité, de construction et d’équipement technique des installations ainsi que du type et de l’ampleur du trafic (en particulier du nombre de voyageurs et du type et de la quantité de marchandises).
 
@@ -1214,50 +1221,50 @@ La dotation des gares en personnel d’exploitation dépend des exigences en mat
 
 <sup>2</sup> Chaque train sera désigné conformément à sa tâche.
 
-###### Art. 74[^271] Exclusion des personnes étrangères au service
+###### Art. 74[^273] Exclusion des personnes étrangères au service
 
 Seul le personnel chargé du service, des contrôles ou des travaux d’entretien est autorisé à se trouver sur les lieux d’intervention importants du point de vue de la sécurité, tels que les postes de travail du personnel ferroviaire, les locaux techniques et les cabines de conduite. Toute dérogation implique une autorisation expresse de l’entreprise.
 
 ## Section 2 Formation et conduite des trains
 
-###### Art. 75[^272] Formation des trains
+###### Art. 75[^274] Formation des trains
 
 <sup>1</sup> Les trains ne seront formés que de véhicules dont la construction et le chargement remplissent les conditions d’une exploitation sûre.
 
 <sup>2</sup> En cas de doute concernant les limites physiques ou la sécurité de l’exploitation des trains prévus pour la circulation, des courses d’essai ou de mesure doivent avoir lieu avant le début du service.
 
-###### Art. 76 Vitesse[^273]
+###### Art. 76 Vitesse[^275]
 
 <sup>1</sup>
 
 La vitesse de marche maximale est fixée en fonction des données suivantes:
 
-- a.[^274] les caractéristiques du tronçon;
+- a.[^276] les caractéristiques du tronçon;
 - b. les installations de sécurité et les branchements;
 - c. les caractéristiques des véhicules;
 - d. la formation du train;
 - e. les freins;
 - f. les conditions d’exploitation.
 
-<sup>2</sup> Le DETEC fixe les vitesses maximales admises en général sur les tronçons non interopérables.[^275]
+<sup>2</sup> Le DETEC fixe les vitesses maximales admises en général sur les tronçons non interopérables.[^277]
 
-<sup>3</sup> En outre, les prescriptions sur la circulation des trains édictées par l’OFT en vertu de l’art. 17, al. 3, LCdF et les prescriptions d’exploitation du gestionnaire d’infrastructure et de l’entreprise ferroviaire sont déterminantes pour la vitesse maximale par train ou mouvement de manœuvre durant l’exploitation.[^276]
+<sup>3</sup> En outre, les prescriptions sur la circulation des trains édictées par l’OFT en vertu de l’art. 17, al. 3, LCdF et les prescriptions d’exploitation du gestionnaire d’infrastructure et de l’entreprise ferroviaire sont déterminantes pour la vitesse maximale par train ou mouvement de manœuvre durant l’exploitation.[^278]
 
 ###### Art. 77 Freins
 
-<sup>1</sup> Le bon fonctionnement du frein automatique sera contrôlé après la formation de chaque train et après chaque modification ultérieure de la composition du train.[^277]
+<sup>1</sup> Le bon fonctionnement du frein automatique sera contrôlé après la formation de chaque train et après chaque modification ultérieure de la composition du train.[^279]
 
 <sup>2</sup> L’action des freins doit répondre aux exigences de l’exploitation.
 
-<sup>3</sup> Le DETEC fixe les règles concernant les freins sur les tronçons non interopérables.[^278]
+<sup>3</sup> Le DETEC fixe les règles concernant les freins sur les tronçons non interopérables.[^280]
 
-<sup>4 et <sup>5</sup></sup> …[^279]
+<sup>4 et <sup>5</sup></sup> …[^281]
 
-###### Art. 78[^280]
+###### Art. 78[^282]
 
-###### Art. 78a et 78b[^281]
+###### Art. 78a et 78b[^283]
 
-###### Art. 79[^282] Accompagnement des trains
+###### Art. 79[^284] Accompagnement des trains
 
 L’accompagnement des trains dépend de l’équipement technique des véhicules, des caractéristiques de la voie et des autres besoins éventuels du service. Il est réglé par les prescriptions de service.
 
@@ -1269,7 +1276,7 @@ L’accompagnement des trains dépend de l’équipement technique des véhicule
 
 # Chapitre 5 Dispositions finales
 
-###### Art. 81[^283] Dispositions d’exécution
+###### Art. 81[^285] Dispositions d’exécution
 
 L’OFT édicte des dispositions d’exécution techniques et d’exploitation. Ce faisant il tient compte des exigences spécifiques aux voies de raccordement.
 
@@ -1277,15 +1284,15 @@ L’OFT édicte des dispositions d’exécution techniques et d’exploitation. 
 
 Sont abrogées:
 
-- a. l’ordonnance du 19 mars 1929[^284] concernant la construction et l’exploitation des chemins de fer secondaires suisses;
-- b. l’ordonnance du 12 novembre 1929[^285] concernant le profil d’espace libre et le gabarit des véhicules des chemins de fer suisses à voie normale;
-- c. l’ordonnance du 14 juillet 1910[^286] concernant l’entretien du matériel roulant des chemins de fer principaux;
-- d. l’ordonnance du 19 février 1929[^287] fixant la vitesse maximum des trains sur les chemins de fer principaux;
-- e. l’ordonnance du 24 avril 1929[^288] concernant l’introduction du frein continu pour trains de marchandises sur les réseaux des Chemins de fer fédéraux et des chemins de fer privés à voie normale.
+- a. l’ordonnance du 19 mars 1929[^286] concernant la construction et l’exploitation des chemins de fer secondaires suisses;
+- b. l’ordonnance du 12 novembre 1929[^287] concernant le profil d’espace libre et le gabarit des véhicules des chemins de fer suisses à voie normale;
+- c. l’ordonnance du 14 juillet 1910[^288] concernant l’entretien du matériel roulant des chemins de fer principaux;
+- d. l’ordonnance du 19 février 1929[^289] fixant la vitesse maximum des trains sur les chemins de fer principaux;
+- e. l’ordonnance du 24 avril 1929[^290] concernant l’introduction du frein continu pour trains de marchandises sur les réseaux des Chemins de fer fédéraux et des chemins de fer privés à voie normale.
 
-###### Art. 83[^289]
+###### Art. 83[^291]
 
-###### Art. 83a[^290] Dispositions transitoires de la modification du 29 mai 2013: agrément de sécurité
+###### Art. 83a[^292] Dispositions transitoires de la modification du 29 mai 2013: agrément de sécurité
 
 <sup>1</sup>
 
@@ -1296,7 +1303,7 @@ Un agrément de sécurité tel que visé à l’art. 5*a* est obligatoire:
 
 <sup>2</sup> La demande doit être présentée douze mois avant le début de l’exploitation prévue.
 
-###### Art. 83b[^291] Dispositions transitoires de la modification du 29 mai 2013: certificat de sécurité
+###### Art. 83b[^293] Dispositions transitoires de la modification du 29 mai 2013: certificat de sécurité
 
 <sup>1</sup> Les entreprises de transport ferroviaire qui disposent d’un certificat de sécurité doivent obtenir un certificat de sécurité conformément à l’art. 5*b* dès le 1<sup>er</sup> janvier 2014.
 
@@ -1309,23 +1316,23 @@ Les entreprises de transport ferroviaire qui effectuent des courses exclusivemen
 
 <sup>3</sup> La demande doit être présentée douze mois avant le début de l’exploitation prévue.
 
-###### Art. 83c[^292] Dispositions transitoires de la modification du 29 mai 2013: établissement de rapports
+###### Art. 83c[^294] Dispositions transitoires de la modification du 29 mai 2013: établissement de rapports
 
 Il y a lieu de présenter le premier rapport annuel visé à l’art. 5*g* lorsqu’il porte sur la première année civile complète après l’octroi du certificat ou de l’agrément de sécurité.
 
-###### Art. 83d[^293] Dispositions transitoires de la modification du 29 mai 2013: maintenance des wagons
+###### Art. 83d[^295] Dispositions transitoires de la modification du 29 mai 2013: maintenance des wagons
 
 <sup>1</sup> L’obligation de certification conformément à l’art. 5*j*, al. 1, est valable à partir du 1<sup>er</sup> juillet 2014 pour les wagons utilisés exclusivement en Suisse.
 
-<sup>2</sup> La reconnaissance d’entités non certifiées chargées de la maintenance de wagons est régie par l’art. 12 du règlement (UE) n<sup>o</sup> 445/2011[^294].
+<sup>2</sup> La reconnaissance d’entités non certifiées chargées de la maintenance de wagons est régie par l’art. 12 du règlement (UE) n<sup>o</sup> 445/2011[^296].
 
-###### Art. 83e[^295] Dispositions transitoires de la modification du 29 mai 2013: interopérabilité
+###### Art. 83e[^297] Dispositions transitoires de la modification du 29 mai 2013: interopérabilité
 
 <sup>1</sup> Les demandes relatives à des projets qui se trouvent à un stade de développement avancé le 1<sup>er</sup> juillet 2013 et qui sont présentées avant le 1<sup>er</sup> janvier 2015 sont évaluées, sur demande, conformément aux dispositions en vigueur jusqu’au 30 juin 2013, dans la mesure où la sécurité et l’interopérabilité ne s’y opposent pas.
 
 <sup>2</sup> Les véhicules à voie normale peuvent être admis jusqu’au 31 décembre 2017 conformément aux prescriptions applicables en vue de leur utilisation sur des tronçons non interopérables.
 
-<sup>3</sup> …[^296]
+<sup>3</sup> …[^298]
 
 <sup>4</sup> L’OFT peut reconnaître des attestations de conformité visées à l’art. 15*k*, établies par des organismes étrangers d’évaluation de la conformité avant l’entrée en vigueur d’accords internationaux.
 
@@ -1335,37 +1342,37 @@ Il y a lieu de présenter le premier rapport annuel visé à l’art. 5*g* lorsq
 
 <sup>7</sup> Il communique pour la première fois avant le 1<sup>er</sup> janvier 2016 à la Commission européenne les exigences nationales qui devraient être traitées comme des cas spéciaux dans les STI ou qui requièrent des dispositions dérogatoires au niveau national.
 
-###### Art. 83f[^297] Disposition transitoire de la modification du 19 septembre 2014: suppression et adaptation de passages à niveau
+###### Art. 83f[^299] Disposition transitoire de la modification du 19 septembre 2014: suppression et adaptation de passages à niveau
 
 <sup>1</sup> Les passages à niveau qui ne sont pas conformes aux art. 37*a* à 37*d* dans leur version du 19 septembre 2014 doivent être supprimés ou adaptés. La demande de suppression ou d’adaptation doit être présentée à l’autorité compétente jusqu’au 31 décembre 2014 au plus tard.
 
 <sup>2</sup> Les passages à niveau concernés doivent être supprimés ou adaptés dans un délai d’un an après l’entrée en force de la décision d’approbation des plans ou de l’autorisation de construire.
 
-<sup>3</sup> Les suppressions et les adaptations qui ne requièrent pas d’autorisation en vertu de l’art. 1*a*, al. 1, OPAPIF[^298] doivent être exécutées jusqu’au 31 décembre 2014 au plus tard.
+<sup>3</sup> Les suppressions et les adaptations qui ne requièrent pas d’autorisation en vertu de l’art. 1*a*, al. 1, OPAPIF[^300] doivent être exécutées jusqu’au 31 décembre 2014 au plus tard.
 
 <sup>4</sup> Aux passages à niveau où les conditions de visibilité sont insuffisantes, il y a lieu de prendre sans délai toutes les mesures proportionnées visant à réduire les risques. Ces mesures ne sont pas soumises à l’obligation de présenter une demande de dérogation conformément à l’art. 5, al. 2.
 
-###### Art. 83g[^299] Dispositions transitoires de la modification du 18 novembre 2015
+###### Art. 83g[^301] Dispositions transitoires de la modification du 18 novembre 2015
 
-<sup>1</sup> Les véhicules qui étaient en exploitation en Suisse le 1<sup>er</sup> janvier 1999 sont considérés comme homologués et sont intégrés au registre visé à l’art. 5*i*.[^300]
+<sup>1</sup> Les véhicules qui étaient en exploitation en Suisse le 1<sup>er</sup> janvier 1999 sont considérés comme homologués et sont intégrés au registre visé à l’art. 5*i*.[^302]
 
-<sup>2</sup> …[^301]
+<sup>2</sup> …[^303]
 
 <sup>3</sup> L’OFT met en place le registre de l’infrastructure visé à l’art. 15*f* d’ici au 30 juin 2017. Les gestionnaires d’infrastructure doivent y saisir les indications requises d’ici au 15 mars 2018.
 
-###### Art. 83h[^302] Dispositions transitoires de la modification du 6 novembre 2019
+###### Art. 83h[^304] Dispositions transitoires de la modification du 6 novembre 2019
 
 <sup>1</sup> Les autorisations d’exploiter octroyées ou reconnues selon l’ancien droit conservent leur validité.
 
 <sup>2</sup> Tant que le gestionnaire d’infrastructure n’a pas inscrit dans le registre de l’infrastructure les indications requises pour l’accès au réseau en vertu de l’art. 15*f,* al. 2, il doit vérifier la compatibilité des véhicules avec l’infrastructure concernée, sur la base des données mises à disposition par l’entreprise de transport ferroviaire. Il effectue cette vérification gratuitement dans les dix jours ouvrables et indique à l’entreprise de transport ferroviaire quels sont les véhicules compatibles avec l’infrastructure concernée.
 
-<sup>3 et <sup>4</sup></sup> …[^303]
+<sup>3 et <sup>4</sup></sup> …[^305]
 
-###### Art. 83i[^304] Disposition transitoire relative à la modification du 12 juin 2020
+###### Art. 83i[^306] Disposition transitoire relative à la modification du 12 juin 2020
 
 La reconnaissance des organismes d’évaluation des risques octroyée avant le 1<sup>er</sup> novembre 2020 est valable jusqu’au 31 juillet 2022.
 
-###### Art. 83j[^305] Dispositions transitoires relatives à la modification du 1<sup>er</sup> mai 2024
+###### Art. 83j[^307] Dispositions transitoires relatives à la modification du 1<sup>er</sup> mai 2024
 
 <sup>1</sup> Les véhicules moteurs équipés de convertisseurs de fréquences doivent être transformés d’ici au 31 décembre 2025 de sorte qu’ils aient un comportement passif par rapport au réseau de courant de traction à une fréquence supérieure à 87 Hertz.
 
@@ -2023,186 +2030,188 @@ Annexe 8
 [^120]: Introduit par l’annexe ch. 3 de l’O du 21 mai 2008 (RO 2008 2745). Abrogé par l’annexe ch. 12 de l’O du 23 août 2023, avec effet au 1er janv. 2024 (RO 2023 529).
 [^121]: RS 742.161
 [^122]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 4961).
-[^123]: Introduit par l’annexe ch. 12 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
-[^124]: Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
-[^125]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^126]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 4961).
+[^123]: Introduit par l’annexe ch. 12 de l’O du 23 août 2023 (RO 2023 529). Nouvelle teneur selon l’annexe ch. 8 de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^124]: RS 742.142.1
+[^125]: RS 700
+[^126]: Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
 [^127]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^128]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^129]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
+[^128]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 4961).
+[^129]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
 [^130]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^131]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^132]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^133]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^134]: Cf. note de bas de page relative à l’art. 6b, al. 2
-[^135]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^136]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^131]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
+[^132]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^133]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^134]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^135]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^136]: Cf. note de bas de page relative à l’art. 6b, al. 2
 [^137]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^138]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
-[^139]: Abrogé par le ch. I de l’O du 6 nov. 2019, avec effet au 1er déc. 2019 (RO 2019 3571).
-[^140]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^141]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^142]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^143]: Décision 2010/713/UE de la Commission du 9 nov. 2010 relative à des modules pour les procédures concernant l’évaluation de la conformité, l’aptitude à l’emploi et la vérification CE à utiliser dans le cadre des spécifications techniques d’interopérabilité adoptées en vertu de la directive 2008/57/CE du Parlement européen et du Conseil, version du JO L 319 du 4.12.2010, p. 1.
-[^144]: Cf. note de bas de page relative à l’art. 7, al. 4.
-[^145]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^146]: Règlement d’exécution (UE) 2019/777 de la Commission du 16 mai 2019 relatif aux spécifications communes du registre de l’infrastructure ferroviaire et abrogeant la décision d’exécution 2014/880/UE, JO L 139 du 27.5.2019, p. 312; modifié en dernier lieu par le règlement d’exécution (UE) 2023/1694, JO L 222 du 8.9.2023, p. 88.
-[^147]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
-[^148]: Nouvelle teneur selon le ch. I 5 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
-[^149]: Décision d’exécution 2011/665/UE de la Commission du 4 octobre 2011 relative au registre européen des types de véhicules ferroviaires autorisés, JO L 264 du 8.10.2011, p. 32; modifiée en dernier lieu par la décision d’exécution (UE) 2023/1696, JO L 222 du 8.9.2023, p. 561.
-[^150]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
-[^151]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
-[^152]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^153]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^154]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^155]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^156]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^157]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^158]: Introduit par le ch. I de l’O du 6 nov. 2019 (RO 2019 3571). Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^159]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^160]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^161]: Cf. note de bas de page relative à l’art. 7, al. 4.
-[^162]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^163]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^164]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^138]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^139]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^140]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
+[^141]: Abrogé par le ch. I de l’O du 6 nov. 2019, avec effet au 1er déc. 2019 (RO 2019 3571).
+[^142]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^143]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^144]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^145]: Décision 2010/713/UE de la Commission du 9 nov. 2010 relative à des modules pour les procédures concernant l’évaluation de la conformité, l’aptitude à l’emploi et la vérification CE à utiliser dans le cadre des spécifications techniques d’interopérabilité adoptées en vertu de la directive 2008/57/CE du Parlement européen et du Conseil, version du JO L 319 du 4.12.2010, p. 1.
+[^146]: Cf. note de bas de page relative à l’art. 7, al. 4.
+[^147]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^148]: Règlement d’exécution (UE) 2019/777 de la Commission du 16 mai 2019 relatif aux spécifications communes du registre de l’infrastructure ferroviaire et abrogeant la décision d’exécution 2014/880/UE, JO L 139 du 27.5.2019, p. 312; modifié en dernier lieu par le règlement d’exécution (UE) 2023/1694, JO L 222 du 8.9.2023, p. 88.
+[^149]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
+[^150]: Nouvelle teneur selon le ch. I 5 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
+[^151]: Décision d’exécution 2011/665/UE de la Commission du 4 octobre 2011 relative au registre européen des types de véhicules ferroviaires autorisés, JO L 264 du 8.10.2011, p. 32; modifiée en dernier lieu par la décision d’exécution (UE) 2023/1696, JO L 222 du 8.9.2023, p. 561.
+[^152]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
+[^153]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
+[^154]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^155]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^156]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^157]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^158]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^159]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^160]: Introduit par le ch. I de l’O du 6 nov. 2019 (RO 2019 3571). Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^161]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^162]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^163]: Cf. note de bas de page relative à l’art. 7, al. 4.
+[^164]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
 [^165]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
 [^166]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^167]: Cf. note de bas de page relative à l’art. 15ebis, let. c.
-[^168]: Cf. note de bas de page relative à l’art. 7, al. 4.
-[^169]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^170]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
-[^171]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
-[^172]: Abrogé par le ch. I de l’O du 10 avr. 2024, avec effet au 1er juil. 2024 (RO 2024 181).
-[^173]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^174]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^175]: Cf. note de bas de page relative à l’art. 7, al. 4.
-[^176]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^177]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
-[^178]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
-[^179]: Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
-[^180]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^181]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^167]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^168]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^169]: Cf. note de bas de page relative à l’art. 15ebis, let. c.
+[^170]: Cf. note de bas de page relative à l’art. 7, al. 4.
+[^171]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^172]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
+[^173]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
+[^174]: Abrogé par le ch. I de l’O du 10 avr. 2024, avec effet au 1er juil. 2024 (RO 2024 181).
+[^175]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^176]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^177]: Cf. note de bas de page relative à l’art. 7, al. 4.
+[^178]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^179]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
+[^180]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
+[^181]: Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
 [^182]: Cf. note de bas de page relative à l’art. 6b, al. 2.
 [^183]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^184]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^185]: Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
-[^186]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^187]: RS 946.512
-[^188]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^189]: Introduit par le ch. I de l’O du 6 nov. 2019 (RO 2019 3571). Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^184]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^185]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^186]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^187]: Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
+[^188]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^189]: RS 946.512
 [^190]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^191]: Règlement (UE) 2016/796 du Parlement européen et du Conseil du 11 mai 2016 relatif à l’Agence de l’Union européenne pour les chemins de fer et abrogeant le règlement (CE) no 881/2004, JO L 138 du 26.5.2016, p. 1.
-[^192]: Cf. note de bas de page relative à l’art. 15ebis, let. c.
-[^193]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^194]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^195]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^196]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^197]: Cf. note de bas de page relative à l’art. 5g.
-[^198]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
-[^199]: Introduit par le ch. I de l’O du 6 nov. 2019 (RO 2019 3571). Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
-[^200]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^201]: Introduit par le ch. I de l’O du 12 juin 2020 (RO 2020 2859). Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^202]: ISO/IEC 17020:2012 Évaluation de la conformité – Exigences pour le fonctionnement de différents types d’organismes procédant à l’inspection. La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8404 Winterthour; www.snv.ch .
-[^203]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
-[^204]: Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
-[^205]: Cf. note de bas de page relative à l’art. 6b, al. 2.
-[^206]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^207]: RS 946.512
+[^191]: Introduit par le ch. I de l’O du 6 nov. 2019 (RO 2019 3571). Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^192]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^193]: Règlement (UE) 2016/796 du Parlement européen et du Conseil du 11 mai 2016 relatif à l’Agence de l’Union européenne pour les chemins de fer et abrogeant le règlement (CE) no 881/2004, JO L 138 du 26.5.2016, p. 1.
+[^194]: Cf. note de bas de page relative à l’art. 15ebis, let. c.
+[^195]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^196]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^197]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^198]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^199]: Cf. note de bas de page relative à l’art. 5g.
+[^200]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
+[^201]: Introduit par le ch. I de l’O du 6 nov. 2019 (RO 2019 3571). Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
+[^202]: Cf. note de bas de page relative à l’art. 6b, al. 2.
+[^203]: Introduit par le ch. I de l’O du 12 juin 2020 (RO 2020 2859). Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^204]: ISO/IEC 17020:2012 Évaluation de la conformité – Exigences pour le fonctionnement de différents types d’organismes procédant à l’inspection. La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^205]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
+[^206]: Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
+[^207]: Cf. note de bas de page relative à l’art. 6b, al. 2.
 [^208]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^209]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
-[^210]: Nouvelle teneur selon le ch. I 5 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
-[^211]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
-[^212]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
-[^213]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
-[^214]: Abrogé par le ch. I de l’O du 12 juin 2020, avec effet au 1er nov. 2020 (RO 2020 2859).
-[^215]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 1083).
-[^216]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 1083).
+[^209]: RS 946.512
+[^210]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^211]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
+[^212]: Nouvelle teneur selon le ch. I 5 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
+[^213]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
+[^214]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
+[^215]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
+[^216]: Abrogé par le ch. I de l’O du 12 juin 2020, avec effet au 1er nov. 2020 (RO 2020 2859).
 [^217]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 1083).
-[^218]: Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5991).
-[^219]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
-[^220]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
-[^221]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 4961).
-[^222]: Abrogé par le ch. I de l’O du 12 nov. 2003, avec effet au 14 déc. 2003 (RO 2003 4289).
-[^223]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 1083).
-[^224]: Nouvelle expression selon le ch. I 5 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959). Il a été tenu compte de cette mod. dans tous le texte.
-[^225]: Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5991).
-[^226]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
-[^227]: Erratum du 15 mai 2018 (RO 2018 1861).
-[^228]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
-[^229]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
-[^230]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3169).
-[^231]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3169).
-[^232]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
-[^233]: Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
+[^218]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 1083).
+[^219]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 1083).
+[^220]: Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5991).
+[^221]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
+[^222]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
+[^223]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 4961).
+[^224]: Abrogé par le ch. I de l’O du 12 nov. 2003, avec effet au 14 déc. 2003 (RO 2003 4289).
+[^225]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 1083).
+[^226]: Nouvelle expression selon le ch. I 5 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959). Il a été tenu compte de cette mod. dans tous le texte.
+[^227]: Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5991).
+[^228]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
+[^229]: Erratum du 15 mai 2018 (RO 2018 1861).
+[^230]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
+[^231]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003 (RO 2003 4289).
+[^232]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3169).
+[^233]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3169).
 [^234]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
-[^235]: Introduite par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3169).
-[^236]: RS 741.21
+[^235]: Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
+[^236]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
 [^237]: Introduite par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3169).
-[^238]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
-[^239]: Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
-[^240]: Abrogé par le ch. I de l’O du 19 sept. 2014, avec effet au 1er nov. 2014 (RO 2014 3169).
-[^241]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3169).
-[^242]: Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5991).
+[^238]: RS 741.21
+[^239]: Introduite par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3169).
+[^240]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
+[^241]: Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
+[^242]: Abrogé par le ch. I de l’O du 19 sept. 2014, avec effet au 1er nov. 2014 (RO 2014 3169).
 [^243]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3169).
-[^244]: RS 704
-[^245]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
-[^246]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
-[^247]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
-[^248]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
-[^249]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
-[^250]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
-[^251]: Anciennement avant l’art. 44. Introduit par le ch. I de l’O du 4 nov. 2009 (RO 2009 5991). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
-[^252]: Anciennement art. 44. Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
-[^253]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
-[^254]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
-[^255]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 4961).
+[^244]: Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5991).
+[^245]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3169).
+[^246]: RS 704
+[^247]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
+[^248]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
+[^249]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
+[^250]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
+[^251]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
+[^252]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
+[^253]: Anciennement avant l’art. 44. Introduit par le ch. I de l’O du 4 nov. 2009 (RO 2009 5991). Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
+[^254]: Anciennement art. 44. Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5991).
+[^255]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
 [^256]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
-[^257]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
-[^258]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
-[^259]: Abrogée par le ch. I de l’O du 18 nov. 2015, avec effet au 1er juil. 2016 (RO 2015 4961).
-[^260]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
-[^261]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
-[^262]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
-[^263]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 4961).
-[^264]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
-[^265]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
+[^257]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 4961).
+[^258]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
+[^259]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
+[^260]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
+[^261]: Abrogée par le ch. I de l’O du 18 nov. 2015, avec effet au 1er juil. 2016 (RO 2015 4961).
+[^262]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
+[^263]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
+[^264]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
+[^265]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 4961).
 [^266]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
 [^267]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
-[^268]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
-[^269]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
-[^270]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
-[^271]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
-[^272]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 1083).
-[^273]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
-[^274]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
-[^275]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
-[^276]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
+[^268]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
+[^269]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
+[^270]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
+[^271]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
+[^272]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
+[^273]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
+[^274]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 1083).
+[^275]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
+[^276]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
 [^277]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
-[^278]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
-[^279]: Abrogés par le ch. I de l’O du 16 nov. 2011, avec effet au 1er juil. 2012 (RO 2011 6233).
-[^280]: Abrogé par le ch. I 5 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer 2), avec effet au 1er janv. 2010 (RO 2009 5959).
-[^281]: Introduits par le ch. I de l’O du 25 nov. 1998 (RO 1999 1083). Abrogés par le ch. I 5 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer 2), avec effet au 1er janv. 2010 (RO 2009 5959).
-[^282]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 1083).
-[^283]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
-[^284]: [RS 7 122]
-[^285]: [RS 7 43]
-[^286]: [RS 7 84]
-[^287]: [RS 7 89]
-[^288]: [RS 7 42]
-[^289]: Abrogé par le ch. I de l’O du 18 nov. 2015, avec effet au 1er juil. 2016 (RO 2015 4961).
-[^290]: Introduit par le ch. I de l’O du 25 nov. 1998 (RO 1999 1083). Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
-[^291]: Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
-[^292]: Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
+[^278]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
+[^279]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
+[^280]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
+[^281]: Abrogés par le ch. I de l’O du 16 nov. 2011, avec effet au 1er juil. 2012 (RO 2011 6233).
+[^282]: Abrogé par le ch. I 5 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer 2), avec effet au 1er janv. 2010 (RO 2009 5959).
+[^283]: Introduits par le ch. I de l’O du 25 nov. 1998 (RO 1999 1083). Abrogés par le ch. I 5 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer 2), avec effet au 1er janv. 2010 (RO 2009 5959).
+[^284]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 1083).
+[^285]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 181).
+[^286]: [RS 7 122]
+[^287]: [RS 7 43]
+[^288]: [RS 7 84]
+[^289]: [RS 7 89]
+[^290]: [RS 7 42]
+[^291]: Abrogé par le ch. I de l’O du 18 nov. 2015, avec effet au 1er juil. 2016 (RO 2015 4961).
+[^292]: Introduit par le ch. I de l’O du 25 nov. 1998 (RO 1999 1083). Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
 [^293]: Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
-[^294]: Cf. note relative à l’art. 5j, al. 1.
+[^294]: Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
 [^295]: Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
-[^296]: Abrogé par le ch. I de l’O du 18 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4961).
-[^297]: Introduit par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3169).
-[^298]: RS 742.142.1
-[^299]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis 1er janv. 2016 pour l’al. 3 et le 1er juil. 2016 pour les al. 1 et 2 (RO 2015 4961).
-[^300]: Erratum du 18 oct. 2016 (RO 2016 3537).
-[^301]: Abrogé par le ch. I de l’O du 1er mai 2024, avec effet au 1er juil. 2024 (RO 2024 201).
-[^302]: Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
-[^303]: Abrogés par le ch. I de l’O du 10 avr. 2024, avec effet au 1er juil. 2024 (RO 2024 181).
-[^304]: Introduit par le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
-[^305]: Introduit par le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
+[^296]: Cf. note relative à l’art. 5j, al. 1.
+[^297]: Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
+[^298]: Abrogé par le ch. I de l’O du 18 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4961).
+[^299]: Introduit par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3169).
+[^300]: RS 742.142.1
+[^301]: Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis 1er janv. 2016 pour l’al. 3 et le 1er juil. 2016 pour les al. 1 et 2 (RO 2015 4961).
+[^302]: Erratum du 18 oct. 2016 (RO 2016 3537).
+[^303]: Abrogé par le ch. I de l’O du 1er mai 2024, avec effet au 1er juil. 2024 (RO 2024 201).
+[^304]: Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
+[^305]: Abrogés par le ch. I de l’O du 10 avr. 2024, avec effet au 1er juil. 2024 (RO 2024 181).
+[^306]: Introduit par le ch. I de l’O du 12 juin 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 2859).
+[^307]: Introduit par le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 201).
