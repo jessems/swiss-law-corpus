@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 22 juin 2006 sur l'autorisation simplifiée de médicaments et l'autorisation de médicaments fondée sur une déclaration (OASMéd)"
 short: "OASMéd"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2006-558-20240701-fr-xml-3.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2006-558-20260701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>de l’Institut suisse des produits thérapeutiques<br>sur l’aut
 
 (OASMéd)[^1]
 
-du 22 juin 2006 (État le 1<sup>er</sup> juillet 2024)
+du 22 juin 2006 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 
@@ -679,4 +679,4 @@ Annexe 3
 [^86]: Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
 [^87]: [RO 2001 3469]
 [^88]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/210 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi
-[^89]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/210 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi
+[^89]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/180 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
