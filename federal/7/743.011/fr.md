@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/14"
 title: "Ordonnance du 21 décembre 2006 sur les installations à câbles transportant des personnes (Ordonnance sur les installations à câbles, OICa)"
 short: "OICa"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2007-14-20250601-fr-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-14-20260701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les installations à câbles transportant des personnes
 
 (Ordonnance sur les installations à câbles, OICa)
 
-du 21 décembre 2006 (État le 1<sup>er</sup> juin 2025)
+du 21 décembre 2006 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -192,25 +192,27 @@ En même temps que la demande d’approbation des plans, il y a lieu de soumettr
 
 <sup>3</sup> L’OFT peut renoncer à certains documents si ceux-ci ne sont pas indispensables en raison du type de l’installation ou des circonstances du cas particulier.
 
+<sup>3bis</sup> Pour les projets situés hors de la zone à bâtir, la demande doit notamment comprendre des plans qui indiquent la délimitation des bâtiments nouveaux ou supprimés conformément à l’art. 25*a*, al. 1, de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire (OAT)[^49], ainsi que des surfaces imperméabilisées nouvelles ou supprimées conformément à l’art. 25*a*, al. 2, OAT.[^50]
+
 <sup>4</sup> Lorsqu’il s’agit de procédures simplifiées, l’OFT fixe au cas par cas les documents à présenter.
 
-<sup>5</sup> Si les documents sont incomplets ou lacunaires, l’OFT accorde au requérant la possibilité de les compléter.[^49]
+<sup>5</sup> Si les documents sont incomplets ou lacunaires, l’OFT accorde au requérant la possibilité de les compléter.[^51]
 
-###### Art. 12 Analyse de sécurité et rapport de sécurité[^50]
+###### Art. 12 Analyse de sécurité et rapport de sécurité[^52]
 
-<sup>1</sup> L’analyse de sécurité et le rapport de sécurité sont régis par les dispositions de l’art. 8 du règlement UE relatif aux installations à câbles[^51].[^52]
+<sup>1</sup> L’analyse de sécurité et le rapport de sécurité sont régis par les dispositions de l’art. 8 du règlement UE relatif aux installations à câbles[^53].[^54]
 
 <sup>2</sup> Le rapport de sécurité indique les mesures envisagées pour faire face aux risques et garantir que l’installation prévue répondra aux prescriptions et que le dossier de sécurité (art. 26) pourra être présenté.
 
-<sup>3</sup> Il doit contenir une liste de tous les composants de sécurité[^53], de tous les sous-systèmes compris dans l’installation et de tous les éléments de l’infrastructure de l’installation importants pour la sécurité.[^54]
+<sup>3</sup> Il doit contenir une liste de tous les composants de sécurité[^55], de tous les sous-systèmes compris dans l’installation et de tous les éléments de l’infrastructure de l’installation importants pour la sécurité.[^56]
 
-###### Art. 13[^55] Piquetage
+###### Art. 13[^57] Piquetage
 
 <sup>1</sup>
 
 Les prescriptions suivantes s’appliquent au piquetage:
 
-- a. les surfaces utilisées pour les mesures de compensation conformément à l’art. 18 de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^56] doivent être signalées;
+- a. les surfaces utilisées pour les mesures de compensation conformément à l’art. 18 de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^58] doivent être signalées;
 - b. les bords extérieurs des bâtiments et des ouvrages d’art appartenant à l’installation doivent être signalés par des profils; en dehors des zones d’habitation, les pylônes sont signalés uniquement par un piquetage de leur emplacement et des points d’angle de leurs fondations.
 
 <sup>2</sup> En dehors des zones d’habitation, l’OFT peut exiger que la hauteur des pylônes soit signalée.
@@ -244,13 +246,13 @@ L’OFT peut subordonner l’approbation des plans à la condition que cinq ans,
 
 ###### Art. 18 Début de la construction
 
-<sup>1</sup> …[^57]
+<sup>1</sup> …[^59]
 
 <sup>2</sup>
 
-Par l’approbation des plans, l’OFT peut autoriser que la construction de l’installation ou de parties de celle-ci commence immédiatement:[^58]
+Par l’approbation des plans, l’OFT peut autoriser que la construction de l’installation ou de parties de celle-ci commence immédiatement:[^60]
 
-- a.[^59] s’il n’y pas d’oppositions en souffrance;
+- a.[^61] s’il n’y pas d’oppositions en souffrance;
 - b. si le canton concerné et les services spécialisés de la Confédération n’ont pas formulé d’objections, et
 - c. si le début de la construction ne provoque pas de modifications irréversibles.
 
@@ -260,7 +262,7 @@ Le requérant peut demander que l’OFT se prononce au préalable sur des aspect
 
 ## Section 2 Concession
 
-###### Art. 19a[^60] Conditions d’octroi
+###### Art. 19a[^62] Conditions d’octroi
 
 <sup>1</sup> Une concession peut être octroyée uniquement si l’entreprise remplit les conditions de concession.
 
@@ -286,7 +288,7 @@ En vue de l’évaluation de l’offre, il doit fournir, afin de prouver:
 
 <sup>4</sup> Il doit garantir le respect des dispositions légales.
 
-###### Art. 20[^61] Demande
+###### Art. 20[^63] Demande
 
 <sup>1</sup> Le requérant présente à l’OFT la demande de concession en même temps que la demande d’approbation des plans.
 
@@ -305,11 +307,11 @@ Les documents suivants doivent être joints à la demande relative au premier oc
 
 <sup>5</sup> Les dispositions de l’art. 11, al. 3 et 5, s’appliquent par analogie.
 
-###### Art. 20a[^62] Consultation
+###### Art. 20a[^64] Consultation
 
 La consultation des cantons et des milieux intéressés a lieu dans le cadre de la procédure d’approbation des plans.
 
-###### Art. 20b[^63] Durée
+###### Art. 20b[^65] Durée
 
 <sup>1</sup> La concession est octroyée ou renouvelée pour une durée de 40 ans.
 
@@ -320,7 +322,7 @@ Elle peut être octroyée ou renouvelée pour une durée plus courte si des moti
 - a. si le requérant en fait la demande;
 - b. s’il est prévisible que les conditions de concession seront remplies pour une durée inférieure à 40 ans.
 
-###### Art. 21[^64] Renouvellement
+###### Art. 21[^66] Renouvellement
 
 <sup>1</sup> La demande de renouvellement de la concession doit être présentée à l’OFT au plus tard trois mois avant la date d’expiration de celle-ci.
 
@@ -340,13 +342,13 @@ Elle peut être octroyée ou renouvelée pour une durée plus courte si des moti
 
 <sup>3</sup> L’augmentation de la capacité horaire de transport de moins de 30 % et de moins de 300 personnes ne requiert aucune modification de la concession.
 
-<sup>4</sup> Durant un an au plus, la prestation de transport peut être effectuée intégralement ou en partie à l’aide d’un autre moyen de transport que celui qui est prévu dans la concession sans que celle-ci doive être modifiée. Sur demande, l’OFT peut prolonger cette durée.[^65]
+<sup>4</sup> Durant un an au plus, la prestation de transport peut être effectuée intégralement ou en partie à l’aide d’un autre moyen de transport que celui qui est prévu dans la concession sans que celle-ci doive être modifiée. Sur demande, l’OFT peut prolonger cette durée.[^67]
 
 ###### Art. 23 Transfert
 
 Moyennant l’approbation de l’ancien titulaire, l’OFT peut, sur demande, transférer la concession à une autre personne si celle-ci remplit les conditions fixées pour l’octroi de la concession.
 
-###### Art. 23a[^66] Contrat d’exploitation
+###### Art. 23a[^68] Contrat d’exploitation
 
 <sup>1</sup> Le concessionnaire peut transférer certains droits et obligations, en particulier l’exécution des courses, à un tiers moyennant un contrat d’exploitation.
 
@@ -356,7 +358,7 @@ Moyennant l’approbation de l’ancien titulaire, l’OFT peut, sur demande, tr
 
 <sup>4</sup> À la demande de l’OFT, les contrats d’exploitation doivent lui être présentés pour information.
 
-###### Art. 24[^67] Fin de la concession
+###### Art. 24[^69] Fin de la concession
 
 <sup>1</sup> Sur demande du concessionnaire, la concession peut être annulée. Les obligations de transporter, d’établir des horaires et d’exploiter demeurent jusqu’à l’annulation de la concession.
 
@@ -372,13 +374,13 @@ La concession expire:
 - d. en cas de révocation;
 - e. trois ans après l’expiration de l’autorisation d’exploiter.
 
-###### Art. 25[^68] Consultation des cantons
+###### Art. 25[^70] Consultation des cantons
 
 <sup>1</sup> Les cantons concernés doivent être consultés avant le renouvellement, la modification, le transfert ainsi que le retrait ou la révocation de la concession.
 
 <sup>2</sup> La consultation des communes relève de la compétence des cantons.
 
-###### Art. 25a[^69] Désignation officielle
+###### Art. 25a[^71] Désignation officielle
 
 <sup>1</sup> L’OFT fixe la désignation officielle de l’entreprise et ses initiales en accord avec celle-ci.
 
@@ -397,14 +399,14 @@ La concession expire:
 À cet effet, il doit:
 
 - a. fournir les attestations de conformité nécessaires (art. 28) et les rapports d’experts (art. 29);
-- b.[^70] prouver que l’installation a été construite, transformée ou modifiée conformément aux prescriptions (art. 30);
+- b.[^72] prouver que l’installation a été construite, transformée ou modifiée conformément aux prescriptions (art. 30);
 - c. présenter en plus les documents mentionnés à l’annexe 3.
 
 ###### Art. 27 Contrôles par des organismes indépendants
 
 Un organisme indépendant doit contrôler si les éléments de construction importants pour la sécurité sont conformes aux exigences essentielles. Cet organisme délivre une attestation de conformité ou un rapport d’expert.
 
-###### Art. 28[^71] Attestation de conformité
+###### Art. 28[^73] Attestation de conformité
 
 <sup>1</sup>
 
@@ -422,7 +424,7 @@ L’attestation de conformité pour un sous-système doit être accompagnée de 
 - c. une liste des caractéristiques qui déterminent le domaine d’utilisation du sous-système;
 - d. les prescriptions d’exploitation et de maintenance ou les prescriptions pour leur élaboration.
 
-<sup>3</sup> Au besoin, l’autorité qui délivre l’autorisation peut exiger d’autres documents au sens de l’art. 11, par. 2, et de l’annexe VIII du règlement UE relatif aux installations à câbles[^72].
+<sup>3</sup> Au besoin, l’autorité qui délivre l’autorisation peut exiger d’autres documents au sens de l’art. 11, par. 2, et de l’annexe VIII du règlement UE relatif aux installations à câbles[^74].
 
 <sup>4</sup> Les documents doivent être rédigés dans une langue officielle de la Confédération ou en anglais.
 
@@ -436,16 +438,16 @@ Les rapports d’experts sont nécessaires au moins pour contrôler:
 - b. les interfaces entre les sous-systèmes, ainsi qu’entre les sous-systèmes et l’infrastructure;
 - c. les preuves de la sécurité structurale, de la résistance à la fatigue et de l’aptitude au service des éléments de construction de l’infrastructure importants pour la sécurité.
 
-<sup>2</sup> Lors de l’établissement des rapports d’experts visés à l’al. 1, let. a, il y a lieu de tenir compte des conclusions tirées des expertises relatives aux influences environnementales.[^73]
+<sup>2</sup> Lors de l’établissement des rapports d’experts visés à l’al. 1, let. a, il y a lieu de tenir compte des conclusions tirées des expertises relatives aux influences environnementales.[^75]
 
 <sup>3</sup>
 
 Lors de transformations et de modifications, les rapports d’experts sont requis uniquement:
 
 - a. pour la partie transformée ou modifiée de l’installation;
-- b. dans la mesure où la transformation ou la modification peut avoir des répercussions sur le reste de l’installation ou sur son exploitation.[^74]
+- b. dans la mesure où la transformation ou la modification peut avoir des répercussions sur le reste de l’installation ou sur son exploitation.[^76]
 
-###### Art. 30[^75] Preuve de l’exécution conforme aux prescriptions et de l’aptitude à l’exploitation
+###### Art. 30[^77] Preuve de l’exécution conforme aux prescriptions et de l’aptitude à l’exploitation
 
 <sup>1</sup>
 
@@ -458,12 +460,12 @@ Le requérant doit prouver et présenter à cet effet à l’autorité qui déli
 
 <sup>3</sup>
 
-Il doit présenter à l’autorité qui délivre l’autorisation les déclarations des fabricants visées à l’art. 19 et l’annexe IX du règlement UE relatif aux installations à câbles[^76] qui attestent que les éléments suivants ont été exécutés conformément aux exigences essentielles énoncées à l’annexe II du règlement UE relatif aux installations à câbles:
+Il doit présenter à l’autorité qui délivre l’autorisation les déclarations des fabricants visées à l’art. 19 et l’annexe IX du règlement UE relatif aux installations à câbles[^78] qui attestent que les éléments suivants ont été exécutés conformément aux exigences essentielles énoncées à l’annexe II du règlement UE relatif aux installations à câbles:
 
 - a. les composants de sécurité;
-- b. les sous-systèmes visés à l’annexe I du règlement UE relatif aux installations à câbles.[^77]
+- b. les sous-systèmes visés à l’annexe I du règlement UE relatif aux installations à câbles.[^79]
 
-###### Art. 31[^78]
+###### Art. 31[^80]
 
 ###### Art. 32 Modifications de projet avant l’octroi de l’autorisation d’exploiter
 
@@ -483,17 +485,17 @@ Elle contrôle par sondage en fonction des risques:
 - b. si les éléments de construction importants pour la sécurité et les sous-systèmes sont utilisés conformément à leur destination;
 - c. si l’installation, telle qu’elle a été exécutée, est conforme aux exigences essentielles.
 
-###### Art. 34 Transport de personnes avant l’octroi de l’autorisation d’exploiter[^79]
+###### Art. 34 Transport de personnes avant l’octroi de l’autorisation d’exploiter[^81]
 
 Avant l’octroi de l’autorisation d’exploiter, seules peuvent être transportées les personnes qui participent à la construction ou aux essais. Il faut pour cela l’autorisation des constructeurs.
 
 ###### Art. 35 Annonce de la mise en exploitation
 
-<sup>1</sup> Avant l’octroi de l’autorisation d’exploiter, la date de la mise en exploitation ne peut être communiquée au public que s’il est signalé que l’autorisation d’exploiter n’a pas encore été délivrée.[^80]
+<sup>1</sup> Avant l’octroi de l’autorisation d’exploiter, la date de la mise en exploitation ne peut être communiquée au public que s’il est signalé que l’autorisation d’exploiter n’a pas encore été délivrée.[^82]
 
 <sup>2</sup> L’annonce ne lie pas l’autorité qui délivre l’autorisation.
 
-###### Art. 35a[^81] Octroi de l’autorisation d’exploiter
+###### Art. 35a[^83] Octroi de l’autorisation d’exploiter
 
 <sup>1</sup> Les autorisations d’exploiter sont octroyées sur demande.
 
@@ -501,15 +503,15 @@ Avant l’octroi de l’autorisation d’exploiter, seules peuvent être transpo
 
 <sup>3</sup> Les autorisations d’exploiter octroyées par les cantons peuvent être de durée indéterminée.
 
-###### Art. 36[^82] Transformations et modifications après l’octroi de l’autorisation d’exploiter
+###### Art. 36[^84] Transformations et modifications après l’octroi de l’autorisation d’exploiter
 
-<sup>1</sup> Si l’entreprise de transport à câbles envisage de modifier l’installation à câbles ou son exploitation, elle doit présenter au préalable une demande à l’autorité qui délivre l’autorisation; sont exceptées les modifications définies à l’art. 36*a*.[^83]
+<sup>1</sup> Si l’entreprise de transport à câbles envisage de modifier l’installation à câbles ou son exploitation, elle doit présenter au préalable une demande à l’autorité qui délivre l’autorisation; sont exceptées les modifications définies à l’art. 36*a*.[^85]
 
 <sup>2</sup> L’autorité qui délivre l’autorisation informe le requérant des procédures à exécuter et des documents à présenter.
 
-<sup>3</sup> Une approbation des plans ou une autorisation d’exploiter nouvelle ou renouvelée est nécessaire lorsque les modifications de l’installation à câbles ou de son exploitation ne sont pas couvertes par l’approbation des plans ou l’autorisation d’exploiter existantes.[^84]
+<sup>3</sup> Une approbation des plans ou une autorisation d’exploiter nouvelle ou renouvelée est nécessaire lorsque les modifications de l’installation à câbles ou de son exploitation ne sont pas couvertes par l’approbation des plans ou l’autorisation d’exploiter existantes.[^86]
 
-###### Art. 36a[^85] Modifications non soumises à approbation ou à autorisation
+###### Art. 36a[^87] Modifications non soumises à approbation ou à autorisation
 
 <sup>1</sup> Les modifications de l’installation à câbles ou de son exploitation ne sont pas soumises à approbation ou à autorisation lorsqu’elles satisfont aux conditions énumérées à l’art. 15*a*, al. 1, LICa et qu’elles ne sont pas essentielles.
 
@@ -529,11 +531,11 @@ Une modification technique n’est pas essentielle si elle n’a d’effet ni su
 
 <sup>1</sup> Lorsqu’un élément de construction important pour la sécurité est remplacé par un élément du même type, l’exploitant doit prouver que l’élément de construction a été exécuté conformément aux prescriptions.
 
-<sup>2</sup> Est considérée comme preuve une déclaration de conformité du constructeur pour cet élément et, si nécessaire, une attestation de conformité ou un rapport d’expert valables ainsi que les documents qui prouvent de manière vérifiable qu’il s’agit d’un élément du même type.[^86]
+<sup>2</sup> Est considérée comme preuve une déclaration de conformité du constructeur pour cet élément et, si nécessaire, une attestation de conformité ou un rapport d’expert valables ainsi que les documents qui prouvent de manière vérifiable qu’il s’agit d’un élément du même type.[^88]
 
-###### Art. 38[^87]
+###### Art. 38[^89]
 
-###### Art. 39[^88] Transfert de l’autorisation d’exploiter
+###### Art. 39[^90] Transfert de l’autorisation d’exploiter
 
 <sup>1</sup> L’autorité qui délivre l’autorisation peut transférer l’autorisation d’exploiter à une autre personne. Celle-ci doit en faire la demande.
 
@@ -549,7 +551,7 @@ Dans sa demande, le requérant doit aussi:
 
 <sup>4</sup> Le titulaire de l’autorisation n’est pas habilité à confier l’exploitation à un tiers.
 
-###### Art. 40 Fin de l’autorisation[^89]
+###### Art. 40 Fin de l’autorisation[^91]
 
 <sup>1</sup> L’autorisation d’exploiter peut être annulée sur demande de son détenteur.
 
@@ -562,19 +564,19 @@ Elle expire:
 - a. à son terme;
 - b. en cas d’annulation;
 - c. en cas de révocation;
-- d. trois ans après la cessation de l’exploitation régulière et professionnelle.[^90]
+- d. trois ans après la cessation de l’exploitation régulière et professionnelle.[^92]
 
 ## Section 2 Organisation de l’exploitation
 
-###### Art. 41[^91] Exigences générales
+###### Art. 41[^93] Exigences générales
 
 <sup>1</sup> L’entreprise de transport à câbles est responsable des aspects importants pour la sécurité de l’exploitation et de la maintenance de l’installation à câbles.
 
 <sup>2</sup> L’organisation de l’exploitation et de la maintenance (organisation d’exploitation) de l’installation à câbles doit être adaptée à la dimension, aux particularités techniques et aux risques inhérents au site de l’installation, et garantir l’accomplissement irréprochable des tâches.
 
-###### Art. 42 et 43[^92]
+###### Art. 42 et 43[^94]
 
-###### Art. 44[^93] Organisation de l’évacuation
+###### Art. 44[^95] Organisation de l’évacuation
 
 <sup>1</sup> L’entreprise de transport à câbles doit prouver que, dans toutes les conditions d’exploitation admissibles, une évacuation peut être effectuée à tout moment, en toute sécurité et à temps.
 
@@ -590,9 +592,9 @@ Elle expire:
 
 <sup>3</sup> L’effectif du personnel doit être suffisant pour garantir la sécurité de l’exploitation et une maintenance conforme aux prescriptions.
 
-<sup>4</sup> …[^94]
+<sup>4</sup> …[^96]
 
-###### Art. 46[^95] Direction technique
+###### Art. 46[^97] Direction technique
 
 <sup>1</sup> Le chef technique doit posséder les connaissances et l’expérience de l’exploitation nécessaires à l’utilisation et à la maintenance des constructions, des installations et des véhicules.
 
@@ -608,7 +610,7 @@ Elle expire:
 
 <sup>7</sup> En cas de pannes ou d’accidents, le chef technique ou son suppléant prend les mesures nécessaires.
 
-###### Art. 46a[^96] Chefs techniques
+###### Art. 46a[^98] Chefs techniques
 
 <sup>1</sup>
 
@@ -617,9 +619,9 @@ Les chefs techniques des installations à câbles au bénéfice d’une concessi
 - a. être titulaires d’un brevet fédéral de spécialiste en installations de transport à câbles, et
 - b. disposer de plus de deux ans d’expérience dans l’exploitation des installations à câbles.
 
-<sup>2</sup> Le Secrétariat d’État à la formation, à la recherche et à l’innovation peut reconnaître l’équivalence de certificats de formation acquis à l’étranger[^97].
+<sup>2</sup> Le Secrétariat d’État à la formation, à la recherche et à l’innovation peut reconnaître l’équivalence de certificats de formation acquis à l’étranger[^99].
 
-###### Art. 46b[^98] Suppléants des chefs techniques
+###### Art. 46b[^100] Suppléants des chefs techniques
 
 Les suppléants des chefs techniques des installations à câbles au bénéfice d’une concession fédérale doivent:
 
@@ -627,17 +629,17 @@ Les suppléants des chefs techniques des installations à câbles au bénéfice 
 - b. avoir terminé avec succès une formation initiale dans le domaine de l’industrie des métaux, des machines ou de l’électricité ou avoir obtenu le titre d’ingénieur de niveau *bachelor* dans une discipline technique et, dans les deux cas, disposer de deux ans d’expérience dans l’exploitation des installations à câbles, ou
 - c. disposer de quatre ans d’expérience dans l’exploitation des installations à câbles.
 
-###### Art. 46c[^99] Chefs techniques d’installations à câbles soumises à autorisation cantonale
+###### Art. 46c[^101] Chefs techniques d’installations à câbles soumises à autorisation cantonale
 
 Les cantons édictent, à l’intention des installations à câbles soumises au régime de l’autorisation cantonale de construire et d’exploiter, des prescriptions sur la formation et l’expérience dans l’exploitation requises pour les chefs techniques et leurs suppléants. Ils consultent préalablement l’organe de contrôle technique du CITT et l’association Remontées Mécaniques Suisses.
 
-###### Art. 47[^100] Obligations des entreprises de transport à câbles
+###### Art. 47[^102] Obligations des entreprises de transport à câbles
 
 <sup>1</sup> L’entreprise de transport à câbles nomme un chef technique et au moins un suppléant, et annonce ces personnes aux autorités de surveillance compétentes.
 
 <sup>2</sup> Elle veille à ce que les chefs techniques et leurs suppléants possèdent durablement les connaissances requises dans leur domaine d’activité; elle veille notamment à ce qu’ils restent informés des règles de l’art ainsi que des prescriptions et normes applicables.
 
-###### Art. 47a[^101] Interdiction d’exercer l’activité
+###### Art. 47a[^103] Interdiction d’exercer l’activité
 
 L’autorité de surveillance interdit, pour une durée indéterminée, d’exercer l’activité de chef technique à une personne:
 
@@ -645,7 +647,7 @@ L’autorité de surveillance interdit, pour une durée indéterminée, d’exer
 - b. qui souffre d’une dépendance qui exclut l’aptitude à exercer une activité déterminante pour la sécurité;
 - c. dont le comportement ne garantit pas qu’elle respectera les prescriptions lors de l’exercice d’une activité déterminante pour la sécurité.
 
-## Section 3a[^102] Capacité d’assurer le service
+## Section 3a[^104] Capacité d’assurer le service
 
 ###### Art. 47b Autocontrôle et déclaration en cas de capacité réduite
 
@@ -669,7 +671,7 @@ L’incapacité d’assurer le service due à l’alcool (état d’ébriété) 
 - a. un taux d’alcool dans le sang de 0,50 pour mille ou plus, ou
 - b. une quantité d’alcool dans l’organisme entraînant un taux d’alcool dans le sang de 0,50 pour mille ou plus.
 
-<sup>2</sup> Un taux d’alcool dans le sang de 0,80 pour mille ou plus est considéré comme caractérisé au sens de l’art. 87, al. 1, de la loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)[^103].
+<sup>2</sup> Un taux d’alcool dans le sang de 0,80 pour mille ou plus est considéré comme caractérisé au sens de l’art. 87, al. 1, de la loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)[^105].
 
 <sup>3</sup>
 
@@ -683,7 +685,7 @@ L’incapacité d’assurer le service due à des stupéfiants est considérée 
 - f. MDEA (méthylènedioxyéthylamphétamine) 15 µg/L
 - g. MDMA (méthylènedioxyméthylamphétamine) 15 µg/L
 
-<sup>4</sup> L’OFT édicte une directive sur la détection d’alcool et d’autres substances dimi-nuant la capacité d’assurer le service.[^104]
+<sup>4</sup> L’OFT édicte une directive sur la détection d’alcool et d’autres substances dimi-nuant la capacité d’assurer le service.[^106]
 
 <sup>5</sup> Pour les personnes qui peuvent prouver qu’elles consomment une ou plusieurs substances énumérées à l’al. 3 sur ordonnance médicale, l’incapacité d’assurer le service n’est pas considérée comme avérée par la seule détection de ces substances.
 
@@ -691,7 +693,7 @@ L’incapacité d’assurer le service due à des stupéfiants est considérée 
 
 ###### Art. 47e Service compétent pour le contrôle
 
-<sup>1</sup> Les services visés à l’art. 18*a*LICa en relation avec l’art. 84 LCdF[^105] sont compétents pour contrôler la capacité d’assurer le service.
+<sup>1</sup> Les services visés à l’art. 18*a*LICa en relation avec l’art. 84 LCdF[^107] sont compétents pour contrôler la capacité d’assurer le service.
 
 <sup>2</sup>
 
@@ -700,13 +702,13 @@ Les collaborateurs de ces services doivent remplir les conditions suivantes:
 - a. ils doivent avoir été formés pour cette activité;
 - b. ils doivent faire partie de la même entreprise de transport à câbles que la personne à contrôler;
 - c. au moins l’un d’entre eux doit être joignable durant les heures d’exploitation;
-- d. ils ne doivent pas faire l’objet de motifs de récusation au sens de l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^106].
+- d. ils ne doivent pas faire l’objet de motifs de récusation au sens de l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^108].
 
 <sup>3</sup> Les collaborateurs de ces services doivent pouvoir attester des compétences qui leur sont attribuées.
 
 ###### Art. 47f Dispositions complémentaires
 
-Pour le contrôle de la capacité d’assurer le service, sont applicables par analogie, en sus des art. 47*b* à 47*e*, les art. 17 à 25 de l’ordonnance du 4 novembre 2009 sur les activités déterminantes pour la sécurité dans le domaine ferroviaire[^107].
+Pour le contrôle de la capacité d’assurer le service, sont applicables par analogie, en sus des art. 47*b* à 47*e*, les art. 17 à 25 de l’ordonnance du 4 novembre 2009 sur les activités déterminantes pour la sécurité dans le domaine ferroviaire[^109].
 
 ## Section 4 Exploitation et maintenance
 
@@ -716,22 +718,22 @@ Pour le contrôle de la capacité d’assurer le service, sont applicables par a
 
 L’installation ne peut être exploitée que:
 
-- a.[^108] si le chef technique ou un suppléant est joignable à tout moment et s’il est garanti qu’il peut se rendre sur le site de l’installation en une heure;
-- b.[^109] si le personnel chargé de l’exploitation des installations et des véhicules ainsi que de l’accueil des voyageurs est à pied d’œuvre, et
+- a.[^110] si le chef technique ou un suppléant est joignable à tout moment et s’il est garanti qu’il peut se rendre sur le site de l’installation en une heure;
+- b.[^111] si le personnel chargé de l’exploitation des installations et des véhicules ainsi que de l’accueil des voyageurs est à pied d’œuvre, et
 - c. si les conditions météorologiques le permettent.
 
 <sup>2</sup> Lorsque la sécurité n’est plus garantie, l’exploitation doit être interrompue.
 
-<sup>3</sup> Les personnes qui, du fait de leur état ou de leur comportement, pourraient mettre en danger l’exploitation ou d’autres personnes ne doivent pas être transportées.[^110]
+<sup>3</sup> Les personnes qui, du fait de leur état ou de leur comportement, pourraient mettre en danger l’exploitation ou d’autres personnes ne doivent pas être transportées.[^112]
 
-###### Art. 49[^111] Transport de marchandises dangereuses
+###### Art. 49[^113] Transport de marchandises dangereuses
 
 Le transport des marchandises dangereuses est régi par les dispositions:
 
-- a. de l’ordonnance du 31 octobre 2012 sur les contenants de marchandises dangereuses[^112], et
-- b. de l’ordonnance du 31 octobre 2012 sur le transport de marchandises dangereuses par chemin de fer et par installation à câbles[^113].
+- a. de l’ordonnance du 31 octobre 2012 sur les contenants de marchandises dangereuses[^114], et
+- b. de l’ordonnance du 31 octobre 2012 sur le transport de marchandises dangereuses par chemin de fer et par installation à câbles[^115].
 
-###### Art. 50[^114] Obligation d’enregistrement
+###### Art. 50[^116] Obligation d’enregistrement
 
 L’entreprise de transport à câbles tient une documentation sur:
 
@@ -740,7 +742,7 @@ L’entreprise de transport à câbles tient une documentation sur:
 - c. les modifications visées à l’art. 36*a*;
 - d. les modifications de responsabilités visées à l’art. 47, al. 1.
 
-###### Art. 51[^115] Principes de maintenance
+###### Art. 51[^117] Principes de maintenance
 
 <sup>1</sup> L’installation à câbles doit être maintenue en état de sorte que sa sécurité et celle de ses éléments soit garantie en tout temps.
 
@@ -751,7 +753,7 @@ La maintenance doit être planifiée et organisée de sorte que:
 - a. les prescriptions légales et celles de l’entreprise soient respectées;
 - b. les responsables soient constamment au courant de l’état des constructions, des installations et des véhicules.
 
-###### Art. 52[^116] Planification de la maintenance et des travaux de réfection
+###### Art. 52[^118] Planification de la maintenance et des travaux de réfection
 
 <sup>1</sup> L’entreprise de transport à câbles planifie la maintenance et les travaux de réfection de l’installation de sorte que la sécurité de l’installation et de ses éléments soit garantie pendant la durée d’utilisation prévue.
 
@@ -761,7 +763,7 @@ La maintenance doit être planifiée et organisée de sorte que:
 
 <sup>4</sup> Les résultats de la planification doivent être pris en compte dans les prescriptions d’exploitation et de maintenance.
 
-###### Art. 52a[^117] Prescriptions d’exploitation et de maintenance
+###### Art. 52a[^119] Prescriptions d’exploitation et de maintenance
 
 <sup>1</sup> Les entreprises de transport à câbles édictent les prescriptions d’exploitation et de maintenance en tenant compte du concept d’exploitation.
 
@@ -774,7 +776,7 @@ Les prescriptions d’exploitation et de maintenance:
 - c. décrivent le fonctionnement de l’installation et de ses éléments;
 - d. comprennent des instructions sur l’utilisation et la maintenance correctes de l’installation, y compris les procédés et les consignes de travail.
 
-###### Art. 53[^118] Contrôles
+###### Art. 53[^120] Contrôles
 
 Les entreprises de transport à câbles veillent à ce que les contrôles ordonnés dans les prescriptions d’exploitation et de maintenance soient effectués dans les délais et selon les règles de l’art.
 
@@ -786,7 +788,7 @@ Les entreprises de transport à câbles veillent à ce que les contrôles ordonn
 
 <sup>3</sup> Si la surveillance de la maintenance exercée par l’entreprise ne suffit pas, l’autorité de surveillance peut ordonner le recours à des tiers.
 
-<sup>4</sup> L’autorité de surveillance peut ordonner des contrôles de câbles non destructifs à faire effectuer par un service de contrôle des câbles accrédité.[^119]
+<sup>4</sup> L’autorité de surveillance peut ordonner des contrôles de câbles non destructifs à faire effectuer par un service de contrôle des câbles accrédité.[^121]
 
 ## Section 5 Démantèlement de l’installation
 
@@ -812,21 +814,28 @@ L’entreprise de transport à câbles annonce immédiatement à l’autorité d
 
 - a. la fusion, la scission ou la dissolution de l’entreprise;
 - b. la faillite de l’entreprise ou un avis de surendettement;
-- c. les installations hors exploitation dès qu’il est certain que cet état durera plus d’une année.[^120]
+- c. les installations hors exploitation dès qu’il est certain que cet état durera plus d’une année.[^122]
 
-<sup>3</sup> L’entreprise de transport à câbles, le fabricant et le responsable de la mise sur le marché annoncent dans les 30 jours à l’autorité de surveillance leurs propres nouvelles connaissances susceptibles d’influer sur la sécurité de l’installation.[^121]
+<sup>3</sup> L’entreprise de transport à câbles, le fabricant et le responsable de la mise sur le marché annoncent dans les 30 jours à l’autorité de surveillance leurs propres nouvelles connaissances susceptibles d’influer sur la sécurité de l’installation.[^123]
 
-<sup>4</sup> En cas d’événement ou de nouvelles connaissances propres qui peuvent influer sur la sécurité d’une installation, le fabricant ou le responsable de la mise sur le marché indiquent à l’autorité de surveillance quelles autres installations pourraient être concernées en fonction des éléments de construction utilisés.[^122]
+<sup>4</sup> En cas d’événement ou de nouvelles connaissances propres qui peuvent influer sur la sécurité d’une installation, le fabricant ou le responsable de la mise sur le marché indiquent à l’autorité de surveillance quelles autres installations pourraient être concernées en fonction des éléments de construction utilisés.[^124]
 
-<sup>5</sup> En cas d’événement, l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports[^123] est applicable aux installations à câbles au bénéfice d’une concession fédérale.[^124]
+<sup>5</sup> En cas d’événement, l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports[^125] est applicable aux installations à câbles au bénéfice d’une concession fédérale.[^126]
 
-###### Art. 56a[^125] Annonces au service cantonal du cadastre
+###### Art. 56a[^127] Devoirs d’annonce
 
-<sup>1</sup> L’OFT informe le service cantonal du cadastre de l’ouverture d’une procédure d’approbation des plans.
+<sup>1</sup> L’OFT informe l’Office fédéral de topographie (swisstopo) de la clôture d’une procédure d’approbation des plans en lui transmettant la décision d’approbation des plans et les plans dont swisstopo a besoin.
 
-<sup>2</sup> L’entreprise de transport à câbles doit informer ce service dans un délai de 20 jours de toute modification de ses constructions et installations rendant nécessaire une mise à jour de la mensuration officielle.
+<sup>2</sup>
 
-###### Art. 57[^126] Documents à conserver
+Pour les constructions et les installations qui nécessitent une mise à jour de la mensuration officielle ou de la mensuration nationale, l’entreprise de transport à câbles informe swisstopo dans un délai de 20 jours, en lui remettant les plans dont il a besoin:
+
+- a. du début des travaux, et
+- b. de l’achèvement des travaux.
+
+<sup>3</sup> Si un projet se situe en tout ou en partie hors de la zone à bâtir, l’entreprise de transport à câbles transmet en même temps que l’information à swisstopo de l’achèvement des travaux, les plans en vigueur visés à l’art. 11, al 3<sup>bis</sup>, sous forme de géodonnées, à l’autorité cantonale compétente visée à l’art. 25, al. 2, de la loi du 22 juin 1979 sur l’aménagement du territoire[^128].
+
+###### Art. 57[^129] Documents à conserver
 
 <sup>1</sup>
 
@@ -845,14 +854,14 @@ L’entreprise de transport à câbles doit, durant toute la durée de vie de l�
 
 Le fabricant doit conserver au moins pendant 30 ans:
 
-- a. les documents visés aux annexes III à VIII du règlement UE relatif aux installations à câbles[^127];
+- a. les documents visés aux annexes III à VIII du règlement UE relatif aux installations à câbles[^130];
 - b. les attestations concernant les matériaux, les procès-verbaux des contrôles de la production des éléments de construction importants pour la sécurité.
 
 <sup>4</sup> Si le fabricant n’est pas sis en Suisse, l’obligation visée à l’al. 3 incombe à l’importateur.
 
 <sup>5</sup> Les documents doivent être élaborés de manière à pouvoir être rattachés sans équivoque à l’élément de construction auquel ils se rapportent.
 
-###### Art. 58[^128] Comptabilité
+###### Art. 58[^131] Comptabilité
 
 <sup>1</sup>
 
@@ -867,12 +876,12 @@ Le fabricant doit conserver au moins pendant 30 ans:
 
 <sup>3</sup>
 
-Pour les entreprises de transport à câbles qui obtiennent des indemnités au sens de l’art. 49 LCdF[^129] ou qui ont obtenu des contributions au sens de l’art. 56 LCdF, les livres comptables doivent être tenus:[^130]
+Pour les entreprises de transport à câbles qui obtiennent des indemnités au sens de l’art. 49 LCdF[^132] ou qui ont obtenu des contributions au sens de l’art. 56 LCdF, les livres comptables doivent être tenus:[^133]
 
 - a. selon les dispositions de la section 7 de la LTV, et
-- b.[^131] selon les dispositions édictées par le Conseil fédéral en vertu de l’art. 35, al. 3, LTV et par l’OFT en vertu de l’art. 35, al. 4, LTV.
+- b.[^134] selon les dispositions édictées par le Conseil fédéral en vertu de l’art. 35, al. 3, LTV et par l’OFT en vertu de l’art. 35, al. 4, LTV.
 
-###### Art. 59[^132] Surveillance de la construction, de l’exploitation et de la maintenance
+###### Art. 59[^135] Surveillance de la construction, de l’exploitation et de la maintenance
 
 <sup>1</sup>
 
@@ -880,27 +889,27 @@ L’autorité de surveillance contrôle le respect des exigences de sécurité e
 
 - a. l’évaluation des annonces visées à l’art. 56 et des autres informations importantes pour la sécurité;
 - b. des contrôles de la construction, de l’exploitation et de la protection de l’environnement;
-- c. des audits.[^133]
+- c. des audits.[^136]
 
-<sup>2</sup> Elle peut exiger des preuves et des expertises dans des cas justifiés et procéder elle-même à des contrôles par sondages.[^134]
+<sup>2</sup> Elle peut exiger des preuves et des expertises dans des cas justifiés et procéder elle-même à des contrôles par sondages.[^137]
 
 <sup>3</sup> En présence d’indices concrets, elle peut contrôler à tout moment le respect des exigences liées aux éléments de construction importants pour la sécurité et des sous-systèmes.
 
 <sup>4</sup> Elle surveille le respect des exigences environnementales avec le concours des autorités spécialisées.
 
-###### Art. 60[^135] Mesures
+###### Art. 60[^138] Mesures
 
-<sup>1</sup> Si l’autorité de surveillance constate qu’une installation à câbles peut compromettre la sécurité des personnes ou des marchandises ou qu’il y a infraction aux prescriptions, ou s’il existe des indices concrets en la matière, elle exige de l’entreprise de transport à câbles que celle-ci propose ou prenne les mesures propres à rétablir la sécurité et la conformité aux prescriptions. Elle peut interdire la poursuite de l’exploitation avec effet immédiat si la sécurité l’exige.[^136]
+<sup>1</sup> Si l’autorité de surveillance constate qu’une installation à câbles peut compromettre la sécurité des personnes ou des marchandises ou qu’il y a infraction aux prescriptions, ou s’il existe des indices concrets en la matière, elle exige de l’entreprise de transport à câbles que celle-ci propose ou prenne les mesures propres à rétablir la sécurité et la conformité aux prescriptions. Elle peut interdire la poursuite de l’exploitation avec effet immédiat si la sécurité l’exige.[^139]
 
 <sup>2</sup> Si les mesures proposées par l’entreprise ne suffisent pas pour rétablir la sécurité et la conformité aux prescriptions, l’autorité peut exiger qu’elle propose d’autres mesures ou prendre elle-même les mesures qui s’imposent.
 
-<sup>3</sup> Si la sécurité et la conformité aux prescriptions ne peuvent pas être rétablies, l’autorité retire l’autorisation d’exploiter.[^137]
+<sup>3</sup> Si la sécurité et la conformité aux prescriptions ne peuvent pas être rétablies, l’autorité retire l’autorisation d’exploiter.[^140]
 
-<sup>4</sup> Si l’autorité de surveillance constate qu’un élément de construction important pour la sécurité de l’infrastructure utilisé conformément à sa destination peut compromettre la sécurité d’une installation à câbles, elle avertit immédiatement les autres autorités de surveillance des mesures prises.[^138]
+<sup>4</sup> Si l’autorité de surveillance constate qu’un élément de construction important pour la sécurité de l’infrastructure utilisé conformément à sa destination peut compromettre la sécurité d’une installation à câbles, elle avertit immédiatement les autres autorités de surveillance des mesures prises.[^141]
 
 <sup>5</sup> Les autorités de surveillance peuvent gérer une banque de données sur les mesures prises et leurs justifications et informer le public.
 
-###### Art. 61[^139] Surveillance du marché
+###### Art. 61[^142] Surveillance du marché
 
 <sup>1</sup> L’autorité de surveillance peut contrôler les composants de sécurité et les sous-systèmes mis sur le marché et, au besoin, prélever des échantillons.
 
@@ -910,7 +919,7 @@ L’autorité de surveillance contrôle le respect des exigences de sécurité e
 
 <sup>4</sup> Si les mesures proposées ne suffisent pas à rétablir la sécurité et la conformité aux prescriptions, l’autorité de surveillance peut exiger que le fabricant, l’importateur ou le distributeur proposent des mesures plus poussées ou prendre elle-même les mesures appropriées.
 
-<sup>5</sup> Par ailleurs, les compétences des autorités de surveillance sont régies par l’art. 10, al. 2 à 6, et 12 à 14 de la loi du 12 juin 2009 sur la sécurité des produits (LSPro)<sup>[^140]</sup>.
+<sup>5</sup> Par ailleurs, les compétences des autorités de surveillance sont régies par l’art. 10, al. 2 à 6, et 12 à 14 de la loi du 12 juin 2009 sur la sécurité des produits (LSPro)<sup>[^143]</sup>.
 
 <sup>6</sup> Les autorités de surveillance s’informent réciproquement sans tarder et informent l’organisme d’évaluation de la conformité concerné ainsi que le Secrétariat d’État à l’économie.
 
@@ -920,7 +929,7 @@ L’autorité de surveillance contrôle le respect des exigences de sécurité e
 
 ###### Art. 62
 
-Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT[^141], ainsi que par les dispositions cantonales correspondantes.
+Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT[^144], ainsi que par les dispositions cantonales correspondantes.
 
 # Chapitre 5 Organismes d’évaluation de la conformité, procédure d’évaluation et experts
 
@@ -932,24 +941,24 @@ Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émol
 
 Pour le domaine considéré, les organismes d’évaluation de la conformité sont tenus:
 
-- a. d’être accrédités selon l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^142] et de justifier d’une assurance d’au moins 5 millions de francs contre les effets de la responsabilité civile, ou
+- a. d’être accrédités selon l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^145] et de justifier d’une assurance d’au moins 5 millions de francs contre les effets de la responsabilité civile, ou
 - b. d’être reconnus par la Suisse dans le cadre d’un accord international et de justifier d’une assurance valable en Suisse contre les effets de la responsabilité civile.
 
-<sup>2</sup> Quiconque se réfère aux documents d’un autre organisme que ceux mentionnés à l’al. 1 doit démontrer de manière crédible que les procédures appliquées et la qualification de l’organisme répondent aux exigences suisses (art. 18, al. 2, de la LF du 6 oct. 1995 sur les entraves techniques au commerce).[^143]
+<sup>2</sup> Quiconque se réfère aux documents d’un autre organisme que ceux mentionnés à l’al. 1 doit démontrer de manière crédible que les procédures appliquées et la qualification de l’organisme répondent aux exigences suisses (art. 18, al. 2, de la LF du 6 oct. 1995 sur les entraves techniques au commerce).[^146]
 
-###### Art. 64[^144] Droits et obligations
+###### Art. 64[^147] Droits et obligations
 
-Les organismes d’évaluation de la conformité ont les droits et les obligations prévus aux annexes III à VII du règlement UE relatif aux installations à câbles<sup>[^145]</sup>.
+Les organismes d’évaluation de la conformité ont les droits et les obligations prévus aux annexes III à VII du règlement UE relatif aux installations à câbles<sup>[^148]</sup>.
 
 ## Section 2 Procédures d’évaluation de la conformité
 
-###### Art. 65[^146] Sous-systèmes et composants de sécurité
+###### Art. 65[^149] Sous-systèmes et composants de sécurité
 
 <sup>1</sup> Les sous-systèmes et les composants de sécurité ne peuvent être mis sur le marché qu’après l’évaluation et la certification de leur conformité.
 
 <sup>2</sup>
 
-L’évaluation de la conformité des sous-systèmes et des composants de sécurité doit, selon le choix du fabricant, être effectuée selon l’une des procédures suivantes conformément à l’art. 18, par. 2, du règlement UE relatif aux installations à câbles[^147]:
+L’évaluation de la conformité des sous-systèmes et des composants de sécurité doit, selon le choix du fabricant, être effectuée selon l’une des procédures suivantes conformément à l’art. 18, par. 2, du règlement UE relatif aux installations à câbles[^150]:
 
 - a.
   selon la procédure de l’examen de type (module B) visée à l’annexe III du règlement UE relatif aux installations à câbles, en relation avec:
@@ -958,11 +967,11 @@ L’évaluation de la conformité des sous-systèmes et des composants de sécur
 - b. selon la procédure de vérification à l’unité (module G) visée à l’annexe VI du règlement UE relatif aux installations à câbles;
 - c. selon la procédure de l’assurance qualité complète et de l’examen de la conception (module H 1) visée à l’annexe VII du règlement UE relatif aux installations à câbles.
 
-###### Art. 66[^148] Langue de l’organisme d’évaluation de la conformité
+###### Art. 66[^151] Langue de l’organisme d’évaluation de la conformité
 
 Les dossiers et la correspondance relatifs aux procédures d’évaluation de la conformité sont rédigés dans une langue officielle du pays dans lequel est établi l’organisme d’évaluation qui accomplit les procédures visées à l’art. 65 ou dans une langue utilisée par cet organisme.
 
-## Section 3[^149] Experts
+## Section 3[^152] Experts
 
 ###### Art. 67 Exigences spécialisées
 
@@ -985,7 +994,7 @@ Des personnes morales peuvent exercer des activités en tant qu’experts si ell
 
 L’OFT édicte, si possible en accord avec l’organe de contrôle du CITT, des directives sur le recours à des experts, sur les exigences auxquelles ceux-ci doivent satisfaire et sur les rapports qu’ils rédigent.
 
-###### Art. 68c[^150] Responsabilité et assurance
+###### Art. 68c[^153] Responsabilité et assurance
 
 <sup>1</sup> Les experts ne doivent pas restreindre de manière disproportionnée la responsabilité liée aux rapports qu’ils rédigent.
 
@@ -993,7 +1002,7 @@ L’OFT édicte, si possible en accord avec l’organe de contrôle du CITT, des
 
 # Chapitre 6 Dispositions pénales
 
-###### Art. 69[^151]
+###### Art. 69[^154]
 
 Aux termes de l’art. 25*a*, al. 2, LICa, sera punie, sur plainte, toute personne qui aura enfreint délibérément ou par négligence:
 
@@ -1011,21 +1020,21 @@ Aux termes de l’art. 25*a*, al. 2, LICa, sera punie, sur plainte, toute person
 
 Sont abrogées:
 
-- a. l’ordonnance du 10 mars 1986 sur la construction et l’exploitation de téléphériques et funiculaires à concession fédérale[^152];
-- b. l’ordonnance du 8 novembre 1978 sur l’octroi de concession aux téléphériques[^153];
-- c. l’ordonnance du 22 mars 1972 sur les téléphériques servant au transport de personnes sans concession fédérale et sur les téléskis[^154];
-- d. l’ordonnance du 24 octobre 1961 sur les téléphériques subventionnés servant, sans concession fédérale, au transport de personnes[^155].
-- e. l’ordonnance du 15 février 1957 sur la prévention des accidents lors de la construction et de l’exploitation de téléphériques et de funiculaires transportant des voyageurs sur des chantiers et dans des entreprises artisanales et industrielles[^156].
+- a. l’ordonnance du 10 mars 1986 sur la construction et l’exploitation de téléphériques et funiculaires à concession fédérale[^155];
+- b. l’ordonnance du 8 novembre 1978 sur l’octroi de concession aux téléphériques[^156];
+- c. l’ordonnance du 22 mars 1972 sur les téléphériques servant au transport de personnes sans concession fédérale et sur les téléskis[^157];
+- d. l’ordonnance du 24 octobre 1961 sur les téléphériques subventionnés servant, sans concession fédérale, au transport de personnes[^158].
+- e. l’ordonnance du 15 février 1957 sur la prévention des accidents lors de la construction et de l’exploitation de téléphériques et de funiculaires transportant des voyageurs sur des chantiers et dans des entreprises artisanales et industrielles[^159].
 
 ###### Art. 71 Modification d’autres ordonnances
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^157]
+…[^160]
 
 ## Section 2 Dispositions transitoires
 
-###### Art. 72[^158] Installations existantes
+###### Art. 72[^161] Installations existantes
 
 <sup>1</sup> Les concessions et autorisations d’exploiter octroyées selon l’ancien droit ainsi que les autorisations cantonales d’exploiter conservent leur validité.
 
@@ -1035,20 +1044,20 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
 <sup>1</sup>
 
-S’agissant des contrôles périodiques, les dispositions qui figurent aux ch. 94 et 104 ainsi qu’à l’annexe 2 des ordonnances suivantes restent applicables pour les installations et éléments d’installations construits avant le 1<sup>er</sup> janvier 2007:[^159]
+S’agissant des contrôles périodiques, les dispositions qui figurent aux ch. 94 et 104 ainsi qu’à l’annexe 2 des ordonnances suivantes restent applicables pour les installations et éléments d’installations construits avant le 1<sup>er</sup> janvier 2007:[^162]
 
-- a. ordonnance du 11 avril 1986 sur les téléphériques à mouvement continu[^160];
-- b. ordonnance du 12 janvier 1987 sur les télésièges[^161];
-- c. ordonnance du 18 février 1988 sur les téléphériques à mouvement de va-et-vient[^162];
-- d. ordonnance du 17 juin 1991 sur les funiculaires[^163].
+- a. ordonnance du 11 avril 1986 sur les téléphériques à mouvement continu[^163];
+- b. ordonnance du 12 janvier 1987 sur les télésièges[^164];
+- c. ordonnance du 18 février 1988 sur les téléphériques à mouvement de va-et-vient[^165];
+- d. ordonnance du 17 juin 1991 sur les funiculaires[^166].
 
 <sup>2</sup> Les dispositions cantonales s’appliquent aux installations au bénéfice d’une autorisation cantonale.
 
-###### Art. 74[^164] Dispositions transitoires de la modification du 11 octobre 2017
+###### Art. 74[^167] Dispositions transitoires de la modification du 11 octobre 2017
 
 <sup>1</sup> Les dossiers complets de demande d’approbation des plans peuvent être présentés jusqu’au 20 avril 2018 selon les dispositions valables avant l’entrée en vigueur de la modification du 11 octobre 2017. Lors de la procédure d’approbation des plans et d’octroi de l’autorisation d’exploiter, ils seront évalués selon l’ancien droit.
 
-<sup>2</sup> Les attestations de conformité des composants de sécurité délivrées jusqu’au 20 avril 2018 conformément à la directive 2000/9/CE[^165] conservent leur validité.
+<sup>2</sup> Les attestations de conformité des composants de sécurité délivrées jusqu’au 20 avril 2018 conformément à la directive 2000/9/CE[^168] conservent leur validité.
 
 <sup>3</sup> Les autorisations d’exploiter qui n’ont pas été octroyées ou renouvelées au moment de l’expiration de la concession sont renouvelées, sur demande, pour une durée indéterminée. Les mesures visées à l’art. 60 restent réservées.
 
@@ -1193,120 +1202,123 @@ Pour obtenir l’autorisation d’exploiter, l’entreprise de transport à câb
 [^46]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
 [^47]: RS 814.011
 [^48]: RS 814.01
-[^49]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^51]: Cf. note de bas de page relative à l’art. 3, al. 4.
+[^49]: RS 700.1
+[^50]: Introduit par l’annexe ch. 10 de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
 [^52]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^53]: Nouvelle expression selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^56]: RS 451
-[^57]: Abrogé par le ch. I de l’O du 2 sept. 2015, avec effet au 1er oct. 2015 (RO 2015 3167).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^60]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^53]: Cf. note de bas de page relative à l’art. 3, al. 4.
+[^54]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^55]: Nouvelle expression selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^58]: RS 451
+[^59]: Abrogé par le ch. I de l’O du 2 sept. 2015, avec effet au 1er oct. 2015 (RO 2015 3167).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
 [^61]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
 [^62]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^63]: Introduit par le ch. I de l’O du 2 sept. 2015 (RO 2015 3167). Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^65]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^66]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^69]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^64]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^65]: Introduit par le ch. I de l’O du 2 sept. 2015 (RO 2015 3167). Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^67]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^68]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
 [^70]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^71]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^72]: Cf. note de bas de page relative à l’art. 3, al. 4.
-[^73]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^74]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^71]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^74]: Cf. note de bas de page relative à l’art. 3, al. 4.
 [^75]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^76]: Cf. note de bas de page relative à l’art. 3, al. 4.
-[^77]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^78]: Abrogé par le ch. I de l’O du 2 sept. 2015, avec effet au 1er oct. 2015 (RO 2015 3167).
-[^79]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^80]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^81]: Introduit par le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^76]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^78]: Cf. note de bas de page relative à l’art. 3, al. 4.
+[^79]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^80]: Abrogé par le ch. I de l’O du 2 sept. 2015, avec effet au 1er oct. 2015 (RO 2015 3167).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
 [^82]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^83]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^84]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^85]: Introduit par le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^86]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^87]: Abrogé par le ch. I de l’O du 11 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 5831).
-[^88]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^89]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^90]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^83]: Introduit par le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^84]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^86]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^87]: Introduit par le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^89]: Abrogé par le ch. I de l’O du 11 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 5831).
+[^90]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
 [^91]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^92]: Abrogés par le ch. I de l’O du 2 sept. 2015, avec effet au 1er oct. 2015 (RO 2015 3167).
+[^92]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
 [^93]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^94]: Abrogé par le ch. I de l’O du 2 sept. 2015, avec effet au 1er oct. 2015 (RO 2015 3167).
-[^95]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^96]: Introduit par le ch. I de l’O du 2 sept. 2015 (RO 2015 3167). Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^97]: Les prestataires de services qui peuvent se réclamer de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes (RS 0.142.112.681) ou de la Convention du 4 janvier 1960 instituant l’Association Européenne de Libre-Echange (AELE; RS 0.632.31) doivent se déclarer auprès de l’autorité compétente conformément à la procédure prévue par la loi fédérale du 14 décembre 2012 portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications (RS 935.01).
-[^98]: Introduit par le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^99]: Introduit par le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^101]: Introduit par le ch. I de l’O du 2 sept. 2015 (RO 2015 3167). Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^102]: Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^103]: RS 742.101
-[^104]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^94]: Abrogés par le ch. I de l’O du 2 sept. 2015, avec effet au 1er oct. 2015 (RO 2015 3167).
+[^95]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^96]: Abrogé par le ch. I de l’O du 2 sept. 2015, avec effet au 1er oct. 2015 (RO 2015 3167).
+[^97]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^98]: Introduit par le ch. I de l’O du 2 sept. 2015 (RO 2015 3167). Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^99]: Les prestataires de services qui peuvent se réclamer de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes (RS 0.142.112.681) ou de la Convention du 4 janvier 1960 instituant l’Association Européenne de Libre-Echange (AELE; RS 0.632.31) doivent se déclarer auprès de l’autorité compétente conformément à la procédure prévue par la loi fédérale du 14 décembre 2012 portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications (RS 935.01).
+[^100]: Introduit par le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^101]: Introduit par le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^102]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^103]: Introduit par le ch. I de l’O du 2 sept. 2015 (RO 2015 3167). Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^104]: Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
 [^105]: RS 742.101
-[^106]: RS 172.021
-[^107]: RS 742.141.2
-[^108]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^109]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^106]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^107]: RS 742.101
+[^108]: RS 172.021
+[^109]: RS 742.141.2
 [^110]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^111]: Nouvelle teneur selon l’annexe 3 ch. II 2 de l’O du 31 oct. 2012 sur le transport de marchandises dangereuses par chemin de fer et par installation à câbles, en vigueur depuis le 1er janv. 2013 (RO 2012 6541).
-[^112]: RS 930.111.4
-[^113]: RS 742.412
-[^114]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^115]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^111]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^112]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^113]: Nouvelle teneur selon l’annexe 3 ch. II 2 de l’O du 31 oct. 2012 sur le transport de marchandises dangereuses par chemin de fer et par installation à câbles, en vigueur depuis le 1er janv. 2013 (RO 2012 6541).
+[^114]: RS 930.111.4
+[^115]: RS 742.412
 [^116]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^117]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^117]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
 [^118]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^119]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^119]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
 [^120]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
 [^121]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
 [^122]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^123]: RS 742.161
-[^124]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^125]: Introduit par l’annexe ch. 13 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
-[^126]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^127]: Cf. note de bas de page relative à l’art. 3, al. 4.
-[^128]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^129]: RS 742.101
-[^130]: Nouvelle teneur selon l’annexe 4 ch. II 4 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
-[^131]: Nouvelle teneur selon l’annexe 4 ch. II 4 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
-[^132]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^133]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^134]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^123]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^124]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^125]: RS 742.161
+[^126]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^127]: Introduit par l’annexe ch. 13 de l’O du 23 août 2023 (RO 2023 529). Nouvelle teneur selon l’annexe ch. 10 de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^128]: RS 700
+[^129]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^130]: Cf. note de bas de page relative à l’art. 3, al. 4.
+[^131]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^132]: RS 742.101
+[^133]: Nouvelle teneur selon l’annexe 4 ch. II 4 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
+[^134]: Nouvelle teneur selon l’annexe 4 ch. II 4 de l’O du 16 oct. 2024 sur l’indemnisation et la présentation des comptes du transport régional de voyageurs, en vigueur depuis le 1er janv. 2025 (RO 2024 609).
 [^135]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
 [^136]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^137]: Nouvelle teneur selon le ch. I 7 de l’O du 13 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
-[^138]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^137]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^138]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
 [^139]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^140]: RS 930.11
-[^141]: RS 742.102
-[^142]: RS 946.512
-[^143]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^144]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^145]: Cf. note de bas de page relative à l’art. 3, al. 4.
-[^146]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^147]: Cf. note de bas de page relative à l’art. 3, al. 4.
-[^148]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^149]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
-[^150]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^140]: Nouvelle teneur selon le ch. I 7 de l’O du 13 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
+[^141]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^142]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^143]: RS 930.11
+[^144]: RS 742.102
+[^145]: RS 946.512
+[^146]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^147]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^148]: Cf. note de bas de page relative à l’art. 3, al. 4.
+[^149]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^150]: Cf. note de bas de page relative à l’art. 3, al. 4.
 [^151]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^152]: [RO 1986 632, 1991 1476 art. 34 ch. 4, 1994 1233 art. 145, 1997 1008 annexe ch. 6, 1999 754 annexe ch. 5, 2000 2103 annexe ch. II 3 2538 2777, 2005 4957]
-[^153]: [RO 1978 1806, 1987 1052 art. 52 let. e, 1989 342, 1996 146 ch. I 7, 1997 2779 ch. II 50, 1999 704 ch. II 25 754 annexe ch. 4]
-[^154]: [RO 1972 672, 1974 1973, 1991 370 annexe ch. 5, 1999 704 ch. II 27]
-[^155]: [RO 1961 937, 1972 2709]
-[^156]: [RO 1957 146, 2002 3933]
-[^157]: Les mod. peuvent être consultées au RO 2007 39.
-[^158]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^159]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^160]: RS 743.121.1
-[^161]: RS 743.121.2
-[^162]: RS 743.121.3.
-[^163]: RS 743.121.6
-[^164]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
-[^165]: Directive 2000/9/CE du Parlement européen et du Conseil du 20 mars 2000 relative aux installations à câbles transportant des personnes; JO L 106 du 3.5.2000, p. 21.
+[^152]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3167).
+[^153]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^154]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^155]: [RO 1986 632, 1991 1476 art. 34 ch. 4, 1994 1233 art. 145, 1997 1008 annexe ch. 6, 1999 754 annexe ch. 5, 2000 2103 annexe ch. II 3 2538 2777, 2005 4957]
+[^156]: [RO 1978 1806, 1987 1052 art. 52 let. e, 1989 342, 1996 146 ch. I 7, 1997 2779 ch. II 50, 1999 704 ch. II 25 754 annexe ch. 4]
+[^157]: [RO 1972 672, 1974 1973, 1991 370 annexe ch. 5, 1999 704 ch. II 27]
+[^158]: [RO 1961 937, 1972 2709]
+[^159]: [RO 1957 146, 2002 3933]
+[^160]: Les mod. peuvent être consultées au RO 2007 39.
+[^161]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^162]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^163]: RS 743.121.1
+[^164]: RS 743.121.2
+[^165]: RS 743.121.3.
+[^166]: RS 743.121.6
+[^167]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5831).
+[^168]: Directive 2000/9/CE du Parlement européen et du Conseil du 20 mars 2000 relative aux installations à câbles transportant des personnes; JO L 106 du 3.5.2000, p. 21.
