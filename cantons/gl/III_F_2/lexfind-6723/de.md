@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/2"
 title: "Verordnung über die Geschäftsführung und Organisation der Staats- und Jugendanwaltschaft"
 lang: "de"
-version: "2021-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/2/versions/2237/show_as_json"
+version: "2026-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/2/versions/2626/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6723"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III F/2
 
 Verordnung über die Geschäftsführung und Organisation der Staats- und Jugendanwaltschaft
 
-Vom 30.11.2010 (Stand 01.07.2021)
+Vom 30.11.2010 (Stand 01.07.2026)
 
 Der Regierungsrat,
 
@@ -107,13 +107,13 @@ verordnet:
 
 <sup>2</sup> Sie erledigen die ihnen übertragenen Aufgaben unter Aufsicht der für das Verfahren zuständigen Staatsanwälte und Jugendanwälte, wozu auch Einvernahmen von Angeschuldigten gehören können.
 
-###### Art. 8 Wohnsitzpflicht
-
-<sup>1</sup> Die Staatsanwälte und Jugendanwälte sowie das mit Untersuchungshandlungen betraute Sachbearbeitungspersonal haben im Kanton Glarus grundsätzlich Wohnsitz zu nehmen. Ausnahmen sind erlaubt, sofern dies mit der einwandfreien Aufgabenerfüllung vereinbar ist. \*
+###### Art. 8 \* …
 
 ###### Art. 9 Pikett
 
 <sup>1</sup> Soweit erforderlich, haben die Staatsanwälte und Jugendanwälte sowie das mit Untersuchungshandlungen betraute Sachbearbeitungspersonal Pikettdienst zu leisten.
+
+<sup>1a</sup> Während des Pikettdienstes sind sie jederzeit telefonisch erreichbar und einsatzbereit. Sie müssen nach der Alarmierung zeitnah am Ereignisort eintreffen können. \*
 
 <sup>2</sup> Der Erste Staatsanwalt regelt die Einzelheiten der Pikettstellung. Er achtet auf eine gleichmässige Verteilung.
 
@@ -183,6 +183,8 @@ XI/8 512
 | 11.05.2021 | 01.07.2021 | Art. 10 Abs. 3 | aufgehoben | SBE 2021 14 |
 | 11.05.2021 | 01.07.2021 | Art. 11 | aufgehoben | SBE 2021 14 |
 | 11.05.2021 | 01.07.2021 | Art. 11a | eingefügt | SBE 2021 14 |
+| 17.02.2026 | 01.07.2026 | Art. 8 | aufgehoben | SBE 2026 04 |
+| 17.02.2026 | 01.07.2026 | Art. 9 Abs. 1a | eingefügt | SBE 2026 04 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -221,7 +223,9 @@ XI/8 512
 | Art. 6 Abs. 2 | 11.05.2021 | 01.07.2021 | aufgehoben | SBE 2021 14 |
 | Art. 6 Abs. 3 | 11.05.2021 | 01.07.2021 | aufgehoben | SBE 2021 14 |
 | Art. 6a | 11.05.2021 | 01.07.2021 | eingefügt | SBE 2021 14 |
+| Art. 8 | 17.02.2026 | 01.07.2026 | aufgehoben | SBE 2026 04 |
 | Art. 8 Abs. 1 | 12.09.2017 | 12.09.2017 | geändert | SBE 2017 21 |
+| Art. 9 Abs. 1a | 17.02.2026 | 01.07.2026 | eingefügt | SBE 2026 04 |
 | Art. 10 Abs. 2 | 11.05.2021 | 01.07.2021 | geändert | SBE 2021 14 |
 | Art. 10 Abs. 3 | 11.05.2021 | 01.07.2021 | aufgehoben | SBE 2021 14 |
 | Art. 11 | 11.05.2021 | 01.07.2021 | aufgehoben | SBE 2021 14 |
