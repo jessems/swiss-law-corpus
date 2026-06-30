@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2026-06-05"
-source: "https://www.lexfind.ch/tolv/260575/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 5. Juni 2026)
+vom 31. Mai 2005 (Stand 1. Juli 2026)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -2009,6 +2009,7 @@ Beschluss
 09.12.2025
 05.05.2026
 02.06.2026
+02.06.2026
 
 Inkrafttreten
 01.01.2016
@@ -2044,6 +2045,7 @@ Inkrafttreten
 01.01.2026
 01.06.2026
 05.06.2026
+01.07.2026
 
 Element
 Art. 45 Abs. 1, f)
@@ -2079,6 +2081,7 @@ Anhang 1
 Anhang 1
 Art. 42b
 Anhang 1
+Anhang 1
 
 Änderung
 eingefügt
@@ -2113,6 +2116,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 
 142.121
@@ -2150,6 +2154,7 @@ Lf. Nr. / Abl.
 1536 / 12.12.2025
 1539 / 08.05.2026
 1541 / 05.06.2026
+1542 / 05.06.2026
 
 23
 
@@ -3018,6 +3023,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 15.12.2015
@@ -3052,6 +3058,7 @@ Beschluss
 18.03.2025
 01.04.2025
 09.12.2025
+02.06.2026
 02.06.2026
 
 Inkrafttreten
@@ -3088,6 +3095,7 @@ Inkrafttreten
 01.05.2025
 01.01.2026
 05.06.2026
+01.07.2026
 
 Änderung
 geändert
@@ -3106,6 +3114,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3159,6 +3168,7 @@ Lf. Nr. / Abl.
 1524 / 04.04.2025
 1536 / 12.12.2025
 1541 / 05.06.2026
+1542 / 05.06.2026
 
 27
 
@@ -3262,8 +3272,16 @@ Gemeinden bzgl. Erbschafts- und Schenkungssteuern
 
 2300 Personalamt (PA)
 
-Vollzug des Personalrechts; Lehrlingswesen der kantonalen Verwaltung; Verwaltung der Personenversicherungen; Arbeitssicherheit in
-der kantonalen Verwaltung
+Vollzug des Personalrechts; Personalpolitik; Personenversicherungen
+
+2302 Abteilung Personalmanagement
+
+Gewinnung, Entwicklung, Erhaltung und Freistellung von Personal;
+Lehrlingswesen der kantonalen Verwaltung
+
+2303 Abteilung Administration und Recht
+
+Personaldossiers; Personalprozesse; Rechtsdienst; betriebliches Gesundheitsmanagement
 
 2400 Amt für Immobilien (AfIM)
 
@@ -3491,17 +3509,15 @@ Tourismus; Förderung von Arealentwicklungen
 Führen des Handelsregisters
 
 5500 Amt für Landwirtschaft (ALW)
+5501 Abteilung Direktzahlung und Tierzucht
 
 Strukturverbesserung; Landwirtschaftliche Kreditkasse; landwirtschaftlicher Inspektionsdienst
+Direktzahlungen; Tierzuchtmassnahmen; bäuerliches Boden- und
+Pachtrecht
 
 Anhang zur Organisationsverordnung
 
 142.121
-
-5501 Abteilung Direktzahlung und Tierzucht
-
-Direktzahlungen; Tierzuchtmassnahmen; bäuerliches Boden- und
-Pachtrecht
 
 5502 Abteilung Beratung und Pflanzenschutz
 
@@ -3592,20 +3608,18 @@ private Sicherheitsdienste; Feuerwerksverkaufsbewilligungen;
 Sprengmittelerwerbsscheine
 
 6500 Staatsanwaltschaft (LeiSta)
+6501 Abteilung Erwachsenenstrafrecht (STA)
 
 Rechtshilfe
+Strafverfolgung
 
 Anhang zur Organisationsverordnung
 
-6501 Abteilung Erwachsenenstrafrecht (STA)
-
-Strafverfolgung
-
 6502 Abteilung Jugendstrafrecht (Juga)
 
-Strafverfolgung; Prävention
-
 142.121
+
+Strafverfolgung; Prävention
 
 6550 Amt für Justizvollzug (AfJV)
 
