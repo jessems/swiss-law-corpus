@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/211.1/versions/1472/show_as_json"
+version: "2026-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/211.1/versions/1508/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung des Schweizerischen Zivilgesetzbuches \*
 
 (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)
 
-vom 24.04.1988 (Stand 01.01.2026)
+vom 24.04.1988 (Stand 01.07.2026)
 
 Die Landsgemeinde,
 
@@ -776,13 +776,7 @@ beschliesst:
 
 <sup>3</sup> Ist die Einfriedung nur für einen Anstösser nötig, hat dieser sie allein zu erstellen und zu unterhalten.
 
-###### Art. 93 2. entlang von öffentlichen Strassen
-
-<sup>1</sup> Entlang von öffentlichen Strassen obliegt die Einfriedungspflicht den Anstössern, soweit keine andern Vereinbarungen getroffen werden.
-
-<sup>2</sup> Bei Enteignung für eine öffentliche Strasse ist der Enteignete für die entstehende Einfriedungspflicht durch den Träger der Strassenbaulast zu entschädigen.
-
-<sup>3</sup> Über die Höhe der Einfriedungen entlang von öffentlichen Strassen sind die Bestimmungen des Strassengesetzes[^32] massgebend.
+###### Art. 93 \* …
 
 ###### Art. 94 \* Grenzabstand 1. Allgemein
 
@@ -790,7 +784,7 @@ beschliesst:
 
 <sup>2</sup> Einfriedungen, die von beiden Anstössern zu errichten und zu unterhalten sind, können auf der Grenze angebracht werden, wenn sie nicht mehr als 1.50 m über das massgebende Terrain hinausragen.
 
-<sup>3</sup> Der Grenzabstand von freistehenden Mauern, Stützmauern und Einfriedungen, die mehr als 1.50 m über das massgebende Terrain hinausragen, richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung[^33].
+<sup>3</sup> Der Grenzabstand von freistehenden Mauern, Stützmauern und Einfriedungen, die mehr als 1.50 m über das massgebende Terrain hinausragen, richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung[^32].
 
 ###### Art. 95 \* 2. Grünhäge
 
@@ -929,9 +923,9 @@ beschliesst:
 - 2a. \* für geschuldete Grundbuchgebühren und ‑auslagen für eine Dauer von zwei Jahren seit ihrer Fälligkeit;
 - 3. für die der Kantonalen Sachversicherung geschuldeten Prämien auf eine Dauer von zwei Jahren seit ihrer Fälligkeit;
 - 4. für die dem kantonalen Hilfsfonds geschuldeten Abgaben auf eine Dauer von zwei Jahren seit ihrer Fälligkeit;
-- 5. \* für die Forderungen aus Konzessionen gemäss dem Gewässergesetz[^34] auf eine Dauer von zwei Jahren seit ihrer Fälligkeit;
+- 5. \* für die Forderungen aus Konzessionen gemäss dem Gewässergesetz[^33] auf eine Dauer von zwei Jahren seit ihrer Fälligkeit;
 - 6. \* für die Betriebs- und Anschlussgebühren zugunsten der Inhaber von Wasserversorgungs- und Abwasseranlagen auf eine Dauer von zwei Jahren seit ihrer Fälligkeit;
-- 7. für die Forderungen aus Bewilligungen und Verleihungen gemäss dem Bergregalgesetz[^35] auf eine Dauer von zwei Jahren seit ihrer Fälligkeit;
+- 7. für die Forderungen aus Bewilligungen und Verleihungen gemäss dem Bergregalgesetz[^34] auf eine Dauer von zwei Jahren seit ihrer Fälligkeit;
 - 8. für die gestützt auf die kantonale Gesetzgebung geschuldeten Beiträge an die Kosten der Erstellung, des Ausbaus und des Betriebs von Strassen, Bodenverbesserungen, Güterzusammenlegungen und Abwasserbeseitigungsanlagen auf die Dauer von zehn Jahren seit ihrer Fälligkeit;
 - 9. für die Kosten von im Vollstreckungsverfahren auf Anweisung der zuständigen Behörde des Kantons oder der Gemeinde ausgeführten Arbeiten.
 
@@ -1014,11 +1008,11 @@ beschliesst:
 
 ###### Art. 130 Flurgenossenschaften
 
-<sup>1</sup> Die Bestimmungen über Flurgenossenschaften gemäss Art. 99–112 des Gesetzes vom 30. April 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch)[^36] bleiben in Kraft.
+<sup>1</sup> Die Bestimmungen über Flurgenossenschaften gemäss Art. 99–112 des Gesetzes vom 30. April 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch)[^35] bleiben in Kraft.
 
 ###### Art. 131 Änderung des Bürgerrechtsgesetzes
 
-<sup>1</sup> Art. 4 des Gesetzes vom 27. April 1969 über Erwerb und Verlust des Kantons- und Gemeindebürgerrechts (Bürgerrechtsgesetz)[^37] wird aufgehoben.
+<sup>1</sup> Art. 4 des Gesetzes vom 27. April 1969 über Erwerb und Verlust des Kantons- und Gemeindebürgerrechts (Bürgerrechtsgesetz)[^36] wird aufgehoben.
 
 ###### Art. 132 \* Vollzug
 
@@ -1026,13 +1020,13 @@ beschliesst:
 
 ###### Art. 133 Rechtskraft
 
-<sup>1</sup> Dieses Gesetz tritt mit Ausnahme von Abs. 2 unter dem Vorbehalt der Genehmigung durch den Bundesrat mit der Annahme durch die Landsgemeinde in Kraft[^38].
+<sup>1</sup> Dieses Gesetz tritt mit Ausnahme von Abs. 2 unter dem Vorbehalt der Genehmigung durch den Bundesrat mit der Annahme durch die Landsgemeinde in Kraft[^37].
 
 <sup>2</sup> Art. 131 tritt rückwirkend auf den 1. Januar 1988 in Kraft.
 
 <sup>3</sup> Dieses Gesetz ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
-<sup>4</sup> Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April 1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches[^39]; vorbehalten bleibt Art. 130.
+<sup>4</sup> Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April 1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches[^38]; vorbehalten bleibt Art. 130.
 
 A 1988, 875
 
@@ -1212,6 +1206,7 @@ A 1988, 875
 | 23.10.2024 | 01.01.2026 | Art. 65 Abs. 3 | eingefügt | 2025-052 |
 | 23.10.2024 | 01.01.2026 | Art. 128c | eingefügt | 2025-052 |
 | 27.11.2024 | 01.04.2025 | Art. 89 Abs. 2 | geändert | 2025-016 |
+| 26.11.2025 | 01.07.2026 | Art. 93 | aufgehoben | 2026-024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1374,6 +1369,7 @@ A 1988, 875
 | Art. 85 Abs. 1 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
 | Art. 86 | 28.04.1996 | 28.04.1996 | aufgehoben | A 1996, 569 |
 | Art. 89 Abs. 2 | 27.11.2024 | 01.04.2025 | geändert | 2025-016 |
+| Art. 93 | 26.11.2025 | 01.07.2026 | aufgehoben | 2026-024 |
 | Art. 94 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
 | Art. 95 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
 | Art. 117 Abs. 1, 2a. | 24.11.1999 | 01.03.2000 | eingefügt | A 1999 1751, A 2000, 178 |
@@ -1421,11 +1417,10 @@ A 1988, 875
 [^29]: SR 211.412.1
 [^30]: NG 611.1
 [^31]: NG 611.1
-[^32]: NG 622.1
-[^33]: NG 611.1
-[^34]: NG 631.1
-[^35]: NG 852.1
-[^36]: A 1911, 129, NG 211.0; vom Bundesrat genehmigt am 26. Mai 1911 (Fassung per Ende 1987)
-[^37]: NG 121.1
-[^38]: Vom Bundesrat genehmigt am 12. August 1988
-[^39]: A 1911, 129, NG 211.0; vom Bundesrat genehmigt am 26. Mai 1911 (Fassung per Ende 1987)
+[^32]: NG 611.1
+[^33]: NG 631.1
+[^34]: NG 852.1
+[^35]: A 1911, 129, NG 211.0; vom Bundesrat genehmigt am 26. Mai 1911 (Fassung per Ende 1987)
+[^36]: NG 121.1
+[^37]: Vom Bundesrat genehmigt am 12. August 1988
+[^38]: A 1911, 129, NG 211.0; vom Bundesrat genehmigt am 26. Mai 1911 (Fassung per Ende 1987)
