@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "721.11"
 title: "Vollzugsverordnung zum kantonalen Umweltschutzgesetz"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/231895/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260839/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12351"
 format: "pdf"
 ---
@@ -13,13 +13,14 @@ format: "pdf"
 Vollzugsverordnung
 zum kantonalen Umweltschutzgesetz *
 (Kantonale Umweltschutzverordnung, kUSV)
-vom 12. Juli 2005 (Stand 1. September 2023)
+vom 12. Juli 2005 (Stand 1. Juli 2026)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 59
 des Einführungsgesetzes vom 26. Januar 2005 zum Bundesgesetz über
 den Umweltschutz (Kantonales Umweltschutzgesetz)1),
 beschliesst:
+
 1 Organisation
 § 1
 
@@ -94,8 +95,8 @@ Die Landwirtschafts- und Umweltdirektion ordnet die erforderlichen zusätzlichen
 
 Amt für Umwelt und Energie *
 
-Das Amt für Umwelt und Energie nimmt die Aufgaben im Zusammenhang mit dem Katastrophenschutz im Sinne von Art. 10 des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) 3) und
-mit dem Vollzug der Störfallverordnung 4) wahr, soweit sie nicht einer
+Das Amt für Umwelt und Energie nimmt die Aufgaben im Zusammenhang mit dem Katastrophenschutz im Sinne von Art. 10 des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG)3) und
+mit dem Vollzug der Störfallverordnung4) wahr, soweit sie nicht einer
 anderen Instanz übertragen sind. *
 1
 
@@ -133,7 +134,7 @@ Energie;
 3.
 die unverzügliche Benachrichtigung der zuständigen Stellen;
 4.
-unter Vorbehalt der kantonalen Notstandsgesetzgebung 6) je nach
+unter Vorbehalt der kantonalen Notstandsgesetzgebung6) je nach
 Ereignis die Alarmierung der Bevölkerung und das Erteilen von
 Verhaltensanweisungen.
 2
@@ -258,7 +259,7 @@ Das Amt für Umwelt und Energie vollzieht die Bestimmungen der Verordnung über 
 
 Sonderabfälle
 
-Das Amt für Umwelt und Energie vollzieht die Bestimmungen der Verordnung über den Verkehr mit Abfällen (VeVA) 13), soweit der Vollzug
+Das Amt für Umwelt und Energie vollzieht die Bestimmungen der Verordnung über den Verkehr mit Abfällen (VeVA)13), soweit der Vollzug
 nicht einer anderen Instanz übertragen ist. *
 1
 
@@ -385,7 +386,7 @@ ordnet die Sanierung bestehender, ortsfester Anlagen an, legt die
 Sanierungsfristen fest und genehmigt die Sanierungsprojekte;
 2.
 gewährt Erleichterungen bei der Errichtung neuer oder der Sanierung bestehender ortsfester Anlagen und hält die zulässigen
-Lärmimmissionen fest (Art. 7 Abs. 2, Art. 14 und Art. 37a LSV 18));
+Lärmimmissionen fest (Art. 7 Abs. 2, Art. 14 und Art. 37a LSV18));
 3.
 verpflichtet Eigentümerinnen und Eigentümer bestehender, lärmexponierter Gebäude generell, deren Fenster gegen Schall zu
 dämmen (Art. 10 und 15 LSV).
@@ -566,7 +567,7 @@ Bauzonen.
 
 Amt für Umwelt und Energie *
 
-Das Amt für Umwelt und Energie vollzieht die Aufgaben nach der Verordnung über die Umweltverträglichkeitsprüfung (UVPV) 29), soweit der
+Das Amt für Umwelt und Energie vollzieht die Aufgaben nach der Verordnung über die Umweltverträglichkeitsprüfung (UVPV)29), soweit der
 Vollzug nicht einer anderen Instanz übertragen ist. *
 1
 
@@ -622,7 +623,7 @@ SR 814.011
 
 eine umfassende Prüfung der Umweltverträglichkeit nicht möglich, wird diese Anlage jedoch durch den Plan derart vorbestimmt,
 dass das Projekt in dem gemäss Anhang massgeblichen Verfahren nicht mehr umfassend überprüft werden kann, findet eine
-mehrstufige UVP im Sinne von Art. 6 UVPV 31) statt. Für deren erste Stufe ist das Verfahren gemäss Ziff. 1 und für deren zweite
+mehrstufige UVP im Sinne von Art. 6 UVPV31) statt. Für deren erste Stufe ist das Verfahren gemäss Ziff. 1 und für deren zweite
 Stufe das Verfahren nach dem Anhang massgeblich.
 
 11 … *
@@ -741,7 +742,7 @@ ausgebaut werden
 
 Verfahren betreffend
 Ausführungsprojekt
-(Art. 33 Strassengesetz; StrG)39)
+(Art. 31 ff. Strassengesetz; StrG)39) *
 
 11.3
 
@@ -963,14 +964,9 @@ Abfällen; Abfallverordnung, VVEA47) *
 Reaktordeponien Deponien der Typen analog Nr. 40.4 *
 C, D und E *
 
-40.6 * …
-
-…
-
 40.7
 
-Abfallanlagen: a. Anlagen für die Tren- umweltschutzrechtlinung oder mechanische Behandlung
-ches Errichtungsbewilvon mehr als 10'000 t Abfällen pro
+Abfallanlagen: a. Anlagen für die Tren- umweltschutzrechtlinung oder mechanische Behandlung ches Errichtungsbewilvon mehr als 10'000 t Abfällen pro
 ligungsverfahren (Art.
 Jahr; b. Anlagen für die biologische
 19 Abs. 1 des kantoBehandlung von mehr als 5'000 t Ab- nalen Umweltschutzfällen pro Jahr; c. Anlagen für die ther- gesetzes)48)
@@ -1006,6 +1002,11 @@ nungs- und Baugesetz, PBG) *
 Terrainveränderungen von mehr als
 5'000 m² für Schneesportanlagen
 
+60.4
+
+Beschneiungsanlagen, sofern die be- analog Nr. 60.2
+schneibare Fläche über 50'000 m² beträgt
+
 47)
 48)
 
@@ -1020,11 +1021,6 @@ analog Nr. 60.2
 Nr.
 
 Titel / Anlagetyp
-
-60.4
-
-Beschneiungsanlagen, sofern die be- analog Nr. 60.2
-schneibare Fläche über 50'000 m² beträgt
 
 60.5
 
@@ -1085,11 +1081,19 @@ analog Nr. 70.1
 Betriebsfläche oder einer Produktionskapazität von mehr als 1'000 t pro Jahr
 zur Synthese von chemischen Produkten
 
+70.5a
+
+Anlagen mit einer Produktionskapazität von mehr als 100 t pro Jahr zur
+Synthese von Pflanzenschutzmittel ,
+Biozid- und Arzneimittelwirkstoffen
+
 49)
 
 Massgebliches Verfahren
 
 analog Nr. 60.2
+
+analog Nr. 70.1
 
 SR 822.11
 
@@ -1101,14 +1105,6 @@ Nr.
 Titel / Anlagetyp
 
 Massgebliches Verfahren
-
-70.5a
-
-Anlagen mit einer Produktionskapazität von mehr als 100 t pro Jahr zur
-Synthese von Pflanzenschutzmittel ,
-Biozid- und Arzneimittelwirkstoffen
-
-analog Nr. 70.1
 
 70.6
 
@@ -1172,32 +1168,32 @@ Gesamtmeliorationen von mehr als
 Gesamtmeliorationen mit Bewässerun- analog Nr. 80.1a
 gen oder Entwässerungen von Kulturland von mehr als 20 ha oder Terrainveränderungen von mehr als 5 ha
 
+80.1c
+
+Landwirtschaftliche Gesamterschliessungsprojekte von mehr als 400 ha
+
+50)
+
+NG 622.1
+
 18
 
 analog Nr. 70.1
 Baubewilligungsverfahren (Art. 141 ff. Planungs- und Baugesetz, PBG) *
+
+Verfahren betreffend
+Ausführungsprojekt
+(Art. 33 StrG)50)
 
 721.11
 Nr.
 
 Titel / Anlagetyp
 
-Massgebliches Verfahren
-
-80.1c
-
-Landwirtschaftliche Gesamterschliessungsprojekte von mehr als 400 ha
-
-Verfahren betreffend
-Ausführungsprojekt
-(Art. 33 StrG)50)
-
 80.2
 
-Forstliche Erschliessungsprojekte von
+Forstliche Erschliessungsprojekte von analog Nr. 80.1c
 mehr als 400 ha
-
-analog Nr. 80.1c
 
 80.3
 
@@ -1221,6 +1217,19 @@ Einkaufszentren und Fachmärkte mit
 einer Verkaufsfläche von mehr als
 7'500 m²
 
+80.6
+
+Güterumschlagsplätze und Verteilzen- analog Nr. 80.1a
+tren mit einer Lagerfläche von mehr
+als 20'000 m² Lagerfläche oder einem
+Lagervolumen von mehr als
+120'000 m³
+
+51)
+52)
+
+Massgebliches Verfahren
+
 1. Stufe: Nutzungsplanungsverfahren (Art.
 80 ff. BauG), sofern
 kein Sondernutzungsplanverfahren im Sinne von § 36a der
@@ -1230,12 +1239,8 @@ ist; 2. Stufe: Baubewilligungsverfahren (Art.
 141 ff. Planungs- und
 Baugesetz, PBG) *
 
-NG 622.1
 SR 910.91
-52)
 NG 721.11
-50)
-51)
 
 19
 
@@ -1244,25 +1249,13 @@ Nr.
 
 Titel / Anlagetyp
 
-80.6
-
-Güterumschlagsplätze und Verteilzen- analog Nr. 80.1a
-tren mit einer Lagerfläche von mehr
-als 20'000 m² Lagerfläche oder einem
-Lagervolumen von mehr als
-120'000 m³
+Massgebliches Verfahren
 
 80.7
 
 Ortsfeste Funkanlagen (nur Sendeein- analog Nr. 80.1a
 richtungen) mit 500 kW oder mehr
 Sendeleistung
-
-80.8 * …
-
-Massgebliches Verfahren
-
-…
 
 80.9 * Anlagen zur Grundwasserfassung
 Konzessionsverfahren
@@ -1277,6 +1270,7 @@ NG 631.1
 20
 
 721.11
+
 Änderungstabelle - Nach Beschluss
 Beschluss Inkrafttreten Element
 
@@ -1820,6 +1814,14 @@ Titel geändert 2023-018
 geändert
 
 2023-018
+
+09.06.2026 01.07.2026
+
+§ A1-1 Abs. 1, Tabelle, "11.2" / "Massgebli- geändert
+ches Verfahren"
+
+2026-025
+
 2023-018
 2023-018
 2023-018
@@ -1827,6 +1829,7 @@ geändert
 23
 
 721.11
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -2201,6 +2204,13 @@ geändert
 
 A 2011, 982
 
+§ A1-1 Abs. 1, Tabelle, "11.2" / "Massgebli- 09.06.2026 01.07.2026
+ches Verfahren"
+
+geändert
+
+2026-025
+
 § A1-1 Abs. 1, Tabelle, "11.4" / "Massgebli- 25.11.2014 01.01.2015
 ches Verfahren"
 
@@ -2309,14 +2319,6 @@ geändert
 
 A 2020, 2031
 
-§ A1-1 Abs. 1, Tabelle, "40.6"
-
-aufgehoben
-
-A 2020, 2031
-
-13.10.2020 01.11.2020
-
 25
 
 721.11
@@ -2325,6 +2327,14 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A1-1 Abs. 1, Tabelle, "40.6"
+
+13.10.2020 01.11.2020
+
+aufgehoben
+
+A 2020, 2031
 
 § A1-1 Abs. 1, Tabelle, "40.9" / "Massgebli- 25.11.2014 01.01.2015
 ches Verfahren"
