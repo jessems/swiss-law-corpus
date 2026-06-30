@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161.1"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2022-10-01"
-source: "https://zh.odat.ch/cc/161.1-118.html"
+version: "2026-07-01"
+source: "https://zh.odat.ch/cc/161.1-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22254"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -161,20 +161,20 @@ Der Kanton und die Gemeinden versenden Dokumente, die nicht oder nur mit unverh�
 - j. Mitteilung der Wahl an die Gewählten (§ 106 GPR),
 - k. Nachrückenlassen einer Ersatzperson (§ 108 Abs. 1 GPR).
 
-<sup>3</sup> Die übrigen Aufgaben werden vom Statistischen Amt erfüllt. Abweichende Bestimmungen dieser Verordnung bleiben vorbehalten.
+<sup>3</sup> Die übrigen Aufgaben werden vom Amt für Statistik und Daten[^15] erfüllt. Abweichende Bestimmungen dieser Verordnung bleiben vorbehalten.
 
 ###### § 14 b. Bei eidgenössischen Wahlen und Abstimmungen
 
-Das Statistische Amt des Kantons ist
+Das Amt für Statistik und Daten[^15] des Kantons ist
 
 - a. kantonale Zentralstelle gemäss Art. 5 der eidgenössischen Verordnung über die politischen Rechte[^6] bei eidgenössischen Abstimmungen,
 - b. kantonales Wahlbüro gemäss Art. 7a der eidgenössischen Verordnung[^6] bei Nationalratswahlen.
 
 ###### § 14a c. Bei kirchlichen Wahlen und Abstimmungen
 
-<sup>1</sup> Soweit bei kantonalen kirchlichen Erneuerungswahlen und Abstimmungen die Aufgaben der wahlleitenden Behörde dem Kanton übertragen werden (§ 17 a Abs. 2 lit. a und b Kirchengesetz vom 9. Juli 2007 [KiG][^15]), erfüllt die Direktion die Aufgaben nach § 13 Abs. 1 und 2 dieser Verordnung. Zudem setzt sie Frist nach §§ 49 Abs. 1 und 53 Abs. 1 GPR an und erklärt vorgeschlagene Personen als gewählt (§ 54 a Abs. 1 GPR). Die übrigen übertragenen Aufgaben werden vom Statistischen Amt erfüllt.[^14]
+<sup>1</sup> Soweit bei kantonalen kirchlichen Erneuerungswahlen und Abstimmungen die Aufgaben der wahlleitenden Behörde dem Kanton übertragen werden (§ 17 a Abs. 2 lit. a und b Kirchengesetz vom 9. Juli 2007 [KiG][^16]), erfüllt die Direktion die Aufgaben nach § 13 Abs. 1 und 2 dieser Verordnung. Zudem setzt sie Frist nach §§ 49 Abs. 1 und 53 Abs. 1 GPR an und erklärt vorgeschlagene Personen als gewählt (§ 54 a Abs. 1 GPR). Die übrigen übertragenen Aufgaben werden vom Amt für Statistik und Daten[^15] erfüllt.[^14]
 
-<sup>2</sup> Bei kantonalen kirchlichen Ersatzwahlen werden alle dem Kanton übertragenen Aufgaben vom Statistischen Amt erfüllt.
+<sup>2</sup> Bei kantonalen kirchlichen Ersatzwahlen werden alle dem Kanton übertragenen Aufgaben vom Amt für Statistik und Daten[^15] erfüllt.
 
 ###### § 15 Wahlbüro – a. Präsidentin oder Präsident
 
@@ -222,9 +222,11 @@ Der Bezirksrat bezeichnet die amtlichen Publikationsorgane des Bezirks und verö
 
 ## 3. Allgemeine Verfahrensbestimmungen für Wahlen
 
-*Kehrordnung der Erneuerungswahlen*
+###### § 23[^10] Kehrordnung der Erneuerungswahlen
 
-| § 23.<sup>[^10]</sup> <sup>1</sup>Die Erneuerungswahlen Amt | finden wie folgt Amtsdauer | statt: Erste Wahl gemäss dieser Verordnung |
+<sup>1</sup> Die Erneuerungswahlen finden wie folgt statt:
+
+| Amt | Amtsdauer | Erste Wahl gemäss dieser Verordnung |
 |---|---|---|
 | a. Nationalrat, Ständerat | 4 Jahre | 2007 |
 | b. Kantonsrat, Regierungsrat | 4 Jahre | 2007 |
@@ -232,9 +234,10 @@ Der Bezirksrat bezeichnet die amtlichen Publikationsorgane des Bezirks und verö
 | d. Bezirksgerichte | 6 Jahre | 2008 |
 | e. Notarinnen und Notare | 4 Jahre | 2006 |
 | f.<sup>[^3]</sup> Gemeindebehörden, Gemeindeparlament | 4 Jahre | 2006 |
-| g. Friedensrichterinnen und Friedensrichter h. . . .<sup>[^16]</sup> | 6 Jahre | 2009 |
+| g. Friedensrichterinnen und Friedensrichter | 6 Jahre | 2009 |
+| h. . . .<sup>[^17]</sup> |  |  |
 
-<sup>2</sup> Die Erneuerungswahlen für die Zürcher Mitglieder des Nationalrates und des Ständerates finden am zweitletzten Sonntag im Oktober statt (Art. 19 Abs. 1 Bundesgesetz über die politischen Rechte vom 17. Dezember 1976[^5]; Art. 82 Abs. 2 KV[^17]).
+<sup>2</sup> Die Erneuerungswahlen für die Zürcher Mitglieder des Nationalrates und des Ständerates finden am zweitletzten Sonntag im Oktober statt (Art. 19 Abs. 1 Bundesgesetz über die politischen Rechte vom 17. Dezember 1976[^5]; Art. 82 Abs. 2 KV[^18]).
 
 ## 4. Vorverfahren bei Mehrheitswahlen
 
@@ -255,7 +258,7 @@ Der Bezirksrat bezeichnet die amtlichen Publikationsorgane des Bezirks und verö
 
 <sup>4</sup> Der Wahlvorschlag kann mit einer Kurzbezeichnung versehen werden.
 
-<sup>5</sup> Abs. 3 gilt auch für Begehren um Durchführung einer Bestätigungswahl an der Urne für Pfarrerinnen und Pfarrer (§ 13 Abs. 3 KiG[^15]). Solche Begehren können nicht eingesehen werden.[^18]
+<sup>5</sup> Abs. 3 gilt auch für Begehren um Durchführung einer Bestätigungswahl an der Urne für Pfarrerinnen und Pfarrer (§ 13 Abs. 3 KiG[^16]). Solche Begehren können nicht eingesehen werden.[^19]
 
 ###### § 25 Prüfung
 
@@ -353,7 +356,7 @@ Die wahlleitende Behörde prüft, ob
 
 <sup>3</sup> Er enthält zudem ein einziges Feld für die Unterschrift der stimmberechtigten Person (§ 68 Abs. 1 und Abs. 3 und § 69 Abs. 1 lit. a GPR).
 
-###### § 31[^19]
+###### § 31[^20]
 
 ###### § 32 Wohnsitzwechsel
 
@@ -407,7 +410,7 @@ Wer während der letzten vier Wochen vor einem Urnengang den politischen Wohnsit
 
 <sup>2</sup> Zeigt sich während des Auszählens, dass eine unter «Vereinzelte» fallende Person gewählt werden könnte, kann die Präsidentin oder der Präsident der wahlleitenden Behörde anordnen, dass auch deren Stimmen einzeln ausgezählt werden.
 
-<sup>3</sup> Bei kantonalen Wahlen werden die Entscheide nach Abs. 1 und 2 vom Statistischen Amt getroffen.[^10]
+<sup>3</sup> Bei kantonalen Wahlen werden die Entscheide nach Abs. 1 und 2 vom Amt für Statistik und Daten[^15] getroffen.[^10]
 
 ###### § 39[^14] Beginn der Bearbeitung und Auszählung
 
@@ -454,7 +457,7 @@ Stimmzettelkuverts, die von den Gemeindeangestellten im Rahmen der Vorprüfung n
 
 <sup>3</sup> Die Ungültigkeitsgründe gemäss §§ 72 Abs. 1 und 98 Abs. 1 GPR bleiben vorbehalten.
 
-###### § 44[^19]
+###### § 44[^20]
 
 ###### § 45[^14] Stempelung bei gedruckten Wahlzetteln
 
@@ -540,7 +543,7 @@ Die vorstehenden Vorschriften über Mehrheitswahlen gelten auch für die Wahl de
 
 ###### § 52[^14] Mehrfachkandidaturen
 
-Eine Person darf nur auf einem Wahlvorschlag zur Wahl vorgeschlagen werden. Andernfalls entfernt das Statistische Amt ihren Namen von allen Wahlvorschlägen.
+Eine Person darf nur auf einem Wahlvorschlag zur Wahl vorgeschlagen werden. Andernfalls entfernt das Amt für Statistik und Daten[^15] ihren Namen von allen Wahlvorschlägen.
 
 ###### § 53[^14] Listen
 
@@ -548,13 +551,13 @@ Die Angaben auf den Listen entsprechen jenen auf den gedruckten Wahlzetteln gem�
 
 ###### § 54 Zusammenstellung der Kandidierenden
 
-<sup>1</sup> Das Statistische Amt stellt die Namen der Personen, die auf den Listen des Wahlkreises genannt sind, in alphabetischer Reihenfolge zusammen, unter Angabe der Listenbezeichnung und der Listennummer.[^14]
+<sup>1</sup> Das Amt für Statistik und Daten[^15] stellt die Namen der Personen, die auf den Listen des Wahlkreises genannt sind, in alphabetischer Reihenfolge zusammen, unter Angabe der Listenbezeichnung und der Listennummer.[^14]
 
 <sup>2</sup> Sie macht die Zusammenstellung den Wahlbüros der Gemeinden bekannt.
 
 ###### § 55 Listengruppen
 
-<sup>1</sup> Listen werden als Listengruppe behandelt, wenn a.[^10] die Vertreterinnen oder Vertreter der Unterzeichnenden der Listen eine entsprechende schriftliche Erklärung gegenüber dem Statistischen Amt abgegeben haben,
+<sup>1</sup> Listen werden als Listengruppe behandelt, wenn a.[^10] die Vertreterinnen oder Vertreter der Unterzeichnenden der Listen eine entsprechende schriftliche Erklärung gegenüber dem Amt für Statistik und Daten[^15] abgegeben haben,
 
 - b. sämtliche Listen aus verschiedenen Wahlkreisen stammen,
 - c. die Listen die gleiche Bezeichnung tragen.
@@ -592,7 +595,7 @@ Die Angaben auf den Listen entsprechen jenen auf den gedruckten Wahlzetteln gem�
 - a. die technischen Hilfsmittel, die für die Zählung der Wahlzettel eingesetzt worden sind,
 - b. Ordnungswidrigkeiten und die getroffenen Anordnungen.
 
-<sup>3</sup> Die Protokolle des Wahlbüros oder der Stimmkreise werden direkt dem Statistischen Amt übermittelt.[^10]
+<sup>3</sup> Die Protokolle des Wahlbüros oder der Stimmkreise werden direkt dem Amt für Statistik und Daten[^15] übermittelt.[^10]
 
 ###### § 58 Publikation
 
@@ -605,7 +608,7 @@ Die Direktion veröffentlicht:
 
 ## 10. Weitere Wahlen
 
-###### § 59[^16][^20] Ständerat
+###### § 59[^17][^21] Ständerat
 
 Der Versand des Stimmmaterials an Auslandschweizerinnen und Auslandschweizer und deren Stimmabgabe an der Urne richten sich nach Art. 12 und 13 der Auslandschweizerverordnung vom 7. Oktober 2015[^12].
 
@@ -667,15 +670,15 @@ Bei der Veröffentlichung der Volksinitiative im Amtsblatt wird neben den in § 
 
 ###### § 65c[^10] Information und Terminplanung
 
-<sup>1</sup> Die Staatskanzlei teilt der zuständigen Direktion den Beginn der Sammelfrist einer Volksinitiative mit. Die zuständige Direktion teilt der Staatskanzlei mit, welche Form die Initiative aufweist (Art. 25 Abs. 1 KV[^17]).
+<sup>1</sup> Die Staatskanzlei teilt der zuständigen Direktion den Beginn der Sammelfrist einer Volksinitiative mit. Die zuständige Direktion teilt der Staatskanzlei mit, welche Form die Initiative aufweist (Art. 25 Abs. 1 KV[^18]).
 
 <sup>2</sup> Die Direktion der Justiz und des Innern teilt der Staatskanzlei die Einreichung der Unterschriftenlisten für eine Volksinitiative mit.
 
 <sup>3</sup> Die Staatskanzlei erstellt für jede eingereichte Volksinitiative eine Terminplanung und führt sie laufend nach. Sie setzt die zuständige Direktion über die Terminplanung in Kenntnis. Diese ist öffentlich einsehbar.
 
-<sup>4</sup> In begründeten Fällen kann die Staatskanzlei in Absprache mit der Geschäftsleitung des Kantonsrates eine von den vorstehenden Bestimmungen abweichende Terminplanung festlegen. Sie beachtet dabei die Fristvorgaben der Verfassung[^17].
+<sup>4</sup> In begründeten Fällen kann die Staatskanzlei in Absprache mit der Geschäftsleitung des Kantonsrates eine von den vorstehenden Bestimmungen abweichende Terminplanung festlegen. Sie beachtet dabei die Fristvorgaben der Verfassung[^18].
 
-§§ 65 d–65 f.[^21]
+§§ 65 d–65 f.[^22]
 
 ###### § 66 Rückzug der Volksinitiative
 
@@ -691,11 +694,11 @@ Bei der Veröffentlichung der Volksinitiative im Amtsblatt wird neben den in § 
 
 <sup>1</sup> Bei Einzelinitiativen lässt die Geschäftsleitung des Kantonsrates prüfen, ob wenigstens eine Urheberin oder ein Urheber im Kanton stimmberechtigt ist.
 
-<sup>2</sup> Für die Begründung von Einzel- und Behördeninitiativen im Kantonsrat gilt § 138 c GPR sinngemäss.[^22]
+<sup>2</sup> Für die Begründung von Einzel- und Behördeninitiativen im Kantonsrat gilt § 138 c GPR sinngemäss.[^23]
 
 # IV. Teil: Kantonales Referendum
 
-###### § 68[^23]
+###### § 68[^24]
 
 <sup>1</sup> Für Volksreferenden gelten die §§ 64 und 65 sinngemäss.
 
@@ -703,7 +706,7 @@ Bei der Veröffentlichung der Volksinitiative im Amtsblatt wird neben den in § 
 
 <sup>3</sup> Referenden können nicht zurückgezogen werden.
 
-# V. Teil: Volksinitiativen in Zweckverbänden[^24]
+# V. Teil: Volksinitiativen in Zweckverbänden[^25]
 
 ###### § 69[^3] Zweckverbände ohne Delegiertenversammlung – a. Vorbereitung und Zustandekommen
 
@@ -720,43 +723,43 @@ Für die Vorbereitung und das Zustandekommen von Volksinitiativen gelten §§ 12
 
 <sup>2</sup> In dem Umfang, in dem der Verbandsvorstand die Initiative für gültig hält, unterbreitet er sie den Stimmberechtigten innert zwölf Monaten nach ihrer Einreichung zur Abstimmung an der Urne.
 
-<sup>3</sup> Der Verbandsvorstand kann den Stimmberechtigten einen Gegenvorschlag zur Initiative beantragen. In diesem Fall findet die Volksabstimmung über die Initiative und den Gegenvorschlag innert 18 Monaten nach Einreichung der Initiative statt. Für den Gegenvorschlag gilt § 138 b GPR.[^25]
+<sup>3</sup> Der Verbandsvorstand kann den Stimmberechtigten einen Gegenvorschlag zur Initiative beantragen. In diesem Fall findet die Volksabstimmung über die Initiative und den Gegenvorschlag innert 18 Monaten nach Einreichung der Initiative statt. Für den Gegenvorschlag gilt § 138 b GPR.[^26]
 
-###### § 71[^21][^24] c. Rückzug
+###### § 71[^22][^25] c. Rückzug
 
 <sup>1</sup> Die Mehrheit der Mitglieder des Initiativkomitees kann die Volksinitiative mit schriftlicher Erklärung an den Verbandsvorstand zurückziehen.
 
 <sup>2</sup> Der Rückzug ist nicht mehr möglich, nachdem der Verbandsvorstand die Urnenabstimmung angeordnet hat.
 
-###### § 72[^24] d. Umsetzung von allgemeinen Anregungen
+###### § 72[^25] d. Umsetzung von allgemeinen Anregungen
 
 Wird die Volksinitiative oder der Gegenvorschlag in der Form der allgemeinen Anregung von den Stimmberechtigten angenommen, arbeitet der Verbandsvorstand eine Umsetzungsvorlage aus und bringt sie innert 18 Monaten nach der ersten Abstimmung zur Abstimmung.
 
 ###### § 73 Zweckverbände mit Delegiertenversammlung
 
-Für Volksinitiativen in Zweckverbänden mit Delegiertenversammlung gelten §§ 122–138 e GPR unter Beachtung folgender Besonderheiten[^25]:
+Für Volksinitiativen in Zweckverbänden mit Delegiertenversammlung gelten §§ 122–138 e GPR unter Beachtung folgender Besonderheiten[^26]:
 
 - a. An die Stelle des Regierungsrates oder der Direktion tritt der Verbandsvorstand, an die Stelle des Kantonsrates die Delegiertenversammlung.
 - b. An die Stelle des Amtsblattes tritt das Publikationsorgan des Zweckverbands.
 - c. Das Referendum richtet sich nach § 159 Abs. 1 und 2 GPR.
 
-# VI.[^26] Teil: Straf- und Schlussbestimmungen[^10]
+# VI.[^27] Teil: Straf- und Schlussbestimmungen[^10]
 
-###### § 74[^27][^26] Strafbestimmung
+###### § 74[^28][^27] Strafbestimmung
 
 Wer eine stimmberechtigte Person durch Vorspiegelung oder Unterdrückung von Tatsachen dazu veranlasst, einen Wahlvorschlag oder eine Unterschriftenliste für eine Volksinitiative oder ein Volksreferendum zu unterzeichnen, wird mit Busse bestraft.
 
-###### § 75[^26] Aufhebung bisherigen Rechts
+###### § 75[^27] Aufhebung bisherigen Rechts
 
 Die Verordnung über die Wahlen und Abstimmungen vom 2. Mai 1984 wird aufgehoben.
 
-###### § 76[^26] Inkrafttreten
+###### § 76[^27] Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 # Übergangsbestimmungen zur Änderung vom 16. April 2014
 
-(OS 69, 273)[^28]
+(OS 69, 273)[^29]
 
 <sup>1</sup> Die Gemeinden übergeben der Stadt Zürich die Daten und Akten, die zur Führung des zentralen Stimmregisters für Auslandschweizerinnen und Auslandschweizer notwendig sind, gemäss Anweisungen des Statistischen Amtes.
 
@@ -778,19 +781,20 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 [^12]: SR 195.11.
 [^13]: Eingefügt durch RRB vom 31. August 2022 (OS 77, 413; ABl 2022-09-02). In Kraft seit 1. Oktober 2022.
 [^14]: Fassung gemäss RRB vom 31. August 2022 (OS 77, 413; ABl 2022-09-02). In Kraft seit 1. Oktober 2022.
-[^15]: LS 180.1.
-[^16]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 767; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^17]: LS 101.
-[^18]: Fassung gemäss RRB vom 20. Dezember 2017 (OS 73, 123; ABl 2018-01-12). In Kraft seit 1. April 2018.
-[^19]: Aufgehoben durch RRB vom 31. August 2022 (OS 77, 413; ABl 2022-09-02). In Kraft seit 1. Oktober 2022.
-[^20]: Eingefügt durch RRB vom 13. September 2017 (OS 72, 526; ABl 2017-09-22). In Kraft seit 1. Januar 2018.
-[^21]: Aufgehoben durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
-[^22]: Fassung gemäss Berichtigung vom 24. April 2019 (OS 74, 171). In Kraft seit 24. April 2019.
-[^23]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 136; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
-[^24]: Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
-[^25]: Fassung gemäss RRB vom 31. Januar 2018 (OS 73, 125; ABl 2018-02-09). In Kraft seit 1. April 2018.
-[^26]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
-[^27]: Eingefügt durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
-[^28]: Eingefügt durch RRB vom 16. April 2014 (OS 69, 273; ABl 2014-04-25). In Kraft seit 1. Juli 2014.
-[^29]: Obsolet.
-[^30]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
+[^15]: Fassung gemäss RRB vom 25. März 2026 (OS 81, 303; ABl 2026-04-17). In Kraft seit 1. Juli 2026.
+[^16]: LS 180.1.
+[^17]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 767; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^18]: LS 101.
+[^19]: Fassung gemäss RRB vom 20. Dezember 2017 (OS 73, 123; ABl 2018-01-12). In Kraft seit 1. April 2018.
+[^20]: Aufgehoben durch RRB vom 31. August 2022 (OS 77, 413; ABl 2022-09-02). In Kraft seit 1. Oktober 2022.
+[^21]: Eingefügt durch RRB vom 13. September 2017 (OS 72, 526; ABl 2017-09-22). In Kraft seit 1. Januar 2018.
+[^22]: Aufgehoben durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
+[^23]: Fassung gemäss Berichtigung vom 24. April 2019 (OS 74, 171). In Kraft seit 24. April 2019.
+[^24]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 136; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
+[^25]: Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^26]: Fassung gemäss RRB vom 31. Januar 2018 (OS 73, 125; ABl 2018-02-09). In Kraft seit 1. April 2018.
+[^27]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^28]: Eingefügt durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
+[^29]: Eingefügt durch RRB vom 16. April 2014 (OS 69, 273; ABl 2014-04-25). In Kraft seit 1. Juli 2014.
+[^30]: Obsolet.
+[^31]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
