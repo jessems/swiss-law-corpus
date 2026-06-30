@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Convention internationale du 1<sup>er</sup> novembre 1974 pour la sauvegarde de la vie humaine en mer"
 lang: "fr"
-version: "2026-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20260414/fr/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20260414-fr-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20260701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention internationale de 1974<br>pour la sauvegarde de la vie humaine en mer
 
 Conclue à Londres le 1<sup>er</sup> novembre 1974<br>Approuvée par l’Assemblée fédérale le 9 juin 1981[^1]<br>Instrument de ratification déposé par la Suisse le 1<sup>er</sup> octobre 1981<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1982
 
-(État le 14 avril 2026)
+(État le 1<sup>er</sup> juillet 2026)
 
 Les Gouvernements contractants,
 
@@ -350,5 +350,5 @@ Champ d’application de la convention le 14 avril 2026
 
 [^1]: RO 1982 127
 [^2]: RS 0.747.363.32
-[^3]: Cette annexe et ses amendements ne sont pas publiés au RO (RO 1984 256; 1985 1606; 1987 1050; 1990 595, 596; 1993 2513; 1997 463; 2024 618; 2025 286, 847). Il peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 33, 4010 Bâle.
+[^3]: Cette annexe et ses amendements ne sont pas publiés au RO (RO 1984 256; 1985 1606; 1987 1050; 1990 595, 596; 1993 2513; 1997 463; 2024 618; 2025 286, 847; 2026 397). Il peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 33, 4010 Bâle.
 [^4]: RS 0.120
