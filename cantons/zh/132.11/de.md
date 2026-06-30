@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2022-06-01"
-source: "https://zh.odat.ch/cc/132.11-117.html"
+version: "2026-07-01"
+source: "https://zh.odat.ch/cc/132.11-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23030"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,7 +22,7 @@ Der Regierungsrat beschliesst:
 
 ###### § 1 Stichtag und Zusammensetzung
 
-<sup>1</sup> Das Statistische Amt stellt den Einwohnerbestand gemäss § 8 lit. e des Finanzausgleichsgesetzes vom 12. Juli 2010 (FAG)[^3] fest. Massgebend ist der Hauptwohnsitz.
+<sup>1</sup> Das Amt für Statistik und Daten[^3] stellt den Einwohnerbestand gemäss § 8 lit. e des Finanzausgleichsgesetzes vom 12. Juli 2010 (FAG)[^4] fest. Massgebend ist der Hauptwohnsitz.
 
 <sup>2</sup> Die Erfassung des Einwohnerbestandes erfolgt jährlich. Stichtag ist der 31. Dezember.
 
@@ -36,9 +36,9 @@ Der Regierungsrat beschliesst:
 
 ###### § 2 Lieferung der Daten
 
-<sup>1</sup> Die Gemeinden sind für die Vollständigkeit, Richtigkeit und Rechtzeitigkeit der Datenlieferung an das Statistische Amt verantwortlich.
+<sup>1</sup> Die Gemeinden sind für die Vollständigkeit, Richtigkeit und Rechtzeitigkeit der Datenlieferung an das Amt für Statistik und Daten[^3] verantwortlich.
 
-<sup>2</sup> Unterbleibt die Lieferung oder ist sie unvollständig, kann das Statistische Amt Ergänzungen verlangen. Bleiben diese aus, kann es statistische Verfahren einsetzen, um den Einwohnerbestand zu berechnen.
+<sup>2</sup> Unterbleibt die Lieferung oder ist sie unvollständig, kann das Amt für Statistik und Daten[^3] Ergänzungen verlangen. Bleiben diese aus, kann es statistische Verfahren einsetzen, um den Einwohnerbestand zu berechnen.
 
 ## B. Steuerfüsse
 
@@ -56,7 +56,7 @@ Die Berechnung des Kantonsmittels der Gesamtsteuerfüsse gemäss § 8 lit. d FAG
 
 <sup>1</sup> Der Ertrag der allgemeinen Gemeindesteuern nach § 8 lit. f FAG umfasst bezogen auf ein Bemessungsjahr gemäss § 12 Abs. 3 und § 15 Abs. 3 FAG die Erträge folgender Steuern:
 
-- a. Einkommens- und Vermögenssteuern von natürlichen Personen gemäss § 187 Abs. 1 lit. a des Steuergesetzes vom 8. Juni 1997 (StG)[^4],
+- a. Einkommens- und Vermögenssteuern von natürlichen Personen gemäss § 187 Abs. 1 lit. a des Steuergesetzes vom 8. Juni 1997 (StG)[^5],
 - b. Gewinn- und Kapitalsteuern von juristischen Personen gemäss § 187 Abs. 1 lit. b StG,
 - c. Quellensteuern gemäss § 187 Abs. 1 lit. c und Abs. 2 StG.
 
@@ -98,34 +98,34 @@ Für die Berechnung des Kantonsmittels der relativen Steuerkraft gemäss § 8 li
 
 ## D. Meldung von Daten
 
-###### § 10 Politische Gemeinden an Statistisches Amt
+###### § 10 Politische Gemeinden an Amt für Statistik und Daten
 
-Die politischen Gemeinden übermitteln dem Statistischen Amt gemäss dessen Vorgaben:
+Die politischen Gemeinden übermitteln dem Amt für Statistik und Daten[^3] gemäss dessen Vorgaben:
 
 - a. bis 31. Januar einen Auszug aus dem Einwohnerregister mit den Angaben gemäss § 1 des vorangegangenen Jahres,
 - b. bis 31. Januar die Steuerfüsse des laufenden Jahres,
-- c. bis 31. Januar alle Änderungen der Gemeindeorganisation des vorangegangenen Jahres, die sich auf die vom Statistischen Amt zu liefernden Daten auswirken können,
+- c. bis 31. Januar alle Änderungen der Gemeindeorganisation des vorangegangenen Jahres, die sich auf die vom Amt für Statistik und Daten[^3] zu liefernden Daten auswirken können,
 - d. bis 31. März sämtliche für die Berechnung der absoluten Steuerkraft erforderlichen Angaben des vorangegangenen Jahres gemäss § 5.
 
-###### § 11 Bildungsdirektion an Statistisches Amt
+###### § 11 Bildungsdirektion an Amt für Statistik und Daten
 
-Die Bildungsstatistik der Bildungsdirektion meldet dem Statistischen Amt bis 31. März die Zahl der Schülerinnen und Schüler des vorangegangenen Jahres gemäss § 21.
+Die Bildungsstatistik der Bildungsdirektion meldet dem Amt für Statistik und Daten[^3] bis 31. März die Zahl der Schülerinnen und Schüler des vorangegangenen Jahres gemäss § 21.
 
 ###### § 12 Politische Gemeinden an ARE
 
 Die politischen Gemeinden melden dem Amt für Raumentwicklung des Kantons Zürich (ARE) bis 31. Januar alle Änderungen des vorangegangenen Jahres, die sich auf die Grösse ihres Gebiets auswirken.
 
-###### § 13 ARE an Statistisches Amt
+###### § 13 ARE an Amt für Statistik und Daten
 
 <sup>1</sup> Das ARE ermittelt die Fläche der Gemeinden (Gemeindegebiet) und das Neigungsgebiet der Gemeinden gemäss §§ 24 und 25.
 
-<sup>2</sup> Das ARE meldet die entsprechenden Werte bis 31. März dem Statistischen Amt.
+<sup>2</sup> Das ARE meldet die entsprechenden Werte bis 31. März dem Amt für Statistik und Daten[^3].
 
 ## E. Ausgleichsfaktoren
 
 ###### § 14 Bestand
 
-<sup>1</sup> Das Statistische Amt erhebt oder berechnet bis 15. Juni des dem Ausgleichsjahr vorangehenden Jahres (Vorjahr) zuhanden des Gemeindeamtes folgende für den Finanzausgleich massgebenden Faktoren (Ausgleichsfaktoren):
+<sup>1</sup> Das Amt für Statistik und Daten[^3] erhebt oder berechnet bis 15. Juni des dem Ausgleichsjahr vorangehenden Jahres (Vorjahr) zuhanden des Gemeindeamtes folgende für den Finanzausgleich massgebenden Faktoren (Ausgleichsfaktoren):
 
 - a. die Zahl der Einwohnerinnen und Einwohner der politischen Gemeinden und des Kantons gemäss § 1,
 - b. die Zahl der Einwohnerinnen und Einwohner unter 20 Jahren der politischen Gemeinden und des Kantons gemäss § 20,
@@ -170,9 +170,9 @@ Die politischen Gemeinden melden dem Amt für Raumentwicklung des Kantons Züric
 - a. der Ausgleichssteuerfuss gemäss § 24 Abs. 2 FAG,
 - b. der massgebende Gesamtsteuerfuss gemäss § 36 Abs. 3 FAG.
 
-## F. Ausgabenkompetenzen und Verfahren[^5]
+## F. Ausgabenkompetenzen und Verfahren[^6]
 
-###### § 15a[^6] Ausgabenkompetenzen
+###### § 15a[^7] Ausgabenkompetenzen
 
 Das Gemeindeamt entscheidet im Rahmen der Ausgabenkompetenz des Regierungsrates endgültig über Beiträge aus dem
 
@@ -191,7 +191,7 @@ Das Gemeindeamt entscheidet im Rahmen der Ausgabenkompetenz des Regierungsrates 
 
 ###### § 17 Veröffentlichung
 
-Das Statistische Amt veröffentlicht nach Ablauf der Rechtsmittelfrist die Ausgleichsfaktoren gemäss § 16 Abs. 1 umgehend elektronisch auf seiner Website. Es gibt an, welche der Ausgleichsfaktoren strittig sind.
+Das Amt für Statistik und Daten[^3] veröffentlicht nach Ablauf der Rechtsmittelfrist die Ausgleichsfaktoren gemäss § 16 Abs. 1 umgehend elektronisch auf seiner Website. Es gibt an, welche der Ausgleichsfaktoren strittig sind.
 
 ###### § 18 Festlegung der Beiträge
 
@@ -239,7 +239,7 @@ Folgende Aufgaben der funktionalen Gliederung sind in die Abgeltung des demograf
 
 - a. Bildung, ohne Bildungswesen Übriges,
 - b. Schulgesundheitsdienst,
-- c. [^7] Jugend, Kindertagesstätten.
+- c. [^8] Jugend, Kindertagesstätten.
 
 ###### § 23 Zahlung
 
@@ -247,11 +247,11 @@ Nach Erhalt des Beitrags zahlt die politische Gemeinde den Schulgemeinden den Be
 
 ## C. Geografisch-topografischer Sonderlastenausgleich
 
-###### § 24[^8] Bevölkerungsdichte
+###### § 24[^9] Bevölkerungsdichte
 
 <sup>1</sup> Als Bevölkerungsdichte gemäss § 21 Abs. 1 lit. a FAG gilt die Zahl der Einwohnerinnen und Einwohner pro Quadratkilometer Produktivfläche der politischen Gemeinde gemäss den Informationen der Bodenbedeckung der amtlichen Vermessung am Ende des Bemessungsjahres.
 
-<sup>2</sup> Die Produktivfläche entspricht dem Gebiet der politischen Gemeinde in Quadratkilometern (Gemeindegebiet) abzüglich der Fläche für Gewässer und der vegetationslosen Flächen ohne Abbau und Deponie gemäss Technischer Verordnung des VBS vom 10. Juni 1994 über die amtliche Vermessung[^9].
+<sup>2</sup> Die Produktivfläche entspricht dem Gebiet der politischen Gemeinde in Quadratkilometern (Gemeindegebiet) abzüglich der Fläche für Gewässer und der vegetationslosen Flächen ohne Abbau und Deponie gemäss Technischer Verordnung des VBS vom 10. Juni 1994 über die amtliche Vermessung[^10].
 
 <sup>3</sup> Massgebend ist die Formel 12 im Anhang zu dieser Verordnung.
 
@@ -350,9 +350,9 @@ Die Zahlung des vorläufigen Beitrags nach § 26 Abs. 2 FAG erfolgt Mitte des Au
 
 ###### § 36 c. Entschädigung
 
-<sup>1</sup> Die Direktion der Justiz und des Innern (Direktion) setzt die Entschädigung der oder des Vorsitzenden für jeweils vier Jahre fest. Massgebend sind die Ansätze, die gemäss § 4 Abs. 4 des Finanzkontrollgesetzes vom 30. Oktober 2000[^10] den Mitgliedern des begleitenden Ausschusses der Finanzkontrolle entrichtet werden.
+<sup>1</sup> Die Direktion der Justiz und des Innern (Direktion) setzt die Entschädigung der oder des Vorsitzenden für jeweils vier Jahre fest. Massgebend sind die Ansätze, die gemäss § 4 Abs. 4 des Finanzkontrollgesetzes vom 30. Oktober 2000[^11] den Mitgliedern des begleitenden Ausschusses der Finanzkontrolle entrichtet werden.
 
-<sup>2</sup> Die Gemeinden erhalten für ihre Vertretung eine Entschädigung entsprechend § 55 Abs. 2 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^11].
+<sup>2</sup> Die Gemeinden erhalten für ihre Vertretung eine Entschädigung entsprechend § 55 Abs. 2 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^12].
 
 ###### § 37 d. Sekretariat
 
@@ -406,13 +406,13 @@ Die Zahlung der vorläufigen Beiträge erfolgt Mitte des Ausgleichsjahres.
 
 Bei einer Kürzung des Beitrags erfolgt die Rückzahlung der Gemeinde 30 Tage nach Eintritt der Rechtskraft der entsprechenden Verfügung.
 
-###### § 43[^12]
+###### § 43[^13]
 
 ## B. Übrige Bestimmungen
 
 ###### § 44 Berechnung und Meldung von Daten
 
-<sup>1</sup> Das Statistische Amt berechnet die Werte gemäss § 34 Abs. 2 und 3 FAG.
+<sup>1</sup> Das Amt für Statistik und Daten[^3] berechnet die Werte gemäss § 34 Abs. 2 und 3 FAG.
 
 <sup>2</sup> Für die Berechnung und Mitteilung des massgebenden Gesamtsteuerfusses gemäss § 36 Abs. 2 und 3 FAG kommen die Fristen gemäss § 14 Abs. 1 und § 16 Abs. 1 zur Anwendung.
 
@@ -441,12 +441,12 @@ gSFu;t–2 = (SKAu,t–2 × SFu,t–2) / SKAu,t–2 U u=l ∑ U u=l ∑
 
 ## Legende
 
-| gSF<sub>u;t–2</sub> | Gewogenes Mittel der Steuerfüsse der Gruppen von Steuerzahlenden u im Bemessungsjahr t–2 |
-|---|---|
-| SF<sub>u;t–2</sub> | Steuerfüsse der Gruppen von Steuerzahlenden im Bemessungsjahr t–2 |
-| SKA<sub>u;t–2</sub> | Absolute Steuerkraft der Gruppen von Steuerzahlenden auf dem Gebiet einer politischen Gemeinde im Bemessungsjahr t–2 |
-| U | Zahl der Gruppen von Steuerzahlenden |
-| ∑ | Summenzeichen |
+| gSF<sub>u;t–2</sub>Gewogenes Mittel der Steuerfüsse der Gruppen von Steuerzahlenden u im Bemessungsjahr t–2 |
+|---|
+| SF<sub>u;t–2</sub>Steuerfüsse der Gruppen von Steuerzahlenden im Bemessungsjahr t–2 |
+| SKA<sub>u;t–2</sub>Absolute Steuerkraft der Gruppen von Steuerzahlenden auf dem Gebiet einer politischen Gemeinde im Bemessungsjahr t–2 |
+| U Zahl der Gruppen von Steuerzahlenden |
+| ∑ Summenzeichen |
 
 ## Formel 8 Kantonsmittel der Gesamtsteuerfüsse (§ 8 lit. d FAG, § 4 FAV)
 
@@ -456,27 +456,49 @@ N i=l ∑
 
 ## Legende
 
-| GSF<sub>i;t–2</sub> | Gesamtsteuerfuss der Gemeinde i im Bemessungsjahr t–2 |
+GSF<sub>i;t–2</sub>
+
+|  | Gesamtsteuerfuss der Gemeinde i im Bemessungsjahr t–2 |
 |---|---|
-| GSF<sub>KM;t–2</sub> | Kantonsmittel der Gesamtsteuerfüsse im Bemessungsjahr t–2 |
+|  | Kantonsmittel der Gesamtsteuerfüsse im Bemessungsjahr t–2 |
 | N | Alle politischen Gemeinden ohne Stadt Zürich |
 | SKA<sub>i;t–2</sub> | Absolute Steuerkraft der Gemeinde i im Bemessungsjahr t–2 |
 | ∑ | Summenzeichen |
 
+GSF<sub>KM;t–2</sub>
+
 ## Formel 9a und b Berichtigte absolute Steuerkraft (§ 7 FAV)
 
-| a) bSKA<sub>i;t–2</sub> | = SKA<sub>i;t–2</sub> + Z<sub>i;t</sub>/GSF<sub>i;t–2</sub> | Zuschussgemeinde |
-|---|---|---|
-| b) bSKA<sub>i;t–2</sub> | = SKA<sub>i;t–2</sub> – A<sub>i;t</sub> | Abschöpfungsgemeinde |
+| a) bSKA<sub>i;t–2</sub> | Zuschussgemeinde |
+|---|---|
+| b) bSKA<sub>i;t–2</sub> | Abschöpfungsgemeinde |
+
+= SKA<sub>i;t–2</sub>
+
++ Z<sub>i;t</sub>
+
+/GSF<sub>i;t–2</sub>
+
+= SKA<sub>i;t–2</sub>
+
+- A <sub>i;t</sub>
 
 ## Legende
 
 | A<sub>i;t</sub> | Ressourcenabschöpfung bei einer politischen Gemeinde i im Ausgleichsjahr t (Formel 3) |
 |---|---|
-| bSKA<sub>i;t–2</sub> | Berichtigte absolute Steuerkraft der politischen Gemeinde i im Kalenderjahr t–2 |
-| GSF<sub>i;t–2</sub> | Gesamtsteuerfuss der politischen Gemeinde i im Bemessungsjahr t–2 |
-| SKA<sub>i;t–2</sub> | Absolute Steuerkraft der politischen Gemeinde i im Kalenderjahr t–2 |
-| Z<sub>i;t</sub> | Ressourcenzuschuss an eine politische Gemeinde i im Ausgleichsjahr t (Formel 1) |
+|  | Berichtigte absolute Steuerkraft der politischen Gemeinde i im Kalenderjahr t–2 |
+|  | Gesamtsteuerfuss der politischen Gemeinde i im Bemessungsjahr t–2 |
+|  | Absolute Steuerkraft der politischen Gemeinde i im Kalenderjahr t–2 |
+|  | Ressourcenzuschuss an eine politische Gemeinde i im Ausgleichsjahr t (Formel 1) |
+
+bSKA<sub>i;t–2</sub>
+
+GSF<sub>i;t–2</sub>
+
+SKA<sub>i;t–2</sub>
+
+Z<sub>i;t</sub>
 
 ## Formel 10 Relative Steuerkraft (§ 8 lit. g FAG, § 8 FAV)
 
@@ -486,8 +508,8 @@ SKRi;t–2 = SKAi;t–2 / Ei;t–2
 
 | E<sub>i;t–2</sub> | Zahl der Einwohnerinnen und Einwohner der politischen Gemeinde i im Bemessungsjahr t–2 (§ 1) |
 |---|---|
-| SKA<sub>i;t–2</sub> | Absolute Steuerkraft der politischen Gemeinde i im Bemessungsjahr t–2 (§ 6) |
-| SKR<sub>i;t–2</sub> | Relative Steuerkraft der politischen Gemeinde i im Bemessungsjahr t–2 |
+| SKA<sub>i;t–2</sub>SKR<sub>i;t–2</sub> | Absolute Steuerkraft der politischen Gemeinde i im Bemessungsjahr t–2 (§ 6) |
+| Relative Steuerkraft der politischen Gemeinde i im Bemessungsjahr t–2 |  |
 
 ## Formel 11 Kantonsmittel der relativen Steuerkraft (§ 8 lit. h FAG, § 9 FAV)
 
@@ -521,22 +543,24 @@ S<sub>i;t–2</sub>
 
 / AR<sub>i;t–2</sub>)
 
-| Legende |  |
+## Legende
+
+| AR<sub>i;t–2</sub>Gemeindegebiet der politischen Gemeinde i ohne Seeflächen im 25-Meter-Raster am Ende des Bemessungsjahres t–2 |  |
 |---|---|
-| AR<sub>i;t–2</sub> | Gemeindegebiet der politischen Gemeinde i ohne Seeflächen im 25-Meter-Raster am Ende des Bemessungsjahres t–2 |
 | N<sub>i,35+;t–2</sub> | Neigungsgebiet der politischen Gemeinde i im 25-Meter-Raster mit Hangneigung über 35% gemäss Höhenmodell «DHM25» des Bundesamtes für Landestopografie swisstopo unter Glättung des 25-Meter-Rasters mittels der Zuweisung des durchschnittlichen Höhenwerts aller Rasterzellen im 50-Meter-Radius zu jeder Zelle am Ende des Bemessungsjahres t–2 |
 | S<sub>i;t–2</sub> | Steigungsindex: Anteil des Gebietes der politischen Gemeinde i mit einer Hangneigung über 35% im Bemessungsjahr t–2 |
 
 [^1]: OS 66, 769; Begründung siehe ABl 2011, 2425.
 [^2]: Inkrafttreten: 1. Januar 2012.
-[^3]: LS 132.1.
-[^4]: LS 631.1.
-[^5]: Fassung gemäss RRB vom 12. April 2017 (OS 72, 388; ABl 2017-05-05). In Kraft seit 1. August 2017.
-[^6]: Eingefügt durch RRB vom 12. April 2017 (OS 72, 388; ABl 2017-05-05). In Kraft seit 1. August 2017.
-[^7]: Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 653; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
-[^8]: Fassung gemäss RRB vom 29. August 2018 (OS 73, 395; ABl 2018-09-07). In Kraft seit 1. Januar 2019.
-[^9]: SR 211.432.21.
-[^10]: LS 614.
-[^11]: LS 177.111.
-[^12]: Aufgehoben durch RRB vom 9. März 2022 (OS 77, 237; ABl 2022-03-25). In Kraft seit 1. Juni 2022.
-[^13]: LS 722.1.
+[^3]: Fassung gemäss RRB vom 25. März 2026 (OS 81, 302; ABl 2026-04-17). In Kraft seit 1. Juli 2026.
+[^4]: LS 132.1.
+[^5]: LS 631.1.
+[^6]: Fassung gemäss RRB vom 12. April 2017 (OS 72, 388; ABl 2017-05-05). In Kraft seit 1. August 2017.
+[^7]: Eingefügt durch RRB vom 12. April 2017 (OS 72, 388; ABl 2017-05-05). In Kraft seit 1. August 2017.
+[^8]: Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 653; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
+[^9]: Fassung gemäss RRB vom 29. August 2018 (OS 73, 395; ABl 2018-09-07). In Kraft seit 1. Januar 2019.
+[^10]: SR 211.432.21.
+[^11]: LS 614.
+[^12]: LS 177.111.
+[^13]: Aufgehoben durch RRB vom 9. März 2022 (OS 77, 237; ABl 2022-03-25). In Kraft seit 1. Juni 2022.
+[^14]: LS 722.1.
