@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT)"
 short: "OPT"
 lang: "it"
-version: "2026-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20260520/it/xml/fedlex-data-admin-ch-eli-cc-2000-310-20260520-it-xml-1.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2000-310-20260701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla pianificazione del territorio
 
 (OPT)
 
-del 28 giugno 2000 (Stato 20 maggio 2026)
+del 28 giugno 2000 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -308,6 +308,71 @@ La Confederazione redige periodicamente un compendio all’attenzione dei Canton
 
 <sup>2</sup> Se un piano direttore dev’essere adattato, l’ARE coordina le procedure tra Confederazione e Cantone.
 
+# Capitolo 3a:[^15] Obiettivi di stabilizzazione fuori delle zone edificabili
+
+###### Art. 25a Precisazione degli obiettivi di stabilizzazione (art. 1 cpv. 2 lett. b<sup>ter</sup> e b<sup>quater</sup> e 8d cpv. 2 LPT)
+
+<sup>1</sup> L’obiettivo di stabilizzazione di cui all’articolo 1 capoverso 2 lettera b<sup>ter</sup> LPT si applica agli edifici ai sensi dell’articolo 2 lettera b dell’ordinanza del 9 giugno 2017[^16] sul Registro federale degli edifici e delle abitazioni. Non si applica agli edifici con una superficie inferiore a 6 m<sup>2</sup>.
+
+<sup>2</sup> L’obiettivo di stabilizzazione di cui all’articolo 1 capoverso 2 lettera b<sup>quater</sup> si applica alle impermeabilizzazioni del suolo fuori delle zone edificabili, ad eccezione di quelle nella regione d’estivazione secondo la raccolta di geodati di base di cui all’articolo 5 dell’ordinanza del 7 dicembre 1998[^17] sulle zone agricole.
+
+<sup>3</sup> Un suolo è considerato impermeabilizzato se si tratta della superficie occupata da un edificio oppure della superficie del suolo con un rivestimento impermeabile come calcestruzzo o asfalto.
+
+###### Art. 25b Raggiungimento degli obiettivi di stabilizzazione (art. 1, 8d e 24f LPT)
+
+<sup>1</sup> Gli obiettivi di stabilizzazione sono raggiunti se, nel Cantone interessato, il numero degli edifici da tenere in considerazione e le impermeabilizzazioni da tenere in considerazione non superano di oltre il 2 per cento il rispettivo valore di riferimento.
+
+<sup>2</sup> I valori di riferimento sono determinati nell’allegato 1.
+
+<sup>3</sup> I valori di riferimento vengono ricalcolati utilizzando i perimetri delle zone edificabili della Statistica delle zone edificabili 2032. Se sono superiori ai valori di riferimento di cui all’allegato 1, vi vengono aggiunti.
+
+###### Art. 25c Bilancio dei cambiamenti (art. 1 cpv. 2 lett. b<sup>quater</sup> e 8d LPT)
+
+<sup>1</sup> I Cantoni gestiscono un bilancio degli edifici e delle impermeabilizzazioni da tenere in considerazione, che sono stati aggiunti o rimossi dopo la data di riferimento.
+
+<sup>2</sup> Le impermeabilizzazioni fuori delle zone edificabili, ad eccezione di quelle nella regione d’estivazione secondo la raccolta di geodati di base di cui all’articolo 5 dell’ordinanza del 7 dicembre 1998[^18] sulle zone agricole, realizzate dopo la data di riferimento e che, al momento della loro realizzazione, non dovevano essere tenute in considerazione in applicazione dell’articolo 1 capoverso 2 lettera b<sup>quater</sup> o dell’articolo 8*d* capoverso 2 LPT, devono essere iscritte nel bilancio come nuove impermeabilizzazioni qualora vengano meno i motivi della mancata considerazione.
+
+<sup>3</sup> Le superfici impermeabilizzate fuori delle zone edificabili, ad eccezione di quelle nella regione d’estivazione secondo la raccolta di geodati di base di cui all’articolo 5 dell’ordinanza sulle zone agricole esistenti prima della data di riferimento, possono, in caso di ripristino, essere iscritte nel bilancio anche se alla data di riferimento erano destinate a un’utilizzazione che, in virtù dell’articolo 1 capoverso 2 lettera b<sup>quater</sup> o dell’articolo 8*d* capoverso 2 LPT, non deve essere tenuta in considerazione.
+
+###### Art. 25d Verifica periodica del raggiungimento degli obiettivi di stabilizzazione (art. 8d cpv. 3 e 4 LPT)
+
+<sup>1</sup> La verifica periodica del raggiungimento degli obiettivi di stabilizzazione ha luogo almeno ogni quattro anni nell’ambito dell’informazione di cui all’articolo 9 capoverso 1.
+
+<sup>2</sup> Se il mantenimento degli obiettivi di stabilizzazione appare a rischio, il piano direttore deve essere nuovamente adeguato ai requisiti dell’articolo 8*d* LPT entro cinque anni.
+
+<sup>3</sup> Trascorso inutilizzato il termine di cui al capoverso 2, l’obbligo di compensazione ai sensi dell’articolo 25*e* capoverso 1 si applica fino a quando la Confederazione non ha approvato un adeguamento del piano direttore conforme ai requisiti legali.
+
+###### Art. 25e Obbligo di compensazione in caso di compromissione o mancato raggiungimento degli obiettivi di stabilizzazione (art. 8d cpv. 4 e 38b cpv. 3 LPT)
+
+<sup>1</sup> Nei Cantoni che non adeguano il loro piano direttore entro il termine previsto in base all’articolo 38*b* capoverso 1 LPT o all’articolo 25*d* capoverso 2 della presente ordinanza, ogni nuovo edificio autorizzato fuori delle zone edificabili è compensato mediante la demolizione di un edificio esistente situato fuori delle zone edificabili fino a quando la Confederazione non ha approvato il piano direttore modificato.
+
+<sup>2</sup> Nei Cantoni in cui l’obiettivo di stabilizzazione di cui all’articolo 1 capoverso 2 lettera b<sup>ter</sup> LPT non è più raggiunto, ogni nuovo edificio autorizzato fuori delle zone edificabili è compensato mediante la demolizione di un edificio esistente situato fuori delle zone edificabili.
+
+<sup>3</sup> Nei Cantoni in cui l’obiettivo di stabilizzazione di cui all’articolo 1 capoverso 2 lettera b<sup>quater</sup> LPT non è più raggiunto, ogni nuova superficie impermeabilizzata computabile situata fuori delle zone edificabili e della regione d’estivazione deve essere compensata mediante ricoltivazione di una superficie di pari estensione fuori delle zone edificabili e della regione d’estivazione.
+
+<sup>4</sup> I Cantoni che non hanno adeguato il loro piano direttore entro il termine previsto o che non raggiungono più gli obiettivi di stabilizzazione sono elencati nell’allegato 2.
+
+<sup>5</sup> L’esecuzione dei lavori può iniziare solamente dopo che la demolizione compensativa e la relativa rinaturazione sono state realizzate o sono garantite.
+
+###### Art. 25f Sfruttamento dei margini di manovra
+
+<sup>1</sup> Il diritto cantonale può definire come sfruttare i margini di manovra di cui all’articolo 25*b* capoverso 1 e le demolizioni compensative di cui agli articoli 25*e*, 33*a* e 43 a favore di determinati scopi, in particolare a favore di progetti edilizi di enti pubblici e dell’agricoltura.
+
+<sup>2</sup> Qualora una demolizione debba servire alla compensazione solo in un momento successivo, le relative condizioni devono essere stabilite già al momento della decisione di demolizione.
+
+###### Art. 25g Edifici e impermeabilizzazioni autorizzati dalla Confederazione
+
+<sup>1</sup> Se, tramite un’approvazione dei piani della Confederazione, edifici vengono realizzati o demoliti oppure superfici vengono impermeabilizzate o de-impermeabilizzate fuori delle zone edificabili, i piani recanti la nuova situazione conforme al diritto devono essere notificati all’autorità cantonale competente.
+
+<sup>2</sup>
+
+Nei bilanci cantonali ai sensi dell’articolo 25*c*, gli edifici e le superfici impermeabilizzate realizzati dopo la data di riferimento sulla base di un’approvazione dei piani della Confederazione possono non essere presi in considerazione finché sono utilizzati conformemente alla loro destinazione, sempreché:
+
+- a. non sottostiano alla sovranità pianificatoria dei Cantoni; oppure
+- b. possano non essere presi in considerazione in applicazione dell’articolo 1 capoverso 2 lettera b<sup>quater</sup> o dell’articolo 8*d* capoverso 2 LPG.
+
+<sup>3</sup> Se la destinazione d’uso di tali edifici o superfici impermeabilizzate decade, l’autorità competente ordina un eventuale obbligo di demolizione.
+
 # Capitolo 4: Superfici per l’avvicendamento delle colture
 
 ###### Art. 26 Principi
@@ -320,7 +385,7 @@ La Confederazione redige periodicamente un compendio all’attenzione dei Canton
 
 ###### Art. 27 Valori di massima fissati dalla Confederazione
 
-<sup>1</sup> Il DATEC, in accordo con il Dipartimento federale dell’economia, della formazione e della ricerca, fissa, sotto forma di valori di massima, l’estensione totale minima delle superfici per l’avvicendamento delle colture e la relativa ripartizione fra i Cantoni; la decisione è pubblicata nel Foglio federale.[^15]
+<sup>1</sup> Il DATEC, in accordo con il Dipartimento federale dell’economia, della formazione e della ricerca, fissa, sotto forma di valori di massima, l’estensione totale minima delle superfici per l’avvicendamento delle colture e la relativa ripartizione fra i Cantoni; la decisione è pubblicata nel Foglio federale.[^19]
 
 <sup>2</sup> L’Ufficio federale dell’agricoltura informa i Cantoni in merito alle indagini e alle pianificazioni che servono da fondamento per i valori di massima.
 
@@ -343,9 +408,9 @@ La Confederazione fissa nel piano settoriale per l’avvicendamento delle coltur
 Le superfici per l’avvicendamento delle colture possono essere azzonate soltanto se:
 
 - a. senza sfruttare tali zone, non è ragionevolmente possibile raggiungere un obiettivo importante anche dal punto di vista del Cantone; e
-- b. viene garantito che le superfici sfruttate sono impiegate in modo ottimale secondo lo stato attuale delle conoscenze.[^16]
+- b. viene garantito che le superfici sfruttate sono impiegate in modo ottimale secondo lo stato attuale delle conoscenze.[^20]
 
-<sup>2</sup> I Cantoni garantiscono che la quota dell’estensione totale minima delle superfici per l’avvicendamento delle colture attribuita loro (art. 29) sia assicurata costantemente.[^17] Nella misura in cui tale quota non possa essere garantita fuori delle zone edificabili, essi designano zone di pianificazione (art. 27 LPT) per territori non urbanizzati situati in zone edificabili.
+<sup>2</sup> I Cantoni garantiscono che la quota dell’estensione totale minima delle superfici per l’avvicendamento delle colture attribuita loro (art. 29) sia assicurata costantemente.[^21] Nella misura in cui tale quota non possa essere garantita fuori delle zone edificabili, essi designano zone di pianificazione (art. 27 LPT) per territori non urbanizzati situati in zone edificabili.
 
 <sup>3</sup> Onde garantire superfici per l’avvicendamento delle colture in zone edificabili, il Consiglio federale può fissare zone d’utilizzazione transitorie (art. 37 LPT).
 
@@ -353,7 +418,7 @@ Le superfici per l’avvicendamento delle colture possono essere azzonate soltan
 
 # Capitolo 5: Piani di utilizzazione
 
-## Sezione 1:[^18] Dimensioni complessive delle zone edificabili nel Cantone
+## Sezione 1:[^22] Dimensioni complessive delle zone edificabili nel Cantone
 
 ###### Art. 30a
 
@@ -363,7 +428,7 @@ Le superfici per l’avvicendamento delle colture possono essere azzonate soltan
 
 <sup>3</sup> Il DATEC è competente per l’elaborazione, in collaborazione con i Cantoni, delle direttive tecniche di cui all’articolo 15 capoverso 5 LPT.
 
-## Sezione 2: Urbanizzazione[^19]
+## Sezione 2: Urbanizzazione[^23]
 
 ###### Art. 31 Compendio dello stato dell’urbanizzazione
 
@@ -375,7 +440,7 @@ Le superfici per l’avvicendamento delle colture possono essere azzonate soltan
 
 <sup>4</sup> Il compendio può essere consultato da chiunque.
 
-###### Art. 32[^20] Misure dei Cantoni
+###### Art. 32[^24] Misure dei Cantoni
 
 <sup>1</sup> L’autorità cantonale si assicura che l’ente pubblico adempia i compiti d’urbanizzazione che gli competono e, all’occorrenza, suddivida l’urbanizzazione in più fasi.
 
@@ -383,24 +448,24 @@ Le superfici per l’avvicendamento delle colture possono essere azzonate soltan
 
 <sup>3</sup> Nei casi in cui le zone edificabili non siano urbanizzate dall’ente pubblico entro il termine previsto dal programma di urbanizzazione, l’autorità cantonale esamina se i piani di utilizzazione debbano essere adeguati
 
-## Sezione 3:[^21] Impianti di produzione di energia e impianti infrastrutturali[^22]
+## Sezione 3:[^25] Impianti di produzione di energia e impianti infrastrutturali[^26]
 
-###### Art. 32<sup>bis</sup>[^23] Raggruppamento di impianti infrastrutturali (art. 24<sup>bis</sup> cpv. 1 LPT)
+###### Art. 32<sup>bis</sup>[^27] Raggruppamento di impianti infrastrutturali (art. 24<sup>bis</sup> cpv. 1 LPT)
 
 <sup>1</sup> Per quanto possibile gli impianti infrastrutturali sono raggruppati o riuniti in modo appropriato e collocati in ubicazioni il meno sensibili possibile. Le superfici coltive devono essere preservate.
 
 <sup>2</sup> Se gli impianti infrastrutturali comportano un’utilizzazione del suolo, occorre esaminare con quali altre utilizzazioni questa occupazione potrebbe essere collegata.
 
-###### Art. 32a Impianti solari non soggetti ad autorizzazione installati sui tetti (art. 18a LPT)[^24]
+###### Art. 32a Impianti solari non soggetti ad autorizzazione installati sui tetti (art. 18a LPT)[^28]
 
 <sup>1</sup>
 
-Un impianto solare è sufficientemente adattato a un tetto (art. 18*a* cpv. 1 LPT), se:[^25]
+Un impianto solare è sufficientemente adattato a un tetto (art. 18*a* cpv. 1 LPT), se:[^29]
 
 - a. sporge ortogonalmente di al massimo 20 cm dalla superficie del tetto;
-- b.[^26] visto dall’alto non sporge dalla superficie del tetto;
+- b.[^30] visto dall’alto non sporge dalla superficie del tetto;
 - c. in base allo stato della tecnica, presenta un basso grado di riflessione; e
-- d.[^27] le varie parti sono disposte in modo compatto; sono ammessi spazi lasciati vuoti per motivi tecnici o una disposizione sfalsata dovuta alla superficie disponibile.
+- d.[^31] le varie parti sono disposte in modo compatto; sono ammessi spazi lasciati vuoti per motivi tecnici o una disposizione sfalsata dovuta alla superficie disponibile.
 
 <sup>1bis</sup>
 
@@ -408,13 +473,13 @@ Un impianto solare è sufficientemente adattato anche a un tetto piano, se anzic
 
 - a. sporge dal bordo superiore del tetto al massimo di un metro;
 - b. è arretrato rispetto allo spigolo del tetto al punto da non essere visibile se guardato dal basso con un angolo di 45 gradi; e
-- c. in base allo stato della tecnica, presenta un basso grado di riflessione.[^28]
+- c. in base allo stato della tecnica, presenta un basso grado di riflessione.[^32]
 
 <sup>2</sup> Concrete prescrizioni edilizie fondate sul diritto cantonale sono applicabili se sono proporzionali a giustificate esigenze di protezione e se non limitano lo sfruttamento dell’energia solare in misura superiore a quanto previsto al capoverso 1.
 
 <sup>3</sup> I progetti esenti dall’obbligo di autorizzazione devono essere annunciati, prima che inizino i lavori, all’autorità preposta al rilascio dell’autorizzazione edilizia o a un’altra autorità competente secondo il diritto cantonale. Il diritto cantonale fissa il termine per l’annuncio nonché i piani e la documentazione da allegare.
 
-###### Art. 32a<sup>bis</sup>[^29] Impianti solari non soggetti ad autorizzazione installati sulle facciate (art. 18a LPT)
+###### Art. 32a<sup>bis</sup>[^33] Impianti solari non soggetti ad autorizzazione installati sulle facciate (art. 18a LPT)
 
 <sup>1</sup>
 
@@ -439,30 +504,30 @@ Fatte salve disposizioni diverse del diritto cantonale, devono soddisfare inoltr
 
 <sup>3</sup> Eventuali requisiti di adeguamento più ampi previsti dalle prescrizioni edilizie cantonali o comunali specifiche per il territorio devono essere rispettati, sempreché non limitino eccessivamente lo sfruttamento dell’energia solare.
 
-<sup>4</sup> La procedura di annuncio si basa per analogia sull’articolo 32*a* capoverso 3.[^30]
+<sup>4</sup> La procedura di annuncio si basa per analogia sull’articolo 32*a* capoverso 3.[^34]
 
 ###### Art. 32b Impianti solari su monumenti culturali
 
 Per monumenti culturali di importanza cantonale e nazionale (art. 18*a* cpv. 3 LPT) si intendono:
 
-- a.[^31] beni culturali secondo l’articolo 1 lettere a e b dell’ordinanza del 29 ottobre 2014<sup>[^32]</sup> sulla protezione dei beni culturali in caso di conflitti armati, catastrofi e situazioni d’emergenza;
-- b. perimetri edificati, gruppi edilizi ed elementi eminenti annoverati nell’Inventario federale degli abitati meritevoli di protezione, d’importanza nazionale e appartenenti alla categoria di rilievo A[^33];
-- c. beni culturali di importanza nazionale o regionale annoverati in un altro inventario che la Confederazione ha adottato in virtù della legge del 1° luglio 1966[^34] sulla protezione della natura e del paesaggio (LPN);
+- a.[^35] beni culturali secondo l’articolo 1 lettere a e b dell’ordinanza del 29 ottobre 2014<sup>[^36]</sup> sulla protezione dei beni culturali in caso di conflitti armati, catastrofi e situazioni d’emergenza;
+- b. perimetri edificati, gruppi edilizi ed elementi eminenti annoverati nell’Inventario federale degli abitati meritevoli di protezione, d’importanza nazionale e appartenenti alla categoria di rilievo A[^37];
+- c. beni culturali di importanza nazionale o regionale annoverati in un altro inventario che la Confederazione ha adottato in virtù della legge del 1° luglio 1966[^38] sulla protezione della natura e del paesaggio (LPN);
 - d. beni culturali di importanza nazionale o regionale per i quali sono stati concessi sussidi federali ai sensi dell’articolo 13 LPN;
 - e. edifici e impianti che, in quanto degni di protezione, rientrano nel campo d’applicazione dell’articolo 24*d* capoverso 2 LPT o dell’articolo 39 capoverso 2 della presente ordinanza;
 - f. oggetti che, nel piano direttore approvato dalla Confederazione, sono designati quali monumenti culturali di importanza cantonale ai sensi dell’articolo 18*a* capoverso 3 LPT.
 
-###### Art. 32c[^35] Impianti solari non isolati fuori delle zone edificabili (art. 24 LPT)[^36]
+###### Art. 32c[^39] Impianti solari non isolati fuori delle zone edificabili (art. 24 LPT)[^40]
 
-<sup>1</sup> Gli impianti solari non isolati allacciati alla rete elettrica fuori delle zone edificabili possono essere autorizzati come d’ubicazione vincolata in particolare se formano un’unità visiva con edifici o impianti conformi al diritto e destinati presumibilmente a perdurare nel tempo.[^37]
+<sup>1</sup> Gli impianti solari non isolati allacciati alla rete elettrica fuori delle zone edificabili possono essere autorizzati come d’ubicazione vincolata in particolare se formano un’unità visiva con edifici o impianti conformi al diritto e destinati presumibilmente a perdurare nel tempo.[^41]
 
-<sup>2</sup> Se l’impianto solare è soggetto a un obbligo di pianificazione, il progetto necessita di una base adeguata.[^38]
+<sup>2</sup> Se l’impianto solare è soggetto a un obbligo di pianificazione, il progetto necessita di una base adeguata.[^42]
 
 <sup>3</sup> In ogni caso è necessaria un’ampia ponderazione degli interessi.
 
 <sup>4</sup> Se le condizioni per l’autorizzazione non sono più adempiute, l’impianto e le parti degli impianti corrispondenti devono essere smantellati.
 
-###### Art. 32d[^39] Impianti solari che non sono d’interesse nazionale fuori delle zone edificabili (art. 24<sup>ter</sup> LPT)
+###### Art. 32d[^43] Impianti solari che non sono d’interesse nazionale fuori delle zone edificabili (art. 24<sup>ter</sup> LPT)
 
 <sup>1</sup> L’ubicazione vincolata di impianti solari isolati che non sono d’interesse nazionale fuori delle zone edificabili si basa sull’articolo 24<sup>ter</sup> LPT.
 
@@ -472,7 +537,7 @@ Per monumenti culturali di importanza cantonale e nazionale (art. 18*a* cpv. 3 L
 
 <sup>4</sup> Il diritto cantonale disciplina le competenze e la procedura per l’esecuzione sostitutiva in relazione all’obbligo di smantellamento di cui all’articolo 24<sup>ter</sup> capoverso 3 LPT.
 
-###### Art. 32e[^40] Impianti necessari allo sfruttamento di energia a partire dalla biomassa (art. 24<sup>quater</sup> LPT)
+###### Art. 32e[^44] Impianti necessari allo sfruttamento di energia a partire dalla biomassa (art. 24<sup>quater</sup> LPT)
 
 <sup>1</sup>
 
@@ -493,7 +558,7 @@ Lo stoccaggio intermedio di materiale di partenza o prodotti finiti fuori delle 
 
 <sup>4</sup> In ogni caso è necessaria un’ampia ponderazione degli interessi.
 
-###### Art. 32f[^41] Impianti per la trasformazione di energia rinnovabile in idrogeno, metano o altri idrocarburi sintetici (art. 24<sup>quater</sup> LPT)
+###### Art. 32f[^45] Impianti per la trasformazione di energia rinnovabile in idrogeno, metano o altri idrocarburi sintetici (art. 24<sup>quater</sup> LPT)
 
 <sup>1</sup>
 
@@ -507,25 +572,33 @@ Gli impianti per la trasformazione di elettricità generata da energie rinnovabi
 
 <sup>3</sup> In ogni caso è necessaria un’ampia ponderazione degli interessi.
 
-###### Art. 32g[^42] Condotte di reti termiche (art. 24<sup>quinquies</sup> LPT)
+###### Art. 32g[^46] Condotte di reti termiche (art. 24<sup>quinquies</sup> LPT)
 
 <sup>1</sup> Le condotte di reti termiche fuori delle zone edificabili possono essere autorizzate come d’ubicazione vincolata in particolare se il tracciato è più diretto possibile e l’energia può così essere sfruttata in modo più efficiente.
 
 <sup>2</sup> In ogni caso è necessaria un’ampia ponderazione degli interessi.
 
-###### Art. 32h[^43] Impianti di telefonia mobile (art. 24<sup>bis</sup> cpv. 1 secondo periodo LPT)
+###### Art. 32h[^47] Impianti di telefonia mobile (art. 24<sup>bis</sup> cpv. 1 secondo periodo LPT)
 
 <sup>1</sup> Gli impianti di telefonia mobile necessari sono d’ubicazione vincolata, oltre ai casi di cui all’articolo 24<sup>bis</sup> capoversi 2 e 3 LPT, se integrati in un pilone dell’alta tensione o altrimenti realizzati all’interno della sagoma di un impianto infrastrutturale esistente o nuovo. L’autorizzazione deve essere subordinata all’esistenza dell’impianto nel quale è integrato l’impianto di telefonia mobile.
 
 <sup>2</sup> In ogni caso è necessaria un’ampia ponderazione degli interessi.
 
-## Sezione 4: Piccoli insediamenti fuori delle zone edificabili[^44]
+## Sezione 4: Zone speciali non edificabili[^48]
 
-###### Art. 33
+###### Art. 33 Piccoli insediamenti fuori delle zone edificabili[^49]
 
 Zone speciali giusta l’articolo 18 LPT, quali per esempio zone di casali o degne di essere conservate, possono essere designate per la conservazione di piccoli insediamenti fuori delle zone edificabili, ove il piano direttore cantonale (art. 8 LPT) lo preveda nella rappresentazione grafica o nel testo.
 
-## Sezione 5: Conformità alla zona agricola[^45]
+###### Art. 33a[^50] Zone non edificabili con utilizzazioni soggette a compensazione (art. 18<sup>bis</sup> LPT)
+
+<sup>1</sup> Il miglioramento della situazione generale si valuta attraverso un’ampia ponderazione degli interessi considerando gli obiettivi e i principi di pianificazione del territorio e con particolare attenzione alla struttura degli insediamenti, al paesaggio, alla cultura della costruzione, alle superfici coltive e alla biodiversità.
+
+<sup>2</sup> Le superfici coltive utilizzate devono essere compensate integralmente e in modo equivalente. Il nuovo volume di edifici fuori terra deve essere compensato integralmente, salvo che vi siano ragioni oggettive che lo impediscano.
+
+<sup>3</sup> Le utilizzazioni soggette a compensazione possono essere realizzate e gestite soltanto se le necessarie compensazioni e valorizzazioni sono state effettuate o sono garantite e fintantoché sussistono.
+
+## Sezione 5: Conformità alla zona agricola[^51]
 
 ###### Art. 34 Conformità alla zona agricola di edifici ed impianti in generale (art. 16a cpv. 1–3 LPT)
 
@@ -556,7 +629,7 @@ L’autorizzazione va rilasciata soltanto se:
 
 <sup>5</sup> Gli edifici e gli impianti per l’agricoltura esercitata a titolo ricreativo non sono considerati conformi alla zona agricola.
 
-###### Art. 34a[^46] Edifici e impianti necessari alla produzione di energia a partire dalla biomassa (art. 16a cpv. 1<sup>bis</sup> LPT)
+###### Art. 34a[^52] Edifici e impianti necessari alla produzione di energia a partire dalla biomassa (art. 16a cpv. 1<sup>bis</sup> LPT)
 
 <sup>1</sup>
 
@@ -564,7 +637,7 @@ Sono ammessi edifici e impianti necessari per:
 
 - a. la produzione di combustibili o carburanti;
 - b. la produzione di elettricità con recupero di calore dai combustibili o dai carburanti ottenuti;
-- c.[^47] ...
+- c.[^53] ...
 - d. le condotte per il trasporto dell’energia prodotta a utenti adeguati nonché le condotte per il trasporto della biomassa e per lo sgombero delle sostanze residue della produzione di energia;
 - e. il trattamento della biomassa fornita e delle sostanze residue della produzione di energia.
 
@@ -573,23 +646,23 @@ Sono ammessi edifici e impianti necessari per:
 Sono inoltre ammessi edifici e impianti necessari per la produzione di calore a partire da biomassa legnosa e la distribuzione di detto calore, se:
 
 - a. le installazioni necessarie sono sistemate in edifici esistenti che non sono più necessari a scopo agricolo e sono collocati all’interno del nucleo dell’azienda agricola; e
-- b. le singole parti degli impianti soddisfano gli standard attuali di elevata efficienza energetica.[^48]
+- b. le singole parti degli impianti soddisfano gli standard attuali di elevata efficienza energetica.[^54]
 
 <sup>2</sup> I sostrati trattati devono provenire per oltre la metà della loro massa dall’azienda di ubicazione o da aziende agricole che si trovano di regola a una distanza di 15 km. Questa parte deve corrispondere ad almeno il 10 per cento del contenuto energetico di tutti i sostrati trattati. Le fonti dei sostrati restanti devono trovarsi di norma entro una distanza di 50 km. In via eccezionale possono essere autorizzate distanze più lunghe.
 
-<sup>3</sup> L’intero impianto deve essere parte integrante di un’azienda agricola e contribuire a un impiego efficiente delle energie rinnovabili.[^49]
+<sup>3</sup> L’intero impianto deve essere parte integrante di un’azienda agricola e contribuire a un impiego efficiente delle energie rinnovabili.[^55]
 
 <sup>4</sup> Vanno adempiuti i requisiti di cui all’articolo 34 capoverso 4.
 
-###### Art. 34b[^50] Edifici e impianti per la tenuta e l’utilizzazione di cavalli (art. 16a<sup>bis</sup> LPT)
+###### Art. 34b[^56] Edifici e impianti per la tenuta e l’utilizzazione di cavalli (art. 16a<sup>bis</sup> LPT)
 
-<sup>1</sup> Per aziende agricole si intendono le aziende ai sensi degli articoli 5 e 7 della legge federale del 4 ottobre 1991[^51] sul diritto fondiario rurale (LDFR).
+<sup>1</sup> Per aziende agricole si intendono le aziende ai sensi degli articoli 5 e 7 della legge federale del 4 ottobre 1991[^57] sul diritto fondiario rurale (LDFR).
 
 <sup>2</sup> Nelle aziende agricole esistenti che non adempiono le condizioni di cui all’articolo 5 o 7 LDFR in merito alle unità standard di manodopera possono essere autorizzati provvedimenti edilizi per la tenuta di cavalli in edifici e impianti esistenti nonché gli impianti esterni necessari a un’adeguata tenuta degli animali, se sono presenti una base foraggera proveniente principalmente dall’azienda e pascoli per la tenuta di cavalli.
 
 <sup>3</sup>
 
-Il parco realizzato per l’uscita quotidiana in qualsiasi condizione atmosferica secondo l’articolo 2 capoverso 3 lettera f dell’ordinanza del 23 aprile 2008[^52] sulla protezione degli animali (area di uscita con qualsiasi tempo) deve adempiere le seguenti condizioni:
+Il parco realizzato per l’uscita quotidiana in qualsiasi condizione atmosferica secondo l’articolo 2 capoverso 3 lettera f dell’ordinanza del 23 aprile 2008[^58] sulla protezione degli animali (area di uscita con qualsiasi tempo) deve adempiere le seguenti condizioni:
 
 - a. deve essere direttamente adiacente alla scuderia. Qualora ciò non fosse possibile, un eventuale spiazzo per l’utilizzazione dei cavalli va impiegato anche come area di uscita con qualsiasi tempo. Se, a causa del numero di cavalli, è necessaria un’area di uscita aggiuntiva, quest’ultima può essere distaccata dalla scuderia;
 - b. se supera la superficie minima stabilita nella legislazione sulla protezione degli animali, il fissaggio al suolo deve poter essere rimosso senza grande dispendio. La superficie dell’aera di uscita con qualsiasi tempo non può tuttavia superare quella raccomandata nella legislazione sulla protezione degli animali.
@@ -615,7 +688,7 @@ Gli spiazzi per l’utilizzazione dei cavalli quali maneggi, tondini e giostre:
 
 Gli edifici e gli impianti per la tenuta di animali, di proprietà esclusiva di una persona fisica, possono essere costruiti in comune per più aziende se:
 
-- a.[^53] le aziende costituiscono una comunità aziendale o una comunità aziendale settoriale riconosciuta dal servizio cantonale competente;
+- a.[^59] le aziende costituiscono una comunità aziendale o una comunità aziendale settoriale riconosciuta dal servizio cantonale competente;
 - b. alla domanda è accluso il contratto che istituisce la comunità firmata da tutti i membri; e
 - c. il contratto che istituisce la comunità al momento dell’autorizzazione a costruire è ancora valido per almeno dieci anni.
 
@@ -623,7 +696,7 @@ Gli edifici e gli impianti per la tenuta di animali, di proprietà esclusiva di 
 
 <sup>1</sup>
 
-È considerata ampliamento interno (art. 16*a* cpv. 2 LPT) la costruzione di edifici e impianti per la tenuta di animali non dipendente dal suolo se:[^54]
+È considerata ampliamento interno (art. 16*a* cpv. 2 LPT) la costruzione di edifici e impianti per la tenuta di animali non dipendente dal suolo se:[^60]
 
 - a. il contributo di copertura della produzione non dipendente dal suolo è inferiore a quello della produzione dipendente dal suolo;
 - b. il potenziale di sostanza secca derivante dalla coltivazione vegetale corrisponde a una quota di almeno 70 per cento del fabbisogno di sostanza secca dell’effettivo di animali.
@@ -634,7 +707,7 @@ Gli edifici e gli impianti per la tenuta di animali, di proprietà esclusiva di 
 
 ###### Art. 37 Ampliamenti interni nell’ambito dell’orticoltura e del giardinaggio produttivo
 
-<sup>1</sup> È considerata ampliamento interno (art. 16*a* cpv. 2 LPT) la costruzione di edifici e impianti per l’orticoltura e il giardinaggio non dipendenti dal suolo, se la superficie coltivata in modo indipendente dal suolo non supera il 35 per cento della superficie coltivata destinata all’orticoltura e al giardinaggio dell’azienda e non è superiore a 5000 m<sup>2</sup>.[^55]
+<sup>1</sup> È considerata ampliamento interno (art. 16*a* cpv. 2 LPT) la costruzione di edifici e impianti per l’orticoltura e il giardinaggio non dipendenti dal suolo, se la superficie coltivata in modo indipendente dal suolo non supera il 35 per cento della superficie coltivata destinata all’orticoltura e al giardinaggio dell’azienda e non è superiore a 5000 m<sup>2</sup>.[^61]
 
 <sup>2</sup> La produzione è considerata non dipendente dal suolo se non sussiste una relazione sufficientemente stretta con il suolo naturale.
 
@@ -642,7 +715,7 @@ Gli edifici e gli impianti per la tenuta di animali, di proprietà esclusiva di 
 
 In sede di piano direttore o in via legislativa, il Cantone fissa i criteri che vanno osservati in caso di delimitazione di zone secondo l’articolo 16*a* capoverso 3 LPT; a tale riguardo sono applicabili gli obiettivi e i principi ai sensi degli articoli 1 e 3 LPT.
 
-## Sezione 5a:[^56] Priorità dell’agricoltura nella zona agricola (art. 16 cpv. 5 LPT)
+## Sezione 5a:[^62] Priorità dell’agricoltura nella zona agricola (art. 16 cpv. 5 LPT)
 
 ###### Art. 38a
 
@@ -667,11 +740,11 @@ In caso di reclami per gli odori o le immissioni foniche, di eventuale inosserva
 
 <sup>5</sup> Un’autorizzazione edilizia che ha determinato una maggiore protezione sotto il profilo del diritto ambientale decade se, in un secondo tempo, sorge un conflitto con odori e immissioni foniche dovuti all’agricoltura.
 
-## Sezione 6:[^57] Eccezioni per edifici e impianti fuori delle zone edificabili
+## Sezione 6:[^63] Eccezioni per edifici e impianti fuori delle zone edificabili
 
-###### Art. 39 Edifici tipici del paesaggio[^58]
+###### Art. 39 Edifici tipici del paesaggio[^64]
 
-<sup>1</sup> ...[^59]
+<sup>1</sup> ...[^65]
 
 <sup>2</sup>
 
@@ -682,13 +755,13 @@ I Cantoni possono autorizzare, siccome d’ubicazione vincolata, la modifica del
 - c. la conservazione duratura degli edifici può essere garantita solo con un cambiamento di destinazione; e
 - d. il piano direttore cantonale contiene i criteri secondo cui va valutato il carattere degno di protezione dei paesaggi e degli edifici.
 
-<sup>3</sup> Le autorizzazioni secondo il presente articolo possono essere rilasciate soltanto se le caratteristiche essenziali dell’aspetto esterno, della struttura edilizia basilare e dei dintorni sono conservate.[^60]
+<sup>3</sup> Le autorizzazioni secondo il presente articolo possono essere rilasciate soltanto se le caratteristiche essenziali dell’aspetto esterno, della struttura edilizia basilare e dei dintorni sono conservate.[^66]
 
-<sup>4</sup> Le autorizzazioni di cui al capoverso 2 decadono se non sussiste più il carattere degno di protezione dell’edificio o del paesaggio circostante, sempre che ciò rientri nell’ambito di responsabilità del proprietario fondiario.[^61]
+<sup>4</sup> Le autorizzazioni di cui al capoverso 2 decadono se non sussiste più il carattere degno di protezione dell’edificio o del paesaggio circostante, sempre che ciò rientri nell’ambito di responsabilità del proprietario fondiario.[^67]
 
-<sup>5</sup> In caso di modifiche illegali nei paesaggi di cui al capoverso 2, un’autorità cantonale provvede affinché sia disposto ed eseguito il ripristino della situazione conforme al diritto.[^62]
+<sup>5</sup> In caso di modifiche illegali nei paesaggi di cui al capoverso 2, un’autorità cantonale provvede affinché sia disposto ed eseguito il ripristino della situazione conforme al diritto.[^68]
 
-###### Art. 40[^63] Aziende accessorie non agricole (art. 24b LPT)
+###### Art. 40[^69] Aziende accessorie non agricole (art. 24b LPT)
 
 <sup>1</sup>
 
@@ -697,7 +770,7 @@ L’autorizzazione per un’azienda accessoria non agricola presuppone che:
 - a. l’azienda accessoria si trovi all’interno del nucleo dell’azienda agricola;
 - b. l’azienda accessoria sia tale da garantire che l’utilizzazione dell’azienda agricola rimanga assicurata;
 - c. il carattere di azienda agricola rimanga essenzialmente immutato;
-- d. l’azienda agricola di ubicazione sia un’azienda ai sensi dell’articolo 5 o 7 della legge federale del 4 ottobre 1991[^64] sul diritto fondiario rurale.
+- d. l’azienda agricola di ubicazione sia un’azienda ai sensi dell’articolo 5 o 7 della legge federale del 4 ottobre 1991[^70] sul diritto fondiario rurale.
 
 <sup>2</sup> La necessità di un reddito supplementare (art. 24*b* cpv. 1 LPT) dev’essere comprovata mediante un piano aziendale.
 
@@ -712,64 +785,64 @@ Sono considerate aziende accessorie con uno stretto legame materiale con l’azi
 
 <sup>5</sup> L’autorizzazione viene a cadere se le condizioni di autorizzazione secondo l’articolo 24*b* LPT non sono più adempiute. L’autorità competente lo stabilisce mediante decisione. Su richiesta, occorre decidere, nell’ambito di una nuova procedura di autorizzazione, se l’azienda accessoria non agricola può essere autorizzata ai sensi di un’altra disposizione.
 
-###### Art. 41[^65] Campo d’applicazione dell’articolo 24c LPT
+###### Art. 41[^71] Campo d’applicazione dell’articolo 24c LPT
 
 <sup>1</sup> L’articolo 24*c* LPT è applicabile a edifici e impianti costruiti o trasformati legalmente prima che il fondo in questione diventasse parte della zona non edificabile ai sensi del diritto federale (edifici e impianti secondo il diritto anteriore).
 
 <sup>2</sup> Esso non è applicabile a edifici e impianti agricoli isolati non abitati.
 
-###### Art. 42 Trasformazione di edifici e impianti secondo il diritto anteriore[^66]
+###### Art. 42 Trasformazione di edifici e impianti secondo il diritto anteriore[^72]
 
-<sup>1</sup> Una trasformazione è considerata parziale e un ampliamento è considerato moderato se l’identità dell’edificio o dell’impianto unitamente ai dintorni rimane conservata nei tratti essenziali. Sono ammessi miglioramenti volti a cambiare l’aspetto esterno.[^67]
+<sup>1</sup> Una trasformazione è considerata parziale e un ampliamento è considerato moderato se l’identità dell’edificio o dell’impianto unitamente ai dintorni rimane conservata nei tratti essenziali. Sono ammessi miglioramenti volti a cambiare l’aspetto esterno.[^73]
 
-<sup>2</sup> Stato di riferimento determinante per la valutazione dell’identità è lo stato in cui si trovava l’edificio o l’impianto al momento dell’assegnazione a una zona non edificabile.[^68]
+<sup>2</sup> Stato di riferimento determinante per la valutazione dell’identità è lo stato in cui si trovava l’edificio o l’impianto al momento dell’assegnazione a una zona non edificabile.[^74]
 
 <sup>3</sup>
 
 Il quesito se l’identità dell’edificio o dell’impianto rimanga sostanzialmente immutata va valutato tenendo conto di tutte le circostanze. In ogni caso valgono le seguenti regole:
 
-- a.[^69] all’interno del volume esistente dell’edificio la superficie utile lorda computabile non può essere ampliata di oltre il 60 per cento; questo valore può essere superato negli edifici con abitazione primaria secondo il diritto previgente ove ciò sia necessario per raggiungere complessivamente una superficie utile lorda computabile di 100 m<sup>2</sup>, sempreché l’edificio sia completamente urbanizzato e sia garantito che lo spazio abitativo è utilizzato come abitazione primaria;
+- a.[^75] all’interno del volume esistente dell’edificio la superficie utile lorda computabile non può essere ampliata di oltre il 60 per cento; questo valore può essere superato negli edifici con abitazione primaria secondo il diritto previgente ove ciò sia necessario per raggiungere complessivamente una superficie utile lorda computabile di 100 m<sup>2</sup>, sempreché l’edificio sia completamente urbanizzato e sia garantito che lo spazio abitativo è utilizzato come abitazione primaria;
 - b. si può procedere ad un ampliamento esterno se sono rispettate le condizioni di cui all’articolo 24*c* capoverso 4 LPT; in questo caso, l’ampliamento totale, sia in relazione alla superficie utile lorda computabile, sia in relazione alla superficie totale (somma della superficie utile lorda computabile e della superficie accessoria lorda) non deve superare il 30 per cento o i 100 m<sup>2</sup>; gli ampliamenti all’interno del volume esistente dell’edificio sono computati solo per metà;
-- c. i lavori di trasformazione non devono consentire una modifica rilevante dell’utilizzazione di edifici abitati in origine solo temporaneamente.[^70]
+- c. i lavori di trasformazione non devono consentire una modifica rilevante dell’utilizzazione di edifici abitati in origine solo temporaneamente.[^76]
 
-<sup>4</sup> Un edificio o un impianto può essere ricostruito soltanto se al momento della distruzione o della demolizione era ancora utilizzabile secondo la destinazione e vi è ancora un interesse alla sua utilizzazione. Il volume dell’edificio può essere ricostruito entro i limiti necessari per realizzare la superficie ammessa ai sensi del capoverso 3 lettera b. L’ubicazione dell’edificio o dell’impianto sostitutivo può divergere in misura minima da quella dell’edificio o dell’impianto preesistente se motivi oggettivi lo giustificano.[^71]
+<sup>4</sup> Un edificio o un impianto può essere ricostruito soltanto se al momento della distruzione o della demolizione era ancora utilizzabile secondo la destinazione e vi è ancora un interesse alla sua utilizzazione. Il volume dell’edificio può essere ricostruito entro i limiti necessari per realizzare la superficie ammessa ai sensi del capoverso 3 lettera b. L’ubicazione dell’edificio o dell’impianto sostitutivo può divergere in misura minima da quella dell’edificio o dell’impianto preesistente se motivi oggettivi lo giustificano.[^77]
 
-<sup>5</sup> Gli impianti solari di cui all’articolo 18*a* capoverso 1 LPT non sono tenuti in considerazione nella valutazione di cui all’articolo 24*c* LPT. L’isolamento esterno necessario per un risanamento energetico o l’innalzamento del tetto necessario per l’isolamento, compreso l’eventuale impianto solare, possono essere autorizzati anche se comportano il superamento dei limiti di cui al capoverso 3 lettera a o b. Di per sé non comportano l’applicazione del capoverso 3 lettera b anziché del capoverso 3 lettera a.[^72]
+<sup>5</sup> Gli impianti solari di cui all’articolo 18*a* capoverso 1 LPT non sono tenuti in considerazione nella valutazione di cui all’articolo 24*c* LPT. L’isolamento esterno necessario per un risanamento energetico o l’innalzamento del tetto necessario per l’isolamento, compreso l’eventuale impianto solare, possono essere autorizzati anche se comportano il superamento dei limiti di cui al capoverso 3 lettera a o b. Di per sé non comportano l’applicazione del capoverso 3 lettera b anziché del capoverso 3 lettera a.[^78]
 
-###### Art. 42a[^73] Trasformazione di edifici abitativi agricoli costruiti secondo il nuovo diritto (art. 24d cpv. 1 LPT)[^74]
+###### Art. 42a[^79] Trasformazione di edifici abitativi agricoli costruiti secondo il nuovo diritto (art. 24d cpv. 1 LPT)[^80]
 
-<sup>1</sup> Nel quadro dell’articolo 24*d* capoversi 1 e 3 LPT, sono ammessi gli ampliamenti necessari per un’utilizzazione a scopo abitativo conforme allo standard attuale o per un risanamento energetico.[^75]
+<sup>1</sup> Nel quadro dell’articolo 24*d* capoversi 1 e 3 LPT, sono ammessi gli ampliamenti necessari per un’utilizzazione a scopo abitativo conforme allo standard attuale o per un risanamento energetico.[^81]
 
-<sup>2</sup> …[^76]
+<sup>2</sup> …[^82]
 
-<sup>3</sup> La ricostruzione degli edifici distrutti per cause di forza maggiore può essere autorizzata.[^77]
+<sup>3</sup> La ricostruzione degli edifici distrutti per cause di forza maggiore può essere autorizzata.[^83]
 
-###### Art. 42b[^78] Tenuta di animali a scopo di hobby (art. 24e LPT)[^79]
+###### Art. 42b[^84] Tenuta di animali a scopo di hobby (art. 24e LPT)[^85]
 
-<sup>1</sup> La tenuta di animali a scopo di hobby è considerata un ampliamento dell’utilizzazione a scopo abitativo dell’abitazione situata nelle vicinanze. Essa è computata solamente nei casi di cui all’articolo 42 capoverso 3 lettera b e unicamente come superficie accessoria lorda.[^80]
+<sup>1</sup> La tenuta di animali a scopo di hobby è considerata un ampliamento dell’utilizzazione a scopo abitativo dell’abitazione situata nelle vicinanze. Essa è computata solamente nei casi di cui all’articolo 42 capoverso 3 lettera b e unicamente come superficie accessoria lorda.[^86]
 
-<sup>2</sup> *...*[^81]
+<sup>2</sup> *...*[^87]
 
-<sup>3</sup> Possono essere tenuti soltanto tanti animali quanti gli abitanti degli edifici situati nelle vicinanze sono in grado di accudire personalmente.[^82]
+<sup>3</sup> Possono essere tenuti soltanto tanti animali quanti gli abitanti degli edifici situati nelle vicinanze sono in grado di accudire personalmente.[^88]
 
-<sup>4</sup> Se il diritto federale fissa esigenze supplementari rispetto a quelle definite dalla legislazione sulla protezione degli animali per una tenuta rispettosa degli animali, le installazioni all’interno degli edifici devono soddisfare queste esigenze. Fa eccezione la stabulazione in gruppo di cavalli secondo l’allegato 6 lettera A numero 2.1 lettera a dell’ordinanza del 23 ottobre 2013[^83] sui pagamenti diretti.[^84]
+<sup>4</sup> Se il diritto federale fissa esigenze supplementari rispetto a quelle definite dalla legislazione sulla protezione degli animali per una tenuta rispettosa degli animali, le installazioni all’interno degli edifici devono soddisfare queste esigenze. Fa eccezione la stabulazione in gruppo di cavalli secondo l’allegato 6 lettera A numero 2.1 lettera a dell’ordinanza del 23 ottobre 2013[^89] sui pagamenti diretti.[^90]
 
 <sup>5</sup>
 
 Per impianti esterni si intendono gli impianti, privi di tettoie e di pareti, necessari a un’adeguata tenuta degli animali, segnatamente le aree di uscita con qualsiasi tempo, i depositi del letame o i recinti. Sono invece esclusi in particolare:
 
 - a. gli impianti destinati ad attività svolte con gli animali a scopo di hobby, quali maneggi o aree di esercitazione;
-- b. le pensiline in mezzo al pascolo.[^85]
+- b. le pensiline in mezzo al pascolo.[^91]
 
-<sup>6</sup> L’area di uscita con qualsiasi tempo può essere distaccata dalla scuderia soltanto se sussistono ragioni imperative. La superficie ammessa è retta dall’articolo 34*b* capoverso 3 lettera b.[^86]
+<sup>6</sup> L’area di uscita con qualsiasi tempo può essere distaccata dalla scuderia soltanto se sussistono ragioni imperative. La superficie ammessa è retta dall’articolo 34*b* capoverso 3 lettera b.[^92]
 
-<sup>6bis</sup> Le stalle per piccoli animali aventi esistenza legale che sono state distrutte per cause di forza maggiore possono essere ricostruite.[^87]
+<sup>6bis</sup> Le stalle per piccoli animali aventi esistenza legale che sono state distrutte per cause di forza maggiore possono essere ricostruite.[^93]
 
-<sup>7</sup> L’autorizzazione viene a cadere se le condizioni di autorizzazione secondo l’articolo 24*e* LPT non sono più adempiute. L’autorità competente lo stabilisce mediante decisione.[^88]
+<sup>7</sup> L’autorizzazione viene a cadere se le condizioni di autorizzazione secondo l’articolo 24*e* LPT non sono più adempiute. L’autorità competente lo stabilisce mediante decisione.[^94]
 
-###### Art. 42c[^89]
+###### Art. 42c[^95]
 
-###### Art. 43 Edifici e impianti usati a scopi commerciali costruiti secondo il diritto anteriore (art. 37a LPT)[^90]
+###### Art. 43 Edifici e impianti usati a scopi commerciali costruiti secondo il diritto anteriore (art. 37a LPT)[^96]
 
 <sup>1</sup>
 
@@ -778,13 +851,29 @@ Cambiamenti di destinazione e ampliamenti di edifici e impianti usati a scopo co
 - a. l’edificio o l’impianto è stato legalmente costruito o modificato;
 - b. non insorgono nuove implicazioni rilevanti su territorio e ambiente;
 - c. la nuova utilizzazione non è inammissibile secondo un altro atto legislativo federale.
-- [tab] d. a f.[^91]…
+- [tab] d. a f.[^97]…
 
 <sup>2</sup> La superficie utilizzata in modo non conforme alla destinazione della zona può essere ampliata del 30 per cento; gli ampliamenti all’interno del volume esistente dell’edificio sono computati soltanto per la metà.
 
 <sup>3</sup> Se la superficie utilizzata in modo non conforme alla destinazione della zona deve essere ampliata fuori del volume esistente dell’edificio per più di 100 m<sup>2</sup>, tale ampliamento può essere autorizzato soltanto se necessario al proseguimento dell’azienda.
 
-###### Art. 43a[^92] Disposizioni comuni
+<sup>4</sup> Nel caso di strutture ricettive e della ristorazione erette in conformità al diritto anteriore la ricostruzione si basa ugualmente sui capoversi 1–3; per gli altri edifici e impianti utilizzati a scopi commerciali eretti in conformità al diritto anteriore la ricostruzione si basa sull’articolo 42.[^98]
+
+<sup>5</sup> Una volta smantellati, gli edifici e gli impianti legalmente destinati a un uso commerciale non vincolato all’ubicazione possono dare diritto a ulteriori ampliamenti di strutture ricettive e della ristorazione anche se ubicati in un luogo diverso all’interno dello stesso comparto territoriale.[^99]
+
+<sup>6</sup>
+
+L’ulteriore ampliamento di una struttura ricettiva non può comportare il superamento della quota di 120 posti letto. Per gli esercizi di sola ristorazione, il numero di posti a sedere non può superare la quota di 100. Per le strutture miste, i valori massimi possono essere utilizzati proporzionalmente. Gli ulteriori ampliamenti possono creare al massimo una superficie degli edifici e altra superficie impermeabilizzata pari a quella altrove eliminata. Sono determinanti in particolare:
+
+- a. la necessità operativa;
+- b. l’entità delle valorizzazioni previste; e
+- c. i miglioramenti conseguibili mediante ulteriori misure di compensazione.[^100]
+
+<sup>7</sup> Le compensazioni e le valorizzazioni necessarie devono essere effettuate o garantite prima dell’inizio dei lavori.[^101]
+
+<sup>8</sup> Le strutture ricettive e della ristorazione autorizzate ai sensi dei capoversi 4–6 devono essere disponibili per lo scopo autorizzato oppure, se viene meno il fabbisogno o l’interesse, devono essere smantellate.[^102]
+
+###### Art. 43a[^103] Disposizioni comuni
 
 <sup>1</sup>
 
@@ -796,9 +885,48 @@ Le autorizzazioni secondo la presente sezione possono essere rilasciate solo se:
 - d. la coltivazione agricola dei terreni circostanti non è minacciata;
 - e. non vi si oppongono interessi preponderanti.
 
-<sup>2</sup> I risanamenti energetici per i quali sussiste un interesse pubblico preponderante possono essere autorizzati sulla base di una valutazione effettuata caso per caso, fatte salve eventuali norme specifiche nella presente sezione.[^93]
+<sup>2</sup> I risanamenti energetici per i quali sussiste un interesse pubblico preponderante possono essere autorizzati sulla base di una valutazione effettuata caso per caso, fatte salve eventuali norme specifiche nella presente sezione.[^104]
 
-## Sezione 7:[^94] Menzione nel registro fondiario
+## Sezione 6a:[^105] Polizia edilizia fuori delle zone edificabili
+
+###### Art. 43b Requisiti in materia di diritto cantonale
+
+<sup>1</sup>
+
+La formulazione del diritto cantonale relativo all’applicazione dell’articolo 25 capoverso 3 LPT deve consentire perlomeno che:
+
+- a. i divieti di utilizzazione ordinati e le misure ordinate per la loro attuazione siano eseguiti di regola entro 30 giorni dalla notifica della decisione, a meno che si renda verosimile che l’utilizzazione è legale;
+- b. le decisioni di smantellamento per ripristinare lo stato legale siano adottate nell’ambito di un’unica procedura, affinché, dopo il passaggio in giudicato della decisione e una volta scaduto inutilizzato il termine stabilito, sia possibile ripristinare lo stato legale tramite esecuzione sostitutiva.
+
+<sup>2</sup> Nell’ambito delle procedure di autorizzazione edilizia, la legalità degli edifici e degli impianti esistenti deve essere verificata almeno sommariamente. L’autorizzazione edilizia va eventualmente collegata a decisioni di cui al capoverso 1 lettera b; deve essere garantito che le eventuali misure di ripristino dello stato legale siano attuate entro una data prestabilita.
+
+<sup>3</sup> I Cantoni conferiscono all’autorità di cui all’articolo 25 capoversi 2 e 3 LPT le competenze decisionali e le risorse necessarie per poter adempiere i compiti di cui all’articolo 25 capoverso 3 LPT.
+
+###### Art. 43c Termine sussidiario e onere della motivazione
+
+<sup>1</sup> Gli obblighi derivanti dalle decisioni di polizia edilizia devono essere adempiuti entro 180 giorni dopo il passaggio in giudicato, fatto salvo un eventuale termine diverso stabilito nella decisione o nel diritto cantonale. Per quanto possibile, nelle decisioni sono fissati termini significativamente più brevi.
+
+<sup>2</sup> Chi sostiene che edifici o impianti formalmente illegali possono essere autorizzati a posteriori o che il ripristino dello stato legale è eccezionalmente sproporzionato, ha l’obbligo di motivarlo. Lo stesso vale per chi sostiene che, in via eccezionale, deve essere fissato un termine più lungo per un divieto di utilizzazione ai sensi dell’articolo 43*b* capoverso 1 lettera a.
+
+## Sezione 6b:[^106] Contributo per i costi di demolizione (art. 5a LPT)
+
+###### Art. 43d Contributo federale al contributo per i costi di demolizione
+
+<sup>1</sup> L’Assemblea federale stabilisce le risorse finanziarie destinate ai contributi federali ai contributi per i costi di demolizione attraverso un limite di spesa pluriennale.
+
+<sup>2</sup> Nel quadro dei crediti stanziati, la Confederazione concede contributi per i costi di demolizione pari al 20–30 per cento.
+
+<sup>3</sup> Se il plusvalore creato nel Cantone negli ultimi cinque anni ai sensi dell’articolo 5 capoverso 1<sup>bis</sup> LPT è pari ad almeno 75 volte la somma dei contributi per i costi di demolizione di cui all’articolo 5*a* LPT versati nell’anno in questione, il contributo della Confederazione è pari al 20 per cento di tali costi di demolizione; se il plusvalore creato è pari al massimo a 25 volte la somma dei contributi per i costi di demolizione versati, la quota ammonta al 30 per cento. Per i valori intermedi la percentuale aumenta in modo inversamente proporzionale al rapporto tra il plusvalore creato e i contributi per i costi di demolizione versati.
+
+<sup>4</sup> La Confederazione non versa contributi per demolizioni necessarie a soddisfare un obbligo di compensazione previsto dalla legge. Sono fatti salvi i casi di nuove costruzioni sostitutive per i quali il diritto federale prevede eccezionalmente il diritto a un contributo per i costi di demolizione.
+
+<sup>5</sup> I Cantoni presentano alla Confederazione entro il 31 marzo dell’anno successivo un rapporto sui contributi per i costi di demolizione versati l’anno precedente per le demolizioni effettuate. Sulla base di tale rapporto, l’ARE fissa i contributi ai Cantoni per l’anno corrispondente. Se il totale dei contributi supera le risorse stanziate nel credito a preventivo approvato, i contributi ai Cantoni sono ridotti proporzionalmente.
+
+###### Art. 43e Contributo per i costi di demolizione di costruzioni federali
+
+I Cantoni non sono debitori nei confronti della Confederazione di alcun contributo per i costi di demolizione.
+
+## Sezione 7:[^107] Menzione nel registro fondiario
 
 ###### Art. 44
 
@@ -814,7 +942,7 @@ Nel caso di autorizzazioni per edifici e impianti fuori delle zone edificabili l
 
 <sup>3</sup> L’Ufficio del registro fondiario cancella d’ufficio la menzione se il terreno è inserito in una zona edificabile con decisione cresciuta in giudicato. Negli altri casi l’Ufficio del registro fondiario può cancellare la menzione soltanto se l’autorità competente ha deciso che le condizioni per la menzione sono scadute.
 
-## Sezione 8:[^95] Osservazione del territorio e informazione
+## Sezione 8:[^108] Osservazione del territorio e informazione
 
 ###### Art. 45 Osservazione del territorio
 
@@ -822,7 +950,7 @@ Nel caso di autorizzazioni per edifici e impianti fuori delle zone edificabili l
 
 <sup>2</sup> I Cantoni forniscono all’ARE le informazioni necessarie a tal fine.
 
-###### Art. 46[^96] Comunicazioni dei Cantoni
+###### Art. 46[^109] Comunicazioni dei Cantoni
 
 <sup>1</sup>
 
@@ -833,13 +961,13 @@ I Cantoni notificano all’ARE le decisioni concernenti l’approvazione dei pia
 
 <sup>2</sup> In determinati Cantoni l’ARE può richiedere la notifica di decisioni riguardanti ambiti specifici.
 
-<sup>3</sup> I Cantoni notificano all’Ufficio federale dell’agricoltura le decisioni concernenti l’approvazione dei piani d’utilizzazione secondo l’articolo 26 LPT e le decisioni di ricorso delle istanze inferiori che riguardano modifiche dei piani d’utilizzazione, ove le superfici per l’avvicendamento delle colture siano ridotte in misura superiore a tre ettari.[^97]
+<sup>3</sup> I Cantoni notificano all’Ufficio federale dell’agricoltura le decisioni concernenti l’approvazione dei piani d’utilizzazione secondo l’articolo 26 LPT e le decisioni di ricorso delle istanze inferiori che riguardano modifiche dei piani d’utilizzazione, ove le superfici per l’avvicendamento delle colture siano ridotte in misura superiore a tre ettari.[^110]
 
 ###### Art. 47 Informazione nei confronti dell’autorità cantonale preposta all’approvazione
 
 <sup>1</sup> L’autorità che emana i piani di utilizzazione informa l’autorità cantonale preposta all’approvazione (art. 26 cpv. 1 LPT) su come i piani di utilizzazione tengono conto degli scopi e dei principi della pianificazione del territorio (art. 1 e 3 LPT), dei suggerimenti provenienti dalla popolazione (art. 4 cpv. 2 LPT), dei piani settoriali e delle concezioni della Confederazione (art. 13 LPT), del piano direttore (art. 8 LPT) e delle esigenze poste dall’ulteriore diritto federale, in particolare dalla legislazione sulla protezione dell’ambiente.
 
-<sup>2</sup> In particolare, indica le riserve di utilizzazione presenti nelle zone edificabili esistenti e le misure da adottare, nonché i tempi entro cui adottarle, per poter sfruttare tali riserve oppure per poterle edificare in modo conforme alla destinazione della zona.[^98]
+<sup>2</sup> In particolare, indica le riserve di utilizzazione presenti nelle zone edificabili esistenti e le misure da adottare, nonché i tempi entro cui adottarle, per poter sfruttare tali riserve oppure per poterle edificare in modo conforme alla destinazione della zona.[^111]
 
 # Capitolo 6: Disposizioni finali
 
@@ -851,27 +979,27 @@ I Cantoni notificano all’ARE le decisioni concernenti l’approvazione dei pia
 
 <sup>3</sup> Esso dirige l’organo di coordinamento interno all’amministrazione istituito dal Consiglio federale.
 
-<sup>4</sup> Esso è autorizzato, nell’ambito della pianificazione territoriale, a presentare ricorso secondo le disposizioni generali concernenti l’organizzazione giudiziaria.[^99]
+<sup>4</sup> Esso è autorizzato, nell’ambito della pianificazione territoriale, a presentare ricorso secondo le disposizioni generali concernenti l’organizzazione giudiziaria.[^112]
 
 ###### Art. 49 Coordinazione della procedura
 
-L’obbligo di coordinazione della procedura da parte dell’autorità cantonale a cui compete decidere sui progetti edilizi fuori della zona edificabile (art. 25 cpv. 2 LPT) si applica per analogia in conformità dell’articolo 4*a* dell’ordinanza del 4 ottobre 1993[^100] sul diritto fondiario rurale, se non è possibile escludere che sia necessaria l’autorizzazione di una eccezione ai divieti di divisione materiale e di frazionamento giusta l’articolo 60 della legge federale del 4 ottobre 1991[^101] sul diritto fondiario rurale o se occorre emanare una decisione d’accertamento secondo cui il fondo in questione non soggiace al campo d’applicazione della legge federale sul diritto fondiario rurale.
+L’obbligo di coordinazione della procedura da parte dell’autorità cantonale a cui compete decidere sui progetti edilizi fuori della zona edificabile (art. 25 cpv. 2 LPT) si applica per analogia in conformità dell’articolo 4*a* dell’ordinanza del 4 ottobre 1993[^113] sul diritto fondiario rurale, se non è possibile escludere che sia necessaria l’autorizzazione di una eccezione ai divieti di divisione materiale e di frazionamento giusta l’articolo 60 della legge federale del 4 ottobre 1991[^114] sul diritto fondiario rurale o se occorre emanare una decisione d’accertamento secondo cui il fondo in questione non soggiace al campo d’applicazione della legge federale sul diritto fondiario rurale.
 
 ###### Art. 50 Diritto previgente: abrogazione
 
-L’ordinanza del 2 ottobre 1989[^102] sulla pianificazione del territorio è abrogata.
+L’ordinanza del 2 ottobre 1989[^115] sulla pianificazione del territorio è abrogata.
 
 ###### Art. 51 Modifica del diritto vigente
 
-…[^103]
+…[^116]
 
 ###### Art. 52 Disposizioni transitorie
 
-<sup>1</sup> Le procedure pendenti al momento dell’entrata in vigore della presente ordinanza e della modifica della LPT del 20 marzo 1998[^104] sono giudicate secondo il nuovo diritto.
+<sup>1</sup> Le procedure pendenti al momento dell’entrata in vigore della presente ordinanza e della modifica della LPT del 20 marzo 1998[^117] sono giudicate secondo il nuovo diritto.
 
 <sup>2</sup> Procedure ricorsuali pendenti sono portate a termine secondo il diritto vigente nella misura in cui il nuovo diritto non sia più favorevole al richiedente.
 
-###### Art. 52a[^105] Disposizioni transitorie della modifica del 2 aprile 2014
+###### Art. 52a[^118] Disposizioni transitorie della modifica del 2 aprile 2014
 
 <sup>1</sup> Se al momento dell’entrata in vigore della modifica del 2 aprile 2014 è pendente un ricorso contro la decisione dell’autorità cantonale secondo l’articolo 26 LPT concernente l’approvazione di un azzonamento, l’articolo 38*a* capoverso 2 LPT non si applica all’azzonamento quando il ricorso non porta né ad un riesame né ad una correzione materiale parziale della decisione di approvazione oppure se è stato intentato in modo temerario.
 
@@ -887,7 +1015,7 @@ Durante il periodo transitorio di cui all’articolo 38*a* capoverso 2 LPT posso
 
 <sup>4</sup> La competenza per la soppressione e la proroga delle zone di pianificazione già stabilite secondo il capoverso 3 continua a spettare al governo cantonale anche dopo l’approvazione dell’adattamento del piano direttore.
 
-<sup>5</sup> Alla scadenza del termine fissato, i Cantoni designati secondo l’articolo 38*a* capoverso 5 secondo periodo LPT figureranno in un allegato alla presente ordinanza.
+<sup>5</sup> Alla scadenza del termine, i Cantoni designati secondo l’articolo 38*a* capoverso 5 secondo periodo LPT figurano nell’allegato 3.[^119]
 
 <sup>6</sup> Finché il piano direttore, inclusi gli oggetti designati secondo l’articolo 32*b* lettera f, non è stato approvato dalla Confederazione, ma al massimo per cinque anni dall’entrata in vigore della presente modifica, il governo cantonale può stabilire provvisoriamente con decisione semplice l’elenco dei monumenti culturali di importanza cantonale.
 
@@ -895,7 +1023,64 @@ Durante il periodo transitorio di cui all’articolo 38*a* capoverso 2 LPT posso
 
 La presente ordinanza entra in vigore il 1° settembre 2000.
 
-Allegato
+Allegato 1
+
+(art. 25*b* cpv. 2)
+
+# Valori di riferimento per gli obiettivi di stabilizzazione
+
+| Cantone | Valore di riferimento edificio<br>(in numero di edifici) | Valore di riferimento <br>impermeabilizzazione (in ettari) |
+|---|---|---|
+| Zurigo | 40 807 | 2594 |
+| Berna | 129 342 | 5304 |
+| Lucerna | 40 645 | 1733 |
+| Uri | 9939 | 250 |
+| Svitto | 17 884 | 699 |
+| Obvaldo | 8940 | 265 |
+| Nidvaldo | 4777 | 211 |
+| Glarona | 7283 | 186 |
+| Zugo | 6436 | 323 |
+| Friburgo | 32 856 | 1924 |
+| Soletta | 11 307 | 840 |
+| Basilea Città | 539 | 109 |
+| Basilea Campagna | 9558 | 494 |
+| Sciaffusa | 3687 | 224 |
+| Appenzello Esterno | 10 931 | 247 |
+| Appenzello Interno | 4843 | 132 |
+| San Gallo | 53 443 | 1784 |
+| Grigioni | 50 427 | 1507 |
+| Argovia | 30 233 | 1676 |
+| Turgovia | 16 193 | 927 |
+| Ticino | 55 369 | 1690 |
+| Vaud | 36 654 | 3188 |
+| Vallese | 48 881 | 2111 |
+| Neuchâtel | 11 676 | 621 |
+| Ginevra | 8717 | 586 |
+| Giura | 8787 | 663 |
+
+Allegato 2
+
+(art. 25*e*cpv. 4)
+
+# Cantoni che non hanno adeguato il loro piano direttore entro il termine previsto o che non raggiungono più gli obiettivi di stabilizzazione
+
+Nei seguenti Cantoni, ogni nuovo edificio autorizzato fuori delle zone edificabili deve essere compensato ai sensi dell’articolo 38*b* capoverso 3 LPT e dell’articolo 25*e* capoverso 1 della presente ordinanza:
+
+(privo di contenuto)
+
+Nei seguenti Cantoni, ogni nuovo edificio autorizzato fuori delle zone edificabili deve essere compensato ai sensi degli articoli 25*d* capoverso 3 e 25*e* capoverso 1:
+
+(privo di contenuto)
+
+Nei seguenti Cantoni, ogni nuovo edificio autorizzato fuori delle zone edificabili deve essere compensato ai sensi dell’articolo 25*e* capoverso 2:
+
+(privo di contenuto)
+
+Nei seguenti Cantoni, ogni nuova superficie impermeabilizzata computabile situata fuori delle zone edificabili e della regione d’estivazione deve essere compensata ai sensi dell’articolo 25*e* capoverso 3:
+
+(privo di contenuto)
+
+Allegato 3
 
 (art. 52*a* cpv. 5)
 
@@ -922,94 +1107,108 @@ In virtù dell’articolo 38*a*capoverso 5 LPT e dell’articolo 52*a*capoverso 
 [^12]: Nuovo testo giusta la cifra II n. 1 dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
 [^13]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
 [^14]: Introdotto dalla cifra II n. 1 dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
-[^15]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^16]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^17]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^18]: Introdotta dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^15]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^16]: RS 431.841
+[^17]: RS 912.1
+[^18]: RS 912.1
 [^19]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^20]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^21]: Introdotta dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^22]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^23]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^24]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^25]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 357).
-[^26]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 357).
-[^27]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 357).
-[^28]: Introdotto dalla cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 357).
-[^29]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^30]: Correzione del 27 nov. 2025 (RU 2025 762),
-[^31]: Nuovo testo giusta l’all. cifra II n. 3 dell’O del 29 ott. 2014 sulla protezione dei beni culturali in caso di conflitti armati, catastrofi e situazioni d’emergenza, in vigore dal 1° gen. 2015 (RU 2014 3555).
-[^32]: RS 520.31
-[^33]: I singoli oggetti possono essere visualizzati presso l’Organo di coordinamento nel settore della geoinformazione della Confederazione a questo indirizzo: map.geo.admin.ch > Geocatalogo > Popolazione ed economia > Società e cultura > Inventario federale ISOS.
-[^34]: RS 451
-[^35]: Introdotto dalla cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 357).
-[^36]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^37]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^38]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^39]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^40]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^41]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^42]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^20]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^21]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^22]: Introdotta dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^23]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^24]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^25]: Introdotta dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^26]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^27]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^28]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^29]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 357).
+[^30]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 357).
+[^31]: Nuovo testo giusta la cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 357).
+[^32]: Introdotto dalla cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 357).
+[^33]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^34]: Correzione del 27 nov. 2025 (RU 2025 762),
+[^35]: Nuovo testo giusta l’all. cifra II n. 3 dell’O del 29 ott. 2014 sulla protezione dei beni culturali in caso di conflitti armati, catastrofi e situazioni d’emergenza, in vigore dal 1° gen. 2015 (RU 2014 3555).
+[^36]: RS 520.31
+[^37]: I singoli oggetti possono essere visualizzati presso l’Organo di coordinamento nel settore della geoinformazione della Confederazione a questo indirizzo: map.geo.admin.ch > Geocatalogo > Popolazione ed economia > Società e cultura > Inventario federale ISOS.
+[^38]: RS 451
+[^39]: Introdotto dalla cifra I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 357).
+[^40]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^41]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^42]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
 [^43]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^44]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^45]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^46]: Introdotto dalla cifra I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
-[^47]: Abrogata dalla cifra I dell’O del 10 ott. 2012, con effetto dal 1° nov. 2012 (RU 2012 5537).
-[^48]: Introdotta dalla cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
-[^49]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^50]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^51]: RS 211.412.11
-[^52]: RS 455.1
-[^53]: Nuovo testo giusta la cifra III dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
-[^54]: Nuovo testo giusta la cifra I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
-[^55]: Nuovo testo giusta la cifra I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
-[^56]: Introdotta dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^57]: Originaria Sez. 4.
-[^58]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^59]: Abrogato dalla cifra I dell’O del 15 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 659).
-[^60]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^61]: Introdotto dall’art. 7 dell’O del 22 ago. 2012 sulle abitazioni secondarie (RU 2012 4583). Nuovo testo giusta l’art. 12 n. 1 dell’O del 4 dic. 2015 sulle abitazioni secondarie, in vigore dal 1° gen. 2016 (RU 2015 5669).
-[^62]: Introdotto dall’art. 7 dell’O del 22 ago. 2012 sulle abitazioni secondarie (RU 2012 4583). Nuovo testo giusta l’art. 12 n. 1 dell’O del 4 dic. 2015 sulle abitazioni secondarie, in vigore dal 1° gen. 2016 (RU 2015 5669).
-[^63]: Nuovo testo giusta la cifra I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
-[^64]: RS 211.412.11
-[^65]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
-[^66]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
-[^67]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
-[^68]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
-[^69]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^70]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
-[^71]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^72]: Introdotto dalla cifra I dell’O del 3 giu. 2022 (RU 2022 357). Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659). La correzione del 20 mag. 2026 concerne soltanto il testo francese (RU 2026 227).
-[^73]: Introdotto dalla cifra I dell’O del 21 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1489).
+[^44]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^45]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^46]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^47]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^48]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^49]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^50]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^51]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^52]: Introdotto dalla cifra I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
+[^53]: Abrogata dalla cifra I dell’O del 10 ott. 2012, con effetto dal 1° nov. 2012 (RU 2012 5537).
+[^54]: Introdotta dalla cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
+[^55]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^56]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^57]: RS 211.412.11
+[^58]: RS 455.1
+[^59]: Nuovo testo giusta la cifra III dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+[^60]: Nuovo testo giusta la cifra I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
+[^61]: Nuovo testo giusta la cifra I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
+[^62]: Introdotta dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^63]: Originaria Sez. 4.
+[^64]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^65]: Abrogato dalla cifra I dell’O del 15 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 659).
+[^66]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^67]: Introdotto dall’art. 7 dell’O del 22 ago. 2012 sulle abitazioni secondarie (RU 2012 4583). Nuovo testo giusta l’art. 12 n. 1 dell’O del 4 dic. 2015 sulle abitazioni secondarie, in vigore dal 1° gen. 2016 (RU 2015 5669).
+[^68]: Introdotto dall’art. 7 dell’O del 22 ago. 2012 sulle abitazioni secondarie (RU 2012 4583). Nuovo testo giusta l’art. 12 n. 1 dell’O del 4 dic. 2015 sulle abitazioni secondarie, in vigore dal 1° gen. 2016 (RU 2015 5669).
+[^69]: Nuovo testo giusta la cifra I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
+[^70]: RS 211.412.11
+[^71]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
+[^72]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
+[^73]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
 [^74]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
 [^75]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^76]: Abrogato dalla cifra I dell’O del 10 ott. 2012, con effetto dal 1° nov. 2012 (RU 2012 5537).
-[^77]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
-[^78]: Introdotto dalla cifra I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
-[^79]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^80]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^81]: Abrogato dalla cifra I dell’O del 15 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 659).
-[^82]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^83]: RS 910.13
-[^84]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^85]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^86]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^87]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^76]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
+[^77]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^78]: Introdotto dalla cifra I dell’O del 3 giu. 2022 (RU 2022 357). Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^79]: Introdotto dalla cifra I dell’O del 21 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1489).
+[^80]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
+[^81]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^82]: Abrogato dalla cifra I dell’O del 10 ott. 2012, con effetto dal 1° nov. 2012 (RU 2012 5537).
+[^83]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
+[^84]: Introdotto dalla cifra I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3641).
+[^85]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^86]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^87]: Abrogato dalla cifra I dell’O del 15 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 659).
 [^88]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^89]: Introdotto dalla cifra I dell’O del 4 lug. 2007 (RU 2007 3641). Abrogato dalla cifra I dell’O del 2 apr. 2014, con effetto dal 1° mag. 2014 (RU 2014 909).
-[^90]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
-[^91]: Abrogate dalla cifra I dell’O del 10 ott. 2012, con effetto dal 1° nov. 2012 (RU 2012 5537).
-[^92]: Introdotto dalla cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
-[^93]: Introdottto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^94]: Originaria Sez. 5.
-[^95]: Originaria Sez. 6.
-[^96]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^97]: Introdotto dalla cifra III dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3909).
-[^98]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
-[^99]: Nuovo testo giusta la cifra II n. 57 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^100]: RS 211.412.110
-[^101]: RS 211.412.11
-[^102]: [RU 1989 1985, 1996 1534]
-[^103]: Le mod. possono essere consultate alla RU 2000 2047.
-[^104]: RU 2000 2042
-[^105]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^89]: RS 910.13
+[^90]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^91]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^92]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^93]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^94]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^95]: Introdotto dalla cifra I dell’O del 4 lug. 2007 (RU 2007 3641). Abrogato dalla cifra I dell’O del 2 apr. 2014, con effetto dal 1° mag. 2014 (RU 2014 909).
+[^96]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
+[^97]: Abrogate dalla cifra I dell’O del 10 ott. 2012, con effetto dal 1° nov. 2012 (RU 2012 5537).
+[^98]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^99]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^100]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^101]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^102]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^103]: Introdotto dalla cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
+[^104]: Introdottto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^105]: Introdotta dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^106]: Introdotta dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^107]: Originaria Sez. 5.
+[^108]: Originaria Sez. 6.
+[^109]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^110]: Introdotto dalla cifra III dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3909).
+[^111]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^112]: Nuovo testo giusta la cifra II n. 57 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^113]: RS 211.412.110
+[^114]: RS 211.412.11
+[^115]: [RU 1989 1985, 1996 1534]
+[^116]: Le mod. possono essere consultate alla RU 2000 2047.
+[^117]: RU 2000 2042
+[^118]: Introdotto dalla cifra I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014 (RU 2014 909).
+[^119]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
