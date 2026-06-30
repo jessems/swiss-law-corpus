@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.001"
 title: "Ausführungsverordnung über die Beschränkung der Zulassung von Ärzten zur Abrechnung zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2025-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/3485/show_as_json"
+version: "2026-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/3637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung über die Beschränkung der Zulassung von Ärzten zur Abr
 
 (AZBAV)
 
-vom 23.04.2025 (Stand 01.05.2025)
+vom 23.04.2025 (Stand 01.07.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -65,6 +65,7 @@ verordnet:
 |---|---|
 | Kardiologie | 15.5 |
 | Radiologie | 40.2 |
+| Ophtalmologie \* | 37 |
 
 <sup>2</sup> Die Zulassung zur Abrechnung zu Lasten der OKP wird abgelehnt, sobald die Höchstzahl erreicht ist.
 
@@ -154,9 +155,11 @@ CSW RO/AGS 2025-046
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 23.04.2025 | 01.05.2025 | Erlass | Erstfassung | RO/AGS 2025-046 |
+| 08.07.2026 | 01.07.2026 | Art. 5 Abs. 1, Tabelle, "Ophtalmologie" | eingefügt | RO/AGS 2026-091 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 23.04.2025 | 01.05.2025 | Erstfassung | RO/AGS 2025-046 |
+| Art. 5 Abs. 1, Tabelle, "Ophtalmologie" | 08.07.2026 | 01.07.2026 | eingefügt | RO/AGS 2026-091 |
