@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-124-20220101-fr-xml-7.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-124-20260701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance-cadre<br>relative à la loi sur le personnel de la Confédération
 
 (Ordonnance-cadre LPers)
 
-du 20 décembre 2000 (État le 1<sup>er</sup> janvier 2022)
+du 20 décembre 2000 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -141,7 +141,8 @@ L’art. 9 LPers sur les contrats de durée déterminée ne vaut pas pour[^28]:
 - d.[^33] les militaires contractuels; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans;
 - e.[^34] les militaires contractuels dans la fonction de sportif d’élite; le contrat de durée déterminée peut être prolongé pour une durée maximale de dix ans;
 - f.[^35] le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme, à l’aide humanitaire et à la formation de troupes étrangères à l’étranger; le contrat de durée déterminée peut être prolongé pour une durée maximale de dix ans;
-- g.[^36] le reste du personnel des départements et de la Chancellerie fédérale affecté à l’étranger; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans.
+- g.[^36] le reste du personnel des départements et de la Chancellerie fédérale affecté à l’étranger; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans;
+- h.[^37] les employés du Secrétariat d’État aux migrations qui occupent un poste dont le financement est de durée limitée; le contrat de durée déterminée peut être prolongé pour une durée maximale de six ans.
 
 <sup>2</sup> Les employeurs établissent une liste des contrats de travail relevant de l’al. 1. Ils rendent compte de ces contrats conformément à l’art. 4.
 
@@ -156,11 +157,11 @@ Les employeurs peuvent réduire ce montant:
 - a. de 20 % au maximum pour les employés de moins de 18 ans;
 - b. de 50 % au maximum pour les employés qui sont formés par la Confédération, pendant la durée de cette formation.
 
-###### Art. 8[^37] Vacances (art. 17a LPers)
+###### Art. 8[^38] Vacances (art. 17a LPers)
 
-La durée de vacances minimale est régie par les art. 329 ss du code des obligations[^38].
+La durée de vacances minimale est régie par les art. 329 ss du code des obligations[^39].
 
-###### Art. 9[^39] Congé parental[^40] (art. 17a, al. 4 LPers)
+###### Art. 9[^40] Congé parental[^41] (art. 17a, al. 4 LPers)
 
 <sup>1</sup>
 
@@ -169,15 +170,15 @@ La durée de vacances minimale est régie par les art. 329 ss du code des obliga
 - a. 98 jours au minimum si elle ne peut justifier d’une année de service le jour de l’accouchement;
 - b. quatre mois au minimum si elle justifie de plus d’une année de service.
 
-<sup>2</sup> Les dispositions de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain[^41] ou des lois cantonales sont réservées.
+<sup>2</sup> Les dispositions de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain[^42] ou des lois cantonales sont réservées.
 
-<sup>3</sup> À la naissance d’un enfant, un congé payé de cinq jours de travail au minimum est accordé au père.[^42]
+<sup>3</sup> À la naissance d’un enfant, un congé payé de cinq jours de travail au minimum est accordé au père.[^43]
 
-<sup>4</sup> S’il est absent parce qu’il accueille de jeunes enfants dont il assure l’entretien et l’éducation en vue d’une adoption ultérieure, l’employé bénéficie d’un congé payé de cinq jours de travail au minimum.[^43]
+<sup>4</sup> S’il est absent parce qu’il accueille de jeunes enfants dont il assure l’entretien et l’éducation en vue d’une adoption ultérieure, l’employé bénéficie d’un congé payé de cinq jours de travail au minimum.[^44]
 
-###### Art. 10[^44] Allocations familiales et allocations complémentaires (art. 31, al. 1, LPers)
+###### Art. 10[^45] Allocations familiales et allocations complémentaires (art. 31, al. 1, LPers)
 
-<sup>1</sup> L’employeur octroie à l’employé l’allocation familiale prévue par la loi du 24 mars 2006 sur les allocations familiales (LAFam)[^45].
+<sup>1</sup> L’employeur octroie à l’employé l’allocation familiale prévue par la loi du 24 mars 2006 sur les allocations familiales (LAFam)[^46].
 
 <sup>2</sup> Si l’allocation familiale est inférieure au montant correspondant indiqué à l’al. 3, l’employeur verse à l’employé des allocations complémentaires conformément aux dispositions d’exécution de la Lpers. La LAFam est applicable par analogie aux allocations complémentaires.
 
@@ -187,7 +188,7 @@ L’allocation familiale et les allocations complémentaires correspondent ensem
 
 - a. 3800 francs pour le premier enfant donnant droit aux allocations;
 - b. 2400 francs pour tout enfant supplémentaire donnant droit aux allocations;
-- c.[^46] 3000 francs pour tout enfant supplémentaire donnant droit aux allocations qui a atteint l’âge de 15 ans et qui suit une formation.
+- c.[^47] 3000 francs pour tout enfant supplémentaire donnant droit aux allocations qui a atteint l’âge de 15 ans et qui suit une formation.
 
 <sup>4</sup> Le droit aux allocations complémentaires s’éteint en même temps que le droit à l’allocation familiale.
 
@@ -231,13 +232,14 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2001.
 [^34]: Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
 [^35]: Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
 [^36]: Introduite par le ch. I de l’O du 1er mai 2013 (RO 2013 1511). Nouvelle teneur selon le ch. I de l’O du 24 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4007).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
-[^38]: RS 220
-[^39]: Nouvelle teneur selon le ch. I 1 de l’O du 10 juin 2005 portant introduction de l’allocation de maternité dans la législation sur le personnel de la Confédération, en vigueur depuis le 1er juil. 2005 (RO 2005 2479).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
-[^41]: RS 834.1
-[^42]: Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^37]: Introduite par l’annexe ch. II 1 de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 309).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^39]: RS 220
+[^40]: Nouvelle teneur selon le ch. I 1 de l’O du 10 juin 2005 portant introduction de l’allocation de maternité dans la législation sur le personnel de la Confédération, en vigueur depuis le 1er juil. 2005 (RO 2005 2479).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^42]: RS 834.1
 [^43]: Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
-[^44]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 31 oct. 2007 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
-[^45]: RS 836.2
-[^46]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5393).
+[^44]: Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^45]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 31 oct. 2007 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
+[^46]: RS 836.2
+[^47]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5393).
