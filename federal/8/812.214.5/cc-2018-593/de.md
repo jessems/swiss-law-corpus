@@ -4,8 +4,8 @@ sr: "812.214.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/593"
 title: "Verordnung vom 14. September 2018 des Schweizerischen Heilmittelinstituts über seine Gebühren (GebV-Swissmedic)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/593/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-593-20230101-de-xml-4.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/593/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2018-593-20260701-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>des Schweizerischen Heilmittelinstituts<br>über seine Gebühren
 
 (GebV-Swissmedic)
 
-vom 14. September 2018 (Stand am 1. Januar 2023)
+vom 14. September 2018 (Stand am 1. Juli 2026)
 
 Vom Bundesrat genehmigt am 21. September 2018
 
@@ -45,7 +45,7 @@ Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmung
 
 <sup>1</sup> Die Gebühren werden nach festen Gebührensätzen gemäss den Anhängen 1 und 2 oder nach Aufwand bemessen.
 
-<sup>2</sup> Der Stundenansatz für die Gebühr nach Aufwand beträgt 200 Franken.
+<sup>2</sup> Der Stundenansatz für die Gebühr nach Aufwand beträgt 270 Franken.[^6]
 
 ###### Art. 5 Allgemeine Gebührenzuschläge
 
@@ -55,11 +55,11 @@ Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmung
 
 <sup>3</sup> Ist der Mehraufwand gemäss Absatz 2 ausserordentlich hoch, so unterrichtet die Swissmedic die gebührenpflichtige Person vorgängig über die voraussichtliche Gebühr.
 
-###### Art. 6[^6] Gebührenzuschlag für beschleunigtes Zulassungsverfahren
+###### Art. 6[^7] Gebührenzuschlag für beschleunigtes Zulassungsverfahren
 
-Im beschleunigten Zulassungsverfahren (Art. 7 der Arzneimittelverordnung vom 21. September 2018[^7]) erhöhen sich die Gebühren für Neuzulassungen, Zulassungserweiterungen und für neue oder geänderte Indikationen um 50 Prozent.
+Im beschleunigten Zulassungsverfahren (Art. 7 der Arzneimittelverordnung vom 21. September 2018[^8]) erhöhen sich die Gebühren für Neuzulassungen, Zulassungserweiterungen und für neue oder geänderte Indikationen um 50 Prozent.
 
-###### Art. 7[^8] Gebührenzuschlag für Verfahren mit Voranmeldung
+###### Art. 7[^9] Gebührenzuschlag für Verfahren mit Voranmeldung
 
 Für Neuzulassungen und für neue oder geänderte Indikationen, die mit einer Voranmeldung eingereicht und mit einer um 20 Prozent verkürzten Frist bearbeitet werden, verdoppeln sich die Gebühren.
 
@@ -75,9 +75,9 @@ Für Neuzulassungen und für neue oder geänderte Indikationen, die mit einer Vo
 
 ###### Art. 9 Gebührenreduktionen für Neuzulassungen
 
-Die Gebühr für Neuzulassungen wird erlassen für:[^9]
+Die Gebühr für Neuzulassungen wird erlassen für:[^10]
 
-- a. wichtige Humanarzneimittel für seltene Krankheiten nach Artikel 4 der Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006[^10] über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV);
+- a. wichtige Humanarzneimittel für seltene Krankheiten nach Artikel 4 der Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006[^11] über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV);
 - b. wichtige Tierarzneimittel für seltene Krankheiten nach Artikel 8 VAZV;
 - c. Arzneimittel mit ausschliesslich pädiatrischer Indikation.
 
@@ -89,7 +89,7 @@ Die Gebühr für Neuzulassungen wird erlassen für:[^9]
 
 <sup>3</sup> Die Gebühren für Gesuche, die in Anwendung von Artikel 14 Absatz 1 Buchstabe a<sup>quater</sup> HMG bearbeitet werden, reduzieren sich um 90 Prozent.
 
-###### Art. 11[^11] Gebührenreduktion für Sammelgesuche
+###### Art. 11[^12] Gebührenreduktion für Sammelgesuche
 
 Wird die gleiche Änderung mit inhaltlich identischer Dokumentation gleichzeitig für mehrere Arzneimittel beantragt (Sammelgesuch), so wird die Gebühr für das zweite und jedes weitere Arzneimittel um 80 Prozent reduziert.
 
@@ -97,25 +97,38 @@ Wird die gleiche Änderung mit inhaltlich identischer Dokumentation gleichzeitig
 
 Die Swissmedic kann auf die Erhebung von Gebühren ganz oder teilweise verzichten, wenn ein überwiegendes öffentliches Interesse an der Gebührenreduktion besteht.
 
-###### Art. 13[^12] Gebührenplafonierung bei Zulassungserweiterungen und Änderungen
+###### Art. 13[^13] Gebührenplafonierung bei Zulassungserweiterungen und Änderungen
 
 Werden für ein zugelassenes Arzneimittel eine oder gleichzeitig mehrere Zulassungserweiterungen oder Änderungen beantragt (Mehrfachgesuch), so wird höchstens die Gebühr erhoben, die für eine Neuzulassung dieses Arzneimittels erhoben würde. Davon ausgenommen sind Zuschläge nach Artikel 5.
+
+###### Art. 13a[^14] Gebührenplafonierung bei Registrierungen von Produkten, Systemen und Behandlungseinheiten
+
+Für die innerhalb eines Kalenderjahrs bei der Swissmedic registrierten Produkte eines Herstellers oder Systeme und Behandlungseinheiten einer Person, die diese zusammenstellt, werden insgesamt höchstens Gebühren von 10 000 Franken erhoben.
 
 ###### Art. 14 Auslagen
 
 <sup>1</sup>
 
-Neben den Auslagen nach Artikel 6 AllgGebV[^13] gelten als Auslagen insbesondere:
+Neben den Auslagen nach Artikel 6 AllgGebV[^15] gelten als Auslagen insbesondere:
 
 - a. die Kosten, die der Swissmedic im Rahmen von Verwaltungshandlungen, namentlich von Beweiserhebungen, entstehen;
 - b. die Kosten wissenschaftlicher Untersuchungen;
 - c. die Kosten von Laboruntersuchungen;
 - d. die Kosten besonderer Prüfungen.
-- [tab] <sup>2</sup> Nach Ablauf der Zahlungsfrist ist ein Verzugszins von 5 Prozent pro Jahr geschuldet.
+
+<sup>2</sup> Nach Ablauf der Zahlungsfrist ist ein Verzugszins von 5 Prozent pro Jahr geschuldet.
 
 ###### Art. 15 Aufhebung eines anderen Erlasses
 
-Die Heilmittel-Gebührenverordnung vom 2. Dezember 2011[^14] wird aufgehoben.
+Die Heilmittel-Gebührenverordnung vom 2. Dezember 2011[^16] wird aufgehoben.
+
+###### Art. 15a[^17] Übergangsbestimmungen zur Änderung vom 17. April 2026
+
+<sup>1</sup> Die Swissmedic stellt die Gebühren für die bis am 31. Dezember 2026 registrierten Produkte, Systeme und Behandlungseinheiten im Januar 2027 in Rechnung.
+
+<sup>2</sup> Für die bis am 31. Dezember 2026 registrierten Produkte eines Herstellers oder Systeme und Behandlungseinheiten einer Person, die diese zusammenstellt, werden insgesamt höchstens Gebühren von 10 000 Franken erhoben.
+
+<sup>3</sup> Für Produkte, Systeme und Behandlungseinheiten, die nach dem 31. Dezember 2026 nicht mehr in Verkehr gebracht werden und deren Registrierung bei der Swissmedic entsprechend geändert wurde, werden keine Gebühren erhoben.
 
 ###### Art. 16 Inkrafttreten
 
@@ -152,7 +165,7 @@ Anhang 1
 | 2.14 Parallelimport (Art. 14 Abs. 2 HMG) | 4 000.– |  |
 | 3 Gebühren für Neuzulassungen aufgrund einer Meldung |  |  |
 | 3.1 Arzneimittel nach Artikel 15 Absatz 1 Buchstabe b HMG | 500.– | n. a. |
-| 3.2 Firmenbasis- oder Masterdossier oder Muster-Qualitätsdokumentation für Komplementärarzneimittel (Art. 37 Komplementär- und Phytoarzneimittelverordnung vom 7. September 2018[^15]) | 1 000.– | 1 000.– |
+| 3.2 Firmenbasis- oder Masterdossier oder Muster-Qualitätsdokumentation für Komplementärarzneimittel (Art. 37 Komplementär- und Phytoarzneimittelverordnung vom 7. September 2018[^18]) | 1 000.– | 1 000.– |
 | 3.3 Komplementärarzneimittel ohne Indikation, gestützt auf ein zugelassenes Firmenbasis- und Masterdossier oder eine Muster‑Qualitätsdokumentation (Art. 15 Abs. 1 Bst. a HMG); pro 20 Meldungen oder Teile davon | 200.– | 200.– |
 | 3.4 Tierarzneimittel (Art. 39 und 40 VAZV) | n. a. | 500.– |
 | 3.5 Co-Marketing (Art. 34 VAZV) | 2 000.– | 500.– |
@@ -186,7 +199,6 @@ Anhang 1
 | 7*a*.7 Neue oder geänderte Dosierungsempfehlung |  | 2 500.– |
 | 7*a*.8 Grössere Änderung der Arzneimittelinformation |  | 2 000.– |
 | 7*a*.9 Grössere Änderung der Qualität |  | 2 000.– |
-| [tab] |  |  |
 | 7*a*.10 Umteilung in eine andere Abgabekategorie |  | 2 000.– |
 | 7*a*.11 Sonstige grössere Änderungen |  | 2 000.– |
 | 7*a*.12 Änderung oder Ergänzung einer Zieltierart Heimtiere |  | 2 000.– |
@@ -257,6 +269,8 @@ Anhang 2
 |---|---|
 | 1 Inverkehrbringen |  |
 | 1.1 Meldung für das Inverkehrbringen eines Medizinprodukts (Notifikation) | 300.– |
+| 1.2 Erste Registrierung in einem Kalenderjahr bei der Swissmedic:– eines Produkts eines Herstellers;– eines Systems einer Person, die dieses zusammenstellt;– einer Behandlungseinheit einer Person, die diese zusammenstellt. | 200.– |
+| 1.3 Jede weitere Registrierung im selben Kalenderjahr bei der Swissmedic:– eines Produkts eines Herstellers;– eines Systems einer Person, die dieses zusammenstellt;– einer Behandlungseinheit einer Person, die diese zusammenstellt. | 20.– |
 | 2 Bewilligung von klinischen Versuchen |  |
 | 2.1 Neuer klinischer Versuch | 5 000.– |
 | 2.2 Vereinfachte Prüfung eines klinischen Versuchs | 1 500.– |
@@ -272,13 +286,16 @@ Anhang 2
 [^3]: SR 818.101
 [^4]: SR 812.121
 [^5]: SR 172.041.1
-[^6]: Fassung gemäss Ziff. I der V des Institutsrats vom 16. Sept. 2022, vom BR genehmigt am 19. Okt. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 601).
-[^7]: SR 812.212.21
-[^8]: Fassung gemäss Ziff. I der V des Institutsrats vom 16. Sept. 2022, vom BR genehmigt am 19. Okt. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 601).
+[^6]: Fassung gemäss Ziff. I der V des Institutsrats vom 17. April 2026, vom BR genehmigt am 27. Mai 2026 und in Kraft seit 1. Juli 2026 (AS 2026 257).
+[^7]: Fassung gemäss Ziff. I der V des Institutsrats vom 16. Sept. 2022, vom BR genehmigt am 19. Okt. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 601).
+[^8]: SR 812.212.21
 [^9]: Fassung gemäss Ziff. I der V des Institutsrats vom 16. Sept. 2022, vom BR genehmigt am 19. Okt. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 601).
-[^10]: SR 812.212.23
-[^11]: Fassung gemäss Ziff. I der V des Institutsrats vom 16. Sept. 2022, vom BR genehmigt am 19. Okt. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 601).
+[^10]: Fassung gemäss Ziff. I der V des Institutsrats vom 16. Sept. 2022, vom BR genehmigt am 19. Okt. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 601).
+[^11]: SR 812.212.23
 [^12]: Fassung gemäss Ziff. I der V des Institutsrats vom 16. Sept. 2022, vom BR genehmigt am 19. Okt. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 601).
-[^13]: SR 172.041.1
-[^14]: [AS 2012 705]
-[^15]: SR 812.212.24
+[^13]: Fassung gemäss Ziff. I der V des Institutsrats vom 16. Sept. 2022, vom BR genehmigt am 19. Okt. 2022 und in Kraft seit 1. Jan. 2023 (AS 2022 601).
+[^14]: Eingefügt durch Ziff. I der V des Institutsrats vom 17. April 2026, vom BR genehmigt am 27. Mai 2026 und in Kraft seit 1. Juli 2026 (AS 2026 257).
+[^15]: SR 172.041.1
+[^16]: [AS 2012 705]
+[^17]: Eingefügt durch Ziff. I der V des Institutsrats vom 17. April 2026, vom BR genehmigt am 27. Mai 2026 und in Kraft seit 1. Juli 2026 (AS 2026 257).
+[^18]: SR 812.212.24

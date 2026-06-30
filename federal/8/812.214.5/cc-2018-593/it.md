@@ -4,8 +4,8 @@ sr: "812.214.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/593"
 title: "Ordinanza del 14 settembre 2018 dell'Istituto svizzero per gli agenti terapeutici sui suoi emolumenti (OEm-Swissmedic)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/593/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-593-20230101-it-xml-4.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/593/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2018-593-20260701-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici <br>sui suoi em
 
 (OEm-Swissmedic)
 
-del 14 settembre 2018 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
+del 14 settembre 2018 (Stato 1° luglio 2026)
 
 Approvata dal Consiglio federale il 21 settembre 2018
 
@@ -45,7 +45,7 @@ Per quanto la presente ordinanza non disponga altrimenti, si applicano le dispos
 
 <sup>1</sup> Gli emolumenti si calcolano secondo importi fissi conformemente agli allegati 1 e 2 o secondo l’onere.
 
-<sup>2</sup> La tariffa oraria per gli emolumenti secondo l’onere ammonta a 200 franchi.
+<sup>2</sup> La tariffa oraria per gli emolumenti secondo l’onere ammonta a 270 franchi.[^6]
 
 ###### Art. 5 Supplementi generali sugli emolumenti
 
@@ -55,11 +55,11 @@ Per quanto la presente ordinanza non disponga altrimenti, si applicano le dispos
 
 <sup>3</sup> Se l’onere supplementare ai sensi del capoverso 2 è straordinariamente elevato, Swissmedic comunica in anticipo gli emolumenti previsti alla persona soggetta al pagamento.
 
-###### Art. 6[^6] Supplemento sugli emolumenti per procedura di omologazione accelerata
+###### Art. 6[^7] Supplemento sugli emolumenti per procedura di omologazione accelerata
 
-Nella procedura di omologazione accelerata (art. 7 dell’ordinanza del 21 settembre 2018[^7] sui medicamenti), gli emolumenti per le nuove omologazioni, per le estensioni di omologazione e per indicazioni nuove o modificate sono maggiorati del 50 per cento.
+Nella procedura di omologazione accelerata (art. 7 dell’ordinanza del 21 settembre 2018[^8] sui medicamenti), gli emolumenti per le nuove omologazioni, per le estensioni di omologazione e per indicazioni nuove o modificate sono maggiorati del 50 per cento.
 
-###### Art. 7[^8] Supplemento sugli emolumenti per procedura con preannuncio
+###### Art. 7[^9] Supplemento sugli emolumenti per procedura con preannuncio
 
 Per le nuove omologazioni e per le indicazioni nuove o modificate, presentate nell’ambito di una procedura con preannuncio e trattate con un termine abbreviato del 20 per cento, gli emolumenti raddoppiano.
 
@@ -75,9 +75,9 @@ Per le nuove omologazioni e per le indicazioni nuove o modificate, presentate ne
 
 ###### Art. 9 Riduzione degli emolumenti per nuove omologazioni
 
-L’emolumento per nuove omologazioni non è riscosso su:[^9]
+L’emolumento per nuove omologazioni non è riscosso su:[^10]
 
-- a. medicamenti per uso umano importanti per malattie rare ai sensi dell’articolo 4 dell’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 22 giugno 2006[^10] concernente l’omologazione semplificata di medicamenti e l’omologazione di medicamenti con procedura di notifica (OOSM);
+- a. medicamenti per uso umano importanti per malattie rare ai sensi dell’articolo 4 dell’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 22 giugno 2006[^11] concernente l’omologazione semplificata di medicamenti e l’omologazione di medicamenti con procedura di notifica (OOSM);
 - b. medicamenti veterinari importanti per malattie rare di cui all’articolo 8 OOSM;
 - c. medicamenti con indicazione esclusivamente pediatrica.
 
@@ -89,7 +89,7 @@ L’emolumento per nuove omologazioni non è riscosso su:[^9]
 
 <sup>3</sup> Gli emolumenti per le domande trattate in applicazione dell’articolo 14 capoverso 1 lett. a<sup>quater</sup> LATer sono ridotti del 90 per cento.
 
-###### Art. 11[^11] Riduzione degli emolumenti per domande collettive
+###### Art. 11[^12] Riduzione degli emolumenti per domande collettive
 
 Se la stessa variazione con documentazione dal contenuto identico è presentata contemporaneamente per più medicamenti (domanda collettiva), l’emolumento per il secondo e per ogni ulteriore medicamento è ridotto dell’80 per cento.
 
@@ -97,15 +97,19 @@ Se la stessa variazione con documentazione dal contenuto identico è presentata 
 
 Swissmedic può rinunciare interamente o in parte alla riscossione degli emolumenti se sussiste un interesse pubblico preponderante alla riduzione degli emolumenti.
 
-###### Art. 13[^12] Tetto massimo degli emolumenti per estensioni di omologazioni e modifiche
+###### Art. 13[^13] Tetto massimo degli emolumenti per estensioni di omologazioni e modifiche
 
 Se per un medicamento omologato sono richieste contemporaneamente una o più estensioni di omologazioni o variazioni (domanda multipla), Swissmedic riscuote al massimo l’emolumento che applicherebbe per la nuova omologazione di questo medicamento. Da questo importo sono esclusi i supplementi di cui all’articolo 5.
+
+###### Art. 13a[^14] Tetto massimo degli emolumenti per la registrazione di dispositivi, sistemi e kit procedurali
+
+Per la registrazione presso Swissmedic di dispositivi di un fabbricante o sistemi e kit procedurali di una persona che li assembla in uno stesso anno civile sono riscossi complessivamente emolumenti pari al massimo a 10 000 franchi.
 
 ###### Art. 14 Esborsi
 
 <sup>1</sup>
 
-Oltre agli esborsi di cui all’articolo 6 OGeEm[^13], sono considerati esborsi:
+Oltre agli esborsi di cui all’articolo 6 OGeEm[^15], sono considerati esborsi:
 
 - a. i costi sostenuti da Swissmedic nell’ambito di atti amministrativi, segnatamente di assunzioni delle prove;
 - b. i costi delle indagini scientifiche;
@@ -116,7 +120,15 @@ Oltre agli esborsi di cui all’articolo 6 OGeEm[^13], sono considerati esborsi:
 
 ###### Art. 15 Abrogazione di un altro atto normativo
 
-L’ordinanza del 2 dicembre 2011[^14] sugli emolumenti per gli agenti terapeutici è abrogata.
+L’ordinanza del 2 dicembre 2011[^16] sugli emolumenti per gli agenti terapeutici è abrogata.
+
+###### Art. 15a[^17] Disposizioni transitorie della modifica del 17 aprile 2026
+
+<sup>1</sup> Swissmedic fattura nel gennaio 2027 gli emolumenti per i dispositivi, i sistemi e i kit procedurali registrati entro il 31 dicembre 2026.
+
+<sup>2</sup> Per la registrazione entro il 31 dicembre 2026 di dispositivi di un fabbricante o sistemi e kit procedurali di una persona che li assembla sono riscossi complessivamente emolumenti pari al massimo a 10 000 franchi.
+
+<sup>3</sup> Per i dispositivi, i sistemi e i kit procedurali che, dopo il 31 dicembre 2026, non sono più immessi in commercio e la cui registrazione è stata modificata di conseguenza presso Swissmedic, non è riscosso alcun emolumento.
 
 ###### Art. 16 Entrata in vigore
 
@@ -153,7 +165,7 @@ Allegato 1
 | 2.14 Importazione parallela (art. 14 cpv. 2 LATer) | 4 000.– |  |
 | 3 Emolumenti per nuove omologazioni sulla base di una notifica |  |  |
 | 3.1 Medicamenti di cui all’articolo 15 capoverso 1 lettera b LATer | 500.– | s. o. |
-| 3.2 Dossier di base dell’azienda o Master-Dossier o modello di documentazione della qualità per medicamenti complementari (art. 37 dell’ordinanza del 7 settembre 2018[^15] sui medicamenti complementari e fitoterapeutici) | 1 000.– | 1 000.– |
+| 3.2 Dossier di base dell’azienda o Master-Dossier o modello di documentazione della qualità per medicamenti complementari (art. 37 dell’ordinanza del 7 settembre 2018[^18] sui medicamenti complementari e fitoterapeutici) | 1 000.– | 1 000.– |
 | 3.3 Medicamenti complementari senza indicazione sulla base di un dossier di base dell’azienda e un Master-Dossier o un modello di documentazione della qualità omologati (art. 15 cpv. 1 lett. a LATer); per ogni 20 notifiche o parti di esse | 200.– | 200.– |
 | 3.4 Medicamenti veterinari (art. 39 e 40 OOSM) | s. o. | 500.– |
 | 3.5 Co-marketing (art. 34 OOSM) | 2 000.– | 500.– |
@@ -176,9 +188,9 @@ Allegato 1
 | 6.1 Variazioni minori di tipo IB | 750.– |  |
 | 7 Emolumenti per variazioni di tipo IA di medicamenti per uso umano |  |  |
 | 7.1 Variazioni minori di tipo IA, notifica immediatamente dopo l’attuazione della variazione | 200.– |  |
-| 7.2 Variazioni minori di tipo IA, notifica entro 12 mesi dall’attuazione della variazione | 200.– | [tab] |
+| 7.2 Variazioni minori di tipo IA, notifica entro 12 mesi dall’attuazione della variazione | 200.– |  |
 | 7*a* Emolumenti per le modifiche con valutazione dei medicamenti veterinari |  |  |
-| 7*a*.1 Variazione della forma farmaceutica | [tab] | 3 000.– |
+| 7*a*.1 Variazione della forma farmaceutica |  | 3 000.– |
 | 7*a*.2 Variazione del principio attivo |  | 3 000.– |
 | 7*a*.3 Variazione o integrazione della posologia (= dosaggio) |  | 3 000.– |
 | 7*a*.4 Variazione o aggiunta di un modo di somministrazione |  | 3 000.– |
@@ -257,6 +269,8 @@ Allegato 2
 |---|---|
 | 1 Immissione in commercio |  |
 | 1.1 Notifica per l’immissione in commercio di un dispositivo medico | 300.– |
+| 1.2 Prima registrazione in un anno civile presso Swissmedic:– di un dispositivo di un fabbricante;– di un sistema di una persona che l’assembla;– di un kit procedurale di una persona che l’assembla. | 200.– |
+| 1.3 Ogni registrazione supplementare nello stesso anno civile presso Swissmedic:– di un dispositivo di un fabbricante;– di un sistema di una persona che l’assembla;– di un kit procedurale di una persona che l’assembla. | 20.– |
 | 2 Autorizzazione di sperimentazioni cliniche |  |
 | 2.1 Nuova sperimentazione clinica | 5 000.– |
 | 2.2 Verifica semplificata di una sperimentazione clinica | 1 500.– |
@@ -272,13 +286,16 @@ Allegato 2
 [^3]: RS 818.101
 [^4]: RS 812.121
 [^5]: RS 172.041.1
-[^6]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
-[^7]: RS 812.212.21
-[^8]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
-[^9]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
-[^10]: RS 812.212.23
-[^11]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
-[^12]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
-[^13]: RS 172.041.1
-[^14]: [RU 2012 705]
-[^15]: RS 812.212.24
+[^6]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 17 apr. 2026, approvata dal CF il 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 257).
+[^7]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
+[^8]: RS 812.212.21
+[^9]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
+[^10]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
+[^11]: RS 812.212.23
+[^12]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
+[^13]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 16 set. 2022, approvata dal CF il 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 601).
+[^14]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 17 apr. 2026, approvata dal CF il 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 257).
+[^15]: RS 172.041.1
+[^16]: [RU 2012 705]
+[^17]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 17 apr. 2026, approvata dal CF il 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 257).
+[^18]: RS 812.212.24
