@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/124"
 title: "Ordinanza del 2 febbraio 2000 sulla procedura d'approvazione dei piani di impianti ferroviari (OPAPIF)"
 short: "OPAPIF"
 lang: "it"
-version: "2014-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20141101/it/xml/fedlex-data-admin-ch-eli-cc-2000-124-20141101-it-xml-5.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2000-124-20260701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla procedura d’approvazione dei piani di impianti ferroviari
 
 (OPAPIF)
 
-del 2 febbraio 2000 (Stato 1° novembre 2014)
+del 2 febbraio 2000 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -82,6 +82,8 @@ Per progetti su tratte interoperabili (art. 15*a* Oferr), oltre ai documenti di 
 - b. qualora vi sia una partecipazione di un organismo notificato di cui all’articolo 15*r* Oferr: la dichiarazione «CE» di verifica, tutti gli attestati «CE» di verifica e i dossier tecnici degli organismi di valutazione incaricati indipendenti, riguardanti la pianificazione e la fase precedente alla presentazione della domanda d’approvazione dei piani;
 - c. domande di autorizzazione di deroghe alle STI (art. 15*e* Oferr).
 
+<sup>3bis</sup> Nel caso di progetti fuori delle zone edificabili, la domanda di approvazione dei piani deve contenere in particolare i piani dai quali risulti la delimitazione di eventuali edifici nuovi o demoliti ai sensi dell’articolo 25*a* capoverso 1 dell’ordinanza del 28 giugno 2000[^10] sulla pianificazione del territorio e di eventuali superfici impermeabilizzate nuove o demolite ai sensi dell’articolo 25*a* capoverso 2 dell’ordinanza sulla pianificazione del territorio.[^11]
+
 <sup>4</sup> Per progetti su tratte interoperabili che non prevedono la partecipazione di un organismo notificato, oltre ai documenti di cui al capoverso 3, si devono presentare tutti gli attestati e i rapporti degli organismi di valutazione incaricati indipendenti, riguardanti la pianificazione e precedenti la presentazione della domanda.
 
 <sup>5</sup> Se necessario, l’autorità competente per l’approvazione (art. 18 cpv. 2 Lferr) può esigere ulteriori documenti.
@@ -116,11 +118,11 @@ Con la decisione d’approvazione dei piani l’autorità competente può permet
 
 - a. non vi siano opposizioni inevase;
 - b. non vi siano obiezioni da parte dei Cantoni interessati e dei servizi specializzati della Confederazione; e
-- c. l’inizio della costruzione non comporti modifiche irreversibili.[^10]
+- c. l’inizio della costruzione non comporti modifiche irreversibili.[^12]
 
-###### Art. 6a[^11] Emolumenti
+###### Art. 6a[^13] Emolumenti
 
-Gli emolumenti si conformano all’ordinanza del 25 novembre 1998[^12] sugli emolumenti dell’UFT.
+Gli emolumenti si conformano all’ordinanza del 25 novembre 1998[^14] sugli emolumenti dell’UFT.
 
 ###### Art. 7 Costi delle pubblicazioni
 
@@ -140,11 +142,11 @@ Di regola si applicano i seguenti termini di trattazione:
 
 ###### Art. 9 Diritto previgente: abrogazione
 
-L’ordinanza del 23 dicembre 1932[^13] sui progetti di costruzioni ferroviarie è abrogata.
+L’ordinanza del 23 dicembre 1932[^15] sui progetti di costruzioni ferroviarie è abrogata.
 
 ###### Art. 10 Modifica del diritto vigente
 
-…[^14]
+…[^16]
 
 ###### Art. 11 Disposizione transitoria
 
@@ -158,7 +160,7 @@ Allegato
 
 (art. 1*a* cpv. 1)
 
-# Costruzioni e impianti di cui all’articolo 1a<sup>[^15]</sup>
+# Costruzioni e impianti di cui all’articolo 1a<sup>[^17]</sup>
 
 - a. *Ripristino di costruzioni**,* senza modifiche dell’aspetto esterno e della struttura portante;
 - b. *rinnovo di parti d’opera ad eccezione della struttura portante,* senza modifiche dell’aspetto esterno, a condizione che non abbia un impatto negativo sulla struttura portante;
@@ -175,7 +177,7 @@ Allegato
 - m. *rinnovo di posti di sezionamento**,* con impiego di componenti muniti di un’omologazione di tipo o già approvati, nel rispetto delle distanze di sicurezza;
 - n. *rinnovo di impianti di riscaldamento degli scambi o di trasformatori su pali delle linee di contatto,* con impiego di componenti muniti di un’omologazione di tipo o già approvati, senza modifiche della concezione di messa a terra e dell’approvvigionamento energetico;
 - o. *impianti di telecomando per l’approvvigionamento di corrente di trazione e per la linea di contatto,* con interessamento di caratteristiche irrilevanti o poco rilevanti ai fini della sicurezza;
-- p. *installazioni elettriche che sottostanno all’ordinanza del 7 novembre 2001*[^16]*sugli impianti a bassa tensione,* senza modifiche della concezione di messa a terra;
+- p. *installazioni elettriche che sottostanno all’ordinanza del 7 novembre 2001*[^18]*sugli impianti a bassa tensione,* senza modifiche della concezione di messa a terra;
 - q. *arredi di fermate,* quali distributori automatici di biglietti e pannelli elettronici, senza pareti di sale d’aspetto;
 - r. *mantenimento di strutture portanti**,* senza modifiche dell’aspetto esterno, senza modifiche sostanziali delle dimensioni e del genere di costruzione, senza modifiche dei requisiti di utilizzazione;
 - s. *costruzioni di sostegno**,* lunghezza ≤ 500 m, dislivello ≤ 1,50 m, fuori dalla zona d’influenza dei carichi ferroviari o stradali, senza ancoraggio posteriore, senza corrente d’infiltrazione nel pendio, senza sostituzione di muri a secco o in pietra naturale esistenti;
@@ -190,15 +192,17 @@ Allegato
 [^2]: RS 734.0
 [^3]: Nuovo testo giusta il n. 5 dell’all. all’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
 [^4]: RS 742.141.1
-[^5]: Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 1° ago. 2012 (RU 2012 4057).
+[^5]: Introdotto dalla cifra I dell’O del 4 lug. 2012, in vigore dal 1° ago. 2012 (RU 2012 4057).
 [^6]: [RU 1999 689.RU 2009 5981 art. 26]. Vedi ora l’O del 4 nov. 2009 sulle concessioni e sul finanziamento dell’infrastruttura ferroviaria (RS 742.120).
-[^7]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1691).
+[^7]: Nuovo testo giusta la cifra I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1691).
 [^8]: RS 742.141.1
 [^9]: RS 742.141.11
-[^10]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1691).
-[^11]: Introdotto dal n. II dell’O del 16 mar. 2001, in vigore dal 1° apr. 2001 (RU 2001 1081).
-[^12]: RS 742.102
-[^13]: [CS 7 31; RU 1984 1436, 1991 1476 art. 34 n. 2, 1999 689 art. 11 cpv. 2 704 n. II 24]
-[^14]: Le mod. possono essere consultate alla RU 2000 741.
-[^15]: Termini di cui alla SN 588 469 «Conservazione delle costruzioni», edizione 1997; www.sia.ch
-[^16]: RS 734.27
+[^10]: RS 700.1
+[^11]: Introdotto dall’appendice n. 9 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^12]: Nuovo testo giusta la cifra I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1691).
+[^13]: Introdotto dalla cifra II dell’O del 16 mar. 2001, in vigore dal 1° apr. 2001 (RU 2001 1081).
+[^14]: RS 742.102
+[^15]: [CS 7 31; RU 1984 1436; 1991 1476 art. 34 n. 2; 1999 689 art. 11 cpv. 2, 704 cifra II n. 24]
+[^16]: Le mod. possono essere consultate alla RU 2000 741.
+[^17]: Termini di cui alla SN 588 469 «Conservazione delle costruzioni», edizione 1997; www.sia.ch
+[^18]: RS 734.27

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/124"
 title: "Ordonnance du 2 février 2000 sur la procédure d'approbation des plans pour les installations ferroviaires (OPAPIF)"
 short: "OPAPIF"
 lang: "fr"
-version: "2014-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20141101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-124-20141101-fr-xml-5.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2000-124-20260701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la procédure d’approbation des plans des installations fer
 
 (OPAPIF)
 
-du 2 février 2000 (État le 1<sup>er</sup> novembre 2014)
+du 2 février 2000 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -82,6 +82,8 @@ Pour les projets sur des tronçons interopérables (art. 15*a*, al. 1, let a, OC
 - b. lorsqu’un organisme notifié est impliqué (art. 15*r* OCF): la déclaration «CE» de vérification, toutes les attestations «CE» de vérification et tous les dossiers techniques établis par les organismes de contrôle indépendants mandatés et concernant la planification du projet jusqu’au dépôt de la demande;
 - c. les demandes de dérogation aux STI (art. 15*e* OCF).
 
+<sup>3bis</sup> Pour les projets situés hors de la zone à bâtir, la demande doit notamment comprendre des plans indiquant la délimitation des bâtiments nouveaux ou supprimés conformément à l’art. 25*a*, al. 1, de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire (OAT)[^10], ainsi que des surfaces imperméabilisées nouvelles ou supprimées conformément à l’art. 25*a*, al. 2, OAT.[^11]
+
 <sup>4</sup> Pour les projets sur des tronçons interopérables sans participation d’un organisme notifié, il y a lieu de fournir, en sus des documents énumérés à l’al. 3, toutes les attestations et rapports des organismes de contrôle indépendants mandatés concernant la planification du projet jusqu’au dépôt de la demande.
 
 <sup>5</sup> Au besoin, l’autorité chargée de l’approbation (art. 18, al. 2, LCdF) peut exiger des documents supplémentaires.
@@ -116,11 +118,11 @@ En approuvant les plans, l’autorité chargée de l’approbation peut autorise
 
 - a. si toutes les oppositions sont réglées;
 - b. si les cantons concernés et les services spécialisés fédéraux n’ont pas formulé d’objection; et
-- c. si le début des travaux n’est pas lié à des modifications irréversibles.[^10]
+- c. si le début des travaux n’est pas lié à des modifications irréversibles.[^12]
 
-###### Art. 6a[^11] Émoluments
+###### Art. 6a[^13] Émoluments
 
-Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT[^12].
+Les émoluments sont régis par l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT[^14].
 
 ###### Art. 7 Coûts des publications
 
@@ -140,11 +142,11 @@ En règle générale, les demandes sont traitées dans les délais suivants:
 
 ###### Art. 9 Abrogation du droit en vigueur
 
-L’ordonnance du 23 décembre 1932 sur les projets de construction de chemins de fer[^13] est abrogée.
+L’ordonnance du 23 décembre 1932 sur les projets de construction de chemins de fer[^15] est abrogée.
 
 ###### Art. 10 Modification du droit en vigueur
 
-…[^14]
+…[^16]
 
 ###### Art. 11 Disposition transitoire
 
@@ -158,7 +160,7 @@ Annexe
 
 (art. 1*a*, al. 1)
 
-# Constructions et installations au sens de l’art. 1a<sup>[^15]</sup>
+# Constructions et installations au sens de l’art. 1a<sup>[^17]</sup>
 
 - a. *Remise en état d’ouvrages,* sans modification de l’aspect extérieur ni des structures porteuses;
 - b. *rénovation d’éléments de construction à l’exception des structures porteuses,* sans modification de l’aspect extérieur, dans la mesure où il n’en résulte aucune influence négative sur les structures porteuses;
@@ -175,7 +177,7 @@ Annexe
 - m. *rénovation de postes de couplage,* avec utilisation de composants homologués ou déjà approuvés et sans descendre au-dessous des distances de sécurité;
 - n. *rénovation des dispositifs de chauffage des appareils de voie et des transformateurs sur les pylônes de la ligne de contact,* avec des composants homologués ou déjà approuvés et sans modification du concept de mise à la terre ni de l’alimentation électrique;
 - o. *installations de télécommande pour l’alimentation en courant de traction et ligne de contact,* dans la mesure où seules des caractéristiques n’ayant pas ou peu d’incidence sur la sécurité sont concernées;
-- p. *installations électriques régies par l’**ordonnance**du 7 novembre 2001**sur les installations à basse tension*[^16]*,* sans modification du concept de mise à la terre;
+- p. *installations électriques régies par l’**ordonnance**du 7 novembre 2001**sur les installations à basse tension*[^18]*,* sans modification du concept de mise à la terre;
 - q. *équipements d’arrêts* tels que distributeurs automatiques et tableaux d’affichage, sans l’enceinte des salles d’attente;
 - r. *entretien de structures porteuses,* sans modification de l’aspect extérieur, sans modification notable des dimensions ni du type de construction, sans modification des exigences d’utilisation;
 - s. *ouvrages de soutènement,* longueur ≤500 m, dénivellation ≤1,50 m, situés hors du secteur d’influence des charges ferroviaires et routières, sans ancrage, sans écoulement dans la pente, sans remplacement de maçonnerie à sec;
@@ -188,17 +190,19 @@ Annexe
 
 [^1]: RS 742.101
 [^2]: RS 734.0
-[^3]: Nouvelle teneur selon le ch. 5 de l’annexe à l’O 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^3]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
 [^4]: RS 742.141.1
 [^5]: Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 1er août 2012 (RO 2012 4057).
 [^6]: [RO 1999 689.RO 2009 5981 art. 26]. Voir actuellement l’O du 4 nov. 2009 sur les concessions et le financement de l’infrastructure ferroviaire (RO 2004 4937).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1691).
 [^8]: RS 742.141.1
 [^9]: RS 742.141.11
-[^10]: Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1691).
-[^11]: Introduit par le ch. II de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001 (RO 2001 1081).
-[^12]: RS 742.102
-[^13]: [RS 7 31; RO 1984 1436, 1991 1476 art. 34 ch. 2, 1999 689 art. 11, al. 2 704 ch. II 24]
-[^14]: Les mod. peuvent être consultées au RO 2000 741.
-[^15]: Terminologie selon SN 588 469 «Conservation des ouvrages», édition 1997, www.sia.ch.
-[^16]: RS 734.27
+[^10]: RS 700.1
+[^11]: Introduit par l’annexe ch. 9 de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1691).
+[^13]: Introduit par le ch. II de l’O du 16 mars 2001, en vigueur depuis le 1er avril 2001 (RO 2001 1081).
+[^14]: RS 742.102
+[^15]: [RS 7 31; RO 1984 1436, 1991 1476 art. 34 ch. 2, 1999 689 art. 11, al. 2 704 ch. II 24]
+[^16]: Les mod. peuvent être consultées au RO 2000 741.
+[^17]: Terminologie selon SN 588 469 «Conservation des ouvrages», édition 1997, www.sia.ch .
+[^18]: RS 734.27
