@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Radiological Protection Ordinance of 26 April 2017 (RPO)"
 short: "RPO"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2017-502-20220101-en-xml-14.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20260701/en/xml/fedlex-data-admin-ch-eli-cc-2017-502-20260701-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Radiological Protection Ordinance
 
 (RPO)
 
-of 26 April 2017 (Status as of 1 January 2022)
+of 26 April 2017 (Last amended on 1 July 2026)
 
 The Swiss Federal Council,
 
@@ -183,7 +183,7 @@ The following are exempt from mandatory licensing:
   - 2. in accordance with Section 3.2.1, Table A (UN Numbers 2908, 2909, 2910, 2911 and 3507) of the RID, and the RSD,
   - 3. in accordance with Article 16 of the Ordinance of 17 August 2005[^9] on Air Transport (LTrV),
   - 4. in accordance with the Ordinance of 2 March 2010[^10] on the Implementation of the European Agreement concerning the International Carriage of Dangerous Goods by Inland Waterways;
-- c. the transport of radioactive substances by air (UN numbers 2908, 2909, 2910, 2911, 2912, 2913, 2915, 2916, 2978, 3321, 3322, 3332 and 3507) in accordance with Annex 18 to the Convention on International Civil Aviation of 7 December 1944[^11] and the associated Technical Instructions[^12];
+- c. the transport of radioactive substances by air (UN numbers 2908, 2909, 2910, 2911, 2912, 2913, 2915, 2916, 2978, 3321, 3322, 3332 and 3507 in accordance with Annex 18 to the Convention on International Civil Aviation of 7 December 1944[^11] and the associated Technical Instructions[^12]);
 - d. the distribution, use, storage and transport, as well as the import, export and transit, of finished timepieces containing radioactive sources, provided that they comply with the standards ISO[^13] 3157[^14] and ISO 4168[^15], and of no more than 1000 timepiece components with radioactive tritium-based luminous paint;
 - e.
   the handling of stray radiation sources, where:
@@ -208,8 +208,13 @@ The Swiss Federal Nuclear Safety Inspectorate (ENSI) is the licensing authority 
 - b. experiments involving radioactive substances in connection with geological investigations as specified in Article 35 of the NEA;
 - c. the import and export of radioactive substances for or from nuclear installations;
 - d. the transport of radioactive substances from and to nuclear installations;
-- e. the discharge of radioactive waste from nuclear installations to the environment;
-- f.[^19] the decay storage of radioactive waste from nuclear installations and all related activities.
+- e.[^19] the discharge of radioactive waste from nuclear installations to the environment and all related transport;
+- f.[^20] the decay storage of radioactive waste from nuclear installations and all related activities;
+- g.[^21]
+  the management of radioactive waste as defined in Article 2 paragraph 1 letter c NEA where it is conceivable that it:
+  - 1. may be discharged into the environment in accordance with Articles 111–116 of this Ordinance,
+  - 2. may be placed in decay storage in accordance with Article 117 of this Ordinance, or
+  - 3. meets the requirements for clearance in accordance with Article 106 of this Ordinance.
 
 ###### Art. 12 Licence applications
 
@@ -298,7 +303,7 @@ The following data concerning the licence holder may be stored in the database:
 - e. addresses for electronic communication;
 - f. category of enterprise;
 - g. the information specified in Article 179 paragraph 3 concerning the radiological protection experts;
-- h. enterprise identification number (UID) in accordance with the Federal Act of 18 June 2010[^20] on the Enterprise Identification Number;
+- h. enterprise identification number (UID) in accordance with the Federal Act of 18 June 2010[^22] on the Enterprise Identification Number;
 - i. Swiss Accident Insurance Fund (Suva) customer number.
 
 <sup><sup>4</sup></sup> <sup>In addition, technical information on radiation sources may be stored in the database.</sup>
@@ -402,7 +407,7 @@ Without prejudice to Articles 28 and 29, medical exposures are deemed to be fund
 
 <sup>2</sup> The justification of existing diagnostic or therapeutic procedures must be reviewed as soon as important new knowledge on the effectiveness or consequences of such procedures becomes available.
 
-<sup>3</sup> In collaboration with the professional bodies and sectoral associations concerned, the KSR shall prepare and publish recommendations on the justification of procedures in accordance with paragraphs 1 and 2.[^21]
+<sup>3</sup> In collaboration with the professional bodies and sectoral associations concerned, the KSR shall prepare and publish recommendations on the justification of procedures in accordance with paragraphs 1 and 2.[^23]
 
 ###### Art. 29 Justification of individual applications
 
@@ -585,9 +590,9 @@ The quality manual must include a detailed description of at least the following
 
 ###### Art. 44 Authorisations
 
-<sup>1</sup> The conduct of human research projects involving the use of radiation sources requires authorisation in accordance with Article 45 of the Human Research Act of 30 September 2011[^22] (HRA).
+<sup>1</sup> The conduct of human research projects involving the use of radiation sources requires authorisation in accordance with Article 45 of the Human Research Act of 30 September 2011[^24] (HRA).
 
-<sup>2</sup> In addition, the conduct of clinical trials of therapeutic products capable of emitting ionising radiation requires authorisation in accordance with Article 54 of the Therapeutic Products Act of 15 December 2000[^23] (TPA).
+<sup>2</sup> In addition, the conduct of clinical trials of therapeutic products capable of emitting ionising radiation requires authorisation in accordance with Article 54 of the Therapeutic Products Act of 15 December 2000[^25] (TPA).
 
 ###### Art. 45 Dose constraints and dose calculation
 
@@ -603,7 +608,7 @@ The quality manual must include a detailed description of at least the following
 
 ###### Art. 46 Placing products on the market and administration
 
-<sup>1</sup> For the placing of products on the market and administration of radiopharmaceuticals in humans, the provisions of the TPA[^24] apply.
+<sup>1</sup> For the placing of products on the market and administration of radiopharmaceuticals in humans, the provisions of the TPA[^26] apply.
 
 <sup>2</sup>
 
@@ -634,11 +639,11 @@ Radiopharmaceuticals must be labelled as such. Their package labelling must incl
 
 <sup>2</sup> The FOPH may take samples at any time in order to determine whether the requirements specified in Article 46 are still being met. For this purpose, it may engage specialised laboratories.
 
-<sup>3</sup> The FDHA may specify requirements for the preparation and use of radiopharmaceuticals; it shall take into account national and international guidelines and the recommendations of professional bodies, in particular those issued by the European Association of Nuclear Medicine (EANM)[^25] or the Swiss Society of Radiopharmacy/Radiopharmaceutical Chemistry (SGRRC)[^26].
+<sup>3</sup> The FDHA may specify requirements for the preparation and use of radiopharmaceuticals; it shall take into account national and international guidelines and the recommendations of professional bodies, in particular those issued by the European Association of Nuclear Medicine (EANM)[^27] or the Swiss Society of Radiopharmacy/Radiopharmaceutical Chemistry (SGRRC)[^28].
 
 ###### Art. 48 Expert Commission for Radiopharmaceuticals
 
-<sup>1</sup> The Expert Commission for Radiopharmaceuticals (ECRP) is a standing advisory commission within the meaning of Article 8a paragraph 2 of the Government and Administration Organisation Ordinance of 25 November 1998[^27] (GAOO).
+<sup>1</sup> The Expert Commission for Radiopharmaceuticals (ECRP) is a standing advisory commission within the meaning of Article 8a paragraph 2 of the Government and Administration Organisation Ordinance of 25 November 1998[^29] (GAOO).
 
 <sup>2</sup>
 
@@ -646,7 +651,7 @@ It shall advise the Federal Department of Home Affairs (FDHA), Swissmedic and th
 
 - a. it prepares reports on applications for the marketing authorisation of radiopharmaceuticals;
 - b. it prepares reports on safety-related questions connected with radiopharmaceuticals;
-- c. it advises the FHHA on the amendment of Annex 1 to the Therapeutic Products Ordinance of 21 September 2018[^28].[^29]
+- c. it advises the FHHA on the amendment of Annex 1 to the Therapeutic Products Ordinance of 21 September 2018[^30].[^31]
 
 It is comprises specialists from the fields of nuclear medicine, pharmaceutics, chemistry and radiological protection.
 
@@ -752,7 +757,7 @@ For occupationally exposed aircrew, radiation exposure must be optimised when es
 
 ###### Art. 55 Medical monitoring
 
-<sup>1</sup> The licence holder must have medical assessments conducted in accordance with Article 11*a* of the Ordinance of 19 December 1983[^30] on Accident Prevention (APO).
+<sup>1</sup> The licence holder must have medical assessments conducted in accordance with Article 11*a* of the Ordinance of 19 December 1983[^32] on Accident Prevention (APO).
 
 <sup>2</sup> Suva may subject employees to the preventive occupational medicine provisions specified in Articles 70–89 APO.
 
@@ -987,7 +992,7 @@ The following data concerning occupationally exposed persons shall be stored in 
 
 - a. name, first name and former names;
 - b. date of birth;
-- c.[^31] OASI number;
+- c.[^33] OASI number;
 - d. sex;
 - e. name, address and UID of the enterprise;
 - f. dose values determined in Switzerland and abroad;
@@ -1014,7 +1019,7 @@ The following shall have direct electronic access to data in the Central Dose Re
 
 ###### Art. 76 Use of data for research projects
 
-<sup>1</sup> The FOPH may use, or make available to third parties on request, the personal data stored in the Central Dose Registry for research projects concerning the effects of radiation and radiological protection. The provisions of the HRA[^32] are applicable.
+<sup>1</sup> The FOPH may use, or make available to third parties on request, the personal data stored in the Central Dose Registry for research projects concerning the effects of radiation and radiological protection. The provisions of the HRA[^34] are applicable.
 
 <sup>2</sup>
 
@@ -1197,7 +1202,7 @@ The EDI, in consultation with ENSI, shall define the requirements for the handli
 
 ###### Art. 90 Requirements for measuring instruments for ionising radiation
 
-Measuring instruments for ionising radiation are governed by the Measuring Instruments Ordinance of 15 February 2006[^33] and the implementing provisions issued by the Federal Department of Justice and Police (FDJP) in consultation with the FDHA and the Federal Department of the Environment, Transport, Energy and Communications (DETEC).
+Measuring instruments for ionising radiation are governed by the Measuring Instruments Ordinance of 15 February 2006[^35] and the implementing provisions issued by the Federal Department of Justice and Police (FDJP) in consultation with the FDHA and the Federal Department of the Environment, Transport, Energy and Communications (DETEC).
 
 ###### Art. 91 Requirements for the use of measuring instruments for ionising radiation
 
@@ -1228,7 +1233,7 @@ The FDHA, in consultation with ENSI, shall specify:
 
 <sup>2</sup> The manufacturer or supplier of a high-activity sealed source as defined in Article 96 must ensure that it can be identified by a unique number. This number must be engraved or stamped on the source and on the source container.
 
-<sup>3</sup> The radionuclide, activity, date of manufacture and measurement, and if appropriate the classification according to ISO 2919[^34], must be immediately apparent or ascertainable from the marking.
+<sup>3</sup> The radionuclide, activity, date of manufacture and measurement, and if appropriate the classification according to ISO 2919[^36], must be immediately apparent or ascertainable from the marking.
 
 <sup>4</sup> The supervisory authority may grant exemptions from paragraphs 1–3 if marking is not practicable or if reusable source containers are used.
 
@@ -1236,7 +1241,7 @@ The FDHA, in consultation with ENSI, shall specify:
 
 <sup>1</sup> Before being placed on the market, every sealed radioactive source must be tested for leak tightness and absence of contamination. Testing must be carried out by a body accredited for this activity or recognised by the supervisory authority.
 
-<sup>2</sup> The capsule of sealed radioactive sources whose activity is greater than 100 times the licensing limit must comply with the requirements of ISO 2919[^35] for the intended application and be classified accordingly.
+<sup>2</sup> The capsule of sealed radioactive sources whose activity is greater than 100 times the licensing limit must comply with the requirements of ISO 2919[^37] for the intended application and be classified accordingly.
 
 <sup>3</sup> In justified cases, the supervisory authority may grant exemptions from paragraphs 1 and 2 or require additional quality tests.
 
@@ -1325,7 +1330,7 @@ The customs declaration for import, export, or transit must include the followin
 
 - a. the precise designation of the goods;
 - b. the radionuclides (in the case of nuclide mixtures the three nuclides with the lowest licensing limits must be indicated);
-- c. the total activity per radionuclide in Bq[^36];
+- c. the total activity per radionuclide in Bq[^38];
 - d. the licence number of the recipient (for imports) or the sender (for exports) in Switzerland.
 
 <sup>3</sup> For each individual storage of radioactive material in a customs bonded warehouse or in a duty-free warehouse, the depositor must present to the customs office a licence as specified in Article 28 of the RPA.
@@ -1353,7 +1358,7 @@ If there is an increased likelihood of orphan radioactive materials being encoun
 Handling of the following shall be cleared from mandatory licensing and supervision:
 
 - a. material discharged to the environment in accordance with Articles 111–116;
-- b. material cleared or discharged to the environment in accordance with the Radiological Protection Ordinance of 22 June 1994[^37];
+- b. material cleared or discharged to the environment in accordance with the Radiological Protection Ordinance of 22 June 1994[^39];
 - c. material from an activity subject to mandatory licensing cleared in accordance with Article 106;
 - e. NORM discharged to the environment in accordance with Article 169.
 
@@ -1490,7 +1495,7 @@ For the disposal of radioactive waste containing technically enhanced radium, th
 
 <sup>1</sup>
 
-Combustible radioactive waste may, with the approval of the licensing authority, be incinerated at thermal waste treatment plants in accordance with the Waste Ordinance of 4 December 2015[^38] if:
+Combustible radioactive waste may, with the approval of the licensing authority, be incinerated at thermal waste treatment plants in accordance with the Waste Ordinance of 4 December 2015[^40] if:
 
 - a. compliance with the clearance limit can be demonstrated by monitoring of activity concentrations or calculation of the possible contamination of incineration residues;
 - b. the radioactive waste only contains the radionuclides H-3 or C-14; and
@@ -1514,7 +1519,7 @@ During the decay period, waste as specified in paragraphs 1 and 2 must be:
 
 <sup>4</sup> Prior to clearance, it must be ensured that Article 106, or Article 112 or 115, is complied with.
 
-<sup>5</sup> The licensing authority shall specify the technical requirements for decay storage and any related activities.[^39]
+<sup>5</sup> The licensing authority shall specify the technical requirements for decay storage and any related activities.[^41]
 
 ###### Art. 118 Gases, dust, aerosols and liquids
 
@@ -1658,7 +1663,7 @@ Licence holders must report failures in a timely manner, as follows:
 
 <sup>2</sup> The supervisory authority shall forward to the authorities concerned any information on failures which is required for the fulfilment of a responsibility.
 
-<sup>3</sup> ENSI shall report to the IAEA the rating of a failure on the International Nuclear and Radiological Event Scale (INES)[^40] from Level 2 upwards.
+<sup>3</sup> ENSI shall report to the IAEA the rating of a failure on the International Nuclear and Radiological Event Scale (INES)[^42] from Level 2 upwards.
 
 ###### Art. 129 Licence holders’ investigation and reporting
 
@@ -1693,13 +1698,13 @@ The supervisory authority shall ensure that the persons and the cantons concerne
 
 <sup>1</sup> In emergency exposure situations, a reference level of 100 mSv in the first year applies for members of the public.
 
-<sup>2</sup> The Federal Civil Protection Crisis Management Board (CCMB), which is responsible for dealing with incidents of national importance relevant to the protection of the population in accordance with the Ordinance of 2 March 2018[^41] on the Federal Civil Protection Crisis Management Board (CCMBO), may request the Federal Council to set a lower reference level, depending on the specific situation.[^42]
+<sup>2</sup> The Federal Civil Protection Crisis Management Board (CCMB), which is responsible for dealing with incidents of national importance relevant to the protection of the population in accordance with the Ordinance of 2 March 2018[^43] on the Federal Civil Protection Crisis Management Board (CCMBO), may request the Federal Council to set a lower reference level, depending on the specific situation.[^44]
 
 ###### Art. 134 Reference levels for persons with special responsibilities
 
-<sup>1<sup></sup></sup> In emergency exposure situations, a deployment-related reference level of 50 mSv per year applies for persons with special responsibilities.
+<sup>1</sup> In emergency exposure situations, a deployment-related reference level of 50 mSv per year applies for persons with special responsibilities.
 
-<sup>2</sup> The CCMB[^43] may request the Federal Council to set lower reference levels, depending on the specific situation, for particular activities performed by persons with special responsibilities.
+<sup>2</sup> The CCMB[^45] may request the Federal Council to set lower reference levels, depending on the specific situation, for particular activities performed by persons with special responsibilities.
 
 <sup>3</sup> For saving human lives, preventing serious damage to health or averting disasters, a reference level of 250 mSv per year applies.
 
@@ -1711,9 +1716,9 @@ The supervisory authority shall ensure that the persons and the cantons concerne
 
 <sup>2</sup> The FOPH, in cooperation with the FOCP, shall prepare the radiological protection strategy for the national emergency response plan. This must be based on reference levels. For nuclear power plant scenarios, ENSI shall provide the necessary foundations.
 
-<sup>3</sup> The FOCP, together with the FOPH, is responsible for preparing the sampling and measuring organisation specified in Article 4*a* of the Ordinance of 17 October 2007[^44] on the National Emergency Operations Centre (ONEOC).
+<sup>3</sup> The FOCP, together with the FOPH, is responsible for preparing the sampling and measuring organisation specified in Article 4*a* of the Ordinance of 17 October 2007[^46] on the National Emergency Operations Centre (ONEOC).
 
-<sup>4</sup> The FOPH is responsible for preparing the measures required for the protection of public health. This is without prejudice to preparations for protective measures during the acute phase as specified in the CCMBO[^45].
+<sup>4</sup> The FOPH is responsible for preparing the measures required for the protection of public health. This is without prejudice to preparations for protective measures during the acute phase as specified in the CCMBO[^47].
 
 <sup>5</sup> The FOPH is responsible for the maintenance of knowledge on the treatment of severely irradiated persons.
 
@@ -1725,13 +1730,13 @@ The supervisory authority shall ensure that the persons and the cantons concerne
 
 <sup>2</sup> The licensing authority shall involve the competent cantonal authorities and emergency services in preparing emergency response measures and inform them of the measures adopted.
 
-<sup>3</sup> For warnings and alerts and for preparing and implementing measures to protect against increased radioactivity in the vicinity of nuclear installations, the Emergency Response Ordinance of 20 October 2010[^46] and the Alerts and Safety Radio Network Ordinance of 18 August 2010[^47] apply.
+<sup>3</sup> For warnings and alerts and for preparing and implementing measures to protect against increased radioactivity in the vicinity of nuclear installations, the Emergency Response Ordinance of 20 October 2010[^48] and the Alerts and Safety Radio Network Ordinance of 18 August 2010[^49] apply.
 
 ## Chapter 3 Management
 
 ###### Art. 137 Reporting duty
 
-The FOPH shall report an emergency to the World Health Organization (WHO) in accordance with the International Health Regulations (2005) adopted on 23 May 2005[^48].
+The FOPH shall report an emergency to the World Health Organization (WHO) in accordance with the International Health Regulations (2005) adopted on 23 May 2005[^50].
 
 ###### Art. 138 Duty to provide information
 
@@ -1739,15 +1744,15 @@ The supervisory authority shall ensure that information on emergencies is provid
 
 ###### Art. 139 Determination of radiation doses
 
-<sup>1</sup> The FOPH is responsible for the calculation, assessment and verification of radiation doses to the public. In the acute phase of a crisis, the NEOC shall assume this responsibility in accordance with the Civil Protection Ordinance of 11 November 2020[^49].[^50]
+<sup>1</sup> The FOPH is responsible for the calculation, assessment and verification of radiation doses to the public. In the acute phase of a crisis, the NEOC shall assume this responsibility in accordance with the Civil Protection Ordinance of 11 November 2020[^51].[^52]
 
 <sup>2</sup> For simplified dose calculations, the dose coefficients specified in Annexes 5 and 6 apply.
 
 ###### Art. 140 Management in emergency exposure situations
 
-<sup>1</sup> In emergency exposure situations, the CCMB is responsible for management in accordance with the CCMBO[^51]. It shall take into account the implementation of emergency preparedness as specified in Article 135.
+<sup>1</sup> In emergency exposure situations, the CCMB is responsible for management in accordance with the CCMBO[^53]. It shall take into account the implementation of emergency preparedness as specified in Article 135.
 
-<sup>2</sup> In a crisis, the NEOC shall deploy the sampling and measuring organisation specified in Article 4*a* paragraph 4 of the ONEOC[^52].
+<sup>2</sup> In a crisis, the NEOC shall deploy the sampling and measuring organisation specified in Article 4*a* paragraph 4 of the ONEOC[^54].
 
 <sup>3</sup> The FOPH shall support the NEOC in preparing monitoring programmes.
 
@@ -1812,7 +1817,7 @@ The required equipment shall include in particular:
 
 <sup>1</sup> In the event of increased radioactivity, persons with special responsibilities are insured against accidents and illness.
 
-<sup>2</sup> If the cover provided by compulsory accident insurance and existing private insurance is not sufficient, the Confederation shall guarantee benefits in accordance with the provisions of the Federal Act of 19 June 1992[^53] on Military Insurance. If necessary, the military insurance organisation may be involved for purposes of implementation.
+<sup>2</sup> If the cover provided by compulsory accident insurance and existing private insurance is not sufficient, the Confederation shall guarantee benefits in accordance with the provisions of the Federal Act of 19 June 1992[^55] on Military Insurance. If necessary, the military insurance organisation may be involved for purposes of implementation.
 
 <sup>3</sup> If, as a result of their activities, persons and undertakings with special responsibilities incur costs that are not covered, they shall receive compensation from the Confederation. The DDPS shall regulate the processing of financial claims.
 
@@ -1970,7 +1975,7 @@ Approved radon measurement providers are required:
 
 <sup>1</sup> Radon consultants shall support and advise clients, construction professionals, building owners and other interested parties on the implementation of preventive and remedial measures for radon mitigation according to the state of the art.
 
-<sup>2</sup> The FOPH shall maintain a list in which radon consultants working in Switzerland who have undergone training and continuing education in accordance with Article 183 letter c are included on request. It shall publish the list[^54] and regularly update it.
+<sup>2</sup> The FOPH shall maintain a list in which radon consultants working in Switzerland who have undergone training and continuing education in accordance with Article 183 letter c are included on request. It shall publish the list[^56] and regularly update it.
 
 ###### Art. 162 Radon database
 
@@ -1981,7 +1986,7 @@ Approved radon measurement providers are required:
 The following data on individual buildings shall be stored in the central radon database:
 
 - a. location (coordinates, plot number);
-- b. Swiss federal building identifier (EGID) and dwelling identifier (EWID) in accordance with the Ordinance of 31 May 2000[^55] on the Federal Register of Buildings and Dwellings;
+- b. Swiss federal building identifier (EGID) and dwelling identifier (EWID) in accordance with the Ordinance of 31 May 2000[^57] on the Federal Register of Buildings and Dwellings;
 - c. information on the premises;
 - d. measurement data;
 - e. remediation data;
@@ -2261,7 +2266,7 @@ The requirements specified by the FDHA for training and continuing education in 
 - e. veterinarians;
 - f. medical physicists;
 - g radiopharmacists;
-- h. medical radiation technologists[^56] with a diploma from a professional education institution (PEI) or a university of applied sciences (UAS);
+- h. medical radiation technologists[^58] with a diploma from a professional education institution (PEI) or a university of applied sciences (UAS);
 - i. medical practice assistants with a federal certificate of proficiency (CFC);
 - j. other medical personnel;
 - k. dental hygienists (PEI diploma);
@@ -2278,7 +2283,7 @@ The following persons, if they have completed appropriate radiological protectio
 - dentists and veterinary surgeons with an appropriate Swiss degree;
 - medical physicists;
 - radiopharmacists;
-- e. medical radiation technologists[^57] (PEI, UAS).
+- e. medical radiation technologists[^59] (PEI, UAS).
 
 ###### Art. 183 Categories of persons subject to mandatory training and continuing education in non-medical sectors
 
@@ -2309,9 +2314,9 @@ The FOPH shall supervise those enterprises which are not supervised by Suva or E
 ENSI shall supervise:
 
 - a. nuclear installations;
-- b. geological investigations as specified in Article 35 of the NEA[^58];
+- b. geological investigations as specified in Article 35 of the NEA[^60];
 - c. the receipt and shipment of radioactive substances at or from nuclear installations;
-- d.[^59] the decay storage of radioactive waste from nuclear installations and all related activities.
+- d.[^61] the decay storage of radioactive waste from nuclear installations and all related activities.
 
 <sup>4</sup> Suva shall supervise industrial and commercial enterprises.
 
@@ -2319,7 +2324,7 @@ ENSI shall supervise:
 
 ###### Art. 185 Supervisory authorities’ archiving duties and duty to provide information
 
-<sup>1</sup> The archiving of documents concerning the granting and modification of licences and concerning supervision is governed by the Archiving Act of 26 June 1998[^60].
+<sup>1</sup> The archiving of documents concerning the granting and modification of licences and concerning supervision is governed by the Archiving Act of 26 June 1998[^62].
 
 <sup>2</sup> The supervisory authorities shall make the required documents available to the licensing authorities at any time upon request.
 
@@ -2364,7 +2369,7 @@ The FOPH may request third parties to carry out inspections, in particular:
 
 <sup>6</sup> The Directorate General of Customs, in consultation with the licensing authorities, shall issue internal directives for monitoring of the import, export and transit of radioactive material.
 
-<sup>7</sup> The Federal Office for Customs and Border Security[^61] may, on request, transfer data from customs declarations to the licensing and supervisory authorities.
+<sup>7</sup> The Federal Office for Customs and Border Security[^63] may, on request, transfer data from customs declarations to the licensing and supervisory authorities.
 
 ### Section 2 Monitoring of Ionising Radiation and Radioactivity in the Environment
 
@@ -2404,7 +2409,7 @@ The FOPH may request third parties to carry out inspections, in particular:
 
 <sup>1</sup> ENSI, Suva, the NEOC, the cantons and the participating laboratories shall make available to the FOPH the monitoring data generated and interpreted.
 
-<sup>2</sup> On the basis of the results of the sampling and measurement programme specified in Article 193, the FOPH shall assess the radiological situation. It shall calculate and assess the doses accumulated by the public. This is without prejudice, in emergency exposure situations, to the provisions of the CCMBO[^62].
+<sup>2</sup> On the basis of the results of the sampling and measurement programme specified in Article 193, the FOPH shall assess the radiological situation. It shall calculate and assess the doses accumulated by the public. This is without prejudice, in emergency exposure situations, to the provisions of the CCMBO[^64].
 
 <sup>3</sup> The FOPH shall determine public radiation exposure in accordance with Annexes 3–6.
 
@@ -2432,7 +2437,7 @@ The FOCA shall supervise aircraft operators with regard to the monitoring of occ
 
 ###### Art. 198
 
-<sup>1</sup> The KSR is a standing advisory commission within the meaning of Article 8*a* paragraph 2 of the GAOO[^63].
+<sup>1</sup> The KSR is a standing advisory commission within the meaning of Article 8*a* paragraph 2 of the GAOO[^65].
 
 <sup>2</sup>
 
@@ -2444,7 +2449,7 @@ It shall advise the Federal Council, the FDHA, the DETEC, the DDPS, ENSI, intere
   - 1. the interpretation and appraisal of international recommendations in the field of radiological protection with regard to their application in Switzerland,
   - 2. the elaboration and development of harmonised principles for the application of radiological protection regulations,
   - 3. environmental radioactivity, the results of monitoring, their interpretation and the resultant radiation doses for the public;
-- c. in collaboration with the professional and sectoral associations concerned, preparing and publishing recommendations on the justification of diagnostic or therapeutic procedures in accordance with Article 28 paragraphs 1 and 2;[^64]
+- c. in collaboration with the professional and sectoral associations concerned, preparing and publishing recommendations on the justification of diagnostic or therapeutic procedures in accordance with Article 28 paragraphs 1 and 2;[^66]
 - d preparing reports and opinions on behalf of the Federal Council or the supervisory authorities.
 
 <sup>3</sup> It is composed of experts from academia and industry.
@@ -2473,7 +2478,7 @@ In accordance with Article 44 paragraph 1 letter f of the RPA, an offence is com
 
 ###### Art. 200 Repeal of other legislation
 
-The Radiological Protection Ordinance of 22 June 1994[^65] is repealed.
+The Radiological Protection Ordinance of 22 June 1994[^67] is repealed.
 
 ###### Art. 201 Amendments to other legislation
 
@@ -2522,13 +2527,13 @@ The terms are listed in alphabetical order.
 
 Electronic personal dosimeter which provides a direct display of the accumulated dose as well as other dosimetric information, depending on the intended use.
 
-## Activity concentration index for building materials
-
-The activity concentration index *I* is given by the following formula:
-
 *I* = *C*<sub>Ra226</sub>/300 Bq/kg + *C*<sub>Th232</sub>/200 Bq/kg+ *C*<sub>K40</sub>/3000 Bq/kg
 
 where *C*<sub>Ra226</sub>, *C*<sub>Th232</sub> and *C*<sub>K40</sub> are the activity concentrations in Bq/kg of the corresponding radionuclides in the building material.
+
+## Activity concentration index for building materials
+
+The activity concentration index *I* is given by the following formula:
 
 ## Compact X-ray systems
 
@@ -2546,6 +2551,11 @@ Shielding of an installation or an irradiator, which ensures that useful, scatte
 
 Diagnostic or therapeutic interventions performed under image guidance with ionising radiation. These also include interventions outside the field of radiology, e.g. in angiology, surgery, gastroenterology, cardiology, orthopaedics, pain therapy or urology.
 
+- a. pharmaceuticals which, when ready for use, contain one or more radionuclides to be used for a medicinal purpose;
+- b. non-radioactive components (kits) used to prepare radiopharmaceuticals by reconstitution or combination with radionuclides immediately prior to use in humans;
+- c. radionuclide generators incorporating a fixed parent radionuclide from which is produced a daughter radionuclide which is to be obtained by elution or by any other method and used to prepare a radiopharmaceutical;
+- d. radionuclides used directly or as precursors for the radiolabelling of other substances (carrier compounds, cells, plasma proteins) prior to their administration.
+
 ## Partial protection system
 
 Shielding of an installation which ensures that, during operation, useful, scattered and stray radiation is completely contained, except for sample openings, and shielded to such an extent that the ambient dose rate at a distance of 10 cm from the surface is reduced to less than 1 µSv per hour and that, at all accessible locations, the dose limits applicable for members of the public cannot be exceeded.
@@ -2557,11 +2567,6 @@ Process in which the final radiopharmaceutical product is produced by following 
 ## Radiopharmaceuticals
 
 Medicinal products containing radionuclides whose radiation is utilised for diagnosis or therapy. For the purposes of this Ordinance, the following are considered to be radiopharmaceuticals:
-
-- a. pharmaceuticals which, when ready for use, contain one or more radionuclides to be used for a medicinal purpose;
-- b. non-radioactive components (kits) used to prepare radiopharmaceuticals by reconstitution or combination with radionuclides immediately prior to use in humans;
-- c. radionuclide generators incorporating a fixed parent radionuclide from which is produced a daughter radionuclide which is to be obtained by elution or by any other method and used to prepare a radiopharmaceutical;
-- d. radionuclides used directly or as precursors for the radiolabelling of other substances (carrier compounds, cells, plasma proteins) prior to their administration.
 
 ## Radon
 
@@ -3398,16 +3403,16 @@ Explanatory notes on the individual columns and a list of footnotes are given at
 - 1 Radionuclide; m: metastable. A daughter nuclide with a half-life of less than ten minutes is given after a slash.
 - 2 Half-life: s, second(s); min, minute(s); h, hour(s); d, day(s); a, year(s); E, exponential notation. Source: International Commission on Radiological Protection, ICRP Publication 107. For individual nuclides not listed therein: IAEA Safety Standards: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (BSS), Revision of IAEA Safety Series No. 115, GOV/2011/42, 15 August 2011; Table III.2A.
 - 3 Type of decay/radiation: α, alpha radiation; β<sup>+</sup>, β<sup>-</sup>, beta radiation; ec, electron capture; it, isomeric transition; sf, spontaneous fission. For «/radiation», «/ph» is given for each radionuclide where decay involves emission of photon radiation (γ or X-rays) with an energy of more than 10<sup>-4</sup> MeV per decay.
-- **4, 5** **Dose coefficient for the committed effective dose resulting from inhalation or ingestion of a radionuclide in adults [source: IAEA Safety Standards: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series No. 115, GOV/2011/42, 15 August 2011;****Table III.2A, Column*****e*****(g)****<sub>5</sub>**µ**<sub>m</sub>****for inhalation and Column*****e*****(g) for ingestion.****For individual nuclides not listed therein: ICRP Database of Dose Coefficients: Workers and Members of the Public, available on the ICRP website under «Free Educational CD Downloads».**
+- **4, 5** **Dose coefficient for the committed effective dose resulting from inhalation or ingestion of a radionuclide in adults [source: IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series No. 115, GOV/2011/42, 15 August 2011;****Table III.2A, Column e(g)****<sub>5 µm</sub>****for inhalation and Column e(g) for ingestion.****For individual nuclides not listed therein: International Commission on Radiological Protection,****‘****ICRP Database of Dose Coefficients: Workers and Members of the Public’, available on the website** **www.icrp.org/** **under ‘Free Educational CD Downloads’].**
 - 4 Dose coefficient for the committed effective dose resulting from inhalation of a radionuclide. The inhalation of 1 Bq yields, at most, the committed effective dose (in Sv) indicated. The value given is the maximum for the various types (or rates) of absorption from the lung into the blood (fast, moderate or slow), with an activity median aerodynamic diameter (AMAD) of 5 µm
-- Note: For twelve radionuclides [Nb-91, Nb-91m, Nb-92m, Te-119m, <br> Nd-140, Re‑183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209] the *e*<sub>inh</sub> values are not included either in the IAEA BSS or on the ICRP CD. For the RPO of 22 June 1994[^66], the values for these radionuclides were taken from the National Radiological Protection Board report NRPB-R245 (1991). As this source is no longer up to date and these radionuclides are of only minor importance, dose coefficients are not given for these twelve radionuclides in this Ordinance.
+- Note: For twelve radionuclides [Nb-91, Nb-91m, Nb-92m, Te-119m, <br> Nd-140, Re‑183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209] the *e*<sub>inh</sub> values are not included either in the IAEA BSS or on the ICRP CD. For the RPO of 22 June 1994[^68], the values for these radionuclides were taken from the National Radiological Protection Board report NRPB-R245 (1991). As this source is no longer up to date and these radionuclides are of only minor importance, dose coefficients are not given for these twelve radionuclides in this Ordinance.
 - 5 Dose coefficient for the committed effective dose resulting from ingestion of a radionuclide. The ingestion of 1 Bq yields, at most, the committed effective dose (in Sv) indicated.
 - Note: For twelve radionuclides (as for *e*<sub>inh</sub>) the *e*<sub>ing</sub> values are not included either in the IAEA BSS or on the ICRP CD. For the RPO of 22 June 1994, the values for these radionuclides were taken from the National Radiological Protection Board report NRPB-R245 (1991). As this source is no longer up to date and these radionuclides are of only minor importance, dose coefficients are not given for these twelve radionuclides in this Ordinance.
 - **6–8** **Dose coefficient for external radiation [source: Petoussi et al., GSF Report 7/93, National Research Center for Environment and Health, Neuherberg]. If the daughter nuclide has a half-life of less than 10 minutes, the sum of the values for parent and daughter is given.**
 - 6 Dose rate at a depth of 10 mm in tissue (ambient dose equivalent rate) at a distance of 1 m from a radioactive source with an activity of 1 GBq (10<sup>9</sup> Bq).
 - 7 Dose rate at a depth of 0.07 mm in tissue (directional dose equivalent rate) at a distance of 10 cm from a radioactive source with an activity of 1 GBq.
 - 8 Dose coefficient for skin contamination. Skin contamination of 1 kBq/cm<sup>2</sup> (averaged over 100 cm<sup>2</sup>) yields the dose rate (directional dose equivalent rate) indicated.
-- **9–12** **Clearance limit,****licensing limit****and****guidance value****s**
+- **9–12** **Clearance limit, licensing limit and guidance values**
 - 9 Clearance limit for specific activity in Bq/g (LL). [Sources: IAEA, Safety Standards: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series No. 115, GOV/2011/42, 15 August 2011; Table I.2; Brenk Systemplanung, Berechnung von Freigrenzen and Freigabewerten für Nuklide, für die keine Werte in den IAEA-BSS vorliegen, Endbericht, Aachen, 2012.] For radionuclides with a short half-life, the exemption levels calculated in the report by Brenk Systemplanung are often higher than the exemption levels for specific activity which are specified for moderate amounts of material in the IAEA BSS. In such cases, and for the small number of radionuclides for which no value was calculated by Brenk Systemplanung, the values specified for moderate amounts of material in the IAEA BSS are used in this Ordinance [source: IAEA, Safety Standards: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series No. 115, GOV/2011/42, 15 August 2011; Table I.1, Column «Activity concentration»]. Radionuclides for which the exemption levels given for moderate amounts of material in the IAEA BSS are used are marked [1] in Column 9 of the Table.
 - [tab] Radionuclides for which the contribution of daughter nuclides was taken into account in determining the LL value are marked [2] in Column 9 of the Table. The Table below indicates, for each radionuclide for which a daughter nuclide was taken into account, the last radionuclide in the decay chain which was used together with the parent to calculate the LL value.
 - [tab] Example: Ra-226 -> Po-214 means that the daughter nuclides of Ra-226 up to Po-214 (i.e. Rn-222, Po-218, Pb-214, Bi-214 and Po-214) were taken into account, together with the parent, in calculating the clearance level.
@@ -3519,14 +3524,6 @@ where *D*<sub>T.R</sub> is the mean absorbed dose from radiation R in a tissue o
 
 ### 1.4 Radiation weighting factors
 
-| **Radiation type and energy range** |  | **Radiation weighting factor,*****w*****<sub>R</sub>** |
-|---|---|---|
-| Photons, all energies |  | 1 |
-| Electrons and muons, all energies |  | 1 |
-| Neutrons, energy | [tab]– under 1 MeV[tab]– 1 MeV–50 MeV[tab]– over 50 MeV | [tab]2,5+18,2·e<sup>-[ln(E)]²/6</sup>[tab]5,0+17,0·e<sup>-[ln(2·E)]²/6</sup>[tab]2,5+3,25·e<sup>-[ln(0,04·E)]²/6</sup> |
-| Protons and charged pions |  | 2 |
-| Alpha particles, fission fragments, heavy nuclei |  | 20 |
-
 ### 1.5 Committed equivalent dose, H<sub>T</sub>()τ)
 
 The time integral of the equivalent dose rate in a particular tissue or organ that will be received following intake of radioactive material into the body by a Reference Person, where τ is the integration time in years.
@@ -3540,24 +3537,6 @@ The tissue-weighted sum of the equivalent doses in all specified tissues and org
 where *H*<sub>T</sub> or *w*<sub>R</sub>*D*<sub>T.R</sub> is the equivalent dose in a tissue or organ T and *w*<sub>T</sub> is the tissue weighting factor. The unit for the effective dose is the same as for absorbed dose, J/kg, and its special name is sievert (Sv).
 
 ### 1.7 Tissue weighting factors
-
-| **Tissue or organ** | **Tissue weighting factor,*****w*****<sub>T</sub>** |
-|---|---|
-| Bone-marrow (red) | 0.12 |
-| Colon | 0.12 |
-| Lung | 0.12 |
-| Stomach | 0.12 |
-| Breast | 0.12 |
-| Gonads | 0.08 |
-| Bladder | 0.04 |
-| Liver | 0.04 |
-| Oesophagus | 0.04 |
-| Thyroid | 0.04 |
-| Brain | 0.01 |
-| Skin | 0.01 |
-| Bone surface | 0.01 |
-| Salivary glands | 0.01 |
-| Remainder tissues | 0.12 |
 
 ### 1.8 Committed effective dose, E()τ)
 
@@ -3958,7 +3937,7 @@ Immission limits for air (*LI*<sub>air</sub>):
 |---|---|---|---|---|
 |  | Ad | e10 | eb | **Minimum** |
 | HTO | 2.2E+03 | 2.3E+03 | 3.1E+03 | 2.2E+03 |
-| C-14 (org[^67]) | 6.8E+01 | 6.7E+01 | 9.3E+01 | 6.7E+01 |
+| C-14 (org[^69]) | 6.8E+01 | 6.7E+01 | 9.3E+01 | 6.7E+01 |
 | Na-22 | 2.7E+01 | 2.0E+01 | 1.9E+01 | 1.9E+01 |
 | Na-24 | 6.4E+01 | 5.1E+01 | 4.8E+01 | 4.8E+01 |
 | Mn-54 | 2.5E+01 | 2.1E+01 | 2.3E+01 | 2.1E+01 |
@@ -3967,7 +3946,7 @@ Immission limits for air (*LI*<sub>air</sub>):
 | Br-82 | 4.7E+01 | 3.8E+01 | 3.9E+01 | 3.8E+01 |
 | Sr-90/Y-90 | 1.1E+00 | 1.0E+00 | 1.3E+00 | 1.0E+00 |
 | Tc-99m | 1.4E+03 | 1.2E+03 | 1.1E+03 | 1.1E+03 |
-| I-131 (el[^68]) | 2.0E+00 | 1.1E+00 | 9.3E-01 | 9.3E-01 |
+| I-131 (el[^70]) | 2.0E+00 | 1.1E+00 | 9.3E-01 | 9.3E-01 |
 | Cs-137/Ba-137m | 8.5E+00 | 1.4E+01 | 2.7E+01 | 8.5E+00 |
 | Pu-239 | 7.9E-04 | 1.2E-03 | 1.9E-03 | 7.9E-04 |
 
@@ -4069,7 +4048,7 @@ Installations (e.g. X-ray equipment, accelerators):
 
 ## 4 Hazard warning symbol:
 
-[Bild] Ratio of radii: 1 : 1,5 : 5
+[Bild]Ratio of radii: 1 : 1,5 : 5
 
 Annex 9
 
@@ -4077,7 +4056,7 @@ Annex 9
 
 # Activity values for the definition of high-activity sealed sources
 
-For radionuclides not listed in the Table below, the activity value is the D value given in the IAEA publication «Dangerous quantities of radioactive material (D values)» (EPR-D-VALUES 2006)[^69].
+For radionuclides not listed in the Table below, the activity value is the D value given in the IAEA publication ‘Dangerous quantities of radioactive material (D values)’ (EPR-D-VALUES 2006)[^71].
 
 | Radionuclide | Activity value (TBq) |
 |---|---|
@@ -4091,7 +4070,7 @@ For radionuclides not listed in the Table below, the activity value is the D val
 | Ir-192 | 8×10<sup>-2</sup> |
 | Pm-147 | 4×10<sup>1</sup> |
 | Pu-238 | 6×10<sup>-2</sup> |
-| Pu-239/Be[^70] | 6×10<sup>-2</sup> |
+| Pu-239/Be[^72] | 6×10<sup>-2</sup> |
 | Ra-226 | 4×10<sup>-2</sup> |
 | Se-75 | 2×10<sup>-1</sup> |
 | Sr-90 (Y-90) | 1×10<sup>0</sup> |
@@ -4106,25 +4085,23 @@ Annex 10
 
 1. Depending on the degree of contamination which is present or to be expected, zones shall be classified into the following zone types:
 
-| Zone type | Surface contamination *C*<sub>s</sub> | Airborne contamination *C*<sub>A</sub> |
-|---|---|---|
-| 0 | *C*<sub>S</sub> < 1<sup>.</sup>CS[^71] | *C*<sub>A</sub> < 0.05<sup>.</sup>CA[^72] |
-| I | *C*<sub>C</sub> < 1<sup>.</sup>CS | 0.05<sup>.</sup>CA ≤ *C*<sub>A</sub> < 0.1<sup>.</sup>CA |
-| II | 1.CS ≤ *C*<sub>S</sub> < 10.CS | 0.05.CA ≤ *C*<sub>A</sub> < 0.1.CA |
-| III | 10.CS ≤ *C*<sub>S</sub> < 100.CS | 0.1.CA ≤ *C*<sub>A</sub> < 10.CA |
-| IV | *C*<sub>S</sub> ≥ 100.CS | *C*<sub>A</sub> ≥ 10.CA |
-
 If the degrees of airborne and surface contamination do not call for the same zone type, the more restrictive factor shall be decisive.
 
 2. Within zones where ambient dose rates are elevated, for the planning and regulation of individual doses, the following areas must be designated with maximum permissible ambient dose rates:
 
-| Area type | Ambient dose rate *D* at accessible locations |
-|---|---|
-| V | *D* < 0.01 mSv/h |
-| W | 0.01 < *D* < 0.1 mSv/h |
-| X | 0.1 < *D* < 1 mSv/h |
-| Y | 1 < *D* < 10 mSv/h |
-| Z | *D* > 10 mSv/h |
+| Zone type | Surface contamination *C*<sub>s</sub> | Airborne contamination *C*<sub>A</sub> |
+|---|---|---|
+| 0 | *C*<sub>S</sub> < 1<sup>.</sup>CS[^73] | *C*<sub>A</sub> < 0.05<sup>.</sup>CA[^74] |
+| I | *C*<sub>C</sub> < 1<sup>.</sup>CS | 0.05<sup>.</sup>CA ≤ *C*<sub>A</sub> < 0.1<sup>.</sup>CA |
+| II | 1.CS ≤ *C*<sub>S</sub> < 10.CS | 0.05.CA ≤ *C*<sub>A</sub> < 0.1.CA |
+| III | 10.CS ≤ *C*<sub>S</sub> < 100.CS | 0.1.CA ≤ *C*<sub>A</sub> < 10.CA |
+| IV | *C*<sub>S</sub> ≥ 100.CS | *C*<sub>A</sub> ≥ 10.CA |
+| Area type | Ambient dose rate *D* at accessible locations |  |
+| V | *D* < 0.01 mSv/h |  |
+| W | 0.01 < *D* < 0.1 mSv/h |  |
+| X | 0.1 < *D* < 1 mSv/h |  |
+| Y | 1 < *D* < 10 mSv/h |  |
+| Z | *D* > 10 mSv/h |  |
 
 Annex 11
 
@@ -4134,7 +4111,7 @@ Annex 11
 
 The ordinances below are amended as follows:
 
-…[^73]
+…[^75]
 
 [^1]: SR 814.50
 [^2]: SR 832.20
@@ -4142,70 +4119,72 @@ The ordinances below are amended as follows:
 [^4]: Inserted by No II of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
 [^5]: SR 0.741.621. The Annexes to the ADR are not published in the Official Compilation (AS). They can be consulted free of charge on the website of the United Nations Economic Commission for Europe (UNECE) at www.unece.org > Legal Instruments and Recommendations > ADR; offprints can be purchased from the Federal Office for Buildings and Logistics (BBL), Federal Publication Sales, 3003 Bern.
 [^6]: SR 741.621
-[^7]: SR 0.742.403.12.The Appendices to COTIF are not published in the Official Compilation (AS). The RID can be consulted free of charge on the website of the Intergovernmental Organisation for International Carriage by Rail at www.otif.org > Reference Texts > RID; offprints can be purchased from the Federal Office for Buildings and Logistics (BBL), Federal Publication Sales, 3003 Bern.
+[^7]: SR 0.742.403.12. The Annexes to the RID are not published in the Official Compilation (AS). They can be consulted free of charge on the website of the Intergovernmental Organisation for International Carriage by Rail at www.otif.org > Reference Texts > RID; offprints can be purchased from the Federal Office for Buildings and Logistics (BBL), Federal Publication Sales, 3003 Bern.
 [^8]: SR 742.412
 [^9]: SR 748.411
 [^10]: SR 747.224.141
-[^11]: SR 0.748.0. This Annex is not published either in the Official Compilation (AS). It can be consulted free of charge on the website of the Federal Office of Civil Aviation (FOCA) at www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales Recht, or purchased from the International Civil Aviation Organization (ICAO, Sales Department, 999 Robert‑Bourassa Boulevard, Montréal, Quebec H3C 5H7, Canada).
-[^12]: The Technical Instructions are not published in the Official Compilation (AS). They can be consulted free of charge on the website of the Federal Office of Civil Aviation (FOCA) at www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales Recht, or purchased from the International Civil Aviation Organization (ICAO, Sales Department, 999 Robert‑Bourassa Boulevard, Montréal, Quebec H3C 5H7, Canada). They can also be consulted free of charge, in English and French, at the national airports’ information centres. They are not translated into German or Italian.
+[^11]: SR 0.748.0. This Annex is not published in the Official Compilation (AS). It can be consulted free of charge on the website of the Federal Office of Civil Aviation (FOCA) at www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales Recht, or purchased from the International Civil Aviation Organization (ICAO, Sales Department, 999 Robert Bourassa Boulevard, Montréal, Quebec H3C 5H7, Canada).
+[^12]: The Technical Instructions are not published in the Official Compilation (AS). They can be consulted free of charge on the website of the Federal Office of Civil Aviation (FOCA) at www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales Recht, or purchased from the International Civil Aviation Organization (ICAO, Sales Department, 999 Robert Bourassa Boulevard, Montréal, Quebec H3C 5H7, Canada). They can also be consulted free of charge, in English and French, at the national airports’ information centres. They are not translated into German or Italian.
 [^13]: International Organization for Standardization. The ISO standards referred to in this Ordinance can be consulted free of charge at the Federal Office of Public Health, CH‑3003 Bern. They can be purchased from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^14]: ISO 3157: 1991-11, Radioluminescence for time measurement instruments – Specifications.
 [^15]: ISO 4168: 2003-09, Timekeeping instruments – Conditions for carrying out checks on radioluminescent deposits.
 [^16]: Sv = sievert; mSv = millisievert; μSv = microsievert
 [^17]: SR 732.1
 [^18]: SR 732.1
-[^19]: Inserted by No II of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
-[^20]: SR 431.03
-[^21]: www.ksr-cpr.ch
-[^22]: SR 810.30
-[^23]: SR 812.21
-[^24]: SR 812.21
-[^25]: These guidelines (in English) can be accessed free of charge on the EANM website at www.eanm.org .
-[^26]: These recommendations can be accessed free of charge on the SGRRC website at www.sgrrc.ch .
-[^27]: SR 172.010.1
-[^28]: SR 821.212.21
-[^29]: Amended by Annex 6 No II 4 of the Therapeutic Products Ordinance of 21 Sept. 2018, in force since 1 Jan. 2019 (AS 2018 3577).
-[^30]: SR 832.30
-[^31]: Amended by Annex No II 31 of the O of 17 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 800).
-[^32]: SR 810.30
-[^33]: SR 941.210
-[^34]: ISO 2919: 2012-02-15, Radiological protection – Sealed radioactive sources – General requirements and classification. The ISO standards referred to in this Ordinance can be consulted free of charge at the Federal Office of Public Health, CH 3003 Bern. They can be purchased from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch .
-[^35]: ISO 2919: 2012-02-15, Radiological protection – Sealed radioactive sources – General requirements and classification. The ISO standards referred to in this Ordinance can be consulted free of charge at the Federal Office of Public Health, CH 3003 Bern. They can be purchased from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch .
-[^36]: Bq = becquerel
-[^37]: [AS 1994 1947, 1995 4959 No II 2, 1996 2129, 2000 107 934 2894, 2001 3294 No II 7, 2005 601 Annex 7 No 3 2885 Annex No 7, 2007 1469 Annex 4 No 44 5651, 2008 3153 Art. 10 No 2 5747 Annex No 22, 2010 5191 Art. 20 No 4 5395 Annex 2 No II 3, 2011 5227 No I 2.7, 2012 7065 No I 5 7157, 2013 3041 No I 5 3407 Annex 6 No 3]
-[^38]: SR 814.600
-[^39]: Inserted by No II of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
-[^40]: The event scale can be consulted on the website of the Swiss Federal Nuclear Safety Inspectorate (ENSI) at: www.ensi.ch > Emergency Preparedness > INES levels.
-[^41]: SR 520.17
-[^42]: Amended by Annex 3 No II 4 of the O of 2 March 2018 on the Federal Civil Protection Crisis Management Board, in force since 1 April 2018 (AS 2018 1093).
-[^43]: Term in accordance with Annex 3 No II 4 of the O of 2 March 2018 on the Federal Civil Protection Crisis Management Board, in force since 1 April 2018 (AS 2018 1093). This amendment has been made throughout the text.
-[^44]: [AS 2007 4953, 2010 5395 Annex 2 No II 2, 2018 1093 Annex 2 No II 2 4953 Annex 5 No II 2. AS 2020 5087 Annex 3 No I 3]. See now the O of 11 Nov. 2020 on civil protection (SR 520.12).
-[^45]: SR 520.17. Term in accordance with Annex 3 No II 4 of the O of 2 March 2018 on the Federal Civil Protection Crisis Management Board, in force since 1 April 2018 (AS 2018 1093). This amendment has been made throughout the text.
-[^46]: [AS 2010 5191, 2018 4335. AS 2018 4953 Annex 5 No I ]. See now the O of 14 Nov. 2018 (RS 732.33).
-[^47]: [AS 2010 5179 5191 Art. 20 No 2, 2013 4475, 2017 605, 2018 4953 Annex 5 No II 1. AS 2020 5087 Annex 3 No I 1]. See now the O of 11 Nov. 2020 on civil protectiopn (SR 520.12).
-[^48]: SR 0.818.103
-[^49]: SR 520.12
-[^50]: Amended by Annex 3 No II 8 of the Civil Protection Ordinance of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5087).
-[^51]: SR 520.17
-[^52]: [AS 2010 5179 5191 Art. 20 No 2, 2013 4475, 2017 605, 2018 4953 Annex 5 No II 1. AS 2020 5087 Annex 3 No I 1]. See now the O of 11 Nov. 2020 on civil protectiopn (SR 520.12).
-[^53]: SR 833.1
-[^54]: The list may be consulted free of charge on the FOPH website at www.bag.admin.ch > Topics > People & health > Radiation, radioactivity & sound > Radon > Advice by radon consultants.
-[^55]: [AS 2000 1555, 2004 3367, 2005 3381, 2007 3399 6719 Annex No 7, 2012 4707. AS 2017 3459 Annex No 2 I]. See Now the O of 9 June 2017 (RS 431.841).
-[^56]: Footnote relevant to Swiss language texts.
-[^57]: Footnote relevant to Swiss language texts.
-[^58]: SR 732.1
-[^59]: Inserted by No II of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
-[^60]: SR 152.1
-[^61]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589).
-[^62]: SR 520.17
-[^63]: SR 172.010.1
-[^64]: www.ksr-cpr.ch
-[^65]: [AS 1994 1947; 1995 4959 No II 2; 1996 2129; 2000 107 934 2894; 2001 3294 No II 7; 2005 601 Annex 7 No 3 2885 Annex No 7; 2007 1469 Annex 4 No 44 5651; 2008 3153 Art. 10 No 2 5747 Annex No 22; 2010 5191 Art. 20 No 4 5395 Annex 2 No II 3; 2011 5227 No I 2.7; 2012 7065 No I 5 7157; 2013 3041 No I 5 3407 Annex 6 No 3]
-[^66]: [AS 1994 1947, 1995 4959 No II 2, 1996 2129, 2000 107 934 2894, 2001 3294 No II 7, 2005 601 Annex 7 No 3 2885 Annex No 7, 2007 1469 Annex 4 No 44 5651, 2008 3153 Art. 10 No 2 5747 Annex No 22, 2010 5191 Art. 20 No 4 5395 Annex 2 No II 3, 2011 5227 No I 2.7, 2012 7065 No I 5 7157, 2013 3041 No I 5 3407 Annex 6 No 3]
-[^67]: org = organic
-[^68]: el = elemental
-[^69]: The IAEA publications referred to in this O can be accessed free of charge on the IAEA website at www.iaea.org > Publications.
-[^70]: The activity of the alpha-emitting radionuclide is given.
-[^71]: Guidance value (Bq/cm2) for surface contamination as specified in Annex 3 Column 12; averaged over 100 cm2.
-[^72]: Guidance value (Bq/m3) for chronic airborne activity as specified in Annex 3 Column 11.
-[^73]: The amendments may be consulted under AS 2017 4261.
+[^19]: Amended by No II of the O of 27 May 2026, in force since 1 July 2026 (AS 2026 302).
+[^20]: Eingefügt durch Ziff. II der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
+[^21]: Inserted by No II of the O of 27 May 2026, in force since 1 July 2026 (AS 2026 302).
+[^22]: SR 431.03
+[^23]: www.ksr-cpr.ch
+[^24]: SR 810.30
+[^25]: SR 812.21
+[^26]: SR 812.21
+[^27]: These guidelines (in English) can be accessed free of charge on the EANM website at www.eanm.org .
+[^28]: These recommendations can be accessed free of charge on the SGRRC website at www.sgrrc.ch .
+[^29]: SR 172.010.1
+[^30]: SR 821.212.21
+[^31]: Amended by Annex 6 No II 4 of the Therapeutic Products Ordinance of 21 Sept. 2018, in force since 1 Jan. 2019 (AS 2018 3577).
+[^32]: SR 832.30
+[^33]: Amended by Annex No II 31 of the O of 17 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 800).
+[^34]: SR 810.30
+[^35]: SR 941.210
+[^36]: ISO 2919: 2012-02-15, Radiological protection – Sealed radioactive sources – General requirements and classification. The ISO standards referred to in this Ordinance can be consulted free of charge at the Federal Office of Public Health, CH 3003 Bern. They can be purchased from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^37]: ISO 2919: 2012-02-15, Radiological protection – Sealed radioactive sources – General requirements and classification. The ISO standards referred to in this Ordinance can be consulted free of charge at the Federal Office of Public Health, CH 3003 Bern. They can be purchased from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^38]: Bq = becquerel
+[^39]: [AS 1994 1947; 1995 4959 No II 2; 1996 2129; 2000 107 934, 2894; 2001 3294 No II 7; 2005 601 Annex 7 No 3, 2885 Annex No 7; 2007 1469 Annex 4 No 44, 5651; 2008 3153 Art. 10 No 2, 5747 Annex No 22; 2010 5191 Art. 20 No 4, 5395 Annex 2 No II 3; 2011 5227 No I 2.7; 2012 7065 No I 5, 7157; 2013 3041 No I 5, 3407 Annex 6 No 3]
+[^40]: SR 814.600
+[^41]: Inserted by No II of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
+[^42]: The event scale can be consulted on the website of the Swiss Federal Nuclear Safety Inspectorate (ENSI) at: www.ensi.ch > Emergency Preparedness > INES levels.
+[^43]: SR 520.17
+[^44]: Amended by Annex 3 No II 4 of the O of 2 March 2018 on the Federal Civil Protection Crisis Management Board, in force since 1 April 2018 (AS 2018 1093).
+[^45]: Term in accordance with Annex 3 No II 4 of the O of 2 March 2018 on the Federal Civil Protection Crisis Management Board, in force since 1 April 2018 (AS 2018 1093). This amendment has been made throughout the text.
+[^46]: [AS 2007 4953; 2010 5395 Annex 2 No II 2; 2018 1093 Annex 2 No II 2, 4953 Annex 5 No II 2. AS 2020 5087 Annex 3 No I 3]. See now the O of 11 Nov. 2020 on civil protection (SR 520.12).
+[^47]: SR 520.17. Term in accordance with Annex 3 No II 4 of the O of 2 March 2018 on the Federal Civil Protection Crisis Management Board, in force since 1 April 2018 (AS 2018 1093). This amendment has been made throughout the text.
+[^48]: [AS 2010 5191, 2018 4335. AS 2018 4953 Annex 5 No I ]. See now the O of 14 Nov. 2018 (RS 732.33).
+[^49]: [AS 2010 5179, 5191 Art. 20 No 2; 2013 4475; 2017 605; 2018 4953 Annex 5 No II 1. AS 2020 5087 Annex 3 No I 1]. See now the O of 11 Nov. 2020 on civil protectiopn (SR 520.12).
+[^50]: SR 0.818.103
+[^51]: SR 520.12
+[^52]: Amended by Annex 3 No II 8 of the Civil Protection Ordinance of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5087).
+[^53]: SR 520.17
+[^54]: [AS 2010 5179, 5191 Art. 20 No 2; 2013 4475; 2017 605; 2018 4953 Annex 5 No II 1. AS 2020 5087 Annex 3 No I 1]. See now the O of 11 Nov. 2020 on civil protectiopn (SR 520.12).
+[^55]: SR 833.1
+[^56]: The list may be consulted free of charge on the FOPH website at www.bag.admin.ch > Topics > People & health > Radiation, radioactivity & sound > Radon > Advice by radon consultants.
+[^57]: [AS 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 Annex No 7; 2012 4707. AS 2017 3459 Annex No 2 I]. See Now the O of 9 June 2017 (RS 431.841).
+[^58]: Footnote relevant to Swiss language texts.
+[^59]: Footnote relevant to Swiss language texts.
+[^60]: SR 732.1
+[^61]: Inserted by No II of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
+[^62]: SR 152.1
+[^63]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589).
+[^64]: SR 520.17
+[^65]: SR 172.010.1
+[^66]: www.ksr-cpr.ch
+[^67]: [AS 1994 1947; 1995 4959 No II 2; 1996 2129; 2000 107, 934 2894; 2001 3294 No II 7; 2005 601 Annex 7 No 3, 2885 Annex No 7; 2007 1469 Annex 4 No 44, 5651; 2008 3153 Art. 10 No 2, 5747 Annex No 22; 2010 5191 Art. 20 No 4, 5395 Annex 2 No II 3; 2011 5227 No I 2.7; 2012 7065 No I 5, 7157; 2013 3041 No I 5, 3407 Annex 6 No 3]
+[^68]: [AS 1994 1947; 1995 4959 No II 2; 1996 2129; 2000 107, 934, 2894; 2001 3294 No II 7; 2005 601 Annex 7 No 3, 2885 Annex No 7; 2007 1469 Annex 4 No 44, 5651; 2008 3153 Art. 10 No 2, 5747 Annex No 22; 2010 5191 Art. 20 No 4, 5395 Annex 2 No II 3; 2011 5227 No I 2.7; 2012 7065 No I 5, 7157; 2013 3041 No I 5, 3407 Annex 6 No 3]
+[^69]: org = organic
+[^70]: el = elemental
+[^71]: The IAEA publications referred to in this O can be accessed free of charge (in English) on the IAEA website at www.iaea.org > Publications.
+[^72]: The activity of the alpha-emitting radionuclide is given.
+[^73]: Guidance value (Bq/cm2) for surface contamination as specified in Annex 3 Column 12; averaged over 100 cm2.
+[^74]: Guidance value (Bq/m3) for chronic airborne activity as specified in Annex 3 Column 11.
+[^75]: The amendments may be consulted under AS 2017 4261.

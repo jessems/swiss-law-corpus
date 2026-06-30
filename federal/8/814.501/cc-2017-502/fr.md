@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Ordonnance du 26 avril 2017 sur la radioprotection (ORaP)"
 short: "ORaP"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-502-20220101-fr-xml-14.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-502-20260701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la radioprotection
 
 (ORaP)
 
-du 26 avril 2017 (État le 1<sup>er</sup> janvier 2022)
+du 26 avril 2017 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -206,8 +206,13 @@ L’Inspection fédérale de la sécurité nucléaire (IFSN) est l’autorité d
 - b. les essais avec des substances radioactives dans le cadre des études géologiques au sens de l’art. 35 LENu;
 - c. l’importation et l’exportation de substances radioactives en provenance ou à destination d’installations nucléaires;
 - d. le transport de substances radioactives en provenance ou à destination d’installations nucléaires;
-- e. le rejet en provenance d’installations nucléaires dans l’environnement;
-- f.[^19] le stockage pour décroissance de déchets radioactifs provenant d’installations nucléaires et toutes les activités y afférentes.
+- e.[^19] le rejet en provenance d’installations nucléaires dans l’environnement et tout transport y afférent;
+- f.[^20] le stockage pour décroissance de déchets radioactifs provenant d’installations nucléaires et toutes les activités y afférentes;
+- g.[^21]
+  la manipulation des déchets radioactifs visés à l’art. 2, al. 1, let. c, LENu, lorsqu’il est prévisible:
+  - 1. qu’ils peuvent être rejetés dans l’environnement conformément aux art. 111 à 116 de la présente ordonnance,
+  - 2. qu’ils peuvent être mis en stockage pour décroissance visé à l’art. 117 de la présente ordonnance, ou
+  - 3. qu’ils remplissent les conditions de libération visées à l’art. 106 de la présente ordonnance.
 
 ###### Art. 12 Demandes d’autorisation
 
@@ -296,7 +301,7 @@ Les données suivantes concernant le titulaire de l’autorisation peuvent y êt
 - e. adresses de communication électronique;
 - f. catégorie d’entreprise;
 - g. données visées à l’art. 179, al. 3, concernant les experts en radioprotection;
-- h. numéro d’identification de l’entreprise (IDE) au sens de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^20];
+- h. numéro d’identification de l’entreprise (IDE) au sens de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^22];
 - i. le numéro de client de la Caisse nationale suisse d’assurance (CNA) en cas d’accidents.
 
 <sup>4</sup> Des données techniques concernant les sources de rayonnement peuvent être de surcroît enregistrées dans la base de données.
@@ -400,7 +405,7 @@ Les expositions médicales sont considérées en principe comme justifiées, sou
 
 <sup>2</sup> La justification des procédures diagnostiques ou thérapeutiques existantes doit faire l’objet d’un contrôle lorsque de nouvelles connaissances importantes sur leur efficacité ou leurs conséquences sont disponibles.
 
-<sup>3</sup> La CPR élabore, en collaboration avec les associations professionnelles et les organisations spécialisées concernées, des recommandations concernant la justification des procédures visées aux al. 1 et 2 et les publie[^21].
+<sup>3</sup> La CPR élabore, en collaboration avec les associations professionnelles et les organisations spécialisées concernées, des recommandations concernant la justification des procédures visées aux al. 1 et 2 et les publie[^23].
 
 ###### Art. 29 Justification de l’application à un individu
 
@@ -583,9 +588,9 @@ Le manuel de qualité doit contenir au moins une description détaillée des asp
 
 ###### Art. 44 Autorisations
 
-<sup>1</sup> La réalisation de projets de recherche impliquant l’application de sources de rayonnement à l’être humain est soumise à autorisation selon l’art. 45 de la loi du 30 septembre 2011 relative à la recherche sur l’être humain (LRH)[^22].
+<sup>1</sup> La réalisation de projets de recherche impliquant l’application de sources de rayonnement à l’être humain est soumise à autorisation selon l’art. 45 de la loi du 30 septembre 2011 relative à la recherche sur l’être humain (LRH)[^24].
 
-<sup>2</sup> Pour la réalisation d’essais cliniques portant sur des produits thérapeutiques qui peuvent émettre des rayonnements ionisants, une autorisation conformément à l’art. 54 de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^23] est de plus exigée.
+<sup>2</sup> Pour la réalisation d’essais cliniques portant sur des produits thérapeutiques qui peuvent émettre des rayonnements ionisants, une autorisation conformément à l’art. 54 de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^25] est de plus exigée.
 
 ###### Art. 45 Contraintes et calcul de dose
 
@@ -601,7 +606,7 @@ Le manuel de qualité doit contenir au moins une description détaillée des asp
 
 ###### Art. 46 Mise sur le marché et administration
 
-<sup>1</sup> Pour la mise sur le marché et l’administration à l’homme des produits radiopharmaceutiques, les dispositions de la LPTh[^24] s’appliquent.
+<sup>1</sup> Pour la mise sur le marché et l’administration à l’homme des produits radiopharmaceutiques, les dispositions de la LPTh[^26] s’appliquent.
 
 <sup>2</sup>
 
@@ -632,11 +637,11 @@ Les produits radiopharmaceutiques doivent être désignés comme tels. Les inscr
 
 <sup>2</sup> L’OFSP peut prélever en tout temps des échantillons pour déterminer si les conditions visées à l’art. 46 sont encore remplies. À cet effet, il peut faire appel à des laboratoires spécialisés.
 
-<sup>3</sup> Le DFI peut fixer des exigences concernant la préparation et l’administration des produits radiopharmaceutiques. À cet effet, il tient compte des directives nationales et internationales ainsi que des recommandations des organisations professionnelles, notamment de *l’European Association of Nuclear Medicine* (EANM)[^25] et de la Société suisse de radiopharmacie / chimie radiopharmaceutique (SSRCR)[^26].
+<sup>3</sup> Le DFI peut fixer des exigences concernant la préparation et l’administration des produits radiopharmaceutiques. À cet effet, il tient compte des directives nationales et internationales ainsi que des recommandations des organisations professionnelles, notamment de *l’European Association of Nuclear Medicine* (EANM)[^27] et de la Société suisse de radiopharmacie / chimie radiopharmaceutique (SSRCR)[^28].
 
 ###### Art. 48 Commission des produits radiopharmaceutiques
 
-<sup>1</sup> La Commission des produits radiopharmaceutiques (COPR) est une commission consultative permanente au sens de l’art. 8*a*, al. 2, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)[^27].
+<sup>1</sup> La Commission des produits radiopharmaceutiques (COPR) est une commission consultative permanente au sens de l’art. 8*a*, al. 2, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)[^29].
 
 <sup>2</sup>
 
@@ -644,7 +649,7 @@ Elle conseille le Département fédéral de l’intérieur (DFI), l’Institut s
 
 - a. d’établir des expertises concernant les demandes d’autorisation de mise sur le marché de produits radiopharmaceutiques;
 - b. d’établir des expertises concernant des problèmes liés à la sécurité en rapport avec des produits radiopharmaceutiques;
-- c. de conseiller le DFI sur l’adaptation de l’annexe 1 de l’ordonnance du 21 septembre 2018 sur les médicaments[^28].[^29]
+- c. de conseiller le DFI sur l’adaptation de l’annexe 1 de l’ordonnance du 21 septembre 2018 sur les médicaments[^30].[^31]
 
 <sup>3</sup> Elle est composée d’experts scientifiques en médecine nucléaire, en pharmacie, en chimie et en radioprotection.
 
@@ -751,7 +756,7 @@ L’exposition aux rayonnements du personnel navigant professionnellement expos�
 
 ###### Art. 55 Surveillance médicale
 
-<sup>1</sup> Le titulaire de l’autorisation doit faire réaliser des investigations médicales conformément à l’art. 11*a* de l’ordonnance du 19 décembre 1983 sur la prévention des accidents (OPA)[^30].
+<sup>1</sup> Le titulaire de l’autorisation doit faire réaliser des investigations médicales conformément à l’art. 11*a* de l’ordonnance du 19 décembre 1983 sur la prévention des accidents (OPA)[^32].
 
 <sup>2</sup> La CNA peut assujettir des employés aux prescriptions sur la prévention dans le domaine de la médecine du travail visées aux art. 70 à 89 OPA.
 
@@ -986,7 +991,7 @@ Les données ci-après concernant les personnes professionnellement exposées au
 
 - a. noms, prénoms et noms antérieurs;
 - b. date de naissance;
-- c.[^31] numéro AVS;
+- c.[^33] numéro AVS;
 - d. sexe;
 - e. nom, adresse et IDE de l’entreprise;
 - f. valeurs des doses déterminées en Suisse et à l’étranger;
@@ -1013,7 +1018,7 @@ Ont un accès électronique direct aux données du registre dosimétrique centra
 
 ###### Art. 76 Utilisation des données à des fins de recherche
 
-<sup>1</sup> L’OFSP peut utiliser les données personnelles consignées dans le registre dosimétrique central à des fins de recherche sur les effets des rayonnements et sur la radioprotection ou les mettre, sur demande, à la disposition de tiers à cette fin. Les dispositions de la LRH[^32] sont applicables.
+<sup>1</sup> L’OFSP peut utiliser les données personnelles consignées dans le registre dosimétrique central à des fins de recherche sur les effets des rayonnements et sur la radioprotection ou les mettre, sur demande, à la disposition de tiers à cette fin. Les dispositions de la LRH[^34] sont applicables.
 
 <sup>2</sup>
 
@@ -1196,7 +1201,7 @@ Le DFI, en accord avec l’IFSN, fixe les exigences concernant la manipulation e
 
 ###### Art. 90 Exigences concernant les instruments de mesure des rayonnements ionisants
 
-Les instruments de mesure des rayonnements ionisants sont soumis à l’ordonnance du 15 février 2006 sur les instruments de mesure[^33] et à ses dispositions d’exécution édictées par le Département fédéral de justice et police (DFJP) en accord avec le DFI et le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC).
+Les instruments de mesure des rayonnements ionisants sont soumis à l’ordonnance du 15 février 2006 sur les instruments de mesure[^35] et à ses dispositions d’exécution édictées par le Département fédéral de justice et police (DFJP) en accord avec le DFI et le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC).
 
 ###### Art. 91 Exigences concernant l’utilisation des instruments de mesure des rayonnements ionisants
 
@@ -1227,7 +1232,7 @@ Le DFI, en accord avec l’IFSN, réglemente:
 
 <sup>2</sup> Le fabricant ainsi que le fournisseur d’une source radioactive scellée de haute activité au sens de l’art. 96 doivent garantir que celle-ci est identifiée par un numéro unique. Ce numéro doit être gravé ou imprimé en profondeur sur la source et sur le récipient.
 
-<sup>3</sup> Le marquage doit indiquer ou permettre de déterminer le radionucléide, l’activité, la date de construction, la date de la mesure et, le cas échéant, la classification selon la norme ISO 2919[^34].
+<sup>3</sup> Le marquage doit indiquer ou permettre de déterminer le radionucléide, l’activité, la date de construction, la date de la mesure et, le cas échéant, la classification selon la norme ISO 2919[^36].
 
 <sup>4</sup> L’autorité de surveillance peut admettre des exceptions aux al. 1 à 3 lorsqu’il n’est pas possible d’apposer un marquage ou lorsque l’on emploie un récipient réutilisable.
 
@@ -1235,7 +1240,7 @@ Le DFI, en accord avec l’IFSN, réglemente:
 
 <sup>1</sup> Toute source radioactive scellée doit être soumise, avant sa mise sur le marché, à un contrôle d’étanchéité et d’absence de contamination. Ce contrôle doit être effectué par un service accrédité pour cette tâche ou reconnu par l’autorité de surveillance.
 
-<sup>2</sup> L’enveloppe des sources radioactives scellées dont l’activité excède le centuple de la limite d’autorisation doit répondre aux exigences de la norme ISO 2919[^35] correspondant à l’application envisagée et être classifiée en conséquence.
+<sup>2</sup> L’enveloppe des sources radioactives scellées dont l’activité excède le centuple de la limite d’autorisation doit répondre aux exigences de la norme ISO 2919[^37] correspondant à l’application envisagée et être classifiée en conséquence.
 
 <sup>3</sup> Lorsque les circonstances le justifient, l’autorité de surveillance peut admettre des exceptions aux al. 1 et 2 ou exiger des contrôles de qualité supplémentaires.
 
@@ -1324,7 +1329,7 @@ La déclaration en douane pour les importations, les exportations ou les transit
 
 - a. la désignation exacte de la marchandise;
 - b. les radionucléides (en cas de mélange de radionucléides, il faut indiquer les trois nucléides présentant la limite d’autorisation la plus faible);
-- c. l’activité totale par radionucléide en Bq[^36];
+- c. l’activité totale par radionucléide en Bq[^38];
 - d. le numéro de l’autorisation du destinataire (en cas d’importation) ou de l’expéditeur (en cas d’exportation) en Suisse.
 
 <sup>3</sup> Toute personne désirant stocker des matières radioactives dans un entrepôt douanier ouvert ou dans un dépôt franc sous douane doit présenter, pour chaque stockage, une autorisation conformément à l’art. 28 LRaP.
@@ -1352,7 +1357,7 @@ S’il existe une probabilité élevée que des matériaux à valoriser ou des d
 Est libérée du régime de l’autorisation et de la surveillance, la manipulation:
 
 - a. de matières qui ont été rejetées dans l’environnement conformément aux art. 111 à 116;
-- b. de matières qui ont été libérées ou rejetées dans l’environnement conformément à l’ordonnance du 22 juin 1994 sur la radioprotection[^37];
+- b. de matières qui ont été libérées ou rejetées dans l’environnement conformément à l’ordonnance du 22 juin 1994 sur la radioprotection[^39];
 - c. de matières provenant d’une activité soumise à autorisation et qui ont été libérées conformément à l’art. 106;
 - d. de NORM qui ont été rejetées dans l’environnement conformément à l’art. 169.
 
@@ -1489,7 +1494,7 @@ L’autorité délivrant les autorisations peut fixer des conditions pour la val
 
 <sup>1</sup>
 
-Les déchets radioactifs combustibles peuvent être incinérés, avec l’accord de l’autorité délivrant les autorisations, dans des installations pour le traitement thermique des déchets conformément à l’ordonnance du 4 décembre 2015 sur les déchets (OLED)[^38] lorsque:
+Les déchets radioactifs combustibles peuvent être incinérés, avec l’accord de l’autorité délivrant les autorisations, dans des installations pour le traitement thermique des déchets conformément à l’ordonnance du 4 décembre 2015 sur les déchets (OLED)[^40] lorsque:
 
 - a. le respect de la limite de libération est démontré par une surveillance de la concentration de l’activité ou un calcul de la contamination possible des résidus de combustion;
 - b. les déchets ne contiennent que les radionucléides H-3 ou C-14;
@@ -1514,7 +1519,7 @@ Durant leur décroissance, les déchets visés aux al. 1 et 2 doivent être:
 
 <sup>4</sup> Avant la libération, il faut s’assurer que les exigences fixées à l’art. 106, 112 ou 115 sont remplies.
 
-<sup>5</sup> L’autorité délivrant les autorisations définit les exigences techniques applicables aux dépôts de décroissance et aux activités y afférentes.[^39]
+<sup>5</sup> L’autorité délivrant les autorisations définit les exigences techniques applicables aux dépôts de décroissance et aux activités y afférentes.[^41]
 
 ###### Art. 118 Gaz, poussières, aérosols et liquides
 
@@ -1658,7 +1663,7 @@ Les titulaires d’autorisation sont tenus de notifier à temps les défaillance
 
 <sup>2</sup> L’autorité de surveillance transmet aux autorités concernées les informations concernant les défaillances qui sont nécessaires à l’exécution de leurs tâches.
 
-<sup>3</sup> L’IFSN notifie à l’AIEA le classement de la défaillance à partir du niveau 2 sur l’échelle internationale des événements nucléaires (INES)[^40].
+<sup>3</sup> L’IFSN notifie à l’AIEA le classement de la défaillance à partir du niveau 2 sur l’échelle internationale des événements nucléaires (INES)[^42].
 
 ###### Art. 129 Enquête et rapport des titulaires d’autorisation
 
@@ -1693,13 +1698,13 @@ Un cas d’urgence est une défaillance au sens de l’art. 122 ou un autre év�
 
 <sup>1</sup> Dans les situations d’urgence, un niveau de référence de 100 mSv durant la première année est applicable au public.
 
-<sup>2</sup> En fonction de la situation, l’État-major fédéral Protection de la population (EMFP), compétent en cas d’événement de portée nationale concernant la protection de la population conformément à l’art. 2, al. 1, de l’ordonnance du 2 mars 2018 sur l’État-major fédéral Protection de la population (OEMFP)[^41], peut proposer au Conseil fédéral une baisse du niveau de référence.[^42]
+<sup>2</sup> En fonction de la situation, l’État-major fédéral Protection de la population (EMFP), compétent en cas d’événement de portée nationale concernant la protection de la population conformément à l’art. 2, al. 1, de l’ordonnance du 2 mars 2018 sur l’État-major fédéral Protection de la population (OEMFP)[^43], peut proposer au Conseil fédéral une baisse du niveau de référence.[^44]
 
 ###### Art. 134 Niveaux de référence pour les personnes astreintes
 
 <sup>1</sup> Dans les situations d’exposition d’urgence, un niveau de référence de 50 mSv par an s’applique aux personnes astreintes dans le cadre de leur engagement.
 
-<sup>2</sup> En fonction de la situation l’EMFP[^43] peut proposer au Conseil fédéral des niveaux de référence plus bas pour certaines activités des personnes astreintes.
+<sup>2</sup> En fonction de la situation l’EMFP[^45] peut proposer au Conseil fédéral des niveaux de référence plus bas pour certaines activités des personnes astreintes.
 
 <sup>3</sup> Un niveau de référence de 250 mSv par année est applicable pour sauver des vies humaines, empêcher de graves dommages sanitaires induits par les rayonnements ou empêcher une catastrophe.
 
@@ -1711,9 +1716,9 @@ Un cas d’urgence est une défaillance au sens de l’art. 122 ou un autre év�
 
 <sup>2</sup> L’OFSP élabore, en collaboration avec l’OFPP, une stratégie de radioprotection pour le plan d’urgence national. Cette stratégie doit se fonder sur des valeurs de référence. L’IFSN fournit les bases nécessaires concernant les scénarios de référence des centrales nucléaires.
 
-<sup>3</sup> L’OFPP veille, en collaboration avec l’OFSP, aux préparatifs de l’organisation de prélèvement d’échantillons et de mesure conformément à l’art. 4*a* de l’ordonnance du 17 octobre 2007 sur la Centrale nationale d’alarme (OCENAL)[^44].
+<sup>3</sup> L’OFPP veille, en collaboration avec l’OFSP, aux préparatifs de l’organisation de prélèvement d’échantillons et de mesure conformément à l’art. 4*a* de l’ordonnance du 17 octobre 2007 sur la Centrale nationale d’alarme (OCENAL)[^46].
 
-<sup>4</sup> L’OFSP est responsable de la préparation des mesures requises pour la protection de la santé de la population. La préparation des mesures de protection durant la phase aiguë au sens de l’OEMFP[^45] demeure réservée.
+<sup>4</sup> L’OFSP est responsable de la préparation des mesures requises pour la protection de la santé de la population. La préparation des mesures de protection durant la phase aiguë au sens de l’OEMFP[^47] demeure réservée.
 
 <sup>5</sup> L’OFSP veille au maintien des connaissances concernant le traitement des personnes fortement irradiées.
 
@@ -1725,13 +1730,13 @@ Un cas d’urgence est une défaillance au sens de l’art. 122 ou un autre év�
 
 <sup>2</sup> Elle fait appel aux organes cantonaux compétents et aux services d’intervention pour la préparation des mesures de protection d’urgence et les informe des mesures prises.
 
-<sup>3</sup> L’ordonnance du 20 octobre 2010 sur la protection d’urgence[^46] et l’ordonnance du 18 août 2010 sur l’alarme[^47] s’appliquent à l’alerte et à l’alarme ainsi qu’à la préparation et à l’exécution des mesures de protection dans le cas d’une augmentation de la radioactivité au voisinage des installations nucléaires.
+<sup>3</sup> L’ordonnance du 20 octobre 2010 sur la protection d’urgence[^48] et l’ordonnance du 18 août 2010 sur l’alarme[^49] s’appliquent à l’alerte et à l’alarme ainsi qu’à la préparation et à l’exécution des mesures de protection dans le cas d’une augmentation de la radioactivité au voisinage des installations nucléaires.
 
 ## Chapitre 3 Mesures à prendre pour maîtriser une situation d’urgence
 
 ###### Art. 137 Obligation de notification
 
-L’OFSP notifie tout cas d’urgence à l’Organisation mondiale de la santé (OMS) conformément au Règlement sanitaire international (2005) du 23 mai 2005[^48].
+L’OFSP notifie tout cas d’urgence à l’Organisation mondiale de la santé (OMS) conformément au Règlement sanitaire international (2005) du 23 mai 2005[^50].
 
 ###### Art. 138 Obligation d’information
 
@@ -1739,15 +1744,15 @@ L’autorité de surveillance veille à ce que les personnes concernées dans l�
 
 ###### Art. 139 Détermination des doses de rayonnements
 
-<sup>1</sup> L’OFSP est responsable du calcul, du bilan et de la vérification des doses de rayonnements reçues par le public. Durant la phase aiguë, cette responsabilité incombe à la CENAL conformément à l’ordonnance du 11 novembre 2020 sur la protection de la population[^49].[^50]
+<sup>1</sup> L’OFSP est responsable du calcul, du bilan et de la vérification des doses de rayonnements reçues par le public. Durant la phase aiguë, cette responsabilité incombe à la CENAL conformément à l’ordonnance du 11 novembre 2020 sur la protection de la population[^51].[^52]
 
 <sup>2</sup> Les coefficients de dose indiqués aux annexes 5 et 6 sont applicables au calcul simplifié des doses.
 
 ###### Art. 140 Conduite dans les situations d’exposition d’urgence
 
-<sup>1</sup> L’EMFP est chargé de la conduite dans les situations d’exposition d’urgence selon l’OEMPF[^51]. Il prend en compte la mise en œuvre de la prévention des situations d’urgence indiquée à l’art. 135.
+<sup>1</sup> L’EMFP est chargé de la conduite dans les situations d’exposition d’urgence selon l’OEMPF[^53]. Il prend en compte la mise en œuvre de la prévention des situations d’urgence indiquée à l’art. 135.
 
-<sup>2</sup> En cas d’événement, la CENAL engage l’organisation de prélèvement d’échantillons et de mesure conformément à l’art. 4*a* OCENAL[^52].
+<sup>2</sup> En cas d’événement, la CENAL engage l’organisation de prélèvement d’échantillons et de mesure conformément à l’art. 4*a* OCENAL[^54].
 
 <sup>3</sup> L’OFSP apporte son soutien à la CENAL dans l’élaboration des programmes de mesure.
 
@@ -1812,7 +1817,7 @@ Font partie de l’équipement nécessaire, notamment:
 
 <sup>1</sup> En cas d’augmentation de la radioactivité, les personnes astreintes sont assurées contre les accidents et la maladie.
 
-<sup>2</sup> Si l’assurance obligatoire en cas d’accidents et les assurances privées n’offrent pas une couverture suffisante, la Confédération garantit l’octroi des prestations selon les dispositions de la loi fédérale du 19 juin 1992 sur l’assurance militaire[^53]. On peut au besoin faire appel à l’assurance militaire pour l’exécution.
+<sup>2</sup> Si l’assurance obligatoire en cas d’accidents et les assurances privées n’offrent pas une couverture suffisante, la Confédération garantit l’octroi des prestations selon les dispositions de la loi fédérale du 19 juin 1992 sur l’assurance militaire[^55]. On peut au besoin faire appel à l’assurance militaire pour l’exécution.
 
 <sup>3</sup> Les personnes et les entreprises astreintes qui, du fait de leur activité, doivent assumer des frais non couverts, sont dédommagées par la Confédération. Le DDPS règle les modalités d’octroi des indemnités.
 
@@ -1970,7 +1975,7 @@ Les services agréés de mesure du radon ont l’obligation:
 
 <sup>1</sup> Les consultants en radon assistent et conseillent, en tenant compte de l’état de la technique, les maîtres d’ouvrage, les spécialistes de la construction, les propriétaires de bâtiments et d’autres personnes concernées lors de l’application de mesures préventives de protection contre le radon et lors des assainissements.
 
-<sup>2</sup> L’OFSP tient une liste sur laquelle les consultants en radon actifs en Suisse et au bénéfice d’une formation et d’une formation continue conformément à l’art. 183, let. c, sont inscrits sur demande. Il publie la liste[^54] et l’actualise régulièrement.
+<sup>2</sup> L’OFSP tient une liste sur laquelle les consultants en radon actifs en Suisse et au bénéfice d’une formation et d’une formation continue conformément à l’art. 183, let. c, sont inscrits sur demande. Il publie la liste[^56] et l’actualise régulièrement.
 
 ###### Art. 162 Base de données du radon
 
@@ -1981,7 +1986,7 @@ Les services agréés de mesure du radon ont l’obligation:
 Les données suivantes sont consignées dans la base de données centrale du radon pour chaque bâtiment:
 
 - a. localisation (coordonnées, numéro de parcelle);
-- b. numéro de bâtiment (EGID) et numéro de logement (EWID) au sens de l’ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements[^55];
+- b. numéro de bâtiment (EGID) et numéro de logement (EWID) au sens de l’ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements[^57];
 - c. informations sur les locaux;
 - d. données de mesure du radon;
 - e. données concernant l’assainissement;
@@ -2309,9 +2314,9 @@ L’OFSP exerce la surveillance sur les entreprises qui ne sont pas sous la surv
 L’IFSN exerce la surveillance sur:
 
 - a. les installations nucléaires;
-- b. les études géologiques visées à l’art. 35 de la LENu[^56];
+- b. les études géologiques visées à l’art. 35 de la LENu[^58];
 - c. la réception et l’expédition de substances radioactives en provenance ou à destination d’installations nucléaires;
-- d.[^57] le stockage pour décroissance de déchets radioactifs provenant d’installations nucléaires et toutes les activités y afférentes.
+- d.[^59] le stockage pour décroissance de déchets radioactifs provenant d’installations nucléaires et toutes les activités y afférentes.
 
 <sup>4</sup> La CNA exerce la surveillance sur les entreprises industrielles et artisanales.
 
@@ -2319,7 +2324,7 @@ L’IFSN exerce la surveillance sur:
 
 ###### Art. 185 Obligation d’archivage et de renseignement des autorités de surveillance
 
-<sup>1</sup> L’archivage de la documentation concernant l’octroi des autorisations, les adaptations de celles-ci et la surveillance se fonde sur la loi fédérale du 26 juin 1998 sur l’archivage[^58].
+<sup>1</sup> L’archivage de la documentation concernant l’octroi des autorisations, les adaptations de celles-ci et la surveillance se fonde sur la loi fédérale du 26 juin 1998 sur l’archivage[^60].
 
 <sup>2</sup> Les autorités de surveillance mettent à la disposition des autorités délivrant les autorisations, sur demande et en tout temps, la documentation dont ces dernières ont besoin.
 
@@ -2364,7 +2369,7 @@ L’OFSP peut confier l’exécution de contrôles à des tiers, notamment:
 
 <sup>6</sup> En accord avec les autorités délivrant les autorisations, la Direction générale des douanes établit des directives internes concernant le contrôle de l’importation, de l’exportation et du transit de matières radioactives.
 
-<sup>7</sup> L’Office fédéral de la douane et de la sécurité des frontières[^59] peut mettre à la disposition des autorités de surveillance et des autorités délivrant les autorisations, sur demande, les données concernant les déclarations en douane.
+<sup>7</sup> L’Office fédéral de la douane et de la sécurité des frontières[^61] peut mettre à la disposition des autorités de surveillance et des autorités délivrant les autorisations, sur demande, les données concernant les déclarations en douane.
 
 ### Section 2 Surveillance du rayonnement ionisant et de la radioactivité dans l’environnement
 
@@ -2404,7 +2409,7 @@ L’OFSP peut confier l’exécution de contrôles à des tiers, notamment:
 
 <sup>1</sup> L’IFSN, la CNA, la CENAL, les cantons et les laboratoires participants mettent à la disposition de l’OFSP les données qu’ils ont collectées et interprétées dans le cadre de la surveillance.
 
-<sup>2</sup> Se basant sur les résultats du programme de prélèvement d’échantillons et de mesures visé à l’art. 193, l’OFSP évalue la situation radiologique. Il calcule et contrôle les doses accumulées par la population. Sont réservées les dispositions de l’OEMPF[^60] applicables dans les situations d’exposition d’urgence.
+<sup>2</sup> Se basant sur les résultats du programme de prélèvement d’échantillons et de mesures visé à l’art. 193, l’OFSP évalue la situation radiologique. Il calcule et contrôle les doses accumulées par la population. Sont réservées les dispositions de l’OEMPF[^62] applicables dans les situations d’exposition d’urgence.
 
 <sup>3</sup> L’OFSP détermine l’exposition du public sur la base des annexes 3 et 6.
 
@@ -2432,7 +2437,7 @@ L’OFAC surveille les compagnies aériennes en ce qui concerne le contrôle du 
 
 ###### Art. 198
 
-<sup>1</sup> La CPR est une commission consultative permanente au sens de l’art. 8*a*, al. 2, OLOGA[^61].
+<sup>1</sup> La CPR est une commission consultative permanente au sens de l’art. 8*a*, al. 2, OLOGA[^63].
 
 <sup>2</sup>
 
@@ -2444,7 +2449,7 @@ Elle tient lieu d’organe consultatif du Conseil fédéral, du DFI, du DETEC, d
   - 1. l’interprétation et l’évaluation des recommandations internationales concernant la radioprotection en vue de leur application en Suisse,
   - 2. l’élaboration et le développement de principes unifiés d’application des prescriptions concernant la radioprotection,
   - 3. la radioactivité dans l’environnement, les résultats de la surveillance, l’interprétation de ces résultats et les doses de rayonnements qui en résultent pour la population;
-- c. elle élabore, en collaboration avec les associations professionnelles concernées, des recommandations visant à la justification des procédures diagnostiques ou thérapeutiques visées à l’art. 28, al. 1 et 2, et les publie[^62];
+- c. elle élabore, en collaboration avec les associations professionnelles concernées, des recommandations visant à la justification des procédures diagnostiques ou thérapeutiques visées à l’art. 28, al. 1 et 2, et les publie[^64];
 - d. elle élabore, sur mandat du Conseil fédéral ou des autorités de surveillance, des rapports et des avis.
 
 <sup>3</sup> Elle est composée d’experts des milieux scientifiques et industriels.
@@ -2473,7 +2478,7 @@ Est puni conformément à l’art. 44, al. 1, let. f, LRaP, quiconque:
 
 ###### Art. 200 Abrogation d’un autre acte
 
-L’ordonnance du 22 juin 1994 sur la radioprotection[^63] est abrogée.
+L’ordonnance du 22 juin 1994 sur la radioprotection[^65] est abrogée.
 
 ###### Art. 201 Modification d’autres actes
 
@@ -3398,9 +3403,9 @@ Les explications concernant les différentes colonnes et les notes de bas de pag
 - 1 Radionucléide; m: métastable. Un nucléide de filiation de période inférieure à 10 minutes est indiqué après la barre oblique.
 - 2 Période: s = seconde; min = minute; h = heure; d = jour; a = année; E = présentation exponentielle. Source: Commission internationale de protection radiologique, CIPR 107. Pour les quelques nucléides qui n’y figurent pas: IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 août 2011; Tableau III-2A.
 - 3 Type de désintégration/rayonnement: α: rayonnement alpha; β<sup>+</sup>, β<sup>–</sup>: rayonnement bêta; ec: capture d’électron, it: transition isomérique; fs: fission spontanée. Pour chaque radionucléide, le «/rayonnement» se traduit par «/ph» si la désintégration est accompagnée par l’émission d’un rayonnement photonique (γ ou X) d’une énergie supérieure à 10<sup>-4</sup> MeV par désintégration.
-- **4, 5** **Coefficient de dose efficace engagée pour l’exposition interne chez l’adulte. [Source:****IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 août 2011;****tableau III-2A, colonne e(g)****<sub>5</sub>****<sub>µ</sub>****<sub>m</sub>** **pour l’inhalation et colonne e(g) pour l’****ingestion.****Pour les quelques nucléides qui n’y figurent pas:****International Commission on Radio****logical Protection,****«****ICRP Database of Dose Coefficients: Workers and Members of the Public», accessible sur l’onglet «Free Educational CD Downloads»****http://www.icrp.org/**
+- **4, 5** **Coefficient de dose efficace engagée pour l’exposition interne chez l’adulte. [Source:****IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 août 2011;****tableau III-2A, colonne e(g)****<sub>5</sub>****<sub>µ</sub>****<sub>m</sub>** **pour l’inhalation et colonne e(g) pour l’****ingestion.****Pour les quelques nucléides qui n’y figurent pas:****International Commission on Radio****logical Protection,****«****ICRP Database of Dose Coefficients: Workers and Members of the Public», accessible sur l’onglet «Free Educational CD Downloads»****http://www.****icrp.org/**
 - 4 Coefficient de dose efficace engagée pour l’incorporation par inhalation de l’activité d’un radionucléide. L’inhalation de 1 Bq conduit au maximum à la dose efficace engagée en Sv, indiquée dans la colonne. La valeur indiquée correspond à la valeur maximale obtenue pour les différents types (ou vitesses) d’absorption des poumons dans le sang (F, M ou S), avec un AMAD 5 µm.
-- N.B. Pour 12 radionucléides [Nb-91, Nb-91m, Nb-92m, Te-119m, Nd-140, Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209], les valeurs de *e*<sub>inh</sub> ne sont données ni dans les BSS IAEA ni dans le CD1 ICRP. Les valeurs pour ces radionucléides, dans l’ORaP du 22 juin 1994[^64], étaient extraites du rapport NRPB-R245 de 1991; vu l’ancienneté de la source et comme ces radionucléides sont de faible importance, il a été décidé de renoncer à donner des coefficients de dose pour ces douze radionucléides dans la présente ordonnance.
+- N.B. Pour 12 radionucléides [Nb-91, Nb-91m, Nb-92m, Te-119m, Nd-140, Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209], les valeurs de *e*<sub>inh</sub> ne sont données ni dans les BSS IAEA ni dans le CD1 ICRP. Les valeurs pour ces radionucléides, dans l’ORaP du 22 juin 1994[^66], étaient extraites du rapport NRPB-R245 de 1991; vu l’ancienneté de la source et comme ces radionucléides sont de faible importance, il a été décidé de renoncer à donner des coefficients de dose pour ces douze radionucléides dans la présente ordonnance.
 - 5 Coefficient de dose pour la dose efficace engagée pour l’incorporation par ingestion (manger, boire) de l’activité d’un radionucléide. L’ingestion de 1 Bq conduit au maximum à la dose efficace engagée, en Sv, indiquée dans la colonne.
 - N.B. Pour 12 radionucléides (idem *e*<sub>inh</sub>), les valeurs de *e*<sub>ing</sub> ne sont données ni dans les BSS IAEA ni dans le CD1 ICRP. Les valeurs pour ces radionucléides, dans l’ORaP du 22 juin 1994, étaient extraites du rapport NRPB-R245 de 1991; vu l’ancienneté de la source et comme ces radionucléides sont de faible importance, il a été décidé de renoncer à donner des coefficients de dose pour ces douze radionucléides dans la présente ordonnance.
 - **6 à 8** **Coefficient de dose pour l’exposition externe [Source: Petoussi et al., GSF-Bericht 7/93, Forschungszentrum für Umwelt und Gesundheit GmbH, Neuherberg]. Lorsque le nucléide de filiation a une période inférieure à 10 minutes, la somme des coefficients de dose du nucléide mère et du nucléide de filiation est indiquée.**
@@ -3958,7 +3963,7 @@ Limites d’immission dans l’air (*LI*<sub>air</sub>):
 |---|---|---|---|---|
 |  | Adulte | Enfant | Enf. en bas âge | **Minimum** |
 | HTO | 2,2E+03 | 2,3E+03 | 3,1E+03 | 2,2E+03 |
-| C-14 (org.[^65]) | 6,8E+01 | 6.7E+01 | 9,3E+01 | 6,7E+01 |
+| C-14 (org.[^67]) | 6,8E+01 | 6.7E+01 | 9,3E+01 | 6,7E+01 |
 | Na-22 | 2,7E+01 | 2,0E+01 | 1,9E+01 | 1,9E+01 |
 | Na-24 | 6,4E+01 | 5,1E+01 | 4,8E+01 | 4,8E+01 |
 | Mn-54 | 2,5E+01 | 2,1E+01 | 2,3E+01 | 2,1E+01 |
@@ -3967,7 +3972,7 @@ Limites d’immission dans l’air (*LI*<sub>air</sub>):
 | Br-82 | 4,7E+01 | 3,8E+01 | 3,9E+01 | 3,8E+01 |
 | Sr-90/Y-90 | 1,1E+00 | 1,0E+00 | 1,3E+00 | 1,0E+00 |
 | Tc-99m | 1,4E+03 | 1,2E+03 | 1,1E+03 | 1,1E+03 |
-| I-131 (el.[^66]) | 2,0E+00 | 1,1E+00 | 9,3E-01 | 9,3E-01 |
+| I-131 (el.[^68]) | 2,0E+00 | 1,1E+00 | 9,3E-01 | 9,3E-01 |
 | Cs-137/Ba-137m | 8,5E+00 | 1,4E+01 | 2,7E+01 | 8,5E+00 |
 | Pu-239 | 7,9E-04 | 1,2E-03 | 1,9E-03 | 7,9E-04 |
 
@@ -4077,7 +4082,7 @@ Annexe 9
 
 # Valeurs d’activité pour la définition des sources radioactives scellées de haute activité
 
-Pour les radionucléides qui ne figurent pas dans le tableau ci-dessous, on utilisera la valeur D de la publication AIEA «Dangerous quantities of radioactive material (D values)» (Quantités dangereuses de matière radioactive (valeurs D)) (EPR-D-VALUES 2006)[^67].
+Pour les radionucléides qui ne figurent pas dans le tableau ci-dessous, on utilisera la valeur D de la publication AIEA «Dangerous quantities of radioactive material (D values)» (Quantités dangereuses de matière radioactive (valeurs D)) (EPR-D-VALUES 2006)[^69].
 
 | Radionucléide | Activité (TBq) |
 |---|---|
@@ -4091,7 +4096,7 @@ Pour les radionucléides qui ne figurent pas dans le tableau ci-dessous, on util
 | Ir-192 | 8×10<sup>-2</sup> |
 | Pm-147 | 4×10<sup>1</sup> |
 | Pu-238 | 6×10<sup>-2</sup> |
-| Pu-239/Be[^68] | 6×10<sup>-2</sup> |
+| Pu-239/Be[^70] | 6×10<sup>-2</sup> |
 | Ra-226 | 4×10<sup>-2</sup> |
 | Se-75 | 2×10<sup>-1</sup> |
 | Sr-90 (Y-90) | 1×10<sup>0</sup> |
@@ -4108,7 +4113,7 @@ Annexe 10
 
 | Type de zone | Contamination de surface *C*<sub>surf</sub> | Contamination de l’air *C*<sub>air</sub> |
 |---|---|---|
-| 0 | *C*<sub>surf</sub> < 1<sup>.</sup>CS[^69] | *C*<sub>air</sub> < 0,05<sup>.</sup>CA[^70] |
+| 0 | *C*<sub>surf</sub> < 1<sup>.</sup>CS[^71] | *C*<sub>air</sub> < 0,05<sup>.</sup>CA[^72] |
 | I | *C*<sub>surf</sub> < 1<sup>.</sup>CS | 0,05<sup>.</sup>CA ≤ *C*<sub>air</sub> < 0,1<sup>.</sup>CA |
 | II | 1<sup>.</sup>CS ≤ *C*<sub>surf</sub> < 10<sup>.</sup>CS | 0,05<sup>.</sup>CA ≤ *C*<sub>air</sub> < 0,1<sup>.</sup>CA |
 | III | 10<sup>.</sup>CS ≤ *C*<sub>surf</sub> < 100<sup>.</sup>CS | 0,1<sup>.</sup>CA ≤ *C*<sub>air</sub> < 10<sup>.</sup>CA |
@@ -4134,7 +4139,7 @@ Annexe 11
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^71]
+…[^73]
 
 [^1]: RS 814.50
 [^2]: RS 832.20
@@ -4154,56 +4159,58 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^16]: Sv = Sievert; mSv = Millisievert; µSv = Microsievert
 [^17]: RS 732.1
 [^18]: RS 732.1
-[^19]: Introduite par le ch. II de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
-[^20]: RS 431.03
-[^21]: www.ksr-cpr.ch
-[^22]: RS 810.30
-[^23]: RS 812.21
-[^24]: RS 812.21
-[^25]: Ces recommandations peuvent être consultées gratuitement en anglais sur le site Internet de l’EANM à l’adresse www.eanm.org.
-[^26]: Ces recommandations peuvent être consultées gratuitement sur le site Internet de la SSRCR à l’adresse www.sgrrc.ch.
-[^27]: RS 172.010.1
-[^28]: RS 812.212.21
-[^29]: Nouvelle teneur selon le ch. II 4 de l’annexe 6 à l’O du 21 sept. 2018 sur les médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 3577).
-[^30]: RS 832.30
-[^31]: Nouvelle teneur selon l’annexe ch. II 31 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^32]: RS 810.30
-[^33]: RS 941.210
-[^34]: ISO 2919, édition 2012-02-15, Radioprotection – Sources radioactives scellées – Exigences générales et classification. Les normes techniques ISO citées dans la présente ordonnance peuvent être consultées gratuitement auprès de l’Office fédéral de la santé publique ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^35]: ISO 2919, édition 2012-02-15, Radioprotection – Sources radioactives scellées – Exigences générales et classification. Les normes techniques ISO citées dans la présente ordonnance peuvent être consultées gratuitement auprès de l’Office fédéral de la santé publique ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^36]: Bq = Becquerel
-[^37]: [RO 1994 1947; 1995 4959 ch. II 2, 1996 2129; 2000 107, 934, 2894; 2001 3294 ch. II 7, 2005 601 annexe 7 ch. 3 2885 annexe ch. 7, 2007 1469 annexe 4 ch. 44 5651, 2008 3153 art. 10 ch. 2 5747 annexe ch. 22, 2010 5191 art. 20 ch. 4 5395 annexe 2 ch. II 3, 2011 5227 ch. I 2.7, 2012 7065 ch. I 5 7157, 2013 3041 ch. I 5 3407 annexe 6 ch. 3]
-[^38]: RS 814.600
-[^39]: Introduit par le ch. II de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
-[^40]: L’échelle d’évaluation peut être consultée sur le site de l’Inspection fédérale de la sécurité nucléaire (IFSN) à l’adresse: www.ensi.ch > Protection en cas d’urgence > échelle de classement des événements nucléaires.
-[^41]: RS 520.17
-[^42]: Nouvelle teneur selon le ch. II 4 de l’annexe 3 à l’O du 2 mars 2018 sur l’État-major fédéral Protection de la population, en vigueur depuis le 1er avr. 2018 (RO 2018 1093).
-[^43]: Nouvelle expression selon le ch. II 4 de l’annexe 3 à l’O du 2 mars 2018 sur l’État-major fédéral Protection de la population, en vigueur depuis le 1er avr. 2018 (RO 2018 1093). Il a été tenu compte de cette mod. dans tout le texte.
-[^44]: [RO 2007 4953; 2010 5395 annexe 2 ch. II 2, 2018 1093 annexe 2 ch. II 2 4953 annexe 5 ch. II 2. RO 2020 5087 annexe 3 ch. I 3]
-[^45]: RS 520.17.Nouvelle expression selon le ch. II 4 de l’annexe 3 à l’O du 2 mars 2018 sur l’État-major fédéral Protection de la population, en vigueur depuis le 1er avr. 2018 (RO 2018 1093). Il a été tenu compte de cette mod. dans tout le texte.
-[^46]: [RO 2010 5191; 2018 4335. RO 2018 4953 annexe 5 ch. I ]. Voir actuellement l’O du 14 nov. 2018 (RS 732.33).
-[^47]: [RO 2010 5179, 5191 art. 20 ch. 2, 2013 4475, 2017 605, 2018 4953 annexe 5 ch. II 1. RO 2020 5087 annexe 3 ch. I 1]. Voir actuellement l’O du 11 nov. 2020 sur la protection de la population (RS 520.12).
-[^48]: RS 0.818.103
-[^49]: RS 520.12
-[^50]: Nouvelle teneur selon l’annexe 3 ch. II 8 de l’O du 11 nov. 2020 sur la protection de la population, en vigueur depuis le 1er janv. 2021 (RO 2020 5087).
-[^51]: RS 520.17
-[^52]: [RO 2007 4953; 2010 5395 annexe 2 ch. II 2, 2018 1093 annexe 2 ch. II 2 4953 annexe 5 ch. II 2. RO 2020 5087 annexe 3 ch. I 3].
-[^53]: RS 833.1
-[^54]: La liste peut être consultée gratuitement sur les pages Internet de l’OFSP à l’adresse www.ch-radon.ch > Conseil par des spécialistes en radon.
-[^55]: [RO 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 annexe ch. 7, 2012 4707. RO 2017 3459 annexe 2 ch. I]. Voir actuellement l’O du 9 juin 2017 (RS 431.841).
-[^56]: RS 732.1
-[^57]: Introduite par le ch. II de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
-[^58]: RS 152.1
-[^59]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^60]: RS 520.17
-[^61]: RS 172.010.1
-[^62]: www.ksr-cpr.ch
-[^63]: [RO 1994 1947; 1995 4959 ch. II 2, 1996 2129; 2000 107, 934, 2894; 2001 3294 ch. II 7, 2005 601 annexe 7 ch. 3 2885 annexe ch. 7, 2007 1469 annexe 4 ch. 44 5651, 2008 3153 art. 10 ch. 2 5747 annexe ch. 22, 2010 5191 art. 20 ch. 4 5395 annexe 2 ch. II 3, 2011 5227 ch. I 2.7, 2012 7065 ch. I 5 7157, 2013 3041 ch. I 5 3407 annexe 6 ch. 3]
-[^64]: [RO 1994 1947; 1995 4959 ch. II 2, 1996 2129; 2000 107, 934, 2894; 2001 3294 ch. II 7, 2005 601 annexe 7 ch. 3 2885 annexe ch. 7, 2007 1469 annexe 4 ch. 44 5651, 2008 3153 art. 10 ch. 2 5747 annexe ch. 22, 2010 5191 art. 20 ch. 4 5395 annexe 2 ch. II 3, 2011 5227 ch. I 2.7, 2012 7065 ch. I 5 7157, 2013 3041 ch. I 5 3407 annexe 6 ch. 3]
-[^65]: org signifie organique.
-[^66]: el signifie élémentaire.
-[^67]: Les publications de l’AIEA citées dans la présente ordonnance peuvent être consultées gratuitement en anglais sur le site Internet de l’AIEA à l’adresse: www.iaea.org > Publications.
-[^68]: L’activité indiquée correspond à celle du radionucléide émetteur alpha.
-[^69]: Valeur directrice (Bq/cm2) pour la contamination de surface selon l’annexe 3, colonne 12, ORaP, moyenne sur 100 cm2.
-[^70]: Valeur directrice (Bq/m3) de l’activité durable dans l’air selon l’annexe 3, colonne 11, ORaP.
-[^71]: Les mod. peuvent être consultées au RO 2017 4261.
+[^19]: Nouvelle teneur selon le ch. II de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 302).
+[^20]: Introduite par le ch. II de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
+[^21]: Introduite par le ch. II de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 302).
+[^22]: RS 431.03
+[^23]: www.ksr-cpr.ch
+[^24]: RS 810.30
+[^25]: RS 812.21
+[^26]: RS 812.21
+[^27]: Ces recommandations peuvent être consultées gratuitement en anglais sur le site Internet de l’EANM à l’adresse www.eanm.org.
+[^28]: Ces recommandations peuvent être consultées gratuitement sur le site Internet de la SSRCR à l’adresse www.sgrrc.ch.
+[^29]: RS 172.010.1
+[^30]: RS 812.212.21
+[^31]: Nouvelle teneur selon le ch. II 4 de l’annexe 6 à l’O du 21 sept. 2018 sur les médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 3577).
+[^32]: RS 832.30
+[^33]: Nouvelle teneur selon l’annexe ch. II 31 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^34]: RS 810.30
+[^35]: RS 941.210
+[^36]: ISO 2919, édition 2012-02-15, Radioprotection – Sources radioactives scellées – Exigences générales et classification. Les normes techniques ISO citées dans la présente ordonnance peuvent être consultées gratuitement auprès de l’Office fédéral de la santé publique ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^37]: ISO 2919, édition 2012-02-15, Radioprotection – Sources radioactives scellées – Exigences générales et classification. Les normes techniques ISO citées dans la présente ordonnance peuvent être consultées gratuitement auprès de l’Office fédéral de la santé publique ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^38]: Bq = Becquerel
+[^39]: [RO 1994 1947; 1995 4959 ch. II 2, 1996 2129; 2000 107, 934, 2894; 2001 3294 ch. II 7, 2005 601 annexe 7 ch. 3 2885 annexe ch. 7, 2007 1469 annexe 4 ch. 44 5651, 2008 3153 art. 10 ch. 2 5747 annexe ch. 22, 2010 5191 art. 20 ch. 4 5395 annexe 2 ch. II 3, 2011 5227 ch. I 2.7, 2012 7065 ch. I 5 7157, 2013 3041 ch. I 5 3407 annexe 6 ch. 3]
+[^40]: RS 814.600
+[^41]: Introduit par le ch. II de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
+[^42]: L’échelle d’évaluation peut être consultée sur le site de l’Inspection fédérale de la sécurité nucléaire (IFSN) à l’adresse: www.ensi.ch > Protection en cas d’urgence > échelle de classement des événements nucléaires.
+[^43]: RS 520.17
+[^44]: Nouvelle teneur selon le ch. II 4 de l’annexe 3 à l’O du 2 mars 2018 sur l’État-major fédéral Protection de la population, en vigueur depuis le 1er avr. 2018 (RO 2018 1093).
+[^45]: Nouvelle expression selon le ch. II 4 de l’annexe 3 à l’O du 2 mars 2018 sur l’État-major fédéral Protection de la population, en vigueur depuis le 1er avr. 2018 (RO 2018 1093). Il a été tenu compte de cette mod. dans tout le texte.
+[^46]: [RO 2007 4953; 2010 5395 annexe 2 ch. II 2, 2018 1093 annexe 2 ch. II 2 4953 annexe 5 ch. II 2. RO 2020 5087 annexe 3 ch. I 3]
+[^47]: RS 520.17.Nouvelle expression selon le ch. II 4 de l’annexe 3 à l’O du 2 mars 2018 sur l’État-major fédéral Protection de la population, en vigueur depuis le 1er avr. 2018 (RO 2018 1093). Il a été tenu compte de cette mod. dans tout le texte.
+[^48]: [RO 2010 5191; 2018 4335. RO 2018 4953 annexe 5 ch. I ]. Voir actuellement l’O du 14 nov. 2018 (RS 732.33).
+[^49]: [RO 2010 5179, 5191 art. 20 ch. 2, 2013 4475, 2017 605, 2018 4953 annexe 5 ch. II 1. RO 2020 5087 annexe 3 ch. I 1]. Voir actuellement l’O du 11 nov. 2020 sur la protection de la population (RS 520.12).
+[^50]: RS 0.818.103
+[^51]: RS 520.12
+[^52]: Nouvelle teneur selon l’annexe 3 ch. II 8 de l’O du 11 nov. 2020 sur la protection de la population, en vigueur depuis le 1er janv. 2021 (RO 2020 5087).
+[^53]: RS 520.17
+[^54]: [RO 2007 4953; 2010 5395 annexe 2 ch. II 2, 2018 1093 annexe 2 ch. II 2 4953 annexe 5 ch. II 2. RO 2020 5087 annexe 3 ch. I 3].
+[^55]: RS 833.1
+[^56]: La liste peut être consultée gratuitement sur les pages Internet de l’OFSP à l’adresse www.ch-radon.ch > Conseil par des spécialistes en radon.
+[^57]: [RO 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 annexe ch. 7, 2012 4707. RO 2017 3459 annexe 2 ch. I]. Voir actuellement l’O du 9 juin 2017 (RS 431.841).
+[^58]: RS 732.1
+[^59]: Introduite par le ch. II de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 183).
+[^60]: RS 152.1
+[^61]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^62]: RS 520.17
+[^63]: RS 172.010.1
+[^64]: www.ksr-cpr.ch
+[^65]: [RO 1994 1947; 1995 4959 ch. II 2, 1996 2129; 2000 107, 934, 2894; 2001 3294 ch. II 7, 2005 601 annexe 7 ch. 3 2885 annexe ch. 7, 2007 1469 annexe 4 ch. 44 5651, 2008 3153 art. 10 ch. 2 5747 annexe ch. 22, 2010 5191 art. 20 ch. 4 5395 annexe 2 ch. II 3, 2011 5227 ch. I 2.7, 2012 7065 ch. I 5 7157, 2013 3041 ch. I 5 3407 annexe 6 ch. 3]
+[^66]: [RO 1994 1947; 1995 4959 ch. II 2, 1996 2129; 2000 107, 934, 2894; 2001 3294 ch. II 7, 2005 601 annexe 7 ch. 3 2885 annexe ch. 7, 2007 1469 annexe 4 ch. 44 5651, 2008 3153 art. 10 ch. 2 5747 annexe ch. 22, 2010 5191 art. 20 ch. 4 5395 annexe 2 ch. II 3, 2011 5227 ch. I 2.7, 2012 7065 ch. I 5 7157, 2013 3041 ch. I 5 3407 annexe 6 ch. 3]
+[^67]: org signifie organique.
+[^68]: el signifie élémentaire.
+[^69]: Les publications de l’AIEA citées dans la présente ordonnance peuvent être consultées gratuitement en anglais sur le site Internet de l’AIEA à l’adresse: www.iaea.org > Publications.
+[^70]: L’activité indiquée correspond à celle du radionucléide émetteur alpha.
+[^71]: Valeur directrice (Bq/cm2) pour la contamination de surface selon l’annexe 3, colonne 12, ORaP, moyenne sur 100 cm2.
+[^72]: Valeur directrice (Bq/m3) de l’activité durable dans l’air selon l’annexe 3, colonne 11, ORaP.
+[^73]: Les mod. peuvent être consultées au RO 2017 4261.
