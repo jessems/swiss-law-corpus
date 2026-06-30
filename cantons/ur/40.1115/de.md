@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "40.1115"
 title: "Reglement zum Planungs- und Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.1115/versions/1045/show_as_json"
+version: "2026-07-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.1115/versions/1149/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18275"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>zum Planungs- und Baugesetz
 
 (RPBG)
 
-Vom 06.12.2011 (Stand 01.01.2018)
+Vom 06.12.2011 (Stand 01.07.2026)
 
 Der Regierungsrat des Kantons Uri,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### Artikel 1
 
-<sup>1</sup> Dieses Reglement vollzieht das PBG, soweit nicht besondere Reglemente diese Aufgabe übernehmen.
+<sup>1</sup> Dieses Reglement vollzieht das Raumplanungsrecht des Bundes und das PBG (RB 40.1111), soweit nicht die besondere Gesetzgebung diese Aufgabe übernimmt. \*
 
 # 1a Nutzungsplanung \*
 
@@ -164,6 +164,30 @@ beschliesst:
 
 <sup>1</sup> Bestehende Bauten dürfen mit einer nachträglichen Aussenisolation den Grenz- und Gebäudeabstand um jenes Mass unterschreiten, das für eine ausreichende Wärmedämmung notwendig ist.
 
+# 4a Baupolizei ausserhalb der Bauzonen \*
+
+###### Artikel 19a \* Benützungsverbot
+
+<sup>1</sup> Unbewilligte Nutzungen ausserhalb der Bauzonen hat die Baubehörde sofort zu untersagen.
+
+<sup>2</sup> Die angeordneten Nutzungsverbote und die zu ihrer Durchsetzung angeordneten Massnahmen sind in der Regel innert 30 Tagen nach Eröffnung der Verfügung durchzusetzen, wenn nicht glaubhaft gemacht wird, dass die Nutzung rechtmässig ist.
+
+###### Artikel 19b \* Wiederherstellung des rechtmässigen Zustands
+
+<sup>1</sup> Die Baubehörde hat den Rückbau zur Wiederherstellung des rechtmässigen Zustands ohne Verzug anzuordnen und zu vollziehen.
+
+<sup>2</sup> Sie ordnet den Rückbau im Rahmen eines einzigen Verfahrens, in der Regel des nachträglichen Baubewilligungsverfahrens, an.
+
+<sup>3</sup> Der Entscheid ist so auszugestalten, dass nach Rechtskraft des Entscheids und ungenutztem Ablauf der angesetzten Frist die Ersatzvornahme zur Wiederherstellung des rechtmässigen Zustands durchgeführt werden kann.
+
+###### Artikel 19c \* Verzicht
+
+<sup>1</sup> Der ausnahmsweise Verzicht auf die Wiederherstellung des rechtmässigen Zustandes erfordert die Zustimmung der Justizdirektion.
+
+###### Artikel 19d \* Ersatzvornahme
+
+<sup>1</sup> Die Justizdirektion kann der Baubehörde eine Frist zur Anordnung eines Benützungsverbots (Art. 19a) oder des Rückbaus (Art. 19b) ansetzen. Kommt die Baubehörde dieser Verpflichtung nicht nach, trifft die Justizdirektion an ihrer Stelle und auf ihre Kosten die erforderlichen Massnahmen.
+
 # 5 Kantonsbeiträge
 
 ###### Artikel 20 Grundsatz
@@ -211,6 +235,82 @@ beschliesst:
 <sup>1</sup> Der Beitrag wird entsprechend dem Planungsfortschritt und im Rahmen der bewilligten Kredite ausbezahlt.
 
 <sup>2</sup> Beiträge bis 50'000 Franken können sofort und gesamthaft ausbezahlt werden, sofern die erforderlichen Kredite bewilligt sind.
+
+# 5a Abbruchprämie \*
+
+###### Artikel 26a \* Anwendungsbereich
+
+<sup>1</sup> Eigentümerinnen und Eigentümer erhalten eine Abbruchprämie nach Artikel 5a des Raumplanungsgesetzes (SR 700) für den freiwilligen Abbruch von Bauten ausserhalb der Bauzonen.
+
+<sup>2</sup> Die Abbruchprämie wird nicht ausgerichtet, wenn gestützt auf kantonales Recht oder Bundesrecht eine gesetzliche Pflicht zur Tragung der Beseitigungskosten besteht.
+
+###### Artikel 26b \* Ausnahmen
+
+<sup>1</sup> Die Eigentümerinnen und Eigentümer oder sonstige Berechtigte haben die Kosten für den Rückbau folgender Bauten und Anlagen sowie der anschliessenden Rekultivierung selbst zu tragen:
+
+- a) nicht bewilligte Bauten und Anlagen, die gestützt auf eine Anordnung zur Wiederherstellung des rechtmässigen Zustands abzubrechen sind
+- b) befristet bewilligte Bauten und Anlagen
+- c) Bauten und Anlagen in bedingt oder befristet ein- oder umgezonten Gebieten
+- d) Kleinstbauten und baubewilligungsfreie Bauten und Anlagen
+- e) unterirdische Bauten, die vollständig überdeckt sind
+- f) Bauten und Anlagen zur Ausbeutung von Nutzungsrechten
+- g) Infrastruktur- und Energieanlagen im öffentlichen Interesse
+- h) im kantonalen Schutzinventar aufgenommene Objekte
+- i) Bauten und Anlagen, die Gegenstand eines Enteignungsverfahrens sind
+- j) Abbruchbauten und -anlagen bei landwirtschaftlichen und touristischen Ersatzneubauten, wenn für die ersetzte Baute bereits eine rechtskräftige Rückbauverfügung besteht
+
+<sup>2</sup> In den Fällen von Absatz 1 kann bei Vorliegen wichtiger Gründe und überwiegenden öffentlichen Interessen am Abbruch ausnahmsweise eine Abbruchprämie ausgerichtet werden.
+
+###### Artikel 26c \* Höhe der Abbruchprämie
+
+<sup>1</sup> Die Abbruchprämie entspricht der Höhe der pauschalisierten Abbruchkosten unter Ausschluss allfälliger Aufwendungen für die Entsorgung von Spezialabfällen oder Altlasten.
+
+<sup>2</sup> Die Justizdirektion legt die Pauschalansätze und die Berechnungsmethode in einer Weisung fest.
+
+<sup>3</sup> Sie berücksichtigt als Faktoren für die Festlegung der Pauschalansätze:
+
+- a) für den Rückbau von Gebäuden den umbauten Raum (m³)
+- b) für den Rückbau von Anlagen die betroffene Fläche (m²)
+- c) die Verkehrserschliessung und Zugänglichkeit
+- d) die Bauweise der zurückzubauenden Bauten und Anlagen
+- e) die bauliche Komplexität des Rückbaus
+- f) und die erforderlichen Rekultivierungsmassnahmen
+
+###### Artikel 26d \* Besondere Bauten und Anlagen
+
+<sup>1</sup> Wo es die besondere Art oder Lage einer Baute oder Anlage gebietet, wird die Abbruchprämie im Einzelfall auf Grundlage einer von der gesuchstellenden Person einzureichenden Offerte festgelegt.
+
+<sup>2</sup> Die Justizdirektion kann in einer Weisung entsprechende Arten von Bauten und Anlagen vorsehen, insbesondere Industrie- und Gewerbebauten.
+
+###### Artikel 26e \* Andere Abgeltungen und Entschädigungen
+
+<sup>1</sup> Hat die gesuchstellende Person einen anderen Anspruch auf Abgeltung oder Entschädigung für den Abbruch, ist dieser bei der Festlegung der Abbruchprämie anzurechnen.
+
+###### Artikel 26f \* Gesuch
+
+<sup>1</sup> Die Abbruchprämie wird auf Gesuch hin ausgerichtet.
+
+<sup>2</sup> Das Gesuch ist mit den erforderlichen Angaben und Unterlagen dem Amt für Raumentwicklung in der Regel gleichzeitig mit dem Baugesuch, spätestens aber vor Beginn der Abbrucharbeiten einzureichen.
+
+<sup>3</sup> Auf Gesuche, die nach Beginn der Abbrucharbeiten eingereicht werden, wird nicht eingetreten.
+
+###### Artikel 26g \* Entscheid
+
+<sup>1</sup> Das Amt für Raumentwicklung befindet über das Gesuch und legt die Höhe der Abbruchprämie fest. Es kann Auflagen und Bedingungen verfügen.
+
+###### Artikel 26h \* Beginn der Abbrucharbeiten
+
+<sup>1</sup> Mit dem Abbruch darf erst begonnen werden, wenn der Entscheid über die Abbruchprämie in Rechtskraft erwachsen ist.
+
+<sup>2</sup> Das Amt für Raumentwicklung kann in begründeten Fällen einen vorzeitigen Beginn auf eigenes Risiko bewilligen.
+
+###### Artikel 26i \* Auszahlung
+
+<sup>1</sup> Die Auszahlung erfolgt nach Abschluss der Abbrucharbeiten auf Antrag der gesuchstellenden Person. Sie hat nachzuweisen, dass der Abbruch und die Rekultivierung vollständig und unter Einhaltung der Bedingungen und Auflagen erfolgt sind.
+
+###### Artikel 26j \* Finanzierung
+
+<sup>1</sup> Die Abbruchprämie wird aus dem Mehrwertabgabefonds finanziert.
 
 # 6 Schlussbestimmungen
 
@@ -487,13 +587,47 @@ AB 16.12.2011
 |---|---|---|---|---|
 | 06.12.2011 | 01.01.2012 | Erlass | Erstfassung | AB 16.12.2011 |
 | 07.11.2017 | 01.01.2018 | Titel 1a | eingefügt | AB 17.11.2017 |
+| 30.06.2026 | 01.07.2026 | Artikel 1 Abs. 1 | geändert | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Titel 4a | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 19a | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 19b | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 19c | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 19d | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Titel 5a | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 26a | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 26b | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 26c | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 26d | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 26e | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 26f | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 26g | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 26h | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 26i | eingefügt | 2026-11 |
+| 30.06.2026 | 01.07.2026 | Artikel 26j | eingefügt | 2026-11 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.2011 | 01.01.2012 | Erstfassung | AB 16.12.2011 |
+| Artikel 1 Abs. 1 | 30.06.2026 | 01.07.2026 | geändert | 2026-11 |
 | Titel 1a | 07.11.2017 | 01.01.2018 | eingefügt | AB 17.11.2017 |
+| Titel 4a | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 19a | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 19b | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 19c | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 19d | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Titel 5a | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 26a | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 26b | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 26c | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 26d | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 26e | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 26f | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 26g | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 26h | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 26i | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
+| Artikel 26j | 30.06.2026 | 01.07.2026 | eingefügt | 2026-11 |
 
 [^1]: Baudirektion für Ausnahmen gegenüber Fliessgewässern, Justizdirektion für solche gegenüber dem Seeufer; siehe Organisationsreglement (RB 2.3322).
 [^2]: Artikel 95 Absatz 2 PBG.
