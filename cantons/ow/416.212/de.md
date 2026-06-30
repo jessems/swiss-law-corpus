@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.212"
 title: "Ausführungsbestimmungen über die Berufsmaturitätsschule"
 lang: "de"
-version: "2024-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/416.212/versions/1840/show_as_json"
+version: "2026-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/416.212/versions/2021/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13321"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Berufsmaturitätsschule
 
-vom 01.07.2021 (Stand 01.01.2024)
+vom 01.07.2021 (Stand 01.07.2026)
 
 Der Regierungsrat des Kantons Obwalden,
 
-in Ausführung von Artikel 25 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^1] und der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009[^2],
+in Ausführung von Artikel 25 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^1] und der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 13. Juni 2025[^2],
 
-gestützt auf Artikel 104 des Bildungsgesetzes vom 16. März 2006[^3],
+gestützt auf Artikel 104 des Bildungsgesetzes vom 16. März 2006[^3], \*
 
 beschliesst:
 
@@ -64,7 +64,7 @@ beschliesst:
 - b. stellt die Berufsmaturitätszeugnisse aus;
 - c. legt aufgrund der Nachfrage die Anzahl der Klassen und die Durchführung der Angebote nach Art. 2 Abs. 3 fest.
 
-###### Art. 6 Amt für Berufsbildung (Art. 8 Abs. 2, Art. 15 Abs. 2, Art. 26. Abs. 7 BMV)
+###### Art. 6 Amt für Berufsbildung (Art. 8 Abs. 2, Art. 15 Abs. 2, Art. 25 Abs. 6 BMV) \*
 
 <sup>1</sup> Das Amt für Berufsbildung:
 
@@ -75,7 +75,7 @@ beschliesst:
 - e. entscheidet über den Zeitpunkt der Wiederholung nicht bestandener Berufsmaturitätsprüfungen;
 - f. entscheidet in allen Fragen, die nicht einer andern Instanz zugewiesen sind.
 
-###### Art. 7 Fachlehrpersonen (Art. 31 BMV)
+###### Art. 7 Fachlehrpersonen (Art. 29 BMV) \*
 
 <sup>1</sup> Die Fachlehrpersonen verfügen über die in der eidgenössischen Berufsmaturitätsverordnung[^5] festgelegten beruflichen Qualifikationen. Sie sind anstellungsmässig den Lehrpersonen an der Kantonsschule gleichgestellt.
 
@@ -85,7 +85,7 @@ beschliesst:
 
 <sup>4</sup> Bei Uneinigkeit entscheidet die prüfende Fachlehrperson.
 
-###### Art. 8 Expertinnen und Experten (Art. 21 BMV)
+###### Art. 8 Expertinnen und Experten (Art. 20 BMV) \*
 
 <sup>1</sup> Die Expertinnen und Experten sind vom Amt für Berufsbildung ernannte externe Fachleute.
 
@@ -140,7 +140,7 @@ beschliesst:
 
 # 5. Promotion und Semesterzeugnis
 
-###### Art. 15 Promotion und Semesterzeugnis (Art. 16 und 17 BMV)
+###### Art. 15 Promotion und Semesterzeugnis (Art. 16 BMV) \*
 
 <sup>1</sup> Promotion und Semesterzeugnis richten sich nach der eidgenössischen Berufsmaturitätsverordnung.[^8]
 
@@ -159,17 +159,17 @@ beschliesst:
 - a. schriftliche Prüfung;
 - b. mündliche Prüfung.
 
-###### Art. 18 Prüfungsorganisation (Art. 20 BMV)
+###### Art. 18 Prüfungsorganisation (Art. 19 und 20 BMV) \*
 
 <sup>1</sup> Die Prüfungsorganisation obliegt dem Rektorat.
 
 <sup>2</sup> Die Berufsmaturitätsprüfungen werden von den unterrichtenden Lehrpersonen erstellt und durchgeführt.
 
-###### Art. 19 Wiederholung der Berufsmaturitätsprüfung (Art. 26, Art. 27 BMV)
+###### Art. 19 Wiederholung der Berufsmaturitätsprüfung (Art. 25 BMV) \*
 
 <sup>1</sup> Die Wiederholung findet in der Regel frühestens nach einem Jahr statt. Über Ausnahmen entscheidet das Amt für Berufsbildung.
 
-###### Art. 20 Berufsmaturitätszeugnis (Art. 28 BMV)
+###### Art. 20 Berufsmaturitätszeugnis (Art. 27 BMV) \*
 
 <sup>1</sup> Wer die vorgeschriebene Ausbildung der Berufsmaturitätsschule am Berufs- und Weiterbildungszentrum besucht und die Berufsmaturitätsprüfung erfolgreich bestanden hat, erhält das eidgenössische Berufsmaturitätszeugnis.
 
@@ -195,7 +195,8 @@ Ursprüngliches Inkrafttreten: 1. August 2021
 
 Geändert durch:
 
-- Nachtrag vom 5. Dezember 2023, in Kraft seit 1. Januar 2024 (OGS 2023, 39)
+- Nachtrag vom 5. Dezember 2023, in Kraft seit 1. Januar 2024 (OGS 2023, 39),
+- Nachtrag vom 21. April 2026, in Knraft seit 1. Juli 2026 (OGS 2026, 010)
 
 OGS 2021, 25
 
@@ -210,18 +211,34 @@ OGS 2021, 25
 | 05.12.2023 | 01.01.2024 | Art. 11 Abs. 1 | geändert | OGS 2023, 39 |
 | 05.12.2023 | 01.01.2024 | Art. 11 Abs. 2 | eingefügt | OGS 2023, 39 |
 | 05.12.2023 | 01.01.2024 | Art. 12 | aufgehoben | OGS 2023, 39 |
+| 21.04.2026 | 01.07.2026 | Ingress | geändert | 2026, 010 |
+| 21.04.2026 | 01.07.2026 | Art. 6 | Titel geändert | 2026, 010 |
+| 21.04.2026 | 01.07.2026 | Art. 7 | Titel geändert | 2026, 010 |
+| 21.04.2026 | 01.07.2026 | Art. 8 | Titel geändert | 2026, 010 |
+| 21.04.2026 | 01.07.2026 | Art. 15 | Titel geändert | 2026, 010 |
+| 21.04.2026 | 01.07.2026 | Art. 18 | Titel geändert | 2026, 010 |
+| 21.04.2026 | 01.07.2026 | Art. 19 | Titel geändert | 2026, 010 |
+| 21.04.2026 | 01.07.2026 | Art. 20 | Titel geändert | 2026, 010 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.07.2021 | 01.08.2021 | Erstfassung | OGS 2021, 25 |
+| Ingress | 21.04.2026 | 01.07.2026 | geändert | 2026, 010 |
+| Art. 6 | 21.04.2026 | 01.07.2026 | Titel geändert | 2026, 010 |
+| Art. 7 | 21.04.2026 | 01.07.2026 | Titel geändert | 2026, 010 |
+| Art. 8 | 21.04.2026 | 01.07.2026 | Titel geändert | 2026, 010 |
 | Art. 9 Abs. 1, b. | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 39 |
 | Art. 10 Abs. 1, b. | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 39 |
 | Art. 11 | 05.12.2023 | 01.01.2024 | Titel geändert | OGS 2023, 39 |
 | Art. 11 Abs. 1 | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 39 |
 | Art. 11 Abs. 2 | 05.12.2023 | 01.01.2024 | eingefügt | OGS 2023, 39 |
 | Art. 12 | 05.12.2023 | 01.01.2024 | aufgehoben | OGS 2023, 39 |
+| Art. 15 | 21.04.2026 | 01.07.2026 | Titel geändert | 2026, 010 |
+| Art. 18 | 21.04.2026 | 01.07.2026 | Titel geändert | 2026, 010 |
+| Art. 19 | 21.04.2026 | 01.07.2026 | Titel geändert | 2026, 010 |
+| Art. 20 | 21.04.2026 | 01.07.2026 | Titel geändert | 2026, 010 |
 
 [^1]: SR 412.10
 [^2]: SR 412.103.1
