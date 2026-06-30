@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.103"
 title: "Standeskommissionsbeschluss über die Regulierung von Steinböcken"
 lang: "de"
-version: "2025-07-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/922.103/versions/2369/show_as_json"
+version: "2026-07-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/922.103/versions/2446/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33844"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die Regulierung von Steinböcken \*
 
 (StKB Steinböcke)
 
-vom 01.02.2022 (Stand 01.07.2025)
+vom 01.02.2022 (Stand 01.07.2026)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -54,7 +54,7 @@ beschliesst:
 
 <sup>1</sup> Die patentälteste Jägerin oder der patentälteste Jäger darf einen Steinbock erlegen. Hierfür sind die Zulassungsbedingungen nach Art. 2 dieses Erlasses zu erfüllen.
 
-<sup>2</sup> Der Bockabschuss richtet sich nach der Abschussplanung, welche aufgrund der Populationsstruktur erstellt wird. Die Liste der patentältesten Jägerin oder des patentältesten Jägers ist dem Amt für Umwelt vom Patentjägerverein Appenzell I.Rh. jährlich bis zum 30. April zu übermitteln. Es besteht kein Anspruch auf den Abschuss eines älteren Bockes. \*
+<sup>2</sup> Der Bockabschuss richtet sich nach der Abschussplanung, welche aufgrund der Populationsstruktur erstellt wird. Die Liste der patentältesten Jägerin oder des patentältesten Jägers ist dem Amt für Jagd und Fischerei vom Patentjägerverein Appenzell I.Rh. jährlich bis zum 30. April zu übermitteln. Es besteht kein Anspruch auf den Abschuss eines älteren Bockes. \*
 
 <sup>3</sup> Bei einem Ausfall einer Jägerin oder eines Jägers kann der Abschuss von der Jagdverwaltung turnusgemäss weitergegeben werden.
 
@@ -83,7 +83,7 @@ beschliesst:
 
 ###### Art. 7 Jagd- und Schusszeiten
 
-<sup>1</sup> Die Regulierung von Steinböcken findet zwischen dem 15. September und 20. Oktober statt. \*
+<sup>1</sup> Die Regulierung von Steinböcken startet zeitgleich mit der ordentlichen Hochjagd und dauert bis zum 15. Oktober. \*
 
 <sup>2</sup> An Sonn- und Feiertagen findet keine Jagd statt.
 
@@ -155,6 +155,8 @@ cGS 2022-1
 | 01.07.2025 | 01.07.2025 | Titel III. | geändert | 2025-21 |
 | 01.07.2025 | 01.07.2025 | Art. 7 Abs. 1 | geändert | 2025-21 |
 | 01.07.2025 | 01.07.2025 | Art. 8 Abs. 5 | eingefügt | 2025-21 |
+| 16.06.2026 | 01.07.2026 | Art. 4 Abs. 2 | geändert | 2026-16 |
+| 16.06.2026 | 01.07.2026 | Art. 7 Abs. 1 | geändert | 2026-16 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -171,6 +173,7 @@ cGS 2022-1
 | Art. 3 Abs. 2 | 01.07.2025 | 01.07.2025 | geändert | 2025-21 |
 | Art. 3 Abs. 3 | 01.07.2025 | 01.07.2025 | geändert | 2025-21 |
 | Art. 4 Abs. 2 | 01.07.2025 | 01.07.2025 | geändert | 2025-21 |
+| Art. 4 Abs. 2 | 16.06.2026 | 01.07.2026 | geändert | 2026-16 |
 | Titel II. | 01.07.2025 | 01.07.2025 | geändert | 2025-21 |
 | Art. 5 | 01.07.2025 | 01.07.2025 | Titel geändert | 2025-21 |
 | Art. 5 Abs. 1 | 01.07.2025 | 01.07.2025 | geändert | 2025-21 |
@@ -183,4 +186,5 @@ cGS 2022-1
 | Art. 6 | 01.07.2025 | 01.07.2025 | aufgehoben | 2025-21 |
 | Titel III. | 01.07.2025 | 01.07.2025 | geändert | 2025-21 |
 | Art. 7 Abs. 1 | 01.07.2025 | 01.07.2025 | geändert | 2025-21 |
+| Art. 7 Abs. 1 | 16.06.2026 | 01.07.2026 | geändert | 2026-16 |
 | Art. 8 Abs. 5 | 01.07.2025 | 01.07.2025 | eingefügt | 2025-21 |
