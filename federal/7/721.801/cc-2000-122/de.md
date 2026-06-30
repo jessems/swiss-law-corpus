@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/122"
 title: "Verordnung vom 2. Februar 2000 über die Nutzbarmachung der Wasserkräfte (Wasserrechtsverordnung, WRV)"
 short: "WRV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/122/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2000-122-20200101-de-xml-5.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/122/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2000-122-20260701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Nutzbarmachung der Wasserkräfte
 
 (Wasserrechtsverordnung, WRV)
 
-vom 2. Februar 2000 (Stand am 1. Januar 2020)
+vom 2. Februar 2000 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -51,13 +51,17 @@ Das Bundesamt für Energie (BFE) ist insbesondere für folgende Aufgaben zustän
 - k. Es bewilligt untergeordnete Änderungen von bestehenden Anlagen und den durch das UVEK bewilligten Bau- und Umweltmassnahmen.
 - l. Es bewilligt den Testbetrieb von alternativen Geräten für die Nutzung der Wasserkraft.
 
+###### Art. 1a[^3] Zusätzlich einzureichende Pläne bei Konzessions- und Plangenehmigungsverfahren des Bundes
+
+Bei Wasserkraftvorhaben ausserhalb der Bauzonen, die dem Konzessions- und Plangenehmigungsverfahren des Bundes unterstehen, muss das Konzessions- oder Plangenehmigungsgesuch insbesondere Pläne enthalten, aus denen die Abgrenzung allfälliger neuer oder beseitigter Gebäude gemäss Artikel 25*a* Absatz 1 der Raumplanungsverordnung vom 28. Juni 2000[^4] und allfälliger neuer oder beseitigter Versiegelungen gemäss Artikel 25*a*Absatz 2 der Raumplanungsverordnung ersichtlich ist.
+
 ###### Art. 2 Behandlungsfristen bei Konzessionsverfahren des Bundes
 
-<sup>1</sup> Das BFE[^3] überprüft die Gesuchsunterlagen innert Monatsfrist auf ihre Vollständigkeit und lässt sie nötigenfalls ergänzen.
+<sup>1</sup> Das BFE[^5] überprüft die Gesuchsunterlagen innert Monatsfrist auf ihre Vollständigkeit und lässt sie nötigenfalls ergänzen.
 
 <sup>2</sup> Sind die Gesuchsunterlagen vollständig, so legt sie das BFE innert Monatsfrist öffentlich auf. Einsprachen sind innert sechs Monaten nach Ablauf der Einsprachefrist in Einspracheverhandlungen zu erörtern.
 
-<sup>3</sup> Das UVEK[^4] entscheidet innert vier Monaten nach Abschluss des Instruktionsverfahrens über das Wasserkraftvorhaben.
+<sup>3</sup> Das UVEK[^6] entscheidet innert vier Monaten nach Abschluss des Instruktionsverfahrens über das Wasserkraftvorhaben.
 
 <sup>4</sup> Diese Fristen können vom BFE verlängert werden, wenn dies zur Koordination mit dem Verfahren eines beteiligten Nachbarstaates oder aus anderen wichtigen Gründen nötig ist.
 
@@ -65,18 +69,35 @@ Das Bundesamt für Energie (BFE) ist insbesondere für folgende Aufgaben zustän
 
 <sup>1</sup> Die Kantone können bestimmen, dass die Baupläne von Wasserkraftwerken mit einer Leistung unter 300 kW nicht öffentlich bekannt gemacht werden müssen (Art. 21 Abs. 2 WRG), wenn die im Konzessionsverfahren aufgelegten Pläne unverändert ausgeführt werden.
 
-<sup>2</sup> Sie können für den Bau von Wasserkraftwerken mit einer Leistung unter 300 kW das kantonale Enteignungsrecht für anwendbar erklären; vorbehalten bleiben die Artikel 10 und 18 des Bundesgesetzes vom 20. Juni 1930[^5] über die Enteignung.[^6]
+<sup>2</sup> Sie können für den Bau von Wasserkraftwerken mit einer Leistung unter 300 kW das kantonale Enteignungsrecht für anwendbar erklären; vorbehalten bleiben die Artikel 10 und 18 des Bundesgesetzes vom 20. Juni 1930[^7] über die Enteignung.[^8]
+
+###### Art. 3a[^9] Meldepflichten bei Konzessions- und Plangenehmigungsverfahren des Bundes
+
+<sup>1</sup> Bei Wasserkraftvorhaben, die dem Konzessions- und Plangenehmigungsverfahren des Bundes unterstehen, informiert das UVEK das Bundesamt für Landestopografie (swisstopo) über den Abschluss eines Konzessionsverfahrens durch Zustellung der Konzessionsurkunde und der vom swisstopo benötigten Pläne. Bei untergeordneten Änderungen von bestehenden Anlagen und bei den durch das UVEK bewilligten Bau- und Umweltmassnahmen obliegt diese Meldepflicht dem BFE.
+
+<sup>2</sup>
+
+Bei Bauten und Anlagen, die eine Nachführung der amtlichen Vermessung oder der Landesvermessung notwendig machen, informiert der Konzessionär das swisstopo unter Beilage der vom swisstopo benötigten Pläne jeweils innert 20 Tagen über:
+
+- a. den Baubeginn; und
+- b. die Bauvollendung.
+
+<sup>3</sup> Liegt ein Vorhaben ganz oder teilweise ausserhalb der Bauzonen, lässt der Konzessionär gleichzeitig zur Information des swisstopo über die Bauvollendung die rechtskräftigen Pläne nach Artikel 1*a* in Form von Geodaten der kantonalen Behörde zukommen, die nach Artikel 25 Absatz 2 des Raumplanungsgesetzes vom 22. Juni 1979[^10] zuständig ist.
 
 ###### Art. 4 Schlussbestimmungen
 
-<sup>1</sup> Die Verordnung vom 26. Dezember 1917[^7] betreffend die beschränkte Anwendung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte auf kleinere Wasserwerke wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 26. Dezember 1917[^11] betreffend die beschränkte Anwendung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte auf kleinere Wasserwerke wird aufgehoben.
 
 <sup>2</sup> Diese Verordnung tritt am 1. März 2000 in Kraft.
 
 [^1]: SR 721.80
 [^2]: Fassung gemäss Ziff. I der V vom 13. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3103).
-[^3]: Ausdruck gemäss Ziff. I der V vom 13. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3103). Die Änd. wurde im ganzen Erlass berücksichtigt.
-[^4]: Ausdruck gemäss Ziff. I der V vom 13. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3103). Die Änd. wurde im ganzen Erlass berücksichtigt.
-[^5]: SR 711
-[^6]: Fassung gemäss Ziff. I der V vom 13. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3103).
-[^7]: [BS 4 747; AS 1996 2243 Ziff. I 62]
+[^3]: Eingefügt durch Anhang Ziff. 4 der V vom 15. Okt. 2025, in Kraft seit 1. Juli 2026 (AS 2025 659).
+[^4]: SR 700.1
+[^5]: Ausdruck gemäss Ziff. I der V vom 13. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3103). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^6]: Ausdruck gemäss Ziff. I der V vom 13. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3103). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^7]: SR 711
+[^8]: Fassung gemäss Ziff. I der V vom 13. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3103).
+[^9]: Eingefügt durch Anhang Ziff. 4 der V vom 15. Okt. 2025, in Kraft seit 1. Juli 2026 (AS 2025 659).
+[^10]: SR 700
+[^11]: [BS 4 747; AS 1996 2243 Ziff. I 62]
