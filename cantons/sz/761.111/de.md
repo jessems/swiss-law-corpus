@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.111"
 title: "Jagd- und Wildschutzverordnung"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/241455/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17125"
 format: "pdf-layout"
 ---
@@ -126,16 +126,17 @@ Das Umweltdepartement ist das zuständige Departement im Sinne von § 4 JWG.
 
 <sup>3</sup> Die Jagdprüfungskommission bestimmt die Art und Erfüllung der Pflichtleistungen.
 
-###### § 9 Jagdprüfung – a) Eintrittsprüfung
+###### § 9[^4] Jagdprüfung – a) Eintrittsprüfung
 
-<sup>1</sup> An der Eintrittsprüfung werden die Grundkenntnisse über die Jagd sowie über die Waffenhandhabung und Sicherheit geprüft. Die Eintrittsprüfung setzt sich zusammen aus:
+<sup>1</sup> An der Eintrittsprüfung werden die Grundvoraussetzungen über den Jagdlehrgang sowie Grundkenntnisse über die Jagd, Waffenhandhabung und Sicherheit geprüft.
 
-- a) den Grundvoraussetzungen für den Jagdlehrgang;
-- b) den Grundkenntnissen über die Jagd sowie über die Waffenhandhabung und Sicherheit.
+<sup>2</sup> Die Jagdprüfungskommission:
 
-<sup>2</sup> Die Prüfung wird mit erfüllt oder nicht erfüllt bewertet.
+- a) erstellt die Eintrittsprüfung;
+- b) legt die Kriterien für das Bestehen der Eintrittsprüfung fest;
+- c) bestimmt die Anzahl Teilnehmer, welche zugelassen werden.
 
-<sup>3</sup> Wer die Eintrittsprüfung nicht besteht, wird vom betreffenden Jagdlehrgang und den weiteren Prüfungen ausgeschlossen.
+<sup>3</sup> Die Prüfung wird mit erfüllt oder nicht erfüllt bewertet. Wer die Eintrittsprüfung nicht besteht, wird vom betreffenden Jagdlehrgang und den weiteren Prüfungen ausgeschlossen.
 
 ###### § 10 b) Schiessprüfung
 
@@ -148,7 +149,7 @@ Das Umweltdepartement ist das zuständige Departement im Sinne von § 4 JWG.
 
 <sup>3</sup> Das Prüfungsprogramm sowie die Anforderungen werden mit den Ausschreibungsunterlagen veröffentlicht.
 
-###### § 11[^4] c) Theorieprüfung – aa) Inhalt
+###### § 11[^5] c) Theorieprüfung – aa) Inhalt
 
 <sup>1</sup> Die Theorieprüfung setzt sich aus folgenden Fächern zusammen:
 
@@ -160,9 +161,9 @@ Das Umweltdepartement ist das zuständige Departement im Sinne von § 4 JWG.
 
 <sup>2</sup> Jedes Fach wird jeweils schriftlich und mündlich geprüft.
 
-###### § 12 bb) Bewertung
+###### § 12[^6] bb) Bewertung
 
-<sup>1</sup> Die Bewertung der schriftlichen und mündlichen Prüfungen erfolgt jeweils mit den Noten 1 (schlechteste) bis 6 (beste). Halbe Noten sind erlaubt.
+<sup>1</sup> Die Bewertung der schriftlichen und mündlichen Prüfungen erfolgt jeweils mit den Noten 1 (schlechteste) bis 6 (beste). Halbe Noten sind erlaubt. Die Jagdprüfungskommission legt den Notenschlüssel fest.
 
 <sup>2</sup> Die Note eines Fachs setzt sich aus der schriftlichen und der mündlichen Teilnote zusammen.
 
@@ -181,16 +182,19 @@ Das Umweltdepartement ist das zuständige Departement im Sinne von § 4 JWG.
 
 Der Nachweis über die bestandene Jagdprüfung wird durch den Jagdprüfungsausweis erbracht.
 
-###### § 15 Ausbildungsgebühren – a) Ansätze
+###### § 15[^7] Ausbildungsgebühren – a) Ansätze
 
 <sup>1</sup> Die Gebühren betragen für:
 
-| a) den Jagdlehrgang | Fr. 600.-- |
+| a) die Eintrittsprüfung | Fr. 200.-- |
 |---|---|
-| b) die Eintrittsprüfung | Fr. 200.-- |
-| c) die Schiessprüfung | Fr. 200.-- |
-| d) die Theorieprüfung | Fr. 300.-- |
-| e) eine allfällige Nachprüfung | Fr. 200.-- |
+| b) den Jagdlehrgang Prüfung Waffenhandhabung und Sicherheit | Fr. 200.-- |
+| c) die Prüfung Waffenhandhabung und Sicherheit | Fr. 200.-- |
+| d) den Jagdlehrgang Schiessprüfung | Fr. 200.-- |
+| e) die Schiessprüfung | Fr. 200.-- |
+| f) den Jagdlehrgang Theoriekurse | Fr. 400.-- |
+| g) die Theorieprüfung | Fr. 300.-- |
+| h) eine allfällige Nachprüfung | Fr. 300.-- |
 
 <sup>2</sup> Die Gebühren müssen jeweils vor Lehrgangs- oder Prüfungsantritt beglichen sein.
 
@@ -206,11 +210,11 @@ Gegen die Verfügungen der Jagdprüfungskommission kann nach Massgabe des Verwal
 
 ## B. Jagdpatent
 
-###### § 18[^5] Gesuch
+###### § 18[^8] Gesuch
 
 <sup>1</sup> Das Gesuch für das Jagdpatent ist, unabhängig von der Patentkategorie, auf dem amtlichen Formular bis am 1. Juli bei der Patentausgabestelle einzureichen.
 
-<sup>2</sup> Bei später eingereichten Gesuchen oder bei Änderungen wird eine zusätzliche Gebühr gemäss der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975 (GebO)[^6] erhoben.
+<sup>2</sup> Bei später eingereichten Gesuchen oder bei Änderungen wird eine zusätzliche Gebühr gemäss der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975 (GebO)[^9] erhoben.
 
 ###### § 19 Patentinhalt
 
@@ -273,9 +277,9 @@ Gegen die Verfügungen der Jagdprüfungskommission kann nach Massgabe des Verwal
 
 <sup>1</sup> Als Gefährdung Dritter oder von Sachwerten bei der Ausübung der Jagd gemäss § 26 Abs. 1 Bst. b JWG gelten insbesondere:
 
-- a) der Einsatz einer Waffe bei Angetrunkenheit oder unter Drogeneinfluss im Sinne der Bestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 1958[^7];
+- a) der Einsatz einer Waffe bei Angetrunkenheit oder unter Drogeneinfluss im Sinne der Bestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 1958[^10];
 - b) die Missachtung von Sicherheitsvorschriften bei der Handhabung und beim Einsatz von Waffen;
-- c) Widerhandlungen gemäss den Strafbestimmungen des Waffengesetzes vom 20. Juni 1997[^8];
+- c) Widerhandlungen gemäss den Strafbestimmungen des Waffengesetzes vom 20. Juni 1997[^11];
 - d) die Missachtung von jagdpolizeilichen Anordnungen oder Anweisungen der Nachsucheführer bei Nachsuchen.
 
 <sup>2</sup> Insbesondere bei Verdacht auf Angetrunkenheit oder Drogeneinfluss zieht die Wildhut zur Klärung des Sachverhalts die Polizei bei.
@@ -284,15 +288,13 @@ Gegen die Verfügungen der Jagdprüfungskommission kann nach Massgabe des Verwal
 
 Über Kontrollschüsse während der Jagd ist die Wildhut vorgängig zu informieren.
 
-###### § 26 Jagdgruppen
+###### § 26[^12] Jagdgruppen
 
 <sup>1</sup> Bei der Gruppenjagd (Drückjagd) darf eine Gruppe aus höchstens zehn Personen bestehen, wovon maximal acht Personen über ein Jagdpatent verfügen.
 
-<sup>2</sup> Gegen die mit Jägern besetzten Wechsel und Stände darf nur im ruhigen Pirschgang und höchstens von drei Personen, wovon mindestens eine über ein Jagdpatent verfügt, gedrückt werden.
+<sup>2</sup> Begleitpersonen ohne Jagd- oder Treiberberechtigung dürfen nur auf die mit Jägern besetzten Stände mitgenommen werden.
 
-<sup>3</sup> Begleitpersonen ohne Jagd- oder Treiberberechtigung dürfen nur auf die mit Jägern besetzten Stände mitgenommen werden.
-
-###### § 27[^9] Treiberberechtigung
+###### § 27[^13] Treiberberechtigung
 
 <sup>1</sup> Die Treiberbewilligung berechtigt Personen nach vollendetem 14. Altersjahr, sich ohne anerkannte Jagdprüfung während der laufenden Jagdsaison als Gehilfe unter der Aufsicht des Patentinhabers an der Jagd zu beteiligen.
 
@@ -300,7 +302,7 @@ Gegen die Verfügungen der Jagdprüfungskommission kann nach Massgabe des Verwal
 
 <sup>3</sup> Die Treiberberechtigung ist während der Jagd durch den Patentinhaber und den Treiber mitzuführen.
 
-###### § 27a[^10] Örtliche Beschränkungen der Jagd
+###### § 27a[^14] Örtliche Beschränkungen der Jagd
 
 <sup>1</sup> Die Jagd ist in den in den Jagdvorschriften bezeichneten Gebieten und den Zugangsbereichen von Bauwerken für Wildtierquerungen verboten.
 
@@ -313,29 +315,33 @@ Gegen die Verfügungen der Jagdprüfungskommission kann nach Massgabe des Verwal
 
 ## D. Jagdhunde
 
-###### § 28 Fachgruppe Jagdhundewesen – a) Organisation
+###### § 28[^15] Zuständigkeiten – a) Aufgaben des Amtes
+
+Das Amt ist zuständig für:
+
+- a) die Organisation und Sicherstellung des Schweisshundepikettdienstes;
+- b) das Erstellen des jährlichen Budgets und die Berichterstattung über die Nachsucheeinsätze;
+- c) das Versicherungs- und Entschädigungswesen für den Einsatz der Nachsuchehunde;
+- d) die Zusammenarbeit mit der Polizei im Jagdhunde- Nachsuchhundewesen.
+
+###### § 29[^16] b) Organisation und Aufgaben der Fachgruppe Jagdhundewesen
 
 <sup>1</sup> Das Amt setzt für das Jagdhundewesen eine Fachgruppe ein, welcher angehören:
 
 - a) ein Amtsvertreter als Vorsitzender;
-- b) ein weiterer Vertreter der Wildhut;
+- b) ein Vertreter der Wildhut;
 - c) zwei Vertreter des Schwyzer Kantonalen Patentjägerverbands (SKPJV).
 
-<sup>2</sup> Die Fachgruppe kann bei Bedarf externe Fachleute beiziehen.
+<sup>2</sup> Die Fachgruppe kann bei Bedarf externe Fachpersonen beiziehen.
 
-###### § 29[^11] b) Aufgaben
+<sup>3</sup> Die Fachgruppe Jagdhundewesen ist zuständig für:
 
-Die Fachgruppe Jagdhundewesen ist zuständig für:
-
-- a) die Beratung des Amtes im Bereich der Ausbildung und des Einsatzes der Jagdhunde im Jagdbetrieb, insbesondere im Nachsuche- und Apportierwesen, der Bodenjagd sowie beim Einsatz von spur- und fährtenlauten Hunden.
-- b) den Erlass eines Reglements für die Nachsucheorganisation des Kantons Schwyz sowie die Organisation und Sicherstellung des Schweisshundepikettdienstes;
+- a) die Beratung des Amtes im Bereich der Ausbildung und des Einsatzes der Jagdhunde im Jagdbetrieb, insbesondere im Nachsuche- und Apportierwesen, der Bodenjagd sowie beim Einsatz von spur- und fährtenlauten Hunden;
+- b) den Erlass eines Reglements für die Nachsucheorganisation des Kantons;
 - c) den Erlass von Vorschriften für Jagdhundeprüfungen, sofern keine genehmigten Prüfungen der Arbeitsgemeinschaft für das Jagdhundewesen (AGJ) oder der technischen Kommission Jagdhunde (TKJ) angeboten werden;
 - d) die Vorbereitung und Durchführung von Jagdhundeprüfungen unter dem Patronat eines Mitglieds der AGJ oder TKJ;
 - e) weitere Aktivitäten in Zusammenhang mit dem Jagdhundewesen;
-- f) die Anerkennung von Jagdhundeprüfungen;
-- g) das Erstellen des jährlichen Budgets und die Berichterstattung über die Nachsucheeinsätze zuhanden des Amtes;
-- h) das Versicherungs- und Entschädigungswesen für den Einsatz der Nachsuchehunde;
-- i) die Zusammenarbeit mit der Polizei und anderen Organisationen.
+- f) die Anerkennung von Jagdhundeprüfungen.
 
 ###### § 30 c) Finanzierung
 
@@ -350,7 +356,7 @@ Die Fachgruppe Jagdhundewesen ist zuständig für:
 
 <sup>3</sup> Der Departementsvorsteher entscheidet im Rahmen der jährlichen Jagdvorschriften über die Beiträge für die Tätigkeiten der Fachgruppe Jagdhundewesen und des Schweisshundepikettdienstes.
 
-###### § 31[^12] Jagdhunde – a) Allgemeines
+###### § 31[^17] Jagdhunde – a) Allgemeines
 
 <sup>1</sup> Als Jagdhunde gelten Hunde, die eine von der FCI anerkannte Abstammungsurkunde vorweisen können und den folgenden FCI Gruppen zugeteilt werden können:
 
@@ -364,7 +370,7 @@ Die Fachgruppe Jagdhundewesen ist zuständig für:
 
 <sup>3</sup> In Zweifelsfällen kann das Amt vom Hundehalter Nachweise oder Informationen über die Herkunft und Abstammung des Hundes einfordern.
 
-###### § 31a[^13] b) Nicht zugelassene Hunde
+###### § 31a[^18] b) Nicht zugelassene Hunde
 
 <sup>1</sup> Für die Jagd nicht zugelassen sind Mischlinge aus jagdlich ungeeigneten Kreuzungen. Die Fachgruppe Jagdhundewesen entscheidet im Zweifelsfall über die Zulassung bestimmter geeigneter Kreuzungen.
 
@@ -377,7 +383,7 @@ Die Fachgruppe Jagdhundewesen ist zuständig für:
 
 <sup>4</sup> Auf der Schneehasenjagd dürfen nur Hunde der Jagdhunderasse der FCI Gruppe 6 eingesetzt werden, die über eine anerkannte Hasenprüfung verfügen.
 
-###### § 32[^14] c) Einsatz und Mitführen von Jagdhunden
+###### § 32[^19] c) Einsatz und Mitführen von Jagdhunden
 
 Für den Einsatz und das Mitführen von Jagdhunden gelten folgende Bedingungen:
 
@@ -385,15 +391,15 @@ Für den Einsatz und das Mitführen von Jagdhunden gelten folgende Bedingungen:
 - b) Jagdhunde dürfen ausschliesslich zu Jagdzwecken durch Jagdberechtigte, Jagdlehrgänger oder Personen mit einer Treiberberechtigung geschnallt werden;
 - c) Jagdhunde müssen im jagdlichen Einsatz mit signalfarbenen Halsungen oder Westen ausgerüstet und gekennzeichnet werden, die mit dem Namen des Hundes und der Telefonnummer des Hundehalters zu versehen sind.
 
-###### § 33[^15] d) Ausbildung
+###### § 33[^20] d) Ausbildung
 
-<sup>1</sup> Jeder Jagdhund muss bis zu seinem dritten Lebensjahr eine Ablege- und Gehorsamsprüfung absolvieren.
+<sup>1</sup> Jeder Jagdhund muss bis zu seinem dritten Lebensjahr eine Ablege- und Gehorsamsprüfung absolvieren. Wird er erst nach seinem dritten Lebensjahr für die Jagd eingesetzt, muss er vor der Patenteingabe die entsprechende Prüfung absolviert haben.
 
-<sup>2</sup> Das Anlernen von Junghunden im Alter von unter 24 Monaten ist vom 15. Juli bis 15. August an insgesamt fünf Übungstagen in den offenen Jagdgebieten mit Bewilligung des örtlich zuständigen Wildhüters erlaubt.
+<sup>2</sup> Das Anlernen von Junghunden bis zu einem Alter von 24 Monaten ist vom 15. Juli bis 15. August an insgesamt fünf Übungstagen in den offenen Jagdgebieten mit Bewilligung des örtlich zuständigen Wildhüters erlaubt. Er kann für ältere Hunde eine Ausnahmebewilligung erteilen.
 
-<sup>3</sup> Junghunde ohne Prüfung bis zu einem Alter von 24 Monaten dürfen zu Ausbildungszwecken in Begleitung eines zugelassenen Jagdhundes zum Apportieren oder Nachsuchen von beschossenen und verletzten Wildtieren eingesetzt werden.
+<sup>3</sup> Zu Ausbildungszwecken dürfen Hunde nach Abs. 2 in Begleitung eines zugelassenen Jagdhundes zum Apportieren von beschossenen und verletzten Wildtieren eingesetzt werden. Für Nachsuchen muss vorgängig eine Bewilligung der Wildhut eingeholt werden und der Hundeführer muss Mitglied der Nachsucheorganisation sein.
 
-###### § 33a[^16] e) Bewilligungen
+###### § 33a[^21] e) Bewilligungen
 
 <sup>1</sup> Das Amt erteilt Organisationen die Bewilligung für die Durchführung von Jagdhundeübungen und -prüfungen.
 
@@ -401,7 +407,7 @@ Für den Einsatz und das Mitführen von Jagdhunden gelten folgende Bedingungen:
 
 ## E. Nachsuche
 
-###### § 34[^17] Organisation
+###### § 34[^22] Organisation
 
 <sup>1</sup> Nachsuchen sind mit den Nachsuchegespannen des Schweisshundepikettdienstes durchzuführen.
 
@@ -409,14 +415,14 @@ Für den Einsatz und das Mitführen von Jagdhunden gelten folgende Bedingungen:
 
 <sup>3</sup> Nachsucheführer des Schweisshundepikettdienstes dürfen für den Nachsucheeinsatz ein Motorfahrzeug verwenden, Strassen mit Fahrverboten befahren und das Fahrzeug im Jagdgebiet parkieren.
 
-###### § 34a[^18] Anforderungen an Hunde des Schweisshundepikettdienstes
+###### § 34a[^23] Anforderungen an Hunde des Schweisshundepikettdienstes
 
 Hunde im Schweisshundepikettdienst müssen folgende Kriterien erfüllen:
 
 - a) Eintrag im Schweizerischen Hundestammbuch und Besitz der offiziellen Papiere der FCI;
 - b) weitere im Reglement der Nachsucheorganisation festgehaltene Kriterien.
 
-###### § 35[^19] Einsatz
+###### § 35[^24] Einsatz
 
 <sup>1</sup> Auf beschossene Wildtiere ist unter Leitung des Nachsucheführers eine zeit- und fachgerechte Nachsuche durchzuführen.
 
@@ -430,11 +436,11 @@ Hunde im Schweisshundepikettdienst müssen folgende Kriterien erfüllen:
 
 <sup>2</sup> Es ist zulässig, offensichtlich verletzte oder kranke Wildtiere, welche spitz zustehen oder wegflüchten, zu erlegen.
 
-###### § 37[^20] Aus- und Weiterbildung
+###### § 37[^25] Aus- und Weiterbildung
 
-<sup>1</sup> Die Fachgruppe Jagdhundewesen organisiert einen Grundkurs und mindestens fünf jährliche Übungs- oder Weiterbildungsangebote für die Nachsucheführer.
+<sup>1</sup> Das Amt organisiert einen Grundkurs und mindestens fünf jährliche Übungs- oder Weiterbildungsangebote für die Nachsucheführer.
 
-<sup>2</sup> Die Nachsucheorganisation kann in ihrem Reglement weitere Pflichtkurse vorschreiben.
+<sup>2</sup> Es kann Dritte mit der Aus- und Weiterbildung beauftragen.
 
 ## F. Selbsthilfemassnahmen
 
@@ -450,13 +456,13 @@ Hunde im Schweisshundepikettdienst müssen folgende Kriterien erfüllen:
 
 <sup>1</sup> Muttertiere sind während der Brut- und Aufzuchtzeit geschützt.
 
-<sup>2</sup> Es gelten die publizierten eidgenössischen Schonzeiten gemäss Art. 5 des Bundesgesetzes über die Jagd und den Schutz der wildlebenden Säugetiere und Vögel vom 20. Juni 1986 (Jagdgesetz, JSG)[^21].
+<sup>2</sup> Es gelten die publizierten eidgenössischen Schonzeiten gemäss Art. 5 des Bundesgesetzes über die Jagd und den Schutz der wildlebenden Säugetiere und Vögel vom 20. Juni 1986 (Jagdgesetz, JSG)[^26].
 
 <sup>3</sup> Für den Abschuss dürfen nur zulässige Jagdwaffen und Munitionsarten verwendet werden. Ausnahmen können von der Wildhut in Absprache mit dem Amt bewilligt werden.
 
 # III. Wildlebensräume, Wildschutz und Hege
 
-###### § 40[^22] Schutz der Lebensräume
+###### § 40[^27] Schutz der Lebensräume
 
 <sup>1</sup> Störungen durch touristische, sportliche und weitere Freizeitaktivitäten in den Lebensräumen der wildlebenden Säugetiere und Vögel sind soweit möglich zu vermeiden.
 
@@ -467,15 +473,15 @@ Hunde im Schweisshundepikettdienst müssen folgende Kriterien erfüllen:
 
 <sup>3</sup> Um die Auswirkungen von raumwirksamen Tätigkeiten auf den Lebensraum der wildlebenden Säugetiere und Vögel zu beurteilen, kann das Amt vom Gesuchsteller ein wildökologisches Gutachten verlangen.
 
-###### § 41[^23]
+###### § 41[^28]
 
-###### § 42 Hege – a) Zweck
+###### § 42[^29] Hege – a) Zweck
 
 <sup>1</sup> Die Hege dient der Erhaltung, der Pflege und dem Schutz des einheimischen Wildtierbestands und dessen natürlichen Lebensraumes sowie der Begrenzung der Schäden an Wald und landwirtschaftlichen Kulturen.
 
 <sup>2</sup> Die Hege unterstützt die Wildschadensverhütungsmassnahmen.
 
-<sup>3</sup> Die Jäger sind verpflichtet, die Wildtiere zu hegen und die Erhaltung und Vielfalt der Lebensräume zu unterstützen.
+<sup>3</sup> Die Jäger sind verpflichtet, das Wild zu hegen und die Erhaltung und Vielfalt der Lebensräume zu unterstützen. Das Departement kann eine Anzahl Hegestunden festlegen, die jährlich geleistet werden müssen.
 
 ###### § 43 b) Organisation
 
@@ -563,7 +569,7 @@ Als Hegemassnahmen gelten insbesondere:
 
 ## B. Wildschadenverhütung
 
-###### § 49[^24] Grundsatz
+###### § 49[^30] Grundsatz
 
 <sup>1</sup> Die zuständigen kantonalen und kommunalen Behörden treffen im Rahmen ihrer Zuständigkeiten die nötigen Massnahmen:
 
@@ -578,13 +584,21 @@ Als Hegemassnahmen gelten insbesondere:
 - a) die Kosten der betreffenden Massnahmen signifikant kleiner sind als die dadurch bewirkte Verringerung des möglichen Schadens oder
 - b) Beiträge von Dritten an Projekte oder Verhütungsmassnahmen geleistet werden.
 
-###### § 50 Beratung und Unterstützung
+###### § 50[^31] Wildschadenverhütung – a) Beratung und Massnahmen
 
 <sup>1</sup> Das Amt berät die Land- und Waldwirtschaft über Massnahmen zur Verhütung von Wildschäden und kann bei Bedarf Sachverständige der zuständigen Ämter oder externe Fachleute beiziehen.
 
 <sup>2</sup> Die Wildhut kann Schutzmittel an Waldbewirtschafter und Landwirte kostenlos abgeben.
 
 <sup>3</sup> Das Amt kann nach Rücksprache mit dem Wildschadenausschuss und im Rahmen der verfügbaren Mittel weitere Beiträge an Verhütungsmassnahmen leisten.
+
+###### § 50a[^32] b) Einbezug Jagdberechtigte
+
+<sup>1</sup> Das Amt kann Jagdberechtigte einbeziehen: bei der Regulation von Wolfsrudeln; beim Abschuss von einzelnen schadstiftenden Grossraubtieren; bei weiteren Massnahmen im Umgang mit Grossraubtieren wie Fang oder Vergrämung.
+
+<sup>2</sup> Der Einbezug setzt voraus, dass der Jagdberechtigte: über ein gültiges Schwyzer Jagdpatent verfügt; eine einmalige Schulung bezüglich der Wildschadenverhütung durch Grossraubtiere besucht hat und sich zur Einhaltung der Anweisungen, namentlich bezüglich Regulationszeit und Abschussperimeter, verpflichtet.
+
+<sup>3</sup> Für den Beizug der Jagdberechtigten im Umgang mit Grossraubtieren wird keine Entschädigung ausgerichtet. Der Einsatz gilt als Hegemassnahme im Sinne von § 42 Abs. 3.
 
 ###### § 51 Wildschadenverhütung im Wald – a) Grundsatz
 
@@ -598,7 +612,7 @@ Als Hegemassnahmen gelten insbesondere:
 - b) das Bestockungsziel erreicht werden kann;
 - c) regional auf mindestens 75% der Waldfläche die natürliche Verjüngung und der Aufwuchs mit standortgemässen Baumarten gewährleistet ist und das Bestockungsziel erreicht werden kann.
 
-###### § 52[^25] b) Massnahmen
+###### § 52[^33] b) Massnahmen
 
 <sup>1</sup> Um den Einfluss der Wildtiere auf die Waldentwicklung beurteilen zu können, haben die Waldbesitzer auf Anordnung des Amtes für Wald und Natur (AWN) Kontrollzäune im Wildschadenperimeter zu erstellen. Dabei berücksichtigen sie die mögliche natürliche Verjüngung innerhalb der Kontrollzäune.
 
@@ -606,7 +620,7 @@ Als Hegemassnahmen gelten insbesondere:
 
 <sup>3</sup> Die Schutzeinrichtungen sind zu beseitigen, wenn der Jungwald nicht mehr gefährdet ist oder wenn sie mangels Unterhalt ihren Zweck nicht mehr erfüllen.
 
-###### § 53[^26] c) Beiträge
+###### § 53[^34] c) Beiträge
 
 <sup>1</sup> Wildschadenverhütungsbeiträge werden an Massnahmen, die dem Schutz der natürlichen und künstlichen Verjüngung von standortgerechten Baumarten dienen, ausgerichtet, wenn keine oder nur beschränkte Beiträge von Dritten fliessen.
 
@@ -614,11 +628,11 @@ Als Hegemassnahmen gelten insbesondere:
 
 <sup>3</sup> Für Verhütungsmassnahmen, die das AWN anordnet und die im Rahmen von forstlich subventionierten Projekten zur Ausführung gelangen, werden keine Beiträge ausgerichtet.
 
-###### § 54[^27] Wildschadenverhütung in der Landwirtschaft – a) Grundsatz
+###### § 54[^35] Wildschadenverhütung in der Landwirtschaft – a) Grundsatz
 
 Die Bewirtschafter erstellen nach den Vorgaben des zuständigen Amtes und des Amtes für Landwirtschaft die notwendigen und zumutbaren Wildschadenverhütungsmassnahmen.
 
-###### § 55[^28] b) Beiträge
+###### § 55[^36] b) Beiträge
 
 <sup>1</sup> Beiträge an Verhütungsmassnahmen können ausgerichtet werden für:
 
@@ -641,21 +655,21 @@ Die Bewirtschafter erstellen nach den Vorgaben des zuständigen Amtes und des Am
 - f) Umzäunungen von Vorweiden, Weiden oder Alpweiden;
 - g) anderweitige Vorkehrungen, wenn der Abstand zwischen dem Waldrand und dem schützenswerten Objekt fünf Meter unterschreitet.
 
-###### § 55a[^29] Verhütung von Schäden durch Grossraubtiere
+###### § 55a[^37] Verhütung von Schäden durch Grossraubtiere
 
-<sup>1</sup> Das Amt für Landwirtschaft (AfL) berät die Landwirtschaft über Massnahmen zur Verhütung von Schäden durch Grossraubtiere gemäss den Vorgaben der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 29. Februar 1988 (Jagdverordnung, JSV)[^30].
+<sup>1</sup> Das Amt für Landwirtschaft (AfL) berät die Landwirtschaft über Massnahmen zur Verhütung von Schäden durch Grossraubtiere gemäss den Vorgaben der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 29. Februar 1988 (Jagdverordnung, JSV)[^38].
 
 <sup>2</sup> Es bestimmt die erforderlichen Massnahmen zum Herden- und Bienenschutz und kann dafür im Rahmen der verfügbaren Mittel Entschädigungen gemäss § 58 JWG leisten.
 
 ## C. Ermittlung von Wildschäden
 
-###### § 56[^31] Wildschaden
+###### § 56[^39] Wildschaden
 
 <sup>1</sup> Als Wildschaden gilt derjenige Schaden, den die im Bundesrecht bezeichneten Tierarten an Wald, landwirtschaftlichen Kulturen und Nutztieren verursachen und dadurch dem Bewirtschafter ein Nutzungsausfall entsteht.
 
 <sup>2</sup> Bagatellschäden sind Schäden unter einem Betrag von Fr. 150.-- und werden nicht entschädigt.
 
-<sup>3</sup> Für Grossraubwild und geschützte Arten gelten die Regelungen gemäss der Jagdverordnung.
+<sup>3</sup> Für Grossraubwild und geschützte Arten, ausgenommen Graugänse und Höckerschwäne, gelten die Regelungen gemäss der Jagdverordnung.
 
 ###### § 57 Meldung des Schadens
 
@@ -665,19 +679,19 @@ Die Bewirtschafter erstellen nach den Vorgaben des zuständigen Amtes und des Am
 
 <sup>3</sup> Dem Entschädigungsgesuch sind alle Unterlagen beizulegen, die zum Nachweis und zur Abklärung des Schadens von Bedeutung sind.
 
-###### § 58 Schätzungsorgane
+###### § 58[^40] Schätzungsorgane
 
 <sup>1</sup> Zuständig für die Behandlung von Schadenmeldungen und Entschädigungsgesuchen sind:
 
 - a) bei Schäden im Wald der Revierförster und die Wildhut;
 - b) bei Schäden in der Landwirtschaft die Wildhut;
-- c) bei Schäden in der Landwirtschaft an Spezialkulturen die Wildhut zusammen mit einem Sachverständigen des Amtes für Landwirtschaft.
+- c) bei Schäden in der Landwirtschaft an Spezialkulturen sowie bei Schäden durch Graugänse und Höckerschwäne die Wildhut zusammen mit einem Sachverständigen des Amtes für Landwirtschaft.
 
 <sup>2</sup> Kann über die Entschädigung keine Einigung erzielt werden oder liegt der Schaden über Fr. 3000.--, übergibt die Wildhut den Schadenfall dem Wildschadenauschuss.
 
 <sup>3</sup> Der Wildschadenausschuss hat die Wildhut bei der Schätzung des Wildschadens beizuziehen. Er kann bei Bedarf weitere Sachverständige beiziehen.
 
-###### § 59[^32] Schätzung
+###### § 59[^41] Schätzung
 
 <sup>1</sup> Für die Schätzung sind folgende Grundlagen anzuwenden:
 
@@ -713,7 +727,7 @@ Die Bewirtschafter erstellen nach den Vorgaben des zuständigen Amtes und des Am
 
 ## D. Wildschadenentschädigung
 
-###### § 63[^33] Grundsätze
+###### § 63[^42] Grundsätze
 
 <sup>1</sup> Wildschadenentschädigungen werden nur für direkte Wildschäden ausgerichtet. Indirekte Kosten wie Umtriebe, Arbeitsaufwand und dergleichen werden in der Regel nicht vergütet.
 
@@ -731,10 +745,11 @@ Die Bewirtschafter erstellen nach den Vorgaben des zuständigen Amtes und des Am
 - a) die durch Unterlassung von zumutbaren oder angeordneten Schutzmassnahmen eingetreten sind;
 - b) die in Waldungen mit Weidgang, in Baumschulen sowie in Waldungen des Kantons, der Bezirke und Gemeinden verursacht wurden;
 - c) die durch Tiere, gegen welche Selbsthilfemassnahmen gemäss § 44 JWG ergriffen werden können, verursacht wurden;
-- d) die durch andere als in Art. 7 Abs. 1 JSG genannte geschützte Tiere verursacht wurden;
-- e) die auf nicht landwirtschaftlichen Nutzflächen, Weiden, Alpweiden, Streuriedern und Hecken entstanden sind;
-- f) die versichert werden können oder anderweitig vergütet werden;
-- g) wenn der zumutbare Herdenschutz nicht umgesetzt wurde.
+- d) die durch Tiere verursacht wurden, die nach dem JSG als geschützt gelten und zu keiner Entschädigung berechtigen, ausgenommen Höckerschwäne und Graugänse;
+- e) die durch andere als in Art. 7 Abs. 1 JSG genannte geschützte Tiere verursacht wurden;
+- f) die auf nicht landwirtschaftlichen Nutzflächen, Weiden, Alpweiden, Streuriedern und Hecken entstanden sind;
+- g) die versichert werden können oder anderweitig vergütet werden;
+- h) wenn der zumutbare Herdenschutz nicht umgesetzt wurde.
 
 ###### § 64 Wildschadenentschädigung im Wald
 
@@ -742,15 +757,15 @@ Die Bewirtschafter erstellen nach den Vorgaben des zuständigen Amtes und des Am
 
 <sup>2</sup> Durch jagdbare Wildtiere verursachter Verbiss-, Fege- und Schälschaden an Waldbeständen wird gemäss Pauschalisierungstabelle des AWN durch das Amt entschädigt.
 
-###### § 65[^34] Wildschadenentschädigung in der Landwirtschaft
+###### § 65[^43] Wildschadenentschädigung in der Landwirtschaft
 
-<sup>1</sup> Der durch jagdbare Wildtiere verursachte Frass-, Tritt-, Kot-, Fege- und Schlagschaden an Kulturen, Kulturland, Heuwiesen und Wiesen sowie Schäden an Nutztieren wird durch das Amt entschädigt.
+<sup>1</sup> Der durch jagdbare Wildtiere sowie durch Graugänse oder Höckerschwäne verursachte Frass-, Tritt-, Kot-, Fege- und Schlagschaden an Kulturen, Kulturland, Heuwiesen und Wiesen sowie Schäden an Nutztieren werden durch das zuständige Amt entschädigt.
 
 <sup>2</sup> Die Höhe der Entschädigung richtet sich nach den einschlägigen Wegleitungen gemäss § 59 Abs. 1.
 
 # VI. Schlussbestimmungen
 
-###### § 66[^35] Übergangsbestimmung
+###### § 66[^44] Übergangsbestimmung
 
 <sup>1</sup> Für Jagdhunde, welche nach dem 31. Dezember 2012 geboren wurden und für die Baujagd, das Apportieren von Wasserwild oder die Jagd auf Schwarzwild eingesetzt werden, muss eine Prüfung gemäss Art. 2 Abs. 2bis Bst b JSV vorgewiesen werden.
 
@@ -762,7 +777,7 @@ Die Bewirtschafter erstellen nach den Vorgaben des zuständigen Amtes und des Am
 
 ###### § 67 Änderung von Erlassen
 
-Die Vollzugsverordnung zum Kantonalen Waldgesetz vom 18. Dezember 2001[^36] wird wie folgt geändert:
+Die Vollzugsverordnung zum Kantonalen Waldgesetz vom 18. Dezember 2001[^45] wird wie folgt geändert:
 
 § 8 Abs. 2 Bst. e
 
@@ -772,51 +787,60 @@ Die Vollzugsverordnung zum Kantonalen Waldgesetz vom 18. Dezember 2001[^36] wird
 
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a) Reglement über die Jägerprüfung vom 10. Dezember 1991[^37];
-- b) Wildschadenreglement vom 12. März 1991[^38].
+- a) Reglement über die Jägerprüfung vom 10. Dezember 1991[^46];
+- b) Wildschadenreglement vom 12. März 1991[^47].
 
 ###### § 69 Publikation, Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Mai 2018 in Kraft[^39].
+<sup>2</sup> Sie tritt am 1. Mai 2018 in Kraft[^48].
 
-[^1]: GS 25-21 mit Änderungen vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7k), vom 10. November 2020 (GS 26-27), vom 28. November 2023 (GS 27-23) und vom 28. Mai 2024 (GS 27-36).
+[^1]: GS 25-21 mit Änderungen vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7k), vom 10. November 2020 (GS 26-27), vom 28. November 2023 (GS 27-23), vom 28. Mai 2024 (GS 27-36) und vom 9. Juni 2026 (GS 28-12).
 [^2]: Überschrift und Abs. 1 in der Fassung vom 10. November 2020.
 [^3]: Abs. 1 Bst. f in der Fassung vom und Bst. h neu eingefügt am 28. November 2023, bisherige Bst. f und g werden zu Bst. g und h.
-[^4]: Bst. b in der Fassung vom 28. November 2023.
-[^5]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 28. November 2023.
-[^6]: SRSZ 173.111.
-[^7]: SR 741.01.
-[^8]: SR 514.54.
-[^9]: Überschrift in der Fassung vom 28. November 2023; Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 28. Mai 2024.
-[^10]: Neu eingefügt am 28. November 2023; Abs. 2 Bst. b in der Fassung vom 28. Mai 2024.
-[^11]: Bst. b bis d in der Fassung vom und Bst. e aufgehoben am 28. November 2023, bisherige Bst. f bis j werden zu Bst. e bis i.
-[^12]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 28. November 2023.
-[^13]: Neu eingefügt am 28. November 2023.
-[^14]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 28. November 2023.
-[^15]: Überschrift, Abs. 1 bis 3 in der Fassung vom 28. November 2023.
-[^16]: Neu eingefügt am 28. November 2023.
-[^17]: Abs. 1 in der Fassung vom 28. November 2023.
+[^4]: Abs. 1 bis 3 in der Fassung vom 9. Juni 2026.
+[^5]: Bst. b in der Fassung vom 28. November 2023.
+[^6]: Abs. 1 in der Fassung vom 9. Juni 2026.
+[^7]: Abs. 1 in der Fassung vom 9. Juni 2026.
+[^8]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 28. November 2023.
+[^9]: SRSZ 173.111.
+[^10]: SR 741.01.
+[^11]: SR 514.54.
+[^12]: Abs. 2 in der Fassung vom und Abs. 3 aufgehoben am 9. Juni 2026, bisheriger Abs. 3 wird zu Abs. 2.
+[^13]: Überschrift in der Fassung vom 28. November 2023; Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 28. Mai 2024.
+[^14]: Neu eingefügt am 28. November 2023; Abs. 2 Bst. b in der Fassung vom 28. Mai 2024.
+[^15]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 9. Juni 2026.
+[^16]: Überschrift, Abs 1 bis 3 in der Fassung vom 9. Juni 2026.
+[^17]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 28. November 2023.
 [^18]: Neu eingefügt am 28. November 2023.
-[^19]: Abs. 1 in der Fassung vom 28. November 2023.
-[^20]: Abs. 2 in der Fassung vom 28. November 2023.
-[^21]: SR 922.0.
-[^22]: Abs. 3 neu eingefügt am 28. November 2023.
-[^23]: Aufgehoben am 28. November 2023.
-[^24]: Abs. 2 und 3 in der Fassung vom 28. November 2023.
-[^25]: Abs. 1 in der Fassung vom 28. November 2023.
-[^26]: Abs. 2 in der Fassung vom 28. November 2023.
-[^27]: Fassung vom 3. Juni 2020.
-[^28]: Abs. 1 Einleitungssatz und Abs. 3 Bst. c in der Fassung vom, Abs. 1 Bst. f neu eingefügt am 28. November 2023.
-[^29]: Neu eingefügt am 28. November 2023.
-[^30]: SR 922.01.
-[^31]: Abs. 3 in der Fassung vom 28. November 2023.
-[^32]: Abs. 1 in der Fassung vom 28. November 2023.
-[^33]: Abs. 3 Bst. g neu eingefügt am 28. November 2023.
+[^19]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 28. November 2023.
+[^20]: Überschrift in der Fassung vom 28. November 2023; Abs. 1 bis 3 in der Fassung vom 9. Juni 2026.
+[^21]: Neu eingefügt am 28. November 2023.
+[^22]: Abs. 1 in der Fassung vom 28. November 2023.
+[^23]: Neu eingefügt am 28. November 2023.
+[^24]: Abs. 1 in der Fassung vom 28. November 2023.
+[^25]: Abs. 1 und 2 in der Fassung vom 9. Juni 2026.
+[^26]: SR 922.0.
+[^27]: Abs. 3 neu eingefügt am 28. November 2023.
+[^28]: Aufgehoben am 28. November 2023.
+[^29]: Abs. 3 in der Fassung vom 9. Juni 2026.
+[^30]: Abs. 2 und 3 in der Fassung vom 28. November 2023.
+[^31]: Überschrift in der Fassung vom 9. Juni 2026.
+[^32]: Neu eingefügt am 9. Juni 2026.
+[^33]: Abs. 1 in der Fassung vom 28. November 2023.
 [^34]: Abs. 2 in der Fassung vom 28. November 2023.
-[^35]: Abs. 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 28. November 2023.
-[^36]: SRSZ 313.111.
-[^37]: GS 18-156.
-[^38]: GS 18-120.
-[^39]: Abl 2018 705; Änderungen vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 10. November 2020 am 1. Januar 2021 (Abl 2020 2850), vom 28. November 2023 am 1. Januar 2024 (Abl 2023 2839) und vom 28. Mai 2024 am 1. Juli 2024 (Abl 2024 1383) in Kraft getreten.
+[^35]: Fassung vom 3. Juni 2020.
+[^36]: Abs. 1 Einleitungssatz und Abs. 3 Bst. c in der Fassung vom, Abs. 1 Bst. f neu eingefügt am 28. November 2023.
+[^37]: Neu eingefügt am 28. November 2023.
+[^38]: SR 922.01.
+[^39]: Abs. 3 in der Fassung vom 9. Juni 2026.
+[^40]: Abs. 1 Bst. c in der Fassung vom 9. Juni 2026.
+[^41]: Abs. 1 in der Fassung vom 28. November 2023.
+[^42]: Abs. 3 Bst. g neu eingefügt am 28. November 2023; Abs. 3 Bst. d bis g in der Fassung vom und Bst. h neu eingefügt am 9. Juni 2026, bisherige Bst. d bis g werden zu Bst. e bis h.
+[^43]: Abs. 2 in der Fassung vom 28. November 2023; Abs. 1 in der Fassung vom 9. Juni 2026.
+[^44]: Abs. 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 28. November 2023.
+[^45]: SRSZ 313.111.
+[^46]: GS 18-156.
+[^47]: GS 18-120.
+[^48]: Abl 2018 705; Änderungen vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 10. November 2020 am 1. Januar 2021 (Abl 2020 2850), vom 28. November 2023 am 1. Januar 2024 (Abl 2023 2839), vom 28. Mai 2024 am 1. Juli 2024 (Abl 2024 1383) und vom 9. Juni 2026 am 1. Juli 2026 (Abl RE-SZ19-0000000056) in Kraft getreten.
