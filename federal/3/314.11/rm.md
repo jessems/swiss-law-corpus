@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinaziun dals 16 da schaner 2019 davart las multas disciplinaras (OMD)"
 short: "OMD"
 lang: "rm"
-version: "2025-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20250210/rm/xml/fedlex-data-admin-ch-eli-cc-2019-93-20250210-rm-xml-1.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20260701/rm/xml/fedlex-data-admin-ch-eli-cc-2019-93-20260701-rm-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun davart las multas disciplinaras
 
 (OMD)
 
-dals 16 da schaner 2019 (versiun dals 10 da favrer 2025)
+dals 16 da schaner 2019 (versiun dal 1. da fanadur 2026)
 
 Il Cussegl federal svizzer,
 
@@ -343,8 +343,10 @@ Agiunta 1
 | 313. 1. Betg purtar la chapellina da protecziun sco manischunz da motos, da vehichels a motor levs, da vehichels a motor pitschens e da vehichels a motor a trais rodas (art. 3*b* ORT) | 60 |
 | 2. Transportar in uffant sut 12 onns senza chapellina sin motos, sin vehichels a motor levs, sin vehichels a motor pitschens e sin vehichels a motor a trais rodas (art. 3*b* al. 1 ORT) | 60 |
 | 314. 1. Betg utilisar il vial orasum a dretga sin vias cun plirs vials, nun ch’ins surpassia vehichels, s’envieschia en in vial, charreschia en colonnas parallelas u charreschia entaifer il vitg (art. 8 al. 1 ORT) | 60 |
-| 2. Surpassar vehichels a dretga, cun bandunar e puspè entrar en il vial, sin vias cun plirs vials entaifer il vitg (art. 8 al. 3 ORT) | 140 |
+| 2. Surpassar vehichels a dretga, cun bandunar e puspè entrar en il vial, sin vias principalas e lateralas cun plirs vials (art. 8 al. 3 ORT) | 140 |
 | 3. Surpassar vehichels a dretga, cun bandunar e puspè entrar en il vial, sin in’autostrada e sin in’autovia cun plirs vials (art. 36 al. 5 ORT) | 250 |
+| 4. Charrar sperasvia a dretga en moda inadmissibla sin vias principalas e lateralas cun plirs vials (art. 8 al. 3 ORT) | 100 |
+| 5. Charrar sperasvia a dretga en moda inadmissibla sin autostradas ed autovias cun plirs vials (art. 36 al. 5 ORT) | 200 |
 | 315. Midar vial sin in traject d’enviada per surpassar vehichels (art. 13 al. 3 ORT) | 100 |
 | 316. Fermar u parcar da la vart sanestra da la via, malgrà ch’i n’ha a dretga ni binaris da tram ni in scumond da parcar u da fermar e cumbain che la via è lada (art. 18 al. 1 e 19 al. 2 lit. a ORT) | 60 |
 | 317. Bandunar il vehichel senza allontanar la clav da contact (art. 22 al. 1 ORT) | 60 |
@@ -403,6 +405,7 @@ Agiunta 1
 | 340. Fermar in vehichel a motor sin in’autostrada u sin in’autovia, sch’il vehichel a motor è sa fermà sin il vial da panna u en ina guntgida per vehichels che han ina panna pervia da mancanza da carburant u d’energia electrica (art. 29 LTV) | 120 |
 | 341. Ir suror u traversar ina lingia da segirezza entaifer il vitg (art. 34 al. 2 LTV ed art. 73 al. 6 lit. a OSV) | 140 |
 | 342. Ir suror u traversar ina surfatscha cun scumond da charrar entaifer il vitg (art. 27 al. 1 LTV ed art. 78 OSV) | 140 |
+| 343. Sviar ina insla da traffic, ina surfatscha cun scumond da charrar u in obstachel a sanestra, amez il vial (art. 7 ORT) | 100 |
 | 4. Manischunzs da vehichels a motor, prescripziuns da construcziun e d’equipament |  |
 | 400. Betg avair cun sai |  |
 | 1. il triangul da panna (art. 90 al. 2 OPTV[^13]) | 40 |
@@ -417,7 +420,7 @@ Agiunta 1
 | 4. Utilisar pneus cun guttas ordaifer il temp ch’els èn permess (art. 62 al. 1 OPTV) | 60 |
 | 5. Charrar cun la tavla da sveltezza, cumbain ch’i n’èn montads nagins pneus cun guttas (art. 62 al. 3 OPTV) | 20 |
 | 403. Utilisar in vehichel cun in indriz d’avertiment acustic betg permess (art. 82 al. 1 OPTV) | 40 |
-| 404. Charrar senza numers d’immatriculaziun prescrits, cun excepziun da numers da vendiders d’autos (art. 10 al. 1 LTV, art. 96, 124 al. 1, 136 al. 4, 162 al. 1, 167 e 185 OPTV) | 140 |
+| 404. Charrar senza numers d’immatriculaziun prescrits, cun excepziun da numers professiunals (art. 10 al. 1 LTV, art. 96, 124 al. 1, 136 al. 4, 162 al. 1, 167 e 185 OPTV) | 140 |
 | 405. Charrar senza tavla da sveltezza maximala (art. 117 al. 2 e 144 al. 7 OPTV) | 20 |
 | 406. Charrar senza tavla da marcaziun davos (art. 68 al. 4 OPTV) | 20 |
 | 407. Charrar cun ina moto senza reflecturs montads fix (art. 140 al. 1 lit. b e 148 al. 1 OPTV) | 60 |
@@ -433,7 +436,7 @@ Agiunta 1
 | 503. 1. Charrar cun in vehichel cun pneus cun guttas senza montar la tavla da sveltezza (art. 62 al. 2 OPTV) | 20 |
 | 2. Charrar cun in vehichel cun pneus cun guttas senza montar la tavla da sveltezza tenor las prescripziuns (art. 62 al. 2 OPTV) | 20 |
 | 3. Betg allontanar la tavla da sveltezza, cumbain ch’i n’èn montads nagins pneus cun guttas (art. 62 al. 3 OPTV) | 20 |
-| 504. 1. Betg montar ils numers d’immatriculaziun prescrits, cun excepziun da numers da vendiders d’autos (art. 10 al. 1 LTV, art. 96, 124 al. 1, 136 al. 4, 162 al. 1, 167 e 185 OPTV) | 140 |
+| 504. 1. Betg montar ils numers d’immatriculaziun prescrits, cun excepziun da numers professiunals (art. 10 al. 1 LTV, art. 96, 124 al. 1, 136 al. 4, 162 al. 1, 167 e 185 OPTV) | 140 |
 | 2. Betg montar ils numers d’immatriculaziun tenor las prescripziuns (art. 45 al. 2, 96, 124 al. 1, 136 al. 4, 162 al. 1, 167 e 185 OPTV) | 60 |
 | 505. Betg montar la tavla da sveltezza maximala (art. 117 al. 2 e 144 al. 7 OPTV) | 20 |
 | 506. Betg montar la tavla da marcaziun davos (art. 68 al. 4 OPTV) | 20 |
@@ -472,7 +475,7 @@ Agiunta 1
 | 1. «Scumond general da charrar en tuttas duas direcziuns» (2.01; art. 27 al. 1 LTV ed art. 18 al. 1 OSV) | 30 |
 | 2. «Access scumandà» (2.02; art. 27 al. 1 LTV ed art. 18 al. 3 OSV) | 30 |
 | 3. «Scumond per velos e per mopeds» (2.05; art. 27 al. 1 LTV ed art. 19 al. 1 lit. c OSV) | 30 |
-| 4. «Scumond per mopeds» (2.06; art. 27 al. 1 LTV ed art. 19 al. 1 lit. c OSV) | 30 |
+| 4. «Scumond per mopeds» (2.06; art. 27 al. 1 LTV, art. 19 al. 1 lit. c sco er art. 64*a* al. 2 e 4 OSV) | 30 |
 | 5. «Charrar a dretga» (2.32; art. 27 al. 1 LTV ed art. 24 al. 1 lit. a OSV) | 30 |
 | 6. «Charrar a sanestra» (2.33; art. 27 al. 1 LTV ed art. 24 al. 1 lit. a OSV) | 30 |
 | 7. «Sviar l’obstachel a dretga» (2.34; art. 27 al. 1 LTV ed art. 24 al. 1 lit. b OSV) | 30 |
@@ -511,6 +514,7 @@ Agiunta 1
 | 623. Betg dar la precedenza davant in passadi da peduns (art. 33 LTV, art. 6 al. 1 e 2 ORT) | 40 |
 | 624. Utilisar, durant il viadi, in telefon senza indriz da telefonar a maun liber (art. 3 al. 1 ORT) | 40 |
 | 625. Surpassar – sco manischunz d’in moped – la sveltezza maximala generala u signalisada, suenter la deducziun da la marscha d’intschertezza fixada dal UVIAS per apparats e per mesiraziuns (art. 27 al. 1 LTV; art. 4*a* al. 1 e 42 art. 4 ORT; art. 22 al. 1, 22*a*, 22*b* al. 2 e 22*c* al. 1 OSV) | 30 |
+| 626. Sviar ina insla da traffic, ina surfatscha cun scumond da charrar u in obstachel a sanestra, amez il vial (art. 7 ORT) | 30 |
 | 7. Ciclists sco er manischunzs da mopeds e da ricschas electricas, prescripziuns da construcziun e d’equipament e disposiziuns administrativas |  |
 | 700. 1. … |  |
 | 2. Utilisar in moped u ina ricscha electrica senza numers d’immatriculaziun u senza vignetta valaivla, en cas ch’ina assicuranza è avant maun (art. 90 e 94 al. 6 OAT; art. 176 al. 4 OPTV) | 60 |
