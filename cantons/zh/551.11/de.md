@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.11"
 title: "Kantonspolizeiverordnung"
 lang: "de"
-version: "2026-01-01"
-source: "https://zh.odat.ch/cc/551.11-131.html"
+version: "2026-07-01"
+source: "https://zh.odat.ch/cc/551.11-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22289"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -35,7 +35,7 @@ Die Kantonspolizei umfasst:
 
 ###### § 3[^7] Bestand des Polizeikorps
 
-Das Polizeikorps besteht aus höchstens 48 Offizierinnen und Offizieren sowie 2325 Unteroffizierinnen und Unteroffizieren, Gefreiten, Soldatinnen und Soldaten sowie Aspirantinnen und Aspiranten.
+Das Polizeikorps besteht aus höchstens 48 Offizierinnen und Offizieren sowie 2351 Unteroffizierinnen und Unteroffizieren, Gefreiten, Soldatinnen und Soldaten sowie Aspirantinnen und Aspiranten.
 
 ###### § 4 Organisation
 
@@ -203,7 +203,7 @@ Soweit diese Verordnung keine Vorschriften enthält, ist das allgemeine Personal
 [^4]: LS 177.10.
 [^5]: Fassung gemäss RRB vom 27. Oktober 2021 (OS 76, 605; ABl 2021-11-05). In Kraft seit 1. Januar 2022.
 [^6]: Fassung gemäss RRB vom 5. November 2008 (OS 63, 595; ABl 2008, 1958). In Kraft seit 1. Januar 2009.
-[^7]: Fassung gemäss RRB vom 4. September 2024 (OS 79, 419; ABl 2024-09-13). In Kraft seit 1. Januar 2026.
+[^7]: Fassung gemäss RRB vom 4. September 2024 (OS 79, 419; ABl 2024-09-13). In Kraft seit 1. Juli 2026.
 [^8]: Eingefügt durch RRB vom 27. Oktober 2021 (OS 76, 605; ABl 2021-11-05). In Kraft seit 1. Januar 2022.
 [^9]: SR 142.20.
 [^10]: SR 748.01.
@@ -215,3 +215,4 @@ Soweit diese Verordnung keine Vorschriften enthält, ist das allgemeine Personal
 [^16]: Vom Kantonsrat am 8. November 1999 genehmigt.
 [^17]: Fassung gemäss RRB vom 16. Dezember 2020 (OS 76, 46; ABl 2020-12-24). In Kraft seit 1. März 2021.
 [^18]: Fassung gemäss RRB vom 4. September 2024 (OS 79, 419; ABl 2024-09-13). In Kraft seit 1. Juli 2025.
+[^19]: Fassung gemäss RRB vom 4. September 2024 (OS 79, 419; ABl 2024-09-13). In Kraft seit 1. Januar 2026.
