@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/744"
 title: "Règlement d’exécution commun du 2 octobre 2018 à l’Arrangement de Lisbonne concernant la protection des appellations d’origine et leur enregistrement international et à l’Acte de Genève de l’Arrangement de Lisbonne sur les appellations d’origine et les indications géographiques"
 lang: "fr"
-version: "2023-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/744/20230714/fr/xml/fedlex-data-admin-ch-eli-cc-2021-744-20230714-fr-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/744/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2021-744-20260701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Règlement d’exécution commun<br>à l’Arrangement de Lisbonne concernant la
 
 Adopté par l’Assemblée de l’Union de Lisbonne le 2 octobre 2018<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> décembre 2021
 
-(État le 14 juillet 2023)
+(État le 1<sup>er</sup> juillet 2026)
 
 # Chapitre I Dispositions générales et liminaires
 
@@ -31,7 +31,7 @@ Adopté par l’Assemblée de l’Union de Lisbonne le 2 octobre 2018<br>Entré 
 - iii) lorsque l’Arrangement de Lisbonne concernant la protection des appellations d’origine et leur enregistrement international du 31 octobre 1958 est applicable en lieu et place de l’Acte de 1967, toute mention de l’Acte de 1967 doit être entendue comme se rapportant à l’Arrangement de Lisbonne du 31 octobre 1958;
 - iv) le terme «règle» désigne une règle du présent règlement d’exécution;
 - v) on entend par «instructions administratives» les instructions administratives visées à la règle 24;
-- vi) on entend par «formulaire officiel» un formulaire établi par le Bureau international;
+- vi)[^2] on entend par «formulaire officiel» un formulaire établi par le Bureau international ou une interface électronique mise à disposition par le Bureau international sur le site Internet de l’Organisation;
 - vii) «communication» s’entend de toute demande ou de toute requête, déclaration, notification, invitation ou information relative ou jointe à une demande internationale ou à un enregistrement international qui est adressée à une administration compétente, au Bureau international ou, dans le cas visé à l’art. 5.3) de l’Acte de Genève, aux bénéficiaires ou à la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte;
 - viii) «demande régie par l’Acte de 1967» s’entend d’une demande qui est déposée en vertu de l’Acte de 1967 lorsque les relations mutuelles des Parties contractantes concernées sont régies par l’Acte de 1967;
 - ix) «demande régie par l’Acte de Genève» s’entend d’une demande qui est déposée en vertu de l’Acte de Genève lorsque les relations mutuelles des Parties contractantes concernées sont régies par l’Acte de Genève;
@@ -51,7 +51,7 @@ Adopté par l’Assemblée de l’Union de Lisbonne le 2 octobre 2018<br>Entré 
 
 3. Si un délai applicable au Bureau international ou à une administration compétente expire un jour non ouvrable pour le Bureau international ou pour une administration compétente, ce délai, nonobstant les al. 1) et 2), expire pour le Bureau international ou l’administration compétente, selon le cas, le premier jour ouvrable subséquent.
 
-###### Règle 2<sup>bis</sup>[^2] Excuse de retard dans l’observation de délais
+###### Règle 2<sup>bis</sup>[^3] Excuse de retard dans l’observation de délais
 
 <sup>1.</sup> L’inobservation, par une administration compétente ou, dans le cas de l’art. 5.3) de l’Acte de Genève, par les bénéficiaires ou une personne physique ou morale visée à l’art. 5.2)ii) de cet Acte, du délai prescrit dans le règlement d’exécution pour l’accomplissement d’un acte devant le Bureau international est excusée si l’administration compétente ou, dans le cas de l’art. 5.3) de l’Acte de Genève, les bénéficiaires ou la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte, apportent la preuve, d’une façon satisfaisante pour le Bureau international, que ce délai n’a pas été respecté pour raison de guerre, de révolution, de désordre civil, de grève, de calamité naturelle, de perturbations dans les services postaux, d’une entreprise d’acheminement du courrier ou de communication électronique dues à des circonstances indépendantes de la volonté de l’administration compétente ou, dans le cas de l’art. 5.3) de l’Acte de Genève, des bénéficiaires ou d’une personne physique ou morale visée à l’art. 5.2)ii) de cet acte ou pour une autre cause de force majeure.
 
@@ -90,7 +90,7 @@ Adopté par l’Assemblée de l’Union de Lisbonne le 2 octobre 2018<br>Entré 
   - i) la Partie contractante d’origine;
   - ii) l’administration compétente qui présente la demande ou, dans le cas visé à l’art. 5.3) de l’Acte de Genève, les coordonnées des bénéficiaires ou de la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte;
   - iii) les bénéficiaires, désignés de façon collective ou, si une désignation collective est impossible, de façon nominative, ou, dans le cas d’une demande régie par l’Acte de Genève, la personne physique ou morale habilitée en vertu de la législation de la Partie contractante d’origine à revendiquer les droits des bénéficiaires ou d’autres droits relatifs à l’appellation d’origine ou à l’indication géographique;
-  - iv) l’appellation d’origine ou l’indication géographique dont l’enregistrement est demandé, dans la langue officielle de la Partie contractante d’origine ou, si la Partie contractante d’origine a plusieurs langues officielles, dans la ou les langues officielles dans lesquelles l’appellation d’origine ou l’indication géographique figure dans l’enregistrement, l’acte ou la décision en vertu duquel la protection est accordée dans la Partie contractante d’origine[^3];
+  - iv) l’appellation d’origine ou l’indication géographique dont l’enregistrement est demandé, dans la langue officielle de la Partie contractante d’origine ou, si la Partie contractante d’origine a plusieurs langues officielles, dans la ou les langues officielles dans lesquelles l’appellation d’origine ou l’indication géographique figure dans l’enregistrement, l’acte ou la décision en vertu duquel la protection est accordée dans la Partie contractante d’origine[^4];
   - v) le produit ou les produits auxquels s’applique cette appellation d’origine ou cette indication géographique, aussi précisément que possible;
   - vi) l’aire géographique de production ou l’aire géographique d’origine du ou des produits;
   - vii) les données servant à identifier l’enregistrement, y compris sa date et, le cas échéant, son numéro, l’acte législatif ou réglementaire ou la décision judiciaire ou administrative en vertu duquel la protection est accordée à l’appellation d’origine ou à l’indication géographique dans la Partie contractante d’origine.
@@ -99,7 +99,7 @@ Adopté par l’Assemblée de l’Union de Lisbonne le 2 octobre 2018<br>Entré 
 - 3. a) Dans la mesure où une Partie contractante de l’Acte de Genève exige, pour qu’une appellation d’origine ou indication géographique enregistrée soit protégée sur son territoire, que la demande régie par l’Acte de Genève indique aussi des données concernant, dans le cas d’une appellation d’origine, la qualité ou les caractères du produit et le lien existant avec le milieu géographique de l’aire géographique de production et, dans le cas d’une indication géographique, la qualité, la notoriété ou d’autres caractères du produit et le lien existant avec l’aire géographique d’origine, elle doit notifier cette exigence au Directeur général.
 - b) Pour que cette condition soit remplie, les données visées au sous-al. a) doivent être fournies dans une langue de travail, mais elles ne sont pas traduites par le Bureau international.
 - c) Toute demande qui n’est pas conforme à une exigence notifiée par une Partie contractante en application du sous-al. a) a pour effet, sous réserve de la règle 6, qu’il est renoncé à la protection à l’égard de cette Partie contractante.
-- [tab] 4. …[^4]
+- [tab] 4. …[^5]
 
 5. La demande régie par l’Acte de Genève indique si, à la connaissance du déposant, l’enregistrement, l’acte législatif ou réglementaire ou la décision judiciaire ou administrative en vertu duquel la protection est accordée à l’appellation d’origine ou à l’indication géographique dans la Partie contractante d’origine précise ou non que la protection n’est pas accordée sur certains éléments de l’appellation d’origine ou de l’indication géographique. Ces éléments sont indiqués dans la demande dans une langue de travail et dans la ou les langues officielles de la Partie contractante d’origine visées à l’al. 2)a)iv), avec toute translittération visée à l’al. 2)b).
 
@@ -118,7 +118,7 @@ Adopté par l’Assemblée de l’Union de Lisbonne le 2 octobre 2018<br>Entré 
 - 1. a) Sous réserve de l’al. 2), si le Bureau international constate que la demande ne remplit pas les conditions fixées à la règle 3.1) ou à la règle 5, il sursoit à l’enregistrement et invite l’administration compétente ou, dans le cas visé à l’art. 5.3) de l’Acte de Genève, les bénéficiaires ou la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte, à remédier à l’irrégularité constatée dans un délai de trois mois à compter de la date à laquelle a été envoyée cette invitation.
 - b) Si l’irrégularité constatée n’a pas été corrigée dans un délai de deux mois à compter de la date de l’invitation visée au sous-al. a), le Bureau international envoie une communication rappelant son invitation. L’envoi d’une telle communication n’a pas d’incidence sur le délai de trois mois visé au sous-al. a).
 - c) Si la correction de l’irrégularité n’est pas reçue par le Bureau international dans le délai de trois mois visé au sous-al. a), la demande est, sous réserve de l’al. d), rejetée par le Bureau international qui en informe l’administration compétente ou, dans le cas visé à l’art. 5.3) de l’Acte de Genève, les bénéficiaires ou la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte ainsi que l’administration compétente.
-- d)[^5] Dans le cas d’une irrégularité concernant une exigence fondée sur une notification faite en vertu de la règle 5.3), ou sur une déclaration faite en vertu de l’art. 7.4) de l’Acte de Genève, si la correction de l’irrégularité n’est pas reçue par le Bureau international dans le délai de trois mois visé au sous-alinéa a), il est considéré qu’il est renoncé à la protection résultant de l’enregistrement international dans la partie contractante de l’Acte de Genève qui a fait la notification ou la déclaration.
+- d)[^6] Dans le cas d’une irrégularité concernant une exigence fondée sur une notification faite en vertu de la règle 5.3), ou sur une déclaration faite en vertu de l’art. 7.4) de l’Acte de Genève, si la correction de l’irrégularité n’est pas reçue par le Bureau international dans le délai de trois mois visé au sous-alinéa a), il est considéré qu’il est renoncé à la protection résultant de l’enregistrement international dans la partie contractante de l’Acte de Genève qui a fait la notification ou la déclaration.
 - e) Lorsque, conformément au sous-al. c), la demande est rejetée, le Bureau international rembourse les taxes payées pour cette demande, après déduction d’un montant correspondant à la moitié de la taxe d’enregistrement visée à la règle 8.
 
 2. Si la demande n’est pas déposée par l’administration compétente de la Partie contractante d’origine ou, dans le cas visé à l’art. 5.3) de l’Acte de Genève, par les bénéficiaires ou la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte, elle n’est pas considérée comme telle par le Bureau international et est renvoyée à l’expéditeur.
@@ -141,7 +141,7 @@ Le Bureau international:
 
 - i) adresse un certificat d’enregistrement international à l’administration compétente de la Partie contractante d’origine ou, dans le cas visé à l’art. 5.3) de l’Acte de Genève, aux bénéficiaires ou à la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte qui ont demandé cet enregistrement, et
 - ii) notifie ledit enregistrement international à l’administration compétente de chaque Partie contractante.
-- 4. a)[^6] En cas de ratification de l’Acte de Genève par un État partie à l’Acte de 1967, ou d’adhésion de cet État à l’Acte de Genève, la règle 5.2) et 3) s’applique mutatis mutandis en ce qui concerne les enregistrements internationaux ou appellations d’origine en vigueur au titre de l’Acte de 1967 à l’égard de cet État. Le Bureau international vérifie auprès de l’administration compétente concernée toutes les modifications à apporter, compte tenu des conditions prescrites aux règles 3.1), 5.2) et 3) en vue de leur enregistrement au titre de l’Acte de Genève et notifie les enregistrements internationaux ainsi effectués à toutes les autres parties contractantes qui sont parties à l’Acte de Genève. Les modifications relatives à la règle 5.2) donnent lieu au paiement de la taxe visée à la règle 8.1)ii).
+- 4. a)[^7] En cas de ratification de l’Acte de Genève par un État partie à l’Acte de 1967, ou d’adhésion de cet État à l’Acte de Genève, la règle 5.2) et 3) s’applique mutatis mutandis en ce qui concerne les enregistrements internationaux ou appellations d’origine en vigueur au titre de l’Acte de 1967 à l’égard de cet État. Le Bureau international vérifie auprès de l’administration compétente concernée toutes les modifications à apporter, compte tenu des conditions prescrites aux règles 3.1), 5.2) et 3) en vue de leur enregistrement au titre de l’Acte de Genève et notifie les enregistrements internationaux ainsi effectués à toutes les autres parties contractantes qui sont parties à l’Acte de Genève. Les modifications relatives à la règle 5.2) donnent lieu au paiement de la taxe visée à la règle 8.1)ii).
 - b) Tout refus ou invalidation émis par une Partie contractante de l’Acte de Genève et de l’Acte de 1967 reste en vigueur au titre de l’Acte de Genève à l’égard d’un enregistrement international visé au sous-al. a), sauf si la Partie contractante notifie un retrait de refus en vertu de l’art. 16 de l’Acte de Genève ou une déclaration d’octroi de la protection en vertu de l’art. 18 de l’Acte de Genève.
 - c) Lorsque le sous-al. b) n’est pas applicable, toute Partie contractante de l’Acte de Genève et de l’Acte de 1967 doit, à la réception de la notification visée au sous-al. a), continuer de protéger l’appellation d’origine concernée également en vertu de l’Acte de Genève, sauf indication contraire de la Partie contractante dans le délai prévu à l’art. 5.3) de l’Acte de 1967, et à l’art. 15.1) de l’Acte de Genève pour le reste de sa durée de validité. Tout délai accordé en vertu de l’art. 5.6) de l’Acte de 1967, encore en vigueur au moment où la notification visée au sous-al. a) est reçue, est régi par les dispositions de l’art. 17 de l’Acte de Genève pour le reste de sa durée de validité.
 - d) L’administration compétente d’une Partie contractante de l’Acte de Genève mais pas de l’Acte de 1967 qui reçoit une notification visée au sous-al. a) peut, conformément à l’art. 15 de l’Acte de Genève, notifier au Bureau international le refus des effets de l’un quelconque de ces enregistrements internationaux sur son territoire. Le refus est adressé au Bureau international par cette administration compétente dans le délai prescrit à la règle 9.1)b) et c). Les règles 6.1)d) et 9) à 12) s’appliquent *mutatis mutandis*.
@@ -168,12 +168,12 @@ la date de l’enregistrement international est la date à laquelle la dernière
 
 1. Le Bureau international perçoit les taxes suivantes, payables en francs suisses:
 
-- i) taxe d’enregistrement international[^7]: 1000
+- i) taxe d’enregistrement international[^8]: 1000
 - ii) taxe pour une modification d’un enregistrement international: 500
 - taxe complémentaire pour une ou plusieurs modifications<br> supplémentaires présentées dans la même demande: 300
 - iii) taxe pour la fourniture d’un extrait du registre international: 150
 - iv) taxe pour la fourniture d’une attestation ou de tout autre<br> renseignement par écrit sur le contenu du registre international: 100
-- v) taxes individuelles visées à l’al. 2).[^8]
+- v) taxes individuelles visées à l’al. 2).[^9]
 - 2. a) Lorsqu’une Partie contractante de l’Acte de Genève fait une déclaration visée à l’art. 7.4) de l’Acte de Genève selon laquelle elle souhaite recevoir la taxe individuelle prévue dans cette disposition en relation avec une demande régie par l’Acte de Genève, elle indique le montant de cette taxe exprimé dans la monnaie utilisée par l’administration compétente.
 - b) Lorsque, dans la déclaration visée au sous-al. a), la taxe est indiquée dans une monnaie autre que la monnaie suisse, le Directeur général établit le montant de la taxe en monnaie suisse, après consultation de l’administration compétente de la Partie contractante, sur la base du taux de change officiel des Nations Unies.
 - c) Lorsque, pendant plus de trois mois consécutifs, le taux de change officiel des Nations Unies entre la monnaie suisse et la monnaie dans laquelle le montant d’une taxe individuelle a été indiqué par une Partie contractante est supérieur ou inférieur d’au moins 5% au dernier taux de change appliqué pour la détermination du montant de la taxe en monnaie suisse, l’administration compétente de cette Partie contractante peut demander au Directeur général d’établir un nouveau montant de la taxe en monnaie suisse sur la base du taux de change officiel des Nations Unies applicable le jour précédant celui où cette demande est faite. Le Directeur général prend les dispositions nécessaires à cet effet. Le nouveau montant est applicable à partir de la date fixée par le Directeur général, étant entendu que cette date est située au plus tôt un mois et au plus tard deux mois après la date de la publication dudit montant sur le site Internet de l’Organisation.
@@ -192,9 +192,10 @@ la date de l’enregistrement international est la date à laquelle la dernière
 
 - 8. a) Sous réserve du sous-al. b), une taxe est réputée payée au Bureau international le jour où le Bureau international reçoit le montant requis.
 - b) Lorsque le montant requis est disponible sur un compte ouvert auprès du Bureau international et que le Bureau a reçu du titulaire du compte l’instruction d’opérer un prélèvement, la taxe est réputée payée au Bureau international le jour où le Bureau international reçoit une demande ou une demande d’inscription d’une modification.
-
-9. Lorsque le montant d’une taxe est modifié, le montant applicable est celui qui était en vigueur à la date à laquelle la taxe a été reçue par le Bureau international.
-
+- 9. a) Lorsque le montant des taxes à payer pour une demande visées à la règle 5.2)c) est modifié entre la date de dépôt de la demande et la date du paiement, la taxe applicable est celle qui était en vigueur à la première date.
+- b) Lorsque le montant des taxes à payer pour une demande d’inscription d’une modification visée à la règle 15.2)a) est modifié entre la date de présentation de la demande et la date du paiement, la taxe applicable est celle qui était en vigueur à la première date.
+- c) Lorsque le montant des taxes à payer pour une modification ou en tant que taxe individuelle, dans le cas visé à la règle 7.4)a) et d), est modifié entre la date d’entrée en vigueur de l’Acte de Genève à l’égard d’un État partie à l’Acte de 1967 et la date du paiement, la taxe en vigueur à la première date est applicable.
+- d) Lorsque le montant d’une taxe autre que les taxes visées aux sous-alinéas a), b) et c) est modifié, le montant applicable est celui qui était en vigueur à la date à laquelle la taxe a été reçue par le Bureau international.[^10]
 - 10. a) Nonobstant l’al. 1)v), une déclaration faite en vertu de l’art. 7.4) de l’Acte de Genève par une Partie contractante de l’Acte de Genève et de l’Acte de 1967 est sans effet sur les relations avec une autre Partie contractante qui est partie à l’Acte de Genève et à l’Acte de 1967.
 - b) L’Assemblée peut, à la majorité des trois quarts, abroger le sous-al. a) ou restreindre la portée du sous-al. a). Seules les Parties contractantes de l’Acte de Genève et de l’Acte de 1967 ont le droit de vote.
 
@@ -203,8 +204,8 @@ la date de l’enregistrement international est la date à laquelle la dernière
 ###### Règle 9 Refus
 
 - 1. a) Tout refus doit être notifié au Bureau international par l’administration compétente de la Partie contractante concernée et doit être signé par cette administration compétente.
-- b)[^9] Ce refus doit être notifié dans un délai d’une année à compter de la réception de la notification de l’enregistrement international visée à l’art. 5.2) de l’Acte de 1967 ou à l’art. 6.4) de l’Acte de Genève. Dans le cas visé à l’art. 29.4) de l’Acte de Genève, ce délai peut être prolongé d’une année.
-- c)[^10] Sauf preuve du contraire de la part de l’administration compétente visée au sous-alinéa a), la notification d’un enregistrement international visée au sous-al. b) est réputée avoir été reçue par l’administration compétente 20 jours après la date indiquée sur la notification.
+- b)[^11] Ce refus doit être notifié dans un délai d’une année à compter de la réception de la notification de l’enregistrement international visée à l’art. 5.2) de l’Acte de 1967 ou à l’art. 6.4) de l’Acte de Genève. Dans le cas visé à l’art. 29.4) de l’Acte de Genève, ce délai peut être prolongé d’une année.
+- c)[^12] Sauf preuve du contraire de la part de l’administration compétente visée au sous-alinéa a), la notification d’un enregistrement international visée au sous-al. b) est réputée avoir été reçue par l’administration compétente 20 jours après la date indiquée sur la notification.
 
 2. La notification de refus doit indiquer ou contenir:
 
@@ -294,7 +295,10 @@ la date de l’enregistrement international est la date à laquelle la dernière
 - iii) modification des limites de l’aire géographique de production ou de l’aire géographique d’origine du ou des produits auxquels s’applique l’appellation d’origine ou l’indication géographique;
 - iv) modification relative à l’acte législatif ou réglementaire, à la décision judiciaire ou administrative ou à l’enregistrement visés à la règle 5.2)a)vii);
 - v) modification relative à la partie contractante d’origine n’affectant pas l’aire géographique de production ou l’aire géographique d’origine du ou des produits auxquels s’applique l’appellation d’origine ou l’indication géographique;
-- vi) [*supprimé*].[^11]
+- vi) [*supprimé*]
+- vii)[^13] une modification relative à l’appellation d’origine ou à l’indication géographique;
+- viii)[^14] une modification relative au produit ou aux produits auxquels s’applique l’appellation d’origine ou l’indication géographique;
+- ix)[^15] une modification relative aux données visées à la règle 5.3)a) ou aux informations visées à la règle 5.6)a) vi).[^16]
 - 2. a) Toute demande d’inscription d’une modification visée à l’al. 1) doit être présentée au Bureau international et signée par l’administration compétente de la Partie contractante d’origine ou, dans le cas visé à l’art. 5.3) de l’Acte de Genève, par les bénéficiaires ou par la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte et doit être accompagnée de la taxe prescrite à la règle 8.
 - b) Toute demande d’inscription d’une modification visée à l’al. 1) doit, lorsqu’elle concerne une aire géographique de production ou une aire géographique d’origine transfrontalière nouvellement établie visée à l’art. 1.xiii) de l’Acte de Genève, être présentée au Bureau international et signée par l’administration compétente désignée en commun visée à l’art. 5.4) de l’Acte de Genève.
 
@@ -302,11 +306,14 @@ la date de l’enregistrement international est la date à laquelle la dernière
 
 4. Dans le cas visé à l’art. 5.3) de l’Acte de Genève, les al. 1) à 3) s’appliquent *mutatis mutandis*, étant entendu qu’une demande présentée par les bénéficiaires ou par la personne physique ou morale visée à l’art. 5.2)ii) de l’Acte de Genève doit indiquer que le changement est requis du fait d’un changement correspondant apporté à l’enregistrement, à l’acte législatif ou réglementaire ou à la décision judiciaire ou administrative en vertu duquel la protection avait été accordée à l’appellation d’origine ou à l’indication géographique dans la Partie contractante d’origine qui a fait une déclaration selon l’art. 5.3) de l’Acte de Genève; et que l’inscription de cette modification au registre international doit être confirmée aux bénéficiaires ou à la personne physique ou morale concernés par le Bureau international, qui informe aussi l’administration compétente de la Partie contractante d’origine qui a fait une déclaration selon l’art. 5.3) de l’Acte de Genève.
 
+- 5. a) Lorsque la modification concerne l’appellation d’origine ou l’indication géographique, ou le ou les produits auxquels s’applique l’appellation d’origine ou l’indication géographique, l’administration compétente d’une partie contractante a le droit de déclarer qu’elle ne peut assurer la protection de l’appellation d’origine ou de l’indication géographique en raison de la modification. Cette déclaration doit être adressée au Bureau international par ladite administration compétente dans un délai d’une année à compter de la date de réception de la notification du Bureau international relative à la modification. Les règles 9 à 12 s’appliquent *mutatis mutandis*.
+- b) Lorsque la modification concerne les données visées à la règle 5.3)a), l’administration compétente d’une partie contractante qui a fait la notification en vertu de la règle 5.3) a le droit de déclarer qu’elle ne peut assurer la protection de l’appellation d’origine ou de l’indication géographique en raison de la modification. Cette déclaration doit être adressée au Bureau international par ladite administration compétente dans un délai d’une année à compter de la date de réception de la notification du Bureau international relative à la modification. Les règles 9 à 12 s’appliquent *mutatis mutandis*.[^17]
+
 ###### Règle 16 Renonciation à la protection
 
 1. L’administration compétente de la Partie contractante d’origine, ou, dans le cas visé à l’art. 5.3) de l’Acte de Genève, les bénéficiaires ou la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte ou l’administration compétente de la Partie contractante d’origine, peuvent en tout temps notifier au Bureau international qu’il est renoncé, totalement ou partiellement, à la protection de l’appellation d’origine ou de l’indication géographique dans une ou plusieurs, mais non dans la totalité, des Parties contractantes. La notification d’une renonciation à la protection doit indiquer le numéro de l’enregistrement international concerné, accompagné, de préférence, d’une autre indication permettant de confirmer l’identité de l’enregistrement international, telle que la dénomination constituant l’appellation d’origine ou l’indication constituant l’indication géographique, et être signée par l’administration compétente ou, dans le cas visé à l’art. 5.3) de l’Acte de Genève, par les bénéficiaires ou par la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte.
 
-- 2. a)[^12] Toute renonciation, y compris une renonciation selon la règle 6.1)d), peut être retirée, totalement ou partiellement, en tout temps par l’administration compétente de la partie contractante d’origine ou, dans le cas visé à l’art. 5.3) de l’Acte de Genève, par les bénéficiaires ou par la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte ou par l’administration compétente de la partie contractante d’origine, sous réserve de la correction de l’irrégularité dans le cas d’une renonciation selon la règle 6.1)d).
+- 2. a)[^18] Toute renonciation, y compris une renonciation selon la règle 6.1)d), peut être retirée, totalement ou partiellement, en tout temps par l’administration compétente de la partie contractante d’origine ou, dans le cas visé à l’art. 5.3) de l’Acte de Genève, par les bénéficiaires ou par la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte ou par l’administration compétente de la partie contractante d’origine, sous réserve de la correction de l’irrégularité dans le cas d’une renonciation selon la règle 6.1)d).
 - b)
   Sous réserve de l’art. 6.5)b) de l’Acte de Genève, dans chaque Partie contractante dans laquelle une renonciation produit des effets, une appellation d’origine ou indication géographique enregistrée est protégée à compter de la date à laquelle:
   - i) le retrait de la renonciation est reçu par le Bureau international dans le cas d’une renonciation visée à l’al. 1), et
@@ -330,7 +337,7 @@ la date de l’enregistrement international est la date à laquelle la dernière
 
 <sup>3.</sup> Le Bureau international notifie la rectification apportée au registre international à l’administration compétente de chaque Partie contractante ainsi que, dans le cas visé à l’art. 5.3) de l’Acte de Genève, aux bénéficiaires ou à la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte.
 
-4. Lorsque la rectification d’une erreur concerne l’appellation d’origine ou l’indication géographique, ou le ou les produits auxquels s’applique l’appellation d’origine ou l’indication géographique, l’administration compétente d’une Partie contractante a le droit de déclarer qu’elle ne peut assurer la protection de l’appellation d’origine ou de l’indication géographique après rectification. Cette déclaration doit être adressée au Bureau international par ladite administration compétente dans un délai d’une année à compter de la date de réception de la notification du Bureau international relative à la rectification. Les règles 9 à 12 s’appliquent *mutatis* *mutandis*.
+4. Lorsque la rectification d’une erreur concerne l’appellation d’origine ou l’indication géographique, ou le ou les produits auxquels s’applique l’appellation d’origine ou l’indication géographique, l’administration compétente d’une partie contractante a le droit de déclarer qu’elle ne peut assurer la protection de l’appellation d’origine ou de l’indication géographique en raison de la rectification. Cette déclaration doit être adressée au Bureau international par ladite administration compétente dans un délai d’une année à compter de la date de réception de la notification du Bureau international relative à la rectification. Les règles 9 à 12 s’appliquent *mutatis mutandis*.[^19]
 
 # Chapitre IV Dispositions diverses
 
@@ -372,7 +379,7 @@ Toute notification du Bureau international visée dans le présent règlement d�
 
 ###### Règle 25 Entrée en vigueur; dispositions transitoires
 
-<sup>1.</sup> Le présent règlement d’exécution entre en vigueur le [*la date d’entrée en vigueur du présent règlement d’exécution coïncidera avec l’entrée en vigueur de l’Acte de Genève de l’Arrangement de Lisbonne sur les appellations d’origine et les indications géographiques*[^13]] et remplace, à compter de cette date, le règlement d’exécution de l’Acte de 1967 concernant la protection des appellations d’origine et leur enregistrement international en vigueur au 1<sup>er</sup> janvier 2016 (ci-après dénommé «règlement d’exécution de l’Arrangement»).
+<sup>1.</sup> Le présent règlement d’exécution entre en vigueur le [*la date d’entrée en vigueur du présent règlement d’exécution coïncidera avec l’entrée en vigueur de l’Acte de Genève de l’Arrangement de Lisbonne sur les appellations d’origine et les indications géographiques*[^20]] et remplace, à compter de cette date, le règlement d’exécution de l’Acte de 1967 concernant la protection des appellations d’origine et leur enregistrement international en vigueur au 1<sup>er</sup> janvier 2016 (ci-après dénommé «règlement d’exécution de l’Arrangement»).
 
 <sup>2.</sup>
 
@@ -382,15 +389,22 @@ Nonobstant l’al. 1):
 - ii) toute communication de refus, retrait de refus, déclaration d’octroi de la protection, notification d’invalidation des effets d’un enregistrement international dans une Partie contractante, période de transition accordée à des tiers, modification, renonciation à la protection ou radiation d’un enregistrement international effectué en vertu de l’Acte de 1967 qui a été reçu par le Bureau international avant la date visée à l’al. 1) est réputé, dans la mesure où il satisfait aux exigences du règlement d’exécution de l’Acte de 1967, satisfaire aux conditions applicables aux fins des règles 9.3), 11.3), 12.3), 13.2), 14.3), 15.3), 16.3) et 17.2), respectivement.
 
 [^1]: RS 0.232.111.14
-[^2]: Introduite par la mod. adoptée par l’Assemblée de l’Union de Lisbonne le 8 déc. 2021, en vigueur depuis le 8 déc. 2021 (RO 2026 328).
-[^3]: L’application de la règle 5.2)a)iv) et de la règle 5.2)b) est subordonnée aux dispositions de la règle 3.3) et 4).
-[^4]: Abrogé par les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 14 juil. 2023, avec effet au 14 juil. 2023 (RO 2026 330).
-[^5]: Nouvelle teneur selon les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 14 juil. 2023, en vigueur depuis le 14 juil. 2023 (RO 2026 330).
+[^2]: Nouvelle teneur selon les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 17 juil. 2025, en vigueur depuis le 1er juil. 2026 (RO 2026 331).
+[^3]: Introduite par la mod. adoptée par l’Assemblée de l’Union de Lisbonne le 8 déc. 2021, en vigueur depuis le 8 déc. 2021 (RO 2026 328).
+[^4]: L’application de la règle 5.2)a)iv) et de la règle 5.2)b) est subordonnée aux dispositions de la règle 3.3) et 4).
+[^5]: Abrogé par les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 14 juil. 2023, avec effet au 14 juil. 2023 (RO 2026 330).
 [^6]: Nouvelle teneur selon les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 14 juil. 2023, en vigueur depuis le 14 juil. 2023 (RO 2026 330).
-[^7]: Pour un enregistrement international désignant une aire géographique située dans un pays de la catégorie des pays les moins avancés (PMA), conformément aux listes établies par l’Organisation des Nations Unies, la taxe est ramenée à 50 % du montant prescrit (arrondi au nombre entier le plus proche). Dans ce cas, la taxe sera de 500 francs suisses pour un enregistrement international désignant une aire géographique d’origine située dans un pays de la catégorie des PMA, de 250 francs suisses pour une modification d’un enregistrement international désignant une aire géographique d’origine située dans un pays de la catégorie des PMA et de 150 francs suisses représentant une taxe complémentaire pour une ou plusieurs modifications supplémentaires présentées dans la même demande. Ces réductions de taxes seront applicables pendant une durée de trois ans à compter de la date d’entrée en vigueur de l’Acte de Genève.
-[^8]: Nouvelle teneur selon les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 22 juil. 2022, en vigueur depuis le 1er janv. 2023 (RO 2026 329).
+[^7]: Nouvelle teneur selon les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 14 juil. 2023, en vigueur depuis le 14 juil. 2023 (RO 2026 330).
+[^8]: Pour un enregistrement international désignant une aire géographique située dans un pays de la catégorie des pays les moins avancés (PMA), conformément aux listes établies par l’Organisation des Nations Unies, la taxe est ramenée à 50 % du montant prescrit (arrondi au nombre entier le plus proche). Dans ce cas, la taxe sera de 500 francs suisses pour un enregistrement international désignant une aire géographique d’origine située dans un pays de la catégorie des PMA, de 250 francs suisses pour une modification d’un enregistrement international désignant une aire géographique d’origine située dans un pays de la catégorie des PMA et de 150 francs suisses représentant une taxe complémentaire pour une ou plusieurs modifications supplémentaires présentées dans la même demande. Ces réductions de taxes seront applicables pendant une durée de trois ans à compter de la date d’entrée en vigueur de l’Acte de Genève.
 [^9]: Nouvelle teneur selon les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 22 juil. 2022, en vigueur depuis le 1er janv. 2023 (RO 2026 329).
-[^10]: Nouvelle teneur selon les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 22 juil. 2022, en vigueur depuis le 1er janv. 2023 (RO 2026 329).
+[^10]: Nouvelle teneur selon les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 17 juil. 2025, en vigueur depuis le 1er juil. 2026 (RO 2026 331).
 [^11]: Nouvelle teneur selon les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 22 juil. 2022, en vigueur depuis le 1er janv. 2023 (RO 2026 329).
 [^12]: Nouvelle teneur selon les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 22 juil. 2022, en vigueur depuis le 1er janv. 2023 (RO 2026 329).
-[^13]: Voir la décision de l’Assemblée de l’Union de Lisbonne figurant dans le document LI/A/34/4.
+[^13]: Introduit par les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 17 juil. 2025, en vigueur depuis le 1er juil. 2026 (RO 2026 331).
+[^14]: Introduit par les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 17 juil. 2025, en vigueur depuis le 1er juil. 2026 (RO 2026 331).
+[^15]: Introduit par les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 17 juil. 2025, en vigueur depuis le 1er juil. 2026 (RO 2026 331).
+[^16]: Nouvelle teneur selon les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 22 juil. 2022, en vigueur depuis le 1er janv. 2023 (RO 2026 329).
+[^17]: Introduit par les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 17 juil. 2025, en vigueur depuis le 1er juil. 2026 (RO 2026 331).
+[^18]: Nouvelle teneur selon les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 22 juil. 2022, en vigueur depuis le 1er janv. 2023 (RO 2026 329).
+[^19]: Nouvelle teneur selon les mod. adoptées par l’Assemblée de l’Union de Lisbonne le 17 juil. 2025, en vigueur depuis le 1er juil. 2026 (RO 2026 331).
+[^20]: Voir la décision de l’Assemblée de l’Union de Lisbonne figurant dans le document LI/A/34/4.
