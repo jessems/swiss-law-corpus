@@ -3,17 +3,14 @@ jurisdiction: "SZ"
 number: "575.111"
 title: "Verordnung über das Bestattungs- und Friedhofwesen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85374/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17346"
 format: "pdf"
 ---
 
 575.111
-Verordnung über das Bestattungs- und Friedhofwesen
-
-1
-
+Verordnung über das Bestattungs- und Friedhofwesen 1
 (Vom 16. Januar 1990)
 
 Der Regierungsrat,
@@ -68,7 +65,7 @@ Der Gemeinderat führt die Aufsicht über die öffentlichen Friedhöfe, der Kirc
 Der Bezirksarzt führt die Aufsicht über die privaten Friedhöfe.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2027
 
 1
 
@@ -77,11 +74,10 @@ SRSZ 1.1.2015
 
 Reglemente
 
-Die Gemeindeversammlung erlässt ein Friedhofreglement, bezeichnet darin die
-öffentlichen Friedhöfe und regelt damit insbesondere:
+Die Stimmberechtigten der Gemeinde erlassen ein Friedhofreglement, bezeichnen darin die öffentlichen Friedhöfe und regeln damit insbesondere:
 a) Einrichtung und Betrieb einer allfälligen Aufbahrungsstelle;
 b) Gestaltung und Benützung der öffentlichen Friedhöfe;
-c) Grundzüge der Gebührenregelung.
+Grundzüge der Gebührenregelung.
 2
 Der Gemeinderat regelt den Vollzug, insbesondere:
 a) Bestellung einer allfälligen Friedhofkommission, mit der Befugnis, dem
@@ -107,6 +103,7 @@ Familien und Geschlechter sowie für Geistliche und Ordensleute;
 b) Gemeinschaftsgräber, Felder für das Ausstreuen der Asche und dergleichen,
 mit und ohne Namensnennung;
 c) Wandnischen für Urnen.
+
 1
 2
 
@@ -114,11 +111,11 @@ c) Wandnischen für Urnen.
 
 Gräber- und Urnenkontrolle
 
+1
 Für jeden Friedhof ist ein Verzeichnis der bestatteten Leichen und der beigesetzten Urnen zuführen.
 2
 Jedes Grab und jede Urne sind mit einer Nummer zu versehen und in einer
 Gräberkontrolle einzutragen.
-1
 
 §8
 
@@ -148,11 +145,11 @@ die auf Wunsch der Angehörigen des Verstorbenen durchzuführen sind.
 
 Erdbestattung
 
+1
 Alle Leichen, die zur Erde bestattet werden, sind auf anerkannten Friedhöfen
 beizusetzen.
 2
 Der Kantonsarzt kann in Kriegs- und Katastrophenfällen Ausnahmen bewilligen.
-1
 
 § 11
 
@@ -191,7 +188,7 @@ a) Länge und Breite
 b) Tiefe bei Erdbestattung 120 cm
 c) Tiefe bei Urnenbestattung 60 cm
 d) Zwischenraum zwischen zwei Gräbern 30 cm
-SRSZ 1.1.2015
+SRSZ 1.2.2027
 
 3
 
@@ -224,8 +221,7 @@ Jeglicher Sargschmuck muss aus Material sein, das sich im Boden abbaut.
 Leichengewand und Beigaben
 
 Die Leiche ist mit Stoffen einzukleiden, die sich im Boden abbauen.
-Gemeinderat und Kirchenrat können weitere Bestimmungen über Grabbeigaben
-erlassen.
+Gemeinderat und Kirchenrat können weitere Bestimmungen über Grabbeigaben erlassen.
 
 1
 2
@@ -256,7 +252,6 @@ IV. Graböffnungen
 
 Grabesruhe
 
-1
 Die Grabesruhe beträgt bei Erdbestattung zwanzig Jahre, bei Urnenbestattung
 zehn Jahre.
 2
@@ -265,6 +260,7 @@ Grabesruhe im Einzelfall verkürzen.
 3
 Wird ein Grab nach Ablauf der Sperrfrist geöffnet und ist die Leiche nicht
 vollständig verwest, so erfolgt in der Regel eine Wiederbeisetzung.
+1
 
 4
 
@@ -296,12 +292,12 @@ Ausserordentliche Todesfälle und Leichenfunde sind sofort der Polizei anzuzeige
 Zwischenzeitlich dürfen an der Leiche und am Fundort nur die zwingend erforderlichen Veränderungen vorgenommen werden.
 1
 
-§ 23
+§ 23 12
 
-Totgeburten
+Tot- und Fehlgeburten
 
-Für Totgeburten gelten diese Vorschriften, wenn die Eltern eine förmliche Bestattung ausdrücklich wünschen.
-§ 24 12
+Für Tot- und Fehlgeburten gelten diese Vorschriften, wenn die Eltern eine förmliche Bestattung ausdrücklich wünschen.
+§ 24 13
 
 Sektion
 
@@ -330,24 +326,24 @@ auf Kosten des Pflichtigen ausführen lassen oder den Friedhof für die weitere
 Benützung schliessen.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2027
 
 5
 
 575.111
-§ 27 13
+§ 27 14
 
 Strafbestimmungen
 
 Übertretungen dieser Verordnung werden gemäss § 55 des Gesundheitsgesetzes
-vom 16. Oktober 2002 14 mit Busse bestraft.
+vom 16. Oktober 2002 15 mit Busse bestraft.
 § 28
 
 Aufhebung bisherigen Rechts
 
 1
 Die Verordnung betreffend das Friedhof- und Beerdigungswesen vom 30. März
-1935 15 wird aufgehoben.
+1935 16 wird aufgehoben.
 2
 Die Gemeinden passen ihre Reglemente über die Friedhöfe mit der nächsten
 Revision, längstens aber innerhalb von fünf Jahren nach Inkrafttreten dieser
@@ -360,20 +356,19 @@ behalten ihre Gültigkeit bis zum ordentlichen Vertragsablauf.
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. März 1990 in Kraft. 16 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-
+Diese Verordnung tritt am 1. März 1990 in Kraft. 17 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 1
-
 GS 18-16 und Änderungen vom 15. Dezember 1998 (GS 19-350), vom 12. November 2003
-(Zivilstandsverordnung, GS 20-438); vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22131u) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+(Zivilstandsverordnung, GS 20-438); vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22131u), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und
+vom 14. April 2026 (GS 28-3).
 2
 SRSZ 571.110.
 3
 GS 11-291.
 4
-
 GS 11-291.
-Abs. 3 in der Fassung vom 15. Dezember 1998.
+5
+Abs. 3 in der Fassung vom 15. Dezember 1998; Abs. 1 in der Fassung vom 14. April 2026.
 6
 Abs. 2 in der Fassung vom 15. Dezember 1998.
 7
@@ -384,23 +379,22 @@ Abs. 2 in der Fassung vom 15. Dezember 1998.
 Fassung vom 7. Dezember 2010.
 10
 Abs. 2 in der Fassung vom 12. November 2003.
-5
-
 11
-12
-13
-14
-15
-16
-
 Abs. 1 in der Fassung vom 7. Dezember 2010.
+12
+Abs. 1 in der Fassung vom 14. April 2026.
+13
 Fassung vom 7. Dezember 2010.
+14
 Fassung vom 17. Dezember 2013.
+15
 SRSZ 571.110.
+16
 GS 11-291.
-
+17
 Änderungen vom 12. November 2003 am 1. Januar 2004 (Abl 2003 1838), vom 7. Dezember
-2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl
-2013 2974) in Kraft getreten.
+2010 am 1. Januar 2011 (Abl 2010 2714), vom 17. Dezember 2013 am 1. Januar 2014 (Abl
+2013 2974) und vom 14. April 2026 am 1. Juli 2026 (Abl RE-SZ19-0000000024) in Kraft
+getreten.
 
 6
