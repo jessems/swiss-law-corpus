@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/413"
 title: "Verordnung vom 26. Juni 2019 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsverordnung, RLV)"
 short: "RLV"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2019-413-20250701-de-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2019-413-20260701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Rohrleitungsanlagen zur Beförderung flüssiger <br>oder ga
 
 (Rohrleitungsverordnung, RLV)
 
-vom 26. Juni 2019 (Stand am 1. Juli 2025)
+vom 26. Juni 2019 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -152,7 +152,8 @@ Die Projektpläne umfassen:
 - c. die Streckenpläne der Rohrleitung im Massstab 1:1000 oder 1:500;
 - d. die Objektpläne;
 - e. die Situations-, die Gebäude und die Umgebungsgestaltungspläne für Nebenanlagen;
-- f. ein mechanisches Anlageschema.
+- f. ein mechanisches Anlageschema;
+- g.[^7] bei Vorhaben ausserhalb der Bauzonen: Pläne, aus denen die Abgrenzung allfälliger neuer oder beseitigter Gebäude gemäss Artikel 25*a* Absatz 1 der Raumplanungsverordnung vom 28. Juni 2000[^8] und allfälliger neuer oder beseitigter Versiegelungen gemäss Artikel 25*a* Absatz 2 der Raumplanungsverordnung ersichtlich ist.
 
 ###### Art. 12 Inhalt der Strecken- und Situationspläne
 
@@ -160,7 +161,7 @@ Die Pläne beinhalten insbesondere:
 
 - a. die massstäblich genaue Lage und die Überdeckung der Rohrleitung und der Nebenanlagen einschliesslich der Hochbauten, der Dämme usw. in ihrem Verhältnis zu anderen Objekten bis zu einer Entfernung von 100 m beidseitig der Rohrleitungsanlage; auf weiter entfernte Objekte, die für die Plangenehmigung von Bedeutung sind, ist hinzuweisen;
 - b. die Grenzen und die Nummern der Parzellen, deren Gemeinde- und Kantonszugehörigkeit sowie der Name und die Adresse des Eigentümers oder der Eigentümerin;
-- c. die Sicherheitsabstände nach Artikel 12 Absatz 1 Buchstaben b und c RLSV[^7] und die Schutzbereiche nach Artikel 16 RLSV;
+- c. die Sicherheitsabstände nach Artikel 12 Absatz 1 Buchstaben b und c RLSV[^9] und die Schutzbereiche nach Artikel 16 RLSV;
 - d. Hinweise auf die zu den Strecken- und Situationsplänen dazugehörenden Pläne;
 - e. die technischen Daten der Rohre und der Einbauteile wie Rohrwerkstoff, Rohrdimensionen und Rohrbeschichtung;
 - f. die Angaben zum maximal zulässigen Betriebsdruck nach Artikel 3;
@@ -207,11 +208,18 @@ Für die Behandlung eines Plangenehmigungsgesuches gelten für das BFE in der Re
 
 Benötigt die Unternehmung für die Ergänzung der Gesuchsunterlagen, die Erarbeitung von Projektvarianten oder die Verhandlungen mit Behörden und Einsprechenden mehr als drei Monate, so kann das Verfahren sistiert werden, bis die Wiederaufnahme verlangt wird.
 
-###### Art. 17a[^8] Meldungen an die kantonale Vermessungsaufsicht
+###### Art. 17a[^10] Meldepflichten
 
-<sup>1</sup> Das BFE informiert die kantonale Vermessungsaufsicht über die Eröffnung eines Plangenehmigungsverfahrens.
+<sup>1</sup> Das BFE informiert das Bundesamt für Landestopografie (swisstopo) über den Abschluss eines Plangenehmigungsverfahrens durch Zustellung der Plangenehmigungsverfügung und der vom swisstopo benötigten Pläne.
 
-<sup>2</sup> Die Unternehmung muss diese Stelle innert 20 Tagen über Änderungen ihrer Anlagen informieren, die eine Nachführung der amtlichen Vermessung notwendig machen.
+<sup>2</sup>
+
+Bei Bauten und Anlagen, die eine Nachführung der amtlichen Vermessung oder der Landesvermessung notwendig machen, informiert die Unternehmung das swisstopo unter Beilage der vom swisstopo benötigten Pläne jeweils innert 20 Tagen über:
+
+- a. den Baubeginn; und
+- b. die Bauvollendung.
+
+<sup>3</sup> Liegt ein Vorhaben ganz oder teilweise ausserhalb der Bauzonen, lässt die Unternehmung gleichzeitig zur Information des swisstopo über die Bauvollendung die rechtskräftigen Pläne nach Artikel 11 Buchstabe g in Form von Geodaten der kantonalen Behörde zukommen, die nach Artikel 25 Absatz 2 des Raumplanungsgesetzes vom 22. Juni 1979[^11] zuständig ist.
 
 # 3. Abschnitt: Rohrleitungstechnische Prüfung
 
@@ -230,7 +238,7 @@ Die Unternehmung reicht dem ERI die folgenden rohrleitungstechnischen Unterlagen
 
 <sup>2</sup> Das ERI kann bei Bedarf zusätzliche Unterlagen verlangen.
 
-<sup>3</sup> Es prüft die Unterlagen auf ihre Übereinstimmung mit den Regeln der Technik nach Artikel 3 RLSV[^9], der Plangenehmigung und der Betriebsbewilligung und teilt der Unternehmung das Ergebnis seiner Prüfung mit.
+<sup>3</sup> Es prüft die Unterlagen auf ihre Übereinstimmung mit den Regeln der Technik nach Artikel 3 RLSV[^12], der Plangenehmigung und der Betriebsbewilligung und teilt der Unternehmung das Ergebnis seiner Prüfung mit.
 
 # 4. Abschnitt: Bau
 
@@ -295,7 +303,7 @@ Dem Gesuch sind folgende Unterlagen beizulegen:
 
 <sup>1</sup> Das Gesuch um eine Bewilligung für die Inbetriebnahme der Anlage oder einzelner Anlageteile ist von der Unternehmung nach der Erstellung oder der Änderung der Rohrleitungsanlage dem BFE einzureichen.
 
-<sup>2</sup> Dem Gesuch ist eine Bestätigung beizulegen, wonach die zuständigen Ereignisdienste über die Erstellung oder die Änderung der Rohrleitungsanlage informiert worden sind.[^10]
+<sup>2</sup> Dem Gesuch ist eine Bestätigung beizulegen, wonach die zuständigen Ereignisdienste über die Erstellung oder die Änderung der Rohrleitungsanlage informiert worden sind.[^13]
 
 <sup>3</sup> Das BFE erteilt die Bewilligung, wenn eine generelle Betriebsbewilligung vorliegt, die Voraussetzungen nach Artikel 30 Absatz 2 Buchstaben a und b RLG erfüllt sind und die technische Abnahmeprüfung nach Artikel 22 erfolgreich durchgeführt wurde. Zudem ordnet es die notwendigen Anpassungen des Betriebsreglements nach Artikel 26 an.
 
@@ -317,7 +325,7 @@ Als geringfügige technische Änderungen gelten:
 
 <sup>2</sup>
 
-Es umfasst insbesondere die folgenden Angaben über die Organisation der Unternehmung:[^11]
+Es umfasst insbesondere die folgenden Angaben über die Organisation der Unternehmung:[^14]
 
 - a. das Organigramm;
 - b. die Zuständigkeiten und die Verantwortlichkeiten für die einzelnen Anlageteile;
@@ -332,8 +340,8 @@ Es umfasst insbesondere die folgenden Angaben über den Betrieb der Anlage:
 - b. den Betrieb und die Instandhaltung der Stationen und der verschiedenen Leitungsabschnitte;
 - c. die Pflichtenhefte für die Kontrolle und den Unterhalt von Stationen und Leitungen;
 - d. das Konzept über die Information der betroffenen Grundeigentümer und Grundeigentümerinnen sowie der betroffenen Gemeinden;
-- e.[^12] die Organisation zur Behebung von Schäden;
-- f.[^13] …
+- e.[^15] die Organisation zur Behebung von Schäden;
+- f.[^16] …
 - g. das Vorgehen bei Bauarbeiten Dritter;
 - h. die Liste des Reparaturmaterials.
 
@@ -347,7 +355,7 @@ Es umfasst insbesondere die folgenden Angaben über die Rohrleitungsanlage:
 - d. die Liste der betrieblichen Sonderregelungen;
 - e. die Vorschriften über die Kontrolle und die Instandhaltung von Leitungen, Trassee und Nebenanlagen;
 - f. die Sicherheitsbestimmungen für den Betrieb und die Instandhaltung der Anlagen;
-- g.[^14] die Dokumentation der getroffenen Massnahmen zum Schutz der Rohrleitungsanlagen vor Cyberbedrohungen (Art. 39*a* RLSV[^15]).
+- g.[^17] die Dokumentation der getroffenen Massnahmen zum Schutz der Rohrleitungsanlagen vor Cyberbedrohungen (Art. 39*a* RLSV[^18]).
 
 ###### Art. 27 Ausführungspläne
 
@@ -449,7 +457,7 @@ Strafbar im Sinne von Artikel 45 RLG ist:
 
 ###### Art. 35 Aufhebung eines anderen Erlasses
 
-Die Rohrleitungsverordnung vom 2. Februar 2000[^16] wird aufgehoben.
+Die Rohrleitungsverordnung vom 2. Februar 2000[^19] wird aufgehoben.
 
 ###### Art. 36 Änderung anderer Erlasse
 
@@ -477,7 +485,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^17]
+…[^20]
 
 [^1]: SR 746.1
 [^2]: Fassung gemäss Ziff. I der V vom 24. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 276).
@@ -485,14 +493,17 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^4]: Fassung gemäss Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 385).
 [^5]: SR 746.12
 [^6]: SR 814.012
-[^7]: SR 746.12
-[^8]: Eingefügt durch Anhang Ziff. 14 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^7]: Eingefügt durch Anhang Ziff. 11 der V vom 15. Okt. 2025, in Kraft seit 1. Juli 2026 (AS 2025 659).
+[^8]: SR 700.1
 [^9]: SR 746.12
-[^10]: Fassung gemäss Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
-[^11]: Fassung gemäss Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 385).
-[^12]: Fassung gemäss Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
-[^13]: Aufgehoben durch Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 348).
-[^14]: Eingefügt durch Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 385).
-[^15]: SR 746.12
-[^16]: [AS 2000 746; 2006 4889 Anhang 2 Ziff. 4; 2008 2745 Anhang Ziff. 4; 2013 749 Ziff. III; 2015 4791 Anhang Ziff. 1]
-[^17]: Die Änderungen können unter AS 2019 2205 konsultiert werden.
+[^10]: Eingefügt durch Anhang Ziff. 14 der V vom 23. Aug. 2023 (AS 2023 529). Fassung gemäss Anhang Ziff. 11 der V vom 15. Okt. 2025, in Kraft seit 1. Juli 2026 (AS 2025 659).
+[^11]: SR 700
+[^12]: SR 746.12
+[^13]: Fassung gemäss Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
+[^14]: Fassung gemäss Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 385).
+[^15]: Fassung gemäss Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
+[^16]: Aufgehoben durch Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 348).
+[^17]: Eingefügt durch Ziff. I der V vom 21. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 385).
+[^18]: SR 746.12
+[^19]: [AS 2000 746; 2006 4889 Anhang 2 Ziff. 4; 2008 2745 Anhang Ziff. 4; 2013 749 Ziff. III; 2015 4791 Anhang Ziff. 1]
+[^20]: Die Änderungen können unter AS 2019 2205 konsultiert werden.
