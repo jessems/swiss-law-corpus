@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordinanza del 13 novembre 1962 sulle norme della circolazione stradale (ONC)"
 short: "ONC"
 lang: "it"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20260401/it/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20260401-it-xml-13.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20260701/it/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20260701-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle norme della circolazione stradale
 
 (ONC)[^1]
 
-del 13 novembre 1962 (Stato 1° aprile 2026)
+del 13 novembre 1962 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -261,7 +261,9 @@ Sulle autostrade e semiautostrade la velocità massima è limitata a 100 km/h pe
 
 ## Capo secondo: Singole manovre
 
-###### Art. 7[^71]
+###### Art. 7[^71] Circolazione a destra (art. 34 cpv. 1 LCStr)
+
+In presenza di isole spartitraffico, superfici vietate al traffico e ostacoli al centro della carreggiata si deve passare alla loro destra. I veicoli che svoltano a sinistra possono tuttavia passare a sinistra di isole spartitraffico al centro delle intersezioni.
 
 ###### Art. 8 Corsie, circolazione in colonna, immissione a cerniera[^72] (art. 44 LCStr)
 
@@ -404,7 +406,7 @@ I conducenti devono fermarsi, se possibile fuori della strada. Sulla carreggiata
 
 <sup>4</sup> La fermata per il carico e lo scarico di merci accanto a veicoli parcheggiati lungo il margine della carreggiata è permessa soltanto se la circolazione non è ostacolata. Su domanda, il conducente deve immediatamente permettere la partenza del veicolo parcheggiato.
 
-* Per la fermata sulle rotaie di una tranvia o di una ferrovia su strada,<br>cfr. art. 25 cpv. 5, e per la fermata nelle gallerie, cfr. art. 39 cpv. 3.
+* Per la fermata sulle rotaie di un tram,<br>cfr. art. 25 cpv. 5, e per la fermata nelle gallerie, cfr. art. 39 cpv. 3.
 
 ###### Art. 19 Parcheggio, in generale (art. 37 cpv. 2 LCStr)
 
@@ -505,38 +507,38 @@ Le luci di avvertimento lampeggianti (art. 110 cpv. 1 lett. g OETV) possono esse
 
 * Cfr. anche art. 52 cpv. 4.
 
-###### Art. 25 Comportamento nei confronti delle tranvie e delle ferrovie su strada (art. 38 LCStr)
+###### Art. 25 Comportamento nei confronti del tram[^127] (art. 38 LCStr)
 
-<sup>1</sup> La tranvia o la ferrovia su strada che non circola sul margine della carreggiata può essere sorpassata a sinistra soltanto dove non sboccano altre strade e quando non è intralciato il traffico in senso inverso.
+<sup>1</sup> Il tram[^128] che non circola sul margine della carreggiata può essere sorpassata a sinistra soltanto dove non sboccano altre strade e quando non è intralciato il traffico in senso inverso.
 
-<sup>2</sup> Se la tranvia o la ferrovia su strada circola a sinistra, il conducente del veicolo che circola nel medesimo senso deve lasciare spazio sufficiente, affinché i veicoli provenienti in senso inverso possano scansare a sinistra i veicoli su rotaia.
+<sup>2</sup> Se il tram circola a sinistra, il conducente del veicolo che circola nel medesimo senso deve lasciare spazio sufficiente, affinché i veicoli provenienti in senso inverso possano scansare a sinistra i veicoli su rotaia.
 
-<sup>3</sup> Se, alle fermate sprovviste di banchine, i passeggeri d’una tranvia o ferrovia su strada devono scendere dal lato della circolazione, i veicoli che circolano nella medesima metà della strada devono fermarsi sino a che i passeggeri abbiano lasciato libera la carreggiata.
+<sup>3</sup> Se, alle fermate sprovviste di banchine, i passeggeri d’un tram[^129] devono scendere dal lato della circolazione, i veicoli che circolano nella medesima metà della strada devono fermarsi sino a che i passeggeri abbiano lasciato libera la carreggiata.
 
-<sup>4</sup> Se nessuna tranvia o ferrovia su strada si avvicina, i veicoli che voltano a sinistra possono portarsi sulle rotaie per mettersi in preselezione.
+<sup>4</sup> Se nessun tram si avvicina, i veicoli che voltano a sinistra possono portarsi sulle rotaie per mettersi in preselezione.
 
-<sup>5</sup> I veicoli non devono fermarsi sulle rotaie di una tranvia o di una ferrovia su strada né a meno di 1.50 metri dalla rotaia più vicina.[^127]
+<sup>5</sup> I veicoli non devono fermarsi sulle rotaie di un tram[^130] né a meno di 1.50 metri dalla rotaia più vicina.[^131]
 
-###### Art. 26[^128]
+###### Art. 26[^132]
 
-###### Art. 27 Scuola guida[^129] (art. 15 LCStr)
+###### Art. 27 Scuola guida[^133] (art. 15 LCStr)
 
-<sup>1</sup> I veicoli a motore guidati da un allievo conducente devono essere muniti di una targa recante una «L» bianca su fondo blu. La targa deve essere fissata in modo tale da essere facilmente riconoscibile da dietro. Deve essere tolta quando il veicolo non è più guidato da un allievo conducente.[^130]
+<sup>1</sup> I veicoli a motore guidati da un allievo conducente devono essere muniti di una targa recante una «L» bianca su fondo blu. La targa deve essere fissata in modo tale da essere facilmente riconoscibile da dietro. Deve essere tolta quando il veicolo non è più guidato da un allievo conducente.[^134]
 
-<sup>2</sup> Sugli autoveicoli adoperati per corse di scuola guida e per corse d’esame, l’accompagnatore deve prendere posto accanto al conducente, salvo sui terreni di esercitazione chiusi come pure per eseguire la retromarcia e parcheggiare. L’accompagnatore deve potersi facilmente servire almeno del freno a mano, tranne in caso di corse di scuola guida effettuate con autoveicoli della categoria C, a condizione che il conducente sia pronto all’esame di guida.[^131]
+<sup>2</sup> Sugli autoveicoli adoperati per corse di scuola guida e per corse d’esame, l’accompagnatore deve prendere posto accanto al conducente, salvo sui terreni di esercitazione chiusi come pure per eseguire la retromarcia e parcheggiare. L’accompagnatore deve potersi facilmente servire almeno del freno a mano, tranne in caso di corse di scuola guida effettuate con autoveicoli della categoria C, a condizione che il conducente sia pronto all’esame di guida.[^135]
 
 <sup>3</sup>
 
 Il titolare di una licenza per allievo conducente non può trasportare passeggeri che non posseggono la licenza di condurre pertinente:
 
 - a. su motoveicoli;
-- b. su altri veicoli a motore senza rimorchio con i quali può effettuare corse di scuola guida senza accompagnatore.[^132]
+- b. su altri veicoli a motore senza rimorchio con i quali può effettuare corse di scuola guida senza accompagnatore.[^136]
 
 <sup>4</sup> Gli allievi conducenti possono circolare sulle strade a forte traffico solo se hanno una formazione sufficiente e sulle autostrade e semiautostrade soltanto quando sono pronti all’esame di guida.
 
 <sup>5</sup> Sulle strade a forte traffico sono vietate esercitazioni di partenza in salita, d’inversione di marcia, di marcia indietro e analoghe; nei quartieri abitati, esse devono essere evitate il più possibile.
 
-<sup>6</sup> Durante le corse di scuola guida e di esame la retromarcia è consentita su lunghi tratti anche quando è possibile proseguire o invertire il senso di marcia.[^133]
+<sup>6</sup> Durante le corse di scuola guida e di esame la retromarcia è consentita su lunghi tratti anche quando è possibile proseguire o invertire il senso di marcia.[^137]
 
 ## Capo terzo: Misure di sicurezza
 
@@ -544,21 +546,21 @@ Il titolare di una licenza per allievo conducente non può trasportare passegger
 
 <sup>1</sup> Il conducente deve segnalare qualsiasi cambiamento di direzione, compresa la svolta a destra. Anche il ciclista, che per sorpassarne un altro si scansa, deve segnalarlo.
 
-<sup>2</sup> Il segnale deve cessare subito dopo il cambiamento di direzione. I ciclisti possono cessare il segnale già durante il cambiamento di direzione[^134].
+<sup>2</sup> Il segnale deve cessare subito dopo il cambiamento di direzione. I ciclisti possono cessare il segnale già durante il cambiamento di direzione[^138].
 
 <sup>3</sup> Se un veicolo è sprovvisto di indicatori di direzione o se essi non sono efficaci, il conducente o un passeggero indica col braccio la direzione che sarà presa. Se ciò non è possibile, la manovra di svolta deve essere eseguita con speciale prudenza.
 
-<sup>4</sup> Se il carico dei carri con motore, dei carri di lavoro, dei veicoli a motore agricoli e forestali o dei loro rimorchi copre la visuale, il conducente deve adoperare una paletta indicatrice di direzione (allegato 4 OETV[^135]), salvo se il veicolo è provvisto di un apparecchio speciale col quale il conducente può simultaneamente vedere a tergo e segnalare gli spostamenti sulla sinistra, oppure se gli indicatori di direzione lampeggianti sono applicati dietro il convoglio e quelli del veicolo trattore sono visibili.[^136] L’uso dell’apparecchio sopraindicato e della paletta non deve mettere in pericolo gli altri utenti della strada.[^137]
+<sup>4</sup> Se il carico dei carri con motore, dei carri di lavoro, dei veicoli a motore agricoli e forestali o dei loro rimorchi copre la visuale, il conducente deve adoperare una paletta indicatrice di direzione (allegato 4 OETV[^139]), salvo se il veicolo è provvisto di un apparecchio speciale col quale il conducente può simultaneamente vedere a tergo e segnalare gli spostamenti sulla sinistra, oppure se gli indicatori di direzione lampeggianti sono applicati dietro il convoglio e quelli del veicolo trattore sono visibili.[^140] L’uso dell’apparecchio sopraindicato e della paletta non deve mettere in pericolo gli altri utenti della strada.[^141]
 
-###### Art. 29[^138] Avvisatori (art. 40 LCStr)
+###### Art. 29[^142] Avvisatori (art. 40 LCStr)
 
-<sup>1</sup> Il conducente deve comportarsi in modo da dover usare il meno possibile avvisatori acustici o dispositivi di segnalazione ottica. Ha diritto di farne uso solamente se lo esige la sicurezza del traffico; questa norma si applica anche alle luci di pericolo (art. 109 cpv. 6 e 110 cpv. 3 lett. b OETV[^139]).[^140]
+<sup>1</sup> Il conducente deve comportarsi in modo da dover usare il meno possibile avvisatori acustici o dispositivi di segnalazione ottica. Ha diritto di farne uso solamente se lo esige la sicurezza del traffico; questa norma si applica anche alle luci di pericolo (art. 109 cpv. 6 e 110 cpv. 3 lett. b OETV[^143]).[^144]
 
 <sup>2</sup> Il conducente deve usare l’avvisatore acustico se fanciulli, ai bordi della strada o su di essa, non prestano attenzione al traffico e prima delle curve strette e senza visuale fuori delle località.
 
 <sup>3</sup> Dall’imbrunire in poi possono essere dati soltanto segnali luminosi. Possono essere usati gli avvisatori acustici solo in caso di pericolo.
 
-###### Art. 30[^141] Uso delle luci durante la corsa (art. 41 LCStr)
+###### Art. 30[^145] Uso delle luci durante la corsa (art. 41 LCStr)
 
 <sup>1</sup> Dall’imbrunire al far del giorno, in caso di cattive condizioni di visibilità e nelle gallerie si devono accendere durante la corsa i fari a luce anabbagliante. Sui veicoli sprovvisti di fari a luce anabbagliante si devono usare le luci prescritte per il tipo di veicolo in questione.
 
@@ -568,7 +570,7 @@ Per il resto, sui veicoli a motore si devono accendere le luci di circolazione d
 
 - a. i veicoli a motore condotti da una persona a piedi;
 - b. i veicoli a motore con una velocità massima di 10 km/h;
-- c. i veicoli a motore immatricolati per la prima volta prima del 1° gennaio 1970.[^142]
+- c. i veicoli a motore immatricolati per la prima volta prima del 1° gennaio 1970.[^146]
 
 <sup>3</sup>
 
@@ -581,7 +583,7 @@ All’occorrenza, si possono usare i fari di profondità; per quanto possibile, 
 
 <sup>5</sup> In caso di fermata prolungata è possibile passare alle luci di posizione.
 
-###### Art. 31[^143] Uso delle luci sui veicoli in sosta (art. 41 LCStr)
+###### Art. 31[^147] Uso delle luci sui veicoli in sosta (art. 41 LCStr)
 
 <sup>1</sup> Sui veicoli a ruote simmetriche in sosta fuori delle località si devono accendere le luci di posizione o le luci di posteggio dal lato del traffico. Sui veicoli sprovvisti di tali luci si devono usare le luci prescritte per il tipo di veicolo in questione.
 
@@ -589,13 +591,13 @@ All’occorrenza, si possono usare i fari di profondità; per quanto possibile, 
 
 <sup>3</sup> All’interno delle località e sui veicoli la cui larghezza non supera 1,00 m sono sufficienti i catarifrangenti.
 
-###### Art. 32[^144] Illuminazione di rimorchi e veicoli rimorchiati nonché uso di luci di lavoro e luci orientabili (art. 41 LCStr)
+###### Art. 32[^148] Illuminazione di rimorchi e veicoli rimorchiati nonché uso di luci di lavoro e luci orientabili (art. 41 LCStr)
 
 <sup>1</sup> Le luci dei rimorchi e dei veicoli rimorchiati devono essere accese contemporaneamente a quelle del veicolo trattore, salvo qualora sul veicolo trattore siano usate soltanto le luci di circolazione diurna. In presenza di più rimorchi, è sufficiente che siano accese le luci posteriori dell’ultimo rimorchio.
 
 <sup>2</sup> Le luci di lavoro e le luci orientabili possono essere utilizzate solo per il tempo indispensabile per svolgere l’attività in questione.
 
-###### Art. 33[^145] Divieto di rumori (art. 42 cpv. 1 LCStr)
+###### Art. 33[^149] Divieto di rumori (art. 42 cpv. 1 LCStr)
 
 I conducenti, i passeggeri e gli ausiliari non devono cagionare alcun rumore evitabile. È segnatamente vietato:
 
@@ -620,23 +622,23 @@ I conducenti, i passeggeri e gli ausiliari non devono cagionare alcun rumore evi
 
 ###### Art. 35 Uso delle autostrade e semiautostrade (art. 43 cpv. 3 LCStr)
 
-<sup>1</sup> Le autostrade e le semiautostrade sono accessibili soltanto ai veicoli a motore capaci di raggiungere una velocità di almeno 80 km/h e autorizzati a farlo. La disposizione non è applicabile ai veicoli per la manutenzione delle strade nonché ai veicoli e ai trasporti eccezionali.[^146]
+<sup>1</sup> Le autostrade e le semiautostrade sono accessibili soltanto ai veicoli a motore capaci di raggiungere una velocità di almeno 80 km/h e autorizzati a farlo. La disposizione non è applicabile ai veicoli per la manutenzione delle strade nonché ai veicoli e ai trasporti eccezionali.[^150]
 
-<sup>2</sup> I trattori, i veicoli cingolati, i veicoli muniti di pneumatici chiodati come anche i motoveicoli di cilindrata fino a 50 cm<sup>3</sup> o con una potenza massima del motore di 4,00 kW non possono circolare sulle autostrade e sulle semiautostrade.[^147]
+<sup>2</sup> I trattori, i veicoli cingolati, i veicoli muniti di pneumatici chiodati come anche i motoveicoli di cilindrata fino a 50 cm<sup>3</sup> o con una potenza massima del motore di 4,00 kW non possono circolare sulle autostrade e sulle semiautostrade.[^151]
 
 <sup>3</sup> I veicoli in panne possono essere trainati solo sino alla prossima uscita.
 
-<sup>4</sup> Sulle autostrade e sulle semiautostrade è vietato effettuare corse di prova e manifestazioni sportive.[^148]
+<sup>4</sup> Sulle autostrade e sulle semiautostrade è vietato effettuare corse di prova e manifestazioni sportive.[^152]
 
 ###### Art. 36 Norme speciali sulle autostrade e sulle semi-autostrade (art. 43 cpv. 3 LCStr)
 
 <sup>1</sup> Sulle autostrade e sulle semiautostrade è permesso cambiare direzione solo nei punti espressamente designati a tale scopo. È vietato voltare e fare marcia indietro.
 
-<sup>2</sup> Lo spartitraffico centrale nelle autostrade non può essere superato nemmeno nei punti destinati al passaggio trasversale.
+<sup>2</sup> Lo spartitraffico autostradale non può essere attraversato nemmeno all’altezza dei varchi presenti. Fanno eccezione i casi in cui le corsie delimitate da demarcazioni giallo-arancione o da punti luminosi costituiti da luci incassate accese conducono attraverso il varco.[^153]
 
-<sup>3</sup> Solo in caso di necessità, il conducente può fermarsi nelle corsie di emergenza e sugli spiazzi appositamente segnalati per veicoli in panne, altrimenti solo nei posti di parcheggio indicati con segnali. Gli occupanti del veicolo non devono accedere alla carreggiata.[^149]
+<sup>3</sup> Solo in caso di necessità, il conducente può fermarsi nelle corsie di emergenza e sugli spiazzi appositamente segnalati per veicoli in panne, altrimenti solo nei posti di parcheggio indicati con segnali. Gli occupanti del veicolo non devono accedere alla carreggiata.[^154]
 
-<sup>4</sup> Gli utenti delle autostrade e delle semiautostrade hanno la precedenza sui veicoli provenienti dalle strade di accesso. In caso di traffico fortemente rallentato si applica l’articolo 8 capoverso 5.[^150]
+<sup>4</sup> Gli utenti delle autostrade e delle semiautostrade hanno la precedenza sui veicoli provenienti dalle strade di accesso. In caso di traffico fortemente rallentato si applica l’articolo 8 capoverso 5.[^155]
 
 <sup>5</sup>
 
@@ -645,35 +647,35 @@ I conducenti, i passeggeri e gli ausiliari non devono cagionare alcun rumore evi
 - a. in caso di circolazione in colonna sulla corsia di sinistra o su quella centrale;
 - b. sui tratti che servono alla preselezione purché, per ogni corsia, siano indicati differenti luoghi di destinazione;
 - c. se la corsia di sinistra è delimitata da una linea di sicurezza (6.01) o, in presenza di una linea doppia (6.04), da una linea di sicurezza applicata sulla sinistra, fino al termine della demarcazione corrispondente, in particolare sulle corsie d’accelerazione delle entrate;
-- d. sulle corsie di decelerazione delle uscite.[^151]
+- d. sulle corsie di decelerazione delle uscite.[^156]
 
-<sup>6</sup> Sulle autostrade ad almeno tre corsie nello stesso senso, la corsia esterna sinistra può essere utilizzata soltanto da veicoli a motore che sono autorizzati a circolare ad oltre 100 km/h.[^152]
+<sup>6</sup> Sulle autostrade ad almeno tre corsie nello stesso senso, la corsia esterna sinistra può essere utilizzata soltanto da veicoli a motore che sono autorizzati a circolare ad oltre 100 km/h.[^157]
 
-<sup>7</sup> I veicoli che sulle autostrade e semiautostrade con almeno due corsie in una direzione circolano a passo d’uomo o sono fermi devono lasciare un corridoio libero per il passaggio dei veicoli della polizia, del servizio sanitario, del servizio antincendio, del servizio doganale e ausiliari tra la corsia di sinistra più esterna e quella situata alla sua destra.[^153]
+<sup>7</sup> I veicoli che sulle autostrade e semiautostrade con almeno due corsie in una direzione circolano a passo d’uomo o sono fermi devono lasciare un corridoio libero per il passaggio dei veicoli della polizia, del servizio sanitario, del servizio antincendio, del servizio doganale e ausiliari tra la corsia di sinistra più esterna e quella situata alla sua destra.[^158]
 
 ###### Art. 37 Strade a senso unico (art. 57 cpv. 1 LCStr)
 
 <sup>1</sup> Le strade a senso unico sono equiparate alla metà destra di una strada aperta al traffico nei due sensi.
 
-<sup>2</sup> Il conducente può passare a destra o a sinistra delle isole spartitraffico e degli ostacoli, come anche delle tranvie e delle ferrovie su strada in moto.
+<sup>2</sup> Il conducente può passare a destra o a sinistra delle isole spartitraffico e degli ostacoli, come anche del tram in moto.
 
 <sup>3</sup> La retromarcia è vietata, salvo nel parcheggiare, attaccare un rimorchio, ecc.
 
 ###### Art. 38 Strade a forte pendenza e strade di montagna (art. 45 LCStr)
 
-<sup>1</sup> Se, su strade a forte pendenza e su strade di montagna, veicoli dello stesso genere* non possono incrociare, il veicolo che discende deve fare marcia indietro, in quanto l’altro non si trovi vicino a uno spiazzo d’incrocio. L’incrocio di veicoli di diverso genere è disciplinato dall’articolo 9 capoverso 2 primo periodo.[^154]
+<sup>1</sup> Se, su strade a forte pendenza e su strade di montagna, veicoli dello stesso genere* non possono incrociare, il veicolo che discende deve fare marcia indietro, in quanto l’altro non si trovi vicino a uno spiazzo d’incrocio. L’incrocio di veicoli di diverso genere è disciplinato dall’articolo 9 capoverso 2 primo periodo.[^159]
 
-<sup>2</sup> ...[^155]
+<sup>2</sup> ...[^160]
 
-<sup>3</sup> Sulle strade postali di montagna, qualora l’incrocio o il sorpasso sia difficile, è obbligo attenersi ai cenni e alle istruzioni dei conducenti dei veicoli di linea.[^156]
+<sup>3</sup> Sulle strade postali di montagna, qualora l’incrocio o il sorpasso sia difficile, è obbligo attenersi ai cenni e alle istruzioni dei conducenti dei veicoli di linea.[^161]
 
-* ...[^157]
+* ...[^162]
 
 ###### Art. 39 Gallerie (art. 57 cpv. 1 LCStr)
 
-<sup>1</sup> Nelle gallerie è vietato fare retromarcia e invertire il senso di marcia.[^158]
+<sup>1</sup> Nelle gallerie è vietato fare retromarcia e invertire il senso di marcia.[^163]
 
-<sup>2</sup> Le luci del veicolo devono sempre essere tenute accese.[^159]
+<sup>2</sup> Le luci del veicolo devono sempre essere tenute accese.[^164]
 
 <sup>3</sup> I conducenti possono fermarsi solo in caso di necessità. Il motore deve essere spento immediatamente.
 
@@ -681,53 +683,53 @@ I conducenti, i passeggeri e gli ausiliari non devono cagionare alcun rumore evi
 
 <sup>1</sup> I ciclisti devono dare la precedenza, se da una ciclopista o da una corsia ciclabile accedono alla carreggiata attigua e se, sorpassando, lasciano la corsia.
 
-<sup>2</sup> I pedoni possono usare la ciclopista dove mancano i marciapiedi e le strade pedonali.[^160]
+<sup>2</sup> I pedoni possono usare la ciclopista dove mancano i marciapiedi e le strade pedonali.[^165]
 
-<sup>3</sup> I conducenti di altri veicoli possono circolare sulla corsia ciclabile delimitata da una linea discontinua (6.09) purché non ostacolino la circolazione dei velocipedi.[^161]
+<sup>3</sup> I conducenti di altri veicoli possono circolare sulla corsia ciclabile delimitata da una linea discontinua (6.09) purché non ostacolino la circolazione dei velocipedi.[^166]
 
-<sup>4</sup> Se devono attraversare una ciclopista o una corsia ciclabile all’infuori di intersezioni, per esempio per accedere a un immobile, i conducenti di altri veicoli devono dare la precedenza ai ciclisti.[^162]
+<sup>4</sup> Se devono attraversare una ciclopista o una corsia ciclabile all’infuori di intersezioni, per esempio per accedere a un immobile, i conducenti di altri veicoli devono dare la precedenza ai ciclisti.[^167]
 
-<sup>5</sup> Se una ciclopista corre a una distanza massima di 2 m lungo una carreggiata per il traffico dei veicoli a motore, per i ciclisti alle intersezioni vigono le norme di precedenza cui sottostanno i conducenti dei veicoli che circolano sulla carreggiata contigua. Quando svoltano, i conducenti dei veicoli a motore sulla carreggiata contigua devono dare la precedenza ai ciclisti.[^163]
+<sup>5</sup> Se una ciclopista corre a una distanza massima di 2 m lungo una carreggiata per il traffico dei veicoli a motore, per i ciclisti alle intersezioni vigono le norme di precedenza cui sottostanno i conducenti dei veicoli che circolano sulla carreggiata contigua. Quando svoltano, i conducenti dei veicoli a motore sulla carreggiata contigua devono dare la precedenza ai ciclisti.[^168]
 
 ###### Art. 41 Strade pedonali, marciapiedi (art. 43 cpv. 1 e 2 LCStr)
 
-<sup>1</sup> I velocipedi possono essere parcheggiati sul marciapiede se resta libero uno spazio almeno di 1,50 m per i pedoni.[^164]
+<sup>1</sup> I velocipedi possono essere parcheggiati sul marciapiede se resta libero uno spazio almeno di 1,50 m per i pedoni.[^169]
 
-<sup>1bis</sup> Se non è autorizzato espressamente mediante segnali o demarcazioni, è vietato parcheggiare altri veicoli sul marciapiede. In mancanza di siffatta segnaletica, è possibile parcheggiare sul marciapiede solamente per caricare o scaricare merci oppure per far salire o scendere i passeggeri dai veicoli; deve restare sempre libero uno spazio di almeno 1,50 m per i pedoni. Queste operazioni devono essere svolte nel più breve tempo possibile.[^165]
+<sup>1bis</sup> Se non è autorizzato espressamente mediante segnali o demarcazioni, è vietato parcheggiare altri veicoli sul marciapiede. In mancanza di siffatta segnaletica, è possibile parcheggiare sul marciapiede solamente per caricare o scaricare merci oppure per far salire o scendere i passeggeri dai veicoli; deve restare sempre libero uno spazio di almeno 1,50 m per i pedoni. Queste operazioni devono essere svolte nel più breve tempo possibile.[^170]
 
-<sup>2</sup> Il conducente che con il suo veicolo deve utilizzare il marciapiede è tenuto a osservare particolare prudenza verso i pedoni, gli utenti di mezzi simili a veicoli e altri aventi diritto; deve dare loro la precedenza.[^166]
+<sup>2</sup> Il conducente che con il suo veicolo deve utilizzare il marciapiede è tenuto a osservare particolare prudenza verso i pedoni, gli utenti di mezzi simili a veicoli e altri aventi diritto; deve dare loro la precedenza.[^171]
 
-<sup>3</sup> Le corsie pedonali longitudinali (6.19) demarcate sulla carreggiata possono essere usate dai veicoli solo se il traffico pedonale non ne è ostacolato.[^167]
+<sup>3</sup> Le corsie pedonali longitudinali (6.19) demarcate sulla carreggiata possono essere usate dai veicoli solo se il traffico pedonale non ne è ostacolato.[^172]
 
-<sup>4</sup> In mancanza di una ciclopista o di una corsia ciclabile, i fanciulli fino a 12 anni possono circolare in velocipede su strade pedonali e marciapiedi. Essi devono adeguare la velocità e il modo di circolare alle circostanze. In particolare, devono avere riguardo per i pedoni e dare loro la precedenza.[^168]
+<sup>4</sup> In mancanza di una ciclopista o di una corsia ciclabile, i fanciulli fino a 12 anni possono circolare in velocipede su strade pedonali e marciapiedi. Essi devono adeguare la velocità e il modo di circolare alle circostanze. In particolare, devono avere riguardo per i pedoni e dare loro la precedenza.[^173]
 
-###### Art. 41a[^169] Quartieri residenziali o analoghi (art. 57 cpv. 1 LCStr)
+###### Art. 41a[^174] Quartieri residenziali o analoghi (art. 57 cpv. 1 LCStr)
 
 Sulle strade secondarie nei quartieri residenziali oppure sulle strade secondarie a circolazione parzialmente limitata, i conducenti di veicoli devono usare speciale prudenza e avere riguardo verso gli altri.
 
-###### Art. 41b[^170] Aree con percorso rotatorio obbligato (art. 57 cpv. 1 LCStr)<sup>[^171]</sup>
+###### Art. 41b[^175] Aree con percorso rotatorio obbligato (art. 57 cpv. 1 LCStr)<sup>[^176]</sup>
 
 <sup>1</sup> Prima di entrare in un’area con percorso rotatorio obbligato (segnale 2.41.1 in relazione con il segnale 3.02), il conducente deve rallentare e dare la precedenza ai veicoli che arrivano da sinistra nella rotatoria.
 
 <sup>2</sup> All’entrata nell’area con percorso rotatorio obbligato e, se non segue nessun cambiamento di corsia, all’interno della rotatoria il conducente non deve segnalare la direzione. Tuttavia deve segnalare la direzione quando lascia la rotatoria.
 
-<sup>3</sup> Nelle aree con percorso rotatorio obbligato i ciclisti possono derogare dall’obbligo di circolare a destra.[^172]
+<sup>3</sup> Nelle aree con percorso rotatorio obbligato i ciclisti possono derogare dall’obbligo di circolare a destra.[^177]
 
 ## Capo quinto: Categorie speciali di veicoli
 
-###### Art. 42 Motoveicoli, ciclomotori e velocipedi: in generale (art. 19 cpv. 1, 46 cpv. 4, 47 cpv. 2 LCStr)[^173]
+###### Art. 42 Motoveicoli, ciclomotori e velocipedi: in generale (art. 19 cpv. 1, 46 cpv. 4, 47 cpv. 2 LCStr)[^178]
 
-<sup>1</sup> I motociclisti e i ciclisti devono occupare il posto loro destinato. I fanciulli possono usare un velocipede solo se riescono a pedalare.[^174]
+<sup>1</sup> I motociclisti e i ciclisti devono occupare il posto loro destinato. I fanciulli possono usare un velocipede solo se riescono a pedalare.[^179]
 
 <sup>2</sup> I conducenti di motoveicoli e ciclisti non possono trasportare oggetti che impediscano loro di fare le segnalazioni o mettano in pericolo gli altri utenti della strada. La larghezza degli oggetti trasportati non deve superare 1 m.
 
-<sup>3</sup> I ciclisti possono avanzare sulla destra di una colonna di veicoli a motore se vi è sufficiente spazio libero; è loro vietato di avanzare tra i veicoli della colonna. Essi non devono impedire alla colonna di proseguire né segnatamente porsi davanti a veicoli fermi.[^175]
+<sup>3</sup> I ciclisti possono avanzare sulla destra di una colonna di veicoli a motore se vi è sufficiente spazio libero; è loro vietato di avanzare tra i veicoli della colonna. Essi non devono impedire alla colonna di proseguire né segnatamente porsi davanti a veicoli fermi.[^180]
 
-<sup>4</sup> I conducenti di ciclomotori e i conducenti di risciò elettrici la cui larghezza non supera 1,00 m devono attenersi alle norme per i ciclisti. Devono inoltre rispettare le velocità massime generali e quelle segnalate.[^176]
+<sup>4</sup> I conducenti di ciclomotori e i conducenti di risciò elettrici la cui larghezza non supera 1,00 m devono attenersi alle norme per i ciclisti. Devono inoltre rispettare le velocità massime generali e quelle segnalate.[^181]
 
-<sup>5</sup> Qualora siano esclusi dall’obbligo di utilizzare ciclopiste (art. 64*a* cpv. 3 OSStr[^177]), i conducenti di ciclomotori pesanti e veloci nonché di risciò elettrici la cui larghezza non supera 1,00 m possono circolare sulla carreggiata adiacente.[^178]
+<sup>5</sup> Qualora siano esclusi dall’obbligo di utilizzare ciclopiste (art. 64*a* cpv. 3 OSStr[^182]), i conducenti di ciclomotori pesanti e veloci nonché di risciò elettrici la cui larghezza non supera 1,00 m possono circolare sulla carreggiata adiacente.[^183]
 
-###### Art. 43[^179] Motoveicoli, ciclomotori e velocipedi: circolazione in fila indiana (art. 46 cpv. 2, e 47 cpv. 1 LCStr)
+###### Art. 43[^184] Motoveicoli, ciclomotori e velocipedi: circolazione in fila indiana (art. 46 cpv. 2, e 47 cpv. 1 LCStr)
 
 <sup>1</sup>
 
@@ -735,25 +737,24 @@ I conducenti di velocipedi e di ciclomotori non devono circolare accanto ad altr
 
 - a. se circolano in formazione chiusa di oltre dieci velocipedi o ciclomotori;
 - b. se la circolazione dei velocipedi e dei ciclomotori è densa;
-
 - c. sulle ciclopiste e sulle piste di cicloturismo indicate da segnali su strade secondarie;
-- d.[^180] nelle zone d’incontro.[^181]
+- d.[^185] nelle zone d’incontro.[^186]
 
 <sup>2</sup> I conducenti di motoveicoli non devono circolare né affiancati, né accanto a velocipedi o a ciclomotori. I ciclisti e i conducenti di ciclomotori non devono circolare accanto a motoveicoli.
 
-###### Art. 43a[^182] Sedie a rotelle e monopattini autobilanciati (art. 43 cpv. 2 LCStr)[^183]
+###### Art. 43a[^187] Sedie a rotelle e monopattini autobilanciati (art. 43 cpv. 2 LCStr)[^188]
 
-<sup>1</sup> Sulle aree di traffico destinate ai pedoni, l’uso di sedie a rotelle non motorizzate è consentito a chiunque, mentre le sedie a rotelle motorizzate e i monopattini autobilanciati possono essere utilizzati soltanto da persone con ridotte capacità deambulatorie. In questi casi si applicano per analogia le disposizioni vigenti per i pedoni. La velocità e il modo di circolare vanno adeguati alle circostanze.[^184]
+<sup>1</sup> Sulle aree di traffico destinate ai pedoni, l’uso di sedie a rotelle non motorizzate è consentito a chiunque, mentre le sedie a rotelle motorizzate e i monopattini autobilanciati possono essere utilizzati soltanto da persone con ridotte capacità deambulatorie. In questi casi si applicano per analogia le disposizioni vigenti per i pedoni. La velocità e il modo di circolare vanno adeguati alle circostanze.[^189]
 
 <sup>2</sup> Le sedie a rotelle per invalidi possono essere utilizzate sulle superfici riservate ai veicoli. In questo caso si applicano per analogia le disposizioni in vigore per i ciclisti. Quando circolano sulla carreggiata o su una ciclopista, le sedie a rotelle per invalidi devono essere provviste, di notte e in caso di cattive condizioni di visibilità, di una luce ben visibile, bianca davanti e rossa dietro.
 
-###### Art. 44[^185]
+###### Art. 44[^190]
 
 ###### Art. 45 Tranvie e ferrovie su strada (art. 48 LCStr)
 
-<sup>1</sup> I conducenti di tranvie e di ferrovie su strada devono circolare con speciale prudenza quando voltano al capolinea, cambiano il lato della carreggiata, incrociano su una strada stretta o circolano in senso inverso al traffico. Prima di sorpassare, essi devono assicurarsi che lo spazio è sufficiente.
+<sup>1</sup> I conducenti del tram[^191] devono circolare con speciale prudenza quando voltano al capolinea, cambiano il lato della carreggiata, incrociano su una strada stretta o circolano in senso inverso al traffico. Prima di sorpassare, essi devono assicurarsi che lo spazio è sufficiente.
 
-<sup>2</sup> Essi danno la precedenza ai veicoli del servizio antincendio, del servizio sanitario, della polizia e del servizio doganale che si annunciano con gli speciali segnalatori. Circolando su una strada secondaria, essi devono dare la precedenza quando si immettono in una principale.[^186]
+<sup>2</sup> Essi danno la precedenza ai veicoli del servizio antincendio, del servizio sanitario, della polizia e del servizio doganale che si annunciano con gli speciali segnalatori. Circolando su una strada secondaria, essi devono dare la precedenza quando si immettono in una principale.[^192]
 
 <sup>3</sup> Ogni qualvolta sia richiesto dalla sicurezza del traffico segnatamente prima della partenza, essi devono avvertire gli utenti della strada con i loro avvisatori luminosi o acustici.
 
@@ -767,41 +768,41 @@ I conducenti di velocipedi e di ciclomotori non devono circolare accanto ad altr
 
 <sup>2</sup> I pedoni evitano di sostare inutilmente sulla carreggiata, soprattutto nei punti senza visuale e stretti, sulle intersezioni, di notte o per cattivo tempo.
 
-<sup>2bis</sup> Per attività, segnatamente giuochi, praticate su un’area delimitata, può essere utilizzata l’area di traffico destinata ai pedoni e su strade secondarie con poco traffico (ad es. nei quartieri d’abitazione) tutta la superficie della carreggiata, nella misura in cui non vengono ostacolati o messi in pericolo gli altri utenti della strada.[^187]
+<sup>2bis</sup> Per attività, segnatamente giuochi, praticate su un’area delimitata, può essere utilizzata l’area di traffico destinata ai pedoni e su strade secondarie con poco traffico (ad es. nei quartieri d’abitazione) tutta la superficie della carreggiata, nella misura in cui non vengono ostacolati o messi in pericolo gli altri utenti della strada.[^193]
 
-<sup>3</sup> Alle fermate delle tranvie e delle ferrovie su strada, sprovviste di banchina, i pedoni possono lasciare il marciapiede solo dopo che il veicolo si sia fermato.
+<sup>3</sup> Alle fermate del tram, sprovviste di banchina, i pedoni possono lasciare il marciapiede solo dopo che il veicolo si sia fermato.
 
 ###### Art. 47 Attraversamento della carreggiata (art. 49 cpv. 2 LCStr)
 
 <sup>1</sup> I pedoni devono accedere alla carreggiata con prudenza, soprattutto davanti e dietro un veicolo fermo; essi devono attraversare la strada rapidamente. Essi devono usare passaggi pedonali, cavalcavia o sottopassaggi che distino meno di 50 m.
 
-<sup>2</sup> Sui passaggi pedonali senza regolazione del traffico, il pedone ha la precedenza, salvo rispetto alle tranvie e alle ferrovie su strada. Tuttavia non può avvalersi della precedenza se il veicolo è già così vicino da non potersi più fermare per tempo.[^188]
+<sup>2</sup> Sui passaggi pedonali senza regolazione del traffico, il pedone ha la precedenza, salvo rispetto al tram[^194]. Tuttavia non può avvalersi della precedenza se il veicolo è già così vicino da non potersi più fermare per tempo.[^195]
 
-<sup>3</sup> Dove il passaggio pedonale, senza regolazione del traffico, è suddiviso da un’isola spartitraffico, ciascuna parte è considerata come un passaggio pedonale indipendente.[^189]
+<sup>3</sup> Dove il passaggio pedonale, senza regolazione del traffico, è suddiviso da un’isola spartitraffico, ciascuna parte è considerata come un passaggio pedonale indipendente.[^196]
 
-<sup>4</sup> ...[^190]
+<sup>4</sup> ...[^197]
 
 <sup>5</sup> Fuori dai passaggi pedonali, i pedoni devono dare la precedenza ai veicoli.
 
-<sup>6</sup> ...[^191]
+<sup>6</sup> ...[^198]
 
 ###### Art. 48 Casi speciali (art. 49 LCStr)
 
 <sup>1</sup> Le persone che spingono carri a mano, di larghezza non superiore a 1 m, carrozzelle per bambini, sedie a rotelle per invalidi o velocipedi devono osservare almeno le norme e i segnali per i pedoni. Sulla carreggiata, tuttavia, esse devono sempre procedere in fila indiana.
 
-<sup>1bis</sup> L’impiego di sci e di slitte come mezzi di circolazione è permesso dove è di uso locale.[^192]
+<sup>1bis</sup> L’impiego di sci e di slitte come mezzi di circolazione è permesso dove è di uso locale.[^199]
 
-<sup>2</sup> ...[^193]
+<sup>2</sup> ...[^200]
 
-<sup>3</sup> Le persone che lavorano sulla carreggiata o nello spazio della stessa devono, se necessario, collocare segnali; in caso di lavori di pianificazione, costruzione o manutenzione devono indossare abiti fluorescenti e catarifrangenti che le rendano ben visibili sia di giorno sia di notte.[^194]
+<sup>3</sup> Le persone che lavorano sulla carreggiata o nello spazio della stessa devono, se necessario, collocare segnali; in caso di lavori di pianificazione, costruzione o manutenzione devono indossare abiti fluorescenti e catarifrangenti che le rendano ben visibili sia di giorno sia di notte.[^201]
 
-<sup>4</sup> ...[^195]
+<sup>4</sup> ...[^202]
 
-###### Art. 49[^196]
+###### Art. 49[^203]
 
-## Capo 1a: Utenti di mezzi simili a veicoli[^197]
+## Capo 1a: Utenti di mezzi simili a veicoli[^204]
 
-###### Art. 50[^198] Uso della strada
+###### Art. 50[^205] Uso della strada
 
 <sup>1</sup>
 
@@ -814,9 +815,9 @@ I mezzi simili a veicoli possono essere impiegati come mezzi di circolazione per
 
 <sup>2</sup> Per attività, segnatamente giuochi, praticate su un’area delimitata, può essere utilizzata l’area di traffico destinata ai pedoni e su strade secondarie con poco traffico (ad es. nei quartieri d’abitazione) tutta la superficie della carreggiata, nella misura in cui non vengono ostacolati o messi in pericolo gli altri utenti della strada.
 
-<sup>3</sup> ...[^199]
+<sup>3</sup> ...[^206]
 
-###### Art. 50a[^200] Uso come mezzo di circolazione
+###### Art. 50a[^207] Uso come mezzo di circolazione
 
 <sup>1</sup> Agli utenti di mezzi simili a veicoli si applicano le norme di circolazione vigenti per i pedoni.
 
@@ -848,7 +849,7 @@ I mezzi simili a veicoli possono essere impiegati come mezzi di circolazione per
 
 <sup>1</sup> Per quanto possibile, le colonne di cavalli montati, le mandrie e i greggi devono essere frazionati per agevolare il sorpasso ai veicoli.
 
-<sup>2</sup> Di notte o se le condizioni atmosferiche lo esigono, chi va a cavallo o conduce animali deve portare sulla parte rivolta al traffico almeno una luce gialla anabbagliante, visibile davanti e di dietro. Inoltre la cavalcatura dev’essere munita di gambali catarifrangenti. Le colonne di cavallerizzi e i gruppi di animali devono portare, a sinistra, almeno una luce gialla davanti e di dietro.[^201]
+<sup>2</sup> Di notte o se le condizioni atmosferiche lo esigono, chi va a cavallo o conduce animali deve portare sulla parte rivolta al traffico almeno una luce gialla anabbagliante, visibile davanti e di dietro. Inoltre la cavalcatura dev’essere munita di gambali catarifrangenti. Le colonne di cavallerizzi e i gruppi di animali devono portare, a sinistra, almeno una luce gialla davanti e di dietro.[^208]
 
 # Parte terza: Comportamento in caso d’infortunio
 
@@ -858,7 +859,7 @@ I mezzi simili a veicoli possono essere impiegati come mezzi di circolazione per
 
 <sup>2</sup> La polizia deve essere subito avvertita, se un pericolo non può essere eliminato immediatamente, in particolare se liquidi dispersisi possono inquinare fiumi e laghi o acque sotterranee. Qualora l’esercizio ferroviario sia ostacolato, ad esempio se veicoli o il loro carico cadono sugli impianti ferroviari, l’amministrazione della ferrovia deve essere subito informata.
 
-<sup>3</sup> ...[^202]
+<sup>3</sup> ...[^209]
 
 ###### Art. 55 Infortuni con danni alle persone (art. 51 cpv. 1 e 2 LCStr)
 
@@ -866,17 +867,17 @@ I mezzi simili a veicoli possono essere impiegati come mezzi di circolazione per
 
 <sup>2</sup> Non è necessario avvertire la polizia, se si tratta solo di escoriazioni o di lievi contusioni; tuttavia, l’autore del danno deve indicare al ferito il nome e l’indirizzo. La polizia non deve parimente essere avvertita, se solo il conducente, i suoi parenti o i membri della comunione domestica sono stati feriti in modo insignificante e nessun terzo è coinvolto nell’infortunio.
 
-<sup>3</sup> ...[^203]
+<sup>3</sup> ...[^210]
 
 ###### Art. 56 Accertamento dei fatti (art. 51 cpv. 2 e 3 LCStr)
 
 <sup>1</sup> Sul luogo dell’infortunio, lo stato di fatto non può essere modificato prima dell’arrivo della polizia che per proteggere i feriti o garantire la sicurezza del traffico. Prima di spostare le vittime o le cose, è necessario segnare sulla strada la loro posizione.
 
-<sup>1bis</sup> La polizia procede agli accertamenti in caso di incidenti della circolazione che devono essere annunciati secondo l’articolo 51 LCStr; negli altri casi, deve compiere gli accertamenti qualora una persona implicata lo richieda. È fatta salva l’azione penale.[^204]
+<sup>1bis</sup> La polizia procede agli accertamenti in caso di incidenti della circolazione che devono essere annunciati secondo l’articolo 51 LCStr; negli altri casi, deve compiere gli accertamenti qualora una persona implicata lo richieda. È fatta salva l’azione penale.[^211]
 
 <sup>2</sup> Se una parte lesa vuole chiamare la polizia, sebbene non vi sia obbligo, le altre persone coinvolte devono collaborare all’accertamento dei fatti, sino a quando sono congedate dalla polizia.
 
-<sup>3</sup> I conducenti di veicoli del servizio antincendio, del servizio sanitario, della polizia e del servizio doganale in corse urgenti e i conducenti dei veicoli delle aziende di trasporto pubbliche in corse soggette a orario possono proseguire, se l’aiuto ai feriti e l’accertamento dei fatti sono garantiti.[^205]
+<sup>3</sup> I conducenti di veicoli del servizio antincendio, del servizio sanitario, della polizia e del servizio doganale in corse urgenti e i conducenti dei veicoli delle aziende di trasporto pubbliche in corse soggette a orario possono proseguire, se l’aiuto ai feriti e l’accertamento dei fatti sono garantiti.[^212]
 
 <sup>4</sup> Il conducente che apprende di essere stato o di poter essere stato coinvolto in un infortunio deve ritornare immediatamente sul luogo dell’infortunio o annunciarsi presso il posto di polizia più vicino.
 
@@ -888,46 +889,46 @@ I mezzi simili a veicoli possono essere impiegati come mezzi di circolazione per
 
 ###### Art. 57 In generale (art. 29 LCStr)
 
-<sup>1</sup> Il conducente deve accertarsi che il veicolo e il carico siano conformi alle prescrizioni e che il veicolo sia provvisto dei necessari accessori, come il segnale di veicolo fermo.[^206]
+<sup>1</sup> Il conducente deve accertarsi che il veicolo e il carico siano conformi alle prescrizioni e che il veicolo sia provvisto dei necessari accessori, come il segnale di veicolo fermo.[^213]
 
-<sup>2</sup> Le targhe di controllo, il disco di velocità massima e simili devono essere ben leggibili; i dispositivi delle luci, i catarifrangenti, i vetri e gli specchi retrovisori devono essere puliti. Il carico, i portacarichi, le attrezzature di lavoro e oggetti analoghi non devono celare né le targhe né i dispositivi d’illuminazione.[^207] [^208]
+<sup>2</sup> Le targhe di controllo, il disco di velocità massima e simili devono essere ben leggibili; i dispositivi delle luci, i catarifrangenti, i vetri e gli specchi retrovisori devono essere puliti. Il carico, i portacarichi, le attrezzature di lavoro e oggetti analoghi non devono celare né le targhe né i dispositivi d’illuminazione.[^214] [^215]
 
 <sup>3</sup> Se, durante la circolazione, si manifestano difetti poco gravi, il conducente può proseguire con speciale prudenza; la riparazione deve essere effettuata senza indugio.
 
-<sup>4</sup> I veicoli a motore in costruzione, in trasformazione o in riparazione possono circolare per trasferimenti, qualora almeno il dispositivo di guida e i freni diano le necessarie garanzie di sicurezza, il veicolo sia provvisto della luce di fermata, le luci, durante la notte o per cattivo tempo, corrispondano alle prescrizioni e il rumore non sia eccessivo.[^209]
+<sup>4</sup> I veicoli a motore in costruzione, in trasformazione o in riparazione possono circolare per trasferimenti, qualora almeno il dispositivo di guida e i freni diano le necessarie garanzie di sicurezza, il veicolo sia provvisto della luce di fermata, le luci, durante la notte o per cattivo tempo, corrispondano alle prescrizioni e il rumore non sia eccessivo.[^216]
 
 ###### Art. 58 Misure di protezione (art. 29 LCStr)
 
-<sup>1</sup> Parti integranti, attrezzature di lavoro o carichi, che possono diventare pericolosi in caso di collisione, specialmente se hanno punte, lame o angoli vivi, devono essere muniti di dispositivi protettivi.[^210]
+<sup>1</sup> Parti integranti, attrezzature di lavoro o carichi, che possono diventare pericolosi in caso di collisione, specialmente se hanno punte, lame o angoli vivi, devono essere muniti di dispositivi protettivi.[^217]
 
-<sup>2</sup> Se carichi, singole parti o rimorchi sporgono lateralmente dalla sagoma del veicolo in modo poco visibile, i punti esterni devono essere contrassegnati chiaramente, di giorno con banderuole o pannelli, di notte e quando le condizioni atmosferiche lo esigono con luci o catarifrangenti di colore bianco davanti e rosso dietro; i catarifrangenti non possono essere collocati a più di 90 cm dal suolo. In caso di trasporti eccezionali, i carichi o i rimorchi eccessivamente larghi devono essere segnalati mediante banderuole o pannelli rettangolari di almeno 40 cm di lato e recanti strisce oblique rosse e bianche larghe 10 cm circa; di notte e quando le condizioni atmosferiche lo esigono, detti contrassegni devono essere illuminati o completati da luci d’ingombro.[^211]
+<sup>2</sup> Se carichi, singole parti o rimorchi sporgono lateralmente dalla sagoma del veicolo in modo poco visibile, i punti esterni devono essere contrassegnati chiaramente, di giorno con banderuole o pannelli, di notte e quando le condizioni atmosferiche lo esigono con luci o catarifrangenti di colore bianco davanti e rosso dietro; i catarifrangenti non possono essere collocati a più di 90 cm dal suolo. In caso di trasporti eccezionali, i carichi o i rimorchi eccessivamente larghi devono essere segnalati mediante banderuole o pannelli rettangolari di almeno 40 cm di lato e recanti strisce oblique rosse e bianche larghe 10 cm circa; di notte e quando le condizioni atmosferiche lo esigono, detti contrassegni devono essere illuminati o completati da luci d’ingombro.[^218]
 
-<sup>2bis</sup> L’estremità di carichi o singole parti che sporgono posteriormente di oltre 1 m dal veicolo deve essere contrassegnata chiaramente.[^212]
+<sup>2bis</sup> L’estremità di carichi o singole parti che sporgono posteriormente di oltre 1 m dal veicolo deve essere contrassegnata chiaramente.[^219]
 
 <sup>3</sup> Durante la circolazione, le parti mobili, come bracci di gru e ganci, devono essere immobilizzate e le forche sollevatrici vanno fissate verticalmente o munite di casse protettrici ben visibili.
 
-<sup>4</sup> ...[^213]
+<sup>4</sup> ...[^220]
 
-<sup>5</sup> I veicoli a motore trainanti carichi o rimorchi che impediscono la visibilità devono essere muniti esteriormente a sinistra e a destra di un retrovisore che consenta al conducente di osservare la carreggiata a lato dei carichi o dei rimorchi e verso il retro su una distanza di almeno 100 m.[^214]
+<sup>5</sup> I veicoli a motore trainanti carichi o rimorchi che impediscono la visibilità devono essere muniti esteriormente a sinistra e a destra di un retrovisore che consenta al conducente di osservare la carreggiata a lato dei carichi o dei rimorchi e verso il retro su una distanza di almeno 100 m.[^221]
 
-<sup>6</sup> I dispositivi pieghevoli o retraibili per ridurre la resistenza aerodinamica (art. 38 cpv. 1 lett. s OETV[^215]) che sporgono sul retro del veicolo più di 500 mm oltre la lunghezza massima autorizzata devono essere retratti su strade con una velocità massima segnalata di 50 km/h o inferiore.[^216]
+<sup>6</sup> I dispositivi pieghevoli o retraibili per ridurre la resistenza aerodinamica (art. 38 cpv. 1 lett. s OETV[^222]) che sporgono sul retro del veicolo più di 500 mm oltre la lunghezza massima autorizzata devono essere retratti su strade con una velocità massima segnalata di 50 km/h o inferiore.[^223]
 
-###### Art. 59[^217] Protezione della carreggiata (art. 29 LCStr)
+###### Art. 59[^224] Protezione della carreggiata (art. 29 LCStr)
 
 Il conducente di un veicolo deve evitare di sporcare la carreggiata in qualsiasi modo. La carreggiata che sia stata sporcata deve essere segnalata agli altri utenti della strada e pulita rapidamente.
 
-<sup>6</sup> I dispositivi pieghevoli o retraibili per ridurre la resistenza aerodinamica (art. 38 cpv. 1 lett. s OETV[^218]) che sporgono sul retro del veicolo più di 500 mm oltre la lunghezza massima autorizzata devono essere retratti su strade con una velocità massima segnalata di 50 km/h o inferiore.[^219]
+<sup>6</sup> I dispositivi pieghevoli o retraibili per ridurre la resistenza aerodinamica (art. 38 cpv. 1 lett. s OETV[^225]) che sporgono sul retro del veicolo più di 500 mm oltre la lunghezza massima autorizzata devono essere retratti su strade con una velocità massima segnalata di 50 km/h o inferiore.[^226]
 
-### I. a[^220] Emissioni dei gas di scarico. <br>Manutenzione del sistema antinquinamento dei veicoli
+### I. a[^227] Emissioni dei gas di scarico. <br>Manutenzione del sistema antinquinamento dei veicoli
 
-###### Art. 59a[^221] Obbligo di manutenzione del sistema antinquinamento
+###### Art. 59a[^228] Obbligo di manutenzione del sistema antinquinamento
 
 <sup>1</sup>
 
 Gli autoveicoli immatricolati in Svizzera sono sottoposti all’obbligo di manutenzione del sistema antinquinamento (art. 35 OETV). Fanno eccezione:
 
 - a. gli autoveicoli provvisti di un sistema di diagnosi «On Board» riconosciuto (sistema OBD);
-- b.[^222] gli autoveicoli equipaggiati di motore ad accensione comandata aventi una velocità massima per costruzione inferiore a 50 km/h nonché gli autoveicoli pesanti equipaggiati di motore ad accensione comandata;
+- b.[^229] gli autoveicoli equipaggiati di motore ad accensione comandata aventi una velocità massima per costruzione inferiore a 50 km/h nonché gli autoveicoli pesanti equipaggiati di motore ad accensione comandata;
 - c. i carri di lavoro agricoli e forestali;
 - d. gli autoveicoli immatricolati per la prima volta prima del 1° gennaio 1976;
 - e. i veicoli di detentori che beneficiano di privilegi e immunità diplomatiche o consolari.
@@ -940,7 +941,7 @@ Un sistema OBD è riconosciuto nel caso dei seguenti autoveicoli:
 - b. autoveicoli leggeri equipaggiati di motore ad accensione per compressione che soddisfano almeno le prescrizioni sui gas di scarico Euro 4;
 - c. autoveicoli pesanti che soddisfano almeno le prescrizioni sui gas di scarico Euro 4 e immatricolati per la prima volta dopo il 30 settembre 2006.
 
-###### Art. 59b[^223]
+###### Art. 59b[^230]
 
 Il detentore di un veicolo sottoposto all’obbligo di manutenzione del sistema antinquinamento deve fare effettuare un servizio di manutenzione entro i termini seguenti:
 
@@ -951,7 +952,7 @@ Il detentore di un veicolo sottoposto all’obbligo di manutenzione del sistema 
 - b. per gli autoveicoli equipaggiati di un motore ad accensione per compressione aventi una velocità massima per costruzione superiore a 30 km/h: ogni 24 mesi;
 - c. per gli autoveicoli equipaggiati di un motore ad accensione per compressione aventi una velocità massima per costruzione pari o inferiore a 30 km/h: ogni 48 mesi.
 
-###### Art. 59c[^224] Obblighi del conducente e del detentore
+###### Art. 59c[^231] Obblighi del conducente e del detentore
 
 <sup>1</sup> Il conducente di un veicolo sottoposto all’obbligo di manutenzione del sistema antinquinamento deve portare seco il documento di manutenzione del sistema antinquinamento e presentarlo, su richiesta, agli organi incaricati del controllo.
 
@@ -959,13 +960,13 @@ Il detentore di un veicolo sottoposto all’obbligo di manutenzione del sistema 
 
 ### II. Passeggeri
 
-###### Art. 60[^225] In generale (art. 30 cpv. 1 LCStr)
+###### Art. 60[^232] In generale (art. 30 cpv. 1 LCStr)
 
-<sup>1</sup> ...[^226]
+<sup>1</sup> ...[^233]
 
-<sup>2</sup> Il numero di persone trasportate in e su veicoli a motore e i loro rimorchi non deve superare quello dei posti autorizzati. Durante la corsa devono essere utilizzati i posti autorizzati; negli autobus è permesso lasciare per breve tempo il posto a sedere.[^227]
+<sup>2</sup> Il numero di persone trasportate in e su veicoli a motore e i loro rimorchi non deve superare quello dei posti autorizzati. Durante la corsa devono essere utilizzati i posti autorizzati; negli autobus è permesso lasciare per breve tempo il posto a sedere.[^234]
 
-<sup>3</sup> Sui veicoli cingolati possono essere eccezionalmente trasportati feriti e altre persone addette a prestare assistenza al di fuori dei posti a sedere ammessi, se è garantita una protezione adeguata.[^228]
+<sup>3</sup> Sui veicoli cingolati possono essere eccezionalmente trasportati feriti e altre persone addette a prestare assistenza al di fuori dei posti a sedere ammessi, se è garantita una protezione adeguata.[^235]
 
 <sup>4</sup> È vietato trasportare persone in compartimenti di autoveicoli che non si possono aprire dall’interno; sono eccettuati i trasporti di polizia.
 
@@ -973,7 +974,7 @@ Il detentore di un veicolo sottoposto all’obbligo di manutenzione del sistema 
 
 <sup>6</sup> Conducenti e passeggeri non possono far sporgere né gettare alcun oggetto dal veicolo, salvo nei cortei su percorso chiuso.
 
-###### Art. 61[^229] Passeggeri su veicoli adibiti al trasporto di cose e su veicoli agricoli e forestali (art. 30 cpv. 1 LCStr)
+###### Art. 61[^236] Passeggeri su veicoli adibiti al trasporto di cose e su veicoli agricoli e forestali (art. 30 cpv. 1 LCStr)
 
 <sup>1</sup> Sui posti in piedi autorizzati dei veicoli adibiti al trasporto di cose può essere trasportato solamente il personale necessario per caricare, scaricare e sorvegliare il carico.
 
@@ -982,17 +983,17 @@ Il detentore di un veicolo sottoposto all’obbligo di manutenzione del sistema 
 Sui seguenti veicoli, i fanciulli fino a 7 anni devono essere sorvegliati da un passeggero di età superiore a 14 anni oppure viaggiare in un seggiolino per fanciulli sicuro:
 
 - a. sui veicoli a motore agricoli e forestali e i loro rimorchi;
-- b. sui trattori industriali con una velocità massima di 40 km/h, sui carri con motore e sui carri di lavoro come anche i loro rimorchi, nella misura in cui sono utilizzati per trasporti agricoli e forestali.[^230]
+- b. sui trattori industriali con una velocità massima di 40 km/h, sui carri con motore e sui carri di lavoro come anche i loro rimorchi, nella misura in cui sono utilizzati per trasporti agricoli e forestali.[^237]
 
-<sup>3</sup> Sui veicoli di cui al capoverso 2 possono essere trasportate per brevi tratti persone nel quadro dell’articolo 86 capoverso 1 lettera c anche sul ponte di carico e sul carico, quando è garantita un’adeguata protezione e i posti autorizzati non sono sufficienti.[^231]
+<sup>3</sup> Sui veicoli di cui al capoverso 2 possono essere trasportate per brevi tratti persone nel quadro dell’articolo 86 capoverso 1 lettera c anche sul ponte di carico e sul carico, quando è garantita un’adeguata protezione e i posti autorizzati non sono sufficienti.[^238]
 
-<sup>4</sup> Per interventi del servizio antincendio, della protezione civile o della polizia, per spostamenti con veicoli cingolati o l’impiego di veicoli militari nel quadro di manifestazioni non militari né controllate dal Dipartimento federale della difesa, della protezione della popolazione e dello sport oppure per traslochi e simili, l’autorità cantonale può permettere altri trasporti di persone su autoveicoli adibiti al trasporto di cose, su veicoli agricoli e forestali e relativi rimorchi. Essa prescrive i necessari provvedimenti di sicurezza.[^232]
+<sup>4</sup> Per interventi del servizio antincendio, della protezione civile o della polizia, per spostamenti con veicoli cingolati o l’impiego di veicoli militari nel quadro di manifestazioni non militari né controllate dal Dipartimento federale della difesa, della protezione della popolazione e dello sport oppure per traslochi e simili, l’autorità cantonale può permettere altri trasporti di persone su autoveicoli adibiti al trasporto di cose, su veicoli agricoli e forestali e relativi rimorchi. Essa prescrive i necessari provvedimenti di sicurezza.[^239]
 
 <sup>5</sup> Più di nove persone possono essere trasportate su autoveicoli adibiti al trasporto di cose o autotreni soltanto se ciò è previsto nella licenza di circolazione; ne è presupposto una sufficiente assicurazione sulla responsabilità civile.
 
-###### Art. 62[^233]
+###### Art. 62[^240]
 
-###### Art. 63[^234] Passeggeri su motoveicoli e velocipedi (art. 30 cpv. 1 LCStr)
+###### Art. 63[^241] Passeggeri su motoveicoli e velocipedi (art. 30 cpv. 1 LCStr)
 
 <sup>1</sup> I passeggeri dei motoveicoli nonché dei quadricicli leggeri a motore, dei quadricicli a motore e dei veicoli a motore a tre ruote simili a motoveicoli devono sedersi a cavalcioni e devono poter utilizzare predellini e poggiapiedi. Un fanciullo al di sotto dei sette anni può prendere posto soltanto su un apposito sedile autorizzato dall’autorità d’ammissione.
 
@@ -1004,29 +1005,29 @@ I ciclisti di almeno 16 anni possono trasportare:
 
 - a. tante persone quanti sono i posti a sedere disponibili; i fanciulli possono essere trasportati soltanto su posti adatti alla loro altezza;
 - b.
-  su un elemento rimorchiato ai sensi dell’articolo 210 capoverso 5 OETV[^235] collegato a un velocipede a uno o due posti:
+  su un elemento rimorchiato ai sensi dell’articolo 210 capoverso 5 OETV[^242] collegato a un velocipede a uno o due posti:
   - 1. un fanciullo, se è in grado di pedalare restando seduto, o
   - 2. una persona disabile in sedia a rotelle;
 - c. su una speciale combinazione velocipede-sedia a rotelle: una persona disabile; oppure
-- d. su un rimorchio per velocipedi collegato a un velocipede a uno o due posti: al massimo due fanciulli sistemati su sedili protetti.[^236]
+- d. su un rimorchio per velocipedi collegato a un velocipede a uno o due posti: al massimo due fanciulli sistemati su sedili protetti.[^243]
 
 <sup>4</sup> Oltre alle possibilità di cui nel capoverso 3, i ciclisti di almeno 16 anni possono trasportare un fanciullo su un seggiolino sicuro. Il seggiolino, in particolare, deve proteggere le gambe del fanciullo e non intralciare i movimenti del conducente.
 
-<sup>5</sup> Su velocipedi e ciclomotori senza sella per il conducente non è consentito trasportare persone. [^237]
+<sup>5</sup> Su velocipedi e ciclomotori senza sella per il conducente non è consentito trasportare persone. [^244]
 
-<sup>6</sup> ...[^238]
+<sup>6</sup> ...[^245]
 
 ### III. Dimensioni e peso
 
-###### Art. 64[^239] Larghezza (art. 9 cpv. 1 e 4, 20, 25 LCStr)<sup>[^240]</sup>
+###### Art. 64[^246] Larghezza (art. 9 cpv. 1 e 4, 20, 25 LCStr)<sup>[^247]</sup>
 
-<sup>1</sup> La larghezza dei veicoli a motore e dei rimorchi non deve superare 2,55 m; quella dei veicoli climatizzati le cui carrozzerie fisse o amovibili sono equipaggiate appositamente per il trasporto di merci a uno stato di temperatura determinato e le cui pareti laterali, compreso l’isolamento termico, hanno uno spessore di almeno 45 mm, non deve superare 2,60 m.[^241] Per lo sbalzo laterale si applica l’articolo 73 capoverso 2.
+<sup>1</sup> La larghezza dei veicoli a motore e dei rimorchi non deve superare 2,55 m; quella dei veicoli climatizzati le cui carrozzerie fisse o amovibili sono equipaggiate appositamente per il trasporto di merci a uno stato di temperatura determinato e le cui pareti laterali, compreso l’isolamento termico, hanno uno spessore di almeno 45 mm, non deve superare 2,60 m.[^248] Per lo sbalzo laterale si applica l’articolo 73 capoverso 2.
 
-<sup>2</sup> I veicoli di lavoro, i veicoli adibiti al trasporto di bestiame, i veicoli aventi una velocità massima di 30 km/h, i veicoli agricoli e forestali aventi una velocità massima di 40 km/h e i veicoli a trazione animale aventi una larghezza massima di m 2,55 possono circolare anche sulle strade segnalate con una larghezza massima di m 2,30.[^242]
+<sup>2</sup> I veicoli di lavoro, i veicoli adibiti al trasporto di bestiame, i veicoli aventi una velocità massima di 30 km/h, i veicoli agricoli e forestali aventi una velocità massima di 40 km/h e i veicoli a trazione animale aventi una larghezza massima di m 2,55 possono circolare anche sulle strade segnalate con una larghezza massima di m 2,30.[^249]
 
 <sup>3</sup> I dispositivi sgombraneve possono essere più larghi del veicolo, con il quale sono usati; tuttavia devono essere contrassegnati in modo ben visibile.
 
-###### Art. 65[^243] Lunghezza (art. 9 cpv. 1 LCStr)<sup>[^244]</sup>
+###### Art. 65[^250] Lunghezza (art. 9 cpv. 1 LCStr)<sup>[^251]</sup>
 
 <sup>1</sup> La lunghezza dei veicoli, senza il carico, non deve superare:
 
@@ -1038,58 +1039,58 @@ I ciclisti di almeno 16 anni possono trasportare:
 | d. autobus a più di due assi | 15,00 |
 | e. autoarticolati | 16,50 |
 | f. autotreni | 18,75 |
-| g. autobus snodati | 18,75.[^245] |
+| g. autobus snodati | 18,75.[^252] |
 
-<sup>2</sup> Nel caso degli autobus snodati e degli altri autobus, compresi gli accessori amovibili quali i box porta-sci, non deve essere superata la lunghezza massima di cui al capoverso 1.[^246]
+<sup>2</sup> Nel caso degli autobus snodati e degli altri autobus, compresi gli accessori amovibili quali i box porta-sci, non deve essere superata la lunghezza massima di cui al capoverso 1.[^253]
 
 <sup>3</sup> In caso di veicoli specialmente equipaggiati per il trasporto di veicoli a motore con ruote disposte simmetricamente, i dispositivi d’appoggio per mantenere a posto i veicoli trasportati possono superare la lunghezza ammessa al massimo di 1,10 m posteriormente e al massimo di 0,50 m anteriormente nei limiti dello sbalzo ammesso (art. 73 cpv. 3).
 
-<sup>4</sup> In caso di autoarticolati che trasportano container e contenitori analoghi lunghi 45 piedi nell’ambito del trasporto combinato non accompagnato, la lunghezza ammessa di cui al capoverso 1 lettera e può essere superata, anche a vuoto, al massimo di 0,15 m.[^247]
+<sup>4</sup> In caso di autoarticolati che trasportano container e contenitori analoghi lunghi 45 piedi nell’ambito del trasporto combinato non accompagnato, la lunghezza ammessa di cui al capoverso 1 lettera e può essere superata, anche a vuoto, al massimo di 0,15 m.[^254]
 
-<sup>5</sup> In caso di veicoli a motore pesanti dotati di cabina del conducente aerodinamica allungata o di serbatoi di idrogeno o batterie per l’alimentazione (art. 94 cpv. 1<sup>ter</sup> OETV<sup>[^248]</sup>) possono essere superate le lunghezze di cui al capoverso 1 lettere a ed e, purché non ne derivi una maggiore capacità di carico e siano rispettate le condizioni relative al percorso circolare di cui all’articolo 65*a*.[^249]
+<sup>5</sup> In caso di veicoli a motore pesanti dotati di cabina del conducente aerodinamica allungata o di serbatoi di idrogeno o batterie per l’alimentazione (art. 94 cpv. 1<sup>ter</sup> OETV<sup>[^255]</sup>) possono essere superate le lunghezze di cui al capoverso 1 lettere a ed e, purché non ne derivi una maggiore capacità di carico e siano rispettate le condizioni relative al percorso circolare di cui all’articolo 65*a*.[^256]
 
-<sup>6</sup> In caso di autotreni dotati di cabina del conducente aerodinamica allungata o di serbatoi di idrogeno o batterie per l’alimentazione può essere superata la lunghezza di cui al capoverso 1 lettera f e all’articolo 9 capoverso 1 LCStr, purché non ne derivi una maggiore capacità di carico e siano rispettate le condizioni relative al percorso circolare di cui all’articolo 65*a*.[^250]
+<sup>6</sup> In caso di autotreni dotati di cabina del conducente aerodinamica allungata o di serbatoi di idrogeno o batterie per l’alimentazione può essere superata la lunghezza di cui al capoverso 1 lettera f e all’articolo 9 capoverso 1 LCStr, purché non ne derivi una maggiore capacità di carico e siano rispettate le condizioni relative al percorso circolare di cui all’articolo 65*a*.[^257]
 
-###### Art. 65a[^251] Percorso circolare
+###### Art. 65a[^258] Percorso circolare
 
-Gli autoveicoli e gli autotreni in moto devono poter muoversi entro i limiti di una superficie a corona circolare di diametro esterno di 25 m e di diametro interno di 10.60 m, senza che la proiezione di una parte del veicolo sulla carreggiata (ad eccezione dei retrovisori e degli indicatori di direzione lampeggianti anteriori) sia situata fuori della superficie a corona circolare. Questa disposizione non è applicabile ai veicoli a motore agricoli e alle combinazioni di veicoli agricoli e forestali.[^252]
+Gli autoveicoli e gli autotreni in moto devono poter muoversi entro i limiti di una superficie a corona circolare di diametro esterno di 25 m e di diametro interno di 10.60 m, senza che la proiezione di una parte del veicolo sulla carreggiata (ad eccezione dei retrovisori e degli indicatori di direzione lampeggianti anteriori) sia situata fuori della superficie a corona circolare. Questa disposizione non è applicabile ai veicoli a motore agricoli e alle combinazioni di veicoli agricoli e forestali.[^259]
 
-###### Art. 66 Altezza (art. 9 cpv. 1 e 4 LCStr)<sup>[^253]</sup>
+###### Art. 66 Altezza (art. 9 cpv. 1 e 4 LCStr)<sup>[^260]</sup>
 
-L’altezza dei veicoli, compreso il carico, non deve superare i 4 m. ...[^254]
+L’altezza dei veicoli, compreso il carico, non deve superare i 4 m. ...[^261]
 
-###### Art. 67[^255] Pesi (art. 9 cpv. 1, 2 e 4 LCStr)<sup>[^256]</sup>
+###### Art. 67[^262] Pesi (art. 9 cpv. 1, 2 e 4 LCStr)<sup>[^263]</sup>
 
 <sup>1</sup>
 
-Il peso effettivo dei veicoli e delle combinazioni di veicoli non può superare:[^257]
+Il peso effettivo dei veicoli e delle combinazioni di veicoli non può superare:[^264]
 
-- a.[^258] 40,00 t per i veicoli a motore con più di 4 assi, gli autotreni e gli autoarticolati, ovvero 44,00 t per i medesimi veicoli nel trasporto combinato non accompagnato;
-- b.[^259] 32,00 t per i veicoli a motore con 4 assi;
+- a.[^265] 40,00 t per i veicoli a motore con più di 4 assi, gli autotreni e gli autoarticolati, ovvero 44,00 t per i medesimi veicoli nel trasporto combinato non accompagnato;
+- b.[^266] 32,00 t per i veicoli a motore con 4 assi;
 - c. 28 t per gli snodati a tre assi;
 - d. 25 t per i veicoli a motore con tre assi, nel caso normale, 26,00 t per i veicoli a motore con tre assi, se l’asse motore è equipaggiato di pneumatici gemellati e di una sospensione pneumatica o di una sospensione riconosciuta equivalente o se entrambi gli assi motori posteriori sono equipaggiati di pneumatici gemellati e il carico massimo per asse non supera le 9,50 t;
-- d<sup>bis</sup>.[^260] 19,50 t per gli autobus a due assi;
+- d<sup>bis</sup>.[^267] 19,50 t per gli autobus a due assi;
 - e. 18 t per i veicoli a motore con due assi;
-- f.[^261] 32,00 t per i rimorchi con più di tre assi, esclusi i semirimorchi, i rimorchi con asse centrale e i rimorchi a timone rigido;
-- g.[^262] 24,00 t per i rimorchi con tre assi, esclusi i semirimorchi, i rimorchi con asse centrale e i rimorchi a timone rigido;
-- h.[^263] 18,00 t per i rimorchi con due assi, esclusi i semirimorchi, i rimorchi con asse centrale e i rimorchi a timone rigido.
+- f.[^268] 32,00 t per i rimorchi con più di tre assi, esclusi i semirimorchi, i rimorchi con asse centrale e i rimorchi a timone rigido;
+- g.[^269] 24,00 t per i rimorchi con tre assi, esclusi i semirimorchi, i rimorchi con asse centrale e i rimorchi a timone rigido;
+- h.[^270] 18,00 t per i rimorchi con due assi, esclusi i semirimorchi, i rimorchi con asse centrale e i rimorchi a timone rigido.
 
-<sup>1bis</sup> Per trasporto combinato non accompagnato si intende il trasporto di unità di carico (container, cassa mobile) o il trasferimento di un semirimorchio da o verso una qualsiasi stazione ferroviaria svizzera di trasbordo oppure da o verso un porto svizzero senza che la merce trasportata cambi di contenitore all’atto del trasbordo da un mezzo di trasporto all’altro. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) può stabilire quali stazioni di trasbordo estere situate in vicinanza del confine sono equiparate a quelle svizzere. Nel trasporto combinato non accompagnato, il conducente del veicolo deve disporre di un documento giustificativo adeguato (per es. lettera ferroviaria di vettura).[^264]
+<sup>1bis</sup> Per trasporto combinato non accompagnato si intende il trasporto di unità di carico (container, cassa mobile) o il trasferimento di un semirimorchio da o verso una qualsiasi stazione ferroviaria svizzera di trasbordo oppure da o verso un porto svizzero senza che la merce trasportata cambi di contenitore all’atto del trasbordo da un mezzo di trasporto all’altro. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) può stabilire quali stazioni di trasbordo estere situate in vicinanza del confine sono equiparate a quelle svizzere. Nel trasporto combinato non accompagnato, il conducente del veicolo deve disporre di un documento giustificativo adeguato (per es. lettera ferroviaria di vettura).[^271]
 
-<sup>1<sup>ter</sup></sup> Il peso effettivo dei veicoli di cui al capoverso 1 lettere b–d ed e a propulsione alternativa (art. 9*a* cpv. 1 OETV[^265]) può essere aumentato del peso aggiuntivo necessario per il sistema di propulsione alternativa, ma al massimo di 1 t, e per i veicoli a emissioni zero (art. 9*a* cpv. 2 OETV), al massimo di 2 t.[^266]
+<sup>1<sup>ter</sup></sup> Il peso effettivo dei veicoli di cui al capoverso 1 lettere b–d ed e a propulsione alternativa (art. 9*a* cpv. 1 OETV[^272]) può essere aumentato del peso aggiuntivo necessario per il sistema di propulsione alternativa, ma al massimo di 1 t, e per i veicoli a emissioni zero (art. 9*a* cpv. 2 OETV), al massimo di 2 t.[^273]
 
-<sup>1<sup>quater</sup></sup> Il peso effettivo dei veicoli di cui al capoverso 1 lettera a a propulsione alternativa (art. 9*a* cpv. 1 OETV) può essere aumentato del peso aggiuntivo necessario per il sistema di propulsione alternativa, ma al massimo di 1 t, e per i veicoli a emissioni zero (art. 9*a* cpv. 2 OETV), al massimo di 2 t rispetto ai valori indicati al capoverso 1 e all’articolo 9 capoverso 1 LCStr.[^267]
+<sup>1<sup>quater</sup></sup> Il peso effettivo dei veicoli di cui al capoverso 1 lettera a a propulsione alternativa (art. 9*a* cpv. 1 OETV) può essere aumentato del peso aggiuntivo necessario per il sistema di propulsione alternativa, ma al massimo di 1 t, e per i veicoli a emissioni zero (art. 9*a* cpv. 2 OETV), al massimo di 2 t rispetto ai valori indicati al capoverso 1 e all’articolo 9 capoverso 1 LCStr.[^274]
 
 <sup>2</sup> Il carico per asse non può superare:
 
 |  | Tonnellate |
 |---|---|
-| a.[^268] per un asse singolo | 10,00 |
-| b.[^269] per un asse singolo motore di:[^270] |  |
-| 1. raccoglitrici agricole con pneumatici larghi (art. 60 cpv. 6 OETV[^271]) | 14,00 |
+| a.[^275] per un asse singolo | 10,00 |
+| b.[^276] per un asse singolo motore di:[^277] |  |
+| 1. raccoglitrici agricole con pneumatici larghi (art. 60 cpv. 6 OETV[^278]) | 14,00 |
 | 2. carri di lavoro con pneumatici larghi (art. 60 cpv. 6 OETV) | 14,00 |
 | 3. altri autoveicoli | 11,50 |
-| 4.[^272] rimorchi costruiti per l’impiego fuori strada | 11,50 |
+| 4.[^279] rimorchi costruiti per l’impiego fuori strada | 11,50 |
 | c. per un asse doppio il cui passo è meno di 1,00 m |  |
 | 1. di veicoli a motore | 11,50 |
 | 2. di rimorchi | 11,00 |
@@ -1097,9 +1098,9 @@ Il peso effettivo dei veicoli e delle combinazioni di veicoli non può superare:
 | e. per un asse doppio il cui passo è compreso tra 1,30 e meno di 1,80 m | 18,00 |
 | f. per un asse doppio il cui passo è compreso tra 1,30 m e meno di 1,80 m, il cui asse motore è equipaggiato da pneumatici gemellati e di una sospensione pneumatica o di una sospensione riconosciuta equivalente secondo l’articolo 57 OETV o che ciascuno degli assi motori è equipaggiato di pneumatici gemellati e il carico massimo autorizzato per asse non supera 9,50 t | 19,00 |
 | g. per un asse doppio di rimorchio il cui passo è di m 1,80 o più | 20,00 |
-| h.[^273] per un asse triplo con passi inferiori o uguali a 1,30 m | 21,00 |
-| i.[^274] per un asse triplo con passi superiori a 1,30 m e di 1,40 m al massimo | 24,00 |
-| k.[^275] per un asse triplo con uno passo superiore a 1,40 m | 27,00 |
+| h.[^280] per un asse triplo con passi inferiori o uguali a 1,30 m | 21,00 |
+| i.[^281] per un asse triplo con passi superiori a 1,30 m e di 1,40 m al massimo | 24,00 |
+| k.[^282] per un asse triplo con uno passo superiore a 1,40 m | 27,00 |
 
 <sup>3</sup> Se i valori iscritti nella licenza di circolazione sono inferiori ai valori massimi indicati nei capoversi 1, 2, 6, e 7, tali valori non devono essere superati.
 
@@ -1108,23 +1109,23 @@ Il peso effettivo dei veicoli e delle combinazioni di veicoli non può superare:
 Il peso sugli assi motori deve essere almeno pari al (peso minimo d’aderenza):
 
 - a. 22 per cento del peso effettivo per combinazioni di veicoli aventi una velocità massima per costruzione superiore a 25 km/h e fino a 40 km/h;
-- b. 25 per cento del peso effettivo per veicoli e combinazioni di veicoli aventi una velocità massima per costruzione superiore a 40 km/h.[^276]
+- b. 25 per cento del peso effettivo per veicoli e combinazioni di veicoli aventi una velocità massima per costruzione superiore a 40 km/h.[^283]
 
 <sup>5</sup> Il peso effettivo dei rimorchi non può superare il carico rimorchiabile iscritto nella licenza di circolazione del veicolo trattore.
 
-<sup>6 e <sup>7</sup></sup> ...[^277]
+<sup>6 e <sup>7</sup></sup> ...[^284]
 
-<sup>8</sup> I carichi per asse autorizzati ai sensi dei capoversi 2 e 3 possono essere superati al massimo del 2 per cento, se è rispettato il peso effettivo dei veicoli e delle combinazioni di veicoli ai sensi dei capoversi 1 e 3.[^278]
+<sup>8</sup> I carichi per asse autorizzati ai sensi dei capoversi 2 e 3 possono essere superati al massimo del 2 per cento, se è rispettato il peso effettivo dei veicoli e delle combinazioni di veicoli ai sensi dei capoversi 1 e 3.[^285]
 
-<sup>9</sup> L’USTRA può emanare istruzioni sui carichi massimi autorizzati per asse e sul peso minimo d’aderenza per i veicoli e trasporti eccezionali[^279].[^280]
+<sup>9</sup> L’USTRA può emanare istruzioni sui carichi massimi autorizzati per asse e sul peso minimo d’aderenza per i veicoli e trasporti eccezionali[^286].[^287]
 
 ### IV. Traino di rimorchi e rimorchiatura
 
 (art. 30 cpv. 3 LCStr)
 
-###### Art. 68[^281] Rimorchi[^282]
+###### Art. 68[^288] Rimorchi[^289]
 
-<sup>1</sup> I veicoli a motore e i velocipedi possono trainare un solo rimorchio.[^283]
+<sup>1</sup> I veicoli a motore e i velocipedi possono trainare un solo rimorchio.[^290]
 
 <sup>2</sup>
 
@@ -1132,47 +1133,47 @@ Sono applicabili le seguenti eccezioni:
 
 - a. i carri industriali con motore possono trainare due rimorchi o, con autorizzazione cantonale, tre rimorchi;
 - b. i trattori industriali possono trainare due rimorchi industriali o due rimorchi agricoli e forestali;
-- c. nel traffico locale l’autorità cantonale può autorizzare, per i veicoli della Confederazione, due rimorchi industriali.[^284]
+- c. nel traffico locale l’autorità cantonale può autorizzare, per i veicoli della Confederazione, due rimorchi industriali.[^291]
 
-<sup>3</sup> I trattori e i carri con motore agricoli e forestali possono trainare due rimorchi agricoli e forestali, così come i monoassi agricoli e forestali, se l’asse del primo rimorchio è azionato dal motore. Se utilizzati a scopo agricolo e forestale, i convogli agricoli e forestali possono trainare inoltre un rimorchio vuoto o un rimorchio di lavoro leggero.[^285]
+<sup>3</sup> I trattori e i carri con motore agricoli e forestali possono trainare due rimorchi agricoli e forestali, così come i monoassi agricoli e forestali, se l’asse del primo rimorchio è azionato dal motore. Se utilizzati a scopo agricolo e forestale, i convogli agricoli e forestali possono trainare inoltre un rimorchio vuoto o un rimorchio di lavoro leggero.[^292]
 
-<sup>4</sup> I rimorchi per il trasporto di persone possono essere utilizzati soltanto per corse regionali, soggette a orario, di imprese di trasporto in concessione. Gli autobus possono trainare soltanto un rimorchio per il bagaglio di peso totale massimo di 3,50 t.[^286]
+<sup>4</sup> I rimorchi per il trasporto di persone possono essere utilizzati soltanto per corse regionali, soggette a orario, di imprese di trasporto in concessione. Gli autobus possono trainare soltanto un rimorchio per il bagaglio di peso totale massimo di 3,50 t.[^293]
 
-<sup>5</sup> ...[^287]
+<sup>5</sup> ...[^294]
 
-<sup>6</sup> Nel caso di sinistri e per esercizi d’intervento in caso di sinistri, è permesso trainare con autoveicoli due rimorchi del servizio antincendio o della protezione civile oppure due attrezzi antincendio concepiti per trazione animale o manuale.[^288]
+<sup>6</sup> Nel caso di sinistri e per esercizi d’intervento in caso di sinistri, è permesso trainare con autoveicoli due rimorchi del servizio antincendio o della protezione civile oppure due attrezzi antincendio concepiti per trazione animale o manuale.[^295]
 
-<sup>7</sup> I rimorchi trainati da velocipedi non possono superare, compreso il carico, 1,00 m di larghezza. Sul lato posteriore il carico può sporgere al massimo di 50 cm. Il peso effettivo non può superare 80 kg.[^289]
+<sup>7</sup> I rimorchi trainati da velocipedi non possono superare, compreso il carico, 1,00 m di larghezza. Sul lato posteriore il carico può sporgere al massimo di 50 cm. Il peso effettivo non può superare 80 kg.[^296]
 
-###### Art. 69[^290]
+###### Art. 69[^297]
 
 ###### Art. 70 Misure di sicurezza per i rimorchi
 
 <sup>1</sup> Prima di partire, il conducente deve controllare che il rimorchio o il semirimorchio sia agganciato in modo sicuro, che i freni e le luci siano efficienti e che, nella marcia in avanti, segnatamente nelle curve, sia evitato l’urto fra i due veicoli.
 
-<sup>2</sup> Se è necessario, il conducente e i suoi aiuti devono prendere i provvedimenti di sicurezza richiesti, in particolare, devono azionare correttamente l’eventuale dispositivo di direzione del rimorchio quando deve essere affrontata una curva stretta con un rimorchio che non può essere sterzato facilmente.[^291]
+<sup>2</sup> Se è necessario, il conducente e i suoi aiuti devono prendere i provvedimenti di sicurezza richiesti, in particolare, devono azionare correttamente l’eventuale dispositivo di direzione del rimorchio quando deve essere affrontata una curva stretta con un rimorchio che non può essere sterzato facilmente.[^298]
 
-<sup>3</sup> ...[^292]
+<sup>3</sup> ...[^299]
 
 ###### Art. 71 Rimorchiatura a traino e a spinta, in generale
 
 <sup>1</sup> I conducenti di veicoli a motore e dei velocipedi* come anche i passeggeri non devono tirare né rimorchiare a traino o a spinta veicoli od oggetti. È parimente vietato tirare sciatori, slitte per sport e simili e condurre animali. I ciclisti adulti possono, tuttavia, tenere, con la necessaria prudenza, un cane al guinzaglio.
 
-<sup>2</sup> L’autorità cantonale può consentire di rimorchiare a traino legna e simili, come anche di tirare sciatori nelle regioni di sport invernali.[^293]
+<sup>2</sup> L’autorità cantonale può consentire di rimorchiare a traino legna e simili, come anche di tirare sciatori nelle regioni di sport invernali.[^300]
 
-<sup>3</sup> ...[^294]
+<sup>3</sup> ...[^301]
 
 * Per i ciclisti, cfr. anche art. 46 cpv. 4 LCStr.
 
 ###### Art. 72 Rimorchiatura a traino di veicoli a motore
 
-<sup>1</sup> I veicoli a motore (ad eccezione dei motoveicoli), possono rimorchiare a traino al massimo un altro veicolo a motore senza rimorchio, i motoveicoli non più di un altro motoveicolo. La rimorchiatura di veicoli a pedale efficienti è vietata. L’autorità cantonale può autorizzare la rimorchiatura di due trattori o di due veicoli a motore leggeri – ad eccezione dei motoveicoli.[^295]
+<sup>1</sup> I veicoli a motore (ad eccezione dei motoveicoli), possono rimorchiare a traino al massimo un altro veicolo a motore senza rimorchio, i motoveicoli non più di un altro motoveicolo. La rimorchiatura di veicoli a pedale efficienti è vietata. L’autorità cantonale può autorizzare la rimorchiatura di due trattori o di due veicoli a motore leggeri – ad eccezione dei motoveicoli.[^302]
 
-<sup>2</sup> Il veicolo rimorchiato deve essere guidato da una persona provvista di licenza di condurre, se il dispositivo di traino non ne garantisce la sterzatura. Nessuno può prendere posto su veicoli a motore poggianti interamente o in parte su un dispositivo di traino mobile.[^296]
+<sup>2</sup> Il veicolo rimorchiato deve essere guidato da una persona provvista di licenza di condurre, se il dispositivo di traino non ne garantisce la sterzatura. Nessuno può prendere posto su veicoli a motore poggianti interamente o in parte su un dispositivo di traino mobile.[^303]
 
-<sup>3</sup> I veicoli a motore che non possono essere frenati con dispositivi propri devono essere agganciati rigidamente al veicolo rimorchiante, del quale non devono, di regola, superare il peso effettivo.[^297]
+<sup>3</sup> I veicoli a motore che non possono essere frenati con dispositivi propri devono essere agganciati rigidamente al veicolo rimorchiante, del quale non devono, di regola, superare il peso effettivo.[^304]
 
-<sup>4</sup> I motoveicoli possono essere rimorchiati, posando la loro parte anteriore su un veicolo a motore – ad eccezione di un motoveicolo con carrozzino.[^298] Nessuno può prendere posto sul veicolo rimorchiato; questo non deve potersi staccare né rovesciare. Con la corda, può essere rimorchiato solo un motoveicolo in panne; il suo conducente deve, se è necessario, poter lasciare immediatamente la corda.
+<sup>4</sup> I motoveicoli possono essere rimorchiati, posando la loro parte anteriore su un veicolo a motore – ad eccezione di un motoveicolo con carrozzino.[^305] Nessuno può prendere posto sul veicolo rimorchiato; questo non deve potersi staccare né rovesciare. Con la corda, può essere rimorchiato solo un motoveicolo in panne; il suo conducente deve, se è necessario, poter lasciare immediatamente la corda.
 
 <sup>5</sup> La lunghezza massima di una sbarra di rimorchiatura è di 5 m e di una corda di rimorchiatura 8 m. La corda deve essere contrassegnata nel mezzo, in modo ben visibile. L’uso di catene è vietato; è parimente vietato l’uso di cavi per rimorchiare motoveicoli.
 
@@ -1180,50 +1181,50 @@ Sono applicabili le seguenti eccezioni:
 
 ###### Art. 73 Carico, in generale (art. 30 cpv. 2 LCStr)
 
-<sup>1</sup> Il carico dev’essere collocato in modo che gli assi sterzabili del veicolo portino almeno il 20 per cento del peso effettivo e per i rimorchi ad asse centrale, il centro di gravità si trovi davanti all’asse.[^299]
+<sup>1</sup> Il carico dev’essere collocato in modo che gli assi sterzabili del veicolo portino almeno il 20 per cento del peso effettivo e per i rimorchi ad asse centrale, il centro di gravità si trovi davanti all’asse.[^306]
 
 <sup>2</sup>
 
-Il carico non deve sporgere lateralmente dai veicoli a motore a ruote simmetriche e dai rimorchi. Vigono le seguenti eccezioni:[^300]
+Il carico non deve sporgere lateralmente dai veicoli a motore a ruote simmetriche e dai rimorchi. Vigono le seguenti eccezioni:[^307]
 
-- a.[^301] attrezzi sportivi indivisibili di una larghezza massima di 2,55 m trasportati su rimorchi per attrezzi sportivi;
-- b.[^302] balle di fieno e di paglia e carichi simili sino a una larghezza di 2.55 m per trasporti agricoli e forestali;
+- a.[^308] attrezzi sportivi indivisibili di una larghezza massima di 2,55 m trasportati su rimorchi per attrezzi sportivi;
+- b.[^309] balle di fieno e di paglia e carichi simili sino a una larghezza di 2.55 m per trasporti agricoli e forestali;
 - c. fieno, paglia e carichi simili sciolti per trasporti agricoli e forestali; in questo caso, tuttavia, nessun oggetto solido deve sporgere dalla sagoma del veicolo senza carico;
-- [tab] d.[^303] velocipedi e ciclomotori fissati dietro ai veicoli a motore, a condizione che la loro sporgenza non superi i 20 cm da una parte e dall’altra (art. 38 cpv. 1<sup>bis</sup> OETV[^304]) e la larghezza complessiva non superi i 2 m.[^305]
+- [tab] d.[^310] velocipedi e ciclomotori fissati dietro ai veicoli a motore, a condizione che la loro sporgenza non superi i 20 cm da una parte e dall’altra (art. 38 cpv. 1<sup>bis</sup> OETV[^311]) e la larghezza complessiva non superi i 2 m.[^312]
 
-<sup>3</sup> Sui veicoli a motore, il carico può sporgere anteriormente di 3 metri al massimo a contare dal centro del dispositivo di guida; sui veicoli a motore e sui rimorchi il carico può sporgere posteriormente di 5 m al massimo a contare dal centro dell’asse posteriore oppure dal centro di rotazione degli assi posteriori, se supera la superficie di carico.[^306]
+<sup>3</sup> Sui veicoli a motore, il carico può sporgere anteriormente di 3 metri al massimo a contare dal centro del dispositivo di guida; sui veicoli a motore e sui rimorchi il carico può sporgere posteriormente di 5 m al massimo a contare dal centro dell’asse posteriore oppure dal centro di rotazione degli assi posteriori, se supera la superficie di carico.[^313]
 
 <sup>4</sup> Nei veicoli a motore, le merci possono essere trasportate soltanto su un piano di carico. Per motivi impellenti, l’autorità cantonale può permettere eccezionalmente il trasporto di merci speciali con gru, forche sollevatrici e simili. Essa ordina le necessarie misure di sicurezza.
 
-<sup>5</sup> Si devono adottare misure opportune volte ad assicurare che i carichi o parti di essi non possano essere facilmente spostati dal vento; quanto precede non si applica ai veicoli con una velocità massima per costruzione di 40 km/h.[^307]
+<sup>5</sup> Si devono adottare misure opportune volte ad assicurare che i carichi o parti di essi non possano essere facilmente spostati dal vento; quanto precede non si applica ai veicoli con una velocità massima per costruzione di 40 km/h.[^314]
 
 <sup>6</sup> Sulla superficie di carico situata davanti o accanto al conducente, possono essere trasportati soltanto carichi che non ostacolano la visuale.
 
 <sup>7</sup> Quando per causa del ghiaccio vi è pericolo di strada sdrucciolevole, non può essere trasportata alcuna merce impregnata d’acqua che potrebbe gocciolare sulla strada pubblica, come ghiaia, sabbia e simili.
 
-###### Art. 74[^308] Trasporto di animali (art. 30 cpv. 4 LCStr)
+###### Art. 74[^315] Trasporto di animali (art. 30 cpv. 4 LCStr)
 
 <sup>1</sup> Nel trasporto di animali, le escrezioni non devono giungere all’esterno. Se necessario, il pavimento dev’essere coperto di materiale sufficientemente assorbente.
 
-<sup>2</sup> I veicoli a motore e i rimorchi possono essere usati per il trasporto regolare di ungulati soltanto se autorizzati a tale scopo come da iscrizione nella licenza di circolazione. Le pareti sino all’altezza prescritta e il pavimento devono essere stagni in modo che gli escrementi non possano giungere all’esterno.[^309]
+<sup>2</sup> I veicoli a motore e i rimorchi possono essere usati per il trasporto regolare di ungulati soltanto se autorizzati a tale scopo come da iscrizione nella licenza di circolazione. Le pareti sino all’altezza prescritta e il pavimento devono essere stagni in modo che gli escrementi non possano giungere all’esterno.[^316]
 
 <sup>3</sup> Su motoveicoli e velocipedi gli animali possono essere trasportati soltanto in gabbie o cesti.
 
-<sup>4</sup> Sono fatte salve le disposizioni dell’ordinanza del 27 giugno 1995[^310] sulle epizoozie e dell’ordinanza del 23 aprile 2008<sup>[^311]</sup> sulla protezione degli animali.[^312]
+<sup>4</sup> Sono fatte salve le disposizioni dell’ordinanza del 27 giugno 1995[^317] sulle epizoozie e dell’ordinanza del 23 aprile 2008<sup>[^318]</sup> sulla protezione degli animali.[^319]
 
-###### Art. 75[^313]
+###### Art. 75[^320]
 
 ### VI. Casi speciali
 
-###### Art. 76[^314] Servizio di linea[^315] (art. 9 cpv. 3 LCStr)<sup>[^316]</sup>
+###### Art. 76[^321] Servizio di linea[^322] (art. 9 cpv. 3 LCStr)<sup>[^323]</sup>
 
-<sup>1</sup> Se le condizioni locali lo permettono, i Cantoni possono autorizzare sul loro territorio, per i veicoli di imprese di trasporto in concessione adibiti al trasporto di persone impiegati esclusivamente per corse regionali soggette a orario, deroghe per quanto concerne il peso totale, il peso per asse e le condizioni del movimento circolare e, giusta i capoversi 2–4, anche l’impiego di rimorchi, nonché le dimensioni dei veicoli. Se la circolazione avviene su strade nazionali, le deroghe possono essere autorizzate soltanto previo assenso dell’USTRA.[^317]
+<sup>1</sup> Se le condizioni locali lo permettono, i Cantoni possono autorizzare sul loro territorio, per i veicoli di imprese di trasporto in concessione adibiti al trasporto di persone impiegati esclusivamente per corse regionali soggette a orario, deroghe per quanto concerne il peso totale, il peso per asse e le condizioni del movimento circolare e, giusta i capoversi 2–4, anche l’impiego di rimorchi, nonché le dimensioni dei veicoli. Se la circolazione avviene su strade nazionali, le deroghe possono essere autorizzate soltanto previo assenso dell’USTRA.[^324]
 
 <sup>2</sup>
 
 I Cantoni possono permettere che gli autobus trainino:
 
-- a.[^318] un rimorchio normale adibito al trasporto di persone e, in più, un rimorchio per il bagaglio di un peso totale massimo di 3,5 t; oppure
+- a.[^325] un rimorchio normale adibito al trasporto di persone e, in più, un rimorchio per il bagaglio di un peso totale massimo di 3,5 t; oppure
 - b. un rimorchio adibito al trasporto di cose.
 
 <sup>3</sup> I Cantoni possono permettere che gli autobus snodati e autoarticolati adibiti al trasporto di persone trainino un rimorchio per il bagaglio di un peso totale massimo di 3,5 t.
@@ -1233,13 +1234,13 @@ I Cantoni possono permettere che gli autobus trainino:
 I Cantoni possono ammettere una larghezza di 2,55 m anche sulle strade segnalate per una larghezza massima inferiore nonché le seguenti lunghezze massime:
 
 - a. 25 m per gli autobus snodati
-- b.[^319] 18 m 75 per gli autoarticolati con rimorchio per il bagaglio;
+- b.[^326] 18 m 75 per gli autoarticolati con rimorchio per il bagaglio;
 - c. 25 m per gli autobus con rimorchio adibito al trasporto di persone;
 - d. 28 m per gli autobus, se sono simultaneamente trainati un rimorchio adibito al trasporto di persone e un rimorchio per il bagaglio e per gli autobus snodati con rimorchio per il bagaglio.
 
-<sup>5</sup> ...[^320]
+<sup>5</sup> ...[^327]
 
-###### Art. 77 Veicoli di lavoro; rimorchi a slitta; casse mobili (art. 57 cpv. 1 LCStr)[^321]
+###### Art. 77 Veicoli di lavoro; rimorchi a slitta; casse mobili (art. 57 cpv. 1 LCStr)[^328]
 
 <sup>1</sup>
 
@@ -1248,11 +1249,11 @@ Con i veicoli di lavoro non può essere trasportata alcuna merce; ciò non vale 
 - a. materie di consumo, parti integranti e materiale di consumo necessari alla macchina;
 - b. attrezzi e attrezzature di lavoro;
 - c. beni meccanicamente modificati o utilizzati nel processo di lavoro;
-- d. veicoli per gli spostamenti degli operatori.[^322]
+- d. veicoli per gli spostamenti degli operatori.[^329]
 
 <sup>2</sup> L’autorità cantonale può permettere il trasporto di merci nel traffico interno di un’azienda che si svolge sulla strada pubblica, per il trasbordo di merci fra stazioni vicine di aziende di trasporti pubblici e per il trasporto di terra attraverso la strada o lungo un cantiere per mezzo di veicoli provvisti di benne.
 
-<sup>3</sup> Il traino di rimorchi a slitta è ammesso solo da parte di trattori, autoveicoli a trazione integrale e veicoli cingolati. Deve essere autorizzato dall’autorità competente a rilasciare permessi speciali (art. 79). L’autorità determina le tratte e dispone i necessari provvedimenti di sicurezza. Essa può autorizzare il trasporto di persone.[^323]
+<sup>3</sup> Il traino di rimorchi a slitta è ammesso solo da parte di trattori, autoveicoli a trazione integrale e veicoli cingolati. Deve essere autorizzato dall’autorità competente a rilasciare permessi speciali (art. 79). L’autorità determina le tratte e dispone i necessari provvedimenti di sicurezza. Essa può autorizzare il trasporto di persone.[^330]
 
 <sup>3bis</sup>
 
@@ -1260,80 +1261,81 @@ Non necessita di alcuna autorizzazione il traino dei rimorchi seguenti, se essi 
 
 - a. rimorchi a slitta adibiti al trasporto di merci fino a un peso effettivo massimo di 150 kg;
 - b. rimorchi a slitta utilizzati a scopo agricolo e forestale;
-- c. slitte a mano da salvataggio a un posto.[^324]
+- c. slitte a mano da salvataggio a un posto.[^331]
 
-<sup>4</sup> Con il permesso del Cantone sul cui territorio avviene il trasporto, le casse mobili montate su ruote possono essere trainate da veicoli appropriati in provenienza dalla stazione di trasbordo o a destinazione di essa. Il permesso è rilasciato per il veicolo trattore ed è limitato a determinate specie di casse mobili.[^325]
+<sup>4</sup> Con il permesso del Cantone sul cui territorio avviene il trasporto, le casse mobili montate su ruote possono essere trainate da veicoli appropriati in provenienza dalla stazione di trasbordo o a destinazione di essa. Il permesso è rilasciato per il veicolo trattore ed è limitato a determinate specie di casse mobili.[^332]
 
 ## Capo secondo: Veicoli e trasporti eccezionali
 
-(art. 9 cpv. 3, 20 LCStr)<sup>[^326]</sup>
+(art. 9 cpv. 3, 20 LCStr)<sup>[^333]</sup>
 
 ###### Art. 78 Permessi
 
-<sup>1</sup> I veicoli che a causa del loro carico non soddisfano alle prescrizioni concernenti le dimensioni e i pesi, come pure i veicoli speciali (art. 25 OETV[^327]), possono circolare sulle strade pubbliche solo in virtù di un permesso scritto.[^328] Possono essere rilasciati permessi unici per uno o più viaggi determinati e permessi duraturi per un numero indeterminato di viaggi.[^329]I permessi per sovrappeso possono essere rilasciati unicamente per veicoli o combinazioni di veicoli che, conformemente alla licenza di circolazione, sono ammessi per il peso massimo legale.[^330]
+<sup>1</sup> I veicoli che a causa del loro carico non soddisfano alle prescrizioni concernenti le dimensioni e i pesi, come pure i veicoli speciali (art. 25 OETV[^334]), possono circolare sulle strade pubbliche solo in virtù di un permesso scritto.[^335] Possono essere rilasciati permessi unici per uno o più viaggi determinati e permessi duraturi per un numero indeterminato di viaggi.[^336]I permessi per sovrappeso possono essere rilasciati unicamente per veicoli o combinazioni di veicoli che, conformemente alla licenza di circolazione, sono ammessi per il peso massimo legale.[^337]
 
 <sup>2</sup>
 
-Per i viaggi in cui sono superati la larghezza, l’altezza o il peso massimi sono ammessi soltanto permessi unici. I permessi duraturi possono tuttavia essere rilasciati nei seguenti casi:[^331]
+Per i viaggi in cui sono superati la larghezza, l’altezza o il peso massimi sono ammessi soltanto permessi unici. I permessi duraturi possono tuttavia essere rilasciati nei seguenti casi:[^338]
 
 - a. trasporti in relazione fra di essi effettuati sulla stessa tratta;
 - b. trasferimento, trasporto e utilizzazione di veicoli di lavoro entro il territorio cantonale;
-- c.[^332] utilizzazione di veicoli cingolati nelle regioni di sport invernali; i permessi duraturi per questo tipo di veicoli possono essere rilasciati con il consenso dei Cantoni interessati anche per regioni di sport invernali che comprendono diversi Cantoni;
+- c.[^339] utilizzazione di veicoli cingolati nelle regioni di sport invernali; i permessi duraturi per questo tipo di veicoli possono essere rilasciati con il consenso dei Cantoni interessati anche per regioni di sport invernali che comprendono diversi Cantoni;
 - d. trasporto di merci indivisibili entro il territorio cantonale;
-- e.[^333] trasporto di carri ferroviari carichi mediante carrelli stradali entro il territorio cantonale e, con il consenso dei Cantoni interessati, anche per tratte fuori del Cantone;
-- f.[^334] trasporto di merci indivisibili e utilizzo di veicoli eccezionali[^335] nel quadro dei limiti stabiliti dall’articolo 79 capoverso 2 lettera a.[^336]
+- e.[^340] trasporto di carri ferroviari carichi mediante carrelli stradali entro il territorio cantonale e, con il consenso dei Cantoni interessati, anche per tratte fuori del Cantone;
+- f.[^341] trasporto di merci indivisibili e utilizzo di veicoli eccezionali[^342] nel quadro dei limiti stabiliti dall’articolo 79 capoverso 2 lettera a;
+- g.[^343] trasporto di merci indivisibili e guida di veicoli eccezionali esclusivamente su strade nazionali.[^344]
 
-<sup>2bis</sup> Per i veicoli eccezionali che per dimensioni e peso non superano i limiti di cui all’articolo 79 capoverso 2 lettera a, il permesso duraturo può essere iscritto nella licenza di circolazione come decisione dell’autorità, sempreché siano rispettate le condizioni relative ai percorsi circolari secondo l’articolo 65*a*.[^337]
+<sup>2bis</sup> Per i veicoli eccezionali che per dimensioni e peso non superano i limiti di cui all’articolo 79 capoverso 2 lettera a, il permesso duraturo può essere iscritto nella licenza di circolazione come decisione dell’autorità, sempreché siano rispettate le condizioni relative ai percorsi circolari secondo l’articolo 65*a*.[^345]
 
-<sup>3</sup> ...[^338]
+<sup>3</sup> ...[^346]
 
 <sup>4</sup> Il permesso può essere revocato in qualsiasi tempo, segnatamente se sono stati commessi abusi, se il veicolo ha cagionato difficoltà nella circolazione o se i viaggi autorizzati non sono più necessari.
 
 ###### Art. 79 Competenza
 
-<sup>1</sup> Il Cantone di stanza o il Cantone sul cui territorio inizia il viaggio assoggettato al permesso rilascia i permessi per le corse interne e di esportazione, l’USTRA quelli per i veicoli al servizio della Confederazione nonché per le corse di transito transfrontaliere e di importazione.[^339]
+<sup>1</sup> Il Cantone di stanza o il Cantone sul cui territorio inizia il viaggio assoggettato al permesso rilascia i permessi per le corse interne e di esportazione, l’USTRA quelli per i veicoli al servizio della Confederazione nonché per le corse di transito transfrontaliere e di importazione.[^347]
 
 <sup>2</sup>
 
-Se le dimensioni e il peso legali sono superati, i permessi possono essere rilasciati per tutta la Svizzera alle seguenti condizioni:[^340]
+Se le dimensioni e il peso legali sono superati, i permessi possono essere rilasciati per tutta la Svizzera alle seguenti condizioni:[^348]
 
-- a.[^341] i veicoli e le combinazioni di veicoli non devono superare 30 m di lunghezza, 3 m di larghezza, 4 m di altezza e 44 t di peso effettivo; il carico sugli assi non deve superare 12 t per asse;
-- b. possono essere usate soltanto strade di grande transito, ai sensi degli allegati 1 e 2, lettere A e B dell’ordinanza del 18 dicembre 1991[^342] concernente le strade di grande transito, nonché la rete stradale delle località toccate da tali strade.[^343]
+- a.[^349] i veicoli e le combinazioni di veicoli non devono superare 30 m di lunghezza, 3 m di larghezza, 4 m di altezza e 44 t di peso effettivo; il carico sugli assi non deve superare 12 t per asse;
+- b. possono essere usate soltanto strade di grande transito, ai sensi degli allegati 1 e 2, lettere A e B dell’ordinanza del 18 dicembre 1991[^350] concernente le strade di grande transito, nonché la rete stradale delle località toccate da tali strade.[^351]
 
-<sup>3</sup> Nel caso dei permessi unici, il peso effettivo di cui al capoverso 2 lettera a può arrivare fino a 50 t se il transito attraverso i Cantoni interessati dalle tratte extracantonali viene effettuato esclusivamente in autostrada.[^344]
+<sup>3</sup> ...[^352]
 
-<sup>4</sup> Se le condizioni di cui al capoverso 2 non sono soddisfatte, ogni Cantone interessato dalla corsa rilascia un permesso valido sul proprio territorio o dà il proprio assenso ai permessi rilasciati dall’USTRA.[^345]
+<sup>4</sup> Se le condizioni di cui al capoverso 2 non sono soddisfatte, ogni Cantone interessato dalla corsa rilascia un permesso valido sul proprio territorio o dà il proprio assenso ai permessi rilasciati dall’USTRA.[^353]
 
-<sup>5</sup> Se le dimensioni e il peso legali secondo il capoverso 2 lettera a sono superati, il permesso di percorrere le strade nazionali può essere rilasciato solo previo assenso dell’USTRA.[^346]
+<sup>5</sup> Se le dimensioni e i pesi di cui al capoverso 2 lettera a sono superati, il permesso di percorrere parti costitutive delle strade nazionali secondo l’articolo 2 dell’ordinanza del 7 novembre 2007[^354] sulle strade nazionali può essere rilasciato soltanto previo assenso dell’USTRA. Questo non è richiesto per percorrere i tratti e le opere per i quali l’USTRA ha rilasciato un’autorizzazione generale. L’USTRA tiene un elenco dei tratti e delle opere autorizzati in via generale e informa i Cantoni delle modifiche apportate a tale elenco.[^355]
 
 ###### Art. 80 Dimensioni e pesi eccezionali
 
 <sup>1</sup>
 
-Eccezioni alle dimensioni e ai pesi massimi legali (art. 64–67) sono ammesse soltanto:[^347]
+Eccezioni alle dimensioni e ai pesi massimi legali (art. 64–67) sono ammesse soltanto:[^356]
 
-- a.[^348] per il trasferimento e l’uso di veicoli eccezionali, segnatamente veicoli di lavoro e veicoli cingolati, che, a causa dello scopo cui sono destinati, non possono essere conformi alle prescrizioni;
-- b.[^349] per il trasporto di carichi indivisibili, se le prescrizioni non possono essere adempiute nonostante l’uso di veicoli appropriati; deroghe a questa disposizione sono possibili, allo scopo di evitare un secondo viaggio, se un autoveicolo di lavoro trasporta parti integranti, come ad esempio bracci di gru;
-- c.[^350] per il trasporto di componenti delle gru, segnatamente contrappesi, da e verso il luogo di lavoro della gru;
-- d.[^351] per il trasporto di veicoli a motore destinati agli spostamenti degli operatori di veicoli di lavoro per impieghi stazionari, in particolare autogrù: fino a 3 t.
+- a.[^357] per il trasferimento e l’uso di veicoli eccezionali, segnatamente veicoli di lavoro e veicoli cingolati, che, a causa dello scopo cui sono destinati, non possono essere conformi alle prescrizioni;
+- b.[^358] per il trasporto di carichi indivisibili, se le prescrizioni non possono essere adempiute nonostante l’uso di veicoli appropriati; deroghe a questa disposizione sono possibili, allo scopo di evitare un secondo viaggio, se un autoveicolo di lavoro trasporta parti integranti, come ad esempio bracci di gru;
+- c.[^359] per il trasporto di componenti delle gru, segnatamente contrappesi, da e verso il luogo di lavoro della gru;
+- d.[^360] per il trasporto di veicoli a motore destinati agli spostamenti degli operatori di veicoli di lavoro per impieghi stazionari, in particolare autogrù: fino a 3 t.
 
-<sup>2</sup> Se la circolazione rischia di essere notevolmente ostacolata, il permesso deve essere rifiutato, salvo qualora, per la natura della merce o per l’urgenza del viaggio, per la lunghezza del percorso o per difficoltà di trasbordo e simili, non si possa ragionevolmente pretendere l’uso di un altro mezzo di trasporto.[^352]
+<sup>2</sup> Se la circolazione rischia di essere notevolmente ostacolata, il permesso deve essere rifiutato, salvo qualora, per la natura della merce o per l’urgenza del viaggio, per la lunghezza del percorso o per difficoltà di trasbordo e simili, non si possa ragionevolmente pretendere l’uso di un altro mezzo di trasporto.[^361]
 
-<sup>3</sup> Entro i limiti del territorio cantonale, l’autorità cantonale può permettere viaggi con veicoli più larghi, su strade segnalate per una determinata larghezza massima, se le condizioni della strada lo permettono.[^353]
+<sup>3</sup> Entro i limiti del territorio cantonale, l’autorità cantonale può permettere viaggi con veicoli più larghi, su strade segnalate per una determinata larghezza massima, se le condizioni della strada lo permettono.[^362]
 
-<sup>4</sup> ... [^354]
+<sup>4</sup> ... [^363]
 
-###### Art. 81[^355]
+###### Art. 81[^364]
 
-###### Art. 82[^356] Condizioni per i rimorchi eccezionali[^357]
+###### Art. 82[^365] Condizioni per i rimorchi eccezionali[^366]
 
-<sup>1</sup> Per la limitazione del peso effettivo dei rimorchi eccezionali è applicabile l’articolo 67 capoverso 5 o il peso del convoglio iscritto nel permesso giusta l’articolo 78.[^358]
+<sup>1</sup> Per la limitazione del peso effettivo dei rimorchi eccezionali è applicabile l’articolo 67 capoverso 5 o il peso del convoglio iscritto nel permesso giusta l’articolo 78.[^367]
 
-<sup>2</sup> Il veicolo che traina un rimorchio speciale non può trainare nel contempo alcun altro veicolo. In casi giustificati, l’autorità può tuttavia autorizzare che trattori o autocarri trainino, al massimo, due rimorchi eccezionali e che veicoli a motore, ad eccezione dei motoveicoli, tranino, al massimo, due piccole casse mobili. Per gli espositori di fiere può autorizzare due rimorchi per una lunghezza complessiva massima della combinazione di veicoli di 30 m.[^359]
+<sup>2</sup> Il veicolo che traina un rimorchio speciale non può trainare nel contempo alcun altro veicolo. In casi giustificati, l’autorità può tuttavia autorizzare che trattori o autocarri trainino, al massimo, due rimorchi eccezionali e che veicoli a motore, ad eccezione dei motoveicoli, tranino, al massimo, due piccole casse mobili. Per gli espositori di fiere può autorizzare due rimorchi per una lunghezza complessiva massima della combinazione di veicoli di 30 m.[^368]
 
 <sup>3</sup> Il permesso per i rimorchi eccezionali, eccettuate le casse mobili montate su ruote (art. 77 cpv. 4), è rilasciato per il rimorchio e limitato a determinati veicoli trattori.
 
-###### Art. 83[^360]
+###### Art. 83[^369]
 
 ###### Art. 84 Misure protettive
 
@@ -1345,11 +1347,11 @@ Eccezioni alle dimensioni e ai pesi massimi legali (art. 64–67) sono ammesse s
 
 <sup>1</sup> I conducenti devono circolare in modo che gli altri utenti della strada siano disturbati il meno possibile. Agli altri veicoli deve essere agevolato l’incrocio e il sorpasso, se necessario fermandosi fuori della carreggiata.
 
-<sup>2</sup> ...[^361]
+<sup>2</sup> ...[^370]
 
-<sup>3</sup> Per motivi impellenti e a condizione di prendere misure di sicurezza sufficienti, i conducenti di veicoli e trasporti eccezionali possono derogare alle norme della circolazione così come agli obblighi indicati mediante segnali o demarcazioni. La disposizione è applicabile per analogia ai relativi veicoli d’accompagnamento nonché ai veicoli adibiti alla costruzione, alla manutenzione e alla pulizia della strada.[^362]
+<sup>3</sup> Per motivi impellenti e a condizione di prendere misure di sicurezza sufficienti, i conducenti di veicoli e trasporti eccezionali possono derogare alle norme della circolazione così come agli obblighi indicati mediante segnali o demarcazioni. La disposizione è applicabile per analogia ai relativi veicoli d’accompagnamento nonché ai veicoli adibiti alla costruzione, alla manutenzione e alla pulizia della strada.[^371]
 
-## Capo terzo: Veicoli agricoli e forestali[^363]
+## Capo terzo: Veicoli agricoli e forestali[^372]
 
 (art. 57 cpv. 1 LCStr)
 
@@ -1357,56 +1359,56 @@ Eccezioni alle dimensioni e ai pesi massimi legali (art. 64–67) sono ammesse s
 
 <sup>1</sup>
 
-I veicoli a motore agricoli e forestali e i loro rimorchi (veicoli agricoli e forestali) possono circolare sulle strade pubbliche soltanto per trasporti agricoli e forestali, segnatamente:[^364]
+I veicoli a motore agricoli e forestali e i loro rimorchi (veicoli agricoli e forestali) possono circolare sulle strade pubbliche soltanto per trasporti agricoli e forestali, segnatamente:[^373]
 
-- a.[^365] per i trasporti di merci in relazione con l’esercizio di un’azienda agricola o forestale;
+- a.[^374] per i trasporti di merci in relazione con l’esercizio di un’azienda agricola o forestale;
 - b. per i trasferimenti da un luogo di lavoro a un altro o cagionati dall’acquisto e dalla manutenzione del veicolo e simili;
-- c.[^366] per i trasporti di persone in relazione con l’esercizio di un’azienda agricola o forestale.
+- c.[^375] per i trasporti di persone in relazione con l’esercizio di un’azienda agricola o forestale.
 
 <sup>2</sup>
 
-Sono equiparate alle aziende agricole e forestali:[^367]
+Sono equiparate alle aziende agricole e forestali:[^376]
 
-- a.[^368] ...
+- a.[^377] ...
 - b. le aziende ortofrutticole, vitivinicole e simili;
 - c. le aziende vivaistiche;
-- d. le aziende di apicoltura.[^369]
+- d. le aziende di apicoltura.[^378]
 
-<sup>3</sup> I veicoli agricoli e forestali possono essere parimenti adoperati per trasporti agricoli e forestali per conto di terzi, anche dietro compenso. Le persone e le aziende che non operano nel settore agricolo o forestale possono tenere veicoli agricoli e forestali, a condizione che se ne servano soltanto per effettuare lavori e trasporti agricoli e forestali per conto di terzi.[^370]
+<sup>3</sup> I veicoli agricoli e forestali possono essere parimenti adoperati per trasporti agricoli e forestali per conto di terzi, anche dietro compenso. Le persone e le aziende che non operano nel settore agricolo o forestale possono tenere veicoli agricoli e forestali, a condizione che se ne servano soltanto per effettuare lavori e trasporti agricoli e forestali per conto di terzi.[^379]
 
-###### Art. 87 Trasporti per l’esercizio di un’azienda agricola e forestale[^371]
+###### Art. 87 Trasporti per l’esercizio di un’azienda agricola e forestale[^380]
 
-<sup>1</sup> Sono considerati in relazione con l’esercizio di un’azienda agricola e forestale i trasporti fra le diverse parti dell’azienda, segnatamente fra la sede e il luogo di svolgimento dell’attività.[^372]
+<sup>1</sup> Sono considerati in relazione con l’esercizio di un’azienda agricola e forestale i trasporti fra le diverse parti dell’azienda, segnatamente fra la sede e il luogo di svolgimento dell’attività.[^381]
 
 <sup>2</sup>
 
-Sono parimenti considerati in relazione con l’esercizio di un’azienda agricola e forestale i seguenti trasporti, se non sono effettuati per fornitori o acquirenti che commerciano, producono o trasformano a titolo professionale le merci trasportate:[^373]
+Sono parimenti considerati in relazione con l’esercizio di un’azienda agricola e forestale i seguenti trasporti, se non sono effettuati per fornitori o acquirenti che commerciano, producono o trasformano a titolo professionale le merci trasportate:[^382]
 
-- a.[^374] il carico e lo scarico di beni dell’azienda come foraggi, strame, concimi, sementi, di macchine e apparecchi agricoli, forestali o domestici, di mobili e materiali da costruzione;
+- a.[^383] il carico e lo scarico di beni dell’azienda come foraggi, strame, concimi, sementi, di macchine e apparecchi agricoli, forestali o domestici, di mobili e materiali da costruzione;
 - b. i trasporti di bestiame, ad esempio in relazione con l’alpeggio, i mercati e le esposizioni;
 - c. le consegne al primo acquirente dei prodotti dell’azienda per la trasformazione o l’utilizzazione;
-- d.[^375] i trasporti per una cava, una torbiera o un allevamento di maiali, volatili o api che fa parte di un’azienda agricola o forestale quale azienda accessoria.
+- d.[^384] i trasporti per una cava, una torbiera o un allevamento di maiali, volatili o api che fa parte di un’azienda agricola o forestale quale azienda accessoria.
 
 <sup>3</sup>
 
-Sono equiparati ai trasporti per l’esercizio di un’azienda agricola o forestale:[^376]
+Sono equiparati ai trasporti per l’esercizio di un’azienda agricola o forestale:[^385]
 
 - a. i trasporti in relazione con lavori di bonifica, di formazione di nuove terre, di raggruppamento parcellare e di dissodamento eseguiti per poter sfruttare il suolo a scopo agricolo e forestale;
 - b. i trasporti in relazione con lavori di arginatura e di protezione, ai quali il detentore del veicolo partecipa direttamente;
 - c. i trasporti in relazione con lavori comunali e altri che il detentore del veicolo è tenuto a eseguire per la comunità;
-- d.[^377] i trasporti di legna da ardere e di quella proveniente dalle foreste patriziali effettuati tra la foresta e il primo destinatario;
-- e.[^378] le corse per il servizio antincendio e per la protezione civile;
-- f.[^379] le corse gratuite per scopi di pubblica utilità o per la conservazione di vecchi veicoli agricoli e forestali che servono come beni culturali tecnici.
+- d.[^386] i trasporti di legna da ardere e di quella proveniente dalle foreste patriziali effettuati tra la foresta e il primo destinatario;
+- e.[^387] le corse per il servizio antincendio e per la protezione civile;
+- f.[^388] le corse gratuite per scopi di pubblica utilità o per la conservazione di vecchi veicoli agricoli e forestali che servono come beni culturali tecnici.
 
 ###### Art. 88 Trasporti vietati
 
-È vietato l’impiego di veicoli agricoli e forestali per trasporti diversi da quelli agricoli e forestali, segnatamente:[^380]
+È vietato l’impiego di veicoli agricoli e forestali per trasporti diversi da quelli agricoli e forestali, segnatamente:[^389]
 
 - a. i trasporti per un’azienda accessoria non designata nell’articolo 87 capoverso 2 lettera d, come fabbrica di sidro, segherie, commercio di foraggi o di bestiame;
-- b.[^381] i trasporti per aziende attive nel settore agricolo o forestale, come la raccolta del latte o di altri prodotti agricoli per un centro di raccolta e il trasporto dei prodotti a partire dal centro, il trasporto di legna per segherie o altri commercianti, il trasporto di cereali dal cliente al mulino e la riconsegna dei prodotti macinati;
+- b.[^390] i trasporti per aziende attive nel settore agricolo o forestale, come la raccolta del latte o di altri prodotti agricoli per un centro di raccolta e il trasporto dei prodotti a partire dal centro, il trasporto di legna per segherie o altri commercianti, il trasporto di cereali dal cliente al mulino e la riconsegna dei prodotti macinati;
 - c. i trasporti eseguiti per aggiudicazione o in relazione con compiti industriali spettanti alle amministrazioni pubbliche, eccettuati i casi previsti nell’articolo 87 capoverso 3.
 
-###### Art. 89[^382] Cooperative
+###### Art. 89[^391] Cooperative
 
 Le cooperative agricole e forestali possono tenere veicoli agricoli e forestali ed effettuare con essi trasporti e lavori agricoli e forestali per i membri della cooperativa o altre aziende attive nel settore agricolo o forestale. È invece vietato utilizzare i veicoli al servizio di un’azienda commerciale o industriale appartenente alla cooperativa.
 
@@ -1416,20 +1418,20 @@ Le cooperative agricole e forestali possono tenere veicoli agricoli e forestali 
 
 L’autorità cantonale può permettere l’uso industriale di un veicolo agricolo e forestale:
 
-- a.[^383] per le corse al servizio dello Stato o di un Comune, specialmente in relazione con la costruzione e la manutenzione di strade o sentieri, per il trasporto delle immondizie e per lo sgombero della neve;
+- a.[^392] per le corse al servizio dello Stato o di un Comune, specialmente in relazione con la costruzione e la manutenzione di strade o sentieri, per il trasporto delle immondizie e per lo sgombero della neve;
 - b. per gli altri trasporti conformi a un bisogno generale, come la raccolta del latte, il trasporto di esso dal centro di raccolta alle stazioni ferroviarie, il servizio di camionaggio della ferrovia per i Comuni isolati.
 
 <sup>2</sup> Questi permessi sono concessi soltanto per motivi impellenti e solo nelle località ove non esistono veicoli industriali atti a effettuare in modo adeguato tali trasporti. I trasporti permessi devono essere poco importanti e l’uso agricolo e forestale deve restare predominante. I permessi possono essere revocati in qualsiasi momento.
 
-<sup>3</sup> L’autorità cantonale può permettere l’uso di veicoli agricoli e forestali per cortei ecc.; essa ordina, all’occorrenza, le necessarie misure di sicurezza. Circa l’assicurazione è applicabile per analogia l’articolo 3 capoverso 2 dell’ordinanza del 20 novembre 1959[^384] sull’assicurazione dei veicoli.[^385]
+<sup>3</sup> L’autorità cantonale può permettere l’uso di veicoli agricoli e forestali per cortei ecc.; essa ordina, all’occorrenza, le necessarie misure di sicurezza. Circa l’assicurazione è applicabile per analogia l’articolo 3 capoverso 2 dell’ordinanza del 20 novembre 1959[^393] sull’assicurazione dei veicoli.[^394]
 
-<sup>4</sup> ...[^386]
+<sup>4</sup> ...[^395]
 
 # Parte quinta: Disposizioni varie
 
-## Capo primo: Divieto di circolare la notte e la domenica (art. 2 cpv. 1 lett. b e 2 LCStr) [^387]
+## Capo primo: Divieto di circolare la notte e la domenica (art. 2 cpv. 1 lett. b e 2 LCStr) [^396]
 
-###### Art. 91[^388] Norma
+###### Art. 91[^397] Norma
 
 <sup>1</sup> È vietato circolare la domenica e i seguenti giorni festivi: Capodanno, Venerdì Santo, Lunedì di Pasqua, Ascensione, Lunedì di Pentecoste, 1° agosto, Natale e il 26 di dicembre, se Natale non cade di lunedì o venerdì. Se in un Cantone, o in una parte di esso, una di queste feste non è osservata, il divieto di circolare non è applicabile.
 
@@ -1439,12 +1441,12 @@ L’autorità cantonale può permettere l’uso industriale di un veicolo agrico
 
 Sono assoggettati al divieto di circolare la notte e la domenica:
 
-- a. gli autoveicoli pesanti (art. 10 cpv. 2 OETV[^389]);
+- a. gli autoveicoli pesanti (art. 10 cpv. 2 OETV[^398]);
 - b. i trattori industriali e gli autoveicoli di lavoro;
 - c. gli autoarticolati con un peso autorizzato del convoglio (art. 7 cpv. 6 OETV) superiore a 5 t;
 - d. i veicoli che trainano un rimorchio con un peso totale autorizzato (art. 7 cpv. 4 OETV) superiore a 3,5 t.
 
-###### Art. 91a[^390] Eccezioni al divieto
+###### Art. 91a[^399] Eccezioni al divieto
 
 <sup>1</sup>
 
@@ -1453,59 +1455,62 @@ Non sono assoggettati al divieto di circolare la notte e la domenica:
 - a. i veicoli adibiti al trasporto di persone;
 - b. i veicoli agricoli e forestali;
 - c. i veicoli che trainano un semirimorchio il cui interno è adibito ad abitazione;
-- d. i viaggi effettuati dal servizio antincendio, dai servizi della protezione civile, dal servizio sanitario, dalla polizia e dall’esercito, nonché i viaggi per azioni di soccorso in caso di catastrofe;
+- d.[^400] i viaggi effettuati dal servizio antincendio, dalla protezione civile, dal servizio sanitario, dalla polizia, dal servizio doganale e dall’esercito, nonché i viaggi per azioni di soccorso in caso di catastrofe;
 - e. i trattori industriali, i carri con motore e i carri di lavoro, come anche i loro rimorchi, nella misura in cui i veicoli siano utilizzati esclusivamente per trasporti agricoli (art. 86–90) durante le ore di divieto di circolare;
-- f.[^391] i viaggi effettuati dalla Posta Svizzera SA e dalle società del gruppo Posta secondo l’articolo 1 lettera e dell’ordinanza del 29 agosto 2012[^392] sulle poste (OPO) nell’ambito dell’obbligo a carico della Posta Svizzera SA di fornire il servizio universale nel settore dei servizi postali (art. 13 della L del 17 dic. 2010[^393] sulle poste);
-- g.[^394] i trasporti di derrate alimentari (art. 4 della legge del 24 giugno 2014[^395] sulle derrate alimentari, LDerr) che non sono surgelate, riscaldate a temperatura ultra alta o sterilizzate e la cui data di consumo non supera i 30 giorni;
-- h. i trasporti di animali da macello e cavalli da competizione;
-- i. i trasporti di fiori recisi;
-- j. i trasporti di quotidiani con contenuto redazionale e i viaggi riguardanti servizi televisivi d’attualità;
-- k.[^396] i veicoli cingolati impiegati per la preparazione delle piste da sci;
-- l.[^397] i veicoli il cui interno è adibito a locale appositamente attrezzato per donazioni di sangue;
-- m.[^398] gli autoveicoli pesanti con un peso totale di al massimo 4250 kg, se sono a emissioni zero (art. 9*a* cpv. 2 OETV[^399]) e il peso superiore a 3500 kg è dovuto unicamente al peso aggiuntivo del sistema di propulsione a emissioni zero;
-- n.[^400] gli autoarticolati con un peso autorizzato del convoglio (art. 7 cpv. 6 OETV) di al massimo 5750 kg, se sono a emissioni zero (art. 9*a* cpv. 2 OETV) e il peso superiore a 5000 kg è dovuto unicamente al peso aggiuntivo del sistema di propulsione a emissioni zero.
+- f.[^401] i viaggi effettuati dalla Posta Svizzera SA e dalle società del gruppo Posta secondo l’articolo 1 lettera e dell’ordinanza del 29 agosto 2012[^402] sulle poste (OPO) nell’ambito dell’obbligo a carico della Posta Svizzera SA di fornire il servizio universale nel settore dei servizi postali (art. 13 della L del 17 dic. 2010[^403] sulle poste);
+- g.[^404] i trasporti di derrate alimentari (art. 4 della legge del 24 giugno 2014[^405] sulle derrate alimentari, LDerr) che non sono surgelate, riscaldate a temperatura ultra alta o sterilizzate e la cui data di consumo non supera i 30 giorni;
+- h.[^406] i trasporti di animali vivi;
+- i.[^407] i trasporti di merci facilmente deperibili che devono essere consumate, lavorate o immagazzinate entro un giorno;j. i trasporti di quotidiani con contenuto redazionale e i viaggi riguardanti servizi televisivi d’attualità;
+- k.[^408] gli spostamenti con veicoli cingolati per la preparazione delle piste da sci;
+- [tab] k<sup>bis</sup>.[^409] gli spostamenti con veicoli cingolati con un peso totale massimo di 3,5 t per il rifornimento di località senza strade praticabili;
+- l.[^410] i veicoli il cui interno è adibito a locale appositamente attrezzato per donazioni di sangue;
+- m.[^411] gli autoveicoli pesanti con un peso totale di al massimo 4250 kg, se sono a emissioni zero (art. 9*a* cpv. 2 OETV[^412]) e il peso superiore a 3500 kg è dovuto unicamente al peso aggiuntivo del sistema di propulsione a emissioni zero;
+- n.[^413] gli autoarticolati con un peso autorizzato del convoglio (art. 7 cpv. 6 OETV) di al massimo 5750 kg, se sono a emissioni zero (art. 9*a* cpv. 2 OETV) e il peso superiore a 5000 kg è dovuto unicamente al peso aggiuntivo del sistema di propulsione a emissioni zero;
+- o.[^414] gli spostamenti legati alla costruzione e alla manutenzione di strade, binari, impianti di telecomunicazione e infrastrutture di approvvigionamento energetico e idrico, nonché alla manutenzione degli spazi pubblici.
 
 <sup>2</sup> Sono inoltre esclusi dal divieto di circolare la notte e la domenica i viaggi per soccorso in caso di infortuni o panne di veicoli o in caso di guasti d’esercizio, segnatamente nelle aziende pubbliche di trasporto e nel traffico aereo, nonché i viaggi per interventi del servizio invernale.
 
-<sup>2bis</sup> Non sono assoggettati al divieto di circolare la domenica i veicoli d’epoca designati come tali nella licenza di circolazione.[^401]
+<sup>2bis</sup> Non sono assoggettati al divieto di circolare la domenica i veicoli d’epoca designati come tali nella licenza di circolazione.[^415]
 
 <sup>3</sup> Nel caso dei viaggi di cui al capoverso 1 lettere f–j, un quarto del volume di carico del veicolo può essere occupato da altre merci. Il trasporto può essere preceduto o seguito da un viaggio a vuoto della durata di 30 minuti al massimo. Per viaggi a vuoto più lunghi e indispensabili è necessario un permesso conformemente all’articolo 92 capoverso 1.
 
 <sup>4</sup> Nel caso dei viaggi effettuati durante il divieto di circolare la notte o la domenica è necessario evitare qualsiasi turbamento del riposo.
 
-###### Art. 92[^402] Trasporti con permessi
+###### Art. 92[^416] Trasporti con permessi
 
-<sup>1</sup> Per viaggi notturni o domenicali urgenti che non possono essere evitati mediante altri provvedimenti organizzativi o altri mezzi di locomozione sono rilasciati permessi di circolare la notte e la domenica. Il permesso è rilasciato per il trasporto lungo la via più corta e per un viaggio a vuoto, se questo è indispensabile.
+<sup>1</sup> Per viaggi notturni o domenicali urgenti che non possono essere evitati mediante altri provvedimenti organizzativi o altri mezzi di locomozione sono rilasciati permessi di circolare la notte e la domenica. Il permesso è rilasciato per il trasporto lungo la via più corta.[^417]
+
+<sup>1bis</sup> Il viaggio può essere preceduto o seguito da un viaggio a vuoto della durata di 30 minuti al massimo. Per viaggi a vuoto più lunghi è necessario un permesso. Questo è rilasciato se sono soddisfatte le condizioni di cui al capoverso 1.[^418]
 
 <sup>2</sup>
 
 I permessi sono rilasciati per le seguenti corse:
 
-- a.[^403] per il trasporto di invii postali da parte di subappaltatori secondo l’articolo 1 lettera b OPO[^404] nell’ambito dell’obbligo a carico della Posta Svizzera SA di fornire il servizio universale nel settore dei servizi postali;
-- a<sup>bis</sup>.[^405] per il trasporto di invii postali da parte di fornitori secondo gli articoli 3 capoverso 1 e 8 capoverso 1 OPO oppure di subappaltatori secondo l’articolo 1 lettera b OPO, in quanto tale trasporto sia incluso nell’offerta del servizio universale nel settore dei servizi postali (art. 13 della L del 17 dic. 2010[^406] sulle poste);
+- a.[^419] per il trasporto di invii postali da parte di subappaltatori secondo l’articolo 1 lettera b OPO[^420] nell’ambito dell’obbligo a carico della Posta Svizzera SA di fornire il servizio universale nel settore dei servizi postali;
+- a<sup>bis</sup>.[^421] per il trasporto di invii postali da parte di fornitori secondo gli articoli 3 capoverso 1 e 8 capoverso 1 OPO oppure di subappaltatori secondo l’articolo 1 lettera b OPO, in quanto tale trasporto sia incluso nell’offerta del servizio universale nel settore dei servizi postali (art. 13 della L del 17 dic. 2010[^422] sulle poste);
 - b. per il trasporto di materiale da circo, materiale per fiere e mercati, strumenti d’orchestra, scenari di teatro e simili;
-- c. per corse destinate a lavori di costruzione e manutenzione di strade e ferrovie, come pure di linee industriali come linee elettriche, idriche, di telecomunicazione;
+- c.[^423] ...
 - d. per spostamenti di veicoli e trasporti eccezionali che ostacolano la circolazione;
 - e. in caso di viaggi per manifestazioni, segnatamente per il trasporto di viveri e bevande.
 
 <sup>3</sup> Per altri viaggi oltre a quelli di cui al capoverso 2, i permessi sono rilasciati solamente con il consenso dell’USTRA. Se vi è urgenza, il Cantone può permettere, da sé, un viaggio indispensabile, informandone l’USTRA.
 
-<sup>4</sup> Il Cantone di stanza oppure quello nel quale inizia il viaggio assoggettato al permesso rilascia il permesso, che è valido in tutta la Svizzera. La competenza del Cantone di stanza decade se il viaggio non tocca il suo territorio. Per i veicoli della Confederazione e per le corse di cui al capoverso 2 lettera a<sup>bis</sup> il permesso è rilasciato dall’USTRA.[^407]
+<sup>4</sup> Il Cantone di stanza oppure quello nel quale inizia il viaggio assoggettato al permesso rilascia il permesso, che è valido in tutta la Svizzera. La competenza del Cantone di stanza decade se il viaggio non tocca il suo territorio. Per i veicoli della Confederazione e per le corse di cui al capoverso 2 lettera a<sup>bis</sup> il permesso è rilasciato dall’USTRA.[^424]
 
 <sup>5</sup> Per ciascun trasporto autorizzato, un quarto del volume di carico del veicolo può essere occupato da altre merci.
 
 ###### Art. 93 Procedura
 
-<sup>1</sup> Possono essere rilasciati permessi unici per uno o più viaggi determinati e permessi duraturi per un numero indeterminato di viaggi. I permessi duraturi devono essere limitati al massimo a 12 mesi.[^408]
+<sup>1</sup> Possono essere rilasciati permessi unici per uno o più viaggi determinati e permessi duraturi per un numero indeterminato di viaggi. I permessi duraturi devono essere limitati al massimo a 12 mesi.[^425]
 
 <sup>2</sup>
 
 Il permesso deve contenere le seguenti indicazioni:
 
 - a. nel caso dei permessi unici: la natura della merce trasportata, il giorno del trasporto e l’itinerario;
-- b. nel caso dei permessi duraturi: la natura della merce trasportata, la regione interessata e i giorni dei trasporti.[^409]
+- b. nel caso dei permessi duraturi: la natura della merce trasportata, la regione interessata e i giorni dei trasporti.[^426]
 
-<sup>3</sup> ...[^410]
+<sup>3</sup> ...[^427]
 
 <sup>4</sup> Il permesso può essere revocato in ogni momento, segnatamente in caso di abuso o se il motivo, per il quale è stato rilasciato, decade.
 
@@ -1513,21 +1518,7 @@ Il permesso deve contenere le seguenti indicazioni:
 
 (art. 52 LCStr)
 
-###### Art. 94 Manifestazioni vietate; eccezioni
-
-<sup>1</sup> Sono sottoposte al divieto di effettuare gare di velocità con veicoli a motore su circuito alla presenza di pubblico tutte le siffatte gare in cui la stessa tratta è percorsa più volte senza interruzione.
-
-<sup>2</sup> Sono, inoltre, vietate le manifestazioni, il cui regolamento permette ai concorrenti di eliminare gli avversari danneggiando il loro veicolo (corse di stock-car e simili), e le gare d’inseguimento degli aerostati con classificazione in base al tempo impiegato.
-
-<sup>3</sup>
-
-L’autorità cantonale può, tuttavia, permettere:
-
-- a. gare di velocità con motoveicoli su prato;
-- b. gare di abilità su terreno accidentato;
-- c. gare di velocità con veicoli eccezionali di cilindrata massima di 250 cm<sup>3</sup>;
-- d. slalom automobilistici;
-- e. ...[^411]
+###### Art. 94[^428]
 
 ###### Art. 95 Permessi
 
@@ -1539,7 +1530,7 @@ L’autorità cantonale può, tuttavia, permettere:
 
 <sup>4</sup> Se il regolamento di gara prevede delle velocità medie, gli organizzatori devono approntare controlli segreti; eccessi di velocità devono essere adeguatamente considerati nella classificazione.
 
-<sup>5</sup> ...[^412]
+<sup>5</sup> L’USTRA può emanare istruzioni relative all’esecuzione.[^429]
 
 * Circa l’attestato di assicurazione, cfr. art. 30 e 31 dell’O del 20 nov. 1959 sull’assicurazione dei veicoli (RS **741.31**).
 
@@ -1549,17 +1540,17 @@ L’autorità cantonale può, tuttavia, permettere:
 
 ###### Art. 96
 
-Chiunque viola le disposizioni della presente ordinanza è punito con la multa[^413], se non è applicabile alcun’altra disposizione penale.
+Chiunque viola le disposizioni della presente ordinanza è punito con la multa[^430], se non è applicabile alcun’altra disposizione penale.
 
 ## Capo quarto: Disposizioni transitorie e finali
 
 ###### Art. 97 Permessi (art. 106 cpv. 1 LCStr)
 
-<sup>1</sup> L’USTRA può regolamentare dettagli tecnici ed emanare istruzioni concernenti l’esecuzione della presente ordinanza. In singoli casi può concedere deroghe alle singole disposizioni, segnatamente circa l’uso dei veicoli.[^414]
+<sup>1</sup> L’USTRA può regolamentare dettagli tecnici ed emanare istruzioni concernenti l’esecuzione della presente ordinanza. In singoli casi può concedere deroghe alle singole disposizioni, segnatamente circa l’uso dei veicoli.[^431]
 
 <sup>2</sup> Sono riservate le prescrizioni speciali concernenti la circolazione dei veicoli militari.
 
-###### Art. 97a[^415] Sistemi d’informazione delle autorità di rilascio dei permessi
+###### Art. 97a[^432] Sistemi d’informazione delle autorità di rilascio dei permessi
 
 <sup>1</sup>
 
@@ -1586,13 +1577,13 @@ Detti sistemi d’informazione contengono in particolare i seguenti dati:
 
 <sup>6</sup> Per verificare i dati dei richiedenti, l’USTRA può accedere, mediante un’interfaccia, ai dati del veicolo necessari a tal fine contenuti nel sistema d’informazione sull’ammissione alla circolazione.
 
-###### Art. 98[^416] Disposizione transitoria della modifica del 15 maggio 2002
+###### Art. 98[^433] Disposizione transitoria della modifica del 15 maggio 2002
 
-I veicoli già in circolazione che corrispondono alla definizione vigente prima del 1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV[^417] e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali fino al 31 dicembre 2003 se provvisti di un contrassegno per velocipedi.
+I veicoli già in circolazione che corrispondono alla definizione vigente prima del 1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV[^434] e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali fino al 31 dicembre 2003 se provvisti di un contrassegno per velocipedi.
 
-###### Art. 98a[^418] Disposizione transitoria della modifica del 24 giugno 2015
+###### Art. 98a[^435] Disposizione transitoria della modifica del 24 giugno 2015
 
-<sup>1</sup> I caschi di protezione per conducenti di ciclomotori che erano ammessi secondo il diritto previgente possono essere ancora impiegati fino al 31 dicembre 2020.[^419]
+<sup>1</sup> I caschi di protezione per conducenti di ciclomotori che erano ammessi secondo il diritto previgente possono essere ancora impiegati fino al 31 dicembre 2020.[^436]
 
 <sup>2</sup> Per i veicoli a motore immatricolati per la prima volta prima del 1° ottobre 1997 il carico per asse di cui all’articolo 67 capoverso 2 lettere b e c può raggiungere fino al 31 dicembre 2022 al massimo 12,00 t, purché non vengano superati i valori massimi indicati nella licenza di circolazione.
 
@@ -1602,13 +1593,13 @@ I veicoli già in circolazione che corrispondono alla definizione vigente prima 
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1963.
 
-<sup>2</sup> Alla stessa data entrano in vigore le disposizioni non ancora applicabili della LCStr e la legge federale del 23 giugno 1961[^420] che modifica quella sulla circolazione stradale. L’articolo 12 della LCStr, è, tuttavia, applicabile ai veicoli a motore e ai rimorchi solamente da quando il Consiglio federale avrà emanato le necessarie prescrizioni esecutive.
+<sup>2</sup> Alla stessa data entrano in vigore le disposizioni non ancora applicabili della LCStr e la legge federale del 23 giugno 1961[^437] che modifica quella sulla circolazione stradale. L’articolo 12 della LCStr, è, tuttavia, applicabile ai veicoli a motore e ai rimorchi solamente da quando il Consiglio federale avrà emanato le necessarie prescrizioni esecutive.
 
-<sup>3</sup> Sono abrogati: la legge federale del 15 marzo 1932[^421] sulla circolazione degli autoveicoli e dei velocipedi, tutte le norme della circolazione sinora vigenti e il decreto del Consiglio federale del 14 febbraio 1939[^422] concernente gli autoveicoli impiegati pel trasporto di animali vivi.
+<sup>3</sup> Sono abrogati: la legge federale del 15 marzo 1932[^438] sulla circolazione degli autoveicoli e dei velocipedi, tutte le norme della circolazione sinora vigenti e il decreto del Consiglio federale del 14 febbraio 1939[^439] concernente gli autoveicoli impiegati pel trasporto di animali vivi.
 
-<sup>4</sup> Le ordinanze ed i decreti emanati dal Consiglio federale in esecuzione della legge federale del 15 marzo 1932[^423] sulla circolazione degli autoveicoli e dei velocipedi restano in vigore, eccettuate le norme di circolazione ivi contenute, se non sono contrarie alla LCStr o alle sue prescrizioni d’esecuzione. Il DATEC allestisce un elenco delle disposizioni ancora in vigore.
+<sup>4</sup> Le ordinanze ed i decreti emanati dal Consiglio federale in esecuzione della legge federale del 15 marzo 1932[^440] sulla circolazione degli autoveicoli e dei velocipedi restano in vigore, eccettuate le norme di circolazione ivi contenute, se non sono contrarie alla LCStr o alle sue prescrizioni d’esecuzione. Il DATEC allestisce un elenco delle disposizioni ancora in vigore.
 
-# Disposizioni finali della modifica del 25 gennaio 1989[^424]
+# Disposizioni finali della modifica del 25 gennaio 1989[^441]
 
 Ad art. 3b cpv. 3
 
@@ -1618,7 +1609,7 @@ Ad art. 41 cpv. 1 e 1<sup>bis</sup>
 
 L’articolo 41 capoversi 1 e 1<sup>bis</sup> è applicabile dal 1° luglio 1989
 
-# Disposizioni finali della modifica del 22 dicembre 1993[^425]
+# Disposizioni finali della modifica del 22 dicembre 1993[^442]
 
 Ad art. 59a
 
@@ -1626,11 +1617,11 @@ Ad art. 59a
 
 <sup>2</sup> Il detentore di ogni autoveicolo di lavoro o autoveicolo agricolo immatricolato innanzi il 1° luglio 1994 ed equipaggiato di un motore ad accensione per compressione deve procurarsi un documento di manutenzione del sistema antinquinamento e fare effettuare il primo servizio di manutenzione del sistema antinquinamento entro il 1° luglio 1995.
 
-<sup>3</sup> Per i veicoli esonerati dall’omologazione e immatricolati innanzi il 1° marzo 1995 in virtù dell’esame singolo, la misurazione del fumo può essere effettuata conformemente all’allegato 3 dell’O del 27 agosto 1969 concernente la costruzione e l’equipaggiamento dei veicoli stradali[^426] previgente.
+<sup>3</sup> Per i veicoli esonerati dall’omologazione e immatricolati innanzi il 1° marzo 1995 in virtù dell’esame singolo, la misurazione del fumo può essere effettuata conformemente all’allegato 3 dell’O del 27 agosto 1969 concernente la costruzione e l’equipaggiamento dei veicoli stradali[^443] previgente.
 
 <sup>4</sup> Per i veicoli messi in circolazione la prima volta tra il 1° luglio 1994 e il 28 febbraio 1995 è possibile rinunciare a una misurazione del fumo in occasione dei controlli successivi dei gas di scarico innanzi la prima messa in circolazione.
 
-# Disposizione finale della modifica del 22 ottobre 1997[^427]
+# Disposizione finale della modifica del 22 ottobre 1997[^444]
 
 Gli abiti, giusta l’articolo 48 capoverso 3 ONC, che non sono conformi alla norma svizzera SN 640 710 possono ancora essere usati fino al 31 dicembre 2000.
 
@@ -1662,7 +1653,7 @@ Allegato II
 [^22]: Abrogato dalla cifra I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4687).
 [^23]: Introdotto dalla cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4687).
 [^24]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3837).
-[^25]: Nuova espressione giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28). Di tale mod. è tenuto conto in tutto il presente testo.
+[^25]: Nuova espr. giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28). Di tale mod. è tenuto conto in tutto il presente testo.
 [^26]: RS 741.41
 [^27]: Introdotto dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3837).
 [^28]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2595).
@@ -1695,7 +1686,7 @@ Allegato II
 [^55]: Introdotto dalla cifra I dell’O del 20 dic. 1989, in vigore dal 1° gen. 1990 (RU 1990 66).
 [^56]: Nuovo testo giusta la cifra I dell’O del 20 dic. 1989, in vigore dal 1° gen. 1990 (RU 1990 66).
 [^57]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1976, in vigore dal 1° gen. 1977 (RU 1976 2810).
-[^58]: Nuova espressione giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^58]: Nuova espr. giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^59]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
 [^60]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5701).
 [^61]: Introdotta dalla cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
@@ -1708,12 +1699,12 @@ Allegato II
 [^68]: Nuovo testo giusta la cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
 [^69]: Nuovo testo giusta la cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
 [^70]: Introdotto dalla cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
-[^71]: Abrogato dalla cifra I dell’O del 20 mag. 2020, con effetto dal 1° gen. 2021 (RU 2020 2139).
+[^71]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2025, in vigore dal 1° lug. 2026 (RU 2026 23).
 [^72]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
 [^73]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
 [^74]: Nuovo testo giusta la cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
 [^75]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
-[^76]: Nuova espressione giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26). Di detta mod. è tenuto conto in tutto il presente testo.
+[^76]: Nuova espr. giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26). Di detta mod. è tenuto conto in tutto il presente testo.
 [^77]: RS 741.21
 [^78]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
 [^79]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
@@ -1764,304 +1755,321 @@ Allegato II
 [^124]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
 [^125]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 12 nov. 2003, in vigore dal 14 dic. 2003 (RU 2003 4289).
 [^126]: Abrogato dall’all. cifra II n. 2 dell’O del 12 nov. 2003, con effetto dal 14 dic. 2003 (RU 2003 4289).
-[^127]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^128]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
-[^129]: Nuovo testo giusta la cifra III dell’O del 10 mag. 2023, in vigore dal 15 lug. 2023 (RU 2023 255).
-[^130]: Nuovo testo giusta la cifra III dell’O del 10 mag. 2023, in vigore dal 15 lug. 2023 (RU 2023 255).
-[^131]: Nuovo testo giusta la cifra III dell’O del 10 mag. 2023, in vigore dal 15 lug. 2023 (RU 2023 255).
-[^132]: Nuovo testo giusta la cifra III dell’O del 10 mag. 2023, in vigore dal 15 lug. 2023 (RU 2023 255).
-[^133]: Introdotto dalla cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
-[^134]: Per. introdotto dalla cifra I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404).
-[^135]: RS 741.41
-[^136]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^137]: Nuovo testo giusta l’art. 36 n. 1 del DCF del 27 ago. 1969 concernente le disposizioni amministrative per l’esecuzione della LF sulla circolazione stradale, in vigore dal 1° ott. 1969 (RU 1969 811).
-[^138]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
+[^127]: Nuova espr. giusta la cifra I dell’O del 19 dic. 2025, in vigore dal 1° lug. 2026 (RU 2026 23). Di detta mod. é tenuto conto in tutto il presente testo.
+[^128]: Nuova espr. giusta la cifra I dell’O del 19 dic. 2025, in vigore dal 1° lug. 2026 (RU 2026 23). Di detta mod. é tenuto conto in tutto il presente testo.
+[^129]: Nuova espr. giusta la cifra I dell’O del 19 dic. 2025, in vigore dal 1° lug. 2026 (RU 2026 23). Di detta mod. é tenuto conto in tutto il presente testo.
+[^130]: Nuova espr. giusta la cifra I dell’O del 19 dic. 2025, in vigore dal 1° lug. 2026 (RU 2026 23). Di detta mod. é tenuto conto in tutto il presente testo.
+[^131]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^132]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
+[^133]: Nuovo testo giusta la cifra III dell’O del 10 mag. 2023, in vigore dal 15 lug. 2023 (RU 2023 255).
+[^134]: Nuovo testo giusta la cifra III dell’O del 10 mag. 2023, in vigore dal 15 lug. 2023 (RU 2023 255).
+[^135]: Nuovo testo giusta la cifra III dell’O del 10 mag. 2023, in vigore dal 15 lug. 2023 (RU 2023 255).
+[^136]: Nuovo testo giusta la cifra III dell’O del 10 mag. 2023, in vigore dal 15 lug. 2023 (RU 2023 255).
+[^137]: Introdotto dalla cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
+[^138]: Per. introdotto dalla cifra I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404).
 [^139]: RS 741.41
-[^140]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^141]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4687).
-[^142]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
-[^143]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4687).
-[^144]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4687).
-[^145]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 1° gen. 2025 (RU 2013 607).
-[^146]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
-[^147]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
-[^148]: Nuovo testo giusta la cifra I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404).
-[^149]: Nuovo testo giusta la cifra I dell’O del 14 nov. 1979, in vigore dal 1° gen. 1980 (RU 1979 1583).
-[^150]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
+[^140]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^141]: Nuovo testo giusta l’art. 36 n. 1 del DCF del 27 ago. 1969 concernente le disposizioni amministrative per l’esecuzione della LF sulla circolazione stradale, in vigore dal 1° ott. 1969 (RU 1969 811).
+[^142]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
+[^143]: RS 741.41
+[^144]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^145]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4687).
+[^146]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
+[^147]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4687).
+[^148]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4687).
+[^149]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2024, in vigore dal 1° gen. 2025 (RU 2013 607).
+[^150]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
 [^151]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
-[^152]: Introdotto dalla cifra I dell’O del 22 dic. 1976 (RU 1976 2810). Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^153]: Introdotto dalla cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139). La correzione del 9 feb. 2021 concerne soltanto il testo francese (RU 2021 76).
-[^154]: Per. 2 introdotto dalla cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
-[^155]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
-[^156]: Nuovo testo giusta la cifra I dell’O del 14 nov. 1979, in vigore dal 1° gen. 1980 (RU 1979 1583).
-[^157]: Nota abrogata dalla cifra I dell’O del 25 gen. 1989, con effetto dal 1° mag. 1989 (RU 1989 410).
-[^158]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^159]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4687).
-[^160]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^161]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
-[^162]: Introdotto dalla cifra I dell’O del 14 nov. 1979 (RU 1979 1583). Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
-[^163]: Introdotto dalla cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
-[^164]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^165]: Introdotto dalla cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^166]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26).
-[^167]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
-[^168]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
-[^169]: Introdotto dalla cifra I dell’O del 25 gen. 1989 (RU 1989 410). Nuovo testo giusta la cifra II dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 1103).
-[^170]: Introdotto dalla cifra I dell’O del 7 mar,. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
-[^171]: Rinvio introdotto dall’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^172]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^173]: Nuovo testo giusta la cifra I dell’O del del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1315).
-[^174]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 15 gen. 2017 (RU 2016 5129).
-[^175]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1976, in vigore dal 1° gen. 1977 (RU 1976 2810).
-[^176]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
-[^177]: RS 741.21
-[^178]: Introdotto dalla cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26).
-[^179]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1976, in vigore dal 1° apr. 1994 (RU 1976 2810)
-[^180]: Introdotta dalla cifra I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
-[^181]: Nuovo testo giusta la cifra I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404).
-[^182]: Introdotto dalla cifra I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
-[^183]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
-[^184]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
-[^185]: Abrogato dalla cifra I dell’O del 20 mag. 2020, con effetto dal 1° gen. 2021 (RU 2020 2139).
-[^186]: Nuovo testo giusta l’all. 4 n. 33 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^187]: Introdotto dalla cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
-[^188]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
-[^189]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
-[^190]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
-[^191]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
-[^192]: Introdotto dalla cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
-[^193]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
-[^194]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
-[^195]: Abrogato dalla cifra I dell’O del 17 ago. 2005, con effetto dal 1° mar. 2006 (RU 2005 4487).
-[^196]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
-[^197]: Introdotto dalla cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
-[^198]: Nuovo testo giusta la cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
-[^199]: Abrogato dalla cifra I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4687).
-[^200]: Introdotto dalla cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
-[^201]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
-[^202]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
-[^203]: Abrogato dalla cifra I dell’O del 20 mag. 2020, con effetto dal 1° gen. 2021 (RU 2020 2139).
-[^204]: Introdotto dalla cifra I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2101).
-[^205]: Nuovo testo giusta l’all. 4 n. 33 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^206]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^207]: Per. introdotto dalla cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
-[^208]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
-[^209]: Nuovo testo giusta la cifra I dell’O del 10 dic. 1973, in vigore dal 1° gen.1973 (RU 1973 2155).
-[^210]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^211]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28).
-[^212]: Introdotto dalla cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
-[^213]: Introdotto dalla cifra I dell’O del 25 gen. 1989 (RU 1989 410). Abrogato dalla cifra I dell’O del 20 mag. 2020, con effetto dal 1° gen. 2021 (RU 2020 2139).
-[^214]: Introdotto dalla cifra I dell’O del 7 mar. 1994 (RU 1994 816). Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^215]: RS 741.41
-[^216]: Introdotto dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
-[^217]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^218]: RS 741.41
-[^219]: Introdotto dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
-[^220]: Introdotto dalla cifra I dell’O del 13 nov. 1985, in vigore dal 1° gen. 1986 (RU 1985 1841). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
-[^221]: Introdotto dalla cifra I dell’O del 13 nov. 1985 (RU 1985 1841). Nuovo testo giusta la cifra I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7085).
-[^222]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26).
-[^223]: Introdotto dalla cifra I dell’O del 30 nov. 2012 (RU 2012 7085). Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26).
-[^224]: Introdotto dalla cifra I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7085).
-[^225]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1976, in vigore dal 1° gen. 1977 (RU 1976 2810).
-[^226]: Abrogato dalla cifra I dell’O del 7 mar. 1994, con effetto dal 1° ott. 1994 (RU 1994 816).
-[^227]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
-[^228]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^229]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006, il cpv. 1 entra in vigore il 1° gen. 2008 (RU 2005 4487).
-[^230]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5701).
-[^231]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5701).
-[^232]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^233]: Abrogato dalla cifra I dell’O del 17 ago. 2005, con effetto dal 1° mar. 2006 (RU 2005 4487).
-[^234]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
-[^235]: RS 741.41
-[^236]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26).
-[^237]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26).
-[^238]: Abrogato dalla cifra I dell’O del 13 dic. 2024, con effetto dal 1° lug. 2025 (RU 2025 26).
-[^239]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
-[^240]: Introdotto dall’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RU 1995 4425). Nuovo testo giusta la cifra I dell’O del 30 giu. 2004,in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^241]: Nuovo testo giusta la cifra I dell’O del 6 mag. 1998, in vigore dal 15 mag. 1998 (RU 1998 1465).
-[^242]: Nuovo testo giusta l’all. 1 n. 1 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2352).
-[^243]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^244]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^245]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2002, in vigore dal 1° dic. 2002 (RU 2002 3565).
-[^246]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2002, in vigore dal 1° dic. 2002 (RU 2002 3565).
-[^247]: Introdotto dalla cifra I dell’O del 5 apr. 2017, in vigore dal 7 mag. 2017 (RU 2017 2649).
-[^248]: RS 741.41
-[^249]: Introdotto dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
-[^250]: Introdotto dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 al 31 dic. 2030 (RU 2022 13).
-[^251]: Introdotto dalla cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
-[^252]: Per. introdotto dalla cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
-[^253]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^254]: Per. 2 abrogato dalla cifra I dell’O del 7 mar. 1994, con effetto dal 1° apr. 1994 (RU 1994 816).
-[^255]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^256]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^257]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2882).
-[^258]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^259]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^260]: Introdotta dalla cifra I dell’O del 5 apr. 2017, in vigore dal 7 mag. 2017 (RU 2017 2649).
-[^261]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^262]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^263]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^264]: Introdotto dalla cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^265]: RS 741.41
-[^266]: Introdotto dalla cifra I dell’O del 5 apr. 2017 (RU 2017 2649). Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 al 31 dic. 2030 (RU 2022 13).
-[^267]: Introdotto dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 al 31 dic. 2030 (RU 2022 13).
+[^152]: Nuovo testo giusta la cifra I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404).
+[^153]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2025, in vigore dal 1° lug. 2026 (RU 2026 23).
+[^154]: Nuovo testo giusta la cifra I dell’O del 14 nov. 1979, in vigore dal 1° gen. 1980 (RU 1979 1583).
+[^155]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
+[^156]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
+[^157]: Introdotto dalla cifra I dell’O del 22 dic. 1976 (RU 1976 2810). Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^158]: Introdotto dalla cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139). La correzione del 9 feb. 2021 concerne soltanto il testo francese (RU 2021 76).
+[^159]: Per. 2 introdotto dalla cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
+[^160]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
+[^161]: Nuovo testo giusta la cifra I dell’O del 14 nov. 1979, in vigore dal 1° gen. 1980 (RU 1979 1583).
+[^162]: Nota abrogata dalla cifra I dell’O del 25 gen. 1989, con effetto dal 1° mag. 1989 (RU 1989 410).
+[^163]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^164]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4687).
+[^165]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^166]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
+[^167]: Introdotto dalla cifra I dell’O del 14 nov. 1979 (RU 1979 1583). Nuovo testo giusta il n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
+[^168]: Introdotto dalla cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
+[^169]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^170]: Introdotto dalla cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^171]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26).
+[^172]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
+[^173]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
+[^174]: Introdotto dalla cifra I dell’O del 25 gen. 1989 (RU 1989 410). Nuovo testo giusta la cifra II dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 1103).
+[^175]: Introdotto dalla cifra I dell’O del 7 mar,. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
+[^176]: Rinvio introdotto dall’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^177]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^178]: Nuovo testo giusta la cifra I dell’O del del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1315).
+[^179]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 15 gen. 2017 (RU 2016 5129).
+[^180]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1976, in vigore dal 1° gen. 1977 (RU 1976 2810).
+[^181]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
+[^182]: RS 741.21
+[^183]: Introdotto dalla cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26).
+[^184]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1976, in vigore dal 1° apr. 1994 (RU 1976 2810)
+[^185]: Introdotta dalla cifra I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
+[^186]: Nuovo testo giusta la cifra I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404).
+[^187]: Introdotto dalla cifra I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
+[^188]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
+[^189]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
+[^190]: Abrogato dalla cifra I dell’O del 20 mag. 2020, con effetto dal 1° gen. 2021 (RU 2020 2139).
+[^191]: Nuova espr. giusta la cifra I dell’O del 19 dic. 2025, in vigore dal 1° lug. 2026 (RU 2026 23).
+[^192]: Nuovo testo giusta l’all. 4 n. 33 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^193]: Introdotto dalla cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
+[^194]: Nuova espr. giusta la cifra I dell’O del 19 dic. 2025, in vigore dal 1° lug. 2026 (RU 2026 23).
+[^195]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
+[^196]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
+[^197]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
+[^198]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
+[^199]: Introdotto dalla cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
+[^200]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
+[^201]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
+[^202]: Abrogato dalla cifra I dell’O del 17 ago. 2005, con effetto dal 1° mar. 2006 (RU 2005 4487).
+[^203]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
+[^204]: Introdotto dalla cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
+[^205]: Nuovo testo giusta la cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
+[^206]: Abrogato dalla cifra I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4687).
+[^207]: Introdotto dalla cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
+[^208]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
+[^209]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
+[^210]: Abrogato dalla cifra I dell’O del 20 mag. 2020, con effetto dal 1° gen. 2021 (RU 2020 2139).
+[^211]: Introdotto dalla cifra I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2101).
+[^212]: Nuovo testo giusta l’all. 4 n. 33 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^213]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^214]: Per. introdotto dalla cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
+[^215]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
+[^216]: Nuovo testo giusta la cifra I dell’O del 10 dic. 1973, in vigore dal 1° gen.1973 (RU 1973 2155).
+[^217]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^218]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28).
+[^219]: Introdotto dalla cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
+[^220]: Introdotto dalla cifra I dell’O del 25 gen. 1989 (RU 1989 410). Abrogato dalla cifra I dell’O del 20 mag. 2020, con effetto dal 1° gen. 2021 (RU 2020 2139).
+[^221]: Introdotto dalla cifra I dell’O del 7 mar. 1994 (RU 1994 816). Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^222]: RS 741.41
+[^223]: Introdotto dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
+[^224]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^225]: RS 741.41
+[^226]: Introdotto dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
+[^227]: Introdotto dalla cifra I dell’O del 13 nov. 1985, in vigore dal 1° gen. 1986 (RU 1985 1841). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
+[^228]: Introdotto dalla cifra I dell’O del 13 nov. 1985 (RU 1985 1841). Nuovo testo giusta la cifra I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7085).
+[^229]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26).
+[^230]: Introdotto dalla cifra I dell’O del 30 nov. 2012 (RU 2012 7085). Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26).
+[^231]: Introdotto dalla cifra I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7085).
+[^232]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1976, in vigore dal 1° gen. 1977 (RU 1976 2810).
+[^233]: Abrogato dalla cifra I dell’O del 7 mar. 1994, con effetto dal 1° ott. 1994 (RU 1994 816).
+[^234]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
+[^235]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^236]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006, il cpv. 1 entra in vigore il 1° gen. 2008 (RU 2005 4487).
+[^237]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5701).
+[^238]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5701).
+[^239]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^240]: Abrogato dalla cifra I dell’O del 17 ago. 2005, con effetto dal 1° mar. 2006 (RU 2005 4487).
+[^241]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
+[^242]: RS 741.41
+[^243]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26).
+[^244]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° lug. 2025 (RU 2025 26).
+[^245]: Abrogato dalla cifra I dell’O del 13 dic. 2024, con effetto dal 1° lug. 2025 (RU 2025 26).
+[^246]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
+[^247]: Introdotto dall’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RU 1995 4425). Nuovo testo giusta la cifra I dell’O del 30 giu. 2004,in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^248]: Nuovo testo giusta la cifra I dell’O del 6 mag. 1998, in vigore dal 15 mag. 1998 (RU 1998 1465).
+[^249]: Nuovo testo giusta l’all. 1 n. 1 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2352).
+[^250]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^251]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^252]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2002, in vigore dal 1° dic. 2002 (RU 2002 3565).
+[^253]: Nuovo testo giusta la cifra I dell’O del 16 ott. 2002, in vigore dal 1° dic. 2002 (RU 2002 3565).
+[^254]: Introdotto dalla cifra I dell’O del 5 apr. 2017, in vigore dal 7 mag. 2017 (RU 2017 2649).
+[^255]: RS 741.41
+[^256]: Introdotto dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
+[^257]: Introdotto dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13, 2026 226 cifra II).
+[^258]: Introdotto dalla cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
+[^259]: Per. introdotto dalla cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
+[^260]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^261]: Per. 2 abrogato dalla cifra I dell’O del 7 mar. 1994, con effetto dal 1° apr. 1994 (RU 1994 816).
+[^262]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^263]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^264]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2882).
+[^265]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^266]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^267]: Introdotta dalla cifra I dell’O del 5 apr. 2017, in vigore dal 7 mag. 2017 (RU 2017 2649).
 [^268]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^269]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 15 gen. 2017 (RU 2016 5129).
+[^269]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^270]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^271]: RS 741.41
-[^272]: Introdotto dal I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^273]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^274]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^275]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^276]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^277]: Abrogati dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
-[^278]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^279]: Nuova espressione giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28). Di tale mod. è tenuto conto in tutto il presente testo.
+[^271]: Introdotto dalla cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^272]: RS 741.41
+[^273]: Introdotto dalla cifra I dell’O del 5 apr. 2017 (RU 2017 2649). Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 al 31 dic. 2030 (RU 2022 13).
+[^274]: Introdotto dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13, 2026 226 cifra II).
+[^275]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^276]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 15 gen. 2017 (RU 2016 5129).
+[^277]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^278]: RS 741.41
+[^279]: Introdotto dal I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^280]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^281]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
-[^282]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^283]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^284]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^285]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^286]: Nuovo testo giusta l’all. 1 n. 1 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2352).
-[^287]: Abrogato dalla cifra I dell’O del 17 dic. 2021, con effetto dal 1° apr. 2022 (RU 2022 13).
-[^288]: Introdotto dall’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^289]: Introdotto dalla cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^290]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
-[^291]: Nuovo testo giusta l’art. 36 n. 1 del DCF del 27 ago. 1969 concernente le disposizioni amministrative per l’esecuzione della LF sulla circolazione stradale, in vigore dal 1° ott. 1969 (RU 1969 811).
-[^292]: Abrogato dalla cifra I dell’O del 7 mar. 1994, con effetto dal 1° apr. 1994 (RU 1994 816).
-[^293]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^294]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
-[^295]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^296]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^297]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^298]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^299]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^300]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
-[^301]: Nuovo testo giusta la cifra I dell’O del 6 mag. 1998, in vigore dal 15 mag. 1998 (RU 1998 1465).
-[^302]: Nuovo testo giusta la cifra I dell’O del 6 mag. 1998, in vigore dal 15 mag. 1998 (RU 1998 1465).
-[^303]: Introdotta dalla cifra I dell’O del 15 nov. 2000 (RU 2000 2883). Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28).
-[^304]: RS 741.41
-[^305]: Nuovo testo giusta la cifra II dell’O del 19 feb. 1992, in vigore dal 1° apr. 1992 (RU 1992 536).
+[^281]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^282]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^283]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^284]: Abrogati dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
+[^285]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^286]: Nuova espr. giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28). Di tale mod. è tenuto conto in tutto il presente testo.
+[^287]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^288]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
+[^289]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^290]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^291]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^292]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^293]: Nuovo testo giusta l’all. 1 n. 1 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2352).
+[^294]: Abrogato dalla cifra I dell’O del 17 dic. 2021, con effetto dal 1° apr. 2022 (RU 2022 13).
+[^295]: Introdotto dall’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^296]: Introdotto dalla cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^297]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
+[^298]: Nuovo testo giusta l’art. 36 n. 1 del DCF del 27 ago. 1969 concernente le disposizioni amministrative per l’esecuzione della LF sulla circolazione stradale, in vigore dal 1° ott. 1969 (RU 1969 811).
+[^299]: Abrogato dalla cifra I dell’O del 7 mar. 1994, con effetto dal 1° apr. 1994 (RU 1994 816).
+[^300]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^301]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
+[^302]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^303]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^304]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^305]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^306]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^307]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^308]: Nuovo testo giusta l’art. 72 n. 2 dell’O del 27 mag. 1981 sulla protezione degli animali, in vigore dal 1° lug. 1981 (RU 1981 572).
-[^309]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^310]: RS 916.401
-[^311]: RS 455.1
-[^312]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^313]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
-[^314]: Nuovo testo giusta la cifra I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404).
-[^315]: RU 1998 268
-[^316]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^317]: Nuovo testo giusta l’all. 4 cifra II n. 5 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore dal 1° gen. 2008 (RU 2007 5957).
-[^318]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^319]: Nuovo testo giusta la cifra I dell’O del 6 mag. 1998, in vigore dal 15 mag. 1998 (RU 1998 1465).
-[^320]: Abrogato dalla cifra I dell’O del 16 ott. 2002, con effetto dal 1° dic. 2002 (RU 2002 3565).
-[^321]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28).
-[^322]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28).
-[^323]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^324]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^325]: Introdotto dalla cifra I dell’O del 7 mar,. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
-[^326]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^327]: RS 741.41
-[^328]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^329]: Per introdotto dalla cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
-[^330]: Nuovo testo del per. giusta la cifra I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3212).
-[^331]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^332]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^307]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
+[^308]: Nuovo testo giusta la cifra I dell’O del 6 mag. 1998, in vigore dal 15 mag. 1998 (RU 1998 1465).
+[^309]: Nuovo testo giusta la cifra I dell’O del 6 mag. 1998, in vigore dal 15 mag. 1998 (RU 1998 1465).
+[^310]: Introdotta dalla cifra I dell’O del 15 nov. 2000 (RU 2000 2883). Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28).
+[^311]: RS 741.41
+[^312]: Nuovo testo giusta la cifra II dell’O del 19 feb. 1992, in vigore dal 1° apr. 1992 (RU 1992 536).
+[^313]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^314]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^315]: Nuovo testo giusta l’art. 72 n. 2 dell’O del 27 mag. 1981 sulla protezione degli animali, in vigore dal 1° lug. 1981 (RU 1981 572).
+[^316]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^317]: RS 916.401
+[^318]: RS 455.1
+[^319]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^320]: Abrogato dalla cifra I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
+[^321]: Nuovo testo giusta la cifra I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404).
+[^322]: RU 1998 268
+[^323]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^324]: Nuovo testo giusta l’all. 4 cifra II n. 5 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore dal 1° gen. 2008 (RU 2007 5957).
+[^325]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^326]: Nuovo testo giusta la cifra I dell’O del 6 mag. 1998, in vigore dal 15 mag. 1998 (RU 1998 1465).
+[^327]: Abrogato dalla cifra I dell’O del 16 ott. 2002, con effetto dal 1° dic. 2002 (RU 2002 3565).
+[^328]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28).
+[^329]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28).
+[^330]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^331]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^332]: Introdotto dalla cifra I dell’O del 7 mar,. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
 [^333]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^334]: Introdotta dalla cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^335]: Nuova espressione giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28). Di tale mod. è tenuto conto in tutto il presente testo.
-[^336]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
-[^337]: Introdotto dalla cifra I dell’O del 15 nov. 2000 (RU 2000 2883). Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^338]: Abrogato dalla cifra I dell’O del 22 dic. 2023, con effetto dal 1° apr. 2024 (RU 2024 28).
-[^339]: Nuovo testo giusta l’all. 4 cifra II n. 5 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore dal 1°gen. 2008 (RU 2007 5957).
-[^340]: Nuovo testo giusta l’all. 4 cifra II n. 5 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore dal 1°gen. 2008 (RU 2007 5957).
-[^341]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^342]: RS 741.272
-[^343]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
-[^344]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^345]: Introdotto dalla cifra I dell’O del 1° lug. 1992 (RU 1993 1142). Nuovo testo giusta l’all. 4 n. II 5 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore dal 1°gen. 2008 (RU 2007 5957).
-[^346]: Introdotto dall’all. 4 cifra II n. 5 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore dal 1°gen. 2008 (RU 2007 5957).
-[^347]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
-[^348]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
-[^349]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
-[^350]: Introdotta dalla cifra I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5701).
-[^351]: Introdotta dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28).
-[^352]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
-[^353]: Nuovo testo giusta la cifra I dell’O del 3 dic. 1990, in vigore dal 1° feb. 1991 (RU 1991 78).
-[^354]: Abrogato dalla cifra I dell’O del 30 giu. 2004, con effetto dal 1° gen. 2005 (RU 2004 3519).
-[^355]: Abrogato dalla cifra I dell’O del 7 mar. 1994, con effetto dal 1° apr. 1994 (RU 1994 816).
+[^334]: RS 741.41
+[^335]: Nuovo testo giusta l’all. 1 cifra II n. 4 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^336]: Per introdotto dalla cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
+[^337]: Nuovo testo del per. giusta la cifra I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3212).
+[^338]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^339]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^340]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^341]: Introdotta dalla cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^342]: Nuova espr. giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28). Di tale mod. è tenuto conto in tutto il presente testo.
+[^343]: Introdotta dalla cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 226).
+[^344]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
+[^345]: Introdotto dalla cifra I dell’O del 15 nov. 2000 (RU 2000 2883). Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^346]: Abrogato dalla cifra I dell’O del 22 dic. 2023, con effetto dal 1° apr. 2024 (RU 2024 28).
+[^347]: Nuovo testo giusta l’all. 4 cifra II n. 5 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore dal 1°gen. 2008 (RU 2007 5957).
+[^348]: Nuovo testo giusta l’all. 4 cifra II n. 5 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore dal 1°gen. 2008 (RU 2007 5957).
+[^349]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^350]: RS 741.272
+[^351]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
+[^352]: Abrogata dalla cifra I dell’O del 6 mag. 2026, con effetto dal 1° lug. 2026 (RU 2026 226).
+[^353]: Introdotto dalla cifra I dell’O del 1° lug. 1992 (RU 1993 1142). Nuovo testo giusta l’all. 4 n. II 5 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore dal 1°gen. 2008 (RU 2007 5957).
+[^354]: RS 725.111
+[^355]: Introdotto dall’all. 4 cifra II n. 5 dell’O del 7 nov. 2007 sulle strade nazionali (RU 2007 5957). Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 226).
 [^356]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
-[^357]: Nuova espressione giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28). Di tale mod. è tenuto conto in tutto il presente testo.
-[^358]: Nuovo testo giusta la cifra I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404).
-[^359]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^360]: Abrogato dalla cifra I dell’O del 30 giu. 2004, con effetto dal 1° gen. 2005 (RU 2004 3519).
-[^361]: Abrogato dalla cifra I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2101).
-[^362]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 15 gen. 2017 (RU 2016 5129).
-[^363]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^364]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^365]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^366]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^367]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^368]: Abrogata dalla cifra I dell’O del 21 nov. 2018, con effetto dal 1° feb. 2019 (RU 2019 243).
-[^369]: Nuovo testo giusta la cifra I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404). Correzione delle lett. b e c del 20 mag. 2021 (RU 2021 284).
-[^370]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^371]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^357]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3519).
+[^358]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
+[^359]: Introdotta dalla cifra I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5701).
+[^360]: Introdotta dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28).
+[^361]: Nuovo testo giusta la cifra I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
+[^362]: Nuovo testo giusta la cifra I dell’O del 3 dic. 1990, in vigore dal 1° feb. 1991 (RU 1991 78).
+[^363]: Abrogato dalla cifra I dell’O del 30 giu. 2004, con effetto dal 1° gen. 2005 (RU 2004 3519).
+[^364]: Abrogato dalla cifra I dell’O del 7 mar. 1994, con effetto dal 1° apr. 1994 (RU 1994 816).
+[^365]: Nuovo testo giusta la cifra I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
+[^366]: Nuova espr. giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 28). Di tale mod. è tenuto conto in tutto il presente testo.
+[^367]: Nuovo testo giusta la cifra I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404).
+[^368]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^369]: Abrogato dalla cifra I dell’O del 30 giu. 2004, con effetto dal 1° gen. 2005 (RU 2004 3519).
+[^370]: Abrogato dalla cifra I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2101).
+[^371]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 15 gen. 2017 (RU 2016 5129).
 [^372]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^373]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^374]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^375]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^376]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^377]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
-[^378]: Introdotta dalla cifra I dell’O del 7 apr. 1982, in vigore dal 1° mag. 1982 (RU 1982 531).
-[^379]: Introdotta dalla cifra I dell’O del 7 mar. 1994 (RU 1994 816). Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
+[^377]: Abrogata dalla cifra I dell’O del 21 nov. 2018, con effetto dal 1° feb. 2019 (RU 2019 243).
+[^378]: Nuovo testo giusta la cifra I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404). Correzione delle lett. b e c del 20 mag. 2021 (RU 2021 284).
+[^379]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^380]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^381]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^382]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^383]: Nuovo testo giusta la cifra I dell’O del 7 apr. 1982, in vigore dal 1° mag. 1982 (RU 1982 531).
-[^384]: RS 741.31
-[^385]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
-[^386]: Abrogato dalla cifra I dell’O del 22 dic. 2023, con effetto dal 1° apr. 2024 (RU 2024 28).
-[^387]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^388]: Nuovo testo giusta la cifra I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
-[^389]: RS 741.41
-[^390]: Introdotto dalla cifra I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
-[^391]: Nuovo testo giusta l’all. 2 cifra II n. 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
-[^392]: RS 783.01
-[^393]: RS 783.0
-[^394]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^395]: RS 817.0
-[^396]: Introdotta dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^397]: Introdotta dalla cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
-[^398]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
-[^399]: RS 741.41
-[^400]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
-[^401]: Introdotto dalla cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
-[^402]: Nuovo testo giusta la cifra I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
-[^403]: Nuovo testo giusta l’all. 2 cifra II n. 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
-[^404]: RS 783.01
-[^405]: Introdotta dall’all. 2 cifra II n. 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
-[^406]: RS 783.0
-[^407]: Nuovo testo giusta l’all. 2 cifra II n. 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
-[^408]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
-[^409]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
-[^410]: Abrogato dalla cifra II n. 62 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^411]: Nuovo testo giusta la cifra I dell’O del 18 dic. 2015, in vigore dal 1° apr. 2016 (RU 2016 403), la lett. e si applica fino al 31 mar. 2026 (RU 2020 2139).
-[^412]: Introdotto dalla cifra I dell’O del 18 dic. 2015, in vigore dal 1° apr. 2016 al 31 mar. 2026 (RU 2016 403, 2020 2139).
-[^413]: Nuova espressione giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
-[^414]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^383]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^384]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^385]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^386]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
+[^387]: Introdotta dalla cifra I dell’O del 7 apr. 1982, in vigore dal 1° mag. 1982 (RU 1982 531).
+[^388]: Introdotta dalla cifra I dell’O del 7 mar. 1994 (RU 1994 816). Nuovo testo giusta la cifra I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
+[^389]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^390]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^391]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^392]: Nuovo testo giusta la cifra I dell’O del 7 apr. 1982, in vigore dal 1° mag. 1982 (RU 1982 531).
+[^393]: RS 741.31
+[^394]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
+[^395]: Abrogato dalla cifra I dell’O del 22 dic. 2023, con effetto dal 1° apr. 2024 (RU 2024 28).
+[^396]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^397]: Nuovo testo giusta la cifra I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
+[^398]: RS 741.41
+[^399]: Introdotto dalla cifra I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
+[^400]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 226).
+[^401]: Nuovo testo giusta l’all. 2 cifra II n. 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
+[^402]: RS 783.01
+[^403]: RS 783.0
+[^404]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^405]: RS 817.0
+[^406]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 226).
+[^407]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 226).
+[^408]: Introdotta dalla cifra I dell’O del 21 nov. 2018 (RU 2019 243). Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 226).
+[^409]: Introdotta dalla cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 226).
+[^410]: Introdotta dalla cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
+[^411]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
+[^412]: RS 741.41
+[^413]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 13).
+[^414]: Introdotta dalla cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 226).
 [^415]: Introdotto dalla cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
-[^416]: Nuovo testo giusta la cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
-[^417]: RS 741.41
-[^418]: Introdotto dalla cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^419]: La correzione del 15 set. 2015 concerne solo il testo francese (RU 2015 3145).
-[^420]: RS 741.01 art. 33 cpv. 1. e 2 e 49 cpv. 2.
-[^421]: [CS 7 535, 555; RU 1948 478; 1949 II 1525 art. 4; 1959 685 art. 107 cpv. 3; 1960 1205 art. 28 cpv. 1 n. 1, 1365 art. 4 cpv. 6]
-[^422]: [CS 9 363]
-[^423]: [CS 7 535, 555; RU 1948 478; 1949 II 1525 art. 4; 1959 685 art. 107 cpv. 3; 1960 1205 art. 28 cpv. 1 n. 1, 1365 art. 4 cpv. 6]
-[^424]: RU 1989 410
-[^425]: RU 1994 167
-[^426]: [RU 1969 839; 1972 1781; 1975 541 cifra II n. 2; 1976 2611, 2867; 1979 1922; 1981 572 art. 72 n. 3; 1982 495, 531 cifra II n. 1107, 1983 627 art. 88 n. 1; 1984 1338; 1985 608, 620 art. 36 cpv. 1; 1986 1833; 1988 876; 1989 410 cifra II n. 2, 1195; 1991 78 cifra III; 1992 536; 1993 2062; 1994 167 cifra II n. 214 cifre I, II n. 816 cifra II n. 3, 1326. RU 1995 4425 all. 1 cifra I lett. a]. Vedi ora l’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RS 741.41).
-[^427]: RU 1997 2404
+[^416]: Nuovo testo giusta la cifra I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
+[^417]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 226).
+[^418]: Introdotto dalla cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 226).
+[^419]: Nuovo testo giusta l’all. 2 cifra II n. 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
+[^420]: RS 783.01
+[^421]: Introdotta dall’all. 2 cifra II n. 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
+[^422]: RS 783.0
+[^423]: Abrogata dalla cifra I dell’O del 6 mag. 2026, con effetto dal 1° lug. 2026 (RU 2026 226).
+[^424]: Nuovo testo giusta l’all. 2 cifra II n. 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
+[^425]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
+[^426]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
+[^427]: Abrogato dalla cifra II n. 62 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^428]: Abrogato dalla cifra I dell’O del 6 mag. 2026, con effetto dal 1° lug. 2026 (RU 2026 226).
+[^429]: Introdotto dalla cifra I dell’O del 18 dic. 2015 (RU 2016 403). Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 226).
+[^430]: Nuova espr. giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
+[^431]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^432]: Introdotto dalla cifra I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
+[^433]: Nuovo testo giusta la cifra I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
+[^434]: RS 741.41
+[^435]: Introdotto dalla cifra I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^436]: La correzione del 15 set. 2015 concerne solo il testo francese (RU 2015 3145).
+[^437]: RS 741.01 art. 33 cpv. 1. e 2 e 49 cpv. 2.
+[^438]: [CS 7 535, 555; RU 1948 478; 1949 II 1525 art. 4; 1959 685 art. 107 cpv. 3; 1960 1205 art. 28 cpv. 1 n. 1, 1365 art. 4 cpv. 6]
+[^439]: [CS 9 363]
+[^440]: [CS 7 535, 555; RU 1948 478; 1949 II 1525 art. 4; 1959 685 art. 107 cpv. 3; 1960 1205 art. 28 cpv. 1 n. 1, 1365 art. 4 cpv. 6]
+[^441]: RU 1989 410
+[^442]: RU 1994 167
+[^443]: [RU 1969 839; 1972 1781; 1975 541 cifra II n. 2; 1976 2611, 2867; 1979 1922; 1981 572 art. 72 n. 3; 1982 495, 531 cifra II n. 1107, 1983 627 art. 88 n. 1; 1984 1338; 1985 608, 620 art. 36 cpv. 1; 1986 1833; 1988 876; 1989 410 cifra II n. 2, 1195; 1991 78 cifra III; 1992 536; 1993 2062; 1994 167 cifra II n. 214 cifre I, II n. 816 cifra II n. 3, 1326. RU 1995 4425 all. 1 cifra I lett. a]. Vedi ora l’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RS 741.41).
+[^444]: RU 1997 2404
