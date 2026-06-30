@@ -3,313 +3,163 @@ jurisdiction: "VS"
 number: "832.001"
 title: "Ausführungsverordnung über die Beschränkung der Zulassung von Ärzten zur Abrechnung zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2025-05-01"
-source: "https://www.lexfind.ch/tolv/251895/de"
+version: "2026-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/3637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
-format: "pdf"
+format: "lexwork"
 ---
 
 832.001
 
-Ausführungsverordnung über die
-Beschränkung der Zulassung von Ärzten zur
-Abrechnung zu Lasten der obligatorischen
-Krankenpflegeversicherung
+Ausführungsverordnung über die Beschränkung der Zulassung von Ärzten zur Abrechnung zu Lasten der obligatorischen Krankenpflegeversicherung
+
 (AZBAV)
-vom 23.04.2025 (Stand 01.05.2025)
+
+vom 23.04.2025 (Stand 01.07.2026)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen die Artikel 38 und 43 Absatz 2 der Kantonsverfassung;
-eingesehen das Bundesgesetz über die Krankenversicherung vom 18. März
-1994 (KVG), insbesondere Artikel 35 fortfolgende und 55a;
-eingesehen die Bundesverordnung über die Festlegung der Höchstzahlen
-für Ärztinnen und Ärzte im ambulanten Bereich vom 23. Juni 2021;
-eingesehen die Bundesverordnung über die Festlegung der regionalen Versorgungsgrade je medizinisches Fachgebiet im ambulanten Bereich vom 28.
-November 2022;
+
+eingesehen das Bundesgesetz über die Krankenversicherung vom 18. März 1994 (KVG), insbesondere Artikel 35 fortfolgende und 55a;
+
+eingesehen die Bundesverordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich vom 23. Juni 2021;
+
+eingesehen die Bundesverordnung über die Festlegung der regionalen Versorgungsgrade je medizinisches Fachgebiet im ambulanten Bereich vom 28. November 2022;
+
 eingesehen das kantonale Gesundheitsgesetz vom 1. März 2020 (GG), insbesondere die Artikel 57a bis 57g;
+
 auf Antrag des für die Gesundheit zuständigen Departements,
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Die vorliegende Verordnung bezweckt die Festlegung der Anwendungsmodalitäten von Artikel 55 des Bundesgesetzes über die Krankenversicherung
-(KVG) und Artikel 57a fortfolgende des Gesundheitsgesetzes (GG) in Bezug
-auf die Beschränkung der Zulassung von Ärzten zur Abrechnung zu Lasten
-der obligatorischen Krankenpflegeversicherung (nachfolgend: OKP) im ambulanten Bereich.
-1
+<sup>1</sup> Die vorliegende Verordnung bezweckt die Festlegung der Anwendungsmodalitäten von Artikel 55 des Bundesgesetzes über die Krankenversicherung (KVG) und Artikel 57a fortfolgende des Gesundheitsgesetzes (GG) in Bezug auf die Beschränkung der Zulassung von Ärzten zur Abrechnung zu Lasten der obligatorischen Krankenpflegeversicherung (nachfolgend: OKP) im ambulanten Bereich.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> In Anwendung der Bundesverordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich (nachfolgend: der Bundesverordnung über die Festlegung der Höchstzahlen) legt die vorliegende Verordnung das Angebot an Ärztinnen und Ärzten, das der bedarfsgerechten Versorgung entspricht, nach medizinischen Fachgebieten und Region fest.
 
-1
+###### Art. 2 Zuständige Behörden
 
-832.001
-In Anwendung der Bundesverordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich (nachfolgend: der Bundesverordnung über die Festlegung der Höchstzahlen) legt die vorliegende
-Verordnung das Angebot an Ärztinnen und Ärzten, das der bedarfsgerechten Versorgung entspricht, nach medizinischen Fachgebieten und Region
-fest.
-2
+<sup>1</sup> Das für die Gesundheit zuständige Departement (nachfolgend: das Departement) und die für das Gesundheitswesen zuständige Dienstelle (nachfolgend: DGW) sind, vorbehaltlich der gemäss kantonaler und nationaler Gesetzgebung einer anderen Instanz übertragenen Zuständigkeiten, für die Ausführung der vorliegenden Verordnung zuständig.
 
-Art. 2
+<sup>2</sup> Es wird eine Konsultativkommission für die Planung des ambulanten medizinischen Angebots (nachfolgend: die Konsultativkommission) eingesetzt, die die Umsetzung der Bundesverordnungen verfolgen und das Departement über Veränderungen beim Versorgungsbedarf der Bevölkerung informieren soll; in diesem Zusammenhang kann sie die vorübergehende Aufhebung der Zulassungsbeschränkung für bestimmte medizinische Fachgebiete, gegebenenfalls unter Angabe des betreffenden Teilfachgebiets, empfehlen.
 
-Zuständige Behörden
+###### Art. 3 Allgemeine Zulassungsvoraussetzungen
 
-Das für die Gesundheit zuständige Departement (nachfolgend: das Departement) und die für das Gesundheitswesen zuständige Dienstelle (nachfolgend: DGW) sind, vorbehaltlich der gemäss kantonaler und nationaler Gesetzgebung einer anderen Instanz übertragenen Zuständigkeiten, für die
-Ausführung der vorliegenden Verordnung zuständig.
-1
+<sup>1</sup> Alle Zulassungsgesuche, die der Beschränkung im Sinne von Artikel 55a KVG und der vorliegenden Verordnung unterliegen, werden gemeinsam mit den Bewilligungsvoraussetzungen nach Artikel 36 fortfolgende des Bundesgesetzes über die universitären Medizinalberufe (MedBG) und Artikel 57a fortfolgende GG geprüft; die Prüfung darauf abzielt zweckmässige und hochwertige Leistungen zu gewährleisten.
 
-Es wird eine Konsultativkommission für die Planung des ambulanten medizinischen Angebots (nachfolgend: die Konsultativkommission) eingesetzt,
-die die Umsetzung der Bundesverordnungen verfolgen und das Departement über Veränderungen beim Versorgungsbedarf der Bevölkerung informieren soll; in diesem Zusammenhang kann sie die vorübergehende Aufhebung der Zulassungsbeschränkung für bestimmte medizinische Fachgebiete, gegebenenfalls unter Angabe des betreffenden Teilfachgebiets, empfehlen.
-2
+# 2 Beschränkungsmodalitäten
 
-Art. 3
+###### Art. 4 Von der Zulassungsbeschränkung betroffene Ärzte
 
-Allgemeine Zulassungsvoraussetzungen
+<sup>1</sup> Von der Zulassungsbeschränkung betroffen sind Ärzte, die über einen eidgenössischen Weiterbildungstitel oder als gleichwertig anerkannten Titel im Sinne des KVG verfügen und ambulante Leistungen zulasten der OKP, einschliesslich im spitalambulanten Bereich, erbringen.
 
-Alle Zulassungsgesuche, die der Beschränkung im Sinne von Artikel 55a
-KVG und der vorliegenden Verordnung unterliegen, werden gemeinsam mit
-den Bewilligungsvoraussetzungen nach Artikel 36 fortfolgende des Bundesgesetzes über die universitären Medizinalberufe (MedBG) und Artikel 57a
-fortfolgende GG geprüft; die Prüfung darauf abzielt zweckmässige und hochwertige Leistungen zu gewährleisten.
-1
+###### Art. 5 Festlegung der Höchstzahlen
 
-2 Beschränkungsmodalitäten
-Art. 4
+<sup>1</sup> Die Höchstzahlen für Ärzte, die in den medizinischen Fachgebieten zugelassen werden, die der Beschränkung im Sinne der Bundesverordnung über die Festlegung der Höchstzahlen unterliegen, sind wie folgt definiert:
 
-Von der Zulassungsbeschränkung betroffene Ärzte
+| Medizinisches Fachgebiet | Höchstzahlen in Vollzeitäquivalenten |
+|---|---|
+| Kardiologie | 15.5 |
+| Radiologie | 40.2 |
+| Ophtalmologie \* | 37 |
 
-Von der Zulassungsbeschränkung betroffen sind Ärzte, die über einen eidgenössischen Weiterbildungstitel oder als gleichwertig anerkannten Titel im
-Sinne des KVG verfügen und ambulante Leistungen zulasten der OKP, einschliesslich im spitalambulanten Bereich, erbringen.
-1
+<sup>2</sup> Die Zulassung zur Abrechnung zu Lasten der OKP wird abgelehnt, sobald die Höchstzahl erreicht ist.
 
-2
+<sup>3</sup> Wenn ein medizinisches Fachgebiet nicht von der Beschränkung die unter Absatz 1 betroffen ist, kann das Departement auf Vormeinung der Konsultativkommission entscheiden, die Zulassung in folgenden Situationen zu beschränken:
 
-832.001
-Art. 5
+- a) der auf der Grundlage der Bundesverordnung über die Festlegung der regionalen Versorgungsgrade je medizinisches Fachgebiet im ambulanten Bereich festgesetzte Versorgungsgrad beträgt mehr als 90 Prozent, und
+- b) die Höchstzahl in Vollzeitäquivalenten (VZÄ) beträgt mehr als 5.
 
-Festlegung der Höchstzahlen
+###### Art. 6 Ausnahmen von der Zulassungsbeschränkung
 
-Die Höchstzahlen für Ärzte, die in den medizinischen Fachgebieten zugelassen werden, die der Beschränkung im Sinne der Bundesverordnung über
-die Festlegung der Höchstzahlen unterliegen, sind wie folgt definiert:
-1
+<sup>1</sup> Je nach Versorgungsbedarf der Bevölkerung, insbesondere in spezifischen medizinischen Teilfachgebieten oder Regionen, oder aus Gründen des öffentlichen Interesses und nach Konsultation mit der Konsultativkommission kann das Departement ausnahmsweise von der Beschränkung abweichen.
 
-Medizinisches Fachgebiet
+###### Art. 7 Regelmässige Bewertung
 
-Höchstzahlen in Vollzeitäquivalenten
+<sup>1</sup> Das Departement nimmt eine regelmässige Bewertung der medizinischen Demografie und der Beschränkungen vor.
 
-Kardiologie
+###### Art. 8 Allgemeine Mitteilungspflicht
 
-15.5
+<sup>1</sup> Gemäss Artikel 55a Absatz 4 KVG übermitteln die Leistungserbringer, die Versicherer und ihre jeweiligen Verbände der DGW kostenlos die notwendigen Daten zur Ermittlung der Höchstzahlen für Ärzte.
 
-Radiologie
+###### Art. 9 Spezifische Mitteilungspflicht
 
-40.2
+<sup>1</sup> Ärzte mit Zulassung zur Abrechnung zu Lasten der OKP sind gemäss Artikel 55a Absatz 4 KVG und Artikel 57 Absatz 1 GG verpflichtet, die DGW unaufgefordert und unverzüglich über allfällige Veränderungen insbesondere in Bezug auf den Tätigkeitsort und den Beschäftigungsgrad zu informieren, welche die Festlegung der Höchstzahlen beeinflussen. Gleiches gilt für die Einstellung ihrer Tätigkeit.
 
-Die Zulassung zur Abrechnung zu Lasten der OKP wird abgelehnt, sobald
-die Höchstzahl erreicht ist.
-2
+<sup>2</sup> Sie übermitteln die statistischen Daten, die zur Anwendung der vorliegenden Verordnung gemäss Artikel 58 Absatz 2 GG erforderlich sind, namentlich im Rahmen der Erfassung ihrer Tätigkeit.
 
-Wenn ein medizinisches Fachgebiet nicht von der Beschränkung die unter
-Absatz 1 betroffen ist, kann das Departement auf Vormeinung der Konsultativkommission entscheiden, die Zulassung in folgenden Situationen zu beschränken:
-3
+<sup>3</sup> Der Kanton führt ein Verzeichnis der Tätigkeit der Ärzte und aktualisiert es regelmässig.
 
-a)
+###### Art. 10 Verwaltungsmassnahmen
 
-b)
+<sup>1</sup> Bei Missachtung der Bestimmungen der vorliegenden Verordnung sind die Verwaltungsmassnahmen des GG anwendbar.
 
-der auf der Grundlage der Bundesverordnung über die Festlegung der
-regionalen Versorgungsgrade je medizinisches Fachgebiet im ambulanten Bereich festgesetzte Versorgungsgrad beträgt mehr als 90 Prozent, und
-die Höchstzahl in Vollzeitäquivalenten (VZÄ) beträgt mehr als 5.
+# 3 Konsultativkommission für die Planung des ambulanten medizinischen Angebots
 
-Art. 6
+###### Art. 11 Zweck
 
-Ausnahmen von der Zulassungsbeschränkung
+<sup>1</sup> Zweck der Konsultativkommission ist es, einen Austausch zwischen Vertretern der wichtigsten von der Beschränkung betroffenen Gesundheitspartner zu ermöglichen.
 
-Je nach Versorgungsbedarf der Bevölkerung, insbesondere in spezifischen
-medizinischen Teilfachgebieten oder Regionen, oder aus Gründen des öffentlichen Interesses und nach Konsultation mit der Konsultativkommission
-kann das Departement ausnahmsweise von der Beschränkung abweichen.
-1
+###### Art. 12 Zuständigkeiten
 
-Art. 7
+<sup>1</sup> Die Konsultativkommission übt die in Artikel 57f Absatz 1 GG vorgesehenen Aufgaben aus; sie gibt insbesondere eine Vormeinung ab, wenn das Departement eine Verfügung nach Artikel 5 Absatz 3 der vorliegenden Verordnung zu erlassen gedenkt.
 
-Regelmässige Bewertung
+<sup>2</sup> Sie kann die vorübergehende Aufhebung der Zulassungsbeschränkung nach Artikel 6 Absatz 1 empfehlen.
 
-Das Departement nimmt eine regelmässige Bewertung der medizinischen
-Demografie und der Beschränkungen vor.
-1
+<sup>3</sup> Sie liefert dem Departement die Informationen über den ermittelten Bedarf nach Fachgebiet.
 
-Art. 8
+###### Art. 13 Zusammensetzung der Konsultativkommission für die Planung des ambulanten medizinischen Angebots
 
-Allgemeine Mitteilungspflicht
+<sup>1</sup> Die Konsultativkommission besteht aus den folgenden Mitgliedern:
 
-Gemäss Artikel 55a Absatz 4 KVG übermitteln die Leistungserbringer, die
-Versicherer und ihre jeweiligen Verbände der DGW kostenlos die notwendigen Daten zur Ermittlung der Höchstzahlen für Ärzte.
-1
+- a) der Kantonsarzt, der den Vorsitz hat;
+- b) zwei Vertretern der Walliser Ärztegesellschaft, eingeschlossen einer Hausarzt;
+- c) ein Vertreter der öffentlichen und privaten Spitäler des Kantons.
 
-3
+<sup>2</sup> Für jedes Mitglied wird ein Stellvertreter bestimmt, der über die gleichen Qualifikationen verfügen muss. Der Stellvertreter tagt nur dann in der Kommission, wenn das ordentliche Mitglied verhindert ist.
 
-832.001
-Art. 9
+<sup>3</sup> Die Vertreter und ihre Stellvertreter werden auf Vorschlag der in Absatz 1 genannten Organismen und Verbände vom Departement ernannt.
 
-Spezifische Mitteilungspflicht
+<sup>4</sup> Die Konsultativkommission kann weitere Vertreter oder Experten einladen.
 
-Ärzte mit Zulassung zur Abrechnung zu Lasten der OKP sind gemäss Artikel 55a Absatz 4 KVG und Artikel 57 Absatz 1 GG verpflichtet, die DGW unaufgefordert und unverzüglich über allfällige Veränderungen insbesondere in
-Bezug auf den Tätigkeitsort und den Beschäftigungsgrad zu informieren,
-welche die Festlegung der Höchstzahlen beeinflussen. Gleiches gilt für die
-Einstellung ihrer Tätigkeit.
-1
+###### Art. 14 Arbeitsweise der Konsultativkommission
 
-Sie übermitteln die statistischen Daten, die zur Anwendung der vorliegenden Verordnung gemäss Artikel 58 Absatz 2 GG erforderlich sind, namentlich im Rahmen der Erfassung ihrer Tätigkeit.
-2
+<sup>1</sup> Die Konsultativkommission wird unabhängig organisiert und tritt nach Einberufung durch den Vorsitz oder auf Anfrage der Mehrheit ihrer Mitglieder zusammen. Die Vormeinungen werden mit der Mehrheit der anwesenden Mitglieder abgegeben. Bei Stimmengleichheit hat der Präsident den Stichentscheid.
 
-Der Kanton führt ein Verzeichnis der Tätigkeit der Ärzte und aktualisiert es
-regelmässig.
-3
+<sup>2</sup> Das Sekretariat der Konsultativkommission wird von einem Mitarbeiter der DGW übernommen.
 
-Art. 10
+###### Art. 15 Finanzierung
 
-Verwaltungsmassnahmen
+<sup>1</sup> Die Mitglieder der Konsultativkommission werden gemäss den Richtlinien des Beschlusses über die Kommissionsentschädigungen vergütet.
 
-Bei Missachtung der Bestimmungen der vorliegenden Verordnung sind die
-Verwaltungsmassnahmen des GG anwendbar.
-1
+# 4 Gebühren
 
-3 Konsultativkommission für die Planung des ambulanten
-medizinischen Angebots
-Art. 11
+###### Art. 16 Gebühren
 
-Zweck
+<sup>1</sup> Für die Erteilung einer Zulassung zur Abrechnung zu Lasten der OKP erhält die DGW eine Gebühr zwischen 500 und 1’000 Franken.
 
-Zweck der Konsultativkommission ist es, einen Austausch zwischen Vertretern der wichtigsten von der Beschränkung betroffenen Gesundheitspartner
-zu ermöglichen.
-1
+# 5 Rechtsweg
 
-Art. 12
+###### Art. 17 Rechtsweg
 
-Zuständigkeiten
+<sup>1</sup> Das Beschwerdeverfahren gegen Entscheide, die in Anwendung der vorliegenden Verordnung gefällt wurden, ist im Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) geregelt.
 
-Die Konsultativkommission übt die in Artikel 57f Absatz 1 GG vorgesehenen Aufgaben aus; sie gibt insbesondere eine Vormeinung ab, wenn das
-Departement eine Verfügung nach Artikel 5 Absatz 3 der vorliegenden Verordnung zu erlassen gedenkt.
-1
+CSW RO/AGS 2025-046
 
-Sie kann die vorübergehende Aufhebung der Zulassungsbeschränkung
-nach Artikel 6 Absatz 1 empfehlen.
-2
+# Änderungstabelle - Nach Beschluss
 
-Sie liefert dem Departement die Informationen über den ermittelten Bedarf
-nach Fachgebiet.
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 23.04.2025 | 01.05.2025 | Erlass | Erstfassung | RO/AGS 2025-046 |
+| 08.07.2026 | 01.07.2026 | Art. 5 Abs. 1, Tabelle, "Ophtalmologie" | eingefügt | RO/AGS 2026-091 |
 
-4
+# Änderungstabelle - Nach Artikel
 
-832.001
-Art. 13
-1
-
-Zusammensetzung der Konsultativkommission für die Planung
-des ambulanten medizinischen Angebots
-
-Die Konsultativkommission besteht aus den folgenden Mitgliedern:
-
-a)
-b)
-c)
-
-der Kantonsarzt, der den Vorsitz hat;
-zwei Vertretern der Walliser Ärztegesellschaft, eingeschlossen einer
-Hausarzt;
-ein Vertreter der öffentlichen und privaten Spitäler des Kantons.
-
-Für jedes Mitglied wird ein Stellvertreter bestimmt, der über die gleichen
-Qualifikationen verfügen muss. Der Stellvertreter tagt nur dann in der Kommission, wenn das ordentliche Mitglied verhindert ist.
-2
-
-Die Vertreter und ihre Stellvertreter werden auf Vorschlag der in Absatz 1
-genannten Organismen und Verbände vom Departement ernannt.
-3
-
-4
-
-Die Konsultativkommission kann weitere Vertreter oder Experten einladen.
-
-Art. 14
-
-Arbeitsweise der Konsultativkommission
-
-Die Konsultativkommission wird unabhängig organisiert und tritt nach Einberufung durch den Vorsitz oder auf Anfrage der Mehrheit ihrer Mitglieder
-zusammen. Die Vormeinungen werden mit der Mehrheit der anwesenden
-Mitglieder abgegeben. Bei Stimmengleichheit hat der Präsident den Stichentscheid.
-1
-
-Das Sekretariat der Konsultativkommission wird von einem Mitarbeiter der
-DGW übernommen.
-2
-
-Art. 15
-
-Finanzierung
-
-Die Mitglieder der Konsultativkommission werden gemäss den Richtlinien
-des Beschlusses über die Kommissionsentschädigungen vergütet.
-1
-
-4 Gebühren
-Art. 16
-
-Gebühren
-
-Für die Erteilung einer Zulassung zur Abrechnung zu Lasten der OKP erhält die DGW eine Gebühr zwischen 500 und 1’000 Franken.
-1
-
-5
-
-832.001
-5 Rechtsweg
-Art. 17
-
-Rechtsweg
-
-Das Beschwerdeverfahren gegen Entscheide, die in Anwendung der vorliegenden Verordnung gefällt wurden, ist im Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) geregelt.
-1
-
-6
-
-832.001
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-23.04.2025
-
-Inkrafttreten
-01.05.2025
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2025-046
-
-7
-
-832.001
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-8
-
-Beschluss
-23.04.2025
-
-Inkrafttreten
-01.05.2025
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2025-046
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 23.04.2025 | 01.05.2025 | Erstfassung | RO/AGS 2025-046 |
+| Art. 5 Abs. 1, Tabelle, "Ophtalmologie" | 08.07.2026 | 01.07.2026 | eingefügt | RO/AGS 2026-091 |
