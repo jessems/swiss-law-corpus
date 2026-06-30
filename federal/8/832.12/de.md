@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/839"
 title: "Bundesgesetz vom 26. September 2014 betreffend die Aufsicht über die soziale Krankenversicherung (Krankenversicherungsaufsichtsgesetz, KVAG)"
 short: "KVAG"
 lang: "de"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2015-839-20240901-de-xml-2.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2015-839-20260701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*betreffend die Aufsicht über die <br>soziale Krankenversicher
 
 (Krankenversicherungsaufsichtsgesetz, KVAG)
 
-vom 26. September 2014 (Stand am 1. September 2024)
+vom 26. September 2014 (Stand am 1. Juli 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -189,7 +189,7 @@ Die Aufsichtsbehörde verweigert die Genehmigung des Prämientarifs, wenn dieser
 
 <sup>5</sup> Bei Nichtgenehmigung des Prämientarifs verfügt die Aufsichtsbehörde die zu ergreifenden Massnahmen.
 
-<sup>6</sup> Vor der Genehmigung des Prämientarifs können die Kantone zu den für ihren Kanton geschätzten Kosten gegenüber den Versicherern und der Aufsichtsbehörde Stellung nehmen; das Genehmigungsverfahren darf dadurch nicht verzögert werden. Die Kantone können bei den Versicherern und der Aufsichtsbehörde die dazu benötigten Informationen einholen. Diese Informationen dürfen weder veröffentlicht noch weitergeleitet werden.
+<sup>6</sup> Vor der Genehmigung des Prämientarifs können die Kantone zu den für ihren Kanton geschätzten Kosten und zu den für ihren Kanton vorgesehenen Prämientarifen gegenüber den Versicherern und der Aufsichtsbehörde Stellung nehmen; das Genehmigungsverfahren darf dadurch nicht verzögert werden.[^17] Die Kantone können bei den Versicherern und der Aufsichtsbehörde die dazu benötigten Informationen einholen. Diese Informationen dürfen weder veröffentlicht noch weitergeleitet werden.
 
 <sup>7</sup> Werden die Prämientarife für weniger als ein Jahr genehmigt, so verlangt die Aufsichtsbehörde, dass der Versicherer mit den Tarifen auch die Dauer der Genehmigung bekannt gibt.
 
@@ -203,9 +203,13 @@ Die Aufsichtsbehörde verweigert die Genehmigung des Prämientarifs, wenn dieser
 
 <sup>4</sup> Der Bundesrat erlässt die notwendigen Ausführungsbestimmungen zum Prämienausgleich. Er hört dazu die Versicherer an.
 
-###### Art. 18 Modalitäten der Rückerstattung
+###### Art. 18[^18] Modalitäten der Rückerstattung von zu hohen Prämieneinnahmen
 
-Die Rückerstattung erfolgt in der Form einer Rückvergütung des Versicherers an diejenigen Personen, welche am 31. Dezember des Jahres, dessen Prämien rückerstattet werden, versichert waren. Die Rückvergütung muss im Kalenderjahr erfolgen, in dem der Antrag gestellt wurde.
+<sup>1</sup> Die Rückerstattung von zu hohen Prämieneinnahmen erfolgt in der Form einer Rückvergütung des Versicherers an diejenigen Personen, die am 31. Dezember des Jahres, dessen Prämien rückerstattet werden, versichert waren.
+
+<sup>2</sup> Ist die Prämie vollständig durch die Prämienverbilligung nach Artikel 65 KVG[^19] oder den Betrag für die obligatorische Krankenpflegeversicherung nach Artikel 10 Absatz 3 Buchstabe d des Bundesgesetzes vom 6. Oktober 2006[^20] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung gedeckt, so werden die zu hohen Prämieneinnahmen dem Kanton rückerstattet, in dem die versicherte Person am 1. Januar des betreffenden Jahres ihren Wohnsitz hat.
+
+<sup>3</sup> Die Rückerstattung muss im Kalenderjahr erfolgen, in dem der Antrag nach Artikel 17 Absatz 1 gestellt wurde.
 
 ###### Art. 19 Verwaltungskosten
 
@@ -213,9 +217,9 @@ Die Rückerstattung erfolgt in der Form einer Rückvergütung des Versicherers a
 
 <sup>2</sup> Der Versicherer weist in seiner Jahresrechnung den Aufwand für Werbung und Vermittlerprovisionen gesondert aus.
 
-<sup>3</sup> …[^17]
+<sup>3</sup> …[^21]
 
-## 1a. Abschnitt:[^18] Regulierung der Vermittlertätigkeit
+## 1a. Abschnitt:[^22] Regulierung der Vermittlertätigkeit
 
 ###### Art. 19a Versicherungsvermittlerinnen und -vermittler
 
@@ -285,7 +289,7 @@ Als Entschädigungen gelten insbesondere:
 
 ###### Art. 24 Berichterstattung
 
-<sup>1</sup> Die Versicherer erstellen jährlich auf den 31. Dezember einen Geschäftsbericht, der aus der Jahresrechnung, dem Jahresbericht und, wenn das Obligationenrecht (OR)[^19] dies vorschreibt, der Konzernrechnung besteht.
+<sup>1</sup> Die Versicherer erstellen jährlich auf den 31. Dezember einen Geschäftsbericht, der aus der Jahresrechnung, dem Jahresbericht und, wenn das Obligationenrecht (OR)[^23] dies vorschreibt, der Konzernrechnung besteht.
 
 <sup>2</sup> Die Versicherer reichen der Aufsichtsbehörde den Geschäftsbericht über das abgelaufene Geschäftsjahr bis zum 30. April ein. Der Beschluss des zuständigen Organs des Versicherers über die Genehmigung der Rechnung kann bis zum 30. Juni nachgereicht werden.
 
@@ -299,10 +303,10 @@ Als Entschädigungen gelten insbesondere:
 
 Die Versicherer bezeichnen eine zugelassene externe Revisionsstelle, die:
 
-- a. die Jahresrechnung und gegebenenfalls die Konzernrechnung ordentlich prüft (Art. 727 ff. OR[^20]);
+- a. die Jahresrechnung und gegebenenfalls die Konzernrechnung ordentlich prüft (Art. 727 ff. OR[^24]);
 - b. die Ordnungsmässigkeit der Geschäftsführung prüft.
 
-<sup>2</sup> Als Revisionsstelle tätig sein dürfen Revisionsunternehmen, die als Revisionsexpertinnen und Revisionsexperten nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^21] zugelassen sind.
+<sup>2</sup> Als Revisionsstelle tätig sein dürfen Revisionsunternehmen, die als Revisionsexpertinnen und Revisionsexperten nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^25] zugelassen sind.
 
 <sup>3</sup> Als leitende Revisorin oder leitender Revisor tätig sein dürfen natürliche Personen, die als Revisionsexpertinnen und Revisionsexperten nach dem Revisionsaufsichtsgesetz zugelassen sind.
 
@@ -313,11 +317,11 @@ Die Versicherer bezeichnen eine zugelassene externe Revisionsstelle, die:
 Die externe Revisionsstelle prüft:
 
 - a. ob die Jahresrechnung hinsichtlich Form und Inhalt den gesetzlichen Vorschriften, den Statuten und den Reglementen entspricht;
-- b. ob, nach Massgabe der Weisungen der Aufsichtsbehörde, die Bestimmungen dieses Gesetzes, des KVG[^22] und von deren Vollzugsverordnungen eingehalten sind.
+- b. ob, nach Massgabe der Weisungen der Aufsichtsbehörde, die Bestimmungen dieses Gesetzes, des KVG[^26] und von deren Vollzugsverordnungen eingehalten sind.
 
 <sup>2</sup> Die Aufsichtsbehörde kann der externen Revisionsstelle zusätzliche Aufträge erteilen und besondere Prüfungen anordnen. Liegt ein Hinweis auf Unregelmässigkeiten oder gesetzeswidrige Handlungen vor, so trägt der geprüfte Versicherer die Kosten.
 
-<sup>3</sup> Die externe Revisionsstelle hält ihre Prüfungsergebnisse und Feststellungen in einem Bericht nach Artikel 728*b* OR[^23] fest. Sie stellt diesen Bericht der Aufsichtsbehörde jeweils bis zum 30. April des Folgejahres zu.
+<sup>3</sup> Die externe Revisionsstelle hält ihre Prüfungsergebnisse und Feststellungen in einem Bericht nach Artikel 728*b* OR[^27] fest. Sie stellt diesen Bericht der Aufsichtsbehörde jeweils bis zum 30. April des Folgejahres zu.
 
 ###### Art. 27 Meldepflicht der externen Revisionsstelle
 
@@ -343,7 +347,7 @@ Die externe Revisionsstelle meldet der Aufsichtsbehörde unverzüglich, wenn sie
 Als Rückversicherer tätig sein können:
 
 - a. Versicherer nach Artikel 2 mit einem vom Bundesrat festgesetzten Mindestbestand an Versicherten;
-- b. private Versicherer, die nach dem VAG[^24] zur Rückversicherung zugelassen sind (private Rückversicherer).
+- b. private Versicherer, die nach dem VAG[^28] zur Rückversicherung zugelassen sind (private Rückversicherer).
 
 <sup>2</sup>
 
@@ -373,7 +377,7 @@ Der Geschäftsplan eines privaten Rückversicherers muss zudem folgende Angaben 
 - a. die Organisation des privaten Rückversicherers und gegebenenfalls der Versicherungsgruppe, der er angehört;
 - b. die namentliche Bezeichnung und die Lebensläufe der Mitglieder der Verwaltungs- und Leitungsorgane;
 - c. Angaben über Personen, die direkt oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen am Rückversicherer beteiligt sind oder dessen Geschäftstätigkeit auf andere Weise massgebend beeinflussen können;
-- d. Angaben zur finanziellen Ausstattung des Rückversicherers und eine Bestätigung der FINMA, wonach der Rückversicherer die finanziellen Anforderungen nach dem VAG[^25] erfüllt, um die Rückversicherung im Bereich der sozialen Krankenversicherung zu betreiben;
+- d. Angaben zur finanziellen Ausstattung des Rückversicherers und eine Bestätigung der FINMA, wonach der Rückversicherer die finanziellen Anforderungen nach dem VAG[^29] erfüllt, um die Rückversicherung im Bereich der sozialen Krankenversicherung zu betreiben;
 - e. die namentliche Bezeichnung der externen Revisionsstelle und des leitenden Revisors oder der leitenden Revisorin.
 
 <sup>4</sup> Die Aufsichtsbehörde kann weitere Angaben und Unterlagen verlangen, sofern diese für die Beurteilung des Gesuchs erforderlich sind.
@@ -402,7 +406,7 @@ Der Bundesrat legt den Mindestanteil der Versicherungsrisiken fest, den die Vers
 
 Die Aufsichtsbehörde überwacht die Durchführung der sozialen Krankenversicherung. Sie hat insbesondere folgende Aufgaben:
 
-- a. Sie wacht darüber, dass die Bestimmungen dieses Gesetzes und des KVG[^26] eingehalten werden.
+- a. Sie wacht darüber, dass die Bestimmungen dieses Gesetzes und des KVG[^30] eingehalten werden.
 - b. Sie prüft, ob Gewähr für eine einwandfreie Geschäftstätigkeit geboten wird.
 - c. Sie wacht über die Einhaltung des Geschäftsplans.
 - d. Sie wacht darüber, dass die Versicherer solvent sind, die Reserven und Rückstellungen vorschriftsgemäss bilden, die Vermögenswerte ordnungsgemäss verwalten und anlegen sowie die gesamten Kapitalerträge der sozialen Krankenversicherung zukommen lassen.
@@ -414,31 +418,31 @@ Die Aufsichtsbehörde überwacht die Durchführung der sozialen Krankenversicher
 
 <sup>4</sup> Zur Überprüfung der Einhaltung dieses Gesetzes kann die Aufsichtsbehörde jederzeit Dritte heranziehen. Die Kosten können dem kontrollierten Unternehmen belastet werden, wenn bei der Kontrolle Unregelmässigkeiten oder gesetzeswidrige Handlungen festgestellt werden. Die beauftragten Personen sind gegenüber der Aufsichtsbehörde von der Geheimhaltungspflicht entbunden.
 
-<sup>5</sup> Die Durchführung der Versicherungen nach Artikel 2 Absatz 2 wird von der FINMA nach dem VAG[^27] beaufsichtigt. Die Aufsichtsbehörde und die FINMA koordinieren ihre Aufsichtstätigkeiten. Sie informieren sich gegenseitig, sobald sie von Vorkommnissen Kenntnis haben, die für die andere Aufsichtsbehörde von Bedeutung sind.
+<sup>5</sup> Die Durchführung der Versicherungen nach Artikel 2 Absatz 2 wird von der FINMA nach dem VAG[^31] beaufsichtigt. Die Aufsichtsbehörde und die FINMA koordinieren ihre Aufsichtstätigkeiten. Sie informieren sich gegenseitig, sobald sie von Vorkommnissen Kenntnis haben, die für die andere Aufsichtsbehörde von Bedeutung sind.
 
-###### Art. 35 Auskunfts-, Datenweitergabe- und Meldepflicht[^28]
+###### Art. 35 Auskunfts-, Datenweitergabe- und Meldepflicht[^32]
 
 <sup>1</sup> Die beaufsichtigten Unternehmen sind verpflichtet, der Aufsichtsbehörde, der externen Revisionsstelle oder der von der Aufsichtsbehörde beauftragten Person alle erforderlichen Auskünfte zu erteilen und Belege einzureichen, die für die Aufsicht über die soziale Krankenversicherung erforderlich sind.
 
-<sup>2</sup> Sie sind verpflichtet, der Aufsichtsbehörde regelmässig die für die Erfüllung ihrer Aufsichtsaufgaben nach diesem Gesetz erforderlichen Daten weiterzugeben. Die Daten sind aggregiert weiterzugeben. Der Bundesrat kann vorsehen, dass die Daten zudem pro versicherte Person weiterzugeben sind, falls dies zur Erfüllung bestimmter Aufsichtsaufgaben notwendig ist; er bezeichnet diese Aufgaben und die Daten, die pro versicherte Person weiterzugeben sind. Die Aufsichtsbehörde ist dafür verantwortlich, dass im Rahmen der Datenverwendung die Anonymität der Versicherten gewahrt ist.[^29]
+<sup>2</sup> Sie sind verpflichtet, der Aufsichtsbehörde regelmässig die für die Erfüllung ihrer Aufsichtsaufgaben nach diesem Gesetz erforderlichen Daten weiterzugeben. Die Daten sind aggregiert weiterzugeben. Der Bundesrat kann vorsehen, dass die Daten zudem pro versicherte Person weiterzugeben sind, falls dies zur Erfüllung bestimmter Aufsichtsaufgaben notwendig ist; er bezeichnet diese Aufgaben und die Daten, die pro versicherte Person weiterzugeben sind. Die Aufsichtsbehörde ist dafür verantwortlich, dass im Rahmen der Datenverwendung die Anonymität der Versicherten gewahrt ist.[^33]
 
 <sup>3</sup> Die Versicherer müssen der Aufsichtsbehörde zudem unverzüglich Vorkommnisse melden, die für die Aufsicht von wesentlicher Bedeutung sind.
 
 ###### Art. 36 Informationsaustausch und Amtshilfe
 
-<sup>1</sup> In Abweichung von Artikel 33 ATSG[^30] ist die Aufsichtsbehörde befugt, im Bereich der sozialen Krankenversicherung anderen schweizerischen Aufsichtsbehörden und den Kantonen nicht öffentlich zugängliche Auskünfte und Unterlagen zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigen.
+<sup>1</sup> In Abweichung von Artikel 33 ATSG[^34] ist die Aufsichtsbehörde befugt, im Bereich der sozialen Krankenversicherung anderen schweizerischen Aufsichtsbehörden und den Kantonen nicht öffentlich zugängliche Auskünfte und Unterlagen zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigen.
 
 <sup>2</sup> Die Verwaltungs- und Rechtspflegebehörden des Bundes und der Kantone sind unter Vorbehalt spezialgesetzlicher Bestimmungen verpflichtet, an Abklärungen der Aufsichtsbehörde mitzuwirken und ihr die dafür notwendigen Daten auf schriftliche und begründete Anfrage bekannt zu geben. Für die Amtshilfe dürfen der Aufsichtsbehörde keine Kosten belastet werden.
 
 ###### Art. 37 Veröffentlichung der Entscheide
 
-Die Aufsichtsbehörde kann die Öffentlichkeit in Abweichung von Artikel 33 ATSG[^31] über ihre Massnahmen und über strafrechtliche Sanktionen informieren.
+Die Aufsichtsbehörde kann die Öffentlichkeit in Abweichung von Artikel 33 ATSG[^35] über ihre Massnahmen und über strafrechtliche Sanktionen informieren.
 
 ## 2. Abschnitt: Aufsichtsmassnahmen
 
 ###### Art. 38 Sichernde Massnahmen
 
-<sup>1</sup> Die Aufsichtsbehörde trifft die sichernden Massnahmen, die ihr zur Wahrung der Interessen der Versicherten erforderlich erscheinen, wenn ein Versicherer die Bestimmungen dieses Gesetzes und des KVG[^32], nicht einhält, Anordnungen der Aufsichtsbehörde nicht nachkommt oder die Interessen der Versicherten anderweitig gefährdet erscheinen.
+<sup>1</sup> Die Aufsichtsbehörde trifft die sichernden Massnahmen, die ihr zur Wahrung der Interessen der Versicherten erforderlich erscheinen, wenn ein Versicherer die Bestimmungen dieses Gesetzes und des KVG[^36], nicht einhält, Anordnungen der Aufsichtsbehörde nicht nachkommt oder die Interessen der Versicherten anderweitig gefährdet erscheinen.
 
 <sup>2</sup>
 
@@ -454,12 +458,12 @@ Die Aufsichtsbehörde kann insbesondere:
 - h. die Umsetzung eines Finanzierungs- oder Sanierungsplans anordnen;
 - i. eine Person ernennen und ihr besondere Aufträge und Befugnisse nach Artikel 39 erteilen;
 - j. Vermögenswerte des Versicherers dem gebundenen Vermögen der sozialen Krankenversicherung bis zur Höhe des Sollbetrages nach Artikel 15 Absatz 2 zuordnen;
-- k. bei Insolvenzgefahr eines Versicherers die Nachlassstundung nach den Artikeln 293−304 des Bundesgesetzes vom 11. April 1889[^33] über Schuldbetreibung und Konkurs anordnen;
+- k. bei Insolvenzgefahr eines Versicherers die Nachlassstundung nach den Artikeln 293−304 des Bundesgesetzes vom 11. April 1889[^37] über Schuldbetreibung und Konkurs anordnen;
 - l. vom Versicherer den Abschluss eines Rückversicherungsvertrages verlangen.
 
 <sup>3</sup> Ist die finanzielle Situation eines Versicherers gefährdet und ergreifen die statutarischen Organe keine ausreichenden Massnahmen, so kann die Aufsichtsbehörde die Massnahmen nach Absatz 2 Buchstaben g und h ergreifen, damit die gesetzlichen Vorgaben in den kommenden zwei Jahren erfüllt bleiben.
 
-###### Art. 38a[^34] Massnahmen bei Missachtung der Regulierung der Vermittlertätigkeit
+###### Art. 38a[^38] Massnahmen bei Missachtung der Regulierung der Vermittlertätigkeit
 
 Missachtet ein Versicherer eine nach Artikel 19*b* Absatz 2 verbindlich erklärte Regelung, so kann die Aufsichtsbehörde ihm für die Dauer von höchstens einem Jahr:
 
@@ -544,7 +548,7 @@ Die gemeinsame Einrichtung reicht der Aufsichtsbehörde bis zum 30. Juni des Fol
 
 ###### Art. 47 Führung eines Insolvenzfonds
 
-Die gemeinsame Einrichtung führt einen Insolvenzfonds, dessen Zweck die Übernahme der Kosten für die gesetzlichen Leistungen anstelle von insolventen Versicherern nach Artikel 18 Absatz 2 KVG[^35] ist.
+Die gemeinsame Einrichtung führt einen Insolvenzfonds, dessen Zweck die Übernahme der Kosten für die gesetzlichen Leistungen anstelle von insolventen Versicherern nach Artikel 18 Absatz 2 KVG[^39] ist.
 
 ###### Art. 48 Finanzierung des Insolvenzfonds
 
@@ -573,7 +577,7 @@ Die gemeinsame Einrichtung übernimmt zulasten des Insolvenzfonds den Betrag, de
 
 - a. die Kosten für die Leistungen der obligatorischen Krankenpflegeversicherung;
 - b. die Leistungen der freiwilligen Taggeldversicherung;
-- c.[^36] die Risikoabgaben nach Artikel 16 Absatz 1 KVG[^37];
+- c.[^40] die Risikoabgaben nach Artikel 16 Absatz 1 KVG[^41];
 - d. die mit der Gewährung der Leistungen nach den Buchstaben a–c verbundenen Verwaltungskosten.
 
 <sup>2</sup> Die gemeinsame Einrichtung legt im Einzelfall die zweckmässige Art der Leistungsbearbeitung fest.
@@ -619,7 +623,7 @@ Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 - c. die nach Artikel 13 vorgesehenen Rückstellungen nicht bildet;
 - d. als Durchführungsorgan im Sinne dieses Gesetzes seine Pflichten, namentlich die Schweigepflicht, verletzt oder seine Stellung zum Nachteil Dritter, zum eigenen Vorteil oder zum unrechtmässigen Vorteil anderer missbraucht;
 - e. sich einer von der Aufsichtsbehörde angeordneten Kontrolle widersetzt oder diese auf eine andere Weise verunmöglicht;
-- f. sich der Pflicht zur Amts- und Verwaltungshilfe nach Artikel 32 ATSG[^38] und nach Artikel 82 KVG[^39] entzieht;
+- f. sich der Pflicht zur Amts- und Verwaltungshilfe nach Artikel 32 ATSG[^42] und nach Artikel 82 KVG[^43] entzieht;
 - g. gegen das Verbot nach Artikel 62 Absatz 2<sup>bis</sup> oder Artikel 64 Absatz 8 KVG verstösst.
 
 <sup>2</sup> Wer in den Fällen nach Absatz 1 fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
@@ -635,9 +639,9 @@ Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 - e. Vorschriften über die Kostenbeteiligung nach Artikel 64 KVG verletzt;
 - f. Vorschriften über die Prämien der Versicherten nach den Artikeln 61–63 KVG verletzt;
 - g. den Geschäftsbericht nicht innerhalb der gesetzlichen Frist einreicht;
-- h.[^40] eine Widerhandlung gegen einen nach Artikel 19*b* Absatz 3 festgelegten Verstoss begeht.
+- h.[^44] eine Widerhandlung gegen einen nach Artikel 19*b* Absatz 3 festgelegten Verstoss begeht.
 
-<sup>4</sup> Wer in den Fällen nach Absatz 3 Buchstaben b–f und h fahrlässig handelt, wird mit Busse bis zu 20 000 Franken bestraft.[^41]
+<sup>4</sup> Wer in den Fällen nach Absatz 3 Buchstaben b–f und h fahrlässig handelt, wird mit Busse bis zu 20 000 Franken bestraft.[^45]
 
 <sup>5</sup> Haben die Aufsichtsbehörde oder beauftragte Personen Auskünfte unter Mitwirkung einer Person erlangt, so dürfen diese in einem Strafverfahren gegen dieselbe Person nur verwendet werden, wenn die Person zustimmt oder die Auskünfte auch ohne ihre Mitwirkung hätten erlangt werden können.
 
@@ -645,7 +649,7 @@ Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
 Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer Stelle der Geschäftsbetrieb zur Bezahlung der Busse verurteilt werden, wenn:
 
-- a. die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^42] über das Verwaltungsstrafrecht strafbar sind, Untersuchungsmassnahmen bedingt, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären; und
+- a. die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^46] über das Verwaltungsstrafrecht strafbar sind, Untersuchungsmassnahmen bedingt, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären; und
 - b. eine Busse von höchstens 20 000 Franken in Betracht fällt.
 
 # 9. Kapitel: Zuständige Aufsichtsbehörde
@@ -684,7 +688,7 @@ Sie müssen bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes:
 
 ###### Art. 60 Koordination mit der Änderung vom 21. März 2014 des KVG
 
-…[^43]
+…[^47]
 
 ###### Art. 61 Referendum und Inkrafttreten
 
@@ -692,7 +696,7 @@ Sie müssen bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2016[^44]
+Datum des Inkrafttretens: 1. Januar 2016[^48]
 
 Anhang
 
@@ -702,7 +706,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^45]
+…[^49]
 
 [^1]: SR 101
 [^2]: BBl 2012 1941
@@ -720,32 +724,36 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^14]: SR 251
 [^15]: SR 221.301
 [^16]: SR 832.10
-[^17]: Aufgehoben durch Ziff. I 1 des BG vom 16. Dez. 2022 über die Regulierung der Versicherungsvermittlertätigkeit, mit Wirkung seit 1. Sept. 2024 (AS 2024 424; BBl 2021 1478).
-[^18]: Eingefügt durch Ziff. I 1 des BG vom 16. Dez. 2022 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 424; BBl 2021 1478).
-[^19]: SR 220
-[^20]: SR 220
-[^21]: SR 221.302
-[^22]: SR 832.10
+[^17]: Fassung gemäss Ziff. I des BG vom 21. März 2025 (Teilnahme der Kantone am Prämiengenehmigungsverfahren, Ausgleich von zu hohen Prämieneinnahmen), in Kraft seit 1. Juli 2026 (AS 2026 295; BBl 2024 1592).
+[^18]: Fassung gemäss Ziff. I des BG vom 21. März 2025 (Teilnahme der Kantone am Prämiengenehmigungsverfahren, Ausgleich von zu hohen Prämieneinnahmen), in Kraft seit 1. Juli 2026 (AS 2026 295; BBl 2024 1592).
+[^19]: SR 832.10
+[^20]: SR 831.30
+[^21]: Aufgehoben durch Ziff. I 1 des BG vom 16. Dez. 2022 über die Regulierung der Versicherungsvermittlertätigkeit, mit Wirkung seit 1. Sept. 2024 (AS 2024 424; BBl 2021 1478).
+[^22]: Eingefügt durch Ziff. I 1 des BG vom 16. Dez. 2022 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 424; BBl 2021 1478).
 [^23]: SR 220
-[^24]: SR 961.01
-[^25]: SR 961.01
+[^24]: SR 220
+[^25]: SR 221.302
 [^26]: SR 832.10
-[^27]: SR 961.01
-[^28]: Fassung gemäss Ziff. I 2 des BG vom 19. März 2021 über die Datenweitergabe der Versicherer in der obligatorischen Krankenpflegeversicherung, in Kraft seit 1. Jan. 2023 (AS 2022 731; BBl 2019 5397, 5925).
-[^29]: Fassung gemäss Ziff. I 2 des BG vom 19. März 2021 über die Datenweitergabe der Versicherer in der obligatorischen Krankenpflegeversicherung, in Kraft seit 1. Jan. 2023 (AS 2022 731; BBl 2019 5397, 5925).
-[^30]: SR 830.1
-[^31]: SR 830.1
-[^32]: SR 832.10
-[^33]: SR 281.1
-[^34]: Eingefügt durch Ziff. I 1 des BG vom 16. Dez. 2022 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 424; BBl 2021 1478).
-[^35]: SR 832.10
-[^36]: Fassung gemäss Art. 60, in Kraft seit 1. Jan. 2017.
-[^37]: SR 832.10
-[^38]: SR 830.1
+[^27]: SR 220
+[^28]: SR 961.01
+[^29]: SR 961.01
+[^30]: SR 832.10
+[^31]: SR 961.01
+[^32]: Fassung gemäss Ziff. I 2 des BG vom 19. März 2021 über die Datenweitergabe der Versicherer in der obligatorischen Krankenpflegeversicherung, in Kraft seit 1. Jan. 2023 (AS 2022 731; BBl 2019 5397, 5925).
+[^33]: Fassung gemäss Ziff. I 2 des BG vom 19. März 2021 über die Datenweitergabe der Versicherer in der obligatorischen Krankenpflegeversicherung, in Kraft seit 1. Jan. 2023 (AS 2022 731; BBl 2019 5397, 5925).
+[^34]: SR 830.1
+[^35]: SR 830.1
+[^36]: SR 832.10
+[^37]: SR 281.1
+[^38]: Eingefügt durch Ziff. I 1 des BG vom 16. Dez. 2022 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 424; BBl 2021 1478).
 [^39]: SR 832.10
-[^40]: Eingefügt durch Ziff. I 1 des BG vom 16. Dez. 2022 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 424; BBl 2021 1478).
-[^41]: Fassung gemäss Ziff. I 1 des BG vom 16. Dez. 2022 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 424; BBl 2021 1478).
-[^42]: SR 313.0
-[^43]: Art. 51 Abs. 1 Bst. c eingefügt hiervor.
-[^44]: BRB vom 18. November 2015
-[^45]: Die Änderungen können unter AS 2015 5137 konsultiert werden.
+[^40]: Fassung gemäss Art. 60, in Kraft seit 1. Jan. 2017.
+[^41]: SR 832.10
+[^42]: SR 830.1
+[^43]: SR 832.10
+[^44]: Eingefügt durch Ziff. I 1 des BG vom 16. Dez. 2022 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 424; BBl 2021 1478).
+[^45]: Fassung gemäss Ziff. I 1 des BG vom 16. Dez. 2022 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 424; BBl 2021 1478).
+[^46]: SR 313.0
+[^47]: Art. 51 Abs. 1 Bst. c eingefügt hiervor.
+[^48]: BRB vom 18. November 2015
+[^49]: Die Änderungen können unter AS 2015 5137 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/839"
 title: "Legge federale del 26 settembre 2014 concernente la vigilanza sull'assicurazione sociale contro le malattie (Legge sulla vigilanza sull'assicurazione malattie, LVAMal)"
 short: "LVAMal"
 lang: "it"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2015-839-20240901-it-xml-2.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2015-839-20260701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente la vigilanza sull’assicurazione sociale<br>contr
 
 (Legge sulla vigilanza sull’assicurazione malattie, LVAMal)
 
-del 26 settembre 2014 (Stato 1° settembre 2024)
+del 26 settembre 2014 (Stato 1° luglio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -49,7 +49,7 @@ La presente legge disciplina la vigilanza esercitata dalla Confederazione nell�
 
 ###### Art. 3 Imprese di assicurazione private sottoposte alla LSA
 
-Le imprese di assicurazione private sottoposte alla LSA[^8] possono esercitare l’assicurazione sociale malattie se dispongono dell’autorizzazione di cui agli articoli <br>4–11.
+Le imprese di assicurazione private sottoposte alla LSA[^8] possono esercitare l’assicurazione sociale malattie se dispongono dell’autorizzazione di cui agli articoli 4–11.
 
 # Capitolo 2: Autorizzazione all’esercizio dell’assicurazione sociale malattie
 
@@ -120,7 +120,7 @@ La domanda deve essere corredata del piano d’esercizio. Quest’ultimo deve co
 
 <sup>2</sup> Le modifiche che riguardano gli elementi del piano d’esercizio di cui all’articolo 7 capoverso 2 lettere b–f, j, o e p devono essere previamente comunicate all’autorità di vigilanza. Sono considerate autorizzate se l’autorità di vigilanza non avvia una verifica entro otto settimane dalla comunicazione.
 
-###### Art. 9 Modifica della struttura giuridica, trasferimento di patrimonio<br>e trasferimento dell’effettivo degli assicurati
+###### Art. 9 Modifica della struttura giuridica, trasferimento di patrimonio e trasferimento dell’effettivo degli assicurati
 
 <sup>1</sup> L’assicuratore che intende modificare la propria struttura giuridica o effettuare un trasferimento di patrimonio secondo la legge del 3 ottobre 2003[^13] sulla fusione deve comunicarlo all’autorità di vigilanza.
 
@@ -189,7 +189,7 @@ L’autorità di vigilanza nega l’approvazione delle tariffe se i premi:
 
 <sup>5</sup> Se non approva le tariffe dei premi, l’autorità di vigilanza ordina i provvedimenti da prendere.
 
-<sup>6</sup> Prima dell’approvazione delle tariffe dei premi, i Cantoni possono esporre agli assicuratori e all’autorità di vigilanza il loro parere in merito ai costi stimati per il loro territorio; la procedura di approvazione non deve esserne ritardata. I Cantoni possono esigere dagli assicuratori e dall’autorità di vigilanza le informazioni necessarie a tal fine. Tali informazioni non possono essere rese pubbliche né comunicate a terzi.
+<sup>6</sup> Prima dell’approvazione delle tariffe dei premi, i Cantoni possono esporre agli assicuratori e all’autorità di vigilanza il loro parere in merito ai costi stimati e alle tariffe previste per il loro territorio; la procedura di approvazione non deve esserne ritardata.[^17] I Cantoni possono esigere dagli assicuratori e dall’autorità di vigilanza le informazioni necessarie a tal fine. Tali informazioni non possono essere rese pubbliche né comunicate a terzi.
 
 <sup>7</sup> Se le tariffe dei premi sono approvate per un periodo inferiore a un anno, l’autorità di vigilanza esige dall’assicuratore che renda pubblica, unitamente alle tariffe, la durata di validità dell’approvazione.
 
@@ -203,9 +203,13 @@ L’autorità di vigilanza nega l’approvazione delle tariffe se i premi:
 
 <sup>4</sup> Il Consiglio federale emana le necessarie disposizioni d’esecuzione relative alla compensazione dei premi. A tal fine sente gli assicuratori.
 
-###### Art. 18 Modalità della restituzione
+###### Art. 18[^18] Modalità della restituzione dei premi incassati in eccesso
 
-La restituzione avviene sotto forma di rimborso concesso dall’assicuratore alle persone assicurate presso di lui il 31 dicembre dell’anno per il quale i premi sono rimborsati. Il rimborso deve avvenire nell’anno civile in cui è stata presentata la domanda.
+<sup>1</sup> La restituzione dei premi incassati in eccesso avviene sotto forma di rimborso concesso dall’assicuratore alle persone assicurate presso di lui il 31 dicembre dell’anno per il quale i premi sono restituiti.
+
+<sup>2</sup> Se il premio è interamente coperto dalla riduzione dei premi di cui all’articolo 65 LAMal[^19] o dall’importo per l’assicurazione obbligatoria delle cure medico-sanitarie di cui all’articolo 10 capoverso 3 lettera d della legge federale del 6 ottobre 2006[^20] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità, i premi incassati in eccesso sono restituiti al Cantone in cui la persona era domiciliata il 1° gennaio dell’anno in questione.
+
+<sup>3</sup> La restituzione avviene nell’anno civile in cui è stata presentata la domanda di cui all’articolo 17 capoverso 1.
 
 ###### Art. 19 Costi amministrativi
 
@@ -213,9 +217,9 @@ La restituzione avviene sotto forma di rimborso concesso dall’assicuratore all
 
 <sup>2</sup> L’assicuratore indica separatamente nel conto annuale i costi per la pubblicità e le provvigioni degli intermediari.
 
-<sup>3</sup> ...[^17]
+<sup>3</sup> ...[^21]
 
-## Sezione 1a:[^18] <br>Disciplinamento dell’attività degli intermediari assicurativi
+## Sezione 1a:[^22] <br>Disciplinamento dell’attività degli intermediari assicurativi
 
 ###### Art. 19a Intermediari assicurativi
 
@@ -285,7 +289,7 @@ Sono considerate retribuzioni in particolare:
 
 ###### Art. 24 Resoconti
 
-<sup>1</sup> Gli assicuratori allestiscono, per il 31 dicembre di ogni anno, una relazione sulla gestione che si compone del conto annuale, del rapporto annuale e, se il Codice delle obbligazioni (CO)[^19] lo prescrive, del conto di gruppo.
+<sup>1</sup> Gli assicuratori allestiscono, per il 31 dicembre di ogni anno, una relazione sulla gestione che si compone del conto annuale, del rapporto annuale e, se il Codice delle obbligazioni (CO)[^23] lo prescrive, del conto di gruppo.
 
 <sup>2</sup> Gli assicuratori presentano all’autorità di vigilanza la relazione sulla gestione sull’esercizio trascorso entro il 30 aprile. La decisione sull’approvazione dei conti da parte dell’organo competente dell’assicuratore può essere trasmessa al più tardi entro il 30 giugno.
 
@@ -299,10 +303,10 @@ Sono considerate retribuzioni in particolare:
 
 Gli assicuratori designano un ufficio di revisione esterno abilitato che:
 
-- a. verifichi mediante revisione ordinaria il conto annuale e, se del caso, il conto di gruppo (art. 727 segg. CO[^20]);
+- a. verifichi mediante revisione ordinaria il conto annuale e, se del caso, il conto di gruppo (art. 727 segg. CO[^24]);
 - b. verifichi la regolarità della gestione.
 
-<sup>2</sup> Possono fungere da ufficio di revisione le imprese di revisione abilitate quali periti revisori secondo la legge del 16 dicembre 2005[^21] sui revisori.
+<sup>2</sup> Possono fungere da ufficio di revisione le imprese di revisione abilitate quali periti revisori secondo la legge del 16 dicembre 2005[^25] sui revisori.
 
 <sup>3</sup> Possono esercitare la funzione di capo revisore le persone fisiche abilitate quali periti revisori secondo la legge sui revisori.
 
@@ -313,11 +317,11 @@ Gli assicuratori designano un ufficio di revisione esterno abilitato che:
 L’ufficio di revisione esterno:
 
 - a. verifica se il conto annuale è allestito, sotto il profilo formale e contenutistico, conformemente alle prescrizioni legali, agli statuti e ai regolamenti;
-- b. verifica, attenendosi alle istruzioni dell’autorità di vigilanza, che le disposizioni della presente legge, della LAMal[^22] e delle relative ordinanze di esecuzione siano rispettate.
+- b. verifica, attenendosi alle istruzioni dell’autorità di vigilanza, che le disposizioni della presente legge, della LAMal[^26] e delle relative ordinanze di esecuzione siano rispettate.
 
 <sup>2</sup> L’autorità di vigilanza può affidare mandati supplementari all’ufficio di revisione esterno e ordinare verifiche particolari. Qualora sussista un indizio di irregolarità o di atti illegali, le spese sono a carico dell’assicuratore sottoposto a verifica.
 
-<sup>3</sup> L’ufficio di revisione esterno espone i risultati della sua verifica e le sue constatazioni in una relazione ai sensi dell’articolo 728*b* CO[^23]. Presenta detta relazione all’autorità di vigilanza entro il 30 aprile dell’anno seguente.
+<sup>3</sup> L’ufficio di revisione esterno espone i risultati della sua verifica e le sue constatazioni in una relazione ai sensi dell’articolo 728*b* CO[^27]. Presenta detta relazione all’autorità di vigilanza entro il 30 aprile dell’anno seguente.
 
 ###### Art. 27 Obbligo di notifica dell’ufficio di revisione esterno
 
@@ -343,7 +347,7 @@ L’ufficio di revisione esterno notifica senza indugio all’autorità di vigil
 Possono operare in qualità di riassicuratori:
 
 - a. gli assicuratori di cui all’articolo 2 con almeno un numero d’assicurati pari a quello minimo stabilito dal Consiglio federale;
-- b. gli assicuratori privati autorizzati ad esercitare la riassicurazione conformemente alla LSA[^24] (riassicuratori privati).
+- b. gli assicuratori privati autorizzati ad esercitare la riassicurazione conformemente alla LSA[^28] (riassicuratori privati).
 
 <sup>2</sup>
 
@@ -373,7 +377,7 @@ Il piano d’esercizio di un riassicuratore privato deve inoltre contenere le in
 - a. l’organizzazione del riassicuratore privato e, se del caso, del gruppo assicurativo a cui appartiene;
 - b. i nominativi e i curriculum vitae dei membri degli organi d’amministrazione e di direzione;
 - c. indicazioni sulle persone che detengono, direttamente o indirettamente, almeno il 10 per cento del capitale o dei diritti di voto dell’impresa di riassicurazione o che in altro modo possono influenzarne notevolmente la gestione;
-- d. indicazioni relative alla dotazione finanziaria del riassicuratore e un attestato della FINMA secondo cui il riassicuratore adempie le esigenze finanziarie cui la LSA[^25] subordina l’esercizio della riassicurazione nell’ambito dell’assicurazione sociale malattie;
+- d. indicazioni relative alla dotazione finanziaria del riassicuratore e un attestato della FINMA secondo cui il riassicuratore adempie le esigenze finanziarie cui la LSA[^29] subordina l’esercizio della riassicurazione nell’ambito dell’assicurazione sociale malattie;
 - e. la denominazione dell’ufficio di revisione esterno e il nominativo del capo revisore.
 
 <sup>4</sup> L’autorità di vigilanza può chiedere ulteriori indicazioni e documenti se necessari per decidere in merito alla domanda d’autorizzazione.
@@ -402,7 +406,7 @@ Il Consiglio federale stabilisce la quota minima dei rischi assicurativi che gli
 
 L’autorità di vigilanza sorveglia l’esercizio dell’assicurazione sociale malattie. Ha in particolare i compiti seguenti:
 
-- a. vigila sul rispetto delle disposizioni della presente legge e della LAMal[^26];
+- a. vigila sul rispetto delle disposizioni della presente legge e della LAMal[^30];
 - b. controlla che sia garantita un’attività irreprensibile;
 - c. vigila sul rispetto del piano d’esercizio;
 - d. vigila affinché gli assicuratori siano solvibili, costituiscano le riserve e gli accantonamenti nel rispetto delle prescrizioni, amministrino e investano gli elementi patrimoniali in modo corretto, e affinché tutti i redditi di capitale siano destinati all’assicurazione sociale malattie;
@@ -414,31 +418,31 @@ L’autorità di vigilanza sorveglia l’esercizio dell’assicurazione sociale 
 
 <sup>4</sup> Per verificare il rispetto della presente legge l’autorità di vigilanza può in ogni momento far capo a terzi. I costi possono essere addebitati all’impresa sottoposta a vigilanza se al momento del controllo sono constatate irregolarità o atti illeciti. Le persone incaricate sono esonerate dall’obbligo del segreto nei confronti dell’autorità di vigilanza.
 
-<sup>5</sup> L’esercizio delle assicurazioni di cui all’articolo 2 capoverso 2 soggiace alla vigilanza della FINMA conformemente alla LSA[^27]. L’autorità di vigilanza e la FINMA coordinano le loro attività di vigilanza. Esse si informano reciprocamente non appena abbiano notizia di eventi importanti per l’altra autorità di vigilanza.
+<sup>5</sup> L’esercizio delle assicurazioni di cui all’articolo 2 capoverso 2 soggiace alla vigilanza della FINMA conformemente alla LSA[^31]. L’autorità di vigilanza e la FINMA coordinano le loro attività di vigilanza. Esse si informano reciprocamente non appena abbiano notizia di eventi importanti per l’altra autorità di vigilanza.
 
-###### Art. 35 Obbligo d’informare, di trasmettere dati e di notificare[^28]
+###### Art. 35 Obbligo d’informare, di trasmettere dati e di notificare[^32]
 
 <sup>1</sup> Le imprese sottoposte a vigilanza sono tenute a fornire all’autorità di vigilanza, all’ufficio di revisione esterno o alle persone incaricate dall’autorità di vigilanza tutte le informazioni e i documenti giustificativi necessari all’esercizio della vigilanza sull’assicurazione sociale malattie.
 
-<sup>2</sup> Sono tenute a trasmettere regolarmente all’autorità di vigilanza i dati necessari per adempiere i suoi compiti secondo la presente legge. I dati devono essere trasmessi in forma aggregata. Il Consiglio federale può prevedere che debbano essere trasmessi inoltre i dati di ogni assicurato se questo è necessario per adempiere determinati compiti di vigilanza; designa questi compiti e i dati di ogni assicurato che devono essere trasmessi. L’autorità di vigilanza è responsabile affinché nell’ambito dell’utilizzazione dei dati sia garantito l’anonimato degli assicurati.[^29]
+<sup>2</sup> Sono tenute a trasmettere regolarmente all’autorità di vigilanza i dati necessari per adempiere i suoi compiti secondo la presente legge. I dati devono essere trasmessi in forma aggregata. Il Consiglio federale può prevedere che debbano essere trasmessi inoltre i dati di ogni assicurato se questo è necessario per adempiere determinati compiti di vigilanza; designa questi compiti e i dati di ogni assicurato che devono essere trasmessi. L’autorità di vigilanza è responsabile affinché nell’ambito dell’utilizzazione dei dati sia garantito l’anonimato degli assicurati.[^33]
 
 <sup>3</sup> Gli assicuratori devono inoltre notificare senza indugio all’autorità di vigilanza gli eventi di grande importanza ai fini della vigilanza.
 
 ###### Art. 36 Scambio di informazioni e assistenza amministrativa
 
-<sup>1</sup> In deroga all’articolo 33 LPGA[^30], l’autorità di vigilanza è autorizzata, nell’ambito dell’assicurazione sociale malattie, a trasmettere ad altre autorità di vigilanza svizzere e ai Cantoni le informazioni e i documenti non accessibili al pubblico di cui necessitano per adempiere i loro compiti.
+<sup>1</sup> In deroga all’articolo 33 LPGA[^34], l’autorità di vigilanza è autorizzata, nell’ambito dell’assicurazione sociale malattie, a trasmettere ad altre autorità di vigilanza svizzere e ai Cantoni le informazioni e i documenti non accessibili al pubblico di cui necessitano per adempiere i loro compiti.
 
 <sup>2</sup> Fatte salve le disposizioni di leggi speciali, le autorità amministrative e giudiziarie della Confederazione e dei Cantoni hanno l’obbligo di collaborare agli accertamenti dell’autorità di vigilanza e, su richiesta scritta e motivata, di comunicarle i dati necessari. All’autorità di vigilanza non possono essere addebitati costi per l’assistenza amministrativa.
 
 ###### Art. 37 Pubblicazione delle decisioni
 
-In deroga all’articolo 33 LPGA[^31], l’autorità di vigilanza può rendere pubblici i provvedimenti da essa adottati e le sanzioni penali.
+In deroga all’articolo 33 LPGA[^35], l’autorità di vigilanza può rendere pubblici i provvedimenti da essa adottati e le sanzioni penali.
 
 ## Sezione 2: Provvedimenti di vigilanza
 
 ###### Art. 38 Provvedimenti conservativi
 
-<sup>1</sup> L’autorità di vigilanza adotta i provvedimenti conservativi che ritiene necessari per tutelare gli interessi degli assicurati se un assicuratore non rispetta le disposizioni della presente legge e della LAMal[^32], non si conforma agli ordini dell’autorità di vigilanza o gli interessi degli assicurati paiono altrimenti messi in pericolo.
+<sup>1</sup> L’autorità di vigilanza adotta i provvedimenti conservativi che ritiene necessari per tutelare gli interessi degli assicurati se un assicuratore non rispetta le disposizioni della presente legge e della LAMal[^36], non si conforma agli ordini dell’autorità di vigilanza o gli interessi degli assicurati paiono altrimenti messi in pericolo.
 
 <sup>2</sup>
 
@@ -454,12 +458,12 @@ Essa può in particolare:
 - h. ordinare l’attuazione di un piano di finanziamento o di risanamento;
 - i. nominare una persona e affidarle compiti e poteri speciali conformemente all’articolo 39;
 - j. assegnare elementi patrimoniali degli assicuratori al patrimonio vincolato dell’assicurazione sociale malattie fino a concorrenza dell’importo legale di cui all’articolo 15 capoverso 2;
-- k. ordinare la moratoria concordataria secondo gli articoli 293–304 della legge federale dell’11 aprile 1889[^33] sulla esecuzione e sul fallimento in caso di pericolo d’insolvenza di un assicuratore;
+- k. ordinare la moratoria concordataria secondo gli articoli 293–304 della legge federale dell’11 aprile 1889[^37] sulla esecuzione e sul fallimento in caso di pericolo d’insolvenza di un assicuratore;
 - l. esigere da un assicuratore la conclusione di un contratto di riassicurazione.
 
 <sup>3</sup> Se la situazione finanziaria di un assicuratore è a rischio e gli organi statutari non prendono provvedimenti adeguati, l’autorità di vigilanza può prendere i provvedimenti di cui al capoverso 2 lettere g e h, in modo da garantire il rispetto delle disposizioni legali per i due anni successivi.
 
-###### Art. 38a[^34] Provvedimenti in caso di mancato rispetto del disciplinamento dell’attività degli intermediari assicurativi
+###### Art. 38a[^38] Provvedimenti in caso di mancato rispetto del disciplinamento dell’attività degli intermediari assicurativi
 
 Se un assicuratore non rispetta un disciplinamento a cui è stato conferito carattere obbligatorio secondo l’articolo 19*b* capoverso 2, l’autorità di vigilanza può, per al massimo un anno:
 
@@ -544,7 +548,7 @@ L’istituzione comune trasmette all’autorità di vigilanza, entro il 30 giugn
 
 ###### Art. 47 Gestione del fondo per i casi d’insolvenza
 
-L’istituzione comune gestisce un fondo per i casi d’insolvenza che ha per scopo di assumere i costi delle prestazioni legali in vece degli assicuratori insolvibili secondo l’articolo 18 capoverso 2 LAMal[^35].
+L’istituzione comune gestisce un fondo per i casi d’insolvenza che ha per scopo di assumere i costi delle prestazioni legali in vece degli assicuratori insolvibili secondo l’articolo 18 capoverso 2 LAMal[^39].
 
 ###### Art. 48 Finanziamento del fondo per i casi d’insolvenza
 
@@ -573,7 +577,7 @@ L’istituzione comune assume, attingendo dal fondo per i casi d’insolvenza, l
 
 - a. i costi delle prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie;
 - b. le prestazioni dell’assicurazione facoltativa d’indennità giornaliera;
-- c.[^36] le tasse di rischio ai sensi dell’articolo 16 capoverso 1 LAMal[^37];
+- c.[^40] le tasse di rischio ai sensi dell’articolo 16 capoverso 1 LAMal[^41];
 - d. le spese amministrative legate alla concessione delle prestazioni di cui alle lettere a–c.
 
 <sup>2</sup> L’istituzione comune stabilisce di volta in volta il modo appropriato di fornire le prestazioni.
@@ -619,7 +623,7 @@ L’istituzione comune assume, attingendo dal fondo per i casi d’insolvenza, l
 - c. non costituisce gli accantonamenti di cui all’articolo 13;
 - d. in veste di organo esecutivo ai sensi della presente legge, viola i suoi obblighi, segnatamente l’obbligo del segreto, o abusa della sua funzione a detrimento altrui, a suo profitto o a profitto indebito di terzi;
 - e. si oppone a un controllo ordinato dall’autorità di vigilanza o lo rende altrimenti impossibile;
-- f. si sottrae all’obbligo di assistenza giudiziaria e amministrativa ai sensi dell’articolo 32 LPGA[^38] e dell’articolo 82 LAMal[^39];
+- f. si sottrae all’obbligo di assistenza giudiziaria e amministrativa ai sensi dell’articolo 32 LPGA[^42] e dell’articolo 82 LAMal[^43];
 - g. viola il divieto di cui all’articolo 62 capoverso 2<sup>bis</sup> o 64 capoverso 8 LAMal.
 
 <sup>2</sup> Chi ha agito per negligenza nei casi di cui al capoverso 1 è punito con la multa sino a 150 000 franchi.
@@ -635,9 +639,9 @@ L’istituzione comune assume, attingendo dal fondo per i casi d’insolvenza, l
 - e. viola le prescrizioni concernenti la partecipazione ai costi secondo l’articolo 64 LAMal;
 - f. viola le prescrizioni concernenti i premi degli assicurati secondo gli articoli 61–63 LAMal;
 - g. non presenta la relazione sulla gestione entro il termine legale;
-- h.[^40] commette un’infrazione ai sensi dell’articolo 19*b* capoverso 3.
+- h.[^44] commette un’infrazione ai sensi dell’articolo 19*b* capoverso 3.
 
-<sup>4</sup> Chi ha agito per negligenza nei casi di cui al capoverso 3 lettere b–f ed h è punito con la multa sino a 20 000 franchi.[^41]
+<sup>4</sup> Chi ha agito per negligenza nei casi di cui al capoverso 3 lettere b–f ed h è punito con la multa sino a 20 000 franchi.[^45]
 
 <sup>5</sup> Le informazioni che l’autorità di vigilanza o la persona incaricata ha ottenuto grazie alla collaborazione di una persona possono essere utilizzate contro tale persona nell’ambito di un procedimento penale soltanto con il suo consenso o se sarebbe stato possibile ottenere tali informazioni anche senza la sua collaborazione.
 
@@ -645,7 +649,7 @@ L’istituzione comune assume, attingendo dal fondo per i casi d’insolvenza, l
 
 Si può prescindere dalla determinazione delle persone punibili e condannare in loro vece l’azienda al pagamento della multa se:
 
-- a. la determinazione delle persone punibili ai sensi dell’articolo 6 della legge federale del 22 marzo 1974[^42] sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati all’entità della pena; e
+- a. la determinazione delle persone punibili ai sensi dell’articolo 6 della legge federale del 22 marzo 1974[^46] sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati all’entità della pena; e
 - b. la multa massima applicabile non supera i 20 000 franchi.
 
 # Capitolo 9: Autorità di vigilanza competente
@@ -684,9 +688,9 @@ Entro cinque anni dall’entrata in vigore della presente legge devono:
 
 ###### Art. 60 Coordinamento con la modifica del 21 marzo 2014 della LAMal
 
-Indipendentemente dal fatto che entri prima in vigore la modifica del 21 marzo 2014[^43] della LAMal[^44] o la presente legge, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi la disposizione qui appresso della presente modifica avrà il seguente tenore:
+Indipendentemente dal fatto che entri prima in vigore la modifica del 21 marzo 2014[^47] della LAMal[^48] o la presente legge, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi la disposizione qui appresso della presente modifica avrà il seguente tenore:
 
-...[^45]
+...[^49]
 
 ###### Art. 61 Referendum ed entrata in vigore
 
@@ -694,7 +698,7 @@ Indipendentemente dal fatto che entri prima in vigore la modifica del 21 marzo 2
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2016[^46]
+Data dell’entrata in vigore: 1° gennaio 2016[^50]
 
 Allegato
 
@@ -704,7 +708,7 @@ Allegato
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^47]
+...[^51]
 
 [^1]: RS 101
 [^2]: FF 2012 1623
@@ -722,34 +726,38 @@ Le leggi federali qui appresso sono modificate come segue:
 [^14]: RS 251
 [^15]: RS 221.301
 [^16]: RS 832.10
-[^17]: Abrogato dal n. I 1 della LF del 16 dic. 2022 che disciplina l’attività degli intermediari assicurativi, con effetto dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
-[^18]: Introdotta dal n. I 1 della LF del 16 dic. 2022che disciplina l’attività degli intermediari assicurativi , in vigore dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
-[^19]: RS 220
-[^20]: RS 220
-[^21]: RS 221.302
-[^22]: RS 832.10
+[^17]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025 (Partecipazione dei Cantoni alla procedura di approvazione dei premi, compensazione dei premi incassati in eccesso), in vigore dal 1° lug. 2026 (RU 2026 295; FF 2024 1592).
+[^18]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025 (Partecipazione dei Cantoni alla procedura di approvazione dei premi, compensazione dei premi incassati in eccesso), in vigore dal 1° lug. 2026 (RU 2026 295; FF 2024 1592).
+[^19]: RS 832.10
+[^20]: RS 831.30
+[^21]: Abrogato dalla cifra I n. 1 della LF del 16 dic. 2022 che disciplina l’attività degli intermediari assicurativi, con effetto dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
+[^22]: Introdotta dalla cifra I n. 1 della LF del 16 dic. 2022che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
 [^23]: RS 220
-[^24]: RS 961.01
-[^25]: RS 961.01
+[^24]: RS 220
+[^25]: RS 221.302
 [^26]: RS 832.10
-[^27]: RS 961.01
-[^28]: Nuovo testo giusta il n. I 2 della LF del 19 mar. 2021 sulla trasmissione di dati degli assicuratori nell’assicurazione obbligatoria delle cure medico-sanitarie, in vigore dal 1° gen. 2023 (RU 2022 731; FF 2019 4495, 4883).
-[^29]: Nuovo testo giusta il n. I 2 della LF del 19 mar. 2021 sulla trasmissione di dati degli assicuratori nell’assicurazione obbligatoria delle cure medico-sanitarie, in vigore dal 1° gen. 2023 (RU 2022 731; FF 2019 4495, 4883).
-[^30]: RS 830.1
-[^31]: RS 830.1
-[^32]: RS 832.10
-[^33]: RS 281.1
-[^34]: Introdotto dal n. I 1 della LF del 16 dic. 2022 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
-[^35]: RS 832.10
-[^36]: Nuovo testo giusta l’art. 60, in vigore dal 1° gen. 2017.
-[^37]: RS 832.10
-[^38]: RS 830.1
+[^27]: RS 220
+[^28]: RS 961.01
+[^29]: RS 961.01
+[^30]: RS 832.10
+[^31]: RS 961.01
+[^32]: Nuovo testo giusta la cifra I n. 2 della LF del 19 mar. 2021 sulla trasmissione di dati degli assicuratori nell’assicurazione obbligatoria delle cure medico-sanitarie, in vigore dal 1° gen. 2023 (RU 2022 731; FF 2019 4495, 4883).
+[^33]: Nuovo testo giusta la cifra I n. 2 della LF del 19 mar. 2021 sulla trasmissione di dati degli assicuratori nell’assicurazione obbligatoria delle cure medico-sanitarie, in vigore dal 1° gen. 2023 (RU 2022 731; FF 2019 4495, 4883).
+[^34]: RS 830.1
+[^35]: RS 830.1
+[^36]: RS 832.10
+[^37]: RS 281.1
+[^38]: Introdotto dalla cifra I n. 1 della LF del 16 dic. 2022 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
 [^39]: RS 832.10
-[^40]: Introdotta dal n. I 1 della LF del 16 dic. 2022 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
-[^41]: Nuovo testo giusta il n. I 1 della LF del 16 dic. 2022 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
-[^42]: RS 313.0
-[^43]: RU 2014 3345
-[^44]: RS 832.10
-[^45]: Art. 51 cpv. 1 lett. c introdotto qui avanti.
-[^46]: DCF del 18 nov. 2015.
-[^47]: Le mod. possono essere consultate alla RU 2015 5137.
+[^40]: Nuovo testo giusta l’art. 60, in vigore dal 1° gen. 2017.
+[^41]: RS 832.10
+[^42]: RS 830.1
+[^43]: RS 832.10
+[^44]: Introdotta dalla cifra I n. 1 della LF del 16 dic. 2022 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
+[^45]: Nuovo testo giusta la cifra I n. 1 della LF del 16 dic. 2022 che disciplina l’attività degli intermediari assicurativi, in vigore dal 1° set. 2024 (RU 2024 424; FF 2021 1478).
+[^46]: RS 313.0
+[^47]: RU 2014 3345
+[^48]: RS 832.10
+[^49]: Art. 51 cpv. 1 lett. c introdotto qui avanti.
+[^50]: DCF del 18 nov. 2015.
+[^51]: Le mod. possono essere consultate alla RU 2015 5137.
