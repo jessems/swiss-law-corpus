@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über die Anforderungen an die Zulassung von Arzneimitteln (Arzneimittel-Zulassungsverordnung, AMZV)"
 short: "AMZV"
 lang: "de"
-version: "2026-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20260201/de/xml/fedlex-data-admin-ch-eli-cc-2001-517-20260201-de-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2001-517-20260701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>des Schweizerischen Heilmittelinstituts <br>über die Anforderung
 
 (Arzneimittel-Zulassungsverordnung, AMZV)
 
-vom 9. November 2001 (Stand am 1. Februar 2026)
+vom 9. November 2001 (Stand am 1. Juli 2026)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 
@@ -1033,7 +1033,7 @@ Anhang 8 und 9
 [^36]: Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3621).
 [^37]: SR 812.212.24
 [^38]: SR 812.212.24
-[^39]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/209 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^39]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2026/179 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^40]: SR 812.212.23
 [^41]: SR 812.212.23
 [^42]: SR 812.212.23
@@ -1041,4 +1041,4 @@ Anhang 8 und 9
 [^44]: SR 812.212.24
 [^45]: SR 812.212.23
 [^46]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/820 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^47]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/209 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^47]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2026/179 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.

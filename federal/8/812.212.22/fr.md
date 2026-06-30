@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 sur les exigences relatives à l'autorisation de mise sur le marché des médicaments (Ordonnance sur les exigences relatives aux médicaments, OEMéd)"
 short: "OEMéd"
 lang: "fr"
-version: "2026-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-2001-517-20260201-fr-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-517-20260701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>de l’Institut suisse des produits thérapeutiques <br>sur les e
 
 (Ordonnance sur les exigences relatives aux médicaments, OEMéd)
 
-du 9 novembre 2001 (État le 1<sup>er</sup> février 2026)
+du 9 novembre 2001 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 
@@ -538,8 +538,8 @@ Annexe 1b
   - j. le texte obligatoire «destiné à la thérapie individuelle, application et posologie selon instructions du spécialiste conseil»;
   - k. la date de péremption en clair, les instructions de stockage et, si nécessaire, le délai d’utilisation après la première ouverture du récipient;
   - l. le numéro d’autorisation.
-- 1.2. Pour les monopréparations, le nom du médicament correspond à sa désignation pharmaceutique (ch. 1.1, let. a) et au nom usuel du principe actif dans le secteur concerné (p. ex. nom en *pinyin* pour les produits de médecine chinoise).
-- 1.3. Pour les associations fixes de médicaments, on utilise le nom usuel employé dans les publications spécialisées; pour les préparations autorisées sur déclaration, on emploie exclusivement le nom usuel indiqué dans les ouvrages standard figurant dans la liste publiée par Swissmedic (p. ex. «Chai Ling Tang», ch. 1.1, let. a); la dénomination ne fera l’objet d’aucun ajout ni d’aucune modification.
+- 1.2 Pour les monopréparations, le nom du médicament correspond à sa désignation pharmaceutique (ch. 1.1, let. a) et au nom usuel du principe actif dans le secteur concerné (p. ex. nom en *pinyin* pour les produits de médecine chinoise).
+- 1.3 Pour les associations fixes de médicaments, on utilise le nom usuel employé dans les publications spécialisées; pour les préparations autorisées sur déclaration, on emploie exclusivement le nom usuel indiqué dans les ouvrages standard figurant dans la liste publiée par Swissmedic (p. ex. «Chai Ling Tang», ch. 1.1, let. a); la dénomination ne fera l’objet d’aucun ajout ni d’aucune modification.
 - 1.4
   Déclaration complète signifie que:
   - a. tous les principes actifs doivent faire l’objet d’une déclaration quantitative en utilisant la désignation pharmaceutique; le cas échéant, cette déclaration est complétée par le nom en *pinyin*;
@@ -1037,7 +1037,7 @@ Annexes 8 et 9
 [^36]: Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3621).
 [^37]: RS 812.212.24
 [^38]: RS 812.212.24
-[^39]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/209 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi
+[^39]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/179 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^40]: RS 812.212.23
 [^41]: RS 812.212.23
 [^42]: RS 812.212.23
@@ -1045,4 +1045,4 @@ Annexes 8 et 9
 [^44]: RS 812.212.24
 [^45]: RS 812.212.23
 [^46]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/820 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^47]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/209 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi
+[^47]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/179 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
