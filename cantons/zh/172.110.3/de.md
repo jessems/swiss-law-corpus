@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.3"
 title: "Organisationsverordnung der Finanzdirektion"
 lang: "de"
-version: "2026-06-01"
-source: "https://zh.odat.ch/cc/172.110.3-132.html"
+version: "2026-07-01"
+source: "https://zh.odat.ch/cc/172.110.3-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23981"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -91,15 +91,18 @@ Die Verwaltungseinheiten
 
 <sup>1</sup> Das Generalsekretariat erfüllt die Aufgaben einer Verwaltungseinheit gemäss § 7.
 
-<sup>2</sup> Es ist zudem allgemeine Stabsstelle und Dienstleistungszentrum der Direktion und
+<sup>2</sup> Es ist zudem allgemeine Stabsstelle und Dienstleistungszentrum der Direktion und[^6]
 
 - a. unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei ihren oder seinen Aufgaben,
 - b. führt eine Geschäftskontrolle über die Direktionsgeschäfte,
 - c. unterstützt und begleitet die Verwaltungseinheiten bei ihren Aufgaben und bringt dabei insbesondere die Sicht der Direktion ein,
 - d. ist Ansprechstelle in der Direktion für Rechtsfragen (ausserhalb der Zuständigkeitsbereiche der anderen Verwaltungseinheiten), Direktionscontrolling (ohne Personalbelange) und Direktionslogistik sowie für grundsätzliche Fragen aus dem Zuständigkeitsbereich der Direktion,
-- e. vertritt die Direktion in den Koordinationsorganen der Direktionen gemäss §§ 68 ff. VOG RR sowie in Organen juristischer Personen, Kommissionen und Arbeitsgruppen, soweit die Vertretung nicht von der Direktionsvorsteherin oder vom Direktionsvorsteher wahrgenommen wird oder einer anderen Verwaltungseinheit übertragen wird,
-- f. ist Ansprechstelle in der Direktion für Information und Kommunikation und gewährleistet die Information und Kommunikation innerhalb und ausserhalb der Direktion,
-- g. erfüllt Aufgaben der Direktion, die keiner anderen Verwaltungseinheit zugewiesen sind.
+- e. ist Ansprechstelle in der kantonalen Verwaltung für das interne Kontrollsystem (IKS),
+- f. unterstützt die Verwaltungseinheiten bei Informationssicherheitsfragen, insbesondere in Projekten sowie bei Massnahmen und Vorfällen,
+- g. steuert das Risikomanagement der Direktion und entwickelt es weiter,
+- h. vertritt die Direktion in den Koordinationsorganen der Direktionen gemäss §§ 68 ff. VOG RR sowie in Organen juristischer Personen, Kommissionen und Arbeitsgruppen, soweit die Vertretung nicht von der Direktionsvorsteherin oder vom Direktionsvorsteher wahrgenommen wird oder einer anderen Verwaltungseinheit übertragen wird,
+- i. ist Ansprechstelle in der Direktion für Information und Kommunikation und gewährleistet die Information und Kommunikation innerhalb und ausserhalb der Direktion,
+- j. erfüllt Aufgaben der Direktion, die keiner anderen Verwaltungseinheit zugewiesen sind.
 
 <sup>3</sup> Der Aufgabenbereich Personal ist als Ausnahme gemäss § 62 Abs. 2 VOG RR[^3] dem Personalamt statt dem Generalsekretariat zugewiesen.
 
@@ -144,9 +147,9 @@ Die Leiterin oder der Leiter der Verwaltungseinheit trägt die Verantwortung fü
 - f. die Information und Kommunikation innerhalb der Verwaltungseinheit und nach aussen,
 - g. die nach dem übergeordneten Recht, insbesondere nach der Gesetzgebung über die Information und den Datenschutz, erforderlichen Regelungen für die Verwaltungseinheit.
 
-<sup>2</sup> Das Organisationsreglement des Generalsekretariats enthält auch entsprechende Regelungen für die Mitarbeitenden, die dem Generalsekretariat organisatorisch angegliedert sind.[^6]
+<sup>2</sup> Das Organisationsreglement des Generalsekretariats enthält auch entsprechende Regelungen für die Mitarbeitenden, die dem Generalsekretariat organisatorisch angegliedert sind.[^7]
 
-<sup>3</sup> Das Organisationsreglement des Steueramtes beschränkt sich auf diejenigen Regelungen, die nicht bereits in der Verordnung über die Organisation des kantonalen Steueramtes vom 17. Dezember 2008[^7] enthalten sind.
+<sup>3</sup> Das Organisationsreglement des Steueramtes beschränkt sich auf diejenigen Regelungen, die nicht bereits in der Verordnung über die Organisation des kantonalen Steueramtes vom 17. Dezember 2008[^8] enthalten sind.
 
 <sup>4</sup> Die Leiterin oder der Leiter der Verwaltungseinheit übermittelt das Organisationsreglement und seine Änderungen spätestens vier Wochen vor ihrem Inkrafttreten der Generalsekretärin oder dem Generalsekretär zuhanden der Direktionsvorsteherin oder des Direktionsvorstehers. Diese oder dieser kann jederzeit Änderungen verlangen.
 
@@ -162,7 +165,7 @@ Die Leiterin oder der Leiter der Verwaltungseinheit trägt die Verantwortung fü
 
 <sup>3</sup> Die Verwaltungseinheiten entscheiden erstinstanzlich in eigenem Namen in den Zuständigkeitsbereichen gemäss dem Anhang zu dieser Verordnung und in den anderen von der Rechtsordnung vorgesehenen Fällen.
 
-<sup>4</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher entscheidet jedoch in jedem Fall über:[^8]
+<sup>4</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher entscheidet jedoch in jedem Fall über:[^9]
 
 - a. den Abschluss und die Kündigung von Kapitalmarktgeschäften (ausser für Legate und Stiftungen),
 - b. die Festlegung der Geldhandelslimiten mit möglichen Gegenparteien,
@@ -176,7 +179,7 @@ Die Leiterin oder der Leiter der Verwaltungseinheit trägt die Verantwortung fü
 
 <sup>3</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Entscheidkompetenz für bestimmte Arten von Geschäften einer anderen Verwaltungseinheit, insbesondere dem Steueramt, übertragen. Entsprechende Regelungen werden im Internet veröffentlicht.
 
-###### § 13a[^9] c. Vertretung vor Rechtsmittelinstanzen
+###### § 13a[^10] c. Vertretung vor Rechtsmittelinstanzen
 
 <sup>1</sup> Hat die Direktionsvorsteherin oder der Direktionsvorsteher namens der Direktion entschieden, vertritt sie oder er diese auch vor den Rechtsmittelinstanzen. Sie oder er kann eine Verwaltungseinheit zur Vertretung ermächtigen.
 
@@ -192,7 +195,7 @@ Die Leiterin oder der Leiter der Verwaltungseinheit trägt die Verantwortung fü
 
 - a. neue oder gebundene einmalige Ausgaben bis Fr. 500 000,
 - b. neue oder gebundene wiederkehrende Ausgaben bis jährlich Fr. 100 000,
-- c. gebundene wiederkehrende Ausgaben über jährlich Fr. 100 000, sofern sie zulasten eines der im Anhang 1 der Finanzcontrollingverordnung (FCV) vom 5. März 2008[^10] aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind oder aufgrund einer der im Anhang 2 der FCV aufgeführten Bestimmungen bewilligt werden.
+- c. gebundene wiederkehrende Ausgaben über jährlich Fr. 100 000, sofern sie zulasten eines der im Anhang 1 der Finanzcontrollingverordnung (FCV) vom 5. März 2008[^11] aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind oder aufgrund einer der im Anhang 2 der FCV aufgeführten Bestimmungen bewilligt werden.
 
 <sup>3</sup> Diese Ausgabenkompetenzen gelten sinngemäss auch für:
 
@@ -239,6 +242,12 @@ Die Leiterin oder der Leiter der Verwaltungseinheit trägt die Verantwortung fü
 
 <sup>3</sup> Die Regelung wird im Intranet veröffentlicht.
 
+###### § 17a[^12] Handbücher zur Rechnungslegung und Steuerung
+
+<sup>1</sup> Die Finanzverwaltung erlässt namens der Direktion die Handbücher zur Rechnungslegung und Steuerung.
+
+<sup>2</sup> Im Streitfall entscheidet sie namens der Direktion über deren Auslegung.
+
 # 3. Teil: Zusammenarbeit
 
 ## A. Sitzungen
@@ -258,11 +267,11 @@ Die Leiterin oder der Leiter der Verwaltungseinheit trägt die Verantwortung fü
 
 <sup>1</sup> Zur Wahrnehmung der Führungs- und Aufsichtsfunktion führt die Direktionsvorsteherin oder der Direktionsvorsteher regelmässig Rapporte mit den Leiterinnen und Leitern der einzelnen Verwaltungseinheiten und der oder dem Compliancebeauftragten durch. An den Rapporten nehmen auch die Generalsekretärin oder der Generalsekretär und bei Bedarf weitere Personen teil.[^4]
 
-<sup>2</sup> In den Rapporten werden insbesondere die folgenden Inhalte thematisiert:
+<sup>2</sup> In den Rapporten werden insbesondere die folgenden Inhalte thematisiert:[^6]
 
 - a. Führungs-, Planungs- und Steuerungsaufgaben sowie Auftragserteilung der Direktionsvorsteherin oder des Direktionsvorstehers,
-- b. Projektkoordination und einheitliches Vorgehen bei Querschnittaufgaben in den Bereichen Personal, Finanzen, Ressourcenmanagement, Controlling, Informationsmanagement und Kommunikation,
-- c. Berichterstattung über die Verwaltungseinheit anhand von Führungskennzahlen des Controllings (Budget, Rechnung, Jahresbericht, Zwischenberichte, Personal- und IT-Controlling usw.),
+- b. Projektkoordination und einheitliches Vorgehen bei Querschnittaufgaben in den Bereichen Personal, Finanzen, Ressourcenmanagement, Controlling, IKS, Informationssicherheit, Risikomanagement, Informationsmanagement und Kommunikation,
+- c. Berichterstattung über die Verwaltungseinheit anhand von Führungskennzahlen des Controllings (Budget, Rechnung, Jahresbericht, Zwischenberichte, Personal- und IT-Controlling usw.) sowie über Risiken und Massnahmen der Direktion,
 - d. Orientierung über wichtige Projekte, Entwicklungen, besondere Vorfälle und Personalia aus der Verwaltungseinheit und ihrem Umfeld.
 
 ###### § 20 Chefgespräche
@@ -283,9 +292,11 @@ Für den persönlichen und vertraulichen Austausch führt die Direktionsvorstehe
 
 <sup>2</sup> Die Stellungnahmen werden dem Antrag beigelegt.
 
-###### § 23 Koordination bei Querschnittaufgaben
+###### § 23[^6] Koordination bei Querschnittaufgaben
 
-Die Verantwortlichen der Verwaltungseinheiten für die Querschnittaufgaben Finanzen und Controlling, Personal, Informatik und Kommunikation sorgen für die erforderliche Koordination unter den Verwaltungseinheiten und für die erforderliche Weiterleitung von Informationen in ihrer jeweiligen Verwaltungseinheit.
+<sup>1</sup> Die Verantwortlichen der Verwaltungseinheiten für die Querschnittaufgaben Finanzen und Controlling, Personal, Informatik, IKS, Informationssicherheit, Risikomanagement und Kommunikation sorgen für die erforderliche Koordination unter den Verwaltungseinheiten und für die erforderliche Weiterleitung von Informationen in ihrer jeweiligen Verwaltungseinheit.
+
+<sup>2</sup> Die Verantwortlichen im Generalsekretariat für diese Querschnittaufgaben können den Verwaltungseinheiten und deren Mitarbeitenden zum Zweck der Koordination und des Informationsflusses mit Bezug auf diese Querschnittaufgaben Weisungen erteilen.
 
 ###### § 24 Information über Planungen und Projekte
 
@@ -309,9 +320,11 @@ Die Verantwortlichen der Verwaltungseinheiten für die Querschnittaufgaben Finan
 
 <sup>4</sup> Über Fälle von möglicherweise strafbarem oder anderweitigem grobem Fehlverhalten informieren die Vorgesetzten oder aus zwingenden Gründen die Mitarbeitenden selber unverzüglich die Direktionsvorsteherin oder den Direktionsvorsteher.
 
-###### § 26 Gegenseitigkeitsprinzip
+###### § 26[^6] Gegenseitigkeitsprinzip
 
-Führungskräfte und Mitarbeitende kommunizieren aktiv und holen sich die für ihre Aufgabenerfüllung notwendigen Informationen.
+<sup>1</sup> Die Mitarbeitenden kommunizieren aktiv und holen sich die für ihre Aufgabenerfüllung notwendigen Informationen.
+
+<sup>2</sup> Sie legen anderen Mitarbeitenden auf Verlangen alle Informationen offen, die diese zur Erfüllung ihrer Aufgaben benötigen. Im Streitfall entscheidet die oder der nächsthöhere gemeinsame Vorgesetzte. Vorbehalten bleiben Geheimhaltungspflichten des übergeordneten Rechts.
 
 ###### § 27 Vier-Augen-Prinzip
 
@@ -329,7 +342,7 @@ Wichtige Entscheidungen, insbesondere solche mit wesentlichen rechtlichen oder f
 
 <sup>1</sup> Die Verwaltungseinheiten äussern sich zu Geschäften und Vorkommnissen aus ihrem Zuständigkeitsbereich gemäss dem Anhang zu dieser Verordnung, soweit diese Verordnung nichts anderes vorsieht.
 
-<sup>2</sup> Die Generalsekretärin oder der Generalsekretär bezeichnet eine Kommunikationsbeauftragte oder einen Kommunikationsbeauftragten. Diese oder dieser kann zur Sicherstellung einer kohärenten Kommunikation Weisungen erteilen.[^4]
+<sup>2</sup> Die Generalsekretärin oder der Generalsekretär bezeichnet eine Kommunikationsbeauftragte oder einen Kommunikationsbeauftragten.[^6]
 
 ###### § 30 Geschäfte von besonderer Tragweite
 
@@ -341,7 +354,7 @@ Wichtige Entscheidungen, insbesondere solche mit wesentlichen rechtlichen oder f
 - b. Geschäfte, die eine politische Komponente beinhalten,
 - c. Geschäfte, die nicht eingeschätzt werden können (insbesondere hinsichtlich ihrer politischen oder fachlichen Bedeutung),
 - d. Interviews und grössere Publikationen,
-- e. [^11] Personalgeschäfte,
+- e. [^13] Personalgeschäfte,
 - f. Krisensituationen.
 
 ###### § 31 Medienanfragen und Öffentlichkeitsarbeiten
@@ -362,7 +375,7 @@ Die Kommunikation mit dem Kantonsrat, politischen Parteien, Interessenverbänden
 
 ###### § 34 Gesuche um Informationszugang
 
-<sup>1</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss dem Gesetz über die Information und den Datenschutz (IDG) vom 12. Februar 2007[^12] in ihrem Zuständigkeitsbereich gemäss dem Anhang zu dieser Verordnung.
+<sup>1</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss dem Gesetz über die Information und den Datenschutz (IDG) vom 12. Februar 2007[^14] in ihrem Zuständigkeitsbereich gemäss dem Anhang zu dieser Verordnung.
 
 <sup>2</sup> Betrifft ein Gesuch Belange der gesamten Direktion oder die Zuständigkeitsbereiche mehrerer Verwaltungseinheiten, wird es vom Generalsekretariat behandelt.
 
@@ -393,25 +406,27 @@ Die Leiterinnen und Leiter der Verwaltungseinheiten übermitteln der Generalsekr
 | Zuständigkeitsbereiche der Direktion gemäss Anhang 1 VOG RR |  |  |
 | 1. | Finanz- und Rechnungswesen | Finanzverwaltung (direktionsübergreifend und direktionsintern) |
 | Finanzcontrolling | Finanzverwaltung (direktionsübergreifend) Generalsekretariat (direktionsintern) |  |
-| 2.<sup>[^13]</sup> | Vermögensverwaltung und Tresorerie | Finanzverwaltung |
+| 2.<sup>[^15]</sup> | Vermögensverwaltung und Tresorerie | Finanzverwaltung |
 | 3. | Steuerwesen und Steuerverwaltung | Steueramt |
 | 4. | Finanzpolitik einschliesslich Finanz- und Lastenausgleich mit Bund und Kantonen | Finanzverwaltung |
 | 5. | Versicherungswesen und Staatshaftung | Generalsekretariat |
-| 6.<sup>[^9]</sup> | Erbschaften und Zuwendungen Dritter | Generalsekretariat |
-| 7.<sup>[^14]</sup> | Salzregal | Generalsekretariat |
-| 8.<sup>[^15]</sup> | Notariatswesen | Generalsekretariat |
+| 6.<sup>[^10]</sup> | Erbschaften und Zuwendungen Dritter | Generalsekretariat |
+| 7.<sup>[^16]</sup> | Salzregal | Generalsekretariat |
+| 8.<sup>[^17]</sup> | Notariatswesen | Generalsekretariat |
 | 9.<sup>[^4]</sup> | Gemeinnütziger Fonds | Generalsekretariat |
 | 10. | Zentrales Personalwesen | Personalamt |
 | 11. | Personalvorsorge | Personalamt |
 | 12. | Zentrale Beschaffung von Drucksachen und Material | Kantonale Drucksachen- und Materialzentrale |
-| 13.<sup>[^13]</sup> | Querschnittdienstleistungen in den Bereichen: – Personalwesen und Personalentwicklung | Personalamt |
+| 13.<sup>[^15]</sup> | Querschnittdienstleistungen in den Bereichen: – Personalwesen und Personalentwicklung | Personalamt |
 | – Rechnungswesen | Finanzverwaltung |  |
 | – Informatik | Amt für Informatik |  |
 
-| Bereich | Zuständigkeit |
-|---|---|
-| Weitere Zuständigkeitsbereiche der Direktion<sup>[^4]</sup> |  |
+Bereich Zuständigkeit
+
+# Weitere Zuständigkeitsbereiche der Direktion[^4]
+
 | Rekurse und Aufsichtsbeschwerden | Generalsekretariat (oder andere Verwaltungseinheit gemäss besonderer Regelung der Direktionsvorsteherin oder des Direktionsvorstehers) |
+|---|---|
 | Übernahme von Aktiven aus eingestellten Konkursen | Generalsekretariat |
 | Erlass von Darlehen und Löschung von Pfandrechten | Generalsekretariat |
 | Kommunikation | Generalsekretariat |
@@ -422,13 +437,15 @@ Die Leiterinnen und Leiter der Verwaltungseinheiten übermitteln der Generalsekr
 [^3]: LS 172.11.
 [^4]: Fassung gemäss Vfg. vom 26. November 2021 (OS 77, 59; ABl 2021-12-03). In Kraft seit 1. März 2022.
 [^5]: Aufgehoben durch Vfg. vom 26. November 2021 (OS 77, 59; ABl 2021-12-03). In Kraft seit 1. März 2022.
-[^6]: Eingefügt durch Vfg. vom 26. November 2021 (OS 77, 59; ABl 2021-12-03). In Kraft seit 1. März 2022.
-[^7]: LS 631.51.
-[^8]: Eingefügt durch Vfg. vom 27. November 2025 (OS 81, 39; ABl 2025-12-05). In Kraft seit 1. März 2026.
-[^9]: Eingefügt durch Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
-[^10]: LS 611.2.
-[^11]: Eingefügt durch Vfg. vom 18. August 2017 (OS 72, 448; ABl 2017-08-25). In Kraft seit 1. Januar 2018.
-[^12]: LS 170.4.
-[^13]: Fassung gemäss Vfg. vom 18. August 2017 (OS 72, 448; ABl 2017-08-25). In Kraft seit 1. Januar 2018.
-[^14]: Fassung gemäss Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
-[^15]: Fassung gemäss Vfg. vom 24. Februar 2025 (OS 80, 54; ABl 2025-02-28). In Kraft seit 1. April 2025.
+[^6]: Fassung gemäss Vfg. vom 14. April 2026 (OS 81, 259; ABl 2026-04-24). In Kraft seit 1. Juli 2026.
+[^7]: Eingefügt durch Vfg. vom 26. November 2021 (OS 77, 59; ABl 2021-12-03). In Kraft seit 1. März 2022.
+[^8]: LS 631.51.
+[^9]: Eingefügt durch Vfg. vom 27. November 2025 (OS 81, 39; ABl 2025-12-05). In Kraft seit 1. März 2026.
+[^10]: Eingefügt durch Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
+[^11]: LS 611.2.
+[^12]: Eingefügt durch Vfg. vom 3. März 2026 (OS 81, 127; ABl 2026-03-13). In Kraft seit 1. Juni 2026.
+[^13]: Eingefügt durch Vfg. vom 18. August 2017 (OS 72, 448; ABl 2017-08-25). In Kraft seit 1. Januar 2018.
+[^14]: LS 170.4.
+[^15]: Fassung gemäss Vfg. vom 18. August 2017 (OS 72, 448; ABl 2017-08-25). In Kraft seit 1. Januar 2018.
+[^16]: Fassung gemäss Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
+[^17]: Fassung gemäss Vfg. vom 24. Februar 2025 (OS 80, 54; ABl 2025-02-28). In Kraft seit 1. April 2025.
