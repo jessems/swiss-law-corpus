@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.11"
 title: "Ausführungsreglement zum Gesetz über den Finanzhaushalt des Staates"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257153/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/261176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4936"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 610.11
 Ausführungsreglement zum Gesetz über den Finanzhaushalt
 des Staates (FHR)
-vom 12.03.1996 (Fassung in Kraft getreten am 01.01.2026)
+vom 12.03.1996 (Fassung in Kraft getreten am 01.07.2026)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 25. November 1994 über den Finanzhaushalt des
@@ -25,7 +25,7 @@ beschliesst:
 Allgemeine Bestimmungen
 
 Art. 1
-Geltungsbereich (Art. 2 Abs. 1 und 2 FHG)
+Geltungsbereich (Art. 2 Abs. 1 und 2 FHG 1))
 1
 Die Gesetzgebung über den Finanzhaushalt des Staates gilt für die Haushaltsführung sämtlicher Organe des Staates einschliesslich der Anstalten mit
 eigener Rechtspersönlichkeit, der Organe der richterlichen Gewalt und der
@@ -46,6 +46,10 @@ e) die Anstalten von Bellechasse.
 Das Sekretariat des Grossen Rates und die Staatskanzlei üben in finanzieller
 Hinsicht die Befugnisse einer Direktion aus.
 
+1)
+
+SGF 610.1
+
 1
 
 610.11
@@ -53,13 +57,15 @@ Hinsicht die Befugnisse einer Direktion aus.
 Finanzhaushalt des Staates – R
 
 Art. 2
-Teilweise Geltung (Art. 2 Abs. 3 FHG)
+Teilweise Geltung (Art. 2 Abs. 3 FHG 2))
 1
 Die Behörde, die über die Erteilung einer Finanzhilfe entscheidet, kann die
 Gewährung an den Empfänger davon abhängig machen, dass dieser die im
-Finanzhaushaltsgesetz aufgeführten Grundsätze für die Haushalts- und Rechnungsführung und die Vorschriften im Bereich der Rechnungskontrolle einhält.
+Finanzhaushaltsgesetz 3) aufgeführten Grundsätze für die Haushalts- und
+Rechnungsführung und die Vorschriften im Bereich der Rechnungskontrolle
+einhält.
 Art. 2a
-Staatsschatzverwalter (Art. 46 Abs. 2 FHG)
+Staatsschatzverwalter (Art. 46 Abs. 2 FHG 4))
 1
 Der Vorsteher der Finanzverwaltung führt den Titel Staatsschatzverwalter.
 2
@@ -67,7 +73,7 @@ Der Vorsteher der Finanzverwaltung führt den Titel Staatsschatzverwalter.
 Grundsätze der Finanzpolitik und der Haushaltsführung
 
 Art. 3
-Finanzpolitik (Art. 3 FHG)
+Finanzpolitik (Art. 3 FHG 5))
 1
 Der Selbstfinanzierungsgrad gilt als ausreichend, wenn der Ertragsüberschuss der Erfolgsrechnung, vor den Abschreibungen auf dem Verwaltungsvermögen und vor Einlagen in oder Entnahmen aus Fonds, Spezialfinanzierungen und Eigenkapital, mindestens 80 % der Nettoinvestitionsausgaben
 deckt.
@@ -75,7 +81,7 @@ deckt.
 Der finanzielle Aufwand des Staates für den Schuldendienst (Passivzinsen)
 darf grundsätzlich nicht mehr als 10 % der Kantonssteuern ausmachen.
 Art. 4
-Gesetzmässigkeit (Art. 4 FHG)
+Gesetzmässigkeit (Art. 4 FHG 6))
 1
 Die Direktionen, Anstalten und Dienststellen prüfen für jede Ausgabe, ob
 eine ausreichende gesetzliche Grundlage besteht.
@@ -88,6 +94,17 @@ c) von Gesetzen, Parlamentsverordnungen oder Dekreten;
 d) von Verordnungen oder Beschlüssen des Staatsrates, sofern diese in Zusammenhang stehen mit den für die Verwaltungstätigkeit erforderlichen
 personellen und räumlichen Mitteln und Materialien. Diese Erlasse bilden keine ausreichende gesetzliche Grundlage für das Eingehen von
 Ausgabenverpflichtungen für einen Neubau.
+2)
+3)
+4)
+5)
+6)
+
+SGF 610.1
+SGF 610.1
+SGF 610.1
+SGF 610.1
+SGF 610.1
 
 2
 
@@ -96,7 +113,7 @@ Ausgabenverpflichtungen für einen Neubau.
 Finanzhaushalt des Staates – R
 
 Art. 5
-Beurteilung der finanziellen Folgen (Art. 8 FHG)
+Beurteilung der finanziellen Folgen (Art. 8 FHG 7))
 1
 Zur Beurteilung der finanziellen Folgen von Gesetzesentwürfen müssen die
 wiederkehrenden Ausgaben (insbesondere für Personal, Mieten, laufende
@@ -105,13 +122,15 @@ Ausgaben) für die ersten fünf Jahre des Gesetzesvollzugs abgeschätzt werden.
 Dieselbe Vorschrift gilt auch für die Dekrete und Beschlüsse, sofern ihre
 Geltungsdauer 5 Jahre oder länger ist.
 3
-3.1
 
 Rechnungswesen
+
+3.1
+
 Allgemeine Bestimmungen
 
 Art. 6
-Grundsätze (Art. 11 Abs. 2 FHG)
+Grundsätze (Art. 11 Abs. 2 FHG 8))
 1
 Das Rechnungswesen ist auf den folgenden allgemeinen Grundsätzen aufgebaut:
 a) Jährlichkeit: Der Voranschlag und die Rechnung werden für ein Kalenderjahr erstellt.
@@ -132,6 +151,11 @@ i)
 Bruttoverbuchung: Die Einnahmen und Ausgaben sind nach ihrem
 Bruttogesamtbetrag im Voranschlag und in der Rechnung aufzuführen.
 Verrechnungen zwischen Ausgaben und Einnahmen sind unzulässig.
+7)
+8)
+
+SGF 610.1
+SGF 610.1
 
 3
 
@@ -167,18 +191,22 @@ Belege
 Jedem Buchungsvorgang muss ein Beleg mit dem Kontrollvisum oder einer
 elektronischen Validierung der zuständigen Person zugrunde liegen.
 Art. 7a
-Anhang zur Staatsrechnung (Art. 12 Bst. e FHG)
+Anhang zur Staatsrechnung (Art. 12 Bst. e FHG 9))
 1
 Der Anhang zur Staatsrechnung enthält insbesondere:
 a) eine Beschreibung des auf die Rechnungslegung anzuwendenden Regelwerks und Informationen über die Abweichungen vom harmonisierten Rechnungslegungsmodell (HRM2);
 b) die Statistiken nach Sachgruppen und nach funktionaler Gliederung sowie eine Reihe statistischer Referenzkennzahlen;
-c) die Liste der vom Grossen Rat genehmigten Nachtragskredite;
+9)
+
+SGF 610.1
+
 4
 
 610.11
 
 Finanzhaushalt des Staates – R
 
+c)
 d)
 e)
 f)
@@ -188,6 +216,7 @@ i)
 j)
 k)
 
+die Liste der vom Grossen Rat genehmigten Nachtragskredite;
 den Eigenkapitalnachweis;
 den Anlagenspiegel;
 die Aufstellung der laufenden Investitionen;
@@ -200,7 +229,7 @@ die Liste der hauptsächlichen nicht bilanzierten Verpflichtungen sowie
 Zusatzinformationen zu den darin aufgeführten Rechtsträgern.
 
 Art. 7b
-Neubewertung des Finanzvermögens (Art. 18 Abs. 7 FHG)
+Neubewertung des Finanzvermögens (Art. 18 Abs. 7 FHG 10))
 1
 Die Vermögenswerte im Finanzvermögen werden mindestens alle drei Jahre
 neu bewertet. Sie können auf- oder abgewertet werden.
@@ -213,32 +242,40 @@ Die Neubewertung erfolgt grundsätzlich zum Verkehrswert am Bilanzstichtag.
 Staatsrechnung
 
 Art. 8
-Investitionen (Art. 21 FHG) – Begriff
+Investitionen (Art. 21 FHG 11)) – Begriff
 1
 Die Investition ist eine Ausgabe, die den Wert des Verwaltungsvermögens
 erhöht. Sie ermöglicht eine neue oder erhöhte Nutzung eines Vermögenswerts über mehrere Jahre.
 Art. 9
-Investitionen (Art. 21 FHG) – Grenze
+Investitionen (Art. 21 FHG 12)) – Grenze
 1
 Nur Investitionen in einem Betrag von über 250'000 Franken je Objekt werden der Investitionsrechnung belastet. Investitionen in einem geringeren Betrag werden der Erfolgsrechnung belastet.
-Art. 9a
 
-Ausserordentliche Finanzvorfälle (Art. 19 Abs. 3 Bst. c und 20
-Abs. 3 Bst. c FHG)
-1
-Als ausserordentlich gelten nicht budgetierte Aufwendungen und Erträge
-sowie Ausgaben und Einnahmen im Betrag von mindestens 1 Million Franken.
-2
-Dieser Betrag kann von der Finanzverwaltung periodisch an die Teuerung
-angepasst werden.
+SGF 610.1
+SGF 610.1
+12)
+SGF 610.1
+10)
+11)
+
 5
 
 610.11
 
 Finanzhaushalt des Staates – R
 
+Art. 9a
+
+Ausserordentliche Finanzvorfälle (Art. 19 Abs. 3 Bst. c und 20
+Abs. 3 Bst. c FHG 13))
+1
+Als ausserordentlich gelten nicht budgetierte Aufwendungen und Erträge
+sowie Ausgaben und Einnahmen im Betrag von mindestens 1 Million Franken.
+2
+Dieser Betrag kann von der Finanzverwaltung periodisch an die Teuerung
+angepasst werden.
 Art. 10
-Interne Verrechnungen (Art. 26 FHG)
+Interne Verrechnungen (Art. 26 FHG 14))
 1
 Zweck der internen Verrechnungen ist eine bessere Vergleichsmöglichkeit
 der Kosten und eine genauere Rechnungstellung an Dritte.
@@ -255,7 +292,7 @@ die Anstalten und Dienststellen eine Kostenrechnung führen.
 2
 Vor der Einführung der Kostenrechnung muss die Finanzverwaltung informiert werden.
 Art. 12
-Abschreibungen (Art. 27 FHG)
+Abschreibungen (Art. 27 FHG 15))
 1
 Das Verwaltungsvermögen wird in der Regel auf dem Restbuchwert am Ende des laufenden Jahres abgeschrieben.
 2
@@ -300,6 +337,22 @@ EDV-Anlagen
 
 4
 
+SGF 610.1
+SGF 610.1
+15)
+SGF 610.1
+13)
+14)
+
+6
+
+610.11
+
+Finanzhaushalt des Staates – R
+Art der Vermögensgüter
+
+Satz (%) Dauer (Jahre)
+
 Immaterielle Anlagen, worunter Patente, Lizenzrechte und Software
 
 40
@@ -319,22 +372,14 @@ Nicht überbaute Grundstücke, Alpen, Forsten, Reben
 keine Abschreibung
 
 Art. 13
-Rückstellungen (Art. 28 FHG)
+Rückstellungen (Art. 28 FHG 16))
 1
 Rückstellungen können namentlich für eine Ausgabe vorgenommen werden, die sich aus einer bestehenden Verpflichtung von mehr als 100'000 Franken ergibt, die jedoch noch nicht in allen Einzelheiten festgelegt ist.
-
-6
-
-610.11
-
-Finanzhaushalt des Staates – R
-
+2
 Rückstellungen mit Reservefunktion können vom Staatsrat in Ausnahmefällen genehmigt werden. Diese Rückstellungen müssen in der Staatsrechnung
 ausdrücklich ausgewiesen werden und dürfen nur für den Zweck verwendet
 werden, der bei ihrer Bildung festgelegt wurde.
-2
-
-Art. 13a Vorfinanzierungen (Art. 28a FHG)
+Art. 13a Vorfinanzierungen (Art. 28a FHG 17))
 1
 Die Vorfinanzierung kann für eine Investition oder einen Investitionsbeitrag
 gebildet werden.
@@ -352,13 +397,26 @@ keine Ausgabenverpflichtung eingegangen wurde.
 Verpflichtungskredit
 
 Art. 14
-Berechnungsgrundlage (Art. 30 FHG)
+Berechnungsgrundlage (Art. 30 FHG 18))
 1
 Für die Feststellung, ob ein Verpflichtungskredit einzuholen ist, ist die
 Summe der vom Grossen Rat genehmigten Aufwände der letzten Erfolgsrechnung (Gesamtergebnis) und Ausgaben der letzten Investitionsrechnung
 massgebend.
+SGF 610.1
+SGF 610.1
+18)
+SGF 610.1
+16)
+17)
+
+7
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Art. 15
-Zusatzkredit (Art. 33 FHG)
+Zusatzkredit (Art. 33 FHG 19))
 1
 Ein Zusatzkredit ist nur für die Netto-Mehrausgabe, das heisst für die Mehrausgabe nach Abzug der Beteiligungen, einzuholen.
 Art. 16
@@ -370,13 +428,6 @@ Enthält der Verpflichtungskredit keine Indexierungsklausel, so ist für den
 teuerungsbedingten Mehrpreis ein Zusatzkredit einzuholen.
 3
 Bei einem Preisrückgang sind die Ausgaben entsprechend zu vermindern.
-
-7
-
-610.11
-
-Finanzhaushalt des Staates – R
-
 Art. 17
 Verfügbarer Saldo
 1
@@ -394,7 +445,7 @@ Voranschlagskredit, Voranschlag und Staatsrechnung
 Art. 18
 
 Nachtragskredit (Art. 35, 45 Abs. 2 Bst. d und 46 Abs. 1 Bst. d
-FHG)
+FHG 20))
 1
 Ein Nachtragskredit ist nur für die Netto-Mehrausgabe einzuholen. Das
 Kreditbegehren ist ordnungsgemäss zu begründen.
@@ -407,11 +458,25 @@ Direktion, und erst in zweiter Linie zu Lasten einer anderen Direktion.
 2bis
 Die Kreditüberschreitungen bei gebundenen Ausgaben, die eine Kontenplanrubrik nach Anhang 1 betreffen, können auch durch höhere Einnahmen
 als im Voranschlag eingestellt kompensiert werden.
-3
+
+19)
+20)
+
+SGF 610.1
+SGF 610.1
+
+8
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Jede Direktion stellt der Finanzverwaltung ihre Beschlussentwürfe über
 Nachtragskreditbegehren mindestens zehn Tage, bevor sie in die Traktandenliste der Staatsratssitzung aufgenommen werden, zu.
+3
+
 Art. 19
-Kreditübertragung (Art. 37 FHG)
+Kreditübertragung (Art. 37 FHG 21))
 1
 Ein Kredit kann nur unter folgenden Bedingungen übertragen werden:
 a) Der Kredit entspricht einer im Voranschlag vorgesehenen Investitions-,
@@ -423,19 +488,11 @@ d) Die Arbeiten stehen unmittelbar vor ihrem Abschluss.
 2
 Als bedeutende Ausgabe gilt jede Investitions-, Unterhalts-, Umbau- oder
 projektbezogene Ausgabe von über 100'000 Franken.
-
-8
-
-610.11
-
-Finanzhaushalt des Staates – R
-
+3
 Ausnahmsweise können mit vorgängiger Zustimmung der Finanzverwaltung besondere laufende Ausgaben Ende Jahr übertragen werden. Bei Meinungsverschiedenheit entscheidet der Staatsrat.
 4
 Kreditübertragungen sind vor Ablauf des Kalenderjahres mit ordentlicher
 Begründung bei der Finanzverwaltung zu beantragen.
-3
-
 Art. 20
 Kreditabtretung
 1
@@ -447,15 +504,29 @@ b) Sie beträgt weniger als 25'000 Franken.
 c) Sie bleibt im Rahmen des Voranschlages der Kontengruppe, und
 d) sie wurde vorgängig schriftlich beantragt.
 Art. 21
-Voranschlag – Nachweis (Art. 39 und 40 Abs. 2 FHG)
+Voranschlag – Nachweis (Art. 39 und 40 Abs. 2 FHG 22))
 1
 Jede Ausgabe und jede Einnahme ist zu begründen.
-2
+
+21)
+22)
+
+SGF 610.1
+SGF 610.1
+
+9
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Die Nachweise für den Voranschlag müssen Aufschluss über die Gründe für
 die Abweichung zwischen dem Voranschlag des Berichtsjahres und dem
 Voranschlag des Vorjahres geben.
+2
+
 Art. 22
-Voranschlag – Unerlässliche Ausgaben (Art. 40 Abs. 3 FHG)
+Voranschlag – Unerlässliche Ausgaben (Art. 40 Abs. 3 FHG 23))
 1
 Als für die Verwaltungstätigkeit unerlässliche Ausgaben gelten:
 a) die Personalkosten;
@@ -465,16 +536,11 @@ c) die Passivzinsen.
 2
 Diese Beträge dürfen nicht höher sein als die des letzten vom Grossen Rat
 genehmigten Voranschlages.
-Art. 22a Eckdaten der konjunkturellen Lage (Art. 40b Abs. 4 FHG)
+Art. 22a Eckdaten der konjunkturellen Lage (Art. 40b Abs. 4 FHG 24))
 1
 Bei der Festlegung seiner Budgetziele berücksichtigt der Staatsrat die Entwicklung der konjunkturellen Lage, die Arbeitsmarktentwicklung sowie die
 Entwicklung der Steuereinnahmen und stützt sich dabei auf die jüngsten verfügbaren Daten.
-9
-
-610.11
-
-Finanzhaushalt des Staates – R
-
+2
 Er beurteilt die konjunkturelle Lage und die Konjunkturprognosen, wobei er
 sich auf die Entwicklung des kantonalen und nationalen Bruttoinlandprodukts
 stützt.
@@ -484,35 +550,22 @@ Arbeitslosenquote und die Zahl der im Kanton registrierten Stellensuchenden.
 4
 Er berücksichtigt auch die Schätzung der Steuereinnahmen der Kantonalen
 Steuerverwaltung sowie die Lohnstatistik der kantonalen AHV-Ausgleichskasse.
-2
-
 Art. 22b
 
 Abweichung von der Regel des ausgeglichenen Haushalts (Art.
-40b Abs. 4 FHG)
+40b Abs. 4 FHG 25))
 1
 Von der Regel des ausgeglichenen Haushalts kann abgewichen werden,
 wenn mindestens eine der folgenden Bedingungen erfüllt ist:
 a) Die Veränderungsrate des kantonalen Bruttoinlandprodukts im Vergleich zum vorhergehenden Quartal ist während zwei aufeinander folgenden Quartalen negativ.
-b) Die kantonale Arbeitslosenquote beträgt mehr als 5 % und die Quote
-der im Kanton gemeldeten Stellensuchenden mehr als 7 %.
-c) Die jährliche Veränderung der Steuereinnahmen und der Löhne ist negativ.
-Art. 22c
 
-Ausserordentliche Finanzbedürfnisse (Art. 40c Abs. 2 Bst. a
-FHG)
-1
-Als ausserordentlich können die Finanzbedürfnisse gelten, die durch Ereignisse oder Situationen verursacht werden, die gleichzeitig die folgenden Bedingungen erfüllen:
-a) Sie sind einmalig oder zumindest äusserst selten.
-b) Sie entziehen sich der Kontrolle der Kantonsbehörden.
-c) Es konnten keine Vorfinanzierungen oder Rückstellungen gebildet werden.
-d) Sie sind für den Kanton und seine Bevölkerung von grösserer Bedeutung.
-Art. 22d Ausserordentliche Einnahmen (Art. 40d Abs. 3 FHG)
-1
-Als ausserordentlich gelten die nicht budgetierten Einnahmen, die mehr als
-1 % der Gesamteinnahmen vor internen Verrechnungen ausmachen und aus
-folgenden Quellen stammen:
-a) aus dem Verkauf von Finanzbeteiligungen;
+SGF 610.1
+SGF 610.1
+25)
+SGF 610.1
+23)
+24)
+
 10
 
 610.11
@@ -521,21 +574,53 @@ Finanzhaushalt des Staates – R
 
 b)
 c)
-d)
 
-aus der Veräusserung von Bestandteilen des Finanzvermögens;
-aus Schenkungen und Vermächtnissen;
-aus anderen ausserordentlichen und einmaligen Einnahmen.
+Die kantonale Arbeitslosenquote beträgt mehr als 5 % und die Quote
+der im Kanton gemeldeten Stellensuchenden mehr als 7 %.
+Die jährliche Veränderung der Steuereinnahmen und der Löhne ist negativ.
 
+Art. 22c
+
+Ausserordentliche Finanzbedürfnisse (Art. 40c Abs. 2 Bst. a
+FHG 26))
+1
+Als ausserordentlich können die Finanzbedürfnisse gelten, die durch Ereignisse oder Situationen verursacht werden, die gleichzeitig die folgenden Bedingungen erfüllen:
+a) Sie sind einmalig oder zumindest äusserst selten.
+b) Sie entziehen sich der Kontrolle der Kantonsbehörden.
+c) Es konnten keine Vorfinanzierungen oder Rückstellungen gebildet werden.
+d) Sie sind für den Kanton und seine Bevölkerung von grösserer Bedeutung.
+Art. 22d Ausserordentliche Einnahmen (Art. 40d Abs. 3 FHG 27))
+1
+Als ausserordentlich gelten die nicht budgetierten Einnahmen, die mehr als
+1 % der Gesamteinnahmen vor internen Verrechnungen ausmachen und aus
+folgenden Quellen stammen:
+a) aus dem Verkauf von Finanzbeteiligungen;
+b) aus der Veräusserung von Bestandteilen des Finanzvermögens;
+c) aus Schenkungen und Vermächtnissen;
+d) aus anderen ausserordentlichen und einmaligen Einnahmen.
 Art. 23
 
 Berechnungsgrundlage für den Steuerzuschlag (Art. 41 Abs. 6
-FHG)
+FHG 28))
 1
 Die Steuerzuschläge können die Einkommens- und Vermögenssteuern der
 natürlichen Personen, die Gewinn- und Kapitalsteuern der juristischen Personen, die Minimalsteuer sowie die Kapitalgewinnsteuern betreffen.
+
+SGF 610.1
+SGF 610.1
+28)
+SGF 610.1
+26)
+27)
+
+11
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Art. 24
-Staatsrechnung (Art. 42 Abs. 4 FHG)
+Staatsrechnung (Art. 42 Abs. 4 FHG 29))
 1
 Die Ausgaben und Einnahmen des laufenden Jahres können bis zu der in
 den Richtlinien der Finanzverwaltung festgesetzten Frist in der Rechnung des
@@ -559,13 +644,6 @@ ein Nachtragskredit beantragt werden.
 2
 Die finanzielle Deckung des Nachtragskredits wird von derjenigen Direktion sichergestellt, der die Verwaltungseinheit angehört, und nur subsidiär von
 einer anderen Direktion.
-
-11
-
-610.11
-
-Finanzhaushalt des Staates – R
-
 Art. 24c Kreditübertragung
 1
 Wenn die für ein und dieselbe Leistungsgruppe vorgesehenen Kredite bis
@@ -577,13 +655,25 @@ bewilligten Grenzen, und der Einheit wurde kein Nachtragskredit
 gewährt.
 b) Die Übertragung erfolgt für eine Aufwendung, die direkt mit der Ausführung des ursprünglichen Ziels zu tun hat, sei das in Form von Anschaffungen und/oder Realisierungen von Projekten.
 c) Die Aufwendung ist höher als 5000 Franken.
-2
+
+29)
+
+SGF 610.1
+
+12
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Ausserdem gelten die folgenden Regeln:
 a) Die betroffenen Direktionen unterbreiten die Bildung und die Auflösung der Rückstellungen vorgängig der Finanzverwaltung. Bei Uneinigkeit entscheidet der Staatsrat.
 b) Bildung und Auflösung der Rückstellungen werden in der Finanzbuchhaltung verbucht.
 c) Rückstellungen, die nicht für die Realisierung des vorgesehenen Ziels
 verwendet wurden, werden spätestens drei Jahre nach ihrer Bildung
 aufgelöst.
+2
+
 Art. 24d Kreditabtretung
 1
 Innerhalb ein und derselben Leistungsgruppe ist die Abtretung von finanziellen Mitteln unter folgenden Voraussetzungen gestattet:
@@ -595,13 +685,6 @@ c) Die Finanzverwaltung wurde informiert.
 Die Direktionen können ihre Befugnis nach Absatz 1 Bst. b an die ihnen unterstellten Verwaltungseinheiten mit leistungsorientierter Führung übertragen.
 3
 Eine Kreditabtretung zwischen Leistungsgruppen ist nicht gestattet.
-
-12
-
-610.11
-
-Finanzhaushalt des Staates – R
-
 Art. 24e Kalkulatorische Abschreibungen
 1
 Die Verwaltungseinheiten mit leistungsorientierter Führung können kalkulatorische Abschreibungen auf der Beschaffung von Gütern vornehmen, deren Kosten sich zwischen 20'000 und 250'000 Franken bewegen und die eine
@@ -614,15 +697,25 @@ Die Finanzverwaltung kann kalkulatorische Abschreibungen auf gewissen
 umfangreichen und nachhaltigen Dienstleistungen bewilligen.
 5b
 
-Infrastrukturfonds (Art. 42abis FHG)
+Infrastrukturfonds (Art. 42abis FHG 30))
 
 Art. 24f Höchstdotierung des Infrastrukturfonds
 1
 Der Infrastrukturfonds kann mit höchstens 250 Millionen Franken dotiert
 werden.
+30)
+
+SGF 610.1
+
+13
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Art. 24g Verwendung des Infrastrukturfonds
 1
-Die Mittel aus dem Infrastrukturfonds dienen der Finanzierung von Vorhaben in den Bereichen Mobilität und Bildung.
+Die Mittel aus dem Infrastrukturfonds dienen der Finanzierung von Vorhaben in den Bereichen Mobilität, Bildung und Klima.
 2
 Ausnahmsweise können sie für strategische Vorhaben in anderen Bereichen
 verwendet werden.
@@ -634,9 +727,11 @@ Franken betragen.
 Der Staatsrat überprüft die Zuweisung der Mittel aus dem Infrastrukturfonds
 im Rahmen des Legislaturfinanzplans. Er nimmt gegebenenfalls die notwendigen Anpassungen vor und informiert die Finanz- und Geschäftsprüfungskommission darüber.
 6
-6.1
 
 Finanzkompetenzen (siehe Anhang 2)
+
+6.1
+
 Eingehen von Ausgabenverpflichtungen
 
 Art. 25
@@ -646,12 +741,6 @@ Eine Ausgabenverpflichtung ist der Entscheid in schriftlicher oder elektronische
 verpflichtet.
 2
 Die Verpflichtung kann nur im Rahmen der Voranschlags- oder Verpflichtungskredite eingegangen werden.
-13
-
-610.11
-
-Finanzhaushalt des Staates – R
-
 Art. 26
 Berechnungskriterien
 1
@@ -661,18 +750,28 @@ Gesamtbetrag der Ausgabe für ein Einzelobjekt.
 Die Stückelung der Kosten eines Einzelobjekts in der Absicht, im Rahmen
 der Befugnisse zu bleiben, ist nicht gestattet.
 Art. 27
-Zuständigkeit – Im Allgemeinen (Art. 44 Abs. 2 Bst. i FHG)
+Zuständigkeit – Im Allgemeinen (Art. 44 Abs. 2 Bst. i FHG 31))
 1
 Der Staatsrat geht alle Ausgabenverpflichtungen ein, für die nicht ausdrücklich eine andere Behörde zuständig ist.
 2
 Die reglementarischen Bestimmungen über das Verfahren der Arbeitsvergebung und der Auftragserteilung bleiben vorbehalten.
+
+31)
+
+SGF 610.1
+
+14
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Art. 28
 
 Zuständigkeit – Laufende Ausgaben (Art. 44 Abs. 3 und Art. 45
-Abs. 3 FHG)
+Abs. 3 FHG 32))
 1
-Die Direktion sind dafür zuständig, die neuen laufenden Ausgaben nach Artikel 23 FHG oder die Ausgaben, die zur Kontenklasse 31 «Sach- und übriger
-Betriebsaufwand» des Kontenplans gehören, in einem Betrag von über
+Die Direktion sind dafür zuständig, die neuen laufenden Ausgaben nach Artikel 23 FHG 33) oder die Ausgaben, die zur Kontenklasse 31 «Sach- und übriger Betriebsaufwand» des Kontenplans gehören, in einem Betrag von über
 50'000 Franken zu tätigen.
 2
 Die Dienststellen sind dafür zuständig, alle anderen laufenden Ausgaben zu
@@ -680,7 +779,7 @@ tätigen.
 3
 Die Anstalten sind dafür zuständig, alle ihre laufenden Ausgaben im Rahmen der von ihrer Direktion festgesetzten Grenzen zu tätigen.
 Art. 29
-Investitionsausgaben (Art. 44 Abs. 3 und 45 Abs. 3 FHG)
+Investitionsausgaben (Art. 44 Abs. 3 und 45 Abs. 3 FHG 34))
 1
 Eine Investitionsausgabe kann getätigt werden:
 a) vom Staatsrat, wenn der Betrag 100'000 Franken übersteigt;
@@ -693,18 +792,8 @@ Grosse Rat einen Verpflichtungskredit genehmigt hat, so obliegen die Vergabeents
 a) Vergaben von Liefer- und Dienstleistungsaufträgen ab 500'000 Franken
 inkl. MwSt;
 b) Vergaben von Bauaufträgen ab 2'000'000 Franken inkl. MwSt;
-
-14
-
-610.11
-
-Finanzhaushalt des Staates – R
-
-c)
-
-Nachträge oder kumulierte Nachträge, die zu einer Überschreitung des
+c) Nachträge oder kumulierte Nachträge, die zu einer Überschreitung des
 ursprünglich vergebenen Betrags um mehr als 50 % führen.
-
 Art. 30
 Weiterübertragung von Befugnissen – Grundsatz
 1
@@ -713,10 +802,24 @@ Art. 31
 Weiterübertragung von Befugnissen – Voraussetzungen
 1
 Die Weiterübertragung von Befugnissen muss schriftlich erfolgen.
-2
+SGF 610.1
+SGF 610.1
+34)
+SGF 610.1
+32)
+33)
+
+15
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Der Entscheid über die Befugnisübertragung steckt den Rahmen der Befugnisse ab und bezeichnet die Personen, die befugt sind, Ausgabenverpflichtungen einzugehen.
 3
 Eine Kopie des Entscheides über die Befugnisübertragung wird der Finanzverwaltung und dem Finanzinspektorat zugestellt.
+2
+
 Art. 32
 Entzug der Befugnisse
 1
@@ -743,19 +846,11 @@ Direktionen und Anstalten
 Alle Zahlungen der Dienststellen von über 50'000 Franken werden vom Direktionsvorsteher validiert. Er kann diese Befugnis oder einen Teil dieser Befugnis seinem Generalsekretär oder seinem Verwaltungschef übertragen. Er
 kann die Grenze von 50'000 Franken jederzeit herabsetzen oder verlangen,
 dass alle Zahlungen einer seiner Anstalten oder Dienststellen validiert werden. Diese Entscheide werden der Finanzverwaltung und dem Finanzinspektorat mitgeteilt.
-
-15
-
-610.11
-
-Finanzhaushalt des Staates – R
-
+2
 Für die Anstalten werden alle Zahlungen vom Direktor der Anstalt und seinem Stellvertreter validiert.
 3
 Bei Verhinderung ist der Stellvertreter des Direktionsvorstehers, bei dessen
 Abwesenheit ein anderer Direktionsvorsteher oder der vom Direktor der Anstalt bezeichnete Stellvertreter zur Validierung der Zahlungen befugt.
-2
-
 Art. 35
 Dienststellen
 1
@@ -764,8 +859,15 @@ bezeichnete Person validieren Zahlungen von bis zu 50'000 Franken.
 2
 Der Dienstchef validiert Zahlungen von über 50'000 Franken zusammen mit
 dem Direktionsvorsteher.
-3
+16
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Ist ein Dienstchef oder sein Stellvertreter verhindert, so ist ein vom Direktionsvorsteher bezeichneter Ersatz zur Validierung der Zahlungen befugt.
+3
+
 Art. 36
 Einnahmenverzeichnisse
 1
@@ -780,73 +882,34 @@ Haushaltsführung
 
 Art. 38
 
-Finanzdirektion (Art. 46 Abs. 1 FHG) – Weisungen (Bst. a und
-c)
+Finanzdirektion (Art. 46 Abs. 1 FHG 35)) – Weisungen (Bst. a
+und c)
 1
 Der Finanzplan, der Voranschlag, die Staatsrechnung, der Kontenplan, die
 Nachtragskredit- und Verpflichtungskreditbegehren werden nach den von der
 Finanzdirektion erlassenen Richtlinien erstellt.
 Art. 39
 
-Finanzdirektion (Art. 46 Abs. 1 FHG) – Aufbewahrung der Buchungsbelege (Bst. a)
+Finanzdirektion (Art. 46 Abs. 1 FHG 36)) – Aufbewahrung der
+Buchungsbelege (Bst. a)
 1
 Die Anstalten und Dienststellen bewahren ihre Bücher und Buchungsbelege
 in der Regel während fünf Jahren auf. Diese Aufbewahrungsdauer beträgt
 sechs Jahre für die Abteilungen, deren Leistungen der Mehrwertsteuer unterliegen. Abteilungen, die direkt Post- und Bankzahlungsanweisungen erteilen
 können, müssen die entsprechenden Unterlagen während zehn Jahren aufbewahren.
-
-16
-
-610.11
-
-Finanzhaushalt des Staates – R
-
 Art. 40
 
-Finanzdirektion (Art. 46 Abs. 1 FHG) – Prüfung der finanziellen
-Auswirkungen (Bst. e)
+Finanzdirektion (Art. 46 Abs. 1 FHG 37)) – Prüfung der finanziellen Auswirkungen (Bst. e)
 1
 Gesetzes-, Dekrets- und Verordnungsentwürfe sowie Beschluss-, Vertragsund Vereinbarungsentwürfe mit finanziellen Auswirkungen müssen mindestens zehn Tage vor dem Termin für die Aufnahme in die Traktandenliste des
 Staatsrats der Finanzverwaltung unterbreitet werden.
-Art. 41
-Finanzdirektion (Art. 46 Abs. 1 FHG) – Zahlungsverkehr (Bst. f)
-1
-Die Finanzverwaltung gewährleistet den Zahlungsverkehr des Staates. Sie
-kann diese Aufgabe gewissen Anstalten übertragen und ihnen zu diesem
-Zweck Vorschüsse gewähren.
-Art. 42
-Finanzdirektion (Art. 46 Abs. 1 FHG) – Liquide Mittel (Bst. g)
-1
-Die Finanzverwaltung informiert sich regelmässig über den Stand der Postund Bankkonten der Anstalten und Dienststellen.
-2
-Die verfügbaren Mittel sind ihr unverzüglich zu überweisen.
-Art. 43
-Finanzdirektion (Art. 46 Abs. 1 FHG) – Zahlungssperre (Bst. g)
-1
-Wenn der Stand der Tresorerie es erfordert, kann die Finanzdirektion beschliessen, die Zahlungskredite vorübergehend zu sperren.
-Art. 44
-Finanzdirektion (Art. 46 Abs. 1 FHG) – Bewilligung (Bst. k)
-1
-Die Schaffung einer Kassen- und Buchhaltungsstelle sowie die Eröffnung
-eines Post- oder eines Bankkontos bedürfen der Zustimmung der Finanzverwaltung.
-2
-Für alle Kontobewegungen ist die Validierung zu zweien erforderlich.
-Art. 45
 
-Anstalten und Dienststellen (Art. 47 Abs. 1 FHG) – Planung
-(Bst. a)
-1
-Die Anstalten und Dienststellen planen ihre finanziellen Verpflichtungen
-und sorgen dafür, ihre laufenden Ausgaben und Investitionsausgaben über
-das ganze Jahr zu verteilen.
-Art. 46
-
-Anstalten und Dienststellen (Art. 47 Abs. 1 FHG) – Belege (Bst.
-b)
-1
-Die Verbuchung der Ausgaben und die Ausführung der Zahlungen erfolgt
-nach Einsicht in die von Unternehmern und Lieferanten im Original erstellten
-Rechnungen und Zwischen- und Schlussrechnungen.
+SGF 610.1
+SGF 610.1
+37)
+SGF 610.1
+35)
+36)
 
 17
 
@@ -854,9 +917,73 @@ Rechnungen und Zwischen- und Schlussrechnungen.
 
 Finanzhaushalt des Staates – R
 
+Art. 41
+
+Finanzdirektion (Art. 46 Abs. 1 FHG 38)) – Zahlungsverkehr (Bst.
+f)
+1
+Die Finanzverwaltung gewährleistet den Zahlungsverkehr des Staates. Sie
+kann diese Aufgabe gewissen Anstalten übertragen und ihnen zu diesem
+Zweck Vorschüsse gewähren.
+Art. 42
+
+Finanzdirektion (Art. 46 Abs. 1 FHG 39)) – Liquide Mittel (Bst.
+g)
+1
+Die Finanzverwaltung informiert sich regelmässig über den Stand der Postund Bankkonten der Anstalten und Dienststellen.
+2
+Die verfügbaren Mittel sind ihr unverzüglich zu überweisen.
+Art. 43
+
+Finanzdirektion (Art. 46 Abs. 1 FHG 40)) – Zahlungssperre (Bst.
+g)
+1
+Wenn der Stand der Tresorerie es erfordert, kann die Finanzdirektion beschliessen, die Zahlungskredite vorübergehend zu sperren.
+Art. 44
+Finanzdirektion (Art. 46 Abs. 1 FHG 41)) – Bewilligung (Bst. k)
+1
+Die Schaffung einer Kassen- und Buchhaltungsstelle sowie die Eröffnung
+eines Post- oder eines Bankkontos bedürfen der Zustimmung der Finanzverwaltung.
+2
+Für alle Kontobewegungen ist die Validierung zu zweien erforderlich.
+Art. 45
+
+Anstalten und Dienststellen (Art. 47 Abs. 1 FHG 42)) – Planung
+(Bst. a)
+1
+Die Anstalten und Dienststellen planen ihre finanziellen Verpflichtungen
+und sorgen dafür, ihre laufenden Ausgaben und Investitionsausgaben über
+das ganze Jahr zu verteilen.
+Art. 46
+
+Anstalten und Dienststellen (Art. 47 Abs. 1 FHG 43)) – Belege
+(Bst. b)
+1
+Die Verbuchung der Ausgaben und die Ausführung der Zahlungen erfolgt
+nach Einsicht in die von Unternehmern und Lieferanten im Original erstellten
+Rechnungen und Zwischen- und Schlussrechnungen.
+SGF 610.1
+SGF 610.1
+40)
+SGF 610.1
+41)
+SGF 610.1
+42)
+SGF 610.1
+43)
+SGF 610.1
+38)
+39)
+
+18
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 Art. 47
 
-Anstalten und Dienststellen (Art. 47 Abs. 1 FHG) – Ämtertrennung (Bst. c)
+Anstalten und Dienststellen (Art. 47 Abs. 1 FHG 44)) – Ämtertrennung (Bst. c)
 1
 Das Amt des Kassiers und das Amt des Buchhalters dürfen in einer Anstalt
 oder einer Dienststelle grundsätzlich nicht von derselben Person ausgeübt
@@ -865,7 +992,7 @@ werden.
 Die Person, die die Zahlungsanweisung erteilt, kann nicht das Amt des Kassiers oder des Buchhalters übernehmen.
 Art. 48
 
-Anstalten und Dienststellen (Art. 47 Abs. 1 FHG) – Kontrolle
+Anstalten und Dienststellen (Art. 47 Abs. 1 FHG 45)) – Kontrolle
 (Bst. c)
 1
 Die Anstalten und Dienststellen führen eine Kontrolle über ihre finanziellen
@@ -885,26 +1012,34 @@ Finanzkontrolle
 Art. 49
 
 Arbeitsvergebungen und bedeutende Käufe (Art. 51 Abs. 1 Bst. f
-FHG)
+FHG 46))
 1
 Als bedeutend gelten Arbeitsvergebungen sowie Material- und Ausrüstungskäufe, wenn sie 200'000 Franken übersteigen.
 Art. 50
-Informationspflicht (Art. 52 FHG)
+Informationspflicht (Art. 52 FHG 47))
 1
 Die veröffentlichten und unveröffentlichten Entscheide des Grossen Rates
 und des Staatsrates, die finanzielle Auswirkungen haben, sind vom Sekretariat des Grossen Rates oder von der Staatskanzlei an das Finanzinspektorat zu
 übermitteln.
 2
 Diese Informationsübermittlung wird im Einzelnen mit dem Finanzinspektorat geregelt.
+SGF 610.1
+SGF 610.1
+46)
+SGF 610.1
+47)
+SGF 610.1
+44)
+45)
 
-18
+19
 
 610.11
 
 Finanzhaushalt des Staates – R
 
 Art. 51
-Kontrollberichte (Art. 53 FHG)
+Kontrollberichte (Art. 53 FHG 48))
 1
 Die Berichte des Finanzinspektorats werden der Finanz- und Geschäftsprüfungskommission, dem Staatsrat, der betroffenen Direktion, der Finanzdirektion, der Finanzverwaltung und, sofern keine Gefahr für den Fortgang einer
 Untersuchung besteht, den Verantwortlichen der kontrollierten Abteilung zugestellt. Ist die Finanzdirektion betroffen, so werden die Berichte auch dem
@@ -914,7 +1049,7 @@ Der Kontrollbericht wird vom Inspektor unterzeichnet, der die Revision
 durchgeführt hat. Er wird vom Vorsteher des Finanzinspektorates visiert, der
 damit bestätigt, davon Kenntnis genommen und den Inhalt genehmigt zu haben.
 Art. 52
-Feststellung von Unregelmässigkeiten (Art. 55 FHG)
+Feststellung von Unregelmässigkeiten (Art. 55 FHG 49))
 1
 Sicherungsmassnahmen sind namentlich die Sperrung der Zahlungen, die
 Aufhebung der Zeichnungsberechtigung, die Sicherstellung von Daten und
@@ -942,20 +1077,26 @@ Arbeitsvergebungen (SGF 610.16);
 c) der Beschluss vom 1. Juli 1975 betreffend die allgemeinen Richtlinien
 über den Vollzug des Staatsvoranschlages (SGF 610.31);
 d) der Beschluss vom 25. März 1986 über die Kontrollberichte des Finanzinspektorats (SGF 614.21).
-Art. 56
-Inkrafttreten
-1
-Dieses Reglement tritt am 1. Juli 1966 in Kraft.
 
-19
+48)
+49)
+
+SGF 610.1
+SGF 610.1
+
+20
 
 610.11
 
 Finanzhaushalt des Staates – R
 
+Art. 56
+Inkrafttreten
+1
+Dieses Reglement tritt am 1. Juli 1966 in Kraft.
+2
 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
 aufgenommen und im Sonderdruck herausgegeben.
-2
 
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
@@ -964,7 +1105,7 @@ Anhang 2:
 Liste der gebunden Ausgaben gemäss Artikel 18 Abs. 2bis
 Finanzkompetenzen (Abschnitt 6)
 
-20
+21
 
 610.11
 
@@ -1125,7 +1266,7 @@ geändert
 geändert
 eingefügt
 
-21
+22
 
 Inkrafttreten
 01.07.1996
@@ -1275,6 +1416,7 @@ Beschluss
 15.12.2025
 15.12.2025
 15.12.2025
+31.03.2026
 
 Berührtes Element
 Art. 14
@@ -1317,6 +1459,7 @@ Art. 35 Abs. 3
 Art. 36 Abs. 1
 Art. 44 Abs. 2
 Anhang 2
+Art. 24g Abs. 1
 
 Änderungstyp
 geändert
@@ -1359,6 +1502,7 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
 
 Inkrafttreten
 01.01.2011
@@ -1401,6 +1545,7 @@ Inkrafttreten
 01.01.2026
 01.01.2026
 01.01.2026
+01.07.2026
 
 Quelle (ASF seit 2002)
 2010_161
@@ -1443,25 +1588,23 @@ Quelle (ASF seit 2002)
 2025_104
 2025_104
 2025_104
+2026_033
 
 Inkrafttreten
 01.07.1996
 01.01.2003
 01.01.2003
 01.06.2005
-01.01.2015
 
 Quelle (ASF seit 2002)
 BL/AGS 1996 f 149 / d 151
 2002_120
 2003_029
 2005_049
-2014_080
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
-Art. 1
 Art. 1
 Art. 1
 Art. 1
@@ -1471,21 +1614,20 @@ Grunderlass
 geändert
 geändert
 geändert
-geändert
 
 Beschluss
 12.03.1996
 14.11.2002
 04.02.2003
 18.05.2005
-04.11.2014
 
-22
+23
 
 610.11
 
 Finanzhaushalt des Staates – R
 Berührtes Element
+Art. 1
 Art. 1 Abs. 3, d)
 Art. 2a
 Art. 3
@@ -1531,28 +1673,19 @@ Art. 24e
 Abschnitt 5b
 Art. 24f
 Art. 24g
+Art. 24g Abs. 1
 Abschnitt 6
 Art. 25 Abs. 1
 Art. 28
 Art. 28
 Art. 29
-Art. 29 Abs. 2
-Art. 31
 
 Änderungstyp
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
-eingefügt
 geändert
 geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -1561,6 +1694,15 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1590,10 +1732,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
 
 Beschluss
+04.11.2014
 14.12.2021
 04.02.2003
 21.12.2010
@@ -1639,17 +1781,17 @@ Beschluss
 21.12.2010
 21.12.2010
 21.12.2010
+31.03.2026
 21.12.2010
 15.12.2025
 14.11.2002
 21.12.2010
 14.11.2002
-06.10.2025
-14.11.2002
 
-23
+24
 
 Inkrafttreten
+01.01.2015
 01.01.2022
 01.01.2003
 01.01.2011
@@ -1695,15 +1837,15 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.07.2026
 01.01.2011
 01.01.2026
 01.01.2003
 01.01.2011
 01.01.2003
-01.11.2025
-01.01.2003
 
 Quelle (ASF seit 2002)
+2014_080
 2021_186
 2003_029
 2010_161
@@ -1749,18 +1891,19 @@ Quelle (ASF seit 2002)
 2010_161
 2010_161
 2010_161
+2026_033
 2010_161
 2025_104
 2002_120
 2010_161
-2002_120
-2025_074
 2002_120
 
 610.11
 
 Finanzhaushalt des Staates – R
 Berührtes Element
+Art. 29 Abs. 2
+Art. 31
 Art. 32
 Abschnitt 6.2
 Art. 33 Abs. 1
@@ -1795,6 +1938,8 @@ Anhang 2
 Anhang 2
 
 Änderungstyp
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1829,6 +1974,8 @@ Inhalt geändert
 Inhalt geändert
 
 Beschluss
+06.10.2025
+14.11.2002
 14.11.2002
 15.12.2025
 15.12.2025
@@ -1860,6 +2007,8 @@ Beschluss
 14.11.2002
 
 Inkrafttreten
+01.11.2025
+01.01.2003
 01.01.2003
 01.01.2026
 01.01.2026
@@ -1891,6 +2040,8 @@ Inkrafttreten
 01.01.2003
 
 Quelle (ASF seit 2002)
+2025_074
+2002_120
 2002_120
 2025_104
 2025_104
@@ -1933,7 +2084,7 @@ Quelle (ASF seit 2002)
 2025_074
 2025_104
 
-24
+25
 
 610.11
 
