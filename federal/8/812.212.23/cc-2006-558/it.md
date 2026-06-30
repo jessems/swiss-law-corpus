@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 22 giugno 2006 concernente l'omologazione semplificata di medicamenti e l'omologazione di medicamenti con procedura di notifica (OOSM)"
 short: "OOSM"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2006-558-20240701-it-xml-3.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2006-558-20260701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici <br>concernente
 
 (OOSM)
 
-del 22 giugno 2006 (Stato 1° luglio 2024)
+del 22 giugno 2006 (Stato 1° luglio 2026)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 
@@ -593,83 +593,83 @@ Allegato 3
 
 [^1]: RS 812.21
 [^2]: RS 946.51
-[^3]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^4]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^5]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^3]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^4]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^5]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^6]: RS 812.212.22
-[^7]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^8]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^9]: Nuova espressione giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657). Di detta mod. è tenuto conto in tutto il testo.
-[^10]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 5677).
-[^11]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^12]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^13]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^14]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^15]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^16]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^17]: Nuovo testo giusta il n. I 2 dell’O del Consiglio dell’Istituto del 7 nov. 2018 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 5071).
-[^18]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^19]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^20]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^21]: Nuovo testo giusta il n. I 2 dell’O del Consiglio dell’Istituto del 7 nov. 2018 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 5071).
+[^7]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^8]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^9]: Nuova espressione giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657). Di detta mod. è tenuto conto in tutto il testo.
+[^10]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 5677).
+[^11]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^12]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^13]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^14]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^15]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^16]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^17]: Nuovo testo giusta la cifra I n. 2 dell’O del Consiglio dell’Istituto del 7 nov. 2018 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 5071).
+[^18]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^19]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^20]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^21]: Nuovo testo giusta la cifra I n. 2 dell’O del Consiglio dell’Istituto del 7 nov. 2018 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 5071).
 [^22]: RS 812.212.22
 [^23]: RS 812.212.22
-[^24]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^25]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^26]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^24]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^25]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^26]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^27]: RS 812.212.22
-[^28]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^29]: Abrogati dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, con effetto dal 1° gen. 2013 (RU 2012 5677).
-[^30]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^31]: Introdotta dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^28]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^29]: Abrogati dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2012, con effetto dal 1° gen. 2013 (RU 2012 5677).
+[^30]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^31]: Introdotta dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^32]: RS 812.212.22
 [^33]: RS 812.212.21
-[^34]: Introdotta dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^34]: Introdotta dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^35]: RS 812.212.22
-[^36]: Introdotta dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^36]: Introdotta dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^37]: RS 812.212.22
-[^38]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^39]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^38]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^39]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^40]: RS 812.212.22
 [^41]: RS 812.212.22
-[^42]: Abrogato dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3657).
-[^43]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^44]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^45]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^46]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^42]: Abrogato dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3657).
+[^43]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^44]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^45]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^46]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^47]: RS 812.212.22
 [^48]: RS 812.212.27
-[^49]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^50]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^49]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^50]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^51]: RS 812.212.22
 [^52]: RS 812.212.22
-[^53]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^53]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^54]: RS 812.212.22
 [^55]: RS 812.212.27
-[^56]: Introdotta dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 5677).
-[^57]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
-[^58]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto dell’8 mag. 2009, in vigore dal 1° luglio 2009 (RU 2009 2437).
-[^59]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
-[^60]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^61]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^62]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
-[^63]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
+[^56]: Introdotta dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 5677).
+[^57]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
+[^58]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto dell’8 mag. 2009, in vigore dal 1° luglio 2009 (RU 2009 2437).
+[^59]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
+[^60]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^61]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^62]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
+[^63]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
 [^64]: RS 812.212.22
-[^65]: Introdotta dal n. I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
-[^66]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^67]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^68]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^69]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^65]: Introdotta dalla cifra I dell’O del Consiglio dell’Istituto del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 667).
+[^66]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^67]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^68]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^69]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^70]: RS 812.212.22
 [^71]: RS 812.212.21
 [^72]: RS 812.212.22
-[^73]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
-[^74]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^73]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^74]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^75]: RS 812.212.27
-[^76]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^76]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^77]: Abrogato dal. I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3657).
 [^78]: RS 812.212.27
-[^79]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
+[^79]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3657).
 [^80]: [RU 2001 3469]
 [^81]: Il testo del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/210 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^82]: Il testo del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/210 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^82]: Il testo del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/180 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
