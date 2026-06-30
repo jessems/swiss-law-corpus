@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "660.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "fr"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/660.1/versions/3159/show_as_json"
+version: "2026-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/660.1/versions/3629/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18642"
 format: "lexwork"
 ---
@@ -15,11 +15,13 @@ Loi<br>d'application de la loi fédérale sur la taxe d'exemption de l'obligatio
 
 (LALTEO)
 
-du 11.02.1998 (état 01.01.2024)
+du 11.02.1998 (état 01.07.2026)
 
 Le Grand Conseil du canton du Valais
 
-vu l'article 22 alinéa 4 de la loi fédérale sur la taxe d'exemption de l'obligation de servir du 12 juin 1959 (LTEO);
+vu les articles 11, 22, 24, 30 et 37 de la loi fédérale sur la taxe d'exemption de l'obligation de servir du 12 juin 1959 (LTEO);
+
+vu l'ordonnance fédérale sur la taxe d'exemption de l'obligation de servir du 30 août 1995 (OTEO);
 
 vu les articles 31 alinéa 3 lettre a et 42 alinéa 2 de la Constitution cantonale;
 
@@ -35,7 +37,7 @@ ordonne:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> La présente loi d'application règle l'organisation et la gestion des autorités cantonales chargées de percevoir la taxe d'exemption de l'obligation de servir (ci-après: la taxe d'exemption). \*
+<sup>2</sup> La présente loi organise les autorités cantonales et définit les modalités d'application de la législation fédérale sur la taxe d’exemption de l’obligation de servir (ci-après: taxe d’exemption). \*
 
 ###### Art. 2 Autorités cantonales
 
@@ -57,7 +59,7 @@ ordonne:
 
 <sup>1</sup> Toutes les autorités concernées communiquent à la section les informations nécessaires à l’exécution de la législation fédérale sur la taxe d’exemption de l’obligation de servir.
 
-###### Art. 4 Commission cantonale de recours
+###### Art. 4 Autorité de recours\* \*
 
 <sup>1</sup> La Cour de droit fiscal du Tribunal cantonal fonctionne comme autorité cantonale de recours en matière de taxe d'exemption. \*
 
@@ -80,7 +82,7 @@ ordonne:
 
 ###### Art. 5a \* Emoluments
 
-<sup>1</sup> Pour la mise en poursuite, il est perçu un émolument selon l’arrêté du Conseil d’Etat fixant les émoluments du Service cantonal des contributions. \*
+<sup>1</sup> Un émolument de 40 francs est perçu par la section pour chaque réquisition de poursuite introduite. \*
 
 ###### Art. 6 Procédure de taxation
 
@@ -96,13 +98,17 @@ ordonne:
 - b) s’il s’agit d’une taxation d’office;
 - c) si la taxe d’exemption est déjà payée.
 
+<sup>2</sup> La section rend une décision sur une demande de remise. Cette décision peut faire l'objet d'un recours auprès de la Cour de droit fiscal du Tribunal cantonal dans les 30 jours suivant sa notification. \*
+
+<sup>3</sup> La décision de la Cour de droit fiscal du Tribunal cantonal est définitive. \*
+
 ###### Art. 7 Voies de droit
 
 <sup>1</sup> Les décisions de taxation et les décisions sur l'exonération de la taxe d'exemption peuvent faire l'objet d'une réclamation écrite à la section dans les 30 jours suivant leur notification. \*
 
-<sup>2</sup> Les décisions sur réclamation et les décisions sur remise de la taxe d'exemption peuvent être attaquées par voie de recours à la Cour de droit fiscal du Tribunal cantonal dans les 30 jours suivant leur notification. \*
+<sup>2</sup> Les décisions sur réclamation de la taxe d'exemption peuvent être attaquées par voie de recours à la Cour de droit fiscal du Tribunal cantonal dans les 30 jours suivant leur notification. \*
 
-<sup>3</sup> Les décisions de la Cour de droit fiscal du Tribunal cantonal peuvent faire l'objet d'un recours devant le Tribunal fédéral dans les 30 jours suivant leur notification. \*
+<sup>3</sup> Les décisions de la Cour de droit fiscal du Tribunal cantonal peuvent faire l'objet d'un recours devant le Tribunal fédéral dans les 30 jours suivant leur notification, à l'exception des décisions sur remise prévues à l'article 6a alinéa 3. \*
 
 <sup>4</sup> La révision d'une décision entrée en force est réglée par le droit fédéral.
 
@@ -110,11 +116,11 @@ ordonne:
 
 ###### Art. 8 Autorités pénales
 
-<sup>1</sup> La section est compétente pour prononcer les amendes résultant d'une violation de la loi lorsque les conditions requises pour prononcer une peine privative de liberté ne sont pas remplies (art. 44 al. 2 LTEO). \*
+<sup>1</sup> La section est compétente pour prononcer les amendes en cas de violation de la loi, conformément aux articles 41 et 43 LTEO. \*
 
-<sup>2</sup> Le ministère public est compétent pour sanctionner, par une ordonnance pénale, toute infraction passible d'une peine privative de liberté de 6 mois au plus. \*
+<sup>2</sup> La section est tenue de signaler au Ministère public les infractions constatées aux articles 40 et 44 LTEO. Celles-ci sont instruites et poursuivies conformément au Code de procédure pénale. \*
 
-<sup>3</sup> Le juge de district du for connaît des infractions en cas d'opposition au prononcé pénal administratif ou à l'ordonnance pénale.
+<sup>3</sup> Le juge de district du for connaît des infractions en cas d'opposition au prononcé pénal administratif. \*
 
 <sup>4</sup> … \*
 
@@ -137,6 +143,12 @@ ordonne:
 ###### Art. T1-1 \*
 
 <sup>1</sup> Les procédures pendantes au moment de l'entrée en vigueur du présent acte législatif se poursuivent selon l'ancien droit.
+
+# T2 Disposition transitoire de la modification du 13 novembre 2025 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> Les procédures pendantes au moment de l'entrée en vigueur de la présente modification législative se poursuivent selon l'ancien droit.
 
 RCV RO/AGS 1998 f 174 | d 187
 
@@ -188,6 +200,22 @@ RCV RO/AGS 1998 f 174 | d 187
 | 11.03.2022 | 01.01.2024 | Art. 6 al. 2 | modifié | RO/AGS 2022-102 |
 | 11.03.2022 | 01.01.2024 | Art. 7 al. 2 | modifié | RO/AGS 2022-102 |
 | 11.03.2022 | 01.01.2024 | Art. 7 al. 3 | modifié | RO/AGS 2022-102 |
+| 13.11.2025 | 01.07.2026 | Préambule | modifié | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. 1 al. 2 | modifié | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. 3 al. 1 | modifié | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. 4 | titre modifié | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. 5 al. 2 | modifié | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. 5a al. 1 | modifié | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. 6a al. 2 | introduit | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. 6a al. 3 | introduit | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. 7 al. 1 | modifié | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. 7 al. 2 | modifié | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. 7 al. 3 | modifié | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. 8 al. 1 | modifié | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. 8 al. 2 | modifié | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. 8 al. 3 | modifié | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Titre T2 | introduit | RO/AGS 2026-078 |
+| 13.11.2025 | 01.07.2026 | Art. T2-1 | introduit | RO/AGS 2026-078 |
 
 # Tableau des modifications par disposition
 
@@ -196,17 +224,21 @@ RCV RO/AGS 1998 f 174 | d 187
 | Acte législatif | 11.02.1998 | 01.01.1999 | première version | RO/AGS 1998 f 174 \| d 187 |
 | Titre de l'acte législatif | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Préambule | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Préambule | 13.11.2025 | 01.07.2026 | modifié | RO/AGS 2026-078 |
 | Art. 1 al. 1 | 09.05.2019 | 01.07.2019 | abrogé | RO/AGS 2019-085, 2019-086 |
 | Art. 1 al. 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 1 al. 2 | 13.11.2025 | 01.07.2026 | modifié | RO/AGS 2026-078 |
 | Art. 2 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 2 al. 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 2 al. 3 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 3 | 09.05.2019 | 01.07.2019 | titre modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 3 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 3 al. 1 | 13.11.2025 | 01.07.2026 | modifié | RO/AGS 2026-078 |
 | Art. 3 al. 1, a) | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 3 al. 1, b) | 09.05.2019 | 01.07.2019 | abrogé | RO/AGS 2019-085, 2019-086 |
 | Art. 3 al. 1, c) | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
 | Art. 3a | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
+| Art. 4 | 13.11.2025 | 01.07.2026 | titre modifié | RO/AGS 2026-078 |
 | Art. 4 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 4 al. 1 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 4 al. 2 | 11.03.2022 | 01.01.2024 | abrogé | RO/AGS 2022-102 |
@@ -219,21 +251,33 @@ RCV RO/AGS 1998 f 174 | d 187
 | Art. 5 al. 1, c) | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 5 al. 1, d) | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
 | Art. 5 al. 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 5 al. 2 | 13.11.2025 | 01.07.2026 | modifié | RO/AGS 2026-078 |
 | Art. 5a | 04.12.2003 | 01.01.2004 | introduit | BO/Abl. 52/2003 |
 | Art. 5a al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 5a al. 1 | 13.11.2025 | 01.07.2026 | modifié | RO/AGS 2026-078 |
 | Art. 6 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 6 al. 1 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 6 al. 2 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 6a | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
+| Art. 6a al. 2 | 13.11.2025 | 01.07.2026 | introduit | RO/AGS 2026-078 |
+| Art. 6a al. 3 | 13.11.2025 | 01.07.2026 | introduit | RO/AGS 2026-078 |
 | Art. 7 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 7 al. 1 | 13.11.2025 | 01.07.2026 | modifié | RO/AGS 2026-078 |
 | Art. 7 al. 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 7 al. 2 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
+| Art. 7 al. 2 | 13.11.2025 | 01.07.2026 | modifié | RO/AGS 2026-078 |
 | Art. 7 al. 3 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 7 al. 3 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
+| Art. 7 al. 3 | 13.11.2025 | 01.07.2026 | modifié | RO/AGS 2026-078 |
 | Art. 8 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 8 al. 1 | 13.11.2025 | 01.07.2026 | modifié | RO/AGS 2026-078 |
 | Art. 8 al. 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 8 al. 2 | 13.11.2025 | 01.07.2026 | modifié | RO/AGS 2026-078 |
+| Art. 8 al. 3 | 13.11.2025 | 01.07.2026 | modifié | RO/AGS 2026-078 |
 | Art. 8 al. 4 | 09.05.2019 | 01.07.2019 | abrogé | RO/AGS 2019-085, 2019-086 |
 | Art. 9 | 09.05.2019 | 01.07.2019 | abrogé | RO/AGS 2019-085, 2019-086 |
 | Art. 11 al. 1 | 09.05.2019 | 01.07.2019 | abrogé | RO/AGS 2019-085, 2019-086 |
 | Titre T1 | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
 | Art. T1-1 | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
+| Titre T2 | 13.11.2025 | 01.07.2026 | introduit | RO/AGS 2026-078 |
+| Art. T2-1 | 13.11.2025 | 01.07.2026 | introduit | RO/AGS 2026-078 |
