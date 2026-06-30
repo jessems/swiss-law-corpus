@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordinanza del 25 febbraio 1998 concernente il materiale bellico (Ordinanza sul materiale bellico, OMB)"
 short: "OMB"
 lang: "it"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20250301/it/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20250301-it-xml-1.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20260701/it/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20260701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il materiale bellico
 
 (Ordinanza sul materiale bellico, OMB)
 
-del 25 febbraio 1998 (Stato 1° marzo 2025)
+del 25 febbraio 1998 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -348,7 +348,7 @@ Le domande pendenti al momento dell’entrata in vigore della modifica del 19 se
 
 ###### Art. 25 ...
 
-<sup>1</sup> e <sup>2</sup> ...[^72]
+<sup>1 e <sup>2</sup></sup> ...[^72]
 
 <sup>3</sup> ...[^73]
 
@@ -417,9 +417,9 @@ I beni elencati nel presente elenco quale allegato all’ordinanza sul materiale
 
 Allegato 2
 
-(art. 6 e 7)
+(art. 6 cpv. 2, 7 e 9*e* cpv. 2)
 
-# Elenco degli Stati per i quali non è richiesta alcuna <br>autorizzazione specifica giusta gli articoli 6 e 7 OMB
+# Elenco degli Stati per i quali non è richiesta alcuna autorizzazione specifica
 
 Argentina
 
@@ -429,11 +429,19 @@ Austria
 
 Belgio
 
+Bulgaria
+
 Canada
 
-Repubblica Ceca
+Cechia
+
+Cipro
+
+Croazia
 
 Danimarca
+
+Estonia
 
 Finlandia
 
@@ -445,11 +453,19 @@ Giappone
 
 Grecia
 
-Irlanda EIRE
+Irlanda
+
+Islanda
 
 Italia
 
+Lettonia
+
+Lituania
+
 Lussemburgo
+
+Malta
 
 Norvegia
 
@@ -461,11 +477,17 @@ Polonia
 
 Portogallo
 
-Regno Unito di Gran Bretagna e Irlanda
+Regno Unito
+
+Romania
+
+Slovacchia
+
+Slovenia
 
 Spagna
 
-Stati Uniti d’America
+Stati Uniti
 
 Svezia
 

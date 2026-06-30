@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordonnance du 25 février 1998 sur le matériel de guerre (OMG)"
 short: "OMG"
 lang: "fr"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20250301-fr-xml-1.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20260701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le matériel de guerre
 
 (OMG)
 
-du 25 février 1998 (État le 1<sup>er</sup> mars 2025)
+du 25 février 1998 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -348,7 +348,7 @@ Les demandes qui sont pendantes à l’entrée en vigueur des modifications du 1
 
 ###### Art. 25 …
 
-<sup>1</sup> et <sup>2</sup> …[^73]
+<sup>1 et <sup>2</sup></sup> …[^73]
 
 <sup>3</sup> …[^74]
 
@@ -397,7 +397,7 @@ Les biens répertoriés dans cette annexe de l’ordonnance sur le matériel de 
 | KM 3 | Munitions et leurs composants spécialement conçus, destinés aux armes visées aux rubriques KM 1, KM 2 ou KM 12 Notes:1. Les composants spécialement conçus comprennent:a. les pièces en métal ou en plastique comme les enclumes d’amorces, les godets pour balles, les maillons, les ceintures et les pièces métalliques pour munitions;b. les dispositifs de sécurité et d’armement, les amorces, les capteurs et les détonateurs;c. les dispositifs d’alimentation à puissance de sortie opérationnelle élevée fonctionnant une seule fois;d. les étuis combustibles pour charges;e. les sous-munitions, y compris les petites bombes, les petites mines et les projectiles à guidage terminal.2. La rubrique KM 3 ne vise pas les munitions serties sans projectile (munition d’exercice, munition de signalisation) et les munitions inertes d’instruction à chambre de poudre percée. |
 | KM 4 | Bombes, torpilles, roquettes, missiles, et équipement et accessoires connexes, comme il suit, spécialement conçus pour l’engagement au combat, et leurs composants spécialement conçus: bombes, torpilles, grenades, pots fumigènes, roquettes, mines, missiles, charges sous-marines, charges et dispositifs et kits de démolition, produits pyrotechniques militaires, cartouches et simulateurs, c’est-à-dire le matériel simulant les caractéristiques de l’un des biens visés à la rubrique KM 4. Note: La rubrique KM 4 comprend:1. les grenades fumigènes, bombes incendiaires et dispositifs explosifs;2. les tuyères de vecteurs de missiles et les pointes d’ogives de corps de rentrée. |
 | KM 5 | Matériel de conduite de tir, spécialement conçu pour l’engagement au combat, et ses composants et accessoires spécialement conçus, comme suit: |
-| [tab] | a. viseurs d’armement, calculateurs de bombardement, appareils de pointage et systèmes destinés au contrôle des armements; b. système d’acquisition des buts, de coordination des buts, de mesure de l’éloignement des buts ou de poursuite des buts; dispositifs de connexion de localisations ou de données (data fusion) et équipements d’intégration de senseurs (sensor integration equipment). Note: sont notamment visés les viseurs d’armement, calculateurs de bombardement, appareils de pointage et systèmes destinés au contrôle des armements. |
+|  | a. viseurs d’armement, calculateurs de bombardement, appareils de pointage et systèmes destinés au contrôle des armements; b. système d’acquisition des buts, de coordination des buts, de mesure de l’éloignement des buts ou de poursuite des buts; dispositifs de connexion de localisations ou de données (data fusion) et équipements d’intégration de senseurs (sensor integration equipment). Note: sont notamment visés les viseurs d’armement, calculateurs de bombardement, appareils de pointage et systèmes destinés au contrôle des armements. |
 | KM 6 | Véhicules blindés et autres véhicules automobiles ainsi que leurs composants, spécialement conçus ou modifiés pour l’engagement au combat Note technique: Au sens de la rubrique KM 6, le terme ‹véhicule automobile› comprend les remorques. Notes:1. La rubrique KM 6 comprend:a. les véhicules blindés armés ou non, spécialement conçus ou modifiés pour l’engagement au combat (sont également inclus les chars de dépannage et de sauvetage);b. les autres véhicules de toute nature, spécialement conçus ou modifiés pour l’engagement d’armes (tels que les chars de combat, armés ou non, équipés de supports pour armes, d’équipements pour la pose de mines ou le lancement de munitions, visés au chiffre KM 4;c. les véhicules chenillés, spécialement conçus ou modifiés pour l’engagement au combat.2. La conception ou la modification d’un véhicule automobile pour l’engagement au combat peut impliquer une modification structurelle, électrique ou mécanique touchant au moins un composant militaire spécialement conçu. Ces composants sont entre autres les suivants:a. les enveloppes de pneumatiques à l’épreuve des balles ou pouvant rouler à plat;b. les systèmes de variation de pression de gonflage de pneumatiques, activés de l’intérieur du véhicule pendant son déplacement;c. la protection blindée des parties vitales, par exemple les réservoirs à carburant ou les cabines;d. les armatures spéciales pour les supports d’armes.3. La rubrique KM 6 ne vise pas les véhicules civils ou les fourgons blindés servant au transport de valeurs. |
 | KM 7 | Gaz lacrymogènes et autres substances irritantes destinés à la lutte anti-émeute:1. cyanure de bromo-benzyle (CA) (CAS 5798–79–8);2. ochlorobenzylidènemalononitrile (ochlorobenzal-melononitrile) (CS) (CAS 2698–41–1);3. chlorure de phenylacyle (chloroacétophénone) (CN)<br>(CAS 532–27–4);4. dibenzo-(b,f)-1,4-oxazéphine (CR) (CAS 257–07–8). Notes:1. Ne sont pas compris:a. bromoacétate d’éthyle;b. bromure de benzyle;c. Benzylbromid;d. iodure de benzyle;e. bromacétone;f. bromure de cyanogène;g. bromométhyléthylcétone;h. chloracétone;i. iodacétate d’éthyle;j. iodacétone;2. Ne sont pas compris: les gaz lacrymogènes et autres substances irritantes destinés à l’autodéfense des particuliers. |
 | KM 8 | Explosifs militaires et combustibles militaires, y compris les agents propulsifs:a. Explosifs et propergols répondant aux paramètres de performance suivants:1. explosifs ayant une vitesse de détonation supérieure à 8700 m/s, ou une pression de détonation supérieure à 34 GPa (340 kilobars);2. explosifs organiques ayant des pressions de détonation égales ou supérieures à 25 GPa (250 kilobars) et demeurant stables sur des périodes de 5 minutes ou plus à des températures égales ou supérieures à 250° C (523 K);3. propergols solides de classe UN 1.1 ayant une impulsion spécifique théorique (dans des conditions standard) de plus de 250 s pour les compositions non métallisées ou de plus de 270 s pour les compositions aluminées;4. propergols solides de classe UN 1.3, ayant une impulsion spécifique théorique de plus de 230 s pour les compositions non halogénées, de plus de 250 s pour les compositions non métallisées et de plus de 266 s pour les compositions métallisées;5. agent propulsif d’artillerie ayant une constante de force supérieure à 1200 kJ/kg;6. explosifs, propergols ou matières pyrotechniques pouvant maintenir un taux de combustion en régime continu de plus de 38 mm/s dans des conditions standard de pression 6,89 MPa (68,9 bars) et de température 21° C (294 K), ou7. propergols double base à charge énergétique et élastomères (Nitramite E.R.) avec allongement à contrainte maximale supérieur à 5 pour cent à –40° C (233 K);b. Produits pyrotechniques militaires;c. Autres substances, comme il suit:1. combustibles pour aéronefs spécialement formulés à des fins militaires;2. matériel militaire comprenant des épaississants pour combustibles hydrocarbonés, spécialement formulés pour les lance-flammes ou les munitions incendiaires, notamment les stéarates ou palmates métalliques (également appelés Octol) (CAS 637–12–7) et gélifiants M1, M2, M3;3. oxydants liquides, constitués de ou contenant de l’acide nitrique fumant inhibé (IRFNA) ou du difluorure d’oxygène. Note: Les combustibles d’aéronefs visés à la rubrique KM 8c1 sont les produits finis et non leurs composants. |
@@ -418,9 +418,9 @@ Les biens répertoriés dans cette annexe de l’ordonnance sur le matériel de 
 
 Annexe 2
 
-(art. 6 et 7)
+(art. 6, al. 2, 7 et 9*e*, al. 2)
 
-# Liste des pays pour lesquels, aux termes des art. 6 et 7 de l’OMG, aucune autorisation spécifique n’est exigée
+# Liste des États pour lesquels aucune autorisation spécifique n’est exigée
 
 Allemagne
 
@@ -432,11 +432,19 @@ Autriche
 
 Belgique
 
+Bulgarie
+
 Canada
+
+Chypre
+
+Croatie
 
 Danemark
 
 Espagne
+
+Estonie
 
 États-Unis
 
@@ -444,23 +452,29 @@ Finlande
 
 France
 
-Grande-Bretagne
-
 Grèce
 
 Hongrie
 
 Irlande
 
+Islande
+
 Italie
 
 Japon
 
+Lettonie
+
+Lituanie
+
 Luxembourg
 
-Nouvelle-Zélande
+Malte
 
 Norvège
+
+Nouvelle-Zélande
 
 Pays-Bas
 
@@ -468,9 +482,17 @@ Pologne
 
 Portugal
 
+Roumanie
+
+Royaume-Uni
+
+Slovaquie
+
+Slovénie
+
 Suède
 
-République tchèque
+Tchéquie
 
 Annexe 3
 
