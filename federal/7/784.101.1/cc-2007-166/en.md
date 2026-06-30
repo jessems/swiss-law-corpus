@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordinance of 9 March 2007 on Telecommunications Services (OTS)"
 short: "OTS"
 lang: "en"
-version: "2026-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20260301/en/xml/fedlex-data-admin-ch-eli-cc-2007-166-20260301-en-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20260701/en/xml/fedlex-data-admin-ch-eli-cc-2007-166-20260701-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Telecommunications Services
 
 (OTS)
 
-of 9 March 2007 (Last amended on 1 March 2026)
+of 9 March 2007 (Last amended on 1 July 2026)
 
 The Swiss Federal Council,
 
@@ -476,7 +476,9 @@ Regular billing by post must be offered free of charge to customers not provided
 
 # Chapter 4[^48] Obligations Deriving from the Provision of Specific Services
 
-###### Art. 26a[^49] Transmission of numbers
+## Section 1 Transmission of Numbers[^49]
+
+###### Art. 26a[^50] …[^51]
 
 <sup>1</sup> Providers of the public telephony service which generate connections must ensure that at least one number in conformity with the Swiss E.164 numbering plan is transmitted as the telephone number of the calling line.
 
@@ -484,61 +486,102 @@ Regular billing by post must be offered free of charge to customers not provided
 
 <sup>3</sup> Providers of the public telephony service may enable their customers to transmit other numbers when the connection is established, provided they can demonstrate a right of use. If providers are aware that customers are transmitting numbers for which they do not have a right of use, they must take appropriate measures to prevent the transmission of these numbers.
 
-<sup>3bis</sup> If customers provide prima facie evidence that unauthorised third parties are using their numbers, the providers of a public telephony service may with the consent of the customers concerned block calls that transmit the relevant numbers. The foregoing does not apply to calls that are actually made from the connections of the customers concerned.[^50]
+<sup>3bis</sup> If customers provide prima facie evidence that unauthorised third parties are using their numbers, the providers of a public telephony service may with the consent of the customers concerned block calls that transmit the relevant numbers. The foregoing does not apply to calls that are actually made from the connections of the customers concerned.[^52]
 
 <sup>4</sup> Transmitted numbers must be provided with an identifier which indicates whether they are based on information from the calling customer or on information from the provider generating the connection, and whether the latter has verified the customer’s number information.
 
 <sup>5</sup> No numbers from the ranges 0900, 0901 or 0906 shall be transmitted as numbers of calling lines.
 
-<sup>6</sup> If providers are aware that a transmitted number is invalid or is being used without the right to do so, or if it is a number in accordance with paragraph 5, they must take appropriate measures and coordinate among themselves to prevent the transmission of this number or to prevent the call from being made.[^51]
+<sup>6</sup> If providers are aware that a transmitted number is invalid or is being used without the right to do so, or if it is a number in accordance with paragraph 5, they must take appropriate measures and coordinate among themselves to prevent the transmission of this number or to prevent the call from being made.[^53]
 
-###### Art. 27[^52] Access to the emergency call services
+## Section 2 Emergency, Assistance and Advisory Services[^54]
 
-<sup>1</sup> Access to the emergency call services under Article 28 of the Ordinance of 6 October 1997[^53] on Addressing Resources in the Telecommunications Sector (TSRO) must be guaranteed from every telephone connection and must be free of charge. A flat-rate charge of 20 cents per call may be imposed for telephone assistance for adults.
+###### Art. 27[^55] Access
 
-<sup>2</sup> Providers of services of the universal service by satellite mobile communications to which the International Telecommunication Union has allocated addressing resources need only guarantee free-of-charge access to the European emergency number 112.
+<sup>1</sup>
 
-###### Art. 28[^54] Routing of emergency calls
+Providers of the public telephony service must guarantee direct access from every telephone connection to:
 
-Providers of the public telephony service must assure the routing of emergency calls to the emergency services specified in Article 28 TSRO[^55].
+- a. emergency services in accordance with Article 28 of the Ordinance of 6 October 1997[^56] on Addressing Resources in the Telecommunications Sector (TSRO);
+- b. assistance and advisory services in accordance with Article 28*a* TSRO;
+- c. air rescue services in accordance with Article 29 TSRO; and
+- d. European harmonised services in accordance with Article 31*b* TSRO.
 
-###### Art. 29[^56] Location of emergency calls
+<sup>2</sup> They must guarantee access free of charge.
 
-<sup>1</sup> As far as the chosen technology permits, on-line caller location must be guaranteed for calls to the emergency services specified in Article 28 TSRO[^57]. This must also be guaranteed for customers who have chosen not to be entered in a public directory.
+<sup>3</sup> Providers of satellite mobile communication services within the universal service to which the International Telecommunication Union has allocated addressing resources need only guarantee free-of-charge access to the European emergency call service (Art. 28 para. 1 let. a TSRO).
 
-<sup>2</sup> Device-specific location functions may be activated during an emergency call even without the express consent of the customer. Insofar as the selected technology permits, they must be deactivated again after the emergency call has ended.
+###### Art. 28[^57] Routing
 
-<sup>3</sup> On request, OFCOM may designate other numbers exclusively for emergency services of the police, fire brigade, ambulance and rescue services for which caller location must be possible. OFCOM shall publish a list of these numbers.
+<sup>1</sup> Providers of the public telephony service must ensure the routing of calls to the control centres of the services referred to in Articles 28–29 TSRO[^58].
 
-###### Art. 29a[^58] Location of emergency calls: <br>Obligations of mobile telephony licensees
+<sup>2</sup> They must ensure that calls to the European harmonised services referred to in Article 31*b* TSRO can be answered by the same centres that receive calls to the corresponding services under Articles 28–29 TSRO.
 
-<sup>1</sup> In the case of emergency calls to the European emergency number from suitably equipped vehicles (eCall112), mobile telephony licensees must extract the minimum set of data (MSD) from the voice channel and make it available for the location service.
+###### Art. 28a[^59] Obligations of providers regarding emergency services
+
+<sup>1</sup> Providers of the public telephony service must prioritise access to emergency services over other calls.
+
+<sup>2</sup> Access must not be interrupted by prioritised telecommunications services for security communication (Art. 90 para. 2).
+
+<sup>3</sup> Providers must take measures, using appropriate technical means, to prevent disruption of the proper establishment of calls to emergency service control centres, in particular those caused by erroneous calls.
+
+<sup>4</sup> They must inform each other if access to emergency services is disrupted and the provider establishing the erroneous calls needs to be identified so that the disruption can be rectified.
+
+<sup>5</sup> They may temporarily disconnect customers from the telecommunications network to ensure the availability of emergency services. They must inform the affected customers of the disconnection from the network without delay, provided these customers can be reached.
+
+<sup>6</sup> Mobile telephony licensees must additionally ensure access to emergency services within the public telephony service by means of real-time text (RTT).
+
+## Section 3 Caller Location Information[^60]
+
+###### Art. 29[^61] Principles
+
+<sup>1</sup> As far as the chosen technology permits, information on the caller’s location must be provided in real time for calls to emergency services.
+
+<sup>2</sup> Device-specific location functions may be activated during calls to emergency services, even without the customer’s express consent.
+
+<sup>3</sup>
+
+On application, OFCOM shall declare paragraphs 1 and 2 to be applicable:
+
+- a. to calls to assistance and advisory services or air rescue services, provided an internationally recognised or country-specific identifier is available and the service or third parties are required to be able to intervene on site;
+- b. when calls to assistance and advisory services or air rescue services are forwarded to an emergency service for the purpose of intervention by that service, provided an internationally recognised or country-specific identifier is available;
+- c. when calls to emergency services are forwarded to an air rescue service or a recognised organisation such as the military or transport police.
+
+<sup>4</sup> OFCOM shall determine the date from which real-time caller location must be guaranteed and the location function must be activated.
+
+<sup>5</sup> It shall publish the list of services and authorised organisations referred to in paragraph 3 and the date referred to in paragraph 4.
+
+###### Art. 29a[^62] Obligations of mobile telephony licensees[^63]
+
+<sup>1</sup> In the case of emergency calls to the European emergency number from suitably equipped vehicles (eCall112/NGeCall112), mobile telephony licensees must extract the minimum set of data (MSD) and make it available for the caller location service.[^64]
 
 <sup>2</sup> In the case of emergency calls using the device and operating system-specific location function and voice channel-independent transmission of location information (Advanced Mobile Location, AML), they must make the location information available for the location service.
 
-###### Art. 29b[^59] Location of emergency calls: Operating a caller location service
+###### Art. 29b[^65] Operating a caller location service[^66]
 
-<sup>1</sup> The universal service licensee, in co-operation with the other public telephony service providers and for the benefit of the alarm centres, shall operate a caller location service. This service must also be accessible for alarm centres that are not connected to the universal service licensee.
+<sup>1</sup> The universal service licensee shall operate a caller location service in collaboration with other providers of the public telephony service. This service must be available to the control centres of the emergency services and the organisations specified in Article 29 paragraph 3. This also applies where a control centre of one of these organisations is not connected to the universal service licensee.[^67]
 
-<sup>2</sup> The co-operation between the universal service licensee and the other public telephony service providers and the use of the caller location service by the alarm centres is based on the cost-oriented principles indicated in Article 54.
+<sup>2</sup> The collaboration between the universal service licensee and the other providers of the public telephony service and the use of the caller location service by the control centres of the emergency services and the organisations specified in Article 29 paragraph 3 shall be based on Article 54.[^68]
 
 <sup>3</sup> The providers of the public telephony service shall bear the investment and operating costs for providing caller location.
 
 <sup>4</sup> The recurring costs of providing the service shall be settled among the public telephony service providers at wholesale level based on the number of emergency calls to be expected annually.
 
-<sup>5</sup> The alarm centres shall bear only the costs of using the caller location service.
+<sup>5</sup> The control centres of the emergency services and the organisations specified in Article 29 paragraph 3 shall bear only the costs of using the caller location service.[^69]
 
-###### Art. 30[^60] Special provisions concerning emergency calls
+###### Art. 30[^70] Voice over Internet Protocol (VoIP)
 
-<sup>1</sup> If, in the case of voice transmission over internet protocol, correct routing and caller identification of emergency calls is not technically possible for every location, they must be guaranteed only for calls from the main location cited in the subscription contract.
+<sup>1</sup> Providers of the public telephony service must ensure routing and caller location information in the case of VoIP via their own telephone connections, provided this is possible with justifiable outlay and is supported by the customers’ infrastructure.
 
-<sup>2</sup> Public telephony service providers must ensure that customers are informed of this limitation and have explicitly confirmed that they are aware of it. They shall inform the customers that whenever possible a means of communication should be used with which correct routing and caller identification of emergency calls is technically possible.
+<sup>2</sup> If this is not possible for a particular location, the provision of routing and caller location information need only be ensured for calls made from the main location specified in the subscription contract.
 
-<sup>2</sup> If the chosen technology so permits, in extraordinary situations emergency calls must not be interrupted by priority treatment of civil telecommunications traffic by customers who have important duties to perform in such situations.
+<sup>3</sup> Providers must inform customers of any restrictions and obtain their express confirmation that they have acknowledged these restrictions.
 
-<sup>3</sup> Emergency calls must not be interrupted by prioritised telecommunications services for security communication (Art. 90 para. 2).
+<sup>4</sup> Providers must advise customers that, wherever possible, they should use a means of communication that is technically capable of enabling correct routing and caller location information when accessing the services referred to in Articles 28–29 and 31*b* TSRO[^71].
 
-###### Art. 31[^61] Modalities of directory data provision
+## Section 4 Further Obligations[^72]
+
+###### Art. 31[^73] Modalities of directory data provision
 
 <sup>1</sup> Public telephony service providers are obliged to provide those entitled in accordance with Article 21 paragraph 2 TCA both online access to the minimum data from directory entries pertaining to their customers and the transmission of data en bloc, with the option of at least daily updates.
 
@@ -550,11 +593,11 @@ Providers of the public telephony service must assure the routing of emergency c
 
 <sup>1</sup>
 
-Public telephony service providers must guarantee the communication capability of this service (Art. 21*a* para. 1 TCA). They must guarantee interconnection directly or indirectly. It shall comply with the provisions concerning:[^62]
+Public telephony service providers must guarantee the communication capability of this service (Art. 21*a* para. 1 TCA). They must guarantee interconnection directly or indirectly. It shall comply with the provisions concerning:[^74]
 
 - a. transparency of the basic offering (Art. 53 paras. 1, 2 and 4);
 - b. publication of the technical and commercial conditions in respect of the providers requesting interconnection (Art. 61);
-- c.[^63] interfaces (Art. 55).
+- c.[^75] interfaces (Art. 55).
 
 <sup>2</sup> The procedure in the event of disputes concerning interoperability is based, *mutatis mutandis*, on Articles 70–74.
 
@@ -566,13 +609,13 @@ Public telephony service providers must guarantee the communication capability o
 
 <sup>2</sup> The connection charges charged to the hearing or visually impaired and persons with limited mobility within the framework of these services shall not be discriminatory in comparison with the standard tariffs.
 
-# Chapter 4a Number Portability[^64]
+# Chapter 4a Number Portability[^76]
 
-###### Art. 34[^65] Applicability
+###### Art. 34[^77] Applicability
 
-Articles 34*a*–34*e* apply to the portability of numbers in the E.164 numbering plan[^66], with the exception of pager services.
+Articles 34*a*–34*e* apply to the portability of numbers in the E.164 numbering plan[^78], with the exception of pager services.
 
-###### Art. 34a[^67] Number portability between telecommunications service providers
+###### Art. 34a[^79] Number portability between telecommunications service providers
 
 <sup>1</sup> Telecommunications service providers must offer their customers the possibility of keeping their numbers if they change provider within the same category of telecommunications services.
 
@@ -588,7 +631,7 @@ The categories are:
 
 <sup>4</sup> OFCOM shall issue the required technical and administrative regulations.
 
-###### Art. 34b[^68] Costs
+###### Art. 34b[^80] Costs
 
 <sup>1</sup> Telecommunications service providers that are required to guarantee number portability shall bear the costs of doing so.
 
@@ -596,19 +639,19 @@ The categories are:
 
 <sup>3</sup> The providers shall regulate the coverage of costs that are associated with directing connections to the transferred numbers in their interconnection agreements.
 
-###### Art. 34c[^69] Change in the location of the connection
+###### Art. 34c[^81] Change in the location of the connection
 
 Telecommunications service providers may offer their customers the option of keeping their number in the event of a change in the location of the connection.
 
-###### Art. 34d[^70] Guaranteeing transmission
+###### Art. 34d[^82] Guaranteeing transmission
 
 Telecommunications service providers that offer number portability must guarantee the transmission of the number in accordance with Article 26a paragraph 2.
 
-###### Art. 34e[^71] Access to information
+###### Art. 34e[^83] Access to information
 
 Telecommunications service providers that are required to guarantee number portability must give other providers access to the information that ensures correct connection direction to the ported numbers.
 
-# Chapter 4b[^72] Free Choice of Provider for National and International Connections
+# Chapter 4b[^84] Free Choice of Provider for National and International Connections
 
 ###### Art. 34f
 
@@ -620,7 +663,7 @@ Telecommunications service providers that are required to guarantee number porta
 
 # Chapter 5 Value-Added Services
 
-###### Art. 35[^73] Scope of application
+###### Art. 35[^85] Scope of application
 
 <sup>1</sup> In this Chapter, only Articles 39*a* and 39*b* paragraph 2 apply to value-added services which are provided via E.164 numbering plan addressing resources of the type 0800 (free numbers), 00800 (international free numbers) and 084x (shared-cost numbers).
 
@@ -630,17 +673,17 @@ Telecommunications service providers that are required to guarantee number porta
 
 <sup>1</sup> Value-added services must be clearly identifiable to users.
 
-<sup>2</sup> For the provision of value-added services via addressing resources of the E.164 numbering plan, only individually allocated numbers in accordance with Articles 24*b*–24*i* TSRO[^74] and short numbers in accordance with Articles 29–32 and 54 TSRO shall be used.[^75]
+<sup>2</sup> For the provision of value-added services via addressing resources of the E.164 numbering plan, only individually allocated numbers in accordance with Articles 24*b*–24*i* TSRO[^86] and short numbers in accordance with Articles 30, 31*a* and 32 TSRO shall be used.[^87]
 
 <sup>3</sup> For the provision of value-added services via SMS or MMS, only short numbers in accordance with Articles 15*a*–15*f* TSRO shall be used.
 
-<sup>3bis</sup> Holders of numbers under paragraphs 2 and 3 are also deemed to be providers of value-added services even if they do not offer the services themselves.[^76]
+<sup>3bis</sup> Holders of numbers under paragraphs 2 and 3 are also deemed to be providers of value-added services even if they do not offer the services themselves.[^88]
 
 <sup>4</sup> Value-added services which are offered neither via addressing resources of the E.164 numbering plan nor via SMS or MMS must be clearly and explicitly declared as value-added services.
 
 <sup>5</sup> Value-added services with erotic or pornographic content must belong to a separate category clearly identifiable for customers.
 
-###### Art. 37[^77] Obligation regarding headquarters or permanent establishment
+###### Art. 37[^89] Obligation regarding headquarters or permanent establishment
 
 Providers of value-added services must have a headquarters or a permanent establishment in Switzerland.
 
@@ -661,7 +704,7 @@ Provided the possibility of disputing their bill exists, customers may require t
 
 <sup>4</sup> If a customer disputes a bill for value-added services, the provider of telecommunications services may not block the connection or cancel the contract before the dispute is resolved. This applies even if the value-added service is not provided via a telecommunications service but is merely offered via the latter. However, the provider of telecommunications services may block access to value-added services.
 
-###### Art. 39 Price ceilings for value-added services in general[^78]
+###### Art. 39 Price ceilings for value-added services in general[^90]
 
 <sup>1</sup> In the case of value-added services, basic or fixed charges shall not exceed 100 francs.
 
@@ -671,23 +714,23 @@ Provided the possibility of disputing their bill exists, customers may require t
 
 <sup>4</sup> In the case of value-added services, the sum of all charges (basic charge, fixed charges and time-dependent charges) per connection or per registration shall not exceed 400 francs.
 
-###### Art. 39a[^79] Maximum prices for value-added services of type 084x, 0800 <br>and 00800[^80]
+###### Art. 39a[^91] Maximum prices for value-added services of type 084x, 0800 <br>and 00800[^92]
 
-<sup>1</sup> For connections to numbers of type 084x, telecommunications service providers may only charge their customers a time-dependent price of a maximum of 7.5 cents per minute (excluding value added tax). Calls are charged on a per second basis. The final amount may be rounded up to the nearest 10 cents.[^81]
+<sup>1</sup> For connections to numbers of type 084x, telecommunications service providers may only charge their customers a time-dependent price of a maximum of 7.5 cents per minute (excluding value added tax). Calls are charged on a per second basis. The final amount may be rounded up to the nearest 10 cents.[^93]
 
 <sup>2</sup> Telecommunications service providers may not charge their customers for connections to numbers of type 0800 and 00800.
 
-###### Art. 39b[^82] Price transparency in the case of value-added services
+###### Art. 39b[^94] Price transparency in the case of value-added services
 
-<sup>1</sup> For connections to numbers of type 090x and to short numbers under Articles 29–32 and 54 TSRO[^83], telecommunications service providers may only charge their customers the price agreed between the holder of the number and the provider operating the number for a call to the number and which is disclosed in accordance with Articles 11*a* and 13*a* PIO[^84]. The final amount may be rounded up to the nearest 10 cents. For connections to numbers of type 090x, time-dependent charges must be billed on a per second basis.
+<sup>1</sup> For connections to numbers of type 090x and to short numbers under Articles 29–32 and 54 TSRO[^95], telecommunications service providers may only charge their customers the price agreed between the holder of the number and the provider operating the number for a call to the number and which is disclosed in accordance with Articles 11*a* and 13*a* PIO[^96]. The final amount may be rounded up to the nearest 10 cents. For connections to numbers of type 090x, time-dependent charges must be billed on a per second basis.
 
 <sup>2</sup> No surcharges may be added to prices regulated in paragraph 1 and Article 39*a* for connections to numbers of type 0800, 00800, 084x, 0878, 090x and short numbers under Articles 29–32 and 54 TSRO.
 
 ###### Art. 40 Blocking access to value-added services
 
-<sup>1</sup> Telecommunications service providers shall enable their customers to block outgoing connections to numbers of type 0900, 0901 or 0906 individually for each type of number.[^85]
+<sup>1</sup> Telecommunications service providers shall enable their customers to block outgoing connections to numbers of type 0900, 0901 or 0906 individually for each type of number.[^97]
 
-<sup>2</sup> Telecommunications service providers who offer access to short numbers for SMS and MMS services (Art. 15*a*-15*f* TSRO[^86]) shall enable their customers to block access to all SMS and MMS services or only to services with erotic or pornographic content. Reception of the corresponding SMS and MMS services must also be blocked.[^87]
+<sup>2</sup> Telecommunications service providers who offer access to short numbers for SMS and MMS services (Art. 15*a*-15*f* TSRO[^98]) shall enable their customers to block access to all SMS and MMS services or only to services with erotic or pornographic content. Reception of the corresponding SMS and MMS services must also be blocked.[^99]
 
 <sup>3</sup> Telecommunications service providers shall enable their customers to block outgoing connections to all value-added services in accordance with Article 35 paragraph 2 or only to those with erotic or pornographic content.
 
@@ -695,11 +738,11 @@ Provided the possibility of disputing their bill exists, customers may require t
 
 <sup>5</sup> Telecommunications service providers in accordance with paragraphs 1, 2 and 3 shall inform their customers of these call blocking options on conclusion of the contract and thereafter at least once a year.
 
-###### Art. 41[^88] Protection of minors
+###### Art. 41[^100] Protection of minors
 
 <sup>1</sup> Telecommunications service providers shall block access to value-added services to customers or users under 16 years of age provided their age is known to the provider.
 
-<sup>2</sup> The access to the services in accordance with Articles 25–34 TSRO[^89] must remain guaranteed.
+<sup>2</sup> The access to the services in accordance with Articles 25–34 TSRO[^101] must remain guaranteed.
 
 <sup>3</sup> The providers shall only unblock access if the parent or legal guardian of the person concerned gives consent.
 
@@ -733,7 +776,7 @@ It may assign the task of dispute resolution to the Agent if the Agent:
 - c. undertakes to perform its duty independently, objectively, transparently and efficiently, and ensures that the persons entrusted with the resolution of disputes are in possession of the necessary professional qualifications;
 - d. guarantees the transparency of its activity to OFCOM and the public and undertakes to publish an annual report on its activities.
 
-<sup>3</sup> OFCOM appoints the Agent for a limited term. It may carry out a public invitation to tender which is not subject to Articles 32 ff. of the Ordinance of 11 December 1995[^90] on Public Procurement.
+<sup>3</sup> OFCOM appoints the Agent for a limited term. It may carry out a public invitation to tender which is not subject to Articles 32 ff. of the Ordinance of 11 December 1995[^102] on Public Procurement.
 
 <sup>4</sup> The transfer takes place in the form of a contract under administrative law.
 
@@ -782,25 +825,25 @@ An application for dispute resolution is permitted only if:
 
 <sup>2</sup> Providers of telecommunications or value-added services shall on request provide the dispute resolution service with the telecommunications traffic data necessary for resolution of the dispute and the other personal data of their customers provided they hold such data.
 
-<sup>3</sup> Providers of telecommunications services shall inform their customers of the existence of the dispute resolution service on every bill. For customers with a connection with prepayment for services, they shall do this each time the user account is charged. Each time information is provided it shall be pointed out that the dispute resolution service is also competent for disputes in the area of value-added services.[^91]
+<sup>3</sup> Providers of telecommunications services shall inform their customers of the existence of the dispute resolution service on every bill. For customers with a connection with prepayment for services, they shall do this each time the user account is charged. Each time information is provided it shall be pointed out that the dispute resolution service is also competent for disputes in the area of value-added services.[^103]
 
 ###### Art. 48 Data protection
 
-<sup>1</sup> The dispute resolution service may process the personal data of parties to the dispute if this is necessary to fulfil its mission and to receive the payment for which the parties are responsible. It may conserve this data for a maximum of five years after the dispute resolution procedure is concluded.[^92]
+<sup>1</sup> The dispute resolution service may process the personal data of parties to the dispute if this is necessary to fulfil its mission and to receive the payment for which the parties are responsible. It may conserve this data for a maximum of five years after the dispute resolution procedure is concluded.[^104]
 
-<sup>2</sup> Persons performing a task for the dispute resolution service are bound by official secrecy in accordance with Article 320 of the Criminal Code[^93].[^94]
+<sup>2</sup> Persons performing a task for the dispute resolution service are bound by official secrecy in accordance with Article 320 of the Criminal Code[^105].[^106]
 
-<sup>3</sup> The dispute resolution service may request OFCOM to provide it with personal information that is necessary to resolve disputes. In particular, it may request information concerning administrative or criminal prosecutions or sanctions against a provider of telecommunications or value-added services.[^95]
+<sup>3</sup> The dispute resolution service may request OFCOM to provide it with personal information that is necessary to resolve disputes. In particular, it may request information concerning administrative or criminal prosecutions or sanctions against a provider of telecommunications or value-added services.[^107]
 
 <sup>4</sup> The dispute resolution service may publish its resolution proposals in full or in part on the internet, without referring to the identity of the parties. It shall publish a summary of its most important proposals.
 
-<sup>4bis</sup> It may publish statistics on the number of cases broken down according to providers of telecommunications and value-added services.[^96]
+<sup>4bis</sup> It may publish statistics on the number of cases broken down according to providers of telecommunications and value-added services.[^108]
 
-<sup>5</sup> It must communicate free of charge the personal data which it has available at the time of cessation of its dispute resolution activity to a new appointee or to OFCOM.[^97]
+<sup>5</sup> It must communicate free of charge the personal data which it has available at the time of cessation of its dispute resolution activity to a new appointee or to OFCOM.[^109]
 
 ###### Art. 49 Finance
 
-<sup>1</sup> The Federal Department for the Environment, Transport, Energy and Communications (DETEC) or the Agent shall set the fees for the procedure and the other sources of revenue to finance the dispute resolution service.[^98]
+<sup>1</sup> The Federal Department for the Environment, Transport, Energy and Communications (DETEC) or the Agent shall set the fees for the procedure and the other sources of revenue to finance the dispute resolution service.[^110]
 
 <sup>2</sup> The procedural fee demanded of customers must be low, except in the case of dispute resolution procedures that are clearly initiated in an abuse of the process.
 
@@ -831,7 +874,7 @@ If OFCOM establishes that the Agent is not fulfilling its obligations, it may:
 
 ## Section 1 General Provisions
 
-###### Art. 51[^99] Rights
+###### Art. 51[^111] Rights
 
 All telecommunications service providers are entitled to have access to the facilities and services of the provider with a dominant position in the market (the «dominant provider»).
 
@@ -839,13 +882,13 @@ All telecommunications service providers are entitled to have access to the faci
 
 <sup>1</sup> The dominant provider shall allow other providers access to the facilities, services and the corresponding information without discrimination.
 
-<sup>2</sup> Other providers must not be treated less favourably than business units, subsidiaries or other partners of the dominant provider.[^100]
+<sup>2</sup> Other providers must not be treated less favourably than business units, subsidiaries or other partners of the dominant provider.[^112]
 
-<sup>2bis</sup> The difference between the access prices offered by the dominant provider and its end customer prices must allow a comparable, efficient provider to achieve cost-covering revenues.[^101]
+<sup>2bis</sup> The difference between the access prices offered by the dominant provider and its end customer prices must allow a comparable, efficient provider to achieve cost-covering revenues.[^113]
 
 <sup>3</sup> The dominant provider may provide only the technical reserves that are necessary for current operation, maintenance and replacement of its own installations. On request it must allow other providers to inspect its installations and where applicable justify in writing why the capacities are not sufficient.
 
-<sup>4</sup> It shall process the orders of other providers immediately in the order in which they are received. It may reject an order if there are well-founded doubts that it corresponds to the actual requirements of the other provider.[^102]
+<sup>4</sup> It shall process the orders of other providers immediately in the order in which they are received. It may reject an order if there are well-founded doubts that it corresponds to the actual requirements of the other provider.[^114]
 
 ###### Art. 53 Transparency
 
@@ -859,7 +902,7 @@ All telecommunications service providers are entitled to have access to the faci
 
 <sup>5</sup> The dominant provider regularly publishes statistics on the access and co-location services it provides, with the relevant details of demand, actual availability and delivery periods. If services are comparable, it compares the details relating to its own customers with those for other providers.
 
-###### Art. 54[^103] Cost-oriented pricing: Principle
+###### Art. 54[^115] Cost-oriented pricing: Principle
 
 <sup>1</sup> The access prices may as a maximum be the costs causally linked to granting access to services and facilities in accordance with Article 11 paragraph 1 TCA (the relevant costs).
 
@@ -869,12 +912,12 @@ Unless otherwise provided, the calculation is based on the costs incurred by an 
 
 - a. The costs correspond to the replacement costs of modern equivalent assets (MEAs).
 - b. Account shall be taken of the long-term additional costs of the network components used and the long-term additional costs incurred solely due to access services (the long run incremental costs, LRIC).
-- c.[^104] The relevant pro rata joint costs shall be added, as well as a constant mark-up for common costs.
+- c.[^116] The relevant pro rata joint costs shall be added, as well as a constant mark-up for common costs.
 - d. A return, at the rate customary in the sector, on the capital used for investments is also added.
 
 <sup>3</sup> Access services must be charged and billed separately from other services.
 
-###### Art. 54a[^105] Cost-oriented pricing: Valuation of cable ducts
+###### Art. 54a[^117] Cost-oriented pricing: Valuation of cable ducts
 
 <sup>1</sup> The costs of the cable ducts are determined based on the costs incurred by the dominant provider for maintaining and modifying the cable ducts.
 
@@ -889,17 +932,17 @@ The invested capital is the average capital employed; this is calculated accordi
 - a. In the first calculation year, the average capital employed is calculated by, reducing half of replacement investment made by an efficient provider in the cable duct infrastructure by the infrastructure maintenance and modification ratio and increasing it by the investments made by the dominant provider in the previous year.
 - b. In the following years, the average capital employed is calculated by indexing the previous year value using a averaged production cost index for the categories of utility line and surfacing construction work in a ratio of 7:3; this value is then reduced by the infrastructure maintenance and modification ratio and increased by the investments made by the dominant provider in the previous year.
 
-###### Art. 54b[^106] Cost-oriented pricing: lower price limit
+###### Art. 54b[^118] Cost-oriented pricing: lower price limit
 
 <sup>1</sup> A lower price limit applies to the access prices calculated in accordance with Articles 54 and 54*a*.
 
 <sup>2</sup> The lower price limit corresponds to the costs to an efficient provider comprising the short-term additional costs of network components used, the short-term additional costs incurred solely due to access services, and the joint and common costs (short run incremental costs plus, SRIC+).
 
-###### Art. 54c[^107] Cost-oriented pricing: price-related discrimination
+###### Art. 54c[^119] Cost-oriented pricing: price-related discrimination
 
 If the application of Articles 54–54*b* fails to generate cost-covering revenues in accordance with Article 52 paragraph 2<sup>bis</sup>, the relevant access prices shall be calculated by reducing the turnovers that the dominant provider achieves with the end customer services provided on the basis of the form of access concerned by the downstream costs of providing these services and thereafter breaking the results down into a single unit (retail minus).
 
-###### Art. 55[^108] Interfaces
+###### Art. 55[^120] Interfaces
 
 <sup>1</sup> OFCOM shall publish a list of recommended interfaces for access and their technical specifications. Internationally harmonised interfaces shall be given priority.
 
@@ -959,11 +1002,11 @@ If the calculation of the replacement costs of modern equivalent assets under Ar
 - a. The difference in value between the assets is derived from the difference in the revenues that can be achieved in the end customer market, taking account of the difference in the variable downstream costs.
 - b. The different potential revenues and the variable downstream costs relate to the services and bundles of services that are provided by the different assets.
 - c. A quotient must be obtained from the various values, the numerator of which is the value of the assets based on the twisted metallic pair and the denominator of which is the value of the modern equivalent assets (quotient method).
-- d. The replacement costs are calculated by multiplying the quotient by the replacement costs of the modern equivalent assets.[^109]
+- d. The replacement costs are calculated by multiplying the quotient by the replacement costs of the modern equivalent assets.[^121]
 
-<sup>4</sup> In the case of access to a partial section, the dominant provider may keep free the reserve space in its installations with distribution equipment which it needs to meet its expected customers’ demand in the near future for services provided via the distribution installation. On request, it shall disclose the expected demand and the reserve space and provide justification for these.[^110]
+<sup>4</sup> In the case of access to a partial section, the dominant provider may keep free the reserve space in its installations with distribution equipment which it needs to meet its expected customers’ demand in the near future for services provided via the distribution installation. On request, it shall disclose the expected demand and the reserve space and provide justification for these.[^122]
 
-###### Art. 59 and 60[^111]
+###### Art. 59 and 60[^123]
 
 ###### Art. 61 Interconnection
 
@@ -983,7 +1026,7 @@ The dominant provider of the public telephony service shall provide at least the
 - c. access to the value-added services 08xx and 09xx;
 - d. the physical connection between the telecommunication installations of different providers as required for the connection of services.
 
-<sup>3</sup> In addition to minute and call-based access prices, the dominant provider shall offer capacity-based access prices (capacity-based charges) based on the maximum bandwidth used by the interconnection partner.[^112]
+<sup>3</sup> In addition to minute and call-based access prices, the dominant provider shall offer capacity-based access prices (capacity-based charges) based on the maximum bandwidth used by the interconnection partner.[^124]
 
 <sup>4</sup>
 
@@ -991,7 +1034,7 @@ If the calculation of the replacement costs of modern equivalent assets in accor
 
 - a. When the price is calculated for the first time, the costs in accordance with Article 54 paragraph 2 shall be based two thirds on the last-used previous assets and one third on the new assets.
 - b. In the following year, the costs in accordance with Article 54 paragraph 2 shall be based one third on the last-used previous assets and two thirds on the new assets.
-- c. In the following years, the costs in accordance with Article 54 paragraph 2 shall be based in their entirety on the new assets.[^113]
+- c. In the following years, the costs in accordance with Article 54 paragraph 2 shall be based in their entirety on the new assets.[^125]
 
 ###### Art. 62 Leased lines
 
@@ -1009,7 +1052,7 @@ If the calculation of the replacement costs of modern equivalent assets in accor
 
 - a. When the price is calculated for the first time, the costs in accordance with Article 54 paragraph 2 shall be based two thirds on the last-used previous assets and one third on the new assets.
 - b. In the following year, the costs in accordance with Article 54 paragraph 2 shall be based one third on the last-used previous assets and two thirds on the new assets.
-- c. In the following years, the costs in accordance with Article 54 paragraph 2 shall be based in their entirety on the new assets.[^114]
+- c. In the following years, the costs in accordance with Article 54 paragraph 2 shall be based in their entirety on the new assets.[^126]
 
 ###### Art. 63 Access to cable ducts
 
@@ -1030,7 +1073,7 @@ The dominant provider’s online system shall provide other providers with the f
 
 ## Section 3 Access Agreements and Procedure
 
-###### Art. 63a[^115] Scope of application
+###### Art. 63a[^127] Scope of application
 
 Articles 64-68 only apply to access agreements with a dominant provider.
 
@@ -1075,7 +1118,7 @@ An exception is the use of information to the effect that a customer has freely 
 
 If requested, OFCOM shall allow consultation of access agreements and decisions.
 
-###### Art. 69[^116]
+###### Art. 69[^128]
 
 ###### Art. 70 Application for a decision concerning access
 
@@ -1085,10 +1128,10 @@ An application for a decision concerning access must include:
 
 - a. the requests;
 - b. the main facts;
-- c.[^117] the form provided by OFCOM, if the application is justified by the dominant position of the opponent of the application and the latter disputes the dominant position.
-- d.[^118] ...
+- c.[^129] the form provided by OFCOM, if the application is justified by the dominant position of the opponent of the application and the latter disputes the dominant position.
+- d.[^130] ...
 
-<sup>2</sup> ...[^119]
+<sup>2</sup> ...[^131]
 
 <sup>3</sup> OFCOM shall conduct the examination. If it deems the application to be incomplete or unclear, it shall allow the applicant a brief period to make an improvement. It shall inform the applicant that it will make a proposal to ComCom not to assess the application if the deficiency is not rectified within this period.
 
@@ -1112,7 +1155,7 @@ Within the framework of its examination, OFCOM may institute conciliation procee
 
 <sup>3</sup> If the dominant provider cannot provide evidence of compliance with cost-orientation, ComCom decides on the basis of comparable values in the market and in the sector. It may also decide prices on the basis of its own pricing and costing models or other appropriate methods, in particular if no suitable comparable values are available.
 
-# Chapter 8 Use of Land in Public Use, Other Connections and Joint Use[^120]
+# Chapter 8 Use of Land in Public Use, Other Connections and Joint Use[^132]
 
 ###### Art. 75 Co-ordination with other building projects
 
@@ -1151,21 +1194,21 @@ The costs of the relocation are generally borne by the provider. Owners of land 
 
 <sup>4</sup> Article 76 paragraph 2 letter a is not applicable to roads, with the exception of access roads.
 
-###### Art. 78a[^121] Joint use of existing installations in the property’s connection lines
+###### Art. 78a[^133] Joint use of existing installations in the property’s connection lines
 
 The obligation of property owners under Article 35*a* paragraph 1 TCA to tolerate additional cable connections and under Article 35*b* paragraph 1 TCA to grant access to the building entry point and to tolerate the joint use of existing installations within the building also includes:
 
 - if there is sufficient capacity available: tolerating the joint use of the existing cable ducts that serve the property’s connection lines;
 - if there is insufficient capacity available: tolerating the installation of additional installations that serve the property’s connection lines.
 
-###### Art. 78b[^122] Joint use of existing installations in the building
+###### Art. 78b[^134] Joint use of existing installations in the building
 
 The obligation of property owners and telecommunications service providers under Article 35*b* paragraph 1 TCA to tolerate the joint use of existing installations within the building also includes tolerating:
 
 - a. the joint use of the power connections;
 - b. the installation of systems so that another provider that is jointly using the property’s installations can provide its telecommunications services.
 
-###### Art. 78c[^123] Common rules for the joint use of existing installations the property’s connection lines and the building’s systems
+###### Art. 78c[^135] Common rules for the joint use of existing installations the property’s connection lines and the building’s systems
 
 <sup>1</sup> If a telecommunications service provider wishes to jointly use existing installations in the property’s connection lines or the building’s systems in order to provide its own telecommunications services, it must notify the property owner and the existing providers.
 
@@ -1179,13 +1222,13 @@ The obligation of property owners and telecommunications service providers under
 
 <sup>6</sup> The procedure in the case of disputes relating to access to the building entry point and the joint use of installations within the building is governed by analogy by Articles 70–74.
 
-###### Art. 79[^124] Joint use of installations under Article 36 paragraph 2 TCA
+###### Art. 79[^136] Joint use of installations under Article 36 paragraph 2 TCA
 
 Appropriate compensation for the joint use of installations of other providers in accordance with Article 36 paragraph 2 TCA shall be the corresponding proportion of the total costs.
 
-# Chapter 9 Telecommunications Confidentiality and Data Protection and Protecting Children and Other Minors[^125]
+# Chapter 9 Telecommunications Confidentiality and Data Protection and Protecting Children and Other Minors[^137]
 
-###### Art. 80[^126] Processing traffic data
+###### Art. 80[^138] Processing traffic data
 
 <sup>1</sup>
 
@@ -1198,21 +1241,21 @@ Telecommunications service providers may process customers’ traffic data witho
 
 <sup>2</sup> They may only process traffic data for other purposes with the consent of the customers concerned or if the data is anonymised.
 
-###### Art. 81 Communication of data used for billing[^127]
+###### Art. 81 Communication of data used for billing[^139]
 
-<sup>1</sup> During the period in which they may dispute an invoice, customers may ask their telecommunications service provider to supply them with all the information used for billing. Where numbers of the calling connections are provided for this purpose, the last four digits of the numbers are not supplied.[^128]
+<sup>1</sup> During the period in which they may dispute an invoice, customers may ask their telecommunications service provider to supply them with all the information used for billing. Where numbers of the calling connections are provided for this purpose, the last four digits of the numbers are not supplied.[^140]
 
-<sup>2</sup> Data concerning calls to the telephone helpline for children and other minors in terms of Article 28 letter f TSRO[^129] may not be communicated.[^130]
+<sup>2</sup> Data concerning calls to the services specified in Articles 28*a* and 31*b* TSRO[^141] may not be communicated.[^142]
 
 <sup>3</sup> In the case of connections with prepayment for services, the data must be communicated on request within one month of charging of the fee.
 
 <sup>4</sup> If customers dispute the bill for a value-added service or do not pay it on time, the telecommunications service provider may communicate to the value-added services provider concerned the available personal data of these customers that is necessary to enforce the claim.
 
-###### Art. 82[^131] Communication of data to identify nuisance calls and unfair mass advertising
+###### Art. 82[^143] Communication of data to identify nuisance calls and unfair mass advertising
 
 <sup>1</sup>
 
-Where a customer credibly shows in writing they are the victim of nuisance calls or have received unfair advertising as defined in Article 3 paragraph 1 letter o, u or v of the Federal Act of 19 December 1986[^132] on Unfair Competition (UCA), the telecommunications service provider must supply the customer with the following data, provided it is available:
+Where a customer credibly shows in writing they are the victim of nuisance calls or have received unfair advertising as defined in Article 3 paragraph 1 letter o, u or v of the Federal Act of 19 December 1986[^144] on Unfair Competition (UCA), the telecommunications service provider must supply the customer with the following data, provided it is available:
 
 - a. the date, time and duration of the connections or date and time of the message;
 - b. the addressing resources, names and addresses of the customers whose connections were used for the calls or from which the unfair mass advertising was sent.
@@ -1221,9 +1264,9 @@ Where a customer credibly shows in writing they are the victim of nuisance calls
 
 <sup>3</sup> If nuisance calls are made or unfair advertising is sent from connections of customers of another telecommunications service provider, all the providers involved in the communication process must supply the required information to the provider required to provide information under paragraph 1.
 
-###### Art. 83[^133] Preventing unfair advertising
+###### Art. 83[^145] Preventing unfair advertising
 
-<sup>1</sup> Telecommunications service providers must protect their customers from receiving unfair advertising as defined in Article 3 paragraph 1 letter o, u or v UCA[^134], insofar as the state of the art allows.
+<sup>1</sup> Telecommunications service providers must protect their customers from receiving unfair advertising as defined in Article 3 paragraph 1 letter o, u or v UCA[^146], insofar as the state of the art allows.
 
 <sup>2</sup> They shall provide customers with suitable mechanism that the providers must operate. They shall inform customers when entering into the contract and once every year about the advantages and disadvantages this mechanism. The customers must be able to deactivate and reactivate the mechanism at any time free of charge.
 
@@ -1241,11 +1284,25 @@ Where a customer credibly shows in writing they are the victim of nuisance calls
 
 ###### Art. 84 Calling line identification
 
-<sup>1</sup> When technically feasible with justifiable outlay, telecommunications service providers must offer their customers a simple and free-of-charge facility for concealing – for individual calls or permanently – the indication of their number that appears on the called person’s equipment.
+<sup>1</sup> When technically feasible with proportionate outlay, telecommunications service providers must offer their customers a simple and free-of-charge facility for preventing their telephone number from being displayed on the call recipient’s device, either for individual calls or permanently.[^147]
 
 <sup>2</sup> They must expressly draw their customers’ attention to this facility when the subscription contract is concluded.
 
-<sup>3</sup> They must in all cases guarantee identification of the calling line for connections for which location must be guaranteed in accordance with Article 29 paragraph 1 and Article 90 paragraph 4 and for calls to the transcription service for the hearing impaired in accordance with Article 15 paragraph 1 letter e. Other than in the case of calls to their own fault service, no other customer shall be provided with an indication of the number of a caller who has requested suppression of the calling line identification.[^135]
+<sup>3</sup>
+
+In all cases, they must display the telephone number during calls to:
+
+- a. the emergency services;
+- b. the transcription service for the hearing-impaired referred to in Article 15 paragraph 1 letter e;
+- c. the numbers of the bodies referred to in Article 90 paragraph 5.[^148]
+
+<sup>4</sup> They may only deactivate the facility to prevent telephone number display if callers contact their own provider’s fault reporting service.[^149]
+
+<sup>5</sup> The services specified in Articles 28*a*, 29 and 31*b* TSRO[^150] and other recognised organisations, such as the military or transport police, may apply to OFCOM to require that callers’ numbers be displayed.[^151]
+
+<sup>6</sup> OFCOM shall determine the date from which the telephone number must be displayed.[^152]
+
+<sup>7</sup> It shall publish the list of services and organisations referred to in paragraph 5 whose applications have been approved, and the date referred to in paragraph 6.[^153]
 
 ###### Art. 85 Called line identification
 
@@ -1265,21 +1322,21 @@ When technically feasible with justifiable outlay, telecommunications service pr
 
 ###### Art. 88 Directories
 
-<sup>1</sup> Customers appearing in a directory shall have the right to indicate clearly therein that they do not wish to receive advertising communications from persons with whom they have no commercial relationship and that their particulars may not be communicated for direct canvassing.[^136]
+<sup>1</sup> Customers appearing in a directory shall have the right to indicate clearly therein that they do not wish to receive advertising communications from persons with whom they have no commercial relationship and that their particulars may not be communicated for direct canvassing.[^154]
 
-<sup>2 and <sup>3</sup></sup> ...[^137]
+<sup>2 and <sup>3</sup></sup> ...[^155]
 
 <sup>4</sup> Suppliers of online directories shall adopt the appropriate technical and organisational measures to prevent the contents of an entry or part of the directory from being changed or deleted by unauthorised persons.
 
-###### Art. 89[^138] Data protection legislation
+###### Art. 89[^156] Data protection legislation
 
-Provided this Ordinance does not contain any special regulations, the Federal Act of 25 September 2020[^139] on Data Protection applies.
+Provided this Ordinance does not contain any special regulations, the Federal Act of 25 September 2020[^157] on Data Protection applies.
 
-###### Art. 89a[^140] Information on protecting children and other minors
+###### Art. 89a[^158] Information on protecting children and other minors
 
 Internet access providers shall inform their customers about the options for protecting children and other minors on the internet. They shall provide individual support to their customers for using specific protection options.
 
-###### Art. 89b[^141] Prohibited pornography
+###### Art. 89b[^159] Prohibited pornography
 
 <sup>1</sup> Internet access providers shall ensure that they can receive communications from the Federal Office of Police referred to in Article 46*a* paragraph 3 first sentence TCA. They shall introduce the required measures immediately in their systems in response to the notifications.
 
@@ -1287,9 +1344,9 @@ Internet access providers shall inform their customers about the options for pro
 
 # Chapter 10 Vital National Interests
 
-## Section 1 Security Communication[^142]
+## Section 1 Security Communication[^160]
 
-###### Art. 90[^143] Services
+###### Art. 90[^161] Services
 
 <sup>1</sup>
 
@@ -1306,17 +1363,17 @@ Telecommunications service providers may be enlisted to support the bodies refer
 
 <sup>5</sup> On request by the bodies entitled to do so in accordance with Article 91, OFCOM shall determine the numbers for which caller location is to be guaranteed. For these numbers, the bodies receive access to the service referred to in Article 29*b*.
 
-###### Art. 91[^144]
+###### Art. 91[^162]
 
 ###### Art. 92 Providers
 
-<sup>1</sup> In principle, the bodies referred to in Article 47 paragraph 1 TCA shall order on a contractual basis the services that they require from the telecommunications service provider of their choice.[^145]
+<sup>1</sup> In principle, the bodies referred to in Article 47 paragraph 1 TCA[^163] shall order on a contractual basis the services that they require from telecommunications service providers of their choice.[^164]
 
-<sup>2</sup> If there is no bid made in response to an invitation to tender, the bodies may ask OFCOM, subject to submission of the tender documentation, to require a provider to provide the necessary services.[^146]
+<sup>2</sup> If no bids are submitted in response to a public invitation to tender, the bodies may ask OFCOM, subject to submission of the tender documentation, to require providers to supply the necessary services.[^165]
 
 <sup>3</sup> The Federal Council may require telecommunications service providers whose installations or services are of importance in extraordinary circumstances to prepare for such situations.
 
-###### Art. 93[^147] Compensation
+###### Art. 93[^166] Compensation
 
 <sup>1</sup> Compensation for telecommunications service providers for their services shall be contractually regulated with the bodies referred to in Article 47 paragraph 1 TCA. In principle, the customary market prices shall be considered for the required services.
 
@@ -1328,7 +1385,7 @@ Telecommunications service providers may be enlisted to support the bodies refer
 
 ## Section 2 Restriction of Telecommunications
 
-###### Art. 94[^148] Measures related to security communication[^149]
+###### Art. 94[^167] Measures related to security communication[^168]
 
 <sup>1</sup> Provided the chosen technology allows, DETEC may in exceptional situations order that civil telecommunications be restricted for the benefit of the bodies referred to in Article 47 paragraph 1 TCA.
 
@@ -1336,7 +1393,7 @@ Telecommunications service providers may be enlisted to support the bodies refer
 
 <sup>3</sup> Telecommunications service providers are authorised to partially restrict telecommunications for the benefit of the bodies referred to in Article 47 paragraph 1 TCA for no more than 36 hours if they find that their networks are overloaded. They shall notify OFCOM immediately.
 
-###### Art. 94a[^150] Measures to be taken in the event of power outages to ensure mobile communications
+###### Art. 94a[^169] Measures to be taken in the event of power outages to ensure mobile communications
 
 <sup>1</sup> Mobile telephony licensees may restrict mobile communications in the event of a power outage only to the extent required.
 
@@ -1364,7 +1421,7 @@ The following third-party services provided via the internet shall also not be r
 
 <sup>6</sup> Providers of the services referred to in paragraph 5 must inform mobile telephony licensees of services that may not be restricted.
 
-###### Art. 94b[^151] Contact point
+###### Art. 94b[^170] Contact point
 
 <sup>1</sup>
 
@@ -1375,13 +1432,13 @@ Mobile telephony licensees must operate a contact point to receive the following
 
 <sup>2</sup> They must publish the contact details for the contact point.
 
-###### Art. 95[^152] Preparatory measures
+###### Art. 95[^171] Preparatory measures
 
 <sup>1</sup> Federal Commission for Telematics in the field of Rescue and Security, together with telecommunications service providers, shall prepare the measures in accordance with Article 94 paragraphs 1 and 2.
 
 <sup>2</sup> The Confederation shall bear the costs of the preparatory measures, unless the restrictions in accordance with Article 94 prove to be commercially beneficial to providers.
 
-## Section 3[^153] Reporting Faults
+## Section 3[^172] Reporting Faults
 
 ###### Art. 96
 
@@ -1389,7 +1446,7 @@ Mobile telephony licensees must operate a contact point to receive the following
 
 <sup>2</sup> The National Emergency Operations Centre shall inform OFCOM of the faults reported.
 
-## Section 4[^154] Unauthorised Manipulation of Telecommunications Installations
+## Section 4[^173] Unauthorised Manipulation of Telecommunications Installations
 
 ###### Art. 96a Security measures
 
@@ -1408,11 +1465,11 @@ If they provide their customers with telecommunications installations, they shal
 
 The internet access providers shall operate a contact point to receive reports of unauthorised manipulation of telecommunications installations by means of telecommunications transmissions. They shall take appropriate measures to counter the manipulation within a reasonable time.
 
-###### Art. 96c[^155] Enforcement
+###### Art. 96c[^174] Enforcement
 
 OFCOM shall enforce the provisions of this Section in cooperation with the National Cyber Security Centre.
 
-## Section 5[^156] Security of Mobile Telephony Licensees’ Networks and Services
+## Section 5[^175] Security of Mobile Telephony Licensees’ Networks and Services
 
 ###### Art. 96d Applicability
 
@@ -1436,7 +1493,7 @@ Articles 96*e*–96*g* apply to mobile telephony networks that meet the internat
 
 <sup>2</sup> If there is justified suspicion of an infringement of the law and if it proves necessary to establish the circumstances, OFCOM may request the mobile telephony licensees to undergo an audit by a suitably qualified body at their expense or to have their telecommunications installations investigated.
 
-## Section 6[^157] Availability of Mobile Telephony Licensees’ Networks and Services in the event of a Power Outage
+## Section 6[^176] Availability of Mobile Telephony Licensees’ Networks and Services in the event of a Power Outage
 
 ###### Art. 96h Duty to prepare and scope of guarantee
 
@@ -1466,7 +1523,7 @@ If there is reasonable suspicion that a mobile telephony licensee is failing to 
 
 <sup>2</sup> It shall ensure the collection and processing of the data as well as all statistical work within the framework of paragraph 1.
 
-<sup>3</sup> Pursuant to the Federal Statistics Ordinance of 30 April 2025[^158], it shall co-ordinate its statistical work with the Federal Statistical Office and co-operate with that office.[^159]
+<sup>3</sup> Pursuant to the Federal Statistics Ordinance of 30 April 2025[^177], it shall co-ordinate its statistical work with the Federal Statistical Office and co-operate with that office.[^178]
 
 ###### Art. 98 Data collected by OFCOM
 
@@ -1529,9 +1586,9 @@ The persons entrusted with carrying out statistical work are subject to professi
 
 ###### Art. 104
 
-<sup>1</sup> Providers of international telecommunications services or providers whose services might cause damaging interference shall have the status of «Recognised Operating Agencies» as defined in Article 19 of the International Telecommunication Union Convention of 22 December 1992[^160] (ITU Convention).
+<sup>1</sup> Providers of international telecommunications services or providers whose services might cause damaging interference shall have the status of «Recognised Operating Agencies» as defined in Article 19 of the International Telecommunication Union Convention of 22 December 1992[^179] (ITU Convention).
 
-<sup>2</sup> The Secretary-General of the International Telecommunication Union (ITU) may recognise as «Sector Members» (Article 19, ITU Convention) other telecommunications service providers and other organisations or institutions with a registered office or commercial activities in Switzerland if they guarantee that they fulfil the ITU’s requirements.[^161]
+<sup>2</sup> The Secretary-General of the International Telecommunication Union (ITU) may recognise as «Sector Members» (Article 19, ITU Convention) other telecommunications service providers and other organisations or institutions with a registered office or commercial activities in Switzerland if they guarantee that they fulfil the ITU’s requirements.[^180]
 
 # Chapter 13 Final Provisions
 
@@ -1547,31 +1604,31 @@ The persons entrusted with carrying out statistical work are subject to professi
 
 ###### Art. 106 Repeal of current legislation
 
-The Ordinance on Telecommunications Services of 31 October 2001[^162] is repealed.
+The Ordinance on Telecommunications Services of 31 October 2001[^181] is repealed.
 
-###### Art. 106a[^163] Repeal of a further enactment
+###### Art. 106a[^182] Repeal of a further enactment
 
-The DETEC Ordinance of 15 December 1997[^164] on Telecommunications Services outside Residential Areas is repealed.
+The DETEC Ordinance of 15 December 1997[^183] on Telecommunications Services outside Residential Areas is repealed.
 
 ###### Art. 107 Amendment of current legislation
 
-...[^165]
+...[^184]
 
 ## Section 3 Transitional Provisions
 
-###### Art. 108[^166]
+###### Art. 108[^185]
 
-###### Art. 108a[^167]
+###### Art. 108a[^186]
 
-###### Art. 108b[^168] Transitional provision to the Amendment of 18 November 2020
+###### Art. 108b[^187] Transitional provision to the Amendment of 18 November 2020
 
 Providers of value-added services that do not have a registered office or a permanent settlement in Switzerland on the date that this Ordinance comes into force must designate a registered office or a permanent settlement in Switzerland within six months.
 
-###### Art. 108c[^169] Transitional provision to the Amendment of 16 November 2022
+###### Art. 108c[^188] Transitional provision to the Amendment of 16 November 2022
 
 Article 96*a* paragraphs 2 and 3 must be implemented by 1 January 2024 at the latest.
 
-###### Art. 108d[^170] Transitional provisions to the Amendment of 14 January 2026
+###### Art. 108d[^189] Transitional provisions to the Amendment of 14 January 2026
 
 <sup>1</sup> Mobile telephony licensees must implement the measures set out in Article 96*h* relating to emergency services by 31 January 2031, and the measures relating to other services by 31 January 2034.
 
@@ -1581,6 +1638,22 @@ They must report to OFCOM as follows:
 
 - a. They shall submit a plan for the implementation of the measures set out in Articles 94*a*, 96*h* and 96*i* by 31 January 2027.
 - b. They shall submit an interim progress report annually, starting on 31 January 2028 and ending on 31 January 2034.
+
+###### Art. 108e[^190] Transitional provision to the Amendment of 6 May 2026
+
+<sup>1</sup>
+
+Providers of the public telephony service must ensure the following within 12 months of this Amendment coming into force:
+
+- a. free-of-charge access to the services referred to in Article 27 paragraph 1;
+- b. routing in accordance with Article 28;
+- c. fulfilment of the obligations set out in Article 28*a* paragraphs 1–5.
+
+<sup>2</sup> Mobile telephony licensees must fulfil the obligation set out in Article 29*a* paragraph 1 within six months of this Amendment coming into force. They must ensure access in accordance with Article 28*a* paragraph 6 is available within 24 months of this Amendment coming into force.
+
+<sup>3</sup> Assistance and advisory services wishing to continue to avail themselves of caller location, device-specific location functions and the right to require the display of callers’ numbers must submit applications in accordance with Article 29 paragraph 3 and Article 84 paragraph 5 within six months of this Amendment coming into force. If OFCOM rejects the application, it shall determine the date from which caller location information must be deactivated. Deactivation must occur within 24 months of this Amendment coming into force. Until the deactivation date, assistance and advisory services may continue to use caller location information, and providers of the public telephony service must continue to ensure that the function is available.
+
+<sup>4</sup> For 12 months after this Amendment comes into force, providers of the public telephony service must ensure the availability of caller location information for numbers for which caller location must be guaranteed under Article 29 paragraph 3 OTS in the version of 1 January 2021[^191]. They must deactivate caller location information within six months of the expiry of this period.
 
 ## Section 4 Commencement
 
@@ -1640,125 +1713,146 @@ They must report to OFCOM as follows:
 [^46]: Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 5821).
 [^47]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
 [^48]: Previously before Art. 27.
-[^49]: Inserted by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 5821).
-[^50]: Inserted by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4161).
-[^51]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 July 2021 (AS 2020 6183).
-[^52]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^53]: SR 784.104
-[^54]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^55]: SR 784.104
-[^56]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^57]: SR 784.104
-[^58]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 July 2022 (AS 2020 6183; 2021 724).
-[^59]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021, except for para. 4, in force since 1 Jan. 2022 (AS 2020 6183; 2021 724).
-[^60]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^61]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^62]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^63]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^64]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^65]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^66]: Recommendation of the ITU-T. This recommendation may be obtained from the International Telecommunication Union, Place des Nations, 1211 Geneva.
-[^67]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^68]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^69]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^70]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^71]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^72]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^73]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021, para. 2 in force since 1 July 2021 (AS 2020 6183).
-[^74]: SR 784.104
+[^49]: Inserted by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^50]: Inserted by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 5821).
+[^51]: Repealed by No I of the O of 6 May 2026, with effect from 1 July 2026 (AS 2026 243).
+[^52]: Inserted by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4161).
+[^53]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 July 2021 (AS 2020 6183).
+[^54]: Inserted by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^55]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^56]: SR 784.104
+[^57]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^58]: SR 784.104
+[^59]: Inserted by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^60]: Inserted by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^61]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^62]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Juli 2022 (AS 2020 6183; 2021 724).
+[^63]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^64]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^65]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021, mit Ausnahme von Abs. 4, in Kraft seit 1. Jan. 2022 (AS 2020 6183; 2021 724).
+[^66]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^67]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^68]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^69]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^70]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^71]: SR 784.104
+[^72]: Inserted by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^73]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^74]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
 [^75]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^76]: Inserted by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4161).
+[^76]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
 [^77]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^78]: Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4161).
-[^79]: Inserted by No I of the O of 5 Nov. 2014, in force since 1 July 2015 (AS 2014 4161).
-[^80]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^81]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^82]: Inserted by No I of the O of 5 Nov. 2014 (AS 2014 4161). Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^83]: SR 784.104
-[^84]: SR 942.211
-[^85]: Amended by No I of the O of 18 Nov. 2020, in force since 1 July 2021 (AS 2020 6183).
+[^78]: Recommendation of the ITU-T. This recommendation may be obtained from the International Telecommunication Union, Place des Nations, 1211 Geneva.
+[^79]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^80]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^81]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^82]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^83]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^84]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^85]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021, para. 2 in force since 1 July 2021 (AS 2020 6183).
 [^86]: SR 784.104
-[^87]: Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4161).
-[^88]: Amended by No I of the O of 18 Nov. 2020, in force since 1 July 2021 (AS 2020 6183).
-[^89]: SR 784.104
-[^90]: [ AS 1996 518 ; 1997 2779 annex No II 5; 2002 886 , 1759 ; 2006 1667 , 5613 art. 30 para. 2 No 1; 2009 6149 No I and II; 2010 3175 annex 3 No 2; 2015 775 ; 2017 5161 annex 2 No II 3. AS 2020 691 art. 31 para. 1 No 1]. See now: the O of 12 Febr. 2020 ( SR 1 72.056.11 ).
-[^91]: Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 5821).
-[^92]: Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 5821).
-[^93]: SR 311.0
-[^94]: Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4161).
-[^95]: Second sentence amended by Annex 2 No II 87 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
-[^96]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^97]: Inserted by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 5821).
-[^98]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^99]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^100]: Amended by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
-[^101]: Inserted by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
-[^102]: Amended by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
-[^103]: Amended by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
-[^104]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^105]: Inserted by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
-[^106]: Inserted by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
-[^107]: Inserted by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
-[^108]: Amended by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
-[^109]: Amended by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
+[^87]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^88]: Inserted by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4161).
+[^89]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^90]: Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4161).
+[^91]: Inserted by No I of the O of 5 Nov. 2014, in force since 1 July 2015 (AS 2014 4161).
+[^92]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^93]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^94]: Inserted by No I of the O of 5 Nov. 2014 (AS 2014 4161). Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^95]: SR 784.104
+[^96]: SR 942.211
+[^97]: Amended by No I of the O of 18 Nov. 2020, in force since 1 July 2021 (AS 2020 6183).
+[^98]: SR 784.104
+[^99]: Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4161).
+[^100]: Amended by No I of the O of 18 Nov. 2020, in force since 1 July 2021 (AS 2020 6183).
+[^101]: SR 784.104
+[^102]: [ AS 1996 518 ; 1997 2779 annex No II 5; 2002 886 , 1759 ; 2006 1667 , 5613 art. 30 para. 2 No 1; 2009 6149 No I and II; 2010 3175 annex 3 No 2; 2015 775 ; 2017 5161 annex 2 No II 3. AS 2020 691 art. 31 para. 1 No 1]. See now: the O of 12 Febr. 2020 ( SR 1 72.056.11 ).
+[^103]: Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 5821).
+[^104]: Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 5821).
+[^105]: SR 311.0
+[^106]: Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4161).
+[^107]: Second sentence amended by Annex 2 No II 87 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^108]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^109]: Inserted by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 5821).
 [^110]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^111]: Repealed by No I of the O of 18 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6183).
+[^111]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
 [^112]: Amended by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
 [^113]: Inserted by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
-[^114]: Inserted by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
-[^115]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^116]: Repealed by No I of the O of 18 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6183).
-[^117]: Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 5821).
-[^118]: Repealed by No I of the O of 4 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 5821).
-[^119]: Repealed by No I of the O of 4 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 5821).
-[^120]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^121]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^122]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^123]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^124]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^125]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^126]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^127]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^128]: Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4161).
-[^129]: SR 784.104
-[^130]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^131]: Amended by No I of the O of 18 Nov. 2020, in force since 1 July 2021 (AS 2020 6183).
-[^132]: SR 241
-[^133]: Amended by No I of the O of 18 Nov. 2020, in force since 1 July 2021 (AS 2020 6183).
-[^134]: SR 241
-[^135]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^114]: Amended by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
+[^115]: Amended by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
+[^116]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^117]: Inserted by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
+[^118]: Inserted by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
+[^119]: Inserted by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
+[^120]: Amended by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
+[^121]: Amended by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
+[^122]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^123]: Repealed by No I of the O of 18 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6183).
+[^124]: Amended by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
+[^125]: Inserted by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
+[^126]: Inserted by No I of the O of 14 March 2014, in force since 1 July 2014 (AS 2014 729).
+[^127]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^128]: Repealed by No I of the O of 18 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6183).
+[^129]: Amended by No I of the O of 4 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 5821).
+[^130]: Repealed by No I of the O of 4 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 5821).
+[^131]: Repealed by No I of the O of 4 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 5821).
+[^132]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^133]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^134]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^135]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
 [^136]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^137]: Repealed by No I of the O of 5 Nov. 2014, with effect from 1 Jan. 2015 (AS 2014 4161).
-[^138]: Amended by Annex 2 No II 87 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
-[^139]: SR 235.1
-[^140]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^141]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^142]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^143]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^144]: Repealed by No I of the O of 18 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6183).
-[^145]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^146]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^147]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^148]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^149]: Amended by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
-[^150]: Inserted by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
-[^151]: Inserted by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
-[^152]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^153]: Amended by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
-[^154]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
-[^155]: Amended by No II 12 of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 746).
-[^156]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
-[^157]: Inserted by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
-[^158]: SR 431.011
-[^159]: Amended by Annex 3 No 13 of the Federal Statistics Ordinance of 30 April 2025, in force since 1 June 2025 (AS 2025 318).
-[^160]: SR 0.784.02
+[^137]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^138]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^139]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^140]: Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4161).
+[^141]: SR 784.104
+[^142]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^143]: Amended by No I of the O of 18 Nov. 2020, in force since 1 July 2021 (AS 2020 6183).
+[^144]: SR 241
+[^145]: Amended by No I of the O of 18 Nov. 2020, in force since 1 July 2021 (AS 2020 6183).
+[^146]: SR 241
+[^147]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^148]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^149]: Inserted by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^150]: SR 784.104
+[^151]: Inserted by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^152]: Inserted by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^153]: Inserted by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^154]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^155]: Repealed by No I of the O of 5 Nov. 2014, with effect from 1 Jan. 2015 (AS 2014 4161).
+[^156]: Amended by Annex 2 No II 87 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^157]: SR 235.1
+[^158]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^159]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^160]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
 [^161]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^162]: [AS 2001 2759; 2002 158, 271, 2003 544, 4767, 2005 669, 3555, 2006 3939]
-[^163]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
-[^164]: [AS 1998 483, 2006 4393, 2009 477, 2013 4077]
-[^165]: The amendments may be consulted under AS 2007 945.
-[^166]: Repealed by No I of the O of 18 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6183).
-[^167]: Inserted by No I of the O of 2 Dec. 2016 (AS 2017 13). Repealed by No I of the O of 16 Dec. 2022, with effect from 1 Jan. 2024 (AS 2022 849).
-[^168]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^169]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
+[^162]: Repealed by No I of the O of 18 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6183).
+[^163]: SR 784.10
+[^164]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^165]: Amended by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^166]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^167]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^168]: Amended by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
+[^169]: Inserted by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
 [^170]: Inserted by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
+[^171]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^172]: Amended by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
+[^173]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
+[^174]: Amended by No II 12 of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 746).
+[^175]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
+[^176]: Inserted by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
+[^177]: SR 431.011
+[^178]: Amended by Annex 3 No 13 of the Federal Statistics Ordinance of 30 April 2025, in force since 1 June 2025 (AS 2025 318).
+[^179]: SR 0.784.02
+[^180]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^181]: [AS 2001 2759; 2002 158, 271, 2003 544, 4767, 2005 669, 3555, 2006 3939]
+[^182]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
+[^183]: [AS 1998 483, 2006 4393, 2009 477, 2013 4077]
+[^184]: The amendments may be consulted under AS 2007 945.
+[^185]: Repealed by No I of the O of 18 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6183).
+[^186]: Inserted by No I of the O of 2 Dec. 2016 (AS 2017 13). Repealed by No I of the O of 16 Dec. 2022, with effect from 1 Jan. 2024 (AS 2022 849).
+[^187]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^188]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
+[^189]: Inserted by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
+[^190]: Inserted by No I of the O of 6 May 2026, in force since 1 July 2026 (AS 2026 243).
+[^191]: AS 2020 6183
