@@ -3,791 +3,387 @@ jurisdiction: "GR"
 number: "432.010"
 title: "Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
 lang: "it"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/251184/it"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/263292/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8723"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-432.010
+Ordinanza relativa alla legge sugli istituti di formazione in ambito sanitario e sociale (OLISS)
 
-Ordinanza relativa alla legge sugli istituti di formazione in
-ambito sanitario e sociale (OLISS)
-del 14 dicembre 2004 (stato 1 gennaio 2025)
+del 14 dicembre 2004 (stato 1 luglio 2026)
 
 emanata dal Governo il 14 dicembre 2004
-visto l'art. 19 della legge sugli istituti di formazione in ambito sanitario e sociale1)
 
-1. Disposizioni generali
-Art. 1
-Riconoscimento di istituti di formazione
-1
-Il Governo può riconoscere un istituto di formazione e i cicli di studio da esso of ferti se sono cumulativamente soddisfatti i seguenti presupposti:
-a)
-il bisogno del mercato del lavoro è comprovato;
-b)
-è garantito un insegnamento specifico con personale qualificato;
-c) * le possibilità di ricorso sono disciplinate in un regolamento della scuola;
-d)
-la situazione finanziaria è dichiarata in modo completo e trasparente secondo
-principi commerciali riconosciuti e viene esaminata da un ufficio di revisione
-indipendente;
-e)
-al Cantone viene garantito un adeguato diritto di pronunciarsi all'interno
-dell'organo di direzione strategica dell'istituto di formazione.
-2
-Rimane valido il riconoscimento di un istituto di formazione pronunciato prima
-dell'entrata in vigore della legge sugli istituti di formazione in ambito sanitario e sociale.
-Art. 2
+visto l'art. 19 della legge sugli istituti di formazione in ambito sanitario e sociale[^1]
 
-Riconoscimento di cicli di studio
-1. Principio
-1
-Il Governo può riconoscere singoli cicli di studio di un istituto di formazione riconosciuto o richiederne il riconoscimento alla Confederazione.
-2
-Per il riconoscimento di un ciclo di studio l'istituto di formazione deve fornire la
-comprova di un insegnamento specifico con personale qualificato e di un rispettivo
-fabbisogno del mercato del lavoro.
-1)
+# 1. Disposizioni generali
 
-CSC 432.000
+###### Art. 1 Riconoscimento di istituti di formazione
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>1</sup> Il Governo può riconoscere un istituto di formazione e i cicli di studio da esso offerti se sono cumulativamente soddisfatti i seguenti presupposti:
 
-1
+- a) il bisogno del mercato del lavoro è comprovato;
+- b) è garantito un insegnamento specifico con personale qualificato;
+- c) \* le possibilità di ricorso sono disciplinate in un regolamento della scuola;
+- d) la situazione finanziaria è dichiarata in modo completo e trasparente secondo principi commerciali riconosciuti e viene esaminata da un ufficio di revisione indipendente;
+- e) al Cantone viene garantito un adeguato diritto di pronunciarsi all'interno dell'organo di direzione strategica dell'istituto di formazione.
 
-432.010
-Art. 3
-2. Riconoscimenti secondo il vecchio diritto
-1
-Conserva la propria validità il riconoscimento di un ciclo di studio secondo il vec chio diritto, che viene svolto secondo le disposizioni emanate prima dell'entrata in
-vigore della legge federale sulla formazione professionale.
-2
-Se un ciclo di studio subisce modifiche sostanziali oppure se un ciclo di studio che
-giunge a conclusione viene sostituito da un ciclo di studio secondo il nuovo diritto,
-deve essere svolta una rispettiva procedura di riconoscimento.
-Art. 4
-3. Revoca del riconoscimento
-1
-Se un presupposto di riconoscimento non è più soddisfatto oppure se non è più garantito il riconoscimento svizzero, il Governo può revocare il riconoscimento del ciclo di studio e interrompere il versamento dei sussidi.
-Art. 5
-Accordi di prestazioni
-1
-Gli istituti di formazione che ricevono sussidi dal Cantone devono stipulare un accordo di prestazioni con il Governo.
-2
-L'accordo di prestazioni deve contenere in particolare:
-a)
-il mandato base e gli obiettivi;
-b)
-il ciclo di studio rispettivamente i cicli di studio ed i diplomi;
-c)
-il numero dei posti di formazione;
-d)
-i criteri per la determinazione del sussidio cantonale e le indicazioni sulla procedura di preventivo, la stesura del rendiconto e l'utilizzo del sussidio cantonale;
-e)
-i requisiti per il resoconto.
-3
-Per quanto disponibili, nella determinazione del sussidio si devono tenere in considerazione dati comparativi per formazioni uguali o simili.
+<sup>2</sup> Rimane valido il riconoscimento di un istituto di formazione pronunciato prima dell'entrata in vigore della legge sugli istituti di formazione in ambito sanitario e sociale.
 
-2. Centro di formazione in campo sanitario e sociale (CFSS)
-2.1. CONSIGLIO SCOLASTICO E UFFICIO DI REVISIONE
-Art. 6
-Nomina del consiglio scolastico e dell'ufficio di revisione
-1
-Il rapporto di servizio quale membro del consiglio scolastico si conforma all'ordinanza per l'attuazione dei principi di public corporate governance nel Cantone dei
-Grigioni. *
-2
-L'ufficio di revisione può essere nominato e incaricato a tempo determinato o indeterminato.
+###### Art. 2 Riconoscimento di cicli di studio 1. Principio
 
-2
+<sup>1</sup> Il Governo può riconoscere singoli cicli di studio di un istituto di formazione riconosciuto o richiederne il riconoscimento alla Confederazione.
 
-432.010
-2.2. GESTIONE AZIENDALE E CONTABILE
-Art. 7
-Preparazione di decisioni inerenti il diritto sul personale
-1
-Le disposizioni e le decisioni relative al diritto sul personale ai sensi dell'articolo
-63 dell'ordinanza sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni 2)
-vengono preparate dal Centro di formazione.
-Art. 8
-Contabilità
-1
-Il Centro di formazione gestisce le finanze e la contabilità secondo principi commerciali riconosciuti. Il conto annuale deve fornire un'immagine della situazione patrimoniale, finanziaria e di reddito corrispondente alle condizioni effettive. Il conto
-annuale è composto dal bilancio, dal conto economico e dall'appendice. Esso contiene i dati relativi all'anno precedente e al preventivo.
-2
-Tiene un conto dei costi.
-Art. 9
-Ammortamenti e iscrizioni nell'attivo
-1
-L'ammortamento dei beni materiali si conforma alle disposizioni della legislazione
-cantonale sulla gestione finanziaria concernenti l'ammortamento dei beni amministrativi.
-2
-…*
-3
-Iscrizioni all'attivo sono ammesse solo per spese d'investimento e solo nei limiti del
-preventivo autorizzato. Uscite per investimenti per investimenti materiali inferiori ai
-200 000 franchi per unità non devono essere iscritte all'attivo. *
-Art. 10
-Accantonamenti e riserve *
-1
-Va costituito un accantonamento se i seguenti presupposti sono soddisfatti cumulativamente: *
-a) * si tratta di un impegno attuale che trova origine in un evento precedente la da ta di chiusura del bilancio;
-b) * il deflusso di mezzi per l'adempimento dell'impegno è probabile;
-c) * l'ammontare dell'impegno può essere stimato in modo affidabile;
-d) * l'importo è considerevole.
-2
-Se in caso di finanziamento mediante contributo di disavanzo mezzi preventivati e
-approvati per acquisti o progetti non vengono utilizzati entro il periodo contabile,
-possono essere costituite riserve vincolate. *
-3
-Gli accantonamenti e le riserve devono essere dichiarati in modo chiaro, essere utilizzati conformemente alla loro destinazione e sciolti non appena sono venuti meno i
-presupposti. *
-4
-In caso di finanziamento mediante sussidio globale gli utili annuali devono essere
-attribuiti alle riserve generali a copertura di perdite future. *
-2)
+<sup>2</sup> Per il riconoscimento di un ciclo di studio l'istituto di formazione deve fornire la comprova di un insegnamento specifico con personale qualificato e di un rispettivo fabbisogno del mercato del lavoro.
 
-Ora art. 59 e 65 della legge sul personale, CSC 170.400
+###### Art. 3 2. Riconoscimenti secondo il vecchio diritto
 
-3
+<sup>1</sup> Conserva la propria validità il riconoscimento di un ciclo di studio secondo il vecchio diritto, che viene svolto secondo le disposizioni emanate prima dell'entrata in vigore della legge federale sulla formazione professionale.
 
-432.010
-5
+<sup>2</sup> Se un ciclo di studio subisce modifiche sostanziali oppure se un ciclo di studio che giunge a conclusione viene sostituito da un ciclo di studio secondo il nuovo diritto, deve essere svolta una rispettiva procedura di riconoscimento.
 
-Nell'insieme, le riserve generali non possono superare il dodici per cento della spesa lorda. Se le riserve generali raggiungono il valore massimo, deve essere restituito
-il contributo cantonale eccedente versato. *
-Art. 11
-Valutazione
-1
-La sostanza circolante viene valutata secondo principi commerciali. Le liquidità, i
-crediti e le delimitazioni contabili attive vengono valutate al valore nominale, i titoli
-al valore di borsa della data di chiusura del bilancio, i titoli senza valore di borsa al
-valore d'acquisto. *
-2
-La sostanza fissa deve essere iscritta a bilancio al massimo al suo valore d'acquisto
-o al costo di produzione, deducendo gli ammortamenti necessari.
-3
-Il capitale di terzi viene valutato al valore nominale.
-Art. 12
-Eccedenze di spesa ed attive
-1
-Un'eccedenza di spesa risultante da spese non riconosciute o da perdite di guadagno deve essere iscritta a bilancio nella misura in cui non possa essere coperta da capitale proprio.
-2
-Un'eccedenza attiva deve essere iscritta a bilancio e utilizzata per la copertura di
-eccedenze di spesa.
-Art. 13
-Assunzione e investimento di fondi in prestito
-1
-La gestione degli investimenti e dei debiti deve avvenire secondo criteri economici
-e orientati ai rischi. *
-2
-Per l'investimento di fondi e per l'assunzione di fondi di terzi, il Centro di formazione deve rispettare le prescrizioni del Governo per la gestione della tesoreria del
-Cantone. *
-3
-Il Cantone può concedere al Centro di formazione mutui per il finanziamento di beni materiali. I mutui devono essere soggetti a interessi secondo le condizioni di mercato ed essere rimborsati tenendo conto degli ammortamenti dei beni materiali.
+###### Art. 4 3. Revoca del riconoscimento
 
-2.3. PROCEDURA DI ALLESTIMENTO DEL PREVENTIVO
-Art. 14
-Direttive per l'allestimento del preventivo
-1
-Il preventivo deve essere allestito secondo le direttive formali e sostanziali del Dipartimento.
-2
-In riferimento all'impiego di personale e di mezzi materiali, le direttive per
-l'Amministrazione cantonale fanno stato esclusivamente per analogia e forfettariamente.
+<sup>1</sup> Se un presupposto di riconoscimento non è più soddisfatto oppure se non è più garantito il riconoscimento svizzero, il Governo può revocare il riconoscimento del ciclo di studio e interrompere il versamento dei sussidi.
 
-4
+###### Art. 5 Accordi di prestazioni
 
-432.010
-Art. 15
-Approvazione del preventivo
-1
-Il Governo approva il preventivo del Centro di formazione dopo l'approvazione da
-parte del Gran Consiglio del necessario sussidio cantonale.
-2
-Il preventivo approvato è vincolante. Per notevoli divergenze rispetto al preventivo, rilevanti per il disavanzo, deve essere preventivamente richiesta l'approvazione
-del Dipartimento.
+<sup>1</sup> Gli istituti di formazione che ricevono sussidi dal Cantone devono stipulare un accordo di prestazioni con il Governo.
 
-2.4. SUSSIDIO CANTONALE E CONTO ANNUALE
-Art. 16
-Calcolo del sussidio
-1
-Il calcolo del sussidio cantonale viene effettuato dall'Ufficio della formazione medio-superiore (Ufficio) entro metà aprile dell'anno seguente. *
-2
-Il sussidio cantonale copre al cento percento il disavanzo d'esercizio computabile.
-3
-Sono computabili esclusivamente le spese che si presentano con un'organizzazione
-adeguata ed economica dell'esercizio e che si trovano in relazione diretta con l'adempimento del mandato di prestazioni.
-Art. 17
-Registrazione del sussidio
-1
-Nel conto annuale del Cantone deve essere registrato possibilmente l'intero sussidio d'esercizio per l'anno in corso.
-2
-Se, sulla base delle esigenze di liquidità del Centro di formazione, fino alla fine
-dell'anno sono necessari versamenti parziali minori rispetto al sussidio d'esercizio
-presumibile, la differenza deve essere addebitata al conto annuale quale importo
-transitorio. *
-3
-Il Centro di formazione è tenuto a comunicare all'ufficio il presunto risultato contabile entro la fine di gennaio dell'anno seguente.
-Art. 18
-Versamenti parziali
-1
-Il Cantone effettua versamenti parziali a favore del Centro di formazione fino al
-100 percento del sussidio d'esercizio presumibile per l'anno corrente.
-2
-I versamenti parziali devono essere adattati alle esigenze di liquidità del Centro di
-formazione.
-Art. 19
-Determinazione del sussidio
-1
-Il Governo fissa il sussidio cantonale per il Centro di formazione con l'approvazione del conto annuale.
-Art. 20
-Resoconto e conto annuali
-1
-Il resoconto annuale e il conto annuale riveduto devono essere presentati al Governo entro metà maggio dell'anno seguente.
-5
+<sup>2</sup> L'accordo di prestazioni deve contenere in particolare:
 
-432.010
-2
+- a) il mandato base e gli obiettivi;
+- b) il ciclo di studio rispettivamente i cicli di studio ed i diplomi;
+- c) il numero dei posti di formazione;
+- d) i criteri per la determinazione del sussidio cantonale e le indicazioni sulla procedura di preventivo, la stesura del rendiconto e l'utilizzo del sussidio cantonale;
+- e) i requisiti per il resoconto.
 
-Essi vengono portati a conoscenza del Gran Consiglio nella sessione di giugno
-dell'anno seguente.
+<sup>3</sup> Per quanto disponibili, nella determinazione del sussidio si devono tenere in considerazione dati comparativi per formazioni uguali o simili.
 
-2.4.A ALTRI SUSSIDI *
-Art. 20a *
-Procedura e indennizzo
-1
-Il CFSS sottopone all'Ufficio proposte per misure volte a promuovere la formazione di personale attivo nel settore della medicina umana. Esso presenta annualmente
-all'Ufficio un rapporto relativo alla loro attuazione.
-2
-I sussidi concessi dal Cantone a favore del CFSS per misure volte a promuovere la
-formazione sono inclusi nel contributo globale.
+# 2. Centro di formazione in campo sanitario e sociale (CFSS)
 
-2.5. ACQUISIZIONE DEGLI SPAZI
-Art. 21
-Affitto di locali
-1
-Per tutte le sezioni il Centro di formazione può insediarsi se possibile in un'unica
-sede e concludere un contratto d'affitto a lungo termine.
-2
-Può assumersi interamente le spese per l'ampliamento di un oggetto locato e iscriverle all'attivo quali spese d'investimento.
+## 2.1. CONSIGLIO SCOLASTICO E UFFICIO DI REVISIONE
 
-3. Sussidi ad altri istituti di formazione nel Cantone
-Art. 22
-Sussidi versati finora
-1
-Gli istituti di formazione ai quali il Cantone versa già ora sussidi verranno sovvenzionati dal Cantone secondo la regolamentazione precedente fino all'entrata in vigore delle disposizioni di finanziamento della riveduta legislazione in materia di formazione professionale o fino a quando un accordo di prestazioni disciplinerà il versamento di sussidi.
-2
-Gli istituti di formazione che ricevevano sussidi cantonali prima dell'entrata in vi gore della presente ordinanza devono concludere un accordo di prestazioni entro la
-fine del 2006.
+###### Art. 6 Nomina del consiglio scolastico e dell'ufficio di revisione
 
-6
+<sup>1</sup> Il rapporto di servizio quale membro del consiglio scolastico si conforma all'ordinanza per l'attuazione dei principi di public corporate governance nel Cantone dei Grigioni. \*
 
-432.010
-3a. Contributi a favore di persone in formazione della scuola
-specializzata superiore (SSS) e di studenti della scuola
-universitaria professionale (SUP) *
-Art. 22a *
-Diritto a contributi
-1
-Ha diritto a contributi chi:
-a)
-è iscritto a un ciclo di formazione in cure infermieristiche SSS o a un ciclo di
-studio bachelor in cure infermieristiche SUP; e
-b)
-all'inizio dell'anno di formazione o di studi ha il proprio domicilio civile nel
-Cantone oppure quale cittadino di uno Stato membro dell'UE/AELS dispone
-di un punto di collegamento nel Cantone (frontaliere).
-2
-Non ha diritto a contributi chi ha già concluso un ciclo di formazione in cure infermieristiche SSS, un ciclo di studio bachelor in cure infermieristiche SUP o una formazione estera riconosciuta come equivalente.
-Art. 22b *
-Composizione e ammontare dei contributi
-1
-Il contributo da versare si compone del contributo di sostegno conformemente al
-capoverso 2 e se del caso della forfetaria per l'obbligo di mantenimento parentale
-conformemente al capoverso 3.
-2
-L'ammontare del contributo di sostegno è stabilito nell'allegato 1.
-3
-Per ogni figlio per il cui mantenimento la persona in formazione o in corso di studi
-è soggetta a un obbligo di assistenza o di sostegno viene versata una forfetaria annua
-di 2760 franchi.
-Art. 22c *
-Durata del diritto a contributi
-1
-La durata del diritto a contributi si conforma alla durata ordinaria del ciclo di formazione o degli studi scelti prevista dal diritto federale.
-2
-In caso di interruzione della formazione o degli studi, in caso di sospensione e trasferimento o se viene meno il punto di collegamento secondo l'articolo 22a capoverso 1 lettera b, il diritto a contributi si estingue con l'inizio del mese successivo.
-Art. 22d *
-Domanda di contributo e modalità
-1
-La domanda di contributo, corredata delle indicazioni e della documentazione necessarie, deve essere presentata all'Ufficio dopo l'inizio della formazione o degli studi. Il termine di inoltro è il 15 febbraio in caso di inizio nel semestre primaverile e il
-15 ottobre in caso di inizio nel semestre autunnale.
-2
-Il contributo viene concesso per anno di formazione o di studi. Al termine dell'anno
-di formazione o di studi deve essere presentata una nuova domanda.
-3
-In caso di presentazione tardiva della domanda, il contributo viene versato soltanto
-a partire dal mese successivo a quello della presentazione della domanda fino al termine dell'anno di formazione o di studi.
-7
+<sup>2</sup> L'ufficio di revisione può essere nominato e incaricato a tempo determinato o indeterminato.
 
-432.010
-4
+## 2.2. GESTIONE AZIENDALE E CONTABILE
 
-Un versamento di contributi con effetto retroattivo è escluso.
+###### Art. 7 Preparazione di decisioni inerenti il diritto sul personale
 
-Art. 22e *
-Notifica di modifiche
-1
-Un beneficiario di contributi deve notificare all'Ufficio entro 14 giorni una partenza, la perdita del permesso per l'esercizio dell'attività lucrativa quale frontaliere non ché l'interruzione della formazione o degli studi.
-2
-Ogni ulteriore modifica delle condizioni rilevante per il versamento del contributo
-deve essere notificata all'Ufficio entro 30 giorni.
-Art. 22f *
-Modalità di versamento
-1
-Il contributo secondo l'articolo 22b viene versato semestralmente e solo in Svizzera.
-Art. 22g *
-Restituzione e rimborso di contributi
-1
-Il contributo secondo l'articolo 22b deve essere restituito del tutto o in parte:
-a)
-se gli obblighi di collaborare vengono violati in modo grave o ripetuto;
-b)
-se è stato ottenuto fornendo dichiarazioni non veritiere oppure tacendo fatti rilevanti;
-c)
-in caso di esclusione dalla formazione o dagli studi per motivi disciplinari;
-d)
-in caso di interruzione della formazione o degli studi.
-2
-È possibile rinunciare del tutto o in parte al rimborso:
-a)
-in caso di interruzione della formazione o degli studi per motivi di salute;
-b)
-in caso di mancato superamento definitivo della formazione o degli studi.
+<sup>1</sup> Le disposizioni e le decisioni relative al diritto sul personale ai sensi dell'articolo 63 dell'ordinanza sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni[^2] vengono preparate dal Centro di formazione.
 
-4. Disposizioni finali
-Art. 23
+###### Art. 8 Contabilità
 
-Modifiche al diritto previgente3)
+<sup>1</sup> Il Centro di formazione gestisce le finanze e la contabilità secondo principi commerciali riconosciuti. Il conto annuale deve fornire un'immagine della situazione patrimoniale, finanziaria e di reddito corrispondente alle condizioni effettive. Il conto annuale è composto dal bilancio, dal conto economico e dall'appendice. Esso contiene i dati relativi all'anno precedente e al preventivo.
 
-Art. 23a *
-Prima presentazione della domanda e versamento
-1
-La domanda di contributo conformemente all'articolo 22d per l'anno di formazione
-o di studi 2024/2025 con inizio nel semestre autunnale 2024 deve essere presentata
-all'Ufficio entro il 31 marzo 2025.
-2
-Il versamento complessivo per l'anno di formazione o di studi 2024/2025 sarà effettuato entro la fine dell'anno scolastico 2024/2025.
-Art. 24
-Entrata in vigore
-1
-La presente ordinanza entra in vigore retroattivamente il 1° dicembre 2004.
+<sup>2</sup> Tiene un conto dei costi.
 
-3)
+###### Art. 9 Ammortamenti e iscrizioni nell'attivo
 
-8
+<sup>1</sup> L'ammortamento dei beni materiali si conforma alle disposizioni della legislazione cantonale sulla gestione finanziaria concernenti l'ammortamento dei beni amministrativi.
 
-Le modifiche del diritto previgente non vengono indicate.
+<sup>2</sup> … \*
 
-432.010
+<sup>3</sup> Iscrizioni all'attivo sono ammesse solo per spese d'investimento e solo nei limiti del preventivo autorizzato. Uscite per investimenti per investimenti materiali inferiori ai 200 000 franchi per unità non devono essere iscritte all'attivo. \*
+
+###### Art. 10 Accantonamenti e riserve \*
+
+<sup>1</sup> Va costituito un accantonamento se i seguenti presupposti sono soddisfatti cumulativamente: \*
+
+- a) \* si tratta di un impegno attuale che trova origine in un evento precedente la data di chiusura del bilancio;
+- b) \* il deflusso di mezzi per l'adempimento dell'impegno è probabile;
+- c) \* l'ammontare dell'impegno può essere stimato in modo affidabile;
+- d) \* l'importo è considerevole.
+
+<sup>2</sup> Se in caso di finanziamento mediante contributo di disavanzo mezzi preventivati e approvati per acquisti o progetti non vengono utilizzati entro il periodo contabile, possono essere costituite riserve vincolate. \*
+
+<sup>3</sup> Gli accantonamenti e le riserve devono essere dichiarati in modo chiaro, essere utilizzati conformemente alla loro destinazione e sciolti non appena sono venuti meno i presupposti. \*
+
+<sup>4</sup> In caso di finanziamento mediante sussidio globale gli utili annuali devono essere attribuiti alle riserve generali a copertura di perdite future. \*
+
+<sup>5</sup> Nell'insieme, le riserve generali non possono superare il dodici per cento della spesa lorda. Se le riserve generali raggiungono il valore massimo, deve essere restituito il contributo cantonale eccedente versato. \*
+
+###### Art. 11 Valutazione
+
+<sup>1</sup> La sostanza circolante viene valutata secondo principi commerciali. Le liquidità, i crediti e le delimitazioni contabili attive vengono valutate al valore nominale, i titoli al valore di borsa della data di chiusura del bilancio, i titoli senza valore di borsa al valore d'acquisto. \*
+
+<sup>2</sup> La sostanza fissa deve essere iscritta a bilancio al massimo al suo valore d'acquisto o al costo di produzione, deducendo gli ammortamenti necessari.
+
+<sup>3</sup> Il capitale di terzi viene valutato al valore nominale.
+
+###### Art. 12 Eccedenze di spesa ed attive
+
+<sup>1</sup> Un'eccedenza di spesa risultante da spese non riconosciute o da perdite di guadagno deve essere iscritta a bilancio nella misura in cui non possa essere coperta da capitale proprio.
+
+<sup>2</sup> Un'eccedenza attiva deve essere iscritta a bilancio e utilizzata per la copertura di eccedenze di spesa.
+
+###### Art. 13 Assunzione e investimento di fondi in prestito
+
+<sup>1</sup> La gestione degli investimenti e dei debiti deve avvenire secondo criteri economici e orientati ai rischi. \*
+
+<sup>2</sup> Per l'investimento di fondi e per l'assunzione di fondi di terzi, il Centro di formazione deve rispettare le prescrizioni del Governo per la gestione della tesoreria del Cantone. \*
+
+<sup>3</sup> Il Cantone può concedere al Centro di formazione mutui per il finanziamento di beni materiali. I mutui devono essere soggetti a interessi secondo le condizioni di mercato ed essere rimborsati tenendo conto degli ammortamenti dei beni materiali.
+
+## 2.3. PROCEDURA DI ALLESTIMENTO DEL PREVENTIVO
+
+###### Art. 14 Direttive per l'allestimento del preventivo
+
+<sup>1</sup> Il preventivo deve essere allestito secondo le direttive formali e sostanziali del Dipartimento.
+
+<sup>2</sup> In riferimento all'impiego di personale e di mezzi materiali, le direttive per l'Amministrazione cantonale fanno stato esclusivamente per analogia e forfettariamente.
+
+###### Art. 15 Approvazione del preventivo
+
+<sup>1</sup> Il Governo approva il preventivo del Centro di formazione dopo l'approvazione da parte del Gran Consiglio del necessario sussidio cantonale.
+
+<sup>2</sup> Il preventivo approvato è vincolante. Per notevoli divergenze rispetto al preventivo, rilevanti per il disavanzo, deve essere preventivamente richiesta l'approvazione del Dipartimento.
+
+## 2.4. SUSSIDIO CANTONALE E CONTO ANNUALE
+
+###### Art. 16 Calcolo del sussidio
+
+<sup>1</sup> Il calcolo del sussidio cantonale viene effettuato dall'Ufficio delle scuole medie superiori e della formazione terziaria (Ufficio) entro metà aprile dell'anno seguente. \*
+
+<sup>2</sup> Il sussidio cantonale copre al cento percento il disavanzo d'esercizio computabile.
+
+<sup>3</sup> Sono computabili esclusivamente le spese che si presentano con un'organizzazione adeguata ed economica dell'esercizio e che si trovano in relazione diretta con l'adempimento del mandato di prestazioni.
+
+###### Art. 17 Registrazione del sussidio
+
+<sup>1</sup> Nel conto annuale del Cantone deve essere registrato possibilmente l'intero sussidio d'esercizio per l'anno in corso.
+
+<sup>2</sup> Se, sulla base delle esigenze di liquidità del Centro di formazione, fino alla fine dell'anno sono necessari versamenti parziali minori rispetto al sussidio d'esercizio presumibile, la differenza deve essere addebitata al conto annuale quale importo transitorio. \*
+
+<sup>3</sup> Il Centro di formazione è tenuto a comunicare all'ufficio il presunto risultato contabile entro la fine di gennaio dell'anno seguente.
+
+###### Art. 18 Versamenti parziali
+
+<sup>1</sup> Il Cantone effettua versamenti parziali a favore del Centro di formazione fino al 100 percento del sussidio d'esercizio presumibile per l'anno corrente.
+
+<sup>2</sup> I versamenti parziali devono essere adattati alle esigenze di liquidità del Centro di formazione.
+
+###### Art. 19 Determinazione del sussidio
+
+<sup>1</sup> Il Governo fissa il sussidio cantonale per il Centro di formazione con l'approvazione del conto annuale.
+
+###### Art. 20 Resoconto e conto annuali
+
+<sup>1</sup> Il resoconto annuale e il conto annuale riveduto devono essere presentati al Governo entro metà maggio dell'anno seguente.
+
+<sup>2</sup> Essi vengono portati a conoscenza del Gran Consiglio nella sessione di giugno dell'anno seguente.
+
+## 2.4.A ALTRI SUSSIDI \*
+
+###### Art. 20a \* Procedura e indennizzo
+
+<sup>1</sup> Il CFSS sottopone all'Ufficio proposte per misure volte a promuovere la formazione di personale attivo nel settore della medicina umana. Esso presenta annualmente all'Ufficio un rapporto relativo alla loro attuazione.
+
+<sup>2</sup> I sussidi concessi dal Cantone a favore del CFSS per misure volte a promuovere la formazione sono inclusi nel contributo globale.
+
+## 2.5. ACQUISIZIONE DEGLI SPAZI
+
+###### Art. 21 Affitto di locali
+
+<sup>1</sup> Per tutte le sezioni il Centro di formazione può insediarsi se possibile in un'unica sede e concludere un contratto d'affitto a lungo termine.
+
+<sup>2</sup> Può assumersi interamente le spese per l'ampliamento di un oggetto locato e iscriverle all'attivo quali spese d'investimento.
+
+# 3. Sussidi ad altri istituti di formazione nel Cantone
+
+###### Art. 22 Sussidi versati finora
+
+<sup>1</sup> Gli istituti di formazione ai quali il Cantone versa già ora sussidi verranno sovvenzionati dal Cantone secondo la regolamentazione precedente fino all'entrata in vigore delle disposizioni di finanziamento della riveduta legislazione in materia di formazione professionale o fino a quando un accordo di prestazioni disciplinerà il versamento di sussidi.
+
+<sup>2</sup> Gli istituti di formazione che ricevevano sussidi cantonali prima dell'entrata in vigore della presente ordinanza devono concludere un accordo di prestazioni entro la fine del 2006.
+
+# 3a. Contributi a favore di persone in formazione della scuola specializzata superiore (SSS) e di studenti della scuola universitaria professionale (SUP) \*
+
+###### Art. 22a \* Diritto a contributi
+
+<sup>1</sup> Ha diritto a contributi chi:
+
+- a) è iscritto a un ciclo di formazione in cure infermieristiche SSS o a un ciclo di studio bachelor in cure infermieristiche SUP; e
+- b) all'inizio dell'anno di formazione o di studi ha il proprio domicilio civile nel Cantone oppure quale cittadino di uno Stato membro dell'UE/AELS dispone di un punto di collegamento nel Cantone (frontaliere).
+
+<sup>2</sup> Non ha diritto a contributi chi ha già concluso un ciclo di formazione in cure infermieristiche SSS, un ciclo di studio bachelor in cure infermieristiche SUP o una formazione estera riconosciuta come equivalente.
+
+###### Art. 22b \* Composizione e ammontare dei contributi
+
+<sup>1</sup> Il contributo da versare si compone del contributo di sostegno conformemente al capoverso 2 e se del caso della forfetaria per l'obbligo di mantenimento parentale conformemente al capoverso 3.
+
+<sup>2</sup> L'ammontare del contributo di sostegno è stabilito nell'allegato 1.
+
+<sup>3</sup> Per ogni figlio per il cui mantenimento la persona in formazione o in corso di studi è soggetta a un obbligo di assistenza o di sostegno viene versata una forfetaria annua di 2760 franchi.
+
+###### Art. 22c \* Durata del diritto a contributi
+
+<sup>1</sup> La durata del diritto a contributi si conforma alla durata ordinaria del ciclo di formazione o degli studi scelti prevista dal diritto federale.
+
+<sup>2</sup> In caso di interruzione della formazione o degli studi, in caso di sospensione e trasferimento o se viene meno il punto di collegamento secondo l'articolo 22a capoverso 1 lettera b, il diritto a contributi si estingue con l'inizio del mese successivo.
+
+###### Art. 22d \* Domanda di contributo e modalità
+
+<sup>1</sup> La domanda di contributo, corredata delle indicazioni e della documentazione necessarie, deve essere presentata all'Ufficio dopo l'inizio della formazione o degli studi. Il termine di inoltro è il 15 febbraio in caso di inizio nel semestre primaverile e il 15 ottobre in caso di inizio nel semestre autunnale.
+
+<sup>2</sup> Il contributo viene concesso per anno di formazione o di studi. Al termine dell'anno di formazione o di studi deve essere presentata una nuova domanda.
+
+<sup>3</sup> In caso di presentazione tardiva della domanda, il contributo viene versato soltanto a partire dal mese successivo a quello della presentazione della domanda fino al termine dell'anno di formazione o di studi.
+
+<sup>4</sup> Un versamento di contributi con effetto retroattivo è escluso.
+
+###### Art. 22e \* Notifica di modifiche
+
+<sup>1</sup> Un beneficiario di contributi deve notificare all'Ufficio entro 14 giorni una partenza, la perdita del permesso per l'esercizio dell'attività lucrativa quale frontaliere nonché l'interruzione della formazione o degli studi.
+
+<sup>2</sup> Ogni ulteriore modifica delle condizioni rilevante per il versamento del contributo deve essere notificata all'Ufficio entro 30 giorni.
+
+###### Art. 22f \* Modalità di versamento
+
+<sup>1</sup> Il contributo secondo l'articolo 22b viene versato semestralmente e solo in Svizzera.
+
+###### Art. 22g \* Restituzione e rimborso di contributi
+
+<sup>1</sup> Il contributo secondo l'articolo 22b deve essere restituito del tutto o in parte:
+
+- a) se gli obblighi di collaborare vengono violati in modo grave o ripetuto;
+- b) se è stato ottenuto fornendo dichiarazioni non veritiere oppure tacendo fatti rilevanti;
+- c) in caso di esclusione dalla formazione o dagli studi per motivi disciplinari;
+- d) in caso di interruzione della formazione o degli studi.
+
+<sup>2</sup> È possibile rinunciare del tutto o in parte al rimborso:
+
+- a) in caso di interruzione della formazione o degli studi per motivi di salute;
+- b) in caso di mancato superamento definitivo della formazione o degli studi.
+
+# 4. Disposizioni finali
+
+###### Art. 23 Modifiche al diritto previgente[^3]
+
+###### Art. 23a \* Prima presentazione della domanda e versamento
+
+<sup>1</sup> La domanda di contributo conformemente all'articolo 22d per l'anno di formazione o di studi 2024/2025 con inizio nel semestre autunnale 2024 deve essere presentata all'Ufficio entro il 31 marzo 2025.
+
+<sup>2</sup> Il versamento complessivo per l'anno di formazione o di studi 2024/2025 sarà effettuato entro la fine dell'anno scolastico 2024/2025.
+
+###### Art. 24 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore retroattivamente il 1° dicembre 2004.
+
+# A1 Allegato 1: Ammontare del contributo di sostegno (art. 22b)
+
+## A1.1. IN GENERALE
+
+###### Art. A1-1 Principio
+
+<sup>1</sup> I contributi di sostegno fissati nel presente allegato si conformano alla raccomandazione settoriale «Mindestlöhne für Studierende HF Pflege in Graubünden», stato 1° gennaio 2024.
+
+<sup>2</sup> Il rincaro è da considerarsi compensato fino a uno stato dell'indice di 108.5 punti (base dell'indice dicembre 2005 = 100 punti). I contributi di sostegno vengono adeguati in conformità ai decreti del Governo del Cantone dei Grigioni per il personale cantonale.
+
+###### Art. A1-2 Calcolo del contributo di sostegno
+
+<sup>1</sup> Per contributo di sostegno si intende la differenza tra gli importi indicati al capoverso 2 e il salario annuo lordo della persona richiedente.
+
+<sup>2</sup> Se la persona sta seguendo gli studi in cure infermieristiche SUP, il contributo di sostegno è ridotto a un terzo:
+
+| Età | per anno di formazione |
+|---|---|
+| 23 anni | fr. 34'250.00 |
+| 24 anni | fr. 35'740.00 |
+| 25 anni | fr. 37'230.00 |
+| 26 anni | fr. 38'720.00 |
+| 27 anni | fr. 40'210.00 |
+| 28 anni | fr. 41'700.00 |
+| 29 anni | fr. 43'180.00 |
+| 30 anni e oltre | fr. 44'670.00 |
 
 Tabella modifiche - Secondo decisione
-Decisione
-14.12.2004
-21.12.2006
-25.09.2012
-25.09.2012
-25.09.2012
-25.09.2012
-25.09.2012
-25.09.2012
-25.09.2012
-25.09.2012
-25.09.2012
-10.12.2013
-18.08.2020
-18.08.2020
-18.08.2020
-18.08.2020
-18.08.2020
-18.08.2020
-18.08.2020
-18.08.2020
-18.08.2020
-18.08.2020
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
 
-Entrata in vigore
-01.12.2004
-01.01.2007
-01.12.2012
-01.12.2012
-01.12.2012
-01.12.2012
-01.12.2012
-01.12.2012
-01.12.2012
-01.12.2012
-01.12.2012
-01.01.2014
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-
-Elemento
-atto normativo
-Art. 1 cpv. 1, c)
-Art. 9 cpv. 2
-Art. 9 cpv. 3
-Art. 10
-Art. 10 cpv. 2
-Art. 10 cpv. 3
-Art. 11 cpv. 1
-Art. 13 cpv. 1
-Art. 13 cpv. 2
-Art. 17 cpv. 2
-Art. 6 cpv. 1
-Art. 10
-Art. 10 cpv. 1
-Art. 10 cpv. 1, a)
-Art. 10 cpv. 1, b)
-Art. 10 cpv. 1, c)
-Art. 10 cpv. 1, d)
-Art. 10 cpv. 2
-Art. 10 cpv. 3
-Art. 10 cpv. 4
-Art. 10 cpv. 5
-Art. 16 cpv. 1
-Titolo 2.4.a
-Art. 20a
-Titolo 3a.
-Art. 22a
-Art. 22b
-Art. 22c
-Art. 22d
-Art. 22e
-Art. 22f
-Art. 22g
-Art. 23a
-Allegato 1
-
-Cambiamento
-prima versione
-modifica
-abrogazione
-modifica
-modifica titolo
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-modifica
-introduzione
-introduzione
-introduzione
-introduzione
-modifica
-modifica
-introduzione
-introduzione
-modifica
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-
-Rimando AGS
-2006, 5027
-2020-039
-2020-039
-2020-039
-2020-039
-2020-039
-2020-039
-2020-039
-2020-039
-2020-039
-2020-039
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-
-9
-
-432.010
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 14.12.2004 | 01.12.2004 | atto normativo | prima versione | - |
+| 21.12.2006 | 01.01.2007 | Art. 1 cpv. 1, c) | modifica | 2006, 5027 |
+| 25.09.2012 | 01.12.2012 | Art. 9 cpv. 2 | abrogazione | - |
+| 25.09.2012 | 01.12.2012 | Art. 9 cpv. 3 | modifica | - |
+| 25.09.2012 | 01.12.2012 | Art. 10 | modifica titolo | - |
+| 25.09.2012 | 01.12.2012 | Art. 10 cpv. 2 | modifica | - |
+| 25.09.2012 | 01.12.2012 | Art. 10 cpv. 3 | modifica | - |
+| 25.09.2012 | 01.12.2012 | Art. 11 cpv. 1 | modifica | - |
+| 25.09.2012 | 01.12.2012 | Art. 13 cpv. 1 | modifica | - |
+| 25.09.2012 | 01.12.2012 | Art. 13 cpv. 2 | modifica | - |
+| 25.09.2012 | 01.12.2012 | Art. 17 cpv. 2 | modifica | - |
+| 10.12.2013 | 01.01.2014 | Art. 6 cpv. 1 | modifica | - |
+| 18.08.2020 | 01.09.2020 | Art. 10 | modifica titolo | 2020-039 |
+| 18.08.2020 | 01.09.2020 | Art. 10 cpv. 1 | modifica | 2020-039 |
+| 18.08.2020 | 01.09.2020 | Art. 10 cpv. 1, a) | introduzione | 2020-039 |
+| 18.08.2020 | 01.09.2020 | Art. 10 cpv. 1, b) | introduzione | 2020-039 |
+| 18.08.2020 | 01.09.2020 | Art. 10 cpv. 1, c) | introduzione | 2020-039 |
+| 18.08.2020 | 01.09.2020 | Art. 10 cpv. 1, d) | introduzione | 2020-039 |
+| 18.08.2020 | 01.09.2020 | Art. 10 cpv. 2 | modifica | 2020-039 |
+| 18.08.2020 | 01.09.2020 | Art. 10 cpv. 3 | modifica | 2020-039 |
+| 18.08.2020 | 01.09.2020 | Art. 10 cpv. 4 | introduzione | 2020-039 |
+| 18.08.2020 | 01.09.2020 | Art. 10 cpv. 5 | introduzione | 2020-039 |
+| 25.02.2025 | 01.01.2025 | Art. 16 cpv. 1 | modifica | 2025-026 |
+| 25.02.2025 | 01.01.2025 | Titolo 2.4.a | introduzione | 2025-026 |
+| 25.02.2025 | 01.01.2025 | Art. 20a | introduzione | 2025-026 |
+| 25.02.2025 | 01.01.2025 | Titolo 3a. | introduzione | 2025-026 |
+| 25.02.2025 | 01.01.2025 | Art. 22a | introduzione | 2025-026 |
+| 25.02.2025 | 01.01.2025 | Art. 22b | introduzione | 2025-026 |
+| 25.02.2025 | 01.01.2025 | Art. 22c | introduzione | 2025-026 |
+| 25.02.2025 | 01.01.2025 | Art. 22d | introduzione | 2025-026 |
+| 25.02.2025 | 01.01.2025 | Art. 22e | introduzione | 2025-026 |
+| 25.02.2025 | 01.01.2025 | Art. 22f | introduzione | 2025-026 |
+| 25.02.2025 | 01.01.2025 | Art. 22g | introduzione | 2025-026 |
+| 25.02.2025 | 01.01.2025 | Art. 23a | introduzione | 2025-026 |
+| 25.02.2025 | 01.01.2025 | Allegato 1 | introduzione | 2025-026 |
+| 05.05.2026 | 01.07.2026 | Allegato 1 | contenuto modificato | 2026-012 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 1 cpv. 1, c)
-Art. 6 cpv. 1
-Art. 9 cpv. 2
-Art. 9 cpv. 3
-Art. 10
-Art. 10
-Art. 10 cpv. 1
-Art. 10 cpv. 1, a)
-Art. 10 cpv. 1, b)
-Art. 10 cpv. 1, c)
-Art. 10 cpv. 1, d)
-Art. 10 cpv. 2
-Art. 10 cpv. 2
-Art. 10 cpv. 3
-Art. 10 cpv. 3
-Art. 10 cpv. 4
-Art. 10 cpv. 5
-Art. 11 cpv. 1
-Art. 13 cpv. 1
-Art. 13 cpv. 2
-Art. 16 cpv. 1
-Art. 17 cpv. 2
-Titolo 2.4.a
-Art. 20a
-Titolo 3a.
-Art. 22a
-Art. 22b
-Art. 22c
-Art. 22d
-Art. 22e
-Art. 22f
-Art. 22g
-Art. 23a
-Allegato 1
 
-10
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 14.12.2004 | 01.12.2004 | prima versione | - |
+| Art. 1 cpv. 1, c) | 21.12.2006 | 01.01.2007 | modifica | 2006, 5027 |
+| Art. 6 cpv. 1 | 10.12.2013 | 01.01.2014 | modifica | - |
+| Art. 9 cpv. 2 | 25.09.2012 | 01.12.2012 | abrogazione | - |
+| Art. 9 cpv. 3 | 25.09.2012 | 01.12.2012 | modifica | - |
+| Art. 10 | 25.09.2012 | 01.12.2012 | modifica titolo | - |
+| Art. 10 | 18.08.2020 | 01.09.2020 | modifica titolo | 2020-039 |
+| Art. 10 cpv. 1 | 18.08.2020 | 01.09.2020 | modifica | 2020-039 |
+| Art. 10 cpv. 1, a) | 18.08.2020 | 01.09.2020 | introduzione | 2020-039 |
+| Art. 10 cpv. 1, b) | 18.08.2020 | 01.09.2020 | introduzione | 2020-039 |
+| Art. 10 cpv. 1, c) | 18.08.2020 | 01.09.2020 | introduzione | 2020-039 |
+| Art. 10 cpv. 1, d) | 18.08.2020 | 01.09.2020 | introduzione | 2020-039 |
+| Art. 10 cpv. 2 | 25.09.2012 | 01.12.2012 | modifica | - |
+| Art. 10 cpv. 2 | 18.08.2020 | 01.09.2020 | modifica | 2020-039 |
+| Art. 10 cpv. 3 | 25.09.2012 | 01.12.2012 | modifica | - |
+| Art. 10 cpv. 3 | 18.08.2020 | 01.09.2020 | modifica | 2020-039 |
+| Art. 10 cpv. 4 | 18.08.2020 | 01.09.2020 | introduzione | 2020-039 |
+| Art. 10 cpv. 5 | 18.08.2020 | 01.09.2020 | introduzione | 2020-039 |
+| Art. 11 cpv. 1 | 25.09.2012 | 01.12.2012 | modifica | - |
+| Art. 13 cpv. 1 | 25.09.2012 | 01.12.2012 | modifica | - |
+| Art. 13 cpv. 2 | 25.09.2012 | 01.12.2012 | modifica | - |
+| Art. 16 cpv. 1 | 25.02.2025 | 01.01.2025 | modifica | 2025-026 |
+| Art. 17 cpv. 2 | 25.09.2012 | 01.12.2012 | modifica | - |
+| Titolo 2.4.a | 25.02.2025 | 01.01.2025 | introduzione | 2025-026 |
+| Art. 20a | 25.02.2025 | 01.01.2025 | introduzione | 2025-026 |
+| Titolo 3a. | 25.02.2025 | 01.01.2025 | introduzione | 2025-026 |
+| Art. 22a | 25.02.2025 | 01.01.2025 | introduzione | 2025-026 |
+| Art. 22b | 25.02.2025 | 01.01.2025 | introduzione | 2025-026 |
+| Art. 22c | 25.02.2025 | 01.01.2025 | introduzione | 2025-026 |
+| Art. 22d | 25.02.2025 | 01.01.2025 | introduzione | 2025-026 |
+| Art. 22e | 25.02.2025 | 01.01.2025 | introduzione | 2025-026 |
+| Art. 22f | 25.02.2025 | 01.01.2025 | introduzione | 2025-026 |
+| Art. 22g | 25.02.2025 | 01.01.2025 | introduzione | 2025-026 |
+| Art. 23a | 25.02.2025 | 01.01.2025 | introduzione | 2025-026 |
+| Allegato 1 | 25.02.2025 | 01.01.2025 | introduzione | 2025-026 |
+| Allegato 1 | 05.05.2026 | 01.07.2026 | contenuto modificato | 2026-012 |
 
-Decisione
-14.12.2004
-21.12.2006
-10.12.2013
-25.09.2012
-25.09.2012
-25.09.2012
-18.08.2020
-18.08.2020
-18.08.2020
-18.08.2020
-18.08.2020
-18.08.2020
-25.09.2012
-18.08.2020
-25.09.2012
-18.08.2020
-18.08.2020
-18.08.2020
-25.09.2012
-25.09.2012
-25.09.2012
-25.02.2025
-25.09.2012
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-25.02.2025
-
-Entrata in vigore
-01.12.2004
-01.01.2007
-01.01.2014
-01.12.2012
-01.12.2012
-01.12.2012
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.12.2012
-01.09.2020
-01.12.2012
-01.09.2020
-01.09.2020
-01.09.2020
-01.12.2012
-01.12.2012
-01.12.2012
-01.01.2025
-01.12.2012
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-
-Cambiamento
-prima versione
-modifica
-modifica
-abrogazione
-modifica
-modifica titolo
-modifica titolo
-modifica
-introduzione
-introduzione
-introduzione
-introduzione
-modifica
-modifica
-modifica
-modifica
-introduzione
-introduzione
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-
-Rimando AGS
-2006, 5027
-2020-039
-2020-039
-2020-039
-2020-039
-2020-039
-2020-039
-2020-039
-2020-039
-2020-039
-2020-039
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-2025-026
-
-432.010-A1
-
-Allegato 1: Ammontare del contributo di sostegno
-(art. 22b)
-(Stato 1° gennaio 2025)
-
-1. In generale
-Art. 1 Principio
-1 I contributi di sostegno fissati nel presente allegato si conformano alla raccomandazione settoriale «Mindestlöhne für Studierende HF Pflege in Graubünden», stato
-1° gennaio 2024.
-2 Il rincaro è da considerarsi compensato fino a uno stato dell'indice di 108,5 punti
-(base dell'indice dicembre 2005 = 100 punti). I contributi di sostegno vengono adeguati in conformità ai decreti del Governo del Cantone dei Grigioni per il personale
-cantonale.
-Art. 2
-
-Calcolo del contributo di sostegno
-
-1 Per contributo di sostegno si intende la differenza tra gli importi indicati al capo-
-
-verso 2 e il salario annuo lordo della persona richiedente.
-2 Se il salario annuo lordo della persona richiedente è inferiore a due terzi dell'importo
-
-seguente o se la persona sta seguendo gli studi in cure infermieristiche SUP il contributo di sostegno è ridotto a un terzo.
-Età all'inizio dell'anno di formazione
-23 anni
-24 anni
-25 anni
-26 anni
-27 anni
-28 anni
-29 anni
-30 anni e oltre
-
-per anno di formazione
-fr. 34 250.–
-fr. 35 740.–
-fr. 37 230.–
-fr. 38 720.–
-fr. 40 210.–
-fr. 41 700.–
-fr. 43 180.–
-fr. 44 670.–
-
-1
+[^1]: CSC 432.000
+[^2]: Ora art. 59 e 65 della legge sul personale, CSC 170.400
+[^3]: Le modifiche del diritto previgente non vengono indicate.
