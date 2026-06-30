@@ -3,181 +3,113 @@ jurisdiction: "GE"
 number: "B 1 20.01"
 title: "Règlement concernant la retraite des membres du Conseil d'Etat, de la chancelière ou du chancelier d'Etat et des magistrates et magistrats de la Cour des comptes"
 lang: "fr"
-version: "2025-12-10"
-source: "https://www.lexfind.ch/tolv/256440/fr"
+version: "2026-07-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_b1_20p01.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31580"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE B 1 20.01: Règlement concernant la retraite des membres du Conseil d'Etat, de la chancelière ...
+**Refonte**
 
-Source SILGENEVE PUBLIC
+Règlement concernant la retraite des membres du Conseil d'Etat, de la chancelière ou du chancelier d'Etat et des magistrates et magistrats de la Cour des comptes<br>(RTRCECC)
 
-Dernières modifications au 10 décembre 2025
+du 24 juin 2026
 
-Règlement concernant la retraite
-des membres du Conseil d'Etat,
-de la chancelière ou du
-chancelier d'Etat et des
-magistrates et magistrats de la
-Cour des comptes
-(RTRCECC)
-
-B 1 20.01
-
-(5)
-
-du 10 février 1988
-(Entrée en vigueur : 1er janvier 1985)
+(Entrée en vigueur : 1<sup>er</sup> juillet 2026)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi concernant le traitement et la retraite des membres du Conseil d'Etat et de la chancelière ou du
-chancelier d'Etat, du 13 octobre 2022;
-vu la loi concernant le traitement et la retraite des magistrates et magistrats de la Cour des comptes, du 3 mars
-2023,(5)
+
+vu la loi concernant le traitement et la retraite des membres du Conseil d'Etat et de la chancelière ou du chancelier d'Etat, du 13 octobre 2022;
+
+vu la loi instituant la Caisse de prévoyance de l’Etat de Genève, du 14 septembre 2012;
+
+vu la loi concernant le traitement et la retraite des magistrates et magistrats de la Cour des comptes, du 3 mars 2023,
+
 arrête :
-Art. 1(5)
-Objet
-1 Le présent règlement fixe les dispositions d'exécution des articles 16 à 19 de la loi concernant le traitement et
-la retraite des membres du Conseil d'Etat et de la chancelière ou du chancelier d'Etat, du 13 octobre 2022, ainsi
-que des articles 14 à 16 de la loi concernant le traitement et la retraite des magistrates et magistrats de la Cour
-des comptes, du 3 mars 2023, s'agissant des personnes assurées déjà en fonction à la date d'entrée en vigueur
-respective desdites lois.
-2 Le présent règlement fixe également des dispositions transitoires concernant les personnes assurées qui sont
-entrées en fonction postérieurement à la date d'entrée en vigueur des lois mentionnées à l'alinéa 1.
-Art. 2(3)
-Caisse de prévoyance(5)
-1 La Caisse de prévoyance des conseillers d'Etat et du chancelier d'Etat (ci-après : la caisse de prévoyance),
-ayant son siège dans le canton de Genève, est la caisse de prévoyance au sens des dispositions légales
-mentionnées à l'article 1, alinéa 1.(5)
-2 Sa durée est indéterminée.
-Art. 3
-Prestations(5)
-La caisse de prévoyance s’engage à appliquer les dispositions impératives de la loi fédérale sur la prévoyance
-professionnelle vieillesse, survivants et invalidité, du 25 juin 1982 (ci-après : la loi fédérale).
-Art. 4(5)
-Capital – Cotisations
-L’Etat de Genève garantissant le paiement des prestations de la caisse de prévoyance prévues aux articles 16
-à 19 de la loi concernant le traitement et la retraite des membres du Conseil d'Etat et de la chancelière ou du
-chancelier d'Etat, du 13 octobre 2022, et aux articles 14 à 16 de la loi concernant le traitement et la retraite des
-magistrates et magistrats de la Cour des comptes, du 3 mars 2023, aucune fortune n’est constituée. La retenue
-effectuée sur le traitement des conseillères et conseillers d’Etat et de la chancelière ou du chancelier d’Etat, à
-titre de contribution à la constitution des pensions, entre dans les recettes de l’Etat de Genève.
-Art. 4A(1) Liquidation partielle
-1 Compte tenu de son organisation particulière, la caisse ne peut afficher ni excédent, ni déficit de couverture.
-Elle ne peut donc ni disposer de fonds libres, ni se trouver en situation de découvert.
-2 Aucune procédure de liquidation partielle n’est déclenchée, même lorsque les conditions habituelles sont
-réalisées, soit en cas de :
-Source SILGENEVE PUBLIC, 1
 
-rsGE B 1 20.01: Règlement concernant la retraite des membres du Conseil d'Etat, de la chancelière ...
-a) réduction sensible de l’effectif de la caisse;
-b) restructuration de la caisse;
-c) résiliation de conventions d’affiliation.
-3 Lors de la réalisation de l’une de ces conditions, les assurés sortants ne peuvent prétendre à aucune
-répartition de fortune libre, ni subir une éventuelle retenue proportionnelle du découvert sur leur prestation de
-sortie.
-Art. 5(3)
-Administration
-1 Le comité de la caisse de prévoyance (ci-après : comité) est valablement constitué d'un conseiller d'Etat en
-exercice, désigné par le Conseil d'Etat, et d'un magistrat de la Cour des comptes en exercice, désigné par la
-Cour des comptes. Chacun préside alternativement le comité pour une année civile.
-2 Le comité exerce les compétences qui lui sont confiées par l'article 51a de la loi fédérale.
-3 Le comité est convoqué dans un délai minimum de 15 jours sauf cas d'urgence.
-Art. 6(3)
-Comptes
+# Chapitre I Généralités
+
+###### Art. 1 Objet
+
+<sup>1</sup> Le présent règlement fixe les dispositions d'exécution des articles 16 à 19 de la loi concernant le traitement et la retraite des membres du Conseil d'Etat et de la chancelière ou du chancelier d'Etat, du 13 octobre 2022, ainsi que des articles 14 à 16 de la loi concernant le traitement et la retraite des magistrates et magistrats de la Cour des comptes, du 3 mars 2023, s'agissant des personnes assurées déjà en fonction à la date d'entrée en vigueur respective desdites lois.
+
+<sup>2</sup> Le présent règlement fixe également les dispositions d’exécution de l’article 49A de la loi instituant la Caisse de prévoyance de l’Etat de Genève, du 14 septembre 2012, s’agissant de la commission de gestion du plan spécial.
+
+# Chapitre II Caisse de prévoyance des conseillers d'Etat et du chancelier d'Etat
+
+###### Art. 2 Prestations
+
+La Caisse de prévoyance des conseillers d'Etat et du chancelier d'Etat (ci‑après : la caisse de prévoyance) s’engage à appliquer les dispositions impératives de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité, du 25 juin 1982 (ci-après : la loi fédérale).
+
+###### Art. 3 Capital – Cotisations
+
+L’Etat de Genève garantissant le paiement des prestations de la caisse de prévoyance prévues aux articles 16 à 19 de la loi concernant le traitement et la retraite des membres du Conseil d'Etat et de la chancelière ou du chancelier d'Etat, du 13 octobre 2022, et aux articles 14 à 16 de la loi concernant le traitement et la retraite des magistrates et magistrats de la Cour des comptes, du 3 mars 2023, aucune fortune n’est constituée. La retenue effectuée sur le traitement des membres du Conseil d’Etat et de la chancelière ou du chancelier d’Etat, à titre de contribution à la constitution des pensions, entre dans les recettes de l’Etat de Genève.
+
+###### Art. 4 Liquidation partielle
+
+<sup>1</sup> Compte tenu de son organisation particulière, la caisse de prévoyance ne peut afficher ni excédent, ni déficit de couverture. Elle ne peut donc ni disposer de fonds libres, ni se trouver en situation de découvert.
+
+<sup>2</sup> Aucune procédure de liquidation partielle n’est déclenchée, même lorsque les conditions habituelles prévues par la loi fédérale sont réalisées, soit en cas de :
+
+- a) réduction sensible de l’effectif de la caisse de prévoyance;
+- b) restructuration de la caisse de prévoyance;
+- c) résiliation de conventions d’affiliation.
+
+<sup>3</sup> Lors de la réalisation de l’une de ces conditions, les assurées et assurés sortants ne peuvent prétendre à aucune répartition de fortune libre, ni subir une éventuelle retenue proportionnelle du découvert sur leur prestation de sortie.
+
+###### Art. 5 Comité de la caisse de prévoyance
+
+<sup>1</sup> Le comité de la caisse de prévoyance (ci-après : comité) est valablement constitué d'une représentante ou d’un représentant du Conseil d'Etat, désigné par le Conseil d'Etat, et d’une représentante ou d'un représentant des magistrates et magistrats de la Cour des comptes, désigné par les magistrates et magistrats de la Cour des comptes. Chacune et chacun préside alternativement le comité pour une année civile.
+
+<sup>2</sup> Toute personne physique majeure et titulaire des droits civils peut être désignée en qualité de membre du comité.
+
+<sup>3</sup> Le comité exerce les compétences qui lui sont confiées par l'article 51a de la loi fédérale.
+
+<sup>4</sup> Le comité est convoqué dans un délai minimum de 15 jours sauf cas d'urgence.
+
+###### Art. 6 Comptes
+
 La caisse de prévoyance tient à jour les comptes de vieillesse conformément aux dispositions de la loi fédérale.
-Art. 7(2)
-Entrée en vigueur
-Le présent règlement entre en vigueur le 1er janvier 1985.
-Art. 8(5)
 
-Dispositions transitoires
-Modification du 31 mai 2023
-1 La caisse de prévoyance assure à titre temporaire, mais au maximum jusqu’au 31 décembre 2024, les
-membres du Conseil d’Etat, la chancelière ou le chancelier d’Etat, ainsi que les magistrates et magistrats de la
-Cour des comptes, entrés en fonction postérieurement à l'entrée en vigueur des lois mentionnées à l’article 1.
-Elle adopte un règlement de prévoyance à cet effet. Le chapitre II de la loi concernant le traitement et la retraite
-des membres du Conseil d'Etat et de la chancelière ou du chancelier d'Etat, du 13 octobre 2022, respectivement
-le chapitre II de la loi concernant le traitement et la retraite des magistrates et magistrats de la Cour des
-comptes, du 3 mars 2023, s’appliquent.
-2 L’Etat de Genève verse à la caisse de prévoyance les cotisations annuelles prévues à l’article 10 de la loi
-concernant le traitement et la retraite des membres du Conseil d'Etat et de la chancelière ou du chancelier
-d'Etat, du 13 octobre 2022, respectivement à l'article 8 de la loi concernant le traitement et la retraite des
-magistrates et magistrats de la Cour des comptes, du 3 mars 2023, découlant du présent article.
-3 L’Etat de Genève s’acquitte :
-a) des prestations d’invalidité et de survivants, y compris la prestation de sortie au sens de l’article 2, alinéa
-1ter, de la loi fédérale sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et
-invalidité, du 17 décembre 1993, prévues par le règlement de prévoyance adopté par la caisse de
-prévoyance en vertu du présent article. En contrepartie la caisse de prévoyance s'acquitte du paiement à
-l’Etat de Genève de la cotisation de risque perçue en vertu de l’article 10, alinéa 3, de la loi concernant le
-traitement et la retraite des membres du Conseil d'Etat et de la chancelière ou du chancelier d'Etat, du
-13 octobre 2022, respectivement en vertu de l’article 8, alinéa 3, de la loi concernant le traitement et la
-retraite des magistrates et magistrats de la Cour des comptes, du 3 mars 2023;
-b) du coût de reprise des bénéficiaires de rentes d’invalidité et de survivants par la future institution de
-prévoyance.
-4 La caisse de prévoyance tient une comptabilité séparée pour les membres du Conseil d’Etat et la chancelière
-ou le chancelier d’Etat assurés en vertu du présent article.
-5 La caisse de prévoyance peut effectuer un placement à terme auprès de l’Etat de Genève. La caisse de
-prévoyance adopte un règlement fixant les termes et conditions du placement à terme auprès de l’Etat de
-Genève.
-Modification du 27 novembre 2024
-6 En dérogation à l'alinéa 1, la durée maximale de l'assurance temporaire par la caisse de prévoyance est
-prolongée jusqu'au 31 décembre 2025.(6)
-Modification du 3 décembre 2025
-7 En dérogation à l'alinéa 1, la durée maximale de l'assurance temporaire par la caisse de prévoyance est
-prolongée jusqu'au 31 décembre 2026.(7)
+# Chapitre III Commission de gestion du plan spécial
 
-RSG
+###### Art. 7 Composition et durée du mandat
 
-Intitulé
+<sup>1</sup> La commission de gestion du plan spécial instituée conformément à l’article 40A de la loi instituant la Caisse de prévoyance de l’Etat de Genève, du 14 septembre 2012, est composée de 2 membres.
 
-Date
-d'adoption
+<sup>2</sup> Assurées et assurés actifs et employeur ont chacun le droit de désigner une représentante ou un représentant à la commission de gestion du plan spécial.
 
-Entrée en
-vigueur
-Source SILGENEVE PUBLIC, 2
+<sup>3</sup> La Caisse de prévoyance de l’Etat de Genève fixe la durée du mandat des membres de la commission de gestion du plan spécial et les modalités de remplacement en cas de démission.
 
-rsGE B 1 20.01: Règlement concernant la retraite des membres du Conseil d'Etat, de la chancelière ...
-B 1 20.01 R concernant la retraite des
-membres du Conseil d'Etat, de
-la chancelière ou du chancelier
-d'Etat et des magistrates et
-magistrats de la Cour des
-comptes
-Modifications :
-1. n. : 4A
-2. a. : 7 (d. : 8 >> 7)
-3. n.t. : 2, 5, 6
-4. n.t. : 3/1
-5. n. : cons., 8;
-n.t. : intitulé du règlement, 1, 2 (note),
-2/1, 3 (note), 4;
-a. : 3/1
-6. n. : 8/6
-7. n. : 8/7
+###### Art. 8 Représentation des assurées et assurés actifs
 
-10.02.1988
+<sup>1</sup> Les assurées et assurés actifs élisent une représentante ou un représentant. La Caisse de prévoyance de l’Etat de Genève fixe les modalités de l’élection et en assure l’organisation.
 
-01.01.1985
+<sup>2</sup> Toute personne physique majeure et titulaire des droits civils peut être élue en qualité de représentante ou représentant des assurées et assurés actifs.
 
-22.07.2009
-26.07.2017
-24.01.2018
-16.10.2019
-31.05.2023
+<sup>3</sup> Lorsque le mandat de membre de la commission de gestion du plan spécial, représentant les assurées et assurés est assumé par une personne assurée à la Caisse de prévoyance de l’Etat de Genève, en sa qualité de membre du Conseil d’Etat, de chancelière ou de chancelier d’Etat, de magistrate ou de magistrat de la Cour des comptes ou de membre du personnel de l’Etat, ledit mandat prend fin avec les rapports de fonction ou de service. La Caisse de prévoyance de l’Etat de Genève organise une élection complémentaire, à laquelle le membre sortant peut se représenter.
 
-30.07.2009
-05.08.2017
-31.01.2018
-23.10.2019
-01.06.2023
+###### Art. 9 Représentation de l’employeur
 
-27.11.2024
-03.12.2025
+Le Conseil d'Etat désigne la représentante ou le représentant de l’employeur.
 
-04.12.2024
-10.12.2025
+###### Art. 10 Incompatibilité
 
-Source SILGENEVE PUBLIC, 3
+La fonction de membre de la commission de gestion du plan spécial est incompatible avec la fonction de membre du comité de la Caisse de prévoyance de l’Etat de Genève représentant les assurées et assurés actifs, de membre de l’assemblée des délégués de la Caisse de prévoyance de l’Etat de Genève et de membre de l’administration de la Caisse de prévoyance de l’Etat de Genève.
+
+# Chapitre IV Dispositions finales et transitoires
+
+###### Art. 11 Clause abrogatoire
+
+Le règlement concernant la retraite des membres du Conseil d'Etat, de la chancelière ou du chancelier d'Etat et des magistrates et magistrats de la Cour des comptes, du 10 février 1988, est abrogé.
+
+###### Art. 12 Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1<sup>er</sup> juillet 2026.
+
+# Tableau des modifications
+
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| B 1 20.01 R concernant la retraite des membres du Conseil d'Etat, de la chancelière ou du chancelier d'Etat et des magistrates et magistrats de la Cour des comptes | 24.06.2026 | 01.07.2026 |
+| Modification : néant |  |  |
