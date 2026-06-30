@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordinance of 3 June 2016 on the Export, Import and Transit of Dual Use Goods, Specific Military Goods and Strategic Goods (Goods Control Ordinance, GCO)"
 short: "GCO"
 lang: "en"
-version: "2025-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20251115/en/xml/fedlex-data-admin-ch-eli-cc-2016-352-20251115-en-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20260701/en/xml/fedlex-data-admin-ch-eli-cc-2016-352-20260701-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Control of Dual Use Goods, <br>Specific Military Goods and 
 
 (Goods Control Ordinance, GCO)
 
-of 3 June 2016 (Status as of 15 November 2025)
+of 3 June 2016 (Last amended on 1 July 2026)
 
 The Swiss Federal Council,
 
@@ -415,9 +415,9 @@ United Kingdom
 
 Annex 7
 
-(Art. 12 para. 1)
+(Art. 12 para. 1, 13 and 24 para. 4 let. a)
 
-# List of States in accordance with Article 12 paragraph 1
+# List of states for which ordinary general export licences may be issued
 
 Argentina
 
@@ -431,9 +431,15 @@ Bulgaria
 
 Canada
 
+Croatia
+
+Cyprus
+
 Czech Republic
 
 Denmark
+
+Estonia
 
 Finland
 
@@ -445,17 +451,25 @@ Greece
 
 Hungary
 
+Iceland
+
 Ireland
 
 Italy
 
 Japan
 
+Latvia
+
+Lithuania
+
 Luxembourg
 
-New Zealand
+Malta
 
 Netherlands
+
+New Zealand
 
 Norway
 
@@ -463,11 +477,17 @@ Poland
 
 Portugal
 
-Sweden
+Romania
+
+Slovakia
+
+Slovenia
 
 Spain
 
 South Korea
+
+Sweden
 
 Turkey
 
@@ -475,7 +495,7 @@ Ukraine
 
 United Kingdom
 
-United States of America
+United States
 
 Annex 8
 
@@ -506,4 +526,4 @@ The legislation below is amended as follows:
 [^17]: The content of these annexes is published in the AS and the SR by reference only. It may be obtained under: https://fedlex.data.admin.ch/eli/oc/2025/641 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis
 [^18]: SR 514.541
 [^19]: SR 941.41
-[^20]: The amendments may be consulted under AS 2016 2195..
+[^20]: The amendments may be consulted under AS 2016 2195.
