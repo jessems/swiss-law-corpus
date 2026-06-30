@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407"
 title: "Legge federale del 23 settembre 1953 sulla navigazione marittima sotto bandiera svizzera"
 short: "LNM"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20230701-it-xml-3.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20260701/it/xml/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20260701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Legge federale<br>sulla navigazione marittima sotto bandiera svizzera
 
-del 23 settembre 1953 (Stato 1° luglio 2023)
+del 23 settembre 1953 (Stato 1° luglio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -26,7 +26,7 @@ decreta:
 
 ## Capo I: Principi generali
 
-### Diritto svizzero <br>e diritto <br>delle genti
+### Diritto svizzero e diritto delle genti
 
 ###### Art. 1
 
@@ -40,7 +40,7 @@ Nella misura compatibile con i principî del diritto delle genti, la navigazione
 
 <sup>2</sup> Basilea è l’unico porto d’iscrizione delle navi svizzere.[^3]
 
-### Bandiera <br>marittima svizzera
+### Bandiera marittima svizzera
 
 ###### Art. 3
 
@@ -60,14 +60,14 @@ Nella misura compatibile con i principî del diritto delle genti, la navigazione
 
 <sup>4</sup>
 
-Fatta salva una crassa violazione dei principi della Costituzione fe-derale e della Convenzione del 4 novembre 1950[^6] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali, l’autore non è più perseguito in Svizzera per il medesimo fatto se:
+Fatta salva una crassa violazione dei principi della Costituzione federale e della Convenzione del 4 novembre 1950[^6] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali, l’autore non è più perseguito in Svizzera per il medesimo fatto se:
 
 - a. è stato assolto con sentenza definitiva da un tribunale estero; o
 - b. la sanzione inflittagli all’estero è stata eseguita o condonata oppure è caduta in prescrizione.[^7]
 
 <sup>5</sup> Se, per il medesimo fatto, l’autore è stato condannato all’estero e vi ha scontato solo parzialmente la pena, il giudice computa la pena scontata all’estero in quella da pronunciare. Il giudice decide se una misura ordinata ma solo parzialmente eseguita all’estero debba essere continuata o computata nella pena inflitta in Svizzera.[^8]
 
-### Conclusione autonoma di convenzioni internazionali <br>da parte del <br>Consiglio <br>federale
+### Conclusione autonoma di convenzioni internazionali da parte del Consiglio federale
 
 ###### Art. 4a[^9]
 
@@ -82,7 +82,7 @@ Il Consiglio federale può concludere convenzioni internazionali adottate nell�
 
 <sup>2</sup> Prima di concludere una convenzione internazionale consulta le cerchie interessate.
 
-### Ordinanze <br>del Consiglio <br>federale
+### Ordinanze del Consiglio federale
 
 ###### Art. 5
 
@@ -92,7 +92,7 @@ Il Consiglio federale può concludere convenzioni internazionali adottate nell�
 
 <sup>3</sup> Se gli importi unitari o le unità di conto per il calcolo della limitazione della responsabilità, fissati in convenzioni internazionali, sono modificati, o se intervengono cambiamenti essenziali e durevoli delle basi di valutazione o di calcolo, il Consiglio federale può diminuire o aumentare gli importi unitari della responsabilità (art. 49, 105, 118 e 126) o determinarli in altre unità di conto e disciplinare la procedura di conversione in moneta nazionale.[^10]
 
-### Misure <br>straordinarie
+### Misure straordinarie
 
 ###### Art. 6
 
@@ -194,7 +194,7 @@ Il Consiglio federale può concludere convenzioni internazionali adottate nell�
 
 ## Capo I: Iscrizione delle navi
 
-### I. Condizioni <br>In generale
+### I. Condizioni<br>In generale
 
 ###### Art. 17
 
@@ -202,7 +202,7 @@ Il Consiglio federale può concludere convenzioni internazionali adottate nell�
 
 <sup>2</sup> Ogni iscrizione e cancellazione dev’essere pubblicata dall’Ufficio svizzero del registro del naviglio nel *Foglio federale* e nel *Foglio ufficiale svizzero di commercio*.[^22]
 
-### II. Enti e istituti di diritto <br>pubblico
+### II. Enti e istituti di diritto pubblico
 
 ###### Art. 18
 
@@ -222,7 +222,7 @@ Le aziende individuali, le società commerciali e le società cooperative iscrit
 
 Fintanto che il diritto internazionale non disponga altrimenti, il Consiglio federale stabilisce le condizioni in materia di cittadinanza e di domicilio che devono adempiere le persone fisiche, i titolari di un’azienda individuale, i soci, gli accomandanti, gli azionisti, i soci di una società cooperativa o altri titolari di quote sociali nonché tutti i gerenti di una società in nome collettivo, in accomandita o a garanzia limitata.
 
-#### 3. Organi di <br>amministrazione <br>e di controllo
+#### 3. Organi di amministrazione <br>e di controllo
 
 ###### Art. 21[^25]
 
@@ -238,7 +238,7 @@ Fintanto che il diritto internazionale non disponga altrimenti, il Consiglio fed
 
 <sup>3</sup> Le azioni e le quote sociali possono essere validamente costituite in pegno, gravate da usufrutto o da qualsiasi altro diritto soltanto mediante autorizzazione della società e iscrizione nel libro delle azioni o delle quote sociali.
 
-#### 5. Società e <br>creditori interessati
+#### 5. Società e creditori interessati
 
 ###### Art. 23[^28]
 
@@ -248,7 +248,7 @@ Il Consiglio federale stabilisce ai sensi degli articoli 20 e 21 le condizioni c
 - b. come creditore di capitali investiti d’origine svizzera o come usufruttuario, oppure in virtù di altri diritti particolari;
 - c. come ufficio di revisione.
 
-#### 6. Mezzi <br>finanziari
+#### 6. Mezzi finanziari
 
 ###### Art. 24[^29]
 
@@ -284,7 +284,7 @@ L’USNM attesta mediante una dichiarazione di conformità l’adempimento delle
 
 #### 10. Protezione degli interessati
 
-##### a. Proprietà <br>collettiva
+##### a. Proprietà collettiva
 
 ###### Art. 28
 
@@ -294,7 +294,7 @@ L’USNM attesta mediante una dichiarazione di conformità l’adempimento delle
 
 <sup>3</sup> Se in una successione esistono più coeredi, quelli che adempiono le condizioni legali possono esigere dagli altri coeredi o interessati nella comunione l’assegnazione del diritto di proprietà del defunto sulla nave, sulle quote sociali o sulle azioni. L’autorità competente a ordinare l’amministrazione d’ufficio della successione prende senza indugio le misure necessarie affinché la nave rimanga di proprietà svizzera.
 
-##### b. Persone <br>giuridiche
+##### b. Persone giuridiche
 
 ###### Art. 29
 
@@ -398,7 +398,7 @@ L’USNM può fissare, per determinati singoli viaggi in mare, le prescrizioni d
 
 <sup>4</sup> Un usufrutto può essere iscritto nel registro del naviglio svizzero soltanto a favore di una persona che adempie, secondo un’attestazione dell’USNM, le condizioni previste dagli articoli 18 a 23. La procedura di ripristinamento è applicabile per analogia.
 
-### Privilegi e <br>ipoteche
+### Privilegi e ipoteche
 
 ###### Art. 38
 
@@ -436,7 +436,7 @@ L’USNM può fissare, per determinati singoli viaggi in mare, le prescrizioni d
 
 <sup>4</sup> L’ammissione della nave alla navigazione e il rilascio dell’atto di nazionalità non costituiscono una concessione da parte dell’autorità.
 
-### Rilascio e <br>restituzione
+### Rilascio e restituzione
 
 ###### Art. 42
 
@@ -446,7 +446,7 @@ L’USNM può fissare, per determinati singoli viaggi in mare, le prescrizioni d
 
 <sup>3</sup> Tutti gli atti di nazionalità, compresi quelli provvisori, devono essere restituiti dall’armatore all’USNM, alla loro scadenza oppure quando sono rinnovati prima della scadenza stessa.
 
-### Proroga, <br>modificazione <br>e sostituzione
+### Proroga, modificazione e sostituzione
 
 ###### Art. 43
 
@@ -476,7 +476,7 @@ L’USNM può esigere la restituzione dell’atto di nazionalità, negarne la pr
 
 <sup>2</sup> L’armatore arma, equipaggia e approvvigiona la nave. Egli nomina e revoca il capitano. Riservate le disposizioni legali concernenti i diritti e gli obblighi del capitano, le attribuzioni di questo sono fissate liberamente dall’armatore.
 
-### L’armatore <br>svizzero
+### L’armatore svizzero
 
 ###### Art. 46
 
@@ -486,7 +486,7 @@ L’USNM può esigere la restituzione dell’atto di nazionalità, negarne la pr
 
 <sup>3</sup> Se siffatte condizioni non sono più adempiute, l’USNM fissa all’armatore un termine di almeno trenta giorni per conformarsi nuovamente alle condizioni stesse. Se le condizioni non sono adempiute prima dello scadere di tale termine, l’USNM può ordinare il ritiro dell’atto di nazionalità.
 
-### Sicurezza <br>dell’esercizio
+### Sicurezza dell’esercizio
 
 ###### Art. 47
 
@@ -502,15 +502,15 @@ L’USNM può esigere la restituzione dell’atto di nazionalità, negarne la pr
 
 <sup>2</sup> L’armatore ha un diritto di regresso verso la persona che ha cagionato il danno in quanto tale persona sia essa stessa tenuta al risarcimento. Tuttavia, se l’armatore è conduttore della nave, egli ha un diritto di regresso verso il proprietario soltanto per i danni cagionati da vizio occulto di costruzione o da manchevole manutenzione anteriore alla locazione.
 
-<sup>3</sup> L’armatore di una petroliera è responsabile dei danni da inquinamento secondo gli articoli 1–11 della Convenzione internazionale del 29 novembre 1969[^48]<sup>©RS_0.814.2®</sup> sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi e secondo i relativi Protocolli del 19 novembre 1976[^49]<sup>©RS_0.814.2®</sup> e del 27 novembre 1992[^50], non appena entrati in vigore.[^51]
+<sup>3</sup> L’armatore di una petroliera è responsabile dei danni da inquinamento secondo gli articoli 1–11 della Convenzione internazionale del 29 novembre 1969[^48] sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi e secondo i relativi Protocolli del 19 novembre 1976[^49] e del 27 novembre 1992[^50], non appena entrati in vigore.[^51]
 
-### Limitazione della <br>responsabilità
+### Limitazione della responsabilità
 
 ###### Art. 49[^52]
 
 <sup>1</sup> Per la limitazione della responsabilità del proprietario della nave e dell’armatore, come pure della responsabilità del noleggiatore e del vettore, anche fondata su contratti di utilizzazione della nave, sono applicabili gli articoli 1 a 13 della Convenzione del 19 novembre 1976[^53] sulla limitazione della responsabilità in materia di rivendicazioni marittime.[^54]
 
-<sup>1bis</sup> In caso di danni derivanti da inquinamento da idrocarburi, la limitazione della responsabilità è disciplinata conformemente alla Convenzione internazionale del 29 novembre 1969[^55]<sup>©RS_0.814.2®</sup> sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi e ai relativi Protocolli del 19 novembre 1976[^56]<sup>©RS_0.814.2®</sup> e del 27 novembre 1992, non appena entrati in vigore.[^57]
+<sup>1bis</sup> In caso di danni derivanti da inquinamento da idrocarburi, la limitazione della responsabilità è disciplinata conformemente alla Convenzione internazionale del 29 novembre 1969[^55] sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi e ai relativi Protocolli del 19 novembre 1976[^56] e del 27 novembre 1992, non appena entrati in vigore.[^57]
 
 <sup>2</sup> La prova di una colpa propria del proprietario della nave, dell’armatore, del noleggiatore o del vettore incombe a chi la fa valere per escludere la limitazione della responsabilità.
 
@@ -534,7 +534,7 @@ Il Consiglio federale disciplina, per ordinanza, la procedura e i termini necess
 
 <sup>4</sup> Chi esercita il comando effettivo a bordo di una nave ha di pieno diritto gli obblighi come pure la responsabilità civile e penale del capitano.
 
-### Direzione <br>nautica della nave
+### Direzione nautica della nave
 
 ###### Art. 52
 
@@ -552,7 +552,7 @@ Il Consiglio federale disciplina, per ordinanza, la procedura e i termini necess
 
 <sup>2</sup> In caso di necessità, il capitano deve cercare di salvare con tutti i mezzi che sono a sua immediata disposizione la vita delle persone, la nave e il carico. Per quanto le circostanze lo permettono, egli deve tuttavia intendersi con l’armatore prima di prendere una misura eccezionale.
 
-### Disciplina di bordo e <br>assunzione dell’equipaggio
+### Disciplina di bordo e assunzione dell’equipaggio
 
 ###### Art. 54
 
@@ -560,7 +560,7 @@ Il Consiglio federale disciplina, per ordinanza, la procedura e i termini necess
 
 <sup>2</sup> L’assunzione dell’equipaggio della nave spetta al capitano, sempreché l’armatore non si sia riservata questa facoltà. Se gli effettivi del personale di coperta o del personale addetto al servizio di macchina scendono sotto al numero normale, il capitano è tenuto ad assumere il più rapidamente possibile i sostituti necessari.
 
-### Poteri di <br>rappresentanza
+### Poteri di rappresentanza
 
 ###### Art. 55
 
@@ -570,7 +570,7 @@ Il Consiglio federale disciplina, per ordinanza, la procedura e i termini necess
 
 <sup>3</sup> Il capitano deve informare l’armatore senza indugio di qualsiasi vertenza giudiziaria concernente la nave. In tal caso, egli rappresenta l’armatore in giustizia, come attore o come convenuto, fintanto che l’armatore non conferisca mandato ad altro suo rappresentante.
 
-### Compiti di <br>diritto civile<sup>[^59]</sup>
+### Compiti di diritto civile<sup>[^59]</sup>
 
 ###### Art. 56
 
@@ -634,7 +634,7 @@ Il Consiglio federale disciplina, per ordinanza, la procedura e i termini necess
 
 <sup>2</sup> La Confederazione può promuovere la formazione professionale di capitani e di gente di mare svizzeri. Il Consiglio federale stabilisce le disposizioni necessarie.[^68]
 
-### Requisiti <br>professionali
+### Requisiti professionali
 
 ###### Art. 62
 
@@ -644,7 +644,7 @@ Il Consiglio federale disciplina, per ordinanza, la procedura e i termini necess
 
 <sup>3</sup> Come capitano di una nave svizzera può essere assunto solo chi è titolare di un brevetto di capitano rilasciato o riconosciuto dall’USNM.
 
-### Diritto del lavoro e delle <br>assicurazioni sociali
+### Diritto del lavoro e delle assicurazioni sociali
 
 ###### Art. 63[^69]
 
@@ -660,7 +660,7 @@ Il Consiglio federale emana, tenuto conto delle convenzioni internazionali e deg
 - d. la tutela della salute, l’assistenza medica, l’assistenza sociale e la protezione in materia di sicurezza sociale;
 - e. l’adempimento e l’applicazione delle disposizioni della Convenzione del 23 febbraio 2006[^70] sul lavoro marittimo.[^71]
 
-### Ruolo <br>d’equipaggio
+### Ruolo d’equipaggio
 
 ###### Art. 64
 
@@ -680,11 +680,11 @@ Il Consiglio federale emana, tenuto conto delle convenzioni internazionali e deg
 
 <sup>2</sup> Il capitano o un altro rappresentante autorizzato dall’armatore da una parte e l’arruolato dall’altra appongono la loro firma a lato dell’iscrizione fatta nel ruolo d’equipaggio.
 
-<sup>3</sup> Dopo la firma delle parti, il console convalida l’arruolamento apponendo il suo visto nel ruolo d’equipaggio. Se nel porto d’arruola-mento non può essere raggiunto un Consolato di Svizzera, l’iscrizione nel ruolo dev’essere sottoposta per approvazione al Consolato più vicino.
+<sup>3</sup> Dopo la firma delle parti, il console convalida l’arruolamento apponendo il suo visto nel ruolo d’equipaggio. Se nel porto d’arruolamento non può essere raggiunto un Consolato di Svizzera, l’iscrizione nel ruolo dev’essere sottoposta per approvazione al Consolato più vicino.
 
 <sup>4</sup> La forma dell’arruolamento vale anche per la sua cessazione (formalità di sbarco). Se il console ha motivo di credere che il membro dell’equipaggio sia stato cancellato indebitamente, egli ne informa l’USNM.
 
-### Libretto di <br>navigazione
+### Libretto di navigazione
 
 ###### Art. 66[^72]
 
@@ -751,7 +751,7 @@ Il contratto d’arruolamento deve indicare in modo chiaro e preciso i diritti e
 
 <sup>3</sup> In caso di pericolo di mare, i componenti dell’equipaggio devono prestare tutta l’assistenza di cui siano richiesti per il salvataggio delle persone, della nave e del carico.
 
-### Lavori <br>straordinari
+### Lavori straordinari
 
 ###### Art. 72
 
@@ -771,7 +771,7 @@ Il contratto d’arruolamento deve indicare in modo chiaro e preciso i diritti e
 
 <sup>3</sup> Il Consiglio federale stabilisce, per ordinanza, i casi, in cui un’indennità complessiva fissa per il lavoro supplementare può essere prevista nel contratto di arruolamento.[^80]
 
-### Scadenza e <br>sospensione della <br>retribuzione
+### Scadenza e sospensione della retribuzione
 
 ###### Art. 74
 
@@ -813,7 +813,7 @@ Il contratto d’arruolamento deve indicare in modo chiaro e preciso i diritti e
 
 <sup>4</sup> Per altro, il datore di lavoro non può trasferire a un terzo i diritti derivanti dal rapporto di lavoro, in quanto il contrario non risulti da un accordo o dalle circostanze.
 
-### Fine del <br>contratto
+### Fine del contratto
 
 ###### Art. 77
 
@@ -823,7 +823,7 @@ Il contratto d’arruolamento deve indicare in modo chiaro e preciso i diritti e
 
 <sup>3</sup> Le parti possono in ogni tempo risolvere il contratto con effetto immediato per motivi gravi. Oltre ai motivi gravi ammessi dal Codice delle obbligazioni[^84] in materia di contratti di lavoro, sono in particolare considerati motivi gravi la violazione da parte dell’armatore o del capitano delle prescrizioni relative all’igiene e al servizio a bordo, l’abuso di autorità e del diritto di infliggere pene disciplinari, i crimini, i delitti e le contravvenzioni commessi in mare, le mancanze gravi di disciplina, come pure il fatto che l’arruolato dev’essere sbarcato per causa di malattia o d’infortunio oppure non adempie più le condizioni legali d’arruolamento.
 
-### Proroga <br>eccezionale del contratto
+### Proroga eccezionale del contratto
 
 ###### Art. 78
 
@@ -843,7 +843,7 @@ Il contratto d’arruolamento deve indicare in modo chiaro e preciso i diritti e
 
 <sup>3</sup> L’USNM tiene le somme ricevute a disposizione degli aventi diritto.
 
-### Attestati di <br>servizio
+### Attestati di servizio
 
 ###### Art. 80
 
@@ -857,7 +857,7 @@ Il contratto d’arruolamento deve indicare in modo chiaro e preciso i diritti e
 
 ## Capo III: Sicurezza sociale
 
-### Diritto al <br>rimpatrio
+### Diritto al rimpatrio
 
 ###### Art. 82
 
@@ -875,7 +875,7 @@ Il contratto d’arruolamento deve indicare in modo chiaro e preciso i diritti e
 
 <sup>2</sup> L’armatore può parimente soddisfare al suo obbligo di provvedere al rimpatrio dell’arruolato procurando alla persona sbarcata una conveniente occupazione a bordo di un’altra nave che si rechi nel porto di destinazione dell’arruolato oppure, se questi deve ritornare nell’interno del Paese, nel porto dove, secondo le istruzioni dell’armatore, egli deve iniziare il suo viaggio di ritorno per via di terra.
 
-### Assicurazione contro <br>gl’infortuni <br>professionali <br>e le malattie
+### Assicurazione contro gl’infortuni professionali e le malattie
 
 ###### Art. 84
 
@@ -885,7 +885,7 @@ Il contratto d’arruolamento deve indicare in modo chiaro e preciso i diritti e
 
 <sup>3</sup> Il Consiglio federale fissa, dopo aver sentito i circoli interessati, le prestazioni minime e le prescrizioni particolareggiate che il contratto d’assicurazione deve contenere affinché l’armatore soddisfi al suo obbligo d’assicurazione.
 
-### Responsabilità civile e<br>assicurazione
+### Responsabilità civile e assicurazione
 
 ###### Art. 85
 
@@ -907,7 +907,7 @@ Il contratto d’arruolamento deve indicare in modo chiaro e preciso i diritti e
 
 ## Capo I: Disposizioni generali
 
-### Applicazione del CO e <br>prescrizione
+### Applicazione del CO e prescrizione
 
 ###### Art. 87[^87]
 
@@ -995,7 +995,7 @@ Fintanto che la locazione della nave non è stata menzionata nel registro del na
 
 <sup>3</sup> Se il noleggiante si è obbligato, conformemente al contratto di noleggio, a trasportare merce sul mare, le disposizioni sul contratto di trasporto marittimo sono applicabili ai suoi diritti verso il caricatore e il destinatario e alla sua responsabilità per il trasporto delle merci.[^99]
 
-### Rapporti tra <br>l’armatore, <br>il noleggiatore <br>e il capitano
+### Rapporti tra l’armatore, il noleggiatore e il capitano
 
 ###### Art. 96
 
@@ -1115,7 +1115,7 @@ La liberazione dalla responsabilità non interviene se è provato che il danno �
 
 <sup>6</sup> Il vettore e gli ausiliari (art. 103 cpv. 3) non rispondono insieme oltre l’importo di cui risponderebbe il solo vettore.
 
-#### Decadenza dal diritto di limitazione della <br>responsabilità
+#### Decadenza dal diritto di limitazione della responsabilità
 
 ###### Art. 105a[^111]
 
@@ -1201,7 +1201,7 @@ La polizza di carico è un documento nel quale il vettore riconosce di avere ric
 
 <sup>3</sup> Una polizza di carico può parimente essere emessa per il trasporto di merci da parte di più vettori successivi, oppure per un trasporto comprendente un tragitto marittimo combinato con tragitti terrestri, fluviali o aerei (polizza di carico diretta).
 
-#### Forma e <br>contenuto
+#### Forma e contenuto
 
 ###### Art. 114[^116]
 
@@ -1229,7 +1229,7 @@ Il vettore non è tenuto a indicare nella polizza di carico:
 
 <sup>4</sup> Gli esemplari originali della polizza di carico devono essere firmati dal capitano o dal vettore. A domanda del capitano, del vettore o del caricatore, essi devono essere sottoscritti dal caricatore.
 
-#### Valore delle indicazioni <br>contenute nella polizza di carico
+#### Valore delle indicazioni contenute nella polizza di carico
 
 ###### Art. 115
 
@@ -1351,15 +1351,15 @@ Il vettore non è tenuto a indicare nella polizza di carico:
 
 <sup>3</sup> Le disposizioni della presente legge non sono tuttavia applicabili alla navigazione interna esercitata in virtù di una concessione federale.
 
-## Definizione e <br>responsabilità dell’armatore
+## Responsabilità dell’armatore e degli addetti al recupero[^136]
 
 ###### Art. 126
 
-<sup>1</sup> È armatore di una nave della navigazione interna chi, sia come proprietario o usufruttuario, sia come conduttore, ne ha il possesso e ne controlla l’esercizio.
+<sup>1</sup> È armatore di una nave della navigazione interna il proprietario di battello secondo l’articolo 1 paragrafo 2 lettera a della Convenzione di Strasburgo del 27 settembre 2012[^137] sulla limitazione della responsabilità nella navigazione interna (CLNI 2012).[^138]
 
-<sup>2</sup> Alla responsabilità dell’armatore sono applicabili gli articoli 48 capoversi 1 e 2. La limitazione della sua responsabilità è disciplinata dalle disposizioni della Convenzione di Strasburgo del 4 novembre 1988[^136]<sup>©RU_..._(FF®</sup> sulla limitazione della responsabilità nella navigazione interna.[^137]
+<sup>2</sup> Alla responsabilità dell’armatore e degli addetti al recupero secondo l’articolo 1 paragrafo 2 lettera c CLNI 2012 è applicabile l’articolo 48 capoversi 1 e 2 della presente legge. La limitazione della loro responsabilità è disciplinata dalle disposizioni della CLNI 2012.[^139]
 
-<sup>3</sup> Se, al momento in cui il danno è stato cagionato, la nave da spinta era solidamente raccordata con chiatte spinte in modo da formare un convoglio a spinta, l’importo della responsabilità è calcolato in totale secondo la potenza della nave da spinta e la portata lorda delle chiatte spinte.[^138]
+<sup>3</sup> Se, al momento in cui il danno è stato cagionato, la nave da spinta era solidamente raccordata con chiatte spinte in modo da formare un convoglio a spinta, l’importo della responsabilità è calcolato in totale secondo la potenza della nave da spinta e la portata lorda delle chiatte spinte.[^140]
 
 ## Altri casi
 
@@ -1367,13 +1367,13 @@ Il vettore non è tenuto a indicare nella polizza di carico:
 
 <sup>1</sup> Gli articoli 51 a 53 e 71 sono applicabili al capitano e ai componenti dell’equipaggio di una nave della navigazione interna.
 
-<sup>2</sup> Eccettuati gli articoli 91 capoverso 1, 94 capoverso 3, 96 capoverso 1, 113 capoverso 1, e 118 capoversi 2, 3 e 4, le disposizioni del titolo V sono applicabili ai contratti per l’utilizzazione di una nave della navigazione interna e alla polizza di carico. I Cantoni possono stabilire, per i porti situati sul loro territorio, norme concernenti i termini di stallìa per la caricazione e la scaricazione di una nave della navigazione interna e il compenso di controstallìa.[^139]
+<sup>2</sup> Eccettuati gli articoli 91 capoverso 1, 94 capoverso 3, 96 capoverso 1, 113 capoverso 1, e 118 capoversi 2, 3 e 4, le disposizioni del titolo V sono applicabili ai contratti per l’utilizzazione di una nave della navigazione interna e alla polizza di carico. I Cantoni possono stabilire, per i porti situati sul loro territorio, norme concernenti i termini di stallìa per la caricazione e la scaricazione di una nave della navigazione interna e il compenso di controstallìa.[^141]
 
-<sup>3</sup> Quanto ai rapporti giuridici in caso di urto fra navi come anche di urto o contatto di navi con altri oggetti mobili o immobili e loro danneggiamento sono applicabili le disposizioni della convenzione del 15 marzo 1960[^140] per l’unificazione di alcune regole in materia di urto fra navi nella navigazione interna.[^141]
+<sup>3</sup> Quanto ai rapporti giuridici in caso di urto fra navi come anche di urto o contatto di navi con altri oggetti mobili o immobili e loro danneggiamento sono applicabili le disposizioni della convenzione del 15 marzo 1960[^142] per l’unificazione di alcune regole in materia di urto fra navi nella navigazione interna.[^143]
 
-<sup>4</sup> Le disposizioni degli articoli 121 capoverso 2, 122, 123 e 124 sono applicabili ai casi di assistenza e di salvataggio come anche ai casi d’avaria comune nella navigazione interna, riservate le stipulazioni contrarie delle parti in materia di avaria comune.[^142]
+<sup>4</sup> Le disposizioni degli articoli 121 capoverso 2, 122, 123 e 124 sono applicabili ai casi di assistenza e di salvataggio come anche ai casi d’avaria comune nella navigazione interna, riservate le stipulazioni contrarie delle parti in materia di avaria comune.[^144]
 
-<sup>5</sup> Inoltre, gli articoli 7 e 14 capoverso 3 sono applicabili per analogia alla navigazione interna.[^143]
+<sup>5</sup> Inoltre, gli articoli 7 e 14 capoverso 3 sono applicabili per analogia alla navigazione interna.[^145]
 
 # Titolo VIII: Disposizioni penali e disciplinari
 
@@ -1381,11 +1381,11 @@ Il vettore non è tenuto a indicare nella polizza di carico:
 
 ### Esposizione a pericolo delle navi
 
-###### Art. 128[^144]
+###### Art. 128[^146]
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a dieci anni o con una pena pe-cuniaria chiunque espone scientemente a pericolo una nave svizzera o le persone a bordo in quanto intenzionalmente:
+È punito con una pena detentiva sino a dieci anni o con una pena pecuniaria chiunque espone scientemente a pericolo una nave svizzera o le persone a bordo in quanto intenzionalmente:
 
 - a. deteriora, distrugge, rende inservibile o fa scomparire la nave, le sue parti costitutive o i suoi accessori, oppure i carburanti o i viveri a bordo; o
 - b. impedisce o intralcia il governo della nave oppure l’ordine o la vita a bordo.
@@ -1394,7 +1394,7 @@ Il vettore non è tenuto a indicare nella polizza di carico:
 
 ### Perturbamento della navigazione
 
-###### Art. 129[^145]
+###### Art. 129[^147]
 
 <sup>1</sup> Il capitano o il componente dell’equipaggio di una nave svizzera che viola intenzionalmente le disposizioni legali o le regole riconosciute sulla condotta nautica della nave, oppure le altre prescrizioni svizzere o straniere in materia di navigazione e di polizia sul mare, e in tal modo espone scientemente a pericolo la sua o un’altra nave oppure le persone a bordo di tali navi, è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.
 
@@ -1402,37 +1402,37 @@ Il vettore non è tenuto a indicare nella polizza di carico:
 
 ### Inquinamento marino
 
-###### Art. 129a[^146]
+###### Art. 129a[^148]
 
-<sup>1</sup> Chiunque viola le norme di convenzioni internazionali, della presente legge o delle sue ordinanze, immettendo o depositando in mare, da una nave svizzera, sostanze solide, liquide, gassose o radioattive, atte a inquinare il mare, i fondi marini o il loro sottosuolo, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^147]
+<sup>1</sup> Chiunque viola le norme di convenzioni internazionali, della presente legge o delle sue ordinanze, immettendo o depositando in mare, da una nave svizzera, sostanze solide, liquide, gassose o radioattive, atte a inquinare il mare, i fondi marini o il loro sottosuolo, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^149]
 
-<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^148]
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^150]
 
 <sup>3</sup> Nei casi di minore importanza, il reato è punito disciplinarmente.
 
 ### Violazione delle regole dell’arte nautica
 
-###### Art. 130[^149]
+###### Art. 130[^151]
 
 Il capitano o il componente dell’equipaggio di una nave svizzera che viola le disposizioni legali o le regole riconosciute sulla condotta nautica della nave oppure le prescrizioni svizzere o straniere in materia di navigazione o di polizia sul mare è punito, per quanto il reato non sia perseguibile in virtù di un’altra disposizione legale, con la multa sino a 20 000 franchi.
 
 ### Cattivo stato di navigabilità
 
-###### Art. 131[^150]
+###### Art. 131[^152]
 
-<sup>1</sup> Il capitano che, intenzionalmente, prende il mare con una nave sviz-zera innavigabile o insufficientemente equipaggiata, armata o approvvigionata ed espone in tal modo a pericolo la nave o le persone a bor-do è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.
+<sup>1</sup> Il capitano che, intenzionalmente, prende il mare con una nave svizzera innavigabile o insufficientemente equipaggiata, armata o approvvigionata ed espone in tal modo a pericolo la nave o le persone a bordo è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.
 
 ### Violazione delle regole sulla navigabilità
 
-###### Art. 132[^151]
+###### Art. 132[^153]
 
-Il capitano o l’armatore che fa prendere il mare a una nave svizzera in-navigabile o insufficientemente equipaggiata, armata o approvvigionata è punito, in quanto non sia adempiuta una fattispecie di reato più grave, con una pena detentiva sino a tre anni o con una pena pecuniaria.
+Il capitano o l’armatore che fa prendere il mare a una nave svizzera innavigabile o insufficientemente equipaggiata, armata o approvvigionata è punito, in quanto non sia adempiuta una fattispecie di reato più grave, con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
 ### Omissione di soccorso
 
-###### Art. 133[^152]
+###### Art. 133[^154]
 
 <sup>1</sup> Il capitano di una nave svizzera che omette il prestare soccorso a un’altra nave o a persone in pericolo, benché possa farlo senza esporre a grave rischio la sua nave, l’equipaggio o i passeggeri, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
@@ -1442,41 +1442,41 @@ Il capitano o l’armatore che fa prendere il mare a una nave svizzera in-naviga
 
 ### Abbandono della nave in pericolo
 
-### Mancato esercizio del comando
-
-### Abuso di autorità e usurpazione di funzioni
-
-###### Art. 134[^153]
+###### Art. 134[^155]
 
 <sup>1</sup> Il capitano di una nave svizzera che non abbandona per ultimo la sua nave in pericolo è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-<sup>2</sup> Il componente dell’equipaggio che abbandona una nave svizzera in pericolo senza l’autorizzazione del capitano è punito con una pena de-tentiva sino a un anno o con una pena pecuniaria.
+<sup>2</sup> Il componente dell’equipaggio che abbandona una nave svizzera in pericolo senza l’autorizzazione del capitano è punito con una pena detentiva sino a un anno o con una pena pecuniaria.
 
-**Art. 135**[^154]
+### Mancato esercizio del comando
+
+###### Art. 135[^156]
 
 <sup>1</sup> Il capitano di una nave svizzera che, intenzionalmente, non dirige o trascura il governo della nave posta sotto il suo comando è punito con una pena detentiva sino a un anno o con una pena pecuniaria.
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa.
 
-**Art. 136**
+### Abuso di autorità e usurpazione di funzioni
+
+###### Art. 136
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a tre anni o con una pena pecu-niaria:
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria:
 
 - a. il capitano o l’ufficiale di una nave svizzera che abusa del suo diritto di dare ordini a un subordinato impartendogli ordini che non hanno relazione alcuna con il servizio a bordo;
 - b. il capitano che oltrepassa il suo diritto d’infliggere pene disciplinari oppure ne abusa;
-- c. chiunque, non avendo il potere di dare ordini o di punire a bordo, si arroga tale potere.[^155]
+- c. chiunque, non avendo il potere di dare ordini o di punire a bordo, si arroga tale potere.[^157]
 
 <sup>2</sup> La pena è della multa nei casi di minore importanza.
 
 ### Diserzione
 
-###### Art. 137[^156]
+###### Art. 137[^158]
 
-<sup>1</sup> Il capitano o il membro dell’equipaggio di una nave svizzera che, in violazione del contratto di arruolamento, non si reca a bordo della na-ve ovvero l’abbandona dopo l’arruolamento, è punito, se dal fatto de-riva un notevole ritardo nella partenza della nave o notevoli spese per evitare il ritardo, con una pena pecuniaria.[^157]
+<sup>1</sup> Il capitano o il membro dell’equipaggio di una nave svizzera che, in violazione del contratto di arruolamento, non si reca a bordo della nave ovvero l’abbandona dopo l’arruolamento, è punito, se dal fatto deriva un notevole ritardo nella partenza della nave o notevoli spese per evitare il ritardo, con una pena pecuniaria.[^159]
 
-<sup>2</sup> Se più persone agiscono insieme, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.[^158]
+<sup>2</sup> Se più persone agiscono insieme, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.[^160]
 
 <sup>3</sup> Nei casi di minore importanza, il reato è punito disciplinarmente.
 
@@ -1484,15 +1484,15 @@ Il capitano o l’armatore che fa prendere il mare a una nave svizzera in-naviga
 
 ###### Art. 138
 
-<sup>1</sup> Il membro dell’equipaggio di una nave svizzera che abbandona il suo posto o si addormenta nell’esercizio di una mansione essenziale per la sicurezza della nave o della navigazione è punito con una pena pecuniaria.[^159]
+<sup>1</sup> Il membro dell’equipaggio di una nave svizzera che abbandona il suo posto o si addormenta nell’esercizio di una mansione essenziale per la sicurezza della nave o della navigazione è punito con una pena pecuniaria.[^161]
 
 <sup>2</sup> Nei casi di minore importanza, il reato è punito disciplinarmente.
 
 ### Ebbrezza o intossicazione
 
-###### Art. 139[^160]
+###### Art. 139[^162]
 
-<sup>1</sup> Il capitano di una nave svizzera che per causa di ebbrezza o di intossicazione si trova in uno stato tale da escludere o da notevolmente me-nomare la sua capacità a condurre la nave è punito con una pena de-tentiva sino a tre anni o con una pena pecuniaria.
+<sup>1</sup> Il capitano di una nave svizzera che per causa di ebbrezza o di intossicazione si trova in uno stato tale da escludere o da notevolmente menomare la sua capacità a condurre la nave è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
 <sup>2</sup> Il componente dell’equipaggio che nell’esercizio di una mansione essenziale per la sicurezza della nave o della navigazione si trova in uno stato d’ebbrezza o di intossicazione è punito con una pena detentiva sino a un anno o con una pena pecuniaria. Nei casi di minore importanza, il reato è punito disciplinarmente.
 
@@ -1500,46 +1500,46 @@ Il capitano o l’armatore che fa prendere il mare a una nave svizzera in-naviga
 
 ###### Art. 140
 
-<sup>1</sup> Il membro dell’equipaggio di una nave svizzera che disobbedisce a un ordine di un superiore concernente la direzione nautica o tecnica della nave oppure l’esecuzione di una pena disciplinare è punito con una pena pecuniaria sino a 90 aliquote giornaliere.[^161]
+<sup>1</sup> Il membro dell’equipaggio di una nave svizzera che disobbedisce a un ordine di un superiore concernente la direzione nautica o tecnica della nave oppure l’esecuzione di una pena disciplinare è punito con una pena pecuniaria sino a 90 aliquote giornaliere.[^163]
 
 <sup>2</sup> Nei casi di minore importanza, il reato è punito disciplinarmente.
 
-<sup>3</sup> Se l’ordine era inteso a salvare la nave stessa, un’altra nave o persone in pericolo, la pena è una pena detentiva sino a un anno o una pena pecuniaria.[^162]
+<sup>3</sup> Se l’ordine era inteso a salvare la nave stessa, un’altra nave o persone in pericolo, la pena è una pena detentiva sino a un anno o una pena pecuniaria.[^164]
 
-<sup>4</sup> Le lesioni personali semplici e le vie di fatto cagionate da un membro dell’equipaggio a un superiore sono perseguite d’ufficio.[^163]
+<sup>4</sup> Le lesioni personali semplici e le vie di fatto cagionate da un membro dell’equipaggio a un superiore sono perseguite d’ufficio.[^165]
 
 ### Imbarco abusivo
-
-### Pregiudizio da infrazioni
 
 ###### Art. 141
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a tre anni o con una pena pecu-niaria chiunque, senza l’autorizzazione dell’armatore o del capitano:
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, senza l’autorizzazione dell’armatore o del capitano:
 
 - a. imbarca, possiede o dissimula a bordo di una nave svizzera degli oggetti, in particolare oggetti pericolosi o vietati;
-- b. imbarca o nasconde persone a bordo di una nave svizzera.[^164]
+- b. imbarca o nasconde persone a bordo di una nave svizzera.[^166]
 
 <sup>2</sup> Nei casi di minore importanza, il reato è punito disciplinarmente.
 
-**Art. 142**
+### Pregiudizio da infrazioni
 
-<sup>1</sup> Chiunque, all’insaputa dell’armatore o del capitano di una nave svizzera, si dà al contrabbando o commette altri atti illeciti, esponendo in tal modo l’armatore o il capitano al pericolo d’essere punito oppure di subire una perdita in seguito al sequestro della nave o del carico, a ritardo nella partenza o ad altre misure analoghe, è punito con una pena detentiva sino a un anno o con una pena pecuniaria.[^165]
+###### Art. 142
+
+<sup>1</sup> Chiunque, all’insaputa dell’armatore o del capitano di una nave svizzera, si dà al contrabbando o commette altri atti illeciti, esponendo in tal modo l’armatore o il capitano al pericolo d’essere punito oppure di subire una perdita in seguito al sequestro della nave o del carico, a ritardo nella partenza o ad altre misure analoghe, è punito con una pena detentiva sino a un anno o con una pena pecuniaria.[^167]
 
 <sup>2</sup> Nei casi di minore importanza, il reato è punito disciplinarmente.
 
-<sup>3</sup> Il capitano di una nave svizzera che commette tali reati all’insaputa dell’armatore è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^166]
+<sup>3</sup> Il capitano di una nave svizzera che commette tali reati all’insaputa dell’armatore è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^168]
 
 ## Capo III: Reati contro l’organizzazione della navigazione marittima svizzera
 
 ### Abuso della bandiera
 
-###### Art. 143[^167]
+###### Art. 143[^169]
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a tre anni o con una pena pecu-niaria:
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria:
 
 - a. chiunque inalbera in mare la bandiera svizzera per una nave non iscritta nel registro del naviglio svizzero;
 - b. il capitano di una nave svizzera che non inalbera in mare la bandiera svizzera o inalbera una bandiera straniera;
@@ -1550,7 +1550,7 @@ Il capitano o l’armatore che fa prendere il mare a una nave svizzera in-naviga
 
 ### Frode nella procedura d’iscrizione
 
-###### Art. 144[^168]
+###### Art. 144[^170]
 
 <sup>1</sup> Chiunque fornisce dichiarazioni contrarie alla verità o dissimula fatti essenziali nella procedura d’iscrizione di una nave nel registro del naviglio svizzero o nella procedura di ripristinamento delle condizioni legali per l’iscrizione in tale registro, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. La pena è una pena pecuniaria se l’autore ha agito per negligenza.
 
@@ -1565,9 +1565,9 @@ Il capitano o l’armatore che fa prendere il mare a una nave svizzera in-naviga
 
 ### Sottrazione della nave, violazione di disposizione della autorità
 
-###### Art. 145[^169]
+###### Art. 145[^171]
 
-<sup>1</sup> Chiunque sottrae una nave iscritta nel registro del naviglio svizzero al pignoramento, al sequestro, all’incanto, alla requisizione o all’espropriazione ordinate dall’autorità svizzera competente è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. L’articolo 71 del Codice penale[^170] è applicabile per analogia. Il giudice può assegnare alle persone lese, su loro richiesta, l’importo della pena pecuniaria pagata dal condannato e l’importo pagato in sostituzione, mediante cessione allo Stato della parte corrispondente dei loro crediti.
+<sup>1</sup> Chiunque sottrae una nave iscritta nel registro del naviglio svizzero al pignoramento, al sequestro, all’incanto, alla requisizione o all’espropriazione ordinate dall’autorità svizzera competente è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. L’articolo 71 del Codice penale[^172] è applicabile per analogia. Il giudice può assegnare alle persone lese, su loro richiesta, l’importo della pena pecuniaria pagata dal condannato e l’importo pagato in sostituzione, mediante cessione allo Stato della parte corrispondente dei loro crediti.
 
 <sup>2</sup> Il proprietario, l’armatore o il capitano di una nave svizzera che non osserva una misura presa dal Consiglio federale in virtù dell’articolo 6 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
@@ -1575,19 +1575,19 @@ Il capitano o l’armatore che fa prendere il mare a una nave svizzera in-naviga
 
 ### Alienazione illecita
 
-###### Art. 146[^171]
+###### Art. 146[^173]
 
 Chiunque aliena a uno straniero una nave svizzera la cui cancellazione dal registro del naviglio svizzero non è stata autorizzata è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
 ### Mancata restituzione dell’atto di nazionalità
 
-###### Art. 147[^172]
+###### Art. 147[^174]
 
 Chiunque contravviene all’obbligo che gli è imposto dalla legge di restituire l’atto di nazionalità o qualsiasi altro certificato concernente una nave svizzera è punito con la multa sino a 100 000 franchi.
 
 ### Negligenza nella tenuta dei libri di bordo
 
-###### Art. 148[^173]
+###### Art. 148[^175]
 
 Il capitano di una nave svizzera che contravviene all’obbligo prescrittogli dalla legge o da una convenzione internazionale:
 
@@ -1610,21 +1610,21 @@ Il capitano o l’armatore di una nave svizzera che viola le disposizioni che, n
 
 è punito con la multa.
 
-### Violazione delle disposizioni della Convenzione <br>sul lavoro <br>marittimo
+### Violazione delle disposizioni della Convenzione sul lavoro marittimo
 
-###### Art. 150a[^174]
+###### Art. 150a[^176]
 
-Il capitano o l’armatore di una nave svizzera che viola le disposizioni della Convenzione del 23 febbraio 2006[^175] sul lavoro marittimo è punito con la multa.
+Il capitano o l’armatore di una nave svizzera che viola le disposizioni della Convenzione del 23 febbraio 2006[^177] sul lavoro marittimo è punito con la multa.
 
 ### Violazione delle disposizioni sul trasporto dei passeggeri
 
-###### Art. 151[^176]
+###### Art. 151[^178]
 
 Il capitano o l’armatore di una nave svizzera che contravviene alle disposizioni della presente legge e delle sue prescrizioni d’esecuzione concernenti la sicurezza dei trasporti di passeggeri sul mare, l’armamento delle navi a ciò destinate oppure il vitto o l’alloggio dei passeggeri è punito, se non è adempiuta una fattispecie di reato più grave, con una multa sino a 100 000 franchi.
 
 ### Distruzione e grave danneggiamento del patrimonio culturale subacqueo
 
-###### Art. 151a[^177]
+###### Art. 151a[^179]
 
 Chiunque, a partire da una nave svizzera, distrugge o danneggia in modo grave il patrimonio culturale subacqueo senza averne diritto, è punito con una pena detentiva fino a un anno o con una multa.
 
@@ -1632,23 +1632,23 @@ Chiunque, a partire da una nave svizzera, distrugge o danneggia in modo grave il
 
 ### Misure
 
-###### Art. 152[^178]
+###### Art. 152[^180]
 
 <sup>1</sup> Se alcuno fu condannato per esposizione a pericolo della nave o della navigazione, cattivo stato di navigabilità, omissione di soccorsi, abbandono della nave in pericolo, mancato esercizio del comando o abbandono del posto, e vi è il pericolo che commetta nuovi atti di tale genere, il giudice può ordinare il ritiro del brevetto o dell’attestato d’idoneità professionale e vietargli di prestare servizio a bordo di una nave svizzera.
 
 <sup>2</sup> Se l’autore è stato condannato per abuso della bandiera, per frode nella procedura d’iscrizione o per inosservanza di una misura presa dal Consiglio federale in virtù dell’articolo 6, e vi è il pericolo che commetta nuovi atti di tale genere, il giudice può ordinare il ritiro dell’atto di nazionalità.
 
-<sup>3</sup> Queste misure possono essere adottate anche in caso di incapacità o di scemata imputabilità del colpevole secondo l’articolo 19 capoversi 1 e 2 del Codice penale svizzero[^179].
+<sup>3</sup> Queste misure possono essere adottate anche in caso di incapacità o di scemata imputabilità del colpevole secondo l’articolo 19 capoversi 1 e 2 del Codice penale svizzero[^181].
 
 ### Infrazioni commesse nell’azienda
 
-###### Art. 153[^180]
+###### Art. 153[^182]
 
-Alle infrazioni commesse nell’azienda è applicabile l’articolo 6 della legge federale del 22 marzo 1974[^181] sul diritto penale amministrativo.
+Alle infrazioni commesse nell’azienda è applicabile l’articolo 6 della legge federale del 22 marzo 1974[^183] sul diritto penale amministrativo.
 
 ### Estradizione
 
-###### Art. 154[^182]
+###### Art. 154[^184]
 
 I reati per i quali la presente legge commina una pena detentiva della durata di un anno oppure una pena più grave danno luogo all’estradizione ai sensi della legislazione svizzera sull’estradizione agli Stati stranieri.
 
@@ -1690,8 +1690,8 @@ Possono essere inflitte esclusivamente le seguenti pene:
   - – l’ammonimento,
   - – la consegna a bordo da uno a cinque giorni,
   - – la multa disciplinare da cinque a cento franchi,
-  - – la multa disciplinare da dieci a duecentocinquanta franchi[^183];
-- b.[^184]
+  - – la multa disciplinare da dieci a duecentocinquanta franchi[^185];
+- b.[^186]
   per i passeggeri e le altre persone a bordo:
   - – l’ammonimento,
   - – la multa disciplinare da cinquanta a cinquecento franchi.
@@ -1704,9 +1704,9 @@ Possono essere inflitte esclusivamente le seguenti pene:
 
 <sup>1</sup> La competenza di punire le mancanze disciplinari spetta al capitano o al suo sostituto, i quali possono pronunciare tutte le pene disciplinari previste dalla presente legge.
 
-<sup>2</sup> Se, in una procedura penale per un reato punito soltanto disciplinarmente nei casi di minore importanza, è ammesso tale caso o se l’atto commesso è considerato come una semplice mancanza disciplinare, il tribunale, assolvendo l’autore, può pronunciare tutte le pene disciplinari. Se l’autorità istruttoria ordina per gli stessi motivi il non luogo a procedere, essa trasmette l’incarto al presidente del tribunale che sarebbe competente per il giudizio penale. Quest’ultimo può pronunciare tutte le pene disciplinari proposte.[^185]
+<sup>2</sup> Se, in una procedura penale per un reato punito soltanto disciplinarmente nei casi di minore importanza, è ammesso tale caso o se l’atto commesso è considerato come una semplice mancanza disciplinare, il tribunale, assolvendo l’autore, può pronunciare tutte le pene disciplinari. Se l’autorità istruttoria ordina per gli stessi motivi il non luogo a procedere, essa trasmette l’incarto al presidente del tribunale che sarebbe competente per il giudizio penale. Quest’ultimo può pronunciare tutte le pene disciplinari proposte.[^187]
 
-<sup>3</sup> Se l’autore non è più al servizio di una nave svizzera, può essere pronunciata una multa sino a 3000 franchi in luogo e vece degli arresti disciplinari.[^186]
+<sup>3</sup> Se l’autore non è più al servizio di una nave svizzera, può essere pronunciata una multa sino a 3000 franchi in luogo e vece degli arresti disciplinari.[^188]
 
 ### Esecuzione delle pene disciplinari
 
@@ -1718,9 +1718,9 @@ Possono essere inflitte esclusivamente le seguenti pene:
 
 <sup>3</sup> Gli ufficiali scontano gli arresti nelle loro cabine, gli altri componenti dell’equipaggio in un locale a ciò destinato a bordo della nave. In quanto il servizio a bordo lo consenta, gli arresti devono essere scontati immediatamente. L’arrestato non presta servizio. I locali per gli arresti devono essere asciutti, avere aria e luce sufficienti e corrispondere alle condizioni d’igiene richieste per le cabine.
 
-<sup>4</sup> ...[^187]
+<sup>4</sup> ...[^189]
 
-<sup>5</sup> Le multe sono versate all’USNM, che le destina a scopi di previdenza in favore della gente di mare e dei loro familiari. L’USNM può inoltre destinare detti fondi al sostegno di azioni intese in particolare a promuovere la navigazione marittima sotto bandiera svizzera, oppure al versamento di premi per ricompensare prestazioni particolari fornite da marinai. Il Dipartimento federale degli affari esteri emana un regolamento circa la destinazione dei fondi.[^188]
+<sup>5</sup> Le multe sono versate all’USNM, che le destina a scopi di previdenza in favore della gente di mare e dei loro familiari. L’USNM può inoltre destinare detti fondi al sostegno di azioni intese in particolare a promuovere la navigazione marittima sotto bandiera svizzera, oppure al versamento di premi per ricompensare prestazioni particolari fornite da marinai. Il Dipartimento federale degli affari esteri emana un regolamento circa la destinazione dei fondi.[^190]
 
 ### Prescrizione
 
@@ -1728,7 +1728,7 @@ Possono essere inflitte esclusivamente le seguenti pene:
 
 <sup>1</sup> La facoltà di perseguire una mancanza disciplinare e le pene pronunciate per mancanze di disciplina si prescrivono in tre mesi.
 
-<sup>2</sup> La prescrizione non è soggetta a interruzione. Tuttavia, se per il fatto è stato aperto un procedimento penale, la prescrizione decorre soltanto a contare dal momento dell’arrivo della nave nel prossimo porto ed è sospesa fino alla conclusione di siffatto procedimento.[^189]
+<sup>2</sup> La prescrizione non è soggetta a interruzione. Tuttavia, se per il fatto è stato aperto un procedimento penale, la prescrizione decorre soltanto a contare dal momento dell’arrivo della nave nel prossimo porto ed è sospesa fino alla conclusione di siffatto procedimento.[^191]
 
 ### Procedura
 
@@ -1738,28 +1738,28 @@ Possono essere inflitte esclusivamente le seguenti pene:
 
 <sup>2</sup> La decisione che infligge una pena disciplinare deve essere comunicata oralmente o per iscritto all’incolpato, con indicazione della mancanza commessa, e annotata nel giornale di bordo. La comunicazione della decisione è certificata nel giornale di bordo dall’incolpato e dal capitano; se l’incolpato rifiuta di firmare, dev’essere chiamato un altro ufficiale, il quale attesta per iscritto che all’incolpato è stata inflitta una pena disciplinare e che la relativa decisione gli è stata comunicata.
 
-### Diritto di <br>reclamo
+### Diritto di reclamo
 
-###### Art. 161[^190]
+###### Art. 161[^192]
 
 <sup>1</sup>
 
 La pena disciplinare ordinata dal capitano diviene esecutiva con la sua comunicazione all’interessato. Questi, entro il termine di dieci giorni dall’arrivo nel prossimo porto, può presentare un reclamo scritto:
 
 - a. contro l’irrogazione di una pena di arresti disciplinari, presso il presidente del tribunale menzionato nell’articolo 157 capoverso 2 secondo periodo;
-- b. contro l’irrogazione di altre pene disciplinari, presso l’USNM.[^191]
+- b. contro l’irrogazione di altre pene disciplinari, presso l’USNM.[^193]
 
-<sup>2</sup> Il reclamo non ha effetto sospensivo.[^192]
+<sup>2</sup> Il reclamo non ha effetto sospensivo.[^194]
 
-<sup>3</sup> Alla procedura di reclamo si applicano per analogia le disposizioni della legge federale del 20 dicembre 1968[^193] sulla procedura amministrativa.[^194]
+<sup>3</sup> Alla procedura di reclamo si applicano per analogia le disposizioni della legge federale del 20 dicembre 1968[^195] sulla procedura amministrativa.[^196]
 
-<sup>4</sup> ...[^195]
+<sup>4</sup> ...[^197]
 
 # Disposizioni finali e transitorie
 
 ## Disposizioni imperative
 
-###### Art. 162[^196]
+###### Art. 162[^198]
 
 <sup>1</sup> Le disposizioni degli articoli 68 capoverso 1, 76, 91 capoverso 1, 96 capoverso 1, e 118 capoverso 2 non possono essere modificate mediante accordo delle parti.
 
@@ -1769,11 +1769,11 @@ La pena disciplinare ordinata dal capitano diviene esecutiva con la sua comunica
 - b. a detrimento del portatore di una polizza di carico originale, le disposizioni dell’articolo 117;
 - c. a detrimento di un passeggero le disposizioni imperative sul trasporto dei passeggeri per mare, dichiarate applicabili in virtù dell’articolo 118 capoverso 1.
 
-## Applicazione <br>del titolo finale <br>del CC
+## Applicazione del titolo finale del CC
 
 ###### Art. 163
 
-Le disposizioni del titolo finale del Codice civile svizzero[^197] sono applicabili alle materie rette dalla presente legge.
+Le disposizioni del titolo finale del Codice civile svizzero[^199] sono applicabili alle materie rette dalla presente legge.
 
 ## Adeguamento alla legislazione precedentemente in vigore
 
@@ -1781,13 +1781,13 @@ Le disposizioni del titolo finale del Codice civile svizzero[^197] sono applicab
 
 ###### Art. 164
 
-<sup>1</sup> Il diritto di bandiera conferito in virtù del decreto del Consiglio federale del 9 aprile 1941[^198] concernente la navigazione marittima sotto bandiera svizzera si estingue due anni dopo la entrata in vigore della presente legge.
+<sup>1</sup> Il diritto di bandiera conferito in virtù del decreto del Consiglio federale del 9 aprile 1941[^200] concernente la navigazione marittima sotto bandiera svizzera si estingue due anni dopo la entrata in vigore della presente legge.
 
 <sup>2</sup> Almeno un anno prima della scadenza del termine previsto nel capoverso 1, l’USNM deve indicare d’ufficio ai proprietari e agli armatori delle navi svizzere le nuove condizioni che ancora devono essere adempiute affinché l’iscrizione delle navi possa sussistere dopo la scadenza del termine.
 
 <sup>3</sup> Il Consiglio federale può, in casi speciali, prorogare i termini, qualora l’USNM o il proprietario ne faccia domanda.
 
-### b. Contratti <br>d’arruolamento della gente di mare
+### b. Contratti d’arruolamento della gente di mare
 
 ###### Art. 165
 
@@ -1807,7 +1807,7 @@ I contratti d’arruolamento esistenti al momento dell’entrata in vigore della
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-Data dell’entrata in vigore: 1° gennaio 1957[^199]
+Data dell’entrata in vigore: 1° gennaio 1957[^201]
 
 Allegato I
 
@@ -1837,43 +1837,43 @@ Allegato II
 
 (art. 38 della legge)
 
-# Convenzione internazionale del 10 aprile 1926[^200] per l’unificazione di alcune regole relative ai privilegi e alle ipoteche navali
+# Convenzione internazionale del 10 aprile 1926[^202] per l’unificazione di alcune regole relative ai privilegi e alle ipoteche navali
 
 Allegato III
 
 (art. 48 cpv. 3 della legge)
 
-# Convenzione internazionale del 29 novembre 1969[^201] sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi e protocolli del 19 novembre 1976 e del 25 maggio 1984
+# Convenzione internazionale del 29 novembre 1969[^203] sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi e protocolli del 19 novembre 1976 e del 25 maggio 1984
 
 Allegato IV
 
 (art. 49 cpv. 1 della legge)
 
-# Convenzione internazionale del 19 novembre 1976[^202] sulla limitazione della responsabilità in materia di navigazioni marittime
+# Convenzione internazionale del 19 novembre 1976[^204] sulla limitazione della responsabilità in materia di navigazioni marittime
 
 Allegato V
 
 (art. 101 cpv. 2 della legge)
 
-# Convenzione internazionale del 25 agosto 1924[^203] su l’unificazione di alcune regole in materia di polizza di carico e i suoi protocolli
+# Convenzione internazionale del 25 agosto 1924[^205] su l’unificazione di alcune regole in materia di polizza di carico e i suoi protocolli
 
 Allegato VI
 
 (art. 118 cpv. 1 della legge)
 
-# Convenzione d’Atene del 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli, del 13 dicembre 1974[^204]
+# Convenzione d’Atene del 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli, del 13 dicembre 1974[^206]
 
 Allegato VII
 
 (art. 121 cpv. 1 della legge)
 
-# Convenzione internazionale del 23 settembre 1910[^205] per l’unificazione di alcune regole in materia di urto fra navi
+# Convenzione internazionale del 23 settembre 1910[^207] per l’unificazione di alcune regole in materia di urto fra navi
 
 Allegato VIII
 
 (art. 121 cpv. 2 della legge)
 
-# Convenzione internazionale del 23 settembre 1910[^206] per l’unificazione di alcune regole in materia di assistenza e di <br>salvataggio marittimi
+# Convenzione internazionale del 23 settembre 1910[^208] per l’unificazione di alcune regole in materia di assistenza e di <br>salvataggio marittimi
 
 Allegato IX
 
@@ -1885,212 +1885,214 @@ Allegato X
 
 (art. 127 cpv. 3 della legge)
 
-# Convenzione del 15 marzo 1960[^207] per l’unificazione di alcune regole in materia di urto fra navi nella navigazione interna
+# Convenzione del 15 marzo 1960[^209] per l’unificazione di alcune regole in materia di urto fra navi nella navigazione interna
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta l’all. 3 n. II 4 della L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 (RU 2015 3679; FF 2009 7425).
-[^3]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^4]: Nuovo testo giusta l’all. 3 n. II 4 della L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 (RU 2015 3679; FF 2009 7425).
+[^2]: Nuovo testo giusta l’all. 3 cifra II n. 4 della L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 (RU 2015 3679; FF 2009 7425).
+[^3]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^4]: Nuovo testo giusta l’all. 3 cifra II n. 4 della L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 (RU 2015 3679; FF 2009 7425).
 [^5]: RS 311.0
 [^6]: RS 0.101
-[^7]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^8]: Introdotto dal n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^9]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 20 ago. 2013 (RU 2013 2323; FF 2012 7595).
-[^10]: Introdotto dal n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^11]: Nuovo testo giusta l’all. 2 n. II 4 della L del 17 giu. 2016 sull’approvvigionamento del Paese, in vigore dal 1° giu. 2017 (RU 2017 3097; FF 2014 6105).
+[^7]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^8]: Introdotto dalla cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^9]: Introdotto dalla cifra I della LF del 22 mar. 2013, in vigore dal 20 ago. 2013 (RU 2013 2323; FF 2012 7595).
+[^10]: Introdotto dalla cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^11]: Nuovo testo giusta l’all. 2 cifra II n. 4 della L del 17 giu. 2016 sull’approvvigionamento del Paese, in vigore dal 1° giu. 2017 (RU 2017 3097; FF 2014 6105).
 [^12]: Nuovo testo giusta l’all. n. 2 del DF del 21 giu. 2019 approva la Convenzione sulla protezione del patrimonio culturale subacqueo e la traspone nel diritto svizzero, in vigore dal 1° nov. 2020 (RU 2020 3793; FF 2019 423)
 [^13]: Nuova espressione giusta l’all. n. 2 del DF del 21 giu. 2019 approva la Convenzione sulla protezione del patrimonio culturale subacqueo e la traspone nel diritto svizzero, in vigore dal 1° nov 2020 (RU 2020 3793; FF 2019 423). Di detta mod. è tenuto conto in tutto il testo.
 [^14]: RS 0.822.81
 [^15]: Introdotto dall’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507; FF 2009 7831).
-[^16]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^17]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° ago. 1977 (RU 1977 1323; FF 1976 II 1165).
+[^16]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^17]: Nuovo testo giusta la cifra I della LF del 17 dic. 1976, in vigore dal 1° ago. 1977 (RU 1977 1323; FF 1976 II 1165).
 [^18]: Abrogato dall’all. n. 81 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^19]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^20]: Abrogato dall’all. 1 n. II 24 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^21]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^22]: Cpv. 3 originario. Il cpv. 2 primitivo è stato abrogato dal n. I della LF del 17 dic. 1976 (RU 1977 1323; FF 1976 II 1165).
-[^23]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^24]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^25]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^19]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^20]: Abrogato dall’all. 1 cifra II n. 24 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^21]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^22]: Cpv. 3 originario. Il cpv. 2 primitivo è stato abrogato dalla cifra I della LF del 17 dic. 1976 (RU 1977 1323; FF 1976 II 1165).
+[^23]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^24]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^25]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
 [^26]: RS 220
-[^27]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^28]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^29]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^30]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^31]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^32]: Nuova espr. giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541). Di detta mod. è tenuto conto in tutto il presente testo.
-[^33]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^34]: Introdotto dal n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^35]: Originario cpv. 4. Il cpv. 3 primitivo è stato abrogato dal n. I della LF del 17 dic. 1976, con effetto dal 1° ago. 1977 (RU 1977 1323; FF 1976 II 1165).
-[^36]: Introdotto dal n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^37]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^38]: Abrogato dal n. I della LF del 18 dic. 1992, con effetto dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^39]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^40]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^41]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^42]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^27]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^28]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^29]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^30]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^31]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^32]: Nuova espr. giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541). Di detta mod. è tenuto conto in tutto il presente testo.
+[^33]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^34]: Introdotto dalla cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^35]: Originario cpv. 4. Il cpv. 3 primitivo è stato abrogato dalla cifra I della LF del 17 dic. 1976, con effetto dal 1° ago. 1977 (RU 1977 1323; FF 1976 II 1165).
+[^36]: Introdotto dalla cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^37]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^38]: Abrogato dalla cifra I della LF del 18 dic. 1992, con effetto dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^39]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^40]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^41]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^42]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
 [^43]: RS 0.747.322.2
 [^44]: RS 0.822.81
 [^45]: Nuovo testo giusta l’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507; FF 2009 7831).
-[^46]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^47]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^46]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^47]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
 [^48]: RS 0.814.291
 [^49]: RS 0.814.291.1
 [^50]: RS 0.814.291.2
-[^51]: Introdotto dal n. I della LF del 20 mar. 1987 (RU 1989 212; FF 1986 II 541). Nuovo testo giusta il n. I della LF del 22 mar. 1996, in vigore dal 1° nav. 1997 (RU 1997 2184; FF 1995 IV 229).
-[^52]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^51]: Introdotto dalla cifra I della LF del 20 mar. 1987 (RU 1989 212; FF 1986 II 541). Nuovo testo giusta la cifra I della LF del 22 mar. 1996, in vigore dal 1° nov. 1997 (RU 1997 2184; FF 1995 IV 229).
+[^52]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
 [^53]: RS 0.747.331.53
-[^54]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^54]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
 [^55]: RS 0.814.291
 [^56]: RS 0.814.291.1
-[^57]: Introdotto dal n. I della LF del 20 mar. 1987 (RU 1989 212; FF 1986 II 541). Nuovo testo giusta il n. I della LF del 22 mar. 1996, in vigore dal 1° nov. 1997 (RU 1997 2184; FF 1995 IV 229).
-[^58]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^59]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^60]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^61]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^62]: Nuovo testo giusta l’all. 1 n. II 24 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^57]: Introdotto dalla cifra I della LF del 20 mar. 1987 (RU 1989 212; FF 1986 II 541). Nuovo testo giusta la cifra I della LF del 22 mar. 1996, in vigore dal 1° nov. 1997 (RU 1997 2184; FF 1995 IV 229).
+[^58]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^59]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^60]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^61]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^62]: Nuovo testo giusta l’all. 1 cifra II n. 24 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^63]: RS 312.0
-[^64]: Nuovo testo giusta l’all. 1 n. II 24 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^64]: Nuovo testo giusta l’all. 1 cifra II n. 24 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^65]: Nuovo testo giusta l’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507; FF 2009 7831).
-[^66]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^67]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^66]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^67]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
 [^68]: Nuovo testo giusta l’all. n. 17 della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991 (RU 1991 857; FF1987 I 297).
-[^69]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^69]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
 [^70]: RS 0.822.81
 [^71]: Nuovo testo giusta l’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507; FF 2009 7831).
-[^72]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^72]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
 [^73]: RS 220
-[^74]: Per. 2 introdotto dal n. II della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1994 804; FF1993 I 609.
+[^74]: Per. 2 introdotto dalla cifra II della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1994 804; FF1993 I 609.
 [^75]: Nuovo testo giusta l’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507; FF 2009 7831).
-[^76]: Introdotta dall’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507; FF 2009 7831).
+[^76]: Introdotta dall’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013(RU 2013 2507; FF 2009 7831).
 [^77]: Introdotta dall’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507; FF 2009 7831).
 [^78]: Introdotta dall’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507; FF 2009 7831).
-[^79]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^80]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^81]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^82]: Introdotto dal n. II della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1994 804; FF 1993 I 609).
+[^79]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^80]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^81]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^82]: Introdotto dalla cifra II della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU 1994 804; FF 1993 I 609).
 [^83]: Nuovo testo giusta l’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507; FF 2009 7831).
 [^84]: RS 220
-[^85]: Abrogato dall’all. n. III 4 della LF del 26 set. 2014 sugli Svizzeri all’estero, con effetto dal 1° nov. 2015 (RU 2015 3857; FF 2014 1723 2379).
+[^85]: Abrogato dall’all. cifra III n. 4 della LF del 26 set. 2014 sugli Svizzeri all’estero, con effetto dal 1° nov. 2015 (RU 2015 3857; FF 2014 1723 2379).
 [^86]: Nuovo testo giusta l’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507; FF 2009 7831).
-[^87]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^87]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
 [^88]: RS 220
-[^89]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^90]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^89]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^90]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
 [^91]: RS 220
-[^92]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^93]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^92]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^93]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
 [^94]: RS 220
-[^95]: Introdotto dal n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^96]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^97]: Introdotto dal n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^98]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^99]: Introdotto dal n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^100]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^101]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^102]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^95]: Introdotto dalla cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^96]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^97]: Introdotto dalla cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^98]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^99]: Introdotto dalla cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^100]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^101]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^102]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
 [^103]: RS 0.747.354.11
 [^104]: RS 0.747.354.111, 0.747.354.112
-[^105]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^106]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^107]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^108]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^109]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^110]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^111]: Introdotto dal n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^112]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^113]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^114]: Per. abrogato dal n. I della LF del 14 dic. 1965, con effetto dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^115]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^116]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^117]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^118]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^105]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^106]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^107]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^108]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^109]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^110]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^111]: Introdotto dalla cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^112]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^113]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^114]: Per. abrogato dalla cifra I della LF del 14 dic. 1965, con effetto dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^115]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^116]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^117]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^118]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
 [^119]: RS 210
-[^120]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^121]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^120]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^121]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
 [^122]: RS 0.747.356.1
 [^123]: RS 0.747.356.11
 [^124]: Non ancora pubblicato nella RU.
-[^125]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703 178; FF 1992 II 1313).
+[^125]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703 178; FF 1992 II 1313).
 [^126]: RS 0.747.363.1
-[^127]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^127]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
 [^128]: RS 0.747.363.4
-[^129]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° mar. 1997 (RU 1993 1703, 1997 562; FF 1992 II 1313).
-[^130]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^129]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° mar. 1997 (RU 1993 1703, 1997 562; FF 1992 II 1313).
+[^130]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
 [^131]: Ex nota soppressa dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-[^132]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^132]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
 [^133]: Nuovo testo giusta l’all. n. 15 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^134]: Introdotto dall’all. n. 2 del DF del 21 giu. 2019 approva la Convenzione sulla protezione del patrimonio culturale subacqueo e la traspone nel diritto svizzero, in vigore dal 1° nov. 2020 (RU 2020 3793; FF 2019 423).
 [^135]: RS 0.444.2
-[^136]: RS 0.747.206
-[^137]: Nuovo testo giusta il n. I della LF del 22 mar. 1996, in vigore dal 1° nov. 1997 (RU 1997 2184; FF 1995 IV 229).
-[^138]: Introdotto dal n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^139]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^140]: RS 0.747.205
-[^141]: Nuovo testo giusta il n. II della LF dell’8 ott. 1971 che modifica quella sul registro del naviglio, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
-[^142]: Nuovo testo giusta il n. II della LF dell’8 ott. 1971 che modifica quella sul registro del naviglio, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
-[^143]: Originario cpv. 4. Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^144]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^145]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^146]: Introdotto dal n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^147]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^148]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^149]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^150]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^151]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^152]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^153]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^154]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^155]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^156]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^157]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^158]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^159]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^160]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^161]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^162]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^163]: Introdotto dal n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^164]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^165]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^166]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^167]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^168]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^169]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^170]: RS 311.0
-[^171]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^172]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^173]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^174]: Introdotto dall’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507; FF 2009 7831).
-[^175]: RS 0.822.81
-[^176]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^177]: Introdotto dall’all. n. 2 del DF del 21 giu. 2019 approva la Convenzione sulla protezione del patrimonio culturale subacqueo e la traspone nel diritto svizzero, in vigore dal 1° nov. 2020 (RU 2020 3793; FF 2019 423).
-[^178]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^179]: RS 311.0
-[^180]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^181]: RS 313.0
-[^182]: Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^183]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^184]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^185]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^186]: Introdotto dal n. I della LF del 20 mar. 1987 (RU 1989 212; FF 1986 II 541). Nuovo testo giusta il n. I 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^187]: Abrogato dal n. I della LF del 20 mar. 1987, con effetto dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^188]: Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
-[^189]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^190]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^191]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^192]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^193]: RS 172.021
-[^194]: Nuovo testo giusta il n. I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
-[^195]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1323; FF 1976 II 1165). Abrogato dall’all. n. 81 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^196]: Nuovo testo giusta il n. I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
-[^197]: RS 210
-[^198]: [CS 7 444; RU 1952 1076 art. 1]
-[^199]: DCF del 20 nov. 1956.
-[^200]: RS 0.747.322.2
-[^201]: RS 0.814.291,0.814.291.1
-[^202]: RS 0.747.331.53
-[^203]: RS 0.747.354.11
-[^204]: RS 747.356.11
-[^205]: RS 0.747.363.1
-[^206]: RS 0.747.363.2
-[^207]: RS 0.747.205
+[^136]: Nuovo testo giusta l’all. del DF del 22 dic. 2023 che approva la Convenzione di Strasburgo del 2012 sulla limitazione della responsabilità nella navigazione interna e la traspone nel diritto svizzero, in vigore dal 1° lug. 2026 (RU 2026 256; FF 2023 999).
+[^137]: RS 0.747.206
+[^138]: Nuovo testo giusta l’all. del DF del 22 dic. 2023 che approva la Convenzione di Strasburgo del 2012 sulla limitazione della responsabilità nella navigazione interna e la traspone nel diritto svizzero, in vigore dal 1° lug. 2026 (RU 2026 256; FF 2023 999).
+[^139]: Nuovo testo giusta l’all. del DF del 22 dic. 2023 che approva la Convenzione di Strasburgo del 2012 sulla limitazione della responsabilità nella navigazione interna e la traspone nel diritto svizzero, in vigore dal 1° lug. 2026 (RU 2026 256; FF 2023 999).
+[^140]: Introdotto dalla cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^141]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^142]: RS 0.747.205
+[^143]: Nuovo testo giusta la cifra II della LF dell’8 ott. 1971 che modifica quella sul registro del naviglio, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^144]: Nuovo testo giusta la cifra II della LF dell’8 ott. 1971 che modifica quella sul registro del naviglio, in vigore dal 1° feb. 1972 (RU 1972 349; FF 1970 II 989).
+[^145]: Originario cpv. 4. Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^146]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^147]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^148]: Introdotto dalla cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^149]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^150]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^151]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^152]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^153]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^154]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^155]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^156]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^157]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^158]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^159]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^160]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^161]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^162]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^163]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^164]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^165]: Introdotto dalla cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^166]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^167]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^168]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^169]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^170]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^171]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^172]: RS 311.0
+[^173]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^174]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^175]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^176]: Introdotto dall’art. 2 del DF del 1° ott. 2010 concernente l’approvazione della Convenzione sul lavoro marittimo, 2006, in vigore dal 20 ago. 2013 (RU 2013 2507; FF 2009 7831).
+[^177]: RS 0.822.81
+[^178]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^179]: Introdotto dall’all. n. 2 del DF del 21 giu. 2019 approva la Convenzione sulla protezione del patrimonio culturale subacqueo e la traspone nel diritto svizzero, in vigore dal 1° nov. 2020 (RU 2020 3793; FF 2019 423).
+[^180]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^181]: RS 311.0
+[^182]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^183]: RS 313.0
+[^184]: Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^185]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^186]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^187]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^188]: Introdotto dalla cifra I della LF del 20 mar. 1987 (RU 1989 212; FF 1986 II 541). Nuovo testo giusta la cifra I n. 24 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^189]: Abrogato dalla cifra I della LF del 20 mar. 1987, con effetto dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^190]: Nuovo testo giusta la cifra I della LF del 18 dic. 1992, in vigore dal 1° giu. 1993 (RU 1993 1703; FF 1992 II 1313).
+[^191]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^192]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^193]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^194]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^195]: RS 172.021
+[^196]: Nuovo testo giusta la cifra I della LF del 20 mar. 1987, in vigore dal 1° feb. 1989 (RU 1989 212; FF 1986 II 541).
+[^197]: Introdotto dalla cifra I della LF del 17 dic. 1976 (RU 1977 1323; FF 1976 II 1165). Abrogato dall’all. n. 81 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^198]: Nuovo testo giusta la cifra I della LF del 14 dic. 1965, in vigore dal 1° gen. 1967 (RU 1966 1491; FF 1965 II 1).
+[^199]: RS 210
+[^200]: [CS 7 444; RU 1952 1076 art. 1]
+[^201]: DCF del 20 nov. 1956.
+[^202]: RS 0.747.322.2
+[^203]: RS 0.814.291,0.814.291.1
+[^204]: RS 0.747.331.53
+[^205]: RS 0.747.354.11
+[^206]: RS 747.356.11
+[^207]: RS 0.747.363.1
+[^208]: RS 0.747.363.2
+[^209]: RS 0.747.205
