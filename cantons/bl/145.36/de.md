@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.36"
 title: "Verordnung über die Gebühren und besonderen Abgaben der Motorfahrzeugkontrolle"
 lang: "de"
-version: "2020-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.36/versions/2681/show_as_json"
+version: "2026-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.36/versions/4479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3109"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren und besonderen Abgaben der Motorfahrzeugkontrolle \*
 
-Vom 07.12.2004 (Stand 01.08.2020)
+Vom 07.12.2004 (Stand 01.07.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -73,11 +73,19 @@ beschliesst:
   -  BL 10 - 99
   -  BL 100 - 999
   -  BL 1'000 - 9'999
-  -  Zuteilung eines 5-stelligen Wunschkontrollschilds:
+  -  Zuteilung eines 5-stelligen Wunschkontrollschilds
 
 <sup>2</sup> In den Ansätzen gemäss Abs. 1 sind die Gebühren für den Fahrzeugausweis und die Kontrollschilder eingeschlossen.
 
 <sup>3</sup> Die Ansätze gemäss Abs. 1 verstehen sich vorbehältlich einer Versteigerung der Kontrollschilder.
+
+<sup>4</sup> Bei Abbruch eines Wunschkontrollschilderkaufs gemäss § 14 SVG BL[^8] fallen folgende aufwandunabhängigen besonderen Abgaben an: \*
+
+- a. Rücktritt (Verkauf ohne Versteigerung)
+- b. Nichtbezahlung nach Ersteigerung
+  -  Ersteigerungsbetrag bis CHF 999.–
+  -  Ersteigerungsbetrag von CHF 1'000.– bis CHF 9'999.–
+  -  Ersteigerungsbetrag ab 10'000 CHF
 
 ###### § 5 Gesuchsbehandlungen
 
@@ -125,7 +133,7 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren betragen für:
 
-- a. \* die Ausstellung eines Führerausweises im Kreditkartenformat sowie Nachträge und / oder Ergänzungen eines Führerausweises im Kreditkartenformat (FAK)
+- a. \* die Ausstellung eines Führerausweises im Kreditkartenformat sowie Nachträge und/oder Ergänzungen eines Führerausweises im Kreditkartenformat (FAK)
 - b. \* …
 - c. \* …
 - d. \* internationale Führerausweise
@@ -153,10 +161,10 @@ beschliesst:
 - d. \* die Parkierungsbewilligung für Gehbehinderte und Behindertentransporte
 - e. \* die Aufforderung zur Änderung der Adressen in Ausweisen
 - f. \* die polizeiliche Zustellung von Verfügungen
-- g. \* Fotokopien (bis 3 Stück)
-- h. \* die schriftliche Abgabe von 1 bis 5 Adressen
-- i. \* die schriftliche Abgabe von 6 und mehr Adressen (pro Adresse)
-- k. \* Telefon- und Faxspesen
+- g. \* …
+- h. \* die schriftliche Halterauskunft (pro Auskunft)
+- i. \* …
+- k. \* …
 - l. \* die Einleitung des Betreibungsverfahrens wegen Nichtbezahlung von Verkehrsabgaben und/oder Gebühren der MFK
 - m. \* den Versand einer Mahnung
 - n. \* die Auslandsüberweisung
@@ -181,20 +189,20 @@ beschliesst:
 
 <sup>1</sup> Verfügungen über den Entzug der Kontrollschilder und des Fahrzeugausweises aufgrund: \*
 
-- a. \* Nichterfüllung der gesetzlichen Voraussetzungen (Verfahren gemäss Art. 16 Abs. 1 und 4 SVG[^8])
-- b. \* Annullation ohne Ausserverkehrsetzung (Verfahren gemäss Art. 74 Abs. 5 VZV[^9])
-- c. \* Verlust von Kontrollschildern (Verfahren gemäss Art. 87 Abs. 2 VZV[^10])
-- d. \* Aufforderung zur Fahrzeugvorführung (Verfahren gemäss Art. 106 VZV[^11])
-- e. \* Versicherungskündigung (Verfahren gemäss Art. 7 VVV[^12])
-- f. \* Nichterfüllung der Bedingungen betreffend Tagesausweise (Verfahren gemäss Art. 20 Abs. 6 VVV[^13])
+- a. \* Nichterfüllung der gesetzlichen Voraussetzungen (Verfahren gemäss Art. 16 Abs. 1 und 4 SVG[^9])
+- b. \* Annullation ohne Ausserverkehrsetzung (Verfahren gemäss Art. 74 Abs. 5 VZV[^10])
+- c. \* Verlust von Kontrollschildern (Verfahren gemäss Art. 87 Abs. 2 VZV[^11])
+- d. \* Aufforderung zur Fahrzeugvorführung (Verfahren gemäss Art. 106 VZV[^12])
+- e. \* Versicherungskündigung (Verfahren gemäss Art. 7 VVV[^13])
+- f. \* Nichterfüllung der Bedingungen betreffend Tagesausweise (Verfahren gemäss Art. 20 Abs. 6 VVV[^14])
 
 <sup>2</sup> Weitere Verfügungen: \*
 
-- a. \* Verfügungen über den Entzug von Kollektiv-Fahrzeugausweisen (Art. 23a Abs. 1 und 2 VVV[^14])
-- b. \* Verfügungen über die Verweigerung des Umschriebs eines ungültigen ausländischen Führerausweises in einen schweizerischen (Art. 45 VZV[^15])
-- c. \* berufliche Weiterbildung der Fahrlehrer (Verfügungen gemäss Art. 27 FV[^16])
+- a. \* Verfügungen über den Entzug von Kollektiv-Fahrzeugausweisen (Art. 23a Abs. 1 und 2 VVV[^15])
+- b. \* Verfügungen über die Verweigerung des Umschriebs eines ungültigen ausländischen Führerausweises in einen schweizerischen (Art. 45 VZV[^16])
+- c. \* berufliche Weiterbildung der Fahrlehrer (Verfügungen gemäss Art. 27 FV[^17])
 - d. \* Verfügungen auf Verlangen (Feststellungsverfügungen)
-- e. \* Ausnahmebewilligung für Weiterbildungskurse (Verfügung gemäss Art. 150 Abs. 6 VZV[^17])
+- e. \* Ausnahmebewilligung für Weiterbildungskurse (Verfügung gemäss Art. 150 Abs. 6 VZV[^18])
 
 <sup>3</sup> Wird an Stelle einer Verfügung gemäss den Absätzen 1 und 2 eine Verwarnung ausgesprochen, beträgt die Gebühr CHF 40. \*
 
@@ -220,11 +228,11 @@ beschliesst:
 
 ###### § 12 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 19. Juni 2001[^18] über die Gebühren der Polizei Basel-Landschaft wird wie folgt geändert: ...[^19]
+<sup>1</sup> Die Verordnung vom 19. Juni 2001[^19] über die Gebühren der Polizei Basel-Landschaft wird wie folgt geändert: ...[^20]
 
 ###### § 13 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 18. März 2003[^20] über die Gebühren der Motorfahrzeugkontrolle wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 18. März 2003[^21] über die Gebühren der Motorfahrzeugkontrolle wird aufgehoben.
 
 ###### § 14 Inkrafttreten
 
@@ -382,6 +390,40 @@ GS 35.0356
 | 16.06.2020 | 01.08.2020 | § 9 Abs. 1, Bst. d. | geändert | GS 2020.055 |
 | 16.06.2020 | 01.08.2020 | § 9 Abs. 1, Bst. q. | geändert | GS 2020.055 |
 | 16.06.2020 | 01.08.2020 | § 9 Abs. 1, Bst. t. | geändert | GS 2020.055 |
+| 17.03.2026 | 01.07.2026 | § 2 Abs. 1, Bst. a. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 2 Abs. 1, Bst. b. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 2 Abs. 1, Bst. e. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 2 Abs. 1, Bst. f. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 3 Abs. 1, Bst. b. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 4 Abs. 1, Bst. a., 5. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 4 Abs. 1, Bst. a., 6. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 4 Abs. 1, Bst. b., 4. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 4 Abs. 1, Bst. b., 5. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 4 Abs. 4 | eingefügt | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 6 Abs. 1, Bst. a. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 6 Abs. 1, Bst. b. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 6 Abs. 1, Bst. c. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 7 Abs. 1, Bst. a. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 7 Abs. 1, Bst. b. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 7 Abs. 1, Bst. c. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 7 Abs. 2, Bst. a. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 8 Abs. 1, Bst. a. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 8 Abs. 1, Bst. d. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 9 Abs. 1, Bst. g. | aufgehoben | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 9 Abs. 1, Bst. h. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 9 Abs. 1, Bst. i. | aufgehoben | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 9 Abs. 1, Bst. k. | aufgehoben | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 9 Abs. 1, Bst. m. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 10 Abs. 1, Bst. a. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 10 Abs. 1, Bst. b. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 10 Abs. 1, Bst. c. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 10 Abs. 1, Bst. d. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 10 Abs. 1, Bst. e. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 10 Abs. 1, Bst. f. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 10 Abs. 2, Bst. a. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 10 Abs. 2, Bst. b. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 10 Abs. 2, Bst. c. | geändert | 2026.025 |
+| 17.03.2026 | 01.07.2026 | § 10 Abs. 2, Bst. e. | geändert | 2026.025 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -396,17 +438,22 @@ GS 35.0356
 | Titel 2 | 12.03.2013 | 01.05.2013 | geändert | wg. GS 38.77 |
 | § 2 Abs. 1, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 2 Abs. 1, Bst. a. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
+| § 2 Abs. 1, Bst. a. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 2 Abs. 1, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 2 Abs. 1, Bst. b. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
+| § 2 Abs. 1, Bst. b. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 2 Abs. 1, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 2 Abs. 1, Bst. d. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 2 Abs. 1, Bst. e. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 2 Abs. 1, Bst. e. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 2 Abs. 1, Bst. f. | 21.03.2006 | 01.04.2006 | geändert | GS 35.911 |
 | § 2 Abs. 1, Bst. f. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 2 Abs. 1, Bst. f. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 3 Abs. 1 | 12.03.2013 | 01.05.2013 | geändert | wg. GS 38.77 |
 | § 3 Abs. 1 | 12.03.2013 | 01.05.2013 | geändert | wg. GS 38.77 |
 | § 3 Abs. 1, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 3 Abs. 1, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 3 Abs. 1, Bst. b. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 3 Abs. 1, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 3 Abs. 1, Bst. d. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 3 Abs. 1, Bst. e. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
@@ -427,19 +474,27 @@ GS 35.0356
 | § 4 Abs. 1, Bst. a., 3. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 4 Abs. 1, Bst. a., 4. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 4 Abs. 1, Bst. a., 5. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 4 Abs. 1, Bst. a., 5. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 4 Abs. 1, Bst. a., 6. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 4 Abs. 1, Bst. a., 6. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 4 Abs. 1, Bst. b., 1. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 4 Abs. 1, Bst. b., 2. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 4 Abs. 1, Bst. b., 3. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 4 Abs. 1, Bst. b., 4. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 4 Abs. 1, Bst. b., 4. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 4 Abs. 1, Bst. b., 5. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 4 Abs. 1, Bst. b., 5. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
+| § 4 Abs. 4 | 17.03.2026 | 01.07.2026 | eingefügt | 2026.025 |
 | § 5 Abs. 1, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 5 Abs. 1, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 5 Abs. 1, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 5 Abs. 1, Bst. d. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 6 Abs. 1, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 6 Abs. 1, Bst. a. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 6 Abs. 1, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 6 Abs. 1, Bst. b. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 6 Abs. 1, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 6 Abs. 1, Bst. c. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 6 Abs. 1, Bst. d. | 20.12.2016 | 01.07.2017 | aufgehoben | GS 2016.082 |
 | § 6 Abs. 1, Bst. e. | 20.12.2016 | 01.07.2017 | aufgehoben | GS 2016.082 |
 | § 6 Abs. 1, Bst. f. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
@@ -451,12 +506,16 @@ GS 35.0356
 | § 6 Abs. 1, Bst. i. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 7 Abs. 1, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 7 Abs. 1, Bst. a. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
+| § 7 Abs. 1, Bst. a. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 7 Abs. 1, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 7 Abs. 1, Bst. b. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
+| § 7 Abs. 1, Bst. b. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 7 Abs. 1, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 7 Abs. 1, Bst. c. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
+| § 7 Abs. 1, Bst. c. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 7 Abs. 2, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 7 Abs. 2, Bst. a. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
+| § 7 Abs. 2, Bst. a. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 7 Abs. 2, Bst. a.<sup>bis</sup> | 20.12.2016 | 01.07.2017 | eingefügt | GS 2016.082 |
 | § 7 Abs. 2, Bst. a.<sup>bis</sup> | 16.06.2020 | 01.08.2020 | aufgehoben | GS 2020.055 |
 | § 7 Abs. 2, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
@@ -465,12 +524,14 @@ GS 35.0356
 | § 7 Abs. 2, Bst. c. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 8 Abs. 1, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 8 Abs. 1, Bst. a. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
+| § 8 Abs. 1, Bst. a. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 8 Abs. 1, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 8 Abs. 1, Bst. b. | 16.06.2020 | 01.08.2020 | aufgehoben | GS 2020.055 |
 | § 8 Abs. 1, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 8 Abs. 1, Bst. c. | 16.06.2020 | 01.08.2020 | aufgehoben | GS 2020.055 |
 | § 8 Abs. 1, Bst. d. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 8 Abs. 1, Bst. d. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
+| § 8 Abs. 1, Bst. d. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 8 Abs. 2 | 20.12.2016 | 01.07.2017 | aufgehoben | GS 2016.082 |
 | § 8 Abs. 3, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 8 Abs. 3, Bst. a. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
@@ -495,11 +556,16 @@ GS 35.0356
 | § 9 Abs. 1, Bst. e. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 9 Abs. 1, Bst. f. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 9 Abs. 1, Bst. g. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 9 Abs. 1, Bst. g. | 17.03.2026 | 01.07.2026 | aufgehoben | 2026.025 |
 | § 9 Abs. 1, Bst. h. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 9 Abs. 1, Bst. h. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 9 Abs. 1, Bst. i. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 9 Abs. 1, Bst. i. | 17.03.2026 | 01.07.2026 | aufgehoben | 2026.025 |
 | § 9 Abs. 1, Bst. k. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 9 Abs. 1, Bst. k. | 17.03.2026 | 01.07.2026 | aufgehoben | 2026.025 |
 | § 9 Abs. 1, Bst. l. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 9 Abs. 1, Bst. m. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 9 Abs. 1, Bst. m. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 9 Abs. 1, Bst. n. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 9 Abs. 1, Bst. o. | 20.12.2016 | 01.07.2017 | aufgehoben | GS 2016.082 |
 | § 9 Abs. 1, Bst. p. | 20.12.2016 | 01.07.2017 | aufgehoben | GS 2016.082 |
@@ -518,17 +584,27 @@ GS 35.0356
 | § 9 Abs. 2 | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 10 Abs. 1 | 21.03.2006 | 01.04.2006 | geändert | GS 35.911 |
 | § 10 Abs. 1, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 10 Abs. 1, Bst. a. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 10 Abs. 1, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 10 Abs. 1, Bst. b. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 10 Abs. 1, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 10 Abs. 1, Bst. c. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 10 Abs. 1, Bst. d. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 10 Abs. 1, Bst. d. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 10 Abs. 1, Bst. e. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 10 Abs. 1, Bst. e. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 10 Abs. 1, Bst. f. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 10 Abs. 1, Bst. f. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 10 Abs. 2 | 21.03.2006 | 01.04.2006 | geändert | GS 35.911 |
 | § 10 Abs. 2, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 10 Abs. 2, Bst. a. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 10 Abs. 2, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 10 Abs. 2, Bst. b. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 10 Abs. 2, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 10 Abs. 2, Bst. c. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 10 Abs. 2, Bst. d. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 10 Abs. 2, Bst. e. | 20.12.2016 | 01.07.2017 | eingefügt | GS 2016.082 |
+| § 10 Abs. 2, Bst. e. | 17.03.2026 | 01.07.2026 | geändert | 2026.025 |
 | § 10 Abs. 3 | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 11 Abs. 1, Bst. d. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 11 Abs. 2 | 20.12.2016 | 01.07.2017 | eingefügt | GS 2016.082 |
@@ -541,16 +617,17 @@ GS 35.0356
 [^5]: SR 818.101
 [^6]: SGS 481
 [^7]: SGS 481
-[^8]: Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG; SR 741.01).
-[^9]: Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
+[^8]: SGS 481
+[^9]: Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG; SR 741.01).
 [^10]: Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
 [^11]: Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
-[^12]: Verkehrsversicherungsverordnung vom 20. November 1959 (VVV, SR 741.31).
+[^12]: Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
 [^13]: Verkehrsversicherungsverordnung vom 20. November 1959 (VVV, SR 741.31).
-[^14]: Verkehrsversicherungsverordnung vom 20.November 1959 (VVV, SR 741.31).
-[^15]: Verkehrszulassungverordnung (VZV, SR 741.51).
-[^16]: Fahrlehrerverordnung (FV, SR 741.522).
-[^17]: Verkehrszulassungverordnung (VZV, SR 741.51).
-[^18]: GS 34.137, SGS 145.35
-[^19]: GS 35.361
-[^20]: GS 34.876, SGS 145.36
+[^14]: Verkehrsversicherungsverordnung vom 20. November 1959 (VVV, SR 741.31).
+[^15]: Verkehrsversicherungsverordnung vom 20.November 1959 (VVV, SR 741.31).
+[^16]: Verkehrszulassungverordnung (VZV, SR 741.51).
+[^17]: Fahrlehrerverordnung (FV, SR 741.522).
+[^18]: Verkehrszulassungverordnung (VZV, SR 741.51).
+[^19]: GS 34.137, SGS 145.35
+[^20]: GS 35.361
+[^21]: GS 34.876, SGS 145.36
