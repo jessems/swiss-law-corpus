@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "33.1"
 title: "Gesetz über kantons- und bundesrechtliche Ordnungsbussen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/33.1/versions/7144/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/33.1/versions/8595/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33758"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les amendes d'ordre de droit cantonal et de droit fédéral
 
 (LCAO)
 
-du 06.10.2021 (version entrée en vigueur le 01.01.2022)
+du 06.10.2021 (version entrée en vigueur le 01.07.2026)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -211,9 +211,9 @@ Décrète:
 
 <sup>3</sup> Lorsque plusieurs amendes d'ordre relèvent de législations différentes et que plusieurs autorités sont compétentes pour connaître la dénonciation, les infractions sont toutes dénoncées au Ministère public.
 
-###### Art. 20 Compétence du Préfet
+###### Art. 20 Compétence du préfet ou de la préfète
 
-<sup>1</sup> En cas d'échec de la procédure simplifiée d'amende d'ordre, les infractions aux législations suivantes sont dénoncées au préfet:
+<sup>1</sup> En cas d'échec de la procédure simplifiée d'amende d'ordre, les infractions aux législations suivantes sont dénoncées au préfet ou à la préfète:
 
 - a) législation fédérale et cantonale sur la protection de la nature et du paysage;
 - b) législation fédérale sur la circulation routière;
@@ -224,6 +224,7 @@ Décrète:
 - g) législation fédérale et cantonale sur la pêche;
 - h) législation cantonale sur la gestion des déchets;
 - i) législation cantonale sur la détention des chiens.
+- j) législation fédérale sur l'interdiction de se dissimuler le visage.
 
 ###### Art. 21 Compétence du conseil communal et procédure
 
@@ -256,12 +257,18 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 06.10.2021 | Acte | acte de base | 01.01.2022 | 2021_120 |
+| 25.03.2026 | Art. 20 | titre modifié | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 20 al. 1 | modifié | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 20 al. 1, j) | introduit | 01.07.2026 | 2026_027 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 20 | titre modifié | 25.03.2026 | 01.07.2026 | 2026_027 |
+| Art. 20 al. 1 | modifié | 25.03.2026 | 01.07.2026 | 2026_027 |
+| Art. 20 al. 1, j) | introduit | 25.03.2026 | 01.07.2026 | 2026_027 |
 
 [^1]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
 [^2]: Actuellement: Service de la sécurité alimentaire et des affaires vétérinaires.
