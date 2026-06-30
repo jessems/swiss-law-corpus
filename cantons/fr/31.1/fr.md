@@ -3,709 +3,333 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224253/fr"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/8594/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
-format: "pdf"
+format: "lexwork"
 ---
 
 31.1
-Loi d'application du code pénal (LACP)
-du 06.10.2006 (version entrée en vigueur le 01.01.2023)
+
+Loi d'application du code pénal
+
+(LACP)
+
+du 06.10.2006 (version entrée en vigueur le 01.07.2026)
 
 Le Grand Conseil du canton de Fribourg
+
 Vu le code pénal suisse du 21 décembre 1937, dans sa teneur selon les modifications du 13 décembre 2002 et du 24 mars 2006 (ci-après: le code pénal);
+
 Vu le message du Conseil d'Etat du 29 août 2006;
+
 Sur la proposition de cette autorité,
 
 Décrète:
-1
-
-Dispositions générales
-
-Art. 1
-Champ d'application
-1
-La présente loi régit l'application du code pénal. Elle détermine en particulier les autorités compétentes et pose les règles en matière d'application et
-d'exécution des sanctions pénales, à l'exception des peines privatives de liberté, des mesures et des peines restrictives de liberté relevant du droit pénal.
-2
-Elle fixe aussi les contraventions de police et les dispositions générales applicables aux infractions de droit cantonal.
-3
-La procédure pénale et les organes chargés de l'administration de la justice
-sont déterminés par la législation spéciale.
-Art. 2
-Droit complémentaire
-1
-Le Conseil d'Etat édicte les dispositions nécessaires concernant notamment:
-a) ...
-b) ...
-c) ...
-d) le casier judiciaire informatisé;
-e) la compétence et la procédure en matière d'interruption non punissable
-de grossesse.
-
-1
-
-31.1
-
-Code pénal – Loi d'application
-
-2
-
-Autorités compétentes
-
-Art. 3
-
-...
-
-Art. 4
-Levée de l'interdiction d'exercer une profession
-1
-L'autorité compétente pour lever l'interdiction d'exercer une profession ou
-pour en limiter la durée ou le contenu est le magistrat ou le président du tribunal qui a connu de la cause.
-Art. 5
-Allocation au lésé
-1
-L'autorité compétente pour prendre la mesure prévue à l'article 73 al. 3 du
-code pénal est le magistrat ou le président du tribunal qui a connu de la cause.
-2
-A l'appui de sa demande, le lésé doit produire le jugement ou la convention
-établissant le montant des dommages et intérêts ou de l'indemnité pour tort
-moral dû par l'auteur de l'infraction.
-3
-La procédure est gratuite.
-4
-Lors du jugement, le juge informe le lésé du prescrit de l'article 73 du code
-pénal et, le cas échéant, de celui de l'article 240 al. 4 du code de procédure
-pénale.
-Art. 6
-Violation d'une obligation d'entretien
-1
-Les autorités suivantes ont qualité pour porter plainte pour violation d'une
-obligation d'entretien au sens de l'article 217 al. 1 du code pénal:
-a) la commission sociale;
-b) le service chargé de l'aide sociale 1);
-c) les justices de paix.
-Art. 7
-Grâce
-1
-Le droit de grâce est exercé par le Grand Conseil dans les causes jugées par
-les autorités cantonales en application du code pénal, d'une autre loi fédérale
-ou du droit cantonal.
-2
-Le recours en grâce, qui doit être motivé, est adressé au Grand Conseil.
-3
-La Commission des grâces, des pétitions et des motions populaires requiert
-de l'autorité chargée de l'application des sanctions pénales les renseignements
-utiles à l'examen du recours.
-
-1)
-
-Actuellement: Service de l'action sociale.
-
-2
-
-31.1
-
-Code pénal – Loi d'application
-
-L'autorité chargée de l'application des sanctions pénales peut ordonner la
-suspension provisoire de la peine prononcée, jusqu'à droit connu sur le recours en grâce, notamment lorsque à défaut de cette mesure la grâce serait
-rendue illusoire.
-4
-
-Art. 8
-Perquisition en droit pénal administratif
-1
-L'autorité compétente pour désigner l'officier public qui assiste à la perquisition ordonnée en application de la loi fédérale sur le droit pénal administratif est le procureur général.
-Art. 8a
-Service cantonal chargé des problèmes de violence domestique
-1
-La Police cantonale fait office de service cantonal chargé des problèmes de
-violence domestique au sens de l'article 55a al. 2 du code pénal.
-2
-Les mesures prises en application des dispositions pénales de protection des
-victimes de violence, menaces et harcèlement doivent être communiquées à
-la Police cantonale.
-Art. 8b
-Programme de prévention de la violence
-1
-Le Conseil d'Etat assure l'existence d'un programme de prévention de la violence au sens de l'article 55a al. 2 du code pénal.
-2
-La mise en œuvre de ce programme de prévention de la violence peut être
-confiée à un organisme de prise en charge des auteur-e-s de violence reconnu
-dans le canton de Fribourg.
-3
-L'organisme qui assure cette mise en œuvre bénéficie de contributions non
-remboursables de l'Etat, conformément à la loi sur les subventions. Celles-ci
-sont accordées pour le programme de prévention de la violence lui-même
-ainsi que pour soutenir les autres prestations offertes par l'organisme, à la
-condition que leur utilité en matière de prévention de la violence soit démontrée.
-4
-La prise en charge des prestations offertes dans le cadre du programme de
-prévention de la violence est réglée conformément aux articles 423 et 426 du
-code de procédure pénale. Le Conseil d'Etat édicte un tarif sur le montant de
-la participation des personnes astreintes.
-
-3
-
-31.1
-
-Code pénal – Loi d'application
-
-3
-
-Infractions au droit cantonal
-
-3.1
-
-Dispositions générales
-
-Art. 9
-Principes
-1
-Sont des infractions au droit cantonal:
-a) les contraventions de police prévues aux articles 11 à 14;
-b) les infractions au droit cantonal administratif et de procédure prévues
-par la législation spéciale.
-2
-La poursuite et le jugement des infractions ont lieu conformément à la loi
-sur la justice. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
-3
-Seules les contraventions de droit cantonal commises sur le territoire du
-canton sont réprimées par le droit fribourgeois.
-Art. 10
-Droit applicable
-1
-Les dispositions des articles 103 à 109 et 79a du code pénal sont applicables
-par analogie aux infractions au droit cantonal. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
-2
-Toutefois, sauf disposition légale contraire, les infractions au droit cantonal
-sont punissables même quand elles ont été commises par négligence.
-3
-Les règles du code pénal concernant la responsabilité de l'entreprise (art.
-102 CP) s'appliquent par analogie.
-4
-Le minimum de l'amende est toujours de 50 francs.
-3.2
-
-Contraventions de police
-
-Art. 11
-Contraventions à des prescriptions ou mesures de police
-1
-Est punie d'amende la personne qui:
-a) contrevient aux décisions prises par l'autorité de police pour maintenir
-ou rétablir l'ordre, la sécurité et la tranquillité publics;
-b) contrevient aux ordres et aux mesures de la police destinés à rétablir
-l'ordre et la sécurité publics;
-c) requise par la police de lui prêter assistance en cas d'urgence, refuse,
-sans motif, son concours;
-d) sur la sommation justifiée d'une autorité ou d'un agent de police, refuse
-de donner son nom, son adresse ou d'autres renseignements d'identité,
-donne un faux nom ou de faux renseignements;
-4
-
-31.1
-
-Code pénal – Loi d'application
-
-e)
-
-porte sans droit l'uniforme de la police ou revêt intentionnellement des
-vêtements pouvant prêter à confusion avec cet uniforme.
-
-Art. 12
-Contraventions contre la tranquillité publique
-1
-Est punie d'amende la personne qui:
-a) en causant du désordre ou du tapage, trouble la tranquillité publique;
-b) ne prend pas les mesures propres à éviter que les cris d'animaux dont
-elle a la garde n'importunent les habitants.
-Art. 12a Interdiction de se masquer et de porter des objets dangereux
-1
-La personne qui se rend méconnaissable ou porte des objets propres à porter
-atteinte à l'intégrité corporelle ou à causer un dommage matériel lors de manifestations impliquant un usage accru du domaine public est punie de
-l'amende.
-2
-Le préfet peut, sur le préavis de la Police cantonale et de la commune
-concernée, autoriser des exceptions en rapport avec le but de la manifestation.
-3
-Le matériel porté ou utilisé en violation de l'interdiction peut être séquestré
-par la Police cantonale au titre de mesures de sûreté provisoire, au sens de
-l'article 263 al. 3 CPP.
-Art. 13
-Mendicité
-1
-La personne qui, par cupidité ou fainéantise, mendie ou envoie mendier des
-enfants ou des personnes sur lesquelles elle a autorité est punie de l'amende.
-Art. 14
-Soustraction de produits de peu de valeur
-1
-La personne qui, dans le dessein de se les approprier sans droit, soustrait du
-bois sur pied ou des produits agricoles ou horticoles non récoltés de peu de
-valeur est, sur plainte, punie de l'amende.
-4 Exécution des sanctions pénales
-Art. 15
-
-...
-
-Art. 16
-
-...
-
-Art. 17
-
-...
-
-5
-
-31.1
-
-Code pénal – Loi d'application
-
-Art. 18
-
-Peines pécuniaires, amendes et frais de procédure – Recouvrement
-1
-Le recouvrement des peines pécuniaires, des amendes et des frais de procédure ainsi que les mesures y relatives incombent à l'autorité qui a rendu la décision.
-Art. 19
-
-Peines pécuniaires, amendes et frais de procédure – Créances et
-remise de frais
-1
-Les créances de frais de l'Etat sont soumises à la prescription décennale et
-productives d'intérêts. Les dispositions du code des obligations sont applicables par analogie.
-2
-Le produit des peines pécuniaires et des amendes est, sauf disposition
-contraire, attribué à l'Etat.
-3
-Les remises de frais de procédure et le sursis au paiement sont régis par le
-code de procédure pénale.
-Art. 20
-Autres mesures
-1
-Les autres mesures sont exécutées conformément aux dispositions du droit
-fédéral et de la législation cantonale. L'article 5 est réservé.
-2
-Les dispositions réglant le partage des valeurs patrimoniales confisquées
-sont réservées. Le produit des confiscations est, sauf disposition contraire, attribué à l'Etat.
-Art. 21
-5
-
-...
-
-Dispositions finales
-
-Art. 22
-Abrogations
-1
-Sont abrogées:
-a) la loi du 9 mai 1974 d'application du code pénal (RSF 31.1);
-b) la loi du 7 décembre 1967 concernant la modification du tarif, la perception et la répartition des amendes (RSF 31.6).
-Art. 23
-Modifications
-1
-Les actes législatifs suivants sont modifiés selon les dispositions figurant
-dans l'annexe 2), qui fait partie intégrante de la présente loi:
-1.
-la loi du 23 mai 1986 sur le contrôle des habitants (RSF 114.21.1);
-2)
-
-Annexe modificatrice non reproduite dans le RSF.
-
-6
-
-31.1
-
-Code pénal – Loi d'application
-
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-22.
-23.
-
-la loi du 22 novembre 1949 d'organisation judiciaire (RSF 131.0.1);
-la loi du 12 décembre 2002 sur la profession d'avocat (LAv) (RSF
-137.1);
-la loi du 25 septembre 1980 sur les communes (RSF 140.1);
-le code du 23 mai 1991 de procédure et de juridiction administrative
-(CPJA) (RSF 150.1);
-la loi du 22 novembre 1911 d'application du code civil suisse pour le
-canton de Fribourg (RSF 210.1);
-la loi du 20 septembre 1967 sur le notariat (RSF 261.1);
-le code du 28 avril 1953 de procédure civile (RSF 270.1);
-le code du 14 novembre 1996 de procédure pénale (CPP) (RSF 32.1);
-la loi du 2 octobre 1996 sur les Etablissements de Bellechasse (RSF
-341.1.1);
-la loi du 23 mai 1985 sur l'école enfantine, l'école primaire et l'école du
-cycle d'orientation (loi scolaire) (RSF 411.0.1);
-la loi du 27 septembre 1990 sur la prophylaxie et les soins dentaires
-scolaires (RSF 413.5.1);
-la loi du 6 juin 2000 sur les impôts cantonaux directs (LICD) (RSF
-631.1);
-la loi du 1er mai 1996 sur les droits de mutation et les droits sur les
-gages immobiliers (RSF 635.1.1);
-la loi du 14 décembre 1967 sur l'imposition des véhicules automobiles
-et des remorques (RSF 635.4.1);
-la loi du 25 septembre 1974 sur l'imposition des bateaux (RSF 635.4.2);
-la loi du 28 septembre 1993 sur l'impôt destiné à compenser la diminution de l'aire agricole (RSF 635.6.1);
-la loi du 9 mai 1983 sur l'aménagement du territoire et les constructions
-(RSF 710.1);
-la loi du 12 novembre 1964 sur la police du feu et la protection contre
-les éléments naturels (RSF 731.0.1);
-la loi du 6 mai 1965 sur l'assurance des bâtiments contre l'incendie et
-les autres dommages (RSF 732.1.1);
-la loi du 15 décembre 1967 sur les routes (RSF 741.1);
-la loi du 26 novembre 1975 sur l'aménagement des eaux (RSF 743.0.1);
-la loi du 4 février 1972 sur le domaine public (RSF 750.1);
-
-7
-
-31.1
-
-Code pénal – Loi d'application
-
-24.
-25.
-26.
-27.
-28.
-29.
-30.
-31.
-32.
-33.
-34.
-35.
-
-la loi du 12 novembre 1981 d'application de la législation fédérale sur la
-circulation routière (LALCR) (RSF 781.1);
-la loi du 13 novembre 1996 sur la gestion des déchets (LGD) (RSF
-810.2);
-la loi du 16 novembre 1999 sur la santé (RSF 821.0.1);
-la loi du 14 novembre 1991 sur l'aide sociale (RSF 831.0.1);
-la loi du 26 septembre 1990 sur les allocations familiales (RSF 836.1);
-la loi du 24 novembre 1859 concernant la sanctification des dimanches
-et fêtes (RSF 865.1);
-la loi du 26 septembre 1985 encourageant la construction de logements
-à caractère social (RSF 87.2);
-la loi du 16 mai 1961 sur l'amélioration des espèces bovine, chevaline
-et du menu bétail (RSF 913.0.1);
-la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes naturelles (LFCN) (RSF 921.1);
-la loi du 6 novembre 1986 sur les réclames (RSF 941.2);
-la loi du 19 février 1992 sur les appareils de jeu et les salons de jeu
-(RSF 946.1);
-la loi du 24 septembre 1991 sur les établissements publics et la danse
-(LED) (RSF 952.1).
-
-Art. 24
-Entrée en vigueur
-1
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 3)
-
-3)
-
-Date d'entrée en vigueur: 1er janvier 2007 (ACE 28.11.2006).
-
-8
-
-31.1
-
-Code pénal – Loi d'application
-Tableau des modifications – Par date d'adoption
-Adoption
-
-Elément touché
-
-06.10.2006
-31.05.2010
-31.05.2010
-31.05.2010
-31.05.2010
-31.05.2010
-11.09.2013
-19.12.2014
-19.12.2014
-07.10.2016
-07.10.2016
-07.10.2016
-07.10.2016
-07.10.2016
-07.10.2016
-07.10.2016
-24.06.2020
-24.06.2020
-06.10.2021
-06.10.2021
-06.10.2021
-13.10.2022
-13.10.2022
-
-Acte
-Art. 4
-Art. 5
-Art. 8
-Art. 9
-Art. 19
-Art. 12a
-Art. 9
-Art. 10
-Art. 1
-Art. 2
-Art. 3
-Art. 15
-Art. 16
-Art. 17
-Art. 21
-Art. 8a
-Art. 8b
-Art. 9 al. 2
-Art. 10 al. 1
-Art. 10 al. 3
-Art. 7 al. 2
-Art. 7 al. 3
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Entrée en
-vigueur
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2014
-01.07.2015
-01.07.2015
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.07.2020
-01.07.2020
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2023
-01.01.2023
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.2007
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2011
-01.01.2011
-01.01.2023
-01.01.2023
-01.01.2011
-01.07.2020
-01.07.2020
-01.01.2011
-01.07.2015
-01.01.2022
-01.07.2015
-01.01.2022
-01.01.2022
-01.01.2014
-
-Source (ROF depuis 2002)
+
+# 1 Dispositions générales
+
+###### Art. 1 Champ d'application
+
+<sup>1</sup> La présente loi régit l'application du code pénal et d'autres dispositions du droit fédéral liées au domaine pénal. Elle détermine en particulier les autorités compétentes et pose les règles en matière d'application et d'exécution des sanctions pénales, à l'exception des peines privatives de liberté, des mesures et des peines restrictives de liberté relevant du droit pénal.
+
+<sup>2</sup> Elle fixe aussi les contraventions de police et les dispositions générales applicables aux infractions de droit cantonal.
+
+<sup>3</sup> La procédure pénale et les organes chargés de l'administration de la justice sont déterminés par la législation spéciale.
+
+###### Art. 2 Droit complémentaire
+
+<sup>1</sup> Le Conseil d'Etat édicte les dispositions nécessaires concernant notamment:
+
+- a) ...
+- b) ...
+- c) ...
+- d) le casier judiciaire informatisé;
+- e) la compétence et la procédure en matière d'interruption non punissable de grossesse.
+
+# 2 Autorités compétentes
+
+###### Art. 3 ...
+
+###### Art. 4 Levée de l'interdiction d'exercer une profession
+
+<sup>1</sup> L'autorité compétente pour lever l'interdiction d'exercer une profession ou pour en limiter la durée ou le contenu est le magistrat ou le président du tribunal qui a connu de la cause.
+
+###### Art. 5 Allocation au lésé
+
+<sup>1</sup> L'autorité compétente pour prendre la mesure prévue à l'article 73 al. 3 du code pénal est le magistrat ou le président du tribunal qui a connu de la cause.
+
+<sup>2</sup> A l'appui de sa demande, le lésé doit produire le jugement ou la convention établissant le montant des dommages et intérêts ou de l'indemnité pour tort moral dû par l'auteur de l'infraction.
+
+<sup>3</sup> La procédure est gratuite.
+
+<sup>4</sup> Lors du jugement, le juge informe le lésé du prescrit de l'article 73 du code pénal et, le cas échéant, de celui de l'article 240 al. 4 du code de procédure pénale.
+
+###### Art. 6 Violation d'une obligation d'entretien
+
+<sup>1</sup> Les autorités suivantes ont qualité pour porter plainte pour violation d'une obligation d'entretien au sens de l'article 217 al. 1 du code pénal:
+
+- a) la commission sociale;
+- b) le service chargé de l'aide sociale[^1];
+- c) les justices de paix.
+
+###### Art. 7 Grâce
+
+<sup>1</sup> Le droit de grâce est exercé par le Grand Conseil dans les causes jugées par les autorités cantonales en application du code pénal, d'une autre loi fédérale ou du droit cantonal.
+
+<sup>2</sup> Le recours en grâce, qui doit être motivé, est adressé au Grand Conseil.
+
+<sup>3</sup> La Commission des grâces, des pétitions et des motions populaires requiert de l'autorité chargée de l'application des sanctions pénales les renseignements utiles à l'examen du recours.
+
+<sup>4</sup> L'autorité chargée de l'application des sanctions pénales peut ordonner la suspension provisoire de la peine prononcée, jusqu'à droit connu sur le recours en grâce, notamment lorsque à défaut de cette mesure la grâce serait rendue illusoire.
+
+###### Art. 8 Perquisition en droit pénal administratif
+
+<sup>1</sup> L'autorité compétente pour désigner l'officier public qui assiste à la perquisition ordonnée en application de la loi fédérale sur le droit pénal administratif est le procureur général.
+
+###### Art. 8a Service cantonal chargé des problèmes de violence domestique
+
+<sup>1</sup> La Police cantonale fait office de service cantonal chargé des problèmes de violence domestique au sens de l'article 55a al. 2 du code pénal.
+
+<sup>2</sup> Les mesures prises en application des dispositions pénales de protection des victimes de violence, menaces et harcèlement doivent être communiquées à la Police cantonale.
+
+###### Art. 8b Programme de prévention de la violence
+
+<sup>1</sup> Le Conseil d'Etat assure l'existence d'un programme de prévention de la violence au sens de l'article 55a al. 2 du code pénal.
+
+<sup>2</sup> La mise en œuvre de ce programme de prévention de la violence peut être confiée à un organisme de prise en charge des auteur‑e‑s de violence reconnu dans le canton de Fribourg.
+
+<sup>3</sup> L'organisme qui assure cette mise en œuvre bénéficie de contributions non remboursables de l'Etat, conformément à la loi sur les subventions. Celles-ci sont accordées pour le programme de prévention de la violence lui-même ainsi que pour soutenir les autres prestations offertes par l'organisme, à la condition que leur utilité en matière de prévention de la violence soit démontrée.
+
+<sup>4</sup> La prise en charge des prestations offertes dans le cadre du programme de prévention de la violence est réglée conformément aux articles 423 et 426 du code de procédure pénale. Le Conseil d'Etat édicte un tarif sur le montant de la participation des personnes astreintes.
+
+###### Art. 8c Autorisation de se dissimuler le visage
+
+<sup>1</sup> Le préfet ou la préfète est compétent‑e pour statuer sur la demande d'autorisation de se dissimuler le visage au sens de l'article 2 al. 3 de la loi fédérale du 29 septembre 2023 sur l'interdiction de se dissimuler le visage (LIDV).
+
+<sup>2</sup> La demande doit contenir les informations nécessaires et être déposée dans un délai fixé par le Conseil d'Etat. Le Conseil d'Etat détermine le contenu de la demande.
+
+<sup>3</sup> Avant de statuer sur la demande, le préfet ou la préfète requiert le préavis de la Police cantonale et de la ou des commune(s) concernée(s).
+
+<sup>4</sup> L'autorisation accordée par le préfet ou la préfète peut être révoquée en tout temps si des circonstances nouvelles ou imprévues surviennent, notamment si les conditions ayant justifié l'octroi de l'autorisation ne sont plus remplies ou si des motifs d'ordre public ou de sécurité l'exigent.
+
+###### Art. 8d Traitement des données personnelles pour l'autorisation de se dissimuler le visage
+
+<sup>1</sup> L'autorisation de se dissimuler le visage se fonde sur un fichier de données spécialement créé et composé des données collectées auprès de la personne demanderesse lors du dépôt de la demande.
+
+<sup>2</sup> Le préfet ou la préfète, la Police cantonale et la ou les communes concernées sont habilités à traiter les données personnelles contenues dans la demande, y compris les données sensibles sur les opinions religieuses, l'origine raciale ou ethnique et sur des poursuites ou des sanctions pénales et administratives, dans la mesure où ce traitement est nécessaire à l'examen et au suivi de la demande. Le Conseil d'Etat détermine le contenu du fichier, les conditions de sa conservation, de son archivage ou de sa destruction, les modalités d'accès ainsi que les mesures techniques et organisationnelles à prendre.
+
+<sup>3</sup> La législation sur la protection des données est réservée.
+
+# 3 Infractions au droit cantonal
+
+## 3.1 Dispositions générales
+
+###### Art. 9 Principes
+
+<sup>1</sup> Sont des infractions au droit cantonal:
+
+- a) les contraventions de police prévues aux articles 11 à 14;
+- b) les infractions au droit cantonal administratif et de procédure prévues par la législation spéciale.
+
+<sup>2</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
+
+<sup>3</sup> Seules les contraventions de droit cantonal commises sur le territoire du canton sont réprimées par le droit fribourgeois.
+
+###### Art. 10 Droit applicable
+
+<sup>1</sup> Les dispositions des articles 103 à 109 et 79a du code pénal sont applicables par analogie aux infractions au droit cantonal. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
+
+<sup>2</sup> Toutefois, sauf disposition légale contraire, les infractions au droit cantonal sont punissables même quand elles ont été commises par négligence.
+
+<sup>3</sup> Les règles du code pénal concernant la responsabilité de l'entreprise (art. 102 CP) s'appliquent par analogie.
+
+<sup>4</sup> Le minimum de l'amende est toujours de 50 francs.
+
+## 3.2 Contraventions de police
+
+###### Art. 11 Contraventions à des prescriptions ou mesures de police
+
+<sup>1</sup> Est punie d'amende la personne qui:
+
+- a) contrevient aux décisions prises par l'autorité de police pour maintenir ou rétablir l'ordre, la sécurité et la tranquillité publics;
+- b) contrevient aux ordres et aux mesures de la police destinés à rétablir l'ordre et la sécurité publics;
+- c) requise par la police de lui prêter assistance en cas d'urgence, refuse, sans motif, son concours;
+- d) sur la sommation justifiée d'une autorité ou d'un agent de police, refuse de donner son nom, son adresse ou d'autres renseignements d'identité, donne un faux nom ou de faux renseignements;
+- e) porte sans droit l'uniforme de la police ou revêt intentionnellement des vêtements pouvant prêter à confusion avec cet uniforme.
+
+###### Art. 12 Contraventions contre la tranquillité publique
+
+<sup>1</sup> Est punie d'amende la personne qui:
+
+- a) en causant du désordre ou du tapage, trouble la tranquillité publique;
+- b) ne prend pas les mesures propres à éviter que les cris d'animaux dont elle a la garde n'importunent les habitants.
+
+###### Art. 12a Interdiction de porter des objets dangereux
+
+<sup>1</sup> La personne qui porte des objets propres à porter atteinte à l'intégrité corporelle ou à causer un dommage matériel lors de manifestations impliquant un usage accru du domaine public est punie de l'amende.
+
+<sup>2</sup> Le préfet peut, sur le préavis de la Police cantonale et de la commune concernée, autoriser des exceptions en rapport avec le but de la manifestation.
+
+<sup>3</sup> Le matériel porté ou utilisé en violation de l'interdiction peut être séquestré par la Police cantonale au titre de mesures de sûreté provisoire, au sens de l'article 263 al. 3 CPP.
+
+###### Art. 13 Mendicité
+
+<sup>1</sup> La personne qui, par cupidité ou fainéantise, mendie ou envoie mendier des enfants ou des personnes sur lesquelles elle a autorité est punie de l'amende.
+
+###### Art. 14 Soustraction de produits de peu de valeur
+
+<sup>1</sup> La personne qui, dans le dessein de se les approprier sans droit, soustrait du bois sur pied ou des produits agricoles ou horticoles non récoltés de peu de valeur est, sur plainte, punie de l'amende.
+
+# 4 Exécution des sanctions pénales
+
+###### Art. 15 ...
+
+###### Art. 16 ...
+
+###### Art. 17 ...
+
+###### Art. 18 Peines pécuniaires, amendes et frais de procédure – Recouvrement
+
+<sup>1</sup> Le recouvrement des peines pécuniaires, des amendes et des frais de procédure ainsi que les mesures y relatives incombent à l'autorité qui a rendu la décision.
+
+###### Art. 19 Peines pécuniaires, amendes et frais de procédure – Créances et remise de frais
+
+<sup>1</sup> Les créances de frais de l'Etat sont soumises à la prescription décennale et productives d'intérêts. Les dispositions du code des obligations sont applicables par analogie.
+
+<sup>2</sup> Le produit des peines pécuniaires et des amendes est, sauf disposition contraire, attribué à l'Etat.
+
+<sup>3</sup> Les remises de frais de procédure et le sursis au paiement sont régis par le code de procédure pénale.
+
+###### Art. 20 Autres mesures
+
+<sup>1</sup> Les autres mesures sont exécutées conformément aux dispositions du droit fédéral et de la législation cantonale. L'article 5 est réservé.
+
+<sup>2</sup> Les dispositions réglant le partage des valeurs patrimoniales confisquées sont réservées. Le produit des confiscations est, sauf disposition contraire, attribué à l'Etat.
+
+###### Art. 21 ...
+
+# 5 Dispositions finales
+
+###### Art. 22 Abrogations
+
+<sup>1</sup> Sont abrogées:
+
+- a) la loi du 9 mai 1974 d'application du code pénal (RSF 31.1);
+- b) la loi du 7 décembre 1967 concernant la modification du tarif, la perception et la répartition des amendes (RSF 31.6).
+
+###### Art. 23 Modifications
+
+<sup>1</sup> Les actes législatifs suivants sont modifiés selon les dispositions figurant dans l'annexe[^2], qui fait partie intégrante de la présente loi:
+
+- 1. la loi du 23 mai 1986 sur le contrôle des habitants (RSF 114.21.1);
+- 2. la loi du 22 novembre 1949 d'organisation judiciaire (RSF 131.0.1);
+- 3. la loi du 12 décembre 2002 sur la profession d'avocat (LAv) (RSF 137.1);
+- 4. la loi du 25 septembre 1980 sur les communes (RSF 140.1);
+- 5. le code du 23 mai 1991 de procédure et de juridiction administrative (CPJA) (RSF 150.1);
+- 6. la loi du 22 novembre 1911 d'application du code civil suisse pour le canton de Fribourg (RSF 210.1);
+- 7. la loi du 20 septembre 1967 sur le notariat (RSF 261.1);
+- 8. le code du 28 avril 1953 de procédure civile (RSF 270.1);
+- 9. le code du 14 novembre 1996 de procédure pénale (CPP) (RSF 32.1);
+- 10. la loi du 2 octobre 1996 sur les Etablissements de Bellechasse (RSF 341.1.1);
+- 11. la loi du 23 mai 1985 sur l'école enfantine, l'école primaire et l'école du cycle d'orientation (loi scolaire) (RSF 411.0.1);
+- 12. la loi du 27 septembre 1990 sur la prophylaxie et les soins dentaires scolaires (RSF 413.5.1);
+- 13. la loi du 6 juin 2000 sur les impôts cantonaux directs (LICD) (RSF 631.1);
+- 14. la loi du 1<sup>er</sup> mai 1996 sur les droits de mutation et les droits sur les gages immobiliers (RSF 635.1.1);
+- 15. la loi du 14 décembre 1967 sur l'imposition des véhicules automobiles et des remorques (RSF 635.4.1);
+- 16. la loi du 25 septembre 1974 sur l'imposition des bateaux (RSF 635.4.2);
+- 17. la loi du 28 septembre 1993 sur l'impôt destiné à compenser la diminution de l'aire agricole (RSF 635.6.1);
+- 18. la loi du 9 mai 1983 sur l'aménagement du territoire et les constructions (RSF 710.1);
+- 19. la loi du 12 novembre 1964 sur la police du feu et la protection contre les éléments naturels (RSF 731.0.1);
+- 20. la loi du 6 mai 1965 sur l'assurance des bâtiments contre l'incendie et les autres dommages (RSF 732.1.1);
+- 21. la loi du 15 décembre 1967 sur les routes (RSF 741.1);
+- 22. la loi du 26 novembre 1975 sur l'aménagement des eaux (RSF 743.0.1);
+- 23. la loi du 4 février 1972 sur le domaine public (RSF 750.1);
+- 24. la loi du 12 novembre 1981 d'application de la législation fédérale sur la circulation routière (LALCR) (RSF 781.1);
+- 25. la loi du 13 novembre 1996 sur la gestion des déchets (LGD) (RSF 810.2);
+- 26. la loi du 16 novembre 1999 sur la santé (RSF 821.0.1);
+- 27. la loi du 14 novembre 1991 sur l'aide sociale (RSF 831.0.1);
+- 28. la loi du 26 septembre 1990 sur les allocations familiales (RSF 836.1);
+- 29. la loi du 24 novembre 1859 concernant la sanctification des dimanches et fêtes (RSF 865.1);
+- 30. la loi du 26 septembre 1985 encourageant la construction de logements à caractère social (RSF 87.2);
+- 31. la loi du 16 mai 1961 sur l'amélioration des espèces bovine, chevaline et du menu bétail (RSF 913.0.1);
+- 32. la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes naturelles (LFCN) (RSF 921.1);
+- 33. la loi du 6 novembre 1986 sur les réclames (RSF 941.2);
+- 34. la loi du 19 février 1992 sur les appareils de jeu et les salons de jeu (RSF 946.1);
+- 35. la loi du 24 septembre 1991 sur les établissements publics et la danse (LED) (RSF 952.1).
+
+###### Art. 24 Entrée en vigueur
+
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^3]
 
 2006_120
-2010_066
-2010_066
-2010_066
-2010_066
-2010_066
-2013_070
-2014_103
-2014_103
-2016_127
-2016_127
-2016_127
-2016_127
-2016_127
-2016_127
-2016_127
-2020_085
-2020_085
-2021_120
-2021_120
-2021_120
-2022_110
-2022_110
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-Art. 7 al. 2
-Art. 7 al. 3
-Art. 8
-Art. 8a
-Art. 8b
-Art. 9
-Art. 9
-Art. 9 al. 2
-Art. 10
-Art. 10 al. 1
-Art. 10 al. 3
-Art. 12a
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 06.10.2006 | Acte | acte de base | 01.01.2007 | 2006_120 |
+| 31.05.2010 | Art. 4 | modifié | 01.01.2011 | 2010_066 |
+| 31.05.2010 | Art. 5 | modifié | 01.01.2011 | 2010_066 |
+| 31.05.2010 | Art. 8 | modifié | 01.01.2011 | 2010_066 |
+| 31.05.2010 | Art. 9 | modifié | 01.01.2011 | 2010_066 |
+| 31.05.2010 | Art. 19 | modifié | 01.01.2011 | 2010_066 |
+| 11.09.2013 | Art. 12a | introduit | 01.01.2014 | 2013_070 |
+| 19.12.2014 | Art. 9 | modifié | 01.07.2015 | 2014_103 |
+| 19.12.2014 | Art. 10 | modifié | 01.07.2015 | 2014_103 |
+| 07.10.2016 | Art. 1 | modifié | 01.01.2018 | 2016_127 |
+| 07.10.2016 | Art. 2 | modifié | 01.01.2018 | 2016_127 |
+| 07.10.2016 | Art. 3 | abrogé | 01.01.2018 | 2016_127 |
+| 07.10.2016 | Art. 15 | abrogé | 01.01.2018 | 2016_127 |
+| 07.10.2016 | Art. 16 | abrogé | 01.01.2018 | 2016_127 |
+| 07.10.2016 | Art. 17 | abrogé | 01.01.2018 | 2016_127 |
+| 07.10.2016 | Art. 21 | abrogé | 01.01.2018 | 2016_127 |
+| 24.06.2020 | Art. 8a | introduit | 01.07.2020 | 2020_085 |
+| 24.06.2020 | Art. 8b | introduit | 01.07.2020 | 2020_085 |
+| 06.10.2021 | Art. 9 al. 2 | modifié | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 10 al. 1 | modifié | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 10 al. 3 | modifié | 01.01.2022 | 2021_120 |
+| 13.10.2022 | Art. 7 al. 2 | modifié | 01.01.2023 | 2022_110 |
+| 13.10.2022 | Art. 7 al. 3 | modifié | 01.01.2023 | 2022_110 |
+| 25.03.2026 | Art. 1 al. 1 | modifié | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 8c | introduit | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 8d | introduit | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 12a | titre modifié | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 12a al. 1 | modifié | 01.07.2026 | 2026_027 |
 
-Adoption
-06.10.2006
-07.10.2016
-07.10.2016
-07.10.2016
-31.05.2010
-31.05.2010
-13.10.2022
-13.10.2022
-31.05.2010
-24.06.2020
-24.06.2020
-31.05.2010
-19.12.2014
-06.10.2021
-19.12.2014
-06.10.2021
-06.10.2021
-11.09.2013
+# Tableau des modifications – Par article
 
-9
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 06.10.2006 | 01.01.2007 | 2006_120 |
+| Art. 1 | modifié | 07.10.2016 | 01.01.2018 | 2016_127 |
+| Art. 1 al. 1 | modifié | 25.03.2026 | 01.07.2026 | 2026_027 |
+| Art. 2 | modifié | 07.10.2016 | 01.01.2018 | 2016_127 |
+| Art. 3 | abrogé | 07.10.2016 | 01.01.2018 | 2016_127 |
+| Art. 4 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 5 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 7 al. 2 | modifié | 13.10.2022 | 01.01.2023 | 2022_110 |
+| Art. 7 al. 3 | modifié | 13.10.2022 | 01.01.2023 | 2022_110 |
+| Art. 8 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 8a | introduit | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 8b | introduit | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 8c | introduit | 25.03.2026 | 01.07.2026 | 2026_027 |
+| Art. 8d | introduit | 25.03.2026 | 01.07.2026 | 2026_027 |
+| Art. 9 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 9 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 9 al. 2 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 10 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 10 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 10 al. 3 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 12a | introduit | 11.09.2013 | 01.01.2014 | 2013_070 |
+| Art. 12a | titre modifié | 25.03.2026 | 01.07.2026 | 2026_027 |
+| Art. 12a al. 1 | modifié | 25.03.2026 | 01.07.2026 | 2026_027 |
+| Art. 15 | abrogé | 07.10.2016 | 01.01.2018 | 2016_127 |
+| Art. 16 | abrogé | 07.10.2016 | 01.01.2018 | 2016_127 |
+| Art. 17 | abrogé | 07.10.2016 | 01.01.2018 | 2016_127 |
+| Art. 19 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 21 | abrogé | 07.10.2016 | 01.01.2018 | 2016_127 |
 
-2006_120
-2016_127
-2016_127
-2016_127
-2010_066
-2010_066
-2022_110
-2022_110
-2010_066
-2020_085
-2020_085
-2010_066
-2014_103
-2021_120
-2014_103
-2021_120
-2021_120
-2013_070
-
-31.1
-
-Code pénal – Loi d'application
-Elément touché
-Art. 15
-Art. 16
-Art. 17
-Art. 19
-Art. 21
-
-Type de
-modification
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-
-Adoption
-07.10.2016
-07.10.2016
-07.10.2016
-31.05.2010
-07.10.2016
-
-10
-
-Entrée en
-vigueur
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2011
-01.01.2018
-
-Source (ROF depuis 2002)
-2016_127
-2016_127
-2016_127
-2010_066
-2016_127
+[^1]: Actuellement: Service de l'action sociale.
+[^2]: Annexe modificatrice non reproduite dans le RSF.
+[^3]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2007 (ACE 28.11.2006).
