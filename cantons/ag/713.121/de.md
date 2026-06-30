@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.121"
 title: "Bauverordnung"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/256952/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1539"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 713.121
 
 Bauverordnung (BauV)
-Vom 25. Mai 2011 (Stand 1. Januar 2026)
+Vom 25. Mai 2011 (Stand 1. Juli 2026)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 15 des Bundesgesetzes über Zweitwohnungen (Zweitwohnungsgesetz, ZWG) vom 20. März 2015 1), § 91 Abs. 2bis der Kantonsverfassung, die §§ 17
@@ -248,8 +248,8 @@ den Genehmigungsentscheid abgelöst worden ist.
 kantonale Nutzungspläne gemäss § 10 BauG.
 § 15
 
-Empfehlungen für Nutzungspläne und regionale Sachpläne
-(§§ 12a und 23 BauG)
+Empfehlungen für Nutzungspläne und regionale Sachpläne (§§ 12a und 23
+BauG)
 1 Das Departement erlässt Empfehlungen für Vorgehen und Inhalt sowie technische
 Richtlinien für die Form der Nutzungspläne und regionalen Sachpläne (wie Massstab,
 Datenmodelle und Datenabgabe, Mustererlasse, notwendige Beilagen, Anzahl
@@ -292,8 +292,8 @@ Dachform, Dachneigung und Dachaufbauten,
 e)
 Gestaltung, Materialisierung und Farbgebung von Fassaden und Dächern,
 f)
-Ausgestaltung von Aussenräumen wie namentlich Grundstückzufahrten und
--zugänge, Abstellplätze, Vorgärten und Grünflächen.
+Ausgestaltung von Aussenräumen wie namentlich Grundstückzufahrten
+und -zugänge, Abstellplätze, Vorgärten und Grünflächen.
 
 3. Baubegriffe und Messweisen
 § 16
@@ -543,8 +543,8 @@ Bau, Verkehr und Umwelt.
 5. Energetische Sanierung
 § 36
 
-Energetische Sanierung von Bauten und Anlagen
-(§ 51 Abs. 2 BauG, Art. 45 Abs. 4 EnG 9)) *
+Energetische Sanierung von Bauten und Anlagen (§ 51 Abs. 2 BauG,
+Art. 45 Abs. 4 EnG 9)) *
 1 Bei bestehenden Bauten und Anlagen ist eine für die Wärmedämmung oder zur besseren Nutzung einheimischer erneuerbarer Energien erforderliche Abweichung von
 den Vorschriften betreffend Gebäudemasse, Abstände und Baulinien um höchstens
 20 cm zulässig. Ebenfalls ist eine dadurch entstehende Überschreitung der Nutzungsziffern erlaubt. *
@@ -1074,12 +1074,88 @@ gemäss bewilligtem Energienachweis gebaut wurde. Bei Minergiezertifizierung ist
 vorzulegen.
 2 Der Gemeinderat prüft die Bauten und Anlagen auf Übereinstimmung mit der Baubewilligung. Über vorgenommene Kontrollen ist ein Protokoll zu erstellen. Den Behörden und ihren Kontrollorganen ist jederzeit Zutritt zur Baustelle gestattet.
 
+11bis. Abbruchprämie *
+§ 58a * Tragung der Rückbaukosten und Finanzierung
+1 Die Eigentümerinnen und Eigentümer oder sonstige Berechtigte haben die Kosten
+für den Rückbau folgender Bauten und Anlagen sowie der anschliessenden Rekultivierung selber zu tragen:
+a)
+Infrastrukturanlagen im öffentlichen Interesse,
+b)
+nicht bewilligte Bauten und Anlagen mit Wiederherstellungsanordnung gemäss
+§ 159 BauG,
+c)
+befristet bewilligte Bauten und Anlagen,
+d)
+mit auflösender Bedingung bewilligte Bauten und Anlagen, wenn es sich nicht
+um zonenkonforme landwirtschaftliche Bauten oder Anlagen handelt,
+e)
+Bauten und Anlagen, die gemäss einem Fachinventar des Kantons oder des
+Bundes erhaltenswürdig sind,
+f)
+Bauten und Anlagen zur Ausbeutung von Nutzungsrechten,
+g)
+nicht fertiggestellte Bauten und Anlagen bei bedingten Ein- und Umzonungen,
+h)
+unterirdische Bauten und Anlagen, die vollständig überdeckt sind.
+2 Die zuständige Behörde kann in besonders begründeten Einzelfällen eine Abbruchprämie gemäss Art. 5a RPG ausrichten, wenn die öffentlichen Interessen an der Auszahlung überwiegen.
+3 Anspruch auf eine Abbruchprämie besteht nur, wenn vor der rechtskräftigen Festlegung ihrer Höhe noch nicht mit dem Rückbau begonnen worden ist.
+4 Finanzhilfen und Beiträge für den Rückbau aus anderen Quellen werden angerechnet.
+5 Die Spezialfinanzierung Mehrwertabgabe darf aufgrund der Abbruchprämien mit
+höchstens Fr. 1,5 Mio. pro Kalenderjahr belastet werden. Zudem muss die Spezialfinanzierung Mehrwertabgabe über mindestens Fr. 3 Mio. verfügen, ansonsten dieser
+keine Gelder für Abbruchprämien entnommen werden dürfen.
+6 § 58a gilt gestützt auf § 91 Abs. 2bis lit. b der Kantonsverfassung für die Dauer von
+längstens zwei Jahren ab Inkrafttreten.
+
+26
+
+713.121
+§ 58b * Gesuch
+1 Das Gesuch um Ausrichtung einer Abbruchprämie ist zusammen mit dem Gesuch
+für den Rückbau beim Gemeinderat einzureichen.
+2 Dem Gesuch um Ausrichtung einer Abbruchprämie sind insbesondere beizulegen:
+a)
+Situationsplan mit der zu entsiegelnden Fläche und ihrer derzeitigen Materialisierung,
+b)
+Unterlagen mit Angabe der Grundflächen, Kubaturen und Bauweisen der Bauten und Anlagen, die zurückgebaut werden sollen,
+c)
+aktuelle Fotodokumentation dieser Bauten und Anlagen,
+d)
+Angaben zu Finanzhilfen und Beiträgen aus anderen Quellen, die der Abbruchprämie angerechnet werden.
+3
+Die Abteilung für Baubewilligungen entscheidet über das Gesuch um Ausrichtung
+einer Abbruchprämie. Der Gemeinderat eröffnet den Entscheid über die Abbruchprämie gleichzeitig mit dem Bauentscheid.
+4 Die Höhe der Abbruchprämie berechnet sich aufgrund von Pauschalansätzen gemäss
+dem «Berechnungsblatt Abbruchprämie» der Abteilung für Baubewilligungen vom
+18. Mai 2026. 35)
+5 Die Pauschalansätze werden periodisch überprüft und gegebenenfalls angepasst.
+Hierfür können Unterlagen einverlangt werden, aus denen die effektiven Kosten des
+Rückbaus ersichtlich sind.
+§ 58c * Auszahlung
+1 Die Abteilung für Baubewilligungen veranlasst die Auszahlung, wenn
+a)
+die Gemeinde die korrekte Ausführung des Rückbaus gemäss Bauentscheid bestätigt hat,
+b)
+die Abfälle des Rückbaus korrekt entsorgt sind; die Gemeinde verlangt dafür
+von der Bauherrschaft einen Entsorgungsnachweis,
+c)
+gemäss § 58b Abs. 5 einverlangte Unterlagen eingereicht sind,
+d)
+allfällige für das betreffende Grundstück geltende Rückbauverfügungen vollzogen sind.
+
 12. Zuständiges Departement und Rechtsschutz
 § 59
 Zuständiges Departement
 1 Vorbehältlich anderslautender Bestimmungen ist mit «zuständigem Departement»
 gemäss Gesetz und mit «Departement» gemäss Verordnung das Departement Bau,
 Verkehr und Umwelt gemeint.
+
+35)
+
+Das Berechnungsblatt ist abgelegt unter www.ag.ch/afb > Mehr zum Thema > Baubewilligungen > Formulare, Merkblätter und Musterbriefe
+
+27
+
+713.121
 § 59a * Zweitwohnungsgesetz
 1 Die Abteilung für Baubewilligungen ist Aufsichtsbehörde für die Umsetzung des
 Bundesgesetzes über Zweitwohnungen.
@@ -1092,12 +1168,8 @@ Rechtsmittel
 1 Gegen Entscheide des Gemeinderats in Anwendung der Baugesetzgebung kann innert 30 Tagen seit Zustellung beim Departement Bau, Verkehr und Umwelt Beschwerde geführt werden, soweit keine andere Behörde als zuständig erklärt wird.
 2 Beruht der Entscheid des Gemeinderats auf einem Teilentscheid eines Departements
 und richtet sich ein Beschwerdeantrag gegen diesen Teilentscheid, ist der Regierungsrat zuständig.
-3
-Der Beschwerdeentscheid ist beim Verwaltungsgericht anfechtbar. *
+3 Der Beschwerdeentscheid ist beim Verwaltungsgericht anfechtbar. *
 
-26
-
-713.121
 13. Schluss- und Übergangsbestimmungen
 § 62
 Inkrafttreten
@@ -1115,21 +1187,19 @@ und bis Ende Februar 2010 publiziert worden sind, werden nach dem Recht zum Zeit
 3 § 24 Abs. 1bis (Dachdurchbrüche) ist anwendbar, wenn die Gemeinde nach Inkrafttreten dieser Bestimmung eine Revision des Allgemeinen Nutzungsplans zur Vorprüfung eingereicht hat, die Revision rechtsgültig geworden ist und die Gemeinde die
 Baubegriffe der IVHB übernommen hat. Bis dies erfolgt ist, gilt § 16 Abs. 1 ABauV
 gemäss Anhang 3. *
+
+28
+
+713.121
 § 64
 Altrechtliche Nutzungspläne
-1
-Die Gemeinden passen ihre allgemeinen Nutzungspläne bis spätestens zehn Jahre
+1 Die Gemeinden passen ihre allgemeinen Nutzungspläne bis spätestens zehn Jahre
 nach Inkraftsetzung dieser Verordnung an die neuen Baubegriffe und Messweisen der
 IVHB an. Solange eine Anpassung nicht erfolgt ist, gelten anstelle der Bestimmungen
 im Titel 3 (Baubegriffe und Messweisen) die Bestimmungen der Allgemeinen Verordnung zum Baugesetz (ABauV) vom 23. Februar 1994, wie sie im Anhang 3 aufgeführt sind.
 1bis Sondernutzungspläne, die nach dem 1. Januar 2022 öffentlich aufgelegt werden,
 müssen mit der Regelung der IVHB konform sein. *
-
-27
-
-713.121
 2 Ist eine Anpassung erfolgt und haben die Gemeinden nichts anderes festlegt, gelten
-
 für altrechtliche Sondernutzungspläne folgende Begriffsdefinitionen:
 a)
 Die Gebäudehöhe entspricht neu der talseitig gemessenen (traufseitigen) Fassadenhöhe ohne Attikageschoss,
@@ -1146,7 +1216,7 @@ DR. HOFMANN
 Staatsschreiber
 DR. GRÜNENFELDER
 
-28
+29
 
 713.121
 Änderungstabelle - Nach Beschluss
@@ -1216,6 +1286,8 @@ Beschluss
 25.08.2021
 25.08.2021
 
+30
+
 Inkrafttreten
 01.09.2011
 01.09.2012
@@ -1480,8 +1552,6 @@ AGS Fundstelle
 2021/12-25
 2021/12-25
 
-29
-
 713.121
 Beschluss
 25.08.2021
@@ -1540,8 +1610,10 @@ Beschluss
 25.09.2024
 19.11.2025
 19.11.2025
-
-30
+10.06.2026
+10.06.2026
+10.06.2026
+10.06.2026
 
 Inkrafttreten
 01.11.2021
@@ -1600,6 +1672,10 @@ Inkrafttreten
 01.04.2025
 01.01.2026
 01.01.2026
+01.07.2026
+01.07.2026
+01.07.2026
+01.07.2026
 
 Element
 Titel 5bis
@@ -1658,6 +1734,10 @@ Titel 5bis
 § 49b
 § 49a
 § 49a Abs. 2
+Titel 11bis.
+§ 58a
+§ 58b
+§ 58c
 
 Änderung
 eingefügt
@@ -1716,6 +1796,10 @@ aufgehoben
 eingefügt
 Titel geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2021/12-25
@@ -1774,6 +1858,12 @@ AGS Fundstelle
 2024/10-09
 2025/08-19
 2025/08-19
+2026/05-18
+2026/05-18
+2026/05-18
+2026/05-18
+
+31
 
 713.121
 Änderungstabelle - Nach Paragraph
@@ -1842,6 +1932,8 @@ Titel 5bis
 § 38 Abs. 1, lit. a)
 § 39 Abs. 2, lit. e)
 § 39 Abs. 2, lit. e), 1.
+
+32
 
 Beschluss
 25.05.2011
@@ -2107,8 +2199,6 @@ AGS Fundstelle
 2021/12-25
 2024/10-09
 
-31
-
 713.121
 Element
 § 39 Abs. 2, lit. e), 2.
@@ -2161,14 +2251,16 @@ Element
 § 51 Abs. 1, lit. c)
 § 51 Abs. 1bis
 § 58 Abs. 1, lit. d)
+Titel 11bis.
+§ 58a
+§ 58b
+§ 58c
 § 59a
 § 61 Abs. 3
 § 63 Abs. 1, lit. a)
 § 63 Abs. 3
 § 64 Abs. 1bis
 Anhang 03
-
-32
 
 Beschluss
 04.07.2012
@@ -2221,6 +2313,10 @@ Beschluss
 08.11.2017
 18.05.2022
 25.08.2021
+10.06.2026
+10.06.2026
+10.06.2026
+10.06.2026
 25.08.2021
 11.01.2023
 25.08.2021
@@ -2279,6 +2375,10 @@ Inkrafttreten
 01.01.2018
 01.07.2022
 01.11.2021
+01.07.2026
+01.07.2026
+01.07.2026
+01.07.2026
 01.11.2021
 27.02.2023
 01.11.2021
@@ -2338,6 +2438,10 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2395,12 +2499,18 @@ AGS Fundstelle
 2017/9-24
 2022/12-08
 2021/12-25
+2026/05-18
+2026/05-18
+2026/05-18
+2026/05-18
 2021/12-25
 2023/03-04
 2021/12-25
 2014/6-10
 2021/12-25
 2014/6-10
+
+33
 
 Anhang 1
 
