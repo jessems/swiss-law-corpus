@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "121.100"
 title: "Bürgerrechtsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.100/versions/4323/show_as_json"
+version: "2026-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.100/versions/6866/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3542"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bürgerrechtsgesetz
 
 (BüRG)
 
-Vom 19. Oktober 2017 (Stand 1. Januar 2018)
+Vom 19. Oktober 2017 (Stand 1. Juli 2026)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -207,11 +207,26 @@ beschliesst:
 
 # 6. Gebühren
 
-###### § 24 Gebühren
+###### § 24 Grundsatz \*
 
-<sup>1</sup> Die Aufnahme in das Bürgerrecht erfolgt gegen Vorauszahlung der kantonalen und kommunalen Gebühren.
+<sup>1</sup> Der Kanton und die Bürgergemeinden können für Verfahren nach diesem Gesetz höchstens kostendeckende Gebühren erheben. \*
 
-<sup>2</sup> Ausländerinnen und Ausländer, die in der Schweiz geboren sind, sowie Schweizer Bürgerinnen und Bürger werden bis zur Vollendung des 19. Lebensjahres bei der erstmaligen Gesuchseinreichung von den Gebühren nach Abs. 1 befreit. Der Kanton trägt die Kosten.
+<sup>2</sup> … \*
+
+###### § 24a \* Kantonale Einbürgerungsverfahren
+
+<sup>1</sup> Kantonale Einbürgerungsverfahren sind gebührenfrei.
+
+###### § 24b \* Kommunale Einbürgerungsverfahren
+
+<sup>1</sup> Für kommunale Einbürgerungsverfahren können Gebühren erhoben werden. Diese können im Voraus bezogen werden.
+
+<sup>2</sup> Von der Gebührenpflicht befreit sind Gesuchstellende, die zum Zeitpunkt der Gesuchseinreichung:
+
+- a) das 25. Lebensjahr noch nicht vollendet haben;
+- b) Leistungen der Sozialhilfe, Ergänzungsleistungen oder Prämienverbilligungen beziehen.
+
+<sup>3</sup> Die Kosten der Einbürgerungsverfahren gemäss Abs. 2 trägt der Kanton.
 
 # 7. Rechtsmittel
 
@@ -235,10 +250,6 @@ beschliesst:
 
 <sup>2</sup> Vor dem Inkrafttreten dieses Gesetzes eingereichte Gesuche werden bis zum Entscheid über das Gesuch nach den Bestimmungen des bisherigen Rechts behandelt.
 
-*Schlussbestimmung*
-
-Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum und tritt am 1. Januar 2018 in Kraft. Auf den gleichen Zeitpunkt wird das Bürgerrechtsgesetz (BüRG) vom 29. April 1992 aufgehoben.
-
 KB 11.11.2017
 
 # Änderungstabelle - Nach Beschluss
@@ -246,12 +257,22 @@ KB 11.11.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.10.2017 | 01.01.2018 | Erlass | Erstfassung | KB 11.11.2017 |
+| 10.12.2025 | 01.07.2026 | § 24 | Titel geändert | KB 13.12.2025 |
+| 10.12.2025 | 01.07.2026 | § 24 Abs. 1 | geändert | KB 13.12.2025 |
+| 10.12.2025 | 01.07.2026 | § 24 Abs. 2 | aufgehoben | KB 13.12.2025 |
+| 10.12.2025 | 01.07.2026 | § 24a | eingefügt | KB 13.12.2025 |
+| 10.12.2025 | 01.07.2026 | § 24b | eingefügt | KB 13.12.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.10.2017 | 01.01.2018 | Erstfassung | KB 11.11.2017 |
+| § 24 | 10.12.2025 | 01.07.2026 | Titel geändert | KB 13.12.2025 |
+| § 24 Abs. 1 | 10.12.2025 | 01.07.2026 | geändert | KB 13.12.2025 |
+| § 24 Abs. 2 | 10.12.2025 | 01.07.2026 | aufgehoben | KB 13.12.2025 |
+| § 24a | 10.12.2025 | 01.07.2026 | eingefügt | KB 13.12.2025 |
+| § 24b | 10.12.2025 | 01.07.2026 | eingefügt | KB 13.12.2025 |
 
 [^1]: SR 101
 [^2]: SG 111.100
