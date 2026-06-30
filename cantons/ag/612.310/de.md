@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.310"
 title: "Dekret über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/241645/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260794/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1671"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (DAF)
-Vom 5. Juni 2012 (Stand 1. Juli 2024)
+Vom 5. Juni 2012 (Stand 1. Juli 2026)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 9 Abs. 4, 11 Abs. 4 und 5, 15 Abs. 2, 16 Abs. 1, 20 Abs. 1, 26
@@ -677,6 +677,7 @@ Beschluss
 14.03.2023
 14.03.2023
 19.09.2023
+03.03.2026
 
 14
 
@@ -728,6 +729,7 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.07.2024
+01.07.2026
 
 Element
 Erlass
@@ -777,6 +779,7 @@ Ingress
 § 41a
 § 42 Abs. 3
 § 29 Abs. 1
+Anhang 01
 
 Änderung
 Erstfassung
@@ -826,6 +829,7 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
+Inhalt geändert
 
 AGS Fundstelle
 2013/1-12
@@ -875,6 +879,7 @@ AGS Fundstelle
 2023/09-03
 2023/09-03
 2024/04-02
+2026/05-07
 
 612.310
 
@@ -927,6 +932,7 @@ Ingress
 § 42 Abs. 3
 Anhang 01
 Anhang 01
+Anhang 01
 
 Beschluss
 05.06.2012
@@ -976,6 +982,7 @@ Beschluss
 14.03.2023
 22.11.2016
 30.11.2021
+03.03.2026
 
 Inkrafttreten
 01.08.2013
@@ -1025,6 +1032,7 @@ Inkrafttreten
 01.01.2024
 01.01.2017
 30.12.2021
+01.07.2026
 
 Änderung
 Erstfassung
@@ -1072,6 +1080,7 @@ aufgehoben
 eingefügt
 eingefügt
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -1123,11 +1132,12 @@ AGS Fundstelle
 2023/09-03
 2016/7-49
 2021/18-23
+2026/05-07
 
 15
 
 612.310
-Anhang 1 1 (Stand 30. Dezember 2021)
+Anhang 1 1 (Stand 1. Juli 2026)
 
 Festlegung und Zuweisung der Aufgabenbereiche
 (§ 9 Abs. 4 GAF)
@@ -1146,12 +1156,12 @@ kantonale Projekte
 225 Migration und Integration
 230 Arbeitssicherheit und
 arbeitsmarktliche Integration
-235 Register und Personenstand
-240 Gemeindeaufsicht und
-Finanzausgleich
+235 Aufgehoben
+240 Aufgehoben
 245 Standortförderung
 250 Strafverfolgung
 255 Straf- und Massnahmenvollzug
+260 Gemeinden und Register
 310 Volksschule
 315 Sonderschulung, Heime und
 Werkstätten
@@ -1192,11 +1202,6 @@ VWA
 
 Regierungsrat
 Regierungsrat
-
-VWA
-AVW
-
-Regierungsrat
 Regierungsrat
 Regierungsrat
 Regierungsrat
@@ -1205,6 +1210,7 @@ Regierungsrat
 VWA
 SIK
 SIK
+VWA
 BKS
 BKS
 
