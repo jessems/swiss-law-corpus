@@ -1,31 +1,30 @@
 ---
 jurisdiction: "BL"
 number: "934.11"
-title: "Verordnung über die Organisation des Kranken-, Rettungs- und Leichentransports"
+title: "Verordnung über die Organisation des Kranken- und Rettungstransports"
 lang: "de"
-version: "2018-03-06"
-source: "https://www.lexfind.ch/tolv/252171/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3299"
 format: "pdf"
 ---
 
-934.11
-
 1
 
+934.11
+
 Verordnung
-über die Organisation des Kranken-, Rettungs- und
-Leichentransports
-Vom 8. Februar 2000 (Stand 6. März 2018)
+über die Organisation des Kranken- und
+Rettungstransports *
+Vom 8. Februar 2000 (Stand 1. Juli 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und das Gesundheitsgesetz (GesG) vom 21. Februar 20082), *
 beschliesst:
 § 1
 Geltungsbereich
 1
-Diese Verordnung regelt den vom Kanton gemäss § 44 des Gesundheitsgesetzes vom 10. Dezember 19732) zu organisierenden Transport von Kranken
-und Verunfallten, tödlich Verunfallten sowie den von der Polizei Basel-Landschaft veranlassten Transport von anderen Leichen.
+Diese Verordnung regelt den vom Kanton gemäss § 72 des Gesundheitsgesetzes3) zu organisierenden Transport von Kranken und Verunfallten. *
 2
 Bei Katastrophen gelten andere oder zusätzliche Bestimmungen.
 § 2
@@ -45,10 +44,11 @@ eine ärztliche Praxis und zurück.
 2
 Rettungstransporte sind medizinisch- und/oder unfallbedingte Notfall-Patiententransporte mit erweiterten Erstehilfemassnahmen, gegebenenfalls mit medizinischen Massnahmen zur Aufrechterhaltung oder Wiederherstellung der Vitalfunktionen, ausgeführt gemäss § 9.
 3
-Leichentransporte sind die von der Polizei Basel-Landschaft veranlassten
-Transporte von Verstorbenen.
-1) GS 29.276; SGS 100
-2) GS 25.379, SGS 901
+…*
+
+1) SGS 100
+2) SGS 901
+3) SGS 901
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -61,21 +61,19 @@ GS 33.1122
 § 3
 Aufsicht / Rettungskommission
 1
-Die mit dieser Verordnung geregelten Transportdienste stehen unter der fachlichen Aufsicht der Volkswirtschafts- und Sanitätsdirektion (kurz: Direktion).
+Die mit dieser Verordnung geregelten Transportdienste stehen unter der fachlichen Aufsicht der Volkswirtschafts- und Gesundheitsdirektion (kurz: «Direktion»). *
 2
 Der Direktion steht beratend die Rettungskommission zur Seite. Diese besteht aus mindestens 7 Mitgliedern, welche der Regierungsrat auf Antrag der
 Direktion aus dem Kreis der Rettungsdienste, der Sanitätsnotrufzentrale beider
 Basel, der Notärzte, der Polizei, der Feuerwehr sowie der zuständigen Behörden für Gesundheit und Bevölkerungsschutz wählt. Die Kantonsärztin oder der
-Kantonsarzt präsidiert die Kommission von Amtes wegen. *
+Kantonsarzt präsidiert die Kommission von Amts wegen. *
 § 4
 Gemeinsame Anforderungen
 1
 Die Rettungs- und Krankentransportdienste haben mindestens die Anforderungen gemäss den von der Direktion bezeichneten Richtlinien des Interverbandes für Rettungswesen (IVR) bezüglich Verfügbarkeit der Dienste, Ausrüstung und Ausbildung des Personals von Kranken- und Rettungstransporten zu
 erfüllen.
 2
-Die Leichentransportdienste haben stets mit zwei Personen auszurücken, die
-bei der allfälligen Bergung der Leiche die Hilfe der Polizei Basel-Landschaft
-nicht beanspruchen müssen. *
+…*
 3
 Weitere Anforderungen und Auflagen werden vertraglich geregelt.
 § 5
@@ -89,17 +87,16 @@ der Krankentransportdienst Kantonsspital Bruderholz,
 c.
 der Krankentransportdienst Kantonsspital Laufen.
 2
-Die Volkswirtschafts- und Sanitätsdirektion ist dafür besorgt, dass durch Verträge mit privaten und mit ausserkantonalen, öffentlichen Transportdiensten für
-die entsprechenden, im Anhang I und II festgelegten Einsatzgebiete die Transporte gemäss dieser Verordnung durchgeführt werden können. Das Gesetz
-vom 3. Juni 19993) über öffentliche Beschaffungen gilt im Bereich der privaten
-Anbieter.
+Die Direktion ist dafür besorgt, dass durch Verträge mit privaten und mit ausserkantonalen, öffentlichen Transportdiensten für die entsprechenden, im Anhang 1 festgelegten Einsatzgebiete die Transporte gemäss dieser Verordnung
+durchgeführt werden können. *
 § 6
 Krankentransporte
 1
 Alle Arten der Krankentransporte für Patientinnen und Patienten der kantonalen Krankenhäuser werden mit den eigenen Mitteln durchgeführt. Die Spitäler
 können aber auch private und/oder staatliche Transportdienste für diese
 Dienstleistung unter Beachtung der Vorschriften über öffentliche Beschaffungen vertraglich verpflichten. Die Verträge sind von der Direktion zu genehmigen.
-3) GS 33.1062, SGS 420
+2
+Für die Primärtransporte gelten die Einsatzgebiete der Rettungstransporte.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -108,15 +105,12 @@ GS 33.1122
 934.11
 
 3
-2
-
-Für die Primärtransporte gelten die Einsatzgebiete der Rettungstransporte.
 
 § 7
 Rettungstransporte
 1
-Das Gebiet des Kantons Basel-Landschaft wird für die terrestrischen Rettungstransporte in die Einsatzgebiete gemäss Anhang I aufgeteilt. Die für diese
-Einsatzgebiete gemäss vertraglicher Absprache zuständigen privaten Transportdienste sind von der Direktion in den Anhang I zu integrieren.
+Das Gebiet des Kantons Basel-Landschaft wird für die terrestrischen Rettungstransporte in die Einsatzgebiete gemäss Anhang 1 aufgeteilt. Die für diese Einsatzgebiete gemäss vertraglicher Absprache zuständigen privaten
+Transportdienste sind von der Direktion in den Anhang 1 zu integrieren. *
 § 8
 Luftrettung
 1
@@ -137,22 +131,12 @@ Richtlinien vom 4. März 1993 des Schweiz. Roten Kreuzes betr. «Weiterbildung z
 4
 Anstelle von Notärztinnen oder Notärzten kann diplomiertes Anästhesiepersonal aufgrund einer Delegation der Kompetenzen durch die verantwortliche
 Notärztin oder den verantwortlichen Notarzt eingesetzt werden.
-§ 10
-Leichentransporte
-1
-Das Gebiet des Kantons Basel-Landschaft wird für die durch die Polizei Basel-Landschaft veranlassten Leichentransporte in die Einsatzgebiete gemäss
-Anhang II aufgeteilt. Die für diese Einsatzgebiete gemäss vertraglicher Absprache zuständigen privaten Transportdienste sind von der Direktion in den Anhang II zu integrieren.
+§ 10 *
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1122
-
-4
-
-934.11
+…
 
 § 11
-Notrufzentrale Telefon 144 / Telefonzentrale Leichentransport
+Notrufzentrale Telefon 144 *
 1
 Die Sanität Kantonspital Liestal betreibt in Zusammenarbeit mit der Polizei
 Basel-Landschaft eine Notrufzentrale 144. Sie nimmt Notrufe über das TelefonFestnetz aus den Bezirken Liestal, Sissach und Waldenburg entgegen sowie
@@ -162,7 +146,16 @@ Die Notrufzentrale arbeitet nach den von der Direktion bezeichneten Richtlinien 
 geeignete Rettungsdienst bei Notfällen unverzüglich aufgeboten wird und dass
 die Anrufe in geeigneter Weise registriert und aufgezeichnet werden.
 3
-Die Leichentransporte sind über die im Anhang II zugeordnete Telefonzentrale anzufordern.
+…*
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1122
+
+4
+
+934.11
+
 § 12
 Aufhebung bisherigen Rechts
 1
@@ -223,6 +216,136 @@ geändert
 
 GS 2018.009
 
+03.02.2026
+
+01.07.2026
+
+Erlasstitel
+
+geändert
+
+2026.024
+
+03.02.2026
+
+01.07.2026
+
+Ingress
+
+geändert
+
+2026.024
+
+03.02.2026
+
+01.07.2026
+
+§ 1 Abs. 1
+
+geändert
+
+2026.024
+
+03.02.2026
+
+01.07.2026
+
+§ 2 Abs. 3
+
+aufgehoben
+
+2026.024
+
+03.02.2026
+
+01.07.2026
+
+§ 3 Abs. 1
+
+geändert
+
+2026.024
+
+03.02.2026
+
+01.07.2026
+
+§ 3 Abs. 2
+
+geändert
+
+2026.024
+
+03.02.2026
+
+01.07.2026
+
+§ 4 Abs. 2
+
+aufgehoben
+
+2026.024
+
+03.02.2026
+
+01.07.2026
+
+§ 5 Abs. 2
+
+geändert
+
+2026.024
+
+03.02.2026
+
+01.07.2026
+
+§ 7 Abs. 1
+
+geändert
+
+2026.024
+
+03.02.2026
+
+01.07.2026
+
+§ 10
+
+aufgehoben
+
+2026.024
+
+03.02.2026
+
+01.07.2026
+
+§ 11
+
+Titel geändert
+
+2026.024
+
+03.02.2026
+
+01.07.2026
+
+§ 11 Abs. 3
+
+aufgehoben
+
+2026.024
+
+03.02.2026
+
+01.07.2026
+
+Anhang 2
+
+aufgehoben
+
+2026.024
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1122
@@ -252,6 +375,56 @@ Erstfassung
 
 GS 33.1122
 
+Erlasstitel
+
+03.02.2026
+
+01.07.2026
+
+geändert
+
+2026.024
+
+Ingress
+
+03.02.2026
+
+01.07.2026
+
+geändert
+
+2026.024
+
+§ 1 Abs. 1
+
+03.02.2026
+
+01.07.2026
+
+geändert
+
+2026.024
+
+§ 2 Abs. 3
+
+03.02.2026
+
+01.07.2026
+
+aufgehoben
+
+2026.024
+
+§ 3 Abs. 1
+
+03.02.2026
+
+01.07.2026
+
+geändert
+
+2026.024
+
 § 3 Abs. 2
 
 06.03.2018
@@ -262,6 +435,16 @@ geändert
 
 GS 2018.009
 
+§ 3 Abs. 2
+
+03.02.2026
+
+01.07.2026
+
+geändert
+
+2026.024
+
 § 4 Abs. 2
 
 04.06.2013
@@ -271,6 +454,76 @@ GS 2018.009
 geändert
 
 GS 38.138
+
+§ 4 Abs. 2
+
+03.02.2026
+
+01.07.2026
+
+aufgehoben
+
+2026.024
+
+§ 5 Abs. 2
+
+03.02.2026
+
+01.07.2026
+
+geändert
+
+2026.024
+
+§ 7 Abs. 1
+
+03.02.2026
+
+01.07.2026
+
+geändert
+
+2026.024
+
+§ 10
+
+03.02.2026
+
+01.07.2026
+
+aufgehoben
+
+2026.024
+
+§ 11
+
+03.02.2026
+
+01.07.2026
+
+Titel geändert
+
+2026.024
+
+§ 11 Abs. 3
+
+03.02.2026
+
+01.07.2026
+
+aufgehoben
+
+2026.024
+
+Anhang 2
+
+03.02.2026
+
+01.07.2026
+
+aufgehoben
+
+2026.024
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -379,45 +632,3 @@ Paramedic AG, Röschenz: Weiterführung unter Beachtung der Vorschriften Beschaf
 Öffentlichrechtliche (schriftliche) Vereinbarung wird folgen.
 Sanitätsdienst Käch AG, Dornach: Weiterführung unter Beachtung der Vorschriften Beschaffungswesen.
 GS 25.301, SGS 934
-
-1
-
-Anhang zu SGS934.11, Stand 01.09.2013
-
-ANHANG II
-Leichentransporte (Telefonzentrale Nr.061 / 701 11 22 Käch Dornach)
-Der Regierungsrat bildet folgende Einsatzgebiete:
-Gebiet a:
-
-der ganze Bezirk Arlesheim soweit einzelne Gemeinden nicht einem anderen Ge biet zugeteilt sind, sowie vom Bezirk Liestal die
-Gemeinden Pratteln, Augst, Giebenach, Arisdorf, Frenkendorf und
-Füllinsdorf und vom Bezirk Laufen die Gemeinde Duggingen, Grellingen und Burg i.L. Zusätzlich gehören zum Einzugsgebiet beide
-Spuren der Autobahn N 2 bis Sissach.
-
-Gebiet b:
-
-die Gemeinden Binningen, Bottmingen, Oberwil und Therwil
-
-Gebiet c:
-
-Allschwil und Schönenbuch
-
-Gebiet d:
-
-die Gemeinde Liestal
-
-Gebiet e:
-
-die übrige Gemeinden des Bezirks Liestal, ohne Liestal, sowie der
-Bezirk W aldenburg
-
-Gebiet f:
-
-der Bezirk Sissach
-
-Gebiet g:
-
-der Bezirk Laufen, ohne die Gemeinden Duggingen, Grellingen,
-Burg i.L.
-
-91 - 1.9.2013
