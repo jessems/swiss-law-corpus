@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "815.14"
 title: "Verordnung über die Unterstützung kommunaler Massnahmen zugunsten von Projekten zur Anpassung an starke Hitze"
 lang: "fr"
-version: "2024-06-04"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/815.14/versions/8023/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/815.14/versions/8545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34680"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance pour soutenir l'action communale en faveur des projets d'adaptation aux fortes chaleurs
 
-du 04.06.2024 (version entrée en vigueur le 04.06.2024)
+du 04.06.2024 (version entrée en vigueur le 01.07.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -65,7 +65,7 @@ Arrête:
 
 <sup>1</sup> Le SEn détermine les modalités de la demande.
 
-<sup>2</sup> Les demandes peuvent être déposées au plus tard jusqu'au 31 mai 2026.
+<sup>2</sup> Les demandes peuvent être déposées au plus tard jusqu'au 1<sup>er</sup> décembre 2026.
 
 <sup>3</sup> Un projet comportant plusieurs mesures subventionnables fait l'objet d'une demande groupée.
 
@@ -152,9 +152,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 04.06.2024 | Acte | acte de base | 04.06.2024 | 2024_044 |
+| 31.03.2026 | Art. 5 al. 2 | modifié | 01.07.2026 | 2026_033 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 04.06.2024 | 04.06.2024 | 2024_044 |
+| Art. 5 al. 2 | modifié | 31.03.2026 | 01.07.2026 | 2026_033 |

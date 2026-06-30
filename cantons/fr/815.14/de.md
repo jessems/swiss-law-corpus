@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "815.14"
 title: "Verordnung über die Unterstützung kommunaler Massnahmen zugunsten von Projekten zur Anpassung an starke Hitze"
 lang: "de"
-version: "2024-06-04"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/815.14/versions/8023/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/815.14/versions/8545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34680"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Unterstützung kommunaler Massnahmen zugunsten von Projekten zur Anpassung an starke Hitze
 
-vom 04.06.2024 (Fassung in Kraft getreten am 04.06.2024)
+vom 04.06.2024 (Fassung in Kraft getreten am 01.07.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>1</sup> Das AfU legt die Modalitäten des Gesuchverfahrens fest.
 
-<sup>2</sup> Die Gesuche können bis am 31. Mai 2026 eingereicht werden.
+<sup>2</sup> Die Gesuche können bis am 1. Dezember 2026 eingereicht werden.
 
 <sup>3</sup> Für ein Projekt mit mehreren beitragsberechtigten Massnahmen muss ein Sammelgesuch eingereicht werden.
 
@@ -152,9 +152,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 04.06.2024 | Erlass | Grunderlass | 04.06.2024 | 2024_044 |
+| 31.03.2026 | Art. 5 Abs. 2 | geändert | 01.07.2026 | 2026_033 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 04.06.2024 | 04.06.2024 | 2024_044 |
+| Art. 5 Abs. 2 | geändert | 31.03.2026 | 01.07.2026 | 2026_033 |
