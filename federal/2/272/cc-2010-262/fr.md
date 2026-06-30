@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Code de procédure civile du 19 décembre 2008 (CPC)"
 short: "CPC"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-262-20250101-fr-xml-13.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-262-20260701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Code de procédure civile
 
 (CPC)
 
-du 19 décembre 2008 (État le 1<sup>er</sup> janvier 2025)
+du 19 décembre 2008 (État le 1<sup>er</sup> juillet 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2278,22 +2278,22 @@ La procédure sommaire s’applique:
 
 - a. aux cas prévus par la loi;
 - b. aux cas clairs;
-- c. à la mise à ban;
+- c.[^171] à la mise à ban générale et à l’injonction;
 - d. aux mesures provisionnelles;
 - e. à la juridiction gracieuse.
 
 ###### Art. 249 Code civil
 
-La procédure sommaire s’applique dans les affaires suivantes:[^171]
+La procédure sommaire s’applique dans les affaires suivantes:[^172]
 
-- a.[^172]
+- a.[^173]
   droit des personnes:
-  - 1. fixation du délai de ratification des actes du mineur ou de la personne sous curatelle de portée générale (art. 19*a* CC[^173]),
+  - 1. fixation du délai de ratification des actes du mineur ou de la personne sous curatelle de portée générale (art. 19*a* CC[^174]),
   - 2. exercice du droit de réponse (art. 28*l* CC),
   - 3. déclaration d’absence (art. 35 à 38 CC),
   - 4. modification d’une inscription dans les registres de l’état civil (art. 42 CC);
-  - 5.[^174] mesures en cas de carences dans l’organisation d’une association (art. 69*c* CC);
-- b.[^175] …
+  - 5.[^175] mesures en cas de carences dans l’organisation d’une association (art. 69*c* CC);
+- b.[^176] …
 - c.
   droit des successions:
   - 1. consignation d’un testament oral (art. 507 CC),
@@ -2309,21 +2309,21 @@ La procédure sommaire s’applique dans les affaires suivantes:[^171]
   - 6. fixation à l’usufruitier d’un délai pour la fourniture des sûretés et retrait de la possession (art. 760 et 762 CC),
   - 7. ordre de liquidation des dettes grevant des biens sujets à usufruit (art. 766 CC),
   - 8. mesures en faveur du créancier gagiste (art. 808, al. 1 et 2, et 809 à 811 CC),
-  - 9.[^176] mesures relatives aux fonctions du fondé de pouvoir constitué à la création de la cédule hypothécaire (art. 850, al. 3, CC),
-  - 10.[^177] annulation de la cédule hypothécaire (art. 856 et 865 CC),
+  - 9.[^177] mesures relatives aux fonctions du fondé de pouvoir constitué à la création de la cédule hypothécaire (art. 850, al. 3, CC),
+  - 10.[^178] annulation de la cédule hypothécaire (art. 856 et 865 CC),
   - 11. annotation de restrictions au droit d’aliéner et inscriptions provisoires en cas de contestation (art. 960, al. 1, ch. 1, 961, al. 1, ch. 1, et 966, al. 2, CC).
 
 ###### Art. 250 Code des obligations
 
-La procédure sommaire s’applique dans les affaires suivantes:[^178]
+La procédure sommaire s’applique dans les affaires suivantes:[^179]
 
 - a.
   partie générale:
-  - 1. dépôt en justice d’une procuration éteinte (art. 36, al. 1, CO[^179]),
+  - 1. dépôt en justice d’une procuration éteinte (art. 36, al. 1, CO[^180]),
   - 2. fixation d’un délai convenable pour la fourniture de sûretés (art. 83, al. 2, CO),
   - 3. consignation et vente de la chose due en cas de demeure du créancier (art. 92, al. 2, et 93, al. 2, CO),
   - 4. autorisation de l’exécution par un tiers (art. 98 CO),
-  - 5. fixation d’un délai en cas d’inexécution d’un contrat (art. 107, al. 1[^180], CO),
+  - 5. fixation d’un délai en cas d’inexécution d’un contrat (art. 107, al. 1[^181], CO),
   - 6. consignation du montant d’une créance dont la propriété est contestée (art. 168, al. 1, CO);
 - b.
   partie spéciale:
@@ -2337,23 +2337,23 @@ La procédure sommaire s’applique dans les affaires suivantes:[^178]
   - 8. suspension de la poursuite contre la caution moyennant sûretés (art. 501, al. 2, CO),
   - 9. fourniture de sûretés par le débiteur et libération de la caution (art. 506 CO);
 - c.
-  droit des sociétés et registre du commerce:[^181]
+  droit des sociétés et registre du commerce:[^182]
   - 1. retrait provisoire du pouvoir de représenter la société (art. 565, al. 2, 603 et 767, al. 1, CO),
   - 2. désignation d’un représentant commun (art. 690, al. 1, 764, al. 2, 792, ch. 1, et 847, al. 4, CO),
   - 3. désignation, révocation et remplacement de liquidateurs (art. 583, al. 2, 619, 740, 741, 770, 826, al. 2, et 913 CO),
   - 4. vente en bloc et mode adopté pour l’aliénation d’immeubles (art. 585, al. 3, et 619 CO),
   - 5. désignation d’un expert aux fins de contrôler l’exactitude du compte de pertes et profits et du bilan de la société en commandite (art. 600, al. 3, CO),
-  - 6.[^182] mesures en cas de carences dans l’organisation d’une société ou d’une société coopérative (art. 731*b*, 819 et 908 CO),
-  - 7.[^183] obligation de renseigner les créanciers ainsi que les actionnaires, les associés d’une société à responsabilité limitée et les membres d’une société coopérative (art. 697*b*, 802, al. 4, 857, al. 3, et 958*e* CO),
-  - 8.[^184] examen spécial (art. 697*c*à 697*h*<sup>bis</sup> CO),
-  - 9.[^185] convocation de l’assemblée générale, inscription d’un objet à l’ordre du jour et inscription d’une proposition et d’une motivation succincte dans la convocation à l’assemblée générale (art. 699, al. 5, 699*b*, al. 4, 805, al. 5, ch. 2 et 3, et 881, al. 3, CO),
-  - 10.[^186] désignation d’un représentant de la société ou de la société coopérative en cas d’action en annulation d’une décision de l’assemblée générale intentée par son administration (art. 706*a*, al. 2, 808*c* et 891, al. 1, CO),
-  - 11.[^187] …
+  - 6.[^183] mesures en cas de carences dans l’organisation d’une société ou d’une société coopérative (art. 731*b*, 819 et 908 CO),
+  - 7.[^184] obligation de renseigner les créanciers ainsi que les actionnaires, les associés d’une société à responsabilité limitée et les membres d’une société coopérative (art. 697*b*, 802, al. 4, 857, al. 3, et 958*e* CO),
+  - 8.[^185] examen spécial (art. 697*c*à 697*h*<sup>bis</sup> CO),
+  - 9.[^186] convocation de l’assemblée générale, inscription d’un objet à l’ordre du jour et inscription d’une proposition et d’une motivation succincte dans la convocation à l’assemblée générale (art. 699, al. 5, 699*b*, al. 4, 805, al. 5, ch. 2 et 3, et 881, al. 3, CO),
+  - 10.[^187] désignation d’un représentant de la société ou de la société coopérative en cas d’action en annulation d’une décision de l’assemblée générale intentée par son administration (art. 706*a*, al. 2, 808*c* et 891, al. 1, CO),
+  - 11.[^188] …
   - 12. consignation du montant de créances en cas de liquidation (art. 744, 770, 826, al. 2, et 913 CO),
-  - 13.[^188] révocation de l’administration et de l’organe de révision de la société coopérative (art. 890, al. 2, CO),
-  - [tab] 14.[^189]réinscription au registre du commerce d’une entité juridique radiée (art. 935 CO),
-  - 15.[^190] prononcé de la dissolution de la société et de sa liquidation selon les dispositions applicables à la faillite (art. 731*b*, 819 et 908 CO),
-  - 16.[^191] radiation d’une entité juridique du registre du commerce (art. 934, al. 3, CO);
+  - 13.[^189] révocation de l’administration et de l’organe de révision de la société coopérative (art. 890, al. 2, CO),
+  - [tab] 14.[^190]réinscription au registre du commerce d’une entité juridique radiée (art. 935 CO),
+  - 15.[^191] prononcé de la dissolution de la société et de sa liquidation selon les dispositions applicables à la faillite (art. 731*b*, 819 et 908 CO),
+  - 16.[^192] radiation d’une entité juridique du registre du commerce (art. 934, al. 3, CO);
 - d.
   papiers-valeurs:
   - 1. annulation de papiers-valeurs (art. 981 CO),
@@ -2363,21 +2363,21 @@ La procédure sommaire s’applique dans les affaires suivantes:[^178]
 
 ###### Art. 251 Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite
 
-La procédure sommaire s’applique dans les affaires suivantes:[^192]
+La procédure sommaire s’applique dans les affaires suivantes:[^193]
 
 - a. décisions rendues en matière de mainlevée d’opposition, de faillite, de séquestre et de concordat;
-- b. admission de l’opposition tardive (art. 77, al. 3, LP[^193]) et de l’opposition dans la procédure pour effets de change (art. 181 LP);
+- b. admission de l’opposition tardive (art. 77, al. 3, LP[^194]) et de l’opposition dans la procédure pour effets de change (art. 181 LP);
 - c. annulation ou suspension de la poursuite (art. 85 LP);
 - d. décision relative au retour à meilleure fortune (art. 265*a*, al. 1 à 3, LP);
 - e. prononcé de séparation des biens (art. 68*b* LP).
 
-###### Art. 251a[^194] Loi fédérale du 18 décembre 1987 sur le droit international privé
+###### Art. 251a[^195] Loi fédérale du 18 décembre 1987 sur le droit international privé
 
 <sup>1</sup>
 
-La procédure sommaire s’applique dans les affaires suivantes:[^195]
+La procédure sommaire s’applique dans les affaires suivantes:[^196]
 
-- a. nomination et remplacement des arbitres (art. 179, al. 2 à 5, LDIP[^196]);
+- a. nomination et remplacement des arbitres (art. 179, al. 2 à 5, LDIP[^197]);
 - b. récusation et révocation des arbitres (art. 180*a*, al. 2, et art. 180*b*, al. 2, LDIP);
 - c. concours du juge pour la mise en œuvre de mesures provisionnelles (art. 183, al. 2, LDIP) et pour l’administration des preuves (art. 184, al. 2, LDIP);
 - d. autres cas de concours du juge dans le cadre de la procédure arbitrale (art. 185 LDIP);
@@ -2385,7 +2385,7 @@ La procédure sommaire s’applique dans les affaires suivantes:[^195]
 - f. dépôt de la sentence arbitrale et émission d’un certificat de force exécutoire (art. 193 LDIP);
 - g. reconnaissance et exécution de sentences arbitrales étrangères (art. 194 LDIP).
 
-<sup>2</sup> Le droit cantonal peut prévoir que, sur demande de l’ensemble des parties, l’anglais soit désigné comme langue procédurale lorsqu’il est utilisé dans la convention, la clause d’arbitrage ou dans le cadre de la procédure arbitrale.[^197]
+<sup>2</sup> Le droit cantonal peut prévoir que, sur demande de l’ensemble des parties, l’anglais soit désigné comme langue procédurale lorsqu’il est utilisé dans la convention, la clause d’arbitrage ou dans le cadre de la procédure arbitrale.[^198]
 
 ### Chapitre 2 Procédure et décision
 
@@ -2439,11 +2439,13 @@ Le tribunal admet l’application de la procédure sommaire lorsque les conditio
 
 <sup>3</sup> Le tribunal n’entre pas en matière sur la requête lorsque cette procédure ne peut pas être appliquée.
 
-### Chapitre 4 Mise à ban générale
+### Chapitre 4 Mise à ban générale et injonction[^199]
+
+#### Section 1 Mise à ban générale[^200]
 
 ###### Art. 258 Principe
 
-<sup>1</sup> Le titulaire d’un droit réel sur un immeuble peut exiger du tribunal qu’il interdise tout trouble de la possession et qu’une infraction soit, sur plainte, punie d’une amende de 2000 francs au plus.[^198] L’interdiction peut être temporaire ou de durée indéterminée.
+<sup>1</sup> Le titulaire d’un droit réel sur un immeuble peut exiger du tribunal qu’il interdise tout trouble de la possession et qu’une infraction soit, sur plainte, punie d’une amende de 2000 francs au plus.[^201] L’interdiction peut être temporaire ou de durée indéterminée.
 
 <sup>2</sup> Le requérant doit apporter la preuve par titres de son droit réel et rendre vraisemblable l’existence ou l’imminence d’un trouble.
 
@@ -2456,6 +2458,24 @@ La mise à ban est publiée et placée de manière bien visible sur l’immeuble
 <sup>1</sup> La mise à ban peut être contestée par le dépôt d’une opposition au tribunal dans les 30 jours à compter du jour où l’avis est publié et placé sur l’immeuble. L’opposition ne doit pas être motivée.
 
 <sup>2</sup> L’opposition rend la mise à ban caduque envers la personne qui s’est opposée. Pour faire valider la mise à ban, le requérant doit intenter une action devant le tribunal.
+
+#### Section 2[^202] Injonction
+
+###### Art. 260a Principe
+
+<sup>1</sup> Lorsque la possession d’un immeuble est troublée ou usurpée illicitement, le possesseur peut exiger du tribunal qu’il ordonne, envers un cercle indéterminé de personnes, la cessation du trouble ou la restitution et les mesures qui s’imposent pour l’affichage de l’injonction sur l’immeuble et pour l’exécution par l’autorité compétente.
+
+<sup>2</sup> Le requérant doit apporter la preuve de sa possession et rendre vraisemblable le trouble ou l’usurpation illicite.
+
+<sup>3</sup> Le tribunal statue immédiatement, dans les cinq jours au plus tard.
+
+<sup>4</sup> Il peut, sur demande, ordonner l’exécution anticipée de l’injonction. Au besoin, il ordonne des mesures conservatoires ou la fourniture de sûretés.
+
+###### Art. 260b Avis et opposition
+
+<sup>1</sup> Pour l’avis et l’opposition, les art. 259 et 260 sont applicables par analogie. L’opposition doit toutefois être déposée dans un délai de dix jours et doit être motivée.
+
+<sup>2</sup> L’opposition ne doit pas être motivée lorsque l’exécution anticipée a été ordonnée. L’injonction continue de déployer ses effets à l’encontre de l’opposant. Le tribunal impartit à l’opposant un délai de dix jours pour agir.
 
 ### Chapitre 5 Mesures provisionnelles et mémoire préventif
 
@@ -2506,7 +2526,7 @@ Si l’action au fond n’est pas encore pendante, le tribunal impartit au requ�
 
 Le tribunal ne peut ordonner de mesures provisionnelles contre un média à caractère périodique qu’aux conditions suivantes:
 
-- a.[^199] l’atteinte est en cours ou imminente et elle cause ou peut causer un préjudice grave;
+- a.[^203] l’atteinte est en cours ou imminente et elle cause ou peut causer un préjudice grave;
 - b. l’atteinte n’est manifestement pas justifiée;
 - c. la mesure ne paraît pas disproportionnée.
 
@@ -2524,15 +2544,15 @@ Le tribunal qui a ordonné les mesures provisionnelles prend également les disp
 
 Sont réservées les dispositions:
 
-- a. de la LP[^200] concernant les mesures conservatoires lors de l’exécution de créances pécuniaires;
-- b. du CC[^201] concernant les mesures de sûreté en matière de successions;
-- c. de la loi fédérale du 25 juin 1954 sur les brevets d’invention[^202] en cas d’action en octroi de licence.
+- a. de la LP[^204] concernant les mesures conservatoires lors de l’exécution de créances pécuniaires;
+- b. du CC[^205] concernant les mesures de sûreté en matière de successions;
+- c. de la loi fédérale du 25 juin 1954 sur les brevets d’invention[^206] en cas d’action en octroi de licence.
 
 #### Section 2 Mémoire préventif
 
 ###### Art. 270
 
-<sup>1</sup> Quiconque a une raison de croire qu’une mesure superprovisionnelle, un séquestre au sens des art. 271 à 281 de la LP[^203] ou toute autre mesure sera requise contre lui sans audition préalable peut se prononcer par anticipation en déposant un mémoire préventif.[^204]
+<sup>1</sup> Quiconque a une raison de croire qu’une mesure superprovisionnelle, un séquestre au sens des art. 271 à 281 de la LP[^207] ou toute autre mesure sera requise contre lui sans audition préalable peut se prononcer par anticipation en déposant un mémoire préventif.[^208]
 
 <sup>2</sup> Le mémoire préventif est communiqué à l’autre partie uniquement si celle-ci introduit une procédure.
 
@@ -2546,7 +2566,7 @@ Sont réservées les dispositions:
 
 Sous réserve des art. 272 et 273, la procédure sommaire s’applique aux mesures protectrices de l’union conjugale, notamment:
 
-- a. aux mesures prévues aux art. 172 à 179 CC[^205];
+- a. aux mesures prévues aux art. 172 à 179 CC[^209];
 - b. à l’extension de la faculté d’un époux de représenter l’union conjugale (art. 166, al. 2, ch. 1, CC);
 - c. à l’octroi à un époux du pouvoir de disposer du logement familial (art. 169, al. 2, CC);
 - d. à l’injonction adressée à l’un des conjoints de renseigner l’autre sur ses revenus, ses biens et ses dettes (art. 170, al. 2, CC);
@@ -2606,34 +2626,34 @@ Les parties comparaissent en personne aux audiences, à moins que le tribunal ne
 
 <sup>2</sup> La convention n’est valable qu’une fois ratifiée par le tribunal. Elle doit figurer dans le dispositif de la décision.
 
-###### Art. 280 Convention de partage de la prévoyance professionnelle[^206]
+###### Art. 280 Convention de partage de la prévoyance professionnelle[^210]
 
 <sup>1</sup>
 
-Le tribunal ratifie la convention de partage des prétentions de prévoyance professionnelle aux conditions suivantes:[^207]
+Le tribunal ratifie la convention de partage des prétentions de prévoyance professionnelle aux conditions suivantes:[^211]
 
 - a. les époux se sont entendus sur le partage et les modalités de son exécution;
-- b.[^208] les époux produisent une attestation des institutions de prévoyance professionnelle concernées qui confirme que l’accord est réalisable et précise le montant des avoirs ou des rentes à partager;
+- b.[^212] les époux produisent une attestation des institutions de prévoyance professionnelle concernées qui confirme que l’accord est réalisable et précise le montant des avoirs ou des rentes à partager;
 - c. le tribunal est convaincu que la convention est conforme à la loi.
 
 <sup>2</sup> Le tribunal communique aux institutions de prévoyance professionnelle les dispositions de la décision entrée en force qui les concernent, y compris les indications nécessaires au transfert du montant prévu. La décision est contraignante pour les institutions de prévoyance.
 
-<sup>3</sup> Si la convention précise que les époux s’écartent du partage par moitié ou renoncent au partage de la prévoyance professionnelle, le tribunal vérifie d’office qu’une prévoyance vieillesse et invalidité adéquate reste assurée.[^209]
+<sup>3</sup> Si la convention précise que les époux s’écartent du partage par moitié ou renoncent au partage de la prévoyance professionnelle, le tribunal vérifie d’office qu’une prévoyance vieillesse et invalidité adéquate reste assurée.[^213]
 
-###### Art. 281 Désaccord sur le partage de la prévoyance professionnelle[^210]
+###### Art. 281 Désaccord sur le partage de la prévoyance professionnelle[^214]
 
-<sup>1</sup> En l’absence de convention et si le montant des avoirs et des rentes déterminants est fixé, le tribunal statue sur le partage conformément aux dispositions du CC[^211] et de la loi fédérale du 17 décembre 1993 sur le libre passage (LFLP)[^212] (art. 122 à 124*e* CC, en relation avec les art. 22 à 22*f*, LFLP), établit le montant à transférer et demande aux institutions de prévoyance professionnelle concernées, en leur fixant un délai à cet effet, une attestation du caractère réalisable du régime envisagé.[^213]
+<sup>1</sup> En l’absence de convention et si le montant des avoirs et des rentes déterminants est fixé, le tribunal statue sur le partage conformément aux dispositions du CC[^215] et de la loi fédérale du 17 décembre 1993 sur le libre passage (LFLP)[^216] (art. 122 à 124*e* CC, en relation avec les art. 22 à 22*f*, LFLP), établit le montant à transférer et demande aux institutions de prévoyance professionnelle concernées, en leur fixant un délai à cet effet, une attestation du caractère réalisable du régime envisagé.[^217]
 
 <sup>2</sup> L’art. 280, al. 2 est applicable par analogie.
 
 <sup>3</sup>
 
-Dans les autres cas d’absence de convention, le tribunal, à l’entrée en force de la décision sur le partage, défère d’office l’affaire au tribunal compétent en vertu de la LFLP et lui communique en particulier:[^214]
+Dans les autres cas d’absence de convention, le tribunal, à l’entrée en force de la décision sur le partage, défère d’office l’affaire au tribunal compétent en vertu de la LFLP et lui communique en particulier:[^218]
 
 - a. la décision relative au partage;
 - b. la date du mariage et celle du divorce;
-- c.[^215] le nom des institutions de prévoyance professionnelle auprès desquelles les conjoints ont vraisemblablement des avoirs et le montant de ces avoirs;
-- d.[^216] le nom des institutions de prévoyance professionnelle qui versent des rentes aux époux, le montant de ces rentes et les parts de rente allouées.
+- c.[^219] le nom des institutions de prévoyance professionnelle auprès desquelles les conjoints ont vraisemblablement des avoirs et le montant de ces avoirs;
+- d.[^220] le nom des institutions de prévoyance professionnelle qui versent des rentes aux époux, le montant de ces rentes et les parts de rente allouées.
 
 ###### Art. 282 Contributions d’entretien
 
@@ -2646,7 +2666,7 @@ La convention ou la décision qui fixent des contributions d’entretien doivent
 - c. le montant nécessaire pour assurer l’entretien convenable du crédirentier dans le cas où une augmentation ultérieure de la rente a été réservée;
 - d. si et dans quelle mesure la rente doit être adaptée aux variations du coût de la vie.
 
-<sup>2</sup> Lorsque la contribution d’entretien allouée au conjoint est contestée, l’instance de recours peut également réexaminer les contributions d’entretien allouées aux enfants, même si elles ne sont pas contestées.[^217]
+<sup>2</sup> Lorsque la contribution d’entretien allouée au conjoint est contestée, l’instance de recours peut également réexaminer les contributions d’entretien allouées aux enfants, même si elles ne sont pas contestées.[^221]
 
 ###### Art. 283 Décision unique
 
@@ -2654,11 +2674,11 @@ La convention ou la décision qui fixent des contributions d’entretien doivent
 
 <sup>2</sup> Pour de justes motifs, les époux peuvent être renvoyés à faire trancher la liquidation de leur régime matrimonial dans une procédure séparée.
 
-<sup>3</sup> Le partage de prétentions de prévoyance professionnelle peut être renvoyé dans son ensemble à une procédure séparée si des prétentions de prévoyance à l’étranger sont concernées et qu’une décision relative au partage de celles-ci peut être obtenue dans l’État en question. Le tribunal peut suspendre la procédure séparée jusqu’à ce que la décision étrangère ait été rendue; il peut déjà statuer sur le partage.[^218]
+<sup>3</sup> Le partage de prétentions de prévoyance professionnelle peut être renvoyé dans son ensemble à une procédure séparée si des prétentions de prévoyance à l’étranger sont concernées et qu’une décision relative au partage de celles-ci peut être obtenue dans l’État en question. Le tribunal peut suspendre la procédure séparée jusqu’à ce que la décision étrangère ait été rendue; il peut déjà statuer sur le partage.[^222]
 
 ###### Art. 284 Modification des effets du divorce ayant force de chose jugée
 
-<sup>1</sup> La modification de la décision est régie par les art. 124*e*, al. 2, 129 et 134 CC[^219] s’agissant des conditions et de la compétence à raison de la matière.[^220]
+<sup>1</sup> La modification de la décision est régie par les art. 124*e*, al. 2, 129 et 134 CC[^223] s’agissant des conditions et de la compétence à raison de la matière.[^224]
 
 <sup>2</sup> Les modifications qui ne sont pas contestées peuvent faire l’objet d’une convention écrite des parties; les dispositions du code civil concernant le sort des enfants sont réservées (art. 134, al. 3, CC).
 
@@ -2685,17 +2705,17 @@ La requête commune des époux contient:
 
 <sup>3</sup> Au surplus, l’art. 285 est applicable par analogie.
 
-###### Art. 287[^221] Audition des parties
+###### Art. 287[^225] Audition des parties
 
-Si la requête est complète, le tribunal convoque les parties à une audition. Celle-ci est régie par le CC[^222].
+Si la requête est complète, le tribunal convoque les parties à une audition. Celle-ci est régie par le CC[^226].
 
 ###### Art. 288 Suite de la procédure et décision
 
 <sup>1</sup> Si les conditions du divorce sur requête commune sont remplies, le tribunal prononce le divorce et ratifie la convention.
 
-<sup>2</sup> Si les effets du divorce sont contestés, la suite de la procédure les concernant est contradictoire.[^223] La procédure simplifiée s’applique.[^224] Les rôles de demandeur et de défendeur dans la procédure peuvent être attribués aux parties par le tribunal.
+<sup>2</sup> Si les effets du divorce sont contestés, la suite de la procédure les concernant est contradictoire.[^227] La procédure simplifiée s’applique.[^228] Les rôles de demandeur et de défendeur dans la procédure peuvent être attribués aux parties par le tribunal.
 
-<sup>3</sup> Si les conditions du divorce sur requête commune ne sont pas remplies, le tribunal rejette la requête commune de divorce et impartit à chaque époux un délai pour introduire une action en divorce.[^225] La litispendance et, le cas échéant, les mesures provisionnelles sont maintenues pendant ce délai.
+<sup>3</sup> Si les conditions du divorce sur requête commune ne sont pas remplies, le tribunal rejette la requête commune de divorce et impartit à chaque époux un délai pour introduire une action en divorce.[^229] La litispendance et, le cas échéant, les mesures provisionnelles sont maintenues pendant ce délai.
 
 ###### Art. 289 Appel
 
@@ -2708,7 +2728,7 @@ La décision de divorce ne peut faire l’objet que d’un appel pour vice du co
 La demande unilatérale de divorce peut être déposée sans motivation écrite. Elle contient:
 
 - a. les noms et adresses des époux et, le cas échéant, la désignation de leur représentant;
-- b. la conclusion consistant à demander la dissolution du mariage et l’énoncé du motif de divorce (art. 114 ou 115 CC[^226]);
+- b. la conclusion consistant à demander la dissolution du mariage et l’énoncé du motif de divorce (art. 114 ou 115 CC[^230]);
 - c. les conclusions relatives aux effets patrimoniaux du divorce;
 - d. les conclusions relatives aux enfants;
 - e. les pièces nécessaires;
@@ -2720,7 +2740,7 @@ La demande unilatérale de divorce peut être déposée sans motivation écrite.
 
 <sup>2</sup> Si le motif de divorce est avéré, le tribunal tente de trouver un accord entre les époux sur les effets du divorce.
 
-<sup>3</sup> Si le motif de divorce n’est pas avéré ou qu’aucun accord n’est trouvé, le tribunal donne l’occasion au demandeur de motiver la demande ou de compléter la motivation. La suite de la procédure est contradictoire. La procédure simplifiée s’applique.[^227]
+<sup>3</sup> Si le motif de divorce n’est pas avéré ou qu’aucun accord n’est trouvé, le tribunal donne l’occasion au demandeur de motiver la demande ou de compléter la motivation. La suite de la procédure est contradictoire. La procédure simplifiée s’applique.[^231]
 
 ###### Art. 292 Transformation en divorce sur requête commune
 
@@ -2749,13 +2769,13 @@ Le demandeur peut conclure à la séparation de corps en lieu et place du divorc
 
 ### Chapitre 1 Dispositions générales
 
-###### Art. 295[^228] Principe
+###### Art. 295[^232] Principe
 
 La procédure simplifiée s’applique aux demandes de contribution d’entretien des enfants mineurs et majeurs et aux autres procédures indépendantes concernant les enfants.
 
 ###### Art. 296 Maxime inquisitoire et maxime d’office
 
-<sup>1</sup> Le tribunal examine les faits d’office.[^229]
+<sup>1</sup> Le tribunal examine les faits d’office.[^233]
 
 <sup>2</sup> Les parties et les tiers doivent se prêter aux examens nécessaires à l’établissement de la filiation et y collaborer, dans la mesure où leur santé n’est pas mise en danger. Les dispositions concernant le droit des parties et des tiers de ne pas collaborer ne sont pas applicables.
 
@@ -2771,7 +2791,7 @@ La procédure simplifiée s’applique aux demandes de contribution d’entretie
 
 <sup>1</sup> Les enfants sont entendus personnellement et de manière appropriée par le tribunal ou un tiers nommé à cet effet, pour autant que leur âge ou d’autres justes motifs ne s’y opposent pas.
 
-<sup>1bis</sup> Le recours à des moyens électroniques de transmission du son et de l’image est interdit.[^230]
+<sup>1bis</sup> Le recours à des moyens électroniques de transmission du son et de l’image est interdit.[^234]
 
 <sup>2</sup> Lors de l’audition, seules les informations nécessaires à la décision sont consignées au procès-verbal. Elles sont communiquées aux parents et au curateur.
 
@@ -2785,24 +2805,24 @@ La procédure simplifiée s’applique aux demandes de contribution d’entretie
 
 Le tribunal examine s’il doit instituer une curatelle, en particulier dans les cas suivants:
 
-- a.[^231]
+- a.[^235]
   les parents déposent des conclusions différentes relatives:
   - 1. à l’attribution de l’autorité parentale,
   - 2. à l’attribution de la garde,
   - 3. à des questions importantes concernant les relations personnelles,
   - 4. à la participation à la prise en charge,
   - 5. à la contribution d’entretien;
-- b.[^232] l’autorité de protection de l’enfant ou le père ou la mère le requièrent;
+- b.[^236] l’autorité de protection de l’enfant ou le père ou la mère le requièrent;
 - c.
   le tribunal, sur la base de l’audition des parents ou de l’enfant ou pour d’autres raisons:
-  - 1.[^233] doute sérieusement du bien-fondé des conclusions communes des parents concernant les points énoncés à la let. a,
+  - 1.[^237] doute sérieusement du bien-fondé des conclusions communes des parents concernant les points énoncés à la let. a,
   - 2. envisage d’ordonner une mesure de protection de l’enfant.
 
 <sup>3</sup> Sur demande de l’enfant capable de discernement, le tribunal désigne un représentant. L’enfant peut former un recours contre le rejet de sa demande.
 
-###### Art. 300[^234] Compétences du représentant
+###### Art. 300[^238] Compétences du représentant
 
-Le représentant de l’enfant peut déposer des conclusions et interjeter appel ou recours lorsqu’il s’agit:[^235]
+Le représentant de l’enfant peut déposer des conclusions et interjeter appel ou recours lorsqu’il s’agit:[^239]
 
 - a. de décisions relatives à l’attribution de l’autorité parentale;
 - b. de décisions relatives à l’attribution de la garde;
@@ -2817,7 +2837,7 @@ La décision est communiquée:
 
 - a. aux père et mère;
 - b. à l’enfant, s’il est âgé de quatorze ans au moins;
-- c.[^236]
+- c.[^240]
   le cas échéant, au curateur si la décision concerne:
   - 1. l’attribution de l’autorité parentale,
   - 2. l’attribution de la garde,
@@ -2826,7 +2846,7 @@ La décision est communiquée:
   - 5. la contribution d’entretien,
   - 6. des mesures de protection de l’enfant.
 
-###### Art. 301a[^237] Contributions d’entretien
+###### Art. 301a[^241] Contributions d’entretien
 
 La convention d’entretien ou la décision qui fixe les contributions d’entretien indique:
 
@@ -2835,21 +2855,21 @@ La convention d’entretien ou la décision qui fixe les contributions d’entre
 - c. le montant nécessaire pour assurer l’entretien convenable de chaque enfant;
 - d. si et dans quelle mesure les contributions d’entretien doivent être adaptées aux variations du coût de la vie.
 
-### Chapitre 2 Procédure sommaire: champ d’application[^238]
+### Chapitre 2 Procédure sommaire: champ d’application[^242]
 
-###### Art. 302 …[^239]
+###### Art. 302 …[^243]
 
 <sup>1</sup>
 
 La procédure sommaire s’applique en particulier:
 
-- a. aux décisions prises en application de la convention de La Haye du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^240] et de la convention européenne du 20 mai 1980 sur la reconnaissance et l’exécution des décisions en matière de garde des enfants et le rétablissement de la garde des enfants[^241];
-- b. au versement à l’enfant d’une contribution extraordinaire nécessaire pour couvrir des besoins extraordinaires et imprévus (art. 286, al. 3, CC[^242]);
+- a. aux décisions prises en application de la convention de La Haye du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^244] et de la convention européenne du 20 mai 1980 sur la reconnaissance et l’exécution des décisions en matière de garde des enfants et le rétablissement de la garde des enfants[^245];
+- b. au versement à l’enfant d’une contribution extraordinaire nécessaire pour couvrir des besoins extraordinaires et imprévus (art. 286, al. 3, CC[^246]);
 - c. à l’avis aux débiteurs et à la fourniture de sûretés en garantie de l’entretien de l’enfant, hors procès relatif à l’obligation alimentaire des père et mère (art. 291 et 292 CC).
 
-<sup>2</sup> Les dispositions de la loi fédérale du 21 décembre 2007 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes[^243] sont réservées.
+<sup>2</sup> Les dispositions de la loi fédérale du 21 décembre 2007 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes[^247] sont réservées.
 
-### Chapitre 3 Demande d’aliments et action en paternité[^244]
+### Chapitre 3 Demande d’aliments et action en paternité[^248]
 
 ###### Art. 303 Mesures provisionnelles
 
@@ -2866,7 +2886,7 @@ Lorsque la demande d’aliments est introduite avec l’action en paternité, le
 
 <sup>1</sup> Le tribunal compétent pour statuer sur l’action en paternité se prononce également sur la consignation, le paiement provisoire des contributions d’entretien, le versement des montants consignés et le remboursement des paiements provisoires.
 
-<sup>2</sup> Le tribunal compétent pour statuer sur la demande d’aliments se prononce également sur l’autorité parentale et sur les autres points concernant le sort des enfants. Lorsque le lien de filiation est établi, les parents ont qualité de parties. Les rôles de demandeur et de défendeur dans la procédure peuvent être attribués par le tribunal.[^245]
+<sup>2</sup> Le tribunal compétent pour statuer sur la demande d’aliments se prononce également sur l’autorité parentale et sur les autres points concernant le sort des enfants. Lorsque le lien de filiation est établi, les parents ont qualité de parties. Les rôles de demandeur et de défendeur dans la procédure peuvent être attribués par le tribunal.[^249]
 
 ## Titre 8 Procédure en matière de partenariat enregistré
 
@@ -2874,9 +2894,9 @@ Lorsque la demande d’aliments est introduite avec l’action en paternité, le
 
 ###### Art. 305 Champ d’application
 
-La procédure sommaire s’applique:[^246]
+La procédure sommaire s’applique:[^250]
 
-- a. à la fixation des contributions pécuniaires dues pour l’entretien de la communauté et l’injonction aux débiteurs (art. 13, al. 2 et 3, de la loi du 18 juin 2004 sur le partenariat, LPart[^247]);
+- a. à la fixation des contributions pécuniaires dues pour l’entretien de la communauté et l’injonction aux débiteurs (art. 13, al. 2 et 3, de la loi du 18 juin 2004 sur le partenariat, LPart[^251]);
 - b. à l’octroi à un des partenaires du pouvoir de disposer du logement commun (art. 14, al. 2, LPart);
 - c. à l’extension ou au retrait du pouvoir d’un des partenaires de représenter la communauté (art. 15, al. 2, let. a, et 4, LPart);
 - d. à l’injonction adressée à l’un des partenaires de fournir à l’autre des renseignements sur ses revenus, ses biens et ses dettes (art. 16, al. 2, LPart);
@@ -2895,13 +2915,13 @@ Les art. 272 et 273 s’appliquent par analogie à la procédure.
 
 Les dispositions relatives à la procédure de divorce s’appliquent par analogie à la dissolution et à l’annulation du partenariat enregistré.
 
-### Chapitre 3[^248] Procédure applicable aux enfants dans les affaires relatives à un partenariat enregistré
+### Chapitre 3[^252] Procédure applicable aux enfants dans les affaires relatives à un partenariat enregistré
 
 ###### Art. 307a
 
 Lorsqu’une personne a adopté l’enfant mineur de son partenaire enregistré, les art. 295 à 302 sont applicables par analogie.
 
-## Titre 9 Voies de droit[^249]
+## Titre 9 Voies de droit[^253]
 
 ### Chapitre 1 Appel
 
@@ -2920,18 +2940,18 @@ L’appel est recevable contre:
 
 ###### Art. 309 Exceptions
 
-L’appel n’est pas recevable:[^250]
+L’appel n’est pas recevable:[^254]
 
 - a. contre les décisions du tribunal de l’exécution;
 - b.
-  dans les affaires suivantes relevant de la LP[^251]:
+  dans les affaires suivantes relevant de la LP[^255]:
   - 1. la révocation de la suspension (art. 57*d* LP),
   - 2. la recevabilité d’une opposition tardive (art. 77 LP),
   - 3. la mainlevée (art. 80 à 84 LP),
   - 4. l’annulation ou la suspension de la poursuite (art. 85 LP),
   - 5. la recevabilité de l’opposition dans la poursuite pour effet de change (art. 185 LP),
-  - 6.[^252] le séquestre (art. 272 et 278 LP),
-  - 7.[^253] les décisions pour lesquelles le tribunal de la faillite ou du concordat est compétent selon la LP.
+  - 6.[^256] le séquestre (art. 272 et 278 LP),
+  - 7.[^257] les décisions pour lesquelles le tribunal de la faillite ou du concordat est compétent selon la LP.
 
 ###### Art. 310 Motifs
 
@@ -2942,7 +2962,7 @@ L’appel peut être formé pour:
 
 #### Section 2 Appel, réponse et appel joint
 
-###### Art. 311 Introduction de l’appel[^254]
+###### Art. 311 Introduction de l’appel[^258]
 
 <sup>1</sup> L’appel, écrit et motivé, est introduit auprès de l’instance d’appel dans les 30 jours à compter de la notification de la décision motivée ou de la notification postérieure de la motivation (art. 239).
 
@@ -2963,14 +2983,14 @@ L’appel peut être formé pour:
 L’appel joint devient caduc dans les cas suivants:
 
 - a. l’instance de recours déclare l’appel principal irrecevable;
-- b.[^255] …
+- b.[^259] …
 - c. l’appel principal est retiré avant le début des délibérations.
 
 ###### Art. 314 Procédure sommaire
 
-<sup>1</sup> Si la décision a été rendue en procédure sommaire, le délai pour l’introduction de l’appel et le dépôt de la réponse est de dix jours. L’appel joint est irrecevable.[^256]
+<sup>1</sup> Si la décision a été rendue en procédure sommaire, le délai pour l’introduction de l’appel et le dépôt de la réponse est de dix jours. L’appel joint est irrecevable.[^260]
 
-<sup>2</sup> Lors de litiges relevant du droit de la famille visés aux art. 271, 276, 302 et 305, le délai pour l’introduction de l’appel et le dépôt de la réponse est de 30 jours dans un cas comme dans l’autre. L’appel joint est recevable.[^257]
+<sup>2</sup> Lors de litiges relevant du droit de la famille visés aux art. 271, 276, 302 et 305, le délai pour l’introduction de l’appel et le dépôt de la réponse est de 30 jours dans un cas comme dans l’autre. L’appel joint est recevable.[^261]
 
 #### Section 3 Effets de l’appel et procédure
 
@@ -2985,18 +3005,18 @@ L’appel n’a pas d’effet suspensif lorsqu’il a pour objet des décisions 
 - a. le droit de réponse;
 - b. des mesures provisionnelles;
 - c. l’avis aux débiteurs;
-- d. la fourniture de sûretés en garantie de la contribution d’entretien.[^258]
+- d. la fourniture de sûretés en garantie de la contribution d’entretien.[^262]
 
-<sup>3</sup> L’appel a toujours un effet suspensif lorsqu’il porte sur une décision formatrice.[^259]
+<sup>3</sup> L’appel a toujours un effet suspensif lorsqu’il porte sur une décision formatrice.[^263]
 
 <sup>4</sup>
 
 Si la partie concernée risque de subir un préjudice difficilement réparable, l’instance d’appel peut, sur demande:
 
 - a. autoriser l’exécution anticipée et ordonner au besoin des mesures conservatoires ou la fourniture de sûretés, ou
-- b. exceptionnellement suspendre le caractère exécutoire dans les cas prévus à l’al. 2.[^260]
+- b. exceptionnellement suspendre le caractère exécutoire dans les cas prévus à l’al. 2.[^264]
 
-<sup>5</sup> L’instance d’appel peut décider avant le dépôt de l’appel. Sa décision devient caduque si la motivation de la décision de première instance n’est pas demandée ou si aucun appel n’a été introduit à l’échéance du délai.[^261]
+<sup>5</sup> L’instance d’appel peut décider avant le dépôt de l’appel. Sa décision devient caduque si la motivation de la décision de première instance n’est pas demandée ou si aucun appel n’a été introduit à l’échéance du délai.[^265]
 
 ###### Art. 316 Procédure devant l’instance d’appel
 
@@ -3015,7 +3035,7 @@ Les faits et moyens de preuve nouveaux ne sont pris en compte qu’aux condition
 - a. ils sont invoqués ou produits sans retard;
 - b. ils ne pouvaient être invoqués ou produits devant la première instance bien que la partie qui s’en prévaut ait fait preuve de la diligence requise.
 
-<sup>1bis</sup> Lorsqu’elle doit examiner les faits d’office, l’instance d’appel admet des faits et moyens de preuve nouveaux jusqu’aux délibérations.[^262]
+<sup>1bis</sup> Lorsqu’elle doit examiner les faits d’office, l’instance d’appel admet des faits et moyens de preuve nouveaux jusqu’aux délibérations.[^266]
 
 <sup>2</sup>
 
@@ -3037,7 +3057,7 @@ L’instance d’appel peut:
   - 1. un élément essentiel de la demande n’a pas été jugé,
   - 2. l’état de fait doit être complété sur des points essentiels.
 
-<sup>2</sup> La décision est communiquée aux parties et motivée selon l’art. 239 qui s’applique par analogie.[^263]
+<sup>2</sup> La décision est communiquée aux parties et motivée selon l’art. 239 qui s’applique par analogie.[^267]
 
 <sup>3</sup> Si l’instance d’appel statue à nouveau, elle se prononce sur les frais de la première instance.
 
@@ -3065,7 +3085,7 @@ Le recours est recevable pour:
 
 <sup>1</sup> Le recours, écrit et motivé, est introduit auprès de l’instance de recours dans les 30 jours à compter de la notification de la décision motivée ou de la notification postérieure de la motivation (art. 239).
 
-<sup>2</sup> Le délai est de dix jours pour les décisions prises en procédure sommaire, ainsi que les autres décisions et ordonnances d’instruction de première instance, à moins que la loi n’en dispose autrement.[^264]
+<sup>2</sup> Le délai est de dix jours pour les décisions prises en procédure sommaire, ainsi que les autres décisions et ordonnances d’instruction de première instance, à moins que la loi n’en dispose autrement.[^268]
 
 <sup>3</sup> La décision ou l’ordonnance attaquée doit être jointe au dossier, pour autant qu’elle soit en mains du recourant.
 
@@ -3089,7 +3109,7 @@ L’instance de recours peut inviter l’instance précédente à donner son avi
 
 <sup>1</sup> Le recours ne suspend pas la force de chose jugée et le caractère exécutoire de la décision attaquée.
 
-<sup>2</sup> L’instance de recours peut, sur demande, suspendre le caractère exécutoire si la partie concernée risque de subir un préjudice difficilement réparable. Elle peut décider avant le dépôt du recours. Elle ordonne au besoin des mesures conservatoires ou la fourniture de sûretés. Sa décision devient caduque si la motivation de la décision de première instance n’est pas demandée ou si aucun recours n’a été introduit à l’échéance du délai.[^265]
+<sup>2</sup> L’instance de recours peut, sur demande, suspendre le caractère exécutoire si la partie concernée risque de subir un préjudice difficilement réparable. Elle peut décider avant le dépôt du recours. Elle ordonne au besoin des mesures conservatoires ou la fourniture de sûretés. Sa décision devient caduque si la motivation de la décision de première instance n’est pas demandée ou si aucun recours n’a été introduit à l’échéance du délai.[^269]
 
 ###### Art. 326 Conclusions, allégations de faits et preuves nouvelles
 
@@ -3112,13 +3132,13 @@ Si elle admet le recours, elle:
 
 <sup>4</sup> Si l’instance de recours constate un retard injustifié, elle peut impartir à l’instance précédente un délai pour traiter la cause.
 
-<sup>5</sup> La décision est communiquée aux parties et motivée selon l’art. 239 qui s’applique par analogie.[^266]
+<sup>5</sup> La décision est communiquée aux parties et motivée selon l’art. 239 qui s’applique par analogie.[^270]
 
-###### Art. 327a[^267] Constatation de la force exécutoire selon la Convention de Lugano
+###### Art. 327a[^271] Constatation de la force exécutoire selon la Convention de Lugano
 
-<sup>1</sup> Lorsque le recours est dirigé contre une décision du tribunal de l’exécution au sens des art. 38 à 52 de la Convention du 30 octobre 2007 concernant la compétence judiciaire, la reconnaissance et l’exécution des décisions en matière civile et commerciale (Convention de Lugano)[^268], l’instance de recours examine avec un plein pouvoir de cognition les motifs de refus prévus par la Convention de Lugano.
+<sup>1</sup> Lorsque le recours est dirigé contre une décision du tribunal de l’exécution au sens des art. 38 à 52 de la Convention du 30 octobre 2007 concernant la compétence judiciaire, la reconnaissance et l’exécution des décisions en matière civile et commerciale (Convention de Lugano)[^272], l’instance de recours examine avec un plein pouvoir de cognition les motifs de refus prévus par la Convention de Lugano.
 
-<sup>2</sup> Le recours a un effet suspensif. Les mesures conservatoires, en particulier le séquestre visé à l’art. 271, al. 1, ch. 6, LP[^269], sont réservées.
+<sup>2</sup> Le recours a un effet suspensif. Les mesures conservatoires, en particulier le séquestre visé à l’art. 271, al. 1, ch. 6, LP[^273], sont réservées.
 
 <sup>3</sup> En cas de recours contre la déclaration constatant la force exécutoire, le délai est régi par l’art. 43, par. 5, de la Convention de Lugano.
 
@@ -3130,16 +3150,16 @@ Si elle admet le recours, elle:
 
 Une partie peut demander la révision de la décision entrée en force au tribunal qui a statué en dernière instance:
 
-- a.[^270] lorsqu’elle découvre après coup des faits pertinents ou des moyens de preuve concluants qu’elle n’avait pu invoquer dans la procédure précédente bien qu’elle ait agi avec la diligence requise, à l’exclusion des faits et moyens de preuve postérieurs à la décision;
+- a.[^274] lorsqu’elle découvre après coup des faits pertinents ou des moyens de preuve concluants qu’elle n’avait pu invoquer dans la procédure précédente bien qu’elle ait agi avec la diligence requise, à l’exclusion des faits et moyens de preuve postérieurs à la décision;
 - b. lorsqu’une procédure pénale établit que la décision a été influencée au préjudice du requérant par un crime ou un délit, même si aucune condamnation n’est intervenue; si l’action pénale n’est pas possible, la preuve peut être administrée d’une autre manière;
-- c.[^271] lorsqu’elle fait valoir que l’acquiescement, le désistement d’action ou la transaction judiciaire n’est pas valable en raison de vices formels ou matériels;
-- d.[^272] lorsqu’elle découvre un motif de récusation après la clôture de la procédure et qu’elle n’a pas d’autre voie de droit.
+- c.[^275] lorsqu’elle fait valoir que l’acquiescement, le désistement d’action ou la transaction judiciaire n’est pas valable en raison de vices formels ou matériels;
+- d.[^276] lorsqu’elle découvre un motif de récusation après la clôture de la procédure et qu’elle n’a pas d’autre voie de droit.
 
 <sup>2</sup>
 
-La révision pour violation de la convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales (CEDH)[^273] peut être demandée aux conditions suivantes:
+La révision pour violation de la convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales (CEDH)[^277] peut être demandée aux conditions suivantes:
 
-- a.[^274] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif (art. 44 CEDH), une violation de la CEDH ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH);
+- a.[^278] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif (art. 44 CEDH), une violation de la CEDH ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH);
 - b. une indemnité n’est pas de nature à remédier aux effets de la violation;
 - c. la révision est nécessaire pour remédier aux effets de la violation.
 
@@ -3191,9 +3211,9 @@ La décision sur la demande en révision peut faire l’objet d’un recours.
 
 <sup>1</sup> Les décisions sont exécutées selon les dispositions du présent chapitre.
 
-<sup>2</sup> Les décisions portant sur le versement d’une somme ou la fourniture de sûretés sont exécutées selon les dispositions de la LP[^275].
+<sup>2</sup> Les décisions portant sur le versement d’une somme ou la fourniture de sûretés sont exécutées selon les dispositions de la LP[^279].
 
-<sup>3</sup> La reconnaissance, la déclaration de force exécutoire et l’exécution des décisions étrangères sont régies par le présent chapitre, à moins qu’un traité international ou la LDIP[^276] n’en dispose autrement.
+<sup>3</sup> La reconnaissance, la déclaration de force exécutoire et l’exécution des décisions étrangères sont régies par le présent chapitre, à moins qu’un traité international ou la LDIP[^280] n’en dispose autrement.
 
 ###### Art. 336 Caractère exécutoire
 
@@ -3202,11 +3222,11 @@ La décision sur la demande en révision peut faire l’objet d’un recours.
 Une décision est exécutoire:
 
 - a. lorsqu’elle est entrée en force et que le tribunal n’a pas suspendu le caractère exécutoire (art. 315, al. 4, 325, al. 2 et 331, al. 2), ou
-- b. lorsqu’elle n’est pas encore entrée en force mais que le caractère exécutoire anticipé a été prononcé.[^277]
+- b. lorsqu’elle n’est pas encore entrée en force mais que le caractère exécutoire anticipé a été prononcé.[^281]
 
 <sup>2</sup> Le tribunal qui a rendu la décision à exécuter en atteste sur demande le caractère exécutoire.
 
-<sup>3</sup> Une décision communiquée sans motivation écrite (art. 239) est exécutoire aux conditions posées à l’al. 1.[^278]
+<sup>3</sup> Une décision communiquée sans motivation écrite (art. 239) est exécutoire aux conditions posées à l’al. 1.[^282]
 
 ###### Art. 337 Exécution directe
 
@@ -3232,7 +3252,7 @@ Un des tribunaux suivants est impérativement compétent pour ordonner les mesur
 
 <sup>2</sup> Le tribunal rend sa décision en procédure sommaire.
 
-###### Art. 340[^279] Mesures conservatoires
+###### Art. 340[^283] Mesures conservatoires
 
 Le tribunal de l’exécution peut ordonner des mesures conservatoires, si nécessaire sans entendre préalablement la partie adverse.
 
@@ -3254,13 +3274,13 @@ Les décisions prévoyant une prestation conditionnelle ou subordonnée à contr
 
 Lorsque la décision prescrit une obligation de faire, de s’abstenir ou de tolérer, le tribunal de l’exécution peut:
 
-- a. assortir la décision de la menace de la peine prévue à l’art. 292 CP[^280];
+- a. assortir la décision de la menace de la peine prévue à l’art. 292 CP[^284];
 - b. prévoir une amende d’ordre de 5000 francs au plus;
 - c. prévoir une amende d’ordre de 1000 francs au plus pour chaque jour d’inexécution;
 - d. prescrire une mesure de contrainte telle que l’enlèvement d’une chose mobilière ou l’expulsion d’un immeuble;
 - e. ordonner l’exécution de la décision par un tiers.
 
-<sup>1bis</sup> Lorsque la décision prévoit une interdiction au sens de l’art. 28*b* CC[^281], le tribunal chargé de statuer sur l’exécution peut ordonner, à la requête du demandeur, une surveillance électronique au sens de l’art. 28*c* CC.[^282]
+<sup>1bis</sup> Lorsque la décision prévoit une interdiction au sens de l’art. 28*b* CC[^285], le tribunal chargé de statuer sur l’exécution peut ordonner, à la requête du demandeur, une surveillance électronique au sens de l’art. 28*c* CC.[^286]
 
 <sup>2</sup> La partie succombante et les tiers sont tenus de fournir tous renseignements utiles et de tolérer les perquisitions nécessaires.
 
@@ -3305,15 +3325,15 @@ Les titres authentiques relatifs à des prestations de toute nature peuvent êtr
 
 Ne sont pas directement exécutoires les titres relatifs à des prestations:
 
-- a. relevant de la loi du 24 mars 1995 sur l’égalité[^283];
+- a. relevant de la loi du 24 mars 1995 sur l’égalité[^287];
 - b. découlant de contrats de bail à loyer ou à ferme d’habitations et de locaux commerciaux et de bail à ferme agricole;
-- c. relevant de la loi du 17 décembre 1993 sur la participation[^284];
-- d. découlant d’un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l’emploi et la location de services[^285];
+- c. relevant de la loi du 17 décembre 1993 sur la participation[^288];
+- d. découlant d’un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l’emploi et la location de services[^289];
 - e. découlant de contrats conclus avec des consommateurs (art. 32).
 
 ###### Art. 349 Titre portant sur une prestation en argent
 
-Le titre exécutoire portant sur une prestation en argent vaut titre de mainlevée définitive au sens des art. 80 et 81 LP[^286].
+Le titre exécutoire portant sur une prestation en argent vaut titre de mainlevée définitive au sens des art. 80 et 81 LP[^290].
 
 ###### Art. 350 Titre portant sur une autre prestation
 
@@ -3337,9 +3357,9 @@ Une décision judiciaire concernant la prestation due est réservée dans tous l
 
 ###### Art. 353 Champ d’application
 
-<sup>1</sup> Les dispositions de la présente partie s’appliquent aux procédures devant les tribunaux arbitraux ayant leur siège en Suisse, sauf si les dispositions du chapitre 12 de la LDIP[^287] sont applicables.
+<sup>1</sup> Les dispositions de la présente partie s’appliquent aux procédures devant les tribunaux arbitraux ayant leur siège en Suisse, sauf si les dispositions du chapitre 12 de la LDIP[^291] sont applicables.
 
-<sup>2</sup> Les parties peuvent, par une déclaration dans la convention d’arbitrage ou dans une convention ultérieure, exclure l’application de la présente partie et convenir que les dispositions du chapitre 12 de la LDIP sont applicables. La déclaration doit satisfaire aux conditions de forme de l’art. 358.[^288]
+<sup>2</sup> Les parties peuvent, par une déclaration dans la convention d’arbitrage ou dans une convention ultérieure, exclure l’application de la présente partie et convenir que les dispositions du chapitre 12 de la LDIP sont applicables. La déclaration doit satisfaire aux conditions de forme de l’art. 358.[^292]
 
 ###### Art. 354 Objet de la convention d’arbitrage
 
@@ -3372,9 +3392,9 @@ Le canton du siège du tribunal arbitral désigne un tribunal différent ou comp
 - b. prolonge la mission du tribunal arbitral;
 - c. assiste le tribunal arbitral dans l’accomplissement de tout acte de procédure.
 
-<sup>3</sup> L’autorité judiciaire compétente statue en procédure sommaire, sauf dans le cas prévu à l’al. 1, let. a.[^289] L’art. 251*a*, al. 2, est applicable.[^290]
+<sup>3</sup> L’autorité judiciaire compétente statue en procédure sommaire, sauf dans le cas prévu à l’al. 1, let. a.[^293] L’art. 251*a*, al. 2, est applicable.[^294]
 
-## Titre 2 Convention et clause d’arbitrage[^291]
+## Titre 2 Convention et clause d’arbitrage[^295]
 
 ###### Art. 357 Convention d’arbitrage
 
@@ -3386,7 +3406,7 @@ Le canton du siège du tribunal arbitral désigne un tribunal différent ou comp
 
 <sup>1</sup> La convention d’arbitrage est passée en la forme écrite ou par tout autre moyen permettant d’en établir la preuve par un texte.
 
-<sup>2</sup> Les dispositions de la présente partie s’appliquent par analogie aux clauses d’arbitrage prévues dans des actes juridiques unilatéraux ou des statuts.[^292]
+<sup>2</sup> Les dispositions de la présente partie s’appliquent par analogie aux clauses d’arbitrage prévues dans des actes juridiques unilatéraux ou des statuts.[^296]
 
 ###### Art. 359 Contestation de la compétence du tribunal arbitral
 
@@ -3428,7 +3448,7 @@ Lorsque la convention d’arbitrage ne prévoit pas d’autre organe de nominati
 
 ###### Art. 363 Obligation de déclarer
 
-<sup>1</sup> Toute personne à laquelle est proposé un mandat d’arbitre doit révéler sans retard l’existence des faits qui pourraient éveiller des doutes légitimes sur son indépendance ou son impartialité.[^293]
+<sup>1</sup> Toute personne à laquelle est proposé un mandat d’arbitre doit révéler sans retard l’existence des faits qui pourraient éveiller des doutes légitimes sur son indépendance ou son impartialité.[^297]
 
 <sup>2</sup> Cette obligation perdure jusqu’à la clôture de la procédure arbitrale.
 
@@ -3467,7 +3487,7 @@ Un arbitre peut être récusé dans les cas suivants:
 - b. en présence d’un motif de récusation prévu par le règlement d’arbitrage adopté par les parties;
 - c. en cas de doutes légitimes sur son indépendance ou son impartialité.
 
-<sup>2</sup> Une partie ne peut récuser un arbitre qu’elle a désigné ou contribué à désigner que pour un motif dont, bien qu’ayant fait preuve de la diligence requise, elle n’a eu connaissance qu’après la nomination.[^294] Le motif de la récusation est communiqué sans délai au tribunal arbitral et à la partie adverse.
+<sup>2</sup> Une partie ne peut récuser un arbitre qu’elle a désigné ou contribué à désigner que pour un motif dont, bien qu’ayant fait preuve de la diligence requise, elle n’a eu connaissance qu’après la nomination.[^298] Le motif de la récusation est communiqué sans délai au tribunal arbitral et à la partie adverse.
 
 ###### Art. 368 Récusation du tribunal arbitral
 
@@ -3481,9 +3501,9 @@ Un arbitre peut être récusé dans les cas suivants:
 
 <sup>1</sup> Les parties peuvent convenir librement de la procédure de récusation.
 
-<sup>2</sup> Si aucune procédure n’a été convenue et que la procédure arbitrale n’est pas encore terminée, la demande de récusation, écrite et motivée, doit être adressée à l’arbitre dont la récusation est demandée dans les 30 jours qui suivent celui où la partie requérante a pris connaissance du motif de récusation ou aurait pu en prendre connaissance si elle avait fait preuve de la diligence requise; la demande est communiquée aux autres arbitres dans le même délai.[^295]
+<sup>2</sup> Si aucune procédure n’a été convenue et que la procédure arbitrale n’est pas encore terminée, la demande de récusation, écrite et motivée, doit être adressée à l’arbitre dont la récusation est demandée dans les 30 jours qui suivent celui où la partie requérante a pris connaissance du motif de récusation ou aurait pu en prendre connaissance si elle avait fait preuve de la diligence requise; la demande est communiquée aux autres arbitres dans le même délai.[^299]
 
-<sup>3</sup> La partie requérante peut, dans les 30 jours suivant le dépôt de la demande, demander à l’organe désigné par les parties de statuer ou, à défaut d’un tel organe, à l’autorité judiciaire compétente en vertu de l’art. 356, al. 2.[^296]
+<sup>3</sup> La partie requérante peut, dans les 30 jours suivant le dépôt de la demande, demander à l’organe désigné par les parties de statuer ou, à défaut d’un tel organe, à l’autorité judiciaire compétente en vertu de l’art. 356, al. 2.[^300]
 
 <sup>4</sup> Sauf convention contraire des parties, le tribunal arbitral peut, pendant la procédure de récusation, continuer la procédure et rendre une sentence avec la participation de l’arbitre visé par la récusation.
 
@@ -3491,9 +3511,9 @@ Un arbitre peut être récusé dans les cas suivants:
 
 ###### Art. 370 Révocation
 
-<sup>1</sup> Tout arbitre peut être révoqué par accord entre les parties. L’accord est soumis à la forme requise pour la convention d’arbitrage.[^297]
+<sup>1</sup> Tout arbitre peut être révoqué par accord entre les parties. L’accord est soumis à la forme requise pour la convention d’arbitrage.[^301]
 
-<sup>2</sup> Sauf convention contraire des parties, lorsqu’un arbitre n’est pas en mesure de remplir sa mission en temps utile ou ne s’en acquitte pas avec la diligence requise, il peut être destitué, à la demande d’une partie, par l’organe désigné par les parties ou, à défaut, par l’autorité judiciaire compétente en vertu de l’art. 356, al. 2.[^298]
+<sup>2</sup> Sauf convention contraire des parties, lorsqu’un arbitre n’est pas en mesure de remplir sa mission en temps utile ou ne s’en acquitte pas avec la diligence requise, il peut être destitué, à la demande d’une partie, par l’organe désigné par les parties ou, à défaut, par l’autorité judiciaire compétente en vertu de l’art. 356, al. 2.[^302]
 
 <sup>3</sup> L’art. 369, al. 5, s’applique au recours contre la décision de révocation.
 
@@ -3518,7 +3538,7 @@ L’instance arbitrale est pendante:
 - a. dès qu’une partie saisit le tribunal arbitral désigné dans la convention d’arbitrage;
 - b. si la convention d’arbitrage ne désigne aucun tribunal arbitral, dès qu’une partie engage la procédure de constitution du tribunal arbitral ou la procédure de conciliation préalable convenue entre les parties.
 
-<sup>2</sup> …[^299]
+<sup>2</sup> …[^303]
 
 ###### Art. 373 Règles générales de procédure
 
@@ -3538,13 +3558,13 @@ Les parties peuvent:
 
 <sup>5</sup> Chaque partie peut se faire représenter.
 
-<sup>6</sup> Toute violation des règles de procédure doit être invoquée immédiatement après avoir été constatée ou au moment où elle aurait pu être constatée en faisant preuve de la diligence requise; à défaut, elle ne peut l’être par la suite.[^300]
+<sup>6</sup> Toute violation des règles de procédure doit être invoquée immédiatement après avoir été constatée ou au moment où elle aurait pu être constatée en faisant preuve de la diligence requise; à défaut, elle ne peut l’être par la suite.[^304]
 
 ###### Art. 374 Mesures provisionnelles, sûretés et dommages-intérêts
 
 <sup>1</sup> L’autorité judiciaire ou, sauf convention contraire des parties, le tribunal arbitral peut, à la demande d’une partie, ordonner des mesures provisionnelles, notamment aux fins de conserver des moyens de preuve.
 
-<sup>2</sup> Si la partie concernée ne se soumet pas à une mesure ordonnée par le tribunal arbitral, celui-ci ou une partie peut demander à l’autorité judiciaire de rendre les ordonnances nécessaires.[^301]
+<sup>2</sup> Si la partie concernée ne se soumet pas à une mesure ordonnée par le tribunal arbitral, celui-ci ou une partie peut demander à l’autorité judiciaire de rendre les ordonnances nécessaires.[^305]
 
 <sup>3</sup> Le tribunal arbitral ou l’autorité judiciaire peuvent astreindre le requérant à fournir des sûretés si les mesures provisionnelles risquent de causer un dommage à la partie adverse.
 
@@ -3664,7 +3684,7 @@ Toute partie peut demander au tribunal arbitral:
 
 <sup>2</sup> La demande est adressée au tribunal arbitral dans les 30 jours qui suivent la découverte de l’erreur, des passages à interpréter ou des compléments à apporter mais au plus tard dans l’année qui suit la notification de la sentence.
 
-<sup>3</sup> La demande ne suspend pas les délais de recours. Un nouveau délai de recours commence à courir pour le passage de la sentence qui a été rectifié ou interprété et pour la sentence additionnelle.[^302]
+<sup>3</sup> La demande ne suspend pas les délais de recours. Un nouveau délai de recours commence à courir pour le passage de la sentence qui a été rectifié ou interprété et pour la sentence additionnelle.[^306]
 
 ## Titre 7 Recours contre la sentence
 
@@ -3674,7 +3694,7 @@ Toute partie peut demander au tribunal arbitral:
 
 <sup>1</sup> La sentence arbitrale peut faire l’objet d’un recours devant le Tribunal fédéral.
 
-<sup>2</sup> La procédure est régie par la loi du 17 juin 2005 sur le Tribunal fédéral[^303] sauf disposition contraire du présent chapitre.
+<sup>2</sup> La procédure est régie par la loi du 17 juin 2005 sur le Tribunal fédéral[^307] sauf disposition contraire du présent chapitre.
 
 ###### Art. 390 Recours au tribunal cantonal
 
@@ -3695,7 +3715,7 @@ Le recours est recevable pour:
 
 ###### Art. 393 Motifs de recours
 
-Les motifs suivant sont recevables:
+Les motifs suivants sont recevables:
 
 - a. l’arbitre unique a été irrégulièrement désigné ou le tribunal arbitral irrégulièrement composé;
 - b. le tribunal arbitral s’est déclaré à tort compétent ou incompétent;
@@ -3712,7 +3732,7 @@ Le Tribunal fédéral ou le tribunal cantonal peuvent, après audition des parti
 
 <sup>1</sup> Si la sentence n’est ni renvoyée au tribunal arbitral pour complément ou rectification ni rectifiée ou complétée dans le délai imparti, le Tribunal fédéral ou le tribunal cantonal statue; s’il admet le recours, il annule la sentence.
 
-<sup>2</sup> Lorsque la sentence est annulée, les arbitres statuent à nouveau en se conformant aux considérants de l’arrêt de renvoi. L’art. 371 s’applique si le tribunal arbitral ne comprend plus le nombre d’arbitres requis.[^304]
+<sup>2</sup> Lorsque la sentence est annulée, les arbitres statuent à nouveau en se conformant aux considérants de l’arrêt de renvoi. L’art. 371 s’applique si le tribunal arbitral ne comprend plus le nombre d’arbitres requis.[^308]
 
 <sup>3</sup> L’annulation peut se limiter à certains chefs du dispositif de la sentence, sauf si les autres en dépendent.
 
@@ -3726,16 +3746,16 @@ Le Tribunal fédéral ou le tribunal cantonal peuvent, après audition des parti
 
 Une partie peut, pour l’une des raisons suivantes, demander au tribunal compétent en vertu de l’art. 356, al. 1, la révision d’une sentence entrée en force:
 
-- a. [^305] elle découvre après coup des faits pertinents ou des moyens de preuve concluants qu’elle n’a pu invoquer dans la procédure précédente bien qu’elle ait fait preuve de la diligence requise, à l’exclusion des faits ou moyens de preuve postérieurs à la sentence;
+- a. [^309] elle découvre après coup des faits pertinents ou des moyens de preuve concluants qu’elle n’a pu invoquer dans la procédure précédente bien qu’elle ait fait preuve de la diligence requise, à l’exclusion des faits ou moyens de preuve postérieurs à la sentence;
 - b. une procédure pénale établit que la sentence a été influencée au préjudice du recourant par un crime ou un délit, même si aucune condamnation n’est intervenue; si l’action pénale n’est pas possible, la preuve peut être administrée d’une autre manière;
 - c. elle fait valoir que le désistement d’action, l’acquiescement ou la transaction judiciaire n’est pas valable;
-- d.[^306] bien que les parties aient fait preuve de la diligence requise, un motif de récusation au sens de l’art. 367, al. 1, let. c, n’est découvert qu’après la clôture de la procédure arbitrale et aucune autre voie de droit n’est ouverte.
+- d.[^310] bien que les parties aient fait preuve de la diligence requise, un motif de récusation au sens de l’art. 367, al. 1, let. c, n’est découvert qu’après la clôture de la procédure arbitrale et aucune autre voie de droit n’est ouverte.
 
 <sup>2</sup>
 
-La révision pour violation de la CEDH[^307] peut être demandée aux conditions suivantes:
+La révision pour violation de la CEDH[^311] peut être demandée aux conditions suivantes:
 
-- a.[^308] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif (art. 44 CEDH), une violation de la CEDH ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH);
+- a.[^312] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif (art. 44 CEDH), une violation de la CEDH ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH);
 - b. une indemnité n’est pas de nature à remédier aux effets de la violation;
 - c. la révision est nécessaire pour remédier aux effets de la violation.
 
@@ -3765,9 +3785,9 @@ La procédure est régie par les art. 330 et 331.
 
 <sup>2</sup> Il met à disposition des formules pour les actes des parties et du tribunal. Les formules destinées aux parties doivent être conçues de sorte à pouvoir être utilisées par des personnes n’ayant pas de connaissances juridiques.
 
-<sup>2bis</sup> Le Conseil fédéral met à la disposition du public des informations sur les frais, l’assistance judiciaire et les possibilités d’obtenir un financement pour mener le procès.[^309]
+<sup>2bis</sup> Le Conseil fédéral met à la disposition du public des informations sur les frais, l’assistance judiciaire et les possibilités d’obtenir un financement pour mener le procès.[^313]
 
-<sup>3</sup> Il peut déléguer à l’Office fédéral de la justice la compétence d’édicter des prescriptions techniques et administratives et celle d’informer le public et de mettre des formulaires à sa disposition.[^310]
+<sup>3</sup> Il peut déléguer à l’Office fédéral de la justice la compétence d’édicter des prescriptions techniques et administratives et celle d’informer le public et de mettre des formulaires à sa disposition.[^314]
 
 ###### Art. 401 Projets pilotes
 
@@ -3775,7 +3795,7 @@ La procédure est régie par les art. 330 et 331.
 
 <sup>2</sup> Le Conseil fédéral peut déléguer à l’Office fédéral de la justice la compétence d’approuver ces projets.
 
-###### Art. 401a[^311] Statistiques et nombre de cas
+###### Art. 401a[^315] Statistiques et nombre de cas
 
 La Confédération et les cantons veillent conjointement avec les tribunaux à l’établissement de statistiques suffisantes sur le nombre de cas et sur les indicateurs relatifs à l’application de la présente loi, notamment sur le nombre, la nature, la matière, la durée et les coûts des procédures.
 
@@ -3791,7 +3811,7 @@ La coordination de la présente loi avec d’autres actes législatifs est régl
 
 ## Titre 3 Dispositions transitoires
 
-### Chapitre 1 Dispositions transitoires du 19 décembre 2008[^312]
+### Chapitre 1 Dispositions transitoires du 19 décembre 2008[^316]
 
 ###### Art. 404 Application de l’ancien droit
 
@@ -3801,7 +3821,7 @@ La coordination de la présente loi avec d’autres actes législatifs est régl
 
 ###### Art. 405 Recours
 
-<sup>1</sup> Les voies de droit sont régies par le droit en vigueur au moment de la communication de la décision aux parties.[^313]
+<sup>1</sup> Les voies de droit sont régies par le droit en vigueur au moment de la communication de la décision aux parties.[^317]
 
 <sup>2</sup> La révision de décisions communiquées en application de l’ancien droit est régie par le nouveau droit.
 
@@ -3819,13 +3839,13 @@ La validité d’une clause d’élection de for est déterminée selon le droit
 
 <sup>4</sup> Les procédures judiciaires visées à l’art. 356 qui sont pendantes à l’entrée en vigueur de la présente loi sont régies par l’ancien droit.
 
-### Chapitre 2[^314] Disposition transitoire de la modification du 28 septembre 2012
+### Chapitre 2[^318] Disposition transitoire de la modification du 28 septembre 2012
 
 ###### Art. 407a
 
 Les actes des procédures en cours accomplis après l’entrée en vigueur de la modification du 28 septembre 2012 sont régis par le nouveau droit.
 
-### Chapitre 3[^315] Disposition transitoire de la modification du 20 mars 2015
+### Chapitre 3[^319] Disposition transitoire de la modification du 20 mars 2015
 
 ###### Art. 407b
 
@@ -3833,7 +3853,7 @@ Les actes des procédures en cours accomplis après l’entrée en vigueur de la
 
 <sup>2</sup> Les parties peuvent présenter de nouvelles conclusions sur les questions touchées par la modification du droit applicable; les points du jugement qui ne font pas l’objet d’un recours sont définitifs, pour autant qu’ils n’aient pas de lien matériel si étroit avec des questions encore ouvertes qu’une appréciation globale se justifie.
 
-### Chapitre 4[^316] Disposition transitoire de la modification du 19 juin 2015
+### Chapitre 4[^320] Disposition transitoire de la modification du 19 juin 2015
 
 ###### Art. 407c
 
@@ -3841,19 +3861,19 @@ Les actes des procédures en cours accomplis après l’entrée en vigueur de la
 
 <sup>2</sup> Les parties peuvent présenter de nouvelles conclusions sur les questions touchées par la modification du droit applicable; les points du jugement qui ne font pas l’objet d’un recours sont définitifs, pour autant qu’ils n’aient pas de lien matériel si étroit avec des questions encore ouvertes qu’une appréciation globale se justifie.
 
-### Chapitre 5[^317] Disposition transitoire de la modification du 14 décembre 2018
+### Chapitre 5[^321] Disposition transitoire de la modification du 14 décembre 2018
 
 ###### Art. 407d
 
 Les procédures pendantes sont soumises au nouveau droit dès l’entrée en vigueur de la modification du 14 décembre 2018.
 
-### Chapitre 6[^318] Disposition transitoire de la modification du 25 septembre 2020
+### Chapitre 6[^322] Disposition transitoire de la modification du 25 septembre 2020
 
 ###### Art. 407e
 
 Le nouveau droit est applicable aux procédures pendantes lors de l’entrée en vigueur de la modification du 25 septembre 2020.
 
-### Chapitre 7[^319] Disposition transitoire de la modification du 17 mars 2023
+### Chapitre 7[^323] Disposition transitoire de la modification du 17 mars 2023
 
 ###### Art. 407f
 
@@ -3867,7 +3887,7 @@ Les art. 8, al. 2, 2<sup>e</sup> phrase, 63, al. 1, 118, al. 2, 2<sup>e</sup> ph
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^320]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^324]
 
 Annexe 1
 
@@ -3877,11 +3897,11 @@ Annexe 1
 
 ## I. Abrogation du droit en vigueur
 
-La loi du 24 mars 2000 sur les fors[^321] est abrogée.
+La loi du 24 mars 2000 sur les fors[^325] est abrogée.
 
 ## II. Modification du droit en vigueur
 
-…[^322]
+…[^326]
 
 Annexe 2
 
@@ -3891,19 +3911,19 @@ Annexe 2
 
 ## 1. Coordination du code de procédure civile avec la loi sur la responsabilité civile en matière nucléaire
 
-Quel que soit l’ordre dans lequel le code de procédure civile du 19 décembre 2008 (CPC) et la loi du 13 juin 2008 sur la responsabilité civile en matière nucléaire (nouvelle LRCN)[^323] entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le CPC est modifié comme suit:
+Quel que soit l’ordre dans lequel le code de procédure civile du 19 décembre 2008 (CPC) et la loi du 13 juin 2008 sur la responsabilité civile en matière nucléaire (nouvelle LRCN)[^327] entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le CPC est modifié comme suit:
 
-…[^324]
+…[^328]
 
 ## 2. Coordination du ch. 19 de l’annexe 1 avec la nouvelle LRCN
 
-Quel que soit l’ordre dans lequel le CPC et la nouvelle LRCN[^325] entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le ch. 19 de l’annexe 1 CPC est sans objet et la nouvelle LRCN est modifiée selon le ch. 20 de l’annexe 1 CPC.
+Quel que soit l’ordre dans lequel le CPC et la nouvelle LRCN[^329] entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le ch. 19 de l’annexe 1 CPC est sans objet et la nouvelle LRCN est modifiée selon le ch. 20 de l’annexe 1 CPC.
 
 ## 3. Coordination du code de procédure civile avec la modification du CC du 19 décembre 2008 (Protection de l’adulte, droit des personnes et droit de la filiation)
 
-Quel que soit l’ordre dans lequel le CPC et la modification du CC du 19 décembre 2008 (Protection de l’adulte, droit des personnes et droit de la filiation)[^326] entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le CPC est modifié comme suit:
+Quel que soit l’ordre dans lequel le CPC et la modification du CC du 19 décembre 2008 (Protection de l’adulte, droit des personnes et droit de la filiation)[^330] entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le CPC est modifié comme suit:
 
-…[^327]
+…[^331]
 
 [^1]: RS 101
 [^2]: FF 2006 6841
@@ -4075,160 +4095,164 @@ Quel que soit l’ordre dans lequel le CPC et la modification du CC du 19 décem
 [^168]: RS 832.10
 [^169]: 2e et 3e phrases introduites par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
 [^170]: Phrase introduite par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^171]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^172]: Nouvelle teneur selon l’annexe 2 ch. 3, en vigueur depuis le 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
-[^173]: RS 210
-[^174]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^175]: Abrogée par l’annexe 2 ch. 3, avec effet au 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
-[^176]: Nouvelle teneur selon le ch. II 3 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015)
+[^171]: Nouvelle teneur selon le ch. II de la LF du 20 juin 2025 (Protection contre les atteintes à la possession d’un immeuble), en vigueur depuis le 1er juil. 2026 (RO 2026 16; FF 2024 116).
+[^172]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^173]: Nouvelle teneur selon l’annexe 2 ch. 3, en vigueur depuis le 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
+[^174]: RS 210
+[^175]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^176]: Abrogée par l’annexe 2 ch. 3, avec effet au 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
 [^177]: Nouvelle teneur selon le ch. II 3 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015)
-[^178]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^179]: RS 220
-[^180]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^181]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021 (RO 2020 957; FF 2015 3255).
-[^182]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^183]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^178]: Nouvelle teneur selon le ch. II 3 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015)
+[^179]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^180]: RS 220
+[^181]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^182]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021 (RO 2020 957; FF 2015 3255).
+[^183]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
 [^184]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
 [^185]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
 [^186]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^187]: Abrogé par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), avec effet au 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^188]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2015 (Représentation professionnelle dans une procédure d’exécution forcée), en vigueur depuis le 1er janv. 2018 (RO 2016 3643; FF 2014 8505).
-[^189]: Introduit par l’annexe ch. 2 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021 (RO 2020 957; FF 2015 3255).
-[^190]: Introduit par l’annexe ch. 3 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109, 110; FF 2017 353).
-[^191]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; 2024 235; FF 2020 2607).
-[^192]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^193]: RS 281.1
-[^194]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^195]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^196]: RS 291
-[^197]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^198]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2015 (Représentation professionnelle dans une procédure d’exécution forcée), en vigueur depuis le 1er janv. 2018 (RO 2016 3643; FF 2014 8505).
-[^199]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^200]: RS 281.1
-[^201]: RS 210
-[^202]: RS 232.14
-[^203]: RS 281.1
-[^204]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^187]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^188]: Abrogé par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), avec effet au 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^189]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2015 (Représentation professionnelle dans une procédure d’exécution forcée), en vigueur depuis le 1er janv. 2018 (RO 2016 3643; FF 2014 8505).
+[^190]: Introduit par l’annexe ch. 2 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021 (RO 2020 957; FF 2015 3255).
+[^191]: Introduit par l’annexe ch. 3 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109, 110; FF 2017 353).
+[^192]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; 2024 235; FF 2020 2607).
+[^193]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^194]: RS 281.1
+[^195]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^196]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^197]: RS 291
+[^198]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^199]: Nouvelle teneur selon le ch. II de la LF du 20 juin 2025 (Protection contre les atteintes à la possession d’un immeuble), en vigueur depuis le 1er juil. 2026 (RO 2026 16; FF 2024 116).
+[^200]: Introduit par le ch. II de la LF du 20 juin 2025 (Protection contre les atteintes à la possession d’un immeuble), en vigueur depuis le 1er juil. 2026 (RO 2026 16; FF 2024 116).
+[^201]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2015 (Représentation professionnelle dans une procédure d’exécution forcée), en vigueur depuis le 1er janv. 2018 (RO 2016 3643; FF 2014 8505).
+[^202]: Introduite par le ch. II de la LF du 20 juin 2025 (Protection contre les atteintes à la possession d’un immeuble), en vigueur depuis le 1er juil. 2026 (RO 2026 16; FF 2024 116).
+[^203]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^204]: RS 281.1
 [^205]: RS 210
-[^206]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^207]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^208]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^209]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^206]: RS 232.14
+[^207]: RS 281.1
+[^208]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^209]: RS 210
 [^210]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^211]: RS 210
-[^212]: RS 831.42
+[^211]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^212]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 [^213]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 [^214]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^215]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^216]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^217]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^218]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^219]: RS 210
+[^215]: RS 210
+[^216]: RS 831.42
+[^217]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^218]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^219]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 [^220]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^221]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011 (RO 2010 281 1861; FF 2008 1767 1783).
-[^222]: RS 210
-[^223]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011 (RO 2010 281 1861; FF 2008 1767 1783).
-[^224]: Phrase introduite par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^221]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^222]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^223]: RS 210
+[^224]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 [^225]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011 (RO 2010 281 1861; FF 2008 1767 1783).
 [^226]: RS 210
-[^227]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^228]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^229]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^230]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^231]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^232]: Nouvelle teneur selon l’annexe 2 ch. 3, en vigueur depuis le 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
-[^233]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^234]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^235]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^236]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^237]: Introduit par l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^227]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011 (RO 2010 281 1861; FF 2008 1767 1783).
+[^228]: Phrase introduite par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^229]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011 (RO 2010 281 1861; FF 2008 1767 1783).
+[^230]: RS 210
+[^231]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^232]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^233]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^234]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^235]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^236]: Nouvelle teneur selon l’annexe 2 ch. 3, en vigueur depuis le 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
+[^237]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 [^238]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^239]: Abrogé par l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), avec effet au 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^240]: RS 0.211.230.02
-[^241]: RS 0.211.230.01
-[^242]: RS 210
-[^243]: RS 211.222.32
-[^244]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^245]: Introduit par l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), (RO 2015 4299; FF 2014 511). Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^246]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^247]: RS 211.231
-[^248]: Introduit par l’annexe ch. 2 de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^249]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^250]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-[^251]: RS 281.1
-[^252]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-[^253]: Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-[^254]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^255]: Abrogée par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), avec effet au 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^256]: Phrase introduite par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^257]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^258]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^259]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^260]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^239]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^240]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^241]: Introduit par l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^242]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^243]: Abrogé par l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), avec effet au 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^244]: RS 0.211.230.02
+[^245]: RS 0.211.230.01
+[^246]: RS 210
+[^247]: RS 211.222.32
+[^248]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^249]: Introduit par l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), (RO 2015 4299; FF 2014 511). Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^250]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^251]: RS 211.231
+[^252]: Introduit par l’annexe ch. 2 de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^253]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^254]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^255]: RS 281.1
+[^256]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^257]: Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^258]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^259]: Abrogée par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), avec effet au 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^260]: Phrase introduite par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
 [^261]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^262]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^262]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
 [^263]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
 [^264]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
 [^265]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^266]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^267]: Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-[^268]: RS 0.275.12
-[^269]: RS 281.1
+[^266]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^267]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^268]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^269]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
 [^270]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^271]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^272]: Introduite par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^273]: RS 0.101
-[^274]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 1er oct. 2021, en vigueur depuis le 1er juil. 2022 (RO 2022 289; FF 2021 300, 889).
-[^275]: RS 281.1
-[^276]: RS 291
-[^277]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^278]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^279]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-[^280]: RS 311.0
-[^281]: RS 210
-[^282]: Introduit par le ch. I 2 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er janv. 2022 (RO 2019 2273; FF 2017 6913).
-[^283]: RS 151.1
-[^284]: RS 822.14
-[^285]: RS 823.11
-[^286]: RS 281.1
-[^287]: RS 291
-[^288]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^289]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^290]: Phrase introduite par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^291]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^292]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^293]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^294]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^271]: Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^272]: RS 0.275.12
+[^273]: RS 281.1
+[^274]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^275]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^276]: Introduite par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^277]: RS 0.101
+[^278]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 1er oct. 2021, en vigueur depuis le 1er juil. 2022 (RO 2022 289; FF 2021 300, 889).
+[^279]: RS 281.1
+[^280]: RS 291
+[^281]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^282]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^283]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+[^284]: RS 311.0
+[^285]: RS 210
+[^286]: Introduit par le ch. I 2 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er janv. 2022 (RO 2019 2273; FF 2017 6913).
+[^287]: RS 151.1
+[^288]: RS 822.14
+[^289]: RS 823.11
+[^290]: RS 281.1
+[^291]: RS 291
+[^292]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^293]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^294]: Phrase introduite par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
 [^295]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^296]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^297]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^296]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^297]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
 [^298]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^299]: Abrogé par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), avec effet au 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^299]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
 [^300]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
 [^301]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
 [^302]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^303]: RS 173.110
-[^304]: Phrase introduite par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^303]: Abrogé par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), avec effet au 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^304]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
 [^305]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^306]: Introduite par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
-[^307]: RS 0.101
-[^308]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 1er oct. 2021, en vigueur depuis le 1er juil. 2022 (RO 2022 289; FF 2021 300, 889).
-[^309]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^310]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^311]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^312]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-[^313]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^314]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-[^315]: Introduit par l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^316]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^317]: Introduit par le ch. I 2 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
-[^318]: Introduit par l’annexe 1 ch. II 24 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^319]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
-[^320]: ACF du 31 mars 2010
-[^321]: [RO 2000 2355; 2004 2617 annexe ch. 3; 2005 5685 annexe ch. 14; 2006 5379 annexe ch. II 2]
-[^322]: Les mod. peuvent être consultées au RO 2010 1739.
-[^323]: RS 732.44; en vigueur depuis le 1er janv. 2022, publié le 27 janv. 2022 (RO 2022 43).
-[^324]: Les mod. peuvent être consultées au RO 2010 1739.
-[^325]: RS 732.44; en vigueur depuis le 1er janv. 2022, publié le 27 janv. 2022 (RO 2022 43).
-[^326]: RS 210
-[^327]: Les mod. peuvent être consultées au RO 2010 1739.
+[^306]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^307]: RS 173.110
+[^308]: Phrase introduite par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^309]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^310]: Introduite par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4179; FF 2018 7153).
+[^311]: RS 0.101
+[^312]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 1er oct. 2021, en vigueur depuis le 1er juil. 2022 (RO 2022 289; FF 2021 300, 889).
+[^313]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^314]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^315]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^316]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
+[^317]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^318]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
+[^319]: Introduit par l’annexe ch. 2 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^320]: Introduit par l’annexe ch. 2 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^321]: Introduit par le ch. I 2 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
+[^322]: Introduit par l’annexe 1 ch. II 24 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^323]: Introduit par le ch. I de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1er janv. 2025 (RO 2023 491; FF 2020 2607).
+[^324]: ACF du 31 mars 2010
+[^325]: [RO 2000 2355; 2004 2617 annexe ch. 3; 2005 5685 annexe ch. 14; 2006 5379 annexe ch. II 2]
+[^326]: Les mod. peuvent être consultées au RO 2010 1739.
+[^327]: RS 732.44; en vigueur depuis le 1er janv. 2022, publié le 27 janv. 2022 (RO 2022 43).
+[^328]: Les mod. peuvent être consultées au RO 2010 1739.
+[^329]: RS 732.44; en vigueur depuis le 1er janv. 2022, publié le 27 janv. 2022 (RO 2022 43).
+[^330]: RS 210
+[^331]: Les mod. peuvent être consultées au RO 2010 1739.
