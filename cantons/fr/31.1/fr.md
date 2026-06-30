@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/7658/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/8594/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application du code pénal
 
 (LACP)
 
-du 06.10.2006 (version entrée en vigueur le 01.01.2023)
+du 06.10.2006 (version entrée en vigueur le 01.07.2026)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -31,7 +31,7 @@ Décrète:
 
 ###### Art. 1 Champ d'application
 
-<sup>1</sup> La présente loi régit l'application du code pénal. Elle détermine en particulier les autorités compétentes et pose les règles en matière d'application et d'exécution des sanctions pénales, à l'exception des peines privatives de liberté, des mesures et des peines restrictives de liberté relevant du droit pénal.
+<sup>1</sup> La présente loi régit l'application du code pénal et d'autres dispositions du droit fédéral liées au domaine pénal. Elle détermine en particulier les autorités compétentes et pose les règles en matière d'application et d'exécution des sanctions pénales, à l'exception des peines privatives de liberté, des mesures et des peines restrictives de liberté relevant du droit pénal.
 
 <sup>2</sup> Elle fixe aussi les contraventions de police et les dispositions générales applicables aux infractions de droit cantonal.
 
@@ -103,6 +103,24 @@ Décrète:
 
 <sup>4</sup> La prise en charge des prestations offertes dans le cadre du programme de prévention de la violence est réglée conformément aux articles 423 et 426 du code de procédure pénale. Le Conseil d'Etat édicte un tarif sur le montant de la participation des personnes astreintes.
 
+###### Art. 8c Autorisation de se dissimuler le visage
+
+<sup>1</sup> Le préfet ou la préfète est compétent‑e pour statuer sur la demande d'autorisation de se dissimuler le visage au sens de l'article 2 al. 3 de la loi fédérale du 29 septembre 2023 sur l'interdiction de se dissimuler le visage (LIDV).
+
+<sup>2</sup> La demande doit contenir les informations nécessaires et être déposée dans un délai fixé par le Conseil d'Etat. Le Conseil d'Etat détermine le contenu de la demande.
+
+<sup>3</sup> Avant de statuer sur la demande, le préfet ou la préfète requiert le préavis de la Police cantonale et de la ou des commune(s) concernée(s).
+
+<sup>4</sup> L'autorisation accordée par le préfet ou la préfète peut être révoquée en tout temps si des circonstances nouvelles ou imprévues surviennent, notamment si les conditions ayant justifié l'octroi de l'autorisation ne sont plus remplies ou si des motifs d'ordre public ou de sécurité l'exigent.
+
+###### Art. 8d Traitement des données personnelles pour l'autorisation de se dissimuler le visage
+
+<sup>1</sup> L'autorisation de se dissimuler le visage se fonde sur un fichier de données spécialement créé et composé des données collectées auprès de la personne demanderesse lors du dépôt de la demande.
+
+<sup>2</sup> Le préfet ou la préfète, la Police cantonale et la ou les communes concernées sont habilités à traiter les données personnelles contenues dans la demande, y compris les données sensibles sur les opinions religieuses, l'origine raciale ou ethnique et sur des poursuites ou des sanctions pénales et administratives, dans la mesure où ce traitement est nécessaire à l'examen et au suivi de la demande. Le Conseil d'Etat détermine le contenu du fichier, les conditions de sa conservation, de son archivage ou de sa destruction, les modalités d'accès ainsi que les mesures techniques et organisationnelles à prendre.
+
+<sup>3</sup> La législation sur la protection des données est réservée.
+
 # 3 Infractions au droit cantonal
 
 ## 3.1 Dispositions générales
@@ -147,9 +165,9 @@ Décrète:
 - a) en causant du désordre ou du tapage, trouble la tranquillité publique;
 - b) ne prend pas les mesures propres à éviter que les cris d'animaux dont elle a la garde n'importunent les habitants.
 
-###### Art. 12a Interdiction de se masquer et de porter des objets dangereux
+###### Art. 12a Interdiction de porter des objets dangereux
 
-<sup>1</sup> La personne qui se rend méconnaissable ou porte des objets propres à porter atteinte à l'intégrité corporelle ou à causer un dommage matériel lors de manifestations impliquant un usage accru du domaine public est punie de l'amende.
+<sup>1</sup> La personne qui porte des objets propres à porter atteinte à l'intégrité corporelle ou à causer un dommage matériel lors de manifestations impliquant un usage accru du domaine public est punie de l'amende.
 
 <sup>2</sup> Le préfet peut, sur le préavis de la Police cantonale et de la commune concernée, autoriser des exceptions en rapport avec le but de la manifestation.
 
@@ -273,6 +291,11 @@ Décrète:
 | 06.10.2021 | Art. 10 al. 3 | modifié | 01.01.2022 | 2021_120 |
 | 13.10.2022 | Art. 7 al. 2 | modifié | 01.01.2023 | 2022_110 |
 | 13.10.2022 | Art. 7 al. 3 | modifié | 01.01.2023 | 2022_110 |
+| 25.03.2026 | Art. 1 al. 1 | modifié | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 8c | introduit | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 8d | introduit | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 12a | titre modifié | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 12a al. 1 | modifié | 01.07.2026 | 2026_027 |
 
 # Tableau des modifications – Par article
 
@@ -280,6 +303,7 @@ Décrète:
 |---|---|---|---|---|
 | Acte | acte de base | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 1 | modifié | 07.10.2016 | 01.01.2018 | 2016_127 |
+| Art. 1 al. 1 | modifié | 25.03.2026 | 01.07.2026 | 2026_027 |
 | Art. 2 | modifié | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 3 | abrogé | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 4 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
@@ -289,6 +313,8 @@ Décrète:
 | Art. 8 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 8a | introduit | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 8b | introduit | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 8c | introduit | 25.03.2026 | 01.07.2026 | 2026_027 |
+| Art. 8d | introduit | 25.03.2026 | 01.07.2026 | 2026_027 |
 | Art. 9 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 9 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 9 al. 2 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
@@ -296,6 +322,8 @@ Décrète:
 | Art. 10 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 10 al. 3 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 12a | introduit | 11.09.2013 | 01.01.2014 | 2013_070 |
+| Art. 12a | titre modifié | 25.03.2026 | 01.07.2026 | 2026_027 |
+| Art. 12a al. 1 | modifié | 25.03.2026 | 01.07.2026 | 2026_027 |
 | Art. 15 | abrogé | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 16 | abrogé | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 17 | abrogé | 07.10.2016 | 01.01.2018 | 2016_127 |

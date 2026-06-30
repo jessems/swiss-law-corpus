@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/7658/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/8594/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Strafgesetzbuch
 
 (EGStGB)
 
-vom 06.10.2006 (Fassung in Kraft getreten am 01.01.2023)
+vom 06.10.2006 (Fassung in Kraft getreten am 01.07.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz regelt die Anwendung des Strafgesetzbuches. Es bezeichnet insbesondere die zuständigen Behörden und legt die Regeln für den Vollzug und für die Vollstreckung der strafrechtlichen Sanktionen fest, mit Ausnahme der strafrechtlichen Freiheitsstrafen und freiheitsbeschränkenden Strafen und Massnahmen.
+<sup>1</sup> Dieses Gesetz regelt die Anwendung des Strafgesetzbuches und anderer strafrechtlicher Bestimmungen des Bundesrechts. Es bezeichnet insbesondere die zuständigen Behörden und legt die Regeln für den Vollzug und für die Vollstreckung der strafrechtlichen Sanktionen fest, mit Ausnahme der strafrechtlichen Freiheitsstrafen und freiheitsbeschränkenden Strafen und Massnahmen.
 
 <sup>2</sup> Es regelt zudem die Polizeiübertretungen und die auf die Übertretungen des kantonalen Rechts anwendbaren allgemeinen Bestimmungen.
 
@@ -103,6 +103,24 @@ beschliesst:
 
 <sup>4</sup> Die Übernahme der Leistungen, die im Rahmen des Lernprogramms gegen Gewalt erbracht werden, richtet sich nach den Artikeln 423 und 426 der Strafprozessordnung. Der Staatsrat erlässt einen Tarif über die Höhe der Beteiligung von Personen, die zur Teilnahme am Lernprogramm verpflichtet wurden.
 
+###### Art. 8c Bewilligung für die Gesichtsverhüllung
+
+<sup>1</sup> Für die Bewilligung von Gesichtsverhüllungen im Sinne von Artikel 2 Abs. 3 des Bundesgesetzes vom 29. September 2023 über das Verbot der Verhüllung des Gesichts (BVVG) ist die Oberamtsperson zuständig.
+
+<sup>2</sup> Gesuche müssen die nötigen Informationen enthalten und innert einer vom Staatsrat festgelegten Frist eingereicht werden. Der Staatsrat bestimmt, welchen Inhalt das Gesuch haben muss.
+
+<sup>3</sup> Vor ihrem Entscheid holt die Oberamtsperson die Stellungnahmen der Kantonspolizei und der betroffenen Gemeinde/n ein.
+
+<sup>4</sup> Die von der Oberamtsperson erteilte Bewilligung kann jederzeit widerrufen werden, wenn neue oder unvorhergesehene Umstände auftreten, namentlich wenn die Bedingungen für die Erteilung der Bewilligung nicht mehr erfüllt sind oder wenn es aus Gründen der öffentlichen Ordnung oder der Sicherheit erforderlich ist.
+
+###### Art. 8d Bearbeitung von Personendaten für Bewilligungen für die Gesichtsverhüllung
+
+<sup>1</sup> Eine Bewilligung für die Gesichtsverhüllung beruht auf einer Datei, die eigens dafür erstellt wird und Daten enthält, die bei Einreichung des Gesuchs bei der gesuchstellenden Person eingeholt werden.
+
+<sup>2</sup> Die Oberamtsperson, die Kantonspolizei und die betroffene/n Gemeinde/n sind befugt, die im Gesuch enthaltenen Personendaten, einschliesslich der besonders schützenswerten Personendaten zu religiösen Ansichten, zur Zugehörigkeit zu einer Rasse oder Ethnie und zu Betreibungen oder zu strafrechtlichen und administrativen Sanktionen zu bearbeiten, soweit dies für die Prüfung und Bearbeitung des Gesuchs notwendig ist. Der Staatsrat bestimmt den Inhalt der Datei, die Bedingungen für ihre Aufbewahrung, Archivierung oder Vernichtung, die Zugriffsmodalitäten sowie die zu treffenden technischen und organisatorischen Massnahmen.
+
+<sup>3</sup> Die Datenschutzgesetzgebung bleibt vorbehalten.
+
 # 3 Widerhandlungen gegen das kantonale Recht
 
 ## 3.1 Allgemeine Bestimmungen
@@ -147,9 +165,9 @@ beschliesst:
 - a) wer durch Unordnung oder Lärm die öffentliche Ruhe stört;
 - b) wer nicht die geeigneten Massnahmen trifft, um die Anwohner vor Belästigung durch Schreie von in seiner Obhut stehenden Tieren zu schützen.
 
-###### Art. 12a Vermummungsverbot und Verbot des Mitführens gefährlicher Gegenstände
+###### Art. 12a Verbot des Mitführens gefährlicher Gegenstände
 
-<sup>1</sup> Wer sich bei Veranstaltungen mit einem gesteigerten Gemeingebrauch des öffentlichen Grundes unkenntlich macht oder Gegenstände mit sich führt, die die körperliche Integrität schädigen oder materielle Schäden verursachen können, wird mit Busse bestraft.
+<sup>1</sup> Wer bei Veranstaltungen mit einem gesteigerten Gemeingebrauch des öffentlichen Grundes Gegenstände mit sich führt, welche die körperliche Integrität schädigen oder materielle Schäden verursachen können, wird mit Busse bestraft.
 
 <sup>2</sup> Die Oberamtsperson kann, auf Antrag der Kantonspolizei und der betroffenen Gemeinde, je nach Zweck der Veranstaltung Ausnahmen bewilligen.
 
@@ -273,6 +291,11 @@ beschliesst:
 | 06.10.2021 | Art. 10 Abs. 3 | geändert | 01.01.2022 | 2021_120 |
 | 13.10.2022 | Art. 7 Abs. 2 | geändert | 01.01.2023 | 2022_110 |
 | 13.10.2022 | Art. 7 Abs. 3 | geändert | 01.01.2023 | 2022_110 |
+| 25.03.2026 | Art. 1 Abs. 1 | geändert | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 8c | eingefügt | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 8d | eingefügt | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 12a | Titel geändert | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 12a Abs. 1 | geändert | 01.07.2026 | 2026_027 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -280,6 +303,7 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 1 | geändert | 07.10.2016 | 01.01.2018 | 2016_127 |
+| Art. 1 Abs. 1 | geändert | 25.03.2026 | 01.07.2026 | 2026_027 |
 | Art. 2 | geändert | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 3 | aufgehoben | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 4 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
@@ -289,6 +313,8 @@ beschliesst:
 | Art. 8 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 8a | eingefügt | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 8b | eingefügt | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 8c | eingefügt | 25.03.2026 | 01.07.2026 | 2026_027 |
+| Art. 8d | eingefügt | 25.03.2026 | 01.07.2026 | 2026_027 |
 | Art. 9 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 9 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 9 Abs. 2 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
@@ -296,6 +322,8 @@ beschliesst:
 | Art. 10 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 10 Abs. 3 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 12a | eingefügt | 11.09.2013 | 01.01.2014 | 2013_070 |
+| Art. 12a | Titel geändert | 25.03.2026 | 01.07.2026 | 2026_027 |
+| Art. 12a Abs. 1 | geändert | 25.03.2026 | 01.07.2026 | 2026_027 |
 | Art. 15 | aufgehoben | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 16 | aufgehoben | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 17 | aufgehoben | 07.10.2016 | 01.01.2018 | 2016_127 |
