@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2001-124-20220101-de-xml-7.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2001-124-20260701-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Rahmenverordnung <br>zum Bundespersonalgesetz
 
 (Rahmenverordnung BPG)
 
-vom 20. Dezember 2000 (Stand am 1. Januar 2022)
+vom 20. Dezember 2000 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -141,7 +141,8 @@ Artikel 9 BPG über die Befristung der Arbeitsverhältnisse gilt nicht für:[^28
 - d.[^33] die Zeitmilitärs; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
 - e.[^34] die Zeitmilitärs in der Funktion Spitzensportler oder Spitzensportlerin; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
 - f.[^35] das Personal, das für die Friedensförderung, die Stärkung der Menschenrechte, die humanitäre Hilfe und die Ausbildung von ausländischen Truppen im Ausland eingesetzt wird; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
-- g.[^36] das übrige im Ausland eingesetzte Personal der Departemente und der Bundeskanzlei; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden.
+- g.[^36] das übrige im Ausland eingesetzte Personal der Departemente und der Bundeskanzlei; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
+- h.[^37] die Angestellten des Staatssekretariats für Migration, deren Stellen mit zeitlich befristeten Mitteln finanziert werden; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von sechs Jahren verlängert werden.
 
 <sup>2</sup> Die Arbeitgeber führen über die Arbeitsverhältnisse nach Absatz 1 eine Liste. Sie erstatten über die Arbeitsverhältnisse nach Absatz 1 Bericht nach Artikel 4.
 
@@ -156,11 +157,11 @@ Die Arbeitgeber können diesen Betrag wie folgt kürzen:
 - a. um höchstens 20 Prozent für die unter 18-jährigen Angestellten;
 - b. um höchstens 50 Prozent für die Angestellten während ihrer im Bundesdienst absolvierten Ausbildung.
 
-###### Art. 8[^37] Ferien (Art. 17a BPG)
+###### Art. 8[^38] Ferien (Art. 17a BPG)
 
-Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obligationenrechts[^38].
+Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obligationenrechts[^39].
 
-###### Art. 9[^39] Elternurlaub[^40] (Art. 17a Abs. 4 BPG)[^41]
+###### Art. 9[^40] Elternurlaub[^41] (Art. 17a Abs. 4 BPG)[^42]
 
 <sup>1</sup>
 
@@ -169,15 +170,15 @@ Bei der Geburt eines Kindes erhält die Arbeitnehmerin einen bezahlten oder teil
 - a. mindestens 98 Tagen, wenn sie am Tag der Geburt das erste Dienstjahr noch nicht vollendet hat;
 - b. mindestens 4 Monaten bei mehr als einem Dienstjahr.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Erwerbsersatzgesetzes vom 25. September 1952[^42] oder kantonaler Gesetze.
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Erwerbsersatzgesetzes vom 25. September 1952[^43] oder kantonaler Gesetze.
 
-<sup>3</sup> Bei der Geburt eines Kindes wird dem Vater ein bezahlter Urlaub von mindestens fünf Arbeitstagen gewährt.[^43]
+<sup>3</sup> Bei der Geburt eines Kindes wird dem Vater ein bezahlter Urlaub von mindestens fünf Arbeitstagen gewährt.[^44]
 
-<sup>4</sup> Bei Arbeitsaussetzung wegen Aufnahme von Kleinkindern zur Pflege und Erziehung zwecks späterer Adoption wird ein bezahlter Urlaub von mindestens fünf Arbeitstagen gewährt.[^44]
+<sup>4</sup> Bei Arbeitsaussetzung wegen Aufnahme von Kleinkindern zur Pflege und Erziehung zwecks späterer Adoption wird ein bezahlter Urlaub von mindestens fünf Arbeitstagen gewährt.[^45]
 
-###### Art. 10[^45] Familienzulagen und ergänzende Leistungen
+###### Art. 10[^46] Familienzulagen und ergänzende Leistungen
 
-<sup>1</sup> Der Arbeitgeber richtet der angestellten Person die Familienzulage nach dem Familienzulagengesetz vom 24. März 2006[^46] (FamZG) aus.
+<sup>1</sup> Der Arbeitgeber richtet der angestellten Person die Familienzulage nach dem Familienzulagengesetz vom 24. März 2006[^47] (FamZG) aus.
 
 <sup>2</sup> Ist die Familienzulage tiefer als der massgebende Betrag nach Absatz 3, so richtet der Arbeitgeber der angestellten Person ergänzende Leistungen gemäss Ausführungsbestimmungen zum BPG aus. Das FamZG ist auf die ergänzenden Leistungen sinngemäss anwendbar.
 
@@ -187,7 +188,7 @@ Die Familienzulage und die ergänzenden Leistungen betragen zusammen pro Jahr mi
 
 - a. 3800 Franken für das erste zulagenberechtigte Kind;
 - b. 2400 Franken für jedes weitere zulagenberechtigte Kind;
-- c.[^47] 3000 Franken für jedes weitere zulagenberechtigte Kind, welches das 15. Altersjahr vollendet hat und in Ausbildung steht.
+- c.[^48] 3000 Franken für jedes weitere zulagenberechtigte Kind, welches das 15. Altersjahr vollendet hat und in Ausbildung steht.
 
 <sup>4</sup> Der Anspruch auf ergänzende Leistungen erlischt mit dem Anspruch auf die Familienzulage.
 
@@ -231,14 +232,15 @@ Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 [^34]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 [^35]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 [^36]: Eingefügt durch Ziff. I der V vom 1. Mai 2013 (AS 2013 1511). Fassung gemäss Ziff. I der V vom 24. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4007).
-[^37]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-[^38]: SR 220
-[^39]: Fassung gemäss Ziff. I 1 der V vom 10. Juni 2005 über die Einführung der Mutterschaftsentschädigung im Bundespersonalrecht, in Kraft seit 1. Juli 2005 (AS 2005 2479).
-[^40]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^37]: Eingefügt durch Anhang Ziff. II 1 der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 309).
+[^38]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^39]: SR 220
+[^40]: Fassung gemäss Ziff. I 1 der V vom 10. Juni 2005 über die Einführung der Mutterschaftsentschädigung im Bundespersonalrecht, in Kraft seit 1. Juli 2005 (AS 2005 2479).
 [^41]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-[^42]: SR 834.1
-[^43]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^42]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^43]: SR 834.1
 [^44]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-[^45]: Fassung gemäss Anhang Ziff. 1 der Familienzulagenverordnung vom 31. Okt. 2007, in Kraft seit 1. Jan. 2009 (AS 2008 145).
-[^46]: SR 836.2
-[^47]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5393).
+[^45]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^46]: Fassung gemäss Anhang Ziff. 1 der Familienzulagenverordnung vom 31. Okt. 2007, in Kraft seit 1. Jan. 2009 (AS 2008 145).
+[^47]: SR 836.2
+[^48]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5393).

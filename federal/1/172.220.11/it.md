@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2001-124-20220101-it-xml-7.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2001-124-20260701-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza quadro<br>relativa alla legge sul personale federale
 
 (Ordinanza quadro LPers)
 
-del 20 dicembre 2000 (Stato 1° gennaio 2022)
+del 20 dicembre 2000 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -141,7 +141,8 @@ L’articolo 9 LPers sui rapporti di lavoro di durata determinata non si applica
 - d.[^33] ai militari a contratto temporaneo; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo di cinque anni;
 - e.[^34] ai militari a contratto temporaneo nella funzione di sportivi di punta; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo di dieci anni;
 - f.[^35] al personale impiegato per la promozione civile della pace, il rafforzamento dei diritti dell’uomo, l’aiuto umanitario e l’istruzione di truppe straniere all’estero; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo di dieci anni;
-- g.[^36] al rimanente personale dei dipartimenti e della Cancelleria federale impiegato all’estero; il rapporto di lavoro di durata determinata può essere prorogato fino a un massimo di cinque anni.
+- g.[^36] al rimanente personale dei dipartimenti e della Cancelleria federale impiegato all’estero; il rapporto di lavoro di durata determinata può essere prorogato fino a un massimo di cinque anni;
+- h.[^37] agli impiegati della Segreteria di Stato della migrazione che occupano posti il cui finanziamento è limitato nel tempo; il rapporto di lavoro di durata determinata può essere prorogato fino a un massimo di sei anni.
 
 <sup>2</sup> I datori di lavoro tengono un elenco dei rapporti di lavoro secondo il capoverso 1. Essi rendono conto di detti rapporti di lavoro secondo l’articolo 4.
 
@@ -156,11 +157,11 @@ I datori di lavoro possono ridurre questo ammontare come segue:
 - a. del 20 per cento al massimo per gli impiegati di meno di 18 anni;
 - b. del 50 per cento al massimo per gli impiegati che seguono la loro formazione presso la Confederazione.
 
-###### Art. 8[^37] Vacanze (art. 17a LPers)
+###### Art. 8[^38] Vacanze (art. 17a LPers)
 
-La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO[^38].
+La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO[^39].
 
-###### Art. 9[^39] Congedo parentale[^40] (art. 17a cpv. 4 LPers)
+###### Art. 9[^40] Congedo parentale[^41] (art. 17a cpv. 4 LPers)
 
 <sup>1</sup>
 
@@ -169,15 +170,15 @@ Alla nascita del figlio, l’impiegata beneficia di un congedo pagato o parzialm
 - a. almeno 98 giorni se il giorno del parto non ha ancora terminato il suo primo anno di servizio;
 - b. almeno quattro mesi se ha al suo attivo più di un anno di servizio.
 
-<sup>2</sup> Sono fatte salve le disposizioni della legge federale del 25 settembre 1952[^41] sulle indennità di perdita di guadagno o delle leggi cantonali.
+<sup>2</sup> Sono fatte salve le disposizioni della legge federale del 25 settembre 1952[^42] sulle indennità di perdita di guadagno o delle leggi cantonali.
 
-<sup>3</sup> Alla nascita del figlio, al padre è accordato un congedo pagato di almeno cinque giorni lavorativi.[^42]
+<sup>3</sup> Alla nascita del figlio, al padre è accordato un congedo pagato di almeno cinque giorni lavorativi.[^43]
 
-<sup>4</sup> In caso di interruzione del lavoro dovuta ad accoglimento di bambini in tenera età per curarli ed educarli in vista di un’adozione futura è accordato un congedo pagato di almeno cinque giorni lavorativi.[^43]
+<sup>4</sup> In caso di interruzione del lavoro dovuta ad accoglimento di bambini in tenera età per curarli ed educarli in vista di un’adozione futura è accordato un congedo pagato di almeno cinque giorni lavorativi.[^44]
 
-###### Art. 10[^44] Assegni familiari e prestazioni integrative
+###### Art. 10[^45] Assegni familiari e prestazioni integrative
 
-<sup>1</sup> Il datore di lavoro versa all’impiegato l’assegno familiare previsto dalla legge del 24 marzo 2006[^45] sugli assegni familiari (LAFam).
+<sup>1</sup> Il datore di lavoro versa all’impiegato l’assegno familiare previsto dalla legge del 24 marzo 2006[^46] sugli assegni familiari (LAFam).
 
 <sup>2</sup> Se l’assegno familiare è inferiore agli importi di cui al capoverso 3, il datore di lavoro versa all’impiegato prestazioni integrative conformemente alle disposizioni esecutive relative alla LPers. La LAFam è applicabile per analogia alle prestazioni integrative.
 
@@ -187,7 +188,7 @@ L’importo annuo dell’assegno familiare, sommato alle prestazioni integrative
 
 - a. 3800 franchi per il primo figlio che ha diritto all’assegno;
 - b. 2400 franchi per ogni ulteriore figlio che ha diritto all’assegno;
-- c.[^46] 3000 franchi per ogni ulteriore figlio che ha diritto all’assegno, ha compiuto il quindicesimo anno d’età e segue una formazione.
+- c.[^47] 3000 franchi per ogni ulteriore figlio che ha diritto all’assegno, ha compiuto il quindicesimo anno d’età e segue una formazione.
 
 <sup>4</sup> Il diritto alle prestazioni integrative cessa con l’estinzione del diritto all’assegno familiare.
 
@@ -197,47 +198,48 @@ La presente ordinanza entra in vigore il 1° gennaio 2001.
 
 [^1]: RS 172.220.1
 [^2]: Nuovo testo giusta l’all. n. 3 dell’O del 2 mag. 2007 concernente l’organo paritetico della cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
-[^3]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^3]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 [^4]: Data dell’entrata in vigore per le FFS: 1° gen. 2001 (art. 1 cpv. 1 dell’O del 20 dic. 2000 – RU 2001 917), l’Amministrazione federale, le unità amministrative decentralizzate, le commissioni federali di ricorso e d’arbitraggio, il Tribunale federale, i Servizi del Parlamento e la Posta: 1° gen. 2002 (art. 1 cpv. 1 dell’O del 3 lug. 2001 – RU 2001 2197 e del 21 nov. 2001 – RU 2001 3292).
-[^5]: Nuovo testo giusta il n. II dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 575).
-[^6]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4289).
-[^7]: Abrogato dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
+[^5]: Nuovo testo giusta la cifra II dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 575).
+[^6]: Nuovo testo giusta la cifra I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4289).
+[^7]: Abrogato dalla cifra I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
 [^8]: Introdotto dall’all. n. 2 all’O del 14 set. 2005 sull’IUFFP (RU 2005 4607). Nuovo testo giusta l’all n. 3 dell’O del 2 mag. 2007 concernente l’organo paritetico della cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
 [^9]: Introdotto dall’all. n. 3 dell’O del 2 mag. 2007 concernente l’organo paritetico della cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
 [^10]: Introdotto dall’all. n. 3 dell’O del 2 mag. 2007 concernente l’organo paritetico della cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
-[^11]: Introdotto dall’all. n. 3 dell’O del 2 mag. 2007 concernente l’organo paritetico della cassa di previdenza della Confederazione (RU 2007 2235). Abrogato dall n. II dell’O del 27 gen. 2016, con effetto dal 1° mar. 2016 (RU 2016 575).
-[^12]: Introdotto dal n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4289).
-[^13]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^14]: Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5099).
+[^11]: Introdotto dall’all. n. 3 dell’O del 2 mag. 2007 concernente l’organo paritetico della cassa di previdenza della Confederazione (RU 2007 2235). Abrogato dall cifra II dell’O del 27 gen. 2016, con effetto dal 1° mar. 2016 (RU 2016 575).
+[^12]: Introdotto dalla cifra I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4289).
+[^13]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^14]: Introdotto dalla cifra I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5099).
 [^15]: Nuovo testo giusta l’all. n. 1 dell’O del 24 ott. 2012 sull’organizzazione della Posta Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
 [^16]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^17]: Abrogata dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
-[^18]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^17]: Abrogata dalla cifra I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
+[^18]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 [^19]: RS 220
-[^20]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 842).
-[^21]: Abrogato dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
+[^20]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 842).
+[^21]: Abrogato dalla cifra I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
 [^22]: Nuovo testo giusta l’all. n. 1 dell’O del 24 ott. 2012 sull’organizzazione della Posta Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
 [^23]: Nuovo testo giusta l’all. n. 1 dell’O del 24 ott. 2012 sull’organizzazione della Posta Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
-[^24]: Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 240). Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
-[^25]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
+[^24]: Introdotto dalla cifra I dell’O del 18 dic. 2002 (RU 2003 240). Nuovo testo giusta la cifra I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
+[^25]: Introdotto dalla cifra I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
 [^26]: Abrogato dall’art 5 cpv. 2 dell’O del 18 giu. 2021 sulla SUFFP, con effetto dal 1° gen. 2022 (RU 2021 405).
-[^27]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^28]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^27]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^28]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 [^29]: Introdotta dall’art. 15 cpv. 2 dell’O del 6 set. 2017 concernente l’Accademia militare presso il Politecnico federale di Zurigo e la formazione degli ufficiali di professione, in vigore dal 1° ott. 2017 (RU 2017 4877).
-[^30]: Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^31]: Introdotta dal n. I dell’O del 18 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 2819).
-[^32]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5393).
-[^33]: Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^34]: Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^35]: Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^36]: Introdotta dal n. I dell’O del 1° mag. 2013 (RU 2013 1511). Nuovo testo giusta il n. I dell’O del 24 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4007).
-[^37]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^38]: RS 220
-[^39]: Nuovo testo giusta il n. I 1 dell’O del 10 giu. 2005 concernente l’introduzione dell’indennità di maternità nella legislazione sul personale federale, in vigore dal 1° lug. 2005 (RU 2005 2479).
-[^40]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^41]: RS 834.1
-[^42]: Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^43]: Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^44]: Nuovo testo giusta l’all. n. 1 dell’O del 31 ott. 2007 sugli assegni familiari, in vigore dal 1° gen. 2009, in vigore dal 1° gen. 2009 (RU 2008 145).
-[^45]: RS 836.2
-[^46]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5393).
+[^30]: Introdotta dalla cifra I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^31]: Introdotta dalla cifra I dell’O del 18 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 2819).
+[^32]: Introdotta dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5393).
+[^33]: Introdotta dalla cifra I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^34]: Introdotta dalla cifra I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^35]: Introdotta dalla cifra I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^36]: Introdotta dalla cifra I dell’O del 1° mag. 2013 (RU 2013 1511). Nuovo testo giusta la cifra I dell’O del 24 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4007).
+[^37]: Introdotta dall’all. cifra II n. 1 dell’O del 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 309).
+[^38]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^39]: RS 220
+[^40]: Nuovo testo giusta la cifra I n. 1 dell’O del 10 giu. 2005 concernente l’introduzione dell’indennità di maternità nella legislazione sul personale federale, in vigore dal 1° lug. 2005 (RU 2005 2479).
+[^41]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^42]: RS 834.1
+[^43]: Introdotto dalla cifra I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^44]: Introdotto dalla cifra I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^45]: Nuovo testo giusta l’all. n. 1 dell’O del 31 ott. 2007 sugli assegni familiari, in vigore dal 1° gen. 2009, in vigore dal 1° gen. 2009 (RU 2008 145).
+[^46]: RS 836.2
+[^47]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5393).
