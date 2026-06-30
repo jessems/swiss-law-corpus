@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/765"
 title: "Ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l'efficacité énergétique d'installations, de véhicules et d'appareils fabriqués en série (Ordonnance sur les exigences relatives à l'efficacité énergétique, OEEE)"
 short: "OEEE"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-765-20260101-fr-xml-2.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-765-20260701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur les exigences relatives à l’efficacité énergétique d’i
 
 (Ordonnance sur les exigences relatives à l’efficacité énergétique, OEEE)
 
-du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> janvier 2026)
+du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
-vu la loi du 30 septembre 2016 sur l’énergie (LEne)[^1],<br>vu l’art. 38 de la loi du 15 décembre 2000 sur les produits chimiques[^2],<br>vu les art. 39, al. 1, et 40 de la loi du 7 octobre 1983 sur la protection<br>de l’environnement[^3],<br>en exécution de la loi fédérale du 6 octobre 1995 sur les entraves techniques<br>au commerce[^4],[^5]
+vu la loi du 30 septembre 2016 sur l’énergie (LEne)[^1],<br>vu l’art. 38 de la loi du 15 décembre 2000 sur les produits chimiques[^2],<br>vu les art. 35*i*, 39, al. 1, et 40 de la loi du 7 octobre 1983 sur la protection de l’environnement[^3],<br>en exécution de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^4],[^5]
 
 arrête:
 
@@ -28,7 +28,7 @@ arrête:
 
 ###### Art. 1 But et champ d’application
 
-<sup>1</sup> La présente ordonnance vise à réduire la consommation d’énergie et à accroître l’efficacité énergétique des installations, véhicules ou appareils fabriqués en série.
+<sup>1</sup> La présente ordonnance vise à réduire la consommation d’énergie, à accroître l’efficacité énergétique et à améliorer l’efficacité dans l’utilisation des ressources s’agissant des installations, véhicules ou appareils fabriqués en série.[^6]
 
 <sup>2</sup> Elle s’applique aux installations, aux véhicules et aux appareils fabriqués en série, ainsi qu’à leurs composants fabriqués en série, dont la consommation d’énergie est importante et qui sont mis en circulation ou fournis en Suisse.
 
@@ -37,36 +37,36 @@ arrête:
 Au sens de la présente ordonnance, on entend par:
 
 - a. *mise en circulation:* la première mise sur le marché suisse d’installations, de véhicules ou d’appareils fabriqués en série, à titre onéreux ou gratuit; la première offre de ces installations, véhicules ou appareils est assimilée à la mise en circulation;
-- b.[^6] *fourniture:* la cession ultérieure à titre professionnel, sur le marché suisse, d’installations, de véhicules ou d’appareils fabriqués en série; l’offre ultérieure de ces installations, véhicules ou appareils en vue de leur cession à titre professionnel est assimilée à la fourniture;
-- c.[^7] *offre*: toute activité liée à la mise en circulation ou à la fourniture, comme l’exposition dans des locaux commerciaux ou lors d’événements, l’illustration dans des prospectus publicitaires, des catalogues ou des médias électroniques, ou toute activité de nature similaire.
+- b.[^7] *fourniture:* la cession ultérieure à titre professionnel, sur le marché suisse, d’installations, de véhicules ou d’appareils fabriqués en série; l’offre ultérieure de ces installations, véhicules ou appareils en vue de leur cession à titre professionnel est assimilée à la fourniture;
+- c.[^8] *offre*: toute activité liée à la mise en circulation ou à la fourniture, comme l’exposition dans des locaux commerciaux ou lors d’événements, l’illustration dans des prospectus publicitaires, des catalogues ou des médias électroniques, ou toute activité de nature similaire.
 
 # Chapitre 2 Exigences applicables à la mise en circulation et à la fourniture
 
 ## Section 1 Installations et appareils fabriqués en série et leurs composants fabriqués en série
 
-###### Art. 3 Conditions générales
+###### Art. 3[^9] Conditions générales
 
-Les installations et appareils fabriqués en série énumérés aux annexes 1.1 à 3.2 ainsi que leurs composants fabriqués en série (installations et appareils) peuvent uniquement être mis en circulation et fournis:
+Les installations et appareils fabriqués en série énumérés aux annexes 1.1 à 2.15 ainsi que leurs composants fabriqués en série (installations et appareils) peuvent uniquement être mis en circulation et fournis:
 
-- a. lorsqu’ils respectent les exigences minimales applicables à la consommation spécifique d’énergie, à l’efficacité énergétique et aux caractéristiques liées à la consommation d’énergie;
-- b. lorsqu’ils ont été soumis à la procédure d’expertise énergétique (procédure d’évaluation de la conformité), et
-- c. lorsque leur marquage présente les indications sur la consommation spécifique d’énergie, l’efficacité énergétique et les caractéristiques liées à la consommation d’énergie.
+- a. lorsqu’ils respectent les exigences minimales applicables à la consommation spécifique d’énergie, à l’efficacité énergétique et à l’efficacité dans l’utilisation des ressources, ainsi qu’aux caractéristiques énergétiques;
+- b. lorsqu’ils ont été soumis à la procédure d’évaluation de la conformité, et
+- c. lorsque leur marquage présente les indications sur la consommation spécifique d’énergie, l’efficacité énergétique et l’efficacité dans l’utilisation des ressources, ainsi que sur les caractéristiques énergétiques.
 
 ###### Art. 4 Exigences minimales
 
-<sup>1</sup> Les exigences minimales relatives à la consommation spécifique d’énergie, à l’efficacité énergétique et aux caractéristiques liées à la consommation d’énergie des installations et appareils sont fixées dans les annexes 1.1 à 2.14.[^8]
+<sup>1</sup> Les exigences minimales relatives à la consommation spécifique d’énergie, à l’efficacité énergétique et à l’efficacité dans l’utilisation des ressources, ainsi qu’aux caractéristiques énergétiques des installations et appareils sont fixées dans les annexes 1.1 à 2.15.[^10]
 
 <sup>2</sup> Les exigences minimales s’appliquent également aux installations et appareils acquis pour un usage personnel dans un cadre professionnel.
 
 ###### Art. 5 Procédure d’évaluation de la conformité
 
-<sup>1</sup> La consommation spécifique d’énergie, l’efficacité énergétique et les caractéristiques liées à la consommation d’énergie des installations et appareils sont déterminées au moyen d’une procédure d’évaluation de la conformité; les détails sont fixés dans les annexes 1.1 à 3.2.[^9]
+<sup>1</sup> La consommation spécifique d’énergie, l’efficacité énergétique et l’efficacité dans l’utilisation des ressources, ainsi que les caractéristiques énergétiques des installations et appareils sont déterminées au moyen d’une procédure d’évaluation de la conformité; les détails sont fixés dans les annexes 1.1 à 2.15.[^11]
 
-<sup>2</sup> La procédure d’évaluation de la conformité doit être menée selon l’une des procédures prévues à l’art. 8, ch. 2, de la directive 2009/125/CE[^10].
+<sup>2</sup> La procédure d’évaluation de la conformité doit être menée selon l’une des procédures prévues à l’art. 8, ch. 2, de la directive 2009/125/CE[^12].
 
 ###### Art. 6 Marquage
 
-<sup>1</sup> Quiconque met en circulation ou fournit les installations et appareils visés aux annexes 1.1 à 1.22[^11], 3.1[^12] et 3.2 doit leur apposer une étiquette-énergie.[^13]
+<sup>1</sup> Quiconque met en circulation ou fournit les installations et appareils visés aux annexes 1.1 à 1.23 doit leur apposer une étiquette-énergie.[^13]
 
 <sup>2</sup> L’étiquette-énergie doit renseigner de façon uniforme et comparable sur la consommation d’énergie et d’autres ressources ainsi que sur l’utilité pour chaque mode de fonctionnement déterminant; les détails sont fixés dans les annexes, conformément à l’al. 1.
 
@@ -81,7 +81,7 @@ Quiconque met en circulation ou fournit des installations et appareils visés à
 
 ###### Art. 7 Déclaration de conformité
 
-<sup>1</sup> Quiconque met en circulation ou fournit des installations et appareils doit pouvoir attester au moyen d’une déclaration de conformité que les exigences fixées aux annexes 1.1 à 3.2 sont remplies.
+<sup>1</sup> Quiconque met en circulation ou fournit des installations et appareils doit pouvoir attester au moyen d’une déclaration de conformité que les exigences fixées aux annexes 1.1 à 2.15 sont remplies.[^14]
 
 <sup>2</sup>
 
@@ -99,7 +99,7 @@ La déclaration de conformité doit être rédigée dans l’une des langues off
 
 ###### Art. 8 Documents techniques
 
-<sup>1</sup> Quiconque met en circulation ou fournit des installations et appareils doit pouvoir prouver grâce à des documents techniques que les exigences fixées aux annexes 1.1 à 3.2 sont remplies.
+<sup>1</sup> Quiconque met en circulation ou fournit des installations et appareils doit pouvoir prouver grâce à des documents techniques que les exigences fixées aux annexes 1.1 à 2.15 sont remplies.[^15]
 
 <sup>2</sup>
 
@@ -121,15 +121,15 @@ Les documents techniques doivent être rédigés dans l’une des langues offici
 
 Les laboratoires d’essai et d’évaluation de la conformité qui établissent des rapports ou des attestations doivent:
 
-- a. être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^14];
+- a. être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^16];
 - b. être reconnus en Suisse en vertu d’accords internationaux, ou
 - c. être habilités à un autre titre par le droit suisse.
 
-## Section 2 Voitures de tourisme, voitures de livraison et tracteurs à sellette légers fabriqués en série et leurs composants fabriqués en série[^15]
+## Section 2 Voitures de tourisme, voitures de livraison et tracteurs à sellette légers fabriqués en série et leurs composants fabriqués en série[^17]
 
-###### Art. 10[^16] Marquage des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers
+###### Art. 10[^18] Marquage des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers
 
-<sup>1</sup> Quiconque met en circulation ou fournit une voiture de tourisme fabriquée en série, une voiture de livraison fabriquée en série ou un tracteur à sellette léger fabriqué en série au sens de l’art. 11, al. 2, let. a, e ou i de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)[^17] dont le kilométrage ne dépasse pas 2000 kilomètres (voiture de tourisme neuve, voiture de livraison neuve ou tracteur à sellette léger neuf) doit appliquer un marquage indiquant la consommation d’énergie et d’autres caractéristiques selon l’annexe 4.1.
+<sup>1</sup> Quiconque met en circulation ou fournit une voiture de tourisme fabriquée en série, une voiture de livraison fabriquée en série ou un tracteur à sellette léger fabriqué en série au sens de l’art. 11, al. 2, let. a, e ou i de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)[^19] dont le kilométrage ne dépasse pas 2000 kilomètres (voiture de tourisme neuve, voiture de livraison neuve ou tracteur à sellette léger neuf) doit appliquer un marquage indiquant la consommation d’énergie et d’autres caractéristiques selon l’annexe 4.1.
 
 <sup>2</sup> Quiconque met en circulation ou fournit une voiture de tourisme fabriquée en série, une voiture de livraison fabriquée en série ou un tracteur à sellette léger fabriqué en série dont le kilométrage dépasse 2000 kilomètres avec un marquage selon l’annexe 4.1, doit utiliser les indications valables au moment du marquage.
 
@@ -139,7 +139,7 @@ Les laboratoires d’essai et d’évaluation de la conformité qui établissent
 
 <sup>2</sup> L’Office fédéral des routes fournit les données nécessaires.
 
-<sup>3</sup> L’OFEN crée des bases de données et établit des listes comportant des indications de l’annexe 4.1, ch. 1 à 3, pour les voitures de tourisme actuelles fabriquées en série qui sont mises en circulation ou fournies. Il établit notamment des classements en fonction de la consommation d’énergie et des émissions de CO<sub>2</sub>. Il s’appuie pour ce faire sur l’annexe II de la directive 1999/94/CE[^18].[^19]
+<sup>3</sup> L’OFEN crée des bases de données et établit des listes comportant des indications de l’annexe 4.1, ch. 1 à 3, pour les voitures de tourisme actuelles fabriquées en série qui sont mises en circulation ou fournies. Il établit notamment des classements en fonction de la consommation d’énergie et des émissions de CO<sub>2</sub>. Il s’appuie pour ce faire sur l’annexe II de la directive 1999/94/CE[^20].[^21]
 
 <sup>4</sup> L’OFEN fournit sur internet les informations tirées des bases de données ainsi que les listes visées à l’al. 3, et il les met à jour régulièrement.
 
@@ -147,26 +147,26 @@ Les laboratoires d’essai et d’évaluation de la conformité qui établissent
 
 <sup>1</sup>
 
-Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) édicte les dispositions suivantes relatives à l’annexe 4.1:[^20]
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) édicte les dispositions suivantes relatives à l’annexe 4.1:[^22]
 
 - a. il fixe les limites des catégories d’efficacité énergétique;
-- b.[^21] il établit la moyenne des émissions de CO<sub>2</sub> en fonction des voitures de tourisme fabriquées en série immatriculées pour la première fois;
+- b.[^23] il établit la moyenne des émissions de CO<sub>2</sub> en fonction des voitures de tourisme fabriquées en série immatriculées pour la première fois;
 - c. il détermine les facteurs permettant de calculer les équivalents essence et les équivalents essence d’énergie primaire ainsi que les émissions de CO<sub>2</sub> liées à la fourniture de carburant ou d’électricité. Il tient compte de l’état le plus récent des connaissances scientifiques et techniques ainsi que des évolutions internationales;
-- d.[^22] …
+- d.[^24] …
 
 <sup>2</sup> Il adapte chaque année les spécifications visées à l’al. 1. Les adaptations sont publiées au plus tard le 31 juillet de l’année en cours et elles entrent en vigueur le 1er janvier de l’année suivante.
 
-<sup>3</sup> On entend par voitures de tourisme immatriculées pour la première fois, les voitures de tourisme qui doivent afficher leur consommation d’énergie (art. 97, al. 4, OETV[^23]) et qui ont été immatriculées pour la première fois en Suisse durant l’année précédant le 31 mai (y compris) de l’année précédente.[^24]
+<sup>3</sup> On entend par voitures de tourisme immatriculées pour la première fois, les voitures de tourisme qui doivent afficher leur consommation d’énergie (art. 97, al. 4, OETV[^25]) et qui ont été immatriculées pour la première fois en Suisse durant l’année précédant le 31 mai (y compris) de l’année précédente.[^26]
 
-###### Art. 12a[^25]
+###### Art. 12a[^27]
 
-###### Art. 13[^26] Mise en circulation et fourniture de pneumatiques
+###### Art. 13[^28] Mise en circulation et fourniture de pneumatiques
 
-Quiconque importe, met en circulation ou fournit en Suisse des pneumatiques des classes C1, C2 ou C3 selon le règlement (UE) 2020/740[^27] doit satisfaire aux exigences visées à l’annexe 4.2.[^28]
+Quiconque importe, met en circulation ou fournit en Suisse des pneumatiques des classes C1, C2 ou C3 selon le règlement (UE) 2020/740[^29] doit satisfaire aux exigences visées à l’annexe 4.2.[^30]
 
 # Chapitre 3 Exécution
 
-###### Art. 14[^29] Contrôles et mesures
+###### Art. 14[^31] Contrôles et mesures
 
 <sup>1</sup> L’OFEN contrôle de manière appropriée et dans la mesure voulue si les installations, véhicules et appareils fabriqués en série ainsi que leurs composants fabriqués en série sont mis en circulation et fournis conformément aux prescriptions de la présente ordonnance. À cet effet, il effectue des contrôles par échantillonnage et il examine la situation lorsqu’il y a des éléments laissant raisonnablement présumer des irrégularités.
 
@@ -176,23 +176,27 @@ Dans le cadre de ces contrôles, il peut notamment:
 
 - a. exiger des fabricants, des importateurs et des commerçants l’accès aux documents et informations nécessaires au contrôle;
 - b. accéder aux terrains, aux bâtiments, aux entreprises, aux locaux, aux installations et aux autres infrastructures durant les horaires de travail usuels;
-- c.[^30] ordonner une expertise énergétique d’installations et d’appareils (vérification de la conformité); les fabricants, les importateurs et les commerçants mettent gratuitement à disposition de l’OFEN les installations et appareils requis à cet effet.
+- c.[^32] ordonner une vérification de la conformité; les fabricants, les importateurs et les commerçants mettent gratuitement à disposition de l’OFEN les installations et appareils requis à cet effet.
+
+<sup>2bis</sup> Il peut demander à l’Office fédéral de la douane et de la sécurité des frontières de lui transmettre des renseignements sur les importations d’installations et d’appareils pendant une période déterminée.[^33]
 
 <sup>3</sup>
 
-Lorsque le contrôle fait apparaître une infraction à la présente ordonnance, l’OFEN décide des mesures appropriées. Il peut notamment:
+Lorsque le contrôle fait apparaître une infraction à la présente ordonnance, l’OFEN ordonne les mesures appropriées. Il peut notamment:[^34]
 
 - a. interdire la mise en circulation et la fourniture de l’installation, du véhicule, de l’appareil ou du composant concernés;
 - b. ordonner qu’il soit remédié au manquement ou ordonner le retrait, la mise sous séquestre ou la confiscation de l’installation, du véhicule, de l’appareil ou du composant concernés;
 - c. publier les mesures qu’il a prises.
 
-<sup>4</sup> Si le contrôle révèle que les installations ou les appareils ne sont pas conformes aux exigences de la présente ordonnance, la personne qui a mis en circulation ou fourni l’objet en cause supporte les frais générés dans le cadre de l’expertise.[^31]
+<sup>4</sup> Si le contrôle révèle que les installations ou les appareils ne sont pas conformes aux exigences de la présente ordonnance, la personne qui a mis en circulation ou fourni l’objet en cause supporte les frais générés dans le cadre de l’expertise.[^35]
 
-###### Art. 15[^32]
+<sup>5</sup> Lorsque les prescriptions de la présente ordonnance concernent l’efficacité dans l’utilisation des ressources, il incombe à l’Office fédéral de l’environnement d’effectuer le contrôle et d’ordonner les mesures.[^36]
+
+###### Art. 15[^37]
 
 # Chapitre 4 Dispositions pénales
 
-###### Art. 16[^33]
+###### Art. 16[^38]
 
 Sera puni conformément à l’art. 70, al. 1, let. g, et 2, LEne quiconque aura apposé des étiquettes, des signes, des symboles ou des inscriptions sur des produits non soumis à la présente ordonnance, susceptibles d’entraîner une confusion avec:
 
@@ -205,9 +209,9 @@ Sera puni conformément à l’art. 70, al. 1, let. g, et 2, LEne quiconque aura
 
 La modification d’autres actes est réglée dans l’annexe 5.
 
-###### Art. 17a[^34] Disposition transitoire ad art. 12
+###### Art. 17a[^39] Disposition transitoire ad art. 12
 
-<sup>1</sup> Pour les voitures de tourisme qui ne disposent pas encore de valeurs mesurées conformément à la procédure de mesure actuelle visée à l’art. 97, al. 5, OETV[^35], le DETEC peut prévoir des catégories d’efficacité énergétique spécifiques et un marquage spécial.
+<sup>1</sup> Pour les voitures de tourisme qui ne disposent pas encore de valeurs mesurées conformément à la procédure de mesure actuelle visée à l’art. 97, al. 5, OETV[^40], le DETEC peut prévoir des catégories d’efficacité énergétique spécifiques et un marquage spécial.
 
 <sup>2</sup> Les spécifications visées à l’art. 12, al. 1, sont publiées, en 2019, au plus tard le 30 novembre et entrent en vigueur le 1<sup>er</sup> janvier 2020.
 
@@ -223,7 +227,7 @@ Annexe 1.1
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique aux appareils de réfrigération alimentés par le secteur ayant un volume total supérieur à 10 litres et inférieur ou égal à 1500 litres, conformément à l’art. 1, al. 1, du règlement (UE) 2019/2019[^36].
+- 1.1 La présente annexe s’applique aux appareils de réfrigération alimentés par le secteur ayant un volume total supérieur à 10 litres et inférieur ou égal à 1500 litres, conformément à l’art. 1, al. 1, du règlement (UE) 2019/2019[^41].
 - 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 2, du règlement (UE) 2019/2019.
 - 1.3 Les définitions figurant à l’art. 2 du règlement (UE) 2019/2019 sont applicables.
 
@@ -234,7 +238,7 @@ Annexe 1.1
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des appareils de réfrigération visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) 2019/2019 et aux annexes II et IV du règlement délégué (UE) 2019/2016[^37]; la documentation technique doit inclure les résultats des calculs et des mesures.
+- 3.1 Les caractéristiques énergétiques des appareils de réfrigération visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) 2019/2019 et aux annexes II et IV du règlement délégué (UE) 2019/2016[^42]; la documentation technique doit inclure les résultats des calculs et des mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un appareil de réfrigération sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe IV, ch. 2, du règlement (UE) 2019/2019 ainsi qu’à l’annexe IX, ch. 2, du règlement délégué (UE) 2019/2016.
 
 ## 4 Indication de la consommation d’énergie et marquage
@@ -251,7 +255,7 @@ Annexe 1.2
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique aux lave-linge et lave-linge séchants domestiques alimentés par le secteur visés à l’art. 1, al. 1, du règlement (UE) 2019/2023[^38].
+- 1.1 La présente annexe s’applique aux lave-linge et lave-linge séchants domestiques alimentés par le secteur visés à l’art. 1, al. 1, du règlement (UE) 2019/2023[^43].
 - 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 2, du règlement (UE) 2019/2023.
 - 1.3 Les appareils visés à l’art. 1, al. 3, du règlement (UE) 2019/2023 ne sont pas soumis aux exigences de l’annexe II, art. 1 à 6, et 9, ch. 1, let. a et c, ch. 2, let. i et vii, du règlement (UE) 2019/2023.
 - 1.4 Les définitions figurant à l’art. 2 du règlement (UE) 2019/2023 sont applicables.
@@ -262,7 +266,7 @@ Annexe 1.2
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des lave-linge et lave-linge séchants domestiques visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II, III et VI du règlement (UE) 2019/2023 ainsi qu’aux annexes II, IV et VI du règlement délégué (UE) 2019/2014[^39]; la documentation technique doit inclure les résultats des calculs et des mesures.
+- 3.1 Les caractéristiques énergétiques des lave-linge et lave-linge séchants domestiques visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II, III et VI du règlement (UE) 2019/2023 ainsi qu’aux annexes II, IV et VI du règlement délégué (UE) 2019/2014[^44]; la documentation technique doit inclure les résultats des calculs et des mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un lave-linge domestique ou un lave-linge séchant domestique sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe IV, ch. 2, du règlement (UE) 2019/2023 ainsi qu’à l’annexe IX, ch. 2, du règlement délégué (UE) 2019/2014.
 
 ## 4 Indication de la consommation d’énergie et marquage
@@ -279,29 +283,29 @@ Annexe 1.3
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique aux sèche-linge domestiques à tambour alimentés par le secteur visés à l’art. 1, al. 1 et 3, du règlement (UE) 2023/2533[^40].
+- 1.1 La présente annexe s’applique aux sèche-linge domestiques à tambour alimentés par le secteur visés à l’art. 1, al. 1 et 3, du règlement (UE) 2023/2533[^45].
 - 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 2, du règlement (UE) 2023/2533.
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) 2023/2533 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
-- 2.1 Les sèche-linge domestiques à tambour visés au ch. 1 peuvent être mis en circulation ou fournis si leur IEE déterminé selon l’annexe III, section 1, du règlement (UE) 2023/2533 ne dépasse pas 60 et s’ils remplissent les exigences visées aux art. 6 et 7 et à l’annexe II du règlement (UE) 2023/2533.
-- 2.2 Cette règle ne concerne pas les sèche-linge domestiques à tambour visés au ch. 1, conçus pour un usage dans des espaces communs d’immeubles collectifs et qui ont une performance de séchage supérieure à 4 kg par heure (durée du programme coton standard à pleine charge). Ceux‑ci peuvent être mis en circulation ou fournis s’ils remplissent les exigences visées aux art. 3, 6 et 7 et à l’annexe II du règlement (UE) 2023/2533.
+- 2.1 Les sèche-linge domestiques à tambour visés au ch. 1 peuvent être mis en circulation ou fournis si leur IEE déterminé selon l’annexe III, section 1, du règlement (UE) 2023/2533 ne dépasse pas 60 et s’ils remplissent les exigences visées à l’art. 7 et à l’annexe II du règlement (UE) 2023/2533.
+- 2.2 Cette règle ne concerne pas les sèche-linge domestiques à tambour visés au ch. 1, conçus pour un usage dans des espaces communs d’immeubles collectifs et qui ont une performance de séchage supérieure à 4 kg par heure (programme éco à pleine charge). Ceux‑ci peuvent être mis en circulation ou fournis s’ils remplissent les exigences visées aux art. 3 et 7 et à l’annexe II du règlement (UE) 2023/2533.
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques des sèche-linge domestiques à tambour visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II, III et VI du règlement (UE) 2023/2533 et aux annexes II, IV et X du règlement délégué (UE) 2023/2534[^41]; la documentation technique doit inclure les résultats des calculs et mesures.
-- 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un sèche-linge domestique à tambour sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues aux annexes IV, pt. 3, du règlement (UE) 2023/2533 et aux annexes VI et IX, pt. 4, du règlement délégué (UE) 2023/2534.
+- 3.1 Les caractéristiques énergétiques des sèche-linge domestiques à tambour visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II, III et VI du règlement (UE) 2023/2533 et aux annexes II, IV et X du règlement délégué (UE) 2023/2534[^46]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un sèche-linge domestique à tambour sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues aux annexes IV, pt. 3, du règlement (UE) 2023/2533 et à l’annexe IX, pt. 4, du règlement délégué (UE) 2023/2534.
 
 ## 4 Indication de la consommation d’énergie et marquage
 
-- 4.1 À l’exception des emblèmes de l’UE et du code QR, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes I à IV, VI et X du règlement délégué (UE) 2023/2534, exception faite des prescriptions visant l’enregistrement de la fiche d’information sur le produit et de la documentation technique dans la base de données sur les produits de l’UE. Si des emblèmes de l’UE et des codes QR ont été apposés conformément aux prescriptions de l’UE, ils peuvent être conservés.
+- 4.1 À l’exception des emblèmes de l’UE et du code QR, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes I à IV, VI, VIa et X du règlement délégué (UE) 2023/2534, exception faite des prescriptions visant l’enregistrement de la fiche d’information sur le produit et de la documentation technique dans la base de données sur les produits de l’UE. Si des emblèmes de l’UE et des codes QR ont été apposés conformément aux prescriptions de l’UE, ils peuvent être conservés.
 - 4.2 Les prescriptions relatives aux informations devant être mentionnées dans les publicités visuelles, le matériel promotionnel technique et la vente à distance doivent être conformes à l’annexe VII du règlement délégué (UE) 2023/2534.
 - 4.3 Les informations à fournir en cas de vente sur Internet doivent être conformes à l’annexe VIII du règlement délégué (UE) 2023/2534.
 
 ## 5 Dispositions transitoires
 
-- Les sèche-linge domestiques à tambour ne satisfaisant pas aux exigences qui prennent effet le 1<sup>er</sup> juillet 2025 ne peuvent plus être mis en circulation à compter de cette date. Ils peuvent être fournis jusqu’au 30 juin 2026 au plus tard.
+- Les sèche-linge domestiques à tambour ne satisfaisant pas aux exigences qui prennent effet le 1<sup>er</sup> janvier 2027 ne peuvent plus être mis en circulation à compter de cette date. Ils peuvent être fournis jusqu’au 31 décembre 2027 au plus tard.
 
 Annexe 1.4
 
@@ -313,7 +317,7 @@ Annexe 1.5
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique aux lave-vaisselle domestiques alimentés par le secteur visés à l’art. 1, al. 1, du règlement (UE) 2019/2022[^42].
+- 1.1 La présente annexe s’applique aux lave-vaisselle domestiques alimentés par le secteur visés à l’art. 1, al. 1, du règlement (UE) 2019/2022[^47].
 - 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 2, du règlement (UE) 2019/2022.
 - 1.3 Les définitions figurant à l’art. 2 du règlement (UE) 2019/2022 sont applicables.
 
@@ -323,7 +327,7 @@ Annexe 1.5
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des lave-vaisselle visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) 2019/2022 et aux annexes II et IV du règlement délégué (UE) 2019/2017[^43]; la documentation technique doit inclure les résultats des calculs et des mesures.
+- 3.1 Les caractéristiques énergétiques des lave-vaisselle visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) 2019/2022 et aux annexes II et IV du règlement délégué (UE) 2019/2017[^48]; la documentation technique doit inclure les résultats des calculs et des mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un lave-vaisselle domestique sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe IV, ch. 2, du règlement (UE) 2019/2022 ainsi qu’à l’annexe IX, ch. 2, du règlement délégué (UE) 2019/2017.
 
 ## 4 Indication de la consommation d’énergie et marquage
@@ -344,7 +348,7 @@ Annexe 1.6
 - 1.2
   Elle ne s’applique pas:
   - a. aux fours pouvant être alimentés par d’autres sources d’énergie.
-  - b. aux fours visés à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 66/2014[^44].
+  - b. aux fours visés à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 66/2014[^49].
 - 1.3 Les définitions figurant à l’art. 2 du règlement (UE) n<sup>o</sup> 66/2014 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
@@ -353,12 +357,12 @@ Annexe 1.6
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des fours électriques domestiques visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées à l’annexe I, ch. 2.1, et à l’annexe II, ch. 1, du règlement (UE) n<sup>o</sup> 66/2014[^45]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.1 Les caractéristiques énergétiques des fours électriques domestiques visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées à l’annexe I, ch. 2.1, et à l’annexe II, ch. 1, du règlement (UE) n<sup>o</sup> 66/2014[^50]; la documentation technique doit inclure les résultats des calculs et mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un four électrique domestique sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe III, ch. 2, du règlement (UE) n<sup>o</sup> 66/2014.
 
 ## 4 Indication de la consommation d’énergie et marquage
 
-- 4.1 À l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes I à VI du règlement délégué (UE) n<sup>o</sup> 65/2014[^46]. Si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE.
+- 4.1 À l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes I à VI du règlement délégué (UE) n<sup>o</sup> 65/2014[^51]. Si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE.
 - 4.2 Les informations à fournir en cas de vente sur Internet doivent être conformes à l’annexe VII du règlement délégué (UE) n<sup>o</sup> 65/2014.
 
 Annexe 1.7
@@ -370,7 +374,7 @@ Annexe 1.7
 ## 1 Champ d’application
 
 - 1.1 La présente annexe s’applique aux hottes domestiques alimentées par le secteur, également lorsqu’elles sont vendues à des fins non domestiques.
-- 1.2 Les définitions figurant à l’art. 2 du règlement (UE) n<sup>o</sup> 66/2014[^47] sont applicables.
+- 1.2 Les définitions figurant à l’art. 2 du règlement (UE) n<sup>o</sup> 66/2014[^52] sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
@@ -379,12 +383,12 @@ Annexe 1.7
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des hottes visées au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées à l’annexe I, ch. 1.3 et 2.3, et à l’annexe II, ch. 3, du règlement (UE) n<sup>o</sup> 66/2014[^48]; la documentation technique doit inclure les résultats des calculs et mesures.
-- 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste une hotte domestique sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe III, ch. 2, du règlement (UE) n<sup>o</sup> 66/2014.
+- 3.1 Les caractéristiques énergétiques des hottes visées au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées à l’annexe I, ch. 1.3 et 2.3, et à l’annexe II, ch. 3, du règlement (UE) n<sup>o</sup> 66/2014 ainsi qu’à l’annexe II, ch. 2, du règlement délégué (UE) n<sup>o</sup> 65/2014[^53]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste une hotte domestique sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe III, ch. 2, du règlement (UE) n<sup>o</sup> 66/2014 et à l’annexe VIII, ch. 2, du règlement délégué (UE) n<sup>o</sup> 65/2014.
 
 ## 4 Indication de la consommation d’énergie et marquage
 
-- 4.1 À l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes I à VI du règlement délégué (UE) n<sup>o</sup> 65/2014[^49]. Si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE.
+- 4.1 À l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes I à VI du règlement délégué (UE) n<sup>o</sup> 65/2014. Si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE.
 - 4.2 En ce qui concerne le calendrier d’entrée en vigueur de nouvelles étiquettes ainsi que leur format, est applicable l’art. 3, ch. 3, du règlement délégué (UE) n<sup>o</sup> 65/2014.
 - 4.3 Les informations à fournir en cas de vente sur Internet doivent être conformes à l’annexe VII du règlement délégué (UE) n<sup>o</sup> 65/2014.
 
@@ -402,16 +406,16 @@ Annexe 1.8
 ## 1 Champ d’application
 
 - 1.1 La présente annexe s’applique aux aspirateurs alimentés par le secteur, y compris aux aspirateurs hybrides.
-- 1.2 Elle ne s’applique pas aux aspirateurs visés à l’art. 1, al. 2, du règlement (CE) n<sup>o</sup> 666/2013[^50].
+- 1.2 Elle ne s’applique pas aux aspirateurs visés à l’art. 1, al. 2, du règlement (CE) n<sup>o</sup> 666/2013[^54].
 - 1.3 Les définitions figurant à l’art. 2 du règlement (UE) n<sup>o</sup> 666/2013 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
-- Les aspirateurs visés au ch. 1 peuvent être mis en circulation ou fournis s’ils remplissent les exigences fixées à l’annexe I du règlement (UE) n<sup>o</sup> 666/2013[^51].
+- Les aspirateurs visés au ch. 1 peuvent être mis en circulation ou fournis s’ils remplissent les exigences fixées à l’annexe I du règlement (UE) n<sup>o</sup> 666/2013[^55].
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des aspirateurs visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes I et II du règlement (UE) n<sup>o</sup> 666/2013[^52]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.1 Les caractéristiques énergétiques des aspirateurs visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes I et II du règlement (UE) n<sup>o</sup> 666/2013[^56]; la documentation technique doit inclure les résultats des calculs et mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un aspirateur sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe III, ch. 2, du règlement (UE) n<sup>o</sup> 666/2013.
 
 Annexes 1.9 à 1.11
@@ -424,7 +428,7 @@ Annexe 1.12
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique aux dispositifs d’affichage électroniques visés à l’art. 1, al. 1, du règlement (UE) 2019/2021[^53].
+- 1.1 La présente annexe s’applique aux dispositifs d’affichage électroniques visés à l’art. 1, al. 1, du règlement (UE) 2019/2021[^57].
 - 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 2, du règlement (UE) 2019/2021.
 - 1.3 Les appareils visés à l’art. 1, al. 3, du règlement (UE) 2019/2021 ne sont pas soumis aux exigences de l’annexe II, parties A et B.
 - 1.4 Les définitions figurant à l’art. 2 du règlement (UE) 2019/2021 sont applicables.
@@ -435,7 +439,7 @@ Annexe 1.12
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des dispositifs d’affichage électroniques visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) 2019/2021 et à l’annexe IX, ch. 2, du règlement délégué (UE) 2019/2013[^54]; la documentation technique doit inclure les résultats des calculs et des mesures.
+- 3.1 Les caractéristiques énergétiques des dispositifs d’affichage électroniques visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) 2019/2021 et à l’annexe IX, ch. 2, du règlement délégué (UE) 2019/2013[^58]; la documentation technique doit inclure les résultats des calculs et des mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un dispositif d’affichage électronique sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe IV, ch. 1, du règlement (UE) 2019/2021 ainsi qu’à l’annexe IX, ch. 2, du règlement délégué (UE) 2019/2013.
 
 ## 4 Indication de la consommation d’énergie et marquage
@@ -453,21 +457,21 @@ Annexe 1.13
 ## 1 Champ d’application
 
 - 1.1 La présente annexe s’applique aux climatiseurs alimentés par le secteur dont la puissance nominale est inférieure ou égale à 12 kW et aux ventilateurs de confort alimentés par le secteur dont la puissance électrique absorbée est inférieure ou égale à 125 W.
-- 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 206/2012[^55].
+- 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 206/2012[^59].
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) n<sup>o</sup> 206/2012 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
-- Les climatiseurs et les ventilateurs de confort visés au ch. 1 peuvent être mis en circulation ou fournis s’ils remplissent les exigences fixées à l’art. 3 et à l’annexe I du règlement (UE) n<sup>o</sup> 206/2012[^56].
+- Les climatiseurs et les ventilateurs de confort visés au ch. 1 peuvent être mis en circulation ou fournis s’ils remplissent les exigences fixées à l’art. 3 et à l’annexe I du règlement (UE) n<sup>o</sup> 206/2012[^60].
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des climatiseurs et des ventilateurs de confort visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes I et II du règlement (UE) n<sup>o</sup> 206/2012[^57]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.1 Les caractéristiques énergétiques des climatiseurs et des ventilateurs de confort visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes I et II du règlement (UE) n<sup>o</sup> 206/2012[^61]; la documentation technique doit inclure les résultats des calculs et mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un climatiseur ou un ventilateur sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe III, ch. 2, du règlement (UE) n<sup>o</sup> 206/2012.
 
 ## 4 Indication de la consommation d’énergie et marquage
 
-- 4.1 À l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes II à VII du règlement délégué (UE) n<sup>o</sup> 626/2011[^58]. Si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE.
+- 4.1 À l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes II à VII du règlement délégué (UE) n<sup>o</sup> 626/2011[^62]. Si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE.
 - 4.2 En ce qui concerne le calendrier d’entrée en vigueur de nouvelles étiquettes ainsi que leur format, est applicable l’art. 3, ch. 4, du règlement délégué (UE) n<sup>o</sup> 626/2011.
 - 4.3 Les informations à fournir en cas de vente sur Internet doivent être conformes à l’annexe IX du règlement délégué (UE) n<sup>o</sup> 626/2011.
 
@@ -490,25 +494,25 @@ Annexe 1.14
   - c. aux refroidisseurs industriels fonctionnant à basse ou moyenne température.
 - 1.2
   Elle ne s’applique pas:
-  - a. aux armoires frigorifiques mentionnées à l’art. 1, al. 1, let. a à o, du règlement (UE) 2015/1095[^59];
+  - a. aux armoires frigorifiques mentionnées à l’art. 1, al. 1, let. a à o, du règlement (UE) 2015/1095[^63];
   - b. aux groupes de condensation mentionnés à l’art. 1, al. 2, let. a à c, du règlement (UE) 2015/1095;
   - c. aux refroidisseurs industriels mentionnés à l’art. 1, al. 3, let. a à d, du règlement (UE) 2015/1095.
 - 1.3 Les définitions figurant à l’art. 2 et l’annexe I du règlement (UE) n<sup>o</sup> 2015/1095 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
-- 2.1 Les appareils visés au ch. 1 peuvent être mis en circulation et fournis s’ils satisfont aux exigences de l’art. 3 du règlement (UE) 2015/1095[^60].
+- 2.1 Les appareils visés au ch. 1 peuvent être mis en circulation et fournis s’ils satisfont aux exigences de l’art. 3 du règlement (UE) 2015/1095[^64].
 - 2.2 À partir du 1<sup>er</sup> juillet 2018, sont applicables pour les appareils visés au ch. 1.1, let. b et c, les exigences de l’art. 3, al. 4, let. c, du règlement (UE) 2015/1095.
 - 2.3 À partir du 1<sup>er</sup> juillet 2019, sont applicables pour les appareils visés au ch. 1.1, let. a, les exigences de l’art. 3, al. 4, let. d, du règlement (UE) 2015/1095.
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des appareils visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II à VIII du règlement (UE) 2015/1095[^61]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.1 Les caractéristiques énergétiques des appareils visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II à VIII du règlement (UE) 2015/1095[^65]; la documentation technique doit inclure les résultats des calculs et mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un appareil sur la base des directives et des méthodes décrites au ch. 3.1; les valeurs mesurées doivent respecter les conditions du ch. 2 des annexes IX, X ou XI du règlement (UE) 2015/1095.
 
 ## 4 Indication de la consommation d’énergie et marquage
 
-- 4.1 À l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes II à VI du règlement délégué (UE) 2015/1094[^62]. Si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE.
+- 4.1 À l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes II à VI du règlement délégué (UE) 2015/1094[^66]. Si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE.
 - 4.2 En ce qui concerne le calendrier d’entrée en vigueur de nouvelles étiquettes ainsi que leur format, est applicable l’art. 3, ch. 2, du règlement délégué (UE) 2015/1094.
 - 4.3 Les informations à fournir en cas de vente sur Internet doivent être conformes à l’annexe VII du règlement délégué (UE) 2015/1094.
 
@@ -526,25 +530,25 @@ Annexe 1.15
 ## 1 Champ d’application
 
 - 1.1 La présente annexe s’applique aux chauffe-eau ayant une puissance thermique nominale inférieure ou égale à 400 kW et aux ballons d’eau chaude ayant un volume de stockage inférieur ou égal à 2000 litres.
-- 1.2 Elle ne s’applique pas aux chauffe-eau et aux ballons d’eau chaude visés à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 814/2013[^63].
+- 1.2 Elle ne s’applique pas aux chauffe-eau et aux ballons d’eau chaude visés à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 814/2013[^67].
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) n<sup>o</sup> 814/2013 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
-- 2.1 Les chauffe-eau visés au ch. 1 peuvent être mis en circulation ou fournis s’ils satisfont aux exigences de l’art. 3 et de l’annexe II du règlement (UE) n<sup>o</sup> 814/2013[^64].
-- 2.2 Les chauffe-eau électriques conventionnels visés au ch. 1 ayant un volume de stockage égal ou supérieur à 150 litres peuvent être mis en circulation ou fournis seulement si leur efficacité énergétique pour le chauffage de l’eau n’est pas inférieure aux valeurs admises pour les appareils de la classe B au sens de l’annexe II, ch. 1, du règlement délégué (UE) n<sup>o</sup> 812/2013[^65]. Cette règle ne s’applique pas aux chauffe-eau intégrables dont les dimensions relèvent du système suisse de mesure (norme SMS).
+- 2.1 Les chauffe-eau visés au ch. 1 peuvent être mis en circulation ou fournis s’ils satisfont aux exigences de l’art. 3 et de l’annexe II du règlement (UE) n<sup>o</sup> 814/2013[^68].
+- 2.2 Les chauffe-eau électriques conventionnels visés au ch. 1 ayant un volume de stockage égal ou supérieur à 150 litres peuvent être mis en circulation ou fournis seulement si leur efficacité énergétique pour le chauffage de l’eau n’est pas inférieure aux valeurs admises pour les appareils de la classe B au sens de l’annexe II, ch. 1, du règlement délégué (UE) n<sup>o</sup> 812/2013[^69]. Cette règle ne s’applique pas aux chauffe-eau intégrables dont les dimensions relèvent du système suisse de mesure (norme SMS).
 - 2.3 Les ballons d’eau chaude ayant un volume de stockage inférieur ou égal à 500 litres peuvent être mis en circulation ou fournis si leurs pertes statiques sont inférieures ou égales à celles admises pour les appareils de la classe B au sens de l’annexe II, ch. 2, du règlement délégué (UE) n<sup>o</sup> 812/2013.
 - 2.4 Les ballons d’eau chaude ayant un volume de stockage supérieur à 500 litres et inférieur ou égal à 2000 litres peuvent être mis en circulation ou fournis s’ils satisfont aux exigences de l’annexe II, ch. 2, du règlement délégué (UE) n<sup>o</sup> 814/2013.
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques des chauffe-eau et des ballons d’eau chaude visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II à IV du règlement (UE) n<sup>o</sup> 814/2013[^66]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.1 Les caractéristiques des chauffe-eau et des ballons d’eau chaude visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II à IV du règlement (UE) n<sup>o</sup> 814/2013[^70]; la documentation technique doit inclure les résultats des calculs et mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un chauffe-eau et un ballon d’eau chaude sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe V, ch. 2, du règlement (UE) n<sup>o</sup> 814/2013.
 
 ## 4 Indication de la consommation d’énergie et marquage
 
 -
-  En ce qui concerne les appareils visés à l’art. 1 du règlement délégué (UE) n<sup>o</sup> 812/2013[^67], les règles suivantes s’appliquent:
+  En ce qui concerne les appareils visés à l’art. 1 du règlement délégué (UE) n<sup>o</sup> 812/2013[^71], les règles suivantes s’appliquent:
   - a. à l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes II à VIII du règlement délégué (UE) n<sup>o</sup> 812/2013. Si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE;
   - b. en ce qui concerne le calendrier d’entrée en vigueur de nouvelles étiquettes ainsi que leur format, est applicable l’art. 3 du règlement délégué (UE) n<sup>o</sup> 812/2013;
   - c. les informations à fournir en cas de vente sur Internet doivent être conformes à l’annexe X du règlement délégué (UE) n<sup>o</sup> 812/2013.
@@ -562,26 +566,26 @@ Annexe 1.16
 ## 1 Champ d’application
 
 - 1.1 La présente annexe s’applique aux dispositifs de chauffage des locaux et aux dispositifs de chauffage mixtes (chauffage et eau chaude) d’une puissance thermique nominale inférieure ou égale à 400 kW.
-- 1.2 Elle ne s’applique pas aux dispositifs de chauffage et aux générateurs de chaleur visés à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 813/2013[^68].
+- 1.2 Elle ne s’applique pas aux dispositifs de chauffage et aux générateurs de chaleur visés à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 813/2013[^72].
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) n<sup>o</sup> 813/2013 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
-- 2.1 Les dispositifs de chauffage des locaux et les dispositifs de chauffage mixtes visés au ch. 1 peuvent être mis en circulation ou fournis s’ils satisfont aux exigences de l’art. 3 et de l’annexe II du règlement (UE) n<sup>o</sup> 813/2013[^69].
+- 2.1 Les dispositifs de chauffage des locaux et les dispositifs de chauffage mixtes visés au ch. 1 peuvent être mis en circulation ou fournis s’ils satisfont aux exigences de l’art. 3 et de l’annexe II du règlement (UE) n<sup>o</sup> 813/2013[^73].
 - 2.2 À compter du 1<sup>er</sup> janvier 2024, les dispositifs électriques de chauffage des locaux avec chaudière et les dispositifs électriques de chauffage mixtes avec chaudière visés au ch. 1 peuvent être mis en circulation ou fournis si leur efficacité énergétique saisonnière pour le chauffage des locaux déterminée selon l’annexe III du règlement (UE) n<sup>o</sup> 813/2013 est supérieure à 40 %. Cette règle ne s’applique ni aux appareils destinés aux ouvrages de protection souterrains ni aux ouvrages militaires souterrains.
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques des dispositifs de chauffage de locaux et des dispositifs de chauffage mixtes visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) n<sup>o</sup> 813/2013[^70]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.1 Les caractéristiques des dispositifs de chauffage de locaux et des dispositifs de chauffage mixtes visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) n<sup>o</sup> 813/2013[^74]; la documentation technique doit inclure les résultats des calculs et mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un dispositif de chauffage des locaux et un dispositif de chauffage mixte sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe IV, ch. 2, du règlement (UE) n<sup>o</sup> 813/2013.
 
 ## 4 Indication de la consommation d’énergie et marquage
 
 -
-  En ce qui concerne les appareils visés à l’art. 1 du règlement délégué (UE) n<sup>o</sup> 811/2013[^71], les règles suivantes s’appliquent:
+  En ce qui concerne les appareils visés à l’art. 1 du règlement délégué (UE) n<sup>o</sup> 811/2013[^75], les règles suivantes s’appliquent:
   - a. à l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux exigences des annexes II, III, ch. 1 (dispositifs de chauffage des locaux), 2 (dispositifs mixtes) et 5 à 10, IV à VII et IX du règlement délégué (UE) n<sup>o</sup> 811/2013. Si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE;
   - b. en ce qui concerne le calendrier d’entrée en vigueur des nouvelles étiquettes ainsi que leur format, est applicable l’art. 3 du règlement délégué (UE) n<sup>o</sup> 811/2013;
-  - c. les indications visées à l’annexe II, ch. 5, let. c, du règlement (UE) n<sup>o</sup> 813/2013[^72] doivent être inscrites durablement sur les dispositifs de chauffage.
+  - c. les indications visées à l’annexe II, ch. 5, let. c, du règlement (UE) n<sup>o</sup> 813/2013[^76] doivent être inscrites durablement sur les dispositifs de chauffage.
 
 ## 5 Dispositions transitoires
 
@@ -596,22 +600,22 @@ Annexe 1.17
 ## 1 Champ d’application
 
 - 1.1 La présente annexe s’applique aux unités de ventilation.
-- 1.2 Elle ne s’applique pas aux unités de ventilation visées à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 1253/2014[^73].
+- 1.2 Elle ne s’applique pas aux unités de ventilation visées à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 1253/2014[^77].
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) n<sup>o</sup> 1253/2014 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
-- 2.1 Les unités de ventilation résidentielles visées au ch. 1 peuvent être mises en circulation ou fournies si elles satisfont aux exigences de l’annexe II du règlement (UE) n<sup>o</sup> 1253/2014[^74].
+- 2.1 Les unités de ventilation résidentielles visées au ch. 1 peuvent être mises en circulation ou fournies si elles satisfont aux exigences de l’annexe II du règlement (UE) n<sup>o</sup> 1253/2014[^78].
 - 2.2 Les unités de ventilation non résidentielles visées au ch. 1 peuvent être mises en circulation ou fournies si elles satisfont aux exigences de l’annexe III du règlement (UE) n<sup>o</sup> 1253/2014.
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques des unités de ventilation visées au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II, III, VIII et IX du règlement (UE) n<sup>o</sup> 1253/2014[^75]; la documentation technique doit inclure les résultats des calculs et mesures ainsi que les informations visées aux annexes IV et V du règlement (UE) n<sup>o</sup> 1253/2014.
+- 3.1 Les caractéristiques des unités de ventilation visées au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II, III, VIII et IX du règlement (UE) n<sup>o</sup> 1253/2014[^79]; la documentation technique doit inclure les résultats des calculs et mesures ainsi que les informations visées aux annexes IV et V du règlement (UE) n<sup>o</sup> 1253/2014.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste une unité de ventilation sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe VI, ch. 2, du règlement (UE) n<sup>o</sup> 1253/2014.
 
 ## 4 Indication de la consommation d’énergie et marquage
 
-- 4.1 À l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes II à VIII règlement délégué (UE) n<sup>o</sup> 1254/2014[^76]. Si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE.
+- 4.1 À l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes II à VIII règlement délégué (UE) n<sup>o</sup> 1254/2014[^80]. Si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE.
 - 4.2 Les informations à fournir en cas de vente sur Internet doivent être conformes à l’annexe VII du règlement délégué (UE) n<sup>o</sup> 1254/2014.
 
 Annexe 1.18
@@ -623,7 +627,7 @@ Annexe 1.18
 ## 1 Champ d’application
 
 - 1.1 La présente annexe s’applique aux dispositifs de chauffage décentralisés domestiques d’une puissance thermique nominale inférieure ou égale à 50 kW ainsi qu’aux dispositifs de chauffage décentralisés commerciaux d’une puissance thermique nominale inférieure ou égale à 300 kW (pour tout le dispositif ou pour l’une de ses parties).
-- 1.2 Elle ne s’applique pas aux dispositifs de chauffage décentralisés visés à l’art. 1, al. 2, du règlement (UE) 2024/1103[^77].
+- 1.2 Elle ne s’applique pas aux dispositifs de chauffage décentralisés visés à l’art. 1, al. 2, du règlement (UE) 2024/1103[^81].
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) 2024/1103 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
@@ -640,7 +644,7 @@ Annexe 1.18
 ## 4 Indication de la consommation d’énergie et marquage
 
 -
-  Dans le cas des dispositifs de chauffage décentralisés d’une puissance thermique nominale inférieure ou égale à 50 kW visés à l’art. 1 du règlement délégué (UE) 2015/1186[^78], on applique ce qui suit:
+  Dans le cas des dispositifs de chauffage décentralisés d’une puissance thermique nominale inférieure ou égale à 50 kW visés à l’art. 1 du règlement délégué (UE) 2015/1186[^82], on applique ce qui suit:
   - a. à l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes II à VI et VIII du règlement délégué (UE) 2015/1186; si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE;
   - b. les informations à fournir en cas de vente sur Internet doivent être conformes à l’annexe VII du règlement délégué (UE) 2015/1186.
 
@@ -653,22 +657,22 @@ Annexe 1.19
 ## 1 Champ d’application
 
 - 1.1 La présente annexe s’applique aux dispositifs de chauffage décentralisés à combustible solide d’une puissance thermique nominale inférieure ou égale à 50 kW.
-- 1.2 Elle ne s’applique pas aux dispositifs de chauffage décentralisés à combustible solide visés à l’art. 1, ch. 2, du règlement (UE) n<sup>o</sup> 2015/1185[^79].
+- 1.2 Elle ne s’applique pas aux dispositifs de chauffage décentralisés à combustible solide visés à l’art. 1, ch. 2, du règlement (UE) n<sup>o</sup> 2015/1185[^83].
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) n<sup>o</sup> 2015/1185 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
-- À compter du 1<sup>er</sup> janvier 2022, les dispositifs de chauffage décentralisés à combustible solide visés au ch. 1 pourront être mis en circulation ou fournis s’ils remplissent les exigences fixées à l’art. 3 et à l’annexe II du règlement (UE) n<sup>o</sup> 2015/1185[^80].
+- À compter du 1<sup>er</sup> janvier 2022, les dispositifs de chauffage décentralisés à combustible solide visés au ch. 1 pourront être mis en circulation ou fournis s’ils remplissent les exigences fixées à l’art. 3 et à l’annexe II du règlement (UE) n<sup>o</sup> 2015/1185[^84].
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques des dispositifs de chauffage décentralisés à combustible solide visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) n<sup>o</sup> 2015/1185[^81]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.1 Les caractéristiques des dispositifs de chauffage décentralisés à combustible solide visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) n<sup>o</sup> 2015/1185[^85]; la documentation technique doit inclure les résultats des calculs et mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un dispositif de chauffage décentralisé à combustible solide sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe IV, ch. 2, du règlement (UE) n<sup>o</sup> 2015/1185.
 
 ## 4 Indication de la consommation d’énergie et marquage
 
 -
-  Dans le cas des dispositifs de chauffage décentralisés à combustible solide visés à l’art. 1 du règlement délégué (UE) n<sup>o</sup> 2015/1186[^82], on applique ce qui suit:
+  Dans le cas des dispositifs de chauffage décentralisés à combustible solide visés à l’art. 1 du règlement délégué (UE) n<sup>o</sup> 2015/1186[^86], on applique ce qui suit:
   - a. à l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes II à VI et VIII du règlement délégué (UE) n<sup>o</sup> 2015/1186; si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE;
   - b. les informations à fournir en cas de vente sur Internet doivent être conformes à l’annexe VII du règlement délégué (UE) n<sup>o</sup> 2015/1186.
 
@@ -685,7 +689,7 @@ Annexe 1.20
 ## 1 Champ d’application
 
 - 1.1 La présente annexe s’applique aux chaudières à combustible solide d’une puissance thermique nominale inférieure ou égale à 500 kW.
-- 1.2 Elle ne s’applique pas aux chaudières à combustible solide visées à l’art. 1, ch. 2, du règlement (UE) n<sup>o</sup> 2015/1189[^83].
+- 1.2 Elle ne s’applique pas aux chaudières à combustible solide visées à l’art. 1, ch. 2, du règlement (UE) n<sup>o</sup> 2015/1189[^87].
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) n<sup>o</sup> 2015/1189 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
@@ -694,13 +698,13 @@ Annexe 1.20
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques des chaudières à combustible solide visées au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) n<sup>o</sup> 2015/1189[^84]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.1 Les caractéristiques des chaudières à combustible solide visées au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) n<sup>o</sup> 2015/1189[^88]; la documentation technique doit inclure les résultats des calculs et mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste une chaudière à combustible solide sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe IV, ch. 2, du règlement (UE) n<sup>o</sup> 2015/1189.
 
 ## 4 Indication de la consommation d’énergie et marquage
 
 -
-  Dans le cas des chaudières à combustible solide d’une puissance thermique nominale inférieure ou égale à 70 kW visées à l’art. 1 du règlement délégué (UE) n<sup>o</sup> 2015/1187[^85], on applique ce qui suit:
+  Dans le cas des chaudières à combustible solide d’une puissance thermique nominale inférieure ou égale à 70 kW visées à l’art. 1 du règlement délégué (UE) n<sup>o</sup> 2015/1187[^89], on applique ce qui suit:
   - a. à l’exception des emblèmes de l’UE, l’indication des caractéristiques énergétiques et le marquage doivent être conformes aux annexes II à VI, VIII et IX du règlement délégué (UE) n<sup>o</sup> 2015/1187; si des emblèmes de l’UE ont été apposés, ils peuvent être conservés pour autant qu’ils soient conformes aux prescriptions de l’UE;
   - b. en ce qui concerne le calendrier d’entrée en vigueur de nouvelles étiquettes ainsi que leur format, est applicable l’art. 3 du règlement délégué (UE) n<sup>o</sup> 2015/1187;
   - c. les informations à fournir en cas de vente sur Internet doivent être conformes à l’annexe VII du règlement délégué (UE) n<sup>o</sup> 2015/1187.
@@ -718,7 +722,7 @@ Annexe 1.21
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique aux appareils de réfrigération alimentés par le secteur et disposant d’une fonction de vente directe visés à l’art. 1, al. 1, du règlement (UE) 2019/2024[^86].
+- 1.1 La présente annexe s’applique aux appareils de réfrigération alimentés par le secteur et disposant d’une fonction de vente directe visés à l’art. 1, al. 1, du règlement (UE) 2019/2024[^90].
 - 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 2, du règlement (UE) 2019/2024.
 - 1.3 Les appareils visés à l’art. 1, al. 3, du règlement (UE) 2019/2024 ne sont pas soumis aux exigences de l’annexe II, pt. 1 et 3 k).
 - 1.4 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) 2019/2024 sont applicables.
@@ -733,7 +737,7 @@ Annexe 1.21
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des appareils de réfrigération disposant d’une fonction de vente directe visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) 2019/2024 et aux annexes II et IV du règlement délégué (UE) 2019/2018[^87]; la documentation technique doit inclure les résultats des calculs et des mesures.
+- 3.1 Les caractéristiques énergétiques des appareils de réfrigération disposant d’une fonction de vente directe visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II et III du règlement (UE) 2019/2024 et aux annexes II et IV du règlement délégué (UE) 2019/2018[^91]; la documentation technique doit inclure les résultats des calculs et des mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un appareil de réfrigération disposant d’une fonction de vente directe sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe IV, ch. 2, du règlement (UE) 2019/2024 ainsi qu’à l’annexe IX, ch. 2, du règlement délégué (UE) 2019/2018.
 
 ## 4 Indication de la consommation d’énergie et marquage
@@ -750,7 +754,7 @@ Annexe 1.22
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique aux sources lumineuses et aux appareillages de commande séparés visés à l’art. 1, al. 1, du règlement (UE) 2019/2020[^88].
+- 1.1 La présente annexe s’applique aux sources lumineuses et aux appareillages de commande séparés visés à l’art. 1, al. 1, du règlement (UE) 2019/2020[^92].
 - 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 2, du règlement (UE) 2019/2020.
 - 1.3 Les appareils visés à l’art. 1, al. 3, du règlement (UE) 2019/2020 sont soumis aux exigences visées à l’annexe II, art. 3, let. e, du règlement (UE) 2019/2020.
 - 1.4 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) 2019/2020 sont applicables.
@@ -761,7 +765,7 @@ Annexe 1.22
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des sources lumineuses et des appareillages de commande séparés visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II, III et V du règlement (UE) 2019/2020 et à l’annexe II du règlement délégué (UE) 2019/2015[^89]; la documentation technique doit inclure les résultats des calculs et des mesures.
+- 3.1 Les caractéristiques énergétiques des sources lumineuses et des appareillages de commande séparés visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II, III et V du règlement (UE) 2019/2020 et à l’annexe II du règlement délégué (UE) 2019/2015[^93]; la documentation technique doit inclure les résultats des calculs et des mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste une source lumineuse ou un appareillage de commande séparé sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe IV, ch. 1 et 2, du règlement (UE) 2019/2020 ainsi qu’à l’annexe IX, ch. 2, du règlement délégué (UE) 2019/2015.
 
 ## 4 Indication de la consommation d’énergie et marquage
@@ -782,7 +786,7 @@ Annexe 1.23
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique aux smartphones, aux téléphones portables autres que des smartphones, aux téléphones sans fil et aux tablettes visés à l’art. 1, al. 1, du règlement (UE) 2023/1670[^90].
+- 1.1 La présente annexe s’applique aux smartphones, aux téléphones portables autres que des smartphones, aux téléphones sans fil et aux tablettes visés à l’art. 1, al. 1, du règlement (UE) 2023/1670[^94].
 - 1.2 Elle ne s’applique pas aux smartphones, aux téléphones portables autres que des smartphones, aux téléphones sans fil et aux tablettes visés à l’art. 1, al. 2, du règlement (UE) 2023/1670.
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) 2023/1670 sont applicables.
 
@@ -792,7 +796,7 @@ Annexe 1.23
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des smartphones, des téléphones portables, des téléphones sans fil et des tablettes visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II à IIIa du règlement (UE) 2023/1670 et aux annexes II, IV et IVa du règlement délégué (UE) 2023/1669[^91]; la documentation technique doit inclure les résultats des calculs et des mesures.
+- 3.1 Les caractéristiques énergétiques des smartphones, des téléphones portables, des téléphones sans fil et des tablettes visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes II à IIIa du règlement (UE) 2023/1670 et aux annexes II, IV et IVa du règlement délégué (UE) 2023/1669[^95]; la documentation technique doit inclure les résultats des calculs et des mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un smartphone, un téléphone portable, un téléphone sans fil ou une tablette sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe IV, pt. 1 et 2, du règlement (UE) 2023/1670 ainsi qu’à l’annexe IX, pt. 1 et 2, du règlement délégué (UE) 2023/1669.
 
 ## 4 Indication de la consommation d’énergie et marquage
@@ -813,7 +817,7 @@ Annexe 2.1
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique, conformément à l’art. 1 et à l’annexe II du règlement (UE) 2023/826[^92], aux équipements ménagers et de bureau électriques et électroniques alimentés par le secteur en mode arrêt, en mode veille et en veille avec maintien de la connexion au secteur.
+- 1.1 La présente annexe s’applique, conformément à l’art. 1 et à l’annexe II du règlement (UE) 2023/826[^96], aux équipements ménagers et de bureau électriques et électroniques alimentés par le secteur en mode arrêt, en mode veille et en veille avec maintien de la connexion au secteur.
 - 1.2 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) 2023/826 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
@@ -841,7 +845,7 @@ Annexe 2.2
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique aux sources d’alimentation externe alimentées par le secteur visées à l’art. 1, al. 1, du règlement (UE) 2019/1782[^93].
+- 1.1 La présente annexe s’applique aux sources d’alimentation externe alimentées par le secteur visées à l’art. 1, al. 1, du règlement (UE) 2019/1782[^97].
 - 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 2, du règlement (UE) 2019/1782.
 - 1.3 Les définitions figurant à l’art. 2 du règlement (UE) 2019/1782 sont applicables.
 
@@ -870,7 +874,7 @@ Annexe 2.3
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique aux ordinateurs visés à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 617/2013[^94].
+- 1.1 La présente annexe s’applique aux ordinateurs visés à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 617/2013[^98].
 - 1.2 Elle ne s’applique pas aux groupes de produits visés à l’art. 1, al. 3, du règlement (UE) n<sup>o</sup> 617/2013.
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) n<sup>o</sup> 617/2013 sont applicables.
 
@@ -899,21 +903,21 @@ Annexe 2.5
 
 - 1.1 La présente annexe s’applique aux plaques de cuisson domestiques électriques alimentées par le secteur, y compris à celles qui ne sont pas vendues pour un usage domestique.
 - 1.2 Elle ne s’applique pas aux plaques de cuisson pouvant être alimentées par d’autres sources d’énergie.
-- 1.3 Les définitions figurant à l’art. 2 du règlement (UE) n<sup>o</sup> 66/2014[^95] sont applicables.
+- 1.3 Les définitions figurant à l’art. 2 du règlement (UE) n<sup>o</sup> 66/2014[^99] sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
-- 2.1 Les plaques de cuisson visées au ch. 1 peuvent être mises en circulation ou fournies si elles satisfont aux exigences de l’annexe I, ch. 1.2, du règlement (UE) n<sup>o</sup> 66/2014[^96].
+- 2.1 Les plaques de cuisson visées au ch. 1 peuvent être mises en circulation ou fournies si elles satisfont aux exigences de l’annexe I, ch. 1.2, du règlement (UE) n<sup>o</sup> 66/2014[^100].
 - 2.2 …
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des plaques de cuisson visées au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées à l’annexe I, ch. 1.2 et ch. 2.2, et à l’annexe II, ch. 2, du règlement (UE) n<sup>o</sup> 66/2014[^97]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.1 Les caractéristiques énergétiques des plaques de cuisson visées au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées à l’annexe I, ch. 1.2 et ch. 2.2, et à l’annexe II, ch. 2, du règlement (UE) n<sup>o</sup> 66/2014[^101]; la documentation technique doit inclure les résultats des calculs et mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste une plaque de cuisson domestique sur la base des directives et des méthodes décrites au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe III, ch. 2, du règlement (UE) n<sup>o</sup> 66/2014.
 
 ## 4 Indication de la consommation d’énergie
 
-- L’indication des caractéristiques énergétiques et les autres informations relatives au produit doivent être conformes à l’annexe I, ch. 2, du règlement (UE) n<sup>o</sup> 66/2014[^98].
+- L’indication des caractéristiques énergétiques et les autres informations relatives au produit doivent être conformes à l’annexe I, ch. 2, du règlement (UE) n<sup>o</sup> 66/2014[^102].
 
 Annexe 2.6
 
@@ -924,21 +928,21 @@ Annexe 2.6
 ## 1 Champ d’application
 
 - 1.1 La présente annexe s’applique aux ventilateurs entraînés par des moteurs d’une puissance électrique à l’entrée comprise entre 125 W et 500 kW.
-- 1.2 Elle ne s’applique pas aux ventilateurs visés à l’art. 1, ch. 2 et 3, du règlement (UE) n<sup>o</sup> 327/2011[^99].
+- 1.2 Elle ne s’applique pas aux ventilateurs visés à l’art. 1, ch. 2 et 3, du règlement (UE) n<sup>o</sup> 327/2011[^103].
 - 1.3 Les définitions figurant à l’art. 2 du règlement (UE) n<sup>o</sup> 327/2011 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
-- Les ventilateurs visés au ch. 1 peuvent être mis en circulation ou fournis s’ils remplissent les exigences fixées à l’art. 3 et à l’annexe I du règlement (UE) n<sup>o</sup> 327/2011[^100].
+- Les ventilateurs visés au ch. 1 peuvent être mis en circulation ou fournis s’ils remplissent les exigences fixées à l’art. 3 et à l’annexe I du règlement (UE) n<sup>o</sup> 327/2011[^104].
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des ventilateurs visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes I et II du règlement (UE) n<sup>o</sup> 327/2011[^101]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.1 Les caractéristiques énergétiques des ventilateurs visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes I et II du règlement (UE) n<sup>o</sup> 327/2011[^105]; la documentation technique doit inclure les résultats des calculs et mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un ventilateur sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe III, ch. 2, du règlement (UE) n<sup>o</sup> 327/2011.
 
 ## 4 Indication de la consommation d’énergie
 
-- L’indication des caractéristiques énergétiques et les autres informations relatives au produit doivent être conformes à l’annexe I, ch. 3, du règlement (UE) n<sup>o</sup> 327/2011[^102].
+- L’indication des caractéristiques énergétiques et les autres informations relatives au produit doivent être conformes à l’annexe I, ch. 3, du règlement (UE) n<sup>o</sup> 327/2011[^106].
 
 Annexe 2.7
 
@@ -948,7 +952,7 @@ Annexe 2.7
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique aux moteurs et aux convertisseurs de fréquence visés à l’art. 2, al. 1, du règlement (UE) 2019/1781[^103].
+- 1.1 La présente annexe s’applique aux moteurs et aux convertisseurs de fréquence visés à l’art. 2, al. 1, du règlement (UE) 2019/1781[^107].
 - 1.2 Les exigences fixées à l’annexe I, art. 1 et 2, ch. 1, 2, 5 à 11 et 13, ne s’appliquent pas aux appareils visés à l’art. 2, al. 2 et 3, du règlement (UE) 2019/1781.
 - 1.3 Les définitions figurant à l’art. 3 du règlement (UE) 2019/1781 sont applicables.
 
@@ -981,21 +985,21 @@ Annexe 2.8
 ## 1 Champ d’application
 
 - 1.1 La présente annexe s’applique aux circulateurs sans presse-étoupe.
-- 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 2, du règlement (CE) n<sup>o</sup> 641/2009[^104].
+- 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 2, du règlement (CE) n<sup>o</sup> 641/2009[^108].
 - 1.3 Les définitions figurant à l’art. 2 du règlement (CE) n<sup>o</sup> 641/2009 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
-- Les circulateurs sans presse-étoupe visés au ch. 1 peuvent être mis en circulation ou fournis s’ils remplissent les exigences fixées à l’annexe I du règlement (CE) n<sup>o</sup> 641/2009[^105].
+- Les circulateurs sans presse-étoupe visés au ch. 1 peuvent être mis en circulation ou fournis s’ils remplissent les exigences fixées à l’annexe I du règlement (CE) n<sup>o</sup> 641/2009[^109].
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des circulateurs sans presse-étoupe visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées à l’annexe II du règlement (CE) n<sup>o</sup> 641/2009[^106]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.1 Les caractéristiques énergétiques des circulateurs sans presse-étoupe visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées à l’annexe II du règlement (CE) n<sup>o</sup> 641/2009[^110]; la documentation technique doit inclure les résultats des calculs et mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un circulateurs sans presse-étoupe sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe III, ch. 2, du règlement (CE) n<sup>o</sup> 641/2009.
 
 ## 4 Indication de la consommation d’énergie
 
-- L’indication des caractéristiques énergétiques et les autres informations relatives au produit doivent être conformes à l’annexe I, ch. 2, du règlement (CE) n<sup>o</sup> 641/2009[^107].
+- L’indication des caractéristiques énergétiques et les autres informations relatives au produit doivent être conformes à l’annexe I, ch. 2, du règlement (CE) n<sup>o</sup> 641/2009[^111].
 
 Annexe 2.9
 
@@ -1006,21 +1010,21 @@ Annexe 2.9
 ## 1 Champ d’application
 
 - 1.1 La présente annexe s’applique aux pompes à eau.
-- 1.2 Elle ne s’applique pas aux pompes à eau visées à l’art. 1, ch. 2, du règlement (UE) n<sup>o</sup> 547/2012[^108].
+- 1.2 Elle ne s’applique pas aux pompes à eau visées à l’art. 1, ch. 2, du règlement (UE) n<sup>o</sup> 547/2012[^112].
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) n<sup>o</sup> 547/2012 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
-- Les pompes à eau visées au ch. 1.1 peuvent être mises en circulation ou fournies si elles remplissent les exigences fixées à l’annexe II du règlement (UE) n<sup>o</sup> 547/2012[^109].
+- Les pompes à eau visées au ch. 1.1 peuvent être mises en circulation ou fournies si elles remplissent les exigences fixées à l’annexe II du règlement (UE) n<sup>o</sup> 547/2012[^113].
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des pompes à eau visées au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées à l’annexe III du règlement (UE) n<sup>o</sup> 547/2012[^110]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.1 Les caractéristiques énergétiques des pompes à eau visées au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées à l’annexe III du règlement (UE) n<sup>o</sup> 547/2012[^114]; la documentation technique doit inclure les résultats des calculs et mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste une pompe à eau sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe IV, ch. 2, du règlement (UE) n<sup>o</sup> 547/2012.
 
 ## 4 Indication de la consommation d’énergie
 
-- L’indication des caractéristiques énergétiques et les autres informations relatives au produit doivent être conformes à l’annexe II, ch. 2, du règlement (UE) n<sup>o</sup> 547/2012[^111].
+- L’indication des caractéristiques énergétiques et les autres informations relatives au produit doivent être conformes à l’annexe II, ch. 2, du règlement (UE) n<sup>o</sup> 547/2012[^115].
 
 Annexe 2.10
 
@@ -1031,27 +1035,27 @@ Annexe 2.10
 ## 1 Champ d’application
 
 - 1.1 La présente annexe s’applique aux transformateurs d’une puissance minimale de 1 kVA utilisés dans des réseaux de transport et de distribution d’électricité à 50 Hz ou pour des applications industrielles.
-- 1.2 Elle ne s’applique pas aux transformateurs visés à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 548/2014[^112].
+- 1.2 Elle ne s’applique pas aux transformateurs visés à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 548/2014[^116].
 - 1.3 Les définitions figurant à l’art. 2 du règlement (UE) n<sup>o</sup> 548/2014 sont applicables.
 
 ## 2 Exigences applicables à la mise en circulation et à la fourniture
 
-- 2.1 Les transformateurs visés au ch. 1 peuvent être mis en circulation ou fournis s’ils s’ils remplissent les exigences fixées à l’annexe I du règlement (UE) n<sup>o</sup> 548/2014[^113].
+- 2.1 Les transformateurs visés au ch. 1 peuvent être mis en circulation ou fournis s’ils s’ils remplissent les exigences fixées à l’annexe I du règlement (UE) n<sup>o</sup> 548/2014[^117].
 - 2.2 À partir du 1<sup>er</sup> juillet 2021, sont applicables les exigences de la phase 2 conformément à l’annexe I du règlement (UE) n<sup>o</sup> 548/2014.
 
 ## 3 Procédure d’évaluation de la conformité
 
-- 3.1 Les caractéristiques énergétiques des transformateurs visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes I et II du règlement (UE) n<sup>o</sup> 548/2014[^114]; la documentation technique doit inclure les résultats des calculs et mesures.
+- 3.1 Les caractéristiques énergétiques des transformateurs visés au ch. 1 sont mesurées et calculées dans le cadre de l’évaluation de la conformité, sur la base des directives et des méthodes visées aux annexes I et II du règlement (UE) n<sup>o</sup> 548/2014[^118]; la documentation technique doit inclure les résultats des calculs et mesures.
 - 3.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste un transformateur sur la base des directives et des méthodes visées au ch. 3.1; les valeurs mesurées doivent satisfaire aux exigences prévues à l’annexe III, ch. 2, du règlement (UE) n<sup>o</sup> 548/2014.
 
 ## 4 Indication de la consommation d’énergie
 
-- L’indication des caractéristiques énergétiques et les autres informations relatives au produit doivent être conformes à l’annexe I, ch. 3, du règlement (UE) n<sup>o</sup> 548/2014[^115].
+- L’indication des caractéristiques énergétiques et les autres informations relatives au produit doivent être conformes à l’annexe I, ch. 3, du règlement (UE) n<sup>o</sup> 548/2014[^119].
 
 ## 5 Dispositions transitoires
 
 - 5.1 Les appareils qui ne satisfont pas aux exigences du ch. 2.1 ne peuvent plus être mis en circulation ni fournis.
-- 5.2 Les transformateurs visés à l’annexe I, ch. 1.2 à 1.4 et 2, du règlement (UE) n<sup>o</sup> 548/2014[^116] qui ont été commandés de façon juridiquement contraignante avant le 31 décembre 2015 font exception au ch. 5.1.
+- 5.2 Les transformateurs visés à l’annexe I, ch. 1.2 à 1.4 et 2, du règlement (UE) n<sup>o</sup> 548/2014[^120] qui ont été commandés de façon juridiquement contraignante avant le 31 décembre 2015 font exception au ch. 5.1.
 - 5.3 Les appareils qui ne satisfont pas aux exigences qui prennent effet le 1<sup>er</sup> juillet 2021 ne peuvent plus être mis en circulation ou fournis à partir de cette date.
 
 Annexe 2.11
@@ -1062,7 +1066,7 @@ Annexe 2.11
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique aux appareils de chauffage à air, aux appareils de refroidissement, aux refroidisseurs industriels haute température et aux ventilo-convecteurs visés à l’art. 1, al. 1, du règlement (UE) n<sup>o</sup> 2016/2281[^117].
+- 1.1 La présente annexe s’applique aux appareils de chauffage à air, aux appareils de refroidissement, aux refroidisseurs industriels haute température et aux ventilo-convecteurs visés à l’art. 1, al. 1, du règlement (UE) n<sup>o</sup> 2016/2281[^121].
 - 1.2 Elle ne s’applique pas aux appareils qui satisfont au moins à l’un des critères visés à l’art. 1, al. 2, du règlement (UE) n<sup>o</sup> 2016/2281.
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) n<sup>o</sup> 2016/2281 sont applicables.
 
@@ -1091,7 +1095,7 @@ Annexe 2.12
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique aux serveurs et aux produits de stockage de données en ligne visés à l’art. 1, al. 1, du règlement (UE) 2019/424[^118].
+- 1.1 La présente annexe s’applique aux serveurs et aux produits de stockage de données en ligne visés à l’art. 1, al. 1, du règlement (UE) 2019/424[^122].
 - 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 2, du règlement (UE) 2019/424.
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) 2019/424 sont applicables.
 
@@ -1124,7 +1128,7 @@ Annexe 2.13
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique au matériel de soudage visé à l’art. 1, al. 1 et 2, du règlement (UE) 2019/1784[^119].
+- 1.1 La présente annexe s’applique au matériel de soudage visé à l’art. 1, al. 1 et 2, du règlement (UE) 2019/1784[^123].
 - 1.2 Elle ne s’applique pas aux appareils visés à l’art. 1, al. 3, du règlement (UE) 2019/1784.
 - 1.3 Les définitions figurant à l’art. 2 et à l’annexe I du règlement (UE) 2019/1784 sont applicables.
 
@@ -1207,7 +1211,7 @@ Annexe 2.15
   - j. la consommation d’eau par cycle, en litres, arrondie à une décimale;
   - k. la durée moyenne des programmes et des cycles, en secondes;
   - l. la puissance électrique du mode prêt à l’emploi, en kilowatts.
-- 2.2 Les informations relatives au produit visées aux let. c à l sont mesurées et calculées conformément à la norme européenne «EN IEC 63136:2019 Lave-vaisselle électriques à usage collectif – Méthodes d’essai et de mesure de l’aptitude à la fonction»[^120].
+- 2.2 Les informations relatives au produit visées aux let. c à l sont mesurées et calculées conformément à la norme européenne «EN IEC 63136:2019 Lave-vaisselle électriques à usage collectif – Méthodes d’essai et de mesure de l’aptitude à la fonction»[^124].
 
 ## 3 Procédure d’évaluation de la conformité
 
@@ -1222,59 +1226,6 @@ Annexe 3.1
 
 Annexe 3.2
 
-(art. 5, al. 1, 6, al. 1, 7, al. 1, et 8, al. 1)
-
-# Indication de la consommation d’énergie et des autres caractéristiques des machines à café domestiques alimentées par le secteur
-
-## 1 Champ d’application
-
-- 1.1 La présente annexe s’applique aux machines à café domestiques alimentées par le secteur, à savoir aux machines à expresso avec ou sans pompe, aux machines à expresso avec système de capsules ou de dosettes et aux machines à expresso entièrement automatiques.
-- 1.2 Elle ne s’applique pas aux machines à café domestiques pouvant être alimentées par d’autres sources d’énergie ainsi qu’aux machines à café à filtre fonctionnant sans pression.
-
-## 2 Procédure d’évaluation de la conformité
-
-- 2.1 Les caractéristiques énergétiques des machines à café visées au ch. 1 sont mesurées et calculées selon la norme européenne EN 60661[^121]. La consommation d’énergie annuelle se calcule en multipliant par 365 la consommation d’énergie obtenue par mesure suivant la norme; la documentation technique doit inclure les résultats des calculs et mesures.
-- 2.2 Dans le cadre de la vérification de la conformité, l’organe de contrôle teste une machine à café domestique sur la base des directives et des méthodes visées au ch. 2.1; les valeurs mesurées ne doivent pas dépasser de plus de 5 % les valeurs déclarées.
-
-## 3 Indication de la consommation d’énergie et marquage
-
-- 3.1 L’étiquette-énergie doit avoir au minimum 60 mm de largeur et 120 mm de hauteur. Si elle est imprimée dans un format plus grand, les proportions doivent être conservées. L’étiquette-énergie a un fond blanc.
-
-[Bild]
-
-- A) Trait de l’encadré: 3 pt – angles arrondis 2 mm – X-00-00-00
-- B) Logo de la Suisse: 8 mm de large, 8 mm de haut – coins arrondis 2 mm – 00-X-X-00
-- C) Logo Énergie: Frutiger LT Std Black Condensed – 19 / 22 pt et Frutiger LT Std Black Condensed – 10 / 12 pt – 00-00-00-00 – Surface: 47 mm de large, 8 mm de haut – X-00-00-00
-- D) Nom et marque du fabricant I + II Frutiger LT Std Bold Condensed – 7,5 / 8,5 pt – 00-00-00-X et Frutiger LT Std Light Condensed, 7,5 / 8,5 pt – Lettres majuscules – 00-00-00-X
-- E) Ligne de séparation sous l’en-tête de l’étiquette: 1,5 pt – 56 mm de large – X-00-00-00
-- F)
-  Échelle des classes d’efficacité énergétique Flèche: flèche la plus petite d’une largeur de 26 mm, différence de 2 mm à chaque fois par rapport à la flèche suivante, flèche: 4 mm de haut – espace entre les flèches: 0,75 mm – Couleurs:
-  - [tab] Meilleure classe d’efficacité X-00-X-00
-  - [tab] Deuxième classe d’efficacité 70-00-X-00
-  - [tab] Troisième classe d’efficacité 30-00-X-00
-  - [tab] Quatrième classe d’efficacité 00-00-X-00
-  - [tab] Cinquième classe d’efficacité 00-30-X-00
-  - [tab] Sixième classe d’efficacité 00-70-X-00
-  - [tab] Dernière classe d’efficacité 00-X-X-00
-  - [tab] Frutiger LT Std Black Condensed – 11 pt – Lettres majuscules – 00‑00‑00-00 – Symbole «+» en exposant – Taille 70 %, position 33,3 %
-- G) Classe d’efficacité énergétique Flèche: 15 mm de large, 8 mm de haut, 00-00-00-X – Frutiger LT Std Black Condensed – 15 pt – Lettres majuscules – 00-00-00- 00 – Symbole «+» en exposant – Taille 70 %, position 33,3 %
-- H) Consommation d’énergie annuelle 1.5 pt – X-00-00-00 – angles arrondis: 2 mm – Frutiger LT Std Black Condensed – 15/12 pt – 00-00-00-X et Frutiger LT Std Black Condensed – 11/12 pt – 00-00-00-X
-- I) Norme Frutiger LT Std light – 6 / 7 pt – 00-00-00-X
-
-- 3.2 La classe énergétique est attribuée selon l’échelle suivante, conformément à la norme européenne EN 60661.
-  - [tab] A+++: < 37 %
-  - [tab] A++: 37 % ≤ x < 46 %
-  - [tab] A+: 46 % ≤ x < 58 %
-  - [tab] A: 58 % ≤ x < 72 %
-  - [tab] B: 72 % ≤ x < 90 %
-  - [tab] C: 90 % ≤ x < 112 %
-  - [tab] D: 112 % ≤ x
-- 3.3 Pour la vente sur Internet, l’étiquette-énergie doit être affichée sur le mécanisme d’affichage à proximité du prix du produit. Sa taille doit être telle qu’elle soit clairement visible et lisible; elle doit respecter les proportions indiquées au ch. 3.1.
-- 3.4 Pour la vente sur Internet, l’étiquette-énergie peut être affichée sous forme imbriquée, auquel cas l’image utilisée pour accéder à l’étiquette-énergie doit être conforme aux spécifications énoncées au ch. 3.5. Elle doit s’afficher en intégralité au premier clic ou au passage de la souris sur l’image du produit.
-- 3.5 L’image utilisée pour accéder à l’étiquette-énergie en cas d’affichage imbriqué pour la vente sur Internet doit être une flèche de la couleur correspondant à la classe d’efficacité énergétique du produit telle qu’elle figure sur l’étiquette-énergie. La flèche doit indiquer la classe d’efficacité énergétique du produit, en blanc, dans une taille de caractères équivalente à celle du prix, et se présenter dans un des deux formats suivants:
-
-[Bild]
-
 Annexe 4.1
 
 (art. 10, 11 et 12)
@@ -1283,7 +1234,7 @@ Annexe 4.1
 
 ## 1 Dispositions relatives à la consommation d’énergie
 
-- 1.1 La consommation d’énergie est mesurée conformément à l’art. 97, al. 5, OETV[^122] et est indiquée dans l’unité usuelle (litres, mètres cubes, kilowattheures ou kilogrammes) aux 100 km (l/100 km, m<sup>3</sup>/100 km, kWh/100 km, kg/100 km).
+- 1.1 La consommation d’énergie est mesurée conformément à l’art. 97, al. 5, OETV[^125] et est indiquée dans l’unité usuelle (litres, mètres cubes, kilowattheures ou kilogrammes) aux 100 km (l/100 km, m<sup>3</sup>/100 km, kWh/100 km, kg/100 km).
 - 1.2 Si les véhicules ne roulent pas à l’essence, la consommation d’énergie doit également être indiquée en équivalent essence aux 100 km.
 - 1.3 S’il n’existe ni réception par type suisse ni fiche de données suisse ni certificat de conformité pour un véhicule, il est possible d’utiliser des valeurs provisoires. Ces valeurs doivent être désignées comme provisoires et être remplacées sans tarder dès qu’une réception par type, une fiche de données suisse ou un certificat de conformité est disponible.
 
@@ -1298,7 +1249,7 @@ Annexe 4.1
 - 3.1 Les voitures de tourisme sont classées dans les catégories d’efficacité énergétiques A à G, en fonction de leur consommation d’énergie absolue.
 - 3.2 Est considéré comme consommation d’énergie absolue l’équivalent essence d’énergie primaire, arrondi à la deuxième décimale.
 - 3.3 Limites entre les catégories
-- 3.3.1 La limite entre les catégories B et C est définie sur la base de l’équivalent essence d’énergie primaire correspondant à la valeur cible fixée à l’art. 10, al. 1, let. a, de la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^123].
+- 3.3.1 La limite entre les catégories B et C est définie sur la base de l’équivalent essence d’énergie primaire correspondant à la valeur cible fixée à l’art. 10, al. 1, let. a, de la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^126].
 - 3.3.2 Les limites restantes entre les catégories sont définies de manière à ce que l’écart entre une limite de catégorie et la limite de catégorie qui la précède ou la suit représente 20 % de l’équivalent essence d’énergie primaire correspondant à la valeur cible.
 
 ## 4 Marquage dans les points de vente et les expositions
@@ -1311,7 +1262,7 @@ Annexe 4.1
 - 4.6 Les listes visées à l’art. 11, al. 3, doivent pouvoir être consultées au point de vente. Si elles sont mises à disposition sous forme imprimée, elles doivent être actualisées au moins tous les six mois. Une liste sous forme imprimée peut être commandée gratuitement auprès de l’OFEN.
 - 4.7 Étiquette-énergie
 - 4.7.1 L’étiquette-énergie doit être établie en utilisant le numéro de réception par type, le numéro de la fiche de données, le numéro d’identification du véhicule (Vehicle Identification number, VIN) ou le numéro matricule à l’aide de l’outil mis en ligne par l’OFEN à l’adresse www.etiquetteenergie.ch . La présentation doit correspondre à l’exemple illustré au ch. 10.
-- 4.7.2 S’il n’existe ni réception par type suisse ni fiche de données suisse et si l’étiquette-énergie ne peut pas être établie à l’aide du VIN ou du numéro matricule, l’étiquette-énergie doit être établie à l’aide d’un autre outil mis en ligne par l’OFEN en utilisant les valeurs du certificat de conformité visé à l’art. 36 ou 37 du règlement (UE) 2018/858[^124]. Les données d’accès à cet outil en ligne doivent être demandées à l’OFEN en indiquant une personne responsable.
+- 4.7.2 S’il n’existe ni réception par type suisse ni fiche de données suisse et si l’étiquette-énergie ne peut pas être établie à l’aide du VIN ou du numéro matricule, l’étiquette-énergie doit être établie à l’aide d’un autre outil mis en ligne par l’OFEN en utilisant les valeurs du certificat de conformité visé à l’art. 36 ou 37 du règlement (UE) 2018/858[^127]. Les données d’accès à cet outil en ligne doivent être demandées à l’OFEN en indiquant une personne responsable.
 - 4.7.3 S’il n’existe ni réception par type suisse ni de fiche de données suisse ni certificat de conformité pour une voiture de tourisme, l’étiquette-énergie est établie en utilisant des valeurs provisoires, et est désignée comme provisoire. Elle doit être remplacée sans tarder dès qu’une réception par type, une fiche de données suisse ou un certificat de conformité est disponible. L’élaboration de l’étiquette provisoire se fonde sur le ch. 4.7.2.
 - 4.7.4
   L’étiquette-énergie comporte notamment les indications suivantes:
@@ -1379,20 +1330,20 @@ Annexe 4.2
 
 ## 1 Champ d’application
 
-- 1.1 La présente annexe s’applique, conformément à l’art. 2, al. 1, du règlement (UE)<sup></sup>2020/740[^125], aux pneumatiques des classes C1, C2 et C3.
+- 1.1 La présente annexe s’applique, conformément à l’art. 2, al. 1, du règlement (UE)<sup></sup>2020/740[^128], aux pneumatiques des classes C1, C2 et C3.
 - 1.2 Elle ne s’applique pas aux pneumatiques visés à l’art. 2, al. 2, du règlement (UE) 2020/740.
-- 1.3 Les définitions figurant à l’art. 3, ch. 1, du règlement (UE) 2020/740 et à l’art. 8 du règlement (CE) n<sup>o</sup> 661/2009[^126] sont applicables.
+- 1.3 Les définitions figurant à l’art. 3, ch. 1, du règlement (UE) 2020/740 et à l’art. 8 du règlement (CE) n<sup>o</sup> 661/2009[^129] sont applicables.
 
 ## 2 Indications et marquage
 
-- 2.1 Quiconque importe en Suisse les pneumatiques visés au ch. 1 doit remplir les obligations figurant à l’art. 4, al. 1 à 4, 6, 9 et 10, du règlement (UE) 2020/740[^127].
+- 2.1 Quiconque importe en Suisse les pneumatiques visés au ch. 1 doit remplir les obligations figurant à l’art. 4, al. 1 à 4, 6, 9 et 10, du règlement (UE) 2020/740[^130].
 - 2.2 Quiconque met en circulation ou fournit en Suisse les pneumatiques visés au ch. 1 doit remplir les obligations figurant à l’art. 6 du règlement (UE) 2020/740.
 - 2.3 Quiconque propose, pour une voiture de tourisme neuve, le choix entre les divers pneumatiques visés au ch. 1 doit remplir les obligations figurant à l’art. 7 du règlement (UE) 2020/740.
 - 2.4 L’indication des paramètres des pneumatiques énoncés à l’annexe I du règlement (UE) 2020/740 et le marquage doivent, à l’exception des emblèmes de l’UE, être conformes à l’annexe II du règlement (UE) 2020/740. Si des emblèmes de l’UE ont été apposés conformément aux prescriptions de l’UE, ils peuvent être conservés.
 
 ## 3 Procédure d’évaluation de la conformité
 
-- Les informations à fournir sur les paramètres du marquage des pneumatiques visés au ch. 1 sont déterminées selon les méthodes d’essai et de mesure visées à l’art. 9 du règlement (UE) 2020/740[^128].
+- Les informations à fournir sur les paramètres du marquage des pneumatiques visés au ch. 1 sont déterminées selon les méthodes d’essai et de mesure visées à l’art. 9 du règlement (UE) 2020/740[^131].
 
 Annexe 5
 
@@ -1402,134 +1353,137 @@ Annexe 5
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^129]
+…[^132]
 
 [^1]: RS 730.0
 [^2]: RS 813.1
 [^3]: RS 814.01
 [^4]: RS 946.51
-[^5]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 329).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 356).
-[^7]: Introduite par le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 15 mai 2020 (RO 2020 1415).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 776).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 15 mai 2020 (RO 2020 1415).
-[^10]: Directive 2009/125/CE du Parlement européen et du Conseil du 21 octobre 2009 établissant un cadre pour la fixation d’exigences en matière d’écoconception applicables aux produits liés à l’énergie, JO L 285 du 31.10.2009, p. 10; modifiée par la directive 2012/27/UE, JO L 315 du 14.11.2012, p. 1.
-[^11]: L’annexe 1.21 entre en vigueur le 1er mars 2021, l’annexe 1.22 entre en vigueur le 1er septembre 2021 (RO 2020 1439 1442).
-[^12]: L’annexe 3.1 sera abrogée au 1er septembre 2021.
-[^13]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 15 mai 2020 (RO 2020 1415).
-[^14]: RS 946.512
-[^15]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3469).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3469).
-[^17]: RS 741.41
-[^18]: Directive 1999/94/CE du Parlement européen et du Conseil du 13 décembre 1999 concernant la disponibilité d’informations sur la consommation de carburant et les émissions de CO2 à l’intention des consommateurs lors de la commercialisation des voitures particulières neuves, JO L 12 du 18.1.2000, p. 16; modifiée en dernier lieu par le règlement (CE) no 1137/2008, JO L 311 du 21.11.2008, p. 1.
-[^19]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3469).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3469).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 300).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 300).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 356).
+[^8]: Introduite par le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 15 mai 2020 (RO 2020 1415).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 300).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 300).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 300).
+[^12]: Directive 2009/125/CE du Parlement européen et du Conseil du 21 octobre 2009 établissant un cadre pour la fixation d’exigences en matière d’écoconception applicables aux produits liés à l’énergie, JO L 285 du 31.10.2009, p. 10; modifiée par la directive 2012/27/UE, JO L 315 du 14.11.2012, p. 1.
+[^13]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 300).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 300).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 300).
+[^16]: RS 946.512
+[^17]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3469).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3469).
+[^19]: RS 741.41
+[^20]: Directive 1999/94/CE du Parlement européen et du Conseil du 13 décembre 1999 concernant la disponibilité d’informations sur la consommation de carburant et les émissions de CO2 à l’intention des consommateurs lors de la commercialisation des voitures particulières neuves, JO L 12 du 18.1.2000, p. 16; modifiée en dernier lieu par le règlement (CE) no 1137/2008, JO L 311 du 21.11.2008, p. 1.
 [^21]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3469).
-[^22]: Abrogée par le ch. I de l’O du 23 oct. 2019, avec effet au 1er janv. 2020 (RO 2019 3469).
-[^23]: RS 741.41
-[^24]: Introduit par le ch. I de l’O du 23 oct. 2019 (RO 2019 3469). Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 776).
-[^25]: Introduit par le ch. I de l’O du 23 oct. 2019 (RO 2019 3469). Abrogé par le ch. I de l’O du 21 mai 2025, avec effet au 1er janv. 2026 (RO 2025 382).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er mai 2021 (RO 2020 6125).
-[^27]: Règlement (UE) 2020/740 du Parlement européen et du Conseil du 25 mai 2020 sur l’étiquetage des pneumatiques en relation avec l’efficacité en carburant et d’autres paramètres, modifiant le règlement (UE) 2017/1369 et abrogeant le règlement (CE) no 1222/2009, version du JO L 177 du 5.6.2020, p. 1; modifié par le rectificatif du JO L 382 du 28.10.2021, p. 52.
-[^28]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 819).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 15 mai 2020 (RO 2020 1415).
-[^30]: Introduite par le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 329).
-[^31]: Introduit par le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 329).
-[^32]: Abrogé par le ch. I de l’O du 4 juin 2021, avec effet au 1er juil. 2021 (RO 2021 329).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 15 mai 2020 (RO 2020 1415).
-[^34]: Introduit par le ch. I de l’O du 27 juin 2018 (RO 2018 2671). Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3469).
-[^35]: RS 741.41
-[^36]: Règlement (UE) 2019/2019 de la Commission du 1er octobre 2019 établissant des exigences d’écoconception pour les appareils de réfrigération en vertu de la directive 2009/125/CE du Parlement européen et du Conseil et abrogeant le règlement (CE) n° 643/2009 de la Commission, JO L 315 du 5.12.2019, p. 187; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
-[^37]: Règlement délégué (UE) 2019/2016 de la Commission du 11 mars 2019 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des appareils de réfrigération et abrogeant le règlement délégué (UE) no 1060/2010 de la Commission, JO L 315 du 5.12.2019, p. 102; modifié en dernier lieu par le règlement (UE) 2023/2048, JO L 236 du 26.9.2023, p. 1.
-[^38]: Règlement (UE) 2019/2023 de la Commission du 1er octobre 2019 établissant des exigences en matière d’écoconception applicables aux lave-linge ménagers et aux lave-linge séchants ménagers conformément à la directive 2009/125/CE du Parlement européen et du Conseil, modifiant le règlement (CE) n° 1275/2008 de la Commission et abrogeant le règlement (UE) n° 1015/2010 de la Commission, JO L 315 du 5.12.2019, p. 285; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
-[^39]: Règlement délégué (UE) 2019/2014 de la Commission du 11 mars 2019 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil relatif à l’étiquetage énergétique des lave-linge ménagers et des lave-linge séchants ménagers et abrogeant le règlement délégué (UE) n° 1061/2010 de la Commission et la directive 96/60/CE de la Commission, JO L 315 du 5.12.2019, p. 29; modifié en dernier lieu par le règlement (UE) 2021/340, JO L 68 du 26.2.2021, p. 62.
-[^40]: Règlement (UE) 2023/2533 de la Commission du 17 novembre 2023 portant exécution de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux sèche-linge domestiques à tambour, modifiant le règlement (UE) 2023/826 de la Commission et abrogeant le règlement (UE) no 932/2012 de la Commission, version du JO L, 2023/2533, 22.11.2023.
-[^41]: Règlement délégué (UE) 2023/2534 de la Commission du 13 juillet 2023 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des sèche-linge domestiques à tambour et abrogeant le règlement délégué (UE) no 392/2012 de la Commission, version du JO L, 2023/2534, 22.11.2023.
-[^42]: Règlement (UE) 2019/2022 de la Commission du 1er octobre 2019 définissant des exigences d’écoconception applicables aux lave-vaisselle ménagers conformément à la directive 2009/125/CE du Parlement européen et du Conseil, modifiant le règlement (CE) n° 1275/2008 de la Commission et abrogeant le règlement (UE) n° 1016/2010 de la Commission, JO L 315 du 5.12.2019, p. 267; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
-[^43]: Règlement délégué (UE) 2019/2017 de la Commission du 11 mars 2019 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des lave-vaisselle ménagers et abrogeant le règlement (UE) n° 1059/2010 de la Commission, JO L 315 du 5.12.2019, p. 134; modifié en dernier lieu par le règlement (UE) 2021/340, JO L 68 du 26.2.2021, p. 62.
-[^44]: Règlement (UE) no 66/2014 de la Commission du 14 janvier 2014 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux fours, plaques de cuisson et hottes domestiques, version du JO L 29 du 31.1.2014, p. 33; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
-[^45]: Voir note de bas de page ad ch. 1.2.
-[^46]: Règlement délégué (UE) no 65/2014 de la Commission du 1er octobre 2013 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des fours et des hottes domestiques, version du JO L 29 du 31.1.2014, p. 1.
-[^47]: Règlement (UE) no 66/2014 de la Commission du 14 janvier 2014 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux fours, plaques de cuisson et hottes domestiques, version du JO L 29 du 31.1.2014, p. 33; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
-[^48]: Voir note de bas de page ad ch. 1.2.
-[^49]: Règlement délégué (UE) no 65/2014 de la Commission du 1er octobre 2013 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des fours et des hottes domestiques, version du JO L 29 du 31.1.2014, p. 1.
-[^50]: Règlement (UE) no 666/2013 de la Commission du 8 juillet 2013 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux aspirateurs, version du JO L 192 du 13.7.2013, p. 24; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
-[^51]: Voir note de bas de page ad ch. 1.2.
-[^52]: Voir note de bas de page ad ch. 1.2.
-[^53]: Règlement (UE) 2019/2021 de la Commission du 1er octobre 2019 fixant des exigences d’écoconception pour les dispositifs d’affichage électroniques conformément à la directive 2009/125/CE du Parlement européen et du Conseil, modifiant le règlement (CE) n° 1275/2008 de la Commission et abrogeant le règlement (CE) n° 642/2009 de la Commission, JO L 315 du 5.12.2019, p. 241; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
-[^54]: Règlement délégué (UE) 2019/2013 de la Commission du 11 mars 2019 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’indication, par voie d’étiquetage, de la consommation d’énergie des dispositifs d’affichage électroniques et abrogeant le règlement délégué (UE) n° 1062/2010 de la Commission, JO L 315 du 5.12.2019, p. 1; modifié en dernier lieu par le règlement (UE) 2021/340, JO L 68 du 26.2.2021, p. 62.
-[^55]: Règlement (UE) no 206/2012 de la Commission du 6 mars 2012 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux climatiseurs et aux ventilateurs de confort, version du JO L 72 du 10.3.2012, p. 7; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^22]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3469).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3469).
+[^24]: Abrogée par le ch. I de l’O du 23 oct. 2019, avec effet au 1er janv. 2020 (RO 2019 3469).
+[^25]: RS 741.41
+[^26]: Introduit par le ch. I de l’O du 23 oct. 2019 (RO 2019 3469). Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 776).
+[^27]: Introduit par le ch. I de l’O du 23 oct. 2019 (RO 2019 3469). Abrogé par le ch. I de l’O du 21 mai 2025, avec effet au 1er janv. 2026 (RO 2025 382).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er mai 2021 (RO 2020 6125).
+[^29]: Règlement (UE) 2020/740 du Parlement européen et du Conseil du 25 mai 2020 sur l’étiquetage des pneumatiques en relation avec l’efficacité en carburant et d’autres paramètres, modifiant le règlement (UE) 2017/1369 et abrogeant le règlement (CE) no 1222/2009, version du JO L 177 du 5.6.2020, p. 1; modifié par le rectificatif du JO L 382 du 28.10.2021, p. 52.
+[^30]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 819).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 15 mai 2020 (RO 2020 1415).
+[^32]: Introduite par le ch. I de l’O du 4 juin 2021 (RO 2021 329). Nouvelle teneur selon le ch. I de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 300).
+[^33]: Introduit par le ch. I de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 300).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 300).
+[^35]: Introduit par le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 329).
+[^36]: Introduit par le ch. I de l’O du 27 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 300).
+[^37]: Abrogé par le ch. I de l’O du 4 juin 2021, avec effet au 1er juil. 2021 (RO 2021 329).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 15 mai 2020 (RO 2020 1415).
+[^39]: Introduit par le ch. I de l’O du 27 juin 2018 (RO 2018 2671). Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3469).
+[^40]: RS 741.41
+[^41]: Règlement (UE) 2019/2019 de la Commission du 1er octobre 2019 établissant des exigences d’écoconception pour les appareils de réfrigération en vertu de la directive 2009/125/CE du Parlement européen et du Conseil et abrogeant le règlement (CE) n° 643/2009 de la Commission, JO L 315 du 5.12.2019, p. 187; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
+[^42]: Règlement délégué (UE) 2019/2016 de la Commission du 11 mars 2019 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des appareils de réfrigération et abrogeant le règlement délégué (UE) no 1060/2010 de la Commission, JO L 315 du 5.12.2019, p. 102; modifié en dernier lieu par le règlement (UE) 2023/2048, JO L 236 du 26.9.2023, p. 1.
+[^43]: Règlement (UE) 2019/2023 de la Commission du 1er octobre 2019 établissant des exigences en matière d’écoconception applicables aux lave-linge ménagers et aux lave-linge séchants ménagers conformément à la directive 2009/125/CE du Parlement européen et du Conseil, modifiant le règlement (CE) n° 1275/2008 de la Commission et abrogeant le règlement (UE) n° 1015/2010 de la Commission, JO L 315 du 5.12.2019, p. 285; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
+[^44]: Règlement délégué (UE) 2019/2014 de la Commission du 11 mars 2019 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil relatif à l’étiquetage énergétique des lave-linge ménagers et des lave-linge séchants ménagers et abrogeant le règlement délégué (UE) n° 1061/2010 de la Commission et la directive 96/60/CE de la Commission, JO L 315 du 5.12.2019, p. 29; modifié en dernier lieu par le règlement (UE) 2021/340, JO L 68 du 26.2.2021, p. 62.
+[^45]: Règlement (UE) 2023/2533 de la Commission du 17 novembre 2023 portant exécution de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux sèche-linge domestiques à tambour, modifiant le règlement (UE) 2023/826 de la Commission et abrogeant le règlement (UE) no 932/2012 de la Commission, JO L, 2023/2533, 22.11.2023; modifié par le règlement (UE) 2025/2262, JO L, 2025/2262, 20.11.2025.
+[^46]: Règlement délégué (UE) 2023/2534 de la Commission du 13 juillet 2023 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des sèche-linge domestiques à tambour et abrogeant le règlement délégué (UE) no 392/2012 de la Commission, JO L, 2023/2534, 22.11.2023; modifié par le règlement délégué (UE) 2025/1353, JO L, 2025/1353, 20.11.2025.
+[^47]: Règlement (UE) 2019/2022 de la Commission du 1er octobre 2019 définissant des exigences d’écoconception applicables aux lave-vaisselle ménagers conformément à la directive 2009/125/CE du Parlement européen et du Conseil, modifiant le règlement (CE) n° 1275/2008 de la Commission et abrogeant le règlement (UE) n° 1016/2010 de la Commission, JO L 315 du 5.12.2019, p. 267; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
+[^48]: Règlement délégué (UE) 2019/2017 de la Commission du 11 mars 2019 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des lave-vaisselle ménagers et abrogeant le règlement (UE) n° 1059/2010 de la Commission, JO L 315 du 5.12.2019, p. 134; modifié en dernier lieu par le règlement (UE) 2021/340, JO L 68 du 26.2.2021, p. 62.
+[^49]: Règlement (UE) no 66/2014 de la Commission du 14 janvier 2014 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux fours, plaques de cuisson et hottes domestiques, version du JO L 29 du 31.1.2014, p. 33; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^50]: Voir note de bas de page ad ch. 1.2.
+[^51]: Règlement délégué (UE) no 65/2014 de la Commission du 1er octobre 2013 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des fours et des hottes domestiques, version du JO L 29 du 31.1.2014, p. 1.
+[^52]: Règlement (UE) no 66/2014 de la Commission du 14 janvier 2014 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux fours, plaques de cuisson et hottes domestiques, version du JO L 29 du 31.1.2014, p. 33; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^53]: Règlement délégué (UE) no 65/2014 de la Commission du 1er octobre 2013 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des fours et des hottes domestiques; JO L 29 du 31.1.2014, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2017/254, JO L 38 du 15.2.2017, p. 1.
+[^54]: Règlement (UE) no 666/2013 de la Commission du 8 juillet 2013 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux aspirateurs, version du JO L 192 du 13.7.2013, p. 24; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^55]: Voir note de bas de page ad ch. 1.2.
 [^56]: Voir note de bas de page ad ch. 1.2.
-[^57]: Voir note de bas de page ad ch. 1.2.
-[^58]: Règlement délégué (UE) no 626/2011 de la Commission du 4 mai 2011 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’indication, par voie d’étiquetage, de la consommation d’énergie des climatiseurs, JO L 178 du 6.7.2011; modifié en dernier lieu par le règlement (UE) 2023/2048, JO L 236 du 26.9.2023, p. 1.
-[^59]: Règlement (UE) 2015/1095 de la Commission du 5 mai 2015 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicable aux armoires frigorifiques professionnelles, aux cellules de refroidissement et de congélation rapides, aux groupes de condensation et aux refroidisseurs industriels, JO L 177 du 8.7.201, p. 19; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^57]: Règlement (UE) 2019/2021 de la Commission du 1er octobre 2019 fixant des exigences d’écoconception pour les dispositifs d’affichage électroniques conformément à la directive 2009/125/CE du Parlement européen et du Conseil, modifiant le règlement (CE) n° 1275/2008 de la Commission et abrogeant le règlement (CE) n° 642/2009 de la Commission, JO L 315 du 5.12.2019, p. 241; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
+[^58]: Règlement délégué (UE) 2019/2013 de la Commission du 11 mars 2019 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’indication, par voie d’étiquetage, de la consommation d’énergie des dispositifs d’affichage électroniques et abrogeant le règlement délégué (UE) n° 1062/2010 de la Commission, JO L 315 du 5.12.2019, p. 1; modifié en dernier lieu par le règlement (UE) 2021/340, JO L 68 du 26.2.2021, p. 62.
+[^59]: Règlement (UE) no 206/2012 de la Commission du 6 mars 2012 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux climatiseurs et aux ventilateurs de confort, version du JO L 72 du 10.3.2012, p. 7; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
 [^60]: Voir note de bas de page ad ch. 1.2.
 [^61]: Voir note de bas de page ad ch. 1.2.
-[^62]: Règlement délégué (UE) 2015/1094 de la Commission du 5 mai 2015 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des armoires frigorifiques professionnelles, version du JO L 177 du 8.7.2015, p. 2.
-[^63]: Règlement (UE) no 814/2013 de la Commission du 2 août 2013 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux chauffe-eau et aux ballons d’eau chaude, JO L 239 du 6.9.2013, p. 162; modifié en dernier lieu par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^62]: Règlement délégué (UE) no 626/2011 de la Commission du 4 mai 2011 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’indication, par voie d’étiquetage, de la consommation d’énergie des climatiseurs, JO L 178 du 6.7.2011; modifié en dernier lieu par le règlement (UE) 2023/2048, JO L 236 du 26.9.2023, p. 1.
+[^63]: Règlement (UE) 2015/1095 de la Commission du 5 mai 2015 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicable aux armoires frigorifiques professionnelles, aux cellules de refroidissement et de congélation rapides, aux groupes de condensation et aux refroidisseurs industriels, JO L 177 du 8.7.201, p. 19; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
 [^64]: Voir note de bas de page ad ch. 1.2.
-[^65]: Règlement délégué (UE) no 812/2013 de la Commission du 18 février 2013 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des chauffe-eau, des ballons d’eau chaude et des produits combinés constitués d’un chauffe-eau et d’un dispositif solaire, JO L 239 du 6.9.2013, p. 83; modifié par le règlement délégué (UE) no 518/2014, JO L 147 du 17.5.2014, p. 1.
-[^66]: Voir note de bas de page ad ch. 1.2.
-[^67]: Voir note de bas de page ad ch. 2.3.
-[^68]: Règlement (UE) no 813/2013 de la Commission du 2 août 2013 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux dispositifs de chauffage des locaux et aux dispositifs de chauffage mixtes, version du JO L 239 du 6.9.2013, p. 136; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
-[^69]: Voir note de bas de page ad ch. 1.2.
+[^65]: Voir note de bas de page ad ch. 1.2.
+[^66]: Règlement délégué (UE) 2015/1094 de la Commission du 5 mai 2015 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des armoires frigorifiques professionnelles, version du JO L 177 du 8.7.2015, p. 2.
+[^67]: Règlement (UE) no 814/2013 de la Commission du 2 août 2013 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux chauffe-eau et aux ballons d’eau chaude, JO L 239 du 6.9.2013, p. 162; modifié en dernier lieu par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^68]: Voir note de bas de page ad ch. 1.2.
+[^69]: Règlement délégué (UE) no 812/2013 de la Commission du 18 février 2013 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des chauffe-eau, des ballons d’eau chaude et des produits combinés constitués d’un chauffe-eau et d’un dispositif solaire, JO L 239 du 6.9.2013, p. 83; modifié par le règlement délégué (UE) no 518/2014, JO L 147 du 17.5.2014, p. 1.
 [^70]: Voir note de bas de page ad ch. 1.2.
-[^71]: Règlement délégué (UE) no 811/2013 de la Commission du 18 février 2013 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des dispositifs de chauffage des locaux, des dispositifs de chauffage mixtes, des produits combinés constitués d’un dispositif de chauffage des locaux, d’un régulateur de température et d’un dispositif solaire et des produits combinés constitués d’un dispositif de chauffage mixte, d’un régulateur de température et d’un dispositif solaire, JO L 239 du 6.9.2013, p. 1; modifié par le règlement délégué (UE) no 518/2014, JO L 147 du 17.5.2014, p. 1.
-[^72]: Voir note de bas de page ad ch. 1.2.
-[^73]: Règlement (UE) no 1253/2014 de la Commission du 7 juillet 2014 portant mise en œuvre de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception pour les unités de ventilation, version du JO L 337 du 25.11.2014, p. 8; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^71]: Voir note de bas de page ad ch. 2.3.
+[^72]: Règlement (UE) no 813/2013 de la Commission du 2 août 2013 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux dispositifs de chauffage des locaux et aux dispositifs de chauffage mixtes, version du JO L 239 du 6.9.2013, p. 136; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^73]: Voir note de bas de page ad ch. 1.2.
 [^74]: Voir note de bas de page ad ch. 1.2.
-[^75]: Voir note de bas de page ad ch. 1.2.
-[^76]: Règlement délégué (UE) no 1254/2014 de la Commission du 11 juillet 2014 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des unités de ventilation résidentielles, version du JO L 337 du 25.11.2014, p. 27.
-[^77]: Règlement (UE) 2024/1103 de la Commission du 18 avril 2024 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux dispositifs de chauffage décentralisés et aux dispositifs de contrôle connexes indépendants, et abrogeant le règlement (UE) 2015/1188 de la Commission, version du JO L, 2024/1103, 19.4.2024.
-[^78]: Règlement délégué (UE) 2015/1186 de la Commission du 24 avril 2015 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des dispositifs de chauffage décentralisés, JO L 193 du 21.7.2015, p. 20; modifié en dernier lieu par le règlement délégué (UE) 2017/254, version du JO L 38 du 15.2.2017, p. 1.
-[^79]: Règlement (UE) no 2015/1185 de la Commission du 24 avril 2015 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux dispositifs de chauffage décentralisés à combustible solide, JO L 193 du 21.7.2015, p. 1; modifié en dernier lieu par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
-[^80]: Voir note de bas de page ad ch. 1.2.
-[^81]: Voir note de bas de page ad ch. 1.2.
-[^82]: Règlement délégué (UE) 2015/1186 de la Commission du 24 avril 2015 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des dispositifs de chauffage décentralisé, JO L 193 du 21.7.2015, p. 20; modifié en dernier lieu par le règlement délégué (UE) no 2017/254, JO L 38 du 15.2.2017, p. 1.
-[^83]: Règlement (UE) no 2015/1189 de la Commission du 28 avril 2015 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux chaudières à combustible solide, JO L 193 du 21.7.2015, p. 100; modifié en dernier lieu par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^75]: Règlement délégué (UE) no 811/2013 de la Commission du 18 février 2013 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des dispositifs de chauffage des locaux, des dispositifs de chauffage mixtes, des produits combinés constitués d’un dispositif de chauffage des locaux, d’un régulateur de température et d’un dispositif solaire et des produits combinés constitués d’un dispositif de chauffage mixte, d’un régulateur de température et d’un dispositif solaire, JO L 239 du 6.9.2013, p. 1; modifié par le règlement délégué (UE) no 518/2014, JO L 147 du 17.5.2014, p. 1.
+[^76]: Voir note de bas de page ad ch. 1.2.
+[^77]: Règlement (UE) no 1253/2014 de la Commission du 7 juillet 2014 portant mise en œuvre de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception pour les unités de ventilation, version du JO L 337 du 25.11.2014, p. 8; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^78]: Voir note de bas de page ad ch. 1.2.
+[^79]: Voir note de bas de page ad ch. 1.2.
+[^80]: Règlement délégué (UE) no 1254/2014 de la Commission du 11 juillet 2014 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des unités de ventilation résidentielles, version du JO L 337 du 25.11.2014, p. 27.
+[^81]: Règlement (UE) 2024/1103 de la Commission du 18 avril 2024 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux dispositifs de chauffage décentralisés et aux dispositifs de contrôle connexes indépendants, et abrogeant le règlement (UE) 2015/1188 de la Commission, version du JO L, 2024/1103, 19.4.2024.
+[^82]: Règlement délégué (UE) 2015/1186 de la Commission du 24 avril 2015 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des dispositifs de chauffage décentralisés, JO L 193 du 21.7.2015, p. 20; modifié en dernier lieu par le règlement délégué (UE) 2017/254, version du JO L 38 du 15.2.2017, p. 1.
+[^83]: Règlement (UE) no 2015/1185 de la Commission du 24 avril 2015 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux dispositifs de chauffage décentralisés à combustible solide, JO L 193 du 21.7.2015, p. 1; modifié en dernier lieu par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
 [^84]: Voir note de bas de page ad ch. 1.2.
-[^85]: Règlement délégué (UE) no 2015/1187 de la Commission du 27 avril 2015 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des chaudières à combustible solide des chaudières à combustible solide et des produits combinés constitués d’une chaudière à combustible solide, de dispositifs de chauffage d’appoint, de régulateurs de température et de dispositifs solaires, JO L 193 du 21.7.2015, p. 43; modifié en dernier lieu par le règlement délégué (UE) no 2017/254, JO L 38 du 15.2.2017, p. 1.
-[^86]: Règlement (UE) 2019/2024 de la Commission du 1er octobre 2019 établissant les exigences d’écoconception pour les appareils de réfrigération disposant d’une fonction de vente directe en vertu de la directive 2009/125/CE du Parlement européen et du Conseil, JO L 315 du 5.12.2019, p. 313; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
-[^87]: Règlement délégué (UE) 2019/2018 de la Commission du 11 mars 2019 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des appareils de réfrigération disposant d’une fonction de vente directe, JO L 315 du 5.12.2019, p. 155; modifié en dernier lieu par le règlement (UE) 2023/2048, JO L 236 du 26.9.2023, p. 1.
-[^88]: Règlement (UE) 2019/2020 de la Commission du 1er octobre 2019 établissant des exigences d’écoconception pour les sources lumineuses et les appareillages de commande séparés en application de la directive 2009/125/CE du Parlement européen et du Conseil et abrogeant les règlements (CE) n° 244/2009, (CE) n° 245/2009 et (UE) n° 1194/2012 de la Commission, JO L 315 du 5.12.2019, p. 209; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
-[^89]: Règlement délégué (UE) 2019/2015 de la Commission du 11 mars 2019 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des sources lumineuses et abrogeant le règlement délégué (UE) no 874/2012 de la Commission, JO L 315 du 5.12.2019, p. 68; modifié en dernier lieu par le règlement (UE) 2023/2048, JO L 236 du 26.9.2023, p. 1.
-[^90]: Règlement (UE) 2023/1670 de la Commission du 16 juin 2023 établissant des exigences en matière d’écoconception applicables aux smartphones, aux téléphones portables autres que des smartphones, aux téléphones sans fil et aux tablettes conformément à la directive 2009/125/CE du Parlement européen et du Conseil et modifiant le règlement (UE) 2023/826 de la Commission, version du JO L 214 du 31.8.2023, p. 47.
-[^91]: Règlement délégué (UE) 2023/1669 de la Commission du 16 juin 2023 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des smartphones et des tablettes, version du JO L 214 du 31.8.2023, p. 9.
-[^92]: Règlement (UE) 2023/826 de la Commission du 17 avril 2023 établissant les exigences d’écoconception relatives à la consommation d’énergie en mode arrêt, en mode veille et en veille avec maintien de la connexion au réseau des équipements ménagers et de bureau électriques et électroniques, selon la directive 2009/125/CE du Parlement européen et du conseil et abrogeant le règlement (CE) no 1275/2008 et (CE) no 107/2009 de la Commission, JO L 103 du 18.4.2023, p. 29; modifié en dernier lieu par le règlement (UE) 2023/2533, JO L, 2023/2533, 22.11.2023.
-[^93]: Règlement (UE) 2019/1782 de la Commission du 1er octobre 2019 établissant des exigences d’écoconception pour les sources d’alimentation externe en vertu de la directive 2009/125/CE du Parlement européen et du Conseil et abrogeant le règlement (CE) no 278/2009 de la Commission, JO L 272 du 25.10.2019, p. 95.
-[^94]: Règlement (UE) no 617/2013 de la Commission du 26 juin 2013 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux ordinateurs et aux serveurs informatiques, version du JO L 175 du 27.6.2013, p. 13; modifié en dernier lieu par le règlement (UE) 2019/424, JO L 74 du 18.3.2019, p. 46.
-[^95]: Règlement (UE) no 66/2014 de la Commission du 14 janvier 2014 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux fours, plaques de cuisson et hottes domestiques, JO L 29 du 31.1.2014, p. 33; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
-[^96]: Voir note de bas de page ad ch. 1.2.
-[^97]: Voir note de bas de page ad ch. 1.2.
-[^98]: Voir note de bas de page ad ch. 1.2.
-[^99]: Règlement (UE) no 327/2011 de la Commission du 30 mars 2011 portant application de la directive 2009/125/CE du Parlement européen et du Conseil établissant un cadre pour la fixation d’exigences en matière d’écoconception applicables aux ventilateurs entraînés par des moteurs d’une puissance électrique à l’entrée comprise entre 125 W et 500 kW, JO L 90 du 6.4.2011, p. 8; modifié en dernier lieu par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^85]: Voir note de bas de page ad ch. 1.2.
+[^86]: Règlement délégué (UE) 2015/1186 de la Commission du 24 avril 2015 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des dispositifs de chauffage décentralisé, JO L 193 du 21.7.2015, p. 20; modifié en dernier lieu par le règlement délégué (UE) no 2017/254, JO L 38 du 15.2.2017, p. 1.
+[^87]: Règlement (UE) no 2015/1189 de la Commission du 28 avril 2015 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux chaudières à combustible solide, JO L 193 du 21.7.2015, p. 100; modifié en dernier lieu par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^88]: Voir note de bas de page ad ch. 1.2.
+[^89]: Règlement délégué (UE) no 2015/1187 de la Commission du 27 avril 2015 complétant la directive 2010/30/UE du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des chaudières à combustible solide des chaudières à combustible solide et des produits combinés constitués d’une chaudière à combustible solide, de dispositifs de chauffage d’appoint, de régulateurs de température et de dispositifs solaires, JO L 193 du 21.7.2015, p. 43; modifié en dernier lieu par le règlement délégué (UE) no 2017/254, JO L 38 du 15.2.2017, p. 1.
+[^90]: Règlement (UE) 2019/2024 de la Commission du 1er octobre 2019 établissant les exigences d’écoconception pour les appareils de réfrigération disposant d’une fonction de vente directe en vertu de la directive 2009/125/CE du Parlement européen et du Conseil, JO L 315 du 5.12.2019, p. 313; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
+[^91]: Règlement délégué (UE) 2019/2018 de la Commission du 11 mars 2019 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des appareils de réfrigération disposant d’une fonction de vente directe, JO L 315 du 5.12.2019, p. 155; modifié en dernier lieu par le règlement (UE) 2023/2048, JO L 236 du 26.9.2023, p. 1.
+[^92]: Règlement (UE) 2019/2020 de la Commission du 1er octobre 2019 établissant des exigences d’écoconception pour les sources lumineuses et les appareillages de commande séparés en application de la directive 2009/125/CE du Parlement européen et du Conseil et abrogeant les règlements (CE) n° 244/2009, (CE) n° 245/2009 et (UE) n° 1194/2012 de la Commission, JO L 315 du 5.12.2019, p. 209; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
+[^93]: Règlement délégué (UE) 2019/2015 de la Commission du 11 mars 2019 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des sources lumineuses et abrogeant le règlement délégué (UE) no 874/2012 de la Commission, JO L 315 du 5.12.2019, p. 68; modifié en dernier lieu par le règlement (UE) 2023/2048, JO L 236 du 26.9.2023, p. 1.
+[^94]: Règlement (UE) 2023/1670 de la Commission du 16 juin 2023 établissant des exigences en matière d’écoconception applicables aux smartphones, aux téléphones portables autres que des smartphones, aux téléphones sans fil et aux tablettes conformément à la directive 2009/125/CE du Parlement européen et du Conseil et modifiant le règlement (UE) 2023/826 de la Commission, JO L 214 du 31.8.2023, p. 47; modifié par le règlement (UE) 2025/2006, JO L, 2025/2006, 23.12.2025.
+[^95]: Règlement délégué (UE) 2023/1669 de la Commission du 16 juin 2023 complétant le règlement (UE) 2017/1369 du Parlement européen et du Conseil en ce qui concerne l’étiquetage énergétique des smartphones et des tablettes, version du JO L 214 du 31.8.2023, p. 9.
+[^96]: Règlement (UE) 2023/826 de la Commission du 17 avril 2023 établissant les exigences d’écoconception relatives à la consommation d’énergie en mode arrêt, en mode veille et en veille avec maintien de la connexion au réseau des équipements ménagers et de bureau électriques et électroniques conformément à la directive 2009/125/CE du Parlement européen et du conseil, et abrogeant les règlements (CE) no 1275/2008 et (CE) no 107/2009 de la Commission, JO L 103 du 18.4.2023, p. 29; modifié en dernier lieu par le règlement (UE) 2025/2262, JO L, 2025/2262, 20.11.2025.
+[^97]: Règlement (UE) 2019/1782 de la Commission du 1er octobre 2019 établissant des exigences d’écoconception pour les sources d’alimentation externe en vertu de la directive 2009/125/CE du Parlement européen et du Conseil et abrogeant le règlement (CE) no 278/2009 de la Commission, JO L 272 du 25.10.2019, p. 95.
+[^98]: Règlement (UE) no 617/2013 de la Commission du 26 juin 2013 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux ordinateurs et aux serveurs informatiques, version du JO L 175 du 27.6.2013, p. 13; modifié en dernier lieu par le règlement (UE) 2019/424, JO L 74 du 18.3.2019, p. 46.
+[^99]: Règlement (UE) no 66/2014 de la Commission du 14 janvier 2014 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux fours, plaques de cuisson et hottes domestiques, JO L 29 du 31.1.2014, p. 33; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
 [^100]: Voir note de bas de page ad ch. 1.2.
 [^101]: Voir note de bas de page ad ch. 1.2.
 [^102]: Voir note de bas de page ad ch. 1.2.
-[^103]: Règlement (UE) 2019/1781 de la Commission du 1er octobre 2019 fixant des exigences d’écoconception applicables aux moteurs électriques et aux variateurs de vitesse conformément à la directive 2009/125/CE du Parlement européen et du Conseil, et modifiant le règlement (CE) no 641/2009 concernant les exigences d’écoconception applicables aux circulateurs sans presse-étoupe indépendants et aux circulateurs sans presse-étoupe intégrés dans des produits et abrogeant le règlement (CE) no 640/2009 de la Commission, JO L 272 du 25.10.2019, p. 74; modifié en dernier lieu par le règlement (UE) 2023/3, JO L 2 du 4.1.2023, p. 1.
-[^104]: Règlement (CE) no 641/2009 de la Commission du 22 juillet 2009 portant application de la directive 2005/32/CE du Parlement européen et du Conseil concernant les exigences d’écoconception applicables aux circulateurs sans presse-étoupe indépendants et aux circulateurs sans presse-étoupe intégrés dans des produits, JO L 191 du 27.3.2009, p. 35; modifié en dernier lieu par le règlement (UE) 2019/1781, JO L 272 du 25.10.2019, p. 74.
+[^103]: Règlement (UE) no 327/2011 de la Commission du 30 mars 2011 portant application de la directive 2009/125/CE du Parlement européen et du Conseil établissant un cadre pour la fixation d’exigences en matière d’écoconception applicables aux ventilateurs entraînés par des moteurs d’une puissance électrique à l’entrée comprise entre 125 W et 500 kW, JO L 90 du 6.4.2011, p. 8; modifié en dernier lieu par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^104]: Voir note de bas de page ad ch. 1.2.
 [^105]: Voir note de bas de page ad ch. 1.2.
 [^106]: Voir note de bas de page ad ch. 1.2.
-[^107]: Voir note de bas de page ad ch. 1.2.
-[^108]: Règlement (UE) no 547/2012 de la Commission du 25 juin 2012 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux pompes à eau, version du JO L 165 du 26.6.2012, p. 28; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
+[^107]: Règlement (UE) 2019/1781 de la Commission du 1er octobre 2019 fixant des exigences d’écoconception applicables aux moteurs électriques et aux variateurs de vitesse conformément à la directive 2009/125/CE du Parlement européen et du Conseil, et modifiant le règlement (CE) no 641/2009 concernant les exigences d’écoconception applicables aux circulateurs sans presse-étoupe indépendants et aux circulateurs sans presse-étoupe intégrés dans des produits et abrogeant le règlement (CE) no 640/2009 de la Commission, JO L 272 du 25.10.2019, p. 74; modifié en dernier lieu par le règlement (UE) 2023/3, JO L 2 du 4.1.2023, p. 1.
+[^108]: Règlement (CE) no 641/2009 de la Commission du 22 juillet 2009 portant application de la directive 2005/32/CE du Parlement européen et du Conseil concernant les exigences d’écoconception applicables aux circulateurs sans presse-étoupe indépendants et aux circulateurs sans presse-étoupe intégrés dans des produits, JO L 191 du 27.3.2009, p. 35; modifié en dernier lieu par le règlement (UE) 2019/1781, JO L 272 du 25.10.2019, p. 74.
 [^109]: Voir note de bas de page ad ch. 1.2.
 [^110]: Voir note de bas de page ad ch. 1.2.
 [^111]: Voir note de bas de page ad ch. 1.2.
-[^112]: Règlement (UE) no 548/2014 de la Commission du 21 mai 2014 relatif à la mise en œuvre de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les transformateurs de faible, moyenne et grande puissance, version du JO L 152 du 22.5.2014, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1783, JO L 272 du 25.10.2019, p. 107.
+[^112]: Règlement (UE) no 547/2012 de la Commission du 25 juin 2012 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux pompes à eau, version du JO L 165 du 26.6.2012, p. 28; modifié par le règlement (UE) no 2016/2282, JO L 346 du 20.12.2016, p. 51.
 [^113]: Voir note de bas de page ad ch. 1.2.
 [^114]: Voir note de bas de page ad ch. 1.2.
 [^115]: Voir note de bas de page ad ch. 1.2.
-[^116]: Voir note de bas de page ad ch. 1.2.
-[^117]: Règlement (UE) 2016/2281 de la Commission du 30 novembre 2016 mettant en œuvre la directive 2009/125/CE du Parlement européen et du Conseil établissant un cadre pour la fixation d’exigences en matière d’écoconception applicables aux produits liés à l’énergie, en ce qui concerne les exigences d’écoconception applicables aux appareils de chauffage à air, aux appareils de refroidissement, aux refroidisseurs industriels haute température et aux ventilo-convecteurs, version du JO L 346 du 20.12.2016, p. 1.
-[^118]: Règlement (UE) 2019/424 de la Commission du 15 mars 2019 établissant des exigences d’écoconception applicables aux serveurs et aux produits de stockage de données conformément à la directive 2009/125/CE du Parlement européen et du Conseil et modifiant le règlement (UE) n° 617/2013 de la Commission, JO L 74 du 18.3.2019, p. 46; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
-[^119]: Règlement (UE) 2019/1784 de la Commission du 1er octobre 2019 établissant des exigences d’écoconception applicables au matériel de soudage conformément à la directive 2009/125/CE du Parlement européen et du Conseil, JO L 272 du 25.10.2019, p. 121.
-[^120]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch .
-[^121]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch .
-[^122]: RS 741.41
-[^123]: RS 641.71
-[^124]: Règlement (UE) 2018/858 du Parlement européen et du Conseil du 30 mai 2018 relatif à la réception et à la surveillance du marché des véhicules à moteur et de leurs remorques, ainsi que des systèmes, composants et entités techniques distinctes destinés à ces véhicules, modifiant les règlements (CE) no 715/2007 et (CE) no 595/2009 et abrogeant la directive 2007/46/CE, JO L 151 du 14.6.2018, p. 1; modifié par le règlement délégué (UE) 2021/1445 de la Commission du 23 juin 2021, JO L 313 du 6.9.2021, p. 4 à 8.
-[^125]: Cf. note de bas de page relative à l’art. 13.
-[^126]: Règlement (CE) no 661/2009 du Parlement européen et du Conseil du 13 juillet 2009 concernant les prescriptions pour l’homologation relatives à la sécurité générale des véhicules à moteur, de leurs remorques et des systèmes, composants et entités techniques distinctes qui leur sont destinés, JO L 200 du 31.7.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/543 de la Commission du 3 avril 2019, JO L 95 du 4.4.2019, p. 1.
-[^127]: Cf. note de bas de page relative à l’art. 13.
+[^116]: Règlement (UE) no 548/2014 de la Commission du 21 mai 2014 relatif à la mise en œuvre de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les transformateurs de faible, moyenne et grande puissance, version du JO L 152 du 22.5.2014, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1783, JO L 272 du 25.10.2019, p. 107.
+[^117]: Voir note de bas de page ad ch. 1.2.
+[^118]: Voir note de bas de page ad ch. 1.2.
+[^119]: Voir note de bas de page ad ch. 1.2.
+[^120]: Voir note de bas de page ad ch. 1.2.
+[^121]: Règlement (UE) 2016/2281 de la Commission du 30 novembre 2016 mettant en œuvre la directive 2009/125/CE du Parlement européen et du Conseil établissant un cadre pour la fixation d’exigences en matière d’écoconception applicables aux produits liés à l’énergie, en ce qui concerne les exigences d’écoconception applicables aux appareils de chauffage à air, aux appareils de refroidissement, aux refroidisseurs industriels haute température et aux ventilo-convecteurs, version du JO L 346 du 20.12.2016, p. 1.
+[^122]: Règlement (UE) 2019/424 de la Commission du 15 mars 2019 établissant des exigences d’écoconception applicables aux serveurs et aux produits de stockage de données conformément à la directive 2009/125/CE du Parlement européen et du Conseil et modifiant le règlement (UE) n° 617/2013 de la Commission, JO L 74 du 18.3.2019, p. 46; modifié en dernier lieu par le règlement (UE) 2021/341, JO L 68 du 26.2.2021, p. 108.
+[^123]: Règlement (UE) 2019/1784 de la Commission du 1er octobre 2019 établissant des exigences d’écoconception applicables au matériel de soudage conformément à la directive 2009/125/CE du Parlement européen et du Conseil, JO L 272 du 25.10.2019, p. 121.
+[^124]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch .
+[^125]: RS 741.41
+[^126]: RS 641.71
+[^127]: Règlement (UE) 2018/858 du Parlement européen et du Conseil du 30 mai 2018 relatif à la réception et à la surveillance du marché des véhicules à moteur et de leurs remorques, ainsi que des systèmes, composants et entités techniques distinctes destinés à ces véhicules, modifiant les règlements (CE) no 715/2007 et (CE) no 595/2009 et abrogeant la directive 2007/46/CE, JO L 151 du 14.6.2018, p. 1; modifié par le règlement délégué (UE) 2021/1445 de la Commission du 23 juin 2021, JO L 313 du 6.9.2021, p. 4 à 8.
 [^128]: Cf. note de bas de page relative à l’art. 13.
-[^129]: Les mod. peuvent être consultées au RO 2017 6951.
+[^129]: Règlement (CE) no 661/2009 du Parlement européen et du Conseil du 13 juillet 2009 concernant les prescriptions pour l’homologation relatives à la sécurité générale des véhicules à moteur, de leurs remorques et des systèmes, composants et entités techniques distinctes qui leur sont destinés, JO L 200 du 31.7.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/543 de la Commission du 3 avril 2019, JO L 95 du 4.4.2019, p. 1.
+[^130]: Cf. note de bas de page relative à l’art. 13.
+[^131]: Cf. note de bas de page relative à l’art. 13.
+[^132]: Les mod. peuvent être consultées au RO 2017 6951.
