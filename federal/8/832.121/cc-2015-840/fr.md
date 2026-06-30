@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/840"
 title: "Ordonnance du 18 novembre 2015 sur la surveillance de l'assurance-maladie sociale (Ordonnance sur la surveillance de l'assurance-maladie, OSAMal)"
 short: "OSAMal"
 lang: "fr"
-version: "2025-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20250715/fr/xml/fedlex-data-admin-ch-eli-cc-2015-840-20250715-fr-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2015-840-20260701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la surveillance de l’assurance-maladie sociale
 
 (Ordonnance sur la surveillance de l’assurance-maladie, OSAMal)
 
-du 18 novembre 2015 (État le 15 juillet 2025)
+du 18 novembre 2015 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -48,11 +48,15 @@ Deux entreprises ou plus forment un groupe d’assurance si les conditions suiva
 
 <sup>2</sup> Les entreprises d’assurance privées doivent joindre à leur demande la preuve qu’elles disposent d’un agrément pour exercer leur activité d’assurance conformément à la loi du 17 décembre 2004 sur la surveillance des assurances[^4].
 
+###### Art. 3a[^5] Délégation de tâches importantes
+
+Par déléguer des tâches importantes conformément à l’art. 7, al. 2, let. l, LSAMal, on entend notamment le contrôle des prestations, le recouvrement, la gestion comptable et la gestion des polices.
+
 ###### Art. 4 Exemption de l’obligation visée à l’art. 5, let. g, LSAMal
 
 <sup>1</sup>
 
-Un assureur peut exceptionnellement être exempté de tout ou partie de l’obligation d’offrir aux personnes tenues de s’assurer qui résident dans un État membre de l’Union européenne, en Islande, en Norvège ou au Royaume-Uni la possibilité de s’affilier à l’assurance-maladie sociale si les conditions suivantes sont remplies:[^5]
+Un assureur peut exceptionnellement être exempté de tout ou partie de l’obligation d’offrir aux personnes tenues de s’assurer qui résident dans un État membre de l’Union européenne, en Islande, en Norvège ou au Royaume-Uni la possibilité de s’affilier à l’assurance-maladie sociale si les conditions suivantes sont remplies:[^6]
 
 - a. il compte moins de 500 000 assurés;
 - b. il ne veut pratiquer l’assurance-maladie sociale dans aucun de ces États ou seulement dans une partie d’entre eux;
@@ -68,11 +72,11 @@ L’autorisation de pratiquer l’assurance-maladie sociale prend effet au débu
 
 Si un assureur ne compte aucun assuré pendant deux ans, l’activité d’assurance est réputée terminée. L’autorité de surveillance lui retire son autorisation de pratiquer l’assurance-maladie sociale et le libère de la surveillance.
 
-###### Art. 7 Délais en cas de modification du plan d’exploitation
+###### Art. 7[^7] Délais en cas de modification du plan d’exploitation
 
-<sup>1</sup> Les demandes de modification du champ territorial d’activité, les nouvelles dispositions sur les formes particulières d’assurance dans l’assurance obligatoire des soins et sur l’assurance facultative d’indemnités journalières ainsi que les conditions générales d’assurance doivent être remises à l’autorité de surveillance cinq mois avant le début de leur validité. L’autorité de surveillance peut raccourcir ce délai.
+<sup>1</sup> Les demandes de modification des éléments du plan d’exploitation visés à l’art. 7, al. 2, let. k et n, LSAMal doivent être remises à l’autorité de surveillance le 30 juin au plus tard. Les modifications prennent effet au début de l’année civile suivante. À titre exceptionnel, l’autorité de surveillance peut autoriser un début de validité différent. La demande doit être déposée cinq mois avant le début de validité souhaité.
 
-<sup>2</sup> Les contrats ou autres ententes visant à déléguer des tâches importantes telles que le contrôle des prestations, le recouvrement, la gestion comptable et la gestion des polices doivent être remis à l’autorité de surveillance deux mois avant le début de leur validité.
+<sup>2</sup> Les demandes de modification des éléments du plan d’exploitation visés à l’art. 7, al. 2, let. l, LSAMal doivent être remises à l’autorité de surveillance deux mois avant le début de validité souhaité.
 
 ###### Art. 8 Modifications de la structure juridique, transfert de patrimoine et transfert de l’effectif des assurés
 
@@ -103,7 +107,7 @@ L’assureur qui demande l’autorisation de pratiquer l’assurance-maladie soc
 
 <sup>3</sup> La valeur des engagements doit être évaluée le plus exactement possible selon des méthodes actuarielles reconnues.
 
-<sup>4</sup> Les positions du bilan relatives aux assurances au sens de la loi fédérale du 2 avril 1908 sur le contrat d’assurance (LCA)[^6] ne sont pas prises en compte lors du calcul de la valeur des actifs et de la valeur des engagements.
+<sup>4</sup> Les positions du bilan relatives aux assurances au sens de la loi fédérale du 2 avril 1908 sur le contrat d’assurance (LCA)[^8] ne sont pas prises en compte lors du calcul de la valeur des actifs et de la valeur des engagements.
 
 <sup>5</sup> Le Département fédéral de l’intérieur (DFI) peut définir comment les actifs et les engagements sont évalués.
 
@@ -181,7 +185,7 @@ L’assureur communique à l’autorité de surveillance au plus tard le 31 mars
 
 <sup>4</sup> L’autorité de surveillance peut, à la demande de l’assureur, autoriser la prise en compte, en tout ou en partie, des créances découlant des contrats de réassurance pour la constitution de la fortune liée, pour autant que le réassureur garantisse ces créances avec sa fortune liée.
 
-<sup>5</sup> Les assureurs qui proposent l’assurance-maladie sociale et des assurances au sens de la LCA[^7] doivent distinguer la fortune liée de l’assurance-maladie sociale comme telle.
+<sup>5</sup> Les assureurs qui proposent l’assurance-maladie sociale et des assurances au sens de la LCA[^9] doivent distinguer la fortune liée de l’assurance-maladie sociale comme telle.
 
 ###### Art. 19 Placements conformes
 
@@ -193,7 +197,7 @@ Les placements suivants sont réputés conformes:
 - b. les créances, libellées en montant fixe, autres que celles visées à la let. a, notamment les emprunts obligataires, les obligations à option, les obligations convertibles et les lettres de gage;
 - c. les actions, les bons de participation, les bons de jouissance, les parts de coopératives et les autres participations au capital, pour autant qu’ils soient cotés en bourse ou traités sur un autre marché réglementé ouvert au public et qu’ils puissent être vendus à court terme;
 - d. les placements dans des immeubles d’habitation ou à usage commercial, en propriété ou en copropriété, y compris dans des locaux administratifs pour son propre usage;
-- e.[^8]
+- e.[^10]
   les parts de placements collectifs dont les placements peuvent être détachés ou disjoints en cas de faillite, si:
   - 1. elles peuvent être aliénées à tout moment,
   - 2. le placement collectif est investi, directement ou indirectement, uniquement dans des placements conformes aux let. a à d, et que
@@ -215,7 +219,7 @@ Les placements suivants sont réputés conformes:
 
 Les placements de la fortune liée sont réputés non conformes s’ils dépassent l’une des limites ci-après, à moins qu’ils soient couverts de manière effective par des instruments financiers dérivés au sens de l’art. 19, al. 1, let. f:
 
-- a. tous les placements: 5 % de la fortune liée par débiteur; pour les placements visés à l’art. 19, al. 1, let. a, 20 % de la fortune liée par débiteur lorsque celui‑ci est une banque au sens de la loi du 8 novembre 1934 sur les banques[^9];
+- a. tous les placements: 5 % de la fortune liée par débiteur; pour les placements visés à l’art. 19, al. 1, let. a, 20 % de la fortune liée par débiteur lorsque celui‑ci est une banque au sens de la loi du 8 novembre 1934 sur les banques[^11];
 - b. placements visés à l’art. 19, al. 1, let. c: 25 % de la fortune liée;
 - c.
   placements visés à l’art. 19, al. 1, let. d: 25 % de la fortune liée et:
@@ -280,13 +284,13 @@ Le produit de la fortune liée sert en premier lieu à couvrir les créances dé
 
 <sup>2</sup> Les coûts au sens de l’art. 16, al. 3, LSAMal comprennent tous les coûts de l’assureur dans le canton en question, après déduction d’une quote-part des revenus de ses capitaux.
 
-<sup>3</sup> Les primes des assurés qui résident dans un État membre de l’Union européenne, en Islande, en Norvège ou au Royaume-Uni doivent couvrir les coûts engendrés par les assurés de l’ensemble de ces États pour l’assureur, après déduction d’une quote-part des revenus de ses capitaux. Pour fixer les primes applicables aux assurés de ces États, l’assureur prend en compte les différences de coûts entre les États.[^10]
+<sup>3</sup> Les primes des assurés qui résident dans un État membre de l’Union européenne, en Islande, en Norvège ou au Royaume-Uni doivent couvrir les coûts engendrés par les assurés de l’ensemble de ces États pour l’assureur, après déduction d’une quote-part des revenus de ses capitaux. Pour fixer les primes applicables aux assurés de ces États, l’assureur prend en compte les différences de coûts entre les États.[^12]
 
 <sup>4</sup> Pour déterminer la quote-part visée aux al. 2 et 3, l’assureur ne peut utiliser que les revenus de ses capitaux qui ne dépassent pas la moyenne des revenus des capitaux qu’il a réalisés durant les dix dernières années. La quote-part est fixée en fonction de l’estimation des recettes de primes dans le canton ou l’État concerné.
 
 <sup>5</sup> Les réserves sont excessives au sens de l’art. 16, al. 4, let. d, LSAMal lorsque la couverture du niveau minimal des réserves de l’assureur serait garantie à long terme avec un niveau inférieur de réserves. Pour en juger, l’autorité de surveillance se fonde sur le plan d’exploitation et sur les indications visées à l’art. 12, al. 3.
 
-###### Art. 26[^11] Réduction volontaire des réserves
+###### Art. 26[^13] Réduction volontaire des réserves
 
 <sup>1</sup> L’assureur peut réduire ses réserves pour autant que les réserves estimées au sens de l’art. 12, al. 3, pour la fin de l’année civile suivante restent supérieures au niveau minimal visé à l’art. 11, al. 1.
 
@@ -304,7 +308,7 @@ Le produit de la fortune liée sert en premier lieu à couvrir les créances dé
 
 <sup>2</sup> L’autorité de surveillance fixe dans une directive les documents et les informations qui doivent être joints aux tarifs et selon quels standards ils sont transmis.
 
-<sup>3</sup> Elle impartit un délai aux cantons pour donner leur avis au sens de l’art. 16, al. 6, LSAMal; elle tient compte à cet égard des délais prévus à l’art. 7, al. 2, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^12].
+<sup>3</sup> Elle impartit un délai aux cantons pour donner leur avis au sens de l’art. 16, al. 6, LSAMal; elle tient compte à cet égard des délais prévus à l’art. 7, al. 2, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^14].
 
 <sup>4</sup> Elle approuve les tarifs de primes pour une année civile. Si, sur la base des documents qui lui ont été remis, elle doute de la conformité des primes avec les exigences de l’art. 16 LSAMal, elle peut approuver un tarif de primes pour une durée inférieure. L’assureur communique cette durée aux assurés en même temps que la nouvelle prime.
 
@@ -324,35 +328,39 @@ Les art. 25, 26, 27, al. 1, 2 et 4, et 28 s’appliquent par analogie aux primes
 
 Les coûts cumulés d’un assureur correspondent à l’ensemble de ses coûts sur une année.
 
-###### Art. 30a[^13] Primes nettement plus élevées
+###### Art. 30a[^15] Primes nettement plus élevées
 
 <sup>1</sup> Les primes encaissées sont nettement plus élevées que les coûts cumulés si la différence entre le rapport attendu entre les coûts et les primes et le rapport effectif entre les coûts et les primes est supérieure à l’écart-type.
 
 <sup>2</sup> L’écart-type est calculé par assureur et par canton selon la formule fixée dans l’annexe 1.
 
-###### Art. 30b[^14] Effectif déterminant pour la compensation des primes encaissées en trop
+###### Art. 30b[^16] Effectif déterminant pour la compensation des primes encaissées en trop
 
-L’assureur peut compenser les primes encaissées en trop dans un canton dès lors que l’effectif de ses assurés dans ce canton est supérieur à l’effectif très peu important au sens de l’art. 91, al. 1, OAMal[^15].
+L’assureur peut compenser les primes encaissées en trop dans un canton dès lors que l’effectif de ses assurés dans ce canton est supérieur à l’effectif très peu important au sens de l’art. 91, al. 1, OAMal[^17].
 
 ###### Art. 31 Évaluation de la situation économique de l’assureur
 
 L’assureur se trouve dans une situation économique qui permet une compensation des primes encaissées en trop si, après l’avoir effectuée, il dispose de réserves supérieures à 150 % du niveau minimal visé à l’art. 11, al. 1.
 
+###### Art. 31a[^18] Répartition de la compensation des primes entre les assurés
+
+La compensation des primes est répartie entre les assurés selon une clé de répartition équitable fixée par l’assureur (ristourne).
+
 ###### Art. 32 Procédure
 
 <sup>1</sup> L’autorité de surveillance fixe dans une directive les documents et les informations que l’assureur doit joindre à la demande d’approbation au sens de l’art. 17 LSAMal.
 
-<sup>2</sup> Elle communique sa décision aux cantons concernés.
+<sup>2</sup> Elle communique aux cantons concernés la décision relative à la demande d’approbation de l’assureur. En cas d’approbation, elle communique en particulier le montant de la compensation des primes et le montant de la ristourne par assuré.[^19]
 
-###### Art. 33 Modalités du remboursement
+###### Art. 33[^20] Modalités du remboursement
 
-<sup>1</sup> Le montant de la compensation approuvé par l’autorité de surveillance doit être réparti entre les assurés selon une clé de répartition équitable fixée par l’assureur.
+<sup>1</sup> Si le remboursement est accordé aux assurés (art. 18, al. 1, LSAMal), l’assureur leur communique le montant de la ristourne visée à l’art. 31*a*.
 
-<sup>2</sup> L’assureur communique aux assurés le montant de la ristourne au sens de l’art. 18 LSAMal.
+<sup>2</sup> Il porte le montant de la ristourne en déduction des primes dues et le fait figurer séparément sur la facture. Il peut également le verser séparément aux assurés.
 
-<sup>3</sup> Il porte le montant de la ristourne en déduction des primes dues et le fait figurer séparément sur la facture. Il peut également le verser séparément aux assurés.
+<sup>3</sup> Il peut compenser le montant de la ristourne avec des primes ou des participations aux coûts qui lui sont dues.
 
-<sup>4</sup> Il peut le compenser avec des primes ou des participations aux coûts qui lui sont dues.
+<sup>4</sup> Si le remboursement est accordé au canton (art. 18, al. 2, LSAMal), l’assureur communique au canton le montant total auquel il a droit en vertu de l’art. 18, al. 2, LSAMal.
 
 ## Section 7 Frais d’administration
 
@@ -364,15 +372,15 @@ Les frais d’administration afférents à l’assurance-maladie sont répartis 
 - b. l’assurance d’indemnités journalières;
 - c. les assurances complémentaires et les autres branches d’assurance.
 
-###### Art. 35 Dépenses de publicité[^16]
+###### Art. 35 Dépenses de publicité[^21]
 
-<sup>1</sup> …[^17]
+<sup>1</sup> …[^22]
 
 <sup>2</sup> Font notamment partie des dépenses de publicité toutes les dépenses liées à la prospection d’assurés, quels que soient le canal et le moyen utilisés.
 
-<sup>3</sup> …[^18]
+<sup>3</sup> …[^23]
 
-# Chapitre 3a[^19] Activité des intermédiaires d’assurance
+# Chapitre 3a[^24] Activité des intermédiaires d’assurance
 
 ###### Art. 35a Accord entre assureurs
 
@@ -382,7 +390,7 @@ Les frais d’administration afférents à l’assurance-maladie sont répartis 
 
 ###### Art. 35b Force obligatoire générale de dispositions de l’accord entre assureurs
 
-Les dispositions de l’accord de branche du 22 mars 2024 entre santésuisse et curafutura concernant la qualité du conseil et l’indemnisation des intermédiaires lors de la prospection de nouveaux clients[^20] mentionnées à l’annexe 2 ont force obligatoire générale pour tous les assureurs.
+Les dispositions de l’accord de branche du 22 mars 2024 entre santésuisse et curafutura concernant la qualité du conseil et l’indemnisation des intermédiaires lors de la prospection de nouveaux clients[^25] mentionnées à l’annexe 2 ont force obligatoire générale pour tous les assureurs.
 
 ###### Art. 35c Infractions à des dispositions qui ont force obligatoire générale
 
@@ -467,7 +475,7 @@ Cette documentation couvre notamment les points suivants:
 
 <sup>1</sup> L’assureur doit placer, gérer et contrôler sa fortune avec soin.
 
-<sup>2</sup> Sont considérés comme fortune tous les biens à l’exception des valeurs des assurances régies par la LCA[^21].
+<sup>2</sup> Sont considérés comme fortune tous les biens à l’exception des valeurs des assurances régies par la LCA[^26].
 
 <sup>3</sup> L’assureur veille à la sécurité et à la durabilité des placements, garantit la liquidité nécessaire et répartit les risques de manière appropriée entre différentes catégories de placements, différentes régions, différents secteurs économiques et différents débiteurs.
 
@@ -542,11 +550,11 @@ Les placements suivants ne sont pas considérés comme risqués:
 
 ###### Art. 50 Rapport de gestion
 
-<sup>1</sup> Le rapport de gestion doit être établi conformément aux dispositions de la Fondation pour les recommandations relatives à la présentation des comptes[^22] (dispositions RPC). Il se compose du rapport annuel et des comptes annuels (bilan, compte de résultats, tableau des flux de trésorerie, état du capital propre et annexe). L’OFSP définit la version applicable des dispositions RPC.[^23]
+<sup>1</sup> Le rapport de gestion doit être établi conformément aux dispositions de la Fondation pour les recommandations relatives à la présentation des comptes (dispositions RPC)[^27]. Il se compose du rapport annuel et des comptes annuels (bilan, compte de résultats, tableau des flux de trésorerie, état du capital propre et annexe). L’OFSP définit la version applicable des dispositions RPC.[^28]
 
 <sup>2</sup> L’OFSP peut fixer des exigences particulières supplémentaires. S’il en fixe, l’assureur décide s’il applique les dispositions RPC ou les dispositions RPC complétées par les exigences particulières.
 
-<sup>3</sup> Les données principales par branche d’assurance au sens de l’art. 1*a*, al. 1, LAMal[^24] et les chiffres visés à l’art. 28*b* OAMal[^25] doivent être mentionnés dans le rapport de gestion.
+<sup>3</sup> Les données principales par branche d’assurance au sens de l’art. 1*a*, al. 1, LAMal[^29] et les chiffres visés à l’art. 28*b* OAMal[^30] doivent être mentionnés dans le rapport de gestion.
 
 <sup>4</sup> L’assureur doit publier le rapport de gestion au plus tard le 30 juin de l’année suivant la fin de l’exercice.
 
@@ -554,13 +562,13 @@ Les placements suivants ne sont pas considérés comme risqués:
 
 <sup>1</sup> L’OFSP fixe des exigences particulières pour les comptes annuels relevant du droit de la surveillance.
 
-<sup>2</sup> Les comptes annuels relevant du droit de la surveillance sont établis conformément aux dispositions RPC[^26] complétées par les exigences particulières visées à l’al. 1.
+<sup>2</sup> Les comptes annuels relevant du droit de la surveillance sont établis conformément aux dispositions RPC[^31] complétées par les exigences particulières visées à l’al. 1.[^32]
 
 <sup>3</sup> L’assureur doit remettre les comptes annuels relevant du droit de la surveillance à l’autorité de surveillance au plus tard le 31 mars de l’année suivant la fin de l’exercice.
 
 ###### Art. 52 Organe de révision externe
 
-<sup>1</sup> Les dispositions du code des obligations (CO)[^27]<sup></sup>relatives à l’organe de révision des sociétés anonymes s’appliquent lorsque ni la LSAMal, ni la présente ordonnance ou les instructions de l’autorité de surveillance ne contiennent de prescriptions particulières pour les assureurs.[^28]
+<sup>1</sup> Les dispositions du code des obligations (CO)[^33]<sup></sup>relatives à l’organe de révision des sociétés anonymes s’appliquent lorsque ni la LSAMal, ni la présente ordonnance ou les instructions de l’autorité de surveillance ne contiennent de prescriptions particulières pour les assureurs.[^34]
 
 <sup>2</sup> La responsabilité de l’organe de révision externe est régie par le droit de la société anonyme.
 
@@ -572,7 +580,7 @@ Les placements suivants ne sont pas considérés comme risqués:
 
 <sup>1</sup> L’organe de révision externe contrôle les comptes annuels relevant du droit de la surveillance, les comptes annuels statutaires et la fortune liée selon les principes de la révision ordinaire.
 
-<sup>2</sup> L’autorité de surveillance peut charger l’organe de révision externe de contrôler que le système de contrôle interne ou certaines parties de ce système sont efficaces et adaptés à la taille et à la complexité de l’entreprise.[^29]
+<sup>2</sup> L’autorité de surveillance peut charger l’organe de révision externe de contrôler que le système de contrôle interne ou certaines parties de ce système sont efficaces et adaptés à la taille et à la complexité de l’entreprise.[^35]
 
 <sup>3</sup> L’organe de révision externe peut procéder sur place à des révisions intermédiaires, notamment en cas de doute sur la tenue des comptes et sur la gestion.
 
@@ -582,8 +590,8 @@ Les placements suivants ne sont pas considérés comme risqués:
 
 L’organe de révision externe établit chaque année les rapports suivants:
 
-- a. un rapport sur les comptes annuels conformément aux dispositions de la Fondation pour les recommandations relatives à la présentation des comptes[^30];
-- b.[^31] un rapport détaillé adressé à l’organe d’administration, établi conformément aux dispositions du CO[^32] et aux exigences de l’autorité de surveillance;
+- a.[^36] un rapport sur les comptes annuels conformément aux dispositions de la Fondation pour les recommandations relatives à la présentation des comptes[^37];
+- b.[^38] un rapport détaillé adressé à l’organe d’administration, établi conformément aux dispositions du CO[^39] et aux exigences de l’autorité de surveillance;
 - c. un rapport sur les comptes annuels relevant du droit de la surveillance, établi conformément aux instructions de l’autorité de surveillance.
 
 <sup>2</sup> Il remet ses rapports à l’autorité de surveillance et à l’organe de révision interne.
@@ -630,7 +638,7 @@ L’autorisation de pratiquer la réassurance prend effet au début d’une ann�
 
 ###### Art. 61 Égalité de traitement des assurés et protection contre les abus
 
-<sup>1</sup> L’assureur traite tous les assurés de manière égale, sans distinction de l’état de santé ou d’une indication à ce sujet, notamment pour l’admission dans l’assurance, le choix de la forme d’assurance, les communications aux assurés et le délai de remboursement des prestations.
+<sup>1</sup> L’assureur traite tous les assurés de manière égale, sans distinction de l’état de santé ou d’une indication à ce sujet, notamment pour l’admission dans l’assurance, le choix de la forme d’assurance, les communications aux assurés à l’exception des informations ciblées visées à l’art. 56*a* LAMal[^40], et le délai de remboursement des prestations.[^41]
 
 <sup>2</sup>
 
@@ -659,13 +667,13 @@ L’autorité de surveillance et l’Autorité fédérale de surveillance des ma
 
 <sup>2</sup> L’autorité de surveillance et l’Autorité fédérale de surveillance des marchés financiers peuvent également coordonner leurs activités de surveillance en procédant à des échanges réguliers d’informations sur les entités soumises à leur surveillance.
 
-###### Art. 62a[^33] Données des assureurs
+###### Art. 62a[^42] Données des assureurs
 
 <sup>1</sup>
 
 Les données par assuré qui doivent être transmises par les assureurs conformément à l’art. 35, al. 2, LSAMal servent à:
 
-- a. surveiller l’application uniforme de la LAMal[^34] et de la LSAMal;
+- a. surveiller l’application uniforme de la LAMal[^43] et de la LSAMal;
 - b. garantir l’égalité de traitement des assurés;
 - c. garantir que les différences de primes correspondent aux différences de coûts cantonales et régionales et que les ressources de l’assurance sociale sont exclusivement affectées aux buts de celle-ci;
 - d. examiner les primes des assureurs afin de garantir que la prime appliquée corresponde à la prime approuvée;
@@ -680,11 +688,11 @@ Les assureurs transmettent régulièrement à l’autorité de surveillance, en 
   données sociodémographiques:
   - 1. code de liaison,
   - 2. âge, sexe et lieu de résidence,
-  - 3. groupe de risques au sens de l’art. 11 de l’ordonnance du 19 octobre 2016 sur la compensation des risques (OCoR)[^35] et répartition des assurés en groupes de coûts pharmaceutiques au sens de l’art. 12 OCoR;
+  - 3. groupe de risques au sens de l’art. 11 de l’ordonnance du 19 octobre 2016 sur la compensation des risques (OCoR)[^44] et répartition des assurés en groupes de coûts pharmaceutiques au sens de l’art. 12 OCoR;
 - b.
   données sur la couverture d’assurance:
   - 1. début et fin de couverture,
-  - 2. propriétés de la prime, telles que champ territorial d’activité de l’assureur, région de prime, catégorie des formes particulières d’assurance au sens des art. 93 à 101 OAMal[^36], forme d’assurance, désignation du modèle d’assurance et son abréviation, appartenance de la personne assurée à un ménage comportant plusieurs enfants ou jeunes adultes, barème de primes dans l’assurance avec bonus, hauteur de la franchise et couverture des accidents,
+  - 2. propriétés de la prime, telles que champ territorial d’activité de l’assureur, région de prime, catégorie des formes particulières d’assurance au sens des art. 93 à 101 OAMal[^45], forme d’assurance, désignation du modèle d’assurance et son abréviation, appartenance de la personne assurée à un ménage comportant plusieurs enfants ou jeunes adultes, barème de primes dans l’assurance avec bonus, hauteur de la franchise et couverture des accidents,
   - 3. indication du montant de la prime avec et sans la contribution du canton, supplément de prime au sens de l’art. 8 OAMal, réductions de primes et autres rabais,
   - 4. indication si la couverture d’assurance au sens de l’art. 3, al. 4, LAMal est suspendue ou non,
   - 5. indication si l’assuré est soumis à la compensation des risques ou non,
@@ -692,7 +700,7 @@ Les assureurs transmettent régulièrement à l’autorité de surveillance, en 
   - 7. coûts totaux des prestations rémunérées et participation aux coûts,
   - 8. pour les assurés qui sont sortis l’une des années antérieures, date de sortie.
 
-<sup>3</sup> Ils fournissent à l’autorité de surveillance toutes les données par voie électronique, qu’il s’agisse de données agrégées ou par assuré. En cas d’adaptation des relevés, ils peuvent en être dispensés par l’autorité de surveillance, à leur demande et pour une période limitée, s’ils ne disposent pas des moyens techniques nécessaires.[^37]
+<sup>3</sup> Ils fournissent à l’autorité de surveillance toutes les données par voie électronique, qu’il s’agisse de données agrégées ou par assuré. En cas d’adaptation des relevés, ils peuvent en être dispensés par l’autorité de surveillance, à leur demande et pour une période limitée, s’ils ne disposent pas des moyens techniques nécessaires.[^46]
 
 <sup>4</sup> Les assureurs fournissent à l’autorité de surveillance les données visées à l’al. 3 à leurs frais, de manière exacte et complète et dans les délais impartis.
 
@@ -790,7 +798,7 @@ La modification d’autres actes est réglée en annexe 2.
 
 Avant la date visée à l’al. 4, les assureurs dont les réserves n’atteignent pas le niveau minimal doivent respecter les conditions suivantes:
 
-- a. disposer des réserves de sécurité visées à l’art. 78, al. 4, OAMal[^38] dans sa version du 26 avril 2006[^39];
+- a. disposer des réserves de sécurité visées à l’art. 78, al. 4, OAMal[^47] dans sa version du 26 avril 2006[^48];
 - b. disposer d’une réassurance s’ils assurent moins de 50 000 personnes dans l’assurance obligatoire des soins.
 
 <sup>6</sup> L’assureur porte le règlement de placement à la connaissance de l’autorité de surveillance dans les deux ans qui suivent l’entrée en vigueur de la présente ordonnance.
@@ -799,9 +807,9 @@ Avant la date visée à l’al. 4, les assureurs dont les réserves n’atteigne
 
 <sup>8</sup> Il communique à l’autorité de surveillance les placements visés à l’art. 46, al. 1, let. b, qui existent à l’entrée en vigueur de la présente ordonnance dans les deux ans qui suivent l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 73a[^40] Disposition transitoire relative à la modification du 14 août 2024
+###### Art. 73a[^49] Disposition transitoire relative à la modification du 14 août 2024
 
-Pour les formulaires d’affiliation reçus par l’assureur jusqu’au 31 décembre 2024, l’activité des intermédiaires d’assurance liés à l’assureur par un contrat individuel de travail au sens de l’art. 319 CO[^41] peut être rémunérée conformément à l’ancien droit jusqu’au 31 janvier 2025.
+Pour les formulaires d’affiliation reçus par l’assureur jusqu’au 31 décembre 2024, l’activité des intermédiaires d’assurance liés à l’assureur par un contrat individuel de travail au sens de l’art. 319 CO[^50] peut être rémunérée conformément à l’ancien droit jusqu’au 31 janvier 2025.
 
 ###### Art. 74 Entrée en vigueur
 
@@ -811,7 +819,7 @@ Annexe 1
 
 (art. 30*a*, al. 2)
 
-# Formule du calcul de l’écart-type[^42]
+# Formule du calcul de l’écart-type[^51]
 
 Annexe 2
 
@@ -819,7 +827,7 @@ Annexe 2
 
 # Dispositions ayant force obligatoire générale de l’accord de branche
 
-Les dispositions suivantes de l’accord de branche du 22 mars 2024 entre santésuisse et curafutura concernant la qualité du conseil et l’indemnisation des intermédiaires lors de la prospection de nouveaux clients[^43] ont force obligatoire générale:
+Les dispositions suivantes de l’accord de branche du 22 mars 2024 entre santésuisse et curafutura concernant la qualité du conseil et l’indemnisation des intermédiaires lors de la prospection de nouveaux clients[^52] ont force obligatoire générale:
 
 ## 1. Interdiction du démarchage téléphonique des personnes qui n’ont jamais été assurées auprès d’un assureur ou qui ne le sont plus depuis un certain temps (art. 19b, al. 1, let. c, LSAMal)
 
@@ -883,49 +891,58 @@ Annexe 3
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^44]
+…[^53]
 
 [^1]: RS 832.12
 [^2]: Nouvelle teneur selon le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
 [^3]: RS 832.102
 [^4]: RS 961.01
-[^5]: Nouvelle teneur selon le ch. I 6 de l’O du 26 oct. 2022 sur les modifications d’ordonnances en matière d’assurance-maladie concernant la mise en œuvre de la Convention sur la coordination de la sécurité sociale entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, en vigueur depuis le 1er janv. 2023 (RO 2022 658).
-[^6]: RS 221.229.1
-[^7]: RS 221.229.1
-[^8]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
-[^9]: RS 952.0
-[^10]: Nouvelle teneur selon le ch. I 6 de l’O du 26 oct. 2022 sur les modifications d’ordonnances en matière d’assurance-maladie concernant la mise en œuvre de la Convention sur la coordination de la sécurité sociale entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, en vigueur depuis le 1er janv. 2023 (RO 2022 658).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 254).
-[^12]: RS 832.10
-[^13]: Introduit par le ch. I de l’O du 14 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 254).
-[^14]: Introduit par le ch. I de l’O du 14 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 254).
-[^15]: RS 832.102
-[^16]: Nouvelle teneur selon le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
-[^17]: Abrogé par le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, avec effet au 1er sept. 2024 (RO 2024 425).
-[^18]: Abrogé par le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, avec effet au 1er sept. 2024 (RO 2024 425).
-[^19]: Introduit par le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
-[^20]: L’accord de branche peut être consulté gratuitement aux adresses suivantes: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration et curafutura.ch/fr/themes/assurance-maladie/intermediaires .
-[^21]: RS 221.229.1
-[^22]: Les recommandations peuvent être consultées gratuitement ou obtenues contre paiement auprès des Éditions SKV, Hans-Huber-Strasse 4, 8002 Zurich; www.verlagskv.ch .
-[^23]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 254):
-[^24]: RS 832.10
-[^25]: RS 832.102
-[^26]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich ( www.verlagskv.ch ).
-[^27]: RS 220
-[^28]: Nouvelle teneur selon le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 24 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 195).
-[^30]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich ( www.verlagskv.ch ).
-[^31]: Nouvelle teneur selon le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
-[^32]: RS 220
-[^33]: Introduit par l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 814).
-[^34]: RS 832.10
-[^35]: RS 832.112.1
-[^36]: RS 832.102
-[^37]: Erratum du 15 juil. 2025, ne concerne que le texte italien (RO 2025 466).
-[^38]: RS 832.102
-[^39]: RO 2006 1717
-[^40]: Introduit par le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
-[^41]: RS 220
-[^42]: Conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), la formule du calcul de l’écart-type n’est pas publiée dans le RO. Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie.
-[^43]: L’accord de branche peut être consulté gratuitement aux adresses suivantes: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration et curafutura.ch/fr/themes/assurance-maladie/intermediaires .
-[^44]: Les mod. peuvent être consultées au RO 2015 5165.
+[^5]: Introduit par le ch. I de l’O du 5 juin 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 321).
+[^6]: Nouvelle teneur selon le ch. I 6 de l’O du 26 oct. 2022 sur les modifications d’ordonnances en matière d’assurance-maladie concernant la mise en œuvre de la Convention sur la coordination de la sécurité sociale entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, en vigueur depuis le 1er janv. 2023 (RO 2022 658).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 321).
+[^8]: RS 221.229.1
+[^9]: RS 221.229.1
+[^10]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^11]: RS 952.0
+[^12]: Nouvelle teneur selon le ch. I 6 de l’O du 26 oct. 2022 sur les modifications d’ordonnances en matière d’assurance-maladie concernant la mise en œuvre de la Convention sur la coordination de la sécurité sociale entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, en vigueur depuis le 1er janv. 2023 (RO 2022 658).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 254).
+[^14]: RS 832.10
+[^15]: Introduit par le ch. I de l’O du 14 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 254).
+[^16]: Introduit par le ch. I de l’O du 14 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 254).
+[^17]: RS 832.102
+[^18]: Introduit par le ch. I de l’O du 5 juin 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 321).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 321).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 321).
+[^21]: Nouvelle teneur selon le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
+[^22]: Abrogé par le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, avec effet au 1er sept. 2024 (RO 2024 425).
+[^23]: Abrogé par le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, avec effet au 1er sept. 2024 (RO 2024 425).
+[^24]: Introduit par le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
+[^25]: L’accord de branche peut être consulté gratuitement aux adresses suivantes: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration et curafutura.ch/fr/themes/assurance-maladie/intermediaires .
+[^26]: RS 221.229.1
+[^27]: Les recommandations peuvent être consultées gratuitement ou obtenues contre paiement auprès des Éditions SKV, Reitergasse 9, Case postale, 8021 Zurich; www.verlagskv.ch .
+[^28]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 321).
+[^29]: RS 832.10
+[^30]: RS 832.102
+[^31]: Les recommandations peuvent être consultées gratuitement ou obtenues contre paiement auprès des Éditions SKV, Reitergasse 9, Case postale, 8021 Zurich; www.verlagskv.ch .
+[^32]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 321).
+[^33]: RS 220
+[^34]: Nouvelle teneur selon le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 24 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 195).
+[^36]: Nouvelle teneur le ch. I de l’O du 5 juin 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 321).
+[^37]: Les recommandations peuvent être consultées gratuitement ou obtenues contre paiement auprès des Éditions SKV, Reitergasse 9, Case postale, 8021 Zurich; www.verlagskv.ch .
+[^38]: Nouvelle teneur selon le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
+[^39]: RS 220
+[^40]: RS 832.10
+[^41]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 321).
+[^42]: Introduit par l’annexe ch. 1 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 814).
+[^43]: RS 832.10
+[^44]: RS 832.112.1
+[^45]: RS 832.102
+[^46]: Erratum du 15 juil. 2025, ne concerne que le texte italien (RO 2025 466).
+[^47]: RS 832.102
+[^48]: RO 2006 1717
+[^49]: Introduit par le ch. I 1 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
+[^50]: RS 220
+[^51]: Conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), la formule du calcul de l’écart-type n’est pas publiée dans le RO. Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie.
+[^52]: L’accord de branche peut être consulté gratuitement aux adresses suivantes: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration et curafutura.ch/fr/themes/assurance-maladie/intermediaires .
+[^53]: Les mod. peuvent être consultées au RO 2015 5165.
