@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "435.141"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "de"
-version: "2023-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/435.141/versions/5281/show_as_json"
+version: "2026-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/435.141/versions/5649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15950"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Natur- und Heimatschutz
 
-Vom 14.11.1980 (Stand 01.01.2023)
+Vom 14.11.1980 (Stand 01.07.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -206,6 +206,12 @@ beschliesst:
 
 <sup>2</sup> Die Farbe ist auf die Umgebung abzustimmen und hat sich harmonisch in die Landschaft einzufügen. In der Regel sind für Fassaden erd- oder holzfarbene Töne, für Bedachungen je nach Situation ziegelfarbene oder rotbraune Töne zu wählen.
 
+<sup>3</sup> Vorbehalten bleibt § 26<sup>bis</sup>.\*
+
+###### § 26<sup>bis</sup>\* d) Solaranlagen
+
+<sup>1</sup> Solaranlagen an und auf Gebäuden müssen genügend angepasst im Sinne der Bundesgesetzgebung über die Raumplanung[^16] sein.
+
 ###### § 27 4. Beiträge an landwirtschaftliche Bauten
 
 <sup>1</sup> Der Regierungsrat kann an ausserordentliche und nicht durch sonstige Beiträge gedeckte Mehraufwendungen, welche sich beim Bau, Ausbau oder Umbau von landwirtschaftlichen Wohn- und Betriebsgebäuden in der Juraschutzzone wegen Massnahmen des Natur- und Heimatschutzes ergeben, aus dem Natur- und Heimatschutzfonds Beiträge leisten oder die Kosten ganz übernehmen.
@@ -259,7 +265,7 @@ beschliesst:
 
 ###### § 41\* Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach § 2 der kantonalen Bauverordnung[^16].
+<sup>1</sup> Der Rechtsschutz richtet sich nach § 2 der kantonalen Bauverordnung[^17].
 
 # 7. Schluss- und Übergangsbestimmungen
 
@@ -281,10 +287,10 @@ beschliesst:
 
 <sup>2</sup> Aufgehoben sind insbesondere:
 
-- a) die Verordnung über den Natur- und Heimatschutz vom 20. Oktober 1961[^17];
-- b) die Verordnung über den Schutz des Juras, des Engelbergs, des Borns und des Bucheggberges gegen das Erstellen von verunstaltenden Bauten vom 20. Februar 1962[^18];
-- c) die Verordnung über den Schutz der Bach-, Fluss- und Seeufer gegen die Verbauung und über den Schutz der Schilf-, Baum- und Gebüschbestände vom 20. Oktober 19[^19];
-- d) die Verordnung über die Errichtung und Erweiterung von Lagerungsplätzen für Abbruchautos sowie Alt- und Neumaterialien vom 20. Oktober 1961[^20].
+- a) die Verordnung über den Natur- und Heimatschutz vom 20. Oktober 1961[^18];
+- b) die Verordnung über den Schutz des Juras, des Engelbergs, des Borns und des Bucheggberges gegen das Erstellen von verunstaltenden Bauten vom 20. Februar 1962[^19];
+- c) die Verordnung über den Schutz der Bach-, Fluss- und Seeufer gegen die Verbauung und über den Schutz der Schilf-, Baum- und Gebüschbestände vom 20. Oktober 19[^20];
+- d) die Verordnung über die Errichtung und Erweiterung von Lagerungsplätzen für Abbruchautos sowie Alt- und Neumaterialien vom 20. Oktober 1961[^21].
 
 ###### § 46 5. Inkrafttreten
 
@@ -337,6 +343,8 @@ GS 88, 476
 | 22.12.2009 | 01.01.2010 | § 39 | aufgehoben | - |
 | 13.09.2022 | 01.01.2023 | § 10 Abs. 2 | geändert | GS 2022, 34 |
 | 13.09.2022 | 01.01.2023 | § 20 Abs. 7 | geändert | GS 2022, 34 |
+| 28.04.2026 | 01.07.2026 | § 26 Abs. 3 | eingefügt | GS 2026, 13 |
+| 28.04.2026 | 01.07.2026 | § 26<sup>bis</sup> | eingefügt | GS 2026, 13 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -365,6 +373,8 @@ GS 88, 476
 | § 20 Abs. 7 | 22.11.2005 | 01.04.2006 | eingefügt | - |
 | § 20 Abs. 7 | 13.09.2022 | 01.01.2023 | geändert | GS 2022, 34 |
 | § 21 | 22.11.2005 | 01.04.2006 | totalrevidiert | - |
+| § 26 Abs. 3 | 28.04.2026 | 01.07.2026 | eingefügt | GS 2026, 13 |
+| § 26<sup>bis</sup> | 28.04.2026 | 01.07.2026 | eingefügt | GS 2026, 13 |
 | § 28 | 22.11.2005 | 01.04.2006 | totalrevidiert | - |
 | § 31 | 22.12.2009 | 01.01.2010 | aufgehoben | - |
 | § 32 | 22.12.2009 | 01.01.2010 | aufgehoben | - |
@@ -395,8 +405,9 @@ GS 88, 476
 [^13]: BGS 711.15.
 [^14]: BGS 711.1.
 [^15]: BGS 711.1.
-[^16]: BGS 711.61.
-[^17]: GS 82, 127.
-[^18]: GS 82, 214.
-[^19]: GS 82, 132.
-[^20]: GS 82, 129.
+[^16]: SR 700 und SR 700.1.
+[^17]: BGS 711.61.
+[^18]: GS 82, 127.
+[^19]: GS 82, 214.
+[^20]: GS 82, 132.
+[^21]: GS 82, 129.
