@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/744"
 title: "Regolamento d’esecuzione comune del 2 ottobre 2018 all’Accordo di Lisbona sulla protezione delle denominazioni d’origine e sulla loro registrazione internazionale e all’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche"
 lang: "it"
-version: "2023-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/744/20230714/it/xml/fedlex-data-admin-ch-eli-cc-2021-744-20230714-it-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/744/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2021-744-20260701-it-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Regolamento d’esecuzione comune<br>all’Accordo di Lisbona sulla protezione d
 
 Approvato dall’Assemblea dell’Unione di Lisbona il 2 ottobre 2018<br>Entrato in vigore per la Svizzera il 1° dicembre 2021
 
-(Stato 14 luglio 2023)
+(Stato 1° luglio 2026)
 
 # Capitolo I: Disposizioni generali e preliminari
 
@@ -33,7 +33,7 @@ Ai fini del presente regolamento d’esecuzione, e fatto salvo ogni significato 
 - iii) laddove l’Accordo di Lisbona del 31 ottobre 1958 sulla protezione delle denominazioni d’origine e sulla loro registrazione internazionale è applicabile in luogo dell’Atto del 1967, ogni menzione dell’Atto del 1967 è intesa come riferita all’Accordo di Lisbona del 31 ottobre 1958;
 - iv) per «regola» s’intende una regola del presente regolamento d’esecuzione;
 - v) per «istruzioni amministrative» s’intendono le istruzioni amministrative di cui alla regola 24;
-- vi) per «modulo ufficiale» s’intende un modulo allestito dall’Ufficio internazionale;
+- vi)[^2] per «modulo ufficiale» s’intende un modulo allestito dall’Ufficio internazionale o un’interfaccia elettronica messa a disposizione dall’Ufficio internazionale sul sito Internet dell’Organizzazione;
 - vii) per «comunicazione» s’intende ogni domanda, richiesta, dichiarazione, notifica, invito o informazione che riguarda o accompagna una domanda internazionale o una registrazione internazionale indirizzata a un’Autorità competente, all’Ufficio internazionale o, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, ai beneficiari oppure alla persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto;
 - viii) per «domanda retta dall’Atto del 1967» s’intende una domanda depositata in virtù dell’Atto del 1967 laddove i rapporti reciproci tra le Parti contraenti interessate sono retti dall’Atto del 1967;
 - ix) per «domanda retta dall’Atto di Ginevra» s’intende una domanda depositata in virtù dell’Atto di Ginevra laddove i rapporti reciproci tra le Parti contraenti interessate sono retti dall’Atto di Ginevra;
@@ -55,7 +55,7 @@ Ai fini del presente regolamento d’esecuzione:
 
 <sup>3.</sup> Qualora un termine applicabile all’Ufficio internazionale o a un’Autorità competente scada in un giorno non lavorativo per l’Ufficio internazionale o detta Autorità competente, in deroga agli alinea 1) e 2) il termine scade per l’Ufficio internazionale e l’Autorità competente, a seconda dei casi, il primo giorno lavorativo susseguente.
 
-###### Regola 2<sup>bis</sup>[^2] Giustificazione dei ritardi nell’osservanza dei termini
+###### Regola 2<sup>bis</sup>[^3] Giustificazione dei ritardi nell’osservanza dei termini
 
 <sup>1.</sup> L’inosservanza, ad opera di un’Autorità competente o, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, ad opera dei beneficiari oppure di una persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto, di un termine previsto dal regolamento d’esecuzione per il compimento di un atto dinanzi all’Ufficio internazionale è giustificata se l’Autorità competente o, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, i beneficiari o la persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto, forniscono la prova, in modo soddisfacente per l’Ufficio internazionale, che tale termine non è stato osservato a causa di guerra, di rivoluzione, di disordini civili, di sciopero, di catastrofe naturale, di perturbazioni nel servizio postale, di un’impresa di spedizione della corrispondenza o della comunicazione elettronica dovute a circostanze indipendenti dalla volontà dell’Autorità competente o, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, dei beneficiari o di una persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto, o ad altre cause di forza maggiore.
 
@@ -94,7 +94,7 @@ Ai fini del presente regolamento d’esecuzione:
   - i) la Parte contraente d’origine;
   - ii) l’Autorità competente che la presenta o, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, i recapiti dei beneficiari oppure della persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto;
   - iii) i beneficiari designati in modo collettivo o, qualora questo fosse impossibile, in modo nominativo oppure, nel caso di una domanda retta dall’Atto di Ginevra, la persona fisica o giuridica autorizzata, in virtù della legislazione della Parte contraente d’origine, a rivendicare i diritti dei beneficiari o altri diritti relativi alla denominazione d’origine o all’indicazione geografica;
-  - iv) la denominazione d’origine o l’indicazione geografica per cui è richiesta la registrazione, nella lingua ufficiale della Parte contraente d’origine, oppure, qualora la Parte contraente d’origine abbia più di una lingua ufficiale, nella lingua ufficiale o nelle lingue ufficiali utilizzate per la registrazione, l’atto o la decisione sulla cui base è concessa la protezione della denominazione d’origine o dell’indicazione geografica nella Parte contraente d’origine[^3];
+  - iv) la denominazione d’origine o l’indicazione geografica per cui è richiesta la registrazione, nella lingua ufficiale della Parte contraente d’origine, oppure, qualora la Parte contraente d’origine abbia più di una lingua ufficiale, nella lingua ufficiale o nelle lingue ufficiali utilizzate per la registrazione, l’atto o la decisione sulla cui base è concessa la protezione della denominazione d’origine o dell’indicazione geografica nella Parte contraente d’origine[^4];
   - v) il prodotto o i prodotti cui si applica la denominazione d’origine o l’indicazione geografica, quanto più precisamente possibile;
   - vi) l’area geografica di produzione o l’area geografica d’origine del prodotto o dei prodotti;
   - vii) i dati necessari all’identificazione della registrazione, compresi la data e, se del caso, il numero, l’atto legislativo o regolatorio oppure la decisione giudiziaria o amministrativa in virtù della quale la protezione è concessa alla denominazione d’origine o all’indicazione geografica nella Parte contraente d’origine.
@@ -104,7 +104,7 @@ Ai fini del presente regolamento d’esecuzione:
 - b) Affinché tale requisito sia soddisfatto, i dati di cui al punto a) devono essere riportati in una lingua di lavoro, ma non sono tradotti dall’Ufficio internazionale.
 - c) Ogni domanda che non soddisfa i requisiti notificati da una Parte contraente in virtù del punto a) comporterà, fatta salva la regola 6, la rinuncia alla protezione in detta Parte contraente.
 
-<sup>4.</sup> …[^4]
+<sup>4.</sup> …[^5]
 
 <sup>5.</sup> La domanda retta dall’Atto di Ginevra indica se, per quanto noto al depositante, nella registrazione, nell’atto legislativo o regolatorio oppure nella decisione giudiziaria o amministrativa in virtù della quale la protezione è concessa alla denominazione d’origine o all’indicazione geografica nella Parte contraente d’origine è o meno precisato che la protezione non è concessa a taluni elementi della denominazione d’origine o dell’indicazione geografica. Questi elementi sono indicati nella domanda in una lingua di lavoro e nella lingua ufficiale o nelle lingue ufficiali della Parte contrante d’origine di cui all’alinea 2)a)iv), con le traslitterazioni richieste in virtù dell’alinea 2)b).
 
@@ -123,7 +123,7 @@ Ai fini del presente regolamento d’esecuzione:
 - 1. a) Fatto salvo l’alinea 2), qualora constati che una domanda non soddisfa i requisiti di cui alla regola 3.1) o alla regola 5, l’Ufficio internazionale sospende la registrazione e invita l’Autorità competente o, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, i beneficiari oppure la persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto, a porre rimedio alle irregolarità constatate entro tre mesi a decorrere dalla data di invio dell’invito.
 - b) Qualora alle irregolarità constatate non sia posto rimedio entro due mesi a decorrere dalla data di invio dell’invito di cui al punto a), l’Ufficio internazionale invia una comunicazione con cui rinnova il suo invito. Questo non incide sul termine di tre mesi di cui al punto a).
 - c) Qualora alle irregolarità constatate non sia posto rimedio entro il termine di tre mesi di cui al punto a), l’Ufficio internazionale, fatto salvo il punto d), respinge la domanda e informa l’Autorità competente oppure, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, i beneficiari o la persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto nonché l’Autorità competente.
-- d)[^5] Nel caso di un’irregolarità riguardante un requisito basato su una notifica di cui alla regola 5.3) oppure su una dichiarazione di cui all’articolo 7.4) dell’Atto di Ginevra, il fatto che all’irregolarità constatata non sia posto rimedio entro il termine di tre mesi di cui al punto a) è considerato dall’Ufficio internazionale come una rinuncia alla protezione risultante dalla registrazione internazionale nella Parte contraente che ha inviato la notifica o la dichiarazione.
+- d)[^6] Nel caso di un’irregolarità riguardante un requisito basato su una notifica di cui alla regola 5.3) oppure su una dichiarazione di cui all’articolo 7.4) dell’Atto di Ginevra, il fatto che all’irregolarità constatata non sia posto rimedio entro il termine di tre mesi di cui al punto a) è considerato dall’Ufficio internazionale come una rinuncia alla protezione risultante dalla registrazione internazionale nella Parte contraente che ha inviato la notifica o la dichiarazione.
 - e) Qualora, in conformità con il punto c), la domanda sia respinta, l’Ufficio internazionale rimborsa le tasse pagate per tale domanda al netto di un importo corrispondente alla metà della tassa di registrazione di cui alla regola 8.
 
 <sup>2.</sup> Qualora la domanda non sia depositata dall’Autorità competente della Parte contraente d’origine o, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, dai beneficiari oppure dalla persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto, questa non è considerata come tale dall’Ufficio internazionale ed è rispedita al mittente.
@@ -148,7 +148,7 @@ L’Ufficio internazionale:
 
 - i) invia un certificato di registrazione internazionale all’Autorità competente della Parte contraente d’origine o, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, ai beneficiari oppure alla persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto che hanno richiesto la registrazione; e
 - ii) notifica tale registrazione internazionale all’Autorità competente di ogni Parte contraente.
-- 4. a)[^6] In caso di ratifica dell’Atto di Ginevra da parte di uno Stato parte dell’Atto del 1967 o di adesione di tale Stato all’Atto di Ginevra, nei confronti di tale Stato, per quanto riguarda le registrazioni internazionali o le denominazioni d’origine riconosciute in virtù dell’Atto del 1967, si applica *mutatis mutandis*la regola 5.2) e 3). L’Ufficio internazionale verifica insieme all’Autorità competente interessata quali modifiche devono essere apportate, alla luce dei requisiti di cui alle regole 3.1), 5.2) e 3), in vista della registrazione in virtù dell’Atto di Ginevra e notifica le registrazioni internazionali così effettuate a ogni altra Parte contraente parte dell’Atto di Ginevra. Le modifiche di cui alla regola 5.2) sono soggette al pagamento della tassa di cui alla regola 8.1)ii).
+- 4. a)[^7] In caso di ratifica dell’Atto di Ginevra da parte di uno Stato parte dell’Atto del 1967 o di adesione di tale Stato all’Atto di Ginevra, nei confronti di tale Stato, per quanto riguarda le registrazioni internazionali o le denominazioni d’origine riconosciute in virtù dell’Atto del 1967, si applica *mutatis mutandis*la regola 5.2) e 3). L’Ufficio internazionale verifica insieme all’Autorità competente interessata quali modifiche devono essere apportate, alla luce dei requisiti di cui alle regole 3.1), 5.2) e 3), in vista della registrazione in virtù dell’Atto di Ginevra e notifica le registrazioni internazionali così effettuate a ogni altra Parte contraente parte dell’Atto di Ginevra. Le modifiche di cui alla regola 5.2) sono soggette al pagamento della tassa di cui alla regola 8.1)ii).
 - b) Ogni notifica di rifiuto o invalidazione di una registrazione internazionale di cui al punto a) proveniente da una Parte contraente che è parte dell’Atto di Lisbona o dell’Atto del 1967 è riconosciuta come tale anche in virtù dell’Atto di Ginevra, a meno che la Parte contraente non notifichi il ritiro del rifiuto in virtù dell’articolo 16 dell’Atto di Ginevra o la concessione della protezione in virtù dell’articolo 18 dell’Atto di Ginevra.
 - c) Qualora il punto b) non sia applicabile, ogni Parte contraente che è parte dell’Atto di Ginevra e dell’Atto del 1967 continua, una volta ricevuta la notifica di cui al punto a), a proteggere la denominazione d’origine interessata anche in virtù dell’Atto di Ginevra, fatta salva ogni indicazione contraria della Parte contraente entro il termine di cui all’articolo 5.3) dell’Atto del 1967 e, per il resto della sua durata di validità, all’articolo 15.1) dell’Atto di Ginevra. Ogni termine concesso in virtù dell’articolo 5.6) dell’Atto del 1967 ancora in vigore al momento della ricezione della notifica di cui al punto a) è retto dalle disposizioni dell’articolo 17 dell’Atto di Ginevra per il resto della sua durata di validità.
 - d) L’Autorità competente di una Parte contraente dell’Atto di Ginevra, ma non parte dell’Atto del 1967, che riceve una notifica di cui al punto a) può notificare all’Ufficio internazionale, in conformità con l’articolo 15 dell’Atto di Ginevra, il rifiuto degli effetti di ogni singola registrazione internazionale sul suo territorio. Il rifiuto è notificato all’Ufficio internazionale da parte dell’Autorità competente entro il termine di cui alla regola 9.1)b) e c). Le regole 6.1)d) e 9–12 si applicano *mutatis mutandis*.
@@ -177,12 +177,12 @@ la data della registrazione internazionale corrisponde alla data in cui le ultim
 
 L’Ufficio internazionale riscuote le seguenti tasse, pagabili in franchi svizzeri:
 
-- i) tassa di registrazione internazionale[^7]: 1000
+- i) tassa di registrazione internazionale[^8]: 1000
 - ii) tassa per la prima modifica di una registrazione internazionale: 500
 - tassa supplementare per una o più modifiche supplementari <br> presentate nella stessa domanda: 300
 - iii) tassa per il rilascio di un estratto del registro internazionale: 150
 - iv) tassa per il rilascio di un attestato o di ogni altro tipo <br> di informazione scritta circa il contenuto del registro internazionale: 100
-- v) tasse individuali di cui all’alinea 2).[^8]
+- v) tasse individuali di cui all’alinea 2).[^9]
 - 2. a) Qualora una Parte contraente dell’Atto di Ginevra dichiari, in conformità con l’articolo 7.4) dell’Atto di Ginevra, di voler ricevere la tassa individuale ivi prevista nell’ambito di una domanda retta dall’Atto di Ginevra, tale Parte contraente indica l’ammontare della tassa nella valuta utilizzata dall’Autorità competente.
 - b) Qualora nella dichiarazione di cui al punto a) la tassa sia indicata in una valuta diversa da quella svizzera, dopo aver consultato l’Autorità competente della Parte contraente, il Direttore generale fissa l’ammontare della tassa nella valuta svizzera sulla base del tasso di cambio ufficiale delle Nazioni Unite.
 - c) Qualora il tasso di cambio ufficiale delle Nazioni Unite tra la valuta svizzera e la valuta nella quale la Parte contraente ha indicato l’ammontare di una tassa individuale sia superiore o inferiore di almeno il 5 per cento rispetto all’ultimo tasso di cambio applicato per la fissazione dell’ammontare della tassa nella valuta svizzera per un periodo di oltre tre mesi consecutivi, l’Autorità competente di tale Parte contraente può chiedere al Direttore generale di fissare un nuovo ammontare della tassa in valuta svizzera sulla base del tasso di cambio ufficiale delle Nazioni Unite applicabile il giorno precedente a quello in cui la domanda è stata depositata. Il Direttore generale prende i provvedimenti necessari a tal fine. Il nuovo ammontare è applicabile a decorrere dalla data stabilita dal Direttore generale, a condizione che l’applicazione intervenga non prima di un mese e non oltre due mesi a decorrere dalla data della pubblicazione dell’ammontare sul sito Internet dell’Organizzazione.
@@ -201,9 +201,10 @@ L’Ufficio internazionale riscuote le seguenti tasse, pagabili in franchi svizz
 
 - 8. a) Fatto salvo il punto b), una tassa è considerata pagata il giorno in cui l’Ufficio internazionale riceve l’ammontare richiesto.
 - b) Qualora l’ammontare richiesto sia disponibile su un conto aperto presso l’Ufficio internazionale e questo abbia ricevuto dal titolare del conto l’istruzione di procedere a un prelevamento, la tassa è considerata pagata all’Ufficio internazionale il giorno in cui questo riceve una domanda o una domanda d’iscrizione di una modifica.
-
-<sup>9.</sup> Qualora l’ammontare di una tassa venga modificato, l’ammontare applicabile è quello che era in vigore il giorno in cui la tassa è stata ricevuta dall’Ufficio internazionale.
-
+- 9. a) Qualora l’ammontare della tassa dovuta per una domanda di cui alla regola 5.2)c) è modificato tra la data di deposito della domanda e la data del pagamento, la tassa applicabile è quella che era in vigore alla prima data.
+- b) Qualora l’ammontare della tassa dovuta per una domanda d’iscrizione di una modifica di cui alla regola 15.2)a) è modificato tra la data di presentazione della domanda e la data del pagamento, la tassa applicabile è quella che era in vigore alla prima data.
+- c) Qualora l’ammontare delle tasse dovute per una modifica o in quanto tassa individuale nel caso di cui alla regola 7.4)a) e d), è modificato tra la data di entrata in vigore dell’Atto di Ginevra nello Stato che è parte dell’Atto del 1967 e la data del pagamento, la tassa applicabile è quella che era in vigore alla prima data.
+- d) Qualora l’ammontare di una tassa diversa da quelle di cui ai punti a), b) e c) venga modificato, l’ammontare applicabile è quello che era in vigore al momento in cui il pagamento della tassa è pervenuto all’Ufficio internazionale.[^10]
 - 10. a) In deroga all’alinea 1)v), una dichiarazione fatta in virtù dell’articolo 7.4) dell’Atto di Ginevra da una Parte contraente di tale Atto e dell’Atto del 1967 non incide sui rapporti con un’altra Parte contraente che è parte dell’Atto di Ginevra e dell’Atto del 1967.
 - b) L’Assemblea può, a maggioranza di tre quarti, abrogare il punto a) o restringerne il campo d’applicazione. Soltanto le Parti contraenti dell’Atto di Ginevra e dell’Atto del 1967 hanno diritto di voto.
 
@@ -212,8 +213,8 @@ L’Ufficio internazionale riscuote le seguenti tasse, pagabili in franchi svizz
 ###### Regola 9 Rifiuto
 
 - 1. a) Ogni rifiuto è notificato all’Ufficio internazionale da parte dell’Autorità competente della Parte contraente interessata ed è da questa firmato.
-- b)[^9] Il rifiuto è notificato entro un anno a decorrere dalla ricezione della notifica della registrazione internazionale di cui all’articolo 5.2) dell’Atto del 1967 o all’articolo 6.4) dell’Atto di Ginevra. Nel caso di cui all’articolo 29.4) dell’Atto di Ginevra, tale termine può essere prorogato di un anno.
-- c)[^10] Salvo prova contraria da parte dell’Autorità competente di cui al punto a), la notifica della registrazione internazionale di cui al punto b) è considerata come ricevuta da parte dell’Autorità competente 20 giorni dopo la data indicata sulla notifica.
+- b)[^11] Il rifiuto è notificato entro un anno a decorrere dalla ricezione della notifica della registrazione internazionale di cui all’articolo 5.2) dell’Atto del 1967 o all’articolo 6.4) dell’Atto di Ginevra. Nel caso di cui all’articolo 29.4) dell’Atto di Ginevra, tale termine può essere prorogato di un anno.
+- c)[^12] Salvo prova contraria da parte dell’Autorità competente di cui al punto a), la notifica della registrazione internazionale di cui al punto b) è considerata come ricevuta da parte dell’Autorità competente 20 giorni dopo la data indicata sulla notifica.
 
 <sup>2.</sup>
 
@@ -313,7 +314,10 @@ Le modifiche che possono essere iscritte nel registro internazionale sono le seg
 - iii) modifica dei confini dell’area geografica di produzione o dell’area geografica d’origine del prodotto o dei prodotti cui si applica la denominazione d’origine o l’indicazione geografica;
 - iv) modifiche riguardanti l’atto legislativo o regolatorio, la decisione giudiziaria o amministrativa oppure la registrazione di cui alla regola 5.2)a)vii);
 - v) modifiche riguardanti la Parte contraente d’origine che non interessano l’area geografica di produzione o l’area geografica d’origine del prodotto o dei prodotti cui si applica la denominazione d’origine o l’indicazione geografica;
-- vi) [*Abrogato*][^11]
+- vi) [*Abrogato*]
+- vii)[^13] una modifica riguardante la denominazione d’origine o l’indicazione geografica;
+- viii)[^14] una modifica riguardante il prodotto o i prodotti cui si applica la denominazione d’origine o l’indicazione geografica;
+- ix)[^15] una modifica riguardante i dati di cui alla regola 5.3)a) o alle informazioni di cui alla regola 5.6)a) vi).[^16]
 - 2. a) Ogni domanda d’iscrizione di una modifica di cui all’alinea 1) è presentata all’Ufficio internazionale e firmata dall’Autorità competente della Parte contraente d’origine o, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, dai beneficiari oppure dalla persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto ed è accompagnata dalla tassa di cui alla regola 8.
 - b) Qualora riguardi un’area geografica di produzione o una nuova area geografica d’origine transfrontaliera di cui all’articolo 1.xiii) dell’Atto di Ginevra, ogni domanda d’iscrizione di una modifica di cui all’alinea 1) è presentata all’Ufficio internazionale e firmata dall’Autorità competente designata di comune accordo di cui all’articolo 5.4) dell’Atto di Ginevra.
 
@@ -321,11 +325,14 @@ Le modifiche che possono essere iscritte nel registro internazionale sono le seg
 
 <sup>4.</sup> Nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, gli alinea 1) e 3) si applicano *mutatis mutandis*, fermo restando che una domanda presentata dai beneficiari oppure dalla persona fisica o giuridica di cui all’articolo 5.2)ii) dell’Atto di Ginevra deve indicare che la modifica si rende necessaria in ragione di una corrispondente modifica apportata alla registrazione, all’atto legislativo o regolatorio oppure alla decisione giudiziaria o amministrativa in virtù della quale la protezione era stata concessa alla denominazione d’origine o all’indicazione geografica nella Parte contraente d’origine che ha fatto una dichiarazione ai sensi dell’articolo 5.3) dell’Atto di Ginevra e che l’iscrizione di tale modifica nel registro internazionale deve essere confermata ai beneficiari oppure alla persona fisica o giuridica interessata da parte dell’Ufficio internazionale, che informa anche l’Autorità competente della Parte contraente d’origine che ha fatto una dichiarazione ai sensi dell’articolo 5.3) dell’Atto di Ginevra.
 
+- 5. a) Se la modifica riguarda la denominazione d’origine o l’indicazione geografica oppure il prodotto o i prodotti cui si applica la denominazione d’origine o l’indicazione geografica, l’Autorità competente di una Parte contraente ha il diritto di dichiarare di non poter assicurare la protezione della denominazione d’origine o dell’indicazione geografica a causa della modifica. L’Autorità competente trasmette la dichiarazione corrispondente all’Ufficio internazionale entro un anno a decorrere dalla data di ricezione della notifica relativa alla modifica da parte dell’Ufficio internazionale. Le regole 9–12 si applicano *mutatis mutandis*.
+- b) Se la modifica riguarda i dati di cui alla regola 5.3)a), l’Autorità competente di una Parte contraente che ha inviato la notifica in virtù della regola 5.3) ha il diritto di dichiarare di non poter assicurare la protezione della denominazione d’origine o dell’indicazione geografica a causa della modifica. L’Autorità competente trasmette la dichiarazione corrispondente all’Ufficio internazionale entro un anno a decorrere dalla data di ricezione della notifica relativa alla modifica da parte dell’Ufficio internazionale. Le regole 9–12 si applicano *mutatis mutandis*.[^17]
+
 ###### Regola 16 Rinuncia alla protezione
 
 <sup>1.</sup> L’Autorità competente della Parte contraente d’origine o, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, i beneficiari oppure la persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto, o ancora l’Autorità competente della Parte contraente d’origine, possono notificare in ogni momento all’Ufficio internazionale la rinuncia, totale o parziale, alla protezione della denominazione d’origine o dell’indicazione geografica in una o più Parti contraenti, ma non nella totalità di queste. La notifica di una rinuncia alla protezione indica il numero della registrazione internazionale interessata, accompagnato, di preferenza, da un altro dato che permetta di confermare l’identità della registrazione internazionale, come la denominazione che costituisce la denominazione d’origine o l’indicazione che costituisce l’indicazione geografica, ed è firmata dall’Autorità competente o, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, dai beneficiari oppure dalla persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto.
 
-- 2. a)[^12] Ogni rinuncia, e quindi anche una rinuncia di cui alla regola 6.1)d), può essere ritirata, totalmente o parzialmente, in ogni momento dall’Autorità competente della Parte contraente d’origine o, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, dai beneficiari oppure dalla persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto, o ancora dall’Autorità competente della Parte contraente d’origine, a condizione che venga corretta l’irregolarità nel caso di una rinuncia di cui alla regola 6.1)d).
+- 2. a)[^18] Ogni rinuncia, e quindi anche una rinuncia di cui alla regola 6.1)d), può essere ritirata, totalmente o parzialmente, in ogni momento dall’Autorità competente della Parte contraente d’origine o, nel caso di cui all’articolo 5.3) dell’Atto di Ginevra, dai beneficiari oppure dalla persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto, o ancora dall’Autorità competente della Parte contraente d’origine, a condizione che venga corretta l’irregolarità nel caso di una rinuncia di cui alla regola 6.1)d).
 - b)
   Fatto salvo l’articolo 6.5)b) dell’Atto di Ginevra, in ogni Parte contraente in cui una rinuncia produce degli effetti, una denominazione d’origine o un’indicazione geografica registrata è protetta a decorrere dalla data in cui:
   - i) nel caso di una rinuncia di cui all’alinea 1), il ritiro della rinuncia è notificato all’Ufficio internazionale; e
@@ -349,7 +356,7 @@ Le modifiche che possono essere iscritte nel registro internazionale sono le seg
 
 <sup>3.</sup> L’Ufficio internazionale notifica le rettifiche del registro internazionale all’Autorità competente di ogni Parte contraente e, nel caso si cui all’articolo 5.3) dell’Atto di Ginevra, ai beneficiari oppure alla persona fisica o giuridica di cui all’articolo 5.2)ii) di detto Atto.
 
-<sup>4.</sup> Se la rettifica di un errore riguarda la denominazione d’origine o l’indicazione geografica oppure il prodotto o i prodotti cui la denominazione d’origine o l’indicazione geografica si applica, l’Autorità competente di una Parte contraente ha il diritto di dichiarare di non poter assicurare la protezione della denominazione d’origine o dell’indicazione geografica a rettifica avvenuta. L’Autorità competente trasmette la dichiarazione corrispondente all’Ufficio internazionale entro un anno a decorrere dalla data di ricezione della notifica relativa alla rettifica da parte dell’Ufficio internazionale. Le regole 9–12 si applicano *mutatis mutandis*.
+<sup>4.</sup> Se la rettifica di un errore riguarda la denominazione d’origine o l’indicazione geografica oppure il prodotto o i prodotti cui si applica la denominazione d’origine o l’indicazione geografica, l’Autorità competente di una Parte contraente ha il diritto di dichiarare di non poter assicurare la protezione della denominazione d’origine o dell’indicazione geografica a causa della modifica. L’Autorità competente trasmette la dichiarazione corrispondente all’Ufficio internazionale entro un anno a decorrere dalla data di ricezione della notifica relativa alla rettifica da parte dell’Ufficio internazionale. Le regole 9–12 si applicano *mutatis mutandis*.[^19]
 
 # Capitolo IV: Disposizioni varie
 
@@ -391,7 +398,7 @@ Ogni notifica dell’Ufficio internazionale menzionata nel presente regolamento 
 
 ###### Regola 25 Entrata in vigore; disposizioni transitorie
 
-<sup>1.</sup> Il presente regolamento d’esecuzione entra in vigore il [*la data di entrata in vigore del presente regolamento d’esecuzione coinciderà con l’entrata in vigore dell’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche*[^13]] e sostituisce, a decorrere da tale data, il regolamento d’esecuzione dell’Atto del 1967 sulla protezione delle denominazioni d’origine e sulla loro registrazione internazionale così come in vigore a decorrere dal 1° gennaio 2016 (più avanti chiamato «regolamento d’esecuzione dell’Accordo»).
+<sup>1.</sup> Il presente regolamento d’esecuzione entra in vigore il [*la data di entrata in vigore del presente regolamento d’esecuzione coinciderà con l’entrata in vigore dell’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche*[^20]] e sostituisce, a decorrere da tale data, il regolamento d’esecuzione dell’Atto del 1967 sulla protezione delle denominazioni d’origine e sulla loro registrazione internazionale così come in vigore a decorrere dal 1° gennaio 2016 (più avanti chiamato «regolamento d’esecuzione dell’Accordo»).
 
 <sup>2.</sup>
 
@@ -401,15 +408,22 @@ In deroga all’alinea 1):
 - ii) ogni notifica di rifiuto, ritiro del rifiuto, notifica di concessione della protezione, notifica di invalidazione degli effetti di una registrazione internazionale in una Parte contraente, periodo di transizione accordato a Parti terze, modifica, rinuncia alla protezione o radiazione di una registrazione internazionale effettuata in virtù dell’Atto del 1967 di cui l’Ufficio internazionale ha ricevuto comunicazione prima della data di cui all’alinea 1) si considera conforme, nella misura in cui soddisfi i requisiti del regolamento d’esecuzione dell’Atto del 1967, ai requisiti applicabili ai sensi, rispettivamente, delle regole 9.3), 11.3), 12.3), 13.2), 14.3), 15.3), 16.3) e 17.2).
 
 [^1]: RS 0.232.111.14
-[^2]: Introdotta dalla mod. adottata dall’Assemblea dell’Unione di Lisbona l’8 dic. 2021, in vigore dall’8 dic. 2021 (RU 2026 328).
-[^3]: L’applicazione della regola 5.2)a)iv) e della regola 5.2)b) è subordinata alle disposizioni delle regole 3.3) e 4).
-[^4]: Abrogato dalla mod. adottata dall’Assemblea dell’Unione di Lisbona del 14 lug. 2023, con effetto dal 14 lug. 2023 (RU 2026 330).
-[^5]: Nuovo testo giusta la mod. adottata dall’Assemblea dell’Unione di Lisbona del 14 lug. 2023, in vigore dal 14 lug. 2023 (RU 2026 330).
+[^2]: Nuovo testo giusta la mod. adottata dall’Assemblea dell’Unione di Lisbona del 17 lug. 2025, in vigore dal 1° lug. 2026 (RU 2026 331).
+[^3]: Introdotta dalla mod. adottata dall’Assemblea dell’Unione di Lisbona l’8 dic. 2021, in vigore dall’8 dic. 2021 (RU 2026 328).
+[^4]: L’applicazione della regola 5.2)a)iv) e della regola 5.2)b) è subordinata alle disposizioni delle regole 3.3) e 4).
+[^5]: Abrogato dalla mod. adottata dall’Assemblea dell’Unione di Lisbona del 14 lug. 2023, con effetto dal 14 lug. 2023 (RU 2026 330).
 [^6]: Nuovo testo giusta la mod. adottata dall’Assemblea dell’Unione di Lisbona del 14 lug. 2023, in vigore dal 14 lug. 2023 (RU 2026 330).
-[^7]: Nel caso di una registrazione internazionale riguardante un’area geografica situata in uno dei Paesi che figurano nell’elenco dei Paesi meno avanzati (PMA) delle Nazioni Unite, gli importi indicati all’alinea 1) si riducono del 50 % (arrotondato al numero intero più vicino): la tassa di registrazione internazionale ammonterà quindi in questi casi a 500 fr., quella per la prima modifica della registrazione internazionale a 250 fr. e la tassa supplementare per una o più modifiche supplementari presentate nella stessa domanda a 150 fr. Queste riduzioni si applicano per un periodo di tre anni a partire dalla data di entrata in vigore dell’Atto di Ginevra.
-[^8]: Nuovo testo giusta la mod. dell’Assemblea dell’Unione di Lisbona del 22 lug. 2022, in vigore dal 1° gen. 2023 (RU 2026 329).
+[^7]: Nuovo testo giusta la mod. adottata dall’Assemblea dell’Unione di Lisbona del 14 lug. 2023, in vigore dal 14 lug. 2023 (RU 2026 330).
+[^8]: Nel caso di una registrazione internazionale riguardante un’area geografica situata in uno dei Paesi che figurano nell’elenco dei Paesi meno avanzati (PMA) delle Nazioni Unite, gli importi indicati all’alinea 1) si riducono del 50 % (arrotondato al numero intero più vicino): la tassa di registrazione internazionale ammonterà quindi in questi casi a 500 fr., quella per la prima modifica della registrazione internazionale a 250 fr. e la tassa supplementare per una o più modifiche supplementari presentate nella stessa domanda a 150 fr. Queste riduzioni si applicano per un periodo di tre anni a partire dalla data di entrata in vigore dell’Atto di Ginevra.
 [^9]: Nuovo testo giusta la mod. dell’Assemblea dell’Unione di Lisbona del 22 lug. 2022, in vigore dal 1° gen. 2023 (RU 2026 329).
-[^10]: Nuovo testo giusta la mod. dell’Assemblea dell’Unione di Lisbona del 22 lug. 2022, in vigore dal 1° gen. 2023 (RU 2026 329).
-[^11]: Nuovo testo giusta la mod. adottata dall’Assemblea dell’Unione di Lisbona del 22 lug. 2022, in vigore dal 1° gen. 2023 (RU 2026 329).
+[^10]: Nuovo testo giusta la mod. adottata dall’Assemblea dell’Unione di Lisbona del 17 lug. 2025, in vigore dal 1° lug. 2026 (RU 2026 331).
+[^11]: Nuovo testo giusta la mod. dell’Assemblea dell’Unione di Lisbona del 22 lug. 2022, in vigore dal 1° gen. 2023 (RU 2026 329).
 [^12]: Nuovo testo giusta la mod. dell’Assemblea dell’Unione di Lisbona del 22 lug. 2022, in vigore dal 1° gen. 2023 (RU 2026 329).
-[^13]: Cfr. decisione dell’Assemblea dell’Unione di Lisbona riportata nel documento LI/A/34/4.
+[^13]: Introdotto dalla mod. adottata dall’Assemblea dell’Unione di Lisbona del 17 lug. 2025, in vigore dal 1° lug. 2026 (RU 2026 331).
+[^14]: Introdotto dalla mod. adottata dall’Assemblea dell’Unione di Lisbona del 17 lug. 2025, in vigore dal 1° lug. 2026 (RU 2026 331).
+[^15]: Introdotto dalla mod. adottata dall’Assemblea dell’Unione di Lisbona del 17 lug. 2025, in vigore dal 1° lug. 2026 (RU 2026 331).
+[^16]: Nuovo testo giusta la mod. adottata dall’Assemblea dell’Unione di Lisbona del 22 lug. 2022, in vigore dal 1° gen. 2023 (RU 2026 329).
+[^17]: Introdotto dalla mod. adottata dall’Assemblea dell’Unione di Lisbona del 17 lug. 2025, in vigore dal 1° lug. 2026 (RU 2026 331).
+[^18]: Nuovo testo giusta la mod. dell’Assemblea dell’Unione di Lisbona del 22 lug. 2022, in vigore dal 1° gen. 2023 (RU 2026 329).
+[^19]: Nuovo testo giusta la mod. adottata dall’Assemblea dell’Unione di Lisbona del 17 lug. 2025, in vigore dal 1° lug. 2026 (RU 2026 331).
+[^20]: Cfr. decisione dell’Assemblea dell’Unione di Lisbona riportata nel documento LI/A/34/4.
