@@ -1,71 +1,144 @@
 ---
 jurisdiction: "ZH"
 number: "930.1"
-title: "Gesetz zur administrativen Entlastung der Unternehmen"
+title: "Standortförderungs- und Unternehmensentlastungsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/930.1-071.html"
+version: "2026-07-01"
+source: "https://zh.odat.ch/cc/930.1-134.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23790"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz zur administrativen Entlastung der Unternehmen (EntlG)
+Standortförderungs- und Unternehmensentlastungsgesetz (SFUEG)
 
-(vom 5. Januar 2009)[^1][^2]
+(vom 27. Oktober 2025)[^1][^2]
 
 Der Kantonsrat,
 
-nach Einsichtnahme in die Anträge des Regierungsrates vom 28. November 2007[^3] und der Kommission für Wirtschaft und Abgaben vom 28. Oktober 2008[^4],
+nach Einsichtnahme in die Anträge des Regierungsrates vom 10. Mai 2023[^3] und der Kommission für Wirtschaft und Abgaben vom 9. Juli 2024[^4],
 
 beschliesst:
 
-###### § 1 Zweck
+# A. Standortförderung
 
-<sup>1</sup> Dieses Gesetz bezweckt, dass der administrative Aufwand der Unternehmen bei der Erfüllung von Vorschriften möglichst gering ist. Die Gesetzgebung soll insbesondere den Anliegen der kleinen und mittleren Unternehmen (KMU) Rechnung tragen.
+###### § 1 Gegenstand und Ziele
 
-<sup>2</sup> Der Kanton sorgt namentlich dafür, dass
+<sup>1</sup> Die Standortförderung umfasst alle Massnahmen, die den Wirtschafts-, Forschungs- und Innovationsstandort Zürich stärken und bekannt machen.
 
-- a. die Zahl der anzusprechenden Behörden oder Verwaltungsstellen tief ist,
-- b. für den Verkehr mit Behörden und Verwaltung elektronische Mittel zur Verfügung stehen,
-- c. die Formulare einheitlich und einfach ausgestaltet werden,
-- d. die von den Behörden und Verwaltungsstellen benötigten Daten möglichst einheitlich definiert werden,
-- e. einmal erhobene Daten mit Zustimmung der Unternehmen auch weiteren Behörden oder Verwaltungsstellen, die sie benötigen, zur Verfügung stehen.
+<sup>2</sup> Sie ist auf die Entwicklung von wettbewerbsfähigen wirtschaftlichen Rahmenbedingungen und der Standortattraktivität ausgerichtet und zielt auf einen wirtschaftlich, ökologisch und sozial nachhaltigen Wirtschafts-, Forschungs- und Innovationsstandort.
 
-###### § 2 Behörden und Verwaltung
+<sup>3</sup> Sie umfasst insbesondere:
 
-<sup>1</sup> Behörden und Verwaltung sorgen für rasche und einfache Verfahren. Sie legen Bearbeitungsfristen fest und sorgen für eine koordinierte Bearbeitung, wenn mehrere Verwaltungsstellen befasst sind.
+- a. Standortentwicklung,
+- b. Innovationsförderung,
+- c. Pflege ansässiger Unternehmen,
+- d. Standortbekanntmachung,
+- e. Ansiedlung von Unternehmen,
+- f. wirtschaftliche Aussenbeziehungen.
 
-<sup>2</sup> Sie prüfen periodisch, ob die Vorgaben dieses Gesetzes eingehalten werden.
+###### § 2 Zusammenarbeit
 
-###### § 3 Rechtsetzung
+<sup>1</sup> Der Kanton arbeitet bei der Standortförderung zusammen mit:
 
-<sup>1</sup> In den Anträgen zu Gesetzen und zum Ausführungsrecht wird dargelegt, ob die Vorgaben dieses Gesetzes eingehalten werden. Abweichungen sind zu begründen.
+- a. dem Bund, den Kantonen und den Gemeinden,
+- b. regionalen Standortförderungsorganisationen, Wirtschaftsverbänden und Tourismusorganisationen,
+- c. weiteren öffentlich-rechtlichen und privatrechtlichen Organisationen.
 
-<sup>2</sup> Der Regierungsrat führt eine Regulierungsfolgeabschätzung ein. Ihr werden alle Erlasse unterzogen, die nach Inkrafttreten dieses Gesetzes beschlossen werden.
+<sup>2</sup> Der Kanton kann sich zur Erfüllung von Aufgaben im Rahmen der Standortförderung an öffentlich-rechtlichen und privatrechtlichen Organisationen beteiligen.
 
-###### § 4 Informations- und Koordinationsstelle
+<sup>3</sup> Die zuständige Direktion koordiniert die Standortförderungstätigkeiten innerhalb und ausserhalb der kantonalen Verwaltung.
 
-<sup>1</sup> Als Ansprechpartnerin für Unternehmen wird eine Informations- und Koordinationsstelle bezeichnet, die insbesondere folgende Aufgaben wahrnimmt:
+<sup>4</sup> Bei Bedarf vermittelt sie den Kontakt zwischen Unternehmen und Verwaltung und unterstützt ihre Zusammenarbeit.
 
-- a. Sie erteilt Auskünfte.
-- b. Sie ermittelt die zuständigen Behörden und Verwaltungsstellen und teilt diese dem Gesuchsteller mit.
-- c. Sie wirkt allgemein auf die Koordination der Verfahren und des Verkehrs zwischen Gesuchsteller, zuständigen Behörden und Verwaltungsstellen hin.
-- d. Sie nimmt Hinweise betreffend Anpassungsbedarf bei Vorschriften und Verfahren entgegen, prüft diese und regt Verbesserungen im Sinne dieses Gesetzes an.
+###### § 3 Staatsbeiträge
 
-<sup>2</sup> Die Stelle berichtet im Geschäftsbericht des Regierungsrates über ihre Tätigkeit.
+<sup>1</sup> Staatsbeiträge an Dritte können gewährt werden für:
 
-###### § 5 Prüfung des geltenden Rechts
+- a. die Erfüllung von Aufgaben der Standortförderung, die den Zielen dieses Gesetzes dienen,
+- b. Projekte und Vorhaben, deren Ergebnisse verschiedenen Unternehmen zur Verfügung stehen und die insbesondere die Innovationskraft des Standorts stärken,
+- c. Massnahmen im Rahmen von Programmvereinbarungen mit dem Bund zur Umsetzung der Neuen Regionalpolitik.
 
-<sup>1</sup> Der Regierungsrat lässt geltendes Recht auf seine Übereinstimmung mit diesem Gesetz überprüfen und passt die von ihm beschlossenen Verordnungen an.
+<sup>2</sup> Die zuständige Direktion informiert die Öffentlichkeit jährlich über die nach diesem Gesetz gewährten Staatsbeiträge. Dabei sind die Empfängerinnen und Empfänger und die gewährten Beiträge über Fr. 10 000 auszuweisen.
 
-<sup>2</sup> Er berichtet dem Kantonsrat über die Ergebnisse der Prüfung und über die Anpassungen auf Verordnungsstufe. Er beantragt die erforderlichen Gesetzesänderungen.
+###### § 4 Berichterstattung
 
-<sup>3</sup> Bericht und Antrag gemäss Abs. 2 sind innerhalb von zwei Jahren nach Inkrafttreten dieses Gesetzes vorzulegen. Der Kantonsrat kann die Frist verlängern.
+<sup>1</sup> Die zuständige Direktion erstattet dem Regierungsrat mindestens einmal pro Legislatur Bericht über die Entwicklung der Rahmenbedingungen und der Standortattraktivität aus volkswirtschaftlicher Sicht.
 
-<sup>4</sup> Die Informations- und Koordinationsstelle koordiniert die Prüfung des geltenden Rechts und die Vorbereitung der Gesetzes- und Verordnungsänderungen. Die Stelle wird von einer vom Regierungsrat gewählten Kommission unterstützt. Diese ist so zu besetzen, dass der Praxisbezug sichergestellt ist. Ein Jahr nach der Berichterstattung und Antragstellung an den Kantonsrat gemäss Abs. 3 wird die Kommission aufgelöst.
+<sup>2</sup> Der Bericht ist öffentlich und enthält:
 
-[^1]: OS 65, 680.
-[^2]: Inkrafttreten: 1. Januar 2011.
-[^3]: ABl 2007, 2296.
-[^4]: ABl 2008, 1909.
+- a. einen internationalen Vergleich,
+- b. einen Vergleich mit anderen Kantonen,
+- c. Empfehlungen für die Weiterentwicklung des Standorts.
+
+# B. Unternehmensentlastung
+
+###### § 5 Ziele
+
+Die Unternehmensentlastung zielt darauf ab, die Belastung der Unternehmen, die durch Personal- und Sachaufwand infolge von Regulierungen des Kantons und beim Vollzug durch den Kanton entsteht, möglichst gering zu halten. Dabei sind insbesondere die Anliegen der kleinen und mittleren Unternehmen zu berücksichtigen.
+
+###### § 6 Rechtsetzung
+
+<sup>1</sup> Neue und zu ändernde Gesetze und Verordnungen werden einer Regulierungsfolgenabschätzung unterzogen. Ausgenommen sind Erlasse, soweit sie sich auf den Vollzug von Bundesrecht beschränken.
+
+<sup>2</sup> Die Regulierungsfolgenabschätzung zeigt die zu erwartenden Auswirkungen auf die Unternehmen und den Wirtschaftsstandort Zürich auf.
+
+<sup>3</sup> Sie wird von der für die Unternehmensentlastung zuständigen Direktion unter Mitwirkung der fachlich zuständigen Direktion möglichst früh im Rechtsetzungsverfahren durchgeführt, spätestens aber vor der Eröffnung der Vernehmlassung.
+
+<sup>4</sup> Ihre Ergebnisse werden in den Anträgen zu den betreffenden Erlassen dargestellt.
+
+<sup>5</sup> Die für die Regulierungsfolgenabschätzung zuständige Direktion kann externe Sachverständige beiziehen, wenn sie die Regulierungsfolgen nicht hinreichend beurteilen kann.
+
+<sup>6</sup> Der Regierungsrat regelt die Einzelheiten.
+
+###### § 7 Vollzug
+
+<sup>1</sup> Der Vollzug durch den Kanton erfolgt dienstleistungsorientiert und mittels einfacher und effizienter Verfahren. Die Bearbeitungsfristen sind kurz und die Zahl der anzusprechenden Stellen ist gering zu halten. Bei unterschiedlichen Zuständigkeiten sind die Verfahren zu koordinieren.
+
+<sup>2</sup> Der Vollzug durch den Kanton ist so auszugestalten, dass
+
+- a. Unternehmen mit Behörden und Verwaltungseinheiten elektronisch verkehren können,
+- b. die Angebote einheitlich und einfach ausgestaltet sind,
+- c. die benötigten Daten möglichst einheitlich definiert werden,
+- d. Unternehmen möglichst über eine einheitliche elektronische Schnittstelle mit Behörden und Verwaltungseinheiten verkehren können,
+- e. einmal erhobene Daten mit Zustimmung der Unternehmen auch weiteren Behörden oder Verwaltungseinheiten, die sie benötigen, zur Verfügung stehen,
+- f. Unternehmen grundsätzlich risikobasiert kontrolliert werden, soweit der Kanton für die Regelung zuständig ist.
+
+<sup>3</sup> Der Kanton stellt ein bedarfsgerechtes elektronisches Informations- und Leistungsangebot für Unternehmen zur Verfügung.
+
+<sup>4</sup> Abs. 1–3 gelten sinngemäss auch für selbstständige öffentlich-rechtliche Anstalten, soweit sie öffentliche Aufgaben erfüllen.
+
+###### § 8 Fachstelle Unternehmensentlastung
+
+Die für die Unternehmensentlastung zuständige Direktion führt eine Fachstelle Unternehmensentlastung. Diese ist Ansprechpartnerin für Unternehmen und nimmt insbesondere folgende Aufgaben wahr:
+
+- a. Sie unterstützt Behörden und Verwaltungseinheiten bei der Prüfung, ob bestehende Regulierungen und Vollzugsprozesse mit den Zielen der Unternehmensentlastung übereinstimmen, und kann zuhanden des Regierungsrates Empfehlungen abgeben.
+- b. Sie erteilt Auskünfte an Unternehmen und ermittelt bei Bedarf die für ein Anliegen zuständigen Behörden und Verwaltungseinheiten.
+- c. Sie wirkt auf die Koordination der Verfahren bei unterschiedlichen Zuständigkeiten hin.
+- d. Sie nimmt Hinweise auf Anpassungsbedarf bei Vorschriften und Verfahren entgegen, prüft sie und regt Verbesserungen an, die zur Unternehmensentlastung beitragen.
+- e. Sie informiert die Öffentlichkeit regelmässig über ihre Tätigkeit.
+- f. Sie führt jährlich einen Austausch mit interessierten Verbänden und Unternehmen durch.
+
+# C. Unterstützungsmassnahmen in wirtschaftlichen Krisen
+
+###### § 9
+
+<sup>1</sup> Der Kantonsrat beschliesst abschliessend über die Finanzierung von Unterstützungsmassnahmen zugunsten von Unternehmen, wenn ein Programm des Bundes zur Bewältigung wirtschaftlicher Krisen eine kantonale Beteiligung vorsieht.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
+
+# D. Schlussbestimmungen
+
+###### § 10 Aufhebung bisherigen Rechts
+
+Das Gesetz zur administrativen Entlastung der Unternehmen vom 5. Januar 2009 wird aufgehoben.
+
+###### § 11 Änderung bisherigen Rechts
+
+Das Kantonsratsgesetz vom 25. März 2019 wird wie folgt geändert:...[^5]
+
+[^1]: OS 81, 319.
+[^2]: Inkrafttreten: 1. Juli 2026.
+[^3]: ABl 2023-05-26.
+[^4]: ABl 2024-08-16.
+[^5]: Text siehe OS 81, 319.
