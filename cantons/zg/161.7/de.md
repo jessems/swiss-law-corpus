@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.7"
 title: "Verordnung über die Kosten in der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2026-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/161.7/versions/2963/show_as_json"
+version: "2026-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.7/versions/3033/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19833"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Kosten in der Zivil- und Strafrechtspflege
 
 (Kostenverordnung Obergericht, KoV OG)
 
-Vom 15. Dezember 2011 (Stand 1. Januar 2026)
+Vom 15. Dezember 2011 (Stand 1. Juli 2026)
 
 Das Obergericht des Kantons Zug,
 
@@ -188,6 +188,8 @@ beschliesst:
 - d) Kosten für die Mitwirkung anderer Behörden;
 - e) Post-, Telefon- und ähnliche Spesen;
 - f) Kosten für Zeugen und Auskunftspersonen.
+
+<sup>3</sup> Auf die Aufführung der Gebühren und Auslagen gemäss § 7 Abs. 1 kann verzichtet werden, wenn eine Nichtanhandnahme-, Einstellungs- oder Sistierungsverfügung erlassen wird, keine externen Auslagen angefallen sind und die Kosten auf die Staatskasse genommen werden. \*
 
 ###### § 21 Vorverfahren
 
@@ -452,6 +454,7 @@ GS 31, 349
 | 26.11.2025 | 01.01.2026 | § 32 Abs. 1, j) | geändert | GS 2025/063 |
 | 26.11.2025 | 01.01.2026 | § 32 Abs. 2 | geändert | GS 2025/063 |
 | 26.11.2025 | 01.01.2026 | § 32 Abs. 3 | geändert | GS 2025/063 |
+| 23.06.2026 | 01.07.2026 | § 20 Abs. 3 | eingefügt | GS 2026/027 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -525,6 +528,7 @@ GS 31, 349
 | § 17 Abs. 1 | 26.11.2025 | 01.01.2026 | geändert | GS 2025/063 |
 | § 18 Abs. 1 | 26.11.2025 | 01.01.2026 | geändert | GS 2025/063 |
 | § 19 Abs. 1 | 26.11.2025 | 01.01.2026 | geändert | GS 2025/063 |
+| § 20 Abs. 3 | 23.06.2026 | 01.07.2026 | eingefügt | GS 2026/027 |
 | § 21 Abs. 1 | 26.11.2025 | 01.01.2026 | geändert | GS 2025/063 |
 | § 21<sup>bis</sup> | 26.11.2025 | 01.01.2026 | eingefügt | GS 2025/063 |
 | § 22 Abs. 1 | 26.11.2025 | 01.01.2026 | geändert | GS 2025/063 |
