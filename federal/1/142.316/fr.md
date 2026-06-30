@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/687"
 title: "Ordonnance du 25 octobre 2017 sur l'approbation des plans en matière d'asile (OAPA)"
 short: "OAPA"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/687/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-687-20210101-fr-xml-3.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/687/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-687-20260701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’approbation des plans en matière d’asile
 
 (OAPA)
 
-du 25 octobre 2017 (État le 1<sup>er</sup> janvier 2021)
+du 25 octobre 2017 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -69,7 +69,7 @@ Ne sont pas soumis à autorisation dans la mesure où les intérêts dignes de p
 
 <sup>1</sup> Le DFJP assure, au moyen du plan sectoriel Asile, la planification générale et la coordination des activités de la Confédération relatives à l’hébergement des requérants d’asile et à l’exécution des procédures d’asile ayant des effets considérables sur l’aménagement du territoire et sur l’environnement.
 
-<sup>2</sup> L’approbation des plans d’un projet qui relève du plan sectoriel dépend de son classement en catégorie « coordination réglée » dans le plan sectoriel Asile.
+<sup>2</sup> L’approbation des plans d’un projet qui relève du plan sectoriel dépend de son classement en catégorie «coordination réglée» dans le plan sectoriel Asile.
 
 <sup>3</sup> Le Secrétariat d’État aux migrations (SEM) est l’autorité fédérale compétente en matière d’élaboration et d’adaptation du plan sectoriel Asile. La procédure est régie par l’ordonnance du 28 juin 2000 sur l’aménagement du territoire[^3].
 
@@ -125,7 +125,8 @@ La demande contient, en particulier, les données et les documents suivants:
 - l. les demandes de défrichement accompagnées des données requises par les directives prévues à l’art. 5, al. 3, de l’ordonnance du 30 novembre 1992 sur les forêts[^5];
 - m. le classement dans le plan sectoriel Asile;
 - n.[^6] le rapport sur les résultats, ainsi que les propositions écrites d’une procédure de participation qui a, le cas échéant, déjà été exécutée (art. 10, al. 2);
-- o. les mesures relatives à la sécurité des constructions et des installations, en particulier la protection incendie et l’évacuation d’urgence.
+- o. les mesures relatives à la sécurité des constructions et des installations, en particulier la protection incendie et l’évacuation d’urgence;
+- p.[^7] pour les projets hors zone à bâtir: des plans indiquant la délimitation des bâtiments nouveaux ou supprimés conformément à l’art. 25*a*, al. 1, de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire (OAT)[^8], ainsi que des surfaces imperméabilisées nouvelles ou supprimées conformément à l’art. 25*a*, al. 2, OAT.
 
 ###### Art. 7 Piquetage (art. 95d LAsi)
 
@@ -153,13 +154,13 @@ Le DFJP soumet simultanément les documents de la demande aux autorités fédér
 
 ###### Art. 10 Participation de la population concernée (art. 95e, al. 1 LAsi)
 
-<sup>1</sup> Durant le délai de mise à l’enquête, la population concernée a l’occasion de soumettre des propositions par écrit à la commune désignée.[^7]
+<sup>1</sup> Durant le délai de mise à l’enquête, la population concernée a l’occasion de soumettre des propositions par écrit à la commune désignée.[^9]
 
 <sup>2</sup> Le DFJP peut renoncer à lancer une procédure de participation si le SEM démontre que la population concernée a déjà pu participer de manière appropriée et que les conditions ne se sont, entre-temps, pas considérablement modifiées.
 
 <sup>3</sup> Aucune procédure de participation n’a lieu dans le cadre de la procédure simplifiée d’approbation des plans.
 
-###### Art. 11 Opposition (art. 95g, al. 1 et 3, LAsi)[^8]
+###### Art. 11 Opposition (art. 95g, al. 1 et 3, LAsi)[^10]
 
 <sup>1</sup> Une opposition peut être déposée, dans les 30 jours suivant la publication de la mise à l’enquête dans la Feuille fédérale, auprès de la commune qui y est désignée, à l’attention du DFJP. Cette commune peut déposer dans le même délai une opposition auprès du canton, à l’attention du DFJP.
 
@@ -185,7 +186,7 @@ Le DFJP soumet au SEM les prises de position, les oppositions, ainsi que les pro
 
 ###### Art. 15 Consultation des autorités fédérales (art. 95h LAsi)
 
-<sup>1</sup> La procédure de consultation et d’élimination des divergences est régie par les art. 62*a* et 62*b* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^9].
+<sup>1</sup> La procédure de consultation et d’élimination des divergences est régie par les art. 62*a* et 62*b* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^11].
 
 <sup>2</sup> Le DFJP soumet aux autorités fédérales les prises de position des cantons et des communes, ainsi que les oppositions et les propositions de la population. Les autorités fédérales prennent position dans un délai d’un mois.
 
@@ -215,13 +216,13 @@ Le DFJP soumet au SEM les prises de position, les oppositions, ainsi que les pro
 
 <sup>2</sup> Les adaptations majeures de projets durant la procédure d’approbation sont soumises aux personnes concernées avant la prise de décision portant sur l’approbation des plans.
 
-# Chapitre 4[^10] Procédure d’expropriation
+# Chapitre 4[^12] Procédure d’expropriation
 
 ## Section 1 Procédure combinée d’expropriation
 
 ###### Art. 19
 
-<sup>1</sup> Si la réalisation d’un projet nécessite une expropriation, le DFJP mène la procédure d’expropriation, dans le cadre de la procédure d’approbation des plans, conformément aux dispositions des art. 28 à 35 de la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)[^11].
+<sup>1</sup> Si la réalisation d’un projet nécessite une expropriation, le DFJP mène la procédure d’expropriation, dans le cadre de la procédure d’approbation des plans, conformément aux dispositions des art. 28 à 35 de la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)[^13].
 
 <sup>2</sup> Le SEM remet les documents requis à l’art. 28 LEx au DFJP, qui peut demander des compléments.
 
@@ -231,19 +232,19 @@ Abrogé
 
 ###### Art. 21 Oppositions et demandes (art. 95g, al. 2, LAsi)
 
-Les oppositions et demandes visées à l’art. 33 LEx[^12] doivent être déposées, dans les 30 jours suivant la publication dans la Feuille fédérale du projet mis à l’enquête publique, auprès de la commune qui y est désignée et à l’attention du DFJP.
+Les oppositions et demandes visées à l’art. 33 LEx[^14] doivent être déposées, dans les 30 jours suivant la publication dans la Feuille fédérale du projet mis à l’enquête publique, auprès de la commune qui y est désignée et à l’attention du DFJP.
 
 ## Section 2 Procédure autonome d’expropriation
 
 ###### Art. 22
 
-S’il s’agit d’autoriser une expropriation sans approbation des plans, le DFJP mène une procédure autonome d’expropriation conformément aux art. 36 à 41 LEx[^13].
+S’il s’agit d’autoriser une expropriation sans approbation des plans, le DFJP mène une procédure autonome d’expropriation conformément aux art. 36 à 41 LEx[^15].
 
 ## Section 3 Procédures de conciliation et d’estimation
 
 ###### Art. 23
 
-Une fois la décision d’approbation des plans entrée en force, les procédures de conciliation et d’estimation sont menées au besoin devant la commission fédérale d’estimation conformément aux art. 45 à 54 ou 64 à 75 LEx[^14]. Le DFJP transmet à la commission les documents visés aux art. 34, al. 2, et 41, al. 2, LEx.
+Une fois la décision d’approbation des plans entrée en force, les procédures de conciliation et d’estimation sont menées au besoin devant la commission fédérale d’estimation conformément aux art. 45 à 54 ou 64 à 75 LEx[^16]. Le DFJP transmet à la commission les documents visés aux art. 34, al. 2, et 41, al. 2, LEx.
 
 ###### Art. 24
 
@@ -260,12 +261,12 @@ Abrogé
 La décision portant sur l’approbation des plans contient notamment:
 
 - a. les décisions concernant les consultations et les oppositions;
-- b.[^15] ...
+- b.[^17] …
 - c. les conditions et les charges, relatives notamment à la conception technique, aux mesures visant à protéger la santé des travailleurs et à assurer leur sécurité*,*à l’exécution de la construction, aux mesures de protection durant la construction et aux travaux de remise en état;
 - d. les charges relatives au contrôle des constructions et à l’exploitation;
 - e. les comptes rendus exposant comment les propositions de la population ont été prises en considération.
 
-<sup>3</sup> La décision portant sur l’approbation des plans est rendue dans les trois mois qui suivent la clôture de la procédure de consultation ou d’une éventuelle procédure d’élimination des divergences au sens de l’art. 15.[^16] Si ce délai ne peut être respecté, le DFJP fait savoir au SEM, en lui indiquant les motifs, quand la décision interviendra.
+<sup>3</sup> La décision portant sur l’approbation des plans est rendue dans les trois mois qui suivent la clôture de la procédure de consultation ou d’une éventuelle procédure d’élimination des divergences au sens de l’art. 15.[^18] Si ce délai ne peut être respecté, le DFJP fait savoir au SEM, en lui indiquant les motifs, quand la décision interviendra.
 
 ###### Art. 26 Notification
 
@@ -297,9 +298,18 @@ Le DFJP peut autoriser l’exécution immédiate des travaux:
 
 Les adaptations ultérieures du projet sont soumises au DFJP qui, en cas de modifications importantes, ordonne une nouvelle procédure d’approbation des plans.
 
-###### Art. 29 Mise à jour de la mensuration officielle
+###### Art. 29[^19] Devoirs d’annonce
 
-Dans un délai de 30 jours après la fin des travaux de construction, le SEM déclare toute modification rendant nécessaire une mise à jour de la mensuration officielle au service cantonal chargé de la surveillance de la mensuration officielle.
+<sup>1</sup> Le DFJP informe l’Office fédéral de topographie (swisstopo) de la clôture d’une procédure d’approbation des plans en lui transmettant la décision d’approbation des plans et les plans dont swisstopo a besoin.
+
+<sup>2</sup>
+
+Pour les constructions et les installations qui nécessitent une mise à jour de la mensuration officielle ou de la mensuration nationale, le SEM informe swisstopo dans un délai de 20 jours, en lui remettant les plans dont il a besoin:
+
+- a. du début des travaux, et
+- b. de l’achèvement des travaux.
+
+<sup>3</sup> Si un projet se situe en tout ou partie hors de la zone à bâtir, le SEM transmet en même temps que l’information à swisstopo de l’achèvement des travaux, les plans en vigueur visés à l’art. 6, let. p, sous forme de géodonnées, à l’autorité cantonale compétente en vertu de l’art. 25, al. 2, de la loi du 22 juin 1979 sur l’aménagement du territoire[^20].
 
 # Chapitre 6 Entrée en vigueur
 
@@ -307,7 +317,7 @@ Dans un délai de 30 jours après la fin des travaux de construction, le SEM dé
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 
-###### Art. 31[^17] Disposition transitoire de la modification du 19 août 2020
+###### Art. 31[^21] Disposition transitoire de la modification du 19 août 2020
 
 Les procédures d’expropriation ouvertes avant l’entrée en vigueur de la présente modification et qui sont encore pendantes à l’entrée en vigueur sont régies par l’ancien droit.
 
@@ -317,14 +327,18 @@ Les procédures d’expropriation ouvertes avant l’entrée en vigueur de la pr
 [^4]: Introduite par le ch. I 1 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
 [^5]: RS 921.01
 [^6]: Nouvelle teneur selon le ch. I 1 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^7]: Nouvelle teneur selon le ch. I 1 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^8]: Nouvelle teneur selon le ch. I 1 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^9]: RS 172.010
+[^7]: Introduite par l’annexe ch. 1 de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^8]: RS 700.1
+[^9]: Nouvelle teneur selon le ch. I 1 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
 [^10]: Nouvelle teneur selon le ch. I 1 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^11]: RS 711
-[^12]: RS 711
+[^11]: RS 172.010
+[^12]: Nouvelle teneur selon le ch. I 1 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
 [^13]: RS 711
 [^14]: RS 711
-[^15]: Abrogée par le ch. I 1 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, avec effet au 1er janv. 2021 (RO 2020 3995).
-[^16]: Nouvelle teneur selon le ch. I 1 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^17]: Introduit par le ch. I 1 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^15]: RS 711
+[^16]: RS 711
+[^17]: Abrogée par le ch. I 1 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, avec effet au 1er janv. 2021 (RO 2020 3995).
+[^18]: Nouvelle teneur selon le ch. I 1 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^19]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^20]: RS 700
+[^21]: Introduit par le ch. I 1 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
