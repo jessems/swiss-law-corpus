@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "915.11"
 title: "Verordnung zur Unterstützung von Anlagen zur Abwärmenutzung in der Landwirtschaft"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224222/fr"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260822/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34126"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 915.11
 Ordonnance pour le soutien des installations de récupération
 de chaleur dans l'agriculture
-du 12.12.2022 (version entrée en vigueur le 01.01.2023)
+du 12.12.2022 (version entrée en vigueur le 01.07.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 35 à 38 de la loi du 3 octobre 2006 sur l'agriculture (LAgri);
@@ -78,7 +78,7 @@ Art. 6
 Demande
 1
 Le requérant ou la requérante doit déposer sa demande de soutien jusqu'au
-28 février 2026.
+1er décembre 2026.
 2
 Pour être valable, la demande est rédigée au moyen du formulaire ad hoc
 disponible sur le site Internet de Grangeneuve et être signée et accompagnée
@@ -144,38 +144,48 @@ Adoption
 Elément touché
 
 12.12.2022
+31.03.2026
 
 Acte
+Art. 6 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.01.2023
+01.07.2026
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2023
+01.07.2026
 
 Source (ROF depuis 2002)
 
 2022_135
+2026_033
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 6 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 12.12.2022
+31.03.2026
 
 4
 
 2022_135
+2026_033
