@@ -3,168 +3,152 @@ jurisdiction: "TI"
 number: "801.160"
 title: "Regolamento concernente la protezione contro il fumo"
 lang: "it"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/230469/it"
+version: "2026-07-01"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/882"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22640"
-format: "pdf"
+format: "portal-html"
 ---
 
-801.160
 Regolamento
+
 concernente la protezione contro il fumo
-del 24 aprile 2013 (stato 1° giugno 2023)
+
+del 27 maggio 2026 (stato 1° luglio 2026)
+
 IL CONSIGLIO DI STATO
+
 DELLA REPUBBLICA E CANTONE TICINO
-viste la legge federale concernente la protezione contro il fumo passivo del 3 ottobre 2008 (di seguito
-legge federale) e l'ordinanza concernente il fumo passivo del 28 ottobre 2009 (di seguito ordinanza
-federale);
-visti gli articoli 23, 50, 52 e 52a della legge sulla promozione della salute e il coordinamento sanitario
-del 18 aprile 1989 (legge sanitaria);
-visto l’articolo 35 della legge sugli esercizi alberghieri e sulla ristorazione del 1° giugno 2010 (Lear),1
+
+visti gli articoli 23, 50, 52 e 52a della legge sulla promozione della salute e il coordinamento sanitario del 18 aprile 1989 (LSan);
+
+vista la legge federale concernente la protezione contro il fumo passivo del 3 ottobre 2008 (di seguito legge contro il fumo passivo);
+
+vista la legge federale sui prodotti del tabacco e sulle sigarette elettroniche del 1° ottobre 2021 (LPTab),
+
 decreta:
-Capitolo primo
-Protezione dal fumo passivo
-Campo d’applicazione
-Art. 1
-Le disposizioni contenute nel presente capitolo si applicano ai locali chiusi accessibili al
-pubblico o adibiti a luogo di lavoro per più persone, ad eccezione delle imprese del settore
-alberghiero e della ristorazione disciplinate dalla Lear.
-Principio
-1È decretato il divieto di fumare, rispettivamente consumare prodotti per fumatori, nei
-Art. 2
-locali chiusi accessibili al pubblico o adibiti a luogo di lavoro per più persone.2
-1bisPer prodotti per fumatori si intendono i prodotti elencati nell’art. 52 cpv. 1 e 1bis della legge
-sanitaria.3
-2Oltre ai luoghi elencati all’art. 1 cpv. 2 della legge federale, sono luoghi accessibili al pubblico in
-particolare:
+
+# Capitolo primo Disposizioni generali
+
+###### Art. 1 Oggetto
+
+Il presente regolamento disciplina:
+
+- a) la protezione dal fumo passivo;
+- b) la protezione e la riduzione del consumo di prodotti del tabacco e l'uso di sigarette elettroniche;
+- c) la protezione dei minorenni.
+
+###### Art. 2 Campo di applicazione
+
+Il presente regolamento si applica:
+
+- a) ai prodotti del tabacco;
+- b) alle sigarette elettroniche;
+- c) ai prodotti simili di cui all'articolo 4 LPTab.
+
+# Capitolo secondo
+
+Competenze
+
+###### Art. 3 Dipartimento della sanità e della socialità
+
+Il Dipartimento della sanità e della socialità è competente per l’esecuzione e l’appli­cazione della legge contro il fumo passivo e della LPTab, riservate le competenze del Dipartimento delle istituzioni e del Dipartimento delle finanze e dell’economia.
+
+###### Art. 4 Dipartimento delle istituzioni
+
+Il Dipartimento delle istituzioni è competente per l’esecuzione e l’applicazione della legge contro il fumo passivo e della LPTab nelle imprese del settore alberghiero e della ristorazione disciplinate dalla legge sugli esercizi alberghieri e sulla ristorazione del 15 marzo 2023 (LEAR).
+
+###### Art. 5 Dipartimento delle finanze e dell'economia
+
+Il Dipartimento delle finanze e dell'economia è competente per l’esecuzione e l’applicazione della legge contro il fumo passivo e della LPTab per quanto riguarda la protezione della salute dei lavoratori.
+
+###### Art. 6 Ufficio di sanità
+
+L'Ufficio di sanità del Dipartimento della sanità e della socialità è competente per:
+
+- a) vigilare sul rispetto del divieto di fumare nei locali chiusi accessibili al pubblico riservate le competenze dell'Ufficio dell'ispettorato del lavoro del Dipartimento delle finanze e dell’economia e del Servizio autorizzazioni, commercio e giochi del Dipartimento delle istituzioni;
+- b) perseguire e giudicare le violazioni alle disposizioni penali di cui all'articolo 5 della legge contro il fumo passivo per quanto di sua competenza;
+- c) perseguire e giudicare le violazioni alle disposizioni penali di cui all'articolo 45 capoverso 1 lettere d e g LPTab per quanto di sua competenza;
+- d) autorizzare le strutture per fumatori al di fuori delle imprese di ristorazione, previa presentazione di una dichiarazione di idoneità secondo l’articolo 25 del regolamento sugli esercizi alberghieri e sulla ristorazione del 7 giugno 2023 (RLEAR).
+
+###### Art. 7 Laboratorio cantonale
+
+Il Laboratorio cantonale del Dipartimento della sanità e della socialità è competente per:
+
+- a) svolgere test d'acquisto o affidare tale incarico a terzi secondo l'articolo 24 LPTab;
+- b) sorvegliare il mercato e ordinare le misure di cui all'articolo 37 LPTab;
+- c) perseguire e giudicare le violazioni alle disposizioni penali di cui all'articolo 45 capoverso 1 lettere a, b, c, e, f e g LPTab per quanto di sua competenza.
+
+###### Art. 8 Ufficio del medico cantonale
+
+<sup>1</sup> L’Ufficio del medico cantonale del Dipartimento della sanità e della socialità, tramite il Servizio di promozione e valutazione sanitaria, è competente per informare e sensibilizzare il pubblico sui temi previsti all’articolo 36 capoverso 1 LPTab.
+
+<sup>2</sup> L’attività di informazione e sensibilizzazione include la raccolta di dati a fini di monitoraggio, di prevenzione e promozione della salute.
+
+###### Art. 9 Servizio autorizzazioni, commercio e giochi
+
+Il Servizio autorizzazioni, commercio e giochi del Dipartimento delle istituzioni è competente per:
+
+- a) vigilare sul rispetto del divieto di fumare nei locali chiusi accessibili al pubblico nelle imprese del settore alberghiero e della ristorazione disciplinate dalla LEAR;
+- b) perseguire e giudicare le violazioni alle disposizioni penali di cui all'articolo 5 della legge contro il fumo passivo nelle imprese del settore alberghiero e della ristorazione disciplinate dalla LEAR;
+- c) autorizzare le strutture per fumatori nelle imprese di ristorazione secondo l'articolo 3 della legge contro il fumo passivo, previa presentazione di una dichiarazione di idoneità secondo l’articolo 25 RLEAR.
+
+###### Art. 10 Ufficio dell’ispettorato del lavoro
+
+L'Ufficio dell'ispettorato del lavoro del Dipartimento delle finanze e dell'economia è competente per:
+
+- a) vigilare sul rispetto del divieto di fumare nei locali adibiti a luoghi di lavoro per più persone;
+- b) perseguire e giudicare le violazioni alle disposizioni penali di cui all'articolo 5 della legge contro il fumo passivo per quanto di sua competenza.
+
+# Capitolo terzo
+
+Protezione dal fumo
+
+###### Art. 11 Luoghi accessibili al pubblico
+
+<sup>1</sup> Oltre ai luoghi elencati all'articolo 1 capoverso 2 della legge contro il fumo passivo, sono luoghi accessibili al pubblico in particolare:
+
 a) i luoghi di svago e culturali;
+
 b) gli spazi adibiti a fiere e mostre;
-c) tutte le strutture dove si svolgono attività per e con i minorenni.
-3Il divieto si estende pure agli spazi pubblici accessori dei luoghi elencati all’art. 1 della legge
-federale e al cpv. 2 del presente regolamento quali ad esempio atrii, corridoi, foyer e servizi igienici.
-4Sono considerati spazi aperti gli spazi che presentano un’apertura direttamente verso l’esterno di
-almeno la metà del perimetro della struttura (l’apertura del soffitto non è presa in considerazione);
-tende, gazebo, vetrate, terrazze, porticati e altre strutture analoghe sono considerati spazi chiusi se
-non rispondono a questi requisiti.
-5Il gestore o responsabile dell’ordine interno può prevedere il permesso di fumare, rispettivamente
-consumare prodotti per fumatori, nei luoghi di cui all’art. 7 dell’ordinanza federale.4
-Spazi adibiti ai fumatori
-1È riservata la facoltà di creare spazi o locali fisicamente separati e opportunamente
-Art. 3
-ventilati adibiti ai fumatori ai sensi dell’art. 2 cpv. 2 della legge federale.
-2Agli spazi adibiti ai fumatori si applica l’art. 4 dell’ordinanza federale e, per quanto riguarda la
-ventilazione, per analogia l’articolo 50 lett. b del regolamento della legge sugli esercizi alberghieri e
-sulla ristorazione del 16 marzo 2011 (RLear).
-3La messa in funzione di locali o spazi adibiti ai fumatori deve essere preceduta dalla presentazione
-all’Ufficio di sanità di una dichiarazione di uno specialista di impianti di ventilazione dalla quale risulti
-la conformità dell’impianto a quanto stabilito dall’art. 50 lett. b RLear.
-4I locali o spazi adibiti ai fumatori non possono essere adibiti a luoghi di lavoro.
-Vigilanza
-Art. 4
 
-La vigilanza sul rispetto del divieto compete:
+c) tutte le strutture dove si svolgono attività per e con minorenni.
 
-Ingresso modificato dal R 26.4.2023; in vigore dal 1.6.2023 - BU 2023, 148.
-Cpv. modificato dal R 26.4.2023; in vigore dal 1.6.2023 - BU 2023, 148.
-3 Cpv. introdotto dal R 26.4.2023; in vigore dal 1.6.2023 - BU 2023, 148.
-4 Cpv. modificato dal R 26.4.2023; in vigore dal 1.6.2023 - BU 2023, 148.
-1
-2
+<sup>2</sup> Il divieto si estende pure agli spazi pubblici accessori dei luoghi elencati nell'articolo 1 della legge contro il fumo passivo e nell'articolo 10 capoverso 1 del presente regolamento, quali ad esempio atrii, corridoi, foyer e servizi igienici.
 
-1
+<sup>3</sup> Sono considerati spazi aperti quegli spazi che presentano un'apertura direttamente verso l'esterno di almeno la metà del perimetro della struttura; l'apertura del soffitto non è presa in considerazione.
 
-801.160
-a)
-b)
+<sup>4</sup> Tende, gazebo, vetrate, terrazze, porticati e altre strutture analoghe sono considerati spazi chiusi se non rispondono ai requisiti di cui al capoverso 3.
 
-all’Ufficio dell’ispettorato del lavoro per quanto riguarda la protezione della salute dei lavoratori;
-all’Ufficio di sanità per gli altri locali.
-Capitolo secondo
-Protezione dei giovani
+###### Art. 12 Comunicazione, sensibilizzazione e sorveglianza
 
-Principio
-1La distribuzione e la vendita di prodotti per fumatori a giovani minori di 18 anni è vietata.5
-Art. 5
-1bisPer prodotti per fumatori si intendono i prodotti elencati nell’art. 52a cpv. 1 e 4 della legge
-sanitaria.6
-2Il personale di vendita è tenuto a controllare l’età del cliente, esigendo la presentazione di un
-documento di identità ufficiale, qualora vi fossero dubbi sull’età dello stesso.
-Distributori automatici
-Art. 67
-La distribuzione e la vendita di prodotti per fumatori tramite distributori automatici è
-autorizzata unicamente a condizione che il rispetto del divieto sancito dall’art. 5 sia garantito da
-adeguate misure di controllo.
-Comunicazione, sensibilizzazione e sorveglianza
-1I responsabili dei luoghi di distribuzione e di vendita di prodotti per fumatori devono
-Art. 7
-esporre in modo chiaro e visibile un avviso di divieto della vendita di prodotti per fumatori ai giovani
-minori di 18 anni, che verrà loro fornito gratuitamente tramite l’Ufficio del medico cantonale.8
-2I responsabili dei luoghi di distribuzione e di vendita di prodotti per fumatori, come pure di quelli
-che ospitano i distributori automatici, sono tenuti a istruire il personale di vendita e i gerenti sul
-rispetto delle norme contenute nel presente regolamento.9
-3A scopo preventivo e informativo, l’Ufficio del medico cantonale può ordinare test d’acquisto
-impiegando giovani minori di 18 anni nonché organizzare campagne d’informazione, eventualmente
-assieme alle associazioni attive nel settore.
-Capitolo terzo
-Disposizioni penali e finali
+<sup>1</sup> Il cartello del divieto di consegna di cui all'articolo 23 capoverso 2 LPTab viene fornito gratuitamente dall'Ufficio del medico cantonale.
+
+<sup>2</sup> I responsabili dei punti di vendita, come pure quelli che ospitano i distributori automatici, sono tenuti a istruire il personale di vendita e i gerenti sul rispetto della legislazione federale e cantonale relativa al tabacco e alla protezione dal fumo.
+
+# Capitolo quarto
+
 Disposizioni penali
-1Le infrazioni alla legge federale e alla relativa ordinanza sono punite in virtù dell’art. 5
-Art. 8
-della legge federale, le infrazioni alle disposizioni cantonali contenute negli art. 52 e 52a della legge
-sanitaria e nel presente regolamento sono punite in virtù dell’art. 95 della legge sanitaria.10
-2Il perseguimento penale è di competenza:
-a) dell’Ufficio dell’ispettorato del lavoro per le infrazioni relative al divieto di fumare,
-rispettivamente consumare prodotti per fumatori, negli spazi adibiti a luogo di lavoro per più
-persone;11
-b) del Dipartimento delle istituzioni, Polizia cantonale, Servizi generali, Servizio autorizzazioni,
-commercio e giochi per le violazioni del divieto di vendere prodotti per fumatori ai minori di 18
-anni commesse negli esercizi alberghieri e della ristorazione;12
-c) dell’Ufficio di sanità per le altre infrazioni.
-3Le infrazioni constatate da parte della Polizia cantonale o della Polizia comunale, che possono
-ispezionare i locali, sono oggetto di un rapporto che è trasmesso all’Ufficio competente ai sensi del
-cpv. 2.
-4Al procedimento si applica la legge di procedura per le contravvenzioni del 20 aprile 2010.
-Contravventori
 
-Cpv. modificato dal R 26.4.2023; in vigore dal 1.6.2023 - BU 2023, 148.
-Cpv. introdotto dal R 26.4.2023; in vigore dal 1.6.2023 - BU 2023, 148.
-7 Art. modificato dal R 26.4.2023; in vigore dal 1.6.2023 - BU 2023, 148.
-8 Cpv. modificato dal R 26.4.2023; in vigore dal 1.6.2023 - BU 2023, 148.
-9 Cpv. modificato dal R 26.4.2023; in vigore dal 1.6.2023 - BU 2023, 148.
-10 Cpv. modificato dal R 26.4.2023; in vigore dal 1.6.2023 - BU 2023, 148.
-11 Lett. modificata dal R 26.4.2023; in vigore dal 1.6.2023 - BU 2023, 148.
-12 Lett. modificata dal R 26.4.2023; in vigore dal 1.6.2023 - BU 2023, 148; precedenti modifiche: BU 2014,
-456; BU 2017, 442.
-5
-6
+###### Art. 13 Comunicazione
 
-2
+Le violazioni alle disposizioni penali constatate da parte della Polizia cantonale o della Polizia comunale, che possono ispezionare i locali, sono oggetto di un rapporto che è trasmesso all’autorità competente di cui al secondo capitolo.
 
-801.160
-1In caso di violazione del divieto di fumare, rispettivamente consumare prodotti per
-Art. 913
-fumatori, in locali chiusi oltre all’utente dei locali può essere pure punito il gestore della struttura
-medesima.
-2In caso di violazione del divieto di distribuzione e vendita di prodotti per fumatori a giovani minori
-di 18 anni sono punibili il titolare della ditta o i suoi rappresentanti, il gerente, il personale di vendita,
-così come i clienti e gli avventori.
+###### Art. 14 Contravventori
 
-Norma transitoria
-Art. 10
-È concesso un periodo transitorio di nove mesi dall’entrata in vigore del presente
-regolamento per dotare i distributori automatici già in uso di sistemi che rendano impossibile la
-vendita ai minori di 18 anni.
-Norma abrogativa
-Art. 11
-Il regolamento concernente la protezione contro il fumo passivo nei locali chiusi
-accessibili al pubblico o adibiti a luogo di lavoro per più persone del 29 marzo 2011 è abrogato.
-Entrata in vigore
-Art. 12
-Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra in vigore il 1° settembre 2013.
-Pubblicato nel BU 2013, 215.
+<sup>1</sup> In caso di violazione del divieto di fumare di cui all'articolo 2 della legge contro il fumo passivo, oltre al trasgressore può essere punito il gestore della struttura medesima, rispettivamente il datore di lavoro.
 
-13
+<sup>2</sup> In caso di violazione del divieto di consegna a minorenni di cui all'articolo 23 LPTab, sono punibili il titolare della ditta o i suoi rappresentanti, il gerente, il personale di vendita, così come i clienti e gli avventori.
 
-Art. modificato dal R 26.4.2023; in vigore dal 1.6.2023 - BU 2023, 148.
-3
+# Capitolo quinto
+
+Disposizioni finali
+
+###### Art. 15 Abrogazione
+
+Il regolamento concernente la protezione contro il fumo del 24 aprile 2013 è abrogato.
+
+###### Art. 16 Entrata in vigore
+
+Il presente regolamento entra in vigore il 1° luglio 2026.
+
+Pubblicata nel BU **2026**, 173.
