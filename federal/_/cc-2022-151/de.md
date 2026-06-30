@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2026-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260616/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260616-de-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 16. Juni 2026)
+vom 4. März 2022 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -3556,9 +3556,9 @@ Anhang 33
 
 Anhang 34
 
-(Art. 2*a* Abs. 4<sup>bis</sup>, 6 Abs. 1<sup>ter</sup>, 9*a* Abs. 3<sup>bis</sup> und 9*b* Abs. 2<sup>ter</sup>)
+(Art. 2*a* Abs. 6<sup>bis</sup>, 6 Abs. 1<sup>ter</sup>, 9*a* Abs. 3<sup>bis</sup> und 9*b* Abs. 2<sup>ter</sup>)
 
-# Liste der Länder, nach denen Güter zum Einbau geliefert werden dürfen
+# Liste der Staaten, nach denen Güter zum Einbau geliefert werden dürfen
 
 Argentinien
 
@@ -3566,9 +3566,13 @@ Australien
 
 Belgien
 
+Bulgarien
+
 Dänemark
 
 Deutschland
+
+Estland
 
 Finnland
 
@@ -3578,13 +3582,23 @@ Griechenland
 
 Irland
 
+Island
+
 Italien
 
 Japan
 
 Kanada
 
+Kroatien
+
+Lettland
+
+Litauen
+
 Luxemburg
+
+Malta
 
 Neuseeland
 
@@ -3598,7 +3612,13 @@ Polen
 
 Portugal
 
+Rumänien
+
 Schweden
+
+Slowakei
+
+Slowenien
 
 Spanien
 
@@ -3606,9 +3626,11 @@ Tschechien
 
 Ungarn
 
-USA
+Vereinigte Staaten
 
 Vereinigtes Königreich
+
+Zypern
 
 Anhang 35
 

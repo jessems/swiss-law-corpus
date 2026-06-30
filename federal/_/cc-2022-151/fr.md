@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2026-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260616/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260616-fr-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (État le 16 juin 2026)
+du 4 mars 2022 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -3563,9 +3563,9 @@ Annexe 33
 
 Annexe 34
 
-(art. 2*a*, al. 4<sup>bis</sup>, 6, al. 1<sup>ter</sup>, 9*a*, al. 3<sup>bis</sup>, et 9*b*, al. 2<sup>ter</sup>)
+(art. 2*a*, al. 6<sup>bis</sup>, 6, al. 1<sup>ter</sup>, 9*a*, al. 3<sup>bis</sup>, et 9*b*, al. 2<sup>ter</sup>)
 
-# Liste des pays vers lesquels les biens destinés à être incorporés peuvent être livrés
+# Liste des États vers lesquels les biens destinés à être incorporés peuvent être livrés
 
 Allemagne
 
@@ -3577,11 +3577,19 @@ Autriche
 
 Belgique
 
+Bulgarie
+
 Canada
+
+Chypre
+
+Croatie
 
 Danemark
 
 Espagne
+
+Estonie
 
 États-Unis
 
@@ -3595,11 +3603,19 @@ Hongrie
 
 Irlande
 
+Islande
+
 Italie
 
 Japon
 
+Lettonie
+
+Lituanie
+
 Luxembourg
+
+Malte
 
 Norvège
 
@@ -3611,11 +3627,17 @@ Pologne
 
 Portugal
 
-République tchèque
+Roumanie
 
 Royaume-Uni
 
+Slovaquie
+
+Slovénie
+
 Suède
+
+Tchéquie
 
 Annexe 35
 
