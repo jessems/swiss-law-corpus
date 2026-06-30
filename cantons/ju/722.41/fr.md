@@ -3,286 +3,173 @@ jurisdiction: "JU"
 number: "722.41"
 title: "Loi portant application de la loi fédérale du 4 octobre 1985 sur les chemins pour piétons et les chemins de randonnée pédestre"
 lang: "fr"
-version: "1992-02-01"
-source: "https://www.lexfind.ch/tolv/49214/fr"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260938/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9287"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-722.41
+Loi portant application de la loi fédérale du 4 octobre 1985 sur les chemins pour piétons et les chemins de randonnée pédestre
 
-Loi
-portant application de la loi fédérale du 4 octobre 1985 sur
-les chemins pour piétons et les chemins de randonnée
-pédestre
 du 13 novembre 1991
 
 Le Parlement de la République et Canton du Jura,
-vu les articles 4 et 6 de la loi fédérale du 4 octobre 1985 sur les chemins
-pour piétons et les chemins de randonnée pédestre (LCPR)1),
-vu les articles 4 et 5 de l'ordonnance fédérale du 26 novembre 1986 sur
-les chemins pour piétons et les chemins de randonnée pédestre
-(OCPR)2),
-vu les articles 45, alinéa 2, et 46, alinéa 4, de la Constitution cantonale 3),
-vu les articles 41 et 42 de la loi du 25 juin 1987 sur les constructions et
-l'aménagement du territoire (LCAT)4),
+
+vu les articles 4 et 6 de la loi fédérale du 4 octobre 1985 sur les chemins pour piétons et les chemins de randonnée pédestre (LCPR)[^1],
+
+vu les articles 4 et 5 de l'ordonnance fédérale du 26 novembre 1986 sur les chemins pour piétons et les chemins de randonnée pédestre (OCPR)[^2],
+
+vu les articles 45, alinéa 2, et 46, alinéa 4, de la Constitution cantonale[^3],
+
+vu les articles 41 et 42 de la loi du 25 juin 1987 sur les constructions et l'aménagement du territoire (LCAT)[^4],
+
 arrête :
 
-SECTION 1 : Dispositions générales
-But
+# SECTION 1 : Dispositions générales
 
-Article premier
-fédérale.
+###### Article premier But
 
-1
+<sup>1</sup> La présente loi a pour but l'application de la loi fédérale.
 
-La présente loi a pour but l'application de la loi
+<sup>2</sup> Elle règle la procédure d'établissement et de modification des plans concernant les réseaux de chemins pour piétons et de chemins de randonnée pédestre; la loi sur les constructions et l'aménagement du territoire[^4] est applicable à titre complémentaire.
 
-2 Elle
+###### Art. 2 Réseaux de chemins pour piétons
 
-règle la procédure d'établissement et de modification des plans
-concernant les réseaux de chemins pour piétons et de chemins de
-randonnée pédestre; la loi sur les constructions et l'aménagement du
-territoire est applicable à titre complémentaire.
-Réseaux de
-chemins pour
-piétons
+<sup>1</sup> Les réseaux de chemins pour piétons se trouvent en règle générale à l'intérieur des agglomérations.
 
-Art. 2 1 Les réseaux de chemins pour piétons se trouvent en règle
-générale à l'intérieur des agglomérations.
-2 Ces réseaux comprennent les chemins pour piétons proprement dits,
+<sup>2</sup> Ces réseaux comprennent les chemins pour piétons proprement dits, les zones piétonnes, les rues résidentielles et autres voies du même type, judicieusement raccordés. Les trottoirs et les passages pour piétons peuvent servir de jonction.
 
-les zones piétonnes, les rues résidentielles et autres voies du même
-type, judicieusement raccordés. Les trottoirs et les passages pour
-piétons peuvent servir de jonction.
+<sup>3</sup> Les chemins pour piétons desservent et relient notamment les zones résidentielles, les lieux de travail, les jardins d'enfants, les écoles, les arrêts des transports publics, les établissements publics, les lieux de détente et les centres d'achat.
 
-1
+###### Art. 3 Réseaux de chemins de randonnée pédestre
 
-722.41
+<sup>1</sup> Les réseaux de chemins de randonnée pédestre, destinés surtout au délassement, se trouvent en règle générale en dehors des agglomérations.
 
-3 Les chemins pour piétons desservent et relient notamment les zones
+<sup>2</sup> Ils comprennent des chemins de randonnée pédestre judicieusement raccordés. D'autres chemins, en particulier des tronçons de chemins pour piétons et des routes peu fréquentées, peuvent servir de jonction. Dans la mesure du possible, ils incluent des tronçons de chemins historiques.
 
-résidentielles, les lieux de travail, les jardins d'enfants, les écoles, les
-arrêts des transports publics, les établissements publics, les lieux de
-détente et les centres d'achat.
-Réseaux de
-chemins de
-randonnée
-pédestre
+<sup>3</sup> Les chemins de randonnée pédestre desservent notamment les zones propices à la détente, les sites (points de vue, rives, etc.), les monuments, les arrêts des transports publics ainsi que les installations touristiques.
 
-Art. 3 1 Les réseaux de chemins de randonnée pédestre, destinés
-surtout au délassement, se trouvent en règle générale en dehors des
-agglomérations.
-2 Ils comprennent des chemins de randonnée pédestre judicieusement
+###### Art. 4 Coordination interne et externe
 
-raccordés. D'autres chemins, en particulier des tronçons de chemins
-pour piétons et des routes peu fréquentées, peuvent servir de jonction.
-Dans la mesure du possible, ils incluent des tronçons de chemins
-historiques.
-3 Les chemins de randonnée pédestre desservent notamment les zones
+Les deux types de chemins doivent être, dans la mesure du possible, reliés de manière cohérente et coordonnés aux réseaux des cantons voisins et de la France.
 
-propices à la détente, les sites (points de vue, rives, etc.), les
-monuments, les arrêts des transports publics ainsi que les installations
-touristiques.
-Coordination
-interne et
-externe
+###### Art. 5
 
-Art. 4 Les deux types de chemins doivent être, dans la mesure du
-possible, reliés de manière cohérente et coordonnés aux réseaux des
-cantons voisins et de la France.
-Art. 5 Les chemins pour piétons et de randonnée pédestre seront
-également coordonnés aux activités du Canton, des cantons voisins et
-de la Confédération qui ont des effets sur l'aménagement du territoire.
+Les chemins pour piétons et de randonnée pédestre seront également coordonnés aux activités du Canton, des cantons voisins et de la Confédération qui ont des effets sur l'aménagement du territoire.
 
-Collaboration
+###### Art. 6 Collaboration
 
-Art. 6 Les autorités cantonales et communales compétentes collaborent
-avec l'Association jurassienne de tourisme pédestre (AJTP) et les
-organisations privées spécialisées qui œuvrent en faveur du
-développement des réseaux de chemins pour piétons et de randonnée
-pédestre.
+Les autorités cantonales et communales compétentes collaborent avec l'Association jurassienne de tourisme pédestre (AJTP) et les organisations privées spécialisées qui œuvrent en faveur du développement des réseaux de chemins pour piétons et de randonnée pédestre.
 
-Libre circulation
+###### Art. 7 Libre circulation
 
-Art. 7 Le public a libre accès aux chemins pour piétons et aux chemins
-de randonnée pédestre consacrés dans les faits, ou qui figurent dans les
-plans, ou qui sont garantis par d'autres moyens.
-SECTION 2 : Organisation, compétences et procédure
+Le public a libre accès aux chemins pour piétons et aux chemins de randonnée pédestre consacrés dans les faits, ou qui figurent dans les plans, ou qui sont garantis par d'autres moyens.
 
-Gouvernement
+# SECTION 2 : Organisation, compétences et procédure
 
-Art. 8 Le Gouvernement exerce la haute surveillance dans le domaine
-régi par la présente loi et édicte les dispositions d'exécution nécessaires
-à l'application de celle-ci.
+###### Art. 8 Gouvernement
 
-2
+Le Gouvernement exerce la haute surveillance dans le domaine régi par la présente loi et édicte les dispositions d'exécution nécessaires à l'application de celle-ci.
 
-722.41
+###### Art. 9
 
-Art. 9 1 Le Gouvernement adopte le plan directeur sectoriel des chemins
-de randonnée pédestre, lequel fait partie du plan directeur cantonal.
-2 S'il est nécessaire d'acquérir des droits réels pour atteindre le but fixé
+<sup>1</sup> Le Gouvernement adopte le plan directeur sectoriel des chemins de randonnée pédestre, lequel fait partie du plan directeur cantonal.
 
-par la présente loi, le Gouvernement recourt au plan spécial cantonal
-donnant droit à l'expropriation.
-Département de
-l’Environnement
-et de
-I’Equipement
+<sup>2</sup> S'il est nécessaire d'acquérir des droits réels pour atteindre le but fixé par la présente loi, le Gouvernement recourt au plan spécial cantonal donnant droit à l'expropriation.
 
-Art. 10 Le Département de l'Environnement et de l'Equipement surveille
-l'exécution de la présente loi. Il accomplit cette tâche par l'intermédiaire
-du Service de l'aménagement du territoire.
+###### Art. 10 Département de l’Environnement et de I’Equipement
 
-Service de
-l’aménagement
-du territoire
+Le Département de l'Environnement et de l'Equipement surveille l'exécution de la présente loi. Il accomplit cette tâche par l'intermédiaire du Service de l'aménagement du territoire.
 
-Art. 11 1 Le Service de l'aménagement du territoire est le service
-responsable des réseaux de chemins au sens de la présente loi.
-2 Il assure notamment, par la concertation et la coordination :
+###### Art. 11 Service de l’aménagement du territoire
 
-
-
-
-
-
-
+<sup>1</sup> Le Service de l'aménagement du territoire est le service responsable des réseaux de chemins au sens de la présente loi.
 
-la planification des chemins de randonnée pédestre;
-le report des chemins sur les plans;
-la révision périodique et, si nécessaire, la modification des plans;
-la coordination avec les cantons voisins, la Confédération et la France;
-le préavis relatif aux projets liés au but de la présente loi;
-la transmission des informations nécessaires à l'Office fédéral de
-l'environnement, des forêts et du paysage sur la mise en vigueur et
-l'éventuelle modification des plans;
- le contrôle du remplacement des tronçons supprimés.
-Communes
+<sup>2</sup> Il assure notamment, par la concertation et la coordination :
 
-Art. 12 1 Les communes adoptent un plan directeur sectoriel des
-chemins pour piétons.
-2
+- − la planification des chemins de randonnée pédestre;
+- − le report des chemins sur les plans;
+- − la révision périodique et, si nécessaire, la modification des plans;
+- − la coordination avec les cantons voisins, la Confédération et la France;
+- − le préavis relatif aux projets liés au but de la présente loi;
+- − la transmission des informations nécessaires à l'Office fédéral de l'environnement, des forêts et du paysage sur la mise en vigueur et l'éventuelle modification des plans;
+- − le contrôle du remplacement des tronçons supprimés.
 
-Elles peuvent compléter le plan directeur sectoriel des chemins de
-randonnée pédestre.
-3 S'il est nécessaire d'acquérir des droits réels pour atteindre le but défini
+###### Art. 12 Communes
 
-par la présente loi, la commune recourt au plan spécial donnant droit à
-l'expropriation.
-Art. 13 Les communes assurent la conservation des chemins pour
-piétons et, si nécessaire, séparent la circulation des piétons du trafic
-motorisé.
-Recours
+<sup>1</sup> Les communes adoptent un plan directeur sectoriel des chemins pour piétons.
 
-Art. 14 Les décisions prises en application de la présente loi, à
-l'exception de celles qui concernent les plans, peuvent faire l'objet de
-recours conformément au Code de procédure administrative5).
+<sup>2</sup> Elles peuvent compléter le plan directeur sectoriel des chemins de randonnée pédestre.
 
-3
+<sup>3</sup> S'il est nécessaire d'acquérir des droits réels pour atteindre le but défini par la présente loi, la commune recourt au plan spécial donnant droit à l'expropriation.
 
-722.41
+###### Art. 13
 
-Qualité pour
-recourir
+Les communes assurent la conservation des chemins pour piétons et, si nécessaire, séparent la circulation des piétons du trafic motorisé.
 
-Art. 15 La qualité pour recourir dans les procédures relatives à
-l'application de la présente loi est définie par l'article 14 de la loi fédérale
-sur les chemins pour piétons et les chemins de randonnée pédestre et
-par l'article 19, alinéa 2, de la loi cantonale sur les constructions et
-l'aménagement du territoire.
+###### Art. 14 Recours
 
-Exécution par
-substitution
+Les décisions prises en application de la présente loi, à l'exception de celles qui concernent les plans, peuvent faire l'objet de recours conformément au Code de procédure administrative[^5].
 
-Art. 16 Le Département de l'Environnement et de l'Equipement fait
-exécuter aux frais des communes les tâches qu'elles ne remplissent pas
-sans de justes motifs.
+###### Art. 15[^6] Qualité pour recourir
 
-Délégation
+La qualité pour recourir dans les procédures relatives à l'application de la présente loi est définie par l'article 14 de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre et par l'article 42, alinéa 1, de la loi du 19 mars 2025 sur l'aménagement du territoire et les constructions (LCAT)[^7].
 
-Art. 17 L'Etat et les communes peuvent confier par convention aux
-organisations privées spécialisées, contre une indemnité équitable,
-l'aménagement, l'entretien et la signalisation des chemins de randonnée
-pédestre.
-SECTION 3 : Réalisation, entretien, signalisation et remplacement
-des chemins
+###### Art. 16 Exécution par substitution
 
-Chemins de
-randonnée
-pédestre
+Le Département de l'Environnement et de l'Equipement fait exécuter aux frais des communes les tâches qu'elles ne remplissent pas sans de justes motifs.
 
-Art. 18 1 L'Etat assure la réalisation et l'entretien des chemins de
-randonnée pédestre.
-2 La réalisation, l'entretien et le renouvellement de la signalisation sont
+###### Art. 17 Délégation
 
-assurés par l'Etat.
-3 Au besoin, l'Etat sépare la circulation des piétons des autres trafics.
+L'Etat et les communes peuvent confier par convention aux organisations privées spécialisées, contre une indemnité équitable, l'aménagement, l'entretien et la signalisation des chemins de randonnée pédestre.
 
-Chemins pour
-piétons
+# SECTION 3 : Réalisation, entretien, signalisation et remplacement des chemins
 
-Art. 19 1 Les communes assurent la réalisation et l'entretien des
-chemins pour piétons et des chemins communaux de randonnée
-pédestre.
-2 La réalisation, l'entretien et le renouvellement de la signalisation sont
+###### Art. 18 Chemins de randonnée pédestre
 
-assurés par les communes.
-Remplacement
-des chemins
+<sup>1</sup> L'Etat assure la réalisation et l'entretien des chemins de randonnée pédestre.
 
-Art. 20 1 La suppression totale ou partielle d'un chemin pour piétons ou
-d'un chemin de randonnée pédestre figurant dans un plan est soumise à
-l'approbation du Département de l'Environnement et de l'Equipement.
-2
+<sup>2</sup> La réalisation, l'entretien et le renouvellement de la signalisation sont assurés par l'Etat.
 
-Le Département de l'Environnement et de l'Equipement impose le
-remplacement du chemin supprimé lorsque les conditions prévues par la
-législation fédérale sont remplies.
-3
+<sup>3</sup> Au besoin, l'Etat sépare la circulation des piétons des autres trafics.
 
-Le remplacement est effectué aux frais du responsable de la
-suppression.
+###### Art. 19 Chemins pour piétons
 
-4
+<sup>1</sup> Les communes assurent la réalisation et l'entretien des chemins pour piétons et des chemins communaux de randonnée pédestre.
 
-722.41
+<sup>2</sup> La réalisation, l'entretien et le renouvellement de la signalisation sont assurés par les communes.
 
-SECTION 4 : Dispositions finales
-Délai
+###### Art. 20 Remplacement des chemins
 
-Art. 21 Le Département de l'Environnement et de l'Equipement fixe aux
-communes un délai raisonnable pour établir les plans.
+<sup>1</sup> La suppression totale ou partielle d'un chemin pour piétons ou d'un chemin de randonnée pédestre figurant dans un plan est soumise à l'approbation du Département de l'Environnement et de l'Equipement.
 
-Référendum
-facultatif
+<sup>2</sup> Le Département de l'Environnement et de l'Equipement impose le remplacement du chemin supprimé lorsque les conditions prévues par la législation fédérale sont remplies.
 
-Art. 22 La présente loi est soumise au référendum facultatif.
+<sup>3</sup> Le remplacement est effectué aux frais du responsable de la suppression.
 
-Entrée en
-vigueur
+# SECTION 4 : Dispositions finales
 
-Art. 23 Le Gouvernement fixe l'entrée en vigueur6) de la présente loi.
+###### Art. 21 Délai
+
+Le Département de l'Environnement et de l'Equipement fixe aux communes un délai raisonnable pour établir les plans.
+
+###### Art. 22 Référendum facultatif
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 23 Entrée en vigueur
+
+Le Gouvernement fixe l'entrée en vigueur[^8] de la présente loi.
+
 Delémont, le 13 novembre 1991
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Marcel Frésard
-Le vice-chancelier : Jean-Claude Montavon
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Marcel Frésard Le vice-chancelier : Jean-Claude Montavon
 
-1)
-2)
-3)
-4)
-5)
-6)
-
-RS 704
-RS 704.1
-RSJU 101
-RSJU 701.1
-RSJU 175.1
-1er février 1992
-
-5
+[^1]: RS 704
+[^2]: RS 704.1
+[^3]: RSJU 101
+[^4]: Cette loi a été remplacée par la loi du 19 mars 2025 sur l'aménagement du territoire et les constructions (LATC) (RSJU 701.1).
+[^5]: RSJU 175.1
+[^6]: Nouvelle teneur selon le ch. 5 de l'annexe 1 de la loi du 19 mars 2025 sur l'aménagement du territoire et les constructions (LATC), en vigueur depuis le 1er juillet 2026 (RSJU 701.1)
+[^7]: RSJU 701.1
+[^8]: 1er février 1992
