@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2010-350-20251201-it-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2010-350-20260701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’immissione in commercio di prodotti fabbricati conf
 
 (Ordinanza sull’immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)
 
-del 19 maggio 2010 (Stato 1° dicembre 2025)
+del 19 maggio 2010 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -47,26 +47,26 @@ Costituiscono deroghe al principio di cui all’articolo 16*a* capoverso 1 LOTC:
 - a.
   i seguenti prodotti trattati con prodotti chimici o contenenti prodotti chimici:
   - 1. pitture e lacche al piombo nonché prodotti con esse trattati (all. 2.8 dell’O del 18 mag. 2005[^2] sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim),
-  - 2.[^3] ...
+  - 2.[^3] …
   - 3.[^4] sostanze e preparati pericolosi che non recano sull’etichetta l’indicazione del fabbricante secondo l’articolo 10 capoverso 3 lettera a dell’ordinanza del 5 giugno 2015[^5] sui prodotti chimici (OPChim), nonché sostanze e preparati secondo l’articolo 19 OPChim le cui schede di dati di sicurezza non contengono tutti i dati di cui all’allegato 2 numero 3.2 OPChim,
   - 4.[^6] sostanze stabili nell’aria nonché preparati e prodotti che non soddisfano le esigenze di cui agli allegati 1.5, 2.3, 2.9–2.12 e 2.19 ORRPChim,
   - 5. legno e materiali legnosi che non soddisfano le esigenze di cui all’allegato 2.4 numero 1 e all’allegato 2.17 ORRPChim,
   - 6. detersivi e prodotti di pulizia che contengono fosfati o componenti difficilmente degradabili (complessanti) secondo l’allegato 2.1 numero 2 capoverso 1 lettere a–d nonché l’allegato 2.2 numero 2 capoverso 1 lettere a e b ORRPChim;
 - b.
   le seguenti derrate alimentari:
-  - 1.[^7] ...
-  - 2.[^8] ...
-  - 3. e 4. [^9] ...
-  - 5.[^10] ...
+  - 1.[^7] …
+  - 2.[^8] …
+  - 3. e 4. [^9] …
+  - 5.[^10] …
   - 6. uova di consumo in guscio, uova al tegamino, uova cotte nonché uova cotte e sbucciate (uova contenute in preparazioni gastronomiche) provenienti da allevamento in batteria di pollame non autorizzato in Svizzera prive di una dichiarazione secondo gli articoli 2, 4 e 5 dell’ordinanza del 26 novembre 2003[^11] sulle dichiarazioni agricole (ODAgr),
   - 7.[^12] derrate alimentari prive di una dichiarazione riguardo alle miscele casuali con sostanze allergeniche secondo l’articolo 11 capoverso 5 dell’ordinanza del DFI del 16 dicembre 2016[^13] concernente le informazioni sulle derrate alimentari,
   - 8.[^14] derrate alimentari che recano una menzione «senza OGM[^15]» non conforme ai requisiti di cui all’articolo 37 capoversi 4 e 5 dell’ordinanza del 16 dicembre 2016[^16] sulle derrate alimentari e gli oggetti d’uso (ODerr),
   - 9.[^17] derrate alimentari fabbricate con procedimenti soggetti ad autorizzazione secondo l’articolo 28 capoverso 1 ODerr, nonché derrate alimentari che sono OGM, li contengono o sono da essi ottenute e che necessitano dell’autorizzazione secondo l’articolo 31 della suddetta ordinanza,
-  - 10.[^18] ...
+  - 10.[^18] …
   - 11. carne, preparazioni a base di carne e prodotti carnei di conigli domestici allevati secondo forme di tenuta non autorizzate in Svizzera e che sono privi di una dichiarazione secondo gli articoli 2, 3 e 5 ODAgr;
 - c.
   i seguenti altri prodotti:
-  - 1.[^19] ...
+  - 1.[^19] …
   - 2.
     infrastrutture ferroviarie e veicoli ferroviari non conformi alle prescrizioni tecniche svizzere rilevanti in materia di sicurezza previste dai seguenti atti normativi:
     - – legge federale del 20 dicembre 1957[^20] sulle ferrovie
@@ -75,36 +75,36 @@ Costituiscono deroghe al principio di cui all’articolo 16*a* capoverso 1 LOTC:
     - – legge del 24 giugno 1902[^23] sugli impianti elettrici
     - – ordinanza del 5 dicembre 1994[^24] sulle installazioni elettriche delle ferrovie
     - – disposizioni d’esecuzione degli atti normativi menzionati nel presente numero,
-  - 3.[^25] ...
+  - 3.[^25] …
   - 4. i lavori soggetti alla legge del 20 giugno 1933[^26] sul controllo dei metalli preziosi che non soddisfano le prescrizioni in materia di titoli e di designazione, caratterizzazione e composizione materiale di cui agli articoli 1–3 e 5–21 della suddetta legge,
   - 5.[^27]
-    i seguenti apparecchi che non rispettano le prescrizioni tecniche di cui agli articoli 3–8 e agli allegati 1.3, 1.15, 1.16, 1.18, 1.21, 2.14, 2.15 e 3.2 dell’ordinanza del 1° novembre 2017[^28] sull’efficienza energetica:[^29]
-    - – ... [^30]
+    i seguenti apparecchi che non rispettano le prescrizioni tecniche di cui agli articoli 3–8 e agli allegati 1.3, 1.15, 1.16, 1.18, 1.21, 2.14 e 2.15 dell’ordinanza del 1° novembre 2017[^28] sull’efficienza energetica:[^29]
+    - –[^30] …
     - – asciugabiancheria domestiche con raccordo alla rete,
     - – nel caso di scaldacqua e serbatoi di accumulo dell’acqua calda: scaldacqua elettrici convenzionali aventi un volume utile di ≥ 150 litri e serbatoi di accumulo dell’acqua calda aventi un volume utile di ≤ 500 litri,
     - – nel caso di apparecchi per il riscaldamento d’ambiente e apparecchi di riscaldamento misti: apparecchi elettrici per il riscaldamento d’ambiente e apparecchi elettrici di riscaldamento misti,
     - – nel caso di apparecchi per il riscaldamento d’ambiente locale: apparecchi elettrici per il riscaldamento d’ambiente locale,
     - – nel caso di refrigeratori aventi funzione di vendita diretta con raccordo alla rete: refrigeratori per bevande con funzione di vendita diretta, armadi frigorifero da supermercato verticali e combinati e armadi congelatori da supermercato verticali e combinati con raccordo alla rete,
-    - – ... [^31]
+    - –[^31] …
     - – piani cottura, forni aperti per gratinare o mantenere calde le vivande con forte calore superiore (salamandre) e friggitrici professionali con raccordo alla rete,
     - – lavastoviglie professionali con raccordo alla rete,
-    - – macchine da caffè per uso domestico con raccordo alla rete.
-  - 6.[^32] legno e prodotti del legno soggetti all’ordinanza del 4 giugno 2010[^33] sulla dichiarazione concernente il legno e i prodotti del legno, che non soddisfano le prescrizioni in materia di dichiarazione di cui agli articoli 2–4 di detta ordinanza,
-  - 7.[^34] ...
-  - 8.[^35] pellicce e prodotti di pellicceria soggetti all’ordinanza del 7 dicembre 2012[^36] sulla dichiarazione delle pellicce, non conformi alle prescrizioni di cui agli articoli 2*a*–7 dell’ordinanza suddetta, relative alla dichiarazione,
-  - 9.[^37] i contatori d’elettricità diversi dai contatori di energia attiva per i quali il Dipartimento federale di giustizia e polizia ha emanato disposizioni in virtù dell’articolo 33 dell’ordinanza del 15 febbraio 2006[^38] sugli strumenti di misurazione, segnatamente i contatori d’elettricità per la misurazione dell’energia reattiva, la misurazione della potenza e la creazione del profilo di carico,
-  - 10.[^39] pellet e mattonelle in legno allo stato naturale, nella misura in cui non soddisfano le esigenze di cui all’allegato 5 cifra 32 OIAt,
-  - 11.[^40] cosmetici che non soddisfano i requisiti di cui all’articolo 6 capoverso 1 dell’ordinanza del DFI del 16 dicembre 2016[^41] sui cosmetici;
-  - 12.[^42] prodotti del tabacco e prodotti di sostituzione il cui imballaggio per la vendita al minuto non reca il prezzo di vendita al minuto in franchi svizzeri e la ragione sociale o il numero dell’impegno di garanzia del fabbricante in Svizzera o dell’importatore secondo l’articolo 16 capoverso 1 lettere a e b della legge del 21 marzo 1969[^43] sull’imposizione del tabacco in combinato disposto con l’articolo 31 dell’ordinanza del 14 ottobre 2009[^44] sull’imposizione del tabacco,
-  - 13.[^45] prodotti a base di nicotina per uso orale senza tabacco di cui all’articolo 3 lettera d della legge del 1° ottobre 2021[^46] sui prodotti del tabacco (LPTab) e sigarette elettroniche senza nicotina di cui all’articolo 3 lettera f LPTab il cui imballaggio non reca l’avvertenza prevista all’articolo 14 capoverso 1 lettera b o e LPTab,
-  - 14.[^47] prodotti simili di cui all’articolo 2 dell’ordinanza del 28 agosto 2024[^48] sui prodotti del tabacco (OPTab) il cui imballaggio non reca le avvertenze secondo la classificazione prevista all’articolo 3 OPTab né quelle previste all’articolo 13 OPTab.
+    - –[^32] …
+  - 6.[^33] legno e prodotti del legno soggetti all’ordinanza del 4 giugno 2010[^34] sulla dichiarazione concernente il legno e i prodotti del legno, che non soddisfano le prescrizioni in materia di dichiarazione di cui agli articoli 2–4 di detta ordinanza,
+  - 7.[^35] …
+  - 8.[^36] pellicce e prodotti di pellicceria soggetti all’ordinanza del 7 dicembre 2012[^37] sulla dichiarazione delle pellicce, non conformi alle prescrizioni di cui agli articoli 2*a*–7 dell’ordinanza suddetta, relative alla dichiarazione,
+  - 9.[^38] i contatori d’elettricità diversi dai contatori di energia attiva per i quali il Dipartimento federale di giustizia e polizia ha emanato disposizioni in virtù dell’articolo 33 dell’ordinanza del 15 febbraio 2006[^39] sugli strumenti di misurazione, segnatamente i contatori d’elettricità per la misurazione dell’energia reattiva, la misurazione della potenza e la creazione del profilo di carico,
+  - 10.[^40] pellet e mattonelle in legno allo stato naturale, nella misura in cui non soddisfano le esigenze di cui all’allegato 5 cifra 32 OIAt,
+  - 11.[^41] cosmetici che non soddisfano i requisiti di cui all’articolo 6 capoverso 1 dell’ordinanza del DFI del 16 dicembre 2016[^42] sui cosmetici;
+  - 12.[^43] prodotti del tabacco e prodotti di sostituzione il cui imballaggio per la vendita al minuto non reca il prezzo di vendita al minuto in franchi svizzeri e la ragione sociale o il numero dell’impegno di garanzia del fabbricante in Svizzera o dell’importatore secondo l’articolo 16 capoverso 1 lettere a e b della legge del 21 marzo 1969[^44] sull’imposizione del tabacco in combinato disposto con l’articolo 31 dell’ordinanza del 14 ottobre 2009[^45] sull’imposizione del tabacco,
+  - 13.[^46] prodotti a base di nicotina per uso orale senza tabacco di cui all’articolo 3 lettera d della legge del 1° ottobre 2021[^47] sui prodotti del tabacco (LPTab) e sigarette elettroniche senza nicotina di cui all’articolo 3 lettera f LPTab il cui imballaggio non reca l’avvertenza prevista all’articolo 14 capoverso 1 lettera b o e LPTab,
+  - 14.[^48] prodotti simili di cui all’articolo 2 dell’ordinanza del 28 agosto 2024[^49] sui prodotti del tabacco (OPTab) il cui imballaggio non reca le avvertenze secondo la classificazione prevista all’articolo 3 OPTab né quelle previste all’articolo 13 OPTab.
 
 ###### Art. 3 Controllo delle deroghe di cui all’articolo 2
 
 Le deroghe di cui all’articolo 2 sono controllate:
 
 - a. dal Dipartimento competente per la corrispondente prescrizione tecnica svizzera se l’Unione europea (UE) emana nuove prescrizioni armonizzate nei settori menzionati all’articolo 2 o modifica quelle esistenti;
-- b. dal Consiglio federale su richiesta del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^49], ogni cinque anni.
+- b. dal Consiglio federale su richiesta del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^50], ogni cinque anni.
 
 # Sezione 3: Derrate alimentari
 
@@ -132,7 +132,7 @@ La domanda include:
 
 <sup>3</sup> È considerata prova ai sensi del capoverso 2 lettera e una dichiarazione del richiedente secondo cui la derrata alimentare è conforme alle prescrizioni tecniche determinanti di cui all’articolo 16*a* capoverso 1 lettera a LOTC; gli atti normativi corrispondenti e la relativa fonte ufficiale sono indicati.
 
-<sup>4</sup> La domanda è redatta in una lingua ufficiale della Confederazione. I dati e la documentazione possono essere redatti in inglese ed essere presentati su supporto elettronico invece che su supporto cartaceo. L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^50] può esigere che le prescrizioni tecniche determinanti siano tradotte in una lingua ufficiale della Confederazione o in inglese.
+<sup>4</sup> La domanda è redatta in una lingua ufficiale della Confederazione. I dati e la documentazione possono essere redatti in inglese ed essere presentati su supporto elettronico invece che su supporto cartaceo. L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^51] può esigere che le prescrizioni tecniche determinanti siano tradotte in una lingua ufficiale della Confederazione o in inglese.
 
 ###### Art. 5 Verifica della completezza
 
@@ -152,10 +152,10 @@ La domanda include:
 
 Sono fatte salve:
 
-- a. le disposizioni del diritto in materia di indicazioni di provenienza concernenti la valorizzazione della provenienza svizzera secondo la legge del 28 agosto 1992[^51] sulla protezione dei marchi;
-- b. le disposizioni sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati secondo l’ordinanza DOP/IGP del 28 maggio 1997[^52].
+- a. le disposizioni del diritto in materia di indicazioni di provenienza concernenti la valorizzazione della provenienza svizzera secondo la legge del 28 agosto 1992[^52] sulla protezione dei marchi;
+- b. le disposizioni sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati secondo l’ordinanza DOP/IGP del 28 maggio 1997[^53].
 
-###### Art. 6a[^53] Informazione sul prodotto per le derrate alimentari fabbricate in Svizzera conformemente a prescrizioni tecniche estere e immesse in commercio in Svizzera
+###### Art. 6a[^54] Informazione sul prodotto per le derrate alimentari fabbricate in Svizzera conformemente a prescrizioni tecniche estere e immesse in commercio in Svizzera
 
 Se una derrata alimentare è fabbricata in Svizzera conformemente a prescrizioni tecniche estere e immessa in commercio in Svizzera, l’informazione di cui all’articolo 16*e* capoverso 1 lettera b LOTC deve essere completata come segue:
 
@@ -172,7 +172,7 @@ Se una derrata alimentare è fabbricata in Svizzera conformemente a prescrizioni
 
 <sup>4</sup> La reiezione di una domanda avviene sotto forma di decisione individuale; la SECO viene informata in merito.
 
-<sup>5</sup> Per il resto, la procedura di autorizzazione è disciplinata dalla legge federale del 20 dicembre 1968[^54] sulla procedura amministrativa.
+<sup>5</sup> Per il resto, la procedura di autorizzazione è disciplinata dalla legge federale del 20 dicembre 1968[^55] sulla procedura amministrativa.
 
 ###### Art. 8 Contenuto delle decisioni di portata generale
 
@@ -208,13 +208,13 @@ La decisione di portata generale è valida per le derrate alimentari dello stess
 
 <sup>2</sup> Se le prescrizioni tecniche su cui si basa una decisione di portata generale concernente derrate alimentari sono modificate in modo tale da minacciare un interesse pubblico di cui all’articolo 4 capoverso 4 lettere a–e LOTC, l’USAV revoca tale decisione.
 
-###### Art. 10a[^55] Esclusione dell’autorizzazione per determinati prodotti agricoli
+###### Art. 10a[^56] Esclusione dell’autorizzazione per determinati prodotti agricoli
 
 Ai produttori in Svizzera non è rilasciata un’autorizzazione secondo l’articolo 16*c* LOTC per i seguenti prodotti agricoli:
 
-- a. prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 2011[^56] sulle designazioni «montagna» e «alpe»;
-- b.[^57] vini sottostanti all’ordinanza del DFI del 16 dicembre 2016[^58] sulle bevande;
-- c. prodotti e derrate alimentari, recanti una designazione conformemente all’ordinanza del 22 settembre 1997[^59] sull’agricoltura biologica.
+- a. prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 2011[^57] sulle designazioni «montagna» e «alpe»;
+- b.[^58] vini sottostanti all’ordinanza del DFI del 16 dicembre 2016[^59] sulle bevande;
+- c. prodotti e derrate alimentari, recanti una designazione conformemente all’ordinanza del 22 settembre 1997[^60] sull’agricoltura biologica.
 
 ###### Art. 11 Emolumenti
 
@@ -292,21 +292,21 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>1</sup> Le indicazioni sulla salute per le derrate alimentari immesse in commercio conformemente all’articolo 16*a* capoverso 1 LOTC sono disciplinate fino al 31 dicembre 2010 secondo le esigenze della legislazione sulle derrate alimentari.
 
-<sup>1bis</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.[^60]
+<sup>1bis</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.[^61]
 
-<sup>1ter</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.[^61]
+<sup>1ter</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.[^62]
 
-<sup>1quater</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.[^62]
+<sup>1quater</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.[^63]
 
-<sup>1quinquies</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2015.[^63]
+<sup>1quinquies</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2015.[^64]
 
-<sup>1sexies</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2017.[^64]
+<sup>1sexies</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2017.[^65]
 
-<sup>2</sup> Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e 375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 1998[^65] sull’energia.
+<sup>2</sup> Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e 375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 1998[^66] sull’energia.
 
-<sup>3</sup> Dopo l’entrata in vigore dell’articolo 6*a*, le derrate alimentari caratterizzate secondo il diritto anteriore, possono ancora essere distribuite alle consumatrici e ai consumatori fino a esaurimento delle scorte.[^66]
+<sup>3</sup> Dopo l’entrata in vigore dell’articolo 6*a*, le derrate alimentari caratterizzate secondo il diritto anteriore, possono ancora essere distribuite alle consumatrici e ai consumatori fino a esaurimento delle scorte.[^67]
 
-<sup>4</sup> I cosmetici che non soddisfano i requisiti di cui all’articolo 6 capoverso 1 dell’ordinanza del DFI del 16 dicembre 2016<sup>[^67]</sup> sui cosmetici possono essere importati, fabbricati e caratterizzati secondo il diritto anteriore sino al 31 dicembre 2025 ed essere consegnati ai consumatori fino a esaurimento delle scorte.[^68]
+<sup>4</sup> I cosmetici che non soddisfano i requisiti di cui all’articolo 6 capoverso 1 dell’ordinanza del DFI del 16 dicembre 2016<sup>[^68]</sup> sui cosmetici possono essere importati, fabbricati e caratterizzati secondo il diritto anteriore sino al 31 dicembre 2025 ed essere consegnati ai consumatori fino a esaurimento delle scorte.[^69]
 
 ###### Art. 20 Entrata in vigore
 
@@ -322,7 +322,7 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^69]
+…[^70]
 
 [^1]: RS 946.51
 [^2]: RS 814.81
@@ -352,44 +352,45 @@ Le ordinanze qui appresso sono modificate come segue:
 [^26]: RS 941.31
 [^27]: Nuovo testo giusta le cifre III e IV dell’O del 24 mag. 2023, in vigore dal 1° apr. 2024 (RU 2023 280).
 [^28]: RS 730.02
-[^29]: Nuovo testo giusta la cifra IV dell’O del 21 mag. 2025, con effetto dal 1° lug. 2025 (RU 2025 382).
+[^29]: Nuovo testo giusta la cifra III dell’O del 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 300).
 [^30]: Abrogato dalla cifra I dell’O del 29 mar. 2023, con effetto dal 1° mar. 2024 (RU 2023 179).
 [^31]: Abrogato dalla cifra IV dell’O del 21 mag. 2025, con effetto dal 1° lug. 2025 (RU 2025 382).
-[^32]: Introdotto dall’art. 10 dell’O del 4 giu. 2010 sulla dichiarazione concernente il legno e i prodotti del legno, in vigore dal 1° ott. 2010 (RU 2010 2873).
-[^33]: RS 944.021
-[^34]: Introdotto dalla cifra I n. 4 dell’O del 29 giu. 2011 concernente adeguamenti di ordinanze nel settore ambientale (RU 2011 3379). Abrogato dalla cifra III dell’O dell’11 apr. 2018, con effetto dal 1° gen. 2023 (RU 2018 1687).
-[^35]: Introdotto dall’art. 13 dell’O del 7 dic. 2012 sulla dichiarazione delle pellicce (RU 2013 579). Nuovo testo giusta la cifra II dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
-[^36]: RS 944.022
-[^37]: Introdotto dalla cifra I dell’O del 26 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 3121).
-[^38]: RS 941.210
-[^39]: Introdotto dalla cifra III dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
-[^40]: Introdotto dalla cifra II dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 9). Correzione del 19 set. 2024 (RU 2024 509).
-[^41]: RS 817.023.31
-[^42]: Introdotto dall’all. 4 cifra II n. 8 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491, 509).
-[^43]: RS 641.31
-[^44]: RS 641.311
-[^45]: Introdotto dall’all. 4 cifra II n. 8 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491, 509).
-[^46]: RS 818.32
-[^47]: Introdotto dall’all. 4 cifra II n. 8 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491, 509).
-[^48]: RS 818.321
-[^49]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^50]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-[^51]: RS 232.11
-[^52]: RS 910.12
-[^53]: Introdotto dalla cifra I dell’O del 29 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2701).
-[^54]: RS 172.021
-[^55]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
-[^56]: RS 910.19
-[^57]: Nuovo testo giusta la cifra I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2631).
-[^58]: RS 817.022.12
-[^59]: RS 910.18
-[^60]: Introdotto dalla cifra III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
-[^61]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
-[^62]: Introdotto dalla cifra II dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6809).
-[^63]: Introdotto dalla cifra III dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3669).
-[^64]: Introdotto dalla cifra I dell’O del 29 giu. 2016, in vigore dal 1° gen. 2016 (RU 2016 2701).
-[^65]: RS 730.01
-[^66]: Introdotto dalla cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4421).
-[^67]: RS 817.023.31
-[^68]: Introdotto dalla cifra II dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 9).
-[^69]: Le mod. possono essere consultate alla RU 2010 2631.
+[^32]: Abrogato dalla cifra III dell’O del 27 mag. 2026, con effetto dal 1° lug. 2026 (RU 2026 300).
+[^33]: Introdotto dall’art. 10 dell’O del 4 giu. 2010 sulla dichiarazione concernente il legno e i prodotti del legno, in vigore dal 1° ott. 2010 (RU 2010 2873).
+[^34]: RS 944.021
+[^35]: Introdotto dalla cifra I n. 4 dell’O del 29 giu. 2011 concernente adeguamenti di ordinanze nel settore ambientale (RU 2011 3379). Abrogato dalla cifra III dell’O dell’11 apr. 2018, con effetto dal 1° gen. 2023 (RU 2018 1687).
+[^36]: Introdotto dall’art. 13 dell’O del 7 dic. 2012 sulla dichiarazione delle pellicce (RU 2013 579). Nuovo testo giusta la cifra II dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
+[^37]: RS 944.022
+[^38]: Introdotto dalla cifra I dell’O del 26 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 3121).
+[^39]: RS 941.210
+[^40]: Introdotto dalla cifra III dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
+[^41]: Introdotto dalla cifra II dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 9). Correzione del 19 set. 2024 (RU 2024 509).
+[^42]: RS 817.023.31
+[^43]: Introdotto dall’all. 4 cifra II n. 8 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491, 509).
+[^44]: RS 641.31
+[^45]: RS 641.311
+[^46]: Introdotto dall’all. 4 cifra II n. 8 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491, 509).
+[^47]: RS 818.32
+[^48]: Introdotto dall’all. 4 cifra II n. 8 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491, 509).
+[^49]: RS 818.321
+[^50]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^51]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+[^52]: RS 232.11
+[^53]: RS 910.12
+[^54]: Introdotto dalla cifra I dell’O del 29 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2701).
+[^55]: RS 172.021
+[^56]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
+[^57]: RS 910.19
+[^58]: Nuovo testo giusta la cifra I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2631).
+[^59]: RS 817.022.12
+[^60]: RS 910.18
+[^61]: Introdotto dalla cifra III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
+[^62]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
+[^63]: Introdotto dalla cifra II dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6809).
+[^64]: Introdotto dalla cifra III dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3669).
+[^65]: Introdotto dalla cifra I dell’O del 29 giu. 2016, in vigore dal 1° gen. 2016 (RU 2016 2701).
+[^66]: RS 730.01
+[^67]: Introdotto dalla cifra I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4421).
+[^68]: RS 817.023.31
+[^69]: Introdotto dalla cifra II dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 9).
+[^70]: Le mod. possono essere consultate alla RU 2010 2631.
