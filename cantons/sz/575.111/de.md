@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "575.111"
 title: "Verordnung über das Bestattungs- und Friedhofwesen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85374/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17346"
 format: "pdf-layout"
 ---
@@ -49,11 +49,12 @@ Diese Verordnung regelt das Bestattungs- und Friedhofwesen im Kanton Schwyz und 
 
 ###### § 5[^5] Reglemente
 
-<sup>1</sup> Die Gemeindeversammlung erlässt ein Friedhofreglement, bezeichnet darin die öffentlichen Friedhöfe und regelt damit insbesondere:
+<sup>1</sup> Die Stimmberechtigten der Gemeinde erlassen ein Friedhofreglement, bezeichnen darin die öffentlichen Friedhöfe und regeln damit insbesondere:
 
 - a) Einrichtung und Betrieb einer allfälligen Aufbahrungsstelle;
 - b) Gestaltung und Benützung der öffentlichen Friedhöfe;
-- c) Grundzüge der Gebührenregelung.
+
+Grundzüge der Gebührenregelung.
 
 <sup>2</sup> Der Gemeinderat regelt den Vollzug, insbesondere:
 
@@ -194,11 +195,11 @@ Die Exhumation bedarf der Bewilligung des Bezirksarztes. Gerichtliche und staats
 
 <sup>2</sup> Zwischenzeitlich dürfen an der Leiche und am Fundort nur die zwingend erforderlichen Veränderungen vorgenommen werden.
 
-###### § 23 Totgeburten
+###### § 23[^12] Tot- und Fehlgeburten
 
-Für Totgeburten gelten diese Vorschriften, wenn die Eltern eine förmliche Bestattung ausdrücklich wünschen.
+Für Tot- und Fehlgeburten gelten diese Vorschriften, wenn die Eltern eine förmliche Bestattung ausdrücklich wünschen.
 
-###### § 24[^12] Sektion
+###### § 24[^13] Sektion
 
 Über die Sektion einer Leiche entscheiden der zuständige Staatsanwalt oder der Bezirksarzt.
 
@@ -216,13 +217,13 @@ Für Totgeburten gelten diese Vorschriften, wenn die Eltern eine förmliche Best
 
 <sup>2</sup> Werden die Missstände nicht behoben, kann der Regierungsrat das Notwendige auf Kosten des Pflichtigen ausführen lassen oder den Friedhof für die weitere Benützung schliessen.
 
-###### § 27[^13] Strafbestimmungen
+###### § 27[^14] Strafbestimmungen
 
-Übertretungen dieser Verordnung werden gemäss § 55 des Gesundheitsgesetzes vom 16. Oktober 2002[^14] mit Busse bestraft.
+Übertretungen dieser Verordnung werden gemäss § 55 des Gesundheitsgesetzes vom 16. Oktober 2002[^15] mit Busse bestraft.
 
 ###### § 28 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung betreffend das Friedhof- und Beerdigungswesen vom 30. März 1935[^15] wird aufgehoben.
+<sup>1</sup> Die Verordnung betreffend das Friedhof- und Beerdigungswesen vom 30. März 1935[^16] wird aufgehoben.
 
 <sup>2</sup> Die Gemeinden passen ihre Reglemente über die Friedhöfe mit der nächsten Revision, längstens aber innerhalb von fünf Jahren nach Inkrafttreten dieser Verordnung an.
 
@@ -230,21 +231,22 @@ Für Totgeburten gelten diese Vorschriften, wenn die Eltern eine förmliche Best
 
 ###### § 29 Inkrafttreten
 
-Diese Verordnung tritt am 1. März 1990 in Kraft.[^16] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Diese Verordnung tritt am 1. März 1990 in Kraft.[^17] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-16 und Änderungen vom 15. Dezember 1998 (GS 19-350), vom 12. November 2003 (Zivilstandsverordnung, GS 20-438); vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131u) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 18-16 und Änderungen vom 15. Dezember 1998 (GS 19-350), vom 12. November 2003 (Zivilstandsverordnung, GS 20-438); vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131u), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 14. April 2026 (GS 28-3).
 [^2]: SRSZ 571.110.
 [^3]: GS 11-291.
 [^4]: GS 11-291.
-[^5]: Abs. 3 in der Fassung vom 15. Dezember 1998.
+[^5]: Abs. 3 in der Fassung vom 15. Dezember 1998; Abs. 1 in der Fassung vom 14. April 2026.
 [^6]: Abs. 2 in der Fassung vom 15. Dezember 1998.
 [^7]: Abs. 2 in der Fassung vom 15. Dezember 1998.
 [^8]: Abs. 2 in der Fassung vom 15. Dezember 1998.
 [^9]: Fassung vom 7. Dezember 2010.
 [^10]: Abs. 2 in der Fassung vom 12. November 2003.
 [^11]: Abs. 1 in der Fassung vom 7. Dezember 2010.
-[^12]: Fassung vom 7. Dezember 2010.
-[^13]: Fassung vom 17. Dezember 2013.
-[^14]: SRSZ 571.110.
-[^15]: GS 11-291.
-[^16]: Änderungen vom 12. November 2003 am 1. Januar 2004 (Abl 2003 1838), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^12]: Abs. 1 in der Fassung vom 14. April 2026.
+[^13]: Fassung vom 7. Dezember 2010.
+[^14]: Fassung vom 17. Dezember 2013.
+[^15]: SRSZ 571.110.
+[^16]: GS 11-291.
+[^17]: Änderungen vom 12. November 2003 am 1. Januar 2004 (Abl 2003 1838), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 14. April 2026 am 1. Juli 2026 (Abl RE-SZ19-0000000024) in Kraft getreten.
