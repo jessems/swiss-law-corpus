@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per i veicoli stradali (OETV)"
 short: "OETV"
 lang: "it"
-version: "2026-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20260430/it/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20260430-it-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20260701/it/xml/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20260701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le esigenze tecniche<br>per i veicoli stradali
 
 (OETV)
 
-del 19 giugno 1995 (Stato 30 aprile 2026)
+del 19 giugno 1995 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -6237,7 +6237,7 @@ Allegato 13
 [^459]: Introdotta dalla cifra I dell’O del 30 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3525).
 [^460]: Introdotta dalla cifra I dell’O del 30 giu. 2004 (RU 2004 3525). Abrogata dalla cifra I dell’O del 28 mar. 2007, con effetto dal 1° lug. 2007 (RU 2007 2109).
 [^461]: Introdotto dalla cifra I dell’O del 5 apr. 2017 (RU 2017 2651). Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 14).
-[^462]: Introdotto dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 al 31 dic. 2030 (RU 2022 14).
+[^462]: Introdotto dalla cifra I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 al 31 dic. 2030, non è più limitata nel tempo dal 1° lug. 2026 (RU 2022 14; 2026 226 cifra III).
 [^463]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° apr. 2024 (RU 2024 30).
 [^464]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2109).
 [^465]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 15 gen. 2017 (RU 2016 5133).
