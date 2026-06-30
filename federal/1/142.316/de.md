@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/687"
 title: "Verordnung vom 25. Oktober 2017 über das Plangenehmigungsverfahren im Asylbereich (VPGA)"
 short: "VPGA"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/687/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2017-687-20210101-de-xml-3.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/687/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2017-687-20260701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Plangenehmigungsverfahren im Asylbereich
 
 (VPGA)
 
-vom 25. Oktober 2017 (Stand am 1. Januar 2021)
+vom 25. Oktober 2017 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -125,7 +125,8 @@ Das Gesuch enthält insbesondere folgende Angaben und Unterlagen:
 - l. Rodungsbegehren mit Angaben gemäss den Richtlinien nach Artikel 5 Absatz 3 der Waldverordnung vom 30. November 1992[^5];
 - m. Festlegung im Sachplan Asyl;
 - n.[^6] Bericht über die Ergebnisse sowie die schriftlichen Anregungen eines allenfalls schon durchgeführten Mitwirkungsverfahrens (Art. 10 Abs. 2);
-- o. Massnahmen zur Gewährleistung der Sicherheit der Bauten und Anlagen, insbesondere im Bereich des Brandschutzes und der Evakuationsplanung.
+- o. Massnahmen zur Gewährleistung der Sicherheit der Bauten und Anlagen, insbesondere im Bereich des Brandschutzes und der Evakuationsplanung;
+- p.[^7] bei Vorhaben ausserhalb der Bauzonen: Pläne, aus denen die Abgrenzung allfälliger neuer oder beseitigter Gebäude gemäss Artikel 25*a* Absatz 1 der Raumplanungsverordnung vom 28. Juni 2000[^8] und allfälliger neuer oder beseitigter Versiegelungen gemäss Artikel 25*a* Absatz 2 der Raumplanungsverordnung ersichtlich ist.
 
 ###### Art. 7 Aussteckung (Art. 95d AsylG)
 
@@ -153,13 +154,13 @@ Das EJPD stellt den betroffenen Fachbehörden des Bundes, den Kantonen und den G
 
 ###### Art. 10 Mitwirkung der betroffenen Bevölkerung (Art. 95e Abs. 1 AsylG)
 
-<sup>1</sup> Während der Auflagefrist hat die betroffene Bevölkerung Gelegenheit, bei der bezeichneten Gemeinde schriftliche Anregungen zu machen.[^7]
+<sup>1</sup> Während der Auflagefrist hat die betroffene Bevölkerung Gelegenheit, bei der bezeichneten Gemeinde schriftliche Anregungen zu machen.[^9]
 
 <sup>2</sup> Das EJPD kann von der Durchführung eines Mitwirkungsverfahrens absehen, wenn das SEM nachweist, dass die betroffene Bevölkerung schon früher in geeigneter Weise mitwirken konnte und sich die Voraussetzungen in der Zwischenzeit nicht erheblich verändert haben.
 
 <sup>3</sup> Im vereinfachten Plangenehmigungsverfahren findet keine Mitwirkung statt.
 
-###### Art. 11 Einsprachen (Art. 95g Abs. 1 und 3 AsylG)[^8]
+###### Art. 11 Einsprachen (Art. 95g Abs. 1 und 3 AsylG)[^10]
 
 <sup>1</sup> Innerhalb von 30 Tagen nach der Publikation der öffentlichen Auflage im Bundesblatt kann bei der dort bezeichneten Gemeinde und zuhanden des EJPD Einsprache erhoben werden. Diese Gemeinde kann innerhalb der gleichen Frist beim Kanton eine Einsprache zuhanden des EJPD erheben.
 
@@ -185,7 +186,7 @@ Das EJPD unterbreitet dem SEM die Stellungnahmen und Einsprachen sowie die Anreg
 
 ###### Art. 15 Anhörung der Fachbehörden des Bundes (Art. 95h AsylG)
 
-<sup>1</sup> Das Anhörungs- und das Bereinigungsverfahren richten sich nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^9].
+<sup>1</sup> Das Anhörungs- und das Bereinigungsverfahren richten sich nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^11].
 
 <sup>2</sup> Das EJPD unterbreitet den Fachbehörden des Bundes die Stellungnahmen der Kantone und Gemeinden sowie die Einsprachen und die Anregungen aus der Bevölkerung. Die Fachbehörden nehmen dazu innert Monatsfrist abschliessend Stellung.
 
@@ -215,13 +216,13 @@ Das EJPD unterbreitet dem SEM die Stellungnahmen und Einsprachen sowie die Anreg
 
 <sup>2</sup> Wesentliche Projektanpassungen während des Genehmigungsverfahrens werden den Betroffenen vor dem Plangenehmigungsentscheid angezeigt.
 
-# 4. Kapitel:[^10] Kombiniertes Verfahren
+# 4. Kapitel:[^12] Kombiniertes Verfahren
 
 ## 1. Abschnitt: Kombiniertes Enteignungsverfahren
 
 ###### Art. 19 Einleitung des Verfahrens (Art. 95b AsylG)
 
-<sup>1</sup> Ist für die Verwirklichung eines Vorhabens eine Enteignung notwendig, so führt das EJPD das enteignungsrechtliche Verfahren nach den Artikeln 28–35 des Enteignungsgesetzes vom 20. Juni 1930[^11] (EntG) im Rahmen des Plangenehmigungsverfahrens durch.
+<sup>1</sup> Ist für die Verwirklichung eines Vorhabens eine Enteignung notwendig, so führt das EJPD das enteignungsrechtliche Verfahren nach den Artikeln 28–35 des Enteignungsgesetzes vom 20. Juni 1930[^13] (EntG) im Rahmen des Plangenehmigungsverfahrens durch.
 
 <sup>2</sup> Das SEM reicht dem EJPD die nach Artikel 28 EntG erforderlichen Unterlagen ein. Dieses kann Ergänzungen verlangen.
 
@@ -231,19 +232,19 @@ Aufgehoben
 
 ###### Art. 21 Einsprachen und Begehren (Art. 95g Abs. 2 AsylG)
 
-Die Einsprachen und Begehren nach Artikel 33 EntG[^12] sind innerhalb von 30 Tagen nach der Publikation der öffentlichen Auflage im Bundesblatt bei der dort bezeichneten Gemeinde und zuhanden des EJPD einzureichen.
+Die Einsprachen und Begehren nach Artikel 33 EntG[^14] sind innerhalb von 30 Tagen nach der Publikation der öffentlichen Auflage im Bundesblatt bei der dort bezeichneten Gemeinde und zuhanden des EJPD einzureichen.
 
 ## 2. Abschnitt: Selbständiges Enteignungsverfahren
 
 ###### Art. 22
 
-Sollen Enteignungen ohne Plangenehmigung bewilligt werden, so führt das EJPD das selbständige Enteignungsverfahren nach den Artikeln 36–41 EntG[^13] durch.
+Sollen Enteignungen ohne Plangenehmigung bewilligt werden, so führt das EJPD das selbständige Enteignungsverfahren nach den Artikeln 36–41 EntG[^15] durch.
 
 ## 3. Abschnitt: Einigungs- und Schätzungsverfahren
 
 ###### Art. 23
 
-Nach Vorliegen einer rechtskräftigen Plangenehmigung wird, soweit erforderlich, das Einigungs- und Schätzungsverfahren vor der Eidgenössischen Schätzungskommission nach den Artikeln 45–54 beziehungsweise 64–75 des EntG[^14] durchgeführt. Das EJPD übermittelt der Kommission die Unterlagen gemäss den Artikeln 34 Absatz 2 und 41 Absatz 2 EntG.
+Nach Vorliegen einer rechtskräftigen Plangenehmigung wird, soweit erforderlich, das Einigungs- und Schätzungsverfahren vor der Eidgenössischen Schätzungskommission nach den Artikeln 45–54 beziehungsweise 64–75 des EntG[^16] durchgeführt. Das EJPD übermittelt der Kommission die Unterlagen gemäss den Artikeln 34 Absatz 2 und 41 Absatz 2 EntG.
 
 ###### Art. 24
 
@@ -260,12 +261,12 @@ Aufgehoben
 Der Plangenehmigungsentscheid enthält insbesondere:
 
 - a. die Entscheide über die Begehren aus Anhörungen und Einsprachen;
-- b.[^15] …
+- b.[^17] …
 - c. Bedingungen und Auflagen,insbesondere über die technische Ausgestaltung, die Massnahmen zum Schutz der Gesundheit und der Sicherheit der Arbeitnehmerinnen und Arbeitnehmer, die Bauausführung, Schutzmassnahmen während der Bautätigkeit und Wiederinstandstellungsarbeiten;
 - d. Auflagen hinsichtlich der Baukontrolle und des Betriebs;
 - e. Ausführungen dazu, wie den Anregungen aus der Bevölkerung Rechnung getragen worden ist.
 
-<sup>3</sup> Der Plangenehmigungsentscheid wird innerhalb von drei Monaten nach Abschluss der Anhörung oder eines allfälligen Bereinigungsverfahrens gemäss Artikel 15 getroffen.[^16] Kann diese Frist nicht eingehalten werden, so teilt das EJPD dem SEM unter Angabe der Gründe mit, wann der Entscheid getroffen wird.
+<sup>3</sup> Der Plangenehmigungsentscheid wird innerhalb von drei Monaten nach Abschluss der Anhörung oder eines allfälligen Bereinigungsverfahrens gemäss Artikel 15 getroffen.[^18] Kann diese Frist nicht eingehalten werden, so teilt das EJPD dem SEM unter Angabe der Gründe mit, wann der Entscheid getroffen wird.
 
 ###### Art. 26 Eröffnung
 
@@ -297,9 +298,18 @@ Das EJPD kann die sofortige Ausführung gestatten, wenn:
 
 Nachträgliche Projektanpassungen sind dem EJPD anzuzeigen. Bei wesentlichen Anpassungen ordnet es ein neues Plangenehmigungsverfahren an.
 
-###### Art. 29 Nachführung der amtlichen Vermessung
+###### Art. 29[^19] Meldepflichten
 
-Das SEM orientiert die für die Aufsicht über die amtliche Vermessung zuständige kantonale Stelle innert 30 Tagen nach Abschluss der Bauarbeiten über Veränderungen, die eine Nachführung der amtlichen Vermessung notwendig machen.
+<sup>1</sup> Das EJPD informiert das Bundesamt für Landestopografie (swisstopo) über den Abschluss eines Plangenehmigungsverfahrens durch Zustellung der Plangenehmigungsverfügung und der vom swisstopo benötigten Pläne.
+
+<sup>2</sup>
+
+Bei Bauten und Anlagen, die eine Nachführung der amtlichen Vermessung oder der Landesvermessung notwendig machen, informiert das SEM das swisstopo unter Beilage der vom swisstopo benötigten Pläne jeweils innert 20 Tagen über:
+
+- a. den Baubeginn; und
+- b. die Bauvollendung.
+
+<sup>3</sup> Liegt ein Vorhaben ganz oder teilweise ausserhalb der Bauzonen, lässt das SEM gleichzeitig zur Information des swisstopo über die Bauvollendung die rechtskräftigen Pläne nach Artikel 6 Buchstabe p in Form von Geodaten der kantonalen Behörde zukommen, die nach Artikel 25 Absatz 2 des Raumplanungsgesetzes vom 22. Juni 1979[^20] zuständig ist.
 
 # 6. Kapitel: Inkrafttreten
 
@@ -307,7 +317,7 @@ Das SEM orientiert die für die Aufsicht über die amtliche Vermessung zuständi
 
 Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
-###### Art. 31[^17] Übergangsbestimmung zur Änderung vom 19. August 2020
+###### Art. 31[^21] Übergangsbestimmung zur Änderung vom 19. August 2020
 
 Enteignungsverfahren, die vor dem Inkrafttreten dieser Änderung eingeleitet und bei Inkrafttreten noch hängig sind, werden nach bisherigem Recht zu Ende geführt.
 
@@ -317,14 +327,18 @@ Enteignungsverfahren, die vor dem Inkrafttreten dieser Änderung eingeleitet und
 [^4]: Eingefügt durch Ziff. I 1 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
 [^5]: SR 921.01
 [^6]: Fassung gemäss Ziff. I 1 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^7]: Fassung gemäss Ziff. I 1 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^8]: Fassung gemäss Ziff. I 1 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^9]: SR 172.010
+[^7]: Eingefügt durch Anhang Ziff. 1 der V vom 15. Okt. 2025, in Kraft seit 1. Juli 2026 (AS 2025 659).
+[^8]: SR 700.1
+[^9]: Fassung gemäss Ziff. I 1 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
 [^10]: Fassung gemäss Ziff. I 1 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^11]: SR 711
-[^12]: SR 711
+[^11]: SR 172.010
+[^12]: Fassung gemäss Ziff. I 1 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
 [^13]: SR 711
 [^14]: SR 711
-[^15]: Aufgehoben durch Ziff. I 1 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, mit Wirkung seit 1. Jan. 2021 (AS 2020 3995).
-[^16]: Fassung gemäss Ziff. I 1 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^17]: Eingefügt durch Ziff. I 1 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^15]: SR 711
+[^16]: SR 711
+[^17]: Aufgehoben durch Ziff. I 1 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, mit Wirkung seit 1. Jan. 2021 (AS 2020 3995).
+[^18]: Fassung gemäss Ziff. I 1 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^19]: Fassung gemäss Anhang Ziff. 1 der V vom 15. Okt. 2025, in Kraft seit 1. Juli 2026 (AS 2025 659).
+[^20]: SR 700
+[^21]: Eingefügt durch Ziff. I 1 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
