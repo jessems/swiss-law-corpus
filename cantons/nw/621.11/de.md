@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "621.11"
 title: "Einführungsverordnung zum Bundesgesetz über die Nationalstrassen"
 lang: "de"
-version: "2021-11-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/621.11/versions/1261/show_as_json"
+version: "2026-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/621.11/versions/1524/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33624"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsverordnung<br>zum Bundesgesetz über die Nationalstrassen
 
 (Kantonale Nationalstrassenverordnung, kNSV)
 
-vom 19.10.2021 (Stand 01.11.2021)
+vom 19.10.2021 (Stand 01.07.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -29,11 +29,11 @@ beschliesst:
 
 ###### § 2 Verlegungs-, Kreuzungs- und Anschlussbauwerke
 
-<sup>1</sup> Bei Verlegungs-, Kreuzungs- und Anschlussbauwerken im Zusammenhang mit Nationalstrassen gemäss Art. 45–46 NSG[^3] richtet sich die innerkantonale Kostenverteilung nach den Art. 51 ff. des Gesetzes über den Bau und Unterhalt der Strassen (Strassengesetz, StrG)[^4].
+<sup>1</sup> Bei Verlegungs-, Kreuzungs- und Anschlussbauwerken im Zusammenhang mit Nationalstrassen gemäss Art. 45 - 46 NSG[^3] richtet sich die innerkantonale Kostenverteilung nach Art. 41 ff. Strassengesetz (StrG)[^4]. \*
 
 ###### § 3 Landumlegung
 
-<sup>1</sup> Soweit die Kantone nach dem Bundesgesetz über die Nationalstrassen[^5] das Landumlegungsverfahren zu ordnen haben, ist Art. 36 StrG[^6] anwendbar.
+<sup>1</sup> Soweit die Kantone nach dem Bundesgesetz über die Nationalstrassen[^5] das Landumlegungsverfahren regeln, ist Art. 37 StrG[^6] anwendbar. \*
 
 ###### § 4 Zuständigkeit 1. Regierungsrat
 
@@ -88,18 +88,22 @@ A 2021, 1892
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.10.2021 | 01.11.2021 | Erlass | Erstfassung | A 2021, 1892 |
+| 09.06.2026 | 01.07.2026 | § 2 Abs. 1 | geändert | 2026-025 |
+| 09.06.2026 | 01.07.2026 | § 3 Abs. 1 | geändert | 2026-025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.10.2021 | 01.11.2021 | Erstfassung | A 2021, 1892 |
+| § 2 Abs. 1 | 09.06.2026 | 01.07.2026 | geändert | 2026-025 |
+| § 3 Abs. 1 | 09.06.2026 | 01.07.2026 | geändert | 2026-025 |
 
 [^1]: SR 725.11
 [^2]: SR 725.11
-[^3]: SR 725.11
+[^3]: SR 725.113
 [^4]: NG 622.1
-[^5]: SR 725.11
+[^5]: SR 725.113
 [^6]: NG 622.1
 [^7]: SR 725.11
 [^8]: SR 725.111
