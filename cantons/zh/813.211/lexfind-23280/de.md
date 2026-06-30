@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.211"
 title: "Wohnsitzprüfungsverordnung"
 lang: "de"
-version: "2020-04-01"
-source: "https://zh.odat.ch/cc/813.211-108.html"
+version: "2026-07-01"
+source: "https://zh.odat.ch/cc/813.211-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23280"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -45,7 +45,7 @@ Der Kanton betreibt eine Datenbank, mit der folgende öffentliche Organe die Woh
 
 <sup>1</sup> Die Gemeinde meldet rückwirkend den Gesamtbestand der Daten gemäss § 2 Abs. 1 mit Stichtag 1. Januar 2012 sowie sämtliche Mutationen der Daten bis zum Inkrafttreten dieser Verordnung.
 
-<sup>2</sup> Ist es aus technischen Gründen nicht möglich, diese Daten über die Schnittstelle gemäss § 2 Abs. 2 zu melden, kann die Datenlieferung mit einer vergleichbaren Lösung erfolgen. Insbesondere können Kopien der Datenlieferungen der Gemeinde an das Statistische Amt verwendet werden.
+<sup>2</sup> Ist es aus technischen Gründen nicht möglich, diese Daten über die Schnittstelle gemäss § 2 Abs. 2 zu melden, kann die Datenlieferung mit einer vergleichbaren Lösung erfolgen. Insbesondere können Kopien der Datenlieferungen der Gemeinde an das Amt für Statistik und Daten verwendet werden.[^7]
 
 ###### § 4 Datenbank – a. Verantwortung
 
@@ -71,3 +71,4 @@ Die Gesundheitsdirektion trägt die Kosten der für die Datenlieferung nach § 2
 [^4]: Fassung gemäss RRB vom 25. März 2020 (OS 75, 225; ABl 2020-04-03). In Kraft seit 1. April 2020.
 [^5]: LS 832.01.
 [^6]: LS 818.41.
+[^7]: Fassung gemäss RRB vom 25. März 2026 (OS 81, 309; ABl 2026-04-17). In Kraft seit 1. Juli 2026.
