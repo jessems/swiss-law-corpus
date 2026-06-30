@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.401"
 title: "Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/206642/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17236"
 format: "pdf-layout"
 ---
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Datenersterfassung
 
-<sup>1</sup> Reihenfolge, Beginn und angestrebte Dauer der Datenersterfassung in den Grundbuchkreisen werden im Rahmen der Projektorganisation Einführung des Informatik-Grundbuchs im Kanton Schwyz einvernehmlich zwischen den verantwortlichen Grundbuchverwaltern, Bezirken und der Projektleitung festgelegt.
+<sup>1</sup> Reihenfolge, Beginn und angestrebte Dauer der Datenersterfassung in den Grundbuchkreisen werden im Rahmen der Projektorganisation ‚Einführung des Informatik-Grundbuchs im Kanton Schwyz‘ einvernehmlich zwischen den verantwortlichen Grundbuchverwaltern, Bezirken und der Projektleitung festgelegt.
 
 <sup>2</sup> Die Ablösung des Papiergrundbuchs erfolgt laufend mit der Validierung eines ersterfassten Grundstücks oder gemeindeweise auf ein bestimmtes Datum hin jeweils durch den zuständigen Grundbuchverwalter.
 
@@ -69,25 +69,19 @@ Neben den in Art. 13 Abs. 1 sowie 90 Abs. 1 Bst. a GBV vorgesehenen Personendate
 - d) der Zivilstand,
 - e) der Güterstand.
 
-###### § 8[^7] Amtliche Vermessung und Gebäudeattribute
+###### § 8[^7]
 
-<sup>1</sup> Das Datenmodell der amtlichen Vermessung des Kantons Schwyz gemäss Technischer Verordnung über die amtliche Vermessung[^8] kann in der Ebene Bodenbedeckung durch eine detailliertere Gebäudeattributierung ergänzt werden.
-
-<sup>2</sup> Über die Ausgestaltung derselben entscheidet der Regierungsrat nach Anhörung der Bezirke, des Amtes für Geoinformation sowie der Abteilung Grundstückschätzung der Steuerverwaltung.
-
-<sup>3</sup> Allfällige Kosten der Ersterfassung dieser Daten gehen zu Lasten der Bezirke, die Nachführung zu Lasten des jeweiligen Auftraggebers.
-
-###### § 9[^9] Elektronische Einsichtnahme
+###### § 9[^8] Elektronische Einsichtnahme
 
 Im Rahmen der Möglichkeiten, welche das informatisierte Grundbuch im Kanton Schwyz bietet, sind die nach Art. 26 Abs. 1 Bst. a GBV ohne Interessennachweis einsehbaren Daten des Hauptbuchs im Internet öffentlich zugänglich.
 
-###### § 10[^10] Erweiterter Zugang
+###### § 10[^9] Erweiterter Zugang
 
 <sup>1</sup> Der Regierungsrat ist zuständig für den Abschluss von besonderen Vereinbarungen über den erweiterten Zugang mit den in Art. 28 Abs. 1 GBV aufgeführten Personen. Er kann seine Kompetenzen delegieren.
 
-<sup>2</sup> Die Vereinbarungen regeln die Einzelheiten nach Art. 29 GBV, die Kostenfolgen gemäss Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen11 und allfällige weitere Modalitäten (z.B. Nutzerprofile).
+<sup>2</sup> Die Vereinbarungen regeln die Einzelheiten nach Art. 29 GBV, die Kostenfolgen gemäss Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen[^10] und allfällige weitere Modalitäten (z.B. Nutzerprofile).
 
-###### § 11[^12] Missbräuche beim Datenbezug
+###### § 11[^11] Missbräuche beim Datenbezug
 
 <sup>1</sup> Die Zulässigkeit der Abfragen richtet sich nach Art. 26 ff. GBV.
 
@@ -118,7 +112,7 @@ Im Rahmen der Möglichkeiten, welche das informatisierte Grundbuch im Kanton Sch
 - b) entwirft und beantragt die erforderlichen Fachweisungen,
 - c) berichtet dem Kantonsgericht alljährlich über den Stand der Ersterfassung und den Betrieb des Informatikgrundbuchs.
 
-###### § 14[^13] Kosten
+###### § 14[^12] Kosten
 
 <sup>1</sup> Die aus der gemeinsamen Führung des Grundbuchs mit Informatikmitteln entstehenden Kosten werden anteilmässig von allen Bezirken getragen.
 
@@ -134,31 +128,30 @@ Im Rahmen der Möglichkeiten, welche das informatisierte Grundbuch im Kanton Sch
 
 # IV. Übergangs- und Schlussbestimmungen
 
-###### § 16[^14] Bestand bisherigen Rechts
+###### § 16[^13] Bestand bisherigen Rechts
 
 <sup>1</sup> Das Papiergrundbuch wird bis zu seiner Ablösung nach bisherigem Recht weitergeführt.
 
-<sup>2</sup> Die Bestimmungen des Gesetzes über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuchs,[^15] insbesondere §§ 49 ff., finden sinngemäss auf das informatisierte Grundbuch Anwendung.
+<sup>2</sup> Die Bestimmungen des Gesetzes über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuchs,[^14] insbesondere §§ 49 ff., finden sinngemäss auf das informatisierte Grundbuch Anwendung.
 
 ###### § 17 Veröffentlichung und Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt rückwirkend auf den 14. Dezember 2005 in Kraft.[^16]
+<sup>2</sup> Sie tritt rückwirkend auf den 14. Dezember 2005 in Kraft.[^15]
 
-[^1]: GS 21-62 mit Änderungen vom 17. Juni 2008 (GS 22-22e), vom 13. Dezember 2011 (Umsetzung Teilrevision ZGB, GS 23-23a), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7b).
+[^1]: GS 21-62 mit Änderungen vom 17. Juni 2008 (GS 22-22e), vom 13. Dezember 2011 (Umsetzung Teilrevision ZGB, GS 23-23a), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7b) und vom 27. Mai 2026 (RRB über die Anpassung von Vollzugsrecht zur amtlichen Vermessung und Geoinformation, GS 28-9b).
 [^2]: Fassung vom 13. Dezember 2011.
 [^3]: SR 211.432.1.
 [^4]: SRSZ 210.100.
 [^5]: Aufgehoben am 13. Dezember 2011.
 [^6]: Fassung vom 13. Dezember 2011.
-[^7]: Abs. 2 in der Fassung vom 3. Juni 2020.
-[^8]: SR 211.432.21.
-[^9]: Fassung vom 13. Dezember 2011.
-[^10]: Überschrift und Abs. 1 und 2 in der Fassung vom und bisherige Abs. 3 und 4 aufgehoben am 13. Dezember 2011.
-[^11]: SRSZ 213.512.
-[^12]: Abs. 1 und 2 in der Fassung vom und bisheriger Abs. 3 aufgehoben am 13. Dezember 2011.
-[^13]: Abs. 3 in der Fassung vom 17. Juni 2008.
-[^14]: Abs. 2 in der Fassung vom 17. Dezember 2013.
-[^15]: SRSZ 213.410.
-[^16]: Abl 2006 517; Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) in Kraft getreten.
+[^7]: Aufgehoben am 27. Mai 2026.
+[^8]: Fassung vom 13. Dezember 2011.
+[^9]: Überschrift und Abs. 1 und 2 in der Fassung vom und bisherige Abs. 3 und 4 aufgehoben am 13. Dezember 2011.
+[^10]: SRSZ 213.512.
+[^11]: Abs. 1 und 2 in der Fassung vom und bisheriger Abs. 3 aufgehoben am 13. Dezember 2011.
+[^12]: Abs. 3 in der Fassung vom 17. Juni 2008.
+[^13]: Abs. 2 in der Fassung vom 17. Dezember 2013.
+[^14]: SRSZ 213.410.
+[^15]: Abl 2006 517; Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) und vom 27. Mai 2026 am 1. Juli 2026 (Abl RE-SZ19-0000000045) in Kraft getreten.
