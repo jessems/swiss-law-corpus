@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407"
 title: "Loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse"
 short: "LNM"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20230701-fr-xml-3.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20260701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Loi fédérale <br>sur la navigation maritime sous pavillon suisse
 
-du 23 septembre 1953 (État le 1<sup>er</sup> juillet 2023)
+du 23 septembre 1953 (État le 1<sup>er</sup> juillet 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -67,7 +67,7 @@ Sous réserve d’une violation grave des principes fondamentaux du droit consti
 
 <sup>5</sup> Si, en raison de cet acte, l’auteur a été condamné à l’étranger et qu’il n’y a subi qu’une partie de la peine prononcée contre lui, le juge impute cette partie sur la peine à prononcer. Il décide si la mesure ordonnée et partiellement exécutée à l’étranger doit être poursuivie ou imputée sur la peine prononcée en Suisse.[^9]
 
-### Conclusion <br>de conventions internationales <br>par le Conseil <br>fédéral
+### Conclusion de conventions internationales par le Conseil fédéral
 
 ###### Art. 4a[^10]
 
@@ -210,7 +210,7 @@ Sont enregistrés dans le registre des navires suisses les navires appartenant �
 
 ### III. Entreprises privées
 
-#### 1. Droit à enregistrement
+#### 1. Droit à l’enregistrement
 
 ###### Art. 19[^24]
 
@@ -1351,15 +1351,15 @@ Le transporteur n’est pas tenu d’insérer dans le connaissement:
 
 <sup>3</sup> Échappe toutefois à cette assimilation la navigation intérieure exercée en vertu d’une concession accordée par la Confédération.
 
-## Qualité d’armateur et responsabilité de l’armateur
+## Responsabilité de l’armateur et des assistants[^138]
 
 ###### Art. 126
 
-<sup>1</sup> Est armateur d’un bateau de la navigation intérieure la personne qui, soit à titre de propriétaire ou d’usufruitier, soit à titre de locataire, tient le bateau en sa possession et contrôle son exploitation.
+<sup>1</sup> Est armateur d’un bateau de la navigation intérieure la personne qui est propriétaire dudit bateau selon de l’art. 1, par. 2, let. a, de la Convention de Strasbourg du 27 septembre 2012 sur la limitation de la responsabilité en navigation intérieure (CLNI 2012)[^139].[^140]
 
-<sup>2</sup> La responsabilité de l’armateur est régie par les art. 48, al. 1 et 2. La limitation de sa responsabilité est régie par les dispositions de la Convention de Strasbourg du 4 novembre 1988[^138] sur la limitation de la responsabilité en navigation intérieure.[^139]
+<sup>2</sup> La responsabilité de l’armateur et de l’assistant selon l’art. 1, par. 2, let. c, CLNI 2012 est régie par l’art. 48, al. 1 et 2, de la présente loi. La limitation de leur responsabilité est régie par les dispositions de la CLNI 2012.[^141]
 
-<sup>3</sup> Lorsqu’un pousseur était, au moment où le dommage a été causé, accouplé solidement avec des barges en convoi poussé, le montant de la responsabilité se calcule en totalité d’après la puissance du pousseur et la portée en lourd des barges poussées.[^140]
+<sup>3</sup> Lorsqu’un pousseur était, au moment où le dommage a été causé, accouplé solidement avec des barges en convoi poussé, le montant de la responsabilité se calcule en totalité d’après la puissance du pousseur et la portée en lourd des barges poussées.[^142]
 
 ## Autres cas
 
@@ -1367,13 +1367,13 @@ Le transporteur n’est pas tenu d’insérer dans le connaissement:
 
 <sup>1</sup> Les art. 51 à 53 et 71 s’appliquent au capitaine et aux membres de l’équipage d’un bateau de la navigation intérieur.
 
-<sup>2</sup> Les dispositions du titre V s’appliquent aux contrats pour l’utilisation d’un bateau de la navigation intérieure et au connaissement, à l’exception des art. 91, al. 1, 94, al. 3, 96, al. 1, 113, al. 1, et 118, al. 2, 3 et 4. Les cantons sont autorisés à établir des règles concernant les délais de chargement et de déchargement et les montants de surestaries pour les ports situés dans leur territoire.[^141]
+<sup>2</sup> Les dispositions du titre V s’appliquent aux contrats pour l’utilisation d’un bateau de la navigation intérieure et au connaissement, à l’exception des art. 91, al. 1, 94, al. 3, 96, al. 1, 113, al. 1, et 118, al. 2, 3 et 4. Les cantons sont autorisés à établir des règles concernant les délais de chargement et de déchargement et les montants de surestaries pour les ports situés dans leur territoire.[^143]
 
-<sup>3</sup> Les droits et obligations résultant d’un abordage entre bateaux et d’une collision ou d’un heurt d’un bateau contre d’autres objets mobiles ou immobiles et de leur endommagement sont déterminés par la convention du 15 mars 1960[^142] relative à l’unification de certaines règles en matière d’abordage en navigation intérieure.[^143]
+<sup>3</sup> Les droits et obligations résultant d’un abordage entre bateaux et d’une collision ou d’un heurt d’un bateau contre d’autres objets mobiles ou immobiles et de leur endommagement sont déterminés par la convention du 15 mars 1960[^144] relative à l’unification de certaines règles en matière d’abordage en navigation intérieure.[^145]
 
-<sup>4</sup> Les dispositions de l’art. 121, al. 2, et des art. 122 à 124 s’appliquent aux cas d’assistance et de sauvetage ainsi que d’avarie commune survenus dans la navigation intérieure; les conventions contraires des parties en matière d’avarie commune sont réservées.[^144]
+<sup>4</sup> Les dispositions de l’art. 121, al. 2, et des art. 122 à 124 s’appliquent aux cas d’assistance et de sauvetage ainsi que d’avarie commune survenus dans la navigation intérieure; les conventions contraires des parties en matière d’avarie commune sont réservées.[^146]
 
-<sup>5</sup> En outre, les art. 7 et 14, al. 3, sont applicables par analogie à la navigation intérieure.[^145]
+<sup>5</sup> En outre, les art. 7 et 14, al. 3, sont applicables par analogie à la navigation intérieure.[^147]
 
 # Titre VIII Dispositions pénales et disciplinaires
 
@@ -1381,7 +1381,7 @@ Le transporteur n’est pas tenu d’insérer dans le connaissement:
 
 ### Mise en péril du navire
 
-###### Art. 128[^146]
+###### Art. 128[^148]
 
 <sup>1</sup>
 
@@ -1394,7 +1394,7 @@ Est puni d’une peine privative de liberté de dix ans au plus ou d’une peine
 
 ### Mise en péril de la navigation
 
-###### Art. 129[^147]
+###### Art. 129[^149]
 
 <sup>1</sup> Le capitaine ou le marin d’un navire suisse qui viole intentionnellement les dispositions légales ou les règles reconnues sur la conduite nautique du navire ou les autres prescriptions suisses ou étrangères sur la circulation et la police de la mer et, par là, met sciemment en danger son navire ou un autre navire ou bien les personnes se trouvant à bord de l’un d’eux, est puni d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire.
 
@@ -1402,23 +1402,23 @@ Est puni d’une peine privative de liberté de dix ans au plus ou d’une peine
 
 ### Pollution des mers
 
-###### Art. 129a[^148]
+###### Art. 129a[^150]
 
-<sup>1</sup> Quiconque viole les conventions internationales, la présente loi ou ses ordonnances d’exécution, en introduisant ou en déposant en mer à partir d’un navire suisse toute matière solide, liquide, gazeuse ou radioactive de nature à polluer les eaux ou les fonds marins et leur sous-sol, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^149]
+<sup>1</sup> Quiconque viole les conventions internationales, la présente loi ou ses ordonnances d’exécution, en introduisant ou en déposant en mer à partir d’un navire suisse toute matière solide, liquide, gazeuse ou radioactive de nature à polluer les eaux ou les fonds marins et leur sous-sol, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^151]
 
-<sup>2</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^150]
+<sup>2</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^152]
 
 <sup>3</sup> Dans les cas de peu de gravité, une répression disciplinaire est prévue.
 
 ### Contravention aux règles nautiques
 
-###### Art. 130[^151]
+###### Art. 130[^153]
 
 Le capitaine ou le marin d’un navire suisse qui viole les dispositions légales ou les règles reconnues sur la conduite nautique du navire ou les prescriptions suisses ou étrangères sur la circulation des navires et la police de la mer est, si l’acte n’est pas punissable en vertu d’une autre disposition légale, puni d’une amende de 20 000 francs au plus.
 
 ### Mauvaise navigabilité
 
-###### Art. 131[^152]
+###### Art. 131[^154]
 
 <sup>1</sup> Le capitaine qui prend intentionnellement la mer avec un navire suisse innavigable, ou insuffisamment équipé, armé ou approvisionné et, par là, met en danger le navire ou les personnes se trouvant à bord, est puni d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire.
 
@@ -1426,13 +1426,13 @@ Le capitaine ou le marin d’un navire suisse qui viole les dispositions légale
 
 ### Infractions aux règles de navigabilité
 
-###### Art. 132[^153]
+###### Art. 132[^155]
 
 Le capitaine ou l’armateur qui fait naviguer un navire suisse innavigable, ou insuffisamment équipé, armé ou approvisionné est, si l’acte n’est pas puni plus sévèrement en vertu d’une autre disposition légale, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 ### Défaut d’assistance
 
-###### Art. 133[^154]
+###### Art. 133[^156]
 
 <sup>1</sup> Le capitaine d’un navire suisse qui manque à son devoir de prêter assistance à un autre navire ou à des personnes en danger de se perdre en mer, alors qu’il est à même de les secourir sans danger sérieux pour son propre navire, son équipage ou ses passagers, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -1442,7 +1442,7 @@ Le capitaine ou l’armateur qui fait naviguer un navire suisse innavigable, ou 
 
 ### Abandon du navire en péril
 
-###### Art. 134[^155]
+###### Art. 134[^157]
 
 <sup>1</sup> Le capitaine d’un navire suisse qui ne quitte pas le dernier son navire en danger est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -1450,7 +1450,7 @@ Le capitaine ou l’armateur qui fait naviguer un navire suisse innavigable, ou 
 
 ### Non-exercice du commandement
 
-###### Art. 135[^156]
+###### Art. 135[^158]
 
 <sup>1</sup> Le capitaine d’un navire suisse qui, intentionnellement, n’exerce pas ou néglige la conduite du navire qui lui incombe est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
 
@@ -1458,7 +1458,7 @@ Le capitaine ou l’armateur qui fait naviguer un navire suisse innavigable, ou 
 
 ### Abus et usurpation de pouvoir
 
-###### Art. 136[^157]
+###### Art. 136[^159]
 
 <sup>1</sup>
 
@@ -1472,7 +1472,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 ### Désertion
 
-###### Art. 137[^158]
+###### Art. 137[^160]
 
 <sup>1</sup> Le capitaine ou le marin d’un navire qui, en violation de son contrat d’engagement, ne se rend pas à bord ou quitte le navire étant enrôlé, est, si le départ du navire est de ce fait sérieusement retardé ou si des dépenses considérables sont encourues pour éviter le retard, puni d’une peine pécuniaire.
 
@@ -1482,7 +1482,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 ### Abandon de poste
 
-###### Art. 138[^159]
+###### Art. 138[^161]
 
 <sup>1</sup> Le marin d’un navire suisse qui, commis à un service essentiel à la sûreté du navire ou de la navigation, abandonne son poste ou s’endort pendant ce service, est puni d’une peine pécuniaire.
 
@@ -1490,7 +1490,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 ### Ivresse ou intoxication
 
-###### Art. 139[^160]
+###### Art. 139[^162]
 
 <sup>1</sup> Le capitaine d’un navire suisse qui se trouve, ensuite d’ivresse ou d’intoxication, dans un état excluant ou diminuant sérieusement sa capacité de conduire le navire, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -1498,7 +1498,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 ### Désobéissance
 
-###### Art. 140[^161]
+###### Art. 140[^163]
 
 <sup>1</sup> Le marin d’un navire suisse qui n’obéit pas à un ordre d’un supérieur concernant la conduite nautique ou technique du navire ou bien l’exécution d’une peine disciplinaire est puni d’une peine pécuniaire de 90 jours-amende au plus.
 
@@ -1510,7 +1510,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 ### Embarquements prohibés
 
-###### Art. 141[^162]
+###### Art. 141[^164]
 
 <sup>1</sup>
 
@@ -1523,7 +1523,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 ### Actes préjudiciables à l’armateur ou au capitaine
 
-###### Art. 142[^163]
+###### Art. 142[^165]
 
 <sup>1</sup> Quiconque, à l’insu de l’armateur ou du capitaine d’un navire suisse, se livre à la contrebande ou commet d’autres actes illicites et, par là, met l’armateur ou le capitaine en danger d’être punis ou d’être frappés par une saisie du navire ou de la cargaison, par un retardement du départ ou par toute autre mesure analogue, est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
 
@@ -1535,7 +1535,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 ### Abus du pavillon
 
-###### Art. 143[^164]
+###### Art. 143[^166]
 
 <sup>1</sup>
 
@@ -1550,7 +1550,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 ### Fraude dans l’enregistrement
 
-###### Art. 144[^165]
+###### Art. 144[^167]
 
 <sup>1</sup> Quiconque, lors de la procédure d’enregistrement d’un navire dans le registre des navires suisses ou de la procédure de régularisation des conditions de propriété, fait des déclarations inexactes ou dissimule des faits essentiels est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. L’auteur est puni d’une peine pécuniaire s’il agit par négligence.
 
@@ -1565,9 +1565,9 @@ Est puni d’une amende de 50 000 francs au plus:
 
 ### Soustraction du navire, violation d’une disposition de l’autorité
 
-###### Art. 145[^166]
+###### Art. 145[^168]
 
-<sup>1</sup> Quiconque soustrait un navire enregistré dans le registre des navires suisses à la saisie, au séquestre, à la vente aux enchères, à la réquisition ou à l’expropriation ordonnés par l’autorité suisse compétente est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. L’art. 71 du code pénal[^167] est applicable par analogie. Le juge peut, sur requête, allouer aux lésés le montant de la peine pécuniaire et de la créance compensatrice payées par le condamné, contre cession par eux à l’État d’une part correspondante de leurs créances.
+<sup>1</sup> Quiconque soustrait un navire enregistré dans le registre des navires suisses à la saisie, au séquestre, à la vente aux enchères, à la réquisition ou à l’expropriation ordonnés par l’autorité suisse compétente est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. L’art. 71 du code pénal[^169] est applicable par analogie. Le juge peut, sur requête, allouer aux lésés le montant de la peine pécuniaire et de la créance compensatrice payées par le condamné, contre cession par eux à l’État d’une part correspondante de leurs créances.
 
 <sup>2</sup> Le propriétaire, armateur ou capitaine d’un navire suisse qui n’observe pas une disposition prise par le Conseil fédéral en vertu de l’art. 6 est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -1575,19 +1575,19 @@ Est puni d’une amende de 50 000 francs au plus:
 
 ### Aliénation irrégulière
 
-###### Art. 146[^168]
+###### Art. 146[^170]
 
 Quiconque cède à un étranger un navire suisse dont la radiation dans le registre des navires suisses n’a pas été autorisée, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 ### Non-restitution de la lettre de mer
 
-###### Art. 147[^169]
+###### Art. 147[^171]
 
 Quiconque, obligé par la loi à restituer la lettre de mer ou tout autre certificat concernant un navire suisse, contrevient à cette obligation, est puni d’une amende de 100 000 francs au plus.
 
 ### Négligence dans la tenue des livres de bord
 
-###### Art. 148[^170]
+###### Art. 148[^172]
 
 Est puni d’une amende le capitaine d’un navire suisse qui contrevient aux obligations légales ou conventionnelles:
 
@@ -1596,13 +1596,13 @@ Est puni d’une amende le capitaine d’un navire suisse qui contrevient aux ob
 
 ### Négligence dans les devoirs d’information
 
-###### Art. 149[^171]
+###### Art. 149[^173]
 
 Le capitaine, le propriétaire ou l’armateur d’un navire suisse qui viole son obligation légale d’informer ou de renseigner l’Office suisse de la navigation maritime, l’Office du registre des navires suisses ou les consulats de Suisse est puni d’une amende.
 
 ### Contraventions aux dispositions sur la nationalité et à la législation du travail
 
-###### Art. 150[^172]
+###### Art. 150[^174]
 
 Le capitaine ou l’armateur d’un navire suisse qui viole les dispositions qui, dans la présente loi et les ordonnances et règlements qui la complètent, concernent la nationalité de l’équipage, la durée du travail, l’âge minimum pour l’enrôlement, l’examen médical et les qualités requises pour le service prévu, la procédure d’enrôlement et de dérôlement, ainsi que la nourriture et le logement à bord,
 
@@ -1612,19 +1612,19 @@ est puni d’une amende.
 
 ### Contraventions aux dispositions de la convention du travail maritime
 
-###### Art. 150a[^173]
+###### Art. 150a[^175]
 
-Le capitaine ou l’armateur d’un navire suisse qui enfreint les dispositions de la convention du travail maritime du 23 février 2006[^174] est puni de l’amende.
+Le capitaine ou l’armateur d’un navire suisse qui enfreint les dispositions de la convention du travail maritime du 23 février 2006[^176] est puni de l’amende.
 
 ### Contraventions aux dispositions sur le transport des passagers
 
-###### Art. 151[^175]
+###### Art. 151[^177]
 
 Le capitaine ou l’armateur d’un navire suisse qui viole la présente loi ou ses dispositions d’exécution concernant la sécurité des transports de passagers par mer, l’armement des navires qui y sont destinés, ou bien le logement ou la nourriture des passagers, est puni d’une amende de 100 000 francs au plus si l’acte n’est pas puni plus sévèrement en vertu d’une autre disposition légale.
 
 ### Destruction d’éléments du patrimoine culturel subaquatique ou dommages sérieux
 
-###### Art. 151a[^176]
+###### Art. 151a[^178]
 
 Quiconque, depuis un navire suisse, détruit ou endommage sérieusement sans autorisation des éléments du patrimoine culturel subaquatique est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
 
@@ -1632,23 +1632,23 @@ Quiconque, depuis un navire suisse, détruit ou endommage sérieusement sans aut
 
 ### Mesures
 
-###### Art. 152[^177]
+###### Art. 152[^179]
 
 <sup>1</sup> Lorsqu’un auteur est condamné pour mise en péril du navire ou de la navigation, pour mauvaise navigabilité, pour défaut d’assistance, pour abandon du navire en péril, pour non-exercice du commandement ou pour abandon de poste, et s’il risque de récidiver, le juge peut prononcer le retrait du brevet ou certificat d’aptitude professionnelle ainsi que l’interdiction de servir à bord d’un navire suisse.
 
 <sup>2</sup> Lorsqu’un auteur a été condamné pour abus de pavillon, pour fraude dans la procédure d’enregistrement ou pour inobservation d’une mesure ordonnée par le Conseil fédéral en vertu de l’art. 6, et s’il risque de récidiver, le juge peut prononcer le retrait de la lettre de mer.
 
-<sup>3</sup> Ces mesures peuvent également être prises lorsque l’auteur est irresponsable ou partiellement irresponsable au sens de l’art. 19, al. 1 et 2, du code pénal[^178].
+<sup>3</sup> Ces mesures peuvent également être prises lorsque l’auteur est irresponsable ou partiellement irresponsable au sens de l’art. 19, al. 1 et 2, du code pénal[^180].
 
 ### Infractions commises dans une entreprise
 
-###### Art. 153[^179]
+###### Art. 153[^181]
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^180] est applicable aux infractions commises dans une entreprise.
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^182] est applicable aux infractions commises dans une entreprise.
 
 ### Extradition
 
-###### Art. 154[^181]
+###### Art. 154[^183]
 
 Les infractions qui, d’après les dispositions de la présente loi, sont punies d’une peine privative de liberté d’un an ou d’une peine plus sévère, donnent lieu à extradition au sens de la législation suisse sur l’extradition aux États étrangers.
 
@@ -1658,7 +1658,7 @@ Les infractions qui, d’après les dispositions de la présente loi, sont punie
 
 ###### Art. 155
 
-<sup>1</sup> Quiconque contrevient aux prescriptions générales de service ou au bon ordre à bord, commet une faute de discipline à moins que l’acte ne soit punissable comme crime, délit ou contravention.[^182]
+<sup>1</sup> Quiconque contrevient aux prescriptions générales de service ou au bon ordre à bord, commet une faute de discipline à moins que l’acte ne soit punissable comme crime, délit ou contravention.[^184]
 
 <sup>2</sup>
 
@@ -1689,9 +1689,9 @@ Sont seules autorisées les peines disciplinaires suivantes:
   pour les marins:
   - – la réprimande,
   - – la suppression du congé durant un à cinq jours,
-  - – l’amende disciplinaire de 10 à 250 francs,[^183]
+  - – l’amende disciplinaire de 10 à 250 francs,[^185]
   - – les arrêts d’une durée d’un à trois jours;
-- b.[^184]
+- b.[^186]
   pour les passagers et autres personnes à bord:
   - – la réprimande,
   - – l’amende disciplinaire de 50 à 500 francs.
@@ -1704,9 +1704,9 @@ Sont seules autorisées les peines disciplinaires suivantes:
 
 <sup>1</sup> Le pouvoir disciplinaire appartient au capitaine ou à son remplaçant, lesquels peuvent prononcer toutes les peines disciplinaires prévues par la présente loi.
 
-<sup>2</sup> S’il s’agit, dans une procédure pénale, d’un délit pour lequel une répression disciplinaire est prévue dans les cas de peu de gravité, et si un tel cas est admis, ou si l’acte commis est considéré comme une simple faute de discipline, le tribunal, en acquittant le prévenu, peut prononcer toutes les peines disciplinaires. Si l’autorité d’instruction rend une ordonnance de non-lieu pour les mêmes motifs, elle remet le dossier au président du tribunal qui serait compétent en matière pénale. Celui-ci peut prononcer toutes les peines disciplinaires requises.[^185]
+<sup>2</sup> S’il s’agit, dans une procédure pénale, d’un délit pour lequel une répression disciplinaire est prévue dans les cas de peu de gravité, et si un tel cas est admis, ou si l’acte commis est considéré comme une simple faute de discipline, le tribunal, en acquittant le prévenu, peut prononcer toutes les peines disciplinaires. Si l’autorité d’instruction rend une ordonnance de non-lieu pour les mêmes motifs, elle remet le dossier au président du tribunal qui serait compétent en matière pénale. Celui-ci peut prononcer toutes les peines disciplinaires requises.[^187]
 
-<sup>3</sup> Si le coupable n’est plus au service d’un navire suisse, une amende de 3000 francs au plus peut être prononcée à la place des arrêts disciplinaires.[^186]
+<sup>3</sup> Si le coupable n’est plus au service d’un navire suisse, une amende de 3000 francs au plus peut être prononcée à la place des arrêts disciplinaires.[^188]
 
 ### Exécution des peines disciplinaires
 
@@ -1718,9 +1718,9 @@ Sont seules autorisées les peines disciplinaires suivantes:
 
 <sup>3</sup> Les officiers subissent les arrêts dans leurs cabines, les autres marins dans un local désigné pour cet usage à bord du navire. Les arrêts doivent, en tant que le service à bord le permet, être subis immédiatement. Celui qui est mis aux arrêts ne fait pas de service. Les locaux d’arrêts doivent être secs, éclairés par la lumière du jour, suffisamment aérés et conformes aux exigences d’hygiène auxquelles doivent répondre les cabines.
 
-<sup>4</sup> …[^187]
+<sup>4</sup> …[^189]
 
-<sup>5</sup> Les amendes doivent être versées à l’OSNM, qui les utilise à des fins de prévoyance en faveur des marins et des membres de leur famille. L’OSNM peut aussi utiliser ces fonds pour soutenir des actions visant notamment à promouvoir la navigation maritime sous pavillon suisse ou pour verser des primes récompensant des prestations particulières fournies par des marins. Le Département fédéral des affaires étrangères édicte un règlement relatif à l’affectation de ces fonds.[^188]
+<sup>5</sup> Les amendes doivent être versées à l’OSNM, qui les utilise à des fins de prévoyance en faveur des marins et des membres de leur famille. L’OSNM peut aussi utiliser ces fonds pour soutenir des actions visant notamment à promouvoir la navigation maritime sous pavillon suisse ou pour verser des primes récompensant des prestations particulières fournies par des marins. Le Département fédéral des affaires étrangères édicte un règlement relatif à l’affectation de ces fonds.[^190]
 
 ### Prescription
 
@@ -1728,7 +1728,7 @@ Sont seules autorisées les peines disciplinaires suivantes:
 
 <sup>1</sup> Le droit de punir disciplinairement et les peines prononcées pour des fautes de discipline se prescrivent par trois mois.
 
-<sup>2</sup> Cette prescription n’est pas sujette à interruption. Toutefois, si l’acte donne lieu à l’ouverture d’une procédure pénale, la prescription ne court qu’à partir de l’arrivée au prochain port, et elle est suspendue pendant toute la durée de la procédure.[^189]
+<sup>2</sup> Cette prescription n’est pas sujette à interruption. Toutefois, si l’acte donne lieu à l’ouverture d’une procédure pénale, la prescription ne court qu’à partir de l’arrivée au prochain port, et elle est suspendue pendant toute la durée de la procédure.[^191]
 
 ### Procédure
 
@@ -1740,26 +1740,26 @@ Sont seules autorisées les peines disciplinaires suivantes:
 
 ### Droit de recours
 
-###### Art. 161[^190]
+###### Art. 161[^192]
 
 <sup>1</sup>
 
 La peine disciplinaire prononcée par le capitaine devient exécutoire avec sa communication au coupable. Dans les dix jours qui suivent son arrivée au prochain port, le coupable peut former par écrit un recours qui n’a pas d’effet suspensif:
 
 - a. devant le président du tribunal compétent contre une peine d’arrêts disciplinaires;
-- b. devant l’OSNM contre une autre peine disciplinaire.[^191]
+- b. devant l’OSNM contre une autre peine disciplinaire.[^193]
 
-<sup>2</sup> Le recours n’a pas d’effet suspensif.[^192]
+<sup>2</sup> Le recours n’a pas d’effet suspensif.[^194]
 
-<sup>3</sup> Les prescriptions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^193] s’appliquent conformément au sens de cette procédure de recours.[^194]
+<sup>3</sup> Les prescriptions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^195] s’appliquent conformément au sens de cette procédure de recours.[^196]
 
-<sup>4</sup> …[^195]
+<sup>4</sup> …[^197]
 
 # Dispositions finales et transitoires
 
 ## Dispositions impératives
 
-###### Art. 162[^196]
+###### Art. 162[^198]
 
 <sup>1</sup> Ne peuvent être modifiées par convention les prescriptions des art. 68, al. 1, 76, 91, al. 1, 96, al. 1 et 118, al. 2.
 
@@ -1773,7 +1773,7 @@ La peine disciplinaire prononcée par le capitaine devient exécutoire avec sa c
 
 ###### Art. 163
 
-Les dispositions du titre final du code civil suisse[^197] sont applicables aux matières régies par la présente loi.
+Les dispositions du titre final du code civil suisse[^199] sont applicables aux matières régies par la présente loi.
 
 ## Adaptation de l’ancien droit
 
@@ -1781,7 +1781,7 @@ Les dispositions du titre final du code civil suisse[^197] sont applicables aux 
 
 ###### Art. 164
 
-<sup>1</sup> Le droit au pavillon accordé en vertu de l’arrêté du Conseil fédéral du 9 avril 1941[^198] concernant la navigation maritime sous pavillon suisse s’éteint deux ans après l’entrée en vigueur de la présente loi.
+<sup>1</sup> Le droit au pavillon accordé en vertu de l’arrêté du Conseil fédéral du 9 avril 1941[^200] concernant la navigation maritime sous pavillon suisse s’éteint deux ans après l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> Un an au moins avant l’expiration du délai prévu au al. 1, l’OSNM doit, de lui-même, indiquer aux propriétaires et aux armateurs des navires suisses les conditions nouvelles restant à remplir pour que l’enregistrement des navires subsiste au-delà dudit délai.
 
@@ -1807,7 +1807,7 @@ Les contrats d’engagement existant au moment de l’entrée en vigueur de la p
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1957[^199]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1957[^201]
 
 Annexe I
 
@@ -1837,43 +1837,43 @@ Annexe II
 
 (art. 38 de la loi)
 
-# Convention internationale <br>du 10 avril 1926[^200] pour l’unification de certaines règles relatives aux privilèges et hypothèques maritimes
+# Convention internationale <br>du 10 avril 1926[^202] pour l’unification de certaines règles relatives aux privilèges et hypothèques maritimes
 
 Annexe III
 
 (art. 48, al. 3, de la loi)
 
-# Convention internationale <br>du 29 novembre 1969[^201] sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures et protocoles des 19 novembre 1976 et 25 mai 1984
+# Convention internationale <br>du 29 novembre 1969[^203] sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures et protocoles des 19 novembre 1976 et 25 mai 1984
 
 Annexe IV
 
 (art. 49, al. 1, de la loi)
 
-# Convention internationale <br>du 19 novembre 1976[^202] sur la limitation de la responsabilité en matière de créances maritimes
+# Convention internationale <br>du 19 novembre 1976[^204] sur la limitation de la responsabilité en matière de créances maritimes
 
 Annexe V
 
 (art. 101 al. 2, de la loi)
 
-# Convention internationale <br>du 25 août 1924[^203] pour l’unification de certaines règles en matière de connaissement et ses Protocoles
+# Convention internationale <br>du 25 août 1924[^205] pour l’unification de certaines règles en matière de connaissement et ses Protocoles
 
 Annexe VI
 
 (art. 118, al. 1, de la loi)
 
-# Convention d’Athènes <br>de 1974 relative au transport par mer de passagers et de leurs bagages, du 13 décembre 1974[^204] et protocole de 1976[^205]
+# Convention d’Athènes <br>de 1974 relative au transport par mer de passagers et de leurs bagages, du 13 décembre 1974[^206] et protocole de 1976[^207]
 
 Annexe VII
 
 (art. 121, al. 1, de la loi)
 
-# Convention internationale <br>du 23 septembre 1910[^206] pour l’unification de certaines règles en matière d’abordage
+# Convention internationale <br>du 23 septembre 1910[^208] pour l’unification de certaines règles en matière d’abordage
 
 Annexe VIII
 
 (art. 121, al. 2, de la loi)
 
-# Convention internationale <br>du 23 septembre 1910[^207] pour l’unification de certaines règles en matière d’assistance et de sauvetage maritimes
+# Convention internationale <br>du 23 septembre 1910[^209] pour l’unification de certaines règles en matière d’assistance et de sauvetage maritimes
 
 Annexe IX
 
@@ -1885,7 +1885,7 @@ Annexe X
 
 (art. 127, al. 3, de la loi)
 
-# Convention du 15 mars 1960[^208] <br>relative à l’unification de certaines règles en matière d’abordage en navigation intérieure
+# Convention du 15 mars 1960[^210] <br>relative à l’unification de certaines règles en matière d’abordage en navigation intérieure
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe 3 ch. II 4 à la L du 21 juin 2013 sur la protection des armoiries, en vigueur depuis le 1er janv. 2017 (RO 2015 3679; FF 2009 7711).
@@ -2024,19 +2024,19 @@ Annexe X
 [^135]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 [^136]: Introduit par l’annexe ch. 2 de l’AF du 21 juin 2019 portant approbation et mise en œuvre de la convention sur la protection du patrimoine culturel subaquatique, en vigueur depuis le 1er nov. 2020 (RO 2020 3793; FF 2019 461).
 [^137]: RS 0.444.2
-[^138]: FF 1995 IV 337
-[^139]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1996, en vigueur depuis le 1er nov. 1997 (RO 1997 2184; FF 1995 IV 233).
-[^140]: Introduit par le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
-[^141]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
-[^142]: RS 0.747.205
-[^143]: Nouvelle teneur selon le ch. II de la LF du 8 oct. 1971 modifiant la loi sur le registre des bateaux, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^144]: Nouvelle teneur selon le ch. II de la LF du 8 oct. 1971 modifiant la loi sur le registre des bateaux, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
-[^145]: Ancien al. 4. Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
-[^146]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^147]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^148]: Introduit par le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
+[^138]: Nouvelle teneur selon l’annexe de l’AF du 22 déc. 2023 portant approbation et mise en œuvre de la Conv. de Strasbourg de 2012 sur la limitation de la responsabilité en navigation intérieure, en vigueur depuis le 1er juil. 2026 (RO 2026 256; FF 2023 999).
+[^139]: RS 0.747.206
+[^140]: Nouvelle teneur selon l’annexe de l’AF du 22 déc. 2023 portant approbation et mise en œuvre de la Conv. de Strasbourg de 2012 sur la limitation de la responsabilité en navigation intérieure, en vigueur depuis le 1er juil. 2026 (RO 2026 256; FF 2023 999).
+[^141]: Nouvelle teneur selon l’annexe de l’AF du 22 déc. 2023 portant approbation et mise en œuvre de la Conv. de Strasbourg de 2012 sur la limitation de la responsabilité en navigation intérieure, en vigueur depuis le 1er juil. 2026 (RO 2026 256; FF 2023 999).
+[^142]: Introduit par le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
+[^143]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
+[^144]: RS 0.747.205
+[^145]: Nouvelle teneur selon le ch. II de la LF du 8 oct. 1971 modifiant la loi sur le registre des bateaux, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^146]: Nouvelle teneur selon le ch. II de la LF du 8 oct. 1971 modifiant la loi sur le registre des bateaux, en vigueur depuis le 1er fév. 1972 (RO 1972 349; FF 1970 II 1248).
+[^147]: Ancien al. 4. Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
+[^148]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^149]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^150]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^150]: Introduit par le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
 [^151]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^152]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^153]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
@@ -2053,45 +2053,47 @@ Annexe X
 [^164]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^165]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^166]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^167]: RS 311.0
+[^167]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^168]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^169]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^169]: RS 311.0
 [^170]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^171]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^172]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^173]: Introduit par l’art. 2 de l’AF du 1er oct. 2010, en vigueur depuis le 20 août 2013 (RO 2013 2507; FF 2009 8141).
-[^174]: RS 0.822.81; RO 2013 2511
-[^175]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^176]: Introduit par l’annexe ch. 2 de l’AF du 21 juin 2019 portant approbation et mise en œuvre de la convention sur la protection du patrimoine culturel subaquatique, en vigueur depuis le 1er nov. 2020 (RO 2020 3793; FF 2019 461).
+[^173]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^174]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^175]: Introduit par l’art. 2 de l’AF du 1er oct. 2010, en vigueur depuis le 20 août 2013 (RO 2013 2507; FF 2009 8141).
+[^176]: RS 0.822.81; RO 2013 2511
 [^177]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^178]: RS 311.0
+[^178]: Introduit par l’annexe ch. 2 de l’AF du 21 juin 2019 portant approbation et mise en œuvre de la convention sur la protection du patrimoine culturel subaquatique, en vigueur depuis le 1er nov. 2020 (RO 2020 3793; FF 2019 461).
 [^179]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^180]: RS 313.0
+[^180]: RS 311.0
 [^181]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^182]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^183]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
-[^184]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
+[^182]: RS 313.0
+[^183]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^184]: Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^185]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
-[^186]: Introduit par le ch. I de la LF du 20 mars 1987 (RO 1989 212; FF 1986 II 741). Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^187]: Abrogé par le ch. I de la LF du 20 mars 1987, avec effet au 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
-[^188]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993 (RO 1993 1703; FF 1992 II 1533).
-[^189]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
-[^190]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
-[^191]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
-[^192]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
-[^193]: RS 172.021
+[^186]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
+[^187]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
+[^188]: Introduit par le ch. I de la LF du 20 mars 1987 (RO 1989 212; FF 1986 II 741). Nouvelle teneur selon le ch. I 24 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^189]: Abrogé par le ch. I de la LF du 20 mars 1987, avec effet au 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
+[^190]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er juin 1993 (RO 1993 1703; FF 1992 II 1533).
+[^191]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
+[^192]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
+[^193]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
 [^194]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
-[^195]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1323; FF 1976 II 1153). Abrogé par l’annexe ch. 81 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^196]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
-[^197]: RS 210
-[^198]: [RS 7 503; RO 1952 1072 art. 1]
-[^199]: ACF du 20 nov. 1956
-[^200]: RS 0.747.322.2
-[^201]: RS 0.814.291, RS 0.814.291.1
-[^202]: RS 0.747.331.53
-[^203]: RS 0.747.354.11
-[^204]: RS 0.747.356.1
-[^205]: RS 0.747.356.11
-[^206]: RS 0.747.363.1
-[^207]: RS 0.747.363.2
-[^208]: RS 0.747.205
+[^195]: RS 172.021
+[^196]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989 (RO 1989 212; FF 1986 II 741).
+[^197]: Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1323; FF 1976 II 1153). Abrogé par l’annexe ch. 81 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^198]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1965, en vigueur depuis le 1er janv. 1967 (RO 1966 1503; FF 1965 II 303).
+[^199]: RS 210
+[^200]: [RS 7 503; RO 1952 1072 art. 1]
+[^201]: ACF du 20 nov. 1956
+[^202]: RS 0.747.322.2
+[^203]: RS 0.814.291, RS 0.814.291.1
+[^204]: RS 0.747.331.53
+[^205]: RS 0.747.354.11
+[^206]: RS 0.747.356.1
+[^207]: RS 0.747.356.11
+[^208]: RS 0.747.363.1
+[^209]: RS 0.747.363.2
+[^210]: RS 0.747.205

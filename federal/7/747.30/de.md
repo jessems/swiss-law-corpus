@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407"
 title: "Bundesgesetz vom 23. September 1953 über die Seeschifffahrt unter der Schweizer Flagge (Seeschifffahrtsgesetz)"
 short: "SSG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20230701-de-xml-3.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20260701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Seeschifffahrt unter der Schweizer Flagge
 
 (Seeschifffahrtsgesetz)
 
-vom 23. September 1953 (Stand am 1. Juli 2023)
+vom 23. September 1953 (Stand am 1. Juli 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -28,7 +28,7 @@ beschliesst:
 
 ## Erster Abschnitt: Allgemeine Grundsätze
 
-### Schweizerisches Recht und <br>Völkerrecht
+### Schweizerisches Recht und Völkerrecht
 
 ###### Art. 1
 
@@ -42,7 +42,7 @@ Die Seeschifffahrt unter der Schweizer Flagge[^4] untersteht dem schweizerischen
 
 <sup>2</sup> Einziger Registerhafen der schweizerischen Seeschiffe ist Basel.[^5]
 
-### Schweizer <br>Flagge zur See
+### Schweizer Flagge zur See
 
 ###### Art. 3
 
@@ -94,7 +94,7 @@ Der Bundesrat kann internationale Übereinkommen, die im Rahmen der Internationa
 
 <sup>3</sup> Ändern sich die Einheitsbeträge oder die Rechnungseinheiten für die Haftungsbeschränkung in internationalen Übereinkommen, oder treten wesentliche und dauernde Veränderungen der Bewertungs- oder Berechnungsgrundlagen ein, so kann der Bundesrat die Haftungseinheitsbeträge (Art. 49, 105, 118 und 126) herabsetzen oder erhöhen oder in anderen Rechnungseinheiten festsetzen und das Verfahren zur Umrechnung in die Landeswährung regeln.[^12]
 
-### Ausser-<br>ordentliche Massnahmen
+### Ausser-ordentliche Massnahmen
 
 ###### Art. 6
 
@@ -204,15 +204,15 @@ Der Bundesrat kann internationale Übereinkommen, die im Rahmen der Internationa
 
 <sup>2</sup> Jede Eintragung und Streichung ist durch das Schweizerische Seeschiffsregisteramt im Bundesblatt und im Schweizerischen Handelsamtsblatt zu veröffentlichen.[^24]
 
-### II. Öffentlichrechtliche <br>Körperschaften und Anstalten
+### II. Öffentlichrechtliche Körperschaften und Anstalten
 
 ###### Art. 18
 
 Im Register der schweizerischen Seeschiffe werden die im Eigentum des Bundes, der Kantone und der schweizerischen öffentlich-rechtlichen Körperschaften und Anstalten stehenden Seeschiffe eingetragen.
 
-### III. Privat-<br>rechtliche Unternehmen
+### III. Privat-rechtliche Unternehmen
 
-#### 1. Anspruch <br>auf Eintragung
+#### 1. Anspruch auf Eintragung
 
 ###### Art. 19[^25]
 
@@ -240,7 +240,7 @@ Solange internationales Recht es nicht anders vorsieht, bestimmt der Bundesrat, 
 
 <sup>3</sup> Ein Pfandrecht, eine Nutzniessung oder ein sonstiges Recht an einer Aktie oder an einem Stammanteil bedürfen zu ihrer Gültigkeit der Genehmigung durch die Gesellschaft und der Eintragung in das Aktienbuch oder Anteilbuch.
 
-#### 5. Beteiligte <br>Gesellschaften und Gläubiger
+#### 5. Beteiligte Gesellschaften und Gläubiger
 
 ###### Art. 23[^30]
 
@@ -286,7 +286,7 @@ Das SSA stellt eine Bescheinigung aus, wenn die Bedingungen nach den Artikeln 18
 
 #### 10. Schutz der Beteiligten
 
-##### a. bei gemeinschaftlichem <br>Eigentum
+##### a. bei gemeinschaftlichem Eigentum
 
 ###### Art. 28
 
@@ -312,7 +312,7 @@ Das SSA stellt eine Bescheinigung aus, wenn die Bedingungen nach den Artikeln 18
 
 #### 1. Bewilligung
 
-##### a. im all-<br>gemeinen<sup>[^34]</sup>
+##### a. im allgemeinen<sup>[^34]</sup>
 
 ###### Art. 30
 
@@ -340,7 +340,7 @@ Das SSA kann für ein in einem Schweizerischen Schiffsregister eingetragenes Bin
 
 <sup>3</sup> Sorgt der Schiffseigentümer nicht fristgemäss für die notwendigen Reparaturen und Einrichtungen, oder erweisen sich diese als ungenügend, so setzt das SSA die Zulassung zur Seeschifffahrt ausser Kraft und ordnet den Rückzug des Seebriefes an.
 
-### V. Name <br>des Schiffes
+### V. Name des Schiffes
 
 ###### Art. 32
 
@@ -366,7 +366,7 @@ Das SSA kann für ein in einem Schweizerischen Schiffsregister eingetragenes Bin
 
 ###### Art. 34[^40]
 
-### VII. Nicht <br>gewerbsmässige Schifffahrt
+### VII. Nicht gewerbsmässige Schifffahrt
 
 ###### Art. 35[^41]
 
@@ -408,7 +408,7 @@ Das SSA kann für ein in einem Schweizerischen Schiffsregister eingetragenes Bin
 
 <sup>2</sup> Die gesetzlichen Pfandrechte erlöschen mit der Tilgung der sichergestellten Forderung, mit der Zwangsverwertung des Seeschiffes, oder wenn die Voraussetzungen der Artikel 9 und 10 des Übereinkommens gegeben sind.
 
-### Einseitige <br>Ablösung der Pfandrechte
+### Einseitige Ablösung der Pfandrechte
 
 ###### Art. 39
 
@@ -448,7 +448,7 @@ Das SSA kann für ein in einem Schweizerischen Schiffsregister eingetragenes Bin
 
 <sup>3</sup> Jeder Seebrief, auch ein provisorischer, ist nach Ablauf seiner Gültigkeitsdauer, oder wenn vor diesem Zeitpunkt ein neuer Seebrief ausgestellt worden ist, durch den Reeder dem Schweizerischen Seeschifffahrtsamt zurückzugeben.
 
-### Verlängerung, Änderung, <br>Ersatz
+### Verlängerung, Änderung, Ersatz
 
 ###### Art. 43
 
@@ -470,7 +470,7 @@ Das SSA ist nur in den Fällen der Artikel 27, 31, 46 und 91 Absatz 1 berechtigt
 
 ## Erster Abschnitt: Der Reeder
 
-### Begriff <br>des Reeders
+### Begriff des Reeders
 
 ###### Art. 45
 
@@ -478,7 +478,7 @@ Das SSA ist nur in den Fällen der Artikel 27, 31, 46 und 91 Absatz 1 berechtigt
 
 <sup>2</sup> Der Reeder hat das Seeschiff auszurüsten, zu bemannen und zu verproviantieren. Er ernennt und entlässt den Kapitän. Unter Vorbehalt seiner gesetzlichen Befugnisse und Pflichten werden die Obliegenheiten des Kapitäns vom Reeder frei bestimmt.
 
-### Der <br>schweizerische Reeder
+### Der schweizerische Reeder
 
 ###### Art. 46
 
@@ -536,7 +536,7 @@ Eine Verordnung des Bundesrates bestimmt das Verfahren und die Fristen zur Durch
 
 <sup>4</sup> Wer die tatsächliche Befehlsgewalt an Bord eines Seeschiffes ausübt, hat von Gesetzes wegen die Pflichten und die zivil- und strafrechtliche Verantwortung des Kapitäns.
 
-### Nautische <br>Führung des <br>Seeschiffes
+### Nautische Führung des Seeschiffes
 
 ###### Art. 52
 
@@ -628,7 +628,7 @@ Eine Verordnung des Bundesrates bestimmt das Verfahren und die Fristen zur Durch
 
 <sup>3</sup> Das SSA kann, wenn es zur Wahrung schweizerischer Interessen notwendig ist, jederzeit und ohne Grundangabe die Entlassung eines Mitglieds der Schiffsbesatzung verfügen. Der Bund hat den Schaden zu ersetzen, der aus einer solchen Verfügung dem entlassenen Mitglied der Schiffsbesatzung und dem Reeder erwächst, es sei denn, dass den Reeder oder den Seemann ein Verschulden an der Entlassung trifft.
 
-### Staatsangehörigkeit und <br>berufliche Ausbildung
+### Staatsangehörigkeit und berufliche Ausbildung
 
 ###### Art. 61
 
@@ -646,7 +646,7 @@ Eine Verordnung des Bundesrates bestimmt das Verfahren und die Fristen zur Durch
 
 <sup>3</sup> Als Kapitän eines schweizerischen Seeschiffes kann nur bestellt werden, wer ein vom Schweizerischen Seeschifffahrtsamt ausgestelltes oder anerkanntes Kapitänspatent besitzt.
 
-### Arbeits- und <br>Sozialversicherungsrecht
+### Arbeits- und Sozialversicherungsrecht
 
 ###### Art. 63[^72]
 
@@ -674,7 +674,7 @@ Der Bundesrat erlässt unter Berücksichtigung der internationalen Übereinkomme
 
 <sup>4</sup> Wer sich an Bord befindet ohne einen Dienst zu versehen, ist, sofern er nicht auf der Passagierliste aufgenommen ist, vom Kapitän in der Musterrolle zu vermerken.
 
-### Anmusterung und <br>Abmusterung
+### Anmusterung und Abmusterung
 
 ###### Art. 65
 
@@ -724,7 +724,7 @@ Der Bundesrat erlässt unter Berücksichtigung der internationalen Übereinkomme
 
 <sup>3</sup> Die Wirkungen eines Heuervertrages beginnen spätestens mit der Einschiffung des Seemanns.
 
-### Inhalt des <br>Heuervertrages
+### Inhalt des Heuervertrages
 
 ###### Art. 70
 
@@ -753,7 +753,7 @@ Der Heuervertrag soll die Rechte und Pflichten beider Parteien klar und deutlich
 
 <sup>3</sup> Bei Seegefahr hat der Seemann jede Hilfe zu leisten, um die er zur Rettung von Personen, des Seeschiffs oder der Ladung angehalten wird.
 
-### Ausser-<br>gewöhnliche <br>Arbeiten
+### Ausser-gewöhnliche Arbeiten
 
 ###### Art. 72
 
@@ -773,7 +773,7 @@ Der Heuervertrag soll die Rechte und Pflichten beider Parteien klar und deutlich
 
 <sup>3</sup> Der Bundesrat bestimmt durch Verordnung, in welchen Fällen eine feste und einmalige Entschädigung für Überzeitarbeit in einem Heuervertrag vereinbart werden darf.[^82]
 
-### Fälligkeit und Ruhen des <br>Heueranspruchs
+### Fälligkeit und Ruhen des Heueranspruchs
 
 ###### Art. 74
 
@@ -793,7 +793,7 @@ Der Heuervertrag soll die Rechte und Pflichten beider Parteien klar und deutlich
 
 <sup>2</sup> Die Vergütungen für Hilfeleistung und Bergung fallen, nach Abzug der entstandenen Betriebsmehrkosten und Schäden, je zur Hälfte dem Reeder und der Schiffsbesatzung zu. Der auf die Schiffsbesatzung entfallende Anteil wird in der Regel im Verhältnis der Heueransprüche verteilt, wobei jedoch den besonderen Verdiensten der einzelnen Mitglieder der Schiffsbesatzung Rechnung zu tragen ist.
 
-### Auszahlungen <br>an die Seeleute
+### Auszahlungen an die Seeleute
 
 ###### Art. 76
 
@@ -909,7 +909,7 @@ Der Heuervertrag soll die Rechte und Pflichten beider Parteien klar und deutlich
 
 ## Erster Abschnitt: Allgemeine Bestimmungen
 
-### Anwendung <br>des OR und Verjährung
+### Anwendung des OR und Verjährung
 
 ###### Art. 87[^88]
 
@@ -917,7 +917,7 @@ Der Heuervertrag soll die Rechte und Pflichten beider Parteien klar und deutlich
 
 <sup>2</sup> Alle Ansprüche aus einer Schiffsmiete, einem Chartervertrag und einem Seefrachtvertrag verjähren mit Ablauf eines Jahres, und zwar im Falle der Schiffsmiete und des Chartervertrages seit der Beendigung des Vertrages und im Falle des Seefrachtvertrages vom Tage hinweg, an dem die Güter dem Empfänger ausgeliefert worden sind oder hätten ausgeliefert werden müssen.[^90]
 
-### Unmöglich-<br>werden der Leistung
+### Unmöglichwerden der Leistung
 
 #### a. Dauernde Unmöglichkeit
 
@@ -927,7 +927,7 @@ Der Heuervertrag soll die Rechte und Pflichten beider Parteien klar und deutlich
 
 <sup>2</sup> Tritt eine solche Unmöglichkeit während einer Reise ein, so fällt der Vertrag spätestens bei Ankunft im nächsten erreichbaren oder von der Behörde bezeichneten Hafen dahin. Die Güter sind daselbst zu löschen und für Rechnung der Berechtigten zu hinterlegen. Die vertragliche Gegenleistung ist beim Miet- und Chartervertrag bis zum Tage des Dahinfallens des Vertrages, bei Seefrachtverträgen bis zur vollständigen Löschung der Güter geschuldet, und die Fracht ist entsprechend der zurückgelegten Entfernung zu bezahlen.
 
-#### b. Vorüber-<br>gehende Unmöglichkeit
+#### b. Vorübergehende Unmöglichkeit
 
 ###### Art. 89
 
@@ -937,7 +937,7 @@ Der Heuervertrag soll die Rechte und Pflichten beider Parteien klar und deutlich
 
 ## Zweiter Abschnitt: Die Schiffsmiete
 
-### Begriff <br>und Form
+### Begriff und Form
 
 ###### Art. 90
 
@@ -945,7 +945,7 @@ Der Heuervertrag soll die Rechte und Pflichten beider Parteien klar und deutlich
 
 <sup>2</sup> Die Schiffsmiete bedarf zu ihrer Gültigkeit der schriftlichen Form.
 
-### Miete und <br>Untermiete
+### Miete und Untermiete
 
 ###### Art. 91
 
@@ -969,7 +969,7 @@ Der Heuervertrag soll die Rechte und Pflichten beider Parteien klar und deutlich
 
 <sup>5</sup> Die Miete eines Seeschiffes kann nach Artikel 261*b* des Obligationenrechts[^95] im Schiffsregister vorgemerkt werden.[^96]
 
-### Anmerkung <br>der Miete
+### Anmerkung der Miete
 
 ###### Art. 93
 
@@ -987,7 +987,7 @@ Solange eine Vermietung des Seeschiffes nicht ins Register der schweizerischen S
 
 <sup>3</sup> Verfrachter und Befrachter können vereinbaren, dass der Chartervertrag ins Register der schweizerischen Seeschiffe wie eine Miete vorgemerkt wird. Diese Vormerkung bewirkt, dass im Falle der Veräusserung des Seeschiffes jeder neue Eigentümer dem Befrachter die Benützung des Seeschiffes nach Massgabe des Chartervertrages gestatten muss.[^97]
 
-### Haftung des <br>Verfrachters
+### Haftung des Verfrachters
 
 ###### Art. 95
 
@@ -997,7 +997,7 @@ Solange eine Vermietung des Seeschiffes nicht ins Register der schweizerischen S
 
 <sup>3</sup> Hat sich der Verfrachter nach Massgabe des Chartervertrages zur Beförderung von Gütern über Meer verpflichtet, so finden in Bezug auf seine Rechte gegenüber dem Ablader und Empfänger und seine Haftung für die zur Beförderung übernommenen Güter die Bestimmungen über den Seefrachtvertrag Anwendung.[^99]
 
-### Verhältnis <br>zwischen Reeder, Kapitän und Befrachter
+### Verhältnis zwischen Reeder, Kapitän und Befrachter
 
 ###### Art. 96
 
@@ -1009,7 +1009,7 @@ Solange eine Vermietung des Seeschiffes nicht ins Register der schweizerischen S
 
 <sup>4</sup> Der Reeder haftet jedoch dem Befrachter gegenüber nicht für Handlungen des Kapitäns, die sich auf Weisungen des Befrachters stützen.
 
-### Verteilung <br>der Kosten
+### Verteilung der Kosten
 
 ###### Art. 97
 
@@ -1019,7 +1019,7 @@ Solange eine Vermietung des Seeschiffes nicht ins Register der schweizerischen S
 
 <sup>3</sup> Die Entschädigung für Überzeitarbeit der Schiffsbesatzung geht beim Chartervertrag zu Lasten des Befrachters.
 
-### Rücktritt <br>vom Vertrag
+### Rücktritt vom Vertrag
 
 ###### Art. 98
 
@@ -1027,7 +1027,7 @@ Solange eine Vermietung des Seeschiffes nicht ins Register der schweizerischen S
 
 <sup>2</sup> Ist in diesem Falle die vertragsgemässe Verwendung des Seeschiffes unmöglich geworden, so kann der Befrachter jederzeit vom Vertrage zurücktreten und die Vorauszahlung, soweit keine Gegenleistung erbracht worden ist, zurückverlangen.
 
-### Beendigung <br>des Vertrages
+### Beendigung des Vertrages
 
 ###### Art. 99
 
@@ -1039,7 +1039,7 @@ Solange eine Vermietung des Seeschiffes nicht ins Register der schweizerischen S
 
 <sup>4</sup> Steht das Seeschiff nicht zur vertragsmässig bestimmten Zeit und am vereinbarten Ort dem Befrachter zur Verfügung, so kann dieser ohne besondere Mahnung und Inverzugsetzung sofort mittels schriftlicher Anzeige vom Chartervertrag zurücktreten und Schadenersatz geltend machen, sofern der Verfrachter nicht beweist, dass er den Verzug nicht zu vertreten hat.
 
-### Pflichten des <br>Befrachters
+### Pflichten des Befrachters
 
 ###### Art. 100
 
@@ -1051,7 +1051,7 @@ Solange eine Vermietung des Seeschiffes nicht ins Register der schweizerischen S
 
 ## Vierter Abschnitt: Der Seefrachtvertrag
 
-### I. Der Seefrachtvertrag im <br>allgemeinen.
+### I. Der Seefrachtvertrag im allgemeinen.
 
 #### Begriff
 
@@ -1061,7 +1061,7 @@ Solange eine Vermietung des Seeschiffes nicht ins Register der schweizerischen S
 
 <sup>2</sup> Bei der Anwendung und Auslegung der Bestimmungen dieses Abschnittes ist das Internationale Übereinkommen vom 25. August 1924[^103] zur einheitlichen Feststellung einzelner Regeln über die Konnossemente samt seinen Protokollen[^104] zu berücksichtigen.[^105]
 
-#### Sorgfalts-<br>pflichten des Seefrachtführers
+#### Sorgfaltspflichten des Seefrachtführers
 
 ###### Art. 102[^106]
 
@@ -1101,7 +1101,7 @@ Der Seefrachtführer haftet nicht für Verlust, Untergang oder Beschädigung der
 
 Die Haftungsbefreiung tritt nicht ein, wenn nachgewiesen wird, dass der Schaden vom Seefrachtführer oder seinen Hilfspersonen verschuldet worden ist.
 
-#### Umfang und <br>Beschränkung der Haftung
+#### Umfang und Beschränkung der Haftung
 
 ###### Art. 105[^110]
 
@@ -1117,7 +1117,7 @@ Die Haftungsbefreiung tritt nicht ein, wenn nachgewiesen wird, dass der Schaden 
 
 <sup>6</sup> Der Seefrachtführer und seine Hilfspersonen (Art. 103 Abs. 3) haften gesamthaft höchstens für den Betrag, für den der Seefrachtführer allein haften würde.
 
-#### Verfall der <br>Haftungsbeschränkung
+#### Verfall der Haftungsbeschränkung
 
 ###### Art. 105a[^111]
 
@@ -1147,7 +1147,7 @@ Der Ablader hat vor Einladung der Güter dem Seefrachtführer schriftlich folgen
 
 <sup>2</sup> Sind solche Güter oder Sachen in Kenntnis ihrer gefährlichen Art oder Beschaffenheit mit Zustimmung des Seefrachtführers oder Kapitäns an Bord verladen worden, so können sie, ohne dass der Seefrachtführer ersatzpflichtig wird, in gleicher Weise ausgeladen, vernichtet oder unschädlich gemacht werden, wenn sie das Seeschiff, Personen an Bord oder die übrige Ladung gefährden.
 
-#### Laden und <br>Löschen der Güter
+#### Laden und Löschen der Güter
 
 ###### Art. 108
 
@@ -1175,7 +1175,7 @@ Der Ablader hat vor Einladung der Güter dem Seefrachtführer schriftlich folgen
 
 <sup>2</sup> Er haftet jedoch für die im Ladehafen entstandenen Liegegelder und sonstigen Ansprüche nur, wenn diese im Konnossement verzeichnet sind oder wenn ihm nachgewiesen werden kann, dass er anderweitig von diesen Forderungen Kenntnis erhalten hat.
 
-#### Feststellung <br>der Schäden
+#### Feststellung der Schäden
 
 ###### Art. 111[^115]
 
@@ -1193,7 +1193,7 @@ Der Ablader hat vor Einladung der Güter dem Seefrachtführer schriftlich folgen
 
 Das Konnossement ist eine Urkunde, in welcher der Seefrachtführer anerkennt, bestimmte Güter an Bord eines Seeschiffes empfangen zu haben, und sich gleichzeitig verpflichtet, diese Güter an den vereinbarten Bestimmungsort zu befördern und daselbst dem berechtigten Inhaber der Urkunde auszuliefern.
 
-#### Ausstellung und Arten des <br>Konnossementes
+#### Ausstellung und Arten des Konnossementes
 
 ###### Art. 113
 
@@ -1203,7 +1203,7 @@ Das Konnossement ist eine Urkunde, in welcher der Seefrachtführer anerkennt, be
 
 <sup>3</sup> Ein Konnossement kann ebenfalls für die Beförderung von Gütern durch mehrere, aufeinander folgende Seefrachtführer sowie für die Beförderung über Meer, verbunden mit einer Beförderung zu Land, auf Binnengewässern oder in der Luft, ausgestellt werden (Durchkonnossement).
 
-#### Form und <br>Inhalt des <br>Konnossements
+#### Form und Inhalt des Konnossements
 
 ###### Art. 114[^116]
 
@@ -1251,7 +1251,7 @@ Das Konnossement soll insbesondere folgende Angaben enthalten:
 
 <sup>4</sup> Der Seefrachtführer haftet für jeden Schaden, der dem berechtigten Konnossementsinhaber aus der Nichtbefolgung dieser Vorschriften entsteht.
 
-#### Nichtige <br>Klauseln
+#### Nichtige Klauseln
 
 ###### Art. 117[^120]
 
@@ -1351,15 +1351,15 @@ Das Konnossement soll insbesondere folgende Angaben enthalten:
 
 <sup>3</sup> Die Bestimmungen dieses Gesetzes finden jedoch keine Anwendung auf Schiffe, mit denen die Schifffahrt gestützt auf eine Bundeskonzession betrieben wird.
 
-## Begriff und Haftung des Binnenreeders
+## Haftung des Binnenreeders und der Berger oder Retter[^136]
 
 ###### Art. 126
 
-<sup>1</sup> Binnenreeder ist, wer ein Binnenschiff als Eigentümer, Nutzniesser oder Mieter in seinem Besitz hat und damit den Betrieb der Binnenschifffahrt ausübt.
+<sup>1</sup> Binnenreeder ist, wer Schiffseigentümer im Sinne von Artikel 1 Absatz 2 Buchstabe a des Strassburger Übereinkommens vom 27. September 2012[^137] über die Beschränkung der Haftung in der Binnenschifffahrt (CLNI 2012) ist.[^138]
 
-<sup>2</sup> Der Binnenreeder haftet nach Artikel 48 Absätze 1 und 2. Für die Beschränkung seiner Haftung sind die Bestimmungen des Strassburger Übereinkommens vom 4. November 1988[^136] über die Beschränkung der Haftung in der Binnenschifffahrt anwendbar.[^137]
+<sup>2</sup> Der Binnenreeder und die Berger oder Retter nach Artikel 1 Absatz 2 Buchstabe c CLNI 2012 haften nach Artikel 48 Absätze 1 und 2 des vorliegenden Gesetzes. Für die Beschränkung ihrer Haftung sind die Bestimmungen des CLNI 2012 anwendbar.[^139]
 
-<sup>3</sup> War ein Schubboot im Zeitpunkt der Verursachung des Schadens starr mit Schubleichtern zu einem Schubverband verbunden, so berechnet sich der Haftungsbetrag gesamthaft nach der Maschinenleistung des Schubbootes und der Tragfähigkeit der Schubleichter.[^138]
+<sup>3</sup> War ein Schubboot im Zeitpunkt der Verursachung des Schadens starr mit Schubleichtern zu einem Schubverband verbunden, so berechnet sich der Haftungsbetrag gesamthaft nach der Maschinenleistung des Schubbootes und der Tragfähigkeit der Schubleichter.[^140]
 
 ## Weitere Fälle
 
@@ -1367,21 +1367,21 @@ Das Konnossement soll insbesondere folgende Angaben enthalten:
 
 <sup>1</sup> Die Artikel 51–53 und 71 finden auf den Kapitän und die Besatzung eines Binnenschiffes Anwendung.
 
-<sup>2</sup> Für die Verträge über die Verwendung eines Binnenschiffes und die Konnossemente gelten die Bestimmungen des fünften Titels mit Ausnahme der Artikel 91 Absatz 1, 94 Absatz 3, 96 Absatz 1, 113 Absatz 1 und 118 Absätze 2, 3 und 4. Die Kantone sind befugt, für Häfen in ihrem Gebiet Vorschriften über die Lade- und Löschzeiten eines Binnenschiffes und die Liegegelder aufzustellen.[^139]
+<sup>2</sup> Für die Verträge über die Verwendung eines Binnenschiffes und die Konnossemente gelten die Bestimmungen des fünften Titels mit Ausnahme der Artikel 91 Absatz 1, 94 Absatz 3, 96 Absatz 1, 113 Absatz 1 und 118 Absätze 2, 3 und 4. Die Kantone sind befugt, für Häfen in ihrem Gebiet Vorschriften über die Lade- und Löschzeiten eines Binnenschiffes und die Liegegelder aufzustellen.[^141]
 
-<sup>3</sup> Für die Rechtsverhältnisse im Falle eines Schiffszusammenstosses sowie eines Zusammenstosses oder einer Berührung von Schiffen mit andern unbeweglichen oder beweglichen Sachen und deren Beschädigung finden die Bestimmungen des Übereinkommens vom 15. März 1960[^140] zur Vereinheitlichung einzelner Regeln über den Zusammenstoss von Binnenschiffen Anwendung.[^141]
+<sup>3</sup> Für die Rechtsverhältnisse im Falle eines Schiffszusammenstosses sowie eines Zusammenstosses oder einer Berührung von Schiffen mit andern unbeweglichen oder beweglichen Sachen und deren Beschädigung finden die Bestimmungen des Übereinkommens vom 15. März 1960[^142] zur Vereinheitlichung einzelner Regeln über den Zusammenstoss von Binnenschiffen Anwendung.[^143]
 
-<sup>4</sup> Für die Hilfeleistung und Bergung und für die Havarie-Grosse in der Binnenschifffahrt gelten die Bestimmungen der Artikel 121 Absatz 2, 122, 123 und 124, vorbehältlich gegenteiliger Abreden der Parteien für die Havarie-Grosse.[^142]
+<sup>4</sup> Für die Hilfeleistung und Bergung und für die Havarie-Grosse in der Binnenschifffahrt gelten die Bestimmungen der Artikel 121 Absatz 2, 122, 123 und 124, vorbehältlich gegenteiliger Abreden der Parteien für die Havarie-Grosse.[^144]
 
-<sup>5</sup> Im Übrigen finden die Artikel 7 und 14 Absatz 3 entsprechende Anwendung auf die Binnenschifffahrt.[^143]
+<sup>5</sup> Im Übrigen finden die Artikel 7 und 14 Absatz 3 entsprechende Anwendung auf die Binnenschifffahrt.[^145]
 
 # Achter Titel: Straf- und Disziplinarbestimmungen
 
 ## Erster Abschnitt: Strafbare Handlungen gegen die Sicherheit des Schiffes <br>und der Schifffahrt
 
-### Gefährdung <br>des Schiffes
+### Gefährdung des Schiffes
 
-###### Art. 128[^144]
+###### Art. 128[^146]
 
 <sup>1</sup>
 
@@ -1392,9 +1392,9 @@ Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer wissen
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
-### Gefährdung <br>der Schifffahrt
+### Gefährdung der Schifffahrt
 
-###### Art. 129[^145]
+###### Art. 129[^147]
 
 <sup>1</sup> Der Kapitän oder Seemann eines schweizerischen Seeschiffes, der die gesetzlichen Vorschriften oder die anerkannten Regeln über die nautische Führung des Schiffes oder die seepolizeilichen Vorschriften des In- und Auslandes vorsätzlich missachtet und dadurch wissentlich sein oder ein anderes Schiff oder an Bord dieser Schiffe befindliche Personen in Gefahr bringt, wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe bestraft.
 
@@ -1402,23 +1402,23 @@ Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer wissen
 
 ### Meeresverschmutzung
 
-###### Art. 129a[^146]
+###### Art. 129a[^148]
 
-<sup>1</sup> Wer Bestimmungen internationaler Übereinkommen, dieses Gesetzes oder seiner Ausführungsverordnungen verletzt, indem er von einem schweizerischen Seeschiff aus feste, flüssige, gasförmige oder radioaktive Stoffe jeder Art ins Meer einbringt, die geeignet sind, das Meer, den Meeresgrund oder Meeresuntergrund zu verunreinigen, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^147]
+<sup>1</sup> Wer Bestimmungen internationaler Übereinkommen, dieses Gesetzes oder seiner Ausführungsverordnungen verletzt, indem er von einem schweizerischen Seeschiff aus feste, flüssige, gasförmige oder radioaktive Stoffe jeder Art ins Meer einbringt, die geeignet sind, das Meer, den Meeresgrund oder Meeresuntergrund zu verunreinigen, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^149]
 
-<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe.[^148]
+<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe.[^150]
 
 <sup>3</sup> In leichten Fällen wird der Täter disziplinarisch bestraft.
 
 ### Zuwiderhandlung gegen die Regeln der Schifffahrt
 
-###### Art. 130[^149]
+###### Art. 130[^151]
 
 Der Kapitän oder Seemann eines schweizerischen Seeschiffes, der die gesetzlichen Vorschriften oder die anerkannten Regeln über die nautische Führung des Schiffes oder die seepolizeilichen Vorschriften des In- und Auslandes missachtet, wird, sofern die Tat nicht nach einer andern Bestimmung zu bestrafen ist, mit Busse bis zu 20 000 Franken bestraft.
 
 ### Ausfahrt mit einem seeuntüchtigen Schiff
 
-###### Art. 131[^150]
+###### Art. 131[^152]
 
 <sup>1</sup> Der Kapitän, der vorsätzlich mit einem seeuntüchtigen oder ungenügend bemannten, ausgerüsteten oder verproviantierten schweizerischen Seeschiff in See sticht und dadurch das Schiff oder Personen an Bord in Gefahr bringt, wird mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe bestraft.
 
@@ -1426,13 +1426,13 @@ Der Kapitän oder Seemann eines schweizerischen Seeschiffes, der die gesetzliche
 
 ### Übertretung der Vorschriften über die Seetüchtigkeit
 
-###### Art. 132[^151]
+###### Art. 132[^153]
 
 Der Kapitän, der mit einem seeuntüchtigen oder ungenügend bemannten, ausgerüsteten oder verproviantierten schweizerischen Seeschiff ausfährt, oder der Reeder, der ein solches Schiff aussendet, wird, sofern kein schwerer Tatbestand erfüllt ist, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 ### Unterlassen der Hilfeleistung
 
-###### Art. 133[^152]
+###### Art. 133[^154]
 
 <sup>1</sup> Der Kapitän eines schweizerischen Seeschiffes, der es unterlässt, einem andern Schiff in Seenot oder Personen in Lebensgefahr Beistand zu leisten, obschon er dazu ohne ernstliche Gefahr für sein Schiff, dessen Besatzung und Passagiere imstande ist, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -1440,9 +1440,9 @@ Der Kapitän, der mit einem seeuntüchtigen oder ungenügend bemannten, ausgerü
 
 ## Zweiter Abschnitt: Strafbare Handlungen gegen die Ordnung und Disziplin <br>an Bord
 
-### Verlassen <br>des Schiffes <br>in Seenot
+### Verlassen des Schiffes in Seenot
 
-###### Art. 134[^153]
+###### Art. 134[^155]
 
 <sup>1</sup> Der Kapitän, der ein schweizerisches Seeschiff in Gefahr nicht als Letzter verlässt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -1452,11 +1452,11 @@ Der Kapitän, der mit einem seeuntüchtigen oder ungenügend bemannten, ausgerü
 
 ###### Art. 135
 
-<sup>1</sup> Der Kapitän eines schweizerischen Seeschiffes, der vorsätzlich die ihm obliegende Führung des Schiffes nicht ausübt oder vernachlässigt, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft.[^154]
+<sup>1</sup> Der Kapitän eines schweizerischen Seeschiffes, der vorsätzlich die ihm obliegende Führung des Schiffes nicht ausübt oder vernachlässigt, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft.[^156]
 
 <sup>2</sup> Handelt der Täter fahrlässig, so wird er mit Busse bestraft.
 
-### Missbrauch <br>und Anmassung der Befehls- <br>und Disziplinargewalt
+### Missbrauch und Anmassung der Befehls- und Disziplinargewalt
 
 ###### Art. 136
 
@@ -1466,31 +1466,31 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft:
 
 - a. der Kapitän oder Schiffsoffizier eines schweizerischen Seeschiffes, der die ihm zustehende Befehlsgewalt über einen Untergebenen zu Befehlen missbraucht, die in keiner Beziehung zum Dienst an Bord stehen;
 - b. der Kapitän, der die ihm zustehende Disziplinargewalt überschreitet oder missbraucht;
-- c. wer, ohne Befehls- oder Strafgewalt zu besitzen, sich an Bord eines schweizerischen Seeschiffes eine solche Gewalt anmasst.[^155]
+- c. wer, ohne Befehls- oder Strafgewalt zu besitzen, sich an Bord eines schweizerischen Seeschiffes eine solche Gewalt anmasst.[^157]
 
 <sup>2</sup> In leichten Fällen wird der Täter mit Busse bestraft.
 
 ### Desertion
 
-###### Art. 137[^156]
+###### Art. 137[^158]
 
-<sup>1</sup> Der Kapitän oder Seemann eines schweizerischen Seeschiffes, der sich in Verletzung des Heuervertrages nicht an Bord des Schiffes begibt oder nach erfolgter Anmusterung das Schiff verlässt, wird, sofern dadurch die Abfahrt des Schiffes erheblich verzögert oder erhebliche Kosten zur Abwendung der Verzögerung verursacht werden, mit Geldstrafe bestraft.[^157]
+<sup>1</sup> Der Kapitän oder Seemann eines schweizerischen Seeschiffes, der sich in Verletzung des Heuervertrages nicht an Bord des Schiffes begibt oder nach erfolgter Anmusterung das Schiff verlässt, wird, sofern dadurch die Abfahrt des Schiffes erheblich verzögert oder erhebliche Kosten zur Abwendung der Verzögerung verursacht werden, mit Geldstrafe bestraft.[^159]
 
-<sup>2</sup> Handeln mehrere gemeinsam, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.[^158]
+<sup>2</sup> Handeln mehrere gemeinsam, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.[^160]
 
 <sup>3</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-### Verlassen <br>des Postens
+### Verlassen des Postens
 
 ###### Art. 138
 
-<sup>1</sup> Der Seemann eines schweizerischen Seeschiffes, der während eines für die Sicherheit des Schiffes oder der Schifffahrt wesentlichen Dienstes seinen Posten verlässt oder während dieses Dienstes einschläft, wird mit Geldstrafe bestraft.[^159]
+<sup>1</sup> Der Seemann eines schweizerischen Seeschiffes, der während eines für die Sicherheit des Schiffes oder der Schifffahrt wesentlichen Dienstes seinen Posten verlässt oder während dieses Dienstes einschläft, wird mit Geldstrafe bestraft.[^161]
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 ### Trunkenheit oder Betäubung
 
-###### Art. 139[^160]
+###### Art. 139[^162]
 
 <sup>1</sup> Der Kapitän eines schweizerischen Seeschiffes, der sich infolge Trunkenheit oder Betäubung in einem Zustand befindet, der seine Fähigkeit zur Führung des Schiffes ausschliesst oder wesentlich beeinträchtigt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -1500,15 +1500,15 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft:
 
 ###### Art. 140
 
-<sup>1</sup> Der Seemann eines schweizerischen Seeschiffes, der dem Befehl eines Vorgesetzten betreffend die nautische oder technische Führung des Schiffes oder auf Verbüssung einer Disziplinarstrafe nicht gehorcht, wird mit Geldstrafe bis zu 90 Tagessätzen bestraft.[^161]
+<sup>1</sup> Der Seemann eines schweizerischen Seeschiffes, der dem Befehl eines Vorgesetzten betreffend die nautische oder technische Führung des Schiffes oder auf Verbüssung einer Disziplinarstrafe nicht gehorcht, wird mit Geldstrafe bis zu 90 Tagessätzen bestraft.[^163]
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-<sup>3</sup> Lautet der Befehl auf Rettung des eigenen oder eines fremden Schiffes oder von Personen in Seenot, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.[^162]
+<sup>3</sup> Lautet der Befehl auf Rettung des eigenen oder eines fremden Schiffes oder von Personen in Seenot, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.[^164]
 
-<sup>4</sup> Eine von einem Seemann gegenüber einem Vorgesetzten begangene einfache Körperverletzung oder Tätlichkeit wird von Amtes wegen verfolgt.[^163]
+<sup>4</sup> Eine von einem Seemann gegenüber einem Vorgesetzten begangene einfache Körperverletzung oder Tätlichkeit wird von Amtes wegen verfolgt.[^165]
 
-### Unerlaubtes <br>Anbordbringen von Personen und Sachen
+### Unerlaubtes Anbordbringen von Personen und Sachen
 
 ###### Art. 141
 
@@ -1517,25 +1517,25 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft:
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer ohne Erlaubnis des Reeders oder des Kapitäns:
 
 - a. Sachen, insbesondere gefährliche oder verbotene Sachen, an Bord eines schweizerischen Seeschiffes bringt, an Bord besitzt oder versteckt hält;
-- b. Personen an Bord eines schweizerischen Seeschiffes bringt oder daselbst versteckt hält.[^164]
+- b. Personen an Bord eines schweizerischen Seeschiffes bringt oder daselbst versteckt hält.[^166]
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-### Benachteiligung durch Widerhandlungen<sup>[^165]</sup>
+### Benachteiligung durch Widerhandlungen<sup>[^167]</sup>
 
 ###### Art. 142
 
-<sup>1</sup> Wer ohne Wissen des Reeders oder des Kapitäns eines schweizerischen Seeschiffes schmuggelt oder andere unerlaubte Handlungen begeht und dadurch den Reeder oder Kapitän in Gefahr bringt, bestraft zu werden oder durch Beschlagnahme von Schiff oder Ladung, Verzögerung der Reise u. dgl. zu Verlust zu kommen, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft.[^166]
+<sup>1</sup> Wer ohne Wissen des Reeders oder des Kapitäns eines schweizerischen Seeschiffes schmuggelt oder andere unerlaubte Handlungen begeht und dadurch den Reeder oder Kapitän in Gefahr bringt, bestraft zu werden oder durch Beschlagnahme von Schiff oder Ladung, Verzögerung der Reise u. dgl. zu Verlust zu kommen, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft.[^168]
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-<sup>3</sup> Der Kapitän eines schweizerischen Seeschiffes, der eine solche Handlung ohne Wissen des Reeders begeht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^167]
+<sup>3</sup> Der Kapitän eines schweizerischen Seeschiffes, der eine solche Handlung ohne Wissen des Reeders begeht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^169]
 
 ## Dritter Abschnitt: Strafbare Handlungen gegen die Ordnung <br>der schweizerischen Seeschifffahrt
 
 ### Flaggenmissbrauch
 
-###### Art. 143[^168]
+###### Art. 143[^170]
 
 <sup>1</sup>
 
@@ -1550,7 +1550,7 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft:
 
 ### Erschleichen der Registereintragung
 
-###### Art. 144[^169]
+###### Art. 144[^171]
 
 <sup>1</sup> Wer im Verfahren über die Eintragung eines Seeschiffes in das Register der schweizerischen Seeschiffe oder im Verfahren über die Wiederherstellung fehlender gesetzlicher Voraussetzungen für die Eintragung unwahre Angaben macht oder wesentliche Tatsachen verschweigt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe.
 
@@ -1565,29 +1565,29 @@ Mit Busse bis zu 50 000 Franken wird bestraft:
 
 ### Verstrickungsbruch, Missachtung behördlicher Anordnungen
 
-###### Art. 145[^170]
+###### Art. 145[^172]
 
-<sup>1</sup> Wer ein im Register der schweizerischen Seeschiffe eingetragenes Schiff der von der zuständigen schweizerischen Behörde verfügten Beschlagnahme, Verarrestierung, Pfändung, Versteigerung, Requisition oder Enteignung entzieht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Artikel 71 des Strafgesetzbuchs[^171] ist sinngemäss anwendbar. Das Gericht kann die vom Verurteilten bezahlte Geldstrafe und den ersatzweise bezahlten Betrag den Geschädigten auf deren Verlangen und gegen Abtretung des entsprechenden Teils der Forderung an den Staat zuerkennen.
+<sup>1</sup> Wer ein im Register der schweizerischen Seeschiffe eingetragenes Schiff der von der zuständigen schweizerischen Behörde verfügten Beschlagnahme, Verarrestierung, Pfändung, Versteigerung, Requisition oder Enteignung entzieht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Artikel 71 des Strafgesetzbuchs[^173] ist sinngemäss anwendbar. Das Gericht kann die vom Verurteilten bezahlte Geldstrafe und den ersatzweise bezahlten Betrag den Geschädigten auf deren Verlangen und gegen Abtretung des entsprechenden Teils der Forderung an den Staat zuerkennen.
 
 <sup>2</sup> Der Schiffseigentümer, Reeder oder Kapitän eines schweizerischen Seeschiffes, der einer vom Bundesrat gestützt auf Artikel 6 erlassenen Anordnung keine Folge leistet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 <sup>3</sup> Der Reeder, Seefrachtführer oder Kapitän, der vom Bundesrat verbotene Güter mit einem schweizerischen Seeschiff befördert, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Befördert er verbotswidrig Kriegsmaterial, so wird er mit Freiheitsstrafe von einem Jahr bis zu fünf Jahren bestraft.
 
-### Unerlaubte <br>Veräusserung
+### Unerlaubte Veräusserung
 
-###### Art. 146[^172]
+###### Art. 146[^174]
 
 Der Schiffseigentümer, der ein schweizerisches Seeschiff, für das die Bewilligung zur Streichung im Register der schweizerischen Seeschiffe nicht erteilt worden ist, an einen Ausländer veräussert, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 ### Nichtaushändigung des Seebriefes
 
-###### Art. 147[^173]
+###### Art. 147[^175]
 
 Wer zur Rückgabe des Seebriefes oder eines sonstigen Zeugnisses über ein schweizerisches Seeschiff verpflichtet ist und dieser Pflicht zuwiderhandelt, wird mit Busse bis zu 100 000 Franken bestraft.
 
 ### Unterlassen der Führung der Schiffsbücher
 
-###### Art. 148[^174]
+###### Art. 148[^176]
 
 Der Kapitän eines schweizerischen Seeschiffes, der seiner durch Gesetz oder internationale Übereinkommen vorgeschriebenen Pflicht:
 
@@ -1602,7 +1602,7 @@ zuwiderhandelt, wird mit Busse bestraft.
 
 Der Kapitän, der Eigentümer oder der Reeder eines schweizerischen Seeschiffes, der die ihm gegenüber dem Schweizerischen Seeschifffahrtsamt und dem Schweizerischen Seeschiffsregisteramt oder den schweizerischen Konsulaten gesetzlich obliegenden Melde- und Auskunftspflichten verletzt, wird mit Busse bestraft.
 
-### Verstoss gegen Staatsangehörigkeits- und <br>Arbeitsschutzbestimmungen
+### Verstoss gegen Staatsangehörigkeits- und Arbeitsschutzbestimmungen
 
 ###### Art. 150
 
@@ -1612,21 +1612,21 @@ der Kapitän, der den Vorschriften über den Vollzug von Disziplinarstrafen zuwi
 
 wird mit Busse bestraft.
 
-### Zuwiderhandlung gegen Bestimmungen des internationalen Seearbeitsübereinkommens[^175]
+### Zuwiderhandlung gegen Bestimmungen des internationalen Seearbeitsübereinkommens[^177]
 
-###### Art. 150a[^176]
+###### Art. 150a[^178]
 
-Der Kapitän oder der Reeder eines schweizerischen Seeschiffes, der gegen die Bestimmungen des Seearbeitsübereinkommens vom 23. Februar 2006[^177] zuwiderhandelt, wird mit Busse bestraft.
+Der Kapitän oder der Reeder eines schweizerischen Seeschiffes, der gegen die Bestimmungen des Seearbeitsübereinkommens vom 23. Februar 2006[^179] zuwiderhandelt, wird mit Busse bestraft.
 
 ### Zuwiderhandlung gegen die Sicherheitsbestimmungen für Personentransporte
 
-###### Art. 151[^178]
+###### Art. 151[^180]
 
 Der Kapitän oder Reeder eines schweizerischen Seeschiffes, der den Bestimmungen dieses Gesetzes oder der dazugehörigen Ausführungsbestimmungen über die Sicherheit der Personentransporte über Meer, über die Ausrüstung der hiezu bestimmten Schiffe oder über die Unterkunft oder Verpflegung von Passagieren zuwiderhandelt, wird mit Busse bis zu 100 000 Franken bestraft, sofern kein schwererer Tatbestand erfüllt ist.
 
 ### Zerstörung und schwere Beschädigung von Unterwasser-Kulturerbe
 
-###### Art. 151a[^179]
+###### Art. 151a[^181]
 
 Wer von einem schweizerischen Seeschiff aus ohne Berechtigung Unterwasser-Kulturerbe zerstört oder schwer beschädigt, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft.
 
@@ -1634,23 +1634,23 @@ Wer von einem schweizerischen Seeschiff aus ohne Berechtigung Unterwasser-Kultur
 
 ### Massnahmen
 
-###### Art. 152[^180]
+###### Art. 152[^182]
 
 <sup>1</sup> Wird ein Täter wegen Gefährdung des Schiffes oder der Schifffahrt, wegen Ausfahrt mit einem seeuntüchtigen Schiff, Unterlassens der Hilfeleistung, Verlassens des Schiffes in Seenot, Nichtausübens des Kommandos oder Verlassens des Postens verurteilt und besteht die Gefahr, dass er weitere solche Taten begeht, so kann das Gericht den Rückzug des beruflichen Fähigkeitsausweises oder -zeugnisses verfügen sowie den Dienst an Bord schweizerischer Seeschiffe verbieten.
 
 <sup>2</sup> Wird der Täter wegen Flaggenmissbrauchs, Erschleichens der Registereintragung oder Missachtung einer auf Artikel 6 gestützten Anordnung des Bundesrates verurteilt und besteht die Gefahr, dass er weitere solche Taten begeht, so kann das Gericht den Rückzug des Seebriefes anordnen.
 
-<sup>3</sup> Die Massnahmen können auch getroffen werden, wenn der Täter nach Artikel 19 Absätze 1 und 2 des Strafgesetzbuchs[^181] schuldunfähig oder vermindert schuldfähig ist.
+<sup>3</sup> Die Massnahmen können auch getroffen werden, wenn der Täter nach Artikel 19 Absätze 1 und 2 des Strafgesetzbuchs[^183] schuldunfähig oder vermindert schuldfähig ist.
 
 ### Widerhandlungen in Geschäftsbetrieben
 
-###### Art. 153[^182]
+###### Art. 153[^184]
 
-Auf Widerhandlungen in Geschäftsbetrieben ist Artikel 6 des Bundesgesetzes vom 22. März 1974[^183] über das Verwaltungsstrafrecht anwendbar.
+Auf Widerhandlungen in Geschäftsbetrieben ist Artikel 6 des Bundesgesetzes vom 22. März 1974[^185] über das Verwaltungsstrafrecht anwendbar.
 
 ### Auslieferung
 
-###### Art. 154[^184]
+###### Art. 154[^186]
 
 Die strafbaren Handlungen, die nach den Bestimmungen dieses Gesetzes mit Freiheitsstrafe von einem Jahr oder einer höheren Strafe bedroht sind, sind Auslieferungsdelikte im Sinne der schweizerischen Auslieferungsgesetzgebung.
 
@@ -1691,9 +1691,9 @@ Als Disziplinarstrafen sind ausschliesslich zulässig:
   für Seeleute:
   - – der Verweis,
   - – das Ausgangsverbot während ein bis fünf Tagen,
-  - – die Ordnungsbusse von 10 bis 250 Franken,[^185]
+  - – die Ordnungsbusse von 10 bis 250 Franken,[^187]
   - – der Arrest von ein bis drei Tagen;
-- b.[^186]
+- b.[^188]
   für Passagiere oder sonstige Personen an Bord:
   - – der Verweis,
   - – die Ordnungsbusse von 50 bis 500 Franken.
@@ -1706,11 +1706,11 @@ Als Disziplinarstrafen sind ausschliesslich zulässig:
 
 <sup>1</sup> Die Disziplinarstrafgewalt steht dem Kapitän oder seinem Stellvertreter zu; diese können alle im Gesetz vorgesehenen Disziplinarstrafen verhängen.
 
-<sup>2</sup> Wird in einem Strafverfahren bei einem Vergehen, bei dem in leichten Fällen disziplinarische Bestrafung erfolgt, ein solcher Fall angenommen oder wird die Tat sonst als blosser Disziplinarfehler betrachtet, so kann das erkennende Gericht unter Freisprechung des Angeklagten selber alle Disziplinarstrafen aussprechen. Stellt die Untersuchungsbehörde aus denselben Gründen ein Strafverfahren ein, so überweist sie die Akten an den Präsidenten des Gerichts, das für eine strafrechtliche Beurteilung zuständig wäre. Dieser kann alle beantragten Disziplinarstrafen aussprechen.[^187]
+<sup>2</sup> Wird in einem Strafverfahren bei einem Vergehen, bei dem in leichten Fällen disziplinarische Bestrafung erfolgt, ein solcher Fall angenommen oder wird die Tat sonst als blosser Disziplinarfehler betrachtet, so kann das erkennende Gericht unter Freisprechung des Angeklagten selber alle Disziplinarstrafen aussprechen. Stellt die Untersuchungsbehörde aus denselben Gründen ein Strafverfahren ein, so überweist sie die Akten an den Präsidenten des Gerichts, das für eine strafrechtliche Beurteilung zuständig wäre. Dieser kann alle beantragten Disziplinarstrafen aussprechen.[^189]
 
-<sup>3</sup> Leistet der Fehlbare nicht mehr Dienst an Bord eines schweizerischen Seeschiffes, so kann anstelle einer Arreststrafe eine Busse bis zu 3000 Franken ausgesprochen werden.[^188]
+<sup>3</sup> Leistet der Fehlbare nicht mehr Dienst an Bord eines schweizerischen Seeschiffes, so kann anstelle einer Arreststrafe eine Busse bis zu 3000 Franken ausgesprochen werden.[^190]
 
-### Verbüssung <br>der Strafe
+### Verbüssung der Strafe
 
 ###### Art. 158
 
@@ -1720,9 +1720,9 @@ Als Disziplinarstrafen sind ausschliesslich zulässig:
 
 <sup>3</sup> Der Arrest wird von Offizieren in ihrer Kabine, von den übrigen Seeleuten in einem besonderen Raum an Bord des Schiffes erstanden. Die Arreststrafen sind, soweit es der Dienst an Bord zulässt, sofort zu vollziehen. Der Arrestant leistet keinen Dienst. Der als Arrestlokal verwendete Raum muss trocken sein, genügend Luft und Licht haben und den an eine Kabine gestellten gesundheitspolizeilichen Anforderungen entsprechen.
 
-<sup>4</sup> …[^189]
+<sup>4</sup> …[^191]
 
-<sup>5</sup> Die Ordnungsbussen sind dem Schweizerischen Seeschifffahrtsamt abzuliefern und von diesem zur Fürsorge für Seeleute und ihre Familienangehörigen zu verwenden. Das SSA kann mit diesen Mitteln auch Massnahmen, insbesondere zur Förderung der Seeschifffahrt unter der Schweizer Flagge, unterstützen oder Prämien für besondere Leistungen von Seeleuten ausrichten. Das Eidgenössische Departement für auswärtige Angelegenheiten erlässt ein Reglement über die Verwendung dieser Mittel.[^190]
+<sup>5</sup> Die Ordnungsbussen sind dem Schweizerischen Seeschifffahrtsamt abzuliefern und von diesem zur Fürsorge für Seeleute und ihre Familienangehörigen zu verwenden. Das SSA kann mit diesen Mitteln auch Massnahmen, insbesondere zur Förderung der Seeschifffahrt unter der Schweizer Flagge, unterstützen oder Prämien für besondere Leistungen von Seeleuten ausrichten. Das Eidgenössische Departement für auswärtige Angelegenheiten erlässt ein Reglement über die Verwendung dieser Mittel.[^192]
 
 ### Verjährung
 
@@ -1730,7 +1730,7 @@ Als Disziplinarstrafen sind ausschliesslich zulässig:
 
 <sup>1</sup> Die Verfolgung eines Disziplinarfehlers sowie der Vollzug einer ausgesprochenen Disziplinarstrafe verjähren in drei Monaten.
 
-<sup>2</sup> Eine Unterbrechung der Verjährung findet nicht statt. Findet jedoch wegen der Tat ein Strafverfahren statt, so beginnt die Verjährung erst bei Ankunft im nächsten Hafen und ruht während der Dauer des Verfahrens.[^191]
+<sup>2</sup> Eine Unterbrechung der Verjährung findet nicht statt. Findet jedoch wegen der Tat ein Strafverfahren statt, so beginnt die Verjährung erst bei Ankunft im nächsten Hafen und ruht während der Dauer des Verfahrens.[^193]
 
 ### Verfahren
 
@@ -1742,26 +1742,26 @@ Als Disziplinarstrafen sind ausschliesslich zulässig:
 
 ### Rechtskraft und Beschwerde
 
-###### Art. 161[^192]
+###### Art. 161[^194]
 
 <sup>1</sup>
 
 Die vom Kapitän verfügte Disziplinarstrafe wird mit der Eröffnung vollstreckbar. Der Betroffene kann innert zehn Tagen seit Ankunft im nächsten Hafen schriftlich Beschwerde führen:
 
 - a. gegen eine verfügte Arreststrafe beim Präsidenten des in Artikel 157 Absatz 2 zweiter Satz genannten Gerichts;
-- b. gegen andere Disziplinarstrafen beim schweizerischen Seeschifffahrtsamt.[^193]
+- b. gegen andere Disziplinarstrafen beim schweizerischen Seeschifffahrtsamt.[^195]
 
-<sup>2</sup> Die Beschwerde hat keine aufschiebende Wirkung.[^194]
+<sup>2</sup> Die Beschwerde hat keine aufschiebende Wirkung.[^196]
 
-<sup>3</sup> Für das Beschwerdeverfahren gilt sinngemäss das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^195].[^196]
+<sup>3</sup> Für das Beschwerdeverfahren gilt sinngemäss das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^197].[^198]
 
-<sup>4</sup> …[^197]
+<sup>4</sup> …[^199]
 
 # Schluss- und Übergangsbestimmungen
 
-## Zwingende <br>Bestimmungen
+## Zwingende Bestimmungen
 
-###### Art. 162[^198]
+###### Art. 162[^200]
 
 <sup>1</sup> Durch Vertragsabrede dürfen nicht geändert werden die Vorschriften der Artikel 68 Absatz 1, 76, 91 Absatz 1, 96 Absatz 1 und 118 Absatz 2.
 
@@ -1775,7 +1775,7 @@ Die vom Kapitän verfügte Disziplinarstrafe wird mit der Eröffnung vollstreckb
 
 ###### Art. 163
 
-Die Vorschriften des Schlusstitels zum Zivilgesetzbuch[^199] finden Anwendung auf dieses Gesetz.
+Die Vorschriften des Schlusstitels zum Zivilgesetzbuch[^201] finden Anwendung auf dieses Gesetz.
 
 ## Anpassung des frühern Rechts
 
@@ -1783,7 +1783,7 @@ Die Vorschriften des Schlusstitels zum Zivilgesetzbuch[^199] finden Anwendung au
 
 ###### Art. 164
 
-<sup>1</sup> Ein auf Grund des Bundesratsbeschlusses vom 9. April 1941[^200] über die Seeschifffahrt unter der Schweizer Flagge verliehenes Recht zur Führung der Schweizer Flagge erlischt nach Ablauf von zwei Jahren seit dem Inkrafttreten dieses Gesetzes.
+<sup>1</sup> Ein auf Grund des Bundesratsbeschlusses vom 9. April 1941[^202] über die Seeschifffahrt unter der Schweizer Flagge verliehenes Recht zur Führung der Schweizer Flagge erlischt nach Ablauf von zwei Jahren seit dem Inkrafttreten dieses Gesetzes.
 
 <sup>2</sup> Das SSA hat von Amtes wegen mindestens ein Jahr vor Ablauf der in Absatz 1 genannten Frist den Eigentümern und Reedern schweizerischer Seeschiffe die zusätzlichen Bedingungen bekannt zu geben, die erfüllt werden müssen, damit die Eintragung im Register der schweizerischen Seeschiffe nach Ablauf der erwähnten Frist bestehen bleibt.
 
@@ -1803,13 +1803,13 @@ Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Heuerverträge s
 
 <sup>2</sup> Die übrigen im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits bestehenden Verträge über die Verwendung eines Seeschiffes sind innerhalb einer Frist von sechs Monaten den neuen Vorschriften anzupassen. Nach Ablauf dieser Frist gilt das neue Recht auch für früher abgeschlossene Verträge über die Verwendung eines Seeschiffes.
 
-## Inkrafttreten <br>dieses Gesetzes
+## Inkrafttreten dieses Gesetzes
 
 ###### Art. 167
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Januar 1957[^201]
+Datum des Inkrafttretens: 1. Januar 1957[^203]
 
 Anhang I
 
@@ -1839,43 +1839,43 @@ Anhang II
 
 (Art. 38 des BG vom 23. Sept. 1953)
 
-# Internationales Übereinkommen vom 10. April 1926[^202] <br>über Privilegien und Hypotheken
+# Internationales Übereinkommen vom 10. April 1926[^204] <br>über Privilegien und Hypotheken
 
 Anhang III
 
 (Art. 48 Abs. 3 des BG vom 23. Sept. 1953)
 
-# Internationales Übereinkommen vom 29. November 1969[^203] <br>über die zivilrechtliche Haftung für Ölverschmutzungsschäden <br>und die dazugehörigen Protokolle vom 19. November 1976 <br>und 25. Mai 1984
+# Internationales Übereinkommen vom 29. November 1969[^205] <br>über die zivilrechtliche Haftung für Ölverschmutzungsschäden <br>und die dazugehörigen Protokolle vom 19. November 1976 <br>und 25. Mai 1984
 
 Anhang IV
 
 (Art. 49 Abs. 1 des BG vom 23. Sept. 1953)
 
-# Übereinkommen vom 19. November 1976[^204] <br>über die Beschränkung der Haftung für Seeforderungen
+# Übereinkommen vom 19. November 1976[^206] <br>über die Beschränkung der Haftung für Seeforderungen
 
 Anhang V
 
 (Art. 101 Abs. 2 des BG vom 23. Sept. 1953)
 
-# Internationales Übereinkommen vom 25. August 1924[^205] <br>zur einheitlichen Feststellung einzelner Regeln <br>über die Konnossemente
+# Internationales Übereinkommen vom 25. August 1924[^207] <br>zur einheitlichen Feststellung einzelner Regeln <br>über die Konnossemente
 
 Anhang VI
 
 (Art. 118 Abs. 1 des BG vom 23. Sept. 1953)
 
-# Athener Übereinkommen von 1974 über die Beförderung <br>von Reisenden und ihrem Gepäck auf See <br>vom 13. Dezember 1974[^206] <br>mit dem dazugehörigen Protokoll von 1976[^207]
+# Athener Übereinkommen von 1974 über die Beförderung <br>von Reisenden und ihrem Gepäck auf See <br>vom 13. Dezember 1974[^208] <br>mit dem dazugehörigen Protokoll von 1976[^209]
 
 Anhang VII
 
 (Art. 121 Abs. 1 des BG vom 23. Sept. 1953)
 
-# Internationales Übereinkommen vom 23. September 1910[^208] <br>über den Zusammenstoss von Schiffen
+# Internationales Übereinkommen vom 23. September 1910[^210] <br>über den Zusammenstoss von Schiffen
 
 Anhang VIII
 
 (Art. 121 Abs. 2 des BG vom 23. Sept. 1953)
 
-# Internationales Übereinkommen vom 23. September 1910[^209] <br>über die Hilfeleistung und die Bergung in Seenot
+# Internationales Übereinkommen vom 23. September 1910[^211] <br>über die Hilfeleistung und die Bergung in Seenot
 
 Anhang IX
 
@@ -1887,7 +1887,7 @@ Anhang X
 
 (Art. 127 Abs. 3 des BG vom 23. Sept. 1953)
 
-# Übereinkommen vom 15. März 1960[^210] zur Vereinheitlichung <br>einzelner Regeln über den Zusammenstoss von Binnenschiffen
+# Übereinkommen vom 15. März 1960[^212] zur Vereinheitlichung <br>einzelner Regeln über den Zusammenstoss von Binnenschiffen
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang 3 Ziff. II 4 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
@@ -2024,19 +2024,19 @@ Anhang X
 [^133]: Fassung gemäss Anhang Ziff. 15 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 [^134]: Eingefügt durch Anhang Ziff. 2 des BB vom 21. Juni 2019 über die Genehmigung des Übereinkommens über den Schutz des Unterwasser-Kulturerbes und über seine Umsetzung, in Kraft seit 1. Nov. 2020 (AS 2020 3793; BBl 2019 467).
 [^135]: SR 0.444.2
-[^136]: SR 0.747.206
-[^137]: Fassung gemäss Ziff. I des BG vom 22. März 1996, in Kraft seit 1. Nov. 1997 (AS 1997 2184; BBl 1995 IV 241).
-[^138]: Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
-[^139]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284) .
-[^140]: SR 0.747.205
-[^141]: Fassung gemäss Ziff. II des BG vom 8. Okt. 1971 betreffend Änderung des BG über das Schiffsregister, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
-[^142]: Fassung gemäss Ziff. II des BG vom 8. Okt. 1971 betreffend Änderung des BG über das Schiffsregister, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
-[^143]: Ursprünglich Abs. 4. Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
-[^144]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^145]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^146]: Eingefügt durch Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^136]: Fassung gemäss Anhang des BB vom 22. Dez. 2023 über die Genehmigung des Strassburger Übereinkommens von 2012 über die Beschränkung der Haftung in der Binnenschifffahrt und über seine Umsetzung, in Kraft seit 1. Juli 2026 (AS 2026 256; BBl 2023 999).
+[^137]: SR 0.747.206
+[^138]: Fassung gemäss Anhang des BB vom 22. Dez. 2023 über die Genehmigung des Strassburger Übereinkommens von 2012 über die Beschränkung der Haftung in der Binnenschifffahrt und über seine Umsetzung, in Kraft seit 1. Juli 2026 (AS 2026 256; BBl 2023 999).
+[^139]: Fassung gemäss Anhang des BB vom 22. Dez. 2023 über die Genehmigung des Strassburger Übereinkommens von 2012 über die Beschränkung der Haftung in der Binnenschifffahrt und über seine Umsetzung, in Kraft seit 1. Juli 2026 (AS 2026 256; BBl 2023 999).
+[^140]: Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^141]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284) .
+[^142]: SR 0.747.205
+[^143]: Fassung gemäss Ziff. II des BG vom 8. Okt. 1971 betreffend Änderung des BG über das Schiffsregister, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^144]: Fassung gemäss Ziff. II des BG vom 8. Okt. 1971 betreffend Änderung des BG über das Schiffsregister, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^145]: Ursprünglich Abs. 4. Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^146]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^147]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^148]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^148]: Eingefügt durch Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
 [^149]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^150]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^151]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
@@ -2044,58 +2044,60 @@ Anhang X
 [^153]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^154]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^155]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^156]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^156]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^157]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^158]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^158]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
 [^159]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^160]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^161]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^162]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^163]: Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^163]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^164]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^165]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Aug. 1977 (AS 1977 1323; BBl 1976 II 1181).
+[^165]: Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
 [^166]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^167]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^167]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Aug. 1977 (AS 1977 1323; BBl 1976 II 1181).
 [^168]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^169]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^170]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^171]: SR 311.0
+[^171]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^172]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^173]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^174]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^173]: SR 311.0
+[^174]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^175]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^176]: Eingefügt durch Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeits-übereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
-[^177]: SR 0.822.81
-[^178]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^179]: Eingefügt durch Anhang Ziff. 2 des BB vom 21. Juni 2019 über die Genehmigung des Übereinkommens über den Schutz des Unterwasser-Kulturerbes und über seine Umsetzung, in Kraft seit 1. Nov. 2020 (AS 2020 3793; BBl 2019 467).
+[^176]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^177]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^178]: Eingefügt durch Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeits-übereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+[^179]: SR 0.822.81
 [^180]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^181]: SR 311.0
+[^181]: Eingefügt durch Anhang Ziff. 2 des BB vom 21. Juni 2019 über die Genehmigung des Übereinkommens über den Schutz des Unterwasser-Kulturerbes und über seine Umsetzung, in Kraft seit 1. Nov. 2020 (AS 2020 3793; BBl 2019 467).
 [^182]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^183]: SR 313.0
+[^183]: SR 311.0
 [^184]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^185]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
-[^186]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^185]: SR 313.0
+[^186]: Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^187]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
-[^188]: Eingefügt durch Ziff. I des BG vom 20. März 1987 (AS 1989 212; BBl 1986 II 717). Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^189]: Aufgehoben durch Ziff. I des BG vom 20. März 1987, mit Wirkung seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
-[^190]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
-[^191]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
-[^192]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
-[^193]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
-[^194]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
-[^195]: SR 172.021
+[^188]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^189]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^190]: Eingefügt durch Ziff. I des BG vom 20. März 1987 (AS 1989 212; BBl 1986 II 717). Fassung gemäss Ziff. I 24 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^191]: Aufgehoben durch Ziff. I des BG vom 20. März 1987, mit Wirkung seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^192]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^193]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^194]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^195]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
 [^196]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
-[^197]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1323; BBl 1976 II 1181). Aufgehoben durch Anhang Ziff. 81 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^198]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
-[^199]: SR 210
-[^200]: [BS 7 502; AS 1952 1046 Art. 1]
-[^201]: BRB vom 20. Nov. 1956
-[^202]: SR 0.747.322.2
-[^203]: SR 0.814.291, SR 0.814.291.1
-[^204]: SR 0.747.331.53
-[^205]: SR 0.747.354.11
-[^206]: SR 0.747.356.1
-[^207]: SR 0.747.356.11
-[^208]: SR 0.747.363.1
-[^209]: SR 0.747.363.2
-[^210]: SR 0.747.205
+[^197]: SR 172.021
+[^198]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^199]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1323; BBl 1976 II 1181). Aufgehoben durch Anhang Ziff. 81 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^200]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^201]: SR 210
+[^202]: [BS 7 502; AS 1952 1046 Art. 1]
+[^203]: BRB vom 20. Nov. 1956
+[^204]: SR 0.747.322.2
+[^205]: SR 0.814.291, SR 0.814.291.1
+[^206]: SR 0.747.331.53
+[^207]: SR 0.747.354.11
+[^208]: SR 0.747.356.1
+[^209]: SR 0.747.356.11
+[^210]: SR 0.747.363.1
+[^211]: SR 0.747.363.2
+[^212]: SR 0.747.205
