@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.102"
 title: "Standeskommissionsbeschluss über die Jagd"
 lang: "de"
-version: "2025-09-01"
-source: "https://www.lexfind.ch/tolv/255402/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33541"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Jagd
 (StKB Jagd)
-vom 6. Juli 2021 (Stand 1. September 2025)
+vom 6. Juli 2021 (Stand 1. Juli 2026)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 1 Abs. 1 der Verordnung zum Jagdgesetz vom 13. Juni
 1989 (JaV),
@@ -40,8 +40,7 @@ Jagdbar sind: Hirschstiere, Hirschkühe und Hirschkälber.
 
 Das säugende Muttertier ist geschützt, sofern nicht unmittelbar nach dem
 Abschuss des Kalbs das dazugehörige Muttertier erlegt wird. Das Jungtier
-ist vor dem Muttertier zu erlegen. Bei Kahlwildrudeln müssen die Jungtiere
-zuerst erlegt werden. *
+ist vor dem Muttertier zu erlegen. *
 2
 
 Der Vorsteher des Bau- und Umweltdepartements kann eine Sonderjagd
@@ -59,19 +58,17 @@ Das Anlocken und Füttern von Schwarzwild ist verboten und nur gemäss
 Verfügung «Sonderjagd Schwarzwild» an den von der Jagdverwaltung bestimmten Ansitzorten gestattet.
 2
 
+Der Vorsteher des Bau- und Umweltdepartements kann eine Sonderjagd
+anordnen.
 1
+3
+
 * vgl. Änderungstabelle am Schluss des Erlasses
 
 922.102
-
-Kanton Appenzell Innerrhoden
-
-Der Vorsteher des Bau- und Umweltdepartements kann eine Sonderjagd
-anordnen.
-3
-
 Art. 4
 
+Kanton Appenzell Innerrhoden
 Gamswild
 
 Jagdbar sind: Gamsböcke, nichtsäugende Gamsgeissen und Gamsjährlinge.
@@ -122,12 +119,6 @@ Die Hochwildkontingente und Vorgaben zu den Kombinationsmöglichkeiten
 ergeben sich aus dem Anhang 3 dieses Standeskommissionsbeschlusses.
 1
 
-2
-
-Kanton Appenzell Innerrhoden
-
-922.102
-
 Als beidseitige Kronenhirsche gelten Hirsche, deren Stangen drei oder
 mehr Enden über der Mittelsprosse aufweisen. Als einseitige Kronenhirsche
 gelten Hirsche, welche an einer Stange drei oder mehr Enden über der Mittelsprosse aufweisen. Als Enden der Krone gelten Erhebungen von 5cm und
@@ -136,8 +127,13 @@ der Stangenoberfläche beim Ansatz bis zur Spitze. Die Länge der Stange
 wird an der Aussenseite, von der Rose bis zum längsten Ende gemessen.
 2
 
-Das Amt für Umwelt sorgt im Bedarfsfall durch eigene Abschüsse im eidgenössischen Jagdbanngebiet dafür, dass die geplanten Abschusszahlen von
-weiblichen Hirschtieren und Kälbern (Kahlwild) erreicht werden. *
+2
+
+Kanton Appenzell Innerrhoden
+
+922.102
+
+Das Amt für Jagd und Fischerei sorgt im Bedarfsfall durch eigene Abschüsse im eidgenössischen Jagdbanngebiet dafür, dass die geplanten Abschusszahlen von weiblichen Hirschtieren und Kälbern (Kahlwild) erreicht werden. *
 3
 
 Art. 10
@@ -151,7 +147,7 @@ täglich vor der Jagdausübung telefonisch über den noch möglichen Abschuss zu
 Tiere, die gemäss Jagdverordnung irrtümlich oder im Rahmen einer hegerischen Massnahme erlegt werden, müssen der Wildhut gemeldet und vorgewiesen werden. Es dürfen keine Veränderungen an den Tierkörpern vorgenommen werden.
 2
 
-Mit Ausnahme von fünf Jährlingen ist die Gamsjagd nördlich des Wissbachs bis zur Kantonsstrasse von Jakobsbad bis Weissbad verboten.
+Nördlich des Wissbachs bis zur Kantonsstrasse von Jakobsbad bis Weissbad dürfen maximal drei Gamsböcke, drei Gamsgeissen und drei Gamsjährlinge erlegt werden. *
 3
 
 Bei der Tierabnahme hat die Jägerin oder der Jäger beim Gamswild das
@@ -173,17 +169,18 @@ Sämtliche bei der Tierabnahme eingelagerten Häupter sind bis spätestens
 
 Sämtliche Nachsuchen sind vor dem Beginn der Wildhut zu melden.
 
+Das gesamte Rot- und Schwarzwild und die Gamsgeissen unterliegen der
+Vorweispflicht und sind in den Kühlraum an der Mettlenstrasse 21 in Appenzell zu hängen. Das Tier ist dort gemäss der aufgelegten Deklarationskarte
+zu deklarieren. Nach erfolgter Tierabnahme wird das Tier für die Freigabe
+schriftlich bezeichnet. Die Trichinenbeprobung beim Schwarzwild erfolgt
+durch die Wildhut und geht zu Lasten des Kantons. *
+8
+
 3
 
 922.102
 
 Kanton Appenzell Innerrhoden
-
-Das gesamte Rot- und Schwarzwild und die Gamsgeissen unterliegen der
-Vorweispflicht und sind in den Kühlraum der Jagdverwaltung an der Mettlenstrasse 23 in Appenzell zu hängen. Das Tier ist dort gemäss der aufgelegten
-Deklarationskarte zu deklarieren. Nach erfolgter Tierabnahme wird das Tier
-für die Freigabe schriftlich bezeichnet. *
-8
 
 Während der dritten Hochwildjagdwoche darf die Hochwildjagd nur ausserhalb des Rotwildlebensraums gemäss grünem Bereich der Karte im Anhang
 ausgeübt werden. Es dürfen Gamswild, Rehwild, Schwarzwild, Murmeltiere,
@@ -230,19 +227,27 @@ oder der Kontingentgeber bei der Jagd anwesend ist. Mit der Kugel erlegte
 Niederwildrehe sind in der Abschussliste der Niederwildjagd einzuschreiben. *
 1
 
+Nach frühzeitigem Erfüllen des Abschusskontingents ist es nicht mehr erlaubt, Rehwild durch Hunde zu jagen, wenn keine andere noch auf Rehabschuss berechtigte Jägerin oder kein anderer noch auf Rehabschuss berechtigter Jäger anwesend ist.
+2
+
 4
 
 Kanton Appenzell Innerrhoden
 
 922.102
 
-Nach frühzeitigem Erfüllen des Abschusskontingents ist es nicht mehr erlaubt, Rehwild durch Hunde zu jagen, wenn keine andere noch auf Rehabschuss berechtigte Jägerin oder kein anderer noch auf Rehabschuss berechtigter Jäger anwesend ist.
-2
-
 Der Abschuss von Rehböcken und nicht säugenden Rehgeissen mit der
 Kugel zulasten des Niederwildkontingents ist nur während der Hochwildjagd
 zulässig.
 3
+
+Das Schwarzwild unterliegt der Vorweispflicht und ist in den Kühlraum an
+der Mettlenstrasse 21 in Appenzell zu hängen. Die Trichinenbeprobung erfolgt durch die Wildhut und geht zu Lasten des Kantons. *
+4
+
+Schwarzwild, das im Rahmen der Niederwildjagd bejagt wird, ist mit Flintenlaufgeschossen zu erlegen. Gestreifte Frischlinge dürfen auch mit Schrot
+erlegt werden. *
+5
 
 III Besondere Jagdarten
 1. Bau- und Vogeljagd
@@ -255,9 +260,10 @@ Jagdbar sind: Dachse, Füchse, Marder, Waschbär, Marderhund, verwilderte Hausta
 
 Art. 16
 
-Bau- und Vogelkontingente
+Bau- und Vogeljagdkontingente *
 
-Die Bau- und Vogelkontingente ergeben sich aus Anhang 3 dieses Standeskommissionsbeschlusses.
+Die Bau- und Vogeljagdkontingente ergeben sich aus Anhang 3 dieses
+Standeskommissionsbeschlusses. *
 1
 
 Art. 17
@@ -406,8 +412,9 @@ Art. 28
 
 Allgemeine Kontrollvorschriften
 
-Sämtliches erlegtes Wild ist in der Abschussliste einzutragen, welche bis
-spätestens 10 Tage nach Beendigung der jeweiligen Jagd der Jagdverwaltung abgegeben werden muss.
+Sämtliches erlegtes Wild ist unverzüglich nach dem Erlegen bzw. sobald
+das Tier aufgefunden wird, in die Abschussliste einzutragen. Die Abschussliste ist der Jagdverwaltung innert 10 Tagen nach Beendigung der jeweiligen
+Jagd abzugeben. *
 1
 
 Art. 29
@@ -443,21 +450,22 @@ Hochsitze sind einfach zu halten und dürfen nur das für die Jagd Notwendige um
 1
 
 Bevor ein Hochsitz erstellt werden darf, muss die schriftliche Einwilligung
-der Grundeigentümerschaft vorliegen und dem Amt für Umwelt gemeldet
-werden. *
+der Grundeigentümerschaft vorliegen und dem Amt für Jagd und Fischerei
+gemeldet werden. *
 2
+
+8
+
+Kanton Appenzell Innerrhoden
+
+922.102
 
 Fotofallen dürfen nur mit Zustimmung der Grundeigentümerschaft installiert
 werden. Jede Fotofalle muss gut sichtbar mit dem vollständigen Namen und
 der Telefonnummer des Erstellers beschriftet sein. *
 3
 
-8
-
-Kanton Appenzell Innerrhoden
 Art. 32
-
-922.102
 
 Irrtumsabschüsse
 
@@ -512,14 +520,18 @@ Wildbretpreise
 Für die Berechnung des Wertersatzes werden die Preise im Anhang 3 dieses Standeskommissionsbeschlusses festgelegt.
 1
 
+9
+
+922.102
 Art. 35
 1
 
+10
+
+Kanton Appenzell Innerrhoden
 Inkrafttreten
 
 Dieser Beschluss tritt am 1. Juli 2025 in Kraft. *
-
-9
 
 922.102
 
@@ -846,11 +858,12 @@ Inhalt geändert
 
 2025-20
 
-10
+11
 
 922.102
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -881,7 +894,127 @@ Inhalt geändert
 
 2025-28
 
-11
+16.06.2026
+
+01.07.2026
+
+Art. 2 Abs. 2
+
+geändert
+
+2026-17
+
+16.06.2026
+
+01.07.2026
+
+Art. 9 Abs. 3
+
+geändert
+
+2026-17
+
+16.06.2026
+
+01.07.2026
+
+Art. 10 Abs. 3
+
+geändert
+
+2026-17
+
+16.06.2026
+
+01.07.2026
+
+Art. 10 Abs. 8
+
+geändert
+
+2026-17
+
+16.06.2026
+
+01.07.2026
+
+Art. 14 Abs. 4
+
+eingefügt
+
+2026-17
+
+16.06.2026
+
+01.07.2026
+
+Art. 14 Abs. 5
+
+eingefügt
+
+2026-17
+
+16.06.2026
+
+01.07.2026
+
+Art. 16
+
+Titel geändert
+
+2026-17
+
+16.06.2026
+
+01.07.2026
+
+Art. 16 Abs. 1
+
+geändert
+
+2026-17
+
+16.06.2026
+
+01.07.2026
+
+Art. 28 Abs. 1
+
+geändert
+
+2026-17
+
+16.06.2026
+
+01.07.2026
+
+Art. 31 Abs. 2
+
+geändert
+
+2026-17
+
+16.06.2026
+
+01.07.2026
+
+Anhang 2
+
+Inhalt geändert
+
+2026-17
+
+16.06.2026
+
+01.07.2026
+
+Anhang 3
+
+Inhalt geändert
+
+2026-17
+
+12
 
 922.102
 
@@ -918,7 +1051,47 @@ geändert
 
 2025-20
 
+Art. 2 Abs. 2
+
+16.06.2026
+
+01.07.2026
+
+geändert
+
+2026-17
+
 Art. 9 Abs. 3
+
+01.07.2025
+
+01.07.2025
+
+geändert
+
+2025-20
+
+Art. 9 Abs. 3
+
+16.06.2026
+
+01.07.2026
+
+geändert
+
+2026-17
+
+Art. 10 Abs. 3
+
+16.06.2026
+
+01.07.2026
+
+geändert
+
+2026-17
+
+Art. 10 Abs. 8
 
 01.07.2025
 
@@ -930,13 +1103,13 @@ geändert
 
 Art. 10 Abs. 8
 
-01.07.2025
+16.06.2026
 
-01.07.2025
+01.07.2026
 
 geändert
 
-2025-20
+2026-17
 
 Art. 10 Abs. 10
 
@@ -967,6 +1140,46 @@ Art. 14 Abs. 1
 geändert
 
 2023-14
+
+Art. 14 Abs. 4
+
+16.06.2026
+
+01.07.2026
+
+eingefügt
+
+2026-17
+
+Art. 14 Abs. 5
+
+16.06.2026
+
+01.07.2026
+
+eingefügt
+
+2026-17
+
+Art. 16
+
+16.06.2026
+
+01.07.2026
+
+Titel geändert
+
+2026-17
+
+Art. 16 Abs. 1
+
+16.06.2026
+
+01.07.2026
+
+geändert
+
+2026-17
 
 Art. 25 Abs. 1
 
@@ -1068,6 +1281,16 @@ geändert
 
 2025-20
 
+Art. 28 Abs. 1
+
+16.06.2026
+
+01.07.2026
+
+geändert
+
+2026-17
+
 Art. 29 Abs. 1
 
 01.07.2025
@@ -1098,6 +1321,16 @@ geändert
 
 2025-20
 
+Art. 31 Abs. 2
+
+16.06.2026
+
+01.07.2026
+
+geändert
+
+2026-17
+
 Art. 31 Abs. 3
 
 01.07.2025
@@ -1107,6 +1340,22 @@ Art. 31 Abs. 3
 eingefügt
 
 2025-20
+
+13
+
+922.102
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 32 Abs. 1
 
@@ -1188,6 +1437,16 @@ Inhalt geändert
 
 2025-28
 
+Anhang 2
+
+16.06.2026
+
+01.07.2026
+
+Inhalt geändert
+
+2026-17
+
 Anhang 3
 
 28.06.2022
@@ -1207,21 +1466,6 @@ Anhang 3
 Inhalt geändert
 
 2023-14
-
-12
-
-922.102
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Anhang 3
 
@@ -1243,7 +1487,17 @@ Inhalt geändert
 
 2025-20
 
-13
+Anhang 3
+
+16.06.2026
+
+01.07.2026
+
+Inhalt geändert
+
+2026-17
+
+14
 
 Kanton Appenzell Innerrhoden
 
@@ -1263,129 +1517,122 @@ Kanton Appenzell Innerrhoden
 922.102-A2
 
 Anhang 2: Jagd- und Schusszeiten
-(Stand 26. August 2025)
+(Stand 1. Juli 2026)
 
 Hochwildjagd
-Die ordentliche Hochwildjagd findet vom 1. September 2025 bis zum 27.
-September 2025 statt. Während der dritten Hochwildjagdwoche darf die
+Die ordentliche Hochwildjagd findet vom 7. September 2026 bis zum 3.
+Oktober 2026 statt. Während der dritten Hochwildjagdwoche darf die
 Hochwildjagd nur ausserhalb des Rotwildlebensraums (grüner Bereich) ausgeübt werden (s. Karte). Es dürfen Gamswild, Rehwild, Schwarzwild, Murmeltiere, Füchse, Dachse, Waschbären und Marderhunde erlegt werden.
 
 Es gelten die folgenden Schusszeiten:
-01. September 2025 bis
-06. September 2025
-
-05:45 Uhr bis 20:40 Uhr
-
-08. September 2025 bis
-13. September 2025
+07. September 2026 bis
+12. September 2026
 
 05:50 Uhr bis 20:30 Uhr
 
-15. September 2025 bis
-20. September 2025
+14. September 2026 bis
+19. September 2026
 
-06:00 Uhr bis 20:15 Uhr
+06:00 Uhr bis 20:20 Uhr
 
-22. September 2025 bis
-27. September 2025
+21. September 2026 bis
+26. September 2026
 
 06:10 Uhr bis 20:00 Uhr
 
-1
+28. September 2026 bis
+3. Oktober 2026
+
+06:20 Uhr bis 19:50 Uhr
 
 922.102-A2
 
 Kanton Appenzell Innerrhoden
 
 Niederwildjagd
-Die ordentliche Niederwildjagd findet vom 29. September 2025 bis zum 08.
-November 2025 statt.
+Die ordentliche Niederwildjagd findet vom 5. Oktober 2026 bis zum
+14. November 2026 statt.
 Es gelten die folgenden Schusszeiten:
-29. September 2025 bis
-04. Oktober 2025
+05. Oktober 2026 bis
+10. Oktober 2026
 
-06:30 Uhr bis 19:15 Uhr
+06:30 Uhr bis 19:30 Uhr
 
-06. Oktober 2025 bis
-11. Oktober 2025
+12. Oktober 2026 bis
+17. Oktober 2026
 
-06:45 Uhr bis 19:00 Uhr
+06:40 Uhr bis 19:20 Uhr
 
-13. Oktober 2025 bis
-18. Oktober 2025
+19. Oktober 2026 bis
+24. Oktober 2026
 
-07:00 Uhr bis 18:45 Uhr
+06:50 Uhr bis 19:10 Uhr
 
-20. Oktober 2025 bis
-25. Oktober 2025
-
-07:15 Uhr bis 18:30 Uhr
-
-27. Oktober 2025 bis
-31. Oktober 2025
+26. Oktober 2026 bis
+31. Oktober 2026
+02. November 2026 bis
+07. November 2026
 
 06:30 Uhr bis 17:15 Uhr
 (Winterzeit)
+06:30 Uhr bis 17:15 Uhr
+(Winterzeit)
 
-04. November 2025 bis
-08. November 2025
+09. November 2026 bis
+14. November 2026
 
 06:30 Uhr bis 17:15 Uhr
 (Winterzeit)
 
 Bau- und Vogeljagd
-Die ordentliche Bau- und Vogeljagd findet vom 29. September 2025 bis zum
-13. Dezember 2025 statt.
-Die verlängerte Bau- und Vogeljagd findet vom 2. Januar 2026 bis zum 31.
-Januar 2026 statt. Dachse dürfen nur bis am 10. Januar 2026 erlegt werden.
-Marder, Fuchs, Waschbär und Marderhund dürfen bis am 31. Januar 2026
+Die ordentliche Bau- und Vogeljagd findet vom 5. Oktober 2026 bis zum
+19. Dezember 2026 statt.
+Die verlängerte Bau- und Vogeljagd findet vom 2. Januar 2027 bis zum 30.
+Januar 2027 statt. Dachse dürfen nur bis am 15. Januar 2027 erlegt werden.
+Marder, Fuchs, Waschbär und Marderhund dürfen bis am 30. Januar 2027
 erlegt werden.
 Der Abschuss von Rabenkrähen und Elstern aus festen Gebäuden ist vom
-15. November 2025 bis zum 31. Januar 2026 erlaubt.
-
-2
+16. November 2026 bis zum 30. Januar 2027 erlaubt.
 
 Kanton Appenzell Innerrhoden
 
 922.102-A2
 
 Passjagd
-Die Passjagd findet vom 15. November 2025 bis zum 28. Februar 2026 statt.
+Die Passjagd findet vom 16. November 2026 bis zum 27. Februar 2027 statt.
 Es gelten die folgenden Einschränkungen:
 -
 
-Dachse dürfen nur bis zum 15. Januar 2026 erlegt werden.
+Dachse dürfen nur bis zum 15. Januar 2027 erlegt werden.
 
 -
 
-Schwarzwild darf nur bis zum 31. Januar 2026 erlegt werden.
+Schwarzwild darf nur bis zum 30. Januar 2027 erlegt werden.
 
 -
 
-Marder dürfen nur bis zum 11. Februar 2026 erlegt werden.
+Marder dürfen nur bis zum 15. Februar 2027 erlegt werden.
 
 -
 
-Füchse, Waschbären und Marderhunde dürfen nur bis zum 28. Februar
-2026 erlegt werden.
+Füchse, Waschbären und Marderhunde dürfen nur bis zum 27. Februar
+2027 erlegt werden.
 
-Die Anmeldung zur Passjagd muss bis zum 24. Oktober 2025 eingereicht
+Die Anmeldung zur Passjagd muss bis zum 24. Oktober 2026 eingereicht
 werden.
-Der Luderplatz muss bis zum 01. März 2026 gereinigt sein.
+Der Luderplatz muss bis zum 01. März 2027 gereinigt sein.
 
 Fallenjagd
-Die Fallenjagd findet 29. September 2025 bis zum 28. Februar 2026 statt.
-Es gelten die folgenden Einschränkungen bzw. Ausweitungen:
+Die Fallenjagd findet 5. Oktober 2026 bis zum 27. Februar 2027 statt. Es
+gelten die folgenden Einschränkungen bzw. Ausweitungen:
 -
 
-Füchse, Waschbären, Marderhunde und Bisamratten dürfen bis am 28.
-Februar 2026 erlegt werden.
+Füchse, Waschbären, Marderhunde und Bisamratten dürfen bis am 27.
+Februar 2027 erlegt werden.
 
 -
 
-Marder dürfen bis am 11. Februar 2026 erlegt werden.
-
-3
+Marder dürfen bis am 15. Februar 2027 erlegt werden.
 
 Kanton Appenzell Innerrhoden
 
@@ -1398,64 +1645,53 @@ Hochwildkontingente
 Es bestehen die folgenden Abschusspläne:
 -
 
-Gamsabschussplan inneres Land: 18 Geissen, 18 Böcke, 18 Jährlinge.
-Im Bezirk Oberegg dürfen höchstens 2 Geissen, 2 Böcke und 4 Jährlinge
+Gamsabschussplan inneres Land: 27 Geissen, 27 Böcke, 27 Jährlinge. Im
+Bezirk Oberegg dürfen höchstens 3 Geissen, 3 Böcke und 3 Jährlinge
 erlegt werden.
 
 -
 
-Rehabschussplan: 45 Böcke, 45 Geissen
+Rehabschussplan: 25 Böcke, 25 Geissen
 
 -
 
 Hirschabschussplan:
-o beidseitige Kronenhirsche mit einer Stangelänge von über 60cm:
-5 Tiere
-o Hirsche (Spiesser und Stiere) im Wildraum: 10 Tiere
-o Hirsche (Spiesser und Stiere) ausserhalb Wildraum 5 Tiere
-o für weibliche Adulte und Kälber besteht keine Kontingentierung
+o
 
 -
 
+für weibliche Adulte und Kälber besteht keine Kontingentierung.
+
+o
+
+Im Wildraum sollen mindestens 20 Alt- und Schmaltiere erlegt werden.
+
+o
+
+Hirsche (Spiesser und Stiere) im Wildraum: 13 Tiere
+
+o
+
+Hirsche (Spiesser und Stiere) ausserhalb Wildraum 5 Tiere
+
+o
+
+Davon max. 5 beidseitige Kronenhirsche mit einer Stangelänge von über
+60cm
+
 Murmeltiere: pro Jägerin oder Jäger ein Tier
 
-Vom Gams- und Rehwild darf jede Jägerin und jeder Jäger bis zur Erfüllung
-des Kontingents in der Summe maximal drei Tiere erlegen. Die Anzahl
-Gamswild ist auf zwei Stück begrenzt. Die Anzahl Reh- oder Gamsböcke ist
-auf ein Stück begrenzt. Es dürfen maximal zwei Stück Rehwild erlegt werden.
-
-Mögliche Abschussvarianten Hochwildjagd
-Gamsbock
-1
-Gamsgeiss
-1
-1
-2
-Gamsjährling
-1
-1
-Rehbock
-1
-1
-Rehgeiss
-2
-1
-1
-1
-1
-
-1
-
-922.102-A3
-
-Kanton Appenzell Innerrhoden
+Vom Gams- und Rehwildkontingent darf jede Jägerin und jeder Jäger bis zur
+Erfüllung des Kontingents in der Summe maximal drei Tiere erlegen. Pro
+Jäger darf maximal ein Gamsbock oder ein Gamsjährling oder ein Rehbock
+erlegt werden.
 
 Niederwildkontingente
 Es bestehen die folgenden Kontingente:
 -
 
-Jede Jägerin oder jeder Jäger darf höchstens drei ihr oder ihm zugeteilte
-Rehböcke, Rehgeissen oder Rehkitze erlegen.
+Jede Jägerin oder jeder Jäger darf höchstens drei Stück Rehwild erlegen,
+wobei ein Rehbock, eine Rehgeiss und ein Rehkitz erlegt werden dürfen.
 
 -
 
@@ -1493,5 +1729,3 @@ Gamswild: Fr. 9.--/kg
 -
 
 Schwarzwild: Fr. 8.--/kg
-
-2
