@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "414.11"
 title: "LOI sur l'Université de Lausanne"
 lang: "fr"
-version: "2020-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a0608332-304a-482a-a202-a99d2e8068bf/html"
+version: "2026-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/414.11?id=d058f36a-66d6-487b-820d-529dbdad74d8"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19311"
 format: "portal-html"
 ---
@@ -585,11 +585,21 @@ décrète
 
 <sup>1</sup> L'Université est ouverte à toute personne remplissant les conditions d'immatriculation et d'inscription.
 
-<sup>1bis</sup> Sont réservées les limitations d'admission aux études de médecine de niveaux Bachelor et Master prévues pour les candidats étrangers, conformément aux dispositions intercantonales. Le Conseil d'Etat en fixe les modalités dans un règlement.
+<sup>1bis</sup> ...
 
 <sup>2</sup> En cas de nécessité, lorsque la capacité d'accueil de l'Université est manifestement insuffisante, le Conseil d'Etat peut limiter par un arrêté, valable pour une seule année académique, l'accès aux études dans une faculté de l'Université. Dans ce cas, le Conseil d'Etat et l'Université veillent à atténuer dans toute la mesure du possible les conséquences de cette limitation, notamment dans le cadre de la coordination entre les Hautes Ecoles universitaires suisses.
 
-###### Art. 75 Immatriculation et exmatriculation[^25]
+###### Art. 74a Conditions particulières pour les études de médecine[^25]
+
+<sup>1</sup> L'admission des candidats étrangers aux études de médecine de niveaux Bachelor et Master est limitée conformément aux dispositions intercantonales. Le Conseil d'Etat en fixe les modalités dans un règlement.
+
+<sup>2</sup> La Direction peut limiter l'accès en deuxième année du cursus du Bachelor en médecine par un concours en fonction de la capacité d'accueil en deuxième année.
+
+<sup>3</sup> La Direction fixe chaque année la capacité d'accueil en médecine et en informe le département au plus tard avant le début de l'année académique.
+
+<sup>4</sup> Les conditions du concours sont définies dans le règlement du Bachelor en médecine.
+
+###### Art. 75 Immatriculation et exmatriculation[^26]
 
 <sup>1</sup> Les conditions d'immatriculation, d'exmatriculation, d'inscription et d'exclusion des étudiants et auditeurs sont fixées par le RLUL[^2].
 
@@ -597,7 +607,7 @@ décrète
 
 <sup>3</sup> ...
 
-###### Art. 75a Examen préalable et admission sur dossier[^26]
+###### Art. 75a Examen préalable et admission sur dossier[^27]
 
 <sup>1</sup> Une personne peut être admise aux cursus de Bachelor sur examen préalable ou sur dossier ; les conditions sont fixées dans le RLUL[^2].
 
@@ -643,7 +653,7 @@ décrète
 
 <sup>1</sup> La Direction institue une instance indépendante chargée de la médiation, dont la mission est d'offrir un processus de traitement des conflits, confidentiel et volontaire, visant au maitien ou au rétablissement de relations de travail ou d'études acceptables pour tous.
 
-###### Art. 83 Recours[^27]
+###### Art. 83 Recours[^28]
 
 <sup>1</sup> Dans les 10 jours dès leur notification, les décisions des facultés peuvent faire l'objet d'un recours auprès de la Direction, celles prises par la Direction d'un recours à la Commission de recours.
 
@@ -651,13 +661,13 @@ décrète
 
 <sup>3</sup> Sont réservées les compétences du Tribunal de Prud'hommes de l'Administration cantonale.
 
-###### Art. 84 Commission de recours[^28]
+###### Art. 84 Commission de recours[^29]
 
 <sup>1</sup> La Commission de recours est indépendante de l'Université.
 
 <sup>2</sup> Elle est composée de quatre à six membres et d'un président, désignés par le Conseil d'Etat.
 
-<sup>3</sup> La loi sur la procédure administrative[^29] est applicable à la procédure devant la Commission de recours.
+<sup>3</sup> La loi sur la procédure administrative[^30] est applicable à la procédure devant la Commission de recours.
 
 # Titre VIII Dispositions transitoires et finales
 
@@ -720,7 +730,7 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi, excepté l'article 24, alinéa 3 dont l'entrée en vigueur sera fixée séparément par le Conseil d'Etat. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Historique: Modif. 2 du 30.11.2010 (Modification Al. 3-4; entrée en vigueur au 01.02.2011) / Modif. 3 du 17.03.2026 (Modification Al. 3; entrée en vigueur pas fixée; Introduction Al. 3bis,3ter; entrée en vigueur pas fixée; Introduction Art. 74a; entrée en vigueur au 01.07.2026)
+[^1]: Historique: Modif. 2 du 30.11.2010 (Modification Al. 3-4; entrée en vigueur au 01.02.2011) / Modif. 3 du 17.03.2026 (Modification Al. 3; entrée en vigueur pas fixée; Introduction Al. 3bis,3ter; entrée en vigueur pas fixée)
 [^2]: Règlement du 18.12.2013 d'application de la loi du 06.07.2004 sur l'Université (BLV 414.11.1)
 [^3]: Historique: Modif. 2 du 30.11.2010 (Modification Al. 1-2; entrée en vigueur au 01.02.2011)
 [^4]: Historique: Modif. 2 du 30.11.2010 (Modification Al. 1; entrée en vigueur au 01.02.2011)
@@ -743,9 +753,10 @@ décrète
 [^21]: Historique: Modif. 2 du 30.11.2010 (Modification Al. 2; entrée en vigueur au 01.02.2011)
 [^22]: Historique: Modif. 2 du 30.11.2010 (Modification Al. 3; entrée en vigueur au 01.02.2011)
 [^23]: Historique: Modif. 2 du 30.11.2010 (Modification Al. 2; entrée en vigueur au 01.02.2011)
-[^24]: Historique: Modif. 3 du 17.03.2026 (Introduction Art. 7, Al. 3bis,3ter; entrée en vigueur pas fixée; Abrogation Al. 1bis; entrée en vigueur au 01.07.2026; Introduction Art. 74a; entrée en vigueur au 01.07.2026)
-[^25]: Historique: Modif. 2 du 30.11.2010 (Abrogation Al. 2-3; entrée en vigueur au 01.02.2011)
-[^26]: Historique: Modif. 2 du 30.11.2010 (Modification Al. 1; entrée en vigueur au 01.02.2011)
-[^27]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^28]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009)
-[^29]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^24]: Historique: Modif. 3 du 17.03.2026 (Abrogation Al. 1bis; entrée en vigueur au 01.07.2026) / Modif. 3 du 17.03.2026 (Introduction Art. 7, Al. 3bis,3ter; entrée en vigueur pas fixée)
+[^25]: Historique: Modif. 3 du 17.03.2026 (Introduction Art. 74a; entrée en vigueur au 01.07.2026) / Modif. 3 du 17.03.2026 (Introduction Art. 7, Al. 3bis,3ter; entrée en vigueur pas fixée)
+[^26]: Historique: Modif. 2 du 30.11.2010 (Abrogation Al. 2-3; entrée en vigueur au 01.02.2011)
+[^27]: Historique: Modif. 2 du 30.11.2010 (Modification Al. 1; entrée en vigueur au 01.02.2011)
+[^28]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^29]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009)
+[^30]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
