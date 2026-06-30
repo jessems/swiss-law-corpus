@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.1"
 title: "Gesetz zur Erhaltung und Förderung der Gesundheit"
 lang: "de"
-version: "2025-03-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/711.1/versions/1348/show_as_json"
+version: "2026-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/711.1/versions/1516/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32114"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>zur Erhaltung und Förderung der Gesundheit \*
 
 (Gesundheitsgesetz, GesG)
 
-vom 30.05.2007 (Stand 01.03.2025)
+vom 30.05.2007 (Stand 01.07.2026)
 
 Der Landrat von Nidwalden,
 
-gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)[^1], des Bundesgesetzes vom 18. März 2011 über die Psychologieberufe (Psychologieberufegesetz, PsyG)[^2], des Bundesgesetzes vom 30. September 2016 über die Gesundheitsberufe (Gesundheitsberufegesetz, GesBG)[^3], des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG)[^4], des Bundesgesetzes vom 30. September 2011 über die Forschung am Menschen (Humanforschungsgesetz, HFG)[^5], des Bundesgesetzes vom 8. Oktober 2004 über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz)[^6], des Bundesgesetzes vom 19. Juni 2015 über das elektronische Patientendossier (EPDG)[^7], des Bundesgesetzes vom 18. März 2016 über die Registrierung von Krebserkrankungen (Krebsregistrierungsgesetz, KRG)[^8], des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)[^9] und des Bundesgesetzes vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)[^10],
+gestützt auf Art. 28 und Art. 60 Abs. 1 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)[^1], des Bundesgesetzes vom 18. März 2011 über die Psychologieberufe (Psychologieberufegesetz, PsyG)[^2], des Bundesgesetzes vom 30. September 2016 über die Gesundheitsberufe (Gesundheitsberufegesetz, GesBG)[^3], des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG)[^4], des Bundesgesetzes vom 30. September 2011 über die Forschung am Menschen (Humanforschungsgesetz, HFG)[^5], des Bundesgesetzes vom 8. Oktober 2004 über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz)[^6], des Bundesgesetzes vom 19. Juni 2015 über das elektronische Patientendossier (EPDG)[^7], des Bundesgesetzes vom 18. März 2016 über die Registrierung von Krebserkrankungen (Krebsregistrierungsgesetz, KRG)[^8], des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)[^9] und des Bundesgesetzes vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)[^10], \*
 
 beschliesst:
 
@@ -157,9 +157,11 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat schliesst unter dem Vorbehalt der vom Landrat bewilligten Kredite die Leistungsvereinbarung ab. Der Landrat ist dabei nicht an die verfassungsmässige Finanzkompetenz gebunden.
 
-###### Art. 12c \* Kantonale Massnahmen 1. Sicherstellung der medizinischen Grundversorgung
+###### Art. 12c \* Kantonale Massnahmen 1. Sicherstellung der ambulanten Grundversorgung \*
 
 <sup>1</sup> Der Kanton kann den Aufbau und Betrieb ambulanter medizinischer Einrichtungen mit Beiträgen oder anderen geeigneten Massnahmen unterstützen, wenn die ambulante medizinische Grundversorgung der Bevölkerung nicht hinreichend gewährleistet ist.
+
+<sup>1a</sup> Er kann Projekte und Massnahmen zur Sicherstellung der ambulanten Grundversorgung der Bevölkerung mit Beiträgen oder anderen geeigneten Mitteln unterstützen. \*
 
 <sup>2</sup> Der Regierungsrat entscheidet im Rahmen der bewilligten Kredite über die Unterstützung; er kann mit Dritten Leistungsvereinbarungen abschliessen.
 
@@ -234,32 +236,34 @@ beschliesst:
 
 <sup>1</sup> Fachlich ausgebildete Personen bedürfen keiner Berufsausübungsbewilligung, wenn:
 
-- 1. sie unselbständig tätig sind;
-- 2. die Anforderungen an eine Berufsausübungsbewilligung noch nicht erfüllen; und
-- 3. unter der Verantwortung und Aufsicht einer Gesundheitsfachperson mit der entsprechenden Bewilligung stehen.
+- 1. \* sie fachlich nicht eigenverantwortlich tätig sind und unter der Aufsicht einer Gesundheitsfachperson mit der entsprechenden Bewilligung stehen; und
+- 2. \* die Anforderungen an eine Berufsausübungsbewilligung noch nicht erfüllen.
+- 3. \* …
 
 <sup>2</sup> Die Gesundheitsfachperson hat dem Amt den Einsatz der Fachassistenz binnen 20 Tagen nach Beginn des Arbeitsverhältnisses zu melden.
 
-###### Art. 20 2. bei Zulassung in anderem Kanton
+<sup>3</sup> Für die Beschäftigung von Fachassistentinnen und Fachassistenten durch Ärztinnen und Ärzte gelten die Richtlinien des Schweizerischen Instituts für ärztliche Weiterbildung und Fortbildung (SIWF)[^16]. \*
 
-<sup>1</sup> Gesundheitsfachpersonen, die zur Berufsausübung in anderen Kantonen zugelassen sind, benötigen keine Bewilligung:
+###### Art. 20 2. bei Bewilligungen in anderen Kantonen \*
+
+<sup>1</sup> Gesundheitsfachpersonen, die über eine Berufsausübungsbewilligung eines anderen Kantons verfügen, benötigen für eine bewilligungspflichtige Tätigkeit im Kanton keine Bewilligung: \*
 
 - 1. wenn sie von der behandelnden Fachperson im Kanton Nidwalden in Einzelfällen zugezogen werden;
 - 2. für die berufliche Besuchstätigkeit von ihrem Wohnort aus;
 - 3. \* wenn sie privatwirtschaftlich in eigener fachlicher Verantwortung eine der folgenden Tätigkeiten ausüben:
-  -  einen universitären Medizinalberuf im Rahmen von Art. 35 Abs. 2 MedBG[^16];
-  -  den Beruf der Psychotherapeutin oder des Psychotherapeuten im Rahmen von Art. 23 Abs. 1 PsyG[^17]; oder
-  -  einen Gesundheitsfachberuf im Rahmen von Art. 15 Abs. 2 GesBG[^18].
+  -  einen universitären Medizinalberuf im Rahmen von Art. 35 Abs. 2 MedBG[^17];
+  -  den Beruf der Psychotherapeutin oder des Psychotherapeuten im Rahmen von Art. 23 Abs. 2 PsyG[^18]; oder
+  -  einen Gesundheitsfachberuf im Rahmen von Art. 15 Abs. 2 GesBG[^19].
 
 ###### Art. 21 Bewilligungspflichtige Berufe
 
 <sup>1</sup> Unter die Bewilligungspflicht fallen namentlich folgende Berufe: \*
 
-- 1. die universitären Medizinalberufe gemäss MedBG[^19];
-- 2. die Psychotherapeutinnen und Psychotherapeuten gemäss PsyG[^20];
-- 3. die Gesundheitsfachberufe gemäss GesBG[^21];
-- 4. weitere Leistungserbringer gemäss KVG[^22];
-- 5. die vom Regierungsrat durch Verordnung bezeichneten Berufe mit besonderem Gefährdungspotential.
+- 1. die universitären Medizinalberufe gemäss MedBG[^20];
+- 2. die Psychotherapeutinnen und Psychotherapeuten gemäss PsyG[^21];
+- 3. die Gesundheitsfachberufe gemäss GesBG[^22];
+- 4. weitere Leistungserbringer gemäss KVG[^23];
+- 5. \* die Berufe gemäss der interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^24] (Art. 12ter i.V.m. Art. A1-1), die im Nationalen Register der nicht-universitären Gesundheitsberufe (NAREG) aufgeführt sind.
 
 <sup>2</sup> Der Regierungsrat regelt durch Verordnung die fachlichen Voraussetzungen für die Erteilung der Berufsausübungsbewilligung und die Berufsausübung.
 
@@ -273,7 +277,7 @@ beschliesst:
 
 ###### Art. 23 Meldepflichtige Tätigkeiten
 
-<sup>1</sup> Der Regierungsrat kann nicht bewilligungspflichtige Tätigkeiten beziehungsweise Berufe:
+<sup>1</sup> Der Regierungsrat kann in einer Verordnung nicht bewilligungspflichtige Tätigkeiten beziehungsweise Berufe: \*
 
 - 1. einer Meldepflicht unterstellen;
 - 2. verbieten, wenn diese eine Gefährdung von Leib und Leben zur Folge haben.
@@ -306,26 +310,32 @@ beschliesst:
 
 <sup>3</sup> Bei den Tatbeständen gemäss Abs. 1 Ziff. 3–5 kann in leichten Fällen ein schriftlicher Verweis erteilt werden.
 
-<sup>4</sup> Die Disziplinarmassnahmen für die bundesrechtlich geregelten Berufsgruppen gemäss Art. 43 MedBG[^23], Art. 30 PsyG[^24] und Art. 19 GesBG[^25] bleiben vorbehalten. \*
+<sup>4</sup> Die Disziplinarmassnahmen für die bundesrechtlich geregelten Berufsgruppen gemäss Art. 43 MedBG[^25], Art. 30 PsyG[^26] und Art. 19 GesBG[^27] bleiben vorbehalten. \*
 
-###### Art. 27 Erlöschen der Bewilligung, Unterbrechung
+###### Art. 27 Erlöschen der Bewilligung, Meldepflicht bei Unterbrechung \*
 
 <sup>1</sup> Die Bewilligung erlischt:
 
-- 1. mit dem Tod;
-- 2. \* mit der Vollendung des 70. Altersjahres; die Bewilligung kann auf Gesuch hin um jeweils zwei Jahre verlängert werden, sofern die Voraussetzungen für deren Erteilung gegeben sind;
-- 3. bei schriftlicher Verzichtserklärung gegenüber der Bewilligungsinstanz;
-- 4. aufgrund eines rechtskräftig verfügten Entzugs.
+- 1. \* wenn die Berufstätigkeit innert einer Frist von zwölf Monaten seit der Erteilung der Bewilligung nicht aufgenommen wird;
+- 2. \* mit dem Ablauf einer Befristung;
+- 3. \* mit der Aufgabe der Berufstätigkeit während zweier Jahre;
+- 4. \* durch schriftliche Verzichtserklärung gegenüber der Bewilligungsinstanz;
+- 5. \* aufgrund eines Berufsverbots;
+- 6. \* aufgrund eines dauerhaften und vollständigen Entzugs;
+- 7. \* mit der Vollendung des 70. Altersjahres; die Bewilligung kann auf Gesuch hin um jeweils zwei Jahre verlängert werden, sofern die Voraussetzungen für deren Erteilung gegeben sind;
+- 8. \* mit dem Tod der Gesundheitsfachperson.
 
-<sup>2</sup> Gesundheitsfachpersonen haben der Bewilligungsinstanz das vorübergehende Einstellen sowie die Wiederaufnahme der Tätigkeit mitzuteilen.
+<sup>2</sup> Gesundheitsfachpersonen haben das vorübergehende Einstellen der Berufstätigkeit und deren Wiederaufnahme der Bewilligungsinstanz jeweils innert einer Frist von 30 Tagen zu melden. \*
 
 ###### Art. 28 Veröffentlichung
 
-<sup>1</sup> Erteilung und Entzug der Bewilligung werden durch die Bewilligungsinstanz im Amtsblatt veröffentlicht.
+<sup>1</sup> Die Erteilung und der Entzug von Bewilligungen ist in den nationalen Registern der Gesundheitsberufe zu veröffentlichen. \*
 
 ###### Art. 29 Aufsicht
 
-<sup>1</sup> Die Bewilligungsinstanz hat die Aufsicht über die bewilligungspflichtigen Tätigkeiten. Sie führt die nötigen Kontrollen durch und trifft die notwendigen Massnahmen. Dazu ist ihr der Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren.
+<sup>1</sup> Die Bewilligungsinstanz übt die Aufsicht über die bewilligungs- und die meldepflichtigen Tätigkeiten aus. \*
+
+<sup>2</sup> Sie führt die erforderlichen Kontrollen durch und trifft die notwendigen Massnahmen. Hierzu ist ihr bei Bedarf Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren. \*
 
 ## 3.2 Rechte und Pflichten bei der Berufsausübung
 
@@ -343,9 +353,9 @@ beschliesst:
 
 ###### Art. 32 Meldepflicht, Melderecht \*
 
-<sup>1</sup> Gesundheitsfachpersonen haben aussergewöhnliche Todesfälle unverzüglich der Kantonspolizei zu melden.
+<sup>1</sup> Gesundheitsfachpersonen haben aussergewöhnliche Todesfälle im Rahmen ihrer beruflichen Tätigkeit unverzüglich der Kantonspolizei zu melden. \*
 
-<sup>2</sup> Sie sind berechtigt, Wahrnehmungen, die auf eine mögliche Straftat gegen Leib und Leben, die Freiheit, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lassen, der Kantonspolizei zu melden. \*
+<sup>2</sup> Sie sind berechtigt, Wahrnehmungen im Rahmen ihrer beruflichen Tätigkeit, die auf ein Verbrechen gegen Leib und Leben, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lassen, der Kantonspolizei zu melden. \*
 
 ###### Art. 33 Fortbildungspflicht
 
@@ -410,7 +420,7 @@ beschliesst:
 
 - 1. Spitäler;
 - 2. \* Pflegeheime;
-- 3. \* die weiteren Organisationen und Einrichtungen gemäss Art. 35 KVG[^26];
+- 3. \* die weiteren Organisationen und Einrichtungen gemäss Art. 35 KVG[^28];
 - 4. öffentliche Apotheken, Spitalapotheken, Heimapotheken sowie im Versandhandel von Heilmitteln tätige Unternehmen;
 - 5. Drogerien;
 - 6. Detailhandelsgeschäfte, wenn sie Arzneimittel abgeben;
@@ -521,6 +531,18 @@ beschliesst:
 
 <sup>2</sup> Es sind eine würdevolle Sterbebegleitung und ein würdevolles Abschiednehmen von der verstorbenen Person zu ermöglichen.
 
+###### Art. 43b \* Assistierter Suizid 1. Rechte und Pflichten der Bewohnenden
+
+<sup>1</sup> Volljährige und urteilsfähige Bewohnende in Institutionen gemäss Art. 38 Abs. 1 Ziff. 2 haben das Recht, von ihrer persönlichen Freiheit Gebrauch zu machen und ihr Leben zu beenden. Sie haben die Institution über diesen Willen zu informieren.
+
+<sup>2</sup> Bewohnende, die in einer Institution durch assistierten Suizid sterben wollen, haben dies diskret vorzunehmen und dabei die persönliche Wertehaltung von Mitbewohnenden und Mitarbeitenden zu wahren.
+
+###### Art. 43c \* 2. Pflichten der Institutionen
+
+<sup>1</sup> Die Institutionen haben die Entscheidung ihrer Bewohnenden zu respektieren, die durch assistierten Suizid mit einer einrichtungsexternen Hilfe sterben wollen.
+
+<sup>2</sup> Die Institution und deren Personal sind nicht verpflichtet, sich an einem assistierten Suizid zu beteiligen. Sie können sterbewillige Personen diskret und würdevoll begleiten.
+
 ###### Art. 44 Mitwirkung
 
 <sup>1</sup> Patientinnen und Patienten obliegt die zumutbare Mitwirkung und Unterstützung im Rahmen der erforderlichen Behandlung.
@@ -533,7 +555,7 @@ beschliesst:
 
 <sup>2</sup> Diese haben Angaben zur behandelten Person sowie über die Dauer und Art der Behandlung zu enthalten.
 
-<sup>3</sup> Die Aufzeichnungen sind während zehn Jahren aufzubewahren; vorbehalten bleiben längere Aufbewahrungsfristen, insbesondere gemäss Art. 40 HMG[^27] und Art. 35 Transplantationsgesetz[^28].
+<sup>3</sup> Die Aufzeichnungen sind während zehn Jahren aufzubewahren; vorbehalten bleiben längere Aufbewahrungsfristen, insbesondere gemäss Art. 40 HMG[^29] und Art. 35 Transplantationsgesetz[^30].
 
 ###### Art. 45a \* 2. bei Einstellung der Tätigkeit
 
@@ -550,7 +572,7 @@ beschliesst:
 
 <sup>2</sup> Dieses ist unter Vorbehalt von Art. 46 Abs. 2 zuständig für die Mitteilung sowie die Aushändigung oder Weiterleitung gemäss Art. 45a. Die Mitteilung an die Patientinnen und Patienten kann durch Veröffentlichung im Amtsblatt oder in weiteren geeigneten Medien erfolgen.
 
-<sup>3</sup> Die Aufwendungen des Amtes werden in der Regel nach der Gebührengesetzgebung[^29] dem Nachlass belastet.
+<sup>3</sup> Die Aufwendungen des Amtes werden in der Regel nach der Gebührengesetzgebung[^31] dem Nachlass belastet.
 
 ###### Art. 45c \* Elektronisches Patientendossier
 
@@ -575,14 +597,14 @@ beschliesst:
 <sup>2</sup> Sie sind vom Berufsgeheimnis befreit:
 
 - 1. bei Einwilligung der oder des Berechtigten;
-- 2. bei schriftlicher Bewilligung der Direktion als Aufsichtsbehörde im Sinne des Schweizerischen Strafgesetzbuches[^30];
+- 2. bei schriftlicher Bewilligung der Direktion als Aufsichtsbehörde im Sinne des Schweizerischen Strafgesetzbuches[^32];
 - 3. \* gegenüber den Strafverfolgungsbehörden in Bezug auf Wahrnehmungen, die auf ein Delikt gegen Leib und Leben, die Freiheit, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lassen;
 - 4. im Rahmen ihrer Meldepflicht gemäss Art. 32;
 - 5. \* …
 
 <sup>3</sup> Sofern die Patientin oder der Patient nicht andere Anweisungen gegeben hat oder aus den Umständen nicht auf einen Geheimhaltungswillen geschlossen werden muss, wird die Einwilligung vermutet für:
 
-- 1. \* Auskünfte an die nächsten Angehörigen und die vertretungsberechtigten Personen gemäss Art. 378 ZGB[^31];
+- 1. \* Auskünfte an die nächsten Angehörigen und die vertretungsberechtigten Personen gemäss Art. 378 ZGB[^33];
 - 2. medizinisch notwendige Auskünfte an Gesundheitsfachpersonen, die zuweisen, mitbehandeln, nachbehandeln oder an der Therapie beteiligt sind.
 
 ###### Art. 48 Nächste Angehörige
@@ -616,7 +638,7 @@ beschliesst:
 
 ###### Art. 51 \* Urteilsunfähige Patientinnen und Patienten
 
-<sup>1</sup> Bei urteilsunfähigen Patientinnen und Patienten richtet sich die Reihenfolge der vertretungsberechtigten Personen, die Behandlung in dringlichen Fällen, die Behandlung einer psychischen Störung und das Einschreiten der Kindes- und Erwachsenenschutzbehörde nach den Art. 378–381 ZGB[^32].
+<sup>1</sup> Bei urteilsunfähigen Patientinnen und Patienten richtet sich die Reihenfolge der vertretungsberechtigten Personen, die Behandlung in dringlichen Fällen, die Behandlung einer psychischen Störung und das Einschreiten der Kindes- und Erwachsenenschutzbehörde nach den Art. 378–381 ZGB[^34].
 
 ###### Art. 52 \* Urteilsfähige, nicht handlungsfähige Patientinnen und Patienten
 
@@ -640,7 +662,7 @@ beschliesst:
 
 <sup>1</sup> Urteilsfähige Patientinnen und Patienten sind auf Antrag vorzeitig zu entlassen, wenn nicht anzunehmen ist, dass sie sich oder andere gefährden.
 
-<sup>2</sup> Die vorzeitige Entlassung umfassend verbeiständeter oder urteilsunfähiger minderjähriger Patientinnen oder Patienten bedarf der Zustimmung der vertretungsberechtigten Person gemäss Art. 378 ZGB[^33]. \*
+<sup>2</sup> Die vorzeitige Entlassung umfassend verbeiständeter oder urteilsunfähiger minderjähriger Patientinnen oder Patienten bedarf der Zustimmung der vertretungsberechtigten Person gemäss Art. 378 ZGB[^35]. \*
 
 <sup>3</sup> Die vorzeitige Entlassung von Patientinnen oder Patienten, die von einer Behörde eingewiesen wurden, ist nur mit deren Zustimmung zulässig.
 
@@ -663,15 +685,15 @@ beschliesst:
 
 <sup>1</sup> Psychisch kranke oder suchtkranke Patientinnen und Patienten, die auf eigenen Wunsch in stationäre Einrichtungen eintreten, haben ihren Willen, sich untersuchen, behandeln und pflegen zu lassen, schriftlich zu erklären.
 
-<sup>2</sup> Die Zurückbehaltung freiwillig eingetretener Personen richtet sich nach Art. 427 ZGB[^34]. \*
+<sup>2</sup> Die Zurückbehaltung freiwillig eingetretener Personen richtet sich nach Art. 427 ZGB[^36]. \*
 
 ###### Art. 59 \* Zwangsweise Einweisung und Entlassung
 
-<sup>1</sup> Für die zwangsweise Einweisung sowie die Entlassung zwangsweise eingewiesener Patientinnen oder Patienten gelten die Bestimmungen des ZGB[^35] über die fürsorgerische Unterbringung.
+<sup>1</sup> Für die zwangsweise Einweisung sowie die Entlassung zwangsweise eingewiesener Patientinnen oder Patienten gelten die Bestimmungen des ZGB[^37] über die fürsorgerische Unterbringung.
 
 ###### Art. 60 \* Einschränkung der Freiheit
 
-<sup>1</sup> Die Voraussetzungen für die Einschränkung der Bewegungsfreiheit, die Protokollierung der Einschränkung sowie die Information darüber richten sich nach Art. 383 f. ZGB[^36].
+<sup>1</sup> Die Voraussetzungen für die Einschränkung der Bewegungsfreiheit, die Protokollierung der Einschränkung sowie die Information darüber richten sich nach Art. 383 f. ZGB[^38].
 
 <sup>2</sup> Der mündliche und schriftliche Verkehr der Patientin oder des Patienten mit ihren Angehörigen und Dritten kann ärztlicher Kontrolle unterstellt und eingeschränkt werden, sofern es zum Schutz der Patientin oder des Patienten sowie von Drittpersonen notwendig ist. Davon ausgenommen ist der Verkehr mit Behörden und Rechtsvertreterinnen oder Rechtsvertretern.
 
@@ -685,7 +707,7 @@ beschliesst:
 
 ###### Art. 62 Transplantation
 
-<sup>1</sup> Die Transplantation von Organen, Geweben oder Zellen richtet sich nach den Bestimmungen des Transplantationsgesetzes[^37].
+<sup>1</sup> Die Transplantation von Organen, Geweben oder Zellen richtet sich nach den Bestimmungen des Transplantationsgesetzes[^39].
 
 <sup>2</sup> Der Regierungsrat regelt die Zuständigkeiten sowie die Organisation und Koordination im Zusammenhang mit Transplantationen.
 
@@ -756,7 +778,7 @@ beschliesst:
 
 ###### Art. 70 Schulärztlicher und schulzahnärztlicher Dienst
 
-<sup>1</sup> Zur Überwachung der gesundheitlichen Verhältnisse und zur Prävention führen die Schulträger schulärztliche und schulzahnärztliche Dienste gemäss dem Volksschulgesetz[^38].
+<sup>1</sup> Zur Überwachung der gesundheitlichen Verhältnisse und zur Prävention führen die Schulträger schulärztliche und schulzahnärztliche Dienste gemäss dem Volksschulgesetz[^40].
 
 <sup>2</sup> Für die kantonalen Schulen obliegt diese Pflicht dem Kanton.
 
@@ -789,13 +811,13 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat:
 
-- 1. sorgt für Impfungen gemäss Art. 21 Abs. 1 lit. c i.V.m. Art. 21 Abs. 2 EpG[^39];
+- 1. sorgt für Impfungen gemäss Art. 21 Abs. 1 lit. c i.V.m. Art. 21 Abs. 2 EpG[^41];
 - 2. erklärt Impfungen gestützt auf Art. 22 EpG für obligatorisch;
 - 3. ordnet gestützt auf Art. 40 EpG Massnahmen gegenüber der Bevölkerung und bestimmten Personengruppen an.
 
 ###### Art. 75 \* Durchführung von Massnahmen
 
-<sup>1</sup> Die Kantonsärztin oder der Kantonsarzt vollzieht alle dem Kanton aufgrund der Epidemiengesetzgebung[^40] zufallenden Aufgaben, soweit diese nicht einer anderen Instanz übertragen sind.
+<sup>1</sup> Die Kantonsärztin oder der Kantonsarzt vollzieht alle dem Kanton aufgrund der Epidemiengesetzgebung[^42] zufallenden Aufgaben, soweit diese nicht einer anderen Instanz übertragen sind.
 
 <sup>2</sup> Die Direktion kann die Durchführung von Massnahmen zur Verhütung und Bekämpfung übertragbarer Krankheiten übertragen an:
 
@@ -813,11 +835,11 @@ beschliesst:
 
 ###### Art. 77a \* Krebsregister 1. allgemein
 
-<sup>1</sup> Der Kanton führt das kantonale Krebsregister nach dem Krebsregistrierungsgesetz[^41] selbständig oder gemeinsam mit anderen Kantonen aufgrund einer Leistungsvereinbarung.
+<sup>1</sup> Der Kanton führt das kantonale Krebsregister nach dem Krebsregistrierungsgesetz[^43] selbständig oder gemeinsam mit anderen Kantonen aufgrund einer Leistungsvereinbarung.
 
 ###### Art. 77b \* 2. Datenbekanntgabe
 
-<sup>1</sup> Die Gemeinden geben den Instanzen, die das kantonale Krebsregister oder das Schweizer Kinderkrebsregister führen, Daten nach Massgabe von Art. 32 Abs. 2 KRG[^42] jährlich unentgeltlich bekannt, soweit dies zum Nachweis der Qualität und zur Ergänzung der für die Registrierung erforderlichen Daten notwendig ist.
+<sup>1</sup> Die Gemeinden geben den Instanzen, die das kantonale Krebsregister oder das Schweizer Kinderkrebsregister führen, Daten nach Massgabe von Art. 32 Abs. 2 KRG[^44] jährlich unentgeltlich bekannt, soweit dies zum Nachweis der Qualität und zur Ergänzung der für die Registrierung erforderlichen Daten notwendig ist.
 
 <sup>2</sup> Die Übermittlung erfolgt über eine gesicherte elektronische Datenverbindung im elektronischen Abrufverfahren
 
@@ -858,7 +880,7 @@ beschliesst:
 
 ###### Art. 80 Herstellungsbewilligung, Meldepflicht
 
-<sup>1</sup> Die Bewilligungspflicht richtet sich nach dem Heilmittelgesetz[^43].
+<sup>1</sup> Die Bewilligungspflicht richtet sich nach dem Heilmittelgesetz[^45].
 
 <sup>2</sup> Bewilligungen zur Herstellung von Arzneimitteln nach Formula magistralis, Formula officinalis oder nach eigener Formel werden auf Antrag der Kantonsapothekerin oder des Kantonsapothekers vom Amt erteilt.
 
@@ -874,7 +896,7 @@ beschliesst:
 
 ###### Art. 83 \* Abgabe und Anwendung verschreibungspflichtiger Arzneimittel
 
-<sup>1</sup> Die Abgabe und Anwendung verschreibungspflichtiger Arzneimittel richtet sich nach Art. 24 HMG[^44] sowie Art. 41 und 42 der eidgenössischen Verordnung über die Arzneimittel (Arzneimittelverordnung, VAM)[^45].
+<sup>1</sup> Die Abgabe und Anwendung verschreibungspflichtiger Arzneimittel richtet sich nach Art. 24 HMG[^46] sowie Art. 41 und 42 der eidgenössischen Verordnung über die Arzneimittel (Arzneimittelverordnung, VAM)[^47].
 
 <sup>2</sup> Die Direktion bestimmt in einer Ausführungsbestimmung die verschreibungspflichtigen Arzneimittel, die von Berufskategorien gemäss Art. 52 VAM angewendet werden dürfen.
 
@@ -892,7 +914,7 @@ beschliesst:
 
 ###### Art. 85 \* Abgabe nicht verschreibungspflichtiger Arzneimitte
 
-<sup>1</sup> Die Abgabe nicht verschreibungspflichtiger Arzneimittel richtet sich nach den Art. 25 HMG[^46] sowie Art. 43 und 44 VAM[^47].
+<sup>1</sup> Die Abgabe nicht verschreibungspflichtiger Arzneimittel richtet sich nach den Art. 25 HMG[^48] sowie Art. 43 und 44 VAM[^49].
 
 ###### Art. 86 \* …
 
@@ -918,7 +940,7 @@ beschliesst:
 
 <sup>1</sup> Beschwerden gegen Verfügungen oder Entscheide, die in Anwendung dieses Erlasses ergehen, haben keine aufschiebende Wirkung.
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^48].
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^50].
 
 <sup>3</sup> Vorbehalten bleiben die Rechtsmittel der Spezialgesetzgebung.
 
@@ -938,7 +960,7 @@ beschliesst:
 
 ###### Art. 92 Änderung des Sozialhilfegesetzes
 
-<sup>1</sup> Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^49] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^51] wird wie folgt geändert: …
 
 ###### Art. 93 Übergangsbestimmungen
 
@@ -966,32 +988,36 @@ beschliesst:
 
 ###### Art. 93b \* 2. Investitionsbeiträge an Pflegeheime
 
-<sup>1</sup> Wurden an Pflegeheime vor Inkrafttreten der Änderung vom 22. Oktober 2014 Investitionsbeiträge ausgerichtet, gelten für diese Beiträge weiterhin die Bestimmungen des Gesetzes vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^50] und der Vollziehungsverordnung vom 28. Mai 1991 zum Sozialhilfegesetz betreffend die Leistungen von Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2)[^51], insbesondere die Bestimmungen zur Zweckentfremdung.
+<sup>1</sup> Wurden an Pflegeheime vor Inkrafttreten der Änderung vom 22. Oktober 2014 Investitionsbeiträge ausgerichtet, gelten für diese Beiträge weiterhin die Bestimmungen des Gesetzes vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^52] und der Vollziehungsverordnung vom 28. Mai 1991 zum Sozialhilfegesetz betreffend die Leistungen von Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2)[^53], insbesondere die Bestimmungen zur Zweckentfremdung.
 
 ###### Art. 93c \* 3. bedingt rückzahlbare, zinslose Darlehen an Heime für Betagte
 
-<sup>1</sup> Wurden an Heime für Betagte vor Inkrafttreten der Änderung vom 22. Oktober 2014 bedingt rückzahlbare, zinslose Darlehen ausgerichtet, gelten unter Vorbehalt von Abs. 2 und 3 weiterhin die Bestimmungen des Gesetzes vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^52] und der Vollziehungsverordnung vom 28. Mai 1991 zum Sozialhilfegesetz betreffend die Leistungen von Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2)[^53].
+<sup>1</sup> Wurden an Heime für Betagte vor Inkrafttreten der Änderung vom 22. Oktober 2014 bedingt rückzahlbare, zinslose Darlehen ausgerichtet, gelten unter Vorbehalt von Abs. 2 und 3 weiterhin die Bestimmungen des Gesetzes vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^54] und der Vollziehungsverordnung vom 28. Mai 1991 zum Sozialhilfegesetz betreffend die Leistungen von Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2)[^55].
 
 <sup>2</sup> Die bisherigen Bestimmungen kommen nur für diejenigen Pflegebetten zur Anwendung, die vor Inkrafttreten dieses Gesetzes erstellt wurden.
 
-<sup>3</sup> Die Amortisation der Darlehen hat ab Inkrafttreten der Änderung vom 22. Oktober 2014 in jährlichen Raten zu erfolgen. Die Raten sind derart zu bemessen, dass die Darlehen per 31. Dezember 2032 vollständig getilgt sind. § 16 der Sozialhilfeverordnung 2[^54] ist nicht mehr anwendbar.
+<sup>3</sup> Die Amortisation der Darlehen hat ab Inkrafttreten der Änderung vom 22. Oktober 2014 in jährlichen Raten zu erfolgen. Die Raten sind derart zu bemessen, dass die Darlehen per 31. Dezember 2032 vollständig getilgt sind. § 16 der Sozialhilfeverordnung 2[^56] ist nicht mehr anwendbar.
 
 ###### Art. 93d \* 4. Investitionsdarlehen an Ersatzbauten
 
-<sup>1</sup> An Ersatzbauten von Leistungserbringern, die gemäss Art. 62 ff. des Gesetzes vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^55] bedingt rückzahlbare, zinslose Darlehen erhalten haben, werden einmalig Investitionsdarlehen gemäss Art. 41a ff. ausgerichtet.
+<sup>1</sup> An Ersatzbauten von Leistungserbringern, die gemäss Art. 62 ff. des Gesetzes vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^57] bedingt rückzahlbare, zinslose Darlehen erhalten haben, werden einmalig Investitionsdarlehen gemäss Art. 41a ff. ausgerichtet.
 
 <sup>2</sup> Die bei Gewährung der Investitionsdarlehen bestehende Restschuld aus dem bedingt rückzahlbaren, zinslosen Darlehen ist mit Inbetriebnahme des Ersatzbaus dem Kanton zurückzuzahlen.
 
 <sup>3</sup> Der Anspruch auf Investitionsdarlehen erlischt, wenn nicht binnen fünf Jahren nach Inkrafttreten der Änderung vom 22. Oktober 2014 eine rechtskräftige Baubewilligung für die Ersatzbaute vorliegt. Bei Erlöschen des Anspruchs sind bereits geleistete Investitionsdarlehen zurückzuzahlen.
 
+###### Art. 93e \* Übergangsbestimmung zur Änderung vom 25. März 2026
+
+<sup>1</sup> Vor dem Inkrafttreten der Änderung des Gesundheitsgesetzes[^58] vom 25. März 2026 erteilte Berufsausübungsbewilligungen für komplementärmedizinische Tätigkeiten in den Bereichen Ayurveda-Medizin, Homöopathie, Traditionelle chinesische Medizin (TCM) und traditionelle europäische Naturheilkunde erlöschen sieben Jahre nach dem Inkrafttreten dieser Änderung, sofern nicht ein eidgenössisches Diplom als Naturheilpraktikerin oder Naturheilpraktiker in einer der obgenannten Fachrichtung vorgewiesen werden kann.
+
 ###### Art. 94 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
 
-- 1. das Gesetz vom 29. April 1973 über das Gesundheitswesen (Gesundheitsgesetz)[^56];
-- 2. die Verordnung vom 10. Dezember 1997 über die Berufe der Gesundheitspflege (Gesundheitsverordnung)[^57];
-- 3. die Vollziehungsverordnung vom 27. März 1981 zum Gesetz über das Kantonsspital (Spitalverordnung)[^58];
-- 4. Art. 3 Abs. 2 Ziff. 3 und Art. 8 Abs. 1 des Gesetzes vom 27. April 1969 über das Veterinärwesen[^59].
+- 1. das Gesetz vom 29. April 1973 über das Gesundheitswesen (Gesundheitsgesetz)[^59];
+- 2. die Verordnung vom 10. Dezember 1997 über die Berufe der Gesundheitspflege (Gesundheitsverordnung)[^60];
+- 3. die Vollziehungsverordnung vom 27. März 1981 zum Gesetz über das Kantonsspital (Spitalverordnung)[^61];
+- 4. Art. 3 Abs. 2 Ziff. 3 und Art. 8 Abs. 1 des Gesetzes vom 27. April 1969 über das Veterinärwesen[^62].
 
 ###### Art. 95 Inkrafttreten
 
@@ -999,7 +1025,7 @@ beschliesst:
 
 <sup>2</sup> Es ist betreffend die Bestimmungen zu den Heilmitteln dem Bund zur Kenntnis zu bringen.
 
-<sup>3</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^60] fest.
+<sup>3</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^63] fest.
 
 A 2007, 889; A 2008, 1943, 1944, 2127; A 2009, 199
 
@@ -1086,6 +1112,36 @@ A 2007, 889; A 2008, 1943, 1944, 2127; A 2009, 199
 | 24.04.2024 | 01.07.2024 | Art. 40 Abs. 1a | eingefügt | 2024-018 |
 | 27.11.2024 | 01.03.2025 | Art. 32 Abs. 2 | geändert | 2025-008 |
 | 27.11.2024 | 01.03.2025 | Art. 47 Abs. 2, 3. | geändert | 2025-008 |
+| 25.03.2026 | 01.07.2026 | Ingress | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 12c | Titel geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 12c Abs. 1a | eingefügt | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 19 Abs. 1, 1. | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 19 Abs. 1, 2. | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 19 Abs. 1, 3. | aufgehoben | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 19 Abs. 3 | eingefügt | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 20 | Titel geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 20 Abs. 1 | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 20 Abs. 1, 3., b) | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 21 Abs. 1, 5. | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 23 Abs. 1 | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 27 | Titel geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 27 Abs. 1, 1. | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 27 Abs. 1, 2. | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 27 Abs. 1, 3. | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 27 Abs. 1, 4. | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 27 Abs. 1, 5. | eingefügt | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 27 Abs. 1, 6. | eingefügt | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 27 Abs. 1, 7. | eingefügt | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 27 Abs. 1, 8. | eingefügt | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 27 Abs. 2 | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 28 Abs. 1 | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 29 Abs. 1 | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 29 Abs. 2 | eingefügt | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 32 Abs. 1 | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 32 Abs. 2 | geändert | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 43b | eingefügt | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 43c | eingefügt | 2026-027 |
+| 25.03.2026 | 01.07.2026 | Art. 93e | eingefügt | 2026-027 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1093,6 +1149,7 @@ A 2007, 889; A 2008, 1943, 1944, 2127; A 2009, 199
 |---|---|---|---|---|
 | Erlass | 30.05.2007 | 01.03.2009 | Erstfassung | A 2007, 889; A 2008, 1943, 1944, 2127; A 2009, 199 |
 | Erlasstitel | 25.09.2019 | 01.01.2020 | geändert | A 2019, 1624, 2215 |
+| Ingress | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
 | Art. 3 Abs. 1, 4a. | 20.04.2016 | 01.07.2016 | eingefügt | A 2016, 707 |
 | Art. 5 Abs. 1 | 20.04.2016 | 01.07.2016 | geändert | A 2016, 707 |
 | Art. 7a | 20.04.2016 | 01.07.2016 | totalrevidiert | A 2016, 707 |
@@ -1100,18 +1157,44 @@ A 2007, 889; A 2008, 1943, 1944, 2127; A 2009, 199
 | Art. 12a | 20.04.2016 | 01.07.2016 | eingefügt | A 2016, 707 |
 | Art. 12b | 20.04.2016 | 01.07.2016 | eingefügt | A 2016, 707 |
 | Art. 12c | 25.09.2019 | 01.01.2020 | eingefügt | A 2019, 1624, 2215 |
+| Art. 12c | 25.03.2026 | 01.07.2026 | Titel geändert | 2026-027 |
+| Art. 12c Abs. 1a | 25.03.2026 | 01.07.2026 | eingefügt | 2026-027 |
 | Art. 12d | 25.09.2019 | 01.01.2020 | eingefügt | A 2019, 1624, 2215 |
 | Art. 12e | 25.09.2019 | 01.01.2020 | eingefügt | A 2019, 1624, 2215 |
 | Art. 14 Abs. 1, 6. | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
 | Art. 18 Abs. 1 | 25.09.2019 | 01.01.2020 | geändert | A 2019, 1624, 2215 |
 | Art. 19 | 25.09.2019 | 01.01.2020 | totalrevidiert | A 2019, 1624, 2215 |
+| Art. 19 Abs. 1, 1. | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
+| Art. 19 Abs. 1, 2. | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
+| Art. 19 Abs. 1, 3. | 25.03.2026 | 01.07.2026 | aufgehoben | 2026-027 |
+| Art. 19 Abs. 3 | 25.03.2026 | 01.07.2026 | eingefügt | 2026-027 |
+| Art. 20 | 25.03.2026 | 01.07.2026 | Titel geändert | 2026-027 |
+| Art. 20 Abs. 1 | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
 | Art. 20 Abs. 1, 3. | 25.09.2019 | 01.01.2020 | geändert | A 2019, 1624, 2215 |
+| Art. 20 Abs. 1, 3., b) | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
 | Art. 21 Abs. 1 | 25.09.2019 | 01.01.2020 | geändert | A 2019, 1624, 2215 |
+| Art. 21 Abs. 1, 5. | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
+| Art. 23 Abs. 1 | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
 | Art. 26 Abs. 4 | 25.09.2019 | 01.01.2020 | geändert | A 2019, 1624, 2215 |
+| Art. 27 | 25.03.2026 | 01.07.2026 | Titel geändert | 2026-027 |
+| Art. 27 Abs. 1, 1. | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
 | Art. 27 Abs. 1, 2. | 20.04.2016 | 01.07.2016 | geändert | A 2016, 707 |
+| Art. 27 Abs. 1, 2. | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
+| Art. 27 Abs. 1, 3. | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
+| Art. 27 Abs. 1, 4. | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
+| Art. 27 Abs. 1, 5. | 25.03.2026 | 01.07.2026 | eingefügt | 2026-027 |
+| Art. 27 Abs. 1, 6. | 25.03.2026 | 01.07.2026 | eingefügt | 2026-027 |
+| Art. 27 Abs. 1, 7. | 25.03.2026 | 01.07.2026 | eingefügt | 2026-027 |
+| Art. 27 Abs. 1, 8. | 25.03.2026 | 01.07.2026 | eingefügt | 2026-027 |
+| Art. 27 Abs. 2 | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
+| Art. 28 Abs. 1 | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
+| Art. 29 Abs. 1 | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
+| Art. 29 Abs. 2 | 25.03.2026 | 01.07.2026 | eingefügt | 2026-027 |
 | Art. 32 | 20.04.2016 | 01.07.2016 | Titel geändert | A 2016, 707 |
+| Art. 32 Abs. 1 | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
 | Art. 32 Abs. 2 | 20.04.2016 | 01.07.2016 | geändert | A 2016, 707 |
 | Art. 32 Abs. 2 | 27.11.2024 | 01.03.2025 | geändert | 2025-008 |
+| Art. 32 Abs. 2 | 25.03.2026 | 01.07.2026 | geändert | 2026-027 |
 | Art. 37 | 20.04.2016 | 01.07.2016 | totalrevidiert | A 2016, 707 |
 | Art. 37a | 20.04.2016 | 01.07.2016 | eingefügt | A 2016, 707 |
 | Art. 37b | 20.04.2016 | 01.07.2016 | eingefügt | A 2016, 707 |
@@ -1129,6 +1212,8 @@ A 2007, 889; A 2008, 1943, 1944, 2127; A 2009, 199
 | Art. 41f | 22.10.2014 | 01.01.2015 | eingefügt | A 2014, 1856, A 2015, 52 |
 | Art. 41g | 22.10.2014 | 01.01.2015 | eingefügt | A 2014, 1856, A 2015, 52 |
 | Art. 43a | 20.04.2016 | 01.07.2016 | eingefügt | A 2016, 707 |
+| Art. 43b | 25.03.2026 | 01.07.2026 | eingefügt | 2026-027 |
+| Art. 43c | 25.03.2026 | 01.07.2026 | eingefügt | 2026-027 |
 | Art. 45 | 20.04.2016 | 01.07.2016 | totalrevidiert | A 2016, 707 |
 | Art. 45a | 20.04.2016 | 01.07.2016 | eingefügt | A 2016, 707 |
 | Art. 45b | 20.04.2016 | 01.07.2016 | totalrevidiert | A 2016, 707 |
@@ -1170,6 +1255,7 @@ A 2007, 889; A 2008, 1943, 1944, 2127; A 2009, 199
 | Art. 93b | 22.10.2014 | 01.01.2015 | eingefügt | A 2014, 1856, A 2015, 52 |
 | Art. 93c | 22.10.2014 | 01.01.2015 | eingefügt | A 2014, 1856, A 2015, 52 |
 | Art. 93d | 22.10.2014 | 01.01.2015 | eingefügt | A 2014, 1856, A 2015, 52 |
+| Art. 93e | 25.03.2026 | 01.07.2026 | eingefügt | 2026-027 |
 
 [^1]: SR 811.11
 [^2]: SR 935.81
@@ -1186,48 +1272,51 @@ A 2007, 889; A 2008, 1943, 1944, 2127; A 2009, 199
 [^13]: NG 742.1
 [^14]: SR 832.10
 [^15]: NG 312.1, 312.11
-[^16]: SR 811.11
-[^17]: SR 935.81
-[^18]: SR 811.21
-[^19]: SR 811.11
-[^20]: SR 935.81
-[^21]: SR 811.21
-[^22]: SR 832.10
-[^23]: SR 811.11
-[^24]: SR 935.81
-[^25]: SR 811.21
-[^26]: SR 832.10
-[^27]: SR 812.21
-[^28]: SR 810.21
-[^29]: NG 265.5
-[^30]: SR 311.0
-[^31]: SR 210
-[^32]: SR 210
+[^16]: https://www.siwf.ch/
+[^17]: SR 811.11
+[^18]: SR 935.81
+[^19]: SR 811.21
+[^20]: SR 811.11
+[^21]: SR 935.81
+[^22]: SR 811.21
+[^23]: SR 832.10
+[^24]: NG 311.5
+[^25]: SR 811.11
+[^26]: SR 935.81
+[^27]: SR 811.21
+[^28]: SR 832.10
+[^29]: SR 812.21
+[^30]: SR 810.21
+[^31]: NG 265.5
+[^32]: SR 311.0
 [^33]: SR 210
 [^34]: SR 210
 [^35]: SR 210
 [^36]: SR 210
-[^37]: BBl 2004 5453
-[^38]: NG 312.1, 312.11
-[^39]: SR 818.101
-[^40]: SR 818.101
-[^41]: SR 818.33
-[^42]: SR 818.33
-[^43]: SR 812.21
-[^44]: SR 812.21
-[^45]: SR 812.212.21
+[^37]: SR 210
+[^38]: SR 210
+[^39]: BBl 2004 5453
+[^40]: NG 312.1, 312.11
+[^41]: SR 818.101
+[^42]: SR 818.101
+[^43]: SR 818.33
+[^44]: SR 818.33
+[^45]: SR 812.21
 [^46]: SR 812.21
 [^47]: SR 812.212.21
-[^48]: NG 265.1
-[^49]: NG 761.1, A 1997, 165, 626
-[^50]: NG 761.1, A 1997, 165, 626
-[^51]: A 1991, 991, 1588
+[^48]: SR 812.21
+[^49]: SR 812.212.21
+[^50]: NG 265.1
+[^51]: NG 761.1, A 1997, 165, 626
 [^52]: NG 761.1, A 1997, 165, 626
 [^53]: A 1991, 991, 1588
-[^54]: A 1991, 991, 1588
-[^55]: NG 761.1, A 1997, 165, 626
-[^56]: A 1973, 673
-[^57]: A 1997, 2125; A 1998, 261
-[^58]: A 1981, 394, 730
-[^59]: NG 826.1
-[^60]: Volksabstimmung vom 28. September 2008, A 2008, 1943, 1944, 2127; A 2009, 199; Datum des Inkrafttretens: 1. März 2009
+[^54]: NG 761.1, A 1997, 165, 626
+[^55]: A 1991, 991, 1588
+[^56]: A 1991, 991, 1588
+[^57]: NG 761.1, A 1997, 165, 626
+[^58]: NG 711.1
+[^59]: A 1973, 673
+[^60]: A 1997, 2125; A 1998, 261
+[^61]: A 1981, 394, 730
+[^62]: NG 826.1
+[^63]: Volksabstimmung vom 28. September 2008, A 2008, 1943, 1944, 2127; A 2009, 199; Datum des Inkrafttretens: 1. März 2009
