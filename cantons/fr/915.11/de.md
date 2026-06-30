@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "915.11"
 title: "Verordnung zur Unterstützung von Anlagen zur Abwärmenutzung in der Landwirtschaft"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/915.11/versions/7675/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/915.11/versions/8546/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34126"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zur Unterstützung von Anlagen zur Abwärmenutzung in der Landwirtschaft
 
-vom 12.12.2022 (Fassung in Kraft getreten am 01.01.2023)
+vom 12.12.2022 (Fassung in Kraft getreten am 01.07.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -66,7 +66,7 @@ beschliesst:
 
 ###### Art. 6 Gesuch
 
-<sup>1</sup> Die Gesuchstellerin oder der Gesuchsteller muss das Unterstützungsgesuch bis zum 28. Februar 2026 einreichen.
+<sup>1</sup> Die Gesuchstellerin oder der Gesuchsteller muss das Unterstützungsgesuch bis zum 1. Dezember 2026 einreichen.
 
 <sup>2</sup> Das Gesuch ist nur gültig, wenn es mit dem entsprechenden Formular auf der Website von Grangeneuve gestellt wird. Es muss unterzeichnet und zusammen mit den erforderlichen Anhängen eingereicht werden.
 
@@ -113,9 +113,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 12.12.2022 | Erlass | Grunderlass | 01.01.2023 | 2022_135 |
+| 31.03.2026 | Art. 6 Abs. 1 | geändert | 01.07.2026 | 2026_033 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.12.2022 | 01.01.2023 | 2022_135 |
+| Art. 6 Abs. 1 | geändert | 31.03.2026 | 01.07.2026 | 2026_033 |
