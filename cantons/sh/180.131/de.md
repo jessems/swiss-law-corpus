@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.131"
 title: "Verordnung über die Ausrichtung einer Übergangsrente bei vorzeitigem Rücktritt aus dem Staatsdienst"
 lang: "de"
-version: "2026-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.131/versions/2039/show_as_json"
+version: "2026-07-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.131/versions/2120/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14844"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Ausrichtung einer Übergangsrente bei vorzeitigem Rücktrit
 
 (Übergangsrentenverordnung, ÜRV)
 
-Vom 17.02.2015 (Stand 01.01.2026)
+Vom 17.02.2015 (Stand 01.07.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -56,6 +56,8 @@ beschliesst:
 <sup>5</sup> Personen, die eine Übergangsrente beziehen und als Nichterwerbstätige der AHV-Beitragspflicht unterstehen, erhalten einen Zuschlag in der Höhe von 20% der ausbezahlten Übergangsrente. Jede Erwerbstätigkeit muss dem Arbeitgeber gemeldet werden. Zu Unrecht bezogene Leistungen müssen zurückbezahlt werden.
 
 <sup>6</sup> Bei Pensionierung auf einem Teilpensum oder für Teilzeitbeschäftigte wird der entsprechende Bruchteil erbracht. Bei der Totalpensionierung wird auf den Durchschnitt der Pensen in den letzten fünf Jahren abgestellt. Dabei bleiben Pensumsreduktionen nach zurückgelegtem 60. Altersjahr unberücksichtigt. Während eines bezahlten oder unbezahlten Urlaubes zählt der Beschäftigungsgrad unmittelbar vor Antritt des Urlaubes.
+
+<sup>7</sup> Die Ausrichtung der 13. Übergangsrente erfolgt entsprechend den Bestimmungen zu Art. 34ter AHVG. \*
 
 ###### § 4 Kostentragung
 
@@ -110,6 +112,7 @@ Abl. 2015, S. 425
 | 02.12.2025 | 01.01.2026 | § 3 Abs. 1 | geändert | 2025-28 |
 | 02.12.2025 | 01.01.2026 | § 3 Abs. 2 | geändert | 2025-28 |
 | 02.12.2025 | 01.01.2026 | § 3 Abs. 3 | geändert | 2025-28 |
+| 30.06.2026 | 01.07.2026 | § 3 Abs. 7 | eingefügt | 2026-21 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -135,5 +138,6 @@ Abl. 2015, S. 425
 | § 3 Abs. 3, Tabelle, "Fr. 61'952.00–Fr. 66'809.00" / "jährliche Zulage" | 25.02.2025 | 01.01.2025 | geändert | 2025-02 |
 | § 3 Abs. 3, Tabelle, "Fr. 66'810.00–Fr. 71'669.00" | 25.02.2025 | 01.01.2025 | umbenannt | 2025-02 |
 | § 3 Abs. 3, Tabelle, "Fr. 66'810.00–Fr. 71'669.00" / "jährliche Zulage" | 25.02.2025 | 01.01.2025 | geändert | 2025-02 |
+| § 3 Abs. 7 | 30.06.2026 | 01.07.2026 | eingefügt | 2026-21 |
 
 [^1]: Amtsblatt 2015, S. 425.
