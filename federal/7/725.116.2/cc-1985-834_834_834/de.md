@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/834_834_834"
 title: "Bundesgesetz vom 22. März 1985 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel (MinVG)"
 short: "MinVG"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20260101-de-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20260701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Verwendung der zweckgebundenen Mineralölsteuer und w
 
 (MinVG)<sup>[^1]</sup>
 
-vom 22. März 1985 (Stand am 1. Januar 2026)
+vom 22. März 1985 (Stand am 1. Juli 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -306,25 +306,31 @@ Die im Voranschlag eingestellten Beiträge an Massnahmen zur Verbesserung der Ve
 
 ### 1. Abschnitt: Beiträge an Anschlussgleise sowie zur Förderung des kombinierten Verkehrs und des Transports begleiteter Motorfahrzeuge[^48]
 
-###### Art. 18[^49]
+###### Art. 18[^49] Grundsatz[^50]
 
-<sup>1</sup> Der Bund kann aus verkehrs- und umweltpolitischen Gründen Beiträge an die Kosten des Baus, der Erweiterung und der Erneuerung von Umschlags- und Verladeanlagen nach Artikel 2 Buchstabe c des Gütertransportgesetzes vom 21. März 2025[^50] (GüTG) ausrichten sowie Investitions- und Betriebsbeiträge zur Förderung des kombinierten Verkehrs und des Transports begleiteter Motorfahrzeuge auf Eisenbahnen leisten.[^51]
+<sup>1</sup> Der Bund kann aus verkehrs- und umweltpolitischen Gründen Beiträge an die Kosten des Baus, der Erweiterung und der Erneuerung von Umschlags- und Verladeanlagen nach Artikel 2 Buchstabe c des Gütertransportgesetzes vom 21. März 2025[^51] (GüTG) ausrichten sowie Investitions- und Betriebsbeiträge zur Förderung des kombinierten Verkehrs und des Transports begleiteter Motorfahrzeuge auf Eisenbahnen leisten.[^52]
 
 <sup>2</sup> Die Beiträge werden ausgerichtet, soweit die Eigenwirtschaftlichkeit nicht erreicht werden kann. Der Bund achtet dabei auf die Sicherstellung eines diskriminierungsfreien Betriebs.
 
 <sup>3</sup> Beiträge an den Transport begleiteter Motorfahrzeuge werden ausgerichtet, soweit dadurch Tarifverbilligungen ermöglicht werden.
 
-<sup>4</sup> Die Artikel 10−12 GüTG sind anwendbar.[^52]
+<sup>4</sup> Die Artikel 10−12 GüTG sind anwendbar.[^53]
 
-###### Art. 19und 20[^53]
+###### Art. 19[^54] Bürgschaften für die Beschaffung von Betriebsmitteln für den Transport begleiteter Motorfahrzeuge auf Eisenbahnen
+
+<sup>1</sup> Beschafft ein Unternehmen mit oder ohne bestellten Betrieb Betriebsmittel für den Transport begleiteter Motorfahrzeuge auf Eisenbahnen, so kann der Bund der Gläubigerin eine Bürgschaft gewähren, wenn dies in seinem Interesse ist.
+
+<sup>2</sup> Das Bundesamt für Verkehr regelt die Form und die Bedingungen der Bürgschaften.
+
+###### Art. 20[^55]
 
 ### 2. Abschnitt: …
 
-###### Art. 21 und 22[^54]
+###### Art. 21 und 22[^56]
 
 ### 3. Abschnitt: …
 
-###### Art. 23 und 24[^55]
+###### Art. 23 und 24[^57]
 
 ### 4. Abschnitt: Beiträge an strassenverkehrsbedingte Umweltschutzmassnahmen
 
@@ -340,13 +346,13 @@ Der Bund leistet Beiträge an die Kosten der nach der Bundesgesetzgebung über d
 
 <sup>3</sup> An Kosten von Massnahmen zur Behebung von Waldschäden und zur Wiederherstellung von Wäldern beteiligt sich der Bund anteilsmässig, soweit sie durch den motorisierten Verkehr mitverursacht werden.
 
-###### Art. 27[^56] Verhältnis zu anderen Anteilen und Beiträgen
+###### Art. 27[^58] Verhältnis zu anderen Anteilen und Beiträgen
 
-Beim Bau und Ausbau der Nationalstrassen und bei der Fertigstellung des beschlossenen Nationalstrassennetzes[^57] sind die erforderlichen Umweltschutzmassnahmen nach Artikel 25 Bestandteil des Projektes. Bei den Hauptstrassen sind die Kosten dieser Massnahmen mit den Globalbeiträgen abgegolten.
+Beim Bau und Ausbau der Nationalstrassen und bei der Fertigstellung des beschlossenen Nationalstrassennetzes[^59] sind die erforderlichen Umweltschutzmassnahmen nach Artikel 25 Bestandteil des Projektes. Bei den Hauptstrassen sind die Kosten dieser Massnahmen mit den Globalbeiträgen abgegolten.
 
 ### 5. Abschnitt: Beiträge an strassenverkehrsbedingte Landschaftsschutzmassnahmen
 
-###### Art. 28[^58] Grundsatz
+###### Art. 28[^60] Grundsatz
 
 Der Bund leistet Beiträge an die Kosten von durch den motorisierten Strassenverkehr bedingten Massnahmen zur Erhaltung, Schonung oder Wiederherstellung von schützenswerten Landschaften mit Einschluss der Denkmäler.
 
@@ -356,9 +362,9 @@ Der Bund leistet Beiträge an die Kosten von durch den motorisierten Strassenver
 
 <sup>2</sup> Der Bundesrat teilt nach Anhören der Kantone die Mittel für die Beiträge nach der sachlichen und zeitlichen Dringlichkeit zu.
 
-###### Art. 30[^59] Verhältnis zu anderen Anteilen und Beiträgen
+###### Art. 30[^61] Verhältnis zu anderen Anteilen und Beiträgen
 
-Beim Bau und Ausbau der Nationalstrassen und bei der Fertigstellung des beschlossenen Nationalstrassennetzes[^60] sind die erforderlichen Landschaftsschutzmassnahmen nach Artikel 28 Bestandteil des Projektes. Bei den Hauptstrassen sind die Kosten dieser Massnahmen mit den Globalbeiträgen abgegolten.
+Beim Bau und Ausbau der Nationalstrassen und bei der Fertigstellung des beschlossenen Nationalstrassennetzes[^62] sind die erforderlichen Landschaftsschutzmassnahmen nach Artikel 28 Bestandteil des Projektes. Bei den Hauptstrassen sind die Kosten dieser Massnahmen mit den Globalbeiträgen abgegolten.
 
 ### 6. Abschnitt: Beiträge an Schutzbauten gegen Naturgewalten längs Strassen
 
@@ -366,49 +372,49 @@ Beim Bau und Ausbau der Nationalstrassen und bei der Fertigstellung des beschlos
 
 <sup>1</sup> Der Bund leistet Beiträge an die Kosten von Aufforstungen, Lawinen-, Erdrutsch- und Steinschlagverbauungen, Galerien, Wildbachverbauungen und Gewässerkorrektionen, die zum Schutze von dem motorisierten Verkehr geöffneten Strassen sowie von Eisenbahnanlagen, die während eines Teiles des Jahres anstelle der Strasse den motorisierten Verkehr aufnehmen, gegen Naturgewalten erforderlich sind.
 
-<sup>2</sup> Er leistet Beiträge an Tunnels und Galerien nur, soweit sie dem Schutz von National- und Hauptstrassen dienen.[^61]
+<sup>2</sup> Er leistet Beiträge an Tunnels und Galerien nur, soweit sie dem Schutz von National- und Hauptstrassen dienen.[^63]
 
-<sup>3</sup> An Schutzmassnahmen, welche die übrigen Strassen selber betreffen (Galerien, Tunnels, Strassenverschiebungen, Entwässerungen usw.), werden keine Beiträge geleistet.[^62]
+<sup>3</sup> An Schutzmassnahmen, welche die übrigen Strassen selber betreffen (Galerien, Tunnels, Strassenverschiebungen, Entwässerungen usw.), werden keine Beiträge geleistet.[^64]
 
 ###### Art. 32 Höhe der Beiträge
 
-<sup>1</sup> Die Beiträge des Bundes bemessen sich nach den Bestimmungen des Waldgesetzes vom 4. Oktober 1991[^63] und des Wasserbaugesetzes vom 21. Juni 1991[^64].[^65]
+<sup>1</sup> Die Beiträge des Bundes bemessen sich nach den Bestimmungen des Waldgesetzes vom 4. Oktober 1991[^65] und des Wasserbaugesetzes vom 21. Juni 1991[^66].[^67]
 
 <sup>2</sup> Der Bundesrat teilt nach Anhören der Kantone die Mittel für die Beiträge nach der sachlichen und zeitlichen Dringlichkeit zu.
 
-###### Art. 33[^66] Verhältnis zu anderen Anteilen und Beiträgen
+###### Art. 33[^68] Verhältnis zu anderen Anteilen und Beiträgen
 
-Beim Bau und Ausbau der Nationalstrassen und bei der Fertigstellung des beschlossenen Nationalstrassennetzes[^67] sind die erforderlichen Schutzbauten gegen Naturgewalten nach Artikel 31 Bestandteil des Projektes. Bei den Hauptstrassen sind die Kosten dieser Schutzbauten mit den Globalbeiträgen abgegolten.
+Beim Bau und Ausbau der Nationalstrassen und bei der Fertigstellung des beschlossenen Nationalstrassennetzes[^69] sind die erforderlichen Schutzbauten gegen Naturgewalten nach Artikel 31 Bestandteil des Projektes. Bei den Hauptstrassen sind die Kosten dieser Schutzbauten mit den Globalbeiträgen abgegolten.
 
 ## 6. Kapitel: Nicht werkgebundene Beiträge
 
-###### Art. 34 Allgemeine Beiträge[^68]
+###### Art. 34 Allgemeine Beiträge[^70]
 
 <sup>1</sup>
 
-Die allgemeinen Beiträge an die Kosten der dem Motorfahrzeugverkehr geöffneten Strassen bemessen sich nach:[^69]
+Die allgemeinen Beiträge an die Kosten der dem Motorfahrzeugverkehr geöffneten Strassen bemessen sich nach:[^71]
 
-- a.[^70] der Länge der dem Motorfahrzeugverkehr geöffneten Strassen ohne Nationalstrassen;
+- a.[^72] der Länge der dem Motorfahrzeugverkehr geöffneten Strassen ohne Nationalstrassen;
 - b. den Strassenlasten der Kantone;
-- [tab] c. und d. …[^71]
+- [tab] c. und d. …[^73]
 
-<sup>2</sup> In Härtefällen können finanz- oder bevölkerungsschwachen Kantonen, die durch die Erstellung, die Erneuerung, den baulichen und den betrieblichen Unterhalt von Strassen sowie die polizeiliche Verkehrsüberwachung und Verkehrsregelung besonders belastet werden, zusätzliche Beiträge gewährt werden.[^72]
+<sup>2</sup> In Härtefällen können finanz- oder bevölkerungsschwachen Kantonen, die durch die Erstellung, die Erneuerung, den baulichen und den betrieblichen Unterhalt von Strassen sowie die polizeiliche Verkehrsüberwachung und Verkehrsregelung besonders belastet werden, zusätzliche Beiträge gewährt werden.[^74]
 
-<sup>3</sup> Der Bundesrat hört die Kantone vor dem Erlass der Ausführungsbestimmungen an.[^73]
+<sup>3</sup> Der Bundesrat hört die Kantone vor dem Erlass der Ausführungsbestimmungen an.[^75]
 
-<sup>4</sup> Die Kantone verwenden die Beiträge für Strassenaufgaben.[^74]
+<sup>4</sup> Die Kantone verwenden die Beiträge für Strassenaufgaben.[^76]
 
-###### Art. 35 Beiträge an Kantone ohne Nationalstrassen[^75]
+###### Art. 35 Beiträge an Kantone ohne Nationalstrassen[^77]
 
-<sup>1</sup> …[^76]
+<sup>1</sup> …[^78]
 
-<sup>2</sup> Die Kantone, durch deren Gebiet keine Nationalstrassen führen, erhalten jährliche Ausgleichsbeiträge. Diese bemessen sich nach der Länge der dem Motorfahrzeugverkehr geöffneten Strassen und den Strassenlasten dieser Kantone.[^77]
+<sup>2</sup> Die Kantone, durch deren Gebiet keine Nationalstrassen führen, erhalten jährliche Ausgleichsbeiträge. Diese bemessen sich nach der Länge der dem Motorfahrzeugverkehr geöffneten Strassen und den Strassenlasten dieser Kantone.[^79]
 
-<sup>2bis</sup> Werden bestehende Strassen neu ins Nationalstrassennetz aufgenommen, so werden dem betreffenden Kanton die Ausgleichsbeiträge solange ausgerichtet, bis auf seinem Kantonsgebiet auf diesen Strassen substanzielle Ausbauten in Betrieb genommen werden.[^78]
+<sup>2bis</sup> Werden bestehende Strassen neu ins Nationalstrassennetz aufgenommen, so werden dem betreffenden Kanton die Ausgleichsbeiträge solange ausgerichtet, bis auf seinem Kantonsgebiet auf diesen Strassen substanzielle Ausbauten in Betrieb genommen werden.[^80]
 
 <sup>3</sup> Der Bundesrat ordnet die Einzelheiten nach Anhören dieser Kantone.
 
-<sup>4</sup> Die Kantone verwenden die Beiträge für Strassenaufgaben.[^79]
+<sup>4</sup> Die Kantone verwenden die Beiträge für Strassenaufgaben.[^81]
 
 ## 7. Kapitel: Strassenrechnung und Forschung im Strassenwesen
 
@@ -422,9 +428,9 @@ Die allgemeinen Beiträge an die Kosten der dem Motorfahrzeugverkehr geöffneten
 
 <sup>1</sup> Der Bund fördert Forschungsarbeiten und Untersuchungen über den Bau und Unterhalt von Strassen, über die Auswirkungen des Strassenverkehrs sowie über andere Aufgaben im Zusammenhang mit dem Strassenverkehr.
 
-<sup>2</sup> Das UVEK regelt das Verfahren zur Förderung der Forschung im Strassenwesen.[^80]
+<sup>2</sup> Das UVEK regelt das Verfahren zur Förderung der Forschung im Strassenwesen.[^82]
 
-# 3. Titel:[^81] Aufwendungen im Zusammenhang mit dem Luftverkehr[^82]
+# 3. Titel:[^83] Aufwendungen im Zusammenhang mit dem Luftverkehr[^84]
 
 ## 1. Kapitel: Allgemeine Bestimmungen
 
@@ -432,11 +438,11 @@ Die allgemeinen Beiträge an die Kosten der dem Motorfahrzeugverkehr geöffneten
 
 <sup>1</sup>
 
-Der Bund verwendet die zweckgebundenen Mittel für den Luftverkehr nach Artikel 1 Absatz 2 nach folgendem Schlüssel:[^83]
+Der Bund verwendet die zweckgebundenen Mittel für den Luftverkehr nach Artikel 1 Absatz 2 nach folgendem Schlüssel:[^85]
 
 - a. zu 12,5–25 Prozent für Beiträge an Umweltschutzmassnahmen, die der Luftverkehr nötig macht;
 - b. zu 12,5–25 Prozent für Beiträge an Sicherheitsmassnahmen zur Abwehr widerrechtlicher Handlungen gegen den Luftverkehr, namentlich von Terroranschlägen und Entführungen, soweit diese Massnahmen nicht staatlichen Behörden obliegen;
-- c. zu 50–75 Prozent für Beiträge an Massnahmen zur Förderung eines hohen technischen Sicherheitsniveaus im Luftverkehr.[^84]
+- c. zu 50–75 Prozent für Beiträge an Massnahmen zur Förderung eines hohen technischen Sicherheitsniveaus im Luftverkehr.[^86]
 
 <sup>2</sup>
 
@@ -472,7 +478,7 @@ Der Bund kann Beiträge an die folgenden Massnahmen zur Begrenzung der Auswirkun
 - c. Massnahmen an Luftfahrzeugen zum Schutz der Bevölkerung vor Lärm- und Schadstoffimmissionen;
 - d. Forschungsarbeiten im Bereich der Auswirkungen des Luftverkehrs auf die Umwelt;
 - e. Beobachtung und Ermittlung der Auswirkungen des Luftverkehrs auf die Umwelt;
-- f.[^85] Entwicklung umweltschonender Flugverfahren sowie Aus- und Weiterbildung zu deren Anwendung;
+- f.[^87] Entwicklung umweltschonender Flugverfahren sowie Aus- und Weiterbildung zu deren Anwendung;
 - g. Massnahmen für den ökologischen Ausgleich auf Flugplätzen.
 
 ###### Art. 37e Abwehr widerrechtlicher Handlungen
@@ -494,31 +500,31 @@ Der Bund kann zur Förderung eines hohen technischen Sicherheitsniveaus im Luftv
 - d. die Entwicklung technischer Systeme;
 - e. die Aus- und Weiterbildung.
 
-# 4. Titel: Schlussbestimmungen[^86]
+# 4. Titel: Schlussbestimmungen[^88]
 
 ###### Art. 38 Vollzug
 
 <sup>1</sup> Der Bundesrat ist mit dem Vollzug beauftragt; er erlässt die Ausführungsbestimmungen und regelt insbesondere das Verfahren für die Gewährung der Bundesanteile und -beiträge sowie die Rückforderung ungerechtfertigter Anteile und Beiträge. Er kann, statt auf die effektiven Kosten abzustellen, Pauschalen festlegen.
 
-<sup>2</sup> Die Aufwendungen für den Vollzug dieses Gesetzes werden den Spezialfinanzierungen nach den Artikeln 86 Absatz 3 und 87*b* BV belastet.[^87]
+<sup>2</sup> Die Aufwendungen für den Vollzug dieses Gesetzes werden den Spezialfinanzierungen nach den Artikeln 86 Absatz 3 und 87*b* BV belastet.[^89]
 
 ###### Art. 39 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-- 1. der Bundesbeschluss vom 23. Dezember 1959[^88] über die Verwendung des für den Strassenbau bestimmten Anteils am Treibstoffzollertrag;
-- 2. der Bundesbeschluss vom 17. März 1972[^89], über die Finanzierung der Nationalstrassen;
-- 3. der Bundesbeschluss vom 21. Februar 1964[^90] über Beiträge an die Aufhebung oder Sicherung von Niveauübergängen.
+- 1. der Bundesbeschluss vom 23. Dezember 1959[^90] über die Verwendung des für den Strassenbau bestimmten Anteils am Treibstoffzollertrag;
+- 2. der Bundesbeschluss vom 17. März 1972[^91], über die Finanzierung der Nationalstrassen;
+- 3. der Bundesbeschluss vom 21. Februar 1964[^92] über Beiträge an die Aufhebung oder Sicherung von Niveauübergängen.
 
 ###### Art. 40 Änderung bisherigen Rechts
 
-…[^91]
+…[^93]
 
 ###### Art. 41 Übergangsbestimmungen
 
 <sup>1</sup>
 
-Dieses Gesetz ist rückwirkend anzuwenden auf den Zeitpunkt des Inkrafttretens der Artikel 36<sup>bis</sup> Absatz 4 und 36<sup>ter</sup> der Bundesverfassung[^92] für folgende Beiträge an die Kantone:
+Dieses Gesetz ist rückwirkend anzuwenden auf den Zeitpunkt des Inkrafttretens der Artikel 36<sup>bis</sup> Absatz 4 und 36<sup>ter</sup> der Bundesverfassung[^94] für folgende Beiträge an die Kantone:
 
 - a. für den Betrieb und Unterhalt der Nationalstrassen (Art. 36<sup>bis</sup> Abs. 4 BV);
 - b. für allgemeine Beiträge an die Kosten der dem Motorfahrzeug geöffneten Strassen und den Finanzausgleich im Strassenwesen (Art. 36<sup>ter</sup> Abs. 1 Bst. e BV);
@@ -526,13 +532,13 @@ Dieses Gesetz ist rückwirkend anzuwenden auf den Zeitpunkt des Inkrafttretens d
 
 <sup>2</sup> Auf die Verzinsung der seit dem Inkrafttreten der Artikel 36<sup>bis</sup> und 36<sup>ter</sup> der Bundesverfassung den Kantonen zur Wahrung des Besitzstandes vorgeschossenen Beträge wird verzichtet; die Vorschüsse werden mit der Rückstellung verrechnet.
 
-###### Art. 41a[^93] Übergangsbestimmung zur Änderung vom 19. März 1999
+###### Art. 41a[^95] Übergangsbestimmung zur Änderung vom 19. März 1999
 
 Das neue Recht gilt für alle Beitragsverpflichtungen (Grund-, Teil- und Folgezusicherungen), die nach seinem Inkrafttreten eingegangen werden.
 
-###### Art. 41b[^94] Übergangsbestimmungen zur Änderung vom 6. Oktober 2006
+###### Art. 41b[^96] Übergangsbestimmungen zur Änderung vom 6. Oktober 2006
 
-<sup>1</sup> Überlagert die Realisierung von Ausbau- und Unterhaltsvorhaben an Nationalstrassen den Zeitpunkt des Inkrafttretens der Änderung vom 6. Oktober 2006[^95], so gilt für die bis dahin aufgelaufenen Aufwendungen das bisherige Recht.
+<sup>1</sup> Überlagert die Realisierung von Ausbau- und Unterhaltsvorhaben an Nationalstrassen den Zeitpunkt des Inkrafttretens der Änderung vom 6. Oktober 2006[^97], so gilt für die bis dahin aufgelaufenen Aufwendungen das bisherige Recht.
 
 <sup>2</sup> Die Kosten des Ausbaus von Infrastrukturen, die dem Management und der Kontrolle des alpenquerenden Güterschwerverkehrs dienen, können rückwirkend vollumfänglich durch den Bund übernommen werden.
 
@@ -542,7 +548,7 @@ Das neue Recht gilt für alle Beitragsverpflichtungen (Grund-, Teil- und Folgezu
 
 <sup>5</sup> Der Bund kann sich an den Kosten der Sozialpläne der Kantone beteiligen, die sich als Folge der veränderten Zuständigkeiten im Bereich der Nationalstrassen ergeben. Die Kantone können bis ein Jahr nach Inkrafttreten der Änderung vom 6. Oktober 2006 entsprechende Gesuche einreichen. Der Bundesrat legt die Beteiligung fest.
 
-###### Art. 41c[^96] Übergangsbestimmung zur Änderung vom 16. Juni 2017
+###### Art. 41c[^98] Übergangsbestimmung zur Änderung vom 16. Juni 2017
 
 Der mit der Änderung vom 16. Juni 2017 festgelegte Verteilschlüssel nach Artikel 37*a* Absatz 1 gilt rückwirkend ab dem 1. Januar 2012 für den gesamten im Zeitpunkt des Inkrafttretens dieser Änderung laufenden Zeitraum, über den der Verteilschlüssel eingehalten werden muss.
 
@@ -601,50 +607,52 @@ Der mit der Änderung vom 16. Juni 2017 festgelegte Verteilschlüssel nach Artik
 [^47]: Eingefügt durch Anhang Ziff. II 5 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
 [^48]: Fassung gemäss Anhang Ziff. II 1 des Gütertransportgesetzes vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1845; BBl 2014 3827).
 [^49]: Fassung gemäss Anhang Ziff. II 1 des Gütertransportgesetzes vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1845; BBl 2014 3827).
-[^50]: SR 742.41
-[^51]: Fassung gemäss Anhang Ziff. II 2 des Gütertransportgesetzes vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 749; BBl 2024 300).
+[^50]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juli 2026 (AS 2026 416; BBl 2025 1054, 1389).
+[^51]: SR 742.41
 [^52]: Fassung gemäss Anhang Ziff. II 2 des Gütertransportgesetzes vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 749; BBl 2024 300).
-[^53]: Aufgehoben durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^54]: Aufgehoben durch Anhang Ziff. II 1 des Gütertransportgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1845; BBl 2014 3827).
-[^55]: Aufgehoben durch Ziff. I 7 des BG vom 24. März 1995 über die Sanierungsmassnahmen 1994, mit Wirkung seit 1. Jan. 1996 (AS 1995 3517 5365, 1998 2308 Art. 1; BBl 1995 I 89).
-[^56]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^57]: Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872; 1984 1118; 1986 35, 2515; 1987 52; 1988 562; 2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
-[^58]: Fassung gemäss Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 4625; BBl 2003 5615).
-[^59]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^60]: Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872; 1984 1118; 1986 35, 2515; 1987 52; 1988 562; 2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
-[^61]: Eingefügt durch Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 4625; BBl 2003 5615).
-[^62]: Eingefügt durch Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 4625; BBl 2003 5615).
-[^63]: SR 921.0
-[^64]: SR 721.100
-[^65]: Fassung gemäss Anhang Ziff. 3 des BG vom 15. März 2024, in Kraft seit 1. Aug. 2025 (AS 2025 430; BBl 2023 858).
-[^66]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^67]: Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872; 1984 1118; 1986 35, 2515; 1987 52; 1988 562; 2001 3090) und Art. 197 Ziff. 3 der BV (SR 101; AS 2007 5770)
+[^53]: Fassung gemäss Anhang Ziff. II 2 des Gütertransportgesetzes vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 749; BBl 2024 300).
+[^54]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juli 2026 (AS 2026 416; BBl 2025 1054, 1389).
+[^55]: Aufgehoben durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^56]: Aufgehoben durch Anhang Ziff. II 1 des Gütertransportgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1845; BBl 2014 3827).
+[^57]: Aufgehoben durch Ziff. I 7 des BG vom 24. März 1995 über die Sanierungsmassnahmen 1994, mit Wirkung seit 1. Jan. 1996 (AS 1995 3517 5365, 1998 2308 Art. 1; BBl 1995 I 89).
+[^58]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^59]: Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872; 1984 1118; 1986 35, 2515; 1987 52; 1988 562; 2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
+[^60]: Fassung gemäss Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 4625; BBl 2003 5615).
+[^61]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^62]: Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872; 1984 1118; 1986 35, 2515; 1987 52; 1988 562; 2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
+[^63]: Eingefügt durch Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 4625; BBl 2003 5615).
+[^64]: Eingefügt durch Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 4625; BBl 2003 5615).
+[^65]: SR 921.0
+[^66]: SR 721.100
+[^67]: Fassung gemäss Anhang Ziff. 3 des BG vom 15. März 2024, in Kraft seit 1. Aug. 2025 (AS 2025 430; BBl 2023 858).
 [^68]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^69]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^69]: Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgebenden Fassungen (AS 1960 872; 1984 1118; 1986 35, 2515; 1987 52; 1988 562; 2001 3090) und Art. 197 Ziff. 3 der BV (SR 101; AS 2007 5770)
 [^70]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^71]: Aufgehoben durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^72]: Fassung gemäss Ziff. I 6 des BG vom 18. März 1994 über die Sanierungsmassnahmen 1993, in Kraft seit 1. Jan. 1995 (AS 1994 1634; BBl 1993 IV 293).
-[^73]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^74]: Eingefügt durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^71]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^72]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^73]: Aufgehoben durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^74]: Fassung gemäss Ziff. I 6 des BG vom 18. März 1994 über die Sanierungsmassnahmen 1993, in Kraft seit 1. Jan. 1995 (AS 1994 1634; BBl 1993 IV 293).
 [^75]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^76]: Aufgehoben durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^76]: Eingefügt durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^77]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^78]: Eingefügt durch Ziff. III des BG vom 22. März 2014, in Kraft seit 1. Jan. 2016 (AS 2015 2259; BBl 2012 745).
-[^79]: Eingefügt durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^80]: Eingefügt durch Anhang Ziff. II 5 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
-[^81]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3467; BBl 2010 6523).
-[^82]: Fassung gemäss Anhang Ziff. II 5 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
-[^83]: Fassung gemäss Anhang Ziff. II 5 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
-[^84]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
-[^85]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
-[^86]: Ursprünglich 8. Kap.
-[^87]: Eingefügt durch Anhang Ziff. II 5 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
-[^88]: [AS 1960 368; 1962 5 Art. 4; 1972 596; 1977 2249 Ziff. I, 822; 1984 1122 Art. 66 Ziff. 2]
-[^89]: [AS 1972 651; 1975 1709; 1977 2249 Ziff. I, 821]
-[^90]: [AS 1964 1272; 1977 2249 Ziff. I, 823]
-[^91]: Die Änderung kann unter AS 1985 834 konsultiert werden.
-[^92]: [AS 1983 444;1994 267;1996 1491]. Den genannten Bestimmungen entsprechen heute die Art. 83, 86, 131 Abs. 1 Bst. e und Abs. 2 der BV vom 18. April 1999 (SR 101).
-[^93]: Eingefügt durch Ziff. I 7 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Sept. 1999 (AS 1999 2374 2385; BBl 1999 4).
-[^94]: Eingefügt durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^95]: AS 2007 5779
-[^96]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
+[^78]: Aufgehoben durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^79]: Fassung gemäss Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^80]: Eingefügt durch Ziff. III des BG vom 22. März 2014, in Kraft seit 1. Jan. 2016 (AS 2015 2259; BBl 2012 745).
+[^81]: Eingefügt durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^82]: Eingefügt durch Anhang Ziff. II 5 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
+[^83]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3467; BBl 2010 6523).
+[^84]: Fassung gemäss Anhang Ziff. II 5 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
+[^85]: Fassung gemäss Anhang Ziff. II 5 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
+[^86]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
+[^87]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
+[^88]: Ursprünglich 8. Kap.
+[^89]: Eingefügt durch Anhang Ziff. II 5 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
+[^90]: [AS 1960 368; 1962 5 Art. 4; 1972 596; 1977 2249 Ziff. I, 822; 1984 1122 Art. 66 Ziff. 2]
+[^91]: [AS 1972 651; 1975 1709; 1977 2249 Ziff. I, 821]
+[^92]: [AS 1964 1272; 1977 2249 Ziff. I, 823]
+[^93]: Die Änderung kann unter AS 1985 834 konsultiert werden.
+[^94]: [AS 1983 444;1994 267;1996 1491]. Den genannten Bestimmungen entsprechen heute die Art. 83, 86, 131 Abs. 1 Bst. e und Abs. 2 der BV vom 18. April 1999 (SR 101).
+[^95]: Eingefügt durch Ziff. I 7 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Sept. 1999 (AS 1999 2374 2385; BBl 1999 4).
+[^96]: Eingefügt durch Ziff. II 17 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^97]: AS 2007 5779
+[^98]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
