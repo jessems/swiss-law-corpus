@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2010-262-20250101-it-xml-13.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2010-262-20260701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Codice di diritto processuale civile svizzero
 
 (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° gennaio 2025)
+del 19 dicembre 2008 (Stato 1° luglio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1682,7 +1682,7 @@ L’ispezione è verbalizzata. Se del caso il verbale è completato con piani, d
 
 La perizia dell’arbitratore vincola il giudice riguardo ai fatti ivi accertati se:
 
-- a. le parti possono disporre liberamente circa il rapporto giuridico;<br>
+- a. le parti possono disporre liberamente circa il rapporto giuridico;
 - b. nei confronti dell’arbitratore non erano dati motivi di ricusazione; e
 - c. la perizia è stata allestita in modo imparziale e non è manifestamente errata.
 
@@ -2278,13 +2278,13 @@ La procedura sommaria è applicabile:
 
 - a. nei casi stabiliti dalla legge;
 - b. alla tutela giurisdizionale nei casi manifesti;
-- c. per i divieti giudiziali;
+- c.[^166] per i divieti giudiziali e le ordinanze giudiziali;
 - d. per i provvedimenti cautelari;
 - e. in materia di volontaria giurisdizione.
 
 ###### Art. 249 Codice civile
 
-La procedura sommaria si applica nelle seguenti questioni:[^166]
+La procedura sommaria si applica nelle seguenti questioni:[^167]
 
 - a.
   diritto delle persone:
@@ -2292,8 +2292,8 @@ La procedura sommaria si applica nelle seguenti questioni:[^166]
   - 2. diritto di risposta (art. 28*l* CC),
   - 3. dichiarazione di scomparsa (art. 35–38 CC),
   - 4. rettificazione di un’iscrizione nel registro dello stato civile (art. 42 CC),
-  - 5.[^167] misure in caso di lacune nell’organizzazione di un’associazione (art. 69*c* CC);[^168]
-- b.[^169] …
+  - 5.[^168] misure in caso di lacune nell’organizzazione di un’associazione (art. 69*c* CC);[^169]
+- b.[^170] …
 - c.
   diritto successorio:
   - 1. ricezione di un testamento orale (art. 507 CC),
@@ -2309,21 +2309,21 @@ La procedura sommaria si applica nelle seguenti questioni:[^166]
   - 6. fissazione del termine per la prestazione di garanzie in caso di usufrutto e revoca del possesso (art. 760 e 762 CC),
   - 7. domanda di liquidazione della sostanza oggetto di usufrutto (art. 766 CC),
   - 8. provvedimenti a garanzia dei creditori garantiti da pegno immobiliare (art. 808 cpv. 1 e 2 come pure 809–811 CC),
-  - 9.[^170] designazione del rappresentante di cartelle ipotecarie (art. 850 cpv. 3 CC),
-  - 10.[^171] annullamento di cartelle ipotecarie (art. 856 e 865 CC),
+  - 9.[^171] designazione del rappresentante di cartelle ipotecarie (art. 850 cpv. 3 CC),
+  - 10.[^172] annullamento di cartelle ipotecarie (art. 856 e 865 CC),
   - 11. annotazione di restrizioni della facoltà di disporre e iscrizioni provvisorie, se contenziose (art. 960 cpv. 1 n. 1, 961 cpv. 1 n. 1 e 966 cpv. 2 CC).
 
 ###### Art. 250 Codice delle obbligazioni
 
-La procedura sommaria si applica nelle seguenti questioni:[^172]
+La procedura sommaria si applica nelle seguenti questioni:[^173]
 
 - a.
   parte generale:
-  - 1. deposito giudiziale, dopo la cessazione del mandato, di un titolo comprovante il mandato (art. 36 cpv. 1 CO[^173]),
+  - 1. deposito giudiziale, dopo la cessazione del mandato, di un titolo comprovante il mandato (art. 36 cpv. 1 CO[^174]),
   - 2. assegnazione di un congruo termine per la prestazione della garanzia (art. 83 cpv. 2 CO),
   - 3. deposito e vendita della cosa dovuta in caso di mora del creditore (art. 92 cpv. 2 e 93 cpv. 2 CO),
   - 4. autorizzazione a eseguire la prestazione a spese del debitore (art. 98 CO),
-  - 5. fissazione del termine per l’adempimento del contratto (art. 107 cpv. 1[^174] CO),
+  - 5. fissazione del termine per l’adempimento del contratto (art. 107 cpv. 1[^175] CO),
   - 6. deposito dell’importo contestato in caso di cessione (art. 168 cpv. 1 CO);
 - b.
   singoli contratti:
@@ -2337,23 +2337,23 @@ La procedura sommaria si applica nelle seguenti questioni:[^172]
   - 8. sospensione degli atti esecutivi contro il fideiussore in caso di prestazione di garanzie reali (art. 501 cpv. 2 CO),
   - 9. garanzie del debitore principale e liberazione dalla fideiussione (art. 506 CO);
 - c.
-  diritto societario e registro di commercio:[^175]
+  diritto societario e registro di commercio:[^176]
   - 1. revoca provvisoria della facoltà di rappresentanza (art. 565 cpv. 2, 603 e 767 cpv. 1 CO),
   - 2. designazione di un rappresentante comune (art. 690 cpv. 1, 764 cpv. 2, 792 n. 1 e 847 cpv. 4 CO),
   - 3. nomina, revoca e sostituzione di liquidatori (art. 583 cpv. 2, 619, 740, 741, 770, 826 cpv. 2 e 913 CO),
   - 4. vendita in blocco e modalità di vendita di immobili (art. 585 cpv. 3 e 619 CO),
   - 5. designazione di un perito per l’esame del conto dei profitti e delle perdite e del bilancio di una società in accomandita (art. 600 cpv. 3 CO),
-  - 6.[^176] misure in caso di lacune nell’organizzazione di una società (art. 731*b*, 819 e 908 CO),
-  - 7.[^177] ordine di fornire ragguagli a creditori e azionisti, a soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697*b*, 802 cpv. 4, 857 cpv. 3 e 958*e* CO),
-  - 8.[^178] verifica speciale (art. 697*c–*697*h*<sup>bis</sup> CO),
-  - 9.[^179] convocazione dell’assemblea generale, iscrizione di un oggetto all’ordine del giorno e iscrizione di proposte e delle relative motivazioni nella convocazione dell’assemblea generale (art. 699 cpv. 5, 699*b*cpv. 4, 805 cpv. 5 n. 2 e 3 e 881 cpv. 3 CO),
-  - 10.[^180] designazione di un rappresentante della società o della società cooperativa in caso di contestazione delle deliberazioni assembleari da parte dell’amministrazione (art. 706*a* cpv. 2, 808*c* e 891 cpv. 1 CO),
-  - 11.[^181] ...
+  - 6.[^177] misure in caso di lacune nell’organizzazione di una società (art. 731*b*, 819 e 908 CO),
+  - 7.[^178] ordine di fornire ragguagli a creditori e azionisti, a soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697*b*, 802 cpv. 4, 857 cpv. 3 e 958*e* CO),
+  - 8.[^179] verifica speciale (art. 697*c–*697*h*<sup>bis</sup> CO),
+  - 9.[^180] convocazione dell’assemblea generale, iscrizione di un oggetto all’ordine del giorno e iscrizione di proposte e delle relative motivazioni nella convocazione dell’assemblea generale (art. 699 cpv. 5, 699*b*cpv. 4, 805 cpv. 5 n. 2 e 3 e 881 cpv. 3 CO),
+  - 10.[^181] designazione di un rappresentante della società o della società cooperativa in caso di contestazione delle deliberazioni assembleari da parte dell’amministrazione (art. 706*a* cpv. 2, 808*c* e 891 cpv. 1 CO),
+  - 11.[^182] ...
   - 12. deposito degli importi dovuti in caso di liquidazione (art. 744, 770, 826 cpv. 2 e 913 CO),
   - 13. revoca dell’amministrazione e dell’ufficio di revisione di una società cooperativa (art. 890 cpv. 2 CO),
-  - 14.[^182] la reiscrizione nel registro di commercio di un ente giuridico cancellato (art. 935 CO),
-  - 15.[^183] pronuncia dello scioglimento della società e della sua liquidazione secondo le prescrizioni applicabili al fallimento (art. 731*b*, 819 e 908 CO),
-  - 16.[^184] cancellazione di un ente giuridico dal registro di commercio (art. 934 cpv. 3 CO);
+  - 14.[^183] la reiscrizione nel registro di commercio di un ente giuridico cancellato (art. 935 CO),
+  - 15.[^184] pronuncia dello scioglimento della società e della sua liquidazione secondo le prescrizioni applicabili al fallimento (art. 731*b*, 819 e 908 CO),
+  - 16.[^185] cancellazione di un ente giuridico dal registro di commercio (art. 934 cpv. 3 CO);
 - d.
   titoli di credito:
   - 1. ammortamento di titoli (art. 981 CO),
@@ -2363,21 +2363,21 @@ La procedura sommaria si applica nelle seguenti questioni:[^172]
 
 ###### Art. 251 Legge federale dell’11 aprile 1889 sulla esecuzione e sul fallimento
 
-La procedura sommaria si applica nelle seguenti questioni:[^185]
+La procedura sommaria si applica nelle seguenti questioni:[^186]
 
 - a. decisioni del giudice preposto al rigetto dell’opposizione, al fallimento, al sequestro e al concordato;
-- b. autorizzazione dell’opposizione tardiva (art. 77 cpv. 3 LEF[^186]) e dell’opposizione nell’esecuzione cambiaria (art. 181 LEF);
+- b. autorizzazione dell’opposizione tardiva (art. 77 cpv. 3 LEF[^187]) e dell’opposizione nell’esecuzione cambiaria (art. 181 LEF);
 - c. annullamento o sospensione dell’esecuzione (art. 85 LEF);
 - d. decisione d’accertamento del ritorno a miglior fortuna (art. 265*a* cpv. 1–3 LEF);
 - e. pronuncia della separazione dei beni (art. 68*b* LEF).
 
-###### Art. 251a[^187] Legge federale del 18 dicembre 1987 sul diritto internazionale privato
+###### Art. 251a[^188] Legge federale del 18 dicembre 1987 sul diritto internazionale privato
 
 <sup>1</sup>
 
-La procedura sommaria si applica nelle seguenti questioni:[^188]
+La procedura sommaria si applica nelle seguenti questioni:[^189]
 
-- a. nomina e sostituzione degli arbitri (art. 179 cpv. 2–5 LDIP[^189]);
+- a. nomina e sostituzione degli arbitri (art. 179 cpv. 2–5 LDIP[^190]);
 - b. ricusazione e destituzione di un arbitro (art. 180*a* cpv. 2 e 180*b* cpv. 2 LDIP);
 - c. collaborazione del giudice all’attuazione di provvedimenti cautelari (art. 183 cpv. 2 LDIP) e all’assunzione di prove (art. 184 cpv. 2 LDIP);
 - d. ulteriore collaborazione del giudice nel procedimento arbitrale (art. 185 LDIP);
@@ -2385,7 +2385,7 @@ La procedura sommaria si applica nelle seguenti questioni:[^188]
 - f. deposito del lodo ed emissione dell’attestazione dell’esecutività (art. 193 LDIP);
 - g. riconoscimento ed esecuzione di lodi stranieri (art. 194 LDIP).
 
-<sup>2</sup> Il diritto cantonale può prevedere che, su richiesta di tutte le parti, l’inglese sia utilizzato come lingua della procedura se la lingua inglese è impiegata nel patto di arbitrato, nella clausola di arbitrato o quale lingua del procedimento arbitrale.[^190]
+<sup>2</sup> Il diritto cantonale può prevedere che, su richiesta di tutte le parti, l’inglese sia utilizzato come lingua della procedura se la lingua inglese è impiegata nel patto di arbitrato, nella clausola di arbitrato o quale lingua del procedimento arbitrale.[^191]
 
 ### Capitolo 2: Procedura e decisione
 
@@ -2439,7 +2439,9 @@ Il giudice accorda tutela giurisdizionale in procedura sommaria se:
 
 <sup>3</sup> Se non sono date le condizioni per ottenere la tutela giurisdizionale in procedura sommaria, il giudice non entra nel merito.
 
-### Capitolo 4: Divieto giudiziale
+### Capitolo 4: Divieto giudiziale e ordinanza giudiziale[^192]
+
+#### Sezione 1: Divieto giudiziale[^193]
 
 ###### Art. 258 Principio
 
@@ -2456,6 +2458,24 @@ Il divieto deve essere reso di pubblico dominio ed essere apposto sul fondo in u
 <sup>1</sup> Contro il divieto può essere interposta opposizione al giudice entro 30 giorni dalla pubblicazione e dall’apposizione del divieto sul fondo. Non è necessario ch’essa sia motivata.
 
 <sup>2</sup> L’opposizione rende inefficace il divieto nei confronti dell’opponente. La convalida del divieto nei confronti dell’opponente si propone mediante azione.
+
+#### Sezione 2:[^194] Ordinanza giudiziale
+
+###### Art. 260a Principio
+
+<sup>1</sup> Se il possesso di un fondo è turbato o usurpato illecitamente, il possessore può chiedere al giudice di ordinare nei confronti di una cerchia indeterminata di persone la cessazione della turbativa o la restituzione, nonché i provvedimenti necessari per l’apposizione dell’ordinanza sul fondo e per l’esecuzione da parte dell’autorità competente.
+
+<sup>2</sup> Il richiedente deve provare il suo possesso e rendere verosimile la turbativa o l’usurpazione illecite.
+
+<sup>3</sup> Il giudice decide senza indugio, al massimo entro cinque giorni.
+
+<sup>4</sup> Su richiesta, può ordinare l’esecuzione anticipata dell’ingiunzione. Se del caso, ordina provvedimenti conservativi o la prestazione di garanzie.
+
+###### Art. 260b Pubblicazione e opposizione
+
+<sup>1</sup> Alla pubblicazione e all’opposizione si applicano per analogia gli articoli 259 e 260. Tuttavia, l’opposizione deve essere interposta entro dieci giorni e motivata.
+
+<sup>2</sup> L’opposizione non necessita di essere motivata se è stata ordinata l’esecuzione anticipata. L’ingiunzione continua a produrre i suoi effetti nei confronti dell’opponente. Il giudice impartisce all’opponente un termine di dieci giorni per proporre azione.
 
 ### Capitolo 5: Provvedimenti cautelari e memoria difensiva
 
@@ -2506,7 +2526,7 @@ Se la causa di merito non è ancora pendente, il giudice assegna all’instante 
 
 Nei confronti dei mass media periodici il giudice può ordinare un provvedimento cautelare soltanto se:
 
-- a.[^191] l’attuale o incombente lesione dei diritti dell’instante è tale da causargli o da potergli causare un pregiudizio grave;
+- a.[^195] l’attuale o incombente lesione dei diritti dell’instante è tale da causargli o da potergli causare un pregiudizio grave;
 - b. manifestamente non vi è alcun motivo che giustifichi la lesione; e
 - c. il provvedimento non appare sproporzionato.
 
@@ -2524,15 +2544,15 @@ Il giudice che ordina il provvedimento cautelare prende anche le necessarie misu
 
 Sono fatte salve le disposizioni:
 
-- a. della LEF[^192], sulle misure conservative in caso di esecuzione di crediti pecuniari;
-- b. del CC[^193], sulle misure a tutela della successione;
-- c. della legge del 25 giugno 1954[^194] sui brevetti, in caso di azione per la concessione di una licenza.
+- a. della LEF[^196], sulle misure conservative in caso di esecuzione di crediti pecuniari;
+- b. del CC[^197], sulle misure a tutela della successione;
+- c. della legge del 25 giugno 1954[^198] sui brevetti, in caso di azione per la concessione di una licenza.
 
 #### Sezione 2: Memoria difensiva
 
 ###### Art. 270
 
-<sup>1</sup> Chi ha motivo di ritenere che, senza previa audizione, sarà oggetto di un provvedimento giudiziale quale segnatamente un provvedimento superprovvisionale o un sequestro secondo gli articoli 271–281 LEF[^195] può cautelativamente esporre il suo punto di vista in una memoria difensiva.[^196]
+<sup>1</sup> Chi ha motivo di ritenere che, senza previa audizione, sarà oggetto di un provvedimento giudiziale quale segnatamente un provvedimento superprovvisionale o un sequestro secondo gli articoli 271–281 LEF[^199] può cautelativamente esporre il suo punto di vista in una memoria difensiva.[^200]
 
 <sup>2</sup> La memoria difensiva è comunicata alla controparte soltanto se la relativa procedura è stata da lei promossa.
 
@@ -2546,7 +2566,7 @@ Sono fatte salve le disposizioni:
 
 Fatti salvi gli articoli 272 e 273, la procedura sommaria è applicabile alle misure a tutela dell’unione coniugale, segnatamente a:
 
-- a. misure secondo gli articoli 172–179 CC[^197];
+- a. misure secondo gli articoli 172–179 CC[^201];
 - b. estensione a un coniuge della facoltà di rappresentanza dell’unione coniugale (art. 166 cpv. 2 n. 1 CC);
 - c. autorizzazione a un coniuge a disporre dell’abitazione familiare (art. 169 cpv. 2 CC);
 - d. obbligo d’informazione dei coniugi sui rispettivi redditi, sostanza e debiti (art. 170 cpv. 2 CC);
@@ -2610,30 +2630,30 @@ Le parti devono comparire personalmente alle udienze, eccetto che il giudice le 
 
 <sup>1</sup>
 
-Il giudice omologa la convenzione sul conguaglio delle pretese di previdenza professionale se:[^198]
+Il giudice omologa la convenzione sul conguaglio delle pretese di previdenza professionale se:[^202]
 
-- a.[^199] i coniugi si sono accordati sul conguaglio e sulle relative modalità d’esecuzione;
-- b.[^200] i coniugi producono un attestato degli istituti di previdenza professionale interessati che confermi l’attuabilità di quanto convenuto e l’importo degli averi determinanti o delle rendite da dividere; e
+- a.[^203] i coniugi si sono accordati sul conguaglio e sulle relative modalità d’esecuzione;
+- b.[^204] i coniugi producono un attestato degli istituti di previdenza professionale interessati che confermi l’attuabilità di quanto convenuto e l’importo degli averi determinanti o delle rendite da dividere; e
 - c. il giudice si è convinto che la convenzione corrisponde alla legge.
 
 <sup>2</sup> Il giudice comunica agli istituti di previdenza le disposizioni che li concernono della decisione passata in giudicato, comprese le indicazioni necessarie al trasferimento della somma concordata. La decisione è vincolante anche per essi.
 
-<sup>3</sup> Qualora i coniugi decidano per convenzione di derogare alla divisione per metà o di rinunciare al conguaglio della previdenza professionale, il giudice verifica d’ufficio se rimane garantita un’adeguata previdenza per la vecchiaia e per l’invalidità.[^201]
+<sup>3</sup> Qualora i coniugi decidano per convenzione di derogare alla divisione per metà o di rinunciare al conguaglio della previdenza professionale, il giudice verifica d’ufficio se rimane garantita un’adeguata previdenza per la vecchiaia e per l’invalidità.[^205]
 
-###### Art. 281 Mancata intesa sul conguaglio della previdenza professionale[^202]
+###### Art. 281 Mancata intesa sul conguaglio della previdenza professionale[^206]
 
-<sup>1</sup> Se i coniugi non giungono a un’intesa, ma gli averi e le rendite determinanti sono certi, il giudice decide sul modo di ripartizione attenendosi alle disposizioni del CC[^203] e della legge del 17 dicembre 1993[^204] sul libero passaggio (LFLP) (art. 122−124*e* CC in combinato disposto con gli art. 22−22*f* LFLP), stabilisce l’importo che dovrà essere versato e chiede agli istituti di previdenza professionale interessati di fargli pervenire entro un dato termine un attestato che confermi l’attuabilità di quanto convenuto.[^205]
+<sup>1</sup> Se i coniugi non giungono a un’intesa, ma gli averi e le rendite determinanti sono certi, il giudice decide sul modo di ripartizione attenendosi alle disposizioni del CC[^207] e della legge del 17 dicembre 1993[^208] sul libero passaggio (LFLP) (art. 122−124*e* CC in combinato disposto con gli art. 22−22*f* LFLP), stabilisce l’importo che dovrà essere versato e chiede agli istituti di previdenza professionale interessati di fargli pervenire entro un dato termine un attestato che confermi l’attuabilità di quanto convenuto.[^209]
 
 <sup>2</sup> Si applica per analogia l’articolo 280 capoverso 2.
 
 <sup>3</sup>
 
-Negli altri casi in cui i coniugi non giungono a un’intesa, appena la decisione sul modo di ripartizione è passata in giudicato il giudice rimette d’ufficio la causa al giudice competente secondo la LFLP, comunicandogli in particolare:[^206]
+Negli altri casi in cui i coniugi non giungono a un’intesa, appena la decisione sul modo di ripartizione è passata in giudicato il giudice rimette d’ufficio la causa al giudice competente secondo la LFLP, comunicandogli in particolare:[^210]
 
 - a. la decisione sul modo di ripartizione;
 - b. la data del matrimonio e la data del divorzio;
-- c.[^207] gli istituti di previdenza professionale presso i quali i coniugi probabilmente detengono averi e l’importo di tali averi;
-- d.[^208] gli istituti di previdenza professionale che versano rendite ai coniugi, gli importi di queste ultime e le parti di rendita assegnate.
+- c.[^211] gli istituti di previdenza professionale presso i quali i coniugi probabilmente detengono averi e l’importo di tali averi;
+- d.[^212] gli istituti di previdenza professionale che versano rendite ai coniugi, gli importi di queste ultime e le parti di rendita assegnate.
 
 ###### Art. 282 Contributi di mantenimento
 
@@ -2654,11 +2674,11 @@ La convenzione o la decisione che fissa contributi di mantenimento deve menziona
 
 <sup>2</sup> Per motivi gravi, la liquidazione del regime dei beni può essere rinviata a un apposito procedimento.
 
-<sup>3</sup> Il conguaglio delle pretese di previdenza professionale può essere complessivamente rinviato a un apposito procedimento, se all’estero sussistono pretese di previdenza ed è possibile ottenere una decisione sul loro conguaglio nello Stato interessato. Il giudice può sospendere l’apposito procedimento fino alla decisione straniera; può già stabilire il modo di ripartizione.[^209]
+<sup>3</sup> Il conguaglio delle pretese di previdenza professionale può essere complessivamente rinviato a un apposito procedimento, se all’estero sussistono pretese di previdenza ed è possibile ottenere una decisione sul loro conguaglio nello Stato interessato. Il giudice può sospendere l’apposito procedimento fino alla decisione straniera; può già stabilire il modo di ripartizione.[^213]
 
 ###### Art. 284 Modifica delle conseguenze del divorzio stabilite con decisione passata in giudicato
 
-<sup>1</sup> Le condizioni e la competenza per materia per una modifica della decisione sono rette dagli articoli 124*e* capoverso 2, 129 e 134 CC[^210].[^211]
+<sup>1</sup> Le condizioni e la competenza per materia per una modifica della decisione sono rette dagli articoli 124*e* capoverso 2, 129 e 134 CC[^214].[^215]
 
 <sup>2</sup> Le modifiche incontestate possono essere oggetto di un semplice accordo scritto fra le parti; sono fatte salve le disposizioni del CC inerenti agli interessi dei figli (art. 134 cpv. 3 CC).
 
@@ -2685,17 +2705,17 @@ In caso d’intesa totale, l’istanza congiunta dei coniugi contiene:
 
 <sup>3</sup> Per il resto si applica per analogia l’articolo 285.
 
-###### Art. 287[^212] Audizione delle parti
+###### Art. 287[^216] Audizione delle parti
 
-Se l’istanza è completa, il giudice convoca le parti. L’audizione è retta dalle disposizioni del CC[^213].
+Se l’istanza è completa, il giudice convoca le parti. L’audizione è retta dalle disposizioni del CC[^217].
 
 ###### Art. 288 Seguito della procedura e decisione
 
 <sup>1</sup> Se le condizioni del divorzio su richiesta comune sono soddisfatte, il giudice pronuncia il divorzio e omologa la convenzione.
 
-<sup>2</sup> Se le conseguenze del divorzio permangono controverse, la procedura prosegue in contraddittorio relativamente alle stesse.[^214] Si applica la procedura semplificata.[^215] Il giudice può ripartire i ruoli di parte.
+<sup>2</sup> Se le conseguenze del divorzio permangono controverse, la procedura prosegue in contraddittorio relativamente alle stesse.[^218] Si applica la procedura semplificata.[^219] Il giudice può ripartire i ruoli di parte.
 
-<sup>3</sup> Se le condizioni del divorzio su richiesta comune non sono soddisfatte, il giudice respinge la richiesta comune di divorzio e nel contempo impartisce un termine a ogni coniuge per proporre azione di divorzio.[^216] Durante tale termine, la causa rimane pendente e i provvedimenti cautelari eventualmente disposti permangono validi.
+<sup>3</sup> Se le condizioni del divorzio su richiesta comune non sono soddisfatte, il giudice respinge la richiesta comune di divorzio e nel contempo impartisce un termine a ogni coniuge per proporre azione di divorzio.[^220] Durante tale termine, la causa rimane pendente e i provvedimenti cautelari eventualmente disposti permangono validi.
 
 ###### Art. 289 Impugnazione
 
@@ -2708,7 +2728,7 @@ Il divorzio è impugnabile mediante appello soltanto per vizi della volontà.
 L’azione di divorzio può essere proposta anche con petizione non corredata di motivazione scritta. La petizione contiene:
 
 - a. i nomi e gli indirizzi dei coniugi, nonché la designazione dei loro eventuali rappresentanti;
-- b. la richiesta di divorzio e il motivo (art. 114 o 115 CC[^217]);
+- b. la richiesta di divorzio e il motivo (art. 114 o 115 CC[^221]);
 - c. le conclusioni relative alle conseguenze patrimoniali del divorzio;
 - d. le conclusioni relative ai figli;
 - e. i documenti giustificativi;
@@ -2720,7 +2740,7 @@ L’azione di divorzio può essere proposta anche con petizione non corredata di
 
 <sup>2</sup> Se sussiste il motivo di divorzio, il giudice cerca di conseguire un’intesa fra i coniugi in merito alle conseguenze del divorzio.
 
-<sup>3</sup> Se non sussiste il motivo di divorzio o se l’intesa non è raggiunta, il giudice dà all’attore l’opportunità di motivare l’azione o di completare la motivazione. La procedura prosegue in contraddittorio. Si applica la procedura semplificata.[^218]
+<sup>3</sup> Se non sussiste il motivo di divorzio o se l’intesa non è raggiunta, il giudice dà all’attore l’opportunità di motivare l’azione o di completare la motivazione. La procedura prosegue in contraddittorio. Si applica la procedura semplificata.[^222]
 
 ###### Art. 292 Passaggio alla procedura del divorzio su richiesta comune
 
@@ -2749,7 +2769,7 @@ L’azione di divorzio può essere mutata in azione di separazione fintanto che 
 
 ### Capitolo 1: Disposizioni generali
 
-###### Art. 295[^219] Principio
+###### Art. 295[^223] Principio
 
 Le azioni indipendenti riguardanti il mantenimento dei figli minorenni e maggiorenni e gli altri interessi dei figli si svolgono in procedura semplificata.
 
@@ -2771,7 +2791,7 @@ Le azioni indipendenti riguardanti il mantenimento dei figli minorenni e maggior
 
 <sup>1</sup> I figli sono personalmente e appropriatamente sentiti dal giudice o da un terzo incaricato, eccetto che la loro età o altri motivi gravi vi si oppongano.
 
-<sup>1bis</sup> Non è ammesso l’impiego di strumenti elettronici di trasmissione audiovisiva.[^220]
+<sup>1bis</sup> Non è ammesso l’impiego di strumenti elettronici di trasmissione audiovisiva.[^224]
 
 <sup>2</sup> Nel verbale dell’audizione sono registrate soltanto le risultanze essenziali per la decisione. I genitori e il curatore vengono informati su tali risultanze.
 
@@ -2785,22 +2805,22 @@ Le azioni indipendenti riguardanti il mantenimento dei figli minorenni e maggior
 
 Il giudice esamina se occorra disporre una rappresentanza in particolare nei seguenti casi:
 
-- a.[^221]
+- a.[^225]
   i genitori propongono conclusioni differenti in merito:
   - 1. all’attribuzione dell’autorità parentale,
   - 2. all’attribuzione della custodia,
   - 3. a questioni importanti inerenti alle relazioni personali,
   - 4. alla partecipazione alla cura,
   - 5. al contributo di mantenimento;
-- b.[^222] l’autorità di protezione dei minori o un genitore la chiede;
+- b.[^226] l’autorità di protezione dei minori o un genitore la chiede;
 - c.
   l’audizione dei genitori o del figlio oppure altri motivi:
-  - 1.[^223] fanno sorgere notevoli dubbi sull’adeguatezza delle conclusioni comuni dei genitori circa le questioni di cui alla lettera a, oppure
+  - 1.[^227] fanno sorgere notevoli dubbi sull’adeguatezza delle conclusioni comuni dei genitori circa le questioni di cui alla lettera a, oppure
   - 2. inducono a prospettare misure di protezione del figlio.
 
 <sup>3</sup> La rappresentanza è ordinata in ogni caso se il figlio capace di discernimento la chiede. Il figlio può interporre reclamo contro il diniego di istituirla.
 
-###### Art. 300[^224] Competenze del curatore
+###### Art. 300[^228] Competenze del curatore
 
 Il curatore del figlio può proporre conclusioni e presentare impugnazioni ove si tratti delle seguenti questioni:
 
@@ -2817,7 +2837,7 @@ La decisione è comunicata:
 
 - a. ai genitori;
 - b. al figlio, se ha già compiuto i 14 anni;
-- c.[^225]
+- c.[^229]
   all’eventuale curatore, per quanto si tratti di una delle seguenti questioni:
   - 1. attribuzione dell’autorità parentale,
   - 2. attribuzione della custodia,
@@ -2826,7 +2846,7 @@ La decisione è comunicata:
   - 5. contributo di mantenimento,
   - 6. misure di protezione del figlio.
 
-###### Art. 301a[^226] Contributi di mantenimento
+###### Art. 301a[^230] Contributi di mantenimento
 
 Il contratto di mantenimento o la decisione che fissa contributi di mantenimento deve menzionare:
 
@@ -2835,21 +2855,21 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 - c. quale importo manca per coprire il debito mantenimento di ciascun figlio;
 - d. se e in quale misura i contributi di mantenimento devono essere adattati alle variazioni del costo della vita.
 
-### Capitolo 2: Procedura sommaria: campo d’applicazione[^227]
+### Capitolo 2: Procedura sommaria: campo d’applicazione[^231]
 
-###### Art. 302 …[^228]
+###### Art. 302 …[^232]
 
 <sup>1</sup>
 
 La procedura sommaria è applicabile segnatamente per:
 
-- a. le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 1980[^229] sugli aspetti civili del rapimento internazionale dei minori e dalla Convenzione europea del 20 maggio 1980[^230] sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
-- b. il versamento di un contributo speciale per bisogni straordinari e imprevisti del figlio (art. 286 cpv. 3 CC[^231]);
+- a. le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 1980[^233] sugli aspetti civili del rapimento internazionale dei minori e dalla Convenzione europea del 20 maggio 1980[^234] sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
+- b. il versamento di un contributo speciale per bisogni straordinari e imprevisti del figlio (art. 286 cpv. 3 CC[^235]);
 - c. la diffida ai debitori e la prestazione di garanzie per il mantenimento del figlio, al di fuori di un processo concernente l’obbligo di mantenimento da parte dei genitori (art. 291 e 292 CC).
 
-<sup>2</sup> Sono fatte salve le disposizioni della legge federale del 21 dicembre 2007[^232] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti.
+<sup>2</sup> Sono fatte salve le disposizioni della legge federale del 21 dicembre 2007[^236] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti.
 
-### Capitolo 3: Azione di mantenimento e di paternità[^233]
+### Capitolo 3: Azione di mantenimento e di paternità[^237]
 
 ###### Art. 303 Provvedimenti cautelari
 
@@ -2866,7 +2886,7 @@ Se l’azione di mantenimento è stata promossa assieme a quella di paternità, 
 
 <sup>1</sup> Il giudice competente per l’azione decide anche sul deposito, sul pagamento provvisorio, sul versamento dei contributi depositati e sulla restituzione dei pagamenti provvisori.
 
-<sup>2</sup> Il giudice competente per l’azione di mantenimento decide anche sull’autorità parentale e sugli altri interessi dei figli. Se il rapporto di filiazione è accertato, i genitori hanno qualità di parte. Il giudice può ripartire i ruoli di parte.[^234]
+<sup>2</sup> Il giudice competente per l’azione di mantenimento decide anche sull’autorità parentale e sugli altri interessi dei figli. Se il rapporto di filiazione è accertato, i genitori hanno qualità di parte. Il giudice può ripartire i ruoli di parte.[^238]
 
 ## Titolo ottavo: Procedura in materia di unione domestica registrata
 
@@ -2874,9 +2894,9 @@ Se l’azione di mantenimento è stata promossa assieme a quella di paternità, 
 
 ###### Art. 305 Campo d’applicazione
 
-La procedura sommaria è applicabile per:[^235]
+La procedura sommaria è applicabile per:[^239]
 
-- a. la determinazione dei contributi pecuniari per il mantenimento e l’ordine ai debitori di un partner di fare i loro pagamenti all’altro (art. 13 cpv. 2 e 3 della legge del 18 giu. 2004[^236] sull’unione domestica registrata, LUD);
+- a. la determinazione dei contributi pecuniari per il mantenimento e l’ordine ai debitori di un partner di fare i loro pagamenti all’altro (art. 13 cpv. 2 e 3 della legge del 18 giu. 2004[^240] sull’unione domestica registrata, LUD);
 - b. l’autorizzazione a un partner a disporre dell’abitazione comune (art. 14 cpv. 2 LUD);
 - c. l’estensione o la privazione del potere di un partner di rappresentare l’unione domestica (art. 15 cpv. 2 lett. a e 4 LUD);
 - d. l’obbligo d’informazione dei partner sui rispettivi redditi, sostanza e debiti (art. 16 cpv. 2 LUD);
@@ -2895,7 +2915,7 @@ Alla procedura si applicano per analogia gli articoli 272 e 273.
 
 Alla procedura di scioglimento e di annullamento dell’unione domestica registrata si applicano per analogia le disposizioni sulla procedura di divorzio.
 
-### Capitolo 3:[^237] Interessi dei figli nella procedura in materia di unione domestica registrata
+### Capitolo 3:[^241] Interessi dei figli nella procedura in materia di unione domestica registrata
 
 ###### Art. 307a
 
@@ -2924,14 +2944,14 @@ L’appello è improponibile:
 
 - a. contro le decisioni del giudice dell’esecuzione;
 - b.
-  nelle seguenti pratiche a tenore della LEF[^238]:
+  nelle seguenti pratiche a tenore della LEF[^242]:
   - 1. revoca della sospensione (art. 57*d* LEF),
   - 2. ammissione dell’opposizione tardiva (art. 77 LEF),
   - 3. rigetto dell’opposizione (art. 80–84 LEF),
   - 4. annullamento o sospensione dell’esecuzione (art. 85 LEF),
   - 5. ammissione dell’opposizione nell’esecuzione cambiaria (art. 185 LEF),
-  - 6.[^239] sequestro (art. 272 e 278 LEF),
-  - 7.[^240] decisioni che secondo la LEF sono di competenza del giudice del fallimento o del concordato.
+  - 6.[^243] sequestro (art. 272 e 278 LEF),
+  - 7.[^244] decisioni che secondo la LEF sono di competenza del giudice del fallimento o del concordato.
 
 ###### Art. 310 Motivi d’appello
 
@@ -2963,14 +2983,14 @@ Con l’appello possono essere censurati:
 L’appello incidentale decade se:
 
 - a. l’autorità giudiziaria superiore non entra nel merito dell’appello principale;
-- b.[^241] ...
+- b.[^245] ...
 - c. l’appello principale è ritirato prima che il giudice inizi a deliberare.
 
 ###### Art. 314 Procedura sommaria
 
-<sup>1</sup> Se è appellata una decisione pronunciata in procedura sommaria, il termine di appello e il termine di risposta sono entrambi di dieci giorni. L’appello incidentale è improponibile.[^242]
+<sup>1</sup> Se è appellata una decisione pronunciata in procedura sommaria, il termine di appello e il termine di risposta sono entrambi di dieci giorni. L’appello incidentale è improponibile.[^246]
 
-<sup>2</sup> Nelle cause del diritto di famiglia di cui agli articoli 271, 276, 302 e 305 il termine di appello e il termine di risposta sono entrambi di 30 giorni. L’appello incidentale è proponibile.[^243]
+<sup>2</sup> Nelle cause del diritto di famiglia di cui agli articoli 271, 276, 302 e 305 il termine di appello e il termine di risposta sono entrambi di 30 giorni. L’appello incidentale è proponibile.[^247]
 
 #### Sezione 3: Effetti e procedura dell’appello
 
@@ -2985,18 +3005,18 @@ L’appello non ha effetto sospensivo se è appellata una decisione in materia d
 - a. diritto di risposta;
 - b. provvedimenti cautelari;
 - c. diffida ai debitori;
-- d. prestazione di garanzie per i contributi di mantenimento.[^244]
+- d. prestazione di garanzie per i contributi di mantenimento.[^248]
 
-<sup>3</sup> L’appello ha sempre effetto sospensivo se è appellata una decisione costitutiva.[^245]
+<sup>3</sup> L’appello ha sempre effetto sospensivo se è appellata una decisione costitutiva.[^249]
 
 <sup>4</sup>
 
 Se la parte interessata rischia di subire un pregiudizio difficilmente riparabile, l’autorità giudiziaria superiore può, su richiesta:
 
 - a. dichiarare la decisione impugnata eseguibile anticipatamente e, se del caso, ordinare provvedimenti conservativi o la prestazione di garanzie; oppure
-- b. nei casi di cui al capoverso 2, sospendere eccezionalmente l’esecutività della decisione impugnata.[^246]
+- b. nei casi di cui al capoverso 2, sospendere eccezionalmente l’esecutività della decisione impugnata.[^250]
 
-<sup>5</sup> L’autorità giudiziaria superiore può pronunciarsi già prima della proposizione dell’appello. La sua decisione decade se non è chiesta la motivazione della decisione di prima istanza o se il termine d’impugnazione decorre infruttuosamente.[^247]
+<sup>5</sup> L’autorità giudiziaria superiore può pronunciarsi già prima della proposizione dell’appello. La sua decisione decade se non è chiesta la motivazione della decisione di prima istanza o se il termine d’impugnazione decorre infruttuosamente.[^251]
 
 ###### Art. 316 Procedura davanti all’autorità giudiziaria superiore
 
@@ -3015,14 +3035,14 @@ Nuovi fatti e nuovi mezzi di prova sono considerati soltanto se:
 - a. vengono immediatamente addotti; e
 - b. dinanzi alla giurisdizione inferiore non era possibile addurli nemmeno con la diligenza ragionevolmente esigibile tenuto conto delle circostanze.
 
-<sup>1bis</sup> Se deve esaminare i fatti d’ufficio, l’autorità giudiziaria superiore considera i nuovi fatti e i nuovi mezzi di prova fino alla deliberazione della sentenza.[^248]
+<sup>1bis</sup> Se deve esaminare i fatti d’ufficio, l’autorità giudiziaria superiore considera i nuovi fatti e i nuovi mezzi di prova fino alla deliberazione della sentenza.[^252]
 
 <sup>2</sup>
 
 Una mutazione dell’azione è ammissibile soltanto se:
 
 - a. sono date le premesse di cui all’articolo 227 capoverso 1; e
-- b.[^249] la mutazione è fondata su nuovi fatti o su nuovi mezzi di prova.
+- b.[^253] la mutazione è fondata su nuovi fatti o su nuovi mezzi di prova.
 
 ###### Art. 318 Decisione
 
@@ -3037,7 +3057,7 @@ L’autorità giudiziaria superiore può:
   - 1. non è stata giudicata una parte essenziale dell’azione, oppure
   - 2. i fatti devono essere completati in punti essenziali.
 
-<sup>2</sup> L’autorità giudiziaria superiore notifica e motiva la sua decisione in applicazione analogica dell’articolo 239.[^250]
+<sup>2</sup> L’autorità giudiziaria superiore notifica e motiva la sua decisione in applicazione analogica dell’articolo 239.[^254]
 
 <sup>3</sup> Se statuisce essa stessa, l’autorità giudiziaria superiore pronuncia anche sulle spese giudiziarie della procedura di prima istanza.
 
@@ -3065,7 +3085,7 @@ Con il reclamo possono essere censurati:
 
 <sup>1</sup> Il reclamo, scritto e motivato, dev’essere proposto all’autorità giudiziaria superiore entro 30 giorni dalla notificazione della decisione impugnata motivata o dalla notificazione a posteriori della motivazione (art. 239).
 
-<sup>2</sup> Se è impugnata una decisione pronunciata in procedura sommaria o un’altra decisione o disposizione ordinatoria processuale di prima istanza, il termine di reclamo è di dieci giorni, salvo che la legge disponga altrimenti.[^251]
+<sup>2</sup> Se è impugnata una decisione pronunciata in procedura sommaria o un’altra decisione o disposizione ordinatoria processuale di prima istanza, il termine di reclamo è di dieci giorni, salvo che la legge disponga altrimenti.[^255]
 
 <sup>3</sup> Se è in possesso della parte, la decisione o disposizione impugnata dev’essere allegata.
 
@@ -3089,7 +3109,7 @@ L’autorità giudiziaria superiore può chiedere alla giurisdizione inferiore d
 
 <sup>1</sup> Il reclamo non preclude l’efficacia e l’esecutività della decisione impugnata.
 
-<sup>2</sup> L’autorità giudiziaria superiore può, su richiesta, sospendere l’esecutività della decisione impugnata se la parte interessata rischia di subire un pregiudizio difficilmente riparabile. L’autorità giudiziaria superiore può pronunciarsi già prima della proposizione del reclamo. Se del caso, ordina provvedimenti conservativi o la prestazione di garanzie. La sua decisione decade se non è chiesta la motivazione della decisione di prima istanza o se il termine d’impugnazione decorre infruttuosamente.[^252]
+<sup>2</sup> L’autorità giudiziaria superiore può, su richiesta, sospendere l’esecutività della decisione impugnata se la parte interessata rischia di subire un pregiudizio difficilmente riparabile. L’autorità giudiziaria superiore può pronunciarsi già prima della proposizione del reclamo. Se del caso, ordina provvedimenti conservativi o la prestazione di garanzie. La sua decisione decade se non è chiesta la motivazione della decisione di prima istanza o se il termine d’impugnazione decorre infruttuosamente.[^256]
 
 ###### Art. 326 Nuove conclusioni, nuovi fatti e nuovi mezzi di prova
 
@@ -3112,13 +3132,13 @@ Se accoglie il reclamo, l’autorità giudiziaria superiore:
 
 <sup>4</sup> Se il reclamo è accolto per ritardata giustizia, l’autorità giudiziaria superiore può impartire alla giurisdizione inferiore un termine per la trattazione della causa.
 
-<sup>5</sup> L’autorità giudiziaria superiore notifica e motiva la sua decisione in applicazione analogica dell’articolo 239.[^253]
+<sup>5</sup> L’autorità giudiziaria superiore notifica e motiva la sua decisione in applicazione analogica dell’articolo 239.[^257]
 
-###### Art. 327a[^254] Dichiarazione di esecutività secondo la Convenzione di Lugano
+###### Art. 327a[^258] Dichiarazione di esecutività secondo la Convenzione di Lugano
 
-<sup>1</sup> Se il reclamo è diretto contro una decisione del giudice dell’esecuzione secondo gli articoli 38–52 della Convenzione del 30 ottobre 2007[^255] concernente la competenza giurisdizionale, il riconoscimento e l’esecuzione delle decisioni in materia civile e commerciale (Convenzione di Lugano), l’autorità giudiziaria superiore esamina con cognizione piena i motivi di diniego previsti dalla Convenzione di Lugano.
+<sup>1</sup> Se il reclamo è diretto contro una decisione del giudice dell’esecuzione secondo gli articoli 38–52 della Convenzione del 30 ottobre 2007[^259] concernente la competenza giurisdizionale, il riconoscimento e l’esecuzione delle decisioni in materia civile e commerciale (Convenzione di Lugano), l’autorità giudiziaria superiore esamina con cognizione piena i motivi di diniego previsti dalla Convenzione di Lugano.
 
-<sup>2</sup> Il reclamo ha effetto sospensivo. Sono fatti salvi i provvedimenti conservativi, segnatamente il sequestro secondo l’articolo 271 capoverso 1 numero 6 LEF[^256].
+<sup>2</sup> Il reclamo ha effetto sospensivo. Sono fatti salvi i provvedimenti conservativi, segnatamente il sequestro secondo l’articolo 271 capoverso 1 numero 6 LEF[^260].
 
 <sup>3</sup> Il termine per la proposizione del reclamo contro la dichiarazione di esecutività è retto dall’articolo 43 paragrafo 5 della Convenzione di Lugano.
 
@@ -3130,16 +3150,16 @@ Se accoglie il reclamo, l’autorità giudiziaria superiore:
 
 Una parte può chiedere al giudice che ha statuito sulla causa in ultima istanza la revisione della decisione passata in giudicato se:
 
-- a.[^257] ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura nonostante abbia usato la dovuta attenzione, esclusi i fatti e mezzi di prova sorti dopo la decisione;
+- a.[^261] ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura nonostante abbia usato la dovuta attenzione, esclusi i fatti e mezzi di prova sorti dopo la decisione;
 - b. da un procedimento penale risulta che la decisione a lei sfavorevole è stata influenzata da un crimine o da un delitto; non occorre che sia stata pronunciata una condanna dal giudice penale; se il procedimento penale non può essere esperito, la prova può essere addotta in altro modo;
-- c.[^258] fa valere che l’acquiescenza, la desistenza o la transazione giudiziaria è inefficace per vizi formali o materiali;
-- d.[^259] ha scoperto un motivo di ricusazione soltanto dopo la chiusura del procedi-mento e non dispone di nessun altro mezzo di impugnazione.
+- c.[^262] fa valere che l’acquiescenza, la desistenza o la transazione giudiziaria è inefficace per vizi formali o materiali;
+- d.[^263] ha scoperto un motivo di ricusazione soltanto dopo la chiusura del procedi-mento e non dispone di nessun altro mezzo di impugnazione.
 
 <sup>2</sup>
 
-La revisione può essere chiesta per violazione della Convenzione europea del 4 novembre 1950[^260] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) se:
+La revisione può essere chiesta per violazione della Convenzione europea del 4 novembre 1950[^264] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) se:
 
-- a.[^261] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
+- a.[^265] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
 - b. un indennizzo è inadatto a compensare le conseguenze della violazione; e
 - c. la revisione è necessaria per rimuovere la violazione.
 
@@ -3157,7 +3177,7 @@ Se la domanda di revisione non risulta manifestamente inammissibile o manifestam
 
 <sup>1</sup> La domanda di revisione non preclude l’efficacia e l’esecutività della decisione impugnata.
 
-<sup>2</sup> Il giudice può sospendere l’esecutività della decisione impugnata.[^262] Se del caso ordina provvedimenti conservativi o la prestazione di garanzie.
+<sup>2</sup> Il giudice può sospendere l’esecutività della decisione impugnata.[^266] Se del caso ordina provvedimenti conservativi o la prestazione di garanzie.
 
 ###### Art. 332 Decisione sulla domanda di revisione
 
@@ -3191,9 +3211,9 @@ La decisione sulla domanda di revisione è impugnabile mediante reclamo.
 
 <sup>1</sup> Le decisioni sono eseguite secondo le disposizioni del presente capitolo.
 
-<sup>2</sup> Se concernono pagamenti in denaro o la prestazione di garanzie, le decisioni sono eseguite secondo le disposizioni della LEF[^263].
+<sup>2</sup> Se concernono pagamenti in denaro o la prestazione di garanzie, le decisioni sono eseguite secondo le disposizioni della LEF[^267].
 
-<sup>3</sup> Il riconoscimento, la dichiarazione di esecutività e l’esecuzione di decisioni straniere sono regolati dal presente capitolo, eccetto che un trattato internazionale o la LDIP[^264] dispongano altrimenti.
+<sup>3</sup> Il riconoscimento, la dichiarazione di esecutività e l’esecuzione di decisioni straniere sono regolati dal presente capitolo, eccetto che un trattato internazionale o la LDIP[^268] dispongano altrimenti.
 
 ###### Art. 336 Esecutività
 
@@ -3201,12 +3221,12 @@ La decisione sulla domanda di revisione è impugnabile mediante reclamo.
 
 Una decisione è esecutiva se:
 
-- a.[^265] è passata in giudicato e il giudice non ne ha sospeso l’esecutività (art. 315 cpv. 4, 325 cpv. 2 e 331 cpv. 2); oppure
+- a.[^269] è passata in giudicato e il giudice non ne ha sospeso l’esecutività (art. 315 cpv. 4, 325 cpv. 2 e 331 cpv. 2); oppure
 - b. pur non essendo ancora passata in giudicato, è stata dichiarata eseguibile anticipatamente.
 
 <sup>2</sup> A richiesta, il giudice che ha preso la decisione da eseguire ne attesta l’esecutività.
 
-<sup>3</sup> Una decisione notificata senza motivazione scritta (art. 239) è esecutiva alle condizioni di cui al capoverso 1.[^266]
+<sup>3</sup> Una decisione notificata senza motivazione scritta (art. 239) è esecutiva alle condizioni di cui al capoverso 1.[^270]
 
 ###### Art. 337 Esecuzione diretta
 
@@ -3232,7 +3252,7 @@ Una decisione è esecutiva se:
 
 <sup>2</sup> Il giudice decide in procedura sommaria.
 
-###### Art. 340[^267] Provvedimenti conservativi
+###### Art. 340[^271] Provvedimenti conservativi
 
 Il giudice dell’esecuzione può ordinare provvedimenti conservativi, se necessario anche senza sentire preventivamente la controparte.
 
@@ -3254,13 +3274,13 @@ La decisione in merito a una prestazione condizionata o dipendente da una contro
 
 Se la decisione impone un obbligo di fare, omettere o tollerare, il giudice dell’esecuzione può ordinare:
 
-- a. una comminatoria penale secondo l’articolo 292 CP[^268];
+- a. una comminatoria penale secondo l’articolo 292 CP[^272];
 - b. una multa disciplinare fino a 5000 franchi;
 - c. una multa disciplinare fino a 1000 franchi per ogni giorno d’inadempimento;
 - d. misure coercitive come il ritiro di una cosa mobile o lo sgombero di un fondo; oppure
 - e. l’adempimento sostitutivo.
 
-<sup>1bis</sup> Se la decisione prevede un divieto secondo l’articolo 28*b*CC[^269], il giudice dell’esecuzione può, ad istanza dell’attore, ordinare una sorveglianza elettronica secondo l’articolo 28*c* CC.[^270]
+<sup>1bis</sup> Se la decisione prevede un divieto secondo l’articolo 28*b*CC[^273], il giudice dell’esecuzione può, ad istanza dell’attore, ordinare una sorveglianza elettronica secondo l’articolo 28*c* CC.[^274]
 
 <sup>2</sup> La parte soccombente e i terzi devono fornire le necessarie informazioni e tollerare le necessarie ispezioni.
 
@@ -3305,15 +3325,15 @@ Un documento pubblico avente per oggetto prestazioni di qualsiasi genere può es
 
 Non sono direttamente esecutivi i documenti concernenti prestazioni:
 
-- a. secondo la legge del 24 marzo 1995[^271] sulla parità dei sessi;
+- a. secondo la legge del 24 marzo 1995[^275] sulla parità dei sessi;
 - b. inerenti alla locazione o all’affitto di locali d’abitazione e commerciali, nonché all’affitto agricolo;
-- c. secondo la legge del 17 dicembre 1993[^272] sulla partecipazione;
-- d. inerenti a rapporti di lavoro e alla legge del 6 ottobre 1989[^273] sul collocamento;
+- c. secondo la legge del 17 dicembre 1993[^276] sulla partecipazione;
+- d. inerenti a rapporti di lavoro e alla legge del 6 ottobre 1989[^277] sul collocamento;
 - e. inerenti a contratti conclusi con consumatori (art. 32).
 
 ###### Art. 349 Documenti concernenti prestazioni in denaro
 
-I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli definitivi di rigetto dell’opposizione secondo gli articoli 80 e 81 LEF[^274].
+I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli definitivi di rigetto dell’opposizione secondo gli articoli 80 e 81 LEF[^278].
 
 ###### Art. 350 Documenti concernenti prestazioni non pecuniarie
 
@@ -3337,9 +3357,9 @@ I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli 
 
 ###### Art. 353 Campo d’applicazione
 
-<sup>1</sup> Le disposizioni del presente titolo si applicano ai procedimenti davanti ai tribunali arbitrali con sede in Svizzera, per quanto non siano applicabili le disposizioni del capitolo 12 LDIP[^275].
+<sup>1</sup> Le disposizioni del presente titolo si applicano ai procedimenti davanti ai tribunali arbitrali con sede in Svizzera, per quanto non siano applicabili le disposizioni del capitolo 12 LDIP[^279].
 
-<sup>2</sup> Le parti possono escludere l’applicabilità delle presenti disposizioni sull’arbitrato mediante una dichiarazione nel patto d’arbitrato o in un accordo successivo e convenire di applicare le disposizioni del capitolo 12 LDIP. Tale dichiarazione richiede la forma di cui all’articolo 358.[^276]
+<sup>2</sup> Le parti possono escludere l’applicabilità delle presenti disposizioni sull’arbitrato mediante una dichiarazione nel patto d’arbitrato o in un accordo successivo e convenire di applicare le disposizioni del capitolo 12 LDIP. Tale dichiarazione richiede la forma di cui all’articolo 358.[^280]
 
 ###### Art. 354 Arbitrabilità
 
@@ -3372,9 +3392,9 @@ Un altro tribunale o un tribunale composto in altro modo, designato dal Cantone 
 - b. prorogare il mandato del tribunale arbitrale;
 - c. prestare concorso al tribunale arbitrale per procedere ad atti procedurali.
 
-<sup>3</sup> Il tribunale statale competente decide in procedura sommaria, salvo nei casi di cui al capoverso 1 lettera a.[^277] L’articolo 251*a* capoverso 2 è applicabile.[^278]
+<sup>3</sup> Il tribunale statale competente decide in procedura sommaria, salvo nei casi di cui al capoverso 1 lettera a.[^281] L’articolo 251*a* capoverso 2 è applicabile.[^282]
 
-## Titolo secondo: Patto e clausole d’arbitrato[^279]
+## Titolo secondo: Patto e clausole d’arbitrato[^283]
 
 ###### Art. 357 Oggetto
 
@@ -3386,7 +3406,7 @@ Un altro tribunale o un tribunale composto in altro modo, designato dal Cantone 
 
 <sup>1</sup> Il patto d’arbitrato dev’essere stipulato per scritto o in un’altra forma che consenta la prova per testo.
 
-<sup>2</sup> Alle clausole di arbitrato previste in negozi giuridici unilaterali o in statuti si applicano per analogia le disposizioni della presente Parte.[^280]
+<sup>2</sup> Alle clausole di arbitrato previste in negozi giuridici unilaterali o in statuti si applicano per analogia le disposizioni della presente Parte.[^284]
 
 ###### Art. 359 Contestata competenza del tribunale arbitrale
 
@@ -3467,7 +3487,7 @@ Un arbitro può essere ricusato se:
 - b. vi è un motivo di ricusazione contemplato dall’ordinamento procedurale convenuto dalle parti; oppure
 - c. sussistono dubbi legittimi quanto alla sua indipendenza o imparzialità.
 
-<sup>2</sup> Una parte può ricusare un arbitro da lei designato, o alla cui designazione ha partecipato, soltanto per motivi di cui è venuta a conoscenza dopo la designazione nonostante abbia usato la dovuta attenzione.[^281] Il motivo di ricusazione dev’essere comunicato senza indugio al tribunale arbitrale e all’altra parte.
+<sup>2</sup> Una parte può ricusare un arbitro da lei designato, o alla cui designazione ha partecipato, soltanto per motivi di cui è venuta a conoscenza dopo la designazione nonostante abbia usato la dovuta attenzione.[^285] Il motivo di ricusazione dev’essere comunicato senza indugio al tribunale arbitrale e all’altra parte.
 
 ###### Art. 368 Ricusazione del tribunale arbitrale
 
@@ -3481,9 +3501,9 @@ Un arbitro può essere ricusato se:
 
 <sup>1</sup> Le parti possono accordarsi liberamente sulla procedura di ricusazione.
 
-<sup>2</sup> Salvo diversa pattuizione delle parti e purché il procedimento arbitrale non sia ancora concluso, l’istanza di ricusazione, scritta e motivata, dev’essere proposta all’arbitro ricusato e comunicata agli altri arbitri entro 30 giorni dal momento in cui la parte instante è venuta a conoscenza del motivo di ricusazione o avrebbe potuto venirne a conoscenza usando la dovuta attenzione.[^282]
+<sup>2</sup> Salvo diversa pattuizione delle parti e purché il procedimento arbitrale non sia ancora concluso, l’istanza di ricusazione, scritta e motivata, dev’essere proposta all’arbitro ricusato e comunicata agli altri arbitri entro 30 giorni dal momento in cui la parte instante è venuta a conoscenza del motivo di ricusazione o avrebbe potuto venirne a conoscenza usando la dovuta attenzione.[^286]
 
-<sup>3</sup> La parte instante può, entro 30 giorni dal deposito dell’istanza di ricusazione, rivolgersi all’ente designato dalle parti oppure, se un tale ente non è stato previsto, chiedere di pronunciarsi al tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^283]
+<sup>3</sup> La parte instante può, entro 30 giorni dal deposito dell’istanza di ricusazione, rivolgersi all’ente designato dalle parti oppure, se un tale ente non è stato previsto, chiedere di pronunciarsi al tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^287]
 
 <sup>4</sup> Se le parti non hanno pattuito altrimenti, durante l’esame dell’istanza di ricusazione il tribunale arbitrale può continuare la procedura fino e compresa la pronuncia del lodo, senza escludere l’arbitro ricusato.
 
@@ -3491,9 +3511,9 @@ Un arbitro può essere ricusato se:
 
 ###### Art. 370 Destituzione
 
-<sup>1</sup> Ciascun arbitro può essere destituito per accordo tra le parti. L’accordo soggiace alla forma richiesta per il patto d’arbitrato.[^284]
+<sup>1</sup> Ciascun arbitro può essere destituito per accordo tra le parti. L’accordo soggiace alla forma richiesta per il patto d’arbitrato.[^288]
 
-<sup>2</sup> Salvo diversa pattuizione delle parti, se un arbitro non si dimostra in grado di adempiere i suoi compiti in un termine utile o di agire con la cura richiesta dalle circostanze, su richiesta di una parte questi può essere destituito dall’ente designato dalle parti oppure, se un tale ente non è stato previsto, dal tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^285]
+<sup>2</sup> Salvo diversa pattuizione delle parti, se un arbitro non si dimostra in grado di adempiere i suoi compiti in un termine utile o di agire con la cura richiesta dalle circostanze, su richiesta di una parte questi può essere destituito dall’ente designato dalle parti oppure, se un tale ente non è stato previsto, dal tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^289]
 
 <sup>3</sup> All’impugnazione di una tale decisione si applica l’articolo 369 capoverso 5.
 
@@ -3518,7 +3538,7 @@ Il procedimento arbitrale è pendente:
 - a. appena una parte adisce il tribunale arbitrale designato nel patto d’arbitrato; oppure
 - b. in mancanza di tale designazione, appena una parte avvia la procedura di costituzione del tribunale arbitrale oppure la preventiva procedura di conciliazione pattuita dalle parti.
 
-<sup>2</sup> ...[^286]
+<sup>2</sup> ...[^290]
 
 ###### Art. 373 Regole generali di procedura
 
@@ -3538,13 +3558,13 @@ Le parti possono regolare la procedura arbitrale:
 
 <sup>5</sup> Ogni parte può farsi rappresentare.
 
-<sup>6</sup> Le violazioni di regole di procedura devono essere eccepite non appena siano state accertate o sia possibile accertarle usando la dovuta attenzione, pena la perenzione.[^287]
+<sup>6</sup> Le violazioni di regole di procedura devono essere eccepite non appena siano state accertate o sia possibile accertarle usando la dovuta attenzione, pena la perenzione.[^291]
 
 ###### Art. 374 Provvedimenti cautelari, garanzie e risarcimento dei danni
 
 <sup>1</sup> Il tribunale statale o, salvo diversa pattuizione delle parti, il tribunale arbitrale può, ad istanza di parte, ordinare provvedimenti cautelari, compresi quelli per assicurare i mezzi di prova.
 
-<sup>2</sup> Se la parte contro cui è ordinato il provvedimento del tribunale arbitrale non vi si sottopone spontaneamente, il tribunale statale, su richiesta del tribunale arbitrale o ad istanza di parte, prende le necessarie disposizioni.[^288]
+<sup>2</sup> Se la parte contro cui è ordinato il provvedimento del tribunale arbitrale non vi si sottopone spontaneamente, il tribunale statale, su richiesta del tribunale arbitrale o ad istanza di parte, prende le necessarie disposizioni.[^292]
 
 <sup>3</sup> Se vi è da temere un danno per l’altra parte, il tribunale arbitrale o statale può subordinare i provvedimenti cautelari alla prestazione di garanzie.
 
@@ -3664,7 +3684,7 @@ Ogni parte può chiedere al tribunale arbitrale di:
 
 <sup>2</sup> La richiesta dev’essere presentata al tribunale arbitrale entro 30 giorni dalla scoperta dell’errore o dell’esigenza di interpretazione o di completamento di alcune parti del lodo, in ogni caso però entro un anno dalla notificazione del lodo.
 
-<sup>3</sup> La richiesta non sospende i termini d’impugnazione. Per la parte del lodo rettifi-cata, interpretata o completata decorre un nuovo termine d’impugnazione.[^289]
+<sup>3</sup> La richiesta non sospende i termini d’impugnazione. Per la parte del lodo rettifi-cata, interpretata o completata decorre un nuovo termine d’impugnazione.[^293]
 
 ## Titolo settimo: Mezzi d’impugnazione
 
@@ -3674,7 +3694,7 @@ Ogni parte può chiedere al tribunale arbitrale di:
 
 <sup>1</sup> Il lodo è impugnabile mediante ricorso al Tribunale federale.
 
-<sup>2</sup> La procedura è retta dalle disposizioni della legge del 17 giugno 2005[^290] sul Tribunale federale, salvo che il presente capitolo disponga altrimenti.
+<sup>2</sup> La procedura è retta dalle disposizioni della legge del 17 giugno 2005[^294] sul Tribunale federale, salvo che il presente capitolo disponga altrimenti.
 
 ###### Art. 390 Ricorso al tribunale cantonale
 
@@ -3712,7 +3732,7 @@ L’autorità di ricorso, sentite le parti, può rinviare il lodo al tribunale a
 
 <sup>1</sup> Se il lodo non è rinviato al tribunale arbitrale oppure se non è rettificato o completato da quest’ultimo nel termine assegnatogli, l’autorità di ricorso pronuncia sul ricorso e, se l’accoglie, annulla il lodo.
 
-<sup>2</sup> Se il lodo è annullato, il tribunale arbitrale decide di nuovo fondandosi sui considerandi del giudizio di rinvio. Se il tribunale arbitrale non è più al completo, è applicabile l’articolo 371.[^291]
+<sup>2</sup> Se il lodo è annullato, il tribunale arbitrale decide di nuovo fondandosi sui considerandi del giudizio di rinvio. Se il tribunale arbitrale non è più al completo, è applicabile l’articolo 371.[^295]
 
 <sup>3</sup> L’annullamento può limitarsi a singole parti del lodo, salvo che le altre dipendano da queste.
 
@@ -3726,16 +3746,16 @@ L’autorità di ricorso, sentite le parti, può rinviare il lodo al tribunale a
 
 Una parte può chiedere la revisione del lodo al tribunale statale competente secondo l’articolo 356 capoverso 1 se:
 
-- a.[^292] ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura nonostante abbia usato la dovuta attenzione, esclusi i fatti e mezzi di prova sorti dopo la pronuncia del lodo;
+- a.[^296] ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura nonostante abbia usato la dovuta attenzione, esclusi i fatti e mezzi di prova sorti dopo la pronuncia del lodo;
 - b. da un procedimento penale risulta che il lodo a lei sfavorevole è stato influenzato da un crimine o da un delitto; non occorre che sia stata pronunciata una condanna dal giudice penale; se il procedimento penale non può essere esperito, la prova può essere addotta in altro modo;
 - c. fa valere che l’acquiescenza, la desistenza o la transazione arbitrale è inefficace;
-- d.[^293] un motivo di ricusazione ai sensi dell’articolo 367 capoverso 1 lettera c è stato scoperto, nonostante sia stata usata la dovuta attenzione, soltanto dopo la chiusura del procedimento arbitrale, sempre che non si disponga di un altro mezzo d’impugnazione.
+- d.[^297] un motivo di ricusazione ai sensi dell’articolo 367 capoverso 1 lettera c è stato scoperto, nonostante sia stata usata la dovuta attenzione, soltanto dopo la chiusura del procedimento arbitrale, sempre che non si disponga di un altro mezzo d’impugnazione.
 
 <sup>2</sup>
 
-La revisione può essere chiesta per violazione della CEDU[^294] se:
+La revisione può essere chiesta per violazione della CEDU[^298] se:
 
-- a.[^295] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
+- a.[^299] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
 - b. un indennizzo è inadatto a compensare le conseguenze della violazione; e
 - c. la revisione è necessaria per rimuovere la violazione.
 
@@ -3765,9 +3785,9 @@ Alla procedura si applicano gli articoli 330 e 331.
 
 <sup>2</sup> Esso mette a disposizione i moduli per i documenti giudiziari e per gli atti scritti delle parti. I moduli per gli atti scritti delle parti devono essere concepiti in modo da poter essere compilati anche da una parte non esperta in fatto di diritto.
 
-<sup>2bis</sup> Mette a disposizione del pubblico informazioni sulle spese giudiziarie, nonché sulle possibilità di gratuito patrocinio e di finanziamento del processo.[^296]
+<sup>2bis</sup> Mette a disposizione del pubblico informazioni sulle spese giudiziarie, nonché sulle possibilità di gratuito patrocinio e di finanziamento del processo.[^300]
 
-<sup>3</sup> Il Consiglio federale può delegare all’Ufficio federale di giustizia la competenza di emanare norme amministrative e tecniche, nonché quella di informare il pubblico e di mettere moduli a sua disposizione. [^297]
+<sup>3</sup> Il Consiglio federale può delegare all’Ufficio federale di giustizia la competenza di emanare norme amministrative e tecniche, nonché quella di informare il pubblico e di mettere moduli a sua disposizione. [^301]
 
 ###### Art. 401 Progetti pilota
 
@@ -3775,7 +3795,7 @@ Alla procedura si applicano gli articoli 330 e 331.
 
 <sup>2</sup> Il Consiglio federale può delegare la competenza di concedere il benestare all’Ufficio federale di giustizia.
 
-###### Art. 401a[^298] Statistiche e numero di casi
+###### Art. 401a[^302] Statistiche e numero di casi
 
 La Confederazione e i Cantoni provvedono assieme ai tribunali all’allestimento di statistiche sufficienti sul numero di casi e sugli indicatori relativi all’applicazione della presente legge, segnatamente sul numero, la natura, la materia, la durata e i costi dei procedimenti.
 
@@ -3791,7 +3811,7 @@ Il coordinamento di disposizioni di altri nuovi atti normativi con il presente C
 
 ## Titolo terzo: Disposizioni transitorie
 
-### Capitolo 1: Disposizioni transitorie del 19 dicembre 2008[^299]
+### Capitolo 1: Disposizioni transitorie del 19 dicembre 2008[^303]
 
 ###### Art. 404 Applicabilità del diritto previgente
 
@@ -3819,13 +3839,13 @@ La validità di una proroga di foro si determina in base al diritto in vigore al
 
 <sup>4</sup> Ai procedimenti davanti al tribunale statale competente ai sensi dell’articolo 356, se già pendenti al momento dell’entrata in vigore del presente Codice, continua ad applicarsi il diritto previgente.
 
-### Capitolo 2:[^300] Disposizione transitoria della modifica del 28 settembre 2012
+### Capitolo 2:[^304] Disposizione transitoria della modifica del 28 settembre 2012
 
 ###### Art. 407a
 
 Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del 28 settembre 2012 del presente Codice gli atti procedurali compiuti dall’entrata in vigore della stessa sono retti dal nuovo diritto.
 
-### Capitolo 3:[^301] Disposizione transitoria della modifica del 20 marzo 2015
+### Capitolo 3:[^305] Disposizione transitoria della modifica del 20 marzo 2015
 
 ###### Art. 407b
 
@@ -3833,7 +3853,7 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 <sup>2</sup> Le parti possono presentare nuove conclusioni sulle questioni toccate dal cambiamento del diritto applicabile; i punti della decisione che non sono stati impugnati rimangono vincolanti, a meno che siano così strettamente connessi con le conclusioni non ancora giudicate da giustificare una decisione complessiva.
 
-### Capitolo 4:[^302] Disposizione transitoria della modifica del 19 giugno 2015
+### Capitolo 4:[^306] Disposizione transitoria della modifica del 19 giugno 2015
 
 ###### Art. 407c
 
@@ -3841,19 +3861,19 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 <sup>2</sup> Le parti possono presentare nuove conclusioni sulle questioni toccate dal cambiamento del diritto applicabile; i punti della sentenza che non sono stati impugnati rimangono vincolanti, a meno che siano così strettamente connessi con le conclusioni non ancora giudicate da giustificare una decisione complessiva.
 
-### Capitolo 5:[^303] Disposizione transitoria della modifica del 14 dicembre 2018
+### Capitolo 5:[^307] Disposizione transitoria della modifica del 14 dicembre 2018
 
 ###### Art. 407d
 
 I procedimenti pendenti al momento dell’entrata in vigore della modifica del 14 dicembre 2018 sono retti dal nuovo diritto.
 
-### Capitolo 6:[^304] Disposizione transitoria della modifica del 25 settembre 2020
+### Capitolo 6:[^308] Disposizione transitoria della modifica del 25 settembre 2020
 
 ###### Art. 407e
 
 Le procedure pendenti al momento dell’entrata in vigore della modifica del 25 settembre 2020 sono rette dal nuovo diritto.
 
-### Capitolo 7:[^305] Disposizione transitoria della modifica del 17 marzo 2023
+### Capitolo 7:[^309] Disposizione transitoria della modifica del 17 marzo 2023
 
 ###### Art. 407f
 
@@ -3867,7 +3887,7 @@ Gli articoli 8 capoverso 2 secondo periodo, 63 capoverso 1, 118 capoverso 2 seco
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2011[^306]
+Data dell’entrata in vigore: 1° gennaio 2011[^310]
 
 Allegato 1
 
@@ -3877,13 +3897,13 @@ Allegato 1
 
 ## I. Abrogazione
 
-La legge del 24 marzo 2000[^307] sul foro è abrogata.
+La legge del 24 marzo 2000[^311] sul foro è abrogata.
 
 ## II. Modifica
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^308]
+…[^312]
 
 Allegato 2
 
@@ -3893,19 +3913,19 @@ Allegato 2
 
 ## 1. Coordinamento del Codice di procedura civile con la nuova legge federale sulla responsabilità civile in materia nucleare
 
-*Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 giugno 2008*[^309]*sulla responsabilità civile in materia nucleare (nuova LRCN) o il Codice di procedura civile del 19 dicembre 2008* *(CPC), alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
+*Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 giugno 2008*[^313]*sulla responsabilità civile in materia nucleare (nuova LRCN) o il Codice di procedura civile del 19 dicembre 2008* *(CPC), alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
 
-… [^310]
+… [^314]
 
 ## 2. Coordinamento del numero 19 dell’allegato 1 CPC con la nuova LRCN
 
-*Indipendentemente dal fatto che entri prima in vigore la nuova LRCN*[^311]*o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il numero 19 dell’allegato 1 CPC diverrà privo d’oggetto e la nuova LRCN risulterà modificata conformemente al numero 20 dell’allegato 1 CPC.*
+*Indipendentemente dal fatto che entri prima in vigore la nuova LRCN*[^315]*o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il numero 19 dell’allegato 1 CPC diverrà privo d’oggetto e la nuova LRCN risulterà modificata conformemente al numero 20 dell’allegato 1 CPC.*
 
 ## 3. Coordinamento con la modifica del CC del 19 dicembre 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione)
 
-*Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008*[^312]*(Protezione degli adulti, diritto delle persone e diritto della filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
+*Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008*[^316]*(Protezione degli adulti, diritto delle persone e diritto della filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
 
-… [^313]
+… [^317]
 
 [^1]: RS 101
 [^2]: FF 2006 6593
@@ -3913,30 +3933,30 @@ Allegato 2
 [^4]: RS 241
 [^5]: Nuovo testo giusta l’all. 2 n. 1, in vigore dal 1° gen. 2022 (RU 2010 1739; FF 2006 6593; RU 2022 43; FF 2007 5397).
 [^6]: RS 732.44
-[^7]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^7]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^8]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
 [^9]: RS 220
-[^10]: Nuovo testo giusta l’all. n. II 4 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^10]: Nuovo testo giusta l’all. cifra II n. 4 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^11]: RS 951.31
 [^12]: RS 958.1
 [^13]: RS 954.1
-[^14]: Introdotta dall’all. 3 n. II 3 della L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 (RU 2015 3679; FF 2009 7425).
+[^14]: Introdotta dall’all. 3 cifra II n. 3 della L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 (RU 2015 3679; FF 2009 7425).
 [^15]: RS 232.21
 [^16]: RS 232.22
 [^17]: RS 232.23
-[^18]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^19]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^20]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^18]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^19]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^20]: Introdotta dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^21]: RS 823.11
 [^22]: RS 151.1
-[^23]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^24]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^25]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^23]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^24]: Introdotta dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^25]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^26]: RS 832.10
-[^27]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^28]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^27]: Per. introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^28]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^29]: RS 210
-[^30]: Nuovo testo giusta l’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^30]: Nuovo testo giusta l’all. 1 cifra II n. 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^31]: RS 235.1
 [^32]: RS 210
 [^33]: RS 823.11
@@ -3944,69 +3964,69 @@ Allegato 2
 [^35]: Introdotto dall’all. 2 n. 1, in vigore dal 1° gen. 2022 (RU 2010 1739; FF 2006 6593; RU 2022 43; FF 2007 5397).
 [^36]: Nuovo testo giusta l’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
 [^37]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
-[^38]: Abrogato dal n. II 1 della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103; FF 2011 6109).
+[^38]: Abrogato dalla cifra II n. 1 della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103; FF 2011 6109).
 [^39]: RS 221.301
 [^40]: RS 220
 [^41]: RS 281.1
 [^42]: RS 281.1
-[^43]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^44]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^45]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^46]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^43]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^44]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^45]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^46]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^47]: RS 281.1
 [^48]: RS 935.61
 [^49]: RS 281.1
 [^50]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
-[^51]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^52]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^53]: Abrogato dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^54]: Terzo per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^55]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^56]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^57]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^58]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^59]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^51]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^52]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^53]: Abrogato dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^54]: Terzo per. introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^55]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^56]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^57]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^58]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^59]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^60]: RS 281.1
-[^61]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^62]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^61]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^62]: Introdotta dall’all. 1 cifra II n. 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^63]: RS 235.1
-[^64]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^64]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^65]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
-[^66]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^67]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^66]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^67]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^68]: RS 151.1
 [^69]: RS 151.3
 [^70]: RS 823.11
 [^71]: RS 822.14
 [^72]: RS 832.10
-[^73]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^73]: Introdotta dall’all. 1 cifra II n. 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^74]: RS 235.1
 [^75]: RS 151.1
 [^76]: RS 151.3
 [^77]: RS 823.11
 [^78]: RS 822.14
 [^79]: RS 832.10
-[^80]: Introdotta dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
+[^80]: Introdotta dalla cifra I n. 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
 [^81]: RS 210
-[^82]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^82]: Introdotta dall’all. 1 cifra II n. 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^83]: RS 235.1
 [^84]: RS 210
-[^85]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
-[^86]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^87]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^88]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
+[^85]: Introdotto dalla cifra I n. 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
+[^86]: Per. introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^87]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^88]: Nuovo testo giusta l’all. cifra II n. 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
 [^89]: RS 943.03
-[^90]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^91]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
+[^90]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^91]: Nuovo testo giusta l’all. cifra II n. 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
 [^92]: RS 943.03
-[^93]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^94]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^95]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^96]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
+[^93]: Introdotta dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^94]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^95]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^96]: Nuovo testo giusta l’all. cifra II n. 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
 [^97]: RS 281.1
-[^98]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^99]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^100]: Nuovo testo giusta n. I 4 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
+[^98]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^99]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^100]: Nuovo testo giusta cifra I n. 4 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
 [^101]: RS 935.62
 [^102]: RS 311.0
 [^103]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
@@ -4014,209 +4034,213 @@ Allegato 2
 [^105]: Nuovo testo giusta l’all. 1 n. 5 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2023 (RU 2022 232, 750; FF 2017 2563).
 [^106]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 [^107]: RS 311.0
-[^108]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^109]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^108]: Introdotta dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^109]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^110]: RS 311.0
-[^111]: Nuovo testo giusta il n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-[^112]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione) (RU 2013 851; FF 2012 5043 5055). Abrogato dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^113]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^114]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^111]: Nuovo testo giusta la cifra I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
+[^112]: Introdotto dalla cifra I n. 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione) (RU 2013 851; FF 2012 5043 5055). Abrogato dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^113]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^114]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^115]: RS 311.0
-[^116]: Terzo per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^117]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^116]: Terzo per. introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^117]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^118]: RS 311.0
-[^119]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^119]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^120]: L’autorità giudiziaria svizzera territorialmente competente per le commissioni rogatorie può essere trovata in internet al seguente indirizzo: www.elorge.admin.ch.
-[^121]: Introdotta dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza (RU 2019 2273; FF 2017 6267). Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^121]: Introdotta dalla cifra I n. 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza (RU 2019 2273; FF 2017 6267). Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^122]: RS 210
-[^123]: Introdotta dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio) (RU 2015 4299; FF 2014 489). Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^124]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
+[^123]: Introdotta dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio) (RU 2015 4299; FF 2014 489). Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^124]: Nuovo testo giusta la cifra II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
 [^125]: RS 281.1
-[^126]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^127]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^128]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^126]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^127]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^128]: Introdotta dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^129]: RS 151.1
-[^130]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^130]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^131]: RS 151.1
-[^132]: Nuova espr. giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407). Di detta mod. é tenuto conto in tutto il presente testo.
-[^133]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^134]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^135]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^136]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^137]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^138]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^139]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^140]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^141]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^132]: Nuova espr. giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407). Di detta mod. é tenuto conto in tutto il presente testo.
+[^133]: Per. introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^134]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^135]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^136]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^137]: Introdotta dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^138]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^139]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^140]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^141]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^142]: RS 151.1
-[^143]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^144]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^143]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^144]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^145]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^146]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^147]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^148]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^149]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^150]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
-[^151]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^152]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^153]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^146]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^147]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^148]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^149]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^150]: Nuovo testo giusta la cifra II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
+[^151]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^152]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^153]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^154]: RS 173.110
-[^155]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^156]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^155]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^156]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^157]: RS 151.1
-[^158]: Nuovo testo giusta il n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
+[^158]: Nuovo testo giusta la cifra I n. 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
 [^159]: RS 210
-[^160]: Nuovo testo giusta l’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^160]: Nuovo testo giusta l’all. 1 cifra II n. 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^161]: RS 235.1
 [^162]: RS 822.14
 [^163]: RS 832.10
-[^164]: Secondo e terzo per. introdotti dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^165]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^166]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^167]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^168]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
-[^169]: Abrogata dall’all. 2 n. 3, con effetto dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
-[^170]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^171]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^172]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^173]: RS 220
-[^174]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^175]: Nuovo testo giusta l’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
-[^176]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^177]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
+[^164]: Secondo e terzo per. introdotti dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^165]: Per. introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^166]: Nuovo testo giusta la cifra II della LF del 20 giu. 2025 (Protezione del possesso di fondi contro l’altrui illecita violenza), in vigore dal 1° lug. 2026 (RU 2026 16; FF 2024 116).
+[^167]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^168]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^169]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
+[^170]: Abrogata dall’all. 2 n. 3, con effetto dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
+[^171]: Nuovo testo giusta la cifra II n. 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^172]: Nuovo testo giusta la cifra II n. 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^173]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^174]: RS 220
+[^175]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^176]: Nuovo testo giusta l’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
+[^177]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^178]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
 [^179]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
 [^180]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
-[^181]: Abrogato dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^182]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
-[^183]: Introdotto dall’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109, 110; FF 2017 325).
-[^184]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; 2024 235; FF 2020 2407).
-[^185]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^186]: RS 281.1
-[^187]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^188]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^189]: RS 291
-[^190]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^191]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^192]: RS 281.1
-[^193]: RS 210
-[^194]: RS 232.14
-[^195]: RS 281.1
-[^196]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+[^181]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
+[^182]: Abrogato dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^183]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
+[^184]: Introdotto dall’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109, 110; FF 2017 325).
+[^185]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; 2024 235; FF 2020 2407).
+[^186]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^187]: RS 281.1
+[^188]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^189]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^190]: RS 291
+[^191]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^192]: Nuovo testo giusta la cifra II della LF del 20 giu. 2025 (Protezione del possesso di fondi contro l’altrui illecita violenza), in vigore dal 1° lug. 2026 (RU 2026 16; FF 2024 116).
+[^193]: Introdotta dalla cifra II della LF del 20 giu. 2025 (Protezione del possesso di fondi contro l’altrui illecita violenza), in vigore dal 1° lug. 2026 (RU 2026 16; FF 2024 116).
+[^194]: Introdotto dalla cifra II della LF del 20 giu. 2025 (Protezione del possesso di fondi contro l’altrui illecita violenza), in vigore dal 1° lug. 2026 (RU 2026 16; FF 2024 116).
+[^195]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^196]: RS 281.1
 [^197]: RS 210
-[^198]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^199]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^200]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^201]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^198]: RS 232.14
+[^199]: RS 281.1
+[^200]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+[^201]: RS 210
 [^202]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^203]: RS 210
-[^204]: RS 831.42
+[^203]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^204]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 [^205]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 [^206]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^207]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^208]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^209]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^210]: RS 210
+[^207]: RS 210
+[^208]: RS 831.42
+[^209]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^210]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 [^211]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^212]: Nuovo testo giusta il n. II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 (RU 2010 281 1861; FF 2008 1667 1683).
-[^213]: RS 210
-[^214]: Nuovo testo giusta il n. II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 (RU 2010 281 1861; FF 2008 1667 1683).
-[^215]: Secondo per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^216]: Nuovo testo giusta il n. II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 (RU 2010 281 1861; FF 2008 1667 1683).
+[^212]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^213]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^214]: RS 210
+[^215]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^216]: Nuovo testo giusta la cifra II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 (RU 2010 281 1861; FF 2008 1667 1683).
 [^217]: RS 210
-[^218]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^219]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^220]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^221]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^222]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
-[^223]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^224]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^218]: Nuovo testo giusta la cifra II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 (RU 2010 281 1861; FF 2008 1667 1683).
+[^219]: Secondo per. introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^220]: Nuovo testo giusta la cifra II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 (RU 2010 281 1861; FF 2008 1667 1683).
+[^221]: RS 210
+[^222]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^223]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^224]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^225]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^226]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^226]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
 [^227]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^228]: Abrogata dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), con effetto dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^229]: RS 0.211.230.02
-[^230]: RS 0.211.230.01
-[^231]: RS 210
-[^232]: RS 211.222.32
-[^233]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^234]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio (RU 2015 4299; FF 2014 489). Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^235]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^236]: RS 211.231
-[^237]: Introdotto dall’all. n. 2 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^238]: RS 281.1
-[^239]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-[^240]: Introdotto dall’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-[^241]: Abrogata dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^242]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^243]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^244]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^245]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^246]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^247]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^248]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^249]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
-[^250]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^251]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^252]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^253]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^254]: Introdotto dall’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-[^255]: RS 0.275.12
-[^256]: RS 281.1
-[^257]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^258]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^259]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^260]: RS 0.101
-[^261]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
-[^262]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^263]: RS 281.1
-[^264]: RS 291
-[^265]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^266]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^267]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-[^268]: RS 311.0
-[^269]: RS 210
-[^270]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° gen. 2022 (RU 2019 2273; FF 2017 6267).
-[^271]: RS 151.1
-[^272]: RS 822.14
-[^273]: RS 823.11
-[^274]: RS 281.1
-[^275]: RS 291
-[^276]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^277]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^278]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^279]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^280]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^281]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^282]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^228]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^229]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^230]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^231]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^232]: Abrogata dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), con effetto dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^233]: RS 0.211.230.02
+[^234]: RS 0.211.230.01
+[^235]: RS 210
+[^236]: RS 211.222.32
+[^237]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^238]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio (RU 2015 4299; FF 2014 489). Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^239]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^240]: RS 211.231
+[^241]: Introdotto dall’all. n. 2 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^242]: RS 281.1
+[^243]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+[^244]: Introdotto dall’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+[^245]: Abrogata dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^246]: Per. introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^247]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^248]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^249]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^250]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^251]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^252]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^253]: Nuovo testo giusta la cifra II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
+[^254]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^255]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^256]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^257]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^258]: Introdotto dall’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+[^259]: RS 0.275.12
+[^260]: RS 281.1
+[^261]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^262]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^263]: Introdotta dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^264]: RS 0.101
+[^265]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
+[^266]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^267]: RS 281.1
+[^268]: RS 291
+[^269]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^270]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^271]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+[^272]: RS 311.0
+[^273]: RS 210
+[^274]: Introdotto dalla cifra I n. 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° gen. 2022 (RU 2019 2273; FF 2017 6267).
+[^275]: RS 151.1
+[^276]: RS 822.14
+[^277]: RS 823.11
+[^278]: RS 281.1
+[^279]: RS 291
+[^280]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^281]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^282]: Per. introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^283]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^284]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^284]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
 [^285]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^286]: Abrogato dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^286]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
 [^287]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^288]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^288]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
 [^289]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^290]: RS 173.110
-[^291]: Per. introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^292]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^293]: Introdotta dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^294]: RS 0.101
-[^295]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
-[^296]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^297]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^298]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^299]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-[^300]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-[^301]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^302]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^303]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
-[^304]: Introdotto dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^305]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
-[^306]: DCF del 31 mar. 2010.
-[^307]: [RU 2000 2355, 2004 2617 all. n. 3, 2005 5685 all. n. 14, 2006 5379 all. n. II 2]
-[^308]: Le mod. possono essere consultate alla RU 2010 1739.
-[^309]: RS 732.44. In vigore dal 1° gen. 2022; RU 2022 43, pubblicata il 27 gen. 2022.
-[^310]: Le mod. possono essere consultate alla RU 2010 1739.
-[^311]: RS 732.44. In vigore dal 1° gen. 2022; RU 2022 43, pubblicata il 27 gen. 2022.
-[^312]: RS 210
-[^313]: Le mod. possono essere consultate alla RU 2010 1739.
+[^290]: Abrogato dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^291]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^292]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^293]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^294]: RS 173.110
+[^295]: Per. introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^296]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^297]: Introdotta dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^298]: RS 0.101
+[^299]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
+[^300]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^301]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^302]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^303]: Introdotto dalla cifra I n. 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
+[^304]: Introdotto dalla cifra I n. 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
+[^305]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^306]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^307]: Introdotto dalla cifra I n. 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
+[^308]: Introdotto dall’all. 1 cifra II n. 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^309]: Introdotto dalla cifra I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^310]: DCF del 31 mar. 2010.
+[^311]: [RU 2000 2355, 2004 2617 all. n. 3, 2005 5685 all. n. 14, 2006 5379 all. cifra II n. 2]
+[^312]: Le mod. possono essere consultate alla RU 2010 1739.
+[^313]: RS 732.44. In vigore dal 1° gen. 2022; RU 2022 43, pubblicata il 27 gen. 2022.
+[^314]: Le mod. possono essere consultate alla RU 2010 1739.
+[^315]: RS 732.44. In vigore dal 1° gen. 2022; RU 2022 43, pubblicata il 27 gen. 2022.
+[^316]: RS 210
+[^317]: Le mod. possono essere consultate alla RU 2010 1739.
