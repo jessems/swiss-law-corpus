@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.3"
 title: "Gesetz über die Videoüberwachung"
 lang: "fr"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.3/versions/7937/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.3/versions/8599/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6480"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la vidéosurveillance
 
 (LVid)
 
-du 07.12.2010 (version entrée en vigueur le 01.01.2024)
+du 07.12.2010 (version entrée en vigueur le 01.07.2026)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -52,6 +52,8 @@ Décrète:
 ###### Art. 3 Principes
 
 <sup>1</sup> Des systèmes de vidéosurveillance peuvent être installés et exploités dans les lieux publics afin de prévenir les atteintes aux personnes et aux biens et de contribuer à la poursuite et à la répression des infractions.
+
+<sup>1a</sup> Des systèmes de vidéosurveillance sans enregistrement peuvent être installés et exploités dans les lieux publics afin d'atteindre les mêmes buts que ceux visés à l'alinéa 1. Ces mêmes systèmes peuvent également être installés à des fins de gestion des infrastructures publiques par les organes publics, lorsqu'il n'y a pas de risques importants ou disproportionnés pour la sphère privée des personnes concernées.
 
 <sup>2</sup> Les systèmes de vidéosurveillance sans enregistrement doivent, avant leur mise en service, être annoncés au préfet ou à la préfète ainsi qu'au ou à la préposé-e à la transparence et à la protection des données (ci-après: le ou la préposé-e).
 
@@ -150,12 +152,14 @@ Décrète:
 | 12.10.2023 | Art. 5 al. 2 | modifié | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. 6 al. 1 | modifié | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. 7 al. 1 | modifié | 01.01.2024 | 2023_087 |
+| 27.03.2026 | Art. 3 al. 1a | introduit | 01.07.2026 | 2026_031 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 07.12.2010 | 01.01.2012 | 2010_149 |
+| Art. 3 al. 1a | introduit | 27.03.2026 | 01.07.2026 | 2026_031 |
 | Art. 3 al. 2 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 4 al. 3 | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 5 al. 1, b) | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |

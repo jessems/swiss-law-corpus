@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.3"
 title: "Gesetz über die Videoüberwachung"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.3/versions/7937/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.3/versions/8599/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6480"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Videoüberwachung
 
 (VidG)
 
-vom 07.12.2010 (Fassung in Kraft getreten am 01.01.2024)
+vom 07.12.2010 (Fassung in Kraft getreten am 01.07.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -52,6 +52,8 @@ beschliesst:
 ###### Art. 3 Grundsätze
 
 <sup>1</sup> Videoüberwachungsanlagen können in der Öffentlichkeit auf öffentlichem Grund eingerichtet oder betrieben werden, um Übergriffen auf Personen und Sachen vorzubeugen und zur Verfolgung und zur Ahndung solcher Übergriffe beizutragen.
+
+<sup>1a</sup> Videoüberwachungsanlagen ohne Datenaufzeichnung können in der Öffentlichkeit auf öffentlichem Grund für dieselben Zwecke wie jene nach Absatz 1 eingerichtet oder betrieben werden. Solche Anlagen können auch für die Verwaltung der öffentlichen Infrastruktur durch öffentliche Organe eingerichtet werden, wenn keine erheblichen und unverhältnismässigen Risiken für die Privatsphäre der betroffenen Personen bestehen.
 
 <sup>2</sup> Videoüberwachungsanlagen ohne Datenaufzeichnung müssen vor der Inbetriebnahme der Oberamtsperson und der oder dem Öffentlichkeits- und Datenschutzbeauftragten (der oder dem Beauftragten) gemeldet werden.
 
@@ -150,12 +152,14 @@ beschliesst:
 | 12.10.2023 | Art. 5 Abs. 2 | geändert | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. 6 Abs. 1 | geändert | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. 7 Abs. 1 | geändert | 01.01.2024 | 2023_087 |
+| 27.03.2026 | Art. 3 Abs. 1a | eingefügt | 01.07.2026 | 2026_031 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 07.12.2010 | 01.01.2012 | 2010_149 |
+| Art. 3 Abs. 1a | eingefügt | 27.03.2026 | 01.07.2026 | 2026_031 |
 | Art. 3 Abs. 2 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 4 Abs. 3 | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 5 Abs. 1, b) | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
