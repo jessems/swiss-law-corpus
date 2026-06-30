@@ -4,8 +4,8 @@ sr: "812.214.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/593"
 title: "Ordonnance du 14 septembre 2018 de l'Institut suisse des produits thérapeutiques sur ses émoluments (OE-Swissmedic)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/593/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-593-20230101-fr-xml-4.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/593/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2018-593-20260701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>de l’Institut suisse des produits thérapeutiques <br>sur ses é
 
 (OE-Swissmedic)
 
-du 14 septembre 2018 (État le 1<sup>er</sup> janvier 2023)
+du 14 septembre 2018 (État le 1<sup>er</sup> juillet 2026)
 
 Approuvée par le Conseil fédéral le 21 septembre 2018
 
@@ -45,7 +45,7 @@ Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu
 
 <sup>1</sup> Les émoluments sont calculés selon les tarifs fixes figurant dans les annexes 1 et 2 ou selon le temps consacré.
 
-<sup>2</sup> Le taux horaire pour les émoluments facturés selon le temps consacré à un dossier se monte à 200 francs.
+<sup>2</sup> Le taux horaire pour les émoluments facturés selon le temps consacré à un dossier se monte à 270 francs.[^6]
 
 ###### Art. 5 Suppléments généraux d’émoluments
 
@@ -55,11 +55,11 @@ Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu
 
 <sup>3</sup> Si le surcroît de travail au sens de l’al. 2 est inhabituellement important, Swissmedic communique au préalable à la personne assujettie une estimation du supplément d’émolument.
 
-###### Art. 6[^6] Supplément d’émoluments applicable à la procédure rapide d’autorisation
+###### Art. 6[^7] Supplément d’émoluments applicable à la procédure rapide d’autorisation
 
-En cas de procédure rapide d’autorisation (art. 7 de l’ordonnance du 21 septembre 2018 sur les médicaments[^7]), les émoluments pour les nouvelles autorisations, les extensions d’autorisation et les nouvelles indications ou la modification d’indications augmentent de 50 %.
+En cas de procédure rapide d’autorisation (art. 7 de l’ordonnance du 21 septembre 2018 sur les médicaments[^8]), les émoluments pour les nouvelles autorisations, les extensions d’autorisation et les nouvelles indications ou la modification d’indications augmentent de 50 %.
 
-###### Art. 7[^8] Supplément d’émoluments applicable à la procédure avec annonce préalable
+###### Art. 7[^9] Supplément d’émoluments applicable à la procédure avec annonce préalable
 
 Les émoluments doublent pour les demandes de nouvelles autorisations, de nouvelles indications ou de modification d’indications présentées dans le cadre d’une procédure avec annonce préalable et traitées dans un délai raccourci de 20 %.
 
@@ -75,9 +75,9 @@ Les émoluments doublent pour les demandes de nouvelles autorisations, de nouvel
 
 ###### Art. 9 Réduction des émoluments applicables aux nouvelles autorisations
 
-Une exonération des émoluments applicables aux nouvelles autorisations est prononcée pour:[^9]
+Une exonération des émoluments applicables aux nouvelles autorisations est prononcée pour:[^10]
 
-- a. les médicaments à usage humain importants contre des maladies rares au sens de l’art. 4 de l’ordonnance de l’Institut suisse des produits thérapeutiques du 22 juin 2006 sur l’autorisation simplifiée de médicaments et l’autorisation de médicaments fondée sur une déclaration (OASMéd)[^10];
+- a. les médicaments à usage humain importants contre des maladies rares au sens de l’art. 4 de l’ordonnance de l’Institut suisse des produits thérapeutiques du 22 juin 2006 sur l’autorisation simplifiée de médicaments et l’autorisation de médicaments fondée sur une déclaration (OASMéd)[^11];
 - b. les médicaments vétérinaires importants contre des maladies rares au sens de l’art. 8 OASMéd;
 - c. les médicaments dont l’indication est exclusivement pédiatrique.
 
@@ -89,7 +89,7 @@ Une exonération des émoluments applicables aux nouvelles autorisations est pro
 
 <sup>3</sup> Les émoluments pour les demandes traitées en application de l’art. 14, al. 1, let. a<sup>quater</sup>, LPTh sont réduits de 90 %.
 
-###### Art. 11[^11] Réduction des émoluments applicables aux demandes groupées
+###### Art. 11[^12] Réduction des émoluments applicables aux demandes groupées
 
 Si une même modification est demandée simultanément et avec une documentation identique pour plusieurs médicaments (demande groupée), les émoluments pour la deuxième demande et toute demande suivante sont réduits de 80 %.
 
@@ -97,25 +97,38 @@ Si une même modification est demandée simultanément et avec une documentation
 
 Swissmedic peut renoncer à la perception de tout ou partie des émoluments lorsque cela sert un intérêt public prépondérant.
 
-###### Art. 13[^12] Plafonnement des émoluments dans les extensions d’autorisation et les modifications
+###### Art. 13[^13] Plafonnement des émoluments dans les extensions d’autorisation et les modifications
 
 Si une ou plusieurs extensions d’autorisation ou modifications sont demandées simultanément pour un même médicament autorisé (demande multiple), les émoluments perçus se montent au maximum au montant des émoluments applicables pour une nouvelle autorisation de ce médicament. N’entrent pas dans ce montant les suppléments facturés au sens de l’art. 5.
+
+###### Art. 13a[^14] Plafonnement des émoluments pour l’enregistrement des dispositifs, systèmes et nécessaires
+
+Pour les dispositifs d’un fabricant ou les systèmes et les nécessaires d’une personne qui les assemble enregistrés auprès de Swissmedic au cours d’une même année civile, les émoluments perçus se montent au total à un maximum de 10 000 francs.
 
 ###### Art. 14 Débours
 
 <sup>1</sup>
 
-Outre les débours selon l’art. 6 OGEmol[^13], les frais suivants sont réputés débours:
+Outre les débours selon l’art. 6 OGEmol[^15], les frais suivants sont réputés débours:
 
 - a. les frais occasionnés à Swissmedic dans le cadre d’actes administratifs, en particulier du recueil de preuves;
 - b. les frais liés à des études scientifiques;
 - c. les frais d’analyses en laboratoire;
 - d. les frais d’examens particuliers.
-- [tab] <sup>2</sup> À l’expiration du délai de paiement, des intérêts moratoires annuels de 5 % s’appliquent.
+
+<sup>2</sup> À l’expiration du délai de paiement, des intérêts moratoires annuels de 5 % s’appliquent.
 
 ###### Art. 15 Abrogation d’un autre acte
 
-L’ordonnance du 2 décembre 2011 sur les émoluments des produits thérapeutiques[^14] est abrogée.
+L’ordonnance du 2 décembre 2011 sur les émoluments des produits thérapeutiques[^16] est abrogée.
+
+###### Art. 15a[^17] Dispositions transitoires relatives à la modification du 17 avril 2026
+
+<sup>1</sup> Swissmedic facture en janvier 2027 les émoluments concernant les dispositifs, les systèmes et les nécessaires enregistrés jusqu’au 31 décembre 2026.
+
+<sup>2</sup> Pour les dispositifs d’un fabricant ou les systèmes et les nécessaires d’une personne qui les assemble enregistrés jusqu’au 31 décembre 2026, les émoluments perçus se montent au total à un maximum de 10 000 francs.
+
+<sup>3</sup> Aucun émolument ne sera perçu pour les dispositifs, les systèmes et les nécessaires qui ne seront plus mis sur le marché après le 31 décembre 2026 et dont l’enregistrement auprès de Swissmedic aura été modifié en conséquence.
 
 ###### Art. 16 Entrée en vigueur
 
@@ -152,7 +165,7 @@ Annexe 1
 | 2.14 Importation parallèle (art. 14, al. 2, LPTh) | 4 000.– |  |
 | 3 Émoluments pour nouvelle autorisation par déclaration |  |  |
 | 3.1 Médicaments au sens de l’art. 15, al. 1, let. b, LPTh | 500.– | s. o. |
-| 3.2 Dossier maître ou de base ou documentation-type relative à la qualité pour médicaments complémentaires (art. 37 de l’ordonnance du 7 septembre 2018 sur les médicaments complémentaires et les phytomédicaments[^15] | 1 000.– | 1 000.– |
+| 3.2 Dossier maître ou de base ou documentation-type relative à la qualité pour médicaments complémentaires (art. 37 de l’ordonnance du 7 septembre 2018 sur les médicaments complémentaires et les phytomédicaments[^18] | 1 000.– | 1 000.– |
 | 3.3 Médicaments complémentaires sans indication dont l’autorisation est fondée sur un dossier maître ou de base autorisé ou sur une documentation-type relative à la qualité (art. 15, al. 1, let. a, LPTh); par série de 20 déclarations ou fraction de série | 200.– | 200.– |
 | 3.4 Médicaments à usage vétérinaire (art. 39 et 40 OASMéd) | s. o. | 500.– |
 | 3.5 Co-marketing (art. 34 OASMéd) | 2 000.– | 500.– |
@@ -256,6 +269,8 @@ Annexe 2
 |---|---|
 | 1 Mise sur le marché |  |
 | 1.1 Déclaration pour la mise sur le marché d’un dispositif médical (notification) | 300.– |
+| 1.2 Premier enregistrement au cours d’une année civile auprès de Swissmedic:– d’un dispositif d’un fabricant;– d’un système d’une personne qui l’assemble;– d’un nécessaire d’une personne qui l’assemble. | 200.– |
+| 1.3 Tout autre enregistrement au cours de la même année civile auprès de Swissmedic:– d’un dispositif d’un fabricant;– d’un système d’une personne qui l’assemble;– d’un nécessaire d’une personne qui l’assemble. | 20.– |
 | 2 Autorisation d’essais cliniques |  |
 | 2.1 Nouvel essai clinique | 5 000.– |
 | 2.2 Vérification simplifiée d’un essai clinique | 1 500.– |
@@ -271,13 +286,16 @@ Annexe 2
 [^3]: RS 818.101
 [^4]: RS 812.121
 [^5]: RS 172.041.1
-[^6]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 16 sept. 2022, approuvée par le CF le 19 oct. 2022 et en vigueur depuis le 1er janv. 2023 (RO 2022 601).
-[^7]: RS 812.212.21
-[^8]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 16 sept. 2022, approuvée par le CF le 19 oct. 2022 et en vigueur depuis le 1er janv. 2023 (RO 2022 601).
+[^6]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 17 avr. 2026, approuvée par le CF le 27 mai 2026 et en vigueur depuis le 1er juil. 2026 (RO 2026 257).
+[^7]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 16 sept. 2022, approuvée par le CF le 19 oct. 2022 et en vigueur depuis le 1er janv. 2023 (RO 2022 601).
+[^8]: RS 812.212.21
 [^9]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 16 sept. 2022, approuvée par le CF le 19 oct. 2022 et en vigueur depuis le 1er janv. 2023 (RO 2022 601).
-[^10]: RS 812.212.23
-[^11]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 16 sept. 2022, approuvée par le CF le 19 oct. 2022 et en vigueur depuis le 1er janv. 2023 (RO 2022 601).
+[^10]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 16 sept. 2022, approuvée par le CF le 19 oct. 2022 et en vigueur depuis le 1er janv. 2023 (RO 2022 601).
+[^11]: RS 812.212.23
 [^12]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 16 sept. 2022, approuvée par le CF le 19 oct. 2022 et en vigueur depuis le 1er janv. 2023 (RO 2022 601).
-[^13]: RS 172.041.1
-[^14]: [RO 2012 705]
-[^15]: RS 812.212.24
+[^13]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 16 sept. 2022, approuvée par le CF le 19 oct. 2022 et en vigueur depuis le 1er janv. 2023 (RO 2022 601).
+[^14]: Introduit par le ch. I de l’O du Conseil de l’institut du 17 avr. 2026, approuvée par le CF le 27 mai 2026 et en vigueur depuis le 1er juil. 2026 (RO 2026 257).
+[^15]: RS 172.041.1
+[^16]: [RO 2012 705]
+[^17]: Introduit par le ch. I de l’O du Conseil de l’institut du 17 avr. 2026, approuvée par le CF le 27 mai 2026 et en vigueur depuis le 1er juil. 2026 (RO 2026 257).
+[^18]: RS 812.212.24
