@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/124"
 title: "Verordnung vom 2. Februar 2000 über das Plangenehmigungsverfahren für Eisenbahnanlagen (VPVE)"
 short: "VPVE"
 lang: "de"
-version: "2014-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20141101/de/xml/fedlex-data-admin-ch-eli-cc-2000-124-20141101-de-xml-5.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2000-124-20260701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Plangenehmigungsverfahren für Eisenbahnanlagen
 
 (VPVE)
 
-vom 2. Februar 2000 (Stand am 1. November 2014)
+vom 2. Februar 2000 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -82,6 +82,8 @@ Für Vorhaben auf interoperablen Strecken (Art. 15*a* Abs. 1 Bst. a EBV) sind zu
 - b. bei Beteiligung einer benannten Stelle (Art. 15*r* EBV): die EG-Prüferklärung, alle EG-Prüfbescheinigungen und technischen Dossiers der beauftragten unabhängigen Prüfstellen über die Planung bis zur Gesuchseinreichung;
 - c. Gesuche um Bewilligungen für Abweichungen von den TSI (Art. 15*e* EBV).
 
+<sup>3bis</sup> Bei Vorhaben ausserhalb der Bauzonen muss das Plangenehmigungsgesuch insbesondere Pläne enthalten, aus denen die Abgrenzung allfälliger neuer oder beseitigter Gebäude gemäss Artikel 25*a* Absatz 1 der Raumplanungsverordnung vom 28. Juni 2000[^10] und allfälliger neuer oder beseitigter Versiegelungen gemäss Artikel 25*a* Absatz 2 der Raumplanungsverordnung ersichtlich ist.[^11]
+
 <sup>4</sup> Für Vorhaben auf interoperablen Strecken ohne Beteiligung einer benannten Stelle sind neben den Unterlagen nach Absatz 3 alle Bescheinigungen und Berichte der beauftragten unabhängigen Prüfstellen betreffend die Planung bis zur Gesuchseinreichung vorzulegen.
 
 <sup>5</sup> Die Genehmigungsbehörde (Art. 18 Abs. 2 EBG) kann bei Bedarf zusätzliche Unterlagen verlangen.
@@ -116,11 +118,11 @@ Die Genehmigungsbehörde kann mit der Plangenehmigung den sofortigen Baubeginn f
 
 - a. keine unerledigten Einsprachen vorliegen;
 - b. keine Einwände betroffener Kantone und Fachstellen des Bundes vorliegen; und
-- c. mit dem Baubeginn keine irreversiblen Veränderungen verbunden sind.[^10]
+- c. mit dem Baubeginn keine irreversiblen Veränderungen verbunden sind.[^12]
 
-###### Art. 6a[^11] Gebühren
+###### Art. 6a[^13] Gebühren
 
-Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November 1998[^12].
+Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November 1998[^14].
 
 ###### Art. 7 Kosten von Publikationen
 
@@ -140,11 +142,11 @@ In der Regel gelten folgende Behandlungsfristen:
 
 ###### Art. 9 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. Dezember 1932[^13] über die Planvorlagen für Eisenbahnbauten wird aufgehoben.
+Die Verordnung vom 23. Dezember 1932[^15] über die Planvorlagen für Eisenbahnbauten wird aufgehoben.
 
 ###### Art. 10 Änderung bisherigen Rechts
 
-…[^14]
+…[^16]
 
 ###### Art. 11 Übergangsbestimmung
 
@@ -158,7 +160,7 @@ Anhang
 
 (Art. 1*a* Abs. 1)
 
-# Bauten und Anlagen nach Artikel 1a<sup>[^15]</sup>
+# Bauten und Anlagen nach Artikel 1a<sup>[^17]</sup>
 
 - a. *Instandsetzung von Bauwerken,* ohne Veränderung des äusseren Erscheinungsbildes und des Tragwerks;
 - b. *Erneuerung von Bauteilen mit Ausnahme des Tragwerks,* ohne Veränderung des äusseren Erscheinungsbildes, sofern keine nachteilige Wirkung auf das Tragwerk entsteht;
@@ -175,7 +177,7 @@ Anhang
 - m. *Erneuerung von Schaltposten,* mit typenzugelassenen oder bereits genehmigten Komponenten, ohne Unterschreitung der Sicherheitsabstände;
 - n. *Erneuerung von Weichenheizanlagen oder Transformatoren auf Fahrleitungsmasten,* mit typenzugelassenen oder bereits genehmigten Komponenten, ohne Veränderung des Erdungskonzeptes und der Energieversorgung;
 - o. *Fernsteuerungsanlagen für Bahnstromversorgung und Fahrleitung,*sofern Eigenschaften ohne oder mit geringer Sicherheitsrelevanz betroffen sind;
-- p. *Elektrische Installationen, die der Niederspannungs-Installationsverordnung vom 7. November 2001*[^16]*unterstehen,* ohne Veränderung des Erdungskonzeptes;
+- p. *Elektrische Installationen, die der Niederspannungs-Installationsverordnung vom 7. November 2001*[^18]*unterstehen,* ohne Veränderung des Erdungskonzeptes;
 - q. *Ausrüstungen von Haltestellen,* wie Billettautomaten und Anzeigetafeln, ohne bauliche Umschliessung von Warteräumen;
 - r. *Unterhalt an Tragwerken,* ohne Veränderung des äusseren Erscheinungsbildes, ohne wesentliche Veränderung der Abmessungen und Bauart, ohne Veränderung der Nutzungsanforderungen;
 - s. *Stützbauwerke,* Länge ≤ 500 m, Höhenunterschied ≤ 1,50 m, nicht im Einflussbereich von Bahn- oder Strassenlasten, keine Rückverankerung, keine Sickerströmung im Hang, kein Ersatz bestehender Trocken- oder Natursteinmauern;
@@ -195,10 +197,12 @@ Anhang
 [^7]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1691).
 [^8]: SR 742.141.1
 [^9]: SR 742.141.11
-[^10]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1691).
-[^11]: Eingefügt durch Ziff. II der V vom 16. März 2001, in Kraft seit 1. April 2001 (AS 2001 1081).
-[^12]: SR 742.102
-[^13]: [BS 7 31; AS 1984 1436, 1991 1476 Art. 34 Ziff. 2, 1999 689 Art. 11 Abs. 2 704 Ziff. II 24]
-[^14]: Die Änderungen können unter AS 2000 741 konsultiert werden.
-[^15]: Begriffe gemäss SN 588 469 «Erhaltung von Bauwerken», Ausgabe 1997; www.sia.ch.
-[^16]: SR 734.27
+[^10]: SR 700.1
+[^11]: Eingefügt durch Anhang Ziff. 9 der V vom 15. Okt. 2025, in Kraft seit 1. Juli 2026 (AS 2025 659).
+[^12]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1691).
+[^13]: Eingefügt durch Ziff. II der V vom 16. März 2001, in Kraft seit 1. April 2001 (AS 2001 1081).
+[^14]: SR 742.102
+[^15]: [BS 7 31; AS 1984 1436; 1991 1476 Art. 34 Ziff. 2; 1999 689 Art. 11 Abs. 2, 704 Ziff. II 24]
+[^16]: Die Änderungen können unter AS 2000 741 konsultiert werden.
+[^17]: Begriffe gemäss SN 588 469 «Erhaltung von Bauwerken», Ausgabe 1997; www.sia.ch .
+[^18]: SR 734.27
