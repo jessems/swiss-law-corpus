@@ -3,145 +3,101 @@ jurisdiction: "FR"
 number: "815.13"
 title: "Verordnung über die Unterstützung von Massnahmen der Gemeinden im Energiebereich"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233398/de"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/815.13/versions/8544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34471"
-format: "pdf"
+format: "lexwork"
 ---
 
 815.13
-Verordnung über die Unterstützung von Massnahmen der
-Gemeinden im Energiebereich
-vom 18.12.2023 (Fassung in Kraft getreten am 01.01.2024)
+
+Verordnung über die Unterstützung von Massnahmen der Gemeinden im Energiebereich
+
+vom 18.12.2023 (Fassung in Kraft getreten am 01.07.2026)
 
 Der Staatsrat des Kantons Freiburg
+
 gestützt auf Artikel 19 des Klimagesetzes vom 30. Juni 2023 (KlimG);
+
 gestützt auf das Energiegesetz vom 9. Juni 2000 (EnGe);
+
 gestützt auf das Dekret vom 10. September 2021 über einen Verpflichtungskredit für die Umsetzung des Klimaplans des Kantons Freiburg;
-auf Antrag der Direktion für Raumentwicklung, Infrastruktur, Mobilität und
-Umwelt, und der Volkswirtschafts- und Berufsbildungsdirektion,
+
+auf Antrag der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt, und der Volkswirtschafts- und Berufsbildungsdirektion,
 
 beschliesst:
-Art. 1
-Zweck
-1
-Diese Verordnung bezweckt die Unterstützung der Massnahmen der
-Gemeinden, die mit dem kommunalen Energieplan und den Klimazielen des
-Kantons in Zusammenhang stehen.
-2
-Gemeinden können im Rahmen dieser Verordnung und gestützt auf ihren
-Energieplan einen Beitrag für Projekte erhalten, die von besonderem Interesse sind, um den Energieverbrauch zu senken, die Treibhausgasemissionen zu
-reduzieren oder Massnahmen des kommunalen Energieplans umzusetzen.
-Art. 2
-Beitragsberechtigte Objekte
-1
-Beitragsberechtigt sind:
-a) Studien oder fachliche Beratungen;
-b) die Verwirklichung von Bauwerken oder Arbeiten;
-c) Sensibilisierungsmassnahmen oder die Organisation von Veranstaltungen.
-2
-Nicht beitragsberechtigt sind:
-a) die Massnahmen gemäss den gesetzlichen Pflichten der Gemeinde (insbesondere die Pflichten nach EnR, Abschnitt 3);
 
-1
+###### Art. 1 Zweck
 
-Unterstützung von Massnahmen der Gemeinden im Energiebereich – V
+<sup>1</sup> Diese Verordnung bezweckt die Unterstützung der Massnahmen der Gemeinden, die mit dem kommunalen Energieplan und den Klimazielen des Kantons in Zusammenhang stehen.
 
-b)
-c)
-d)
+<sup>2</sup> Gemeinden können im Rahmen dieser Verordnung und gestützt auf ihren Energieplan einen Beitrag für Projekte erhalten, die von besonderem Interesse sind, um den Energieverbrauch zu senken, die Treibhausgasemissionen zu reduzieren oder Massnahmen des kommunalen Energieplans umzusetzen.
 
-815.13
+###### Art. 2 Beitragsberechtigte Objekte
 
-die Projekte, die mit kantonalen Beiträgen des Gebäudeprogramms unterstützt werden;
-das Aufstellen von Ladestationen;
-das Anbringen von Photovoltaikmodulen.
+<sup>1</sup> Beitragsberechtigt sind:
 
-Art. 3
-Bedingung
-1
-Einzig Projekte, die im Kanton Freiburg umgesetzt werden, können Beiträge erhalten.
-Art. 4
-Betrag
-1
-Die Höhe des Beitrags kann bis zu 50 % der Gesamtkosten des Projekts betragen.
-2
-Der maximale Betrag pro Gemeinde und Jahr beläuft sich auf 10'000 Franken.
-Art. 5
-Zuständigkeiten
-1
-Das Amt für Energie (AfE) legt das Verfahren für Beitragsgesuche fest.
-2
-Es ist zuständig für die Entgegennahme und Bearbeitung der Beitragsgesuche sowie die Beitragszusicherungen im Rahmen dieser Verordnung.
-Art. 6
-Verfahren für die Gewährung der Beiträge
-1
-Das Gesuchsdossier muss den Vorgaben des AfE entsprechen.
-2
-Die Beitragszusicherung gilt ein Jahr lang ab Eröffnung der Verfügung.
-Nach Ablauf dieser Frist verfällt die Beitragszusicherung.
-3
-Diese Frist kann ausnahmsweise verlängert werden, wenn die gesuchstellende Person nachweist, dass die Arbeiten kurz vor dem Abschluss stehen, oder
-einen anderen triftigen Grund für die verspätete Fertigstellung der Arbeiten
-anführt und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
-4
-Die Beiträge werden erst ausgezahlt, nachdem das AfE die erforderlichen
-Unterlagen erhalten und geprüft hat.
-5
-Die Gesuche können bis spätestens am 31. Dezember 2025 eingereicht werden oder bis die dafür bereitgestellten Mittel aufgebraucht sind.
-Art. 7
-Finanzierung
-1
-Für die Unterstützung nach dieser Verordnung wird ein Betrag von höchstens 250'000 Franken bereitgestellt.
+- a) Studien oder fachliche Beratungen;
+- b) die Verwirklichung von Bauwerken oder Arbeiten;
+- c) Sensibilisierungsmassnahmen oder die Organisation von Veranstaltungen.
 
-2
+<sup>2</sup> Nicht beitragsberechtigt sind:
 
-Unterstützung von Massnahmen der Gemeinden im Energiebereich – V
+- a) die Massnahmen gemäss den gesetzlichen Pflichten der Gemeinde (insbesondere die Pflichten nach EnR, Abschnitt 3);
+- b) die Projekte, die mit kantonalen Beiträgen des Gebäudeprogramms unterstützt werden;
+- c) das Aufstellen von Ladestationen;
+- d) das Anbringen von Photovoltaikmodulen.
 
-815.13
+###### Art. 3 Bedingung
 
-Dies entspricht dem Betrag, der für die Massnahme E.2.1 des kantonalen
-Klimaplans «Unterstützung der Gemeinden bei der Energieplanung» vorgesehen ist.
-2
+<sup>1</sup> Einzig Projekte, die im Kanton Freiburg umgesetzt werden, können Beiträge erhalten.
 
-Art. 8
-Gültigkeit
-1
-Die Massnahme gilt bis spätestens am 31. Dezember 2026 oder bis die dafür
-bereitgestellten Mittel aufgebraucht sind.
+###### Art. 4 Betrag
 
-3
+<sup>1</sup> Die Höhe des Beitrags kann bis zu 50 % der Gesamtkosten des Projekts betragen.
 
-Unterstützung von Massnahmen der Gemeinden im Energiebereich – V
+<sup>2</sup> Der maximale Betrag pro Gemeinde und Jahr beläuft sich auf 10'000 Franken.
 
-815.13
+###### Art. 5 Zuständigkeiten
 
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-18.12.2023
+<sup>1</sup> Das Amt für Energie (AfE) legt das Verfahren für Beitragsgesuche fest.
 
-Berührtes Element
-Erlass
+<sup>2</sup> Es ist zuständig für die Entgegennahme und Bearbeitung der Beitragsgesuche sowie die Beitragszusicherungen im Rahmen dieser Verordnung.
 
-Änderungstyp
-Grunderlass
+###### Art. 6 Verfahren für die Gewährung der Beiträge
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2024
+<sup>1</sup> Das Gesuchsdossier muss den Vorgaben des AfE entsprechen.
+
+<sup>2</sup> Die Beitragszusicherung gilt ein Jahr lang ab Eröffnung der Verfügung. Nach Ablauf dieser Frist verfällt die Beitragszusicherung.
+
+<sup>3</sup> Diese Frist kann ausnahmsweise verlängert werden, wenn die gesuchstellende Person nachweist, dass die Arbeiten kurz vor dem Abschluss stehen, oder einen anderen triftigen Grund für die verspätete Fertigstellung der Arbeiten anführt und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+
+<sup>4</sup> Die Beiträge werden erst ausgezahlt, nachdem das AfE die erforderlichen Unterlagen erhalten und geprüft hat.
+
+<sup>5</sup> Die Gesuche können bis am 1. Dezember 2026 eingereicht werden oder bis die dafür bereitgestellten Mittel aufgebraucht sind.
+
+###### Art. 7 Finanzierung
+
+<sup>1</sup> Für die Unterstützung nach dieser Verordnung wird ein Betrag von höchstens 250'000 Franken bereitgestellt.
+
+<sup>2</sup> Dies entspricht dem Betrag, der für die Massnahme E.2.1 des kantonalen Klimaplans «Unterstützung der Gemeinden bei der Energieplanung» vorgesehen ist.
+
+###### Art. 8 Gültigkeit
+
+<sup>1</sup> Die Massnahme gilt bis spätestens am 31. Dezember 2026 oder bis die dafür bereitgestellten Mittel aufgebraucht sind.
+
 2023_125
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
+# Änderungstabelle – Nach Beschlussdatum
 
-Änderungstyp
-Grunderlass
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 18.12.2023 | Erlass | Grunderlass | 01.01.2024 | 2023_125 |
+| 31.03.2026 | Art. 6 Abs. 5 | geändert | 01.07.2026 | 2026_033 |
 
-Beschluss
-18.12.2023
+# Änderungstabelle – Nach Artikel
 
-4
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2024
-2023_125
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 18.12.2023 | 01.01.2024 | 2023_125 |
+| Art. 6 Abs. 5 | geändert | 31.03.2026 | 01.07.2026 | 2026_033 |

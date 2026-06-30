@@ -3,162 +3,101 @@ jurisdiction: "FR"
 number: "815.13"
 title: "Verordnung über die Unterstützung von Massnahmen der Gemeinden im Energiebereich"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233398/fr"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/815.13/versions/8544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34471"
-format: "pdf"
+format: "lexwork"
 ---
 
 815.13
-Ordonnance pour une subvention en faveur des actions
-énergétiques des communes
-du 18.12.2023 (version entrée en vigueur le 01.01.2024)
+
+Ordonnance pour une subvention en faveur des actions énergétiques des communes
+
+du 18.12.2023 (version entrée en vigueur le 01.07.2026)
 
 Le Conseil d'Etat du canton de Fribourg
+
 Vu l'article 19 de la loi du 30 juin 2023 sur le climat (LClim);
+
 Vu la loi du 9 juin 2000 sur l'énergie (LEn);
-Vu le décret du 10 septembre 2021 relatif à l'octroi d'un crédit d'engagement
-pour la mise en œuvre du Plan Climat cantonal du canton de Fribourg;
+
+Vu le décret du 10 septembre 2021 relatif à l'octroi d'un crédit d'engagement pour la mise en œuvre du Plan Climat cantonal du canton de Fribourg;
+
 Sur la proposition de la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement et de la Direction de l'économie, de l'emploi et de la formation professionnelle,
 
 Arrête:
-Art. 1
-But
-1
-La présente ordonnance vise à soutenir des actions communales en lien avec
-leur plan communal des énergies et les objectifs climatiques du canton.
-2
-Dans le cadre de la présente ordonnance, en lien avec leur plan communal
-des énergies, les communes peuvent bénéficier d'une subvention pour des
-projets présentant un intérêt particulier en vue de diminuer la consommation
-énergétique, réduire les émissions de gaz à effet de serre, ou mettre en œuvre
-des mesures du plan communal des énergies.
-Art. 2
-Objets subventionnables
-1
-Sont subventionnées:
-a) des études ou des prestations de conseil spécialisé;
-b) la réalisation d'ouvrages ou de travaux;
-c) des actions de sensibilisation ou l'organisation d'évènements.
-2
-Ne sont pas subventionnables:
-a) les mesures découlant des obligations légales communales (notamment
-les dispositions imposées par la section 3 du règlement sur l'énergie);
 
-1
+###### Art. 1 But
 
-Actions énergétiques des communes, subvention – O
+<sup>1</sup> La présente ordonnance vise à soutenir des actions communales en lien avec leur plan communal des énergies et les objectifs climatiques du canton.
 
-b)
-c)
-d)
+<sup>2</sup> Dans le cadre de la présente ordonnance, en lien avec leur plan communal des énergies, les communes peuvent bénéficier d'une subvention pour des projets présentant un intérêt particulier en vue de diminuer la consommation énergétique, réduire les émissions de gaz à effet de serre, ou mettre en œuvre des mesures du plan communal des énergies.
 
-815.13
+###### Art. 2 Objets subventionnables
 
-les projets pouvant bénéficier d'autres subventions cantonales du Programme Bâtiments;
-la pose de borne de recharge;
-la pose de panneaux solaires photovoltaïques.
+<sup>1</sup> Sont subventionnées:
 
-Art. 3
-Condition
-1
-Les subventions sont octroyées pour des projets mis en œuvre dans le canton de Fribourg.
-Art. 4
-Montant
-1
-Le montant de la subvention peut atteindre jusqu'à 50 % du coût total du
-projet.
-2
-Le montant maximal attribuable par commune et par année s'élève à 10'000
-francs.
-Art. 5
-Compétences
-1
-Le Service de l'énergie (ci-après: le SdE) établit la procédure concernant les
-demandes de subvention.
-2
-Le SdE est compétent pour recevoir et traiter les demandes de subvention
-ainsi que pour émettre les promesses d'octroi concernant les subventions dans
-le cadre de la présente ordonnance.
-Art. 6
-Procédure d'octroi
-1
-Le dossier de demande est établi conformément aux exigences fixées par le
-SdE.
-2
-La promesse d'octroi est valable pendant une année à compter de la notification de la décision. Passé ce délai, la promesse d'octroi devient caduque.
-3
-Ce délai peut exceptionnellement être prolongé si la demandeuse ou le demandeur apporte la preuve que les travaux sont sur le point d'être achevés ou
-qu'elle invoque un autre motif valable justifiant de la tardiveté desdits travaux
-et qu'aucun intérêt public ou privé prépondérant ne s'y oppose.
-4
-Les subventions ne sont versées qu'après la réception et le contrôle par le
-SdE des documents nécessaires.
-5
-Les demandes peuvent être déposées au plus tard jusqu'au 31 décembre 2025, ou à épuisement des disponibilités financières qui lui sont dédiées.
-Art. 7
-Financement
-1
-Un montant maximal de 250'000 francs est alloué à cette fin.
-2
+- a) des études ou des prestations de conseil spécialisé;
+- b) la réalisation d'ouvrages ou de travaux;
+- c) des actions de sensibilisation ou l'organisation d'évènements.
 
-Actions énergétiques des communes, subvention – O
+<sup>2</sup> Ne sont pas subventionnables:
 
-815.13
+- a) les mesures découlant des obligations légales communales (notamment les dispositions imposées par la section 3 du règlement sur l'énergie);
+- b) les projets pouvant bénéficier d'autres subventions cantonales du Programme Bâtiments;
+- c) la pose de borne de recharge;
+- d) la pose de panneaux solaires photovoltaïques.
 
-Ce montant correspond à celui prévu pour la mesure E.2.1 du Plan Climat
-cantonal: soutien aux communes dans leur planification énergétique.
-2
+###### Art. 3 Condition
 
-Art. 8
-Validité
-1
-La mesure est applicable, jusqu'à épuisement des disponibilités financières
-qui lui sont dédiées et au plus tard jusqu'au 31 décembre 2026.
+<sup>1</sup> Les subventions sont octroyées pour des projets mis en œuvre dans le canton de Fribourg.
 
-3
+###### Art. 4 Montant
 
-815.13
+<sup>1</sup> Le montant de la subvention peut atteindre jusqu'à 50 % du coût total du projet.
 
-Actions énergétiques des communes, subvention – O
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>2</sup> Le montant maximal attribuable par commune et par année s'élève à 10'000 francs.
 
-Elément touché
+###### Art. 5 Compétences
 
-18.12.2023
+<sup>1</sup> Le Service de l'énergie (ci-après: le SdE) établit la procédure concernant les demandes de subvention.
 
-Acte
+<sup>2</sup> Le SdE est compétent pour recevoir et traiter les demandes de subvention ainsi que pour émettre les promesses d'octroi concernant les subventions dans le cadre de la présente ordonnance.
 
-Type de
-modification
-acte de base
+###### Art. 6 Procédure d'octroi
 
-Entrée en
-vigueur
-01.01.2024
+<sup>1</sup> Le dossier de demande est établi conformément aux exigences fixées par le SdE.
 
-Source (ROF depuis 2002)
+<sup>2</sup> La promesse d'octroi est valable pendant une année à compter de la notification de la décision. Passé ce délai, la promesse d'octroi devient caduque.
 
-Entrée en
-vigueur
-01.01.2024
+<sup>3</sup> Ce délai peut exceptionnellement être prolongé si la demandeuse ou le demandeur apporte la preuve que les travaux sont sur le point d'être achevés ou qu'elle invoque un autre motif valable justifiant de la tardiveté desdits travaux et qu'aucun intérêt public ou privé prépondérant ne s'y oppose.
 
-Source (ROF depuis 2002)
+<sup>4</sup> Les subventions ne sont versées qu'après la réception et le contrôle par le SdE des documents nécessaires.
+
+<sup>5</sup> Les demandes peuvent être déposées au plus tard jusqu'au 1<sup>er</sup> décembre 2026, ou à épuisement des disponibilités financières qui lui sont dédiées.
+
+###### Art. 7 Financement
+
+<sup>1</sup> Un montant maximal de 250'000 francs est alloué à cette fin.
+
+<sup>2</sup> Ce montant correspond à celui prévu pour la mesure E.2.1 du Plan Climat cantonal: soutien aux communes dans leur planification énergétique.
+
+###### Art. 8 Validité
+
+<sup>1</sup> La mesure est applicable, jusqu'à épuisement des disponibilités financières qui lui sont dédiées et au plus tard jusqu'au 31 décembre 2026.
 
 2023_125
 
-Tableau des modifications – Par article
-Elément touché
-Acte
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 18.12.2023 | Acte | acte de base | 01.01.2024 | 2023_125 |
+| 31.03.2026 | Art. 6 al. 5 | modifié | 01.07.2026 | 2026_033 |
 
-Adoption
-18.12.2023
+# Tableau des modifications – Par article
 
-4
-
-2023_125
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 18.12.2023 | 01.01.2024 | 2023_125 |
+| Art. 6 al. 5 | modifié | 31.03.2026 | 01.07.2026 | 2026_033 |
