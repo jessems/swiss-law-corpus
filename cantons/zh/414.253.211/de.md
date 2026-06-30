@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.211"
 title: "Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-04-01"
-source: "https://zh.odat.ch/cc/414.253.211-120.html"
+version: "2026-07-01"
+source: "https://zh.odat.ch/cc/414.253.211-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23593"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -58,13 +58,13 @@ Einzelheiten zu den Studiengängen, insbesondere zur Eignungsabklärung, zur Bel
 
 <sup>2</sup> Der Anhang regelt die Einzelheiten zum Zusatzmodul A.
 
-###### § 7 Eignungsabklärung
+###### § 7[^4] Persönliche Eignung / Selektionsverfahren
 
-<sup>1</sup> Alle Bewerberinnen und Bewerber müssen eine Eignungsabklärung durchlaufen.
+<sup>1</sup> Bei Bewerberinnen und Bewerbern wird vor dem Eintritt in das erste Semester die persönliche Eignung für das Berufsfeld abgeklärt, sofern sie nicht unter Art. 12 a Abs. 2 der Verordnung des Hochschulrates über die Zulassung zu den Fachhochschulen und den Fachhochschulinstituten (Zulassungsverordnung FH)[^5] fallen.
 
-<sup>2</sup> Die Zulassung zum Studium setzt eine erfolgreiche Eignungsabklärung voraus.
+<sup>2</sup> Bei Studiengängen mit einer Zulassungsbeschränkung setzt bei einer Anmeldezahl, welche die verfügbaren Studienplätze überschreitet, die Zulassung zum Studium ein erfolgreiches Selektionsverfahren für die Studienplatzverteilung voraus.
 
-<sup>3</sup> Die Eignungsabklärung kann aus verschiedenen Prüfungsteilen bestehen. Die Einzelheiten der Eignungsabklärung werden im Anhang geregelt.
+<sup>3</sup> Das Selektionsverfahren für die Studienplatzverteilung kann aus verschiedenen Prüfungsteilen bestehen. Die Einzelheiten des Verfahrens werden im Anhang geregelt.
 
 ###### § 8 Endgültige Abweisung an einer anderen Hochschule
 
@@ -155,11 +155,11 @@ Das Bachelordiplom wird erteilt, wenn
 
 ###### § 20 Abschlussnote – a. Allgemein
 
-<sup>1</sup> Die Abschlussnote errechnet sich aus den Noten der gemäss Anhang relevanten Module.[^4]
+<sup>1</sup> Die Abschlussnote errechnet sich aus den Noten der gemäss Anhang relevanten Module.[^6]
 
 <sup>2</sup> Die Modulnoten werden nach der Anzahl der ECTS-Credits eines Moduls gewichtet.
 
-###### § 21[^4] b. ECTS-Credits aus Wahlpflichtmodulen
+###### § 21[^6] b. ECTS-Credits aus Wahlpflichtmodulen
 
 <sup>1</sup> Es dürfen überzählige Wahlpflichtmodule besucht werden.
 
@@ -167,7 +167,7 @@ Das Bachelordiplom wird erteilt, wenn
 
 <sup>3</sup> Nach welchen Kriterien die überzähligen Wahlpflichtmodule wegfallen, wird im Anhang festgelegt.
 
-###### § 22[^5] Titel
+###### § 22[^7] Titel
 
 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
@@ -189,7 +189,7 @@ Diese Studienordnung ersetzt die Studienordnung für die Bachelorstudiengänge E
 
 <sup>2</sup> Neueintretende in höhere Semester und Studierende, die ihr Studium vor dem Studienjahr 2020/2021 aufgenommen haben und infolge von Verzögerungen in einen anderen Studienjahrgang wechseln, werden für das weitere Studium den Rechtsgrundlagen des neu zugeteilten Studienjahrgangs unterstellt. Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
-# Anhang[^5] zur Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^7] zur Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
@@ -208,5 +208,7 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^1]: OS 75, 113; Begründung siehe ABl 2019-12-06. Vom Fachhochschulrat genehmigt am 12. November 2019.
 [^2]: Inkrafttreten: 1. April 2020.
 [^3]: LS 414.252.3.
-[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 492; ABl 2022-08-19). In Kraft seit 1. April 2023.
-[^5]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 492; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^4]: Fassung gemäss B vom 26. März 2026 (OS 81, 280; ABl 2022-08-19). In Kraft seit 1. Juli 2026.
+[^5]: SR 414.205.7.
+[^6]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 492; ABl 2022-08-19). In Kraft seit 1. April 2023.
+[^7]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 492; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
