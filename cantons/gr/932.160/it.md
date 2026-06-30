@@ -3,488 +3,347 @@ jurisdiction: "GR"
 number: "932.160"
 title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung in Graubünden"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/238007/it"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/263471/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7757"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-932.160
+Ordinanza sulla promozione dello sviluppo economico nei Grigioni (OSE, Ordinanza sullo sviluppo economico)
 
-Ordinanza sulla promozione dello sviluppo economico nei
-Grigioni (OSE, Ordinanza sullo sviluppo economico)
-del 22 dicembre 2015 (stato 1 gennaio 2021)
+del 22 dicembre 2015 (stato 1 luglio 2026)
 
-visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e l'art. 32 cpv. 1 della legge sulla
-promozione dello sviluppo economico nei Grigioni2)
+visti l'art. 45 cpv. 1 della Costituzione cantonale[^1] e l'art. 32 cpv. 1 della legge sulla promozione dello sviluppo economico nei Grigioni[^2]
+
 emanata dal Governo il 22 dicembre 2015
 
-1. Disposizioni generali
-Art. 1
-Competenze
-1
-Il Dipartimento dell'economia pubblica e socialità (Dipartimento) e l'Ufficio
-dell'economia e del turismo (Ufficio) sono competenti per la promozione dello sviluppo economico.
-2
-Le domande di prestazioni promozionali devono essere inoltrate all'Ufficio insieme
-a tutta la documentazione necessaria per la valutazione.
-Art. 2
-Mutui
-1
-I mutui vanno assicurati.
-Art. 3
-Attività proprie
-1
-Il Cantone può attuare misure proprie nel quadro di misure federali, dello sviluppo
-regionale, di istituzioni e organizzazioni, della promozione regionale, del marchio
-regionale e di studi e strategie.
-Art. 4
-Fideiussioni per PMI
-1
-Le fideiussioni possono essere concesse se sono state esaurite interamente le possibilità offerte dalle disposizioni legislative su cui si basa la CF OST-SUD cooperativa
-di fideiussione per PMI.
-1)
-2)
+# 1. Disposizioni generali
 
-CSC 110.100
-CSC 932.100
+###### Art. 1 Competenze
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>1</sup> Il Dipartimento dell'economia pubblica e socialità (Dipartimento) e l'Ufficio dell'economia e del turismo (Ufficio) sono competenti per la promozione dello sviluppo economico.
 
-1
+<sup>2</sup> Le domande di prestazioni promozionali devono essere inoltrate all'Ufficio insieme a tutta la documentazione necessaria per la valutazione.
 
-932.160
-2
+###### Art. 2 Mutui
 
-La fideiussione può ammontare a un massimo di 500 000 franchi per progetto.
+<sup>1</sup> I mutui vanno assicurati.
 
-Art. 5
-Fondi
-1
-Sono considerate ubicazioni dotate di potenziale economico le ubicazioni nelle
-quali sono dati i presupposti per uno sviluppo industriale o turistico.
-2
-L'urbanizzazione deve:
-a)
-corrispondere alle esigenze della prevista utilizzazione; e
-b)
-presentare un'elevata qualità.
-3
-Gli investimenti complessivi in fondi devono presentare un adeguato rendimento
-del capitale.
-4
-I fondi vengono trasferiti in diritto di superficie o in proprietà a:
-a)
-imprese che dimostrano una particolare intensità di valore aggiunto e una produttività elevata;
-b)
-istituzioni che contribuiscono al rafforzamento della competitività del Cantone; oppure
-c)
-imprese, istituzioni o enti responsabili per progetti turistici che fanno parte
-della strategia regionale di sviluppo della piazza economica.
-Art. 6
-Misure federali
-1
-Possono essere concessi contributi e mutui in base agli accordi di programma relativi alla politica regionale e ad altri programmi di promozione della Confederazione.
-2
-Possono essere concessi contributi a organizzazioni internazionali per programmi e
-progetti relativi alla collaborazione transfrontaliera se:
-a)
-viene promosso lo sviluppo economico del Cantone; oppure se
-b)
-vengono consolidate le relazioni internazionali.
-Art. 7
-Strategia regionale di sviluppo della piazza economica
-1
-Le strategie regionali di sviluppo della piazza economica comprendono misure
-coordinate tra i corrispondenti comuni finalizzate al loro sviluppo economico, in
-particolare per quanto concerne le infrastrutture.
-2
-Le misure concernenti le infrastrutture turistiche devono essere accordate agli
-orientamenti strategici della destinazione turistica (strategia di destinazione).
-3
-Le misure vanno classificate secondo gradi di priorità.
-4
-Le Conferenze dei sindaci o i sindaci dei comuni coinvolti sono competenti per
-l'approvazione delle strategie regionali di sviluppo della piazza economica. *
-Art. 8
-Inizio anticipato dei lavori o dell'edificazione
-1
-Se in via eccezionale l'istanza competente non può decidere in anticipo in merito
-alla concessione di prestazioni promozionali, essa può autorizzare un inizio anticipato dei lavori o dell'edificazione.
+###### Art. 3 Attività proprie
 
-2
+<sup>1</sup> Il Cantone può attuare misure proprie nel quadro di misure federali, dello sviluppo regionale, di istituzioni e organizzazioni, della promozione regionale, del marchio regionale e di studi e strategie.
 
-932.160
-2. Innovazione
-Art. 9
-Progetti innovativi
-1
-Possono essere concessi contributi e mutui a progetti innovativi se questi ultimi:
-a)
-contribuiscono al rafforzamento di un settore o alla diversificazione della
-struttura economica; e se
-b)
-rafforzano lo sviluppo e l'interconnessione delle conoscenze.
-Art. 10
-Reti di competenza
-1
-Possono essere concessi contributi a reti di competenza se:
-a)
-ne possono trarre vantaggio varie imprese;
-b)
-con il coinvolgimento di altre politiche settoriali si sviluppa un valore aggiunto per le imprese; e se
-c)
-viene presentato un finanziamento a lungo termine per il suo esercizio.
-Art. 11
-Trasferimento di conoscenze e tecnologie
-1
-Possono essere concessi contributi a progetti nel quadro della strategia della Confederazione se:
-a)
-ne possono trarre vantaggio varie imprese;
-b)
-i progetti si basano sullo stato più attuale della scienza; e se
-c)
-mirano a un collegamento sovraregionale.
-Art. 12
-Istituti di ricerca
-1
-Possono essere concessi contributi e mutui a istituti di ricerca esistenti se:
-a)
-vengono trattati nuovi temi di ricerca; oppure se
-b)
-viene istituita e sviluppata la collaborazione tematica e istituzionale tra ricerca
-ed economia.
-2
-Possono essere concessi contributi e mutui a nuovi istituti di ricerca se:
-a)
-viene reso possibile un collegamento tra ricerca, formazione e insegnamento;
-e se
-b)
-imprese sostengono finanziariamente la loro costituzione.
+###### Art. 4 Fideiussioni per PMI
 
-3. Sviluppo regionale e della piazza economica *
-Art. 13
-Sviluppo regionale
-1
-Possono essere concessi contributi e mutui a progetti di sviluppo della piazza economica se in questo modo:
-a)
-viene aumentata l'attrattività o la competitività di comuni, regioni o settori; e
-se
+<sup>1</sup> Le fideiussioni possono essere concesse se sono state esaurite interamente le possibilità offerte dalle disposizioni legislative su cui si basa la CF OST-SUD cooperativa di fideiussione per PMI.
 
-3
+<sup>2</sup> La fideiussione può ammontare a un massimo di 500 000 franchi per progetto.
 
-932.160
-b)
+###### Art. 5 Fondi
 
-vengono sviluppate le basi o i presupposti affinché le imprese possano creare
-valore aggiunto e posti di lavoro attrattivi.
-2
-Possono essere concessi contributi e mutui a progetti per il rafforzamento di centri
-regionali se:
-a)
-contribuiscono all'ulteriore sviluppo a lungo termine del centro quale piazza di
-lavoro e abitativa;
-b)
-contribuiscono all'approvvigionamento regionale per quanto concerne servizi
-generali, servizi pubblici e infrastrutture;
-c)
-sono previsti dalla strategia regionale di sviluppo della piazza economica;
-d)
-la loro pianificazione e attuazione sono orientate a lungo termine; e se
-e)
-la procedura è stata coordinata tra i comuni interessati.
-3
-I centri regionali sono definiti nella pianificazione direttrice.
-4
-Per l'attuazione di progetti propri, il Cantone può costituire un ente responsabile insieme a terzi o partecipare a un tale ente e delegare il compito a quest'ultimo. *
-Art. 14
-Enti responsabili regionali
-1
-Possono essere concessi contributi a enti responsabili regionali se questi ultimi promuovono lo sviluppo economico sul proprio territorio tramite le loro attività e i loro
-progetti.
-2
-Possono essere concessi contributi alle spese per il personale di enti responsabili
-regionali per lo sviluppo regionale se gli enti coprono almeno due terzi degli abitanti
-di una regione. *
-3
-Ogni quattro anni il Governo stabilisce l'importo dei contributi per i rispettivi enti
-responsabili sulla base di una chiave di ripartizione. *
-4
-Ogni anno l'ente responsabile regionale inoltra una pianificazione delle misure
-nonché un rapporto di attività sulla base della strategia regionale di sviluppo della
-piazza economica. *
-5
-La promozione avviene tramite un mandato di prestazioni del Dipartimento. *
-Art. 15
-Infrastrutture di rilevanza sistemica
-1
-Possono essere concessi contributi a infrastrutture di rilevanza sistemica se:
-a)
-si tratta di un progetto particolarmente innovativo o di un progetto che porta
-un beneficio economico particolare;
-b)
-vengono tenute in considerazione le infrastrutture esistenti;
-c)
-vengono fornite le prestazioni proprie esigibili e vengono esaurite le possibili
-prestazioni di terzi;
-d)
-esiste un piano aziendale;
-e)
-viene illustrata la sostenibilità economico-aziendale del progetto; e se
-f)
-le infrastrutture sono di norma accessibili al pubblico.
-2
-Il progetto risponde a un'esigenza di tutta l'economia se inoltre:
-a)
-grazie al suo effetto e alla sua efficacia rafforza lo sviluppo economico;
+<sup>1</sup> Sono considerate ubicazioni dotate di potenziale economico le ubicazioni nelle quali sono dati i presupposti per uno sviluppo industriale o turistico.
 
-4
+<sup>2</sup> L'urbanizzazione deve:
 
-932.160
-b)
-c)
-d)
+- a) corrispondere alle esigenze della prevista utilizzazione; e
+- b) presentare un'elevata qualità.
 
-presenta un potenziale per la creazione di posti di lavoro nell'economia privata, nonché per l'incremento del valore aggiunto lungo una catena di valore aggiunto;
-porta un beneficio economico per diverse imprese a monte e a valle della catena; e se
-porta un particolare beneficio economico per l'economia regionale.
+<sup>3</sup> Gli investimenti complessivi in fondi devono presentare un adeguato rendimento del capitale.
 
-Art. 16
-Impianti sportivi
-1
-Possono essere concessi contributi alla costruzione e al rinnovo di impianti sportivi
-di importanza nazionale se questi ultimi:
-a)
-sono contenuti nella Concezione degli impianti sportivi di importanza nazionale (CISIN);
-b)
-vengono sostenuti dalla Confederazione; e se
-c)
-corrispondono ai principi della Concezione degli impianti sportivi di importanza cantonale (CISIC).
-2
-Possono essere concessi contributi alla costruzione e al rinnovo di impianti sportivi
-di importanza cantonale o regionale se questi sono contenuti nella Concezione degli
-impianti sportivi di importanza cantonale (CISIC) del Governo.
+<sup>4</sup> I fondi vengono trasferiti in diritto di superficie o in proprietà a:
 
-4. Turismo
-Art. 17
+- a) imprese che dimostrano una particolare intensità di valore aggiunto e una produttività elevata;
+- b) istituzioni che contribuiscono al rafforzamento della competitività del Cantone; oppure
+- c) imprese, istituzioni o enti responsabili per progetti turistici che fanno parte della strategia regionale di sviluppo della piazza economica.
 
-Infrastrutture
-1. Attività ricettiva
-1
-Possono essere concessi contributi e mutui a progetti di strutture ricettive se:
-a)
-si tratta di un progetto significativo per l'economia regionale o innovativo;
-b)
-in questo modo si può aumentare la qualità dell'offerta;
-c)
-è garantito un adeguato impiego di capitale proprio; e se
-d)
-è assicurato un finanziamento di base a condizioni di mercato.
-Art. 18
-2. Impianti di risalita
-1
-Possono essere concessi contributi o mutui alla costruzione, al rinnovo e all'ulteriore sviluppo di impianti di trasporto e di innevamento se:
-a)
-in questo modo viene ottimizzata l'offerta generale e viene aumentata la qualità;
-b)
-vengono fornite le prestazioni proprie esigibili e vengono esaurite le possibili
-prestazioni di terzi; e se
-c)
-viene illustrata la sostenibilità economico-aziendale.
+###### Art. 6 Misure federali
 
-5
+<sup>1</sup> Possono essere concessi contributi e mutui in base agli accordi di programma relativi alla politica regionale e ad altri programmi di promozione della Confederazione.
 
-932.160
-Art. 19
-3. Altre infrastrutture turistiche
-1
-Possono essere concessi contributi o mutui alla costruzione, al rinnovo e all'ulteriore sviluppo di altre infrastrutture turistiche se:
-a)
-il progetto porta un beneficio economico oppure è innovativo;
-b)
-il progetto tiene conto di infrastrutture esistenti;
-c)
-vengono fornite le prestazioni proprie esigibili e vengono esaurite le possibili
-prestazioni di terzi;
-d)
-esiste un piano aziendale; e se
-e)
-viene illustrata la sostenibilità economico-aziendale del progetto.
-Art. 20
-Manifestazioni
-1
-Possono essere concessi contributi a manifestazioni nei Grigioni se:
-a)
-aumentano il valore aggiunto turistico;
-b)
-sono di importanza sovraregionale;
-c)
-presentano un potenziale di sviluppo;
-d)
-sono conformi alla strategia di destinazione;
-e)
-coinvolgono il marchio graubünden nella strategia di comunicazione
-dell'organizzatore; e se
-f)
-sono esaurite le prestazioni proprie dell'organizzatore e i contributi di terzi.
-Art. 21
-Grigioni Vacanze
-1
-Il Dipartimento stipula un mandato di prestazioni con l'associazione Grigioni Vacanze per la durata di almeno tre anni. La valutazione delle prestazioni avviene annualmente.
-2
-Il mandato di prestazioni comprende attività di commercializzazione in ambito turistico, in particolare nei settori dello sviluppo dei mercati e dei prodotti, del marketing tematico nonché dell'innovazione di sistema.
+<sup>2</sup> Possono essere concessi contributi a organizzazioni internazionali per programmi e progetti relativi alla collaborazione transfrontaliera se:
 
-5. Altri provvedimenti
-Art. 22
-Istituzioni e organizzazioni
-1
-Possono essere concessi contributi a istituzioni e organizzazioni se esse creano le
-basi di economia pubblica o aziendale per lo sviluppo di strategie e piani di attuazio ne per settori, regioni e imprese.
-2
-La promozione avviene tramite un mandato di prestazioni del Dipartimento.
-Art. 23
-Promozione regionale
-1
-Possono essere concessi contributi a progetti per la pubblicizzazione della piazza
-economica e abitativa dei Grigioni.
+- a) viene promosso lo sviluppo economico del Cantone; oppure se
+- b) vengono consolidate le relazioni internazionali.
 
-6
+###### Art. 7 Strategia regionale di sviluppo della piazza economica
 
-932.160
-Art. 24
-Marchio regionale
-1
-Il trasferimento della gestione del marchio a un terzo avviene tramite un mandato
-di prestazioni del Dipartimento.
-Art. 25
-Cooperazioni
-1
-Possono essere concessi contributi a progetti di cooperazione interaziendale dal carattere innovativo e che contribuiscono ad aumentare la competitività delle imprese
-coinvolte.
-Art. 26
-Studi e strategie
-1
-Possono essere concessi contributi a studi e strategie, se questi lasciano supporre risultati significativi dal punto di vista economico o costituiscono la base per progetti
-degni di promozione.
-Art. 27
-Tecnologie dell'informazione e della comunicazione
-1
-Possono essere concessi contributi o mutui per l'allacciamento a tecnologie
-dell'informazione e della comunicazione se:
-a)
-con il progetto vengono allacciate varie imprese nelle immediate vicinanze; e
-se
-b)
-tali imprese sono di importanza regionale.
+<sup>1</sup> Le strategie regionali di sviluppo della piazza economica comprendono misure coordinate tra i corrispondenti comuni finalizzate al loro sviluppo economico, in particolare per quanto concerne le infrastrutture.
 
-7
+<sup>2</sup> Le misure concernenti le infrastrutture turistiche devono essere accordate agli orientamenti strategici della destinazione turistica (strategia di destinazione).
 
-932.160
+<sup>3</sup> Le misure vanno classificate secondo gradi di priorità.
+
+<sup>4</sup> Le Conferenze dei sindaci o i sindaci dei comuni coinvolti sono competenti per l'approvazione delle strategie regionali di sviluppo della piazza economica. \*
+
+###### Art. 8 Inizio anticipato dei lavori o dell'edificazione
+
+<sup>1</sup> Se in via eccezionale l'istanza competente non può decidere in anticipo in merito alla concessione di prestazioni promozionali, essa può autorizzare un inizio anticipato dei lavori o dell'edificazione.
+
+# 1a. Crediti d'imposta \*
+
+###### Art. 8a \* Presupposti generali
+
+<sup>1</sup> I crediti d'imposta possono essere concessi a persone giuridiche assoggettate all'obbligo fiscale nel Cantone.
+
+<sup>2</sup> Sono computabili le spese sostenute nel Cantone o in Svizzera durante il periodo per il quale viene concesso il credito d'imposta. Il periodo è di al massimo quattro anni.
+
+<sup>3</sup> Le imprese che beneficiano della promozione devono comprovare le spese sostenute in relazione all'attuazione delle misure. La prova deve essere fornita al più tardi entro un anno da quando sono state sostenute le spese.
+
+<sup>4</sup> Non vengono concessi crediti d'imposta per fattispecie per le quali viene già concessa un'altra promozione.
+
+###### Art. 8b \* Valore aggiunto
+
+<sup>1</sup> Le misure che forniscono un contributo importante all'aumento del valore aggiunto sono:
+
+- a) lo sviluppo di imprese esistenti, se ciò comporta una modifica sostanziale dell'attività aziendale; oppure
+- b) l'insediamento e la costituzione di nuove imprese.
+
+<sup>2</sup> Tra le spese computabili rientrano in particolare spese di acquisto, di creazione e di sviluppo degli investimenti materiali nonché spese di locazione o di leasing per tali investimenti.
+
+###### Art. 8c \* Ricerca, sviluppo e innovazione
+
+<sup>1</sup> Le misure che forniscono un contributo importante al rafforzamento della ricerca, dello sviluppo e dell'innovazione sono:
+
+- a) attività di ricerca scientifica volte ad acquisire o ad approfondire conoscenze; oppure
+- b) attività fondate sulla scienza:
+  - 1. finalizzate allo sviluppo di prodotti, servizi o processi nuovi e migliori, oppure
+  - 2. finalizzate all'accesso a nuovi mercati.
+
+<sup>2</sup> Tra le spese computabili rientrano spese per il personale nonché spese per la ricerca applicata su mandato.
+
+###### Art. 8d \* Sostenibilità ecologica
+
+<sup>1</sup> Le misure per la sostenibilità ecologica hanno l'effetto di evitare o di ridurre le emissioni di gas a effetto serra nel Cantone. Devono avere un impatto importante e andare oltre gli obblighi esistenti.
+
+<sup>2</sup> Sono computabili i costi d'investimento necessari per l'attuazione di queste misure.
+
+<sup>3</sup> Non vengono prese in considerazione misure per le quali sono stati impiegati strumenti di compensazione o simili.
+
+<sup>4</sup> Le domande di promozione devono contenere la conferma di un organo indipendente riconosciuto.
+
+###### Art. 8e \* Compensazione e versamento
+
+<sup>1</sup> La compensazione dei crediti d'imposta concessi con debiti fiscali sugli utili e sul capitale esigibili a livello di Cantone e comune avviene al più presto:
+
+- a) se il credito d'imposta è adempibile tra gennaio e giugno di un anno: l'anno seguente;
+- b) se il credito d'imposta è adempibile tra luglio e dicembre di un anno: l'anno successivo al seguente.
+
+<sup>2</sup> Un credito d'imposta è adempibile se l'Ufficio lo ha concesso previa verifica della prova conformemente all'articolo 8a capoverso 3 e degli altri presupposti e oneri.
+
+<sup>3</sup> Se il credito d'imposta non può essere compensato entro quattro anni a decorrere dal primo momento possibile per la compensazione, in particolare perché non sussiste un debito fiscale esigibile, il credito d'imposta deve essere versato.
+
+# 2. Innovazione
+
+###### Art. 9 Progetti innovativi
+
+<sup>1</sup> Possono essere concessi contributi e mutui a progetti innovativi se questi ultimi:
+
+- a) contribuiscono al rafforzamento di un settore o alla diversificazione della struttura economica; e se
+- b) rafforzano lo sviluppo e l'interconnessione delle conoscenze.
+
+###### Art. 10 Reti di competenza
+
+<sup>1</sup> Possono essere concessi contributi a reti di competenza se:
+
+- a) ne possono trarre vantaggio varie imprese;
+- b) con il coinvolgimento di altre politiche settoriali si sviluppa un valore aggiunto per le imprese; e se
+- c) viene presentato un finanziamento a lungo termine per il suo esercizio.
+
+###### Art. 11 Trasferimento di conoscenze e tecnologie
+
+<sup>1</sup> Possono essere concessi contributi a progetti nel quadro della strategia della Confederazione se:
+
+- a) ne possono trarre vantaggio varie imprese;
+- b) i progetti si basano sullo stato più attuale della scienza; e se
+- c) mirano a un collegamento sovraregionale.
+
+###### Art. 12 Istituti di ricerca
+
+<sup>1</sup> Possono essere concessi contributi e mutui a istituti di ricerca esistenti se:
+
+- a) vengono trattati nuovi temi di ricerca; oppure se
+- b) viene istituita e sviluppata la collaborazione tematica e istituzionale tra ricerca ed economia.
+
+<sup>2</sup> Possono essere concessi contributi e mutui a nuovi istituti di ricerca se:
+
+- a) viene reso possibile un collegamento tra ricerca, formazione e insegnamento; e se
+- b) imprese sostengono finanziariamente la loro costituzione.
+
+# 3. Sviluppo regionale e della piazza economica \*
+
+###### Art. 13 Sviluppo regionale
+
+<sup>1</sup> Possono essere concessi contributi e mutui a progetti di sviluppo della piazza economica se in questo modo:
+
+- a) viene aumentata l'attrattività o la competitività di comuni, regioni o settori; e se
+- b) vengono sviluppate le basi o i presupposti affinché le imprese possano creare valore aggiunto e posti di lavoro attrattivi.
+
+<sup>2</sup> Possono essere concessi contributi e mutui a progetti per il rafforzamento di centri regionali se:
+
+- a) contribuiscono all'ulteriore sviluppo a lungo termine del centro quale piazza di lavoro e abitativa;
+- b) contribuiscono all'approvvigionamento regionale per quanto concerne servizi generali, servizi pubblici e infrastrutture;
+- c) sono previsti dalla strategia regionale di sviluppo della piazza economica;
+- d) la loro pianificazione e attuazione sono orientate a lungo termine; e se
+- e) la procedura è stata coordinata tra i comuni interessati.
+
+<sup>3</sup> I centri regionali sono definiti nella pianificazione direttrice.
+
+<sup>4</sup> Per l'attuazione di progetti propri, il Cantone può costituire un ente responsabile insieme a terzi o partecipare a un tale ente e delegare il compito a quest'ultimo. \*
+
+###### Art. 14 Enti responsabili regionali
+
+<sup>1</sup> Possono essere concessi contributi a enti responsabili regionali se questi ultimi promuovono lo sviluppo economico sul proprio territorio tramite le loro attività e i loro progetti.
+
+<sup>2</sup> Possono essere concessi contributi alle spese per il personale di enti responsabili regionali per lo sviluppo regionale se gli enti coprono almeno due terzi degli abitanti di una regione. \*
+
+<sup>3</sup> Ogni quattro anni il Governo stabilisce l'importo dei contributi per i rispettivi enti responsabili sulla base di una chiave di ripartizione. \*
+
+<sup>4</sup> Ogni anno l'ente responsabile regionale inoltra una pianificazione delle misure nonché un rapporto di attività sulla base della strategia regionale di sviluppo della piazza economica. \*
+
+<sup>5</sup> La promozione avviene tramite un mandato di prestazioni del Dipartimento. \*
+
+###### Art. 15 Infrastrutture di rilevanza sistemica
+
+<sup>1</sup> Possono essere concessi contributi a infrastrutture di rilevanza sistemica se:
+
+- a) si tratta di un progetto particolarmente innovativo o di un progetto che porta un beneficio economico particolare;
+- b) vengono tenute in considerazione le infrastrutture esistenti;
+- c) vengono fornite le prestazioni proprie esigibili e vengono esaurite le possibili prestazioni di terzi;
+- d) esiste un piano aziendale;
+- e) viene illustrata la sostenibilità economico-aziendale del progetto; e se
+- f) le infrastrutture sono di norma accessibili al pubblico.
+
+<sup>2</sup> Il progetto risponde a un'esigenza di tutta l'economia se inoltre:
+
+- a) grazie al suo effetto e alla sua efficacia rafforza lo sviluppo economico;
+- b) presenta un potenziale per la creazione di posti di lavoro nell'economia privata, nonché per l'incremento del valore aggiunto lungo una catena di valore aggiunto;
+- c) porta un beneficio economico per diverse imprese a monte e a valle della catena; e se
+- d) porta un particolare beneficio economico per l'economia regionale.
+
+###### Art. 16 Impianti sportivi
+
+<sup>1</sup> Possono essere concessi contributi alla costruzione e al rinnovo di impianti sportivi di importanza nazionale se questi ultimi:
+
+- a) sono contenuti nella Concezione degli impianti sportivi di importanza nazionale (CISIN);
+- b) vengono sostenuti dalla Confederazione; e se
+- c) corrispondono ai principi della Concezione degli impianti sportivi di importanza cantonale (CISIC).
+
+<sup>2</sup> Possono essere concessi contributi alla costruzione e al rinnovo di impianti sportivi di importanza cantonale o regionale se questi sono contenuti nella Concezione degli impianti sportivi di importanza cantonale (CISIC) del Governo.
+
+# 4. Turismo
+
+###### Art. 17 Infrastrutture 1. Attività ricettiva
+
+<sup>1</sup> Possono essere concessi contributi e mutui a progetti di strutture ricettive se:
+
+- a) si tratta di un progetto significativo per l'economia regionale o innovativo;
+- b) in questo modo si può aumentare la qualità dell'offerta;
+- c) è garantito un adeguato impiego di capitale proprio; e se
+- d) è assicurato un finanziamento di base a condizioni di mercato.
+
+###### Art. 18 2. Impianti di risalita
+
+<sup>1</sup> Possono essere concessi contributi o mutui alla costruzione, al rinnovo e all'ulteriore sviluppo di impianti di trasporto e di innevamento se:
+
+- a) in questo modo viene ottimizzata l'offerta generale e viene aumentata la qualità;
+- b) vengono fornite le prestazioni proprie esigibili e vengono esaurite le possibili prestazioni di terzi; e se
+- c) viene illustrata la sostenibilità economico-aziendale.
+
+###### Art. 19 3. Altre infrastrutture turistiche
+
+<sup>1</sup> Possono essere concessi contributi o mutui alla costruzione, al rinnovo e all'ulteriore sviluppo di altre infrastrutture turistiche se:
+
+- a) il progetto porta un beneficio economico oppure è innovativo;
+- b) il progetto tiene conto di infrastrutture esistenti;
+- c) vengono fornite le prestazioni proprie esigibili e vengono esaurite le possibili prestazioni di terzi;
+- d) esiste un piano aziendale; e se
+- e) viene illustrata la sostenibilità economico-aziendale del progetto.
+
+###### Art. 20 Manifestazioni
+
+<sup>1</sup> Possono essere concessi contributi a manifestazioni nei Grigioni se:
+
+- a) aumentano il valore aggiunto turistico;
+- b) sono di importanza sovraregionale;
+- c) presentano un potenziale di sviluppo;
+- d) sono conformi alla strategia di destinazione;
+- e) coinvolgono il marchio graubünden nella strategia di comunicazione dell'organizzatore; e se
+- f) sono esaurite le prestazioni proprie dell'organizzatore e i contributi di terzi.
+
+###### Art. 21 Grigioni Vacanze
+
+<sup>1</sup> Il Dipartimento stipula un mandato di prestazioni con l'associazione Grigioni Vacanze per la durata di almeno tre anni. La valutazione delle prestazioni avviene annualmente.
+
+<sup>2</sup> Il mandato di prestazioni comprende attività di commercializzazione in ambito turistico, in particolare nei settori dello sviluppo dei mercati e dei prodotti, del marketing tematico nonché dell'innovazione di sistema.
+
+# 5. Altri provvedimenti
+
+###### Art. 22 Istituzioni e organizzazioni
+
+<sup>1</sup> Possono essere concessi contributi a istituzioni e organizzazioni se esse creano le basi di economia pubblica o aziendale per lo sviluppo di strategie e piani di attuazione per settori, regioni e imprese.
+
+<sup>2</sup> La promozione avviene tramite un mandato di prestazioni del Dipartimento.
+
+###### Art. 23 Promozione regionale
+
+<sup>1</sup> Possono essere concessi contributi a progetti per la pubblicizzazione della piazza economica e abitativa dei Grigioni.
+
+###### Art. 24 Marchio regionale
+
+<sup>1</sup> Il trasferimento della gestione del marchio a un terzo avviene tramite un mandato di prestazioni del Dipartimento.
+
+###### Art. 25 Cooperazioni
+
+<sup>1</sup> Possono essere concessi contributi a progetti di cooperazione interaziendale dal carattere innovativo e che contribuiscono ad aumentare la competitività delle imprese coinvolte.
+
+###### Art. 26 Studi e strategie
+
+<sup>1</sup> Possono essere concessi contributi a studi e strategie, se questi lasciano supporre risultati significativi dal punto di vista economico o costituiscono la base per progetti degni di promozione.
+
+###### Art. 27 Tecnologie dell'informazione e della comunicazione
+
+<sup>1</sup> Possono essere concessi contributi o mutui per l'allacciamento a tecnologie dell'informazione e della comunicazione se:
+
+- a) con il progetto vengono allacciate varie imprese nelle immediate vicinanze; e se
+- b) tali imprese sono di importanza regionale.
 
 Tabella modifiche - Secondo decisione
-Decisione
-22.12.2015
-10.12.2019
-15.12.2020
-15.12.2020
-15.12.2020
-15.12.2020
-15.12.2020
-15.12.2020
 
-8
-
-Entrata in vigore
-01.01.2016
-01.02.2020
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Elemento
-atto normativo
-Art. 13 cpv. 4
-Art. 7 cpv. 4
-Titolo 3.
-Art. 14 cpv. 2
-Art. 14 cpv. 3
-Art. 14 cpv. 4
-Art. 14 cpv. 5
-
-Cambiamento
-prima versione
-introduzione
-introduzione
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-
-Rimando AGS
-2015-057
-2019-032
-2020-065
-2020-065
-2020-065
-2020-065
-2020-065
-2020-065
-
-932.160
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 22.12.2015 | 01.01.2016 | atto normativo | prima versione | 2015-057 |
+| 10.12.2019 | 01.02.2020 | Art. 13 cpv. 4 | introduzione | 2019-032 |
+| 15.12.2020 | 01.01.2021 | Art. 7 cpv. 4 | introduzione | 2020-065 |
+| 15.12.2020 | 01.01.2021 | Titolo 3. | modifica | 2020-065 |
+| 15.12.2020 | 01.01.2021 | Art. 14 cpv. 2 | modifica | 2020-065 |
+| 15.12.2020 | 01.01.2021 | Art. 14 cpv. 3 | introduzione | 2020-065 |
+| 15.12.2020 | 01.01.2021 | Art. 14 cpv. 4 | introduzione | 2020-065 |
+| 15.12.2020 | 01.01.2021 | Art. 14 cpv. 5 | introduzione | 2020-065 |
+| 23.06.2026 | 01.07.2026 | Titolo 1a. | introduzione | 2026-018 |
+| 23.06.2026 | 01.07.2026 | Art. 8a | introduzione | 2026-018 |
+| 23.06.2026 | 01.07.2026 | Art. 8b | introduzione | 2026-018 |
+| 23.06.2026 | 01.07.2026 | Art. 8c | introduzione | 2026-018 |
+| 23.06.2026 | 01.07.2026 | Art. 8d | introduzione | 2026-018 |
+| 23.06.2026 | 01.07.2026 | Art. 8e | introduzione | 2026-018 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 7 cpv. 4
-Titolo 3.
-Art. 13 cpv. 4
-Art. 14 cpv. 2
-Art. 14 cpv. 3
-Art. 14 cpv. 4
-Art. 14 cpv. 5
 
-Decisione
-22.12.2015
-15.12.2020
-15.12.2020
-10.12.2019
-15.12.2020
-15.12.2020
-15.12.2020
-15.12.2020
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 22.12.2015 | 01.01.2016 | prima versione | 2015-057 |
+| Art. 7 cpv. 4 | 15.12.2020 | 01.01.2021 | introduzione | 2020-065 |
+| Titolo 1a. | 23.06.2026 | 01.07.2026 | introduzione | 2026-018 |
+| Art. 8a | 23.06.2026 | 01.07.2026 | introduzione | 2026-018 |
+| Art. 8b | 23.06.2026 | 01.07.2026 | introduzione | 2026-018 |
+| Art. 8c | 23.06.2026 | 01.07.2026 | introduzione | 2026-018 |
+| Art. 8d | 23.06.2026 | 01.07.2026 | introduzione | 2026-018 |
+| Art. 8e | 23.06.2026 | 01.07.2026 | introduzione | 2026-018 |
+| Titolo 3. | 15.12.2020 | 01.01.2021 | modifica | 2020-065 |
+| Art. 13 cpv. 4 | 10.12.2019 | 01.02.2020 | introduzione | 2019-032 |
+| Art. 14 cpv. 2 | 15.12.2020 | 01.01.2021 | modifica | 2020-065 |
+| Art. 14 cpv. 3 | 15.12.2020 | 01.01.2021 | introduzione | 2020-065 |
+| Art. 14 cpv. 4 | 15.12.2020 | 01.01.2021 | introduzione | 2020-065 |
+| Art. 14 cpv. 5 | 15.12.2020 | 01.01.2021 | introduzione | 2020-065 |
 
-Entrata in vigore
-01.01.2016
-01.01.2021
-01.01.2021
-01.02.2020
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Cambiamento
-prima versione
-introduzione
-modifica
-introduzione
-modifica
-introduzione
-introduzione
-introduzione
-
-Rimando AGS
-2015-057
-2020-065
-2020-065
-2019-032
-2020-065
-2020-065
-2020-065
-2020-065
-
-9
+[^1]: CSC 110.100
+[^2]: CSC 932.100
