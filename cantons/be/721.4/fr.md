@@ -3,163 +3,116 @@ jurisdiction: "BE"
 number: "721.4"
 title: "Verordnung über die Spezialfinanzierung Mehrwertabgabe"
 lang: "fr"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/253856/fr"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260798/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32378"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur le financement spécial «compensation de la plus-value» (OFSCP)
 
-721.4
-
-Ordonnance
-sur le financement spécial «compensation de la plus-value» (OFSCP)
-du 12.02.2020 (état au 01.04.2020)
+du 12.02.2020 (état au 01.07.2026)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 142f, alinéa 3 et 144, alinéa 1 la loi du 9 juin 1985 sur les
-constructions (LC)1),
-sur proposition de la Direction de l’intérieur et de la justice,
+
+vu les articles 142f, alinéa 3 et 144, alinéa 1 la loi du 9 juin 1985 sur les constructions (LC)[^1],
+
+sur proposition de la Direction de l’intérieur et de la justice, \*
+
 arrête:
-Art. 1 Objet
-1
-Le financement spécial «compensation de la plus-value» géré par le canton
-constitue un financement spécial au sens de l’article 14 de la loi du 26 mars
-2002 sur le pilotage des finances et des prestations (LFP)2).
-Art. 2 But
-1
-Le financement spécial «compensation de la plus-value» sert à l’affectation
-de la part du produit de la taxe sur la plus-value revenant au canton aux mesures prévues à l’article 5, alinéa 1 ter de la loi fédérale du 22 juin 1979 sur
-l’aménagement du territoire (loi sur l’aménagement du territoire, LAT)3).
-Art. 3 Administration
-1
-L’Office des affaires communales et de l’organisation du territoire (OACOT)
-administre le financement spécial «compensation de la plus-value».
-2
 
-L’OACOT
+###### Art. 1 Objet
 
-a
+<sup>1</sup> Le financement spécial «compensation de la plus-value» géré par le canton constitue un financement spécial au sens de l’article 14 de la loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP)[^2]. \*
 
-procède à l’encaissement des créances que détient le canton à l’égard
-des communes, ainsi qu’aux sommations;
-b
-tient la comptabilité;
-c
-inscrit le financement spécial dans ses comptes.
-3
-Les frais administratifs sont imputés sur le financement spécial.
+###### Art. 2 But
 
-1)
+<sup>1</sup> Le financement spécial «compensation de la plus-value» sert à l’affectation de la part du produit de la taxe sur la plus-value revenant au canton en faveur des mesures prévues aux articles 5, alinéa 1<sup>ter</sup> et 5a de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (loi sur l’aménagement du territoire, LAT)[^3] \*
 
-RSB 721.0
-RSB 620.0
-3)
-RS 700
-* Tableaux des modifications à la fin du document
-20-018
-2)
+###### Art. 3 Administration
 
-721.4
+<sup>1</sup> L’Office des affaires communales et de l’organisation du territoire (OACOT) administre le financement spécial «compensation de la plus-value».
 
-2
+<sup>2</sup> L’OACOT
 
-Art. 4 Alimentation
-1
-Le financement spécial «compensation de la plus-value» est alimenté par la
-part du produit de la taxe sur la plus-value revenant au canton selon l’article 142f LC.
-2
+- a procède à l’encaissement des créances que détient le canton à l’égard des communes, ainsi qu’aux sommations;
+- b tient la comptabilité;
+- c inscrit le financement spécial dans ses comptes.
 
-Les avoirs du financement spécial ne portent pas d’intérêts.
+<sup>3</sup> Les frais administratifs sont imputés sur le financement spécial.
 
-Art. 5 Prélèvements
-1
-Les prélèvements s’opèrent conformément aux compétences en matière
-d’autorisation de dépenses définies par la législation sur le pilotage des finances et des prestations.
-2
+###### Art. 4 Alimentation
 
-Le montant d’un prélèvement s’élève à 50'000 francs au moins et à
-200'000 francs au plus.
-3
+<sup>1</sup> Le financement spécial «compensation de la plus-value» est alimenté par la part du produit de la taxe sur la plus-value revenant au canton selon l’article 142f LC.
 
-Le financement spécial «compensation de la plus-value» ne doit pas être négatif.
-Art. 6 Utilisation
-1
-L’OACOT est compétent pour utiliser les fonds du financement spécial «compensation de la plus-value».
-2
+<sup>2</sup> Les avoirs du financement spécial ne portent pas d’intérêts.
 
-Il utilise les fonds pour financer les mesures d’aménagement du territoire
-d’importance cantonale, conformément à l’article 5, alinéa 1ter LAT.
-3
+###### Art. 5 Prélèvements
 
-a
-b
-c
-d
+<sup>1</sup> Les prélèvements s’opèrent conformément aux compétences en matière d’autorisation de dépenses définies par la législation sur le pilotage des finances et des prestations.
 
-Les mesures de l’alinéa 2 correspondent notamment par ordre des priorités
-à l’indemnisation des inconvénients majeurs résultant d’un plan de quartier cantonal au sens de l’article 102 LC,
-à l’édiction et à la mise en œuvre d’un plan de quartier cantonal au sens
-de l’article 102 LC,
-aux dispositifs visant la préservation des terres cultivables et en particulier
-des surfaces d’assolement,
-à la promotion et à la garantie de la disponibilité des terrains à bâtir et des
-réserves d’affectation.
+<sup>2</sup> … \*
 
-Art. 7 Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er avril 2020.
+<sup>3</sup> Le financement spécial «compensation de la plus-value» ne doit pas être négatif.
 
-Berne, le 12 février 2020
+###### Art. 6 Utilisation
 
-Au nom du Conseil-exécutif,
-le président: Ammann
-le chancelier: Auer
+<sup>1</sup> L’OACOT est compétent pour utiliser les fonds du financement spécial «compensation de la plus-value».
 
-3
+<sup>2</sup> Il utilise les fonds conformément à \*
 
-721.4
+- a \* l’article 5, alinéa 1<sup>ter</sup> LAT pour financer les mesures d’aménagement du territoire d’importance cantonale,
+- b \* l’article 5a, alinéa 1 LAT pour financer la prime de démolition.
+
+<sup>3</sup> Sont notamment financées en vertu de l’alinéa 2 et par ordre de priorité \*
+
+- a \* la prime de démolition au sens de l’article 5a, alinéa 1 LAT,
+- b \* l’indemnisation pour les inconvénients majeurs résultant d’un plan de quartier cantonal au sens de l’article 102 LC,
+- c \* l’édiction et la mise en œuvre d’un plan de quartier cantonal au sens de l’article 102 LC.
+- d \*…
+
+###### Art. 7 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2020.
+
+Berne, le 12 février 2020 Au nom du Conseil-exécutif, le président: Ammann le chancelier: Auer
 
 Tableau des modifications par date de décision
-Décision
-12.02.2020
 
-Entrée en vigueur
-01.04.2020
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-20-018
-
-721.4
-
-4
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 12.02.2020 | 01.04.2020 | Texte législatif | première version | 20-018 |
+| 06.05.2026 | 01.07.2026 | Préambule | modifié | 26-021 |
+| 06.05.2026 | 01.07.2026 | Art. 1 al. 1 | modifié | 26-021 |
+| 06.05.2026 | 01.07.2026 | Art. 2 al. 1 | modifié | 26-021 |
+| 06.05.2026 | 01.07.2026 | Art. 5 al. 2 | abrogé | 26-021 |
+| 06.05.2026 | 01.07.2026 | Art. 6 al. 2 | modifié | 26-021 |
+| 06.05.2026 | 01.07.2026 | Art. 6 al. 2, a | introduit | 26-021 |
+| 06.05.2026 | 01.07.2026 | Art. 6 al. 2, b | introduit | 26-021 |
+| 06.05.2026 | 01.07.2026 | Art. 6 al. 3 | modifié | 26-021 |
+| 06.05.2026 | 01.07.2026 | Art. 6 al. 3, a | modifié | 26-021 |
+| 06.05.2026 | 01.07.2026 | Art. 6 al. 3, b | modifié | 26-021 |
+| 06.05.2026 | 01.07.2026 | Art. 6 al. 3, c | modifié | 26-021 |
+| 06.05.2026 | 01.07.2026 | Art. 6 al. 3, d | abrogé | 26-021 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 12.02.2020 | 01.04.2020 | première version | 20-018 |
+| Préambule | 06.05.2026 | 01.07.2026 | modifié | 26-021 |
+| Art. 1 al. 1 | 06.05.2026 | 01.07.2026 | modifié | 26-021 |
+| Art. 2 al. 1 | 06.05.2026 | 01.07.2026 | modifié | 26-021 |
+| Art. 5 al. 2 | 06.05.2026 | 01.07.2026 | abrogé | 26-021 |
+| Art. 6 al. 2 | 06.05.2026 | 01.07.2026 | modifié | 26-021 |
+| Art. 6 al. 2, a | 06.05.2026 | 01.07.2026 | introduit | 26-021 |
+| Art. 6 al. 2, b | 06.05.2026 | 01.07.2026 | introduit | 26-021 |
+| Art. 6 al. 3 | 06.05.2026 | 01.07.2026 | modifié | 26-021 |
+| Art. 6 al. 3, a | 06.05.2026 | 01.07.2026 | modifié | 26-021 |
+| Art. 6 al. 3, b | 06.05.2026 | 01.07.2026 | modifié | 26-021 |
+| Art. 6 al. 3, c | 06.05.2026 | 01.07.2026 | modifié | 26-021 |
+| Art. 6 al. 3, d | 06.05.2026 | 01.07.2026 | abrogé | 26-021 |
 
-Texte législatif
-
-12.02.2020
-
-Entrée en vigueur
-01.04.2020
-
-Modification
-
-Référence ROB
-
-première version
-
-20-018
+[^1]: RSB 721.0
+[^2]: RSB 620.0
+[^3]: RS 700.1
