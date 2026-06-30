@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "33.1"
 title: "Gesetz über kantons- und bundesrechtliche Ordnungsbussen"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/33.1/versions/7144/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/33.1/versions/8595/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33758"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über kantons- und bundesrechtliche Ordnungsbussen
 
 (KOBG)
 
-vom 06.10.2021 (Fassung in Kraft getreten am 01.01.2022)
+vom 06.10.2021 (Fassung in Kraft getreten am 01.07.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -224,6 +224,7 @@ beschliesst:
 - g) eidgenössische und kantonale Gesetzgebung über die Fischerei;
 - h) kantonale Gesetzgebung über die Abfallbewirtschaftung;
 - i) kantonale Gesetzgebung über die Hundehaltung.
+- j) Bundesgesetzgebung über das Verbot der Verhüllung des Gesichts.
 
 ###### Art. 21 Zuständigkeit des Gemeinderats und Verfahren
 
@@ -256,12 +257,18 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 06.10.2021 | Erlass | Grunderlass | 01.01.2022 | 2021_120 |
+| 25.03.2026 | Art. 20 | Titel geändert | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 20 Abs. 1 | geändert | 01.07.2026 | 2026_027 |
+| 25.03.2026 | Art. 20 Abs. 1, j) | eingefügt | 01.07.2026 | 2026_027 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 20 | Titel geändert | 25.03.2026 | 01.07.2026 | 2026_027 |
+| Art. 20 Abs. 1 | geändert | 25.03.2026 | 01.07.2026 | 2026_027 |
+| Art. 20 Abs. 1, j) | eingefügt | 25.03.2026 | 01.07.2026 | 2026_027 |
 
 [^1]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 [^2]: Heute: Amt für Lebensmittelsicherheit und Veterinärwesen.
