@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Convenzione internazionale del 1<sup>o</sup> novembre 1974 per la salvaguardia della vita umana in mare"
 lang: "it"
-version: "2026-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20260414/it/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20260414-it-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20260701/it/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20260701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale del 1974<br>per la salvaguardia della vita umana in m
 
 Conchiusa a Londra il 1<sup>o</sup> novembre 1974<br>Approvata dall’Assemblea federale il 9 giugno 1981[^1]<br>Ratificata con strumenti scambiati dalla Svizzera il 1<sup>o</sup> ottobre 1981<br>Entrata in vigore per la Svizzera il 1<sup>o</sup> gennaio 1982
 
-(Stato 14 aprile 2026)
+(Stato 1° luglio 2026)
 
 I Governi contraenti,
 
@@ -346,13 +346,9 @@ Campo d’applicazione il 14 aprile 2026
 | Venezuela | 29 marzo | 1983 | 29 giugno | 1983 |
 | Vietnam | 18 dicembre | 1990 A | 18 marzo | 1991 |
 | Yemen | 6 marzo | 1979 A | 25 maggio | 1980 |
-| * Riserve e dichiarazioni. <br>Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Dal 24 ago. 1999 al 19 dic. 1999, la Convenzione era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999, la Convenzione è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
-| <sup>b</sup> Dal 24 ago. 1999 al 19 dic. 1999, la Convenzione era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999, la Convenzione è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
-| <sup>c</sup> La Conv. non si applica a Tokelau |  |  |  |  |
-| <sup>d</sup> Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni. <br>Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 24 ago. 1999 al 19 dic. 1999, la Convenzione era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999, la Convenzione è applicabile anche alla RAS Macao dal 20 dic. 1999.<sup>b</sup> Dal 24 ago. 1999 al 19 dic. 1999, la Convenzione era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999, la Convenzione è applicabile anche alla RAS Macao dal 20 dic. 1999.<sup>c</sup> La Conv. non si applica a Tokelau<sup>d</sup> Al Regno in Europa. |  |  |  |  |
 
 [^1]: RU 1982 125
 [^2]: RS 0.747.363.32
-[^3]: Questo all. ed i suoi emendamenti non sono pubblicati nella RU (RU 1984 256; 1985 1606; 1987 1050; 1990 595 596; 1993 2513; 1997 463; 2024 618; 2025 286, 847). Possono essere consultati in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Lì viene aggiornato nelle risoluzioni del comitato competente dell’OMI. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 33, 4010 Basilea.
+[^3]: Questo all. ed i suoi emendamenti non sono pubblicati nella RU (RU 1984 256; 1985 1606; 1987 1050; 1990 595 596; 1993 2513; 1997 463; 2024 618; 2025 286, 847; 2026 397). Possono essere consultati in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Lì viene aggiornato nelle risoluzioni del comitato competente dell’OMI. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 33, 4010 Basilea.
 [^4]: RS 0.120
