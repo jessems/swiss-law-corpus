@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/840"
 title: "Verordnung vom 18. November 2015 betreffend die Aufsicht über die soziale Krankenversicherung (Krankenversicherungsaufsichtsverordnung, KVAV)"
 short: "KVAV"
 lang: "de"
-version: "2025-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20250715/de/xml/fedlex-data-admin-ch-eli-cc-2015-840-20250715-de-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2015-840-20260701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>betreffend die Aufsicht über die soziale Krankenversicherung
 
 (Krankenversicherungsaufsichtsverordnung, KVAV)
 
-vom 18. November 2015 (Stand am 15. Juli 2025)
+vom 18. November 2015 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -48,11 +48,15 @@ Als Versicherungsgruppe gilt eine Gruppe von zwei oder mehreren Unternehmen, die
 
 <sup>2</sup> Private Versicherungsunternehmen müssen im Gesuch belegen, dass sie über eine Bewilligung zur Aufnahme der Versicherungstätigkeit nach dem Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^4] verfügen.
 
+###### Art. 3a[^5] Übertragung von wesentlichen Aufgaben
+
+Als Übertragung von wesentlichen Aufgaben im Sinne von Artikel 7 Absatz 2 Buchstabe l KVAG gelten namentlich die Leistungsüberprüfung, das Inkasso, das Rechnungswesen und die Policenverwaltung.
+
 ###### Art. 4 Befreiung von der Pflicht nach Artikel 5 Buchstabe g KVAG
 
 <sup>1</sup>
 
-Ein Versicherer kann ausnahmsweise von der Pflicht, die soziale Krankenversicherung auch versicherungspflichtigen Personen anzubieten, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen, ganz oder teilweise befreit werden, wenn er:[^5]
+Ein Versicherer kann ausnahmsweise von der Pflicht, die soziale Krankenversicherung auch versicherungspflichtigen Personen anzubieten, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen, ganz oder teilweise befreit werden, wenn er:[^6]
 
 - a. weniger als 500 000 Personen versichert;
 - b. in keinem oder nur in einem Teil dieser Staaten die soziale Krankenversicherung durchführen will; und
@@ -68,11 +72,11 @@ Die Bewilligung zur Durchführung der sozialen Krankenversicherung wird auf den 
 
 Ist bei einem Versicherer während zwei Jahren niemand versichert, so gilt die Versicherungstätigkeit als beendet. Die Aufsichtsbehörde entzieht dem Versicherer die Bewilligung zur Durchführung der sozialen Krankenversicherung und verfügt seine Entlassung aus der Aufsicht.
 
-###### Art. 7 Fristen bei Änderungen des Geschäftsplans
+###### Art. 7[^7] Fristen bei Änderungen des Geschäftsplans
 
-<sup>1</sup> Gesuche um Änderung des örtlichen Tätigkeitsbereichs, neue Bestimmungen über die besonderen Versicherungsformen in der obligatorischen Krankenpflegeversicherung und über die freiwillige Taggeldversicherung sowie die allgemeinen Versicherungsbedingungen müssen fünf Monate vor Beginn ihrer Gültigkeit bei der Aufsichtsbehörde eingereicht werden. Die Aufsichtsbehörde kann diese Frist verkürzen.
+<sup>1</sup> Gesuche um Änderung der Elemente des Geschäftsplans nach Artikel 7 Absatz 2 Buchstaben k und n KVAG müssen bis zum 30. Juni bei der Aufsichtsbehörde eingereicht werden. Die Änderungen werden auf den Beginn des nächsten Kalenderjahres wirksam. Die Aufsichtsbehörde kann ausnahmsweise einen anderen Beginn der Wirksamkeit bewilligen. Das entsprechende Gesuch muss fünf Monate vor dem gewünschten Beginn der Wirksamkeit eingereicht werden.
 
-<sup>2</sup> Verträge oder sonstige Absprachen zur Übertragung von wesentlichen Aufgaben, namentlich der Leistungsprüfung, dem Inkasso, dem Rechnungswesen und der Policenverwaltung, müssen zwei Monate vor Beginn ihrer Gültigkeit bei der Aufsichtsbehörde eingereicht werden.
+<sup>2</sup> Gesuche um Änderung der Elemente des Geschäftsplans nach Artikel 7 Absatz 2 Buchstabe l KVAG müssen zwei Monate vor dem gewünschten Beginn der Wirksamkeit bei der Aufsichtsbehörde eingereicht werden.
 
 ###### Art. 8 Änderungen der rechtlichen Struktur, Vermögensübertragung und Übertragung des Versichertenbestandes
 
@@ -103,7 +107,7 @@ Die Reserven eines um Bewilligung ersuchenden Versicherers müssen mindestens ac
 
 <sup>3</sup> Der Wert der Verpflichtungen ist nach anerkannten versicherungsmathematischen Methoden möglichst genau zu schätzen.
 
-<sup>4</sup> Bei der Ermittlung des Werts der Aktiven und des Werts der Verpflichtungen werden die Bilanzpositionen des Versicherungsgeschäfts nach dem Versicherungsvertragsgesetz vom 2. April 1908[^6] (VVG) nicht berücksichtigt.
+<sup>4</sup> Bei der Ermittlung des Werts der Aktiven und des Werts der Verpflichtungen werden die Bilanzpositionen des Versicherungsgeschäfts nach dem Versicherungsvertragsgesetz vom 2. April 1908[^8] (VVG) nicht berücksichtigt.
 
 <sup>5</sup> Das Eidgenössische Departement des Innern (EDI) kann festlegen, wie die Aktiven und die Verpflichtungen zu bewerten sind.
 
@@ -181,7 +185,7 @@ Der Versicherer teilt der Aufsichtsbehörde bis zum 31. März den auf das Ende d
 
 <sup>4</sup> Die Aufsichtsbehörde kann Forderungen aus Rückversicherungsverträgen auf Antrag ganz oder teilweise zur Bestellung des gebundenen Vermögens zulassen, sofern der Rückversicherer diese Forderungen mit seinem gebundenen Vermögen sicherstellt.
 
-<sup>5</sup> Versicherer, welche sowohl die soziale Krankenversicherung als auch Versicherungen nach dem VVG[^7] anbieten, haben das gebundene Vermögen der sozialen Krankenversicherung als solches zu kennzeichnen.
+<sup>5</sup> Versicherer, welche sowohl die soziale Krankenversicherung als auch Versicherungen nach dem VVG[^9] anbieten, haben das gebundene Vermögen der sozialen Krankenversicherung als solches zu kennzeichnen.
 
 ###### Art. 19 Geeignete Anlagen
 
@@ -193,7 +197,7 @@ Folgende Anlagen gelten als geeignet:
 - b. andere Forderungen, die auf einen festen Geldbetrag lauten, als diejenigen nach Buchstabe a, namentlich Anleihensobligationen, Optionsanleihen, Wandelanleihen und Pfandbriefe;
 - c. sofern an einer Börse oder an einem anderen geregelten, dem Publikum offenstehenden Markt gehandelt und kurzfristig veräusserbar, Aktien, Partizipations- und Genussscheine, Anteilscheine von Genossenschaften und andere Kapitalbeteiligungen;
 - d. Wohn- und Geschäftsliegenschaften im Allein- oder Miteigentum, einschliesslich des selbstgenutzten Verwaltungsraums;
-- e.[^8]
+- e.[^10]
   Anteile an kollektiven Kapitalanlagen, deren Anlagen im Konkurs als Sondervermögen ab- oder aussonderbar sind, sofern:
   - 1. sie jederzeit veräussert werden können,
   - 2. die kollektive Kapitalanlage direkt oder indirekt nur in Anlagen nach den Buchstaben a–d investiert, und
@@ -215,7 +219,7 @@ Folgende Anlagen gelten als geeignet:
 
 Anlagen des gebundenen Vermögens, die eine der folgenden Begrenzungen überschreiten, gelten als ungeeignet, es sei denn, sie sind mit derivativen Finanzinstrumenten nach Artikel 19 Absatz 1 Buchstabe f effektiv abgesichert:
 
-- a. alle Anlagen: 5 Prozent des gebundenen Vermögens je Schuldnerin; bei Anlagen nach Artikel 19 Absatz 1 Buchstabe a 20 Prozent des gebundenen Vermögens je Schuldnerin, sofern eine Bank nach dem Bankengesetz vom 8. November 1934[^9] Schuldnerin ist;
+- a. alle Anlagen: 5 Prozent des gebundenen Vermögens je Schuldnerin; bei Anlagen nach Artikel 19 Absatz 1 Buchstabe a 20 Prozent des gebundenen Vermögens je Schuldnerin, sofern eine Bank nach dem Bankengesetz vom 8. November 1934[^11] Schuldnerin ist;
 - b. in Anlagen nach Artikel 19 Absatz 1 Buchstabe c: 25 Prozent des gebundenen Vermögens;
 - c.
   in Anlagen nach Artikel 19 Absatz 1 Buchstabe d: 25 Prozent des gebundenen Vermögens, wobei der Versicherer:
@@ -280,13 +284,13 @@ Aus dem Erlös des gebundenen Vermögens werden vorweg die Ansprüche aus den Ve
 
 <sup>2</sup> Die Kosten im Sinne von Artikel 16 Absatz 3 KVAG umfassen sämtliche Kosten, die dem Versicherer im entsprechenden Kanton entstehen, abzüglich eines Anteils an den Kapitalerträgen.
 
-<sup>3</sup> Die Prämien der Versicherten mit Wohnort in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich decken die Kosten, die dem Versicherer für die Versicherten dieser Staaten insgesamt entstehen, abzüglich eines Anteils an den Kapitalerträgen. Bei der Festlegung der Prämien für die einzelnen Staaten beachtet der Versicherer die Kostenunterschiede zwischen den verschiedenen Staaten.[^10]
+<sup>3</sup> Die Prämien der Versicherten mit Wohnort in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich decken die Kosten, die dem Versicherer für die Versicherten dieser Staaten insgesamt entstehen, abzüglich eines Anteils an den Kapitalerträgen. Bei der Festlegung der Prämien für die einzelnen Staaten beachtet der Versicherer die Kostenunterschiede zwischen den verschiedenen Staaten.[^12]
 
 <sup>4</sup> Um den Anteil aus den Kapitalerträgen nach den Absätzen 2 und 3 zu bestimmen, darf der Versicherer nur die Erträge aus seinem Kapital verwenden, die den Prozentsatz, den er in den zehn letzten Jahren durchschnittlich erwirtschaftet hat, nicht überschreiten. Der Anteil wird entsprechend den geschätzten Prämieneinnahmen im jeweiligen Kanton oder im jeweiligen Staat festgelegt.
 
 <sup>5</sup> Reserven sind übermässig im Sinne von Artikel 16 Absatz 4 Buchstabe d KVAG, wenn die Deckung der Mindesthöhe der Reserven des Versicherers auch bei tieferen Reserven langfristig gewährleistet ist. Für die Beurteilung stützt sich die Aufsichtsbehörde auf den Geschäftsplan und die Angaben nach Artikel 12 Absatz 3.
 
-###### Art. 26[^11] Freiwilliger Abbau von Reserven
+###### Art. 26[^13] Freiwilliger Abbau von Reserven
 
 <sup>1</sup> Der Versicherer kann seine Reserven abbauen, sofern er am Ende des folgenden Kalenderjahres auch mit dem Abbau über geschätzte Reserven gemäss Artikel 12 Absatz 3 verfügt, die über der Mindesthöhe nach Artikel 11 Absatz 1 liegen.
 
@@ -304,7 +308,7 @@ Aus dem Erlös des gebundenen Vermögens werden vorweg die Ansprüche aus den Ve
 
 <sup>2</sup> Die Aufsichtsbehörde legt in einer Weisung fest, welche Unterlagen und Informationen den Prämientarifen beigelegt und nach welchen Standards sie übermittelt werden müssen.
 
-<sup>3</sup> Die Aufsichtsbehörde räumt den Kantonen eine Frist für ihre Stellungnahme nach Artikel 16 Absatz 6 KVAG ein; sie berücksichtigt dabei die Fristen nach Artikel 7 Absatz 2 des Bundesgesetzes vom 18. März 1994[^12] über die Krankenversicherung (KVG).
+<sup>3</sup> Die Aufsichtsbehörde räumt den Kantonen eine Frist für ihre Stellungnahme nach Artikel 16 Absatz 6 KVAG ein; sie berücksichtigt dabei die Fristen nach Artikel 7 Absatz 2 des Bundesgesetzes vom 18. März 1994[^14] über die Krankenversicherung (KVG).
 
 <sup>4</sup> Sie genehmigt die Prämientarife für ein Kalenderjahr. Bestehen aufgrund der eingereichten Unterlagen Zweifel, dass die Prämien die Anforderungen nach Artikel 16 KVAG erfüllen, so kann sie einen Prämientarif für eine unterjährige Dauer genehmigen. Der Versicherer teilt den Versicherten diese Genehmigungsdauer zusammen mit der neuen Prämie mit.
 
@@ -324,35 +328,39 @@ Die Artikel 25, 26, 27 Absätze 1, 2 und 4 sowie 28 sind sinngemäss auf die Pr�
 
 Die kumulierten Kosten eines Versicherers entsprechen seinen gesamten Kosten in einem Jahr.
 
-###### Art. 30a[^13] Deutlich höhere Prämieneinnahmen
+###### Art. 30a[^15] Deutlich höhere Prämieneinnahmen
 
 <sup>1</sup> Die Prämieneinnahmen liegen deutlich über den kumulierten Kosten, wenn der Unterschied zwischen dem erwarteten Verhältnis zwischen Kosten und Prämieneinnahmen und dem effektiven Verhältnis zwischen Kosten und Prämieneinnahmen die Standardabweichung überschreitet.
 
 <sup>2</sup> Die Standardabweichung wird für jeden Versicherer und Kanton gemäss der im Anhang 1 festgelegten Formel berechnet.
 
-###### Art. 30b[^14] Für den Ausgleich von zu hohen Prämieneinnahmen massgebender Versichertenbestand
+###### Art. 30b[^16] Für den Ausgleich von zu hohen Prämieneinnahmen massgebender Versichertenbestand
 
-Der Versicherer kann die zu hohen Prämieneinnahmen in einem Kanton ausgleichen, wenn sein Versichertenbestand in diesem Kanton über dem im Sinne von Artikel 91 Absatz 1 KVV[^15] definierten sehr kleinen Bestand liegt.
+Der Versicherer kann die zu hohen Prämieneinnahmen in einem Kanton ausgleichen, wenn sein Versichertenbestand in diesem Kanton über dem im Sinne von Artikel 91 Absatz 1 KVV[^17] definierten sehr kleinen Bestand liegt.
 
 ###### Art. 31 Beurteilung der wirtschaftlichen Situation des Versicherers
 
 Der Versicherer ist in einer wirtschaftlichen Situation, die den Ausgleich von zu hohen Prämieneinnahmen ermöglicht, wenn er nach dem Ausgleich über Reserven von mehr als 150 Prozent der Mindesthöhe nach Artikel 11 Absatz 1 verfügt.
 
+###### Art. 31a[^18] Aufschlüsselung des Prämienausgleichs auf die Versicherten
+
+Der Prämienausgleich wird nach einem angemessenen, vom Versicherer bestimmten Schlüssel auf die Versicherten verteilt (Rückvergütungsbetrag).
+
 ###### Art. 32 Verfahren
 
 <sup>1</sup> Die Aufsichtsbehörde legt in einer Weisung fest, welche Unterlagen und Informationen dem Genehmigungsantrag nach Artikel 17 Absatz 1 KVAG beigelegt werden müssen.
 
-<sup>2</sup> Sie teilt den betreffenden Kantonen ihren Entscheid mit.
+<sup>2</sup> Sie teilt den betreffenden Kantonen den Entscheid zum Genehmigungsantrag des Versicherers mit. Im Falle der Genehmigung teilt sie insbesondere die Höhe des Prämienausgleichs und den Rückvergütungsbetrag pro versicherte Person mit.[^19]
 
-###### Art. 33 Modalitäten der Rückerstattung
+###### Art. 33[^20] Modalitäten der Rückerstattung
 
-<sup>1</sup> Der von der Aufsichtsbehörde genehmigte Ausgleichsbetrag wird nach einem angemessenen, vom Versicherer bestimmten Schlüssel auf die Versicherten verteilt.
+<sup>1</sup> Erfolgt die Rückerstattung an die Versicherten (Art. 18 Abs. 1 KVAG), so teilt der Versicherer den Versicherten den Rückvergütungsbetrag nach Artikel 31*a* mit.
 
-<sup>2</sup> Der Versicherer teilt den Versicherten den Betrag der Rückvergütung nach Artikel 18 KVAG mit.
+<sup>2</sup> Er zieht den Rückvergütungsbetrag von den geschuldeten Prämien ab und weist ihn auf der entsprechenden Prämienrechnung gesondert aus. Er kann dem Versicherten den Betrag auch separat ausrichten.
 
-<sup>3</sup> Er zieht den Rückvergütungsbetrag von den geschuldeten Prämien ab und weist ihn auf der entsprechenden Prämienrechnung gesondert aus. Er kann dem Versicherten den Betrag auch separat ausrichten.
+<sup>3</sup> Er kann den Rückvergütungsbetrag mit ihm geschuldeten Prämien oder Kostenbeteiligungen verrechnen.
 
-<sup>4</sup> Der Versicherer kann den Rückvergütungsbetrag mit ihm geschuldeten Prämien oder Kostenbeteiligungen verrechnen.
+<sup>4</sup> Erfolgt die Rückerstattung an den Kanton (Art. 18 Abs. 2 KVAG), so teilt er dem Kanton den gesamten Betrag mit, auf den er nach Artikel 18 Absatz 2 KVAG Anspruch hat.
 
 ## 7. Abschnitt: Verwaltungskosten
 
@@ -364,15 +372,15 @@ Die Verwaltungskosten der Krankenversicherung werden entsprechend dem tatsächli
 - b. Taggeldversicherung;
 - c. Zusatzversicherungen und weitere Versicherungsarten.
 
-###### Art. 35 Werbekosten[^16]
+###### Art. 35 Werbekosten[^21]
 
-<sup>1</sup> …[^17]
+<sup>1</sup> …[^22]
 
 <sup>2</sup> Als Werbekosten gelten namentlich alle Aufwendungen für die Akquisition von Versicherten, unabhängig vom gewählten Werbekanal und Werbemittel.
 
-<sup>3</sup> …[^18]
+<sup>3</sup> …[^23]
 
-# 3a. Kapitel:[^19] Versicherungsvermittlertätigkeit
+# 3a. Kapitel:[^24] Versicherungsvermittlertätigkeit
 
 ###### Art. 35a Vereinbarung zwischen Versicherern
 
@@ -382,7 +390,7 @@ Die Verwaltungskosten der Krankenversicherung werden entsprechend dem tatsächli
 
 ###### Art. 35b Allgemeinverbindlichkeit von Regelungen der Vereinbarung zwischen Versicherern
 
-Die im Anhang 2 aufgeführten Regelungen der Branchenvereinbarung zwischen Santésuisse und Curafutura vom 22. März 2024[^20] betreffend die Qualität der Beratung und die Entschädigung an die Vermittler in der Kundenwerbung sind für sämtliche Versicherer allgemeinverbindlich.
+Die im Anhang 2 aufgeführten Regelungen der Branchenvereinbarung zwischen Santésuisse und Curafutura vom 22. März 2024[^25] betreffend die Qualität der Beratung und die Entschädigung an die Vermittler in der Kundenwerbung sind für sämtliche Versicherer allgemeinverbindlich.
 
 ###### Art. 35c Verstösse gegen allgemeinverbindliche Regelungen
 
@@ -467,7 +475,7 @@ Die Dokumentation umfasst insbesondere die folgenden Punkte:
 
 <sup>1</sup> Der Versicherer muss sein Vermögen sorgfältig anlegen, verwalten und überwachen.
 
-<sup>2</sup> Als Vermögen gelten alle Werte, ausgenommen die Werte des Versicherungsgeschäfts nach dem VVG[^21].
+<sup>2</sup> Als Vermögen gelten alle Werte, ausgenommen die Werte des Versicherungsgeschäfts nach dem VVG[^26].
 
 <sup>3</sup> Der Versicherer achtet auf die Sicherheit und die Nachhaltigkeit der Anlagen, gewährleistet die erforderliche Liquidität und verteilt das Risiko bezüglich Anlagekategorien, Regionen, Wirtschaftszweigen und Schuldnerinnen angemessen.
 
@@ -542,11 +550,11 @@ Folgende Anlagen gelten nicht als riskant:
 
 ###### Art. 50 Geschäftsbericht
 
-<sup>1</sup> Der Geschäftsbericht richtet sich nach den Bestimmungen der Stiftung für Fachempfehlungen zur Rechnungslegung «Swiss GAAP FER»[^22]. Er setzt sich aus dem Jahresbericht und der Jahresrechnung (Bilanz, Erfolgsrechnung, Geldflussrechnung, Eigenkapitalnachweis und Anhang) zusammen. Das BAG legt die anwendbare Fassung der Swiss GAAP FER fest.[^23]
+<sup>1</sup> Der Geschäftsbericht richtet sich nach den Bestimmungen der Stiftung für Fachempfehlungen zur Rechnungslegung (Swiss GAAP FER)[^27]. Er setzt sich aus dem Jahresbericht und der Jahresrechnung (Bilanz, Erfolgsrechnung, Geldflussrechnung, Eigenkapitalnachweis und Anhang) zusammen. Das BAG legt die anwendbare Fassung der Swiss GAAP FER fest.[^28]
 
 <sup>2</sup> Das BAG kann zusätzliche besondere Anforderungen festlegen. Wenn es dies tut, kann der Versicherer entscheiden, ob er die Swiss GAAP FER oder die durch die besonderen Anforderungen ergänzten Swiss GAAP FER anwendet.
 
-<sup>3</sup> Im Geschäftsbericht werden die Eckdaten nach Versicherungsart im Sinne von Artikel 1*a* Absatz 1 KVG[^24] und die Kennzahlen nach Artikel 28*b* KVV[^25] aufgeführt.
+<sup>3</sup> Im Geschäftsbericht werden die Eckdaten nach Versicherungsart im Sinne von Artikel 1*a* Absatz 1 KVG[^29] und die Kennzahlen nach Artikel 28*b* KVV[^30] aufgeführt.
 
 <sup>4</sup> Der Versicherer veröffentlicht den Geschäftsbericht spätestens am 30. Juni des auf das Geschäftsjahr folgenden Jahres.
 
@@ -554,13 +562,13 @@ Folgende Anlagen gelten nicht als riskant:
 
 <sup>1</sup> Das BAG legt besondere Anforderungen an den aufsichtsrechtlichen Jahresabschluss fest.
 
-<sup>2</sup> Der aufsichtsrechtliche Jahresabschluss richtet sich nach den nach Absatz 1 durch besondere Anforderungen ergänzten Swiss GAAP FER[^26].
+<sup>2</sup> Der aufsichtsrechtliche Jahresabschluss richtet sich nach den nach Absatz 1 durch besondere Anforderungen ergänzten Swiss GAAP FER[^31].[^32]
 
 <sup>3</sup> Der Versicherer stellt den aufsichtsrechtlichen Jahresabschluss der Aufsichtsbehörde bis zum 31. März des auf das Geschäftsjahr folgenden Jahres zu.
 
 ###### Art. 52 Externe Revisionsstelle
 
-<sup>1</sup> Soweit das KVAG, diese Verordnung oder die Weisungen der Aufsichtsbehörde keine besonderen Vorschriften für die Versicherer enthalten, sind die Bestimmungen des Obligationenrechts[^27] (OR) über die Revisionsstelle bei Aktiengesellschaften anwendbar.
+<sup>1</sup> Soweit das KVAG, diese Verordnung oder die Weisungen der Aufsichtsbehörde keine besonderen Vorschriften für die Versicherer enthalten, sind die Bestimmungen des Obligationenrechts[^33] (OR) über die Revisionsstelle bei Aktiengesellschaften anwendbar.
 
 <sup>2</sup> Die Verantwortlichkeit der externen Revisionsstelle richtet sich nach den Vorschriften des Aktienrechts.
 
@@ -572,7 +580,7 @@ Folgende Anlagen gelten nicht als riskant:
 
 <sup>1</sup> Die externe Revisionsstelle prüft den aufsichtsrechtlichen und den statutarischen Jahresabschluss sowie das gebundene Vermögen nach den Grundsätzen der ordentlichen Revision.
 
-<sup>2</sup> Die Aufsichtsbehörde kann die externe Revisionsstelle damit beauftragen, zu kontrollieren, ob das interne Kontrollsystem oder Teile davon wirksam und der Grösse und der Komplexität des Unternehmens angepasst sind.[^28]
+<sup>2</sup> Die Aufsichtsbehörde kann die externe Revisionsstelle damit beauftragen, zu kontrollieren, ob das interne Kontrollsystem oder Teile davon wirksam und der Grösse und der Komplexität des Unternehmens angepasst sind.[^34]
 
 <sup>3</sup> Die externe Revisionsstelle kann vor Ort Zwischenrevisionen durchführen, namentlich wenn Zweifel an der ordnungsgemässen Rechnungsführung und Verwaltung bestehen.
 
@@ -582,8 +590,8 @@ Folgende Anlagen gelten nicht als riskant:
 
 Die externe Revisionsstelle erstellt jährlich:
 
-- a. einen Bericht über den Jahresabschluss nach den Bestimmungen von Swiss GAAP FER[^29];
-- b. einen umfassenden Bericht zuhanden des Verwaltungsorgans nach den Bestimmungen des OR[^30] und den Weisungen der Aufsichtsbehörde;
+- a.[^35] einen Bericht über den Jahresabschluss nach den Bestimmungen von Swiss GAAP FER[^36];
+- b. einen umfassenden Bericht zuhanden des Verwaltungsorgans nach den Bestimmungen des OR[^37] und den Weisungen der Aufsichtsbehörde;
 - c. einen Bericht über den aufsichtsrechtlichen Jahresabschluss nach den Weisungen der Aufsichtsbehörde.
 
 <sup>2</sup> Sie stellt ihre Berichte der Aufsichtsbehörde und der internen Revisionsstelle zu.
@@ -630,7 +638,7 @@ Die Bewilligung zur Durchführung der Rückversicherung wird auf den Beginn eine
 
 ###### Art. 61 Gleichbehandlung der Versicherten und Schutz vorMissbrauch
 
-<sup>1</sup> Der Versicherer hat alle Versicherten gleich zu behandeln, ohne Unterscheidung des Gesundheitszustandes oder eines Indikators dafür, insbesondere in Bezug auf die Aufnahme in die Versicherung, die Wahl der Versicherungsform, die Mitteilungen an die Versicherten sowie die Frist, innerhalb deren die Leistungen vergütet werden.
+<sup>1</sup> Der Versicherer hat alle Versicherten gleich zu behandeln, ohne Unterscheidung des Gesundheitszustandes oder eines Indikators dafür, insbesondere in Bezug auf die Aufnahme in die Versicherung, die Wahl der Versicherungsform, die Mitteilungen an die Versicherten mit Ausnahme der gezielten Informationen nach Artikel 56*a* KVG[^38], sowie die Frist, innerhalb deren die Leistungen vergütet werden.[^39]
 
 <sup>2</sup>
 
@@ -659,13 +667,13 @@ Die Aufsichtsbehörde und die FINMA koordinieren ihre Aufsichtstätigkeiten, wen
 
 <sup>2</sup> Die Aufsichtsbehörde und die FINMA können ihre Aufsichtstätigkeiten auch im Rahmen eines regelmässigen Informationsaustauschs über die ihrer Aufsicht unterstellten Rechtsträger koordinieren.
 
-###### Art. 62a[^31] Daten der Versicherer
+###### Art. 62a[^40] Daten der Versicherer
 
 <sup>1</sup>
 
 Die Daten, die von den Versicherern nach Artikel 35 Absatz 2 KVAG pro versicherte Person weitergegeben werden müssen, dienen dazu:
 
-- a. die einheitliche Anwendung des KVG[^32] und des KVAG zu überwachen;
+- a. die einheitliche Anwendung des KVG[^41] und des KVAG zu überwachen;
 - b. die Gleichbehandlung der Versicherten sicherzustellen;
 - c. sicherzustellen, dass die Prämienunterschiede den kantonalen und regionalen Kostenunterschieden entsprechen und die Mittel der sozialen Krankenversicherung ausschliesslich zu deren Zwecken eingesetzt werden;
 - d. die Prämien der Versicherer zu überprüfen und sicherzustellen, dass die angewandte Prämie der genehmigten Prämie entspricht;
@@ -680,11 +688,11 @@ Die Versicherer müssen der Aufsichtsbehörde zur Erfüllung der Aufgaben nach A
   soziodemografische Angaben:
   - 1. Verbindungscode,
   - 2. Alter, Geschlecht und Wohnort,
-  - 3. Risikogruppe nach Artikel 11 der Verordnung vom 19. Oktober 2016[^33] über den Risikoausgleich (VORA) und Einteilung der versicherten Person in eine pharmazeutische Kostengruppe nach Artikel 12 VORA;
+  - 3. Risikogruppe nach Artikel 11 der Verordnung vom 19. Oktober 2016[^42] über den Risikoausgleich (VORA) und Einteilung der versicherten Person in eine pharmazeutische Kostengruppe nach Artikel 12 VORA;
 - b.
   Angaben zur Versicherungsdeckung:
   - 1. Beginn und Ende der Deckungsperiode,
-  - 2. Prämieneigenschaften, wie örtlicher Tätigkeitsbereich des Versicherers, Prämienregion, Kategorie der besonderen Versicherungsformen nach den Artikeln 93–101 KVV[^34], Versicherungsform, Modellbezeichnung und dessen Abkürzung, Zugehörigkeit der versicherten Person zu einem Haushalt mit mehreren Kindern oder jungen Erwachsenen, Prämienstufe in der Bonusversicherung, Höhe der Franchise und Unfalldeckung,
+  - 2. Prämieneigenschaften, wie örtlicher Tätigkeitsbereich des Versicherers, Prämienregion, Kategorie der besonderen Versicherungsformen nach den Artikeln 93–101 KVV[^43], Versicherungsform, Modellbezeichnung und dessen Abkürzung, Zugehörigkeit der versicherten Person zu einem Haushalt mit mehreren Kindern oder jungen Erwachsenen, Prämienstufe in der Bonusversicherung, Höhe der Franchise und Unfalldeckung,
   - 3. Höhe der Prämie, mit und ohne Beitrag des Kantons, Prämienzuschlag nach Artikel 8 KVV, Prämienermässigungen und andere Abschläge,
   - 4. Angabe, ob die Versicherungsdeckung nach Artikel 3 Absatz 4 KVG sistiert ist oder nicht,
   - 5. Angabe, ob die versicherte Person dem Risikoausgleich unterstellt ist oder nicht,
@@ -692,7 +700,7 @@ Die Versicherer müssen der Aufsichtsbehörde zur Erfüllung der Aufgaben nach A
   - 7. Gesamtkosten der vergüteten Leistungen und die Kostenbeteiligung,
   - 8. für Versicherte mit einem Austritt in einem der Vorjahre: Austrittsdatum.
 
-<sup>3</sup> Sie müssen der Aufsichtsbehörde alle Daten, die sie aggregiert oder pro versicherte Person weitergeben müssen, elektronisch zur Verfügung stellen. Die Aufsichtsbehörde kann sie bei Erhebungsanpassungen auf Gesuch hin davon für eine befristete Zeit befreien, wenn ihnen die Lieferung aufgrund fehlender technischer Voraussetzungen nicht möglich ist.[^35]
+<sup>3</sup> Sie müssen der Aufsichtsbehörde alle Daten, die sie aggregiert oder pro versicherte Person weitergeben müssen, elektronisch zur Verfügung stellen. Die Aufsichtsbehörde kann sie bei Erhebungsanpassungen auf Gesuch hin davon für eine befristete Zeit befreien, wenn ihnen die Lieferung aufgrund fehlender technischer Voraussetzungen nicht möglich ist.[^44]
 
 <sup>4</sup> Die Versicherer müssen der Aufsichtsbehörde die Daten nach Absatz 3 korrekt, vollständig, fristgerecht und auf eigene Kosten liefern.
 
@@ -790,7 +798,7 @@ Die Änderung anderer Erlasse wird im Anhang 2 geregelt.
 
 Vor dem Zeitpunkt nach Absatz 4 müssen Versicherer, deren Reserven die Mindesthöhe nicht erreichen:
 
-- a. über Sicherheitsreserven nach Artikel 78 Absatz 4 KVV[^36] in deren Fassung vom 26. April 2006[^37] verfügen; und
+- a. über Sicherheitsreserven nach Artikel 78 Absatz 4 KVV[^45] in deren Fassung vom 26. April 2006[^46] verfügen; und
 - b. sofern bei ihnen weniger als 50 000 Personen in der obligatorischen Krankenpflegeversicherung versichert sind, über eine Rückversicherung verfügen.
 
 <sup>6</sup> Der Versicherer bringt der Aufsichtsbehörde das Anlagereglement innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung zur Kenntnis.
@@ -799,9 +807,9 @@ Vor dem Zeitpunkt nach Absatz 4 müssen Versicherer, deren Reserven die Mindesth
 
 <sup>8</sup> Er meldet der Aufsichtsbehörde Anlagen nach Artikel 46 Absatz 1 Buchstabe b, die bei Inkrafttreten dieser Verordnung bestehen, innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung.
 
-###### Art. 73a[^38] Übergangsbestimmung zur Änderung vom 14. August 2024
+###### Art. 73a[^47] Übergangsbestimmung zur Änderung vom 14. August 2024
 
-Für Beitrittsformulare, die bis zum 31. Dezember 2024 beim Versicherer eintreffen, darf die Tätigkeit der Versicherungsvermittlerinnen und -vermittler, die über einen Einzelarbeitsvertrag nach Artikel 319 OR[^39] an den Versicherer gebunden sind, bis zum 31. Januar 2025 nach bisherigem Recht entschädigt werden.
+Für Beitrittsformulare, die bis zum 31. Dezember 2024 beim Versicherer eintreffen, darf die Tätigkeit der Versicherungsvermittlerinnen und -vermittler, die über einen Einzelarbeitsvertrag nach Artikel 319 OR[^48] an den Versicherer gebunden sind, bis zum 31. Januar 2025 nach bisherigem Recht entschädigt werden.
 
 ###### Art. 74 Inkrafttreten
 
@@ -811,7 +819,7 @@ Anhang 1
 
 (Art. 30*a* Abs. 2)
 
-# Berechnungsformel für die Standardabweichung<sup>[^40]</sup>
+# Berechnungsformel für die Standardabweichung<sup>[^49]</sup>
 
 Anhang 2
 
@@ -819,7 +827,7 @@ Anhang 2
 
 # Allgemeinverbindliche Regelungen der Branchenvereinbarung
 
-Folgende Bestimmungen der Vereinbarung zwischen Santésuisse und Curafutura vom 22. März 2024[^41] betreffend die Qualität der Beratung und die Entschädigung an die Vermittler in der Kundenwerbung sind allgemeinverbindlich:
+Folgende Bestimmungen der Vereinbarung zwischen Santésuisse und Curafutura vom 22. März 2024[^50] betreffend die Qualität der Beratung und die Entschädigung an die Vermittler in der Kundenwerbung sind allgemeinverbindlich:
 
 ## 1. Verbot der Telefonwerbung bei Personen, die nie bei einem Versicherer versichert waren oder seit längerer Zeit nicht mehr versichert sind (Art. 19b Abs. 1 Bst. c KVAG)
 
@@ -883,47 +891,56 @@ Anhang 3
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^42]
+…[^51]
 
 [^1]: SR 832.12
 [^2]: Fassung gemäss Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
 [^3]: SR 832.102
 [^4]: SR 961.01
-[^5]: Fassung gemäss Ziff. I 6 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
-[^6]: SR 221.229.1
-[^7]: SR 221.229.1
-[^8]: Fassung gemäss Anhang Ziff. 7 der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
-[^9]: SR 952.0
-[^10]: Fassung gemäss Ziff. I 6 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
-[^11]: Fassung gemäss Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
-[^12]: SR 832.10
-[^13]: Eingefügt durch Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
-[^14]: Eingefügt durch Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
-[^15]: SR 832.102
-[^16]: Fassung gemäss Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
-[^17]: Aufgehoben durch Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, mit Wirkung seit 1. Sept. 2024 (AS 2024 425).
-[^18]: Aufgehoben durch Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, mit Wirkung seit 1. Sept. 2024 (AS 2024 425).
-[^19]: Eingefügt durch Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
-[^20]: Die Vereinbarung kann kostenlos eingesehen werden unter www.santesuisse.ch/fuer-versicherte/dienstleistungen/meldeformular-telefonwerbung und curafutura.ch/themen/krankenversicherung/vermittler/.
-[^21]: SR 221.229.1
-[^22]: Die Empfehlungen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zürich ( www.verlagskv.ch ).
-[^23]: Fassung gemäss Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
-[^24]: SR 832.10
-[^25]: SR 832.102
-[^26]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich ( www.verlagskv.ch ).
-[^27]: SR 220
-[^28]: Fassung gemäss Ziff. I der V vom 24. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 195).
-[^29]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich ( www.verlagskv.ch ).
-[^30]: SR 220
-[^31]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
-[^32]: SR 832.10
-[^33]: SR 832.112.1
-[^34]: SR 832.102
-[^35]: Die Berichtigung vom 15. Juli 2025 betrifft nur den italienischen Text (AS 2025 466).
-[^36]: SR 832.102
-[^37]: AS 2006 1717
-[^38]: Eingefügt durch Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
-[^39]: SR 220
-[^40]: Die Berechnungsformel für die Standardabweichung wird nach Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Sie kann unter: www.bag.admin.ch > Versicherungen > Krankenversicherung eingesehen werden.
-[^41]: Die Vereinbarung kann kostenlos eingesehen werden unter www.santesuisse.ch/fuer-versicherte/dienstleistungen/meldeformular-telefonwerbung und curafutura.ch/themen/krankenversicherung/vermittler/ .
-[^42]: Die Änderungen können unter AS 2015 5165 konsultiert werden.
+[^5]: Eingefügt durch Ziff. I der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
+[^6]: Fassung gemäss Ziff. I 6 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
+[^7]: Fassung gemäss Ziff. I der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
+[^8]: SR 221.229.1
+[^9]: SR 221.229.1
+[^10]: Fassung gemäss Anhang Ziff. 7 der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^11]: SR 952.0
+[^12]: Fassung gemäss Ziff. I 6 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
+[^13]: Fassung gemäss Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
+[^14]: SR 832.10
+[^15]: Eingefügt durch Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
+[^16]: Eingefügt durch Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
+[^17]: SR 832.102
+[^18]: Eingefügt durch Ziff. I der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
+[^19]: Fassung gemäss Ziff. I der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
+[^20]: Fassung gemäss Ziff. I der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
+[^21]: Fassung gemäss Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
+[^22]: Aufgehoben durch Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, mit Wirkung seit 1. Sept. 2024 (AS 2024 425).
+[^23]: Aufgehoben durch Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, mit Wirkung seit 1. Sept. 2024 (AS 2024 425).
+[^24]: Eingefügt durch Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
+[^25]: Die Vereinbarung kann kostenlos eingesehen werden unter: www.santesuisse.ch/fuer-versicherte/dienstleistungen/meldeformular-telefonwerbung und https://curafutura.ch/themen/krankenversicherung/vermittler/ .
+[^26]: SR 221.229.1
+[^27]: Die Empfehlungen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei: Verlag SKV, Reitergasse 9, Postfach, 8021 Zürich ( www.verlagskv.ch ).
+[^28]: Fassung gemäss Ziff. I der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
+[^29]: SR 832.10
+[^30]: SR 832.102
+[^31]: Die Empfehlungen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei: Verlag SKV, Reitergasse 9, Postfach, 8021 Zürich ( www.verlagskv.ch ).
+[^32]: Fassung gemäss Ziff. I der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
+[^33]: SR 220
+[^34]: Fassung gemäss Ziff. I der V vom 24. April 2024, in Kraft seit 1. Juli 2024 (AS 2024 195).
+[^35]: Fassung gemäss Ziff. I der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
+[^36]: Die Empfehlungen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei: Verlag SKV, Reitergasse 9, Postfach, 8021 Zürich ( www.verlagskv.ch ).
+[^37]: SR 220
+[^38]: SR 832.10
+[^39]: Fassung gemäss Ziff. I der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
+[^40]: Eingefügt durch Anhang Ziff. 1 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
+[^41]: SR 832.10
+[^42]: SR 832.112.1
+[^43]: SR 832.102
+[^44]: Die Berichtigung vom 15. Juli 2025 betrifft nur den italienischen Text (AS 2025 466).
+[^45]: SR 832.102
+[^46]: AS 2006 1717
+[^47]: Eingefügt durch Ziff. I 1 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
+[^48]: SR 220
+[^49]: Die Berechnungsformel für die Standardabweichung wird nach Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Sie kann unter: www.bag.admin.ch > Versicherungen > Krankenversicherung eingesehen werden.
+[^50]: Die Vereinbarung kann kostenlos eingesehen werden unter www.santesuisse.ch/fuer-versicherte/dienstleistungen/meldeformular-telefonwerbung und curafutura.ch/themen/krankenversicherung/vermittler/ .
+[^51]: Die Änderungen können unter AS 2015 5165 konsultiert werden.
