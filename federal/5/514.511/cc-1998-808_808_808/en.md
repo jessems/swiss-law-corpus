@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordinance of 25 February 1998 on War Material (War Material Ordinance, WMO)"
 short: "WMO"
 lang: "en"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20250301/en/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20250301-en-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20260701/en/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20260701-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on War Materiel
 
 (War Materiel Ordinance, WMO)
 
-of 25 February 1998 (Status as of 1 March 2025)
+of 25 February 1998 (Last amended on 1 July 2026)
 
 The Swiss Federal Council,
 
@@ -350,7 +350,7 @@ Applications that are pending when the amendments of 19 September 2014 come into
 
 ###### Art. 25 ...
 
-<sup>1</sup> and<sup>2</sup>...[^74]
+<sup>1 and<sup>2</sup></sup> ...[^74]
 
 <sup>3</sup> ...[^75]
 
@@ -399,8 +399,8 @@ Note:<br>The goods listed as the Annex to the War Materiel Ordinance originate f
 | ML 5 | Fire control equipment specially designed for military use, as follows, as well as specially designed components and accessories therefor a. weapons sights, bombing computers, gun laying equipment and weapon control systems;b. target acquisition, designation, range-finding, surveillance or tracking systems; detection or data merger devices (data merger) and sensor integration equipment. |
 | ML 6 | Armoured and other ground vehicles, and components therefor, specially designed or modified for military use Technical note:<br>The term «ground vehicles» in ML 6 also includes specially equipped trailers. Remarks:1. ML 6 includes:a. Armoured vehicles, with or without weapons, specifically designed or modified for military use (also includes armoured recovery vehicles);b. Other vehicles of any type that are specifically designed or modified for using weapons (e.g. combat vehicles, armed or unarmed, equipped with mountings for arms or equipment for mine laying or for the launching of munitions controlled under ML 4);c. Tracked vehicles that are specifically designed or modified for military use.2. The design or modification of the abovementioned ground vehicles for military use may entail a structural, electrical or mechanical modification, involving one or more specially designed components. Such components include:a. Pneumatic tyre casings designed to be bullet-proof or to run when deflated;b. Tyre inflation pressure control systems that can be operated from within a moving vehicle;c. armoured protection of vital parts (e.g. fuel tanks or vehicle cabins);d. special reinforcements for the mounting of weapons.3. ML 6 does not control civilian automobiles or trucks designed or modified for transporting money or valuables that have armoured or ballistic protection. |
 | ML 7 | Tear gases and other «riot control» agents: 1. CA: bromobenzyl cyanide (CAS-No. 5798-79-8); 2. CS: o- chlorobenzylidenemalononitrile (CAS-No. 2698-41-1); 3. CN: ω-chloroacetophenone (CAS-No. 532-27-4); 4. CR: Dibenz-b,f)1,4-oxazephine-b,f)1,4-oxazephine-(b,f)-1,4-oxazephine-(b,f)-1,4-oxazephine (CAS-No. 257-07-8). Remarks:1. The following are not controlled:a. ethyl bromoacetate;b. xylyl bromide;c. benzyl bromide;d. benzyl iodide;e. bromo acetone;f. cyanogen bromide;g. bromo methylethylketone;h. chloro acetone;i. ethyl iodoacetate;j. iodo acetone.2. Individually packaged tear gases or other irritants for personal self-defence purposes are not controlled. |
-| ML 8 | Military explosives and combustible agents, including fuels:a. Explosives and fuels that fulfil the following performance parameters:1. Explosives with a detonation velocity exceeding 8700 m/s or a detonation pressure exceeding 34 GPa (340 kbar);2. Organic explosives yielding a detonation pressure of 25 GPa (250 kbar) or more that will remain stable at temperatures of 250°C (523 K) or higher for periods of 5 min or longer;3. Solid propellants in UN Class 1.1 with a theoretical specific impulse (under standard conditions) of more than 250 seconds for non-metalised, or more than 270 seconds for aluminised compositions;4. Solid propellants in UN Class 1.3 with a theoretical specific impulse of more than 230 seconds for non-halogenised, 250 seconds for non-metalised, and 266 seconds for metalised compositions;5. Propellent powder with a force constant exceeding 1200 kJ/kg;6. Explosives, fuels or pyrotechnics that can sustain a steady-state linear burning rate of more than 38 mm/s at 6.89 MPa (68,9 bar) pressure and 21°C (294 K); or7. Elastomer modified cast double base propellants (EMCDB) with an extensibility at maximum stress of more than 5% at -40 °C (233 K);b. Military pyrotechnics;c. Other substances as follows:1. Aircraft fuels specially designed for military use;2. Military materials containing thickeners for hydrocarbon fuels specially developed for use in flame throwers or incendiary munitions, such as metal stearates or palmates (octal) (CAS-No. 637-12-7) and M1, M2, and M3 thickeners;3. Liquid oxidisers comprised of or containing inhibited red fuming nitric acid (IRFNA) or oxygen difluoride. Note:<br>Aircraft fuels that are controlled by ML 8.c.1. are finished products and not their constituents. |
-| ML 9 | Vessels of war and accessories as follows as well as components therefor, specially designed for military use:a. Combatant vessels or vessels (surface or underwater) specially designed or modified for offensive or defensive action, whether or not converted for non-military use, and regardless of current state of repair or operating condition or whether or not they contain weapons delivery systems or armour, as well as hulls or parts of hulls for such vessels;b. Engines as follows:1. Diesel engines specially designed for submarines, with both of the following characteristics:a. power output of 1.12 MW (1500 PS) or more; andb. rotary speed of 700 rpm or more;2. Electric motors specially designed for submarines, with all of the following characteristics:a. power output of more than 0.75 MW (1000 PS);b. quick reversing;c. liquid cooled; and d. totally enclosed;3. Non-magnetic diesel engines with a power output of 37.3 kW (50 PS) or more and with a non-magnetic content of more than 75% of the total mass. |
+| ML 8 | Military explosives and combustible agents, including fuels:a. Explosives and fuels that fulfil the following performance parameters:1. Explosives with a detonation velocity exceeding 8700 m/s or a detonation pressure exceeding 34 GPa (340 kbar),2. Organic explosives yielding a detonation pressure of 25 GPa (250 kbar) or more that will remain stable at temperatures of 250°C (523 K) or higher for periods of 5 min or longer,3. Solid propellants in UN Class 1.1 with a theoretical specific impulse (under standard conditions) of more than 250 seconds for non-metalised, or more than 270 seconds for aluminised compositions,4. Solid propellants in UN Class 1.3 with a theoretical specific impulse of more than 230 seconds for non-halogenised, 250 seconds for non-metalised, and 266 seconds for metalised compositions,5. Propellent powder with a force constant exceeding 1200 kJ/kg,6. Explosives, fuels or pyrotechnics that can sustain a steady-state linear burning rate of more than 38 mm/s at 6.89 MPa (68,9 bar) pressure and 21°C (294 K), or7. Elastomer modified cast double base propellants (EMCDB) with an extensibility at maximum stress of more than 5% at -40 °C (233 K);b. Military pyrotechnics;c. Other substances as follows:1. Aircraft fuels specially designed for military use,2. Military materials containing thickeners for hydrocarbon fuels specially developed for use in flame throwers or incendiary munitions, such as metal stearates or palmates (octal) (CAS-No. 637-12-7) and M1, M2, and M3 thickeners,3. Liquid oxidisers comprised of or containing inhibited red fuming nitric acid (IRFNA) or oxygen difluoride. Note:<br>Aircraft fuels that are controlled by ML 8.c.1. are finished products and not their constituents. |
+| ML 9 | Vessels of war and accessories as follows as well as components therefor, specially designed for military use:a. Combatant vessels or vessels (surface or underwater) specially designed or modified for offensive or defensive action, whether or not converted for non-military use, and regardless of current state of repair or operating condition or whether or not they contain weapons delivery systems or armour, as well as hulls or parts of hulls for such vessels;b. Engines as follows:1. Diesel engines specially designed for submarines, with both of the following characteristics:a. power output of 1.12 MW (1500 PS) or more, andb. rotary speed of 700 rpm or more,2. Electric motors specially designed for submarines, with all of the following characteristics:a. power output of more than 0.75 MW (1000 PS),b. quick reversing,c. liquid cooled, and d. totally enclosed;3. Non-magnetic diesel engines with a power output of 37.3 kW (50 PS) or more and with a non-magnetic content of more than 75% of the total mass. |
 | ML 10 | Aircraft, unmanned aircraft, aero-engines, aircraft equipment, related equipment and components, specially designed or modified for military use, as follows:a. Combat aircraft and helicopters and specially designed components therefor;b. Other aircraft, specially designed or modified for military use;c. Aero-engines for aircraft under letters a and b above and specially designed components therefor;d. Unmanned aircraft including remotely piloted air vehicles (RPVs) and autonomous, programmable vehicles, specially designed or modified for military use, as well as their launchers, ground support equipment and related equipment for command and control. Notes:1. ML 10.b. does not control aircraft or variants of such aircraft that are specially designed for military use that:a. are not configured for military use and are not fitted with technical equipment or attachments that are specially designed or modified for military use; andb. have been certified for civil use by a civil aviation authority in a participating state.2. ML 10.c. does not control:a. Aero-engines designed or modified for military use that have been certified by the civil aviation authority of a participating state for use in civil aircraft, as well as specially designed components therefor;b. reciprocating engines or specially designed components therefor.3. The control in ML 10.b. and ML 10.c. on specially designed components and related equipment for non-military aircraft or aero-engines modified for military use applies only to those military components and related military equipment required for the modification for military use.4. ML 10.d does not include reconnaissance drones. |
 | ML 11 | Electronic equipment specially designed for military use not controlled elsewhere in this list, and specially designed components therefor Note: ML 11 includes the following:a. Equipment for electronic countermeasures (ECM) and electronic counter-countermeasure equipment (ECCM), including electronic jamming and counter-jamming equipment, i.e. equipment designed to introduce extraneous signals or erroneous signals into radar or radio communication receivers or otherwise hinder the reception, operation or effectiveness of adversary receivers including their countermeasures equipment;b. Equipment for underwater countermeasures including acoustic and magnetic jamming and decoy that introduce extraneous signals or erroneous signals into sonar receivers. |
 | ML 12 | High velocity kinetic energy weapon systems as follows, as well as specially designed components therefor: Kinetic energy weapon systems specially designed for the destruction or defence against (mission abort) of a target. Notes:1. ML 12 includes the following when specially designed for kinetic energy weapons systems:a. Launch propulsion systems capable of accelerating masses larger than 1 g to velocities in excess of 1.6 km/s in single rapid fire modes;b. Prime power, electric armour, energy storage, thermal management, conditioning, switching or fuel handling equipment, electrical interfaces between power supply, gun and other tower electric drive functions;c. target acquisition, tracking, fire control or damage assessment systems;d. homing seeker, guidance or divert propulsion (lateral acceleration) systems for projectiles.2. ML 12 controls systems using any of the following methods of propulsion:a. electromagnetic;b. electrothermal;c. plasma;d. light gas; ore. chemical (when used in combination with any of the above).3. ML 12 does not control the technology for magnetic induction in the permanent propulsion of civil transport systems.4. Weapons that use sub-calibre ammunition or work solely by chemical propulsion, and ammunition therefor: see ML 1, ML 2, ML 3 and ML 4. |
@@ -417,27 +417,43 @@ Note:<br>The goods listed as the Annex to the War Materiel Ordinance originate f
 
 Annex 2
 
-(Art. 6 and 7)
+(Art. 6 para. 2, 7, 9*e* para. 2)
 
-# List of countries where no specific licences are required in terms of Articles 6 and 7 WMO
+# List of states for which no specific licences are required
 
 Argentina
+
+Austria
 
 Australia
 
 Belgium
 
+Bulgaria
+
+Canada
+
+Croatia
+
+Cyprus
+
+Czechia
+
 Denmark
 
-Germany
+Estonia
 
 Finland
 
 France
 
+Germany
+
 Greece
 
-Great Britain
+Hungary
+
+Iceland
 
 Ireland
 
@@ -445,31 +461,37 @@ Italy
 
 Japan
 
-Canada
+Latvia
+
+Lithuania
 
 Luxembourg
 
-New Zealand
+Malta
 
 Netherlands
 
-Norway
+New Zealand
 
-Austria
+Norway
 
 Poland
 
 Portugal
 
-Sweden
+Romania
+
+Slovakia
+
+Slovenia
 
 Spain
 
-Czech Republic
+Sweden
 
-Hungary
+United Kingdom
 
-USA
+United States
 
 Annex 3
 
