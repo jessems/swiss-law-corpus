@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/15"
 title: "Verordnung vom 13. Dezember 1999 über das Plangenehmigungsverfahren für militärische Bauten und Anlagen (Militärische Plangenehmigungsverordnung, MPV)"
 short: "MPV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2000-15-20240101-de-xml-4.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2000-15-20260701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Plangenehmigungsverfahren für militärische<br>Bauten u
 
 (Militärische Plangenehmigungsverordnung, MPV)
 
-vom 13. Dezember 1999 (Stand am 1. Januar 2024)
+vom 13. Dezember 1999 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -141,7 +141,8 @@ Das Gesuch muss insbesondere folgende Angaben und Unterlagen enthalten:
 - m. Rodungsbegehren mit Angaben gemäss den Richtlinien nach Artikel 5 der Waldverordnung vom 30. November 1992[^13];
 - n*.* Festlegung im Sachplan Militär;
 - o.[^14] Bericht über die Ergebnisse sowie die schriftlichen Anregungen eines allenfalls schon durchgeführten Mitwirkungsverfahrens (Art. 13 Abs. 2);
-- p. notwendige Nutzungsregelungen bei sachplanrelevanten Vorhaben.
+- p. notwendige Nutzungsregelungen bei sachplanrelevanten Vorhaben;
+- q.[^15] bei Vorhaben ausserhalb der Bauzonen: Pläne, aus denen die Abgrenzung allfälliger neuer oder beseitigter Gebäude gemäss Artikel 25*a* Absatz 1 der Raumplanungsverordnung vom 28. Juni 2000[^16] und allfälliger neuer oder beseitigter Versiegelungen gemäss Artikel 25*a* Absatz 2 der Raumplanungsverordnung ersichtlich ist.
 
 ###### Art. 10 Aussteckung und Profile
 
@@ -169,7 +170,7 @@ Die Genehmigungsbehörde stellt den betroffenen Fachbehörden des Bundes, den Ka
 
 ###### Art. 13 Mitwirkung der betroffenen Bevölkerung
 
-<sup>1</sup> Während der Auflagefrist hat die betroffene Bevölkerung Gelegenheit, bei der Genehmigungsbehörde schriftliche Anregungen einzureichen.[^15]
+<sup>1</sup> Während der Auflagefrist hat die betroffene Bevölkerung Gelegenheit, bei der Genehmigungsbehörde schriftliche Anregungen einzureichen.[^17]
 
 <sup>2</sup> Die Genehmigungsbehörde kann von der Durchführung eines Mitwirkungsverfahrens absehen, wenn der Gesuchsteller nachweist, dass die betroffene Bevölkerung schon früher in geeigneter Weise mitwirken konnte und sich die Voraussetzungen in der Zwischenzeit nicht erheblich verändert haben.
 
@@ -177,11 +178,11 @@ Die Genehmigungsbehörde stellt den betroffenen Fachbehörden des Bundes, den Ka
 
 ###### Art. 14 Einsprachen
 
-<sup>1</sup> Innerhalb der Auflagefrist kann bei der Genehmigungsbehörde Einsprache erhoben werden.[^16]
+<sup>1</sup> Innerhalb der Auflagefrist kann bei der Genehmigungsbehörde Einsprache erhoben werden.[^18]
 
 <sup>2</sup> Die Einsprachen haben schriftlich zu erfolgen und müssen Antrag und Begründung enthalten.
 
-<sup>3</sup> Die Genehmigungsbehörde übermittelt der Gemeinde nach Ablauf der Auflagefrist allfällige Einsprachen und Anregungen aus der Bevölkerung und setzt der Gemeinde eine Frist zur Stellungnahme.[^17]
+<sup>3</sup> Die Genehmigungsbehörde übermittelt der Gemeinde nach Ablauf der Auflagefrist allfällige Einsprachen und Anregungen aus der Bevölkerung und setzt der Gemeinde eine Frist zur Stellungnahme.[^19]
 
 ###### Art. 15 Stellungnahmen der betroffenen Gemeinden
 
@@ -189,7 +190,7 @@ Die Genehmigungsbehörde stellt den betroffenen Fachbehörden des Bundes, den Ka
 
 <sup>2</sup> Sie äussert sich darin zum Gesuch, zu den Einsprachen sowie zu den Anregungen aus der Bevölkerung.
 
-<sup>3</sup> ...[^18]
+<sup>3</sup> …[^20]
 
 ###### Art. 16 Stellungnahmen der betroffenen Kantone
 
@@ -203,7 +204,7 @@ Die Genehmigungsbehörde unterbreitet dem Gesuchsteller die Stellungnahmen und E
 
 ###### Art. 18 Anhörung der Fachbehörden des Bundes
 
-<sup>1</sup> Das Anhörungs- und das Bereinigungsverfahren richten sich nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^19].
+<sup>1</sup> Das Anhörungs- und das Bereinigungsverfahren richten sich nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^21].
 
 <sup>2</sup> Die Genehmigungsbehörde unterbreitet den Fachbehörden des Bundes die Stellungnahmen der Kantone und Gemeinden sowie die Einsprachen und Anregungen aus der Bevölkerung. Die Fachbehörden nehmen innert Monatsfrist abschliessend Stellung.
 
@@ -211,7 +212,7 @@ Die Genehmigungsbehörde unterbreitet dem Gesuchsteller die Stellungnahmen und E
 
 <sup>1</sup> Aus wichtigen Gründen kann die Genehmigungsbehörde die Anhörungsfristen verlängern.
 
-<sup>2</sup> Abweichende Fristen nach der Verordnung vom 19. Oktober 1988[^20] über die Umweltverträglichkeitsprüfung bleiben vorbehalten.
+<sup>2</sup> Abweichende Fristen nach der Verordnung vom 19. Oktober 1988[^22] über die Umweltverträglichkeitsprüfung bleiben vorbehalten.
 
 ## 4. Abschnitt: Instruktions- und Einigungsverfahren
 
@@ -239,13 +240,13 @@ Die Genehmigungsbehörde unterbreitet dem Gesuchsteller die Stellungnahmen und E
 
 <sup>2</sup> Wesentliche Projektanpassungen während des Genehmigungsverfahrens sind den Betroffenen vor dem Plangenehmigungsentscheid anzuzeigen.
 
-# 4. Kapitel:[^21] Enteignungsverfahren
+# 4. Kapitel:[^23] Enteignungsverfahren
 
 ## 1. Abschnitt: Kombiniertes Enteignungsverfahren
 
 ###### Art. 23
 
-<sup>1</sup> Das kombinierte Enteignungsverfahren richtet sich nach den Artikeln 28–35 EntG[^22].
+<sup>1</sup> Das kombinierte Enteignungsverfahren richtet sich nach den Artikeln 28–35 EntG[^24].
 
 <sup>2</sup> Der Gesuchsteller reicht die nach Artikel 28 EntG erforderlichen Unterlagen der Genehmigungsbehörde ein. Diese verlangt nach durchgeführter Prüfung allenfalls noch Ergänzungen.
 
@@ -257,13 +258,13 @@ Aufgehoben
 
 ###### Art. 26a
 
-Sollen Enteignungen ohne Plangenehmigung bewilligt werden, so führt die Genehmigungsbehörde das selbständige Enteignungsverfahren nach den Artikeln 36–41 EntG[^23] durch.
+Sollen Enteignungen ohne Plangenehmigung bewilligt werden, so führt die Genehmigungsbehörde das selbständige Enteignungsverfahren nach den Artikeln 36–41 EntG[^25] durch.
 
 ## 3. Abschnitt: Einigungs- und Schätzungsverfahren
 
 ###### Art. 27
 
-Nach Vorliegen einer rechtskräftigen Plangenehmigung wird, soweit erforderlich, das Einigungs- und Schätzungsverfahren vor der Eidgenössischen Schätzungskommission nach den Artikeln 45–54 beziehungsweise 64–75 des EntG[^24] durchgeführt.
+Nach Vorliegen einer rechtskräftigen Plangenehmigung wird, soweit erforderlich, das Einigungs- und Schätzungsverfahren vor der Eidgenössischen Schätzungskommission nach den Artikeln 45–54 beziehungsweise 64–75 des EntG[^26] durchgeführt.
 
 ###### Art. 28
 
@@ -282,7 +283,7 @@ Aufgehoben
 Diese Verfügung enthält insbesondere:
 
 - a. die Entscheide über die Begehren aus Anhörungen und Einsprachen sowie allenfalls den Entscheid über die Umweltverträglichkeit;
-- b.[^25] ...
+- b.[^27] …
 - c. Bedingungen und Auflagen, die aus Anhörungen oder Einigungsverhandlungen hervorgehen, insbesondere über die technische Ausgestaltung, die Massnahmen zum Schutz der Gesundheit und der Sicherheit der Arbeitnehmerinnen und Arbeitnehmer, die Bauausführung, Schutzmassnahmen während der Bautätigkeit und Wiederinstandstellungsarbeiten;
 - d. Auflagen hinsichtlich der Baukontrolle und des Betriebs;
 - e. Ausführungen dazu, wie den Anregungen aus der Bevölkerung Rechnung getragen worden ist.
@@ -305,11 +306,11 @@ Verfügungen werden eingeschrieben zugestellt:
 
 ###### Art. 31 Baubeginn
 
-<sup>1</sup> Mit der Ausführung eines genehmigungspflichtigen Vorhabens darf erst begonnen werden, wenn die Plangenehmigung rechtskräftig ist.[^26]
+<sup>1</sup> Mit der Ausführung eines genehmigungspflichtigen Vorhabens darf erst begonnen werden, wenn die Plangenehmigung rechtskräftig ist.[^28]
 
 <sup>2</sup>
 
-Die Genehmigungsbehörde kann mit der Plangenehmigung Ausnahmen gewähren, wenn:[^27]
+Die Genehmigungsbehörde kann mit der Plangenehmigung Ausnahmen gewähren, wenn:[^29]
 
 - a. die Betroffenen einem vorzeitigen Baubeginn zugestimmt haben;
 - b. die Einsprachen aussichtslos erscheinen und der Gesuchsteller die Wiederherstellung zusichern kann; oder
@@ -319,23 +320,30 @@ Die Genehmigungsbehörde kann mit der Plangenehmigung Ausnahmen gewähren, wenn:
 
 Nachträgliche Projektanpassungen sind der Genehmigungsbehörde anzuzeigen. Bei wesentlichen Anpassungen ordnet sie ein neues Plangenehmigungsverfahren an.
 
-###### Art. 32a[^28] Meldungen an die kantonale Vermessungsaufsicht
+###### Art. 32a[^30] Meldepflichten
 
-<sup>1</sup> Die Genehmigungsbehörde informiert die kantonale Vermessungsaufsicht über die Eröffnung eines Plangenehmigungsverfahrens.
+<sup>1</sup> Die Genehmigungsbehörde informiert das Bundesamt für Landestopografie (swisstopo) über den Abschluss eines Plangenehmigungsverfahrens durch Zustellung der Plangenehmigungsverfügung und der vom swisstopo benötigten Pläne.
 
-<sup>2</sup> Die Bauherrschaft informiert die kantonale Vermessungsaufsicht innert 20 Tagen nach Abschluss der Bauarbeiten über Änderungen ihrer Bauten und Anlagen, die eine Nachführung der amtlichen Vermessung notwendig machen.
+<sup>2</sup>
+
+Bei Bauten und Anlagen, die eine Nachführung der amtlichen Vermessung oder der Landesvermessung notwendig machen, informiert die Bauherrschaft das swisstopo unter Beilage der vom swisstopo benötigten Pläne jeweils innert 20 Tagen über:
+
+- a. den Baubeginn; und
+- b. die Bauvollendung.
+
+<sup>3</sup> Liegt ein Vorhaben ganz oder teilweise ausserhalb der Bauzonen, lässt die Bauherrschaft gleichzeitig zur Information des swisstopo über die Bauvollendung die rechtskräftigen Pläne nach Artikel 9 Buchstabe q in Form von Geodaten der kantonalen Behörde zukommen, die nach Artikel 25 Absatz 2 des Raumplanungsgesetzes vom 22. Juni 1979[^31] zuständig ist.
 
 # 6. Kapitel: Schlussbestimmungen
 
 ###### Art. 33 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. September 1995[^29] über das Bewilligungsverfahren für militärische Bauten und Anlagen wird aufgehoben.
+Die Verordnung vom 25. September 1995[^32] über das Bewilligungsverfahren für militärische Bauten und Anlagen wird aufgehoben.
 
 ###### Art. 34 Übergangsbestimmung
 
 Auf Abschnitte von Verfahren, die beim Inkrafttreten dieser Verordnung hängig sind, findet das neue Recht Anwendung, wenn diese Verfahrensabschnitte nach altem Recht notwendig sind, aber noch nicht begonnen haben.
 
-###### Art. 34a[^30] Übergangsbestimmung zur Änderung vom 19. August 2020
+###### Art. 34a[^33] Übergangsbestimmung zur Änderung vom 19. August 2020
 
 Enteignungsverfahren, die vor dem Inkrafttreten dieser Änderung eingeleitet und bei Inkrafttreten noch hängig sind, werden nach bisherigem Recht zu Ende geführt.
 
@@ -357,19 +365,22 @@ Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 [^12]: SR 814.012
 [^13]: SR 921.01
 [^14]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^15]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^16]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^17]: Eingefügt durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^18]: Aufgehoben durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, mit Wirkung seit 1. Jan. 2021 (AS 2020 3995).
-[^19]: SR 172.010
-[^20]: SR 814.011
-[^21]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^22]: SR 711
-[^23]: SR 711
+[^15]: Eingefügt durch Anhang Ziff. 2 der V vom 15. Okt. 2025, in Kraft seit 1. Juli 2026 (AS 2025 659).
+[^16]: SR 700.1
+[^17]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^18]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^19]: Eingefügt durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^20]: Aufgehoben durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, mit Wirkung seit 1. Jan. 2021 (AS 2020 3995).
+[^21]: SR 172.010
+[^22]: SR 814.011
+[^23]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
 [^24]: SR 711
-[^25]: Aufgehoben durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, mit Wirkung seit 1. Jan. 2021 (AS 2020 3995).
-[^26]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^27]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
-[^28]: Eingefügt gemäss Anhang Ziff. 2 der V vom 21. Mai 2008 (AS 2008 2745). Fassung gemäss Anhang Ziff. 4 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
-[^29]: [AS 1995 4784]
-[^30]: Eingefügt durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^25]: SR 711
+[^26]: SR 711
+[^27]: Aufgehoben durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, mit Wirkung seit 1. Jan. 2021 (AS 2020 3995).
+[^28]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^29]: Fassung gemäss Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
+[^30]: Eingefügt gemäss Anhang Ziff. 2 der V vom 21. Mai 2008 (AS 2008 2745). Fassung gemäss Anhang Ziff. 2 der V vom 15. Okt. 2025, in Kraft seit 1. Juli 2026 (AS 2025 659).
+[^31]: SR 700
+[^32]: [AS 1995 4784]
+[^33]: Eingefügt durch Ziff. I 2 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
