@@ -1,551 +1,304 @@
 ---
 jurisdiction: "FR"
 number: "922.111"
-title: "Verordnung ILFD über die Planung der Jagd für die Saison 2025"
+title: "Verordnung ILFD über die Planung der Jagd für die Saison 2026"
 lang: "fr"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254993/fr"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.111/versions/8657/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6648"
-format: "pdf"
+format: "lexwork"
 ---
 
 922.111
-Ordonnance DIAF concernant la planification de la chasse
-pour la saison 2025 (OPlan 2025)
-du 30.06.2025 (version entrée en vigueur le 01.07.2025)
+
+Ordonnance DIAF concernant la planification de la chasse pour la saison 2026
+
+(OPlan 2026)
+
+du 01.07.2026 (version entrée en vigueur le 01.07.2026)
 
 La Direction des institutions, de l'agriculture et des forêts
-Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages (Loi sur la chasse, LChP) ainsi que son ordonnance
-du 29 février 1988 (Ordonnance sur la chasse, OChP);
-Vu l'ordonnance fédérale du 21 janvier 1991 sur les réserves d'oiseaux d'eau
-et de migrateurs d'importance internationale et nationale (OROEM);
-Vu l'ordonnance fédérale du 30 septembre 1991 concernant les districts
-francs fédéraux (ODF);
-Vu la loi du 14 novembre 1996 sur la chasse et la protection des mammifères,
-des oiseaux sauvages et de leurs biotopes (LCha);
+
+Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages (Loi sur la chasse, LChP) ainsi que son ordonnance du 29 février 1988 (Ordonnance sur la chasse, OChP);
+
+Vu l'ordonnance fédérale du 21 janvier 1991 sur les réserves d'oiseaux d'eau et de migrateurs d'importance internationale et nationale (OROEM);
+
+Vu l'ordonnance fédérale du 30 septembre 1991 concernant les districts francs fédéraux (ODF);
+
+Vu la loi du 14 novembre 1996 sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes (LCha);
+
 Vu l'ordonnance du 6 juin 2016 concernant la chasse (OCha);
-Vu l'ordonnance du 21 juin 2016 concernant la protection des mammifères,
-des oiseaux sauvages et de leurs biotopes (OProt);
-Vu l'ordonnance du 5 mars 2024 concernant les tirs de régulation dans les
-zones protégées (OTir);
-Vu le concordat du 22 mai 1978, conclu entre les cantons de Fribourg, Vaud
-et Neuchâtel, sur l'exercice et la surveillance de la chasse;
+
+Vu l'ordonnance du 21 juin 2016 concernant la protection des mammifères, des oiseaux sauvages et de leurs biotopes (OProt);
+
+Vu l'ordonnance du 5 mars 2024 concernant les tirs de régulation dans les zones protégées (OTir);
+
+Vu le concordat du 22 mai 1978, conclu entre les cantons de Fribourg, Vaud et Neuchâtel, sur l'exercice et la surveillance de la chasse;
 
 Adopte ce qui suit:
-1
-
-Planification de la chasse
-
-Art. 1
-1
-La présente ordonnance a pour objet d'établir des contingents pour certaines
-espèces ainsi que les règles particulières pour la saison de chasse 2025, y
-compris pour les tirs de régulation effectués en application de l'ordonnance
-concernant les tirs de régulation dans les zones protégées (OTir) 1).
-
-1)
-
-RSF 922.15
-
-1
-
-Planification de la chasse pour la saison 2025 – O
-
-2
-
-922.111
-
-Chasse du chamois et chasse spéciale du chamois (art. 19, 55, 56, 59
-et 60 OCha 2))
-
-Art. 2
-Prix du permis
-1
-Les prix du permis A, qui confère à son ou sa titulaire le droit de chasser le
-chamois dans les territoires de montagne définis à l'article 55 OCha 3), et du
-permis pour la chasse spéciale du chamois, qui confère à son ou sa titulaire le
-droit de participer à des chasses spéciales du chamois, sont les suivants:
-a) 1 bouc:
-Fr. 250
-b) 1 chèvre:
-Fr. 250
-c) 1 éterle/cabri:
-Fr. 150
-Art. 3
-Remboursements
-1
-Sur présentation d'une attestation délivrée par un ou une garde-faune, si un
-cabri de chamois a été abattu en lieu et place d'un éterle, la préfecture qui a
-délivré le permis rembourse un montant de 70 francs (210 francs si la majoration de prix prévue à l'article 22 al. 3 LCha 4) a été appliquée).
-2
-Sur présentation d'une attestation délivrée par un ou une garde-faune, si un
-cabri de chamois a été abattu en lieu et place d'un bouc ou d'une chèvre, la
-préfecture qui a délivré le permis rembourse un montant de 170 francs (510
-francs si la majoration de prix prévue à l'article 22 al. 3 LCha 5) a été appliquée).
-3
-Sur présentation d'une attestation délivrée par un ou une garde-faune, si, au
-terme de la période de chasse, le chasseur ou la chasseuse n'a pas tiré de chamois, la préfecture qui a délivré le permis rembourse la moitié du prix payé
-pour l'obtention du permis.
-4
-La demande de remboursement prévu aux alinéas 1 à 3 doit être déposée
-jusqu'au 15 mars 2026 auprès de la préfecture qui a délivré le permis.
-5
-En cas de blessure avérée d'un animal par un chasseur ou une chasseuse durant la chasse, l'attestation prévue selon l'alinéa 3 ne peut être délivrée.
-6
-Le remboursement prévu pour un chamois adulte pesant moins de 16 kilogrammes est réglé selon l'article 21 al. 3 OCha 6).
-7
-En cas de tir par erreur, aucun remboursement n'est dû au ou à la titulaire du
-permis.
-2)
-3)
-4)
-5)
-6)
-
-RSF 922.11
-RSF 922.11
-RSF 922.1
-RSF 922.1
-RSF 922.11
-
-2
-
-Planification de la chasse pour la saison 2025 – O
-
-922.111
-
-Art. 4
-Période de chasse et participation (art. 59 et 60 OCha 7))
-1
-La chasse du chamois est autorisée du 22 septembre au 4 octobre 2025 ainsi
-que durant deux samedis supplémentaires (20 septembre et 11 octobre 2025)
-(art. 59 OCha 8)).
-2
-Le Service des forêts et de la nature (ci-après: le Service) désigne, par tirage
-au sort, les chasseurs et chasseuses autorisés à participer à la chasse du chamois (permis A). La procédure de désignation des chasseurs et chasseuses autorisés à participer à la chasse spéciale selon l'article 60 OCha 9) s'applique.
-3
-La période de chasse spéciale du chamois et la procédure de désignation des
-participants sont définies à l'article 60 OCha 10).
-4
-Un échange de bracelets est possible uniquement entre chasseurs et chasseuses qui ont été tirés au sort. Celui-là doit être communiqué au Service, via
-la formule disponible en ligne, au plus tard jusqu'au 20 août 2025.
-5
-Si un chasseur ou une chasseuse commet un tir par erreur, il ou elle ne pourra plus pratiquer la chasse du chamois durant les deux saisons de chasse qui
-suivent l'incident. Cette restriction ne s'applique pas en cas de confusion entre
-un éterle et un animal âgé de deux ans et demi, sauf en présence de récidive
-l'année suivante.
-Art. 5
-Quotas de tirs
-1
-Les quotas de tirs sont fixés par unités de gestion (ci-après: UdG, art. 62
-OCha 11)).
-2
-Dans l'UdG 1, les contingents sont les suivants:
-a) territoires ouverts à la chasse: 75 individus, soit 22 boucs, 28 chèvres et
-25 jeunes (cabris et éterles);
-b) réserve cantonale des Raveires (chasse spéciale): 9 individus, soit 3
-boucs, 3 chèvres et 3 jeunes (cabris et éterles);
-c) réserve cantonale des Dents-Vertes (chasse spéciale): 9 individus, soit 3
-boucs, 3 chèvres et 3 jeunes (cabris et éterles);
-d) réserve cantonale du Breccaschlund (chasse spéciale): 5 individus, soit
-1 bouc, 2 chèvres et 2 jeunes (cabris et éterles).
-3
-Dans l'UdG 2, les contingents sont les suivants:
-a) territoires ouverts à la chasse: 72 individus, soit 20 boucs, 27 chèvres et
-25 jeunes (cabris et éterles);
-RSF 922.11
-RSF 922.11
-9)
-RSF 922.11
-10)
-RSF 922.11
-11)
-RSF 922.11
-7)
-8)
-
-3
-
-Planification de la chasse pour la saison 2025 – O
-
-922.111
-
-b)
-
-réserve cantonale de la Dent-du-Chamois (chasse spéciale): 9 individus,
-soit 3 boucs, 3 chèvres et 3 jeunes (cabris et éterles).
-4
-Dans l'UdG 3, les contingents sont les suivants:
-a) territoires ouverts à la chasse: 33 individus, soit 9 boucs, 13 chèvres et
-11 jeunes (cabris et éterles).
-5
-Dans l'UdG 4, la chasse du chamois n'est pas autorisée.
-6
-Dans l'UdG 5, la chasse du chamois n'est pas autorisée.
-7
-Dans l'UdG 6, les contingents sont les suivants:
-a) réserve cantonale de la Petite-Sarine: 11 individus, soit 4 boucs, 4
-chèvres et 3 jeunes (cabris et éterles).
-8
-Dans les UdG 1, 2 et 3, seuls les secteurs de montagne sont ouverts à la
-chasse du chamois.
-Art. 6
-Postes de contrôle et horaires (art. 77 OCha 12))
-1
-Les postes de contrôle ainsi que les horaires applicables pour la présentation
-des chamois abattus sont les suivants:
-a) Friesmattli, Zollhaus: selon entente avec le ou la garde-faune;
-b) Saussivue, dépôt des cantonniers, Gruyères: le 20 septembre 2025, de
-20 à 21 heures, ainsi que du 22 au 27 septembre 2025, de 13 à 14
-heures et de 20 à 21 heures;
-c) Sâles, dépôt des cantonniers: les 22, 23 et 24 septembre 2025, de 20 à
-21 heures.
-Du 29 septembre au 4 octobre 2025: uniquement sur appel téléphonique avec
-le ou la garde-faune de la région.
-2
-Les chasseurs et chasseuses qui ont bénéficié du contrôle du ou de la gardefaune sur le terrain de chasse ne doivent pas présenter l'animal aux postes de
-contrôle mentionnés à l'alinéa 1.
-
-12)
-
-RSF 922.11
-
-4
-
-Planification de la chasse pour la saison 2025 – O
-
-3
-
-922.111
-
-Chasse du chevreuil (art. 61 OCha 13))
-
-Art. 7
-Permis
-1
-Le permis B confère à son ou sa titulaire le droit de tirer:
-a) un chevreuil mâle de 13 kilogrammes ou plus, un chevreuil femelle de
-13 kilogrammes ou plus (sauf la chevrette suitée) et un chevreuil pesant
-moins de 13 kilogrammes, si son ou sa titulaire a payé le prix de 400
-francs; les chevreuils de 13 kilogrammes ou plus peuvent être remplacés par des chevreuils pesant moins de 13 kilogrammes;
-b) un chevreuil mâle ou femelle de 13 kilogrammes ou plus (sauf la chevrette suitée) et un chevreuil pesant moins de 13 kilogrammes, si son ou
-sa titulaire a payé le prix de 240 francs; le chevreuil de 13 kilogrammes
-ou plus peut être remplacé par un chevreuil pesant moins de 13 kilogrammes;
-c) un chevreuil de tout âge et de tout poids (sauf la chevrette suitée), si son
-ou sa titulaire a payé le prix de 160 francs;
-d) un chevreuil pesant moins de 13 kilogrammes, si son ou sa titulaire a
-payé le prix de 80 francs.
-2
-Le ou la titulaire qui a payé le prix de 400 francs peut acheter un quatrième
-chevreuil uniquement après avoir utilisé la totalité de ses marques de
-contrôle. L'attribution du bracelet (un chevreuil femelle de 13 kg ou plus,
-sauf la chèvre suitée, ou un chevreuil pesant moins de 13 kg) se fait par tirage
-au sort directement sur le terrain de chasse.
-Art. 8
-Période de chasse
-1
-La chasse du chevreuil est autorisée du 22 septembre au 18 octobre 2025.
-Art. 9
-Organisation par secteur
-1
-Les chevreuils ne peuvent être abattus qu'en dehors des territoires de montagne définis à l'article 55 OCha 14).
-2
-Un seul chevreuil par chasseur ou chasseuse peut être abattu dans l'ensemble des secteurs de faune 0202, 0502, 0504, 0701, 0704, 0705, 0706,
-0801, 0802, 1005 et 1503.
-3
-Pour les chasseurs et chasseuses au bénéfice de quatre marques de contrôle,
-le quatrième chevreuil doit être tiré dans les secteurs de faune 0103, 0104,
-0402, 0404, 0406, 1107, 1108, 1305, 1401, 1403, 1404, 1406, 1601, 1602,
-1603, 1604, 1605 ou 1606.
-13)
-14)
-
-RSF 922.11
-RSF 922.11
-
-5
-
-Planification de la chasse pour la saison 2025 – O
-
-4
-
-922.111
-
-Chasse du cerf (art. 62 OCha 15))
-
-Art. 10
-Période de chasse
-1
-La chasse du cerf est autorisée du 20 au 31 octobre et du 15 au 29 novembre
-2025 dans les UdG 1, 2 et 3.
-2
-Du 20 au 25 octobre 2025, seules les catégories de sexe et classe d'âge suivantes sont ouvertes à la chasse: biches, bichettes et faons.
-3
-Dans le cas où un chasseur ou une chasseuse prélève un cerf coiffé après
-avoir prélevé, durant la première semaine de chasse, un faon, il ou elle devra
-s'acquitter uniquement de la moitié des montants supplémentaires prévus à
-l'article 62 OCha 16).
-4
-Le Service peut prolonger la période de chasse du 1 er au 15 décembre 2025,
-si le contingent de chasse n'est pas atteint.
-Art. 11
-Contingent de chasse
-1
-Le contingent pour l'exercice de la chasse 2025 est de 220 individus, soit:
-a) 35 mâles coiffés;
-b) 35 daguets;
-c) 80 biches et bichettes;
-d) 70 faons.
-Art. 12
-Postes de contrôle et horaires (art. 77 OCha 17))
-1
-Les postes de contrôle ainsi que les horaires applicables pour la présentation
-des cerfs abattus sont les suivants:
-a) Friesmattli, Zollhaus, dépôt des cantonniers: selon entente avec le ou la
-garde-faune;
-b) Saussivue, dépôt des cantonniers, Gruyères: selon entente avec le ou la
-garde-faune;
-c) Sâles, dépôt des cantonniers: selon entente avec le ou la garde-faune.
-
-RSF 922.11
-RSF 922.11
-17)
-RSF 922.11
-15)
-16)
-
-6
-
-Planification de la chasse pour la saison 2025 – O
-
-5
-
-922.111
-
-Chasse du sanglier (art. 43 et 64 à 66 OCha 18))
-
-Art. 13
-
-Chasse du sanglier dans les réserves cantonales de la rive sud du
-lac de Neuchâtel
-1
-Dans les zones protégées pour les animaux sauvages selon l'ordonnance
-concernant la protection des mammifères, des oiseaux sauvages et de leurs
-biotopes (OProt) 19), les coupes de végétation dépassant la surface maximale
-d'agrainage autorisée de 25 m² sont interdites, sous réserve de conditions plus
-strictes fixées lors de l'attribution du mirador par le ou la garde-faune de la
-région ou par le surveillant ou la surveillante de la réserve naturelle.
-2
-Les surfaces d'agrainage et les miradors doivent être nettoyés à la fin de la
-saison de chasse.
-3
-Dans les cas mentionnés aux alinéas 1 et 2, le chasseur ou la chasseuse dont
-le nom est indiqué sur le mirador peut être tenu-e pour responsable et privé-e
-de la possibilité de participer à cette chasse.
-Art. 14
-
-Heures pour la chasse pratiquée depuis les miradors dans les réserves cantonales de la rive sud du lac de Neuchâtel
-1
-La chasse du sanglier depuis des miradors dans les réserves de la rive sud
-du lac de Neuchâtel est autorisée, par visibilité suffisante, durant les heures
-suivantes:
-a) une heure avant le lever du soleil selon les éphémérides de Berne;
-b) jusqu'à 21 heures.
-Art. 15
-Chiens de plus de 45 centimètres (art. 43 al. 5 OCha 20))
-1
-Les chiens de plus de 45 centimètres au garrot sont autorisés à chasser le
-sanglier en battue dans les secteurs de faune 0104, 0105, 0106, 1101, 1106,
-1107, 1108, 1109, 1401, 1402, 1403, 1404, 1405, 1406, 1301, 1302, 1303,
-1304, 1305 et 1306. Aucune limitation de taille ne s'applique aux chiens
-créancés pour la chasse du sanglier.
-
-RSF 922.11
-RSF 922.13
-20)
-RSF 922.11
-18)
-19)
-
-7
-
-Planification de la chasse pour la saison 2025 – O
-
-6
-
-922.111
-
-Circulation sur le territoire de chasse (art. 27 OCha 21))
-
-Art. 16
-Autorisations
-1
-Avec l'accord du ou de la garde-faune de la région dans laquelle des dégâts
-de sangliers sont constatés et à la condition que le temps de marche excède
-trente minutes, il est permis aux chasseurs et chasseuses de circuler sur des
-routes et chemins forestiers fermés à la circulation. Les autorisations sont
-ponctuelles et de courte durée. Ces dernières ne peuvent pas être délivrées sur
-des territoires ouverts à la chasse du chevreuil, du cerf ou du chamois durant
-les périodes de chasse desdites espèces. Le lieu de stationnement ainsi que le
-nombre de véhicules autorisés sont indiqués par le ou la garde-faune.
-Art. 17
-Déplacements en dehors de la période de chasse
-1
-Les chasseurs et chasseuses sont autorisés à se rendre, par les voies habituelles dans les territoires de montagne, avec l'arme non chargée, au chalet où
-ils logent, les jours suivants:
-a) pour la chasse du chamois:
-1.
-19 et 21 septembre;
-b) pour la chasse du cerf:
-1.
-19 et 26 octobre;
-2.
-14, 16, 21, 23 et 28 novembre.
-2
-Le lendemain du jour de chasse, bien que celui-ci soit fermé à la chasse, le
-retour depuis le chalet où les chasseurs logent est permis uniquement par les
-voies habituelles dans les territoires de montagne, avec l'arme non chargée.
-3
-Pour le surplus, la législation fédérale sur les armes s'applique.
-7
-
-Tirs de régulation dans les zones protégées (art. 3 OTir 22))
-
-Art. 18
-District franc Hochmatt–Motélon (art. A1-1 OProt 23))
-1
-Dans cette réserve, seuls les tirs de régulation du cerf sont admis, ceci tous
-les jours ouverts à la chasse, du 20 au 31 octobre et du 15 au 29 novembre
-2025. Le Service peut prolonger la période du 1er au 15 décembre 2025, si le
-contingent de chasse n'est pas atteint.
-2
-Le nombre de cerfs qui peuvent être prélevés est limité à 20 individus. Pour
-les classes d'âge, se référer au répondeur téléphonique de la chasse.
-3
-Le tir des coiffés est interdit.
-RSF 922.11
-RSF 922.15
-23)
-RSF 922.13
-21)
-22)
-
-8
-
-Planification de la chasse pour la saison 2025 – O
-
-922.111
-
-Art. 19
-
-Réserve du Fanel–Chablais-de-Cudrefin–Pointe-de-Marin (art.
-A1-3 OProt 24))
-1
-Dans cette réserve, seuls les tirs de régulation du sanglier sont admis, ceci
-tous les jours ouverts à la chasse, du 1 er au 15 octobre et du 1er novembre au
-31 décembre 2025.
-2
-Le nombre de sangliers qui peuvent être prélevés est limité à 15 individus.
-Art. 20
-Réserve du Chablais (lac de Morat) (art. A1-6 OProt 25))
-1
-Dans cette réserve, seuls les tirs de régulation du sanglier sont admis, ceci
-tous les jours ouverts à la chasse, du 1 er au 15 octobre et du 1er novembre au
-31 décembre 2025.
-2
-Le nombre de sangliers qui peuvent être prélevés est limité à 15 individus.
-8
-
-Répondeur téléphonique
-
-Art. 21
-Informations
-1
-Les chasseurs et chasseuses doivent s'informer sur le déroulement de la
-chasse et sur l'état des contingents via un répondeur téléphonique par SMS.
-Pour ce faire, ils envoient le texte suivant au numéro T +41 79 512 96 21:
-a) pour la chasse du chamois:
-PERMIS A
-b) pour la chasse du chevreuil:
-PERMIS B
-c) pour la chasse du cerf:
-PERMIS C
-d) pour la chasse du sanglier:
-PERMIS D
-e) pour la chasse du gibier à plumes:
-PERMIS E
-f)
-pour la chasse sur le lac de Neuchâtel:
-PERMIS F
-g) pour la chasse sur le lac de Morat:
-PERMIS G
-h) pour la chasse du cormoran:
-PERMIS H
-
-24)
-25)
-
-RSF 922.13
-RSF 922.13
-
-9
-
-Planification de la chasse pour la saison 2025 – O
-
-922.111
-
-Approbation fédérale
+
+# 1 Planification de la chasse
+
+###### Art. 1
+
+<sup>1</sup> La présente ordonnance a pour objet d'établir des contingents pour certaines espèces ainsi que les règles particulières pour la saison de chasse 2026, y compris pour les tirs de régulation effectués en application de l'ordonnance concernant les tirs de régulation dans les zones protégées (OTir)[^1].
+
+# 2 Chasse du chamois et chasse spéciale du chamois (art. 19, 55, 56, 59 et 60 OCha[^2])
+
+###### Art. 2 Prix du permis
+
+<sup>1</sup> Les prix du permis A, qui confère à son ou sa titulaire le droit de chasser le chamois dans les territoires de montagne définis à l'article 55 OCha[^3], et du permis pour la chasse spéciale du chamois, qui confère à son ou sa titulaire le droit de participer à des chasses spéciales du chamois, sont les suivants:
+
+- a) 1 bouc:
+- b) 1 chèvre:
+- c) 1 éterle/cabri:
+
+###### Art. 3 Remboursements
+
+<sup>1</sup> Sur présentation d'une attestation délivrée par un ou une garde-faune, si un cabri de chamois a été abattu en lieu et place d'un éterle, la préfecture qui a délivré le permis rembourse un montant de 70 francs (210 francs si la majoration de prix prévue à l'article 22 al. 3 LCha[^4] a été appliquée).
+
+<sup>2</sup> Sur présentation d'une attestation délivrée par un ou une garde-faune, si un cabri de chamois a été abattu en lieu et place d'un bouc ou d'une chèvre, la préfecture qui a délivré le permis rembourse un montant de 170 francs (510 francs si la majoration de prix prévue à l'article 22 al. 3 LCha[^5] a été appliquée).
+
+<sup>3</sup> Sur présentation d'une attestation délivrée par un ou une garde-faune, si, au terme de la période de chasse, le chasseur ou la chasseuse n'a pas tiré de chamois, la préfecture qui a délivré le permis rembourse la moitié du prix payé pour l'obtention du permis.
+
+<sup>4</sup> La demande de remboursement prévu aux alinéas 1 à 3 doit être déposée jusqu'au 15 mars 2027 auprès de la préfecture qui a délivré le permis.
+
+<sup>5</sup> En cas de blessure avérée d'un animal par un chasseur ou une chasseuse durant la chasse, l'attestation prévue selon l'alinéa 3 ne peut être délivrée.
+
+<sup>6</sup> Le remboursement prévu pour un chamois adulte pesant moins de 16 kilogrammes est réglé selon l'article 21 al. 3 OCha[^6].
+
+<sup>7</sup> En cas de tir par erreur, aucun remboursement n'est dû au ou à la titulaire du permis.
+
+###### Art. 4 Période de chasse et participation (art. 59 et 60 OCha[^7])
+
+<sup>1</sup> La chasse du chamois est autorisée du 21 septembre au 3 octobre 2026 ainsi que durant deux samedis supplémentaires (19 septembre et 10 octobre 2026) (art. 59 OCha[^8]).
+
+<sup>2</sup> Le Service des forêts et de la nature (ci-après: le Service) désigne, par tirage au sort, les chasseurs et chasseuses autorisés à participer à la chasse du chamois (permis A). La procédure de désignation des chasseurs et chasseuses autorisés à participer à la chasse spéciale selon l'article 60 OCha[^9] s'applique.
+
+<sup>3</sup> La période de chasse spéciale du chamois et la procédure de désignation des participants sont définies à l'article 60 OCha[^10].
+
+<sup>4</sup> Un échange de bracelets est possible uniquement entre chasseurs et chasseuses qui ont été tirés au sort. Celui-là doit être communiqué au Service, via la formule disponible en ligne, au plus tard jusqu'au 21 août 2026.
+
+<sup>5</sup> Si un chasseur ou une chasseuse commet un tir par erreur, il ou elle ne pourra plus pratiquer la chasse du chamois durant deux saisons de chasse qui suivent l'incident. Cette restriction ne s'applique pas en cas de confusion entre un éterle et un animal âgé de deux ans et demi, sauf en présence de récidive l'année suivante.
+
+###### Art. 5 Quotas de tirs
+
+<sup>1</sup> Les quotas de tirs sont fixés par unités de gestion (ci-après: UdG, art. 62 OCha[^11]).
+
+<sup>2</sup> Dans l'UdG 1, les contingents sont les suivants:
+
+- a) territoires ouverts à la chasse: 75 individus, soit 24 boucs, 26 chèvres et 25 jeunes (cabris et éterles);
+- b) réserve cantonale des Raveires (chasse spéciale): 9 individus, soit 3 boucs, 3 chèvres et 3 jeunes (cabris et éterles);
+- c) réserve cantonale des Dents-Vertes (chasse spéciale): 9 individus, soit 3 boucs, 3 chèvres et 3 jeunes (cabris et éterles);
+- d) réserve cantonale du Breccaschlund (chasse spéciale): 5 individus, soit 1 bouc, 2 chèvres et 2 jeunes (cabris et éterles).
+
+<sup>3</sup> Dans l'UdG 2, les contingents sont les suivants:
+
+- a) territoires ouverts à la chasse: 69 individus, soit 21 boucs, 24 chèvres et 24 jeunes (cabris et éterles);
+- b) réserve cantonale de la Dent-du-Chamois (chasse spéciale): 9 individus, soit 3 boucs, 3 chèvres et 3 jeunes (cabris et éterles).
+
+<sup>4</sup> Dans l'UdG 3, les contingents sont les suivants:
+
+- a) territoires ouverts à la chasse: 30 individus, soit 10 boucs, 10 chèvres et 10 jeunes (cabris et éterles).
+
+<sup>5</sup> Dans l'UdG 4, la chasse du chamois n'est pas autorisée.
+
+<sup>6</sup> Dans l'UdG 5, la chasse du chamois n'est pas autorisée.
+
+<sup>7</sup> Dans l'UdG 6, les contingents sont les suivants:
+
+- a) réserve cantonale de la Petite-Sarine: 11 individus, soit 4 boucs, 4 chèvres et 3 jeunes (cabris et éterles).
+
+<sup>8</sup> Dans les UdG 1, 2 et 3, seuls les secteurs de montagne sont ouverts à la chasse du chamois.
+
+###### Art. 6 Postes de contrôle et horaires (art. 77 OCha[^12])
+
+<sup>1</sup> Les postes de contrôle ainsi que les horaires applicables pour la présentation des chamois abattus sont les suivants:
+
+- a) Friesmattli, Zollhaus: selon entente avec le ou la garde-faune;
+- b) Saussivue, dépôt des cantonniers: du 19 au 26 septembre 2026, de 13 à 14 heures et de 20 à 21 heures;
+- c) Sâles, dépôt des cantonniers: les 21, 22 et 23 septembre 2026, de 20 à 21 heures.
+
+Du 28 au 3 octobre 2026 ainsi que le samedi supplémentaire (10 octobre 2026): uniquement sur appel téléphonique avec le ou la garde-faune de la région.
+
+<sup>2</sup> Les chasseurs et chasseuses qui ont bénéficié du contrôle du ou de la garde-faune sur le terrain de chasse ne doivent pas présenter l'animal aux postes de contrôle mentionnés à l'alinéa 1.
+
+# 3 Chasse du chevreuil (art. 61 OCha[^13])
+
+###### Art. 7 Permis
+
+<sup>1</sup> Le permis B confère à son ou sa titulaire le droit de tirer:
+
+- a) un chevreuil mâle de 13 kilogrammes ou plus, un chevreuil femelle de 13 kilogrammes ou plus (sauf la chevrette suitée) et un chevreuil pesant moins de 13 kilogrammes, si son ou sa titulaire a payé le prix de 400 francs; les chevreuils de 13 kilogrammes ou plus peuvent être remplacés par des chevreuils pesant moins de 13 kilogrammes;
+- b) un chevreuil mâle ou femelle de 13 kilogrammes ou plus (sauf la chevrette suitée) et un chevreuil pesant moins de 13 kilogrammes, si son ou sa titulaire a payé le prix de 240 francs; le chevreuil de 13 kilogrammes ou plus peut être remplacé par un chevreuil pesant moins de 13 kilogrammes;
+- c) un chevreuil de tout âge et de tout poids (sauf la chevrette suitée), si son ou sa titulaire a payé le prix de 160 francs;
+- d) un chevreuil pesant moins de 13 kilogrammes, si son ou sa titulaire a payé le prix de 80 francs.
+
+<sup>2</sup> Le ou la titulaire qui a payé le prix de 400 francs peut acheter un quatrième chevreuil uniquement après avoir utilisé la totalité de ses marques de contrôle. L'attribution du bracelet (un chevreuil femelle de 13 kg ou plus, sauf la chèvre suitée, ou un chevreuil pesant moins de 13 kg) se fait par tirage au sort directement sur le terrain de chasse.
+
+###### Art. 8 Période de chasse
+
+<sup>1</sup> La chasse du chevreuil est autorisée du 21 septembre au 17 octobre 2026.
+
+###### Art. 9 Organisation par secteur
+
+<sup>1</sup> Les chevreuils ne peuvent être abattus qu'en dehors des territoires de montagne définis à l'article 55 OCha[^14].
+
+<sup>2</sup> Un seul chevreuil par chasseur ou chasseuse peut être abattu dans l'ensemble des secteurs de faune 0202, 0502, 0504, 0701, 0704, 0705, 0706, 0801, 0802, 1005 et 1503.
+
+<sup>3</sup> Pour les chasseurs et chasseuses au bénéfice de quatre marques de contrôle, le quatrième chevreuil doit être tiré dans les secteurs de faune 0103, 0104, 0402, 0404, 0406, 1107, 1108, 1302, 1401, 1403, 1404, 1406, 1601, 1602, 1603, 1604, 1605 ou 1606.
+
+# 4 Chasse du cerf (art. 62 OCha[^15])
+
+###### Art. 10 Période de chasse
+
+<sup>1</sup> La chasse du cerf est autorisée du 19 au 31 octobre et du 14 au 30 novembre 2026 dans les UdG 1, 2 et 3.
+
+<sup>2</sup> Du 19 au 24 octobre 2026, le tir des coiffés est interdit.
+
+<sup>3</sup> Dans le cas où un chasseur ou une chasseuse prélève un cerf coiffé après avoir prélevé, durant la première semaine de chasse, un faon, il ou elle devra s'acquitter uniquement de la moitié des montants supplémentaires prévus à l'article 62 OCha[^16].
+
+<sup>4</sup> Le Service peut prolonger la période de chasse du 1<sup>er</sup> au 15 décembre 2026, si le contingent de chasse n'est pas atteint.
+
+###### Art. 11 Contingents de chasse
+
+<sup>1</sup> Le contingent pour l'exercice de la chasse 2026 est de 230 individus, soit:
+
+- a) 40 mâles coiffés;
+- b) 30 daguets;
+- c) 85 biches et bichettes;
+- d) 75 faons.
+
+###### Art. 12 Postes de contrôle et horaires (art. 77 OCha[^17])
+
+<sup>1</sup> Les postes de contrôle ainsi que les horaires applicables pour la présentation des cerfs abattus sont les suivants:
+
+- a) Friesmattli, Zollhaus, dépôt des cantonniers: selon entente avec le ou la garde-faune;
+- b) Saussivue, dépôt des cantonniers: selon entente avec le ou la garde-faune;
+- c) Sâles, dépôt des cantonniers: selon entente avec le ou la garde-faune;
+- d) Val-de-Charmey, local des Invuettes: selon entente avec le ou la garde-faune.
+
+# 5 Chasse du sanglier (art. 43 et 64 à 66 OCha[^18])
+
+###### Art. 13 Chasse du sanglier dans les réserves cantonales de la rive sud du lac de Neuchâtel
+
+<sup>1</sup> Dans les zones protégées pour les animaux sauvages selon l'ordonnance concernant la protection des mammifères, des oiseaux sauvages et de leurs biotopes (OProt)[^19], les coupes de végétation dépassant la surface maximale d'agrainage autorisée de 25 m² sont interdites, sous réserve de conditions plus strictes fixées lors de l'attribution du mirador par le ou la garde-faune de la région ou par le surveillant ou la surveillante de la réserve naturelle.
+
+<sup>2</sup> Les surfaces d'agrainage et les miradors doivent être nettoyés à la fin de la saison de chasse.
+
+<sup>3</sup> Dans les cas mentionnés aux alinéas 1 et 2, le chasseur ou la chasseuse dont le nom est indiqué sur le mirador peut être tenu‑e pour responsable et privé‑e de la possibilité de participer à cette chasse.
+
+###### Art. 14 Heures pour la chasse pratiquée depuis les miradors dans les réserves cantonales de la rive sud du lac de Neuchâtel
+
+<sup>1</sup> La chasse du sanglier depuis des miradors dans les réserves de la rive sud du lac de Neuchâtel est autorisée, par visibilité suffisante, durant les heures suivantes:
+
+- a) une heure avant le lever du soleil selon les éphémérides de Berne;
+- b) jusqu'à 21 heures.
+
+###### Art. 15 Chiens de plus de 45 centimètres (art. 43 al. 5 OCha[^20])
+
+<sup>1</sup> Les chiens de plus de 45 centimètres au garrot sont autorisés à chasser le sanglier en battue dans les secteurs de faune 0104, 0105, 0106, 1101, 1106, 1107, 1108, 1109, 1401, 1402, 1403, 1404, 1405, 1406, 1301, 1302, 1303, 1304, 1305 et 1306. Aucune limitation de taille ne s'applique aux chiens créancés pour la chasse du sanglier.
+
+# 6 Circulation sur le territoire de chasse (art. 27 OCha[^21])
+
+###### Art. 16 Autorisations
+
+<sup>1</sup> Avec l'accord du ou de la garde-faune de la région dans laquelle des dégâts de sangliers sont constatés et à la condition que le temps de marche excède trente minutes, il est permis aux chasseurs et chasseuses de circuler sur des routes et chemins forestiers fermés à la circulation. Les autorisations sont ponctuelles et de courte durée. Ces dernières ne peuvent pas être délivrées sur des territoires ouverts à la chasse du chevreuil, du cerf ou du chamois durant les périodes de chasse desdites espèces. Le lieu de stationnement ainsi que le nombre de véhicules autorisés sont indiqués par le ou la garde-faune.
+
+###### Art. 17 Déplacements en dehors de la période de chasse
+
+<sup>1</sup> Les chasseurs et chasseuses sont autorisés à se rendre, par les voies habituelles, dans les territoires de montagne, avec l'arme non chargée, au chalet où ils logent, les jours suivants:
+
+- a) pour la chasse du chamois:
+  -  18 et 20 septembre;
+  -  9 octobre;
+- b) pour la chasse du cerf:
+  -  18 et 25 octobre;
+  -  13, 15, 20, 22, 27 et 29 novembre.
+
+<sup>2</sup> Le lendemain du jour de chasse, bien que celui-ci soit fermé à la chasse, le retour depuis le chalet où les chasseurs logent est permis uniquement par les voies habituelles dans les territoires de montagne, avec l'arme non chargée.
+
+<sup>3</sup> Pour le surplus, la législation fédérale sur les armes s'applique.
+
+# 7 Tirs de régulation dans les zones protégées (art. 3 OTir[^22])
+
+###### Art. 18 District franc Hochmatt-Motélon (art. A1-1 OProt[^23])
+
+<sup>1</sup> Dans cette réserve, seuls les tirs de régulation du cerf sont admis, ceci tous les jours ouverts à la chasse, du 19 au 31 octobre et du 14 au 30 novembre 2026. Le Service peut prolonger la période du 1<sup>er</sup> au 15 décembre 2026, si le contingent de chasse n'est pas atteint.
+
+<sup>2</sup> Le nombre de cerfs qui peuvent être prélevés est limité à 25 individus. Pour les classes d'âge se référer au répondeur téléphonique de la chasse.
+
+###### Art. 19 Réserve du Fanel-Chablais-de-Cudrefin-Pointe-de-Marin (art. A1-3 OProt[^24])
+
+<sup>1</sup> Dans cette réserve, seuls les tirs de régulation du sanglier sont admis, ceci tous les jours ouverts à la chasse, du 1<sup>er</sup> au 15 octobre et du 1<sup>er</sup> novembre au 31 décembre 2026.
+
+<sup>2</sup> Le nombre de sangliers qui peuvent être prélevés est limité à 15 individus.
+
+###### Art. 20 Réserve du Chablais (lac de Morat) (art. A1-6 OProt[^25])
+
+<sup>1</sup> Dans cette réserve, seuls les tirs de régulation du sanglier sont admis, ceci tous les jours ouverts à la chasse, du 1<sup>er</sup> au 15 octobre et du 1<sup>er</sup> novembre au 31 décembre 2026.
+
+<sup>2</sup> Le nombre de sangliers qui peuvent être prélevés est limité à 15 individus.
+
+# 8 Répondeur téléphonique
+
+###### Art. 21 Informations
+
+<sup>1</sup> Les chasseurs et chasseuses doivent s'informer sur le déroulement de la chasse et sur l'état des contingents via un répondeur téléphonique par SMS. Pour ce faire, ils envoient le texte suivant au numéro T +41 79 512 96 21:
+
+- a) pour la chasse du chamois:
+- b) pour la chasse du chevreuil:
+- c) pour la chasse du cerf:
+- d) pour la chasse du sanglier:
+- e) pour la chasse du gibier à plumes:
+- f) pour la chasse sur le lac de Neuchâtel:
+- g) pour la chasse sur le lac de Morat:
+- h) pour la chasse du cormoran:
+
+**Approbation fédérale**
+
 —
-En date du 29 juillet 2025, le Département fédéral de l'environnement, des
-transports, de l'énergie et de la communication (DETEC) a approuvé les articles 4 al. 1, 8 al. 1, 10 al. 1 et 4 de la présente ordonnance (INFO 2025-32).
-Cette approbation revêtant un caractère constitutif, ces articles ne peuvent entrer en vigueur qu'au moment de la publication de son obtention, soit le 8
-août 2025. Dans sa décision d'approbation, le DETEC a considéré que les articles 18 à 20 du présent acte n'étaient pas soumis à l'approbation fédérale.
-Ces dispositions sont donc entrées en vigueur au 1er juillet 2025, comme le
-reste des dispositions non-soumises à l'approbation fédérale.
 
-10
+En date du 4 août 2026, le Département fédéral de l'environnement, des transports, de l'énergie et de la communication (DETEC) a approuvé les articles 4 al. 1, 8 al. 1 et 10 al. 1 et 4 de la présente ordonnance (INFO 2026-31).
 
-922.111
+Cette approbation revêtant un caractère constitutif, ces articles ne peuvent entrer en vigueur qu'au moment de la publication de son obtention, soit le 7 août 2026.
 
-Planification de la chasse pour la saison 2025 – O
-Tableau des modifications – Par date d'adoption
-Adoption
+2026_052
 
-Elément touché
+# Tableau des modifications – Par date d'adoption
 
-30.06.2025
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 01.07.2026 | Acte | acte de base | 01.07.2026 | 2026_052 |
 
-Acte
+# Tableau des modifications – Par article
 
-Type de
-modification
-acte de base
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 01.07.2026 | 01.07.2026 | 2026_052 |
 
-Entrée en
-vigueur
-01.07.2025
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.07.2025
-
-Source (ROF depuis 2002)
-
-2025_051
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-
-Type de
-modification
-acte de base
-
-Adoption
-30.06.2025
-
-11
-
-2025_051
+[^1]: RSF 922.15
+[^2]: RSF 922.11
+[^3]: RSF 922.11
+[^4]: RSF 922.1
+[^5]: RSF 922.1
+[^6]: RSF 922.11
+[^7]: RSF 922.11
+[^8]: RSF 922.11
+[^9]: RSF 922.11
+[^10]: RSF 922.11
+[^11]: RSF 922.11
+[^12]: RSF 922.11
+[^13]: RSF 922.11
+[^14]: RSF 922.11
+[^15]: RSF 922.11
+[^16]: RSF 922.11
+[^17]: RSF 922.11
+[^18]: RSF 922.11
+[^19]: RSF 922.13
+[^20]: RSF 922.11
+[^21]: RSF 922.11
+[^22]: RSF 922.15
+[^23]: RSF 922.13
+[^24]: RSF 922.13
+[^25]: RSF 922.13
