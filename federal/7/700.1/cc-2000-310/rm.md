@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordinaziun dals 28 da zercladur 2000 davart la planisaziun dal territori (OPT)"
 short: "OPT"
 lang: "rm"
-version: "2026-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20260520/rm/xml/fedlex-data-admin-ch-eli-cc-2000-310-20260520-rm-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20260701/rm/xml/fedlex-data-admin-ch-eli-cc-2000-310-20260701-rm-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun <br>davart la planisaziun dal territori
 
 (OPT)
 
-dals 28 da zercladur 2000 (versiun dal 20 da matg 2026)
+dals 28 da zercladur 2000 (versiun dal 1. da fanadur 2026)
 
 Il Cussegl federal svizzer,
 
@@ -36,7 +36,7 @@ decretescha:
 
 La Confederaziun, ils chantuns e las vischnancas exequeschan en spezial lura activitads che han in effect sin il territori, sch’els:
 
-- a. elavuran u approveschan plans directivs e plans d’utilisaziun, concepts e plans secturials sco er las basas necessarias per quest intent;
+- a. elavuran u approveschan plans directivs e plans d’utilisaziun, concepts e plans sectorials sco er las basas necessarias per quest intent;
 - b. planiseschan, construeschan, midan u utiliseschan edifizis e stabiliments publics u ch’èn d’interess public;
 - c. dattan concessiuns u permissiuns per edifizis e stabiliments, runcadas, utilisaziuns da l’aua, explotaziuns, transports u auters dretgs;
 - d. pajan contribuziuns per edifizis e stabiliments, en spezial per stabiliments da protecziun da las auas, da traffic e da provediment e per edifizis d’abitar sco er per meglieraziuns dal terren, correcziuns da las auas u mesiras da protecziun.
@@ -183,20 +183,20 @@ Suenter avair consultà ils chantuns ed ils servetschs federals decretescha l’
 
 # 3. chapitel Mesiras spezialas da la Confederaziun
 
-## 1. secziun Concepts e plans secturials
+## 1. secziun Concepts e plans sectorials
 
 ###### Art. 14 Cuntegn ed intent
 
-<sup>1</sup> La Confederaziun fa concepts e plans secturials per planisar e per coordinar sias incumbensas, uschenavant che quellas han consequenzas considerablas sin il territori e sin l’ambient.
+<sup>1</sup> La Confederaziun fa concepts e plans sectorials per planisar e per coordinar sias incumbensas, uschenavant che quellas han consequenzas considerablas sin il territori e sin l’ambient.
 
 <sup>2</sup>
 
-En ils concepts ed en ils plans secturials mussa la Confederaziun, co ch’ella vul far diever da sia libertad d’appreziaziun planisatorica, en spezial:
+En ils concepts ed en ils plans sectorials mussa la Confederaziun, co ch’ella vul far diever da sia libertad d’appreziaziun planisatorica, en spezial:
 
 - a. tge finamiras specificas ch’ella persequitescha e co ch’ella vul coordinar quellas ina cun l’autra sco er cun las finamiras da l’organisaziun dal territori; e
 - b. tenor tge prioritads, en tge moda e cun tge meds che las incumbensas da la Confederaziun duain vegnir realisadas areguard il territori.
 
-<sup>3</sup> Ils plans secturials cuntegnan plinavant indicaziuns concretas areguard il territori ed areguard il temp sco er instrucziuns per las autoritads federalas cumpetentas.
+<sup>3</sup> Ils plans sectorials cuntegnan plinavant indicaziuns concretas areguard il territori ed areguard il temp sco er instrucziuns per las autoritads federalas cumpetentas.
 
 ###### Art. 15 Pretensiuns formalas e materialas
 
@@ -223,13 +223,13 @@ En sias explicaziuns dat il servetsch federal cumpetent en spezial scleriment da
 
 ###### Art. 17 Elavuraziun ed adattaziun
 
-<sup>1</sup> Il servetsch federal cumpetent elavura ils concepts ed ils plans secturials, lur adattaziuns e las basas necessarias en stretga collavuraziun cun il ARE. Quai fa el resguardond la planisaziun directiva dals chantuns.
+<sup>1</sup> Il servetsch federal cumpetent elavura ils concepts ed ils plans sectorials, lur adattaziuns e las basas necessarias en stretga collavuraziun cun il ARE. Quai fa el resguardond la planisaziun directiva dals chantuns.
 
-<sup>2</sup> Il ARE intermediescha en cas da conflicts territorials tranter ils servetschs federals sco er tranter la Confederaziun ed ils chantuns. Per mauns dal DATEC che fa la proposta eruescha el, sche las premissas èn ademplidas per pudair deliberar la planisaziun sco concept u sco plan secturial en il senn da l’artitgel 13 LPT.
+<sup>2</sup> Il ARE intermediescha en cas da conflicts territorials tranter ils servetschs federals sco er tranter la Confederaziun ed ils chantuns. Per mauns dal DATEC che fa la proposta eruescha el, sche las premissas èn ademplidas per pudair deliberar la planisaziun sco concept u sco plan sectorial en il senn da l’artitgel 13 LPT.
 
-<sup>3</sup> Il servetsch federal cumpetent ed il ARE mettan a disposiziun cuminaivlamain ils meds finanzials e persunals ch’èn necessaris per elavurar ils concepts ed ils plans secturials, e quai tenor ina clav da repartiziun che vegn fixada en il cas singul.
+<sup>3</sup> Il servetsch federal cumpetent ed il ARE mettan a disposiziun cuminaivlamain ils meds finanzials e persunals ch’èn necessaris per elavurar ils concepts ed ils plans sectorials, e quai tenor ina clav da repartiziun che vegn fixada en il cas singul.
 
-<sup>4</sup> Sche las relaziuns èn sa midadas, sch’i sa tschentan novas incumbensas u sch’igl è pussaivel da chattar ina soluziun tut en tut meglra, vegnan ils concepts ed ils plans secturials examinads ed – en cas da basegn – revedids cumplettamain u adattads.
+<sup>4</sup> Sche las relaziuns èn sa midadas, sch’i sa tschentan novas incumbensas u sch’igl è pussaivel da chattar ina soluziun tut en tut meglra, vegnan ils concepts ed ils plans sectorials examinads ed – en cas da basegn – revedids cumplettamain u adattads.
 
 ###### Art. 18 Collavuraziun
 
@@ -240,17 +240,17 @@ Per pudair identifitgar a temp eventuals conflicts en il rom da la planisaziun e
 - a. las autoritads pertutgadas da la Confederaziun, dals chantuns e da l’exteriur vischin;
 - b. las organisaziuns e las persunas pertutgadas dal dretg public e privat che n’appartegnan betg a l’administraziun, ma ch’èn incaricadas cun incumbensas publicas.
 
-<sup>2</sup> Sch’in plan directiv chantunal vertent impediss u engrevgiass sproporziunadamain da realisar las finamiras giavischadas en il plan secturial, coordineschan il chantun ed il servetsch federal cumpetent in cun l’auter las proceduras per adattar correspundentamain il plan directiv e per elavurar il plan secturial.
+<sup>2</sup> Sch’in plan directiv chantunal vertent impediss u engrevgiass sproporziunadamain da realisar las finamiras giavischadas en il plan sectorial, coordineschan il chantun ed il servetsch federal cumpetent in cun l’auter las proceduras per adattar correspundentamain il plan directiv e per elavurar il plan sectorial.
 
 ###### Art. 19 Audiziun dals chantuns e da las vischnancas; infurmaziun e cooperaziun da la populaziun
 
-<sup>1</sup> Il servetsch federal cumpetent trametta il sboz d’in concept u d’in plan secturial als chantuns pertutgads. Areguard ils cuntegns territorials concrets dal plan secturial als communitgescha el er, co che l’infurmaziun e la pussaivladad da cooperaziun da la populaziun èn da publitgar en ils organs da publicaziun uffizials.[^12]
+<sup>1</sup> Il servetsch federal cumpetent trametta il sboz d’in concept u d’in plan sectorial als chantuns pertutgads. Areguard ils cuntegns territorials concrets dal plan sectorial als communitgescha el er, co che l’infurmaziun e la pussaivladad da cooperaziun da la populaziun èn da publitgar en ils organs da publicaziun uffizials.[^12]
 
 <sup>2</sup> Il post chantunal spezialisà per dumondas da planisaziun consultescha ils posts chantunals, regiunals e communals interessads e procura che la populaziun possia cooperar en moda adequata.
 
 <sup>3</sup> Il servetsch federal cumpetent surpiglia ils custs da las annunzias publitgadas en ils organs da publicaziun uffizials.
 
-<sup>4</sup> Il sboz dal concept u dal plan secturial sto vegnir exponì publicamain durant almain 20 dis. La procedura d’audiziun dura per regla 3 mais. Per l’adattaziun da concepts e da plans secturials vegn quest termin scursanì adequatamain.
+<sup>4</sup> Il sboz dal concept u dal plan sectorial sto vegnir exponì publicamain durant almain 20 dis. La procedura d’audiziun dura per regla 3 mais. Per l’adattaziun da concepts e da plans sectorials vegn quest termin scursanì adequatamain.
 
 ###### Art. 19a[^13] Integraziun da l’Assamblea federala
 
@@ -262,53 +262,118 @@ Per pudair identifitgar a temp eventuals conflicts en il rom da la planisaziun e
 
 ###### Art. 20 Rectificaziun
 
-<sup>1</sup> Avant ch’il Cussegl federal deliberescha il concept u il plan secturial, survegnan ils chantuns la chaschun d’eruir eventualas cuntradicziuns cun la planisaziun directiva chantunala.
+<sup>1</sup> Avant ch’il Cussegl federal deliberescha il concept u il plan sectorial, survegnan ils chantuns la chaschun d’eruir eventualas cuntradicziuns cun la planisaziun directiva chantunala.
 
-<sup>2</sup> Sche questas cuntradicziuns na pon betg vegnir eliminadas, po vegnir dumandada ina procedura da rectificaziun avant la deliberaziun dal concept u dal plan secturial.
+<sup>2</sup> Sche questas cuntradicziuns na pon betg vegnir eliminadas, po vegnir dumandada ina procedura da rectificaziun avant la deliberaziun dal concept u dal plan sectorial.
 
 <sup>3</sup> Las disposiziuns davart la procedura da rectificaziun en connex cun ils plans directivs chantunals (art. 7 al. 2 ed art. 12 LPT sco er art. 13 da questa ordinaziun) valan tenor il senn. La procedura sto vegnir terminada uschè svelt sco pussaivel.
 
 ###### Art. 21 Deliberaziun
 
-<sup>1</sup> Il Cussegl federal deliberescha ils concepts ed ils plans secturials sco er lur adattaziuns sin dumonda dal departament ch’è cumpetent en chaussa.
+<sup>1</sup> Il Cussegl federal deliberescha ils concepts ed ils plans sectorials sco er lur adattaziuns sin dumonda dal departament ch’è cumpetent en chaussa.
 
 <sup>2</sup>
 
 Ademplind sia libertad d’appreziaziun planisatorica garantescha el en spezial:
 
-- a. ch’il concept u il plan secturial correspundia a las pretensiuns dal dretg da la planisaziun dal territori e dal dretg spezial;
-- b. ch’eventualas cuntradicziuns cun ils ulteriurs concepts e plans secturials da la Confederaziun sco er cun ils plans directivs chantunals vertents sajan eliminadas;
-- c. ch’il concept u il plan secturial resguardia adequatamain ils ulteriurs interess da la Confederaziun e dals chantuns ch’èn relevants per il territori.
+- a. ch’il concept u il plan sectorial correspundia a las pretensiuns dal dretg da la planisaziun dal territori e dal dretg spezial;
+- b. ch’eventualas cuntradicziuns cun ils ulteriurs concepts e plans sectorials da la Confederaziun sco er cun ils plans directivs chantunals vertents sajan eliminadas;
+- c. ch’il concept u il plan sectorial resguardia adequatamain ils ulteriurs interess da la Confederaziun e dals chantuns ch’èn relevants per il territori.
 
-<sup>3</sup> Adattaziuns correspundentas dals plans directivs chantunals approvescha el sche pussaivel il medem mument sco quai ch’el deliberescha il concept u il plan secturial.
+<sup>3</sup> Adattaziuns correspundentas dals plans directivs chantunals approvescha el sche pussaivel il medem mument sco quai ch’el deliberescha il concept u il plan sectorial.
 
-<sup>4</sup> Sche adattaziuns da plans secturials vertents na chaschunan nagins novs conflicts e n’han naginas consequenzas considerablas per il territori e per l’ambient, pon ellas vegnir deliberadas dal departament cumpetent.[^14]
+<sup>4</sup> Sche adattaziuns da plans sectorials vertents na chaschunan nagins novs conflicts e n’han naginas consequenzas considerablas per il territori e per l’ambient, pon ellas vegnir deliberadas dal departament cumpetent.[^14]
 
 ###### Art. 22 Vigur lianta
 
-<sup>1</sup> Ils concepts ed ils plans secturials èn liants per las autoritads.
+<sup>1</sup> Ils concepts ed ils plans sectorials èn liants per las autoritads.
 
 <sup>2</sup> Els obligheschan plinavant las organisaziuns e las persunas dal dretg public e privat che n’appartegnan betg a l’administraziun, ma ch’èn incaricadas cun incumbensas publicas.
 
-<sup>3</sup> Ina determinaziun oblighescha las autoritads, uschenavant che las consequenzas per il territori e per l’ambient, ch’èn colliadas cun la determinaziun, sa laschan giuditgar il mument da la determinaziun a maun da basas dal plan secturial e dal stadi da las planisaziuns da la Confederaziun e dals chantuns.
+<sup>3</sup> Ina determinaziun oblighescha las autoritads, uschenavant che las consequenzas per il territori e per l’ambient, ch’èn colliadas cun la determinaziun, sa laschan giuditgar il mument da la determinaziun a maun da basas dal plan sectorial e dal stadi da las planisaziuns da la Confederaziun e dals chantuns.
 
-###### Art. 23 Relaziun tranter ils plans secturials ed ils plans directivs chantunals
+###### Art. 23 Relaziun tranter ils plans sectorials ed ils plans directivs chantunals
 
-<sup>1</sup> Las disposiziuns ordinadas en il plan secturial en vista a la realisaziun da projects concrets èn liantas per il chantun, uschenavant che la Confederaziun ha cumpetenzas correspundentas en il sectur respectiv tenor la Constituziun u tenor la lescha.
+<sup>1</sup> Las disposiziuns ordinadas en il plan sectorial en vista a la realisaziun da projects concrets èn liantas per il chantun, uschenavant che la Confederaziun ha cumpetenzas correspundentas en il sectur respectiv tenor la Constituziun u tenor la lescha.
 
-<sup>2</sup> Sche l’adattaziun d’in plan directiv chantunal sa basa sin disposiziuns d’in plan secturial, prenda la Confederaziun enconuschientscha da tala sco actualisaziun.
+<sup>2</sup> Sche l’adattaziun d’in plan directiv chantunal sa basa sin disposiziuns d’in plan sectorial, prenda la Confederaziun enconuschientscha da tala sco actualisaziun.
 
 ## 2. secziun Infurmaziun e coordinaziun
 
 ###### Art. 24 Infurmaziun dals chantuns
 
-Per mauns dals chantuns fa la Confederaziun periodicamain ina survista dals concepts e dals plans secturials, da las basas necessarias per quest intent sco er dals projects da construcziun da la Confederaziun.
+Per mauns dals chantuns fa la Confederaziun periodicamain ina survista dals concepts e dals plans sectorials, da las basas necessarias per quest intent sco er dals projects da construcziun da la Confederaziun.
 
 ###### Art. 25 Coordinaziun
 
 <sup>1</sup> Pajond contribuziuns, approvond plans u dond permissiuns e concessiuns per mesiras che han in effect sin il territori examineschan ils servetschs federals, sche l’obligaziun da planisaziun è ademplida suffizientamain en vista a la decisiun.
 
 <sup>2</sup> Sch’in plan directiv sto vegnir adattà, coordinescha il ARE las proceduras tranter la Confederaziun ed il chantun.
+
+# 3a. chapitel[^15] Finamiras da stabilisaziun ordaifer las zonas da construcziun
+
+###### Art. 25a Precisaziun da las finamiras da stabilisaziun (art. 1 al. 2 lit. b<sup>ter</sup> e b<sup>quater</sup> sco er 8d al. 2 LPT)
+
+<sup>1</sup> La finamira da stabilisaziun tenor l’artitgel 1 alinea 2 litera b<sup>ter</sup> LPT vala per edifizis en il senn da l’artitgel 2 litera b da l’Ordinaziun dals 9 da zercladur 2017[^16] davart il register federal dals edifizis e da las abitaziuns. Ella na vala betg per edifizis cun ina surfatscha da main che 6 m<sup>2</sup>.
+
+<sup>2</sup> La finamira da stabilisaziun tenor l’artitgel 1 alinea 2 litera b<sup>quater</sup> LPT vala per las sigilladas dal terren ordaifer las zonas da construcziun, cun excepziun da talas en il territori d’alpegiada confurm a l’unitad da geodatas da basa tenor l’artitgel 5 da l’Ordinaziun dals 7 da december 1998[^17] davart las zonas agriculas.
+
+<sup>3</sup> In terren vala sco sigillà, sch’i sa tracta d’ina surfatscha da basa d’in edifizi u d’ina surfatscha da terren cun ina cuvrida impermeabla, sco betun u asfalt.
+
+###### Art. 25b Accumplientscha da las finamiras da stabilisaziun (art. 1, 8d e 24f LPT)
+
+<sup>1</sup> Las finamiras da stabilisaziun èn cuntanschidas, sch’il dumber d’edifizis ch’èn da resguardar respectivamain sche la surfatscha sigillada ch’è da resguardar en il chantun respectiv na surpassa betg pli che 2 pertschient da la valur da referenza correspundenta.
+
+<sup>2</sup> Las valurs da referenza èn fixadas en l’agiunta 1.
+
+<sup>3</sup> Las valurs da referenza vegnan calculadas da nov sin basa dals perimeters da las zonas da construcziun da la statistica da las zonas da construcziun 2032. Sch’ellas èn pli autas che las valurs da referenza tenor l’agiunta 1, vegnan ellas agiuntadas.
+
+###### Art. 25c Bilantscha da las midadas (art. 1 al. 2 lit. b<sup>quater</sup> ed 8d LPT)
+
+<sup>1</sup> Ils chantuns mainan ina bilantscha dals edifizis e da las sigillaziuns ch’èn da resguardar e ch’èn vegnids vitiers u crudads davent suenter il di da referenza.
+
+<sup>2</sup> Sigillaziuns ordaifer las zonas da construcziun, cun excepziun da talas en il territori d’alpegiada confurm a l’unitad da geodatas da basa tenor l’artitgel 5 da l’Ordinaziun dals 7 da december 1998[^18] davart las zonas agriculas, ch’èn vegnidas realisadas suenter il di da referenza e che n’han betg stuì vegnir resguardadas il mument da lur realisaziun en applicaziun da l’artitgel 1 alinea 2 litera b<sup>quater</sup> u da l’artitgel 8*d* alinea 2 LPT, ston vegnir integradas en la bilantscha sco novas sigillaziuns, sch’ils motivs, per ils quals ellas n’èn betg vegnidas resguardadas, èn crudads davent.
+
+<sup>3</sup> Sigillaziuns ordaifer las zonas da construcziun, cun excepziun da talas en il territori d’alpegiada confurm a l’unitad da geodatas da basa tenor l’artitgel 5 da l’Ordinaziun davart las zonas agriculas, ch’existivan avant il di da referenza, pon vegnir bunifitgadas en la bilantscha en cas d’ina demontascha er lura, sch’ellas servivan, il di da referenza, ad in’utilisaziun che na sto betg vegnir resguardada tenor l’artitgel 1 alinea 2 litera b<sup>quater</sup> u l’artitgel 8*d* alinea 2 LPT.
+
+###### Art. 25d Controlla periodica da l’accumplientscha da las finamiras da stabilisaziun (art. 8d al. 3 e 4 LPT)
+
+<sup>1</sup> La controlla periodica, sche las finamiras da stabilisaziun èn vegnidas cuntanschidas, ha lieu almain mintga 4 onns en il rom dal rapport tenor l’artitgel 9 alinea 1.
+
+<sup>2</sup> Sche l’observanza da las finamiras da stabilisaziun para d’esser periclitada, sto il plan directiv vegnir adattà danovamain a las pretensiuns da l’artitgel 8*d* LPT entaifer 5 onns.
+
+<sup>3</sup> Sch’il termin tenor l’alinea 2 è scadì senza esser vegnì duvrà, vala l’obligaziun da cumpensaziun tenor l’artitgel 25*e* alinea 1, fin che la Confederaziun ha approvà in’adattaziun dal plan directiv che satisfa a las pretensiuns legalas.
+
+###### Art. 25e Obligaziun da cumpensaziun en cas che las finamiras da stabilisaziun èn periclitadas u n’èn betg vegnidas cuntanschidas (art. 8d al. 4 e 38b al. 3 LPT)
+
+<sup>1</sup> En ils chantuns che n’adattan betg lur plan directiv entaifer il termin tenor l’artitgel 38*b* alinea 1 LPT u tenor l’artitgel 25*d* alinea 2 da questa ordinaziun, sto mintga edifizi permess da nov ordaifer las zonas da construcziun vegnir cumpensà tras la demoliziun d’in edifizi existent ordaifer las zonas da construcziun, fin che la Confederaziun ha approvà l’adattaziun correspundenta dal plan directiv.
+
+<sup>2</sup> En ils chantuns, en ils quals la finamira da stabilisaziun tenor l’artitgel 1 alinea 2 litera b<sup>ter</sup> LPT na vegn betg pli observada, sto mintga edifizi permess da nov ordaifer las zonas da construcziun vegnir cumpensà tras la demoliziun d’in edifizi existent ordaifer las zonas da construcziun.
+
+<sup>3</sup> En ils chantuns, en ils quals la finamira da stabilisaziun tenor l’artitgel 1 alinea 2 litera b<sup>quater</sup> LPT na vegn betg pli observada, sto mintga nova surfatscha sigillada imputabla ordaifer las zonas da construcziun ed ordaifer il territori d’alpegiada vegnir cumpensada tras la recultivaziun d’ina surfatscha da la medema grondezza ordaifer las zonas da construcziun ed ordaifer il territori d’alpegiada.
+
+<sup>4</sup> Ils chantuns che n’han betg adattà a temp lur plan directiv u che n’observan betg pli las finamiras da stabilisaziun, vegnan menziunads en l’agiunta 2.
+
+<sup>5</sup> Las lavurs da construcziun dastgan cumenzar pir, cura che la demoliziun cumpensatorica e la recultivaziun correspundenta èn succedidas u garantidas.
+
+###### Art. 25f Utilisaziun da libertads d’agir
+
+<sup>1</sup> Il dretg chantunal po reglar, co che las libertads d’agir tenor l’artitgel 25*b* alinea 1 e las demoliziuns cumpensatoricas tenor ils artitgels 25*e*, 33*a* e 43 duain vegnir utilisadas a favur da tscherts intents d’utilisaziun, en spezial a favur da projects da construcziun dal maun public e da l’agricultura.
+
+<sup>2</sup> Sch’ina demoliziun duai servir pir pli tard ad ina cumpensaziun, ston las premissas correspundentas vegnir fixadas gia a chaschun da la decisiun davart la demoliziun.
+
+###### Art. 25g Edifizis e sigillaziuns permess da la Confederaziun
+
+<sup>1</sup> Sche edifizis vegnan construids u allontanads u sche surfatschas vegnan sigilladas u dissigilladas ordaifer las zonas da construcziun sin basa da plans approvads da la Confederaziun, vegnan ils plans che cuntegnan la nova situaziun legala annunziads a l’autoritad chantunala cumpetenta.
+
+<sup>2</sup>
+
+En las bilantschas chantunalas tenor l’artitgel 25*c* na ston edifizis e surfatschas sigilladas ch’èn vegnids realisads dapi il di da referenza sin basa da plans approvads da la Confederaziun, betg vegnir resguardads, uschè ditg ch’els vegnan utilisads confurm a l’intent ed uschenavant ch’els:
+
+- a. n’èn betg suttamess a la suveranitad da planisaziun dals chantuns; u
+- b. na ston betg vegnir resguardads en applicaziun da l’artitgel 1 alinea 2 litera b<sup>quater</sup> u da l’artitgel 8*d* alinea 2 LPT.
+
+<sup>3</sup> Sche l’intent da tals edifizis u da talas surfatschas sigilladas croda davent, exequescha l’autoritad cumpetenta in’eventuala obligaziun d’allontanament.
 
 # 4. chapitel Surfatschas cun culturas alternantas
 
@@ -322,7 +387,7 @@ Per mauns dals chantuns fa la Confederaziun periodicamain ina survista dals conc
 
 ###### Art. 27 Valurs directivas da la Confederaziun
 
-<sup>1</sup> Cun il consentiment dal Departament federal d’economia, furmaziun e retschertga fixescha il DATEC valurs directivas per la dimensiun minimala da surfatschas cun culturas alternantas sco er per lur repartiziun sin ils chantuns; la disposiziun vegn publitgada en il Fegl uffizial federal.[^15]
+<sup>1</sup> Cun il consentiment dal Departament federal d’economia, furmaziun e retschertga fixescha il DATEC valurs directivas per la dimensiun minimala da surfatschas cun culturas alternantas sco er per lur repartiziun sin ils chantuns; la disposiziun vegn publitgada en il Fegl uffizial federal.[^19]
 
 <sup>2</sup> L’Uffizi federal d’agricultura infurmescha ils chantuns davart las retschertgas e las planisaziuns che servan sco basa per las valurs directivas.
 
@@ -332,9 +397,9 @@ Per mauns dals chantuns fa la Confederaziun periodicamain ina survista dals conc
 
 <sup>2</sup> Per quest intent inditgeschan els per mintga vischnanca – en furma cartografica ed en cifras – la posiziun, la dimensiun e la qualitad da las surfatschas cun culturas alternantas; els mussan, tge surfatschas cun culturas alternantas ch’èn situadas en zonas da construcziun betg avertas u en autras zonas betg destinadas a l’utilisaziun agricula.
 
-###### Art. 29 Plan secturial da la Confederaziun
+###### Art. 29 Plan sectorial da la Confederaziun
 
-En il plan secturial da las surfatschas cun culturas alternantas fixescha la Confederaziun la dimensiun minimala da surfatschas cun culturas alternantas sco er lur repartiziun sin ils chantuns.
+En il plan sectorial da las surfatschas cun culturas alternantas fixescha la Confederaziun la dimensiun minimala da surfatschas cun culturas alternantas sco er lur repartiziun sin ils chantuns.
 
 ###### Art. 30 Garanzia da las surfatschas cun culturas alternantas
 
@@ -345,9 +410,9 @@ En il plan secturial da las surfatschas cun culturas alternantas fixescha la Con
 Surfatschas cun culturas alternantas dastgan vegnir enzonadas mo, sche:
 
 - a. ina finamira impurtanta ord vista dal chantun na po betg vegnir cuntanschida en moda raschunaivla senza far diever da surfatschas cun culturas alternantas; e
-- b. i vegn garantì che las surfatschas duvradas vegnian nizzegiadas optimalmain tenor il stadi da las enconuschientschas.[^16]
+- b. i vegn garantì che las surfatschas duvradas vegnian nizzegiadas optimalmain tenor il stadi da las enconuschientschas.[^20]
 
-<sup>2</sup> Ils chantuns garanteschan che lur part da la dimensiun minimala da surfatschas cun culturas alternantas (art. 29) saja segirada duraivlamain.[^17] Sche questa part na po betg vegnir garantida ordaifer las zonas da construcziun, fixeschan els zonas da planisaziun (art. 27 LPT) per territoris betg averts en zonas da construcziun.
+<sup>2</sup> Ils chantuns garanteschan che lur part da la dimensiun minimala da surfatschas cun culturas alternantas (art. 29) saja segirada duraivlamain.[^21] Sche questa part na po betg vegnir garantida ordaifer las zonas da construcziun, fixeschan els zonas da planisaziun (art. 27 LPT) per territoris betg averts en zonas da construcziun.
 
 <sup>3</sup> Per segirar las surfatschas cun culturas alternantas en zonas da construcziun po il Cussegl federal fixar zonas d’utilisaziun temporaras (art. 37 LPT).
 
@@ -355,7 +420,7 @@ Surfatschas cun culturas alternantas dastgan vegnir enzonadas mo, sche:
 
 # 5. chapitel Plans d’utilisaziun
 
-## 1. secziun[^18] Grondezza totala da las zonas da construcziun en il chantun
+## 1. secziun[^22] Grondezza totala da las zonas da construcziun en il chantun
 
 ###### Art. 30a
 
@@ -365,7 +430,7 @@ Surfatschas cun culturas alternantas dastgan vegnir enzonadas mo, sche:
 
 <sup>3</sup> Il DATEC è cumpetent per elavurar las directivas tenor l’artitgel 15 alinea 5 LPT cun ils chantuns.
 
-## 2. secziun Avertura[^19]
+## 2. secziun Avertura[^23]
 
 ###### Art. 31 Survista dal stadi da l’avertura
 
@@ -377,7 +442,7 @@ Surfatschas cun culturas alternantas dastgan vegnir enzonadas mo, sche:
 
 <sup>4</sup> La survista po vegnir consultada da mintga persuna.
 
-###### Art. 32[^20] Mesiras dals chantuns
+###### Art. 32[^24] Mesiras dals chantuns
 
 <sup>1</sup> L’autoritad chantunala guarda che la communitad adempleschia sias incumbensas d’avertura e ch’ella etappeschia l’avertura en cas da basegn.
 
@@ -385,24 +450,24 @@ Surfatschas cun culturas alternantas dastgan vegnir enzonadas mo, sche:
 
 <sup>3</sup> L’autoritad chantunala controllescha, sch’ils plans d’utilisaziun ston vegnir adattads en ils cas, nua che las zonas da construcziun na vegnan betg avertas da la communitad entaifer il termin previs en il program d’avertura.
 
-## 3. secziun[^21] Stabiliments da producziun d’energia e stabiliments d’infrastructura[^22]
+## 3. secziun[^25] Stabiliments da producziun d’energia e stabiliments d’infrastructura[^26]
 
-###### Art. 32<sup>bis</sup>[^23] Cumbinaziun da stabiliments d’infrastructura (art. 24<sup>bis</sup> al. 1 LPT)
+###### Art. 32<sup>bis</sup>[^27] Cumbinaziun da stabiliments d’infrastructura (art. 24<sup>bis</sup> al. 1 LPT)
 
 <sup>1</sup> Sche quai è pussaivel e cunvegnent, ston stabiliments d’infrastructura vegnir cumbinads u reunids e vegnir previs en lieus uschè pauc sensibels sco pussaivel. Il terren cultivabel sto vegnir schanegià.
 
 <sup>2</sup> Sch’in terren duai vegnir duvrà per stabiliments d’infrastructura, stoi vegnir examinà, cun tge autras utilisaziuns che quest diever pudess vegnir collià.
 
-###### Art. 32a Implants solars che vegnan installads sin tetgs e che na dovran nagina permissiun (art. 18a LPT)[^24]
+###### Art. 32a Implants solars che vegnan installads sin tetgs e che na dovran nagina permissiun (art. 18a LPT)[^28]
 
 <sup>1</sup>
 
-Implants solars sin in tetg valan sco adattads suffizientamain (art. 18*a* al. 1 LPT), sch’els:[^25]
+Implants solars sin in tetg valan sco adattads suffizientamain (art. 18*a* al. 1 LPT), sch’els:[^29]
 
 - a. surpassan en moda rectangulara la surfatscha dal tetg per maximalmain 20 cm;
-- b.[^26] na surpassan – guardà da surengiu – betg la surfatscha dal tetg;
+- b.[^30] na surpassan – guardà da surengiu – betg la surfatscha dal tetg;
 - c. han – tenor il stadi da la tecnica – in pitschen grad da reflexiun; e
-- d.[^27] èn posiziunads cumpactamain; largias per motivs tecnics u in posiziunament spustà pervia da la surfatscha disponibla èn admissibels.
+- d.[^31] èn posiziunads cumpactamain; largias per motivs tecnics u in posiziunament spustà pervia da la surfatscha disponibla èn admissibels.
 
 <sup>1bis</sup>
 
@@ -410,13 +475,13 @@ Implants solars sin tetgs plats valan er lura sco adattads suffizientamain, sch�
 
 - a. els surpassan l’ur sura da la finiziun dal tetg per maximalmain 1 meter;
 - b. els èn spustadas enavos uschè fitg da l’ur dal tetg, ch’els n’èn betg visibels, sch’ins guarda en in angul da 45 grads da sutensi; e
-- c. els han – tenor il stadi da la tecnica – in pitschen grad da reflexiun.[^28]
+- c. els han – tenor il stadi da la tecnica – in pitschen grad da reflexiun.[^32]
 
 <sup>2</sup> Prescripziuns da furmaziun concretas dal dretg chantunal èn applitgablas, sch’ellas èn raschunaivlas per mantegnair interess da protecziun giustifitgads e sch’ellas na restrenschan betg l’utilisaziun da l’energia solara pli fitg che l’alinea 1.
 
 <sup>3</sup> Projects che na dovran nagina permissiun ston vegnir annunziads avant il cumenzament da las lavurs da construcziun a l’autoritad che conceda las permissiuns da construcziun u ad in’autra autoritad cumpetenta tenor il dretg chantunal. Il dretg chantunal fixescha il termin sco er ils plans ed ils documents ch’èn d’agiuntar a l’annunzia.
 
-###### Art. 32a<sup>bis</sup>[^29] Implants solars che vegnan installads vi da fatschadas e che na dovran nagina permissiun (art. 18a LPT)
+###### Art. 32a<sup>bis</sup>[^33] Implants solars che vegnan installads vi da fatschadas e che na dovran nagina permissiun (art. 18a LPT)
 
 <sup>1</sup>
 
@@ -447,24 +512,24 @@ Uschenavant ch’il dretg chantunal na prevesa nagut auter, ston els ultra da qu
 
 Sco monuments culturals d’impurtanza chantunala e naziunala (art. 18*a* al. 3 LPT) valan:
 
-- a.[^30] bains culturals tenor l’artitgel 1 literas a e b da l’Ordinaziun dals 29 d’october 2014<sup>[^31]</sup> davart la protecziun dals bains culturals en cas da conflicts armads, catastrofas e situaziuns d’urgenza;
-- b. territoris, gruppas d’edifizis ed elements singuls che figureschan cun la finamira da mantegniment A en l’Inventari federal dals lieus svizzers d’impurtanza naziunala degns da protecziun[^32];
-- c. bains culturals d’impurtanza naziunala u regiunala che figureschan en in auter inventari che la Confederaziun ha concludì sin basa da la Lescha federala dal 1. da fanadur 1966[^33] davart la protecziun da la natira e da la patria (LPNP);
+- a.[^34] bains culturals tenor l’artitgel 1 literas a e b da l’Ordinaziun dals 29 d’october 2014<sup>[^35]</sup> davart la protecziun dals bains culturals en cas da conflicts armads, catastrofas e situaziuns d’urgenza;
+- b. territoris, gruppas d’edifizis ed elements singuls che figureschan cun la finamira da mantegniment A en l’Inventari federal dals lieus svizzers d’impurtanza naziunala degns da protecziun[^36];
+- c. bains culturals d’impurtanza naziunala u regiunala che figureschan en in auter inventari che la Confederaziun ha concludì sin basa da la Lescha federala dal 1. da fanadur 1966[^37] davart la protecziun da la natira e da la patria (LPNP);
 - d. bains culturals d’impurtanza naziunala u regiunala, per ils quals èn vegnidas concedidas contribuziuns federalas en il senn da l’artitgel 13 LPNP;
 - e. edifizis e stabiliments che tutgan, sin basa da lur protecziun, al champ d’applicaziun da l’artitgel 24*d* alinea 2 LPT u da l’artitgel 39 alinea 2 da questa ordinaziun;
 - f. objects che vegnan designads, en il plan directiv approvà da la Confederaziun, sco monuments culturals d’impurtanza chantunala en il senn da l’artitgel 18*a* alinea 3 LPT.
 
-###### Art. 32c[^34] Implants solars betg plazzads libramain ordaifer las zonas da construcziun (art. 24 LPT)[^35]
+###### Art. 32c[^38] Implants solars betg plazzads libramain ordaifer las zonas da construcziun (art. 24 LPT)[^39]
 
-<sup>1</sup> Implants solars betg plazzads libramain, ch’èn situads ordaifer las zonas da construcziun e ch’èn colliads cun la rait electrica, pon vegnir permess sco liads al lieu en spezial, sch’els furman opticamain in’unitad cun edifizis u stabiliments legals che vegnan previsiblamain ad exister a pli lunga vista.[^36]
+<sup>1</sup> Implants solars betg plazzads libramain, ch’èn situads ordaifer las zonas da construcziun e ch’èn colliads cun la rait electrica, pon vegnir permess sco liads al lieu en spezial, sch’els furman opticamain in’unitad cun edifizis u stabiliments legals che vegnan previsiblamain ad exister a pli lunga vista.[^40]
 
-<sup>2</sup> Sche l’implant solar è suttamess ad in’obligaziun da planisaziun, dovra il project ina basa correspundenta.[^37]
+<sup>2</sup> Sche l’implant solar è suttamess ad in’obligaziun da planisaziun, dovra il project ina basa correspundenta.[^41]
 
 <sup>3</sup> En mintga cas ston ils interess vegnir considerads en moda cumplessiva.
 
 <sup>4</sup> Sche las premissas per la permissiun n’èn betg pli ademplidas, ston ils implants e las parts dals implants correspundents vegnir demontads.
 
-###### Art. 32d[^38] Implants solars libers ordaifer las zonas da construcziun, che n’èn betg d’interess naziunal (art. 24<sup>ter</sup> LPT)
+###### Art. 32d[^42] Implants solars libers ordaifer las zonas da construcziun, che n’èn betg d’interess naziunal (art. 24<sup>ter</sup> LPT)
 
 <sup>1</sup> La dependenza dal lieu d’implants solars libers ordaifer las zonas da construcziun, che n’èn betg d’interess naziunal, sa drizza tenor l’artitgel 24<sup>ter</sup> LPT.
 
@@ -474,7 +539,7 @@ Sco monuments culturals d’impurtanza chantunala e naziunala (art. 18*a* al. 3 
 
 <sup>4</sup> Il dretg chantunal regla las cumpetenzas e las proceduras per l’execuziun d’uffizi areguard l’obligaziun da demontascha tenor l’artitgel 24<sup>ter</sup> alinea 3 LPT.
 
-###### Art. 32e[^39] Stabiliments per l’utilisaziun d’energia or da biomassa (art. 24<sup>quater</sup> LPT)
+###### Art. 32e[^43] Stabiliments per l’utilisaziun d’energia or da biomassa (art. 24<sup>quater</sup> LPT)
 
 <sup>1</sup>
 
@@ -495,7 +560,7 @@ Il deposit temporar da material da partenza u da products finals ordaifer las zo
 
 <sup>4</sup> En mintga cas ston ils interess vegnir considerads en moda cumplessiva.
 
-###### Art. 32f[^40] Stabiliments per transfurmar energias regenerablas en idrogen, en metan u en auters idrocarbons sintetics (art. 24<sup>quater</sup> LPT)
+###### Art. 32f[^44] Stabiliments per transfurmar energias regenerablas en idrogen, en metan u en auters idrocarbons sintetics (art. 24<sup>quater</sup> LPT)
 
 <sup>1</sup>
 
@@ -509,25 +574,33 @@ Stabiliments per transfurmar energias regenerablas en idrogen, en metan u en aut
 
 <sup>3</sup> En mintga cas ston ils interess vegnir considerads en moda cumplessiva.
 
-###### Art. 32g[^41] Conducts da raits termicas (art. 24<sup>quinquies</sup> LPT)
+###### Art. 32g[^45] Conducts da raits termicas (art. 24<sup>quinquies</sup> LPT)
 
 <sup>1</sup> Conducts da raits termicas ordaifer las zonas da construcziun pon vegnir permess sco liads al lieu en spezial, sch’il trassé è uschè direct sco pussaivel e sche l’energia po vegnir utilisada qua tras en moda pli effizienta.
 
 <sup>2</sup> En mintga cas ston ils interess vegnir considerads en moda cumplessiva.
 
-###### Art. 32h[^42] Indrizs da telefonia mobila (art. 24<sup>bis</sup> al. 1 segunda frasa LPT)
+###### Art. 32h[^46] Indrizs da telefonia mobila (art. 24<sup>bis</sup> al. 1 segunda frasa LPT)
 
 <sup>1</sup> Cumplementarmain als cas tenor l’artitgel 24<sup>bis</sup> alineas 2 e 3 LPT èn indrizs necessaris da telefonia mobila liads al lieu, sch’els vegnan integrads en ina pitga d’auta tensiun u installads en autra moda entaifer la siluetta d’in stabiliment d’infrastructura existent u nov. La permissiun sto vegnir fatga dependenta da l’existenza dal stabiliment, en il qual l’indriz da telefonia mobila vegn integrà.
 
 <sup>2</sup> En mintga cas ston ils interess vegnir considerads en moda cumplessiva.
 
-## 4. secziun Abitadis pitschens ordaifer la zona da construcziun[^43]
+## 4. secziun Zonas spezialas betg surbajegiablas[^47]
 
-###### Art. 33
+###### Art. 33 Abitadis pitschens ordaifer las zonas da construcziun[^48]
 
 Per mantegnair abitadis pitschens ordaifer la zona da construcziun pon vegnir determinadas zonas spezialas tenor l’artitgel 18 LPT, p.ex. zonas d’aclauns u zonas da mantegniment, sche la charta u il text dal plan directiv chantunal (art. 8 LPT) prevesa quai.
 
-## 5. secziun Confurmitad a la zona d’agricultura[^44]
+###### Art. 33a[^49] Zonas betg surbajegiablas cun utilisaziuns che ston vegnir cumpensadas (art. 18<sup>bis</sup> LPT)
+
+<sup>1</sup> La meglieraziun da la situaziun generala vegn giuditgada a maun d’ina consideraziun cumplessiva dals interess areguard las finamiras ed ils princips da la planisaziun dal territori e resguardond spezialmain la structura d’abitadi, la cuntrada, la cultura da construcziun, il terren cultivà e la biodiversitad.
+
+<sup>2</sup> Terren cultivà utilisà sto vegnir cumpensà cumplainamain ed en moda equivalenta. Novs volumens d’edifizis sur terra ston vegnir cumpensads cumplainamain, nun che motivs objectivs s’opponian a quai.
+
+<sup>3</sup> Utilisaziuns che ston vegnir cumpensadas dastgan mo vegnir realisadas ed exequidas, sche las cumpensaziuns e revalitaziuns necessarias èn succedidas u garantidas e mo uschè ditg ch’ellas existan.
+
+## 5. secziun Confurmitad a la zona d’agricultura[^50]
 
 ###### Art. 34 Confurmitad generala d’edifizis e da stabiliments a la zona d’agricultura (art. 16a al. 1–3 LPT)
 
@@ -558,7 +631,7 @@ La permissiun dastga mo vegnir dada:
 
 <sup>5</sup> Edifizis e stabiliments che servan a l’agricultura pratitgada durant il temp liber na valan betg sco confurms a la zona d’agricultura.
 
-###### Art. 34a[^45] Edifizis e stabiliments per gudagnar energia or da biomassa (art. 16a al. 1<sup>bis</sup> LPT)
+###### Art. 34a[^51] Edifizis e stabiliments per gudagnar energia or da biomassa (art. 16a al. 1<sup>bis</sup> LPT)
 
 <sup>1</sup>
 
@@ -566,7 +639,7 @@ Admissibels èn edifizis e stabiliments che vegnan duvrads per:
 
 - a. gudagnar combustibels e carburants;
 - b. producir electricitad cun la chalur dals combustibels e dals carburants gudagnads;
-- c.[^46] ...
+- c.[^52] ...
 - d. conducts per transportar l’energia a clientella adattada sco er per transportar natiers la biomassa e per transportar davent las substanzas che resultan suenter avair gudagnà l’energia;
 - e. tractar la biomassa ch’è vegnida transportada natiers e las substanzas che resultan suenter avair gudagnà l’energia.
 
@@ -575,23 +648,23 @@ Admissibels èn edifizis e stabiliments che vegnan duvrads per:
 Admissibels èn plinavant edifizis e stabiliments che vegnan duvrads per producir chalur or da biomassa lainusa e per distribuir questa chalur:
 
 - a. sche las installaziuns necessarias vegnan plazzadas entaifer il center dal manaschi respectiv en edifizis existents che na vegnan betg pli duvrads per l’agricultura;
-- b. sche las singulas parts dals stabiliments correspundan als standards actuals d’auta effizienza energetica.[^47]
+- b. sche las singulas parts dals stabiliments correspundan als standards actuals d’auta effizienza energetica.[^53]
 
 <sup>2</sup> Passa la mesadad da la massa dals substrats elavurads sto derivar dal manaschi respectiv ubain da manaschis agriculs ch’èn per regla situads entaifer ina distanza da viadi da 15 km. Questa part sto importar almain 10 pertschient dal cuntegn energetic da tut ils substrats elavurads. Las funtaunas dals ulteriurs substrats ston per regla esser situadas entaifer ina distanza da viadi da 50 km. Excepziunalmain pon vegnir permessas distanzas da viadi pli lungas.
 
-<sup>3</sup> L’entir stabiliment sto esser part d’in manaschi agricul e contribuir a l’utilisaziun effizienta da las energias regenerablas.[^48]
+<sup>3</sup> L’entir stabiliment sto esser part d’in manaschi agricul e contribuir a l’utilisaziun effizienta da las energias regenerablas.[^54]
 
 <sup>4</sup> Las premissas da l’artitgel 34 alinea 4 ston esser ademplidas.
 
-###### Art. 34b[^49] Edifizis e stabiliments per tegnair ed utilisar chavals (art. 16a<sup>bis</sup> LPT)
+###### Art. 34b[^55] Edifizis e stabiliments per tegnair ed utilisar chavals (art. 16a<sup>bis</sup> LPT)
 
-<sup>1</sup> Sco manaschis agriculs valan manaschis en il senn da l’artitgel 5 u 7 da la Lescha federala dals 4 d’october 1991[^50] davart il dretg funsil puril (LDFP).
+<sup>1</sup> Sco manaschis agriculs valan manaschis en il senn da l’artitgel 5 u 7 da la Lescha federala dals 4 d’october 1991[^56] davart il dretg funsil puril (LDFP).
 
 <sup>2</sup> Sin manaschis agriculs existents che n’adempleschan betg las premissas tenor l’artitgel 5 u 7 LDFP areguard las forzas da lavur da standard, pon vegnir permessas tant las mesiras architectonicas per tegnair chavals en edifizis e stabiliments existents sco er ils stabiliments al liber ch’èn necessaris per tegnair ils chavals confurm a lur natira, sch’igl è avant maun ina basa da pavel suffizienta che deriva principalmain dal manaschi sez e sch’igl ha pastgiras per tegnair ils chavals.
 
 <sup>3</sup>
 
-La clasira tenor l’artitgel 2 alinea 3 litera f da l’Ordinaziun dals 23 d’avrigl 2008[^51] davart la protecziun dals animals, ch’è endrizzada per ch’ils chavals possian sortir e sa mover mintga di e da tutta aura (areal per tutta aura), sto ademplir las suandantas premissas:
+La clasira tenor l’artitgel 2 alinea 3 litera f da l’Ordinaziun dals 23 d’avrigl 2008[^57] davart la protecziun dals animals, ch’è endrizzada per ch’ils chavals possian sortir e sa mover mintga di e da tutta aura (areal per tutta aura), sto ademplir las suandantas premissas:
 
 - a. l’areal per tutta aura sto cunfinar directamain cun la stalla. Nua che quai n’è betg pussaivel, serva in’eventuala plazza per l’utilisaziun dals chavals a medem temp sco areal per tutta aura. Sch’i dovra, pervia dal dumber da chavals, ina surfatscha supplementara per ch’ils chavals possian sortir e sa mover, dastga questa surfatscha esser separada da la stalla;
 - b. sche l’areal per tutta aura è pli grond che la surfatscha minimala tenor la legislaziun davart la protecziun dals animals, stoi esser pussaivel da puspè allontanar la fixaziun dal terren senza gronda lavur. L’areal per tutta aura na dastga dentant betg esser pli grond che la surfatscha recumandada tenor la legislaziun davart la protecziun dals animals.
@@ -617,7 +690,7 @@ Las plazzas per utilisar ils chavals, sco per exempel plazzas da chavaltgar, cir
 
 Edifizis e stabiliments ch’èn destinads a tegnair animals e ch’èn en la proprietad exclusiva d’ina persuna natirala pon vegnir construids cuminaivlamain per plirs manaschis:
 
-- a.[^52] sch’ils manaschis furman ina cuminanza da manaschis u ina cuminanza da secturs da manaschi ch’è renconuschida da l’uffizi chantunal cumpetent;
+- a.[^58] sch’ils manaschis furman ina cuminanza da manaschis u ina cuminanza da secturs da manaschi ch’è renconuschida da l’uffizi chantunal cumpetent;
 - b. sch’il contract è suttascrit da tut ils commembers da la cuminanza ed è agiuntà a la dumonda; e
 - c. sch’il contract vala anc almain 10 onns a partir dal mument che la permissiun da construcziun vegn concedida.
 
@@ -625,7 +698,7 @@ Edifizis e stabiliments ch’èn destinads a tegnair animals e ch’èn en la pr
 
 <sup>1</sup>
 
-Sco augment intern (art. 16*a* al. 2 LPT) vala la construcziun d’edifizis e da stabiliments ch’èn destinads a tegnair animals independentamain dal terren:[^53]
+Sco augment intern (art. 16*a* al. 2 LPT) vala la construcziun d’edifizis e da stabiliments ch’èn destinads a tegnair animals independentamain dal terren:[^59]
 
 - a. sche la contribuziun per cuvrir la producziun independenta dal terren è pli pitschna che la contribuziun per cuvrir la producziun dependenta dal terren; u
 - b. sch’il potenzial da substanza sitga che deriva da la cultivaziun da plantas correspunda ad ina part d’almain 70 pertschient dal basegn da substanza sitga da l’effectiv d’animals.
@@ -636,7 +709,7 @@ Sco augment intern (art. 16*a* al. 2 LPT) vala la construcziun d’edifizis e da
 
 ###### Art. 37 Augments interns en il sectur da la cultivaziun da verdura e da l’orticultura productiva
 
-<sup>1</sup> Sco augment intern (art. 16*a* al. 2 LPT) vala la construcziun d’edifizis e da stabiliments ch’èn destinads a la cultivaziun da verdura ed a l’orticultura independenta dal terren, sche la surfatscha che vegn cultivada independentamain dal terren na surpassa betg 35 pertschient da la surfatscha ch’è destinada a la cultivaziun da verdura u a l’orticultura e n’importa betg dapli che 5000 m<sup>2</sup>.[^54]
+<sup>1</sup> Sco augment intern (art. 16*a* al. 2 LPT) vala la construcziun d’edifizis e da stabiliments ch’èn destinads a la cultivaziun da verdura ed a l’orticultura independenta dal terren, sche la surfatscha che vegn cultivada independentamain dal terren na surpassa betg 35 pertschient da la surfatscha ch’è destinada a la cultivaziun da verdura u a l’orticultura e n’importa betg dapli che 5000 m<sup>2</sup>.[^60]
 
 <sup>2</sup> La cultivaziun vegn considerada sco independenta dal terren, sch’i n’exista betg ina relaziun stretga avunda cun il terren natiral.
 
@@ -644,7 +717,7 @@ Sco augment intern (art. 16*a* al. 2 LPT) vala la construcziun d’edifizis e da
 
 En il rom da sia planisaziun directiva u sin la via legislativa fixescha il chantun las pretensiuns che ston vegnir observadas per determinar zonas tenor l’artitgel 16*a* alinea 3 LPT; en quest reguard èn decisivas las finamiras ed ils princips tenor ils artitgels 1 e 3 LPT.
 
-## 5a. secziun[^55] Precedenza da l’agricultura en la zona d’agricultura (art. 16 al. 5 LPT)
+## 5a. secziun[^61] Precedenza da l’agricultura en la zona d’agricultura (art. 16 al. 5 LPT)
 
 ###### Art. 38a
 
@@ -669,11 +742,11 @@ En cas da plants pervia d’odurs e da canera, en cas che las disposiziuns d’o
 
 <sup>5</sup> Ina permissiun da construcziun ch’è stada il motiv per in basegn da protecziun pli grond concernent il dretg da l’ambient scroda, sch’i resulta pli tard in conflict cun emissiuns d’odurs u da canera da l’agricultura.
 
-## 6. secziun[^56] Excepziuns per edifizis e stabiliments ordaifer las zonas da construcziun
+## 6. secziun[^62] Excepziuns per edifizis e stabiliments ordaifer las zonas da construcziun
 
-###### Art. 39 Edifizis marcants per la cuntrada[^57]
+###### Art. 39 Edifizis marcants per la cuntrada[^63]
 
-<sup>1</sup> ...[^58]
+<sup>1</sup> ...[^64]
 
 <sup>2</sup>
 
@@ -684,13 +757,13 @@ Sco liada al lieu pon ils chantuns permetter la midada da l’utilisaziun d’ed
 - c. sch’il mantegniment duraivel dals edifizis po vegnir garantì mo tras ina midada d’utilisaziun; e
 - d. sch’il plan directiv chantunal cuntegna ils criteris per giuditgar la dignitad da protecziun da las cuntradas e dals edifizis.
 
-<sup>3</sup> Permissiuns tenor quest artitgel dastgan mo vegnir concedidas, sche las caracteristicas essenzialas da l’aspect exteriur, da la structura architectonica fundamentala e dals conturns na vegnan betg midadas.[^59]
+<sup>3</sup> Permissiuns tenor quest artitgel dastgan mo vegnir concedidas, sche las caracteristicas essenzialas da l’aspect exteriur, da la structura architectonica fundamentala e dals conturns na vegnan betg midadas.[^65]
 
-<sup>4</sup> Las permissiuns tenor l’alinea 2 scadan, sche l’edifizi u – uschenavant che quai è en la responsabladad dal proprietari dal bain immobigliar – la cuntrada circumdanta ha pers la dignitad da protecziun.[^60]
+<sup>4</sup> Las permissiuns tenor l’alinea 2 scadan, sche l’edifizi u – uschenavant che quai è en la responsabladad dal proprietari dal bain immobigliar – la cuntrada circumdanta ha pers la dignitad da protecziun.[^66]
 
-<sup>5</sup> En cas da midadas illegalas da la cuntrada tenor l’alinea 2 procura in’autoritad chantunala ch’il restabiliment dal stadi legal vegnia disponì ed exequì.[^61]
+<sup>5</sup> En cas da midadas illegalas da la cuntrada tenor l’alinea 2 procura in’autoritad chantunala ch’il restabiliment dal stadi legal vegnia disponì ed exequì.[^67]
 
-###### Art. 40[^62] Manaschis accessorics betg agriculs (art. 24b LPT)
+###### Art. 40[^68] Manaschis accessorics betg agriculs (art. 24b LPT)
 
 <sup>1</sup>
 
@@ -699,7 +772,7 @@ La permissiun d’in manaschi accessoric betg agricul premetta:
 - a. che quel sa chattia entaifer il center dal manaschi agricul;
 - b. che quel saja concepì uschia, che la gestiun dal manaschi agricul restia garantida;
 - c. ch’il caracter dal bain na vegnia betg midà essenzialmain;
-- d. ch’i sa tractia d’in manaschi en il senn da l’artitgel 5 u 7 LDFP[^63].
+- d. ch’i sa tractia d’in manaschi en il senn da l’artitgel 5 u 7 LDFP[^69].
 
 <sup>2</sup> La cumprova ch’in manaschi saja dependent d’entradas supplementaras (art. 24*b* al. 1 LPT) sto vegnir furnida tras in concept da gestiun.
 
@@ -714,64 +787,64 @@ Sco manaschis accessorics che han ina stretga colliaziun materiala cun il manasc
 
 <sup>5</sup> Sche las premissas per ina permissiun tenor l’artitgel 24*b* LPT n’èn betg pli ademplidas, scada la permissiun. L’autoritad cumpetenta constatescha quai tras ina disposiziun. Sin dumonda stoi vegnir decidì en ina nova procedura da permissiun, sch’il manaschi accessoric betg agricul po vegnir permess sin basa d’ina autra disposiziun.
 
-###### Art. 41[^64] Champ d’applicaziun da l’artitgel 24c LPT
+###### Art. 41[^70] Champ d’applicaziun da l’artitgel 24c LPT
 
 <sup>1</sup> L’artitgel 24*c* LPT è applitgabel per edifizis e stabiliments ch’èn vegnids construids u midads legalmain, avant ch’il bain immobigliar respectiv è daventà part dal territori betg surbajegiabel en il senn dal dretg federal (edifizis e stabiliments construids tenor il dretg anteriur).
 
 <sup>2</sup> El n’è betg applitgabel per edifizis e stabiliments agriculs isolads e nunabitads.
 
-###### Art. 42 Transfurmaziun d’edifizis e da stabiliments construids tenor il dretg anteriur[^65]
+###### Art. 42 Transfurmaziun d’edifizis e da stabiliments construids tenor il dretg anteriur[^71]
 
-<sup>1</sup> Ina midada vala sco parziala ed in engrondiment sco moderà, sch’ils tratgs essenzials da l’identitad da l’edifizi u dal stabiliment inclusiv da ses conturns vegnan mantegnids. Meglieraziuns da gener concepziunal èn admessas.[^66]
+<sup>1</sup> Ina midada vala sco parziala ed in engrondiment sco moderà, sch’ils tratgs essenzials da l’identitad da l’edifizi u dal stabiliment inclusiv da ses conturns vegnan mantegnids. Meglieraziuns da gener concepziunal èn admessas.[^72]
 
-<sup>2</sup> Il stadi da referenza decisiv per giuditgar l’identitad è il stadi, en il qual l’edifizi u il stabiliment sa chattava il mument ch’el è vegnì attribuì al territori betg surbajegiabel.[^67]
+<sup>2</sup> Il stadi da referenza decisiv per giuditgar l’identitad è il stadi, en il qual l’edifizi u il stabiliment sa chattava il mument ch’el è vegnì attribuì al territori betg surbajegiabel.[^73]
 
 <sup>3</sup>
 
 La dumonda, sche l’identitad da l’edifizi u dal stabiliment vegn mantegnida essenzialmain, sto vegnir giuditgada en consideraziun da tut las circumstanzas. En mintga cas valan las suandantas reglas:
 
-- a.[^68] entaifer il volumen da l’edifizi existent na dastga la surfatscha d’auzada brutta betg vegnir engrondida per passa 60 pertschient; questa valur dastga vegnir surpassada, sche quai è necessari per cuntanscher tut en tut ina surfatscha d’auzada brutta imputabla da 100 m<sup>2</sup> en edifizis cun in’emprima abitaziun tenor il dretg anteriur, premess che l’edifizi saja avert cumplainamain e ch’i saja garantì ch’il spazi d’abitar vegn duvrà sco emprima abitaziun;
+- a.[^74] entaifer il volumen da l’edifizi existent na dastga la surfatscha d’auzada brutta betg vegnir engrondida per passa 60 pertschient; questa valur dastga vegnir surpassada, sche quai è necessari per cuntanscher tut en tut ina surfatscha d’auzada brutta imputabla da 100 m<sup>2</sup> en edifizis cun in’emprima abitaziun tenor il dretg anteriur, premess che l’edifizi saja avert cumplainamain e ch’i saja garantì ch’il spazi d’abitar vegn duvrà sco emprima abitaziun;
 - b. sut las premissas da l’artitgel 24*c* alinea 4 LPT po in engrondiment vegnir realisà ordaifer il volumen da l’edifizi existent; en quest cas na dastga l’entir engrondiment surpassar ni 30 pertschient ni 100 m<sup>2</sup> tant areguard la surfatscha d’auzada brutta imputabla sco er areguard la surfatscha totala (summa da la surfatscha d’auzada brutta imputabla e da la surfatscha accessorica brutta); ils engrondiments entaifer il volumen da l’edifizi existent vegnan quintads mo per la mesadad;
-- c. las midadas architectonicas na dastgan betg pussibilitar ina midada essenziala da l’utilisaziun d’edifizis ch’eran abitads oriundamain mo temporarmain.[^69]
+- c. las midadas architectonicas na dastgan betg pussibilitar ina midada essenziala da l’utilisaziun d’edifizis ch’eran abitads oriundamain mo temporarmain.[^75]
 
-<sup>4</sup> In edifizi u in stabiliment dastga mo vegnir reconstruì, sch’el era anc utilisabel confurm a l’intent il mument da la destrucziun u da la demoliziun e sch’igl exista in interess nuninterrut vi da sia utilisaziun. Il volumen da l’edifizi dastga vegnir reconstruì mo en quella dimensiun, ch’el po cumpigliar la surfatscha admissibla tenor l’alinea 3 litera b. Il lieu da l’edifizi u dal stabiliment cumpensatoric dastga divergiar minimalmain dal lieu da l’edifizi u dal stabiliment anteriur, sche motivs objectivs giustifitgeschan quai.[^70]
+<sup>4</sup> In edifizi u in stabiliment dastga mo vegnir reconstruì, sch’el era anc utilisabel confurm a l’intent il mument da la destrucziun u da la demoliziun e sch’igl exista in interess nuninterrut vi da sia utilisaziun. Il volumen da l’edifizi dastga vegnir reconstruì mo en quella dimensiun, ch’el po cumpigliar la surfatscha admissibla tenor l’alinea 3 litera b. Il lieu da l’edifizi u dal stabiliment cumpensatoric dastga divergiar minimalmain dal lieu da l’edifizi u dal stabiliment anteriur, sche motivs objectivs giustifitgeschan quai.[^76]
 
-<sup>5</sup> Implants solars tenor l’artitgel 18*a* alinea 1 LPT na vegnan betg en consideraziun per il giudicament tenor l’artitgel 24*c* LPT. Ina isolaziun exteriura ch’è necessaria per ina sanaziun energetica u in auzament dal tetg ch’è necessari per l’isolaziun, dastga vegnir permess ensemen cun in eventual implant solar, er sch’ils cunfins tenor l’alinea 3 litera a u b vegnan surpassads qua tras. Els sulets n’han betg per consequenza, che l’alinea 3 litera b stuess vegnir applitgà empè da l’alinea 3 litera a.[^71]
+<sup>5</sup> Implants solars tenor l’artitgel 18*a* alinea 1 LPT na vegnan betg en consideraziun per il giudicament tenor l’artitgel 24*c* LPT. Ina isolaziun exteriura ch’è necessaria per ina sanaziun energetica u in auzament dal tetg ch’è necessari per l’isolaziun, dastga vegnir permess ensemen cun in eventual implant solar, er sch’ils cunfins tenor l’alinea 3 litera a u b vegnan surpassads qua tras. Els sulets n’han betg per consequenza, che l’alinea 3 litera b stuess vegnir applitgà empè da l’alinea 3 litera a.[^77]
 
-###### Art. 42a[^72] Transfurmaziun d’edifizis d’abitar agriculs construids tenor il dretg nov (art. 24d al. 1 LPT)[^73]
+###### Art. 42a[^78] Transfurmaziun d’edifizis d’abitar agriculs construids tenor il dretg nov (art. 24d al. 1 LPT)[^79]
 
-<sup>1</sup> En il rom da l’artitgel 24*d* alineas 1 e 3 LPT pon vegnir permess engrondiments ch’èn necessaris per in’utilisaziun per intents d’abitar tenor standards actuals u per ina sanaziun energetica.[^74]
+<sup>1</sup> En il rom da l’artitgel 24*d* alineas 1 e 3 LPT pon vegnir permess engrondiments ch’èn necessaris per in’utilisaziun per intents d’abitar tenor standards actuals u per ina sanaziun energetica.[^80]
 
-<sup>2</sup> ...[^75]
+<sup>2</sup> ...[^81]
 
-<sup>3</sup> La reconstrucziun suenter ina destrucziun tras forza superiura po vegnir permessa.[^76]
+<sup>3</sup> La reconstrucziun suenter ina destrucziun tras forza superiura po vegnir permessa.[^82]
 
-###### Art. 42b[^77] Tegnair animals sco hobi (art. 24e LPT)[^78]
+###### Art. 42b[^83] Tegnair animals sco hobi (art. 24e LPT)[^84]
 
-<sup>1</sup> Sche animals vegnan tegnids sco hobi, vala quai sco engrondiment da l’utilisaziun per intents d’abitar da l’edifizi d’abitar ch’è situà en la vischinanza. La tegnida d’animals sco hobi sto vegnir resguardada mo en ils cas da l’artitgel 42 alinea 3 litera b e mo sco surfatscha accessorica brutta.[^79]
+<sup>1</sup> Sche animals vegnan tegnids sco hobi, vala quai sco engrondiment da l’utilisaziun per intents d’abitar da l’edifizi d’abitar ch’è situà en la vischinanza. La tegnida d’animals sco hobi sto vegnir resguardada mo en ils cas da l’artitgel 42 alinea 3 litera b e mo sco surfatscha accessorica brutta.[^85]
 
-<sup>2</sup> ...[^80]
+<sup>2</sup> ...[^86]
 
-<sup>3</sup> I dastgan vegnir tegnids mo tants animals, sco quai ch’ils abitants da l’edifizi d’abitar vischin pon tgirar sezs.[^81]
+<sup>3</sup> I dastgan vegnir tegnids mo tants animals, sco quai ch’ils abitants da l’edifizi d’abitar vischin pon tgirar sezs.[^87]
 
-<sup>4</sup> Sch’il dretg federal fixescha, areguard ina tegnida che tegna quint da la natira dals animals, pretensiuns pli severas che la legislaziun davart la protecziun dals animals, ston ils indrizs en ils edifizis ademplir questas pretensiuns. Exceptada da quai è la tegnida da chavals en gruppas tenor l’agiunta 6 litera A cifra 2.1 litera a da l’Ordinaziun dals 23 d’october 2013[^82] davart ils pajaments directs.[^83]
+<sup>4</sup> Sch’il dretg federal fixescha, areguard ina tegnida che tegna quint da la natira dals animals, pretensiuns pli severas che la legislaziun davart la protecziun dals animals, ston ils indrizs en ils edifizis ademplir questas pretensiuns. Exceptada da quai è la tegnida da chavals en gruppas tenor l’agiunta 6 litera A cifra 2.1 litera a da l’Ordinaziun dals 23 d’october 2013[^88] davart ils pajaments directs.[^89]
 
 <sup>5</sup>
 
 Sco stabiliments al liber valan stabiliments ch’èn necessaris per tegnair animals confurm a lur natira e che n’han betg in tetg e n’èn er betg circumdads da paraids, sco areals per tutta aura, ladimers u saivs. Exclus da quai èn en spezial:
 
 - a. stabiliments che servan exclusivamain a s’occupar dals animals sco hobi, sco plazzas da chavaltgar u d’exercizi;
-- b. sustas sin pastgiras.[^84]
+- b. sustas sin pastgiras.[^90]
 
-<sup>6</sup> L’areal per tutta aura dastga esser separà da la stalla mo per motivs stringents. Per la surfatscha admissibla vala l’artitgel 34*b* alinea 3 litera b.[^85]
+<sup>6</sup> L’areal per tutta aura dastga esser separà da la stalla mo per motivs stringents. Per la surfatscha admissibla vala l’artitgel 34*b* alinea 3 litera b.[^91]
 
-<sup>6bis</sup> Stallas d’animals pitschens, ch’existivan legalmain e ch’èn vegnidas destruidas tras forza superiura, dastgan puspè vegnir reconstruidas.[^86]
+<sup>6bis</sup> Stallas d’animals pitschens, ch’existivan legalmain e ch’èn vegnidas destruidas tras forza superiura, dastgan puspè vegnir reconstruidas.[^92]
 
-<sup>7</sup> Sche las premissas per ina permissiun tenor l’artitgel 24*e* LPT n’èn betg pli ademplidas, scada la permissiun. L’autoritad cumpetenta constatescha quai tras ina disposiziun.[^87]
+<sup>7</sup> Sche las premissas per ina permissiun tenor l’artitgel 24*e* LPT n’èn betg pli ademplidas, scada la permissiun. L’autoritad cumpetenta constatescha quai tras ina disposiziun.[^93]
 
-###### Art. 42c[^88]
+###### Art. 42c[^94]
 
-###### Art. 43 Edifizis e stabiliments commerzials construids tenor il dretg anteriur (art. 37a LPT)[^89]
+###### Art. 43 Edifizis e stabiliments commerzials construids tenor il dretg anteriur (art. 37a LPT)[^95]
 
 <sup>1</sup>
 
@@ -780,13 +853,29 @@ Midadas d’intent ed engrondiments d’edifizis e da stabiliments commerzials c
 - a. sche l’edifizi u il stabiliment è vegnì construì u midà legalmain;
 - b. sch’i na resultan naginas consequenzas essenzialas per il territori e per l’ambient;
 - c. sche la nova utilisaziun n’è betg inadmissibla tenor in auter decret federal;
-- [tab] d.–f.[^90]...
+- [tab] d.–f.[^96]...
 
 <sup>2</sup> La surfatscha utilisada en moda inconfurma a la zona dastga vegnir engrondida per 30 pertschient; ils engrondiments entaifer il volumen da l’edifizi existent vegnan quintads mo per la mesadad.
 
 <sup>3</sup> Sche la surfatscha utilisada en moda inconfurma a la zona duai vegnir engrondida per passa 100 m<sup>2</sup> ordaifer il volumen da l’edifizi existent, dastga quai mo vegnir permess, sche l’engrondiment è indispensabel per cuntinuar cun il manaschi.
 
-###### Art. 43a[^91] Disposiziuns cuminaivlas
+<sup>4</sup> En cas da manaschis d’ustaria e d’alloschament ch’eran vegnids construids confurm al dretg anteriur, sa drizza la reconstrucziun medemamain tenor ils alineas 1–3, en cas d’auters edifizis e stabiliments commerzials construids confurm al dretg anteriur, tenor l’artitgel 42.[^97]
+
+<sup>5</sup> Edifizis e stabiliments che vegnan allontanads en auters lieus dal medem cumpartiment territorial e che servivan legalmain ad in’utilisaziun commerziala che n’era betg liada al lieu, pon legitimar d’engrondir supplementarmain manaschis d’ustaria e d’alloschament.[^98]
+
+<sup>6</sup>
+
+Tras l’engrondiment supplementar d’in manaschi d’alloschament na dastgan betg resultar pli che 120 letgs. En cas da manaschis ch’èn destinads mo a la restauraziun na dastgan betg resultar pli che 100 plazs da seser. Per manaschis maschadads pon las valurs maximalas vegnir utilisadas proporziunalmain. Tras ils engrondiments supplementars dastgan vegnir stgaffidas maximalmain uschè bleras surfatschas d’edifizis ed uschè bleras autras surfatschas sigilladas, sco quai ch’i vegn mintgamai eliminà en l’auter lieu. Decisivas èn en spezial:
+
+- a. la necessitad per il manaschi;
+- b. la dimensiun da las revalitaziuns previsas; e
+- c. las meglieraziuns che pon vegnir cuntanschidas tras mesiras cumpensatoricas supplementaras.[^99]
+
+<sup>7</sup> Las cumpensaziuns e revalitaziuns necessarias ston esser succedidas u garantidas avant il cumenzament da las lavurs da construcziun.[^100]
+
+<sup>8</sup> Ils manaschis d’ustaria e d’alloschament ch’èn vegnids permess tenor ils alineas 4–6 ston star a disposiziun a l’intent permess u, sch’il basegn u l’interess croda davent, vegnir demolids.[^101]
+
+###### Art. 43a[^102] Disposiziuns cuminaivlas
 
 <sup>1</sup>
 
@@ -798,9 +887,48 @@ Permissiuns tenor questa secziun dastgan mo vegnir concedidas:
 - d. sche la cultivaziun agricula dals bains immobigliars vischins n’è betg periclitada;
 - e. sche nagins interess predominants na s’opponan a quai.
 
-<sup>2</sup> Sanaziuns energeticas, per las qualas igl exista in interess public predominant, pon vegnir permessas sin basa d’in giudicament dal cas singul, uschenavant che questa secziun na cuntegna naginas regulaziuns spezialas.[^92]
+<sup>2</sup> Sanaziuns energeticas, per las qualas igl exista in interess public predominant, pon vegnir permessas sin basa d’in giudicament dal cas singul, uschenavant che questa secziun na cuntegna naginas regulaziuns spezialas.[^103]
 
-## 7. secziun[^93] Menziun en il register funsil
+## 6a. secziun[^104] Polizia da construcziun ordaifer las zonas da construcziun
+
+###### Art. 43b Pretensiuns envers il dretg chantunal
+
+<sup>1</sup>
+
+Il dretg chantunal pertutgant l’applicaziun da l’artitgel 25 alinea 3 LPT sto vegnir concepì almain uschia, che:
+
+- a. ils scumonds d’utilisaziun ordinads e las mesiras ordinadas per realisar ils scumonds vegnian per regla exequids entaifer 30 dis suenter la communicaziun da la disposiziun, nun ch’i vegnia fatg valair vardaivlamain che l’utilisaziun è legala;
+- b. las decisiuns davart demontaschas per restabilir il stadi legal vegnian prendidas en ina suletta procedura, da maniera ch’il restabiliment è pussaivel sin basa d’ina execuziun d’uffizi, suenter che la decisiun ha survegnì vigur legala e suenter ch’il termin fixà è scadì senza esser vegnì duvrà.
+
+<sup>2</sup> En proceduras per la permissiun da construcziun sto la legalitad dals edifizis e stabiliments existents vegnir examinada almain en moda summarica. Eventualmain sto la permissiun da construcziun vegnir colliada cun disposiziuns tenor l’alinea 1 litera b; lura stoi vegnir garantì, ch’eventualas mesiras per restabilir il stadi legal sajan exequidas fin ad in termin fixà.
+
+<sup>3</sup> Ils chantuns doteschan l’autoritad tenor l’artitgel 25 alineas 2 e 3 LPT cun las cumpetenzas da decisiun e cun las resursas necessarias per pudair ademplir las incumbensas tenor l’artitgel 25 alinea 3 LPT.
+
+###### Art. 43c Termin subsidiar ed obligaziun da motivaziun
+
+<sup>1</sup> Obligaziuns che resultan da disposiziuns da la polizia da construcziun ston vegnir ademplidas entaifer 180 dis dapi la vigur legala, sche ni la disposiziun ni il dretg chantunal na fixescha in auter termin. En las disposiziuns ston, sche pussaivel, vegnir fixads termins bler pli curts.
+
+<sup>2</sup> Tgi che fa valair che edifizis u stabiliments formalmain illegals possian vegnir permess posteriuramain u ch’il restabiliment dal stadi legal saja excepziunalmain exagerà, ha l’obligaziun da motivar quai. Il medem vala, sch’i vegn fatg valair ch’i stoppia excepziunalmain vegnir fixà in termin pli lung per in scumond d’utilisaziun tenor l’artitgel 43*b* alinea 1 litera a.
+
+## 6b. secziun[^105] Premia da demoliziun (art. 5a LPT)
+
+###### Art. 43d Contribuziun federala a la premia da demoliziun
+
+<sup>1</sup> L’Assamblea federala fixescha ils meds finanzials per las contribuziuns federalas a la premia da demoliziun cun ina limita d’expensas da plirs onns.
+
+<sup>2</sup> En il rom dals credits approvads conceda la Confederaziun contribuziuns da 20–30 pertschient a la premia da demoliziun.
+
+<sup>3</sup> Sche las plivalurs stgaffidas ils ultims 5 onns en il chantun tenor l’artitgel 5 alinea 1<sup>bis</sup> LPT èn almain 75 giadas uschè grondas sco la summa da las premias da demoliziun ch’èn vegnidas pajadas tenor l’artitgel 5*a* LPT durant l’onn respectiv, importa la contribuziun da la Confederaziun 20 pertschient da questas premias da demoliziun; sche las plivalurs stgaffidas èn maximalmain 25 giadas uschè grondas sco las premias da demoliziun pajadas, importa questa cumpart 30 pertschient. Per valurs tranteren s’augmenta la cumpart en proporziun inversa a la relaziun tranter la plivalur stgaffida e las premias da demoliziun pajadas.
+
+<sup>4</sup> A premias per demoliziuns ch’èn necessarias pervia d’ina cumpensaziun pretendida tras lescha, na paja la Confederaziun naginas contribuziuns. Resalvads restan ils cas da novs edifizis cumpensatorics, per ils quals il dretg federal conceda excepziunalmain in dretg sin ina premia da demoliziun.
+
+<sup>5</sup> Ils chantuns suttamettan a la Confederaziun fin ils 31 da mars da l’onn suandant in rapport davart las premias da demoliziun ch’èn vegnidas pajadas l’onn precedent per demoliziuns realisadas. Sin basa da quai fixescha il ARE las contribuziuns che vegnan pajadas als chantuns per l’onn respectiv. Sche las contribuziuns totalas surpassan ils meds finanzials budgetads en il credit dal preventiv approvà, vegnan las contribuziuns als chantuns reducidas proporziunalmain.
+
+###### Art. 43e Premia da demoliziun per edifizis federals
+
+Ils chantuns na ston pajar nagina premia da demoliziun a la Confederaziun.
+
+## 7. secziun[^106] Menziun en il register funsil
 
 ###### Art. 44
 
@@ -816,7 +944,7 @@ En cas da permissiuns en connex cun edifizis e stabiliments ordaifer las zonas d
 
 <sup>3</sup> L’uffizi dal register funsil extingua d’uffizi ina menziun, suenter ch’il bain immobigliar è vegnì attribuì cun vigur legala ad ina zona da construcziun. En ils auters cas dastga l’uffizi dal register funsil mo extinguer la menziun, sche l’autoritad cumpetenta ha disponì che las premissas per la menziun sajan scadidas.
 
-## 8. secziun[^94] Observaziun dal territori ed infurmaziun
+## 8. secziun[^107] Observaziun dal territori ed infurmaziun
 
 ###### Art. 45 Observaziun dal territori
 
@@ -824,7 +952,7 @@ En cas da permissiuns en connex cun edifizis e stabiliments ordaifer las zonas d
 
 <sup>2</sup> Ils chantuns dattan al ARE las infurmaziuns necessarias per quest intent.
 
-###### Art. 46[^95] Communicaziuns dals chantuns
+###### Art. 46[^108] Communicaziuns dals chantuns
 
 <sup>1</sup>
 
@@ -835,13 +963,13 @@ Ils chantuns communitgeschan al ARE decisiuns concernent l’approvaziun da plan
 
 <sup>2</sup> Il ARE po pretender che singuls chantuns communitgeschian las decisiuns davart tscherts champs.
 
-<sup>3</sup> Ils chantuns communitgeschan a l’Uffizi federal d’agricultura decisiuns che concernan l’approvaziun da plans d’utilisaziun tenor l’artitgel 26 LPT e decisiuns da recurs d’instanzas pli bassas, sch’ellas pertutgan midadas da plans d’utilisaziun che reduceschan las surfatschas cun culturas alternantas per dapli che 3 hectaras.[^96]
+<sup>3</sup> Ils chantuns communitgeschan a l’Uffizi federal d’agricultura decisiuns che concernan l’approvaziun da plans d’utilisaziun tenor l’artitgel 26 LPT e decisiuns da recurs d’instanzas pli bassas, sch’ellas pertutgan midadas da plans d’utilisaziun che reduceschan las surfatschas cun culturas alternantas per dapli che 3 hectaras.[^109]
 
 ###### Art. 47 Infurmaziun da l’autoritad chantunala d’approvaziun
 
-<sup>1</sup> L’autoritad che decretescha ils plans d’utilisaziun infurmescha l’autoritad chantunala d’approvaziun (art. 26 al. 1 LPT), co ch’ils plans d’utilisaziun resguardan las finamiras ed ils princips da la planisaziun dal territori (art. 1 e 3 LPT), las propostas da la populaziun (art. 4 al. 2 LPT), ils plans secturials ed ils concepts da la Confederaziun (art. 13 LPT) ed il plan directiv (art. 8 LPT) e co ch’els tegnan quint da l’ulteriur dretg federal, en spezial da la legislaziun davart la protecziun da l’ambient.
+<sup>1</sup> L’autoritad che decretescha ils plans d’utilisaziun infurmescha l’autoritad chantunala d’approvaziun (art. 26 al. 1 LPT), co ch’ils plans d’utilisaziun resguardan las finamiras ed ils princips da la planisaziun dal territori (art. 1 e 3 LPT), las propostas da la populaziun (art. 4 al. 2 LPT), ils plans sectorials ed ils concepts da la Confederaziun (art. 13 LPT) ed il plan directiv (art. 8 LPT) e co ch’els tegnan quint da l’ulteriur dretg federal, en spezial da la legislaziun davart la protecziun da l’ambient.
 
-<sup>2</sup> En spezial preschenta ella, tge reservas d’utilisaziun ch’existan en las zonas da construcziun existentas e tge mesiras necessarias che vegnan prendidas en tge successiun per mobilisar questas reservas u per surbajegiar las surfatschas tenor la destinaziun da la zona.[^97]
+<sup>2</sup> En spezial preschenta ella, tge reservas d’utilisaziun ch’existan en las zonas da construcziun existentas e tge mesiras necessarias che vegnan prendidas en tge successiun per mobilisar questas reservas u per surbajegiar las surfatschas tenor la destinaziun da la zona.[^110]
 
 # 6. chapitel Disposiziuns finalas
 
@@ -853,27 +981,27 @@ Ils chantuns communitgeschan al ARE decisiuns concernent l’approvaziun da plan
 
 <sup>3</sup> El maina l’organ da coordinaziun ch’il Cussegl federal ha instituì entaifer l’administraziun federala.
 
-<sup>4</sup> En il sectur da la planisaziun dal territori ha el il dretg da far recurs tenor las disposiziuns generalas davart l’organisaziun giudiziala.[^98]
+<sup>4</sup> En il sectur da la planisaziun dal territori ha el il dretg da far recurs tenor las disposiziuns generalas davart l’organisaziun giudiziala.[^111]
 
 ###### Art. 49 Coordinaziun da las proceduras
 
-L’obligaziun da coordinar las proceduras vala tenor l’artitgel 4*a* da l’Ordinaziun dals 4 d’october 1993[^99] davart il dretg funsil puril confurm al senn per l’autoritad chantunala ch’è cumpetenta per decider davart projects da construcziun ordaifer las zonas da construcziun (art. 25 al. 2 LPT), sch’ella na po betg excluder ch’i dovria in’excepziun dal scumond da la partiziun reala e dal scumond da fragmentar parcellas tenor l’artitgel 60 LDFP[^100] u ch’i dovria ina disposiziun da constataziun, tenor la quala il bain immobigliar pertutgà n’è betg suttamess al champ d’applicaziun da la LDFP.
+L’obligaziun da coordinar las proceduras vala tenor l’artitgel 4*a* da l’Ordinaziun dals 4 d’october 1993[^112] davart il dretg funsil puril confurm al senn per l’autoritad chantunala ch’è cumpetenta per decider davart projects da construcziun ordaifer las zonas da construcziun (art. 25 al. 2 LPT), sch’ella na po betg excluder ch’i dovria in’excepziun dal scumond da la partiziun reala e dal scumond da fragmentar parcellas tenor l’artitgel 60 LDFP[^113] u ch’i dovria ina disposiziun da constataziun, tenor la quala il bain immobigliar pertutgà n’è betg suttamess al champ d’applicaziun da la LDFP.
 
 ###### Art. 50 Aboliziun dal dretg vertent
 
-L’Ordinaziun dals 2 d’october 1989[^101] davart la planisaziun dal territori vegn abolida.
+L’Ordinaziun dals 2 d’october 1989[^114] davart la planisaziun dal territori vegn abolida.
 
 ###### Art. 51 Midada dal dretg vertent
 
-...[^102]
+...[^115]
 
 ###### Art. 52 Disposiziuns transitoricas
 
-<sup>1</sup> Las proceduras ch’èn pendentas il mument da l’entrada en vigur da questa ordinaziun e da la midada da la LPT dals 20 da mars 1998[^103] vegnan giuditgadas tenor il dretg nov.
+<sup>1</sup> Las proceduras ch’èn pendentas il mument da l’entrada en vigur da questa ordinaziun e da la midada da la LPT dals 20 da mars 1998[^116] vegnan giuditgadas tenor il dretg nov.
 
 <sup>2</sup> Las proceduras da recurs pendentas vegnan terminadas tenor il dretg vertent, nun ch’il dretg nov saja pli favuraivel per il petent.
 
-###### Art. 52a[^104] Disposiziuns transitoricas da la midada dals 2 d’avrigl 2014
+###### Art. 52a[^117] Disposiziuns transitoricas da la midada dals 2 d’avrigl 2014
 
 <sup>1</sup> Sch’in recurs cunter la decisiun da l’autoritad chantunala tenor l’artitgel 26 LPT davart l’approvaziun d’ina enzonaziun è pendent il mument da l’entrada en vigur da la midada dals 2 d’avrigl 2014, n’è l’artitgel 38*a* alinea 2 LPT betg applitgabel per l’enzonaziun, sch’il recurs na porta ni in’examinaziun ni ina correctura materiala parziala da la decisiun d’approvaziun u sch’il recurs è vegnì fatg da levsenn.
 
@@ -889,7 +1017,7 @@ Durant il temp transitoric tenor l’artitgel 38*a* alinea 2 LPT dastgan enzonaz
 
 <sup>4</sup> Cumpetenta per abolir e per prolungar la durada da las zonas da planisaziun determinadas tenor l’alinea 3 è er suenter l’approvaziun da l’adattaziun dal plan directiv la regenza chantunala.
 
-<sup>5</sup> La designaziun dals chantuns tenor l’artitgel 38*a* alinea 5 segunda frasa LPT vegn fatga a la scadenza dal termin en in’agiunta tar questa ordinaziun.
+<sup>5</sup> Ils chantuns tenor l’artitgel 38*a* alinea 5 segunda frasa LPT vegnan designads a la scadenza dal termin en l’agiunta 3.[^118]
 
 <sup>6</sup> Uscheditg che la Confederaziun n’ha betg approvà il plan directiv cun ils objects designads tenor l’artitgel 32*b* litera f, dentant il pli ditg 5 onns suenter l’entrada en vigur da questa midada, po la regenza chantunala fixar provisoricamain tras in conclus simpel la glista dals monuments culturals d’impurtanza chantunala.
 
@@ -897,7 +1025,64 @@ Durant il temp transitoric tenor l’artitgel 38*a* alinea 2 LPT dastgan enzonaz
 
 Questa ordinaziun entra en vigur il 1. da settember 2000.
 
-Agiunta
+Agiunta 1
+
+(art. 25*b* al. 2)
+
+# Valurs da referenza per las finamiras da stabilisaziun
+
+| Chantun | Valur da referenza edifizis<br>(en dumber d’edifizis) | Valur da referenza sigillada<br>(en hectaras) |
+|---|---|---|
+| Turitg | 40 807 | 2594 |
+| Berna | 129 342 | 5304 |
+| Lucerna | 40 645 | 1733 |
+| Uri | 9939 | 250 |
+| Sviz | 17 884 | 699 |
+| Sursilvania | 8940 | 265 |
+| Sutsilvania | 4777 | 211 |
+| Glaruna | 7283 | 186 |
+| Zug | 6436 | 323 |
+| Friburg | 32 856 | 1924 |
+| Soloturn | 11 307 | 840 |
+| Basilea-Citad | 539 | 109 |
+| Basilea-Champagna | 9558 | 494 |
+| Schaffusa | 3687 | 224 |
+| Appenzell Dadora | 10 931 | 247 |
+| Appenzell Dadens | 4843 | 132 |
+| Son Gagl | 53 443 | 1784 |
+| Grischun | 50 427 | 1507 |
+| Argovia | 30 233 | 1676 |
+| Turgovia | 16 193 | 927 |
+| Tessin | 55 369 | 1690 |
+| Vad | 36 654 | 3188 |
+| Vallais | 48 881 | 2111 |
+| Neuchâtel | 11 676 | 621 |
+| Genevra | 8717 | 586 |
+| Giura | 8787 | 663 |
+
+Agiunta 2
+
+(art. 25*e* al. 4)
+
+# Chantuns che n’han betg adattà a temp il plan directiv u che n’observan betg pli las finamiras da stabilisaziun
+
+En ils suandants chantuns sto mintga edifizi permess da nov ordaifer las zonas da construcziun vegnir cumpensà sin basa da l’artitgel 38*b* alinea 3 LPT e da l’artitgel 25*e* alinea 1 da questa ordinaziun:
+
+(*naginas inscripziuns*)
+
+En ils suandants chantuns sto mintga edifizi permess da nov ordaifer las zonas da construcziun vegnir cumpensà sin basa dals artitgels 25*d* alinea 3 e 25*e* alinea 1:
+
+(*naginas inscripziuns*)
+
+En ils suandants chantuns sto mintga edifizi permess da nov ordaifer las zonas da construcziun vegnir cumpensà sin basa da l’artitgel 25*e* alinea 2:
+
+(*naginas inscripziuns*)
+
+En ils suandants chantuns sto mintga nova surfatscha sigillada imputabla ordaifer las zonas da construcziun ed ordaifer il territori d’alpegiada vegnir cumpensada sin basa da l’artitgel 25*e* alinea 3:
+
+(*naginas inscripziuns*)
+
+Agiunta 3
 
 (art. 52*a* al. 5)
 
@@ -924,93 +1109,107 @@ En ils suandants chantuns èsi scumandà da determinar novas zonas da construczi
 [^12]: Versiun tenor la cifra II 1 da l’O dals 24 da zer. 2009, en vigur dapi il 1. da sett. 2009 (AS 2009 3507).
 [^13]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
 [^14]: Integrà tras la cifra II 1 da l’O dals 24 da zer. 2009, en vigur dapi il 1. da sett. 2009 (AS 2009 3507).
-[^15]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^16]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^17]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^18]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^15]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da fan. 2026 (AS 2025 659).
+[^16]: SR 431.841
+[^17]: SR 912.1
+[^18]: SR 912.1
 [^19]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^20]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^21]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da fan. 2014 (AS 2014 909).
-[^22]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^23]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^24]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^25]: Versiun tenor la cifra I da l’O dals 3 da zer. 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 357).
-[^26]: Versiun tenor la cifra I da l’O dals 3 da zer. 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 357).
-[^27]: Versiun tenor la cifra I da l’O dals 3 da zer. 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 357).
-[^28]: Integrà tras la cifra I da l’O dals 3 da zer. 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 357).
-[^29]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^30]: Versiun tenor la cifra II 3 da l’agiunta da l’O dals 29 d’oct. 2014 davart la protecziun dals bains culturals en cas da conflicts armads, catastrofas e situaziuns d’urgenza, en vigur dapi il 1. da schan. 2015 (AS 2014 3555).
-[^31]: SR 520.31
-[^32]: Ils singuls objects pon vegnir consultads gratuitamain tar l’Organ federal da coordinaziun per la geoinfurmaziun sin map.geo.admin.ch > Catalog da geodatas > Populaziun ed economia > Societad, cultura > Inventari federal ISOS.
-[^33]: SR 451
-[^34]: Integrà tras la cifra I da l’O dals 3 da zer. 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 357).
-[^35]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^36]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^37]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^38]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^39]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^40]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^41]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^20]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^21]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^22]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^23]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^24]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^25]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da fan. 2014 (AS 2014 909).
+[^26]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^27]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^28]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^29]: Versiun tenor la cifra I da l’O dals 3 da zer. 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 357).
+[^30]: Versiun tenor la cifra I da l’O dals 3 da zer. 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 357).
+[^31]: Versiun tenor la cifra I da l’O dals 3 da zer. 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 357).
+[^32]: Integrà tras la cifra I da l’O dals 3 da zer. 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 357).
+[^33]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^34]: Versiun tenor la cifra II 3 da l’agiunta da l’O dals 29 d’oct. 2014 davart la protecziun dals bains culturals en cas da conflicts armads, catastrofas e situaziuns d’urgenza, en vigur dapi il 1. da schan. 2015 (AS 2014 3555).
+[^35]: SR 520.31
+[^36]: Ils singuls objects pon vegnir consultads gratuitamain tar l’Organ federal da coordinaziun per la geoinfurmaziun sin map.geo.admin.ch > Catalog da geodatas > Populaziun ed economia > Societad, cultura > Inventari federal ISOS.
+[^37]: SR 451
+[^38]: Integrà tras la cifra I da l’O dals 3 da zer. 2022, en vigur dapi il 1. da fan. 2022 (AS 2022 357).
+[^39]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^40]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^41]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
 [^42]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^43]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^44]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^45]: Integrà tras la cifra I da l’O dals 4 da fan. 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3641).
-[^46]: Abolì tras la cifra I da l’O dals 10 d’oct. 2012, cun effect dapi il 1. da nov. 2012 (AS 2012 5537).
-[^47]: Integrà tras la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
-[^48]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^49]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^50]: SR 211.412.11
-[^51]: SR 455.1
-[^52]: Versiun tenor la cifra III da l’O dals 26 da nov. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4873).
-[^53]: Versiun tenor la cifra I da l’O dals 4 da fan. 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3641).
-[^54]: Versiun tenor la cifra I da l’O dals 4 da fan. 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3641).
-[^55]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^56]: Oriundamain: 4. secziun.
-[^57]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^58]: Abolì tras la cifra I da l’O dals 15 d’oct. 2025, cun effect dapi il 1. da schan. 2026 (AS 2025 659).
-[^59]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^60]: Integrà tras l’art. 7 da l’O dals 22 d’avust 2012 davart las abitaziuns secundaras (AS 2012 4583). Versiun tenor l’art. 12 cifra 1 da l’O dals 4 da dec. 2015 davart las abitaziuns secundaras, en vigur dapi il 1. da schan. 2016 (AS 2015 5669).
-[^61]: Integrà tras l’art. 7 da l’O dals 22 d’avust 2012 davart las abitaziuns secundaras (AS 2012 4583). Versiun tenor l’art. 12 cifra 1 da l’O dals 4 da dec. 2015 davart las abitaziuns secundaras, en vigur dapi il 1. da schan. 2016 (AS 2015 5669).
-[^62]: Versiun tenor la cifra I da l’O dals 4 da fan. 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3641).
-[^63]: SR 211.412.11
-[^64]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
-[^65]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
-[^66]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
-[^67]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
-[^68]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^69]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
-[^70]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^71]: Integrà tras la cifra I da l’O dals 3 da zer. 2022 (AS 2022 357). Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659). La rectificaziun dals 20 da matg 2026 concerna mo il text franzos (AS 2026 227).
-[^72]: Integrà tras la cifra I da l’O dals 21 da matg 2003, en vigur dapi il 1. da fan. 2003 (AS 2003 1489).
+[^43]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^44]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^45]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^46]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^47]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da fan. 2026 (AS 2025 659).
+[^48]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da fan. 2026 (AS 2025 659).
+[^49]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da fan. 2026 (AS 2025 659).
+[^50]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^51]: Integrà tras la cifra I da l’O dals 4 da fan. 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3641).
+[^52]: Abolì tras la cifra I da l’O dals 10 d’oct. 2012, cun effect dapi il 1. da nov. 2012 (AS 2012 5537).
+[^53]: Integrà tras la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
+[^54]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^55]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^56]: SR 211.412.11
+[^57]: SR 455.1
+[^58]: Versiun tenor la cifra III da l’O dals 26 da nov. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4873).
+[^59]: Versiun tenor la cifra I da l’O dals 4 da fan. 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3641).
+[^60]: Versiun tenor la cifra I da l’O dals 4 da fan. 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3641).
+[^61]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^62]: Oriundamain: 4. secziun.
+[^63]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^64]: Abolì tras la cifra I da l’O dals 15 d’oct. 2025, cun effect dapi il 1. da schan. 2026 (AS 2025 659).
+[^65]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^66]: Integrà tras l’art. 7 da l’O dals 22 d’avust 2012 davart las abitaziuns secundaras (AS 2012 4583). Versiun tenor l’art. 12 cifra 1 da l’O dals 4 da dec. 2015 davart las abitaziuns secundaras, en vigur dapi il 1. da schan. 2016 (AS 2015 5669).
+[^67]: Integrà tras l’art. 7 da l’O dals 22 d’avust 2012 davart las abitaziuns secundaras (AS 2012 4583). Versiun tenor l’art. 12 cifra 1 da l’O dals 4 da dec. 2015 davart las abitaziuns secundaras, en vigur dapi il 1. da schan. 2016 (AS 2015 5669).
+[^68]: Versiun tenor la cifra I da l’O dals 4 da fan. 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3641).
+[^69]: SR 211.412.11
+[^70]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
+[^71]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
+[^72]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
 [^73]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
 [^74]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^75]: Abolì tras la cifra I da l’O dals 10 d’oct. 2012, cun effect dapi il 1. da nov. 2012 (AS 2012 5537).
-[^76]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
-[^77]: Integrà tras la cifra I da l’O dals 4 da fan. 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3641).
-[^78]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^79]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^80]: Abolì tras la cifra I da l’O dals 15 d’oct. 2025, cun effect dapi il 1. da schan. 2026 (AS 2025 659).
-[^81]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^82]: SR 910.13
-[^83]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^84]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^85]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^86]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^75]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
+[^76]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^77]: Integrà tras la cifra I da l’O dals 3 da zer. 2022 (AS 2022 357). Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659). La rectificaziun dals 20 da matg 2026 concerna mo il text franzos (AS 2026 227).
+[^78]: Integrà tras la cifra I da l’O dals 21 da matg 2003, en vigur dapi il 1. da fan. 2003 (AS 2003 1489).
+[^79]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
+[^80]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^81]: Abolì tras la cifra I da l’O dals 10 d’oct. 2012, cun effect dapi il 1. da nov. 2012 (AS 2012 5537).
+[^82]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
+[^83]: Integrà tras la cifra I da l’O dals 4 da fan. 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3641).
+[^84]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^85]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^86]: Abolì tras la cifra I da l’O dals 15 d’oct. 2025, cun effect dapi il 1. da schan. 2026 (AS 2025 659).
 [^87]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^88]: Integrà tras la cifra I da l’O dals 4 da fan. 2007 (AS 2007 3641). Abolì tras la cifra I da l’O dals 2 d’avr. 2014, cun effect dapi il 1. da matg 2014 (AS 2014 909).
-[^89]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
-[^90]: Abolì tras la cifra I da l’O dals 10 d’oct. 2012, cun effect dapi il 1. da nov. 2012 (AS 2012 5537).
-[^91]: Integrà tras la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
+[^88]: SR 910.13
+[^89]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^90]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^91]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
 [^92]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
-[^93]: Oriundamain: 5. secziun.
-[^94]: Oriundamain: 6. secziun.
-[^95]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^96]: Integrà tras la cifra III da l’O dals 29 d’oct. 2014, en vigur dapi il 1. da schan. 2015 (AS 2014 3909).
-[^97]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
-[^98]: Versiun tenor la cifra II 57 da l’O dals 8 da nov. 2006 davart l’adattaziun d’ordinaziuns dal Cussegl federal a la revisiun totala da l’Organisaziun giudiziala, en vigur dapi il 1. da schan. 2007 (AS 2006 4705).
-[^99]: SR 211.412.110
-[^100]: SR 211.412.11
-[^101]: [AS 1989 1985; 1996 1534]
-[^102]: La midada po vegnir consultada sut AS 2000 2047.
-[^103]: AS 2000 2042
-[^104]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^93]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^94]: Integrà tras la cifra I da l’O dals 4 da fan. 2007 (AS 2007 3641). Abolì tras la cifra I da l’O dals 2 d’avr. 2014, cun effect dapi il 1. da matg 2014 (AS 2014 909).
+[^95]: Versiun tenor la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
+[^96]: Abolì tras la cifra I da l’O dals 10 d’oct. 2012, cun effect dapi il 1. da nov. 2012 (AS 2012 5537).
+[^97]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da fan. 2026 (AS 2025 659).
+[^98]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da fan. 2026 (AS 2025 659).
+[^99]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da fan. 2026 (AS 2025 659).
+[^100]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da fan. 2026 (AS 2025 659).
+[^101]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da fan. 2026 (AS 2025 659).
+[^102]: Integrà tras la cifra I da l’O dals 10 d’oct. 2012, en vigur dapi il 1. da nov. 2012 (AS 2012 5537).
+[^103]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 659).
+[^104]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da fan. 2026 (AS 2025 659).
+[^105]: Integrà tras la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da fan. 2026 (AS 2025 659).
+[^106]: Oriundamain: 5. secziun.
+[^107]: Oriundamain: 6. secziun.
+[^108]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^109]: Integrà tras la cifra III da l’O dals 29 d’oct. 2014, en vigur dapi il 1. da schan. 2015 (AS 2014 3909).
+[^110]: Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^111]: Versiun tenor la cifra II 57 da l’O dals 8 da nov. 2006 davart l’adattaziun d’ordinaziuns dal Cussegl federal a la revisiun totala da l’Organisaziun giudiziala, en vigur dapi il 1. da schan. 2007 (AS 2006 4705).
+[^112]: SR 211.412.110
+[^113]: SR 211.412.11
+[^114]: [AS 1989 1985; 1996 1534]
+[^115]: La midada po vegnir consultada sut AS 2000 2047.
+[^116]: AS 2000 2042
+[^117]: Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+[^118]: Versiun tenor la cifra I da l’O dals 15 d’oct. 2025, en vigur dapi il 1. da fan. 2026 (AS 2025 659).
