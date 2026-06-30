@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Energieverordnung vom 1. November 2017 (EnV)"
 short: "EnV"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-763-20260101-de-xml-3.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2017-763-20260701-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Energieverordnung
 
 (EnV)
 
-vom 1. November 2017 (Stand am 1. Januar 2026)
+vom 1. November 2017 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -139,9 +139,11 @@ Von den Pflichten nach den Absätzen 1 und 2 ausgenommen sind:
   Importeure, die:
   - 1. Treibstoffe als Betriebsmittel im Fahrzeugtank oder in einem Reservekanister importieren,
   - 2. Wasserstoff in Brennstoffzellenfahrzeugen als Betriebsmittel im Fahrzeugtank importieren,
-  - 3. für die importierten Brenn- und Treibstoffe über einen ausländischen Herkunftsnachweis verfügen.
+  - 3.[^27] für die importierten Brenn- und Treibstoffe über einen ausländischen Herkunftsnachweis oder ein ausländisches Herkunftszertifikat verfügen.
 
-<sup>5</sup> Importeure von ausländischen Herkunftsnachweisen für erneuerbare Gase und anderen ausländischen Zertifikaten für erneuerbare Gase müssen diese bei der Vollzugsstelle erfassen lassen.
+<sup>4bis</sup> Importeure von Brenn- oder Treibstoffen, die über ausländische Herkunftsnachweise oder ausländische Herkunftszertifikate verfügen, müssen diese bei der Vollzugsstelle erfassen lassen.[^28]
+
+<sup>5</sup> Importeure von ausländischen Herkunftsnachweisen für erneuerbare Gase, ausländischen Herkunftszertifikaten für erneuerbare Gase und weiteren ausländischen Zertifikaten für erneuerbare Gase müssen diese bei der Vollzugsstelle erfassen lassen.[^29]
 
 ###### Art. 4c Entwertung
 
@@ -150,7 +152,8 @@ Von den Pflichten nach den Absätzen 1 und 2 ausgenommen sind:
 Einen Herkunftsnachweis hat zu entwerten oder von einem beauftragten Dritten entwerten zu lassen, wer:
 
 - a. den ökologischen Mehrwert eines zugrundeliegenden Brenn- oder Treibstoffs an Endverbraucherinnen oder Endverbraucher oder an eine Tankstelle abgibt;
-- b. die Menge des zugrundeliegenden gasförmige Brenn- oder Treibstoffs an Endverbraucherinnen oder Endverbraucher oder einer Tankstelle abgibt und nicht ins schweizerische Gasnetz einspeist; oder
+- a<sup>bis</sup>.[^30] zugrundeliegenden Wasserstoff an Endverbraucherinnen oder Endverbraucher oder eine Tankstelle abgibt;
+- b.[^31] die Menge des zugrundeliegenden Biogases oder des zugrundeliegenden Methans aus anderen erneuerbaren Energieträgern an Endverbraucherinnen oder Endverbraucher oder einer Tankstelle abgibt und nicht ins schweizerische Gasnetz einspeist; oder
 - c.
   die Menge des zugrundeliegenden Brenn- oder Treibstoffs:
   - 1. selber verbraucht,
@@ -161,13 +164,18 @@ Einen Herkunftsnachweis hat zu entwerten oder von einem beauftragten Dritten ent
 
 Einen Herkunftsnachweis hat zudem zu entwerten oder von einem beauftragten Dritten entwerten zu lassen, wer ihn als Nachweis für die Nutzung von Brenn- oder Treibstoffen einsetzt:
 
-- a. im Rahmen der CO<sub>2</sub>-vermindernden Faktoren bei Neuwagenflotten durch den Verbrauch von erneuerbaren synthetischen Treibstoffen nach Artikel 11*a* des CO<sub>2</sub>-Gesetzes vom 23. Dezember 2011[^27];
+- a. im Rahmen der CO<sub>2</sub>-vermindernden Faktoren bei Neuwagenflotten durch den Verbrauch von erneuerbaren synthetischen Treibstoffen nach Artikel 11*a* des CO<sub>2</sub>-Gesetzes vom 23. Dezember 2011[^32];
 - b. im Rahmen der Kompensationspflicht nach Artikel 28*b* des CO<sub>2</sub>-Gesetzes; oder
 - c. im Rahmen der Pflicht zur Bereitstellung und zur Beimischung von emissionsarmen, erneuerbaren und erneuerbaren synthetischen Treibstoffen nach Artikel 28*f* des CO<sub>2</sub>-Gesetzes.
 
-<sup>3</sup> Die Entwertung muss jeweils bis Ende eines Quartals vorgenommen werden.
+<sup>3</sup>
 
-<sup>4</sup> Wer einen Herkunftsnachweis, der auf der Basis ausländischer Zertifikate für erneuerbarer Gase ausgestellt worden ist, im freiwilligen Wärmemarkt einsetzt, muss ihn innerhalb eines Jahres entwerten.
+Die Entwertung muss jeweils vorgenommen werden:
+
+- a. für die Herkunftsnachweise, die im vergangenen Quartal als Nachweis für die Lieferung von schweizerischem erneuerbarem Gas an Tankstellen eingesetzt worden sind: bis am 25. des Monats, der auf das entsprechende Quartal folgt;
+- b. für die Herkunftsnachweise, die im vergangenen Jahr zu einem anderen Verwendungszweck als den Nachweis für die Lieferung von schweizerischem erneuerbarem Gas an Tankstellen eingesetzt worden sind: bis Ende Februar des Folgejahres.[^33]
+
+<sup>4</sup> …[^34]
 
 ## 3. Abschnitt: Technische Anforderungen, Verfahren und Meldepflicht
 
@@ -177,11 +185,11 @@ Einen Herkunftsnachweis hat zudem zu entwerten oder von einem beauftragten Dritt
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) regelt insbesondere:
 
-- a.[^28] die Anforderungen an die Herkunftsnachweise und deren Gültigkeitsdauer;
-- b.[^29] die Verfahren für die Erfassung, die Ausstellung, die Überwachung der Übertragung und die Entwertung der Herkunftsnachweise;
+- a.[^35] die Anforderungen an die Herkunftsnachweise und deren Gültigkeitsdauer;
+- b.[^36] die Verfahren für die Erfassung, die Ausstellung, die Überwachung der Übertragung und die Entwertung der Herkunftsnachweise;
 - c. die Anforderungen an die Registrierung der Anlagen, für deren Produktion die Herkunft nachgewiesen werden muss, sowie das entsprechende Verfahren;
 - d. die Anforderungen an die Stromkennzeichnung;
-- e.[^30] die Anforderungen an die Verwendung von Herkunftsnachweisen.
+- e.[^37] die Anforderungen an die Verwendung von Herkunftsnachweisen.
 
 <sup>2</sup> Es orientiert sich dabei an internationalen Normen, insbesondere an denjenigen der Europäischen Union und der *Association of Issuing Bodies* (AIB).
 
@@ -189,10 +197,10 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 
 Die Netzbetreiber müssen der Vollzugsstelle vierteljährlich die Menge Elektrizität nach Artikel 19 Absatz 1 EnG melden, die eine Produzentin oder ein Produzent in einer Anlage produziert, die:
 
-- a. weder über ein intelligentes Messsystem nach Artikel 8*a* der Stromversorgungsverordnung vom 14. März 2008[^31] (StromVV) verfügt; noch
+- a. weder über ein intelligentes Messsystem nach Artikel 8*a* der Stromversorgungsverordnung vom 14. März 2008[^38] (StromVV) verfügt; noch
 - b. über eine Lastgangmessung mit automatischer Datenübermittlung nach Artikel 8 Absatz 5 der Stromversorgungsverordnung in der Fassung vom 1. März 2008 verfügt.
 
-# 3. Kapitel: Raumplanung im Zusammenhang mit dem Ausbau erneuerbarer Energien[^32]
+# 3. Kapitel: Raumplanung im Zusammenhang mit dem Ausbau erneuerbarer Energien[^39]
 
 ## 1. Abschnitt: Guichet unique
 
@@ -200,17 +208,17 @@ Die Netzbetreiber müssen der Vollzugsstelle vierteljährlich die Menge Elektriz
 
 <sup>1</sup> Für die Koordination der Stellungnahmen und der Bewilligungsverfahren nach Artikel 14 Absatz 4 EnG ist bei Windkraftanlagen das Bundesamt für Energie (BFE) zuständig.
 
-<sup>2</sup> Die zuständigen Bundesstellen haben ihre Stellungnahmen und Bewilligungen innert zweier Monate nach Aufforderung durch das BFE bei diesem einzureichen, sofern in anderen Bundeserlassen keine abweichenden Fristen vorgesehen sind. In besonders komplexen Verfahren kann das BFE die Frist von zwei Monaten um maximal zwei Monate verlängern.[^33]
+<sup>2</sup> Die zuständigen Bundesstellen haben ihre Stellungnahmen und Bewilligungen innert zweier Monate nach Aufforderung durch das BFE bei diesem einzureichen, sofern in anderen Bundeserlassen keine abweichenden Fristen vorgesehen sind. In besonders komplexen Verfahren kann das BFE die Frist von zwei Monaten um maximal zwei Monate verlängern.[^40]
 
-## 1a. Abschnitt:[^34] Wasserkraftvorhaben und kantonale Richtplanung
+## 1a. Abschnitt:[^41] Wasserkraftvorhaben und kantonale Richtplanung
 
 ###### Art. 7a
 
-<sup>1</sup> Für die Erteilung von Konzessionen oder Bewilligungen für Wasserkraftanlagen ist keine Festlegung der geeigneten Gewässerstrecken nach Artikel 10 EnG erforderlich. Vorhaben mit gewichtigen Auswirkungen auf Raum und Umwelt bedürfen weiterhin einer Grundlage im Richtplan (Art. 8 Abs. 2 des Raumplanungsgesetzes vom 22. Juni 1979[^35]).
+<sup>1</sup> Für die Erteilung von Konzessionen oder Bewilligungen für Wasserkraftanlagen ist keine Festlegung der geeigneten Gewässerstrecken nach Artikel 10 EnG erforderlich. Vorhaben mit gewichtigen Auswirkungen auf Raum und Umwelt bedürfen weiterhin einer Grundlage im Richtplan (Art. 8 Abs. 2 des Raumplanungsgesetzes vom 22. Juni 1979[^42]).
 
 <sup>2</sup> Wasserkraftanlagen ohne gewichtige Auswirkungen auf Raum und Umwelt bedürfen keiner Grundlage im Richtplan, auch wenn sie von nationalem Interesse sind.
 
-## 1b. Abschnitt:[^36] Ausscheidung von geeigneten Gebieten für Windkraft- und Solaranlagen
+## 1b. Abschnitt:[^43] Ausscheidung von geeigneten Gebieten für Windkraft- und Solaranlagen
 
 ###### Art. 7b
 
@@ -238,18 +246,18 @@ Neue Wasserkraftanlagen sind von nationalem Interesse, wenn sie über:
 Bestehende Wasserkraftanlagen sind von nationalem Interesse, wenn sie über:
 
 - a. eine mittlere erwartete Produktion von jährlich mindestens 10 GWh verfügen; oder
-- b. eine mittlere erwartete Produktion von jährlich mindestens 5 GWh und über mindestens 400 Stunden Stauinhalt bei Vollleistung verfügen.[^37]
+- b. eine mittlere erwartete Produktion von jährlich mindestens 5 GWh und über mindestens 400 Stunden Stauinhalt bei Vollleistung verfügen.[^44]
 
-<sup>2bis</sup> Werden bestehende Wasserkraftanlagen erneuert oder erweitert, so sind diese auch dann von nationalem Interesse, wenn die Schwellenwerte nach Absatz 2 nur vor oder nach der Erneuerung oder der Erweiterung erreicht werden.[^38]
+<sup>2bis</sup> Werden bestehende Wasserkraftanlagen erneuert oder erweitert, so sind diese auch dann von nationalem Interesse, wenn die Schwellenwerte nach Absatz 2 nur vor oder nach der Erneuerung oder der Erweiterung erreicht werden.[^45]
 
 <sup>2ter</sup>
 
-Bewirkt eine Erweiterung oder eine Erneuerung eine neue schwerwiegende Beeinträchtigung eines Objekts von nationaler Bedeutung in einem Bundesinventar nach Artikel 5 Absatz 1 des Bundesgesetzes vom 1. Juli 1966[^39] über den Natur- und Heimatschutz (NHG) oder eine Abweichung von den Schutzzielen eines Biotops von nationaler Bedeutung nach Artikel 18*a* NHG, so ist die Wasserkraftanlage von nationalem Interesse, wenn zusätzlich zu den Schwellenwerten nach Absatz 2:
+Bewirkt eine Erweiterung oder eine Erneuerung eine neue schwerwiegende Beeinträchtigung eines Objekts von nationaler Bedeutung in einem Bundesinventar nach Artikel 5 Absatz 1 des Bundesgesetzes vom 1. Juli 1966[^46] über den Natur- und Heimatschutz (NHG) oder eine Abweichung von den Schutzzielen eines Biotops von nationaler Bedeutung nach Artikel 18*a* NHG, so ist die Wasserkraftanlage von nationalem Interesse, wenn zusätzlich zu den Schwellenwerten nach Absatz 2:
 
 - a. bei einer Erweiterung die Leistung, die Produktion oder der Stauinhalt um mindestens 20 Prozent oder 10 GWh erhöht wird;
-- b. bei einer Erneuerung der Wegfall von mindestens 20 Prozent der Produktion oder des Stauinhalts oder von mindestens 10 GWh verhindert wird.[^40]
+- b. bei einer Erneuerung der Wegfall von mindestens 20 Prozent der Produktion oder des Stauinhalts oder von mindestens 10 GWh verhindert wird.[^47]
 
-<sup>2quater</sup> Bestehende Speicherkraftwerke, deren Wasserspeicher erweitert werden, sind von nationalem Interesse, wenn der zusätzliche Stauinhalt eines Sees mindestens 10 GWh beträgt.[^41]
+<sup>2quater</sup> Bestehende Speicherkraftwerke, deren Wasserspeicher erweitert werden, sind von nationalem Interesse, wenn der zusätzliche Stauinhalt eines Sees mindestens 10 GWh beträgt.[^48]
 
 <sup>3</sup> Liegt bei neuen Wasserkraftanlagen die erwartete mittlere Produktion zwischen 10 und 20 GWh pro Jahr und bei bestehenden zwischen 5 und 10 GWh pro Jahr, so reduziert sich die Anforderung an den Stauinhalt linear.
 
@@ -268,7 +276,7 @@ Für die Beurteilung, ob eine Windkraftanlage von nationalem Interesse ist, kön
 
 <sup>3</sup> Bestehende Windkraftanlagen oder Windparks sind von nationalem Interesse, wenn sie durch die Erweiterung oder Erneuerung eine mittlere erwartete Produktion von jährlich mindestens 20 GWh pro Jahr erreichen.
 
-###### Art. 9a[^42] Solaranlagen von nationalem Interesse
+###### Art. 9a[^49] Solaranlagen von nationalem Interesse
 
 <sup>1</sup> Für die Beurteilung, ob eine Solaranlage von nationalem Interesse ist, können mehrere Modulfelder gesamthaft berücksichtigt werden, wenn dies aufgrund der räumlichen Anordnung der Felder, der geringen Distanz der Felder zueinander und der sachlichen Begründung allfälliger Lücken zwischen den Feldern gerechtfertigt erscheint.
 
@@ -276,11 +284,11 @@ Für die Beurteilung, ob eine Windkraftanlage von nationalem Interesse ist, kön
 
 <sup>3</sup> Bestehende Solaranlagen sind von nationalem Interesse, wenn sie durch die Erweiterung oder die Erneuerung eine mittlere erwartete Produktion von Oktober bis März von mindestens 5 GWh erreichen.
 
-## 2a. Abschnitt:[^43] Zubau für die Stromproduktion im Winter
+## 2a. Abschnitt:[^50] Zubau für die Stromproduktion im Winter
 
 ###### Art. 9a<sup>bis</sup> Vorhaben in inventarisierten Objekten von nationaler Bedeutung nach Artikel 5 NHG
 
-Auf Schutz-, Wiederherstellungs-, Ersatz- oder Ausgleichsmassnahmen kann insbesondere verzichtet werden, wenn ihre Umsetzung ein Vorhaben in inventarisierten Objekten von nationaler Bedeutung nach Artikel 5 NHG[^44] verhindern oder dessen Erstellung oder Betrieb übermässig beeinträchtigen würde.
+Auf Schutz-, Wiederherstellungs-, Ersatz- oder Ausgleichsmassnahmen kann insbesondere verzichtet werden, wenn ihre Umsetzung ein Vorhaben in inventarisierten Objekten von nationaler Bedeutung nach Artikel 5 NHG[^51] verhindern oder dessen Erstellung oder Betrieb übermässig beeinträchtigen würde.
 
 ###### Art. 9a<sup>ter</sup> Speicherwasserkraftwerke für den Zubau für die Stromproduktion im Winter
 
@@ -294,15 +302,15 @@ Für die zusätzlichen Ausgleichsmassnahmen zum Schutz von Biodiversität und La
 - b. Sie können durch eine ökologische oder landschaftliche Aufwertung oder die Unterschutzstellung eines Perimeters umgesetzt werden.
 - c. Ihre direkten und indirekten Kosten müssen in einem angemessenen Verhältnis zum volkswirtschaftlichen Nutzen und zum neuen Eingriff eines Vorhabens in die Biodiversität und die Landschaft stehen.
 
-## 3. Abschnitt:[^45] Baubewilligungsfreie Bauten und Anlagen
+## 3. Abschnitt:[^52] Baubewilligungsfreie Bauten und Anlagen
 
-###### Art. 9a<sup>quinquies</sup>[^46] Bauten und Anlagen zur Abklärung der Standorteignung von Windenergieanlagen[^47]
+###### Art. 9a<sup>quinquies</sup>[^53] Bauten und Anlagen zur Abklärung der Standorteignung von Windenergieanlagen[^54]
 
 <sup>1</sup> Bauten und Anlagen zur Abklärung der Standorteignung von Windenergieanlagen dürfen für eine Dauer von maximal 18 Monaten ohne Baubewilligung errichtet oder geändert werden.
 
 <sup>2</sup> Die Kantone können ein Meldeverfahren vorsehen.
 
-###### Art. 9b[^48] Bauten und Anlagen zur Abklärung der Standorteignung von Photovoltaik-Grossanlagen nach Artikel 71a EnG
+###### Art. 9b[^55] Bauten und Anlagen zur Abklärung der Standorteignung von Photovoltaik-Grossanlagen nach Artikel 71a EnG
 
 <sup>1</sup> Bauten und Anlagen zur Abklärung der Standorteignung von Photovoltaik-Grossanlagen nach Artikel 71*a* EnG (Testanlagen) dürfen für eine Dauer von maximal 24 Monaten ohne Baubewilligung errichtet oder geändert werden.
 
@@ -316,7 +324,7 @@ Die Bauherrschaft meldet Testanlagen nach Absatz 1 vor Aufnahme der Arbeiten der
 
 <sup>3</sup> Nach Abschluss der Versuchstätigkeit hat sie die Testanlage vollständig zurückzubauen und die Ausgangslage umgehend wiederherzustellen. Sie hat dies gegenüber der zuständigen Behörde zu belegen.
 
-## 4. Abschnitt:[^49] Photovoltaik-Grossanlagen nach Artikel 71a EnG
+## 4. Abschnitt:[^56] Photovoltaik-Grossanlagen nach Artikel 71a EnG
 
 ###### Art. 9c Sachlicher Geltungsbereich
 
@@ -338,7 +346,7 @@ Legt das kantonale oder das kommunale Recht keine andere Zuständigkeit fest, so
 
 ###### Art. 9g Zuständigkeit der Kantone
 
-Ergibt sich aus dem kantonalen Recht keine andere Zuständigkeit, so wird die kantonale Bewilligung durch die Behörde nach Artikel 25 Absatz 2 des Raumplanungsgesetzes vom 22. Juni 1979[^50] erteilt.
+Ergibt sich aus dem kantonalen Recht keine andere Zuständigkeit, so wird die kantonale Bewilligung durch die Behörde nach Artikel 25 Absatz 2 des Raumplanungsgesetzes vom 22. Juni 1979[^57] erteilt.
 
 ###### Art. 9h Meldungen der Kantone und der Bundesstellen
 
@@ -361,7 +369,7 @@ Der Meldung sind folgende Angaben beizulegen:
 
 <sup>3</sup> Das BFE führt eine öffentlich zugängliche Liste mit den Angaben nach den Absätzen 1 und 2 und aktualisiert die Liste laufend.
 
-## 5. Abschnitt:[^51] Windenergieanlagen nach Artikel 71c EnG
+## 5. Abschnitt:[^58] Windenergieanlagen nach Artikel 71c EnG
 
 ###### Art. 9i Schwelle der zusätzlichen installierten Leistung von 600 MW
 
@@ -369,7 +377,7 @@ Massgebend für die Berechnung der zusätzlich installierten Leistung von 600 MW
 
 ###### Art. 9j Zuständigkeit der Kantone
 
-Ergibt sich aus dem kantonalen Recht keine andere Zuständigkeit, so ist die Behörde nach Artikel 25 Absatz 2 des Raumplanungsgesetzes vom 22. Juni 1979[^52] für die gestützt auf Artikel 71*c*Absatz 1 Buchstabe a EnG zu erteilende Bewilligung zuständig.
+Ergibt sich aus dem kantonalen Recht keine andere Zuständigkeit, so ist die Behörde nach Artikel 25 Absatz 2 des Raumplanungsgesetzes vom 22. Juni 1979[^59] für die gestützt auf Artikel 71*c*Absatz 1 Buchstabe a EnG zu erteilende Bewilligung zuständig.
 
 ###### Art. 9k Meldepflichten und Veröffentlichung von Angaben zu den Windenergieanlagen
 
@@ -403,9 +411,9 @@ Die Produzentinnen und Produzenten von Energie nach Artikel 15 EnG und die Netzb
 
 <sup>2</sup> Die Produzentinnen und Produzenten sind verpflichtet, auf eigene Kosten Massnahmen zu ergreifen, um störende technische Einwirkungen auf den Netzanschlusspunkt zu vermeiden.
 
-<sup>3</sup> Ist die Voraussetzung nach Absatz 2 erfüllt, so sind die Netzbetreiber verpflichtet, die Energieerzeugungsanlage mit dem technisch und wirtschaftlich günstigsten Netzanschlusspunkt so zu verbinden, dass die Einspeisung und der Bezug von Energie sichergestellt sind. Die Produzentin oder der Produzent trägt die Kosten für die Erstellung der dazu neu notwendigen Anschlussleitungen bis zum Netzanschlusspunkt sowie allfällig notwendige Transformationskosten.[^53]
+<sup>3</sup> Ist die Voraussetzung nach Absatz 2 erfüllt, so sind die Netzbetreiber verpflichtet, die Energieerzeugungsanlage mit dem technisch und wirtschaftlich günstigsten Netzanschlusspunkt so zu verbinden, dass die Einspeisung und der Bezug von Energie sichergestellt sind. Die Produzentin oder der Produzent trägt die Kosten für die Erstellung der dazu neu notwendigen Anschlussleitungen bis zum Netzanschlusspunkt sowie allfällig notwendige Transformationskosten.[^60]
 
-<sup>4</sup> Die Produzentinnen und Produzenten können dem Netzbetreiber unter Einhaltung einer Frist von einem Monat auf ein Quartalsende hin melden, ob sie ihren Anspruch auf die Abnahme und Vergütung der von ihnen produzierten Energie geltend machen wollen oder nicht.[^54]
+<sup>4</sup> Die Produzentinnen und Produzenten können dem Netzbetreiber unter Einhaltung einer Frist von einem Monat auf ein Quartalsende hin melden, ob sie ihren Anspruch auf die Abnahme und Vergütung der von ihnen produzierten Energie geltend machen wollen oder nicht.[^61]
 
 ###### Art. 11 Abzunehmende und zu vergütende Elektrizität
 
@@ -417,13 +425,13 @@ Der Netzbetreiber hat abzunehmen und zu vergüten:
 - b. einer Produzentin oder einem Produzenten, die oder der die gesamte produzierte Elektrizität dem Netzbetreiber veräussert: die Nettoproduktion;
 - c. einer Produzentin oder einem Produzenten, die oder der Elektrizität der nationalen Netzgesellschaft als Regelenergie verkauft: die Überschuss- respektive Nettoproduktion abzüglich der Regelenergie.
 
-<sup>2</sup> Die Überschussproduktion entspricht der tatsächlich ins Netz des Netzbetreibers eingespeisten Elektrizität, die nicht am Ort der Produktion verbraucht wird. Die Nettoproduktion entspricht der Elektrizität, die mit der Anlage produziert wird (Bruttoproduktion), abzüglich der von der Anlage selber verbrauchten Elektrizität (Hilfsspeisung).[^55]
+<sup>2</sup> Die Überschussproduktion entspricht der tatsächlich ins Netz des Netzbetreibers eingespeisten Elektrizität, die nicht am Ort der Produktion verbraucht wird. Die Nettoproduktion entspricht der Elektrizität, die mit der Anlage produziert wird (Bruttoproduktion), abzüglich der von der Anlage selber verbrauchten Elektrizität (Hilfsspeisung).[^62]
 
 <sup>3</sup> Produzenten und Produzentinnen, die zwischen den Vergütungen nach Absatz 1 Buchstaben a und b wechseln wollen, haben dies dem Netzbetreiber drei Monate im Voraus mitzuteilen.
 
 ###### Art. 12 Vergütung
 
-<sup>1</sup> Der für die Festlegung der Vergütung erforderliche vierteljährlich gemittelte Marktpreis entspricht dem Referenz-Marktpreis nach Artikel 15 Absätze 1 und 3 der Energieförderungsverordnung vom 1. November 2017[^56].[^57]
+<sup>1</sup> Der für die Festlegung der Vergütung erforderliche vierteljährlich gemittelte Marktpreis entspricht dem Referenz-Marktpreis nach Artikel 15 Absätze 1 und 3 der Energieförderungsverordnung vom 1. November 2017[^63].[^64]
 
 <sup>1bis</sup>
 
@@ -435,31 +443,31 @@ Die Minimalvergütung für Anlagen mit einer Leistung von weniger als 150 kW bet
   - 1. für die Leistung von weniger als 30 kW: 6 Rp./kWh,
   - 2. für die Leistung ab 30 kW: 0 Rp./kWh;
 - c. für Photovoltaikanlagen ohne Eigenverbrauch mit einer Leistung ab 30 kW: 6,2 Rp./kWh;
-- d. für Wasserkraftanlagen: 12 Rp./kWh.[^58]
+- d. für Wasserkraftanlagen: 12 Rp./kWh.[^65]
 
 <sup>2</sup> Bei der Vergütung für Elektrizität aus fossil und teilweise fossil befeuerten Wärme-Kraft-Kopplungsanlagen ergibt sich der Marktpreis aus den Stundenpreisen am Spotmarkt im Day-ahead-Handel für das Marktgebiet Schweiz.
 
-<sup>3</sup> Für Elektrizitätserzeugungsanlagen, deren Installation nicht der Bewilligungspflicht nach Artikel 6 der Niederspannungs-Installationsverordnung vom 7. November 2001[^59] unterliegen und die nicht mit einem intelligenten Messsystem nach Artikel 8*a* StromVV[^60] ausgestattet sind, kann der Netzbetreiber abweichend von Artikel 11 und den Absätzen 1 und 2 eine angemessene jährliche Pauschale für die Vergütung der eingespeisten Elektrizität vorsehen.[^61]
+<sup>3</sup> Für Elektrizitätserzeugungsanlagen, deren Installation nicht der Bewilligungspflicht nach Artikel 6 der Niederspannungs-Installationsverordnung vom 7. November 2001[^66] unterliegen und die nicht mit einem intelligenten Messsystem nach Artikel 8*a* StromVV[^67] ausgestattet sind, kann der Netzbetreiber abweichend von Artikel 11 und den Absätzen 1 und 2 eine angemessene jährliche Pauschale für die Vergütung der eingespeisten Elektrizität vorsehen.[^68]
 
 ###### Art. 13 Anlagenleistung
 
-<sup>1</sup> Die Leistung einer Photovoltaikanlage bemisst sich nach der normierten Gleichstrom-Spitzenleistung der Vorderseite des Solarstromgenerators.[^62]
+<sup>1</sup> Die Leistung einer Photovoltaikanlage bemisst sich nach der normierten Gleichstrom-Spitzenleistung der Vorderseite des Solarstromgenerators.[^69]
 
-<sup>2</sup> Die Leistung einer Wasserkraftanlage bezieht sich auf die mittlere mechanische Bruttoleistung. Für deren Berechnung gilt Artikel 51 des Wasserrechtsgesetzes vom 22. Dezember 1916[^63].
+<sup>2</sup> Die Leistung einer Wasserkraftanlage bezieht sich auf die mittlere mechanische Bruttoleistung. Für deren Berechnung gilt Artikel 51 des Wasserrechtsgesetzes vom 22. Dezember 1916[^70].
 
 <sup>3</sup> Die Leistung von Biomasse-, Windenergie- und Geothermieanlagen bemisst sich nach der Nennleistung des Stromgenerators.
 
 ## 2. Abschnitt: Eigenverbrauch
 
-###### Art. 14[^64] Ort der Produktion
+###### Art. 14[^71] Ort der Produktion
 
 <sup>1</sup> Als Ort der Produktion gilt das Grundstück, auf dem die Produktionsanlage liegt.
 
 <sup>2</sup> Der Ort der Produktion kann weitere Grundstücke umfassen, sofern die selber produzierte Elektrizität auch auf diesen Grundstücken ohne Inanspruchnahme des Verteilnetzes verbraucht werden kann.
 
-<sup>3</sup> Auf der Spannungsebene unter 1 kV können die Anschlussleitung und die lokale elektrische Infrastruktur beim Netzanschlusspunkt für den Eigenverbrauch genutzt werden.[^65]
+<sup>3</sup> Auf der Spannungsebene unter 1 kV können die Anschlussleitung und die lokale elektrische Infrastruktur beim Netzanschlusspunkt für den Eigenverbrauch genutzt werden.[^72]
 
-###### Art. 15[^66] Voraussetzung für den Zusammenschluss zum Eigenverbrauch
+###### Art. 15[^73] Voraussetzung für den Zusammenschluss zum Eigenverbrauch
 
 <sup>1</sup> Der Zusammenschluss zum Eigenverbrauch ist zulässig, sofern die Produktionsleistung der Anlage oder der Anlagen bei mindestens 10 Prozent der Anschlussleistung des Zusammenschlusses liegt.
 
@@ -467,7 +475,7 @@ Die Minimalvergütung für Anlagen mit einer Leistung von weniger als 150 kW bet
 
 <sup>3</sup> Erfüllt ein Zusammenschluss zum Eigenverbrauch die Voraussetzung nach Absatz 1 in einem späteren Zeitpunkt nicht mehr, so kann er nur dann weitergeführt werden, wenn die Gründe für die Veränderung bei den bestehenden Teilnehmern eingetreten sind.
 
-###### Art. 16[^67] Teilnahme von Mieterinnen und Mietern sowie Pächterinnen und Pächtern am Zusammenschluss
+###### Art. 16[^74] Teilnahme von Mieterinnen und Mietern sowie Pächterinnen und Pächtern am Zusammenschluss
 
 <sup>1</sup>
 
@@ -486,9 +494,9 @@ Mieterinnen und Mieter sowie Pächterinnen und Pächter können ihre Teilnahme a
 
 <sup>3</sup> Die Beendigung der Teilnahme am Zusammenschluss ist der Grundeigentümerin oder dem Grundeigentümer drei Monate im Voraus schriftlich und begründet mitzuteilen.
 
-<sup>4</sup> Grundeigentümerinnen und Grundeigentümer, die für die Versorgung von Mieterinnen und Mietern sowie von Pächterinnen und Pächtern zuständig sind, sind von der Pflicht, die Tarife zu veröffentlichen und eine Kostenträgerrechnung nach Artikel 4 StromVV[^68] zu führen, befreit.
+<sup>4</sup> Grundeigentümerinnen und Grundeigentümer, die für die Versorgung von Mieterinnen und Mietern sowie von Pächterinnen und Pächtern zuständig sind, sind von der Pflicht, die Tarife zu veröffentlichen und eine Kostenträgerrechnung nach Artikel 4 StromVV[^75] zu führen, befreit.
 
-###### Art. 16a[^69] Abrechnung der externen Kosten eines Zusammenschlusses
+###### Art. 16a[^76] Abrechnung der externen Kosten eines Zusammenschlusses
 
 <sup>1</sup>
 
@@ -501,7 +509,7 @@ Als externe Kosten eines Zusammenschlusses gelten die Kosten, die anfallen für:
 
 <sup>3</sup> Fallen Kosten nach Absatz 1 Buchstabe b an, so darf die Grundeigentümerin oder der Grundeigentümer der Mieterin oder dem Mieter oder der Pächterin oder dem Pächter keine höheren Kosten in Rechnung stellen, als für die entsprechende Menge Elektrizität bei Nichtteilnahme am Zusammenschluss anfallen würden.
 
-###### Art. 16b[^70] Abrechnung der internen Kosten eines Zusammenschlusses
+###### Art. 16b[^77] Abrechnung der internen Kosten eines Zusammenschlusses
 
 <sup>1</sup>
 
@@ -529,7 +537,7 @@ Die Grundeigentümerin oder der Grundeigentümer kann der Mieterin oder dem Miet
 
 <sup>3</sup> Stromspeicher, die Elektrizität entweder nur aus dem Verteilnetz beziehen oder nur in das Verteilnetz einspeisen, müssen nicht separat gemessen werden.
 
-<sup>4</sup> Der Netzbetreiber hat die Messgeräte am Messpunkt nach Artikel 2 Absatz 1 Buchstabe c StromVV[^71] saldierend über alle Phasen zu betreiben.
+<sup>4</sup> Der Netzbetreiber hat die Messgeräte am Messpunkt nach Artikel 2 Absatz 1 Buchstabe c StromVV[^78] saldierend über alle Phasen zu betreiben.
 
 ###### Art. 18 Verhältnis zum Netzbetreiber
 
@@ -537,24 +545,24 @@ Die Grundeigentümerin oder der Grundeigentümer kann der Mieterin oder dem Miet
 
 Grundeigentümerinnen und Grundeigentümer haben dem Netzbetreiber je drei Monate im Voraus Folgendes mitzuteilen:
 
-- a.[^72] die Bildung eines Zusammenschlusses zum Eigenverbrauch, die Vertreterin oder den Vertreter dieses Zusammenschlusses sowie daran teilnehmende Mieterinnen und Mieter oder Pächterinnen und Pächter, die nach der Bildung des Zusammenschlusses nicht mehr als Endverbraucherinnen oder Endverbraucher auftreten;
+- a.[^79] die Bildung eines Zusammenschlusses zum Eigenverbrauch, die Vertreterin oder den Vertreter dieses Zusammenschlusses sowie daran teilnehmende Mieterinnen und Mieter oder Pächterinnen und Pächter, die nach der Bildung des Zusammenschlusses nicht mehr als Endverbraucherinnen oder Endverbraucher auftreten;
 - b. die Auflösung eines Zusammenschlusses;
 - c. den Einsatz eines Speichers und dessen Verwendungsart;
-- d.[^73] die Unterschreitung des Wertes nach Artikel 15 Absatz 1.
+- d.[^80] die Unterschreitung des Wertes nach Artikel 15 Absatz 1.
 
-<sup>2</sup> Grundeigentümerinnen und Grundeigentümer haben eine allfällige Beendigung der Teilnahme einer Mieterin oder eines Mieters oder einer Pächterin oder eines Pächters am Zusammenschluss dem Netzbetreiber unverzüglich mitzuteilen. Der Netzbetreiber hat die betreffenden Mieterinnen und Mieter sowie Pächterinnen und Pächter innert drei Monaten in die Grundversorgung nach Artikel 6 oder 7 StromVG aufzunehmen.[^74]
+<sup>2</sup> Grundeigentümerinnen und Grundeigentümer haben eine allfällige Beendigung der Teilnahme einer Mieterin oder eines Mieters oder einer Pächterin oder eines Pächters am Zusammenschluss dem Netzbetreiber unverzüglich mitzuteilen. Der Netzbetreiber hat die betreffenden Mieterinnen und Mieter sowie Pächterinnen und Pächter innert drei Monaten in die Grundversorgung nach Artikel 6 oder 7 StromVG aufzunehmen.[^81]
 
 <sup>3</sup> Ist die Grundeigentümerin oder der Grundeigentümer nicht in der Lage, die Mitglieder und Teilnehmerinnen und Teilnehmer des Zusammenschlusses mit Elektrizität zu versorgen, so hat der Netzbetreiber die Versorgung umgehend sicherzustellen.
 
 <sup>4</sup> Die dem Netzbetreiber aufgrund der Absätze 2 und 3 anfallenden Kosten hat die Grundeigentümerin oder der Grundeigentümer zu tragen.
 
-<sup>5</sup> Der Netzbetreiber hat der Grundeigentümerin oder dem Grundeigentümer innerhalb von 15 Arbeitstagen die Informationen mitzuteilen, die für die Bildung eines Zusammenschlusses zum Eigenverbrauch unter Inanspruchnahme von Anschlussleitungen notwendig sind.[^75]
+<sup>5</sup> Der Netzbetreiber hat der Grundeigentümerin oder dem Grundeigentümer innerhalb von 15 Arbeitstagen die Informationen mitzuteilen, die für die Bildung eines Zusammenschlusses zum Eigenverbrauch unter Inanspruchnahme von Anschlussleitungen notwendig sind.[^82]
 
-<sup>6</sup> Er hat den Verbrauch der Endverbraucherinnen und Endverbraucher, die nicht an einem Zusammenschluss zum Eigenverbrauchs teilnehmen, separat abzurechnen.[^76]
+<sup>6</sup> Er hat den Verbrauch der Endverbraucherinnen und Endverbraucher, die nicht an einem Zusammenschluss zum Eigenverbrauchs teilnehmen, separat abzurechnen.[^83]
 
-<sup>7</sup> Er hat dem Zusammenschluss die für die Abrechnung notwendigen Lastgangdaten der Messung der Produktion und des Verbrauchs der einzelnen Teilnehmenden unentgeltlich zur Verfügung zu stellen.[^77]
+<sup>7</sup> Er hat dem Zusammenschluss die für die Abrechnung notwendigen Lastgangdaten der Messung der Produktion und des Verbrauchs der einzelnen Teilnehmenden unentgeltlich zur Verfügung zu stellen.[^84]
 
-# 5. Kapitel: Wettbewerbliche Ausschreibungen für Effizienzmassnahmen, Geothermie-Garantien und Entschädigung für Sanierungsmassnahmen bei Wasserkraftwerken[^78]
+# 5. Kapitel: Wettbewerbliche Ausschreibungen für Effizienzmassnahmen, Geothermie-Garantien und Entschädigung für Sanierungsmassnahmen bei Wasserkraftwerken[^85]
 
 ## 1. Abschnitt: Wettbewerbliche Ausschreibungen für Effizienzmassnahmen
 
@@ -579,7 +587,7 @@ Für Förderbeiträge werden nur Projekte und Programme berücksichtigt, die:
 
 <sup>2</sup> Die Projekte und Programme mit dem besten Verhältnis zwischen beantragtem Förderbeitrag und der diesem Beitrag anrechenbaren Stromeinsparung (Kostenwirksamkeit in Rp./kWh) erhalten einen Förderbeitrag.
 
-###### Art. 20a[^79] Schweizweite Programme
+###### Art. 20a[^86] Schweizweite Programme
 
 <sup>1</sup>
 
@@ -604,7 +612,7 @@ Das BFE kann eine spezifische Massnahme separat ausschreiben, wenn sie:
 
 <sup>1</sup>
 
-Das BFE publiziert zu den wettbewerblichen Ausschreibungen und den schweizweiten Programmen jährlich folgende Angaben:[^80]
+Das BFE publiziert zu den wettbewerblichen Ausschreibungen und den schweizweiten Programmen jährlich folgende Angaben:[^87]
 
 - a. die Anzahl der geförderten Programme und Projekte;
 - b. die bei Programmen und Projekten erwartete und realisierte Stromeinsparung;
@@ -612,9 +620,9 @@ Das BFE publiziert zu den wettbewerblichen Ausschreibungen und den schweizweiten
 
 <sup>2</sup> Es kann zudem die von Projekt- und Programmträgern eingereichten Eingaben sowie die verfassten Zwischen- und Schlussberichte unter Wahrung des Geschäfts- und Fabrikationsgeheimnisses publizieren.
 
-## 2. Abschnitt: Geothermie-Garantien[^81]
+## 2. Abschnitt: Geothermie-Garantien[^88]
 
-###### Art. 23[^82] Anspruchsvoraussetzungen und Gesuch
+###### Art. 23[^89] Anspruchsvoraussetzungen und Gesuch
 
 <sup>1</sup> Geothermie-Garantien können geleistet werden, wenn ein Projekt die Voraussetzungen nach Anhang 2 erfüllt.
 
@@ -626,9 +634,9 @@ Das BFE publiziert zu den wettbewerblichen Ausschreibungen und den schweizweiten
 
 <sup>2</sup> Das Expertengremium begutachtet die Gesuche und gibt zuhanden des BFE eine Empfehlung für die Beurteilung des Projekts ab. Bei der Empfehlung zuhanden des BFE hat die Kantonsvertreterin oder der Kantonsvertreter keine Stimme. Das Expertengremium kann zur Erfüllung seiner Aufgaben weitere Fachleute beiziehen.
 
-<sup>3</sup> Das Verfahren richtet sich nach Anhang 2 Ziffer 3.[^83]
+<sup>3</sup> Das Verfahren richtet sich nach Anhang 2 Ziffer 3.[^90]
 
-<sup>4</sup> Sind die Voraussetzungen für die Leistung einer Geothermie-Garantie gegeben, so schliesst der Bund mit der Gesuchstellerin oder dem Gesuchsteller einen verwaltungsrechtlichen Vertrag ab. Darin sind insbesondere die Voraussetzungen für die Rückforderung nach Artikel 27 festzuhalten.[^84]
+<sup>4</sup> Sind die Voraussetzungen für die Leistung einer Geothermie-Garantie gegeben, so schliesst der Bund mit der Gesuchstellerin oder dem Gesuchsteller einen verwaltungsrechtlichen Vertrag ab. Darin sind insbesondere die Voraussetzungen für die Rückforderung nach Artikel 27 festzuhalten.[^91]
 
 ###### Art. 25 Reihenfolge der Berücksichtigung
 
@@ -643,9 +651,9 @@ Die Geothermie-Garantie wird auf Gesuch hin ausbezahlt, wenn ein Projekt als Tei
 - a. bei einem Teilerfolg;
 - b. bei einem Misserfolg, wenn das Projekt anderweitig genutzt und damit ein Gewinn erzielt wird.
 
-###### Art. 27[^85] Rückforderung
+###### Art. 27[^92] Rückforderung
 
-<sup>1</sup> Für die Rückforderung der Geothermie-Garantien sind die Artikel 28–30 des Subventionsgesetzes vom 5. Oktober 1990[^86] (SuG) sinngemäss anwendbar.
+<sup>1</sup> Für die Rückforderung der Geothermie-Garantien sind die Artikel 28–30 des Subventionsgesetzes vom 5. Oktober 1990[^93] (SuG) sinngemäss anwendbar.
 
 <sup>2</sup> Wird das Projekt anderweitig genutzt und damit ein Gewinn erzielt, so kann das BFE die anteilsmässige oder vollständige Rückzahlung der ausbezahlten Geothermie-Garantien verfügen.
 
@@ -661,9 +669,9 @@ Das BFE ist vor einer anderweitigen Nutzung oder einer Veräusserung zu informie
 
 ###### Art. 28 Gesuch
 
-<sup>1</sup> Der Inhaber einer Wasserkraftanlage kann für Massnahmen nach Artikel 83*a* des Gewässerschutzgesetzes vom 24. Januar 1991[^87] (GSchG) oder nach Artikel 10 des Fischereigesetzes vom 21. Juni 1991[^88] (BGF) bei der zuständigen kantonalen Behörde ein Gesuch um Erstattung der Kosten einreichen.
+<sup>1</sup> Der Inhaber einer Wasserkraftanlage kann für Massnahmen nach Artikel 83*a* des Gewässerschutzgesetzes vom 24. Januar 1991[^94] (GSchG) oder nach Artikel 10 des Fischereigesetzes vom 21. Juni 1991[^95] (BGF) bei der zuständigen kantonalen Behörde ein Gesuch um Erstattung der Kosten einreichen.
 
-<sup>2</sup> Das Gesuch ist einzureichen, bevor mit dem Bau begonnen wird oder grössere Anschaffungen getätigt werden (Art. 26 Abs. 1 SuG[^89]).
+<sup>2</sup> Das Gesuch ist einzureichen, bevor mit dem Bau begonnen wird oder grössere Anschaffungen getätigt werden (Art. 26 Abs. 1 SuG[^96]).
 
 <sup>3</sup> Die Anforderungen an das Gesuch richten sich nach Anhang 3 Ziffer 1.
 
@@ -692,11 +700,16 @@ Nach Eingang des Gesuchs meldet die kantonale Behörde dem Bundesamt für Umwelt
 
 <sup>3</sup> Stellt der Inhaber der Wasserkraftanlage nach der Zusicherung fest, dass Mehrkosten anfallen, so meldet er dies unverzüglich der kantonalen Behörde und dem BAFU. Sind die Mehrkosten wesentlich, so ist das Verfahren gemäss den Absätzen 1 und 2 sinngemäss anwendbar.
 
-###### Art. 31 Auszahlungsplan
+###### Art. 31[^97] Prioritätenordnung
 
-<sup>1</sup> Übersteigen die eingereichten Gesuche die verfügbaren Mittel, so erstellt das BAFU einen Auszahlungsplan.
+<sup>1</sup> Übersteigen die eingereichten Gesuche die verfügbaren Mittel, so erstellt das BAFU eine Prioritätenordnung.
 
-<sup>2</sup> Für die Reihenfolge der Auszahlungen ist der Zeitpunkt der Einreichung des Gesuchs bei der kantonalen Behörde massgebend.
+<sup>2</sup>
+
+Für die Reihenfolge der Auszahlungen ist der Zeitpunkt der Einreichung des Gesuchs bei der kantonalen Behörde massgebend. Prioritär behandelt werden Gesuche, die:
+
+- a. eine Entschädigung von bereits angefallenen Planungskosten betreffen; oder
+- b. Mehrkosten von bereits zugesicherten Massnahmen betreffen.
 
 ###### Art. 32 Auszahlung der Entschädigung und Rückforderung
 
@@ -722,7 +735,7 @@ Nach Eingang des Gesuchs meldet die kantonale Behörde dem Bundesamt für Umwelt
 
 ###### Art. 34 Anwendbarkeit des Subventionsgesetzes
 
-Im Übrigen ist das 3. Kapitel des SuG[^90] sinngemäss anwendbar.
+Im Übrigen ist das 3. Kapitel des SuG[^98] sinngemäss anwendbar.
 
 # 6. Kapitel: Netzzuschlag
 
@@ -732,17 +745,17 @@ Im Übrigen ist das 3. Kapitel des SuG[^90] sinngemäss anwendbar.
 
 <sup>1</sup> Der Netzzuschlag beträgt 2,3 Rappen/kWh.
 
-<sup>2</sup> Die Vollzugsstelle stellt den Netzzuschlag den Netzbetreibern und den am Übertragungsnetz direkt angeschlossenen Endverbrauchern entsprechend der von den Endverbrauchern bezogenen elektrischen Energie mindestens vierteljährlich in Rechnung und legt ihn unverzüglich in den Netzzuschlagsfonds ein.[^91]
+<sup>2</sup> Die Vollzugsstelle stellt den Netzzuschlag den Netzbetreibern und den am Übertragungsnetz direkt angeschlossenen Endverbrauchern entsprechend der von den Endverbrauchern bezogenen elektrischen Energie mindestens vierteljährlich in Rechnung und legt ihn unverzüglich in den Netzzuschlagsfonds ein.[^99]
 
 <sup>3</sup> Ergibt sich aufgrund der Regelung von Artikel 38 EnG eine Änderung des Mittelbedarfs von mindestens 0,05 Rappen/kWh, so stellt das UVEK dem Bundesrat Antrag auf eine entsprechende Neufestlegung des Netzzuschlags. Es gibt im Antrag an, wie sich der Zuschlag voraussichtlich auf die einzelnen Verwendungsarten verteilt.
 
 ###### Art. 36 Verwendung
 
-<sup>1</sup> Die Zuteilung der verfügbaren Mittel richtet sich nach dem Mittelbedarf und den Vollzugskosten der einzelnen Verwendungen, den anteilsmässigen Kosten für die Rückerstattung des Netzzuschlags nach Artikel 39 EnG, der Gesamtliquidität des Netzzuschlagsfonds sowie dem Beitrag, den die einzelnen Verwendungen zur Erreichung der Zielwerte nach den Artikeln 2 und 3 EnG leisten.[^92]
+<sup>1</sup> Die Zuteilung der verfügbaren Mittel richtet sich nach dem Mittelbedarf und den Vollzugskosten der einzelnen Verwendungen, den anteilsmässigen Kosten für die Rückerstattung des Netzzuschlags nach Artikel 39 EnG, der Gesamtliquidität des Netzzuschlagsfonds sowie dem Beitrag, den die einzelnen Verwendungen zur Erreichung der Zielwerte nach den Artikeln 2 und 3 EnG leisten.[^100]
 
 <sup>2</sup> Die gesetzlich vorgesehenen Höchstanteile für die Marktprämie für Elektrizität aus Grosswasserkraftanlagen, für die Investitionsbeiträge für Wasserkraftanlagen mit einer Leistung von mehr als 10 MW und für die Entschädigungen nach Artikel 34 EnG werden ausgeschöpft, sofern dies aufgrund des Mittelbedarfs notwendig ist.
 
-###### Art. 36a[^93] Tresoreriedarlehen
+###### Art. 36a[^101] Tresoreriedarlehen
 
 Das BFE und die Eidgenössische Finanzverwaltung legen die Einzelheiten der Tresoreriedarlehen einvernehmlich fest, insbesondere den Umfang und die Dauer der Darlehen, die Verzinsung und die weiteren Modalitäten.
 
@@ -760,9 +773,9 @@ Ob eine Endverbraucherin oder ein Endverbraucher Anspruch auf Rückerstattung ha
 
 ###### Art. 39 Zielvereinbarung
 
-<sup>1</sup> Wer die Rückerstattung des Netzzuschlags beantragen will, muss zusammen mit einem vom BFE zertifizierten Dritten einen Vorschlag für eine Zielvereinbarung erarbeiten und ihn dem BFE bis spätestens drei Monate vor Abschluss des Geschäftsjahres, für das die Rückerstattung beantragt wird, zur Prüfung einreichen. [^94]
+<sup>1</sup> Wer die Rückerstattung des Netzzuschlags beantragen will, muss zusammen mit einem vom BFE zertifizierten Dritten einen Vorschlag für eine Zielvereinbarung erarbeiten und ihn dem BFE bis spätestens drei Monate vor Abschluss des Geschäftsjahres, für das die Rückerstattung beantragt wird, zur Prüfung einreichen. [^102]
 
-<sup>1bis</sup> Die Zielvereinbarung umfasst alle Massnahmen mit einer Amortisationsdauer von bis zu sechs Jahren. Bei Infrastrukturmassnahmen, insbesondere bei Massnahmen an Gebäuden, an langlebigen Anlagen und an Anlagen, die auf mehrere Produkte oder Prozesse ausgerichtet sind, gilt eine Amortisationsdauer von bis zu zwölf Jahren.[^95]
+<sup>1bis</sup> Die Zielvereinbarung umfasst alle Massnahmen mit einer Amortisationsdauer von bis zu sechs Jahren. Bei Infrastrukturmassnahmen, insbesondere bei Massnahmen an Gebäuden, an langlebigen Anlagen und an Anlagen, die auf mehrere Produkte oder Prozesse ausgerichtet sind, gilt eine Amortisationsdauer von bis zu zwölf Jahren.[^103]
 
 <sup>2</sup> Die Zielvereinbarung hat eine Laufzeit von mindestens 10 Jahren mit Beginn am 1. Januar. Sie muss jedes Geschäftsjahr, für das die Rückerstattung beantragt wird, vollständig umfassen.
 
@@ -824,9 +837,9 @@ Bei Endverbraucherinnen und Endverbrauchern nach Artikel 39 Absatz 3 zweiter Sat
 
 <sup>4</sup> Das BFE kann zusätzlich zu den Nachweisen und Unterlagen nach den Absätzen 2 und 3 weitere Nachweise und Unterlagen verlangen.
 
-###### Art. 43[^96] Bruttowertschöpfung
+###### Art. 43[^104] Bruttowertschöpfung
 
-<sup>1</sup> Die Bruttowertschöpfung ist auf der Grundlage der Jahresrechnung des nach Artikel 957 Absatz 1 des Obligationenrechts[^97] (OR) zur Buchführung und Rechnungslegung verpflichteten Unternehmens zu ermitteln.
+<sup>1</sup> Die Bruttowertschöpfung ist auf der Grundlage der Jahresrechnung des nach Artikel 957 Absatz 1 des Obligationenrechts[^105] (OR) zur Buchführung und Rechnungslegung verpflichteten Unternehmens zu ermitteln.
 
 <sup>2</sup> Sofern nach Artikel 962 OR für ein Unternehmen eine Pflicht zur Erstellung eines Abschlusses nach einem anerkannten Standard zur Rechnungslegung besteht, ist die Bruttowertschöpfung auf der Grundlage dieses Abschlusses zu ermitteln.
 
@@ -916,13 +929,13 @@ Als wesentliche Erneuerungen nach Artikel 45 Absatz 3 Buchstabe c EnG gelten ins
 
 <sup>1</sup> Für Zielvereinbarungen des Bundes mit Unternehmen, die sowohl im Rahmen des Vollzugs der Vorschriften des Bundes über Zielvereinbarungen als auch im Rahmen des Vollzugs kantonaler Vorschriften über Zielvereinbarungen mit Grossverbrauchern nach Artikel 46 Absatz 3 EnG verwendet werden, zieht der Bund die Kantone bei der Erarbeitung der generellen Anforderungen mit ein.
 
-<sup>2</sup> Wer eine solche Zielvereinbarung verwenden will, erarbeitet zusammen mit einem vom BFE zertifizierten Dritten einen entsprechenden Vorschlag und reicht diesen dem BFE zur Prüfung ein. Für die Überprüfung der Einhaltung der Zielvereinbarung ist das BFE zuständig. [^98]
+<sup>2</sup> Wer eine solche Zielvereinbarung verwenden will, erarbeitet zusammen mit einem vom BFE zertifizierten Dritten einen entsprechenden Vorschlag und reicht diesen dem BFE zur Prüfung ein. Für die Überprüfung der Einhaltung der Zielvereinbarung ist das BFE zuständig. [^106]
 
 <sup>3</sup> Es kann die Aufgaben nach Absatz 2 auf Gesuch eines Kantons auch übernehmen, wenn die Zielvereinbarung ausschliesslich für den Vollzug der kantonalen Vorschriften über Zielvereinbarungen mit Grossverbrauchern nach Artikel 46 Absatz 3 EnG verwendet wird.
 
 <sup>4</sup> Es kann Dritte mit den Aufgaben nach Absatz 2 beauftragen.
 
-# 7a. Kapitel:[^99] Effizienzsteigerungen durch Elektrizitätslieferanten
+# 7a. Kapitel:[^107] Effizienzsteigerungen durch Elektrizitätslieferanten
 
 ###### Art. 51a Zielvorgabe für die Effizienzsteigerungen
 
@@ -958,7 +971,7 @@ Massnahmen zur Effizienzsteigerung sind anrechenbar, wenn:
 
 Nicht anrechenbar sind Massnahmen:
 
-- a. die aufgrund rechtlicher Vorschriften des Bundes umgesetzt werden müssen oder im Basismodul der MuKEn 2014[^100] vorgesehen sind;
+- a. die aufgrund rechtlicher Vorschriften des Bundes umgesetzt werden müssen oder im Basismodul der MuKEn 2014[^108] vorgesehen sind;
 - b. für die der Bund, ein Kanton oder eine Gemeinde Finanzhilfen ausgerichtet hat;
 - c. die bei Endverbraucherinnen und Endverbrauchern nach Artikel 51*a* Absatz 2 Buchstabe a umgesetzt werden;
 - d. die für die Erfüllung einer mit dem Bund oder einem Kanton abgeschlossenen Zielvereinbarung angerechnet werden;
@@ -1067,7 +1080,7 @@ Er kann in Zusammenarbeit mit den Kantonen sowie mit Verbänden und Bildungsinst
 
 <sup>3</sup> Die Förderung individueller Aus- und Weiterbildung ist ausgeschlossen.
 
-###### Art. 54[^101] Pilot- und Demonstrationsanlagen sowie Pilot- und Demonstrationsprojekte
+###### Art. 54[^109] Pilot- und Demonstrationsanlagen sowie Pilot- und Demonstrationsprojekte
 
 Unterstützt werden können:
 
@@ -1080,7 +1093,7 @@ Unterstützt werden können:
   - 1. dem Nachweis der Funktionstüchtigkeit im realen Massstab und im marktnahen Umfeld dienen, und
   - 2. eine umfassende technische, wirtschaftliche und gesellschaftliche Beurteilung im Hinblick auf die effektive Markteinführung von innovativen Energietechnologien, -lösungen und -ansätzen ermöglichen.
 
-###### Art. 54a[^102] Förderung nach Artikel 50a EnG: Voraussetzungen und Geltungsbereich
+###### Art. 54a[^110] Förderung nach Artikel 50a EnG: Voraussetzungen und Geltungsbereich
 
 <sup>1</sup>
 
@@ -1098,11 +1111,11 @@ Der Bund fördert Massnahmen nach Artikel 50*a* EnG, wenn sie die folgenden Vora
 
 <sup>2</sup> Artikel 57 Absatz 1 gilt sinngemäss.
 
-<sup>3</sup> Nicht gefördert werden Massnahmen nach Artikel 57 Absatz 2 sowie nach Artikel 104 Absatz 2 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^103].
+<sup>3</sup> Nicht gefördert werden Massnahmen nach Artikel 57 Absatz 2 sowie nach Artikel 104 Absatz 2 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^111].
 
 <sup>4</sup> Die Kantone können höchstens eine der Massnahmen nach Anhang 6*a* Ziffern 1 und 2 von der Förderung ausschliessen.
 
-###### Art. 54b[^104] Förderung nach Artikel 50a EnG: Beiträge und Beitragsobergrenze
+###### Art. 54b[^112] Förderung nach Artikel 50a EnG: Beiträge und Beitragsobergrenze
 
 <sup>1</sup> Die Beiträge für die Massnahmen nach Artikel 50*a* EnG sind in Anhang 6*a* Ziffern 1.1.3, 1.2.3, 1.3.3, 1.4.2, 2.3, 3.4 und 4.4 festgelegt.
 
@@ -1110,7 +1123,7 @@ Der Bund fördert Massnahmen nach Artikel 50*a* EnG, wenn sie die folgenden Vora
 
 <sup>3</sup> Die Förderung von Massnahmen nach Anhang 6*a* Ziffern 1, 2 und 4 darf 50 Prozent der Gesamtinvestitionskosten nicht übersteigen.
 
-###### Art. 54c[^105] Förderung nach Artikel 50a EnG: Beratung für Heizungsersatz
+###### Art. 54c[^113] Förderung nach Artikel 50a EnG: Beratung für Heizungsersatz
 
 <sup>1</sup> Mit den Mitteln nach Artikel 50*a* EnG können bis zu 15 Millionen Franken pro Jahr für die Beratung für den Ersatz einer Heizung durch eine mit erneuerbaren Energien betriebene Hauptheizung eingesetzt werden.
 
@@ -1129,9 +1142,9 @@ Die Beratung wird in folgendem Umfang gefördert:
   - 2. Mehrfamilienhäuser mit mehr als 6 Wohneinheiten,
   - 3. Nichtwohnbauten mit einer Heizleistung von mehr als 30 kW.
 
-###### Art. 54d[^106] Förderung nach Artikel 50a EnG: Verfahren, Vollzug und Finanzierung
+###### Art. 54d[^114] Förderung nach Artikel 50a EnG: Verfahren, Vollzug und Finanzierung
 
-<sup>1</sup> Der Bund richtet die Sockelbeiträge nach Artikel 50*a* Absatz 3 EnG den Kantonen im Rahmen der Ausrichtung der Globalbeiträge nach Artikel 34 des CO<sub>2</sub>-Gesetzes vom 23. Dezember 2011[^107] aus.
+<sup>1</sup> Der Bund richtet die Sockelbeiträge nach Artikel 50*a* Absatz 3 EnG den Kantonen im Rahmen der Ausrichtung der Globalbeiträge nach Artikel 34 des CO<sub>2</sub>-Gesetzes vom 23. Dezember 2011[^115] aus.
 
 <sup>2</sup>
 
@@ -1139,7 +1152,7 @@ Das Verfahren und der Vollzug der Förderung richten sich sinngemäss nach:
 
 - a.
   den folgenden Bestimmungen der vorliegenden Verordnung:
-  - 1. Artikel 59 in Verbindung mit Artikel 110 Absätze 2 und 3 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^108],
+  - 1. Artikel 59 in Verbindung mit Artikel 110 Absätze 2 und 3 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^116],
   - 2. Artikel 60,
   - 3. den Artikeln 63, 64 und 67 in Verbindung mit Artikel 105 Buchstabe b der CO<sub>2</sub>-Verordnung;
 - b. den Artikeln 107, 108 Absatz 1 und 109 der CO<sub>2</sub>-Verordnung.
@@ -1212,7 +1225,7 @@ Für die Förderung der folgenden baulichen Massnahmen ist das Vorliegen eines G
 
 ###### Art. 59 Berichterstattung
 
-<sup>1</sup> Die Kantone erstatten dem BFE bis zum 15. März des Folgejahres Bericht über die Durchführung der mit Globalbeiträgen geförderten Programme.[^109]
+<sup>1</sup> Die Kantone erstatten dem BFE bis zum 15. März des Folgejahres Bericht über die Durchführung der mit Globalbeiträgen geförderten Programme.[^117]
 
 <sup>2</sup>
 
@@ -1257,7 +1270,7 @@ Das BFE kontrolliert stichprobenweise:
 
 ## 3. Abschnitt: Finanzhilfen an Einzelprojekte
 
-###### Art. 61[^110] Finanzhilfen an Pilot- und Demonstrationsanlagen und -projekte sowie an Feldversuche und Analysen
+###### Art. 61[^118] Finanzhilfen an Pilot- und Demonstrationsanlagen und -projekte sowie an Feldversuche und Analysen
 
 <sup>1</sup>
 
@@ -1293,7 +1306,7 @@ Die Gesuche um Globalbeiträge müssen alle Angaben und Unterlagen enthalten, di
 - a. eine Beschreibung des kantonalen Förderprogramms unter Angabe der einschlägigen Rechtsgrundlagen;
 - b. die Höhe des bewilligten oder beantragten kantonalen Kredits.
 
-<sup>1bis</sup> Allfällige durch Dritte beigesteuerte Mittel zum kantonalen Kredit nach Absatz 1 Buchstabe b sind auszuweisen. Diese müssen verbindlich, unwiderruflich und dem ganzen Kantonsgebiet für das kantonale Förderprogramm zur Verfügung stehen.[^111]
+<sup>1bis</sup> Allfällige durch Dritte beigesteuerte Mittel zum kantonalen Kredit nach Absatz 1 Buchstabe b sind auszuweisen. Diese müssen verbindlich, unwiderruflich und dem ganzen Kantonsgebiet für das kantonale Förderprogramm zur Verfügung stehen.[^119]
 
 <sup>2</sup>
 
@@ -1339,13 +1352,13 @@ Das BFE unterbreitet Gesuche um Finanzhilfen an Einzelprojekte, die für die Kan
 
 ###### Art. 68
 
-<sup>1</sup> Das UVEK ist befugt, im Rahmen der Internationalen Energie-Agentur und der Nuklearenergie-Agentur der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a*Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^112] zur Zusammenarbeit in der Energieforschung abzuschliessen.
+<sup>1</sup> Das UVEK ist befugt, im Rahmen der Internationalen Energie-Agentur und der Nuklearenergie-Agentur der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a*Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^120] zur Zusammenarbeit in der Energieforschung abzuschliessen.
 
 <sup>2</sup> Es kann diese Kompetenz dem BFE und dem Eidgenössischen Nuklearsicherheitsinspektorat übertragen.
 
 <sup>3</sup> Die Vollzugsstelle vertritt die Schweiz im Bereich des Herkunftsnachweiswesens bei der Zusammenarbeit mit den entsprechenden Partnerbehörden auf internationaler Ebene, insbesondere bei der *Association of Issuing Bodies* (AIB).
 
-# 10. Kapitel: Untersuchung der Wirkungen, Geodaten und Datenbearbeitung[^113]
+# 10. Kapitel: Untersuchung der Wirkungen, Geodaten und Datenbearbeitung[^121]
 
 ###### Art. 69 Monitoring
 
@@ -1366,7 +1379,7 @@ Im Rahmen des Monitorings beobachtet das BFE insbesondere die folgenden Themenfe
 
 <sup>3</sup> Das BFE beschafft die für das Monitoring erforderlichen Daten, soweit sie nicht den bestehenden Bundesstatistiken entnommen werden können, von anderen Bundesbehörden, den Kantonen und Gemeinden sowie von anderen juristischen Personen des öffentlichen Rechts und verzichtet soweit möglich auf zusätzliche Direkterhebungen. Es kann zudem mit den Stellen nach Artikel 56 EnG vereinbaren, dass diese im Rahmen ihrer Erhebungen auch Daten erheben, die es für die Erfüllung seiner Monitoring-Aufgabe benötigt.
 
-###### Art. 69a[^114] Räumliche Übersicht der Elektrizitätsproduktionsanlagen
+###### Art. 69a[^122] Räumliche Übersicht der Elektrizitätsproduktionsanlagen
 
 <sup>1</sup> Die Vollzugsstelle dokumentiert gemäss den Vorgaben des BFE sämtliche registrierten Elektrizitätsproduktionsanlagen in Form von Geodaten und stellt die Geodaten dem BFE zu.
 
@@ -1379,13 +1392,13 @@ Das BFE erstellt und publiziert eine Gesamtsicht, die insbesondere folgende Anga
 - c. Anlagenkategorie;
 - d. Leistung;
 - e. Inbetriebnahmedatum;
-- f.[^115] Angabe, ob die Anlage im nationalen Interesse ist oder nicht.
+- f.[^123] Angabe, ob die Anlage im nationalen Interesse ist oder nicht.
 
 <sup>3</sup> Wird eine Elektrizitätsproduktionsanlage erweitert, so enthält die Gesamtsicht zudem die Angaben zu Anlagenkategorie, Leistung und Inbetriebnahmedatum der Erweiterung.
 
 <sup>4</sup> Bei Photovoltaikanlagen publiziert das BFE zudem Angaben zur Ausrichtung und Neigung der Module, soweit diese Angaben bei der Vollzugsstelle vorhanden sind.
 
-###### Art. 69b[^116] Räumliche Übersicht der Brenn- und Treibstoffproduktionsanlagen
+###### Art. 69b[^124] Räumliche Übersicht der Brenn- und Treibstoffproduktionsanlagen
 
 <sup>1</sup> Die Vollzugsstelle dokumentiert gemäss den Vorgaben des BFE die Geodaten der registrierten Brenn- und Treibstoffproduktionsanlagen und stellt sie dem BFE zu.
 
@@ -1399,7 +1412,7 @@ Das BFE erstellt und publiziert eine Gesamtsicht, die insbesondere folgende Anga
 - d. Datum der Inbetriebnahme;
 - e. Bezeichnung des produzierten Brenn- oder Treibstoffs.
 
-###### Art. 70[^117] Bearbeitung von Personendaten und von Daten juristischer Personen[^118]
+###### Art. 70[^125] Bearbeitung von Personendaten und von Daten juristischer Personen[^126]
 
 <sup>1</sup> Personendaten sowie Daten juristischer Personen, einschliesslich besonders schützenswerter Daten über verwaltungs- und strafrechtliche Verfolgungen oder Sanktionen, dürfen während höchstens zehn Jahren aufbewahrt werden.
 
@@ -1410,9 +1423,9 @@ Die Vollzugstelle gewährt Zugang zu den im Rahmen der Artikel 4*b* und 4*c* erh
 - a.
   dem Bundesamt für Energie: für seine Vollzugsaufgaben:
   - 1. im Rahmen der Förderung von Anlagen zur Erzeugung von Elektrizität aus Biomasse (Art 19, 27 und 33*a* EnG),
-  - 2. im Rahmen der CO<sub>2</sub>-vermindernden Faktoren bei Neuwagenflotten durch den Einsatz von erneuerbaren synthetischen Treibstoffen (Art. 11*a* des CO<sub>2</sub>-Gesetzes vom 23. Dezember 2011[^119]),
+  - 2. im Rahmen der CO<sub>2</sub>-vermindernden Faktoren bei Neuwagenflotten durch den Einsatz von erneuerbaren synthetischen Treibstoffen (Art. 11*a* des CO<sub>2</sub>-Gesetzes vom 23. Dezember 2011[^127]),
   - 3. im Rahmen der Verminderung der CO<sub>2</sub>-Emissionen bei Gebäuden (Globalbeiträge) (Art. 34 des CO<sub>2</sub>-Gesetzes),
-  - 4. im Rahmen der Kennzeichnungspflicht (Energieetikette) beim Inverkehrbringen und Abgeben von Personenwagen, Lieferwagen und leichten Sattelschleppern (Art. 10–12*a* der Energieeffizienzverordnung vom 1. November 2017[^120]),
+  - 4. im Rahmen der Kennzeichnungspflicht (Energieetikette) beim Inverkehrbringen und Abgeben von Personenwagen, Lieferwagen und leichten Sattelschleppern (Art. 10–12*a* der Energieeffizienzverordnung vom 1. November 2017[^128]),
   - 5. im Rahmen der Förderung von Anlagen zur Produktion erneuerbarer Gase (Art. 34*a* Abs. 1 Bst. d des CO<sub>2</sub>-Gesetzes),
   - 6. im Rahmen des Monitorings nach Artikel 55 EnG;
 - b.
@@ -1421,13 +1434,13 @@ Die Vollzugstelle gewährt Zugang zu den im Rahmen der Artikel 4*b* und 4*c* erh
   - 2. im Rahmen der Kompensation bei Treibstoffen (Art. 28*b*–28*e* des CO<sub>2</sub>-Gesetzes),
   - 3. im Rahmen der Verpflichtung zu Verminderung der Treibhausgasemissionen (Art. 31–32 des CO<sub>2</sub>-Gesetzes),
   - 4. im Rahmen der Rückerstattung der CO<sub>2</sub>-Abgabe an Betreiber von Wärme-Kraft-Koppelungsanlagen, die weder am EHS teilnehmen noch eine Verminderungsverpflichtung eingegangen sind (Art. 32*a* und 32*b* des CO<sub>2</sub>-Gesetzes),
-  - 5.[^121] im Rahmen des Inverkehrbringens von erneuerbaren oder emissionsarmen Brenn- oder Treibstoffen (Art. 35*d* des Umweltschutzgesetzes vom 7. Oktober 1983[^122]);
+  - 5.[^129] im Rahmen des Inverkehrbringens von erneuerbaren oder emissionsarmen Brenn- oder Treibstoffen (Art. 35*d* des Umweltschutzgesetzes vom 7. Oktober 1983[^130]);
 - c.
   dem Bundesamt für Zivilluftfahrt: für seine Vollzugsaufgaben:
   - 1. im Rahmen der Bereitstellung und Beimischung von emissionsarmen, erneuerbaren und erneuerbaren synthetischen Flugtreibstoffen (Art. 28*f* des CO<sub>2</sub>-Gesetzes),
-  - 2. im Rahmen des Carbon Offsetting and Reduction Scheme for International Aviation gemäss Anhang 16 Band IV zum Übereinkommen vom 7. Dezember 1944[^123] über die Internationale Zivilluftfahrt;
+  - 2. im Rahmen des Carbon Offsetting and Reduction Scheme for International Aviation gemäss Anhang 16 Band IV zum Übereinkommen vom 7. Dezember 1944[^131] über die Internationale Zivilluftfahrt;
 - d. dem Bundesamt für Zoll und Grenzsicherheit: für den Vollzug der Mineralölsteuergesetzgebung sowie für die Erhebung und die Rückerstattung der CO<sub>2</sub>-Abgabe;
-- e. den Kantonen: soweit sie diese für den Vollzug der kantonalen Vorschriften im Gebäudebereich benötigen (Art. 45 EnG und Art. 9 des CO<sub>2</sub>-Gesetzes).[^124]
+- e. den Kantonen: soweit sie diese für den Vollzug der kantonalen Vorschriften im Gebäudebereich benötigen (Art. 45 EnG und Art. 9 des CO<sub>2</sub>-Gesetzes).[^132]
 
 # 11. Kapitel: Vollzug
 
@@ -1435,7 +1448,7 @@ Die Vollzugstelle gewährt Zugang zu den im Rahmen der Artikel 4*b* und 4*c* erh
 
 <sup>1</sup> Das BFE vollzieht diese Verordnung, soweit das Gesetz oder diese Verordnung die Zuständigkeit nicht einer anderen Stelle zuweist.
 
-<sup>2</sup> Andere Bundesämter können mit Zustimmung des BFE Förderungen nach den Artikeln 52–54 gewähren.[^125]
+<sup>2</sup> Andere Bundesämter können mit Zustimmung des BFE Förderungen nach den Artikeln 52–54 gewähren.[^133]
 
 # 12. Kapitel: Vollzugsstelle
 
@@ -1467,9 +1480,9 @@ Die Vollzugstelle gewährt Zugang zu den im Rahmen der Artikel 4*b* und 4*c* erh
 
 <sup>1</sup> Das Rechnungsjahr entspricht dem Kalenderjahr.
 
-<sup>2</sup> Die Jahresrechnung ist nach den Vorschriften des OR[^126] über die kaufmännische Buchführung und Rechnungslegung und zusätzlich nach den Fachempfehlungen zur Rechnungslegung Swiss GAAP FER[^127] der Stiftung für Fachempfehlungen zur Rechnungslegung zu erstellen.
+<sup>2</sup> Die Jahresrechnung ist nach den Vorschriften des OR[^134] über die kaufmännische Buchführung und Rechnungslegung und zusätzlich nach den Fachempfehlungen zur Rechnungslegung Swiss GAAP FER[^135] der Stiftung für Fachempfehlungen zur Rechnungslegung zu erstellen.
 
-###### Art. 76[^128] Berichterstattung
+###### Art. 76[^136] Berichterstattung
 
 Die Vollzugsstelle übermittelt dem BFE die für die Finanzberichterstattung der Bundesverwaltung notwendigen Angaben jeweils bis zum 6. Januar des Folgejahrs.
 
@@ -1477,7 +1490,7 @@ Die Vollzugsstelle übermittelt dem BFE die für die Finanzberichterstattung der
 
 Das BFE erlässt Richtlinien über Inhalt und Struktur des Budgets, des Leistungskatalogs, der Abrechnung der Vollzugskosten und der Berichterstattung.
 
-# 12a. Kapitel:[^129] Strafbestimmungen
+# 12a. Kapitel:[^137] Strafbestimmungen
 
 ###### Art. 77a
 
@@ -1495,25 +1508,25 @@ Die Aufhebung und Änderung anderer Erlasse werden in Anhang 7 geregelt.
 
 <sup>2</sup> Die Stromkennzeichnung für mehrjährige Lieferverträge, die vor dem 1. November 2017 abgeschlossen wurden, darf bis zum Lieferjahr 2020 nach den Bestimmungen des bisherigen Rechts erfolgen.
 
-<sup>3</sup> Der Lieferantenmix kann für das Lieferjahr 2018 bis Ende 2019 nach Artikel 4 Absatz 3 veröffentlicht werden.[^130]
+<sup>3</sup> Der Lieferantenmix kann für das Lieferjahr 2018 bis Ende 2019 nach Artikel 4 Absatz 3 veröffentlicht werden.[^138]
 
 ###### Art. 80 Übergangsbestimmung zur Rückerstattung des Netzzuschlags
 
 Für nicht rückerstattungsberechtigte Endverbraucherinnen und Endverbraucher nach Artikel 39 Absatz 3 erster Satz EnG, die eine Zielvereinbarung nach bisherigem Recht abgeschlossen haben, entfällt ab Inkrafttreten des EnG die Pflicht zur Einhaltung der Zielvereinbarung.
 
-###### Art. 80a[^131] Übergangsbestimmung zur Änderung vom 20. November 2024: Herkunftsnachweise für Brenn‑ und Treibstoffe
+###### Art. 80a[^139] Übergangsbestimmung zur Änderung vom 20. November 2024: Herkunftsnachweise für Brenn‑ und Treibstoffe
 
-<sup>1</sup> Die von der Gasbranche eingesetzte Clearingstelle muss die Daten, die sie nach Artikel 45*e* der Mineralölsteuerverordnung vom 20. November 1996[^132] in der Fassung vom 1. Januar 2022[^133] bis zum 31. Dezember 2024 bearbeitet hat, bis zum 1. Januar 2025 der Vollzugsstelle nach Artikel 64 EnG übermitteln.
+<sup>1</sup> Die von der Gasbranche eingesetzte Clearingstelle muss die Daten, die sie nach Artikel 45*e* der Mineralölsteuerverordnung vom 20. November 1996[^140] in der Fassung vom 1. Januar 2022[^141] bis zum 31. Dezember 2024 bearbeitet hat, bis zum 1. Januar 2025 der Vollzugsstelle nach Artikel 64 EnG übermitteln.
 
 <sup>2</sup> Die Vollzugsstelle stellt für die Mengen an schweizerischem Biogas, Biowasserstoff und synthetischem Gas, die bis am 31. Dezember 2024 produziert und bis spätestens am 28. Februar 2025 der Clearingstelle nach Artikel 45*e* der Mineralölsteuerverordnung in der Fassung vom 1. Januar 2022 gemeldet wurden, Herkunftsnachweise aus. Diese sind 60 Monate gültig.
 
 <sup>3</sup> Die Vollzugsstelle stellt für die ausländischen Zertifikate für erneuerbare Gase, welche die Clearingstelle vom 1. April 2021 bis zum 31. Dezember 2024 erfasst hat und die noch nicht verwendet wurden, Herkunftsnachweise aus. Diese sind 24 Monate gültig.
 
-<sup>4</sup> Die Vollzugsstelle stellt für die ausländischen Zertifikate für erneuerbare Gase, welche die Clearingstelle vor dem 31. März 2021 erfasst hat und die noch nicht verwendet wurden, Herkunftsnachweise aus, wenn die Eigentümerinnen und Eigentümer nachweisen, dass die geltenden ökologischen Anforderungen nach den Grundsätzen der Schweizer Gasindustrie vom 1. April 2021[^134] für Biogas und andere erneuerbare Gase eingehalten wurden. Diese sind 24 Monate gültig.
+<sup>4</sup> Die Vollzugsstelle stellt für die ausländischen Zertifikate für erneuerbare Gase, welche die Clearingstelle vor dem 31. März 2021 erfasst hat und die noch nicht verwendet wurden, Herkunftsnachweise aus, wenn die Eigentümerinnen und Eigentümer nachweisen, dass die geltenden ökologischen Anforderungen nach den Grundsätzen der Schweizer Gasindustrie vom 1. April 2021[^142] für Biogas und andere erneuerbare Gase eingehalten wurden. Diese sind 24 Monate gültig.
 
 <sup>5</sup> Sie stellt für ausländische Zertifikate für erneuerbare Gase, die am 31. Dezember 2024 noch nicht in der Clearingstelle erfasst und deren zugrunde liegenden Stoffe zwischen dem 1. April 2021 und dem 31. Dezember 2024 produziert worden sind, Herkunftsnachweise aus, wenn die Eigentümerinnen und Eigentümer nachweisen, dass die geltenden ökologischen Anforderungen nach den Grundsätzen der Schweizer Gasindustrie für Biogas und andere erneuerbare Gase eingehalten wurden. Die Herkunftsnachweise sind ab dem Import der Zertifikate bis zum 31. Dezember 2026 gültig.
 
-###### Art. 80b[^135] Übergangsbestimmung zur Änderung vom 20. November 2024: Effizienzsteigerung durch Elektrizitätslieferanten
+###### Art. 80b[^143] Übergangsbestimmung zur Änderung vom 20. November 2024: Effizienzsteigerung durch Elektrizitätslieferanten
 
 <sup>1</sup> Elektrizitätslieferanten können beim BFE bis zum 30. April 2025 für Massnahmen, die sie vom 1. Januar 2022 bis zum 31. Dezember 2024 umgesetzt haben und welche die Anforderungen nach Artikel 51*b* erfüllen und keine nicht anrechenbare Massnahmen nach Artikel 51*c* sind, die Anrechenbarkeit beantragen. Früher durchgeführte Massnahmen sind nicht anrechenbar.
 
@@ -1535,7 +1548,7 @@ Anhang 2
 
 ## 1 Mindestanforderungen
 
-- Geothermie-Garantien können nur gewährt werden, wenn die geplante Anlage voraussichtlich die Mindestanforderungen nach Anhang 1.4 Ziffer 3 der Energieförderungsverordnung vom 1. November 2017[^136] einhalten wird.
+- Geothermie-Garantien können nur gewährt werden, wenn die geplante Anlage voraussichtlich die Mindestanforderungen nach Anhang 1.4 Ziffer 3 der Energieförderungsverordnung vom 1. November 2017[^144] einhalten wird.
 
 ## 2 Anrechenbare Investitionskosten
 
@@ -1606,12 +1619,12 @@ Anhang 2
 - 3.4.5 Das BFE stellt auf Gesuch hin fest, ob ein Erfolg, ein Teilerfolg oder ein Misserfolg vorliegt und verfügt gegebenenfalls die Höhe der auszuzahlenden Geothermie-Garantie. Es stützt sich dabei auf die vom Expertengremium empfohlenen Kriterien sowie auf den Ergebnisbericht des Expertengremiums.
 - 3.5 Berechnung des Auszahlungsbetrags
 - 3.5.1 Bei einer anteilsmässigen Auszahlung berechnet das BFE die Höhe des auszuzahlenden Betrags aufgrund einer Nettobarwertbetrachtung aller diskontierten Geldzuflüsse und Geldabflüsse.
-- 3.5.2 Die kalkulatorischen Kapitalzinsen berechnen sich aus der Multiplikation des betriebsnotwendigen Kapitals mit dem kalkulatorischen Zinssatz gemäss Anhang 3 der Energieförderungsverordnung vom 1. November 2017[^137].
+- 3.5.2 Die kalkulatorischen Kapitalzinsen berechnen sich aus der Multiplikation des betriebsnotwendigen Kapitals mit dem kalkulatorischen Zinssatz gemäss Anhang 3 der Energieförderungsverordnung vom 1. November 2017[^145].
 
 ## 4 Geodaten
 
 - 4.1 Die Gesuchstellerin oder der Gesuchsteller stellt dem swisstopo und dem Standortkanton jeweils spätestens sechs Monate nach der Erhebung die jeweiligen Geodaten nach den technischen Vorgaben des swisstopo unentgeltlich zur Verfügung.
-- 4.2 Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 2007[^138] und der Landesgeologieverordnung vom 21. Mai 2008[^139] nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
+- 4.2 Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 2007[^146] und der Landesgeologieverordnung vom 21. Mai 2008[^147] nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
 - 4.3 Wird die Geothermie-Garantie ausbezahlt, so stellt das swisstopo die primären und prozessierten primären Geodaten der Öffentlichkeit zur Verfügung.
 
 Anhang 3
@@ -1642,7 +1655,7 @@ Anhang 3
 
 -
   Die zuständige kantonale Behörde und das BAFU beurteilen das Gesuch hinsichtlich:
-  - a. der Erfüllung der Anforderungen nach den Artikeln 39*a* und 43*a* GSchG[^140] sowie nach Artikel 10 BGF[^141];
+  - a. der Erfüllung der Anforderungen nach den Artikeln 39*a* und 43*a* GSchG[^148] sowie nach Artikel 10 BGF[^149];
   - b. der Wirtschaftlichkeit der Massnahmen.
 
 ## 3 Anrechenbare Kosten
@@ -1685,7 +1698,7 @@ Anhang 5
 
 # Berechnung der Bruttowertschöpfung
 
-Bei Unternehmen, die der ordentlichen Revision nach Artikel 727 Absatz 1 OR[^142] unterliegen (Art. 43 Abs. 1), berechnet sich die Bruttowertschöpfung wie folgt:
+Bei Unternehmen, die der ordentlichen Revision nach Artikel 727 Absatz 1 OR[^150] unterliegen (Art. 43 Abs. 1), berechnet sich die Bruttowertschöpfung wie folgt:
 
 - a. nach der Entstehungsrechnung:
 
@@ -1745,8 +1758,8 @@ Der Ersatz wird gefördert, wenn die folgenden Voraussetzungen erfüllt sind:
   Die fossile Spitzenlastabdeckung der Gesamtanlage übersteigt den folgenden Anteil des jährlichen Gesamtwärmebedarfs für Heizung und Warmwasser nicht:
   - − 0 Prozent bei einer Gesamtanlage mit einer thermischen Nennleistung von höchstens 100 kW
   - − 10 Prozent bei einer Gesamtanlage mit einer thermischen Nennleistung von mehr als 100 kW
-- c. Es liegt der Nachweis vor, dass der Qualitäts-Management-Standard für Holzheizwerke[^143] vollständig und termingerecht angewendet wird.
-- d. Für Holzkessel bis 500 kW Nennwärmeleistung mit einem Wärmeverteilsystem liegt eine Konformitätserklärung nach Artikel 7 der Energieeffizienzverordnung vom 1. November 2017[^144] in Verbindung mit deren Anhang 1.20 vor.
+- c. Es liegt der Nachweis vor, dass der Qualitäts-Management-Standard für Holzheizwerke[^151] vollständig und termingerecht angewendet wird.
+- d. Für Holzkessel bis 500 kW Nennwärmeleistung mit einem Wärmeverteilsystem liegt eine Konformitätserklärung nach Artikel 7 der Energieeffizienzverordnung vom 1. November 2017[^152] in Verbindung mit deren Anhang 1.20 vor.
 - e. Die automatische Holzfeuerung verfügt über eine fachgerechte Strom- und Wärmemessung.
 
 #### 1.1.2 Einschränkungen
@@ -1774,7 +1787,7 @@ Für die Bemessung der Beiträge gilt:
 
 Der Ersatz wird gefördert, wenn die folgenden Voraussetzungen erfüllt sind:
 
-- a. Die thermische Nennleistung der Wärmepumpe ist grösser als 70 kW bei Betriebspunkt A‑7/W34 nach der Norm SN EN 14825, Juli 2022[^145].
+- a. Die thermische Nennleistung der Wärmepumpe ist grösser als 70 kW bei Betriebspunkt A‑7/W34 nach der Norm SN EN 14825, Juli 2022[^153].
 - b. Die Wärmepumpe ist eine Elektromotor-Wärmepumpe.
 - c.
   Die fossile Spitzenlastabdeckung der Gesamtanlage übersteigt den folgenden Anteil des jährlichen Gesamtwärmebedarfs für Heizung und Warmwasser nicht:
@@ -1801,7 +1814,7 @@ Für die Bemessung der Beiträge gilt:
 
 Der Ersatz wird gefördert, wenn die folgenden Voraussetzungen erfüllt sind:
 
-- a. Die thermische Nennleistung der Wärmepumpe ist grösser als 70 kW beim Betriebspunkt Sole/Wasser B0/W34 oder Wasser/Wasser W10/W34 nach der Norm SN EN 14825, Juli 2022[^146].
+- a. Die thermische Nennleistung der Wärmepumpe ist grösser als 70 kW beim Betriebspunkt Sole/Wasser B0/W34 oder Wasser/Wasser W10/W34 nach der Norm SN EN 14825, Juli 2022[^154].
 - b. Die Wärmepumpe ist eine Elektromotor-Wärmepumpe.
 - c.
   Die fossile Spitzenlastabdeckung der Gesamtanlage übersteigt den folgenden Anteil des jährlichen Gesamtwärmebedarfs für Heizung und Warmwasser nicht:
@@ -1862,9 +1875,9 @@ Die Installation neuer Solarkollektoranlagen und die Erweiterung bestehender Anl
   Die fossile Spitzenlastabdeckung der Gesamtanlage übersteigt den folgenden Anteil des jährlichen Gesamtwärmebedarfs für Heizung und Warmwasser nicht:
   - − 0 Prozent bei einer Gesamtanlage mit einer thermischen Nennleistung von höchstens 100 kW
   - − 10 Prozent bei einer Gesamtanlage mit einer thermischen Nennleistung von mehr als 100 kW
-- d. Die Kollektoren entsprechen den Anforderungen gemäss den «Erläuterungen zur kollektorliste.ch», 12/2021[^147].
+- d. Die Kollektoren entsprechen den Anforderungen gemäss den «Erläuterungen zur kollektorliste.ch», 12/2021[^155].
 - e. Es liegt eine validierte Leistungsgarantie (VLG) von Swissolar/Energie Schweiz vor.
-- f. Die Anlage verfügt über eine aktive Anlagenüberwachung gemäss den Vorgaben von Swissolar[^148].
+- f. Die Anlage verfügt über eine aktive Anlagenüberwachung gemäss den Vorgaben von Swissolar[^156].
 
 ### 2.2 Einschränkungen
 
@@ -1891,7 +1904,7 @@ Gefördert wird der Ersatz von dezentralen Heizöl-, Erdgas- und elektrischen Wi
 
 Der Ersatz wird gefördert, wenn die folgenden Voraussetzungen erfüllt sind:
 
-- a. Die zu ersetzende Heizung war für die Bereitstellung der nötigen Heizleistung zum Erreichen der Standard-Raumtemperatur nach Norm SIA 384.201 (2017)[^149] unerlässlich.
+- a. Die zu ersetzende Heizung war für die Bereitstellung der nötigen Heizleistung zum Erreichen der Standard-Raumtemperatur nach Norm SIA 384.201 (2017)[^157] unerlässlich.
 - b. Die zu ersetzende Heizung wurde zur Deckung von über 50 Prozent des jährlichen Heizwärmebedarfs des Gebäudes eingesetzt (Hauptheizung).
 - c. Es werden alle dezentralen Heizungen im Gebäude ersetzt, mit Ausnahme von Handtuchradiatoren.
 - d. Ist der Ausbau einer elektrischen Fussbodenheizung nicht möglich oder unverhältnismässig, so wird diese elektrisch dauerhaft von der Stromversorgung getrennt.
@@ -1917,7 +1930,7 @@ Für die Bemessung der Beiträge gilt:
 
 Gefördert werden:
 
-- a. umfassende Gebäudesanierungen mit Einzelmassnahmen gemäss M-01 «Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich» des Harmonisiertem Fördermodells der Kantone 2015[^150] (HFM 2015);
+- a. umfassende Gebäudesanierungen mit Einzelmassnahmen gemäss M-01 «Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich» des Harmonisiertem Fördermodells der Kantone 2015[^158] (HFM 2015);
 - b. umfassende Gebäudesanierungen in umfangreichen Etappen gemäss M-10 «Verbesserung GEAK‐Klasse Gebäudehülle und Gesamtenergieeffizienz» oder M‑11 «Reduktion Heizwärme‐ und Heizenergiebedarf» des HFM 2015.
 
 ### 4.2 Voraussetzungen
@@ -1926,7 +1939,7 @@ Gefördert werden:
   Gebäudesanierungen werden gefördert, wenn eine oder mehrere der folgenden Voraussetzungen erfüllt sind:
   - a. Mindestens 90 Prozent der Fassade und des Dachs, mit Ausnahme der Wand und des Bodens gegen das Erdreich, sind nach der Sanierung gemäss den Anforderungen nach M‑01 des HFM 2015 wärmegedämmt.
   - b. Das Gebäude weist nach der Sanierung für die Gebäudehülle die GEAK-Effizienzklasse C oder B auf.
-  - c. Der Heizwärmebedarf des Gebäudes liegt nach der Sanierung unter dem Grenzwert von 150 Prozent des Grenzwerts für den Heizwärmebedarf von Neubauten gemäss den Mustervorschriften der Kantone im Energiebereich 2014 (MuKEn 2014)[^151].
+  - c. Der Heizwärmebedarf des Gebäudes liegt nach der Sanierung unter dem Grenzwert von 150 Prozent des Grenzwerts für den Heizwärmebedarf von Neubauten gemäss den Mustervorschriften der Kantone im Energiebereich 2014 (MuKEn 2014)[^159].
 - 4.2.2. Der Kanton bestimmt, welche Gebäudesanierungen nach Ziffer 4.2.1 er fördert.
 
 ### 4.3 Einschränkungen
@@ -1958,13 +1971,13 @@ Anhang 7
 
 I
 
-Die Energieverordnung vom 7. Dezember 1998[^152] wird aufgehoben.
+Die Energieverordnung vom 7. Dezember 1998[^160] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^153]
+…[^161]
 
 [^1]: SR 730.0
 [^2]: SR 734.7
@@ -1992,130 +2005,138 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^24]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 913).
 [^25]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
 [^26]: SR 641.71
-[^27]: SR 641.71
-[^28]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^29]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^30]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^31]: SR 734.71
-[^32]: Fassung gemäss Ziff. I der V vom 15. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 820).
-[^33]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3465).
-[^34]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
-[^35]: SR 700
-[^36]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^37]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
-[^38]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
-[^39]: SR 451
-[^40]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
+[^27]: Fassung gemäss Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 298).
+[^28]: Eingefügt durch Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 298).
+[^29]: Fassung gemäss Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 298).
+[^30]: Eingefügt durch Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 298).
+[^31]: Fassung gemäss Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 298).
+[^32]: SR 641.71
+[^33]: Fassung gemäss Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 298).
+[^34]: Aufgehoben durch Ziff. I der V vom 27. Mai 2026, mit Wirkung seit 1. Juli 2026 (AS 2026 298).
+[^35]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^36]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^37]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^38]: SR 734.71
+[^39]: Fassung gemäss Ziff. I der V vom 15. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 820).
+[^40]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3465).
 [^41]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
-[^42]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^42]: SR 700
 [^43]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^44]: SR 451
-[^45]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6121).
-[^46]: Urspünglich: Art. 9a.
-[^47]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
-[^48]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
-[^49]: Eingefügt durch Ziff. I der V vom 17. März 2023, in Kraft seit 1. April 2023 (AS 2023 143).
-[^50]: SR 700
-[^51]: Eingefügt durch Ziff. I der V vom 15. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 820).
-[^52]: SR 700
-[^53]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^54]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 762).
-[^55]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^56]: SR 730.03
-[^57]: Fassung gemäss Ziff. I der V vom 19. Febr. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 138).
-[^58]: Eingefügt durch Ziff. I der V vom 19. Febr. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 138).
-[^59]: SR 734.27
-[^60]: SR 734.71
+[^44]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
+[^45]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
+[^46]: SR 451
+[^47]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
+[^48]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
+[^49]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^50]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^51]: SR 451
+[^52]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6121).
+[^53]: Urspünglich: Art. 9a.
+[^54]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
+[^55]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
+[^56]: Eingefügt durch Ziff. I der V vom 17. März 2023, in Kraft seit 1. April 2023 (AS 2023 143).
+[^57]: SR 700
+[^58]: Eingefügt durch Ziff. I der V vom 15. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 820).
+[^59]: SR 700
+[^60]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
 [^61]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 762).
-[^62]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
-[^63]: SR 721.80
-[^64]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
-[^65]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^66]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 913).
-[^67]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^68]: SR 734.71
-[^69]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^70]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^71]: SR 734.71
-[^72]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
-[^73]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 913).
+[^62]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^63]: SR 730.03
+[^64]: Fassung gemäss Ziff. I der V vom 19. Febr. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 138).
+[^65]: Eingefügt durch Ziff. I der V vom 19. Febr. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 138).
+[^66]: SR 734.27
+[^67]: SR 734.71
+[^68]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 762).
+[^69]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
+[^70]: SR 721.80
+[^71]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
+[^72]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^73]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 913).
 [^74]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^75]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^75]: SR 734.71
 [^76]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
 [^77]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^78]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
-[^79]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^80]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^81]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
-[^82]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
-[^83]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
-[^84]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
+[^78]: SR 734.71
+[^79]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
+[^80]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 913).
+[^81]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^82]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^83]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^84]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
 [^85]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
-[^86]: SR 616.1
-[^87]: SR 814.20
-[^88]: SR 923.0
-[^89]: SR 616.1
-[^90]: SR 616.1
-[^91]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 913).
-[^92]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^93]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^94]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 829).
-[^95]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
-[^96]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3465).
-[^97]: SR 220
-[^98]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 829).
-[^99]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^100]: www .endk.ch > Dokumentation/Archiv > Gebäude/MuKEn
-[^101]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^102]: Eingefügt durch Anhang 3 der Klimaschutz-Verordnung vom 27. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 772).
-[^103]: SR 641.711
-[^104]: Eingefügt durch Anhang 3 der Klimaschutz-Verordnung vom 27. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 772).
-[^105]: Eingefügt durch Anhang 3 der Klimaschutz-Verordnung vom 27. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 772).
-[^106]: Eingefügt durch Anhang 3 der Klimaschutz-Verordnung vom 27. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 772).
-[^107]: SR 641.71
-[^108]: SR 641.711
-[^109]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
-[^110]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^111]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
-[^112]: SR 172.010
-[^113]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6121).
-[^114]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6121).
-[^115]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^116]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^117]: Fassung gemäss Anhang 2 Ziff. II 74 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^86]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^87]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^88]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
+[^89]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
+[^90]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
+[^91]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
+[^92]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 783).
+[^93]: SR 616.1
+[^94]: SR 814.20
+[^95]: SR 923.0
+[^96]: SR 616.1
+[^97]: Fassung gemäss Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 298).
+[^98]: SR 616.1
+[^99]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 913).
+[^100]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^101]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^102]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 829).
+[^103]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
+[^104]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3465).
+[^105]: SR 220
+[^106]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 829).
+[^107]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^108]: www .endk.ch > Dokumentation/Archiv > Gebäude/MuKEn
+[^109]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^110]: Eingefügt durch Anhang 3 der Klimaschutz-Verordnung vom 27. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 772).
+[^111]: SR 641.711
+[^112]: Eingefügt durch Anhang 3 der Klimaschutz-Verordnung vom 27. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 772).
+[^113]: Eingefügt durch Anhang 3 der Klimaschutz-Verordnung vom 27. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 772).
+[^114]: Eingefügt durch Anhang 3 der Klimaschutz-Verordnung vom 27. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 772).
+[^115]: SR 641.71
+[^116]: SR 641.711
+[^117]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
 [^118]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^119]: SR 641.71
-[^120]: SR 730.02
-[^121]: Eingefügt durch Art. 10 Ziff. 1 der V vom 2. April 2025 über das Inverkehrbringen von erneuerbaren oder emissionsarmen Brenn- und Treibstoffen, in Kraft seit 1. Mai 2025 (AS 2025 250).
-[^122]: SR 814.01
-[^123]: SR 0.748.0
+[^119]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
+[^120]: SR 172.010
+[^121]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6121).
+[^122]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6121).
+[^123]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
 [^124]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^125]: Die Berichtigung vom 25. Juli 2024 betrifft nur den französischen Text (AS 2024 386).
-[^126]: SR 220
-[^127]: www.fer.ch
-[^128]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6121).
-[^129]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^130]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 913).
-[^131]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^132]: SR 641.611
-[^133]: AS 2021 589
-[^134]: www.gazenergie.ch > Wissen > Biogas / Erneuerbare Gase > 3. Biogas-Grundsätze > Biogas-Grundsätze – Basis für den Entwurf der Energieverordnung
-[^135]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
-[^136]: SR 730.03
-[^137]: SR 730.03
-[^138]: SR 510.62
-[^139]: SR 510.624
-[^140]: SR 814.20
-[^141]: SR 923.0
-[^142]: SR 220
-[^143]: Der Standard kann kostenlos bezogen werden unter: www.qmholzheizwerke.ch > Publikationen > Band 1: Q‑Leitfaden, Version 2011.
-[^144]: SR 730.02
-[^145]: Die Norm SN EN 14825 vom Juli 2022 über Luftkonditionierer, Wärmepumpen und Flüssigkeitskühlsätze kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
-[^146]: Die Norm SN EN 14825 vom Juli 2022 über Luftkonditionierer, Wärmepumpen und Flüssigkeitskühlsätze kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
-[^147]: Die Erläuterungen zur kollektorliste.ch, 12/2021, können kostenlos bezogen werden unter: www.ost.ch > Forschung und Dienstleistungen > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch.
-[^148]: Die Vorgaben können kostenlos bezogen werden unter: www.swissolar.ch > Wissen > Planung & Umsetzung > Qualitätsmanagement Solarwärme.
-[^149]: Die Norm SIA 384.201 (2017) kann beim BFE kostenlos eingesehen oder gegen Bezahlung abgerufen werden unter: www.shop.sia.ch > Europäische Normen > Architekt.
-[^150]: Das HFM 2015 kann abgerufen werden unter: www.endk.ch > Dokumentation / Archiv > Harmonisiertes Fördermodell der Kantone (HFM) > Harmonisiertes Fördermodell der Kantone 2015.
-[^151]: Die MuKEn 2014 können abgerufen werden unter: www.endk.ch > Dokumentation / Archiv > Gebäude / MuKEn > MuKEn 2014.
-[^152]: [AS 1999 207; 2002 181, 3005 Ziff. II, 4747; 2004 3011, 4709; 2005 4421; 2006 2411 Ziff. II, 4889 Anhang 2 Ziff. 2; 2007 4477 Ziff. IV 19, 4525 Ziff. II 4; 2008 1223 Anhang Ziff. 2; 2009 3473, 6837; 2010 809, 2941, 6125 Ziff. II; 2011 1955 Anhang Ziff. 2, 3477, 4067, 4799; 2012 607, 4555; 2013 2319, 3631, 4479 Anhang Ziff. 2, 4593 Art. 62 Abs. 2 Ziff. 2; 2014 611, 2193 Ziff. II, 2229, 3683; 2015 1415 Ziff. II, 2279, 4781; 2016 2479 Ziff. II, 2729, 2871, 4617]
-[^153]: Die Änderungen können unter AS 2017 6889 konsultiert werden.
+[^125]: Fassung gemäss Anhang 2 Ziff. II 74 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^126]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^127]: SR 641.71
+[^128]: SR 730.02
+[^129]: Eingefügt durch Art. 10 Ziff. 1 der V vom 2. April 2025 über das Inverkehrbringen von erneuerbaren oder emissionsarmen Brenn- und Treibstoffen, in Kraft seit 1. Mai 2025 (AS 2025 250).
+[^130]: SR 814.01
+[^131]: SR 0.748.0
+[^132]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^133]: Die Berichtigung vom 25. Juli 2024 betrifft nur den französischen Text (AS 2024 386).
+[^134]: SR 220
+[^135]: www.fer.ch
+[^136]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6121).
+[^137]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^138]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 913).
+[^139]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^140]: SR 641.611
+[^141]: AS 2021 589
+[^142]: www.gazenergie.ch > Wissen > Biogas / Erneuerbare Gase > 3. Biogas-Grundsätze > Biogas-Grundsätze – Basis für den Entwurf der Energieverordnung
+[^143]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^144]: SR 730.03
+[^145]: SR 730.03
+[^146]: SR 510.62
+[^147]: SR 510.624
+[^148]: SR 814.20
+[^149]: SR 923.0
+[^150]: SR 220
+[^151]: Der Standard kann kostenlos bezogen werden unter: www.qmholzheizwerke.ch > Publikationen > Band 1: Q‑Leitfaden, Version 2011.
+[^152]: SR 730.02
+[^153]: Die Norm SN EN 14825 vom Juli 2022 über Luftkonditionierer, Wärmepumpen und Flüssigkeitskühlsätze kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^154]: Die Norm SN EN 14825 vom Juli 2022 über Luftkonditionierer, Wärmepumpen und Flüssigkeitskühlsätze kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^155]: Die Erläuterungen zur kollektorliste.ch, 12/2021, können kostenlos bezogen werden unter: www.ost.ch > Forschung und Dienstleistungen > Technik > Erneuerbare Energien und Umwelttechnik > SPF Institut für Solartechnik > Testing > Kollektorliste.ch.
+[^156]: Die Vorgaben können kostenlos bezogen werden unter: www.swissolar.ch > Wissen > Planung & Umsetzung > Qualitätsmanagement Solarwärme.
+[^157]: Die Norm SIA 384.201 (2017) kann beim BFE kostenlos eingesehen oder gegen Bezahlung abgerufen werden unter: www.shop.sia.ch > Europäische Normen > Architekt.
+[^158]: Das HFM 2015 kann abgerufen werden unter: www.endk.ch > Dokumentation / Archiv > Harmonisiertes Fördermodell der Kantone (HFM) > Harmonisiertes Fördermodell der Kantone 2015.
+[^159]: Die MuKEn 2014 können abgerufen werden unter: www.endk.ch > Dokumentation / Archiv > Gebäude / MuKEn > MuKEn 2014.
+[^160]: [AS 1999 207; 2002 181, 3005 Ziff. II, 4747; 2004 3011, 4709; 2005 4421; 2006 2411 Ziff. II, 4889 Anhang 2 Ziff. 2; 2007 4477 Ziff. IV 19, 4525 Ziff. II 4; 2008 1223 Anhang Ziff. 2; 2009 3473, 6837; 2010 809, 2941, 6125 Ziff. II; 2011 1955 Anhang Ziff. 2, 3477, 4067, 4799; 2012 607, 4555; 2013 2319, 3631, 4479 Anhang Ziff. 2, 4593 Art. 62 Abs. 2 Ziff. 2; 2014 611, 2193 Ziff. II, 2229, 3683; 2015 1415 Ziff. II, 2279, 4781; 2016 2479 Ziff. II, 2729, 2871, 4617]
+[^161]: Die Änderungen können unter AS 2017 6889 konsultiert werden.
