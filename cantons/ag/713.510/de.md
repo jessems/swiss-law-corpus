@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.510"
 title: "Dekret über die Beiträge an die Raumplanung"
 lang: "de"
-version: "2017-12-31"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.510/versions/3794/show_as_json"
+version: "2026-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.510/versions/3975/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1018"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Dekret<br>über die Beiträge an die Raumplanung
 
-Vom 15.11.1994 (Stand 31.12.2017)
+Vom 15.11.1994 (Stand 01.07.2026)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf die §§ 12, 13 Abs. 3, 40 Abs. 6 und 54a Abs. 4 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1], \*
+gestützt auf die §§ 12, 40 Abs. 6 und 54a Abs. 4 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1], \*
 
 beschliesst:
 
@@ -33,12 +33,12 @@ beschliesst:
 
 <sup>2</sup> Arbeiten im Interesse des Kantons, namentlich die Erarbeitung regionaler Grundlagen und Konzepte für kantonale Richt- und Nutzungsplanungen oder die Mitwirkung bei der Umsetzung von kantonalen Interessen, werden vom Kanton im Auftragsverhältnis (Leistungsaufträge) direkt finanziert.
 
-<sup>3</sup> Zur Deckung der Kosten stehen jährlich als Grundkostenbeitrag Fr. 300'000.– und für direkte Leistungsaufträge mindestens Fr. 100'000.– zur Verfügung.
+<sup>3</sup> Zur Deckung der Kosten stehen jährlich als Grundkostenbeitrag Fr. 600'000.– und für direkte Leistungsaufträge mindestens Fr. 100'000.– zur Verfügung. \*
 
-<sup>4</sup> Der Grundkostenbeitrag je Verband errechnet sich nach der Zahl seiner Mitgliedsgemeinden und seiner aargauischen Wohnbevölkerung wie folgt:
+<sup>4</sup> Der Grundkostenbeitrag je Verband errechnet sich nach der Anzahl regionaler Planungsverbände und nach der aargauischen Wohnbevölkerung wie folgt: \*
 
-- a) Fr. 150'000.– verhältnismässig aufgeteilt nach der Anzahl Mitgliedsgemeinden aller Verbände;
-- b) Fr. 150'000.– verhältnismässig aufgeteilt nach der aargauischen Wohnbevölkerung aller Verbände (Stand 31. Dezember des Vorjahres).
+- a) \* Fr. 200'000.– zu gleichen Teilen als pauschaler Sockelbeitrag, aufgeteilt nach der Anzahl der regionalen Planungsverbände,
+- b) \* Fr. 400'000.–, verhältnismässig aufgeteilt nach der aargauischen Wohnbevölkerung, zuzüglich der von Doppelmitgliedsgemeinden (Stand 31. Dezember des Vorjahres).
 
 <sup>5</sup> Der kantonale Grundkostenbeitrag je regionalem Planungsverband darf nicht höher sein als die durch den Verband selbst aufgebrachten Mittel. Andernfalls wird der kantonale Beitrag zu Gunsten der übrigen Verbände entsprechend reduziert.
 
@@ -73,6 +73,10 @@ beschliesst:
 - a) Die Verordnung zu § 16 Abs. 2 des Gesetzes über die Grundstückgewinnsteuer vom 25. Februar 1964[^2];
 - b) §§ 9–12 der Vollziehungsverordnung zum Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 21. August 1969[^3]).
 
+###### § 5 \* Übergangsrecht zur Änderung vom 24. März 2026
+
+<sup>1</sup> Die Berechnung der Beiträge an die regionalen Planungsverbände für das Jahr 2026 erfolgt nach neuem Recht.
+
 Aarau, den 15. November 1994
 
 Präsident des Grossen Rates
@@ -102,6 +106,12 @@ Bd. 14 S. 701
 | 08.12.2015 | 01.01.2016 | § 2 Abs. 1 | geändert | 2015/6-34 |
 | 08.12.2015 | 01.01.2016 | § 4 Abs. 2<sup>bis</sup> | eingefügt | 2015/6-34 |
 | 01.03.2016 | 31.12.2017 | § 2 Abs. 2 | aufgehoben | 2017/9-04 |
+| 24.03.2026 | 01.07.2026 | Ingress | geändert | 2026/05-08 |
+| 24.03.2026 | 01.07.2026 | § 1 Abs. 3 | geändert | 2026/05-08 |
+| 24.03.2026 | 01.07.2026 | § 1 Abs. 4 | geändert | 2026/05-08 |
+| 24.03.2026 | 01.07.2026 | § 1 Abs. 4, lit. a) | geändert | 2026/05-08 |
+| 24.03.2026 | 01.07.2026 | § 1 Abs. 4, lit. b) | geändert | 2026/05-08 |
+| 24.03.2026 | 01.07.2026 | § 5 | eingefügt | 2026/05-08 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -110,7 +120,12 @@ Bd. 14 S. 701
 | Erlass | 15.11.1994 | 27.12.1994 | Erstfassung | Bd. 14 S. 701 |
 | Ingress | 08.11.2011 | 26.12.2011 | geändert | 2011/6-20 |
 | Ingress | 08.12.2015 | 01.01.2016 | geändert | 2015/6-34 |
+| Ingress | 24.03.2026 | 01.07.2026 | geändert | 2026/05-08 |
 | § 1 | 24.11.1998 | 01.01.2000 | totalrevidiert | 1998 S. 269 |
+| § 1 Abs. 3 | 24.03.2026 | 01.07.2026 | geändert | 2026/05-08 |
+| § 1 Abs. 4 | 24.03.2026 | 01.07.2026 | geändert | 2026/05-08 |
+| § 1 Abs. 4, lit. a) | 24.03.2026 | 01.07.2026 | geändert | 2026/05-08 |
+| § 1 Abs. 4, lit. b) | 24.03.2026 | 01.07.2026 | geändert | 2026/05-08 |
 | § 2 | 08.12.2015 | 01.01.2016 | Titel geändert | 2015/6-34 |
 | § 2 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | 2015/6-34 |
 | § 2 Abs. 2 | 17.03.2009 | 01.01.2010 | geändert | 2009 S. 276 |
@@ -118,6 +133,7 @@ Bd. 14 S. 701
 | § 2a | 08.11.2011 | 26.12.2011 | eingefügt | 2011/6-20 |
 | § 3 Abs. 1 | 08.11.2011 | 26.12.2011 | geändert | 2011/6-20 |
 | § 4 Abs. 2<sup>bis</sup> | 08.12.2015 | 01.01.2016 | eingefügt | 2015/6-34 |
+| § 5 | 24.03.2026 | 01.07.2026 | eingefügt | 2026/05-08 |
 
 [^1]: SAR 713.100
 [^2]: AGS Bd. 6 S. 69
