@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "222.55.1"
 title: "ARRÊTÉ établissant un contrat-type de travail pour l'agriculture"
 lang: "fr"
-version: "2026-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d9ee7bfb-6e86-49a6-a152-7bed0a816802/html"
+version: "2026-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/222.55.1?id=884bff88-a76d-4888-85fe-a3200e84ad8b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19106"
 format: "portal-html"
 ---
@@ -176,8 +176,8 @@ arrête
 
 - a. Travailleur non qualifié, exécutant des travaux liés au soin des cultures et aux récoltes, jusqu'à trois mois d'activité par année civile en Suisse: salaire minimum mentionné à l'article 18 alinéa 1. Ce montant est indexé selon les principes définis à l'article 18 alinéa 2bis. En cas de prolongation de l'activité au-delà de trois mois, le salaire est réévalué avec effet rétroactif conformément à la let. b du présent alinéa.
 - b. Travailleur non qualifié avec plus de trois mois d'activité par année civile en Suisse: salaire minimum mentionné à l'article 18 alinéa 1. Ce montant est indexé selon les principes définis à l'article 18 alinéa 2.
-- c. Travailleur qualifié avec AFP: salaire minimum mentionné à l'article 18 alinéa 1, augmenté de CHF 122.-. Ce montant est indexé selon les principes définis à l'article 18 alinéa 2.
-- d. Travailleur qualifié avec CFC: salaire minimum mentionné à l'article 18 alinéa 1, augmenté de CHF 532.-. Ce montant est indexé selon les principes définis à l'article 18 alinéa 2.
+- c. Travailleur qualifié avec AFP: salaire minimum mentionné à l'article 18 alinéa 1, augmenté de CHF 125.-. Ce montant est indexé selon les principes définis à l'article 18 alinéa 2.
+- d. Travailleur qualifié avec CFC: salaire minimum mentionné à l'article 18 alinéa 1, augmenté de CHF 545.-. Ce montant est indexé selon les principes définis à l'article 18 alinéa 2.
 - e. Professionnel expérimenté, chef apte à diriger une équipe: salaire minimum mentionné à l'article 18 alinéa 1, augmenté de CHF 996.-. Ce montant est indexé selon les principes définis à l'article 18 alinéa 2.
 
 <sup>2</sup> Dès 24 mois d'expérience professionnelle dans l'entreprise, le salaire augmente de la manière suivante :
