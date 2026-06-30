@@ -3,294 +3,231 @@ jurisdiction: "GR"
 number: "430.400"
 title: "Kantonale Berufsmaturitätsverordnung"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/241927/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/263290/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8753"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-430.400
+Kantonale Berufsmaturitätsverordnung (KBMV)
 
-Kantonale Berufsmaturitätsverordnung (kBMV)
-Vom 17. Februar 2015 (Stand 1. August 2024)
+Vom 23. Juni 2026 (Stand 1. Juli 2026)
 
-Gestützt auf Art. 45 der Kantonsverfassung1)
-von der Regierung erlassen am 17. Februar 2015
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung
 
-1. Allgemeine Bestimmungen
-Art. 1
-Geltungsbereich
-1
-Diese Verordnung regelt den Vollzug der Verordnung über die eidgenössische
-Berufsmaturität an den Berufsfachschulen im Kanton Graubünden.
-Art. 2
-Zuständigkeiten
-1
-Die Regierung legt in den Rahmenkontrakten fest, welche Berufsfachschulen
-Berufsmaturitätslehrgänge führen können.
-2
-Das Departement legt die Ausrichtungen der Berufsmaturitätslehrgänge an den einzelnen Schulen fest. Es bestimmt, ob Lehrgänge lehrbegleitend sind und ob sie, nach
-der beruflichen Grundbildung, in Teilzeit oder Vollzeit angeboten werden können.
-3
-Das Amt übt die Aufsicht aus.
+von der Regierung erlassen am 23. Juni 2026
 
-2. Zulassungsvoraussetzung und Aufnahmeverfahren in einen
-lehrbegleitenden Berufsmaturitätslehrgang
-Art. 3
-Zulassungsvoraussetzung
-1
-Voraussetzung für die Zulassung zum Aufnahmeverfahren in lehrbegleitende
-Berufsmaturitätslehrgänge ist ein gültiger Lehrvertrag für eine berufliche Grundbildung mit eidgenössischem Fähigkeitszeugnis.
+# 1. Allgemeine Bestimmungen
 
-1)
+###### Art. 1 Gegenstand
 
-BR 110.100
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Verordnung über die eidgenössische Berufsmaturität an den Berufsmaturitätsschulen im Kanton Graubünden.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 2 Zuständigkeiten
 
-1
+<sup>1</sup> Die Regierung legt in den Rahmenkontrakten fest, welche Berufsmaturitätsschulen Bildungsgänge der Berufsmaturität führen können.
 
-430.400
-Art. 4
-Aufnahmeprüfung
-1
-Grundsätzlich ist für die Aufnahme in einen lehrbegleitenden Berufsmaturitätslehrgang das Bestehen einer schriftlichen Aufnahmeprüfung erforderlich. Zur Aufnahmeprüfung antreten können Schülerinnen und Schüler der dritten Klasse der Oberstufe sowie Kandidatinnen und Kandidaten, welche die Schulpflicht erfüllt haben.
-2
-Keine Aufnahmeprüfung abzulegen hat, wer:
-a)
-für die vierte Gymnasialklasse promoviert ist;
-b) * im Jahr des Eintritts oder im vorangehenden Kalenderjahr die Aufnahmeprüfung in eine Fach-, Informatik-, Handels- oder Wirtschaftsmittelschule bestanden und die dritte Klasse der Sekundarstufe I absolviert hat;
-c)
-von der Berufsmaturitätsschule aufgrund gleichwertiger Voraussetzungen aufgenommen wird.
-3
-Die prüfungsfreie Aufnahme erfolgt provisorisch für ein Semester.
-Art. 5
-Aufnahme in einen laufenden Lehrgang
-1
-Für die Aufnahme in einen laufenden Berufsmaturitätslehrgang ist eine dem Ausbildungsstand im entsprechenden Semester gleichwertige Vorbildung erforderlich.
-2
-Sofern der Nachweis nicht mit Lernleistungen in einem Berufsmaturitätslehrgang
-gleicher Ausrichtung erbracht wird, kann die Berufsmaturitätsschule eine Eignungsprüfung durchführen, deren Form und Inhalt sich nach den Besonderheiten des Einzelfalles richten.
-Art. 6
-Termine
-1
-Die Berufsmaturitätsschulen koordinieren die Anmelde- und Aufnahmeprüfungstermine.
-2
-Die Termine der Aufnahmeprüfungen sind mindestens sechs Monate vor deren
-Durchführung zu publizieren. Sie finden vor Mitte April statt.
-Art. 7
-Anmeldung
-1
-Kandidatinnen und Kandidaten bezeichnen bei der Prüfungsanmeldung eine der
-Kantonssprachen als ihre Erstsprache.
-2
-Die Berufsmaturitätsschulen können eine Prüfungsgebühr erheben.
-Art. 8
-Erstellung, Form und Inhalte
-1
-Die Berufsmaturitätsschulen legen pro Ausrichtung ein einheitliches Aufnahmeverfahren fest und koordinieren die Erstellung der entsprechenden Aufnahmeprüfung.
-2
-Die Aufnahmeprüfung wird schriftlich durchgeführt und umfasst, basierend auf
-dem Lehrplan der dritten Klasse der Sekundarschule am Ende des fünften Semesters, die Fächer Erstsprache, Englisch und Mathematik.
-3
-Je nach Voraussetzung kann pro Ausrichtung zusätzlich ein spezifisches Fach geprüft werden.
-2
+<sup>2</sup> Das Departement legt die Ausrichtungen und die Form der Bildungsgänge an den einzelnen Schulen fest.
 
-430.400
-Art. 9
-Prüfungsleistungen und Gewichtung der Fächer
-1
-Die Prüfungsleistungen an den Aufnahmeprüfungen werden mit ganzen oder halben Noten bewertet.
-2
-Die Noten aus den Prüfungsleistungen werden wie folgt gewichtet: Erstsprache
-(einfach), Englisch (einfach), Mathematik (doppelt), spezifisches Prüfungsfach (einfach).
-3
-Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller Noten aus den
-Prüfungsfächern mindestens 4,0 beträgt und nicht mehr als eine Note ungenügend
-ist.
-4
-Bleibt jemand unentschuldigt der Prüfung fern, gilt diese als nicht bestanden.
-Art. 10
-Zusätzlicher Prüfungstermin
-1
-In begründeten Fällen führt die Berufsmaturitätsschule eine zusätzliche Prüfung
-durch.
-Art. 11
-Unredlichkeit an der Prüfung
-1
-Wer unerlaubte Hilfsmittel in Anspruch nimmt oder sich einer anderen Unredlichkeit schuldig macht, hat die Aufnahmeprüfung nicht bestanden.
-Art. 12
-Eröffnung des Prüfungsresultats
-1
-Die Berufsmaturitätsschule informiert die Kandidatinnen und Kandidaten spätestens drei Wochen nach der Prüfung schriftlich und im Falle der nicht bestandenen
-Prüfung mit einer Rechtsmittelbelehrung über das Ergebnis.
-2
-Eine bestandene Aufnahmeprüfung berechtigt während des laufenden sowie während der zwei folgenden Kalenderjahre zur Aufnahme der Berufsmaturitätsausbildung.
+<sup>3</sup> Das zuständige Amt übt die Aufsicht aus.
 
-3. Zulassungsvoraussetzung und Aufnahmeverfahren in einen
-Berufsmaturitätslehrgang nach der beruflichen Grundbildung
-Art. 13
-Zulassungsvoraussetzung
-1
-Zum Aufnahmeverfahren für Berufsmaturitätslehrgänge nach beruflicher Grundbildung zugelassen werden Inhaberinnen und Inhaber eines eidgenössischen Fähigkeitszeugnisses oder eines vom Bund als gleichwertig anerkannten Berufsabschlusses.
+# 2. Bildungsgang der Berufsmaturität während der beruflichen Grundbildung
 
-3
+###### Art. 3 Zulassungsvoraussetzungen
 
-430.400
-Art. 14
-Eignungsprüfung
-1
-Personen mit einem eidgenössischen Fähigkeitszeugnis sind vor der Aufnahme
-hinsichtlich ihrer Eignung zu prüfen. Abhängig von den Anforderungen des Lehrgangs können neben der Abschlussnote hierfür weitere Elemente wie Aufnahmegespräch, Eignungstest oder die Prüfung eines spezifischen Faches beigezogen werden.
-2
-Die Berufsmaturitätsschulen legen pro Ausrichtung einheitliche Anforderungen für
-die Eignungsprüfung fest.
-3
-Die Eignungsprüfungen finden in der Regel bis spätestens drei Monate vor dem
-Beginn der Lehrgänge statt.
-Art. 15
-Aufnahmeentscheid
-1
-Die Berufsmaturitätsschule informiert die Kandidatinnen und Kandidaten spätestens drei Wochen nach der Eignungsprüfung schriftlich und im Falle eines abschlägigen Bescheids mit einer Rechtsmittelbelehrung über das Ergebnis.
-2
-Ein positiver Aufnahmeentscheid berechtigt während des laufenden sowie während
-der zwei folgenden Kalenderjahre zur Aufnahme der Berufsmaturitätsausbildung.
-3
-Die Aufnahme erfolgt provisorisch. Werden die schulinternen Promotionsbedingungen am Ende des ersten Semesters nicht erfüllt, hat dies den Austritt zur Folge.
+<sup>1</sup> Für die Zulassung zu einem Bildungsgang während der beruflichen Grundbildung sind die folgenden Voraussetzungen zu erfüllen:
 
-4. Berufsmaturitätsunterricht
-Art. 16
-Schulsprache
-1
-Die Schulsprache ist eine der Kantonssprachen, in der Regel Deutsch.
+- a) der Besitz eines gültigen Lehr- oder Ausbildungsvertrages für eine berufliche Grundbildung mit eidgenössischem Fähigkeitszeugnis; und
+- b) das Bestehen einer schriftlichen Aufnahmeprüfung.
 
-5. Berufsmaturitätsprüfung
-Art. 17
-Organisation, Durchführung, Administration
-1
-Die Organisation, Durchführung und Administration der Berufsmaturitätsprüfung
-obliegen der prüfenden Berufsmaturitätsschule.
-Art. 18
-Erstellung und Inhalte
-1
-Die Berufsmaturitätsschulen:
-a)
-legen pro Ausrichtung und Lehrgang einheitliche Prüfungsfächer und ein einheitliches Prüfungsverfahren fest und erlassen dazu Wegleitungen;
-b)
-setzen zur Erstellung und Validierung der Prüfungen Fachgruppen ein;
-c)
-legen unter Berücksichtigung des Rahmenlehrplans die Hilfsmittel fest und
-orientieren die Kandidatinnen und Kanditaten darüber im Voraus.
+<sup>2</sup> Keine Aufnahmeprüfung abzulegen hat, wer:
 
-4
+- a) für die vierte Gymnasialklasse promoviert ist;
+- b) im Jahr des Eintritts oder in den zwei vorangehenden Kalenderjahren die Aufnahmeprüfung in eine Fach-, Informatik-, Handels- oder Wirtschaftsmittelschule bestanden und die Schulpflicht erfüllt hat;
+- c) von der Berufsmaturitätsschule aufgrund gleichwertiger Voraussetzungen aufgenommen wird.
 
-430.400
-Art. 19
-Zutritt zu den Prüfungen
-1
-Die Berufsmaturitätsprüfungen sind nicht öffentlich. Zutritt haben nur die zuständigen Aufsichts- und Prüfungsbehörden.
-Art. 20
-Teilprüfungen
-1
-Die Berufsmaturitätsschule legt die Prüfungsfächer und den Zeitpunkt von Teilprüfungen im Sinne der Verordnung über die eidgenössische Berufsmaturität fest.
-Art. 21
-Einsatz von Fachpersonen
-1
-Die Prüfungen erfolgen gemeinsam durch Lehrpersonen der Berufsmaturitätsschule (Examinatorinnen und Examinatoren) und externe Fachpersonen (Expertinnen
-und Experten).
-2
-Die Wahl der Fachpersonen erfolgt auf Antrag der prüfenden Berufsmaturitätsschule durch das Amt.
-Art. 22
-Unredlichkeit an der Prüfung
-1
-Die Benützung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit haben das
-Nichtbestehen der Berufsmaturitätsprüfung zur Folge.
-Art. 23
-Eröffnung des Prüfungsresultats
-1
-Die Ergebnisse der Berufsmaturitätsprüfungen werden den Kandidatinnen und
-Kandidaten innert drei Tagen nach dem Entscheid der prüfenden Berufsmaturitätsschule mitgeteilt. Die Mitteilung erfolgt schriftlich und bei nicht bestandener Prüfung mit einer Rechtsmittelbelehrung.
-Art. 24
-Ersatzprüfung
-1
-Bei Nichtbestehen der erweiterten Allgemeinbildung in einem lehrbegleitenden
-Lehrgang, in dem diese mit Berufskunde integrativ vermittelt wird, nimmt die
-Berufsmaturitätsschule eine Ersatzprüfung vor. Damit wird festgestellt, ob die Ergebnisse der Berufsmaturitätsprüfung den Anforderungen für den Erwerb des eidgenössischen Fähigkeitszeugnisses genügen.
-Art. 25
-Wiederholungsprüfung
-1
-Wer weder die Bedingungen für den Erwerb des eidgenössischen Fähigkeitszeugnisses noch die Bedingungen für den Berufsmaturitätsabschluss erfüllt, kann das
-Qualifikationsverfahren und den Berufsmaturitätsabschluss oder nur das Qualifikationsverfahren wiederholen.
-2
-Eine Prüfungswiederholung findet frühestens am nächsten ordentlichen Prüfungstermin statt.
+###### Art. 4 Zulassung zur Aufnahmeprüfung
 
-5
+<sup>1</sup> Zur Aufnahmeprüfung zugelassen sind Schülerinnen und Schüler der dritten Klasse der Sekundarstufe I sowie Personen, welche die Schulpflicht erfüllt haben oder bis zum Ende des laufenden Schuljahrs erfüllen werden.
 
-430.400
-6. Rechtsweg
-Art. 26
-Rechtsweg
-1
-Entscheide betreffend Nichtbestehen der Aufnahme- beziehungsweise Eignungsprüfung können innert zehn Tagen mit Verwaltungsbeschwerde beim Departement
-angefochten werden.
+###### Art. 5 Organisation und Koordination
 
-7. Schlussbestimmungen
-Art. 27
-Übergangsbestimmung
-1
-Kandidatinnen und Kandidaten, welche die Aufnahmeprüfung 2014 bestanden haben, werden zum Berufsmaturitätslehrgang des Kalenderjahrs 2015 zugelassen.
-2
-Für Kandidatinnen und Kandidaten, die ihre Berufsmaturitätsausbildung vor dem
-1. Januar 2015 begonnen haben, gilt das bisherige Recht.
+<sup>1</sup> Die Berufsmaturitätsschulen organisieren das Aufnahmeverfahren.
 
-6
+<sup>2</sup> Sie legen pro Ausrichtung ein einheitliches Aufnahmeverfahren fest und koordinieren die Anmelde- und Prüfungstermine.
 
-430.400
+###### Art. 6 Prüfungstermine
+
+<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden vor Mitte April statt.
+
+<sup>2</sup> Die Prüfungstermine sind mindestens sechs Monate vor deren Durchführung in geeigneter Form zu veröffentlichen.
+
+<sup>3</sup> In begründeten Fällen findet eine Nachprüfung statt.
+
+###### Art. 7 Anmeldung
+
+<sup>1</sup> Mit der Anmeldung zur Aufnahmeprüfung bezeichnen die Kandidatinnen und Kandidaten eine der kantonalen Amtssprachen als ihre Erstsprache.
+
+<sup>2</sup> Bei nicht fristgerechter Anmeldung ist eine Teilnahme an der Aufnahmeprüfung ausgeschlossen.
+
+###### Art. 8 Prüfungsgebühr
+
+<sup>1</sup> Die Berufsmaturitätsschulen können mit der Anmeldung eine Prüfungsgebühr erheben.
+
+###### Art. 9 Erstellung der Aufnahmeprüfung
+
+<sup>1</sup> Die Berufsmaturitätsschulen erstellen die Aufnahmeprüfung.
+
+<sup>2</sup> Sie legen pro Ausrichtung einheitliche Prüfungsanforderungen fest.
+
+###### Art. 10 Form und Inhalt der Aufnahmeprüfung
+
+<sup>1</sup> Die Aufnahmeprüfung wird schriftlich durchgeführt.
+
+<sup>2</sup> Sie basiert auf dem Lehrplan der dritten Klasse der Sekundarstufe I am Ende des ersten Semesters und umfasst die Fächer Erstsprache, Englisch und Mathematik.
+
+<sup>3</sup> Je nach Ausrichtung kann zusätzlich ein spezifisches Fach geprüft werden.
+
+###### Art. 11 Bewertung und Gewichtung der Leistungen
+
+<sup>1</sup> Die Leistungen in den Prüfungsfächern werden mit ganzen oder halben Noten bewertet.
+
+<sup>2</sup> Die Prüfungsfächer werden wie folgt gewichtet:
+
+- a) Erstsprache: einfach;
+- b) Englisch: einfach;
+- c) Mathematik: doppelt;
+- d) spezifisches Prüfungsfach: einfach.
+
+###### Art. 12 Bestehensvoraussetzung
+
+<sup>1</sup> Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt der gewichteten Noten in den Prüfungsfächern mindestens 4,0 beträgt und höchstens eine Note unter 4,0 liegt.
+
+###### Art. 13 Unentschuldigtes Fernbleiben
+
+<sup>1</sup> Bleibt jemand unentschuldigt der Aufnahmeprüfung fern, gilt diese als nicht bestanden.
+
+###### Art. 14 Unredlichkeit an der Aufnahmeprüfung
+
+<sup>1</sup> Wer unerlaubte Hilfsmittel verwendet oder sich einer anderen Unredlichkeit schuldig macht, hat die Aufnahmeprüfung nicht bestanden.
+
+###### Art. 15 Prüfungsentscheid
+
+<sup>1</sup> Die Berufsmaturitätsschule teilt den Kandidatinnen und Kandidaten spätestens drei Wochen nach der Aufnahmeprüfung den Prüfungsentscheid mit.
+
+<sup>2</sup> Ein positiver Prüfungsentscheid berechtigt während des laufenden sowie während der zwei folgenden Kalenderjahre zur Aufnahme der Berufsmaturitätsausbildung.
+
+###### Art. 16 Aufnahme in einen laufenden Bildungsgang
+
+<sup>1</sup> Für die Aufnahme in einen laufenden Bildungsgang ist eine Vorbildung erforderlich, die dem Ausbildungsstand im entsprechenden Semester gleichwertig ist.
+
+<sup>2</sup> Sofern der Nachweis nicht mit Lernleistungen in einem Bildungsgang gleicher Ausrichtung erbracht wird, kann die Berufsmaturitätsschule eine Eignungsprüfung durchführen.
+
+<sup>3</sup> Die Form und der Inhalt einer Eignungsprüfung richten sich nach den Besonderheiten des Einzelfalles.
+
+# 3. Bildungsgang der Berufsmaturität nach Abschluss der beruflichen Grundbildung
+
+###### Art. 17 Zulassungsvoraussetzungen
+
+<sup>1</sup> Für die Zulassung zu einem Bildungsgang nach Abschluss der beruflichen Grundbildung sind die folgenden Voraussetzungen zu erfüllen:
+
+- a) der Besitz eines eidgenössischen Fähigkeitszeugnisses oder eines gleichwertigen Abschlusses; und
+- b) das Bestehen einer Eignungsprüfung.
+
+###### Art. 18 Eignungsprüfung
+
+<sup>1</sup> Die Berufsmaturitätsschulen erstellen die Eignungsprüfung.
+
+<sup>2</sup> Sie legen pro Ausrichtung einheitliche Anforderungen an die Eignungsprüfung fest. Je nach Bildungsgang können neben der Abschlussnote weitere Elemente eingesetzt werden, insbesondere ein Aufnahmegespräch, ein Eignungstest oder die Prüfung eines spezifischen Faches.
+
+<sup>3</sup> Die Eignungsprüfungen finden in der Regel spätestens drei Monate vor dem Beginn des Bildungsgangs statt.
+
+<sup>4</sup> Die Berufsmaturitätsschulen können eine Prüfungsgebühr erheben.
+
+###### Art. 19 Aufnahmeentscheid
+
+<sup>1</sup> Die Berufsmaturitätsschule teilt den Kandidatinnen und Kandidaten spätestens drei Wochen nach der Eignungsprüfung den Aufnahmeentscheid mit.
+
+<sup>2</sup> Ein positiver Aufnahmeentscheid berechtigt während des laufenden sowie während der zwei folgenden Kalenderjahre zur Aufnahme des Bildungsgangs.
+
+# 4. Berufsmaturitätsunterricht
+
+###### Art. 20 Schulsprache
+
+<sup>1</sup> Die Schulsprache ist eine der kantonalen Amtssprachen, in der Regel Deutsch.
+
+# 5. Berufsmaturitätsprüfung
+
+###### Art. 21 Organisation, Administration und Durchführung
+
+<sup>1</sup> Die Organisation, Administration und Durchführung der Berufsmaturitätsprüfung obliegen den Berufsmaturitätsschulen.
+
+<sup>2</sup> Die Berufsmaturitätsschulen führen die Berufsmaturitätsprüfung nach einheitlichen Prüfungsbestimmungen durch.
+
+###### Art. 22 Festlegung und Mitteilung der Prüfungstermine
+
+<sup>1</sup> Das zuständige Amt legt unter Berücksichtigung der Vorgaben des Bundes und unter Einbezug der Berufsmaturitätsschulen sowie des für die Mittelschulen zuständigen Amts die Termine der Abschlussprüfungen fest.
+
+<sup>2</sup> Die Berufsmaturitätsschulen informieren die Kandidatinnen und Kandidaten frühzeitig über die Prüfungstermine und stellen das Prüfungsaufgebot zu.
+
+###### Art. 23 Erstellung der Berufsmaturitätsprüfungen
+
+<sup>1</sup> Die Berufsmaturitätsschulen erstellen pro Ausrichtung einheitliche Berufsmaturitätsprüfungen und stellen deren Validierung sicher.
+
+<sup>2</sup> Die Mittelschulen, die entsprechende Ausrichtungen anbieten, sind bei der Erstellung der Prüfungen in geeigneter Weise einzubeziehen.
+
+###### Art. 24 Form der Berufsmaturitätsprüfungen
+
+<sup>1</sup> Die Berufsmaturitätsprüfungen werden schriftlich und mündlich durchgeführt.
+
+<sup>2</sup> Die mündlichen Prüfungen dauern jeweils 15 Minuten.
+
+###### Art. 25 Öffentlichkeit und Zutritt
+
+<sup>1</sup> Die Berufsmaturitätsprüfungen sind nicht öffentlich.
+
+<sup>2</sup> Das zuständige Amt regelt den Zutritt zu den Prüfungen.
+
+###### Art. 26 Einsatz von Fachexpertinnen und Fachexperten
+
+<sup>1</sup> Die Bewertung der Prüfungen erfolgt gemeinsam durch Lehrpersonen der jeweiligen Berufsmaturitätsschule und durch externe Fachexpertinnen und Fachexperten.
+
+<sup>2</sup> Die Wahl der externen Fachexpertinnen und Fachexperten erfolgt auf Antrag der jeweiligen Berufsmaturitätsschule durch das zuständige Amt.
+
+###### Art. 27 Fremdsprachendiplome
+
+<sup>1</sup> Die Berücksichtigung und Umrechnung von Fremdsprachendiplomen sowie Prüfungsnoten richten sich nach den Empfehlungen der Schweizerischen Berufsbildungsämter-Konferenz (SBBK).
+
+###### Art. 28 Hilfsmittel und Unredlichkeit
+
+<sup>1</sup> Das zuständige Amt legt unter Einbezug des für die Mittelschulen zuständigen Amts die erlaubten Hilfsmittel fest. Dabei richtet es sich nach der Orientierungshilfe der SBBK.
+
+<sup>2</sup> Die Berufsmaturitätsschulen informieren die Kandidatinnen und Kandidaten im Voraus über die erlaubten Hilfsmittel.
+
+<sup>3</sup> Wer unerlaubte Hilfsmittel verwendet oder sich einer anderen Unredlichkeit schuldig macht, hat die Berufsmaturitätsprüfung nicht bestanden.
+
+###### Art. 29 Mitteilung des Prüfungsentscheids
+
+<sup>1</sup> Die Berufsmaturitätsschule teilt den Kandidatinnen und Kandidaten den Prüfungsentscheid innert drei Tagen nach dessen Vorliegen mit.
+
+###### Art. 30 Zeitpunkt der Prüfungswiederholung
+
+<sup>1</sup> Eine Prüfung kann frühestens am nächsten ordentlichen Prüfungstermin wiederholt werden.
+
+# 6. Rechtsschutz
+
+###### Art. 31 Rechtsmittel
+
+<sup>1</sup> Entscheide betreffend Nichtbestehen der Aufnahme- beziehungsweise Eignungsprüfung sowie der Berufsmaturitätsprüfung können innert zehn Tagen mit Verwaltungsbeschwerde beim Departement angefochten werden.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-17.02.2015
-29.04.2024
 
-Inkrafttreten
-01.03.2015
-01.08.2024
-
-Element
-Erlass
-Art. 4 Abs. 2, b)
-
-Änderung
-Erstfassung
-geändert
-
-AGS Fundstelle
-2015-011
-2024-009
-
-7
-
-430.400
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 23.06.2026 | 01.07.2026 | Erlass | Erstfassung | 2026-013 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 4 Abs. 2, b)
 
-8
-
-Beschluss
-17.02.2015
-29.04.2024
-
-Inkrafttreten
-01.03.2015
-01.08.2024
-
-Änderung
-Erstfassung
-geändert
-
-AGS Fundstelle
-2015-011
-2024-009
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.06.2026 | 01.07.2026 | Erstfassung | 2026-013 |
