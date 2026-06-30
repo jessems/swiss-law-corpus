@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/122"
 title: "Ordinanza del 2 febbraio 2000 sull'utilizzazione delle forze idriche (OUFI)"
 short: "OUFI"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/122/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2000-122-20200101-it-xml-5.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/122/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2000-122-20260701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’utilizzazione delle forze idriche
 
 (OUFI)
 
-del 2 febbraio 2000 (Stato 1° gennaio 2020)
+del 2 febbraio 2000 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -51,13 +51,17 @@ L’Ufficio federale dell’energia (UFE) è competente in particolare per i seg
 - k. autorizzare modifiche minori concernenti gli impianti esistenti e le misure edilizie e ambientali autorizzate dal DATEC;
 - l. autorizzare l’impiego a titolo sperimentale di apparecchi alternativi per l’utilizzazione delle forze idriche.
 
+###### Art. 1a[^3] Piani ulteriori da trasmettere nella procedura di concessione e di approvazione dei piani della Confederazione
+
+Nel caso di progetti di sfruttamento idroelettrico fuori delle zone edificabili che sottostanno alla procedura di concessione e di approvazione dei piani della Confederazione, la domanda di approvazione della concessione o dei piani deve contenere in particolare i piani dai quali risulti la delimitazione di eventuali edifici nuovi o demoliti ai sensi dell’articolo 25*a* capoverso 1 dell’ordinanza del 28 giugno 2000[^4] sulla pianificazione del territorio e di eventuali superfici impermeabilizzate nuove o demolite ai sensi dell’articolo 25*a* capoverso 2 dell’ordinanza sulla pianificazione del territorio.
+
 ###### Art. 2 Termine per la trattazione delle procedure di concessione della Confederazione
 
-<sup>1</sup> L’UFE[^3] verifica entro un mese se i documenti allegati alla domanda sono completi e, se necessario, li fa completare.
+<sup>1</sup> L’UFE[^5] verifica entro un mese se i documenti allegati alla domanda sono completi e, se necessario, li fa completare.
 
 <sup>2</sup> Se i documenti allegati alla domanda sono completi, l’UFE li espone pubblicamente per consultazione entro un mese. Le opposizioni devono essere trattate, nell’ambito di negoziati, entro sei mesi dalla scadenza del termine di opposizione.
 
-<sup>3</sup> Il DATEC[^4] decide entro quattro mesi dalla conclusione della procedura d’istruzione sul progetto di utilizzazione delle forze idriche.
+<sup>3</sup> Il DATEC[^6] decide entro quattro mesi dalla conclusione della procedura d’istruzione sul progetto di utilizzazione delle forze idriche.
 
 <sup>4</sup> Questi termini possono essere prorogati dall’UFE per ragioni di coordinamento con la procedura di uno Stato vicino interessato o per altre ragioni importanti.
 
@@ -65,18 +69,35 @@ L’Ufficio federale dell’energia (UFE) è competente in particolare per i seg
 
 <sup>1</sup> I Cantoni possono stabilire che i piani di costruzione di centrali idroelettriche con una potenza inferiore a 300 kW non devono essere pubblicati (art. 21 cpv. 2 LUFI), se i piani esposti pubblicamente per consultazione nell’ambito della procedura di concessione sono eseguiti senza subire modifiche.
 
-<sup>2</sup> I Cantoni possono dichiarare applicabile il diritto cantonale sull’espropriazione in caso di costruzione di centrali idroelettriche di una potenza inferiore a 300 kW; sono fatti salvi gli articoli 10 e 18 della legge federale del 20 giugno 1930[^5] sull’espropriazione.[^6]
+<sup>2</sup> I Cantoni possono dichiarare applicabile il diritto cantonale sull’espropriazione in caso di costruzione di centrali idroelettriche di una potenza inferiore a 300 kW; sono fatti salvi gli articoli 10 e 18 della legge federale del 20 giugno 1930[^7] sull’espropriazione.[^8]
+
+###### Art. 3a[^9] Obblighi di notifica nella procedura di concessione e di approvazione dei piani della Confederazione
+
+<sup>1</sup> Nel caso di progetti di sfruttamento idroelettrico che sottostanno alla procedura di concessione e di approvazione dei piani della Confederazione, il DATEC informa l’Ufficio federale di topografia (swisstopo) in merito alla conclusione di una procedura di concessione trasmettendo l’atto di concessione unitamente ai piani richiesti da swisstopo. In caso di modifiche secondarie a impianti esistenti o di misure edilizie e ambientali autorizzate dal DATEC, tale obbligo di notifica spetta all’UFE.
+
+<sup>2</sup>
+
+Nel caso di costruzioni e impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale o della misurazione nazionale, il concessionario è tenuto a comunicare a swisstopo entro 20 giorni, allegando i piani richiesti da swisstopo:
+
+- a. l’inizio dei lavori; e
+- b. il completamento dei lavori.
+
+<sup>3</sup> Se il progetto è situato in tutto o in parte fuori delle zone edificabili, il concessionario trasmette sotto forma di geodati i piani di cui all’articolo 1*a* approvati con decisione passata in giudicato all’autorità cantonale competente di cui all’articolo 25 capoverso 2 della legge del 22 giugno 1979[^10] sulla pianificazione del territorio contestualmente alla comunicazione a swisstopo del completamento dei lavori.
 
 ###### Art. 4 Disposizioni finali
 
-<sup>1</sup> Il regolamento del 26 dicembre 1917[^7] concernente l’applicazione limitata della legge federale sull’utilizzazione delle forze idriche ai piccoli impianti è abrogato.
+<sup>1</sup> Il regolamento del 26 dicembre 1917[^11] concernente l’applicazione limitata della legge federale sull’utilizzazione delle forze idriche ai piccoli impianti è abrogato.
 
 <sup>2</sup> La presente ordinanza entra in vigore il 1° marzo 2000.
 
 [^1]: RS 721.80
-[^2]: Nuovo testo giusta il n. I dell’O del 13 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3103).
-[^3]: Nuova espr. giusta il n. I dell’O del 13 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3103). Di detta mod. é tenuto conto in tutto il presente testo.
-[^4]: Nuova espr. giusta il n. I dell’O del 13 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3103). Di detta mod. é tenuto conto in tutto il presente testo.
-[^5]: RS 711
-[^6]: Nuovo testo giusta il n. I dell’O del 13 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3103).
-[^7]: [CS 4 758; RU 1996 2243 n. I 62]
+[^2]: Nuovo testo giusta la cifra I dell’O del 13 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3103).
+[^3]: Introdotto dall’appendice n. 4 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^4]: RS 700.1
+[^5]: Nuova espr. giusta la cifra I dell’O del 13 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3103). Di detta mod. é tenuto conto in tutto il presente testo.
+[^6]: Nuova espr. giusta la cifra I dell’O del 13 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3103). Di detta mod. é tenuto conto in tutto il presente testo.
+[^7]: RS 711
+[^8]: Nuovo testo giusta la cifra I dell’O del 13 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3103).
+[^9]: Introdotto dall’appendice n. 4 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^10]: RS 700
+[^11]: [CS 4 758; RU 1996 2243 cifra I n. 62]
