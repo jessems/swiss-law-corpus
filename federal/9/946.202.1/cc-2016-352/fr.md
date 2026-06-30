@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordonnance du 3 juin 2016 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2025-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20251115/fr/xml/fedlex-data-admin-ch-eli-cc-2016-352-20251115-fr-xml-1.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-352-20260701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le contrôle des biens utilisables à des fins civiles et mili
 
 (Ordonnance sur le contrôle des biens, OCB)
 
-du 3 juin 2016 (État le 15 novembre 2025)
+du 3 juin 2016 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -413,9 +413,9 @@ Cité du Vatican
 
 Annexe 7
 
-(art. 12, al. 1)
+(art. 12, al. 1, 13 et 24, al. 4, let. a)
 
-# Liste des États visés à l’art. 12, al. 1
+# Liste des États pour lesquels une licence générale ordinaire d’exportation peut être délivrée
 
 Allemagne
 
@@ -431,11 +431,17 @@ Bulgarie
 
 Canada
 
-République de Corée
+Chypre
+
+Corée du Sud
+
+Croatie
 
 Danemark
 
 Espagne
+
+Estonie
 
 États-Unis
 
@@ -449,11 +455,19 @@ Hongrie
 
 Irlande
 
+Islande
+
 Italie
 
 Japon
 
+Lettonie
+
+Lituanie
+
 Luxembourg
+
+Malte
 
 Norvège
 
@@ -465,11 +479,17 @@ Pologne
 
 Portugal
 
+Roumanie
+
 Royaume-Uni
+
+Slovaquie
+
+Slovénie
 
 Suède
 
-République tchèque
+Tchéquie
 
 Turquie
 

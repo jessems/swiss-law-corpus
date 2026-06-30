@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Verordnung vom 3. Juni 2016 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2025-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20251115/de/xml/fedlex-data-admin-ch-eli-cc-2016-352-20251115-de-xml-1.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2016-352-20260701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Kontrolle zivil und <br>militärisch verwendbarer Güter
 
 (Güterkontrollverordnung, GKV)
 
-vom 3. Juni 2016 (Stand am 15. November 2025)
+vom 3. Juni 2016 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -413,9 +413,9 @@ Zypern
 
 Anhang 7
 
-(Art. 12 Abs. 1)
+(Art. 12 Abs. 1, 13 und 24 Abs. 4 Bst. a)
 
-# Liste der Staaten nach Artikel 12 Absatz 1
+# Liste der Staaten, für die ordentliche Generalausfuhrbewilligungen erteilt werden können
 
 Argentinien
 
@@ -429,6 +429,8 @@ Dänemark
 
 Deutschland
 
+Estland
+
 Finnland
 
 Frankreich
@@ -437,13 +439,23 @@ Griechenland
 
 Irland
 
+Island
+
 Italien
 
 Japan
 
 Kanada
 
+Kroatien
+
+Lettland
+
+Litauen
+
 Luxemburg
+
+Malta
 
 Neuseeland
 
@@ -457,13 +469,19 @@ Polen
 
 Portugal
 
+Rumänien
+
 Schweden
+
+Slowakei
+
+Slowenien
 
 Spanien
 
 Südkorea
 
-Tschechische Republik
+Tschechien
 
 Türkei
 
@@ -471,9 +489,11 @@ Ukraine
 
 Ungarn
 
+Vereinigte Staaten
+
 Vereinigtes Königreich
 
-Vereinigte Staaten von Amerika
+Zypern
 
 Anhang 8
 
