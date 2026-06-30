@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.21"
 title: "Kinder- und Jugendheimverordnung"
 lang: "de"
-version: "2026-01-01"
-source: "https://zh.odat.ch/cc/852.21-131.html"
+version: "2026-07-01"
+source: "https://zh.odat.ch/cc/852.21-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21884"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -474,7 +474,7 @@ Zu den Kosten gemäss § 17 KJG gehören
 
 <sup>2</sup> Die Gemeinde leistet im Rechnungsjahr Akontozahlungen im Umfang von je 50% dieses Anteils bis 31. März und bis 30. September.
 
-<sup>3</sup> Die Abrechnung des Rechnungsjahres erfolgt bis 30. Juni des Folgejahres. Für die Berechnung der Gemeindeanteile ist der Einwohnerbestand massgebend, den das Statistische Amt per 31. Dezember des Vorjahres erhoben hat.
+<sup>3</sup> Die Abrechnung des Rechnungsjahres erfolgt bis 30. Juni des Folgejahres. Für die Berechnung der Gemeindeanteile ist der Einwohnerbestand massgebend, den das Amt für Statistik und Daten per 31. Dezember des Vorjahres erhoben hat.[^11]
 
 ## F. Beiträge der Unterhaltspflichtigen
 
@@ -488,7 +488,7 @@ Zu den Kosten gemäss § 17 KJG gehören
 
 <sup>4</sup> Bei einem gleichzeitigen Leistungsbezug von Familien- oder Heimpflege und Leistungen gemäss § 9 Abs. 2, wird der Verpflegungsbeitrag von der oder dem Anbietenden erhoben, bei dem die oder der Leistungsbeziehende übernachtet.
 
-<sup>5</sup> Bei einem gleichzeitigen Leistungsbezug von Familien- oder Heimpflege und Sonderschulung gemäss § 36 Abs. 1 lit. a des Volksschulgesetzes vom 7. November 2005 (VSG)[^11], erhebt die oder der Anbietende der Familien- oder Heimpflege einen Verpflegungsbeitrag von Fr. 15 pro Aufenthaltstag.
+<sup>5</sup> Bei einem gleichzeitigen Leistungsbezug von Familien- oder Heimpflege und Sonderschulung gemäss § 36 Abs. 1 lit. a des Volksschulgesetzes vom 7. November 2005 (VSG)[^12], erhebt die oder der Anbietende der Familien- oder Heimpflege einen Verpflegungsbeitrag von Fr. 15 pro Aufenthaltstag.
 
 <sup>6</sup> Bei einem gleichzeitigen Leistungsbezug von Heimpflege und Sonderschulung gemäss § 36 Abs. 1 lit. b VSG in einer gemeinsamen Einrichtung erhebt die oder der Anbietende des Heimpflegeangebots den Verpflegungsbeitrag.
 
@@ -676,7 +676,7 @@ Das Amt stellt den Entscheid über die Kostenübernahme zu:
 
 # 4. Abschnitt: Datenschutz
 
-###### § 66[^12]
+###### § 66[^13]
 
 ###### § 67 Aktenführung und Schweigepflicht
 
@@ -867,8 +867,9 @@ Rückstellungen und Reserven gemäss BKP 58
 [^8]: Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 11. Oktober 2022 (OS 77, 554; ABl 2022-10-14). In Kraft seit 1. Januar 2023.
 [^9]: LS 211.17.
 [^10]: Bezugsquelle: crb.ch
-[^11]: LS 412.100.
-[^12]: Aufgehoben durch RRB vom 26. Juni 2024 (OS 79, 377; ABl 2024-07-12). In Kraft seit 1. Januar 2026.
-[^13]: OS 76, 625; Begründung siehe ABl 2021-10-29.
-[^14]: Inkrafttreten: 1. Januar 2022.
-[^15]: LS 177.111.
+[^11]: Fassung gemäss RRB vom 25. März 2026 (OS 81, 311; ABl 2026-04-17). In Kraft seit 1. Juli 2026.
+[^12]: LS 412.100.
+[^13]: Aufgehoben durch RRB vom 26. Juni 2024 (OS 79, 377; ABl 2024-07-12). In Kraft seit 1. Januar 2026.
+[^14]: OS 76, 625; Begründung siehe ABl 2021-10-29.
+[^15]: Inkrafttreten: 1. Januar 2022.
+[^16]: LS 177.111.
