@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente i requisiti per l'omologazione di medicamenti (Ordinanza per l'omologazione di medicamenti, OOMed)"
 short: "OOMed"
 lang: "it"
-version: "2026-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2001-517-20260201-it-xml.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2001-517-20260701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici<br>concernente 
 
 (Ordinanza per l’omologazione di medicamenti, OOMed)
 
-del 9 novembre 2001 (Stato 1° febbraio 2026)
+del 9 novembre 2001 (Stato 1° luglio 2026)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 
@@ -321,7 +321,7 @@ Swissmedic libera una partita se essa soddisfa le specifiche di qualità omologa
 
 <sup>2</sup> Deve notificare a Swissmedic anche il ritiro di una partita liberata da un’autorità estera.
 
-<sup>3</sup> ...[^26]
+<sup>3</sup> …[^26]
 
 # Sezione 5a:[^27] Modifiche dell’omologazione di medicamenti secondo gli articoli 21–24, 25a e 25b OM[^28]
 
@@ -819,7 +819,7 @@ Allegato 5.4
 
 Contenuto del testo fisso:
 
-### Informazione destinata ai pazienti
+Informazione destinata ai pazienti
 
 Medicamento tradizionale cinese *[o tibetano oppure ayurvedico]* da usare secondo i principi terapeutici della medicina cinese *[o tibetana oppure ayurvedica]*. L’uso e la sicurezza si basano esclusivamente sull’esperienza tradizionale e non sono esaminati da un’autorità. Il medicamento deve quindi essere utilizzato solo su prescrizione o raccomandazione di uno specialista qualificato appositamente nella medicina cinese *[o tibetana oppure ayurvedica]*.
 
@@ -1017,7 +1017,7 @@ Allegati 8 e 9
 [^37]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
 [^38]: RS 812.212.24
 [^39]: RS 812.212.24
-[^40]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/209 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^40]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/179 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^41]: RS 812.212.23
 [^42]: RS 812.212.23
 [^43]: RS 812.212.23
@@ -1025,4 +1025,4 @@ Allegati 8 e 9
 [^45]: RS 812.212.24
 [^46]: RS 812.212.23
 [^47]: Il testo del presente all. non è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/820 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^48]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/209 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^48]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/179 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
