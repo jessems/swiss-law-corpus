@@ -4,16 +4,16 @@ sr: "747.301"
 eli: "https://fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473"
 title: "Seeschifffahrtsverordnung vom 20. November 1956"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1956-1369_1458_1473-20250101-de-xml-2.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1956-1369_1458_1473-20260701-de-xml-1.xml"
 format: "akn"
 ---
 
 747.301
 
-Seeschifffahrtsverordnung<sup>[^1]</sup>
+Seeschifffahrtsverordnung[^1]
 
-vom 20. November 1956 (Stand am 1. Januar 2025)
+vom 20. November 1956 (Stand am 1. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -33,11 +33,11 @@ Das Eidgenössische Departement für auswärtige Angelegenheiten[^5] ordnet die 
 
 ### 2. Schweizerisches Seeschiffsregisteramt
 
-###### Art. 2
+###### Art. 2[^6]
 
-<sup>1</sup> Die Geschäftsführung des Schweizerischen Seeschiffsregisteramtes wird dem Grundbuchverwalter des Kantons Basel-Stadt übertragen.
+<sup>1</sup> Die Geschäftsführung des Schweizerischen Seeschiffsregisteramtes wird dem Grundbuch- und Vermessungsamt des Kantons Basel-Stadt übertragen.
 
-<sup>2</sup> Das Schweizerische Seeschiffsregisteramt steht unter der Aufsicht des Eidgenössischen Justiz- und Polizeidepartements, das im Einvernehmen mit dem Eidgenössischen Finanzdepartement[^6] die Entschädigung des Grundbuchverwalters des Kantons Basel-Stadt bestimmt.
+<sup>2</sup> Das Schweizerische Seeschiffsregisteramt steht unter der Aufsicht des Eidgenössischen Justiz- und Polizeidepartements, das im Einvernehmen mit dem Eidgenössischen Finanzdepartement die Entschädigung des Grundbuch- und Vermessungsamts des Kantons Basel-Stadt bestimmt.
 
 ### 3. Schweizerische Konsulate
 
@@ -61,25 +61,34 @@ Für die Durchführung der zivilrechtlichen Aufgaben des Kapitäns nach Artikel 
 
 <sup>1</sup> Seeschiffe von Unternehmen nach Artikel 19 des Seeschifffahrtsgesetzes werden im Register der schweizerischen Seeschiffe eingetragen, wenn die Voraussetzungen nach dem Seeschifffahrtsgesetz und dieser Verordnung erfüllt sind.
 
-<sup>2</sup> Soweit das Seeschifffahrtsgesetz oder diese Verordnung nichts anderes bestimmt, gelten die Bestimmungen des Obligationenrechts[^13] über die Vertretung der Unternehmen nach Artikel 19 des Seeschifffahrtsgesetzes.
+<sup>1bis</sup>
+
+Das Register besteht aus folgenden zwei Unterregistern:
+
+- a. dem Verzeichnis der schweizerischen Seeschiffe;
+- b. dem Register über die dinglichen Rechte an schweizerischen Seeschiffen.[^13]
+
+<sup>1ter</sup> Die Seeschiffe können in einem der beiden Unterregister eingetragen werden, wenn sie die jeweiligen Voraussetzungen erfüllen.[^14]
+
+<sup>2</sup> Soweit das Seeschifffahrtsgesetz oder diese Verordnung nichts anderes bestimmt, gelten die Bestimmungen des Obligationenrechts[^15] über die Vertretung der Unternehmen nach Artikel 19 des Seeschifffahrtsgesetzes.
 
 ### 2. …
 
-###### Art. 5a<sup>[^14]</sup>
+###### Art. 5a<sup>[^16]</sup>
 
 ### 3. …
 
-###### Art. 5b<sup>[^15]</sup>
+###### Art. 5b<sup>[^17]</sup>
 
-### 4.<sup>[^16]</sup> Verwaltung
+### 4.<sup>[^18]</sup> Verwaltung
 
 ###### Art. 5c
 
 Unternehmen nach Artikel 19 des Seeschifffahrtsgesetzes müssen ihre tatsächliche Verwaltung in der Schweiz haben.
 
-### 5.<sup>[^17]</sup> Finanzielle Mittel
+### 5.<sup>[^19]</sup> Finanzielle Mittel
 
-###### Art. 5d[^18]
+###### Art. 5d[^20]
 
 <sup>1</sup> Der Schiffseigentümer muss über eigene Mittel verfügen, die mindestens 20 Prozent des Buchwerts der auf seinen Namen eingetragenen Schiffe entsprechen. Für jedes neu einzutragende Seeschiff gilt der Erwerbspreis als erster Buchwert.
 
@@ -89,13 +98,13 @@ Unternehmen nach Artikel 19 des Seeschifffahrtsgesetzes müssen ihre tatsächlic
 
 <sup>4</sup> Das Schweizerische Seeschifffahrtsamt kann verlangen, dass der Schiffseigentümer die Herkunft der in seinem Seeschiff investierten Mittel mit einem vollständigen Finanzierungsausweis darlegt.
 
-### 6.<sup>[^19]</sup> Buchführung
+### 6.<sup>[^21]</sup> Buchführung
 
 ###### Art. 5e
 
-<sup>1</sup> Die im Unternehmen eines schweizerischen Schiffseigentümers investierten finanziellen Mittel, die zur Finanzierung eines Seeschiffes verwendet werden, sind in der Bilanz und in den Büchern gesondert auszuweisen und dürfen nicht unter den laufenden Verpflichtungen aufgeführt sein. [^20]
+<sup>1</sup> Die im Unternehmen eines schweizerischen Schiffseigentümers investierten finanziellen Mittel, die zur Finanzierung eines Seeschiffes verwendet werden, sind in der Bilanz und in den Büchern gesondert auszuweisen und dürfen nicht unter den laufenden Verpflichtungen aufgeführt sein. [^22]
 
-<sup>2</sup> …[^21]
+<sup>2</sup> …[^23]
 
 <sup>3</sup>
 
@@ -106,153 +115,197 @@ Als eigene Mittel im Sinne von Artikel 24 Absatz 1 des Seeschifffahrtsgesetzes g
   - 1. das einbezahlte Kapital (Aktien‑, Stamm- und Genossenschaftskapital),
   - 2. das Partizipationskapital und die Guthaben jedes Aktionärs, Gesellschafters oder Genossenschafters im Umfang des nicht einbezahlten Kapitals;
 - b. bei Kollektiv- und Kommanditgesellschaften: die Kapitaleinlagen und Guthabenkonten der unbeschränkt haftenden Gesellschafter und die einbezahlten Kommanditsummen;
-- c.[^22] bei Einzelunternehmen: die eigenen Mittel des Inhabers im Unternehmen;
+- c.[^24] bei Einzelunternehmen: die eigenen Mittel des Inhabers im Unternehmen;
 - d. bei allen Unternehmen: die offenen Reserven einschliesslich des Gewinnvortrages und die Rückstellungen, die nicht zur Deckung von Kosten des laufenden Geschäftsjahres bestimmt sind.
 
 <sup>4</sup> Ein Verlust ist von den eigenen Mitteln abzuziehen.
 
-### 7.<sup>[^23]</sup> Revisionsstelle
+### 7.<sup>[^25]</sup> Revisionsstelle
 
-###### Art. 5f[^24]
+###### Art. 5f[^26]
 
-<sup>1</sup> Als Revisionsstellen nach Artikel 26 des Seeschifffahrtsgesetzes gelten Revisionsunternehmen, die über eine Zulassung als Revisionsexperten im Sinne des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^25]F verfügen.
+<sup>1</sup> Als Revisionsstellen nach Artikel 26 des Seeschifffahrtsgesetzes gelten Revisionsunternehmen, die über eine Zulassung als Revisionsexperten im Sinne des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^27]F verfügen.
 
-<sup>2</sup> Die Aufgaben der Revisionsstelle richten sich nach Artikel 728*a* des Obligationenrechts[^26]. Die Revisionsstelle prüft zudem, ob ein ausländischer Einfluss verdeckt oder verheimlicht wird.
+<sup>2</sup> Die Aufgaben der Revisionsstelle richten sich nach Artikel 728*a* des Obligationenrechts[^28]. Die Revisionsstelle prüft zudem, ob ein ausländischer Einfluss verdeckt oder verheimlicht wird.
 
 <sup>3</sup> Im Übrigen sind die Vorschriften des Obligationenrechts über die Revisionsstelle bei Aktiengesellschaften entsprechend anwendbar.
 
 <sup>4</sup> Das Eidgenössische Departement für auswärtige Angelegenheiten kann Revisionsunternehmen, die den Bestimmungen dieser Verordnung zuwiderhandeln, als Revisionsstellen für bestimmte oder alle Unternehmen schweizerischer Schiffseigentümer ausschliessen.
 
-### 7a.<sup>[^27]</sup> Vorbehalt künftiger Änderungen
+### 7a.<sup>[^29]</sup> Vorbehalt künftiger Änderungen
 
-###### Art. 5g
+###### Art. 5g[^30]
 
-Erfüllt ein Schiffseigentümer im Falle einer künftigen Änderung die Bestimmungen dieser Verordnung über die Voraussetzungen für die Registrierung schweizerischer Seeschiffe nicht mehr, so finden die Bestimmungen der Artikel 27–29 des Seeschifffahrtsgesetzes Anwendung.
+Erfüllt ein Schiffseigentümer im Falle einer künftigen Änderung die Bestimmungen dieser Verordnung über die Voraussetzungen für die Registrierung schweizerischer Seeschiffe nicht mehr, so finden die Bestimmungen der Artikel 27–29 des Seeschifffahrtsgesetzes Anwendung. Für Reeder im Verzeichnis der schweizerischen Seeschiffe gelten diese Bestimmungen sinngemäss.
 
-### 8. Reeder-Nichteigentümer<sup>[^28]</sup>
+### 7b.[^31] Verzeichnis der schweizerischen Seeschiffe
 
-###### Art. 6[^29]
+#### a. Eintragung und Streichung
 
-Ist ein Reeder nicht zugleich Eigentümer eines Seeschiffes, so überwacht das Schweizerische Seeschifffahrtsamt, ob er die gesetzlichen Bedingungen als schweizerischer Reeder erfüllt.
+###### Art. 5h
 
-### 9.<sup>[^30]</sup> Antrag auf Registrierung
+<sup>1</sup> Im Verzeichnis der schweizerischen Seeschiffe können Schiffe von Reedern im Sinne von Artikel 45 des Seeschifffahrtsgesetzes eingetragen werden, die die Voraussetzungen nach den Artikeln 19 und 46 des Seeschifffahrtsgesetzes erfüllen.
 
-###### Art. 7
+<sup>2</sup> Die Eintragung eines Seeschiffes im Verzeichnis der schweizerischen Seeschiffe berührt nur seine Staatsangehörigkeit und ist ohne Einfluss auf das Eigentum und andere dingliche Rechte am Seeschiff.
 
-<sup>1</sup>
+<sup>3</sup> Die Streichung aus dem Verzeichnis erfolgt auf Antrag des Reeders oder von Amtes wegen, wenn die Voraussetzungen für die Eintragung nicht mehr erfüllt sind.
 
-Der Antrag auf Eintragung eines Seeschiffes im Register der schweizerischen Seeschiffe muss enthalten:
+<sup>4</sup> Die Gesetzgebung des Bundes über das Schiffsregister und Artikel 15 dieser Verordnung sind auf die Einrichtung und Führung des Verzeichnisses der schweizerischen Seeschiffe nicht anwendbar.
 
-- a. Name, Firma und Sitz des Eigentümers;
+#### b. Führung, Form und Inhalt
+
+###### Art. 5i
+
+<sup>1</sup> Das Verzeichnis der schweizerischen Seeschiffe wird vom Schweizerischen Seeschifffahrtsamt geführt.
+
+<sup>2</sup> Es wird in elektronischer Form geführt.
+
+<sup>3</sup>
+
+Es enthält folgende Informationen:
+
+- a. Name, Firma und Sitz des Eigentümers und des Reeders;
 - b. den genehmigten Namen des Seeschiffes, seine Merkmale und seine Tonnage oder Raumzahl;
 - c. die Gattung, Zweckbestimmung, den Baustoff und die Antriebsmittel des Seeschiffes;
 - d. den Erbauer des Seeschiffes sowie die Zeit und den Ort des Baus;
-- e. gegebenenfalls die frühere Flagge und den früheren Eigentümer des Seeschiffes.
+- e. gegebenenfalls die frühere Flagge, den früheren Eigentümer und den früheren Reeder des Seeschiffes;
+- f. die schiffsspezifische Ordnungsnummer.
+
+<sup>4</sup> Das Verzeichnis ist öffentlich.
+
+### 7c.[^32] Register über die dinglichen Rechte an schweizerischen Seeschiffen
+
+###### Art. 5j
+
+<sup>1</sup> Im Register über die dinglichen Rechte an schweizerischen Seeschiffen können Seeschiffe von Eigentümern eingetragen werden, die die Voraussetzungen nach Artikel 19 des Seeschifffahrtsgesetzes und die weiteren Voraussetzungen für Eigentümer gemäss dem Seeschifffahrtsgesetz und dieser Verordnung erfüllen.
+
+<sup>2</sup> Das Register enthält die Informationen nach Artikel 5*i* Absatz 3.
+
+### 8. Reeder-Nichteigentümer<sup>[^33]</sup>
+
+###### Art. 6[^34]
+
+Ist ein Reeder nicht zugleich Eigentümer eines Seeschiffes, so überwacht das Schweizerische Seeschifffahrtsamt, ob er die gesetzlichen Bedingungen als schweizerischer Reeder erfüllt.
+
+### 9. Antrag auf Registrierung<sup>[^35]</sup>
+
+###### Art. 7[^36]
+
+<sup>1</sup> Der Antrag auf Eintragung eines Seeschiffes im Register der schweizerischen Seeschiffe muss die Informationen nach Artikel 5*i* Absatz 3 Buchstaben a–e enthalten.
 
 <sup>2</sup>
 
-Der Schiffseigentümer hat dem Antrag beizulegen:
+Der Schiffseigentümer muss dem Antrag auf Eintragung in das Register über die dinglichen Rechte an schweizerischen Seeschiffen beilegen:
 
 - a. die Übereinstimmungsbescheinigung, die Bescheinigung über die Zulassung zur Seeschifffahrt und die Genehmigung des Namens, ausgestellt für das einzutragende Seeschiff vom Schweizerischen Seeschifffahrtsamt, sowie den Eigentumsnachweis;
-- b. den Nachweis, dass das Seeschiff, falls es bereits im Register eines andern Staates eingetragen war, daselbst gestrichen ist oder dass die Streichung im Zeitpunkt der Eintragung in das Register der schweizerischen Seeschiffe erfolgen wird;
-- c. eine schriftliche Erklärung, dass er die Eintragung des Seeschiffes im Register eines andern Staates weder beantragt hat noch beantragen wird;
-- d. den Nachweis, dass auf dem Seeschiff keine vertraglichen Pfandrechte lasten oder, falls solche vorhanden sind, dass der Pfandgläubiger der Eintragung des Pfandrechts in schweizerischer Währung in das Register der schweizerischen Seeschiffe und der Unterstellung des Anspruches unter schweizerisches Recht zustimmt, und, falls der Pfandgläubiger Ausländer ist, dass dessen Pfandrecht nach Artikel 5*d*Absatz 4 zulässig ist.
+- b. den Nachweis, dass das Seeschiff, falls es bereits im Register eines anderen Staates eingetragen war, daselbst gestrichen ist oder dass die Streichung im Zeitpunkt der Eintragung in das Register der schweizerischen Seeschiffe erfolgen wird;
+- c. eine schriftliche Erklärung, dass er die Eintragung des Seeschiffes im Register eines anderen Staates weder beantragt hat noch beantragen wird;
+- d. den Nachweis, dass auf dem Seeschiff keine vertraglichen Pfandrechte lasten oder, falls solche vorhanden sind, dass der Pfandgläubiger der Eintragung des Pfandrechts in schweizerischer Währung in das Register der schweizerischen Seeschiffe und der Unterstellung des Anspruches unter schweizerisches Recht zustimmt.
 
-<sup>3</sup> Jede Änderung der angegebenen Tatsachen ist vom Schiffseigentümer unverzüglich dem Schweizerischen Seeschiffsregisteramt zu melden, das sie an das Schweizerische Seeschifffahrtsamt weiterleitet.
+<sup>2bis</sup>
 
-## II. Klassifikation der Seeschiffe<sup>[^31]</sup>
+Der Reeder muss dem Antrag auf Eintragung in das Verzeichnis der schweizerischen Seeschiffe beilegen:
+
+- a. die Übereinstimmungsbescheinigung, die Bescheinigung über die Zulassung zur Seeschifffahrt und die Genehmigung des Namens, ausgestellt für das einzutragende Seeschiff vom Schweizerischen Seeschifffahrtsamt, sowie den Nachweis der Bereederung;
+- b. den Nachweis, dass das Seeschiff, falls es bereits im Register eines anderen Staates eingetragen ist, die Schweizer Flagge führen darf, oder dass die Streichung aus dem Register dieses anderen Staates im Zeitpunkt der Eintragung in das Verzeichnis der schweizerischen Seeschiffe erfolgen wird.
+
+<sup>3</sup> Jede Änderung der angegebenen Tatsachen ist vom Schiffseigentümer oder vom Reeder unverzüglich dem Schweizerischen Seeschiffsregisteramt und dem Schweizerischen Seeschifffahrtsamt zu melden.
+
+## II. Klassifikation der Seeschiffe<sup>[^37]</sup>
 
 ###### Art. 8
 
-<sup>1</sup> Schweizerische Seeschiffe müssen eine kommerzielle Klasse einer vom Schweizerischen Seeschifffahrtsamt anerkannten Klassifikationsgesellschaft besitzen.[^32]
+<sup>1</sup> Schweizerische Seeschiffe müssen eine kommerzielle Klasse einer vom Schweizerischen Seeschifffahrtsamt anerkannten Klassifikationsgesellschaft besitzen.[^38]
 
 <sup>2</sup> Vorbehalten bleiben die Seefähigkeitszeugnisse für einzelne Reisen.
 
-## III. Internationale Übereinkommen [^33]
+## III. Internationale Übereinkommen [^39]
 
-### 1. Anwendung[^34]
+### 1. Anwendung[^40]
 
-###### Art. 9[^35]
+###### Art. 9[^41]
 
 <sup>1</sup>
 
-Für die schweizerischen Seeschiffe, ihre Ausrüstung und Sicherheit, den Schutz des menschlichen Lebens auf See und der Gewässer des Meeres, die Arbeitsbedingungen auf schweizerischen Seeschiffen sowie die Ausbildung von Seeleuten gelten die folgenden internationalen Übereinkommen in ihrer jeweils neuesten gültigen Fassung:[^36]
+Für die schweizerischen Seeschiffe, ihre Ausrüstung und Sicherheit, den Schutz des menschlichen Lebens auf See und der Gewässer des Meeres, die Arbeitsbedingungen auf schweizerischen Seeschiffen sowie die Ausbildung von Seeleuten gelten die folgenden internationalen Übereinkommen in ihrer jeweils neuesten gültigen Fassung:[^42]
 
-- a. Internationales Freibord-Übereinkommen vom 5. April 1966[^37];
-- b. Internationales Übereinkommen vom 1. November 1974[^38] mit Protokoll vom 17. Februar 1978[^39] zum Schutz des menschlichen Lebens auf See;
-- c. Übereinkommen vom 20. Oktober 1972[^40] über die internationalen Regeln zur Verhütung von Zusammenstössen auf See;
-- d.[^41] …
-- e.[^42] Protokoll vom 17. Februar 1978[^43] zu dem Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe und Protokoll vom 26. September 1997[^44] zur Änderung des Internationalen Übereinkommens zur Verhütung der Meeresverschmutzung durch Schiffe, 1973, in der Fassung des Protokolls zu diesem Übereinkommen 1978;
-- f. Internationales Übereinkommen vom 7. Juli 1978[^45] über die Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen und den Wachdienst von Seeleuten;
-- g.[^46] Internationales Übereinkommen vom 30. November 1990[^47] über Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet der Ölverschmutzung;
-- h.[^48] Seearbeitsübereinkommen vom 23. Februar 2006[^49] über die Arbeitsbedingungen auf Hochseeschiffen;
-- i.[^50] Internationales Schiffsvermessungs-Übereinkommen vom 23. Juni 1969[^51].[^52]
+- a. Internationales Freibord-Übereinkommen vom 5. April 1966[^43];
+- b. Internationales Übereinkommen vom 1. November 1974[^44] mit Protokoll vom 17. Februar 1978[^45] zum Schutz des menschlichen Lebens auf See;
+- c. Übereinkommen vom 20. Oktober 1972[^46] über die internationalen Regeln zur Verhütung von Zusammenstössen auf See;
+- d.[^47] …
+- e.[^48] Protokoll vom 17. Februar 1978[^49] zu dem Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe und Protokoll vom 26. September 1997[^50] zur Änderung des Internationalen Übereinkommens zur Verhütung der Meeresverschmutzung durch Schiffe, 1973, in der Fassung des Protokolls zu diesem Übereinkommen 1978;
+- f. Internationales Übereinkommen vom 7. Juli 1978[^51] über die Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen und den Wachdienst von Seeleuten;
+- g.[^52] Internationales Übereinkommen vom 30. November 1990[^53] über Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet der Ölverschmutzung;
+- h.[^54] Seearbeitsübereinkommen vom 23. Februar 2006[^55] über die Arbeitsbedingungen auf Hochseeschiffen;
+- i.[^56] Internationales Schiffsvermessungs-Übereinkommen vom 23. Juni 1969[^57].[^58]
 
 <sup>2</sup> Die Bestimmungen der in Absatz 1 erwähnten internationalen Übereinkommen finden auch Anwendung auf schweizerische Seeschiffe, die weniger als 500 Bruttoregistertonnen aufweisen; jedoch kann das Schweizerische Seeschifffahrtsamt für solche Schiffe im Einzelfalle Erleichterungen zulassen, sofern die erforderliche Sicherheit und der angestrebte Schutz gewährleistet sind.
 
-<sup>3</sup> und <sup>4</sup> …[^53]
+<sup>3 und <sup>4</sup></sup> …[^59]
 
 ### 2. Zuständige Behörde und Kontrolle
 
 ###### Art. 10
 
-<sup>1</sup> Wo ein anwendbar erklärtes internationales Übereinkommen von der Zuständigkeit und den Befugnissen der Regierung oder der Verwaltung des Staates, in dessen Schiffsregister das Seeschiff eingetragen ist, spricht, ist für schweizerische Seeschiffe das Schweizerische Seeschifffahrtsamt die zuständige Behörde, vorbehältlich der Befugnisse des Bundesamtes für Kommunikation (BAKOM) für die Radiotelegrafie- und Radiotelefonie-Anlagen.[^54]
+<sup>1</sup> Wo ein anwendbar erklärtes internationales Übereinkommen von der Zuständigkeit und den Befugnissen der Regierung oder der Verwaltung des Staates, in dessen Schiffsregister das Seeschiff eingetragen ist, spricht, ist für schweizerische Seeschiffe das Schweizerische Seeschifffahrtsamt die zuständige Behörde, vorbehältlich der Befugnisse des Bundesamtes für Kommunikation (BAKOM) für die Radiotelegrafie- und Radiotelefonie-Anlagen.[^60]
 
-<sup>2</sup> Sieht ein anwendbar erklärtes internationales Übereinkommen das Mitführen von Zeugnissen vor, so ist die Richtigkeit der in ihnen enthaltenen Angaben in den vorgeschriebenen Zeitabständen nachzuprüfen.[^55]
+<sup>2</sup> Sieht ein anwendbar erklärtes internationales Übereinkommen das Mitführen von Zeugnissen vor, so ist die Richtigkeit der in ihnen enthaltenen Angaben in den vorgeschriebenen Zeitabständen nachzuprüfen.[^61]
 
-### 3. Vorschriften für Ladegeschirre, einschliesslich Überprüfung und Kontrolle[^56]
+### 3. Vorschriften für Ladegeschirre, einschliesslich Überprüfung und Kontrolle[^62]
 
-###### Art. 11[^57]
+###### Art. 11[^63]
 
-<sup>1</sup> Das Ladegeschirr eines schweizerischen Seeschiffes muss den Vorschriften einer in der Seeschifffahrt hierfür anerkannten Kontrollorganisation entsprechen, die den Bestimmungen des Übereinkommens Nr. 32 der Internationalen Arbeitsorganisation über den Schutz der mit dem Beladen und Entladen von Schiffen beschäftigten Arbeitnehmer gegen Unfälle (geänderter Wortlaut vom Jahre 1932)[^58] Rechnung tragen.
+<sup>1</sup> Das Ladegeschirr eines schweizerischen Seeschiffes muss den Vorschriften einer in der Seeschifffahrt hierfür anerkannten Kontrollorganisation entsprechen, die den Bestimmungen des Übereinkommens Nr. 32 der Internationalen Arbeitsorganisation über den Schutz der mit dem Beladen und Entladen von Schiffen beschäftigten Arbeitnehmer gegen Unfälle (geänderter Wortlaut vom Jahre 1932)[^64] Rechnung tragen.
 
 <sup>2</sup> Die periodischen Überprüfungen des Ladegeschirrs haben nach den Vorschriften der anerkannten Kontrollorganisation und in Anlehnung an die Bestimmungen des genannten Übereinkommens stattzufinden. Ausserdem hat der Kapitän eines schweizerischen Seeschiffes mindestens einmal jährlich die Überholung und Kontrolle des gesamten Ladegeschirrs anzuordnen.
 
 <sup>3</sup> Das Ergebnis der Überprüfungen und Kontrollen ist in einem hierfür besonders vorgesehenen Kontrollbuch (Ladegeschirrheft) einzutragen. Die Prüfungsatteste und das Ladegeschirrheft sind stets an Bord zu führen.
 
-### 3a.[^59] Abfallentsorgung
+### 3a.[^65] Abfallentsorgung
 
 ###### Art. 11a
 
 <sup>1</sup> Von schweizerischen Seeschiffen aus dürfen keine Abfälle oder sonstige Stoffe ins Meer versenkt werden.
 
-<sup>2</sup> Vorbehalten bleibt die Entsorgung von Abfall aus dem Betrieb von Schiffen in Übereinstimmung mit dem Protokoll vom 17. Februar 1978[^60] zu dem Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe.
+<sup>2</sup> Vorbehalten bleibt die Entsorgung von Abfall aus dem Betrieb von Schiffen in Übereinstimmung mit dem Protokoll vom 17. Februar 1978[^66] zu dem Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe.
 
-### 3b.[^61] Abfallverbrennung
+### 3b.[^67] Abfallverbrennung
 
 ###### Art. 11b
 
 <sup>1</sup> Auf schweizerischen Seeschiffen dürfen keine Abfälle oder sonstige Stoffe auf See verbrannt werden.
 
-<sup>2</sup> Vorbehalten bleibt die Verbrennung von Abfall aus dem Betrieb von Schiffen in Übereinstimmung mit dem Protokoll vom 17. Februar 1978[^62] zu dem Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe.
+<sup>2</sup> Vorbehalten bleibt die Verbrennung von Abfall aus dem Betrieb von Schiffen in Übereinstimmung mit dem Protokoll vom 17. Februar 1978[^68] zu dem Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe.
 
-### 3c .[^63] Bewuchsschutzsysteme
+### 3c .[^69] Bewuchsschutzsysteme
 
 ###### Art. 11c
 
-Auf schweizerischen Seeschiffen dürfen keine in Anlage 1 des Internationalen Übereinkommens vom 5. Oktober 2001[^64] über die Beschränkung des Einsatzes schädlicher Bewuchsschutzsysteme auf Schiffen aufgelisteten Bewuchsschutzsysteme aufgebracht, wiederaufgebracht, angebracht oder verwendet werden.
+Auf schweizerischen Seeschiffen dürfen keine in Anlage 1 des Internationalen Übereinkommens vom 5. Oktober 2001[^70] über die Beschränkung des Einsatzes schädlicher Bewuchsschutzsysteme auf Schiffen aufgelisteten Bewuchsschutzsysteme aufgebracht, wiederaufgebracht, angebracht oder verwendet werden.
 
-## IV. Bestand der Schiffsbesatzung[^65]
+## IV. Bestand der Schiffsbesatzung[^71]
 
 ###### Art. 12
 
 <sup>1</sup> Der Bestand der Schiffsbesatzung eines schweizerischen Seeschiffes nach Zahl und Befähigung muss, unter Berücksichtigung der in der Seeschifffahrt geltenden Gebräuche, genügend sein, damit die Sicherheit des Schiffes und der Schifffahrt und der Schutz des menschlichen Lebens auf See gewährleistet sind, und damit der Schiffsdienst ordnungsgemäss durchgeführt, die Bestimmungen über die Arbeitszeit eingehalten und eine übermässige Beanspruchung der Schiffsbesatzung durch Überzeitarbeit nach Möglichkeit vermieden werden können.
 
-<sup>2</sup> Das Schweizerische Seeschifffahrtsamt entscheidet in Ausführung der Resolutionen der Internationalen Seeschifffahrts-Organisation und nach Anhören der beteiligten Kreise über den erforderlichen Mindestbestand der Schiffsbesatzung und stellt hierüber ein Zeugnis aus.[^66]
+<sup>2</sup> Das Schweizerische Seeschifffahrtsamt entscheidet in Ausführung der Resolutionen der Internationalen Seeschifffahrts-Organisation und nach Anhören der beteiligten Kreise über den erforderlichen Mindestbestand der Schiffsbesatzung und stellt hierüber ein Zeugnis aus.[^72]
 
-## V. Unterkunft der Schiffsbesatzung<sup>[^67]</sup>
+## V. Unterkunft der Schiffsbesatzung<sup>[^73]</sup>
 
 ### 1. Anwendung internationaler Übereinkommen
 
-###### Art. 13[^68]
+###### Art. 13[^74]
 
 ### 2. Behördliche Befugnisse
 
 ###### Art. 14
 
-Das Schweizerische Seeschifffahrtsamt kann bei bereits eingetragenen und bei vor dem Jahre 1953 gebauten und fertig gestellten Seeschiffen sowie bei Seeschiffen von weniger als 500 Bruttoregistertonnen im Einzelfalle nach Anhören der beteiligten Kreise und unter Würdigung der Umstände die durchführbar und tragbar erscheinenden Änderungen und die Anpassung des Seeschiffes an die Bestimmungen des Internationalen Übereinkommens vom 18. Juni 1949[^69] anordnen.
+Das Schweizerische Seeschifffahrtsamt kann bei bereits eingetragenen und bei vor dem Jahre 1953 gebauten und fertig gestellten Seeschiffen sowie bei Seeschiffen von weniger als 500 Bruttoregistertonnen im Einzelfalle nach Anhören der beteiligten Kreise und unter Würdigung der Umstände die durchführbar und tragbar erscheinenden Änderungen und die Anpassung des Seeschiffes an die Bestimmungen des Internationalen Übereinkommens vom 18. Juni 1949[^75] anordnen.
 
-# Dritter Abschnitt: Anmerkung und Vormerkung der Schiffsmiete und Charterverträge<sup>[^70]</sup>
+# Dritter Abschnitt: Schiffsmiete, Charterverträge und Konnossemente<sup>[^76]</sup>
+
+## 1. Anmerkung und Vormerkung der Schiffsmiete und Charterverträge[^77]
 
 ###### Art. 15
 
@@ -262,7 +315,13 @@ Das Schweizerische Seeschifffahrtsamt kann bei bereits eingetragenen und bei vor
 
 <sup>3</sup> Die Löschung der Anmerkung erfolgt auf schriftliches Begehren des Eigentümers und des Mieters. Ist der Mietvertrag dahingefallen, so kann der Mieter vom Eigentümer und dieser vom Mieter verlangen, dass er die Löschung der Anmerkung bewillige. Der Mieter hat dieses Recht auch dann, wenn der Eigentümer auf die Anmerkung verzichtet hat.
 
-<sup>4</sup> Für die Vormerkung der Schiffsmiete gemäss Artikel 92 Absatz 5 des Seeschifffahrtsgesetzes und eines Chartervertrages gemäss Artikel 94 Absatz 3 des Seeschifffahrtsgesetzes finden die Bestimmungen der Artikel 81 und 82 der Grundbuchverordnung vom 23. September 2011[^71] entsprechende Anwendung.[^72]
+<sup>4</sup> Für die Vormerkung der Schiffsmiete gemäss Artikel 92 Absatz 5 des Seeschifffahrtsgesetzes und eines Chartervertrages gemäss Artikel 94 Absatz 3 des Seeschifffahrtsgesetzes finden die Bestimmungen der Artikel 81 und 82 der Grundbuchverordnung vom 23. September 2011[^78] entsprechende Anwendung.[^79]
+
+## 2.[^80] Ausstellung von Konnossementen als Registerwertrechte
+
+###### Art. 15a
+
+Konnossemente können in der Form von Registerwertrechten (Art. 1153*a* des Obligationenrechts[^81]) ausgestellt werden.
 
 # Vierter Abschnitt: Das Arbeitsrecht zur See
 
@@ -272,9 +331,9 @@ Das Schweizerische Seeschifffahrtsamt kann bei bereits eingetragenen und bei vor
 
 <sup>1</sup> Der Kapitän hat Seeleute unter 18 Jahren in der Musterrolle unter besonderem Hinweis auf ihr Geburtsdatum einzutragen.
 
-<sup>2</sup> Personen unter 16 Jahren dürfen nicht an Bord schweizerischer Seeschiffe beschäftigt werden.[^73]
+<sup>2</sup> Personen unter 16 Jahren dürfen nicht an Bord schweizerischer Seeschiffe beschäftigt werden.[^82]
 
-<sup>3</sup> …[^74]
+<sup>3</sup> …[^83]
 
 ## II. Ärztliche Untersuchung
 
@@ -282,9 +341,9 @@ Das Schweizerische Seeschifffahrtsamt kann bei bereits eingetragenen und bei vor
 
 ###### Art. 17
 
-<sup>1</sup> An Bord eines schweizerischen Seeschiffes darf nur angeheuert werden, wer mit einem ärztlichen Zeugnis nachweist, dass er für den vorgesehenen Dienst tauglich und von keiner Krankheit befallen ist, die andere Personen an Bord gefährden könnte. Das Zeugnis ist von einem im Lande, in dem die Untersuchung stattfindet, anerkannten und unabhängigen Arzt auszustellen.[^75]
+<sup>1</sup> An Bord eines schweizerischen Seeschiffes darf nur angeheuert werden, wer mit einem ärztlichen Zeugnis nachweist, dass er für den vorgesehenen Dienst tauglich und von keiner Krankheit befallen ist, die andere Personen an Bord gefährden könnte. Das Zeugnis ist von einem im Lande, in dem die Untersuchung stattfindet, anerkannten und unabhängigen Arzt auszustellen.[^84]
 
-<sup>2</sup> Für die Art der ärztlichen Untersuchung sind die Bestimmungen des vom Schweizerischen Seeschifffahrtsamt herausgegebenen Formulars eines ärztlichen Tauglichkeitszeugnisses massgebend. Das Seeschifffahrtsamt kann ausnahmsweise Abweichungen von einzelnen, im ärztlichen Tauglichkeitszeugnis vorgesehenen Mindestanforderungen gewähren, wenn sie für die Ausübung einer Funktion an Bord nicht unerlässlich sind.[^76]
+<sup>2</sup> Für die Art der ärztlichen Untersuchung sind die Bestimmungen des vom Schweizerischen Seeschifffahrtsamt herausgegebenen Formulars eines ärztlichen Tauglichkeitszeugnisses massgebend. Das Seeschifffahrtsamt kann ausnahmsweise Abweichungen von einzelnen, im ärztlichen Tauglichkeitszeugnis vorgesehenen Mindestanforderungen gewähren, wenn sie für die Ausübung einer Funktion an Bord nicht unerlässlich sind.[^85]
 
 <sup>3</sup> Die erste ärztliche Untersuchung hat vor der ersten Anmusterung an Bord eines schweizerischen Seeschiffes stattzufinden.
 
@@ -292,9 +351,9 @@ Das Schweizerische Seeschifffahrtsamt kann bei bereits eingetragenen und bei vor
 
 ###### Art. 18
 
-<sup>1</sup> Jeder Seemann muss mindestens alle zwei Jahre ärztlich untersucht werden. Für Jugendliche unter 18 Jahren hat jedes Jahr eine Untersuchung stattzufinden.[^77]
+<sup>1</sup> Jeder Seemann muss mindestens alle zwei Jahre ärztlich untersucht werden. Für Jugendliche unter 18 Jahren hat jedes Jahr eine Untersuchung stattzufinden.[^86]
 
-<sup>2</sup> …[^78]
+<sup>2</sup> …[^87]
 
 <sup>3</sup> Ausserdem hat eine erneute, den Umständen entsprechende ärztliche Untersuchung stattzufinden, wenn ein Seemann eine schwere Krankheit oder einen schweren Unfall erlitten hat, oder wenn er durch sein Verhalten an Bord zur Vermutung Anlass gibt, dass sein Hör‑, Seh- oder Farbenunterscheidungsvermögen abgenommen hat.
 
@@ -304,7 +363,7 @@ Das Schweizerische Seeschifffahrtsamt kann bei bereits eingetragenen und bei vor
 
 <sup>1</sup> In dringenden Fällen kann ein schweizerisches Konsulat, und wenn ein solches nicht erreichbar ist, die zuständige lokale Behörde die Anmusterung eines Seemannes ohne vorgängige ärztliche Untersuchung gestatten, sofern diese im nächsten Hafen, den das Seeschiff anläuft, nachgeholt wird.
 
-<sup>2</sup> Wird einem Seemann nach erfolgter Untersuchung das ärztliche Tauglichkeitszeugnis verweigert, so kann er verlangen, auf seine Kosten durch einen oder mehrere unabhängige Ärzte erneut untersucht zu werden.[^79]
+<sup>2</sup> Wird einem Seemann nach erfolgter Untersuchung das ärztliche Tauglichkeitszeugnis verweigert, so kann er verlangen, auf seine Kosten durch einen oder mehrere unabhängige Ärzte erneut untersucht zu werden.[^88]
 
 ## III. Schweizerische Fähigkeitsausweise
 
@@ -312,21 +371,21 @@ Das Schweizerische Seeschifffahrtsamt kann bei bereits eingetragenen und bei vor
 
 ###### Art. 20
 
-<sup>1</sup> Das Schweizerische Seeschifffahrtsamt stellt für Kapitäne und Offiziere des Deck- und Maschinendienstes, für Rettungsbootsleute sowie für Schiffsleute, die Brückenwache gehen, und das BAKOM für die Funker an Bord eines Seeschiffes schweizerische Fähigkeitsausweise aus, wenn die erforderlichen Bedingungen erfüllt sind.[^80]
+<sup>1</sup> Das Schweizerische Seeschifffahrtsamt stellt für Kapitäne und Offiziere des Deck- und Maschinendienstes, für Rettungsbootsleute sowie für Schiffsleute, die Brückenwache gehen, und das BAKOM für die Funker an Bord eines Seeschiffes schweizerische Fähigkeitsausweise aus, wenn die erforderlichen Bedingungen erfüllt sind.[^89]
 
-<sup>2</sup> Schweizerische Fähigkeitsausweise können auch ausländischen Staatsangehörigen, die an Bord schweizerischer Seeschiffe beschäftigt sind, ausgestellt werden, sofern sie solche für die Ausübung ihrer Tätigkeit an Bord nachweislich benötigen.[^81]
+<sup>2</sup> Schweizerische Fähigkeitsausweise können auch ausländischen Staatsangehörigen, die an Bord schweizerischer Seeschiffe beschäftigt sind, ausgestellt werden, sofern sie solche für die Ausübung ihrer Tätigkeit an Bord nachweislich benötigen.[^90]
 
 <sup>3</sup> Wer einen schweizerischen Fähigkeitsausweis erwerben will, hat sich darüber auszuweisen, dass er das vorgeschriebene Mindestalter erreicht, die erforderliche Prüfung bestanden und an Bord eines Seeschiffes während der vorgesehenen Fahrzeit Dienst geleistet hat. Die vorgeschriebenen Bedingungen gelten nur für die grosse Fahrt. Für beschränkte Fahrgebiete setzt das Schweizerische Seeschifffahrtsamt im Einzelfalle unter Berücksichtigung der in den Ausbildungsländern geltenden Bestimmungen die erforderlichen leichteren Bedingungen fest.
 
-<sup>4</sup> In begründeten Fällen kann das Schweizerische Seeschifffahrtsamt einen zeitlich befristeten, provisorischen Fähigkeitsausweis ausstellen. Es beachtet dabei die Regeln der anwendbaren internationalen Übereinkommen.[^82]
+<sup>4</sup> In begründeten Fällen kann das Schweizerische Seeschifffahrtsamt einen zeitlich befristeten, provisorischen Fähigkeitsausweis ausstellen. Es beachtet dabei die Regeln der anwendbaren internationalen Übereinkommen.[^91]
 
 ### 2. Mindestalter und Prüfung
 
 ###### Art. 21
 
-<sup>1</sup> Das Mindestalter beträgt für den Kapitän und den ersten Offizier des Maschinendienstes 23 Jahre, für den ersten Offizier des Deckdienstes und den zweiten Offizier des Maschinendienstes 21 Jahre und für alle weiteren Offiziere des Deck- und Maschinendienstes sowie für den Funker 20 Jahre.[^83]
+<sup>1</sup> Das Mindestalter beträgt für den Kapitän und den ersten Offizier des Maschinendienstes 23 Jahre, für den ersten Offizier des Deckdienstes und den zweiten Offizier des Maschinendienstes 21 Jahre und für alle weiteren Offiziere des Deck- und Maschinendienstes sowie für den Funker 20 Jahre.[^92]
 
-<sup>2</sup> Die Prüfung für den entsprechenden Dienstgrad ist an einer vom Schweizerischen Seeschifffahrtsamt anerkannten Seefahrtsschule zu bestehen, wobei die Prüfungsbedingungen dieser Schulen massgebend sind. Für Funker und Hilfsfunker wird die Prüfung vom BAKOM durchgeführt.[^84]
+<sup>2</sup> Die Prüfung für den entsprechenden Dienstgrad ist an einer vom Schweizerischen Seeschifffahrtsamt anerkannten Seefahrtsschule zu bestehen, wobei die Prüfungsbedingungen dieser Schulen massgebend sind. Für Funker und Hilfsfunker wird die Prüfung vom BAKOM durchgeführt.[^93]
 
 <sup>3</sup>
 
@@ -334,7 +393,7 @@ Der dritte und der vierte Offizier des Maschinendienstes brauchen keine Prüfung
 
 - a. eine an Land bestandene, zweckmässige Berufslehre;
 - b. eine Empfehlung des Reeders hinsichtlich ihrer Befähigung;
-- c. die Teilnahme an einem zugelassenen praktischen Brandbekämpfungskurs.[^85]
+- c. die Teilnahme an einem zugelassenen praktischen Brandbekämpfungskurs.[^94]
 
 ### 3. Mindestfahrzeit
 
@@ -347,7 +406,7 @@ Die Fahrzeit an Bord eines Seeschiffes, die für den Erwerb eines Fähigkeitszeu
 - – für den Fähigkeitsausweis als Kapitän: Ein Jahr als erster oder zwei Jahre als zweiter Offizier des Deckdienstes;
 - – für den Fähigkeitsausweis als erster Offizier des Deckdienstes: Ein Jahr als selbständig wachegehender dritter Offizier des Deckdienstes;
 - – für den Fähigkeitsausweis als zweiter Offizier des Deckdienstes: Vier Jahre Deckdienst, wovon ein Jahr als Vollmatrose, oder eineinhalb Jahre Deckdienst als Offiziersaspirant oder dritter Offizier;
-- – für den Fähigkeitsausweis als dritter Offizier des Deckdienstes: Zweieinhalb Jahre Deckdienst, wovon ein Jahr als Vollmatrose, oder ein Jahr Deckdienst als Offiziersaspirant.[^86]
+- – für den Fähigkeitsausweis als dritter Offizier des Deckdienstes: Zweieinhalb Jahre Deckdienst, wovon ein Jahr als Vollmatrose, oder ein Jahr Deckdienst als Offiziersaspirant.[^95]
 
 <sup>2</sup> Für die Offiziere des Maschinendienstes wird hinsichtlich des erforderlichen Werkdienstes und der Fahrzeit auf die Vorschriften des Ausbildungslandes oder Prüfungslandes abgestellt. Der dritte Offizier hat jedoch mindestens ein Jahr als vierter Offizier, und dieser mindestens ein Jahr als Hilfsmaschinist an Bord eines Seeschiffes tätig gewesen zu sein.
 
@@ -359,15 +418,15 @@ Die Fahrzeit an Bord eines Seeschiffes, die für den Erwerb eines Fähigkeitszeu
 
 ###### Art. 23
 
-<sup>1</sup> Die Normalarbeitszeit für wachegehende Offiziere und Seeleute des Deck‑, Maschinen- und Funkdienstes beträgt auf See und an Tagen der Ein- und Ausfahrt täglich acht Stunden, und zwar auch an Sonn- und gesetzlichen Feiertagen. Als gesetzliche Feiertage auf See und in den Häfen gelten der Neujahrstag, der Karfreitag, der Ostermontag, der Auffahrtstag, der Pfingstmontag, der Weihnachtstag und der Stephanstag.[^87]
+<sup>1</sup> Die Normalarbeitszeit für wachegehende Offiziere und Seeleute des Deck‑, Maschinen- und Funkdienstes beträgt auf See und an Tagen der Ein- und Ausfahrt täglich acht Stunden, und zwar auch an Sonn- und gesetzlichen Feiertagen. Als gesetzliche Feiertage auf See und in den Häfen gelten der Neujahrstag, der Karfreitag, der Ostermontag, der Auffahrtstag, der Pfingstmontag, der Weihnachtstag und der Stephanstag.[^96]
 
 <sup>2</sup> Auf See an einem Sonn- oder gesetzlichen Feiertag verbrachte Arbeitstage sind durch ebenso viele freie Tage in einem Hafen nach Weisung des Kapitäns auszugleichen. Ist dies aus Zeitmangel oder aus andern zwingenden Gründen nicht möglich, so ist für jeden nicht gewährten freien Tag eine Entschädigung in der Höhe eines Dreissigstels der vereinbarten monatlichen Grundheuer ohne Einrechnung einer Vergütung für Unterkunft und Verpflegung als Abgeltung zu bezahlen.
 
 <sup>3</sup> Im Hafen und auf der Reede beträgt die Normalarbeitszeit für Offiziere und Seeleute des Deck‑, Maschinen- und Funkdienstes vom Montag bis Freitag acht Stunden täglich und am Samstag fünf Stunden.
 
-<sup>4</sup> Pikettdienst an Sonn- und gesetzlichen Feiertagen und Nachtpikettdienst im Hafen und auf der Reede sind durch entsprechende Freizeit auszugleichen oder durch Zahlung einer im Heuervertrag aufgeführten Entschädigung abzugelten.[^88]
+<sup>4</sup> Pikettdienst an Sonn- und gesetzlichen Feiertagen und Nachtpikettdienst im Hafen und auf der Reede sind durch entsprechende Freizeit auszugleichen oder durch Zahlung einer im Heuervertrag aufgeführten Entschädigung abzugelten.[^97]
 
-<sup>5</sup> Im Hafen und auf der Reede ist Wachtdienst an Sonn- und gesetzlichen Feiertagen als Überzeit zu entschädigen; als Überzeit gilt auch Nachtwachdienst, wenn dabei die tägliche Arbeitsdauer nach Massgabe von Absatz 3 überschritten wird.[^89]
+<sup>5</sup> Im Hafen und auf der Reede ist Wachtdienst an Sonn- und gesetzlichen Feiertagen als Überzeit zu entschädigen; als Überzeit gilt auch Nachtwachdienst, wenn dabei die tägliche Arbeitsdauer nach Massgabe von Absatz 3 überschritten wird.[^98]
 
 #### b. Nicht wachegehende Seeleute des Deck- und Maschinendienstes
 
@@ -379,7 +438,7 @@ Die Fahrzeit an Bord eines Seeschiffes, die für den Erwerb eines Fähigkeitszeu
 
 <sup>3</sup> Im Hafen und auf der Reede beträgt die Normalarbeitszeit vom Montag bis Freitag acht Stunden täglich und am Samstag fünf Stunden.
 
-<sup>4</sup> Für den Pikettdienst oder den Wachtdienst im Hafen und auf der Reede an Sonn- und gesetzlichen Feiertagen sowie während der Nacht gelten die Bestimmungen von Artikel 23 Absätze 4 und 5.[^90]
+<sup>4</sup> Für den Pikettdienst oder den Wachtdienst im Hafen und auf der Reede an Sonn- und gesetzlichen Feiertagen sowie während der Nacht gelten die Bestimmungen von Artikel 23 Absätze 4 und 5.[^99]
 
 #### c. Seeleute des allgemeinen Dienstes
 
@@ -387,7 +446,7 @@ Die Fahrzeit an Bord eines Seeschiffes, die für den Erwerb eines Fähigkeitszeu
 
 <sup>1</sup> Die Normalarbeitszeit des allgemeinen Dienstes beträgt an Werktagen sowie an Sonn- und Feiertagen täglich neun Stunden, gleichgültig ob sich das Schiff auf See, im Hafen, oder auf der Reede befindet. An Sonn- und gesetzlichen Feiertagen soll jedoch in der Regel nur die für die Bedienung und Verpflegung der Schiffsbesatzung und allfälliger Passagiere erforderliche Arbeit verrichtet werden.
 
-<sup>2</sup> Für die an Sonntagen geleistete Arbeit hat der Seemann des allgemeinen Dienstes Anspruch auf mindestens zwei freie Tage in jedem Monat. Ausserdem ist dem Seemann für die an jedem gesetzlichen Feiertag geleistete Arbeit ein freier Tag zu gewähren.[^91]
+<sup>2</sup> Für die an Sonntagen geleistete Arbeit hat der Seemann des allgemeinen Dienstes Anspruch auf mindestens zwei freie Tage in jedem Monat. Ausserdem ist dem Seemann für die an jedem gesetzlichen Feiertag geleistete Arbeit ein freier Tag zu gewähren.[^100]
 
 <sup>3</sup> Die freien Tage sind in einem Hafen nach Weisung des Kapitäns zu gewähren. Ist dies aus Zeitmangel oder andern zwingenden Gründen nicht möglich, so ist für jeden nicht gewährten freien Tag eine Entschädigung in der Höhe eines Dreissigstels der vereinbarten monatlichen Grundheuer, ohne Einrechnung der Vergütung für Unterkunft und Verpflegung, als Abgeltung zu bezahlen.
 
@@ -399,11 +458,11 @@ Die Fahrzeit an Bord eines Seeschiffes, die für den Erwerb eines Fähigkeitszeu
 
 <sup>1</sup> Der Dienst der Offiziere und Seeleute des Deck- und Maschinendienstes auf See und auf grosser Fahrt wird täglich in drei Wachen eingeteilt.
 
-<sup>2</sup> In der grossen Küstenfahrt darf auf Seeschiffen bis zu 1000 Bruttoregistertonnen (BRT), auf welchen wegen Raummangels eine dritte Wache nicht untergebracht werden kann, der Dienst in zwei Wachen eingeteilt werden. Auf allen Seeschiffen in der grossen Küstenfahrt sowie auf Seeschiffen bis zu 4000 BRT unabhängig vom Fahrtgebiet kann der Kapitän in den Wachdienst einbezogen werden. Als grosse Küstenfahrt gilt die Fahrt zwischen allen Häfen Europas und den Häfen des Mittelländischen und des Schwarzen Meeres sowie die Fahrten ähnlicher Art in überseeischen Gewässern.[^92]
+<sup>2</sup> In der grossen Küstenfahrt darf auf Seeschiffen bis zu 1000 Bruttoregistertonnen (BRT), auf welchen wegen Raummangels eine dritte Wache nicht untergebracht werden kann, der Dienst in zwei Wachen eingeteilt werden. Auf allen Seeschiffen in der grossen Küstenfahrt sowie auf Seeschiffen bis zu 4000 BRT unabhängig vom Fahrtgebiet kann der Kapitän in den Wachdienst einbezogen werden. Als grosse Küstenfahrt gilt die Fahrt zwischen allen Häfen Europas und den Häfen des Mittelländischen und des Schwarzen Meeres sowie die Fahrten ähnlicher Art in überseeischen Gewässern.[^101]
 
 <sup>3</sup> Die nicht in Wachen eingeteilten Seeleute sowie die Seeleute des allgemeinen Dienstes leisten auf See ihre Arbeitsstunden innerhalb einer Zeitspanne von 13 aufeinander folgenden Stunden.
 
-<sup>4</sup> Die Funker leisten auf See täglich acht Stunden Wachdienst nach den Bestimmungen des Radioreglements vom 17. November 1995[^93], das die Konstitution der Internationalen Fernmeldeunion vom 22. Dezember 1992[^94] und die Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992[^95] ergänzt. Ist das Schiff mit zusätzlichen automatischen Funkanlagen ausgerüstet, so kann das Schweizerische Seeschifffahrtsamt nach Anhören der beteiligten Kreise den Funker vom Wachdienst befreien. Nach Beendigung der allfälligen Instandstellungsarbeiten an den elektronischen Anlagen dürfen die Funker vom Kapitän zu Schreibarbeiten oder andern administrativen Arbeiten herangezogen werden.[^96]
+<sup>4</sup> Die Funker leisten auf See täglich acht Stunden Wachdienst nach den Bestimmungen des Radioreglements vom 17. November 1995[^102], das die Konstitution der Internationalen Fernmeldeunion vom 22. Dezember 1992[^103] und die Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992[^104] ergänzt. Ist das Schiff mit zusätzlichen automatischen Funkanlagen ausgerüstet, so kann das Schweizerische Seeschifffahrtsamt nach Anhören der beteiligten Kreise den Funker vom Wachdienst befreien. Nach Beendigung der allfälligen Instandstellungsarbeiten an den elektronischen Anlagen dürfen die Funker vom Kapitän zu Schreibarbeiten oder andern administrativen Arbeiten herangezogen werden.[^105]
 
 #### b. im Hafen und auf der Reede
 
@@ -415,7 +474,7 @@ Die Fahrzeit an Bord eines Seeschiffes, die für den Erwerb eines Fähigkeitszeu
 
 #### c. Arbeit Jugendlicher
 
-###### Art. 28[^97]
+###### Art. 28[^106]
 
 Personen unter 18 Jahren dürfen nicht zur Nachtarbeit herangezogen werden; als Nacht gilt die Zeit von 9 Uhr abends bis 6 Uhr morgens.
 
@@ -433,7 +492,7 @@ Soweit in dieser Verordnung keine Regelung vorgesehen ist, bestimmt der Kapitän
 
 <sup>1</sup> Der Kapitän kann in besonderen Fällen die Arbeitszeiten verlängern, insbesondere wenn dies im Interesse des Schiffes, der Ladung und der sich an Bord befindenden Personen unumgänglich ist. Die Offiziere und Seeleute sind verpflichtet, die vom Kapitän angeordnete Überzeitarbeit zu leisten.
 
-<sup>2</sup> Überzeitarbeit ist nach Möglichkeit zu vermeiden und soll in der Regel täglich nicht mehr als 4 Stunden betragen; jeder Seemann soll innerhalb von 24 Stunden über eine Mindestruhezeit von 10 Stunden verfügen, davon 6 Stunden am Stück.[^98]
+<sup>2</sup> Überzeitarbeit ist nach Möglichkeit zu vermeiden und soll in der Regel täglich nicht mehr als 4 Stunden betragen; jeder Seemann soll innerhalb von 24 Stunden über eine Mindestruhezeit von 10 Stunden verfügen, davon 6 Stunden am Stück.[^107]
 
 #### b. Entschädigungspflicht
 
@@ -453,9 +512,9 @@ Folgende Arbeiten, welche vom Kapitän auch ausserhalb der Normalarbeitszeit ang
 - – die für die normale Ablösung der Wachen erforderliche Zeit;
 - – die persönlichen Arbeiten jedes Seemannes für Unterhalt und Pflege der Schlafräume, Kleider und eigenen Effekten.
 
-<sup>3</sup> Der Heuervertrag kann für die gesamte Besatzung eine feste und einmalige Entschädigung für Überzeit vorsehen.[^99] Zusätzliche Arbeit im Sinne von Artikel 75 Absatz 1 des Seeschifffahrtsgesetzes fällt nicht unter diese Regelung.[^100]
+<sup>3</sup> Der Heuervertrag kann für die gesamte Besatzung eine feste und einmalige Entschädigung für Überzeit vorsehen.[^108] Zusätzliche Arbeit im Sinne von Artikel 75 Absatz 1 des Seeschifffahrtsgesetzes fällt nicht unter diese Regelung.[^109]
 
-<sup>4</sup> Die Heuer, die im Sinne von Artikel 75 Absatz 1 des Seeschifffahrtsgesetzes zur Verteilung kommt oder die zur Berechnung der Vergütungen für Hilfeleistung und Bergung im Sinne von Artikel 75 Absatz 2 herangezogen wird, ist die Grundheuer unter Ausschluss jeglicher anderer Entschädigung.[^101]
+<sup>4</sup> Die Heuer, die im Sinne von Artikel 75 Absatz 1 des Seeschifffahrtsgesetzes zur Verteilung kommt oder die zur Berechnung der Vergütungen für Hilfeleistung und Bergung im Sinne von Artikel 75 Absatz 2 herangezogen wird, ist die Grundheuer unter Ausschluss jeglicher anderer Entschädigung.[^110]
 
 ## V. Verpflegung der Seeleute an Bord
 
@@ -491,7 +550,7 @@ Der Reeder und der Kapitän sind dafür verantwortlich, dass jedes schweizerisch
 
 <sup>1</sup> Der Schiffskoch oder ein anderer, vom Kapitän bestimmter Seemann hat täglich über Art und Zusammensetzung der Mahlzeiten und allfällig zusätzlicher Verpflegung eine Kontrolle zu führen.
 
-<sup>2</sup> Der Kapitän oder ein anderer, von ihm bestimmter Seemann führt eine Kontrolle über sämtliche, im Laufe eines Monats oder einer Reise den Mitgliedern der Schiffsbesatzung verabreichten Nahrungsmittel nach Art und Menge. Diese Kontrolle ist vom Kapitän und vom Seemann, der sie geführt hat, zu unterzeichnen.[^102]
+<sup>2</sup> Der Kapitän oder ein anderer, von ihm bestimmter Seemann führt eine Kontrolle über sämtliche, im Laufe eines Monats oder einer Reise den Mitgliedern der Schiffsbesatzung verabreichten Nahrungsmittel nach Art und Menge. Diese Kontrolle ist vom Kapitän und vom Seemann, der sie geführt hat, zu unterzeichnen.[^111]
 
 <sup>3</sup> Die geführten Kontrollen sind auf Verlangen dem Schweizerischen Seeschifffahrtsamt zur Einsicht auszuhändigen.
 
@@ -511,17 +570,17 @@ Der Reeder und der Kapitän sind dafür verantwortlich, dass jedes schweizerisch
 
 <sup>1</sup> Beschwerden der Seeleute wegen Mängeln der Unterkunftsräume und der Verpflegung, wegen Nichteinhaltung der Vorschriften über das Mindestalter, die ärztliche Untersuchung, die Arbeitseinteilung, die Arbeitszeit und Überzeitarbeit, sind schriftlich beim Kapitän einzureichen. Der Kapitän hat im Schiffstagebuch eine bei ihm eingegangene Beschwerde zu vermerken und anzuführen, welche Untersuchungs- und Abhilfemassnahmen er getroffen hat.
 
-<sup>2</sup> Der Seemann kann überdies seine Beschwerde direkt beim Schweizerischen Seeschifffahrtsamt einreichen, namentlich wenn er der Ansicht ist, dass weder der Kapitän noch der Reeder die erforderlichen Abhilfemassnahmen getroffen haben.[^103]
+<sup>2</sup> Der Seemann kann überdies seine Beschwerde direkt beim Schweizerischen Seeschifffahrtsamt einreichen, namentlich wenn er der Ansicht ist, dass weder der Kapitän noch der Reeder die erforderlichen Abhilfemassnahmen getroffen haben.[^112]
 
-<sup>3</sup> Der Seemann kann bei einer Verletzung der Bestimmungen des Seearbeitsübereinkommen vom 23. Februar 2006[^104] über die Arbeitsbedingungen auf Hochseeschiffen direkt eine Beschwerde beim ermächtigten Bediensteten der Hafenbehörde in dem Hafen einreichen, den das Schiff angelaufen hat. In diesem können die betroffenen Arbeitnehmer- und Arbeitgeberorganisationen die Rechtshilfe nach Artikel 59 Absatz 3 des Seeschifffahrtsgesetzes vom 23. September 1953[^105] verlangen.[^106]
+<sup>3</sup> Der Seemann kann bei einer Verletzung der Bestimmungen des Seearbeitsübereinkommen vom 23. Februar 2006[^113] über die Arbeitsbedingungen auf Hochseeschiffen direkt eine Beschwerde beim ermächtigten Bediensteten der Hafenbehörde in dem Hafen einreichen, den das Schiff angelaufen hat. In diesem können die betroffenen Arbeitnehmer- und Arbeitgeberorganisationen die Rechtshilfe nach Artikel 59 Absatz 3 des Seeschifffahrtsgesetzes vom 23. September 1953[^114] verlangen.[^115]
 
 ## VII. Ferienanspruch der Seeleute
 
 ### 1. Umfang des Ferienanspruchs
 
-###### Art. 38[^107]
+###### Art. 38[^116]
 
-Der Mindestanspruch auf bezahlte Ferien bestimmt sich nach Artikel 329*a* des Obligationenrechts[^108].
+Der Mindestanspruch auf bezahlte Ferien bestimmt sich nach Artikel 329*a* des Obligationenrechts[^117].
 
 ### 2. Durchführung des Ferienanspruches
 
@@ -543,23 +602,23 @@ Der Mindestanspruch auf bezahlte Ferien bestimmt sich nach Artikel 329*a* des Ob
 
 <sup>2</sup> Die tägliche Verpflegungsentschädigung beträgt, sofern im Heuervertrag nichts anderes vereinbart worden ist, ebensoviel wie das für die Beiträge an die schweizerische Alters- und Hinterlassenenversicherung massgebliche Naturaleinkommen für einen Verpflegungstag in nichtlandwirtschaftlichen Berufen. Die Verpflegungsentschädigung ist vor Antritt der Ferien auszuzahlen.
 
-<sup>3</sup> Ein bei Eintritt eines Schiffbruchs bestehender Ferienanspruch darf auf die in Artikel 86 des Seeschifffahrtsgesetzes vorgesehene Periode, während welcher eine Arbeitslosenentschädigung auszurichten ist, nicht angerechnet werden. Die Entschädigung für Arbeitslosigkeit infolge Schiffbruches gemäss Artikel 86 des Seeschifffahrtsgesetzes entspricht der Grundheuer zuzüglich der Verpflegungsentschädigung.[^109]
+<sup>3</sup> Ein bei Eintritt eines Schiffbruchs bestehender Ferienanspruch darf auf die in Artikel 86 des Seeschifffahrtsgesetzes vorgesehene Periode, während welcher eine Arbeitslosenentschädigung auszurichten ist, nicht angerechnet werden. Die Entschädigung für Arbeitslosigkeit infolge Schiffbruches gemäss Artikel 86 des Seeschifffahrtsgesetzes entspricht der Grundheuer zuzüglich der Verpflegungsentschädigung.[^118]
 
 ## VIII. Kranken- und Unfallversicherung
 
 ### 1. Versicherungsträger
 
-###### Art. 41[^110]
+###### Art. 41[^119]
 
-<sup>1</sup> Die Versicherung gegen Krankheit und Berufsunfälle hat bei einer von der Eidgenössischen Finanzmarktaufsicht zum Geschäftsbetrieb in der Schweiz oder bei einer im Ausland zum dortigen Geschäftsbetrieb zugelassenen Versicherungsgesellschaft zu erfolgen. Verfügt der Reeder eines schweizerischen Seeschiffes für sein Personal über eine eigene Krankenkasse, die gemäss Bundesgesetz vom 18. März 1994[^111] über die Krankenversicherung vom Bund anerkannt ist, so ist diese für die vorgeschriebene Krankenversicherung zugelassen.
+<sup>1</sup> Die Versicherung gegen Krankheit und Berufsunfälle hat bei einer von der Eidgenössischen Finanzmarktaufsicht zum Geschäftsbetrieb in der Schweiz oder bei einer im Ausland zum dortigen Geschäftsbetrieb zugelassenen Versicherungsgesellschaft zu erfolgen. Verfügt der Reeder eines schweizerischen Seeschiffes für sein Personal über eine eigene Krankenkasse, die gemäss Bundesgesetz vom 18. März 1994[^120] über die Krankenversicherung vom Bund anerkannt ist, so ist diese für die vorgeschriebene Krankenversicherung zugelassen.
 
 <sup>2</sup> Jeder Reeder eines schweizerischen Seeschiffes hat dem Schweizerischen Seeschifffahrtsamt ein Doppel des Versicherungsvertrages einzusenden. Die Versicherungsgesellschaften sind verpflichtet, dem Schweizerischen Seeschifffahrtsamt von einer Auflösung oder einer Beendigung des Vertrages durch eingeschriebenen Brief Kenntnis zu geben.
 
 ### 2. Mindestleistungen; Mustervertrag
 
-###### Art. 42[^112]
+###### Art. 42[^121]
 
-<sup>1</sup> Die Mindestleistungen und die weiteren Bestimmungen, die der Versicherungsvertrag einer schweizerischen Versicherungsgesellschaft zu enthalten hat, um der Versicherungspflicht des Reeders gemäss Artikel 84 Absatz 3 des Seeschifffahrtsgesetzes zu genügen, werden nach Einladung der beteiligten Kreise zur Meinungsäusserung vom Bundesrat in einem Mustervertrag festgesetzt; dieser Mustervertrag wird der Verordnung im Anhang als Bestandteil beigefügt.[^113] Die Verträge der ausländischen Versicherungsgesellschaften müssen gleichwertig sein und die Verpflichtungen der Reeder betreffend die Arbeitsbedingungen auf Hochseeschiffen nach dem Seearbeitsübereinkommen vom 23. Februar 2006[^114] abdecken.
+<sup>1</sup> Die Mindestleistungen und die weiteren Bestimmungen, die der Versicherungsvertrag einer schweizerischen Versicherungsgesellschaft zu enthalten hat, um der Versicherungspflicht des Reeders gemäss Artikel 84 Absatz 3 des Seeschifffahrtsgesetzes zu genügen, werden nach Einladung der beteiligten Kreise zur Meinungsäusserung vom Bundesrat in einem Mustervertrag festgesetzt; dieser Mustervertrag wird der Verordnung im Anhang als Bestandteil beigefügt.[^122] Die Verträge der ausländischen Versicherungsgesellschaften müssen gleichwertig sein und die Verpflichtungen der Reeder betreffend die Arbeitsbedingungen auf Hochseeschiffen nach dem Seearbeitsübereinkommen vom 23. Februar 2006[^123] abdecken.
 
 <sup>2</sup> Die Vergütungen aus der Versicherung werden an eine allfällige Leistungspflicht des Versicherungsnehmers angerechnet.
 
@@ -569,13 +628,19 @@ Der Mindestanspruch auf bezahlte Ferien bestimmt sich nach Artikel 329*a* des Ob
 
 Als Berufsunfälle gelten alle Unfälle, die sich bei Ausübung einer dienstlichen Obliegenheit ereignen. Unfälle an Bord des Schiffes, beim Bootsverkehr von Schiff zu Schiff sowie vom Schiff zum Land und zurück gelten in allen Fällen als Berufsunfälle.
 
-### 4. …<sup>[^115]</sup>
+### 4. …<sup>[^124]</sup>
 
-# Fünfter Abschnitt<sup>[^116]</sup>: Haftungsbeträge
+## IX.[^125] Abweichung durch Vertragsabrede
+
+###### Art. 43a
+
+Von den Artikeln 23–31 und 38–40 abweichende Regelungen sind im Rahmen eines Gesamtarbeitsvertrags mit einer schweizerischen Arbeitnehmerorganisation möglich, soweit sie mit den Bestimmungen des Seearbeitsübereinkommens vom 23. Februar 2006[^126] und des Seeschifffahrtsgesetzes vereinbar sind.
+
+# Fünfter Abschnitt<sup>[^127]</sup>: Haftungsbeträge
 
 ## I. Beschränkung der Haftung des Frachtführers
 
-###### Art. 44[^117]
+###### Art. 44[^128]
 
 <sup>1</sup>
 
@@ -590,17 +655,17 @@ Die Haftung des Seefrachtführers wird nach Artikel 105 Absatz 3 des Seeschifffa
 
 ## II. …
 
-###### Art. 44a[^118]
+###### Art. 44a[^129]
 
-# Sechster Abschnitt[^119]: Verfahrensrechtliche Bestimmungen
+# Sechster Abschnitt[^130]: Verfahrensrechtliche Bestimmungen
 
-## Erster Unterabschnitt: Haftungsbeschränkung durch Einrichtung eines Haftungsfonds[^120]
+## Erster Unterabschnitt: Haftungsbeschränkung durch Einrichtung eines Haftungsfonds[^131]
 
 ### I. Eröffnung des Verfahrens
 
 #### 1. Antrag und richterlicher Beschluss
 
-###### Art. 45[^121]
+###### Art. 45[^132]
 
 <sup>1</sup> Der Reeder eines See- oder Binnenschiffes, der nach Artikel 49 Absatz 1 oder 126 Absatz 2 des Seeschifffahrtsgesetzes seine Haftung durch Errichtung eines oder mehrerer Haftungsfonds beschränken will, stellt dem Richter Antrag auf Eröffnung des Verfahrens und bezeichnet die Höhe der zu errichtenden Haftungsfonds sowie die Gläubiger, denen gegenüber er sich auf die Haftungsbeschränkung berufen will; er gibt den Grund und die Höhe der Forderungen an.
 
@@ -618,15 +683,15 @@ Die Haftung des Seefrachtführers wird nach Artikel 105 Absatz 3 des Seeschifffa
 
 <sup>2</sup> Der Lauf von Verjährungs- und Verwirkungsfristen wird bis zum Abschluss oder Einstellung des Verfahrens gehemmt.
 
-<sup>3</sup> Nach Errichtung der Haftungsfonds und nach Leistung des Kostenvorschusses sind Arreste und Pfändungen für Forderungen, auf die sich das Verfahren erstreckt, von Amtes wegen aufzuheben, soweit noch keine Verwertung stattgefunden hat.[^122]
+<sup>3</sup> Nach Errichtung der Haftungsfonds und nach Leistung des Kostenvorschusses sind Arreste und Pfändungen für Forderungen, auf die sich das Verfahren erstreckt, von Amtes wegen aufzuheben, soweit noch keine Verwertung stattgefunden hat.[^133]
 
 #### 3. Sachwalter
 
 ###### Art. 47
 
-<sup>1</sup> Der Sachwalter erlässt die erforderlichen Mitteilungen und Aufforderungen, erstellt für jeden Haftungsfonds den Kollokationsplan und die Verteilungsliste und verteilt die Haftungsbeträge unter die Gläubiger.[^123]
+<sup>1</sup> Der Sachwalter erlässt die erforderlichen Mitteilungen und Aufforderungen, erstellt für jeden Haftungsfonds den Kollokationsplan und die Verteilungsliste und verteilt die Haftungsbeträge unter die Gläubiger.[^134]
 
-<sup>2</sup> Gegen Verfügungen des Sachwalters kann innert zehn Tagen seit Kenntnisnahme bei der Aufsichtsbehörde gemäss den Artikeln 17 ff. des Schuldbetreibungs- und Konkursgesetzes[^124] Beschwerde geführt werden.
+<sup>2</sup> Gegen Verfügungen des Sachwalters kann innert zehn Tagen seit Kenntnisnahme bei der Aufsichtsbehörde gemäss den Artikeln 17 ff. des Schuldbetreibungs- und Konkursgesetzes[^135] Beschwerde geführt werden.
 
 <sup>3</sup> Die Mitteilungen und Aufforderungen des Sachwalters an die Gläubiger erfolgen mittels eingeschriebenem Brief. Ist der Wohnort eines Gläubigers unbekannt oder eine Zustellung durch die Post nicht möglich, so erfolgt eine öffentliche Bekanntmachung im Schweizerischen Handelsamtsblatt sowie gegebenenfalls in ausländischen Publikationsorganen. Wohnt ein Gläubiger im Ausland an unbekannter Adresse, so hat der Sachwalter der diplomatischen oder konsularischen Vertretung des betreffenden Landes von der öffentlichen Bekanntmachung Kenntnis zu geben.
 
@@ -641,41 +706,41 @@ Die Haftung des Seefrachtführers wird nach Artikel 105 Absatz 3 des Seeschifffa
 Die Mitteilung oder die öffentliche Bekanntmachung des Sachwalters hat zu enthalten:
 
 - a. Name und Wohnsitz des Reeders sowie Name, Staatsangehörigkeit und Registerort des Schiffes;
-- b.[^125] Höhe und Art der Berechnung der Haftungsfonds sowie Datum und Art der Leistung;
+- b.[^136] Höhe und Art der Berechnung der Haftungsfonds sowie Datum und Art der Leistung;
 - c. Unfallereignis oder Reise, auf welche sich die Forderungen der Gläubiger beziehen;
 - d. Betrag der Forderung des einzelnen Gläubigers gemäss Antrag des Reeders;
-- e.[^126] Hinweis, dass jeder Gläubiger binnen 60 Tagen seit Postaufgabe der Mitteilung oder seit der öffentlichen Bekanntmachung im Schweizerischen Handelsamtsblatt gegen den Reeder Klage auf Errichtung höherer Haftungsfonds einreichen kann, widrigenfalls die vom Reeder errichteten Haftungsfonds als anerkannt gelten;
+- e.[^137] Hinweis, dass jeder Gläubiger binnen 60 Tagen seit Postaufgabe der Mitteilung oder seit der öffentlichen Bekanntmachung im Schweizerischen Handelsamtsblatt gegen den Reeder Klage auf Errichtung höherer Haftungsfonds einreichen kann, widrigenfalls die vom Reeder errichteten Haftungsfonds als anerkannt gelten;
 - f. Aufforderung an die Gläubiger, binnen derselben Fristen zu ihren vom Reeder in das Verfahren einbezogenen Forderungen Stellung zu nehmen, widrigenfalls der vom Reeder angemeldete Betrag dem Verfahren unterworfen wird;
 - g. Hinweis auf die Verwirkungsbestimmungen der Artikel 49 und 52 dieser Verordnung;
 - h. Name und Adresse des Sachwalters.
 
-<sup>3</sup> Auf Antrag des Reeders hat der Sachwalter in öffentlicher Bekanntmachung auch weitere, dem Reeder nicht bekannte oder von ihm nicht genannte Gläubiger aufzufordern, ihre Forderungen, für die sie aus einem Haftungsfonds befriedigt werden sollen, innert der Frist nach Absatz 2 Buchstabe *e* unter Einlegung der Beweismittel anzumelden.[^127]
+<sup>3</sup> Auf Antrag des Reeders hat der Sachwalter in öffentlicher Bekanntmachung auch weitere, dem Reeder nicht bekannte oder von ihm nicht genannte Gläubiger aufzufordern, ihre Forderungen, für die sie aus einem Haftungsfonds befriedigt werden sollen, innert der Frist nach Absatz 2 Buchstabe *e* unter Einlegung der Beweismittel anzumelden.[^138]
 
-### II. Feststellung der Haftungsfonds<sup>[^128]</sup>
+### II. Feststellung der Haftungsfonds<sup>[^139]</sup>
 
 #### 1. Gerichtliche Beurteilung auf Antrag des Gläubigers
 
-###### Art. 49[^129]
+###### Art. 49[^140]
 
-<sup>1</sup> Der Gläubiger, auf dessen Forderung sich das Verfahren erstreckt, kann binnen 60 Tagen seit Postaufgabe der Mitteilung des Sachwalters über die Eröffnung des Verfahrens oder seit der öffentlichen Bekanntmachung im Schweizerischen Handelsamtsblatt, wenn keine persönliche Mitteilung erfolgt ist, beim Richter auf Feststellung höherer als der vom Reeder errichteten Haftungsfonds klagen, widrigenfalls diese als anerkannt gelten.[^130]
+<sup>1</sup> Der Gläubiger, auf dessen Forderung sich das Verfahren erstreckt, kann binnen 60 Tagen seit Postaufgabe der Mitteilung des Sachwalters über die Eröffnung des Verfahrens oder seit der öffentlichen Bekanntmachung im Schweizerischen Handelsamtsblatt, wenn keine persönliche Mitteilung erfolgt ist, beim Richter auf Feststellung höherer als der vom Reeder errichteten Haftungsfonds klagen, widrigenfalls diese als anerkannt gelten.[^141]
 
-<sup>2</sup> Obsiegt der klagende Gläubiger, so fällt ihm der Mehrbetrag des Haftungsfonds bis zur Höhe seiner Forderung mit Einschluss seiner Prozesskosten zu.[^131] Ein übersteigender Betrag fällt an die übrigen Gläubiger. Haben mehrere Gläubiger gemeinsam geklagt, so erfolgt, vorbehältlich gegenteiliger Abrede, die Verteilung des Prozessergebnisses im Verhältnis der angemeldeten Forderungen.
+<sup>2</sup> Obsiegt der klagende Gläubiger, so fällt ihm der Mehrbetrag des Haftungsfonds bis zur Höhe seiner Forderung mit Einschluss seiner Prozesskosten zu.[^142] Ein übersteigender Betrag fällt an die übrigen Gläubiger. Haben mehrere Gläubiger gemeinsam geklagt, so erfolgt, vorbehältlich gegenteiliger Abrede, die Verteilung des Prozessergebnisses im Verhältnis der angemeldeten Forderungen.
 
-<sup>3</sup> Setzt der Richter einen höheren Haftungsfonds fest, so bestimmt er gleichzeitig die Art und Frist der Leistung.[^132]
+<sup>3</sup> Setzt der Richter einen höheren Haftungsfonds fest, so bestimmt er gleichzeitig die Art und Frist der Leistung.[^143]
 
-#### 2. Art der Errichtung und Berechnung der Haftungsfonds<sup>[^133]</sup>
+#### 2. Art der Errichtung und Berechnung der Haftungsfonds<sup>[^144]</sup>
 
 ###### Art. 50
 
-<sup>1</sup> Wer einen Haftungsfonds errichten will, hat diesen bei der kantonalen Depositenanstalt nach Anordnung des Richters zinsbringend zu hinterlegen. Anstelle der Hinterlegung kann der Richter eine unwiderrufliche Garantie einer schweizerischen Bank oder einer Versicherungsgesellschaft zugunsten des Gerichts vorsehen. In diesem Fall erhöht sich der sicherzustellende Haftungsbetrag um den Zins, der bei einer Hinterlegung erzielbar wäre. Der Richter kann bei hinreichenden Gründen die Frist für die Errichtung eines Haftungsfonds erstrecken.[^134]
+<sup>1</sup> Wer einen Haftungsfonds errichten will, hat diesen bei der kantonalen Depositenanstalt nach Anordnung des Richters zinsbringend zu hinterlegen. Anstelle der Hinterlegung kann der Richter eine unwiderrufliche Garantie einer schweizerischen Bank oder einer Versicherungsgesellschaft zugunsten des Gerichts vorsehen. In diesem Fall erhöht sich der sicherzustellende Haftungsbetrag um den Zins, der bei einer Hinterlegung erzielbar wäre. Der Richter kann bei hinreichenden Gründen die Frist für die Errichtung eines Haftungsfonds erstrecken.[^145]
 
-<sup>2</sup> Ist ein Haftungsfonds in Goldfranken, in besonderen Rechnungseinheiten oder in ausländischer Währung bestimmt, so findet eine Umrechnung in Schweizerfranken zu dem am Tage der Errichtung des Haftungsfonds geltenden Kurs statt.[^135]
+<sup>2</sup> Ist ein Haftungsfonds in Goldfranken, in besonderen Rechnungseinheiten oder in ausländischer Währung bestimmt, so findet eine Umrechnung in Schweizerfranken zu dem am Tage der Errichtung des Haftungsfonds geltenden Kurs statt.[^146]
 
 <sup>3</sup> Ist nach Massgabe des anwendbaren ausländischen Rechtes die Haftung des Reeders nach dem Wert des Schiffes beschränkt, oder haftet nur das Schiff selber, so ist für das Verfahren in der Schweiz der Wert des Schiffes festzustellen und dieser Betrag zu leisten.
 
-#### 3. Recht an den Haftungsfonds<sup>[^136]</sup>
+#### 3. Recht an den Haftungsfonds<sup>[^147]</sup>
 
-###### Art. 51[^137]
+###### Art. 51[^148]
 
 <sup>1</sup> Ein vom Reeder errichteter Haftungsfonds kann für andere Forderungen, die nicht aus diesem Fonds zu befriedigen sind, weder gepfändet noch verarrestiert werden.
 
@@ -691,15 +756,15 @@ Die Mitteilung oder die öffentliche Bekanntmachung des Sachwalters hat zu entha
 
 <sup>2</sup> Erfolgt innert dieser Frist keine schriftliche Erklärung des Gläubigers, so wird die Forderung in der vom Reeder angegebenen Höhe dem Verfahren unterworfen.
 
-<sup>3</sup> Die von den Gläubigern nach Artikel 48 Absatz 3 angemeldeten Forderungen sind dem gleichen Verfahren unterworfen wie die vom Reeder einbezogenen Forderungen, sofern der Reeder nicht innert 30 Tagen seit Mitteilung des Sachwalters Widerspruch erhebt.[^138]
+<sup>3</sup> Die von den Gläubigern nach Artikel 48 Absatz 3 angemeldeten Forderungen sind dem gleichen Verfahren unterworfen wie die vom Reeder einbezogenen Forderungen, sofern der Reeder nicht innert 30 Tagen seit Mitteilung des Sachwalters Widerspruch erhebt.[^149]
 
-<sup>4</sup> Ein Gläubiger, dessen Forderung dem Verfahren unterworfen wird, hat dadurch nicht auf die Geltendmachung der unbeschränkten Haftung wegen eigenen Verschuldens des Reeders verzichtet.[^139]
+<sup>4</sup> Ein Gläubiger, dessen Forderung dem Verfahren unterworfen wird, hat dadurch nicht auf die Geltendmachung der unbeschränkten Haftung wegen eigenen Verschuldens des Reeders verzichtet.[^150]
 
 #### 2. Fälligkeit und Berechnung der Forderungen
 
 ###### Art. 53
 
-<sup>1</sup> Die aus den einzelnen Haftungsfonds zu befriedigenden Forderungen werden mit dem Tage der Errichtung der Haftungsfonds fällig. Der Zinsenlauf hört mit diesem Tage auf.[^140]
+<sup>1</sup> Die aus den einzelnen Haftungsfonds zu befriedigenden Forderungen werden mit dem Tage der Errichtung der Haftungsfonds fällig. Der Zinsenlauf hört mit diesem Tage auf.[^151]
 
 <sup>2</sup> Forderungen in ausländischer Währung werden in Schweizerfranken zu dem am Tage der Eröffnung des Verfahrens geltenden Kurse umgerechnet.
 
@@ -707,7 +772,7 @@ Die Mitteilung oder die öffentliche Bekanntmachung des Sachwalters hat zu entha
 
 ###### Art. 54
 
-<sup>1</sup> Im Kollokationsplan für jeden Haftungsfonds sind die Forderungen, die aus dem Fonds zu befriedigen sind, entsprechend dem Verfahren nach Artikel 52 aufzunehmen. Die Kollokation erfolgt nach den Bestimmungen der nach Artikel 49 des Seeschifffahrtsgesetzes anwendbaren internationalen Übereinkommen.[^141]
+<sup>1</sup> Im Kollokationsplan für jeden Haftungsfonds sind die Forderungen, die aus dem Fonds zu befriedigen sind, entsprechend dem Verfahren nach Artikel 52 aufzunehmen. Die Kollokation erfolgt nach den Bestimmungen der nach Artikel 49 des Seeschifffahrtsgesetzes anwendbaren internationalen Übereinkommen.[^152]
 
 <sup>2</sup> Der Kollokationsplan wird beim Gericht während 60 Tagen zur Einsicht aufgelegt. Der Sachwalter macht die Auflegung im Schweizerischen Handelsamtsblatt öffentlich bekannt und stellt jedem Gläubiger unter Hinweis auf das Datum der Auflegung eine Abschrift des Kollokationsplanes zu.
 
@@ -717,9 +782,9 @@ Die Mitteilung oder die öffentliche Bekanntmachung des Sachwalters hat zu entha
 
 <sup>1</sup> Will ein Gläubiger die Forderung oder die Teilnahmeberechtigung eines andern Gläubigers bestreiten, so hat er binnen 60 Tagen seit der Auflegung des Kollokationsplanes gegen den andern Gläubiger Klage einzureichen.
 
-<sup>2</sup> Obsiegt der Kläger, so dient der Betrag, um welchen der Anteil des Beklagten an einem Haftungsfonds herabgesetzt wird, zur Befriedigung des Klägers bis zur vollen Deckung seiner Forderung mit Einschluss seiner Prozesskosten.[^142] Ein allfälliger Überschuss fällt an die übrigen Gläubiger. Haben mehrere Gläubiger gemeinsam geklagt, so findet Artikel 49 Absatz 2 Satz 2 entsprechende Anwendung.[^143]
+<sup>2</sup> Obsiegt der Kläger, so dient der Betrag, um welchen der Anteil des Beklagten an einem Haftungsfonds herabgesetzt wird, zur Befriedigung des Klägers bis zur vollen Deckung seiner Forderung mit Einschluss seiner Prozesskosten.[^153] Ein allfälliger Überschuss fällt an die übrigen Gläubiger. Haben mehrere Gläubiger gemeinsam geklagt, so findet Artikel 49 Absatz 2 Satz 2 entsprechende Anwendung.[^154]
 
-<sup>3</sup> Klagt der Gläubiger auf Feststellung, dass die angefochtene Forderung der Haftungsbeschränkung nicht unterliege oder nicht auf dieselben Haftungsfonds anzuweisen sei, so kann der Reeder im Prozess intervenieren.[^144]
+<sup>3</sup> Klagt der Gläubiger auf Feststellung, dass die angefochtene Forderung der Haftungsbeschränkung nicht unterliege oder nicht auf dieselben Haftungsfonds anzuweisen sei, so kann der Reeder im Prozess intervenieren.[^155]
 
 <sup>4</sup> Das Urteil wirkt sich für und gegen den Reeder und für und gegen alle beteiligten Gläubiger aus.
 
@@ -733,7 +798,7 @@ Die Mitteilung oder die öffentliche Bekanntmachung des Sachwalters hat zu entha
 
 #### 6. Verrechnung mit Forderungen des Reeders
 
-###### Art. 57[^145]
+###### Art. 57[^156]
 
 <sup>1</sup> Für die Verrechnung gegenseitiger Forderungen, die aus dem gleichen Ereignis entstanden sind, und für die vor Eröffnung des Verfahrens erfolgte Tilgung von Forderungen durch Verrechnung finden die Bestimmungen der nach Artikel 49 des Seeschifffahrtsgesetzes anwendbaren internationalen Übereinkommen Anwendung.
 
@@ -741,13 +806,13 @@ Die Mitteilung oder die öffentliche Bekanntmachung des Sachwalters hat zu entha
 
 <sup>3</sup> Bestreitet ein durch Verrechnung betroffener Gläubiger die Rechte des Reeders, so hat der Sachwalter den streitigen Anteil an den Haftungsfonds zuhanden des Berechtigten gerichtlich zu hinterlegen.
 
-### IV. Verteilung der Haftungsfonds<sup>[^146]</sup>
+### IV. Verteilung der Haftungsfonds<sup>[^157]</sup>
 
 #### 1. Verteilungsliste
 
 ###### Art. 58
 
-<sup>1</sup> Sobald über einen Haftungsfonds und die Forderungen der Gläubiger rechtskräftig entschieden ist, stellt der Sachwalter für jeden Haftungsfonds die Verteilungsliste auf.[^147]
+<sup>1</sup> Sobald über einen Haftungsfonds und die Forderungen der Gläubiger rechtskräftig entschieden ist, stellt der Sachwalter für jeden Haftungsfonds die Verteilungsliste auf.[^158]
 
 <sup>2</sup> Die Verteilungsliste ist während 30 Tagen beim Gericht zur Einsicht aufzulegen. Der Sachwalter gibt jedem Gläubiger die Auflegung bekannt und stellt ihm einen Auszug über sein Betreffnis zu.
 
@@ -763,37 +828,37 @@ Die Mitteilung oder die öffentliche Bekanntmachung des Sachwalters hat zu entha
 
 #### 3. Untergang der Forderungen
 
-###### Art. 60[^148]
+###### Art. 60[^159]
 
-<sup>1</sup> Mit der Auszahlung des dem Gläubiger zufallenden Anteils an den Haftungsfonds ist dessen Forderung untergegangen. Vorbehalten bleibt die Geltendmachung der unbeschränkten Haftung nach den Bestimmungen der nach Artikel 49 des Seeschifffahrtsgesetzes anzuwendenden internationalen Übereinkommen.[^149]
+<sup>1</sup> Mit der Auszahlung des dem Gläubiger zufallenden Anteils an den Haftungsfonds ist dessen Forderung untergegangen. Vorbehalten bleibt die Geltendmachung der unbeschränkten Haftung nach den Bestimmungen der nach Artikel 49 des Seeschifffahrtsgesetzes anzuwendenden internationalen Übereinkommen.[^160]
 
-<sup>2</sup> Der Reeder kann sich auf die gesetzliche Haftungsbeschränkung gegenüber einer Forderung eines Gläubigers auch ausserhalb dieses Verfahrens berufen, wobei er jedoch der besonderen, an die Errichtung der Haftungsfonds geknüpften Vorteile nicht teilhaftig wird.[^150]
+<sup>2</sup> Der Reeder kann sich auf die gesetzliche Haftungsbeschränkung gegenüber einer Forderung eines Gläubigers auch ausserhalb dieses Verfahrens berufen, wobei er jedoch der besonderen, an die Errichtung der Haftungsfonds geknüpften Vorteile nicht teilhaftig wird.[^161]
 
 ### V. Abschluss oder Einstellung des Verfahrens
 
-###### Art. 61[^151]
+###### Art. 61[^162]
 
-<sup>1</sup> Nach der Verteilung der Haftungsfonds legt der Sachwalter dem Richter einen Schlussbericht vor.[^152] Findet der Richter, dass das Verfahren vollständig durchgeführt sei, so erklärt er dieses für geschlossen.
+<sup>1</sup> Nach der Verteilung der Haftungsfonds legt der Sachwalter dem Richter einen Schlussbericht vor.[^163] Findet der Richter, dass das Verfahren vollständig durchgeführt sei, so erklärt er dieses für geschlossen.
 
-<sup>2</sup> Leistet der Reeder die beantragten oder gerichtlich festgesetzten Haftungsfonds und den Kostenvorschuss nicht fristgemäss, so stellt der Richter das Verfahren ein.[^153] Der Sachwalter teilt die Einstellung den bereits vom Verfahren in Kenntnis gesetzten Gläubigern mit. Ein teilweise errichteter Haftungsfonds fällt nach Abzug der entstandenen Kosten an den Reeder zurück.
+<sup>2</sup> Leistet der Reeder die beantragten oder gerichtlich festgesetzten Haftungsfonds und den Kostenvorschuss nicht fristgemäss, so stellt der Richter das Verfahren ein.[^164] Der Sachwalter teilt die Einstellung den bereits vom Verfahren in Kenntnis gesetzten Gläubigern mit. Ein teilweise errichteter Haftungsfonds fällt nach Abzug der entstandenen Kosten an den Reeder zurück.
 
 ### VI. Gleichzeitige Verfahren im Ausland
 
-###### Art. 62[^154]
+###### Art. 62[^165]
 
-Wird der Reeder für Forderungen, auf die sich ein in der Schweiz eröffnetes Verfahren erstreckt, zugleich im Ausland belangt, so hat der Richter auf Antrag des Reeders die zur Durchsetzung der Haftungsbeschränkung geeigneten und einer gleichmässigen Befriedigung der Gläubiger dienenden Massnahmen und Vorkehren zu treffen. Der Richter kann insbesondere einen Haftungsfonds herabsetzen oder den Anteil eines Gläubigers an einem Haftungsfonds insoweit dem Reeder zuweisen, als die Forderung des Gläubigers im Ausland befriedigt wird.[^155]
+Wird der Reeder für Forderungen, auf die sich ein in der Schweiz eröffnetes Verfahren erstreckt, zugleich im Ausland belangt, so hat der Richter auf Antrag des Reeders die zur Durchsetzung der Haftungsbeschränkung geeigneten und einer gleichmässigen Befriedigung der Gläubiger dienenden Massnahmen und Vorkehren zu treffen. Der Richter kann insbesondere einen Haftungsfonds herabsetzen oder den Anteil eines Gläubigers an einem Haftungsfonds insoweit dem Reeder zuweisen, als die Forderung des Gläubigers im Ausland befriedigt wird.[^166]
 
 ## Zweiter Unterabschnitt: Die gerichtliche Bestätigung einer Dispache
 
-### I.<sup>[^156]</sup> Anwendbares Recht
+### I.<sup>[^167]</sup> Anwendbares Recht
 
 ###### Art. 63
 
 Für die Havarie-Grosse gelten die Bestimmungen der York-Antwerpener Regeln in der Fassung von Anhang IV zu dieser Verordnung.
 
-### II. Aufstellung der Dispache<sup>[^157]</sup>
+### II. Aufstellung der Dispache<sup>[^168]</sup>
 
-###### Art. 63a[^158]
+###### Art. 63a[^169]
 
 <sup>1</sup> Im Falle einer Havarie-Grosse eines See- oder Binnenschiffes wird die Dispache von einem Sachverständigen (Dispacheur) aufgemacht, der entweder von der zuständigen Behörde des Ortes, wo die Dispache aufzumachen ist, ernannt, oder vom Reeder oder Kapitän bezeichnet, oder durch Vereinbarung der an der Havarie-Grosse Beteiligten bestimmt wird.
 
@@ -803,7 +868,7 @@ Für die Havarie-Grosse gelten die Bestimmungen der York-Antwerpener Regeln in d
 
 <sup>4</sup> Wird die Bezeichnung des Dispacheurs oder die Aufstellung der Dispache in der Schweiz ungebührlich verzögert, so kann jeder Beteiligte dem Richter die Bezeichnung eines Dispacheurs oder die Abberufung des säumigen Dispacheurs beantragen.
 
-### III. Bestätigung der Dispache<sup>[^159]</sup>
+### III. Bestätigung der Dispache<sup>[^170]</sup>
 
 #### 1. Antrag der Beteiligten
 
@@ -811,11 +876,11 @@ Für die Havarie-Grosse gelten die Bestimmungen der York-Antwerpener Regeln in d
 
 <sup>1</sup> Jeder an der Havarie-Grosse Beteiligte ist berechtigt die gerichtliche Bestätigung einer Dispache gegenüber andern Beteiligten zu beantragen. Im Antrag sind diejenigen Beteiligten zu bezeichnen, denen gegenüber die gerichtliche Bestätigung verlangt wird.
 
-<sup>2</sup> Wenn die Voraussetzungen der Havarie-Grosse nicht offensichtlich fehlen, setzt der Richter für den Antragsteller und die von diesen bezeichneten Beteiligten eine öffentliche Verhandlung an, zu der auch der Dispacheur zu laden ist. Die Verhandlung findet frühestens 10 Tage seit der Vorladung statt.
+<sup>2</sup> Wenn die Voraussetzungen der Havarie-Grosse nicht offensichtlich fehlen, setzt der Richter für den Antragsteller und die von diesen bezeichneten Beteiligten eine öffentliche Verhandlung an, zu der auch der Dispacheur zu laden ist. Die Verhandlung findet frühestens dreissig Tage seit der Vorladung statt.
 
 <sup>3</sup> Die Vorladung hat den Hinweis zu enthalten, dass, wenn der vorgeladene Beteiligte weder an der Verhandlung erscheint, noch vorher beim Richter schriftlich Einsprache erhebt, sein Einverständnis mit der Dispache angenommen wird.
 
-<sup>4</sup> Die Zuständigkeit der schweizerischen Behörden für die gerichtliche Bestätigung einer Dispache ist gegeben, wenn die zu bestätigende Dispache in der Schweiz aufgemacht worden ist, oder wenn der antragstellende oder belangte Beteiligte an der Havarie-Grosse in der Schweiz seinen Wohnsitz hat.[^160]
+<sup>4</sup> Die Zuständigkeit der schweizerischen Behörden für die gerichtliche Bestätigung einer Dispache ist gegeben, wenn die zu bestätigende Dispache in der Schweiz aufgemacht worden ist, oder wenn der antragstellende oder belangte Beteiligte an der Havarie-Grosse in der Schweiz seinen Wohnsitz hat.[^171]
 
 #### 2. Gütliche Erledigung einer Einsprache
 
@@ -867,9 +932,9 @@ Für die Havarie-Grosse gelten die Bestimmungen der York-Antwerpener Regeln in d
 
 ###### Art. 70
 
-<sup>1</sup> Soweit im Seeschifffahrtsgesetz und in dieser Verordnung keine besonderen Vorschriften über das Verfahren enthalten sind, gelten sinngemäss die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes[^161] und die dazugehörenden Verordnungen und Weisungen.
+<sup>1</sup> Soweit im Seeschifffahrtsgesetz und in dieser Verordnung keine besonderen Vorschriften über das Verfahren enthalten sind, gelten sinngemäss die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes[^172] und die dazugehörenden Verordnungen und Weisungen.
 
-<sup>2</sup> Der für das Verfahren auf Haftungsbeschränkung durch Errichtung von Haftungsfonds verwendete Ausdruck Reeder gilt sinngemäss auch für alle weiteren Personen, die sich nach den Artikeln 49 und 126 Absatz 2 des Seeschifffahrtsgesetzes und den darin bezeichneten internationalen Übereinkommen auf die Haftungsbeschränkung berufen.[^162]
+<sup>2</sup> Der für das Verfahren auf Haftungsbeschränkung durch Errichtung von Haftungsfonds verwendete Ausdruck Reeder gilt sinngemäss auch für alle weiteren Personen, die sich nach den Artikeln 49 und 126 Absatz 2 des Seeschifffahrtsgesetzes und den darin bezeichneten internationalen Übereinkommen auf die Haftungsbeschränkung berufen.[^173]
 
 ### II. Richterliche Behörden
 
@@ -877,7 +942,7 @@ Für die Havarie-Grosse gelten die Bestimmungen der York-Antwerpener Regeln in d
 
 <sup>1</sup> Der Kanton Basel-Stadt bezeichnet die richterlichen Behörden, welche für die in dieser Verordnung dem Richter zugewiesenen Entscheidungen und Beschlüsse zuständig sind. Er stellt die erforderlichen Prozessbestimmungen für die Verfahren und den Gebührentarif auf.
 
-<sup>2</sup> Eine Verletzung der Bestimmungen der Artikel 46 und 51 in einem Betreibungsverfahren ist durch Beschwerde gemäss den Artikeln 17 ff. des Schuldbetreibungs- und Konkursgesetzes[^163] zu rügen.
+<sup>2</sup> Eine Verletzung der Bestimmungen der Artikel 46 und 51 in einem Betreibungsverfahren ist durch Beschwerde gemäss den Artikeln 17 ff. des Schuldbetreibungs- und Konkursgesetzes[^174] zu rügen.
 
 ### III. Schiedsgerichtliche Erledigung
 
@@ -887,7 +952,7 @@ Für die Havarie-Grosse gelten die Bestimmungen der York-Antwerpener Regeln in d
 
 <sup>2</sup> Die Klagfristen sind eingehalten, wenn innerhalb der vorgeschriebenen Frist der Schiedsvertrag unterzeichnet worden ist, die Klagpartei ihren Schiedsrichter ernannt und die Gegenpartei um Ernennung ihres Schiedsrichters aufgefordert oder gegebenenfalls Antrag auf Bezeichnung des Einzelschiedsrichters gestellt hat. Von diesem Zeitpunkt an läuft eine weitere Frist von 30 Tagen, binnen welcher die Klage beim Schiedsgericht einzureichen ist, widrigenfalls die Klagfrist als versäumt gilt.
 
-# Siebter Abschnitt<sup>[^164]</sup>: Schlussbestimmungen
+# Siebter Abschnitt<sup>[^175]</sup>: Schlussbestimmungen
 
 ## Inkrafttreten
 
@@ -899,7 +964,7 @@ Anhang I
 
 (Art. 9 Abs. 1)
 
-# Regeln zur Verhütung von Zusammenstössen auf See[^165]
+# Regeln zur Verhütung von Zusammenstössen auf See[^176]
 
 Anhang II
 
@@ -907,7 +972,7 @@ Anhang III
 
 (Art. 42)
 
-# Mustervertrag für die Versicherung von Schiffsbesatzungen <br>in der Seeschifffahrt<sup>[^166]</sup>
+# Mustervertrag für die Versicherung von Schiffsbesatzungen <br>in der Seeschifffahrt<sup>[^177]</sup>
 
 Vom Bundesrat genehmigt am 23. November 1965
 
@@ -971,20 +1036,20 @@ Nicht versichert sind:
 
 ###### Art. 6
 
-<sup>1</sup> Die Höhe der Versicherungsleistungen richtet sich ausschliesslich nach den massgebenden Bestimmungen des Bundesgesetzes vom 13. Juni 1911[^167] über die Kranken- und Unfallversicherung (KUVG) unter Vorbehalt von Absatz 2 hienach. In Fällen, die in diesem Gesetze nicht eindeutig geregelt sind, ist die Praxis der SUVA massgebend.
+<sup>1</sup> Die Höhe der Versicherungsleistungen richtet sich ausschliesslich nach den massgebenden Bestimmungen des Bundesgesetzes vom 13. Juni 1911[^178] über die Kranken- und Unfallversicherung (KUVG) unter Vorbehalt von Absatz 2 hienach. In Fällen, die in diesem Gesetze nicht eindeutig geregelt sind, ist die Praxis der SUVA massgebend.
 
 <sup>2</sup>
 
 In Abänderung:
 
-- a. von Artikel 74 KUVG[^168] beträgt das Krankengeld (Taggeld) 100 Prozent des anrechenbaren Lohnbetrages laut Buchstabe d;
-- b. von Artikel 77 KUVG[^169] beträgt die Invalidenrente bei gänzlicher Erwerbsunfähigkeit 100 Prozent des gemäss Buchstabe d anrechenbaren Lohnbetrages. Bei nur teilweiser Erwerbsunfähigkeit wird die Rente entsprechend gekürzt;
-- c. der Artikel 84–87 KUVG[^170] betragen die Witwen- bzw. Witwerrente 40 Prozent, die Halbwaisenrente 20 Prozent, die Vollwaisenrente 35 Prozent und die Aszendenten- und Geschwisterrenten zusammen 25 Prozent des anrechenbaren Lohnbetrages laut Buchstabe d. Alle Hinterlassenenrenten zusammen dürfen 90 Prozent dieses Lohnbetrages nicht übersteigen;
-- d. der Artikel 74 Absatz 2 und 78 KUVG[^171] gilt als anrechenbarer Lohnbetrag ausschliesslich die Grundheuer, zuzüglich der der Alters- und Hinterlassenenversicherung (AHV) zu deklarierenden Beträge für Verpflegung und Unterkunft, höchstens aber der für die obligatorische Unfallversicherung geltende Maximalbetrag des Jahresverdienstes.
+- a. von Artikel 74 KUVG[^179] beträgt das Krankengeld (Taggeld) 100 Prozent des anrechenbaren Lohnbetrages laut Buchstabe d;
+- b. von Artikel 77 KUVG[^180] beträgt die Invalidenrente bei gänzlicher Erwerbsunfähigkeit 100 Prozent des gemäss Buchstabe d anrechenbaren Lohnbetrages. Bei nur teilweiser Erwerbsunfähigkeit wird die Rente entsprechend gekürzt;
+- c. der Artikel 84–87 KUVG[^181] betragen die Witwen- bzw. Witwerrente 40 Prozent, die Halbwaisenrente 20 Prozent, die Vollwaisenrente 35 Prozent und die Aszendenten- und Geschwisterrenten zusammen 25 Prozent des anrechenbaren Lohnbetrages laut Buchstabe d. Alle Hinterlassenenrenten zusammen dürfen 90 Prozent dieses Lohnbetrages nicht übersteigen;
+- d. der Artikel 74 Absatz 2 und 78 KUVG[^182] gilt als anrechenbarer Lohnbetrag ausschliesslich die Grundheuer, zuzüglich der der Alters- und Hinterlassenenversicherung (AHV) zu deklarierenden Beträge für Verpflegung und Unterkunft, höchstens aber der für die obligatorische Unfallversicherung geltende Maximalbetrag des Jahresverdienstes.
 
 ### II. Krankenversicherung
 
-###### Art. 7[^172]
+###### Art. 7[^183]
 
 Die Versicherungsleistungen betragen:
 
@@ -1035,7 +1100,7 @@ Der Versicherte ist bei Verlust jeden Anspruchs im Unterlassungs- und Weigerungs
 
 ###### Art. 13
 
-Falls die Gesellschaft auf Grund von Artikel 42 des Versicherungsvertragsgesetzes vom 2. April 1908[^173] vom Vertrag zurücktritt, erlischt ihre Haftung 14 Tage nach geschehener Rücktrittserklärung. Befindet sich das Schiff auf See, so behält jedoch die Versicherung auf alle Fälle ihre Gültigkeit bis zur Beendigung der angetretenen Reise bzw. bis zum Einlaufen in den Bestimmungshafen oder in einen Nothafen, wobei der Nothafen als Bestimmungshafen gilt.
+Falls die Gesellschaft auf Grund von Artikel 42 des Versicherungsvertragsgesetzes vom 2. April 1908[^184] vom Vertrag zurücktritt, erlischt ihre Haftung 14 Tage nach geschehener Rücktrittserklärung. Befindet sich das Schiff auf See, so behält jedoch die Versicherung auf alle Fälle ihre Gültigkeit bis zur Beendigung der angetretenen Reise bzw. bis zum Einlaufen in den Bestimmungshafen oder in einen Nothafen, wobei der Nothafen als Bestimmungshafen gilt.
 
 ###### Art. 14
 
@@ -1047,7 +1112,7 @@ Für allfällige Streitigkeiten aus dem vorliegenden Vertrag sind ausschliesslic
 
 ###### Art. 16
 
-Im Übrigen gelten die Bestimmungen des Versicherungsvertragsgesetzes vom 2. April 1908[^174].
+Im Übrigen gelten die Bestimmungen des Versicherungsvertragsgesetzes vom 2. April 1908[^185].
 
 Anhang IV
 
@@ -1075,7 +1140,7 @@ Regel GHavarie-grosse soll bezüglich Verlust und Beitrag auf Grundlage der Wert
 
 Regel I Seewurf von LadungKein Seewurf von Ladung soll als Havarie-grosse vergütet werden, wenn solche Ladung nicht in Übereinstimmung mit den anerkannten Schifffahrtsusanzen befördert worden ist.
 
-Regel II Schaden durch Seewurf und Aufopferung <br>für die gemeinsame SicherheitSchaden, der Schiff und Ladung oder einem von beiden zugefügt wurde durch eine oder infolge einer für die gemeinsame Sicherheit gemachten Aufopferung, und Schaden durch Wasser, das durch die geöffneten Schiffsluken oder eine andere Öffnung eindringt, die zum Zwecke des Überbordwerfens zur gemeinsamen Sicherheit gemacht wurde, soll in Havarie-grosse vergütet werden.
+Regel II Schaden durch Seewurf und Aufopferung<br>für die gemeinsame SicherheitSchaden, der Schiff und Ladung oder einem von beiden zugefügt wurde durch eine oder infolge einer für die gemeinsame Sicherheit gemachten Aufopferung, und Schaden durch Wasser, das durch die geöffneten Schiffsluken oder eine andere Öffnung eindringt, die zum Zwecke des Überbordwerfens zur gemeinsamen Sicherheit gemacht wurde, soll in Havarie-grosse vergütet werden.
 
 Regel III Feuerlöschen an Bord des SchiffesSchaden, der Schiff und Ladung oder einem von beiden zugefügt wurde, durch Wasser oder auf andere Weise, einschliesslich des Schadens durch Aufstrandsetzen oder Versenken eines brennenden Schiffes, um ein Feuer an Bord eines Schiffes zu löschen, soll als Havarie-grosse vergütet werden, mit der Ausnahme jedoch, dass keine Vergütung erfolgen soll für Schaden durch Rauch oder Hitze, wie auch immer verursacht.
 
@@ -1083,11 +1148,11 @@ Regel IV Kappen von WrackteilenVerlust oder Schaden, der durch das Kappen von Wr
 
 Regel V Freiwillige StrandungWenn ein Schiff absichtlich auf Strand gesetzt wird zur gemeinsamen Sicherheit, gleichgültig, ob es auf Strand getrieben wäre oder nicht, soll der daraus folgende Verlust oder Schaden in Havarie-grosse vergütet werden.
 
-Regel VI[^175] Bergungsvergütunga) Aufwendungen, die den Beteiligten an dem Unternehmen wegen Bergungsmassnahmen entstanden sind, gleichgültig ob aufgrund eines Vertrages oder in anderer Weise, sollen in Havarie-grosse vergütet werden, soweit die Bergungsmassnahmen für den Zweck unternommen wurden, dass Eigentum an einem gemeinsamen Seeunternehmen vor Gefahr zu bewahren.In Havarie-grosse zu vergütende Aufwendungen sollen Bergungsvergütungen enthalten, die die Sachkunde und die Anstrengungen der Berger bei Verhütung oder Begrenzung von Umweltschäden gemäss Artikel 13, Absatz 1, Buchstabe b des Internationalen Übereinkommens von 1989 über Bergung berücksichtigen.b) Eine Sondervergütung, die der Schiffseigentümer einem Berger nach Artikel 14 des genannten Übereinkommens oder nach irgendeiner anderen Vorschrift gleichen Inhalts zu zahlen hat, soll nicht in Havarie-grosse vergütet werden.
+Regel VI[^186] Bergungsvergütunga) Aufwendungen, die den Beteiligten an dem Unternehmen wegen Bergungsmassnahmen entstanden sind, gleichgültig ob aufgrund eines Vertrages oder in anderer Weise, sollen in Havarie-grosse vergütet werden, soweit die Bergungsmassnahmen für den Zweck unternommen wurden, dass Eigentum an einem gemeinsamen Seeunternehmen vor Gefahr zu bewahren.In Havarie-grosse zu vergütende Aufwendungen sollen Bergungsvergütungen enthalten, die die Sachkunde und die Anstrengungen der Berger bei Verhütung oder Begrenzung von Umweltschäden gemäss Artikel 13, Absatz 1, Buchstabe b des Internationalen Übereinkommens von 1989 über Bergung berücksichtigen.b) Eine Sondervergütung, die der Schiffseigentümer einem Berger nach Artikel 14 des genannten Übereinkommens oder nach irgendeiner anderen Vorschrift gleichen Inhalts zu zahlen hat, soll nicht in Havarie-grosse vergütet werden.
 
 Regel VII Maschinen- und KesselschadenDer an allen maschinellen Einrichtungen und Kesseln eines Schiffes, das auf Strand sitzt und in gefährlicher Lage ist, verursachte Schaden bei dem Bemühen, das Schiff wieder flott zu machen, soll in Havarie-grosse vergütet werden, wenn nachgewiesen wird, dass dieser infolge der tatsächlichen Absicht entstanden ist, das Schiff für die gemeinsame Sicherheit auf das Risiko solchen Schadens hin flottzubringen. Wenn aber ein Schiff flott ist, soll kein durch Arbeiten der Antriebsmaschinen und Kessel verursachter Verlust oder Schaden, unter welchen Umständen auch immer, als Havarie-grosse vergütet werden.
 
-Regel VIII Leichterungskosten eines auf Grund sitzenden Schiffes <br>und FolgeschädenWenn ein Schiff gestrandet ist und Ladung, Brennstoff und Ausrüstung oder ein Teil derselben als Havarie-grosse-Massnahme entlöscht worden sind, sollen die Extrakosten der Leichterung, Leichtermiete und Wiederverladung (falls aufgewendet) sowie der Verlust oder Schaden, der dabei entstanden ist, in Havarie-grosse vergütet werden.
+Regel VIII Leichterungskosten eines auf Grund sitzenden Schiffes<br>und FolgeschädenWenn ein Schiff gestrandet ist und Ladung, Brennstoff und Ausrüstung oder ein Teil derselben als Havarie-grosse-Massnahme entlöscht worden sind, sollen die Extrakosten der Leichterung, Leichtermiete und Wiederverladung (falls aufgewendet) sowie der Verlust oder Schaden, der dabei entstanden ist, in Havarie-grosse vergütet werden.
 
 Regel IX Als Brennstoff verbrauchtes Schiffsmaterial und AusrüstungSchiffsmaterial und Vorräte oder ein Teil derselben, die notwendigerweise in der Zeit der Gefahr für die gemeinsame Sicherheit als Brennstoff verbrannt worden sind, sollen in Havarie-grosse vergütet werden, jedoch nur, wenn eine ausreichende Menge an Brennstoff beschafft worden war; doch soll die geschätzte Menge an Brennstoff der Havarie-grosse kreditiert werden, die verbraucht worden wäre, berechnet zum Preis beim Abgang aus dem letzten Abfahrtshafen.
 
@@ -1115,180 +1180,191 @@ Regel XX Provision auf AuslagenEine Kommission von 2 % soll auf Havarie-grosse-A
 
 Regel XXI Zinsen auf in Havarie-grosse vergütete VerlusteZinsen sind zu vergüten auf Aufwendungen, Opfer und Vergütungen der Havarie-grosse in Höhe von 7 % per annum bis zum Datum der Havarie-grosse-Dispache. Für jede zwischenzeitliche Rückzahlung durch beitragspflichtige Interessenten oder vom Havarie-grosse-Treuhandkonto ist eine entsprechende Verrechnung vorzunehmen.
 
-Regel XXII Behandlung von BareinschüssenWenn infolge der Verpflichtung der Ladung zur Zahlung von Havrie-grosse-, Bergungs- oder Spezialkosten Bareinschüsse eingezogen worden sind, sollen solche Einschüsse unverzüglich auf ein besonderes Konto eingezahlt werden, das in dem gemeinsamen Namen eines Vertreters des Reeders und eines Vertreters der Einzahler bei einer von beiden Vertretern anerkannten Bank eröffnet worden ist. Die deponierte Summe soll zusammen mit den aufgelaufenen Zinsen, falls entstanden, als Sicherheit für die von der Ladung an die dazu berechtigten Parteien zu zahlenden Havarie-grosse-, Bergungs- und Spezialkosten dienen, für welche die Einschüsse eingezogen wurden. Teilzahlungen oder Rückzahlungen auf geleistete Einschüsse können gemacht werden, wenn sie von dem Dispacheur schriftlich bescheinigt sind. Solche Einschüsse und Zahlungen oder Rückzahlungen sollen jedoch für die endgültige Verantwortlichkeit der Parteien ohne Präjudiz sein.
+Regel XXII Behandlung von BareinschüssenWenn infolge der Verpflichtung der Ladung zur Zahlung von Havrie-grosse-, Bergungs- oder Spezialkosten Bareinschüsse eingezogen worden sind, sollen solche Einschüsse unverzüglich auf ein besonderes Konto eingezahlt werden, das in dem gemeinsamen Namen eines Vertreters des Reeders und eines Vertreters der Einzahler bei einer von beiden Vertretern anerkannten Bank eröffnet worden ist. Die deponierte Summe soll zusammen mit den aufgelaufenen Zinsen, falls entstanden, als Sicherheit für die von der Ladung an die dazu berechtigten Parteien zu zahlenden Havarie-grosse‑, Bergungs- und Spezialkosten dienen, für welche die Einschüsse eingezogen wurden. Teilzahlungen oder Rückzahlungen auf geleistete Einschüsse können gemacht werden, wenn sie von dem Dispacheur schriftlich bescheinigt sind. Solche Einschüsse und Zahlungen oder Rückzahlungen sollen jedoch für die endgültige Verantwortlichkeit der Parteien ohne Präjudiz sein.
 
-[^1]: AS 1956 1369 Fassung gemäss Ziff. I der V vom 29. Juni 1977, in Kraft seit 1. Aug. 1977 (AS 1977 1338).
+[^1]: Fassung gemäss Ziff. I der V vom 29. Juni 1977, in Kraft seit 1. Aug. 1977 (AS 1977 1338).
 [^2]: SR 747.30
 [^3]: SR 747.11
 [^4]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
 [^5]: Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
-[^6]: Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
+[^6]: Fassung gemäss Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 307).
 [^7]: Fassung gemäss Ziff. I der V vom 29. Juni 1977, in Kraft seit 1. Aug. 1977 (AS 1977 1338).
 [^8]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
 [^9]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
 [^10]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
 [^11]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
 [^12]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^13]: SR 220
-[^14]: Eingefügt durch Ziff. I der V vom 5. Mai 1993 (AS 1993 1710). Aufgehoben durch Ziff. I der V vom 9. Okt. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 574).
-[^15]: Eingefügt durch Ziff. I der V vom 5. Mai 1993 (AS 1993 1710). Aufgehoben durch Ziff. I der V vom 9. Okt. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 574).
-[^16]: Eingefügt durch Ziff. I der V vom 5. Mai 1993 (AS 1993 1710). Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^17]: Eingefügt durch Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
-[^18]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^13]: Eingefügt durch Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 307).
+[^14]: Eingefügt durch Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 307).
+[^15]: SR 220
+[^16]: Eingefügt durch Ziff. I der V vom 5. Mai 1993 (AS 1993 1710). Aufgehoben durch Ziff. I der V vom 9. Okt. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 574).
+[^17]: Eingefügt durch Ziff. I der V vom 5. Mai 1993 (AS 1993 1710). Aufgehoben durch Ziff. I der V vom 9. Okt. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 574).
+[^18]: Eingefügt durch Ziff. I der V vom 5. Mai 1993 (AS 1993 1710). Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
 [^19]: Eingefügt durch Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
 [^20]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^21]: Aufgehoben durch Ziff. I der V vom 9. Okt. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 574).
+[^21]: Eingefügt durch Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
 [^22]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^23]: Eingefügt durch Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
-[^24]: Fassung gemäss Anhang Ziff. II 6 der Revisionsaufsichtsverordnung vom 22. Aug. 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3989).
-[^25]: SR 221.302
-[^26]: SR 220
-[^27]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 15. Nov. 1995 (AS 1995 4867).
-[^28]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
-[^29]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^30]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
-[^31]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
-[^32]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^33]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^23]: Aufgehoben durch Ziff. I der V vom 9. Okt. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 574).
+[^24]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^25]: Eingefügt durch Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
+[^26]: Fassung gemäss Anhang Ziff. II 6 der Revisionsaufsichtsverordnung vom 22. Aug. 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3989).
+[^27]: SR 221.302
+[^28]: SR 220
+[^29]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 15. Nov. 1995 (AS 1995 4867).
+[^30]: Fassung gemäss Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 307).
+[^31]: Eingefügt durch Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 307).
+[^32]: Eingefügt durch Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 307).
+[^33]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
 [^34]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^35]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^36]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^37]: SR 0.747.305.411
-[^38]: SR 0.747.363.33
-[^39]: SR 0.747.363.331
-[^40]: SR 0.747.363.321
-[^41]: Aufgehoben durch Ziff. I der V vom 9. Okt. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 574).
+[^35]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
+[^36]: Fassung gemäss Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 307).
+[^37]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
+[^38]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^39]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^40]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^41]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
 [^42]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^43]: SR 0.814.288.2
-[^44]: AS 2013 5525
-[^45]: SR 0.747.341.2
-[^46]: Eingefügt durch Ziff. I der V vom 9. Dez. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 151).
-[^47]: BBl 1995 IV 271
-[^48]: Eingefügt durch Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
-[^49]: SR 0.822.81
-[^50]: Eingefügt durch Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^51]: SR 0.747.305.412
-[^52]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^53]: Aufgehoben durch Ziff. I der V vom 9. Okt. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 574).
-[^54]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^55]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^56]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^57]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^58]: Von der Schweiz nicht ratifiziert.
-[^59]: Eingefügt durch Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^60]: SR 0.814.288.2
-[^61]: Eingefügt durch Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^62]: SR 0.814.288.2
-[^63]: Eingefügt durch Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^64]: SR 0.814.295
-[^65]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
-[^66]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^67]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
-[^68]: Aufgehoben durch Ziff. I der V vom 20. Febr. 2013, mit Wirkung seit 20. Aug. 2013 (AS 2013 813).
-[^69]: Anhang II der vorliegenden V.
-[^70]: Fassung des Tit. gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^71]: SR 211.432.1
-[^72]: Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966 (AS 1966 1475). Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^73]: Fassung gemäss Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
-[^74]: Aufgehoben durch Ziff. I der V vom 22. Dez. 1988, mit Wirkung seit 1. Febr. 1989 (AS 1989 220).
-[^75]: Fassung gemäss Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
-[^76]: Fassung gemäss Ziff. I der V vom 29. Juni 1977, in Kraft seit 1. Aug. 1977 (AS 1977 1338).
-[^77]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^78]: Aufgehoben durch Ziff. I der V vom 22. Dez. 1988, mit Wirkung seit 1. Febr. 1989 (AS 1989 220).
-[^79]: Fassung gemäss Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
-[^80]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^81]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^82]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^83]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^84]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^85]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^86]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^87]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^88]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^89]: Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^90]: Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^91]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^92]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^93]: SR 0.784.403.1
-[^94]: SR 0.784.01
-[^95]: SR 0.784.02
-[^96]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^97]: Fassung gemäss Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
-[^98]: Fassung gemäss Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
-[^99]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^100]: Eingefügt durch Ziff. I der BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^101]: Eingefügt durch Ziff. I der BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^102]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^103]: Fassung gemäss Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
-[^104]: SR 0.822.81
-[^105]: SR 747.30
-[^106]: Eingefügt durch Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
-[^107]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^108]: SR 220
-[^109]: Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^110]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^111]: SR 832.10
-[^112]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
-[^113]: Anhang III der vorliegenden V.
-[^114]: SR 0.822.81
-[^115]: Aufgehoben durch Ziff. I der V vom 22. Dez. 1988, mit Wirkung seit 1. Febr. 1989 (AS 1989 220).
-[^116]: Eingefügt durch Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^117]: Ursprünglich vor dem fünften Abschnitt.
-[^118]: Aufgehoben durch Ziff. I der V vom 3. Sept. 1997, mit Wirkung seit 1. Nov. 1997 (AS 1997 2186).
-[^119]: Ursprünglich fünfter Abschnitt.
-[^120]: Fassung des Tit. gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^121]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^122]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^123]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^124]: SR 281.1
-[^125]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^126]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^43]: SR 0.747.305.411
+[^44]: SR 0.747.363.33
+[^45]: SR 0.747.363.331
+[^46]: SR 0.747.363.321
+[^47]: Aufgehoben durch Ziff. I der V vom 9. Okt. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 574).
+[^48]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^49]: SR 0.814.288.2
+[^50]: AS 2013 5525
+[^51]: SR 0.747.341.2
+[^52]: Eingefügt durch Ziff. I der V vom 9. Dez. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 151).
+[^53]: BBl 1995 IV 271
+[^54]: Eingefügt durch Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
+[^55]: SR 0.822.81
+[^56]: Eingefügt durch Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^57]: SR 0.747.305.412
+[^58]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^59]: Aufgehoben durch Ziff. I der V vom 9. Okt. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 574).
+[^60]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^61]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^62]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^63]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^64]: Von der Schweiz nicht ratifiziert.
+[^65]: Eingefügt durch Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^66]: SR 0.814.288.2
+[^67]: Eingefügt durch Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^68]: SR 0.814.288.2
+[^69]: Eingefügt durch Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^70]: SR 0.814.295
+[^71]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
+[^72]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^73]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
+[^74]: Aufgehoben durch Ziff. I der V vom 20. Febr. 2013, mit Wirkung seit 20. Aug. 2013 (AS 2013 813).
+[^75]: Anhang II der vorliegenden V.
+[^76]: Fassung gemäss Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 307).
+[^77]: Eingefügt durch Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 307).
+[^78]: SR 211.432.1
+[^79]: Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966 (AS 1966 1475). Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^80]: Eingefügt durch Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 307).
+[^81]: SR 220
+[^82]: Fassung gemäss Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
+[^83]: Aufgehoben durch Ziff. I der V vom 22. Dez. 1988, mit Wirkung seit 1. Febr. 1989 (AS 1989 220).
+[^84]: Fassung gemäss Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
+[^85]: Fassung gemäss Ziff. I der V vom 29. Juni 1977, in Kraft seit 1. Aug. 1977 (AS 1977 1338).
+[^86]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^87]: Aufgehoben durch Ziff. I der V vom 22. Dez. 1988, mit Wirkung seit 1. Febr. 1989 (AS 1989 220).
+[^88]: Fassung gemäss Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
+[^89]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^90]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^91]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^92]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^93]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^94]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^95]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^96]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^97]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^98]: Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^99]: Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^100]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^101]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^102]: SR 0.784.403.1
+[^103]: SR 0.784.01
+[^104]: SR 0.784.02
+[^105]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^106]: Fassung gemäss Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
+[^107]: Fassung gemäss Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
+[^108]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^109]: Eingefügt durch Ziff. I der BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^110]: Eingefügt durch Ziff. I der BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^111]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^112]: Fassung gemäss Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
+[^113]: SR 0.822.81
+[^114]: SR 747.30
+[^115]: Eingefügt durch Ziff. I der V vom 20. Febr. 2013, in Kraft seit 20. Aug. 2013 (AS 2013 813).
+[^116]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^117]: SR 220
+[^118]: Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^119]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^120]: SR 832.10
+[^121]: Fassung gemäss Ziff. I der V vom 9. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 574).
+[^122]: Anhang III der vorliegenden V.
+[^123]: SR 0.822.81
+[^124]: Aufgehoben durch Ziff. I der V vom 22. Dez. 1988, mit Wirkung seit 1. Febr. 1989 (AS 1989 220).
+[^125]: Eingefügt durch Ziff. I der V vom 27. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 307).
+[^126]: SR 0.822.81
 [^127]: Eingefügt durch Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^128]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^129]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^130]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^131]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^128]: Ursprünglich vor dem fünften Abschnitt.
+[^129]: Aufgehoben durch Ziff. I der V vom 3. Sept. 1997, mit Wirkung seit 1. Nov. 1997 (AS 1997 2186).
+[^130]: Ursprünglich fünfter Abschnitt.
+[^131]: Fassung des Tit. gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
 [^132]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
 [^133]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
 [^134]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^135]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^135]: SR 281.1
 [^136]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
 [^137]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
 [^138]: Eingefügt durch Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^139]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475). Ursprünglich: Abs. 3.
-[^140]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^139]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^140]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
 [^141]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
 [^142]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^143]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^143]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
 [^144]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
 [^145]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
 [^146]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
 [^147]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^148]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^149]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^150]: Fassung des letzten Satzteiles gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^151]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^148]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^149]: Eingefügt durch Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^150]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475). Ursprünglich: Abs. 3.
+[^151]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
 [^152]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
 [^153]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
 [^154]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^155]: Fassung des letzten Satzes gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
-[^156]: Eingefügt durch Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
-[^157]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
-[^158]: Ursprünglich Art. 63.
-[^159]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
-[^160]: Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
-[^161]: SR 281.1
-[^162]: Fassung gemäss Ziff. I der V vom 3. Sept. 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2186).
-[^163]: SR 281.1
-[^164]: Ursprünglich: sechster Abschnitt.
-[^165]: SR 0.747.363.321
-[^166]: AS 1965 1015
-[^167]: [BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 1961676 Anhang Ziff. 1 2184 Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511. AS 1995 1328 Anhang Ziff. 1]. Siehe heute das BG vom 18. März 1994 über die Krankenversicherung (SR 832.10). Für die Unfallversicherung siehe das Unfallversicherungsgesetz (UVG) (SR 832.20).
-[^168]: Heute: der Art. 16 und 17 UVG (SR 832.20).
-[^169]: Heute: von Art. 20 UVG (SR 832.20).
-[^170]: Heute: der Art. 28–33 UVG (SR 832.20).
-[^171]: Heute: der Art. 15 und 17 UVG (SR 832.20).
-[^172]: Fassung gemäss Ziff. I der V vom 10. Dez. 1973, in Kraft seit 1. Jan. 1974 (AS 1974 73).
-[^173]: SR 221.229.1
-[^174]: SR 221.229.1
-[^175]: Geändert vom Comité Maritime International (Konferenz von Paris 1990).
+[^155]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^156]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^157]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^158]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^159]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^160]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^161]: Fassung des letzten Satzteiles gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^162]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^163]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^164]: Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^165]: Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^166]: Fassung des letzten Satzes gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 220).
+[^167]: Eingefügt durch Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
+[^168]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
+[^169]: Ursprünglich Art. 63.
+[^170]: Fassung gemäss Ziff. I der V vom 5. Mai 1993, in Kraft seit 1. Juni 1993 (AS 1993 1710).
+[^171]: Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967 (AS 1966 1475).
+[^172]: SR 281.1
+[^173]: Fassung gemäss Ziff. I der V vom 3. Sept. 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2186).
+[^174]: SR 281.1
+[^175]: Ursprünglich: sechster Abschnitt.
+[^176]: SR 0.747.363.321
+[^177]: AS 1965 1015
+[^178]: [BS 8 281; AS 1959 858; 1964 965; 1968 64; 1971 1465 II Art. 6 Ziff. 2; 1977 2249 Ziff. I 611; 1978 1836 Anhang Ziff. 4; 1982 196,1676 Anhang Ziff. 1, 2184 Art. 114; 1990 1091; 1991 362 Ziff. II, 412; 1992 288 Anhang Ziff. 37, 2350; 1995 511. AS 1995 1328 Anhang Ziff. 1]. Siehe heute das BG vom 18. März 1994 über die Krankenversicherung (SR 832.10). Für die Unfallversicherung siehe das Unfallversicherungsgesetz (UVG) (SR 832.20).
+[^179]: Heute: der Art. 16 und 17 UVG (SR 832.20).
+[^180]: Heute: von Art. 20 UVG (SR 832.20).
+[^181]: Heute: der Art. 28–33 UVG (SR 832.20).
+[^182]: Heute: der Art. 15 und 17 UVG (SR 832.20).
+[^183]: Fassung gemäss Ziff. I der V vom 10. Dez. 1973, in Kraft seit 1. Jan. 1974 (AS 1974 73).
+[^184]: SR 221.229.1
+[^185]: SR 221.229.1
+[^186]: Geändert vom Comité Maritime International (Konferenz von Paris 1990).

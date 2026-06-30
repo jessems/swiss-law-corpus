@@ -4,8 +4,8 @@ sr: "747.301"
 eli: "https://fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473"
 title: "Ordinanza del 20 novembre 1956 sulla navigazione marittima"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1956-1369_1458_1473-20250101-it-xml-2.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473/20260701/it/xml/fedlex-data-admin-ch-eli-cc-1956-1369_1458_1473-20260701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>sulla navigazione marittima<sup>[^1]</sup>
 
-del 20 novembre 1956 (Stato 1° gennaio 2025)
+del 20 novembre 1956 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero
 
@@ -33,11 +33,11 @@ Il Dipartimento federale degli affari esteri[^5] provvede all’organizzazione d
 
 ### 2. Ufficio svizzero del registro del naviglio
 
-###### Art. 2
+###### Art. 2[^6]
 
-<sup>1</sup> La gestione dell’Ufficio svizzero del registro del naviglio è affidata all’ufficiale del registro fondiario del Cantone di Basilea Città.
+<sup>1</sup> La gestione dell’Ufficio svizzero del registro del naviglio è affidata all’Ufficio del registro fondiario e delle misure catastali del Cantone di Basilea Città.
 
-<sup>2</sup> L’Ufficio svizzero del registro del naviglio è sottoposto alla vigilanza del Dipartimento federale di giustizia e polizia, il quale, d’intesa con il Dipartimento federale delle finanze[^6], determina l’indennità spettante all’ufficiale del registro fondiario del Cantone di Basilea Città.
+<sup>2</sup> L’Ufficio svizzero del registro del naviglio è sottoposto alla vigilanza del Dipartimento federale di giustizia e polizia, il quale, d’intesa con il Dipartimento federale delle finanze, determina l’indennità spettante all’Ufficio del registro fondiario e delle misure catastali del Cantone di Basilea Città.
 
 ### 3. Consolati svizzeri
 
@@ -61,25 +61,34 @@ Il Dipartimento federale di giustizia e polizia emana le istruzioni necessarie a
 
 <sup>1</sup> Le navi di imprese secondo l’articolo 19 della legge sulla navigazione marittima sono iscritte nel registro del naviglio svizzero se le condizioni stabilite dalla legge sulla navigazione marittima e dalla presente ordinanza sono adempiute.
 
-<sup>2</sup> Salvo disposizioni contrarie della legge sulla navigazione marittima o della presente ordinanza, si applicano le disposizioni del Codice delle obbligazioni[^13] in materia di rappresentanza di imprese secondo l’articolo 19 della legge sulla navigazione marittima.
+<sup>1bis</sup>
+
+Il registro è composto dai seguenti due sottoregistri:
+
+- a. l’inventario del naviglio svizzero;
+- b. il registro relativo ai diritti reali sulle navi svizzere.[^13]
+
+<sup>1ter</sup> Le navi possono essere iscritte in uno dei due sottoregistri, se sono adempiute le relative condizioni.[^14]
+
+<sup>2</sup> Salvo disposizioni contrarie della legge sulla navigazione marittima o della presente ordinanza, si applicano le disposizioni del Codice delle obbligazioni[^15] in materia di rappresentanza di imprese secondo l’articolo 19 della legge sulla navigazione marittima.
 
 ### 2. ...
 
-###### Art. 5a[^14]
+###### Art. 5a[^16]
 
 ### 3. ...
 
-###### Art. 5b[^15]
+###### Art. 5b[^17]
 
-### 4.[^16] Amministrazione
+### 4.[^18] Amministrazione
 
 ###### Art. 5c
 
 Le imprese secondo l’articolo 19 della legge sulla navigazione marittima devono avere la loro amministrazione effettiva in Svizzera.
 
-### 5.[^17] Mezzi finanziari
+### 5.[^19] Mezzi finanziari
 
-###### Art. 5d[^18]
+###### Art. 5d[^20]
 
 <sup>1</sup> Il proprietario della nave deve disporre di fondi propri che rappresentino almeno il 20 per cento del valore contabile delle navi iscritte a suo nome. Per ogni nave di cui è chiesta l’iscrizione, il prezzo d’acquisto è considerato come primo valore contabile.
 
@@ -89,13 +98,13 @@ Le imprese secondo l’articolo 19 della legge sulla navigazione marittima devon
 
 <sup>4</sup> L’Ufficio svizzero della navigazione marittima può richiedere che il proprietario della nave specifichi, mediante un certificato di finanziamento completo, l’origine dei mezzi finanziari investiti nella nave.
 
-### 6.[^19] Contabilità
+### 6.[^21] Contabilità
 
 ###### Art. 5e
 
-<sup>1</sup> I capitali investiti nell’impresa di un proprietario svizzero che sono utilizzati per il finanziamento di una nave devono essere designati separatamente nel bilancio e nei libri contabili e non possono essere iscritti tra i debiti correnti.[^20]
+<sup>1</sup> I capitali investiti nell’impresa di un proprietario svizzero che sono utilizzati per il finanziamento di una nave devono essere designati separatamente nel bilancio e nei libri contabili e non possono essere iscritti tra i debiti correnti.[^22]
 
-<sup>2</sup> ...[^21]
+<sup>2</sup> ...[^23]
 
 <sup>3</sup>
 
@@ -106,153 +115,197 @@ Sono considerati fondi propri giusta l’articolo 24 capoverso 1 della legge sul
   - 1. il capitale versato (capitale azione, capitale sociale);
   - 2. il capitale di partecipazione e gli averi di ogni azionista o socio fino a concorrenza del capitale non versato;
 - b. per le società in nome collettivo o in accomandita: i versamenti di capitale e gli averi dei soci illimitatamente responsabili, come anche le quote accomandate versate;
-- c. per le imprese individuali: i fondi propri del proprietario investiti nell’impresa;[^22]
+- c. per le imprese individuali: i fondi propri del proprietario investiti nell’impresa;[^24]
 - d. per tutte le imprese: le riserve palesi, compreso il riporto dell’utile e gli accantonamenti che non sono destinati alla copertura delle spese dell’esercizio in corso.
 
 <sup>4</sup> Le perdite devono essere dedotte dai fondi propri.
 
-### 7.[^23] Ufficio di revisione
+### 7.[^25] Ufficio di revisione
 
-###### Art. 5f[^24]
+###### Art. 5f[^26]
 
-<sup>1</sup> In qualità di ufficio di revisione ai sensi dell’articolo 26 della legge sulla navigazione marittima possono essere designate imprese di revisione abilitate in quanto periti revisori ai sensi della legge del 16 dicembre 2005[^25] sui revisori.
+<sup>1</sup> In qualità di ufficio di revisione ai sensi dell’articolo 26 della legge sulla navigazione marittima possono essere designate imprese di revisione abilitate in quanto periti revisori ai sensi della legge del 16 dicembre 2005[^27] sui revisori.
 
-<sup>2</sup> I compiti dell’ufficio di revisione sono quelli di cui all’articolo 728*a* del Codice delle obbligazioni[^26]. L’ufficio di revisione esamina inoltre se l’impresa celi o dissimuli influssi stranieri.
+<sup>2</sup> I compiti dell’ufficio di revisione sono quelli di cui all’articolo 728*a* del Codice delle obbligazioni[^28]. L’ufficio di revisione esamina inoltre se l’impresa celi o dissimuli influssi stranieri.
 
 <sup>3</sup> Per il resto sono applicabili per analogia le disposizioni del Codice delle obbligazioni sull’ufficio di revisione della società anonima.
 
 <sup>4</sup> Il Dipartimento federale degli affari esteri può escludere dal controllo di determinate o di tutte le imprese di proprietari svizzeri di navi le imprese di revisione che contravvengano alle disposizioni della presente ordinanza.
 
-### 7a .[^27] Riserva di ulteriori modificazioni
+### 7a .[^29] Riserva di ulteriori modificazioni
 
-###### Art. 5g
+###### Art. 5g[^30]
 
-Se il proprietario di una nave non adempie più le condizioni di iscrizione nel registro del naviglio svizzero a causa della modificazione delle disposizioni della presente ordinanza, si applicano le disposizioni degli articoli 27-29 della legge.
+Se il proprietario di una nave non adempie più le condizioni di iscrizione nel registro del naviglio svizzero a causa della modificazione delle disposizioni della presente ordinanza, si applicano le disposizioni degli articoli 27–29 della legge sulla navigazione marittima. Queste disposizioni si applicano per analogia agli armatori iscritti nell’inventario del naviglio svizzero.
 
-### 8. Armatore non proprietario[^28]
+### 7b.[^31] Inventario del naviglio svizzero
 
-###### Art. 6[^29]
+#### a. Iscrizione e cancellazione
+
+###### Art. 5h
+
+<sup>1</sup> Nell’inventario del naviglio svizzero possono essere iscritte le navi di armatori ai sensi dell’articolo 45 della legge sulla navigazione marittima che adempiono le condizioni di cui agli articoli 19 e 46 della stessa legge.
+
+<sup>2</sup> L’iscrizione di una nave nell’inventario del naviglio svizzero concerne unicamente la sua nazionalità e non produce alcun effetto quanto alla proprietà e ad altri diritti reali sulla nave.
+
+<sup>3</sup> La cancellazione dall’inventario avviene su richiesta dell’armatore o d’ufficio, se le condizioni di iscrizione non sono più adempiute.
+
+<sup>4</sup> La legislazione federale sul registro del naviglio e l’articolo 15 della presente ordinanza non si applicano alla tenuta dell’inventario del naviglio svizzero.
+
+#### b. Gestione, forma e contenuto
+
+###### Art. 5i
+
+<sup>1</sup> L’inventario del naviglio svizzero è tenuto dall’Ufficio svizzero della navigazione marittima.
+
+<sup>2</sup> È tenuto in forma elettronica.
+
+<sup>3</sup>
+
+Contiene le seguenti informazioni:
+
+- a. il nome, la ditta e la sede del proprietario e dell’armatore;
+- b. il nome approvato della nave, le sue misure d’individuazione, il tonnellaggio o la stazza;
+- c. il tipo della nave, la sua destinazione principale, il materiale di costruzione e i mezzi di propulsione;
+- d. il costruttore della nave come pure la data e il luogo di costruzione;
+- e. eventualmente, la bandiera, il proprietario e l’armatore precedenti;
+- f. il numero d’ordine specifico per ogni nave.
+
+<sup>4</sup> L’inventario è pubblico.
+
+### 7c.[^32] Registro relativo ai diritti reali sulle navi svizzere
+
+###### Art. 5j
+
+<sup>1</sup> Nel registro relativo ai diritti reali sulle navi svizzere possono essere iscritte le navi di proprietari che adempiono le condizioni di cui all’articolo 19 della legge sulla navigazione marittima nonché le altre condizioni previste per i proprietari nella citata legge e nella presente ordinanza.
+
+<sup>2</sup> Il registro contiene le informazioni di cui all’articolo 5*i* capoverso 3
+
+### 8. Armatore non proprietario[^33]
+
+###### Art. 6[^34]
 
 Qualora l’armatore non sia proprietario della nave, l’Ufficio svizzero della navigazione marittima accerta se egli adempia le condizioni richieste dalla legge per l’armatore svizzero.
 
-### 9.[^30] Richiesta di registrazione
+### 9.[^35] Richiesta di registrazione
 
-###### Art. 7[^31]
+###### Art. 7[^36]
 
-<sup>1</sup>
-
-La richiesta di iscrizione di una nave nel registro del naviglio svizzero deve indicare:
-
-- a. il nome, la ditta e la sede del proprietario;
-- b. il nome approvato della nave, le sue misure d’individuazione, il tonnellaggio o la stazza;
-- c. il tipo della nave la sua destinazione principale, il materiale di costruzione ed i mezzi di propulsione;
-- d. il costruttore della nave come pure la data e il luogo di costruzione;
-- e. eventualmente, la bandiera e il proprietario precedenti.
+<sup>1</sup> La richiesta di iscrizione di una nave nel registro del naviglio svizzero deve indicare le informazioni di cui all’articolo 5*i* capoverso 3 lettere a–e.
 
 <sup>2</sup>
 
-Il proprietario della nave deve allegare alla richiesta:
+Alla richiesta di iscrizione nel registro relativo ai diritti reali sulle navi svizzere, il proprietario della nave deve allegare:
 
 - a. le dichiarazioni di conformità, di ammissione alla navigazione e di approvazione del nome rilasciate per la nave da iscrivere dall’Ufficio svizzero della navigazione marittima, come pure i documenti comprovanti la proprietà;
 - b. la prova che la nave, qualora sia già stata iscritta nel registro di un altro Stato, è stata cancellata dal registro precedente, o che la cancellazione avverrà al momento dell’iscrizione nel registro del naviglio svizzero;
 - c. una dichiarazione scritta secondo cui egli non ha richiesto né intende richiedere l’iscrizione della nave nel registro di un altro Stato;
-- d. la prova che la nave non è gravata da alcun diritto di pegno convenzionale oppure, se esistono tali diritti, che il creditore pignoratizio acconsente all’iscrizione del suo credito nel registro svizzero, in valuta svizzera, e all’assoggettamento dello stresso credito al diritto svizzero nonché, nel caso in cui il creditore sia straniero, che il suo diritto di pegno è ammissibile giusta l’articolo 5*d* capoverso 4.
+- d. la prova che la nave non è gravata da alcun diritto di pegno convenzionale oppure, se esistono tali diritti, che il creditore pignoratizio acconsente all’iscrizione del suo credito nel registro del naviglio svizzero, in valuta svizzera, e all’assoggettamento dello stesso credito al diritto svizzero.
 
-<sup>3</sup> Ogni modificazione dei dati summenzionati deve essere comunicata senza indugio dal proprietario della nave all’Ufficio svizzero del naviglio, che a sua volta ne informa l’Ufficio della navigazione marittima.
+<sup>2bis</sup>
 
-## II. Classificazione delle navi[^32]
+Alla richiesta di iscrizione nell’inventario del naviglio svizzero, l’armatore deve allegare:
+
+- a. le dichiarazioni di conformità, di ammissione alla navigazione e di approvazione del nome rilasciate per la nave da iscrivere dall’Ufficio svizzero della navigazione marittima, come pure i documenti comprovanti lo svolgimento dei compiti che incombono all’armatore;
+- b. la prova che la nave, qualora sia già stata iscritta nel registro di un altro Stato, può battere bandiera svizzera, o che la cancellazione dal registro dell’altro Stato avverrà al momento dell’iscrizione nell’inventario del naviglio svizzero.
+
+<sup>3</sup> Ogni modificazione dei dati summenzionati deve essere comunicata senza indugio dal proprietario della nave o dall’armatore all’Ufficio svizzero del registro del naviglio e all’Ufficio svizzero della navigazione marittima.
+
+## II. Classificazione delle navi[^37]
 
 ###### Art. 8
 
-<sup>1</sup> Le navi svizzere devono avere una classe commerciale di una società di classificazione riconosciuta dall’Ufficio svizzero della navigazione marittima.[^33]
+<sup>1</sup> Le navi svizzere devono avere una classe commerciale di una società di classificazione riconosciuta dall’Ufficio svizzero della navigazione marittima.[^38]
 
 <sup>2</sup> Sono fatti salvi i certificati di navigabilità rilasciati per singoli viaggi.
 
-## III. Convenzioni internazionali[^34]
+## III. Convenzioni internazionali[^39]
 
-### 1. Applicazione[^35]
+### 1. Applicazione[^40]
 
-###### Art. 9[^36]
+###### Art. 9[^41]
 
 <sup>1</sup>
 
-Alle navi svizzere, al loro armamento e alla loro sicurezza, alla salvaguardia della vita umana in mare e alla protezione delle acque marittime, alle condizioni di lavoro su navi svizzere come pure alla formazione della gente di mare si applicano, nel loro ultimo tenore vigente, le seguenti convenzioni internazionali:[^37]
+Alle navi svizzere, al loro armamento e alla loro sicurezza, alla salvaguardia della vita umana in mare e alla protezione delle acque marittime, alle condizioni di lavoro su navi svizzere come pure alla formazione della gente di mare si applicano, nel loro ultimo tenore vigente, le seguenti convenzioni internazionali:[^42]
 
-- a. Convenzione internazionale del 5 aprile 1966[^38] sulle linee di carico;
-- b. Convenzione internazionale del 1° novembre 1974[^39] con protocollo del 17 febbraio 1978[^40] per la salvaguardia della vita umana in mare;
-- c. Convenzione del 20 ottobre 1972[^41] sul regolamento internazionale per prevenire gli abbordi in mare;
-- d.[^42] ...
-- e.[^43] Protocollo del 17 febbraio 1978[^44] relativo alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi e Protocollo del 26 settembre 1997[^45] che modifica detta Convenzione, nella versione del relativo Protocollo del 1978;
-- f. Convenzione internazionale del 7 luglio 1978[^46] sugli standard di addestramento, abilitazione e tenuta della guardia per i marittimi;
-- g.[^47] Convenzione internazionale del 30 novembre 1990[^48] sulla preparazione, la lotta e la cooperazione in materia di inquinamento da idrocarburi;
-- h.[^49] Convenzione sul lavoro marittimo del 23 febbraio 2006[^50] sulle condizioni di lavoro nel trasporto marittimo;
-- i.[^51] Convenzione internazionale del 23 giugno 1969[^52] sulla stazzatura delle navi.[^53]
+- a. Convenzione internazionale del 5 aprile 1966[^43] sulle linee di carico;
+- b. Convenzione internazionale del 1° novembre 1974[^44] con protocollo del 17 febbraio 1978[^45] per la salvaguardia della vita umana in mare;
+- c. Convenzione del 20 ottobre 1972[^46] sul regolamento internazionale per prevenire gli abbordi in mare;
+- d.[^47] ...
+- e.[^48] Protocollo del 17 febbraio 1978[^49] relativo alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi e Protocollo del 26 settembre 1997[^50] che modifica detta Convenzione, nella versione del relativo Protocollo del 1978;
+- f. Convenzione internazionale del 7 luglio 1978[^51] sugli standard di addestramento, abilitazione e tenuta della guardia per i marittimi;
+- g.[^52] Convenzione internazionale del 30 novembre 1990[^53] sulla preparazione, la lotta e la cooperazione in materia di inquinamento da idrocarburi;
+- h.[^54] Convenzione sul lavoro marittimo del 23 febbraio 2006[^55] sulle condizioni di lavoro nel trasporto marittimo;
+- i.[^56] Convenzione internazionale del 23 giugno 1969[^57] sulla stazzatura delle navi.[^58]
 
 <sup>2</sup> Le disposizioni delle convenzioni internazionali, indicate al capoverso 1, si applicano parimente alle navi svizzere con stanza lorda inferiore a cinquecento tonnellate; l’Ufficio svizzero della navigazione marittima può tuttavia accordare, in casi particolari, deroghe a tali navi, sempreché siano garantite la sicurezza necessaria e la salvaguardia della vita umana in mare.
 
-<sup>3</sup> e <sup>4</sup> ...[^54]
+<sup>3 e <sup>4</sup></sup> ...[^59]
 
 ### 2. Autorità competente e controllo
 
 ###### Art. 10
 
-<sup>1</sup> Nei casi in cui una convenzione internazionale dichiarata applicabile rinvia alla competenza o alle attribuzioni del Governo o dell’amministrazione dello Stato nei cui registri è immatricolata la nave, è competente, per le navi svizzere, l’Ufficio svizzero della navigazione marittima; sono salve le attribuzioni dell’Ufficio federale delle comunicazioni (UFCOM) per quel che concerne gli impianti radiotelegrafici e radiotelefonici.[^55]
+<sup>1</sup> Nei casi in cui una convenzione internazionale dichiarata applicabile rinvia alla competenza o alle attribuzioni del Governo o dell’amministrazione dello Stato nei cui registri è immatricolata la nave, è competente, per le navi svizzere, l’Ufficio svizzero della navigazione marittima; sono salve le attribuzioni dell’Ufficio federale delle comunicazioni (UFCOM) per quel che concerne gli impianti radiotelegrafici e radiotelefonici.[^60]
 
-<sup>2</sup> Se una convenzione internazionale dichiarata applicabile esige che si rechino certificati, occorre verificare l’esattezza delle indicazioni ivi contenute, negli intervalli prescritti.[^56]
+<sup>2</sup> Se una convenzione internazionale dichiarata applicabile esige che si rechino certificati, occorre verificare l’esattezza delle indicazioni ivi contenute, negli intervalli prescritti.[^61]
 
-### 3. Prescrizioni concernenti i mezzi di caricazione, comprese le ispezioni e i controlli[^57]
+### 3. Prescrizioni concernenti i mezzi di caricazione, comprese le ispezioni e i controlli[^62]
 
-###### Art. 11[^58]
+###### Art. 11[^63]
 
-<sup>1</sup> I mezzi di caricazione di una nave svizzera devono adempiere le prescrizioni di un’organizzazione di controllo in materia di navigazione, riconosciuta a tale fine, le quali tengano conto delle disposizioni della convenzione n. 32 dell’Organizzazione internazionale del lavoro concernente la protezione contro gli infortuni dei lavoratori occupati al carico e allo scarico delle navi (riveduta nel 1932)[^59].
+<sup>1</sup> I mezzi di caricazione di una nave svizzera devono adempiere le prescrizioni di un’organizzazione di controllo in materia di navigazione, riconosciuta a tale fine, le quali tengano conto delle disposizioni della convenzione n. 32 dell’Organizzazione internazionale del lavoro concernente la protezione contro gli infortuni dei lavoratori occupati al carico e allo scarico delle navi (riveduta nel 1932)[^64].
 
 <sup>2</sup> Le ispezioni periodiche dei mezzi di caricazione devono essere eseguite conformemente alle prescrizioni dell’organizzazione di controllo riconosciuta, tenendo conto delle disposizioni della convenzione suddetta. Il capitano della nave svizzera deve inoltre disporre, almeno una volta all’anno, la revisione e il controllo di tutti i mezzi di caricazione.
 
 <sup>3</sup> Il risultato delle ispezioni e delle revisioni dev’essere annotato in un libro specialmente predisposto a tale scopo. I certificati e il libro di controllo devono sempre essere conservati a bordo.
 
-### 3a.[^60] Smaltimento dei rifiuti
+### 3a.[^65] Smaltimento dei rifiuti
 
 ###### Art. 11a
 
 <sup>1</sup> È vietato immergere in mare, dal bordo di navi svizzere, rifiuti o altre sostanze.
 
-<sup>2</sup> Resta salvo lo smaltimento di rifiuti derivanti dalla conduzione di navi conformemente al Protocollo del 17 febbraio 1978[^61] relativo alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi.
+<sup>2</sup> Resta salvo lo smaltimento di rifiuti derivanti dalla conduzione di navi conformemente al Protocollo del 17 febbraio 1978[^66] relativo alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi.
 
-### 3b.[^62] Incenerimento dei rifiuti
+### 3b.[^67] Incenerimento dei rifiuti
 
 ###### Art. 11b
 
 <sup>1</sup> È vietato incenerire in mare, su navi svizzere, rifiuti o altre sostanze.
 
-<sup>2</sup> Resta salvo l’incenerimento di rifiuti derivanti dalla conduzione di navi conformemente al Protocollo del 17 febbraio 1978[^63] relativo alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi.
+<sup>2</sup> Resta salvo l’incenerimento di rifiuti derivanti dalla conduzione di navi conformemente al Protocollo del 17 febbraio 1978[^68] relativo alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi.
 
-### 3c .[^64] Sistemi antivegetativi
+### 3c .[^69] Sistemi antivegetativi
 
 ###### Art. 11c
 
-Sulle navi svizzere sono vietati l’applicazione, la riapplicazione, l’installazione e l’uso dei sistemi antivegetativi elencati nell’allegato 1 alla Convenzione internazionale del 5 ottobre 2001[^65] sul controllo dei sistemi antivegetativi nocivi sulle navi.
+Sulle navi svizzere sono vietati l’applicazione, la riapplicazione, l’installazione e l’uso dei sistemi antivegetativi elencati nell’allegato 1 alla Convenzione internazionale del 5 ottobre 2001[^70] sul controllo dei sistemi antivegetativi nocivi sulle navi.
 
-## IV. Composizione dell’equipaggio[^66]
+## IV. Composizione dell’equipaggio[^71]
 
 ###### Art. 12
 
 <sup>1</sup> L’effettivo dell’equipaggio di una nave svizzera deve, per numero e qualificazioni, e considerati gli usi in vigore nella navigazione marittima, essere sufficiente a garantire la sicurezza della nave o la salvaguardia della vita umana in mare, un ordinato servizio della nave e il rispetto degli orari di lavoro, evitando nei limiti del possibile prestazioni eccessive dei componenti dell’equipaggio, dipendenti da ore di lavoro supplementare.
 
-<sup>2</sup> L’Ufficio svizzero della navigazione marittima, in esecuzione delle risoluzioni dell’Organizzazione internazionale della navigazione marittima e dopo aver sentito le cerchie interessate, decide quale debba essere l’effettivo minimo dell’equipaggio e rilascia un certificato in merito.[^67]
+<sup>2</sup> L’Ufficio svizzero della navigazione marittima, in esecuzione delle risoluzioni dell’Organizzazione internazionale della navigazione marittima e dopo aver sentito le cerchie interessate, decide quale debba essere l’effettivo minimo dell’equipaggio e rilascia un certificato in merito.[^72]
 
-## V. Alloggio per l’equipaggio[^68]
+## V. Alloggio per l’equipaggio[^73]
 
 ### 1. Applicazione di convenzioni internazionali
 
-###### Art. 13[^69]
+###### Art. 13[^74]
 
 ### 2. Attribuzioni dell’autorità
 
 ###### Art. 14
 
-Trattandosi di navi costruite e approntate prima del 1953, ma che siano già state iscritte, come pure di navi con stazza lorda inferiore a cinquecento tonnellate, l’Ufficio svizzero della navigazione marittima può, in ogni singolo caso, sentiti i circoli interessati, e tenuto conto delle circostanze, ordinare le modificazioni che appaiono ragionevoli e attuabili e disporre che la nave venga adattata ai requisiti stabiliti dalla convenzione internazionale del 18 giugno 1949[^70] concernente gli alloggi dell’equipaggio a bordo.
+Trattandosi di navi costruite e approntate prima del 1953, ma che siano già state iscritte, come pure di navi con stazza lorda inferiore a cinquecento tonnellate, l’Ufficio svizzero della navigazione marittima può, in ogni singolo caso, sentiti i circoli interessati, e tenuto conto delle circostanze, ordinare le modificazioni che appaiono ragionevoli e attuabili e disporre che la nave venga adattata ai requisiti stabiliti dalla convenzione internazionale del 18 giugno 1949[^75] concernente gli alloggi dell’equipaggio a bordo.
 
-# Capo III. Menzione e annotazione della locazione di nave e di noleggio[^71]
+# Capo III. Locazione di navi, contratti di noleggio e polizze di carico[^76]
+
+## 1. Menzione e annotazione della locazione di nave e del contratto di noleggio[^77]
 
 ###### Art. 15
 
@@ -262,7 +315,13 @@ Trattandosi di navi costruite e approntate prima del 1953, ma che siano già sta
 
 <sup>3</sup> Si procede alla cancellazione della menzione su richiesta scritta del proprietario e del conduttore. Scaduto il contratto di locazione, il conduttore e il proprietario possono reciprocamente esigere l’uno dall’altro il consenso per la cancellazione della menzione. Tale diritto spetta al conduttore anche nel caso in cui il proprietario abbia rinunciato alla menzione.
 
-<sup>4</sup> Le disposizioni degli articoli 81 e 82 dell’ordinanza del 23 settembre 2011[^72] sul registro fondiario si applicano per analogia all’annotazione di un contratto di locazione giusta l’articolo 92 capoverso 5 della legge sulla navigazione marittima e di un contratto di noleggio secondo l’articolo 94 capoverso 3 della legge sulla navigazione marittima.[^73]
+<sup>4</sup> Le disposizioni degli articoli 81 e 82 dell’ordinanza del 23 settembre 2011[^78] sul registro fondiario si applicano per analogia all’annotazione di un contratto di locazione giusta l’articolo 92 capoverso 5 della legge sulla navigazione marittima e di un contratto di noleggio secondo l’articolo 94 capoverso 3 della legge sulla navigazione marittima.[^79]
+
+## 2.[^80] Emissione di polizze di carico come diritti valori registrati
+
+###### Art. 15a
+
+Possono essere emesse polizze di carico sotto forma di diritti valori registrati (art. 1153*a* del Diritto delle obbligazioni[^81]).
 
 # Capo IV. Disciplina del lavoro marittimo
 
@@ -272,9 +331,9 @@ Trattandosi di navi costruite e approntate prima del 1953, ma che siano già sta
 
 <sup>1</sup> Iscrivendo marittimi di età inferiore agli anni diciotto nel ruolo d’equipaggio, il capitano deve indicare specialmente la loro data di nascita.
 
-<sup>2</sup> Le persone di età inferiore ai 16 anni non possono essere impiegate a bordo di una nave svizzera.[^74]
+<sup>2</sup> Le persone di età inferiore ai 16 anni non possono essere impiegate a bordo di una nave svizzera.[^82]
 
-<sup>3</sup> ...[^75]
+<sup>3</sup> ...[^83]
 
 ## II. Visite mediche
 
@@ -282,9 +341,9 @@ Trattandosi di navi costruite e approntate prima del 1953, ma che siano già sta
 
 ###### Art. 17
 
-<sup>1</sup> Può essere arruolato a bordo di una nave svizzera soltanto chi comprova mediante certificato medico di essere idoneo al lavoro previsto ed essere esente da qualsiasi malattia che potrebbe esporre a pericolo le altre persone a bordo. Il certificato medico deve essere rilasciato da un medico indipendente e riconosciuto nel Paese in cui si svolge la visita medica.[^76]
+<sup>1</sup> Può essere arruolato a bordo di una nave svizzera soltanto chi comprova mediante certificato medico di essere idoneo al lavoro previsto ed essere esente da qualsiasi malattia che potrebbe esporre a pericolo le altre persone a bordo. Il certificato medico deve essere rilasciato da un medico indipendente e riconosciuto nel Paese in cui si svolge la visita medica.[^84]
 
-<sup>2</sup> Le modalità della visita medica devono essere conformi alle prescrizioni del modulo di certificato di attitudine fisica stabilito dall’Ufficio svizzero della navigazione marittima. L’Ufficio della navigazione marittima può accordare eccezionalmente deroghe a talune esigenze minime previste nel certificato di attitudine fisica, qualora non siano indispensabili per esercitare una funzione a bordo.[^77]
+<sup>2</sup> Le modalità della visita medica devono essere conformi alle prescrizioni del modulo di certificato di attitudine fisica stabilito dall’Ufficio svizzero della navigazione marittima. L’Ufficio della navigazione marittima può accordare eccezionalmente deroghe a talune esigenze minime previste nel certificato di attitudine fisica, qualora non siano indispensabili per esercitare una funzione a bordo.[^85]
 
 <sup>3</sup> La prima visita medica deve precedere il primo arruolamento a bordo di una nave svizzera.
 
@@ -292,9 +351,9 @@ Trattandosi di navi costruite e approntate prima del 1953, ma che siano già sta
 
 ###### Art. 18
 
-<sup>1</sup> Ciascun componente dell’equipaggio deve sottoporsi almeno ogni due anni a una visita medica. I giovani d’età inferiore ai diciotto anni devono sottoporvisi ogni anno.[^78]
+<sup>1</sup> Ciascun componente dell’equipaggio deve sottoporsi almeno ogni due anni a una visita medica. I giovani d’età inferiore ai diciotto anni devono sottoporvisi ogni anno.[^86]
 
-<sup>2</sup> ...[^79]
+<sup>2</sup> ...[^87]
 
 <sup>3</sup> Deve inoltre essere effettuata una nuova visita medica adeguata alle circostanze, ogni qual volta un componente dell’equipaggio sia stato colpito da grave malattia o sia stato vittima di un grave incidente, oppure il suo comportamento a bordo lasci supporre un affievolimento delle sue capacità visive, auditive e di distinzione dei colori.
 
@@ -304,7 +363,7 @@ Trattandosi di navi costruite e approntate prima del 1953, ma che siano già sta
 
 <sup>1</sup> In casi urgenti, il Consolato svizzero o, qualora non vi si potesse far capo, l’autorità locale competente, può autorizzare l’arruolamento di un marittimo senza previa visita medica, a condizione che questa sia effettuata nel primo porto successivo, toccato dalla nave.
 
-<sup>2</sup> Qualora, in seguito a visita medica, sia stato negato a un marittimo il certificato di attitudine fisica, egli può richiedere di sottoporsi a sue spese a una nuova visita da parte di uno o più medici indipendenti.[^80]
+<sup>2</sup> Qualora, in seguito a visita medica, sia stato negato a un marittimo il certificato di attitudine fisica, egli può richiedere di sottoporsi a sue spese a una nuova visita da parte di uno o più medici indipendenti.[^88]
 
 ## III. Certificato di idoneità
 
@@ -312,21 +371,21 @@ Trattandosi di navi costruite e approntate prima del 1953, ma che siano già sta
 
 ###### Art. 20
 
-<sup>1</sup> In quanto siano adempiute le condizioni richieste, l’Ufficio svizzero della navigazione marittima rilascia certificati svizzeri d’idoneità ai capitani e agli ufficiali di coperta e di macchina, alla squadra delle imbarcazioni di salvataggio, come anche ai marinai incaricati della guardia di ponte a bordo di navi svizzere; l’UFCOM procede analogamente per il rilascio dei certificati d’idoneità ai radiotelegrafisti di bordo.[^81]
+<sup>1</sup> In quanto siano adempiute le condizioni richieste, l’Ufficio svizzero della navigazione marittima rilascia certificati svizzeri d’idoneità ai capitani e agli ufficiali di coperta e di macchina, alla squadra delle imbarcazioni di salvataggio, come anche ai marinai incaricati della guardia di ponte a bordo di navi svizzere; l’UFCOM procede analogamente per il rilascio dei certificati d’idoneità ai radiotelegrafisti di bordo.[^89]
 
-<sup>2</sup> I certificati d’idoneità svizzeri possono essere rilasciati anche a cittadini stranieri occupati a bordo di navi svizzere, qualora sia provato che questi ultimi ne abbisognino per l’esercizio della loro attività a bordo.[^82]
+<sup>2</sup> I certificati d’idoneità svizzeri possono essere rilasciati anche a cittadini stranieri occupati a bordo di navi svizzere, qualora sia provato che questi ultimi ne abbisognino per l’esercizio della loro attività a bordo.[^90]
 
 <sup>3</sup> Chi intende conseguire un certificato d’idoneità svizzero deve fornire la prova di avere raggiunta l’età minima prescritta, di avere superato l’esame richiesto e di aver prestato servizio a bordo di una nave per il tempo di navigazione prestabilito. Tali disposizioni si applicano solamente per il lungo corso. Per tragitti limitati, l’ufficio svizzero della navigazione marittima determina, per ogni singolo caso, tenendo conto delle disposizioni vigenti negli Stati in cui avviene la formazione professionale, i minori requisiti indispensabili.
 
-<sup>4</sup> In casi motivati, l’Ufficio svizzero della navigazione marittima può, tenendo conto delle disposizioni delle convenzioni internazionali applicabili, rilasciare un certificato d’idoneità provvisorio, di validità limitata.[^83]
+<sup>4</sup> In casi motivati, l’Ufficio svizzero della navigazione marittima può, tenendo conto delle disposizioni delle convenzioni internazionali applicabili, rilasciare un certificato d’idoneità provvisorio, di validità limitata.[^91]
 
 ### 2. Età minima richiesta ed esame
 
 ###### Art. 21
 
-<sup>1</sup> L’età minima richiesta è di ventitré anni per il capitano e il primo ufficiale di macchina, di ventun anni per il primo ufficiale di coperta e il secondo ufficiale di macchina e di venti anni per tutti gli altri ufficiali dei servizi di coperta e di macchina come anche per i radiotelegrafisti.[^84]
+<sup>1</sup> L’età minima richiesta è di ventitré anni per il capitano e il primo ufficiale di macchina, di ventun anni per il primo ufficiale di coperta e il secondo ufficiale di macchina e di venti anni per tutti gli altri ufficiali dei servizi di coperta e di macchina come anche per i radiotelegrafisti.[^92]
 
-<sup>2</sup> L’esame per la rispettiva qualifica deve essere superato presso una scuola nautica riconosciuta dall’Ufficio svizzero della navigazione marittima; valgono a tali effetti le regole della scuola medesima. Per i radiotelegrafisti e per gli aiuti-radiotelegrafisti, l’esame deve invece aver luogo presso l’UFCOM.[^85]
+<sup>2</sup> L’esame per la rispettiva qualifica deve essere superato presso una scuola nautica riconosciuta dall’Ufficio svizzero della navigazione marittima; valgono a tali effetti le regole della scuola medesima. Per i radiotelegrafisti e per gli aiuti-radiotelegrafisti, l’esame deve invece aver luogo presso l’UFCOM.[^93]
 
 <sup>3</sup>
 
@@ -334,7 +393,7 @@ Il terzo e il quarto ufficiale di macchina non devono superare esami, ma devono 
 
 - a. d’aver compiuto a terra un tirocinio appropriato;
 - b. di essere raccomandati da un armatore circa la loro idoneità;
-- c. di aver partecipato a un corso pratico ammesso di lotta antincendio.[^86]
+- c. di aver partecipato a un corso pratico ammesso di lotta antincendio.[^94]
 
 ### 3. Durata della navigazione prescritta
 
@@ -347,7 +406,7 @@ La durata della navigazione a bordo di una nave marittima, necessaria per il con
 - – per il certificato d’idoneità di capitano, un anno con la qualifica di primo ufficiale di coperta oppure due anni con la qualifica di secondo ufficiale;
 - – per il certificato d’idoneità di primo ufficiale di coperta, un anno con la qualifica di terzo ufficiale di coperta che faccia servizio di guardia;
 - – per il certificato d’idoneità di secondo ufficiale di coperta, quattro anni nel personale di coperta, di cui un anno almeno con la qualifica di marinaio qualificato, o un anno e mezzo di servizio di coperta con la qualifica di aspirante ufficiale o di terzo ufficiale;
-- – per il certificato d’idoneità di terzo ufficiale di coperta, due anni e mezzo di servizio nel personale di coperta, di cui uno con la qualifica di marinaio qualificato o un anno di servizio di coperta con la qualifica di aspirante ufficiale.[^87]
+- – per il certificato d’idoneità di terzo ufficiale di coperta, due anni e mezzo di servizio nel personale di coperta, di cui uno con la qualifica di marinaio qualificato o un anno di servizio di coperta con la qualifica di aspirante ufficiale.[^95]
 
 <sup>2</sup> Agli ufficiali di macchina sono applicabili, per il servizio di officina e la durata della navigazione richiesta, le prescrizioni dello Stato, in cui avviene la formazione professionale o l’esame. Il terzo ufficiale deve tuttavia aver prestato servizio per almeno un anno con la qualifica di quarto ufficiale, e quest’ultimo almeno un anno con la qualifica di aiuto-macchinista, a bordo di una nave.
 
@@ -359,15 +418,15 @@ La durata della navigazione a bordo di una nave marittima, necessaria per il con
 
 ###### Art. 23
 
-<sup>1</sup> Nel corso della navigazione marittima, come pure nei giorni di arrivo e di partenza, comprese le domeniche e gli altri giorni festivi legali, la durata normale del lavoro è, per gli ufficiali, il personale di coperta, di macchina e del servizio radiotelegrafico, che siano di guardia, di otto ore giornaliere. Sono considerati giorni festivi legali in mare e nei porti Capodanno, il Venerdì Santo, il Lunedì di Pasqua, l’Ascensione, il Lunedì di Pentecoste, Natale e Santo Stefano.[^88]
+<sup>1</sup> Nel corso della navigazione marittima, come pure nei giorni di arrivo e di partenza, comprese le domeniche e gli altri giorni festivi legali, la durata normale del lavoro è, per gli ufficiali, il personale di coperta, di macchina e del servizio radiotelegrafico, che siano di guardia, di otto ore giornaliere. Sono considerati giorni festivi legali in mare e nei porti Capodanno, il Venerdì Santo, il Lunedì di Pasqua, l’Ascensione, il Lunedì di Pentecoste, Natale e Santo Stefano.[^96]
 
 <sup>2</sup> Le domeniche e gli altri giorni festivi riconosciuti passati a bordo come giorni lavorativi, devono essere compensati con altrettanti giorni di riposo in un porto, secondo le direttive del capitano. Qualora ciò non fosse possibile per mancanza di tempo o per altri gravi motivi, dev’essere corrisposta per ogni giorno di riposo non goduto una indennità pari a un trentesimo della retribuzione base mensile convenuta, con esclusione di indennità per alloggio e vitto.
 
 <sup>3</sup> In porto e alla rada, la durata normale del lavoro è, per gli ufficiali e per il personale di coperta, di macchina e del servizio radiotelegrafico, di otto ore giornaliere dal lunedì al venerdì, e di cinque ore il sabato.
 
-<sup>4</sup> Il servizio di picchetto in porto e alla rada, prestato in domenica, nei giorni festivi riconosciuti e di notte, deve essere compensato con altrettante ore di riposo o con il pagamento di un’indennità stabilita nel contratto di arruolamento.[^89]
+<sup>4</sup> Il servizio di picchetto in porto e alla rada, prestato in domenica, nei giorni festivi riconosciuti e di notte, deve essere compensato con altrettante ore di riposo o con il pagamento di un’indennità stabilita nel contratto di arruolamento.[^97]
 
-<sup>5</sup> Il servizio di guardia in porto e alla rada, prestato in domenica o nei giorni festivi riconosciuti, deve essere rimunerato come lavoro supplementare; è parimente considerato lavoro supplementare il servizio di guardia, prestato di notte, che supera la durata normale del lavoro giusta il capoverso 3.[^90]
+<sup>5</sup> Il servizio di guardia in porto e alla rada, prestato in domenica o nei giorni festivi riconosciuti, deve essere rimunerato come lavoro supplementare; è parimente considerato lavoro supplementare il servizio di guardia, prestato di notte, che supera la durata normale del lavoro giusta il capoverso 3.[^98]
 
 #### b. Marittimi non di guardia
 
@@ -379,7 +438,7 @@ La durata della navigazione a bordo di una nave marittima, necessaria per il con
 
 <sup>3</sup> In porto e alla rada, la durata normale del lavoro è di otto ore giornaliere dal lunedì al venerdì, e di cinque ore il sabato.
 
-<sup>4</sup> Il servizio di picchetto o di guardia in porto e alla rada, prestato in domenica, nei giorni festivi riconosciuti e di notte, è disciplinato dalle disposizioni dell’articolo 23 capoversi 4 e 5.[^91]
+<sup>4</sup> Il servizio di picchetto o di guardia in porto e alla rada, prestato in domenica, nei giorni festivi riconosciuti e di notte, è disciplinato dalle disposizioni dell’articolo 23 capoversi 4 e 5.[^99]
 
 #### c. Marittimi adibiti ai servizi complementari di bordo
 
@@ -387,7 +446,7 @@ La durata della navigazione a bordo di una nave marittima, necessaria per il con
 
 <sup>1</sup> La durata normale di lavoro nei servizi complementari di bordo è di nove ore giornaliere, tanto nei giorni feriali, quanto di domenica e nei giorni festivi riconosciuti, sia che la nave si trovi in navigazione, sia che si trovi in porto o alla rada. Di domenica e nei giorni festivi riconosciuti deve tuttavia di regola, essere prestato solamente il lavoro necessario per i servizi e per il vitto dell’equipaggio e degli eventuali passeggeri.
 
-<sup>2</sup> Il lavoro compiuto di domenica dà ai marittimi adibiti ai servizi complementari di bordo il diritto almeno a due giorni di riposo mensili. Spetta loro inoltre un giorno di riposo per ogni giorno festivo riconosciuto in cui abbiano prestato lavoro.[^92]
+<sup>2</sup> Il lavoro compiuto di domenica dà ai marittimi adibiti ai servizi complementari di bordo il diritto almeno a due giorni di riposo mensili. Spetta loro inoltre un giorno di riposo per ogni giorno festivo riconosciuto in cui abbiano prestato lavoro.[^100]
 
 <sup>3</sup> I giorni di riposo sono accordati nei porti, giusta le direttive del capitano. Qualora non possano essere goduti per mancanza di tempo o per altre gravi ragioni, ogni giorno di riposo è compensato con una indennità corrispondente a un trentesimo della retribuzione base mensile convenuta, con esclusione di indennità per alloggio e vitto.
 
@@ -399,11 +458,11 @@ La durata della navigazione a bordo di una nave marittima, necessaria per il con
 
 <sup>1</sup> Durante la navigazione e nel lungo corso, il servizio giornaliero degli ufficiali e del personale di coperta e di macchina è ripartito in tre turni di guardia.
 
-<sup>2</sup> Nel grande cabotaggio, a bordo delle navi con stazza lorda non superiore a mille tonnellate, nelle quali non sia possibile disporre un terzo turno di guardia a causa della mancanza di spazio, il servizio può essere ripartito in due turni. Su tutte le navi nel grande cabotaggio come pure sulle navi con stazza lorda non superiore a 4000 tonnellate, indipendentemente dalla zona di navigazione, il capitano può essere incorporato nel servizio di guardia. È considerato grande cabotaggio la navigazione tra i porti dell’Europa e quelli del Mediterraneo e del Mar Nero nonché la navigazione d’ugual genere nelle acque d’oltremare.[^93]
+<sup>2</sup> Nel grande cabotaggio, a bordo delle navi con stazza lorda non superiore a mille tonnellate, nelle quali non sia possibile disporre un terzo turno di guardia a causa della mancanza di spazio, il servizio può essere ripartito in due turni. Su tutte le navi nel grande cabotaggio come pure sulle navi con stazza lorda non superiore a 4000 tonnellate, indipendentemente dalla zona di navigazione, il capitano può essere incorporato nel servizio di guardia. È considerato grande cabotaggio la navigazione tra i porti dell’Europa e quelli del Mediterraneo e del Mar Nero nonché la navigazione d’ugual genere nelle acque d’oltremare.[^101]
 
 <sup>3</sup> Durante la navigazione, i marittimi non ripartiti nei turni di guardia e quelli adibiti ai servizi complementari di bordo prestano le loro ore di lavoro in un periodo di tempo di tredici ore consecutive.
 
-<sup>4</sup> Durante la navigazione marittima, i radiotelegrafisti prestano quotidianamente un servizio di otto ore, conformemente alle disposizioni del Regolamento delle radiocomunicazioni del 17 novembre 1995[^94] allegato alla Costituzione del 22 dicembre 1992[^95] dell’Unione internazionale delle telecomunicazioni e alla Convenzione del 22 dicembre 1992[^96] dell’Unione internazionale delle telecomunicazioni. L’Ufficio svizzero della navigazione marittima, dopo aver sentito le cerchie interessate, può liberarli dal servizio di turno se la nave è equipaggiata con apparecchi radiotelegrafici automatici supplementari. Il capitano può adibirli a lavori di scritturazione o ad altre mansioni amministrative una volta terminati gli eventuali lavori di manutenzione o di riparazione degli impianti elettronici.[^97]
+<sup>4</sup> Durante la navigazione marittima, i radiotelegrafisti prestano quotidianamente un servizio di otto ore, conformemente alle disposizioni del Regolamento delle radiocomunicazioni del 17 novembre 1995[^102] allegato alla Costituzione del 22 dicembre 1992[^103] dell’Unione internazionale delle telecomunicazioni e alla Convenzione del 22 dicembre 1992[^104] dell’Unione internazionale delle telecomunicazioni. L’Ufficio svizzero della navigazione marittima, dopo aver sentito le cerchie interessate, può liberarli dal servizio di turno se la nave è equipaggiata con apparecchi radiotelegrafici automatici supplementari. Il capitano può adibirli a lavori di scritturazione o ad altre mansioni amministrative una volta terminati gli eventuali lavori di manutenzione o di riparazione degli impianti elettronici.[^105]
 
 #### b. In porto e alla rada
 
@@ -415,7 +474,7 @@ La durata della navigazione a bordo di una nave marittima, necessaria per il con
 
 #### c. Lavoro dei giovani
 
-###### Art. 28[^98]
+###### Art. 28[^106]
 
 Le persone di età inferiore ai 18 anni non possono essere adibite al lavoro notturno. È considerata notte il tempo tra le ore ventuno e le ore sei.
 
@@ -433,7 +492,7 @@ In quanto non le disciplini la presente ordinanza, la ripartizione e la durata d
 
 <sup>1</sup> In casi speciali, in particolare quando lo esiga l’interesse della nave, del carico o delle persone a bordo, il capitano può protrarre la durata del lavoro. Gli ufficiali e gli altri componenti dell’equipaggio hanno l’obbligo di prestare il lavoro supplementare richiesto loro dal capitano.
 
-<sup>2</sup> Il lavoro supplementare deve essere evitato nei limiti del possibile e non deve superare, di regola, le quattro ore giornaliere; ciascun componente dell’equipaggio deve avere a disposizione, entro ogni periodo di ventiquattro ore, dieci ore di riposo, di cui sei ore ininterrotte.[^99]
+<sup>2</sup> Il lavoro supplementare deve essere evitato nei limiti del possibile e non deve superare, di regola, le quattro ore giornaliere; ciascun componente dell’equipaggio deve avere a disposizione, entro ogni periodo di ventiquattro ore, dieci ore di riposo, di cui sei ore ininterrotte.[^107]
 
 #### b. Obbligo d’indennità
 
@@ -453,9 +512,9 @@ Non sono considerati lavori supplementari e non danno luogo a indennità, anche 
 - – il tempo necessario per il cambio dei turni di guardia;
 - – i lavori personali dei singoli componenti dell’equipaggio per la manutenzione e il riassetto del proprio alloggio, dei propri indumenti e dei propri effetti.
 
-<sup>3</sup> Per tutto l’equipaggio il contratto d’arruolamento può stabilire un’indennità complessiva fissa di lavoro supplementare.[^100] Il maggior lavoro, di cui all’articolo 75 capoverso 1 della legge sulla navigazione marittima, è escluso da questo ordinamento.[^101]
+<sup>3</sup> Per tutto l’equipaggio il contratto d’arruolamento può stabilire un’indennità complessiva fissa di lavoro supplementare.[^108] Il maggior lavoro, di cui all’articolo 75 capoverso 1 della legge sulla navigazione marittima, è escluso da questo ordinamento.[^109]
 
-<sup>4</sup> La retribuzione ripartita giusta l’articolo 75 capoverso 1 della legge sulla navigazione marittima oppure quella determinante circa il calcolo dei compensi per atti d’assistenza o di salvataggio, secondo l’articolo 75 capoverso 2, è costituita dalla retribuzione di base, esclusa qualsiasi altra indennità.[^102]
+<sup>4</sup> La retribuzione ripartita giusta l’articolo 75 capoverso 1 della legge sulla navigazione marittima oppure quella determinante circa il calcolo dei compensi per atti d’assistenza o di salvataggio, secondo l’articolo 75 capoverso 2, è costituita dalla retribuzione di base, esclusa qualsiasi altra indennità.[^110]
 
 ## V. Vitto dell’equipaggio a bordo
 
@@ -491,7 +550,7 @@ Al fini della tutela della salute e del benessere dell’equipaggio e avuto rigu
 
 <sup>1</sup> Il cuoco di bordo, o altro componente dell’equipaggio designato dal capitano, deve tenere un controllo giornaliero del genere e della composizione dei pasti e dell’eventuale vitto supplementare.
 
-<sup>2</sup> Il capitano, o un componente dell’equipaggio da lui designato, tiene un controllo del genere e della quantità degli alimenti somministrati all’equipaggio nel corso di un mese o di un viaggio. Il rapporto di controllo deve essere firmato dal capitano e dal componente dell’equipaggio che l’ha compilato.[^103]
+<sup>2</sup> Il capitano, o un componente dell’equipaggio da lui designato, tiene un controllo del genere e della quantità degli alimenti somministrati all’equipaggio nel corso di un mese o di un viaggio. Il rapporto di controllo deve essere firmato dal capitano e dal componente dell’equipaggio che l’ha compilato.[^111]
 
 <sup>3</sup> Su richiesta dello stesso, i rapporti di controllo devono essere trasmessi per esame all’Ufficio svizzero della navigazione marittima.
 
@@ -511,17 +570,17 @@ Al fini della tutela della salute e del benessere dell’equipaggio e avuto rigu
 
 <sup>1</sup> I reclami dei componenti dell’equipaggio concernenti insufficienze dell’alloggio o del vitto, inosservanza delle prescrizioni sull’età minima, sulla visita medica, sulla ripartizione del lavoro, sulla sua durata e sul lavoro supplementare, devono essere presentate per iscritto al capitano. Il capitano deve annotare nel giornale di bordo tutti i reclami presentatigli e indicare i provvedimenti da lui presi per svolgere l’inchiesta e per ovviare agli inconvenienti lamentati.
 
-<sup>2</sup> Ciascun componente dell’equipaggio ha inoltre la possibilità di presentare il proprio reclamo direttamente all’Ufficio svizzero della navigazione marittima, in particolare se ritiene che né il capitano né l’armatore abbiano adottato i provvedimenti necessari per eliminare gli inconvenienti.[^104]
+<sup>2</sup> Ciascun componente dell’equipaggio ha inoltre la possibilità di presentare il proprio reclamo direttamente all’Ufficio svizzero della navigazione marittima, in particolare se ritiene che né il capitano né l’armatore abbiano adottato i provvedimenti necessari per eliminare gli inconvenienti.[^112]
 
-<sup>3</sup> In caso di violazione delle disposizioni della Convenzione sul lavoro marittimo del 23 febbraio 2006[^105] sulle condizioni di lavoro nel trasporto marittimo, il componente dell’equipaggio è abilitato a presentare reclamo direttamente al funzionario competente del porto in cui la nave ha fatto scalo. In casi simili le organizzazioni dei lavoratori e dei datori di lavoro interessate possono richiedere l’assistenza giudiziaria di cui all’articolo 59 capoverso 3 della legge federale del 23 settembre 1953 sulla navigazione marittima sotto bandiera svizzera.[^106]
+<sup>3</sup> In caso di violazione delle disposizioni della Convenzione sul lavoro marittimo del 23 febbraio 2006[^113] sulle condizioni di lavoro nel trasporto marittimo, il componente dell’equipaggio è abilitato a presentare reclamo direttamente al funzionario competente del porto in cui la nave ha fatto scalo. In casi simili le organizzazioni dei lavoratori e dei datori di lavoro interessate possono richiedere l’assistenza giudiziaria di cui all’articolo 59 capoverso 3 della legge federale del 23 settembre 1953 sulla navigazione marittima sotto bandiera svizzera.[^114]
 
 ## VII. Diritto alle vacanze dei componenti dell’equipaggio
 
 ### 1. Misura
 
-###### Art. 38[^107]
+###### Art. 38[^115]
 
-Il diritto minimo a vacanze pagate è determinato giusta l’articolo 329*a* del Codice delle obbligazioni[^108].
+Il diritto minimo a vacanze pagate è determinato giusta l’articolo 329*a* del Codice delle obbligazioni[^116].
 
 ### 2. Attuazione
 
@@ -543,23 +602,23 @@ Il diritto minimo a vacanze pagate è determinato giusta l’articolo 329*a* del
 
 <sup>2</sup> In quanto non sia altrimenti stabilito nel contratto d’arruolamento, l’indennità giornaliera di vitto è pari al reddito giornaliero in natura nelle professioni non agricole, quale calcolato agli effetti dei contributi da versarsi all’assicurazione svizzera per la vecchiaia e per i superstiti. L’indennità di vitto deve essere corrisposta prima dell’inizio delle vacanze.
 
-<sup>3</sup> Il diritto alle vacanze, esistente al momento della perdita della nave a causa di naufragio, non può essere computato nel periodo di disoccupazione effettivo, durante il quale l’equipaggio ha diritto a un’indennità, giusta l’articolo 86 della legge sulla navigazione marittima. L’indennità di disoccupazione a causa di naufragio, di cui al suindicato articolo 86, corrisponde alla retribuzione di base aumentata dell’indennità di vitto.[^109]
+<sup>3</sup> Il diritto alle vacanze, esistente al momento della perdita della nave a causa di naufragio, non può essere computato nel periodo di disoccupazione effettivo, durante il quale l’equipaggio ha diritto a un’indennità, giusta l’articolo 86 della legge sulla navigazione marittima. L’indennità di disoccupazione a causa di naufragio, di cui al suindicato articolo 86, corrisponde alla retribuzione di base aumentata dell’indennità di vitto.[^117]
 
 ## VIII. Assicurazione contro le malattie e gl’infortuni
 
 ### 1. Assicuratori
 
-###### Art. 41[^110]
+###### Art. 41[^118]
 
-<sup>1</sup> L’assicurazione contro le malattie e gli infortuni professionali deve essere stipulata con una società d’assicurazione ammessa dall’Autorità federale di vigilanza sui mercati finanziari a esercitare la propria attività in Svizzera oppure con una società d’assicurazione ammessa a esercitare la propria attività all’estero. Qualora l’armatore di una nave svizzera abbia istituito per il proprio personale una speciale cassa malati e detta cassa sia stata riconosciuta dalla Confederazione conformemente alla legge federale del 18 marzo 1994[^111] sull’assicurazione malattie, essa è ammessa a praticare l’assicurazione malattie prevista dalla presente ordinanza.
+<sup>1</sup> L’assicurazione contro le malattie e gli infortuni professionali deve essere stipulata con una società d’assicurazione ammessa dall’Autorità federale di vigilanza sui mercati finanziari a esercitare la propria attività in Svizzera oppure con una società d’assicurazione ammessa a esercitare la propria attività all’estero. Qualora l’armatore di una nave svizzera abbia istituito per il proprio personale una speciale cassa malati e detta cassa sia stata riconosciuta dalla Confederazione conformemente alla legge federale del 18 marzo 1994[^119] sull’assicurazione malattie, essa è ammessa a praticare l’assicurazione malattie prevista dalla presente ordinanza.
 
 <sup>2</sup> Ogni armatore di una nave svizzera deve trasmettere una copia del contratto d’assicurazione all’Ufficio svizzero della navigazione marittima. Le società d’assicurazione sono tenute a informare l’Ufficio svizzero della navigazione marittima, mediante lettera raccomandata, della dichiarazione di recesso del contratto o della scadenza del medesimo.
 
 ### 2. Prestazioni minime; contratto-tipo
 
-###### Art. 42[^112]
+###### Art. 42[^120]
 
-<sup>1</sup> Il Consiglio federale, sentiti i circoli interessati, stabilirà in un contratto-tipo le prestazioni minime e le norme particolari alle quali deve conformarsi il contratto d’assicurazione di una società d’assicurazione svizzera perché l’armatore adempia l’obbligo di assicurazione previsto dall’articolo 84 capoverso 3 della legge sulla navigazione marittima; il contratto-tipo è un allegato della presente ordinanza e ne è considerato parte integrante[^113]. I contratti delle società d’assicurazione straniere devono essere equivalenti e coprire le responsabilità degli armatori riguardo alle condizioni di lavoro sulle navi d’alto mare secondo la Convenzione del 23 febbraio 2006[^114] sul lavoro marittimo.
+<sup>1</sup> Il Consiglio federale, sentiti i circoli interessati, stabilirà in un contratto-tipo le prestazioni minime e le norme particolari alle quali deve conformarsi il contratto d’assicurazione di una società d’assicurazione svizzera perché l’armatore adempia l’obbligo di assicurazione previsto dall’articolo 84 capoverso 3 della legge sulla navigazione marittima; il contratto-tipo è un allegato della presente ordinanza e ne è considerato parte integrante[^121]. I contratti delle società d’assicurazione straniere devono essere equivalenti e coprire le responsabilità degli armatori riguardo alle condizioni di lavoro sulle navi d’alto mare secondo la Convenzione del 23 febbraio 2006[^122] sul lavoro marittimo.
 
 <sup>2</sup> Le prestazioni eseguite dall’assicuratore devono essere imputate a quelle eventualmente dovute dal contraente.
 
@@ -569,13 +628,19 @@ Il diritto minimo a vacanze pagate è determinato giusta l’articolo 329*a* del
 
 Sono considerati infortuni professionali tutti gli infortuni che colpiscono l’assicurato nell’adempimento dei suoi obblighi di servizio. Gli infortuni che accadono a bordo della nave, nel traffico con battello fra nave e nave e da nave a terraferma o ritorno, sono in ogni caso considerati infortuni professionali.
 
-### 4. ...[^115]
+### 4. ...[^123]
 
-# Capo V[^116] Limitazione della responsabilità
+## IX.[^124] Eccezione mediante accordo delle parti
+
+###### Art. 43a
+
+Sono possibili disposizioni derogatorie agli articoli 23–31 e 38–40 nel quadro di un contratto collettivo di lavoro con un’organizzazione svizzera di lavoratori, a condizione che siano compatibili con le disposizioni della Convenzione del 23 febbraio 2006[^125] sul lavoro marittimo e della legge sulla navigazione marittima.
+
+# Capo V[^126] Limitazione della responsabilità
 
 ## I. Responsabilità del vettore
 
-###### Art. 44[^117]
+###### Art. 44[^127]
 
 <sup>1</sup>
 
@@ -590,17 +655,17 @@ In applicazione dell’articolo 105 capoverso 3 della legge sulla navigazione ma
 
 ## II. ...
 
-###### Art. 44a[^118]
+###### Art. 44a[^128]
 
-# Capo VI[^119]. Disposizioni di procedura
+# Capo VI[^129]. Disposizioni di procedura
 
-## Sezione I. Limitazione della responsabilità mediante la costituzione di un fondo[^120]
+## Sezione I. Limitazione della responsabilità mediante la costituzione di un fondo[^130]
 
 ### I. Apertura della procedura
 
 #### 1. Domanda e ordinanza del giudice
 
-###### Art. 45[^121]
+###### Art. 45[^131]
 
 <sup>1</sup> L’armatore di una nave marittima o di una nave addetta alla navigazione interna, il quale, giusta l’articolo 49 capoverso 1 o 126 capoverso 2 della legge sulla navigazione marittima, intenda limitare la propria responsabilità mediante costituzione di uno o più fondi di limitazione, propone al giudice una domanda per l’apertura del procedimento, indicando l’importo dei fondi di limitazione, i creditori nei confronti dei quali egli vuole giovarsi del beneficio della limitazione, nonché la causa e l’ammontare dei loro crediti.
 
@@ -618,15 +683,15 @@ In applicazione dell’articolo 105 capoverso 3 della legge sulla navigazione ma
 
 <sup>2</sup> I termini di prescrizione e di decadenza sono parimente sospesi fino alla chiusura o alla sospensione del procedimento.
 
-<sup>3</sup> Avvenuta la costituzione dei fondi di limitazione e anticipate le spese del procedimento, sono revocati d’ufficio i sequestri e i pignoramenti eseguiti per crediti a cui si riferisce il procedimento, in quanto non abbia ancora avuto luogo alcuna realizzazione.[^122]
+<sup>3</sup> Avvenuta la costituzione dei fondi di limitazione e anticipate le spese del procedimento, sono revocati d’ufficio i sequestri e i pignoramenti eseguiti per crediti a cui si riferisce il procedimento, in quanto non abbia ancora avuto luogo alcuna realizzazione.[^132]
 
 #### 3. Il commissario
 
 ###### Art. 47
 
-<sup>1</sup> Il commissario dirama ai creditori le comunicazioni e le ingiunzioni necessarie, forma lo stato di graduazione e quello di ripartizione per ogni singolo fondo e distribuisce gli importi della responsabilità tra i creditori.[^123]
+<sup>1</sup> Il commissario dirama ai creditori le comunicazioni e le ingiunzioni necessarie, forma lo stato di graduazione e quello di ripartizione per ogni singolo fondo e distribuisce gli importi della responsabilità tra i creditori.[^133]
 
-<sup>2</sup> Contro i provvedimenti del commissario è ammesso reclamo all’autorità di vigilanza entro il termine di dieci giorni da quello in cui il reclamante ha avuto notizia del provvedimento: sono applicabili gli articoli 17 e seguenti della legge federale dell’11 aprile 1889[^124] sulla esecuzione e sul fallimento.
+<sup>2</sup> Contro i provvedimenti del commissario è ammesso reclamo all’autorità di vigilanza entro il termine di dieci giorni da quello in cui il reclamante ha avuto notizia del provvedimento: sono applicabili gli articoli 17 e seguenti della legge federale dell’11 aprile 1889[^134] sulla esecuzione e sul fallimento.
 
 <sup>3</sup> Le comunicazioni e le ingiunzioni dirette dal commissario ai creditori sono effettuate mediante lettera raccomandata. Qualora il domicilio di un creditore sia ignoto o non possa aver luogo una notificazione a mezzo posta, si provvede a una notificazione pubblica nel *Foglio ufficiale svizzero di commercio,* nonchè, al caso, in organi di pubblicazione stranieri. Qualora un creditore risieda all’estero a un indirizzo sconosciuto, il commissario comunica la notificazione pubblicata alla rappresentanza diplomatica o consolare dello Stato interessato.
 
@@ -641,41 +706,41 @@ In applicazione dell’articolo 105 capoverso 3 della legge sulla navigazione ma
 La comunicazione o la notificazione pubblica del commissario deve contenere:
 
 - a. il nome e il domicilio dell’armatore, come pure il nome, la nazionalità e il luogo d’immatricolazione della nave;
-- b.[^125] l’ammontare e il modo di computo dei fondi di limitazione, come anche la data e la modalità della prestazione;
+- b.[^135] l’ammontare e il modo di computo dei fondi di limitazione, come anche la data e la modalità della prestazione;
 - c. l’avvenimento o il viaggio al quale si riferiscono le pretese dei creditori;
 - d. l’ammontare del credito di ciascun creditore, secondo la domanda dell’armatore;
-- e.[^126] l’avvertenza che ciascun creditore può, nel termine di sessanta giorni dalla consegna alla posta della comunicazione o dalla pubblicazione della notificazione nel *Foglio* *ufficiale* *svizzero* *di* *commercio,* promuovere contro l’armatore un’azione volta a ottenere da quest’ultimo fondi di limitazione più elevati; in difetto che i fondi di limitazione costituiti dall’armatore si sono reputati accettati;
+- e.[^136] l’avvertenza che ciascun creditore può, nel termine di sessanta giorni dalla consegna alla posta della comunicazione o dalla pubblicazione della notificazione nel *Foglio* *ufficiale* *svizzero* *di* *commercio,* promuovere contro l’armatore un’azione volta a ottenere da quest’ultimo fondi di limitazione più elevati; in difetto che i fondi di limitazione costituiti dall’armatore si sono reputati accettati;
 - f. l’invito ai creditori a pronunciarsi, entro lo stesso termine, sui loro crediti che l’armatore ha incluso nel procedimento, in difetto di che è sottoposto al procedimento l’ammontare indicato dall’armatore;
 - g. il richiamo alle norme di decadenza contenute negli articoli 49 e 52 della presente ordinanza;
 - h. il nome e l’indirizzo del commissario.
 
-<sup>3</sup> Su domanda dell’armatore, il commissario, in una pubblica grida, deve diffidare anche gli altri creditori, sconosciuti all’armatore o non designati da lui, ad insinuare i loro crediti, che devono essere soddisfatti con un fondo di limitazione, entro il termine previsto nel capoverso 2 lettera e, corredandoli dei mezzi di prova.[^127]
+<sup>3</sup> Su domanda dell’armatore, il commissario, in una pubblica grida, deve diffidare anche gli altri creditori, sconosciuti all’armatore o non designati da lui, ad insinuare i loro crediti, che devono essere soddisfatti con un fondo di limitazione, entro il termine previsto nel capoverso 2 lettera e, corredandoli dei mezzi di prova.[^137]
 
-### II. Determinazione dei fondi di limitazione[^128]
+### II. Determinazione dei fondi di limitazione[^138]
 
 #### 1. Determinazione da parte del giudice su domanda del creditore
 
 ###### Art. 49
 
-<sup>1</sup> Entro il termine di sessanta giorni dalla consegna alla posta della comunicazione del commissario con la quale è notificata l’apertura del procedimento, oppure, per il caso che non abbia avuto luogo una comunicazione personale, dalla pubblicazione della notificazione nel Foglio ufficiale svizzero di commercio, il creditore, il cui credito sia stato incluso nel procedimento, può chiedere al giudice di stabilire fondi di limitazione più elevati di quelli costituiti dall’armatore, in difetto di che i fondi di limitazione si reputano accettati.[^129]
+<sup>1</sup> Entro il termine di sessanta giorni dalla consegna alla posta della comunicazione del commissario con la quale è notificata l’apertura del procedimento, oppure, per il caso che non abbia avuto luogo una comunicazione personale, dalla pubblicazione della notificazione nel Foglio ufficiale svizzero di commercio, il creditore, il cui credito sia stato incluso nel procedimento, può chiedere al giudice di stabilire fondi di limitazione più elevati di quelli costituiti dall’armatore, in difetto di che i fondi di limitazione si reputano accettati.[^139]
 
-<sup>2</sup> Qualora il creditore che ha promosso tale azione riesca vittorioso, gli compete l’importo eccedente del fondo di limitazione, fino a concorrenza del suo credito, comprese le sue spese processuali.[^130] L’eventuale eccedenza compete agli altri creditori. Qualora l’azione sia stata promossa da più creditori congiuntamente, l’aumento conseguito è ripartito, salvo diversa pattuizione, proporzionalmente ai crediti insinuati.
+<sup>2</sup> Qualora il creditore che ha promosso tale azione riesca vittorioso, gli compete l’importo eccedente del fondo di limitazione, fino a concorrenza del suo credito, comprese le sue spese processuali.[^140] L’eventuale eccedenza compete agli altri creditori. Qualora l’azione sia stata promossa da più creditori congiuntamente, l’aumento conseguito è ripartito, salvo diversa pattuizione, proporzionalmente ai crediti insinuati.
 
-<sup>3</sup> Determinando un fondo di limitazione più elevato, il giudice stabilisce contemporaneamente la modalità e il termine della prestazione.[^131]
+<sup>3</sup> Determinando un fondo di limitazione più elevato, il giudice stabilisce contemporaneamente la modalità e il termine della prestazione.[^141]
 
-#### 2. Modalità della costituzione e computo dei fondi di limitazione[^132]
+#### 2. Modalità della costituzione e computo dei fondi di limitazione[^142]
 
 ###### Art. 50
 
-<sup>1</sup> Chi intende costituire un fondo di limitazione deve, su ordine del giudice, depositarne l’ammontare presso l’istituto cantonale di deposito in modo che frutti interesse. In luogo di un deposito in contanti, il giudice può ordinare una garanzia irrevocabile di una banca svizzera o di una società d’assicurazione a favore del tribunale. In tal caso, l’importo garantito della responsabilità è aumentato dell’interesse ottenibile in caso di deposito. Qualora ricorrano sufficienti motivi, il giudice può prorogare il termine di costituzione di un fondo di limitazione.[^133]
+<sup>1</sup> Chi intende costituire un fondo di limitazione deve, su ordine del giudice, depositarne l’ammontare presso l’istituto cantonale di deposito in modo che frutti interesse. In luogo di un deposito in contanti, il giudice può ordinare una garanzia irrevocabile di una banca svizzera o di una società d’assicurazione a favore del tribunale. In tal caso, l’importo garantito della responsabilità è aumentato dell’interesse ottenibile in caso di deposito. Qualora ricorrano sufficienti motivi, il giudice può prorogare il termine di costituzione di un fondo di limitazione.[^143]
 
-<sup>2</sup> Qualora un fondo di limitazione sia stabilito in franchi oro, in unità di conto speciali o in valuta straniera, esso è convertito in franchi svizzeri al corso vigente il giorno della sua costituzione.[^134]
+<sup>2</sup> Qualora un fondo di limitazione sia stabilito in franchi oro, in unità di conto speciali o in valuta straniera, esso è convertito in franchi svizzeri al corso vigente il giorno della sua costituzione.[^144]
 
 <sup>3</sup> Qualora le norme del diritto straniero applicabile limitino la responsabilità dell’armatore al valore della nave o dispongano la responsabilità della sola nave, agli effetti del procedimento in Svizzera deve essere determinato il valore della nave e depositato il suo ammontare.
 
-#### 3. Diritto ai fondi di limitazione[^135]
+#### 3. Diritto ai fondi di limitazione[^145]
 
-###### Art. 51[^136]
+###### Art. 51[^146]
 
 <sup>1</sup> Un fondo di limitazione costituito dall’armatore non può essere pignorato né sequestrato in forza di crediti che non devono essere soddisfatti con mezzi provenienti da questo fondo medesimo.
 
@@ -691,15 +756,15 @@ La comunicazione o la notificazione pubblica del commissario deve contenere:
 
 <sup>2</sup> In difetto d’una dichiarazione scritta del creditore entro il termine predetto, il creditore è sottoposto al procedimento per l’importo indicato dall’armatore.
 
-<sup>3</sup> I crediti insinuati dai creditori in virtù dell’articolo 48 capoverso 3 sono sottoposti alla stessa procedura di quelli denunciati dall’armatore, sempreché quest’ultimo non faccia opposizione nei trenta giorni dalla comunicazione del commissario.[^137]
+<sup>3</sup> I crediti insinuati dai creditori in virtù dell’articolo 48 capoverso 3 sono sottoposti alla stessa procedura di quelli denunciati dall’armatore, sempreché quest’ultimo non faccia opposizione nei trenta giorni dalla comunicazione del commissario.[^147]
 
-<sup>4</sup> Il creditore, il cui credito è sottoposto al procedimento, non è con ciò privato del diritto di far valere la responsabilità illimitata dell’armatore per colpa propria.[^138]
+<sup>4</sup> Il creditore, il cui credito è sottoposto al procedimento, non è con ciò privato del diritto di far valere la responsabilità illimitata dell’armatore per colpa propria.[^148]
 
 #### 2. Scadenza e computo dei crediti
 
 ###### Art. 53
 
-<sup>1</sup> I crediti che devono essere soddisfatti con i singoli fondi di limitazione divengono esigibili il giorno della costituzione dei fondi. In tale giorno cessano di decorrere gli interessi.[^139]
+<sup>1</sup> I crediti che devono essere soddisfatti con i singoli fondi di limitazione divengono esigibili il giorno della costituzione dei fondi. In tale giorno cessano di decorrere gli interessi.[^149]
 
 <sup>2</sup> I crediti in valuta straniera sono convertiti in franchi svizzeri al corso vigente il giorno dell’apertura del procedimento.
 
@@ -707,7 +772,7 @@ La comunicazione o la notificazione pubblica del commissario deve contenere:
 
 ###### Art. 54
 
-<sup>1</sup> Per ogni fondo di limitazione sono ammessi nello stato di graduazione soltanto i crediti che devono essere soddisfatti con il fondo, conformemente alla procedura dell’articolo 52. La graduazione dei crediti avviene secondo le disposizioni delle convenzioni internazionali applicabili secondo l’articolo 49 della legge sulla navigazione marittima.[^140]
+<sup>1</sup> Per ogni fondo di limitazione sono ammessi nello stato di graduazione soltanto i crediti che devono essere soddisfatti con il fondo, conformemente alla procedura dell’articolo 52. La graduazione dei crediti avviene secondo le disposizioni delle convenzioni internazionali applicabili secondo l’articolo 49 della legge sulla navigazione marittima.[^150]
 
 <sup>2</sup> Lo stato di graduazione è depositato per sessanta giorni presso il tribunale, dove può esserne presa visione. Il commissario rende noto l’avvenuto deposito pubblicando l’avviso nel *Foglio ufficiale svizzero di commercio;* egli comunica copia dello stato di graduazione a ciascun creditore, indicandogli la data del deposito.
 
@@ -717,9 +782,9 @@ La comunicazione o la notificazione pubblica del commissario deve contenere:
 
 <sup>1</sup> Il creditore che intende contestare il credito di un altro creditore o la sua partecipazione allo stato di graduazione, deve agire in giudizio contro tale creditore entro il termine di sessanta giorni dall’avvenuto deposito dello stato di graduazione.
 
-<sup>2</sup> Qualora l’attore riesca vittorioso, l’ammontare della riduzione del dividendo spettante al convenuto su un fondo di limitazione serve al soddisfacimento dell’attore fino a concorrenza dell’intiero suo credito, comprese le sue spese processuali.[^141] L’eventuale eccedenza compete agli altri creditori. Qualora l’azione sia stata promossa da più creditori congiuntamente, è applicabile, per analogia, l’articolo 49 capoverso 2 periodo 2.[^142]
+<sup>2</sup> Qualora l’attore riesca vittorioso, l’ammontare della riduzione del dividendo spettante al convenuto su un fondo di limitazione serve al soddisfacimento dell’attore fino a concorrenza dell’intiero suo credito, comprese le sue spese processuali.[^151] L’eventuale eccedenza compete agli altri creditori. Qualora l’azione sia stata promossa da più creditori congiuntamente, è applicabile, per analogia, l’articolo 49 capoverso 2 periodo 2.[^152]
 
-<sup>3</sup> Qualora il creditore pretenda che il credito impugnato non sia soggetto alla limitazione della responsabilità o non possa essere ammesso negli stessi fondi di limitazione, è consentito l’intervento in causa dell’armatore.[^143]
+<sup>3</sup> Qualora il creditore pretenda che il credito impugnato non sia soggetto alla limitazione della responsabilità o non possa essere ammesso negli stessi fondi di limitazione, è consentito l’intervento in causa dell’armatore.[^153]
 
 <sup>4</sup> La sentenza che decide dell’opposizione è vincolante nei confronti dell’armatore e di tutti i creditori partecipanti al procedimento.
 
@@ -733,21 +798,21 @@ La comunicazione o la notificazione pubblica del commissario deve contenere:
 
 #### 6. Compensazione con crediti dell’armatore
 
-###### Art. 57[^144]
+###### Art. 57[^154]
 
-<sup>1</sup> Le disposizioni delle convenzioni internazionali applicabili giusta l’articolo 49 della legge sulla navigazione marittima si applicano alla compensazione dei crediti reciproci nati dallo stesso evento e all’estinzione d’altri crediti, mediante compensazione, innanzi l’apertura del procedimento.[^145]
+<sup>1</sup> Le disposizioni delle convenzioni internazionali applicabili giusta l’articolo 49 della legge sulla navigazione marittima si applicano alla compensazione dei crediti reciproci nati dallo stesso evento e all’estinzione d’altri crediti, mediante compensazione, innanzi l’apertura del procedimento.[^155]
 
-<sup>2</sup> Dopo l’apertura del procedimento di limitazione, un credito inclusovi può essere compensato con un credito dell’armatore, nato da un altro evento, soltanto fino a concorrenza del dividendo attribuitogli nei fondi di limitazione. Se il credito è stato compensato, il dividendo corrispondente spetta all’armatore.[^146]
+<sup>2</sup> Dopo l’apertura del procedimento di limitazione, un credito inclusovi può essere compensato con un credito dell’armatore, nato da un altro evento, soltanto fino a concorrenza del dividendo attribuitogli nei fondi di limitazione. Se il credito è stato compensato, il dividendo corrispondente spetta all’armatore.[^156]
 
 <sup>3</sup> Se il creditore, nei confronti del quale avviene la compensazione, si oppone alle pretese dell’armatore, il commissario deve depositare giudizialmente, perché venga assegnato all’avente diritto, il dividendo conteso.
 
-### IV. Ripartizione dei fondi di limitazione[^147]
+### IV. Ripartizione dei fondi di limitazione[^157]
 
 #### 1. Stato di ripartizione
 
 ###### Art. 58
 
-<sup>1</sup> Formato il giudicato su un fondo di limitazione e sulla graduatoria dei crediti ammessi, il commissario forma lo stato di ripartizione per ogni fondo di limitazione.[^148]
+<sup>1</sup> Formato il giudicato su un fondo di limitazione e sulla graduatoria dei crediti ammessi, il commissario forma lo stato di ripartizione per ogni fondo di limitazione.[^158]
 
 <sup>2</sup> Lo stato di ripartizione deve essere depositato per trenta giorni presso il tribunale, dove può esserne presa visione. Il commissario informa ciascun creditore dell’avvenuto deposito e gli rimette un estratto concernente il suo dividendo.
 
@@ -763,7 +828,7 @@ La comunicazione o la notificazione pubblica del commissario deve contenere:
 
 #### 3. Estinzione dei crediti
 
-###### Art. 60[^149]
+###### Art. 60[^159]
 
 <sup>1</sup> Il pagamento a ciascun creditore del dividendo che gli compete nei fondi di limitazione provoca l’estinzione del credito. Resta salva la responsabilità illimitata secondo le disposizioni delle convenzioni internazionali applicabili giusta l’articolo 49 della legge sulla navigazione marittima.
 
@@ -771,29 +836,29 @@ La comunicazione o la notificazione pubblica del commissario deve contenere:
 
 ### V. Chiusura o sospensione del procedimento
 
-###### Art. 61[^150]
+###### Art. 61[^160]
 
-<sup>1</sup> Avvenuta la ripartizione dei fondi di limitazione, il commissario presenta al giudice una relazione conclusiva.[^151] Questi, accertato che il procedimento è stato attuato in ogni sua parte, ne dichiara la chiusura.
+<sup>1</sup> Avvenuta la ripartizione dei fondi di limitazione, il commissario presenta al giudice una relazione conclusiva.[^161] Questi, accertato che il procedimento è stato attuato in ogni sua parte, ne dichiara la chiusura.
 
-<sup>2</sup> Qualora l’armatore non costituisca, nel termine assegnatogli, i fondi di limitazione da lui proposti o determinati dal giudice e non provveda all’anticipazione delle spese, il giudice sospende il procedimento. Il commissario notifica la sospensione ai creditori già informati del procedimento. Se un fondo di limitazione era già stato parzialmente costituito, quanto rimane, dedotte le spese sopportate, è restituito all’armatore.[^152]
+<sup>2</sup> Qualora l’armatore non costituisca, nel termine assegnatogli, i fondi di limitazione da lui proposti o determinati dal giudice e non provveda all’anticipazione delle spese, il giudice sospende il procedimento. Il commissario notifica la sospensione ai creditori già informati del procedimento. Se un fondo di limitazione era già stato parzialmente costituito, quanto rimane, dedotte le spese sopportate, è restituito all’armatore.[^162]
 
 ### VI. Procedimenti simultanei all’estero
 
-###### Art. 62[^153]
+###### Art. 62[^163]
 
-Qualora l’armatore venga contemporaneamente escusso all’estero per crediti inclusi in un procedimento aperto in Svizzera, il giudice, a richiesta dell’armatore, deve prendere le misure e le disposizioni necessarie per attuare la limitazione della sua responsabilità e per soddisfare uniformemente i creditori. Il giudice può, in particolare, ridurre un fondo di limitazione o attribuire all’armatore il dividendo spettante a un creditore, in quanto questi venga soddisfatto all’estero.[^154]
+Qualora l’armatore venga contemporaneamente escusso all’estero per crediti inclusi in un procedimento aperto in Svizzera, il giudice, a richiesta dell’armatore, deve prendere le misure e le disposizioni necessarie per attuare la limitazione della sua responsabilità e per soddisfare uniformemente i creditori. Il giudice può, in particolare, ridurre un fondo di limitazione o attribuire all’armatore il dividendo spettante a un creditore, in quanto questi venga soddisfatto all’estero.[^164]
 
 ## Sezione II. Omologazione giudiziale del regolamento d’avaria comune
 
-### I.[^155] Diritto applicabile
+### I.[^165] Diritto applicabile
 
 ###### Art. 63
 
-In caso di avaria comune sono applicabili le regole di York e di Anversa nel tenore dell’allegato IV[^156] della presente ordinanza.
+In caso di avaria comune sono applicabili le regole di York e di Anversa nel tenore dell’allegato IV[^166] della presente ordinanza.
 
-### II. Attuazione del regolamento d’avaria[^157]
+### II. Attuazione del regolamento d’avaria[^167]
 
-###### Art. 63a[^158]
+###### Art. 63a[^168]
 
 <sup>1</sup> In caso d’avaria comune di una nave marittima o di una nave adibita alla navigazione interna, il regolamento d’avaria è attuato da un perito (liquidatore d’avaria). Questi è nominato o dall’autorità competente del luogo ove deve procedersi al regolamento d’avaria, o dall’armatore o dal capitano, oppure d’intesa tra coloro che sono interessati al regolamento medesimo.
 
@@ -803,7 +868,7 @@ In caso di avaria comune sono applicabili le regole di York e di Anversa nel ten
 
 <sup>4</sup> Qualora la designazione del liquidatore o l’attuazione del regolamento in Svizzera siano indebitamente ritardate, chiunque abbia interesse può chiedere al giudice la designazione d’un liquidatore o la revoca del liquidatore in ritardo.
 
-### III. Omologazione del regolamento d’avaria comune[^159]
+### III. Omologazione del regolamento d’avaria comune[^169]
 
 #### 1. Domanda degli interessati
 
@@ -815,7 +880,7 @@ In caso di avaria comune sono applicabili le regole di York e di Anversa nel ten
 
 <sup>3</sup> La convocazione deve contenere l’avvertenza che, se l’interessato convocato non apparirà all’udienza o non farà prima di essa opposizione scritta avanti il giudice, sarà presunto il suo consenso sul regolamento d’avaria.
 
-<sup>4</sup> Alle autorità svizzere spetta la competenza di omologare il regolamento d’avaria, se quest’ultimo è stato compilato in Svizzera oppure se l’interessato al regolamento d’avaria, tanto come richiedente quanto come convenuto, ha il domicilio in Svizzera.[^160]
+<sup>4</sup> Alle autorità svizzere spetta la competenza di omologare il regolamento d’avaria, se quest’ultimo è stato compilato in Svizzera oppure se l’interessato al regolamento d’avaria, tanto come richiedente quanto come convenuto, ha il domicilio in Svizzera.[^170]
 
 #### 2. Componimento amichevole delle opposizioni
 
@@ -867,9 +932,9 @@ In caso di avaria comune sono applicabili le regole di York e di Anversa nel ten
 
 ###### Art. 70
 
-<sup>1</sup> In quanto la legge sulla navigazione marittima e la presente ordinanza non prevedano disposizioni particolari di procedura, si applicano le disposizioni della legge federale dell’11 aprile 1889[^161] sulla esecuzione e sul fallimento, e quelle contenute nelle ordinanze e nelle istruzioni che la integrano.
+<sup>1</sup> In quanto la legge sulla navigazione marittima e la presente ordinanza non prevedano disposizioni particolari di procedura, si applicano le disposizioni della legge federale dell’11 aprile 1889[^171] sulla esecuzione e sul fallimento, e quelle contenute nelle ordinanze e nelle istruzioni che la integrano.
 
-<sup>2</sup> Il termine «armatore», usato per il procedimento di limitazione della responsabilità mediante la costituzione di fondi di limitazione, è applicabile per analogia a qualsiasi persona che, conformemente agli articoli 49 e 126 capoverso 2 della legge sulla navigazione marittima e alle convenzioni internazionali ivi menzionate, può invocare la limitazione della responsabilità.[^162]
+<sup>2</sup> Il termine «armatore», usato per il procedimento di limitazione della responsabilità mediante la costituzione di fondi di limitazione, è applicabile per analogia a qualsiasi persona che, conformemente agli articoli 49 e 126 capoverso 2 della legge sulla navigazione marittima e alle convenzioni internazionali ivi menzionate, può invocare la limitazione della responsabilità.[^172]
 
 ### II. Autorità giudiziarie competenti
 
@@ -877,7 +942,7 @@ In caso di avaria comune sono applicabili le regole di York e di Anversa nel ten
 
 <sup>1</sup> Il Cantone di Basilea Città designa le autorità giudiziarie competenti a pronunciare le decisioni e le ordinanze attribuite al giudice dalla presente ordinanza. Esso emana le norme di procedura necessarie e la tariffa delle tasse.
 
-<sup>2</sup> Le violazioni, nel corso di una procedura esecutiva, degli articoli 46 e 51 devono essere fatte valere mediante reclamo ai sensi dell’articolo 17 e seguenti della legge federale dell’11 aprile 1889[^163] sulla esecuzione e sul fallimento.
+<sup>2</sup> Le violazioni, nel corso di una procedura esecutiva, degli articoli 46 e 51 devono essere fatte valere mediante reclamo ai sensi dell’articolo 17 e seguenti della legge federale dell’11 aprile 1889[^173] sulla esecuzione e sul fallimento.
 
 ### III. Arbitrato
 
@@ -887,7 +952,7 @@ In caso di avaria comune sono applicabili le regole di York e di Anversa nel ten
 
 <sup>2</sup> Sono osservati i termini processuali, qualora entro il termine stabilito per agire in giudizio, sia stato stipulato il compromesso in arbitri, l’attore abbia proceduto alla nomina del suo arbitro e il convenuto sia stato invitato a nominare il proprio oppure abbia chiesto la designazione di un arbitro unico. Decorre da tale momento un nuovo termine di trenta giorni, entro il quale la domanda deve essere presentata al tribunale arbitrale in difetto di che, si reputa scaduto il termine per agire.
 
-# Capo VII[^164]. Disposizioni finali
+# Capo VII[^174]. Disposizioni finali
 
 ## Entrata in vigore
 
@@ -899,7 +964,7 @@ Allegato I
 
 (art. 9 cpv. 1)
 
-# Regole per prevenire gli abbordi in mare[^165]
+# Regole per prevenire gli abbordi in mare[^175]
 
 Allegato II
 
@@ -909,7 +974,7 @@ Allegato III
 
 (art. 42)
 
-# Contratto tipo per l’assicurazione degli equipaggi delle <br>navi marittime[^166]
+# Contratto tipo per l’assicurazione degli equipaggi delle <br>navi marittime[^176]
 
 Approvato dal Consiglio federale il 23 novembre 1965
 
@@ -919,7 +984,7 @@ Approvato dal Consiglio federale il 23 novembre 1965
 
 ###### Art. 1
 
-<sup>1</sup> Conformemente all’articolo 84 della legge federale del 23 settembre 1953[^167] sulla navigazione marittima sotto bandiera svizzera e all’articolo 42 dell’ordinanza del 20 novembre 1956, l’intero equipaggio della nave è assicurato contro le malattie e gli infortuni professionali.
+<sup>1</sup> Conformemente all’articolo 84 della legge federale del 23 settembre 1953[^177] sulla navigazione marittima sotto bandiera svizzera e all’articolo 42 dell’ordinanza del 20 novembre 1956, l’intero equipaggio della nave è assicurato contro le malattie e gli infortuni professionali.
 
 <sup>2</sup> Appartengono all’equipaggio il capitano e gli altri marittimi che hanno un’occupazione a bordo e che come tali sono iscritti nel ruolo.
 
@@ -973,20 +1038,20 @@ Sono esclusi dall’assicurazione:
 
 ###### Art. 6
 
-<sup>1</sup> L’importo delle prestazioni assicurative è determinato esclusivamente dalle disposizioni della legge federale del 13 giugno 1911[^168] sull’assicurazione contro le malattie e gli infortuni (detta qui di seguito «LAMI»), riservato il capoverso 2 seguente. Per i casi che non sono chiaramente regolati dalla legge, è determinante la prassi dell’Istituto nazionale.
+<sup>1</sup> L’importo delle prestazioni assicurative è determinato esclusivamente dalle disposizioni della legge federale del 13 giugno 1911[^178] sull’assicurazione contro le malattie e gli infortuni (detta qui di seguito «LAMI»), riservato il capoverso 2 seguente. Per i casi che non sono chiaramente regolati dalla legge, è determinante la prassi dell’Istituto nazionale.
 
 <sup>2</sup>
 
 In deroga:
 
-- a. all’articolo 74 della LAMI[^169], l’indennità di malattia è pari al 100 per cento della mercede presa in considerazione conformemente alla lettera d;
-- b. all’articolo 77 della LAMI[^170], la rendita d’invalidità è pari, nel caso di totale incapacità al lavoro, al 100 per cento del salario preso in considerazione conformemente alla lettera d. Nel caso d’incapacità parziale al lavoro, la rendita è diminuita in proporzione;
-- c. agli articoli 84 a 87 della LAMI[^171], la rendita della vedova o del vedovo ammonta al 40 per cento, la rendita d’orfano semplice al 20 per cento, la rendita d’orfano doppio al 35 per cento e le rendite degli ascendenti e dei fratelli e sorelle insieme al 25 per cento del salario preso in considerazione conformemente alla lettera d. Le rendite ai superstiti non possono, in totale, superare il 90 per cento di tale salario;
-- d. agli articoli 74 capoverso 2, e 78 della LAMI[^172], si considera salario solo la mercede di base, cui vanno aggiunti gli importi da dichiarare all’assicurazione vecchiaia e superstiti (detta qui di seguito «AVS») per il mantenimento e l’alloggio, fino a concorrenza dell’importo massimo del guadagno annuale valido per l’assicurazione contro gli infortuni obbligatoria.
+- a. all’articolo 74 della LAMI[^179], l’indennità di malattia è pari al 100 per cento della mercede presa in considerazione conformemente alla lettera d;
+- b. all’articolo 77 della LAMI[^180], la rendita d’invalidità è pari, nel caso di totale incapacità al lavoro, al 100 per cento del salario preso in considerazione conformemente alla lettera d. Nel caso d’incapacità parziale al lavoro, la rendita è diminuita in proporzione;
+- c. agli articoli 84 a 87 della LAMI[^181], la rendita della vedova o del vedovo ammonta al 40 per cento, la rendita d’orfano semplice al 20 per cento, la rendita d’orfano doppio al 35 per cento e le rendite degli ascendenti e dei fratelli e sorelle insieme al 25 per cento del salario preso in considerazione conformemente alla lettera d. Le rendite ai superstiti non possono, in totale, superare il 90 per cento di tale salario;
+- d. agli articoli 74 capoverso 2, e 78 della LAMI[^182], si considera salario solo la mercede di base, cui vanno aggiunti gli importi da dichiarare all’assicurazione vecchiaia e superstiti (detta qui di seguito «AVS») per il mantenimento e l’alloggio, fino a concorrenza dell’importo massimo del guadagno annuale valido per l’assicurazione contro gli infortuni obbligatoria.
 
 ### II. Assicurazione contro le malattie
 
-###### Art. 7[^173]
+###### Art. 7[^183]
 
 Le prestazioni sono le seguenti:
 
@@ -1037,7 +1102,7 @@ L’assicurato è tenuto a fornire alla compagnia, entro 14 giorni, a pena di de
 
 ###### Art. 13
 
-Qualora la compagnia receda dal contratto, fondandosi sull’articolo 42 della legge federale del 2 aprile 1908[^174] sul contratto d’assicurazione, la sua garanzia cessa 14 giorni dopo la notifica alla contraente. Se la nave si trova ancora in mare, il contratto resta in ogni modo in vigore sino alla fine del viaggio iniziato, cioè sino all’arrivo nel porto di destinazione o in un porto di rifugio, nel qual caso il porto di rifugio è considerato come porto di destinazione.
+Qualora la compagnia receda dal contratto, fondandosi sull’articolo 42 della legge federale del 2 aprile 1908[^184] sul contratto d’assicurazione, la sua garanzia cessa 14 giorni dopo la notifica alla contraente. Se la nave si trova ancora in mare, il contratto resta in ogni modo in vigore sino alla fine del viaggio iniziato, cioè sino all’arrivo nel porto di destinazione o in un porto di rifugio, nel qual caso il porto di rifugio è considerato come porto di destinazione.
 
 ###### Art. 14
 
@@ -1049,7 +1114,7 @@ Per ogni controversia relativa al presente contratto, sono competenti esclusivam
 
 ###### Art. 16
 
-Valgono inoltre le disposizioni della legge federale del 2 aprile 1908[^175] sul contratto d’assicurazione.
+Valgono inoltre le disposizioni della legge federale del 2 aprile 1908[^185] sul contratto d’assicurazione.
 
 Allegato IV
 
@@ -1085,7 +1150,7 @@ Regola IV Taglio dei relittiLa perdita o il danno sopportati con il taglio di re
 
 Regola V Arenamento volontarioQuando una nave viene deliberatamente fatta arenare per la comune salvezza, indipendentemente se essa sarebbe o no stata trascinata a riva, le perdite o i danni risultanti sono considerati avaria comune.
 
-Regola VI[^176] Assistenzaa) Le spese incorse per l’assistenza delle parti intervenute, sia per contratto sia altrimenti, sono considerate avaria comune nella misura in cui le operazioni di assistenza abbiano perseguito lo scopo di preservare da pericoli le proprietà impegnate in un’operazione marittima comune.Le spese considerate avaria comune includono qualsiasi rimunerazione di assistenza per la cui fissazione sono calcolate l’abilità e gli sforzi degli assistenti per prevenire o limitare i danni all’ambiente, come enunciati nell’articolo 13 capoverso 1 lettera b della Convenzione Internazionale del 1989 sull’assistenza.b) L’indennità speciale dovuta all’assistente da parte dell’armatore, ai sensi dell’articolo 14 della Convenzione citata, alle condizioni stabilite dal paragrafo 4 del detto articolo o di qualsiasi altra disposizione di analoga portata, non sarà considerata avaria comune.
+Regola VI[^186] Assistenzaa) Le spese incorse per l’assistenza delle parti intervenute, sia per contratto sia altrimenti, sono considerate avaria comune nella misura in cui le operazioni di assistenza abbiano perseguito lo scopo di preservare da pericoli le proprietà impegnate in un’operazione marittima comune.Le spese considerate avaria comune includono qualsiasi rimunerazione di assistenza per la cui fissazione sono calcolate l’abilità e gli sforzi degli assistenti per prevenire o limitare i danni all’ambiente, come enunciati nell’articolo 13 capoverso 1 lettera b della Convenzione Internazionale del 1989 sull’assistenza.b) L’indennità speciale dovuta all’assistente da parte dell’armatore, ai sensi dell’articolo 14 della Convenzione citata, alle condizioni stabilite dal paragrafo 4 del detto articolo o di qualsiasi altra disposizione di analoga portata, non sarà considerata avaria comune.
 
 Regola VII Danno alle macchine e alle caldaieIl danno causato alle macchine e alle caldaie di una nave che è arenata e in posizione di pericolo, negli sforzi per farla rigalleggiare, è compreso nell’avaria comune quando sia provato che esso deriva dall’effettiva intenzione di far galleggiare la nave per la comune salvezza con rischio di tale danno. Trattandosi invece di nave galleggiante (non incagliata), nessuna perdita o danno causato dal funzionamento dell’apparecchio di propulsione e dalle caldaie può, in nessuna circostanza, essere considerato avaria comune.
 
@@ -1124,174 +1189,184 @@ Regola XXII Trattamento dei depositi in contantiQualora siano stati costituiti d
 [^3]: RS 747.11
 [^4]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
 [^5]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato). Di tale mod. è tenuto conto in tutto il presente testo.
-[^6]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato).
+[^6]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 307).
 [^7]: Nuovo testo giusta la cifra I dell’O del 29 giu. 1977, in vigore dal 1° ago. 1977 (RU 1977 1338).
 [^8]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
 [^9]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
 [^10]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
 [^11]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
 [^12]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^13]: RS 220
-[^14]: Introdotto dalla cifra I dell’O del 5 mag. 1993 (RU 1993 1710). Abrogato dalla cifra I dell’O del 9 ott. 2024, con effetto dal 1° gen. 2025 (RU 2024 574).
-[^15]: Introdotto dalla cifra I dell’O del 5 mag. 1993 (RU 1993 1710). Abrogato dalla cifra I dell’O del 9 ott. 2024, con effetto dal 1° gen. 2025 (RU 2024 574).
-[^16]: Introdotto dalla cifra I dell’O del 5 mag. 1993 (RU 1993 1710). Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^17]: Introdotto dalla cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
-[^18]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, con effetto dal 1° gen. 2025 (RU 2024 574).
+[^13]: Introdotto dalla cifra I dell’O del 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 307).
+[^14]: Introdotto dalla cifra I dell’O del 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 307).
+[^15]: RS 220
+[^16]: Introdotto dalla cifra I dell’O del 5 mag. 1993 (RU 1993 1710). Abrogato dalla cifra I dell’O del 9 ott. 2024, con effetto dal 1° gen. 2025 (RU 2024 574).
+[^17]: Introdotto dalla cifra I dell’O del 5 mag. 1993 (RU 1993 1710). Abrogato dalla cifra I dell’O del 9 ott. 2024, con effetto dal 1° gen. 2025 (RU 2024 574).
+[^18]: Introdotto dalla cifra I dell’O del 5 mag. 1993 (RU 1993 1710). Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
 [^19]: Introdotto dalla cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
-[^20]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^21]: Abrogato dalla cifra I dell’O del 9 ott. 2024, con effetto dal 1° gen. 2025 (RU 2024 574).
+[^20]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, con effetto dal 1° gen. 2025 (RU 2024 574).
+[^21]: Introdotto dalla cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
 [^22]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^23]: Introdotto dalla cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
-[^24]: Nuovo testo giusta la cifra II 6 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal 1° set. 2006 (RU 2007 3989).
-[^25]: RS 221.302
-[^26]: RS 220
-[^27]: Introdotto dalla cifra I dell’O del 25 ott. 1995, in vigore dal 15 nov. 1995 (RU 1995 4867).
-[^28]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
-[^29]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^30]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
-[^31]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
-[^32]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
-[^33]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^23]: Abrogato dalla cifra I dell’O del 9 ott. 2024, con effetto dal 1° gen. 2025 (RU 2024 574).
+[^24]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^25]: Introdotto dalla cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
+[^26]: Nuovo testo giusta la cifra II 6 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal 1° set. 2006 (RU 2007 3989).
+[^27]: RS 221.302
+[^28]: RS 220
+[^29]: Introdotto dalla cifra I dell’O del 25 ott. 1995, in vigore dal 15 nov. 1995 (RU 1995 4867).
+[^30]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 307).
+[^31]: Introdotto dalla cifra I dell’O del 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 307).
+[^32]: Introdotto dalla cifra I dell’O del 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 307).
+[^33]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
 [^34]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^35]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^36]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^37]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^38]: RS 0.747.305.411
-[^39]: RS 0.747.363.33
-[^40]: RS 0.747.363.331
-[^41]: RS 0.747.363.321
-[^42]: Abrogata dalla cifra I dell’O del 9 ott. 2024, con effetto dal 1° gen. 2025 (RU 2024 574).
-[^43]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^44]: RS 0.814.288.2
-[^45]: RU 2013 5525
-[^46]: RS 0.747.341.2
-[^47]: Introdotta dalla cifra I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 151).
-[^48]: FF 1995 IV 259
-[^49]: Introdotta dalla cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
-[^50]: RS 0.822.81
-[^51]: Introdotta dalla cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^52]: RS 0.747.305.412
-[^53]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^54]: Abrogati dalla cifra I dell’O del 9 ott. 2024, con effetto dal 1° gen. 2025 (RU 2024 574).
-[^55]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^56]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^57]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^58]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^59]: Non ratificata dalla Svizzera.
-[^60]: Introdotto dalla cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^61]: RS 0.814.288.2
-[^62]: Introdotto dalla cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^63]: RS 0.814.288.2
-[^64]: Introdotto dalla cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^65]: RS 0.814.295
-[^66]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^67]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^68]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^69]: Abrogato dalla cifra I dell’O del 20 feb. 2013, con effetto dal 20 ago. 2013 (RU 2013 813).
-[^70]: All. II alla presente O.
-[^71]: Nuovo testo del tit. giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^72]: RS 211.432.1
-[^73]: Introdotto dalla cifra I del DCF del 4 nov. 1966 (RU 1966 1513). Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^74]: Nuovo testo giusta la cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
-[^75]: Abrogato dalla cifra I dell’O del 22 dic. 1988, con effetto dal 1° feb. 1989 (RU 1989 220).
-[^76]: Nuovo testo giusta la cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
-[^77]: Nuovo testo giusta la cifra I dell’O del 29 giu. 1977, in vigore dal 1° ago. 1977 (RU 1977 1338).
-[^78]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^79]: Abrogato dalla cifra I dell’O del 22 dic. 1988, con effetto dal 1° feb. 1989 (RU 1989 220).
-[^80]: Nuovo testo giusta la cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
-[^81]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^82]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^83]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^84]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^85]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^35]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
+[^36]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 307).
+[^37]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
+[^38]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^39]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^40]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^41]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^42]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^43]: RS 0.747.305.411
+[^44]: RS 0.747.363.33
+[^45]: RS 0.747.363.331
+[^46]: RS 0.747.363.321
+[^47]: Abrogata dalla cifra I dell’O del 9 ott. 2024, con effetto dal 1° gen. 2025 (RU 2024 574).
+[^48]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^49]: RS 0.814.288.2
+[^50]: RU 2013 5525
+[^51]: RS 0.747.341.2
+[^52]: Introdotta dalla cifra I dell’O del 9 dic. 1996, in vigore dal 1° feb. 1997 (RU 1997 151).
+[^53]: FF 1995 IV 259
+[^54]: Introdotta dalla cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
+[^55]: RS 0.822.81
+[^56]: Introdotta dalla cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^57]: RS 0.747.305.412
+[^58]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^59]: Abrogati dalla cifra I dell’O del 9 ott. 2024, con effetto dal 1° gen. 2025 (RU 2024 574).
+[^60]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^61]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^62]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^63]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^64]: Non ratificata dalla Svizzera.
+[^65]: Introdotto dalla cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^66]: RS 0.814.288.2
+[^67]: Introdotto dalla cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^68]: RS 0.814.288.2
+[^69]: Introdotto dalla cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^70]: RS 0.814.295
+[^71]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^72]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^73]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^74]: Abrogato dalla cifra I dell’O del 20 feb. 2013, con effetto dal 20 ago. 2013 (RU 2013 813).
+[^75]: All. II alla presente O.
+[^76]: Nuovo testo giusta la cifra I dell’O del 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 307).
+[^77]: Introdotto dalla cifra I dell’O del 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 307).
+[^78]: RS 211.432.1
+[^79]: Introdotto dalla cifra I del DCF del 4 nov. 1966 (RU 1966 1513). Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^80]: Introdotto dalla cifra I dell’O del 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 307).
+[^81]: RS 220
+[^82]: Nuovo testo giusta la cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
+[^83]: Abrogato dalla cifra I dell’O del 22 dic. 1988, con effetto dal 1° feb. 1989 (RU 1989 220).
+[^84]: Nuovo testo giusta la cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
+[^85]: Nuovo testo giusta la cifra I dell’O del 29 giu. 1977, in vigore dal 1° ago. 1977 (RU 1977 1338).
 [^86]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^87]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^88]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^89]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^90]: Introdotto dalla cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^91]: Introdotto dalla cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^87]: Abrogato dalla cifra I dell’O del 22 dic. 1988, con effetto dal 1° feb. 1989 (RU 1989 220).
+[^88]: Nuovo testo giusta la cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
+[^89]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^90]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^91]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 [^92]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^93]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^94]: RS 0.784.403.1
-[^95]: RS 0.784.01
-[^96]: RS 0.784.02
-[^97]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^98]: Nuovo testo giusta la cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
-[^99]: Nuovo testo giusta la cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
-[^100]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^101]: Introdotto dalla cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^102]: Introdotto dalla cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^103]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^104]: Nuovo testo giusta la cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
-[^105]: RS 0.822.81
-[^106]: Introdotto dalla cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
-[^107]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^108]: RS 220
+[^93]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^94]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^95]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^96]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^97]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^98]: Introdotto dalla cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^99]: Introdotto dalla cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^100]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^101]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^102]: RS 0.784.403.1
+[^103]: RS 0.784.01
+[^104]: RS 0.784.02
+[^105]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^106]: Nuovo testo giusta la cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
+[^107]: Nuovo testo giusta la cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
+[^108]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 [^109]: Introdotto dalla cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^110]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^111]: RS 832.10
-[^112]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
-[^113]: All. III alla presente O.
-[^114]: RS 0.822.81
-[^115]: Abrogato dalla cifra I dell’O del 22 dic. 1989, con effetto dal 1° feb. 1989 (RU 1989 220).
-[^116]: Introdotto dalla cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^117]: Originariamente precedeva il Cap. V.
-[^118]: Abrogato dalla cifra I dell’O del 3 set. 1997, con effetto dal 1° nov. 1997 (RU 1997 2186).
-[^119]: Originario Cap. V.
-[^120]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^121]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^122]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^123]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^124]: RS 281.1
-[^125]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^126]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^127]: Introdotto dalla cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^128]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^129]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^130]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^110]: Introdotto dalla cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^111]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^112]: Nuovo testo giusta la cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
+[^113]: RS 0.822.81
+[^114]: Introdotto dalla cifra I dell’O del 20 feb. 2013, in vigore dal 20 ago. 2013 (RU 2013 813).
+[^115]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^116]: RS 220
+[^117]: Introdotto dalla cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^118]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^119]: RS 832.10
+[^120]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 574).
+[^121]: All. III alla presente O.
+[^122]: RS 0.822.81
+[^123]: Abrogato dalla cifra I dell’O del 22 dic. 1989, con effetto dal 1° feb. 1989 (RU 1989 220).
+[^124]: Introdotto dalla cifra I dell’O del 27 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 307).
+[^125]: RS 0.822.81
+[^126]: Introdotto dalla cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^127]: Originariamente precedeva il Cap. V.
+[^128]: Abrogato dalla cifra I dell’O del 3 set. 1997, con effetto dal 1° nov. 1997 (RU 1997 2186).
+[^129]: Originario Cap. V.
+[^130]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
 [^131]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 [^132]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 [^133]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^134]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^134]: RS 281.1
 [^135]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 [^136]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 [^137]: Introdotto dalla cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^138]: Originario cpv. 3. Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^138]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 [^139]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 [^140]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 [^141]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^142]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^142]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 [^143]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^144]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^144]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 [^145]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 [^146]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^147]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^148]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^147]: Introdotto dalla cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^148]: Originario cpv. 3. Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
 [^149]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^150]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^150]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 [^151]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^152]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^153]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^154]: Nuovo testo del per. 2 giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-[^155]: Introdotto dalla cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
-[^156]: RU 1993 2284
-[^157]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
-[^158]: Originario art. 63.
-[^159]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
-[^160]: Introdotto dalla cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
-[^161]: RS 281.1
-[^162]: Nuovo testo giusta la cifra I dell’O del 3 set. 1997, in vigore dal 1° nov. 1997 (RU 1997 2186).
-[^163]: RS 281.1
-[^164]: Originario Cap. VI.
-[^165]: RS 0.747.363.321
-[^166]: RU 1965 1013
-[^167]: RS 747.30
-[^168]: [CS 8 273; CS 2 193 in fine cifra II art. 6 n. 2 disp. fin. e trans. tit. X; RU 1959 876; 1964 981; 1968 65; 1977 2249 cifra I n. 611; 1982 196, 2184 art. 114; 1990 1091; 1991 362 cifra II n. 412; 1992 288 all. n. 37; 1995 511; 1998 3125 all. n. 4. RU 1995 1328 all. n. 1]. Vedi ora la LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
-[^169]: Ora: agli art. 16 e 17 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
-[^170]: Ora: all’art. 20 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
-[^171]: Ora: agli art. 28 a 33 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
-[^172]: Ora: agli art. 15 e 17 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
-[^173]: Nuovo testo giusta la cifra I dell’O dell 10 dic. 1973, in vigore dal 1° gen. 1974 (RU 1974 73).
-[^174]: RS 221.229.1
-[^175]: RS 221.229.1
-[^176]: Modificata dal Comitato marittimo internazionale (Conferenza di Parigi 1990).
+[^152]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^153]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^154]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^155]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^156]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^157]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^158]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^159]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^160]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^161]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^162]: Nuovo testo giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^163]: Nuovo testo giusta la cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^164]: Nuovo testo del per. 2 giusta la cifra I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+[^165]: Introdotto dalla cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
+[^166]: RU 1993 2284
+[^167]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
+[^168]: Originario art. 63.
+[^169]: Nuovo testo giusta la cifra I dell’O del 5 mag. 1993, in vigore dal 1° giu. 1993 (RU 1993 1710).
+[^170]: Introdotto dalla cifra I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+[^171]: RS 281.1
+[^172]: Nuovo testo giusta la cifra I dell’O del 3 set. 1997, in vigore dal 1° nov. 1997 (RU 1997 2186).
+[^173]: RS 281.1
+[^174]: Originario Cap. VI.
+[^175]: RS 0.747.363.321
+[^176]: RU 1965 1013
+[^177]: RS 747.30
+[^178]: [CS 8 273; CS 2 193 in fine cifra II art. 6 n. 2 disp. fin. e trans. tit. X; RU 1959 876; 1964 981; 1968 65; 1977 2249 cifra I n. 611; 1982 196, 2184 art. 114; 1990 1091; 1991 362 cifra II n. 412; 1992 288 all. n. 37; 1995 511; 1998 3125 all. n. 4. RU 1995 1328 all. n. 1]. Vedi ora la LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
+[^179]: Ora: agli art. 16 e 17 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
+[^180]: Ora: all’art. 20 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
+[^181]: Ora: agli art. 28 a 33 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
+[^182]: Ora: agli art. 15 e 17 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
+[^183]: Nuovo testo giusta la cifra I dell’O dell 10 dic. 1973, in vigore dal 1° gen. 1974 (RU 1974 73).
+[^184]: RS 221.229.1
+[^185]: RS 221.229.1
+[^186]: Modificata dal Comitato marittimo internazionale (Conferenza di Parigi 1990).
