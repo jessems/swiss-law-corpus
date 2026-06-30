@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "741.100"
 title: "Reglement der Kantonalen Kommission für Strassensignalisation"
 lang: "de"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.100/versions/3072/show_as_json"
+version: "2026-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.100/versions/3639/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19124"
 format: "lexwork"
 ---
 
 741.100
 
-Reglement<br>der Kantonalen Kommission für Strassensignalisation
+Reglement<br>der Kantonalen Kommission für Strassensignalisation \*
 
-vom 16.02.2022 (Stand 01.01.2022)
+(RKKSS)
+
+vom 16.02.2022 (Stand 01.07.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -125,9 +127,9 @@ verordnet: [^1]
 
 ###### Art. 9 Verfahren
 
-<sup>1</sup> Das Anbringen oder Entfernen von Strassensignalisationen und Markierungen muss von der Kommission, auf Gesuch des Strasseneigentümers, genehmigt werden
+<sup>1</sup> Das Anbringen oder Entfernen von Strassensignalisationen und Markierungen auf öffentlichen Strassen muss von der Kommission vorgängig genehmigt werden, und zwar auf Gesuch desjenigen hin, der die tatsächliche Herrschaft über die vom Gesuch betroffene öffentliche Strasse ausübt. \*
 
-<sup>2</sup> Wenn die Strassensignalisation privaten Interessen dient, namentlich Sicherheitsinteressen, wie das Anbringen eines Verkehrsspiegels, einer Markierung oder einer Vorschriftstafel, muss das Gesuch beim Gemeinderat eingereicht werden, welcher dann eine Vormeinung dazu abgibt und das Dossier für den Entscheid an die Kommission weiterleitet.
+<sup>2</sup> Wenn die Strassensignalisation privaten Interessen dient, namentlich Sicherheitsinteressen, wie das Anbringen eines Verkehrsspiegels, einer Markierung oder einer Vorschriftstafel, muss das Gesuch bei demjenigen eingereicht werden, der die tatsächliche Herrschaft über die vom Gesuch betroffene öffentliche Strasse ausübt und der dann eine Vormeinung dazu abgibt und das Dossier für den Entscheid an die Kommission weiterleitet. \*
 
 <sup>3</sup> Das Dossier hat je nach dem betreffenden Projekt die folgenden Unterlagen und Angaben zu enthalten:
 
@@ -146,6 +148,8 @@ verordnet: [^1]
 
 <sup>5</sup> Die Gemeinde kann die Bevölkerung über ihre Projekte und über Projekte des Kantons durch eine Publikation im Amtsblatt informieren. Eine solche Publikation begründet jedoch kein Einspracherecht.
 
+<sup>6</sup> Die Einreichung der Dossiers für Strassen- und Baustellensignalisationsverfahren erfolgt über zwei digitale Plattformen, nämlich SIROUT und SICHAN. \*
+
 # 4 Verfahren für Strassenreklamen (Art. 95 SSV)
 
 ###### Art. 10 Spezialbewilligungspflicht
@@ -158,11 +162,13 @@ verordnet: [^1]
 
 <sup>1</sup> Der Gesuchsteller leitet das Verfahren durch die Einreichung eines Baugesuchs bei der zuständigen Behörde ein.
 
-<sup>2</sup> Der Gemeinderat ist die zuständige Behörde für die Bewilligung von Strassenreklameprojekten, die von Privatpersonen ausgehen.
+<sup>2</sup> Der Gemeinderat ist die zuständige Behörde für die Bewilligung von Strassenreklameprojekten, die von Privatpersonen ausgehen. Er legt das vollständige Dossier der für die Untersuchung von Baugesuchen zuständigen kantonalen Stelle vor, die gemäss Artikel 26 Absatz 1 Buchstabe a der Bauverordnung (BauV) die erforderlichen Vormeinungen und Entscheide einholt. Zudem holt er eine Spezialbewilligung der kantonalen Baukommission (nachstehend: KBK) ein, falls das Projekt ausserhalb der Bauzone liegt. \*
 
-<sup>3</sup> Die kantonale Baukommission (nachstehend: KBK) ist die zuständige Behörde für Strassenreklameprojekte, die von der Gemeinde ausgehen oder an denen diese beteiligt ist.
+<sup>3</sup> Die KBK ist die zuständige Behörde für Strassenreklameprojekte, die von der Gemeinde ausgehen oder an denen diese beteiligt ist. \*
 
-<sup>4</sup> Die zuständige Behörde holt bei der Kommission eine Spezialbewilligung bezüglich der Verkehrssicherheit ein, und auch eine Bewilligung der KBK, wenn das Projekt von einer Privatperson ausgeht und ausserhalb der Bauzone liegt. Diese Entscheide sind für die zuständige Behörde bindend und integraler Bestandteil der Baubewilligung.
+<sup>4</sup> Die zuständige Behörde holt grundsätzlich bei der Kommission eine Spezialbewilligung bezüglich der Verkehrssicherheit ein. \*
+
+<sup>5</sup> Diese Spezialentscheide sind für die zuständige Behörde bindend und integraler Bestandteil der Baubewilligung. \*
 
 # 5 Entscheid der Kommission
 
@@ -190,7 +196,7 @@ verordnet: [^1]
 
 - a) Baustellensignalisation:
 - 1. Allgemeine Verwaltungskosten für das Gesuch
-- 2. Verwaltungskosten für die Veröffentlichung im Amtsblatt
+- 2. \* Verwaltungskosten für die Veröffentlichung im Amtsblatt
 - 3. Anfordern von zur Gesuchsbehandlung erforderlichen Unterlagen
 - 4. Anpassungsmassnahmen für Fussgänger und zur Einhaltung des BehiG
 - 5. Verkehrsumleitung
@@ -198,7 +204,7 @@ verordnet: [^1]
 - 7. Kontrolle der Signalisation auf Verlangen der Behörde
 - b) Genehmigung für Signale und Markierungen gemäss der SSV:
 - 8. Allgemeine Verwaltungskosten für das Gesuch
-- 9. Verwaltungskosten für die Veröffentlichung im Amtsblatt
+- 9. \* Verwaltungskosten für die Veröffentlichung im Amtsblatt
 - 10. Bearbeitungskosten bei aufwändigen Dossiers
 - c) Spezialbewilligung für Strassenreklamen:
 - 11. Allgemeine Verwaltungskosten für das Gesuch
@@ -209,7 +215,7 @@ verordnet: [^1]
 
 <sup>1</sup> Entscheide der Kommission können innert 30 Tagen nach ihrer Publikation mit schriftlicher und begründeter Beschwerde beim Staatsrat angefochten werden.
 
-<sup>2</sup> Während der Beschwerdefrist kann bei der Kommission und auf dem Gemeindebüro der Standortgemeinde Einsicht in das Dossier genommen werden.
+<sup>2</sup> Während der Beschwerdefrist kann bei der Kommission und beim Gesuchsteller des betreffenden Projekts Einsicht in das Dossier genommen werden. \*
 
 <sup>3</sup> Ausserdem sind die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) anwendbar.
 
@@ -220,11 +226,33 @@ CSW RO/AGS 2022-001
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 16.02.2022 | 01.01.2022 | Erlass | Erstfassung | RO/AGS 2022-001 |
+| 08.07.2026 | 01.07.2026 | Erlasstitel | geändert | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 9 Abs. 1 | geändert | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 9 Abs. 2 | geändert | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 9 Abs. 6 | eingefügt | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 11 Abs. 2 | geändert | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 11 Abs. 3 | geändert | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 11 Abs. 4 | geändert | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 11 Abs. 5 | eingefügt | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 13 Abs. 4, 2. | geändert | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 13 Abs. 4, 9. | geändert | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 14 Abs. 2 | geändert | RO/AGS 2026-093 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 16.02.2022 | 01.01.2022 | Erstfassung | RO/AGS 2022-001 |
+| Erlasstitel | 08.07.2026 | 01.07.2026 | geändert | RO/AGS 2026-093 |
+| Art. 9 Abs. 1 | 08.07.2026 | 01.07.2026 | geändert | RO/AGS 2026-093 |
+| Art. 9 Abs. 2 | 08.07.2026 | 01.07.2026 | geändert | RO/AGS 2026-093 |
+| Art. 9 Abs. 6 | 08.07.2026 | 01.07.2026 | eingefügt | RO/AGS 2026-093 |
+| Art. 11 Abs. 2 | 08.07.2026 | 01.07.2026 | geändert | RO/AGS 2026-093 |
+| Art. 11 Abs. 3 | 08.07.2026 | 01.07.2026 | geändert | RO/AGS 2026-093 |
+| Art. 11 Abs. 4 | 08.07.2026 | 01.07.2026 | geändert | RO/AGS 2026-093 |
+| Art. 11 Abs. 5 | 08.07.2026 | 01.07.2026 | eingefügt | RO/AGS 2026-093 |
+| Art. 13 Abs. 4, 2. | 08.07.2026 | 01.07.2026 | geändert | RO/AGS 2026-093 |
+| Art. 13 Abs. 4, 9. | 08.07.2026 | 01.07.2026 | geändert | RO/AGS 2026-093 |
+| Art. 14 Abs. 2 | 08.07.2026 | 01.07.2026 | geändert | RO/AGS 2026-093 |
 
 [^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Statuts, oder der Funktion in gleicher Weise für Frau und Mann.

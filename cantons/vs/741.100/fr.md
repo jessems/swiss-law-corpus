@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "741.100"
 title: "Reglement der Kantonalen Kommission für Strassensignalisation"
 lang: "fr"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.100/versions/3072/show_as_json"
+version: "2026-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.100/versions/3639/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19124"
 format: "lexwork"
 ---
 
 741.100
 
-Règlement<br>de la commission cantonale de signalisation routière
+Règlement<br>de la commission cantonale de signalisation routière \*
 
-du 16.02.2022 (état 01.01.2022)
+(RCCSR)
+
+du 16.02.2022 (état 01.07.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -125,9 +127,9 @@ ordonne: [^1]
 
 ###### Art. 9 Procédure
 
-<sup>1</sup> La mise en place et la suppression de la signalisation routière et du marquage sur les routes ouvertes au trafic doivent être préalablement approuvées par la commission sur requête du propriétaire de la route.
+<sup>1</sup> La mise en place et la suppression de la signalisation routière et du marquage sur les routes ouvertes au trafic doivent être préalablement approuvées par la commission, sur requête de celui exerçant la maîtrise effective sur les voies publiques pour lesquelles la demande est formulée. \*
 
-<sup>2</sup> Lorsque la signalisation routière poursuit des intérêts privés, notamment sécuritaire par la pose d’un miroir ainsi que d’un marquage ou d’un panneau de prescription, la requête doit être déposée auprès du conseil municipal, lequel est chargé d'émettre un préavis et de transmettre le dossier pour décision à la commission.
+<sup>2</sup> Lorsque la signalisation routière poursuit des intérêts privés, notamment sécuritaire par la pose d’un miroir ainsi que d’un marquage ou d’un panneau de prescription, la requête doit être déposée auprès de celui qui exerce la maîtrise effective sur la voie publique concernée par ladite demande, lequel est chargé d'émettre un préavis et de transmettre le dossier pour décision à la commission. \*
 
 <sup>3</sup> Les dossiers contiennent en fonction du projet concerné les documents et indications suivants:
 
@@ -146,6 +148,8 @@ ordonne: [^1]
 
 <sup>5</sup> La commune peut informer la population de ses projets ainsi que de ceux du canton par une publication au Bulletin officiel. Dite publication ne confère néanmoins pas de droit d'opposition.
 
+<sup>6</sup> Le dépôt des dossiers dans le cadre de la procédure de signalisation routière et d'autorisation de chantier, se fait par le biais de deux applications numériques, à savoir SIROUT et SICHAN. \*
+
 # 4 Procédure de réclames routières (art. 95 OSR)
 
 ###### Art. 10 Assujettissement à une décision spéciale
@@ -158,11 +162,13 @@ ordonne: [^1]
 
 <sup>1</sup> Le requérant engage la procédure par le dépôt auprès de l'autorité compétente d'une demande d'autorisation de construire.
 
-<sup>2</sup> Le conseil municipal est l'autorité compétente pour autoriser les projets de réclames routières émanant d'une personne privée.
+<sup>2</sup> Le conseil municipal est l'autorité compétente pour autoriser les projets de réclames routières émanant d'une personne privée. Dans ce cadre, il dépose le dossier complet auprès de l’organe cantonal en charge de l’instruction des demandes d’autorisation de construire, qui récolte les différents préavis et décisions y relatifs, conformément à l'article 26 alinéa 1 lettre a de l'ordonnance sur les constructions (LC). En sus, il sollicite une décision spéciale auprès de la commission cantonale des constructions (ci-après: CCC), si le projet se situe à l'extérieur de la zone à bâtir. \*
 
-<sup>3</sup> La commission cantonale des constructions (ci-après: CCC) est l'autorité compétente pour autoriser les projets de réclames routières émanant d'une commune ainsi que ceux auxquels celle-ci est partie prenante.
+<sup>3</sup> La CCC est l'autorité compétente pour autoriser les projets de réclames routières émanant d'une commune ainsi que ceux auxquels celle-ci est partie prenante. \*
 
-<sup>4</sup> L'autorité compétente sollicite une décision spéciale relative à la sécurité routière auprès de la commission et, en sus, auprès de la CCC lorsque le projet émane d'une personne privée et qu'il est situé à l'extérieur de la zone à bâtir. Ces décisions spéciales lient l'autorité compétente et font partie intégrante de l'autorisation de construire.
+<sup>4</sup> L'autorité compétente sollicite systématiquement une décision spéciale relative à la sécurité routière auprès de la commission. \*
+
+<sup>5</sup> Ces décisions spéciales lient l'autorité compétente et font partie intégrante de l'autorisation de construire. \*
 
 # 5 Décision de la commission
 
@@ -190,7 +196,7 @@ ordonne: [^1]
 
 - a) signalisation de chantier:
 - 1. frais généraux d'administration pour la demande
-- 2. frais administratifs pour la publication au Bulletin officiel
+- 2. \* frais administratifs pour la publication au Bulletin officiel
 - 3. demande complémentaire d'adaptation pour le suivi du dossier
 - 4. mesures d'adaptation pour les piétons et de respect de la LHand
 - 5. déviation du trafic routier
@@ -198,7 +204,7 @@ ordonne: [^1]
 - 7. contrôle de la signalisation sur demande d'une autorité
 - b) homologation de la signalisation verticale et horizontale selon l'OSR:
 - 8. frais généraux d'administration pour la demande
-- 9. frais administratifs pour la publication au Bulletin officiel
+- 9. \* frais administratifs pour la publication au Bulletin officiel
 - 10. frais de traitement du dossier selon la complexité
 - c) décision spéciale pour les réclames routières:
 - 11. frais généraux de traitement de la demande
@@ -209,7 +215,7 @@ ordonne: [^1]
 
 <sup>1</sup> Les décisions de la commission peuvent faire l'objet d'un recours motivé au Conseil d'Etat dans les 30 jours dès leur publication.
 
-<sup>2</sup> Durant le délai de recours, les dossiers sont consultables auprès de la commission et du bureau communal du projet concerné.
+<sup>2</sup> Durant le délai de recours, les dossiers sont consultables auprès de la commission et du requérant du projet concerné. \*
 
 <sup>3</sup> Pour le surplus, les dispositions de la loi sur la procédure et la juridiction administrative (LPJA) sont applicables.
 
@@ -220,11 +226,33 @@ RCV RO/AGS 2022-001
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 16.02.2022 | 01.01.2022 | Acte législatif | première version | RO/AGS 2022-001 |
+| 08.07.2026 | 01.07.2026 | Titre de l'acte législatif | modifié | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 9 al. 1 | modifié | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 9 al. 2 | modifié | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 9 al. 6 | introduit | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 11 al. 2 | modifié | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 11 al. 3 | modifié | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 11 al. 4 | modifié | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 11 al. 5 | introduit | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 13 al. 4, 2. | modifié | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 13 al. 4, 9. | modifié | RO/AGS 2026-093 |
+| 08.07.2026 | 01.07.2026 | Art. 14 al. 2 | modifié | RO/AGS 2026-093 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 16.02.2022 | 01.01.2022 | première version | RO/AGS 2022-001 |
+| Titre de l'acte législatif | 08.07.2026 | 01.07.2026 | modifié | RO/AGS 2026-093 |
+| Art. 9 al. 1 | 08.07.2026 | 01.07.2026 | modifié | RO/AGS 2026-093 |
+| Art. 9 al. 2 | 08.07.2026 | 01.07.2026 | modifié | RO/AGS 2026-093 |
+| Art. 9 al. 6 | 08.07.2026 | 01.07.2026 | introduit | RO/AGS 2026-093 |
+| Art. 11 al. 2 | 08.07.2026 | 01.07.2026 | modifié | RO/AGS 2026-093 |
+| Art. 11 al. 3 | 08.07.2026 | 01.07.2026 | modifié | RO/AGS 2026-093 |
+| Art. 11 al. 4 | 08.07.2026 | 01.07.2026 | modifié | RO/AGS 2026-093 |
+| Art. 11 al. 5 | 08.07.2026 | 01.07.2026 | introduit | RO/AGS 2026-093 |
+| Art. 13 al. 4, 2. | 08.07.2026 | 01.07.2026 | modifié | RO/AGS 2026-093 |
+| Art. 13 al. 4, 9. | 08.07.2026 | 01.07.2026 | modifié | RO/AGS 2026-093 |
+| Art. 14 al. 2 | 08.07.2026 | 01.07.2026 | modifié | RO/AGS 2026-093 |
 
 [^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
