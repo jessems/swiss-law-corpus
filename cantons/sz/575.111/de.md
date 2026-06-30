@@ -4,7 +4,7 @@ number: "575.111"
 title: "Verordnung über das Bestattungs- und Friedhofwesen"
 lang: "de"
 version: "2026-07-01"
-source: "https://www.lexfind.ch/tolv/260958/de"
+source: "https://www.lexfind.ch/tolv/265197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17346"
 format: "pdf-layout"
 ---
@@ -53,8 +53,7 @@ Diese Verordnung regelt das Bestattungs- und Friedhofwesen im Kanton Schwyz und 
 
 - a) Einrichtung und Betrieb einer allfälligen Aufbahrungsstelle;
 - b) Gestaltung und Benützung der öffentlichen Friedhöfe;
-
-Grundzüge der Gebührenregelung.
+- c) Grundzüge der Gebührenregelung.
 
 <sup>2</sup> Der Gemeinderat regelt den Vollzug, insbesondere:
 
