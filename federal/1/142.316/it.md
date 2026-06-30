@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/687"
 title: "Ordinanza del 25 ottobre 2017 concernente la procedura d'approvazione dei piani nel settore dell'asilo (OAPA)"
 short: "OAPA"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/687/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2017-687-20210101-it-xml-3.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/687/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2017-687-20260701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la procedura d’approvazione dei piani<br>nel settore 
 
 (OAPA)
 
-del 25 ottobre 2017 (Stato 1° gennaio 2021)
+del 25 ottobre 2017 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -125,7 +125,8 @@ La domanda deve contenere segnatamente le indicazioni e i documenti seguenti:
 - l. le domande di dissodamento con le indicazioni secondo le direttive giusta l’articolo 5 capoverso 3 dell’ordinanza del 30 novembre 1992[^5] sulle foreste;
 - m. l’inserimento nel piano settoriale Asilo;
 - n.[^6] il rapporto sui risultati, nonché le proposte scritte di un’eventuale procedura di partecipazione già eseguita (art. 10 cpv. 2);
-- o. le misure atte a garantire la sicurezza degli edifici e delle infrastrutture, in particolare nell’ambito della protezione antincendio e della pianificazione d’evacuazione.
+- o. le misure atte a garantire la sicurezza degli edifici e delle infrastrutture, in particolare nell’ambito della protezione antincendio e della pianificazione d’evacuazione;
+- p.[^7] per i progetti fuori delle zone edificabili: i piani dai quali risulti la delimitazione di eventuali edifici nuovi o demoliti ai sensi dell’articolo 25*a* capoverso 1 dell’ordinanza del 28 giugno 2000[^8] sulla pianificazione del territorio e di eventuali superfici impermeabilizzate nuove o demolite ai sensi dell’articolo 25*a* capoverso 2 dell’ordinanza sulla pianificazione del territorio.
 
 ###### Art. 7 Picchettamento (art. 95d LAsi)
 
@@ -153,13 +154,13 @@ Il DFGP invia la documentazione relativa alla domanda contemporaneamente alle au
 
 ###### Art. 10 Partecipazione della popolazione interessata (art. 95e cpv. 1 LAsi)
 
-<sup>1</sup> Durante il periodo di deposito pubblico dei piani, la popolazione interessata ha la possibilità di sottoporre proposte per scritto al Comune designato.[^7]
+<sup>1</sup> Durante il periodo di deposito pubblico dei piani, la popolazione interessata ha la possibilità di sottoporre proposte per scritto al Comune designato.[^9]
 
 <sup>2</sup> Il DFGP può rinunciare all’esecuzione di una procedura di partecipazione, se la SEM prova che la popolazione interessata ha potuto partecipare già prima in modo adeguato e che nel frattempo le condizioni non si sono modificate considerevolmente.
 
 <sup>3</sup> Nell’ambito della procedura semplificata di approvazione dei piani non ha luogo alcuna procedura di partecipazione.
 
-###### Art. 11 Opposizioni (art. 95g cpv. 1 e 3 LAsi)[^8]
+###### Art. 11 Opposizioni (art. 95g cpv. 1 e 3 LAsi)[^10]
 
 <sup>1</sup> Entro 30 giorni dalla pubblicazione del deposito pubblico dei piani nel Foglio federale può essere fatta opposizione al Comune ivi designato all’attenzione del DFGP. Entro il medesimo termine il Comune in questione può fare opposizione al Cantone all’attenzione del DFGP.
 
@@ -185,7 +186,7 @@ Il DFGP sottopone alla SEM i pareri e le opposizioni, nonché le proposte della 
 
 ###### Art. 15 Consultazione delle autorità specializzate della Confederazione (art. 95h LAsi)
 
-<sup>1</sup> La procedura di consultazione e la procedura di eliminazione delle divergenze si fondano sugli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^9] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>1</sup> La procedura di consultazione e la procedura di eliminazione delle divergenze si fondano sugli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^11] sull’organizzazione del Governo e dell’Amministrazione.
 
 <sup>2</sup> Il DFGP sottopone alle autorità specializzate della Confederazione i pareri dei Cantoni e dei Comuni, nonché le opposizioni e le proposte della popolazione. Le autorità specializzate si esprimono in modo definitivo entro un mese.
 
@@ -215,13 +216,13 @@ Il DFGP sottopone alla SEM i pareri e le opposizioni, nonché le proposte della 
 
 <sup>2</sup> Gli adattamenti importanti del progetto durante la procedura di approvazione dei piani devono essere annunciati agli interessati prima della decisione di approvazione dei piani.
 
-# Capitolo 4:[^10] Procedura di espropriazione
+# Capitolo 4:[^12] Procedura di espropriazione
 
 ## Sezione 1: Procedura di espropriazione combinata
 
 ###### Art. 19
 
-<sup>1</sup> Se per la realizzazione di un progetto è necessaria un’espropriazione, il DFGP esegue la procedura di espropriazione nell’ambito della procedura di approvazione dei piani secondo gli articoli 28–35 della legge federale del 20 giugno 1930[^11] sull’espropriazione (LEspr).
+<sup>1</sup> Se per la realizzazione di un progetto è necessaria un’espropriazione, il DFGP esegue la procedura di espropriazione nell’ambito della procedura di approvazione dei piani secondo gli articoli 28–35 della legge federale del 20 giugno 1930[^13] sull’espropriazione (LEspr).
 
 <sup>2</sup> La SEM trasmette al DFGP la documentazione necessaria secondo l’articolo 28 LEspr. Il DFGP può chiedere di completare la documentazione.
 
@@ -231,19 +232,19 @@ Abrogato
 
 ###### Art. 21 Opposizioni e richieste (art. 95g cpv. 2 LAsi)
 
-Le opposizioni e le richieste di cui all’articolo 33 LEspr[^12] devono essere presentate entro 30 giorni dalla pubblicazione del deposito pubblico dei piani nel Foglio federale al Comune ivi indicato e all’attenzione del DFGP.
+Le opposizioni e le richieste di cui all’articolo 33 LEspr[^14] devono essere presentate entro 30 giorni dalla pubblicazione del deposito pubblico dei piani nel Foglio federale al Comune ivi indicato e all’attenzione del DFGP.
 
 ## Sezione 2: Procedura di espropriazione autonoma
 
 ###### Art. 22
 
-Se devono essere autorizzate espropriazioni senza approvazione dei piani, il DFGP svolge la procedura di espropriazione autonoma secondo gli articoli 36–41 LEspr[^13].
+Se devono essere autorizzate espropriazioni senza approvazione dei piani, il DFGP svolge la procedura di espropriazione autonoma secondo gli articoli 36–41 LEspr[^15].
 
 ## Sezione 3: Procedura di conciliazione e di stima
 
 ###### Art. 23
 
-Dopo il passaggio in giudicato di un’approvazione dei piani è svolta, se necessario, la procedura di conciliazione e di stima davanti alla Commissione federale di stima secondo gli articoli 45–54 o 64–75 LEspr.[^14] Il DFGP trasmette alla Commissione la documentazione di cui agli articoli 34 capoverso 2 e 41 capoverso 2 LEspr.
+Dopo il passaggio in giudicato di un’approvazione dei piani è svolta, se necessario, la procedura di conciliazione e di stima davanti alla Commissione federale di stima secondo gli articoli 45–54 o 64–75 LEspr.[^16] Il DFGP trasmette alla Commissione la documentazione di cui agli articoli 34 capoverso 2 e 41 capoverso 2 LEspr.
 
 ###### Art. 24
 
@@ -260,12 +261,12 @@ Dopo il passaggio in giudicato di un’approvazione dei piani è svolta, se nece
 La decisione di approvazione dei piani contiene segnatamente:
 
 - a. le decisioni sulle richieste risultanti da consultazioni e opposizioni;
-- b. le decisioni sulle opposizioni contro espropriazioni rimaste contestate nella procedura di conciliazione, nonché sulle richieste di modifica di piani e richieste secondo gli articoli 7–10 LEspr[^15];
+- b. le decisioni sulle opposizioni contro espropriazioni rimaste contestate nella procedura di conciliazione, nonché sulle richieste di modifica di piani e richieste secondo gli articoli 7–10 LEspr[^17];
 - c. le condizioni e gli oneri, in particolare per quanto riguarda gli aspetti tecnici, le misure per la protezione della salute e della sicurezza dei lavoratori, l’esecuzione dei lavori, le misure di protezione durante i lavori e il ripristino dei luoghi nello stato originale;
-- d.[^16] ...
+- d.[^18] ...
 - e. le indicazioni su come sono state considerate le proposte della popolazione.
 
-<sup>3</sup> La decisione di approvazione dei piani avviene entro tre mesi dalla conclusione della procedura di consultazione o di un’eventuale procedura di eliminazione delle divergenze previste all’articolo 15.[^17] Se questo termine non può essere rispettato, il DFGP comunica alla SEM, con l’indicazione dei motivi, quando prenderà detta decisione.
+<sup>3</sup> La decisione di approvazione dei piani avviene entro tre mesi dalla conclusione della procedura di consultazione o di un’eventuale procedura di eliminazione delle divergenze previste all’articolo 15.[^19] Se questo termine non può essere rispettato, il DFGP comunica alla SEM, con l’indicazione dei motivi, quando prenderà detta decisione.
 
 ###### Art. 26 Notificazione
 
@@ -297,9 +298,18 @@ Il DFGP può autorizzare l’esecuzione immediata dei lavori quando:
 
 Gli adattamenti ulteriori del progetto devono essere sottoposti al DFGP. Esso ordina una nuova procedura di approvazione dei piani qualora si tratti di adattamenti importanti.
 
-###### Art. 29 Aggiornamento della misurazione ufficiale
+###### Art. 29[^20] Obblighi di notifica
 
-La SEM informa entro 30 giorni dalla conclusione dei lavori il servizio cantonale competente per la vigilanza sulla misurazione ufficiale in merito a modifiche che rendono necessario un aggiornamento della misurazione ufficiale.
+<sup>1</sup> Il DFGP informa l’Ufficio federale di topografia (swisstopo) in merito alla conclusione di una procedura di approvazione dei piani trasmettendo la decisione di approvazione dei piani e i piani richiesti da swisstopo.
+
+<sup>2</sup>
+
+Nel caso di costruzioni e impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale o della misurazione nazionale, la SEM è tenuta a comunicare a swisstopo entro 20 giorni, allegando i piani richiesti da swisstopo:
+
+- a. l’inizio dei lavori; e
+- b. il completamento dei lavori.
+
+<sup>3</sup> Se il progetto è situato in tutto o in parte fuori delle zone edificabili, la SEM trasmette sotto forma di geodati i piani di cui all’articolo 6 lettera p approvati con decisione passata in giudicato all’autorità cantonale competente di cui all’articolo 25 capoverso 2 della legge del 22 giugno 1979[^21] sulla pianificazione del territorio contestualmente alla comunicazione a swisstopo del completamento dei lavori.
 
 # Capitolo 6: Entrata in vigore
 
@@ -307,25 +317,29 @@ La SEM informa entro 30 giorni dalla conclusione dei lavori il servizio cantonal
 
 La presente ordinanza entra in vigore il 1° gennaio 2018.
 
-###### Art. 31[^18] Disposizione transitoria della modifica del 19 agosto 2020
+###### Art. 31[^22] Disposizione transitoria della modifica del 19 agosto 2020
 
 Le procedure d’espropriazione avviate prima dell’entrata in vigore della presente modifica e ancora pendenti sono concluse conformemente al diritto previgente.
 
 [^1]: RS 142.31
 [^2]: RS 748.131.1
 [^3]: RS 700.1
-[^4]: Introdotta dal n. I 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^4]: Introdotta dalla cifra I n. 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
 [^5]: RS 921.01
-[^6]: Nuovo testo giusta il n. I 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^7]: Nuovo testo giusta il n. I 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^8]: Nuovo testo giusta il n. I 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^9]: RS 172.010
-[^10]: Nuovo testo giusta il n. I 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^11]: RS 711
-[^12]: RS 711
+[^6]: Nuovo testo giusta la cifra I n. 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^7]: Introdotto dall’appendice n. 1 all’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^8]: RS 700.1
+[^9]: Nuovo testo giusta dalla cifra I n. 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^10]: Nuovo testo giusta la cifra I n. 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^11]: RS 172.010
+[^12]: Nuovo testo giusta la cifra I n. 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
 [^13]: RS 711
 [^14]: RS 711
 [^15]: RS 711
-[^16]: Abrogata dal n. I 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, con effetto dal 1° gen. 2021 (RU 2020 3995).
-[^17]: Nuovo testo giusta il n. I 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^18]: Introdotto dal n. I 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^16]: RS 711
+[^17]: RS 711
+[^18]: Abrogata dalla cifra I n. 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, con effetto dal 1° gen. 2021 (RU 2020 3995).
+[^19]: Nuovo testo giusta la cifra I n. 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^20]: Nuovo testo giusta l’appendice n. 1 all’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^21]: RS 700
+[^22]: Introdotto dalla cifra I n. 1 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
