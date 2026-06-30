@@ -3,345 +3,257 @@ jurisdiction: "VS"
 number: "173.102"
 title: "Reglement über die Archivierung der Gerichtsakten"
 lang: "fr"
-version: "2002-02-01"
-source: "https://www.lexfind.ch/tolv/244766/fr"
+version: "2026-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.102/versions/3662/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19193"
-format: "pdf"
+format: "lexwork"
 ---
 
 173.102
 
-Règlement
-sur l'archivage des dossiers judiciaires
-du 05.09.2001 (état 01.02.2002)
+Règlement<br>sur l'archivage des dossiers judiciaires
+
+du 05.09.2001 (état 01.07.2026)
 
 Le Tribunal cantonal
-vu l'article 29 de la loi d'organisation judiciaire du 27 juin 2000,
+
+vu l’article 44 alinéa 1 de la loi sur l'organisation de la Justice du 11 février 2009 (LOJ);
+
+vu la loi sur l'information du public, la protection des données et l'archivage du 9 octobre 2008 (LIPDA); \*
+
 arrête:
 
-1 Dispositions générales
-Art. 1
-1
+# 1 Dispositions générales
 
-But et champ d'application
+###### Art. 1 But et champ d'application
 
-Le présent règlement organise l'archivage des documents judiciaires:
+<sup>1</sup> Le présent règlement organise l'archivage des documents judiciaires:
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
+- a) des juges de commune;
+- b) des tribunaux de police;
+- c) \* …
+- d) des juges de district;
+- e) du tribunal des mineurs;
+- f) des tribunaux d'arrondissement;
+- g) \* …
+- h) \* …
+- i) \* du Tribunal cantonal;
+- j) \* du tribunal des mesures de contrainte et du tribunal de l'application des peines et mesures.
 
-des juges de commune;
-des tribunaux de police;
-des juges d'instruction;
-des juges de district;
-du tribunal des mineurs;
-des tribunaux d'arrondissement;
-du juge d'instruction cantonal;
-du ministère public;
-du Tribunal cantonal.
+<sup>2</sup> Il fixe en outre les modalités de consultation des archives judiciaires par des tiers.
 
-Il fixe en outre les modalités de consultation des archives judiciaires par
-des tiers.
-2
+<sup>3</sup> Pour les affaires en cours, le droit de procédure est réservé. \*
 
-Art. 2
+###### Art. 2 Principe
 
-Principe
+<sup>1</sup> Tous les documents judiciaires qui ont une valeur archivistique sont conservés durablement.
 
-Tous les documents judiciaires qui ont une valeur archivistique sont
-conservés durablement.
-1
+###### Art. 3 Définitions
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> Sont considérés comme documents tous les dossiers des autorités judiciaires, toutes les autres informations enregistrées sur quelque support que ce soit, ainsi que tous les outils et toutes les données complémentaires qui sont nécessaires à la compréhension et à l’utilisation des informations. \*
 
-1
+<sup>2</sup> … \*
 
-173.102
-Art. 3
+<sup>3</sup> Sont réputées archives judiciaires les dossiers dont la procédure est close et les documents utiles à l'histoire des autorités judiciaires mentionnées à l'article 1 et dont elles n'ont plus besoin au terme de la durée d’utilité légale et administrative. \*
 
-Définitions
+<sup>4</sup> Ont une valeur archivistique les documents qui ont une importance juridique ou administrative ou qui ont une grande valeur d'information. \*
 
-Sont considérés comme documents toutes les informations écrites sur papiers.
-1
+# 2 Archivage et conservation des documents
 
-Les informations enregistrées sur support électronique sont régies par la loi
-concernant la protection des données à caractère personnel.
-2
+###### Art. 4 Compétences
 
-Sont réputées archives judiciaires les dossiers dont la procédure est close
-et les documents utiles à l'histoire des autorités judiciaires mentionnées à
-l'article 1 et dont elles n'ont plus besoin en permanence.
-3
+<sup>1</sup> Les autorités judiciaires énumérées à l'article 1 sont responsables de l'archivage des documents qu'elles produisent.
 
-Ont une valeur archivistique les documents qui ont une importance juridiqueou administrative ou qui ont une grande valeur d'information.
-4
+<sup>2</sup> Lorsque le dossier est traité par diverses instances successives, il est archivé intégralement auprès de l'autorité de jugement de première instance.
 
-2 Archivage et conservation des documents
-Art. 4
+<sup>3</sup> Les autorités collégiales désignent un responsable de la tenue des archives.
 
-Compétences
+<sup>4</sup> En principe, les chancelleries des diverses instances ou un greffier désigné à cet effet par l'autorité compétente sont chargés de la gestion des archives conformément aux principes du présent règlement. \*
 
-Les autorités judiciaires énumérées à l'article 1 sont responsables de l'archivage des documents qu'elles produisent.
-1
+###### Art. 5 Surveillance
 
-Lorsque le dossier est traité par diverses instances successives, il est archivé intégralement auprès de l'autorité de jugement de première instance.
-2
+<sup>1</sup> Le Tribunal cantonal, en qualité d'autorité de surveillance des autorités judiciaires:
 
-Les autorités collégiales désignent un responsable de la tenue des archives.
-3
+- a) contrôle l'application de ce règlement par les autorités concernées;
+- b) prend toutes mesures utiles à son exécution;
+- c) \* consulte les Archives de l’Etat du Valais en tant qu'organe de conseil et de soutien.
 
-En principe, les chancelleries des diverses instances ou un greffier désigné
-à cet effet par l'autorité compétente sont chargées de la gestion des archives conformément aux principes du présent règlement.
-4
+<sup>2</sup> Cette surveillance est exercée par les juges de district en ce qui concerne les juges de commune et les tribunaux de police.
 
-Art. 5
+###### Art. 6 Actes de procédure
 
-Surveillance
+<sup>1</sup> Sont conservés durablement tous les actes et procédures: \*
 
-Le Tribunal cantonal, en qualité d'autorité de surveillance des autorités judiciaires:
-1
+- a) les mémoires des parties;
+- b) les preuves recueillies en cours d'instruction;
+- c) les ordonnances et décisions de procédure;
+- d) l'arrêt.
 
-a)
-b)
-c)
+<sup>2</sup> Dans les cas de procédures de mainlevée d’opposition, le renvoi des pièces aux parties est possible dès l’entrée en force du jugement. \*
 
-contrôle l'application de ce règlement par les autorités concernées;
-prend toutes mesures utiles à son exécution;
-consulte les archives cantonales en tant qu'organe de conseil.
+###### Art. 7 Autres documents
 
-Cette surveillance est exercée par les juges de district en ce qui concerne
-les juges de commune et les tribunaux de police.
-2
+<sup>1</sup> Les actes administratifs utiles à l'histoire ou au développement de l'institution concernée sont également conservés dans la mesure où ils ont un intérêt archivistique.
 
-2
+<sup>2</sup> Les demandes de consultation sont également conservées.
 
-173.102
-Art. 6
+###### Art. 8 Locaux et matériel
 
-Actes de procédure
+<sup>1</sup> Les communes du siège doivent mettre à la disposition des tribunaux des locaux d'archives.
 
-Sont conservés durablement tous les actes et procédures qui ne sont pas
-renvoyés aux parties:
-1
+<sup>2</sup> Ces locaux sont spécialement réservés à cet archivage et doivent être aménagés de façon à garantir la sécurité (feu, eau, vol) et la bonne conservation des documents (température et hygrométrie). \*
 
-a)
-b)
-c)
-d)
+<sup>3</sup> Une place suffisante pour plusieurs années ainsi qu'un emplacement destiné à la consultation doivent être prévus.
 
-les mémoires des parties;
-les preuves recueillies en cours d'instruction;
-les ordonnances et décisions de procédure;
-l'arrêt.
+<sup>4</sup> La répartition des frais entre l'Etat et les communes s'effectue selon les dispositions utiles.
 
-Ces dossiers d'instruction pénale clos par une ordonnance pénale sont détruits après trente ans.
-2
+###### Art. 9 Versement aux archives cantonales
 
-Art. 7
+<sup>1</sup> Les archives judiciaires de plus de 30 ans doivent être versées aux archives cantonales. \*
 
-Autres documents
+<sup>2</sup> La décision de la conservation définitive ou de l’élimination est prise en étroite collaboration entre les tribunaux et les Archives de l’Etat du Valais; les critères d’échantillonnage sont définis par directive. \*
 
-Les actes administratifs utiles à l'histoire ou au développement de l'institution concernée sont également conservés dans la mesure où ils ont un intérêt archivistique.
-1
+<sup>3</sup> Les documents qui n'ont pas été versés aux Archives de l'Etat du Valais sont détruits à l'échéance des délais de conservation. Toute élimination de documents est documentée par des bordereaux d’élimination et validée par les tribunaux et les Archives d’Etat. \*
 
-2
+<sup>4</sup> Chaque versement doit être accompagné d'un inventaire détaillé établi en deux exemplaires par les soins de l'autorité judiciaire concernée. Après enregistrement du versement, un exemplaire visé par les Archives de l’Etat du Valais sera retourné à l'autorité judiciaire concernée. \*
 
-Les demandes de consultation sont également conservées.
+# 3 Accès aux archives
 
-Art. 8
+###### Art. 10 Délai de protection
 
-Locaux et matériel
+<sup>1</sup> La consultation des archives judiciaires est régie par les articles 43 et 44 de la loi sur l'information du public, la protection des données et l'archivage (LIPDA). \*
 
-Les communes du siège doivent mettre à la disposition des tribunaux des
-locaux d'archives.
-1
+###### Art. 11 Calcul du délai de protection
 
-Ces locaux sont spécialement réservés à cet archivage et doivent être
-aménagés de façon à garantir la sécurité et la bonne conservation des documents.
-2
+<sup>1</sup> Le délai de protection commence à courir à partir de la fin de l'année au cours de laquelle le dernier acte de procédure a été effectué. Pour les autres documents, la fin de l'année du dernier document figurant au dossier est déterminante.
 
-Une place suffisante pour plusieurs années ainsi qu'un emplacement destiné à la consultation doivent être prévus.
-3
+<sup>2</sup> Le délai de protection vaut pour l'entier du dossier ou du document concerné.
 
-La répartition des frais entre l'Etat et les communes s'effectue selon les
-dispositions utiles.
-4
+###### Art. 12 Consultation pendant le délai de protection
 
-Art. 9
+<sup>1</sup> La consultation pendant le délai de protection peut être autorisée notamment lorsque:
 
-Versement aux archives cantonales
+- a) les parties concernées y consentent;
+- b) \* les personnes concernées sont décédées depuis au moins 10 ans;
+- c) les documents sont déjà accessibles au public, sous réserve de nouveaux motifs s'opposant à la consultation.
 
-Les archives judiciaires de plus de 50 ans peuvent être versées aux archives cantonales. Chaque versement doit être accompagné d'un inventaire
-détaillé établi en deux exemplaires par les soins de l'autorité judiciaire
-concernée. Après enregistrement du dépôt, un exemplaire visé par le service des archives sera retourné à l'autorité judiciaire concernée.
-1
+<sup>2</sup> La consultation peut être limitée en vue d'assurer la protection de la personnalité ou la sauvegarde d'intérêts privés ou publics importants, notamment lorsque les débats ont eu lieu à huis clos ou lorsqu'il s'agit de dossiers du Tribunal des mineurs.
 
-3
+###### Art. 13 Instruments de recherche
 
-173.102
-3 Accès aux archives
-Art. 10
+<sup>1</sup> Les instruments de recherche destinés spécialement à l'archivage tels que répertoires et inventaires facilitant l'accès aux archives peuvent être librement consultés.
 
-Délai de protection
+###### Art. 14 Demande de consultation durant le délai de protection \*
 
-Les archives judiciaires peuvent être consultées librement et gratuitement
-par le public après l'expiration d'un délai de protection de 50 ans. Ce délai
-peut être prolongé par l'autorité judiciaire compétente lorsque existe un intérêt public ou privé prépondérant, digne de protection, s'opposant à la consultation par des tiers.
-1
+<sup>1</sup> Une requête motivée écrite doit être adressée aux Archives de l’Etat du Valais en utilisant le formulaire prévu à cet effet en précisant clairement: \*
 
-Art. 11
+- a) \* les documents concernés;
+- b) \* la justification de la demande.
 
-Calcul du délai de protection
+<sup>2</sup> La requête:
 
-Le délai de protection commence à courir à partir de la fin de l'année au
-cours de laquelle le dernier acte de procédure a été effectué. Pour les autres
-documents, la fin de l'année du dernier document figurant au dossier est dé terminante.
-1
-
-Le délai de protection vaut pour l'entier du dossier ou du document concerné.
-2
-
-Art. 12
-
-Consultation pendant le délai de protection
-
-La consultation pendant le délai de protection peut être autorisée notamment lorsque:
-1
-
-a)
-b)
-c)
-
-les parties concernées y consentent;
-les personnes concernées sont décédées depuis au moins dix ans;
-les documents sont déjà accessibles au public, sous réserve de nouveaux motifs s'opposant à la consultation.
-
-La consultation peut être limitée en vue d'assurer la protection de la personnalité ou la sauvegarde d'intérêts privés ou publics importants, notamment lorsque les débats ont eu lieu à huis clos ou lorsqu'il s'agit de dossiers
-du Tribunal des mineurs.
-2
-
-Art. 13
-
-Instruments de recherche
-
-Les instruments de recherche destinés spécialement à l'archivage tels que
-répertoires et inventaires facilitant l'accès aux archives peuvent être librement consultés.
-1
-
-4
-
-173.102
-Art. 14
-
-Demande de consultation
-
-Une requête motivée écrite doit être adressée à l'autorité judiciaire ou au
-détenteur des archives dont la consultation est souhaitée.
-1
-
-2
-
-La requête:
-
-a)
-b)
-
-précise la qualité du requérant;
-donne des indications relatives à l'objet de la recherche et à la détermination la plus complète possible des documents ou des dossiers
-dont la consultation est souhaitée.
-
-Art. 15
-
-Décision
-
-L'autorité judiciaire compétente statue sur la demande en l'assortissant des
-charges et conditions utiles. Si l'autorité judiciaire est collégiale, la décision
-est prise par son président.
-1
-
-Les dispositions de la loi sur la procédure et la juridiction administratives
-sont applicables.
-2
-
-Art. 16
-
-Etendue de la consultation
-
-Le droit de consulter les archives comprend, sous réserve de décision
-contraire:
-1
-
-a)
-b)
-c)
-d)
-
-la consultation des instruments de recherche;
-la consultation des documents;
-la prise de notes manuscrites;
-la reproduction des pièces du dossier.
-
-Le droit de consulter les archives s'effectue, en règle générale, à l'emplacement prévu à cette fin.
-2
-
-Art. 17
-
-Emoluments
-
-La consultation des archives est gratuite. Est réservé le cas où la consultation des documents nécessite un important travail de collaboration du personnel du tribunal concerné.
-1
-
-Les reproductions sont facturées selon le tarif usuel des frais applicables
-devant les autorités judiciaires.
-2
-
-5
-
-173.102
-Art. 18
-
-Recours
-
-La décision des autorités judiciaires ou du détenteur des archives peut
-faire l'objet d'un recours auprès du Tribunal cantonal.
-1
-
-Art. 19
-
-Entrée en vigueur
-
-Le présent règlement, adopté en séance du Tribunal cantonal du 5 septembre 2001, entre en vigueur le 1er février 2002.
-1
-
-6
-
-173.102
-
-Tableau des modifications par date de décision
-Adoption
-Entrée en vigueur Elément
-Modification
-Source publication
-05.09.2001 01.02.2002
-Acte législatif première version RO/AGS 2002 f 148 | d 115
-
-7
-
-173.102
-
-Tableau des modifications par disposition
-Elément
-Adoption
-Entrée en vigueur Modification
-Source publication
-Acte législatif 05.09.2001 01.02.2002
-première version RO/AGS 2002 f 148 | d 115
-
-8
+- a) précise la qualité du requérant;
+- b) donne des indications relatives à l'objet de la recherche et à la détermination la plus complète possible des documents ou des dossiers dont la consultation est souhaitée.
+
+###### Art. 15 Décision de l’autorité compétente \*
+
+<sup>1</sup> L'autorité judiciaire compétente statue sur la demande qui lui a été transmise par les Archives de l'Etat du Valais en l'assortissant des charges et conditions utiles. Si l'autorité judiciaire est collégiale, la décision est prise par son président. \*
+
+<sup>2</sup> Les dispositions de la loi sur la procédure et la juridiction administratives sont applicables.
+
+###### Art. 16 Etendue de la consultation
+
+<sup>1</sup> Le droit de consulter les archives comprend, sous réserve de décision contraire:
+
+- a) la consultation des instruments de recherche;
+- b) la consultation des documents;
+- c) la prise de notes manuscrites;
+- d) la reproduction des pièces du dossier.
+
+<sup>2</sup> Le droit de consulter les archives s'effectue, en règle générale, à l'emplacement prévu à cette fin.
+
+###### Art. 17 Emoluments
+
+<sup>1</sup> La consultation des archives est gratuite. Est réservé le cas où la consultation des documents nécessite un important travail de collaboration du personnel du tribunal concerné.
+
+<sup>2</sup> Les reproductions sont facturées selon le tarif usuel des frais applicables devant les autorités judiciaires.
+
+###### Art. 18 Recours
+
+<sup>1</sup> La décision des autorités judiciaires ou du détenteur des archives peut faire l'objet d'un recours auprès du Tribunal cantonal.
+
+###### Art. 19 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement, adopté en séance du Tribunal cantonal du 5 septembre 2001, entre en vigueur le 1<sup>er</sup> février 2002.
+
+RCV RO/AGS 2002 f 148 | d 115
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 05.09.2001 | 01.02.2002 | Acte législatif | première version | RO/AGS 2002 f 148 \| d 115 |
+| 09.04.2026 | 01.07.2026 | Art. 15 al. 1 | modifié | CSW RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Préambule | modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 1 al. 1, c) | abrogé | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 1 al. 1, g) | abrogé | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 1 al. 1, h) | abrogé | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 1 al. 3 | introduit | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 3 al. 1 | modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 3 al. 2 | abrogé | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 3 al. 3 | modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 3 al. 4 | modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 4 al. 4 | modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 5 al. 1, c) | modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 6 al. 1 | modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 6 al. 2 | modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 8 al. 2 | modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 9 al. 1 | modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 9 al. 2 | introduit | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 9 al. 3 | introduit | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 9 al. 4 | introduit | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 10 al. 1 | modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 12 al. 1, b) | modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 14 | titre modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 14 al. 1 | modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 14 al. 1, a) | introduit | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 14 al. 1, b) | introduit | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 15 | titre modifié | RO/AGS 2026-097 |
+| 09.04.2026 | 01.07.2026 | Art. 15 al. 1 | modifié | RO/AGS 2026-097 |
+| 24.08.2026 | 01.07.2026 | Art. 1 al. 1, i) | modifié | RO/AGS 2026-122 |
+| 24.08.2026 | 01.07.2026 | Art. 1 al. 1, j) | introduit | RO/AGS 2026-122 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 05.09.2001 | 01.02.2002 | première version | RO/AGS 2002 f 148 \| d 115 |
+| Préambule | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
+| Art. 1 al. 1, c) | 09.04.2026 | 01.07.2026 | abrogé | RO/AGS 2026-097 |
+| Art. 1 al. 1, g) | 09.04.2026 | 01.07.2026 | abrogé | RO/AGS 2026-097 |
+| Art. 1 al. 1, h) | 09.04.2026 | 01.07.2026 | abrogé | RO/AGS 2026-097 |
+| Art. 1 al. 1, i) | 24.08.2026 | 01.07.2026 | modifié | RO/AGS 2026-122 |
+| Art. 1 al. 1, j) | 24.08.2026 | 01.07.2026 | introduit | RO/AGS 2026-122 |
+| Art. 1 al. 3 | 09.04.2026 | 01.07.2026 | introduit | RO/AGS 2026-097 |
+| Art. 3 al. 1 | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
+| Art. 3 al. 2 | 09.04.2026 | 01.07.2026 | abrogé | RO/AGS 2026-097 |
+| Art. 3 al. 3 | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
+| Art. 3 al. 4 | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
+| Art. 4 al. 4 | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
+| Art. 5 al. 1, c) | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
+| Art. 6 al. 1 | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
+| Art. 6 al. 2 | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
+| Art. 8 al. 2 | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
+| Art. 9 al. 1 | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
+| Art. 9 al. 2 | 09.04.2026 | 01.07.2026 | introduit | RO/AGS 2026-097 |
+| Art. 9 al. 3 | 09.04.2026 | 01.07.2026 | introduit | RO/AGS 2026-097 |
+| Art. 9 al. 4 | 09.04.2026 | 01.07.2026 | introduit | RO/AGS 2026-097 |
+| Art. 10 al. 1 | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
+| Art. 12 al. 1, b) | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
+| Art. 14 | 09.04.2026 | 01.07.2026 | titre modifié | RO/AGS 2026-097 |
+| Art. 14 al. 1 | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
+| Art. 14 al. 1, a) | 09.04.2026 | 01.07.2026 | introduit | RO/AGS 2026-097 |
+| Art. 14 al. 1, b) | 09.04.2026 | 01.07.2026 | introduit | RO/AGS 2026-097 |
+| Art. 15 | 09.04.2026 | 01.07.2026 | titre modifié | RO/AGS 2026-097 |
+| Art. 15 al. 1 | 09.04.2026 | 01.07.2026 | modifié | CSW RO/AGS 2026-097 |
+| Art. 15 al. 1 | 09.04.2026 | 01.07.2026 | modifié | RO/AGS 2026-097 |
