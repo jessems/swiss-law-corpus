@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.315"
 title: "Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über das Krebsregister beider Basel"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.315/versions/6533/show_as_json"
+version: "2026-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.315/versions/7198/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34962"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft üb
 
 (Krebsregistervereinbarung)
 
-Vom 28. Juni 2019 (Stand 1. Januar 2019)
+Vom 28. Juni 2019 (Stand 1. Juli 2026)
 
 Die Regierungsräte der diese Vereinbarung unterzeichnenden Kantone beschliessen,
 
@@ -54,13 +54,13 @@ das Folgende:
 
 ###### § 5 Finanzierung
 
-<sup>1</sup> Der Kanton Basel-Landschaft leistet dem Kanton Basel-Stadt im Sinne eines Leistungseinkaufs für die Betriebs- und Investitionskosten des KRBB einen jährlichen Beitrag in der Höhe von total Fr. 510‘000. Die Berechnung des jährlichen Gesamtbeitrags basiert auf einem Pro-Kopfbeitrag von Fr. 1.77 pro Einwohnerin und Einwohner und auf der Bevölkerungsstatistik des Kantons Basel-Landschaft per 31. Dezember 2017.
+<sup>1</sup> Der Kanton Basel-Landschaft entrichtet dem Kanton Basel-Stadt für die gesamten Betriebs- und Investitionskosten des KRBB einen jährlichen Beitrag. Die Berechnung dieses jährlichen Beitrags basiert auf der Bevölkerungsstatistik des Kantons Basel-Landschaft und einem Pro-Kopf-Beitrag pro Einwohnerin und Einwohner, der vom Gesundheitsdepartement des Kantons Basel-Stadt und der Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft vereinbart wird. \*
 
 <sup>2</sup> Der jährliche Beitrag ist bis spätestens Ende des 2. Quartals des laufenden Jahres zu leisten.
 
-<sup>3</sup> Die Höhe des jährlichen Beitrags wird periodisch alle vier Jahre oder bei Bedarf anhand der Jahresrechnung und der mittelfristigen Planung überprüft.
+<sup>3</sup> Die Höhe des jährlichen Beitrags wird periodisch alle vier Jahre anhand der aktuellen Bevölkerungsstatistik des Kantons Basel-Landschaft, der Jahresrechnung und der mittelfristigen Planung überprüft und allenfalls angepasst. \*
 
-<sup>4</sup> Allfällige Überschüsse oder Defizite werden bilanziert und anteilsmässig mit den jährlichen Beiträgen im Folgejahr verrechnet. Von der Verrechnung ausgenommen sind allfällige Überschüsse aufgrund von zusätzlichen Mitteln im Rahmen des ordentlichen Budgets oder aufgrund von Drittmitteln.
+<sup>4</sup> … \*
 
 <sup>5</sup> Falls das KRBB die vereinbarten Leistungen gemäss § 2 der Vereinbarung nicht oder nur unzureichend erbringen kann, verpflichten sich die Parteien, partnerschaftlich eine Lösung zu finden.
 
@@ -107,11 +107,17 @@ KB 10.07.2019
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 28.06.2019 | 01.01.2019 | Erlass | Erstfassung | KB 10.07.2019 |
+| 15.12.2026 | 01.07.2026 | § 5 Abs. 1 | geändert | KB 19.12.2026 |
+| 15.12.2026 | 01.07.2026 | § 5 Abs. 3 | geändert | KB 19.12.2026 |
+| 15.12.2026 | 01.07.2026 | § 5 Abs. 4 | aufgehoben | KB 19.12.2026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.06.2019 | 01.01.2019 | Erstfassung | KB 10.07.2019 |
+| § 5 Abs. 1 | 15.12.2026 | 01.07.2026 | geändert | KB 19.12.2026 |
+| § 5 Abs. 3 | 15.12.2026 | 01.07.2026 | geändert | KB 19.12.2026 |
+| § 5 Abs. 4 | 15.12.2026 | 01.07.2026 | aufgehoben | KB 19.12.2026 |
 
 [^1]: SR 818.33
