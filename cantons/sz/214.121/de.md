@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "214.121"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/206672/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17520"
 format: "pdf-layout"
 ---
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1[^4] Geltungsbereich
 
-<sup>1</sup> Die Verordnung regelt insbesondere:
+Die Verordnung regelt insbesondere:
 
 - a) die Arbeiten der Geometer in der amtlichen Vermessung (AV);
 - b) den Anschluss der Geometer an die Nachführungsinfrastruktur des Kantons;
@@ -31,27 +31,19 @@ beschliesst:
 - d) den Verkehr zwischen Amt für Geoinformation (AGI) und Grundbuchamt;
 - e) die Datenabgabe.
 
-<sup>2</sup> Sie gilt für folgende Vermessungsqualitätsstandards:
-
-- a) halbgrafische Vermessungen (HG);
-- b) teilnumerische Vermessungen (TN);
-- c) vollnumerische Vermessungen alten Rechts (VN);
-- d) provisorische Numerisierungen (PN), Vermessung nach altem Recht;
-- e) vollnumerische Vermessungen neuen Rechts (Amtliche Vermessung 93/ AV93).
-
-###### § 2 Begriffe
+###### § 2[^5] Begriffe
 
 In dieser Verordnung bedeuten:
 
-- a) Mutationsplan und Mutationstabelle: Mutationsplan und Mutationstabelle im Sinne von Art. 66 der Technischen Verordnung des VBS über die amtliche Vermessung vom 10. Juni 1994 (TVAV)[^5] bilden die Mutationsurkunde nach Art. 25 Abs. 1 VAV;
-- b) Grundstücksbeschrieb: der Grundstücksbeschrieb im Sinne von Art. 65 TVAV wird bei Liegenschaften sowie bei selbständigen und dauernden Rechten erstellt;
+- a) Mutationsplan und Mutationstabelle: Sie geben Auskunft über geometrische Änderungen an Grundstücken in Bezug auf die amtliche Vermessung und bilden die Mutationsurkunde nach Art. 21 Abs. 2 der Grundbuchverordnung vom 23. September 2011 (GBV)[^6];
+- b) Grundstücksbeschrieb: der Grundstücksbeschrieb im Sinne von Art. 7c der technischen Verordnung des EJPD und des VBS über das Grundbuch vom 28. Dezember 2012 (TGBV)[^7] wird bei Liegenschaften sowie bei selbständigen und dauernden Rechten erstellt;
 - c) Mutationsunterlagen: sie setzen sich aus dem Mutationsplan, der Mutationstabelle und dem Grundstücksbeschrieb zusammen;
 - d) Mutationsakten: sie bestehen aus den Mutationsunterlagen und weiteren Akten, welche zur Erstellung der Mutation notwendig sind (z.B. Berechnungsakten);
-- e) Kulturgrenzen: Daten der Informationsebenen Bodenbedeckung und Einzelobjekte (mit Ausnahme der Gebäude und Gebäudeteile), welche einem Meldewesen unterliegen;
+- e) Kulturgrenzen: Kulturgrenzen: Daten betreffend die Bodenbedeckung oder Einzelobjekte mit Ausnahme der Gebäude und Gebäudeteile, welche einem Meldewesen unterliegen;
 - f) Nachführungsinfrastruktur des Kantons: technische Infrastruktur sowie finanzielle, administrative und organisatorische Festlegungen, die der Umsetzung, Anwendung und dem Vollzug der Bestimmungen im Bereich der laufenden Nachführung und Abgabe von Daten der amtlichen Vermessung dienen;
 - g) Ik-Grundbuch: Informatisiertes Grundbuch des Kantons Schwyz.
 
-###### § 3[^6] Zuständiges Amt
+###### § 3[^8] Zuständiges Amt
 
 <sup>1</sup> Das für die amtliche Vermessung zuständige Amt ist das Amt für Geoinformation (AGI).
 
@@ -61,9 +53,9 @@ In dieser Verordnung bedeuten:
 
 ###### § 4 Geometer
 
-Es gelten die Berufspflichten der Geometer nach Art. 22 der Verordnung über die Ingenieur-Geometerinnen und Ingenieur-Geometer vom 21. Mai 2008 (GeomV)[^7].
+Es gelten die Berufspflichten der Geometer nach Art. 22 der Verordnung über die Ingenieur-Geometerinnen und Ingenieur-Geometer vom 21. Mai 2008 (GeomV)[^9].
 
-###### § 5[^8] Streitigkeiten
+###### § 5[^10] Streitigkeiten
 
 <sup>1</sup> Bei Streitigkeiten zwischen einem Geometer und einem Auftraggeber bezüglich einer Rechnungsstellung oder zwischen dem AGI und einem Geometer bezüglich Vertragsfragen ist der zivile Rechtsweg zu beschreiten.
 
@@ -71,33 +63,35 @@ Es gelten die Berufspflichten der Geometer nach Art. 22 der Verordnung über die
 
 ###### § 6 Haftung
 
-Geometer und qualifizierte Vermessungsfachleute gemäss § 26 Abs. 1 KGeoiG haften für die richtige Erfüllung der Arbeiten in der amtlichen Vermessung, der laufenden Nachführung und der Datenabgabe, vorbehältlich abweichender Regelungen in laufenden Werkverträgen, nach dem Obligationenrecht (OR).[^9]
+Geometer und qualifizierte Vermessungsfachleute gemäss § 26 Abs. 1 KGeoiG haften für die richtige Erfüllung der Arbeiten in der amtlichen Vermessung, der laufenden Nachführung und der Datenabgabe, vorbehältlich abweichender Regelungen in laufenden Werkverträgen, nach dem Obligationenrecht (OR).[^11]
 
 # II. Vermarkung und Unterhalt
 
-###### § 7[^10] Grenz- und Fixpunktzeichen
+###### § 7[^12] Grenz- und Fixpunktzeichen
 
 <sup>1</sup> Das AGI bestimmt für die Grenz- und Fixpunktzeichen die zulässigen Materialien.
 
-<sup>2</sup> Es erlässt Vorgaben über die Ausführung der Vermarkung der Grenzzeichen und die Kennzeichnung der Fixpunkte der Kategorien 2 und 3 im Sinne von Art. 47 TVAV.
+<sup>2</sup> Es erlässt Vorgaben über die Ausführung der Vermarkung der Grenzzeichen und die Kennzeichnung der Fixpunkte der Kategorien 2 und 3 im Sinne von Art. 2 der Verordnung des VBS über die amtliche Vermessung vom 24. August 2023 (VAV-VBS)[^13]
 
 ###### § 8 Anzeige Fixpunktarbeiten
 
-Der Geometer hat den betroffenen Grundeigentümern die Errichtung, die Sicherung und den Unterhalt von Lage- und Höhenfixpunkten rechtzeitig anzuzeigen und sie dabei auf ihre Verpflichtungen nach Art. 20 und 21 des Bundesgesetzes über Geoinformation vom 5. Oktober 2007 (GeoIG)[^11] hinzuweisen.
+Der Geometer hat den betroffenen Grundeigentümern die Errichtung, die Sicherung und den Unterhalt von Lage- und Höhenfixpunkten rechtzeitig anzuzeigen und sie dabei auf ihre Verpflichtungen nach Art. 20 und 21 des Bundesgesetzes über Geoinformation vom 5. Oktober 2007 (GeoIG)[^14] hinzuweisen.
 
-###### § 9[^12] Erhalt und Unterhalt
+###### § 9[^15] Erhalt und Unterhalt
 
-<sup>1</sup> Die Lage- und Höhenfixpunkte sowie die Hoheitsgrenzpunkte auf der Kantonsgrenze müssen dauernd erhalten bleiben.
+<sup>1</sup> Die Lage- und Höhenfixpunkte, welche als Grundlage für die amtliche Vermessung benötigt werden, sowie die Hoheitsgrenzpunkte auf der Kantonsgrenze müssen dauernd erhalten bleiben.
 
 <sup>2</sup> Das AGI sorgt für den Unterhalt der Fixpunkte der Kategorie 2 und der Lagefixpunkte der Kategorie 3.
 
-###### § 10 Kommunale Höhenfixpunkte
+###### § 10[^16] Kommunale Höhenfixpunkte
 
-Die Gemeinden können kommunale Höhenfixpunkte der Kategorie 3 auf eigene Kosten erstellen.
+<sup>1</sup> Die bestehenden kommunalen Höhenfixpunkte der Kategorie 3 sind durch die Gemeinden auf eigene Kosten zu unterhalten.
+
+<sup>2</sup> Neue kommunale Höhenfixpunktnetze im Rahmen der amtlichen Vermessung sind nicht mehr zugelassen.
 
 # III. Erneuerung
 
-###### § 11[^13] Erneuerung ohne öffentliche Auflage
+###### § 11[^17] Erneuerung ohne öffentliche Auflage
 
 <sup>1</sup> Werden Grundeigentümer durch eine Erneuerung infolge Neuberechnung nicht in ihren dinglichen Rechten berührt, ist keine öffentliche Auflage durchzuführen.
 
@@ -111,25 +105,31 @@ Die Erhebung neuer sowie die Änderung oder Löschung genehmigter geografischer 
 
 # V. Gebiete mit dauernden Bodenverschiebungen
 
-###### § 13[^14] Feststellungsverfahren
+###### § 13[^18] Feststellungsverfahren
 
-<sup>1</sup> Werden bei Arbeiten in der amtlichen Vermessung oder bei Arbeiten des Amtes für Wald und Natur (AWN) Gebiete mit dauernden Bodenverschiebungen nach Art. 660a des Zivilgesetzbuches (ZGB)[^15] festgestellt, leitet das AGI das Verfahren zur Ausscheidung dieser Gebiete.
+<sup>1</sup> Werden bei Arbeiten in der amtlichen Vermessung oder bei Arbeiten des Amtes für Wald und Natur (AWN) Gebiete mit dauernden Bodenverschiebungen nach Art. 660a des Zivilgesetzbuches (ZGB)[^19] festgestellt, leitet das AGI das Verfahren zur Ausscheidung dieser Gebiete.
 
-<sup>2</sup> Das AGI lädt das AWN sowie die betroffenen Gemeinden und Bezirke zum Mitbericht ein.
+<sup>2</sup> Das AGI lädt das AWN, das Amt für Raumentwicklung (ARE) sowie die betroffenen Gemeinden zum Mitbericht ein.
 
-<sup>3</sup> Der Perimeterplan für Gebiete mit dauernden Bodenverschiebungen nach Art. 67 TVAV wird analog dem Verfahren für Ersterhebungen nach § 33 KGeoiG öffentlich aufgelegt.
+<sup>3</sup> Über Gebiete mit dauernden Bodenverschiebungen wird ein Perimeterplan angelegt und analog dem Verfahren für Ersterhebungen nach § 33 KGeoiG öffentlich aufgelegt.
 
-###### § 14[^16] Ausscheidung und Anmerkung im Grundbuch
+###### § 14[^20] Ausscheidung und Anmerkung im Grundbuch
 
 <sup>1</sup> Das Umweltdepartement stellt dem Regierungsrat den Antrag zur Ausscheidung von Gebieten mit dauernden Bodenverschiebungen nach Art. 660a Abs. 1 ZGB.
 
-<sup>2</sup> Gestützt auf den rechtskräftigen Erlass meldet das AGI nach Art. 660a Abs. 3 ZGB dem Grundbuchamt auf den betroffenen Grundstücken die Anmerkung «Gebiet mit dauernden Bodenverschiebungen» zur Eintragung in das Grundbuch an.
+<sup>2</sup> Gestützt auf den rechtskräftigen Erlass meldet das AGI nach Art. 660a Abs. 3 ZGB dem Grundbuchamt auf den betroffenen Grundstücken die Anmerkung „Gebiet mit dauernden Bodenverschiebungen“ zur Eintragung in das Grundbuch an.
+
+###### § 14a[^21]
+
+<sup>1</sup> In den vom Kanton bezeichneten Gebieten mit dauernden Bodenverschiebungen sind bei Bedarf Wiederholungsmessungen von Kontrollpunkten durchzuführen.
+
+<sup>2</sup> Das AGI ist für die Planung und Ausführung von Wiederholungsmessungen zuständig.
 
 # VI. Laufende Nachführung
 
 ## 1. Auftragserteilung und Modalitäten
 
-###### § 15 Auftragserteilung an den Geometer
+###### § 15[^22] Auftragserteilung an den Geometer
 
 <sup>1</sup> Die Grundeigentümer oder Berechtigten beauftragen einen Geometer mit Änderungen, die den Inhalt der amtlichen Vermessung betreffen:
 
@@ -138,33 +138,30 @@ Die Erhebung neuer sowie die Änderung oder Löschung genehmigter geografischer 
 - c) Mutationen von anderen Kulturgrenzen (z.B. Strassen und Wege);
 - d) Rekonstruktionen von Grenzpunkten.
 
-<sup>2</sup> Die zuständige Bewilligungsbehörde meldet Bauten und Anlagen nach Erteilung der Baubewilligung (projektierte Objekte nach Art. 8 Abs. 1 TVAV) und nach der Bauabnahme zur Nachführung.
+<sup>2</sup> Die zuständige Bewilligungsbehörde meldet Bauten und Anlagen nach Erteilung der Baubewilligung (projektierte Objekte nach Art. 3 Bst. b VAV-VBS) und nach der Bauabnahme zur Nachführung.
 
-<sup>3</sup> Der Geometer wird überdies mit folgenden Nachführungen beauftragt:
+<sup>3</sup> Der Geometer wird überdies von der zuständigen Behörde mit folgenden Nachführungen beauftragt:
 
-- a) von der zuständigen Behörde:
-  - 1. Waldfeststellungen, Rodungen und Aufforstungen;
-  - 2. Schutzgebiete (Hoch- und Flachmoore);
-  - 3. Neuerrichtung und Instandstellung von:
-    - – Fixpunkten der Kategorie 2 und Lagefixpunkten der Kategorie 3;
-    - – Höhenfixpunkten der Kategorie 3;
-  - 4. Änderungen von Hoheitsgrenzen.
-- b) vom Werkeigentümer: Erstellung und Abbruch von Rohrleitungen im Sinne von Art. 7 Abs. 1 Bst. g TVAV.
+- a) Waldfeststellungen, Rodungen und Aufforstungen;
+- b) Schutzgebiete (Hoch- und Flachmoore);
+- c) Neuerrichtung und Instandstellung von:
+  - 1. Fixpunkten der Kategorie 2 und Lagefixpunkten der Kategorie 3;
+  - 2. Höhenfixpunkten der Kategorie 3;
+- d) Änderungen von Hoheitsgrenzen.
 
-###### § 16[^17] Meldepflicht an das AGI
+###### § 16[^23] Meldepflicht an das AGI
 
 <sup>1</sup> Das Grundbuchamt meldet dem AGI folgende Vorgänge zwecks Aktualisierung der Daten:
 
-- a) monatlich den Vollzug von Mutationen;
-- b) monatlich die Handänderungen;
-- c) unverzüglich die Rückweisung von Mutationen;
-- d) weitere Vorgänge betreffend den Inhalt der amtlichen Vermessung.
+- a) laufend den Vollzug von Mutationen;
+- b) unverzüglich die Rückweisung von Mutationen;
+- c) weitere Vorgänge betreffend den Inhalt der amtlichen Vermessung.
 
 <sup>2</sup> Die Meldungen erfolgen auf elektronischem Weg.
 
 <sup>3</sup> Das AGI kann einen Geometer mit der Aktualisierung beauftragen.
 
-###### § 17[^18] Anschluss an die Nachführungsinfrastruktur des Kantons
+###### § 17[^24] Anschluss an die Nachführungsinfrastruktur des Kantons
 
 <sup>1</sup> Der Geometer, der Arbeiten in der laufenden Nachführung im Kanton Schwyz ausführt, hat sich an die Nachführungsinfrastruktur des Kantons anzuschliessen.
 
@@ -172,11 +169,17 @@ Die Erhebung neuer sowie die Änderung oder Löschung genehmigter geografischer 
 
 <sup>3</sup> Der Geometer hat dem AGI jeweils bis Ende Januar einen Geschäftsbericht über das Vorjahr, in Ergänzung zu den verfügbaren Angaben aus der Nachführungsinfrastruktur des Kantons, einzureichen.
 
-###### § 18 Treuhänderische Verwaltung
+###### § 18[^25] Treuhänderische Verwaltung
 
-<sup>1</sup> Die originalen Daten der amtlichen Vermessung und die dazugehörigen Dokumente sowie die Unterlagen der Vermessungen des alten Rechts stehen im Eigentum des Kantons.
+<sup>1</sup> Die originalen Daten der amtlichen Vermessung und die dazugehörigen Dokumente stehen im Eigentum des Kantons.
 
 <sup>2</sup> Der Geometer, welcher an die Nachführungsinfrastruktur des Kantons angeschlossen ist, verwaltet die originalen Daten und Dokumente der amtlichen Vermessung treuhänderisch im Auftrag des Kantons.
+
+###### § 18a[^26] Informationssicherheit und Datenverwaltung
+
+<sup>1</sup> Die Datenverwaltung der amtlichen Vermessung erfolgt im Rahmen der Nachführungsinfrastruktur.
+
+<sup>2</sup> Das AGI bestimmt im Sinne von Art. 19 Abs. 1 und 2 VAV-VBS, wie Daten der amtlichen Vermessung zu verwalten sind.
 
 ###### § 19 Nachführung während laufenden Arbeiten in der AV
 
@@ -186,13 +189,9 @@ Die Erhebung neuer sowie die Änderung oder Löschung genehmigter geografischer 
 
 ## 2. Vorgänge der Nachführung
 
-###### § 20 Nachführungen von Vermessungen alter Ordnung
+###### § 20[^27]
 
-<sup>1</sup> Vollnumerische Vermessungen des alten Rechts (VN) sind vollständig numerisch nach den geltenden Standards des Bundes und des Kantons für den Qualitätsstandard AV93, insbesondere in den Ebenen Bodenbedeckung und Einzelobjekte, nachzuführen.
-
-<sup>2</sup> Bei halbgrafischen (HG) und teilnumerischen (TN) Vermessungen sind die Grundstücke und Bauten mit gerechneten Punkten nachzuführen.
-
-###### § 21[^19] Nummerierungen
+###### § 21[^28] Nummerierungen
 
 Das AGI erlässt Vorgaben über die Nummerierungen, insbesondere von:
 
@@ -201,11 +200,9 @@ Das AGI erlässt Vorgaben über die Nummerierungen, insbesondere von:
 - c) selbständigen und dauernden Rechten;
 - d) Gebäuden.
 
-###### § 22[^20] Eigentümer- und Flächenverzeichnisse
+###### § 22[^29]
 
-Das AGI sorgt für die Nachführung der Eigentümer- und Flächenverzeichnisse der AV derjenigen Gemeinden, welche noch nicht vollständig und rechtskräftig im Ik-Grundbuch geführt werden.
-
-###### § 23[^21] Fixpunkte und Hoheitsgrenzpunkte
+###### § 23[^30] Fixpunkte und Hoheitsgrenzpunkte
 
 <sup>1</sup> Der Geometer hat fehlende Fixpunkte der Kategorien 1 und 2 sowie Hoheitsgrenzpunkte umgehend dem AGI zu melden.
 
@@ -213,14 +210,21 @@ Das AGI sorgt für die Nachführung der Eigentümer- und Flächenverzeichnisse d
 
 <sup>3</sup> Das AGI koordiniert die Rekonstruktion von fehlenden Hoheitsgrenzpunkten.
 
-###### § 24 Fristen
+###### § 24[^31] Fristen
 
 Der Geometer führt die Mutationen von Gebäuden und Kulturgrenzen innerhalb folgender Fristen nach:
 
 - a) projektierte Bauten und Anlagen innert vier Wochen nach Erhalt der Baubewilligung;
-- b) definitiv ausgeführte Bauten und Anlagen sowie Kulturgrenzen innert zwölf Monaten nach der Bauabnahme oder anderer Meldung.
+- b) definitiv ausgeführte Bauten und Anlagen sowie Kulturgrenzen innert sechs Monaten nach der Bauabnahme oder anderer Meldung.
 
-###### § 25[^22] Kontrolle durch das AGI
+<sup>2</sup> Die Fristen werden erstreckt, wenn die Arbeiten im Gelände nicht stattfinden können:
+
+- a) aus witterungsbedingen Gründen;
+- b) wegen Naturereignissen, Strassensperrungen oder sonstigen Zugangsbeschränkungen.
+
+<sup>3</sup> Das AGI kann in begründeten Einzelfällen eine zusätzliche Fristerstreckung gewähren.
+
+###### § 25[^32] Kontrolle durch das AGI
 
 <sup>1</sup> Das AGI verifiziert die Mutationsakten stichprobenweise auf ihre Übereinstimmung mit den Vorschriften über die amtliche Vermessung.
 
@@ -228,15 +232,9 @@ Der Geometer führt die Mutationen von Gebäuden und Kulturgrenzen innerhalb fol
 
 ## 3. Besondere Fälle
 
-###### § 26 Strassenmutation
+###### § 26[^33]
 
-<sup>1</sup> Bei Strassenmutationen wird vom Strassengrundstück und in der Regel von jedem mitbetroffenen Grundstück eine Mutation erstellt.
-
-<sup>2</sup> Der Geometer spricht das Vorgehen mit dem Grundbuchamt ab.
-
-###### § 27 Überragende Bauten und Anlagen
-
-Wird bei einer Mutation festgestellt, dass eine Baute oder Anlage auf ein benachbartes Grundstück überragt, so teilt der Geometer dies den betroffenen Grundeigentümern sowie dem Grundbuchamt mit und macht auf die Bestimmungen von Art. 673–675 ZGB aufmerksam.
+###### § 27[^34]
 
 ###### § 28 Meldung von Liegenschaftsmutationen an Gemeinden
 
@@ -251,46 +249,44 @@ Sind fehlende, veränderte oder zu löschende Daten der amtlichen Vermessung nac
 - a) der Grundeigentümer, wenn die Baute und Anlage vor weniger als zehn Jahren erstellt, verändert oder abgebrochen wurde;
 - b) die zuständige Bewilligungsbehörde für ältere Bauten und Anlagen.
 
-###### § 30 Nachfolgemutation
+###### § 30[^35] Nachfolgemutation
 
 <sup>1</sup> Bedingt eine Rückmutation oder die Änderung einer pendenten Mutation Änderungen einer Nachfolgemutation, so trägt der Auftraggeber der Nachfolgemutation die daraus entstehenden Aufwendungen und Kosten.
 
 <sup>2</sup> Der Geometer informiert den Auftraggeber über die voraussichtlichen Aufwendungen und Kostenfolgen.
 
+<sup>3</sup> Das AGI kann dem Auftraggeber die Kosten der vorangehenden Mutation auferlegen, falls die Frist für Rückmutationen gemäss § 35 Abs. 1 überschritten wird.
+
 # VII. Geschäftsverkehr zwischen amtlicher Vermessung und Grundbuch
 
-###### § 31[^23] Datenzugriff
+###### § 31[^36] Datenzugriff
 
-<sup>1</sup> Der Regierungsrat erteilt die Berechtigung zum Datenzugriff auf das Ik-Grundbuch gemäss Art. 28 der Grundbuchverordnung vom 23. September 2011 (GBV)[^24] an:
+<sup>1</sup> Der Regierungsrat erteilt die Berechtigung zum Datenzugriff auf das Ik-Grundbuch gemäss Art. 28 der Grundbuchverordnung vom 23. September 2011 (GBV)[^37] an:
 
 - a) das AGI;
 - b) Geometer, die über einen Anschlussvertrag an die Nachführungsinfrastruktur des Kantons verfügen;
 - c) Geometer, die im Auftrag des Kantons arbeiten.
 
-<sup>2</sup> Er regelt mit den Benutzern die Einzelheiten der Zugangsberechtigung und die Kostenfolgen nach Art. 29 GBV sowie §§ 10 und 11 der Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik vom 14. März 2006 (Ik-GBV)[^25].
+<sup>2</sup> Er regelt mit den Benutzern die Einzelheiten der Zugangsberechtigung und die Kostenfolgen nach Art. 29 GBV sowie §§ 10 und 11 der Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik vom 14. März 2006 (Ik-GBV)[^38].
 
-###### § 32 Grundstücksidentifikator E-GRID
+###### § 32[^39] Grundstücksidentifikator E-GRID
 
-<sup>1</sup> Der E-GRID nach Art. 16 ff. der Technischen Verordnung des EJPD und des VBS über das Grundbuch vom 6. Juni 2007 (TGBV)[^26] wird durch die Grundbuchämter den Grundstücken zugeordnet.
+Die Nachführung des E-GRID gemäss Art. 16 ff. TGBV erfolgt im Rahmen der laufenden Nachführung durch den Geometer.
 
-<sup>2</sup> Die Nachführung des E-GRID erfolgt im Rahmen der laufenden Nachführung durch den Geometer.
-
-###### § 33[^27] Mutationsunterlagen und -akten
+###### § 33[^40] Mutationsunterlagen und -akten
 
 <sup>1</sup> Der Geometer reicht dem Grundbuchamt die Mutationsunterlagen wie folgt ein:
 
 - a) die Unterlagen von Grundstücksmutationen wie Liegenschaften sowie selbständigen und dauernden Rechten unverzüglich nach der Erstellung;
-- b) die Unterlagen von Gebäude- und Kulturgrenzmutationen quartalsweise.
+- b) die Unterlagen von Gebäude- und Kulturgrenzmutationen laufend.
 
 <sup>2</sup> Gleichzeitig stellt er dem AGI eine Originalkopie der Mutationsunterlagen sowie die weiteren Mutationsakten zu.
 
-###### § 34[^28] Verrechnung Gebäude- und Kulturgrenzmutationen
+###### § 34[^41]
 
-Das Grundbuchamt stellt für diejenigen Gemeinden, welche nicht über die elektronische Schnittstelle zwischen der amtlichen Vermessung und dem Grundbuchamt (AVGBS) nachgeführt werden können, dem Geometer seine Aufwendungen für Gebäude- und Kulturgrenzmutationen pro Grundstück gemäss § 5 Abs. 1 Nr. 17 des Gebührentarifs für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen vom 27. Januar 1975[^29] in Rechnung.
+###### § 35[^42] Rückmutation
 
-###### § 35[^30] Rückmutation
-
-<sup>1</sup> Das Grundbuchamt hat das AGI über nicht innerhalb von zwölf Monaten vollzogene Mutationen zu informieren und beauftragt den ausführenden Geometer mit der Rückmutation.
+<sup>1</sup> Das Grundbuchamt hat das AGI über nicht innerhalb von zwölf Monaten vollzogene Mutationen zu informieren und beauftragt den ausführenden Geometer mit der Rückmutation. In begründeten Fällen kann das AGI die Rückmutation selber durchführen.
 
 <sup>2</sup> Die Kosten der Rückmutation bzw. Annullation trägt der Auftraggeber der nicht vollzogenen Mutation.
 
@@ -302,21 +298,19 @@ Sind die Mutationsunterlagen mangelhaft, so weist das Grundbuchamt die Mutation 
 
 # VIII. Auszüge und Auswertungen der amtlichen Vermessung
 
-###### § 37[^31] Datenabgabe
+###### § 37[^43] Datenabgabe
 
-<sup>1</sup> Das AGI stellt die elektronischen Daten über den Download-Dienst des Kantons (GeoShop) zur Verfügung.
+<sup>1</sup> Das AGI stellt die elektronischen Daten über den Download-Dienst des Kantons zur Verfügung.
 
 <sup>2</sup> Das AGI regelt die Einzelheiten der Datenabgabe, namentlich durch Geometer und qualifizierte Vermessungsfachleute.
 
-<sup>3</sup> Der Geometer, welcher sich an die Nachführungsinfrastruktur des Kantons angeschlossen hat, hat dem AGI jeweils bis Ende Januar einen Geschäftsbericht über die Art und Anzahl der Datenabgaben im Vorjahr, in Ergänzung zu den verfügbaren Angaben aus dem Download-Dienst des Kantons, einzureichen.
+###### § 38[^44] Abgabe von Daten der amtlichen Vermessung und Produkte
 
-###### § 38 Übersichtsplan, Basisplan und andere kantonale Vermessungsdaten
-
-<sup>1</sup> Der Übersichtsplan, der Basisplan und die anderen kantonalen Vermessungsdaten werden elektronisch in den üblichen Formaten abgegeben.
+<sup>1</sup> Daten der amtlichen Vermessung und daraus abgeleitete Produkte im Sinne von Art. 6 VAV-VBS werden elektronisch in den üblichen Formaten abgegeben.
 
 <sup>2</sup> Die Beschreibung der Daten richtet sich nach Art. 35 VAV.
 
-###### § 39[^32] Auszüge für Baugesuche
+###### § 39[^45] Auszüge für Baugesuche
 
 <sup>1</sup> Auszüge für Baugesuche sind vom Geometer oder von qualifiziertem Vermessungspersonal zu unterzeichnen.
 
@@ -324,15 +318,19 @@ Sind die Mutationsunterlagen mangelhaft, so weist das Grundbuchamt die Mutation 
 
 <sup>3</sup> Das AGI stellt den Gemeinden eine aktuelle Übersicht der unterschriftsberechtigten Personen zur Verfügung.
 
+###### § 39a[^46] Mutationsurkunden und beglaubigte Auszüge
+
+<sup>1</sup> Ingenieur-Geometer mit eidgenössischem Patent, welche an die Nachführungsinfrastruktur des Kantons angeschlossen sind, dürfen Mutationsurkunden und beglaubigte Auszüge gemäss Art. 46a VAV ausstellen.
+
+<sup>2</sup> Der Regierungsrat kann diese Erlaubnis weiteren Ingenieur-Geometern mit eidgenössischem Patent erteilen.
+
 # IX. Übergangs- und Schlussbestimmungen
 
-###### § 40 Laufende Nachführung
+###### § 40[^47] Modellwechsel
 
-<sup>1</sup> Mutationen, die vor Inkraftsetzung dieser Verordnung durch den Nachführungsgeometer begonnen wurden, sind durch diesen abzuschliessen.
+<sup>1</sup> Das AGI legt das Datum für den Wechsel zum Geodatenmodell in der amtlichen Vermessung fest.
 
-<sup>2</sup> Nachführungen von abgenommenen Bauten und Anlagen gemäss § 15 Abs. 2 dieser Verordnung, welche vor dem Inkrafttreten dieser Verordnung dem Geometer gemeldet wurden, sind durch diesen abzuschliessen.
-
-<sup>3</sup> Die Mutationen und Nachführungen nach Abs. 1 und 2 werden gemäss der Verordnung über die Leistungen und Abgeltungen der Nachführungsgeometer (VLAN) vom 17. August 1999[^33] verrechnet.
+<sup>2</sup> Der Wechsel hat bis spätestens am 31. Dezember 2027 zu erfolgen.
 
 ###### § 41 Informationswesen bei Erneuerungen
 
@@ -344,54 +342,70 @@ Sind die Mutationsunterlagen mangelhaft, so weist das Grundbuchamt die Mutation 
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden folgende Verordnungen aufgehoben:
 
-- a) Verordnung über die amtliche Vermessung im Kanton Schwyz vom 6. März 1996;[^34]
-- b) Verordnung über die Leistungen und die Abgeltung der Nachführungsgeometer (VLAN) vom 17. August 1999.[^35]
+- a) Verordnung über die amtliche Vermessung im Kanton Schwyz vom 6. März 1996;[^48]
+- b) Verordnung über die Leistungen und die Abgeltung der Nachführungsgeometer (VLAN) vom 17. August 1999.[^49]
 
-<sup>2</sup> Der Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen vom 27. Januar 1975[^36] wird wie folgt geändert:
+<sup>2</sup> Der Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen vom 27. Januar 1975[^50] wird wie folgt geändert:
 
-| § 5 Abs. 1 17 Pauschale für Gebäude- und Kulturgrenzmutationen pro Grundstück | Fr. 60.-- |
-|---|---|
+§ 5 Abs. 1
+
+| 17 | Pauschale für Gebäude- und Kulturgrenzmutationen pro Grundstück | Fr. 60.-- |
+|---|---|---|
 
 ###### § 43 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Juli 2012 in Kraft.[^37]
+<sup>2</sup> Sie tritt am 1. Juli 2012 in Kraft.[^51]
 
-[^1]: GS 23-38 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 20. Dezember 2016 (GS 24-93) und vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7f).
+[^1]: GS 23-38 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 20. Dezember 2016 (GS 24-93), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7f) und vom 27. Mai 2026 (RRB über die Anpassung von Vollzugsrecht zur amtlichen Vermessung und Geoinformation, GS 28-9a).
 [^2]: SRSZ 214.110.
 [^3]: SR 211.432.2.
-[^4]: Abs. 1 Bst. d in der Fassung vom 3. Juni 2020.
-[^5]: SR 211.432.21.
-[^6]: Abs. 2 neu eingefügt am 20. Dezember 2016, bisheriger Abs. 2 wird zu Abs. 3; Abs. 1, 2 und 3 in der Fassung vom 3. Juni 2020.
-[^7]: SR 211.432.261.
-[^8]: Abs. 1 in der Fassung vom 3. Juni 2020.
-[^9]: SR 220.
+[^4]: Abs. 1 Bst. d in der Fassung vom 3. Juni 2020; Abs. 2 aufgehoben am 27. Mai 2026.
+[^5]: Bst. a, b und e in der Fassung vom 27. Mai 2026.
+[^6]: SR 211.432.1.
+[^7]: SR 211.432.11.
+[^8]: Abs. 2 neu eingefügt am 20. Dezember 2016, bisheriger Abs. 2 wird zu Abs. 3; Abs. 1, 2 und 3 in der Fassung vom 3. Juni 2020.
+[^9]: SR 211.432.261.
 [^10]: Abs. 1 in der Fassung vom 3. Juni 2020.
-[^11]: SR 510.62.
-[^12]: Abs. 2 in der Fassung vom 3. Juni 2020.
-[^13]: Abs. 2 in der Fassung vom 3. Juni 2020.
-[^14]: Abs. 1 und 2 in der Fassung vom 3. Juni 2020.
-[^15]: SR 210.
-[^16]: Abs. 2 in der Fassung vom 3. Juni 2020.
-[^17]: Überschrift, Abs. 1und 3 in der Fassung vom 3. Juni 2020.
-[^18]: Abs. 2 und 3 in der Fassung vom 3. Juni 2020.
-[^19]: Fassung vom 3. Juni 2020.
-[^20]: Fassung vom 3. Juni 2020.
-[^21]: Abs. 1, 2 und 3 in der Fassung vom 3. Juni 2020.
-[^22]: Überschrift und Abs. 1 in der Fassung vom 3. Juni 2020.
-[^23]: Abs. 1 Bst. a in der Fassung vom 3. Juni 2020.
-[^24]: SR 211.432.1.
-[^25]: SRSZ 213.401.
-[^26]: SR 211.432.11.
-[^27]: Abs. 1 Bst. a in der Fassung vom 3. Juni 2020.
-[^28]: Fassung vom 20. Dezember 2016.
-[^29]: SRSZ 213.512.
-[^30]: Abs. 2 in der Fassung vom 20. Dezember 2016; Abs. 1 in der Fassung vom 3. Juni 2020.
-[^31]: Abs. 1, 2 und 3 in der Fassung vom 3. Juni 2020.
-[^32]: Abs. 2 und 3 in der Fassung vom 3. Juni 2020.
-[^33]: GS 19-406.
-[^34]: GS 19-109.
-[^35]: GS 19-406.
-[^36]: SRSZ 213.512; GS 16-653.
-[^37]: Abl 2012 1549; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3012) und vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) in Kraft getreten.
+[^11]: SR 220.
+[^12]: Abs. 1 in der Fassung vom 3. Juni 2020; Abs. 2 in der Fassung vom 27. Mai 2026.
+[^13]: SR 211.432.21.
+[^14]: SR 510.62.
+[^15]: Abs. 2 in der Fassung vom 3. Juni 2020; Abs. 1 in der Fassung vom 27. Mai 2026.
+[^16]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 27. Mai 2026.
+[^17]: Abs. 2 in der Fassung vom 3. Juni 2020.
+[^18]: Abs. 1 in der Fassung vom 3. Juni 2020; Abs. 2 und 3 in der Fassung vom 27. Mai 2026.
+[^19]: SR 210.
+[^20]: Abs. 2 in der Fassung vom 3. Juni 2020.
+[^21]: Neu eingefügt am 27. Mai 2026.
+[^22]: Abs. 2 und 3 in der Fassung vom 27. Mai 2026.
+[^23]: Überschrift, Abs. 1und 3 in der Fassung vom 3. Juni 2020; Abs. 1 Bst. a in der Fassung vom und Bst. d aufgehoben am 27. Mai 2026, bisherige Bst. c und d werden zu Bst. b und c.
+[^24]: Abs. 2 und 3 in der Fassung vom 3. Juni 2020.
+[^25]: Abs. 1 in der Fassung vom 27. Mai 2026.
+[^26]: Neu eingefügt am 27. Mai 2026.
+[^27]: Aufgehoben am 27. Mai 2026.
+[^28]: Fassung vom 3. Juni 2020.
+[^29]: Aufgehoben am 27. Mai 2026.
+[^30]: Abs. 1, 2 und 3 in der Fassung vom 3. Juni 2020.
+[^31]: Abs. 1 Bst. b in der Fassung vom, Abs. 2 und 3 neu eingefügt am 27. Mai 2026.
+[^32]: Überschrift und Abs. 1 in der Fassung vom 3. Juni 2020.
+[^33]: Aufgehoben am 27. Mai 2026.
+[^34]: Aufgehoben am 27. Mai 2026.
+[^35]: Abs. 3 neu eingefügt am 27. Mai 2026.
+[^36]: Abs. 1 Bst. a in der Fassung vom 3. Juni 2020.
+[^37]: SR 211.432.1.
+[^38]: SRSZ 213.401.
+[^39]: Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 27. Mai 2026.
+[^40]: Abs. 1 Bst. a in der Fassung vom 3. Juni 2020; Abs. 1 Bst. b in der Fassung vom 27. Mai 2026.
+[^41]: Aufgehoben am 27. Mai 2026.
+[^42]: Abs. 2 in der Fassung vom 20. Dezember 2016; Abs. 1 in der Fassung vom 27. Mai 2026.
+[^43]: Abs. 2 in der Fassung vom 3. Juni 2020; Abs. 1 in der Fassung vom und Abs. 3 aufgehoben am 27. Mai 2026.
+[^44]: Überschrift und Abs. 1 in der Fassung vom 27. Mai 2026.
+[^45]: Abs. 2 und 3 in der Fassung vom 3. Juni 2020.
+[^46]: Neu eingefügt am 27. Mai 2026.
+[^47]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 27. Mai 2026.
+[^48]: GS 19-109.
+[^49]: GS 19-406.
+[^50]: SRSZ 213.512; GS 16-653.
+[^51]: Abl 2012 1549; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3012), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) und vom 27. Mai 2026 am 1. Juli 2026 (Abl RE-SZ19-0000000045) in Kraft getreten.
