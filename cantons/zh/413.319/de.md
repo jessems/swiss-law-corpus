@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.319"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2025-01-01"
-source: "https://zh.odat.ch/cc/413.319-127.html"
+version: "2026-07-01"
+source: "https://zh.odat.ch/cc/413.319-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22660"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -78,11 +78,11 @@ Zu den Kosten der kantonalen Stellen der Berufs-, Studien- und Laufbahnberatung 
 
 <sup>2</sup> Die Gemeinde leistet Akontozahlungen im Umfang von je 50% des Beitrags gemäss Abs. 1 bis 31. Januar und bis 31. Juli.
 
-<sup>3</sup> Die Abrechnung des Rechnungsjahres erfolgt bis 30. Juni des Folgejahres. Für die Berechnung der Gemeindebeiträge ist der Einwohnerbestand massgebend, den das Statistische Amt per 31. Dezember des Vorjahres erhoben hat.
+<sup>3</sup> Die Abrechnung des Rechnungsjahres erfolgt bis 30. Juni des Folgejahres. Für die Berechnung der Gemeindebeiträge ist der Einwohnerbestand massgebend, den das Amt für Statistik und Daten per 31. Dezember des Vorjahres erhoben hat.[^5]
 
 ###### § 7 Kostenanteil
 
-<sup>1</sup> Das Amt entscheidet im Rahmen der Ausgabenkompetenzen des Regierungsrates endgültig über den Kostenanteil an die Stadt Zürich gemäss § 34 b EG BBG. Für die Berechnung der Kosten gilt § 5 sinngemäss.[^5]
+<sup>1</sup> Das Amt entscheidet im Rahmen der Ausgabenkompetenzen des Regierungsrates endgültig über den Kostenanteil an die Stadt Zürich gemäss § 34 b EG BBG. Für die Berechnung der Kosten gilt § 5 sinngemäss.[^6]
 
 <sup>2</sup> Das Amt teilt der Stadt Zürich den voraussichtlichen Kostenanteil für das Folgejahr bis 30. Juni mit.
 
@@ -92,7 +92,7 @@ Zu den Kosten der kantonalen Stellen der Berufs-, Studien- und Laufbahnberatung 
 
 <sup>1</sup> Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung von Subventionen gestützt auf § 37 Abs. 1 lit. d EG BBG im Bereich der Berufs-, Studien- und Laufbahnberatung.
 
-<sup>2</sup> Bezüglich der anrechenbaren Aufwendungen ist § 3 der Verordnung über die Finanzierung von Leistungen der Berufsbildung vom 24. November 2010[^6] sinngemäss anwendbar.
+<sup>2</sup> Bezüglich der anrechenbaren Aufwendungen ist § 3 der Verordnung über die Finanzierung von Leistungen der Berufsbildung vom 24. November 2010[^7] sinngemäss anwendbar.
 
 # D. Gebühren
 
@@ -113,9 +113,9 @@ Zu den Kosten der kantonalen Stellen der Berufs-, Studien- und Laufbahnberatung 
 
 - a. Personen ohne einen vom Bund oder Kanton anerkannten Abschluss auf Sekundarstufe II,
 - b. Personen, denen wirtschaftliche Hilfe gemäss Sozialhilfegesetzgebung gewährt wird,
-- c. [^7] Personen, die innerhalb der letzten zwei Monate vor der Anmeldung bei der Beratungsstelle in Ausbildung standen und dafür Ausbildungsbeiträge eines Kantons bezogen haben,
-- d. [^7] Personen, bei denen die Stipendienstelle des Kantons oder eines öffentlichen Organs zur Prüfung ihres Gesuchs um Ausbildungsbeiträge die Abklärung verlangt,
-- e. [^8] Personen über 40 Jahre, die eine Standortbestimmung, Potenzialabklärung und Laufbahnberatung gemäss der vom Bundesrat beschlossenen Massnahme «viamia» in Anspruch nehmen,
+- c. [^8] Personen, die innerhalb der letzten zwei Monate vor der Anmeldung bei der Beratungsstelle in Ausbildung standen und dafür Ausbildungsbeiträge eines Kantons bezogen haben,
+- d. [^8] Personen, bei denen die Stipendienstelle des Kantons oder eines öffentlichen Organs zur Prüfung ihres Gesuchs um Ausbildungsbeiträge die Abklärung verlangt,
+- e. [^9] Personen über 40 Jahre, die eine Standortbestimmung, Potenzialabklärung und Laufbahnberatung gemäss der vom Bundesrat beschlossenen Massnahme «viamia» in Anspruch nehmen,
 
 <sup>2</sup> Abweichend von Abs. 1 werden Gebühren erhoben von:
 
@@ -136,7 +136,7 @@ Das Amt erhebt die in § 42 EG BBG vorgesehenen Gebühren gemäss dem Anhang zu 
 
 <sup>3</sup> Meldet sich jemand weniger als 24 Stunden vor einem Beratungstermin oder einem Test ab, wird eine Stunde in Rechnung gestellt.
 
-<sup>4</sup> Meldet sich jemand von einer Veranstaltung ab, ist die volle Gebühr geschuldet.[^9]
+<sup>4</sup> Meldet sich jemand von einer Veranstaltung ab, ist die volle Gebühr geschuldet.[^10]
 
 <sup>5</sup> Auf die Erhebung von Gebühren kann verzichtet werden, wenn jemand wegen Krankheit oder aus anderen wichtigen Gründen verhindert ist und die Beratungs- oder Veranstaltungsstelle umgehend darüber in Kenntnis setzt.
 
@@ -156,8 +156,9 @@ Gebühren (§ 11)
 [^2]: Inkrafttreten: 1. März 2014.
 [^3]: LS 413.31.
 [^4]: Eingefügt durch RRB vom 21. November 2018 (OS 74, 19; ABl 2018-11-30). In Kraft seit 1. Februar 2019.
-[^5]: Fassung gemäss RRB vom 14. März 2018 (OS 73, 170; ABl 2018-03-23). In Kraft seit 1. Juni 2018.
-[^6]: LS 413.312.
-[^7]: Fassung gemäss RRB vom 17. Juni 2020 (OS 75, 440; ABl 2020-07-03). In Kraft seit 1. Januar 2021.
-[^8]: Fassung gemäss RRB vom 10. April 2024 (OS 79, 226; ABl 2024-04-26). In Kraft seit 1. Januar 2025. Diese Änderung gilt bis zum 31. Dezember 2028.
-[^9]: Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In Kraft seit 1. März 2014.
+[^5]: Fassung gemäss RRB vom 25. März 2026 (OS 81, 306; ABl 2026-04-17). In Kraft seit 1. Juli 2026.
+[^6]: Fassung gemäss RRB vom 14. März 2018 (OS 73, 170; ABl 2018-03-23). In Kraft seit 1. Juni 2018.
+[^7]: LS 413.312.
+[^8]: Fassung gemäss RRB vom 17. Juni 2020 (OS 75, 440; ABl 2020-07-03). In Kraft seit 1. Januar 2021.
+[^9]: Fassung gemäss RRB vom 10. April 2024 (OS 79, 226; ABl 2024-04-26). In Kraft seit 1. Januar 2025. Diese Änderung gilt bis zum 31. Dezember 2028.
+[^10]: Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In Kraft seit 1. März 2014.
