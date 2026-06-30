@@ -1,3155 +1,1519 @@
 ---
 jurisdiction: "JU"
 number: "701.1"
-title: "Loi sur les constructions et l'aménagement du territoire"
+title: "Loi sur l’aménagement du territoire et les constructions"
 lang: "fr"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/221550/fr"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/262013/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9424"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-701.1
+Loi sur l’aménagement du territoire et les constructions (LATC)
 
-Loi
-sur les constructions et l’aménagement du territoire
-(LCAT)
-du 25 juin 1987
+du 19 mars 2025
 
 Le Parlement de la République et Canton du Jura,
-vu la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)1),
-vu l'ordonnance fédérale du 28 juin 2000 sur l'aménagement du territoire
-(OAT)23),24)
-vu les articles 45, 46 et 48 de la Constitution cantonale2),
+
+vu la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)[^1],
+
+vu l’ordonnance fédérale du 28 juin 2000 sur l’aménagement du territoire (OAT)[^2],
+
+vu les articles 44a, 45, 46 et 48 de la Constitution cantonale[^3],
+
 arrête :
 
-TITRE PREMIER : Droit public en matière de construction
-CHAPITRE PREMIER : Dispositions générales
-1. Obligation
+# TITRE PREMIER : Dispositions générales
 
-Article premier 1 Un permis de construire est requis pour toute
-construction, installation ou mesure qui tombe sous le coup de la
-législation sur les constructions, en particulier :
-a)
+###### Article premier Buts et principes
 
-la construction, la transformation importante et la démolition de
-bâtiments, de parties de bâtiments et de toute autre installation;
-48)
-b)
-la création et l’extension de terrains de camping, de lieux de
-décharge, de lieux d’extraction de matériaux et de parcs éoliens à
-moins que toutes les conditions aient été définies précisément par
-le plan spécial;
-c)
-les modifications importantes apportées à un terrain.
-2 Aucune construction, installation ou mesure soumise à autorisation ne
+<sup>1</sup> La présente loi a pour but d’organiser l’aménagement du territoire dans le canton et d’assurer une utilisation judicieuse et mesurée du sol en fonction du développement souhaité du canton, conformément aux buts et principes des articles 1 et 3 de la loi fédérale sur l’aménagement du territoire (ci-après : "LAT")[^1].
 
-peut être entreprise avant que l’autorité compétente ait accordé un
-permis de construire entré en force ou ait provisoirement autorisé le
-début des travaux.
-2. Conditions
-générales
-d'octroi
+<sup>2</sup> La présente loi a également pour but de contribuer à la qualité urbanistique et architecturale, à la sécurité et à la salubrité des constructions, à la lutte contre le changement climatique ainsi qu’à la production et à l’utilisation rationnelle de l’énergie.
 
-Art. 2 Le permis de construire est accordé :
-a) si le projet est conforme aux prescriptions de droit public;
-b) s’il n’est pas contraire à l’ordre public et
+###### Art. 2 Terminologie
 
-1
+Les termes utilisés dans la présente loi pour désigner des personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-701.1
-c) pour autant qu’il n’existe pas d’obstacles quant à la planification au
-sens des articles 20 et 21.
-CHAPITRE II : Prescriptions cantonales en matière de construction
-1. Zones
-dangereuses
+###### Art. 3 Commissions
 
-Art. 3 1 Aucun bâtiment ou installation ne peut être construit dans les
-lieux où la vie et la propriété sont, d’expérience ou de manière prévisible,
-menacées par des chutes de pierres, des glissements de terrain, des
-éboulements, des inondations et d'autres dangers naturels.42)
-2 Demeure réservée, pour le propriétaire foncier, la possibilité d’établir
+<sup>1</sup> Le Gouvernement institue une commission consultative pour l’aménagement du territoire ainsi qu’une commission des paysages et des sites.
 
-que le danger qui menace le terrain à bâtir et la voie d’accès a été écarté
-par des mesures de sécurité.
-2. Equipement
-technique
+<sup>2</sup> La commission consultative pour l’aménagement du territoire est chargée d’accompagner la révision du plan directeur cantonal. Elle est composée d’experts, issus notamment des milieux de l’aménagement du territoire, de l’économie, de la protection de la nature et du paysage, du tourisme, de représentants de communes ainsi que de représentants de l’Etat.
 
-Art. 4 1 L’équipement du terrain à bâtir (voies d’accès suffisantes,
-adduction d’eau et approvisionnement en énergie, évacuation et
-épuration des eaux usées, évacuation ou infiltration des eaux
-météoriques, drainages) doit être assuré pour la date à laquelle le
-bâtiment ou l’installation seront achevés ou, s’il le faut, avant même que
-les travaux aient commencé.
-2 Les équipements doivent être harmonisés et, si besoin est, établis en
+<sup>3</sup> La commission des paysages et des sites a pour mission d’examiner, à titre consultatif, l’intégration des projets de construction dans les paysages et les sites bâtis. Elle est composée notamment d’architectes, de représentants de communes et de représentants de l’Etat. Ses membres sont issus des différentes régions du canton.
 
-commun; ils le seront par le biais du permis de construire (équipement
-privé) ou, en règle générale, par un plan spécial.
-Est suffisante une voie d’accès publique ou privée qui, par sa
-construction et son aménagement, satisfait à l’utilisation prévisible et,
-pour autant qu’elle traverse la propriété d’autrui, est juridiquement
-assurée; demeure réservé l’article 72 de la loi sur la construction et
-l’entretien des routes4) (“Accès privés”).
-3
+<sup>4</sup> Le Gouvernement règle la composition, l’organisation et le fonctionnement de ces commissions par voie d’ordonnance.
 
-Le Gouvernement définit la notion d’équipement suffisant et fixe les
-conditions permettant de modérer la circulation sur certaines routes dans
-les quartiers d’habitation et commerciaux.
-4
+###### Art. 4 Exigences de qualification
 
-3. Protection des
-sites
+<sup>1</sup> Les plans directeurs régionaux, les plans directeurs communaux, les plans d’affectation et les plans spéciaux doivent être établis par des personnes qualifiées.
 
-Art. 5 1 Les constructions, installations et panneaux publicitaires doivent
-s’intégrer dans le paysage et les sites; le cas échéant, des conditions et
-charges peuvent être imposées, ou la modification du projet exigée, dans
-le cadre de la procédure d’octroi du permis5)
+<sup>2</sup> …[^4]
 
-2
-
-701.1
-
-2 Font l’objet d’une attention particulière :
-
-a) les paysages, l’aspect typique des lieux bâtis et des rues, les
-bâtiments, installations et points de vue d’une beauté ou d’un
-caractère particulier;
-b) les monuments historiques et leur environnement, ainsi que les sites
-archéologiques;
-c) les cours d’eau, les plans d’eau et les zones humides ainsi que les
-abords;
-d) les stations botaniques et l’habitat des animaux;
-e) les groupes d’arbres, haies et bosquets qui sont caractéristiques d’un
-paysage ou d’un milieu bâti;
-f) les vergers, pâturages maigres et terrains secs.
-3 La législation spéciale s’applique aux objets portés aux inventaires de
-
-la Confédération ou du Canton.
-4. Distances
-a) par rapport
-aux routes
-publiques
-
-Art. 6 1 Les distances à une route publique sont celles que prescrit la loi
-sur la construction et l’entretien des routes, à moins que des
-prescriptions communales n’en disposent autrement.
-2 Les communes peuvent, dans leur réglementation :
-
-a) ramener la limite de construction jusqu’à la limite de la route;
-b) fixer une distance inférieure le long de tronçons déterminés;
-c) prescrire la construction à la limite de la route, à l’intérieur de
-territoires délimités avec précision, notamment dans les vieux
-quartiers.
-b) par rapport
-aux eaux
-
-Art. 7 1 En application des règles de la police des eaux, le Département
-de l'Environnement et de I’Equipement (dénommé ci-après :
-"Département") fixe de cas en cas les distances à observer par rapport
-aux eaux publiques ou placées sous la surveillance de I’Etat, à moins
-que des prescriptions communales ne fixent des distances générales
-suffisantes.
-2
-
-La distance est mesurée à partie du bord supérieur de la berge; le
-Département tranche en cas de doute.
-c) autres lois
-réservées
-
-Art. 8 Sont réservées les distances prescrites par des lois fédérales ou
-d’autres lois cantonales, en particulier les distances par rapport aux voies
-ferrées, aux routes nationales et aux forêts.
-
-3
-
-701.1
-
-d) limites
-politiques
-
-Art. 9 1 Les nouvelles constructions ne doivent pas toucher les frontières
-nationales ou cantonales.
-2 Elles entraînent un ajustement des limites communales dans la mesure
-
-où elles les chevauchent.
-5. Ordre des
-constructions,
-forme
-architecturale
-
-Art. 10 1 L’ordre des constructions, l’orientation, les dimensions, la
-densité et la forme architecturale sont régis par les prescriptions
-communales.
-L’usage local s’applique lorsque les prescriptions communales ne
-contiennent aucune précision à cet égard.
-2
-
-6. Aménagements extérieurs
-
-Art. 11 1 Les aménagements extérieurs des bâtiments et installations
-doivent être réalisés de telle sorte qu’ils s’intègrent dans le paysage et
-dans le milieu bâti, tout en répondant aux besoins des utilisateurs. 5)
-2 Dans leur règlement, les communes peuvent en particulier :
-
-a) imposer la plantation, la conservation et l’entretien d’arbres;
-b) prescrire une proportion suffisante d’espaces verts;
-c) limiter les mouvements de terres;
-d) prescrire la nature des murs, clôtures et barrières.
-7. Stationnement
-a) Principe
-
-Art. 1246) 1 Lors de l'édification, de l’agrandissement ou du changement
-d’affectation d’une construction ou d’une installation, des cases de
-stationnement nécessaires pour les voitures de tourisme doivent être
-aménagées en nombre adéquat sur la même parcelle ou dans son
-voisinage immédiat.
-2
-
-En outre, des places de stationnement pour les cycles, les
-cyclomoteurs et les motocycles doivent être aménagées en nombre
-suffisant.
-3 L’accès, l’emplacement, les dimensions et l’aménagement des cases et
-
-des places de stationnement sont fixés en fonction des impératifs du
-trafic, de la protection de l’environnement bâti ainsi que de la sauvegarde
-du site et du paysage.
-4
-
-Les cases de stationnement pour les voitures de tourisme sont
-conçues, dans une proportion déterminée par le Gouvernement, de
-manière à permettre l'installation de bornes de recharge électrique.
-
-4
-
-701.1
-5 Dans
-
-leurs plans spéciaux, les communes, les régions et le Canton
-prévoient, à proximité de la chaussée et en faveur du stationnement de
-courte durée, des cases de stationnement en nombre adéquat pour les
-voitures de tourisme ainsi que des places de stationnement en nombre
-suffisant pour les cycles, les cyclomoteurs et les motocycles.
-6
-
-Dans leur règlement sur les constructions ou dans un règlement
-spécial, les communes peuvent notamment :
-a) ordonner, pour un secteur déterminé, soit la création d’installations
-collectives de stationnement, soit la participation à la construction et à
-l’utilisation de celles-ci;
-b) prévoir le versement d'une taxe de remplacement lorsque le maître
-d’ouvrage est libéré de l’obligation d’aménager tout ou partie des
-cases de stationnement adéquates; le produit de cette taxe doit
-permettre d'assurer une offre de stationnement satisfaisante et
-favoriser la mobilité douce dans les centres; le Gouvernement précise
-l'affectation de cette taxe;
-c) limiter ou interdire l’aménagement de cases de stationnement dans
-les secteurs où la circulation doit être réduite ou interdite ainsi que
-dans les lieux sensibles.
-b) Case de
-stationnement
-
-Art. 12a47) On entend par case de stationnement une surface aménagée
-et délimitée destinée au stationnement d'un véhicule.
-
-c) Surface de
-stationnement
-
-Art. 12b47) On entend par surface de stationnement une surface
-constituée de plusieurs cases de stationnement ainsi que de l'accès à
-celles-ci.
-
-d) Ouvrage de
-stationnement
-collectif
-
-Art. 12c47) 1 On entend par ouvrage de stationnement collectif toute
-surface de stationnement non rattachée à un ou plusieurs bâtiments
-déterminés.
-2 Un ouvrage de stationnement collectif ne peut être édifié que sur la
-
-base d'une étude du besoin démontrant la nécessité d'une telle
-installation dans le secteur concerné.
-e) Aire de
-stationnement
-
-Art. 12d47) 1 On entend par aire de stationnement une surface de
-stationnement, constituée de plusieurs cases de stationnement et de
-leurs accès, qui n'est pas intégrée à un bâtiment à plusieurs niveaux.
-2 Une aire de stationnement ne peut dépasser en aucun cas 1 800 m2.
-
-5
-
-701.1
-
-3
-
-Tout excédent de surface de stationnement doit être intégré à un
-bâtiment à plusieurs niveaux.
-f) Dérogations
-
-Art. 12e47) 1 Les dérogations à l'article 12, alinéas 1, 2 et 4, sont du
-ressort de l'autorité qui délivre le permis de construire.
-2 Pour le surplus, les articles 25 à 28 sont applicables.
-
-8. Espaces de
-détente3)
-
-Art. 133) 1 Lors de la construction d’ensembles d’habitations, des
-espaces de détente sont aménagés par le maître de l’ouvrage.
-Lorsqu’elles aménagent des espaces de détente, les communes
-peuvent demander des contributions aux propriétaires fonciers en
-proportion des avantages que ceux-ci en retirent.
-2
-
-9. Sécurité,
-hygiène et
-entretien
-
-Art. 14 1 Toutes les constructions et installations doivent être édifiées et
-entretenues de façon à ne mettre en danger ni les personnes ni les
-choses; elles doivent satisfaire aux prescriptions des polices sanitaire, du
-feu, de l’industrie et du travail.
-2 Les objets dignes de protection doivent être entretenus de manière à
-
-garantir la sauvegarde du patrimoine.
-10. Barrières
-architecturales
-
-Art. 15 1 Lorsqu’ils sont nouveaux, les bâtiments et installations ouverts
-au public, les logements pour personnes âgées, les ensembles
-d’habitations, les voies et installations seront conçus aussi en fonction
-des besoins des handicapés.
-2
-
-Les besoins des handicapés sont notamment pris en compte par
-I'application des mesures suivantes :
-l’accès menant de la rue aux locaux ouverts au public doit être
-praticable en fauteuil roulant;
-b)
-les bâtiments de quatre étages et plus doivent être équipés d’un
-ascenseur ayant des dimensions adaptées aux fauteuils roulants;
-42)
-c)
-la conception architecturale des parties de bâtiments et
-d'installations destinées au public doit tenir compte des
-handicapés;
-d)46) des cases de stationnement pour véhicules à moteur des
-handicapés doivent être réservées et signalées.
-a)
-
-6
-
-701.1
-
-3
-
-Le Département peut exiger des aménagements simples et peu
-onéreux dans les immeubles existants, à l’effet d’en faciliter l’accès aux
-handicapés.
-11. Immissions
-
-Art. 16 Constructions et installations ne doivent pas provoquer, pour le
-voisinage, des immissions contraires à l’affectation de la zone.
-CHAPITRE III : Procédure d’octroi du permis de construire
-
-1. Dépôt de la
-demande
-
-Art. 17 1 La demande d’un permis sera adressée au conseil communal;
-elle sera établie sur formule officielle et accompagnée du plan de
-situation, des plans, des documents éventuellement exigés ainsi que, le
-cas échéant, des motifs de dérogation.
-Les documents énumérés à l’alinéa 1 seront conformes, dans la
-présentation, le contenu et le nombre, aux dispositions du décret
-concernant le permis de construire.
-2
-
-3 Un exemplaire de la demande et des autres documents est transmis au
-
-conseil communal au moyen de l'application pour la gestion de la
-procédure de permis de construire mise à disposition par l'Etat.45)
-2. Examen de la
-demande
-a) en général34)
-
-Art. 1825) 1 A réception de la demande de permis de construire, l'autorité
-communale examine si la requête est complète, la fait au besoin
-compléter et, si elle n'est pas elle-même compétente pour délivrer le
-permis, transmet le dossier à la Section des permis de construire.
-2
-
-La Section des permis de construire ou, le cas échéant, l'autorité
-communale compétente pour délivrer le permis procède immédiatement
-à l'examen sommaire du dossier. Elle retourne au requérant les requêtes
-incomplètes ou contraires aux prescriptions en l'invitant à y apporter les
-compléments et corrections nécessaires.
-3 Lorsque la Section des permis de construire est compétente et que le
-
-dossier est complet, elle en transmet, dans les 10 jours, un exemplaire à
-l'autorité communale afin qu'elle procède à la publication de la demande
-(art. 19 LCAT). La publication a lieu sans délai, après que les profils
-éventuellement exigés auront été posés.
-
-7
-
-701.1
-
-4
-
-Lorsqu'elle n'est pas compétente pour délivrer le permis, l'autorité
-communale transmet le dossier à la Section des permis de construire
-dans les 10 jours qui suivent l'échéance du délai d'opposition, avec son
-rapport et ses propositions.
-5
-
-Les autorités ont l'obligation de traiter les dossiers au moyen de
-l'application pour la gestion de la procédure de permis de construire.45)
-b) dans les
-zones d'activités
-d'intérêt cantonal
-
-Art. 18a35) L'examen des demandes de permis de construire dans les
-zones d'activités d'intérêt cantonal est accéléré selon les modalités
-définies par le Gouvernement.
-
-3. Publication;
-opposition
-
-Art. 19 1 Les demandes de permis et de dérogation doivent être
-publiées conformément aux dispositions du décret concernant le permis
-de construire ou communiquées aux personnes directement intéressées;
-le droit d’opposition sera mentionné.
-2 Ont qualité pour faire opposition :
-
-a) les particuliers dont des intérêts dignes de protection seraient touchés
-par la construction projetée;
-b) les organisations privées qui, d’après leurs statuts, ont pour mission
-essentielle et permanente de veiller aux intérêts protégés par la
-présente loi, plus particulièrement les sociétés de protection de la
-nature et du patrimoine;
-c) les autorités communales, les associations de communes et I’Etat,
-dans le cadre de la sauvegarde des intérêts publics qui leur sont
-confiés.
-L’opposition, écrite et motivée, sera déposée auprès de l’autorité
-communale compétente.
-3
-
-4 En procédure d'opposition, le requérant supporte les frais relatifs à la
-
-séance de conciliation, à moins que l'opposition soit manifestement
-irrecevable ou manifestement infondée, auquel cas ceux-ci sont mis à la
-charge de l'opposant. (…).41)
-4. Droit
-applicable
-a) Règles
-
-Art. 20 1 La décision concernant les demandes de permis sera prise
-conformément au droit en vigueur au moment où elles ont été
-présentées.
-
-8
-
-701.1
-
-2 Sont réservées les dispositions ci-après :
-
-a) seront renvoyés les projets qui, au moment de la demande, sont
-contraires à des prescriptions communales en matière de
-construction faisant l’objet d’un dépôt public; est applicable l’article
-21, alinéa 2, lettres c et d;
-b) conformément aux dispositions de la loi sur la construction et
-l’entretien des routes concernant les plans de routes, les plans
-spéciaux cantonaux prennent effet dès le dépôt public;
-c) si une demande a été présentée compte tenu de nouvelles
-prescriptions prévues, la décision sera prise en vertu de celles-ci, une
-fois qu’elles auront été approuvées.
-b) Prescriptions
-insuffisantes
-
-Art. 21 1 Si une demande de permis concerne un bien-fonds pour lequel
-il n’existe pas de prescriptions, ou que des prescriptions insuffisantes, et
-si la construction porte atteinte à des intérêts publics importants, en
-particulier à l’aménagement local, l’autorité communale compétente peut
-suspendre la procédure en formant opposition.
-2 II y a lieu d’appliquer dès lors les dispositions suivantes :
-
-a) dans les trois mois qui suivent l’échec de la conciliation, la commune
-déposera publiquement les prescriptions utiles ou déclarera zone
-réservée (art. 75) le terrain qui a fait l’objet de son opposition; en
-présence de motifs importants, l’autorité qui délivre le permis peut
-prolonger ce délai de trois mois au plus;
-b) pour l’élaboration d’un plan d’aménagement local, ou si l’importance
-du projet l’exige, le Service de l’aménagement du territoire peut, à
-titre exceptionnel, prolonger ce délai d’un an au plus;
-c) la commune adopte ensuite les nouvelles prescriptions et les soumet
-pour approbation au Service de l’aménagement du territoire; à la
-demande du requérant, le Service de l’aménagement du territoire
-peut impartir à la commune un délai convenable à cet effet;
-d) si la commune n’observe pas les délais, ou que les nouvelles
-prescriptions ne sont pas approuvées, la décision concernant la
-demande de permis sera prise en vertu du droit en vigueur.
-3
-
-Le Département peut former opposition en vue de sauvegarder les
-intérêts importants de l’aménagement cantonal; l’alinéa 2 est applicable
-par analogie.
-
-9
-
-701.1
-
-5.6) Coordination
-a) en général34)
-
-Art. 21a7)25) 1 Une fois le dossier complet et sans attendre la publication,
-l'autorité compétente pour l'octroi du permis de construire recueille les
-autorisations spéciales et les préavis relatifs au projet auprès des
-autorités concernées par la procédure. Celles-ci se prononcent dans les
-30 jours.
-2
-
-Elle s'assure que les autorisations spéciales et les préavis sont
-coordonnés.
-3
-
-Si les autorités concernées émettent des avis contradictoires ou si
-l'autorité compétente pour l'octroi du permis de construire est elle-même
-en désaccord avec les avis exprimés, cette dernière provoque un
-réexamen des autorisations et des préavis en cause.
-b) dans les
-zones d'activités
-d'intérêt cantonal
-
-Art. 21b35) 1 Les données relatives à la décision unique portant sur la
-demande de permis de construire selon l'article 22 sont coordonnées au
-sein d'une cellule administrative réunissant les autorités concernées,
-sous la direction de la Section des permis de construire.
-2 Si la demande de permis concerne un projet qui se situe sur le territoire
-
-d'une commune disposant de la compétence d'octroyer le permis, cette
-dernière est intégrée à la cellule.
-3
-
-Les autorités concernées sont tenues de collaborer dans les délais
-impartis et selon les modalités définies par le Gouvernement.
-6. Décision;
-opposition3)
-
-Art. 223) 1 Après avoir procédé à une pesée globale des intérêts en
-cause, l'autorité compétente pour délivrer le permis rend une décision
-unique portant sur la demande de permis et incluant les autorisations
-spéciales et les dérogations éventuelles. Le cas échéant, elle statue sur
-les oppositions.25)
-1bis
-
-Cette décision doit être prise dans les 30 jours qui suivent la
-réception définitive du dossier, de toutes les autorisations spéciales et de
-tous les préavis requis. Le délai est de trois mois lorsque l'autorité doit
-statuer sur des oppositions.26)
-1ter Dans les zones d'activités d'intérêt cantonal, cette décision intervient
-
-dès la fin du dépôt public de la demande. Le délai est de deux mois
-lorsque l'autorité doit statuer sur des oppositions.35)
-
-10
-
-701.1
-
-2 Seule cette décision peut faire l’objet d’une opposition conformément
-
-aux articles 94 et suivants du Code de procédure administrative 8).
-3 La voie de l’opposition n’est cependant ouverte que lorsque le projet n’a
-
-pas donné lieu à des oppositions au sens de l’article 19 ou lorsque
-celles-ci ont toutes été retirées au moment où l’autorité a statué.
-7. Recours
-
-Art. 23 1 Si l’opposition est rejetée selon l’article 22, alinéa 2, ou lorsque
-la voie de l’opposition n’a pas été ouverte sur la base de cette
-disposition, la décision peut être portée, par voie de recours, directement
-devant le juge administratif.
-2 Ont qualité pour recourir devant le juge administratif le requérant, les
-
-opposants et l’autorité communale compétente dont l’avis n’a pas été
-suivi par l’autorité qui a délivré le permis.
-3 Le juge administratif et la Cour administrative peuvent également revoir
-
-l’opportunité de la décision.
-8. Révocation
-d’un permis
-
-Art. 24 1 Un permis délivré contrairement aux prescriptions de droit
-public peut, si l’intérêt public l’exige, être révoqué par l’autorité qui l’a
-accordé; le Département peut en ordonner la révocation, après avoir
-entendu ladite autorité.
-2 Si les travaux de construction ont déjà commencé, la révocation n’est
-
-admise que :
-a) si des intérêts publics impérieux l’exigent; demeure réservé le
-dédommagement du propriétaire, les dispositions concernant
-l’expropriation matérielle étant applicables par analogie (art. 102 et
-suivants);
-b) si le requérant a obtenu le permis en induisant l’autorité en erreur.
-3 La décision portant révocation est applicable immédiatement; elle peut
-
-être attaquée au même titre que les décisions concernant le permis (art.
-22, al. 2, et 23, al. 2).
-9. Dérogations
-a) Principe
-
-Art. 25 1 Pour des motifs importants, des dérogations à certaines
-prescriptions peuvent être autorisées, pour autant qu’elles ne portent pas
-atteinte à un intérêt public.
-
-11
-
-701.1
-
-2 Les dérogations ne doivent pas non plus léser des intérêts importants
-
-de voisins, à moins que cette atteinte ne puisse être pleinement
-compensée par un dédommagement (compensation des charges selon
-les art. 32 et 33).
-3 La demande de dérogation doit être jointe à la demande de permis; il
-
-ne sera entré en matière sur les demandes de dérogation présentées
-après coup que si le retard est motivé.
-b) Compétence
-
-Art. 26 1 Les dérogations à la réglementation communale sur les
-constructions sont accordées par l’autorité communale compétente; elles
-sont soumises à la ratification de la Section des permis de construire. 20)
-2
-
-Les dérogations aux prescriptions cantonales sont accordées par le
-Département.
-c) Constructions
-amovibles et
-bâtiments de
-petites
-dimensions42)
-
-Art. 27 1 En dérogation aux prescriptions du droit public relatives aux
-constructions, notamment au plan spécial, l’autorité qui délivre le permis
-peut autoriser l’installation de constructions amovibles et de bâtiments de
-petites dimensions, tels que cabanes de jardin, kiosques, garages, etc.,
-ainsi que de petits travaux de génie civil, tels que puits au jour et accès
-aux garages.
-2 L’autorisation peut être révoquée en tout temps.
-
-d) Réserves;
-mention au
-registre foncier
-
-Art. 28 1 La dérogation peut être accordée pour une durée déterminée
-ou sous réserve d’une révocation en tout temps; elle peut être liée à des
-conditions ou à des charges.
-2 A l’expiration du délai ou en cas de révocation, le propriétaire enlèvera,
-
-dans un délai approprié, la construction ou l’installation autorisée; il n’a
-droit à aucune indemnité.
-3 L’autorité qui accorde la dérogation peut faire mentionner au registre
-
-foncier la limitation de la durée, la réserve de révocation et l’exclusion de
-prétentions à indemnité pour plus-value (revers d’enlèvement ou de plusvalue).
-10. Exceptions
-hors de la zone
-à bâtir
-a) En général25)
-
-Art. 2925) Les exceptions hors de la zone à bâtir sont régies par la
-législation fédérale sur l'aménagement du territoire, ainsi que par les
-articles 29a et 29b ci-après.
-
-12
-
-701.1
-
-b) En vertu de
-l'article 24d,
-alinéa 1, LAT
-
-Art. 29a26) L'utilisation à des fins d'habitation sans rapport avec
-l'agriculture de bâtiments d'habitation agricoles conservés dans leur
-substance est autorisée aux conditions fixées à l'article 24d, alinéa 3, de
-la loi fédérale sur l’aménagement du territoire1).
-
-c) En vertu de
-l'article 24d,
-alinéa 2, LAT
-
-Article 29b26) 1 Le changement complet d'affectation de constructions
-ou d'installations jugées dignes d'être protégées est autorisé aux
-conditions fixées à l'article 24d, alinéas 2 et 3, de la loi fédérale sur
-l’aménagement du territoire1).
-2
-
-Les constructions ou installations concernées doivent avoir
-préalablement fait l'objet d'une mise sous protection. Cette dernière peut
-résulter :
-a) des plans d'aménagement local ou
-b) d'une décision prise en vertu de la législation sur la conservation des
-monuments historiques.
-d) Compétence
-
-Art. 29c26)44) 1 Sous réserve des alinéas 2 à 3, le Service du
-développement territorial est compétent pour décider si les projets de
-construction situés hors de la zone à bâtir sont conformes à l'affectation
-de la zone ou si une dérogation peut être accordée.
-2 En zone agricole, le Service de l'économie rurale est compétent pour
-
-décider si les projets de construction sont conformes à l'affectation de la
-zone.
-3 Dans l'aire forestière, dans les périmètres de protection de la nature et
-
-dans les périmètres réservés aux eaux, l'Office de l'environnement est
-compétent pour décider si les projets de construction sont conformes à
-l'affectation de la zone ou si une dérogation peut être accordée.
-e) Mention au
-registre foncier
-
-Art. 29d26)44) L'autorité compétente au sens de l'article 29c ordonne
-dans sa décision la mention au registre foncier des conditions auxquelles
-est subordonné l'octroi de l'autorisation, ainsi que des autres restrictions
-au droit de propriété.
-
-11.Constructions
-et installations
-particulières
-a) Principe
-
-Art. 30 1 Les constructions et installations qui s’écartent notablement
-des prescriptions communales ne peuvent être autorisées qu’en vertu
-d’un plan spécial (art. 60).
-
-13
-
-701.1
-
-2 Celui qui se propose de réaliser une telle construction ou installation
-
-peut exiger la procédure du plan spécial.
-b) Définition
-
-1 Sont notamment réputés constructions et installations
-Art. 31
-particulières :
-
-a)42) les maisons-tours comptant plus de huit niveaux au-dessus du
-niveau du terrain aménagé ou dont la hauteur totale est supérieure
-à 25 m;
-42)
-b)
-les bâtiments et installations qui ont une hauteur sensiblement plus
-élevée que celle qui est autorisée pour la zone concernée;
-c)
-les terrains de camping;
-d)
-les centres d’achat dont la surface de vente dépasse 500 m 2; dans
-les villes, cette mesure ne s’applique qu’en dehors des quartiers
-traditionnellement commerçants;
-e) les places de décharge pour voitures, machines et engins hors
-d’usage;
-7)
-f)
-les lieux de décharge et les lieux d’extraction, sauf les exploitations
-de très peu d’importance qui peuvent être autorisées par la voie de
-la dérogation au sens de l’article 24 de la loi fédérale sur
-l’aménagement du territoire.
-2 Ne requièrent pas un plan spécial :
-
-a) les constructions en forme de tour telles que clochers d’églises, tours
-panoramiques, cheminées, mâts, etc.;
-b) les constructions industrielles en zone industrielle ou en zone
-exclusivement artisanale pour autant que le règlement de
-construction n’exige pas un plan spécial;
-c) les bâtiments agricoles;
-d) …9)
-12. Compensation des charges
-a) Notion
-
-Art. 32 1 Si un propriétaire foncier tire profit d’un avantage particulier qui
-lui a été accordé aux dépens d’un voisin à la suite d’une dérogation, d’un
-plan spécial ou de toute autre mesure s’écartant des prescriptions
-communales sur la construction, il doit dédommager le voisin si ce
-dernier subit un préjudice notable.
-2 Est astreint à la compensation des charges celui qui, au moment où la
-
-décision sur le permis de construire a été rendue en dernière instance,
-est le propriétaire du bien-fonds ou, si la construction a été érigée en
-droit de superficie, le titulaire de ce droit.
-
-14
-
-701.1
-
-3
-
-La prétention à la compensation des charges est garantie par une
-hypothèque légale, conformément à l'article 88 de la loi d'introduction du
-Code civil suisse13).36)
-b) Procédure
-
-Art. 33 1 L’avantage particulier au sens de l’article 32 sera signalé lors
-de la publication ou communiqué par un avis spécial aux voisins
-concernés, qui seront invités à présenter à l’autorité désignée
-d’éventuelles requêtes à titre de compensation des charges dans le délai
-d’opposition ou dans un délai particulier indiqué dans l’avis.
-L’autorité qui délivre le permis notifie sa décision, dès l’entrée en
-vigueur, aux personnes qui ont annoncé une requête à titre de
-compensation des charges et les avise qu’elles peuvent, dans les 90
-jours, déposer auprès du juge administratif une demande en
-compensation des charges.
-2
-
-3 Le droit à la compensation des charges est périmé :
-
-a) lorsqu’il n’a pas été annoncé dans les délais, pour autant que la
-publication du projet ou l’avis de l’autorité locale aient contenu une
-commination de péremption;
-b) quand le délai pour déposer la demande n’a pas été observé.
-13. Application
-pour la gestion
-de la procédure
-de permis de
-construire
-
-Art. 33a45) 1 L'Etat crée et exploite l'application pour la gestion de la
-procédure de permis de construire en tenant compte des besoins des
-usagers et des autorités intervenant dans la procédure.
-2 Les communes supportent leurs frais d'équipement et de connexion.
-3 L'application est mise à la disposition des communes moyennant une
-
-redevance dont le tarif est arrêté par le Gouvernement de manière à
-assurer la couverture des coûts.
-4
-
-Le montant de cette redevance peut être répercuté sur l'émolument
-perçu pour l'octroi du permis de construire.
-CHAPITRE IV : Police des constructions
-1. Compétence;
-haute
-surveillance
-
-Art. 34 1 La police des constructions est exercée par l’autorité
-communale compétente, sous la surveillance de la Section des permis
-de construire; sont réservées les attributions du Département, selon
-l’alinéa 2 ci-après.20)
-15
-
-701.1
-2 Sont du domaine du Département :
-
-a) la police des constructions routières, conformément à la loi sur la
-construction et l’entretien des routes;
-b) la police des constructions hydrauliques, dans les limites prévues à
-l’article 35.
-3
-
-Le Gouvernement exerce la haute surveillance sur la police des
-constructions.
-4 En cas de nécessité, les organes de la police cantonale et de la police
-
-communale sont à la disposition des autorités de la police des
-constructions.
-2. Tâches
-
-Art. 35 1 Dans les limites de leur compétence, les organes de la police
-des constructions arrêtent les mesures nécessaires à l’application de la
-présente loi, ainsi que des prescriptions et décisions fondées sur elle.
-2 II leur incombe en particulier de :
-
-a) contrôler le respect des prescriptions en matière de construction et
-des conditions et charges liées au permis de construire, lors de la
-réalisation des projets;
-b) rétablir l’état conforme à la loi, lorsque des travaux sont exécutés de
-façon illicite ou que les prescriptions sur la construction ou les
-conditions et charges sont violées ultérieurement;
-c) faire supprimer les perturbations de l’ordre public dues à des
-constructions et installations inachevées, mal entretenues ou de toute
-autre manière contraires aux dispositions légales.
-3
-
-Sont réservées les attributions de la police locale conformément au
-décret sur la police locale10).
-3. Rétablissement de l’état
-conforme à la loi
-
-Art. 36 1 Lorsque des travaux de construction sont exécutés sans
-permis ou en violation des dispositions de celui-ci, l’autorité compétente
-en matière de police des constructions ordonne la suspension des
-travaux; cette décision est immédiatement exécutoire.
-2
-
-Si le vice peut être éventuellement corrigé par un permis délivré
-ultérieurement, l’autorité de police des constructions impartit au
-propriétaire ou au titulaire du droit de superficie un délai pour présenter
-une demande de permis ou de modification en cours de travaux en
-l’informant que, si cette demande n’est pas présentée dans ce délai, elle
-ordonnera le rétablissement de l’état conforme à la loi.
-16
-
-701.1
-
-S’il apparaît d’emblée que le vice ne peut pas être corrigé par une
-autorisation délivrée ultérieurement, ou si la demande n’est pas
-présentée conformément à l’alinéa 2 ci-dessus, ou si enfin elle est
-refusée, l’autorité de police des constructions impartit au propriétaire ou
-au titulaire du droit de superficie un délai approprié en vue d’éliminer ou
-de modifier les constructions ou parties de constructions édifiées de
-manière illicite sous commination de l’exécution par substitution.
-3
-
-A l’expiration d’un délai de cinq ans à compter de la date de
-I’achèvement des travaux illicites, le rétablissement de l’état conforme à
-la loi ne peut être exigé que s’il est dicté par des intérêts publics
-impérieux.
-4
-
-4. Recours
-
-Art. 37 1 Les décisions prises en vertu des articles 35 et 36 peuvent être
-attaquées dans les 30 jours par voie de recours auprès du juge
-administratif.
-2
-
-La Section des permis de construire sera entendue en cours de
-procédure.20)
-Si le recours est rejeté, l’arrêt impartira un nouveau délai pour
-l’exécution des mesures qui avaient été ordonnées.
-3
-
-5. Exécution par
-substitution
-
-Art. 38 1 Lorsque les mesures n’ont pas été exécutées dans les délais
-ou ne l’ont pas été selon les prescriptions, l’autorité de police des
-constructions les fait exécuter par des tiers aux frais de l’assujetti.
-2
-
-Ces frais sont garantis par une hypothèque légale, conformément à
-l'article 88 de la loi d'introduction du Code civil suisse13).36)
-3 …30)
-
-6. Ordonnances
-des autorités
-cantonales de
-surveillance
-
-Art. 39 1 Si l’autorité communale néglige ses devoirs en matière de
-police des constructions et que des intérêts publics se trouvent de ce fait
-menacés, la Section des permis de construire prend à sa place les
-mesures nécessaires; si les intérêts en cause sont du domaine d’un
-autre service, c’est ce dernier qui est compétent.20)
-2 Les frais sont à la charge de la commune sous réserve de ses droits
-
-récursoires à l’égard des assujettis, conformément à l’article 38.
-
-17
-
-701.1
-
-7. Peines
-
-Art. 40 1 Est passible d’une amende de 40 000 francs11) au maximum :
-a) quiconque, en qualité de responsable, exécute ou fait exécuter un
-projet de construction sans permis, en violation des dispositions d’un
-permis ou des conditions et réserves dont il est assorti;
-b) quiconque n’observe pas les ordres exécutoires de la police des
-constructions.
-2 Dans les cas graves, une amende de 70 000 francs au plus peut être
-
-prononcée.29)
-3 Si l’infraction a été commise dans la gestion d’une personne morale,
-
-d’une société en nom collectif ou en commandite, celle-ci répond
-solidairement des amendes, des émoluments et des frais; en procédure
-pénale, elle a les droits d’une partie.
-L’Etat, les associations intercommunales de droit public et les
-communes dont les prescriptions et décisions ont été enfreintes peuvent
-exercer en procédure pénale les droits d’une partie.
-4
+<sup>3</sup> Le Gouvernement fixe les conditions de cette qualification par voie d’ordonnance.
 
 TITRE DEUXIEME : Aménagement du territoire
-CHAPITRE PREMIER : Dispositions générales
-1. But
-
-Art. 41 L’aménagement du territoire a pour but l’utilisation judicieuse du
-sol et l’occupation rationnelle du territoire en fonction du développement
-souhaité du Canton; il assure la coordination des activités qui ont des
-effets sur l’organisation du territoire et la répartition équitable du sol entre
-les divers utilisateurs.
-
-2. Principes
-
-Art. 42 1 Les communes, les régions et le Canton tiennent compte des
-principes de l’aménagement du territoire dans toutes leurs activités; dans
-I’accomplissement de leurs tâches, ils tiennent compte des données
-naturelles, des besoins de la population et de l’économie ainsi que des
-principes de développement durable.31)
-2 A cet effet, ils doivent notamment :
-
-a) protéger les bases naturelles de la vie (sol, air, eau, forêt);
-b) préserver les terres qui se prêtent à l’exploitation agricole,
-particulièrement les terres cultivables;
-c) organiser l’espace de manière à favoriser le développement des
-secteurs économiques des diverses parties du Canton;
-
-18
-
-701.1
-d) aménager et maintenir un milieu bâti favorable à l’habitat et aux
-activités économiques;
-e) conserver les paysages originaux, les sites naturels et les espaces
-nécessaires au délassement;
-f) tenir libres les rives des cours d’eau et en faciliter l’accès et l’usage
-au public;
-g) préserver, entretenir et au besoin rétablir les qualités particulières des
-sites bâtis, des quartiers et des objets dignes de protection;
-h) favoriser l’accomplissement des tâches qui incombent aux pouvoirs
-publics en matière d’environnement, d’équipement, de construction et
-d’approvisionnement.
-Les mesures prises au titre de l’aménagement du territoire ne
-restreindront l’autonomie communale, la liberté individuelle et les intérêts
-privés que dans la mesure où l’intérêt général le commande.
-3
-
-3. Information et
-participation
-
-1 Les autorités cantonales, régionales et communales
-Art. 43
-fournissent à la population une information complète au sujet des plans,
-des objectifs et du déroulement des travaux d’aménagement. 31)
-2 La participation de la population doit être assurée dans l’établissement
-
-des plans prévus par la présente loi.
-3 Chacun aura la faculté d’émettre des observations et des propositions
-
-motivées; celles-ci seront consignées dans un rapport et portées à la
-connaissance des autorités chargées de la décision et de l’approbation.
-4. Répartition
-des tâches
-
-Art. 44 1 L’aménagement du territoire cantonal s’effectue au niveau
-local, régional et cantonal.31)
-L’aménagement local est du ressort des communes; il consiste à
-organiser le territoire communal par le biais d’un plan d’aménagement
-local et des tâches particulières qui y sont liées (art. 45).
-2
-
-2bis
-
-L'aménagement régional est du ressort des régions. Il consiste
-notamment à établir un plan directeur régional qui aura force obligatoire
-pour les communes de la région et le Canton.32)
-L’aménagement cantonal consiste notamment à établir un plan
-directeur au sens des articles 6 et suivants de la loi fédérale sur
-l’aménagement du territoire, qui aura force obligatoire pour les autorités
-des différents niveaux.
-3
-
-19
-
-701.1
-4 Le Gouvernement exerce la haute surveillance sur l’aménagement du
-
-territoire.
-CHAPITRE II : Tâches des communes
-SECTION 1 : Principe
-1. Obligation
-d’aménager le
-territoire
-
-Art. 45 1 L’aménagement local comprend les éléments suivants,
-élaborés en fonction des besoins de la commune :
-a) les études de base;3)
-b) les plans directeurs communaux;
-c) le plan de zones pour l’ensemble du territoire communal;
-d) le règlement de zones et de police des constructions;
-e) les plans spéciaux contenant des règles plus détaillées applicables à
-une partie déterminée du territoire communal.
-Les tâches particulières de l’aménagement local sont en outre les
-suivantes :
-2
-
-a) l’équipement des terrains à bâtir;
-b) l’équipement et la mise en valeur du centre des localités et des zones
-de délassement;
-c) le remembrement des terrains à bâtir, l’ajustement des limites et la
-suppression de servitudes;
-d) la mise à disposition de terrains pour la construction;3)
-e) la mise en valeur du patrimoine immobilier par sa réhabilitation.
-1bis. Politique
-foncière des
-communes
-
-Art. 45a38) 1 Les communes œuvrent en faveur de la réalisation effective
-de leur planification par une politique foncière active adaptée aux
-circonstances du lieu, en plus des mesures prévues par la législation.
-2 Les communes adoptent des mesures afin de garantir la disponibilité
-
-du sol, notamment lors de nouvelles mises en zone ou de changements
-d’affectation.
-1ter. Disponibilité
-des zones à bâtir
-
-Art. 45b38) 1 Les biens-fonds affectés à la zone à bâtir doivent être
-utilisés conformément à leur affectation dans les six ans dès la
-réalisation de l'équipement technique du quartier (art. 85). Le Service du
-développement territorial peut prolonger ce délai pour de justes motifs.
-Le délai commence à courir au plus tôt avec l’entrée en vigueur de la
-présente disposition.
-
-20
-
-701.1
-2 Si les biens-fonds ne sont pas construits dans ce laps de temps, la
-
-commune dispose d’un droit d’emption légal à la valeur vénale sur tout
-ou partie de la surface concernée, pour autant que l’intérêt public prime
-l’intérêt privé. Lorsque la commune souhaite faire usage de son droit, elle
-rend une décision.
-3 Si les biens-fonds ne sont pas construits, se situent en dehors du milieu
-
-bâti et ne sont pas nécessaires à la construction dans les quinze ans à
-venir, la commune procède à leur déclassement.
-4
-
-Pour augmenter davantage la disponibilité des zones à bâtir, la
-commune peut conclure des contrats de droit administratif avec les
-propriétaires qui fixent un droit d’emption en faveur de la commune dans
-un délai plus bref que celui de l’alinéa 1. Ce droit d’emption est
-mentionné au registre foncier.
-2. Compétences
-
-1 Le conseil communal est l’autorité responsable de
-Art. 46
-l’aménagement local.
-2 Le corps électoral communal est compétent pour adopter ou modifier le
-
-plan de zones et la réglementation y afférente ainsi que les plans
-spéciaux, sous réserve de l’alinéa 3 ci-après.
-3 Le règlement communal peut accorder au conseil général (ou conseil
-
-de ville) la compétence d’adopter ou de modifier un plan spécial lorsque
-celui-ci est conforme au plan de zones en ce qui concerne le genre et le
-degré d’affectation ou qu’il ne s’en écarte que de manière peu
-importante.3)
-4 Le conseil communal est compétent pour adopter ou modifier un plan
-
-directeur ainsi qu’un plan spécial lorsque celui-ci est rendu obligatoire
-(art. 66) ou qu’il règle avant tout l’équipement de détail.3)
-5
-
-Lorsque des plans et des prescriptions doivent être adaptés, le
-Département invite le conseil communal à y procéder dans un délai
-convenable; si l’autorité communale compétente n’adapte pas lesdits
-plans et prescriptions, le Gouvernement peut autoriser le Département à
-procéder à une exécution par substitution.
-3. Règlementnorme sur les
-constructions
-
-Art. 47 1 Le décret concernant le règlement-norme sur les constructions
-est applicable aux communes rurales où l’on construit peu.
-
-21
-
-701.1
-
-Lorsque les prescriptions communales ne traitent pas d’un fait
-important en droit des constructions ou le traitent de façon lacunaire, le
-règlement-norme sur les constructions s’applique en tant que droit
-complémentaire s’il contient des dispositions appropriées à la situation
-de la commune.
-2
-
-3 Le règlement-norme fixe en particulier :
-
-la définition de l’ordre de construction et les principes qui régissent
-la forme architecturale;
-42)
-b)
-la hauteur totale maximale et la hauteur de façade maximale des
-bâtiments;
-42)
-c)
-les distances minimales à la limite pour les bâtiments et les
-installations et les distances minimales entre les bâtiments, ainsi
-que les conditions de droit public relatives aux constructions
-rapprochées;
-d)
-les principes de protection des sites locaux et du paysage;
-e)
-l’application à titre subsidiaire, en tant que droit public, de
-prescriptions de droit privé sur les constructions.
-a)
-
-SECTION 2 : Définition et contenu de l’aménagement local
-1. Etudes de
-base et plans
-directeurs3)
-
-Art. 483) 1 Les études de base réunissent les données essentielles de la
-situation existante et des exigences légales.
-2
-
-Les plans directeurs fixent dans les grandes lignes les objectifs à
-atteindre, compte tenu du développement souhaité et de l’évolution des
-besoins.
-3
-
-Les plans directeurs lient les autorités exécutives communales et
-cantonales.
-2. Règlement de
-construction
-
-Art. 49 1 Le règlement de construction contient les prescriptions
-générales de la commune en la matière, la réglementation afférente au
-plan de zones ainsi que d’éventuelles dispositions concernant la
-perception de contributions.
-2
-
-Selon leurs besoins, les communes édictent notamment des
-dispositions détaillées concernant :
-a) le genre et le degré d’affectation;
-b) l’équipement technique (art. 4);
-c) la protection des sites et du paysage (art. 5);
-22
-
-701.1
-d)
-e)
-
-les constructions et installations particulières (art. 30 et 31);
-les limites de construction et les distances entre bâtiments (art. 6 à
-8);
-f)
-l’ordre et les dimensions des constructions, ainsi que la forme
-architecturale et le choix des couleurs (art. 10);
-g)46) les cases et installations de stationnement pour véhicules (art. 12);
-h)
-les aménagements extérieurs et les espaces de détente (art. 11 et
-13);
-i)
-les antennes collectives, les modifications apportées au terrain, les
-installations collectives, etc.
-2bis
-
-Les communes déterminent dans leur règlement un indice brut
-minimal d'utilisation du sol, conformément aux règles fixées dans la
-planification directrice cantonale.38)42)
-2ter
-
-Les plans spéciaux peuvent s'écarter de l'indice brut minimal
-d'utilisation du sol prévu pour la zone.38)42)
-2quater Les communes peuvent prévoir un indice brut maximal d'utilisation
-
-du sol.38)42)
-3 Lorsque la qualité de résidence principale à l’intérieur de la zone à bâtir
-
-est menacée par une présence excessive de résidences secondaires, les
-communes peuvent désigner des zones dans lesquelles un taux maximal
-de logements secondaires est prescrit.
-4 Dans leur règlement de construction ou dans des règlements spéciaux,
-
-les communes peuvent prévoir les contributions suivantes :
-a)
-
-contributions ou taxes dues par les propriétaires fonciers pour
-I’équipement (art. 90) et pour les ouvrages d’intérêt public (art. 92);
-b)46) contributions ou taxe compensatoire pour les frais d’aménagement
-de cases de stationnement (art. 12) et d’espaces de détente
-(art. 13);
-c)
-taxes de raccordement et d’utilisation (du réseau d’antennes
-collectives par exemple).
-3. Plan de zones
-
-Art. 50 1 Le plan de zones délimite le terrain à bâtir et ses subdivisions,
-la zone agricole ainsi que les autres zones; il désigne les zones à
-protéger, les zones sensibles aux phénomènes naturels ainsi que les
-zones de nuisances.
-2 En général, le plan de zones comporte, à titre indicatif, les mesures
-
-prises en vertu d’autres dispositions légales et qui grèvent la propriété
-foncière; elles se rapportent notamment :
-23
-
-701.1
-a) aux secteurs soumis à la législation forestière;
-b) aux réserves naturelles et objets protégés;
-c) aux zones et périmètres de protection des eaux.
-4. Zone à bâtir
-
-Art. 51 1 La zone à bâtir comprend les terrains propres à la construction
-qui :
-a) sont déjà largement bâtis ou
-b) seront probablement voués à la construction dans les quinze ans et
-seront équipés dans ce laps de temps.
-2
-
-Les communes peuvent subdiviser la zone à bâtir en zones pour
-lesquelles s’appliquent les mêmes prescriptions quant au genre ou au
-degré d’affectation, notamment en zone d’habitation, zone centre, zone
-industrielle et artisanale, zone mixte, zone de village.
-2bis
-
-Les communes peuvent délimiter sur leur territoire des zones
-d'activités d'intérêt cantonal, de statut régional, conformes aux principes
-d'aménagement du plan directeur cantonal.35)
-Les communes peuvent, selon les besoins, prévoir d’autres types
-d’affectation : zone de fermes, zone d’utilité publique, zone verte, zone
-de sport et de loisirs, zone de maisons de vacances.
-3
-
-4 Les types d’affectation peuvent être exclusifs, prioritaires ou mixtes.
-5 Un
-
-plan spécial peut être rendu obligatoire (art. 66) pour une partie
-déterminée de la zone à bâtir lorsqu’il s’agit d’adapter la construction au
-paysage, au site bâti, au développement du centre ou à l’extension
-harmonieuse de la localité; il est obligatoire pour la zone de maisons de
-vacances.
-a) Zone de
-fermes
-
-Art. 52 1 Des biens-fonds peuvent être déclarés zone de fermes pour
-autant qu’ils soient situés dans la zone à bâtir et constituent une
-exploitation agricole composée des constructions et installations
-agricoles ainsi que des surfaces environnantes nécessaires à
-l’exploitation; toutefois, cette dernière doit paraître assurée tant du point
-de vue économique que pratique.
-2 Les prescriptions concernant les constructions et les installations sont
-
-identiques à celles qui régissent la zone agricole; les immissions ne
-devront cependant pas dépasser un taux normal.
-
-24
-
-701.1
-
-3 Une zone de fermes peut être supprimée avant l’expiration du délai de
-
-quinze ans en fonction d’exigences impératives liées à l’aménagement
-local, ou si les moyens d’existence de l’entreprise agricole ne sont plus
-assurés.
-En cas de suppression, l’obligation de payer des redevances pour
-I’équipement technique mis en place, et dont tire profit la nouvelle zone,
-reste due; le montant des redevances est déterminé en fonction de la
-nouvelle affectation.
-4
-
-b) Zone d’utilité
-publique
-
-Art. 53 1 La zone d’utilité publique comprend les terrains déjà utilisés
-pour des installations et ouvrages d’intérêt public ou voués à cette
-destination, tels que :
-a)
-
-bâtiments administratifs, écoles, hôpitaux, églises, cimetières,
-installations de services publics, locaux collectifs de la protection
-civile;
-b)
-bâtiments et installations d’institutions culturelles et d’utilité
-publique;
-c)
-aménagement de centres de localités ou de quartiers, parcs,
-jardins, terrains de jeux et de sport;
-46)
-d)
-pistes de ski, terrains pour l’installation de remonte-pentes ainsi
-que pour les voies d’accès et les cases de stationnement.
-2
-
-La collectivité compétente décide quels sont les installations et
-ouvrages publics qui doivent être construits dans la zone d’utilité
-publique qu’elle a déterminée.
-c) Zone verte
-
-Art. 54 1 La zone verte est destinée à structurer le milieu bâti, à séparer
-les zones habitées des zones industrielles, à maintenir des espaces
-verts dans le centre des localités, à protéger les points de vue et l’aspect
-caractéristique des localités et des monuments.
-2 Dans la zone verte ne peuvent être autorisés que des constructions et
-
-installations souterraines ou des bâtiments et installations nécessaires à
-l’exploitation de ladite zone, à condition qu’ils ne portent pas atteinte au
-but de celle-ci; dans son règlement de construction, une commune peut
-autoriser, à ces mêmes conditions, l’érection de bâtiments de petites
-dimensions au sens de l’article 27.42)
-d) Zone de sport
-et de loisirs
-
-Art. 55 1 L’aménagement de terrains de sport et de jeux ainsi que de
-terrains destinés à des activités de loisirs, généralement ouverts au
-public, peut être réalisé dans la zone de sport et de loisirs.
-
-25
-
-701.1
-2 Dans son règlement de construction, la commune prescrit la nature des
-
-constructions autorisées ainsi que les mesures de police des
-constructions; peut être notamment autorisée l’édification de :
-a) bâtiments accessoires tels que buvettes, vestiaires, douches et
-toilettes, dépôts de matériel, local de réunion pour les usagers;
-b) halles de sport, foyers et dortoirs.
-e) Zone de
-maisons de
-vacances
-
-Art. 56 1 Dans la zone de maisons de vacances, la réglementation du
-plan spécial peut exclure, ou lier à des prestations particulières des
-propriétaires fonciers, la desserte de la zone par les services publics tels
-que le service de la voirie, le déblaiement de la neige et la lutte contre le
-verglas; les propriétaires fonciers organiseront, si c’est nécessaire, leurs
-propres services et assureront notamment une élimination irréprochable
-des ordures.
-2 Les installations collectives d’équipement doivent être aménagées dès
-
-le commencement de l’édification des constructions dans la zone; les
-travaux doivent être organisés de façon à se dérouler par étapes.
-5. Zone agricole
-
-1 Les zones agricoles servent à garantir la base
-Art. 5725)
-d'approvisionnement du pays à long terme, à sauvegarder le paysage et
-les espaces de délassement et à assurer l'équilibre écologique. Elles
-devraient être maintenues autant que possible libres de toute
-construction en raison des différentes fonctions de la zone agricole et
-comprennent :
-
-a) les terrains qui se prêtent à l'exploitation agricole ou à l'horticulture
-productrice et qui sont nécessaires à l'accomplissement des
-différentes tâches dévolues à l'agriculture;
-b) les terrains qui, dans l'intérêt général, doivent être exploités par
-l'agriculture.
-2
-
-Des constructions et installations y sont autorisées si elles sont
-conformes à l'affectation de la zone agricole. Demeurent réservées les
-dispositions contraires de la législation fédérale et les articles 29a et 29b.
-3
-
-L'emplacement des constructions et installations doit être choisi en
-fonction des besoins d'une exploitation rationnelle du sol et respecter
-l'aspect du paysage et du site; l'article 5 est notamment applicable.
-
-26
-
-701.1
-
-5bis. Zone
-agricole spéciale
-au sens de
-l'article 16a,
-alinéa 3, LAT
-
-Art. 57a26) 1 La zone agricole spéciale constitue une subdivision de la
-zone agricole dans laquelle sont autorisées les constructions et
-installations destinées à la production agricole non tributaire du sol qui
-excèdent les limites du développement interne définies par la législation
-fédérale sur l'aménagement du territoire.
-2
-
-Le plan directeur cantonal mentionne les territoires protégés dans
-lesquels les zones agricoles spéciales sont exclues; il fixe les critères
-auxquels doit satisfaire la délimitation de telles zones dans les plans
-d'aménagement local.
-3 La construction et l'entretien de l'équipement technique sont à la charge
-
-des propriétaires.
-6. Zone de
-hameau
-
-Art. 57b26) 1 Le plan directeur cantonal désigne les petites entités
-urbanisées situées hors de la zone à bâtir que les communes peuvent
-délimiter dans leurs plans d'aménagement local en tant que zones de
-hameaux; il indique les principes applicables à ces zones.
-2 La procédure prévue à l'article 29c, alinéa 1, est applicable par analogie
-
-aux projets de construction, de transformation ou de changement
-d’affectation dans la zone de hameau.
-7.28) Zones à
-protéger
-
-Art. 58 1 Les communes désignent comme zones à protéger les
-paysages ou parties de paysages, les sites bâtis et les sites
-archéologiques qui se distinguent d’une façon particulière par leur
-beauté, leur originalité, leur valeur culturelle ou scientifique; il s’agit
-notamment des cours d’eau et de leurs rives, des groupes d’arbres, des
-vergers, des haies, des points de vue, des rues pittoresques, des sites
-locaux ainsi que d’autres objets dignes de protection et de l’espace qui
-les entoure.
-2
-
-Les communes édictent les restrictions exigées par les mesures de
-protection; elles peuvent imposer des mesures de remplacement ou de
-compensation.
-8.28) Zones
-sensibles aux
-phénomènes
-naturels
-
-Art. 59 1 Les communes tiennent compte de la zone de protection "S" et
-des zones sensibles aux phénomènes naturels et, le cas échéant, les
-mentionnent dans leur plan de zones.
-
-27
-
-701.1
-
-2 Dans les zones sensibles aux phénomènes naturels, l’affectation à la
-
-construction et l’aménagement d’infrastructures sont soumis à des
-mesures adéquates dictées par la nature des risques.
-SECTION 3 : Plan spécial
-1. Définition,
-portée
-
-Art. 60 1 Le plan spécial règle, par un plan et des prescriptions, la
-construction, la protection et l’organisation d’une portion délimitée du
-territoire communal.
-2
-
-Le périmètre du plan spécial est fixé de manière cohérente; il peut
-modifier la réglementation communale en ce qui concerne la nature et le
-degré de I’affectation.
-3 Le plan spécial peut réserver des conventions particulières entre les
-
-communes et les propriétaires fonciers ou les inclure audit plan.
-4 Les prescriptions peuvent prévoir que le plan spécial perd sa validité si
-
-l’exécution du projet n’a pas été entreprise ou ne l’a été que
-partiellement, dans un délai raisonnable fixé selon l’ampleur du projet;
-l’article 46, alinéa 5, est réservé.
-2 Contenu
-
-Art. 61 Le plan spécial peut concerner :
-a) le centre des localités et l’aménagement des quartiers;
-b)
-la rénovation des vieux quartiers ainsi que les protections liées au
-site ou au paysage;
-c)
-la zone de maisons de vacances;
-d)
-les secteurs de délassement et les terrains de camping;
-e)
-la protection de certaines parties du territoire (biotopes, rivières,
-lisières de forêt, points de vue, arbres isolés, haies, vergers);
-f)
-l’équipement technique du quartier, en particulier les aires de
-circulation des piétons et des véhicules, les garages et parcs de
-stationnement ainsi que leur accès, les collecteurs et les conduits
-d’énergie, existants ou à créer, y compris leur raccordement;
-g)42) la nature, le périmètre d'évolution et les caractéristiques
-architecturales des immeubles;
-h)
-les aménagements extérieurs des bâtiments et installations (rues,
-places, cours intérieures, stationnements, jardins, plantations,
-places de jeux, etc.);
-i)
-les étapes et les conditions de réalisation.
-
-28
-
-701.1
-
-3. Alignements
-a) Types
-
-Art. 62 1 Un alignement est établi dans les plans spéciaux :
-a)
-
-en règle générale, le long de voies de communication existantes ou
-projetées, telles que routes, places et voies ferrées;
-b)
-suivant les besoins, le long de cours d’eau, de lisières de forêts et
-de conduites importantes;
-c)42) comme alignement arrière, alignement de cour intérieure,
-alignement d’implantation, périmètre d'évolution ou alignement
-accessoire;
-42)
-d)
-comme alignement spécial pour les éléments de la construction tels
-que niveaux en porte-à-faux, arcades, petites constructions,
-annexes, constructions mobiles, constructions souterraines et
-constructions partiellement souterraines.
-2
-
-Si la distance par rapport à la forêt est inférieure à celle qui est
-légalement prescrite, un alignement ne peut être autorisé qu’avec
-l’accord du Service des forêts et conformément à la loi sur les forêts12).
-b) Effets
-généraux
-
-Art. 63 1 Les alignements constituent la limite d'implantation des
-constructions dictée notamment par des motifs d'urbanisme ou réservant
-l'espace à des installations existantes ou projetées.42)
-2
-
-Les communes peuvent prescrire la construction le long de
-l’alignement.
-3 Hormis les travaux d’entretien, les transformations d’un immeuble ou
-
-d’une partie d’immeuble dépassant l’alignement ne pourront être
-autorisées qu’à titre exceptionnel (art. 25); demeure réservé l’alinéa 4 ciaprès.42)
-4 Des prescriptions spéciales seront édictées pour déterminer si et dans
-
-quelle mesure des éléments de construction, des installations mobiles
-fixées à l’édifice ou des constructions et installations souterraines
-peuvent dépasser I’alignement; à défaut de telles prescriptions, il y a lieu
-d’appliquer, en ce qui concerne la relation avec les routes publiques, les
-dispositions de la loi sur la construction et l’entretien des routes 4)
-relatives à l’utilisation des zones d’interdiction de bâtir et, en ce qui
-concerne la relation avec le terrain voisin, les dispositions de la loi
-d’introduction du Code civil suisse13).42)
-c) Alignements
-spéciaux
-
-Art. 64 1 Les alignements arrière et les alignements de cour intérieure
-déterminent la profondeur horizontale tolérée pour la construction et les
-dimensions des cours intérieures.42)
-
-29
-
-701.1
-2 Les alignements accessoires indiquent la ligne jusqu’à laquelle il est
-
-permis de bâtir si les distances à la limite et entre bâtiments prévues par
-le règlement de construction l’autorisent.
-3 Les alignements d’implantation permettent de déterminer la situation et
-
-la configuration des édifices de tous côtés ou d’agencer la suite des
-façades.
-4 Le périmètre d'évolution est la surface constructible délimitée dans le
-
-cadre d'un plan d'affectation et qui peut s'écarter des règles de
-distances.43)
-4. Limites de
-routes
-
-Art. 65 1 Les limites de routes indiquent l’extension actuelle ou projetée
-de l’espace réservé à la circulation publique.
-2 Si la construction d’une nouvelle route ou l’extension d’une installation
-
-existante font apparaître comme nécessaire le déplacement ou
-l’extension de l’espace réservé à la circulation publique, cette
-modification peut se faire à l’intérieur des limites sans modifier le plan
-spécial; il est tenu compte, dans la plus grande mesure possible, des
-intérêts des riverains; demeure réservée la procédure prévue dans la loi
-sur I’expropriation14) concernant l’étendue de l’obligation de cession.
-5. Plan spécial
-obligatoire
-
-Art. 66 1 Un plan spécial peut être rendu obligatoire par le plan de zones
-qui doit fixer au moins les dispositions suivantes :
-a) les objectifs de l’aménagement;
-b) le genre et le degré de l’affectation.
-2 Dans le secteur à plan spécial obligatoire, les projets de construction ne
-
-sont autorisés que sur la base d’un plan spécial exécutoire; l’autorisation
-de projets qui respectent les buts de l’aménagement est réservée.
-3
-
-Les zones d'activités d'intérêt cantonal font l'objet d'un plan spécial
-obligatoire.35)
-6. Procédure
-
-Art. 67 1 Les plans spéciaux sont établis à l’initiative de la commune ou
-d’un ou plusieurs des propriétaires fonciers.
-Avant l’élaboration du plan spécial, la commune entend les
-propriétaires intéressés.
-2
-
-30
-
-701.1
-
-3 Avant de soumettre le projet de plan à l’examen préalable (art. 70), la
-
-commune recueille les propositions ou déterminations des propriétaires
-du périmètre; elle peut également convoquer les propriétaires de terrains
-adjacents; un procès-verbal de la séance est adressé aux intéressés.
-4 Durant l’examen préalable, les propriétaires fonciers et les propriétaires
-
-des terrains adjacents peuvent être consultés par la commune, en
-présence d’un employé du Service de l’aménagement du territoire.37)
-7. Obligations de
-la commune
-
-Art. 68 1 En cas de désaccord entre la commune et les propriétaires
-concernés, il y a lieu de procéder comme suit :
-a) dans les trois mois, le conseil communal doit déposer pour examen
-préalable son projet de plan spécial et le mettre à l’enquête dans le
-mois qui suit la fin de l’examen préalable;
-b) dans les trois mois qui suivent, il doit adopter le plan spécial et le
-présenter pour approbation.
-2 Lorsque la répartition des propriétés ne permet pas la réalisation d’un
-
-plan spécial, le conseil communal doit engager, dans les trois mois, une
-procédure de remembrement parcellaire des terrains à bâtir.
-8. Inobservation
-des délais par la
-commune
-
-Art. 69 1 Si les délais ci-dessus ne sont pas respectés, les propriétaires
-concernés peuvent saisir le Service de l’aménagement du territoire.
-Le Service de l’aménagement du territoire impartit un bref délai
-complémentaire à la commune et, au cas où ce dernier ne serait pas
-respecté, il peut au besoin compléter la proposition, clore la procédure et
-adopter le plan spécial par substitution.
-2
-
-9. Morcellement
-
-Art. 69a38) 1 Les projets de plans spéciaux doivent être accompagnés
-d'un avant-projet de plan de morcellement des parcelles comprises dans
-le périmètre du plan spécial.
-2 Le morcellement doit être effectué de manière à permettre le respect de
-
-l'indice brut minimal d'utilisation du sol sur chacune des parcelles ou,
-globalement, sur l'ensemble du périmètre.42)
-3 Les projets de morcellement ne peuvent être inscrits au registre foncier
-
-qu'après avoir été approuvés par le Service du développement territorial.
-Il en va de même en cas de modification du morcellement initial, lorsque
-la parcelle concernée n'est pas encore bâtie.
-31
-
-701.1
-
-SECTION 4 : Procédure d’établissement et d’adoption des plans
-communaux
-1. Examen
-préalable
-
-Art. 70 1 Les projets de plans et de prescriptions des communes doivent
-être soumis au Département pour examen préalable; ils seront
-accompagnés des rapports techniques voulus et du rapport de
-participation.
-Le Service de l’aménagement du territoire requiert les préavis des
-services concernés, en fait la synthèse et les coordonne; il dresse à
-l’intention du Département le rapport d’examen préalable.
-2
-
-3 Le Département transmet le rapport d’examen préalable à la commune
-
-et ouvre les négociations nécessaires.
-4 L’organe communal compétent ne peut être appelé à statuer sur des
-
-prescriptions communales tant que la procédure d’examen préalable
-n’est pas terminée.
-2. Dépôt public,
-opposition
-
-Art. 71 1 Les plans et prescriptions relevant de la réglementation en
-matière de construction doivent être déposés publiquement pendant
-trente jours au moins, avec l’avis que des oppositions motivées peuvent
-être formées pendant la durée du dépôt public; les plans qui règlent
-essentiellement l’équipement de détail ne sont pas soumis au dépôt
-public.
-2 Les opposants sont convoqués à une séance de conciliation; le résultat
-
-des pourparlers est consigné dans un procès-verbal; la qualité
-d’opposant se définit conformément à l’article 19, alinéa 2.
-3
-
-En cas d'opposition manifestement irrecevable ou manifestement
-infondée, les frais relatifs à la séance de conciliation sont mis à la charge
-de l'opposant. (…).41)
-3. Adoption
-
-Art. 72 1 Les plans et prescriptions sont soumis pour adoption à
-l’autorité communale compétente; celle-ci est informée du résultat des
-pourparlers de conciliation.
-
-32
-
-701.1
-
-2 Lorsque des plans ou des prescriptions qui ont fait l’objet d’un dépôt
-
-public sont modifiés avant ou durant l’adoption ou au cours de la
-procédure d’approbation, les intéressés doivent en être informés et se
-voir offrir la possibilité de former opposition ou recours; il en est de même
-en ce qui concerne les modifications de peu d’importance.
-4. Approbation
-
-Art. 73 1 Le conseil communal transmet sans retard, pour approbation,
-au Service de l’aménagement du territoire les plans et prescriptions
-adoptés; il joint toutes les pièces utiles, y compris les oppositions et
-observations suscitées par l’enquête, le procès-verbal des séances de
-conciliation, ses propositions motivées relatives aux oppositions non
-retirées ainsi que le procès-verbal des séances du conseil de ville ou de
-l’assemblée communale.
-2 Le Service de l’aménagement du territoire vérifie l’opportunité de ces
-
-plans et prescriptions ainsi que leur conformité à la loi et à l’intérêt public;
-il peut, après avoir entendu le conseil communal et les propriétaires
-intéressés, modifier les prescriptions qui sont contraires à ces principes;
-il statue en outre sur les oppositions.
-3 L’arrêté d’approbation peut, dans les 30 jours, faire l’objet d’un recours
-
-devant la Cour administrative, qui dispose d’un libre pouvoir d’examen au
-sens de l’article 33, alinéa 3, lettre b, de la loi fédérale sur
-l’aménagement du territoire; ont qualité pour recourir les opposants et la
-commune.
-5. Entrée en
-vigueur et droit
-subsidiaire
-
-Art. 74 1 Les prescriptions communales en matière de construction sont
-applicables au plus tôt dès l’entrée en vigueur de la décision
-d’approbation du Service de l’aménagement du territoire; demeurent
-réservés les articles 20 et 21.
-La commune rend publique l’approbation; les prescriptions et plans
-approuvés peuvent être consultés au siège de l’administration
-communale.
-2
-
-3 Pour le surplus, les dispositions prévues par la législation régissant les
-
-communes sont applicables à titre subsidiaire.
-
-33
-
-701.1
-
-5bis. Mise en
-zone pour un
-projet particulier
-
-Art. 74a38) 1 Toute nouvelle mise en zone à bâtir liée à un projet
-particulier est soumise à la condition que les travaux de construction
-débutent dans les trois ans dès l’entrée en force de la décision
-d’approbation. Le Service du développement territorial peut prolonger le
-délai pour de justes motifs.
-2 Si cette condition n’est pas remplie à l’échéance de ce délai, le bien-
-
-fonds retourne à son affectation antérieure, sans autre procédure.
-6. Zone réservée
-
-Art. 7539) 1 Le Département et les communes sont compétents pour
-créer des zones réservées, dont le but est d’éviter les atteintes aux
-principes de l’aménagement du territoire (art. 27 LAT), eu égard
-notamment à la planification directrice ou à une modification de la
-législation.
-2 Une zone peut être déclarée réservée pour une durée n’excédant pas
-
-cinq ans. Le Département peut prolonger ce délai de trois ans au plus.
-3 Pour
-
-les zones réservées créées par les communes, la procédure
-prévue par les articles 71 à 73 s'applique par analogie, le conseil
-communal étant toutefois l'autorité d'adoption et le Département l’autorité
-d’approbation. Pour celles créées par le Département, la procédure du
-plan spécial cantonal est applicable par analogie.
-CHAPITRE IIBIS : Tâches de la région32)
-SECTION 1 : Principes32)
-1. Tâches
-
-Art. 75a32) Les tâches de la région en matière d'aménagement
-consistent notamment à :
-a) élaborer des études de base;
-b) établir un plan directeur régional;
-c) coordonner les plans d'aménagement local;
-d) planifier et réaliser les tâches spéciales confiées à la région;
-e) affecter des territoires pour des buts spécifiques d'intérêt régional ou
-le proposer au Canton.
-
-34
-
-701.1
-
-2. Organisation
-
-Art. 75b32) 1 Les communes d’une même région, ayant une communecentre et des intérêts urbanistiques, économiques et culturels communs,
-peuvent se constituer en groupement de communes au sens de la loi sur
-les communes33) en vue d’étudier et de réaliser des tâches
-d’aménagement régional.
-2 Une commune peut faire partie de plusieurs régions, à condition que
-
-des motifs suffisants le justifient.
-3
-
-Le Gouvernement peut autoriser la création d'organismes
-intercantonaux pour l'aménagement régional. A cet effet, il peut conclure
-des conventions avec les cantons voisins.
-Plan spécial
-régional
-
-Art. 75c32) 1 Afin de sauvegarder des intérêts régionaux, l'organe
-régional compétent peut édicter des plans spéciaux régionaux lorsque le
-plan directeur régional le prévoit.
-2 Un plan spécial régional déploie les mêmes effets juridiques que les
-
-plans spéciaux communaux.
-3 Les
-
-articles 43 et 70 à 74 s'appliquent par analogie à la procédure
-d'établissement.
-SECTION 2 : Plan directeur régional32)
-1. Définition
-
-Art. 75d32) 1 Le plan directeur régional détermine les objectifs du
-développement et de l'aménagement durables de la région et la manière
-de coordonner les problèmes d'organisation du territoire dépassant le
-cadre communal.
-2
-
-Il fixe les principes pour les domaines qu'il traite et répartit les tâches
-entre la région et les communes qui en sont membres. Il définit les
-mesures à entreprendre et identifie les projets à réaliser pour le
-développement territorial de la région.
-2. Plan directeur
-régional
-a) En général
-
-Art. 75e32) 1 Le plan directeur régional se base sur :
-a) le plan directeur cantonal;
-b) les études de base régionales;
-c) les options possibles pour le développement régional futur.
-
-35
-
-701.1
-
-2 Il démontre sa conformité avec le plan directeur cantonal et prend en
-
-compte, le cas échéant, les plans directeurs des régions et des cantons
-voisins.
-b) Contenu
-minimum et
-autres thèmes
-
-Art. 75f32) 1 Le plan directeur régional traite des cinq domaines du plan
-directeur cantonal, soit :
-a) urbanisation et mise en valeur du milieu bâti;
-b) transports et communications;
-c) nature et paysage;
-d) environnement;
-e) approvisionnement et gestion des déchets.
-2 Le plan directeur régional peut également porter sur d'autres thèmes,
-
-tels que le développement économique, le tourisme, l'organisation
-interne de la région, etc.
-3 Le plan directeur régional comprend un texte et une carte de synthèse
-
-qui forment un contenu liant.
-4 Il est accompagné d'un rapport explicatif et du rapport de participation.
-
-3. Information
-et participation,
-examen
-préalable
-
-Art. 75g32) 1 Les projets de plans directeurs régionaux, les propositions
-et les documents qui les accompagnent sont soumis à la consultation du
-public selon la procédure prévue à l'article 43.
-2 Ils sont soumis ensuite à l'examen préalable du Département. L'article
-
-70 s'applique par analogie.
-4. Adoption,
-approbation
-
-Art. 75h32) L'organe régional compétent adopte le plan directeur régional
-et le communique au Département en vue de son approbation.
-
-5. Effets
-
-Art. 75i32) 1 Dès son approbation par le Département, le plan directeur
-régional lie les autorités cantonales, régionales et communales.
-2
-
-Les communes membres de la région adaptent leurs plans
-d'aménagement local au plan directeur régional.
-6. Modification
-
-Art. 75j32) 1 Le plan directeur régional fait l'objet des adaptations
-nécessaires lorsque de nouvelles circonstances l'exigent.
-
-36
-
-701.1
-
-2 La procédure prévue aux articles 75g et 75h est applicable.
-
-CHAPITRE Ill : Tâches du Canton
-SECTION 1 : Principe
-1. Tâches
-
-Art. 76 Les tâches de l’aménagement cantonal consistent à :
-a)
-b)
-c)
-d)
-e)31)
-
-2. Compétences
-
-élaborer la conception directrice de l’aménagement du territoire;
-élaborer les études de base et les plans sectoriels;
-édicter le plan directeur au sens de la loi fédérale sur
-l’aménagement du territoire;
-établir, le cas échéant, les plans spéciaux cantonaux;
-encourager et coordonner l’aménagement local et régional.
-
-1 Les tâches relevant de l’aménagement cantonal sont
-Art. 77
-exécutées par le Département.
-
-2
-
-Le Gouvernement confie aux autres départements ou services
-concernés l’élaboration des études de base et des plans sectoriels
-nécessaires à l’accomplissement des tâches qui ont une incidence sur
-l’organisation du territoire.
-3
-
-Le Gouvernement institue une commission consultative pour
-I’aménagement du territoire; la commission comprend des représentants
-des différentes parties du Canton, de l’économie et de la science.
-3. Plan spécial
-cantonal
-
-Art. 7834) 1 Par l'adoption d'un plan spécial cantonal, le Gouvernement
-peut déterminer les éléments d'intérêt cantonal ou régional ci-après qui
-portent les effets juridiques des plans spéciaux communaux :
-a) les constructions et installations publiques;
-b) les voies et installations de communication;
-c)
-les zones d'activités;
-d) les lieux de décharge et d’extraction de matériaux;
-e) la protection du paysage, des sites et des rives;
-f)
-les zones réservées à la détente et aux loisirs;
-49)
-g) les parcs éoliens.
-2
-
-Les articles 70 à 74 sont applicables par analogie à la procédure
-d'adoption.
-
-37
-
-701.1
-
-SECTION 2 : Plan directeur cantonal
-1. Conception
-directrice
-
-1 Le Gouvernement adopte la conception directrice de
-Art. 79
-I’aménagement du territoire; celle-ci exprime les orientations
-fondamentales à long terme de l’aménagement du territoire cantonal et
-les mesures envisagées.
-2 La conception directrice permet au Gouvernement de coordonner les
-
-politiques sectorielles des départements et de désigner les études de
-base à entreprendre.
-3 Elle est soumise pour discussion au Parlement.
-
-2. Etudes de
-base, plans
-sectoriels
-
-Art. 80 1 Les études de base et les plans sectoriels réunissent les
-données essentielles de la situation existante, les objectifs qu’il convient
-d’atteindre et les mesures à prendre concernant notamment :
-a) les territoires qui se prêtent à l’exploitation agricole et sylvicole;
-b) les territoires qui se prêtent à l’urbanisation selon les besoins de
-développement du Canton;
-c) les territoires qui méritent une protection particulière du point de vue
-des sites naturels ou bâtis;
-d) les territoires nécessaires au délassement ainsi qu’aux activités de
-tourisme et de loisirs;
-e) les territoires sensibles aux phénomènes naturels;
-f) les voies et installations de transports et de communication;
-g) les installations d’approvisionnement en eau et en énergie;
-h) les installations d’assainissement des eaux et d’élimination des
-déchets;
-i) les bâtiments et installations d’intérêt général;
-j) les réserves d’eau potable et les gisements importants.
-2 Les études de base et les plans sectoriels tiennent compte des plans
-
-d’aménagement locaux, du programme de développement de la Région
-Jura, des conceptions et plans sectoriels de la Confédération ainsi que
-des plans directeurs des cantons voisins.
-3 Les plans sectoriels sont approuvés par le Gouvernement.
-
-38
-
-701.1
-
-3. Contenu
-
-Art. 81 Le plan directeur au sens de la loi fédérale sur l’aménagement
-du territoire définit au moins :
-a) la façon de coordonner les activités qui ont des effets sur
-l’organisation du territoire, compte tenu du développement souhaité;
-b) l’ordre dans lequel il est envisagé d’exercer ces activités et les
-moyens à mettre en œuvre.
-
-4. Procédure,
-effets
-
-Art. 82 1 Le Département organise la participation de la population à
-I’établissement des plans (art. 43) ainsi que la procédure de consultation
-auprès des communes; il conduit les pourparlers de conciliation
-concernant le projet de plan directeur.
-2 En cas de divergence entre une commune ou un service intéressé et le
-
-Département, le Gouvernement statue sur l’objet du litige.
-3 Après son adoption par le Gouvernement, le plan directeur est soumis
-
-au Parlement pour ratification; la décision du Parlement entraîne l’entrée
-en force du plan directeur pour les autorités cantonales et communales;
-seule l’approbation du Conseil fédéral lui confère force obligatoire pour
-les autorités de la Confédération et des cantons voisins (art. 11, al. 2,
-LAT).
-5. Réexamen
-
-Art. 83 1 Le plan directeur est réexaminé intégralement tous les dix ans.
-2 A la demande d’un département, d'une région ou d’une commune, le
-
-plan directeur peut être adapté lorsque les conditions prévues à l’article
-9, alinéa 2, de la loi fédérale sur l’aménagement du territoire sont
-réalisées.31)
-3 Le Gouvernement procède aux modifications mineures; il en informe
-
-les autorités concernées.
-TITRE TROISIEME : Equipement, remembrement, expropriation et
-financement
-CHAPITRE PREMIER : Equipement technique de la zone à bâtir
-1. Equipement25)
-
-Art. 84 1 …27)
-
-39
-
-701.1
-
-2
-
-L'équipement
-technique
-comprend
-les
-voies
-d'accès,
-l'approvisionnement en eau et en énergie, les télécommunications,
-l'évacuation des eaux usées et, le cas échéant, les plantations et les
-places collectrices des déchets ménagers.25)
-3 …27)
-
-2. Equipement
-de base, équipement de détail
-
-Art. 85 1 L’équipement de base comprend les réseaux principaux des
-installations d’équipement et les aménagements qui y sont liés,
-notamment :
-a) les routes principales, collectrices ainsi que les liaisons piétonnes;
-b) les places et les rues commerçantes dans le centre des localités;
-c) les rues destinées avant tout à permettre l’accès aux constructions et
-installations publiques;
-d) le cas échéant, les voies cyclables et les chemins de randonnée
-pédestre.
-2 L’équipement de détail comprend les routes de desserte, les chemins
-
-piétons, les conduites et canalisations nécessaires à la viabilité des
-terrains à bâtir et au raccordement de ceux-ci à l’équipement de base.
-3. Desserte
-privée
-
-Art. 86 1 La desserte privée relie un bâtiment ou une installation,
-respectivement un groupe de bâtiments ou d'installations, au réseau
-d’équipement public; elle est établie et entretenue par leurs propriétaires
-et à leurs frais.42)
-2 La commune peut mettre des conditions à leur réalisation.
-
-4. Réalisation
-des équipements25)
-
-Art. 8725) 1 Les communes réalisent les installations d'équipement sur la
-base d'un programme d'équipement.
-2
-
-Les syndicats de communes et les entreprises concessionnaires
-chargés d'établir et de gérer les équipements décrits à l'article 84 ont les
-mêmes charges et compétences que les communes.
-3 Les installations d'équipement doivent être réalisées conformément à
-
-un plan spécial.
-4
-
-Pour les dessertes privées, la procédure est celle du permis de
-construire.
-
-40
-
-701.1
-
-4bis. Programme
-d'équipement
-
-Art. 87a26) 1 Le programme d'équipement est un document public qui
-fixe, en relation avec la planification financière communale, les délais
-dans lesquels les zones à bâtir seront équipées.
-2 Le programme d'équipement est établi par le conseil communal et lie ce
-
-dernier.
-3 Le conseil communal l'actualise lorsque des motifs objectifs le justifient,
-
-notamment en cas de modification des circonstances, pour tenir compte
-des besoins de la construction et lors de chaque adaptation du plan
-d'aménagement local.
-4ter. Aperçu de
-l'état de
-l'équipement
-
-Art. 87b26) 1 L'aperçu de l'état de l'équipement est un document public
-qui présente les parties de la zone à bâtir propres à la construction,
-compte tenu de l'aménagement et de l'équipement, ou qui pourront
-vraisemblablement l'être dans les cinq ans si les travaux réalisés se
-poursuivent conformément au programme établi. Il peut être consulté par
-toute personne.
-2 Le conseil communal établit l'aperçu de l'état de l'équipement et le tient
-
-régulièrement à jour.
-5. Réalisation
-des équipements
-par les
-propriétaires25)
-a) Procédure
-
-Art. 88 1 Si la commune n'équipe pas les zones à bâtir dans les délais
-prévus, elle doit, par convention écrite, permettre aux propriétaires
-fonciers d'équiper eux-mêmes leur terrain selon les plans approuvés par
-elle ou les autoriser à lui avancer les frais des équipements.25)
-1bis Avant l'échéance des délais, la commune peut procéder de même à
-
-l'égard des propriétaires fonciers qui en font la demande.26)
-2 La convention précise notamment :
-
-a) les relations avec d’autres propriétaires bordiers non signataires;
-b) le taux et les modalités de la participation financière de la commune;
-c) les conditions particulières de reprise de l’ouvrage.
-3 Les propriétaires non signataires concernés par la convention en seront
-
-informés; sur requête d’un des signataires, la convention peut être
-mentionnée au registre foncier.
-4 L’élaboration des plans et la construction des installations sont placées
-
-sous la surveillance de la commune.
-
-41
-
-701.1
-5 Une fois achevées, les installations d’équipement deviennent de plein
-
-droit la propriété de la commune qui doit en assurer l’entretien, à moins
-que la convention n’en dispose autrement; le conseil communal constate
-le transfert de propriété dans une décision qu’il notifie aux anciens
-propriétaires; lorsque la décision a acquis force obligatoire, il fait inscrire
-la nouvelle situation juridique au registre foncier.
-b) Décompte
-
-Art. 89 1 Le décompte relatif à l’installation d’équipements devra être
-réglé à l’échéance des parts dues par la commune, mais au plus tard
-dans les quinze ans qui suivent la mise en service de l’ouvrage.
-2 Sauf mention contraire dans la convention, les avances consenties par
-
-les propriétaires fonciers ne portent pas intérêt et ne sont pas indexées.
-5bis. Mesures
-du Canton
-
-Art. 89a26) 1 Lorsque, à l'échéance des délais fixés par le programme
-d'équipement, la commune ne prend pas les mesures permettant la
-réalisation des équipements par les propriétaires qui le demandent ou
-par la commune moyennant l'avance des frais, le Département donne les
-instructions nécessaires et, au besoin, agit en lieu et place de la
-commune.
-2 Lorsque les circonstances justifient une telle mesure, le Département
-
-peut de même ordonner une adaptation du plan d'aménagement local.
-6. Contribution
-des propriétaires
-fonciers à
-I’équipement
-a) Principe
-
-Art. 90 1 Les propriétaires fonciers sont tenus de participer aux frais
-d’équipement; la perception des contributions se fait sur la base d’un
-règlement communal (art. 49) ou, à défaut, en application du décret
-concernant les contributions des propriétaires fonciers.
-2 Le règlement communal peut prévoir une contribution selon le principe :
-
-a) de la couverture des frais effectifs et en fonction des avantages
-retirés; la contribution est exigible dès que le propriétaire peut faire
-usage de l’équipement considéré; dans ce cas, le décret concernant
-les contributions des propriétaires fonciers est applicable,
-ou
-b) de la taxe d’équipement calculée sur la base des plans directeurs
-proportionnellement à la valeur officielle du bâtiment ou de
-l’installation, le taux étant modulé en fonction des conditions
-particulières du lieu; la taxe est exigible au plus tôt lors de l’octroi du
-permis de construire; le montant est versé au fonds communal
-d’équipement dont la dotation doit respecter le principe de la
-couverture des frais effectifs d’équipement, à l’exclusion de l’entretien
-courant.
-42
-
-701.1
-3 …..9)
-
-b) Part des frais
-
-Art. 9139)
-entre :
-
-1
-
-La participation des propriétaires fonciers est comprise
-
-a) 80 % et 100 % des frais effectifs pour l’équipement de détail ainsi que
-pour l’équipement de la zone de maisons de vacances;
-b) 50 % et 80 % des frais effectifs pour les équipements de base à
-caractère collecteur de quartiers;
-c) 30 % et 50 % des frais effectifs pour les autres équipements de base.
-2 La part des frais d'équipement incombant aux propriétaires fonciers doit
-
-être fixée dans procédure d'aménagement et est précisée dans la
-décision d’ouverture de crédit rendue par l’organe communal compétent.
-7. Contribution
-des propriétaires
-fonciers aux
-ouvrages publics
-a) Principe
-
-Art. 92 1 Les propriétaires fonciers peuvent être astreints, par le
-règlement communal ou en vertu d’un règlement d’organisation d’un
-syndicat de communes, à verser une contribution en vue de couvrir les
-dépenses faites pour les ouvrages et mesures d’intérêt public qui leur
-valent un avantage particulier; la contribution doit être proportionnelle à
-l’avantage retiré.
-2
-
-Le mode de contribution est fixé par le décret concernant les
-contributions des propriétaires fonciers.
-b) Litiges
-
-Art. 93 Les litiges relatifs à l’équipement du terrain à bâtir sont vidés par
-le juge administratif.
-CHAPITRE II : Remembrement parcellaire de terrains à bâtir3)
-
-1. Principe
-
-Art. 943) 1 Lorsque la réalisation d’un plan de zones ou d’un plan spécial
-l’exige (art. 45, al. 2), il convient de procéder au remembrement
-parcellaire de terrains à bâtir.
-2 Le remembrement parcellaire doit permettre un lotissement rationnel et
-
-économique ou la rénovation de certains quartiers par la modification des
-parcelles ainsi que par la redistribution de la propriété et des autres
-droits réels qui y sont liés.
-
-43
-
-701.1
-
-2. Introduction
-
-Art. 953) 1 La procédure de remembrement parcellaire est introduite :
-a) par décision de la majorité des propriétaires concernés ou
-b) par décision du conseil communal ou
-c) par décision du Département.
-2 Conformément au décret concernant le remembrement de terrains à
-
-bâtir, il peut être procédé par voie :
-a) de remembrement de gré à gré;
-b) de coopérative de remembrement;
-c) de réajustement de limites.
-3 Des biens-fonds situés hors de la zone à bâtir peuvent être compris
-
-dans le remembrement parcellaire lorsque cela est nécessaire à une
-répartition judicieuse.
-3. Condition
-préalable
-
-Art. 963) Un remembrement parcellaire de terrains à bâtir ne peut être
-approuvé que si l’équipement technique est garanti en fait et en droit, en
-principe par un plan spécial.
-CHAPITRE Ill : Libération de servitudes
-
-1. Principe
-
-Art. 97 Sous réserve de la loi sur l’expropriation, les servitudes ci-après
-seront supprimées ou transférées :
-a) les servitudes contraires à des prescriptions impératives en matière
-de construction;
-b) les servitudes qui font obstacle à une utilisation rationnelle du sol
-dans l’intérêt public, sans qu’un intérêt suffisant du propriétaire du
-fonds dominant le justifie.
-
-2. Procédure
-
-Art. 98 1 Le conseil communal rend une décision de libération ou de
-transfert; elle est notifiée aux propriétaires concernés; la décision peut
-être attaquée par voie de recours devant la Cour administrative, qui
-statue souverainement.
-2
-
-Le propriétaire du fonds dominant doit être indemnisé selon les
-principes de la législation en matière d’expropriation; le propriétaire du
-fonds servant est tenu de payer une contribution correspondant à
-l’avantage qu’il retire; en cas de litige, le juge administratif statue.
-
-44
-
-701.1
-
-3
-
-La libération ou le transfert entre légalement en vigueur dès le
-paiement de l’indemnité.
-CHAPITRE IV : Expropriation et restriction de la propriété
-1. Application de
-la loi sur
-I’expropriation
-
-Art. 99 La loi sur l’expropriation est applicable en matière d’expropriation
-formelle ou matérielle, pour autant que la présente loi ne contienne pas
-de prescriptions complémentaires ou contraires.
-
-2 Expropriation
-formelle
-a) Droit
-d’expropriation
-
-Art. 100 1 L’approbation d’un plan de zones ou d’un plan spécial
-implique l’expropriation des biens-fonds, des parties de biens-fonds et
-des droits réels y afférents, délimités en qualité de :
-zone d’utilité publique (art. 53);
-zone verte dont l’acquisition par la commune est mentionnée dans
-le plan (art. 54);
-c) installation publique servant à l’approvisionnement, à l’évacuation,
-aux télécommunications;
-d) voie de communication et place, voie cyclable, chemin piéton et
-chemin de randonnée pédestre le long des cours d’eau;
-e)7) zone industrielle et artisanale.
-a)
-b)
-
-2
-
-La nécessité de maintenir et de construire des logements à loyers
-modérés peut également emporter expropriation.
-b) Expropriant
-
-Art. 101 1 Le droit d’expropriation appartient à la collectivité qui a décidé
-les plans impliquant le droit d’expropriation.
-2 La collectivité peut déléguer son droit d’expropriation à ceux qui, de
-
-plein droit, sont autorisés à réaliser le projet.
-3. Expropriation
-matérielle
-a) Notion
-
-Art. 102 1 Des restrictions à la propriété, telles que l’incorporation
-permanente d’un bien-fonds dans une zone d’utilité publique, une zone
-verte ou une zone à protéger, fondent le droit à indemnisation du
-propriétaire concerné, lorsqu’elles équivalent, par leurs effets, à une
-expropriation.
-2 L’indemnité est due par la collectivité qui a décidé les restrictions.
-
-45
-
-701.1
-
-La collectivité qui a payé l’indemnité a un droit récursoire contre le
-bénéficiaire direct de la restriction ordonnée; celui-ci doit être entendu
-dans la procédure devant le juge compétent en matière d’expropriation.
-3
-
-b) Installation
-d’équipement
-
-1 Le fait qu’un plan spécial prévoie une installation
-Art. 103
-d’équipement ne justifie, en règle générale, aucune revendication au titre
-de l'expropriation matérielle.
-2 A l’expiration d’un délai de dix ans à compter de la publication du plan,
-
-le propriétaire foncier, dont les intérêts seraient manifestement lésés par
-la prolongation de la durée du plan, peut exiger de la collectivité :
-a) qu'elle acquière la surface affectée à la réalisation du plan ou fasse
-en sorte que l’expropriant I'acquière,
-ou
-b) qu'elle libère cette surface par l’abrogation ou la modification du plan.
-c) Restitution
-
-Art. 104 1 Si la restriction à la propriété est supprimée ultérieurement ou
-que les effets qui avaient entraîné l’obligation d’indemniser cessent
-d’exister, le propriétaire foncier est tenu à une restitution proportionnelle.
-La collectivité fera mentionner au registre foncier l’obligation de
-restituer.
-2
-
-3 Les litiges concernant l’étendue de l’obligation de restituer sont vidés
-
-par le juge administratif.
-4. Prescription
-de l’action en
-indemnité
-
-Art. 105 1 L'action en paiement d’une indemnité se prescrit par cinq ans
-à compter de la date de l’entrée en vigueur du plan ou du règlement.
-2 Les
-
-règles du Code des obligations15) concernant l'interruption de la
-prescription sont applicables.
-5. Droit de
-préemption
-a) But, notion
-
-Art. 106 1 Le droit de préemption doit permettre à I’Etat et aux
-communes d’acquérir en priorité un terrain ou un autre bien immobilier
-mis en vente par son propriétaire lorsqu’un intérêt public prépondérant
-l’exige.
-2 Le droit de préemption peut être exercé lorsque I’Etat, ou la commune,
-
-entend prendre une mesure dans les domaines décrits à l’article 100.
-
-46
-
-701.1
-
-b) Inscription
-
-Art. 107 1 L’autorisation d’inscrire un droit de préemption est donnée par
-le juge administratif sur requête motivée de la commune ou du
-département concerné; le juge statue après avoir entendu le propriétaire
-foncier.
-2 Le propriétaire d’un bien-fonds grevé du droit de préemption dispose,
-
-dans les 30 jours, d’un droit de recours à la Cour administrative.
-3 Sur communication de la décision définitive, le conservateur annote au
-
-registre foncier le droit de préemption et en informe le propriétaire
-concerné.
-c) Avis, option
-
-Art. 108 1 Le propriétaire qui entend aliéner à un tiers un immeuble
-soumis au droit de préemption en vertu des présentes dispositions doit
-en aviser le titulaire, au plus tard dès le dépôt de l’acte au registre
-foncier; il lui communique simultanément une copie certifiée conforme de
-cet acte.
-2 Dans un délai de 45 jours à compter de la date de dépôt de l’acte au
-
-registre foncier, le titulaire du droit notifie à l’intéressé :
-a) soit sa décision de renoncer à l’exercice du droit de préemption;
-b) soit sa décision d’acquérir aux conditions et prix fixés;
-c) soit son offre d’acquérir aux conditions et prix fixés par lui et, à défaut
-d’acceptation de cette offre, de recourir, si les conditions légales sont
-réunies, à la procédure d’expropriation conformément à l’article 100.
-3 A défaut d’option dans le délai indiqué à l’alinéa 2, le titulaire est censé
-
-avoir renoncé à l’exercice de son droit de préemption.
-4
-
-Le propriétaire contre qui un droit de préemption aura été exercé
-dispose d’un droit de réméré; les articles 24 et suivants de la loi sur
-l’expropriation sont réservés.
-6. Restrictions
-d’importance
-secondaire
-a) Principes
-
-Art. 109 1 Les mesures énumérées ci-après, prises par la collectivité
-compétente ou par l’entreprise qu’elle a mandatée, sont des restrictions
-à la propriété d’importance secondaire; à ce titre, doivent être autorisés :
-a) les actes nécessaires à l’établissement des plans, tels que passages,
-levés de plans, mensurations et études du sol;
-b) l’établissement sur des terrains privés de signaux de circulation, de
-panneaux de signalisation pour des installations publiques de tout
-genre, de prises d’eau, de dispositifs d’éclairage, d’horloges
-publiques, etc.;
-47
-
-701.1
-c) la pose de conduites et canalisations à l’emplacement des futures
-routes avant l’acquisition du terrain.
-2 Le propriétaire foncier sera informé en temps utile; on évitera de porter
-
-inutilement atteinte aux lieux et, dans la mesure du possible, il sera tenu
-compte des demandes justifiées que présenteront les propriétaires
-fonciers quant à l’emplacement et au genre de ces dispositifs.
-Les dégâts causés aux biens et aux cultures feront l’objet d’un
-dédommagement; de même, un droit à indemnité existe en cas d’entrave
-considérable et manifeste faite à l’utilisation ou à l’exploitation du bienfonds.
-3
-
-b) Litiges
-
-Art. 110 Le juge administratif statue sur tous les litiges pouvant résulter
-des dispositions de l’article 109, sous réserve de recours à la Cour
-administrative.
-CHAPITRE V : Compensation
-
-Principe
-
-Art. 11139) Les avantages et les inconvénients majeurs qui résultent de
-mesures d'aménagement ou de l'octroi d'autorisations exceptionnelles
-hors de la zone à bâtir font l'objet d'une compensation.
-
-Avantage
-
-Art. 111a38) 1 L'augmentation de la valeur d'un bien-fonds est réputée
-constituer un avantage majeur lorsqu'elle résulte :
-a) de l'affectation du bien-fonds à la zone à bâtir;
-b) d'un changement d'affectation ou d'une augmentation des possibilités
-d'utilisation à l'intérieur de la zone à bâtir;
-c) d'une autorisation exceptionnelle hors de la zone à bâtir liée à un
-changement d'affectation, à l'exclusion de celles fondées sur l'article
-24b de la loi fédérale sur l'aménagement du territoire1).
-2 La plus-value est la différence entre la valeur vénale estimée du bien-
-
-fonds avant et après la mesure d'aménagement ou l'octroi de
-l'autorisation exceptionnelle. Lorsque plusieurs biens-fonds bénéficiant
-de la mesure d'aménagement appartiennent à un même propriétaire, la
-plus-value est calculée sur l'ensemble desdits biens-fonds.
-
-48
-
-701.1
-
-Contribution
-a) Principe et
-taux
-
-Art. 111b38) 1 En cas de plus-value, l'Etat perçoit une contribution
-comme il suit :
-a) 30 % lorsque la plus-value résulte de l'affectation du bien-fonds à la
-zone à bâtir ou d'une autorisation exceptionnelle hors de la zone à
-bâtir;
-b) 20 % lorsqu'elle résulte d'un changement d'affectation ou d'une
-augmentation des possibilités d'utilisation à l'intérieur de la zone à
-bâtir.
-2 Le
-
-Gouvernement fixe le montant de la plus-value en-deçà duquel
-aucune contribution n'est perçue.
-3 La contribution est due :
-
-a) en cas d'affectation à la zone à bâtir, de changement d'affectation ou
-d'augmentation des possibilités d'utilisation à l'intérieur de la zone à
-bâtir, par le propriétaire du bien-fonds au moment où la contribution
-est fixée;
-b) en cas d'autorisation exceptionnelle hors de la zone à bâtir, par son
-bénéficiaire.
-4
-
-Les collectivités publiques et leurs établissements ne sont pas
-assujettis à la contribution lorsque la plus-value est réalisée sur un bienfonds leur appartenant et nécessaire à l'accomplissement de tâches
-publiques.
-5 La perception d'un impôt sur les gains immobiliers est réservée.
-
-b) Taxation et
-perception
-
-Art. 111c38) 1 Après consultation de la commune, le Service du
-développement territorial arrête le montant de la plus-value et celui de la
-contribution au moment où la mesure d'aménagement ou l'autorisation
-exceptionnelle entre en force.
-2 Dans l'exercice de cette tâche, le Service du développement territorial
-
-peut faire appel à des estimateurs externes, indemnisés selon les
-mêmes principes que les estimateurs cantonaux collaborant à
-l'évaluation et au contrôle des valeurs officielles.
-3 La contribution est exigible dès le moment où le bien-fonds est construit
-
-ou aliéné.
-
-49
-
-701.1
-
-4
-
-En règle générale, est réputé aliénation tout acte juridique pouvant
-donner lieu à la perception d'un impôt sur les gains immobiliers. Un
-immeuble est réputé construit dès le moment où il est fait usage du
-permis de construire ou de l'autorisation exceptionnelle.
-5
-
-Lorsque des circonstances particulières le justifient, le Service du
-développement territorial peut, à la demande du débiteur, accorder des
-facilités de paiements. Dans tous les cas, l'aliénation du bien-fonds ou
-l'utilisation de l'autorisation exceptionnelle rend la contribution exigible.
-6 En cas de retard dans le paiement, la créance porte intérêt au taux fixé
-
-par le Gouvernement.
-c) Bâtiments
-agricoles
-
-Art. 111d38) Le montant utilisé pour l'acquisition ou la construction d'un
-bâtiment agricole de remplacement comparable au sens de l'article 5,
-alinéa 1quater, de la loi fédérale sur l'aménagement du territoire 1) est
-déduit de la plus-value lorsque l'investissement intervient dans les trois
-ans dès l'entrée en force de la mesure d'aménagement. Le Service du
-développement territorial peut prolonger ce délai pour de justes motifs,
-notamment lorsqu'une procédure de permis de construire est en cours.
-
-d) Exonération
-
-Art. 111e38) Le Gouvernement peut exonérer de la plus-value les
-personnes qui aliènent leur bien-fonds sans bénéfice dans un but d'utilité
-publique ou lorsque le bien-fonds appartient à une personne chargée
-d'une tâche publique et qu'il est affecté à cette tâche.
-
-e) Prescription
-
-Art. 111f38) Le droit de fixer la contribution se prescrit par deux ans dès
-l'entrée en vigueur de la mesure d'aménagement ou l'autorisation
-exceptionnelle, celui de la percevoir par cinq ans dès son exigibilité.
-
-f) Hypothèque
-légale
-
-Art. 111g38) 1 La contribution est garantie par une hypothèque légale
-conformément à l'article 88 de la loi d'introduction du Code civil suisse 2).
-2 L'hypothèque légale sera inscrite au registre foncier.
-
-Fonds de
-compensation
-5 LAT
-
-Art. 111h38) 1 Les contributions de plus-value perçues sont versées dans
-le fonds de compensation 5 LAT. L'article 12 de la loi sur les forêts 12) est
-réservé.
-
-50
-
-701.1
-
-2 Le fonds est utilisé pour l'octroi de subventions fondées sur l'article 113
-
-ainsi que pour couvrir les charges liées à la taxation et à la perception
-des contributions.
-Inconvénient
-majeur
-
-Art. 111i38) Une restriction du droit de propriété consécutive à une
-mesure d'aménagement est réputée inconvénient majeur lorsqu'elle
-constitue une expropriation matérielle.
-
-Indemnisation
-a) Principe
-
-Art. 111j38)
-accordée.
-
-1 En cas d'expropriation matérielle, une juste indemnité est
-
-2 La loi sur l'expropriation14) et les articles 102 à 105 de la présente loi
-
-sont au surplus applicables.
-3
-
-La commune et le propriétaire du bien-fonds peuvent convenir de
-l'indemnité par contrat de droit administratif. Le contrat doit être approuvé
-par le Service du développement territorial.
-b) Ayant droit
-
-Art. 111k38) 1 L'indemnité est versée à la personne qui était propriétaire
-du bien-fonds touché au moment où son montant a été définitivement
-fixé.
-2 Si, dans le cadre d'un transfert du bien-fonds, les parties au contrat en
-
-ont convenu autrement, l'indemnité est versée à la personne désignée
-dans le contrat.
-CHAPITRE VI : Financement
-1. Couverture
-des dépenses,
-principe
-
-Art. 112 1 Les communes assument les frais de l’aménagement local et
-régional et des tâches qui en découlent (art. 45 et 75a).31)
-2 L’Etat assume les frais de l’aménagement cantonal.
-
-2. Subventions
-
-Art. 11339) 1 L'Etat octroie aux communes des aides financières pour les
-indemnités à verser aux propriétaires fonciers pour les inconvénients
-résultant de mesures d'aménagement du territoire.
-
-51
-
-701.1
-
-2 L'Etat peut verser des aides financières aux collectivités publiques ainsi
-
-qu'aux particuliers pour :
-a) l'établissement et la révision des plans d'aménagement régional;
-b) l'établissement et la révision des plans d'aménagement local
-présentant un intérêt régional;
-c) les mesures de protection des sites et du paysage;
-d) les programmes visant à l'utilisation rationnelle du territoire, s'ils sont
-conformes au plan directeur cantonal.
-3
-
-Ces subventions sont exclusivement à la charge du fonds de
-compensation 5 LAT (art. 111h). Sous réserve d'une période initiale de
-dix ans pendant laquelle la fortune du fonds pourra être négative, elles
-ne seront versées que dans la mesure des disponibilités du fonds.
-Art. 11440)
-TITRE TROISIEMEBIS : Voies de droit38)
-Voies de droit
-
-Art. 114a38) Sauf dispositions contraires, les décisions rendues en
-application de la présente loi sont susceptibles d'opposition et de recours
-conformément au Code de procédure administrative8).
-TITRE QUATRIEME : Dispositions transitoires et finales
-CHAPITRE PREMIER : Dispositions d’application
-
-1. Décrets
-
-Art. 115 Le Parlement édicte les décrets suivants :
-a) décret concernant le règlement-norme sur les constructions;
-b) décret concernant le permis de construire;
-c) décret concernant les contributions des propriétaires fonciers;
-d) décret concernant le remembrement de terrains à bâtir;3)
-e) …40)
-
-2. Ordonnances
-
-Art. 116 1 A moins que ne soient réservés des décrets du Parlement, le
-Gouvernement édicte les prescriptions nécessaires à l’application de la
-présente loi.
-
-52
-
-701.1
-II peut en particulier régler par voie d’ordonnance les matières
-suivantes :
-2
-
-la nature et les exigences de l’équipement technique;
-la protection des sites et du paysage, ainsi que les prescriptions
-relatives aux antennes extérieures;
-c)
-les prescriptions concernant les installations de camping, de
-centres d’achat ainsi que l’entreposage, l’évacuation et la
-démolition de véhicules, machines et engins hors d’usage;
-d)42)46) les aménagements extérieurs des bâtiments et installations, y
-compris les cases de stationnement pour véhicules et les terrains
-de jeux;
-e)
-les exigences en matière de sécurité, de police du feu, d’hygiène
-et d’énergie qui régissent les projets de constructions;
-f)
-les mesures d’adaptation des bâtiments et installations aux
-besoins des handicapés;
-g)
-les constructions et installations particulières;
-h)
-la détermination, de façon impérative et générale, de notions
-légales en matière de construction et d’aménagement du territoire;
-i)
-la conception matérielle et technique des plans prévus par la
-présente loi;
-j)
-la définition de la procédure et des compétences en matière de
-plans et prescriptions;
-k)38) les modalités d'octroi de subventions.
-a)
-b)
-
-CHAPITRE II : Modification et abrogation du droit en vigueur
-1. Modification
-de la loi portant
-introduction de la
-loi fédérale sur le
-maintien de la
-propriété
-foncière rurale
-
-Art. 117 La loi du 26 octobre 197816) portant introduction de la loi
-fédérale du 12 juin 1951 sur le maintien de la propriété foncière rurale est
-modifiée comme il suit :
-
-2. Modification
-de la loi sur les
-améliorations
-foncières et les
-bâtiments
-agricoles
-
-Art. 118 La loi du 26 octobre 1978 sur les améliorations foncières et les
-bâtiments agricoles18) est modifiée comme il suit :
-
-Art. 2, al. 1
-…17)
-
-Art. 45
-Abrogé
-Art. 56, al. 2
-…17)
-
-53
-
-701.1
-
-3. Abrogation du
-droit en vigueur
-
-Art. 119 La loi du 26 octobre 1978 sur les constructions est abrogée.
-CHAPITRE III : Dispositions transitoires
-
-1. Plans et
-prescriptions des
-communes
-
-Art. 120 1 Les plans et les prescriptions des communes doivent, au
-besoin, être adaptés à la présente loi et à la loi fédérale sur
-l’aménagement du territoire; l’article 46, alinéa 5, est applicable.
-2
-
-Les plans et les prescriptions des communes adoptés en vertu de
-I’ancien droit restent en vigueur pour autant qu’ils ne soient pas en
-contradiction avec les prescriptions impératives du droit de rang
-supérieur; le “reste du territoire” défini par les plans de zones
-actuellement en vigueur est assimilé à la zone agricole.
-3 Les terrains à bâtir délimités provisoirement selon l’ancien droit doivent
-
-avoir été déclarés zone à bâtir avant le 31 décembre 1987; faute de quoi,
-ils sont réputés zone agricole5)
-Les procédures en cours sont terminées sous le régime de l’ancien
-droit.
-4
-
-5
-
-Le conseil communal est compétent pour procéder aux adaptations
-rédactionnelles concernant :
-a) le remplacement de la terminologie;
-b) le remplacement des références légales.
-L’approbation par le Service de l’aménagement du territoire demeure
-réservée (art. 73).
-2. Permis de
-construire et
-police des
-constructions
-
-Art. 121 Les demandes de permis dont l’enquête publique est terminée
-avant l’entrée en vigueur de la présente loi ainsi que les procédures en
-cours en matière de police des constructions sont traitées selon l’ancien
-droit.
-
-3. Exploitations
-de matériaux,
-places de
-décharges
-
-Art. 122 Les exploitations de matériaux ainsi que les places de
-décharges pour véhicules qui ne sont pas au bénéfice d’une autorisation
-délivrée après le 1er janvier 1979 sont soumises à l’obligation du permis
-et à celle de fournir des sûretés pour des mesures d’aménagement.
-
-54
-
-701.1
-
-4. Terrains de
-camping
-
-Art. 123 Les terrains de camping dont le statut légal n’est pas défini
-dans le plan de zones de la commune sont soumis à la procédure du
-plan spécial (art. 30 et 31) dans les cinq ans à compter de l’entrée en
-vigueur de la présente loi.
-
-5. Dispositions
-transitoires
-relatives à la
-modification du
-17 avril 2019
-
-1 Les communes adaptent leur réglementation sur les
-123a43)
-constructions à la modification du 17 avril 2019 jusqu'au 31 décembre
-2024.
-2
-
-Les indices d'utilisation du sol sont remplacés par les indices bruts
-d'utilisation du sol. Les valeurs correspondantes sont modifiées
-conformément à la liste figurant en annexe 1.
-3 Le nouveau droit est applicable dans les communes ayant adapté leur
-
-réglementation dès l'entrée en vigueur de celle-ci. L'ancien droit reste
-applicable dans les autres communes.
-6. Disposition
-transitoire
-relative à la
-modification du 2
-octobre 2019
-
-123b45) 1 Pendant une période de test d'une durée de six mois, la
-modification du 2 octobre 2019 n'est applicable que dans huit communes
-au plus.
-2 Le Gouvernement désigne, sur proposition de l'Association jurassienne
-
-des communes, les communes qui participent au test.
-3 Le Gouvernement peut au besoin prolonger la période de test pour une
-
-durée supplémentaire de trois mois.
-4
-
-Tant que la période de test n'a pas pris fin, l'ancien droit reste
-applicable dans les communes qui n'y participent pas.
-
-55
-
-701.1
-
-CHAPITRE IV : Entrée en vigueur
-Entrée en
-vigueur
-
-Art. 124 Le Gouvernement fixe l’entrée en vigueur19) de la présente loi.
-Delémont, le 25 juin 1987
-
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Jean-François Roth
-Le secrétaire : Jean-Claude Montavon
-
-Les articles 28, alinéa 3, 29, alinéa 4, 88, alinéas 3 et 5, 104, alinéa 2, et
-107, alinéa 3, ont été approuvés par le Conseil fédéral le 24 mars 1988,
-conformément aux articles 962, alinéa 2, et 949, alinéa 2, du Code civil
-suisse.
-
-Annexe 143)
-Tableau de conversion entre l'indice d'utilisation du sol et
-l'indice brut d'utilisation du sol
-Un indice d'utilisation du sol fixé correspondant à un indice brut
-dans le plan directeur cantonal
-d'utilisation du sol de :
-à:
-0.25
-0.33
-0.40
-0.53
-0.50
-0.67
-0.60
-0.80
-0.70
-0.93
-
-56
-
-701.1
-
-1)
-
-RS 700
-RSJU 101
-3) Nouvelle teneur selon le ch. I de la loi du 11 décembre 1992, en vigueur depuis le
-1er mars 1993
-4) RSJU 722.11
-5) Nouvelle teneur selon le ch. I de la loi du 26 mai 1988, en vigueur depuis le
-1er septembre 1988
-6) Nouvelle numérotation selon le ch. I de la loi du 11 décembre 1992, en vigueur
-depuis le 1er mars 1993
-7) Introduit par le ch. 1 de la loi du 11 décembre 1992, en vigueur depuis le 1 er mars
-1993
-8) RSJU 175.1
-9) Abrogée par le ch. I de la loi du 11 décembre 1992, en vigueur depuis le 1er mars
-1993
-10) RSJU 192.244.1
-11) Nouvelle teneur selon la section 4 de la loi du 21 octobre 1992 instituant des
-mesures d’économie, en vigueur du 1er janvier 1993 au 31 décembre 1993, et selon
-le ch. 1 de la loi du 11 décembre 1992, en vigueur depuis le 1er mars 1993
-12) RSJU 921.11
-13) RSJU 211.1
-14) RSJU 711
-15) RS 220
-16) RSJU 215.124.1
-17Texte inséré dans ladite loi
-18) RSJU 913.1
-19) 1er janvier 1988
-20) Nouvelle teneur selon le ch. l de la loi du 16 mai 2001, en vigueur depuis le
-1er janvier 2002
-21) Nouvelle teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur depuis le
-1er mars 2005
-22) RSJU 702.611
-23) RS 700.1
-24) Introduit dans le préambule par le ch. l de la loi du 20 avril 2005, en vigueur depuis le
-1er janvier 2006
-25) Nouvelle teneur selon le ch. l de la loi du 20 avril 2005, en vigueur depuis le
-1er janvier 2006
-26) Introduit par le ch. l de la loi du 20 avril 2005, en vigueur depuis le 1 er janvier 2006
-27) Abrogé par le ch. l de la loi du 20 avril 2005, en vigueur depuis le 1er janvier 2006
-28) Nouvelle numérotation selon le ch. l de la loi du 20 avril 2005, en vigueur depuis le
-1er janvier 2006
-29) Nouvelle teneur selon le ch. XVl de la loi du 22 novembre 2006 modifiant les actes
-législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier
-2007
-30) Abrogé par le ch. V de la modification du 27 mai 2009 du Code de procédure
-administrative, en vigueur depuis le 1er septembre 2009
-31) Nouvelle teneur selon le ch. l de la loi du 23 septembre 2009, en vigueur depuis le
-1er janvier 2010
-32) Introduit par le ch. l de la loi du 23 septembre 2009, en vigueur depuis le 1 er janvier
-2010
-33) RSJU 190.11
-34) Nouvelle teneur selon le ch. l de la loi du 28 septembre 2011, en vigueur depuis le
-1er janvier 2012
-35) Introduit par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 1 er janvier
-2012
-2)
-
-57
-
-701.1
-
-36) Nouvelle teneur selon le ch. IX de la loi du 29 février 2012 portant adaptation du droit
-
-cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur
-depuis le 1er juin 2012
-37) Nouvelle teneur selon le ch. XXX de la loi du 1 er octobre 2014 portant modification
-des actes législatifs liés au changement de statut des magistrats, fonctionnaires,
-employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
-38) Introduit(e) par le ch. I de la loi du 9 septembre 2015 portant adaptation de la
-législation en matière de gestion de la zone à bâtir, en vigueur depuis le 1 er janvier
-2016
-39) Nouvelle teneur selon le ch. I de la loi du 9 septembre 2015 portant adaptation de la
-législation en matière de gestion de la zone à bâtir, en vigueur depuis le 1 er janvier
-2016
-40) Abrogé(e) par le ch. I de la loi du 9 septembre 2015 portant adaptation de la
-législation en matière de gestion de la zone à bâtir, en vigueur depuis le 1 er janvier
-2016
-41) Introduit par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mai 2018.
-La deuxième phrase des articles 19, alinéa 4, et 71, alinéa 3, a été annulée par
-l'arrêt du Tribunal fédéral du 14 juin 2017
-42) Nouvelle teneur selon le ch. II de la loi du 17 avril 2019 portant adaptation de la
-législation cantonale à l'accord intercantonal harmonisant la terminologie dans le
-domaine des constructions, en vigueur depuis le 1er juillet 2019
-43) Introduit(e) par le ch. II de la loi du 17 avril 2019 portant adaptation de la législation
-cantonale à l'accord intercantonal harmonisant la terminologie dans le domaine des
-constructions, en vigueur depuis le 1er juillet 2019
-44) Nouvelle teneur selon le ch. l de la loi du 26 juin 2019, en vigueur depuis le
-1er octobre 2019
-45) Introduit par le ch. l de la loi du 2 octobre 2019, en vigueur depuis le 1er janvier 2021
-46) Nouvelle teneur selon le ch. l de la loi du 24 juin 2020 portant modification des
-dispositions sur le stationnement, en vigueur depuis le 1er janvier 2021
-47) Introduit par le ch. l de la loi du 24 juin 2020 portant modification des dispositions sur
-le stationnement, en vigueur depuis le 1er janvier 2021
-48) Nouvelle teneur selon le ch. l de la loi du 18 novembre 2020, en vigueur depuis le
-1er février 2021
-49) Introduite par le ch. l de la loi du 18 novembre 2020, en vigueur depuis le 1er février
-2021
-
-58
+
+## CHAPITRE PREMIER : Dispositions générales
+
+###### Art. 5 Répartition des tâches
+
+<sup>1</sup> L’aménagement du territoire s’effectue au niveau cantonal, régional et communal.
+
+<sup>2</sup> Le canton, les régions et les communes tiennent compte des buts et principes de l’aménagement du territoire dans leurs activités.
+
+<sup>3</sup> Le Gouvernement exerce la haute surveillance sur l’aménagement du territoire.
+
+###### Art. 6 Définitions des instruments
+
+<sup>1</sup> Les études de base sont notamment des données statistiques, des analyses, des inventaires et des lignes directrices permettant à l’autorité d’élaborer ses plans. Elles n’ont pas d’effet contraignant.
+
+<sup>2</sup> Les plans sectoriels traitent d’un domaine particulier. Ils permettent de décrire des problématiques et de proposer un programme d’action. Ils sont liants pour les autorités.
+
+<sup>3</sup> Les plans directeurs fixent les objectifs à atteindre, compte tenu du développement souhaité et de l’évolution des besoins, et les moyens à mettre en œuvre. Ils sont liants pour les autorités.
+
+<sup>4</sup> Les plans d’affectation définissent la nature et l’intensité de l’utilisation du sol. Ils sont liants pour les tiers.
+
+###### Art. 7 Information et participation
+
+Les autorités chargées de l’aménagement du territoire renseignent la population sur les plans et veillent à ce qu’elle puisse participer de manière adéquate à leur établissement.
+
+## CHAPITRE II : Aménagement cantonal
+
+### SECTION 1 : Objet
+
+###### Art. 8 Tâches
+
+L’aménagement au niveau cantonal consiste à :
+
+- a) élaborer le projet de territoire cantonal;
+- b) élaborer des études de base et des plans sectoriels;
+- c) édicter le plan directeur cantonal;
+- d) établir les plans d’affectation cantonaux;
+- e) coordonner l’aménagement communal et régional.
+
+###### Art. 9 Compétences
+
+<sup>1</sup> Les tâches relevant de l’aménagement au niveau cantonal sont de la compétence du département auquel est rattaché le Service du développement territorial (dénommé ci-après : "le Département").
+
+<sup>2</sup> Le Département exerce en outre les compétences suivantes :
+
+- a) il coordonne l’aménagement du territoire;
+- b) il est l’autorité décisionnelle en cas de conflits d’intérêts et procède à la pesée des intérêts;
+- c) il assure la coordination entre les autorités concernant les plans d’aménagement selon l’article 25a LAT[^1].
+
+<sup>3</sup> Le Service du développement territorial est le service cantonal chargé de l’aménagement du territoire selon l’article 31 LAT[^1].
+
+### SECTION 2 : Instruments
+
+###### Art. 10 Projet de territoire cantonal
+
+<sup>1</sup> Le projet de territoire cantonal définit les objectifs et la politique générale que doit suivre l’aménagement du territoire cantonal.
+
+<sup>2</sup> Le projet de territoire cantonal est adopté par le Parlement puis transmis au Conseil fédéral pour approbation.
+
+<sup>3</sup> Le projet de territoire cantonal lie les autorités cantonales, régionales et communales dès son adoption ainsi que les autorités fédérales et les cantons voisins dès son approbation.
+
+###### Art. 11 Plans sectoriels
+
+<sup>1</sup> Les plans sectoriels cantonaux servent à la coordination entre services et autorités dans un domaine particulier ayant des effets sur l’organisation du territoire.
+
+<sup>2</sup> Ils sont adoptés par le Gouvernement.
+
+<sup>3</sup> Ils lient les autorités cantonales, régionales et communales dès leur adoption.
+
+<sup>4</sup> Leur élaboration incombe au Service du développement territorial. En fonction de la thématique, le Gouvernement peut confier cette tâche à un autre service.
+
+###### Art. 12 Plan directeur cantonal 1. Définition
+
+<sup>1</sup> Le plan directeur cantonal concrétise le projet de territoire cantonal au moyen de principes d’aménagement et répartit les tâches entre les instances publiques concernées en donnant des mandats de planification.
+
+<sup>2</sup> Le plan directeur cantonal se fonde sur :
+
+- a) le projet de territoire cantonal;
+- b) les études de base;
+- c) les plans sectoriels cantonaux.
+
+<sup>3</sup> Il tient compte des conceptions et plans sectoriels de la Confédération, ainsi que des plans directeurs des cantons voisins et des plans directeurs régionaux.
+
+###### Art. 13 2. Procédure
+
+<sup>1</sup> Le Gouvernement met en consultation le projet de plan directeur cantonal.
+
+<sup>2</sup> Il rend public le rapport de consultation, adopte le plan directeur cantonal, le soumet au Parlement pour ratification et le transmet au Conseil fédéral pour approbation.
+
+<sup>3</sup> Le plan directeur cantonal lie les autorités cantonales, régionales et communales dès son adoption ainsi que les autorités fédérales et les cantons voisins dès son approbation.
+
+###### Art. 14 3. Réexamen
+
+<sup>1</sup> Le plan directeur cantonal est réexaminé intégralement tous les dix ans et, au besoin, remanié.
+
+<sup>2</sup> D’office ou à la demande d’un département, d’une région ou d’une commune, certaines fiches du plan directeur cantonal peuvent être adaptées ou de nouvelles fiches peuvent être établies lorsque les conditions prévues à l’article 9, alinéa 2, LAT[^1] sont réalisées.
+
+<sup>3</sup> Le Service du développement territorial est compétent pour modifier le plan directeur cantonal dans la mesure où les modifications ne sont pas fondamentales.
+
+###### Art. 15 Plan d’affectation cantonal 1. Définition
+
+<sup>1</sup> Avec l’accord du Gouvernement, le Département peut établir un plan d’affectation cantonal en vue de créer :
+
+- a) des zones pour des ouvrages ou des activités d’intérêt national ou cantonal ou dépassant les intérêts communaux ou régionaux;
+- b) des zones permettant la réalisation de mesures urgentes répondant à un intérêt public national ou cantonal;
+- c) des zones pour des sites et objets naturels ou patrimoniaux d’importance nationale ou cantonale;
+- d) des zones destinées à des installations d’approvisionnement d’importance cantonale en énergie ou en matières premières, notamment les parcs éoliens.
+
+<sup>2</sup> Le Département est compétent pour modifier un plan d’affectation cantonal dans la mesure où les modifications ne sont pas fondamentales.
+
+<sup>3</sup> Le plan d’affectation cantonal règle l’affectation, la construction, la protection et l’organisation d’une partie du territoire cantonal.
+
+<sup>4</sup> Le plan d’affectation cantonal l’emporte sur les plans d’affectation communaux et régionaux.
+
+<sup>5</sup> Un permis de construire n’est pas nécessaire lorsque toutes les conditions ont été définies précisément dans le plan d’affectation cantonal. Les exigences en matière de profils prévues par le décret du 11 décembre 1992 concernant le permis de construire[^5] sont applicables dans un tel cas.
+
+###### Art. 16 2. Procédure
+
+<sup>1</sup> L’élaboration du plan d’affectation cantonal est conduite par le Service du développement territorial, qui associe et consulte les communes ainsi que les services et instances concernés. Il mène la procédure d’information et de participation de la population.
+
+<sup>2</sup> Le plan d’affectation cantonal est soumis au Département pour examen préalable. L’article 40 est applicable par analogie.
+
+<sup>3</sup> Le plan fait l’objet d’un dépôt public de 30 jours durant lequel le dossier est disponible, pour consultation, au Service du développement territorial et dans les communes des territoires concernés. Des oppositions motivées peuvent être formées pendant la durée du dépôt public. Les alinéas 1 et 2 de l’article 42 sont applicables.
+
+<sup>4</sup> Le Service du développement territorial peut organiser des séances de conciliation avec les opposants. Dans ce cas, il y représente le Département.
+
+<sup>5</sup> Le Département est informé des pourparlers de conciliation. Il statue sur les oppositions qui n’ont pas pu être levées et adopte le plan d’affectation cantonal.
+
+<sup>6</sup> La décision du Département peut faire l’objet d’un recours conformément à l’article 44, alinéa 3.
+
+## CHAPITRE III : Aménagement régional
+
+### SECTION 1 : Objet
+
+###### Art. 17 Tâches
+
+<sup>1</sup> L’aménagement au niveau régional consiste à planifier le territoire régional en fonction du développement souhaité par les communes de la région, dans le respect du plan directeur cantonal et du droit supérieur.
+
+<sup>2</sup> Les tâches de la région en matière d’aménagement du territoire sont les suivantes :
+
+- a) élaborer des études de bases;
+- b) établir un plan directeur régional;
+- c) établir les plans d’affectation régionaux;
+- d) planifier et réaliser les tâches confiées à la région;
+- e) coordonner les planifications communales pour les thématiques relevant de la région identifiées dans le plan directeur régional.
+
+###### Art. 18 Organisation
+
+<sup>1</sup> Les communes d’une même région, ayant une commune-centre ou des intérêts urbanistiques, économiques et culturels communs, peuvent se constituer en groupement de communes au sens de la loi du 9 novembre 1978 sur les communes[^6].
+
+<sup>2</sup> Une commune peut faire partie de plusieurs régions, à condition que des motifs suffisants le justifient.
+
+<sup>3</sup> Le Département peut autoriser la création d’organismes intercantonaux pour l’aménagement régional. A cet effet, il peut conclure des conventions avec les cantons voisins.
+
+<sup>4</sup> La région est composée d’un organe exécutif et d’un organe législatif.
+
+<sup>5</sup> Dans son règlement, elle détermine notamment :
+
+- a) la répartition des tâches entre les deux organes et leurs compétences respectives;
+- b) le mode de prise de décisions des organes;
+- c) la répartition des frais d’investissement et de fonctionnement entre les communes membres.
+
+###### Art. 19 Compétences
+
+<sup>1</sup> Les tâches relevant de l’aménagement au niveau régional sont de la responsabilité de l’exécutif régional.
+
+<sup>2</sup> La compétence pour adopter ou modifier un plan d’affectation régional relève du législatif régional.
+
+<sup>3</sup> L’exécutif régional est compétent pour adopter ou modifier le plan directeur régional, ainsi que pour modifier un plan d’affectation régional dans la mesure où les modifications ne sont pas fondamentales.
+
+### SECTION 2 : Instruments
+
+###### Art. 20 Plan directeur régional 1. Définition
+
+<sup>1</sup> Le plan directeur régional détermine les objectifs du développement et de l’aménagement de la région et la manière de coordonner l’organisation du territoire dépassant le cadre communal. Suivant les besoins de la région, le plan directeur régional peut être complété par des plans directeurs sectoriels ou localisés.
+
+<sup>2</sup> Il fixe les principes d’aménagement pour les domaines qu’il traite et répartit les tâches entre la région et les communes qui en sont membres. Il définit les mesures à entreprendre et identifie les projets à réaliser pour le développement territorial de la région.
+
+<sup>3</sup> Il comprend un texte et une carte de synthèse.
+
+<sup>4</sup> Il se fonde sur :
+
+- a) le plan directeur cantonal;
+- b) les études de base régionales.
+
+<sup>5</sup> Il démontre sa conformité avec le plan directeur cantonal et tient compte, le cas échéant, des plans directeurs des régions et des cantons voisins.
+
+###### Art. 21 2. Procédure
+
+<sup>1</sup> L’élaboration du plan directeur régional est conduite par l’exécutif régional qui organise l’information et la participation de la population au sens de l’article 7.
+
+<sup>2</sup> Le plan fait l’objet d’un examen préalable. L’article 40 est applicable par analogie.
+
+<sup>3</sup> Une fois adopté par l’exécutif régional, le plan directeur régional est transmis au Service du développement territorial en vue de son approbation.
+
+<sup>4</sup> La décision d’approbation du Service du développement territorial fait l'objet d’une publication par la région dans le Journal officiel.
+
+<sup>5</sup> Dès son approbation, le plan directeur régional lie les autorités cantonales, régionales et communales.
+
+<sup>6</sup> Les communes membres de la région adaptent leur plan d’affectation au plan directeur régional.
+
+###### Art. 22 3. Réexamen
+
+<sup>1</sup> Le plan directeur régional fait l’objet des adaptations nécessaires lorsque de nouvelles circonstances l’exigent.
+
+<sup>2</sup> La procédure prévue à l’article 21 est applicable.
+
+###### Art. 23 Plan d’affectation régional 1. Définition
+
+<sup>1</sup> Un plan d’affectation régional peut être établi afin de permettre la réalisation d’un projet d’importance régionale ou dépassant les intérêts communaux.
+
+<sup>2</sup> Le plan d’affectation régional règle l’affectation, la construction, la protection et l’organisation d’une partie du territoire régional.
+
+<sup>3</sup> Il l’emporte sur les plans d’affectation communaux.
+
+<sup>4</sup> Un permis de construire n’est pas nécessaire lorsque toutes les conditions ont été définies précisément dans le plan d’affectation régional. Les exigences en matière de profils prévues par le décret concernant le permis de construire[^5] sont applicables dans un tel cas.
+
+<sup>5</sup> Les zones d’activités d’intérêt cantonal ont un statut régional. Elles font l’objet d’un plan d’affectation régional ou d’une planification au niveau communal.
+
+###### Art. 24 2. Procédure
+
+<sup>1</sup> L’élaboration du plan d’affectation régional est conduite par l’exécutif régional qui organise l’information et la participation de la population au sens de l’article 7.
+
+<sup>2</sup> Le plan fait l’objet d’un examen préalable et d’un dépôt public. Les articles 40 et 41 sont applicables par analogie.
+
+<sup>3</sup> A moins qu’il ne soit lui-même compétent, l’exécutif régional soumet les plans pour adoption au législatif communal en l’informant du résultat des pourparlers de conciliation et en lui communiquant sa prise de position sur les oppositions.
+
+<sup>4</sup> Une fois le plan adopté, l’organe compétent transmet sans retard le dossier complet au Service du développement territorial pour approbation. Les articles 44 et 45 sont applicables par analogie.
+
+## CHAPITRE IV : Aménagement communal
+
+### SECTION 1 : Objet
+
+###### Art. 25 Tâches
+
+<sup>1</sup> L’aménagement au niveau communal consiste à planifier le territoire communal en fonction du développement souhaité par la commune dans le respect du plan directeur cantonal, le cas échéant du plan directeur régional, ainsi que du droit supérieur.
+
+<sup>2</sup> L’aménagement communal comprend :
+
+- a) les études de base;
+- b) le plan directeur communal ainsi que les plans directeurs localisés ou sectoriels;
+- c) le programme de valorisation des réserves en zone à bâtir, comprenant notamment l’aperçu de l’état de l’équipement et le programme d’équipement;
+- d) le plan d’affectation communal, comprenant le plan de zones et le règlement communal sur les constructions;
+- e) les plans spéciaux contenant des règles plus détaillées applicables à une partie déterminée du territoire communal.
+
+<sup>3</sup> Pour une utilisation mesurée du sol et un développement vers l’intérieur de qualité, la commune veille en particulier à :
+
+- a) mettre en valeur le centre des localités et les espaces publics, et réhabiliter le patrimoine bâti;
+- b) procéder à l’équipement et au remembrement des terrains à bâtir, ajuster les limites et supprimer les servitudes si ces mesures permettent la réalisation de la planification;
+- c) mener une politique foncière active adaptée aux circonstances pour permettre la réalisation effective de sa planification;
+- d) adopter des mesures afin de garantir la disponibilité du sol, notamment lors de nouvelles mises en zone à bâtir ou de changements d’affectation.
+
+<sup>4</sup> La commune prend en compte le changement climatique dans sa planification. Elle prend des mesures, notamment concernant l’urbanisation, les constructions et la mobilité, contribuant en particulier à :
+
+- a) limiter les émissions de gaz à effet de serre;
+- b) utiliser l’énergie de manière rationnelle;
+- c) favoriser la biodiversité;
+- d) limiter la présence d’îlots de chaleur dans l’espace urbain;
+- e) limiter les risques liés aux dangers naturels.
+
+<sup>5</sup> La commune prend en compte les inventaires fédéraux et cantonaux de protection des sites, des paysages et des monuments.
+
+###### Art. 26 Compétences
+
+<sup>1</sup> Les tâches relevant de l’aménagement au niveau communal sont de la responsabilité du conseil communal.
+
+<sup>2</sup> La compétence pour adopter ou modifier le plan d’affectation relève du conseil général ou, dans les communes qui ne disposent pas d’un tel organe, des ayants droit au vote.
+
+<sup>3</sup> Le conseil communal est compétent pour adopter ou modifier le plan directeur communal, pour modifier le plan d’affectation dans la mesure où les modifications ne sont pas fondamentales, ainsi que pour adopter ou modifier les plans spéciaux.
+
+<sup>4</sup> Lorsque des plans et des prescriptions doivent être adaptés, le Département invite le conseil communal à y procéder dans un délai convenable. Si l’autorité communale compétente n’adapte pas lesdits plans et prescriptions, le Gouvernement peut autoriser le Département à procéder à une exécution par substitution aux frais de la commune.
+
+### SECTION 2 : Instruments
+
+###### Art. 27 Plan directeur communal
+
+<sup>1</sup> Le plan directeur communal détermine les objectifs à atteindre et la vision souhaitée de l’aménagement du territoire communal pour les quinze à trente prochaines années. Suivant les besoins de la commune, le plan directeur communal peut être complété par des plans directeurs sectoriels (concernant une thématique spécifique) ou localisés (concernant une partie du territoire communal).
+
+<sup>2</sup> Il assure la coordination des politiques publiques ayant un effet sur le territoire.
+
+<sup>3</sup> Le plan directeur communal est contraignant pour les autorités cantonales et communales.
+
+<sup>4</sup> Lorsque les circonstances l’exigent, le plan directeur communal fait l’objet des adaptations nécessaires.
+
+###### Art. 28 Programme de valorisation des réserves en zone à bâtir
+
+<sup>1</sup> Le programme de valorisation des réserves en zone à bâtir sert à exposer quelles réserves d’affectation subsistent dans les zones à bâtir existantes, quelles mesures sont nécessaires afin de mobiliser ces réserves ou d’obtenir sur ces surfaces un bâti conforme à l’affectation de la zone et dans quel ordre ces mesures seront prises, conformément à l’article 47, alinéa 2, de l’ordonnance fédérale sur l’aménagement du territoire (ci-après : "OAT")[^2].
+
+<sup>2</sup> Le programme de valorisation des réserves en zone à bâtir comprend également l’aperçu de l’état de l’équipement (art. 31 OAT[^2]) et le programme d’équipement (art. 19 LAT[^1]). Le programme d’équipement coordonne le développement de l’urbanisation avec la planification des équipements en déterminant le mode, le calendrier et les coûts de l’équipement de la zone à bâtir. Il doit être coordonné avec le plan financier de la commune.
+
+<sup>3</sup> Le programme de valorisation des réserves en zone à bâtir est un document public établi et adopté par le conseil communal. Il lie ce dernier.
+
+<sup>4</sup> Le conseil communal actualise le programme de valorisation des réserves en zone à bâtir en principe en parallèle de la révision du plan d’affectation communal.
+
+###### Art. 29 Plan de zones 1. En général
+
+<sup>1</sup> Le plan de zones délimite en tant qu’affectation primaire les zones à bâtir (art. 15 LAT[^1]), les zones agricoles (art. 16 LAT[^1]), les zones à protéger (art. 17 LAT[^1]) et les autres zones (art. 18 LAT[^1]).
+
+<sup>2</sup> Il délimite, en tant que contenu superposé, les secteurs avec plan spécial en vigueur ou à développer par plan spécial, les périmètres particuliers, les sites et objets du patrimoine bâti, archéologique et paléontologique, ainsi que les objets du patrimoine naturel.
+
+<sup>3</sup> Il peut mentionner, à titre indicatif, des mesures prises en vertu d’autres dispositions légales qui grèvent la propriété foncière.
+
+###### Art. 30 2. Périmètres particuliers
+
+<sup>1</sup> Les communes désignent dans leur plan de zones les périmètres particuliers visant notamment à :
+
+- a) protéger la nature;
+- b) protéger le paysage;
+- c) protéger les vergers;
+- d) protéger l’espace réservé aux eaux;
+- e) protéger contre les dangers naturels.
+
+<sup>2</sup> Elles indiquent également en tant que périmètres particuliers les territoires à habitat traditionnellement dispersés ainsi que les secteurs soumis aux dangers naturels.
+
+<sup>3</sup> Les périmètres particuliers peuvent se superposer aux zones d’affectation.
+
+###### Art. 31 3. Patrimoine bâti, archéologique et paléontologique
+
+Les communes désignent dans leur plan de zones les sites et objets du patrimoine bâti, archéologique et paléontologique à protéger tels que :
+
+- a) les bâtiments classés monuments historiques ou mentionnés au répertoire des biens culturels;
+- b) les sites construits recensés;
+- c) les sites archéologiques et paléontologiques recensés;
+- d) les objets du petit patrimoine (greniers, fontaines, bornes, croix, murs de pierres sèches, etc.);
+- e) les voies de communication historiques.
+
+###### Art. 32 4. Patrimoine naturel
+
+Les communes désignent dans leur plan de zones les objets du patrimoine naturel à protéger tels que :
+
+- a) les bosquets et haies;
+- b) les arbres isolés et allées d’arbres remarquables;
+- c) les grottes et les falaises;
+- d) les dolines ou emposieux;
+- e) les eaux de surface;
+- f) les marais et les zones humides.
+
+###### Art. 33 Règlement communal sur les constructions
+
+<sup>1</sup> Le règlement communal sur les constructions contient la réglementation afférente au plan de zones et la réglementation générale de la commune en matière de construction.
+
+<sup>2</sup> Les communes édictent notamment des dispositions détaillées concernant :
+
+- a) le genre d’affectation en précisant notamment les utilisations autorisées et interdites;
+- b) les dimensions des constructions et les prescriptions architecturales;
+- c) l’indice brut minimal d’utilisation du sol, conformément aux règles fixées dans la planification directrice cantonale;
+- d) les alignements, les distances aux limites et les distances entre bâtiments;
+- e) l’intégration des constructions et installations dans le milieu bâti et hors zone à bâtir;
+- f) les aménagements extérieurs et les espaces libres;
+- g) les modifications apportées au terrain;
+- h) l’équipement technique, la construction d’installations collectives et l’obligation de raccordement;
+- i) la protection du patrimoine, des sites et du paysage;
+- j) la protection de la nature et de l’environnement;
+- k) la protection contre les dangers naturels, le bruit, la pollution et les accidents majeurs.
+
+<sup>3</sup> Dans leur règlement communal sur les constructions, les communes peuvent prévoir le prélèvement de taxes et contributions conformément à la présente loi. Elles peuvent également prévoir le prélèvement de taxes et contributions particulières pour la mise en œuvre de la planification.
+
+<sup>4</sup> Les communes peuvent désigner des zones dans lesquelles un taux maximal de résidences secondaires est prescrit.
+
+###### Art. 34 Plan spécial 1. En général
+
+<sup>1</sup> Le plan spécial règle la construction, la protection et l’organisation d’une partie du territoire communal.
+
+<sup>2</sup> Le plan spécial peut réserver des conventions particulières entre les communes et les propriétaires fonciers ou les inclure audit plan.
+
+<sup>3</sup> Les prescriptions peuvent prévoir que le plan spécial perd sa validité si l’exécution du projet n’a pas été entreprise ou ne l’a été que partiellement dans un délai raisonnable fixé selon l’ampleur du projet. L’article 26, alinéa 4, demeure réservé.
+
+<sup>4</sup> Un permis de construire n’est pas nécessaire lorsque toutes les conditions ont été définies précisément dans le plan spécial. Les exigences en matière de profils prévues par le décret concernant le permis de construire[^5] sont applicables dans un tel cas.
+
+###### Art. 35 2. Contenu
+
+<sup>1</sup> Le plan spécial contient en particulier des prescriptions sur l’ordre des constructions, l’équipement, les distances, les alignements et les aménagements extérieurs.
+
+<sup>2</sup> Il peut se prononcer notamment sur la répartition de la densité, l’implantation, la dimension et le caractère architectural des bâtiments ainsi que sur le stationnement.
+
+<sup>3</sup> Il ne peut pas déroger de manière fondamentale au plan d’affectation.
+
+<sup>4</sup> Le plan spécial portant sur un projet de décharge ou d’extraction de matériaux peut exceptionnellement déroger de manière fondamentale au plan d’affectation. Dans ce cas, la compétence d’adoption du plan spécial est définie par l’article 26, alinéa 2.
+
+###### Art. 36 3. Plan spécial obligatoire
+
+<sup>1</sup> Un plan spécial peut être rendu obligatoire par le plan de zones lorsqu’il s’agit notamment d’équiper des terrains à bâtir, d’adapter les constructions et installations au paysage et au site bâti ou de garantir un développement harmonieux de la localité. Le règlement communal sur les constructions fixe les objectifs de l’aménagement, le genre et le degré d’affectation, en vue de l’établissement du plan spécial.
+
+<sup>2</sup> Un plan spécial est en outre exigé pour des constructions ou installations ayant des effets importants sur l’aménagement, l’équipement, l’environnement et le patrimoine bâti. Le Gouvernement établit la liste des constructions et installations soumises à l’obligation d'établir un plan spécial.
+
+<sup>3</sup> Dans les situations décrites aux alinéas 1 et 2, les projets de construction ne sont autorisés que sur la base d’un plan spécial exécutoire.
+
+<sup>4</sup> Avec l’accord du Service du développement territorial, une autorisation à renoncer à l’établissement d’un plan spécial peut être délivrée dans le cadre de la procédure du permis de construire pour un projet particulier si les conditions liées au permis permettent d’assurer une maîtrise suffisante du projet en termes d’équipement, d’adaptation des constructions et installations au paysage et au site bâti ainsi que de garantie du développement harmonieux de la localité. Les voies de droit ouvertes à l’encontre de cette autorisation sont celles ouvertes à l’encontre du permis de construire, dont elle fait partie intégrante.
+
+###### Art. 37 4. Concertation
+
+Le plan spécial est établi sous l’égide du conseil communal, en associant les propriétaires fonciers concernés dès le début des études.
+
+###### Art. 38 5. Obligations de la commune
+
+<sup>1</sup> Si le plan spécial implique de réaliser un morcellement au sens de l’article 39, il doit être accompagné d’un avant-projet de plan de morcellement des parcelles comprises dans le périmètre du plan.
+
+<sup>2</sup> Si la répartition des propriétés fait obstacle à l’élaboration d’un plan spécial, une procédure de remaniement parcellaire doit être engagée par le conseil communal dans un délai raisonnable.
+
+<sup>3</sup> Si la commune n’élabore pas un plan spécial rendu obligatoire par le plan d’affectation communal dans un délai raisonnable, les propriétaires concernés peuvent saisir le Service du développement territorial. Celui-ci impartit un délai à la commune et, au cas où ce dernier ne serait pas respecté, la procédure de substitution prévue à l’article 26, alinéa 4, est initiée.
+
+###### Art. 39 Morcellement
+
+<sup>1</sup> En cas de subdivision d’un ou plusieurs biens-fonds, le morcellement effectué doit permettre le respect de l’indice brut minimal d’utilisation sur chacune des parcelles créées ou, globalement, sur l’ensemble du périmètre.
+
+<sup>2</sup> Les projets de plans spéciaux doivent être accompagnés d’un avant-projet de morcellement des parcelles comprises dans le périmètre du plan spécial.
+
+<sup>3</sup> Les projets de morcellement compris dans les périmètres de plans spéciaux ne peuvent être inscrits au registre foncier qu’après avoir été approuvés par le Service du développement territorial. Il en va de même en cas de modification du morcellement initial, lorsque la parcelle concernée n’est pas encore bâtie.
+
+### SECTION 3 : Procédure d’établissement et d’adoption des instruments
+
+###### Art. 40 Examen préalable
+
+<sup>1</sup> Les projets de plans des communes doivent être soumis au Département pour examen préalable. Ils sont accompagnés d’un rapport explicatif et de conformité au sens de l’article 47 OAT[^2].
+
+<sup>2</sup> Le Service du développement territorial requiert les préavis des autres services concernés, en fait la synthèse et les coordonne. Il dresse à l’attention du Département le rapport d’examen préalable.
+
+<sup>3</sup> Le Département transmet le rapport d’examen préalable à la commune et ouvre les négociations nécessaires.
+
+<sup>4</sup> L’examen préalable est clos par une confirmation du Service du développement territorial.
+
+<sup>5</sup> L’organe compétent ne peut être appelé à statuer sur des plans tant que la procédure d’examen préalable n’est pas terminée.
+
+###### Art. 41 Dépôt public
+
+<sup>1</sup> Les plans, hormis les plans directeurs et les plans sectoriels, doivent être déposés publiquement pendant 30 jours au moins. Des oppositions motivées peuvent être formées pendant la durée du dépôt public.
+
+<sup>2</sup> Pour des projets dont les effets sur l’organisation du territoire sont faibles, il est possible de remplacer le dépôt public par un tableau de signatures des propriétaires fonciers concernés. Il y a lieu d’impartir un délai d’opposition de dix jours aux propriétaires fonciers qui n’ont pas donné leur accord écrit.
+
+###### Art. 42 Oppositions
+
+<sup>1</sup> Ont qualité pour faire opposition :
+
+- a) les particuliers dont des intérêts dignes de protection seraient touchés;
+- b) les organisations privées qui, d’après leurs statuts, ont pour mission essentielle et permanente de veiller aux intérêts protégés par la présente loi, plus particulièrement les sociétés de protection de la nature et du patrimoine;
+- c) les autorités communales, les associations de communes et l’Etat, dans le cadre de la sauvegarde des intérêts publics qui leur sont confiés.
+
+<sup>2</sup> Si plusieurs personnes déposent une opposition collective ou des oppositions au contenu identique, la commune peut demander aux opposants de désigner un ou plusieurs représentants dans un délai qu’elle leur impartit. Passé ce délai, elle désigne elle-même le ou les représentants parmi les opposants.
+
+<sup>3</sup> Le conseil communal convoque les opposants ou leurs représentants à une séance de conciliation; le résultat des pourparlers est consigné dans un procès-verbal.
+
+<sup>4</sup> Le conseil communal rédige une prise de position, dûment motivée pour chaque grief, sur les oppositions maintenues.
+
+<sup>5</sup> En cas d’opposition manifestement irrecevable ou manifestement infondée, les frais relatifs à la séance de conciliation sont mis à la charge de l’opposant.
+
+###### Art. 43 Adoption
+
+<sup>1</sup> Les plans sont soumis pour adoption à l’organe communal compétent; celui-ci est informé du résultat des pourparlers de conciliation.
+
+<sup>2</sup> Une fois le plan adopté, le conseil communal transmet dans les meilleurs délais au Service du développement territorial le dossier complet pour approbation.
+
+<sup>3</sup> Lorsque des plans, qui ont fait l’objet d’un dépôt public, sont modifiés avant ou durant l’adoption ou au cours de la procédure d’approbation, les intéressés doivent en être informés et se voir offrir la possibilité de former opposition. Les modifications fondamentales doivent faire l’objet d’un nouveau dépôt public.
+
+###### Art. 44 Approbation
+
+<sup>1</sup> Le Service du développement territorial est compétent pour rendre la décision d’approbation des plans.
+
+<sup>2</sup> Il vérifie la légalité des plans et leur conformité au plan directeur cantonal. Il peut, après avoir entendu les intéressés, modifier les plans contraires à ces principes. Il statue en outre sur les oppositions.
+
+<sup>3</sup> La décision d’approbation peut, dans les 30 jours, faire l’objet d’un recours devant la Cour administrative, qui dispose d’un libre pouvoir d’examen au sens de l’article 33, alinéa 3, lettre b, LAT[^1]. Ont qualité pour recourir les opposants et la commune.
+
+###### Art. 45 Entrée en vigueur
+
+<sup>1</sup> Les plans sont applicables au plus tôt dès l’entrée en vigueur de la décision d’approbation.
+
+<sup>2</sup> La commune rend publique l’approbation. Les plans approuvés peuvent être consultés au siège de l’administration communale.
+
+## CHAPITRE V : Zones d’affectation
+
+###### Art. 46 Types de zones d’affectation 1. Principes
+
+<sup>1</sup> Les types de zones d’affectation sont déterminés conformément à l’article 29, alinéa 1.
+
+<sup>2</sup> Les zones à bâtir sont définies conformément à l’article 15 LAT[^1]. Les communes peuvent subdiviser les zones à bâtir en zone centre, mixte, d’habitation et d’activités.
+
+<sup>3</sup> Les zones agricoles sont définies conformément à l’article 16 LAT[^1]. Des zones agricoles spéciales au sens de l’article 16a LAT[^1] peuvent être prévues.
+
+<sup>4</sup> Les zones à protéger sont définies conformément à l’article 17 LAT[^1]. Les communes édictent les restrictions exigées par les mesures de protection.
+
+<sup>5</sup> D’autres zones au sens de l’article 18 LAT[^1] peuvent être prévues par les communes, notamment la zone d’utilité publique, de tourisme et loisirs, verte, de transport, de fermes, d’extraction de matériaux, de décharges et de hameaux.
+
+###### Art. 47 2. Zone centre
+
+<sup>1</sup> La zone centre est destinée à l’habitat, aux activités peu et moyennement gênantes et aux installations publiques.
+
+<sup>2</sup> Elle délimite le centre historique de la localité dont le caractère doit être maintenu et valorisé.
+
+###### Art. 48 3. Zone mixte
+
+<sup>1</sup> La zone mixte est destinée à l’habitat et aux activités peu et moyennement gênantes.
+
+<sup>2</sup> Des installations publiques peuvent y être autorisées.
+
+###### Art. 49 4. Zone d’habitation
+
+<sup>1</sup> La zone d’habitation est destinée à l’habitat.
+
+<sup>2</sup> Des activités compatibles avec le caractère de la zone peuvent y être autorisées.
+
+###### Art. 50 5. Zone d’activités
+
+<sup>1</sup> La zone d’activités est destinée aux activités industrielles et artisanales.
+
+<sup>2</sup> D’autres activités peuvent y être autorisées.
+
+<sup>3</sup> L’habitat peut y être autorisé exceptionnellement lorsqu’une présence continuelle est indispensable au bon fonctionnement d’une activité.
+
+###### Art. 51 6. Zone agricole
+
+<sup>1</sup> La zone agricole est destinée à l’exploitation agricole.
+
+<sup>2</sup> Les constructions et installations admissibles dans la zone agricole sont autorisées selon les prescriptions du droit fédéral.
+
+###### Art. 52 7. Zone agricole spéciale
+
+<sup>1</sup> La zone agricole spéciale constitue une subdivision de la zone agricole. Elle est définie dans le plan d’affectation sur la base des critères contenus dans le plan directeur cantonal.
+
+<sup>2</sup> Le plan directeur cantonal mentionne les territoires protégés dans lesquels les zones agricoles spéciales sont exclues.
+
+<sup>3</sup> La construction et l’entretien de l’équipement technique sont à la charge des propriétaires.
+
+###### Art. 53 8. Zone d’utilité publique
+
+<sup>1</sup> La zone d’utilité publique est destinée aux installations et ouvrages servant à l’exécution d’une tâche publique ou d’intérêt public, tels que :
+
+- a) les bâtiments administratifs, écoles, hôpitaux, établissements médico-sociaux, cimetières, installations de services publics, locaux collectifs de la protection civile, aires d’accueil pour gens du voyage;
+- b) les bâtiments et installations d’institutions cultuelles et culturelles et d’utilité publique;
+- c) les parcs et places de jeu, les installations sportives publiques;
+- d) les installations techniques collectives, notamment de stationnement.
+
+<sup>2</sup> D’autres activités ou l’habitat peuvent exceptionnellement y être autorisés à condition qu’ils aient un lien étroit avec l’activité principale de la zone et représentent une faible part des surfaces de plancher.
+
+<sup>3</sup> La collectivité compétente précise quels sont les installations et ouvrages publics qui doivent être construits dans la zone d’utilité publique qu’elle a déterminée.
+
+###### Art. 54 9. Zone de tourisme et loisirs
+
+<sup>1</sup> La zone de tourisme et loisirs est destinée à l’hébergement touristique, notamment aux campings et villages de vacances, ainsi qu’aux installations de loisirs privées ouvertes au public.
+
+<sup>2</sup> Dans la zone de tourisme et loisirs à l'intérieur de la zone à bâtir, d’autres activités ou l’habitat peuvent exceptionnellement être autorisés à condition qu’ils aient un lien étroit avec l’activité principale de la zone et représentent une faible part des surfaces de plancher.
+
+###### Art. 55 10. Zone verte
+
+<sup>1</sup> La zone verte sert à structurer le milieu bâti, à préserver des espaces de verdure dans le centre des localités, à protéger les points de vue et l’aspect caractéristique de celles-ci et des biens culturels, à réduire les îlots de chaleur, à favoriser la biodiversité ainsi qu’à séparer les zones habitées des installations fortement gênantes ou dangereuses.
+
+<sup>2</sup> Seules les constructions et installations nécessaires à l’entretien de la zone ou à la réalisation de son but, de même que les petites installations publiques telles que places de jeux, mobilier urbain, cheminements publics, couverts, kiosques à musique, toilettes publiques et points de collecte des déchets, sont admissibles.
+
+###### Art. 56 11. Zone de transport
+
+La zone de transport comprend l’ensemble des routes, pistes cyclables et chemins piétons assimilables à de l’équipement technique de base et de détail au sens de l’article 111 et situés à l’intérieur du milieu bâti.
+
+###### Art. 57 12. Zone de fermes
+
+<sup>1</sup> Des biens-fonds peuvent être déclarés zone de fermes pour autant qu’ils soient situés dans la zone à bâtir et constituent une exploitation agricole composée des constructions et installations agricoles ainsi que des surfaces environnantes nécessaires à l’exploitation. Toutefois, cette dernière doit paraître assurée tant du point de vue économique que pratique.
+
+<sup>2</sup> Les prescriptions concernant les constructions et les installations sont identiques à celles qui régissent la zone agricole. Les immissions ne doivent cependant pas dépasser un taux normal.
+
+<sup>3</sup> Une zone de fermes peut être supprimée avant l’expiration du délai de quinze ans si les moyens d’existence de l’entreprise agricole ne sont plus assurés, sous réserve des exigences liées à l’aménagement du territoire.
+
+<sup>4</sup> En cas de suppression, l’obligation de payer des redevances pour l’équipement technique mis en place, et dont tire profit la nouvelle zone, reste due. Le montant des redevances est déterminé en fonction de la nouvelle affectation.
+
+###### Art. 58 13. Zone d’extraction de matériaux
+
+<sup>1</sup> La zone d’extraction de matériaux est destinée à l’exercice de telles activités.
+
+<sup>2</sup> Les constructions et installations nécessaires à l’exploitation de la zone y sont autorisées.
+
+###### Art. 59 14. Zone de décharge
+
+<sup>1</sup> La zone de décharge est destinée à l’exercice de telles activités.
+
+<sup>2</sup> Les constructions et installations nécessaires à l’exploitation de la zone y sont autorisées.
+
+###### Art. 60 15. Zone de hameau
+
+<sup>1</sup> La zone de hameau est destinée au maintien de petites entités urbanisées situées hors de la zone à bâtir et prévues par le plan directeur cantonal conformément à l’article 33 OAT[^2].
+
+<sup>2</sup> Les activités autorisées et prescriptions applicables en zone de hameau sont définies dans le plan directeur cantonal.
+
+<sup>3</sup> La procédure prévue à l’article 98 est applicable par analogie aux projets de construction, de transformation ou de changement d’affectation en zone de hameau.
+
+## CHAPITRE VI : Dispositions particulières
+
+###### Art. 61 Zone réservée
+
+<sup>1</sup> Le Département et les communes sont compétents pour créer des zones réservées, dont le but est d’éviter les atteintes aux principes de l’aménagement du territoire (art. 27 LAT[^1]), eu égard notamment à la planification directrice ou à une modification de la législation.
+
+<sup>2</sup> Pour les zones réservées communales, la procédure prévue par les articles 41 à 45 s’applique. Le conseil communal est l’autorité compétente pour adopter la zone réservée communale.
+
+<sup>3</sup> Pour les zones réservées cantonales, l’article 16, alinéas 3 et suivants, s’applique. Le Département est l’autorité compétente pour adopter la zone réservée cantonale.
+
+<sup>4</sup> Une zone peut être déclarée réservée pour une durée n’excédant pas cinq ans. L’autorité compétente pour adopter la zone réservée peut prolonger ce délai de trois ans au plus.
+
+###### Art. 62 Mise en zone pour un projet particulier
+
+<sup>1</sup> Toute nouvelle mise en zone à bâtir liée à un projet particulier est soumise à la condition que les travaux de construction débutent dans les trois ans dès l’entrée en force de la décision d’approbation. Le Service du développement territorial peut prolonger le délai pour de justes motifs.
+
+<sup>2</sup> Si cette condition n’est pas remplie à l’échéance de ce délai, le bien-fonds retourne à son affectation antérieure, sans autre forme de procédure.
+
+<sup>3</sup> Le Service du développement territorial rend une décision constatatoire.
+
+TITRE TROISIEME : Construction
+
+## CHAPITRE PREMIER : Dispositions générales
+
+###### Art. 63 Assujettissement à permis de construire
+
+<sup>1</sup> Un permis de construire est requis pour :
+
+- a) toutes les constructions et installations conçues pour durer, qui ont un lien étroit avec le sol et sont propres à influencer l’affectation de celui-ci, que ce soit en modifiant sensiblement l’aspect du terrain, en chargeant les réseaux d’équipement ou en portant atteinte à l’environnement;
+- b) les changements d’affectation, les modifications importantes du terrain existant, les modifications importantes de tout ou partie de constructions et d’installations, la démolition de tout ou partie de constructions et installations, ainsi que l’exploitation de matériaux.
+
+<sup>2</sup> Les travaux soumis à permis de construire ne peuvent pas débuter avant d’avoir été autorisés par l’autorité compétente.
+
+###### Art. 64 Conditions générales d’octroi
+
+Le permis de construire est accordé aux conditions suivantes :
+
+- a) le projet est conforme aux prescriptions de droit public; et
+- b) il n’existe pas d’obstacles quant à la planification au sens des articles 87 et 88.
+
+###### Art. 65 Installations solaires
+
+<sup>1</sup> Aucun permis de construire n’est requis pour les installations solaires en toiture dans les cas prévus par la législation fédérale dans tous les types de zones, ainsi que pour les installations solaires en façade dans les zones d’activités, mixtes et d’habitation.
+
+<sup>2</sup> Dans ce cas, une annonce à l’autorité communale doit être effectuée par écrit au moins 30 jours avant le début des travaux.
+
+<sup>3</sup> L’autorité communale contrôle que l’installation solaire annoncée est bel et bien franche de permis de construire. Dans le cas contraire, elle invite le requérant à déposer une demande de permis de construire avant le début des travaux.
+
+<sup>4</sup> Les panneaux photovoltaïques doivent être installés en priorité sur les toits et les façades qui peuvent en accueillir.
+
+## CHAPITRE II : Prescriptions en matière de construction
+
+###### Art. 66 Dangers naturels
+
+Aucun bâtiment ou installation ne peut être construit dans les lieux où la vie et la propriété sont, d’expérience ou de manière prévisible, menacées par des chutes de pierres, des glissements de terrain, des éboulements, des inondations et d’autres dangers naturels.
+
+###### Art. 67 Equipement technique
+
+<sup>1</sup> L’équipement technique au sens de l’article 111 doit être assuré au plus tard lors de la mise en service de la construction ou de l’installation.
+
+<sup>2</sup> L'équipement doit être suffisant.
+
+###### Art. 68 Intégration
+
+Les constructions, installations et aménagements extérieurs doivent s’intégrer dans le paysage et les sites, et les surfaces non végétalisées doivent être justifiées par un usage spécifique. Des conditions et charges peuvent être imposées, ou la modification du projet exigée, dans le cadre de la procédure d’octroi du permis.
+
+###### Art. 69 Distances et alignements
+
+<sup>1</sup> Les nouvelles constructions ne doivent pas toucher les frontières nationales ou cantonales. Elles entraînent un ajustement des limites communales dans la mesure où elles les chevauchent.
+
+<sup>2</sup> Les distances et alignements à respecter par rapport à d'autres constructions et installations ou à des biens-fonds voisins sont fixés notamment dans les prescriptions communales.
+
+<sup>3</sup> Les distances à respecter par rapport à une route publique sont celles que prescrit la loi du 26 octobre 1978 sur la construction et l’entretien des routes[^7], à moins que des prescriptions communales n’en disposent autrement.
+
+<sup>4</sup> Sont réservées les distances et alignements prescrits par la législation spéciale, en particulier les distances par rapports aux voies ferrées, aux routes nationales et aux forêts.
+
+###### Art. 70 Ordre des constructions, forme architecturale
+
+<sup>1</sup> L’ordre des constructions, l’orientation, les dimensions, la densité et la forme architecturale sont régis par les prescriptions communales.
+
+<sup>2</sup> L’usage local s’applique lorsque les prescriptions communales ne contiennent aucune précision à cet égard.
+
+###### Art. 71 Stationnement 1. Principes
+
+<sup>1</sup> Lors de l’édification, de l’agrandissement ou du changement d’affectation d’une construction ou d’une installation, des cases de stationnement nécessaires pour les voitures de tourisme doivent être aménagées en nombre adéquat sur la même parcelle ou dans son voisinage immédiat.
+
+<sup>2</sup> En outre, des installations de stationnement pour les cycles, les cyclomoteurs et les motocycles doivent être aménagées en nombre suffisant.
+
+<sup>3</sup> L’accès, l’emplacement, les dimensions et l’aménagement des cases et des places de stationnement sont fixés en fonction des impératifs du trafic, de la protection de l’environnement bâti ainsi que de la sauvegarde du site et du paysage.
+
+<sup>4</sup> Les cases de stationnement pour les voitures de tourisme sont conçues, dans une proportion déterminée par le Gouvernement, de manière à permettre l’installation de bornes de recharge électrique.
+
+<sup>5</sup> Dans leurs plans spéciaux, les communes, les régions et le Canton prévoient, à proximité́ de la chaussée et en faveur du stationnement de courte durée, des cases de stationnement en nombre adéquat pour les voitures de tourisme ainsi que des places de stationnement en nombre suffisant pour les cycles, les cyclomoteurs et les motocycles.
+
+<sup>6</sup> Dans leur règlement sur les constructions ou dans un règlement spécial, les communes peuvent notamment :
+
+- a) ordonner, pour un secteur déterminé, soit la création d’installations collectives de stationnement, soit la participation à la construction et à l’utilisation de celles-ci;
+- b) prévoir le versement d’une taxe de remplacement lorsque le maître d’ouvrage est libéré de l’obligation d’aménager tout ou partie des cases de stationnement adéquates; le produit de cette taxe doit permettre d’assurer une offre de stationnement satisfaisante et favoriser la mobilité douce dans les centres; le Gouvernement précise l’affectation de cette taxe;
+- c) limiter ou interdire l’aménagement de cases de stationnement dans les secteurs où la circulation doit être réduite ou interdite ainsi que dans les lieux sensibles.
+
+###### Art. 72 2. Cases de stationnement
+
+On entend par case de stationnement une surface aménagée et délimitée destinée au stationnement d’un véhicule.
+
+###### Art. 73 3. Surface de stationnement
+
+On entend par surface de stationnement une surface constituée de plusieurs cases de stationnement ainsi que de l'accès à celles-ci.
+
+###### Art. 74 4. Ouvrage de stationnement collectif
+
+<sup>1</sup> On entend par ouvrage de stationnement collectif toute surface de stationnement non rattachée à un ou plusieurs bâtiments déterminés.
+
+<sup>2</sup> Un ouvrage de stationnement collectif ne peut être édifié que sur la base d’une étude du besoin démontrant la nécessité d’une telle installation dans le secteur concerné.
+
+###### Art. 75 5. Aire de stationnement
+
+<sup>1</sup> On entend par aire de stationnement une surface de stationnement, constituée de plusieurs cases de stationnement et de leurs accès, qui n’est pas intégrée à un bâtiment à plusieurs niveaux.
+
+<sup>2</sup> Une aire de stationnement ne peut dépasser en aucun cas 1 800 m2.
+
+<sup>3</sup> Tout excédent de surface de stationnement doit être intégré à un bâtiment à plusieurs niveaux.
+
+###### Art. 76 6. Dérogations
+
+<sup>1</sup> Les dérogations à l’article 71, alinéas 1, 2 et 4, sont du ressort de l'autorité qui délivre le permis de construire.
+
+<sup>2</sup> Pour le surplus, les articles 93 à 96 sont applicables.
+
+###### Art. 77 Végétalisation des aménagements extérieurs
+
+Sauf exceptions justifiées par une utilisation usuelle, les aménagements extérieurs sont constitués de surfaces perméables et végétalisées.
+
+###### Art. 78 Espaces de jeux et de détente
+
+<sup>1</sup> Lors de la construction d’ensembles d’habitations, des espaces de jeux et de détente sont aménagés par le maître de l’ouvrage.
+
+<sup>2</sup> Les exigences posées par l’article 77 sont applicables.
+
+<sup>3</sup> Lorsqu’elles aménagent des espaces de jeux et de détente, les communes peuvent demander des contributions aux propriétaires fonciers en proportion des avantages que ceux-ci en retirent.
+
+###### Art. 79 Sécurité, salubrité et entretien
+
+<sup>1</sup> Les constructions et installations doivent être réalisées de façon à ne mettre en danger ni les personnes ni les animaux ni les choses.
+
+<sup>2</sup> Les constructions et installations doivent être entretenues par leurs propriétaires afin d’assurer la sécurité et la salubrité publiques.
+
+<sup>3</sup> Les ouvrages mis sous protection doivent être entretenus par leurs propriétaires de manière à assurer la conservation des éléments à protéger.
+
+###### Art. 80 Barrières architecturales
+
+<sup>1</sup> Les constructions et installations nouvelles ouvertes au public ou destinées à l’habitation collective sont conçues en tenant compte des besoins des personnes en situation de handicap. Les bâtiments importants destinés à l’activité professionnelle doivent également tenir compte de ces besoins.
+
+<sup>2</sup> Lors de transformations importantes de constructions et installations existantes mentionnées à l’alinéa précédent, il doit également être tenu compte des besoins des personnes en situation de handicap.
+
+<sup>3</sup> Avec l’accord du Département, il peut être renoncé à l’application des mesures en faveur des personnes en situation de handicap lorsqu’il en résulte des exigences disproportionnées en regard de l’ouvrage à réaliser.
+
+###### Art. 81 Immissions
+
+Les constructions et installations ne doivent pas provoquer, pour le voisinage, des immissions contraires à l’affectation de la zone.
+
+###### Art. 81a
+
+La garde d'enfants à domicile est autorisée dans tous les logements situés en zone à bâtir. Elle n'est pas assimilable à une activité commerciale ou provoquant des nuisances.
+
+###### Art. 82 Normes de construction en matière d’énergie
+
+<sup>1</sup> Les constructions et installations doivent être conçues, exploitées et entretenues conformément aux prescriptions de la législation sur l’énergie.
+
+<sup>2</sup> Pour les rénovations de bâtiments existants, un dépassement de 20 cm au plus causé par l’isolation thermique ou par des installations destinées à améliorer l’utilisation des énergies renouvelables n’est pas pris en compte pour :
+
+- a) le calcul des distances;
+- b) le calcul des hauteurs du bâtiment;
+- c) le calcul de l’indice brut d’utilisation du sol maximal.
+
+<sup>3</sup> Les dispositions particulières en matière de protection du patrimoine et des sites construits demeurent réservées.
+
+## CHAPITRE III : Procédure relative au permis de construire
+
+###### Art. 83 Dépôt de la demande
+
+<sup>1</sup> La demande de permis de construire est adressée à l’autorité communale compétente selon les modalités définies dans le décret concernant le permis de construire[^5].
+
+<sup>2</sup> Le dossier de la demande est transmis à l'autorité communale au moyen de l’application pour la gestion de la procédure de permis de construire mise à disposition par l’Etat.
+
+###### Art. 84 Examen de la demande 1. En général
+
+<sup>1</sup> L’examen de la demande de permis de construire est effectuée selon les modalités définies dans le décret concernant le permis de construire[^5].
+
+<sup>2</sup> Les autorités ont l’obligation de traiter les dossiers au moyen de l’application pour la gestion de la procédure de permis de construire.
+
+###### Art. 85 2. Dans les zones d’activités d’intérêt cantonal
+
+<sup>1</sup> L’examen des demandes de permis de construire dans les zones d’activités d’intérêt cantonal est accéléré selon les modalités définies dans le décret concernant le permis de construire[^5].
+
+<sup>2</sup> Le Gouvernement peut également préciser l’organisation administrative dans une directive.
+
+###### Art. 86 Dépôt public, oppositions
+
+<sup>1</sup> Les demandes de permis et de dérogation doivent être déposées publiquement conformément aux dispositions du décret concernant le permis de construire[^5].
+
+<sup>2</sup> L’opposition, écrite et motivée, est déposée auprès de l’autorité communale compétente. La qualité pour faire opposition est définie à l’article 42, alinéa 1.
+
+<sup>3</sup> En procédure d’opposition, le requérant supporte les frais relatifs à la séance de conciliation, à moins que l'opposition soit manifestement irrecevable ou manifestement infondée, auquel cas ceux-ci sont mis à la charge de l'opposant.
+
+###### Art. 87 Droit applicable 1. Règles
+
+<sup>1</sup> La décision concernant la demande de permis est prise conformément au droit en vigueur au moment où celle-ci a été présentée.
+
+<sup>2</sup> Sont réservées les dispositions ci-après :
+
+- a) si, au moment de son dépôt, la demande de permis est contraire à des prescriptions ou des plans faisant l’objet d’un dépôt public, la procédure de permis est suspendue; est applicable l’article 88, alinéa 2, lettres c et d;
+- b) si une demande a été présentée compte tenu de nouvelles prescriptions prévues, la décision est prise en vertu de celles-ci, une fois qu’elles ont été approuvées.
+
+###### Art. 88 2. Cas particuliers
+
+<sup>1</sup> Si l’objet de la demande de permis de construire porte atteinte à des intérêts publics importants, en particulier à l’aménagement communal, l’autorité communale peut suspendre la procédure en formant opposition.
+
+<sup>2</sup> Il y a lieu d’appliquer dès lors les dispositions suivantes :
+
+- a) dans les six mois qui suivent la suspension, la commune déposera publiquement les prescriptions utiles ou une zone réservée (art. 61);
+- b) pour l’élaboration d’un plan d’affectation, ou si l’importance du projet l’exige, le Service du développement territorial peut prolonger ce délai d’un an au plus;
+- c) la commune adopte ensuite les nouvelles prescriptions et les soumet pour approbation au Service du développement territorial; à la demande du requérant, le Service du développement territorial peut impartir à la commune un délai convenable à cet effet;
+- d) si la commune n’observe pas les délais, ou que les nouvelles prescriptions ne sont pas approuvées, la décision concernant la demande de permis est prise en vertu du droit en vigueur.
+
+<sup>3</sup> Le Département peut suspendre la procédure en formant opposition en vue de sauvegarder les intérêts importants de l’aménagement cantonal; l’alinéa 2 est applicable par analogie.
+
+###### Art. 89 Coordination
+
+<sup>1</sup> L’autorité compétente pour l’octroi du permis de construire recueille les autorisations spéciales et les préavis.
+
+<sup>2</sup> S’il apparaît que des autorisations ou des préavis divergent dans un domaine connexe, l’autorité compétente pour l’octroi du permis de construire peut provoquer un réexamen des autorisations et préavis en cause.
+
+###### Art. 90 Décision, opposition
+
+<sup>1</sup> Après avoir procédé à une pesée des intérêts, l’autorité compétente pour délivrer le permis rend une décision unique portant sur la demande de permis et incluant les autorisations spéciales et les dérogations éventuelles. Le cas échéant, elle statue sur les oppositions.
+
+<sup>2</sup> Seule cette décision peut faire l’objet d’une opposition conformément aux articles 94 et suivants du Code de procédure administrative[^8].
+
+<sup>3</sup> La voie de l’opposition n’est cependant ouverte que lorsque le projet n’a pas donné lieu à des oppositions au sens de l’article 86 ou lorsque celles-ci ont toutes été retirées au moment où l’autorité a statué.
+
+###### Art. 91 Recours
+
+<sup>1</sup> Si l’opposition au sens de l’article 90, alinéa 2, est rejetée ou lorsque la voie de l’opposition n’a pas été ouverte sur la base de cette disposition, la décision peut être portée, par voie de recours, devant le juge administratif.
+
+<sup>2</sup> Ont qualité pour recourir devant le juge administratif le requérant, les opposants et l’autorité communale compétente dont l’avis n’a pas été suivi par l’autorité qui a délivré le permis.
+
+<sup>3</sup> Le juge administratif et la Cour administrative peuvent revoir l’opportunité de la décision.
+
+###### Art. 92 Révocation d’un permis
+
+<sup>1</sup> Un permis de construire peut être révoqué par l'autorité qui l'a accordé si un intérêt public prépondérant le justifie.
+
+<sup>2</sup> Le Département peut également en ordonner la révocation, après avoir entendu ladite autorité.
+
+<sup>3</sup> Si les travaux de construction ont déjà commencé, la révocation n’est admise que :
+
+- a) si des intérêts publics impérieux l’exigent; demeure réservé le dédommagement du propriétaire, les dispositions concernant l’expropriation matérielle étant applicables par analogie (art. 123 et suivants);
+- b) si le requérant a obtenu le permis en induisant l’autorité en erreur.
+
+<sup>4</sup> La décision portant révocation est applicable immédiatement; elle peut être attaquée au même titre que les décisions concernant le permis.
+
+###### Art. 93 Dérogations 1. Principe
+
+<sup>1</sup> Des dérogations à certaines prescriptions peuvent être autorisées, pour autant qu’elles ne portent pas atteinte à un intérêt public et que des circonstances particulières le justifient.
+
+<sup>2</sup> Les dérogations ne doivent pas non plus léser des intérêts importants de voisins, à moins que cette atteinte ne puisse être pleinement compensée par un dédommagement (compensation des charges selon les art. 101 et 102).
+
+<sup>3</sup> La demande de dérogation motivée doit être jointe à la demande de permis. Il n’est entré en matière sur les demandes de dérogation présentées après coup que si le retard est motivé.
+
+###### Art. 94 2. Compétence
+
+<sup>1</sup> Les dérogations à la réglementation communale sur les constructions sont accordées par l’autorité communale compétente. En cas d’octroi, les dérogations sont soumises à la ratification du Service du développement territorial.
+
+<sup>2</sup> Les dérogations aux prescriptions cantonales sont accordées par le Département.
+
+###### Art. 95 3. Constructions et installations facilement amovibles et affectations transitoires
+
+<sup>1</sup> En dérogation aux prescriptions du droit public relatives aux constructions, l’autorité qui délivre le permis peut autoriser des constructions et des installations provisoires et des affectations transitoires.
+
+<sup>2</sup> L’autorisation peut être révoquée en tout temps.
+
+###### Art. 96 4. Réserves; mention au registre foncier
+
+<sup>1</sup> La dérogation peut être accordée pour une durée déterminée ou sous réserve d’une révocation en tout temps; elle peut être liée à des conditions ou à des charges.
+
+<sup>2</sup> A l’expiration du délai ou en cas de révocation, le propriétaire doit enlever immédiatement la construction ou l’installation autorisée. Il n’a droit à aucune indemnité.
+
+<sup>3</sup> L’autorité qui accorde la dérogation peut faire mentionner au registre foncier la limitation de la durée, la réserve de révocation et l’exclusion de prétentions à indemnité pour plus-value (revers d’enlèvement et de plus-value).
+
+###### Art. 97 Autorisations hors de la zone à bâtir 1. En général
+
+Les conditions d’octroi d’autorisations de construire hors de la zone à bâtir sont régies par la loi fédérale sur l’aménagement du territoire[^1].
+
+###### Art. 98 2. Compétences
+
+<sup>1</sup> Sous réserve des alinéas 2 à 3, le Service du développement territorial est compétent pour décider si les projets de construction situés hors de la zone à bâtir sont conformes à l’affectation de la zone ou si une dérogation peut être accordée.
+
+<sup>2</sup> En zone agricole, le Service de l’économie rurale est compétent pour décider si les projets de construction sont conformes à l’affectation de la zone.
+
+<sup>3</sup> Dans l’aire forestière, dans les périmètres de protection de la nature et dans les périmètres réservés aux eaux, l’Office de l’environnement est compétent pour décider si les projets de construction sont conformes à l’affectation de la zone ou si une dérogation peut être accordée.
+
+###### Art. 99 3. Mention au registre foncier
+
+L’autorité compétente au sens de l’article 98 ordonne dans sa décision la mention au registre foncier des conditions auxquelles est subordonné l’octroi de l'autorisation, ainsi que des autres restrictions au droit de propriété.
+
+###### Art. 100 4. Constructions et installations dignes d’être protégées
+
+Les constructions et installations jugées dignes d’être protégées et dont le changement d’affectation peut être autorisé au sens du droit fédéral doivent avoir été préalablement placées sous protection. Celle-ci peut résulter :
+
+- a) du plan d’affectation; ou
+- b) d’une décision prise en vertu de la législation sur la conservation des monuments historiques.
+
+###### Art. 101 Compensation des charges 1. Notion
+
+<sup>1</sup> Le propriétaire foncier qui tire profit d’un avantage particulier accordé à la suite d’une dérogation ou de toute autre mesure s’écartant des prescriptions communales sur les constructions doit dédommager le voisin si ce dernier subit un préjudice notable.
+
+<sup>2</sup> Est astreint à la compensation des charges celui qui, au moment où la décision sur le permis de construire a été rendue en dernière instance, est le propriétaire du bien-fonds ou, si la construction a été érigée en droit de superficie, le titulaire de ce droit.
+
+<sup>3</sup> La prétention à la compensation des charges est garantie par une hypothèque légale, conformément à l’article 88 de la loi d’introduction du Code civil suisse du 9 novembre 1978[^9].
+
+###### Art. 102 2. Procédure
+
+<sup>1</sup> L’avantage particulier au sens de l’article 101 est signalé lors du dépôt public ou communiqué par un avis spécial aux voisins concernés, qui sont invités à présenter à l’autorité désignée d’éventuelles requêtes à titre de compensation des charges dans le délai d’opposition ou dans un délai particulier indiqué dans l’avis.
+
+<sup>2</sup> L’autorité qui délivre le permis notifie sa décision, dès l’entrée en vigueur, aux personnes qui ont annoncé une requête à titre de compensation des charges et les avise qu’elles peuvent, dans les 90 jours, déposer auprès du juge administratif une demande en compensation des charges.
+
+<sup>3</sup> Le droit à la compensation des charges est périmé :
+
+- a) lorsqu’il n’a pas été annoncé dans les délais, pour autant que l’avis de dépôt public ou l’avis de l’autorité locale aient contenu une commination de péremption;
+- b) quand le délai pour déposer la demande auprès du juge administratif n’a pas été observé.
+
+###### Art. 103 Application pour la gestion de la procédure de permis de construire
+
+<sup>1</sup> L’Etat crée et exploite l’application pour la gestion de la procédure de permis de construire en tenant compte des besoins des usagers et des autorités intervenant dans la procédure.
+
+<sup>2</sup> Les communes supportent leurs frais d’équipement et de connexion.
+
+<sup>3</sup> L’application est mise à la disposition des communes moyennant une redevance dont le tarif est arrêté par le Gouvernement de manière à assurer la couverture des coûts.
+
+<sup>4</sup> Le montant de cette redevance peut être répercuté sur l’émolument perçu pour l’octroi du permis de construire.
+
+## CHAPITRE IV : Police des constructions
+
+###### Art. 104 Compétence
+
+<sup>1</sup> La police des constructions est exercée par l’autorité communale compétente. Sont réservées les attributions des législations spéciales.
+
+<sup>2</sup> Le Service du développement territorial exerce la surveillance de la police des constructions et de l’exécution de la législation fédérale sur les résidences secondaires.
+
+<sup>3</sup> En cas de nécessité, les organes de la police cantonale et de la police communale sont à la disposition des autorités.
+
+<sup>4</sup> Les communes peuvent collaborer entre elles afin d’assurer les tâches de la police des constructions.
+
+###### Art. 105 Tâches
+
+<sup>1</sup> L’autorité de police des constructions arrête les mesures nécessaires à l’application de la présente loi ainsi que des prescriptions et décisions fondées sur elle.
+
+<sup>2</sup> Il lui incombe en particulier de :
+
+- a) contrôler le respect des prescriptions en matière de construction et des conditions et charges liées au permis de construire, lors de la réalisation des projets;
+- b) rétablir l’état conforme à la loi lorsque des travaux sont exécutés de façon illicite ou que les prescriptions sur la construction ou les conditions et charges sont violées ultérieurement;
+- c) faire supprimer les perturbations de l’ordre public dues à des constructions et installations inachevées, mal entretenues ou de toute autre manière contraires aux dispositions légales.
+
+###### Art. 106 Rétablissement de l’état conforme à la loi
+
+<sup>1</sup> Lorsque des travaux de construction sont exécutés sans permis ou en violation des dispositions de celui-ci, l’autorité de police des constructions ordonne la suspension, totale ou partielle, des travaux. Elle peut interdire l’utilisation des bâtiments ou installations illicites. Ces décisions sont immédiatement exécutoires.
+
+<sup>2</sup> Si le vice peut être éventuellement corrigé par un permis délivré ultérieurement, l’autorité de police des constructions impartit au propriétaire ou au titulaire du droit de superficie un délai pour présenter une demande de permis ou de modification en cours de travaux en l’informant que, si cette demande n’est pas présentée dans ce délai, elle ordonnera le rétablissement de l’état conforme à la loi.
+
+<sup>3</sup> S’il apparaît d’emblée que le vice ne peut pas être corrigé par une autorisation délivrée ultérieurement, ou si la demande n’est pas présentée conformément à l’alinéa 2 ci-dessus, ou si enfin elle est refusée, l’autorité de police des constructions impartit au propriétaire ou au titulaire du droit de superficie un délai approprié en vue d’éliminer ou de modifier les constructions ou parties de constructions édifiées de manière illicite sous commination de l’exécution par substitution.
+
+<sup>4</sup> En zone à bâtir, à l’expiration d’un délai de cinq ans à compter de la date de l’achèvement des travaux illicites, le rétablissement de l’état conforme à la loi ne peut être exigé que s’il est dicté par des intérêts publics impérieux. Le délai de cinq ans est suspendu dès le moment où l’autorité de police des constructions a notifié une décision en matière de police des constructions, jusqu’au moment où la procédure se termine.
+
+###### Art. 107 Recours
+
+<sup>1</sup> Les décisions prises en vertu des articles 105 et 106 sont susceptibles d’opposition puis de recours.
+
+<sup>2</sup> En cas de rejet de l’opposition ou du recours, un nouveau délai est imparti, dans la décision sur opposition ou dans l’arrêt, pour l’exécution des mesures qui avaient été ordonnées.
+
+###### Art. 108 Mesures provisionnelles
+
+En cas de danger imminent et sérieux pour des personnes ou des biens importants, l’autorité de police des constructions agit sans procédure préalable.
+
+###### Art. 109 Exécution par substitution
+
+<sup>1</sup> Lorsque les mesures n’ont pas été exécutées dans les délais ou ne l’ont pas été selon les prescriptions, l’autorité de police des constructions les fait exécuter par des tiers aux frais de l’assujetti.
+
+<sup>2</sup> Ces frais sont garantis par une hypothèque légale, conformément à l’article 88 de la loi d’introduction du Code civil suisse[^9].
+
+###### Art. 110 Sanctions pénales
+
+<sup>1</sup> Est passible d’une amende de 1 000 francs au moins à 100 000 francs au plus :
+
+- a) quiconque, en qualité de responsable, exécute ou fait exécuter un projet de construction sans permis, en violation des dispositions d’un permis ou des conditions et réserves dont il est assorti;
+- b) quiconque n’observe pas les ordres exécutoires de la police des constructions;
+- c) quiconque contrevient de toute autre manière aux dispositions de la présente loi ou de ses dispositions d'exécution.
+
+<sup>2</sup> Le montant de l’amende peut être réduit au-dessous de 1 000 francs dans les cas de peu de gravité.
+
+<sup>3</sup> Le montant de l’amende peut être porté à 300 000 francs au plus dans les cas graves, notamment en cas de :
+
+- a) réalisation d’un projet malgré le refus de permis de construire;
+- b) récidive;
+- c) travaux illicites réalisés sur un bâtiment ou dans un paysage protégés.
+
+<sup>4</sup> Une amende de 2 000 francs au minimum est prononcée à l’encontre de quiconque ne dépose pas la demande de permis de construire dans le délai imparti par l’autorité compétente.
+
+<sup>5</sup> Une amende de 4 000 francs au minimum est prononcée à l’encontre de quiconque poursuit les travaux ou continue d’utiliser un bâtiment ou une installation lorsqu’un ordre d’arrêt ou une interdiction d’utiliser le bâtiment ou l’installation lui a été signifié.
+
+<sup>6</sup> Une amende de 6 000 francs au minimum est prononcée à l’encontre de quiconque n’exécute pas la remise en état des lieux dans le délai imparti par l’autorité compétente.
+
+<sup>7</sup> Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en nom collectif ou en commandite, celle-ci répond solidairement des amendes, des émoluments et des frais; en procédure pénale, elle a les droits d’une partie.
+
+<sup>8</sup> La poursuite pénale incombe aux autorités de la justice pénale.
+
+<sup>9</sup> L’autorité de police des constructions est habilitée à dénoncer auprès du ministère public les infractions qu’elle constate.
+
+<sup>10</sup> L’Etat, les associations intercommunales de droit public et les communes dont les prescriptions et décisions ont été enfreintes peuvent exercer en procédure pénale les droits d’une partie.
+
+<sup>11</sup> Pour les amendes infligées sur dénonciation d’une autorité communale, le produit net encaissé par l’Etat est rétrocédé à la commune concernée.
+
+TITRE QUATRIEME : Equipement, remembrement, libération de servitudes, expropriation, droit d’emption, compensation et financement
+
+## CHAPITRE PREMIER : Equipement technique de la zone à bâtir
+
+###### Art. 111 Définition
+
+<sup>1</sup> L’équipement technique est défini par l’article 19 LAT[^1].
+
+<sup>2</sup> L’équipement technique de base est constitué par les routes principales et collectrices, les réseaux de mobilité douce principaux, les collecteurs principaux d’eaux usées, ainsi que par les réseaux principaux de distribution d’eau, d’énergie et de télécommunications.
+
+<sup>3</sup> L’équipement technique de détail est constitué par les routes de desserte, les réseaux de mobilité douce de quartier, les collecteurs secondaires d’eaux usées, ainsi que par les réseaux secondaires de distribution d’eau, d’énergie et de télécommunications.
+
+<sup>4</sup> Les équipements de raccordement privés, tels qu’accès, chemins, collecteurs d’égouts, conduites de distribution d’eau et d’énergie, réseau de télécommunications, relient un bien-fonds au réseau d’équipement public. La commune peut mettre des conditions à leur réalisation. Ces équipements sont construits et entretenus par leurs propriétaires et à leurs frais.
+
+<sup>5</sup> En principe, la réalisation de l’équipement technique nécessite un plan spécial, celle des raccordements privés un permis de construire.
+
+###### Art. 112 Réalisation des équipements
+
+<sup>1</sup> Les communes réalisent les installations d’équipement technique de base et de détail, y compris sur les fonds privés, sur la base du programme d’équipement.
+
+<sup>2</sup> Si la commune n’équipe pas les zones à bâtir dans les délais prévus, elle doit, par convention écrite, permettre aux propriétaires fonciers d’équiper eux-mêmes leur terrain selon les plans approuvés par elle ou les autoriser à lui avancer les frais des équipements. Avant l’échéance des délais, la commune peut procéder de même à l’égard des propriétaires fonciers qui en font la demande.
+
+<sup>3</sup> Lorsque les terrains ne sont équipés ni par la commune ni par les propriétaires à l’échéance du délai prévu, l’article 26, alinéa 4, est applicable.
+
+<sup>4</sup> Une fois achevées, les installations d’équipement technique de base et de détail deviennent de plein droit propriété de la commune qui doit en assurer l’entretien, à moins qu’une convention n’en dispose autrement. Le conseil communal constate le transfert de propriété dans une décision qu’il notifie aux anciens propriétaires. Lorsque la décision a acquis force obligatoire, il fait inscrire la nouvelle situation juridique au registre foncier.
+
+###### Art. 113 Contribution des propriétaires fonciers à l’équipement 1. Principe
+
+<sup>1</sup> Les propriétaires fonciers bénéficiaires de l’équipement technique sont tenus de participer aux frais d’équipement. La perception des contributions se fait sur la base d’un règlement communal ou, à défaut, en application du décret concernant les contributions des propriétaires fonciers[^10].
+
+<sup>2</sup> Le règlement communal peut prévoir une contribution selon le principe :
+
+- a) de la couverture des frais effectifs et en fonction des avantages retirés; la contribution est exigible dès que le propriétaire peut faire usage de l’équipement considéré; dans ce cas, le décret concernant les contributions des propriétaires fonciers[^10] est applicable; ou
+- b) de la taxe d’équipement calculée sur la base des plans directeurs proportionnellement à la valeur officielle du bâtiment ou de l’installation, le taux étant modulé en fonction des conditions particulières du lieu; la taxe est exigible au plus tôt lors de l’octroi du permis de construire; le montant est versé au fonds communal d’équipement dont la dotation doit respecter le principe de la couverture des frais effectifs d’équipement, à l’exclusion de l’entretien courant.
+
+###### Art. 114 2. Part des frais
+
+<sup>1</sup> La participation des propriétaires fonciers bénéficiaires de l’équipement technique est comprise entre :
+
+- a) 80% et 100% des frais effectifs pour l’équipement de détail;
+- b) 30% et 80% des frais effectifs pour l’équipement de base.
+
+<sup>2</sup> Dans des cas exceptionnels, il est possible de renoncer à toute forme de participation du propriétaire foncier bénéficiaire de l’équipement technique.
+
+<sup>3</sup> La part des frais d'équipement incombant aux propriétaires fonciers bénéficiaires de l’équipement technique doit être fixée dans la procédure d’aménagement et est précisée dans la décision d’ouverture de crédit rendue par l’organe communal compétent.
+
+###### Art. 115 Contribution des propriétaires fonciers aux ouvrages publics 1. Principe
+
+<sup>1</sup> Les propriétaires fonciers peuvent être astreints, par le règlement communal ou en vertu du règlement d’organisation d’un syndicat de communes, à verser une contribution en vue de couvrir les dépenses faites pour les ouvrages et mesures d’intérêt public qui leur valent un avantage particulier. La contribution doit être proportionnelle à l’avantage retiré.
+
+<sup>2</sup> Le mode de contribution est fixé par le décret concernant les contributions des propriétaires fonciers[^10].
+
+###### Art. 116 2. Litiges
+
+Les litiges relatifs à l’équipement du terrain à bâtir sont du ressort du juge administratif.
+
+## CHAPITRE II : Remembrement de terrains à bâtir
+
+###### Art. 117
+
+Lorsque l’adoption, la réalisation ou la modification d’un plan l’exige, il convient de procéder au remembrement de terrains à bâtir selon les modalités définies dans le décret concernant le remembrement de terrains à bâtir[^11].
+
+## CHAPITRE III : Libération de servitudes
+
+###### Art. 118 Principe
+
+Sous réserve de la loi du 26 octobre 1978 sur l’expropriation[^12], les servitudes ci-après seront supprimées ou transférées :
+
+- a) les servitudes contraires à des prescriptions impératives en matière de construction;
+- b) les servitudes qui font obstacle à une utilisation rationnelle du sol dans l’intérêt public, sans qu’un intérêt suffisant du propriétaire du fonds dominant le justifie.
+
+###### Art. 119 Procédure
+
+<sup>1</sup> Le conseil communal rend une décision de libération ou de transfert, qui est notifiée aux propriétaires concernés et qui peut être attaquée par voie de recours devant la Cour administrative.
+
+<sup>2</sup> Le propriétaire du fonds dominant doit être indemnisé selon les principes de la législation en matière d’expropriation. Le propriétaire du fonds servant est tenu de payer une contribution correspondant à l’avantage qu’il retire. En cas de litige, le juge administratif statue.
+
+<sup>3</sup> La libération ou le transfert entre légalement en vigueur dès le paiement de l’indemnité.
+
+## CHAPITRE IV : Expropriation et restriction de la propriété
+
+###### Art. 120 Application de la loi sur l’expropriation
+
+La loi sur l’expropriation[^12] est applicable en matière d’expropriation formelle ou matérielle, pour autant que la présente loi ne contienne pas de prescriptions complémentaires ou contraires.
+
+###### Art. 121 Expropriation formelle 1. Droit d’expropriation
+
+<sup>1</sup> L’approbation d’un plan d’affectation confère à l’Etat ou à la commune le droit d’exproprier pour cause d’utilité publique tous les droits immobiliers que les tiers ont sur les terrains frappés par ce plan.
+
+<sup>2</sup> Sont déclarés d’utilité publique :
+
+- a) les zones d’utilité publique;
+- b) les zones vertes désignées comme d’utilité publique dans le plan;
+- c) les installations importantes servant à l’approvisionnement, à l’évacuation, aux télécommunications;
+- d) les voies de communication et places, voies cyclables, chemins piéton et chemins de randonnée pédestre le long des cours d’eau;
+- e) les zones d’activités d’intérêt cantonal;
+- f) les cours d’eau et les ouvrages permettant leur franchissement;
+- g) les zones d’implantation d’espèces animales ou végétales protégées ou menacées de disparition;
+- h) les secteurs stratégiques ou caractéristiques du paysage désignés par le plan comme devant être renouvelés ou restructurés;
+- i) les secteurs destinés à maintenir ou à construire des logements à loyers modérés.
+
+###### Art. 122 2. Expropriant
+
+<sup>1</sup> Le droit d’expropriation appartient à la collectivité qui adopte les plans impliquant le droit d’expropriation.
+
+<sup>2</sup> La collectivité peut déléguer son droit d’expropriation à ceux qui, de plein droit, sont autorisés à réaliser le projet.
+
+###### Art. 123 Expropriation matérielle 1.Notion
+
+<sup>1</sup> Les restrictions à la propriété résultant des plans fondent le droit à indemnisation si, par leurs effets, elles équivalent à une expropriation.
+
+<sup>2</sup> L’indemnité est due par la collectivité qui a décidé les restrictions.
+
+###### Art. 124 2. Installation d’équipement
+
+<sup>1</sup> Le fait qu’un plan prévoie une installation d’équipement ne justifie, en règle générale, aucune indemnisation au titre de l’expropriation matérielle.
+
+<sup>2</sup> A l’expiration d’un délai de dix ans à compter de l’entrée en vigueur du plan, le propriétaire foncier, dont les intérêts seraient manifestement lésés par la durée de la réalisation du plan, peut exiger de la collectivité :
+
+- a) qu’elle acquière la surface affectée à la réalisation du plan ou fasse en sorte que l’expropriant l’acquière; ou
+- b) qu’elle libère cette surface par l’abrogation ou la modification du plan.
+
+###### Art. 125 3. Restitution
+
+<sup>1</sup> Si la restriction à la propriété est supprimée ultérieurement ou que les effets qui avaient entraîné l’obligation d’indemniser cessent d’exister, le propriétaire foncier est tenu à une restitution proportionnelle.
+
+<sup>2</sup> La collectivité fera mentionner au registre foncier l’obligation de restituer.
+
+<sup>3</sup> Les litiges concernant l’étendue de l’obligation de restituer sont du ressort du juge administratif.
+
+###### Art. 126 Prescription de l’action en indemnité
+
+<sup>1</sup> L’action en paiement d’une indemnité se prescrit par cinq ans à compter de la date de l’entrée en vigueur du plan ou du règlement.
+
+<sup>2</sup> Les règles du Code des obligations[^13] concernant l’interruption de la prescription sont applicables.
+
+###### Art. 127 Droit de préemption 1. But, notion
+
+Le canton ou les communes peuvent exercer un droit de préemption en présence d’un intérêt public, notamment lorsqu’ils entendent prendre une mesure dans les domaines décrits à l’article 121.
+
+###### Art. 128 2. Inscription
+
+<sup>1</sup> L’autorisation d’inscrire un droit de préemption est donnée par le juge administratif sur requête motivée de la commune ou du département concerné. Le juge statue après avoir entendu le propriétaire foncier.
+
+<sup>2</sup> Le propriétaire dispose d’un droit de recours à la Cour administrative.
+
+<sup>3</sup> Sur communication de la décision définitive, le conservateur annote au registre foncier le droit de préemption et en informe le propriétaire concerné.
+
+###### Art. 129 3. Avis, option
+
+<sup>1</sup> Le propriétaire qui entend aliéner un immeuble grevé du droit de préemption doit en aviser le titulaire, au plus tard dès le dépôt de l’acte au registre foncier. Il lui communique simultanément une copie certifiée conforme de cet acte.
+
+<sup>2</sup> Dans un délai de 45 jours à compter de la date de dépôt de l’acte au registre foncier, le titulaire du droit notifie à l’intéressé :
+
+- a) soit sa décision de renoncer à l’exercice du droit de préemption;
+- b) soit sa décision d’acquérir aux conditions et prix fixés;
+- c) soit son offre d’acquérir aux conditions et prix fixés par lui, en rendant attentif l’intéressé qu’à défaut d’acceptation de cette offre, il se réserve le droit de recourir, si les conditions légales sont réunies, à la procédure d’expropriation conformément à l’article 121.
+
+<sup>3</sup> A défaut d’option dans le délai indiqué à l’alinéa 2, le titulaire est censé avoir renoncé à l’exercice de son droit de préemption.
+
+<sup>4</sup> Le propriétaire contre qui un droit de préemption a été exercé dispose d’un droit de réméré. Les articles 24 et suivants de la loi sur l’expropriation[^12] sont réservés.
+
+###### Art. 130 Restrictions d’importance secondaire 1. Principes
+
+<sup>1</sup> Les mesures énumérées ci-après, prises par la collectivité compétente ou par l’entreprise qu’elle a mandatée, sont des restrictions à la propriété d’importance secondaire qui doivent être tolérées :
+
+- a) les actes nécessaires à l’établissement des plans, tels que les passages, levés de plans, mensurations et études du sol;
+- b) l’établissement sur des terrains privés de signaux de circulation, de panneaux de signalisation pour des installations publiques de tout genre, de prises d’eau, de dispositifs d’éclairage, d’horloges publiques, etc.;
+- c) la pose de conduites et canalisations à l’emplacement des futures routes avant l’acquisition du terrain.
+
+<sup>2</sup> Le propriétaire foncier doit être informé en temps utile. Il convient d’éviter de porter inutilement atteinte aux lieux et, dans la mesure du possible, il est tenu compte des demandes justifiées présentées par les propriétaires fonciers quant à l’emplacement et au genre de ces dispositifs.
+
+<sup>3</sup> Les dégâts causés aux biens et aux cultures font l’objet d’un dédommagement. De même, un droit à indemnité existe en cas d’entrave considérable et manifeste faite à l’utilisation ou à l’exploitation du bien-fonds.
+
+###### Art. 131 2. Litiges
+
+Le juge administratif statue sur tous les litiges pouvant résulter des dispositions de l’article 130, sous réserve de recours à la Cour administrative.
+
+## CHAPITRE V : Droit d’emption
+
+###### Art. 132 Disponibilité des zones à bâtir
+
+<sup>1</sup> Les biens-fonds et parties de bien-fonds affectés à la zone à bâtir doivent être utilisés conformément à leur affectation dans les six ans dès la réalisation de l’équipement technique du quartier. Le Service du développement territorial peut prolonger ce délai pour de justes motifs.
+
+<sup>2</sup> Si les biens-fonds et parties de bien-fonds ne sont pas construits dans ce laps de temps, la commune dispose d’un droit d’emption légal à la valeur vénale sur tout ou partie de la surface concernée, pour autant que l’intérêt public prime l’intérêt privé. Lorsque la commune souhaite faire usage de son droit, elle rend une décision.
+
+<sup>3</sup> Si les biens-fonds et parties de bien-fonds non construits se situent en dehors du milieu bâti et ne sont pas nécessaires à la construction dans les quinze ans à venir, la commune les réaffecte à la zone agricole.
+
+<sup>4</sup> Pour augmenter davantage la disponibilité des zones à bâtir, la commune peut conclure des contrats de droit administratif avec les propriétaires qui fixent un droit d’emption en faveur de la commune dans un délai plus bref que celui prévu à l’alinéa 1. Ce droit d’emption est mentionné au registre foncier.
+
+###### Art. 133 Constructions à l’abandon
+
+<sup>1</sup> Les biens-fonds construits doivent être utilisés conformément à leur affectation et régulièrement entretenus par les propriétaires.
+
+<sup>2</sup> Si les bâtiments sont laissés à l’abandon pendant plus de six ans, la commune dispose d’un droit d’emption légal à la valeur vénale sur les biens-fonds concernés, pour autant que l’intérêt public prime l’intérêt privé. Lorsque la commune souhaite faire usage de son droit, elle rend une décision.
+
+###### Art. 134 Friches urbaines, industrielles et artisanales
+
+<sup>1</sup> La réhabilitation ou la reconversion des friches urbaines, industrielles ou artisanales est encouragée.
+
+<sup>2</sup> La commune dispose d’un droit d’emption légal à la valeur vénale sur les biens-fonds et parties de biens-fonds qui accueillent des friches urbaines, industrielles ou artisanales, pour autant que l’intérêt public prime l’intérêt privé et que la friche soit identifiée dans un secteur de développement du plan directeur communal. Lorsque l’autorité compétente souhaite faire usage de son droit, elle rend une décision.
+
+<sup>3</sup> Si la commune ne fait pas usage de son droit d’emption légal, l’Etat peut exercer ce droit, pour autant que l’intérêt public prime l’intérêt privé et que la friche soit identifiée dans un secteur de développement du plan directeur cantonal. Lorsque l’autorité cantonale compétente souhaite faire usage de son droit, elle rend une décision.
+
+## CHAPITRE VI : Compensation
+
+###### Art. 135 Principe
+
+Les avantages et les inconvénients majeurs qui résultent de mesures d’aménagement font l'objet d’une compensation.
+
+###### Art. 136 Avantage
+
+<sup>1</sup> L’augmentation de la valeur d’un bien-fonds est réputée constituer un avantage majeur lorsqu’elle résulte :
+
+- a) de l’affectation du bien-fonds à la zone à bâtir;
+- b) d’un changement d’affectation ou d’une augmentation des possibilités d’utilisation à l’intérieur de la zone à bâtir.
+
+<sup>2</sup> La plus-value est la différence entre la valeur vénale estimée du bien-fonds avec et sans la mesure d’aménagement. Lorsque plusieurs biens-fonds bénéficiant de la mesure d’aménagement appartiennent à un même propriétaire, la plus-value est calculée sur l’ensemble desdits biens-fonds.
+
+###### Art. 137 Contribution 1. Principe et taux
+
+<sup>1</sup> En cas de plus-value, l’Etat perçoit une contribution qui se monte à :
+
+- a) 30 % de la plus-value lorsque celle-ci résulte de l’affectation du bien-fonds à la zone à bâtir;
+- b) 20 % de la plus-value lorsque celle-ci résulte d’un changement d’affectation ou d’une augmentation des possibilités d’utilisation à l’intérieur de la zone à bâtir.
+
+<sup>2</sup> Le Gouvernement fixe le montant de la plus-value en-deçà duquel aucune contribution n’est perçue.
+
+###### Art. 137a
+
+<sup>1</sup> Sous réserve d'un changement de débiteur au sens de l'article 137b, la contribution est due par le propriétaire du bien-fonds au moment où la mesure d'aménagement entre en force.
+
+<sup>2</sup> Les collectivités publiques et leurs établissements ne sont pas assujettis à la contribution lorsque la plus-value est réalisée sur un bien-fonds leur appartenant et nécessaire à l'accomplissement de tâches publiques.
+
+###### Art. 137b
+
+<sup>1</sup> Un changement de débiteur ne peut intervenir que selon les conditions et modalités suivantes :
+
+- a) une commune, une région ou le canton prévoit d'acquérir le bien-fonds afin de favoriser son utilisation conformément à son affectation ;
+- b) le changement de débiteur fait l'objet d'un accord convenu préalablement à l'adoption de la mesure d'aménagement ;
+- c) cet accord est convenu dans un acte authentique ;
+- d) cet accord est porté à la connaissance du Service du développement territorial au plus tard avec la demande d'approbation de la mesure d'aménagement.
+
+<sup>2</sup> Le changement de débiteur peut s'appliquer à l'affectation d'un bien-fonds à tout type de zone à bâtir.
+
+<sup>3</sup> Le changement de débiteur ne déploie ses effets que lorsque le transfert de propriété est effectif et que la preuve de ce transfert est portée à la connaissance du Service du développement territorial.
+
+<sup>4</sup> Tant que le changement de débiteur n'est pas effectif, la procédure de taxation et de perception (art. 138) est poursuivie avec le propriétaire du bien-fonds au moment où la mesure d'aménagement entre en force (art. 137a).
+
+<sup>5</sup> Dans l'attente que le changement de débiteur devienne effectif, la collectivité publique visée par l'accord relatif au changement de débiteur peut participer à la procédure aux côtés du débiteur en tant qu'appelée en cause.
+
+###### Art. 138 2. Taxation et perception
+
+<sup>1</sup> Après information de la commune, le Service du développement territorial arrête le montant de la plus-value et celui de la contribution au moment où la mesure d’aménagement entre en force.
+
+<sup>2</sup> Dans l’exercice de cette tâche, le Service du développement territorial peut faire appel à des estimateurs externes. Le Gouvernement précise les modalités.
+
+<sup>3</sup> La contribution est exigible dès le moment où le bien-fonds est construit ou aliéné.
+
+<sup>4</sup> En règle générale, est réputé aliénation tout acte juridique pouvant donner lieu à la perception d’un impôt sur les gains immobiliers. Un immeuble est réputé construit dès le moment où il est fait usage du permis de construire.
+
+<sup>5</sup> Lorsque des circonstances particulières le justifient, le Service du développement territorial peut, à la demande du débiteur, accorder des facilités de paiement. Dans tous les cas, l’aliénation du bien-fonds rend la contribution exigible.
+
+<sup>6</sup> En cas de retard dans le paiement, la créance porte intérêt au taux fixé par le Gouvernement.
+
+###### Art. 139 3. Bâtiments agricoles
+
+Le montant utilisé pour l’acquisition ou la construction d’un bâtiment agricole de remplacement comparable au sens de l’article 5, alinéa 1quater, LAT[^1] est déduit de la plus-value lorsque l’investissement intervient dans les trois ans dès l’entrée en force de la mesure d’aménagement. Le Service du développement territorial peut prolonger ce délai pour de justes motifs, notamment lorsqu’une procédure de permis de construire est en cours.
+
+###### Art. 140 4. Exonération
+
+Le Gouvernement peut exonérer de la plus-value les personnes qui aliènent leur bien-fonds sans bénéfice dans un but d’utilité publique ou lorsque le bien-fonds appartient à une personne chargée d’une tâche publique et qu’il est affecté à cette tâche.
+
+###### Art. 141 5. Prescription
+
+Le droit de fixer la contribution se prescrit par deux ans dès l’entrée en force de la mesure d’aménagement, celui de la percevoir par cinq ans dès son exigibilité.
+
+###### Art. 142 6. Hypothèque légale
+
+<sup>1</sup> La contribution est garantie par une hypothèque légale conformément à l’article 88 de la loi d’introduction du Code civil suisse[^9].
+
+<sup>2</sup> L’hypothèque légale est inscrite au registre foncier sur réquisition du Service du développement territorial.
+
+###### Art. 143 Fonds de compensation 5 LAT
+
+<sup>1</sup> Les contributions de plus-value perçues sont versées dans le fonds de compensation 5 LAT. L’article 12 de la loi du 20 mai 1998 sur les forêts[^14] est réservé.
+
+<sup>2</sup> Le fonds est utilisé pour l’octroi de subventions fondées sur l’article 148 ainsi que pour couvrir les charges liées à la taxation et à la perception des contributions.
+
+###### Art. 144 Inconvénient majeur
+
+Une restriction du droit de propriété consécutive à une mesure d’aménagement est réputée inconvénient majeur lorsqu’elle constitue une expropriation matérielle.
+
+###### Art. 145 Indemnisation 1. Principe
+
+<sup>1</sup> En cas d’expropriation matérielle, une juste indemnité est accordée.
+
+<sup>2</sup> La loi sur l’expropriation[^12] et les articles 123 à 126 de la présente loi sont au surplus applicables.
+
+###### Art. 146 2. Ayant droit
+
+<sup>1</sup> L’indemnité est versée à la personne qui était propriétaire du bien-fonds touché au moment où son montant a été définitivement fixé.
+
+<sup>2</sup> Si, dans le cadre d’un transfert du bien-fonds, les parties au contrat en ont convenu autrement, l’indemnité est versée à la personne désignée dans le contrat.
+
+## CHAPITRE VII : Financement
+
+###### Art. 147 Couverture des frais d’aménagement 1. Principe
+
+<sup>1</sup> Les communes assument les frais de l’aménagement communal et régional et des tâches qui en découlent.
+
+<sup>2</sup> L’Etat assume les frais de l’aménagement cantonal.
+
+<sup>3</sup> L’Etat ou les communes peuvent convenir d’une autre prise en charge des frais avec les personnes qui tirent bénéfice de la mesure d’aménagement.
+
+###### Art. 148 2. Subventions
+
+<sup>1</sup> L’Etat octroie aux communes des aides financières pour les indemnités à verser aux propriétaires fonciers pour les inconvénients résultant de mesures d’aménagement du territoire.
+
+<sup>2</sup> L’Etat peut verser des aides financières aux collectivités publiques ainsi qu’aux particuliers pour :
+
+- a) l’établissement et la révision des plans régionaux;
+- b) l’établissement et la révision des plans communaux présentant un intérêt régional;
+- c) les mesures de protection des sites et du paysage;
+- d) les programmes visant à l’utilisation rationnelle du territoire, s’ils sont conformes au plan directeur cantonal.
+
+<sup>3</sup> Ces subventions sont exclusivement à la charge du fonds de compensation 5 LAT. Elles ne peuvent être versées que dans la mesure des disponibilités du fonds.
+
+TITRE CINQUIEME : Voies de droit
+
+###### Art. 149
+
+Sauf dispositions contraires, les décisions rendues en application de la présente loi sont susceptibles d’opposition et de recours conformément au Code de procédure administrative[^8].
+
+TITRE SIXIEME : Dispositions transitoires et finales
+
+## CHAPITRE PREMIER : Dispositions d’application
+
+###### Art. 150 Décrets
+
+Le Parlement édicte les décrets suivants :
+
+- a) décret concernant le permis de construire;
+- b) décret concernant les contributions des propriétaires fonciers;
+- c) décret concernant le remembrement de terrains à bâtir.
+
+###### Art. 151 Ordonnances
+
+<sup>1</sup> A moins que ne soient réservés des décrets du Parlement, le Gouvernement édicte les prescriptions nécessaires à l’application de la présente loi.
+
+<sup>2</sup> Il peut en particulier régler, par voie d’ordonnance, les matières suivantes :
+
+- a) la nature et les exigences de l’équipement technique;
+- b) la protection des sites et du paysage, ainsi que les prescriptions relatives aux antennes extérieures;
+- c) les prescriptions concernant les installations de camping, de centres d’achat ainsi que l’entreposage, l’évacuation et la démolition de véhicules, machines et engins hors d’usage;
+- d) les aménagements extérieurs des bâtiments et installations, y compris les cases de stationnement pour véhicules et les terrains de jeux;
+- e) les exigences en matière de sécurité́, de police du feu, d’hygiène et d’énergie qui régissent les projets de constructions;
+- f) les mesures d’adaptation des bâtiments et installations aux besoins des personnes en situation de handicap;
+- g) les constructions et installations particulières;
+- h) la détermination, de façon impérative et générale, de notions légales en matière de construction et d’aménagement du territoire;
+- i) la conception matérielle et technique des plans prévus par la présente loi;
+- j) la définition de la procédure et des compétences en matière de plans et prescriptions;
+- k) les modalités d’octroi de subventions.
+
+## CHAPITRE II : Modification et abrogation du droit en vigueur
+
+###### Art. 152 Modification du droit en vigueur
+
+La modification du droit en vigueur est réglée dans l’annexe 1.
+
+###### Art. 153 Abrogation du droit en vigueur
+
+Sont abrogés :
+
+- 1. la loi du 25 juin 1987 sur les constructions et l’aménagement du territoire;
+- 2. le décret du 11 décembre 1992 concernant le règlement-norme sur les constructions.
+
+## CHAPITRE III : Dispositions transitoires
+
+###### Art. 154 Plans et prescriptions des communes
+
+<sup>1</sup> Les plans et les prescriptions des communes doivent, au besoin, être adaptés à la présente loi et à la loi fédérale sur l’aménagement du territoire[^1]; l’article 26, alinéa 4, est applicable. L’article 156 est réservé.
+
+<sup>2</sup> Les plans et les prescriptions des communes adoptés en vertu de l’ancien droit restent en vigueur pour autant qu’ils ne soient pas en contradiction avec les prescriptions impératives du droit de rang supérieur; le "reste du territoire" défini par les plans de zones actuellement en vigueur est assimilé à la zone agricole.
+
+<sup>3</sup> Les procédures en cours dont la phase d’examen préalable est clôturée par le Service du développement territorial avant l’entrée en vigueur de la présente loi sont terminées sous le régime de l’ancien droit.
+
+<sup>4</sup> Sous réserve de l’approbation du Service du développement territorial (art. 44), le conseil communal est compétent pour procéder aux adaptations rédactionnelles concernant :
+
+- a) le remplacement de la terminologie;
+- b) le remplacement des références légales;
+- c) le remplacement des compétences d’adoption des plans.
+
+###### Art. 155 Permis de construire et police des constructions
+
+Les demandes de permis dont l’enquête publique a débuté avant l’entrée en vigueur de la présente loi ainsi que les procédures en cours en matière de police des constructions sont traitées selon l’ancien droit.
+
+###### Art. 156 Dispositions transitoires relatives à la modification du 17 avril 2019 de la loi du 25 juin 1987 sur les constructions et l’aménagement du territoire
+
+<sup>1</sup> Les communes qui, à l’entrée en vigueur de la présente loi, n’ont pas encore adapté leur réglementation sur les constructions à la modification du 17 avril 2019 de la loi du 25 juin 1987 sur les constructions et l’aménagement du territoire ont jusqu'au 31 décembre 2024 pour y procéder.
+
+<sup>2</sup> Dans ces communes, les indices d’utilisation du sol sont remplacés par les indices bruts d’utilisation du sol. Les valeurs correspondantes sont modifiées conformément à la liste figurant dans l’annexe 2.
+
+<sup>3</sup> Dans ces communes, la présente loi est entièrement applicable dès l’entrée en vigueur de leur réglementation adaptée. Dans l’intervalle, les dispositions pertinentes de la loi du 25 juin 1987 sur les constructions et l’aménagement du territoire en vigueur avant la modification du 17 avril 2019 restent applicables.
+
+## CHAPITRE IV : Référendum et entrée en vigueur
+
+###### Art. 157 Référendum
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 158 Entrée en vigueur
+
+Le Gouvernement fixe l’entrée en vigueur[^15] de la présente loi.
+
+Delémont, le 19 mars 2025
+
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Yann Rufer Le secrétaire : Fabien Kohler
+
+Les articles 101, 109, 128, alinéa 3, et 142 ont été approuvés par le Département fédéral de justice et police DFJP le 16 juin 2025
+
+Annexe 1 Modification du droit en vigueur (art. 152)
+
+- 1. Décret fixant les émoluments de l’administration cantonale (RSJU 176.21)
+- 2. Loi sur les communes (RSJU 190.11)
+- 3. Loi d’introduction du Code civil suisse (RSJU 211.1)
+- 4. Décret concernant le permis de construire (RSJU 701.51)
+- 5. Loi sur la construction et l’entretien des routes (RSJU 722.11)
+- 6. Loi portant application de la loi fédérale du 4 octobre 1985 sur les chemins pour piétons et les chemins de randonnée pédestre (RSJU 722.41)
+- 7. Loi portant introduction de la loi fédérale du 13 mars 1964 sur le travail dans l’industrie, l’artisanat et le commerce (RSJU 822.11)
+- 8. Loi sur les améliorations structurelles (RSJU 913.1)
+- 9. Loi sur les forêts (RSJU 922.11)
+- 10. Décret sur les forêts (RSJU 922.111)
+- 11. Loi sur l’hôtellerie, la restauration et le commerce de boissons alcooliques (RSJU 935.11)
+
+Les modifications ont été insérées dans les actes législatifs concernés.
+
+|  | Annexe 2 Tableau de conversion entre l'indice d'utilisation du sol et l'indice brut d'utilisation du sol (art. 156, al. 2) |  |
+|---|---|---|
+|  | Un indice d’utilisation du sol fixé dans le plan directeur cantonal à : | correspond à un indice brut d’utilisation du sol de : |
+|  | 0.25 | 0.33 |
+|  | 0.40 | 0.53 |
+|  | 0.50 | 0.67 |
+|  | 0.60 | 0.80 |
+|  | 0.70 | 0.93 |
+|  | 1) RS 700<br>2) RS 700.1<br>3) RSJU 101<br>4) RSJU 701.51<br>5) RSJU 190.11<br>6) RSJU 722.11<br>7) RSJU 175.1<br>8) RSJU 211.1<br>9) RSJU 701.71<br>10) RSJU 701.81<br>11) RSJU 711<br>12) RS 220<br>13) RSJU 921.11<br>14) 1er juillet 2026, à l'exception de l'article 4, alinéa 2.<br>15) Cette disposition fait actuellement l'objet d'un recours au Tribunal fédéral. |  |
+
+[^1]:
+[^2]:
+[^3]:
+[^4]:
+[^5]:
+[^6]:
+[^7]:
+[^8]:
+[^9]:
+[^10]:
+[^11]:
+[^12]:
+[^13]:
+[^14]:
+[^15]:
