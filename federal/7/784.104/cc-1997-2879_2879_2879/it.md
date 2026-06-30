@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Ordinanza del 6 ottobre 1997 concernente gli elementi d'indirizzo nel settore delle telecomunicazioni (ORAT)"
 short: "ORAT"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20230901-it-xml-8.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20260701/it/xml/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20260701-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente gli elementi d’indirizzo<br>nel settore delle telecom
 
 (ORAT)
 
-del 6 ottobre 1997 (Stato 1° settembre 2023)
+del 6 ottobre 1997 (Stato 1° luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -576,49 +576,65 @@ I numeri brevi constano di norma di tre cifre, di cui la prima è la cifra 1 (fo
 
 <sup>1</sup>
 
-Diversi numeri brevi sono a disposizione dei seguenti servizi d’emergenza:
+Per ciascuno dei servizi d’emergenza seguenti è disponibile un numero breve:
 
-- a numero d’emergenza europeo;
-- b polizia, chiamata d’emergenza;
+- a. numero d’emergenza europeo;
+- b. polizia, chiamata d’emergenza;
 - c. pompieri, chiamata d’emergenza;
-- d. servizio sanitario, chiamata d’emergenza;
-- e. assistenza telefonica per adulti;
-- f. assistenza telefonica per bambini e giovani.
-- g. avvelenamento, chiamata d’emergenza.
+- d. servizio sanitario, chiamata d’emergenza.[^103]
 
-<sup>2</sup> I servizi d’emergenza devono essere gestiti da organizzazioni riconosciute dalle autorità competenti.
+<sup>2</sup> I numeri brevi sono attribuiti alle organizzazioni riconosciute dalle autorità competenti.[^104]
 
-###### Art. 29[^103] Servizi di soccorso aereo
+<sup>3</sup> Qualora sia disponibile un identificatore (URN) riconosciuto a livello internazionale o di Paese, l’UFCOM lo attribuisce al servizio d’intesa con le organizzazioni di cui al capoverso 2.[^105]
+
+<sup>4</sup> Pubblica una lista degli identificatori attribuiti.[^106]
+
+###### Art. 28a[^107] Servizi di assistenza e consulenza
+
+<sup>1</sup>
+
+Per ciascuno dei servizi di assistenza e consulenza seguenti è disponibile un numero breve:
+
+- a. assistenza per adulti;
+- b. assistenza per bambini e giovani;
+- c. assistenza alle vittime;
+- d. assistenza in caso di avvelenamento.
+
+<sup>2</sup> I numeri brevi sono attribuiti alle organizzazioni riconosciute dalle autorità competenti.
+
+<sup>3</sup> L’articolo 28 capoversi 3 e 4 si applica per analogia.
+
+###### Art. 29[^108] Servizi di soccorso aereo
 
 L’UFCOM può attribuire un numero breve a chiunque intende fornire servizi di pubblica utilità nell’ambito delle attività di soccorso aereo che richiedono l’intervento immediato di specialisti sul posto.
 
 ###### Art. 30 Servizi d’informazione in materia di sicurezza
 
-<sup>1</sup> L’UFCOM può attribuire un numero breve a chiunque intende fornire servizi d’informazione per garantire la sicurezza pubblica allo scopo di informare o consigliare i chiamanti in caso di situazioni concrete di pericolo.[^104]
+<sup>1</sup> L’UFCOM può attribuire un numero breve a chiunque intende fornire servizi d’informazione per garantire la sicurezza pubblica allo scopo di informare o consigliare i chiamanti in caso di situazioni concrete di pericolo.[^109]
 
 <sup>2</sup> Inoltrando la domanda, il fornitore deve dimostrare in modo credibile che la quantità di chiamate nell’ambito del servizio che intende fornire ammonta almeno a un milione all’anno.
 
-<sup>3</sup> Se tale limite non è raggiunto nel corso di due anni civili consecutivi, il numero breve può essere revocato.[^105]
+<sup>3</sup> Se tale limite non è raggiunto nel corso di due anni civili consecutivi, il numero breve può essere revocato.[^110]
 
-<sup>4</sup> *...*[^106]
+<sup>4</sup> *...*[^111]
 
-###### Art. 31[^107]
+###### Art. 31[^112]
 
-###### Art. 31a[^108] Servizi d’informazione sugli elenchi
+###### Art. 31a[^113] Servizi d’informazione sugli elenchi
 
 <sup>1</sup> L’UFCOM può attribuire un numero breve a chiunque intende fornire servizi d’informazione sugli elenchi svizzeri dei clienti al servizio telefonico pubblico.
 
-<sup>1bis</sup> Il numero attribuito può essere utilizzato per la messa a disposizione di servizi d’informazione basati sui servizi a valore aggiunto (servizi connessi). L’UFCOM determina i servizi connessi autorizzati.[^109]
+<sup>1bis</sup> Il numero attribuito può essere utilizzato per la messa a disposizione di servizi d’informazione basati sui servizi a valore aggiunto (servizi connessi). L’UFCOM determina i servizi connessi autorizzati.[^114]
 
-<sup>2</sup> Presentando la domanda, il fornitore deve dimostrare in modo credibile che la quantità di chiamate nell’ambito del servizio che intende fornire ogni anno ammonterà almeno all’1 per cento del totale delle chiamate annue effettuate verso i numeri brevi dei servizi d’informazione sugli elenchi.[^110]
+<sup>2</sup> Presentando la domanda, il fornitore deve dimostrare in modo credibile che la quantità di chiamate nell’ambito del servizio che intende fornire ogni anno ammonterà almeno all’1 per cento del totale delle chiamate annue effettuate verso i numeri brevi dei servizi d’informazione sugli elenchi.[^115]
 
-<sup>3</sup> Se tale limite non è raggiunto nel corso di due anni civili consecutivi, il numero breve può essere revocato.[^111]
+<sup>3</sup> Se tale limite non è raggiunto nel corso di due anni civili consecutivi, il numero breve può essere revocato.[^116]
 
-<sup>3bis</sup> ...[^112]
+<sup>3bis</sup> ...[^117]
 
 <sup>4</sup> L’UFCOM emana le necessarie prescrizioni tecniche e amministrative.
 
-###### Art. 31b[^113] Numeri brevi per i servizi armonizzati a livello europeo
+###### Art. 31b[^118] Numeri brevi per i servizi armonizzati a livello europeo
 
 <sup>1</sup> L’Ufficio può attribuire su richiesta un numero breve a chiunque voglia fornire un servizio con un numero breve riconosciuto dalla CEPT e armonizzato a livello europeo.
 
@@ -626,25 +642,25 @@ L’UFCOM può attribuire un numero breve a chiunque intende fornire servizi di 
 
 <sup>3</sup> Per quanto concerne il numero di cifre, i numeri brevi per i servizi armonizzati a livello europeo possono derogare dal formato previsto dall’articolo 26.
 
-<sup>3bis</sup> Le comunicazioni verso i numeri brevi dei servizi a valenza sociale armonizzati a livello europeo devono essere gratuite per il chiamante.[^114]
+<sup>3bis</sup> ...[^119]
 
 <sup>4</sup> L’UFCOM può emanare condizioni d’utilizzazione per i numeri brevi utilizzati per fornire servizi armonizzati a livello europeo.
 
-###### Art. 32[^115] Elenco e servizio di commutazione per ipovedenti e persone con difficoltà motorie
+###### Art. 32[^120] Elenco e servizio di commutazione per ipovedenti e persone con difficoltà motorie
 
-L’accesso all’elenco e al servizio di commutazione per ipovedenti e persone con difficoltà motorie ai sensi dell’articolo 15 capoverso 1 lettera f dell’ordinanza del 9 marzo 2007[^116] sui servizi di telecomunicazione deve essere garantito tramite numeri brevi.
+L’accesso all’elenco e al servizio di commutazione per ipovedenti e persone con difficoltà motorie ai sensi dell’articolo 15 capoverso 1 lettera f dell’ordinanza del 9 marzo 2007[^121] sui servizi di telecomunicazione deve essere garantito tramite numeri brevi.
 
-###### Art. 33[^117] Libera scelta dei fornitori per le comunicazioni nazionali e internazionali
+###### Art. 33[^122] Libera scelta dei fornitori per le comunicazioni nazionali e internazionali
 
 Su domanda, l’UFCOM può attribuire a un fornitore di servizi di telecomunicazione numeri brevi per la libera scelta dei fornitori per i collegamenti nazionali e internazionali.
 
 ###### Art. 34 Obbligo d’informare
 
-<sup>1</sup> I titolari di numeri brevi devono comunicare all’UFCOM, per la fine di ogni anno civile, il numero annuo di chiamate ricevute. Sono esclusi i titolari di numeri brevi per permettere la libera scelta dei fornitori secondo l’articolo 33.[^118]
+<sup>1</sup> I titolari di numeri brevi devono comunicare all’UFCOM, per la fine di ogni anno civile, il numero annuo di chiamate ricevute. Sono esclusi i titolari di numeri brevi per permettere la libera scelta dei fornitori secondo l’articolo 33.[^123]
 
 <sup>2</sup> L’UFCOM può esigere dal fornitore di servizi di telecomunicazione, grazie al cui supporto il titolare di un numero breve offre il proprio servizio, di certificare la quantità annua di chiamate ricevute.
 
-# Capitolo 3: Elementi d’indirizzo del piano di numerazione X.121[^119] (DNIC)
+# Capitolo 3: Elementi d’indirizzo del piano di numerazione X.121[^124] (DNIC)
 
 ###### Art. 35 Attribuzione
 
@@ -663,13 +679,13 @@ La richiesta deve contenere le seguenti indicazioni:
 
 <sup>4</sup> L’UFCOM può ripartire effettivamente un DNIC fra più titolari a partire dal momento in cui il 75 per cento dei DNIC attribuiti alla Svizzera è occupato.
 
-<sup>5</sup> L’UFCOM esamina le domande di attribuzione di un decimo di DNIC nell’ordine cronologico di inoltro all’Ufficio e fintanto che vi sono DNIC attribuiti alla Svizzera.[^120]
+<sup>5</sup> L’UFCOM esamina le domande di attribuzione di un decimo di DNIC nell’ordine cronologico di inoltro all’Ufficio e fintanto che vi sono DNIC attribuiti alla Svizzera.[^125]
 
 ###### Art. 36 Riattribuzione
 
 Ogni DNIC o decimo di DNIC attribuito può essere riattribuito immediatamente dall’UFCOM a un altro titolare con l’accordo del titolare attuale.
 
-# Capitolo 4: Altri elementi d’indirizzo[^121]
+# Capitolo 4: Altri elementi d’indirizzo[^126]
 
 ###### Art. 37 Attribuzione di un nome ADMD
 
@@ -683,13 +699,13 @@ Ogni DNIC o decimo di DNIC attribuito può essere riattribuito immediatamente da
 
 ###### Art. 38 Attribuzione di un nome PRMD
 
-<sup>1</sup> L’UFCOM attribuisce al richiedente il nome PRMD richiesto, a condizione che questo nome non sia ancora stato attribuito in Svizzera.[^122]
+<sup>1</sup> L’UFCOM attribuisce al richiedente il nome PRMD richiesto, a condizione che questo nome non sia ancora stato attribuito in Svizzera.[^127]
 
 <sup>2</sup> Non verifica se il richiedente ha il diritto di utilizzare il nome richiesto.
 
 ###### Art. 39 Attribuzione di un nome RDN
 
-<sup>1</sup> L’UFCOM attribuisce al richiedente il nome RDN richiesto, a condizione che questo nome non sia ancora stato attribuito in Svizzera.[^123]
+<sup>1</sup> L’UFCOM attribuisce al richiedente il nome RDN richiesto, a condizione che questo nome non sia ancora stato attribuito in Svizzera.[^128]
 
 <sup>2</sup> Non verifica se il richiedente ha il diritto di utilizzare il nome richiesto.
 
@@ -706,9 +722,9 @@ Se intende esercitare un first level DSA, è tenuto a:
 
 ###### Art. 40 Attribuzione di indirizzi NSAP
 
-<sup>1</sup> L’UFCOM può attribuire al richiedente un indirizzo NSAP nel formato ISO-DCC o nel formato ISP-ICD così come definiti nella raccomandazione UIT-T X.213[^124] norma ISO/IEC 8348[^125].
+<sup>1</sup> L’UFCOM può attribuire al richiedente un indirizzo NSAP nel formato ISO-DCC o nel formato ISP-ICD così come definiti nella raccomandazione UIT-T X.213[^129] norma ISO/IEC 8348[^130].
 
-<sup>2</sup> L’attribuzione degli indirizzi NSAP nel formato ISO-DCC si basa sulla norma svizzera SN 074 020[^126].
+<sup>2</sup> L’attribuzione degli indirizzi NSAP nel formato ISO-DCC si basa sulla norma svizzera SN 074 020[^131].
 
 <sup>3</sup> L’attribuzione degli indirizzi NSAP nel formato ISO-ICD si basa sulle prescrizioni tecniche e amministrative dell’UFCOM.
 
@@ -718,11 +734,11 @@ Se intende esercitare un first level DSA, è tenuto a:
 
 <sup>2</sup> Il titolare è responsabile dell’unicità degli indirizzi NSAP attribuiti nel suo settore di indirizzi.
 
-<sup>3</sup> Può comunicare unicamente con sistemi i cui indirizzi NSAP sono stati attribuiti secondo le prescrizioni all’interno della gerarchia di indirizzi NSAP descritta nella raccomandazione X.213[^127] dell’UIT-T norma ISO/IEC 8348[^128], allegato A.[^129]
+<sup>3</sup> Può comunicare unicamente con sistemi i cui indirizzi NSAP sono stati attribuiti secondo le prescrizioni all’interno della gerarchia di indirizzi NSAP descritta nella raccomandazione X.213[^132] dell’UIT-T norma ISO/IEC 8348[^133], allegato A.[^134]
 
 ###### Art. 42 Attribuzione di un ICD
 
-<sup>1</sup> Chiunque intende utilizzare un codice ICD secondo la norma ISO/IEC 6523[^130] deve inoltrare una domanda all’UFCOM.[^131]
+<sup>1</sup> Chiunque intende utilizzare un codice ICD secondo la norma ISO/IEC 6523[^135] deve inoltrare una domanda all’UFCOM.[^136]
 
 <sup>2</sup> Se la domanda adempie le condizioni richieste, l’UFCOM la trasmette all’organismo internazionale competente per l’attribuzione.
 
@@ -733,74 +749,74 @@ Se intende esercitare un first level DSA, è tenuto a:
 L’UFCOM attribuisce al richiedente un object identifier, che dipende dai nodi attribuiti alla Svizzera, se:
 
 - a. esso è utilizzato conformemente alle norme internazionali;
-- b. al richiedente non è già stato attribuito un altro object identifier svizzero delle stesso tipo.[^132]
+- b. al richiedente non è già stato attribuito un altro object identifier svizzero delle stesso tipo.[^137]
 
-<sup>2</sup> Definisce la struttura degli object identifier che dipendono dai nodi attribuiti alla Svizzera.[^133]
+<sup>2</sup> Definisce la struttura degli object identifier che dipendono dai nodi attribuiti alla Svizzera.[^138]
 
-<sup>3</sup> L’attribuzione degli object identifier si basa sulla raccomandazione UIT-T X.680[^134] e sulla norma ISO/CEI 8824[^135] nonché sulle prescrizioni dell’UFCOM.[^136]
+<sup>3</sup> L’attribuzione degli object identifier si basa sulla raccomandazione UIT-T X.680[^139] e sulla norma ISO/CEI 8824[^140] nonché sulle prescrizioni dell’UFCOM.[^141]
 
 ###### Art. 44 Attribuzione di un IIN
 
-<sup>1</sup> Chiunque intende utilizzare un codice IIN secondo la raccomandazione E.118[^137] dell’UIT-T deve inoltrare una domanda all’UFCOM.[^138]
+<sup>1</sup> Chiunque intende utilizzare un codice IIN secondo la raccomandazione E.118[^142] dell’UIT-T deve inoltrare una domanda all’UFCOM.[^143]
 
 <sup>2</sup> Se la domanda adempie le condizioni richieste, l’UFCOM la trasmette all’organismo internazionale competente per l’attribuzione.
 
-###### Art. 45[^139] Attribuzione di un ISPC
+###### Art. 45[^144] Attribuzione di un ISPC
 
 <sup>1</sup> Su richiesta, l’UFCOM attribuisce un ISPC a chiunque offre un servizio di telecomunicazione internazionale pubblico collegato a sua volta con altri servizi internazionali equivalenti.
 
-<sup>1bis</sup> Esso può attribuire un ISPC a un gestore di una rete privata di radiocomunicazione GSM-R, se questi non fornisce servizi di telecomunicazione internazionali pubblici.[^140]
+<sup>1bis</sup> Esso può attribuire un ISPC a un gestore di una rete privata di radiocomunicazione GSM-R, se questi non fornisce servizi di telecomunicazione internazionali pubblici.[^145]
 
 <sup>2</sup> L’UFCOM esamina le domande d’attribuzione di ISPC in base alla successione in cui sono state ricevute e fintanto che vi sono ISPC attribuiti alla Svizzera.
 
-<sup>3</sup> L’attribuzione avviene conformemente alla raccomandazione Q.708[^141] dell’UIT-T.
+<sup>3</sup> L’attribuzione avviene conformemente alla raccomandazione Q.708[^146] dell’UIT-T.
 
 ###### Art. 46 Attribuzione di un NSPC
 
 <sup>1</sup> L’UFCOM gestisce e attribuisce i codici dei punti di segnalazione nazionali della rete intermedia (NI=11).
 
-<sup>2</sup> Il gestore di un impianto di telecomunicazione gestisce i punti di segnalazione della propria rete (NI=10) conformemente alla raccomandazione Q.705 dell’UIT‑T[^142].
+<sup>2</sup> Il gestore di un impianto di telecomunicazione gestisce i punti di segnalazione della propria rete (NI=10) conformemente alla raccomandazione Q.705 dell’UIT‑T[^147].
 
-###### Art. 47[^143] Attribuzione di un MNC
+###### Art. 47[^148] Attribuzione di un MNC
 
 <sup>1</sup>
 
-Su richiesta, l’UFCOM attribuisce a un fornitore di servizi di telecomunicazione un Mobile Network Code conformemente alla raccomandazione E.212[^144] dell’UIT-T, se il fornitore:
+Su richiesta, l’UFCOM attribuisce a un fornitore di servizi di telecomunicazione un Mobile Network Code conformemente alla raccomandazione E.212[^149] dell’UIT-T, se il fornitore:
 
 - a. dispone di una concessione di radiocomunicazione per GSM, UMTS, LTE o di una tecnologia di comunicazione mobile analoga; o
-- b. ha concluso un accordo con il titolare di una concessione di radiocomunicazione di cui alla lettera a concernente l’utilizzo della rete mobile svizzera (roaming nazionale) di quest’ultimo.[^145]
+- b. ha concluso un accordo con il titolare di una concessione di radiocomunicazione di cui alla lettera a concernente l’utilizzo della rete mobile svizzera (roaming nazionale) di quest’ultimo.[^150]
 
-<sup>1bis</sup> L’UFCOM può attribuire un MNC al gestore di una rete di telecomunicazione se questo sia necessario a identificare la rete nell’ambito di interconnessione con fornitori svizzeri o esteri.[^146]
+<sup>1bis</sup> L’UFCOM può attribuire un MNC al gestore di una rete di telecomunicazione se questo sia necessario a identificare la rete nell’ambito di interconnessione con fornitori svizzeri o esteri.[^151]
 
-<sup>2</sup> Esso può attribuire un MNC a un gestore di una rete privata di radiocomunicazione GSM-R, se questi non fornisce servizi di telecomunicazione.[^147]
+<sup>2</sup> Esso può attribuire un MNC a un gestore di una rete privata di radiocomunicazione GSM-R, se questi non fornisce servizi di telecomunicazione.[^152]
 
-<sup>2bis</sup> Esso può attribuire un MNC a un organo di cui all’articolo 47 capoverso 1 LTC per l’adempimento dei suoi compiti nell’ambito della comunicazione di sicurezza; se per questi compiti sono allestite più reti parziali, il MNC va utilizzato in comune per tutte queste reti.[^148]
+<sup>2bis</sup> Esso può attribuire un MNC a un organo di cui all’articolo 47 capoverso 1 LTC per l’adempimento dei suoi compiti nell’ambito della comunicazione di sicurezza; se per questi compiti sono allestite più reti parziali, il MNC va utilizzato in comune per tutte queste reti.[^153]
 
-<sup>3</sup> Esso esamina le domande d’attribuzione di un MNC in base alla successione in cui sono state ricevute e fintanto che vi sono MNC attribuiti alla Svizzera.[^149]
+<sup>3</sup> Esso esamina le domande d’attribuzione di un MNC in base alla successione in cui sono state ricevute e fintanto che vi sono MNC attribuiti alla Svizzera.[^154]
 
-###### Art. 47a[^150]
+###### Art. 47a[^155]
 
-###### Art. 47b[^151] Attribuzione di un T-MNC per le reti di radiocomunicazione PMR/PAMR
+###### Art. 47b[^156] Attribuzione di un T-MNC per le reti di radiocomunicazione PMR/PAMR
 
-<sup>1</sup> Su richiesta, l’UFCOM attribuisce a un fornitore di servizi di telecomunicazione un Tetra Mobile Network Code conformemente alla norma ETS 300 392-1 dell’ETSI[^152].
+<sup>1</sup> Su richiesta, l’UFCOM attribuisce a un fornitore di servizi di telecomunicazione un Tetra Mobile Network Code conformemente alla norma ETS 300 392-1 dell’ETSI[^157].
 
 <sup>2</sup> L’UFCOM esamina le domande d’attribuzione di un T-MNC in base all’ordine cronologico in cui sono pervenute e fintanto che vi sono T-MNC attribuiti alla Svizzera.
 
-###### Art. 47c[^153] Attribuzione di un indicativo di chiamata per la trasmissione dati sulle frequenze di radiocomunicazione ad uso generale
+###### Art. 47c[^158] Attribuzione di un indicativo di chiamata per la trasmissione dati sulle frequenze di radiocomunicazione ad uso generale
 
-Su richiesta, l’UFCOM attribuisce un indicativo di chiamata secondo l’appendice 42 del Regolamento delle radiocomunicazioni del 17 novembre 1995[^154] per la trasmissione dati sulle frequenze di radiocomunicazione ad uso generale conformemente al protocollo di trasmissione dati a pacchetto (packet radio).
+Su richiesta, l’UFCOM attribuisce un indicativo di chiamata secondo l’appendice 42 del Regolamento delle radiocomunicazioni del 17 novembre 1995[^159] per la trasmissione dati sulle frequenze di radiocomunicazione ad uso generale conformemente al protocollo di trasmissione dati a pacchetto (packet radio).
 
-###### Art. 47d[^155] Attribuzione di un indicativo di chiamata e di identificativi per le radiocomunicazioni d’alto mare e renane
+###### Art. 47d[^160] Attribuzione di un indicativo di chiamata e di identificativi per le radiocomunicazioni d’alto mare e renane
 
-Su domanda, l’UFCOM attribuisce un indicativo di chiamata e identificativi per l’utilizzazione di impianti di radiocomunicazione secondo l’articolo 36 capoversi 1 e 2 dell’ordinanza del 18 novembre 2020[^156] sull’utilizzazione dello spettro delle radiofrequenze (OUS) a bordo di imbarcazioni d’alto mare e renane.
+Su domanda, l’UFCOM attribuisce un indicativo di chiamata e identificativi per l’utilizzazione di impianti di radiocomunicazione secondo l’articolo 36 capoversi 1 e 2 dell’ordinanza del 18 novembre 2020[^161] sull’utilizzazione dello spettro delle radiofrequenze (OUS) a bordo di imbarcazioni d’alto mare e renane.
 
-###### Art. 47e[^157] Attribuzione di un indicativo di chiamata per le radiocomunicazioni aeronautiche
+###### Art. 47e[^162] Attribuzione di un indicativo di chiamata per le radiocomunicazioni aeronautiche
 
-Su domanda, l’UFCOM attribuisce un indicativo di chiamata per l’utilizzazione di impianti di radiocomunicazione secondo l’articolo 36 capoverso 3 OUS[^158] per le radiocomunicazioni aeronautiche.
+Su domanda, l’UFCOM attribuisce un indicativo di chiamata per l’utilizzazione di impianti di radiocomunicazione secondo l’articolo 36 capoverso 3 OUS[^163] per le radiocomunicazioni aeronautiche.
 
-###### Art. 47f[^159] Attribuzione di un indicativo di chiamata per le radiocomunicazioni amatoriali
+###### Art. 47f[^164] Attribuzione di un indicativo di chiamata per le radiocomunicazioni amatoriali
 
-<sup>1</sup> Su domanda, l’UFCOM attribuisce a persone fisiche e ad associazioni di radioamatori un indicativo di chiamata secondo l’articolo 19 e l’appendice 42 del Regolamento delle radiocomunicazioni del 17 novembre 1995[^160] e secondo l’articolo 44 OUS[^161] per la partecipazione alla radiocomunicazione amatoriale.
+<sup>1</sup> Su domanda, l’UFCOM attribuisce a persone fisiche e ad associazioni di radioamatori un indicativo di chiamata secondo l’articolo 19 e l’appendice 42 del Regolamento delle radiocomunicazioni del 17 novembre 1995[^165] e secondo l’articolo 44 OUS[^166] per la partecipazione alla radiocomunicazione amatoriale.
 
 <sup>2</sup>
 
@@ -815,11 +831,11 @@ Le persone fisiche che richiedono all’UFCOM un indicativo di chiamata per la r
 
 ###### Art. 48 Attribuzione di un codice del fabbricante
 
-Su richiesta, l’UFCOM attribuisce un codice del fabbricante conformemente alla raccomandazione T.35 dell’UIT-T[^162].
+Su richiesta, l’UFCOM attribuisce un codice del fabbricante conformemente alla raccomandazione T.35 dell’UIT-T[^167].
 
-###### Art. 49[^163] Attribuzione di un codice di esercente
+###### Art. 49[^168] Attribuzione di un codice di esercente
 
-<sup>1</sup> Chiunque intende utilizzare un codice di esercente secondo la raccomandazione UIT-T M.1400[^164], deve inoltrare una domanda all’UFCOM.
+<sup>1</sup> Chiunque intende utilizzare un codice di esercente secondo la raccomandazione UIT-T M.1400[^169], deve inoltrare una domanda all’UFCOM.
 
 <sup>2</sup> Se la domanda adempie le condizioni richieste, l’UFCOM la trasmette all’organismo internazionale competente per l’attribuzione.
 
@@ -843,25 +859,21 @@ Ogni elemento d’indirizzo attribuito può essere riattribuito immediatamente d
 
 <sup>2</sup> Può concludere accordi internazionali di natura tecnica o amministrativa che rientrano nel campo di applicazione della presente ordinanza.
 
-<sup>3</sup> ...[^165]
+<sup>3</sup> ...[^170]
 
-## Sezione 2: Disposizioni transitorie
+## Sezione 2: …
 
-###### Art. 53[^166]
+###### Art. 53[^171]
 
-###### Art. 54[^167] Numeri brevi
+###### Art. 54[^172]
 
-<sup>1</sup> I numeri 1600, 161, 162 e 164 possono rimanere in funzione fintanto che i titolari non rinunciano all’esercizio, ma al massimo fino al 31 dicembre 2022. Possono essere utilizzati solo conformemente alla decisione di attribuzione. Se in un anno civile non è raggiunto il numero di 500 000 chiamate, il numero in questione può essere revocato. Non è consentito rilevare i numeri né assegnarli ad altri titolari.
+###### Art. 54a[^173]
 
-<sup>2</sup> I fornitori di servizi di soccorso stradale titolari del numero 140 devono cessare l’utilizzazione di questo numero entro il 31 dicembre 2025. Informano le persone che chiamano della sua imminente messa fuori servizio, ma non hanno il diritto di indicare loro un numero di sostituzione.[^168]
+###### Art. 55 e 56[^174]
 
-###### Art. 54a[^169]
+###### Art. 56a[^175]
 
-###### Art. 55 e 56[^170]
-
-###### Art. 56a[^171]
-
-###### Art. 56b e 56c [^172]
+###### Art. 56be 56c [^176]
 
 ## Sezione 3: Entrata in vigore
 
@@ -902,6 +914,8 @@ ICD (International Code Designator): il formato dell’indirizzo NSAP per reti O
 
 IEC (International Electrotechnical Commission): Commissione Elettrotecnica Internazionale (CEI);
 
+IETF (International Engineering Task Force): organizzazione di standardizzazione che sviluppa e promuove norme tecniche per Internet;
+
 IIN (Issuer Identifier Number): il numero di identificazione dell’emittente di carte di credito internazionali per le telecomunicazioni conformemente alla raccomandazione UIT-T E.118<sup>a</sup> e alla norma ISO 7812-2<sup>b</sup>;
 
 in servizio: nell’ambito dei numeri attribuiti individualmente, quest’espressione significa che il numero è attivo costantemente o temporaneamente nella rete svizzera di telecomunicazione;
@@ -934,184 +948,192 @@ RDN (Relative Distinguished Name). Nomi RDN: i nomi delle iscrizioni negli elenc
 
 rete intermedia (réseau intermédiaire, Zwischennetz): rete utilizzata per disaccoppiare reti di segnalazione SS7 (Signalling System Number 7) conformemente alle raccomandazioni della serie UIT-T Q.700<sup>a</sup>;
 
+RFC (Requests for Comments): serie di documenti tecnici e organizzativi relativi a Internet, pubblicati dall’editor RFC;
+
 SMS (Short Message Service): servizio che permette agli utenti di scambiare messaggi che contengono testi brevi, in genere mediante un impianto terminale di telefonia mobile.
 
 T-MNC (Tetra Mobile Network Code): codice d’identificazione di una rete di radiocomunicazione PMR/PAMR conformemente alla norma ETS 300 392-1 dell’ETSI;
 
-UIT-T: settore della standardizzazione dell’Unione internazionale delle telecomunicazioni.
+UIT-T: settore della standardizzazione dell’Unione internazionale delle telecomunicazioni;
+
+URN (Uniform Resource Name): nome di risorsa univoco per servizi d’emergenza e altri servizi noti secondo l’RFC 5031 dell’IETF.
 
 - <sup>a</sup> Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
 - <sup>b</sup> Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
 
 [^1]: RS 784.10
-[^2]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^3]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^4]: Nuova espressione giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243). Di detta mod. è tenuto conto in tutto il presente testo.
-[^5]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^6]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^7]: Nuova espr. giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845). Di detta mod. è tenuto conto in tutto il presente testo.
-[^8]: Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
-[^9]: Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
-[^10]: Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^2]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^3]: Nuovo testo giusta la cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^4]: Nuova espressione giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243). Di detta mod. è tenuto conto in tutto il presente testo.
+[^5]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^6]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^7]: Nuova espr. giusta la cifra I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845). Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: Introdotto dalla cifra I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+[^9]: Introdotto dalla cifra I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+[^10]: Introdotto dalla cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
 [^11]: RS 431.03
-[^12]: Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^13]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^14]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^15]: Introdotta dal n. I dell’O del 19 feb. 2003 (RU 2003 397). Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^16]: Introdotta dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^17]: Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^18]: Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^19]: Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^20]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^21]: Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^22]: Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^23]: Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002 (RU 2002 273).
-[^24]: Introdotta dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^25]: Introdotta dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^26]: Introdotta dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173). Correzione del 13 gen. 2015 (RU 2015 183).
-[^27]: Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^28]: Introdotta dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173). Correzione del 13 gen. 2015 (RU 2015 183).
-[^29]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^30]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^31]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^32]: Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002 (RU 2002 273).
-[^33]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^34]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^12]: Introdotto dalla cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^13]: Nuovo testo giusta la cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^14]: Nuovo testo giusta la cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^15]: Introdotta dalla cifra I dell’O del 19 feb. 2003 (RU 2003 397). Nuovo testo giusta la cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^16]: Introdotta dalla cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^17]: Nuovo testo giusta la cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^18]: Introdotto dalla cifra I dell’O del 19 gen. 2005 (RU 2005 691). Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^19]: Introdotto dalla cifra I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^20]: Introdotto dalla cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^21]: Nuovo testo giusta la cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^22]: Introdotto dalla cifra I dell’O del 5 apr. 2000 (RU 2000 1093). Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^23]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002 (RU 2002 273).
+[^24]: Introdotta dalla cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^25]: Introdotta dalla cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^26]: Introdotta dalla cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173). Correzione del 13 gen. 2015 (RU 2015 183).
+[^27]: Nuovo testo giusta la cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^28]: Introdotta dalla cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173). Correzione del 13 gen. 2015 (RU 2015 183).
+[^29]: Introdotto dalla cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^30]: Nuovo testo giusta la cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^31]: Introdotto dalla cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^32]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002 (RU 2002 273).
+[^33]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^34]: Nuovo testo giusta la cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
 [^35]: RS 784.101.1
-[^36]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^37]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^38]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^39]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^40]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^36]: Nuovo testo giusta la cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^37]: Nuovo testo giusta la cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^38]: Nuovo testo giusta la cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^39]: Nuovo testo giusta la cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^40]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
 [^41]: RS 235.1
-[^42]: Nuovo testo giusta l’all. 2 n. II 88 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^43]: Abrogati dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^44]: Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^45]: Introdotto dal n. I dell’O del 4 nov. 2009 (RU 2009 5845). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^46]: Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^47]: Abrogati dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^48]: Introdotto dall’all. n. I dell’O del 4 nov. 2009 (RU 2009 5845). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^49]: Abrogati dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^50]: Introdotta dal n. I dell’O del 19 gen. 2005, in vigore dal 1° ott. 2005 (RU 2005 691).
-[^51]: Introdotto dall’all. n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
+[^42]: Nuovo testo giusta l’all. 2 cifra II n. 88 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^43]: Abrogati dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^44]: Introdotto dalla cifra I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^45]: Introdotto dalla cifra I dell’O del 4 nov. 2009 (RU 2009 5845). Abrogato dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^46]: Introdotto dalla cifra I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^47]: Abrogati dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^48]: Introdotto dall’all. cifra I dell’O del 4 nov. 2009 (RU 2009 5845). Abrogato dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^49]: Abrogati dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^50]: Introdotta dalla cifra I dell’O del 19 gen. 2005, in vigore dal 1° ott. 2005 (RU 2005 691).
+[^51]: Introdotto dall’all. cifra I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
 [^52]: Entrato in vigore il 1° ott. 2005.
-[^53]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^54]: Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+[^53]: Nuovo testo giusta la cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^54]: Abrogato dalla cifra I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
 [^55]: Entrato in vigore il 1° ott. 2005.
 [^56]: Entrato in vigore il 1° ott. 2005.
 [^57]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^58]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^59]: Introdotta dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
-[^60]: Nuova espr. giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243). Di detta mod. é tenuto conto in tutto il presente testo.
-[^61]: Nuovo testo giusta il n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
-[^62]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^63]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^64]: Nuova espr. giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243). Di detta mod. é tenuto conto in tutto il presente testo.
-[^65]: Nuovo testo giusta il n. I dell’O del 19 ott. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^66]: Abrogato dal n. I dell’O del 22 giu. 2005, con effetto dal 1° ago. 2005 (RU 2005 3383).
-[^67]: Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
-[^68]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^69]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^70]: Introdotto dal n. I dell’O del 19 feb. 2003 (RU 2003 397). Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^71]: Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^72]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^73]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^74]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^58]: Nuovo testo giusta la cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^59]: Introdotta dalla cifra I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+[^60]: Nuova espr. giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243). Di detta mod. é tenuto conto in tutto il presente testo.
+[^61]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
+[^62]: Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^63]: Introdotto dalla cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^64]: Nuova espr. giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243). Di detta mod. é tenuto conto in tutto il presente testo.
+[^65]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^66]: Abrogato dalla cifra I dell’O del 22 giu. 2005, con effetto dal 1° ago. 2005 (RU 2005 3383).
+[^67]: Introdotto dalla cifra I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+[^68]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^69]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^70]: Introdotto dalla cifra I dell’O del 19 feb. 2003 (RU 2003 397). Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^71]: Introdotto dalla cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^72]: Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^73]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^74]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
 [^75]: RS 241
-[^76]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^77]: Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
-[^78]: Abrogato dal n. I dell’O del 19 gen. 2005, con effetto dal 1° feb. 2005 (RU 2005 691).
-[^79]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^80]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^81]: Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^82]: Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
-[^83]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^84]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^85]: Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726). Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^86]: Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^87]: Introdotto dall’all. n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
-[^88]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^89]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^76]: Introdotto dalla cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^77]: Introdotto dalla cifra I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+[^78]: Abrogato dalla cifra I dell’O del 19 gen. 2005, con effetto dal 1° feb. 2005 (RU 2005 691).
+[^79]: Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^80]: Introdotto dalla cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^81]: Introdotto dalla cifra I dell’O del 5 apr. 2000 (RU 2000 1093). Nuovo testo giusta la cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^82]: Abrogato dalla cifra I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+[^83]: Nuovo testo giusta la cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^84]: Introdotto dalla cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^85]: Introdotto dalla cifra I dell’O del 31 ott. 2001 (RU 2001 2726). Nuovo testo giusta la cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^86]: Abrogato dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^87]: Introdotto dall’all. cifra I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
+[^88]: Introdotto dalla cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^89]: Introdotto dalla cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
 [^90]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^91]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^92]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4051).
-[^93]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^94]: Introdotto dal n. I dell’O del 5 nov. 2014 (RU 2014 4173). Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^95]: Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^96]: Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^97]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^98]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^99]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
-[^100]: Introdotto dal n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
-[^101]: Nuovo testo giusta il n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
-[^102]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^103]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^104]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
-[^105]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^106]: Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^107]: Abrogato dal n. I dell’O del 5 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 4775).
-[^108]: Introdotto dal n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
-[^109]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^110]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
-[^111]: Nuovo testo giusta il n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
-[^112]: Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^113]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^114]: Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
-[^115]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^116]: RS 784.101.1
-[^117]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^118]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^119]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^120]: Nuovo testo giusta il n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
-[^121]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^122]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^123]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^91]: Introdotto dalla cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^92]: Nuovo testo giusta la cifra I dell’O del 7 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4051).
+[^93]: Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^94]: Introdotto dalla cifra I dell’O del 5 nov. 2014 (RU 2014 4173). Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^95]: Introdotto dalla cifra I dell’O del 19 gen. 2005 (RU 2005 691). Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^96]: Introdotto dalla cifra I dell’O del 19 gen. 2005 (RU 2005 691). Abrogato dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^97]: Introdotto dalla cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^98]: Introdotto dalla cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^99]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
+[^100]: Introdotto dalla cifra I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
+[^101]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
+[^102]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^103]: Nuovo testo giusta l’all. n. 2 dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
+[^104]: Nuovo testo giusta l’all. n. 2 dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
+[^105]: Introdotto dall’all. n. 2 dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
+[^106]: Introdotto dall’all. n. 2 dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
+[^107]: Introdotto dall’all. n. 2 dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
+[^108]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^109]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
+[^110]: Nuovo testo giusta la cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^111]: Abrogato dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^112]: Abrogato dalla cifra I dell’O del 5 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 4775).
+[^113]: Introdotto dalla cifra I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
+[^114]: Introdotto dalla cifra I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^115]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
+[^116]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
+[^117]: Introdotto dalla cifra I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^118]: Introdotto dalla cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^119]: Introdotto dalla cifra I dell’O del 4 nov. 2009 (RU 2009 5845). Abrogato dall’all. n. 2 dell’O del 6 mag. 2026, con effetto dal 1° lug. 2026 (RU 2026 243).
+[^120]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^121]: RS 784.101.1
+[^122]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^123]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
 [^124]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^125]: Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
-[^126]: Questa norma può essere ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^127]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^128]: Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
-[^129]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
-[^130]: Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
-[^131]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
-[^132]: Nuovo testo giusta il n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
-[^133]: Nuovo testo giusta il n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
-[^134]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^135]: Questa norma è ottenibile presso il Segretariato dell’Organizzazione internazionale di normalizzazione, 1, Rue de Varembé, 1211 Ginevra 20.
-[^136]: Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^137]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^138]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
-[^139]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
-[^140]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^141]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^125]: Nuovo testo giusta la cifra I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+[^126]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^127]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^128]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^129]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^130]: Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
+[^131]: Questa norma può essere ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^132]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^133]: Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
+[^134]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
+[^135]: Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
+[^136]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
+[^137]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
+[^138]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
+[^139]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^140]: Questa norma è ottenibile presso il Segretariato dell’Organizzazione internazionale di normalizzazione, 1, Rue de Varembé, 1211 Ginevra 20.
+[^141]: Nuovo testo giusta la cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
 [^142]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^143]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
-[^144]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^145]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^146]: Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^147]: Nuovo testo giusta il n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 4775).
-[^148]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^149]: Introdotto dal n. I dell’O del 5 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 4775).
-[^150]: Introdotto dal n. I dell’O del 14 dic. 1998 (RU 1999 378). Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^151]: Introdotto dal n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
-[^152]: Questa norma è ottenibile presso l’Istituto europeo delle norme di telecomunicazione, 650 route des Lucioles, 06921 Sophia Antipolis, Francia.
-[^153]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6581).
-[^154]: RS 0.784.403.1
-[^155]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^156]: RS 784.102.1
-[^157]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^158]: RS 784.102.1
-[^159]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^160]: RS 0.784.403.1
+[^143]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
+[^144]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
+[^145]: Introdotto dalla cifra I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^146]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^147]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^148]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
+[^149]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^150]: Nuovo testo giusta la cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^151]: Introdotto dalla cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^152]: Nuovo testo giusta la cifra I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 4775).
+[^153]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^154]: Introdotto dalla cifra I dell’O del 5 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 4775).
+[^155]: Introdotto dalla cifra I dell’O del 14 dic. 1998 (RU 1999 378). Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^156]: Introdotto dalla cifra I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
+[^157]: Questa norma è ottenibile presso l’Istituto europeo delle norme di telecomunicazione, 650 route des Lucioles, 06921 Sophia Antipolis, Francia.
+[^158]: Introdotto dalla cifra I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6581).
+[^159]: RS 0.784.403.1
+[^160]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
 [^161]: RS 784.102.1
-[^162]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^163]: Nuovo testo giusta il n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
-[^164]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^165]: Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
-[^166]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^167]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4051).
-[^168]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^169]: Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
-[^170]: Abrogati dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
-[^171]: Introdotto dal n. I dell’O del 19 dic. 2001 (RU 2002 273). Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
-[^172]: Introdotti dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Abrogati dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+[^162]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^163]: RS 784.102.1
+[^164]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^165]: RS 0.784.403.1
+[^166]: RS 784.102.1
+[^167]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^168]: Nuovo testo giusta la cifra I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+[^169]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^170]: Abrogato dalla cifra I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+[^171]: Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^172]: Abrogato dall’all. n. 2 dell’O del 6 mag. 2026, con effetto dal 1° lug. 2026 (RU 2026 243).
+[^173]: Introdotto dalla cifra I dell’O del 5 apr. 2000 (RU 2000 1093). Abrogato dalla cifra I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+[^174]: Abrogati dalla cifra I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+[^175]: Introdotto dalla cifra I dell’O del 19 dic. 2001 (RU 2002 273). Abrogato dalla cifra I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+[^176]: Introdotti dalla cifra I dell’O del 19 gen. 2005 (RU 2005 691). Abrogati dalla cifra I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
