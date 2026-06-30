@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 152.100"
 title: "Geschäftsordnung des Bürgergemeinderates der Stadt Basel"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/259151/de"
+version: "2026-07-01"
+source: "https://www.lexfind.ch/tolv/260807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5000"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Basel: Bürgergemeinde
 BaB 152.100
 
 Geschäftsordnung des Bürgergemeinderates der Stadt Basel
-Vom 9. September 1986 (Stand 1. Januar 2026)
+Vom 9. September 1986 (Stand 1. Juli 2026)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 11 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22.
 Oktober 1985 1) folgende Geschäftsordnung:
@@ -72,12 +72,14 @@ aus dem Saal weisen lassen.
 
 § 4
 1
+2
 
 1)
 
 Protokoll
 
 Über die Verhandlungen wird ein Protokoll geführt, das der Öffentlichkeit zugänglich ist. *
+Die Protokollführung obliegt der Kanzlei des Bürgergemeinderats. *
 
 BaB 111.100.
 
@@ -108,9 +110,10 @@ Zur Bildung einer Fraktion sind mindestens drei Ratsmitglieder erforderlich.
 
 § 7
 
-Entschädigung *
+Sitzungsgeld *
 
-Die Mitglieder des Bürgergemeinderates erhalten für jede Sitzung im Plenum und für jede Kommissionssitzung ein angemessenes Sitzungsgeld, abgestuft nach ihren jeweiligen Funktionen als Präsiden tin oder Präsident, Protokollführerin oder Protokollführer und Mitglied. *
+Die Mitglieder des Bürgergemeinderates erhalten für jede Sitzung im Plenum und für jede Kommissionssitzung ein angemessenes Sitzungsgeld, abgestuft nach ihren jeweiligen Funktionen als
+Präsident/Präsidentin und Mitglied. *
 1bis
 Die Mitglieder des Bürgergemeinderates können für weitere Tätigkeiten nach Zeitaufwand entschädigt werden. *
 2
@@ -310,12 +313,10 @@ einmal gezählt.
 
 § 24
 
-Wahl der Präsidentin oder des Präsidenten, der Statthalterin oder des Statthalters und
-der Protokollführerin oder des Protokollführers *
+Wahl der Präsidentin oder des Präsidenten und der Statthalterin oder des Statthalters *
 
-Der Bürgergemeinderat wählt in der konstituierenden Sitzung der Legislaturperiode und in der letz ten Sitzung des zweiten sowie des vierten Amtsjahres seine Präsidentin oder seinen Präsidenten, seine
-Statthalterin oder seinen Statthalter und seine Protokollführerin oder seinen Protokollführer auf eine
-Amtsdauer von zwei Jahren. *
+Der Bürgergemeinderat wählt in der konstituierenden Sitzung der Legislaturperiode und in der letz ten Sitzung des zweiten sowie des vierten Amtsjahres seine Präsidentin oder seinen Präsidenten und
+seine Statthalterin oder seinen Statthalter auf eine Amtsdauer von zwei Jahren. *
 2
 Nach Ablauf einer vollen Amtsdauer sind Präsident/Präsidentin und Statthalter/Statthalterin für die
 nächste Amtsdauer in das gleiche Amt nicht mehr wählbar.
@@ -1101,6 +1102,81 @@ KB 17.01.2026
 BaB 152.100
 
 Basel: Bürgergemeinde
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+17.03.2026
+
+01.07.2026
+
+§ 4 Abs. 1
+
+geändert
+
+KB 21.03.2026
+
+17.03.2026
+
+01.07.2026
+
+§ 4 Abs. 2
+
+eingefügt
+
+KB 21.03.2026
+
+17.03.2026
+
+01.07.2026
+
+§7
+
+Titel geändert
+
+KB 21.03.2026
+
+17.03.2026
+
+01.07.2026
+
+§ 7 Abs. 1
+
+geändert
+
+KB 21.03.2026
+
+17.03.2026
+
+01.07.2026
+
+§ 24
+
+Titel geändert
+
+KB 21.03.2026
+
+17.03.2026
+
+01.07.2026
+
+§ 24 Abs. 1
+
+geändert
+
+KB 21.03.2026
+
+10
+
+BaB 152.100
+
+Basel: Bürgergemeinde
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1143,6 +1219,26 @@ geändert
 
 KB 28.10.2017
 
+§ 4 Abs. 1
+
+17.03.2026
+
+01.07.2026
+
+geändert
+
+KB 21.03.2026
+
+§ 4 Abs. 2
+
+17.03.2026
+
+01.07.2026
+
+eingefügt
+
+KB 21.03.2026
+
 § 5 Abs. 1
 
 20.06.2017
@@ -1163,6 +1259,16 @@ Titel geändert
 
 KB 17.01.2026
 
+§7
+
+17.03.2026
+
+01.07.2026
+
+Titel geändert
+
+KB 21.03.2026
+
 § 7 Abs. 1
 
 09.12.2025
@@ -1172,6 +1278,16 @@ KB 17.01.2026
 geändert
 
 KB 17.01.2026
+
+§ 7 Abs. 1
+
+17.03.2026
+
+01.07.2026
+
+geändert
+
+KB 21.03.2026
 
 § 7 Abs. 1
 
@@ -1263,6 +1379,16 @@ Titel geändert
 
 KB 24.06.2023
 
+§ 24
+
+17.03.2026
+
+01.07.2026
+
+Titel geändert
+
+KB 21.03.2026
+
 § 24 Abs. 1
 
 20.06.2023
@@ -1272,6 +1398,16 @@ KB 24.06.2023
 geändert
 
 KB 24.06.2023
+
+§ 24 Abs. 1
+
+17.03.2026
+
+01.07.2026
+
+geändert
+
+KB 21.03.2026
 
 § 28
 
@@ -1523,6 +1659,23 @@ aufgehoben
 
 -
 
+bis
+
+11
+
+BaB 152.100
+
+Basel: Bürgergemeinde
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Titel VI.
 
 28.03.2017
@@ -1583,15 +1736,7 @@ aufgehoben
 
 -
 
-bis
-
-10
-
-Basel: Bürgergemeinde
-
-BaB 152.100
-
-11
+12
 
 Bürgergemeinderat: Geschäftsordnung
 
