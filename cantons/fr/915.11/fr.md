@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "915.11"
 title: "Verordnung zur Unterstützung von Anlagen zur Abwärmenutzung in der Landwirtschaft"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/915.11/versions/7675/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/915.11/versions/8546/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34126"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance pour le soutien des installations de récupération de chaleur dans l'agriculture
 
-du 12.12.2022 (version entrée en vigueur le 01.01.2023)
+du 12.12.2022 (version entrée en vigueur le 01.07.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -66,7 +66,7 @@ Arrête:
 
 ###### Art. 6 Demande
 
-<sup>1</sup> Le requérant ou la requérante doit déposer sa demande de soutien jusqu'au 28 février 2026.
+<sup>1</sup> Le requérant ou la requérante doit déposer sa demande de soutien jusqu'au 1<sup>er</sup> décembre 2026.
 
 <sup>2</sup> Pour être valable, la demande est rédigée au moyen du formulaire ad hoc disponible sur le site Internet de Grangeneuve et être signée et accompagnée des annexes requises.
 
@@ -113,9 +113,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 12.12.2022 | Acte | acte de base | 01.01.2023 | 2022_135 |
+| 31.03.2026 | Art. 6 al. 1 | modifié | 01.07.2026 | 2026_033 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 12.12.2022 | 01.01.2023 | 2022_135 |
+| Art. 6 al. 1 | modifié | 31.03.2026 | 01.07.2026 | 2026_033 |
