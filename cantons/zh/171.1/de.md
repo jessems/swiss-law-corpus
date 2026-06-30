@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2024-05-01"
-source: "https://zh.odat.ch/cc/171.1-125.html"
+version: "2026-07-01"
+source: "https://zh.odat.ch/cc/171.1-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,7 +32,7 @@ beschliesst:
 
 <sup>1</sup> Der Kantonsrat versammelt sich zwischen der siebten und der elften Woche nach der Wahl zur konstituierenden Sitzung.
 
-<sup>2</sup> Er erwahrt das Ergebnis der Wahl und konstituiert sich, sobald er verhandlungs- und beschlussfähig ist.
+<sup>2</sup> Er konstituiert sich, sobald er verhandlungs- und beschlussfähig ist.[^2]
 
 ###### § 3 Verhandlungs- und Beschlussfähigkeit
 
@@ -75,7 +75,7 @@ Jedes Kantonsratsmitglied kann
 
 - a. Vorstösse, parlamentarische Initiativen und Wahlvorschläge einreichen,
 - b. Anträge zu Beratungsgegenständen, zur Traktandenliste, zur Ordnung oder zum Verfahren stellen,
-- c. im Rahmen der durch das Kantonsratsreglement vom 25. März 2019[^2] gesetzten Ordnung das Wort ergreifen,
+- c. im Rahmen der durch das Kantonsratsreglement vom 25. März 2019[^3] gesetzten Ordnung das Wort ergreifen,
 - d. Kommissionsprotokolle und -akten einsehen, soweit diese nicht dem Kommissionsgeheimnis unterstehen.
 
 ###### § 9 b. Immunität
@@ -86,11 +86,11 @@ Die Mitglieder des Kantonsrates und des Regierungsrates äussern sich an den Sit
 
 <sup>1</sup> Die Kantonsratsmitglieder erhalten für ihre parlamentarische Tätigkeit eine Entschädigung. Die Entschädigung wird auf Beginn einer Legislatur der Teuerung angepasst.
 
-<sup>2</sup> Die Kantonsratspräsidentin oder der Kantonsratspräsident und die Vizepräsidentinnen oder Vizepräsidenten erhalten eine zusätzliche pauschale Zulage.[^3]
+<sup>2</sup> Die Kantonsratspräsidentin oder der Kantonsratspräsident und die Vizepräsidentinnen oder Vizepräsidenten erhalten eine zusätzliche pauschale Zulage.[^4]
 
 <sup>3</sup> Der Kantonsrat regelt in einer Verordnung die Einzelheiten der Entschädigung, insbesondere die Ansätze der Sitzungsgelder, die Pauschalentschädigungen und die Spesenpauschalen.
 
-###### § 10a[^4] d. berufliche Vorsorge
+###### § 10a[^5] d. berufliche Vorsorge
 
 <sup>1</sup> Der Kanton versichert die Kantonsratsmitglieder bis zum vollendeten 65. Altersjahr gegen die wirtschaftlichen Folgen von Alter, Tod und Invalidität bei der BVK Personalvorsorge des Kantons Zürich (BVK). Die Versicherung ist freiwillig für Kantonsratsmitglieder, die einen selbstständigen Haupterwerb ausüben.
 
@@ -98,9 +98,9 @@ Die Mitglieder des Kantonsrates und des Regierungsrates äussern sich an den Sit
 
 <sup>3</sup> Ein Ausscheiden aus dem Kantonsrat vor der Vollendung des 65. Altersjahres hat keine besonderen Leistungen zur Folge.
 
-<sup>4</sup> Die Leistungen gemäss Abs. 2 beziehen sich auf den AHV-pflichtigen Jahreslohn unter Einbezug der Sitzungsgelder, sofern dieser Lohn mehr als die Hälfte der maximalen jährlichen AHV-Altersrente gemäss Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung[^5] beträgt. Die Leistungen beziehen sich auch auf den Koordinationsabzug, der den pauschal bestimmten Zeitaufwand für das parlamentarische Mandat berücksichtigt.
+<sup>4</sup> Die Leistungen gemäss Abs. 2 beziehen sich auf den AHV-pflichtigen Jahreslohn unter Einbezug der Sitzungsgelder, sofern dieser Lohn mehr als die Hälfte der maximalen jährlichen AHV-Altersrente gemäss Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung[^6] beträgt. Die Leistungen beziehen sich auch auf den Koordinationsabzug, der den pauschal bestimmten Zeitaufwand für das parlamentarische Mandat berücksichtigt.
 
-###### § 10b[^4] e. Ausnahmen von der beruflichen Vorsorge
+###### § 10b[^5] e. Ausnahmen von der beruflichen Vorsorge
 
 <sup>1</sup> Kantonsratsmitglieder, die auf eine freiwillige Versicherung verzichten oder deren Jahreslohn die Hälfte der maximalen jährlichen AHV-Altersrente nicht übersteigt, erhalten am Ende jedes Amtsjahres anstelle der Leistungen gemäss § 10 a einen Vorsorgebeitrag in der Höhe des Arbeitgeberbeitrags gemäss § 10 a Abs. 2 auf den Jahreslohn gemäss § 10 a Abs. 4.
 
@@ -116,7 +116,7 @@ Die Kantonsratsmitglieder wahren den parlamentarischen Anstand. Sie enthalten si
 
 ###### § 13 c. Verschwiegenheit
 
-Die Kantonsratsmitglieder sind zur Verschwiegenheit verpflichtet, sofern sie aufgrund ihrer amtlichen Tätigkeit von Tatsachen Kenntnis erhalten, gegen deren Bekanntgabe ein überwiegendes öffentliches oder privates Interesse gemäss § 23 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^6] spricht oder eine besondere Vorschrift dies vorsieht.
+Die Kantonsratsmitglieder sind zur Verschwiegenheit verpflichtet, sofern sie aufgrund ihrer amtlichen Tätigkeit von Tatsachen Kenntnis erhalten, gegen deren Bekanntgabe ein überwiegendes öffentliches oder privates Interesse gemäss § 23 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^7] spricht oder eine besondere Vorschrift dies vorsieht.
 
 ###### § 14 d. Offenlegung der Interessenbindungen
 
@@ -217,7 +217,7 @@ Die Kantonsratsmitglieder sind zur Verschwiegenheit verpflichtet, sofern sie auf
 - e. vertritt den Kantonsrat gegen aussen,
 - f. erstattet Bericht und stellt Antrag an den Kantonsrat zu Beratungsgegenständen, die dessen Organisation, Verfahren und Finanzen betreffen,
 - g. beschliesst über Gesuche zur Einsicht in die Protokolle und Akten des Kantonsrates und seiner Organe,
-- h. ist zuständig für die Berichtigung von Fehlern gemäss § 16 des Publikationsgesetzes vom 30. November 2015[^7] nach der Schlussabstimmung über einen Beschluss oder Erlass,
+- h. ist zuständig für die Berichtigung von Fehlern gemäss § 16 des Publikationsgesetzes vom 30. November 2015[^8] nach der Schlussabstimmung über einen Beschluss oder Erlass,
 - i. ist zuständig für alle Aufgaben, die keinem anderen Organ des Kantonsrates zugewiesen sind.
 
 <sup>2</sup> Sie sorgt für die Koordination der Organe des Kantonsrates unter einander und mit dem Regierungsrat. Sie lädt dazu die Präsidentinnen und Präsidenten der ständigen Kommissionen zu gemeinsamen Sitzungen ein.
@@ -231,7 +231,7 @@ Die Kantonsratsmitglieder sind zur Verschwiegenheit verpflichtet, sofern sie auf
 - c. die Aufsichtskommissionen mit Abklärungen beauftragen,
 - d. zur Erfüllung ihrer Aufgaben Subkommissionen einsetzen, in die auch weitere Kantonsratsmitglieder Einsitz nehmen können.
 
-<sup>2</sup> Bezüglich der Ausgabenkompetenzen ist die Geschäftsleitung dem Regierungsrat gleichgestellt. §§ 19–25 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 (CRG)[^8] finden analog Anwendung.
+<sup>2</sup> Bezüglich der Ausgabenkompetenzen ist die Geschäftsleitung dem Regierungsrat gleichgestellt. §§ 19–25 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 (CRG)[^9] finden analog Anwendung.
 
 ###### § 23 Informationsdelegation
 
@@ -319,7 +319,7 @@ Die Kantonsratsmitglieder sind zur Verschwiegenheit verpflichtet, sofern sie auf
 
 <sup>2</sup> Sie ist zuständig für die Vorbereitung der durch den Kantonsrat vorzunehmenden Wahlen und unterbreitet diesem ihre einstimmigen Wahlvorschläge.
 
-<sup>3</sup> Die für die obersten Gerichte zuständige Aufsichtskommission prüft zuhanden der Interfraktionellen Konferenz die Kandidaturen der Richterinnen und Richter gemäss Art. 75 der Verfassung des Kantons Zürich vom 27. Februar 2005 (KV)[^9].
+<sup>3</sup> Die für die obersten Gerichte zuständige Aufsichtskommission prüft zuhanden der Interfraktionellen Konferenz die Kandidaturen der Richterinnen und Richter gemäss Art. 75 der Verfassung des Kantons Zürich vom 27. Februar 2005 (KV)[^10].
 
 <sup>4</sup> Die Interfraktionelle Konferenz konstituiert sich selbst.
 
@@ -596,7 +596,7 @@ Der Kantonsrat stellt innert sechs Monaten fest, ob die Initiative von mindesten
 
 <sup>1</sup> Vor der Schlussabstimmung unterbreitet die Kommission ihren Entwurf der Redaktionskommission.
 
-<sup>2</sup> Die Kommission erstattet dem Kantonsrat Bericht und stellt Antrag. Der Bericht richtet sich nach den Vorgaben gemäss § 81 Abs. 1.[^10]
+<sup>2</sup> Die Kommission erstattet dem Kantonsrat Bericht und stellt Antrag. Der Bericht richtet sich nach den Vorgaben gemäss § 81 Abs. 1.[^11]
 
 <sup>3</sup> Lehnt die Kommission ihren Entwurf in der Schlussabstimmung ab, beantragt sie dem Kantonsrat Ablehnung der parlamentarischen Initiative.
 
@@ -614,7 +614,7 @@ Beschliesst der Kantonsrat aufgrund einer parlamentarischen Initiative, eine Sta
 
 ###### § 69 Einreichung
 
-<sup>1</sup> Eine parlamentarische Initiative auf Ergreifen eines fakultativen Referendums gegen einen eidgenössischen Erlass gemäss Art. 141 BV[^11] ist spätestens am zweiten Montag nach der Publikation des Erlasses im Bundesblatt einzureichen.
+<sup>1</sup> Eine parlamentarische Initiative auf Ergreifen eines fakultativen Referendums gegen einen eidgenössischen Erlass gemäss Art. 141 BV[^12] ist spätestens am zweiten Montag nach der Publikation des Erlasses im Bundesblatt einzureichen.
 
 <sup>2</sup> Der Kantonsrat teilt dem Regierungsrat den Eingang der Initiative umgehend mit.
 
@@ -640,7 +640,7 @@ Bei zeitlicher Dringlichkeit kann die Geschäftsleitung andere Fristen und Termi
 
 ###### § 74 Antrag des Regierungsrates
 
-<sup>1</sup> Bis spätestens am vierten Montag nach der Publikation eines Erlasses gemäss Art. 141[^11] BV im Bundesblatt erstattet der Regierungsrat dem Kantonsrat Bericht und stellt Antrag auf Ergreifen eines fakultativen Referendums.
+<sup>1</sup> Bis spätestens am vierten Montag nach der Publikation eines Erlasses gemäss Art. 141[^12] BV im Bundesblatt erstattet der Regierungsrat dem Kantonsrat Bericht und stellt Antrag auf Ergreifen eines fakultativen Referendums.
 
 <sup>2</sup> Die Geschäftsleitung überweist den Beratungsgegenstand einer Kommission zu Bericht und Antrag.
 
@@ -705,7 +705,7 @@ Das parlamentarische Verfahren beginnt mit der Einreichung der Beratungsgegenst�
 - d. die finanziellen und personellen Auswirkungen für den Kanton und die Gemeinden sowie die Kostendeckung bei der Finanzplanung,
 - e. die Auswirkungen auf Wirtschaft, Gesellschaft, Umwelt und künftige Generationen,
 - f. die im Gesetz vorgesehenen Kompetenzdelegationen,
-- g. die zu treffenden Massnahmen zur administrativen Entlastung der Unternehmen.
+- g. [^13] die zu treffenden Massnahmen zur Entlastung der Unternehmen.
 
 <sup>2</sup> Die Gewichtung der einzelnen Punkte ist dem einzelnen Beratungsgegenstand anzupassen. Berichte zu Postulaten sind von den Anforderungen ausgenommen.
 
@@ -742,7 +742,7 @@ Das parlamentarische Verfahren beginnt mit der Einreichung der Beratungsgegenst�
 
 <sup>1</sup> Das zuständige Mitglied des Regierungsrates ist berechtigt und auf Verlangen der Kommission verpflichtet, die Anträge des Regierungsrates an den Kommissionssitzungen persönlich zu vertreten. Es kann sich von Angestellten des Kantons begleiten lassen.
 
-<sup>2</sup> Die Kommission kann an einer Sitzung beschliessen, die Beratungen vorübergehend ohne Mitglied des Regierungsrates und die Angestellten des Kantons durchzuführen.[^12]
+<sup>2</sup> Die Kommission kann an einer Sitzung beschliessen, die Beratungen vorübergehend ohne Mitglied des Regierungsrates und die Angestellten des Kantons durchzuführen.[^14]
 
 <sup>3</sup> Die Kommissionen können für die Ausarbeitung von Umsetzungsvorlagen und Gegenvorschlägen zu Volks-, Behörden- und Einzelinitiativen oder zur Zusammenstellung von Vernehmlassungsergebnissen im Einvernehmen mit dem zuständigen Mitglied des Regierungsrates bzw. der Staatsschreiberin oder dem Staatsschreiber Angestellte des Kantons beiziehen.
 
@@ -750,7 +750,7 @@ Das parlamentarische Verfahren beginnt mit der Einreichung der Beratungsgegenst�
 
 ###### § 86 d. Bericht und Antrag an den Kantonsrat
 
-<sup>1</sup> Die Kommission stellt dem Kantonsrat Antrag und erstattet ihm mündlich Bericht. Sie äussert sich in ihrem Bericht zu Abweichungen vom beim Kantonsrat eingereichten Antrag, insbesondere auch zu den finanziellen Auswirkungen.[^10]
+<sup>1</sup> Die Kommission stellt dem Kantonsrat Antrag und erstattet ihm mündlich Bericht. Sie äussert sich in ihrem Bericht zu Abweichungen vom beim Kantonsrat eingereichten Antrag, insbesondere auch zu den finanziellen Auswirkungen.[^11]
 
 <sup>2</sup> Lehnt die Kommission den Beratungsgegenstand in der Schlussabstimmung ab, beantragt sie dem Kantonsrat Nichteintreten. Sämtliche in der Kommission gestellten Anträge fallen dahin.
 
@@ -863,7 +863,7 @@ Die Sachkommissionen können zu Vorhaben der interkantonalen und internationalen
 
 ###### § 100 d. Konsultation
 
-<sup>1</sup> Vor der Erteilung eines Verhandlungsmandats für Verträge oder für die Mitwirkung in interkantonalen Gremien nach § 7a des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005[^13] konsultiert der Regierungsrat die Sachkommission, wenn
+<sup>1</sup> Vor der Erteilung eines Verhandlungsmandats für Verträge oder für die Mitwirkung in interkantonalen Gremien nach § 7a des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005[^15] konsultiert der Regierungsrat die Sachkommission, wenn
 
 - a. der Vertrag der Genehmigung des Kantonsrates untersteht,
 - b. der Entscheid Verfassungs- oder Gesetzesrang oder den Rang einer gesetzesvertretenden Verordnung nach Art. 32 lit. b und Art. 33 Abs. 1 lit. b KV hat.
@@ -1032,8 +1032,8 @@ Die Untersuchungskommission kann
 
 <sup>3</sup> Im Übrigen gelten sinngemäss die Bestimmungen der
 
-- a. Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^14] für Sachverhaltsermittlungen gemäss § 119 lit. a und b,
-- b. Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^15] für Sachverhaltsermittlungen gemäss § 119 lit. d.
+- a. Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^16] für Sachverhaltsermittlungen gemäss § 119 lit. a und b,
+- b. Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^17] für Sachverhaltsermittlungen gemäss § 119 lit. d.
 
 ###### § 121 Rechte der Betroffenen
 
@@ -1073,7 +1073,7 @@ Folgende Wahlen werden im geheimen Verfahren durchgeführt:
 - b. Mitglieder der obersten Gerichte und die Handelsrichterinnen und Handelsrichter,
 - c. Mitglieder des Baurekursgerichts und des Steuerrekursgerichts,
 - d. Mitglieder des Bankpräsidiums der Kantonalbank,
-- e. Beauftragte oder Beauftragter für den Datenschutz, Leiterin oder Leiter der Finanzkontrolle, Ombudsperon.
+- e. Beauftragte oder Beauftragter für den Datenschutz, Leiterin oder Leiter der Finanzkontrolle, Ombudsperson.
 
 ###### § 126 Erforderliches Mehr
 
@@ -1107,7 +1107,7 @@ Folgende Wahlen werden im geheimen Verfahren durchgeführt:
 
 ###### § 129 Verweisung
 
-Ist das Verfahren über die besonderen Einzelakte nicht abschliessend geregelt, finden die Bestimmungen des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^16] sinngemäss Anwendung.
+Ist das Verfahren über die besonderen Einzelakte nicht abschliessend geregelt, finden die Bestimmungen des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^18] sinngemäss Anwendung.
 
 ###### § 130 Begnadigung
 
@@ -1183,7 +1183,7 @@ Ist das Verfahren über die besonderen Einzelakte nicht abschliessend geregelt, 
 
 ###### § 138 c. Haftungsansprüche
 
-<sup>1</sup> Der Kantonsrat kann Schadenersatz- oder Rückgriffsansprüche des Kantons gestützt auf das Haftungsgesetz vom 14. September 1969[^17], das Gesetz betreffend die Elektrizitätswerke des Kantons Zürich vom 19. Juni 1983[^18] oder das Kantonalbankgesetz vom 28. September 1997[^19] geltend machen.
+<sup>1</sup> Der Kantonsrat kann Schadenersatz- oder Rückgriffsansprüche des Kantons gestützt auf das Haftungsgesetz vom 14. September 1969[^19], das Gesetz betreffend die Elektrizitätswerke des Kantons Zürich vom 19. Juni 1983[^20] oder das Kantonalbankgesetz vom 28. September 1997[^21] geltend machen.
 
 <sup>2</sup> Die Aufsichtskommission trifft die erforderlichen Abklärungen. Sie kann im Einvernehmen mit dem zuständigen Mitglied des Regierungsrates eine Fachperson der kantonalen Verwaltung zur Beratung beiziehen. Sie holt eine Stellungnahme der Behörde oder des Organs ein, gegen dessen Mitglied sich der Schadenersatzanspruch richtet.
 
@@ -1199,7 +1199,7 @@ Ist das Verfahren über die besonderen Einzelakte nicht abschliessend geregelt, 
 
 <sup>4</sup> Wird der Kostenvorschuss nicht rechtzeitig geleistet, wird die Eingabe nicht behandelt.
 
-###### § 139a[^20] Zukunftspreis
+###### § 139a[^22] Zukunftspreis
 
 <sup>1</sup> Der Zürcher Zukunftspreis wird an Personen oder Organisationen verliehen, die sich mit herausragenden Leistungen oder Projekten um den Kanton Zürich verdient gemacht haben.
 
@@ -1233,7 +1233,7 @@ Ist das Verfahren über die besonderen Einzelakte nicht abschliessend geregelt, 
 
 Der Kantonsrat erlässt die ausführenden Bestimmungen zu diesem Gesetz.
 
-###### § 142a[^21] Übergangsbestimmung
+###### § 142a[^23] Übergangsbestimmung
 
 <sup>1</sup> § 10 Abs. 3 gilt bis zum Inkrafttreten einer gesetzlichen Regelung der Entschädigungen der Kantonsratsmitglieder.
 
@@ -1243,12 +1243,12 @@ Der Kantonsrat erlässt die ausführenden Bestimmungen zu diesem Gesetz.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Gesetz über die politischen Rechte vom 1. September 2003[^22]: . . .[^23]
-- b. Gesetz über die Information und den Datenschutz vom 12. Februar 2007[^6]: . . .[^23]
-- c. Publikationsgesetz vom 30. November 2015[^7]: . . .[^23]
-- d. Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^16]: . . .[^23]
-- e. Finanzkontrollgesetz vom 30. Oktober 2000[^24]: . . .[^23]
-- f. Kantonalbankgesetz vom 28. September 1997[^19]: . . .[^23]
+- a. Gesetz über die politischen Rechte vom 1. September 2003[^24]: . . .[^25]
+- b. Gesetz über die Information und den Datenschutz vom 12. Februar 2007[^7]: . . .[^25]
+- c. Publikationsgesetz vom 30. November 2015[^8]: . . .[^25]
+- d. Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^18]: . . .[^25]
+- e. Finanzkontrollgesetz vom 30. Oktober 2000[^26]: . . .[^25]
+- f. Kantonalbankgesetz vom 28. September 1997[^21]: . . .[^25]
 
 ###### § 144 Aufhebung bisherigen Rechts
 
@@ -1264,7 +1264,7 @@ Das Kantonsratsgesetz vom 5. April 1981 wird aufgehoben.
 
 <sup>1</sup> Dieses Gesetz tritt am 1. Mai 2020 in Kraft mit Ausnahme von § 10 Abs. 2.
 
-<sup>2</sup> § 10 Abs. 2 tritt mit Inkraftsetzung der Verordnung gemäss § 10 Abs. 3 in Kraft[^3].
+<sup>2</sup> § 10 Abs. 2 tritt mit Inkraftsetzung der Verordnung gemäss § 10 Abs. 3 in Kraft[^4].
 
 # Übergangsbestimmung zur Änderung vom 27. November 2023
 
@@ -1273,26 +1273,28 @@ Das Kantonsratsgesetz vom 5. April 1981 wird aufgehoben.
 § 139 a gilt, bis der Betrag von 1 Mio. Franken aufgebraucht ist, jedoch längstens für 20 Jahre nach seinem Inkrafttreten.
 
 [^1]: OS 74, 387.
-[^2]: LS 171.11.
-[^3]: Inkrafttreten: 1. Mai 2020 (LS 171.21).
-[^4]: Eingefügt durch G vom 27. Januar 2020 (OS 75, 227; ABl 2019-11-08). In Kraft seit 1. Mai 2020.
-[^5]: SR 831.10 ff.
-[^6]: LS 170.4.
-[^7]: LS 170.5.
-[^8]: LS 611.
-[^9]: LS 101.
-[^10]: Fassung gemäss G vom 14. März 2022 (OS 77, 315; ABl 2021-07-09). In Kraft seit 1. August 2022.
-[^11]: SR 101.
-[^12]: Eingefügt durch G vom 27. November 2023 (OS 79, 82; ABl 2022-09-23). In Kraft seit 1. Mai 2024.
-[^13]: LS 172.1.
-[^14]: SR 272.
-[^15]: SR 312.0.
-[^16]: LS 175.2.
-[^17]: LS 170.1.
-[^18]: LS 732.1.
-[^19]: LS 951.1.
-[^20]: Eingefügt durch KRB über den Zukunfspreis des Kantonsrates vom 27. November 2023 (OS 79, 84; ABl 2023-02-03). In Kraft seit 1. Mai 2024.
-[^21]: Eingefügt durch G vom 17. April 2023 (OS 79, 80; ABl 2023-02-03.). In Kraft seit 1. Mai 2024.
-[^22]: LS 161.
-[^23]: Text siehe OS 74, 387.
-[^24]: LS 614.
+[^2]: Fassung gemäss G vom 24. November 2025 (OS 81, 261; ABl 2025-07-18). In Kraft seit 1. Juli 2026.
+[^3]: LS 171.11.
+[^4]: Inkrafttreten: 1. Mai 2020 (LS 171.21).
+[^5]: Eingefügt durch G vom 27. Januar 2020 (OS 75, 227; ABl 2019-11-08). In Kraft seit 1. Mai 2020.
+[^6]: SR 831.10 ff.
+[^7]: LS 170.4.
+[^8]: LS 170.5.
+[^9]: LS 611.
+[^10]: LS 101.
+[^11]: Fassung gemäss G vom 14. März 2022 (OS 77, 315; ABl 2021-07-09). In Kraft seit 1. August 2022.
+[^12]: SR 101.
+[^13]: Fassung gemäss Standortförderungs- und Unternehmensentlastungsgesetz vom 27. Oktober 2025 (OS 81, 319; ABl 2023-05-26). In Kraft seit 1. Juli 2026.
+[^14]: Eingefügt durch G vom 27. November 2023 (OS 79, 82; ABl 2022-09-23). In Kraft seit 1. Mai 2024.
+[^15]: LS 172.1.
+[^16]: SR 272.
+[^17]: SR 312.0.
+[^18]: LS 175.2.
+[^19]: LS 170.1.
+[^20]: LS 732.1.
+[^21]: LS 951.1.
+[^22]: Eingefügt durch KRB über den Zukunfspreis des Kantonsrates vom 27. November 2023 (OS 79, 84; ABl 2023-02-03). In Kraft seit 1. Mai 2024.
+[^23]: Eingefügt durch G vom 17. April 2023 (OS 79, 80; ABl 2023-02-03.). In Kraft seit 1. Mai 2024.
+[^24]: LS 161.
+[^25]: Text siehe OS 74, 387.
+[^26]: LS 614.
