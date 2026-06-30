@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.11"
 title: "Reglement über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2024-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/8074/show_as_json"
+version: "2026-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/8621/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4403"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Ausübung der politischen Rechte
 
 (PRR)
 
-vom 10.07.2001 (Fassung in Kraft getreten am 01.12.2024)
+vom 10.07.2001 (Fassung in Kraft getreten am 01.07.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -97,22 +97,23 @@ beschliesst:
 
 <sup>2</sup> Die Staatskanzlei ist für die Arbeiten in Zusammenhang mit der Durchführung der Urnengänge und ihrer Auszählung, insbesondere für die Vorbereitung der Einberufungsbeschlüsse, die Veröffentlichung der Ergebnisse sowie die Wahl und die Implementierung von Computersoftware, zuständig.
 
-<sup>3</sup> Der Oberamtmann stellt die Aufsicht über den ordnungsgemässen Ablauf aller Urnengänge sicher.
+<sup>3</sup> Die Oberamtsperson gewährleistet den ordnungsgemässen Ablauf aller Urnengänge.
 
 <sup>4</sup> Die vorerwähnten Behörden arbeiten zusammen, so dass der reibungslose Ablauf der Urnengänge gewährleistet ist.
 
-###### Art. 8 Abgabe des Stimm- und Wahlmaterials an die Gemeinden (Art. 10 und 12 PRG)
+###### Art. 8 Abgabe des Stimmmaterials an die Gemeinden (Art. 10 und 12 PRG)
 
 <sup>1</sup> Die Staatskanzlei liefert den Gemeinden je nach Urnengang:
 
 - a) die Stimmzettel;
 - b) die leeren und gedruckten Wahllisten oder die Maske der Wahllisten;
 - c) die Stimmcouverts;
-- d) die Antwortcouverts gegen Rechnung.
+- d) die Antwortcouverts gegen Rechnung;
+- e) die amtlichen Wahlzettel.
 
 <sup>2</sup> Die Übernahme der Druckkosten für die Wahllisten oder ihre Maske sowie ihre Verteilung werden in den Artikeln 38 und 40 PRG geregelt.
 
-<sup>3</sup> Die Vorschriften von Artikel 22c PRG in Zusammenhang mit der Herstellung von Stimmzetteln, die mit optischen Lesegeräten kompatibel sind, bleiben vorbehalten.
+<sup>3</sup> Die in Art. 22c PRG vorgesehenen Vorschriften in Zusammenhang mit der Herstellung von mit technischen Mitteln kompatiblen Stimmzetteln bleiben vorbehalten.
 
 ###### Art. 9 Angaben auf dem Stimmrechtsausweis (Art. 12 PRG)
 
@@ -131,25 +132,27 @@ beschliesst:
 
 ###### Art. 10 Stimmmaterial (Art. 12 PRG)
 
-<sup>1</sup> Das Stimmmaterial umfasst:
+<sup>1</sup> Das Stimm- und Informationsmaterial umfasst ein Stimmcouvert, in das alle ausgefüllten Stimmzettel und Wahlzettel einzulegen sind, sowie:
 
 - a) bei kantonalen Abstimmungen:
   -  ein Exemplar des zur Abstimmung unterbreiteten Gesetzes oder Dekrets;
-  -  ein Stimmcouvert;
+  -  …
   -  einen leeren Stimmzettel;
-  -  die Erläuterungen des Staatsrates.
+  -  die Abstimmungsbroschüre des Staatsrats;
 - b) bei kantonalen Wahlen:
-  -  ein Stimmcouvert;
-  -  eine leere Wahlliste;
+  -  …
+  -  gegebenenfalls einen amtlichen Wahlzettel;
   -  gegebenenfalls die gedruckten Wahllisten.
 - c) bei Gemeindeabstimmungen:
   -  die Unterlagen zu dem zur Abstimmung unterbreiteten Erlass;
-  -  ein Stimmcouvert;
+  -  …
   -  einen leeren Stimmzettel.
+  -  die Abstimmungsbroschüre des Gemeinderats;
 - d) bei Gemeindewahlen:
-  -  ein Stimmcouvert;
-  -  eine leere Wahlliste;
-  -  gegebenenfalls die gedruckten Wahllisten.
+  -  …
+  -  gegebenenfalls einen amtlichen Wahlzettel;
+  -  gegebenenfalls die gedruckten Wahllisten;
+  -  gegebenenfalls eine Abstimmungsbroschüre.
 
 <sup>2</sup> Wer den Stimmrechtsausweis oder das Stimmmaterial nicht erhalten oder verloren hat, kann beides auf der Gemeindeschreiberei oder während des Urnengangs im Wahlbüro beziehen.
 
@@ -178,11 +181,11 @@ beschliesst:
 - a) den Vermerk, dass die Person den Stimmrechtsausweis eigenhändig unterschreiben muss;
 - b) den Vermerk, wonach in Anwendung von Artikel 282 des Schweizerischen Strafgesetzbuchs mit einer Freiheitsstrafe bis zu drei Jahren oder einer Geldstrafe bestraft werden kann, wer unbefugt an einer Abstimmung teilnimmt, insbesondere einen nicht für ihn bestimmten Stimmrechtsausweis verwendet oder eine Unterschrift fälscht.
 
-<sup>2</sup> Die Antwortcouverts müssen sogleich nach ihrem Eintreffen auf der Gemeindeschreiberei registriert und in eine separate, verschlossene Urne gelegt werden. Diese wird zusammen mit einem Protokoll, das die Zahl der vorzeitig abgegebenen Stimmen (eingegangene Stimmzettel) angibt, am Beginn der Auszählung (Art. 16a Abs. 2) der Präsidentin oder dem Präsidenten des Wahlbüros übergeben.
+<sup>2</sup> Die Antwortcouverts können ab ihrem Erhalt bei der Gemeindeschreiberei geöffnet werden, um sie zu erfassen und die Stimmberechtigung der Stimmenden zu überprüfen. Anschliessend müssen sie registriert und in eine separate, verschlossene Urne gelegt werden. Diese wird zusammen mit einem Protokoll, das die Zahl der vorzeitig abgegebenen Stimmen (eingegangene Stimmzettel) angibt, am Beginn der Auszählung (Art. 16a Abs. 2) der Präsidentin oder dem Präsidenten des Wahlbüros übergeben.
 
 <sup>3</sup> Die Antwortcouverts, die nicht registriert werden können, müssen separat an einem sicheren Ort aufbewahrt werden und der Präsidentin oder dem Präsidenten des Wahlbüros zu Beginn der Auszählung zur Auszählung übergeben werden (Artikel 16a Abs. 2). Das Wahlbüro entscheidet über die Gültigkeit der Stimme (Art. 18 Abs. 2 PRG).
 
-<sup>4</sup> Die Antwortcouverts können erst beim Beginn der Auszählung (Art. 16a Abs. 2) geöffnet werden. Der Gemeindestempel wird dann auf dem Stimmmaterial angebracht und das Stimmcouvert, das den Stimmzettel oder die Wahlliste enthält, wird in die Urne gelegt.
+<sup>4</sup> …
 
 ###### Art. 15 Stimmabgabe daheim (Art. 19 PRG)
 
@@ -212,27 +215,29 @@ beschliesst:
 
 <sup>2</sup> Mit der Auszählung der abgegebenen oder brieflich eingegangenen Stimmzettel oder Wahllisten nach Artikel 22 Abs. 2 PRG kann jedoch am Morgen des Abstimmungssonntags, um 7.00 Uhr, begonnen werden. Wenn nötig, kann der Gemeinderat beschliessen, die Auszählung um höchstens zwei Stunden vorzuverlegen.
 
-###### Art. 17 Ungültige Stimmzettel und Wahllisten, zurückgewiesene Antwortcouverts
+###### Art. 17 Ungültige amtliche Wahlzettel und Wahllisten, zurückgewiesene Antwortcouverts
 
-<sup>1</sup> Enthält ein Couvert mehrere gleich lautende Stimmzettel oder Listen, so ist nur einer bzw. eine gültig; die übrigen werden für ungültig erklärt.
+<sup>1</sup> Enthält ein Stimmcouvert mehrere gleich lautende amtliche Wahlzettel oder Wahllisten, so ist nur einer bzw. eine gültig; die übrigen werden für ungültig erklärt.
 
-<sup>2</sup> Wird ein Stimmzettel oder eine Wahlliste in einem nicht für ihn oder sie bestimmten Couvert abgegeben, so ist er oder sie ungültig.
+<sup>2</sup> …
 
-<sup>3</sup> Die Antwortcouverts, die in Anwendung von Artikel 18 Abs. 3 Bst. a, 2. Satz, PRG zurückgewiesen werden, werden nicht geöffnet. Sie werden im Protokoll im Sinne von Artikel 14 Abs. 2 als zurückgewiesen vermerkt.
+<sup>3</sup> Die Antwortcouverts, die in Anwendung von Artikel 18 Abs. 3 Bst. a, 2. Satz PRG zurückgewiesen werden, werden im Protokoll im Sinne von Artikel 14 Abs. 2 als zurückgewiesen vermerkt.
 
 ###### Art. 18 Protokoll der Ergebnisse (Art. 26 PRG)
 
 <sup>1</sup> Die amtlichen Formulare für das Protokoll der Ergebnisse werden erstellt:
 
 - a) von der Staatskanzlei für die kantonalen Ergebnisse;
-- b) von den Oberämtern für die Ergebnisse der Wahlen in den Grossen Rat und das Amt des Oberamtmanns;
+- b) von den Oberämtern für die Ergebnisse der Wahlen in den Grossen Rat und das Amt der Oberamtsperson;
 - c) von den Wahlbüros der Gemeinden für die kommunalen Ergebnisse.
 
 ###### Art. 19 Aufbewahrung und Vernichtung der Akten (Art. 30 PRG)
 
 <sup>1</sup> Ein Exemplar des Protokolls über die Handlungen des Wahlbüros bei jedem Urnengang wird im Gemeindearchiv aufbewahrt.
 
-<sup>2</sup> Ein Exemplar des Protokolls über die Ergebnisse jedes Urnengangs wird im Archiv der Staatskanzlei oder der Gemeinde aufbewahrt.
+<sup>2</sup> Ein Exemplar des kantonalen Protokolls über die Ergebnisse jedes eidgenössischen und kantonalen Urnengangs wird im Archiv der Staatskanzlei aufbewahrt.
+
+<sup>2a</sup> Ein Exemplar des Protokolls über die Ergebnisse jedes kommunalen Urnengangs wird im Gemeindearchiv aufbewahrt.
 
 <sup>3</sup> Die Akten der Abstimmungen und Wahlen (Couverts, Stimmzettel, Listen, Rekapitulationstabellen, Stimmrechtsausweise usw.) werden bei der Gemeinde aufbewahrt.
 
@@ -252,9 +257,9 @@ beschliesst:
 
 <sup>1</sup> Bei der Einreichung einer Kandidatenliste stellt die für deren Entgegennahme zuständige Behörde eine Empfangsbestätigung aus.
 
-###### Art. 21 Inhalt der ausgehändigten Wahllisten (Art. 39 PRG)
+###### Art. 21 Inhalt der amtlichen Wahllisten und der amtlichen Wahlzettel (Art. 39 PRG)
 
-<sup>1</sup> Die von der Behörde gedruckten und veröffentlichten Wahllisten, die den Stimmberechtigten zugestellt werden, enthalten folgende Angaben:
+<sup>1</sup> Die von der Behörde veröffentlichten amtlichen Wahllisten, die den Stimmberechtigten zugestellt werden, enthalten folgende Angaben:
 
 - a) die Listennummer und die Listenbezeichnung;
 - b) die Nummerierung der Kandidatinnen und Kandidaten;
@@ -262,13 +267,20 @@ beschliesst:
 - d) den Vornamen;
 - e) gegebenenfalls andere geeignete Angaben, um die kandidierende Person zu identifizieren und von den übrigen Kandidatinnen und Kandidaten zu unterscheiden.
 
+<sup>1a</sup> Die von der Behörde veröffentlichten amtlichen Wahlzettel, die den Stimmberechtigten zugestellt werden, enthalten folgende Angaben:
+
+- a) die Nummer und die Bezeichnung der Partei oder des Bündnisses;
+- b) den Namen;
+- c) den Vornamen;
+- d) gegebenenfalls andere geeignete Angaben, um die kandidierende Person zu identifizieren und von den übrigen Kandidatinnen und Kandidaten zu unterscheiden.
+
 <sup>2</sup> Die leeren Wahllisten enthalten anstelle der Angaben auf den gedruckten Wahllisten leere Felder.
 
 ###### Art. 22 Ordnungsnummer und Veröffentlichung der amtlichen Listen (Art. 58 PRG)
 
 <sup>1</sup> Die Staatskanzlei kann bei den eidgenössischen und kantonalen Wahlen Weisungen für die Vergabe der Ordnungsnummern an die anerkannten politischen Parteien oder Wählergruppen erlassen.
 
-<sup>2</sup> Nur die amtlichen Listen (endgültige Wahllisten) werden öffentlich bekannt gemacht. Sie werden öffentlich angeschlagen oder auf eine andere geeignete Weise veröffentlicht.
+<sup>2</sup> Nur die amtlichen Listen (endgültige Wahllisten) und die amtlichen Wahlzettel werden öffentlich bekannt gemacht. Sie werden öffentlich angeschlagen oder auf eine andere geeignete Weise veröffentlicht.
 
 ###### Art. 23 Veröffentlichung der Ergebnisse der Gemeindewahlen (Art. 60 Abs. 4 PRG)
 
@@ -300,17 +312,17 @@ beschliesst:
 
 <sup>2</sup> Die Durchführung einer Ergänzungswahl im Sinne von Artikel 77 Abs. 2 PRG bleibt vorbehalten.
 
-###### Art. 26 Wahl in einem Wahlgang ohne Einreichung von Listen (Art. 81 und 82 PRG)
+###### Art. 26 Offene Wahl (Art. 81 und 82 PRG)
 
 <sup>1</sup> Die Behörde informiert die wählbaren Personen, die Stimmen erhalten haben, und teilt ihnen mit, welchen Platz sie auf der Liste der Ergebnisse einnehmen.
 
-<sup>2</sup> Die Behörde fragt die Personen, die Stimmen erhalten haben, ausdrücklich, ob sie die Wahl annehmen, und macht sie darauf aufmerksam, dass das Ausbleiben einer fristgerechten Antwort als Wahlverzicht gilt.
+<sup>2</sup> Die Behörde fragt die nach Artikel 82 Abs. 1 PRG gewählten Personen ausdrücklich, ob sie die Wahl annehmen, und macht sie darauf aufmerksam, dass das Ausbleiben einer fristgerechten Antwort als Wahlverzicht gilt.
 
 <sup>3</sup> Wenn viele Personen Stimmen erzielt haben, kann sich die Behörde darauf beschränken, lediglich die Personen zu kontaktieren, die eine erhebliche Stimmenzahl erhalten haben. Können nicht alle freien Sitze besetzt werden, weil nicht genügend Personen die Wahl annehmen, so werden die nachfolgenden kontaktiert.
 
 <sup>4</sup> Bei einer späteren Vakanz kann die Liste der Ergebnisse nicht mehr verwendet werden, da eine Ergänzungswahl durchgeführt werden muss.
 
-###### Art. 27 Wahl in zwei Wahlgängen ohne Einreichung von Listen (Art. 99 und 100 PRG)
+###### Art. 27 Offene Wahl in zwei Wahlgängen (Art. 90 PRG)
 
 <sup>1</sup> Nach dem ersten Wahlgang informiert die Behörde die Personen, die das absolute Mehr erreicht haben, schriftlich und fragt sie ausdrücklich, ob sie die Wahl annehmen. Sie macht sie darauf aufmerksam, dass das Ausbleiben einer fristgerechten Antwort als Wahlverzicht gilt.
 
@@ -320,9 +332,9 @@ beschliesst:
 
 <sup>4</sup> Bei den Gemeindewahlen muss das Oberamt über diese Handlungen informiert werden.
 
-###### Art. 27a Ersatzkandidaturen (Art. 91 Abs. 1 und 2 PRG)
+###### Art. 27a Zweiter Wahlgang (Art. 91 Abs. 1 und 2 PRG)
 
-<sup>1</sup> Personen, die zum zweiten Wahlgang zugelassen wären, aber ihre Kandidatur zurückziehen, informieren die Behörde nach Artikel 91 Abs. 1 Bst. a, b oder c PRG grundsätzlich gleichzeitig mit ihrer Verzichtserklärung darüber, ob die Unterzeichnerinnen und Unterzeichner ihrer Liste eine Ersatzkandidatur erwägen.
+<sup>1</sup> Die bevollmächtigte Person einer Wahlliste, auf der eine Person, die zum zweiten Wahlgang zugelassen wäre, nicht mehr wählbar ist, muss die Behörde darüber informieren, sobald die Nichtwählbarkeit bekannt ist. Sie informiert die Behörde gleichzeitig darüber, ob die Unterzeichnerinnen und Unterzeichner ihrer Liste eine Ersatzkandidatur erwägen.
 
 ###### Art. 28 Form der Mitteilungen
 
@@ -340,7 +352,7 @@ beschliesst:
 
 ###### Art. 30 Kontrolle der Unterschriftenbogen (Art. 108 PRG)
 
-<sup>1</sup> Die Unterschriften, die zur Unterstützung einer Initiative, einer Ankündigung eines Referendumsbegehrens oder eines Referendumsbegehrens eingereicht wurden, müssen anhand einer dafür erstellten Kopie des Stimmregisters kontrolliert werden, auf der die Namen der Unterzeichnerinnen und Unterzeichner gestrichen werden.
+<sup>1</sup> Die Unterschriften, die zur Unterstützung einer Initiative, einer Ankündigung eines Referendumsbegehrens oder eines Referendumsbegehrens eingereicht wurden, müssen anhand einer dafür erstellten Kopie des Stimmregisters oder auf eine andere Weise kontrolliert werden, wobei die Namen der Unterzeichnerinnen und Unterzeichner markiert oder gestrichen werden.
 
 <sup>2</sup> Die Kopie des Stimmregisters wird nach der Kontrolle während sechs Monaten aufbewahrt. Danach kann sie vernichtet werden.
 
@@ -424,6 +436,39 @@ BL/AGS 2001 f 330 / d 333
 | 26.06.2018 | Art. 19 Abs. 4 | geändert | 01.07.2018 | 2018_048 |
 | 04.06.2019 | Art. 19 Abs. 6 | geändert | 01.07.2019 | 2019_043 |
 | 05.11.2024 | Art. 7 Abs. 1 | geändert | 01.12.2024 | 2024_087 |
+| 09.06.2026 | Art. 7 Abs. 3 | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 8 | Titel geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 8 Abs. 1, e) | eingefügt | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 8 Abs. 3 | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 10 Abs. 1 | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 10 Abs. 1, a), 2. | aufgehoben | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 10 Abs. 1, a), 4. | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 10 Abs. 1, b), 1. | aufgehoben | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 10 Abs. 1, b), 2. | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 10 Abs. 1, c), 2. | aufgehoben | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 10 Abs. 1, c), 4. | eingefügt | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 10 Abs. 1, d), 1. | aufgehoben | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 10 Abs. 1, d), 2. | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 10 Abs. 1, d), 4. | eingefügt | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 14 Abs. 2 | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 14 Abs. 4 | aufgehoben | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 17 | Titel geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 17 Abs. 1 | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 17 Abs. 2 | aufgehoben | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 17 Abs. 3 | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 18 Abs. 1, b) | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 19 Abs. 2 | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 19 Abs. 2a | eingefügt | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 21 | Titel geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 21 Abs. 1 | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 21 Abs. 1a | eingefügt | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 22 Abs. 2 | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 26 | Titel geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 26 Abs. 2 | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 27 | Titel geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 27a | Titel geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 27a Abs. 1 | geändert | 01.07.2026 | 2026_048 |
+| 09.06.2026 | Art. 30 Abs. 1 | geändert | 01.07.2026 | 2026_048 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -442,29 +487,62 @@ BL/AGS 2001 f 330 / d 333
 | Art. 7 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 7 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 7 Abs. 1 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 7 Abs. 3 | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
 | Art. 8 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 8 | Titel geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 8 Abs. 1, e) | eingefügt | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 8 Abs. 3 | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
 | Art. 9 | geändert | 14.11.2005 | 01.01.2006 | 2005_114 |
 | Art. 9 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 10 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 10 Abs. 1 | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 10 Abs. 1, a), 2. | aufgehoben | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 10 Abs. 1, a), 4. | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 10 Abs. 1, b), 1. | aufgehoben | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 10 Abs. 1, b), 2. | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 10 Abs. 1, c), 2. | aufgehoben | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 10 Abs. 1, c), 4. | eingefügt | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 10 Abs. 1, d), 1. | aufgehoben | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 10 Abs. 1, d), 2. | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 10 Abs. 1, d), 4. | eingefügt | 09.06.2026 | 01.07.2026 | 2026_048 |
 | Art. 13 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 14 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 14 Abs. 2 | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 14 Abs. 4 | aufgehoben | 09.06.2026 | 01.07.2026 | 2026_048 |
 | Art. 15 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 16 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 16a | eingefügt | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 17 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 17 | Titel geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 17 Abs. 1 | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 17 Abs. 2 | aufgehoben | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 17 Abs. 3 | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
 | Art. 18 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 18 Abs. 1, b) | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 19 Abs. 2 | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 19 Abs. 2a | eingefügt | 09.06.2026 | 01.07.2026 | 2026_048 |
 | Art. 19 Abs. 3 | geändert | 26.06.2018 | 01.07.2018 | 2018_048 |
 | Art. 19 Abs. 4 | geändert | 26.06.2018 | 01.07.2018 | 2018_048 |
 | Art. 19 Abs. 6 | geändert | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 20a | eingefügt | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 21 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 21 | Titel geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 21 Abs. 1 | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 21 Abs. 1a | eingefügt | 09.06.2026 | 01.07.2026 | 2026_048 |
 | Art. 22 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 22 Abs. 2 | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
 | Art. 23 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 24 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 24a | eingefügt | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 24b | eingefügt | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 25 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 26 | Titel geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 26 Abs. 2 | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 27 | Titel geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
 | Art. 27a | eingefügt | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 27a | Titel geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
+| Art. 27a Abs. 1 | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
 | Art. 28 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 30 Abs. 1 | geändert | 09.06.2026 | 01.07.2026 | 2026_048 |
 
 [^1]: Datum des Inkrafttretens des Gesetzes: 1. August 2001, unter Vorbehalt der Genehmigung durch die zuständige Bundesbehörde (StRB 02.08.2001).
