@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "861.520"
 title: "Verordnung über die Wohnraumförderung"
 lang: "de"
-version: "2025-10-01"
-source: "https://www.lexfind.ch/tolv/256065/de"
+version: "2026-07-02"
+source: "https://www.lexfind.ch/tolv/261009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5187"
 format: "pdf"
 ---
 
-Wohnraumförderungsverordnung
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
 
 861.520
 
 Verordnung über die Wohnraumförderung
 (Wohnraumförderungsverordnung, WRFV)
-Vom 17. Juni 2014 (Stand 1. Oktober 2025)
+Vom 17. Juni 2014 (Stand 2. Juli 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Wohnraumförderung (Wohnraumfördergesetz; WRFG) vom 5. Juni 2013 1),
 beschliesst:
@@ -26,7 +26,7 @@ A. Förderung des gemeinnützigen Wohnraumangebots
 Preisgünstige Wohnungen
 
 Als preisgünstig gelten Wohnungen, die sich innerhalb der geltenden Kostenlimiten des Bundesamts
-für Wohnungswesen (BWO) gemäss Verordnung des BWO vom 27. Januar 2004 über die Kostenlimiten und Darlehensbeträge für Miet- und Eigentumsobjekte erstellen lassen.
+für Wohnungswesen (BWO) gemäss Verordnung des BWO vom 27. Januar 2004 über die Kostenlimiten und Darlehensbeträge für Miet- und Eigentumsobjekte 2) erstellen lassen.
 1
 
 I. Organisationen des gemeinnützigen Wohnungsbaus
@@ -40,7 +40,7 @@ a)
 den Zweck verfolgt, dauerhaft preisgünstigen Wohnraum anzubieten;
 b)
 auf die Verzinsung des Eigenkapitals verzichtet oder die Dividende gemäss Art. 6 Abs. 1
-Bst. a des Bundesgesetzes über die Stempelabgaben vom 27. Juni 1973 beschränkt;
+Bst. a des Bundesgesetzes über die Stempelabgaben vom 27. Juni 1973 3) beschränkt;
 c)
 die Ausrichtung von Tantiemen verbietet;
 d)
@@ -49,7 +49,7 @@ des einbezahlten Gesellschafts-, Genossenschafts- oder Stiftungskapitals verblei
 Teil des Vermögens dem in Buchstabe a erwähnten Zweck zuwendet; das Gesellschafts-,
 Genossenschafts- oder Stiftungskapital darf höchstens zum Nennwert zurückbezahlt werden.
 
-Wer Leistungen gemäss §§ 11-13 des Gesetzes beantragt, muss mit dem Gesuch seine oder ihre Sta tuten einreichen und sich im Fall der Leistungsgewährung dazu verpflichten, nachfolgende Statutenänderungen unaufgefordert nachzureichen.
+Wer Leistungen gemäss §§ 11 – 13 WRFG beantragt, muss mit dem Gesuch seine oder ihre Statuten einreichen und sich im Fall der Leistungsgewährung dazu verpflichten, nachfolgende Statutenänderungen unaufgefordert nachzureichen.
 2
 
 § 3
@@ -64,23 +64,30 @@ Als Dachorganisationen des gemeinnützigen Wohnungsbaus gelten Rechtsträgerinne
 Geschäftsbericht und Rechnungslegung
 
 Die Organisationen des gemeinnützigen Wohnungsbaus erstellen für jedes Jahr einen Geschäftsbericht nach den Grundsätzen der Art. 957-963b des Schweizerischen Obligationenrechts (OR) vom 30.
-März 1911.
-2
-Bei der Leistungsgewährung können zusätzliche Anforderungen an die Rechnungslegung gestellt
-werden.
+März 1911 4) .
 1
 
 1)
+2)
+3)
+4)
 
 SG 861.500.
+SR 842.4
+SR 641.10
+SR 220
 
 1
 
-Wohnraumförderungsverordnung
-
-§ 5
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
 
 861.520
+
+Bei der Leistungsgewährung können zusätzliche Anforderungen an die Rechnungslegung gestellt
+werden.
+2
+
+§ 5
 
 Revisionspflicht
 
@@ -93,7 +100,8 @@ Die Dachorganisationen und die Organisationen des gemeinnützigen Wohnungsbaus h
 
 Übertragung von Aufgaben
 
-Die mit dem Vollzug der §§ 10-13 des Gesetzes verbundenen Aufgaben werden einer Dachorganisation gemäss § 3 übertragen.
+Die mit dem Vollzug der §§ 10 – 13 WRFG verbundenen Aufgaben werden einer Dachorganisation
+gemäss § 3 übertragen.
 1
 
 II. Fördermassnahmen
@@ -103,7 +111,7 @@ Darlehen für Projektentwicklungen
 
 Der Kanton gewährt der Dachorganisation ein Darlehen in der Höhe von maximal fünf Millionen
 Franken zur Äufnung eines zweckgebundenen Fonds zur Förderung von Projektentwicklungen gemäss
-§ 11 des Gesetzes. Dieses wird zinsvergünstigt gewährt und hat eine Laufzeit von 50 Jahren.
+§ 11 WRFG. Dieses wird zinsvergünstigt gewährt und hat eine Laufzeit von 50 Jahren.
 2
 Die Dachorganisation richtet Trägerschaften des gemeinnützigen Wohnungsbaus aus diesem Fonds
 Darlehen aus, welche für die Entwicklung von Projekten zur Verfügung stehen. Darlehensrückzahlungen fliessen in den Fonds zurück und können für weitere Darlehen verwendet werden.
@@ -120,7 +128,7 @@ Darlehen einzuhaltenden Modalitäten in Darlehensverträgen.
 
 Bürgschaften
 
-Bürgschaften gemäss § 12 des Gesetzes werden in der Form der Solidarbürgschaft nach Art. 496 OR
+Bürgschaften gemäss § 12 WRFG werden in der Form der Solidarbürgschaft nach Art. 496 OR
 gewährt. Die Gewährung wird von Amortisationsverpflichtungen abhängig gemacht.
 2
 Die Gewährung einer Bürgschaft setzt voraus, dass die Dachorganisation das entsprechende Gesuch
@@ -135,52 +143,50 @@ die Einhaltung der allgemeinen Auflagen gemäss § 10 erfüllt sind.
 Abgabe von Grundstücken im Baurecht
 
 Die Rechte und Pflichten der Baurechtsnehmerin bzw. des Baurechtsnehmers im Zusammenhang
-mit einem gemäss § 13 des Gesetzes geförderten Bauprojekt werden nach Massgabe des vom Regierungsrat genehmigten Mustervertrags "Partnerschaftlicher Baurechtsvertrag Plus" festgelegt.
+mit einem gemäss § 13 WRFG geförderten Bauprojekt werden nach Massgabe des vom Regierungsrat
+genehmigten Mustervertrags «Partnerschaftlicher Baurechtsvertrag Plus» festgelegt.
 2
 Die abgeschlossenen Baurechtsverträge werden nach Genehmigung durch den Regierungsrat wirksam.
 1
 
 § 10
 
-Auflagen für die Gewährung von Leistungen gemäss §§ 11-13 des Gesetzes
+Auflagen für die Gewährung von Leistungen gemäss §§ 11 – 13 WRFG
 
-Die Gewährung von Leistungen gemäss §§ 11-13 des Gesetzes erfolgt ausschliesslich im Hinblick
+Die Gewährung von Leistungen gemäss §§ 11 – 13 des Gesetzes erfolgt ausschliesslich im Hinblick
 auf die Schaffung von neuem und die Sanierung sowie den Um- und Ausbau von bestehendem Mietwohnraum.
+1
+
 2
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+861.520
+
 Die Leistungsempfängerinnen und -empfänger sind zu verpflichten, dass die geförderten Objekte die
 folgenden Anforderungen erfüllen:
 a)
 Sie sind nach wirtschaftlichen Grundsätzen, in städtebaulich und architektonisch guter
 Qualität und in einem energetisch zeitgemässen Standard zu realisieren;
-1
-
-2
-
-Wohnraumförderungsverordnung
-
 b)
-
-1.
-2.
-3.
-4.
-5.
-
-861.520
-
 die Summe der Nutzflächen des darin enthaltenen Wohnraums darf die Summe der Nutzflächen nicht übersteigen, die das Objekt hätte, wenn seine Wohnungen in Abhängigkeit
 der Zimmerzahl die folgenden Grössen aufwiesen:
+1.
 1-Zimmer-Whg. 37 m²
+2.
 2-Zimmer-Whg. 61 m²
+3.
 3-Zimmer-Whg. 83 m²
+4.
 4-Zimmer-Whg. 110 m²
+5.
 5-Zimmer-Whg. 142 m².
+2
 
-Die Nutzfläche, die innerhalb der Wohnung liegt, ist gemäss der Norm SIA 416 "Flächen und Volu men von Gebäuden" zu bemessen. Nicht mitgezählt werden Flächen von Räumen mit einer geringe ren Raumhöhe als 1.80 Meter. Gemeinschaftsräume mit einer erweiterten Wohnnutzung werden an
+Die Nutzfläche, die innerhalb der Wohnung liegt, ist gemäss der Norm SIA 416 «Flächen und Volumen von Gebäuden» zu bemessen. Nicht mitgezählt werden Flächen von Räumen mit einer geringeren Raumhöhe als 1.80 Meter. Gemeinschaftsräume mit einer erweiterten Wohnnutzung werden an
 die Summe der Nutzflächen angerechnet.
 3
-Die Empfängerinnen und Empfänger von Leistungen gemäss §§ 11-13 des Gesetzes sind überdies zu
-verpflichten, dass
+Die Empfängerinnen und Empfänger von Leistungen gemäss §§ 11– 13 WRFG sind überdies zu ver pflichten, dass
 a) *
 die Vermietung des geförderten Wohnraums während der gesamten Dauer des Mietverhältnisses im Hinblick auf eine gute soziale Durchmischung erfolgt, dabei wird insbesondere auf eine angemessene Berücksichtigung von Mietenden mit geringen Einkommen
 und Vermögen geachtet; die zuständige Stelle konkretisiert diese Auflage im Einzelfall
@@ -192,8 +198,8 @@ sichergestellt ist, dass die Mietenden dieser Wohnungen während der Mietdauer d
 d) *
 die Wohnungen höchstens ein Zimmer mehr als Bewohnerinnen und Bewohner aufweisen und von dieser Belegungsvorschrift während der gesamten Dauer des Mietverhältnisses nur in begründeten Ausnahmefällen abgewichen werden darf.
 Der Mietzins der geförderten Wohnungen ist nach dem Grundsatz der Kostenmiete gemäss Bundes gesetz über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) vom
-21. März 2003 und Art. 8 der Verordnung über die Förderung von preisgünstigem Wohnraum
-(Wohnraumförderungsverordnung, WFV) vom 26. November 2003 ohne dessen Abs. 4, 5 und 7 zu
+21. März 2003 5) und Art. 8 der Verordnung über die Förderung von preisgünstigem Wohnraum
+(Wohnraumförderungsverordnung, WFV) vom 26. November 2003 6) ohne dessen Abs. 4, 5 und 7 zu
 bemessen.
 4
 
@@ -201,7 +207,195 @@ bemessen.
 
 Auskunftspflicht
 
-Wer Leistungen gemäss §§ 11-13 des Gesetzes beantragt oder bezieht, ist verpflichtet, der Dachorganisation, dem Finanzdepartement sowie der Finanzkontrolle des Kantons Basel-Stadt auf Verlangen alle erforderlichen Auskünfte zu erteilen und Einsicht in den Betrieb und in die finanziellen Verhältnisse, einschliesslich Budget, Rechnungen, Bilanz und Mietzinsübersichten zu gewähren.
+Wer Leistungen gemäss §§ 11 – 13 WRFG beantragt oder bezieht, ist verpflichtet, der Dachorganisation, dem Finanzdepartement sowie der Finanzkontrolle des Kantons Basel-Stadt auf Verlangen alle
+erforderlichen Auskünfte zu erteilen und Einsicht in den Betrieb und in die finanziellen Verhältnisse,
+einschliesslich Budget, Rechnungen, Bilanz und Mietzinsübersichten zu gewähren.
+1
+
+5)
+6)
+
+SR 842
+SR 842.1
+
+3
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+861.520
+
+IIbis Dauerhaft gemeinnützige Vermietung von Wohnraum (§§ 6a-6e WRFG) *
+§ 11a *
+
+Zeitpunkt des Abschlusses von Vereinbarungen
+
+Vereinbarungen gemäss § 121a Abs. 1 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 7) über die dauerhaft gemeinnützige Vermietung von Wohnraum sind vor Einleitung des Baubewilligungsverfahrens abzuschliessen.
+2
+Die zuständige Behörde informiert alle mit dem Vollzug betrauten Stellen über den Abschluss sol cher Vereinbarungen.
+1
+
+§ 11b *
+
+Vereinbarungen ausserhalb von Transformationsarealen
+
+Vereinbarungen gemäss § 121a Abs. 1 BPG über die dauerhaft gemeinnützige Vermietung können
+auch für Wohnraum ausserhalb von Transformationsarealen im Sinne von § 101a BPG abgeschlossen
+werden.
+1
+
+§ 11c *
+
+Zuständige Behörden
+
+Zuständig für den Abschluss und die Kündigung von Vereinbarungen gemäss § 121a Abs. 1 BPG
+und für den Vollzug der Bestimmungen über die dauerhaft gemeinnützige Vermietung von Wohnraum
+ist Immobilien Basel-Stadt.
+2
+Wenn Immobilien Basel-Stadt Vermieterin des dauerhaft gemeinnützig vermieteten Wohnraums ist,
+liegt die Zuständigkeit bei der Abteilung Kantons- und Stadtentwicklung im Präsidialdepartement.
+1
+
+§ 11d *
+
+Gesuch um Festlegung des Nettomietzinses der Liegenschaft (§ 6e Abs. 3 Satz 1
+WRFG)
+
+Das Gesuch um Festlegung des Nettomietzinses der Liegenschaft ist einzureichen, bevor der erste
+Mietvertrag einer dauerhaft gemeinnützig vermieteten Liegenschaft respektive des dauerhaft gemeinnützig vermieteten Teils einer Liegenschaft abgeschlossen wird.
+1
+
+§ 11e *
+
+Verzugszins (§ 6e Abs. 5 WRFG)
+
+Wird das Gesuch um Festlegung des Nettomietzinses der Liegenschaft fristgemäss eingereicht, wird
+ein Verzugszins nur für Nettomietzinsen angeordnet, die gegen den festgelegten Nettomietzins ab dem
+Zeitpunkt der Rechtskraft der Feststellungsverfügung verstossen.
+1
+
+§ 11f *
+
+Vorlage von Nettomietzinsanpassungen (§ 6c Abs. 4 WRFG)
+
+Nettomietzinsanpassungen gemäss § 6c Abs. 1 lit. b und c WRFG sind der zuständigen Behörde zur
+Bewilligung vorzulegen.
+2
+Nettomietzinsanpassungen auf Grund von Veränderungen des Referenzzinssatzes für Hypotheken
+oder des Baurechtszinssatzes gemäss § 6c Abs. 1 lit. a WRFG sind der zuständigen Behörde nur zu
+melden.
+1
+
+§ 11g *
+
+Vermietungskriterien, angemessene Berücksichtigung Mieterinnen und Mieter mit geringen Einkommen und Vermögen (§ 6d Abs. 1 lit. a WRFG)
+
+Als Mieterin oder Mieter mit geringem Einkommen und Vermögen gilt, wer Anspruch auf eine Prämienverbilligung gemäss § 17 des Gesetzes über die Krankenversicherung im Kanton Basel-Stadt
+(GKV) vom 15.November 1989 8) hat.
+2
+Dieses Mietersegment ist angemessen berücksichtigt, wenn der Anteil der Bewohnerinnen und Be wohner des dauerhaft gemeinnützig vermieteten Teils einer Liegenschaft, die Anspruch auf eine Prämienverbilligung haben, mindestens der statistischen Quote von Einwohnerinnen und Einwohnern des
+Kantons entspricht, die eine Prämienverbilligung beziehen.
+1
+
+7)
+8)
+
+SG 730.100
+SG 834.400
+
+4
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+861.520
+
+Ein geringes Einkommen und Vermögen kann namentlich mit einer im Bewerbungsverfahren eingereichten Bescheinigung über den Bezug von Prämienverbilligungen nachgewiesen werden.
+3
+
+§ 11h *
+
+Vermietungskriterien, Belegungsvorschrift (§ 6d Abs. 1 lit. c WRFG)
+
+Als Bewohnerinnen oder Bewohner gemäss § 6d Abs. 1 lit. b WRFG gelten auch Kinder getrenntle bender Eltern, die ihren Wohnsitz nicht an der Adresse der dauerhaft gemeinnützig vermieteten Woh nung haben, dort aber regelmässig übernachten.
+2
+Die regelmässige Übernachtung kann namentlich mit einer im Bewerbungsverfahren eingereichten
+Sorgerechtsvereinbarung nachgewiesen werden.
+1
+
+§ 11i *
+
+Datenschutz
+
+Die Eigentümerschaft informiert Mietinteressentinnen und Mietinteressenten darüber, dass Daten der
+Mieterschaft für die Kontrolle der Einhaltung der Vermietungskriterien gemäss § 6d WRFG an die zuständige Behörde übermittelt werden können.
+2
+Nachweise gemäss § 11g Abs. 3 zur angemessenen Berücksichtigung von Mieterinnen und Mietern
+mit geringem Einkommen und Vermögen hat die Eigentümerschaft während zweier Jahre seit Beginn
+des jeweiligen Mietverhältnisses aufzubewahren und anschliessend zu vernichten. Nachweise zur Einhaltung der Wohnsitzpflicht gemäss § 6d Abs. 1 lit. b WRFG sowie Nachweise gemäss § 11h Abs. 2
+zur Einhaltung der Belegungsvorschrift hat die Eigentümerschaft bis zur Auflösung des Mietverhältnisses aufzubewahren und anschliessend zu vernichten.
+3
+Daten über aufgelöste Mietverhältnisse, die aufgrund einer Kontrolle an die zuständige Behörde
+übermittelt werden, hat die Eigentümerschaft unmittelbar nach Abschluss der Kontrolle zu vernichten.
+1
+
+§ 11j *
+
+Kontrolle der Einhaltung der Vermietungsvorgaben (§ 6e Abs. 1 und 4 WRFG)
+
+Kontrollen der Einhaltung der Vermietungskriterien sowie der Nettomietzinsvorgaben erfolgen mit
+Stichproben und bei Verdacht auf Verstösse.
+2
+Zudem wird der Anteil der Bezügerinnen und Bezüger von Prämienverbilligungen pro dauerhaft
+gemeinnützig vermieteter Liegenschaft respektive des dauerhaft gemeinnützig vermieteten Teils einer
+Liegenschaft vom Statistischen Amt des Kantons Basel-Stadt für jedes Kalenderjahr ermittelt und der
+für den Vollzug zuständigen Behörde mitgeteilt. Fällt dieser Anteil unter die statistische Quote von
+Prämienverbilligungsbezügerinnen und -bezügern im Kanton, informiert die zuständige Behörde die
+Eigentümerschaft.
+1
+
+§ 11k *
+
+Massnahmen wegen Nichteinhaltung von Vermietungskriterien
+
+Hält die Eigentümerschaft die Vermietungskriterien nicht ein, kann die zuständige Behörde nament lich folgende Massnahmen verfügen:
+a)
+Meldepflichten;
+b)
+Massnahmen hinsichtlich der Wiedervermietung.
+1
+
+Massnahmen hinsichtlich der Wiedervermietung zur angemessenen Berücksichtigung von Mieterinnen und Mietern mit geringem Einkommen und Vermögen können erst verfügt werden, wenn:
+a)
+der statistisch ermittelte Anteil der Bewohnerinnen und Bewohner in einer gemeinnützig
+vermieteten Liegenschaft respektive des dauerhaft gemeinnützig vermieteten Teils einer
+Liegenschaft, die eine Prämienverbilligung beziehen, zwei Mal in Folge unter der statistischen Quote der Prämienverbilligungsbezügerinnen und -bezüger im Kanton liegt;
+b)
+die Eigentümerschaft bei der ersten Unterschreitung nach § 11j Abs. 2 informiert worden
+ist und
+c)
+die Eigentümerschaft nach der zweiten Unterschreitung keinen Nachweis dafür erbringt,
+dass bei Wohnungsvergaben in ihrem dauerhaft gemeinnützig vermieteten Wohnraum in
+den vorhergehenden zwei Kalenderjahren Personen mit geringen Einkommen und Vermögen angemessen berücksichtigt worden sind.
+2
+
+5
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+§ 11l *
+
+861.520
+
+Kündigung der Vereinbarung
+
+Verstösst eine Eigentümerschaft von dauerhaft gemeinnützig vermietetem Wohnraum wiederholt
+oder schwer gegen verfügte Massnahmen wegen Nichteinhaltung der Vermietungskriterien oder der
+Nettomietzinsvorgaben, wird die Vereinbarung gemäss § 121a Abs. 1 BPG gekündigt, wenn die dauerhaft gemeinnützige Vermietung von Wohnraum nicht insbesondere durch einen Bebauungsplan für
+Transformationsareale gemäss § 101a BPG vorgeschrieben ist.
+2
+Die Kündigung ist der Eigentümerschaft unter Ansetzung einer angemessenen Frist zur Umsetzung
+der verfügten Massnahmen anzudrohen.
+3
+Die zuständige Behörde informiert alle mit dem Vollzug betrauten Stellen über die Kündigung.
 1
 
 B. Weitere Fördermassnahmen
@@ -218,13 +412,7 @@ Die Beschaffung und Instandsetzung der Gebäude und des Wohnraums erfolgen durch
 Basel-Stadt.
 1
 
-3
-
-Wohnraumförderungsverordnung
-
 § 13
-
-861.520
 
 Lage des Wohnraums
 
@@ -255,14 +443,19 @@ Die Mehrzahl der bereitzustellenden Wohnungen eignet sich für Familien.
 Mieterkreis
 
 Der Mieterkreis ist auf Personen beschränkt, die auf dem Wohnungsmarkt besonders benachteiligt
-sind, ihren zivilrechtlichen Wohnsitz und gewöhnlichen Aufenthalt seit mindestens zwei Jahren ununterbrochen im Kanton Basel-Stadt haben und der in § 16 Abs. 2 des Gesetzes genannten Zielgruppe
-angehören.
+sind, ihren zivilrechtlichen Wohnsitz und gewöhnlichen Aufenthalt seit mindestens zwei Jahren ununterbrochen im Kanton Basel-Stadt haben und der in § 16 Abs. 2 WRFG genannten Zielgruppe angehö ren.
 2
 In besonderen Fällen können Wohnungen kurzfristig auch anderen Personen zur Verfügung gestellt
 werden, sofern diese von einem akuten Wohnungsverlust bedroht sind.
 1
 
+6
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
 § 16
+
+861.520
 
 Vermietung
 
@@ -304,27 +497,19 @@ Kündigung
 
 Bei laufenden Mietverhältnissen kann Mieterinnen und Mietern, welche nicht mehr zum Mieterkreis
 gehören, das Mietverhältnis gekündigt werden.
-1
-
-4
-
-Wohnraumförderungsverordnung
-
-861.520
-
+2
 Eine Kündigung kann trotz Zugehörigkeit zum Mieterkreis insbesondere aufgrund von Unterbelegung, baulichen Massnahmen, bei schweren Verstössen gegen das Mietreglement oder im Hinblick
 auf einen Verkauf der Liegenschaft erfolgen.
 3
 Weitere mögliche Kündigungsgründe ergeben sich aus dem OR.
-2
+1
 
 § 20
 
 Ersatzangebot
 
 Kündigt die Sozialhilfe Basel ein Mietverhältnis wegen Unterbelegung, baulicher Massnahmen oder
-im Hinblick auf einen Verkauf der Liegenschaft, so macht sie den betroffenen Mieterinnen und Mie tern, welche die in § 16 Abs. 2 des Gesetzes festgelegten Kriterien erfüllen, nach Möglichkeit ein
-Ersatzangebot.
+im Hinblick auf einen Verkauf der Liegenschaft, so macht sie den betroffenen Mieterinnen und Mie tern, welche die in § 16 Abs. 2 WRFG festgelegten Kriterien erfüllen, nach Möglichkeit ein Ersatzan gebot.
 1
 
 § 20a *
@@ -349,12 +534,19 @@ niederschwellige Wohnbegleitungen in Liegenschaften einrichten und finanzieren.
 1
 2
 
+7
+
+861.520
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
 IV. Massnahmen im Hinblick auf private Investitionen
 § 21
 
 Information und Beratung
 
-Die für die Information und Beratung gemäss § 14 des Gesetzes zuständige Behörde ist die Fachstel le Wohnraumentwicklung im Präsidialdepartement.
+Die für die Information und Beratung gemäss § 14 WRFG zuständige Behörde ist die Fachstelle
+Wohnraumentwicklung im Präsidialdepartement.
 1
 
 V. Beiträge für die Miete einer rollstuhlgängigen Wohnung *
@@ -362,8 +554,8 @@ V. Beiträge für die Miete einer rollstuhlgängigen Wohnung *
 
 Bedarf nach einer rollstuhlgängigen Wohnung
 
-Ein Beitrag an den Mietzins gemäss § 16b des Gesetzes über die Wohnraumförderung (Wohnraumfördergesetz, WRFG) vom 5. Juni 2013 kann beantragt werden, wenn mindestens eine im Haushalt
-wohnende Person auf eine rollstuhlgängige Wohnung angewiesen ist. *
+Ein Beitrag an den Mietzins gemäss § 16b WRFG vom 5. Juni 2013 kann beantragt werden, wenn
+mindestens eine im Haushalt wohnende Person auf eine rollstuhlgängige Wohnung angewiesen ist. *
 2
 Eine Person ist dann auf den Rollstuhl angewiesen, wenn sie die Voraussetzungen für den Erhalt eines Rollstuhls seitens der AHV oder der IV erfüllt.
 1
@@ -383,20 +575,13 @@ Wohnungsbelegung
 
 Für einen Anspruch auf einen Beitrag an den Mietzins einer rollstuhlgängigen Wohnung darf die
 Zahl der Zimmer die Zahl der im Haushalt wohnenden Personen um höchstens ein Zimmer übersteigen.
-1
-
-5
-
-861.520
-
-Wohnraumförderungsverordnung
-
+2
 Massgebend sind jene Personen, welche in der fraglichen Wohnung ihren zivilrechtlichen Wohnsitz
 haben.
 3
 Übersteigt während der Beitragsdauer die Zahl der Zimmer die Zahl der im Haushalt wohnenden Personen um mehr als ein Zimmer, besteht noch während einem halben Jahr Anspruch auf den Beitrag an
 den Mietzins.
-2
+1
 
 § 25 *
 
@@ -404,7 +589,7 @@ Berücksichtigung der Einkommens- und Vermögensverhältnisse
 
 Die Höhe der Beiträge für die Miete einer rollstuhlgängigen Wohnung richtet sich nach dem Anspruch auf Prämienverbilligung der auf einen Rollstuhl angewiesenen Person und wird nach den für
 die individuelle Prämienverbilligung (IPV) geltenden Prämienverbilligungsstufen gemäss Verordnung
-über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 25. November 2008 abgestuft:
+über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 25. November 2008 9) abgestuft:
 1
 
 Prämiengruppe 1 - 6:
@@ -432,11 +617,22 @@ wird für diese Wohnung insgesamt höchstens der maximale Beitrag von Fr. 6'000 
 2
 3
 
+9)
+
+SG 834.410
+
+8
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
 § 26 *
+
+861.520
 
 Verhältnis zu Ergänzungsleistungen und Sozialhilfe
 
-An Personen, die Ergänzungsleistungen zur AHV/IV oder Leistungen der Sozialhilfe beziehen, werden keine Beiträge nach § 16b BRG und dieser Verordnung ausgerichtet.
+An Personen, die Ergänzungsleistungen zur AHV/IV oder Leistungen der Sozialhilfe beziehen, werden keine Beiträge nach § 16b des Gesetzes über die Rechte von Menschen mit Behinderungen (BRG)
+vom 18. September 2019 10) und dieser Verordnung ausgerichtet.
 1
 
 § 27 *
@@ -472,23 +668,23 @@ Gegen Verfügungen betreffend Beiträge an den Mietzins einer rollstuhlgängigen
 § 16b BRG kann beim Departement für Wirtschaft, Soziales und Umwelt Rekurs erhoben werden.
 2
 Der weitere Rechtsmittelweg richtet sich nach den Bestimmungen des Gesetzes betreffend die Orga nisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom
-22. April 1976.
+22. April 1976 11).
 1
-
-6
-
-Wohnraumförderungsverordnung
-
-861.520
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit dem Gesetz über die Wohnraumförderung (Wohnraumfördergesetz; WRFG) vom 5. Juni 2013 auf den 1. Juli 2014 wirksam.
 
-7
+10)
+11)
+
+SG 140.500
+SG 153.100
+
+9
 
 861.520
 
-Wohnraumförderungsverordnung
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -671,11 +867,141 @@ eingefügt
 
 KB 18.10.2025
 
-8
+23.06.2026
+
+02.07.2026
+
+Titel IIbis
+
+eingefügt
+
+KB 27.06.2026
+
+23.06.2026
+
+02.07.2026
+
+§ 11a
+
+eingefügt
+
+KB 27.06.2026
+
+23.06.2026
+
+02.07.2026
+
+§ 11b
+
+eingefügt
+
+KB 27.06.2026
+
+23.06.2026
+
+02.07.2026
+
+§ 11c
+
+eingefügt
+
+KB 27.06.2026
+
+23.06.2026
+
+02.07.2026
+
+§ 11d
+
+eingefügt
+
+KB 27.06.2026
+
+23.06.2026
+
+02.07.2026
+
+§ 11e
+
+eingefügt
+
+KB 27.06.2026
+
+23.06.2026
+
+02.07.2026
+
+§ 11f
+
+eingefügt
+
+KB 27.06.2026
+
+23.06.2026
+
+02.07.2026
+
+§ 11g
+
+eingefügt
+
+KB 27.06.2026
+
+23.06.2026
+
+02.07.2026
+
+§ 11h
+
+eingefügt
+
+KB 27.06.2026
+
+23.06.2026
+
+02.07.2026
+
+§ 11i
+
+eingefügt
+
+KB 27.06.2026
+
+23.06.2026
+
+02.07.2026
+
+§ 11j
+
+eingefügt
+
+KB 27.06.2026
+
+23.06.2026
+
+02.07.2026
+
+§ 11k
+
+eingefügt
+
+KB 27.06.2026
+
+23.06.2026
+
+02.07.2026
+
+§ 11l
+
+eingefügt
+
+KB 27.06.2026
+
+10
 
 861.520
 
-Wohnraumförderungsverordnung
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
 
 Änderungstabelle - Nach Artikel
 Element
@@ -737,6 +1063,136 @@ KB 25.03.2020
 eingefügt
 
 KB 25.03.2020
+
+Titel IIbis
+
+23.06.2026
+
+02.07.2026
+
+eingefügt
+
+KB 27.06.2026
+
+§ 11a
+
+23.06.2026
+
+02.07.2026
+
+eingefügt
+
+KB 27.06.2026
+
+§ 11b
+
+23.06.2026
+
+02.07.2026
+
+eingefügt
+
+KB 27.06.2026
+
+§ 11c
+
+23.06.2026
+
+02.07.2026
+
+eingefügt
+
+KB 27.06.2026
+
+§ 11d
+
+23.06.2026
+
+02.07.2026
+
+eingefügt
+
+KB 27.06.2026
+
+§ 11e
+
+23.06.2026
+
+02.07.2026
+
+eingefügt
+
+KB 27.06.2026
+
+§ 11f
+
+23.06.2026
+
+02.07.2026
+
+eingefügt
+
+KB 27.06.2026
+
+§ 11g
+
+23.06.2026
+
+02.07.2026
+
+eingefügt
+
+KB 27.06.2026
+
+§ 11h
+
+23.06.2026
+
+02.07.2026
+
+eingefügt
+
+KB 27.06.2026
+
+§ 11i
+
+23.06.2026
+
+02.07.2026
+
+eingefügt
+
+KB 27.06.2026
+
+§ 11j
+
+23.06.2026
+
+02.07.2026
+
+eingefügt
+
+KB 27.06.2026
+
+§ 11k
+
+23.06.2026
+
+02.07.2026
+
+eingefügt
+
+KB 27.06.2026
+
+§ 11l
+
+23.06.2026
+
+02.07.2026
+
+eingefügt
+
+KB 27.06.2026
 
 Titel III.
 
@@ -858,7 +1314,7 @@ eingefügt
 
 KB 27.06.2020
 
-9
+11
 
 Wohnraumförderungsverordnung
 
