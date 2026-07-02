@@ -1,2855 +1,839 @@
 ---
 jurisdiction: "ZG"
 number: "932.111"
-title: "Jagdbetriebsvorschriften 2025/2026"
+title: "Jagdbetriebsvorschriften 2026/2027"
 lang: "de"
-version: "2025-07-04"
-source: "https://www.lexfind.ch/tolv/254472/de"
+version: "2026-07-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/932.111/versions/3034/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32609"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 932.111
 
-Jagdbetriebsvorschriften 2025/2026 *
-Vom 27. Mai 2020 (Stand 4. Juli 2025)
+Jagdbetriebsvorschriften 2026/2027 \*
+
+Vom 27. Mai 2020 (Stand 3. Juli 2026)
 
 Die Direktion des Innern des Kantons Zug,
-gestützt auf § 42 der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung) vom 15. Januar 20191),
+
+gestützt auf § 42 der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung) vom 15. Januar 2019[^1],
+
 beschliesst:
 
-I. Allgemeines
-§ 1
-Zweck und Geltungsbereich
-1
-Die Jagdbetriebsvorschriften sorgen für einen ordnungsgemässen Jagdbetrieb und die nachhaltige Nutzung der Wildbestände im Jagdjahr.
-2
-Das Jagdjahr dauert vom 1. April 2025 bis zum 31. März 2026. *
+# I. Allgemeines
 
-II. Patenterteilung
-§ 2
-Patentgesuche
-1
-Die Anmeldung zur Jagd erfolgt mit dem offiziellen Gesuchsformular des
-Amts für Wald und Wild. Gesuche müssen bis spätestens Freitag, 15. August 2025 dem Amt für Wald und Wild vorliegen. Später eingereichte Gesuche können nur in schriftlich begründeten Ausnahmefällen berücksichtigt
-werden. *
-2
-Erstgesuche für Gastkarten mit Waffe müssen spätestens drei Arbeitstage
-vor dem betreffenden Jagdtag eingehen. Für die Hochwildjagd sowie die
-Passjagd werden keine Gastkarten ausgestellt. *
-3
-Folgekarten und Gastkarten ohne Waffe können jederzeit beim Amt für
-Wald und Wild online unter zg.ch/jagd gelöst und direkt ausgedruckt werden. *
-1)
+###### § 1 Zweck und Geltungsbereich
 
-BGS 932.11
+<sup>1</sup> Die Jagdbetriebsvorschriften sorgen für einen ordnungsgemässen Jagdbetrieb und die nachhaltige Nutzung der Wildbestände im Jagdjahr.
+
+<sup>2</sup> Das Jagdjahr dauert vom 1. April 2026 bis zum 31. März 2027. \*
+
+###### § 1a \* Kommunikation
+
+<sup>1</sup> Jagdliche Anordnungen des Amts für Wald und Wild, wie z.B. Schliessung von Jagdbezirken und/oder geschlechts- und/oder altersspezifische Kontingente, werden durch Veröffentlichung auf der Internetseite des Amts für Wald und Wild (zg.ch/jagd) rechtsverbindlich bekannt gemacht. Veröffentlichungen bis 22:00 Uhr gelten ab dem folgenden Jagdtag.
+
+# II. Patenterteilung
+
+###### § 2 Patentgesuche
+
+<sup>1</sup> Die Anmeldung zur Jagd erfolgt mit dem offiziellen Gesuchsformular des Amts für Wald und Wild. Gesuche müssen bis spätestens Freitag, 14. August 2026 dem Amt für Wald und Wild vorliegen. Später eingereichte Gesuche können nur in schriftlich begründeten Ausnahmefällen berücksichtigt werden. \*
+
+<sup>2</sup> Erstgesuche für Gastkarten mit Waffe müssen spätestens drei Arbeitstage vor dem betreffenden Jagdtag dem Amt für Wald und Wild vorliegen. Für die Hochwildjagd sowie die Passjagd werden keine Gastkarten ausgestellt. \*
+
+<sup>3</sup> Folgekarten und Gastkarten ohne Waffe können jederzeit beim Amt für Wald und Wild online unter zg.ch/jagd gelöst und direkt ausgedruckt werden. \*
+
+###### § 3 Treffsicherheitsnachweis
+
+<sup>1</sup> Für die Patenterteilung ist der Treffsicherheitsnachweis nach JFK-Standard oder ein mindestens gleichwertiger Nachweis erforderlich. Der Nachweis darf am ersten Tag der Jagdberechtigung nicht älter als ein Jahr sein. \*
+
+<sup>2</sup> … \*
+
+# III. Inhalt und Umfang der Patente
+
+###### § 4 Hochwildjagd \*
+
+<sup>1</sup> Die Jagdausübung auf Rot-, Gams- und Schwarzwild ist während der Jagdzeit jeweils am Montag, Dienstag, Mittwoch und Samstag erlaubt. Die Jagdzeit dauert vom 1. September 2026 bis und mit 23. September 2026. \*
+
+<sup>1a</sup> … \*
+
+<sup>2</sup> Jagdbare Arten sind Rot-, Dam-, Schwarz- und Gamswild sowie Waschbär und Marderhund. \*
+
+<sup>3</sup> Bei der Jagd auf Rotwild gelten folgende Vorschriften: \*
+
+- a) \* Jagdbare männliche Tiere sind:
+  -  Kälber;
+  -  Spiesser (2. Lebensjahr), deren Stangen nicht länger als die Lauscher sind sowie zusätzlich fünf Spiesser, deren Stangen länger als die Lauscher sind. Pro Jägerin oder Jäger darf maximal ein Spiesser mit Stangen über Lauscher erlegt werden. Spiesser mit Stangenlänge unter Lauscher sind von dieser Bestimmung ausgeschlossen;
+  -  Hirsche ab dem 3. Lebensjahr.
+- b) \* …
+- b1) \* Jagdbare weibliche Tiere sind:
+  -  Kälber;
+  -  Schmaltiere (weibliche Tiere im 2. Lebensjahr);
+  -  nicht laktierende Hirschkühe;
+  -  Kalb-Kuhpaare (vor dem Abschuss säugender Hirschkühe muss deren Kalb erlegt werden). Kalb-Kuhpaare müssen am selben Jagdtag und im selben zusammenhängenden Jagdgebiet erlegt werden.
+- b2) \* Besenderte und/oder markierte Tiere, deutlich erkennbar an Ohrmarken und Halsband mit Sender, gelten als nicht jagdbare Tiere. Für widerrechtlich erlegtes Wild ist der Kanton gemäss § 41 Jagdverordnung[^2] zu entschädigen.
+- c) \* Die Bestandesreduktion gilt als ausreichend, wenn mindestens 30 Stück Rotwild erlegt sind. Zur Erreichung des Reduktionsziels oder zur Verbesserung des Geschlechterverhältnisses kann das Amt für Wald und Wild den 26. September 2026 via Internetseite des Amts für Wald und Wild (zg.ch/jagd) als Zusatztage freigeben.
+- d) \* …
+- d1) \* Zur Sicherstellung eines ausgewogenen Geschlechterverhältnisses und einer ausgewogenen Altersstruktur in der Gesamtstrecke kann das Amt für Wald und Wild bei Abweichungen ab dem 12. September 2026 für die verbleibenden Jagdtage geschlechts- und/oder altersklassenspezifische Abschussvorgaben festlegen.
+- e) \* Zur Erreichung des Reduktionsziels des Rotwildes kann das Amt für Wald und Wild den 2. bis und mit 4. November 2026 als Sonderjagd auf Rotwild gemäss § 7 Jagdverordnung[^3] freigeben. Die Modalitäten werden in einer Sonderbewilligung geregelt.
+
+<sup>4</sup> Bei der Jagd auf Gamswild gelten folgende Vorschriften: \*
+
+- a) \* Zur Gamsjagd zugelassen sind Jägerinnen und Jäger, die über ein gültiges Hochwildjagdpatent verfügen und dieses mindestens zum 5. Mal (einschliesslich des laufenden Jagdjahres) gelöst haben. In den Jagdjahren 2025/2026 und 2026/2027 darf pro Jägerin oder Jäger insgesamt höchstens ein Stück Gamswild erlegt werden.
+- b) \* …
+- c) \* Zum Abschuss freigegeben werden 22 Gämsen. Die Abschüsse haben gemäss der Jagdplanung nach den Vorgaben für die Jagdbezirke zu erfolgen. Laktierende Tiere sind zu schonen.
+- d) \* …
+- e) \* Als Jagdmethoden sind Ansitzjagd oder Pirsch zulässig.
+
+<sup>5</sup> Bei der Jagd auf Schwarzwild gilt folgende Vorschrift: \*
+
+- a) Laktierende Tiere sind zu schonen.
+
+###### § 5 Niederwildjagd
+
+<sup>1</sup> Die Jagdausübung ist jeweils am Montag, Mittwoch und Samstag für folgende jagdbare Arten und Jagdzeiten erlaubt:
+
+- a) \* Rehwild im Oktober 2026 sowie am 7. und 14. November 2026, wobei laktierende Tiere zu schonen sind;
+- b) \* Schwarzwild von Oktober 2026 bis 31. Januar 2027, wobei laktierende Tiere zu schonen sind;
+- c) \* Dachs von Oktober 2026 bis 15. Januar 2027;
+- d) \* Fuchs, Baummarder, Steinmarder, Waschbär, Marderhund, Rabenkrähe, Saatkrähe, Elster, Eichelhäher, Ringeltaube, Türkentaube und verwilderte Haustaube von Oktober 2026 bis 15. Februar 2027;
+- e) \* Stockente, Reiherente, Tafelente, Blässhuhn, Kormoran und Nilgans von Oktober 2026 bis 31. Januar 2027.
+
+<sup>2</sup> Zur Erreichung des Jagdkontingents von Rehwild gibt das Amt für Wald und Wild Sondermarken aus und es kann bei Bedarf zur Erfüllung des Abschussziels den 21. und 28. November 2026 via Internetseite des Amts für Wald und Wild (zg.ch/jagd) als Zusatztage freigeben. Dabei können Jagdbezirke unabhängig vom Jagdplan als Schwerpunkte definiert werden. \*
+
+<sup>3</sup> Die Zielsetzung der Bestandesreduktion gemäss Jagdplanung ergibt ein Jagdkontingent von 486 Rehen. Die Bestandesreduktion gilt als ausreichend, wenn mindestens 389 Rehe erlegt werden. \*
+
+<sup>4</sup> … \*
+
+<sup>5</sup> Jede Patentinhaberin bzw. Patentinhaber erhält mit dem Patent je eine blaue Bock/Kitz-Marke (Abschussberechtigung für Bock oder Kitz) und eine orange Geiss/Kitz-Marke (Abschussberechtigung für Geiss oder Kitz). Als Kitz werden unterjährige Tiere beider Geschlechter bezeichnet. Ein überjähriges männliches Tier gilt als Bock, ein überjähriges weibliches Tier als Geiss. \*
+
+<sup>6</sup> Wird ein adultes weibliches und nicht laktierendes Rehwild oder ein Kitz erlegt und ist dies mittels ausgefüllter Schussmeldekarte oder der Jagd-App beim Amt für Wald und Wild dokumentiert, berechtigt dies vom 1. Oktober 2026 bis zum Ende der Rehwildjagd, werktags jeweils zwischen 08:00 und 11:45 Uhr oder 14:00 und 17:00 Uhr beim Sekretariat des Amts für Wald und Wild, zum Bezug einer Sondermarke. \*
+
+<sup>7</sup> Die Abschussberechtigung mit der Sondermarke entspricht einer grünen Wahlmarke (Abschussberechtigung für Bock oder Geiss oder Kitz). Für jedes weitere ordentlich erlegte, adulte weibliche und nicht laktierende Rehwild oder Kitz kann eine weitere Sondermarke bezogen werden. \*
+
+###### § 6 Passjagd auf Haarraubwild
+
+<sup>1</sup> Zur Regulierung des Raubwildbestandes kann auf Gesuch als Zusatz zur Niederwildjagd die Passjagd auf Haarraubwild für maximal zwei Passplätzen bewilligt werden (Sonderbewilligung gemäss § 7 der Jagdverordnung[^4]).
+
+<sup>2</sup> Mit Ausnahme der Schontage nach § 14 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^5] kann die Pass- und Fallenjagd innerhalb der Jagdzeit an allen Wochentagen von Montag bis Samstag sowie während dieser Nächte ausgeübt werden. \*
+
+<sup>3</sup> Das Amt für Wald und Wild prüft und bewilligt die Gesuche. Bewilligte Plätze können anderen Jägerinnen und Jägern, welche die Passjagd gelöst haben, zur Verfügung gestellt werden.
+
+###### § 7 Schadenprävention
+
+<sup>1</sup> Regulierungs- und Reduktionsabschüsse von schadenstiftenden Tieren werden gemäss § 33 Abs. 4 der Jagdverordnung[^6] vom Amt für Wald und Wild unter Einhaltung der Schonzeiten und unter Einbezug des Zuger Kantonalen Patentjägervereins organisiert. \*
+
+# IV. Örtliche und zeitliche Bestimmungen
+
+###### § 8 Motorfahrzeuge \*
+
+<sup>1</sup> Waldstrassen dürfen gemäss Art. 15 des Bundesgesetzes über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991[^7] nur zu forstlichen Zwecken mit Motorfahrzeugen befahren werden. Das Motorfahrzeugverbot gilt auch für Jägerinnen und Jäger während ihren jagdlichen Tätigkeiten. Ausgenommen vom Fahrverbot ist die Nutzung eines einzigen Fahrzeugs zur Rotwildbergung. \*
+
+<sup>2</sup> Die pikettdienstleistenden Mitglieder der NAORG können zur Erledigung eines Aufgebots zur Nachsuche eine Ausnahmebewilligung für das Befahren von Waldstrassen beantragen. Das Amt für Wald und Wild erteilt entsprechende personalisierte Ausnahmebewilligungen. \*
+
+###### § 9 Jagdbezirke
+
+<sup>1</sup> Die Ausdehnung der Siedlungs- und Schongebiete sowie die Jagdbezirksgrenzen werden in der Jagdbetriebskarte des Kantons Zug ausgewiesen und sind auf der Internetseite des Amts für Wald und Wild (zg.ch/jagd) und in der Jagd-App einsehbar. \*
+
+<sup>2</sup> Für die detaillierte Jagdplanung wird der Kanton in sechs Jagdbezirke eingeteilt. \*
+
+<sup>2a</sup> Die Jagdplanung für die Rehwildjagd erfolgt pro Jagdbezirk. Die Abschussvorgaben erfolgen pro Jagdbezirk getrennt nach Anzahl weiblichen und männlichen Tieren. Sobald die entsprechenden Abschüsse erreicht sind, wird der betreffende Bezirk für die Jagd auf weibliches bzw. männliches Rehwild geschlossen. \*
+
+<sup>2b</sup> Die Jagdplanung für die Gamswildjagd erfolgt pro Jagdbezirk. Die freigegeben Abschüsse erfolgen pro Jagdbezirk getrennt nach Altersklassen sowie weiblichen und männlichen Tieren. Sobald die freigegebenen Abschüsse erreicht sind, wird die Jagd auf die betroffenen Altersklassen für weibliches bzw. männliches Gamswild im jeweiligen Bezirk geschlossen. \*
+
+<sup>3</sup> Das Amt für Wald und Wild legt die Bejagbarkeit der Jagdbezirke sowie allfällige Einschränkungen nach Art, Geschlecht oder Altersklasse fest und veröffentlicht diese bis 22:00 Uhr des Vortags für den folgenden Jagdtag auf seiner Internetseite (zg.ch/jagd). \*
+
+###### § 10 Schontage
+
+<sup>1</sup> Die Schontage richten sich nach § 14 des Jagdgesetzes[^8]. Öffentliche Feiertage sind Karfreitag, Auffahrt, Fronleichnam, Maria Himmelfahrt (15. August), Allerheiligen (1. November), Maria Empfängnis (8. Dezember), Weihnachten (25. Dezember) und Neujahr (1. Januar).
+
+###### § 10a \* Zeitliche Einschränkung
+
+<sup>1</sup> Die Schussabgabe ist erlaubt zwischen dem Beginn der Morgendämmerung und dem Ende der Abenddämmerung. Als Dämmerung wird eine halbe Stunde vor dem Sonnenaufgang und eine halbe Stunde nach dem Sonnenuntergang bezeichnet. \*
+
+# V. Verfahrenstechnische Bestimmungen
+
+###### § 11 Abschusskontrolle
+
+<sup>1</sup> Die registrierten Nutzerinnen und Nutzer der Jagd-App haben ihre Abschüsse umgehend in ihrem Konto digital zu erfassen. Ist das Erfassen in der Jagd-App nicht möglich, ist der Abschuss sofort der Wildhut via Einsatzleitzentrale der Zuger Polizei Tel. 041 595 41 41 zu melden. Alle nicht registrierten Nutzerinnen und Nutzer der Jagd-App haben ihre Abschüsse unverzüglich mit den Schussmeldekarten zu erfassen und gleichentags per Post dem Amt für Wald und Wild zuzuschicken. Die Schussmeldekarte ist der Wildhut auf Verlangen vorzuzeigen. \*
+
+<sup>1a</sup> Der amtlichen Abschusskontrolle mit Vorzeigepflicht unterliegen Rot-, Dam-, Schwarz- und Gamswild. Alle weiteren jagdbaren Arten unterliegen der Selbstkontrolle. \*
+
+<sup>2</sup> Der Abschuss von Rot-, Dam-, Schwarz- und Gamswild ist unverzüglich dem diensthabenden Wildhüter via Tel. 079 289 40 08 oder via Einsatzleitzentrale der Zuger Polizei Tel. 041 595 41 41 zu melden. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> Alle nicht registrierten Nutzerinnen und Nutzer der Jagd-App müssen Abschüsse von Vögeln auf der Federwildstatistik eintragen. Die Statistik ist bis Ende Februar 2027 dem Amt für Wald und Wild einzureichen, auch wenn keine Abschüsse erfolgten. \*
+
+###### § 12 Hegeabschüsse \*
+
+<sup>1</sup> Hegeabschüsse können getätigt werden, wenn ein Tier der jagdbaren Arten nach Art. 5 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) vom 20. Juni 1986[^9] augenscheinlich erheblich an einer Krankheit oder Verletzung leidet, die voraussichtlich nicht mehr ausheilen kann. \*
+
+<sup>2</sup> Vorzeigepflichtig sind Hegeabschüsse sowie Abschüsse auf Rehwild, das nicht zweifelsfrei als nicht laktierend bestimmt werden kann. Das Vorzeigen erfolgt nach Absprache mit der Wildhut via Einsatzleitzentrale der Zuger Polizei Tel. 041 595 41 41, unmittelbar nach dem Abschuss des Tieres. \*
+
+<sup>3</sup> Wenn die Wildhut gegen den Hegeabschuss entscheidet, gilt der Abschuss als Irrtumsabschuss. \*
+
+###### § 13 Status weiblicher Tiere
+
+<sup>1</sup> … \*
+
+<sup>2</sup> Ein Tier gilt als laktierend, wenn bei Prüfung des Gesäuges Milch austritt, beim Aufschneiden Milch im Gesäuge enthalten ist oder das Gesäuge entfernt oder aufgeschnitten wurde. \*
+
+<sup>3</sup> Wird der Entscheid der Wildhut nicht akzeptiert, kann ein Gutachten beim Institut für Fisch- und Wildtiergesundheit (FIWI) eingeholt werden. \*
+
+<sup>4</sup> Die Kosten dafür werden vom Kanton übernommen, sofern das Tier als nicht laktierend beurteilt wird, ansonsten trägt die Jägerin bzw. der Jäger die Kosten.
+
+###### § 14 Irrtumsabschüsse
+
+<sup>1</sup> Irrtumsabschüsse gemäss § 21 der Jagdverordnung[^10] sind unverzüglich über die Einsatzleitzentrale der Zuger Polizei Tel. 041 595 41 41 an die Wildhut zu melden. Irrtumsabschüsse werden nach § 39 des Jagdgesetzes[^11] und § 41 Abs. 1 der Jagdverordnung[^12] behandelt. \*
+
+<sup>2</sup> Irrtümlich erlegtes Wild verfällt dem Staat. Die Erlegerin oder der Erleger wird dem Kanton gegenüber gemäss § 41 der Jagdverordnung[^13] schadenersatzpflichtig. Trophäen eines irrtümlich erlegten Tieres werden eingezogen.
+
+###### § 15 Ansprechfehler
+
+<sup>1</sup> Nicht als Irrtumsabschüsse, sondern als Ansprechfehler gelten folgende Verwechslungen:
+
+- a) eine laktierende Hirschkuh anstelle eines Schmal- oder Galttieres;
+- b) ein Knopfbock (Knöpfe ≤ 5 cm) wird als vermeintlich weibliches Reh angesprochen;
+- c) ein adultes weibliches Reh mit einem Gewicht unter 15 Kilogramm wird als Kitz angesprochen;
+- d) ein Kahlbock wird als Kitz oder Rehgeiss angesprochen;
+- e) \* eine Rehgeiss, welche den Status laktierend hat;
+- f) \* eine laktierende Bache.
+
+<sup>2</sup> Ansprechfehler sind, sofern nicht vorzeigepflichtig, in der Schussmeldekarte oder in der Jagd-App zu deklarieren. \*
+
+<sup>3</sup> Ansprechfehler werden mit einer Gebühr belegt und das Tier muss von der Jägerin bzw. vom Jäger übernommen werden.
+
+###### § 16 Rehwildmarken
+
+<sup>1</sup> Die Marke ist dem erlegten Reh bei Behändigung umgehend am Hinterlauf (Achillessehne) anzubringen und der Markenverschluss ist unlösbar zu verschliessen. \*
+
+<sup>2</sup> Bei Hegeabschüssen wird die Marke ersetzt, wenn beim Vorzeigen festgestellt wird, dass das ganze Reh nicht verwertet werden kann oder aufgebrochen mit Haupt weniger als 8 Kilogramm wiegt. \*
+
+<sup>3</sup> Nach Ablauf der ordentlichen Rehwild-Jagdzeit verfallen die bezogenen Marken ersatzlos.
+
+<sup>4</sup> Nicht verwendete Marken müssen bis spätestens Ende November 2026 dem Amt für Wald und Wild zugestellt werden. \*
+
+###### § 17 Nachsuche
+
+<sup>1</sup> Nach einer Schussabgabe ohne Abschusserfolg ist die schussabgebende Person verpflichtet, eine Nachsuche mit einem für die Nachsuche erfolgreich geprüften Hund gemäss § 17 Abs. 1 Bst. b Jagdverordnung[^14] einzuleiten. Jede Nachsuche muss unverzüglich nach Schussabgabe der Wildhut via Tel. 079 289 40 08 gemeldet werden. Wird die Nachsuche von einem Hundeführer der NAORG durchgeführt, kann auf die Meldung an die Wildhut verzichtet werden. \*
+
+<sup>1a</sup> Die NAORG kann während der Hirsch-/Hochwildjagd sowie der Rehwildjagd über das Telefon der Wildhut 079 289 40 08 aufgeboten werden. \*
+
+<sup>2</sup> Erfolgreiche Nachsuchen müssen unverzüglich durch die Jägerin oder den Jäger (Erstschützin oder Erstschütze) in der Jagd-App oder mit der Schussmeldekarte (orange/weiss) erfasst werden. Erfolglose Nachsuchen sind durch die Hundeführerin oder den Hundeführer in der Jagd-App oder mit der Schussmeldekarte (blau) «Nachsuche (erfolglos)» zu erfassen. Schussmeldekarten sind gleichentags per Post dem Amt für Wald und Wild zuzuschicken. \*
+
+<sup>3</sup> Zur Erhöhung der Sicherheit müssen bei einer Nachsuche sämtliche beteiligten Personen eine signalfarbene Weste oder Jacke tragen. \*
+
+<sup>4</sup> Unterlässt die schussabgebende Person nach einer Schussabgabe ohne Abschusserfolg die Einleitung einer Nachsuche oder die Meldung einer Nachsuche bei der Wildhut, ist sie nach § 37 und § 38 Jagdgesetz[^15] zu bestrafen. \*
+
+###### § 18 Aufsicht über Jagdgäste
+
+<sup>1</sup> Verantwortlich für die Aufsicht über Jagdgäste ist gemäss § 6 der Jagdverordnung[^16] die patentinhabende Person, auf deren Name die Gastkarte gelöst wurde. Abschüsse des Gastes sind von der für die Aufsicht verantwortlichen Person in der Jagd-App oder mit der Schussmeldekarte zu erfassen \*
+
+<sup>2</sup> Die Aufsichtspflicht kann auf eine andere patentinhabende Person übertragen werden, wenn sich die neu verantwortliche Person vor Übernahme der Aufsichtspflicht telefonisch via Einsatzleitzentrale der Zuger Polizei Tel. 041 595 41 41 bei der Wildhut gemeldet hat und diese zustimmt. \*
+
+###### § 19 Anforderungen an das Apportieren und die Wasserarbeit von Jagdgebrauchshunden
+
+<sup>1</sup> Jagdgebrauchshunde, die für das Apportieren und die Wasserarbeit eingesetzt werden, müssen ein gefundenes Stück Wild der Hundeführerin bzw. dem Hundeführer zutragen können.
+
+<sup>2</sup> Hundeführende, die den Hund für die Wasserarbeit einsetzen, müssen die Anforderungen mittels Erklärung bei der Gesuchseinreichung des Niederwildjagdpatents nachweisen.
+
+# VI. Gebühren und Prämien
+
+###### § 20 Gebühren und Prämien \*
+
+<sup>1</sup> Die Gebühr von 150 Franken pro Abschuss eines Rehwilds (§ 8 Abs. 1 Bst. b Jagdverordnung[^17]) wird der Schützin oder dem Schützen nach erfolgtem Abschuss in Rechnung gestellt. Die Gebühren von Abschüssen durch einen Gast werden der für die Aufsicht verantwortlichen Person in Rechnung gestellt. Nicht fristgerecht gemäss § 16 Abs. 4 zurückgesendete Marken werden in Rechnung gestellt. \*
+
+<sup>2</sup> Der Zuschlag für die Ausübung der Passjagd als Zusatz der Niederwildjagd beträgt 50 Franken.
+
+<sup>3</sup> Für Ansprechfehler beim Rehwild gemäss § 15 Abs. 1 Bst. b–e wird eine Gebühr von 50 Franken erhoben. \*
+
+<sup>4</sup> Für Ansprechfehler beim Schwarzwild gemäss § 15 Abs. 1 Bst. f wird eine Gebühr von 5 Franken pro Kilogramm (aufgebrochen mit Haupt) erhoben. \*
+
+<sup>5</sup> Für Ansprechfehler beim Rotwild gemäss § 15 Abs. 1 Bst. a wird eine Zusatzgebühr von 5 Franken pro Kilogramm (aufgebrochen mit Haupt) zur ordentlichen Gebühr gemäss § 8 Abs. 1 Bst. a Jagdverordnung[^18] erhoben. \*
+
+<sup>6</sup> Weitere Gebühren:
+
+- a) \* neuer Jagdpass: Fr. 15.–;
+- b) \* Abgabe von gedruckten Rechtserlassen zur Jagd: Fr. 10.–.
+
+<sup>7</sup> Für Absolventinnen und Absolventen des Zuger Jagdlehrgangs ist die Teilnahme an der Jagd ohne Waffe gebührenfrei. Die Teilnahme ist vor Antritt der Jagd im Lehrgangsausweis zu erfassen. \*
+
+<sup>8</sup> Das Amt für Wald und Wild kann im Rahmen des delegierten Abwehrrechts bzw. von Sonderbewilligungen für realisierte Abschüsse von schadenstiftenden Tieren Prämien ausbezahlen. Die Prämienberechtigung und -höhe wird in der Sonderbewilligung festgelegt. \*
+
+<sup>9</sup> Eine allfällige Sonderbewilligung zur Erreichung der Reduktionsziele beim Rotwild ist gebührenfrei.
+
+<sup>10</sup> Zur Verbesserung des Geschlechterverhältnisses in der Hirschjagdstrecke werden Abschüsse von Schmaltieren, nicht laktierenden Hirschkühen, Kälbern beider Geschlechter und Kalb-Kuhpaaren vom gewichtsabhängigen Gebührenzuschlag gemäss § 8 Abs. 1 Bst. a Jagdverordnung[^19] befreit. \*
+
+<sup>11</sup> Ausserkantonale Patentbewerberinnen und Patentbewerber bezahlen einen Zuschlag von 100 % der massgebenden Patentgebühren. \*
+
+<sup>12</sup> Erfolgreicher Abschuss Gams: Fr. 150.– \*
+
+<sup>13</sup> Fehlabschüsse einer Gams werden als Irrtumsabschüsse gemäss § 41 Abs. 1 Bst. c Jagdverordnung[^20] behandelt. \*
+
+<sup>14</sup> … \*
+
+<sup>15</sup> … \*
+
+<sup>16</sup> … \*
 
 GS 2020/025
 
-1
-
-932.111
-§ 3
-Treffsicherheitsnachweis
-1
-Für die Patenterteilung ist der Treffsicherheitsnachweis nach JFK-Standard oder ein mindestens gleichwertiger Nachweis erforderlich. Der Nachweis darf am ersten Tag der Jagdberechtigung nicht älter als ein Jahr sein. *
-2
-…*
-
-III. Inhalt und Umfang der Patente
-§ 4
-Hochwildjagd *
-1
-Die Jagdausübung auf Rot-, Gams- und Schwarzwild ist während der
-Jagdzeit jeweils am Montag, Dienstag, Mittwoch und Samstag erlaubt. Die
-Jagdzeit dauert vom 1. September 2025 bis und mit 22. September 2025. *
-1a
-…*
-2
-Jagdbare Arten sind Rot-, Dam-, Schwarz- und Gamswild sowie Waschbär
-und Marderhund. *
-3
-Bei der Jagd auf Rotwild gelten folgende Vorschriften: *
-a) * Jagdbar sind geweihtragende Hirsche, Schmaltiere (weibliche Tiere
-im zweiten Lebensjahr), nicht laktierende Hirschkühe, Kälber sowie
-Kalb-Kuhpaare (vor dem Abschuss säugender Hirschkühe muss deren
-Kalb erlegt werden). Kalb-Kuhpaare müssen am selben Jagdtag und
-im selben zusammenhängenden Jagdgebiet erlegt werden. Besenderte
-und/oder markierte Tiere, erkennbar an gelb/schwarzen Ohrmarken
-und gelb/schwarzem Halsband, dienen einer wissenschaftlichen Studie
-und sind zu schonen. Der Abschuss eines besenderten Tieres gilt als
-Irrtumsabschuss.
-b) * …
-c) * Die Bestandesreduktion gilt als ausreichend, wenn mindestens 30
-Stück Rotwild erlegt sind. Zur Erreichung des Reduktionsziels oder
-zur Verbesserung des Geschlechterverhältnisses kann das Amt für
-Wald und Wild den 23. und 24. September 2025 via Internetseite des
-Amts für Wald und Wild (zg.ch/jagd) als Zusatztage freigeben.
-d) * …
-d1) * Zur Verbesserung des Geschlechterverhältnisses (mind. 1:1) der Gesamtstrecke (Stand 13. September 2025) kann das Amt für Wald und
-Wild für die restlichen Jagdtage geschlechter- und/oder altersspezifische Abschussvorgaben festlegen.
-
-2
-
-932.111
-e) * Zur Erreichung des Reduktionsziels des Rot- und/oder Gamswildes
-kann das Amt für Wald und Wild den 3. bis und mit 5. November
-2025 als Sonderjagd auf Rot- und/oder Gamswild gemäss § 7 Jagdverordnung2) freigeben. Die Modalitäten werden in einer Sonderbewilligung geregelt. Berechtigt für die Jagd auf Rot- und/oder Gamswild
-sind alle Jägerinnen und Jäger mit einem für die Jagdsaison gültigen
-Hochwildjagdpatent. Für die Sonderjagd auf Gamswild gelten die Bestimmungen gemäss § 4 Abs. 4 Bst. a.
-4
-Bei der Jagd auf Gamswild gelten folgende Vorschriften: *
-a) * Zur Gamsjagd zugelassen sind Patentjägerinnen und Patentjäger mit
-einem gültigen Hochwildjagdpatent, welche mindestens zum 5. Mal
-(inkl. das aktuelle Jahr) das Hochwildjagdpatent gelöst haben. Pro Jägerin oder Jäger darf auf der laufenden Jagd maximal 1 Stück Gamswild erlegt werden.
-b) * …
-c) * Zum Abschuss freigegeben werden 20 Gämsen. Die Abschüsse haben
-gemäss der Jagdplanung nach den Vorgaben für die Jagdbezirke zu erfolgen. Laktierende Tiere sind zu schonen.
-d) * …
-e) * Als Jagdmethoden sind Ansitzjagd oder Pirsch zulässig.
-5
-Bei der Jagd auf Schwarzwild gilt folgende Vorschrift: *
-a) Laktierende Tiere sind zu schonen.
-§ 5
-Niederwildjagd
-1
-Die Jagdausübung ist jeweils am Montag, Mittwoch und Samstag für folgende jagdbare Arten und Jagdzeiten erlaubt:
-a) * Rehwild im Oktober 2025 sowie am 8. und 15. November 2025, wobei laktierende Tiere zu schonen sind;
-b) * Schwarzwild von Oktober 2025 bis 31. Januar 2026, wobei laktierende Tiere zu schonen sind;
-c) * Dachs von Oktober 2025 bis 15. Januar 2026;
-d) * Fuchs, Baummarder, Steinmarder, Waschbär, Marderhund, Rabenkrähe, Saatkrähe, Elster, Eichelhäher, Ringeltaube, Türkentaube, verwilderte Haustaube von Oktober 2025 bis 15. Februar 2026;
-e) * Stockente, Reiherente, Tafelente, Blässhuhn, Kormoran, Nilgans und
-Rostgans von Oktober 2025 bis 31. Januar 2026.
-
-2)
-
-BGS 932.11
-
-3
-
-932.111
-2
-
-Zur Erreichung des Jagdkontingents von Rehwild gibt das Amt für Wald
-und Wild Sondermarken aus und es kann bei Bedarf zur Erfüllung des Abschussziels den 22. und 29. November 2025 via Internetseite des Amts für
-Wald und Wild (zg.ch/jagd) als Zusatztage freigeben. Dabei können Jagdbezirke unabhängig vom Jagdplan als Schwerpunkte definiert werden. *
-3
-Die Zielsetzung der Bestandesreduktion gemäss Jagdplanung ergibt ein
-Jagdkontingent von 404 Rehen. Die Bestandesreduktion gilt als ausreichend, wenn mindestens 343 Rehe erlegt werden. *
-4
-…*
-5
-Jede Patentinhaberin bzw. Patentinhaber erhält mit dem Patent je eine
-blaue Bock/Kitz-Marke (Abschussberechtigung für Bock oder Kitz) und eine orange Geiss/Kitz-Marke (Abschussberechtigung für Geiss oder Kitz).
-Als Kitz werden unterjährige Tiere beider Geschlechter bezeichnet. Ein
-überjähriges männliches Tier gilt als Bock, ein überjähriges weibliches Tier
-als Geiss. *
-6
-Wird ein adultes weibliches und nicht laktierendes Rehwild oder ein Kitz
-erlegt und ist dies mittels vollständig und korrekt ausgefüllter Schussmeldekarte oder der Jagd-App beim Amt für Wald und Wild dokumentiert, berechtigt dies vom 1. Oktober 2025 bis zum Ende der Rehwildjagd, jeweils
-zwischen 08:00 und 11:45 Uhr oder 14:00 und 17:00 Uhr beim Sekretariat
-des Amts für Wald und Wild, zum Bezug einer Sondermarke. *
-7
-Die Abschussberechtigung mit der Sondermarke entspricht einer grünen
-Wahlmarke (Abschussberechtigung für Bock oder Geiss oder Kitz). Für jedes weitere ordentlich erlegte, weibliche und nicht laktierende Rehwild
-kann eine weitere Sondermarke bezogen werden. *
-§ 6
-Passjagd auf Haarraubwild
-1
-Zur Regulierung des Raubwildbestandes kann auf Gesuch als Zusatz zur
-Niederwildjagd die Passjagd auf Haarraubwild für maximal zwei Passplätzen bewilligt werden (Sonderbewilligung gemäss § 7 der Jagdverordnung3)).
-2
-Mit Ausnahme der Schontage nach § 14 des Gesetzes über die Jagd und
-den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 19904) kann die Pass- und Fallenjagd innerhalb der Jagdzeit an allen
-Wochentagen von Montag bis Samstag sowie während dieser Nächte ausgeübt werden. *
-
-3)
-4)
-
-4
-
-BGS 932.11
-BGS 932.1
-
-932.111
-3
-
-Das Amt für Wald und Wild prüft und bewilligt die Gesuche. Bewilligte
-Plätze können anderen Jägerinnen und Jägern, welche die Passjagd gelöst
-haben, zur Verfügung gestellt werden.
-§ 7
-Schadenprävention
-1
-Regulierungs- und Reduktionsabschüsse von schadenstiftenden Tieren
-werden gemäss § 33 Abs. 4 der Jagdverordnung5) vom Amt für Wald und
-Wild unter Einhaltung der Schonzeiten und unter Einbezug des Zuger
-Kantonalen Patentjägervereins organisiert. *
-
-IV. Örtliche und zeitliche Bestimmungen
-§ 8
-Motorfahrzeuge *
-1
-Waldstrassen dürfen gemäss Art. 15 des Bundesgesetzes über den Wald
-(Waldgesetz, WaG) vom 4. Oktober 1991 6) nur zu forstlichen Zwecken mit
-Motorfahrzeugen befahren werden. Das Motorfahrzeugverbot gilt auch für
-Jägerinnen und Jäger während ihren jagdlichen Tätigkeiten. Ausgenommen
-vom Fahrverbot ist die Nutzung eines einzigen Fahrzeugs zur Rotwildbergung. *
-2
-Die pikettdienstleistenden Mitglieder der NAORG können zur Erledigung
-eines Aufgebots zur Nachsuche eine Ausnahmebewilligung für das Befahren von Waldstrassen beantragen. Das Amt für Wald und Wild erteilt entsprechende personalisierte Ausnahmebewilligungen. *
-§ 9
-Jagdbezirke
-1
-Die Ausdehnung der Siedlungs- und Schongebiete sowie die Jagdbezirksgrenzen werden in der Jagdbetriebskarte des Kantons Zug ausgewiesen und
-sind unter zg.ch/jagd einsehbar. *
-2
-Für die detaillierte Jagdplanung wird der Kanton in sechs Jagdbezirke eingeteilt. *
-2a
-Die Jagdplanung für die Rehwildjagd erfolgt pro Jagdbezirk. Die Abschussvorgaben erfolgen pro Jagdbezirk getrennt nach Anzahl weiblichen
-und männlichen Tieren. Sobald die entsprechenden Abschüsse erreicht sind,
-wird der betreffende Bezirk für die Jagd auf weibliches bzw. männliches
-Rehwild geschlossen. *
-5)
-6)
-
-BGS 932.11
-SR 921.0
-
-5
-
-932.111
-2b
-
-Die Jagdplanung für das Gamswildjagd erfolgt pro Jagdbezirk. Die freigegeben Abschüsse erfolgen pro Jagdbezirk getrennt nach Altersklassen sowie
-weiblichen und männlichen Tieren. Sobald die freigegebenen Abschüsse erreicht sind, wird die Jagd auf die betroffenen Altersklassen für weibliches
-bzw. männliches Gamswild im jeweiligen Bezirk geschlossen. *
-3
-Über die Bejagbarkeit der einzelnen Bezirke gibt die Internetseite des
-Amts für Wald und Wild (zg.ch/jagd) und/oder die Jagd-App Auskunft. Die
-Informationen stehen ab 16:00 Uhr des Vortags zur Verfügung und sind für
-die Bejagungsmöglichkeiten am folgenden Jagdtag verbindlich. *
-§ 10
-Schontage
-1
-Die Schontage richten sich nach § 14 des Jagdgesetzes 7). Öffentliche Feiertage sind Karfreitag, Auffahrt, Fronleichnam, Maria Himmelfahrt (15. August), Allerheiligen (1. November), Maria Empfängnis (8. Dezember),
-Weihnachten (25. Dezember) und Neujahr (1. Januar).
-§ 10a *
-Zeitliche Einschränkung
-1
-Die Schussabgabe ist erlaubt zwischen dem Beginn der Morgendämmerung und dem Ende der Abenddämmerung. Als Dämmerung wird eine
-Stunde vor dem Sonnenaufgang und eine Stunde nach dem Sonnenuntergang bezeichnet. *
-
-V. Verfahrenstechnische Bestimmungen
-§ 11
-Abschusskontrolle
-1
-Die registrierten Nutzerinnen und Nutzer der Jagd-App haben ihre Abschüsse umgehend in ihrem Konto digital zu erfassen. Ist das Erfassen in
-der Jagd-App nicht möglich, ist der Abschuss sofort der Wildhut via Einsatzleitzentrale der Zuger Polizei Tel. 041 595 41 41 zu melden. Alle nicht
-registrierten Nutzerinnen und Nutzer der Jagd-App haben ihre Abschüsse
-unverzüglich mit den Schussmeldekarten zu erfassen und gleichentags per
-Post dem Amt für Wald und Wild zuzuschicken. Die Schussmeldekarte ist
-der Wildhut auf Verlangen vorzuzeigen. *
-1a
-Der amtlichen Abschusskontrolle mit Vorzeigepflicht unterliegen Rot-,
-Dam-, Schwarz- und Gamswild. Alle weiteren jagdbaren Arten unterliegen
-der Selbstkontrolle. *
-7)
-
-6
-
-BGS 932.1
-
-932.111
-2
-
-Der Abschuss von Rot-, Dam-, Schwarz- und Gamswild ist unverzüglich
-dem diensthabenden Wildhüter via Tel. 079 289 40 08 oder via Einsatzleitzentrale der Zuger Polizei Tel. 041 595 41 41 zu melden. *
-3
-…*
-4
-Alle nicht registrierten Nutzerinnen und Nutzer der Jagd-App müssen Abschüsse von Vögeln auf der Federwildstatistik eintragen. Die Statistik ist bis
-Ende Februar 2026 dem Amt für Wald und Wild einzureichen, auch wenn
-keine Abschüsse erfolgten. *
-§ 12
-Hegeabschüsse *
-1
-Hegeabschüsse können getätigt werden, wenn ein Tier der jagdbaren Arten
-nach Art. 5 des Bundesgesetzes über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Jagdgesetz, JSG) vom 20. Juni 1986 8) augenscheinlich erheblich an einer Krankheit oder Verletzung leidet, die voraussichtlich
-nicht mehr ausheilen kann. *
-2
-Vorzeigepflichtig sind Hegeabschüsse sowie Abschüsse auf Rehwild, das
-nicht zweifelsfrei als nicht laktierend bestimmt werden kann. Das Vorzeigen erfolgt nach Absprache mit der Wildhut via Einsatzleitzentrale der Zuger Polizei Tel. 041 595 41 41, unmittelbar nach dem Abschuss des Tieres. *
-3
-Wenn die Wildhut gegen den Hegeabschuss entscheidet, gilt der Abschuss
-als Irrtumsabschuss. *
-§ 13
-Status weiblicher Tiere
-1
-…*
-2
-Ein Tier gilt als laktierend, wenn bei Prüfung des Gesäuges Milch austritt, beim Aufschneiden Milch im Gesäuge enthalten ist oder das Gesäuge
-entfernt oder aufgeschnitten wurde. *
-3
-Wird der Entscheid der Wildhut nicht akzeptiert, kann ein Gutachten beim
-Institut für Fisch- und Wildtiergesundheit (FIWI) eingeholt werden. *
-4
-Die Kosten dafür werden vom Kanton übernommen, sofern das Tier als
-nicht laktierend beurteilt wird, ansonsten trägt die Jägerin bzw. der Jäger die
-Kosten.
-
-8)
-
-SR 922.0
-
-7
-
-932.111
-§ 14
-Irrtumsabschüsse
-1
-Irrtumsabschüsse gemäss § 21 der Jagdverordnung 9) sind unverzüglich
-über die Einsatzleitzentrale der Zuger Polizei Tel. 041 595 41 41 an die
-Wildhut zu melden. Irrtumsabschüsse werden nach § 39 des Jagdgesetzes10)
-und § 41 Abs. 1 der Jagdverordnung11) behandelt. *
-2
-Irrtümlich erlegtes Wild verfällt dem Staat. Die Erlegerin oder der Erleger
-wird dem Kanton gegenüber gemäss § 41 der Jagdverordnung 12) schadenersatzpflichtig. Trophäen eines irrtümlich erlegten Tieres werden eingezogen.
-§ 15
-Ansprechfehler
-1
-Nicht als Irrtumsabschüsse, sondern als Ansprechfehler gelten folgende
-Verwechslungen:
-a) eine laktierende Hirschkuh anstelle eines Schmal- oder Galttieres;
-b) ein Knopfbock (Knöpfe ≤ 5 cm) wird als vermeintlich weibliches Reh
-angesprochen;
-c) ein adultes weibliches Reh mit einem Gewicht unter 15 Kilogramm
-wird als Kitz angesprochen;
-d) ein Kahlbock wird als Kitz oder Rehgeiss angesprochen;
-e) * eine Rehgeiss, welche den Status laktierend hat;
-f) * eine laktierende Bache.
-2
-Ansprechfehler sind, sofern nicht vorzeigepflichtig, in der Schussmeldekarte oder in der Jagd-App zu deklarieren. *
-3
-Ansprechfehler werden mit einer Gebühr belegt und das Tier muss von der
-Jägerin bzw. vom Jäger übernommen werden.
-§ 16
-Rehwildmarken
-1
-Die Marke ist dem erlegten Reh bei Behändigung umgehend am Hinterlauf (Achillessehne) anzubringen und der Markenverschluss ist unlösbar zu
-verschliessen. *
-2
-Bei Hegeabschüssen wird die Marke ersetzt, wenn beim Vorzeigen festgestellt wird, dass das ganze Reh nicht verwertet werden kann oder aufgebrochen mit Haupt weniger als 8 Kilogramm wiegt. *
-3
-Nach Ablauf der ordentlichen Rehwild-Jagdzeit verfallen die bezogenen
-Marken ersatzlos.
-9)
-
-BGS 932.11
-BGS 932.1
-11)
-BGS 932.11
-12)
-BGS 932.11
-10)
-
-8
-
-932.111
-4
-
-Nicht verwendete Marken müssen bis spätestens Ende November 2025
-dem Amt für Wald und Wild zugestellt werden. *
-§ 17
-Nachsuche
-1
-Nach einer Schussabgabe ohne Abschusserfolg ist die schussabgebende
-Person verpflichtet, eine Nachsuche mit einem für die Nachsuche erfolgreich geprüften Hund gemäss § 17 Abs. 1 Bst. b der Jagdverordnung13) einzuleiten. Jede Nachsuche muss unverzüglich nach Schussabgabe der Wildhut via Tel. 079 289 40 08 gemeldet werden. Wird die Nachsuche von einem Hundeführer der NAORG durchgeführt, kann auf die Meldung an die
-Wildhut verzichtet werden. *
-1a
-Die NAORG kann während der Hirsch-/Hochwildjagd sowie der Rehwildjagd über das Telefon der Wildhut 079 289 40 08 aufgeboten werden. *
-2
-Erfolgreiche Nachsuchen müssen unverzüglich in der Jagd-App oder mit
-der Schussmeldekarte (orange/weiss) erfasst werden. Erfolglose Nachsuchen sind in der Jagd-App oder mit der Schussmeldekarte (blau) «Nachsuche (erfolglos)» zu erfassen. Schussmeldekarten sind gleichentags per Post
-dem Amt für Wald und Wild zuzuschicken. *
-3
-Zur Erhöhung der Sicherheit müssen bei einer Nachsuche sämtliche beteiligten Personen eine signalfarbene Weste oder Jacke tragen. *
-4
-Unterlässt die schussabgebende Person nach einer Schussabgabe ohne Abschusserfolg die Einleitung einer Nachsuche oder die Meldung einer Nachsuche bei der Wildhut, ist sie nach § 37 und § 38 des Jagdgesetzes14) zu bestrafen. *
-§ 18
-Aufsicht über Jagdgäste
-1
-Verantwortlich für die Aufsicht über Jagdgäste ist gemäss § 6 der Jagdverordnung15) die patentinhabende Person, auf deren Name die Gastkarte gelöst
-wurde. Abschüsse des Gastes sind von der für die Aufsicht verantwortlichen
-Person in der Jagd-App oder mit der Schussmeldekarte zu erfassen *
-2
-Die Aufsichtspflicht kann auf eine andere patentinhabende Person übertragen werden, wenn sich die neu verantwortliche Person vor Übernahme der
-Aufsichtspflicht telefonisch via Einsatzleitzentrale der Zuger Polizei Tel.
-041 595 41 41 bei der Wildhut gemeldet hat und diese zustimmt. *
-
-13)
-
-BGS 932.11
-BGS 932.1
-15)
-BGS 932.11
-14)
-
-9
-
-932.111
-§ 19
-
-Anforderungen an das Apportieren und die Wasserarbeit von
-Jagdgebrauchshunden
-1
-Jagdgebrauchshunde, die für das Apportieren und die Wasserarbeit eingesetzt werden, müssen ein gefundenes Stück Wild der Hundeführerin bzw.
-dem Hundeführer zutragen können.
-2
-Hundeführende, die den Hund für die Wasserarbeit einsetzen, müssen die
-Anforderungen mittels Erklärung bei der Gesuchseinreichung des Niederwildjagdpatents nachweisen.
-
-VI. Gebühren und Prämien
-§ 20
-Gebühren und Prämien *
-1
-Die Gebühr von Fr. 150.– pro Abschuss eines Rehwilds (§ 8 Abs. 1 Bst. b
-Jagdverordnung16)) wird der Schützin oder dem Schützen nach erfolgtem
-Abschuss in Rechnung gestellt. Die Gebühren von Abschüssen durch einen
-Gast werden der für die Aufsicht verantwortlichen Person in Rechnung gestellt. Nicht fristgerecht gemäss § 16 Abs. 4 zurückgesendete Marken werden in Rechnung gestellt. *
-2
-Der Zuschlag für die Ausübung der Passjagd als Zusatz der Niederwildjagd beträgt 50 Franken.
-3
-Für Ansprechfehler beim Rehwild gemäss § 15 Abs. 1 Bst. b–e wird eine
-Gebühr von 50 Franken erhoben. *
-4
-Für Ansprechfehler beim Schwarzwild gemäss § 15 Abs. 1 Bst. f wird eine
-Zusatzgebühr von 5 Franken pro Kilogramm (aufgebrochen mit Haupt) zur
-ordentlichen Gebühr gemäss § 20 Abs. 16 erhoben. *
-5
-Für Ansprechfehler beim Rotwild gemäss § 15 Abs. 1 Bst. a wird eine Zusatzgebühr von 5 Franken pro Kilogramm (aufgebrochen mit Haupt) zur ordentlichen Gebühr gemäss § 8 Abs. 1 Bst. a der Jagdverordnung17) erhoben. *
-6
-Weitere Gebühren:
-a) * neuer Jagdpass: Fr. 15.–;
-b) * Abgabe von gedruckten Rechtserlassen zur Jagd: Fr. 10.–.
-7
-Für Absolventinnen und Absolventen des Zuger Jagdlehrgangs ist die
-Teilnahme an der Jagd ohne Waffe gebührenfrei. Die Teilnahme ist vor Antritt der Jagd im Lehrgangsausweis zu erfassen. *
-16)
-17)
-
-10
-
-BGS 932.11
-BGS 932.11
-
-932.111
-8
-
-Das Amt für Wald und Wild kann im Rahmen des delegierten Abwehrrechts bzw. von Sonderbewilligungen für realisierte Abschüsse von schadenstiftenden Tieren Prämien ausbezahlen. Die Prämienberechtigung und höhe wird in der Sonderbewilligung festgelegt. *
-9
-Eine allfällige Sonderbewilligung zur Erreichung der Reduktionsziele
-beim Rotwild ist gebührenfrei.
-10
-Zur Verbesserung des Geschlechterverhältnisses in der Hirschjagdstrecke
-werden Abschüsse von Schmaltieren, nicht laktierenden Hirschkühen und
-Kalb-Kuhpaaren vom gewichtsabhängigen Gebührenzuschlag gemäss § 8
-Abs. 1 Bst. a der Jagdverordnung18) befreit. *
-11
-Ausserkantonale Patentbewerberinnen und Patentbewerber bezahlen
-einen Zuschlag von 100 % der massgebenden Patentgebühren. *
-12
-Erfolgreicher Abschuss Gams: Fr. 150.– *
-13
-Fehlabschüsse einer Gams werden als Irrtumsabschüsse gemäss § 41 Abs.
-1 Bst. c der Jagdverordnung19) behandelt. *
-14
-Bei Abgabe am Freitag, 6. März 2026, 17:30 bis 19:00 Uhr, Schlachtanlage Walterswil, werden folgende Umtriebsprämien für auf der Zuger Jagd
-sowie im Rahmen des delegierten Abwehrrechts geschossenen Tiere vergütet: *
-a) * Pro Fuchslunte: Fr. 10.–
-b) * Pro Krähe: Fr. 5.–
-15
-Tiere gemäss Abs. 14, deren Abschüsse mittels Jagd-App erfasst und mit
-Foto dokumentiert wurden, werden zum Ende des Jagdjahrs ohne Vorzeigepflicht vergütet. *
-16
-Erfolgreicher Abschuss Schwarzwild: Fr. 3.– pro Kilogramm (aufgebrochen mit Haupt) *
-
-18)
-19)
-
-BGS 932.11
-BGS 932.11
-
-11
-
-932.111
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-27.05.2020
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-07.06.2021
-
-12
-
-Inkrafttreten
-30.05.2020
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-12.06.2021
-
-Element
-Erlass
-Erlasstitel
-§ 1 Abs. 2
-§ 2 Abs. 1
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 4 Abs. 1
-§ 4 Abs. 2
-§ 4 Abs. 3
-§ 4 Abs. 3, b)
-§ 4 Abs. 3, c)
-§ 4 Abs. 3, d)
-§ 4 Abs. 3, e)
-§ 4 Abs. 4
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, b)
-§ 5 Abs. 1, c)
-§ 5 Abs. 1, d)
-§ 5 Abs. 1, e)
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 6
-§ 7 Abs. 1
-§ 8 Abs. 1
-§ 10a
-§ 11 Abs. 1
-§ 11 Abs. 2
-§ 11 Abs. 4
-§ 12 Abs. 1
-§ 14 Abs. 1
-§ 15 Abs. 1, e)
-§ 15 Abs. 1, f)
-§ 16 Abs. 4
-§ 17 Abs. 3
-§ 18 Abs. 2
-§ 20 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-
-GS Fundstelle
-GS 2020/025
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-GS 2021/031
-
-932.111
-Beschluss
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-
-Inkrafttreten
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-
-Element
-Erlasstitel
-§ 1 Abs. 2
-§ 2 Abs. 1
-§ 3 Abs. 1
-§ 4 Abs. 1
-§ 4 Abs. 3, a)
-§ 4 Abs. 3, b)
-§ 4 Abs. 3, c)
-§ 4 Abs. 3, d)
-§ 4 Abs. 3, e)
-§ 4 Abs. 4
-§ 4 Abs. 4, a)
-§ 4 Abs. 4, b)
-§ 4 Abs. 4, c)
-§ 4 Abs. 4, d)
-§ 4 Abs. 4, e)
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, b)
-§ 5 Abs. 1, c)
-§ 5 Abs. 1, d)
-§ 5 Abs. 1, e)
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 4
-§ 5 Abs. 6
-§ 6 Abs. 2
-§ 7 Abs. 1
-§8
-§ 8 Abs. 1
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 9 Abs. 3
-§ 10a Abs. 1
-§ 11 Abs. 3
-§ 11 Abs. 4
-§ 12
-§ 12 Abs. 1
-§ 12 Abs. 2
-§ 12 Abs. 3
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-
-13
-
-932.111
-Beschluss
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-07.06.2022
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-
-14
-
-Inkrafttreten
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-11.06.2022
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-
-Element
-§ 13 Abs. 3
-§ 14 Abs. 1
-§ 16 Abs. 1
-§ 16 Abs. 2
-§ 16 Abs. 4
-§ 17 Abs. 1
-§ 17 Abs. 2
-§ 17 Abs. 3
-§ 18 Abs. 1
-§ 20
-§ 20 Abs. 1
-§ 20 Abs. 3
-§ 20 Abs. 5
-§ 20 Abs. 6, a)
-§ 20 Abs. 6, b)
-§ 20 Abs. 10
-§ 20 Abs. 12
-§ 20 Abs. 13
-§ 20 Abs. 14
-Erlasstitel
-§ 2 Abs. 1
-§ 2 Abs. 3
-§ 4 Abs. 1
-§ 4 Abs. 1a
-§ 4 Abs. 3, b)
-§ 4 Abs. 3, c)
-§ 4 Abs. 3, e)
-§ 4 Abs. 4, a)
-§ 4 Abs. 4, b)
-§ 4 Abs. 4, c)
-§ 4 Abs. 4, d)
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, b)
-§ 5 Abs. 1, c)
-§ 5 Abs. 1, d)
-§ 5 Abs. 1, e)
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 4
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-GS Fundstelle
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-
-932.111
-Beschluss
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-12.06.2023
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-
-Inkrafttreten
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-16.06.2023
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-
-Element
-§ 5 Abs. 5
-§ 5 Abs. 6
-§ 5 Abs. 7
-§ 8 Abs. 2
-§ 9 Abs. 1
-§ 9 Abs. 3
-§ 11 Abs. 1
-§ 11 Abs. 1a
-§ 11 Abs. 3
-§ 11 Abs. 4
-§ 12 Abs. 1
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 15 Abs. 2
-§ 16 Abs. 1
-§ 16 Abs. 4
-§ 17 Abs. 2
-§ 18 Abs. 1
-§ 20 Abs. 1
-§ 20 Abs. 5
-§ 20 Abs. 7
-§ 20 Abs. 8
-§ 20 Abs. 14
-Erlasstitel
-§ 1 Abs. 2
-§ 2 Abs. 1
-§ 2 Abs. 2
-§ 2 Abs. 3
-§4
-§ 4 Abs. 1
-§ 4 Abs. 1a
-§ 4 Abs. 2
-§ 4 Abs. 3, b)
-§ 4 Abs. 3, c)
-§ 4 Abs. 3, d1)
-§ 4 Abs. 3, e)
-§ 4 Abs. 4, a)
-§ 4 Abs. 4, b)
-§ 4 Abs. 4, c)
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2023/028
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-
-15
-
-932.111
-Beschluss
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-24.06.2024
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-
-16
-
-Inkrafttreten
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-28.06.2024
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-
-Element
-§ 4 Abs. 5
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, b)
-§ 5 Abs. 1, c)
-§ 5 Abs. 1, d)
-§ 5 Abs. 1, e)
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 5
-§ 5 Abs. 6
-§ 5 Abs. 7
-§ 9 Abs. 1
-§ 9 Abs. 3
-§ 11 Abs. 1
-§ 11 Abs. 2
-§ 12 Abs. 2
-§ 14 Abs. 1
-§ 16 Abs. 4
-§ 17 Abs. 1
-§ 17 Abs. 1a
-§ 17 Abs. 4
-§ 18 Abs. 2
-§ 20 Abs. 1
-§ 20 Abs. 3
-§ 20 Abs. 4
-§ 20 Abs. 5
-§ 20 Abs. 11
-§ 20 Abs. 14
-§ 20 Abs. 14, b)
-Erlasstitel
-§ 1 Abs. 2
-§ 2 Abs. 1
-§ 2 Abs. 3
-§ 4 Abs. 1
-§ 4 Abs. 1a
-§ 4 Abs. 2
-§ 4 Abs. 3, a)
-§ 4 Abs. 3, b)
-§ 4 Abs. 3, c)
-
-Änderung
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-
-GS Fundstelle
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2024/042
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-
-932.111
-Beschluss
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-30.06.2025
-
-Inkrafttreten
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-04.07.2025
-
-Element
-§ 4 Abs. 3, d1)
-§ 4 Abs. 3, e)
-§ 4 Abs. 4, a)
-§ 4 Abs. 4, b)
-§ 4 Abs. 4, c)
-§ 4 Abs. 4, d)
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, b)
-§ 5 Abs. 1, c)
-§ 5 Abs. 1, d)
-§ 5 Abs. 1, e)
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 6
-§ 6 Abs. 2
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 9 Abs. 2a
-§ 9 Abs. 2b
-§ 9 Abs. 3
-§ 11 Abs. 4
-§ 16 Abs. 4
-§ 17 Abs. 2
-§ 20 Abs. 4
-§ 20 Abs. 10
-§ 20 Abs. 14
-§ 20 Abs. 14, a)
-§ 20 Abs. 15
-§ 20 Abs. 16
-
-Änderung
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2025/021
-
-17
-
-932.111
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Erlasstitel
-Erlasstitel
-Erlasstitel
-Erlasstitel
-Erlasstitel
-§ 1 Abs. 2
-§ 1 Abs. 2
-§ 1 Abs. 2
-§ 1 Abs. 2
-§ 2 Abs. 1
-§ 2 Abs. 1
-§ 2 Abs. 1
-§ 2 Abs. 1
-§ 2 Abs. 1
-§ 2 Abs. 2
-§ 2 Abs. 3
-§ 2 Abs. 3
-§ 2 Abs. 3
-§ 3 Abs. 1
-§ 3 Abs. 1
-§ 3 Abs. 2
-§4
-§ 4 Abs. 1
-§ 4 Abs. 1
-§ 4 Abs. 1
-§ 4 Abs. 1
-§ 4 Abs. 1
-§ 4 Abs. 1a
-§ 4 Abs. 1a
-§ 4 Abs. 1a
-§ 4 Abs. 2
-§ 4 Abs. 2
-§ 4 Abs. 2
-§ 4 Abs. 3
-§ 4 Abs. 3, a)
-
-18
-
-Beschluss
-27.05.2020
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-24.06.2024
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-07.06.2021
-24.06.2024
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2021
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-
-Inkrafttreten
-30.05.2020
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-28.06.2024
-16.06.2023
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-12.06.2021
-28.06.2024
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-16.06.2023
-28.06.2024
-04.07.2025
-12.06.2021
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2020/025
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2024/042
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2021/031
-GS 2024/042
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-
-932.111
-Element
-§ 4 Abs. 3, a)
-§ 4 Abs. 3, b)
-§ 4 Abs. 3, b)
-§ 4 Abs. 3, b)
-§ 4 Abs. 3, b)
-§ 4 Abs. 3, b)
-§ 4 Abs. 3, c)
-§ 4 Abs. 3, c)
-§ 4 Abs. 3, c)
-§ 4 Abs. 3, c)
-§ 4 Abs. 3, c)
-§ 4 Abs. 3, d)
-§ 4 Abs. 3, d)
-§ 4 Abs. 3, d1)
-§ 4 Abs. 3, d1)
-§ 4 Abs. 3, e)
-§ 4 Abs. 3, e)
-§ 4 Abs. 3, e)
-§ 4 Abs. 3, e)
-§ 4 Abs. 3, e)
-§ 4 Abs. 4
-§ 4 Abs. 4
-§ 4 Abs. 4, a)
-§ 4 Abs. 4, a)
-§ 4 Abs. 4, a)
-§ 4 Abs. 4, a)
-§ 4 Abs. 4, b)
-§ 4 Abs. 4, b)
-§ 4 Abs. 4, b)
-§ 4 Abs. 4, b)
-§ 4 Abs. 4, c)
-§ 4 Abs. 4, c)
-§ 4 Abs. 4, c)
-§ 4 Abs. 4, c)
-§ 4 Abs. 4, d)
-§ 4 Abs. 4, d)
-§ 4 Abs. 4, d)
-§ 4 Abs. 4, e)
-§ 4 Abs. 5
-
-Beschluss
-30.06.2025
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2022
-12.06.2023
-30.06.2025
-07.06.2022
-24.06.2024
-
-Inkrafttreten
-04.07.2025
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-11.06.2022
-16.06.2023
-04.07.2025
-11.06.2022
-28.06.2024
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2022/030
-GS 2023/028
-GS 2025/021
-GS 2022/030
-GS 2024/042
-
-19
-
-932.111
-Element
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, b)
-§ 5 Abs. 1, b)
-§ 5 Abs. 1, b)
-§ 5 Abs. 1, b)
-§ 5 Abs. 1, b)
-§ 5 Abs. 1, c)
-§ 5 Abs. 1, c)
-§ 5 Abs. 1, c)
-§ 5 Abs. 1, c)
-§ 5 Abs. 1, c)
-§ 5 Abs. 1, d)
-§ 5 Abs. 1, d)
-§ 5 Abs. 1, d)
-§ 5 Abs. 1, d)
-§ 5 Abs. 1, d)
-§ 5 Abs. 1, e)
-§ 5 Abs. 1, e)
-§ 5 Abs. 1, e)
-§ 5 Abs. 1, e)
-§ 5 Abs. 1, e)
-§ 5 Abs. 2
-§ 5 Abs. 2
-§ 5 Abs. 2
-§ 5 Abs. 2
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 3
-§ 5 Abs. 3
-§ 5 Abs. 3
-§ 5 Abs. 3
-§ 5 Abs. 4
-§ 5 Abs. 4
-§ 5 Abs. 5
-§ 5 Abs. 5
-
-20
-
-Beschluss
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2022
-12.06.2023
-12.06.2023
-24.06.2024
-
-Inkrafttreten
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-11.06.2022
-16.06.2023
-16.06.2023
-28.06.2024
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-
-GS Fundstelle
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2022/030
-GS 2023/028
-GS 2023/028
-GS 2024/042
-
-932.111
-Element
-§ 5 Abs. 6
-§ 5 Abs. 6
-§ 5 Abs. 6
-§ 5 Abs. 6
-§ 5 Abs. 6
-§ 5 Abs. 7
-§ 5 Abs. 7
-§ 6 Abs. 2
-§ 6 Abs. 2
-§ 7 Abs. 1
-§ 7 Abs. 1
-§8
-§ 8 Abs. 1
-§ 8 Abs. 1
-§ 8 Abs. 2
-§ 9 Abs. 1
-§ 9 Abs. 1
-§ 9 Abs. 1
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 9 Abs. 2
-§ 9 Abs. 2a
-§ 9 Abs. 2b
-§ 9 Abs. 3
-§ 9 Abs. 3
-§ 9 Abs. 3
-§ 9 Abs. 3
-§ 10a
-§ 10a Abs. 1
-§ 11 Abs. 1
-§ 11 Abs. 1
-§ 11 Abs. 1
-§ 11 Abs. 1a
-§ 11 Abs. 2
-§ 11 Abs. 2
-§ 11 Abs. 3
-§ 11 Abs. 3
-§ 11 Abs. 4
-§ 11 Abs. 4
-
-Beschluss
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-12.06.2023
-24.06.2024
-07.06.2022
-30.06.2025
-07.06.2021
-07.06.2022
-07.06.2022
-07.06.2021
-07.06.2022
-12.06.2023
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2022
-30.06.2025
-30.06.2025
-30.06.2025
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2021
-07.06.2022
-07.06.2021
-12.06.2023
-24.06.2024
-12.06.2023
-07.06.2021
-24.06.2024
-07.06.2022
-12.06.2023
-07.06.2021
-07.06.2022
-
-Inkrafttreten
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-16.06.2023
-28.06.2024
-11.06.2022
-04.07.2025
-12.06.2021
-11.06.2022
-11.06.2022
-12.06.2021
-11.06.2022
-16.06.2023
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-11.06.2022
-04.07.2025
-04.07.2025
-04.07.2025
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-12.06.2021
-11.06.2022
-12.06.2021
-16.06.2023
-28.06.2024
-16.06.2023
-12.06.2021
-28.06.2024
-11.06.2022
-16.06.2023
-12.06.2021
-11.06.2022
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-
-GS Fundstelle
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2023/028
-GS 2024/042
-GS 2022/030
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2022/030
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2022/030
-GS 2025/021
-GS 2025/021
-GS 2025/021
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2021/031
-GS 2023/028
-GS 2024/042
-GS 2023/028
-GS 2021/031
-GS 2024/042
-GS 2022/030
-GS 2023/028
-GS 2021/031
-GS 2022/030
-
-21
-
-932.111
-Element
-§ 11 Abs. 4
-§ 11 Abs. 4
-§ 12
-§ 12 Abs. 1
-§ 12 Abs. 1
-§ 12 Abs. 1
-§ 12 Abs. 2
-§ 12 Abs. 2
-§ 12 Abs. 3
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 14 Abs. 1
-§ 14 Abs. 1
-§ 14 Abs. 1
-§ 15 Abs. 1, e)
-§ 15 Abs. 1, f)
-§ 15 Abs. 2
-§ 16 Abs. 1
-§ 16 Abs. 1
-§ 16 Abs. 2
-§ 16 Abs. 4
-§ 16 Abs. 4
-§ 16 Abs. 4
-§ 16 Abs. 4
-§ 16 Abs. 4
-§ 17 Abs. 1
-§ 17 Abs. 1
-§ 17 Abs. 1a
-§ 17 Abs. 2
-§ 17 Abs. 2
-§ 17 Abs. 2
-§ 17 Abs. 3
-§ 17 Abs. 3
-§ 17 Abs. 4
-§ 18 Abs. 1
-§ 18 Abs. 1
-§ 18 Abs. 2
-§ 18 Abs. 2
-
-22
-
-Beschluss
-12.06.2023
-30.06.2025
-07.06.2022
-07.06.2021
-07.06.2022
-12.06.2023
-07.06.2022
-24.06.2024
-07.06.2022
-12.06.2023
-12.06.2023
-07.06.2022
-07.06.2021
-07.06.2022
-24.06.2024
-07.06.2021
-07.06.2021
-12.06.2023
-07.06.2022
-12.06.2023
-07.06.2022
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-07.06.2022
-24.06.2024
-24.06.2024
-07.06.2022
-12.06.2023
-30.06.2025
-07.06.2021
-07.06.2022
-24.06.2024
-07.06.2022
-12.06.2023
-07.06.2021
-24.06.2024
-
-Inkrafttreten
-16.06.2023
-04.07.2025
-11.06.2022
-12.06.2021
-11.06.2022
-16.06.2023
-11.06.2022
-28.06.2024
-11.06.2022
-16.06.2023
-16.06.2023
-11.06.2022
-12.06.2021
-11.06.2022
-28.06.2024
-12.06.2021
-12.06.2021
-16.06.2023
-11.06.2022
-16.06.2023
-11.06.2022
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-11.06.2022
-28.06.2024
-28.06.2024
-11.06.2022
-16.06.2023
-04.07.2025
-12.06.2021
-11.06.2022
-28.06.2024
-11.06.2022
-16.06.2023
-12.06.2021
-28.06.2024
-
-Änderung
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2023/028
-GS 2025/021
-GS 2022/030
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2022/030
-GS 2024/042
-GS 2022/030
-GS 2023/028
-GS 2023/028
-GS 2022/030
-GS 2021/031
-GS 2022/030
-GS 2024/042
-GS 2021/031
-GS 2021/031
-GS 2023/028
-GS 2022/030
-GS 2023/028
-GS 2022/030
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2022/030
-GS 2024/042
-GS 2024/042
-GS 2022/030
-GS 2023/028
-GS 2025/021
-GS 2021/031
-GS 2022/030
-GS 2024/042
-GS 2022/030
-GS 2023/028
-GS 2021/031
-GS 2024/042
-
-932.111
-Element
-§ 20
-§ 20 Abs. 1
-§ 20 Abs. 1
-§ 20 Abs. 1
-§ 20 Abs. 1
-§ 20 Abs. 3
-§ 20 Abs. 3
-§ 20 Abs. 4
-§ 20 Abs. 4
-§ 20 Abs. 5
-§ 20 Abs. 5
-§ 20 Abs. 5
-§ 20 Abs. 6, a)
-§ 20 Abs. 6, b)
-§ 20 Abs. 7
-§ 20 Abs. 8
-§ 20 Abs. 10
-§ 20 Abs. 10
-§ 20 Abs. 11
-§ 20 Abs. 12
-§ 20 Abs. 13
-§ 20 Abs. 14
-§ 20 Abs. 14
-§ 20 Abs. 14
-§ 20 Abs. 14
-§ 20 Abs. 14, a)
-§ 20 Abs. 14, b)
-§ 20 Abs. 15
-§ 20 Abs. 16
-
-Beschluss
-07.06.2022
-07.06.2021
-07.06.2022
-12.06.2023
-24.06.2024
-07.06.2022
-24.06.2024
-24.06.2024
-30.06.2025
-07.06.2022
-12.06.2023
-24.06.2024
-07.06.2022
-07.06.2022
-12.06.2023
-12.06.2023
-07.06.2022
-30.06.2025
-24.06.2024
-07.06.2022
-07.06.2022
-07.06.2022
-12.06.2023
-24.06.2024
-30.06.2025
-30.06.2025
-24.06.2024
-30.06.2025
-30.06.2025
-
-Inkrafttreten
-11.06.2022
-12.06.2021
-11.06.2022
-16.06.2023
-28.06.2024
-11.06.2022
-28.06.2024
-28.06.2024
-04.07.2025
-11.06.2022
-16.06.2023
-28.06.2024
-11.06.2022
-11.06.2022
-16.06.2023
-16.06.2023
-11.06.2022
-04.07.2025
-28.06.2024
-11.06.2022
-11.06.2022
-11.06.2022
-16.06.2023
-28.06.2024
-04.07.2025
-04.07.2025
-28.06.2024
-04.07.2025
-04.07.2025
-
-Änderung
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2022/030
-GS 2021/031
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2022/030
-GS 2024/042
-GS 2024/042
-GS 2025/021
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2022/030
-GS 2022/030
-GS 2023/028
-GS 2023/028
-GS 2022/030
-GS 2025/021
-GS 2024/042
-GS 2022/030
-GS 2022/030
-GS 2022/030
-GS 2023/028
-GS 2024/042
-GS 2025/021
-GS 2025/021
-GS 2024/042
-GS 2025/021
-GS 2025/021
-
-23
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 27.05.2020 | 30.05.2020 | Erlass | Erstfassung | GS 2020/025 |
+| 07.06.2021 | 12.06.2021 | Erlasstitel | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 1 Abs. 2 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 2 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 3 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 3 Abs. 2 | aufgehoben | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 2 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 3 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 3, b) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 3, c) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 3, d) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 3, e) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 4 | eingefügt | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 1, a) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 1, b) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 1, c) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 1, d) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 1, e) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 2 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 3 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 6 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 7 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 8 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 10a | eingefügt | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 11 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 11 Abs. 2 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 11 Abs. 4 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 12 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 14 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 15 Abs. 1, e) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 15 Abs. 1, f) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 16 Abs. 4 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 17 Abs. 3 | eingefügt | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 18 Abs. 2 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 20 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2022 | 11.06.2022 | Erlasstitel | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 1 Abs. 2 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 2 Abs. 1 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 3 Abs. 1 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 4 Abs. 1 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 4 Abs. 3, a) | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 4 Abs. 3, b) | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 4 Abs. 3, c) | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 4 Abs. 3, d) | aufgehoben | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 4 Abs. 3, e) | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 4 Abs. 4 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 4 Abs. 4, a) | eingefügt | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 4 Abs. 4, b) | eingefügt | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 4 Abs. 4, c) | eingefügt | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 4 Abs. 4, d) | eingefügt | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 4 Abs. 4, e) | eingefügt | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 5 Abs. 1, a) | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 5 Abs. 1, b) | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 5 Abs. 1, c) | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 5 Abs. 1, d) | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 5 Abs. 1, e) | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 5 Abs. 2 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 5 Abs. 3 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 5 Abs. 4 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 5 Abs. 6 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 6 Abs. 2 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 7 Abs. 1 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 8 | Titel geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 8 Abs. 1 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 9 Abs. 1 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 9 Abs. 2 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 9 Abs. 3 | eingefügt | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 10a Abs. 1 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 11 Abs. 3 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 11 Abs. 4 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 12 | Titel geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 12 Abs. 1 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 12 Abs. 2 | eingefügt | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 12 Abs. 3 | eingefügt | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 13 Abs. 3 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 14 Abs. 1 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 16 Abs. 1 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 16 Abs. 2 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 16 Abs. 4 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 17 Abs. 1 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 17 Abs. 2 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 17 Abs. 3 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 18 Abs. 1 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 20 | Titel geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 20 Abs. 1 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 20 Abs. 3 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 20 Abs. 5 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 20 Abs. 6, a) | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 20 Abs. 6, b) | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 20 Abs. 10 | geändert | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 20 Abs. 12 | eingefügt | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 20 Abs. 13 | eingefügt | GS 2022/030 |
+| 07.06.2022 | 11.06.2022 | § 20 Abs. 14 | eingefügt | GS 2022/030 |
+| 12.06.2023 | 16.06.2023 | Erlasstitel | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 2 Abs. 1 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 2 Abs. 3 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 4 Abs. 1 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 4 Abs. 1a | eingefügt | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 4 Abs. 3, b) | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 4 Abs. 3, c) | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 4 Abs. 3, e) | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 4 Abs. 4, a) | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 4 Abs. 4, b) | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 4 Abs. 4, c) | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 4 Abs. 4, d) | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 5 Abs. 1, a) | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 5 Abs. 1, b) | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 5 Abs. 1, c) | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 5 Abs. 1, d) | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 5 Abs. 1, e) | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 5 Abs. 2 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 5 Abs. 3 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 5 Abs. 4 | aufgehoben | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 5 Abs. 5 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 5 Abs. 6 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 5 Abs. 7 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 8 Abs. 2 | eingefügt | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 9 Abs. 1 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 9 Abs. 3 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 11 Abs. 1 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 11 Abs. 1a | eingefügt | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 11 Abs. 3 | aufgehoben | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 11 Abs. 4 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 12 Abs. 1 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 13 Abs. 1 | aufgehoben | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 13 Abs. 2 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 15 Abs. 2 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 16 Abs. 1 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 16 Abs. 4 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 17 Abs. 2 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 18 Abs. 1 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 20 Abs. 1 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 20 Abs. 5 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 20 Abs. 7 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 20 Abs. 8 | geändert | GS 2023/028 |
+| 12.06.2023 | 16.06.2023 | § 20 Abs. 14 | geändert | GS 2023/028 |
+| 24.06.2024 | 28.06.2024 | Erlasstitel | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 1 Abs. 2 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 2 Abs. 1 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 2 Abs. 2 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 2 Abs. 3 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 4 | Titel geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 4 Abs. 1 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 4 Abs. 1a | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 4 Abs. 2 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 4 Abs. 3, b) | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 4 Abs. 3, c) | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 4 Abs. 3, d1) | eingefügt | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 4 Abs. 3, e) | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 4 Abs. 4, a) | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 4 Abs. 4, b) | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 4 Abs. 4, c) | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 4 Abs. 5 | eingefügt | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 5 Abs. 1, a) | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 5 Abs. 1, b) | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 5 Abs. 1, c) | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 5 Abs. 1, d) | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 5 Abs. 1, e) | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 5 Abs. 2 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 5 Abs. 3 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 5 Abs. 5 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 5 Abs. 6 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 5 Abs. 7 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 9 Abs. 1 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 9 Abs. 3 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 11 Abs. 1 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 11 Abs. 2 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 12 Abs. 2 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 14 Abs. 1 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 16 Abs. 4 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 17 Abs. 1 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 17 Abs. 1a | eingefügt | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 17 Abs. 4 | eingefügt | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 18 Abs. 2 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 20 Abs. 1 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 20 Abs. 3 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 20 Abs. 4 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 20 Abs. 5 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 20 Abs. 11 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 20 Abs. 14 | geändert | GS 2024/042 |
+| 24.06.2024 | 28.06.2024 | § 20 Abs. 14, b) | geändert | GS 2024/042 |
+| 30.06.2025 | 04.07.2025 | Erlasstitel | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 1 Abs. 2 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 2 Abs. 1 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 2 Abs. 3 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 4 Abs. 1 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 4 Abs. 1a | aufgehoben | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 4 Abs. 2 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 4 Abs. 3, a) | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 4 Abs. 3, b) | aufgehoben | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 4 Abs. 3, c) | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 4 Abs. 3, d1) | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 4 Abs. 3, e) | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 4 Abs. 4, a) | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 4 Abs. 4, b) | aufgehoben | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 4 Abs. 4, c) | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 4 Abs. 4, d) | aufgehoben | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 5 Abs. 1, a) | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 5 Abs. 1, b) | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 5 Abs. 1, c) | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 5 Abs. 1, d) | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 5 Abs. 1, e) | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 5 Abs. 2 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 5 Abs. 3 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 5 Abs. 6 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 6 Abs. 2 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 9 Abs. 1 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 9 Abs. 2 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 9 Abs. 2a | eingefügt | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 9 Abs. 2b | eingefügt | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 9 Abs. 3 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 11 Abs. 4 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 16 Abs. 4 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 17 Abs. 2 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 20 Abs. 4 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 20 Abs. 10 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 20 Abs. 14 | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 20 Abs. 14, a) | geändert | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 20 Abs. 15 | eingefügt | GS 2025/021 |
+| 30.06.2025 | 04.07.2025 | § 20 Abs. 16 | eingefügt | GS 2025/021 |
+| 29.06.2026 | 03.07.2026 | Erlasstitel | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 1 Abs. 2 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 1a | eingefügt | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 2 Abs. 1 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 2 Abs. 2 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 4 Abs. 1 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 4 Abs. 3, a) | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 4 Abs. 3, a), 1. | eingefügt | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 4 Abs. 3, a), 2. | eingefügt | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 4 Abs. 3, a), 3. | eingefügt | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 4 Abs. 3, b1) | eingefügt | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 4 Abs. 3, b2) | eingefügt | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 4 Abs. 3, c) | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 4 Abs. 3, d1) | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 4 Abs. 3, e) | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 4 Abs. 4, a) | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 4 Abs. 4, c) | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 5 Abs. 1, a) | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 5 Abs. 1, b) | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 5 Abs. 1, c) | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 5 Abs. 1, d) | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 5 Abs. 1, e) | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 5 Abs. 2 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 5 Abs. 3 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 5 Abs. 6 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 5 Abs. 7 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 9 Abs. 1 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 9 Abs. 2b | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 9 Abs. 3 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 10a Abs. 1 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 11 Abs. 4 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 16 Abs. 4 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 17 Abs. 1 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 17 Abs. 2 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 17 Abs. 4 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 20 Abs. 1 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 20 Abs. 4 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 20 Abs. 5 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 20 Abs. 10 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 20 Abs. 13 | geändert | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 20 Abs. 14 | aufgehoben | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 20 Abs. 15 | aufgehoben | GS 2026/028 |
+| 29.06.2026 | 03.07.2026 | § 20 Abs. 16 | aufgehoben | GS 2026/028 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.05.2020 | 30.05.2020 | Erstfassung | GS 2020/025 |
+| Erlasstitel | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| Erlasstitel | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| Erlasstitel | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| Erlasstitel | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| Erlasstitel | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| Erlasstitel | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 1 Abs. 2 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 1 Abs. 2 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 1 Abs. 2 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 1 Abs. 2 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 1 Abs. 2 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 1a | 29.06.2026 | 03.07.2026 | eingefügt | GS 2026/028 |
+| § 2 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 2 Abs. 1 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 2 Abs. 1 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 2 Abs. 1 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 2 Abs. 1 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 2 Abs. 1 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 2 Abs. 2 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 2 Abs. 2 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 2 Abs. 3 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 2 Abs. 3 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 2 Abs. 3 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 3 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 3 Abs. 1 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 3 Abs. 2 | 07.06.2021 | 12.06.2021 | aufgehoben | GS 2021/031 |
+| § 4 | 24.06.2024 | 28.06.2024 | Titel geändert | GS 2024/042 |
+| § 4 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 1 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 4 Abs. 1 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 4 Abs. 1 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 4 Abs. 1 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 4 Abs. 1 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 4 Abs. 1a | 12.06.2023 | 16.06.2023 | eingefügt | GS 2023/028 |
+| § 4 Abs. 1a | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 4 Abs. 1a | 30.06.2025 | 04.07.2025 | aufgehoben | GS 2025/021 |
+| § 4 Abs. 2 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 2 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 4 Abs. 2 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 4 Abs. 3 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 3, a) | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 4 Abs. 3, a) | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 4 Abs. 3, a) | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 4 Abs. 3, a), 1. | 29.06.2026 | 03.07.2026 | eingefügt | GS 2026/028 |
+| § 4 Abs. 3, a), 2. | 29.06.2026 | 03.07.2026 | eingefügt | GS 2026/028 |
+| § 4 Abs. 3, a), 3. | 29.06.2026 | 03.07.2026 | eingefügt | GS 2026/028 |
+| § 4 Abs. 3, b) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 3, b) | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 4 Abs. 3, b) | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 4 Abs. 3, b) | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 4 Abs. 3, b) | 30.06.2025 | 04.07.2025 | aufgehoben | GS 2025/021 |
+| § 4 Abs. 3, b1) | 29.06.2026 | 03.07.2026 | eingefügt | GS 2026/028 |
+| § 4 Abs. 3, b2) | 29.06.2026 | 03.07.2026 | eingefügt | GS 2026/028 |
+| § 4 Abs. 3, c) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 3, c) | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 4 Abs. 3, c) | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 4 Abs. 3, c) | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 4 Abs. 3, c) | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 4 Abs. 3, c) | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 4 Abs. 3, d) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 3, d) | 07.06.2022 | 11.06.2022 | aufgehoben | GS 2022/030 |
+| § 4 Abs. 3, d1) | 24.06.2024 | 28.06.2024 | eingefügt | GS 2024/042 |
+| § 4 Abs. 3, d1) | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 4 Abs. 3, d1) | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 4 Abs. 3, e) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 3, e) | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 4 Abs. 3, e) | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 4 Abs. 3, e) | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 4 Abs. 3, e) | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 4 Abs. 3, e) | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 4 Abs. 4 | 07.06.2021 | 12.06.2021 | eingefügt | GS 2021/031 |
+| § 4 Abs. 4 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 4 Abs. 4, a) | 07.06.2022 | 11.06.2022 | eingefügt | GS 2022/030 |
+| § 4 Abs. 4, a) | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 4 Abs. 4, a) | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 4 Abs. 4, a) | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 4 Abs. 4, a) | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 4 Abs. 4, b) | 07.06.2022 | 11.06.2022 | eingefügt | GS 2022/030 |
+| § 4 Abs. 4, b) | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 4 Abs. 4, b) | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 4 Abs. 4, b) | 30.06.2025 | 04.07.2025 | aufgehoben | GS 2025/021 |
+| § 4 Abs. 4, c) | 07.06.2022 | 11.06.2022 | eingefügt | GS 2022/030 |
+| § 4 Abs. 4, c) | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 4 Abs. 4, c) | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 4 Abs. 4, c) | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 4 Abs. 4, c) | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 4 Abs. 4, d) | 07.06.2022 | 11.06.2022 | eingefügt | GS 2022/030 |
+| § 4 Abs. 4, d) | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 4 Abs. 4, d) | 30.06.2025 | 04.07.2025 | aufgehoben | GS 2025/021 |
+| § 4 Abs. 4, e) | 07.06.2022 | 11.06.2022 | eingefügt | GS 2022/030 |
+| § 4 Abs. 5 | 24.06.2024 | 28.06.2024 | eingefügt | GS 2024/042 |
+| § 5 Abs. 1, a) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 1, a) | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 5 Abs. 1, a) | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 5 Abs. 1, a) | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 5 Abs. 1, a) | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 5 Abs. 1, a) | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 5 Abs. 1, b) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 1, b) | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 5 Abs. 1, b) | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 5 Abs. 1, b) | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 5 Abs. 1, b) | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 5 Abs. 1, b) | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 5 Abs. 1, c) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 1, c) | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 5 Abs. 1, c) | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 5 Abs. 1, c) | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 5 Abs. 1, c) | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 5 Abs. 1, c) | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 5 Abs. 1, d) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 1, d) | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 5 Abs. 1, d) | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 5 Abs. 1, d) | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 5 Abs. 1, d) | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 5 Abs. 1, d) | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 5 Abs. 1, e) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 1, e) | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 5 Abs. 1, e) | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 5 Abs. 1, e) | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 5 Abs. 1, e) | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 5 Abs. 1, e) | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 5 Abs. 2 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 2 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 5 Abs. 2 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 5 Abs. 2 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 5 Abs. 2 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 5 Abs. 2 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 5 Abs. 3 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 3 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 5 Abs. 3 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 5 Abs. 3 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 5 Abs. 3 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 5 Abs. 3 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 5 Abs. 4 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 5 Abs. 4 | 12.06.2023 | 16.06.2023 | aufgehoben | GS 2023/028 |
+| § 5 Abs. 5 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 5 Abs. 5 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 5 Abs. 6 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 6 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 5 Abs. 6 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 5 Abs. 6 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 5 Abs. 6 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 5 Abs. 6 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 5 Abs. 7 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 5 Abs. 7 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 5 Abs. 7 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 6 Abs. 2 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 6 Abs. 2 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 7 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 7 Abs. 1 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 8 | 07.06.2022 | 11.06.2022 | Titel geändert | GS 2022/030 |
+| § 8 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 8 Abs. 1 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 8 Abs. 2 | 12.06.2023 | 16.06.2023 | eingefügt | GS 2023/028 |
+| § 9 Abs. 1 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 9 Abs. 1 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 9 Abs. 1 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 9 Abs. 1 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 9 Abs. 1 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 9 Abs. 2 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 9 Abs. 2 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 9 Abs. 2a | 30.06.2025 | 04.07.2025 | eingefügt | GS 2025/021 |
+| § 9 Abs. 2b | 30.06.2025 | 04.07.2025 | eingefügt | GS 2025/021 |
+| § 9 Abs. 2b | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 9 Abs. 3 | 07.06.2022 | 11.06.2022 | eingefügt | GS 2022/030 |
+| § 9 Abs. 3 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 9 Abs. 3 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 9 Abs. 3 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 9 Abs. 3 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 10a | 07.06.2021 | 12.06.2021 | eingefügt | GS 2021/031 |
+| § 10a Abs. 1 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 10a Abs. 1 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 11 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 11 Abs. 1 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 11 Abs. 1 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 11 Abs. 1a | 12.06.2023 | 16.06.2023 | eingefügt | GS 2023/028 |
+| § 11 Abs. 2 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 11 Abs. 2 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 11 Abs. 3 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 11 Abs. 3 | 12.06.2023 | 16.06.2023 | aufgehoben | GS 2023/028 |
+| § 11 Abs. 4 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 11 Abs. 4 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 11 Abs. 4 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 11 Abs. 4 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 11 Abs. 4 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 12 | 07.06.2022 | 11.06.2022 | Titel geändert | GS 2022/030 |
+| § 12 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 12 Abs. 1 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 12 Abs. 1 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 12 Abs. 2 | 07.06.2022 | 11.06.2022 | eingefügt | GS 2022/030 |
+| § 12 Abs. 2 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 12 Abs. 3 | 07.06.2022 | 11.06.2022 | eingefügt | GS 2022/030 |
+| § 13 Abs. 1 | 12.06.2023 | 16.06.2023 | aufgehoben | GS 2023/028 |
+| § 13 Abs. 2 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 13 Abs. 3 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 14 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 14 Abs. 1 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 14 Abs. 1 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 15 Abs. 1, e) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 15 Abs. 1, f) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 15 Abs. 2 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 16 Abs. 1 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 16 Abs. 1 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 16 Abs. 2 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 16 Abs. 4 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 16 Abs. 4 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 16 Abs. 4 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 16 Abs. 4 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 16 Abs. 4 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 16 Abs. 4 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 17 Abs. 1 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 17 Abs. 1 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 17 Abs. 1 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 17 Abs. 1a | 24.06.2024 | 28.06.2024 | eingefügt | GS 2024/042 |
+| § 17 Abs. 2 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 17 Abs. 2 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 17 Abs. 2 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 17 Abs. 2 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 17 Abs. 3 | 07.06.2021 | 12.06.2021 | eingefügt | GS 2021/031 |
+| § 17 Abs. 3 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 17 Abs. 4 | 24.06.2024 | 28.06.2024 | eingefügt | GS 2024/042 |
+| § 17 Abs. 4 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 18 Abs. 1 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 18 Abs. 1 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 18 Abs. 2 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 18 Abs. 2 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 20 | 07.06.2022 | 11.06.2022 | Titel geändert | GS 2022/030 |
+| § 20 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 20 Abs. 1 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 20 Abs. 1 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 20 Abs. 1 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 20 Abs. 1 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 20 Abs. 3 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 20 Abs. 3 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 20 Abs. 4 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 20 Abs. 4 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 20 Abs. 4 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 20 Abs. 5 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 20 Abs. 5 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 20 Abs. 5 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 20 Abs. 5 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 20 Abs. 6, a) | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 20 Abs. 6, b) | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 20 Abs. 7 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 20 Abs. 8 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 20 Abs. 10 | 07.06.2022 | 11.06.2022 | geändert | GS 2022/030 |
+| § 20 Abs. 10 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 20 Abs. 10 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 20 Abs. 11 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 20 Abs. 12 | 07.06.2022 | 11.06.2022 | eingefügt | GS 2022/030 |
+| § 20 Abs. 13 | 07.06.2022 | 11.06.2022 | eingefügt | GS 2022/030 |
+| § 20 Abs. 13 | 29.06.2026 | 03.07.2026 | geändert | GS 2026/028 |
+| § 20 Abs. 14 | 07.06.2022 | 11.06.2022 | eingefügt | GS 2022/030 |
+| § 20 Abs. 14 | 12.06.2023 | 16.06.2023 | geändert | GS 2023/028 |
+| § 20 Abs. 14 | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 20 Abs. 14 | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 20 Abs. 14 | 29.06.2026 | 03.07.2026 | aufgehoben | GS 2026/028 |
+| § 20 Abs. 14, a) | 30.06.2025 | 04.07.2025 | geändert | GS 2025/021 |
+| § 20 Abs. 14, b) | 24.06.2024 | 28.06.2024 | geändert | GS 2024/042 |
+| § 20 Abs. 15 | 30.06.2025 | 04.07.2025 | eingefügt | GS 2025/021 |
+| § 20 Abs. 15 | 29.06.2026 | 03.07.2026 | aufgehoben | GS 2026/028 |
+| § 20 Abs. 16 | 30.06.2025 | 04.07.2025 | eingefügt | GS 2025/021 |
+| § 20 Abs. 16 | 29.06.2026 | 03.07.2026 | aufgehoben | GS 2026/028 |
+
+[^1]: BGS 932.11
+[^2]: BGS 932.11
+[^3]: BGS 932.11
+[^4]: BGS 932.11
+[^5]: BGS 932.1
+[^6]: BGS 932.11
+[^7]: SR 921.0
+[^8]: BGS 932.1
+[^9]: SR 922.0
+[^10]: BGS 932.11
+[^11]: BGS 932.1
+[^12]: BGS 932.11
+[^13]: BGS 932.11
+[^14]: BGS 932.11
+[^15]: BGS 932.1
+[^16]: BGS 932.11
+[^17]: BGS 932.11
+[^18]: BGS 932.11
+[^19]: BGS 932.11
+[^20]: BGS 932.11
