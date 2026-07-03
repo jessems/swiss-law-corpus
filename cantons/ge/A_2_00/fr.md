@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2025-08-16"
-source: "https://www.lexfind.ch/tolv/256265/fr"
+version: "2026-07-04"
+source: "https://www.lexfind.ch/tolv/263732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 16 août 2025
+Dernières modifications au 4 juillet 2026
 
 Constitution de la République et
 canton de Genève
@@ -56,26 +56,34 @@ politiques et toutes les fonctions publiques ne sont qu’une délégation de sa
 Art. 3
 Laïcité
 1 L’Etat est laïque. Il observe une neutralité religieuse.
-2 Il ne salarie ni ne subventionne aucune activité cultuelle.
-3 Les autorités entretiennent des relations avec les communautés religieuses.
+2 Les membres du Conseil d’Etat et des exécutifs communaux ainsi que les magistrats du pouvoir judiciaire et
+de la Cour des comptes observent cette neutralité religieuse dans le cadre de leurs fonctions. Lorsqu’ils sont
+en contact avec le public, ils s’abstiennent de signaler une appartenance religieuse par des propos ou des
+signes extérieurs.(26)
+3 Les membres du Grand Conseil et des conseils municipaux s’abstiennent de signaler leur appartenance
+religieuse par des signes extérieurs lorsqu’ils siègent en séance plénière ou lors de représentations officielles. (26)
+4 Il ne salarie ni ne subventionne aucune activité cultuelle. (26)
+5 Les autorités entretiennent des relations avec les communautés religieuses. (26)
 Art. 4
 Territoire
 Le canton comprend le territoire qui lui est garanti par la Confédération. Il est constitué de communes.
 Art. 5
+
 Langue
-1 La langue officielle est le français.
-2 L’Etat promeut l’apprentissage et l’usage de la langue française. Il en assure la défense.
-Art. 6
-Droit de cité
-La loi règle l’acquisition et la perte de la nationalité genevoise.
 Source SILGENEVE PUBLIC, 1
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+1 La langue officielle est le français.
+2 L’Etat promeut l’apprentissage et l’usage de la langue française. Il en assure la défense.
+
+Art. 6
+Droit de cité
+La loi règle l’acquisition et la perte de la nationalité genevoise.
 Art. 7
 
 Armoiries et devise
-1 Les armoiries de la République et canton de Genève représentent la réunion de l’aigle noire à tête
-couronnée sur fond jaune et de la clé d’or sur fond rouge. Le cimier représente un soleil
+1 Les armoiries de la République et canton de Genève représentent la réunion de l’aigle noire à
+tête couronnée sur fond jaune et de la clé d’or sur fond rouge. Le cimier représente un soleil
 apparaissant sur le bord supérieur et portant le trigramme IHS en lettres grecques.
 2 La devise est « Post tenebras lux ».
 Art. 7A(21) Hymne
@@ -128,15 +136,17 @@ sexuelle, de ses convictions ou d’une déficience.
 domaines de la famille, de la formation et du travail.
 4 La femme et l’homme ont droit à un salaire égal pour un travail de valeur égale.
 Art. 16
+
 Droits des personnes handicapées
+Source SILGENEVE PUBLIC, 2
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 1 L’accès des personnes handicapées aux bâtiments, installations et équipements, ainsi qu’aux prestations
+
 destinées au public, est garanti.
 2 Dans leurs rapports avec l’Etat, les personnes handicapées ont le droit d’obtenir des informations et de
 communiquer sous une forme adaptée à leurs besoins et à leurs capacités.
 3 La langue des signes est reconnue.
-Source SILGENEVE PUBLIC, 2
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 Art. 17
 Interdiction de l’arbitraire et protection de la bonne foi
 Toute personne a le droit d’être traitée sans arbitraire et conformément aux règles de la bonne foi.
@@ -190,16 +200,16 @@ Liberté de conscience et de croyance
 1 La liberté de conscience et de croyance est garantie.
 2 Toute personne a le droit de forger ses convictions religieuses ou philosophiques et de les professer
 individuellement ou en communauté.
-3 Toute personne a le droit d’adhérer à une communauté religieuse et d’en sortir.
-4 Nul ne peut être tenu de contribuer aux dépenses d’un culte.
-Art. 26
-Liberté d’opinion et d’expression
-1 Toute personne a le droit de former, d’exprimer et de diffuser librement son opinion.
 Source SILGENEVE PUBLIC, 3
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
-2 Toute personne a le droit de recevoir librement des informations, de se les procurer aux sources généralement
+3 Toute personne a le droit d’adhérer à une communauté religieuse et d’en sortir.
+4 Nul ne peut être tenu de contribuer aux dépenses d’un culte.
 
+Art. 26
+Liberté d’opinion et d’expression
+1 Toute personne a le droit de former, d’exprimer et de diffuser librement son opinion.
+2 Toute personne a le droit de recevoir librement des informations, de se les procurer aux sources généralement
 accessibles et de les diffuser.
 3 Toute personne qui, de bonne foi et pour la sauvegarde de l’intérêt général, révèle à l’organe compétent des
 comportements illégaux constatés de manière licite bénéficie d’une protection adéquate.
@@ -253,15 +263,15 @@ Art. 37
 Droit de grève
 1 Le droit de grève et le droit de mise à pied collective sont garantis s’ils se rapportent aux relations de travail
 et sont conformes aux obligations de préserver la paix du travail ou de recourir à une conciliation.
+Source SILGENEVE PUBLIC, 4
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 2 La loi peut interdire le recours à la grève à certaines catégories de personnes ou limiter son emploi afin
+
 d’assurer un service minimum.
 Art. 38
 Droit au logement
 Le droit au logement est garanti. Toute personne dans le besoin a droit d’être logée de manière appropriée.
-Source SILGENEVE PUBLIC, 4
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
-
 Art. 38A(16) Droit à l’alimentation
 Le droit à l’alimentation est garanti. Toute personne a droit à une alimentation adéquate, ainsi que d’être à l’abri
 de la faim.
@@ -320,13 +330,13 @@ Opérations électorales
 1 Le Conseil d’Etat organise et surveille les opérations électorales.
 2 Les votations ont lieu dans le plus bref délai, mais au plus tard un an après :
 a) l’adoption d’une loi constitutionnelle par le Grand Conseil;
+Source SILGENEVE PUBLIC, 5
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 b) le refus d’une initiative sans contreprojet ou l’adoption d’un contreprojet pour autant que l’initiative ne soit
 pas retirée;
 c) l’écoulement du délai imparti par la constitution pour le traitement d’une initiative;
 d) la constatation par le Conseil d’Etat de l’aboutissement d’une demande de référendum;
-Source SILGENEVE PUBLIC, 5
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 e) l’adoption d’une résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance par le
 Grand Conseil.(13)
 Art. 47
@@ -386,14 +396,14 @@ Système majoritaire
 1 Les élections au système majoritaire ont lieu en une seule circonscription.
 2 Sont élus au premier tour les candidates ou les candidats qui ont obtenu le plus de voix, mais au moins la
 majorité absolue des bulletins valables, y compris les bulletins blancs.
-3 Si un second tour de scrutin est nécessaire, il a lieu à la majorité relative.
-4 En cas de vacance en cours de mandat, une élection complémentaire a lieu dans le plus bref délai. La loi peut
-prévoir des exceptions.
 Source SILGENEVE PUBLIC, 6
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
-5 Si le nombre de candidatures est égal au nombre de sièges à pourvoir, l’élection est tacite. Cette règle ne
+3 Si un second tour de scrutin est nécessaire, il a lieu à la majorité relative.
+4 En cas de vacance en cours de mandat, une élection complémentaire a lieu dans le plus bref délai. La loi peut
 
+prévoir des exceptions.
+5 Si le nombre de candidatures est égal au nombre de sièges à pourvoir, l’élection est tacite. Cette règle ne
 s’applique pas au premier tour de l’élection du Conseil d’Etat et de la députation genevoise au Conseil des
 Etats.(3)
 
@@ -452,12 +462,13 @@ Votation
 1 L’initiative refusée par le Grand Conseil est soumise au corps électoral si elle n’est pas retirée.
 2 L’initiative qui n’a pas été traitée après l’écoulement du délai prescrit à l’article 62, alinéa 1, lettre b ou c, est
 soumise au corps électoral.
-3 Le contreprojet du Grand Conseil à une initiative est soumis au corps électoral si l’initiative n’est pas retirée.
-Celui-ci se prononce indépendamment sur l’initiative et sur le contreprojet, puis indique sa préférence entre les
-deux en répondant à une question subsidiaire.
 Source SILGENEVE PUBLIC, 7
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+3 Le contreprojet du Grand Conseil à une initiative est soumis au corps électoral si l’initiative n’est pas retirée.
+
+Celui-ci se prononce indépendamment sur l’initiative et sur le contreprojet, puis indique sa préférence entre les
+deux en répondant à une question subsidiaire.
 Art. 64
 Concrétisation d’une initiative non formulée
 Si le corps électoral accepte une initiative non formulée, le Grand Conseil est tenu de la concrétiser dans un
@@ -519,13 +530,13 @@ Initiative populaire communale
 Art. 71
 Principes
 1 Peuvent demander au conseil municipal de délibérer sur un objet déterminé :
+Source SILGENEVE PUBLIC, 8
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 a) 10% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits
 politiques;
 b) 5% des titulaires des droits politiques, mais au moins 500 d’entre eux, dans les communes de 5 000 à
 30 000 titulaires des droits politiques;
-Source SILGENEVE PUBLIC, 8
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 c) 3% des titulaires des droits politiques, mais au moins 1 500 et au plus 2 400 d’entre eux, dans les
 communes de plus de 30 000 titulaires des droits politiques.(23)
 2 La loi définit les matières dans lesquelles le droit d’initiative peut s’exercer.
@@ -585,15 +596,13 @@ Budget
 1 Le référendum est exclu contre le budget communal pris dans son ensemble.
 2 Il ne peut être demandé que contre les dispositions budgétaires qui introduisent une recette ou une dépense
 nouvelle ou qui modifient le taux d’un impôt ou le montant d’une dépense de l’exercice précédent.
-Art. 79
-
-Clause d’urgence
-
 Source SILGENEVE PUBLIC, 9
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
-1 Les délibérations dont l’exécution ne souffre aucun retard peuvent être déclarées urgentes par décision du
 
+Art. 79
+Clause d’urgence
+1 Les délibérations dont l’exécution ne souffre aucun retard peuvent être déclarées urgentes par décision du
 conseil municipal à la majorité des deux tiers des voix exprimées, les abstentions n’étant pas prises en
 considération, mais au moins à la majorité de ses membres.
 2 Si le référendum est demandé contre une délibération portant sur un règlement ou un arrêté de portée
@@ -662,14 +671,15 @@ Séances
 3 Les membres du Conseil d’Etat assistent aux séances et peuvent participer aux débats.
 4 Les séances sont publiques. Le Grand Conseil peut siéger à huis clos pour délibérer sur un objet déterminé.
 Art. 87
+
 Bureau
-1 Le Grand Conseil élit en son sein, pour une durée fixée par la loi, sa présidence et les autres membres de son
-bureau.
-2 Chaque groupe parlementaire est représenté au bureau.
 Source SILGENEVE PUBLIC, 10
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+1 Le Grand Conseil élit en son sein, pour une durée fixée par la loi, sa présidence et les autres membres de son
 
+bureau.
+2 Chaque groupe parlementaire est représenté au bureau.
 Art. 88
 Secrétariat
 Le Grand Conseil dispose de ses propres moyens administratifs.
@@ -730,11 +740,11 @@ Aliénation d’immeubles
 personne morale de droit public à des personnes physiques ou morales autres que les personnes morales de
 droit public.
 2 Sont exceptés et soumis à l’approbation du Conseil d’Etat :
-a) l’aliénation d’immeubles propriété des Services industriels, des communes ou des fondations communales
-de droit public;
 Source SILGENEVE PUBLIC, 11
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+a) l’aliénation d’immeubles propriété des Services industriels, des communes ou des fondations communales
+de droit public;
 b) les échanges et transferts résultant d’opérations d’aménagement du territoire, de remembrement foncier,
 de projets routiers ou d’autres projets déclarés d’utilité publique.
 3 L’aliénation d’immeubles propriété de la Banque cantonale n’est pas soumise à autorisation.
@@ -797,14 +807,15 @@ Art. 107 Programme de législature
 1 Le Conseil d’Etat présente son programme de législature au Grand Conseil dans les 6 mois suivant son entrée
 en fonction.
 2 Le Grand Conseil se détermine par voie de résolution dans un délai de 2 mois.
-3 Au début de chaque année, le Conseil d’Etat présente un rapport au Grand Conseil sur l’état de réalisation du
-programme de législature.
-4 Il peut amender le programme en cours de législature. Il en informe le Grand Conseil.
+
 Source SILGENEVE PUBLIC, 12
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
-5 Le Conseil d’Etat assure une analyse sur le long terme, au-delà de la législature.
+3 Au début de chaque année, le Conseil d’Etat présente un rapport au Grand Conseil sur l’état de réalisation du
 
+programme de législature.
+4 Il peut amender le programme en cours de législature. Il en informe le Grand Conseil.
+5 Le Conseil d’Etat assure une analyse sur le long terme, au-delà de la législature.
 Art. 108 Budget et comptes
 Chaque année le Conseil d’Etat présente au Grand Conseil le budget des recettes et des dépenses. Il lui rend
 compte de l’état des finances et des activités de l’administration.
@@ -853,15 +864,15 @@ Section 5(13)
 Destitution
 
 Art. 115A(13) Destitution pour perte de confiance
-1 Chaque membre du Conseil d’Etat peut être destitué par le biais d’une résolution adoptée par le Grand
-Conseil, lorsqu’en raison de son comportement, il n’est plus en mesure de bénéficier, auprès du corps électoral,
-d’une confiance suffisante pour exercer ses fonctions.
-
 Source SILGENEVE PUBLIC, 13
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
-2 La proposition de résolution de destitution doit être signée par au moins 40 membres du Grand Conseil, dans
+1 Chaque membre du Conseil d’Etat peut
 
+être destitué par le biais d’une résolution adoptée par le Grand
+Conseil, lorsqu’en raison de son comportement, il n’est plus en mesure de bénéficier, auprès du corps électoral,
+d’une confiance suffisante pour exercer ses fonctions.
+2 La proposition de résolution de destitution doit être signée par au moins 40 membres du Grand Conseil, dans
 la limite de la représentation proportionnelle des groupes en séance plénière.
 3 La résolution de destitution doit être acceptée à la majorité des trois quarts des voix exprimées, les abstentions
 n’étant pas prises en considération, mais au moins à la majorité des membres du Grand Conseil.
@@ -915,16 +926,18 @@ Art. 123 Exceptions(25)
 1 Les juges prud’hommes sont élus par le Grand Conseil. L’élection est paritaire et par groupes professionnels.
 2 Les personnes étrangères ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont
 la dernière année au moins dans le canton, sont éligibles comme juges prud’hommes. (25)
+
+Source SILGENEVE PUBLIC, 14
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 3 Les juges suppléantes et juges suppléants, les juges assesseures et juges assesseurs, les procureures et
+
 procureurs extraordinaires et les juges de la Cour d’appel du pouvoir judiciaire sont élus dans tous les cas par
 le Grand Conseil.(25)
 
 Section 3
 
 Cour constitutionnelle
-Source SILGENEVE PUBLIC, 14
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 
 Art. 124 Compétences
 La Cour constitutionnelle :
@@ -985,18 +998,17 @@ Section 1
 
 Dispositions générales
 
-Art. 132 Statut
-1 Les communes sont des collectivités publiques territoriales dotées de la personnalité juridique.
-2 Leur autonomie est garantie dans les limites de la constitution et de la loi.
-Art. 133
+Art. 132
 
-Tâches
+Statut
 Source SILGENEVE PUBLIC, 15
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
-1 La
+1 Les communes sont des collectivités publiques territoriales dotées de la personnalité juridique.
+2 Leur autonomie est garantie dans les limites de la constitution et de la loi.
 
-répartition des tâches est régie par les principes de proximité, de subsidiarité, de transparence et
+Art. 133 Tâches
+1 La répartition des tâches est régie par les principes de proximité, de subsidiarité, de transparence et
 d’efficacité.
 2 La loi fixe les tâches qui sont attribuées au canton et celles qui reviennent aux communes. Elle définit les
 tâches conjointes et les tâches complémentaires.
@@ -1048,13 +1060,13 @@ municipal.
 Art. 142 Incompatibilités
 1 Nul ne peut être à la fois membre du conseil municipal et de l’exécutif communal.
 2 Le mandat de membre du conseil municipal est incompatible avec les fonctions suivantes :
+Source SILGENEVE PUBLIC, 16
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 a) collaboratrice ou collaborateur de l’entourage immédiat des membres de l’exécutif;
 b) cadre supérieur de l’administration communale.
 3 Le mandat de membre de l’exécutif communal est incompatible avec une fonction au sein de l’administration
 communale. La loi fixe les autres incompatibilités.
-Source SILGENEVE PUBLIC, 16
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 
 Section 4
 
@@ -1113,14 +1125,12 @@ a) de subvenir à ses besoins et à ceux de sa famille par un travail approprié
 b) de bénéficier de l’aide nécessaire lorsqu’elle se trouve dans le besoin, notamment pour raison d’âge, de
 maladie ou de déficience.
 2 Il combat les effets de seuil qui pourraient entraver les mesures d’incitation et d’insertion.
-Art. 150 Service public
-Le service public assume les tâches pour lesquelles une intervention des pouvoirs publics est nécessaire.
-Art. 151
-
-Evaluation
 Source SILGENEVE PUBLIC, 17
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+Art. 150 Service public
+Le service public assume les tâches pour lesquelles une intervention des pouvoirs publics est nécessaire.
+Art. 151 Evaluation
 1 L’Etat évalue périodiquement la pertinence, l’efficacité et l’efficience de son action.
 2 Il s’assure que les conséquences financières de son activité sont maîtrisées.
 
@@ -1178,11 +1188,12 @@ Art. 157 Principes
 d’imputation des coûts aux pollueurs.
 3 L’exploitation des ressources naturelles, notamment l’eau, l’air, le sol, le sous-sol, la forêt, la biodiversité et le
 paysage, doit être compatible avec leur durabilité.
-Art. 158 Climat
-L’Etat met en œuvre des politiques propres à réduire les gaz à effet de serre.
 Source SILGENEVE PUBLIC, 18
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+
+Art. 158 Climat
+L’Etat met en œuvre des politiques propres à réduire les gaz à effet de serre.
 Art. 159 Eau
 1 L’approvisionnement en eau est garanti en quantité et qualité suffisantes. Cette ressource doit être préservée
 et économisée.
@@ -1235,17 +1246,16 @@ leurs investissements et dans l’utilisation de leurs droits sociaux.
 Art. 168 Services industriels
 1 L’approvisionnement et la distribution d’eau et d’électricité, ainsi que l’évacuation et le traitement des eaux
 usées, constituent un monopole cantonal dans la mesure permise par le droit fédéral.
-2 L’énergie thermique distribuée et fournie par les réseaux thermiques structurants, ainsi que le déploiement de
-ces derniers, constituent également un monopole cantonal dans la mesure permise par le droit fédéral.(15)
-3 Ces monopoles peuvent être délégués à une institution de droit public. Celle-ci offre également d’autres
-prestations en matière de services industriels, notamment la fourniture du gaz et de l’énergie thermique dans
-les réseaux non structurants, ainsi que le traitement des déchets.(15)
 Source SILGENEVE PUBLIC, 19
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
-4 Elle
+2 L’énergie thermique distribuée et fournie par les réseaux thermiques structurants, ainsi que le déploiement de
 
-rachète à des conditions adéquates l’énergie renouvelable produite par des particuliers ou des
+ces derniers, constituent également un monopole cantonal dans la mesure permise par le droit fédéral.(15)
+3 Ces monopoles peuvent être délégués à une institution de droit public. Celle-ci offre également d’autres
+prestations en matière de services industriels, notamment la fourniture du gaz et de l’énergie thermique dans
+les réseaux non structurants, ainsi que le traitement des déchets. (15)
+4 Elle rachète à des conditions adéquates l’énergie renouvelable produite par des particuliers ou des
 entreprises.(15)
 5 Elle ne pratique pas de tarifs dégressifs non conformes aux objectifs de la politique énergétique de l’Etat. (15)
 Art. 169 Energie nucléaire
@@ -1291,21 +1301,21 @@ L’Etat garantit le libre choix du professionnel de la santé.
 Art. 176 Protection contre la fumée passive
 Il est interdit de fumer dans les lieux publics intérieurs ou fermés, en particulier dans ceux qui sont soumis à
 une autorisation d’exploitation.
-Art. 177 Chiens dangereux
+Art. 177
+
+Chiens dangereux
+Source SILGENEVE PUBLIC, 20
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 Les chiens dangereux ou issus de races dites d’attaque, ainsi que leurs croisements, sont interdits sur le
 territoire du canton.
 
 Section 5
-Art. 178
 
 Logement
 
-Principes
-Source SILGENEVE PUBLIC, 20
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+Art. 178 Principes
 1 L’Etat prend les mesures permettant à toute personne de trouver, pour elle-même et sa famille, un logement
-
 approprié à des conditions abordables.
 2 Il met en œuvre une politique sociale du logement, incitative et concertée.
 3 Pour lutter contre la pénurie, il encourage la production en suffisance de logements répondant aux divers
@@ -1354,17 +1364,20 @@ Art. 185 Principes
 2 Il vise le plein emploi.
 3 Il encourage la création et le maintien d’entreprises innovantes, dynamiques, génératrices d’emplois et de
 richesses, orientées sur le long terme et selon les besoins de la région.
-Art. 186 Emploi
+Art. 186
+
+Emploi
+
+Source SILGENEVE PUBLIC, 21
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 1 L’Etat mène une politique active de l’emploi et prend des mesures de prévention du chômage. Il favorise la
+
 réinsertion professionnelle.
 2 Il encourage le dialogue social et la conclusion de conventions collectives de travail.
 Art. 187 Agriculture
 1 L’Etat encourage une agriculture diversifiée de qualité, respectueuse de l’environnement et de proximité.
-Source SILGENEVE PUBLIC, 21
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 2 L’Etat prend des mesures afin de réduire les risques liés à l’utilisation de produits phytosanitaires. Il encourage
-
 le développement de méthodes alternatives permettant d’en limiter l’usage, notamment par un soutien
 économique ou technique.(6)
 3 Il promeut les produits agricoles du canton.(6)
@@ -1412,16 +1425,17 @@ mobilité douce accompagnent les projets de constructions dédiés au logement, 
 loisirs.
 3 L’Etat peut conclure des partenariats avec le secteur privé.
 Art. 192A(2) Traversée du Lac
+Source SILGENEVE PUBLIC, 22
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 1 Pour lutter contre l’engorgement des voies de communication, renforcer la prospérité de la région et améliorer
+
 la qualité de vie, le canton réalise une Traversée du Lac permettant l’achèvement du contournement de Genève.
 2 Afin d’accélérer sa réalisation, un partenariat avec le secteur privé est envisagé parallèlement au mode de
 financement prévu par la Confédération.
 3 L’Etat prend des mesures d’accompagnement. En particulier, il s’appuie sur la Traversée du Lac pour
 aménager les rives avec les communes concernées, réduire les nuisances dans les zones urbanisées, renforcer
 l’efficacité des transports publics, favoriser la mobilité douce et créer de nouveaux espaces publics.
-Source SILGENEVE PUBLIC, 22
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 
 Section 9
 
@@ -1470,6 +1484,10 @@ Art. 203 Partenariat
 1 Le canton et les communes encouragent la création et l’exploitation de structures d’accueil de jour privées, en
 particulier les crèches d’entreprise.
 2 Ils favorisent le développement du partenariat entre acteurs publics et privés.
+Source SILGENEVE PUBLIC, 23
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+
 Art. 204 Accueil parascolaire
 1 L’Etat est responsable de l’accueil parascolaire.
 2 Les enfants qui suivent leur scolarité obligatoire dans l’enseignement public bénéficient d’un accueil à journée
@@ -1478,9 +1496,6 @@ continue, chaque jour scolaire.
 Section 11
 
 Cohésion sociale
-Source SILGENEVE PUBLIC, 23
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 
 Art. 205(18) Famille
 1 L'Etat met en œuvre une politique familiale. Il reconnaît le rôle social, éducatif et économique des familles.
@@ -1528,17 +1543,18 @@ Action sociale
 
 Art. 212 Principes
 1 L’Etat prend soin des personnes dans le besoin.
-2 Il encourage la prévoyance et l’entraide, combat les causes de la pauvreté et prévient les situations de
+Source SILGENEVE PUBLIC, 24
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+2 Il encourage la
+
+prévoyance et l’entraide, combat les causes de la pauvreté et prévient les situations de
 détresse sociale.
 3 Il veille à l’intégration des personnes vulnérables.
 Art. 213 Aide sociale
 1 L’aide sociale est destinée aux personnes qui ont des difficultés ou sont dépourvues des moyens nécessaires
 pour satisfaire leurs besoins vitaux et personnels.
-Source SILGENEVE PUBLIC, 24
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 2 Elle est subsidiaire aux autres prestations sociales fédérales, cantonales ou communales et à celles des
-
 assurances sociales.
 3 L’Etat met en œuvre l’action et l’aide sociales en collaboration avec les institutions publiques et privées.
 Art. 214 Hospice général
@@ -1586,16 +1602,18 @@ Organes de surveillance
 Art. 221 Contrôle et audit internes
 1 Le Conseil d’Etat organise au sein de chaque département un contrôle interne. Les communes et les
 institutions de droit public en font de même.
+
+Source SILGENEVE PUBLIC, 25
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 2 Un organe d’audit interne couvre l’ensemble de l’administration cantonale. Rattaché administrativement au
+
 Conseil d’Etat, il définit librement ses sujets d’investigation. Ses rapports sont communiqués au Conseil d’Etat
 et aux commissions compétentes du Grand Conseil.
 3 La loi définit les communes et les institutions de droit public qui doivent instituer un tel organe.
 Art. 222 Contrôle externe et révision
 1 Le contrôle externe de l’Etat est assuré par la Cour des comptes.
 2 La révision des comptes de l’Etat est assurée par la Cour des comptes. (1)
-Source SILGENEVE PUBLIC, 25
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 Art. 223 Secret de fonction
 L’article 131 s’applique par analogie au contrôle et à l’audit internes, ainsi qu’à la révision des comptes de l’Etat.
 
@@ -1654,7 +1672,11 @@ Art. 230
 
 Disposition transitoire ad art. 65 à 70 et 77 à 79
 (référendums)
+Source SILGENEVE PUBLIC, 26
+
+rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 1 L’ancien droit s’applique aux demandes de référendum portant sur les actes adoptés avant l’entrée en vigueur
+
 de la présente constitution.
 2 La législation visée par l’article 67, alinéa 2, lettre b, comporte, à l’entrée en vigueur de la présente constitution,
 les lois suivantes :
@@ -1663,9 +1685,6 @@ de conciliation en matière de baux et loyers ou les compétences et la composit
 chambre des baux et loyers, soit les articles 1, lettre b, chiffres 2 et 3, 83, alinéas 3 et 4, 88 à 90, 117,
 alinéa 3, 121 et 122;
 b) la loi organisant la commission de conciliation en matière de baux et loyers, du 28 novembre 2010;
-Source SILGENEVE PUBLIC, 26
-
-rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 c) la loi générale sur le logement et la protection des locataires, du 4 décembre 1977;
 d) la loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en
 faveur des locataires et de l’emploi), du 25 janvier 1996;
@@ -1717,39 +1736,30 @@ L’offre de places d’accueil de jour est adaptée aux besoins dans un délai 
 la présente constitution.
 Art. 237 Publicité des débats de l’Assemblée constituante
 Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-A 2 00
-
-14.10.2012
-
-01.06.2013
-
-Modifications et commentaire :
-a. ad 229/2, 231 : (autre date d’entrée en
-vigueur)
-
-14.10.2012
-
-14.10.2012
 
 RSG
 
 Intitulé
 
-Constitution de la République
-et canton de Genève
-Bulletin officiel de l’Assemblée
-constituante genevoise
-(tomes I à XXVIII)
+Date
+d'adoption
 
+Entrée en
+vigueur
 Source SILGENEVE PUBLIC, 27
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
+A 2 00
+
+Constitution de la
+République et canton de
+Genève
+Bulletin officiel de l’Assemblée
+constituante genevoise
+(tomes I à XXVIII)
+Modifications et commentaire :
+a. ad 229/2, 231 : (autre date d’entrée en
+vigueur)
 1. n.t. : 222/2
 2. n. : 192A
 3. n.t. : 55/5
@@ -1779,6 +1789,15 @@ n.t. : 168/3
 23. n.t. : 71/1, 77/1
 24. a. : 127
 25. n. : 123/3; n.t. : 123 (note), 123/2
+26. n. : (d. : 3/2-3 >> 3/4-5) 3/2, 3/3
+
+14.10.2012
+
+01.06.2013
+
+14.10.2012
+
+14.10.2012
 
 28.02.2016
 05.06.2016
@@ -1826,6 +1845,7 @@ n.t. : 168/3
 18.05.2025
 18.05.2025
 18.05.2025
+14.06.2026
 
 08.07.2023
 08.07.2023
@@ -1837,5 +1857,6 @@ n.t. : 168/3
 14.06.2025
 01.07.2025
 16.08.2025
+04.07.2026
 
 Source SILGENEVE PUBLIC, 28
