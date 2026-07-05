@@ -4,8 +4,8 @@ sr: "0.810.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1015_1002_976"
 title: "Constitution de l'Organisation mondiale de la santé du 22 juillet 1946"
 lang: "fr"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20200706/fr/xml/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20200706-fr-xml-5.xml"
+version: "2026-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20260706/fr/xml/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20260706-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Constitution<br>de l’organisation mondiale de la santé
 
 Signée à New York le 22 juillet 1946<br>Approuvée par l’Assemblée fédérale le 19 décembre 1946[^1]<br>Instrument de ratification déposé par la Suisse le 29 mars 1947<br>Entrée en vigueur pour la Suisse le 7 avril 1948
 
-(État le 6 juillet 2020)
+(État le 6 juillet 2026)
 
 Les *États* parties à cette Constitution déclarent, en accord avec la Charte des Nations Unies[^2], que les principes suivants sont à la base du bonheur des peuples, de leurs relations harmonieuses et de leur sécurité:
 
@@ -502,7 +502,7 @@ Les textes originaux seront déposés dans les archives des Nations Unies. Le Se
 
 (Suivent les signatures)
 
-Champ d’application le 6 juillet 2020
+Champ d’application le 6 juillet 2026
 
 | États parties | Ratification Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -551,7 +551,7 @@ Champ d’application le 6 juillet 2020
 | Corée (Nord) | 19 mai | 1973 | 19 mai | 1973 |
 | Corée (Sud) | 17 août | 1949 | 17 août | 1949 |
 | Costa Rica | 17 mars | 1949 | 17 mars | 1949 |
-| Côte d'Ivoire | 28 octobre | 1960 | 28 octobre | 1960 |
+| Côte d’Ivoire | 28 octobre | 1960 | 28 octobre | 1960 |
 | Croatie | 11 juin | 1992 | 11 juin | 1992 |
 | Cuba | 9 mai | 1950 | 9 mai | 1950 |
 | Danemark | 19 avril | 1948 | 19 avril | 1948 |

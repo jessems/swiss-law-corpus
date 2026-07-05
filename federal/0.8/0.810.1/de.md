@@ -4,8 +4,8 @@ sr: "0.810.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1015_1002_976"
 title: "Verfassung der Weltgesundheitsorganisation vom 22. Juli 1946"
 lang: "de"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20200706/de/xml/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20200706-de-xml-5.xml"
+version: "2026-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20260706/de/xml/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20260706-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Verfassung <br>der Weltgesundheitsorganisation
 
 Unterzeichnet in New York am 22. Juli 1946 <br>Ratifikationsurkunde von der Schweiz hinterlegt am 29. März 1947 <br>Von der Bundesversammlung genehmigt am 19. Dezember 1946[^1] <br>Für die Schweiz in Kraft getreten am 7. April 1948
 
-(Stand am 6. Juli 2020)
+(Stand am 6. Juli 2026)
 
 Die an dieser Verfassung beteiligten Staaten erklären in Übereinstimmung mit der Satzung der Vereinten Nationen[^2], dass die folgenden Grundsätze für das Glück aller Völker, für ihre harmonischen Beziehungen und ihre Sicherheit grundlegend sind:
 
@@ -494,7 +494,7 @@ Gegeben in der Stadt New York am zweiundzwanzigsten Juli 1946 in einer einzigen 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 6. Juli 2020
+Geltungsbereich am 6. Juli 2026
 
 | Vertragsstaaten | Ratifikation <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
