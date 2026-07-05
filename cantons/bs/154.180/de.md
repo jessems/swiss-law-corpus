@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.180"
 title: "Organisationsreglement des Strafgerichts"
 lang: "de"
-version: "2025-01-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.180/versions/6514/show_as_json"
+version: "2026-07-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.180/versions/6977/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5254"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Organisationsreglement des Strafgerichts
 
-Vom 16. Dezember 2016 (Stand 16. Januar 2025)
+Vom 16. Dezember 2016 (Stand 6. Juli 2026)
 
 Das Gesamtgericht des Strafgerichts Basel-Stadt,
 
@@ -128,17 +128,17 @@ beschliesst:
 
 ###### § 11
 
-<sup>1</sup> Die Geschäfte des Strafgerichts gliedern sich in neun Abteilungen:
+<sup>1</sup> Die Geschäfte des Strafgerichts gliedern sich in zehn Abteilungen: \*
 
-- a) Abteilungen Strafgericht A - E
-- b) Abteilungen Zwangsmassnahmengericht F und G
-- c) Abteilungen Einsprachen H und J
+- a) \* Abteilungen Strafgericht A – F
+- b) \* Abteilungen Zwangsmassnahmengericht G und H
+- c) \* Abteilungen Einsprachen I und J
 
 <sup>2</sup> Die Abteilungen werden von den Präsidien im jährlichen Turnus geführt. Die Präsidienkonferenz kann Abweichungen vom jährlichen Turnus beschliessen.
 
-<sup>3</sup> Die Fallzuteilung in den Abteilungen Strafgericht A - E wird jeweils vom Präsidium der Abteilung Strafgericht A vorgenommen. Die Fallzuteilung in den Abteilungen Einsprachen H und J wird vom Präsidium der Abteilung Einsprachen H vorgenommen. Die Fallzuteilung bei den Abteilungen Zwangsmassnahmengericht F und G wird vom Präsidium der Abteilung Zwangsmassnahmengericht F vorgenommen.
+<sup>3</sup> Die Fallzuteilung in den Abteilungen Strafgericht A – F wird jeweils vom Präsidium der Abteilung Strafgericht A vorgenommen. Die Fallzuteilung in den Abteilungen Einsprachen I und J wird vom Präsidium der Abteilung Einsprachen I vorgenommen. Die Fallzuteilung bei den Abteilungen Zwangsmassnahmengericht G und H wird vom Präsidium der Abteilung Zwangsmassnahmengericht G vorgenommen. \*
 
-<sup>4</sup> Den Abteilungen des Zwangsmassnahmengerichts können Fälle der Abteilungen Strafgericht A - E und der Abteilungen Einsprachen H und I zugewiesen werden. Den Abteilungen Einsprachen H und I können Fälle der Abteilungen A - E zugewiesen werden. \*
+<sup>4</sup> Den Abteilungen des Zwangsmassnahmengerichts können Fälle der Abteilungen Strafgericht A – F und der Abteilungen Einsprachen I und J zugewiesen werden. Den Abteilungen Einsprachen I und J können Fälle der Abteilungen A – F zugewiesen werden. \*
 
 ###### § 12
 
@@ -199,6 +199,12 @@ KB 31.05.2017
 | 26.06.2020 | 31.08.2020 | § 8 Abs. 1, lit. b) | geändert | KB 26.08.2020 |
 | 26.06.2020 | 31.08.2020 | § 8 Abs. 1, lit. c) | aufgehoben | KB 26.08.2020 |
 | 08.11.2024 | 16.01.2025 | § 11 Abs. 4 | geändert | KB 11.01.2025 |
+| 13.02.2026 | 06.07.2026 | § 11 Abs. 1 | geändert | KB 01.07.2026 |
+| 13.02.2026 | 06.07.2026 | § 11 Abs. 1, lit. a) | geändert | KB 01.07.2026 |
+| 13.02.2026 | 06.07.2026 | § 11 Abs. 1, lit. b) | geändert | KB 01.07.2026 |
+| 13.02.2026 | 06.07.2026 | § 11 Abs. 1, lit. c) | geändert | KB 01.07.2026 |
+| 13.02.2026 | 06.07.2026 | § 11 Abs. 3 | geändert | KB 01.07.2026 |
+| 13.02.2026 | 06.07.2026 | § 11 Abs. 4 | geändert | KB 01.07.2026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -209,7 +215,13 @@ KB 31.05.2017
 | § 8 Abs. 1, lit. a) | 26.06.2020 | 31.08.2020 | geändert | KB 26.08.2020 |
 | § 8 Abs. 1, lit. b) | 26.06.2020 | 31.08.2020 | geändert | KB 26.08.2020 |
 | § 8 Abs. 1, lit. c) | 26.06.2020 | 31.08.2020 | aufgehoben | KB 26.08.2020 |
+| § 11 Abs. 1 | 13.02.2026 | 06.07.2026 | geändert | KB 01.07.2026 |
+| § 11 Abs. 1, lit. a) | 13.02.2026 | 06.07.2026 | geändert | KB 01.07.2026 |
+| § 11 Abs. 1, lit. b) | 13.02.2026 | 06.07.2026 | geändert | KB 01.07.2026 |
+| § 11 Abs. 1, lit. c) | 13.02.2026 | 06.07.2026 | geändert | KB 01.07.2026 |
+| § 11 Abs. 3 | 13.02.2026 | 06.07.2026 | geändert | KB 01.07.2026 |
 | § 11 Abs. 4 | 08.11.2024 | 16.01.2025 | geändert | KB 11.01.2025 |
+| § 11 Abs. 4 | 13.02.2026 | 06.07.2026 | geändert | KB 01.07.2026 |
 | § 12 Abs. 1 | 30.06.2018 | 18.10.2018 | geändert | KB 13.10.2018 |
 | § 12 Abs. 2 | 30.06.2018 | 18.10.2018 | eingefügt | KB 13.10.2018 |
 | § 12 Abs. 3 | 30.06.2018 | 18.10.2018 | eingefügt | KB 13.10.2018 |
