@@ -3,524 +3,228 @@ jurisdiction: "BS"
 number: "154.180"
 title: "Organisationsreglement des Strafgerichts"
 lang: "de"
-version: "2025-01-16"
-source: "https://www.lexfind.ch/tolv/250138/de"
+version: "2026-07-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.180/versions/6977/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5254"
-format: "pdf"
+format: "lexwork"
 ---
-
-Strafgericht: Organisationsreglement
 
 154.180
 
 Organisationsreglement des Strafgerichts
-Vom 16. Dezember 2016 (Stand 16. Januar 2025)
+
+Vom 16. Dezember 2016 (Stand 6. Juli 2026)
+
 Das Gesamtgericht des Strafgerichts Basel-Stadt,
-gestützt auf §§ 10 ff. des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwalt schaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 1),
+
+gestützt auf §§ 10 ff. des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015[^1],
+
 beschliesst:
 
-A. Organisation
-§ 1
-1
+# A. Organisation
 
-Das Gesamtgericht
-a)
-erlässt die ihm gesetzlich zugewiesenen Reglemente und legt diese dem Appellationsgericht zur Genehmigung vor;
-b)
-trifft die ihm durch das Gesetz übertragenen Wahlen.
+###### § 1
 
-§ 2
-1
+<sup>1</sup> Das Gesamtgericht
 
-Die Präsidienkonferenz
-a)
-erlässt die ihr gesetzlich zugewiesenen Reglemente;
-b)
-trifft die ihr durch das Gesetz übertragenen Wahlen;
-c)
-sorgt für einen reibungslosen Geschäftsgang des Gerichts;
-d)
-sorgt für die Sicherstellung einer einheitlichen Praxis des Gerichts;
-e)
-wählt die 1. Gerichtsschreiberin/Verwaltungschefin oder den 1. Gerichtsschreiber/Verwaltungschef, die Leitende Gerichtsschreiberin oder den Leitenden Gerichtsschreiber sowie die Gerichtsschreiberinnen und Gerichtsschreiber;
-f)
-beaufsichtigt die Tätigkeit der 1. Gerichtsschreiberin/Verwaltungschefin oder des 1. Gerichtsschreibers/Verwaltungschefs;
-g)
-beruft das Gesamtgericht ein;
-h)
-kann die Vorbereitung von einzelnen Geschäften an einen Ausschuss der Präsidienkonferenz delegieren;
-i)
-ist für die Weiterbildung der Mitarbeiterinnen und Mitarbeiter im Rahmen der betriebli chen Möglichkeiten besorgt.
+- a) erlässt die ihm gesetzlich zugewiesenen Reglemente und legt diese dem Appellationsgericht zur Genehmigung vor;
+- b) trifft die ihm durch das Gesetz übertragenen Wahlen.
 
-Jedes Präsidiumsmitglied verfügt unabhängig vom Anstellungsgrad über eine Stimme. Bei Stimmengleichheit hat die Vorsitzende Präsidentin oder der Vorsitzende Präsident den Stichentscheid.
-2
+###### § 2
 
-§ 3
-1
+<sup>1</sup> Die Präsidienkonferenz
 
-1)
+- a) erlässt die ihr gesetzlich zugewiesenen Reglemente;
+- b) trifft die ihr durch das Gesetz übertragenen Wahlen;
+- c) sorgt für einen reibungslosen Geschäftsgang des Gerichts;
+- d) sorgt für die Sicherstellung einer einheitlichen Praxis des Gerichts;
+- e) wählt die 1. Gerichtsschreiberin/Verwaltungschefin oder den 1. Gerichtsschreiber/Verwaltungschef, die Leitende Gerichtsschreiberin oder den Leitenden Gerichtsschreiber sowie die Gerichtsschreiberinnen und Gerichtsschreiber;
+- f) beaufsichtigt die Tätigkeit der 1. Gerichtsschreiberin/Verwaltungschefin oder des 1. Gerichtsschreibers/Verwaltungschefs;
+- g) beruft das Gesamtgericht ein;
+- h) kann die Vorbereitung von einzelnen Geschäften an einen Ausschuss der Präsidienkonferenz delegieren;
+- i) ist für die Weiterbildung der Mitarbeiterinnen und Mitarbeiter im Rahmen der betrieblichen Möglichkeiten besorgt.
 
-Die Vorsitzende Präsidentin oder der Vorsitzende Präsident
-a)
-führt den Vorsitz von Sitzungen des Gesamtgerichts und der Präsidienkonferenz;
-b)
-vertritt das Gericht gegen aussen;
-c)
-vertritt das Gericht im Gerichtsrat und ist besorgt für die Zusammenarbeit mit den anderen Gerichten des Kantons;
-d)
-kann Aufgaben im Einzelnen an die 1. Gerichtsschreiberin/Verwaltungschefin oder den 1.
-Gerichtsschreiber/Verwaltungschef übertragen.
+<sup>2</sup> Jedes Präsidiumsmitglied verfügt unabhängig vom Anstellungsgrad über eine Stimme. Bei Stimmengleichheit hat die Vorsitzende Präsidentin oder der Vorsitzende Präsident den Stichentscheid.
 
-SG 154.100.
+###### § 3
 
-1
+<sup>1</sup> Die Vorsitzende Präsidentin oder der Vorsitzende Präsident
 
-Strafgericht: Organisationsreglement
+- a) führt den Vorsitz von Sitzungen des Gesamtgerichts und der Präsidienkonferenz;
+- b) vertritt das Gericht gegen aussen;
+- c) vertritt das Gericht im Gerichtsrat und ist besorgt für die Zusammenarbeit mit den anderen Gerichten des Kantons;
+- d) kann Aufgaben im Einzelnen an die 1. Gerichtsschreiberin/Verwaltungschefin oder den 1. Gerichtsschreiber/Verwaltungschef übertragen.
 
-154.180
+###### § 4
 
-§ 4
-Die Stellvertreterin oder der Stellvertreter der Vorsitzenden Präsidentin oder des Vorsitzenden Präsi denten vertritt diese beziehungsweise diesen in allen ihren beziehungsweise seinen Funktionen bei Abwesenheit oder zu deren beziehungsweise dessen Entlastung.
-1
+<sup>1</sup> Die Stellvertreterin oder der Stellvertreter der Vorsitzenden Präsidentin oder des Vorsitzenden Präsidenten vertritt diese beziehungsweise diesen in allen ihren beziehungsweise seinen Funktionen bei Abwesenheit oder zu deren beziehungsweise dessen Entlastung.
 
-§ 5
-1
+###### § 5
 
-Die 1. Gerichtsschreiberin/Verwaltungschefin oder der 1. Gerichtsschreiber/Verwaltungschef
-a)
-leitet die Gerichtsverwaltung;
-b)
-ist mit Ausnahme der Leitenden Gerichtsschreiberin oder des Leitenden Gerichtsschreibers, der Gerichtsschreiberinnen und der Gerichtsschreiber Anstellungsbehörde für die
-Mitarbeitenden sowie das Aushilfspersonal des Gerichts;
-c)
-ist direkte Vorgesetzte oder direkter Vorgesetzter der Leitenden Gerichtsschreiberin oder
-des Leitenden Gerichtsschreibers, der Leiterinnen oder Leiter der Kanzleien und der
-Chefweibelin oder des Chefweibels;
-d)
-besorgt die personellen Belange aller Mitarbeitenden;
-e)
-bereitet die Geschäfte der Präsidienkonferenz vor und führt an den Sitzungen das Proto koll;
-f)
-unterstützt die Vorsitzende Präsidentin oder den Vorsitzenden Präsidenten;
-g)
-erstellt das Budget, ist für die Koordinierung der finanziellen Belange mit den anderen
-Gerichten besorgt und berichtet der Präsidienkonferenz;
-h)
-informiert die Präsidienkonferenz bei Anstellung von Leiterinnen oder Leitern der Kanzleien und des Weibeldienstes und hört die Präsidienkonferenz hierzu vorgängig an.
+<sup>1</sup> Die 1. Gerichtsschreiberin/Verwaltungschefin oder der 1. Gerichtsschreiber/Verwaltungschef
 
-Sie oder er hat beratende Stimme an der Präsidienkonferenz und an den Sitzungen des Gesamtge richts.
-3
-Ihre oder seine konkreten Aufgaben sind in einem Stellenbeschrieb enthalten.
-2
+- a) leitet die Gerichtsverwaltung;
+- b) ist mit Ausnahme der Leitenden Gerichtsschreiberin oder des Leitenden Gerichtsschreibers, der Gerichtsschreiberinnen und der Gerichtsschreiber Anstellungsbehörde für die Mitarbeitenden sowie das Aushilfspersonal des Gerichts;
+- c) ist direkte Vorgesetzte oder direkter Vorgesetzter der Leitenden Gerichtsschreiberin oder des Leitenden Gerichtsschreibers, der Leiterinnen oder Leiter der Kanzleien und der Chefweibelin oder des Chefweibels;
+- d) besorgt die personellen Belange aller Mitarbeitenden;
+- e) bereitet die Geschäfte der Präsidienkonferenz vor und führt an den Sitzungen das Protokoll;
+- f) unterstützt die Vorsitzende Präsidentin oder den Vorsitzenden Präsidenten;
+- g) erstellt das Budget, ist für die Koordinierung der finanziellen Belange mit den anderen Gerichten besorgt und berichtet der Präsidienkonferenz;
+- h) informiert die Präsidienkonferenz bei Anstellung von Leiterinnen oder Leitern der Kanzleien und des Weibeldienstes und hört die Präsidienkonferenz hierzu vorgängig an.
 
-§ 6
-1
+<sup>2</sup> Sie oder er hat beratende Stimme an der Präsidienkonferenz und an den Sitzungen des Gesamtgerichts.
 
-Die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber
-a)
-vertritt die 1. Gerichtsschreiberin/Verwaltungschefin oder den 1. Gerichtsschreiber/Verwaltungschef in allen ihren beziehungsweise seinen Funktionen bei Abwesenheit oder zu
-deren beziehungsweise dessen Entlastung;
-b)
-führt an den Gerichtssitzungen das Protokoll; sie oder er hat bei der Beratung beratende
-Stimme;
-c)
-bereitet Entscheide vor, motiviert die an den Gerichtssitzungen getroffenen Urteile und
-schreibt Vernehmlassungen zu Handen des Appellationsgerichts als Berufungs- oder Beschwerdegericht;
-d)
-kann an der Instruktion der Verfahren beteiligt werden;
-e)
-erteilt Rechtsauskünfte.
+<sup>3</sup> Ihre oder seine konkreten Aufgaben sind in einem Stellenbeschrieb enthalten.
 
-2
+###### § 6
 
-Ihre oder seine konkreten Aufgaben sind in einem Stellenbeschrieb enthalten.
+<sup>1</sup> Die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber
 
-§ 7
-1
+- a) vertritt die 1. Gerichtsschreiberin/Verwaltungschefin oder den 1. Gerichtsschreiber/Verwaltungschef in allen ihren beziehungsweise seinen Funktionen bei Abwesenheit oder zu deren beziehungsweise dessen Entlastung;
+- b) führt an den Gerichtssitzungen das Protokoll; sie oder er hat bei der Beratung beratende Stimme;
+- c) bereitet Entscheide vor, motiviert die an den Gerichtssitzungen getroffenen Urteile und schreibt Vernehmlassungen zu Handen des Appellationsgerichts als Berufungs- oder Beschwerdegericht;
+- d) kann an der Instruktion der Verfahren beteiligt werden;
+- e) erteilt Rechtsauskünfte.
 
-Die Gerichtsschreiberinnen und Gerichtsschreiber
-a)
-führen an den Gerichtssitzungen das Protokoll; sie haben bei der Beratung beratende
-Stimme;
-b)
-bereiten Entscheide vor, motivieren die an den Gerichtssitzungen getroffenen Urteile und
-schreiben Vernehmlassungen zu Handen des Appellationsgerichts als Berufungs- oder
-Beschwerdegericht;
-c)
-können an der Instruktion der Verfahren beteiligt werden;
-d)
-erteilen Rechtsauskünfte;
-2
+<sup>2</sup> Ihre oder seine konkreten Aufgaben sind in einem Stellenbeschrieb enthalten.
 
-Strafgericht: Organisationsreglement
+###### § 7
 
-e)
-2
+<sup>1</sup> Die Gerichtsschreiberinnen und Gerichtsschreiber
 
-154.180
+- a) führen an den Gerichtssitzungen das Protokoll; sie haben bei der Beratung beratende Stimme;
+- b) bereiten Entscheide vor, motivieren die an den Gerichtssitzungen getroffenen Urteile und schreiben Vernehmlassungen zu Handen des Appellationsgerichts als Berufungs- oder Beschwerdegericht;
+- c) können an der Instruktion der Verfahren beteiligt werden;
+- d) erteilen Rechtsauskünfte;
+- e) erledigen weitere, ihnen zugewiesene Aufgaben.
 
-erledigen weitere, ihnen zugewiesene Aufgaben.
+<sup>2</sup> Deren konkrete Aufgaben sind in einem Stellenbeschrieb enthalten.
 
-Deren konkrete Aufgaben sind in einem Stellenbeschrieb enthalten.
+###### § 8
 
-§ 8
-1
+<sup>1</sup> Das Strafgericht verfügt über folgende Gerichtskanzleien \*
 
-Das Strafgericht verfügt über folgende Gerichtskanzleien *
-a) *
-Kanzlei Straf- und Zwangsmassnahmengericht
-b) *
-Kanzlei Einsprachen
-c) *
-…
+- a) \* Kanzlei Straf- und Zwangsmassnahmengericht
+- b) \* Kanzlei Einsprachen
+- c) \* …
 
-Die Kanzleien nehmen die Eingaben der Parteien schriftlich oder mündlich am Schalter entgegen, bereiten die Verhandlungen vor, erledigen die administrativen Belange in den einzelnen Verfahren und
-setzen die Instruktionsverfügungen um. Jede Kanzlei besteht aus einer Kanzleileiterin oder einem
-Kanzleileiter und einer oder einem oder mehreren Kanzleimitarbeitenden.
-3
-Deren konkrete Aufgaben sind in einem Stellenbeschrieb enthalten.
-2
+<sup>2</sup> Die Kanzleien nehmen die Eingaben der Parteien schriftlich oder mündlich am Schalter entgegen, bereiten die Verhandlungen vor, erledigen die administrativen Belange in den einzelnen Verfahren und setzen die Instruktionsverfügungen um. Jede Kanzlei besteht aus einer Kanzleileiterin oder einem Kanzleileiter und einer oder einem oder mehreren Kanzleimitarbeitenden.
 
-§ 9
-Der Weibeldienst besteht aus einer Chefweibelin oder einem Chefweibel und mehreren Gerichtswei belinnen und Gerichtsweibeln. Der Weibeldienst ist zuständig für den Ordnungs-, Sicherheits- und
-Saaldienst im Gerichtsgebäude, hat im Rahmen seiner Aufgaben gegenüber Parteien und Publikum
-Weisungsbefugnis und ist verantwortlich für den internen und externen Postdienst.
-2
-Die konkreten Aufgaben sind in einem Stellenbeschrieb enthalten.
-1
+<sup>3</sup> Deren konkrete Aufgaben sind in einem Stellenbeschrieb enthalten.
 
-§ 10
-1
-2
+###### § 9
 
-Zur betrieblichen Unterstützung besteht ein Gerichtssekretariat sowie die Hauswartung.
-Deren konkrete Aufgaben sind in einem Stellenbeschrieb enthalten.
+<sup>1</sup> Der Weibeldienst besteht aus einer Chefweibelin oder einem Chefweibel und mehreren Gerichtsweibelinnen und Gerichtsweibeln. Der Weibeldienst ist zuständig für den Ordnungs-, Sicherheits- und Saaldienst im Gerichtsgebäude, hat im Rahmen seiner Aufgaben gegenüber Parteien und Publikum Weisungsbefugnis und ist verantwortlich für den internen und externen Postdienst.
 
-B. Geschäftsverteilung
-§ 11
-1
+<sup>2</sup> Die konkreten Aufgaben sind in einem Stellenbeschrieb enthalten.
 
-Die Geschäfte des Strafgerichts gliedern sich in neun Abteilungen:
-a)
-Abteilungen Strafgericht A - E
-b)
-Abteilungen Zwangsmassnahmengericht F und G
-c)
-Abteilungen Einsprachen H und J
+###### § 10
 
-Die Abteilungen werden von den Präsidien im jährlichen Turnus geführt. Die Präsidienkonferenz
-kann Abweichungen vom jährlichen Turnus beschliessen.
-3
-Die Fallzuteilung in den Abteilungen Strafgericht A - E wird jeweils vom Präsidium der Abteilung
-Strafgericht A vorgenommen. Die Fallzuteilung in den Abteilungen Einsprachen H und J wird vom
-Präsidium der Abteilung Einsprachen H vorgenommen. Die Fallzuteilung bei den Abteilungen
-Zwangsmassnahmengericht F und G wird vom Präsidium der Abteilung Zwangsmassnahmengericht F
-vorgenommen.
-4
-Den Abteilungen des Zwangsmassnahmengerichts können Fälle der Abteilungen Strafgericht A - E
-und der Abteilungen Einsprachen H und I zugewiesen werden. Den Abteilungen Einsprachen H und I
-können Fälle der Abteilungen A - E zugewiesen werden. *
-2
+<sup>1</sup> Zur betrieblichen Unterstützung besteht ein Gerichtssekretariat sowie die Hauswartung.
 
-§ 12
-Die Spruchkörper werden mit Verfügung des Präsidiums der Abteilung A zusammengestellt. *
-Soweit die Spruchkörper für Verfahren des Präsidiums der Abteilung A zusammengestellt werden
-müssen, erfolgt der Erlass der Verfügung durch die Stellvertretung. *
-3
-Die Verfügung wird den Parteien zugestellt. *
-1
-2
+<sup>2</sup> Deren konkrete Aufgaben sind in einem Stellenbeschrieb enthalten.
 
-3
+# B. Geschäftsverteilung
 
-Strafgericht: Organisationsreglement
+###### § 11
 
-154.180
+<sup>1</sup> Die Geschäfte des Strafgerichts gliedern sich in zehn Abteilungen: \*
 
-Bei der Zusammenstellung der Spruchkörper werden neben den zwingenden gesetzlichen Bestimmungen namentlich folgende Kriterien und Umstände berücksichtigt: *
-a)
-Verfügbarkeit der Richterinnen und Richter;
-b)
-Ausgewogenheit der Belastung der Richterinnen und Richter;
-c)
-Mitwirkung von Mitgliedern beiderlei Geschlechts in Fällen, in denen es die Natur der
-Streitsache als angezeigt erscheinen lässt;
-d)
-spezifische Fachkenntnisse in einem bestimmten Bereich.
-4
+- a) \* Abteilungen Strafgericht A – F
+- b) \* Abteilungen Zwangsmassnahmengericht G und H
+- c) \* Abteilungen Einsprachen I und J
 
-C. Personal
-§ 13
-Das Personalrecht inkl. die Personalvorsorge des Kantons ist auf die Mitarbeiterinnen und Mitarbeiter des Gerichts anwendbar, soweit das GOG nichts anderes bestimmt.
-2
-Zuständig für die Personalgeschäfte ist die Präsidienkonferenz. Sie ist Anstellungsbehörde für die 1.
-Gerichtsschreiberin/Verwaltungschefin oder den 1. Gerichtsschreiber/Verwaltungschef, die Leitende
-Gerichtsschreiberin oder den Leitenden Gerichtsschreiber und die Gerichtsschreiberinnen und Gerichtsschreiber. Für das weitere Personal ist die 1. Gerichtsschreiberin/Verwaltungschefin oder der 1.
-Gerichtsschreiber/Verwaltungschef Anstellungsbehörde. Das Rechtsmittelverfahren richtet sich nach
-den §§ 40 ff. Personalgesetz vom 17. November 1999.
-3
-Über die Stelleneinreihung des Gerichtspersonals entscheidet nach Massgabe des Gesetzes betreffend
-Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt (Lohngesetz) vom 18. Januar 1995 der Gerichtsrat.
-1
+<sup>2</sup> Die Abteilungen werden von den Präsidien im jährlichen Turnus geführt. Die Präsidienkonferenz kann Abweichungen vom jährlichen Turnus beschliessen.
 
-§ 14
-Für jede Stelle besteht eine Stellenbeschreibung, welche die organisatorische Zuordnung, den Auftrag sowie die Aufgaben und Verantwortungen enthält. Ebenso festgehalten sind darin die Anforderungen bezüglich Aus- und Weiterbildung sowie bezüglich spezifischer Fachkenntnisse und Erfahrungen.
-2
-Die Stellenbeschreibungen werden den jeweiligen Mitarbeiterinnen und Mitarbeitern abgegeben.
-1
+<sup>3</sup> Die Fallzuteilung in den Abteilungen Strafgericht A – F wird jeweils vom Präsidium der Abteilung Strafgericht A vorgenommen. Die Fallzuteilung in den Abteilungen Einsprachen I und J wird vom Präsidium der Abteilung Einsprachen I vorgenommen. Die Fallzuteilung bei den Abteilungen Zwangsmassnahmengericht G und H wird vom Präsidium der Abteilung Zwangsmassnahmengericht G vorgenommen. \*
 
-§ 15
-Für die Mitarbeitenden des Strafgerichts gilt gemäss Reglement über die gleitende Arbeitszeit für die
-Mitarbeiterinnen und Mitarbeiter der Gerichte des Kantons Basel-Stadt (Gleitzeitreglement) vom
-16. Mai 2014 die gleitende Arbeitszeit.
-2
-Die Präsidienkonferenz hat die Kompetenz, einzelne Kategorien von Mitarbeitenden vom Gleitzeitmodell auszunehmen oder für diese ein Jahresarbeitszeitmodell zu beschliessen. Die Ausnahmen sind
-dem Appellationsgericht zu melden.
-1
+<sup>4</sup> Den Abteilungen des Zwangsmassnahmengerichts können Fälle der Abteilungen Strafgericht A – F und der Abteilungen Einsprachen I und J zugewiesen werden. Den Abteilungen Einsprachen I und J können Fälle der Abteilungen A – F zugewiesen werden. \*
 
-Schlussbestimmung
-Dieses Reglement ist zu publizieren, es bedarf der Genehmigung des Appellationsgerichts und tritt am
-fünften Tag nach der Publikation in Kraft.
-4
+###### § 12
 
-Strafgericht: Organisationsreglement
+<sup>1</sup> Die Spruchkörper werden mit Verfügung des Präsidiums der Abteilung A zusammengestellt. \*
 
-154.180
+<sup>2</sup> Soweit die Spruchkörper für Verfahren des Präsidiums der Abteilung A zusammengestellt werden müssen, erfolgt der Erlass der Verfügung durch die Stellvertretung. \*
+
+<sup>3</sup> Die Verfügung wird den Parteien zugestellt. \*
+
+<sup>4</sup> Bei der Zusammenstellung der Spruchkörper werden neben den zwingenden gesetzlichen Bestimmungen namentlich folgende Kriterien und Umstände berücksichtigt: \*
+
+- a) Verfügbarkeit der Richterinnen und Richter;
+- b) Ausgewogenheit der Belastung der Richterinnen und Richter;
+- c) Mitwirkung von Mitgliedern beiderlei Geschlechts in Fällen, in denen es die Natur der Streitsache als angezeigt erscheinen lässt;
+- d) spezifische Fachkenntnisse in einem bestimmten Bereich.
+
+# C. Personal
+
+###### § 13
+
+<sup>1</sup> Das Personalrecht inkl. die Personalvorsorge des Kantons ist auf die Mitarbeiterinnen und Mitarbeiter des Gerichts anwendbar, soweit das GOG nichts anderes bestimmt.
+
+<sup>2</sup> Zuständig für die Personalgeschäfte ist die Präsidienkonferenz. Sie ist Anstellungsbehörde für die 1. Gerichtsschreiberin/Verwaltungschefin oder den 1. Gerichtsschreiber/Verwaltungschef, die Leitende Gerichtsschreiberin oder den Leitenden Gerichtsschreiber und die Gerichtsschreiberinnen und Gerichtsschreiber. Für das weitere Personal ist die 1. Gerichtsschreiberin/Verwaltungschefin oder der 1. Gerichtsschreiber/Verwaltungschef Anstellungsbehörde. Das Rechtsmittelverfahren richtet sich nach den §§ 40 ff. Personalgesetz vom 17. November 1999.
+
+<sup>3</sup> Über die Stelleneinreihung des Gerichtspersonals entscheidet nach Massgabe des Gesetzes betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt (Lohngesetz) vom 18. Januar 1995 der Gerichtsrat.
+
+###### § 14
+
+<sup>1</sup> Für jede Stelle besteht eine Stellenbeschreibung, welche die organisatorische Zuordnung, den Auftrag sowie die Aufgaben und Verantwortungen enthält. Ebenso festgehalten sind darin die Anforderungen bezüglich Aus- und Weiterbildung sowie bezüglich spezifischer Fachkenntnisse und Erfahrungen.
+
+<sup>2</sup> Die Stellenbeschreibungen werden den jeweiligen Mitarbeiterinnen und Mitarbeitern abgegeben.
+
+###### § 15
+
+<sup>1</sup> Für die Mitarbeitenden des Strafgerichts gilt gemäss Reglement über die gleitende Arbeitszeit für die Mitarbeiterinnen und Mitarbeiter der Gerichte des Kantons Basel-Stadt (Gleitzeitreglement) vom 16. Mai 2014 die gleitende Arbeitszeit.
+
+<sup>2</sup> Die Präsidienkonferenz hat die Kompetenz, einzelne Kategorien von Mitarbeitenden vom Gleitzeitmodell auszunehmen oder für diese ein Jahresarbeitszeitmodell zu beschliessen. Die Ausnahmen sind dem Appellationsgericht zu melden.
+
+*Schlussbestimmung*
+
+Dieses Reglement ist zu publizieren, es bedarf der Genehmigung des Appellationsgerichts und tritt am fünften Tag nach der Publikation in Kraft.
 
 Vom Appellationsgericht genehmigt am 31. Juli 2020.
 
-5
-
-154.180
-
-Strafgericht: Organisationsreglement
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-16.12.2016
-
-05.06.2017
-
-Erlass
-
-Erstfassung
-
 KB 31.05.2017
 
-30.06.2018
-
-18.10.2018
-
-§ 12 Abs. 1
-
-geändert
-
-KB 13.10.2018
-
-30.06.2018
-
-18.10.2018
-
-§ 12 Abs. 2
-
-eingefügt
-
-KB 13.10.2018
-
-30.06.2018
-
-18.10.2018
-
-§ 12 Abs. 3
-
-eingefügt
-
-KB 13.10.2018
-
-30.06.2018
-
-18.10.2018
-
-§ 12 Abs. 4
-
-eingefügt
-
-KB 13.10.2018
-
-26.06.2020
-
-31.08.2020
-
-§ 8 Abs. 1
-
-geändert
-
-KB 26.08.2020
-
-26.06.2020
-
-31.08.2020
-
-§ 8 Abs. 1, lit. a)
-
-geändert
-
-KB 26.08.2020
-
-26.06.2020
-
-31.08.2020
-
-§ 8 Abs. 1, lit. b)
-
-geändert
-
-KB 26.08.2020
-
-26.06.2020
-
-31.08.2020
-
-§ 8 Abs. 1, lit. c)
-
-aufgehoben
-
-KB 26.08.2020
-
-08.11.2024
-
-16.01.2025
-
-§ 11 Abs. 4
-
-geändert
-
-KB 11.01.2025
-
-6
-
-154.180
-
-Strafgericht: Organisationsreglement
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-16.12.2016
-
-05.06.2017
-
-Erstfassung
-
-KB 31.05.2017
-
-§ 8 Abs. 1
-
-26.06.2020
-
-31.08.2020
-
-geändert
-
-KB 26.08.2020
-
-§ 8 Abs. 1, lit. a)
-
-26.06.2020
-
-31.08.2020
-
-geändert
-
-KB 26.08.2020
-
-§ 8 Abs. 1, lit. b)
-
-26.06.2020
-
-31.08.2020
-
-geändert
-
-KB 26.08.2020
-
-§ 8 Abs. 1, lit. c)
-
-26.06.2020
-
-31.08.2020
-
-aufgehoben
-
-KB 26.08.2020
-
-§ 11 Abs. 4
-
-08.11.2024
-
-16.01.2025
-
-geändert
-
-KB 11.01.2025
-
-§ 12 Abs. 1
-
-30.06.2018
-
-18.10.2018
-
-geändert
-
-KB 13.10.2018
-
-§ 12 Abs. 2
-
-30.06.2018
-
-18.10.2018
-
-eingefügt
-
-KB 13.10.2018
-
-§ 12 Abs. 3
-
-30.06.2018
-
-18.10.2018
-
-eingefügt
-
-KB 13.10.2018
-
-§ 12 Abs. 4
-
-30.06.2018
-
-18.10.2018
-
-eingefügt
-
-KB 13.10.2018
-
-7
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.12.2016 | 05.06.2017 | Erlass | Erstfassung | KB 31.05.2017 |
+| 30.06.2018 | 18.10.2018 | § 12 Abs. 1 | geändert | KB 13.10.2018 |
+| 30.06.2018 | 18.10.2018 | § 12 Abs. 2 | eingefügt | KB 13.10.2018 |
+| 30.06.2018 | 18.10.2018 | § 12 Abs. 3 | eingefügt | KB 13.10.2018 |
+| 30.06.2018 | 18.10.2018 | § 12 Abs. 4 | eingefügt | KB 13.10.2018 |
+| 26.06.2020 | 31.08.2020 | § 8 Abs. 1 | geändert | KB 26.08.2020 |
+| 26.06.2020 | 31.08.2020 | § 8 Abs. 1, lit. a) | geändert | KB 26.08.2020 |
+| 26.06.2020 | 31.08.2020 | § 8 Abs. 1, lit. b) | geändert | KB 26.08.2020 |
+| 26.06.2020 | 31.08.2020 | § 8 Abs. 1, lit. c) | aufgehoben | KB 26.08.2020 |
+| 08.11.2024 | 16.01.2025 | § 11 Abs. 4 | geändert | KB 11.01.2025 |
+| 13.02.2026 | 06.07.2026 | § 11 Abs. 1 | geändert | KB 01.07.2026 |
+| 13.02.2026 | 06.07.2026 | § 11 Abs. 1, lit. a) | geändert | KB 01.07.2026 |
+| 13.02.2026 | 06.07.2026 | § 11 Abs. 1, lit. b) | geändert | KB 01.07.2026 |
+| 13.02.2026 | 06.07.2026 | § 11 Abs. 1, lit. c) | geändert | KB 01.07.2026 |
+| 13.02.2026 | 06.07.2026 | § 11 Abs. 3 | geändert | KB 01.07.2026 |
+| 13.02.2026 | 06.07.2026 | § 11 Abs. 4 | geändert | KB 01.07.2026 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.12.2016 | 05.06.2017 | Erstfassung | KB 31.05.2017 |
+| § 8 Abs. 1 | 26.06.2020 | 31.08.2020 | geändert | KB 26.08.2020 |
+| § 8 Abs. 1, lit. a) | 26.06.2020 | 31.08.2020 | geändert | KB 26.08.2020 |
+| § 8 Abs. 1, lit. b) | 26.06.2020 | 31.08.2020 | geändert | KB 26.08.2020 |
+| § 8 Abs. 1, lit. c) | 26.06.2020 | 31.08.2020 | aufgehoben | KB 26.08.2020 |
+| § 11 Abs. 1 | 13.02.2026 | 06.07.2026 | geändert | KB 01.07.2026 |
+| § 11 Abs. 1, lit. a) | 13.02.2026 | 06.07.2026 | geändert | KB 01.07.2026 |
+| § 11 Abs. 1, lit. b) | 13.02.2026 | 06.07.2026 | geändert | KB 01.07.2026 |
+| § 11 Abs. 1, lit. c) | 13.02.2026 | 06.07.2026 | geändert | KB 01.07.2026 |
+| § 11 Abs. 3 | 13.02.2026 | 06.07.2026 | geändert | KB 01.07.2026 |
+| § 11 Abs. 4 | 08.11.2024 | 16.01.2025 | geändert | KB 11.01.2025 |
+| § 11 Abs. 4 | 13.02.2026 | 06.07.2026 | geändert | KB 01.07.2026 |
+| § 12 Abs. 1 | 30.06.2018 | 18.10.2018 | geändert | KB 13.10.2018 |
+| § 12 Abs. 2 | 30.06.2018 | 18.10.2018 | eingefügt | KB 13.10.2018 |
+| § 12 Abs. 3 | 30.06.2018 | 18.10.2018 | eingefügt | KB 13.10.2018 |
+| § 12 Abs. 4 | 30.06.2018 | 18.10.2018 | eingefügt | KB 13.10.2018 |
+
+[^1]: SG 154.100.
