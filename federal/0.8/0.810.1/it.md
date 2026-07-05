@@ -4,8 +4,8 @@ sr: "0.810.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1015_1002_976"
 title: "Costituzione dell'Organizzazione mondiale della sanità del 22 luglio 1946"
 lang: "it"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20200706/it/xml/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20200706-it-xml-5.xml"
+version: "2026-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1015_1002_976/20260706/it/xml/fedlex-data-admin-ch-eli-cc-1948-1015_1002_976-20260706-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Costituzione<br>dell’Organizzazione mondiale della Sanità
 
 Firmata a Nuova York il 22 luglio 1946<br>Approvata dall’Assemblea federale il 19 dicembre 1946[^1]<br>Strumenti di ratificazione depositati dalla Svizzera il 29 marzo 1947<br>Entrata in vigore il 7 aprile 1948
 
-(Stato 6 luglio 2020)
+(Stato 6 luglio 2026)
 
 Gli Stati partecipanti alla presente costituzione dichiarano,
 
@@ -510,7 +510,7 @@ I testi originali saranno depositati negli archivi delle Nazioni Unite. Il Segre
 
 (Seguono le firme)
 
-Campo d’applicazione il 6 luglio 2020
+Campo d’applicazione il 6 luglio 2026
 
 | Stati partecipanti | Ratifica<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
