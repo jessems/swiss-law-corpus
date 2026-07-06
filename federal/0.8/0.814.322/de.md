@@ -4,22 +4,22 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protokoll vom 28. September 1984 zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die langfristige Finanzierung des Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von luftverunreinigenden Stoffen in Europa (EMEP) (mit Anhang)"
 lang: "de"
-version: "2019-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20190219/de/xml/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20190219-de-xml-2.xml"
+version: "2026-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20260707/de/xml/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20260707-de-xml.xml"
 format: "akn"
 ---
 
 0.814.322
 
-AS **1988** 867
+<sup></sup>AS **1988** 867
 
 Übersetzung
 
-Protokoll zum Übereinkommen von 1979<br>über weiträumige grenzüberschreitende Luftverunreinigung betreffend die langfristige Finanzierung des Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung<br>von luftverunreinigenden Stoffen in Europa (EMEP)
+Protokoll zum Übereinkommen von 1979<br>über weiträumige grenzüberschreitende Luftverunreinigung betreffend die langfristige Finanzierung des Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von luftverunreinigenden Stoffen in Europa (EMEP)
 
 Abgeschlossen in Genf am 28. September 1984 <br>Schweizerische Ratifikationsurkunde hinterlegt am 26. Juli 1985 <br>In Kraft getreten für die Schweiz am 28. Januar 1988
 
-(Stand am 19. Februar 2019)
+(Stand am 7. Juli 2026)
 
 Die Vertragsparteien
 
@@ -186,7 +186,7 @@ Die Pflichtbeiträge im Rahmen der Aufteilung der Ausgaben zur Finanzierung des 
 
 Die Reihenfolge, in der die Vertragsparteien in diesem Anhang aufgeführt werden, wird eigens für das vom Exekutivorgan für das Übereinkommen vereinbarte System der Aufteilung der Ausgaben aufgestellt. Diese Aufzählung ist somit ein spezifischer Bestandteil des Protokolls über die Finanzierung des EMEP.
 
-Geltungsbereich am 19. Februar 2019
+Geltungsbereich am 7. Juli 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -213,17 +213,16 @@ Geltungsbereich am 19. Februar 2019
 | Litauen | 7. November | 2003 B | 5. Februar | 2004 |
 | Luxemburg | 24. August | 1987 | 28. Januar | 1988 |
 | Malta | 14. März | 1997 B | 12. Juni | 1997 |
-| Mazedonien | 10. März | 2010 B | 8. Juni | 2010 |
 | Moldau | 26. Juli | 2016 B | 24. Oktober | 2016 |
 | Monaco | 27. August | 1999 B | 25. November | 1999 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
 | Niederlande <sup>a</sup> | 22. Oktober | 1985 | 28. Januar | 1988 |
+| Nordmazedonien | 10. März | 2010 B | 8. Juni | 2010 |
 | Norwegen | 12. März | 1985 | 28. Januar | 1988 |
 | Österreich | 4. Juni | 1987 B | 28. Januar | 1988 |
 | Polen | 14. September | 1988 B | 13. Dezember | 1988 |
 | Portugal | 19. Januar | 1989 B | 19. April | 1989 |
 | Rumänien | 28. April | 2003 B | 27. Juli | 2003 |
-| Russland | 21. August | 1985 | 28. Januar | 1988 |
 | Schweden | 12. August | 1985 | 28. Januar | 1988 |
 | Schweiz | 26. Juli | 1985 | 28. Januar | 1988 |
 | Serbien | 12. März | 2001 N | 27. April | 1992 |
