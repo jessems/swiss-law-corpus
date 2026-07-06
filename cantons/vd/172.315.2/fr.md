@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.315.2"
 title: "RÈGLEMENT relatif au système de rétribution des collaborateurs de l'Etat de Vaud"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253085/fr"
+version: "2026-07-07"
+source: "https://www.lexfind.ch/tolv/261094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24198"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2025 (Actuelle)
-Document généré le : 27.05.2025
+Entrée en vigueur dès le 07.07.2026 (Actuelle)
+Document généré le : 07.07.2026
 
 RÈGLEMENT
 172.315.2
@@ -261,21 +261,23 @@ Entrée en vigueur
 
 règlement qui entre en vigueur le 1er décembre 2008.
 
-Annexes 3, 4, 5, 6
+Annexes 3, 4, 5, 6, 7
 1. Fonctions hors périmètre
-2. Annexe 2 - Echelle des salaires
+2. Echelle des salaires
 
 2
 3
 4
 5
 6
+7
 
 Modifié par le règlement du 17.03.2010 entré en vigueur le 01.04.2010
 Modifié par le règlement du 19.05.2010 entré en vigueur le 01.01.2011
 Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
 Modifié par le règlement du 11.09.2019 entré en vigueur le 01.01.2020
 Modifié par le règlement du 21.05.2025 entré en vigueur le 01.01.2025
+Modifié par le règlement du 01.07.2026 entré en vigueur le 07.07.2026
 
 4
 
@@ -318,14 +320,15 @@ Organiste
 Intervenant
 Traducteur
 Expert
-Le libellé des fonctions s’applique indifféremment aux femmes et aux hommes conditions de rémunération des
-nettoyeurs employés par l’Etat feront l’objet d’un barème, qui sera négocié ultérieurement (cf. art. 17 de la présente
-Convention)
+Maître auxiliaire de l’enseignement obligatoire
+Maître auxiliaire de l’enseignement postobligatoire pour des remplacements dont la durée n’excède
+pas 3 mois
+Maître remplaçant pour des remplacements dont la durée n’excède pas trois mois
+Le libellé des fonctions s’applique indifféremment aux femmes et aux hommes
 
 1
 
-Annexe 2 - Echelle des
-salaires
+Echelle des salaires
 
 ANNEXE 2
 
