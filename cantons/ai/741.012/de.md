@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "741.012"
 title: "Standeskommissionsbeschluss über das gebührenpflichtige Parkieren"
 lang: "de"
-version: "2026-05-01"
-source: "https://www.lexfind.ch/tolv/260737/de"
+version: "2026-07-07"
+source: "https://www.lexfind.ch/tolv/261108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über das
 gebührenpflichtige Parkieren
 (StKB Parkgebühren)
-vom 2. Juli 2019 (Stand 1. Mai 2026)
+vom 2. Juli 2019 (Stand 7. Juli 2026)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 6 Abs. 1 des Einführungsgesetzes zum Strassenverkehrsgesetz vom 26. April 1992 (EG SVG),
 beschliesst:
@@ -452,6 +452,16 @@ Inhalt geändert
 
 2026-14
 
+07.07.2026
+
+07.07.2026
+
+Anhang 1
+
+Inhalt geändert
+
+2026-21
+
 4
 
 741.012
@@ -668,6 +678,16 @@ Inhalt geändert
 
 2026-14
 
+Anhang 1
+
+07.07.2026
+
+07.07.2026
+
+Inhalt geändert
+
+2026-21
+
 Anhang 741.012A1
 
 31.03.2020
@@ -715,16 +735,13 @@ Kanton Appenzell Innerrhoden
 741.012-A1
 
 Anhang
-(Stand 19. Mai 2026)
+(Stand 7. Juli 2026)
 
 Parkplätze
 Zielparkplatz, Parzelle Nr. 221, Grundbuchkreis Appenzell
-Brauereiparkplatz, Parzellen Nr. 203, Grundbuchkreis Appenzell, und Nr. 25,
-Grundbuchkreis Rüte
-Hallenbadparkplatz, Parzellen Nr. 1489, Grundbuchkreis Appenzell, und
-Nr. 1982, Grundbuchkreis Rüte
-Parkplätze zwischen Wühre- und Jakob Signer-Strasse auf der Parzelle
-Nr. 1859, Grundbuchkreis Appenzell
+Brauereiparkplatz, Parzellen Nr. 203, Grundbuchkreis Appenzell, und Nr. 25, Grundbuchkreis Rüte
+Hallenbadparkplatz, Parzellen Nr. 1489, Grundbuchkreis Appenzell, und Nr. 1982, Grundbuchkreis Rüte
+Parkplätze zwischen Wühre- und Jakob Signer-Strasse auf der Parzelle Nr. 1859, Grundbuchkreis Appenzell
 Spitalparkplätze auf der Parzelle Nr. 1144, Grundbuchkreis Appenzell
 Parkplatz auf der Parzelle Nr. 377, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 488, Grundbuchkreis Schwende
@@ -739,14 +756,9 @@ Parkplatz auf der Parzelle Nr. 327, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 646, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 1375, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 1673, Grundbuchkreis Rüte
+Parkplatz auf der Parzelle Nr. 1797 Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 1801, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 1802, Grundbuchkreis Rüte
-1
-
-741.012-A1
-
-Kanton Appenzell Innerrhoden
-
 Parkplatz auf der Parzelle Nr. 1803, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 2388, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 2387, Grundbuchkreis Rüte
@@ -757,6 +769,6 @@ Parkplatz auf der Parzelle Nr. 705, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 755, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 811, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 1066, Grundbuchkreis Schwende
-Parkplatz auf der Parzelle Nr. 1252, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 1252 Grundbuchkreis Schwende
 
-2
+1
