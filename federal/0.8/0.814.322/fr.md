@@ -4,8 +4,8 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protocole du 28 septembre 1984 à la convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif au financement à long terme du programme concerté de surveillance continue et d'évaluation du transport à longue distance des polluants atmosphériques en Europe (EMEP) (avec annexe)"
 lang: "fr"
-version: "2019-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20190219/fr/xml/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20190219-fr-xml-2.xml"
+version: "2026-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20260707/fr/xml/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20260707-fr-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 26 juillet 1985
 
 Entré en vigueur pour la Suisse le 28 janvier 1988
 
-(Etat le 19 février 2019)
+(État le 7 juillet 2026)
 
 *Les Parties contractantes,*
 
@@ -105,15 +105,15 @@ Si un différend vient à surgir entre deux ou plusieurs Parties contractantes a
 
 ###### Art. 8 Signature
 
-<sup>1.</sup> Le présent Protocole sera ouvert à la signature des Etats membres de la Commission économique pour l’Europe, des Etats dotés du statut consultatif auprès de la Commission économique pour l’Europe en vertu du par. 8 de la résolution 36 (IV) adoptée par le Conseil économique et social le 28 mars 1947 et des organisations d’intégration économique régionale constituées par des Etats souverains membres de la Commission économique pour l’Europe et ayant compétence pour négocier, conclure et appliquer des accords internationaux dans les matières couvertes par le présent Protocole, à condition que les Etats et organisations concernés soient Parties à la Convention, à l’Office des Nations Unies à Genève, du 28 septembre au 5 octobre 1984 inclus, puis au Siège de l’Organisation des Nations Unies à New York jusqu’au 4 avril 1985.
+<sup>1.</sup> Le présent Protocole sera ouvert à la signature des États membres de la Commission économique pour l’Europe, des États dotés du statut consultatif auprès de la Commission économique pour l’Europe en vertu du par. 8 de la résolution 36 (IV) adoptée par le Conseil économique et social le 28 mars 1947 et des organisations d’intégration économique régionale constituées par des États souverains membres de la Commission économique pour l’Europe et ayant compétence pour négocier, conclure et appliquer des accords internationaux dans les matières couvertes par le présent Protocole, à condition que les États et organisations concernés soient Parties à la Convention, à l’Office des Nations Unies à Genève, du 28 septembre au 5 octobre 1984 inclus, puis au Siège de l’Organisation des Nations Unies à New York jusqu’au 4 avril 1985.
 
-<sup>2.</sup> S’agissant de questions qui relèvent de leur compétence, les organisations d’intégration économique régionale mentionnées ci‑dessus peuvent, en leur nom propre, exercer les droits et s’acquitter des responsabilités que le présent Protocole confère à leurs Etats membres. En pareil cas, les Etats membres de ces organisations ne sont pas habilités à exercer ces droits individuellement.
+<sup>2.</sup> S’agissant de questions qui relèvent de leur compétence, les organisations d’intégration économique régionale mentionnées ci‑dessus peuvent, en leur nom propre, exercer les droits et s’acquitter des responsabilités que le présent Protocole confère à leurs États membres. En pareil cas, les États membres de ces organisations ne sont pas habilités à exercer ces droits individuellement.
 
 ###### Art. 9 Ratification, acceptation, approbation et adhésion
 
 <sup>1.</sup> Le présent Protocole est soumis à ratification, acceptation ou approbation par les Signataires.
 
-<sup>2.</sup> Le présent Protocole sera ouvert à l’adhésion des Etats et organisations visés au par. 1 de l’art. 8 à compter du 5 octobre 1984.
+<sup>2.</sup> Le présent Protocole sera ouvert à l’adhésion des États et organisations visés au par. 1 de l’art. 8 à compter du 5 octobre 1984.
 
 <sup>3.</sup> Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies qui remplira les fonctions de dépositaire.
 
@@ -123,10 +123,10 @@ Si un différend vient à surgir entre deux ou plusieurs Parties contractantes a
 
 Le présent Protocole entrera en vigueur le quatre‑vingt‑dixième jour à compter de la date à laquelle:
 
-- a) les instruments de ratification, d’acceptation, d’approbation ou d’adhésion auront été déposés par au moins dix‑neuf Etats et organisations visés au par. 1 de l’art. 8, qui se trouvent dans la zone géographique des activités de l’EMEP, et
-- b) le total des quotes‑parts ONU de ces Etats et organisations dépassera quarante pour cent.
+- a) les instruments de ratification, d’acceptation, d’approbation ou d’adhésion auront été déposés par au moins dix‑neuf États et organisations visés au par. 1 de l’art. 8, qui se trouvent dans la zone géographique des activités de l’EMEP, et
+- b) le total des quotes‑parts ONU de ces États et organisations dépassera quarante pour cent.
 
-<sup>2.</sup> A l’égard de chaque Etat et organisation visés au par. 1 de l’art. 8 qui ratifie, accepte ou approuve le présent Protocole ou y adhère lorsque les conditions d’entrée en vigueur énoncées au par. 1 a) ci‑dessus ont été remplies, le Protocole entrera en vigueur le quatre‑vingt‑dixième jour à compter de la date du dépôt, par ledit Etat ou ladite organisation, de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+<sup>2.</sup> A l’égard de chaque État et organisation visés au par. 1 de l’art. 8 qui ratifie, accepte ou approuve le présent Protocole ou y adhère lorsque les conditions d’entrée en vigueur énoncées au par. 1 a) ci‑dessus ont été remplies, le Protocole entrera en vigueur le quatre‑vingt‑dixième jour à compter de la date du dépôt, par ledit État ou ladite organisation, de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 
 ###### Art. 11 Dénonciation
 
@@ -175,7 +175,7 @@ Les contributions obligatoires pour la répartition des dépenses du Programme c
 | URSS | 20,78 |
 | Yougoslavie | 0,60 |
 
-Etats membres de la Communauté économique européenne:
+États membres de la Communauté économique européenne:
 
 | Allemagne, République fédérale d’ | 15,73 |
 |---|---|
@@ -193,9 +193,9 @@ Etats membres de la Communauté économique européenne:
 
 L’ordre dans lequel les Parties contractantes figurent dans l’Annexe se rapporte spécifiquement au système de répartition des dépenses tel que convenu par l’Organe Exécutif de la Convention. En conséquence cet ordre est un élément spécifique du Protocole sur le financement de l’EMEP.
 
-Champ d’application le 19 février 2019
+Champ d’application le 7 juillet 2026
 
-| Etats parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 6 septembre | 2011 A | 5 décembre | 2011 |
 | Allemagne | 7 octobre | 1986 | 28 janvier | 1988 |
@@ -212,7 +212,7 @@ Champ d’application le 19 février 2019
 | Danemark | 29 avril | 1986 | 28 janvier | 1988 |
 | Espagne | 11 août | 1987 A | 28 janvier | 1988 |
 | Estonie | 7 décembre | 2001 A | 7 mars | 2002 |
-| Etats-Unis | 29 octobre | 1984 | 28 janvier | 1988 |
+| États-Unis | 29 octobre | 1984 | 28 janvier | 1988 |
 | Finlande | 24 juin | 1986 | 28 janvier | 1988 |
 | France | 30 octobre | 1987 | 28 janvier | 1988 |
 | Géorgie | 7 février | 2013 | 8 mai | 2013 |
@@ -224,7 +224,7 @@ Champ d’application le 19 février 2019
 | Liechtenstein | 1<sup>er</sup> mai | 1985 A | 28 janvier | 1988 |
 | Lituanie | 7 novembre | 2003 A | 5 février | 2004 |
 | Luxembourg | 24 août | 1987 | 28 janvier | 1988 |
-| Macédoine | 10 mars | 2010 A | 8 juin | 2010 |
+| Macédoine du Nord | 10 mars | 2010 A | 8 juin | 2010 |
 | Malte | 14 mars | 1997 A | 12 juin | 1997 |
 | Moldova | 26 juillet | 2016 A | 24 octobre | 2016 |
 | Monaco | 27 août | 1999 A | 25 novembre | 1999 |
@@ -236,7 +236,6 @@ Champ d’application le 19 février 2019
 | République tchèque | 30 septembre | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 28 avril | 2003 A | 27 juillet | 2003 |
 | Royaume-Uni | 12 août | 1985 | 28 janvier | 1988 |
-| Russie | 21 août | 1985 | 28 janvier | 1988 |
 | Serbie | 12 mars | 2001 S | 27 avril | 1992 |
 | Slovaquie | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 6 juillet | 1992 S | 25 juin | 1991 |
@@ -244,7 +243,7 @@ Champ d’application le 19 février 2019
 | Suisse | 26 juillet | 1985 | 28 janvier | 1988 |
 | Turquie | 20 décembre | 1985 | 28 janvier | 1988 |
 | Ukraine | 30 août | 1985 | 28 janvier | 1988 |
-| <sup>a</sup>Pour le Royaume en Europe. |  |  |  |  |
+| <sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RS 0.814.32
 [^2]: Ces centres internationaux sont actuellement le Centre de coordination pour les questions chimiques, le Centre de synthèse météorologique‑Est et le Centre de synthèse météorologique‑Ouest.

@@ -4,14 +4,14 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protocollo del 28 settembre 1984 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanziamento a lungo termine del Programma concertato di sorveglianza continua e valutazione del trasporto a lunga distanza di inquinanti atmosferici in Europa (EMEP) (con All.)"
 lang: "it"
-version: "2019-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20190219/it/xml/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20190219-it-xml-2.xml"
+version: "2026-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20260707/it/xml/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20260707-it-xml.xml"
 format: "akn"
 ---
 
 0.814.322
 
-RU **1988** 867
+<sup></sup>RU **1988** 867
 
 Traduzione
 
@@ -23,7 +23,7 @@ Ratificato dalla Svizzera con strumento depositato il 26 luglio 1985
 
 Entrato in vigore per la Svizzera il 28 gennaio 1988
 
-(Stato 19 febbraio 2019)
+(Stato 7 luglio 2026)
 
 Le Parti contraenti,
 
@@ -193,7 +193,7 @@ Stati membri della Comunità economica europea:
 
 L’ordine in cui le Parti contraenti figurano nell’Allegato si riferisce specificamente al sistema di ripartizione delle spese quale convenuto dall’Organo esecutivo della Convenzione. Conseguentemente, esso è un elemento specifico del Protocollo sul finanziamento dell’EMEP.
 
-Campo d’applicazione il 19 febbraio 2019
+Campo d’applicazione il 7 luglio 2026
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -221,7 +221,7 @@ Campo d’applicazione il 19 febbraio 2019
 | Liechtenstein | 1° maggio | 1985 A | 28 gennaio | 1988 |
 | Lituania | 7 novembre | 2003 A | 5 febbraio | 2004 |
 | Lussemburgo | 24 agosto | 1987 | 28 gennaio | 1988 |
-| Macedonia | 10 marzo | 2010 A | 8 giugno | 2010 |
+| Macedonia del Nord | 10 marzo | 2010 A | 8 giugno | 2010 |
 | Moldova | 26 luglio | 2016 A | 24 ottobre | 2016 |
 | Malta | 14 marzo | 1997 A | 12 giugno | 1997 |
 | Monaco | 27 agosto | 1999 A | 25 novembre | 1999 |
@@ -232,7 +232,6 @@ Campo d’applicazione il 19 febbraio 2019
 | Portogallo | 19 gennaio | 1989 A | 19 aprile | 1989 |
 | Regno Unito | 12 agosto | 1985 | 28 gennaio | 1988 |
 | Romania | 28 aprile | 2003 A | 27 luglio | 2003 |
-| Russia | 21 agosto | 1985 | 28 gennaio | 1988 |
 | Serbia | 12 marzo | 2001 S | 27 aprile | 1992 |
 | Slovacchia | 28 maggio | 1993 S | 1° gennaio | 1993 |
 | Slovenia | 6 luglio | 1992 S | 25 giugno | 1991 |
