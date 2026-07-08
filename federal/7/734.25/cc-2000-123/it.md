@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/123"
 title: "Ordinanza del 2 febbraio 2000 sulla procedura d'approvazione dei piani di impianti elettrici (OPIE)"
 short: "OPIE"
 lang: "it"
-version: "2026-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2000-123-20260701-it-xml-2.xml"
+version: "2026-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20260709/it/xml/fedlex-data-admin-ch-eli-cc-2000-123-20260709-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla procedura d’approvazione dei piani<br>di impianti elettrici
 
 (OPIE)
 
-del 2 febbraio 2000 (Stato 1° luglio 2026)
+del 2 febbraio 2000 (Stato 9 luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -38,7 +38,7 @@ La presente ordinanza disciplina*:*
   la procedura d’approvazione dei piani per la costruzione e la modifica di:
   - 1. impianti ad alta tensione,
   - 2.[^3] ...
-  - 3. impianti a bassa tensione nella misura in cui sono sottoposti all’obbligo d’approvazione conformemente all’articolo 8*a*capoverso 1 dell’ordinanza del 30 marzo 1994[^4] sulla corrente debole.[^5]
+  - 3.[^4] impianti a corrente debole nella misura in cui sono sottoposti all’obbligo d’approvazione conformemente all’articolo 8*a*capoverso 1 dell’ordinanza del 30 marzo 1994[^5] sulla corrente debole.[^6]
 
 <sup>2</sup> Essa è applicabile in tutta la sua estensione alla costruzione e alla modifica di reti di distribuzione a bassa tensione sempreché si tratti di impianti situati in zone protette secondo il diritto federale o cantonale. Gli altri impianti a bassa tensione sono autorizzati dall’Ispettorato degli impianti a corrente forte (Ispettorato) in occasione delle ispezioni periodiche. A questo scopo i proprietari aggiornano costantemente i piani e la documentazione.
 
@@ -46,15 +46,15 @@ La presente ordinanza disciplina*:*
 
 Essa non è applicabile ai piani che concernono la costruzione e la modifica di:
 
-- a.[^6] impianti secondo l’articolo 2 dell’ordinanza del 7 novembre 2001[^7] sugli impianti elettrici a bassa tensione;
-- b. prodotti definiti nell’articolo 1 capoverso 1 dell’ordinanza del 9 aprile 1997[^8] sui prodotti elettrici a bassa tensione;
-- c. prodotti definiti nell’articolo 1 capoverso 1 dell’ordinanza del 2 marzo 1998[^9] sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi.
+- a.[^7] impianti secondo l’articolo 2 dell’ordinanza del 7 novembre 2001[^8] sugli impianti elettrici a bassa tensione;
+- b. prodotti definiti nell’articolo 1 capoverso 1 dell’ordinanza del 9 aprile 1997[^9] sui prodotti elettrici a bassa tensione;
+- c. prodotti definiti nell’articolo 1 capoverso 1 dell’ordinanza del 2 marzo 1998[^10] sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi.
 
-<sup>4</sup> Agli impianti elettrici che servono solo o principalmente i veicoli ferroviari o i filoveicoli si applica l’ordinanza del 2 febbraio 2000[^10] sulla procedura d’approvazione dei piani di impianti ferroviari.
+<sup>4</sup> Agli impianti elettrici che servono solo o principalmente i veicoli ferroviari o i filoveicoli si applica l’ordinanza del 2 febbraio 2000[^11] sulla procedura d’approvazione dei piani di impianti ferroviari.
 
-# Sezione 1a:[^11] Procedura del piano settoriale
+# Sezione 1a:[^12] Procedura del piano settoriale
 
-###### Art. 1a[^12] Verifica dell’obbligo del piano settoriale
+###### Art. 1a[^13] Verifica dell’obbligo del piano settoriale
 
 <sup>1</sup> L’Ufficio federale dell’energia (UFE) verifica se un progetto riguardante una linea con una tensione nominale pari o superiore a 220 kV deve essere definito quale dato acquisito in un piano settoriale (obbligo del piano settoriale). Questa verifica è svolta d’ufficio oppure su richiesta dell’Ispettorato o del richiedente. L’UFE può esigere dal richiedente la presentazione di adeguati documenti.
 
@@ -62,11 +62,11 @@ Essa non è applicabile ai piani che concernono la costruzione e la modifica di:
 
 <sup>3</sup> Se rileva che il progetto non incide notevolmente sul territorio e sull’ambiente, esso comunica al richiedente che il progetto non è soggetto all’obbligo del piano settoriale. Altrimenti verifica se sussistono motivi per una deroga all’obbligo del piano settoriale e se deve essere avviata la procedura del piano settoriale.
 
-###### Art. 1b[^13] Deroghe all’obbligo del piano settoriale e procedura
+###### Art. 1b[^14] Deroghe all’obbligo del piano settoriale e procedura
 
 <sup>1</sup>
 
-I seguenti progetti riguardanti linee con una tensione nominale pari o superiore a 220 kV possono essere approvati senza la definizione quale dato acquisito in un piano settoriale se presumibilmente possono essere rispettate le disposizioni dell’ordinanza del 23 dicembre 1999[^14] sulla protezione dalle radiazioni non ionizzanti (ORNI) e sono state esaurite le possibilità di raggruppamento con altre linee o altre infrastrutture esistenti:
+I seguenti progetti riguardanti linee con una tensione nominale pari o superiore a 220 kV possono essere approvati senza la definizione quale dato acquisito in un piano settoriale se presumibilmente possono essere rispettate le disposizioni dell’ordinanza del 23 dicembre 1999[^15] sulla protezione dalle radiazioni non ionizzanti (ORNI) e sono state esaurite le possibilità di raggruppamento con altre linee o altre infrastrutture esistenti:
 
 - a. la costruzione di nuove linee con una lunghezza massima di cinque chilometri se sono rispettati gli obiettivi di protezione di zone protette in virtù del diritto federale e cantonale;
 - b. la sostituzione, la modifica o l’ampliamento di linee se il tracciato della linea non viene spostato o viene spostato al massimo per cinque chilometri e i conflitti concernenti obiettivi di protezione di zone protette in virtù del diritto federale e cantonale possono essere compensati mediante provvedimenti di sostituzione;
@@ -75,11 +75,11 @@ I seguenti progetti riguardanti linee con una tensione nominale pari o superiore
 
 <sup>2</sup> L’UFE consulta i competenti servizi della Confederazione e dei Cantoni coinvolti in merito ai documenti presentati dal richiedente. Esso può altresì consultare le organizzazioni di protezione dell’ambiente attive a livello nazionale. Dopo aver esaminato i pareri pervenuti, l’UFE decide se deve essere svolta una procedura del piano settoriale.
 
-###### Art. 1c[^15] Informazione preliminare
+###### Art. 1c[^16] Informazione preliminare
 
-Un progetto presumibilmente soggetto all’obbligo di elaborare un piano settoriale e la cui necessità è stata confermata dalla Commissione federale dell’energia elettrica (art. 22 cpv. 2<sup>bis</sup> della L del 23 mar. 2007[^16] sull’approvvigionamento elettrico) o è dimostrata in altro modo, può essere inserito nel piano settoriale come informazione preliminare.
+Un progetto presumibilmente soggetto all’obbligo di elaborare un piano settoriale e la cui necessità è stata confermata dalla Commissione federale dell’energia elettrica (art. 22 cpv. 2<sup>bis</sup> della L del 23 mar. 2007[^17] sull’approvvigionamento elettrico) o è dimostrata in altro modo, può essere inserito nel piano settoriale come informazione preliminare.
 
-###### Art. 1d[^17] Preparazione della procedura del piano settoriale
+###### Art. 1d[^18] Preparazione della procedura del piano settoriale
 
 <sup>1</sup>
 
@@ -95,7 +95,7 @@ Prima di chiedere all’UFE lo svolgimento della procedura del piano settoriale 
 
 <sup>3</sup> Con l’approvazione dei Cantoni interessati, il richiedente può anche proporre una sola zona di pianificazione nei casi in cui il margine di manovra per più zone di pianificazione non sia giudicato sufficiente. Una simile proposta deve essere motivata dettagliatamente.
 
-###### Art. 1e[^18] Avvio della procedura del piano settoriale
+###### Art. 1e[^19] Avvio della procedura del piano settoriale
 
 <sup>1</sup> Il richiedente chiede all’UFE lo svolgimento della procedura del piano settoriale.
 
@@ -125,13 +125,13 @@ Al gruppo di accompagnamento partecipano i seguenti servizi e organizzazioni:
 
 <sup>6</sup> L’UFE conduce il processo del gruppo di accompagnamento. I singoli membri del gruppo di accompagnamento hanno una funzione consultiva nei limiti del loro rispettivo settore di competenza.
 
-###### Art. 1f[^19] Definizione della zona di pianificazione quale dato acquisito
+###### Art. 1f[^20] Definizione della zona di pianificazione quale dato acquisito
 
 <sup>1</sup> L’UFE trasmette ai membri del gruppo di accompagnamento la documentazione completa per la definizione della zona di pianificazione quale dato acquisito affinché si pronunci in merito in un parere. Al fine di ispezionare possibili zone di pianificazione può organizzare sopralluoghi con il gruppo di accompagnamento.
 
 <sup>2</sup> Sulla base dei pareri e delle raccomandazioni dei membri del gruppo di accompagnamento redige la bozza della scheda di coordinamento e il relativo rapporto per la zona di pianificazione.
 
-<sup>3</sup> Svolge la consultazione degli Uffici e avvia la procedura di audizione e di partecipazione secondo l’articolo 19 dell’ordinanza del 28 giugno 2000[^20] sulla pianificazione del territorio (OPT).
+<sup>3</sup> Svolge la consultazione degli Uffici e avvia la procedura di audizione e di partecipazione secondo l’articolo 19 dell’ordinanza del 28 giugno 2000[^21] sulla pianificazione del territorio (OPT).
 
 <sup>4</sup> Se a seguito della procedura di audizione e di partecipazione vengono apportate modifiche sostanziali alla bozza della scheda di coordinamento e al relativo rapporto per la zona di pianificazione, svolge un’ulteriore consultazione degli Uffici.
 
@@ -139,13 +139,13 @@ Al gruppo di accompagnamento partecipano i seguenti servizi e organizzazioni:
 
 <sup>6</sup> Nei casi di cui all’articolo 1*d* capoverso 3 e con l’accordo unanime dei membri del gruppo d’accompagnamento può rinunciare a una definizione formale della zona di pianificazione quale dato acquisito e comunicare direttamente la zona di pianificazione al richiedente.
 
-###### Art. 1g[^21] Definizione del corridoio di pianificazione quale dato acquisito
+###### Art. 1g[^22] Definizione del corridoio di pianificazione quale dato acquisito
 
 <sup>1</sup> L’UFE trasmette ai membri del gruppo di accompagnamento la documentazione completa per la definizione del corridoio di pianificazione quale dato acquisito affinché si pronunci in merito in un parere. Al fine di ispezionare i possibili corridoi di pianificazione può organizzare sopralluoghi con il gruppo di accompagnamento.
 
 <sup>2</sup> Sulla base dei pareri e delle raccomandazioni dei membri del gruppo di accompagnamento redige la bozza della scheda di coordinamento e il relativo rapporto per il corridoio di pianificazione e per la tecnologia di trasporto da impiegare.
 
-<sup>3</sup> Svolge la consultazione degli Uffici e avvia la procedura di audizione e di partecipazione secondo l’articolo 19 OPT[^22].
+<sup>3</sup> Svolge la consultazione degli Uffici e avvia la procedura di audizione e di partecipazione secondo l’articolo 19 OPT[^23].
 
 <sup>4</sup> Se a seguito della procedura di audizione e di partecipazione vengono apportate modifiche sostanziali alla bozza della scheda di coordinamento e al relativo rapporto per il corridoio di pianificazione e per la tecnologia di trasporto da impiegare, svolge un’ulteriore consultazione degli Uffici.
 
@@ -162,21 +162,21 @@ Dopo la conclusione della consultazione degli Uffici e della procedura di audizi
 
 <sup>1</sup>
 
-I documenti da allegare alla domanda da presentare all’Ispettorato per l’approvazione devono contenere tutte le informazioni necessarie per valutare il piano, in particolare indicazioni su:[^23]
+I documenti da allegare alla domanda da presentare all’Ispettorato per l’approvazione devono contenere tutte le informazioni necessarie per valutare il piano, in particolare indicazioni su:[^24]
 
-- a.[^24] gestore, ubicazione, genere e struttura dell’impianto progettato, come pure la situazione rispetto agli impianti già esistenti;
+- a.[^25] gestore, ubicazione, genere e struttura dell’impianto progettato, come pure la situazione rispetto agli impianti già esistenti;
 - b. la motivazione del piano;
 - c. tutti gli aspetti rilevanti in materia di sicurezza;
 - d. le eventuali interazioni con altri impianti o oggetti;
 - e. gli effetti sull’ambiente e la pianificazione del territorio;
 - f. la conformità alla pianificazione del territorio, in particolare ai piani direttori e d’utilizzazione cantonali;
-- g.[^25] l’esito degli accertamenti volti a stabilire la necessità di svolgere o no una procedura del piano settoriale ed eventualmente l’esito di quest’ultima.
+- g.[^26] l’esito degli accertamenti volti a stabilire la necessità di svolgere o no una procedura del piano settoriale ed eventualmente l’esito di quest’ultima.
 
-<sup>1bis</sup> Nel caso di progetti riguardanti il primo allacciamento o un allacciamento più potente alla rete elettrica di immobili e insediamenti al di fuori della zona edificabile, ai documenti deve essere allegata una decisione passata in giudicato del Cantone a conferma dell’ammissibilità dell’allacciamento.[^26]
+<sup>1bis</sup> Nel caso di progetti riguardanti il primo allacciamento o un allacciamento più potente alla rete elettrica di immobili e insediamenti al di fuori della zona edificabile, ai documenti deve essere allegata una decisione passata in giudicato del Cantone a conferma dell’ammissibilità dell’allacciamento.[^27]
 
-<sup>1ter</sup> Se sono necessarie espropriazioni, la domanda deve essere completata con i dati di cui all’articolo 28 della legge federale del 20 giugno 1930[^27] sull’espropriazione.[^28]
+<sup>1ter</sup> Se sono necessarie espropriazioni, la domanda deve essere completata con i dati di cui all’articolo 28 della legge federale del 20 giugno 1930[^28] sull’espropriazione.[^29]
 
-<sup>1quater</sup> Nel caso di progetti fuori delle zone edificabili, la domanda deve contenere in particolare i piani dai quali risulti la delimitazione di eventuali edifici nuovi o demoliti ai sensi dell’articolo 25*a* capoverso 1 OPT[^29] e di eventuali superfici impermeabilizzate nuove o demolite ai sensi dell’articolo 25*a* capoverso 2 OPT.[^30]
+<sup>1quater</sup> Nel caso di progetti fuori delle zone edificabili, la domanda deve contenere in particolare i piani dai quali risulti la delimitazione di eventuali edifici nuovi o demoliti ai sensi dell’articolo 25*a* capoverso 1 OPT[^30] e di eventuali superfici impermeabilizzate nuove o demolite ai sensi dell’articolo 25*a* capoverso 2 OPT.[^31]
 
 <sup>2</sup> L’Ispettorato emana direttive concernenti il genere, la presentazione, il contenuto e la quantità dei documenti da presentargli.
 
@@ -190,7 +190,7 @@ I documenti da allegare alla domanda da presentare all’Ispettorato per l’app
 
 <sup>1</sup> Nei piani di un impianto a corrente forte devono figurare gli impianti a corrente debole situati nell’area d’influenza dell’impianto a corrente forte progettato.
 
-<sup>2</sup> Se, in seguito alla costruzione di un impianto a corrente forte, un impianto a corrente debole esistente è sottoposto all’obbligo d’approvazione conformemente all’articolo 8*a* capoverso 1 dell’ordinanza del 30 marzo 1994[^31] sulla corrente debole, i piani devono parimenti indicare quali sono i provvedimenti previsti per la protezione dell’impianto a corrente debole.
+<sup>2</sup> Se, in seguito alla costruzione di un impianto a corrente forte, un impianto a corrente debole esistente è sottoposto all’obbligo d’approvazione conformemente all’articolo 8*a* capoverso 1 dell’ordinanza del 30 marzo 1994[^32] sulla corrente debole, i piani devono parimenti indicare quali sono i provvedimenti previsti per la protezione dell’impianto a corrente debole.
 
 <sup>3</sup> Gli esercenti di impianti a corrente debole sono obbligati a mettere gratuitamente a disposizione le informazioni necessarie all’allestimento dei piani.
 
@@ -198,11 +198,11 @@ I documenti da allegare alla domanda da presentare all’Ispettorato per l’app
 
 L’Ispettorato emana direttive per il picchettamento.
 
-###### Art. 5 e 6[^32]
+###### Art. 5 e 6[^33]
 
-###### Art. 6a[^33]
+###### Art. 6a[^34]
 
-###### Art. 6b[^34] Trasferimento all’UFE
+###### Art. 6b[^35] Trasferimento all’UFE
 
 <sup>1</sup> Se durante la procedura risulta che non è possibile raggiungere un accordo a causa di opposizioni o divergenze tra le autorità federali coinvolte, l’Ispettorato trasferisce all’UFE speditamente, in particolare senza svolgere ulteriori accertamenti, la procedura di approvazione dei piani, unitamente al proprio parere sulla domanda, per la conclusione e la decisione.
 
@@ -220,11 +220,11 @@ Nei seguenti casi l’Ispettorato trasferisce all’UFE, entro 30 giorni dal ric
 
 Se, sulla base delle obiezioni presentate nel corso della procedura d’approvazione dei piani, il progetto iniziale subisce modifiche sostanziali, il progetto modificato dev’essere nuovamente sottoposto agli interessati perché si pronuncino in merito e, se del caso, dev’essere depositato pubblicamente.
 
-###### Art. 8 Termini di trattazione per l’Ispettorato[^35]
+###### Art. 8 Termini di trattazione per l’Ispettorato[^36]
 
 <sup>1</sup>
 
-Per la trattazione di una domanda d’approvazione dei piani l’Ispettorato applica i seguenti termini:[^36]
+Per la trattazione di una domanda d’approvazione dei piani l’Ispettorato applica i seguenti termini:[^37]
 
 - a. dieci giorni lavorativi dal ricevimento della domanda completa all’inoltro ai Cantoni e alle autorità federali interessate;
 - b. 30 giorni lavorativi per redigere la decisione dopo la conclusione delle trattative concernenti le opposizioni e il ricevimento dei pareri delle autorità.
@@ -234,19 +234,19 @@ Per la trattazione di una domanda d’approvazione dei piani l’Ispettorato app
 I termini di trattazione rimangono sospesi durante il periodo necessario per:
 
 - a. il completamento o la rielaborazione dei documenti da parte del richiedente;
-- b. l’allestimento di perizie o rapporti supplementari.[^37]
+- b. l’allestimento di perizie o rapporti supplementari.[^38]
 
 <sup>3</sup> Nella procedura semplificata il termine di trattazione applicabile all’intera procedura non deve superare di regola i 20 giorni lavorativi.
 
-###### Art. 8a[^38] Termini di trattazione per l’UFE
+###### Art. 8a[^39] Termini di trattazione per l’UFE
 
 <sup>1</sup>
 
-Per la trattazione di una domanda d’approvazione dei piani l’UFE applica i seguenti termini:[^39]
+Per la trattazione di una domanda d’approvazione dei piani l’UFE applica i seguenti termini:[^40]
 
-- a.[^40] …
-- b.[^41] tre mesi dal trasferimento della procedura da parte dell’Ispettorato fino alla conduzione di una trattativa concernente le opposizioni;
-- c.[^42] sei mesi per redigere la decisione dopo la conclusione dello scambio di scritti.
+- a.[^41] …
+- b.[^42] tre mesi dal trasferimento della procedura da parte dell’Ispettorato fino alla conduzione di una trattativa concernente le opposizioni;
+- c.[^43] sei mesi per redigere la decisione dopo la conclusione dello scambio di scritti.
 
 <sup>2</sup>
 
@@ -255,17 +255,17 @@ I termini di trattazione rimangono sospesi durante il periodo necessario per:
 - a. il completamento o la rielaborazione dei documenti da parte del richiedente;
 - b. l’allestimento di perizie o rapporti supplementari.
 
-###### Art. 8b[^43] Sospensione
+###### Art. 8b[^44] Sospensione
 
 Qualora il richiedente necessiti di più di tre mesi per completare i documenti da allegare alla domanda, elaborare varianti di progetto o condurre trattative con autorità e opponenti, la procedura è sospesa, finché non ne è richiesto il proseguimento.
 
-###### Art. 9 Approvazione parziale[^44]
+###### Art. 9 Approvazione parziale[^45]
 
-<sup>1</sup> ...[^45]
+<sup>1</sup> ...[^46]
 
 <sup>2</sup> È possibile rilasciare una concessione parziale per parti incontestate di un impianto a condizione che la linea non venga pregiudicata nel settore contestato.
 
-###### Art. 9a[^46] Lavori di manutenzione non soggetti ad approvazione
+###### Art. 9a[^47] Lavori di manutenzione non soggetti ad approvazione
 
 <sup>1</sup> I lavori di manutenzione degli impianti non necessitano dell’approvazione dei piani se non si prevedono particolari ripercussioni sull’ambiente.
 
@@ -281,7 +281,7 @@ Sono considerati lavori di manutenzione tutti i lavori destinati a garantire l�
 
 <sup>4</sup> Il gestore documenta all’Ispettorato i lavori di manutenzione eseguiti.
 
-###### Art. 9a<sup>bis</sup>[^47] Modifiche non soggette ad approvazione
+###### Art. 9a<sup>bis</sup>[^48] Modifiche non soggette ad approvazione
 
 <sup>1</sup>
 
@@ -292,9 +292,9 @@ Le seguenti modifiche non necessitano dell’approvazione dei piani se non si pr
 - c. la sostituzione del modello di costruzione degli isolatori;
 - d. la sostituzione del modello di costruzione dei cavi in tubazioni esistenti;
 - e. la sostituzione di trasformatori delle stazioni esistenti con trasformatori dello stesso tipo;
-- f. l’attuazione di misure per la protezione dei volatili secondo l’articolo 30 dell’ordinanza del 30 marzo 1994[^48] sulle linee elettriche;
+- f. l’attuazione di misure per la protezione dei volatili secondo l’articolo 30 dell’ordinanza del 30 marzo 1994[^49] sulle linee elettriche;
 - g. l’aumento della tensione di esercizio fino a un massimo di 220 kV e il riposizionamento o l’adattamento delle mensole sui tralicci esistenti;
-- h. la sostituzione di singoli tralicci che si trovano al di fuori degli oggetti di cui all’articolo 5 della legge federale del 1° luglio 1966[^49] sulla protezione della natura e del paesaggio con tralicci di dimensioni simili;
+- h. la sostituzione di singoli tralicci che si trovano al di fuori degli oggetti di cui all’articolo 5 della legge federale del 1° luglio 1966[^50] sulla protezione della natura e del paesaggio con tralicci di dimensioni simili;
 - i. la sostituzione di stazioni di trasformazione esistenti aventi una tensione nominale massima di 36 kV con impianti di dimensioni simili nella stessa ubicazione all’interno della zona edificabile;
 - j. l’installazione di impianti solari sufficientemente adattati sulle stazioni di trasformazione aventi una tensione nominale massima di 36 kV.
 
@@ -302,21 +302,21 @@ Le seguenti modifiche non necessitano dell’approvazione dei piani se non si pr
 
 <sup>3</sup> Il gestore documenta all’Ispettorato le modifiche eseguite.
 
-###### Art. 9b[^50] Zone riservate e allineamenti
+###### Art. 9b[^51] Zone riservate e allineamenti
 
 <sup>1</sup> La presente sezione si applica per analogia alla determinazione delle zone riservate e degli allineamenti.
 
 <sup>2</sup> L’UFE è competente per la determinazione delle zone riservate.
 
-###### Art. 9c[^51] Facilitazioni procedurali
+###### Art. 9c[^52] Facilitazioni procedurali
 
 Per un progetto riguardante un impianto con una tensione nominale pari o inferiore a 36 kV che si trova al di fuori di una zona di protezione secondo il diritto federale o secondo un accordo internazionale e che non necessita di una deroga secondo il diritto ambientale, l’autorità competente per l’approvazione rinuncia in linea di massima a consultare i servizi della Confederazione se può valutare il progetto sulla base del parere cantonale.
 
-###### Art. 9d[^52] Acquisto e rinnovo di servitù e altri diritti
+###### Art. 9d[^53] Acquisto e rinnovo di servitù e altri diritti
 
-Se per un impianto esistente per il quale è stata rilasciata un’autorizzazione definitiva devono essere rinnovati o acquistati diritti, senza alcuna modifica edilizia all’impianto, la procedura è determinata esclusivamente dalla legge federale del 20 giugno 1930[^53] sulla espropriazione e non è richiesta l’approvazione dei piani.
+Se per un impianto esistente per il quale è stata rilasciata un’autorizzazione definitiva devono essere rinnovati o acquistati diritti, senza alcuna modifica edilizia all’impianto, la procedura è determinata esclusivamente dalla legge federale del 20 giugno 1930[^54] sulla espropriazione e non è richiesta l’approvazione dei piani.
 
-###### Art. 9e[^54] Obbligo di notifica
+###### Art. 9e[^55] Obbligo di notifica
 
 L’autorità che ha rilasciato l’approvazione dei piani informa l’Ufficio federale di topografia (swisstopo) in merito alla conclusione di una procedura di approvazione dei piani trasmettendo la decisione di approvazione dei piani e i piani richiesti da swisstopo.
 
@@ -332,7 +332,7 @@ Una volta approvati i piani, l’autorità competente può autorizzare l’inizi
 
 - a. non vi siano opposizioni pendenti;
 - b. non sussistano obiezioni da parte dei Cantoni interessati e dei servizi competenti della Confederazione; e
-- c. l’inizio dei lavori non comporti modifiche irreversibili.[^55]
+- c. l’inizio dei lavori non comporti modifiche irreversibili.[^56]
 
 <sup>2</sup> Se durante i lavori di costruzione si presentano motivi imperativi per divergere dal piano approvato, occorre informare immediatamente l’Ispettorato. Nel caso di divergenze che potrebbero essere approvate con la procedura semplificata, l’Ispettorato decide senza avviare una nuova procedura d’approvazione.
 
@@ -346,9 +346,9 @@ Se l’esecuzione di un piano di costruzione iniziato entro i termini previsti �
 
 <sup>1</sup> L’impresa deve notificare per scritto all’Ispettorato il completamento dell’impianto e allegare una conferma del costruttore dalla quale risulti che l’impianto soddisfa i requisiti legali e le norme tecniche riconosciute.
 
-<sup>2</sup> Nel caso di costruzioni e impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale o della misurazione nazionale, l’impresa è tenuta a informare swisstopo entro 20 giorni dal completamento dei lavori, allegando i piani richiesti da swisstopo. Conferma l’esecuzione di tale informazione con la notifica secondo il capoverso 1.[^56]
+<sup>2</sup> Nel caso di costruzioni e impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale o della misurazione nazionale, l’impresa è tenuta a informare swisstopo entro 20 giorni dal completamento dei lavori, allegando i piani richiesti da swisstopo. Conferma l’esecuzione di tale informazione con la notifica secondo il capoverso 1.[^57]
 
-<sup>3</sup> Se il progetto è situato in tutto o in parte fuori delle zone edificabili, l’impresa trasmette possibilmente sotto forma di geodati i piani di cui all’articolo 2 capoverso 1<sup>quater</sup> approvati con decisione passata in giudicato all’autorità cantonale competente di cui all’articolo 25 capoverso 2 della legge del 22 giugno 1979[^57] sulla pianificazione del territorio contestualmente alla comunicazione a swisstopo del completamento dei lavori. L’impresa conferma l’esecuzione di tale informazione con la notifica secondo il capoverso 1.[^58]
+<sup>3</sup> Se il progetto è situato in tutto o in parte fuori delle zone edificabili, l’impresa trasmette possibilmente sotto forma di geodati i piani di cui all’articolo 2 capoverso 1<sup>quater</sup> approvati con decisione passata in giudicato all’autorità cantonale competente di cui all’articolo 25 capoverso 2 della legge del 22 giugno 1979[^58] sulla pianificazione del territorio contestualmente alla comunicazione a swisstopo del completamento dei lavori. L’impresa conferma l’esecuzione di tale informazione con la notifica secondo il capoverso 1.[^59]
 
 ###### Art. 13 Controllo
 
@@ -370,17 +370,17 @@ Entro un anno dal completamento l’Ispettorato controlla se l’impianto è sta
 
 <sup>3</sup> Le misure prese o previste in seguito alla modifica delle condizioni e i relativi documenti devono essere sottoposti per approvazione all’Ispettorato.
 
-# Sezione 5: Spese di pubblicazione[^59]
+# Sezione 5: Spese di pubblicazione[^60]
 
-###### Art. 16[^60]
+###### Art. 16[^61]
 
-###### Art. 17 ...[^61]
+###### Art. 17 ...[^62]
 
 Le spese di pubblicazione della domanda sono a carico del richiedente. L’organo preposto alla pubblicazione le incassa direttamente dal richiedente.
 
 # Sezione 6: Disposizioni finali
 
-###### Art. 17a[^62] Disposizioni transitorie della modifica del 9 ottobre 2013
+###### Art. 17a[^63] Disposizioni transitorie della modifica del 9 ottobre 2013
 
 <sup>1</sup> Gli articoli 1*b*–1*d* si applicano unicamente alle procedure settoriali i cui documenti di cui all’articolo 1*b* capoverso 3 della presente ordinanza sono inoltrati dopo l’entrata in vigore della presente modifica. Tutte le altre procedure settoriali sono condotte secondo il diritto previgente.
 
@@ -388,11 +388,11 @@ Le spese di pubblicazione della domanda sono a carico del richiedente. L’organ
 
 ###### Art. 18 Diritto previgente: abrogazione
 
-L’ordinanza del 26 giugno 1991[^63] sulla procedura d’approvazione dei piani d’impianti a corrente forte è abrogata.
+L’ordinanza del 26 giugno 1991[^64] sulla procedura d’approvazione dei piani d’impianti a corrente forte è abrogata.
 
 ###### Art. 19 Modifica del diritto vigente
 
-...[^64]
+...[^65]
 
 ###### Art. 20 Entrata in vigore
 
@@ -401,64 +401,65 @@ La presente ordinanza entra in vigore il 1° marzo 2000.
 [^1]: RS 734.0
 [^2]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
 [^3]: Abrogato dalla cifra I dell’O del 4 giu. 2021, con effetto dal 1° lug. 2021 (RU 2021 371).
-[^4]: RS 734.1
-[^5]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^6]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 371).
-[^7]: RS 734.27
-[^8]: [RU 1997 1016; 2000 734 art. 19 n. 2 762; 2007 4477 cifra IV n. 23; 2009 6243 all. 3 cifra II n. 4; 2010 2583 all. 4 cifra II, 12749; 2013 3509. RU 2016 105 art. 29]. Vedi ora l’O del 25 nov. 2015 (RS 734.26).
-[^9]: [RU 1998 963; 2007 4477 cifra IV n. 26; 2010 2583 all. 4 cifra II n. 2, 2749 cifra I n. 2; 2013 3509 all. n. 4. RU 2016 143 art. 23]. Vedi ora l’O del 25 nov. 2015 sugli apparecchi e i sistemi di protezione destinati a essere utilizzati in atmosfera potenzialmente esplosiva (RS 734.6).
-[^10]: RS 742.142.1
-[^11]: Introdotta dalla cifra I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
-[^12]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^13]: Introdotto dalla cifra I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^14]: RS 814.710
-[^15]: Introdotto dalla cifra I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^16]: RS 734.7
-[^17]: Introdotto dalla cifra I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^18]: Introdotto dalla cifra I dell’O del 3 apr. 2019 (RU 2019 1367). Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
+[^4]: Correzione del 9 lug. 2026 (RU 2026 375).
+[^5]: RS 734.1
+[^6]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^7]: Nuovo testo giusta la cifra I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 371).
+[^8]: RS 734.27
+[^9]: [RU 1997 1016; 2000 734 art. 19 n. 2 762; 2007 4477 cifra IV n. 23; 2009 6243 all. 3 cifra II n. 4; 2010 2583 all. 4 cifra II, 12749; 2013 3509. RU 2016 105 art. 29]. Vedi ora l’O del 25 nov. 2015 (RS 734.26).
+[^10]: [RU 1998 963; 2007 4477 cifra IV n. 26; 2010 2583 all. 4 cifra II n. 2, 2749 cifra I n. 2; 2013 3509 all. n. 4. RU 2016 143 art. 23]. Vedi ora l’O del 25 nov. 2015 sugli apparecchi e i sistemi di protezione destinati a essere utilizzati in atmosfera potenzialmente esplosiva (RS 734.6).
+[^11]: RS 742.142.1
+[^12]: Introdotta dalla cifra I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
+[^13]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^14]: Introdotto dalla cifra I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^15]: RS 814.710
+[^16]: Introdotto dalla cifra I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^17]: RS 734.7
+[^18]: Introdotto dalla cifra I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
 [^19]: Introdotto dalla cifra I dell’O del 3 apr. 2019 (RU 2019 1367). Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
-[^20]: RS 700.1
-[^21]: Introdotto dalla cifra I dell’O del 3 apr. 2019 (RU 2019 1367). Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
-[^22]: RS 700.1
-[^23]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^20]: Introdotto dalla cifra I dell’O del 3 apr. 2019 (RU 2019 1367). Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
+[^21]: RS 700.1
+[^22]: Introdotto dalla cifra I dell’O del 3 apr. 2019 (RU 2019 1367). Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
+[^23]: RS 700.1
 [^24]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^25]: Introdotta dalla cifra I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
-[^26]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^27]: RS 711
-[^28]: Introdotto dalla cifra I n. 5 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
-[^29]: RS 700.1
-[^30]: Introdotto dall’appendice n. 7 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
-[^31]: RS 734.1
-[^32]: Abrogati dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 807).
-[^33]: Introdotto dalla cifra I dell’O del 24 giu. 2009 (RU 2009 3507). Abrogato dalla cifra I dell’O del 9 ott. 2013, con effetto dal 1° dic. 2013 (RU 2013 3509).
-[^34]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 807).
-[^35]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^36]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
-[^37]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^38]: Introdotto dalla cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^39]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
-[^40]: Abrogata dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 807).
-[^41]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 807).
-[^42]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
-[^43]: Introdotto dalla cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^44]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^45]: Abrogato dalla cifra I dell’O del 3 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1367).
-[^46]: Introdotto dalla cifra I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
-[^47]: Introdotto dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
-[^48]: RS 734.31
-[^49]: RS 451
-[^50]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^25]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^26]: Introdotta dalla cifra I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3507).
+[^27]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^28]: RS 711
+[^29]: Introdotto dalla cifra I n. 5 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
+[^30]: RS 700.1
+[^31]: Introdotto dall’appendice n. 7 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^32]: RS 734.1
+[^33]: Abrogati dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 807).
+[^34]: Introdotto dalla cifra I dell’O del 24 giu. 2009 (RU 2009 3507). Abrogato dalla cifra I dell’O del 9 ott. 2013, con effetto dal 1° dic. 2013 (RU 2013 3509).
+[^35]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 807).
+[^36]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^37]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
+[^38]: Nuovo testo giusta la cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^39]: Introdotto dalla cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^40]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
+[^41]: Abrogata dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 807).
+[^42]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 807).
+[^43]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
+[^44]: Introdotto dalla cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^45]: Nuovo testo giusta la cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^46]: Abrogato dalla cifra I dell’O del 3 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1367).
+[^47]: Introdotto dalla cifra I dell’O del 9 ott. 2013 (RU 2013 3509). Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
+[^48]: Introdotto dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 682).
+[^49]: RS 734.31
+[^50]: RS 451
 [^51]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
 [^52]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
-[^53]: RS 711
-[^54]: Introdotto dall’appendice n. 7 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
-[^55]: Introdotto dalla cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^56]: Introdotto dall’all. n. 11 dell’O del 23 ago. 2023 (RU 2023 529). Nuovo testo giusta l’appendice n. 7 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
-[^57]: RS 700
-[^58]: Nuovo testo giusta l’appendice n. 7 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
-[^59]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, in vigore dal 1° gen. 2007 (RU 2006 4889).
-[^60]: Abrogato dall’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
-[^61]: Abrogata dall’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
-[^62]: Introdotto dalla cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
-[^63]: [RU 1991 1476; 1992 2499 art. 15 n. 2; 1997 1016 all. n. 4; 1998 54 all. n. 3; 1999 704 II 19, 754 all. n. 2]
-[^64]: Le mod. possono essere consultate alla RU 2000 734.
+[^53]: Introdotto dalla cifra I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1367).
+[^54]: RS 711
+[^55]: Introdotto dall’appendice n. 7 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^56]: Introdotto dalla cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^57]: Introdotto dall’all. n. 11 dell’O del 23 ago. 2023 (RU 2023 529). Nuovo testo giusta l’appendice n. 7 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^58]: RS 700
+[^59]: Nuovo testo giusta l’appendice n. 7 dell’O del 15 ott. 2025, in vigore dal 1° lug. 2026 (RU 2025 659).
+[^60]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, in vigore dal 1° gen. 2007 (RU 2006 4889).
+[^61]: Abrogato dall’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
+[^62]: Abrogata dall’all. 2 n. 3 dell’O del 22 nov. 2006 sugli emolumenti e sulle tasse di vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
+[^63]: Introdotto dalla cifra I dell’O del 9 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3509).
+[^64]: [RU 1991 1476; 1992 2499 art. 15 n. 2; 1997 1016 all. n. 4; 1998 54 all. n. 3; 1999 704 II 19, 754 all. n. 2]
+[^65]: Le mod. possono essere consultate alla RU 2000 734.
