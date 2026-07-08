@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.300"
 title: "Denkmalverzeichnis"
 lang: "de"
-version: "2026-06-04"
-source: "https://www.lexfind.ch/tolv/260565/de"
+version: "2026-07-09"
+source: "https://www.lexfind.ch/tolv/262735/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3216"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Denkmalschutz / Archäologische Forschung
 497.300
 
 Denkmalverzeichnis
-Vom 23. Juni 1981 (Stand 4. Juni 2026)
+Vom 23. Juni 1981 (Stand 9. Juli 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 Der Regierungsrat veröffentlicht, gestützt auf die §§ 14 und 15 des Denkmalschutzgesetzes vom
 20. März 1980 1), erlässt folgendes Denkmalverzeichnis: 2)
@@ -197,6 +197,16 @@ Inhalt geändert
 
 KB 30.05.2026
 
+30.06.2026
+
+09.07.2026
+
+Anhang 01
+
+Inhalt geändert
+
+KB 04.07.2026
+
 2
 
 497.300
@@ -303,6 +313,16 @@ Anhang 01
 Inhalt geändert
 
 KB 30.05.2026
+
+Anhang 01
+
+30.06.2026
+
+09.07.2026
+
+Inhalt geändert
+
+KB 04.07.2026
 
 Anhang 02
 
@@ -432,55 +452,66 @@ Eulerstrasse 2
 Eulerstrasse 2 17)
 Theodorskirchplatz 5
 
-1) Doppeladressen sind unter beiden Strassennamen aufgeführt.
+1)
 
-2) Kirchen: Bezüglich der Subventionierung der Kirchengebäude als geschichtliche Kunstdenkmäler gemäss Kirchengesetz siehe Kirchenverordnung
-
+Doppeladressen sind unter beiden Strassennamen aufgeführt.
+Kirchen: Bezüglich der Subventionierung der Kirchengebäude als geschichtliche Kunstdenkmäler gemäss Kirchengesetz siehe Kirchenverordnung
 vom 13.12.1994 (SG 190.110).
+3)
 RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehören auch die
 Adressen Neubadstrasse 95 und Laupenring 40.
-4) RRB vom 1.4.2003 (wirksam seit 10.4.2003).
-5) RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage.
-6) RRB vom 8.4.2008 (bestätigt durch Bundesgerichtsurteil vom 9.2.2009).
-7) Infolge Umnummerierung gilt anstelle der bisherigen Adresse Leonhardskirchplatz 4 heute die Adresse Leonhardskirchplatz 10.
+4)
+RRB vom 1.4.2003 (wirksam seit 10.4.2003).
+5)
+RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage.
+6)
+RRB vom 8.4.2008 (bestätigt durch Bundesgerichtsurteil vom 9.2.2009).
+7)
+Infolge Umnummerierung gilt anstelle der bisherigen Adresse Leonhardskirchplatz 4 heute die Adresse Leonhardskirchplatz 10.
 8)
 RRB vom 5.3.1996 (wirksam seit 10.3.1996).
-9) RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehören auch die
+9)
+RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehören auch die
 Adressen Oekolampadstrasse 6, 8 und Schönenbuchstrasse 9.
-10) RRB vom 10.6.1987 (wirksam seit 18.6.1987).
-11) RRB vom 20.1.1987 (wirksam seit 25.1.1987).
-12) RRB vom 19.1.1988 (wirksam seit 24.1.1988).
-13) RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehört auch die
+10)
+RRB vom 10.6.1987 (wirksam seit 18.6.1987).
+11)
+RRB vom 20.1.1987 (wirksam seit 25.1.1987).
+12)
+RRB vom 19.1.1988 (wirksam seit 24.1.1988).
+13)
+RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehört auch die
 Adresse Waldenburgerstrasse 32.
 14)
 RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehören auch die
 Adressen Am Krayenrain 24 und Metzerstrasse 52.
-15) RRB vom 5.3.1996 (wirksam seit 10.3.1996).
-16) RRB vom 5.3. 1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehören auch die
+15)
+RRB vom 5.3.1996 (wirksam seit 10.3.1996).
+16)
+RRB vom 5.3. 1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehören auch die
 Adressen Holbeinstrasse 28 und 32.
-17) RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Kleine Synagoge trägt keine eigene Hausnummer. Sie wird unter der
+17)
+RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Kleine Synagoge trägt keine eigene Hausnummer. Sie wird unter der
 Adresse der Synagoge (Eulerstrasse 2) aufgeführt.
-3)
+2)
 
 1
 
 Denkmalverzeichnis: Basel
 
-Thomaskirche
-Tituskirche
-Waisenhauskirche 20)
-Wolfgottesacker (Gesamtanlage ohne Grabmäler)
-Zwinglihaus
-
 Anhang 1
 
 497.300
 
+Thomaskirche
 Hegenheimerstrasse 227 18)
+Tituskirche
 Im Tiefen Boden 75 19)
-Münchensteinerstrasse 99 21)
+20)
+Waisenhauskirche
+Wolfgottesacker (Gesamtanlage ohne Grabmäler) Münchensteinerstrasse 99 21)
+Zwinglihaus
 Gundeldingerstrasse 370 22)
-
 Wehrbauten
 St. Alban-Tor
 St. Johanns-Tor
@@ -523,26 +554,38 @@ Nebentrakte: der Remise, des ehemaligen Stalles
 und des Hintergebäudes
 Zum Raben, mit Garten 25)
 
-18) RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehören auch die
+18)
 
+RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehören auch die
 Adressen Hegenheimerstrasse 229 und 231.
+19)
 RRB vom 24.9.2024 (KB 28.9.2024, P241382). Schutzumfang gemäss Vertrag vom 21.5.2024 (einsehbar bei der Kantonalen Denkmalpflege).
-20) Die Unterschutzstellung der Kartause (Ob. Rheinweg 95 / Theodorskirchplatz 7) umfasst auch die Kirche.
-21) RRB vom 13.2.1996 (wirksam seit 18.2.1996).
-22) RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehört auch die
+20)
+Die Unterschutzstellung der Kartause (Ob. Rheinweg 95 / Theodorskirchplatz 7) umfasst auch die Kirche.
+21)
+RRB vom 13.2.1996 (wirksam seit 18.2.1996).
+22)
+RRB vom 5.3.1996 (wirksam seit 10.3.1996). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehört auch die
 Adresse Gundeldingerstrasse 372.
-23) RRB vom 24.1.2012 (wirksam seit 29.1.2012). Ergänzung der Eintragung durch RRB vom 24.4.2012 (wirksam seit 29.4.2012).
-23) Aeschenvorstadt 17 geht in Aeschenvorstadt 15 auf gem. Adressverfügung des Grundbuch- und Vermessungsamts (BVD) vom 2.8.2022.
-25) Der Zusatz «mit Garten» gemäss RRB vom 21.10.1986 (wirksam seit 26.10.1986). Geschützt ist der in der Verlängerung des Hauses zum Raben
+23)
+RRB vom 24.1.2012 (wirksam seit 29.1.2012). Ergänzung der Eintragung durch RRB vom 24.4.2012 (wirksam seit 29.4.2012).
+23)
+Aeschenvorstadt 17 geht in Aeschenvorstadt 15 auf gem. Adressverfügung des Grundbuch- und Vermessungsamts (BVD) vom 2.8.2022.
+25)
+Der Zusatz «mit Garten» gemäss RRB vom 21.10.1986 (wirksam seit 26.10.1986). Geschützt ist der in der Verlängerung des Hauses zum Raben
 liegende Gartenanteil (Fussnote ist Bestandteil des Erlasses).
 26)
 WOBA-Siedlung / Wohngenossenschaft Eglisee; Schutzumfang gemäss Verträgen vom 14.2.2023 (einsehbar bei der Kantonalen Denkmalpflege).
-27) RRB vom 6.2.2024 (KB 10.2.2024, P231472).
-28) WOBA-Siedlung / Wohngenossenschaft Eglisee; Schutzumfang gemäss Verträgen vom 13.7.2020 (einsehbar bei der Kantonalen Denkmalpflege).
-29) RRB vom 6.2.2024 (KB 10.2.2024, P231472).
-30) Schutzumfang gemäss Vertrag vom 6.1.2020 (einsehbar bei der Kantonalen Denkmalpflege).
-31) RRB vom 12.1.2021 (in Kraft seit 21.1.2021).
-19)
+27)
+RRB vom 6.2.2024 (KB 10.2.2024, P231472).
+28)
+WOBA-Siedlung / Wohngenossenschaft Eglisee; Schutzumfang gemäss Verträgen vom 13.7.2020 (einsehbar bei der Kantonalen Denkmalpflege).
+29)
+RRB vom 6.2.2024 (KB 10.2.2024, P231472).
+30)
+Schutzumfang gemäss Vertrag vom 6.1.2020 (einsehbar bei der Kantonalen Denkmalpflege).
+31)
+RRB vom 12.1.2021 (in Kraft seit 21.1.2021).
 
 2
 
@@ -575,11 +618,12 @@ Bäumleingasse 14 35)
 
 Bäumleingasse 15 36)
 Bäumleingasse 18
-Birsigstrasse 54 und 74 / Pelikanweg 3 - 7
+Birsigstrasse 54 und 74 / Pelikanweg 3 - 7 /
+Tiergartenrain 1 - 5 37) 38)
 Bleichestrasse 12 / Isteinerstrasse 50 /
-Blumenrain 2 40)
-Blumenrain 8, 10 41)
-Blumenrain 24
+Messeplatz 7, 9 39)
+Blumenrain 2 41)
+Blumenrain 8, 10 42)
 
 Anhang 1
 
@@ -604,56 +648,63 @@ Dachkonstruktion in ihrer tragenden Funktion, Täferdecke im 1. Obergeschoss, St
 2. Obergeschoss, bemalte Balkendecke des Festsaals im 3. Obergeschoss, Treppenläufe vom ersten
 bis dritten Obergeschoss
 Zum Luft
-Tiergartenrain 1 - 5 37)
-Rundhofhalle 38)
-Messeplatz 7, 9 39)
+
+Rundhofhalle 40)
 Hotel Les Trois Rois
 Hotel Les Trois Rois
-Zum Laufenburg
 
-32) Jetzt: Museum der Kulturen.
+32)
 
-33) Schutzumfang gemäss Vertrag vom 14. Mai 2021 (einsehbar bei der Kantonalen Denkmalpflege).
-34) RRB vom 19.10.2021 (in Kraft seit 28.10.2021).
-35) RRB vom 9.7.2002 (wirksam seit 21.7.2002).
+Jetzt: Museum der Kulturen.
+Schutzumfang gemäss Vertrag vom 14. Mai 2021 (einsehbar bei der Kantonalen Denkmalpflege).
+RRB vom 19.10.2021 (in Kraft seit 28.10.2021).
+35)
+RRB vom 9.7.2002 (wirksam seit 21.7.2002).
 36)
-
 Redaktioneller Nachtrag: Diese Liegenschaft ist Bestandteil des Hauses Rittergasse 10. Die Unterschutzstellung umfasst die Gesamtanlage.
-RRB vom 10.5.2022 (KB 14.5.2022). Schutzumfang gemäss Vertrag vom 29.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-38) Die Aufrechterhaltung eines zeitgemässen Messebetriebes ist soweit garantiert, als der Charakter des Denkmals gewahrt wird (Fussnote ist Bestandteil
-des Erlasses).
-39) RRB vom 24.4.2007 (wirksam seit 27.5.2007).
-40) RRB vom 28.8.2007 (wirksam seit 6.9.2007).
-41) RRB vom 28.8.2007 (wirksam seit 6.9.2007).
 37)
+RRB vom 10.5.2022 (KB 14.5.2022). Schutzumfang gemäss Vertrag vom 29.4.2022 (einsehbar bei der Kantonalen Denkmalpflege)
+38)
+RRB vom 29.4.2025 (KB 3.5.2025, P250502). Schutzumfang gemäss Vertrag vom 3.2.2025 (einsehbar bei der Kantonalen Denkmalpflege).
+39)
+RRB vom 24.4.2007 (wirksam seit 27.5.2007).
+40)
+Die Aufrechterhaltung eines zeitgemässen Messebetriebes ist soweit garantiert, als der Charakter des Denkmals gewahrt wird (Fussnote ist Bestandteil des Erlasses).
+41)
+RRB vom 28.8.2007 (wirksam seit 6.9.2007).
+42)
+RRB vom 28.8.2007 (wirksam seit 6.9.2007).
+33)
+34)
 
 3
 
 Denkmalverzeichnis: Basel
 
-Blumenrain 28 42)
+Blumenrain 24
+Blumenrain 28 43)
 Blumenrain 34
-Bonergasse 71 43)
-Bonergasse 75 44)
-Bruderholzallee 170 45)
-Bundesstrasse 19 46)
-Burgunderstrasse 13 47)
-Burgunderstrasse 36 48)
-Burgunderstrasse 38 49)
-Burgunderstrasse 40 50)
-Centralbahnstrasse 10 - 26 51)
+Bonergasse 71 44)
+Bonergasse 75 45)
+Bruderholzallee 170 46)
+Bundesstrasse 19 47)
+Burgunderstrasse 13 48)
+Burgunderstrasse 36 49)
+Burgunderstrasse 38 50)
+Burgunderstrasse 40 51)
+Centralbahnstrasse 10 - 26 52)
 Claragraben 38
-Delsbergerallee 8 52)
-Dittingerstrasse 20 / Gundeldingerstrasse 172 53)
+Delsbergerallee 8 53)
+Dittingerstrasse 20 / Gundeldingerstrasse 172 54)
 Dorfstrasse 19
-Dornacherstrasse 192 54)
-Eisengasse 34 55)
-Elisabethenstrasse 10 56)
+Dornacherstrasse 192 55)
+Eisengasse 34 56)
+Elisabethenstrasse 10 57)
 Elisabethenstrasse 27
 Elisabethenstrasse 29
-Elsässerstrasse 128, 130, 132 57)
-Erlenmattstrasse 3 / Erlenstrasse 15 58)
-Erlenstrasse 15 / Erlenmattstrasse 3 59)
+Elsässerstrasse 128, 130, 132 58)
+Erlenmattstrasse 3 / Erlenstrasse 15 59)
+Erlenstrasse 15 / Erlenmattstrasse 3 60)
 Eulerstrasse 8
 Eulerstrasse 9
 Eulerstrasse 10
@@ -665,13 +716,12 @@ Eulerstrasse 17
 Eulerstrasse 18
 Eulerstrasse 19
 Eulerstrasse 20
-Eulerstrasse 21
-Eulerstrasse 23
 
 Anhang 1
 
 497.300
 
+Zum Laufenburg
 Seidenhof
 Fischerhaus Kleinhüningen
 Schifferhaus
@@ -688,65 +738,77 @@ Maschinenhalle von 1889/1890
 Kirschgarten
 Kleiner Kirschgarten
 
-42) RRB vom 24.1.2012 (wirksam seit 29.1.2012).
+43)
 
-43) RRB vom 20.5.2003 (wirksam seit 25.5.2003).
-44) RRB vom 29.6.2010 (wirksam seit 4.7.2010).
-
-45) RRB vom 15.10.2019 (in Kraft seit 24.10.2019).
+RRB vom 24.1.2012 (wirksam seit 29.1.2012).
+RRB vom 20.5.2003 (wirksam seit 25.5.2003).
+45)
+RRB vom 29.6.2010 (wirksam seit 4.7.2010).
 46)
-
+RRB vom 15.10.2019 (in Kraft seit 24.10.2019).
+47)
 RRB vom 4.7.2023 (KB 8.7.2023, P230938).
-
-47) RRB vom 13.3.2001 (wirksam seit 12.4.2001).
-48) RRB vom 13.3.2001 (wirksam seit 12.4.2001).
-49) RRB vom 13.3.2001 (wirksam seit 12.4.2001).
-50) RRB vom 13.3.2001 (wirksam seit 12.4.2001).
-51) RRB vom 13.9.1988 (wirksam seit 18.9.1988).
-
-52) RRB vom 7.1.2025 (KB 11.1.2025, P241869). Schutzumfang gemäss Vertrag vom 8.5.2024 (einsehbar bei der Kantonalen Denkmalpflege).
-53) RRB vom 22.12.1992 (wirksam seit 10.1.1993).
+48)
+RRB vom 13.3.2001 (wirksam seit 12.4.2001).
+49)
+RRB vom 13.3.2001 (wirksam seit 12.4.2001).
+50)
+RRB vom 13.3.2001 (wirksam seit 12.4.2001).
+51)
+RRB vom 13.3.2001 (wirksam seit 12.4.2001).
+52)
+RRB vom 13.9.1988 (wirksam seit 18.9.1988).
+53)
+RRB vom 7.1.2025 (KB 11.1.2025, P241869). Schutzumfang gemäss Vertrag vom 8.5.2024 (einsehbar bei der Kantonalen Denkmalpflege).
 54)
-
-RRB vom 19.10.2004 (wirksam seit 21.11.2004).
-Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien unter gebührender Respektierung der Architektur der Gebäude den Bedürfnissen
-von Ladengeschäften angepasst werden dürfen (Fussnote ist Bestandteil des Erlasses). Infolge Parzellenzusammenlegung heute Marktplatz 36.
-56) RRB vom 7.1.2025 (KB 11.1.2025, P241867). Schutzumfang gemäss Vertrag vom 5.12.2024 (einsehbar bei der Kantonalen Denkmalpflege).
-57) RRB vom 11.5.2021 (in Kraft seit 20.5.2021, P210528).
-58) RRB vom 15.3.2016 (wirksam seit 20.3.2016). Schutzumfang gemäss Vertrag vom 17.12.2015.
-59) RRB vom 15.3.2016 (wirksam seit 20.3.2016). Schutzumfang gemäss Vertrag vom 17.12.2015.
+RRB vom 22.12.1992 (wirksam seit 10.1.1993).
 55)
+RRB vom 19.10.2004 (wirksam seit 21.11.2004).
+56)
+Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien unter gebührender Respektierung der Architektur der Gebäude den Bedürfnissen von Ladengeschäften angepasst werden dürfen (Fussnote ist Bestandteil des Erlasses). Infolge Parzellenzusammenlegung heute
+Marktplatz 36.
+57)
+RRB vom 7.1.2025 (KB 11.1.2025, P241867). Schutzumfang gemäss Vertrag vom 5.12.2024 (einsehbar bei der Kantonalen Denkmalpflege).
+58)
+RRB vom 11.5.2021 (in Kraft seit 20.5.2021, P210528).
+59)
+RRB vom 15.3.2016 (wirksam seit 20.3.2016). Schutzumfang gemäss Vertrag vom 17.12.2015.
+60)
+RRB vom 15.3.2016 (wirksam seit 20.3.2016). Schutzumfang gemäss Vertrag vom 17.12.2015.
+44)
 
 4
 
 Denkmalverzeichnis: Basel
 
+Eulerstrasse 21
+Eulerstrasse 23
 Eulerstrasse 25
 Eulerstrasse 27
 Eulerstrasse 29
 Eulerstrasse 31
-Feierabendstrasse 48 60)
-Fischmarkt 5 / Stadthausgasse 24 61)
-Florastrasse 45 62)
-Freie Strasse 4 63)
-Freie Strasse 12 / Gerbergasse 13 64)
+Feierabendstrasse 48 61)
+Fischmarkt 5 / Stadthausgasse 24 62)
+Florastrasse 45 63)
+Freie Strasse 4 64)
+Freie Strasse 12 / Gerbergasse 13 65)
 
-Freie Strasse 23 / Stapfelberg 1 65)
+Freie Strasse 23 / Stapfelberg 1 66)
 Freie Strasse 25
 Freie Strasse 27
 Freie Strasse 90 / Steinenberg 2
-Friedensgasse 54 66)
+Friedensgasse 54 67)
 Friedhofgasse 10
-Gartenstrasse 78 67)
-Gartenstrasse 93 68)
-Gellertstrasse 156 69)
-Gemsberg 2, 4 70)
+Gartenstrasse 78 68)
+Gartenstrasse 93 69)
+Gellertstrasse 156 70)
+Gemsberg 2, 4 71)
 Gemsberg 7
 Gemsberg 8
 Gemsberg 9
-Gemsberg 10 / Heuberg 5, 7 71)
-Gerbergasse 11 72)
-Gerbergasse 13 / Freie Strasse 12 73)
+Gemsberg 10 / Heuberg 5, 7 72)
+Gerbergasse 11 73)
+Gerbergasse 13 / Freie Strasse 12 74)
 
 Greifengasse 2
 Grellingerstrasse 74
@@ -756,8 +818,6 @@ Grellingerstrasse 80
 Grellingerstrasse 82
 Grellingerstrasse 84
 Grellingerstrasse 86
-Grellingerstrasse 88
-Grellingerstrasse 90
 
 Anhang 1
 
@@ -783,37 +843,51 @@ Hauptpost (Aussenbau, Schalterhalle, historische
 Bauteile in der Durchfahrt, insbesondere das gotische Portal)
 Café Spitz, Merianflügel
 
-60) RRB vom 7.1.2025 (KB 11.1.2025, P241870). Schutzumfang gemäss Vertrag vom 27.3.2024 (einsehbar bei der Kantonalen Denkmalpflege).
+61)
 
-61) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
-
-Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
+RRB vom 7.1.2025 (KB 11.1.2025, P241870). Schutzumfang gemäss Vertrag vom 27.3.2024 (einsehbar bei der Kantonalen Denkmalpflege).
+Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
+Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise
+Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
-62) RRB vom 15.8.2017 (in Kraft seit 24.8.2017).
-63) RRB vom 19.9.2023 (KB 23.9.2023, P231329).
-64) RRB vom 27.8.2002 (wirksam seit 6.10.2002).
-65) RRB vom 6.12.2005 (wirksam seit 12.2.2006).
-66) RRB vom 15.10.2024 (KB 19.10.2024, P241446). Schutzumfang gemäss Vertrag vom 2.4.2024 (einsehbar bei der Kantonalen Denkmalpflege).
+63)
+RRB vom 15.8.2017 (in Kraft seit 24.8.2017).
+64)
+RRB vom 19.9.2023 (KB 23.9.2023, P231329).
+65)
+RRB vom 27.8.2002 (wirksam seit 6.10.2002).
+66)
+RRB vom 6.12.2005 (wirksam seit 12.2.2006).
 67)
-RRB vom 13.7.1999 (wirksam seit 18.7.1999).
+RRB vom 15.10.2024 (KB 19.10.2024, P241446). Schutzumfang gemäss Vertrag vom 2.4.2024 (einsehbar bei der Kantonalen Denkmalpflege).
 68)
+RRB vom 13.7.1999 (wirksam seit 18.7.1999).
+69)
 RRB vom 10.12.2002 (wirksam seit 19.12.2002).
-69) RRB vom 18.12.2001 (wirksam seit 24.1.2002).
-70) RRB vom 27.8.2002 (wirksam seit 6.10.2002).
-71) Infolge Umnummerierung gelten anstelle der bisherigen Adressen Heuberg 3, 7 heute die Adressen Heuberg 5, 7 und Gemsberg 10.
-72) RRB vom 27.8.2002 (wirksam seit 6.10.2002).
-73) RRB vom 27.8.2002 (wirksam seit 6.10.2002).
+70)
+RRB vom 18.12.2001 (wirksam seit 24.1.2002).
+71)
+RRB vom 27.8.2002 (wirksam seit 6.10.2002).
+72)
+Infolge Umnummerierung gelten anstelle der bisherigen Adressen Heuberg 3, 7 heute die Adressen Heuberg 5, 7 und Gemsberg 10.
+73)
+RRB vom 27.8.2002 (wirksam seit 6.10.2002).
+74)
+RRB vom 27.8.2002 (wirksam seit 6.10.2002).
+62)
 
 5
 
 Denkmalverzeichnis: Basel
 
+Grellingerstrasse 88
+Grellingerstrasse 90
 Grellingerstrasse 92
-Grenzacherstrasse 60 74)
-Grenzacherstrasse 124 / Schaffhauserrheinweg 125 75)
-Grenzacherstrasse 183 76)
-Grenzacherstrasse 201 77)
-Gundeldingerstrasse 172 / Dittingerstrasse 20 78)
+Grenzacherstrasse 60 75)
+Grenzacherstrasse 124 / Schaffhauserrheinweg 125 76)
+Grenzacherstrasse 183 77)
+Grenzacherstrasse 201 78)
+Gundeldingerstrasse 172/ Dittingerstrasse 20 79)
 Gundeldingerstrasse 280
 Gundeldingerstrasse 428 und 430 80)
 
@@ -834,8 +908,6 @@ Heuberg 5, 7 / Gemsberg 10 90)
 Heuberg 12 / Leonhardsgraben 29
 Heuberg 16 / Leonhardsgraben 33
 Heuberg 18 / Leonhardsgraben 35
-Heuberg 20 / Leonhardsgraben 37
-Heuberg 22 / Leonhardsgraben 39
 
 Anhang 1
 
@@ -843,14 +915,14 @@ Anhang 1
 
 Restaurant Warteck
 
-Vorderes Gundeldingen Dittingerstrasse 20 79)
+Vorderes Gundeldingen
 Thomas Platter-Haus
 Der Schutzumfang umfasst: A. Gesamtanlage und
 Garten - strassenseitiger Vorgarten mit Umfriedung.
 B. Aussen - Fassaden und Fassadengestaltung Dachgestaltung und Dacheindeckung.
 C. Innen - Treppenhäuser mit Treppenanlagen Grundstruktur und Raumeinteilung in der Raumschicht gegen die Strasse - Innenausstattung im
 Treppenhaus, im Mittelgang und in der Raumschicht gegen die Strasse - Dachstuhlkonstruktion.
-namentlich Vertikalsiloteil von Bau 24, Vertikalsiloteil von Bau 33, Bau 39 und Bau 66.
+Namentlich Vertikalsiloteil von Bau 24, Vertikalsiloteil von Bau 33, Bau 39 und Bau 66.
 Ryhinersches Landhaus
 Villa ohne Nebengebäude
 Markgräflerhof
@@ -863,41 +935,48 @@ Spiesshof mit Annexen
 Zum oberen Aarau
 Zum Breisach
 Zum Engelberg
-Zum Helfenberg
-Zum Waldshut
 
-74) RRB vom 26.2.1991 (wirksam seit 3.3.1991).
+75)
 
-75) RRB vom 21.6.2022 (KB 25.6.2022). Schutzumfang gemäss Vertrag vom 27.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-76) RRB vom 21.6.2022 (KB 25.6.2022). Schutzumfang gemäss Vertrag vom 27.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-77)
-
+RRB vom 26.2.1991 (wirksam seit 3.3.1991).
 RRB vom 21.6.2022 (KB 25.6.2022). Schutzumfang gemäss Vertrag vom 27.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-
-78) RRB vom 22.12.1992 (wirksam seit 10.1.1993).
-79) RRB vom 22.12.1992 (wirksam seit 10.1.1993).
-80) RRB vom 25.6.2013 (wirksam seit 30.6.2013).
-
-81) Schutzumfang gemäss Vertrag vom 3.12.2020 (einsehbar bei der Kantonalen Denkmalpflege).
-82) RRB vom 26.1.2021 (in Kraft seit 4.2.2021).
-
-83) RRB vom 15.4.1997 (wirksam seit 20.4.1997). Infolge Umnummerierung gelten heute anstelle der Adresse Hardstrasse 36 die Adressen Hardstrasse
-
-34, 36.
+77)
+RRB vom 21.6.2022 (KB 25.6.2022). Schutzumfang gemäss Vertrag vom 27.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+78)
+RRB vom 21.6.2022 (KB 25.6.2022). Schutzumfang gemäss Vertrag vom 27.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+79)
+RRB vom 22.12.1992 (wirksam seit 10.1.1993).
+80)
+RRB vom 25.6.2013 (wirksam seit 30.6.2013).
+81)
+Schutzumfang gemäss Vertrag vom 3.12.2020 (einsehbar bei der Kantonalen Denkmalpflege).
+82)
+RRB vom 26.1.2021 (in Kraft seit 4.2.2021).
+83)
+RRB vom 15.4.1997 (wirksam seit 20.4.1997). Infolge Umnummerierung gelten heute anstelle der Adresse Hardstrasse 36 die Adressen
+Hardstrasse 34, 36.
+84)
 RRB vom 3.8.1999 (wirksam seit 26.8.1999).
 85)
 Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehört auch die Adresse Hebelstrasse 15a.
-86) Redaktioneller Nachtrag: Diese Liegenschaft ist Bestandteil des Hauses Hebelstrasse 15. Die Unterstellung umfasst die Gesamtanlage.
-87) Redaktioneller Nachtrag: Diese Liegenschaft ist Bestandteil des Hauses Hebelstrasse 32. Die Unterstellung umfasst die Gesamtanlage.
-88) Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehört auch die Adresse Hebelstrasse 30.
-89) RRB vom 28.11.2000 (wirksam seit 14.12.2000).
-90) Infolge Umnummerierung gelten anstelle der bisherigen Adressen Heuberg 3, 7 heute die Adressen Heuberg 5, 7 und Gemsberg 10.
-84)
+86)
+Redaktioneller Nachtrag: Diese Liegenschaft ist Bestandteil des Hauses Hebelstrasse 15. Die Unterstellung umfasst die Gesamtanlage.
+87)
+Redaktioneller Nachtrag: Diese Liegenschaft ist Bestandteil des Hauses Hebelstrasse 32. Die Unterstellung umfasst die Gesamtanlage.
+88)
+Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehört auch die Adresse Hebelstrasse 30.
+89)
+RRB vom 28.11.2000 (wirksam seit 14.12.2000).
+90)
+Infolge Umnummerierung gelten anstelle der bisherigen Adressen Heuberg 3, 7 heute die Adressen Heuberg 5, 7 und Gemsberg 10.
+76)
 
 6
 
 Denkmalverzeichnis: Basel
 
+Heuberg 20 / Leonhardsgraben 37
+Heuberg 22 / Leonhardsgraben 39
 Heuberg 24 / Leonhardsgraben 41
 Heuberg 33
 Heuberg 34 / Leonhardsgraben 51 91)
@@ -914,22 +993,23 @@ Wiesenschanzweg 9 97)
 Horburgstrasse 105 98)
 Hüningerstrasse 101
 Im Lohnhof 3, 4, 5, 6, 7, 8, 9 /
+Kohlenberg 20 100)
 Im Surinam 83, 91 - 93, 95 - 97, 99,
 108 - 138 101) 102)
 Im Surinam 102 - 104 103) 104)
 Im Westfeld 30 105) 106)
 
-Innere Margarethenstrasse 25, 27, 29 /
-
-Isteinerstrasse 50 / Messeplatz 7, 9 /
-
-Kellergässlein 7 / Peterskirchplatz 1
-Kleinriehenstrasse 30 111)
+Innere Margarethenstrasse 25, 27, 29 / Steinentorberg 20, 26, 28, 30 / Viaduktstrasse 8, 10, 12,
+14 108)
+Isteinerstrasse 50 / Messeplatz 7, 9 / Messeplatz
+7, 9 / Bleichestrasse 12 109)
 
 Anhang 1
 
 497.300
 
+Zum Helfenberg
+Zum Waldshut
 Zum Mörsberg
 Frey Grynaeisches Institut
 
@@ -943,64 +1023,68 @@ des Gartenpavillons
 Pförtnerhaus
 Novartis Bau 503 + 510 99)
 Lohnhof
-Kohlenberg 20 100)
 
 Hauptgebäude ehemaliges Felix Platter-Spital: Erhalt der Substanz bzw. Erhalt der visuellen (nicht
 materiellen) Erscheinung der Fassaden gemäss Ansicht Nord- und Südseite B1 und B2 vom 18. Dezember 2015. 107)
 Markthalle
-Steinentorberg 20, 26, 28, 30 /
-Viaduktstrasse 8, 10, 12, 14 108)
-Rundhofhalle 109)
-Messeplatz 7, 9 /
-Bleichestrasse 12 110)
-Marthastift
-Villa Hirzbrunnen
 
-91) RRB vom 26.5.2015 (wirksam seit 31.5.2015). Schutzumfang gemäss Vertrag.
-92) RRB vom 26.5.2015 (wirksam seit 31.5.2015).
+Rundhofhalle 110)
 
-93) RRB vom 15.3.2016 (wirksam seit 20.3.2016). Schutzumfang gemäss Vertrag vom 4. 6. 2015.
+91)
 
-94) Infolge Umnummerierung gilt heute anstelle der bisherigen Adresse Kleinriehenstrasse 30 die Adresse Hirzbrunnenstrasse 58.
-95) RRB vom 18.12.2001 (wirksam seit 24.1.2002).
-96) RRB vom 13.6.2006 (wirksam seit 22.6.2006).
+RRB vom 26.5.2015 (wirksam seit 31.5.2015). Schutzumfang gemäss Vertrag.
+RRB vom 26.5.2015 (wirksam seit 31.5.2015).
+93)
+RRB vom 15.3.2016 (wirksam seit 20.3.2016). Schutzumfang gemäss Vertrag vom 4. 6. 2015.
+94)
+Infolge Umnummerierung gilt heute anstelle der bisherigen Adresse Kleinriehenstrasse 30 die Adresse Hirzbrunnenstrasse 58.
+95)
+RRB vom 18.12.2001 (wirksam seit 24.1.2002).
+96)
+RRB vom 13.6.2006 (wirksam seit 22.6.2006).
 97)
-
 RRB vom 19.10.2021 (in Kraft seit 28.10.2021). Schutzumfang gemäss Vertrag vom 14.5.2021 (einsehbar bei der Kantonalen Denkmalpflege).
-
 98) RRB vom 20.8.2024 (KB 24.8.2024, P241041).
-
-99) RRB vom 26.5.2026 (KB 30.5.2026, P260724). Schutzumfang gemäss Vertrag vom 19.2.2026 (einsehbar bei der Kantonalen Denkmalpflege).
+99)
+RRB vom 26.5.2026 (KB 30.5.2026, P260724). Schutzumfang gemäss Vertrag vom 19.2.2026 (einsehbar bei der Kantonalen Denkmalpflege).
 100)
-
-Infolge Neuparzellierung und Umnummerierung gelten heute anstelle der bisherigen Adresse Leonhardskirchplatz 3 die Adressen Im Lohnhof 3, 4,
-5, 6, 7, 8, 9 und Kohlenberg 20.
-101) WOBA-Siedlung / Wohngenossenschaft Eglisee; Schutzumfang gemäss Verträgen vom 15.9.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-102) RRB vom 6.2.2024 (KB 10.2.2024, P231472).
-103) WOBA-Siedlung / Wohngenossenschaft Eglisee; Schutzumfang gemäss Verträgen vom 13.7.2020 (einsehbar bei der Kantonalen Denkmalpflege).
-104) RRB vom 6.2.2024 (KB 10.2.2024, P231472).
-105) Ehemals Burgfelderstrasse 101.
-106) RRB vom 22.3.2016 (wirksam seit 7.4.2016).
+Infolge Neuparzellierung und Umnummerierung gelten heute anstelle der bisherigen Adresse Leonhardskirchplatz 3 die Adressen Im Lohnhof 3,
+4, 5, 6, 7, 8, 9 und Kohlenberg 20.
+101)
+WOBA-Siedlung / Wohngenossenschaft Eglisee; Schutzumfang gemäss Verträgen vom 15.9.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+102)
+RRB vom 6.2.2024 (KB 10.2.2024, P231472).
+103)
+WOBA-Siedlung / Wohngenossenschaft Eglisee; Schutzumfang gemäss Verträgen vom 13.7.2020 (einsehbar bei der Kantonalen Denkmalpflege).
+104)
+RRB vom 6.2.2024 (KB 10.2.2024, P231472).
+105)
+Ehemals Burgfelderstrasse 101.
+106)
+RRB vom 22.3.2016 (wirksam seit 7.4.2016).
 107)
 Einsehbar bei der Kantonalen Denkmalpflege.
 108)
 RRB vom 29.6.2010 (wirksam seit 4.7.2010).
-109) Die Aufrechterhaltung eines zeitgemässen Messebetriebes ist soweit garantiert, als der Charakter des Denkmals gewahrt wird (Fussnote ist Bestandteil des Erlasses).
-110) RRB vom 9.7.2002 (wirksam seit 21.7.2002).
-111) RRB vom 23.8.1988 (rechtskräftig mit Appellationsgerichtsurteil vom 14.4.1989). Infolge Umnummerierung gilt heute anstelle der bisherigen Adresse Kleinriehenstrasse 30 die Adresse Hirzbrunnenstrasse 58.
+109)
+RRB vom 9.7.2002 (wirksam seit 21.7.2002).
+110)
+Die Aufrechterhaltung eines zeitgemässen Messebetriebes ist soweit garantiert, als der Charakter des Denkmals gewahrt wird (Fussnote ist Bestandteil des Erlasses).
+92)
 
 7
 
 Denkmalverzeichnis: Basel
 
+Kellergässlein 7 / Peterskirchplatz 1
+Kleinriehenstrasse 30 111)
 Klingental 13, 15
-Klingental 17a, 19 / Unterer
+Klingental 17a, 19 / Unterer Rheinweg 24, 26
 Klosterberg 21
 Klybeckstrasse 141 112)
 Klybeckstrasse 159 113)
-Kohlenberg 20/
-Leonhardsberg 15 /
-Leonhardskirchplatz 2
+Kohlenberg 20 / Im Lohnhof 3, 4, 5, 6, 7, 8, 9 114)
+Leonhardsberg 15 / Leonhardskirchplatz 2
 Leonhardsgraben 29 / Heuberg 12
 Leonhardsgraben 33 / Heuberg 16
 Leonhardsgraben 35 / Heuberg 18
@@ -1009,35 +1093,36 @@ Leonhardsgraben 38, 38a 115)
 Leonhardsgraben 39 / Heuberg 22
 Leonhardsgraben 41 / Heuberg 24
 Leonhardsgraben 51 / Heuberg 34 116)
-Leonhardsgraben 59 / Heuberg 42 118)
+Leonhardsgraben 59 / Heuberg 42 117)
 Leonhardsgraben 63
 Leonhardskirchplatz 1 / Heuberg 50
 Leonhardskirchplatz 2 / Leonhardsberg 15
-Leonhardskirchplatz 3 120)
-Leonhardsstrasse 37 121)
-Lichtstrasse 7 122)
+Leonhardskirchplatz 3 118)
+Leonhardsstrasse 37 119)
+Lichtstrasse 7 120)
 Lindenberg 12
-Lindenberg 15 123)
-Lindenweg 1 - 7 124)
+Lindenberg 15 121)
+Lindenweg 1 - 7 122)
 Malzgasse 16
-Marktgasse14 125)
-Marktgasse 21, 23, 25 126)
+Marktgasse14 123)
+Marktgasse 21, 23, 25 124)
 Marktplatz 9
 Marktplatz 13
-Marktplatz 34 / Stadthausgasse 10 127)
+Marktplatz 34 / Stadthausgasse 10 125)
+Marktplatz 36 126)
 
 Anhang 1
 
 497.300
 
+Marthastift
+Villa Hirzbrunnen
 Beichtigerhus
 Kleines Klingental
-Rheinweg 24, 26
 Tscheggenbürlins Hus
 Bau 141
 Bau K-256
 Lohnhof
-Im Lohnhof 3, 4, 5, 6, 7, 8, 9 114)
 Pfarrhaus
 Zum oberen Aarau
 Zum Breisach
@@ -1046,8 +1131,7 @@ Zum Helfenberg
 Im Rosgarten
 Zum Waldshut
 Zum Mörsberg
-(Schutzumfang gemäss Vertrag) 117)
-(Schutzumfang gemäss Vertrag) 119)
+
 Pfarrhaus zum Ölenberg
 Zum Engelskopf Sigristenwohnung
 Pfarrhaus
@@ -1061,38 +1145,53 @@ Rathaus
 Geltenzunft
 Singerhaus
 
-112) RRB vom 7.1.2025 (KB 11.1.2025, P241868). Schutzumfang gemäss Vertrag vom 24.7.2024 (einsehbar bei der Kantonalen Denkmalpflege).
-113) RRB vom 20.9.2022 (KB 24. 9.2022). Schutzumfang gemäss Vertrag vom 9.6.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-114)
+111)
 
-Infolge Neuparzellierung und Umnummerierung gelten heute anstelle der bisherigen Adresse Leonhardskirchplatz 3 die Adressen Im Lohnhof 3, 4,
-5, 6, 7, 8, 9 und Kohlenberg 20.
-115) RRB vom 24. 9.1996 (wirksam seit 29.9.1996).
-116) RRB vom 26.5.2015 (wirksam seit 31.5.2015).
-117) Vertrag vom 19.8.2014, einsehbar bei der Kantonalen Denkmalpflege.
-118) RRB vom 26.5.2015 (wirksam seit 31.5.2015).
+RRB vom 23.8.1988 (rechtskräftig mit Appellationsgerichtsurteil vom 14.4.1989). Infolge Umnummerierung gilt heute anstelle der bisherigen
+Adresse Kleinriehenstrasse 30 die Adresse Hirzbrunnenstrasse 58.
+RRB vom 7.1.2025 (KB 11.1.2025, P241868). Schutzumfang gemäss Vertrag vom 24.7.2024 (einsehbar bei der Kantonalen Denkmalpflege).
+113)
+RRB vom 20.9.2022 (KB 24. 9.2022). Schutzumfang gemäss Vertrag vom 9.6.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+114)
+Infolge Neuparzellierung und Umnummerierung gelten heute anstelle der bisherigen Adresse Leonhardskirchplatz 3 die Adressen Im Lohnhof 3,
+4, 5, 6, 7, 8, 9 und Kohlenberg 20.
+115)
+RRB vom 24. 9.1996 (wirksam seit 29.9.1996).
+116)
+RRB vom 26.5.2015 (wirksam seit 31.5.2015). Schutzumfang gemäss Vertrag vom 19.8.2014, einsehbar bei der Kantonalen Denkmalpflege.
+117)
+RRB vom 26.5.2015 (wirksam seit 31.5.2015). Schutzumfang gemäss Vertrag vom 19.8.2014, einsehbar bei der Kantonalen Denkmalpflege.
+118)
+Infolge Neuparzellierung und Umnummerierung gelten heute anstelle der bisherigen Adresse Leonhardskirchplatz 3 die Adressen Im Lohnhof 3,
+4, 5, 6, 7, 8, 9 und Kohlenberg 20.
 119)
-Vertrag vom 19.8.2014, einsehbar bei der Kantonalen Denkmalpflege.
-120) Infolge Neuparzellierung und Umnummerierung gelten heute anstelle der bisherigen Adresse Leonhardskirchplatz 3 die Adressen Im Lohnhof 3, 4,
-5, 6, 7, 8, 9 und Kohlenberg 20.
-121) RRB vom 3. 6.2008 (wirksam seit 8.6.2008).
-122) RRB vom 20.8.2024 (KB 24.8.2024, P241042).
-123) RRB vom 16.1.2018 (in Kraft seit 25.1.2018). Schutzumfang gemäss Vertrag vom 23. 2. 2017 (einsehbar bei der Kantonalen Denkmalpflege).
-124) RRB vom 7.2.2023 (KB 15. 3.2023). Schutzumfang gemäss Vertrag vom 7.12.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-125) Redaktioneller Nachtrag. Diese Liegenschaft ist Bestandteil des Hauses Stadthausgasse 20 (Doppeladresse). Die Unterschutzstellung umfasst die
+RRB vom 3. 6.2008 (wirksam seit 8.6.2008).
+120)
+RRB vom 20.8.2024 (KB 24.8.2024, P241042).
+121)
+RRB vom 16.1.2018 (in Kraft seit 25.1.2018). Schutzumfang gemäss Vertrag vom 23. 2. 2017 (einsehbar bei der Kantonalen Denkmalpflege).
+122)
+RRB vom 7.2.2023 (KB 15. 3.2023). Schutzumfang gemäss Vertrag vom 7.12.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+123)
+Redaktioneller Nachtrag. Diese Liegenschaft ist Bestandteil des Hauses Stadthausgasse 20 (Doppeladresse). Die Unterschutzstellung umfasst die
 Gesamtanlage.
+124)
+Infolge Parzellenzusammenlegung gilt anstelle der bisherigen Adressen Eisengasse 34 und Marktgasse 21, 23, 25 heute die Adresse Marktplatz 36.
+Siehe im Übrigen auch Fussnote 43.
+125)
+Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
+Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise
+Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
+Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
 126)
 Infolge Parzellenzusammenlegung gilt anstelle der bisherigen Adressen Eisengasse 34 und Marktgasse 21, 23, 25 heute die Adresse Marktplatz 36.
 Siehe im Übrigen auch Fussnote 43.
-127) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
-Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
-Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
+112)
 
 8
 
 Denkmalverzeichnis: Basel
 
-Marktplatz 36 128)
 Martinsgasse 1 / Rheinsprung 16
 Martinsgasse 3, 5 / Rheinsprung 18
 Martinsgasse 10, 12
@@ -1100,26 +1199,26 @@ Martinsgasse 18
 Martinsgasse 22 / Augustinergasse 2
 Martinskirchplatz 2, 3 / Rheinsprung 12
 Martinskirchplatz 5
-Messeplatz 7, 9 / Bleichestrasse 12 /
-Missionsstrasse 21a 132)
+Messeplatz 7, 9 / Bleichestrasse 12 / Isteinerstrasse 50 128)
+Missionsstrasse 21a 130)
 
-Missionstrasse 42 133)
+Missionstrasse 42 131)
 Mühlenberg 10
 Mühlenberg 12 / St. Alban-Vorstadt 65
 Mühlenberg 18, 20, 22
-Müllheimerstrasse 48 134)
-Müllheimerstrasse 170 - 178 / Horburgstrasse 33 - 49, 53 - 57 / Badenweilerstrasse 34, 44 / Wiesenschanzweg 9 135)
+Müllheimerstrasse 48 132)
+Müllheimerstrasse 170 - 178 / Horburgstrasse 33 - 49, 53 - 57 / Badenweilerstrasse 34, 44 / Wiesenschanzweg 9 133)
 Münchensteinerstrasse 1
-Münchensteinerstrasse 38 136)
+Münchensteinerstrasse 38 134)
 Münsterberg 13
-Münsterberg 15 137)
+Münsterberg 15 135)
 Münsterberg 16
 Münsterplatz 1
 Münsterplatz 2
 Münsterplatz 4, 5
 Münsterplatz 6, 7
 Münsterplatz 8
-Münsterplatz 10, 11 138)
+Münsterplatz 10, 11 136)
 Münsterplatz 12
 Münsterplatz 13
 Münsterplatz 14
@@ -1127,6 +1226,8 @@ Münsterplatz 15
 Münsterplatz 16
 Münsterplatz 17
 Münsterplatz 18
+Münsterplatz 19
+Münsterplatz 20
 
 Anhang 1
 
@@ -1136,10 +1237,9 @@ Reichensteinerhof (Blaues Haus)
 Wendelstörferhof (Weisses Haus)
 Ehrenfelserhof
 Eisenburg
-Museum für Natur- und Völkerkunde 129)
+Museum für Natur- und Völkerkunde 127)
 Pfarrhaus und Sigristenwohnung
-Rundhofhalle 130)
-Isteinerstrasse 50 131)
+Rundhofhalle 129)
 Missionshaus (Gebäudehülle [Fassaden und Dächer], inneres Tragwerk mit Erschliessungsstrukturen [Treppen und Flure] sowie Erdgeschoss des
 Mitteltraktes [ehemaliges Museum, Kapelle mit
 seitlichen Annexräumen])
@@ -1164,35 +1264,35 @@ Schule auf Burg
 Reischacherhof
 Andlauerhof
 Reinacherhof
+Kleiner Rollerhof
+Rollerhof
 
-128) Infolge Parzellenzusammenlegung gilt anstelle der bisherigen Adressen Eisengasse 34 und Marktgasse 21, 23, 25 heute die Adresse Marktplatz 36.
+127)
 
-Siehe im Übrigen auch Fussnote 43.
-
-129) Jetzt Museum der Kulturen.
-
-130) Die Aufrechterhaltung eines zeitgemässen Messebetriebes ist soweit garantiert, als der Charakter des Denkmals gewahrt wird (Fussnote ist Bestand-
-
-teil des Erlasses).
-
-131) RRB vom 24. 4.2007 (wirksam seit 27.5.2007).
-132)
-
+Jetzt Museum der Kulturen.
+RRB vom 24. 4.2007 (wirksam seit 27.5.2007).
+129)
+Die Aufrechterhaltung eines zeitgemässen Messebetriebes ist soweit garantiert, als der Charakter des Denkmals gewahrt wird (Fussnote ist Bestandteil des Erlasses).
+130)
 RRB vom 13.1.2009 (wirksam seit 22.1.2009).
+131)
 RRB vom 5.12.2017 (wirksam seit 14.12.2017). Schutzumfang gemäss Vertrag vom 23. 2. 2017 (einsehbar bei der Kantonalen Denkmalpflege).
-134) RRB vom 15.10.2024 (KB 19.10.2024, P241445). Schutzumfang gemäss Vertrag vom 4.12.2023 (einsehbar bei der Kantonalen Denkmalpflege).
-135) RRB vom 19.10.2021 (in Kraft seit 28.10.2021). Schutzumfang gemäss Vertrag vom 14.5.2021 (einsehbar bei der Kantonalen Denkmalpflege).
-136) RRB vom 17.5.2022 (KB 4.6.2022). Schutzumfang gemäss Vertrag vom 1.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-137) Infolge Parzellenzusammenlegung heute Münsterberg 13.
-138) Geändert durch § 3 Ziff. 50 der Zuständigkeitsverordnung vom 9.12.2008 (wirksam seit 2009, publiziert am 18.3.2009, SG 153.110).
+132)
+RRB vom 15.10.2024 (KB 19.10.2024, P241445). Schutzumfang gemäss Vertrag vom 4.12.2023 (einsehbar bei der Kantonalen Denkmalpflege).
 133)
+RRB vom 19.10.2021 (in Kraft seit 28.10.2021). Schutzumfang gemäss Vertrag vom 14.5.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+134)
+RRB vom 17.5.2022 (KB 4.6.2022). Schutzumfang gemäss Vertrag vom 1.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+135)
+Infolge Parzellenzusammenlegung heute Münsterberg 13.
+136)
+Geändert durch § 3 Ziff. 50 der Zuständigkeitsverordnung vom 9.12.2008 (wirksam seit 2009, publiziert am 18.3.2009, SG 153.110).
+128)
 
 9
 
 Denkmalverzeichnis: Basel
 
-Münsterplatz 19
-Münsterplatz 20
 Nadelberg 1
 Nadelberg 3
 Nadelberg 4 / Stiftsgasse 1
@@ -1200,26 +1300,12 @@ Nadelberg 6, 8
 Nadelberg 10 / Petersgraben 43
 Nadelberg 16
 Nadelberg 24
-Parkweg 21 139)
+Oberwilerstrasse 20 137)
+Parkweg 21 138)
 Pelikanweg 3 - 7 /
-
-Anhang 1
-
-497.300
-
-Kleiner Rollerhof
-Rollerhof
-Zum Reinach
-Zum Rosenfels
-Engelhof
-Schönes Haus und Schöner Hof
-Zerkindenhof
-Bienzsches Haus
-Zur Platte
-
 Birsigstrasse 54 und 74 /
-Tiergartenrain 1 - 5 140)
-Peter Ochs-Strasse 3 141)
+Tiergartenrain 1 - 5 139)
+Peter Ochs-Strasse 3 140)
 Petersgasse 23
 Petersgasse 26
 Petersgasse 34
@@ -1230,26 +1316,37 @@ Petersgasse 44
 Petersgasse 46
 Petersgasse 48
 Petersgasse 50
-Petersgasse 52 / Peterskirchplatz 14 142)
+Petersgasse 52 / Peterskirchplatz 14 141)
 Petersgasse 54
-Petersgraben 19 143)
+Petersgraben 19 142)
 Petersgraben 22
 Petersgraben 43 / Nadelberg 10
 Peterskirchplatz 1 / Kellergässlein 7
 Peterskirchplatz 4 / Totengässlein 10
 Peterskirchplatz 8
-Peterskirchplatz 14 / Petersgasse 52 144)
+Peterskirchplatz 14 / Petersgasse 52 143)
 Petersplatz 10
 Petersplatz 12
 Petersplatz 13
 Petersplatz 14
 Petersplatz 20
-Pfeffergässlein 7 / Schneidergasse 28 145)
-Pfluggässlein 3 146)
+Pfeffergässlein 7 / Schneidergasse 28 144)
+Pfluggässlein 3 145)
 Pilgerstrasse 3
 Pilgerstrasse 5
 Pilgerstrasse 13
-Pilgerstrasse 15
+
+Anhang 1
+
+497.300
+
+Zum Reinach
+Zum Rosenfels
+Engelhof
+Schönes Haus und Schöner Hof
+Zerkindenhof
+Bienzsches Haus
+Zur Platte
 
 Ringelhof
 Zum Steineck
@@ -1277,24 +1374,32 @@ Zum Haupt
 Vorderfassade und Dach
 Vorderfassade und Dach
 Vorderfassade und Dach
-Vorderfassade und Dach
 
-139) RRB vom 23.8.2022 (KB 27.8.2022). Schutzumfang gemäss Vertrag vom 8. 6.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-140)
+137)
 
+RRB vom 29.4.2025 (KB 3.5.2025, P250501). Schutzumfang gemäss dem Vertrag vom 2.9.2024 (einsehbar bei der Kantonalen Denkmalpflege).
+RRB vom 23.8.2022 (KB 27.8.2022). Schutzumfang gemäss Vertrag vom 8. 6.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+139)
 RRB vom 10.5.2022 (KB 14.5.2022). Schutzumfang gemäss Vertrag vom 29.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+140)
 RRB vom 21.12.1993 (rechtskräftig mit Appellationsgerichtsurteil vom 15.11.1996).
-142) Die Adresse Peterskirchplatz 14 redaktionell ergänzt.
-143) RRB vom 15.10.2019 (in Kraft seit 24.10.2019).
-144) Die Adresse Peterskirchplatz 14 redaktionell ergänzt.
-145) RRB vom 13.3.2001 (wirksam seit 12.4.2001).
-146) RRB vom 26.3.2024 (KB 30.3.2024, P240377). Schutzumfang gemäss dem Vertrag vom 24.11.2023 (einsehbar bei der Kanto-nalen Denkmalpflege).
 141)
+Die Adresse Peterskirchplatz 14 redaktionell ergänzt.
+142)
+RRB vom 15.10.2019 (in Kraft seit 24.10.2019).
+143)
+Die Adresse Peterskirchplatz 14 redaktionell ergänzt.
+144)
+RRB vom 13.3.2001 (wirksam seit 12.4.2001).
+145)
+RRB vom 26.3.2024 (KB 30.3.2024, P240377). Schutzumfang gemäss dem Vertrag vom 24.11.2023 (einsehbar bei der Kanto-nalen Denkmalpflege).
+138)
 
 10
 
 Denkmalverzeichnis: Basel
 
+Pilgerstrasse 15
 Pilgerstrasse 17
 Pilgerstrasse 19
 Pilgerstrasse 21
@@ -1309,21 +1414,21 @@ Pilgerstrasse 45
 Rebgasse 16
 Rebgasse 19
 Rebgasse 38
-Reichensteinerstrasse 20 147)
-Rennweg 73 148)
-Reservoirstrasse 174 149)
-Reservoirstrasse 240 150)
-Reverenzgässlein 2 151)
-Reverenzgässlein 8 / Utengasse 48 152)
-Rheingasse 11 153)
-Rheingasse 13 154)
-Rheingasse 15 155)
+Reichensteinerstrasse 20 146)
+Rennweg 73 147)
+Reservoirstrasse 174 148)
+Reservoirstrasse 240 149)
+Reverenzgässlein 2 150)
+Reverenzgässlein 8 / Utengasse 48 151)
+Rheingasse 11 152)
+Rheingasse 13 153)
+Rheingasse 15 154)
 Rheingasse 28 / Ob. Rheinweg 23
-Rheingasse 31 / Utengasse 32 156)
+Rheingasse 31 / Utengasse 32 155)
 Rheingasse 45
-Rheingasse 57 157)
-Rheingasse 70 / Ob. Rheinweg 65 158)
-Rheingasse 72 / Ob. Rheinweg 67 159)
+Rheingasse 57 156)
+Rheingasse 70 / Ob. Rheinweg 65 157)
+Rheingasse 72 / Ob. Rheinweg 67 158)
 Rheinsprung 2
 Rheinsprung 4
 Rheinsprung 6
@@ -1334,12 +1439,12 @@ Rheinsprung 12 / Martinskirchplatz 2, 3
 Rheinsprung 14
 Rheinsprung 16 / Martinsgasse 1
 Rheinsprung 17
-Rheinsprung 18 / Martinsgasse 3, 5
 
 Anhang 1
 
 497.300
 
+Vorderfassade und Dach
 Vorderfassade und Dach
 Vorderfassade und Dach
 Vorderfassade und Dach
@@ -1371,75 +1476,87 @@ Pfarrhaus und Sigristenwohnung
 Zum Brauer
 Reichensteinerhof (Blaues Haus)
 St. Oswald Pfruendhus
-Wendelstörferhof (Weisses Haus)
 
-147) RRB vom 22.10.2019 (in Kraft seit 31.10.2019).
-148)
+146)
 
+RRB vom 22.10.2019 (in Kraft seit 31.10.2019).
 RRB vom 11.1.2011 (wirksam seit 16.1.2011).
-
-149) RRB vom 5.12.1995 (wirksam seit 24.12.1995).
-
-150) RRB vom 24.11.2020 (in Kraft seit 3.12.2020. P201583 + P220923).
-
-151) Infolge Umbau gilt heute anstelle der Adressen Rheingasse 70 / Ob. Rheinweg 65 und Rheingasse 72 / Ob. Rheinweg 67 die Adresse Reverenzgäss-
-
-lein 2.
-
-152) Infolge Umnummerierung gelten heute anstelle der Adresse Utengasse 48 die Adressen Reverenzgässlein 8 / Utengasse 48.
-153) RRB vom 7.6.2011 (wirksam seit 12.6.2011).
-154) RRB vom 7.6.2011 (wirksam seit 12.6.2011).
-155)
-
+148)
+RRB vom 5.12.1995 (wirksam seit 24.12.1995).
+149)
+RRB vom 24.11.2020 (in Kraft seit 3.12.2020. P201583 + P220923).
+150)
+Infolge Umbau gilt heute anstelle der Adressen Rheingasse 70 / Ob. Rheinweg 65 und Rheingasse 72 / Ob. Rheinweg 67 die Adresse Reverenzgässlein 2.
+151)
+Infolge Umnummerierung gelten heute anstelle der Adresse Utengasse 48 die Adressen Reverenzgässlein 8 / Utengasse 48.
+152)
 RRB vom 7.6.2011 (wirksam seit 12.6.2011).
+153)
+RRB vom 7.6.2011 (wirksam seit 12.6.2011).
+154)
+RRB vom 7.6.2011 (wirksam seit 12.6.2011).
+155)
 RRB vom 16.10.2018 (in Kraft seit 25.10.2018).
-157) RRB vom 28.1.2020 (in Kraft seit 6.2.2020).
-158) Infolge Umbau gilt heute anstelle der Adressen Rheingasse 70 / Ob. Rheinweg 65 und Rheingasse 72 / Ob. Rheinweg 67 die Adresse Reverenzgässlein 2.
-159) Infolge Umbau gilt heute anstelle der Adressen Rheingasse 70 / Ob. Rheinweg 65 und Rheingasse 72 / Ob. Rheinweg 67 die Adresse Reverenzgässlein 2.
 156)
+RRB vom 28.1.2020 (in Kraft seit 6.2.2020).
+157)
+Infolge Umbau gilt heute anstelle der Adressen Rheingasse 70 / Ob. Rheinweg 65 und Rheingasse 72 / Ob. Rheinweg 67 die Adresse Reverenzgässlein 2.
+158)
+Infolge Umbau gilt heute anstelle der Adressen Rheingasse 70 / Ob. Rheinweg 65 und Rheingasse 72 / Ob. Rheinweg 67 die Adresse Reverenzgässlein 2.
+147)
 
 11
 
 Denkmalverzeichnis: Basel
 
-Rheinsprung 20 160)
+Rheinsprung 18 / Martinsgasse 3, 5
+Rheinsprung 20 159)
 Rheinsprung 21
 Rheinweg Ob. 23 / Rheingasse 28
-Rheinweg Ob. 65 / Rheingasse 70 161)
-Rheinweg Ob. 67 / Rheingasse 72 162)
+Rheinweg Ob. 65 / Rheingasse 70 160)
+Rheinweg Ob. 67 / Rheingasse 72 161)
 Rheinweg Ob. 95 / Theodorskirchplatz 7
-Rheinweg Unt. 24, 26 /
-
-Anhang 1
-
-497.300
-
-Zur Augenweide
-Augustinerschütte
-Zum Enker
-Zum kleinen Sündenfall
-Zum roten Schneck
-Kartause
-Klingental 17a, 19 Kleines Klingental
-
-Riehenring 135 163)
-Riehenstrasse 57 164)
+Rheinweg Unt. 24, 26 / Klingental 17a, 19
+Riehenring 135 162)
+Riehenstrasse 57 163)
 Riehenstrasse 154
 Riehentorstrasse 14
-Riehentorstrasse 27 165)
-Riehentorstrasse 29 166)
+Riehentorstrasse 27 164)
+Riehentorstrasse 29 165)
 Rittergasse 1 (vormals Münsterhof 1)
-Rittergasse 7, 9, 13, 15, 17 167)
-Rittergasse 10 168)
+Rittergasse 7, 9, 13, 15, 17 166)
+Rittergasse 10 167)
 Rittergasse 12
-Rittergasse 19, 19A 169)
+Rittergasse 19, 19A 168)
 Rittergasse 20
 Rittergasse 21
 Rittergasse 22, 24
 Rittergasse 27
 Rittergasse 29
 Rosentalstrasse 10
+Sägergässlein 2, 4 / Untere Rheingasse 12 169)
+St. Alban-Anlage 50
+St. Alban-Anlage 72 / Sevogelstrasse 26, 28 170)
+St. Alban-Berg 2 - 8
+St. Alban-Graben 5
+St. Alban-Graben 7
+St. Alban-Rheinweg 118 171)
+St. Alban-Tal 30, 32
+St. Alban-Tal 34
+St. Alban-Tal 35
 
+Anhang 1
+
+497.300
+
+Wendelstörferhof (Weisses Haus)
+Zur Augenweide
+Augustinerschütte
+Zum Enker
+Zum kleinen Sündenfall
+Zum roten Schneck
+Kartause
+Kleines Klingental
 Zum Riehenteich
 Zur Sandgrube (Haupthaus mit Dependenzen, soweit sie auf die Riehenstrasse orientiert sind)
 Stehlins Hus
@@ -1457,18 +1574,6 @@ Olsbergerhof
 Deutschordenskapelle
 Abdankungskapelle des ehemaligen Theodorsgottesackers
 
-Sägergässlein 2, 4 /
-Untere Rheingasse 12 170)
-St. Alban-Anlage 50
-St. Alban-Anlage 72 /
-St. Alban-Berg 2 - 8
-St. Alban-Graben 5
-St. Alban-Graben 7
-St. Alban-Rheinweg 118 172)
-St. Alban-Tal 30, 32
-St. Alban-Tal 34
-
-Sevogelstrasse 26, 28 171)
 Pfefferhof
 (vormals St. Alban-Tal 48, 50, 52)
 Antikenmuseum (ehemals Zahnsches Haus)
@@ -1476,41 +1581,52 @@ Domprobstei
 Nord- und Westfassade samt Dach und den zwei
 Salons im Hochparterre
 Heuslersches Haus
+Stegreifmühle
+(vormals St. Alban-Tal 37)
 
-160) RRB vom 13.2.2007 (wirksam seit 18. 2.2007).
-161)
+159)
 
+RRB vom 13.2.2007 (wirksam seit 18. 2.2007).
 Infolge Umbau gilt heute anstelle der Adressen Rheingasse 70 / Ob. Rheinweg 65 und Rheingasse 72 / Ob. Rheinweg 67 die Adresse Reverenzgässlein 2.
-162) Infolge Umbau gilt heute anstelle der Adressen Rheingasse 70 / Ob. Rheinweg 65 und Rheingasse 72 / Ob. Rheinweg 67 die Adresse Reverenzgässlein 2.
-163) RRB vom 16.10.2018 (in Kraft seit 25.10.2018).
-164) RRB vom 6.9.2005 (wirksam seit 2.10.2005).
-165) RRB vom 23.8.1983 (wirksam seit 28.8.1983).
-166) RRB vom 23.8.1983 (wirksam seit 28.8.1983).
-167)
+161)
+Infolge Umbau gilt heute anstelle der Adressen Rheingasse 70 / Ob. Rheinweg 65 und Rheingasse 72 / Ob. Rheinweg 67 die Adresse Reverenzgässlein 2.
+162)
+RRB vom 16.10.2018 (in Kraft seit 25.10.2018).
+163)
+RRB vom 6.9.2005 (wirksam seit 2.10.2005).
+164)
+RRB vom 23.8.1983 (wirksam seit 28.8.1983).
+165)
+RRB vom 23.8.1983 (wirksam seit 28.8.1983).
+166)
 Infolge Umnummerierung gelten heute anstelle der Adresse Rittergasse 17 die Adressen Rittergasse 7, 9, 13, 15 und 17.
-168)
+167)
 Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehört auch die Adresse Bäumleingasse 15.
-169) Infolge Umnummerierung gelten heute anstelle der Adresse Rittergasse 19 die Adressen Rittergasse 19 und 19A.
-170) Schutzumfang gemäss farbig angelegten «Werteplänen» vom Juni 2017 (einsehbar bei der Kantonalen Denkmalpflege). RRB vom 22. 5. 2018 (in
+168)
+Infolge Umnummerierung gelten heute anstelle der Adresse Rittergasse 19 die Adressen Rittergasse 19 und 19A.
+169)
+Schutzumfang gemäss farbig angelegten «Werteplänen» vom Juni 2017 (einsehbar bei der Kantonalen Denkmalpflege). RRB vom 22. 5. 2018 (in
 Kraft seit 31.5.2018).
-171) RRB vom 24.9.2024 (KB 28.9.2024, P241381). Schutzumfang gemäss Vertrag von 16.1.2024 (einsehbar bei der kantonalen Denkmalpflege).
-172) RRB vom 27.4.2010 (wirksam seit 6.5.2010).
+170)
+RRB vom 24.9.2024 (KB 28.9.2024, P241381). Schutzumfang gemäss Vertrag von 16.1.2024 (einsehbar bei der kantonalen Denkmalpflege).
+171)
+RRB vom 27.4.2010 (wirksam seit 6.5.2010).
+160)
 
 12
 
 Denkmalverzeichnis: Basel
 
-St. Alban-Tal 35
 St. Alban-Tal 37
 St. Alban-Tal 44, 46
 St. Alban-Vorstadt 5
-St. Alban-Vorstadt 14 173)
-St. Alban-Vorstadt 16 174)
+St. Alban-Vorstadt 14 172)
+St. Alban-Vorstadt 16 173)
 St. Alban-Vorstadt 17
 St. Alban-Vorstadt 19
 St. Alban-Vorstadt 21
 St. Alban-Vorstadt 23
-St. Alban-Vorstadt 24 175)
+St. Alban-Vorstadt 24 174)
 
 St. Alban-Vorstadt 25
 St. Alban-Vorstadt 30, 32
@@ -1521,8 +1637,8 @@ St. Alban-Vorstadt 65 / Mühlenberg 12
 St. Alban-Vorstadt 69, 71
 St. Alban-Vorstadt 82, 84
 St. Jakobs-Strasse 41
-St. Jakobs-Strasse 185 177)
-St. Jakobs-Strasse 200 178)
+St. Jakobs-Strasse 185 176)
+St. Jakobs-Strasse 200 177)
 St. Jakobs-Strasse 351
 St. Jakobs-Strasse 355
 St. Jakobs-Strasse 357
@@ -1533,18 +1649,16 @@ St. Johanns-Vorstadt 9
 St. Johanns-Vorstadt 15, 17
 St. Johanns-Vorstadt 23
 St. Johanns-Vorstadt 27
-St. Johanns-Vorstadt 29 179)
+St. Johanns-Vorstadt 29 178)
 St. Johanns-Vorstadt 31
 St. Johanns-Vorstadt 32
 St. Johanns-Vorstadt 33
-St. Johanns-Vorstadt 41 /
+St. Johanns-Vorstadt 41 / Schanzenstrasse 4, 6 10 180) 181)
 
 Anhang 1
 
 497.300
 
-Stegreifmühle
-(vormals St. Alban-Tal 37)
 Gallizianmühle (Papiermuseum)
 (vormals St. Alban-Tal 35)
 Schindelhof (vormals Zum neuen Bau)
@@ -1554,9 +1668,9 @@ Zum Geist
 Zur Fortuna
 Zum Zank
 Zur schwarzen Pfanne
-Gebäudeäusseres am Strassen- und Hoftrakt, Inneres im Trakt an der Strasse vom Erdgeschoss bis und
-mit 3. Obergeschoss
-Rheinhof (Gesundheitsdepartement) 176)
+Gebäudeäusseres am Strassen- und Hoftrakt, Inneres im Trakt an der Strasse vom Erdgeschoss
+bis und mit 3. Obergeschoss
+Rheinhof (Gesundheitsdepartement) 175)
 Wildensteinerhof (Löwenbergerhof)
 Gesellschaftshaus Zum hohen Dolder
 Schöneck
@@ -1574,61 +1688,67 @@ Zem guldin Horn
 Erlacherhof
 Zur Bannwartshütte
 Formonterhof
-Gesellschaftshaus zur Mägd 180)
+Gesellschaftshaus zur Mägd 179)
 Inneres Klösterli
 Zum kleinen Johanniter
 St. Antonierhof (strassenseitige Fassade und Dach)
-Schanzenstrasse 4, 6 - 10 181) 182)
 
-173) RRB vom 21.9.2004 (wirksam seit 30.9.2004).
-174) RRB vom 21.9.2004 (wirksam seit 30.9.2004).
+172)
 
-175) RRB vom 19.10.2004 (wirksam seit 21.11.2004).
-
-176) Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21.6.2005
-
+RRB vom 21.9.2004 (wirksam seit 30.9.2004).
+RRB vom 21.9.2004 (wirksam seit 30.9.2004).
+174)
+RRB vom 19.10.2004 (wirksam seit 21.11.2004).
+175)
+Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21.6.2005
 (wirksam seit 1.7.2005).
+176)
 RRB vom 9.5.2023 (KB 13.5.2023, P230611).
-178) RRB vom 19.10.2021 (in Kraft seit 28.10.2021). Schutzumfang gemäss Vertrag vom 26.2.2020 (einsehbar bei der Kantonalen Denkmalpflege).
-179) RRB vom 13.8.2019 (in Kraft seit 26.8.2019).
-180) Name des Hauses redaktionell ergänzt.
-181) RRB vom 22.2.2022 (KB 26.2.2022). Schutzumfang gemäss Vertrag vom 16.12.2021 (einsehbar bei der Kantonalen Denkmalpflege).
-182) RRB vom 25.4.2017 (KB 29.4.2017), geändert durch RRB vom 22.2.2022 (KB 26.2.2022).
 177)
+RRB vom 19.10.2021 (in Kraft seit 28.10.2021). Schutzumfang gemäss Vertrag vom 26.2.2020 (einsehbar bei der Kantonalen Denkmalpflege).
+178)
+RRB vom 13.8.2019 (in Kraft seit 26.8.2019).
+179)
+Name des Hauses redaktionell ergänzt.
+180)
+RRB vom 22.2.2022 (KB 26.2.2022). Schutzumfang gemäss Vertrag vom 16.12.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+181)
+RRB vom 25.4.2017 (KB 29.4.2017), geändert durch RRB vom 22.2.2022 (KB 26.2.2022).
+173)
 
 13
 
 Denkmalverzeichnis: Basel
 
-St. Johanns-Vorstadt 48 183)
+St. Johanns-Vorstadt 48 182)
 St. Johanns-Vorstadt 98
 St. Johanns-Vorstadt 106
-Schaffhauserrheinweg 55 184)
-Schaffhauserrheinweg 63 185)
-Schaffhauserrheinweg 125 / Grenzacherstrasse 124 186)
+Schaffhauserrheinweg 55 183)
+Schaffhauserrheinweg 63 184)
+Schaffhauserrheinweg 125 / Grenzacherstrasse 124 185)
 Schanzenstrasse 4, 6 - 10 /
-St. Johanns-Vorstadt 41 187) 188)
-Schertlingasse 16 189)
-Schertlingasse 26 190)
+St. Johanns-Vorstadt 41 186) 187)
+Schertlingasse 16 188)
+ten, strassenseitige Räume im 1. Obergeschoss
+Schertlingasse 26 189)
 Schlüsselberg 3 / Stapfelberg 2, 4
 Schlüsselberg 5
 Schlüsselberg 14
 Schlüsselberg 17
-Schneidergasse 28 / Pfeffergässlein 7191)
-Schützenmattstrasse 49 192)
-Schützenmattstrasse 51 193)
-Schützenmattstrasse 53 194)
-Schützenmattstrasse 55 195)
+Schneidergasse 28 / Pfeffergässlein 7190)
+Schützenmattstrasse 49 191)
+Schützenmattstrasse 51 192)
+Schützenmattstrasse 53 193)
+Schützenmattstrasse 55 194)
 Schützenmattstrasse 56
-Schwarzwaldallee 200 196)
+Schwarzwaldallee 200 195)
 
-Sevogelstrasse 26, 28 / St. Alban-Anlage 72 197)
-Sevogelstrasse 81 198)
+Sevogelstrasse 26, 28 / St. Alban-Anlage 72 196)
+Sevogelstrasse 81 197)
+Socinstrasse 8 198)
 Socinstrasse 32
 Socinstrasse 35 199)
 Socinstrasse 37 200)
-Sommergasse 41201)
-Spalenberg 2
 
 Anhang 1
 
@@ -1637,8 +1757,8 @@ Anhang 1
 Wappen der Familie Sürlin
 ehemaliger Polizeiposten
 
-Fassade mit strassenseitiger Dachfläche, Vorgarten,
-strassenseitige Räume im 1. Obergeschoss
+Fassade mit strassenseitiger Dachfläche, Vorgar-
+
 Zum Venedig / Zum Fälkli
 Zum weissen Bär
 Zur Mücke
@@ -1648,51 +1768,64 @@ Haus einschliesslich Vorgarteneinfriedung
 Haus einschliesslich Vorgarteneinfriedung und
 rückwärtigem Gartenpavillon
 Haus einschliesslich Vorgarteneinfriedung und
-rückwärtiger Gartenhalle
+rückwärtigem Gartenpavillon
 Haus einschliesslich Vorgarteneinfriedung
 Feuerschützenhaus
-Badischer Bahnhof (Fassaden, Dächer, Schalterhalle, Oberlichtgang, Restauration I. und II. Klasse,
-Warteraum I. und II. Klasse, Restauration III.
-Klasse, Gang zu den Fürstenzimmern, Vorraum,
-erstes Fürstenzimmer, zweites Fürstenzimmer, Riehen-Durchgang, Diensträume der Bahnbauinspektion, Gang, Dienstgebäude, Speisesaal 1. Stock)
+Badischer Bahnhof (Fassaden, Dächer, Schalterhalle, Oberlichtgang, Restauration I. und II.
+Klasse, Warteraum I. und II. Klasse, Restauration
+III. Klasse, Gang zu den Fürstenzimmern, Vorraum, erstes Fürstenzimmer, zweites Fürstenzimmer, Riehen-Durchgang, Diensträume der Bahnbauinspektion, Gang, Dienstgebäude, Speisesaal
+1. Stock)
 
 Fassaden, Dächer, inkl. Remise
 Wohnhaus einschliesslich Tordurchfahrt
 einschliesslich Tordurchfahrt
-Hauszeichen Zer Gens
 
-183) RRB vom 12.11.2024 (KB 16.11.2024, P241444). Schutzumfang gemäss Vertrag vom 6.6.2024 (einsehbar bei der Kantonalen Denkmalpflege).
+182)
 
-184) RRB vom 23.4.2024 (KB 27.4.2024, P240374). Schutzumfang gemäss Vertrag vom 28.11.2023 (einsehbar bei der Kantonalen Denkmalpflege).
-185) RRB vom 28.1.2020 (in Kraft seit 6.2.2020).
-
-186) RRB vom 21.6.2022 (KB 25.6.2022). Schutzumfang gemäss Vertrag vom 27.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-187)
-
+RRB vom 12.11.2024 (KB 16.11.2024, P241444). Schutzumfang gemäss Vertrag vom 6.6.2024 (einsehbar bei der Kantonalen Denkmalpflege).
+RRB vom 23.4.2024 (KB 27.4.2024, P240374). Schutzumfang gemäss Vertrag vom 28.11.2023 (einsehbar bei der Kantonalen Denkmalpflege).
+RRB vom 28.1.2020 (in Kraft seit 6.2.2020).
+185)
+RRB vom 21.6.2022 (KB 25.6.2022). Schutzumfang gemäss Vertrag vom 27.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+186)
 RRB vom 22.2.2022 (KB 26.2.2022). Schutzumfang gemäss Vertrag vom 16.12.2021 (einsehbar bei der Kantonalen Denkmalpflege).
-
-188) RRB vom 25.4.2017 (KB 29.4.2017), geändert durch RRB vom 22.2.2022 (KB 26.2.2022).
-189) RRB vom 6.11.2001 (wirksam seit 18.11.2001).
-190) RRB vom 6.11.2001 (wirksam seit 18.11.2001).
-191) RRB vom 13.3.2001 (wirksam seit 12.4.2001).
-192) RRB vom 5.6.2001 (wirksam seit 24.6.2001).
-193) RRB vom 5.6.2001 (wirksam seit 24.6.2001).
-194) RRB vom 5.6.2001 (wirksam seit 24.6.2001).
-195)
-
+187)
+RRB vom 25.4.2017 (KB 29.4.2017), geändert durch RRB vom 22.2.2022 (KB 26.2.2022).
+188)
+RRB vom 6.11.2001 (wirksam seit 18.11.2001).
+189)
+RRB vom 6.11.2001 (wirksam seit 18.11.2001).
+190)
+RRB vom 13.3.2001 (wirksam seit 12.4.2001).
+191)
 RRB vom 5.6.2001 (wirksam seit 24.6.2001).
+192)
+RRB vom 5.6.2001 (wirksam seit 24.6.2001).
+193)
+RRB vom 5.6.2001 (wirksam seit 24.6.2001).
+194)
+RRB vom 5.6.2001 (wirksam seit 24.6.2001).
+195)
 RRB vom 9.4.1991 und Appellationsgerichtsurteil vom 24.1.1992 (bestätigt durch Bundesgerichtsurteil vom 2.11.1994).
-197) RRB vom 24.9.2024 (KB 28.9.2024, P241381). Schutzumfang gemäss Vertrag von 16.1.2024 (einsehbar bei der kantonalen Denkmalpflege).
-198) RRB vom 22.2.2022 (KB 26.2.2022). Schutzumfang gemäss Vertrag vom 27.12.2021 (einsehbar bei der kantonalen Denkmalpflege).
-199) RRB vom 15.3.2005 (wirksam seit 24.3.2005).
-200) RRB vom 15.3.2005 (wirksam seit 24. 3. 2005).
-201) RRB vom 7.6.2022 (KB 11.6.2022). Schutzumfang gemäss Vertrag vom 28.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
 196)
+RRB vom 24.9.2024 (KB 28.9.2024, P241381). Schutzumfang gemäss Vertrag von 16.1.2024 (einsehbar bei der kantonalen Denkmalpflege).
+197)
+RRB vom 22.2.2022 (KB 26.2.2022). Schutzumfang gemäss Vertrag vom 27.12.2021 (einsehbar bei der kantonalen Denkmalpflege).
+198)
+RRB vom 29.4.2025 (KB 3.5.2025, P250500). Schutzumfang gemäss Vertrag vom 28.6.2024 (einsehbar bei der Kantonalen Denkmalpflege).
+199)
+RRB vom 15.3.2005 (wirksam seit 24.3.2005).
+200)
+RRB vom 15.3.2005 (wirksam seit 24. 3. 2005).
+183)
+184)
 
 14
 
 Denkmalverzeichnis: Basel
 
+Sommergasse 41201)
+Spalenberg 2
 Spalenberg 9 202)
 Spalenberg 11 203)
 Spalenberg 12
@@ -1706,7 +1839,6 @@ Spalenvorstadt 23 207)
 Spalenvorstadt 30
 Spalenvorstadt 45
 Speiserstrasse 98 208)
-tenfassaden, Dächer)
 Spitalstrasse 21 209)
 
 Spitalstrasse 22
@@ -1722,6 +1854,7 @@ Anhang 1
 
 497.300
 
+Hauszeichen Zer Gens
 Zum Dolder
 Zum Dolder
 Spalenhof
@@ -1731,9 +1864,14 @@ ehemals Gesellschaftshaus zur Krähe
 Mueshus mit dem Schwibbogen zur Vesalgasse
 Krugsches Fideikommisshaus
 Alter Salmen
-Haus «zum neuen Singer» (Vorder-, Hinter-, SeiKlinikum 1 (ohne OP-Trakt West bzw. Neubau des
-Frauenspitals) Die Unterschutzstellung des Klinikums 1 umfasst Fassaden und Dächer, die architektonische Struktur der Eingangshalle, des Haupttreppenhauses inkl. Vorplätze, der Hörsäle mit Studentenhalle und, soweit als möglich, die künstlerische
-Ausstattung.
+Haus «zum neuen Singer» (Vorder-, Hinter-, Seitenfassaden, Dächer)
+Klinikum 1 (ohne OP-Trakt West bzw. Neubau
+des Frauenspitals) Die Unterschutzstellung des
+Klinikums 1 umfasst Fassaden und Dächer, die
+architektonische Struktur der Eingangshalle, des
+Haupttreppenhauses inkl. Vorplätze, der Hörsäle
+mit Studentenhalle und, soweit als möglich, die
+künstlerische Ausstattung.
 Faeschsches Haus
 Singerhaus
 Zum hohen Pfeiler
@@ -1741,34 +1879,50 @@ Stadthaus
 
 Urs Graf-Haus
 
-202) Infolge Parzellenzusammenlegung gilt anstelle der bisherigen Adresse Spalenberg 11 heute die Adresse Spalenberg 9.
+201)
 
-203) Infolge Parzellenzusammenlegung gilt anstelle der bisherigen Adresse Spalenberg 11 heute die Adresse Spalenberg 9.
-204) RRB vom 3.6.2008 (wirksam seit 8.6.2008).
-205) RRB vom 3.6.2008 (wirksam seit 8.6.2008).
-
-206) RRB vom 7.1.2025 (KB 11.1.2025, P241866). Schutzumfang gemäss Vertrag vom 2.7.2024 (einsehbar bei der Kantonalen Denkmalpflege).
-207) RRB vom 6.12.2022 (KB 10.12.2022), Schutzumfang gemäss Vertrag vom 5.11.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-208) RRB vom 13.8.1991 (wirksam seit 18.8.1991).
-
-209) RRB vom 22.12.2009 (wirksam seit 31.12.2009). Ergänzung der Eintragung durch RRB vom 8.2.2011 (wirksam seit 13.2.2011).
+RRB vom 7.6.2022 (KB 11.6.2022). Schutzumfang gemäss Vertrag vom 28.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+Infolge Parzellenzusammenlegung gilt anstelle der bisherigen Adresse Spalenberg 11 heute die Adresse Spalenberg 9.
+203)
+Infolge Parzellenzusammenlegung gilt anstelle der bisherigen Adresse Spalenberg 11 heute die Adresse Spalenberg 9.
+204)
+RRB vom 3.6.2008 (wirksam seit 8.6.2008).
+205)
+RRB vom 3.6.2008 (wirksam seit 8.6.2008).
+206)
+RRB vom 7.1.2025 (KB 11.1.2025, P241866). Schutzumfang gemäss Vertrag vom 2.7.2024 (einsehbar bei der Kantonalen Denkmalpflege).
+207)
+RRB vom 6.12.2022 (KB 10.12.2022), Schutzumfang gemäss Vertrag vom 5.11.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+208)
+RRB vom 13.8.1991 (wirksam seit 18.8.1991).
+209)
+RRB vom 22.12.2009 (wirksam seit 31.12.2009). Ergänzung der Eintragung durch RRB vom 8.2.2011 (wirksam seit 13.2.2011).
 210)
-
 Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
-Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
+Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise
+Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
-211) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
-Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
+211)
+Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
+Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise
+Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
-212) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
-Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
+212)
+Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
+Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise
+Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
-213) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
-Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
+213)
+Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
+Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise
+Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
-214) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
-Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
+214)
+Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
+Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise
+Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses). Redaktioneller Nachtrag: Die Unterschutzstellung umfasst die Gesamtanlage; dazu gehört auch die Adresse Marktgasse 14 (Doppeladresse).
+202)
 
 15
 
@@ -1786,13 +1940,16 @@ Viaduktstrasse 8, 10, 12, 14 /
 Innere Margarethenstrasse 25, 27, 29 220)
 Steinenvorstadt 4
 Steinenvorstadt 6
-Steinenvorstadt 55 221)
+Steinenvorstadt 16 - 18 / Steinenbachgässlein 11 - 13 221)
+Steinenvorstadt 20 / Steinenbachgässlein 15 222)
+Steinenvorstadt 22 / Steinenbachgässlein 17 223)
+Steinenvorstadt 55 224)
 
 Stiftsgasse 1 / Nadelberg 4
-Strassburgerallee 5222)
+Strassburgerallee 5225)
 Theodorskirchplatz 7 / Oberer Rheinweg 95
 Tiergartenrain 1 - 5 / Birsigstrasse 54
-und 74 / Pelikanweg 3 - 7 223)
+und 74 / Pelikanweg 3 - 7 226)
 Totengässlein 3
 Totengässlein 6 / Stadthausgasse 13
 Totengässlein 9, 11
@@ -1801,11 +1958,7 @@ Totengässlein 15
 Totengässlein 17
 Totentanz 2
 Totentanz 17, 18
-Türkheimerstrasse 17 224) 225)
-Untere Rheingasse 12 / Sägergässlein 2, 4 226)
-Unterer Batterieweg 125, 127, 129 227)
-Utengasse 11, 13
-Utengasse 31
+Türkheimerstrasse 17 227) 228)
 
 Anhang 1
 
@@ -1819,6 +1972,7 @@ Markthalle
 
 Zum schwarzen Widder
 Zum schwarzen Rad
+
 Theater Küchlin (umfassend die Fassade zur Steinenvorstadt und den grossen Kinosaal, ausgenommen den Bühnenturm und den Bühnenbereich hinter dem Vorhang)
 Engelhof
 Kartause
@@ -1833,50 +1987,67 @@ Hebels Geburtshaus
 Bockstecherhof
 Südlicher Hof samt angrenzender Bebauung
 
-Zum Silberberg
-Zur Himmelspforte
+215)
 
-215) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
-
-Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
+Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
+Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise
+Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
-216) Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
-Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
+216)
+Schutz der Fassaden mit der Massgabe, dass die Erdgeschosspartien, die nicht mehr die ursprüngliche Gestaltung aufweisen, unter gebührender
+Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise
+Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
-217) RRB vom 6.12.2005 (wirksam seit 12.2.2006).
-218) RRB vom 18. 4.2023 (KB 22. 4.2023). Schutzumfang gemäss Vertrag vom 9. 3.2023 (einsehbar bei der Kantonalen Denkmalpflege).
-219) Die Adresse Steinenberg 2 redaktionell ergänzt.
-220) RRB vom 29.6.2010 (wirksam seit 4.7.2010).
-221) RRB vom 23.3.1993 (wirksam seit 28.3.1993), geändert durch RRB vom 18.3.2003 (wirksam seit 27.3.2003).
-222) RRB vom 7.6.2022 (KB 11.6.2022). Schutzumfang gemäss Vertrag vom 28.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-223) RRB vom 10. 5.2022 (KB 14. 5.2022). Schutzumfang gemäss Vertrag vom 29. 4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+217)
+RRB vom 6.12.2005 (wirksam seit 12.2.2006).
+218)
+RRB vom 18. 4.2023 (KB 22. 4.2023). Schutzumfang gemäss Vertrag vom 9. 3.2023 (einsehbar bei der Kantonalen Denkmalpflege).
+219)
+Die Adresse Steinenberg 2 redaktionell ergänzt.
+220)
+RRB vom 29.6.2010 (wirksam seit 4.7.2010).
+221)
+RRB vom 30.06.2026 (KB 04.07.2026, P260397). Schutzumfang gemäss RRB vom 30.06.2026.
+222)
+RRB vom 30.06.2026 (KB 04.07.2026, P260397). Schutzumfang gemäss RRB vom 30.06.2026.
+223)
+RRB vom 30.06.2026 (KB 04.07.2026, P260397). Schutzumfang gemäss RRB vom 30.06.2026.
 224)
-RRB vom 11. 5.2021 (KB 15. 5.2021). Schutzumfang gemäss Vertrag vom 18. 3.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+RRB vom 23.3.1993 (wirksam seit 28.3.1993), geändert durch RRB vom 18.3.2003 (wirksam seit 27.3.2003).
 225)
+RRB vom 7.6.2022 (KB 11.6.2022). Schutzumfang gemäss Vertrag vom 28.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+226)
+RRB vom 10. 5.2022 (KB 14. 5.2022). Schutzumfang gemäss Vertrag vom 29. 4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+227)
+RRB vom 11. 5.2021 (KB 15. 5.2021). Schutzumfang gemäss Vertrag vom 18. 3.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+228)
 RRB vom 17. 1.2023 (KB 21. 1.2023). Schutzumfang gemäss Zusatzvereinbarung vom 16.12.2022 zum Vertrag vom 18. 3.2021 (einsehbar bei der
-Kantonalen Denkmalpflege).
-226) Schutzumfang gemäss farbig angelegten «Werteplänen» vom Juni 2017 (einsehbar bei der Kantonalen Denkmalpflege). RRB vom 22.5.2018 (in
-Kraft seit 31.5.2018).
-227) RRB vom 26. 3.2024 (KB 30. 3.2024, P240380). Schutzumfang gemäss den Verträgen vom 9. 5.2024, 4. 5.2024 und 9. 5.2024 (einsehbar bei der
 Kantonalen Denkmalpflege).
 
 16
 
 Denkmalverzeichnis: Basel
 
-Utengasse 32 / Rheingasse 31228)
-Utengasse 48 / Reverenzgässlein 8 229)
+Untere Rheingasse 12 / Sägergässlein 2, 4 229)
+Unterer Batterieweg 125, 127, 129 230)
+Utengasse 11, 13
+Utengasse 31
+Utengasse 32 / Rheingasse 31231)
+Utengasse 48 / Reverenzgässlein 8 232)
 Utengasse 50
-Viaduktstrasse 8, 10, 12, 14 / Steinentorberg 20, 26, 28, 30 / Innere Margarethenstrasse 25, 27, 29 230)
-Webergasse 25 231)
+Viaduktstrasse 8, 10, 12, 14 / Steinentorberg 20, 26, 28, 30 / Innere Margarethenstrasse 25, 27, 29 233)
+Webergasse 25 234)
 Webergasse 27
 Weilerweg 1
 Wiesenschanzweg 9 / Müllheimerstrasse 170 - 178 / Horburgstrasse 33 - 49,
-53 - 57 / Badenweilerstrasse 34, 44 232)
+53 - 57 / Badenweilerstrasse 34, 44 235)
 
 Anhang 1
 
 497.300
+
+Zum Silberberg
+Zur Himmelspforte
 
 Jos des Zimmermanns Hus
 
@@ -1932,21 +2103,29 @@ Weberbrunnen
 Caritasbrunnen Waisenhaus
 
 Archäologische Denkmäler
-Voltaplatz (Osthälfte) 233)
-
-228)
+Voltaplatz (Osthälfte) 236)
 
 Basel Gasfabrik
 
+229)
+
+Schutzumfang gemäss farbig angelegten «Werteplänen» vom Juni 2017 (einsehbar bei der Kantonalen Denkmalpflege). RRB vom 22.5.2018 (in
+Kraft seit 31.5.2018).
+230)
+RRB vom 26. 3.2024 (KB 30. 3.2024, P240380). Schutzumfang gemäss den Verträgen vom 9. 5.2024, 4. 5.2024 und 9. 5.2024 (einsehbar bei der
+Kantonalen Denkmalpflege).
+231)
 RRB vom 16.10.2018 (in Kraft seit 25.10.2018).
-
-229) Infolge Umnummerierung gelten heute anstelle der Adresse Utengasse 48 die Adressen Reverenzgässlein 8/Utengasse 48.
-230) RRB vom 29.6.2010 (wirksam seit 4.7.2010).
-
-231) RRB vom 17.8.2004 (wirksam seit 29.8.2004).
-
-232) RRB vom 19.10.2021 (in Kraft seit 28.10.2021). Schutzumfang gemäss Vertrag vom 14 5.2021 (einsehbar bei der Kantonalen Denkmalpflege).
-233) RRB vom 14.8.2007 (wirksam seit 19.8.2007).
+232)
+Infolge Umnummerierung gelten heute anstelle der Adresse Utengasse 48 die Adressen Reverenzgässlein 8/Utengasse 48.
+233)
+RRB vom 29.6.2010 (wirksam seit 4.7.2010).
+234)
+RRB vom 17.8.2004 (wirksam seit 29.8.2004).
+235)
+RRB vom 19.10.2021 (in Kraft seit 28.10.2021). Schutzumfang gemäss Vertrag vom 14 5.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+236)
+RRB vom 14.8.2007 (wirksam seit 19.8.2007).
 
 17
 
@@ -2106,158 +2285,51 @@ RRB vom 30.3.2021 (KB 3.4.2021). Schutzumfang gemäss Vertrag vom 29.1.2021 (ein
 
 2
 
-Denkmalverzeichnis: Riehen
+Denkmalverzeichnis: Bettingen
 
-Anhang 2
+Anhang 3
 
 497.300
 
-Anhang 2: Denkmalverzeichnis Riehen 1)
-2. Riehen
-Kirchen 2)
-Dorfkirche
-St. Franziskuskirche
+Anhang 3: Denkmalverzeichnis Bettingen
+3. Bettingen
+Kirchen 1)
+Kirche St. Chrischona
 
-Kirchplatz 1
-Äussere Baselstrasse 170 3)
+Chrischonarain 215
 
 Profanbauten
-Äussere Baselstrasse 13 4)
-Äussere Baselstrasse 389, 391, 391A, 393
-(vormals: Basel, Riehenstrasse 394)
-Am Hang 11 6) 7)
-Bachtelenweg 5 - 9 8)
-Bahnhofstrasse 48 9)
-Baselstrasse 24
-Baselstrasse 30
-Baselstrasse 34
-Baselstrasse 61, 65
-Baselstrasse 71, 73, 77 10)
-Bettingerstrasse 97 11)
-Bettingerstrasse 121
-Burgstrasse 165 12)
-Dinkelbergstrasse 20 13)
-Grendelgasse 77 14)
-Hackbergstrasse 29 15)
-Hellring 3 - 9
-(vormals: Bettingerstrasse 127, 129)
-Höhenstrasse 15 16)
-Inzlingerstrasse 301 17)
-Kirchplatz 5, 7 / Kirchstrasse 20, 20a
+Brohegasse 4, 6
+Brunnengasse 8 2)
+Brunnengasse 12 3)
+Chrischonarain 210 4)
+Jägerweg 5, 7
+Lindenplatz 8 5)
+Lindenplatz 12 6)
+Linsbergweg 15 7)
+Obere Dorfstrasse 22
+Steinengasse 5 8)
+Talweg 5
 
-Cagliostro-Pavillon des Glöcklihofs
-Bäumlihof oder Klein-Riehen
-(alte Bauten einschl. Hauptgebäude 5) des Bäumlihofgutes)
-Iselin-Weber-Park
-Wohnhaus mit Einfriedungsmauer und nördlich benachbartem Schopf
-Neues Wettsteinhaus
-Wettsteinhaus (Spielzeug- und Dorfmuseum)
-De Barysches Landgut
-Haus «Zum Tschäck»
-Wenkenhof
+Baslerhof
 
-Mattenhof
+Eben-Ezer-Halle
 
-Kleiner Wenkenhof
-(mit 2 Linden)
-Meierhof
+1) Kirchen: Bezüglich der Subventionierung der Kirchengebäude als geschichtliche Kunstdenkmäler gemäss Kirchengesetz siehe Kirchenverordnung
 
-1)
-
-Doppeladressen sind unter beiden Strassennamen aufgeführt.
-Kirchen: Bezüglich der Subventionierung der Kirchengebäude als geschichtliche Kunstdenkmäler gemäss Kirchengesetz siehe Kirchenverordnung
 vom 13.12.1994 (SG 190.110).
-3) RRB vom 5.3.1996 (wirksam seit 10.3.1996).
+Infolge Umnummerierung gilt heute anstelle der Adresse Brunnengasse 8 die Adresse Lindenplatz 8.
+Infolge Umnummerierung gilt heute anstelle der Adresse Brunnengasse 12 die Adresse Lindenplatz 12.
 4)
-Infolge Umnummerierung gilt heute anstelle der Adresse Äussere Baselstrasse 1 die Adresse Äussere Baselstrasse 13.
-5) Hauptgebäude aufgenommen durch RRB vom 11.10.1983 (wirksam seit 19.10.1983).
-6) Schutzumfang gemäss Vertrag vom 13.9.2021 (einsehbar bei der Kantonalen Denkmalpflege).
-7) RRB vom 30.11.2021 (rechtskräftig seit 14.12.2021).
-8) RRB vom 24.9.2024 (KB 28.9.2024, P241383). Schutzumfang gemäss Vertrag vom 22.5.2024 (einsehbar bei der Kantonalen Denkmalpflege).
-9) RRB vom 22.2.2011 (wirksam seit 27.2.2011).
-10)
-RRB vom 6. 1. 2026 (KB 10. 1. 2026, P252040). Schutzumfang gemäss Vertrag vom 20.5.2025 (einsehbar bei der Kantonalen Denkmalpflege).
-11) RRB vom 3.12.1991 (wirksam seit 19.12.1991).
-12) RRB vom 12.1.2021 (KB 16.1.2021). Schutzumfang gemäss Vertrag vom 22.1.2020 (einsehbar bei der Kantonalen Denkmalpflege).
-13) RRB vom 12.6.2007 (wirksam seit 21.6.2007).
-14) RRB vom 16.2.1993 (wirksam seit 21.2.1993).
-15)
-RRB vom 21.12.1993 (wirksam seit 30.12.1993).
-16) RRB vom 26.11.2024 (KB 30.11.2024, P241670). Schutzumfang gemäss Vertrag vom 24.4.2024 (einsehbar bei der Kantonalen Denkmalpflege).
-17) Gestützt auf § 41 der Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch sind die beiden zum Baudenkmal gehörenden
-Linden ausdrücklich geschützt. Diese sind zu erhalten und vor jeder Beschädigung zu schützen. Allfällige Massnahmen, welche den Bestand, die
-Gesundheit oder das Wachstum der beiden geschützten Bäume beeinträchtigen können, unterliegen der Bewilligung des Regierungsrates (Fussnote
-ist Bestandteil des Erlasses).
+RRB vom 18.10.1994 (wirksam seit 23.10.1994).
+5)
+Infolge Umnummerierung gilt heute anstelle der Adresse Brunnengasse 8 die Adresse Lindenplatz 8.
+6) Infolge Umnummerierung gilt heute anstelle der Adresse Brunnengasse 12 die Adresse Lindenplatz 12.
+7)
+RRB vom 26. 3.2024 (KB 30. 3.2024, P240376). Schutzumfang gemäss dem Vertrag vom 29. 8.2023 (einsehbar bei der Kantonalen Denkmalpflege).
+8)
+RRB vom 9.8.2011 (wirksam seit 14.8.2011).
 2)
+3)
 
 1
-
-Denkmalverzeichnis: Riehen
-
-Kirchstrasse 1
-Kirchstrasse 8
-Kirchstrasse 13
-Kirchstrasse 20, 20a / Kirchplatz 5, 7
-Martinsrain 10 18)
-Mohrhaldenstrasse 133 19)
-Mooshaldeweg 5 20)
-Oberdorfstrasse 4 21)
-Oberdorfstrasse 10
-Oberdorfstrasse 20 / Schützengasse 51
-Obere Wenkenhofstrasse 29 22)
-Rössligasse 7 23)
-Rössligasse 19 24)
-Rössligasse 20 25)
-Rössligasse 67
-Sandreuterweg 44 26)
-Schlipfweg 22 27)
-Schlossgasse 2328)
-Schnitterweg 40 29)
-Schützengasse 51 / Oberdorfstrasse 20
-Vierjuchartenweg 24 30)
-Waltersgrabenweg 21 31)
-Wenkenstrasse 39 32)
-Wenkenstrasse 81 33)
-
-Anhang 2
-
-497.300
-
-Klösterli
-Landvogtei
-Meierhof
-
-Diakonissenanstalt, Stamm- und Mutterhaus
-
-(Vorder-, Hinter-, Seitenfassaden, Dach)
-Le Grandsches Landgut
-(einschliesslich der in Naturstein ausgeführten Gartenstützmauern, Gartentreppen und Gartenwege)
-
-Diakonissenanstalt, Stamm- und Mutterhaus
-
-Mohrhalde
-
-18)
-
-RRB vom 13.08.2024 (KB 17.8.2024, P241043).
-RRB vom 15.10.2019 (in Kraft seit 24.10.2019).
-20) RRB vom 12.6.2007 (wirksam seit 21.6.2007).
-21) RRB vom 23.8.1983 (wirksam seit 28.8.1983).
-22) RRB vom 28.11.1989 (wirksam seit 3.12.1989).
-23) RRB vom 18.10.2005 (wirksam seit 27.10.2005).
-24) RRB vom 20.3.1990 (wirksam seit 25.3.1990).
-25)
-RRB vom 21.10.1986 (wirksam seit 26.10.1986).
-26) RRB vom 12.7.2005. Mit Appellationsgerichtsurteil vom 13.6.2006 wurde die Fussnote («Schutz des Äusseren und des Inneren mit der Massgabe,
-dass die Liegenschaft aus Sicht des Denkmalschutzes gemäss Baugesuch Nr. 9006629 vom 2. Juli 2004 des Bauinspektorats des Kantons BaselStadt erweitert werden darf») aufgehoben.
-27) RRB vom 8.1.2002 (wirksam seit 24.1.2002).
-28)
-RRB vom 30.3.2021 (KB 3.4.2021). Schutzumfang gemäss Vertrag vom 29.1.2021 (einsehbar bei der Kantonalen Denkmalpflege).
-29) RRB vom 12.6.2007 (wirksam seit 21.6.2007).
-30) RRB vom 20.1.2009 (wirksam seit 29.1.2009).
-31) RRB vom 12.6.2007 (wirksam seit 21.6.2007).
-32) RRB vom 11.9.1984 (rechtskräftig mit Appellationsgerichtsurteil vom 31.5.1985).
-33) RRB vom 12.6.2007 (wirksam seit 21.6.2007).
-19)
-
-2
