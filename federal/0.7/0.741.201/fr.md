@@ -4,8 +4,8 @@ sr: "0.741.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/604_604_604"
 title: "Accord européen du 1<sup>er</sup> mai 1971 complétant la Convention sur la signalisation routière ouverte à la signature à Vienne le 8 novembre 1968 (avec annexe)"
 lang: "fr"
-version: "2023-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20230621/fr/xml/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20230621-fr-xml-12.xml"
+version: "2026-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20260710/fr/xml/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20260710-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 décembre 1991
 
 Entré en vigueur pour la Suisse le 11 décembre 1992
 
-(État le 21 juin 2023)
+(État le 10 juillet 2026)
 
 Les Parties contractantes,
 
@@ -504,9 +504,9 @@ Légende des couleurs
 
 [Bild] =orange
 
-Champ d’application le 21 juin 2023
+Champ d’application le 10 juillet 2026
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 6 juin | 2005 A | 6 juin | 2006 |
 | Allemagne* | 3 août | 1978 | 3 août | 1979 |
@@ -516,13 +516,13 @@ Champ d’application le 21 juin 2023
 | Belgique | 16 novembre | 1988 | 16 novembre | 1989 |
 | Bosnie et Herzégovine | 12 janvier | 1994 S | 6 mars | 1992 |
 | Bulgarie* | 28 décembre | 1978 A | 28 décembre | 1979 |
-| Chypre* | 16 août | 2016 A | 16 août | 2017 |
+| Chypre* ** | 16 août | 2016 A | 16 août | 2017 |
 | Danemark* | 3 novembre | 1986 | 3 novembre | 1987 |
 | Estonie* | 30 novembre | 1993 A | 30 novembre | 1994 |
 | Finlande* | 1<sup>er</sup> avril | 1985 | 1<sup>er</sup> avril | 1986 |
 | France* | 16 janvier | 1974 | 3 août | 1979 |
 | Géorgie | 15 mai | 2001 A | 15 mai | 2002 |
-| Grèce | 18 décembre | 1986 A | 18 décembre | 1987 |
+| Grèce** | 18 décembre | 1986 A | 18 décembre | 1987 |
 | Hongrie* | 16 mars | 1976 | 3 août | 1979 |
 | Italie | 7 février | 1997 A | 7 février | 1998 |
 | Kazakhstan | 7 juin | 2011 A | 7 juin | 2012 |
@@ -545,22 +545,21 @@ Champ d’application le 21 juin 2023
 | Turkménistan | 31 août | 2020 A | 31 août | 2021 |
 | Turquie* | 17 mai | 2023 A | 17 mai | 2024 |
 | Ukraine* | 30 décembre | 1974 A | 3 août | 1979 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne |  |  |  |  |
-| <sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Réserves et déclarations
 
 **Suisse**
 
-# Ad ch. 9 de l’annexe (art.10, par.6, de la convention)
+Ad ch. 9 de l’annexe (art. 10, par. 6, de la convention)
 
 La Suisse se réserve de prévoir dans sa législation nationale, pour présignaler le signal B, 2<sup>a</sup>, un signal identique complété par un panneau additionnel du modèle H, 1, conformément à l’annexe 1 section H.
 
-# Ad ch.9<sup>bis</sup> et 22 de l’annexe (art.13<sup>bis</sup> et annexe 1, section E, sous-section II, par.7, de la Convention)
+Ad ch. 9<sup>bis</sup> et 22 de l’annexe (art. 13<sup>bis</sup> et annexe 1, section E, sous-section II, par. 7, de la Convention)
 
 La Suisse ne se considère pas liée par les ch. 9<sup>bis</sup> et 22 de l’annexe.
 
-# Ad ch.12 de l’annexe (art.24, par.2, de la convention)
+Ad ch. 12 de l’annexe (art. 24, par. 2, de la convention)
 
 La Suisse se réserve de prévoir, dans sa législation nationale, le système tricolore pour les signaux lumineux destinés aux piétons, conformément à l’art.24, par. 2, de la convention.
 

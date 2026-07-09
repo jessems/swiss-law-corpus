@@ -4,8 +4,8 @@ sr: "0.741.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/604_604_604"
 title: "Europäisches Zusatzübereinkommen vom 1. Mai 1971 zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2023-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20230621/de/xml/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20230621-de-xml-12.xml"
+version: "2026-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20260710/de/xml/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20260710-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 21. Juni 2023)
+(Stand am 10. Juli 2026)
 
 Die Vertragsparteien,
 
@@ -509,9 +509,9 @@ Farblegende
 
 [Bild]= orange
 
-Geltungsbereich am 21. Juni 2023
+Geltungsbereich am 10. Juli 2026
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 6. Juni | 2005 B | 6. Juni | 2006 |
 | Aserbaidschan* | 11. Juli | 2011 B | 11. Juli | 2012 |
@@ -525,7 +525,7 @@ Geltungsbereich am 21. Juni 2023
 | Finnland* | 1. April | 1985 | 1. April | 1986 |
 | Frankreich* | 16. Januar | 1974 | 3. August | 1979 |
 | Georgien | 15. Mai | 2001 B | 15. Mai | 2002 |
-| Griechenland | 18. Dezember | 1986 B | 18. Dezember | 1987 |
+| Griechenland** | 18. Dezember | 1986 B | 18. Dezember | 1987 |
 | Italien | 7. Februar | 1997 B | 7. Februar | 1998 |
 | Kasachstan | 7. Juni | 2011 B | 7. Juni | 2012 |
 | Lettland | 20. November | 2001 B | 20. November | 2002 |
@@ -549,14 +549,12 @@ Geltungsbereich am 21. Juni 2023
 | Turkmenistan | 31. August | 2020 B | 31. August | 2021 |
 | Ukraine* | 30. Dezember | 1974 B | 3. August | 1979 |
 | Ungarn* | 16. März | 1976 | 3. August | 1979 |
-| Zypern* | 16. August | 2016 B | 16. August | 2017 |
-| * Vorbehalte und Erklärungen |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
+| Zypern* ** | 16. August | 2016 B | 16. August | 2017 |
+| * Vorbehalte und Erklärungen** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
-# Vorbehalte und Erklärungen
+Vorbehalte und Erklärungen
 
-Schweiz
+**Schweiz**
 
 Zu Ziffer 9 des Anhangs (Artikel 10 Absatz 6 des Übereinkommens)
 
