@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/872"
 title: "Accord multilatéral du 28 août 2025 entre autorités compétentes portant sur l’échange de la Déclaration d’information Global Anti-Base Erosion"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/872/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2025-872-20260101-fr-xml.xml"
+version: "2026-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/872/20260710/fr/xml/fedlex-data-admin-ch-eli-cc-2025-872-20260710-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,13 @@ Texte original
 
 Accord multilatéral <br>entre autorités compétentes portant sur l’échange de la Déclaration d’information *Global Anti-Base Erosion*
 
-Conclu le 28 août 2025<br>Appliqué provisoirement dès le 1<sup>er</sup> janvier 2026
+Conclu le 28 août 2025
 
-(État le 1<sup>er</sup> janvier 2026)
+Appliqué provisoirement dès le 1<sup>er</sup> janvier 2026
+
+Approuvé par l’Assemblée fédérale le 20 mars 2026[^1]<br>Entré en vigueur pour la Suisse le 10 juillet 2026[^2]
+
+(État le 10 juillet 2026)
 
 Considérant que les Juridictions des signataires de l’Accord multilatéral entre autorités compétentes portant sur l’échange de la Déclaration d’information GloBE (l’«Accord») sont des Parties à la Convention concernant l’assistance administrative mutuelle en matière fiscale ou à la Convention concernant l’assistance administrative mutuelle en matière fiscale telle que modifiée par le Protocole portant modification de la Convention concernant l’assistance administrative mutuelle en matière fiscale (conjointement la «Convention»; individuellement la «Convention originale» ou la «Convention modifiée» respectivement) ou des territoires couverts par cette Convention,
 
@@ -154,3 +158,36 @@ Sauf disposition contraire contenue dans le présent Accord, le Secrétariat de 
 Fait en français et en anglais, les deux textes faisant également foi.
 
 (Suivent les signatures)
+
+Champ d’application le 10 juillet 2026
+
+La Suisse est liée par les dispositions de l’Accord multilatéral entre autorités compétentes concernant l’échange de la Déclaration d’information *Global Anti-Base**Erosion* à l’égard des États et territoires suivants en vertu de la section 8, par. 2 de cet accord:
+
+|  | Effectif dès le |
+|---|---|
+| Afrique du Sud | 1<sup>er</sup> janvier 2024 |
+| Australie | 1<sup>er</sup> janvier 2024 |
+| Autriche | 1<sup>er</sup> janvier 2024 |
+| Canada | 1<sup>er</sup> janvier 2024 |
+| Corée (Sud) | 1<sup>er</sup> janvier 2024 |
+| Croatie | 1<sup>er</sup> janvier 2024 |
+| Danemark | 1<sup>er</sup> janvier 2024 |
+| Espagne | 1<sup>er</sup> janvier 2024 |
+| Finlande | 1<sup>er</sup> janvier 2024 |
+| Gibraltar | 1<sup>er</sup> janvier 2024 |
+| Hong Kong (Chine) | 1<sup>er</sup> janvier 2024 |
+| Hongrie | 1<sup>er</sup> janvier 2024 |
+| Irlande | 1<sup>er</sup> janvier 2024 |
+| Italie | 1<sup>er</sup> janvier 2024 |
+| Japon | 1<sup>er</sup> janvier 2024 |
+| Liechtenstein | 1<sup>er</sup> janvier 2024 |
+| Luxembourg | 1<sup>er</sup> janvier 2024 |
+| Norvège | 1<sup>er</sup> janvier 2024 |
+| Pays-Bas | 1<sup>er</sup> janvier 2024 |
+| Slovaquie | 1<sup>er</sup> janvier 2024 |
+| Royaume-Uni | 1<sup>er</sup> janvier 2024 |
+| Slovénie | 1<sup>er</sup> janvier 2024 |
+| Suède | 1<sup>er</sup> janvier 2024 |
+
+[^1]: Art. 1, al. 1, de l’AF du 20 mars 2026 (RO 2026 645; FF 2025 2928)
+[^2]: RO 2026 396
