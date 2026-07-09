@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/872"
 title: "Multilaterale Vereinbarung vom 28. August 2025 der zuständigen Behörden über den Austausch von Global-Anti-Base-Erosion-Erklärungen"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/872/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2025-872-20260101-de-xml.xml"
+version: "2026-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/872/20260710/de/xml/fedlex-data-admin-ch-eli-cc-2025-872-20260710-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ AS **2025** 872
 
 Multilaterale Vereinbarung <br>der zuständigen Behörden über den Austausch von *Global**‑Anti-Base-Erosion-*Erklärungen
 
-Abgeschlossen am 28. August 2025 <br>Vorläufig angewandt ab dem 1. Januar 2026
+Abgeschlossen am 28. August 2025 <br>Vorläufig angewandt ab dem 1. Januar 2026 <br>Von der Bundesversammlung genehmigt am 20. März 2026[^1]<br>In Kraft getreten für die Schweiz am 10. Juli 2026[^2]
 
-(Stand am 1. Januar 2026)
+(Stand am 10. Juli 2026)
 
 In der Erwägung, dass die Staaten der Unterzeichner der Multilateralen Vereinbarung der zuständigen Behörden über den Austausch von *Global-Anti-Base-Erosion*-Erklärungen («Vereinbarung») Vertragsparteien des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen oder des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen in der durch das Protokoll geänderten Fassung (zusammen «Amtshilfeübereinkommen», einzeln «ursprüngliches Amtshilfeübereinkommen» beziehungsweise «geändertes Amtshilfeübereinkommen») oder darunterfallende Hoheitsgebiete sind;
 
@@ -64,7 +64,7 @@ sind die zuständigen Behörden wie folgt übereingekommen:
 
 - a) Der Ausdruck «Staat» bedeutet ein Land oder Hoheitsgebiet, für welches das Amtshilfeübereinkommen nach dem ursprünglichen oder dem geänderten Amtshilfeübereinkommen in Kraft oder wirksam ist, entweder durch Unterzeichnung und Ratifikation nach Artikel 28 oder durch räumliche Erstreckung nach Artikel 29, und das ein Unterzeichner dieser Vereinbarung ist.
 - b) Der Ausdruck «zuständige Behörde» bedeutet für den jeweiligen Staat die in Anlage B des Amtshilfeübereinkommens aufgeführten Personen und Behörden.
-- c) Der Ausdruck «GloBE-Erklärung» bedeutet die Erklärung, die von einer obersten Muttergesellschaft, einer beauftragten einreichenden Einheit, einer beauftragten inländischen Einheit oder einer Geschäftseinheit nach dem innerstaatlichen Recht, den innerstaatlichen Vorschriften und/oder den innerstaatlichen Verfahren des Staates eingereicht wird, in dem die betreffende Einheit belegen ist, und die formal und inhaltlich der vom *Inclusive Frame**work on Base Erosion and Profit Shifting* der OECD und der G20 genehmigten standardisierten GloBE‑Erklärung entspricht.
+- c) Der Ausdruck «GloBE-Erklärung» bedeutet die Erklärung, die von einer obersten Muttergesellschaft, einer beauftragten einreichenden Einheit, einer beauftragten inländischen Einheit oder einer Geschäftseinheit nach dem innerstaatlichen Recht, den innerstaatlichen Vorschriften und/oder den innerstaatlichen Verfahren des Staates eingereicht wird, in dem die betreffende Einheit belegen ist, und die formal und inhaltlich der vom *Inclusive Framework on Base Erosion and Profit Shifting* der OECD und der G20 genehmigten standardisierten GloBE‑Erklärung entspricht.
 - d) Der Ausdruck «allgemeiner Abschnitt» bedeutet den Abschnitt der GloBE-Erklärung, der allgemeine Informationen zur multinationalen Unternehmensgruppe als Ganzes einschliesslich ihrer Unternehmensstruktur und einer kurzen Zusammenfassung der GloBE‑Informationen enthält und der mit Abschnitt 1 der vom *Inclusive Framework on Base Erosion and Profit Shifting*der OECD und der G20 genehmigten GloBE-Erklärung übereinstimmt.
 - e) Der Ausdruck «staatsbezogene Abschnitte» bedeutet die Abschnitte der GloBE-Erklärung, die in Bezug auf jeden Staat, in dem die multinationale Unternehmensgruppe tätig ist, Informationen zur genauen Anwendung der GloBE-Vorschriften und der QDMTT enthalten und die mit den Abschnitten 2 und 3 der vom *Inclusive Framework on Base Erosion and Profit Shifting*der OECD und der G20 genehmigten GloBE-Erklärung übereinstimmen.
 - f)
@@ -79,7 +79,7 @@ sind die zuständigen Behörden wie folgt übereingekommen:
 - k) Der Ausdruck «wirksame Vereinbarung» bedeutet in Bezug auf zwei zuständige Behörden, dass beide zuständigen Behörden diese Vereinbarung unterzeichnet haben und die erste zuständige Behörde dem Sekretariat des Koordinierungsgremiums die Notifikation nach Abschnitt 8 Absatz 1 Buchstabe a übermittelt hat, in der unter anderem der Staat der anderen zuständigen Behörde aufgeführt ist, und die andere zuständige Behörde dem Sekretariat des Koordinierungsgremiums die Notifikation nach Abschnitt 8 Absatz 1 Buchstabe b übermittelt hat, in der unter anderem der Staat der ersten zuständigen Behörde aufgeführt ist.
 - l) Der Ausdruck «QDMTT-Staat» bedeutet einen Staat, der lediglich eine QDMTT eingeführt hat.
 
-2. Jeder[^1] grossgeschriebene und in dieser Vereinbarung nicht definierte Ausdruck hat die Bedeutung, die ihm zum jeweiligen Zeitpunkt nach dem Recht des die Vereinbarung anwendenden Staates zukommt, wobei diese Bedeutung mit der in den GloBE-Vorschriften festgelegten Bedeutung übereinstimmt. Jeder in dieser Vereinbarung oder in den GloBE-Vorschriften nicht definierte Ausdruck hat, sofern der Zusammenhang nichts anderes erfordert und die zuständigen Behörden sich nicht (im Rahmen ihres innerstaatlichen Rechts) auf eine gemeinsame Bedeutung einigen, die Bedeutung, die ihm zum jeweiligen Zeitpunkt nach dem Recht des diese Vereinbarung anwendenden Staates zukommt, wobei die Bedeutung nach dem in diesem Staat geltenden Steuerrecht einer Bedeutung vorgeht, die dem Ausdruck nach dem sonstigen Recht dieses Staates zukommt.
+2. Jeder[^3] grossgeschriebene und in dieser Vereinbarung nicht definierte Ausdruck hat die Bedeutung, die ihm zum jeweiligen Zeitpunkt nach dem Recht des die Vereinbarung anwendenden Staates zukommt, wobei diese Bedeutung mit der in den GloBE-Vorschriften festgelegten Bedeutung übereinstimmt. Jeder in dieser Vereinbarung oder in den GloBE-Vorschriften nicht definierte Ausdruck hat, sofern der Zusammenhang nichts anderes erfordert und die zuständigen Behörden sich nicht (im Rahmen ihres innerstaatlichen Rechts) auf eine gemeinsame Bedeutung einigen, die Bedeutung, die ihm zum jeweiligen Zeitpunkt nach dem Recht des diese Vereinbarung anwendenden Staates zukommt, wobei die Bedeutung nach dem in diesem Staat geltenden Steuerrecht einer Bedeutung vorgeht, die dem Ausdruck nach dem sonstigen Recht dieses Staates zukommt.
 
 # Abschnitt 2: Austausch von Informationen aus GloBE-Erklärungen
 
@@ -155,4 +155,36 @@ Geschehen in englischer und französischer Sprache, wobei jeder Wortlaut gleiche
 
 (Es folgen die Unterschriften)
 
-[^1]: In der englischen und französischen Fassung.
+Geltungsbereich am 10. Juli 2026
+
+Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung über den Austausch von *Global-Anti-Base-Erosion*-Erklärungen in Bezug auf die folgenden Staaten und Gebiete gebunden, gemäss Abschnitt 8 Absatz 2 dieser Vereinbarung:
+
+|  | Wirksam ab |
+|---|---|
+| Australien | 1. Januar 2024 |
+| Dänemark | 1. Januar 2024 |
+| Finnland | 1. Januar 2024 |
+| Gibraltar | 1. Januar 2024 |
+| Hongkong (China) | 1. Januar 2024 |
+| Irland | 1. Januar 2024 |
+| Italien | 1. Januar 2024 |
+| Japan | 1. Januar 2024 |
+| Kanada | 1. Januar 2024 |
+| Korea (Süd-) | 1. Januar 2024 |
+| Kroatien | 1. Januar 2024 |
+| Liechtenstein | 1. Januar 2024 |
+| Luxemburg | 1. Januar 2024 |
+| Niederlande | 1. Januar 2024 |
+| Norwegen | 1. Januar 2024 |
+| Österreich | 1. Januar 2024 |
+| Schweden | 1. Januar 2024 |
+| Slowakei | 1. Januar 2024 |
+| Slowenien | 1. Januar 2024 |
+| Spanien | 1. Januar 2024 |
+| Südafrika | 1. Januar 2024 |
+| Ungarn | 1. Januar 2024 |
+| Vereinigtes Königreich | 1. Januar 2024 |
+
+[^1]: Art. 1 Abs. 1 des BB vom 20. März 2026 (AS 2026 645)
+[^2]: AS 2026 396
+[^3]: In der englischen und französischen Fassung.
