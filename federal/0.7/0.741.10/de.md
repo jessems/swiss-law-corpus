@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Übereinkommen vom 8. November 1968 über den Strassenverkehr (mit Anhängen)"
 lang: "de"
-version: "2025-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20250209/de/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20250209-de-xml-1.xml"
+version: "2026-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20260710/de/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20260710-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1993** 402; BBl **1978** I 1440
 
 Abgeschlossen in Wien am 8. November 1968 <br>Von der Bundesversammlung genehmigt am 15. Dezember 1978[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991 <br>In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 9. Februar 2025)
+(Stand am 10. Juli 2026)
 
 **Vorbemerkung**
 
@@ -163,9 +163,9 @@ Die Anhänge zu diesem Übereinkommen, nämlich:
 
 <sup>5.</sup> Die Vertragsparteien sind gehalten, zum internationalen Verkehr in ihrem Hoheitsgebiet die Fahrräder und die Motorfahrräder zuzulassen, welche den in Kapitel V festgelegten technischen Bedingungen entsprechen und deren Führer ihren ordentlichen Wohnsitz im Hoheitsgebiet einer anderen Vertragspartei haben. Eine Vertragspartei kann nicht verlangen, dass die Führer von Fahrrädern oder Motorfahrrädern im internationalen Verkehr Besitzer eines Führerscheins sind; jedoch können die Vertragsparteien, die nach Artikel 54 Absatz 2 eine Erklärung abgegeben haben, welche die Motorfahrräder den Krafträdern gleichstellt, von den Führern von Motorfahrrädern im internationalen Verkehr einen Führerschein verlangen.
 
-5.<sup>bis</sup>Die Vertragsparteien ergreifen die erforderlichen Massnahmen, damit insbesondere in den Schulen in allen Stufen ein systematischer und fortlaufender Verkehrssicherheitsunterricht erteilt wird.[^14]
+5<sup>bis</sup>. Die Vertragsparteien ergreifen die erforderlichen Massnahmen, damit insbesondere in den Schulen in allen Stufen ein systematischer und fortlaufender Verkehrssicherheitsunterricht erteilt wird.[^14]
 
-5.<sup>ter</sup>In allen Fällen, in denen der Fahrunterricht für Fahrschüler durch professionelle Fahrschulen erteilt wird, müssen die innerstaatlichen Rechtsvorschriften Mindestanforderungen in Bezug auf die bisherige Tätigkeit und die berufliche Qualifikation der mit der Erteilung des Fahrunterrichts beauftragten Personen festlegen.[^15]
+5<sup>ter</sup>. In allen Fällen, in denen der Fahrunterricht für Fahrschüler durch professionelle Fahrschulen erteilt wird, müssen die innerstaatlichen Rechtsvorschriften Mindestanforderungen in Bezug auf die bisherige Tätigkeit und die berufliche Qualifikation der mit der Erteilung des Fahrunterrichts beauftragten Personen festlegen.[^15]
 
 <sup>6.</sup> Die Vertragsparteien sind verpflichtet, jeder darum ersuchenden Vertragspartei die notwendigen Auskünfte zur Ermittlung der Person zu geben, auf deren Namen ein Kraftfahrzeug (Art. 1 Bst. p) oder ein mit einem solchen Fahrzeug verbundener Anhänger in ihrem Hoheitsgebiet zugelassen ist, wenn aus dem vorgelegten Ersuchen hervorgeht, dass dieses Fahrzeug im Hoheitsgebiet der ersuchenden Vertragspartei in einen schweren Unfall verwickelt war oder der Fahrer dieses Fahrzeugs einen schwerwiegenden Verstoss gegen die Strassenverkehrsordnung begangen hat, der schwere Strafen oder einen Entzug der Fahrerlaubnis nach sich ziehen kann.[^16]
 
@@ -772,7 +772,7 @@ Die Wirkung dieses Artikels ist auf das Hoheitsgebiet der Vertragspartei begrenz
 - b) Dieses Zeichen kann entweder unabhängig vom Kennzeichen angebracht oder ein Bestandteil desselben sein.
 - c) Wenn das Unterscheidungszeichen Bestandteil des Kennzeichens ist, muss es auch auf dem vorderen Kennzeichen angebracht sein, sofern ein solches vorgeschrieben ist.[^103]
 
-2. Jeder Anhänger, der mit einem Kraftfahrzeug verbunden ist und nach Artikel 36 dieses Übereinkommens an der Rückseite ein Kennzeichen führen muss, hat hinten auch das Unterscheidungszeichen des Staates, wo dieses Kennzeichen ausgegeben worden ist, zu führen, entweder unabhängig vom Kennzeichen oder als Bestandteil desselben.[^104] Dieser Absatz gilt auch, wenn der Anhänger in einem anderen Staat als dem Zulassungsstaat des Kraftfahrzeuges (Art. 1 Bst. p), mit dem er verbunden ist, zugelassen ist; ist der Anhänger nicht zugelassen, so muss er hinten das Unterscheidungszeichen des Staates führen, in dem das Zugfahrzeug zugelassen ist, ausser wenn er in diesem Staat verkehrt.
+<sup>2.</sup> Jeder Anhänger, der mit einem Kraftfahrzeug verbunden ist und nach Artikel 36 dieses Übereinkommens an der Rückseite ein Kennzeichen führen muss, hat hinten auch das Unterscheidungszeichen des Staates, wo dieses Kennzeichen ausgegeben worden ist, zu führen, entweder unabhängig vom Kennzeichen oder als Bestandteil desselben.[^104] Dieser Absatz gilt auch, wenn der Anhänger in einem anderen Staat als dem Zulassungsstaat des Kraftfahrzeuges (Art. 1 Bst. p), mit dem er verbunden ist, zugelassen ist; ist der Anhänger nicht zugelassen, so muss er hinten das Unterscheidungszeichen des Staates führen, in dem das Zugfahrzeug zugelassen ist, ausser wenn er in diesem Staat verkehrt.
 
 <sup>3.</sup> Ausgestaltung und Anbringung des Unterscheidungszeichens bzw. seine Einbeziehung in das Kennzeichen müssen den in Anhang 2 und 3 festgelegten Anforderungen genügen.[^105]
 
@@ -996,7 +996,7 @@ Anhang 1
 
 # Abweichungen von der Verpflichtung zur Zulassung <br>von Kraftfahrzeugen (Artikel 1 Buchstabe p) und Anhängern <br>zum internationalen Verkehr
 
-1. Die Vertragsparteien brauchen in ihrem Hoheitsgebiet Kraftfahrzeuge (Art. 1 Bst. p), Anhänger und miteinander verbundene Fahrzeuge, deren Gesamtmasse, Achslasten oder Abmessungen die in ihren innerstaatlichen Rechtsvorschriften für die in ihrem Hoheitsgebiet zugelassenen Fahrzeuge festgesetzten Grenzen übersteigen, zum internationalen Verkehr nicht zuzulassen. Die Vertragsparteien, in deren Hoheitsgebiet sich Schwerfahrzeuge im internationalen Verkehr befinden, bemühen sich, regionale Vereinbarungen abzuschliessen, um den Fahrzeugen und den miteinander verbundenen Fahrzeugen, deren Masse und Masse die in diesen Vereinbarungen festgelegten Werte nicht übersteigen, im internationalen Verkehr die Benutzung der Strassen des Gebietes, mit Ausnahme der Nebenstrassen, zu gestatten.
+1. Die Vertragsparteien brauchen in ihrem Hoheitsgebiet Kraftfahrzeuge (Art. 1 Bst. p), Anhänger und miteinander verbundene Fahrzeuge, deren Gesamtmasse, Achslasten oder Abmessungen die in ihren innerstaatlichen Rechtsvorschriften für die in ihrem Hoheitsgebiet zugelassenen Fahrzeuge festgesetzten Grenzen übersteigen, zum internationalen Verkehr nicht zuzulassen. Die Vertragsparteien, in deren Hoheitsgebiet sich Schwerfahrzeuge im internationalen Verkehr befinden, bemühen sich, regionale Vereinbarungen abzuschliessen, um den Fahrzeugen und den miteinander verbundenen Fahrzeugen, deren Masse und Masse die in diesen Vereinbarungen festgelegten Werte nicht übersteigen, im internationalen Verkehr die Benutzung der Strassen des Gebietes, mit Ausnahme der Nebenstrassen, zu gestatten.
 
 2. Für die Anwendung des Absatzes 1 gilt nicht als Überschreitung der höchsten zulässigen Breite das Hinausragen:
 
@@ -1006,21 +1006,21 @@ Anhang 1
 - d) der seitlichen Fahrtrichtungsanzeiger und der Begrenzungsleuchten, wenn das Hinausragen nicht mehr als einige Zentimeter beträgt;
 - e) der an der Ladung angebrachten Zollsiegel und der Schutz‑ und Befestigungsvorrichtungen für diese Zollsiegel.
 
-3. Die Vertragsparteien brauchen in ihrem Hoheitsgebiet die nachstehend genannten miteinander verbundenen Fahrzeuge, soweit als ihre innerstaatlichen Rechtsvorschriften den Verkehr solcher miteinander verbundenen Fahrzeuge verbieten, nicht zum internationalen Verkehr zuzulassen:
+3. Die Vertragsparteien brauchen in ihrem Hoheitsgebiet die nachstehend genannten miteinander verbundenen Fahrzeuge, soweit als ihre innerstaatlichen Rechtsvorschriften den Verkehr solcher miteinander verbundenen Fahrzeuge verbieten, nicht zum internationalen Verkehr zuzulassen:
 
 - a) Krafträder mit Anhängern;
 - b) miteinander verbundene Fahrzeuge bestehend aus einem Kraftfahrzeug (Art. 1 Bst. p) und mehreren Anhängern;
 - c) Sattelkraftfahrzeuge zur Personenbeförderung.
 
-4. Die Vertragsparteien brauchen in ihrem Hoheitsgebiet keine Kraftfahrzeuge (Art. 1 Bst. p) und Anhänger zum internationalen Verkehr zuzulassen, denen nach Absatz 60 des Anhangs 5 Ausnahmen zugestanden worden sind.
+4. Die Vertragsparteien brauchen in ihrem Hoheitsgebiet keine Kraftfahrzeuge (Art. 1 Bst. p) und Anhänger zum internationalen Verkehr zuzulassen, denen nach Absatz 60 des Anhangs 5 Ausnahmen zugestanden worden sind.
 
-5. Die Vertragsparteien brauchen in ihrem Hoheitsgebiet keine Motorfahrräder und Krafträder zum internationalen Verkehr zuzulassen, deren Führer und Beifahrer keinen Schutzhelm tragen.
+5. Die Vertragsparteien brauchen in ihrem Hoheitsgebiet keine Motorfahrräder und Krafträder zum internationalen Verkehr zuzulassen, deren Führer und Beifahrer keinen Schutzhelm tragen.
 
-6. Die Vertragsparteien können die Zulassung aller Kraftfahrzeuge (Art. 1 Bst. p) mit Ausnahme zweirädriger Motorfahrräder oder zweirädriger Krafträder ohne Beiwagen zum internationalen Verkehr in ihrem Hoheitsgebiet von der Mitführung einer Vorrichtung nach Absatz 56 des Anhangs 5 abhängig machen, die dazu dient, im Falle eines Haltens auf der Fahrbahn auf die durch das haltende Fahrzeug bestehende Gefahr hinzuweisen.
+6. Die Vertragsparteien können die Zulassung aller Kraftfahrzeuge (Art. 1 Bst. p) mit Ausnahme zweirädriger Motorfahrräder oder zweirädriger Krafträder ohne Beiwagen zum internationalen Verkehr in ihrem Hoheitsgebiet von der Mitführung einer Vorrichtung nach Absatz 56 des Anhangs 5 abhängig machen, die dazu dient, im Falle eines Haltens auf der Fahrbahn auf die durch das haltende Fahrzeug bestehende Gefahr hinzuweisen.
 
-7. Die Vertragsparteien können die Zulassung von Kraftfahrzeugen (Art. 1 Bst. p), deren höchste zulässige Gesamtmasse 3500 kg (7700 Pfund) übersteigt, zum internationalen Verkehr auf bestimmten schwierigen Strassen oder in bestimmten Gegenden ihres Hoheitsgebietes mit schwierigem Gelände davon abhängig machen, dass diese den durch ihre innerstaatlichen Rechtsvorschriften für die Zulassung der von ihnen zugelassenen Fahrzeugen der gleichen höchsten zulässigen Gesamtmasse zum Verkehr auf diesen Strassen oder in diesen Gegenden bestimmten Sondervorschriften entsprechen.
+7. Die Vertragsparteien können die Zulassung von Kraftfahrzeugen (Art. 1 Bst. p), deren höchste zulässige Gesamtmasse 3500 kg (7700 Pfund) übersteigt, zum internationalen Verkehr auf bestimmten schwierigen Strassen oder in bestimmten Gegenden ihres Hoheitsgebietes mit schwierigem Gelände davon abhängig machen, dass diese den durch ihre innerstaatlichen Rechtsvorschriften für die Zulassung der von ihnen zugelassenen Fahrzeugen der gleichen höchsten zulässigen Gesamtmasse zum Verkehr auf diesen Strassen oder in diesen Gegenden bestimmten Sondervorschriften entsprechen.
 
-7<sup>bis</sup>. …[^127]
+7<sup>bis</sup>. …[^127]
 
 8. Die Vertragsparteien brauchen in ihrem Hoheitsgebiet keine Kraftfahrzeuge zum internationalen Verkehr zuzulassen, die mit Scheinwerfern für asymmetrisches Abblendlicht versehen sind, wenn deren Einstellung nicht der Verkehrsrichtung in ihrem Lande entspricht.
 
@@ -1032,7 +1032,7 @@ Anhang 2
 
 1. Das in den Artikeln 35 und 36 erwähnte Kennzeichen muss sich entweder aus Ziffern oder aus Buchstaben oder aus Ziffern und Buchstaben zusammensetzen. Es sind arabische Ziffern und lateinische grosse Buchstaben zu verwenden. Andere Ziffern oder Buchstaben sind zulässig, wenn das Kennzeichen in arabischen Ziffern und lateinischen grossen Buchstaben wiederholt wird.
 
-2. Das Kennzeichen muss so ausgestaltet und angebracht sein, dass es am Tage bei klarem Wetter und stehendem Fahrzeug auf mindestens 40 m (130 Fuss) für einen in der Verlängerung der Fahrzeuglängsachse stehenden Beobachter lesbar ist; die Vertragsparteien können jedoch bei den von ihnen zugelassenen Fahrzeugen diese Mindestentfernung für die Lesbarkeit bei Krafträdern und bei besonderen Kraftfahrzeugarten herabsetzen, bei denen es schwierig wäre, Kennzeichen in solcher Grösse anzubringen, dass sie noch aus 40 m (130 Fuss) Entfernung lesbar sind.
+2. Das Kennzeichen muss so ausgestaltet und angebracht sein, dass es am Tage bei klarem Wetter und stehendem Fahrzeug auf mindestens 40 m (130 Fuss) für einen in der Verlängerung der Fahrzeuglängsachse stehenden Beobachter lesbar ist; die Vertragsparteien können jedoch bei den von ihnen zugelassenen Fahrzeugen diese Mindestentfernung für die Lesbarkeit bei Krafträdern und bei besonderen Kraftfahrzeugarten herabsetzen, bei denen es schwierig wäre, Kennzeichen in solcher Grösse anzubringen, dass sie noch aus 40 m (130 Fuss) Entfernung lesbar sind.
 
 3. Befindet sich das Kennzeichen auf einem Schild, so muss das Schild eben und lotrecht, sowie senkrecht zur Längsmittelebene des Fahrzeugs angebracht sein. Ist das Kennzeichen auf dem Fahrzeug angebracht oder aufgemalt, so muss es sich auf einer ebenen oder annähernd ebenen und lotrechten oder annähernd lotrechten, senkrecht zur Längsmittelebene des Fahrzeugs stehenden Fläche befinden.
 
@@ -1072,7 +1072,7 @@ Anhang 4
 
 # Erkennungsmerkmale der Kraftfahrzeuge (Art. 1 Bst. p) <br>und Anhänger im internationalen Verkehr
 
-1. Die Erkennungsmerkmale müssen umfassen:
+1. Die Erkennungsmerkmale müssen umfassen:
 
 - a)
   für Kraftfahrzeuge (Art. 1 Bst. p):
@@ -1082,44 +1082,44 @@ Anhang 4
 - b) für Anhänger die unter den Ziffern i und ii erwähnten Angaben;
 - c) für Motorfahrräder die Angabe des Hubraums und das Zeichen «CM».
 
-2. Die in Absatz 1 erwähnten Merkmale müssen an zugänglicher Stelle gut lesbar angebracht und so gestaltet sein, dass sie nicht leicht entfernt oder geändert werden können. Die in den Merkmalen enthaltenen Buchstaben und Ziffern müssen entweder in lateinischen Buchstaben oder in der so genannten englischen Kursivschrift und in arabischen Ziffern ausgeführt oder so wiederholt werden.
+2. Die in Absatz 1 erwähnten Merkmale müssen an zugänglicher Stelle gut lesbar angebracht und so gestaltet sein, dass sie nicht leicht entfernt oder geändert werden können. Die in den Merkmalen enthaltenen Buchstaben und Ziffern müssen entweder in lateinischen Buchstaben oder in der so genannten englischen Kursivschrift und in arabischen Ziffern ausgeführt oder so wiederholt werden.
 
 Anhang 5
 
 # Technische Anforderungen an Kraftfahrzeuge und Anhänger
 
-1. Unbeschadet des Artikels 3 Absatz 2 Buchstabe a und des Artikels 39 Absatz 1 kann jede Vertragspartei für Kraftfahrzeuge und Anhänger, die sie entsprechend ihren innerstaatlichen Rechtsvorschriften zulässt, Vorschriften erlassen, die die Bestimmungen dieses Anhangs ergänzen oder verschärfen. Jedes Fahrzeug im internationalen Verkehr muss den technischen Vorschriften genügen, die bei seiner ersten Inbetriebnahme in seinem Zulassungsland gelten.
+1. Unbeschadet des Artikels 3 Absatz 2 Buchstabe a und des Artikels 39 Absatz 1 kann jede Vertragspartei für Kraftfahrzeuge und Anhänger, die sie entsprechend ihren innerstaatlichen Rechtsvorschriften zulässt, Vorschriften erlassen, die die Bestimmungen dieses Anhangs ergänzen oder verschärfen. Jedes Fahrzeug im internationalen Verkehr muss den technischen Vorschriften genügen, die bei seiner ersten Inbetriebnahme in seinem Zulassungsland gelten.
 
-2. Im Sinne dieses Anhangs findet der Ausdruck «Anhänger» nur auf solche Anhänger Anwendung, die dazu bestimmt sind, an ein Kraftfahrzeug (Art. 1 Bst. p) angehängt zu werden.
+2. Im Sinne dieses Anhangs findet der Ausdruck «Anhänger» nur auf solche Anhänger Anwendung, die dazu bestimmt sind, an ein Kraftfahrzeug (Art. 1 Bst. p) angehängt zu werden.
 
-3. Die Vertragsparteien, die nach Artikel 1 Buchstaben erklärt haben, dass sie dreirädrige Fahrzeuge mit einer Leermasse von nicht mehr als 400 kg (900 Pfund) den Krafträdern gleichstellen wollen, müssen solche Fahrzeuge entweder den für Krafträder oder den für andere Kraftfahrzeuge (Art. 1 Bst. p) geltenden Bestimmungen dieses Anhangs unterwerfen.
+3. Die Vertragsparteien, die nach Artikel 1 Buchstaben erklärt haben, dass sie dreirädrige Fahrzeuge mit einer Leermasse von nicht mehr als 400 kg (900 Pfund) den Krafträdern gleichstellen wollen, müssen solche Fahrzeuge entweder den für Krafträder oder den für andere Kraftfahrzeuge (Art. 1 Bst. p) geltenden Bestimmungen dieses Anhangs unterwerfen.
 
 ## Kapitel I Bremsen
 
-4. Im Sinne dieses Kapitels bedeuten:
+4. Im Sinne dieses Kapitels bedeuten:
 
 - a) «Räder einer Achse» die zur Längsmittelebene des Fahrzeugs symmetrischen oder nahezu symmetrischen Räder, selbst wenn sie nicht auf derselben Achse angebracht sind (eine Doppelachse zählt als zwei Achsen);
 - b) «Betriebsbremse» die üblicherweise verwendete Vorrichtung, um das Fahrzeug zu verlangsamen und zum Stillstand zu bringen;
 - c) «Feststellbremse» die üblicherweise verwendete Vorrichtung, um bei Abwesenheit des Führers das Fahrzeug oder den abgehängten Anhänger im Stillstand zu halten;
 - d) «Hilfsbremse» die Vorrichtung, um das Fahrzeug beim Versagen der Betriebsbremse zu verlangsamen und zum Stillstand zu bringen.
 
-A. Bremsen der Kraftfahrzeuge
+A. Bremsen der Kraftfahrzeuge
 
 (Art. 1 Bst. p) ausser den Krafträdern
 
-5. Jedes Kraftfahrzeug (Art. 1 Bst. p) – ausgenommen Krafträder – muss Bremsen haben, die der Führer von seinem Sitz aus leicht bewältigen kann. Diese Bremsen müssen die folgenden drei Bremsfunktionen gewährleisten:
+5. Jedes Kraftfahrzeug (Art. 1 Bst. p) – ausgenommen Krafträder – muss Bremsen haben, die der Führer von seinem Sitz aus leicht bewältigen kann. Diese Bremsen müssen die folgenden drei Bremsfunktionen gewährleisten:
 
 - a) eine Betriebsbremse, mit der das Fahrzeug bei jeder Beladung auf allen Steigungen und Gefällen der von ihm befahrenen Strasse verlangsamt und sicher, schnell und wirksam zum Stillstand gebracht werden kann;
 - b) eine Feststellbremse, mit der das Fahrzeug bei jeder Beladung auf einer erheblichen Steigung oder einem erheblichen Gefälle im Stillstand gehalten werden kann, wobei die wirksamen Bremsflächen auf rein mechanische Weise in der Bremsstellung gehalten werden;
 - c) eine Hilfsbremse, mit der das Fahrzeug bei jeder Beladung auf eine genügend kurze Strecke verlangsamt und zum Stillstand gebracht werden kann, auch wenn die Betriebsbremse versagt.
 
-6. Vorbehaltlich des Absatzes 5 dürfen die Vorrichtungen, welche die drei Bremsfunktionen gewährleisten (Betriebs‑, Hilfs‑ und Feststellbremse), gemeinsame Teile haben; die Zusammenfassung der Betätigungsvorrichtungen ist nur unter der Bedingung zulässig, dass wenigstens zwei getrennte Betätigungsvorrichtungen bleiben.
+6. Vorbehaltlich des Absatzes 5 dürfen die Vorrichtungen, welche die drei Bremsfunktionen gewährleisten (Betriebs‑, Hilfs‑ und Feststellbremse), gemeinsame Teile haben; die Zusammenfassung der Betätigungsvorrichtungen ist nur unter der Bedingung zulässig, dass wenigstens zwei getrennte Betätigungsvorrichtungen bleiben.
 
-7. Die Betriebsbremse muss auf alle Räder des Fahrzeugs wirken.
+7. Die Betriebsbremse muss auf alle Räder des Fahrzeugs wirken.
 
-8. Die Hilfsbremse muss auf wenigstens ein Rad auf jeder Seite der Längsmittelebene des Fahrzeugs wirken; gleiches gilt für die Feststellbremse.
+8. Die Hilfsbremse muss auf wenigstens ein Rad auf jeder Seite der Längsmittelebene des Fahrzeugs wirken; gleiches gilt für die Feststellbremse.
 
-9. Die Betriebsbremse und die Feststellbremse müssen auf Bremsflächen wirken, die durch ausreichend widerstandsfähige Teile dauerhaft mit den Rädern verbunden sind.
+9. Die Betriebsbremse und die Feststellbremse müssen auf Bremsflächen wirken, die durch ausreichend widerstandsfähige Teile dauerhaft mit den Rädern verbunden sind.
 
 10. Keine Bremsfläche darf von den Rädern getrennt werden können. Eine solche Trennung ist jedoch für einige der Bremsflächen zulässig unter der Bedingung, dass:
 
@@ -1127,38 +1127,38 @@ A. Bremsen der Kraftfahrzeuge
 - b) sie, soweit es sich um die Feststellbremse handelt, nicht ohne Betätigung durch den Führer möglich ist;
 - c) soweit es sich um die Betriebs‑ oder die Hilfsbremse handelt, die Bremsung weiter mit der in Absatz 5 vorgeschriebenen Wirkung ausgeübt werden kann.
 
-10<sup>bis</sup>. Alle am Bremsvorgang beteiligten Vorrichtungen des Fahrzeugs müssen so ausgestaltet sein, dass die Wirksamkeit der Betriebsbremse bei längerer oder wiederholter Betätigung sichergestellt ist.
+10<sup>bis</sup>. Alle am Bremsvorgang beteiligten Vorrichtungen des Fahrzeugs müssen so ausgestaltet sein, dass die Wirksamkeit der Betriebsbremse bei längerer oder wiederholter Betätigung sichergestellt ist.
 
-10<sup>ter</sup>. Die Wirkung der Betriebsbremse muss zwischen den einzelnen Achsen des Fahrzeugs angemessen verteilt und synchronisiert sein.
+10<sup>ter</sup>. Die Wirkung der Betriebsbremse muss zwischen den einzelnen Achsen des Fahrzeugs angemessen verteilt und synchronisiert sein.
 
-10<sup>quater</sup>. Wenn die Betriebsbremse teilweise oder ganz über eine andere Energiequelle als die körperliche Kraft des Fahrzeugführers betätigt wird, muss die Möglichkeit, das Fahrzeug auf eine angemessene Entfernung zum Stillstand zu bringen, auch bei Ausfall dieser Energiequelle gewährleistet sein.
+10<sup>quater</sup>. Wenn die Betriebsbremse teilweise oder ganz über eine andere Energiequelle als die körperliche Kraft des Fahrzeugführers betätigt wird, muss die Möglichkeit, das Fahrzeug auf eine angemessene Entfernung zum Stillstand zu bringen, auch bei Ausfall dieser Energiequelle gewährleistet sein.
 
-B. Bremsen der Anhänger
+B. Bremsen der Anhänger
 
-11. Unbeschadet des Absatzes 17 Buchstabe c muss jeder Anhänger – ausgenommen leichte Anhänger – Bremsen haben, und zwar:
+11. Unbeschadet des Absatzes 17 Buchstabe c muss jeder Anhänger – ausgenommen leichte Anhänger – Bremsen haben, und zwar:
 
 - a) eine Betriebsbremse, mit der das Fahrzeug bei jeder Beladung auf allen Steigungen und Gefällen der von ihm befahrenen Strasse verlangsamt und sicher, schnell und wirksam zum Stillstand gebracht werden kann;
 - b) eine Feststellbremse, mit der das Fahrzeug bei jeder Beladung auf einer erheblichen Steigung oder einem erheblichen Gefälle im Stillstand gehalten werden kann, wobei die wirksamen Bremsflächen auf rein mechanische Weise in der Bremsstellung gehalten werden. Diese Bestimmung gilt nicht für Anhänger, die nur mittels Werkzeugen vom Zugfahrzeug getrennt werden können, vorausgesetzt, dass die Anforderungen an die Feststellbremse von den miteinander verbundenen Fahrzeugen erfüllt werden.
 
-12. Die Vorrichtungen, die beide Bremsfunktionen gewährleisten (Betriebs‑ und Feststellbremse), dürfen gemeinsame Teile haben.
+12. Die Vorrichtungen, die beide Bremsfunktionen gewährleisten (Betriebs‑ und Feststellbremse), dürfen gemeinsame Teile haben.
 
-13. Die Betriebsbremse muss auf alle Räder des Anhängers wirken. Die Wirkung der Betriebsbremse muss zwischen den einzelnen Achsen des Anhängers angemessen verteilt und synchronisiert sein.
+13. Die Betriebsbremse muss auf alle Räder des Anhängers wirken. Die Wirkung der Betriebsbremse muss zwischen den einzelnen Achsen des Anhängers angemessen verteilt und synchronisiert sein.
 
-14. Die Betriebsbremse muss über die Betriebsbremse des Zugfahrzeugs betätigt werden können; wenn jedoch die höchste zulässige Gesamtmasse des Anhängers 3500 kg (7700 Pfund) nicht übersteigt, darf die Betriebsbremse so ausgestaltet sein, dass sie während der Fahrt durch die blosse Annäherung des Anhängers an das Zugfahrzeug betätigt wird (Auflaufbremse).
+14. Die Betriebsbremse muss über die Betriebsbremse des Zugfahrzeugs betätigt werden können; wenn jedoch die höchste zulässige Gesamtmasse des Anhängers 3500 kg (7700 Pfund) nicht übersteigt, darf die Betriebsbremse so ausgestaltet sein, dass sie während der Fahrt durch die blosse Annäherung des Anhängers an das Zugfahrzeug betätigt wird (Auflaufbremse).
 
-15. Die Betriebsbremse und die Feststellbremse müssen auf Bremsflächen wirken, die durch ausreichend widerstandsfähige Teile dauerhaft mit den Rädern verbunden sind.
+15. Die Betriebsbremse und die Feststellbremse müssen auf Bremsflächen wirken, die durch ausreichend widerstandsfähige Teile dauerhaft mit den Rädern verbunden sind.
 
-16. Die Bremsanlagen müssen so ausgestaltet sein, dass sie beim Bruch der Anhängevorrichtung während der Fahrt den Anhänger selbsttätig zum Stehen bringen. Das gilt jedoch nicht für einachsige Anhänger oder für zweiachsige mit einem Achsabstand von weniger als 1 m (40 Zoll), wenn ihre höchste zulässige Gesamtmasse 1500 kg (3300 Pfund) nicht übersteigt und wenn sie – ausgenommen Sattelanhänger – neben der üblichen Anhängevorrichtung eine Hilfsverbindung haben.
+16. Die Bremsanlagen müssen so ausgestaltet sein, dass sie beim Bruch der Anhängevorrichtung während der Fahrt den Anhänger selbsttätig zum Stehen bringen. Das gilt jedoch nicht für einachsige Anhänger oder für zweiachsige mit einem Achsabstand von weniger als 1 m (40 Zoll), wenn ihre höchste zulässige Gesamtmasse 1500 kg (3300 Pfund) nicht übersteigt und wenn sie – ausgenommen Sattelanhänger – neben der üblichen Anhängevorrichtung eine Hilfsverbindung haben.
 
-C. Bremsen der miteinander verbundenen Fahrzeuge
+C. Bremsen der miteinander verbundenen Fahrzeuge
 
-17. Ausser den Bestimmungen der Teile A und B in Bezug auf die Einzelfahrzeuge (Kraftfahrzeuge [Art. 1 Bst. p] und Anhänger) gelten für miteinander verbundene Fahrzeuge folgende Bestimmungen:
+17. Ausser den Bestimmungen der Teile A und B in Bezug auf die Einzelfahrzeuge (Kraftfahrzeuge [Art. 1 Bst. p] und Anhänger) gelten für miteinander verbundene Fahrzeuge folgende Bestimmungen:
 
 - a) die Bremsanlagen jedes dieser miteinander verbundenen Fahrzeuge müssen zueinander passen;
 - b) Die Wirkung der Betriebsbremse muss zwischen den einzelnen Achsen der miteinander verbundenen Fahrzeuge angemessen verteilt und synchronisiert sein;
 - c) die höchste zulässige Gesamtmasse eines nicht mit einer Betriebsbremse ausgerüsteten Anhängers darf die Hälfte der Summe der Leermasse des Zugfahrzeugs und der Masse des Führers nicht übersteigen.
 
-D. Bremsen der Krafträder
+D. Bremsen der Krafträder
 
 - 18. a) Jedes Kraftrad muss zwei Bremsen haben, von denen die eine mindestens auf das oder die Hinterräder und die andere mindestens auf das oder die Vorderräder wirkt; hat ein Kraftrad einen Beiwagen, so ist die Bremsung des Beiwagenrades nicht erforderlich. Mit diesen Bremsen muss das Fahrzeug bei jeder Beladung auf allen Steigungen und Gefällen der von ihm befahrenen Strasse verlangsamt und sicher, schnell und wirksam angehalten werden können;
 - b) anstelle der unter Buchstabe a vorgesehenen Bremsen können Krafträder mit einem Bremssystem ausgestattet sein, welches die Bremsen an allen Rädern auslöst und aus zwei oder mehr Subsystemen besteht, die über eine einzige Vorrichtung betätigt werden, und welches so konzipiert ist, dass das Versagen eines Subsystems das Funktionieren aller anderen Subsysteme nicht verhindert;
@@ -1205,11 +1205,11 @@ Beleuchtungs‑ und lichttechnische Einrichtungen für Fahrzeuge
 
 20.2 Eine bestimmte Beleuchtungsfunktion kann durch mehr als eine Beleuchtungseinrichtung sichergestellt werden.
 
-20.3. Bei einem Fahrzeug muss das Licht der Beleuchtungseinrichtungen, die dieselbe Aufgabe haben und in dieselbe Richtung wirken, dieselbe Farbe haben.
+20.3 Bei einem Fahrzeug muss das Licht der Beleuchtungseinrichtungen, die dieselbe Aufgabe haben und in dieselbe Richtung wirken, dieselbe Farbe haben.
 
 Ausser bei Fahrzeugen, deren äussere Form asymmetrisch ist, müssen in gerader Zahl vorhandene Scheinwerfer, Leuchten und Rückstrahler symmetrisch zur Längsmittelebene des Fahrzeugs angeordnet sein. Paarweise zusammengehörende Beleuchtungseinrichtungen müssen nahezu die gleiche Lichtstärke haben. Diese Bestimmungen gelten nicht für adaptive Frontbeleuchtungssysteme.
 
-20.4. Beleuchtungseinrichtungen verschiedener Art und, vorbehaltlich der anderen Absätze dieses Kapitels, Beleuchtungseinrichtungen zusammen mit Rückstrahlern dürfen in einer Einrichtung zusammen‑ oder ineinandergebaut werden, wenn jede Beleuchtungseinrichtung und jeder Rückstrahler den anwendbaren Bestimmungen dieses Anhangs entspricht.
+20.4 Beleuchtungseinrichtungen verschiedener Art und, vorbehaltlich der anderen Absätze dieses Kapitels, Beleuchtungseinrichtungen zusammen mit Rückstrahlern dürfen in einer Einrichtung zusammen‑ oder ineinandergebaut werden, wenn jede Beleuchtungseinrichtung und jeder Rückstrahler den anwendbaren Bestimmungen dieses Anhangs entspricht.
 
 21. Fernlicht, Abblendlicht, adaptives Frontbeleuchtungssystem und leuchtende Fläche
 
@@ -1217,7 +1217,7 @@ Ausser bei Fahrzeugen, deren äussere Form asymmetrisch ist, müssen in gerader 
 
 21.2 Jedes Kraftfahrzeug, dessen bauartbedingte Höchstgeschwindigkeit 10 km (6 Meilen) in der Stunde überschreitet, ausgenommen Krafträder, muss vorn zwei Scheinwerfer für weisses Abblendlicht oder Elemente eines adaptiven Frontbeleuchtungssystems haben.
 
-21.3. Vorbehaltlich des Rechts der Vertragsparteien, die nach Artikel 54 Absatz 2 eine Erklärung abgegeben haben, dass sie die Motorfahrräder den Krafträdern gleichstellen, die Motorfahrräder von allen oder einem Teile dieser Vorschrift zu befreien:
+21.3 Vorbehaltlich des Rechts der Vertragsparteien, die nach Artikel 54 Absatz 2 eine Erklärung abgegeben haben, dass sie die Motorfahrräder den Krafträdern gleichstellen, die Motorfahrräder von allen oder einem Teile dieser Vorschrift zu befreien:
 
 - a) muss jedes zweirädrige Kraftrad mit oder ohne Beiwagen einen oder zwei Scheinwerfer für weisses Abblendlicht haben;
 - b) kann jedes zweirädrige Kraftrad mit oder ohne Beiwagen, dessen bauartbedingte Höchstgeschwindigkeit 40 km (25 Meilen) in der Stunde überschreitet, zusätzlich zu den Scheinwerfern für Abblendlicht mindestens einen Scheinwerfer für weisses Fernlicht haben;
@@ -1278,7 +1278,7 @@ Jedes Kraftfahrzeug, ausgenommen Krafträder, und jeder Anhänger kann seitlich 
 
 28.1 Jedes Kraftfahrzeug, ausgenommen zweirädrige Krafträder mit oder ohne Beiwagen, dessen bauartbedingte Höchstgeschwindigkeit 25 km (15 Meilen) in der Stunde überschreitet, und jeder Anhänger muss hinten mindestens zwei rote Bremsleuchten haben. An solchen Fahrzeugen kann oben mittig eine zusätzliche Bremsleuchte angebracht werden.
 
-28.2. Vorbehaltlich des Rechts der Vertragsparteien, die nach Artikel 54 Absatz 2 eine Erklärung abgegeben haben, dass sie die Motorfahrräder den Krafträdern gleichstellen, die zweirädrigen Motorfahrräder mit oder ohne Beiwagen von dieser Vorschrift zu befreien, muss jedes zweirädrige Kraftrad mit oder ohne Beiwagen eine oder zwei rote Bremsleuchten haben. An solchen Fahrzeugen kann oben mittig eine zusätzliche Bremsleuchte angebracht werden.
+28.2 Vorbehaltlich des Rechts der Vertragsparteien, die nach Artikel 54 Absatz 2 eine Erklärung abgegeben haben, dass sie die Motorfahrräder den Krafträdern gleichstellen, die zweirädrigen Motorfahrräder mit oder ohne Beiwagen von dieser Vorschrift zu befreien, muss jedes zweirädrige Kraftrad mit oder ohne Beiwagen eine oder zwei rote Bremsleuchten haben. An solchen Fahrzeugen kann oben mittig eine zusätzliche Bremsleuchte angebracht werden.
 
 29. Scheinwerfer für Tagesfahrlicht
 
@@ -1332,7 +1332,7 @@ Jedes Kraftfahrzeug kann Ein- und Ausstiegsleuchten haben, die weisses Licht aus
 
 39. Vorrichtungen, bei denen Leuchten, Lichter und Einrichtungen mehrerer Kategorien zum Einsatz kommen
 
-39.1. Keine Beleuchtungseinrichtung, ausgenommen Fahrtrichtungsanzeiger, Warnblinkanlagen, als Notbremslicht fungierende Bremsleuchten und besondere Warnleuchten, darf ein Blink‑, Rundum- oder Blitzlichtlicht ausstrahlen. Die Seitenmarkierungsleuchten können zusammen mit den Fahrtrichtungsanzeigern aufblinken.
+39.1 Keine Beleuchtungseinrichtung, ausgenommen Fahrtrichtungsanzeiger, Warnblinkanlagen, als Notbremslicht fungierende Bremsleuchten und besondere Warnleuchten, darf ein Blink‑, Rundum- oder Blitzlichtlicht ausstrahlen. Die Seitenmarkierungsleuchten können zusammen mit den Fahrtrichtungsanzeigern aufblinken.
 
 39.2 Kraftfahrzeuge mit drei symmetrisch zur Längsmittelebene des Fahrzeugs angeordneten Rädern, die nach Artikel 1 Buchstabe n den Krafträdern gleichgestellt sind, müssen die in den Absätzen 21.1, 21.2, 22.1, 22.4 Buchstabe a, 25.1 und 28.1 vorgeschriebenen Einrichtungen haben. Jedoch genügt bei einem Elektrofahrzeug, dessen Breite 1,30 m nicht übersteigt und dessen bauartbedingte Höchstgeschwindigkeit 40 km (25 Meilen) in der Stunde nicht überschreitet, ein einziger Scheinwerfer für Fernlicht und ein einziger Scheinwerfer für Abblendlicht.
 
@@ -1348,19 +1348,19 @@ Das gilt jedoch nicht für Scheinwerfer für Fern‑ oder für Abblendlicht, wen
 
 Lenkvorrichtung
 
-46. Jedes Kraftfahrzeug (Art. 1 Bst. p) muss eine widerstandsfähige Lenkvorrichtung haben, mit der der Führer die Richtung seines Fahrzeugs leicht, schnell und sicher ändern kann.
+46. Jedes Kraftfahrzeug (Art. 1 Bst. p) muss eine widerstandsfähige Lenkvorrichtung haben, mit der der Führer die Richtung seines Fahrzeugs leicht, schnell und sicher ändern kann.
 
 Rückspiegel
 
-47. Jedes Kraftfahrzeug muss eine oder mehrere Einrichtungen wie beispielsweise Rückspiegel haben, die es dem Führer ermöglichen, den Verkehr hinter seinem Fahrzeug zu überblicken.
+47. Jedes Kraftfahrzeug muss eine oder mehrere Einrichtungen wie beispielsweise Rückspiegel haben, die es dem Führer ermöglichen, den Verkehr hinter seinem Fahrzeug zu überblicken.
 
 Akustische Warnvorrichtung
 
-48. Jedes Kraftfahrzeug (Art. 1 Bst. p) muss mindestens eine akustische Warnvorrichtung von genügender Wirksamkeit haben. Der Klang muss gleich bleibend und einheitlich und darf nicht schrill sein. Die bevorrechtigten Fahrzeuge und die Fahrzeuge, die der öffentlichen Personenbeförderungen dienen, dürfen zusätzlich akustische Warnvorrichtungen haben, die diesen Bestimmungen nicht unterliegen.
+48. Jedes Kraftfahrzeug (Art. 1 Bst. p) muss mindestens eine akustische Warnvorrichtung von genügender Wirksamkeit haben. Der Klang muss gleich bleibend und einheitlich und darf nicht schrill sein. Die bevorrechtigten Fahrzeuge und die Fahrzeuge, die der öffentlichen Personenbeförderungen dienen, dürfen zusätzlich akustische Warnvorrichtungen haben, die diesen Bestimmungen nicht unterliegen.
 
 Scheibenwischer
 
-49. Jedes Kraftfahrzeug (Art. 1 Bst. p) mit so grossen und so gestalteten Windschutzscheiben, dass der Führer … die Strasse nur durch die durchsichtigen Teile dieser Scheibe nach vorn überblicken kann, muss mindestens einen wirksamen und widerstandsfähigen, an geeigneter Stelle angebrachten Scheibenwischer haben, der keine dauernde Bedienung durch den Führer erfordert.
+49. Jedes Kraftfahrzeug (Art. 1 Bst. p) mit so grossen und so gestalteten Windschutzscheiben, dass der Führer … die Strasse nur durch die durchsichtigen Teile dieser Scheibe nach vorn überblicken kann, muss mindestens einen wirksamen und widerstandsfähigen, an geeigneter Stelle angebrachten Scheibenwischer haben, der keine dauernde Bedienung durch den Führer erfordert.
 
 Scheibenwaschanlage
 
@@ -1368,41 +1368,41 @@ Scheibenwaschanlage
 
 Windschutzscheibe und andere Scheiben
 
-51. An jedem Kraftfahrzeug (Art. 1 Bst. p) und an jedem Anhänger:
+51. An jedem Kraftfahrzeug (Art. 1 Bst. p) und an jedem Anhänger:
 
 - a) müssen die durchsichtigen Stoffe, die Teile der Aussenwand des Fahrzeugs einschliesslich der Windschutzscheibe oder einer inneren Trennwand bilden, so beschaffen sein, dass bei Bruch die Gefahr von Körperverletzung so gering wie möglich ist;
 - b) müssen die Windschutzscheiben aus einem Stoff hergestellt sein, dessen Durchsichtigkeit sich nicht verändert, und so beschaffen sein, dass sie keine erheblichen Verzerrungen der durch sie hindurch gesehenen Gegenstände hervorrufen und dass bei Bruch der Führer die Strasse noch in ausreichendem Masse überblicken kann.
 
 Rückwärtsgang
 
-52. Jedes Kraftfahrzeug (Art. 1 Bst. p) muss eine vom Führersitz aus bedienbare Einrichtung zum Rückwärtsfahren haben. Jedoch brauchen Krafträder und Kraftfahrzeuge (Art. 1 Bst. p) mit drei symmetrisch zur Längsmittelebene des Fahrzeugs angeordneten Rädern diese Einrichtung nur zu haben, wenn ihre höchste zulässige Gesamtmasse 400 kg (900 Pfund) übersteigt.
+52. Jedes Kraftfahrzeug (Art. 1 Bst. p) muss eine vom Führersitz aus bedienbare Einrichtung zum Rückwärtsfahren haben. Jedoch brauchen Krafträder und Kraftfahrzeuge (Art. 1 Bst. p) mit drei symmetrisch zur Längsmittelebene des Fahrzeugs angeordneten Rädern diese Einrichtung nur zu haben, wenn ihre höchste zulässige Gesamtmasse 400 kg (900 Pfund) übersteigt.
 
 Schalldämpfer
 
-53. Jeder Verbrennungsmotor zum Antrieb eines Kraftfahrzeugs muss mit einem wirksamen Auspuffschalldämpfer versehen sein.
+53. Jeder Verbrennungsmotor zum Antrieb eines Kraftfahrzeugs muss mit einem wirksamen Auspuffschalldämpfer versehen sein.
 
 Reifen
 
-54. Die Räder der Kraftfahrzeuge und ihrer Anhänger müssen mit Luftreifen versehen sein, die selbst auf nasser Fahrbahn eine gute Bodenhaftung gewährleisten. Diese Bestimmung hindert jedoch die Vertragsparteien nicht, die Verwendung von Vorrichtungen zu gestatten, deren Wirkungen denen der Luftreifen mindestens gleichwertig sind.
+54. Die Räder der Kraftfahrzeuge und ihrer Anhänger müssen mit Luftreifen versehen sein, die selbst auf nasser Fahrbahn eine gute Bodenhaftung gewährleisten. Diese Bestimmung hindert jedoch die Vertragsparteien nicht, die Verwendung von Vorrichtungen zu gestatten, deren Wirkungen denen der Luftreifen mindestens gleichwertig sind.
 
 Geschwindigkeitsmesser
 
-55. Jedes Kraftfahrzeug (Art. 1 Bst. p), das auf ebener Strasse eine Geschwindigkeit von 40 km (25 Meilen) in der Stunde überschreiten kann, muss einen Geschwindigkeitsmesser haben, wobei die Vertragsparteien jedoch bestimmte Arten von Krafträdern und anderen leichten Fahrzeugen hiervon befreien können.
+55. Jedes Kraftfahrzeug (Art. 1 Bst. p), das auf ebener Strasse eine Geschwindigkeit von 40 km (25 Meilen) in der Stunde überschreiten kann, muss einen Geschwindigkeitsmesser haben, wobei die Vertragsparteien jedoch bestimmte Arten von Krafträdern und anderen leichten Fahrzeugen hiervon befreien können.
 
 Warnvorrichtung, die in Kraftfahrzeugen (Art. 1 Bst. p) mitgeführt werden muss
 
-56. Die Vorrichtung nach Artikel 23 Absatz 5 und Anhang 1 Absatz 6 muss sein:
+56. Die Vorrichtung nach Artikel 23 Absatz 5 und Anhang 1 Absatz 6 muss sein:
 
 - a) entweder ein gleichseitiges Warndreieck mit roter Umrandung und mit ausgesparter oder hellfarbiger Innenfläche; die rote Umrandung muss mit einem rückstrahlenden Streifen versehen sein. Sie kann darüber hinaus teilweise mit einem fluoreszierenden Material beschichtet und/oder von innen beleuchtet sein; das Dreieck muss fest in lotrechter Stellung aufgestellt werden können;
 - b) oder eine andere gleichwertige Vorrichtung, die durch die innerstaatlichen Rechtsvorschriften des Landes bestimmt wird, in der das Fahrzeug zugelassen ist.
 
 Diebstahlsicherung
 
-57. Jedes Kraftfahrzeug (Art. 1 Bst. p) muss mit einer Diebstahlsicherung ausgerüstet sein, die beim Parken die Ausserbetriebsetzung oder die Blockierung eines wesentlichen Teils des Fahrzeugs ermöglicht.
+57. Jedes Kraftfahrzeug (Art. 1 Bst. p) muss mit einer Diebstahlsicherung ausgerüstet sein, die beim Parken die Ausserbetriebsetzung oder die Blockierung eines wesentlichen Teils des Fahrzeugs ermöglicht.
 
 Rückhaltevorrichtungen
 
-58. Wenn immer dies technisch möglich ist, müssen alle Vordersitze von Fahrzeugen der in den Anhängen 6 und 7 angeführten Klasse B – mit Ausnahme von Fahrzeugen, die für bestimmte, in den innerstaatlichen Rechtsvorschriften festgelegte Zwecke gebaut oder verwendet werden – mit amtlich genehmigten Sicherheitsgurten oder einer anderen amtlich genehmigten Vorrichtung mit vergleichbarer Wirkung ausgerüstet sein.
+58. Wenn immer dies technisch möglich ist, müssen alle Vordersitze von Fahrzeugen der in den Anhängen 6 und 7 angeführten Klasse B – mit Ausnahme von Fahrzeugen, die für bestimmte, in den innerstaatlichen Rechtsvorschriften festgelegte Zwecke gebaut oder verwendet werden – mit amtlich genehmigten Sicherheitsgurten oder einer anderen amtlich genehmigten Vorrichtung mit vergleichbarer Wirkung ausgerüstet sein.
 
 Allgemeine Bestimmungen
 
@@ -1438,9 +1438,9 @@ Allgemeine Bestimmungen
 
 ## Kapitel V Übergangsbestimmungen
 
-62. Kraftfahrzeuge (Art. 1 Abs. p), die vor oder binnen zwei Jahren nach dem Inkrafttreten dieses Übereinkommens im Hoheitsgebiet einer Vertragspartei erstmals zugelassen und Anhänger, die zu einem solchen Zeitpunkt im Hoheitsgebiet einer Vertragspartei erstmals im Verkehr verwendet worden sind, unterliegen nicht diesem Anhang, vorausgesetzt, dass sie den Kapiteln I, II und III des Anhangs 6 des Abkommens über den Strassenverkehr von 1949 entsprechen.
+62. Kraftfahrzeuge (Art. 1 Abs. p), die vor oder binnen zwei Jahren nach dem Inkrafttreten dieses Übereinkommens im Hoheitsgebiet einer Vertragspartei erstmals zugelassen und Anhänger, die zu einem solchen Zeitpunkt im Hoheitsgebiet einer Vertragspartei erstmals im Verkehr verwendet worden sind, unterliegen nicht diesem Anhang, vorausgesetzt, dass sie den Kapiteln I, II und III des Anhangs 6 des Abkommens über den Strassenverkehr von 1949 entsprechen.
 
-62.<sup>bis</sup> Kraftfahrzeuge, die vor oder binnen zwei Jahren nach Inkrafttreten dieses Übereinkommens im Hoheitsgebiet einer Vertragspartei erstmals zugelassen und Anhänger, die zu diesen Zeitpunkten im Hoheitsgebiet einer Vertragspartei erstmals im Verkehr verwendet worden sind, unterliegen nicht diesem Anhang, vorausgesetzt, dass sie Anhang 5 des Übereinkommens über den Strassenverkehr von 1968 oder anderen in Kapitel V dieses Anhangs genannten Bestimmungen entsprechen.
+62<sup>bis</sup>. Kraftfahrzeuge, die vor oder binnen zwei Jahren nach Inkrafttreten dieses Übereinkommens im Hoheitsgebiet einer Vertragspartei erstmals zugelassen und Anhänger, die zu diesen Zeitpunkten im Hoheitsgebiet einer Vertragspartei erstmals im Verkehr verwendet worden sind, unterliegen nicht diesem Anhang, vorausgesetzt, dass sie Anhang 5 des Übereinkommens über den Strassenverkehr von 1968 oder anderen in Kapitel V dieses Anhangs genannten Bestimmungen entsprechen.
 
 Anhang 6
 
@@ -1516,15 +1516,15 @@ Anhang 7
 
 # Internationaler Führerschein
 
-1. Der Führerschein muss ein Heft im Format A6 (148 × 105 mm –
+1. Der Führerschein muss ein Heft im Format A6 (148 × 105 mm –
 
 5,82 × 4,13 Zoll) sein. Sein Umschlag ist grau, seine Innenseiten sind weiss.
 
-2. Vorder‑ und Rückseite des ersten Umschlagblattes müssen den nachstehenden Musterseiten 1 und 2 entsprechen, sie sind in der Landessprache oder mindestens in einer der Landessprachen des Ausstellungsstaates zu drucken. Am Schluss der Innenseiten müssen zwei einander gegenüberliegende Seiten dem nachstehenden Muster 3 entsprechen und in französischer Sprache gedruckt sein. Die Innenseiten davor geben in mehreren Sprachen, darunter auf jeden Fall in Englisch, Russisch und Spanisch, die erste der erwähnten beiden Seiten wieder.
+2. Vorder‑ und Rückseite des ersten Umschlagblattes müssen den nachstehenden Musterseiten 1 und 2 entsprechen, sie sind in der Landessprache oder mindestens in einer der Landessprachen des Ausstellungsstaates zu drucken. Am Schluss der Innenseiten müssen zwei einander gegenüberliegende Seiten dem nachstehenden Muster 3 entsprechen und in französischer Sprache gedruckt sein. Die Innenseiten davor geben in mehreren Sprachen, darunter auf jeden Fall in Englisch, Russisch und Spanisch, die erste der erwähnten beiden Seiten wieder.
 
-3. Eintragungen in Hand‑ oder Maschinenschrift in den Führerschein müssen in lateinischen Buchstaben oder in der so genannten englischen Kursivschrift vorgenommen werden.
+3. Eintragungen in Hand‑ oder Maschinenschrift in den Führerschein müssen in lateinischen Buchstaben oder in der so genannten englischen Kursivschrift vorgenommen werden.
 
-4. Die Vertragsparteien, die internationale Führerscheine ausstellen oder zu deren Ausstellung ermächtigen, deren Umschlagblatt in einer Sprache gedruckt ist, die weder Englisch noch Französisch, Russisch oder Spanisch ist, teilen dem Generalsekretär der Vereinten Nationen die Übersetzung des Textes des nachstehenden Musters 3 in diese Sprache mit.
+4. Die Vertragsparteien, die internationale Führerscheine ausstellen oder zu deren Ausstellung ermächtigen, deren Umschlagblatt in einer Sprache gedruckt ist, die weder Englisch noch Französisch, Russisch oder Spanisch ist, teilen dem Generalsekretär der Vereinten Nationen die Übersetzung des Textes des nachstehenden Musters 3 in diese Sprache mit.
 
 **Musterseite 1**
 
@@ -1611,7 +1611,7 @@ Muster 3
 - <sup>5)</sup> Name des Staates.
 - <sup>6)</sup> Siegel oder Stempel der Behörde, welche den Führerschein für ihr Hoheitsgebiet als ungültig erklärt hat. Falls die auf dieser Seite für die Ungültigkeitserklärungen<br> vorgesehenen Felder nicht ausreichen, können weitere Ungültigkeitserklärungen auf der Rückseite eingetragen werden.
 
-Geltungsbereich am 2. Oktober 2024
+Geltungsbereich am 10. Juli 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1769,6 +1769,8 @@ Deutschland D
 Estland EST
 
 Finnland FIN
+
+autonome Region der Ålandinseln AX
 
 Frankreich (gilt auch für die Überseegebiete) F
 

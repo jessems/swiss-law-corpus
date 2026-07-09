@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convention du 8 novembre 1968 sur la circulation routière (avec annexes)"
 lang: "fr"
-version: "2025-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20250209/fr/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20250209-fr-xml-1.xml"
+version: "2026-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20260710/fr/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20260710-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur la circulation routière
 
 Conclue à Vienne le 8 novembre 1968<br>Approuvée par l’Assemblée fédérale le 15 décembre 1978[^1]<br>Instrument de ratification déposé par la Suisse le 11 décembre 1991<br>Entrée en vigueur pour la Suisse le 11 décembre 1992
 
-(État le 9 février 2025)
+(État le 10 juillet 2026)
 
 Les Parties contractantes,
 
@@ -514,7 +514,7 @@ Il est interdit à tout conducteur:
 
 …[^87]
 
-###### Art. 27<sup>bis</sup> à 27<sup>quater</sup>[^88]
+###### Art. 27<sup>bis</sup> à 27<sup>quater</sup> [^88]
 
 ###### Art. 28 Avertissements sonores et lumineux
 
@@ -971,7 +971,7 @@ Annexe 1
 
 7. Les Parties contractantes peuvent subordonner l’admission en circulation internationale, sur certaines routes difficiles ou dans certaines régions à relief difficile de leur territoire, des automobiles dont la masse maximale autorisée dépasse 3500 kg (7700 livres) au respect des prescriptions spéciales imposées par leur législation nationale pour l’admission sur ces routes ou dans ces régions des véhicules de même masse maximale autorisée qu’elles immatriculent.
 
-7<sup>bis</sup> …[^127]
+7<sup>bis</sup>. …[^127]
 
 8. Les Parties contractantes peuvent ne pas admettre en circulation internationale sur leur territoire toute automobile munie de feux de croisement à faisceau asymétrique lorsque le réglage des faisceaux n’est pas adapté au sens de la circulation sur leur territoire.
 
@@ -1471,7 +1471,7 @@ Annexe 7
 
 4. Les Parties contractantes délivrant ou autorisant la délivrance des permis de conduire internationaux dont le feuillet de couverture est imprimé dans une langue qui n’est ni l’anglais, ni l’espagnol, ni le français, ni le russe communiqueront au Secrétaire général de l’Organisation des Nations Unies la traduction dans cette langue du texte du modèle n<sup>o</sup> 3 ci-après.
 
-**Page****modèle****n****<sup>o</sup>****1**
+**Page modèle n****<sup>o</sup>****1**
 
 (Recto du premier feuillet de la couverture)
 
@@ -1506,7 +1506,7 @@ Modèle 3 (page de droite)
 
 [Bild]
 
-Champ d’application le 2 octobre 2024
+Champ d’application le 10 juillet 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1648,30 +1648,31 @@ Signe distinctif des véhicules en circulation internationale
 | Brésil | BR | Pays-Bas | NL |
 | Bulgarie | BG | Philippines | RP |
 | Cap-Vert | CV | Pologne | PL |
-| Congo (Kinshasa) | ZRE | République<br>Centrafricaine | RCA |
+| Congo (Kinshasa) | ZRE | République Centrafricaine | RCA |
 | Côte d’Ivoire | CI | République tchèque | CZ |
 | Croatie | HR | Roumanie | RO |
 | Danemark | DK | Royaume-Uni | UK |
 | Égypte | EG | Gibraltar | GBZ |
 | Estonie | EST | Guernesey | GBG |
 | Finlande | FIN | Jersey | GBJ |
-| France (également applicable aux territoires d’outre-mer) | F | Russie | RUS |
-| Géorgie | GE | Saint-Marin | RSM |
-| Grèce | GR | Sénégal | SN |
-| Guyana | GUY | Serbie | SRB |
-| Hongrie | H | Seychelles | SY |
-| Iran | IR | Slovaquie | SK |
-| Israël | IL | Slovénie | SLO |
-| Italie | I | Suède | S |
-| Kazakhstan | KZ | Suisse | CH |
-| Kenya | E.A.K. | Tadjikistan | TJ |
-| Kirghizistan | KG | Thaïlande | T |
-| Koweït | KWT | Tunisie | TN |
-| Lettonie | LV | Turkménistan | TM |
-| Liechtenstein | FL | Ukraine | UA |
-| Lituanie | LT | Uruguay | ROU |
-| Luxembourg | L | Vietnam | VN |
-| Macédoine du Nord | MK | Zimbabwe | ZW |
+| Région autonome des îles Åland | AX | Russie | RUS |
+| France (également applicable aux territoires d’outre-mer) | F | Saint-Marin | RSM |
+| Géorgie | GE | Sénégal | SN |
+| Grèce | GR | Serbie | SRB |
+| Guyana | GUY | Seychelles | SY |
+| Hongrie | H | Slovaquie | SK |
+| Iran | IR | Slovénie | SLO |
+| Israël | IL | Suède | S |
+| Italie | I | Suisse | CH |
+| Kazakhstan | KZ | Tadjikistan | TJ |
+| Kenya | E.A.K. | Thaïlande | T |
+| Kirghizistan | KG | Tunisie | TN |
+| Koweït | KWT | Turkménistan | TM |
+| Lettonie | LV | Ukraine | UA |
+| Liechtenstein | FL | Uruguay | ROU |
+| Lituanie | LT | Vietnam | VN |
+| Luxembourg | L | Zimbabwe | ZW |
+| Macédoine du Nord | MK |  |  |
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 15 déc. 1978 (RO 1993 400).
 [^2]: Introduite par les Am. du 14 déc. 2020, en vigueur pour la Suisse depuis le 14 juil. 2022 (RO 2022 51).

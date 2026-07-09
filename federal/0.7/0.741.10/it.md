@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convenzione dell'8 novembre 1968 sulla circolazione stradale (con All.)"
 lang: "it"
-version: "2025-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20250209/it/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20250209-it-xml-1.xml"
+version: "2026-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20260710/it/xml/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20260710-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla circolazione stradale
 
 Conclusa a Vienna l’8 novembre 1968<br>Approvata dall’Assemblea federale il 15 dicembre 1978[^1]<br>Istrumento di ratificazione depositato dalla Svizzera l’11 dicembre 1991<br>Entrata in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 9 febbraio 2025)
+(Stato 10 luglio 2026)
 
 Le Parti contraenti,
 
@@ -109,9 +109,9 @@ Gli allegati alla presente Convenzione, cioè:
 
 <sup>5.</sup> Le Parti contraenti saranno tenute ad ammettere in circolazione internazionale sul loro territorio i velocipedi ed i ciclomotori che soddisfano alle condizioni tecniche definite al Capitolo V della presente Convenzione ed il cui conducente ha la propria residenza abituale sul territorio dì un’altra Parte contraente. Nessuna Parte contraente potrà esigere che i conducenti di velocipedi o di ciclomotori in circolazione internazionale siano titolari di un permesso di guida; tuttavia, le Parti contraenti che, in conformità con il paragrafo 2 dell’articolo 54 della presente Convenzione, avranno fatto una dichiarazione per assimilare i ciclomotori ai motocicli potranno esigere un permesso di guida dai conducenti di ciclomotori in circolazione internazionale.
 
-5<sup>bis</sup>.  Le Parti contraenti adottano le misure necessarie affinché l’insegnamento della sicurezza stradale sia assicurato nelle scuole, a tutti i livelli, in maniera sistematica e continua.[^12]
+5<sup>bis</sup>. Le Parti contraenti adottano le misure necessarie affinché l’insegnamento della sicurezza stradale sia assicurato nelle scuole, a tutti i livelli, in maniera sistematica e continua.[^12]
 
-5<sup>ter</sup>.  Qualora i corsi di guida per principianti siano impartiti da istituti professionali per l’insegnamento della guida, le legislazioni nazionali devono stabilire requisiti minimi per i precedenti e le qualifiche del personale incaricato di impartire i corsi sopraccitati.[^13]
+5<sup>ter</sup>. Qualora i corsi di guida per principianti siano impartiti da istituti professionali per l’insegnamento della guida, le legislazioni nazionali devono stabilire requisiti minimi per i precedenti e le qualifiche del personale incaricato di impartire i corsi sopraccitati.[^13]
 
 <sup>6.</sup> Le Parti contraenti si impegnano a comunicare a ogni Parte contraente che ne farà richiesta le informazioni necessarie per stabilire l’identità della persona al nome della quale un veicolo a motore o un rimorchio trainato da tale veicolo è immatricolato nel loro territorio, allorché la domanda presentata indica che, sul territorio della Parte contraente che ha avanzato la richiesta, tale veicolo è stato coinvolto in un incidente oppure che il conducente del veicolo ha commesso un’infrazione grave del codice stradale punibile con sanzioni importanti o con il ritiro della patente di guida.[^14]
 
@@ -947,7 +947,7 @@ Allegato 1
 
 # Deroghe all’obbligo di ammettere in circolazione internazionale gli autoveicoli ed i rimorchi
 
-1. Le Parti contraenti possono rifiutare di ammettere in circolazione internazionale sul loro territorio gli autoveicoli, i rimorchi e i complessi di veicoli le cui masse, totali o per asse, o le cui dimensioni superino i limiti fissati dalla loro legislazione nazionale per i veicoli immatricolati sul loro territorio. Le Parti contraenti sul cui territorio ha luogo una circolazione internazionale di veicoli pesanti si adopereranno per concludere degli accordi regionali che consentano, in circolazione internazionale, l’accesso alle strade della regione, fatta eccezione per le strade minori, ai veicoli o complessi di veicoli le cui masse e dimensioni non superino le cifre fissate da tali accordi.
+1. Le Parti contraenti possono rifiutare di ammettere in circolazione internazionale sul loro territorio gli autoveicoli, i rimorchi e i complessi di veicoli le cui masse, totali o per asse, o le cui dimensioni superino i limiti fissati dalla loro legislazione nazionale per i veicoli immatricolati sul loro territorio. Le Parti contraenti sul cui territorio ha luogo una circolazione internazionale di veicoli pesanti si adopereranno per concludere degli accordi regionali che consentano, in circolazione internazionale, l’accesso alle strade della regione, fatta eccezione per le strade minori, ai veicoli o complessi di veicoli le cui masse e dimensioni non superino le cifre fissate da tali accordi.
 
 2. Per l’applicazione del paragrafo 1 del presente allegato, non saranno considerate come oltrepassanti la larghezza massima autorizzata le sporgenze:
 
@@ -957,19 +957,19 @@ Allegato 1
 - d) degli indicatori di direzione laterali e delle luci di ingombro, purché tale sporgenza sia di pochi centimetri;
 - e) dei sigilli doganali apposti sul carico e dei dispositivi di fissaggio e di protezione di tali sigilli.
 
-3. Le Parti contraenti possono rifiutare di ammettere in circolazione internazionale sul loro territorio i complessi di veicoli sottoindicati, nella misura in cui la loro legislazione nazionale vieta la circolazione di dati complessi:
+3. Le Parti contraenti possono rifiutare di ammettere in circolazione internazionale sul loro territorio i complessi di veicoli sottoindicati, nella misura in cui la loro legislazione nazionale vieta la circolazione di dati complessi:
 
 - a) motocicli con rimorchio;
 - b) complessi costituiti da un autoveicolo e più rimorchi;
 - c) veicoli articolati adibiti ai trasporti di persone.
 
-4. Le Parti contraenti possono rifiutare di ammettere in circolazione internazionale sul loro territorio gli autoveicoli ed i rimorchi beneficianti di deroghe in virtù del paragrafo 60 dell’allegato 5 della Convenzione.
+4. Le Parti contraenti possono rifiutare di ammettere in circolazione internazionale sul loro territorio gli autoveicoli ed i rimorchi beneficianti di deroghe in virtù del paragrafo 60 dell’allegato 5 della Convenzione.
 
-5. Le Parti contraenti possono rifiutare di ammettere in circolazione internazionale sul loro territorio i ciclomotori ed i motocicli il cui conducente e, se del caso, il passeggero non siano muniti di un casco di protezione.
+5. Le Parti contraenti possono rifiutare di ammettere in circolazione internazionale sul loro territorio i ciclomotori ed i motocicli il cui conducente e, se del caso, il passeggero non siano muniti di un casco di protezione.
 
-6. Le Parti contraenti possono subordinare l’ammissione in circolazione internazionale sul loro territorio di ogni autoveicolo, diverso da un ciclomotore a due ruote senza carrozzetta, alla presenza a bordo dell’autoveicolo di un dispositivo, previsto al paragrafo 56 dell’allegato 5 della Convenzione, e destinato, in caso di arresto sulla carreggiata, a preannunciare il pericolo costituito dal veicolo fermo.
+6. Le Parti contraenti possono subordinare l’ammissione in circolazione internazionale sul loro territorio di ogni autoveicolo, diverso da un ciclomotore a due ruote senza carrozzetta, alla presenza a bordo dell’autoveicolo di un dispositivo, previsto al paragrafo 56 dell’allegato 5 della Convenzione, e destinato, in caso di arresto sulla carreggiata, a preannunciare il pericolo costituito dal veicolo fermo.
 
-7. Le Parti contraenti possono subordinare l’ammissione in circolazione internazionale, su determinate strade accidentate o in determinate regioni a rilievo accidentato del loro territorio, degli autoveicoli la cui massa massima autorizzata superi 3,500 kg (7700 libbre) al rispetto delle prescrizioni speciali imposte dalla loro legislazione nazionale per l’ammissione su tali strade, o in tali regioni, dei veicoli della stessa massa massima autorizzata da esse immatricolati.
+7. Le Parti contraenti possono subordinare l’ammissione in circolazione internazionale, su determinate strade accidentate o in determinate regioni a rilievo accidentato del loro territorio, degli autoveicoli la cui massa massima autorizzata superi 3,500 kg (7700 libbre) al rispetto delle prescrizioni speciali imposte dalla loro legislazione nazionale per l’ammissione su tali strade, o in tali regioni, dei veicoli della stessa massa massima autorizzata da esse immatricolati.
 
 7<sup>bis</sup>. ... [^125]
 
@@ -981,15 +981,15 @@ Allegato 2
 
 # Numero e targa di immatricolazione degli autoveicoli e dei rimorchi in circolazione internazionale
 
-1.  Il numero di immatricolazione previsto agli articoli 35 e 36 della Convenzione deve essere composto di cifre o di lettere, oppure di cifre e di lettere. Le cifre debbono essere cifre arabe e le lettere debbono essere in caratteri latini maiuscoli. Possono, tuttavia, essere impiegate altre cifre o caratteri, ma il numero di immatricolazione deve allora essere ripetuto in cifre arabe e in caratteri latini maiuscoli.
+1. Il numero di immatricolazione previsto agli articoli 35 e 36 della Convenzione deve essere composto di cifre o di lettere, oppure di cifre e di lettere. Le cifre debbono essere cifre arabe e le lettere debbono essere in caratteri latini maiuscoli. Possono, tuttavia, essere impiegate altre cifre o caratteri, ma il numero di immatricolazione deve allora essere ripetuto in cifre arabe e in caratteri latini maiuscoli.
 
-2. Il numero di immatricolazione deve essere composto ed apposto in modo da essere leggibile di giorno con tempo chiaro ad una distanza minima di 40 metri (130 piedi) da un osservatore posto sull’asse del veicolo e con il veicolo fermo; tuttavia le Parti contraenti possono, per i veicoli che esse immatricolano, ridurre tale distanza minima di leggibilità per i motocicli e per delle categorie speciali di autoveicoli sulle quali sarebbe difficile dare ai numeri di immatricolazione delle dimensioni sufficienti perché siano leggibili a 40 metri (130 piedi).
+2. Il numero di immatricolazione deve essere composto ed apposto in modo da essere leggibile di giorno con tempo chiaro ad una distanza minima di 40 metri (130 piedi) da un osservatore posto sull’asse del veicolo e con il veicolo fermo; tuttavia le Parti contraenti possono, per i veicoli che esse immatricolano, ridurre tale distanza minima di leggibilità per i motocicli e per delle categorie speciali di autoveicoli sulle quali sarebbe difficile dare ai numeri di immatricolazione delle dimensioni sufficienti perché siano leggibili a 40 metri (130 piedi).
 
-3. Nel caso in cui il numero di immatricolazione è apposto su di una targa, tale targa deve essere piatta e fissata in posizione verticale e perpendicolare al piano longitudinale mediano del veicolo. Nel caso in cui il numero è apposto o dipinto sul veicolo, la superficie sulla quale è apposto o dipinto deve essere piana e verticale e deve essere perpendicolare al piano longitudinale mediano del veicolo.
+3. Nel caso in cui il numero di immatricolazione è apposto su di una targa, tale targa deve essere piatta e fissata in posizione verticale e perpendicolare al piano longitudinale mediano del veicolo. Nel caso in cui il numero è apposto o dipinto sul veicolo, la superficie sulla quale è apposto o dipinto deve essere piana e verticale e deve essere perpendicolare al piano longitudinale mediano del veicolo.
 
-4. Senza pregiudizio delle disposizioni dell’allegato 5, paragrafo 61, comma g della presente Convenzione, il fondo della targa di immatricolazione sulla quale sono apposti il numero di immatricolazione e, se del caso, il segno distintivo dello Stato di immatricolazione, completato eventualmente da una bandiera o da un emblema alle condizioni stabilite nell’allegato 3, può essere di materiale catarifrangente.
+4. Senza pregiudizio delle disposizioni dell’allegato 5, paragrafo 61, comma g della presente Convenzione, il fondo della targa di immatricolazione sulla quale sono apposti il numero di immatricolazione e, se del caso, il segno distintivo dello Stato di immatricolazione, completato eventualmente da una bandiera o da un emblema alle condizioni stabilite nell’allegato 3, può essere di materiale catarifrangente.
 
-5. Il fondo della parte della targa di immatricolazione in cui è incorporato il segno distintivo deve essere dello stesso materiale utilizzato per il fondo della parte sulla quale è scritto il numero di immatricolazione.
+5. Il fondo della parte della targa di immatricolazione in cui è incorporato il segno distintivo deve essere dello stesso materiale utilizzato per il fondo della parte sulla quale è scritto il numero di immatricolazione.
 
 Allegato 3
 
@@ -1023,7 +1023,7 @@ Allegato 4
 
 # Marchi d’identificazione degli autoveicoli e dei rimorchi in circolazione internazionale
 
-1. I marchi di identificazione comprendono:
+1. I marchi di identificazione comprendono:
 
 - a)
   per gli autoveicoli:
@@ -1033,21 +1033,21 @@ Allegato 4
 - b) per i rimorchi, le indicazioni previste ai precedenti commi i) e ii);
 - c) per i ciclomotori, l’indicazione della cilindrata ed il marchio «CM».
 
-2. I marchi indicati al paragrafo 1 del presente allegato debbono essere posti in posizioni accessibili ed essere facilmente leggibili, inoltre essi debbono essere tali che sia difficile modificarli o sopprimerli. Le lettere e le cifre comprese nei marchi saranno sia unicamente in caratteri latini o in corsivo detto inglese ed in cifre arabe, sia ripetute in tale maniera.
+2. I marchi indicati al paragrafo 1 del presente allegato debbono essere posti in posizioni accessibili ed essere facilmente leggibili, inoltre essi debbono essere tali che sia difficile modificarli o sopprimerli. Le lettere e le cifre comprese nei marchi saranno sia unicamente in caratteri latini o in corsivo detto inglese ed in cifre arabe, sia ripetute in tale maniera.
 
 Allegato 5
 
 # Condizioni tecniche relative agli autoveicoli ed ai rimorchi
 
-1. Senza pregiudizio delle disposizioni del paragrafo 2 a) dell’articolo 3 e del paragrafo 1 dell’articolo 39 della presente Convenzione, ogni Parte contraente può, per gli autoveicoli che essa immatricola e per i rimorchi che essa ammette alla circolazione in virtù della propria legislazione nazionale, imporre delle prescrizioni che completino le disposizioni del presente allegato o più rigorose di queste. Tutti i veicoli in circolazione internazionale devono rispondere alle prescrizioni tecniche in vigore nel loro Paese di immatricolazione al momento della loro prima messa su strada.
+1. Senza pregiudizio delle disposizioni del paragrafo 2 a) dell’articolo 3 e del paragrafo 1 dell’articolo 39 della presente Convenzione, ogni Parte contraente può, per gli autoveicoli che essa immatricola e per i rimorchi che essa ammette alla circolazione in virtù della propria legislazione nazionale, imporre delle prescrizioni che completino le disposizioni del presente allegato o più rigorose di queste. Tutti i veicoli in circolazione internazionale devono rispondere alle prescrizioni tecniche in vigore nel loro Paese di immatricolazione al momento della loro prima messa su strada.
 
-2. Ai sensi del presente allegato il termine «rimorchio» non si applica che ai rimorchi destinati ad essere trainati da un autoveicolo.
+2. Ai sensi del presente allegato il termine «rimorchio» non si applica che ai rimorchi destinati ad essere trainati da un autoveicolo.
 
-3. Le Parti contraenti che, conformemente all’articolo primo comma n) della Convenzione, hanno dichiarato di voler assimilare ai motocicli i veicoli a tre ruote la cui massa a vuoto non superi 400 kg (900 libbre) debbono assoggettare tali veicoli alle prescrizioni imposte dal presente allegato sia per i motocicli, sia per gli altri motoveicoli.
+3. Le Parti contraenti che, conformemente all’articolo primo comma n) della Convenzione, hanno dichiarato di voler assimilare ai motocicli i veicoli a tre ruote la cui massa a vuoto non superi 400 kg (900 libbre) debbono assoggettare tali veicoli alle prescrizioni imposte dal presente allegato sia per i motocicli, sia per gli altri motoveicoli.
 
 ## Capitolo I Frenatura
 
-4. Ai fini del presente capitolo:
+4. Ai fini del presente capitolo:
 
 - a) il termine «ruote di un asse» indica le ruote simmetriche, oppure sensibilmente simmetriche, rispetto al piano longitudinale mediano del veicolo, anche se esse non si trovano su di uno stesso asse (un asse tandem è contato come due assi);
 - b) il termine «freno di servizio» indica il dispositivo normalmente utilizzato per rallentare o fermare il veicolo;
@@ -1056,52 +1056,52 @@ Allegato 5
 
 A. – Frenatura degli autoveicoli diversi dai motocicli
 
-5. Ogni autoveicolo diverso da un motociclo deve essere munito di freni che possano essere azionati facilmente da parte del conducente installato al suo posto di guida. Questi freni dovranno assicurare le tre funzioni di frenatura sottoindicate:
+5. Ogni autoveicolo diverso da un motociclo deve essere munito di freni che possano essere azionati facilmente da parte del conducente installato al suo posto di guida. Questi freni dovranno assicurare le tre funzioni di frenatura sottoindicate:
 
 - a) un freno di servizio che consenta di rallentare il veicolo e di fermarlo in modo sicuro, rapido ed efficace quali che siano le sue condizioni di carico e la pendenza ascendente o discendente della strada sulla quale circola;
 - b) un freno di stazionamento che consenta di mantenere un veicolo immobile, quali che siano le sue condizioni di carico, su di una notevole pendenza ascendente o discendente, le superfici attive dei freni restando mantenute in posizione di bloccaggio per mezzo di un dispositivo ad azione puramente meccanica;
 - c) un freno di soccorso che consenta di rallentare e di arrestare il veicolo, quali che siano le sue condizioni di carico, su di una distanza ragionevole, anche in caso di insufficienza del freno di servizio.
 
-6. Con riserva delle disposizioni del paragrafo 5 del presente allegato, i dispositivi che assicurano le tre funzioni di frenatura (freno di servizio, freno di soccorso e freno di stazionamento) possono avere delle parti comuni; la combinazione dei comandi è ammessa solo a condizione che rimangano almeno due comandi distinti.
+6. Con riserva delle disposizioni del paragrafo 5 del presente allegato, i dispositivi che assicurano le tre funzioni di frenatura (freno di servizio, freno di soccorso e freno di stazionamento) possono avere delle parti comuni; la combinazione dei comandi è ammessa solo a condizione che rimangano almeno due comandi distinti.
 
-7. Il freno di servizio deve agire su tutte le ruote del veicolo.
+7. Il freno di servizio deve agire su tutte le ruote del veicolo.
 
-8. Il freno di soccorso deve poter agire almeno su una ruota di ciascun lato del piano longitudinale mediano dei veicolo; la stessa disposizione si applica al freno di stazionamento.
+8. Il freno di soccorso deve poter agire almeno su una ruota di ciascun lato del piano longitudinale mediano dei veicolo; la stessa disposizione si applica al freno di stazionamento.
 
-9. Il freno di servizio ed il freno di stazionamento debbono agire su delle superfici frenate collegate alle ruote in maniera permanente per mezzo di pezzi sufficientemente robusti.
+9. Il freno di servizio ed il freno di stazionamento debbono agire su delle superfici frenate collegate alle ruote in maniera permanente per mezzo di pezzi sufficientemente robusti.
 
-10. Nessuna superficie frenata deve poter essere disinnestata dalle ruote. Tuttavia, tale disinnesto è ammesso per alcune delle superfici frenate, a condizione:
+10. Nessuna superficie frenata deve poter essere disinnestata dalle ruote. Tuttavia, tale disinnesto è ammesso per alcune delle superfici frenate, a condizione:
 
 - a) che esso sia soltanto momentaneo, per esempio durante un cambio dei rapporti di trasmissione;
 - b) che, nel caso del freno di stazionamento, esso non sia possibile senza l’azione del conducente; e
 - c) che, nel caso del freno di servizio o del freno di soccorso, l’azione dì frenatura continui a poter essere esercitata con l’efficienza prescritta conformemente al paragrafo 5 del presente allegato.
 
-10<sup>bis</sup>. L’insieme dei dispositivi di frenatura di un veicolo deve essere concepito e realizzato in modo tale da poter garantire il buon funzionamento del freno di servizio anche dopo un ripetuto e prolungato azionamento.
+10<sup>bis</sup>. L’insieme dei dispositivi di frenatura di un veicolo deve essere concepito e realizzato in modo tale da poter garantire il buon funzionamento del freno di servizio anche dopo un ripetuto e prolungato azionamento.
 
-10<sup>ter</sup>. L’azione del freno di servizio deve essere convenientemente ripartita e sincronizzata tra i vari assi del veicolo.
+10<sup>ter</sup>. L’azione del freno di servizio deve essere convenientemente ripartita e sincronizzata tra i vari assi del veicolo.
 
-10<sup>quater</sup>. Se l’azionamento del freno di servizio è parzialmente o completamente assistito da una fonte d’energia diversa da quella muscolare dei conducente, la capacità di frenatura del veicolo su una distanza ragionevole deve essere assicurata anche qualora la fonte d’energia venisse meno.
+10<sup>quater</sup>. Se l’azionamento del freno di servizio è parzialmente o completamente assistito da una fonte d’energia diversa da quella muscolare dei conducente, la capacità di frenatura del veicolo su una distanza ragionevole deve essere assicurata anche qualora la fonte d’energia venisse meno.
 
 B. – Frenatura dei rimorchi
 
-11. Senza pregiudizio delle disposizioni del paragrafo 17-c) del presente allegato, ogni rimorchio diverso da un rimorchio leggero deve essere munito di freni, e precisamente:
+11. Senza pregiudizio delle disposizioni del paragrafo 17-c) del presente allegato, ogni rimorchio diverso da un rimorchio leggero deve essere munito di freni, e precisamente:
 
 - a) un freno di servizio che consenta di rallentare il veicolo e di fermarlo in modo sicuro, rapido ed efficace, quali che siano le sue condizioni di carico e la pendenza ascendente o discendente della strada sulla quale circola;
 - b) un freno di stazionamento che consenta di mantenere immobile il veicolo, su di una notevole pendenza ascendente o discendente, le superfici attive del freno restando mantenute in posizione di bloccaggio per mezzo di un dispositivo ad azione puramente meccanica.
 
-12. I dispositivi che assicurano le due funzioni di frenatura (servizio e stazionamento) possono avere delle parti comuni.
+12. I dispositivi che assicurano le due funzioni di frenatura (servizio e stazionamento) possono avere delle parti comuni.
 
-13. Il freno di servizio deve agire su tutte le ruote del rimorchio. L’azione del freno di servizio deve essere convenientemente ripartita e sincronizzata tra i vari assi del veicolo.
+13. Il freno di servizio deve agire su tutte le ruote del rimorchio. L’azione del freno di servizio deve essere convenientemente ripartita e sincronizzata tra i vari assi del veicolo.
 
-14. Il freno di servizio deve poter essere azionato mediante il comando della frenatura di servizio del veicolo trattore, tuttavia, se la massa massima autorizzata del rimorchio non supera 3500 kg (7700 libbre), il freno può essere realizzato in modo da non poter essere azionato, durante la marcia, che dal semplice avvicinamento del rimorchio al veicolo trattore (frenatura per inerzia).
+14. Il freno di servizio deve poter essere azionato mediante il comando della frenatura di servizio del veicolo trattore, tuttavia, se la massa massima autorizzata del rimorchio non supera 3500 kg (7700 libbre), il freno può essere realizzato in modo da non poter essere azionato, durante la marcia, che dal semplice avvicinamento del rimorchio al veicolo trattore (frenatura per inerzia).
 
-15. Il freno di servizio ed il freno di stazionamento debbono agire su delle superfici frenate collegate alle ruote in maniera permanente per mezzo di pezzi sufficientemente robusti.
+15. Il freno di servizio ed il freno di stazionamento debbono agire su delle superfici frenate collegate alle ruote in maniera permanente per mezzo di pezzi sufficientemente robusti.
 
-16. I dispositivi di frenatura debbono essere tali che l’arresto del rimorchio sia assicurato automaticamente in caso di rottura del dispositivo di accoppiamento, durante la marcia. Tuttavia, tale prescrizione non si applica ai rimorchi ad un solo asse o a due assi distanti uno dall’altro meno di un metro (40 pollici) a condizione che la loro massa massima autorizzata non superi 1500 kg (3300 libbre) e, ad eccezione dei semirimorchi, che siano muniti, oltre al dispositivo di accoppiamento, di un collegamento secondario.
+16. I dispositivi di frenatura debbono essere tali che l’arresto del rimorchio sia assicurato automaticamente in caso di rottura del dispositivo di accoppiamento, durante la marcia. Tuttavia, tale prescrizione non si applica ai rimorchi ad un solo asse o a due assi distanti uno dall’altro meno di un metro (40 pollici) a condizione che la loro massa massima autorizzata non superi 1500 kg (3300 libbre) e, ad eccezione dei semirimorchi, che siano muniti, oltre al dispositivo di accoppiamento, di un collegamento secondario.
 
 C. – Frenatura dei complessi di veicoli
 
-17. Oltre alle disposizioni delle parti A e B del presente capitolo relative ai veicoli isolati (autoveicoli e rimorchi), le sottoindicate disposizioni si applicano ai complessi di tali veicoli:
+17. Oltre alle disposizioni delle parti A e B del presente capitolo relative ai veicoli isolati (autoveicoli e rimorchi), le sottoindicate disposizioni si applicano ai complessi di tali veicoli:
 
 - a) i dispositivi di frenatura montati su ciascuno dei veicoli che compongono il complesso debbono essere compatibili;
 - b) l’azione del freno di servizio deve essere convenientemente ripartita e sincronizzata fra i vari assi dell’insieme;
@@ -1295,59 +1295,59 @@ Tuttavia, tale condizione non è imposta per i proiettori di profondità o per i
 
 Dispositivo di direzione
 
-46. Ogni autoveicolo deve essere provvisto di un dispositivo di direzione robusto che consenta al conducente di cambiare facilmente, rapidamente e con sicurezza la direzione del proprio veicolo.
+46. Ogni autoveicolo deve essere provvisto di un dispositivo di direzione robusto che consenta al conducente di cambiare facilmente, rapidamente e con sicurezza la direzione del proprio veicolo.
 
-47. Ogni autoveicolo deve essere provvisto di uno o più specchi retrovisori; il numero, le dimensioni e la disposizione di tali specchi debbono essere tali da consentire al conducente di vedere la circolazione verso la parte posteriore del veicolo.
+47. Ogni autoveicolo deve essere provvisto di uno o più specchi retrovisori; il numero, le dimensioni e la disposizione di tali specchi debbono essere tali da consentire al conducente di vedere la circolazione verso la parte posteriore del veicolo.
 
 Avvisatore acustico
 
-48. Ogni autoveicolo deve essere provvisto di almeno un avvisatore acustico di potenza sufficiente. Il suono emesso dall’avvisatore deve essere continuo, uniforme e non stridente. 1 veicoli prioritari ed i veicoli adibiti al trasporto di viaggiatori in servizio pubblico possono avere degli avvisatori acustici supplementari che non sono soggetti a queste esigenze.
+48. Ogni autoveicolo deve essere provvisto di almeno un avvisatore acustico di potenza sufficiente. Il suono emesso dall’avvisatore deve essere continuo, uniforme e non stridente. 1 veicoli prioritari ed i veicoli adibiti al trasporto di viaggiatori in servizio pubblico possono avere degli avvisatori acustici supplementari che non sono soggetti a queste esigenze.
 
 Tergicristallo
 
-49. Ogni autoveicolo avente un parabrezza di dimensioni e di forma tali che il conducente possa normalmente vedere la strada verso l’avanti soltanto attraverso gli elementi trasparenti di tale parabrezza deve essere munito di almeno un tergicristallo efficace e robusto, posto in posizione appropriata e il cui funzionamento non richieda l’intervento costante del conducente.
+49. Ogni autoveicolo avente un parabrezza di dimensioni e di forma tali che il conducente possa normalmente vedere la strada verso l’avanti soltanto attraverso gli elementi trasparenti di tale parabrezza deve essere munito di almeno un tergicristallo efficace e robusto, posto in posizione appropriata e il cui funzionamento non richieda l’intervento costante del conducente.
 
 Lavavetro
 
-50. Ogni autoveicolo, soggetto all’obbligo di essere munito di almeno un tergicristallo, deve essere anche munito di un lavavetro.
+50. Ogni autoveicolo, soggetto all’obbligo di essere munito di almeno un tergicristallo, deve essere anche munito di un lavavetro.
 
 Parabrezza e vetri
 
-51. Su ogni autoveicolo e su ogni rimorchio:
+51. Su ogni autoveicolo e su ogni rimorchio:
 
 - a) Le sostanze trasparenti che costituiscono gli elementi di parete esterna del veicolo, ivi compreso il parabrezza, o di parete interna di separazione, debbono essere tali che, in caso di rottura, il pericolo di lesioni corporali sia ridotto il più possibile;
 - b) I vetri del parabrezza debbono essere fatti di una sostanza la cui trasparenza non si alteri e debbono essere tali da non provocare alcuna deformazione apprezzabile degli oggetti visti in trasparenza e tali che in caso di rottura il conducente possa ancora avere una visione sufficiente della strada.
 
 Dispositivo di retromarcia
 
-52. Ogni autoveicolo deve essere provvisto di un dispositivo di retromarcia manovrabile dal posto di guida. Tuttavia, tale dispositivo non è obbligatorio sui motocicli e sugli autoveicoli a tre ruote simmetriche rispetto al piano longitudinale mediano del veicolo se la loro massa massima autorizzata non supera 400 kg (900 libbre).
+52. Ogni autoveicolo deve essere provvisto di un dispositivo di retromarcia manovrabile dal posto di guida. Tuttavia, tale dispositivo non è obbligatorio sui motocicli e sugli autoveicoli a tre ruote simmetriche rispetto al piano longitudinale mediano del veicolo se la loro massa massima autorizzata non supera 400 kg (900 libbre).
 
 Silenziatore
 
-53. Ogni motore termico di propulsione di un autoveicolo deve essere provvisto di un dispositivo di scappamento silenziatore efficace.
+53. Ogni motore termico di propulsione di un autoveicolo deve essere provvisto di un dispositivo di scappamento silenziatore efficace.
 
 Pneumatici
 
-54. Le ruote degli autoveicoli e dei loro rimorchi debbono essere munite di pneumatici che garantiscano una buona aderenza anche su strada bagnata. Tuttavia la presente disposizione non potrà impedire alle Parti contraenti di autorizzare l’utilizzazione di dispositivi che diano dei risultati almeno equivalenti a quelli che si ottengono con dei pneumatici.
+54. Le ruote degli autoveicoli e dei loro rimorchi debbono essere munite di pneumatici che garantiscano una buona aderenza anche su strada bagnata. Tuttavia la presente disposizione non potrà impedire alle Parti contraenti di autorizzare l’utilizzazione di dispositivi che diano dei risultati almeno equivalenti a quelli che si ottengono con dei pneumatici.
 
 Indicatore di velocità
 
-55. Ogni autoveicolo capace di superare su strada piana la velocità di 40 km (25 miglia) all’ora deve essere provvisto di un indicatore di velocità; ogni Parte contraente può, tuttavia, esonerare da tale obbligo determinate categorie di motocicli e di altri veicoli leggeri.
+55. Ogni autoveicolo capace di superare su strada piana la velocità di 40 km (25 miglia) all’ora deve essere provvisto di un indicatore di velocità; ogni Parte contraente può, tuttavia, esonerare da tale obbligo determinate categorie di motocicli e di altri veicoli leggeri.
 
 Dispositivo di segnalazione a bordo degli autoveicoli
 
-56. Il dispositivo previsto al paragrafo 5 dell’articolo 23 ed al paragrafo 6 dell’allegato 1 della Convenzione, deve essere:
+56. Il dispositivo previsto al paragrafo 5 dell’articolo 23 ed al paragrafo 6 dell’allegato 1 della Convenzione, deve essere:
 
 - a) sia un pannello costituito da un triangolo equilatero a bordi rossi ed a fondo vuoto o di colore chiaro; i bordi rossi debbono essere provvisti di una striscia rifrangente; possono inoltre essere provvisti di una parte fluorescente rossa e/o essere illuminati per trasparenza; il pannello deve essere tale da poter essere collocato in posizione verticale stabile;
 - b) sia un altro dispositivo egualmente efficace prescritto dalla legislazione del Paese in cui il veicolo è immatricolato.
 
 Dispositivo antifurto
 
-57. Ogni autoveicolo deve essere provvisto di un dispositivo antifurto che, a partire dal momento in cui il veicolo è lasciato in sosta, impedisca il funzionamento o blocchi un organo essenziale del veicolo stesso.
+57. Ogni autoveicolo deve essere provvisto di un dispositivo antifurto che, a partire dal momento in cui il veicolo è lasciato in sosta, impedisca il funzionamento o blocchi un organo essenziale del veicolo stesso.
 
 Dispositivi di trattenuta
 
-58. Ogni qualvolta sia tecnicamente possibile, tutti i sedili rivolti verso il davanti dei veicoli della categoria B contemplati agli allegati 6 e 7 della presente Convenzione, ad eccezione dei veicoli costruiti o utilizzati per fini particolari e definiti dalla legislazione nazionale, devono essere muniti di una cintura di sicurezza omologata o di un dispositivo omologato di simile efficacia.
+58. Ogni qualvolta sia tecnicamente possibile, tutti i sedili rivolti verso il davanti dei veicoli della categoria B contemplati agli allegati 6 e 7 della presente Convenzione, ad eccezione dei veicoli costruiti o utilizzati per fini particolari e definiti dalla legislazione nazionale, devono essere muniti di una cintura di sicurezza omologata o di un dispositivo omologato di simile efficacia.
 
 Disposizioni generali
 
@@ -1383,9 +1383,9 @@ Disposizioni generali
 
 ## Capitolo V Disposizioni transitorie
 
-62. Gli autoveicoli immatricolati per la prima volta ed i rimorchi posti in circolazione sul territorio di una Parte contraente prima dell’entrata in vigore della presente Convenzione o due anni dopo tale entrata in vigore non sono soggetti alle disposizioni del presente allegato, purché soddisfino alle prescrizioni delle parti I, II e III dell’allegato 6 della Convenzione del 1949 sulla circolazione stradale.
+62. Gli autoveicoli immatricolati per la prima volta ed i rimorchi posti in circolazione sul territorio di una Parte contraente prima dell’entrata in vigore della presente Convenzione o due anni dopo tale entrata in vigore non sono soggetti alle disposizioni del presente allegato, purché soddisfino alle prescrizioni delle parti I, II e III dell’allegato 6 della Convenzione del 1949 sulla circolazione stradale.
 
-62<sup>bis</sup>. Gli autoveicoli immatricolati per la prima volta ed i rimorchi posti in circolazione sul territorio di una Parte contraente prima dell’entrata in vigore del presente Accordo o due anni dopo tale entrata in vigore non sono soggetti alle disposizioni del presente allegato, purché soddisfino alle prescrizioni dell’allegato 5 della Convenzione del 1968 sulla circolazione stradale o alle altre disposizioni contemplate nel capitolo V del presente allegato.
+62<sup>bis</sup>. Gli autoveicoli immatricolati per la prima volta ed i rimorchi posti in circolazione sul territorio di una Parte contraente prima dell’entrata in vigore del presente Accordo o due anni dopo tale entrata in vigore non sono soggetti alle disposizioni del presente allegato, purché soddisfino alle prescrizioni dell’allegato 5 della Convenzione del 1968 sulla circolazione stradale o alle altre disposizioni contemplate nel capitolo V del presente allegato.
 
 Allegato 6
 
@@ -1461,13 +1461,13 @@ Allegato 7
 
 # Patente internazionale di guida
 
-1. La patente è un libretto di formato A6 (148 x 105 mm ‑ 5,82 x 4,13 pollici). La copertina è grigia; le pagine interne sono bianche.
+1. La patente è un libretto di formato A6 (148 x 105 mm ‑ 5,82 x 4,13 pollici). La copertina è grigia; le pagine interne sono bianche.
 
-2. Il recto e il verso del primo foglietto della copertina sono conformi rispettivamente alle pagine modello n. 1 e 2 sottoindicate; sono stampate nella lingua nazionale, o almeno in una delle lingue nazionali, dello Stato che rilascia la patente. Le ultime due pagine interne sono due pagine affiancate conformi al modello 3 sotto riportato e sono stampate in francese. Le pagine interne che precedono queste due pagine riproducono in varie lingue, di cui obbligatoriamente l’inglese, lo spagnolo ed il russo, la prima di tali due pagine.
+2. Il recto e il verso del primo foglietto della copertina sono conformi rispettivamente alle pagine modello n. 1 e 2 sottoindicate; sono stampate nella lingua nazionale, o almeno in una delle lingue nazionali, dello Stato che rilascia la patente. Le ultime due pagine interne sono due pagine affiancate conformi al modello 3 sotto riportato e sono stampate in francese. Le pagine interne che precedono queste due pagine riproducono in varie lingue, di cui obbligatoriamente l’inglese, lo spagnolo ed il russo, la prima di tali due pagine.
 
-3. Le indicazioni manoscritte o dattilografate apposte sulla patente saranno in caratteri latini o in corsivo detto inglese.
+3. Le indicazioni manoscritte o dattilografate apposte sulla patente saranno in caratteri latini o in corsivo detto inglese.
 
-4. Le Parti contraenti che rilasciano o che autorizzano il rilascio delle patenti internazionali di guida il cui foglietto di copertina è stampato in una lingua che non è né l’inglese, né lo spagnolo, né il francese, né il russo comunicheranno al Segretario generale dell’organizzazione delle Nazioni unite la traduzione in tale lingua del testo del modello n. 3 sottoindicato.
+4. Le Parti contraenti che rilasciano o che autorizzano il rilascio delle patenti internazionali di guida il cui foglietto di copertina è stampato in una lingua che non è né l’inglese, né lo spagnolo, né il francese, né il russo comunicheranno al Segretario generale dell’organizzazione delle Nazioni unite la traduzione in tale lingua del testo del modello n. 3 sottoindicato.
 
 **Pagina modello n. 1**
 
@@ -1550,9 +1550,9 @@ Modello 3 (pagina di destra)
 - <sup>5)</sup> Nome dello Stato.
 - <sup>6)</sup> Firma e sigillo o timbro dell’autorità che ha annullato la validità della patente sul proprio territorio. Se tutti gli spazi previsti per le esclusioni su questa pagina sono già utilizzati, ogni altra esclusione dovrebbe essere scritta sul retro.
 
-Campo d’applicazione il 2 ottobre 2024
+Campo d’applicazione il 10 luglio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 29 giugno | 2000 A | 29 giugno | 2001 |
 | Andorra | 25 settembre | 2024 A | 25 settembre | 2025 |
@@ -1649,7 +1649,7 @@ Campo d’applicazione il 2 ottobre 2024
 | Uzbekistan | 17 gennaio | 1995 A | 17 gennaio | 1996 |
 | Vietnam<sup>*</sup> | 20 agosto | 2014 A | 20 agosto | 2015 |
 | Zimbabwe<sup>*</sup> | 31 luglio | 1981 A | 31 luglio | 1982 |
-| * Riserve e dichiarazioni.(gli * del campo d’applicazione non comprendono le dichiarazioni di tutti gli Stati parte relative al segno distintivo dei veicoli in circolazione internazionale, conformemente all’art. 45 par. 4).Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faeröer, né alla Groenlandia<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.(gli * del campo d’applicazione non comprendono le dichiarazioni di tutti gli Stati parte relative al segno distintivo dei veicoli in circolazione internazionale, conformemente all’art. 45 par. 4).Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faeröer, né alla Groenlandia<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -1677,28 +1677,29 @@ Segni distintivi dei veicoli in circolazione internazionale
 
 (art. 45 par. 4)
 
-| Albania | AL | Monaco | MC |
+| Albania | AL | Marocco | MA |
 |---|---|---|---|
-| Andorra | AND | Moldova | MD |
-| Armenia | AM | Mongolia | MGL |
-| Austria | A | Montenegro | MNE |
-| Azerbaigian | AZ | Myanmar | MYA |
-| Bahrein | BRN | Niger | RN |
-| Bielorussia | BY | Norvegia | N |
-| Belgio | B | Paesi Bassi | NL |
-| Bosnia ed Erzegovina | BIH | Pakistan | PK |
-| Brasile | BR | Palestina | PS |
-| Bulgaria | BG | Polonia | PL |
-| Capo Verde | CV | Regno Unito | UK |
-| Ceca, Repubblica | CZ | Gibilterra | GBZ |
-| Congo (Kinshasa) | ZRE | Guernesey | GBG |
-| Croazia | HR | Jersey | GBJ |
-| Costa d’Avorio | CI | Rep. Centrafricana | RCA |
-| Danimarca | DK | Romania | RO |
-| Egitto | EG | Russia | RUS |
-| Estonia | EST | San Marino | RSM |
-| Filippine | RP | Seicelle | SY |
-| Finlandia | FIN | Senegal | SN |
+| Andorra | AND | Monaco | MC |
+| Armenia | AM | Moldova | MD |
+| Austria | A | Mongolia | MGL |
+| Azerbaigian | AZ | Montenegro | MNE |
+| Bahrein | BRN | Myanmar | MYA |
+| Bielorussia | BY | Niger | RN |
+| Belgio | B | Norvegia | N |
+| Bosnia ed Erzegovina | BIH | Paesi Bassi | NL |
+| Brasile | BR | Pakistan | PK |
+| Bulgaria | BG | Palestina | PS |
+| Capo Verde | CV | Polonia | PL |
+| Ceca, Repubblica | CZ | Regno Unito | UK |
+| Congo (Kinshasa) | ZRE | Gibilterra | GBZ |
+| Croazia | HR | Guernesey | GBG |
+| Costa d’Avorio | CI | Jersey | GBJ |
+| Danimarca | DK | Rep. Centrafricana | RCA |
+| Egitto | EG | Romania | RO |
+| Estonia | EST | Russia | RUS |
+| Filippine | RP | San Marino | RSM |
+| Finlandia | FIN | Seicelle | SY |
+| Regione autonoma<br> delle Isole Åland | AX | Senegal | SN |
 | Francia (Francia-Territori d’oltre mare) | F | Serbia | SRB |
 | Georgia | GE | Slovacchia | SK |
 | Germania | D | Slovenia | SLO |
@@ -1716,7 +1717,6 @@ Segni distintivi dei veicoli in circolazione internazionale
 | Lituania | LT | Vietnam | VN |
 | Lussemburgo | L | Zimbabwe | ZW |
 | Macedonia del Nord | MK |  |  |
-| Marocco | MA |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. a del DF del 15 dic. 1978 (RU 1993 400).
 [^2]: Introdotta dagli emendamenti del 14 dic. 2020, in vigore dal 14 lug. 2022 (RU 2022 51).
