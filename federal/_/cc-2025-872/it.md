@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/872"
 title: "Accordo multilaterale del 28 agosto 2025 tra Autorità competenti concernente lo scambio di Dichiarazioni di informazioni Global Anti-Base Erosion"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/872/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2025-872-20260101-it-xml.xml"
+version: "2026-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/872/20260710/it/xml/fedlex-data-admin-ch-eli-cc-2025-872-20260710-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Traduzione
 
 Accordo multilaterale<br>tra Autorità competenti concernente lo scambio di Dichiarazioni di informazioni *Global Anti-Base Erosion*
 
-Concluso il 28 agosto 2025<br>Applicato provvisoriamente dal 1° gennaio 2026
+Concluso il 28 agosto 2025<br>Applicato provvisoriamente dal 1° gennaio 2026<br>Approvato dall’Assemblea federale del 20 marzo 2026[^1]<br>Entrato in vigore per la Svizzera il 10 luglio 2026[^2]
 
-(Stato 1° gennaio 2026)
+(Stato 10 luglio 2026)
 
 Considerato che le Giurisdizioni dei firmatari dell’Accordo multilaterale tra Autorità competenti concernente lo scambio di Dichiarazioni di informazioni *Global Anti-Base Erosion* («Accordo») sono le Parti della Convenzione sulla reciproca assistenza amministrativa in materia fiscale o della stessa Convenzione sulla reciproca assistenza amministrativa in materia fiscale così come emendata dal Protocollo (insieme «Convenzione», singolarmente «Convenzione originaria» o «Convenzione modificata»), o i territori compresi da questa Convenzione;
 
@@ -154,3 +154,36 @@ Salvo se stabilito diversamente nel presente Accordo, il Segretariato dell’Org
 Fatto in francese e in inglese, entrambi i testi facenti ugualmente fede.
 
 (Seguono le firme)
+
+Campo d’applicazione il 10 luglio 2026
+
+La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra Autorità competenti concernente lo scambio di Dichiarazioni di informazioni *Global Anti-Base Erosion* verso gli Stati e i territori seguenti conformemente al paragrafo 2 della sezione 8 del presente Accordo:
+
+|  | Con effetto dal |
+|---|---|
+| Australia | 1° gennaio 2024 |
+| Austria | 1° gennaio 2024 |
+| Canada | 1° gennaio 2024 |
+| Corea (Sud) | 1° gennaio 2024 |
+| Croazia | 1° gennaio 2024 |
+| Danimarca | 1° gennaio 2024 |
+| Finlandia | 1° gennaio 2024 |
+| Giappone | 1° gennaio 2024 |
+| Gibilterra | 1° gennaio 2024 |
+| Hong Kong (Cina) | 1° gennaio 2024 |
+| Irlanda | 1° gennaio 2024 |
+| Italia | 1° gennaio 2024 |
+| Liechtenstein | 1° gennaio 2024 |
+| Lussemburgo | 1° gennaio 2024 |
+| Norvegia | 1° gennaio 2024 |
+| Paesi Bassi | 1° gennaio 2024 |
+| Regno Unito | 1° gennaio 2024 |
+| Slovacchia | 1° gennaio 2024 |
+| Slovenia | 1° gennaio 2024 |
+| Spagna | 1° gennaio 2024 |
+| Sudafrica | 1° gennaio 2024 |
+| Svezia | 1° gennaio 2024 |
+| Ungheria | 1° gennaio 2024 |
+
+[^1]: Art. 1 cpv. 1 del DF del 20 mar. 2026 (RU 2026 645).
+[^2]: RU 2026 396
