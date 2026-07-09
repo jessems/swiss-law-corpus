@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protocollo del 1<sup>o</sup> marzo 1973 sulla segnaletica sul piano stradale aggiuntivo all'Accordo europeo completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l'8 novembre 1968 (con All.)"
 lang: "it"
-version: "2025-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20251023/it/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20251023-it-xml.xml"
+version: "2026-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20260710/it/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20260710-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo<br>sulla segnaletica sul piano stradale, aggiuntivo all’Accordo eur
 
 Concluso a Ginevra il 1° marzo 1973<br>Approvato dall’Assemblea federale il 15 dicembre 1978[^1]<br>Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991<br>Entrato in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 23 ottobre 2025)
+(Stato 10 luglio 2026)
 
 Le Parti contraenti,
 
@@ -623,7 +623,7 @@ Figura A-57
 
 Segnalamento di un ostacolo
 
-Campo d’applicazione il 23 giugno 2023
+Campo d’applicazione il 10 luglio 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -635,12 +635,12 @@ Campo d’applicazione il 23 giugno 2023
 | Bosnia e Erzegovina | 12 gennaio | 1994 S | 6 marzo | 1992 |
 | Bulgaria<sup>*</sup> | 28 dicembre | 1978 A | 25 aprile | 1985 |
 | Ceca, Repubblica<sup>*</sup> | 2 giugno | 1993 S | 1° gennaio | 1993 |
-| Cipro<sup>*</sup> | 16 agosto | 2016 A | 16 agosto | 2017 |
+| Cipro<sup>*</sup> <sup>**</sup> | 16 agosto | 2016 A | 16 agosto | 2017 |
 | Danimarca<sup>*</sup> | 3 novembre | 1986 A | 3 novembre | 1987 |
-| Finlandia<sup>*</sup> | 1° aprile | 1985 A | 1° aprile | 1986 |
+| Finlandia | 1° aprile | 1985 A | 1° aprile | 1986 |
 | Georgia | 15 maggio | 2001 A | 15 maggio | 2002 |
 | Germania<sup>*</sup> | 3 agosto | 1978 | 25 aprile | 1985 |
-| Grecia | 18 dicembre | 1986 A | 18 dicembre | 1987 |
+| Grecia<sup>**</sup> | 18 dicembre | 1986 A | 18 dicembre | 1987 |
 | Italia | 7 febbraio | 1997 A | 7 febbraio | 1998 |
 | Kazakistan | 7 giugno | 2011 A | 7 giugno | 2012 |
 | Liechtenstein<sup>*</sup> | 2 marzo | 2020 A | 2 marzo | 2021 |
@@ -659,7 +659,7 @@ Campo d’applicazione il 23 giugno 2023
 | Turkmenistan | 31 agosto | 2020 A | 31 agosto | 2021 |
 | Ucraina<sup>*</sup> | 9 maggio | 1984 A | 9 maggio | 1985 |
 | Ungheria | 16 marzo | 1976 | 25 aprile | 1985 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: https://treaties.un.org / > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
 Riserve e dichiarazioni
 

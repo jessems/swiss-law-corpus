@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protocole du 1<sup>er</sup> mars 1973 sur les marques routières, additionnel à l'Accord européen complétant la Convention sur la signalisation routière ouverte à la signature à Vienne le 8 novembre 1968 (avec annexe)"
 lang: "fr"
-version: "2025-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20251023/fr/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20251023-fr-xml.xml"
+version: "2026-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20260710/fr/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20260710-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole<br>sur les marques routières, additionnel à l’Accord européen com
 
 Conclu à Genève le 1<sup>er</sup> mars 1973<br>Approuvé par l’Assemblée fédérale le 15 décembre 1978[^1]<br>Instrument de ratification déposé par la Suisse le 11 décembre 1991<br>Entré en vigueur pour la Suisse le 11 décembre 1992
 
-(État le 23 octobre 2025)
+(État le 10 juillet 2026)
 
 Les Parties contractantes,
 
@@ -429,7 +429,7 @@ Ce paragraphe se lira comme suit:
 
 «Le diagramme A‑57 donne un exemple de marques sur un obstacle. Pour effectuer ce marquage, il devrait être employé des bandes alternées noires et blanches ou noires et jaunes.»
 
-**Diagrammes**
+# Diagrammes
 
 Diagramme A-1
 
@@ -621,7 +621,7 @@ Diagramme A-56
 
 Marquage signalant l’interdiction du stationnement
 
-Champ d’application le 23 octobre 2025
+Champ d’application le 10 juillet 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -635,7 +635,7 @@ Champ d’application le 23 octobre 2025
 | Bulgarie* | 28 décembre | 1978 A | 25 avril | 1985 |
 | Chypre* ** | 16 août | 2016 A | 16 août | 2017 |
 | Danemark* | 3 novembre | 1986 A | 3 novembre | 1987 |
-| Finlande* | 1<sup>er</sup> avril | 1985 A | 1<sup>er</sup> avril | 1986 |
+| Finlande | 1<sup>er</sup> avril | 1985 A | 1<sup>er</sup> avril | 1986 |
 | Géorgie | 15 mai | 2001 A | 15 mai | 2002 |
 | Grèce** | 18 décembre | 1986 A | 18 décembre | 1987 |
 | Hongrie* | 16 mars | 1976 | 25 avril | 1985 |
@@ -647,7 +647,7 @@ Champ d’application le 23 octobre 2025
 | Moldova | 27 octobre | 2015 A | 27 octobre | 2016 |
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Pays-Bas* <sup>a</sup> | 8 novembre | 2007 A | 8 novembre | 2008 |
-| Pologne<sup>*</sup> | 23 août | 1984 A | 23 août | 1985 |
+| Pologne* | 23 août | 1984 A | 23 août | 1985 |
 | République tchèque* | 2 juin | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Russie* | 6 avril | 1984 A | 25 avril | 1985 |
 | Serbie | 12 mars | 2001 S | 27 avril | 1992 |
