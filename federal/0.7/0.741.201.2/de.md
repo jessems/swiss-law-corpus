@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protokoll vom 1. März 1973 über Strassenmarkierungen zum Europäischen Zusatzübereinkommen zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2025-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20251023/de/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20251023-de-xml.xml"
+version: "2026-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20260710/de/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20260710-de-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ zum Europäischen Zusatzübereinkommen zum Übereinkommen über Strassenverkehrs
 
 Abgeschlossen in Genf am 1. März 1973 <br>Von der Bundesversammlung genehmigt am 15. Dezember 1978[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991 <br>In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 23. Oktober 2025)
+(Stand am 10. Juli 2026)
 
 Die Vertragsparteien
 
@@ -544,7 +544,7 @@ Zeichnung A-56
 
 Markierung eines Parkverbots
 
-Geltungsbereich am 23. Oktober 2025
+Geltungsbereich am 10. Juli 2026
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -556,7 +556,7 @@ Geltungsbereich am 23. Oktober 2025
 | Bulgarien | 28. Dezember | 1978 B | 25. April | 1985 |
 | Dänemark* | 3. November | 1986 B | 3. November | 1987 |
 | Deutschland* | 3. August | 1978 | 25. April | 1985 |
-| Finnland* | 1. April | 1985 B | 1. April | 1986 |
+| Finnland | 1. April | 1985 B | 1. April | 1986 |
 | Georgien | 15. Mai | 2001 B | 15. Mai | 2002 |
 | Griechenland** | 18. Dezember | 1986 B | 18. Dezember | 1987 |
 | Italien | 7. Februar | 1997 B | 7. Februar | 1998 |
