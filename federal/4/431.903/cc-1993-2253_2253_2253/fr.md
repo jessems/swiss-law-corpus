@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE)"
 short: "OREE"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20250601-fr-xml-1.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20260715/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20260715-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le Registre des entreprises et des établissements
 
 (OREE[^1])
 
-du 30 juin 1993 (État le 1<sup>er</sup> juin 2025)
+du 30 juin 1993 (État le 15 juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -209,13 +209,7 @@ L’OFS accède aux sources de données visées à l’art. 4 via une interface 
 
 Les données contenues dans le REE qui permettent de déduire des faits relatifs à une entreprise ou à un établissement ne doivent en aucun cas faire l’objet d’une publication, à l’exception du code de l’activité économique.
 
-###### Art. 13 Émoluments
-
-<sup>1</sup> En règle générale, l’OFS communique les données du REE contre émolument.
-
-<sup>2</sup> La communication de données du REE à des services de la Confédération et à des services cantonaux ou communaux de statistique, ainsi qu’à d’autres services exécutant des tâches de la Confédération, est gratuite.
-
-<sup>3</sup> Le calcul des émoluments se fonde sur les dispositions de l’ordonnance du 30 juin 1993 sur les émoluments pour les prestations de services statistiques des unités administratives fédérales[^62].
+###### Art. 13[^62]
 
 # Section 4 Protection et sécurité des données, dispositions pénales
 
@@ -313,7 +307,7 @@ Annexe
 [^59]: Nouvelle teneur selon l’annexe 2 ch. II 56 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^60]: Nouvelle teneur selon le ch. I de l’O du 4 mars 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 176).
 [^61]: Nouvelle teneur selon le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000 (RO 2000 1735).
-[^62]: [RO 1993 2243; 1995 153 annexe 1 ch. 3; 2000 667 1555 art. 18. RO 2003 2197 art. 23]. Voir actuellement l’O du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération (RS 431.09).
+[^62]: Abrogé par l’annexe 2 ch. 4 de l’O du 5 juin 2026 sur les émoluments dans le domaine statistique, avec effet au 15 juil. 2026 (RO 2026 326).
 [^63]: RS 235.1
 [^64]: Nouvelle teneur selon l’annexe 2 ch. II 56 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^65]: Nouvelle teneur selon l’annexe ch. 26 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
