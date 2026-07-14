@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments perçus par l'Office fédéral de l'agriculture (OEmol-OFAG)"
 short: "OEmol-OFAG"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-415-20250101-fr-xml-5.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20260715/fr/xml/fedlex-data-admin-ch-eli-cc-2006-415-20260715-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative aux émoluments perçus<br>par l’Office fédéral de l�
 
 (OEmol-OFAG)
 
-du 16 juin 2006 (État le 1<sup>er</sup> janvier 2025)
+du 16 juin 2006 (État le 15 juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -26,23 +26,23 @@ arrête:
 
 ###### Art. 1[^4] Champ d’application
 
-<sup>1</sup> La présente ordonnance régit les émoluments perçus par l’Office fédéral de l’agriculture (OFAG), y compris sa station fédérale de recherches agronomiques Agroscope et son Haras, pour les prestations fournies et les décisions rendues en vertu de la loi du 29 avril 1998 sur l’agriculture et de ses dispositions d’exécution, et pour les prestations statistiques visées par la loi du 9 octobre 1992 sur la statistique fédérale[^5].[^6]
+<sup>1</sup> La présente ordonnance régit les émoluments perçus par l’Office fédéral de l’agriculture (OFAG), y compris sa station fédérale de recherches agronomiques Agroscope et son Haras, pour les prestations fournies et les décisions rendues en vertu de la loi du 29 avril 1998 sur l’agriculture et de ses dispositions d’exécution.[^5]
 
 <sup>2</sup> Au surplus, elle régit les émoluments perçus par les organes d’exécution auxquels l’OFAG a confié des tâches d’exécution.
 
-###### Art. 2[^7] Applicabilité de l’ordonnance générale sur les émoluments
+###### Art. 2[^6] Applicabilité de l’ordonnance générale sur les émoluments
 
-<sup>1</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)[^8] s’applique, sauf disposition particulière de la présente ordonnance.
+<sup>1</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)[^7] s’applique, sauf disposition particulière de la présente ordonnance.
 
 <sup>2</sup> Les art. 2, al. 2, et 6 à 14 OGEmol s’appliquent par analogie à la perception d’émoluments par les organes d’exécution auxquels l’OFAG a confié des tâches d’exécution.
 
-###### Art. 3[^9]
+###### Art. 3[^8]
 
-###### Art. 3a[^10] Renonciation aux émoluments
+###### Art. 3a[^9] Renonciation aux émoluments
 
 Aucun émolument n’est perçu pour:
 
-- a. l’acquisition de prestations statistiques de l’OFAG par l’Office fédéral de la statistique;
+- a.[^10] …
 - b. les décisions rendues en matière d’aides financière et de rémunération;
 - c.[^11] l’utilisation des services électroniques de l’OFAG par des tiers qui agissent uniquement en vertu d’un mandat de droit public ou qui soutiennent la mise en œuvre du droit de l’UE.
 
@@ -155,10 +155,6 @@ Annexe 2
 | 1.3 Aucun émolument n’est prélevé |  |
 | a. de personnes soumises à annonce qui acquièrent les données annoncées par elles; |  |
 | b. pour l’acquisition de données laitières selon les annexes 1 et 2 de l’ordonnance du 30 octobre 2002 sur les interprofessions et les organisations de producteurs[^27]. |  |
-| 2 Évaluations standard |  |
-| Abonnement annuel pour l’accès à la plateforme d’évaluation de l’OFAG, pour pouvoir télécharger les évaluations standard des domaines suivants:– Structures des exploitations laitières en Suisse– Mise en valeur– Marché– Dépenses de la Confédération | Abonnement pour 1 personne physique: 300 par année; abonnement pour 1 entreprise (2–5 personnes physiques): 600 par année |
-| 3 Évaluations individuelles sur demande et acquisitions d’évaluations standard individuelles |  |
-| – Évaluation individuelle sur la base des données laitières disponibles (pas de données d’exploitation)– Acquisition d’évaluations standard pour lesquelles la personne intéressée n’a pas souscrit d’abonnement | Selon le temps consacré tarif horaire de 100 |
 
 Annexe 3
 
@@ -204,12 +200,12 @@ Annexe 3
 [^2]: RS 910.1
 [^3]: Nouvelle teneur selon le ch. I 2 de l’O du 1er mai 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 1615).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2315).
-[^5]: RS 431.01
-[^6]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 675).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2315).
-[^8]: RS 172.041.1
-[^9]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 675).
-[^10]: Introduit par le ch. I de l’O du 12 mai 2010 (RO 2010 2315). Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4491).
+[^5]: Nouvelle teneur selon l’annexe 2 ch. 6 de l’O du 5 juin 2026 sur les émoluments dans le domaine statistique, en vigueur depuis le 15 juil. 2026 (RO 2026 326).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2315).
+[^7]: RS 172.041.1
+[^8]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 675).
+[^9]: Introduit par le ch. I de l’O du 12 mai 2010 (RO 2010 2315). Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4491).
+[^10]: Abrogée par l’annexe 2 ch. 6 de l’O du 5 juin 2026 sur les émoluments dans le domaine statistique, avec effet au 15 juil. 2026 (RO 2026 326).
 [^11]: Introduite par l’annexe à l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4279).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2315).
 [^13]: RS 916.20
