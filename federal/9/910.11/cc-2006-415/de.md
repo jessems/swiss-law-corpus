@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Verordnung vom 16. Juni 2006 über Gebühren des Bundesamtes für Landwirtschaft (GebV-BLW)"
 short: "GebV-BLW"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2006-415-20250101-de-xml-5.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20260715/de/xml/fedlex-data-admin-ch-eli-cc-2006-415-20260715-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Gebühren des Bundesamtes für Landwirtschaft
 
 (GebV-BLW)
 
-vom 16. Juni 2006 (Stand am 1. Januar 2025)
+vom 16. Juni 2006 (Stand am 15. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -26,23 +26,23 @@ verordnet:
 
 ###### Art. 1[^4] Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Erhebung von Gebühren durch das Bundesamt für Landwirtschaft (BLW), einschliesslich seiner Forschungsanstalt Agroscope und seines Gestüts, für Dienstleistungen und Verfügungen im Bereich des Landwirtschaftsgesetzes vom 29. April 1998 und dessen Ausführungserlassen sowie für statistische Dienstleistungen nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^5], die das BLW erbringt.[^6]
+<sup>1</sup> Diese Verordnung regelt die Erhebung von Gebühren durch das Bundesamt für Landwirtschaft (BLW), einschliesslich seiner Forschungsanstalt Agroscope und seines Gestüts, für Dienstleistungen und Verfügungen im Bereich des Landwirtschaftsgesetzes vom 29. April 1998 und dessen Ausführungserlassen.[^5]
 
 <sup>2</sup> Sie regelt zudem die Erhebung von Gebühren durch Vollzugsorgane, denen vom BLW Vollzugsaufgaben übertragen wurden.
 
-###### Art. 2[^7] Anwendbarkeit der Allgemeinen Gebührenverordnung
+###### Art. 2[^6] Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^8].
+<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^7].
 
 <sup>2</sup> Für die Gebührenerhebung durch Vollzugsorgane, denen vom BLW Vollzugsaufgaben übertragen wurden, gelten die Artikel 2 Absatz 2 sowie 6–14 der Allgemeinen Gebührenverordnung vom 8. September 2004 sinngemäss.
 
-###### Art. 3[^9]
+###### Art. 3[^8]
 
-###### Art. 3a[^10] Verzicht auf Gebührenerhebung
+###### Art. 3a[^9] Verzicht auf Gebührenerhebung
 
 Keine Gebühren werden erhoben für:
 
-- a. den Bezug von statistischen Dienstleistungen des BLW durch das Bundesamt für Statistik;
+- a.[^10] …
 - b. Verfügungen betreffend Finanzhilfen und Abgeltungen;
 - c.[^11] die Nutzung von elektronischen Diensten des BLW durch Dritte, die ausschliesslich im öffentlich-rechtlichen Auftrag handeln oder die EU-Rechtsumsetzung unterstützen.
 
@@ -155,11 +155,6 @@ Anhang 2
 | 1.3 | Keine Gebühren werden erhoben |  |
 |  | a. von Meldepflichtigen, die selber gemeldete Milchdaten beziehen |  |
 |  | b. beim Bezug von Milchdaten nach den Anhängen 1 und 2 der Verordnung vom 30. Oktober 2002[^27] über die Branchen- und Produzentenorganisationen |  |
-| 2 | Standardauswertungen |  |
-|  | Jahresabonnement für den Zugang zur Auswertungsplattform des BLW, um Standardauswertungen der folgenden Bereiche abrufen zu können:– Strukturen Milchwirtschaftsbetriebe Schweiz– Verwertung– Markt– Ausgaben des Bundes | Abonnement für 1 natürliche Person 300 pro Jahr; <br>Firmenabonnement (2–5 natürliche Personen) 600 pro Jahr |
-| 3 | Individuelle Auswertungen auf Anfrage und Bezug <br>von einzelnen Standardauswertungen |  |
-|  | – Individuelle Auswertung (keine einzelbetrieblichen Daten) auf der Basis der vorhandenen Milchdaten | Nach Aufwand: zu einem Stundensatz von 100 |
-|  | – Bezug von einzelnen Standardauswertungen, für welche <br>die interessierte Person kein Abonnement gelöst hat |  |
 
 Anhang 3
 
@@ -205,12 +200,12 @@ Anhang 3
 [^2]: SR 910.1
 [^3]: Fassung gemäss Ziff. I 2 der V vom 1. Mai 2019, in Kraft seit 1. Jan. 2020 (AS 2019 1615).
 [^4]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2315).
-[^5]: SR 431.01
-[^6]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 675).
-[^7]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2315).
-[^8]: SR 172.041.1
-[^9]: Aufgehoben durch Ziff. I der V vom 3. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 675).
-[^10]: Eingefügt durch Ziff. I der V vom 12. Mai 2010 (AS 2010 2315). Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4491).
+[^5]: Fassung gemäss Anhang 2 Ziff. 6 der V vom 5. Juni 2026 über die Gebühren im Statistikbereich, in Kraft seit 15. Juli 2026 (AS 2026 326).
+[^6]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2315).
+[^7]: SR 172.041.1
+[^8]: Aufgehoben durch Ziff. I der V vom 3. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 675).
+[^9]: Eingefügt durch Ziff. I der V vom 12. Mai 2010 (AS 2010 2315). Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4491).
+[^10]: Aufgehoben durch Anhang 2 Ziff. 6 der V vom 5. Juni 2026 über die Gebühren im Statistikbereich, mit Wirkung seit 15. Juli 2026 (AS 2026 326).
 [^11]: Eingefügt durch Anhang der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4279).
 [^12]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2315).
 [^13]: SR 916.20
