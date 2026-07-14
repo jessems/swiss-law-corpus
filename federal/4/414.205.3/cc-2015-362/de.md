@@ -4,8 +4,8 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Verordnung des Hochschulrates vom 28. Mai 2015 für die Akkreditierung im Hochschulbereich (Akkreditierungsverordnung HFKG)"
 lang: "de"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220801-de-xml-9.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20260715/de/xml/fedlex-data-admin-ch-eli-cc-2015-362-20260715-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des Hochschulrates <br>über die Akkreditierung im Hochschulbereich
 
 (Akkreditierungsverordnung HFKG)[^1]
 
-vom 28. Mai 2015 (Stand am 1. August 2022)
+vom 28. Mai 2015 (Stand am 15. Juli 2026)
 
 Der Hochschulrat,
 
@@ -31,7 +31,7 @@ Diese Verordnung[^5] konkretisiert die Voraussetzungen für die institutionelle 
 
 - a. die Voraussetzungen für die Zulassung zum Akkreditierungsverfahren;
 - b. die Voraussetzungen für die institutionelle Akkreditierung und die Programmakkreditierung und die Wirkungen der institutionellen Akkreditierung;
-- c.[^6] das Verfahren der erstmaligen Akkreditierung und der ersten Erneuerung der Akkreditierung;
+- c.[^6] das Verfahren der erstmaligen Akkreditierung und der Erneuerung der Akkreditierung;
 - d. die in den Verfahren anzuwendenden Qualitätsstandards.
 
 ###### Art. 2 Studienprogramme
@@ -39,7 +39,7 @@ Diese Verordnung[^5] konkretisiert die Voraussetzungen für die institutionelle 
 Als Studienprogramme im Sinne dieser Verordnung gelten:
 
 - a. Bachelor-Studienprogramme im Umfang von 180 ECTS[^7]-Punkten;
-- b. Master-Studienprogramme im Umfang von 90–120 ECTS-Punkten;
+- b.[^8] Master-Studienprogramme im Umfang von 90 oder 120 ECTS-Punkten; vorbehalten bleiben abweichende Definitionen des Studienumfangs basierend auf spezial-gesetzlichen Vorgaben in Bundesgesetzen oder im interkantonalen Diplomanerkennungsrecht;
 - c. Weiterbildungs-Studienprogramme im Umfang von mindestens 60 ECTS-Punkten;
 - d. Studienprogramme, deren Akkreditierung nach HFKG in einem Spezialgesetz vorgesehen ist.
 
@@ -57,7 +57,7 @@ Als Studienprogramme im Sinne dieser Verordnung gelten:
 
 <sup>1</sup>
 
-Eine Hochschule oder eine andere Institution des Hochschulbereichs wird zur institutionellen Akkreditierung zugelassen, wenn sie mit geeigneten Dokumenten glaubhaft macht, dass sie die folgenden Voraussetzungen erfüllt:[^8]
+Eine Hochschule oder eine andere Institution des Hochschulbereichs wird zur institutionellen Akkreditierung zugelassen, wenn sie mit geeigneten Dokumenten glaubhaft macht, dass sie die folgenden Voraussetzungen erfüllt:[^9]
 
 - a. Sie gewährleistet die Freiheit und die Einheit von Lehre und Forschung.
 - b.
@@ -68,7 +68,7 @@ Eine Hochschule oder eine andere Institution des Hochschulbereichs wird zur inst
 - d. Sie verfügt über ein Qualitätssicherungssystem (Art. 30 Abs. 1 Bst. a HFKG).
 - e. Sie ist mit dem europäischen Hochschulraum kompatibel.
 - f. Sie verfügt in der Schweiz abgestimmt auf ihren Typ und auf ihr Profil über Infrastruktur und Personal für Lehre, Forschung und Dienstleistung.
-- g.[^9] …
+- g.[^10] …
 - h. Sie verfügt über die Ressourcen, ihre Tätigkeit langfristig aufrechtzuerhalten (Art. 30 Abs. 1 Bst. c HFKG), und hat Vorkehrungen getroffen, damit die Studierenden ein einmal aufgenommenes Studienprogramm bis zu Ende absolvieren können.
 - i. Sie ist eine juristische Person in der Schweiz.
 
@@ -78,7 +78,7 @@ Eine Hochschule oder eine andere Institution des Hochschulbereichs wird ohne Pr�
 
 - a. Sie ist gestützt auf das HFKG bereits institutionell akkreditiert.
 - b. Sie ist vor Inkrafttreten des HFKG durch Bundesrecht geschaffen worden.
-- c. Sie war nach dem Universitätsförderungsgesetz vom 8. Oktober 1999[^10] (UFG) oder nach dem Fachhochschulgesetzes vom 6. Oktober 1995[^11] (FHSG) als beitragsberechtigt anerkannt (Art. 75 Abs. 2 HFKG).
+- c. Sie war nach dem Universitätsförderungsgesetz vom 8. Oktober 1999[^11] (UFG) oder nach dem Fachhochschulgesetzes vom 6. Oktober 1995[^12] (FHSG) als beitragsberechtigt anerkannt (Art. 75 Abs. 2 HFKG).
 - d. Sie war bereits vor Inkrafttreten des HFKG eine öffentlich-rechtliche pädagogische Hochschule nach kantonalem Recht.
 
 ###### Art. 5 Programmakkreditierung
@@ -97,7 +97,7 @@ Für Kooperationsstudienprogramme gelten die gleichen Regeln und die gleichen St
 - a. den Titel verleiht; und
 - b. die Verantwortung für die Qualität des Studienprogramms übernimmt.
 
-<sup>3</sup> Studienprogramme werden ohne Prüfung der Voraussetzungen nach Absatz 1 Buchstabe b zum Verfahren der Programmakkreditierung zugelassen, wenn ihre Akkreditierung nach einem Spezialgesetz Voraussetzung für die Berufsanerkennung ist.[^12]
+<sup>3</sup> Studienprogramme werden ohne Prüfung der Voraussetzungen nach Absatz 1 Buchstabe b zum Verfahren der Programmakkreditierung zugelassen, wenn ihre Akkreditierung nach einem Spezialgesetz Voraussetzung für die Berufsanerkennung ist.[^13]
 
 # 3. Abschnitt: Voraussetzungen für die institutionelle Akkreditierung und die Programmakkreditierung
 
@@ -122,15 +122,13 @@ Studienprogramme akkreditierter Hochschulen oder anderer Institutionen des Hochs
 
 <sup>3</sup> Ist eine pädagogische Hochschule in eine Fachhochschule integriert, so erhält die Fachhochschule das Bezeichnungsrecht für die pädagogische Hochschule im Rahmen der institutionellen Akkreditierung der Fachhochschule.
 
-# 5. Abschnitt: Verfahren der erstmaligen Akkreditierung und der ersten Erneuerung der Akkreditierung[^13]
+# 5. Abschnitt: Verfahren der erstmaligen Akkreditierung und der Erneuerung <br>der Akkreditierung[^14]
 
-###### Art. 8a[^14]
-
-Die Bestimmungen dieses Abschnitts regeln das Verfahren der erstmaligen Akkreditierung und der ersten Erneuerung der Akkreditierung.
+###### Art. 8a[^15]
 
 ###### Art. 9 Allgemeine Bestimmungen
 
-<sup>1</sup> Gegenstand des Akkreditierungsverfahrens ist das Qualitätssicherungssystem der Hochschule oder der anderen Institution des Hochschulbereichs.
+<sup>1</sup> Im Akkreditierungsverfahren wird das Qualitätssicherungssystem der Hochschule oder der anderen Institution des Hochschulbereichs daraufhin überprüft, ob es geeignet ist, die Einhaltung der Qualitätsstandards dieser Verordnung sicherzustellen.[^16]
 
 <sup>2</sup> Die Hochschule oder die andere Institution des Hochschulbereichs bezieht unter Berücksichtigung ihrer organisatorischen Eigenheiten alle ihre repräsentativen Gruppen, insbesondere die Studierenden, den Mittelbau, den Lehrkörper und das Verwaltungspersonal, in das Akkreditierungsverfahren ein.
 
@@ -142,7 +140,7 @@ Die Bestimmungen dieses Abschnitts regeln das Verfahren der erstmaligen Akkredit
 
 <sup>6</sup> Die Hochschule oder die andere Institution des Hochschulbereichs wählt zur Durchführung der institutionellen Akkreditierung oder der Programmakkreditierung die Akkreditierungsagentur aus den vom Akkreditierungsrat anerkannten Akkreditierungsagenturen aus.
 
-<sup>7</sup> Sie wählt als Sprache des Verfahrens eine Amtssprache des Bundes. Sie kann für das Verfahren Dokumente in dieser Verfahrenssprache oder in Englisch einreichen.[^15]
+<sup>7</sup> Sie wählt als Sprache des Verfahrens eine Amtssprache des Bundes. Sie kann für das Verfahren Dokumente in dieser Verfahrenssprache oder in Englisch einreichen.[^17]
 
 ###### Art. 10 Eingabe des Gesuchs und Entscheid auf Eintreten
 
@@ -186,12 +184,12 @@ Für die Zusammensetzung der Gutachtergruppe gilt überdies Folgendes:
 
 - a. Bei einer institutionellen Akkreditierung setzt sich die Gutachtergruppe aus mindestens fünf Gutachterinnen und Gutachtern zusammen. Die Gruppe verfügt insgesamt über aktuelle und internationale Erfahrung in der Leitung <br> oder Steuerung einer Hochschule oder einer anderen Institution des Hochschulbereichs, in der hochschulinternen Qualitätssicherung, in der Lehre und Forschung sowie je nach Hochschule oder anderer Institution des Hochschulbereichs in der Berufspraxis oder in einer ausserakademischen Perspektive.
 - b. Führt die zu akkreditierende Hochschule eine integrierte pädagogische Hochschule, so müssen die entsprechenden Kompetenzen in der Gutachtergruppe vertreten sein.
-- c. Bei einer Programmakkreditierung setzt sich die Gutachtergruppe aus mindestens vier Gutachterinnen und Gutachtern zusammen, die auf adäquate Weise die Lehre sowie die Berufspraxis repräsentieren.[^16] Bei reglementierten Berufen sind die zusätzlichen Anforderungen der Spezialgesetze zu berücksichtigen.
+- c. Bei einer Programmakkreditierung setzt sich die Gutachtergruppe aus mindestens vier Gutachterinnen und Gutachtern zusammen, die auf adäquate Weise die Lehre sowie die Berufspraxis repräsentieren.[^18] Bei reglementierten Berufen sind die zusätzlichen Anforderungen der Spezialgesetze zu berücksichtigen.
 - d. Für die institutionelle Akkreditierung und für die Programmakkreditierung von grundständigen Studiengängen (Bachelor- und Masterstudiengänge) muss ein Mitglied der Gutachtergruppe aus dem Kreis der Studierenden kommen.
 
 <sup>5</sup> Die Akkreditierungsagentur hört die Hochschule oder die andere Institution des Hochschulbereichs bezüglich der Zusammensetzung und des Profils der Gutachtergruppe an, bevor sie die Gutachtergruppe einsetzt.
 
-<sup>6</sup> Für die Mitglieder der Gutachtergruppe gilt Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^17] über den Ausstand.
+<sup>6</sup> Für die Mitglieder der Gutachtergruppe gilt Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^19] über den Ausstand.
 
 ###### Art. 14 Akkreditierungsantrag der Akkreditierungsagentur und <br>Stellungnahme der Hochschule oder der anderen Institution des Hochschulbereichs
 
@@ -215,13 +213,13 @@ Der Akkreditierungsrat hat die Möglichkeit:
 - b. die Akkreditierung mit Auflagen auszusprechen;
 - c. die Akkreditierung abzulehnen.
 
-<sup>3</sup> Er bestimmt im Rahmen des Akkreditierungsentscheids Frist und Modalität der Überprüfung der Erfüllung der Auflagen.
+<sup>3</sup> Werden Auflagen gesprochen, so gilt für deren Erfüllung eine Frist von 6 bis 18 Monaten für die erstmalige Akkreditierung und eine Frist von 12 bis 24 Monaten für die Erneuerung der Akkreditierung. Der Akkreditierungsrat bestimmt im Rahmen des Akkreditierungsentscheids Frist und Modalität der Überprüfung der Erfüllung der Auflagen.[^20]
 
 <sup>4</sup> Er informiert die Hochschule oder die andere Institution des Hochschulbereichs sowie die Akkreditierungsagentur über seinen Entscheid.
 
-<sup>5</sup> …[^18]
+<sup>5</sup> …[^21]
 
-###### Art. 15a[^19] Überprüfung der Erfüllung der Auflagen
+###### Art. 15a[^22] Überprüfung der Erfüllung der Auflagen
 
 <sup>1</sup> Die Hochschule oder die andere Institution des Hochschulbereichs reicht innerhalb der im Akkreditierungsentscheid festgelegten Frist beim Akkreditierungsrat einen Bericht zur Auflagenerfüllung ein. Der Akkreditierungsrat leitet den Bericht an die Agentur weiter.
 
@@ -245,13 +243,15 @@ Der Akkreditierungsrat hat die Möglichkeit:
 
 Die Hochschule oder die andere Institution des Hochschulbereichs muss jede Änderung, die dazu führt, dass die Anforderungen gemäss Artikel 6 oder 7 nicht mehr erfüllt sind, dem Akkreditierungsrat unverzüglich zur Kenntnis bringen.
 
-###### Art. 18[^20] Verwaltungsmassnahmen
+###### Art. 18[^23] Verwaltungsmassnahmen
 
 Sind die Voraussetzungen für die Akkreditierung nicht mehr erfüllt, so trifft der Akkreditierungsrat Massnahmen nach Artikel 64 Absätze 1 und 2 HFKG.
 
-###### Art. 19 Geltungsdauer der Akkreditierung
+###### Art. 19[^24] Geltungsdauer der Akkreditierung
 
-Die Akkreditierung gilt sieben Jahre ab Akkreditierungsentscheid.
+<sup>1</sup> Die erstmalige Akkreditierung gilt fünf Jahre ab dem Akkreditierungsentscheid.
+
+<sup>2</sup> Die Erneuerung der Akkreditierung gilt acht Jahre ab dem Akkreditierungsentscheid.
 
 ###### Art. 20 Veröffentlichung
 
@@ -269,19 +269,21 @@ Der Akkreditierungsrat veröffentlicht eine Liste der akkreditierten Hochschulen
 
 ###### Art. 22 Qualitätsstandards für die institutionelle Akkreditierung
 
-<sup>1</sup> Die Qualitätsstandards für die institutionelle Akkreditierung umfassen die Standards, gruppiert in fünf Bereiche, nach Anhang 1. Die Standards konkretisieren die Vorgaben nach Artikel 30 HFKG.
+<sup>1</sup> Die Qualitätsstandards für die institutionelle Akkreditierung umfassen die Standards nach Anhang 1. Die Standards konkretisieren die Vorgaben nach Artikel 30 HFKG.[^25]
 
 <sup>2</sup> Bei der Prüfung der Qualitätsstandards müssen die Vorgaben des Hochschulrates zu den Merkmalen der Hochschultypen berücksichtigt werden.
 
-###### Art. 23 Qualitätsstandards für die Programmakkreditierung
+###### Art. 23[^26] Qualitätsstandards für die Programmakkreditierung
 
-Die Qualitätsstandards für die Programmakkreditierung umfassen die Standards, gruppiert in vier Bereiche, nach Anhang 2.
+Die Qualitätsstandards für die Programmakkreditierung umfassen die Standards nach Anhang 2.
 
 # 7. Abschnitt: Schlussbestimmungen
 
-###### Art. 24 Übergangsbestimmung
+###### Art. 24[^27] Übergangsbestimmungen zur Änderung vom 22. Mai 2026
 
-Die Hochschulen und die anderen Institutionen des Hochschulbereichs, die nach UFG[^21] oder FHSG[^22] als beitragsberechtigt anerkannt waren, können die Studienprogramme, deren Akkreditierung nach HFKG im Medizinalberufegesetz vom 23. Juni 2006[^23] vorgesehen ist, oder die Fachhochschulstudiengänge im Fachbereich Gesundheit längstens bis zum 31. Dezember 2022 akkreditieren lassen, auch wenn sie die Voraussetzungen nach Artikel 5 Absatz 1 Buchstabe a nicht erfüllen.
+<sup>1</sup> Gesuche, die vor dem Inkrafttreten der Änderung vom 22. Mai 2026 eingereicht wurden und für welche die Akkreditierungsagentur zum Zeitpunkt des Inkrafttretens der Änderung vom 22. Mai 2026 das Verfahren eröffnet hat, werden nach bisherigem Recht beurteilt.
+
+<sup>2</sup> Für Gesuche um Erneuerung der Akkreditierung, für welche die Akkreditierungsagentur zum Zeitpunkt des Inkrafttretens der Änderung vom 22. Mai 2026 das Verfahren eröffnet hat, gilt eine Geltungsdauer der Akkreditierung von acht Jahren ab dem Akkreditierungsentscheid.
 
 ###### Art. 25 Inkrafttreten
 
@@ -293,38 +295,61 @@ Anhang 1
 
 # Qualitätsstandards für die institutionelle Akkreditierung
 
-## 1. Bereich: Qualitätssicherungsstrategie
+## Bereich I: Hochschulorganisation und Leitung, Governance und Qualitätsmanagement
 
-- 1.1 Die Hochschule oder die andere Institution des Hochschulbereichs legt ihre Qualitätssicherungsstrategie fest. Diese Strategie enthält die Leitlinien eines internen Qualitätssicherungssystems, das darauf abzielt, die Qualität der Tätigkeiten der Hochschule oder der anderen Institution des Hochschulbereichs und deren langfristige Qualitätsentwicklung zu sichern sowie die Entwicklung einer Qualitätskultur zu fördern.
-- 1.2 Das Qualitätssicherungssystem ist in die Strategie der Hochschule oder der anderen Institution des Hochschulbereichs integriert und unterstützt auf wirksame Weise deren Entwicklung. Es umfasst Prozesse, mit denen überprüft wird, ob die Hochschule oder die andere Institution des Hochschulbereichs ihren Auftrag erfüllt. Dies erfolgt unter Berücksichtigung ihres Typs und ihrer spezifischen Merkmale.
-- 1.3 Für die Entwicklung des Qualitätssicherungssystems und dessen Umsetzung werden auf allen Ebenen alle repräsentativen Gruppen der Hochschule oder der anderen Institution des Hochschulbereichs einbezogen, insbesondere die Studierenden, der Mittelbau, der Lehrkörper und das Verwaltungspersonal. Die Aufgaben im Bereich der Qualitätssicherung sind transparent und klar zugewiesen.
-- 1.4 Die Hochschule oder die andere Institution des Hochschulbereichs überprüft periodisch die Zweckmässigkeit ihres Qualitätssicherungssystems und nimmt die erforderlichen Anpassungen vor.
+### 1. Hochschulorganisation und Leitung
 
-## 2. Bereich: Governance
+Die Hochschule oder die andere Institution des Hochschulbereichs (nachfolgend die Hochschule) verfügt über eine Organisation und Leitung, die es ihr erlaubt, ihren Auftrag zu erfüllen.
 
-- 2.1 Das Qualitätssicherungssystem erlaubt sicherzustellen, dass die Organisationsstruktur und die Entscheidungsprozesse es der Hochschule oder der anderen Institution des Hochschulbereichs ermöglichen, dass diese ihren Auftrag erfüllen und ihre strategischen Ziele erreichen kann.
-- 2.2 Das Qualitätssicherungssystem trägt systematisch zur Bereitstellung von relevanten und aktuellen quantitativen und qualitativen Informationen bei, auf die sich die Hochschule oder die andere Institution des Hochschulbereichs stützt, um laufende und strategische Entscheidungen zu treffen.
-- 2.3 Das Qualitätssicherungssystem erlaubt sicherzustellen, dass die repräsentativen Gruppen der Hochschule oder der anderen Institution des Hochschulbereichs ein angemessenes Mitwirkungsrecht haben und über Rahmenbedingungen verfügen, die ihnen ein unabhängiges Funktionieren ermöglichen.
-- 2.4 Die Hochschule oder die andere Institution des Hochschulbereichs berücksichtigt, dass die Aufgaben im Einklang mit einer wirtschaftlich, sozial und ökologisch nachhaltigen Entwicklung erfüllt werden. Das Qualitätssicherungssystem erlaubt sicherzustellen, dass sich die Hochschule oder die andere Institution des Hochschulbereichs in diesem Bereich Ziele setzt und diese auch umsetzt.
-- 2.5 Zur Erfüllung ihrer Aufgaben fördert die Hochschule oder die andere Institution des Hochschulbereichs für das Personal und die Studierenden die Chancengleichheit und die tatsächliche Gleichstellung von Mann und Frau. Das Qualitätssicherungssystem erlaubt sicherzustellen, dass sich die Hochschule oder die andere Institution des Hochschulbereichs in diesem Bereich Ziele setzt und diese auch umsetzt.
+### 2. Governance
 
-## 3. Bereich: Lehre, Forschung und Dienstleistungen
+- 2.1 Die Hochschule sichert die Freiheit und Unabhängigkeit von Lehre und Forschung.
+- 2.2 Die Hochschule sichert die Mitwirkungsrechte aller repräsentativen Gruppen auf allen Stufen und ermöglicht deren unabhängiges Funktionieren.
+- 2.3 Die Hochschule veröffentlicht Informationen über ihre Organisation, ihre Governance, ihre Finanzierung und ihre Aktivitäten.
+- 2.4 Die Hochschule erfüllt ihre Aufgaben unter Berücksichtigung der sozialen Nachhaltigkeit. Sie fördert die Chancengerechtigkeit, insbesondere die Chancengleichheit zwischen den Geschlechtern, Diversität und Inklusion. Sie setzt sich in diesem Bereich Ziele und überprüft deren Erreichung.
+- 2.5 Die Hochschule erfüllt ihre Aufgaben unter Berücksichtigung der wirtschaftlichen und ökologischen Nachhaltigkeit. Sie setzt sich in diesem Bereich Ziele und überprüft deren Erreichung.
 
-- 3.1 Die Aktivitäten der Hochschule oder der anderen Institution des Hochschulbereichs entsprechen ihrem Typ, ihren spezifischen Merkmalen und ihren strategischen Zielen. Sie beziehen sich hauptsächlich auf die Lehre, die Forschung und die Dienstleistungen und werden gemäss dem Prinzip der Freiheit und Unabhängigkeit unter Einhaltung des Mandats der Hochschule oder der anderen Institution des Hochschulbereichs ausgeübt.
-- 3.2 Das Qualitätssicherungssystem sieht eine regelmässige Evaluation der Lehr- und Forschungstätigkeit, der Dienstleistungen sowie der Ergebnisse vor.
-- 3.3 Das Qualitätssicherungssystem erlaubt sicherzustellen, dass Grundsätze und Ziele im Zusammenhang des europäischen Hochschulraums berücksichtigt werden.
-- 3.4 Das Qualitätssicherungssystem erlaubt sicherzustellen, dass die Kriterien für die Zulassung und Beurteilung der Leistungen der Studierenden und für die Abgabe von Ausbildungsabschlüssen entsprechend dem Auftrag der Hochschule oder der anderen Institution des Hochschulbereichs berücksichtigt werden. Diese Kriterien werden definiert, kommuniziert und systematisch, transparent und konstant angewandt.
+### 3. Qualitätsmanagement
 
-## 4. Bereich: Ressourcen
+- 3.1 Die Hochschule verfügt über ein Qualitätsmanagementsystem, welches die Erreichung der strategischen und operativen Ziele unterstützt. Sie legt ihr Qualitätsmanagementsystem in einem partizipativen Prozess fest und pflegt die Qualitätskultur.
+- 3.2 Die Hochschule hat die Aufgaben und Verantwortlichkeiten im Qualitätsmanagement transparent und klar zugewiesen.
+- 3.3 Die Hochschule überprüft das Qualitätsmanagementsystem regelmässig und nimmt gegebenenfalls Anpassungen vor.
 
-- 4.1 Mit ihrem Träger gewährleistet die Hochschule oder die andere Institution des Hochschulbereichs die personellen Ressourcen, die Infrastrukturen und die finanziellen Mittel, um ihren Fortbestand zu sichern und ihre strategischen Ziele zu erreichen. Die Herkunft und die Verwendung der finanziellen Mittel und die Finanzierungsbedingungen sind transparent.
-- 4.2 Das Qualitätssicherungssystem erlaubt sicherzustellen, dass das gesamte Personal entsprechend dem Typ und den spezifischen Merkmalen der Hochschule oder der anderen Institution des Hochschulbereichs qualifiziert ist. Es sieht zu diesem Zweck eine regelmässige Evaluation des Personals vor.
-- 4.3 Das Qualitätssicherungssystem erlaubt sicherzustellen, dass die Hochschule oder die andere Institution des Hochschulbereichs die Laufbahnentwicklung des gesamten Personals und insbesondere des wissenschaftlichen Nachwuchses unterstützt.
+## Bereich II: Lehre, Forschung und Dienstleistungen
 
-## 5. Bereich: Interne und externe Kommunikation
+### 4. Lehre
 
-- 5.1 Die Hochschule oder die andere Institution des Hochschulbereichs macht ihre Qualitätssicherungsstrategie öffentlich und sorgt dafür, dass die Bestimmungen zu den Qualitätssicherungsprozessen und deren Ergebnisse den Mitarbeitenden, den Studierenden sowie gegebenenfalls den externen Beteiligten bekannt sind.
-- 5.2 Die Hochschule oder die andere Institution des Hochschulbereichs veröffentlicht regelmässig objektive Informationen zu ihren Tätigkeiten und zu den von ihr angebotenen Studienprogrammen und Abschlüssen.
+- 4.1 Die Hochschule betreibt ihrem Hochschultyp entsprechend Lehre. Sie setzt sich Ziele für die Lehre und überprüft die Erreichung dieser Ziele.
+- 4.2 Die Hochschule strukturiert ihr Studienangebot und ihre Abschlüsse gemäss ihrem Hochschultyp. Sie legt die Qualifikationen fest, die im Rahmen der Studiengänge erworben werden, und veröffentlicht sie.
+- 4.3 Die Hochschule regelt alle Phasen des Studiums, insbesondere die Zulassung zum Studium, den Studienfortschritt, die Mobilität, die Anerkennung von Leistungen und den Abschluss, gemäss ihrem Hochschultyp und den Standards und Leitlinien für die Qualitätssicherung im Europäischen Hochschulraum. Sie verfügt über ein angemessenes Verfahren für den Umgang mit studentischen Beschwerden. Sie legt die Regelungen fest und veröffentlicht sie.
+- 4.4 Die Hochschule evaluiert die Lehre regelmässig. Sie informiert die relevanten Anspruchsgruppen sowohl über die Resultate als auch über die daraus abgeleiteten Massnahmen.
+
+### 5. Forschung
+
+- 5.1 Die Hochschule betreibt ihrem Hochschultyp entsprechend Forschung. Sie setzt sich Ziele für die Forschung und überprüft die Erreichung dieser Ziele.
+- 5.2 Die Hochschule evaluiert die Forschung regelmässig. Sie informiert die relevanten Anspruchsgruppen sowohl über die Resultate als auch über die daraus abgeleiteten Massnahmen.
+
+### 6. Dienstleistungen
+
+- 6.1 Die Hochschule erbringt ihrem Hochschultyp entsprechend Dienstleistungen. Sie setzt sich Ziele für die Dienstleistungen und überprüft die Erreichung dieser Ziele.
+- 6.2 Die Hochschule evaluiert die Dienstleistungen regelmässig. Sie informiert die relevanten Anspruchsgruppen sowohl über die Resultate als auch über die daraus abgeleiteten Massnahmen.
+
+## Bereich III: Personal, Finanzen und Infrastruktur
+
+### 7. Personal
+
+- 7.1 Die Hochschule hat eine ihrem Hochschultyp entsprechende Personalplanung und beschäftigt eigenes akademisches sowie technisch-administratives Personal.
+- 7.2 Die Hochschule verfügt über transparente, nichtdiskriminierende Verfahren der Auswahl, Ernennung und Beförderung. Die akademischen Qualifikationen entsprechen ihrem Hochschultyp. Die Hochschule informiert die relevanten Anspruchsgruppen über diese Verfahren.
+- 7.3 Die Hochschule evaluiert das akademische und das technisch-administrative Personal regelmässig.
+- 7.4 Die Hochschule unterstützt die Laufbahnentwicklung des gesamten Personals im Allgemeinen und des wissenschaftlichen Nachwuchses im Speziellen.
+
+### 8. Finanzen
+
+Die Hochschule verfügt über eine Finanzplanung im Einklang mit ihrem Hochschultyp und über die finanziellen Mittel, um ihren Auftrag zu erfüllen und ihren Fortbestand langfristig sicherzustellen.
+
+### 9. Infrastruktur
+
+Die Hochschule verfügt über eine ihrem Hochschultyp entsprechende Infrastrukturplanung. Sie verfügt über eine Infrastruktur – insbesondere Räumlichkeiten in der Schweiz, Zugang zu Bibliotheken, Forschungsinfrastruktur – und alle anderen Ressourcen, die zur Erfüllung des Auftrags nötig sind.
 
 Anhang 2
 
@@ -359,21 +384,25 @@ Anhang 2
 [^3]: SR 414.205
 [^4]: Fassung gemäss Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7375).
 [^5]: Ausdruck gemäss Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7375). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^6]: Fassung gemäss Ziff. I der V des Hochschulrats vom 19. Mai 2022, in Kraft seit 1. Aug. 2022 (AS 2022 342).
+[^6]: Fassung gemäss Ziff. I der V des Hochschulrats vom 22. Mai 2026, in Kraft seit 15. Juli 2026 (AS 2026 345).
 [^7]: ECTS = European Credit Transfer System
-[^8]: Fassung gemäss Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
-[^9]: Aufgehoben durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5929).
-[^10]: [AS 2000 948; 2003 187 Anhang Ziff. II 3; 2004 2013; 2007 5779 Ziff. II 5; 2008 307, 3437 Ziff. II 18; 2012 3655 Ziff. I 10; 2011 5871. AS 2014 4103 Anhang Ziff. I 1]
-[^11]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Anhang Ziff. 37; 2012 3655 Ziff. I 11. AS 2014 4103 Anhang Ziff. I 2]
-[^12]: Eingefügt durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
-[^13]: Fassung gemäss Ziff. I der V des Hochschulrats vom 19. Mai 2022, in Kraft seit 1. Aug. 2022 (AS 2022 342).
-[^14]: Eingefügt durch Ziff. I der V des Hochschulrats vom 23. Nov. 2017 (AS 2017 7375). Fassung gemäss Ziff. I der V des Hochschulrats vom 19. Mai 2022, in Kraft seit 1. Aug. 2022 (AS 2022 342).
-[^15]: Eingefügt durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
-[^16]: Fassung gemäss Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
-[^17]: SR 172.021
-[^18]: Aufgehoben durch Ziff. I der V des Hochschulrats vom 25. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 788).
-[^19]: Eingefügt durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
-[^20]: Fassung gemäss Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
-[^21]: [AS 2000 948; 2003 187 Anhang Ziff. II 3; 2004 2013; 2007 5779 Ziff. II 5; 2008 307, 3437 Ziff. II 18; 2012 3655 Ziff. I 10; 2011 5871. AS 2014 4103 Anhang Ziff. I 1]
-[^22]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Anhang Ziff. 37; 2012 3655 Ziff. I 11. AS 2014 4103 Anhang Ziff. I 2]
-[^23]: SR 811.11
+[^8]: Fassung gemäss Ziff. I der V des Hochschulrats vom 22. Mai 2026, in Kraft seit 15. Juli 2026 (AS 2026 345).
+[^9]: Fassung gemäss Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
+[^10]: Aufgehoben durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5929).
+[^11]: [AS 2000 948; 2003 187 Anhang Ziff. II 3; 2004 2013; 2007 5779 Ziff. II 5; 2008 307, 3437 Ziff. II 18; 2012 3655 Ziff. I 10; 2011 5871. AS 2014 4103 Anhang Ziff. I 1]
+[^12]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Anhang Ziff. 37; 2012 3655 Ziff. I 11. AS 2014 4103 Anhang Ziff. I 2]
+[^13]: Eingefügt durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
+[^14]: Fassung gemäss Ziff. I der V des Hochschulrats vom 22. Mai 2026, in Kraft seit 15. Juli 2026 (AS 2026 345).
+[^15]: Eingefügt durch Ziff. I der V des Hochschulrats vom 23. Nov. 2017 (AS 2017 7375). Aufgehoben durch Ziff. I der V des Hochschulrats vom 22. Mai 2026, mit Wirkung seit 15. Juli 2026 (AS 2026 345).
+[^16]: Fassung gemäss Ziff. I der V des Hochschulrats vom 22. Mai 2026, in Kraft seit 15. Juli 2026 (AS 2026 345).
+[^17]: Eingefügt durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
+[^18]: Fassung gemäss Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
+[^19]: SR 172.021
+[^20]: Fassung gemäss Ziff. I der V des Hochschulrats vom 22. Mai 2026, in Kraft seit 15. Juli 2026 (AS 2026 345).
+[^21]: Aufgehoben durch Ziff. I der V des Hochschulrats vom 25. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 788).
+[^22]: Eingefügt durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
+[^23]: Fassung gemäss Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
+[^24]: Fassung gemäss Ziff. I der V des Hochschulrats vom 22. Mai 2026, in Kraft seit 15. Juli 2026 (AS 2026 345).
+[^25]: Fassung gemäss Ziff. I der V des Hochschulrats vom 22. Mai 2026, in Kraft seit 15. Juli 2026 (AS 2026 345).
+[^26]: Fassung gemäss Ziff. I der V des Hochschulrats vom 22. Mai 2026, in Kraft seit 15. Juli 2026 (AS 2026 345).
+[^27]: Fassung gemäss Ziff. I der V des Hochschulrats vom 22. Mai 2026, in Kraft seit 15. Juli 2026 (AS 2026 345).
