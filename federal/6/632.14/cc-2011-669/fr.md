@@ -4,8 +4,8 @@ sr: "632.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/669"
 title: "Ordonnance du 12 octobre 2011 sur la statistique du commerce extérieur"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/669/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2011-669-20230901-fr-xml-3.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/669/20260715/fr/xml/fedlex-data-admin-ch-eli-cc-2011-669-20260715-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur la statistique du commerce extérieur
 
-du 12 octobre 2011 (État le 1<sup>er</sup> septembre 2023)
+du 12 octobre 2011 (État le 15 juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -132,9 +132,7 @@ La DGD applique les critères nationaux et internationaux en matière de qualit�
 
 <sup>4</sup> Elle peut établir des relevés spéciaux et élaborer des statistiques spéciales.
 
-###### Art. 17 Émoluments
-
-La DGD perçoit des émoluments pour la publication des résultats et les prestations statistiques. Leur montant est fixé dans l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^10].
+###### Art. 17[^10]
 
 ###### Art. 18 Exécution
 
@@ -157,5 +155,5 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2012.
 [^7]: RS 631.0
 [^8]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 3705).
 [^9]: La mod. de l’annexe 2 ch. II 72 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023, ne concerne que le texte allemand (RO 2022 568).
-[^10]: RS 431.09
+[^10]: Abrogé par l’annexe 2 ch. 5 de l’O du 5 juin 2026 sur les émoluments dans le domaine statistique, avec effet au 15 juil. 2026 (RO 2026 326).
 [^11]: [RO 1988 2047; 2000611; 2007 1469 annexe 4 ch. 19; 2008 1833 annexe ch. 1]

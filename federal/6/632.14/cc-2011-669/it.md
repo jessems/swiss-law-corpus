@@ -4,8 +4,8 @@ sr: "632.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/669"
 title: "Ordinanza del 12 ottobre 2011 sulla statistica del commercio esterno"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/669/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2011-669-20230901-it-xml-3.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/669/20260715/it/xml/fedlex-data-admin-ch-eli-cc-2011-669-20260715-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sulla statistica del commercio esterno
 
-del 12 ottobre 2011 (Stato 1° settembre 2023)
+del 12 ottobre 2011 (Stato 15 luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -132,9 +132,7 @@ La DGD applica i criteri nazionali e internazionali in materia di qualità e val
 
 <sup>4</sup> Essa può effettuare rilevamenti speciali ed elaborare statistiche speciali.
 
-###### Art. 17 Emolumenti
-
-La DGD riscuote emolumenti per la pubblicazione dei risultati e le prestazioni di servizi statistici. Il loro importo è fissato nell’ordinanza del 25 giugno 2003[^10] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+###### Art. 17[^10]
 
 ###### Art. 18 Esecuzione
 
@@ -157,5 +155,5 @@ La presente ordinanza entra in vigore il 1° gennaio 2012.
 [^7]: RS 631.0
 [^8]: Nuovo testo giusta la cifra I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3705).
 [^9]: La mod. giusta l’all. 2 cifra II n. 72 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023, concerne soltanto il testo tedesco (RU 2022 568).
-[^10]: RS 431.09
-[^11]: [RU 1988 2047, 2000611, 2007 1469 all. 4 n. 19, 2008 1833 all. n. 1]
+[^10]: Abrogato dall’all. 2 n. 5 dell’O del 5 giu. 2026 sugli emolumenti in ambito statistico, con effetto dal 15 lug. 2026 (RU 2026 326).
+[^11]: [RU 1988 2047; 2000611; 2007 1469 all. 4 n. 19; 2008 1833 all. n. 1]
