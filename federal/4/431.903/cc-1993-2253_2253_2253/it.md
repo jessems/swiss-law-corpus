@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS)"
 short: "ORIS"
 lang: "it"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20250601/it/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20250601-it-xml-1.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20260715/it/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20260715-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Registro delle imprese e degli stabilimenti
 
 (ORIS)[^1]
 
-del 30 giugno 1993 (Stato 1° giugno 2025)
+del 30 giugno 1993 (Stato 15 luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -73,7 +73,7 @@ Il RIS contiene i dati seguenti:[^10]
 - i. la data in cui è stata resa nota la chiusura dell’impresa o dello stabilimento;
 - j. il capitale sociale delle società anonime;
 - k.[^12] per gli stabilimenti sottoposti alla legge del 29 aprile 1998[^13] sull’agricoltura, alla legge del 1° luglio 1966[^14] sulle epizoozie, alla legge del 16 dicembre 2005[^15] sulla protezione degli animali o alla legge del 9 ottobre 1992[^16] sulle derrate alimentari: il nome e l’indirizzo dello stabilimento e del gestore o detentore di animali nonché il nome, la professione e l’anno di nascita della persona responsabile;
-- [tab] k<sup>bis</sup>.[^17] per le aziende agricole, oltre ai dati di cui alla lettera k: la struttura dello stabilimento;
+- k<sup>bis</sup>.[^17] per le aziende agricole, oltre ai dati di cui alla lettera k: la struttura dello stabilimento;
 - l.[^18] ...
 - m. un numero di identificazione che non fornisce altre indicazioni (numero ENTID) dell’impresa;
 - n. il numero di identificazione di riferimento che non fornisce altre indicazioni (numero REF-ENT);
@@ -209,13 +209,7 @@ L’accesso dell’UST alle fonti dei dati di cui all’articolo 4 avviene attra
 
 I dati del RIS che consentono di trarre conclusioni sulla situazione di determinate imprese o stabilimenti non possono essere pubblicati, ad eccezione del codice dell’attività economica.
 
-###### Art. 13 Emolumenti
-
-<sup>1</sup> Per la comunicazione di dati contenuti nel RIS l’UST riscuote di norma un emolumento.
-
-<sup>2</sup> La comunicazione di dati contenuti nel RIS ai servizi della Confederazione e ai servizi statistici dei Cantoni e dei Comuni, nonché agli altri servizi che svolgono compiti della Confederazione è gratuita.
-
-<sup>3</sup> Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 1993[^67] sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+###### Art. 13[^67]
 
 # Sezione 4: Protezione e sicurezza dei dati, disposizioni penali
 
@@ -318,7 +312,7 @@ Allegato
 [^64]: Nuovo testo giusta l’all. 2 cifra II n. 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^65]: Nuovo testo giusta la cifra I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
 [^66]: Nuovo testo giusta la cifra I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^67]: [RU 1993 2243; 1995 153 all. 1 n. 3; 2000 667, 1555 art. 18. RU 2003 2197 art. 23]. Ora: O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione (RS 431.09).
+[^67]: Abrogato dall’all. 2 n. 4 dell’O del 5 giu. 2026 sugli emolumenti in ambito statistico, con effetto dal 15 lug. 2026 (RU 2026 326).
 [^68]: RS 235.1
 [^69]: Nuovo testo giusta l’all. 2 cifra II n. 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^70]: Nuovo testo giusta l’all. n. 26 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
