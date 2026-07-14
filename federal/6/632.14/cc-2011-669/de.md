@@ -4,8 +4,8 @@ sr: "632.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/669"
 title: "Verordnung vom 12. Oktober 2011 über die Statistik des Aussenhandels"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/669/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2011-669-20230901-de-xml-3.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/669/20260715/de/xml/fedlex-data-admin-ch-eli-cc-2011-669-20260715-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die Statistik des Aussenhandels
 
-vom 12. Oktober 2011 (Stand am 1. September 2023)
+vom 12. Oktober 2011 (Stand am 15. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -132,9 +132,7 @@ Die OZD wendet die nationalen und internationalen Qualitätskriterien an und eva
 
 <sup>4</sup> Sie kann Sondererhebungen durchführen und Spezialstatistiken ausarbeiten.
 
-###### Art. 17 Gebühren
-
-Die OZD erhebt für die Veröffentlichung der Ergebnisse und für die statistischen Dienstleistungen Gebühren. Die Höhe der Gebühren richtet sich nach der Verordnung vom 25. Juni 2003[^10] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+###### Art. 17[^10]
 
 ###### Art. 18 Vollzug
 
@@ -157,5 +155,5 @@ Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 [^7]: SR 631.0
 [^8]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3705).
 [^9]: Fassung gemäss Anhang 2 Ziff. II 72 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^10]: SR 431.09
+[^10]: Aufgehoben durch Anhang 2 Ziff. 5 der V vom 5. Juni 2026 über die Gebühren im Statistikbereich, mit Wirkung seit 15. Juli 2026 (AS 2026 326).
 [^11]: [AS 1988 2047; 2000 611; 2007 1469 Anhang 4 Ziff. 19; 2008 1833 Anhang Ziff. 1]
