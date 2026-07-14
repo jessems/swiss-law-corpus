@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Ordonnance du 26 janvier 2011 sur le numéro d'identification des entreprises (OIDE)"
 short: "OIDE"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2011-81-20230901-fr-xml-4.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20260715/fr/xml/fedlex-data-admin-ch-eli-cc-2011-81-20260715-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le numéro d’identification des entreprises
 
 (OIDE)
 
-du 26 janvier 2011 (État le 1<sup>er</sup> septembre 2023)
+du 26 janvier 2011 (État le 15 juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -274,7 +274,7 @@ L’OFS saisit, modifie ou radie les données d’entités administratives à la
 
 <sup>4</sup> Seuls les IDE accessibles au public peuvent être communiqués à des particuliers dans le cadre de requêtes par lots.
 
-<sup>5</sup> Un émolument est perçu auprès des particuliers qui font une requête par lots. Il est fixé conformément à l’art. 1, let. h, de l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^15].
+<sup>5</sup> …[^15]
 
 ###### Art. 21 Protection des données (art. 13 LIDE)
 
@@ -357,5 +357,5 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^12]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014 (RO 2014 3675).
 [^13]: Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014 (RO 2014 3675).
 [^14]: Nouvelle teneur selon l’annexe 2 ch. II 53 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^15]: RS 431.09
+[^15]: Abrogé par l’annexe 2 ch. 2 de l’O du 5 juin 2026 sur les émoluments dans le domaine statistique, avec effet au 15 juil. 2026 (RO 2026 326).
 [^16]: Les mod. peuvent être consultées au RO 2011 533.
