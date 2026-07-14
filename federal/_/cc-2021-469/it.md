@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/469"
 title: "Protocollo emendativo del 4 aprile 2014 della Convenzione concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili"
 lang: "it"
-version: "2026-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20260120/it/xml/fedlex-data-admin-ch-eli-cc-2021-469-20260120-it-xml.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20260715/it/xml/fedlex-data-admin-ch-eli-cc-2021-469-20260715-it-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Protocollo <br>emendativo della Convenzione concernente le infrazioni <br>e talu
 
 Concluso a Montreal il 4 aprile 2014<br>Approvato dall’Assemblea federale il 18 dicembre 2020[^1]<br>Strumento di adesione depositato dalla Svizzera il 10 giugno 2021<br>Entrato in vigore per la Svizzera il 1° agosto 2021
 
-(Stato 20 gennaio 2026)
+(Stato 15 luglio 2026)
 
 Gli Stati Parte del presente Protocollo,
 
@@ -155,7 +155,7 @@ L’articolo 16 paragrafo 1 della Convenzione è sostituito come segue:
 
 «Art. 16
 
-<sup>1.</sup> Le infrazioni commesse a bordo d’aeromobili sono considerate, ai fini dell’estradizione tra Stati contraenti, come commesse sia nel luogo della loro commissione, sia sul territorio degli Stati contraenti che devono stabilire la loro competenza conformemente alle disposizioni dell’articolo 3 paragrafi 2 e 2<sup>bis</sup>.»
+Le infrazioni commesse a bordo d’aeromobili sono considerate, ai fini dell’estradizione tra Stati contraenti, come commesse sia nel luogo della loro commissione, sia sul territorio degli Stati contraenti che devono stabilire la loro competenza conformemente alle disposizioni dell’articolo 3 paragrafi 2 e 2<sup>bis</sup>.»
 
 ###### Art. XII
 
@@ -219,7 +219,7 @@ Fatto a Montreal il quarto giorno di aprile dell’anno duemilaquattordici in li
 
 (Seguono le firme)
 
-Campo d’applicazione il 20 gennaio 2026
+Campo d’applicazione il 15 luglio 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -228,6 +228,7 @@ Campo d’applicazione il 20 gennaio 2026
 | Azerbaigian | 26 aprile | 2024 A | 1° giugno | 2024 |
 | Bahrein | 26 febbraio | 2016 A | 1° gennaio | 2020 |
 | Botswana | 30 aprile | 2021 A | 1° giugno | 2021 |
+| Bulgaria | 19 gennaio | 2026 A | 1° marzo | 2026 |
 | Cipro | 10 maggio | 2023 A | 1° luglio | 2023 |
 | Congo (Brazzaville) | 5 febbraio | 2015 | 1° gennaio | 2020 |
 | Costa d’Avorio | 31 luglio | 2017 | 1° gennaio | 2020 |
@@ -241,15 +242,18 @@ Campo d’applicazione il 20 gennaio 2026
 | Gambia | 15 febbraio | 2021 A | 1° aprile | 2021 |
 | Ghana | 4 giugno | 2018 A | 1° gennaio | 2020 |
 | Giordania | 10 giugno | 2016 | 1° gennaio | 2020 |
+| Grenada | 8 giugno | 2026 A | 1° agosto | 2026 |
 | Guinea Equatoriale | 13 novembre | 2024 A | 1° gennaio | 2025 |
 | Guyana | 10 giugno | 2016 A | 1° gennaio | 2020 |
 | Honduras | 23 agosto | 2021 A | 1° ottobre | 2021 |
 | Iraq | 23 luglio | 2024 A | 1° settembre | 2024 |
+| Italia | 2 luglio | 2026 A | 1° settembre | 2026 |
 | Kazakistan | 14 febbraio | 2019 A | 1° gennaio | 2020 |
 | Kenya | 7 ottobre | 2022 A | 1° dicembre | 2022 |
 | Kuwait | 11 dicembre | 2018 | 1° gennaio | 2020 |
 | Lettonia | 19 agosto | 2025 A | 1° ottobre | 2025 |
 | Lussemburgo | 19 novembre | 2021 A | 1° gennaio | 2022 |
+| Macedonia del Nord | 15 maggio | 2026 A | 1° luglio | 2026 |
 | Malaysia | 7 marzo | 2019 | 1° gennaio | 2020 |
 | Malta | 29 giugno | 2016 A | 1° gennaio | 2020 |
 | Mongolia | 3 luglio | 2024 A | 1° settembre | 2024 |
@@ -270,6 +274,7 @@ Campo d’applicazione il 20 gennaio 2026
 | Russia | 17 agosto | 2021 A | 1° ottobre | 2021 |
 | Saint Kitts e Nevis | 5 ottobre | 2020 A | 1° dicembre | 2020 |
 | Santa Lucia | 24 settembre | 2025 A | 1° novembre | 2025 |
+| Seicelle | 9 giugno | 2026 A | 1° agosto | 2026 |
 | Senegal | 4 luglio | 2018 | 1° gennaio | 2020 |
 | Sierra Leone | 7 ottobre | 2022 | 1° dicembre | 2022 |
 | Singapore | 25 settembre | 2018 A | 1° gennaio | 2020 |
@@ -281,6 +286,7 @@ Campo d’applicazione il 20 gennaio 2026
 | Uganda | 28 novembre | 2017 A | 1° gennaio | 2020 |
 | Ungheria | 14 novembre | 2023 A | 1° gennaio | 2024 |
 | Uruguay | 5 giugno | 2019 A | 1° gennaio | 2020 |
+| Zambia | 28 maggio | 2026 A | 1° luglio | 2026 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione dell’aviazione civile internazionale (OACI): www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Listes actualisées des parties aux traités de droit aérien oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 2021 468
