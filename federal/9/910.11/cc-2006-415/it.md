@@ -4,8 +4,8 @@ sr: "910.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordinanza del 16 giugno 2006 concernente le tasse dell'Ufficio federale dell'agricoltura (Ordinanza sulle tasse UFAG)"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2006-415-20250101-it-xml-5.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20260715/it/xml/fedlex-data-admin-ch-eli-cc-2006-415-20260715-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente le tasse dell’Ufficio federale dell’agricoltura
 
 (Ordinanza sulle tasse UFAG)
 
-del 16 giugno 2006 (Stato 1° gennaio 2025)
+del 16 giugno 2006 (Stato 15 luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -25,23 +25,23 @@ ordina:
 
 ###### Art. 1[^4] Campo d’applicazione
 
-<sup>1</sup> La presente ordinanza disciplina la riscossione delle tasse da parte dell’Ufficio federale dell’agricoltura (UFAG), compresi la sua stazione federale di ricerca Agroscope e il suo Istituto di allevamento equino, per prestazioni e decisioni nell’ambito della legge del 29 aprile 1998 sull’agricoltura e delle relative disposizioni d’esecuzione, nonché per prestazioni di carattere statistico fornite dall’UFAG conformemente alla legge del 9 ottobre 1992[^5] sulla statistica federale.[^6]
+<sup>1</sup> La presente ordinanza disciplina la riscossione delle tasse da parte dell’Ufficio federale dell’agricoltura (UFAG), compresi la sua stazione federale di ricerca Agroscope e il suo Istituto di allevamento equino, per prestazioni e decisioni nell’ambito della legge del 29 aprile 1998 sull’agricoltura e delle relative disposizioni d’esecuzione.[^5]
 
 <sup>2</sup> Essa disciplina altresì la riscossione di tasse da parte di organi d’esecuzione, a cui l’UFAG ha affidato compiti d’esecuzione.
 
-###### Art. 2[^7] Applicabilità dell’ordinanza generale sugli emolumenti
+###### Art. 2[^6] Applicabilità dell’ordinanza generale sugli emolumenti
 
-<sup>1</sup> Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^8] sugli emolumenti.
+<sup>1</sup> Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^7] sugli emolumenti.
 
 <sup>2</sup> Per la riscossione di emolumenti da parte di organi d’esecuzione, a cui l’UFAG ha affidato compiti d’esecuzione, si applicano per analogia gli articoli 2 capoverso 2 e 6–14 dell’ordinanza generale dell’8 settembre 2004 sugli emolumenti.
 
-###### Art. 3[^9]
+###### Art. 3[^8]
 
-###### Art. 3a[^10] Rinuncia alla riscossione di tasse
+###### Art. 3a[^9] Rinuncia alla riscossione di tasse
 
 Non sono riscosse tasse per:
 
-- a. l’acquisizione di prestazioni di carattere statistico dell’UFAG da parte dell’Ufficio federale di statistica;
+- a.[^10] …
 - b. le decisioni concernenti aiuti finanziari e indennità;
 - c.[^11] l’uso di servizi elettronici dell’UFAG da parte di terzi che agiscono unicamente nell’ambito di un mandato di diritto pubblico o che sostengono l’attuazione del diritto europeo.
 
@@ -113,7 +113,7 @@ Allegato 1
 | 5.2 | Ispezione ufficiale delle colture, all’ora (art. 23 cpv. 4) | 30 |
 | 5.3 | Controllo colturale su campi di sementi di pre-base e base, per campione (art. 24 cpv. 3) | 40 |
 | 5.4 | Esame e approvazione di una designazione della varietà (art. 16*a*) | 100 |
-| 6 | ... |  |
+| 6 | … |  |
 | 7 | Ordinanza del 1° novembre 2023[^23] sui concimi |  |
 | 7.1 | Trattamento di una domanda d’iscrizione di un tipo di concime (art. 20) | 200 |
 | 8 | Ordinanza del 26 ottobre 2011[^24] sugli alimenti per animali |  |
@@ -124,7 +124,7 @@ Allegato 1
 | 8.5 | Trattamento del rinnovo (art. 31) o dell’estensione di un’autorizzazione esistente (art. 22) per un additivo utilizzato negli alimenti per animali | 400 |
 | 8.6 | Maggiori controlli degli alimenti per animali provenienti da Paesi terzi, anche se non danno luogo a contestazioni (art. 58 in combinato disposto con l’art. 3 dell’ordinanza del 26 ottobre 2011[^25] sul libro dei prodotti destinati all’alimentazione animale, OLAIA), tassa per lotto | 50 |
 | 8.7 | Analisi nel quadro dei maggiori controlli di alimenti per animali provenienti da Paesi terzi (art. 58 in combinato disposto con l’art. 3 OLAIA) | costi effettivi |
-| 9 | ... |  |
+| 9 | … |  |
 | 10 | Ordinanza del 23 ottobre 2013[^26] sui sistemi d’informazione nel campo dell’agricoltura |  |
 | 10.1 | Allacciamento di un sistema d’informazione esterno al sistema IAM del portale Internet Agate (art. 20*a* cpv. 4): |  |
 |  | a. importo forfetario unico per i lavori di allacciamento | 1300–3300 |
@@ -148,7 +148,7 @@ Allegato 2
 | 1 | Dati sul latte di singole aziende |  |
 | 1.1 | Dati di singole aziende sulla produzione lattiera |  |
 |  | a. Forniture mensili e indirizzo<br>(cognome, nome, via, n., NPA, luogo) | 0.20 per produttore di latte |
-|  | b. Dati disponibili oltre a quelli di cui alla lett. a:– cantone d’appartenenza;– azienda annuale / d’estivazione;– classificazione nel catasto della produzione;– per regione (montagna / pianura);– numero di vacche da latte;– indirizzo di produzione (bio / conv.) | Dati sul latte di singole aziende<br>(lett. a, b) 0.25 per produttore di latte |
+|  | b. Dati disponibili oltre a quelli di cui alla lett. a:– cantone d’appartenenza;– azienda annuale / d’estivazione;– classificazione nel catasto della produzione per regione (montagna / pianura);– numero di vacche da latte;– indirizzo di produzione (bio / conv.) | Dati sul latte di singole aziende<br>(lett. a, b) 0.25 per produttore di latte |
 |  | c. Dati disponibili oltre a quelli di cui alla lett. a o alle lett. a–b:– comune d’appartenenza;– classificazione nel catasto della produzione per zone;– numero di UBG;– superficie agricola utile (SAU) | Dati sul latte di singole aziende<br>(lett. a, c) 0.25;<br>(lett. a, b, c) 0.30 per produttore di latte |
 |  | d. Ev. altri dati di singole aziende disponibili su richiesta | Al massimo 0.30 per produttore di latte |
 | 1.2 | Dati di singole aziende sulla valorizzazione del latte |  |
@@ -156,11 +156,6 @@ Allegato 2
 | 1.3 | Non sono riscosse tasse |  |
 |  | a. da aziende soggette all’obbligo di comunicare i dati che esse stesse acquisiscono dati sul latte; |  |
 |  | b. per l’acquisizione di dati sul latte di cui agli allegati 1 e 2 dell’ordinanza del 30 ottobre 2002[^27] sulle organizzazioni di categoria e sulle organizzazioni di produttori. |  |
-| 2 | Valutazioni standard |  |
-|  | Abbonamento annuale per l’accesso alla piattaforma di valutazione dell’UFAG per poter accedere a valutazioni standard dei seguenti ambiti:– Strutture delle aziende lattiere svizzere– Valorizzazione– Mercato– Uscite della Confederazione | Abbonamento<br>per 1 persona fisica 300 all’anno; abbonamento aziendale (2–5 persone fisiche) 600 all’anno |
-| 3 | Valutazioni individuali su richiesta e acquisizione di singole valutazioni standard |  |
-|  | – Valutazione individuale (nessun dato di singola azienda) sulla scorta dei dati sul latte disponibili | In base al dispendio: a una tariffa oraria<br>di 100 |
-|  | – Acquisizione di singole valutazioni standard per le quali la persona interessata non ha sottoscritto un abbonamento. |  |
 
 Allegato 3
 
@@ -206,12 +201,12 @@ Allegato 3
 [^2]: RS 910.1
 [^3]: Nuovo testo giusta la cifra I n. 2 dell’O del 1° mag. 2019, in vigore dal 1° gen. 2020 (RU 2019 1615).
 [^4]: Nuovo testo giusta la cifra I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
-[^5]: RS 431.01
-[^6]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 675).
-[^7]: Nuovo testo giusta la cifra I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
-[^8]: RS 172.041.1
-[^9]: Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 675).
-[^10]: Introdotto dalla cifra I dell’O del 12 mag. 2010 (RU 2010 2315). Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4491).
+[^5]: Nuovo testo giusta l’all. 2 n. 6 dell’O del 5 giu. 2026 sugli emolumenti in ambito statistico, in vigore dal 15 lug. 2026 (RU 2026 326).
+[^6]: Nuovo testo giusta la cifra I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
+[^7]: RS 172.041.1
+[^8]: Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 675).
+[^9]: Introdotto dalla cifra I dell’O del 12 mag. 2010 (RU 2010 2315). Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4491).
+[^10]: Abrogata dall’all. 2 n. 6 dell’O del 5 giu. 2026 sugli emolumenti in ambito statistico, con effetto dal 15 lug. 2026 (RU 2026 326).
 [^11]: Introdotta dall’all. dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
 [^12]: Nuovo testo giusta la cifra I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2315).
 [^13]: RS 916.20
