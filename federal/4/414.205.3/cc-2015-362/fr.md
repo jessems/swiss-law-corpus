@@ -4,8 +4,8 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Ordonnance du Conseil des hautes écoles du 28 mai 2015 pour l'accréditation dans le domaine des hautes écoles (Ordonnance d'accréditation LEHE)"
 lang: "fr"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220801-fr-xml-9.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20260715/fr/xml/fedlex-data-admin-ch-eli-cc-2015-362-20260715-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du Conseil des hautes écoles <br>pour l’accréditation dans le dom
 
 (Ordonnance d’accréditation LEHE)[^1]
 
-du 28 mai 2015 (État le 1<sup>er</sup> août 2022)
+du 28 mai 2015 (État le 15 juillet 2026)
 
 Le Conseil des hautes écoles,
 
@@ -31,7 +31,7 @@ La présente ordonnance[^5] précise les conditions de l’accréditation instit
 
 - a. les conditions de l’admission à la procédure d’accréditation;
 - b. les conditions pour l’accréditation institutionnelle et l’accréditation de programmes et les effets de l’accréditation institutionnelle;
-- c.[^6] la procédure de l’accréditation initiale et du premier renouvellement de l’accréditation;
+- c.[^6] la procédure de l’accréditation initiale et du renouvellement de l’accréditation;
 - d. les standards de qualité devant être appliqués dans les procédures.
 
 ###### Art. 2 Programmes d’études
@@ -39,7 +39,7 @@ La présente ordonnance[^5] précise les conditions de l’accréditation instit
 Sont considérés comme programmes d’études aux termes de cette ordonnance:
 
 - a. les programmes d’études de bachelor comprenant 180 crédits ECTS[^7];
-- b. les programmes d’études de master comprenant 90 à 120 crédits ECTS;
+- b.[^8] les programmes d’études de master comprenant 90 ou 120 crédits ECTS; sont réservées d’autres exigences quant au nombre de crédits qui découlent des dispositions spéciales fixées dans des lois fédérales ou dans le droit intercantonal sur la reconnaissance des diplômes;
 - c. les programmes d’études de formation continue comprenant au moins 60 crédits ECTS;
 - d. les programmes d’études dont l’accréditation selon la LEHE est prévue dans une loi spéciale.
 
@@ -57,7 +57,7 @@ Sont considérés comme programmes d’études aux termes de cette ordonnance:
 
 <sup>1</sup>
 
-Une haute école ou une autre institution du domaine des hautes écoles est admise à l’accréditation institutionnelle lorsqu’elle atteste de manière crédible au moyen de documents appropriés qu’elle remplit les conditions suivantes:[^8]
+Une haute école ou une autre institution du domaine des hautes écoles est admise à l’accréditation institutionnelle lorsqu’elle atteste de manière crédible au moyen de documents appropriés qu’elle remplit les conditions suivantes:[^9]
 
 - a. elle respecte le principe de liberté et d’unité de l’enseignement et de la recherche;
 - b.
@@ -68,7 +68,7 @@ Une haute école ou une autre institution du domaine des hautes écoles est admi
 - d. elle dispose d’un système d’assurance de la qualité (art. 30, al. 1, let. a, LEHE);
 - e. elle est compatible avec l’Espace Européen de l’Enseignement Supérieur;
 - f. elle dispose en Suisse d’une infrastructure et du personnel d’enseignement, de recherche et de prestations de service adaptée à son type et à son profil;
-- g.[^9] ...
+- g.[^10] ...
 - h. elle dispose des ressources nécessaires pour maintenir durablement ses activités (art. 30, al. 1, let. c, LEHE) et a pris des mesures pour permettre aux étudiants de terminer un programme d’études entamé;
 - i. elle est une personne morale en Suisse.
 
@@ -78,7 +78,7 @@ Une haute école ou une autre institution du domaine des hautes écoles est admi
 
 - a. elle est déjà au bénéfice d’une accréditation institutionnelle selon la LEHE;
 - b. elle a été créée par le droit fédéral avant l’entrée en vigueur de la LEHE;
-- c. elle était reconnue comme ayant droit aux subventions en vertu de la loi fédérale du 8 octobre 1999 sur l’aide aux universités (LAU)[^10] ou de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées (LHES)[^11] (art. 75, al. 2, LEHE);
+- c. elle était reconnue comme ayant droit aux subventions en vertu de la loi fédérale du 8 octobre 1999 sur l’aide aux universités (LAU)[^11] ou de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées (LHES)[^12] (art. 75, al. 2, LEHE);
 - d. elle était déjà, avant l’entrée en vigueur de la LEHE, une haute école pédagogique de droit public selon le droit cantonal.
 
 ###### Art. 5 Accréditation de programmes
@@ -97,7 +97,7 @@ Les programmes d’études conjoints sont régis par les mêmes règles et stand
 - a. décernent le titre, et
 - b. sont responsables de la qualité du programme d’études.
 
-<sup>3</sup> Les programmes d’études dont l’accréditation constitue une condition pour la reconnaissance d’une profession en vertu d’une loi spéciale sont admis à la procédure d’accréditation de programmes sans vérification des conditions visées à l’al. 1, let. b.[^12]
+<sup>3</sup> Les programmes d’études dont l’accréditation constitue une condition pour la reconnaissance d’une profession en vertu d’une loi spéciale sont admis à la procédure d’accréditation de programmes sans vérification des conditions visées à l’al. 1, let. b.[^13]
 
 # Section 3 Conditions de l’accréditation institutionnelle et de l’accréditation de programmes
 
@@ -122,15 +122,13 @@ Les programmes d’études de hautes écoles ou d’autres institutions du domai
 
 <sup>3</sup> Dans le cas d’une haute école pédagogique intégrée dans une haute école spécialisée, la haute école spécialisée reçoit le droit à l’appellation pour la haute école pédagogique dans le cadre de l’accréditation institutionnelle de la haute école spécialisée.
 
-# Section 5 <br>Procédure de l’accréditation initiale et du premier renouvellement de l’accréditation [^13]
+# Section 5 <br>Procédure de l’accréditation initiale et du renouvellement de l’accréditation[^14]
 
-###### Art. 8a[^14]
-
-Les dispositions de la présente section règlent la procédure de l’accréditation initiale et du premier renouvellement de l’accréditation.
+###### Art. 8a[^15]
 
 ###### Art. 9 Dispositions générales
 
-<sup>1</sup> La procédure d’accréditation porte sur le système d’assurance de la qualité de la haute école ou de l’autre institution du domaine des hautes écoles.
+<sup>1</sup> La procédure d’accréditation a pour but de vérifier si le système d’assurance de la qualité de la haute école ou de l’autre institution du domaine des hautes écoles permet de garantir le respect des standards de qualité définis dans la présente ordonnance.[^16]
 
 <sup>2</sup> Les hautes écoles ou les autres institutions du domaine des hautes écoles intègrent, en tenant compte de leurs particularités organisationnelles, dans la procédure d’accréditation tous les groupes représentatifs, en particulier les corps étudiant, intermédiaire et professoral et le personnel administratif et technique.
 
@@ -142,7 +140,7 @@ Les dispositions de la présente section règlent la procédure de l’accrédit
 
 <sup>6</sup> La haute école ou l’autre institution du domaine des hautes écoles choisit l’agence d’accréditation qui conduira la procédure d’accréditation institutionnelle ou d’accréditation de programme parmi les agences d’accréditation reconnues par le conseil d’accréditation.
 
-<sup>7</sup> Elle choisit une langue officielle de la Confédération comme langue de la procédure. Elle peut produire les documents nécessaires à la procédure dans cette langue officielle ou en anglais.[^15]
+<sup>7</sup> Elle choisit une langue officielle de la Confédération comme langue de la procédure. Elle peut produire les documents nécessaires à la procédure dans cette langue officielle ou en anglais.[^17]
 
 ###### Art. 10 Dépôt de la demande et décision concernant l’entrée en matière
 
@@ -186,12 +184,12 @@ Pour la composition du groupe d’experts, les règles suivantes s’appliquent 
 
 - a. pour une accréditation institutionnelle, le groupe d’experts se compose d’au moins cinq personnes. Le groupe dispose globalement d’une expérience actuelle et internationale dans la direction ou dans le pilotage d’une haute école ou d’une autre institution du domaine des hautes écoles, dans l’assurance de la qualité interne d’une haute école ou d’une autre institution du domaine des hautes écoles et dans l’enseignement et la recherche ainsi que, selon la haute école ou l’autre institution du domaine des hautes écoles, d’une expérience dans la pratique professionnelle ou d’une perspective extra-académique;
 - b. si la haute école à accréditer dispose d’une haute école pédagogique intégrée, les compétences correspondantes doivent être représentées au sein du groupe d’experts;
-- c. pour l’accréditation de programmes, le groupe d’experts se compose d’au moins quatre personnes, qui représentent de manière adéquate le domaine d’études et la pratique professionnelle.[^16] Pour les professions réglementées, les exigences supplémentaires des lois spéciales doivent être prises en compte;
+- c. pour l’accréditation de programmes, le groupe d’experts se compose d’au moins quatre personnes, qui représentent de manière adéquate le domaine d’études et la pratique professionnelle.[^18] Pour les professions réglementées, les exigences supplémentaires des lois spéciales doivent être prises en compte;
 - d. pour l’accréditation institutionnelle et l’accréditation de programmes d’études des filières de base (bachelor et master), un membre du groupe d’experts doit être issu du cercle des étudiants.
 
 <sup>5</sup> L’agence d’accréditation entend la haute école ou l’autre institution du domaine des hautes écoles au sujet de la composition et du profil du groupe d’experts avant de le constituer.
 
-<sup>6</sup> Les règles prévues à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^17] concernant les motifs de récusation s’appliquent aux membres du groupe d’experts.
+<sup>6</sup> Les règles prévues à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^19] concernant les motifs de récusation s’appliquent aux membres du groupe d’experts.
 
 ###### Art. 14 Proposition d’accréditation de l’agence d’accréditation et prise de position de la haute école ou de l’autre institution du domaine des hautes écoles
 
@@ -215,13 +213,13 @@ Le conseil d’accréditation peut:
 - b. prononcer l’accréditation avec conditions;
 - c. refuser l’accréditation.
 
-<sup>3</sup> Il détermine, dans le cadre de la décision d’accréditation, le délai et les modalités de contrôle de la réalisation des conditions.
+<sup>3</sup> Si des conditions sont posées, elles doivent être réalisées dans un délai de 6 à 18 mois en cas d’accréditation initiale, et de 12 à 24 mois en cas de renouvellement de l’accréditation. Le conseil d’accréditation détermine, dans le cadre de la décision d’accréditation, le délai et les modalités de contrôle de la réalisation des conditions.[^20]
 
 <sup>4</sup> Il informe la haute école ou l’autre institution du domaine des hautes écoles et l’agence d’accréditation de sa décision.
 
-<sup>5</sup> …[^18]
+<sup>5</sup> …[^21]
 
-###### Art. 15a[^19] Contrôle de la réalisation des conditions
+###### Art. 15a[^22] Contrôle de la réalisation des conditions
 
 <sup>1</sup> La haute école ou l’autre institution du domaine des hautes écoles remet au Conseil d’accréditation un rapport sur la réalisation des conditions dans le délai fixé par la décision d’accréditation. Le Conseil d’accréditation transmet le rapport sur la réalisation des conditions à l’agence d’accréditation.
 
@@ -245,13 +243,15 @@ Le conseil d’accréditation peut:
 
 La haute école ou l’autre institution du domaine des hautes écoles doit immédiatement communiquer au conseil d’accréditation toute modification entraînant le non-respect des conditions visées à l’art. 6 ou à l’art. 7.
 
-###### Art. 18[^20] Mesures administratives
+###### Art. 18[^23] Mesures administratives
 
 Si les conditions pour l’accréditation ne sont plus remplies, le Conseil d’accréditation prend des mesures conformément à l’art. 64, al. 1 et 2, LEHE.
 
-###### Art. 19 Durée de validité de l’accréditation
+###### Art. 19[^24] Durée de validité de l’accréditation
 
-L’accréditation est valable sept ans à partir de la décision d’accréditation.
+<sup>1</sup> L’accréditation initiale est valable cinq ans à partir de la décision d’accréditation.
+
+<sup>2</sup> Le renouvellement de l’accréditation est valable huit ans à partir de la décision d’accréditation.
 
 ###### Art. 20 Publication
 
@@ -269,19 +269,21 @@ Le conseil d’accréditation publie une liste des hautes écoles et des autres 
 
 ###### Art. 22 Standards de qualité pour l’accréditation institutionnelle
 
-<sup>1</sup> Les standards de qualité s’appliquant à l’accréditation institutionnelle comprennent les standards, regroupés en cinq domaines, qui sont visés à l’annexe 1. Les standards précisent les conditions fixées à l’art. 30 LEHE.
+<sup>1</sup> Les standards de qualité pour l’accréditation institutionnelle comprennent les standards figurant à l’annexe 1. Les standards précisent les conditions fixées à l’art. 30 LEHE.[^25]
 
 <sup>2</sup> L’examen des standards de qualité prend en compte les instructions du conseil des hautes écoles sur les caractéristiques typologiques des hautes écoles.
 
-###### Art. 23 Standards de qualité pour l’accréditation de programmes
+###### Art. 23[^26] Standards de qualité pour l’accréditation de programmes
 
-Les standards pour l’accréditation de programmes d’études comprennent les standards, regroupés en quatre domaines, qui sont visés à l’annexe 2.
+Les standards de qualité pour l’accréditation de programmes comprennent les standards figurant à l’annexe 2.
 
 # Section 7 Dispositions finales
 
-###### Art. 24 Disposition transitoire
+###### Art. 24[^27] Dispositions transitoires relatives à la modification du 22 mai 2026
 
-Les hautes écoles ou les autres institutions du domaine des hautes écoles qui étaient reconnues comme ayant droit aux subventions en vertu de la LAU[^21] ou de la LHES[^22] peuvent faire accréditer jusqu’au 31 décembre 2022 les programmes d’études dont l’accréditation selon la LEHE est prévue dans la loi du 23 juin 2006 sur les professions médicales[^23], et les filières des hautes écoles spécialisées dans le domaine d’études Santé, sans remplir les exigences visées à l’art. 5, al. 1, let. a.
+<sup>1</sup> Les demandes déposées avant la modification du 22 mai 2026 et pour lesquelles l’agence d’accréditation a ouvert la procédure à la date d’entrée en vigueur de ladite modification sont examinées selon l’ancien droit.
+
+<sup>2</sup> Pour les demandes de renouvellement d’accréditation pour lesquelles l’agence d’accréditation a ouvert la procédure à la date d’entrée en vigueur de la modification du 22 mai 2026 la durée de l’accréditation renouvelée est de huit ans à compter de la décision d’accréditation.
 
 ###### Art. 25 Entrée en vigueur
 
@@ -293,38 +295,61 @@ Annexe 1
 
 # Standards de qualité s’appliquant à l’accréditation institutionnelle
 
-## Domaine 1Stratégie d’assurance de la qualité
+## Domaine I Organisation et direction de la haute école, gouvernance et gestion de la qualité
 
-- 1.1 La haute école ou l’autre institution du domaine des hautes écoles définit sa stratégie en matière d’assurance de la qualité. Cette stratégie contient les éléments essentiels d’un système d’assurance de la qualité interne qui vise à assurer la qualité des activités de la haute école ou de l’autre institution du domaine des hautes écoles et leur développement à long terme ainsi qu’à promouvoir le développement d’une culture de la qualité.
-- 1.2 Le système d’assurance de la qualité est intégré à la stratégie de la haute école ou de l’autre institution du domaine des hautes écoles dont il soutient de manière efficace le développement. Il comprend des modalités de contrôle de la réalisation du mandat de la haute école ou de l’autre institution du domaine des hautes écoles en tenant compte de son type et de ses caractéristiques spécifiques.
-- 1.3 Le développement du système d’assurance de la qualité et sa mise en œuvre impliquent à tous les niveaux tous les groupes représentatifs de la haute école ou de l’autre institution du domaine des hautes écoles, en particulier les corps étudiant, intermédiaire et professoral et le personnel administratif et technique. Les responsabilités en matière d’assurance de la qualité sont transparentes et assignées clairement.
-- 1.4 La haute école ou l’autre institution du domaine des hautes écoles analyse périodiquement la pertinence de son système d’assurance de la qualité et procède aux adaptations nécessaires.
+### 1. Organisation de la haute école
 
-## Domaine 2Gouvernance
+La haute école ou l’autre institution du domaine des hautes écoles (ci-après haute école) dispose d’une organisation et d’une direction qui lui permettent de remplir sa mission.
 
-- 2.1 Le système d’assurance de la qualité permet de s’assurer que l’organisation et les processus décisionnels permettent à la haute école ou à l’autre institution du domaine des hautes écoles de réaliser sa mission et d’atteindre ses objectifs stratégiques.
-- 2.2 Le système d’assurance de la qualité contribue à fournir, de manière systématique, une information quantitative et qualitative pertinente et récente sur laquelle la haute école ou l’autre institution du domaine des hautes écoles s’appuie pour prendre ses décisions courantes et stratégiques.
-- 2.3 Le système d’assurance de la qualité permet de s’assurer que les groupes représentatifs de la haute école ou de l’autre institution du domaine des hautes écoles ont un droit de participation approprié et disposent des conditions-cadres leur permettant un fonctionnement indépendant.
-- 2.4 La haute école ou l’autre institution du domaine des hautes écoles prend en compte un développement économiquement, socialement et écologiquement durable dans l’accomplissement de ses tâches. Le système d’assurance de la qualité permet de s’assurer qu’elle se fixe des objectifs en la matière et les met en œuvre.
-- 2.5 La haute école ou l’autre institution du domaine des hautes écoles promeut dans l’accomplissement de ses tâches, pour le personnel et les étudiants, l’égalité des chances et l’égalité dans les faits entre les hommes et les femmes. Le système d’assurance de la qualité permet de s’assurer qu’elle se fixe des objectifs en la matière et les met en œuvre.
+### 2. Gouvernance
 
-## Domaine 3Enseignement, recherche et prestations de services
+- 2.1 La haute école garantit la liberté et l’indépendance de l’enseignement et de la recherche.
+- 2.2 La haute école garantit les droits de participation de tous les groupes représentatifs à tous les niveaux et leur permet de fonctionner de manière indépendante.
+- 2.3 La haute école publie des informations sur son organisation, sa gouvernance, son financement et ses activités.
+- 2.4 La haute école accomplit ses tâches en tenant compte de la durabilité sociale. Elle promeut l’équité, notamment l’égalité des chances entre les hommes et les femmes, la diversité et l’inclusion. Elle se fixe des objectifs dans ce domaine et contrôle leur réalisation.
+- 2.5 La haute école accomplit ses tâches en tenant compte de la durabilité économique et écologique. Elle se fixe des objectifs dans ce domaine et contrôle leur réalisation.
 
-- 3.1 Les activités de la haute école ou de l’autre institution du domaine des hautes écoles sont conformes à son type, à ses caractéristiques spécifiques et à ses objectifs stratégiques. Elles concernent principalement l’enseignement, la recherche et les prestations de services et s’exercent selon le principe de liberté et d’indépendance dans les limites du mandat de la haute école ou de l’autre institution du domaine des hautes écoles.
-- 3.2 Le système d’assurance de la qualité prévoit l’évaluation périodique des activités d’enseignement et de recherche, des prestations de services et des résultats obtenus dans ces domaines.
-- 3.3 Le système d’assurance de la qualité permet de s’assurer du respect des principes et des objectifs liés à l’Espace Européen de l’Enseignement Supérieur.
-- 3.4 Le système d’assurance de la qualité permet de s’assurer du respect des critères d’admission, d’évaluation des prestations des étudiants et de délivrance des diplômes en fonction de la mission de la haute école ou de l’autre institution du domaine des hautes écoles. Les critères sont fixés, communiqués et appliqués de manière systématique, transparente et constante.
+### 3. Gestion de la qualité
 
-## Domaine 4Ressources
+- 3.1 La haute école dispose d’un système de gestion de la qualité qui lui permet d’atteindre ses objectifs stratégiques et opérationnels. Elle définit son système de gestion de la qualité dans le cadre d’un processus participatif et entretient une culture de la qualité.
+- 3.2 La haute école a attribué de manière transparente et claire les tâches et les responsabilités en matière de gestion de la qualité.
+- 3.3 La haute école analyse régulièrement le système de gestion de la qualité et procède aux adaptations nécessaires.
 
-- 4.1 La haute école ou l’autre institution du domaine des hautes écoles, avec sa collectivité responsable, présente les garanties suffisantes, en termes de personnel, d’infrastructures et de ressources financières pour réaliser ses objectifs stratégiques et assurer sa pérennité. La provenance, l’affectation et les conditions du financement sont transparentes.
-- 4.2 Le système d’assurance de la qualité permet de s’assurer de la qualification de l’ensemble du personnel de la haute école ou de l’autre institution du domaine des hautes écoles conformément à son type et à ses caractéristiques spécifiques et prévoit à cette fin son évaluation périodique.
-- 4.3 Le système d’assurance de la qualité permet de s’assurer que la haute école ou l’autre institution du domaine des hautes écoles soutient le développement de carrière de l’ensemble du personnel, en particulier de la relève scientifique.
+## Domaine II Enseignement, recherche et prestations de services
 
-## Domaine 5Communication interne et externe
+### 4. Enseignement
 
-- 5.1 La haute école ou l’autre institution du domaine des hautes écoles rend publique sa stratégie d’assurance de la qualité et s’assure que les dispositions correspondant aux processus d’assurance de la qualité ainsi que leurs résultats sont connus du personnel, des étudiants et, le cas échéant, des parties prenantes externes.
-- 5.2 La haute école ou l’autre institution du domaine des hautes écoles publie régulièrement une information objective sur les activités, les programmes d’études et les diplômes qu’elle offre.
+- 4.1 La haute école dispense un enseignement conformément à son type de haute école. Elle se fixe des objectifs en matière d’enseignement et contrôle la réalisation de ces objectifs.
+- 4.2 La haute école structure son offre d’études et ses diplômes en fonction de son type de haute école. Elle définit et publie les qualifications acquises dans le cadre des programmes d’études.
+- 4.3 La haute école réglemente toutes les phases des études, notamment l’admission aux études, la progression des études, la mobilité, la reconnaissance des acquis et l’obtention du diplôme, conformément à son type de haute école et aux standards et lignes directrices pour l’assurance qualité dans l’espace européen de l’enseignement supérieur. Elle dispose d’une procédure appropriée pour le traitement des plaintes des étudiants. Elle définit les règles et les publie.
+- 4.4 La haute école évalue régulièrement l’enseignement. Elle informe les parties prenantes concernées des résultats et des mesures qui en découlent.
+
+### 5. Recherche
+
+- 5.1 La haute école fait de la recherche conformément à son type de haute école. Elle se fixe des objectifs en matière de recherche et contrôle la réalisation de ces objectifs.
+- 5.2 La haute école évalue régulièrement la recherche. Elle informe les parties prenantes concernées des résultats et des mesures qui en découlent.
+
+### 6. Prestations de services
+
+- 6.1 La haute école fournit des prestations de services conformément à son type de haute école. Elle se fixe des objectifs en matière de prestations de services et contrôle la réalisation de ces objectifs.
+- 6.2 La haute école évalue régulièrement ses prestations de services. Elle informe les parties prenantes concernées des résultats et des mesures qui en découlent.
+
+## Domaine III Personnel, finances et infrastructures
+
+### 7. Personnel
+
+- 7.1 La haute école dispose d’une planification du personnel conforme à son type de haute école et emploie son propre personnel académique, technique et administratif.
+- 7.2 La haute école dispose de procédures de sélection, de nomination et de promotion transparentes et non discriminatoires. Les qualifications académiques correspondent à son type de haute école. Elle informe les parties prenantes concernées de ces procédures.
+- 7.3 La haute école évalue régulièrement son personnel académique, technique et administratif.
+- 7.4 La haute école soutient le développement de carrière de son personnel en général et de ses jeunes chercheurs en particulier.
+
+### 8. Finances
+
+La haute école dispose d’une planification financière conforme à son type de haute école et de moyens financiers lui permettant de remplir sa mission et d’assurer sa pérennité à long terme.
+
+### 9. Infrastructures
+
+La haute école dispose d’une planification des infrastructures conforme à son type de haute école. Elle dispose d’infrastructures – notamment de locaux en Suisse, d’un accès aux bibliothèques et d’infrastructures de recherche – et de toutes les autres ressources nécessaires à l’accomplissement de sa mission.
 
 Annexe 2
 
@@ -359,21 +384,25 @@ Annexe 2
 [^3]: RS 414.205
 [^4]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 23 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7375).
 [^5]: Nouvelle expression selon le ch. I de l’O du Conseil des hautes écoles du 23 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7375). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 19 mai 2022, en vigueur depuis le 1er août 2022 (RO 2022 342).
+[^6]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 22 mai 2026, en vigueur depuis le 15 juil. 2026 (RO 2026 345).
 [^7]: ECTS = European Credit Transfer System
-[^8]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
-[^9]: Abrogée par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5929).
-[^10]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2011 5871, 2012 3655 I 10. RO 2014 4103 annexe ch. I 1]
-[^11]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11. RO 2014 4103 annexe ch. I 2]
-[^12]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
-[^13]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 19 mai 2022, en vigueur depuis le 1er août 2022 (RO 2022 342).
-[^14]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 23 nov. 2017 (RO 2017 7375). Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 19 mai 2022, en vigueur depuis le 1er août 2022 (RO 2022 342).
-[^15]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
-[^16]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
-[^17]: RS 172.021
-[^18]: Abrogé par le ch. I de l’O du Conseil des hautes écoles du 25 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 788).
-[^19]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
-[^20]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
-[^21]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2011 5871, 2012 3655 I 10. RO 2014 4103 annexe ch. I 1]
-[^22]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11. RO 2014 4103 annexe ch. I 2]
-[^23]: RS 811.11
+[^8]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 22 mai 2026, en vigueur depuis le 15 juil. 2026 (RO 2026 345).
+[^9]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
+[^10]: Abrogée par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5929).
+[^11]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2011 5871, 2012 3655 I 10. RO 2014 4103 annexe ch. I 1]
+[^12]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11. RO 2014 4103 annexe ch. I 2]
+[^13]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
+[^14]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 22 mai 2026, en vigueur depuis le 15 juil. 2026 (RO 2026 345).
+[^15]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 23 nov. 2017 (RO 2017 7375). Abrogé par le ch. I de l’O du Conseil des hautes écoles du 22 mai 2026, avec effet au 15 juil. 2026 (RO 2026 345).
+[^16]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 22 mai 2026, en vigueur depuis le 15 juil. 2026 (RO 2026 345).
+[^17]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
+[^18]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
+[^19]: RS 172.021
+[^20]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 22 mai 2026, en vigueur depuis le 15 juil. 2026 (RO 2026 345).
+[^21]: Abrogé par le ch. I de l’O du Conseil des hautes écoles du 25 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 788).
+[^22]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
+[^23]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
+[^24]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 22 mai 2026, en vigueur depuis le 15 juil. 2026 (RO 2026 345).
+[^25]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 22 mai 2026, en vigueur depuis le 15 juil. 2026 (RO 2026 345).
+[^26]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 22 mai 2026, en vigueur depuis le 15 juil. 2026 (RO 2026 345).
+[^27]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 22 mai 2026, en vigueur depuis le 15 juil. 2026 (RO 2026 345).

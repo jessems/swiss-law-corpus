@@ -4,8 +4,8 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Guidelines of the Higher Education Council of 28 May 2015 for accreditation within the higher education sector (HEdA Accreditation Guidelines)"
 lang: "en"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220801/en/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220801-en-xml-8.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20260715/en/xml/fedlex-data-admin-ch-eli-cc-2015-362-20260715-en-xml.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>of the Higher Education Council on<br>Accreditation within the Hig
 
 (HEdA Accreditation Ordinance)[^1]
 
-of 28 May 2015 (Status as of 1 August 2022)
+of 28 May 2015 (Last amended on 15 July 2026)
 
 The Higher Education Council,
 
@@ -33,16 +33,16 @@ This Ordinance[^5] specifies the conditions for institutional accreditation unde
 
 - a. the admission requirements for accreditation procedures;
 - b. the conditions for institutional accreditation and programme accreditation;
-- c.[^6] the procedure for first-time accreditation, and the first renewal of accreditation;
+- c.[^6] the procedure for first-time accreditation, and the renewal of accreditation;
 - d. the quality standards to be applied in the procedures.
 
 ###### Art. 2 Study programmes
 
 The following are considered study programmes under this Ordinance:
 
-- a. Bachelor’s study programmes ranging up to 180 ECTS[^7] points;
-- b. Master’s study programmes ranging from 90 to 120 ECTS points;
-- c. continuing education study programmes ranging up to at least 60 ECTS points;
+- a. Bachelor’s study programmes comprising 180 ECTS[^7] points;
+- b.[^8] Master’s study programmes comprising 90 or 120 ECTS points; this shall be without prejudice to any differing definitions of study volume based on specific statutory provisions in federal acts or in intercantonal law on recognition of qualifications;
+- c. continuing education study programmes comprising at least 60 ECTS points;
 - d. study programmes whose accreditation under HEdA is provided for in a special act.
 
 ###### Art. 3 Accreditation agencies
@@ -59,7 +59,7 @@ The following are considered study programmes under this Ordinance:
 
 <sup>1</sup>
 
-Higher education institutions or other institutions within the higher education sector shall be admitted for institutional accreditation if they meet the following requirements as attested by suitable supporting documentation:[^8]
+Higher education institutions or other institutions within the higher education sector shall be admitted for institutional accreditation if they meet the following requirements as attested by suitable supporting documentation:[^9]
 
 - a. they respect the principles of freedom and the unity of teaching and research;
 - b.
@@ -70,7 +70,7 @@ Higher education institutions or other institutions within the higher education 
 - d. they have a quality assurance system in place (Art. 30 para. 1 let. a HEdA);
 - e. they are compatible with the European Higher Education Area;
 - f. they have infrastructure and staff in Switzerland for teaching, research and services appropriate to their type and profile;
-- g.[^9] ...
+- g.[^10] ...
 - h. they have the resources to continue their operations over the long-term (Art. 30 para. 1 let. c HEdA) and have taken measures to ensure that their students can complete a study programme;
 - i. they are legal entities in Switzerland.
 
@@ -80,7 +80,7 @@ Higher education institutions or other institutions within the higher education 
 
 - a. they are already institutionally accredited under HEdA; or
 - b. they were created under federal law before HEdA came into force; or
-- c. they were recognised as authorised for contributions based on the University Funding Act of 8 October 1999[^10] (UFundA) and the Universities of Applied Sciences Act of 6 October 1995[^11] (UASA) before HEdA came into force (Art. 75 para. 2 HEdA); or
+- c. they were recognised as authorised for contributions based on the University Funding Act of 8 October 1999[^11] (UFundA) and the Universities of Applied Sciences Act of 6 October 1995[^12] (UASA) before HEdA came into force (Art. 75 para. 2 HEdA); or
 - d. they were already a public university of teacher education under cantonal law before HEdA came into force.
 
 ###### Art. 5 Programme accreditation
@@ -99,7 +99,7 @@ The same rules and standards apply to cooperation study programmes as for other 
 - a. confers the title; and
 - b. assumes responsibility for the quality of the study programme.
 
-<sup>3</sup> Study programmes may be submitted for programme accreditation without prior verification of fulfilment of the requirement laid down in paragraph 1 letter b if accreditation is a prerequisite under special legislation for recognition of the given professional activity.[^12]
+<sup>3</sup> Study programmes may be submitted for programme accreditation without prior verification of fulfilment of the requirement laid down in paragraph 1 letter b if accreditation is a prerequisite under special legislation for recognition of the given professional activity.[^13]
 
 # Section 3 Requirements for Institutional Accreditation and Programme Accreditation
 
@@ -124,15 +124,13 @@ The study programme of an accredited higher education institution or other insti
 
 <sup>3</sup> If a university of teacher education is part of a university of applied sciences, the university of applied sciences is entitled to use the reserved designation for the university of teacher education in the context of institutional accreditation of the university of applied sciences.
 
-# Section 5 Procedure for First-time Accreditation and the First Renewal of Accreditation[^13]
+# Section 5 Procedure for First-time Accreditation and Renewal of Accreditation[^14]
 
-###### Art. 8a[^14]
-
-The provisions of this Section set out the procedure for first-time accreditation and the first renewal of accreditation.
+###### Art. 8a[^15]
 
 ###### Art. 9 General provisions
 
-<sup>1</sup> The object of the accreditation procedure is the quality assurance system of the higher education institution or other institution within the higher education sector.
+<sup>1</sup> During the accreditation procedure, the quality assurance system of the higher education institution or other institution within the higher education sector is assessed to determine whether it is suitable for ensuring compliance with the quality standards set out in this Ordinance.[^16]
 
 <sup>2</sup> Taking into account their organisational characteristics, higher education institutions or other institutions within the higher education sector shall include in the accreditation procedure all representative groups of the institution, particularly students, mid-level faculty staff, professors and administrative and technical staff.
 
@@ -144,7 +142,7 @@ The provisions of this Section set out the procedure for first-time accreditatio
 
 <sup>6</sup> The higher education institution or other institution within the higher education sector selects an agency from agencies recognised by the Accreditation Council to implement institutional or programme accreditation.
 
-<sup>7</sup> It chooses one of the official languages of the Swiss Confederation as the language to be used in the procedure. It may submit documents drafted in the language chosen for the procedure or documents drafted in English.[^15]
+<sup>7</sup> It chooses one of the official languages of the Swiss Confederation as the language to be used in the procedure. It may submit documents drafted in the language chosen for the procedure or documents drafted in English.[^17]
 
 ###### Art. 10 Filing of the application and decision on admission
 
@@ -188,12 +186,12 @@ The following apply to the composition of the group of experts:
 
 - a. In the case of institutional accreditation, the group of experts shall consist of at least five experts. The group shall have current and international experience in managing or running a higher education institution or another institution within the higher education sector, internal quality assurance, teaching and research as well as, depending on the higher education institution or other institution within the higher education sector, professional experience or non-academic perspective.
 - b. If the higher education institution or other institution within the higher education sector under accreditation runs an integrated university of teacher education, the corresponding expertise must be represented in the group of experts.
-- c. With programme accreditation, the group of experts shall consist of at least four experts, adequately representing teaching and professional experience.[^16] With regulated professions, the additional requirements in the specific related legislation must be taken into consideration.
+- c. With programme accreditation, the group of experts shall consist of at least four experts, adequately representing teaching and professional experience.[^18] With regulated professions, the additional requirements in the specific related legislation must be taken into consideration.
 - d. For institutional accreditation and programme accreditation of Bachelor and Master courses, one member of the group of experts must come from the student body.
 
 <sup>5</sup> Before it sets up the group of experts, the accreditation agency shall listen to the views of the higher education institution or other institution within the higher education sector regarding the composition and profile of the group of experts.
 
-<sup>6</sup> The rules in Article 10 of the Administrative Procedure Act of 20 December 1968[^17] on recusal apply to members of the group of experts.
+<sup>6</sup> The rules in Article 10 of the Administrative Procedure Act of 20 December 1968[^19] on recusal apply to members of the group of experts.
 
 ###### Art. 14 The accreditation proposal of the accreditation agency and statement of the higher education institution or other institution within the higher education sector
 
@@ -217,13 +215,13 @@ The Accreditation Council may:
 - b. grant accreditation subject to conditions;
 - c. refuse accreditation.
 
-<sup>3</sup> It shall, in the context of the accreditation decision, determine the deadline and means of verifying whether the conditions have been met.
+<sup>3</sup> Where conditions are imposed, they must be met within six to 18 months in the case of first-time accreditation, and within 12 to 24 months in the case of renewal of accreditation. As part of the accreditation decision, the Accreditation Council shall determine the deadline and method for verifying whether the conditions have been met.[^20]
 
 <sup>4</sup> It shall notify the higher education institution or other institution within the higher education sector and accreditation agency about it.
 
-<sup>5</sup> …[^18]
+<sup>5</sup> …[^21]
 
-###### Art. 15a[^19] Verification of fulfilment of conditions
+###### Art. 15a[^22] Verification of fulfilment of conditions
 
 <sup>1</sup> The higher education institution or other institution within the higher education sector shall submit a report to the Accreditation Council on fulfilment of requirements and shall do so by the deadline specified in the accreditation decision. The Accreditation Council shall then forward this report to the agency.
 
@@ -247,13 +245,15 @@ The Accreditation Council may:
 
 The higher education institution or other institution within the higher education sector shall immediately notify the Accreditation Council of any changes that mean the requirements under Article 6 or 7 are no longer being met.
 
-###### Art. 18[^20] Administrative measures
+###### Art. 18[^23] Administrative measures
 
 If the accreditation requirements are no longer met, the Accreditation Council shall take measures in accordance with Article 64 paragraphs 1 and 2 HEdA.
 
-###### Art. 19 Period of validity of the accreditation
+###### Art. 19[^24] Validity period of accreditation
 
-The accreditation applies for seven years from the accreditation decision.
+<sup>1</sup> First-time accreditation is valid for five years from the accreditation decision.
+
+<sup>2</sup> Renewal of accreditation is valid for eight years from the accreditation decision.
 
 ###### Art. 20 Publication
 
@@ -271,19 +271,21 @@ The Accreditation Council shall publish a list of accredited higher education in
 
 ###### Art. 22 Quality standards for institutional accreditation
 
-<sup>1</sup> The quality standards for institutional accreditation include standards grouped into five areas, in accordance with Annex 1. The standards specify the requirements of Article 30 HEdA.
+<sup>1</sup> The quality standards for institutional accreditation comprise the standards set out in Annex 1. The standards provide further detail on the requirements laid down in Article 30 HEdA.[^25]
 
 <sup>2</sup> When checking the quality standards, the guidelines of the Higher Education Council regarding the characteristics of different types of higher education institution must be taken into account.
 
-###### Art. 23 Quality standards for programme accreditation
+###### Art. 23[^26] Quality standards for programme accreditation
 
-The quality standards for accreditation of study programmes include standards grouped into four areas in accordance with Annex 2.
+The quality standards for programme accreditation comprise the standards set out in Annex 2.
 
 # Section 7 Final Provisions
 
-###### Art. 24 Transitional provision
+###### Art. 24[^27] Transitional provisions to the Amendment of 22 May 2026
 
-Higher education institutions or other institutions within the higher education sector that were recognised under the UFundA[^21] or UASA[^22] as being entitled to contributions before HEdA came into force, may have the study programmes whose accreditation under HEdA is provided for in the Medical Professions Act of 23 June 2006[^23] or courses of universities of applied sciences in health accredited at the latest by 31 December 2022, even if they do not fulfil the requirements of Article 5 paragraph 1 letter a.
+<sup>1</sup> Applications that were submitted before the Amendment of 22 May 2026 came into force, and for which the accreditation agency had initiated the procedure before the Amendment of 22 May 2026 came into force, shall be assessed in accordance with the previous legislation.
+
+<sup>2</sup> For applications to renew accreditation for which the accreditation agency had initiated the procedure before the Amendment of 22 May 2026 came into force, the accreditation shall be valid for eight years from the accreditation decision.
 
 ###### Art. 25 Commencement
 
@@ -295,38 +297,61 @@ Annex 1
 
 # Quality standards for institutional accreditation
 
-## Area 1Quality assurance strategy
+## Area IOrganisation, management, governance and quality management of higher education institutions
 
-- 1.1 The higher education institution or other institution within the higher education sector shall define its quality assurance strategy. This strategy shall contain the essential elements of an internal quality assurance system aimed at ensuring the quality of the activities of the higher education institution or other institution within the higher education sector and their long-term quality development as well as promoting the development of a quality culture.
-- 1.2 The quality assurance system shall be incorporated into the strategy of the higher education institution or other institution within the higher education sector and efficiently support its development. It includes processes verifying whether the higher education institution or other institution within the higher education sector fulfils its mandate while taking account of its type and specific characteristics.
-- 1.3 At all levels, all representative groups of the higher education institution or other institution within the higher education sector shall be involved in developing the quality assurance system and in its implementation, in particular students, mid-level faculty staff, professors and administrative and technical staff. Quality assurance responsibilities must be transparently and clearly assigned.
-- 1.4 The higher education institution or other institution within the higher education sector shall periodically analyse the relevance of its quality assurance system and make the necessary adjustments.
+### 1. Organisation and management of higher education institutions
 
-## Area 2Governance
+The higher education institution or other institution within the higher education sector (hereafter referred to as ‘higher education institution’) shall have an organisational structure and management system that enables it to fulfil its mission.
 
-- 2.1 The quality assurance system shall ensure that the organisational structure and decision-making processes enable the higher education institution or other institution within the higher education sector to fulfil its mission and to achieve its strategic objectives.
-- 2.2 The quality assurance system shall systematically contribute to providing relevant and current quantitative and qualitative information on which the higher education institution or other institution within the higher education sector relies to make current and strategic decisions.
-- 2.3 The quality assurance system shall ensure that the representative groups of the higher education institution or other institution within the higher education sector have an appropriate participatory right and that basic conditions are in place allowing them to independently operate.
-- 2.4 The higher education institution or other institution within the higher education sector shall give consideration to an economically, socially and environmentally sustainable development in the completion of its tasks. The quality assurance system shall ensure that the higher education institution or other institution within the higher education sector sets objectives in this area and also implements them.
-- 2.5 To carry out its tasks, the higher education institution or other institution within the higher education sector shall promote equal opportunities and actual gender equality for its staff and students. The quality assurance system shall ensure that the higher education institution or other institution within the higher education sector sets objectives in this area and also implements them.
+### 2. Governance
 
-## Area 3Teaching, research and services
+- 2.1 The higher education institution shall safeguard the freedom and independence of teaching and research.
+- 2.2 The higher education institution shall safeguard the participatory rights of all representative groups at all levels and enable them to function independently.
+- 2.3 The higher education institution shall publish information on its organisation, governance, funding and activities.
+- 2.4 The higher education institution shall perform its functions with due regard for social sustainability. It shall promote equal opportunities, particularly in relation to gender equality, diversity and inclusion. It shall set objectives in this area and monitor their attainment.
+- 2.5 The higher education institution shall perform its functions with due regard for economic and environmental sustainability. It shall set objectives in this area and monitor their attainment.
 
-- 3.1 The activities of the higher education institution or other institution within the higher education sector shall correspond to its type, specific features and strategic objectives. They shall mainly relate to teaching, research and services and be carried out in accordance with the principle of freedom and independence within the limits of the mandate of the higher education institution or other institution within the higher education sector.
-- 3.2 The quality assurance system shall provide for a periodic evaluation of teaching and research activities, of services and of results achieved in these areas.
-- 3.3 The quality assurance system shall ensure that principles and objectives linked to the European Higher Education Area are taken into consideration.
-- 3.4 The quality assurance system shall ensure compliance with the criteria for admission, for the assessment of the student performance and for issuing final diplomas according to the mission of the higher education institution or other institution within the higher education sector. These criteria shall be defined, communicated and applied systematically, transparently and consistently.
+### 3. Quality management
 
-## Area 4Resources
+- 3.1 The higher education institution shall have a quality management system that supports it in attaining its strategic and operational objectives. It shall establish its quality management system through a participatory process and foster a culture of quality.
+- 3.2 The higher education institution’s quality management system shall have transparently and clearly assigned tasks and responsibilities.
+- 3.3 The higher education institution shall review its quality management system regularly and make adjustments where necessary.
 
-- 4.1 With its competent authorities, the higher education institution or other institution within the higher education sector shall assure that its personnel resources, infrastructure and financial means allow for operating on a going concern basis and for achieving its strategic objectives. The origin and allocation of financial resources and financing conditions shall be transparent.
-- 4.2 The quality assurance system shall ensure that the entire staff is qualified according to the type and specific characteristics of the higher education institution or other institution within the higher education sector. To this end, it shall also provide for its periodic assessment.
-- 4.3 The quality assurance system shall ensure that the higher education institution or other institution within the higher education sector supports the career development of its entire staff, particularly the new generation of scientists.
+## Area II Teaching, research and services
 
-## Area 5Internal and external communication
+### 4. Teaching
 
-- 5.1 The higher education institution or other institution within the higher education sector shall make public its quality assurance strategy and ensure that the provisions corresponding to quality assurance processes and their results are known to employees, students and if necessary external stakeholders.
-- 5.2 The higher education institution or other institution within the higher education sector shall regularly publish objective information about its activities, its study programmes and the qualifications awarded.
+- 4.1 The higher education institution shall deliver teaching in accordance with its institutional type. It shall set teaching objectives and monitor their attainment.
+- 4.2 The higher education institution shall structure its range of study programmes and its qualifications in accordance with its institutional type. It shall determine the qualifications to be acquired through the study programmes and publish these qualifications.
+- 4.3 The higher education institution shall regulate all phases of study (particularly admission criteria, academic progress, mobility, recognition of academic performance, and graduation) in accordance with its institutional type and the quality assurance standards and guidelines in the European Higher Education Area. It shall have an appropriate procedure for handling student complaints. It shall set out these regulations and publish them.
+- 4.4 The higher education institution shall evaluate its teaching regularly. It shall inform the relevant stakeholders of both the results and the measures taken in response.
+
+### 5. Research
+
+- 5.1 The higher education institution shall conduct research in accordance with its institutional type. It shall set research objectives and monitor their attainment.
+- 5.2 The higher education institution shall evaluate its research regularly. It shall inform the relevant stakeholders of both the results and the measures taken in response.
+
+### 6. Services
+
+- 6.1 The higher education institution shall provide services in accordance with its institutional type. It shall set objectives for its services and monitor their attainment.
+- 6.2 The higher education institution shall evaluate its services regularly. It shall inform the relevant stakeholders of both the results and the measures taken in response.
+
+## Area III Staff, finances and infrastructure
+
+### 7. Staff
+
+- 7.1 The higher education institution shall have a staff planning strategy appropriate to its institutional type and shall employ its own academic, technical and administrative staff.
+- 7.2 The higher education institution shall have transparent, non-discriminatory procedures for selecting, appointing and promoting staff. Their academic qualifications shall be appropriate to the institutional type. The higher education institution shall inform the relevant stakeholders of this procedure.
+- 7.3 The higher education institution shall evaluate its academic, technical and administrative staff regularly.
+- 7.4 The higher education institution shall support the career development of all staff in general and of early-career researchers in particular.
+
+### 8. Finances
+
+The higher education institution shall have a financial planning strategy appropriate to its institutional type and shall possess the financial resources necessary to fulfil its mission and ensure its long-term existence.
+
+### 9. Infrastructure
+
+The higher education institution shall have an infrastructure planning strategy appropriate to its institutional type. It shall possess the infrastructure (including premises in Switzerland, access to libraries, and research infrastructure) and all other resources necessary to fulfil its mission.
 
 Annex 2
 
@@ -361,21 +386,25 @@ Annex 2
 [^3]: SR 414.205
 [^4]: Amended by No I of the O of the Higher Education Council of 23 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 7375).
 [^5]: Term in accordance with No I of the O of the Higher Education Council of 23 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 7375). The term is used throughout the entire act.
-[^6]: Amended by No I of the O of the Higher Education Council of 19 May 2022, in force since 1 Aug. 2022 (AS 2022 342).
+[^6]: Amended by No I of the O of the Higher Education Council of 22 May 2026, in force since 15 July 2026 (AS 2026 345).
 [^7]: ECTS = European Credit Transfer System
-[^8]: Amended by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
-[^9]: Repealed by No I of the O of the Higher Education Council of 26 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 5929).
-[^10]: [AS 2000 948; 2003 187 Annex No II 3; 2004 2013; 2007 5779 No II 5; 2008 307, 3437 No II 18; 2012 3655 No I 10; 2011 5871. AS 2014 4103 Annex No I 1]
-[^11]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Annex No 37; 2012 3655 No I 11; AS 2014 4103 Annex No I 2]
-[^12]: Inserted by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
-[^13]: Amended by No I of the O of the Higher Education Council of 19 May 2022, in force since 1 Aug. 2022 (AS 2022 342).
-[^14]: Inserted by No I of the O of the Higher Education Council of 23 Nov. 2017 (AS 2017 7375). Amended by No I of the O of the Higher Education Council of 19 May 2022, in force since 1 Aug. 2022 (AS 2022 342).
-[^15]: Inserted by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
-[^16]: Amended by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
-[^17]: SR 172.021
-[^18]: Repealed by No I of the O of the Higher Education Council of 25 Nov. 2021, with effect from 1 Jan. 2022 (AS 2021 788).
-[^19]: Inserted by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
-[^20]: Amended by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
-[^21]: [AS 2000 948; 2003 187 Annex No II 3; 2004 2013; 2007 5779 No II 5; 2008 307, 3437 No II 18; 2012 3655 No I 10; 2011 5871. AS 2014 4103 Annex No I 1]
-[^22]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Annex No 37; 2012 3655 No I 11; AS 2014 4103 Annex No I 2]
-[^23]: SR 811.11
+[^8]: Amended by No I of the O of the Higher Education Council of 22 May 2026, in force since 15 July 2026 (AS 2026 345).
+[^9]: Amended by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
+[^10]: Repealed by No I of the O of the Higher Education Council of 26 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 5929).
+[^11]: [AS 2000 948; 2003 187 Annex No II 3; 2004 2013; 2007 5779 No II 5; 2008 307, 3437 No II 18; 2012 3655 No I 10; 2011 5871. AS 2014 4103 Annex No I 1]
+[^12]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Annex No 37; 2012 3655 No I 11; AS 2014 4103 Annex No I 2]
+[^13]: Inserted by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
+[^14]: Amended by No I of the O of the Higher Education Council of 22 May 2026, in force since 15 July 2026 (AS 2026 345).
+[^15]: Inserted by No I of the O of the Higher Education Council of 23 Nov. 2017 (AS 2017 7375). Repealed by No I of the O of the Higher Education Council of 22 May 2026, with effect from 15 July 2026 (AS 2026 345).
+[^16]: Amended by No I of the O of the Higher Education Council of 22 May 2026, in force since 15 July 2026 (AS 2026 345).
+[^17]: Inserted by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
+[^18]: Amended by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
+[^19]: SR 172.021
+[^20]: Amended by No I of the O of the Higher Education Council of 22 May 2026, in force since 15 July 2026 (AS 2026 345).
+[^21]: Repealed by No I of the O of the Higher Education Council of 25 Nov. 2021, with effect from 1 Jan. 2022 (AS 2021 788).
+[^22]: Inserted by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
+[^23]: Amended by No I of the O of the Higher Education Council of 26 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5929).
+[^24]: Amended by No I of the O of the Higher Education Council of 22 May 2026, in force since 15 July 2026 (AS 2026 345).
+[^25]: Amended by No I of the O of the Higher Education Council of 22 May 2026, in force since 15 July 2026 (AS 2026 345).
+[^26]: Amended by No I of the O of the Higher Education Council of 22 May 2026, in force since 15 July 2026 (AS 2026 345).
+[^27]: Amended by No I of the O of the Higher Education Council of 22 May 2026, in force since 15 July 2026 (AS 2026 345).
