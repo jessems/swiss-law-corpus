@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/469"
 title: "Protokoll vom 4. April 2014 zur Änderung des Abkommens über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen"
 lang: "de"
-version: "2026-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20260120/de/xml/fedlex-data-admin-ch-eli-cc-2021-469-20260120-de-xml.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/469/20260715/de/xml/fedlex-data-admin-ch-eli-cc-2021-469-20260715-de-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Protokoll <br>zur Änderung des Abkommens über strafbare <br>und bestimmte ande
 
 Abgeschlossen in Montreal am 4. April 2014 <br>Von der Bundesversammlung genehmigt am 18. Dezember 2020[^1] <br>Beitrittsurkunde von der Schweiz hinterlegt am 10. Juni 2021 <br>In Kraft getreten für die Schweiz am 1. August 2021
 
-(Stand am 20. Januar 2026)
+(Stand am 15. Juli 2026)
 
 Die Vertragsstaaten dieses Protokolls –
 
@@ -219,7 +219,7 @@ Geschehen zu Montreal am vierten April zweitausendvierzehn in englischer, arabis
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 20. Januar 2026
+Geltungsbereich am 15. Juli 2026
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -230,6 +230,7 @@ Geltungsbereich am 20. Januar 2026
 | Aserbaidschan | 26. April | 2024 B | 1. Juni | 2024 |
 | Bahrain | 26. Februar | 2016 B | 1. Januar | 2020 |
 | Botsuana | 30. April | 2021 B | 1. Juni | 2021 |
+| Bulgarien | 19. Januar | 2026 B | 1. März | 2026 |
 | Côte d’Ivoire | 31. Juli | 2017 | 1. Januar | 2020 |
 | Dominikanische Republik | 21. Juni | 2016 | 1. Januar | 2020 |
 | Estland | 28. Oktober | 2025 B | 1. Dezember | 2025 |
@@ -238,9 +239,11 @@ Geltungsbereich am 20. Januar 2026
 | Gabun | 1. Dezember | 2015 B | 1. Januar | 2020 |
 | Gambia | 15. Februar | 2021 B | 1. April | 2021 |
 | Ghana | 4. Juni | 2018 B | 1. Januar | 2020 |
+| Grenada | 8. Juni | 2026 B | 1. August | 2026 |
 | Guyana | 10. Juni | 2016 B | 1. Januar | 2020 |
 | Honduras | 23. August | 2021 B | 1. Oktober | 2021 |
 | Irak | 23. Juli | 2024 B | 1. September | 2024 |
+| Italien | 2. Juli | 2026 B | 1. September | 2026 |
 | Jordanien | 10. Juni | 2016 | 1. Januar | 2020 |
 | Kasachstan | 14. Februar | 2019 B | 1. Januar | 2020 |
 | Katar | 12. Juni | 2020 | 1. August | 2020 |
@@ -259,6 +262,7 @@ Geltungsbereich am 20. Januar 2026
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 4. März | 2021 | 1. Mai | 2021 |
 | Niger | 7. März | 2022 | 1. Mai | 2022 |
 | Nigeria | 26. November | 2019 | 1. Januar | 2020 |
+| Nordmazedonien | 15. Mai | 2026 B | 1. Juli | 2026 |
 | Oman | 9. Februar | 2023 B | 1. April | 2023 |
 | Paraguay | 7. August | 2019 | 1. Januar | 2020 |
 | Peru | 28. September | 2022 B | 1. November | 2022 |
@@ -266,8 +270,10 @@ Geltungsbereich am 20. Januar 2026
 | Ruanda | 9. Dezember | 2021 B | 1. Februar | 2022 |
 | Rumänien | 17. Mai | 2022 | 1. Juli | 2022 |
 | Russland | 17. August | 2021 B | 1. Oktober | 2021 |
+| Sambia | 28. Mai | 2026 B | 1. Juli | 2026 |
 | Schweiz | 10. Juni | 2021 B | 1. August | 2021 |
 | Senegal | 4. Juli | 2018 | 1. Januar | 2020 |
+| Seychellen | 9. Juni | 2026 B | 1. August | 2026 |
 | Sierra Leone | 7. Oktober | 2022 | 1. Dezember | 2022 |
 | Singapur | 25. September | 2018 B | 1. Januar | 2020 |
 | Somalia | 1. April | 2025 B | 1. Juni | 2025 |
