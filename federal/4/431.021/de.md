@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/868"
 title: "Registerharmonisierungsverordnung vom 21. November 2007 (RHV)"
 short: "RHV"
 lang: "de"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2007-868-20250601-de-xml-1.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20260715/de/xml/fedlex-data-admin-ch-eli-cc-2007-868-20260715-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Registerharmonisierungsverordnung
 
 (RHV)
 
-vom 21. November 2007 (Stand am 1. Juni 2025)
+vom 21. November 2007 (Stand am 15. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -178,7 +178,7 @@ Der Validierungsservice kontrolliert:
 
 <sup>1</sup> Werden Daten zu weiteren behördlichen Zwecken über Sedex übermittelt, so erfolgt die Datenübermittlung nach den Richtlinien des BFS.
 
-<sup>2</sup> Die Gebührenerhebung durch das BFS richtet sich nach der Verordnung vom 25. Juni 2003[^7] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+<sup>2</sup> …[^7]
 
 ###### Art. 16 Datenschutz
 
@@ -312,7 +312,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^4]: Eingefügt durch Anhang Ziff. 3 der Volkszählungsverordnung vom 19. Dez. 2008, in Kraft seit 1. Febr. 2009 (AS 2009 241).
 [^5]: SR 431.011
 [^6]: Fassung gemäss Anhang 3 Ziff. 5 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
-[^7]: SR 431.09
+[^7]: Aufgehoben durch Anhang 2 Ziff. 1 der V vom 5. Juni 2026 über die Gebühren im Statistikbereich, mit Wirkung seit 15. Juli 2026 (AS 2026 326).
 [^8]: Fassung gemäss Anhang Ziff. II 7 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
 [^9]: Aufgehoben durch Anhang Ziff. II 7 der V vom 23. Nov. 2016 über die elektronische Signatur, mit Wirkung seit 1. Jan. 2017 (AS 2016 4667).
 [^10]: SR 831.101
