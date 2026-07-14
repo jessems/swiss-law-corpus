@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Verordnung vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister (VGWR)"
 short: "VGWR"
 lang: "de"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2017-376-20250601-de-xml-1.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20260715/de/xml/fedlex-data-admin-ch-eli-cc-2017-376-20260715-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das eidgenössische Gebäude- und Wohnungsregister
 
 (VGWR)
 
-vom 9. Juni 2017 (Stand am 1. Juni 2025)
+vom 9. Juni 2017 (Stand am 15. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -271,15 +271,7 @@ Für folgende Behörden, die zur Erfüllung ihrer gesetzlichen Aufgaben Gebäude
 
 Das BFS veröffentlicht die Daten des GWR der Stufe A, einschliesslich allfälliger Gebäude- und Wohnungsstammdaten, nach Anhang 1 im Internet und über die standardisierten Schnittstellen. Ausgenommen sind Daten, die nach spezialgesetzlichen Bestimmungen geschützt sind.
 
-###### Art. 17 Gebühren
-
-<sup>1</sup> Die Nutzung der im Internet zur Verfügung gestellten Daten ist kostenlos.
-
-<sup>2</sup> Der Zugriff auf die Daten des GWR ist für Stellen, die über einen Zugriff nach Artikel 15 Absatz 1 verfügen, kostenlos.
-
-<sup>3</sup> Der Bezug von individuell aufbereiteten Daten des GWR ist gebührenpflichtig.
-
-<sup>4</sup> Die Gebührenerhebung durch das BFS richtet sich nach der Verordnung vom 25. Juni 2003[^42] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+###### Art. 17[^42]
 
 # 4. Abschnitt: Datensicherheit
 
@@ -412,7 +404,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^39]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
 [^40]: Eingefügt durch Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
 [^41]: Fassung gemäss Ziff. I der V vom 27. Nov. 2024, in Kraft seit 15. Jan. 2025 (AS 2024 760).
-[^42]: SR 431.09
+[^42]: Aufgehoben durch Anhang 2 Ziff. 3 der V vom 5. Juni 2026 über die Gebühren im Statistikbereich, mit Wirkung seit 15. Juli 2026 (AS 2026 326).
 [^43]: Fassung gemäss Anhang Ziff. 25 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
 [^44]: Fassung gemäss Anhang 2 Ziff. II 55 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^45]: SR 235.11
