@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements (ORegBL)"
 short: "ORegBL"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-376-20250601-fr-xml-1.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20260715/fr/xml/fedlex-data-admin-ch-eli-cc-2017-376-20260715-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le Registre fédéral des bâtiments et des logements
 
 (ORegBL)
 
-du 9 juin 2017 (État le 1<sup>er</sup> juin 2025)
+du 9 juin 2017 (État le 15 juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -271,15 +271,7 @@ Les autorités ci-après qui ont besoin de données de référence des bâtiment
 
 L’OFS publie, sur Internet et via l’interface standardisée, les données du RegBL du niveau d’accès A selon l’annexe 1, y compris les éventuelles données de référence des bâtiments et des logements. Sont exclues les données protégées par des dispositions de lois spéciales.
 
-###### Art. 17 Émoluments
-
-<sup>1</sup> L’utilisation des données mises à disposition sur Internet est gratuite.
-
-<sup>2</sup> L’accès aux données du RegBL pour les services au bénéfice d’une autorisation selon l’art. 15, al. 1, est gratuit.
-
-<sup>3</sup> Un émolument est dû pour la remise de données du RegBL résultant d’un traitement individualisé.
-
-<sup>4</sup> La perception d’émoluments par l’OFS est réglée par l’ordonnance du 25 juin 2003 sur les émoluments et les indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^41].
+###### Art. 17[^41]
 
 # Section 4 Sécurité des données
 
@@ -411,7 +403,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^38]: Introduit par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
 [^39]: Introduit par le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
 [^40]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 15 janv. 2025 (RO 2024 760).
-[^41]: RS 431.09
+[^41]: Abrogé par l’annexe 2 ch. 3 de l’O du 5 juin 2026 sur les émoluments dans le domaine statistique, avec effet au 15 juil. 2026 (RO 2026 326).
 [^42]: Nouvelle teneur selon l’annexe ch. 25 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
 [^43]: Nouvelle teneur selon l’annexe 2 ch. II 55 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^44]: RS 235.11
