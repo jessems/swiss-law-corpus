@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Ordinanza del 26 gennaio 2011 sul numero d'identificazione delle imprese (OIDI)"
 short: "OIDI"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2011-81-20230901-it-xml-4.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20260715/it/xml/fedlex-data-admin-ch-eli-cc-2011-81-20260715-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul numero d’identificazione delle imprese
 
 (OIDI)
 
-del 26 gennaio 2011 (Stato 1° settembre 2023)
+del 26 gennaio 2011 (Stato 15 luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -274,7 +274,7 @@ L’UST iscrive, modifica o cancella dati delle unità amministrative unicamente
 
 <sup>4</sup> In caso di interrogazioni collettive di IDI da parte di privati sono comunicati unicamente gli IDI accessibili pubblicamente.
 
-<sup>5</sup> Per le interrogazioni collettive da parte di privati sono riscossi emolumenti. Questi ultimi sono stabiliti conformemente all’articolo 1 lettera h dell’ordinanza del 25 giugno 2003[^15] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+<sup>5</sup> ...[^15]
 
 ###### Art. 21 Protezione dei dati (art. 13 LIDI)
 
@@ -357,5 +357,5 @@ Le seguenti ordinanze sono modificate come segue:
 [^12]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3675).
 [^13]: Introdotto dalla cifra I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3675).
 [^14]: Nuovo testo giusta l’all. 2 cifra II n. 53 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^15]: RS 431.09
+[^15]: Abrogato dall’all. 2 n. 2 dell’O del 5 giu. 2026 sugli emolumenti in ambito statistico, con effetto dal 15 lug. 2026 (RU 2026 326).
 [^16]: Le mod. possono essere consultate alla RU 2011 533.

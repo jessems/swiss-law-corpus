@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Verordnung vom 26. Januar 2011 über die Unternehmens-Identifikationsnummer (UIDV)"
 short: "UIDV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2011-81-20230901-de-xml-4.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20260715/de/xml/fedlex-data-admin-ch-eli-cc-2011-81-20260715-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Unternehmens-Identifikationsnummer
 
 (UIDV)
 
-vom 26. Januar 2011 (Stand am 1. September 2023)
+vom 26. Januar 2011 (Stand am 15. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -274,7 +274,7 @@ Das BFS erfasst, ändert oder löscht Daten von Administrativeinheiten nur auf G
 
 <sup>4</sup> Bei Sammelabfragen von UID durch Private werden nur UID bekannt gegeben, die öffentlich zugänglich sind.
 
-<sup>5</sup> Von Privaten wird für Sammelabfragen eine Gebühr erhoben. Diese richtet sich nach Artikel 1 Buchstabe h der Verordnung vom 25. Juni 2003[^15] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+<sup>5</sup> …[^15]
 
 ###### Art. 21 Datenschutz (Art. 13 UIDG)
 
@@ -357,5 +357,5 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^12]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014 (AS 2014 3675).
 [^13]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014 (AS 2014 3675).
 [^14]: Fassung gemäss Anhang 2 Ziff. II 53 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^15]: SR 431.09
+[^15]: Aufgehoben durch Anhang 2 Ziff. 2 der V vom 5. Juni 2026 über die Gebühren im Statistikbereich, mit Wirkung seit 15. Juli 2026 (AS 2026 326).
 [^16]: Die Änderungen können unter AS 2011 533 konsultiert werden.
