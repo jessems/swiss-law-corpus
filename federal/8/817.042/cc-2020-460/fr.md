@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Ordonnance du 27 mai 2020 sur l'exécution de la législation sur les denrées alimentaires (OELDAl)"
 short: "OELDAl"
 lang: "fr"
-version: "2026-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20260304/fr/xml/fedlex-data-admin-ch-eli-cc-2020-460-20260304-fr-xml-1.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20260715/fr/xml/fedlex-data-admin-ch-eli-cc-2020-460-20260715-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’exécution de la législation sur les denrées alimentaire
 
 (OELDAl)
 
-du 27 mai 2020 (État le 4 mars 2026)
+du 27 mai 2020 (État le 15 juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1877,7 +1877,7 @@ Annexe 10
 [^83]: Introduit par le ch. I de l’O de l’OSAV du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 813).
 [^84]: Règlement (CE) no 401/2006 de la Commission du 23 février 2006 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en mycotoxines des denrées alimentaires, JO L 70 du 9.3.2006, p. 12; modifié en dernier lieu par le règlement (UE) no 519/2014, JO L 147 du 17.5.2014, p. 29.
 [^85]: Introduit par le ch. I de l’O de l’OSAV du 2 mars 2026, en vigueur depuis le 4 mars 2026 (RO 2026 103).
-[^86]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) no 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) no 669/2009, (UE) no 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89; modifié en dernier lieu par le règlement d’exécution (UE) 2026/459, JO L 2026/459, 25.2.2026.
+[^86]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) no 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) no 669/2009, (UE) no 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89; modifié en dernier lieu par le règlement d’exécution (UE) 2026/1206, JO L, 2026/1206, 10.6.2026.
 [^87]: Cf. note de bas de page relative à l’annexe 2.
 [^88]: RS 817.02
 [^89]: Règlement (CE) no 1882/2006 de la Commission du 19 décembre 2006 portant fixation des méthodes de prélèvement et d’analyse d’échantillons utilisées pour le contrôle officiel des teneurs en nitrates de certaines denrées alimentaires, version du JO L 364 du 20.12.2006, p. 25.

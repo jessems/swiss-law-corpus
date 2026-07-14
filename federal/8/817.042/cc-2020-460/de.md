@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Verordnung vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung (LMVV)"
 short: "LMVV"
 lang: "de"
-version: "2026-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20260304/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20260304-de-xml-1.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20260715/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20260715-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Vollzug der Lebensmittelgesetzgebung
 
 (LMVV)
 
-vom 27. Mai 2020 (Stand am 4. März 2026)
+vom 27. Mai 2020 (Stand am 15. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1876,7 +1876,7 @@ Anhang 10
 [^82]: Eingefügt durch Ziff. I der V des BLV vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 813).
 [^83]: Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmitteln, ABl. L 70 vom 9.3.2006, S. 12; zuletzt geändert durch Verordnung (EU) Nr. 519/2014, ABl. L 147 vom 17.5.2014, S. 29.
 [^84]: Eingefügt durch Ziff. I der V des BLV vom 2. März 2026, in Kraft seit 4. März 2026 (AS 2026 103).
-[^85]: Durchführungsverordnung (EU) 2019/1793 der Kommission vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, ABl. L 277 vom 29.10.2019, S. 89; zuletzt geändert durch Durchführungsverordnung (EU) 2026/459, ABl. L, 2026/459, 25.2.2026.
+[^85]: Durchführungsverordnung (EU) 2019/1793 der Kommission vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, Abl. L 277 vom 29.10.2019, S. 89; zuletzt geändert durch Durchführungsverordnung (EU) 2026/1206, ABl. L, 2026/1206, 10.6.2026.
 [^86]: Siehe Fussnote zu Anhang 2.
 [^87]: SR 817.02
 [^88]: Verordnung (EG) Nr. 1882/2006 der Kommission vom 19. Dezember 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Nitratgehalts von bestimmten Lebensmitteln, Fassung gemäss ABl. L 364 vom 20.12.2006, S. 25.
