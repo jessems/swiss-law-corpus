@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Ordinanza del 9 giugno 2017 sul Registro federale degli edifici e delle abitazioni (OREA)"
 short: "OREA"
 lang: "it"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2017-376-20250601-it-xml-1.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20260715/it/xml/fedlex-data-admin-ch-eli-cc-2017-376-20260715-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Registro federale degli edifici e delle abitazioni
 
 (OREA)
 
-del 9 giugno 2017 (Stato 1° giugno 2025)
+del 9 giugno 2017 (Stato 15 luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -271,15 +271,7 @@ L’impiego di questi dati è vincolante per le seguenti autorità che necessita
 
 L’UST pubblica in Internet e attraverso interfacce standardizzate i dati del REA del livello di autorizzazione all’accesso A secondo l’allegato 1, compresi eventuali dati di base degli edifici e delle abitazioni. Ciò non si applica ai dati protetti dalle disposizioni di leggi speciali.
 
-###### Art. 17 Emolumenti
-
-<sup>1</sup> L’impiego dei dati messi a disposizione in Internet è gratuito.
-
-<sup>2</sup> L’accesso ai dati del REA per i servizi che beneficiano di un’autorizzazione secondo l’articolo 15 capoverso 1 è gratuito.
-
-<sup>3</sup> È riscosso un emolumento per il ricevimento di dati del REA risultanti da un’elaborazione individuale.
-
-<sup>4</sup> La riscossione degli emolumenti da parte dell’UST è disciplinata nell’ordinanza del 25 giugno 2003[^42] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+###### Art. 17[^42]
 
 # Sezione 4: Sicurezza dei dati
 
@@ -412,7 +404,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^39]: Introdotto dalla cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
 [^40]: Introdotto dalla cifra I dell’O del 27 nov. 2024, in vigore dal 15 gen. 2025 (RU 2024 760).
 [^41]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 1°15 gen. 2025 (RU 2024 760).
-[^42]: RS 431.09
+[^42]: Abrogato dall’all. 2 n. 3 dell’O del 5 giu. 2026 sugli emolumenti in ambito statistico, con effetto dal 15 lug. 2026 (RU 2026 326).
 [^43]: Nuovo testo giusta l’all. n. 25 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
 [^44]: Nuovo testo giusta l’all. 2 cifra II n. 55 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^45]: RS 235.11
