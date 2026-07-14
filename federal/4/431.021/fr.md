@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/868"
 title: "Ordonnance du 21 novembre 2007 sur l'harmonisation de registres (OHR)"
 short: "OHR"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2007-868-20250601-fr-xml-1.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20260715/fr/xml/fedlex-data-admin-ch-eli-cc-2007-868-20260715-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’harmonisation de registres
 
 (OHR)
 
-du 21 novembre 2007 (État le 1<sup>er</sup> juin 2025)
+du 21 novembre 2007 (État le 15 juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -178,7 +178,7 @@ Ce service de validation contrôle que:
 
 <sup>1</sup> Toute transmission de données via sedex effectuée à d’autres fins officielles doit se faire conformément aux directives de l’OFS.
 
-<sup>2</sup> La perception d’émoluments par l’OFS est réglée par l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^7].
+<sup>2</sup> …[^7]
 
 ###### Art. 16 Protection des données
 
@@ -310,7 +310,7 @@ Annexe
 [^4]: Introduit par l’annexe ch. 3 de l’O du 19 déc. 2008 sur le recensement, en vigueur depuis le 1er fév. 2009 (RO 2009 241).
 [^5]: RS 431.011
 [^6]: Nouvelle teneur selon l’annexe 3 ch. 5 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
-[^7]: RS 431.09
+[^7]: Abrogé par l’annexe 2 ch. 1 de l’O du 5 juin 2026 sur les émoluments dans le domaine statistique, avec effet au 15 juil. 2026 (RO 2026 326).
 [^8]: Nouvelle teneur selon l’annexe ch. II 7 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
 [^9]: Abrogé par l’annexe ch. II 7 de l’O du 23 nov. 2016 sur la signature électronique, avec effet au 1er janv. 2017 (RO 2016 4667).
 [^10]: RS 831.101

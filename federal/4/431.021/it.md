@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/868"
 title: "Ordinanza del 21 novembre 2007 sull'armonizzazione dei registri (OArRa)"
 short: "OArRa"
 lang: "it"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2007-868-20250601-it-xml-1.xml"
+version: "2026-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20260715/it/xml/fedlex-data-admin-ch-eli-cc-2007-868-20260715-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’armonizzazione dei registri
 
 (OArRa)
 
-del 21 novembre 2007 (Stato 1° giugno 2025)
+del 21 novembre 2007 (Stato 15 luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -178,7 +178,7 @@ Il servizio di convalida controlla:
 
 <sup>1</sup> Se attraverso Sedex sono trasmessi dati per altri scopi delle autorità, la trasmissione dei dati avviene secondo le direttive dell’UST.
 
-<sup>2</sup> La riscossione di emolumenti da parte dell’UST è disciplinata dall’ordinanza del 25 giugno 2003[^7] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+<sup>2</sup> ...[^7]
 
 ###### Art. 16 Protezione dei dati
 
@@ -312,7 +312,7 @@ Le seguenti ordinanze sono modificate come segue:
 [^4]: Introdotta dal n. 3 dell’all. all’O del 19 dic. 2008 sul censimento federale della popolazione, in vigore dal 1° feb. 2009 (RU 2009 241).
 [^5]: RS 431.011
 [^6]: Nuovo testo giusta l’all. 3 n. 5 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
-[^7]: RS 431.09
+[^7]: Abrogato dall’all. 2 n. 1 dell’O del 5 giu. 2026 sugli emolumenti in ambito statistico, con effetto dal 15 lug. 2026 (RU 2026 326).
 [^8]: Nuovo testo giusta la cifra II n. 7 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
 [^9]: Abrogato dalla cifra II n. 7 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, con effetto dal 1° gen. 2017 (RU 2016 4667).
 [^10]: RS 831.101
