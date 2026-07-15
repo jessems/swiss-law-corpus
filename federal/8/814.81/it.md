@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20260101-it-xml-26.xml"
+version: "2026-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20260716/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20260716-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la riduzione dei rischi nell’utilizzazione di determi
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)
 
-del 18 maggio 2005 (Stato 1° gennaio 2026)
+del 18 maggio 2005 (Stato 16 luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -419,7 +419,7 @@ Allegato 1.1
 - a. il loro contenuto in massa di alcani C<sub>10</sub>–C<sub>13</sub>, cloro- non supera l’1 per cento;
 - b. il loro contenuto in massa di difenileteri bromati secondo il numero 3 lettera d non supera per ciascuno lo 0,001 per cento (10 mg/kg).
 
-<sup>2</sup> I divieti di cui al numero 1 capoversi 1 lettera c e 2 non si applicano alle sostanze, ai preparati, agli oggetti e ai loro componenti se:
+<sup>2</sup> Il divieto di cui al numero 1 capoverso 2 non si applica agli oggetti e ai loro componenti se:
 
 - a. il loro contenuto in massa di alcani C<sub>10</sub>–C<sub>13</sub>, cloro- non supera lo 0,15 per cento;
 - b. il loro contenuto in massa di tetra-, penta-, esa- e eptabromodifeniletere secondo il numero 3 lettera d non supera per ciascuno lo 0,001 per cento (10 mg/kg).

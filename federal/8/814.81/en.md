@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinance of 18 May 2005 on the Reduction of Risks relating to the Use of Certain Particularly Dangerous Substances, Preparations and Articles (Chemical Risk Reduction Ordinance, ORRChem)"
 short: "ORRChem"
 lang: "en"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20260101/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20260101-en-xml-17.xml"
+version: "2026-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20260716/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20260716-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Reduction of Risks relating to the Use of Certain Particula
 
 (Chemical Risk Reduction Ordinance, ORRChem)
 
-of 18 May 2005 (Last amended on 1 January 2026)
+of 18 May 2005 (Last amended on 16 July 2026)
 
 The Swiss Federal Council,
 
@@ -421,7 +421,7 @@ Annex 1.1
 - a. their content of alkanes C<sub>10</sub>–C<sub>13</sub>, chloro- does not exceed 1 % by mass;
 - b. their content of brominated diphenyl ethers as specified in Number 3 letter d does not exceed 0.001 % by mass (10 mg/kg).
 
-<sup>2</sup> The prohibitions specified in Number 1 paragraph 1 letter b and paragraph 2 do not apply to articles and their components, provided that:
+<sup>2</sup> The prohibition specified in Number 1 paragraph 2 do not apply to articles and their components, provided that:
 
 - a. their content of alkanes C<sub>10</sub>–C<sub>13</sub>, chloro does not exceed 0.15 % by mass;
 - b. their content of tetra-, penta-, hexa- and heptabromodiphenyl ether as specified in Number 3 letter d does not exceed 0.001% by mass (10mg/kg).
