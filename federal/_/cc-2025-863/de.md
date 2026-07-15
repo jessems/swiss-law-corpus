@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/863"
 title: "Addendum vom 8. Juni 2023 zur multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten"
 lang: "de"
-version: "2026-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/863/20260126/de/xml/fedlex-data-admin-ch-eli-cc-2025-863-20260126-de-xml.xml"
+version: "2026-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/863/20260716/de/xml/fedlex-data-admin-ch-eli-cc-2025-863-20260716-de-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Addendum zur multilateralen Vereinbarung <br>der zuständigen Behörden über de
 
 Abgeschlossen am 8. Juni 2023 <br>Von der Bundesversammlung genehmigt am 26. September 2025[^1] <br>Vorläufig angewendet ab 1. Januar 2026 <br>In Kraft getreten am 26. Januar 2026[^2]
 
-(Stand am 26. Januar 2026)
+(Stand am 16. Juli 2026)
 
 In der Erwägung, dass die zuständigen Behörden Unterzeichnerinnen der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten (das «Multilateral Competent Authority Agreement on Automatic Exchange of Financial Account Information» oder «Vereinbarung»)[^3] sind;
 
@@ -231,6 +231,38 @@ E. Sonstige Begriffsbestimmungen
 A. Die Änderungen am gemeinsamen Meldestandard werden am [Datum des Wirksamwerdens des geänderten gemeinsamen Meldestandards] wirksam.
 
 B. Ungeachtet des Unterabschnitts A sind die nach Abschnitt I Unterabschnitt A Nummer 1 Buchstabe b und Nummer 6<sup>bis</sup> zu meldenden Informationen über die Rolle(n), aufgrund derer meldepflichtige Personen beherrschende Personen beziehungsweise Inhaber von Eigenkapitalbeteiligungen am Rechtsträger sind, für jedes meldepflichtige Konto, das zum [Datum des Wirksamwerdens des überarbeiteten gemeinsamen Meldestandards – 1 Tag] von einem meldenden Finanzinstitut geführt wurde, und für Meldezeiträume, die spätestens im zweiten Kalenderjahr nach diesem Tag enden, nur dann zu melden, wenn diese Informationen in den elektronisch durchsuchbaren Daten des meldenden Finanzinstituts verfügbar sind.
+
+Geltungsbereich am 16. Juli 2026
+
+Die Schweiz ist durch die Bestimmungen des Addendums zur Multilateralen Vereinbarung über den automatischen Informationsaustausch über Finanzkonten in Bezug auf die folgenden Staaten und Gebiete gebunden, gemäss Abschnitt 7 Absatz 2.1 der Multilateralen Vereinbarung:
+
+|  | Wirksam ab |
+|---|---|
+| Albanien | 1. Januar 2026 |
+| Argentinien | 1. Januar 2026 |
+| Bahamas* | 1. Januar 2026 |
+| Gibraltar | 1. Januar 2026 |
+| Guernsey | 1. Januar 2026 |
+| Indonesien | 1. Januar 2026 |
+| Island | 1. Januar 2026 |
+| Japan | 1. Januar 2026 |
+| Jersey | 1. Januar 2026 |
+| Kaimaninseln* | 1. Januar 2026 |
+| Kanada | 1. Januar 2026 |
+| Liechtenstein | 1. Januar 2026 |
+| Macao (China) | 1. Januar 2026 |
+| Moldau | 1. Januar 2026 |
+| Monaco | 1. Januar 2026 |
+| Montserrat | 1. Januar 2026 |
+| Neuseeland | 1. Januar 2026 |
+| Norwegen | 1. Januar 2026 |
+| San Marino | 1. Januar 2026 |
+| Singapur | 1. Januar 2026 |
+| Südafrika | 1. Januar 2026 |
+| Trinidad und Tobago | 1. Januar 2026 |
+| Uruguay | 1. Januar 2026 |
+| Vereinigtes Königreich | 1. Januar 2026 |
+| * Dieser Partnerstaat wendet den automatischen Informationsaustausch gestützt auf die Notifikation gemäss Abschnitt 7 Absatz 1 Buchstabe b der Multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten ständig in nichtreziproker Weise an. Dies bedeutet, dass er keine Daten über Finanzkonten von der Schweiz erhält, der Schweiz aber solche Informationen übermittelt. |  |
 
 [^1]: BBl 2025 2908
 [^2]: AS 2026 57

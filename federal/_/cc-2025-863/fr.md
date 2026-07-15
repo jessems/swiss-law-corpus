@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/863"
 title: "Addendum du 8 juin 2023 à l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers"
 lang: "fr"
-version: "2026-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/863/20260126/fr/xml/fedlex-data-admin-ch-eli-cc-2025-863-20260126-fr-xml.xml"
+version: "2026-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/863/20260716/fr/xml/fedlex-data-admin-ch-eli-cc-2025-863-20260716-fr-xml.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Conclu le 8 juin 2023<br>Approuvé par l’Assemblée fédérale le 26 septembre
 
 Entré en vigueur le 26 janvier 2026[^2]
 
-(État le 26 janvier 2026)
+(État le 16 juillet 2026)
 
 Considérant que les Autorités compétentes sont signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers («Accord»)[^3],
 
@@ -233,6 +233,38 @@ E. Divers
 A. Les modifications apportées à la Norme commune de déclaration prennent effet le [date d’entrée en vigueur de la Norme commune de déclaration révisée].
 
 B. Nonobstant le par. A, en vertu de la section I, par. A, al. 1, let. b, et 6<sup>bis</sup>, pour chaque Compte déclarable géré par une Institution financière déclarante au [date d’entrée en vigueur de la Norme commune de déclaration révisée – 1 jour] et pour les périodes de déclaration se terminant la deuxième année civile suivant cette date, les renseignements relatifs à la ou aux fonctions en vertu de laquelle ou desquelles chaque Personne devant faire l’objet d’une déclaration est une Personne détenant le contrôle de l’Entité ou un détenteur de Titres de participation de l’Entité ne doivent être déclarés que s’ils figurent dans les données conservées par l’Institution financière déclarante et pouvant faire l’objet de recherches par voie électronique.
+
+Champ d’application le 16 juillet 2026
+
+La Suisse est liée par les dispositions de l’Addendum à l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers à l’égard des États et territoires suivants en vertu de la section 7, par. 2.1, de l’Accord multilatéral:
+
+|  | Effectif dès le |
+|---|---|
+| Afrique du Sud | 1<sup>er</sup> janvier 2026 |
+| Albanie | 1<sup>er</sup> janvier 2026 |
+| Argentine | 1<sup>er</sup> janvier 2026 |
+| Bahamas* | 1<sup>er</sup> janvier 2026 |
+| Canada | 1<sup>er</sup> janvier 2026 |
+| Gibraltar | 1<sup>er</sup> janvier 2026 |
+| Guernesey | 1<sup>er</sup> janvier 2026 |
+| Îles Caïmans* | 1<sup>er</sup> janvier 2026 |
+| Indonésie | 1<sup>er</sup> janvier 2026 |
+| Islande | 1<sup>er</sup> janvier 2026 |
+| Japon | 1<sup>er</sup> janvier 2026 |
+| Jersey | 1<sup>er</sup> janvier 2026 |
+| Liechtenstein | 1<sup>er</sup> janvier 2026 |
+| Macao (Chine) | 1<sup>er</sup> janvier 2026 |
+| Moldavie | 1<sup>er</sup> janvier 2026 |
+| Monaco | 1<sup>er</sup> janvier 2026 |
+| Montserrat | 1<sup>er</sup> janvier 2026 |
+| Nouvelle Zélande | 1<sup>er</sup> janvier 2026 |
+| Norvège | 1<sup>er</sup> janvier 2026 |
+| Royaume Uni | 1<sup>er</sup> janvier 2026 |
+| Saint-Marin | 1<sup>er</sup> janvier 2026 |
+| Singapour | 1<sup>er</sup> janvier 2026 |
+| Trinité-et-Tobago | 1<sup>er</sup> janvier 2026 |
+| Uruguay | 1<sup>er</sup> janvier 2026 |
+| * Cet État partenaire applique en permanence l’échange automatique de renseignements de manière non réciproque, sur la base de la notification prévue à la section 7, paragraphe 1, lettre b, de l’accord multilatéral entre les autorités compétentes relatif à l’échange automatique de renseignements relatifs aux comptes financiers. Cela signifie qu’il ne reçoit aucune donnée de la Suisse concernant des comptes financiers, mais qu’il transmet de telles informations à la Suisse. |  |
 
 [^1]: FF 2025 2908
 [^2]: RO 2026 57
