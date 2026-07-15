@@ -4,8 +4,8 @@ sr: "0.192.110.942.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/632_632_632"
 title: "Protokoll vom 12. Juli 1974 über die Vorrechte und Immunitäten der Europäischen Organisation für Astronomische Forschung in der Südlichen Hemisphäre"
 lang: "de"
-version: "2020-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/632_632_632/20200421/de/xml/fedlex-data-admin-ch-eli-cc-1982-632_632_632-20200421-de-xml-5.xml"
+version: "2026-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/632_632_632/20260716/de/xml/fedlex-data-admin-ch-eli-cc-1982-632_632_632-20260716-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll<br>über die Vorrechte und Immunitäten <br>der Europäischen Organisa
 
 Abgeschlossen in Paris am 12. Juli 1974 <br>Von der Bundesversammlung genehmigt am 21. September 1981[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 1. März 1982 <br>In Kraft getreten für die Schweiz am 1. März 1982
 
-(Stand am 21. April 2020)
+(Stand am 16. Juli 2026)
 
 *Präambel*
 
@@ -244,22 +244,26 @@ Dieses Protokoll ist im Hinblick auf seinen Hauptzweck auszulegen, der darin bes
 
 ###### Art. 35
 
-Die Regierung der Französischen Republik lässt dieses Protokoll unmittelbar nach seinem Inkrafttreten gemäss Artikel 102 der Charta der Vereinten Nationen beim Sekretariat der Vereinten Nationen registrieren.
+Die Regierung der Französischen Republik lässt dieses Protokoll unmittelbar nach seinem Inkrafttreten gemäss Artikel 102 der Charta der Vereinten Nationen[^7] beim Sekretariat der Vereinten Nationen registrieren.
 
 Geschehen zu Paris am 12. Juli 1974 in einer Urschrift in deutscher, dänischer, französischer, niederländischer und schwedischer Sprache; bei Unstimmigkeiten ist der französische Wortlaut massgebend. Die Urschrift wird im Archiv des Ministeriums für Auswärtige Angelegenheiten der Französischen Republik hinterlegt, das den Staaten, die dieses Protokoll unterzeichnet haben oder ihm beigetreten sind, eine beglaubigte Abschrift übermittelt.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 21. April 2020
+Geltungsbereich am 16. Juli 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) | Inkrafttreten |  |  |
 |---|---|---|---|---|
+| Belgien | 5. Dezember | 1991 | 5. Dezember | 1991 |
 | Dänemark | 1. März | 1976 | 1. März | 1976 |
 | Deutschland** | 2. Juli | 1975 | 25. Juli | 1975 |
+| Finnland | 7. Juli | 2004 B | 7. Juli | 2004 |
 | Frankreich | 25. Juli | 1975 | 25. Juli | 1975 |
+| Irland | 10. Januar | 2020 B | 10. Januar | 2020 |
 | Italien | 24. Mai | 1982 B | 24. Mai | 1982 |
 | Niederlande | 16. September | 1975 | 16. September | 1975 |
 | Österreich | 1. Juli | 2009 B | 1. Juli | 2009 |
+| Polen | 8. Juli | 2015 B | 8. Juli | 2015 |
 | Schweden | 9. Juli | 1975 | 25. Juli | 1975 |
 | Schweiz | 1. März | 1982 B | 1. März | 1982 |
 | Spanien | 20. September | 2017 B | 20. September | 2017 |
@@ -273,3 +277,4 @@ Geltungsbereich am 21. April 2020
 [^4]: SR 0.427.1
 [^5]: SR 0.427.1
 [^6]: SR 0.427.1
+[^7]: SR 0.120

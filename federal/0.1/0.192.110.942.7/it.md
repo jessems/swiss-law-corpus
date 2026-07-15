@@ -4,8 +4,8 @@ sr: "0.192.110.942.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/632_632_632"
 title: "Protocollo del 12 luglio 1974 su i privilegi e le immunità dell'Organizzazione europea per le ricerche astronomiche nell'emisfero australe"
 lang: "it"
-version: "2020-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/632_632_632/20200421/it/xml/fedlex-data-admin-ch-eli-cc-1982-632_632_632-20200421-it-xml-5.xml"
+version: "2026-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/632_632_632/20260716/it/xml/fedlex-data-admin-ch-eli-cc-1982-632_632_632-20260716-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo<br>su i privilegi e le immunità dell’Organizzazione europea<br>per
 
 Conchiuso a Parigi il 12 luglio 1974<br>Approvato dall’Assemblea federale il 21 settembre 1981[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 1° marzo 1982<br>Entrato in vigore per la Svizzera il 1° marzo 1982
 
-(Stato 21 gennaio 2020)
+(Stato 16 luglio 2026)
 
 *Preambolo*
 
@@ -250,17 +250,21 @@ Fatto a Parigi il 12 luglio 1974 in un solo esemplare, nelle lingue tedesca, dan
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 21 aprile 2020
+Campo d’applicazione il 16 luglio 2026
 
 | Stati partecipanti | Ratificazione<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Austria | 1° luglio | 2009 A | 1° luglio | 2009 |
+| Belgio | 5 dicembre | 1991 | 5 dicembre | 1991 |
 | Ceca, Repubblica | 13 ottobre | 2010 A | 13 ottobre | 2010 |
 | Danimarca | 1° marzo | 1976 | 1° marzo | 1976 |
+| Finlandia | 7 luglio | 2004 A | 7 luglio | 2004 |
 | Francia | 25 luglio | 1975 | 25 luglio | 1975 |
 | Germania** | 2 luglio | 1975 | 25 luglio | 1975 |
+| Irlanda | 10 gennaio | 2020 A | 10 gennaio | 2020 |
 | Italia | 24 maggio | 1982 A | 24 maggio | 1982 |
 | Paesi Bassi | 16 settembre | 1975 | 16 settembre | 1975 |
+| Polonia | 8 luglio | 2015 A | 8 luglio | 2015 |
 | Regno Unito* | 25 settembre | 2012 A | 25 settembre | 2012 |
 | Spagna | 20 settembre | 2017 A | 20 settembre | 2017 |
 | Svezia | 9 luglio | 1975 | 25 luglio | 1975 |

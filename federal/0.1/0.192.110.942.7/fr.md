@@ -4,8 +4,8 @@ sr: "0.192.110.942.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/632_632_632"
 title: "Protocole du 12 juillet 1974 relatif aux privilèges et immunités de l'Organisation européenne pour des recherches astronomiques dans l'hémisphère austral"
 lang: "fr"
-version: "2020-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/632_632_632/20200421/fr/xml/fedlex-data-admin-ch-eli-cc-1982-632_632_632-20200421-fr-xml-5.xml"
+version: "2026-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/632_632_632/20260716/fr/xml/fedlex-data-admin-ch-eli-cc-1982-632_632_632-20260716-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole<br>relatif aux privilèges et immunités<br>de l’Organisation europ�
 
 Conclu à Paris le 12 juillet 1974<br>Approuvé par l’Assemblée fédérale le 21 septembre 1981[^1]<br>Instrument d’adhésion déposé par la Suisse le 1<sup>er</sup> mars 1982<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> mars 1982
 
-(État le 21 avril 2020)
+(État le 16 juillet 2026)
 
 *Préambule*
 
@@ -252,17 +252,21 @@ Fait à Paris, le 12 juillet 1974, en un seul exemplaire en langues allemande, d
 
 (Suivent les signatures)
 
-Champ d’application le 21 avril 2020
+Champ d’application le 16 juillet 2026
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne<sup>**</sup> | 2 juillet | 1975 | 25 juillet | 1975 |
 | Autriche | 1<sup>er</sup> juillet | 2009 A | 1<sup>er</sup> juillet | 2009 |
+| Belgique | 5 décembre | 1991 | 5 décembre | 1991 |
 | Danemark | 1<sup>er</sup> mars | 1976 | 1<sup>er</sup> mars | 1976 |
 | Espagne | 20 septembre | 2017 A | 20 septembre | 2017 |
+| Finlande | 7 juillet | 2004 A | 7 juillet | 2004 |
 | France | 25 juillet | 1975 | 25 juillet | 1975 |
+| Irlande | 10 janvier | 2020 A | 10 janvier | 2020 |
 | Italie | 24 mai | 1982 A | 24 mai | 1982 |
 | Pays-Bas | 16 septembre | 1975 | 16 septembre | 1975 |
+| Pologne | 8 juillet | 2015 A | 8 juillet | 2015 |
 | République tchèque | 13 octobre | 2010 A | 13 octobre | 2010 |
 | Royaume-Uni<sup>*</sup> | 25 septembre | 2012 A | 25 septembre | 2012 |
 | Suède | 9 juillet | 1975 | 25 juillet | 1975 |
