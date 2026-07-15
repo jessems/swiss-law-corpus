@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 25"
 title: "Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac"
 lang: "fr"
-version: "2026-04-28"
-source: "https://www.lexfind.ch/tolv/260009/fr"
+version: "2026-07-16"
+source: "https://www.lexfind.ch/tolv/261185/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32713"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de b
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 28 avril 2026
+Dernières modifications au 16 juillet 2026
 
 Loi sur la remise à titre gratuit et
 la vente à l’emporter de boissons
@@ -116,8 +116,8 @@ interdite (art. 14, al. 1, de la loi fédérale sur les denrées alimentaires et
 Produits du tabac et produits assimilés au tabac
 4 La remise à titre gratuit et la vente de produits du tabac et de produits assimilés au tabac aux mineurs est
 interdite.
-5 (4)
-
+5 Les cigarettes électroniques à usage unique, communément appelées « puffs », sont interdites à la vente et
+ne peuvent obtenir d’autorisation de la part du service. (a)
 Art. 7
 
 Autorisation
@@ -372,13 +372,17 @@ la vente à l’emporter de
 boissons alcooliques, de
 produits du tabac et de produits
 assimilés au tabac
-Modifications :
+Modifications et commentaire :
 1. n.t. : 7/7
 2. n. : 6/5; n.t. : 4/3b
 3. n. : 22/4; n.t. : 7/5; a. : 22/1
 4. a. : 6/5 (Arrêts de la chambre
 constitutionnelle de la Cour de justice
 ACST/19-22/2026)
+a. Ordonnances du TF du 16 juillet 2026
+admettant les requêtes d’effet suspensif
+(ad 6/5) 2C_328/2026, 2C_329/2026,
+2C_330/2026, 2C_331/2026
 
 Date
 d'adoption
@@ -399,5 +403,9 @@ vigueur
 29.08.2025
 29.11.2025
 28.04.2026
+
+16.07.2026
+
+16.07.2026
 
 Source SILGENEVE PUBLIC, 6
