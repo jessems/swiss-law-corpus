@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/863"
 title: "Addendum dell'8 giugno 2023 all’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari"
 lang: "it"
-version: "2026-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/863/20260126/it/xml/fedlex-data-admin-ch-eli-cc-2025-863-20260126-it-xml.xml"
+version: "2026-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/863/20260716/it/xml/fedlex-data-admin-ch-eli-cc-2025-863-20260716-it-xml.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Concluso l’8 giugno 2023<br>Approvato dall’Assemblea federale il 26 settembr
 
 Entrato in vigore il 26 gennaio 2026[^2]
 
-(Stato 26 gennaio 2026)
+(Stato 16 luglio 2026)
 
 Considerato che le Autorità competenti sono firmatarie dell’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari («Accordo»)[^3];
 
@@ -233,6 +233,38 @@ E. Varie
 A. Le modifiche apportate allo Standard comune di comunicazione di informazioni hanno effetto il [data di entrata in vigore dello Standard comune di comunicazione di informazioni modificato].
 
 B. Nonostante la parte A, ai sensi della sezione I parte A punti 1 lettera b) e 6<sup>bis</sup>, in relazione a ciascun Conto oggetto di comunicazione detenuto presso un’Istituzione finanziaria tenuta alla comunicazione al [data di entrata in vigore dello Standard comune di comunicazione di informazioni modificato – 1 giorno] e per i periodi di rendicontazione che terminano il secondo anno civile successivo a tale data, le informazioni relative al ruolo o ai ruoli in virtù dei quali ciascuna Persona oggetto di comunicazione è una Persona che esercita il controllo o un titolare di una Quota nel capitale di rischio dell’Entità devono essere comunicate solo se tali informazioni sono disponibili nei dati consultabili elettronicamente conservati dall’Istituzione finanziaria tenuta alla comunicazione.
+
+Campo d’applicazione il 16 luglio 2026
+
+La Svizzera è vincolata dalle disposizioni dell’Addendum all’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari verso gli Stati e i territori seguenti conformemente alla sezione 7 paragrafo 2.1 dell’Accordo multilaterale:
+
+|  | Con effetto dal |
+|---|---|
+| Albania | 1°gennaio 2026 |
+| Argentina | 1°gennaio 2026 |
+| Bahamas* | 1°gennaio 2026 |
+| Canada | 1°gennaio 2026 |
+| Giappone | 1°gennaio 2026 |
+| Gibilterra | 1°gennaio 2026 |
+| Guernsey | 1°gennaio 2026 |
+| Indonesia | 1°gennaio 2026 |
+| Islanda | 1°gennaio 2026 |
+| Isole Cayman* | 1°gennaio 2026 |
+| Jersey | 1°gennaio 2026 |
+| Liechtenstein | 1°gennaio 2026 |
+| Macao (Cina) | 1°gennaio 2026 |
+| Moldova | 1°gennaio 2026 |
+| Monaco | 1°gennaio 2026 |
+| Montserrat | 1°gennaio 2026 |
+| Norvegia | 1°gennaio 2026 |
+| Nuova Zelanda | 1°gennaio 2026 |
+| Regno Unito | 1°gennaio 2026 |
+| San Marino | 1°gennaio 2026 |
+| Singapore | 1°gennaio 2026 |
+| Sudafrica | 1°gennaio 2026 |
+| Trinidad e Tobago | 1°gennaio 2026 |
+| Uruguay | 1°gennaio 2026 |
+| * Questo Stato partner applica sistematicamente lo scambio automatico di informazioni in modo non reciproco sulla base di una notifica secondo la sezione 7 paragrafo 1 lettera b dell’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari. Ciò significa che non riceve alcun dato relativo a conti finanziari da parte della Svizzera, ma che trasmette tali informazioni alla Svizzera. |  |
 
 [^1]: FF 2025 2908
 [^2]: RU 2026 57
