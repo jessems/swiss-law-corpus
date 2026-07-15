@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20260101-fr-xml-26.xml"
+version: "2026-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20260716/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20260716-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réduction des risques liés à l’utilisation <br>de subs
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)
 
-du 18 mai 2005 (État le 1<sup>er</sup> janvier 2026)
+du 18 mai 2005 (État le 16 juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -419,7 +419,7 @@ Annexe 1.1
 - a. leur teneur en alcanes en C<sub>10</sub>–C<sub>13</sub>, chloro- n’excède pas 1 % masse;
 - b. leur teneur en chacune des substances de diphényléthers bromés au sens du ch. 3, let. d, n’excède pas 0,001 % masse (10 mg/kg).
 
-<sup>2</sup> Les interdictions au sens du ch. 1, al. 1, let. b, et 2, ne s’appliquent pas aux substances, aux préparations, aux objets et à leurs composants si:
+<sup>2</sup> L’interdiction au sens du ch. 1, al. 2, ne s’applique pas aux objets et à leurs composants si:
 
 - a. leur teneur en alcanes en C<sub>10</sub>–C<sub>13</sub>, chloro- n’excède pas 0,15 % masse;
 - b. leurs teneurs en chacune des substances tétrabromodiphényléther, pentabromodiphényléther, hexabromodiphényléther et heptabromodiphényléther au sens du ch. 3, let. d, ne dépassent pas 0,001 % masse (10 mg/kg).
