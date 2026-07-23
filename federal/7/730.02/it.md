@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/765"
 title: "Ordinanza del 1° novembre 2017 concernente le esigenze per l'efficienza energetica di impianti, veicoli e apparecchi prodotti in serie (Ordinanza sull'efficienza energetica, OEEne)"
 short: "OEEne"
 lang: "it"
-version: "2026-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2017-765-20260701-it-xml.xml"
+version: "2026-07-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20260724/it/xml/fedlex-data-admin-ch-eli-cc-2017-765-20260724-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le esigenze per l’efficienza energetica di impianti, 
 
 (Ordinanza sull’efficienza energetica, OEEne)
 
-del 1° novembre 2017 (Stato 1° luglio 2026)
+del 1° novembre 2017 (Stato 24 luglio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1462,7 +1462,7 @@ Allegato 5
 [^101]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^102]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^103]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^104]: Regolamento (UE) 2024/1834 della Commissione, del 3 luglio 2024, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di ventilatori a motore la cui potenza elettrica di ingresso è compresa tra 125 W e 500 kW e che abroga il regolamento (UE) 327/2011 della Commissione, versione secondo GU L 2024/1834 del 4.7.2024.
+[^104]: Regolamento (UE) 2024/1834 della Commissione, del 3 luglio 2024, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di ventilatori a motore la cui potenza elettrica di ingresso è compresa tra 125 W e 500 kW e che abroga il regolamento (UE) n. 327/2011 della Commissione, GU L 2024/1834 del 4.7.2024; modificato dal regolamento (UE) 2025/2481, GU L, 2025/2481, 8.12.2025.
 [^105]: Regolamento (UE) 2019/1781 della Commissione, del 1° ottobre 2019, che stabilisce specifiche per la progettazione ecocompatibile dei motori elettrici e dei variatori di velocità in applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio recante modifica del regolamento (CE) n. 641/2009 della Commissione per quanto riguarda le specifiche per la progettazione ecocompatibile dei circolatori senza premistoppa indipendenti e dei circolatori senza premistoppa integrati in prodotti e abroga il regolamento (CE) n. 640/2009 della Commissione, GU L 272 del 25.10.2019, pag. 74; modificato da ultimo nella sua versione tedesca dal regolamento (UE) 2023/3, GU L 2 del 4.1.2023, pag. 1.
 [^106]: Regolamento (CE) n. 641/2009 della Commissione, del 22 luglio 2009, recante modalità di applicazione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile dei circolatori senza premistoppa indipendenti e dei circolatori senza premistoppa integrati in prodotti, GU L 191 del 27.3.2009, pag. 35; modificato da ultimo dal regolamento (UE) 2019/1781, GU L 272 del 25.10.2019, pag. 74.
 [^107]: Cfr. nota a piè pagina relativa al n. 1.2.
