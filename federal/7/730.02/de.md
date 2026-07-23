@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/765"
 title: "Verordnung vom 1. November 2017 über die Anforderungen an die Energieeffizienz serienmässig hergestellter Anlagen, Fahrzeuge und Geräte (Energieeffizienzverordnung, EnEV)"
 short: "EnEV"
 lang: "de"
-version: "2026-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2017-765-20260701-de-xml.xml"
+version: "2026-07-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20260724/de/xml/fedlex-data-admin-ch-eli-cc-2017-765-20260724-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Anforderungen an die Energieeffizienz serienmässig herg
 
 (Energieeffizienzverordnung, EnEV)
 
-vom 1. November 2017 (Stand am 1. Juli 2026)
+vom 1. November 2017 (Stand am 24. Juli 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -922,22 +922,27 @@ Anhang 2.6
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für Ventilatoren mit einer Eingangsleistung der Antriebmotoren zwischen 0,125 und 500 kW.
-- 1.2 Ausgenommen sind die Ventilatoren nach Artikel 1 Ziffern 2 und 3 der Verordnung (EU) Nr. 327/2011[^102].
-- 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EU) Nr. 327/2011.
+- 1.1 Dieser Anhang gilt für Ventilatoren nach Artikel 1 der Verordnung (EU) 2024/1834[^102].
+- 1.2 Ausgenommen sind die Ventilatoren nach Artikel 1 Ziffern 2 und 3 der Verordnung (EU) 2024/1834.
+- 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) 2024/1834.
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- Ventilatoren nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Artikel 3 und Anhang I der Verordnung (EU) Nr. 327/2011[^103] erfüllen.
+- Ventilatoren nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach den Artikeln 3 und 6 und Anhang II der Verordnung (EU) 2024/1834 erfüllen.
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Ventilatoren nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen I und II der Verordnung (EU) Nr. 327/2011[^104] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
-- 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle einen Ventilator anhand der Vorgaben und Methoden unter Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang III Ziffer 2 der Verordnung (EU) Nr. 327/2011 erfüllen.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Ventilatoren nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen II, ausgenommen Nummer 4.3, und III der Verordnung (EU) 2024/1834 gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle einen Ventilator anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang IV Nummer 3 Buchstabe b und der Nummern 12–15 der Verordnung (EU) 2024/1834 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs
 
-- Die Angabe der energieverbrauchsrelevanten Eigenschaften ist nach Anhang I Ziffer 3 der Verordnung (EU) Nr. 327/2011[^105] vorzunehmen.
+- Die Angabe der energieverbrauchsrelevanten Eigenschaften und weitere Produktinformationen sind nach Anhang II Nummern 2, 3 und 4, ausgenommen Nummer 4.3, und Nummern 5 und 6 der Verordnung (EU) 2024/1834 vorzunehmen.
+
+## 5 Übergangsbestimmungen
+
+- 5.1 Ventilatoren, welche die geltenden Anforderungen nicht erfüllen, dürfen ab dem 24. Juli 2026 nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 24. Juli 2027 abgegeben werden.
+- 5.2 Ventilatoren, welche die Kriterien gemäss Anhang II erster Unterabsatz Buchstaben a–d der Verordnung (EU) 2024/1834 erfüllen, dürfen längstens bis zum 24. Juli 2028 abgegeben werden.
 
 Anhang 2.7
 
@@ -947,7 +952,7 @@ Anhang 2.7
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für Motoren und Frequenzumrichter gemäss Artikel 2 Absatz 1 der Verordnung (EU) 2019/1781[^106].
+- 1.1 Dieser Anhang gilt für Motoren und Frequenzumrichter gemäss Artikel 2 Absatz 1 der Verordnung (EU) 2019/1781[^103].
 - 1.2 Von den Anforderungen nach Anhang I Artikel 1 und 2 Ziffern 1, 2, 5–11, 13 ausgenommen sind die Geräte nach Artikel 2 Absätze 2 und 3 der Verordnung (EU) 2019/1781.
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 3 der Verordnung (EU) 2019/1781.
 
@@ -980,21 +985,21 @@ Anhang 2.8
 ## 1 Geltungsbereich
 
 - 1.1 Dieser Anhang gilt für Nassläufer-Umwälzpumpen.
-- 1.2 Ausgenommen sind Geräte nach Artikel 1 Absatz 2 der Verordnung (EG) Nr. 641/2009[^107].
+- 1.2 Ausgenommen sind Geräte nach Artikel 1 Absatz 2 der Verordnung (EG) Nr. 641/2009[^104].
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EG) Nr. 641/2009.
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- Nassläufer-Umwälzpumpen nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang I der Verordnung (EG) Nr. 641/2009[^108] erfüllen.
+- Nassläufer-Umwälzpumpen nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang I der Verordnung (EG) Nr. 641/2009[^105] erfüllen.
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Nassläufer-Umwälzpumpen nach Ziffer 1 anhand der Vorgaben und Methoden nach Anhang II der Verordnung (EG) Nr. 641/2009[^109] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Nassläufer-Umwälzpumpen nach Ziffer 1 anhand der Vorgaben und Methoden nach Anhang II der Verordnung (EG) Nr. 641/2009[^106] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle eine Nassläufer-Umwälzpumpe anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang III Ziffer 2 der Verordnung (EG) Nr. 641/2009 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs
 
-- Die Angabe der energieverbrauchsrelevanten Eigenschaften und weiterer Produktinformationen ist nach Anhang I Ziffer 2 der Verordnung (EG) Nr. 641/2009[^110] vorzunehmen.
+- Die Angabe der energieverbrauchsrelevanten Eigenschaften und weiterer Produktinformationen ist nach Anhang I Ziffer 2 der Verordnung (EG) Nr. 641/2009[^107] vorzunehmen.
 
 Anhang 2.9
 
@@ -1005,21 +1010,21 @@ Anhang 2.9
 ## 1 Geltungsbereich
 
 - 1.1 Dieser Anhang gilt für Wasserpumpen.
-- 1.2 Ausgenommen sind Wasserpumpen nach Artikel 1 Ziffer 2 der Verordnung (EU) Nr. 547/2012[^111].
+- 1.2 Ausgenommen sind Wasserpumpen nach Artikel 1 Ziffer 2 der Verordnung (EU) Nr. 547/2012[^108].
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) Nr. 547/2012.
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- Wasserpumpen nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang II der Verordnung (EU) Nr. 547/2012[^112] erfüllen.
+- Wasserpumpen nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang II der Verordnung (EU) Nr. 547/2012[^109] erfüllen.
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Wasserpumpen nach Ziffer 1 anhand der Vorgaben und Methoden nach Anhang III der Verordnung (EU) Nr. 547/2012[^113] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Wasserpumpen nach Ziffer 1 anhand der Vorgaben und Methoden nach Anhang III der Verordnung (EU) Nr. 547/2012[^110] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle eine Wasserpumpe anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang IV Ziffer 2 der Verordnung (EU) Nr. 547/2012 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs
 
-- Die Angabe der energieverbrauchsrelevanten Eigenschaften und weiterer Produktinformationen ist nach Anhang II Ziffer 2 der Verordnung (EU) Nr. 547/2012[^114] vorzunehmen.
+- Die Angabe der energieverbrauchsrelevanten Eigenschaften und weiterer Produktinformationen ist nach Anhang II Ziffer 2 der Verordnung (EU) Nr. 547/2012[^111] vorzunehmen.
 
 Anhang 2.10
 
@@ -1030,27 +1035,27 @@ Anhang 2.10
 ## 1 Geltungsbereich
 
 - 1.1 Dieser Anhang gilt für Leistungstransformatoren mit einer Mindestnennleistung von 1 kVA, die in mit 50 Hz betriebenen Stromübertragungs- und Verteilungsnetzen oder in industriellen Anwendungen verwendet werden.
-- 1.2 Ausgenommen sind die Leistungstransformatoren nach Artikel 1 Absatz 2 der Verordnung (EU) Nr. 548/2014[^115].
+- 1.2 Ausgenommen sind die Leistungstransformatoren nach Artikel 1 Absatz 2 der Verordnung (EU) Nr. 548/2014[^112].
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EU) Nr. 548/2014.
 
 ## 2 Anforderungen an das Inverkehrbringen und Abgeben
 
-- 2.1 Leistungstransformatoren nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang I der Verordnung (EU) Nr. 548/2014[^116] erfüllen.
+- 2.1 Leistungstransformatoren nach Ziffer 1 dürfen in Verkehr gebracht und abgegeben werden, wenn sie die Anforderungen nach Anhang I der Verordnung (EU) Nr. 548/2014[^113] erfüllen.
 - 2.2 Ab 1. Juli 2021 sind die Anforderungen der Stufe 2 nach Anhang I der Verordnung (EU) Nr. 548/2014 zu erfüllen.
 
 ## 3 Konformitätsbewertungsverfahren
 
-- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Leistungstransformatoren nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen I und II der Verordnung (EU) Nr. 548/2014[^117] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
+- 3.1 Im Rahmen der Konformitätsbewertung werden die energieverbrauchsrelevanten Eigenschaften der Leistungstransformatoren nach Ziffer 1 anhand der Vorgaben und Methoden nach den Anhängen I und II der Verordnung (EU) Nr. 548/2014[^114] gemessen und berechnet; die technischen Unterlagen müssen die Ergebnisse der Messungen und Berechnungen enthalten.
 - 3.2 Im Rahmen der Konformitätsüberprüfung testet die Kontrollstelle einen Leistungstransformator anhand der Vorgaben und Methoden nach Ziffer 3.1; die Messwerte müssen die Anforderungen nach Anhang III Ziffer 2 der Verordnung (EU) Nr. 548/2014 erfüllen.
 
 ## 4 Angabe des Energieverbrauchs
 
-- Die Angabe der energieverbrauchsrelevanten Eigenschaften und weitere Produkteinformationen ist nach Anhang I Ziffer 3 der Verordnung (EU) Nr. 548/2014[^118] anzugeben.
+- Die Angabe der energieverbrauchsrelevanten Eigenschaften und weitere Produkteinformationen ist nach Anhang I Ziffer 3 der Verordnung (EU) Nr. 548/2014[^115] anzugeben.
 
 ## 5 Übergangsbestimmungen
 
 - 5.1 Leistungstransformatoren, welche die Anforderungen nach Ziffer 2.1 nicht erfüllen, dürfen weder in Verkehr gebracht noch abgegeben werden.
-- 5.2 Ausgenommen von Ziffer 5.1 sind vor dem 31. Dezember 2015 rechtsverbindlich bestellte Leistungstransformatoren nach Anhang I Ziffern 1.2–1.4 und 2 der Verordnung (EU) Nr. 548/2014[^119].
+- 5.2 Ausgenommen von Ziffer 5.1 sind vor dem 31. Dezember 2015 rechtsverbindlich bestellte Leistungstransformatoren nach Anhang I Ziffern 1.2–1.4 und 2 der Verordnung (EU) Nr. 548/2014[^116].
 - 5.3 Geräte, welche die ab 1. Juli 2021 geltenden Anforderungen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht oder abgegeben werden.
 
 Anhang 2.11
@@ -1061,7 +1066,7 @@ Anhang 2.11
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für Luftheizungsprodukte, Kühlungsprodukte, Prozesskühler mit hoher Betriebstemperatur und Gebläsekonvektoren nach Artikel 1 Absatz 1 der Verordnung (EU) 2016/2281[^120].
+- 1.1 Dieser Anhang gilt für Luftheizungsprodukte, Kühlungsprodukte, Prozesskühler mit hoher Betriebstemperatur und Gebläsekonvektoren nach Artikel 1 Absatz 1 der Verordnung (EU) 2016/2281[^117].
 - 1.2 Ausgenommen sind Geräte, die mindestens eines der Kriterien nach Artikel 1 Absatz 2 der Verordnung (EU) 2016/2281 erfüllen.
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) 2016/2281.
 
@@ -1090,7 +1095,7 @@ Anhang 2.12
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für Server und Online-Datenspeicherprodukte nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/424[^121].
+- 1.1 Dieser Anhang gilt für Server und Online-Datenspeicherprodukte nach Artikel 1 Absatz 1 der Verordnung (EU) 2019/424[^118].
 - 1.2 Ausgenommen sind Geräte nach Artikel 1 Absatz 2 der Verordnung (EU) 2019/424.
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) 2019/424.
 
@@ -1123,7 +1128,7 @@ Anhang 2.13
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt für Schweissgeräte nach Artikel 1 Absätze 1 und 2 der Verordnung (EU) 2019/1784[^122].
+- 1.1 Dieser Anhang gilt für Schweissgeräte nach Artikel 1 Absätze 1 und 2 der Verordnung (EU) 2019/1784[^119].
 - 1.2 Ausgenommen sind Geräte nach Artikel 1 Absatz 3 der Verordnung (EU) 2019/1784.
 - 1.3 Es gelten die Begriffsbestimmungen nach Artikel 2 und Anhang I der Verordnung (EU) 2019/1784.
 
@@ -1206,7 +1211,7 @@ Anhang 2.15
   - j. der Wasserverbrauch je Zyklus in Liter auf eine Dezimalstelle;
   - k. die durchschnittliche Programm- und Zyklusdauer in Sekunden;
   - l. die elektrische Leistungsaufnahme des Bereitschaftsmodus in Kilowatt.
-- 2.2 Die Produktinformationen nach den Buchstaben c–l werden gemäss der europäischen Norm «EN IEC 63136:2019 Elektrische Geschirrspüler für den gewerblichen Gebrauch – Messverfahren für Gebrauchseigenschaften»<sup>[^123]</sup> gemessen und berechnet.
+- 2.2 Die Produktinformationen nach den Buchstaben c–l werden gemäss der europäischen Norm «EN IEC 63136:2019 Elektrische Geschirrspüler für den gewerblichen Gebrauch – Messverfahren für Gebrauchseigenschaften»<sup>[^120]</sup> gemessen und berechnet.
 
 ## 3 Konformitätsbewertungsverfahren
 
@@ -1229,7 +1234,7 @@ Anhang 4.1
 
 ## 1 Bestimmungen zum Energieverbrauch
 
-- 1.1 Der Energieverbrauch bemisst sich nach Artikel 97 Absatz 5 VTS[^124] und wird in der gebräuchlichen Einheit (Liter, Kubikmeter, Kilowattstunden oder Kilogramm) pro 100 Kilometer (l/100 km, m<sup>3</sup>/100 km, kWh/100 km, kg/<br> 100 km) angegeben.
+- 1.1 Der Energieverbrauch bemisst sich nach Artikel 97 Absatz 5 VTS[^121] und wird in der gebräuchlichen Einheit (Liter, Kubikmeter, Kilowattstunden oder Kilogramm) pro 100 Kilometer (l/100 km, m<sup>3</sup>/100 km, kWh/100 km, kg/<br> 100 km) angegeben.
 - 1.2 Bei Fahrzeugen, die nicht mit Benzin betrieben werden, ist zusätzlich das Benzinäquivalent pro 100 Kilometer anzugeben.
 - 1.3 Liegt für ein Fahrzeug weder eine schweizerische Typengenehmigung noch ein schweizerisches Datenblatt noch eine Übereinstimmungsbescheinigung vor, so können provisorische Werte verwendet werden. Die Angaben sind als provisorisch zu bezeichnen und umgehend zu ersetzen, sobald eine schweizerische Typengenehmigung, ein schweizerisches Datenblatt oder eine Übereinstimmungsbescheinigung vorliegt.
 
@@ -1244,7 +1249,7 @@ Anhang 4.1
 - 3.1 Die Personenwagen werden entsprechend ihrem absoluten Energieverbrauch in die Energieeffizienz-Kategorien A–G eingeteilt.
 - 3.2 Als absoluter Energieverbrauch gilt das auf die zweite Stelle nach dem Komma gerundete Primärenergie-Benzinäquivalent.
 - 3.3 Kategoriengrenzen
-- 3.3.1 Die Grenze zwischen den Kategorien B und C wird gestützt auf das Primärenergie-Benzinäquivalent (PE-BÄ) festgesetzt, das dem Zielwert gemäss Artikel 10 Absatz 1 Buchstabe a des CO<sub>2</sub>-Gesetzes vom 23. Dezember 2011[^125] entspricht.
+- 3.3.1 Die Grenze zwischen den Kategorien B und C wird gestützt auf das Primärenergie-Benzinäquivalent (PE-BÄ) festgesetzt, das dem Zielwert gemäss Artikel 10 Absatz 1 Buchstabe a des CO<sub>2</sub>-Gesetzes vom 23. Dezember 2011[^122] entspricht.
 - 3.3.2 Die übrigen Kategoriengrenzen werden so festgesetzt, dass der Unterschied von einer Kategoriengrenze zur nächsthöheren oder nächsttieferen Kategoriengrenze jeweils 20 Prozent des dem Zielwert entsprechenden PE-BÄ beträgt.
 
 ## 4 Kennzeichnung in Verkaufsstellen und an Ausstellungen
@@ -1257,7 +1262,7 @@ Anhang 4.1
 - 4.6 Die Listen nach Artikel 11 Absatz 3 müssen in der Verkaufsstelle eingesehen werden können. Werden sie in gedruckter Form aufgelegt, so müssen sie mindestens halbjährlich aktualisiert werden. Eine Liste in gedruckter Form kann beim BFE kostenlos bestellt werden.
 - 4.7 Energieetikette
 - 4.7.1 Die Energieetikette ist unter Verwendung der Typengenehmigungsnummer, der Datenblattnummer, der Vehicle Identification Number (VIN) oder der Stammnummer mit dem vom BFE unter der Internetadresse www.energieetikette.ch zur Verfügung gestellten Online-Tool zu erstellen. Die Darstellung entspricht dem unter Ziffer 10 abgebildeten Beispiel.
-- 4.7.2 Liegt weder eine schweizerische Typengenehmigung noch ein schweizerisches Datenblatt vor und lässt sich die Energieetikette nicht mittels der VIN oder der Stammnummer erstellen, so ist die Energieetikette über ein ebenfalls vom BFE zur Verfügung gestelltes Online-Tool unter Verwendung der Werte aus der Übereinstimmungsbescheinigung nach Artikel 36 oder 37 der Verordnung (EU) 2018/858[^126] zu erstellen. Die Zugangsdaten zu diesem Online-Tool sind unter Angabe einer verantwortlichen Person beim BFE zu beantragen.
+- 4.7.2 Liegt weder eine schweizerische Typengenehmigung noch ein schweizerisches Datenblatt vor und lässt sich die Energieetikette nicht mittels der VIN oder der Stammnummer erstellen, so ist die Energieetikette über ein ebenfalls vom BFE zur Verfügung gestelltes Online-Tool unter Verwendung der Werte aus der Übereinstimmungsbescheinigung nach Artikel 36 oder 37 der Verordnung (EU) 2018/858[^123] zu erstellen. Die Zugangsdaten zu diesem Online-Tool sind unter Angabe einer verantwortlichen Person beim BFE zu beantragen.
 - 4.7.3 Liegt für einen Personenwagen weder eine schweizerische Typengenehmigung noch ein schweizerisches Datenblatt noch eine Übereinstimmungsbescheinigung vor, so wird die Energieetikette unter Verwendung provisorischer Werte erstellt und als provisorisch bezeichnet. Sie ist umgehend zu ersetzen, sobald eine schweizerische Typengenehmigung, ein schweizerisches Datenblatt oder eine Übereinstimmungsbescheinigung vorliegt. Das Erstellen der provisorischen Etikette richtet sich nach Ziffer 4.7.2.
 - 4.7.4
   Die Energieetikette enthält insbesondere folgende Angaben:
@@ -1325,20 +1330,20 @@ Anhang 4.2
 
 ## 1 Geltungsbereich
 
-- 1.1 Dieser Anhang gilt in Übereinstimmung mit Artikel 2 Absatz 1 der Verordnung (EU) 2020/740[^127] für Reifen der Klassen C1, C2 und C3.
+- 1.1 Dieser Anhang gilt in Übereinstimmung mit Artikel 2 Absatz 1 der Verordnung (EU) 2020/740[^124] für Reifen der Klassen C1, C2 und C3.
 - 1.2 Er gilt nicht für Reifen nach Artikel 2 Absatz 2 der Verordnung (EU) 2020/740.
-- 1.3 Es gelten die Begriffsbestimmungen nach Artikel 3 Ziffer 1 der Verordnung (EU) 2020/740 und Artikel 8 der Verordnung (EG) Nr. 661/2009[^128].
+- 1.3 Es gelten die Begriffsbestimmungen nach Artikel 3 Ziffer 1 der Verordnung (EU) 2020/740 und Artikel 8 der Verordnung (EG) Nr. 661/2009[^125].
 
 ## 2 Angaben und Kennzeichnung
 
-- 2.1 Wer Reifen nach Ziffer 1 in die Schweiz importiert, muss die Pflichten nach Artikel 4 Absätze 1–4, 6, 9 und 10 der Verordnung (EU) 2020/740[^129] erfüllen.
+- 2.1 Wer Reifen nach Ziffer 1 in die Schweiz importiert, muss die Pflichten nach Artikel 4 Absätze 1–4, 6, 9 und 10 der Verordnung (EU) 2020/740[^126] erfüllen.
 - 2.2 Wer Reifen nach Ziffer 1 in Verkehr bringt oder abgibt, muss die Pflichten nach Artikel 6 der Verordnung (EU) 2020/740 erfüllen.
 - 2.3 Wer für die Bereifung eines neuen Personenwagens die Wahl zwischen verschiedenen Reifen nach Ziffer 1 anbietet, muss die Pflichten nach Artikel 7 der Verordnung (EU) 2020/740 erfüllen.
 - 2.4 Die Angabe der Reifenparameter nach Anhang I der Verordnung (EU) 2020/740 und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss Anhang II der Verordnung (EU) 2020/740 vorzunehmen. Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
 
 ## 3 Konformitätsbewertungsverfahren
 
-- Die zur Verfügung zu stellenden Informationen zu den Parametern der Kennzeichnung von Reifen nach Ziffer 1 werden nach den Prüf- und Messmethoden nach Artikel 9 der Verordnung (EU) 2020/740[^130] ermittelt.
+- Die zur Verfügung zu stellenden Informationen zu den Parametern der Kennzeichnung von Reifen nach Ziffer 1 werden nach den Prüf- und Messmethoden nach Artikel 9 der Verordnung (EU) 2020/740[^127] ermittelt.
 
 Anhang 5
 
@@ -1346,7 +1351,7 @@ Anhang 5
 
 # Änderung anderer Erlasse
 
-…[^131]
+…[^128]
 
 [^1]: SR 730.0
 [^2]: SR 813.1
@@ -1449,33 +1454,30 @@ Anhang 5
 [^99]: Siehe Fussnote zu Ziff. 1.2.
 [^100]: Siehe Fussnote zu Ziff. 1.2.
 [^101]: Siehe Fussnote zu Ziff. 1.2.
-[^102]: Verordnung (EU) Nr. 327/2011 der Kommission vom 30. März 2011 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Ventilatoren, die durch Motoren mit einer elektrischen Eingangsleistung zwischen 125 W und 500 kW angetrieben werden, ABl. L 90 vom 6.4.2011, S. 8; zuletzt geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
-[^103]: Siehe Fussnote zu Ziff. 1.2.
-[^104]: Siehe Fussnote zu Ziff. 1.2.
+[^102]: Verordnung (EU) 2024/1834 der Kommission vom 3. Juli 2024 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf Ökodesign-Anforderungen an Ventilatoren, die von Motoren mit einer elektrischen Eingangsleistung zwischen 125 W und 500 kW angetrieben werden, und zur Aufhebung der Verordnung (EU) Nr. 327/2011 der Kommission, ABl. L, 2024/1834, 4.7.2024; geändert durch Verordnung (EU) 2025/2481, ABl. L, 2025/2481, 8.12.2025.
+[^103]: Verordnung (EU) 2019/1781 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Elektromotoren und Drehzahlregelungen gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, zur Änderung der Verordnung (EG) Nr. 641/2009 im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von externen Nassläufer-Umwälzpumpen und in Produkte integrierten Nassläufer-Umwälzpumpen und zur Aufhebung der Verordnung (EG) Nr. 640/2009 der Kommission, ABl. L 272 vom 25.10.2019, S. 74; zuletzt geändert durch Verordnung (EU) 2023/3, ABl. L 2 vom 4.1.2023, S. 1.
+[^104]: Verordnung (EG) Nr. 641/2009 der Kommission vom 22. Juli 2009 zur Durchführung der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von externen Nassläufer-Umwälzpumpen und in Produkte integrierten Nassläufer-Umwälzpumpen, ABl. L 191 vom 27.3.2009, S. 35; zuletzt geändert durch Verordnung (EU) 2019/1781, ABl. L 272 vom 25.10.2019, S. 74.
 [^105]: Siehe Fussnote zu Ziff. 1.2.
-[^106]: Verordnung (EU) 2019/1781 der Kommission vom 1. Oktober 2019 zur Festlegung von Ökodesign-Anforderungen an Elektromotoren und Drehzahlregelungen gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, zur Änderung der Verordnung (EG) Nr. 641/2009 im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von externen Nassläufer-Umwälzpumpen und in Produkte integrierten Nassläufer-Umwälzpumpen und zur Aufhebung der Verordnung (EG) Nr. 640/2009 der Kommission, ABl. L 272 vom 25.10.2019, S. 74; zuletzt geändert durch Verordnung (EU) 2023/3, ABl. L 2 vom 4.1.2023, S. 1.
-[^107]: Verordnung (EG) Nr. 641/2009 der Kommission vom 22. Juli 2009 zur Durchführung der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von externen Nassläufer-Umwälzpumpen und in Produkte integrierten Nassläufer-Umwälzpumpen, ABl. L 191 vom 27.3.2009, S. 35; zuletzt geändert durch Verordnung (EU) 2019/1781, ABl. L 272 vom 25.10.2019, S. 74.
-[^108]: Siehe Fussnote zu Ziff. 1.2.
+[^106]: Siehe Fussnote zu Ziff. 1.2.
+[^107]: Siehe Fussnote zu Ziff. 1.2.
+[^108]: Verordnung (EU) Nr. 547/2012 der Kommission vom 25. Juni 2012 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Wasserpumpen, ABl. L 165 vom 26.6.2012, S. 28; geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
 [^109]: Siehe Fussnote zu Ziff. 1.2.
 [^110]: Siehe Fussnote zu Ziff. 1.2.
-[^111]: Verordnung (EU) Nr. 547/2012 der Kommission vom 25. Juni 2012 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Wasserpumpen, ABl. L 165 vom 26.6.2012, S. 28; geändert durch Verordnung (EU) Nr. 2016/2282, ABl. L 346 vom 20.12.2016, S. 51.
-[^112]: Siehe Fussnote zu Ziff. 1.2.
+[^111]: Siehe Fussnote zu Ziff. 1.2.
+[^112]: Verordnung (EU) Nr. 548/2014 der Kommission vom 21. Mai 2014 zur Umsetzung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates hinsichtlich Kleinleistungs-, Mittelleistungs- und Grossleistungstransformatoren, ABl. L 152 vom 22.05.2014, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1783, ABl. L 272 vom 25.10.2019, S. 107.
 [^113]: Siehe Fussnote zu Ziff. 1.2.
 [^114]: Siehe Fussnote zu Ziff. 1.2.
-[^115]: Verordnung (EU) Nr. 548/2014 der Kommission vom 21. Mai 2014 zur Umsetzung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates hinsichtlich Kleinleistungs-, Mittelleistungs- und Grossleistungstransformatoren, ABl. L 152 vom 22.05.2014, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1783, ABl. L 272 vom 25.10.2019, S. 107.
+[^115]: Siehe Fussnote zu Ziff. 1.2.
 [^116]: Siehe Fussnote zu Ziff. 1.2.
-[^117]: Siehe Fussnote zu Ziff. 1.2.
-[^118]: Siehe Fussnote zu Ziff. 1.2.
-[^119]: Siehe Fussnote zu Ziff. 1.2.
-[^120]: Verordnung (EU) 2016/2281 der Kommission vom 30. November 2016 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte im Hinblick auf Luftheizungsprodukte, Kühlungsprodukte, Prozesskühler mit hoher Betriebstemperatur und Gebläsekonvektoren, Fassung gemäss, ABl. L 346 vom 20.12.2016, S. 1.
-[^121]: Verordnung (EU) 2019/424 der Kommission vom 15. März 2019 zur Festlegung von Ökodesign-Anforderungen an Server und Datenspeicherprodukte gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates und zur Änderung der Verordnung (EU) Nr. 617/2013 der Kommission, ABl. L 74 vom 18.3.2019, S. 46; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
-[^122]: Verordnung (EU) 2019/1784 der Kommission vom 1. Oktober 2019 zur Festlegung von Anforderungen an die umweltgerechte Gestaltung von Schweissgeräten gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, ABl. L 272 vom 25.10.2019, S. 121.
-[^123]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
-[^124]: SR 741.41
-[^125]: SR 641.71
-[^126]: Verordnung (EU) 2018/858 des Europäischen Parlaments und des Rates vom 30. Mai 2018 über die Genehmigung und die Marktüberwachung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, zur Änderung der Verordnungen (EG) Nr. 715/2007 und (EG) Nr. 595/2009 und zur Aufhebung der Richtlinie 2007/46/EG, ABl. L 151 vom 14.6.2018, S. 1; zuletzt geändert durch die Delegierte Verordnung (EU) 2021/1445 der Kommission vom 23. Juni 2021, ABl. L 313 vom 6.9.2021, S. 4–8.
+[^117]: Verordnung (EU) 2016/2281 der Kommission vom 30. November 2016 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte im Hinblick auf Luftheizungsprodukte, Kühlungsprodukte, Prozesskühler mit hoher Betriebstemperatur und Gebläsekonvektoren, Fassung gemäss, ABl. L 346 vom 20.12.2016, S. 1.
+[^118]: Verordnung (EU) 2019/424 der Kommission vom 15. März 2019 zur Festlegung von Ökodesign-Anforderungen an Server und Datenspeicherprodukte gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates und zur Änderung der Verordnung (EU) Nr. 617/2013 der Kommission, ABl. L 74 vom 18.3.2019, S. 46; zuletzt geändert durch Verordnung (EU) 2021/341, ABl. L 68 vom 26.2.2021, S. 108.
+[^119]: Verordnung (EU) 2019/1784 der Kommission vom 1. Oktober 2019 zur Festlegung von Anforderungen an die umweltgerechte Gestaltung von Schweissgeräten gemäss der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates, ABl. L 272 vom 25.10.2019, S. 121.
+[^120]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^121]: SR 741.41
+[^122]: SR 641.71
+[^123]: Verordnung (EU) 2018/858 des Europäischen Parlaments und des Rates vom 30. Mai 2018 über die Genehmigung und die Marktüberwachung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, zur Änderung der Verordnungen (EG) Nr. 715/2007 und (EG) Nr. 595/2009 und zur Aufhebung der Richtlinie 2007/46/EG, ABl. L 151 vom 14.6.2018, S. 1; zuletzt geändert durch die Delegierte Verordnung (EU) 2021/1445 der Kommission vom 23. Juni 2021, ABl. L 313 vom 6.9.2021, S. 4–8.
+[^124]: Siehe Fussnote zu Artikel 13.
+[^125]: Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Typengenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, ABl. L 200 vom 31.7.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/543 der Kommission vom 3. April 2019, ABl. L 95 vom 4.4.2019, S. 1.
+[^126]: Siehe Fussnote zu Artikel 13.
 [^127]: Siehe Fussnote zu Artikel 13.
-[^128]: Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Typengenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, ABl. L 200 vom 31.7.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/543 der Kommission vom 3. April 2019, ABl. L 95 vom 4.4.2019, S. 1.
-[^129]: Siehe Fussnote zu Artikel 13.
-[^130]: Siehe Fussnote zu Artikel 13.
-[^131]: Die Änderungen können unter AS 2017 6951 eingesehen werden.
+[^128]: Die Änderungen können unter AS 2017 6951 eingesehen werden.
