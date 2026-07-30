@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "424.100"
 title: "Verordnung über die Berufsmaturität"
 lang: "de"
-version: "2018-08-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/424.100/versions/4459/show_as_json"
+version: "2026-07-31"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/424.100/versions/6821/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2946"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Berufsmaturität
 
 (Berufsmaturitätsverordnung)
 
-Vom 26. Juni 2018 (Stand 13. August 2018)
+Vom 26. Juni 2018 (Stand 31. Juli 2026)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -37,9 +37,11 @@ beschliesst:
 - b) Gesundheit und Soziales;
 - c) Technik, Architektur, Life Sciences;
 - d) Wirtschaft und Dienstleistungen (Typ Wirtschaft und Typ Dienstleistungen);
-- e) Natur, Landschaft, Lebensmittel.
+- e) \* Natur, Landschaft und Lebensmittel.
 
-<sup>2</sup> Das Erziehungsdepartement legt fest, welche Ausrichtung an welchem Standort angeboten wird.
+<sup>2</sup> Die Leitung Mittelschulen und Berufsbildung legt fest, welche Ausrichtung an welchem Standort angeboten wird. \*
+
+<sup>3</sup> Die Leitung Mittelschulen und Berufsbildung legt fest, an welchen Standorten mehrsprachiger Berufsunterricht und eine mehrsprachige Berufsmaturität, Blended Learning sowie flexibilisierter Unterricht angeboten wird. \*
 
 # II. Berufsmaturitätsprüfung und Berufsmaturitätszeugnis
 
@@ -47,21 +49,21 @@ beschliesst:
 
 <sup>1</sup> Zur Berufsmaturitätsprüfung sind die Kandidatinnen und Kandidaten zugelassen, welche den Unterricht bei der Anbieterin oder dem Anbieter des BM-Lehrgangs besucht haben.
 
-<sup>2</sup> Lernende der BM 2 werden zur Berufsmaturitätsprüfung zugelassen, wenn sie bis zu dem von der Schulleitung festgelegten Stichtag pro Unterrichtsfach mindestens 80% der Unterrichtslektionen des Prüfungssemesters besucht haben.
+<sup>2</sup> Lernende der BM 2 werden zur Berufsmaturitätsprüfung zugelassen, wenn sie bis zu dem von der Schulleitung festgelegten Stichtag pro Unterrichtsfach mindestens 80 % des Schulunterrichts des Prüfungssemesters besucht haben. In Blended-Learning-Lehrgängen gilt diese Regelung sinngemäss. \*
 
 <sup>3</sup> Die Prüfungsleitung entscheidet über die Zulassung zur Berufsmaturitätsprüfung.
 
 <sup>4</sup> Die Nichtzulassung gilt als erster gescheiterter Versuch, die Berufsmaturität zu erlangen. Die Lernenden der BM 2 müssen für die Zulassung zum Wiederholungstermin die Voraussetzung nach Abs. 2 erfüllen. Im Prüfungssemester erlangte Erfahrungsnoten werden nicht berücksichtigt.
 
-###### § 4 Zeitpunkt der Abschlussprüfungen
-
-<sup>1</sup> Die Abschlussprüfungen finden in der Regel am Ende des Semesters statt, in welchem das zu prüfende Fach zum letzten Mal unterrichtet wird.
-
-<sup>2</sup> Es dürfen jedoch höchstens drei Prüfungsfächer vor dem Ende der Ausbildung abgeschlossen werden.
+###### § 4 \* …
 
 ###### § 5 Form, Inhalt und Dauer der Abschlussprüfungen sowie Hilfsmittel
 
 <sup>1</sup> Soweit nicht durch bundesrechtliche Vorschriften bestimmt, werden Form, Inhalt, Prüfungsdauer und Hilfsmittel in von der Prüfungsleitung erlassenen Prüfungsrichtlinien geregelt.
+
+<sup>1<sup>bis</sup></sup> Die schriftlichen Abschlussprüfungen werden in allen Fächern für alle Berufsmaturitätsausrichtungen einheitlich durch eine von den Kantonen Basel-Landschaft und Basel-Stadt eingesetzte Leitungsgruppe vorbereitet. \*
+
+<sup>2</sup> Die Leitung Mittelschulen und Berufsbildung legt fest, welche Fremdsprachendiplome die Abschlussprüfung in den entsprechenden Fächern ersetzen können und wie das Ergebnis der Fremdsprachendiplomprüfung in die Prüfungsnote umgerechnet wird. \*
 
 ###### § 6 Mitwirkung von Expertinnen und Experten
 
@@ -95,7 +97,7 @@ beschliesst:
 
 ###### § 11 Validierung der Prüfungsnoten
 
-<sup>1</sup> Die Prüfungsnoten werden, vorbehältlich der Bestimmungen in § 12 dieser Verordnung, durch die Unterschrift der Examinatorin oder des Examinators sowie der Expertin oder des Experten validiert.
+<sup>1</sup> Die Prüfungsnoten werden, vorbehältlich der Bestimmungen in § 12, durch die Examinierenden sowie der Expertin oder des Experten validiert. \*
 
 ###### § 12 Berufsmaturitätskonferenz
 
@@ -115,24 +117,15 @@ beschliesst:
 
 <sup>3</sup> Noten unter 4 stehen für ungenügende Leistungen.
 
-###### § 14 Notenberechnung
-
-<sup>1</sup> Die Noten im Berufsmaturitätszeugnis werden auf ganze und halbe Noten gerundet.
-
-<sup>2</sup> Sie sind der Mittelwert:
-
-- a) in nicht geprüften Fächern aus den Noten aller Zeugnisse (Erfahrungsnoten);
-- b) in nur schriftlich oder nur mündlich geprüften Fächern aus dem auf ganze und halbe Noten gerundeten Durchschnitt der Erfahrungsnoten und der Prüfungsnote;
-- c) in sowohl schriftlich und mündlich geprüften Fächern aus dem auf ganze und halbe Noten gerundeten Durchschnitt der Erfahrungsnoten sowie der auf ganze und halbe Noten gerundeten Prüfungsnote;
-- d) im Bereich interdisziplinäres Arbeiten aus dem auf ganze und halbe Noten gerundeten Durchschnitt der Erfahrungsnoten Interdisziplinäres Arbeiten (IDAF) sowie der auf ganze und halbe Noten gerundeten Note für die Interdisziplinäre Projektarbeit (IDPA).
+###### § 14 \* …
 
 ###### § 15 Bestehen der Berufsmaturitätsprüfung
 
-<sup>1</sup> Der Notendurchschnitt des Berufsmaturitätszeugnisses ist das arithmetische Mittel aller Fachnoten im Berufsmaturitätszeugnis, auf eine Dezimalstelle gerundet.
+<sup>1</sup> Die Gesamtnote ist das arithmetische Mittel aller Fachnoten im Berufsmaturitätszeugnis, auf eine Dezimalstelle gerundet. \*
 
 <sup>2</sup> Die Berufsmaturitätsprüfung ist bestanden, wenn die folgenden Voraussetzungen erfüllt sind:
 
-- a) der Durchschnitt sämtlicher Noten mindestens 4 beträgt;
+- a) \* Die Gesamtnote beträgt mindestens 4;
 - b) die Differenz der ungenügenden Noten zur Note 4 gesamthaft den Wert 2 nicht übersteigt;
 - c) nicht mehr als zwei Noten unter 4 erteilt wurden.
 
@@ -148,25 +141,21 @@ beschliesst:
 
 <sup>1</sup> Die Wiederholung der Berufsmaturitätsprüfung findet in der Regel frühestens nach einem und spätestens nach zwei Jahren bei der gleichen Anbieterin oder dem gleichen Anbieter des BM-Lehrgangs statt, an welcher die erste Berufsmaturitätsprüfung absolviert wurde. Wer die Berufsmaturitätsprüfung wiederholen möchte, muss sich bis zum Ende des Kalenderjahres vor der Berufsmaturitätsprüfung bei der Schule zur Wiederholungsprüfung anmelden.
 
-<sup>2</sup> Die Berufsmaturitätsprüfung ist in mindestens den Fächern mit ungenügenden Noten zu wiederholen. Eine Wiederholung in allen Fächern ist möglich.
+<sup>2</sup> … \*
 
-<sup>3</sup> In Fächern, die nicht wiederholt werden, werden die bestehenden Berufsmaturitätsnoten übernommen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Wird zur Vorbereitung der Wiederholungsprüfung der Berufsmaturitätsunterricht während mindestens zweier Semester besucht, werden die neuen Zeugnisnoten als Erfahrungsnoten für die Berechnung der Gesamtnote berücksichtigt.
+<sup>4</sup> … \*
 
-<sup>5</sup> In allen zu wiederholenden Fächern ist eine Abschlussprüfung abzulegen.
+<sup>5</sup> … \*
 
-<sup>6</sup> Bei ungenügender Note im interdisziplinären Arbeiten gilt für die Wiederholung:
-
-- a) eine ungenügende interdisziplinäre Projektarbeit (IDPA) ist zu überarbeiten;
-- b) bei einer ungenügenden Erfahrungsnote interdisziplinäres Arbeiten (IDAF) ist eine mündliche Abschlussprüfung zu interdisziplinärem Arbeiten abzulegen;
-- c) eine genügende bisherige Erfahrungsnote ist zu berücksichtigen.
+<sup>6</sup> … \*
 
 ###### § 18 Prüfungsunfähigkeit, Abwesenheit und Unregelmässigkeiten
 
 <sup>1</sup> Kandidatinnen oder Kandidaten, die wegen Krankheit, Unfall oder aus anderen wichtigen Gründen nicht zur Berufsmaturitätsprüfung antreten können oder von dieser zurücktreten, haben dies unverzüglich der Prüfungsleitung zu melden. Bei gesundheitlichen Gründen ist die Prüfungsunfähigkeit innert 24 Stunden durch ein ärztliches Zeugnis zu belegen.
 
-<sup>2</sup> Kandidatinnen und Kandidaten, die ohne wichtigen Grund der Berufsmaturitätsprüfung fernbleiben oder während der Berufsmaturitätsprüfung zurücktreten, haben die Prüfung nicht bestanden.
+<sup>2</sup> Bleiben Kandidierende ohne wichtigen Verhinderungsgrund einer Prüfung fern, so gilt die ganze Berufsmaturitätsprüfung als nicht bestanden. \*
 
 <sup>3</sup> Unregelmässigkeiten im Ablauf der Berufsmaturitätsprüfung sowie Unredlichkeiten einer Kandidatin oder eines Kandidaten, insbesondere die Benützung, Bereitstellung oder Vermittlung unerlaubter Hilfen oder Hilfsmittel, sind der Prüfungsleitung unverzüglich zu melden.
 
@@ -193,6 +182,8 @@ beschliesst:
 
 <sup>1</sup> Für Lernende mit den Schullaufbahnen nach § 1 lit. a und b der Übergangsverordnung Schulharmonisierung vom 31. Januar 2012 gelten weiterhin die bisherigen Erlasse.
 
+<sup>2</sup> Die Lernenden, die ihren BM-Lehrgang vor dem 31. Juli 2026 begonnen haben, schliessen diesen nach bisherigem Recht ab. \*
+
 *Schlussbestimmung*
 
 Diese Verordnung ist zu publizieren; sie tritt auf Beginn des Schuljahres am 13. August 2018 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über die Berufsmaturität (Berufsmaturitätsverordnung) vom 1. Februar 2011 aufgehoben.
@@ -204,12 +195,48 @@ KB 30.06.2018
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 26.06.2018 | 13.08.2018 | Erlass | Erstfassung | KB 30.06.2018 |
+| 05.05.2026 | 31.07.2026 | § 2 Abs. 1, lit. e) | geändert | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 2 Abs. 2 | geändert | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 2 Abs. 3 | eingefügt | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 3 Abs. 2 | geändert | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 4 | aufgehoben | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 5 Abs. 1<sup>bis</sup> | eingefügt | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 5 Abs. 2 | eingefügt | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 11 Abs. 1 | geändert | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 14 | aufgehoben | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 15 Abs. 1 | geändert | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 15 Abs. 2, lit. a) | geändert | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 17 Abs. 2 | aufgehoben | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 17 Abs. 3 | aufgehoben | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 17 Abs. 4 | aufgehoben | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 17 Abs. 5 | aufgehoben | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 17 Abs. 6 | aufgehoben | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 18 Abs. 2 | geändert | KB 09.05.2026 |
+| 05.05.2026 | 31.07.2026 | § 21 Abs. 2 | eingefügt | KB 09.05.2026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.2018 | 13.08.2018 | Erstfassung | KB 30.06.2018 |
+| § 2 Abs. 1, lit. e) | 05.05.2026 | 31.07.2026 | geändert | KB 09.05.2026 |
+| § 2 Abs. 2 | 05.05.2026 | 31.07.2026 | geändert | KB 09.05.2026 |
+| § 2 Abs. 3 | 05.05.2026 | 31.07.2026 | eingefügt | KB 09.05.2026 |
+| § 3 Abs. 2 | 05.05.2026 | 31.07.2026 | geändert | KB 09.05.2026 |
+| § 4 | 05.05.2026 | 31.07.2026 | aufgehoben | KB 09.05.2026 |
+| § 5 Abs. 1<sup>bis</sup> | 05.05.2026 | 31.07.2026 | eingefügt | KB 09.05.2026 |
+| § 5 Abs. 2 | 05.05.2026 | 31.07.2026 | eingefügt | KB 09.05.2026 |
+| § 11 Abs. 1 | 05.05.2026 | 31.07.2026 | geändert | KB 09.05.2026 |
+| § 14 | 05.05.2026 | 31.07.2026 | aufgehoben | KB 09.05.2026 |
+| § 15 Abs. 1 | 05.05.2026 | 31.07.2026 | geändert | KB 09.05.2026 |
+| § 15 Abs. 2, lit. a) | 05.05.2026 | 31.07.2026 | geändert | KB 09.05.2026 |
+| § 17 Abs. 2 | 05.05.2026 | 31.07.2026 | aufgehoben | KB 09.05.2026 |
+| § 17 Abs. 3 | 05.05.2026 | 31.07.2026 | aufgehoben | KB 09.05.2026 |
+| § 17 Abs. 4 | 05.05.2026 | 31.07.2026 | aufgehoben | KB 09.05.2026 |
+| § 17 Abs. 5 | 05.05.2026 | 31.07.2026 | aufgehoben | KB 09.05.2026 |
+| § 17 Abs. 6 | 05.05.2026 | 31.07.2026 | aufgehoben | KB 09.05.2026 |
+| § 18 Abs. 2 | 05.05.2026 | 31.07.2026 | geändert | KB 09.05.2026 |
+| § 21 Abs. 2 | 05.05.2026 | 31.07.2026 | eingefügt | KB 09.05.2026 |
 
 [^1]: SG 420.200.
 [^2]: SR 412.103.1.
