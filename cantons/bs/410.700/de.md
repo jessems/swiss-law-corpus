@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.700"
 title: "Verordnung über die Beurteilung und die Schullaufbahnentscheide der Schülerinnen und Schüler der Volksschule und der weiterführenden Schulen"
 lang: "de"
-version: "2025-08-11"
-source: "https://www.lexfind.ch/tolv/259508/de"
+version: "2026-07-31"
+source: "https://www.lexfind.ch/tolv/261293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5172"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung über die Beurteilung und die Schullaufbahnentscheide der
 Schülerinnen und Schüler der Volksschule und der weiterführenden
 Schulen *
 (Schullaufbahnverordnung, SLV)
-Vom 11. September 2012 (Stand 11. August 2025)
+Vom 11. September 2012 (Stand 31. Juli 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 Abs. 2 lit. a und b des Schulgesetzes vom 4. April 1929 1), auf Antrag des Erziehungsrates,
 beschliesst:
@@ -284,8 +284,7 @@ Aufnahme in die BM *
 In eine 1. Klasse der lehrbegleitenden Ausbildung (BM 1) werden Schülerinnen und Schüler der Sekundarschule aufgenommen, die eine Berechtigung nach den §§ 69 und 70 haben und über einen gültigen Lehrvertrag für eine drei- oder vierjährige berufliche Grundbildung verfügen. *
 2
 In eine 1. Klasse der Ausbildung nach der beruflichen Grundbildung (BM 2) werden Schülerinnen
-und Schüler aufgenommen, die über ein eidgenössisches Fähigkeitszeugnis EFZ verfügen und eine der
-folgenden Zusatzqualifikationen erfüllen: *
+und Schüler aufgenommen, die über ein eidgenössisches Fähigkeitszeugnis EFZ oder einen gleichwertigen Abschluss verfügen und eine der folgenden Zusatzqualifikationen erfüllen: *
 a) *
 der Notenausweis belegt eine Gesamtnote von mindestens 5,0, für Absolventinnen und
 Absolventen des EFZ Kauffrau/Kaufmann E-Profil von mindestens 4,7;
@@ -506,7 +505,7 @@ Sachkompetenz im Zeugnis
 
 Für die Pflicht- und Wahlpflichtfächer legt der Erziehungsrat, für die Freifächer die Volksschulleitung oder die Leitung Mittelschulen und Berufsbildung fest, ob die Sachkompetenz im Zeugnis beurteilt wird. *
 2
-In der BM wird die Sachkompetenz für alle unterrichteten Fächer im Zeugnis beurteilt. *
+In der BM wird die Sachkompetenz in allen unterrichteten Fächern und im interdisziplinären Arbeiten in den Fächern (IDAF) im Zeugnis beurteilt. *
 3
 Im 3. – 6. Schuljahr werden die Leistungen in den Fachbereichen oder Fächern mit einem Prädikat
 beurteilt. *
@@ -519,23 +518,22 @@ In den Brückenangeboten werden die Leistungen in den Schwerpunktfächern Bildun
 1
 
 § 28
+1
 
 Pflichtfächer, Wahlpflichtfächer und Freifächer *
 
 Pflichtfächer sind Fächer, die besucht werden müssen.
-Wahlpflichtfächer sind in Gruppen geordnete Fächer, von denen eine bestimmte Auswahl besucht
-werden muss.
-1
-2
-
 7
 
 410.700
 
 Schulen
-3
 
+Wahlpflichtfächer sind in Gruppen geordnete Fächer, von denen eine bestimmte Auswahl besucht
+werden muss.
+3
 Freifächer sind Fächer, die freiwillig besucht werden können. *
+2
 
 § 29
 
@@ -559,7 +557,7 @@ Die zuständige Lehrperson beurteilt die Sachkompetenz in den Fachbereichen oder
 Grundlage der während der massgeblichen Beurteilungsperiode erstellten Beurteilungsbelege (§ 21).
 2
 Das Gewicht eines einzelnen Beurteilungsbelegs muss kleiner sein als 50 %. In Fächern mit nur einer
-Jahreslektion kann das Gewicht eines Beurteilungsbelegs auch 50 % betragen. *
+Jahreslektion und in der BM kann das Gewicht eines Beurteilungsbelegs auch 50 % betragen. *
 3
 Erfolgt die Beurteilung der Sachkompetenz durch eine Kombination von verschiedenen Beurteilungsformen, hat die zuständige Lehrperson eine Gesamtbeurteilung vorzunehmen.
 4
@@ -601,9 +599,6 @@ Lernbericht
 
 In den Volksschulen, den Brückenangeboten, vom 12. – 14. Schuljahr in den Gymnasien und vom
 13. – 14. Schuljahr in der FMS erhalten die Schülerinnen und Schüler einen Lernbericht. *
-2
-Im 1. Schuljahr wird der Lernbericht am Ende des Schuljahres, vom 2. – 14. Schuljahr am Ende des
-ersten Semesters ausgestellt.
 1
 
 8
@@ -612,8 +607,11 @@ ersten Semesters ausgestellt.
 
 Schulen
 
-Der Lernbericht dient der Förderung des eigenverantwortlichen Lernverhaltens sowie der Orientierung der Schülerinnen und Schüler und deren Erziehungsberechtigten.
+Im 1. Schuljahr wird der Lernbericht am Ende des Schuljahres, vom 2. – 14. Schuljahr am Ende des
+ersten Semesters ausgestellt.
 3
+Der Lernbericht dient der Förderung des eigenverantwortlichen Lernverhaltens sowie der Orientierung der Schülerinnen und Schüler und deren Erziehungsberechtigten.
+2
 
 § 35
 
@@ -693,7 +691,6 @@ die Erziehungsberechtigten: bis zum 12. Schuljahr immer, ab dem 13. Schuljahr au
 Wunsch der Schülerinnen und Schüler oder des Lehrpersonenteams;
 d) *
 in der BM für die lehrbegleitende Ausbildung (BM 1) die Berufsbildnerinnen und -bildner.
-
 9
 
 410.700
@@ -919,14 +916,14 @@ b) *
 …
 1bis
 
-Schülerinnen und Schüler der BM, die die Ausbildung nach der beruflichen Grundbildung absolvieren (BM 2), müssen zusätzlich bis zu dem von der Schulleitung festgelegten Stichtag pro Unterrichts fach mindestens 80 % der Unterrichtslektionen des Semesters besucht haben. *
+Schülerinnen und Schüler der BM, die die Ausbildung nach der beruflichen Grundbildung absolvieren (BM 2), müssen zusätzlich bis zu dem von der Schulleitung festgelegten Stichtag pro Unterrichts fach mindestens 80 % des Schulunterrichts des Semesters besucht haben. In Blended-Learning-Lehrgängen gilt diese Regelung sinngemäss. *
 1quater
 …*
 2
 Schülerinnen und Schüler, welche die Voraussetzungen nach den Abs. 1 – 1 bis nicht erfüllen, werden
-provisorisch in das nächste Semester befördert. Davon ausgenommen sind Schülerinnen und Schüler
-der BM, die die Ausbildung nach der beruflichen Grundbildung in einem Jahr absolvieren (BM 2
-Vollzeit) (§ 50). *
+provisorisch in das nächste Semester befördert. *
+3
+Im Zeugnis wird «befördert» oder «provisorisch befördert» eingetragen.
 1ter
 
 12
@@ -934,9 +931,6 @@ Vollzeit) (§ 50). *
 410.700
 
 Schulen
-3
-
-Im Zeugnis wird «befördert» oder «provisorisch befördert» eingetragen.
 
 § 46a *
 
@@ -1000,28 +994,26 @@ befördert und müssen aus der Schule austreten. Vorbehalten bleibt eine aussero
 
 Nichtbeförderung in der BM (BM 2) *
 
-Schülerinnen und Schüler, welche die Ausbildung nach der beruflichen Grundbildung in einem Jahr
-absolvieren (BM 2 Vollzeit) und welche im ersten Semester die Voraussetzungen nach § 46 Abs. 1
-nicht erfüllen, werden nicht befördert und müssen aus der Schule austreten. In das Zeugnis wird «Austritt nach § 50 Abs. 1 SLV» eingetragen. Vorbehalten bleibt eine ausserordentliche Wiederholung eines Schuljahres oder eine ausserordentliche Beförderung nach § 52. *
-1
-
-13
-
-Schulen
-
-410.700
-
+…*
 Schülerinnen und Schüler, welche die Ausbildung nach der beruflichen Grundbildung in zwei Jahren
 absolvieren (BM 2 Teilzeit) und die nach einer provisorischen Beförderung in der BM im zweiten
 oder dritten Semester die Voraussetzungen nach § 46 Abs. 1 nicht erfüllen, werden nicht befördert und
 müssen aus der Schule austreten. In das Zeugnis wird «Austritt nach § 50 Abs. 2 SLV» eingetragen.
 Vorbehalten bleibt eine ausserordentliche Wiederholung eines Unterrichtsjahres oder eine ausserordentliche Beförderung nach § 52. *
-3
+1
+2
+
+13
+
+410.700
+
+Schulen
+
 Schülerinnen und Schüler, welche die Voraussetzung nach § 46 Abs. 1ter nicht erfüllen, werden in der
 Ausbildung in einem Jahr (BM 2 Vollzeit) nach dem ersten Semester und in der Ausbildung in zwei
 Jahren (BM 2 Teilzeit) nach dem ersten, zweiten oder dritten Semester nicht befördert und müssen aus
 der Schule austreten. In das Zeugnis wird «Austritt nach § 50 Abs. 3 SLV» eingetragen. *
-2
+3
 
 § 51
 
@@ -1068,12 +1060,6 @@ SLV» eingetragen.
 Eine ausserordentliche Wiederholung eines Unterrichtsjahres oder eine ausserordentliche Beförderung kann in der gleichen weiterführenden Schulart in der Regel nur ein Mal stattfinden.
 2
 
-14
-
-410.700
-
-Schulen
-
 12. Überspringen in den Volksschulen, Gymnasien und der FMS *
 § 53
 
@@ -1081,12 +1067,19 @@ Prüfung des Überspringens eines Schuljahres
 
 Das Lehrpersonenteam prüft jedes Jahr, ob es bei Schülerinnen und Schülern mit sehr guten Leistungen der Schulleitung ein Überspringen des Schuljahres oder in Einzelfällen während des Schuljahres
 einen Wechsel in eine nächsthöhere Klasse oder Schulstufe empfehlen kann.
-2
+1
+
+14
+
+410.700
+
+Schulen
+
 Die Schulleitung entscheidet nach § 57 des Schulgesetzes aufgrund dieser Empfehlung und im Einverständnis mit den Erziehungsberechtigten.
 3
 Schülerinnen und Schüler, die ein Schuljahr überspringen, werden während dem ersten Semester in
 der neuen Klasse zusätzlich individuell gefördert.
-1
+2
 
 V. Übertritt von der Primarschule in die Sekundarschule
 § 54
@@ -1880,6 +1873,14 @@ nicht befördert werden und das Unterrichtsjahr gemäss § 51 wiederholen, trete
 Schülerinnen und Schüler der 3. Klasse, die im Schuljahr 2025/26 die Voraussetzungen zum Erhalt
 des Fachmittelschulausweises nicht erfüllen und das Unterrichtsjahr wiederholen, treten auf Beginn
 des Schuljahres 2026/27 in die 3. Klasse ein und wiederholen das Unterrichtsjahr nach den neuen Bestimmungen mit Jahrespromotion.
+1
+
+§ 101 *
+
+Übergangsregelung zu den Änderungen der §§ 13 Abs. 2, 27 Abs. 2, 30 Abs. 2, 46
+Abs. 1ter, Abs. 2 und 50 Abs. 1 per 31. Juli 2026 betreffend die Berufsmaturität
+
+Die Lernenden, die ihre Berufsmaturitätsausbildung vor dem 31. Juli 2026 begonnen haben, schliessen sie nach dem bisherigen Recht ab.
 1
 
 Schlussbestimmung
@@ -4300,6 +4301,76 @@ aufgehoben
 
 KB 11.01.2025
 
+05.05.2026
+
+31.07.2026
+
+§ 13 Abs. 2
+
+geändert
+
+KB 09.05.2026
+
+05.05.2026
+
+31.07.2026
+
+§ 27 Abs. 2
+
+geändert
+
+KB 09.05.2026
+
+05.05.2026
+
+31.07.2026
+
+§ 30 Abs. 2
+
+geändert
+
+KB 09.05.2026
+
+05.05.2026
+
+31.07.2026
+
+§ 46 Abs. 1ter
+
+geändert
+
+KB 09.05.2026
+
+05.05.2026
+
+31.07.2026
+
+§ 46 Abs. 2
+
+geändert
+
+KB 09.05.2026
+
+05.05.2026
+
+31.07.2026
+
+§ 50 Abs. 1
+
+aufgehoben
+
+KB 09.05.2026
+
+05.05.2026
+
+31.07.2026
+
+§ 101
+
+eingefügt
+
+KB 09.05.2026
+
 bis
 
 bis
@@ -4653,6 +4724,16 @@ geändert
 
 KB 14.07.2018
 
+§ 13 Abs. 2
+
+05.05.2026
+
+31.07.2026
+
+geändert
+
+KB 09.05.2026
+
 § 13 Abs. 2, lit. a)
 
 09.01.2024
@@ -4783,16 +4864,6 @@ geändert
 
 KB 08.07.2017
 
-§ 25 Abs. 2
-
-18.06.2019
-
-12.08.2019
-
-geändert
-
-KB 22.06.2019
-
 bis
 
 31
@@ -4809,6 +4880,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+§ 25 Abs. 2
+
+18.06.2019
+
+12.08.2019
+
+geändert
+
+KB 22.06.2019
 
 § 25 Abs. 2
 
@@ -4920,6 +5001,16 @@ geändert
 
 KB 08.07.2017
 
+§ 27 Abs. 2
+
+05.05.2026
+
+31.07.2026
+
+geändert
+
+KB 09.05.2026
+
 § 27 Abs. 3
 
 30.06.2015
@@ -4999,6 +5090,16 @@ Titel geändert
 geändert
 
 KB 13.01.2024
+
+§ 30 Abs. 2
+
+05.05.2026
+
+31.07.2026
+
+geändert
+
+KB 09.05.2026
 
 § 31
 
@@ -5250,7 +5351,7 @@ geändert
 
 KB 08.07.2015
 
-§ 41 Abs. 4bis
+§ 41 Abs. 4
 
 08.07.2014
 
@@ -5279,6 +5380,23 @@ KB 08.07.2015
 geändert
 
 KB 22.06.2019
+
+bis
+
+32
+
+410.700
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 41a Abs. 1, lit. c)
 
@@ -5309,21 +5427,6 @@ KB 22.06.2019
 geändert
 
 KB 08.07.2017
-
-32
-
-410.700
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 42a
 
@@ -5435,7 +5538,7 @@ eingefügt
 
 KB 08.07.2017
 
-§ 46 Abs. 1bis
+§ 46 Abs. 1
 
 04.07.2017
 
@@ -5445,9 +5548,7 @@ geändert
 
 KB 08.07.2017
 
-bis
-
-§ 46 Abs. 1 , lit. a)
+§ 46 Abs. 1bis, lit. a)
 
 06.06.2023
 
@@ -5457,7 +5558,7 @@ geändert
 
 KB 17.06.2023
 
-§ 46 Abs. 1bis, lit. a), ac)
+§ 46 Abs. 1 , lit. a), ac)
 
 06.06.2023
 
@@ -5467,9 +5568,7 @@ geändert
 
 KB 17.06.2023
 
-bis
-
-§ 46 Abs. 1 , lit. b)
+§ 46 Abs. 1bis, lit. b)
 
 06.06.2023
 
@@ -5479,7 +5578,9 @@ aufgehoben
 
 KB 17.06.2023
 
-§ 46 Abs. 1ter
+§ 46 Abs. 1
+
+ter
 
 04.07.2017
 
@@ -5488,6 +5589,16 @@ KB 17.06.2023
 eingefügt
 
 KB 08.07.2017
+
+§ 46 Abs. 1ter
+
+05.05.2026
+
+31.07.2026
+
+geändert
+
+KB 09.05.2026
 
 § 46 Abs. 1
 
@@ -5530,6 +5641,16 @@ KB 08.07.2017
 geändert
 
 KB 13.01.2024
+
+§ 46 Abs. 2
+
+05.05.2026
+
+31.07.2026
+
+geändert
+
+KB 09.05.2026
 
 § 46a
 
@@ -5691,6 +5812,16 @@ geändert
 
 KB 14.07.2018
 
+§ 50 Abs. 1
+
+05.05.2026
+
+31.07.2026
+
+aufgehoben
+
+KB 09.05.2026
+
 § 50 Abs. 2
 
 26.06.2018
@@ -5771,6 +5902,25 @@ geändert
 
 KB 08.07.2015
 
+bis
+
+bis
+
+33
+
+410.700
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 55 Abs. 1
 
 26.06.2018
@@ -5830,21 +5980,6 @@ KB 14.07.2018
 aufgehoben
 
 KB 14.07.2018
-
-33
-
-410.700
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 57 Abs. 1
 
@@ -6056,7 +6191,7 @@ eingefügt
 
 KB 18.06.2016
 
-§ 63 Abs. 1bis
+§ 63 Abs. 1
 
 09.01.2024
 
@@ -6286,6 +6421,23 @@ geändert
 
 KB 08.07.2017
 
+bis
+
+34
+
+410.700
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Titel VIII.
 
 08.07.2014
@@ -6345,21 +6497,6 @@ KB 22.06.2019
 eingefügt
 
 KB 08.07.2015
-
-34
-
-410.700
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 74 Abs. 1, lit. a)
 
@@ -6650,6 +6787,16 @@ KB 08.07.2017
 eingefügt
 
 KB 13.01.2024
+
+§ 101
+
+05.05.2026
+
+31.07.2026
+
+eingefügt
+
+KB 09.05.2026
 
 Anhang 01
 
