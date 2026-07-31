@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.731"
 title: "Verordnung über die Mittel der Schulräte der Bezirke und die Entschädigung deren Mitglieder"
 lang: "de"
-version: "2024-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.731/versions/3396/show_as_json"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.731/versions/3961/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1026"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Mittel der Schulräte der Bezirke und die Entschädigung deren Mitglieder
 
-Vom 26.11.2003 (Stand 01.03.2024)
+Vom 26.11.2003 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 91 Abs. 1 des Schulgesetzes vom 17. März 1981[^1] sowie § 4 Abs. 3 des Dekrets über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^2],
+gestützt auf § 4 Abs. 3 des Dekrets über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^1], \*
 
 beschliesst:
 
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### § 7 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Entschädigung der Schulräte der Bezirke vom 7. Juli 1988[^3] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Entschädigung der Schulräte der Bezirke vom 7. Juli 1988[^2] wird aufgehoben.
 
 ###### § 8 Publikation und Inkrafttreten
 
@@ -97,12 +97,14 @@ Pfirter
 | 20.12.2023 | 01.03.2024 | § 3 Abs. 1 | geändert | 2024/01-08 |
 | 20.12.2023 | 01.03.2024 | § 4 | aufgehoben | 2024/01-08 |
 | 20.12.2023 | 01.03.2024 | § 6 Abs. 1 | geändert | 2024/01-08 |
+| 18.02.2026 | 01.08.2026 | Ingress | geändert | 2026/05-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.11.2003 | 01.01.2004 | Erstfassung | 2003 S. 368 |
+| Ingress | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 | § 1 Abs. 1 | 20.12.2023 | 01.03.2024 | geändert | 2024/01-08 |
 | § 1 Abs. 2 | 20.12.2023 | 01.03.2024 | geändert | 2024/01-08 |
 | § 1a | 20.12.2023 | 01.03.2024 | eingefügt | 2024/01-08 |
@@ -115,6 +117,5 @@ Pfirter
 | § 4 | 20.12.2023 | 01.03.2024 | aufgehoben | 2024/01-08 |
 | § 6 Abs. 1 | 20.12.2023 | 01.03.2024 | geändert | 2024/01-08 |
 
-[^1]: SAR 401.100
-[^2]: SAR 165.170
-[^3]: AGS Bd. 12 S. 651; 2001 S. 21
+[^1]: SAR 165.170
+[^2]: AGS Bd. 12 S. 651; 2001 S. 21
