@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "506a"
 title: "Reglement über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok"
 lang: "de"
-version: "2008-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/506a/versions/2524/show_as_json"
+version: "2026-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/506a/versions/4823/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10025"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok
 
-vom 15.04.2008 (Stand 01.08.2008)
+vom 15.04.2008 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Grundsätze
 
-<sup>1</sup> Für die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, gelten sinngemäss die §§ 1, 2, 4–17, 19–24 und 26 des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 15. April 2008[^2] (Maturitätsreglement).
+<sup>1</sup> Für die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, gelten sinngemäss die §§ 1, 2, 4–17, 19–24a und 26 des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 15. April 2008[^2] (Maturitätsreglement). \*
 
 <sup>2</sup> In Abweichung von den §§ 7 und 8 des Maturitätsreglementes[^3] kann als moderne Zweitsprache Französisch, Englisch, Thai oder Mandarin gewählt werden.
 
@@ -59,9 +59,7 @@ beschliesst:
 
 <sup>1</sup> Das Reglement über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, vom 22. Februar 2000[^4] wird aufgehoben.
 
-###### § 6 Übergangsbestimmung
-
-<sup>1</sup> Für Studierende, die im Schuljahr 2008/09 eine fünfte oder eine höhere Klasse besuchen, gelten die Bestimmungen des Reglementes über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok, vom 22. Februar 2000[^5].
+###### § 6 \* …
 
 ###### § 7 Inkrafttreten
 
@@ -74,15 +72,18 @@ G 2008 172
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 15.04.2008 | 01.08.2008 | Erstfassung | G 2008 172 |
+| § 1 Abs. 1 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
+| § 6 | 31.03.2026 | 01.08.2026 | aufgehoben | G 2026-016 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 15.04.2008 | 01.08.2008 | Erlass | Erstfassung | G 2008 172 |
+| 31.03.2026 | 01.08.2026 | § 1 Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 6 | aufgehoben | G 2026-016 |
 
 [^1]: SRL Nr. 501
 [^2]: SRL Nr. 506 (G 2008 164)
 [^3]: SRL Nr. 506 (G 2008 164)
 [^4]: G 2000 124 (SRL Nr. 506a)
-[^5]: G 2000 124 (SRL Nr. 506a)
