@@ -3,1193 +3,374 @@ jurisdiction: "SH"
 number: "837.101"
 title: "Verordnung zum Arbeitslosenhilfegesetz"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/246392/de"
+version: "2026-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/837.101/versions/2084/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14419"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Schaffhausen
 
 837.101
 
 Verordnung zum Arbeitslosenhilfegesetz
-Vom 7. Oktober 1997 (Stand 1. August 2011)
+
+Vom 07.10.1997 (Stand 01.08.2026)
+
 Der Regierungsrat des Kantons Schaffhausen,
+
 gestützt auf das Arbeitslosenhilfegesetz (AHG) vom 17. Februar 1997,
+
 beschliesst:
 
-1 Individuelle und kollektive Leistungen
-§ 1
+# 1 Individuelle und kollektive Leistungen
 
-Individuelle Umschulung, Weiterbildung und Eingliederung
+###### § 1 Individuelle Umschulung, Weiterbildung und Eingliederung
 
-Individuelle Leistungen können nur gewährt werden, wenn die Vermittlungsfähigkeit einer arbeitslosen Person dadurch wesentlich verbessert
-wird. *
-1
+<sup>1</sup> Individuelle Leistungen können nur gewährt werden, wenn die Vermittlungsfähigkeit einer arbeitslosen Person dadurch wesentlich verbessert wird. \*
 
-Als individuelle Leistungen gelten insbesondere Umschulungen, Weiterbildungen, Praktika, Einarbeitungszuschüsse und Ausbildungszuschüsse.
-2
+<sup>2</sup> Als individuelle Leistungen gelten insbesondere Umschulungen, Weiterbildungen, Praktika, Einarbeitungszuschüsse und Ausbildungszuschüsse.
 
-In der Regel werden Leistungen bis zu dem in der obligatorischen Arbeitslosenversicherung festgelegten Umfang ausgerichtet. Die Beiträge sind so
-festzulegen, dass sie den wirtschaftlich notwendigen Bedarf nicht übersteigen und eine angemessene Selbstbeteiligung mit einschliessen.
-3
+<sup>3</sup> In der Regel werden Leistungen bis zu dem in der obligatorischen Arbeitslosenversicherung festgelegten Umfang ausgerichtet. Die Beiträge sind so festzulegen, dass sie den wirtschaftlich notwendigen Bedarf nicht übersteigen und eine angemessene Selbstbeteiligung mit einschliessen.
 
-Anträge sind rechtzeitig, mindestens jedoch zehn Tage vor Beginn der individuellen Leistungen, begründet und mit den notwendigen Unterlagen beim
-kantonalen Arbeitsamt einzureichen. *
-4
+<sup>4</sup> Anträge sind rechtzeitig, mindestens jedoch zehn Tage vor Beginn der individuellen Leistungen, begründet und mit den notwendigen Unterlagen beim kantonalen Arbeitsamt einzureichen. \*
 
-§ 2
+###### § 2 Kollektive Beratungs-, Umschulungs-, Weiterbildungs-und Eingliederungsmassnahmen
 
-Kollektive Beratungs-, Umschulungs-, Weiterbildungs-und Eingliederungsmassnahmen
+<sup>1</sup> Kollektive Massnahmen müssen die Vermittlungsfähigkeit der arbeitslosen Personen verbessern.
 
-Kollektive Massnahmen müssen die Vermittlungsfähigkeit der arbeitslosen
-Personen verbessern.
-1
+<sup>2</sup> Für Voraussetzungen, Art und Umfang dieser Massnahmen sowie das Verfahren gelten die Bestimmungen der obligatorischen Arbeitslosenversicherung sinngemäss.
 
-Für Voraussetzungen, Art und Umfang dieser Massnahmen sowie das Verfahren gelten die Bestimmungen der obligatorischen Arbeitslosenversicherung sinngemäss.
-2
+<sup>3</sup> Anträge sind rechtzeitig, mindestens jedoch einen Monat vor Beginn der kollektiven Massnahmen, begründet und mit den notwendigen Unterlagen beim kantonalen Arbeitsamt einzureichen. \*
 
-Anträge sind rechtzeitig, mindestens jedoch einen Monat vor Beginn der
-kollektiven Massnahmen, begründet und mit den notwendigen Unterlagen
-beim kantonalen Arbeitsamt einzureichen. *
-1
-3
+###### § 2a \* Spezielle Anspruchsvoraussetzungen
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Sofern es sich im Einzelfall im Hinblick auf die arbeitsmarktliche Integration als sinnvoll erweist, können Leistungen gemäss Art. 3 und Art. 4 des Gesetzes gleichzeitig in Ergänzung zu Leistungen der obligatorischen Arbeitslosenversicherung ausgerichtet werden.
 
-837.101
-§ 2a *
+<sup>2</sup> Unter derselben Voraussetzung können im Einzelfall während einer laufenden Rahmenfrist Leistungen gemäss Art. 3 und Art. 4 des Gesetzes auch nach Erschöpfung des Anspruches auf obligatorische Arbeitslosenentschädigung ausgerichtet werden.
 
-Kanton Schaffhausen
-Spezielle Anspruchsvoraussetzungen
+###### § 3 Abgrenzung gegenüber Stipendien
 
-Sofern es sich im Einzelfall im Hinblick auf die arbeitsmarktliche Integration
-als sinnvoll erweist, können Leistungen gemäss Art. 3 und Art. 4 des Gesetzes gleichzeitig in Ergänzung zu Leistungen der obligatorischen Arbeitslosenversicherung ausgerichtet werden.
-1
+<sup>1</sup> Leistungen gemäss Art. 3 und 4 des Gesetzes sind ausgeschlossen, wenn Massnahmen über Stipendien finanziert werden können, insbesondere der zweite Bildungsweg, eine Technikums- oder Universitätsausbildung sowie die Fortsetzung der angestammten beruflichen Ausbildung.
 
-Unter derselben Voraussetzung können im Einzelfall während einer laufenden Rahmenfrist Leistungen gemäss Art. 3 und Art. 4 des Gesetzes auch
-nach Erschöpfung des Anspruches auf obligatorische Arbeitslosenentschädigung ausgerichtet werden.
-2
+###### § 4 Anstellungsprogramme
 
-§ 3
+<sup>1</sup> In Anstellungsprogramme können nur arbeitslose Personen in wirtschaftlich bescheidenen Verhältnissen aufgenommen werden, wenn deren Vermittlungsfähigkeit dadurch wesentlich verbessert wird. Individuelle und kollektive Massnahmen gemäss Art. 3 und Art. 4 des Gesetzes gehen den Anstellungsprogrammen vor. \*
 
-Abgrenzung gegenüber Stipendien
+<sup>2</sup> Die Programme dauern in der Regel höchstens ein Jahr.
 
-Leistungen gemäss Art. 3 und 4 des Gesetzes sind ausgeschlossen, wenn
-Massnahmen über Stipendien finanziert werden können, insbesondere der
-zweite Bildungsweg, eine Technikums- oder Universitätsausbildung sowie
-die Fortsetzung der angestammten beruflichen Ausbildung.
-1
+<sup>3</sup> Vorrangig werden die Kosten für Lohn und Sozialversicherungsbeiträge der Teilnehmerinnen und Teilnehmer von Anstellungsprogrammen übernommen. Der Träger eines Anstellungsprogramms muss jedoch mindestens 20% der Lohn- und Lohnnebenkosten selbst übernehmen. In besonderen Fällen, insbesondere bei Anstellungsprogrammen mit einer Dauer von weniger als drei Monaten, kann von einer Selbstbeteiligung der Träger abgesehen werden.
 
-§ 4
+<sup>4</sup> Zudem können dem Träger für die Projektierung und Durchführung von Anstellungsprogrammen weitere Beiträge gewährt werden, höchstens jedoch im Umfang der in der obligatorischen Arbeitslosenversicherung vorgesehenen anrechenbaren Kosten für Beschäftigungsprogramme.
 
-Anstellungsprogramme
+<sup>5</sup> Anträge sind rechtzeitig, mindestens jedoch einen Monat vor der Durchführung von Anstellungsprogrammen, begründet und mit den notwendigen Unterlagen beim kantonalen Arbeitsamt einzureichen. \*
 
-In Anstellungsprogramme können nur arbeitslose Personen in wirtschaftlich bescheidenen Verhältnissen aufgenommen werden, wenn deren Vermittlungsfähigkeit dadurch wesentlich verbessert wird. Individuelle und
-kollektive Massnahmen gemäss Art. 3 und Art. 4 des Gesetzes gehen den
-Anstellungsprogrammen vor. *
-1
+###### § 5 \* Rahmenfrist
 
-2
+<sup>1</sup> Die Rahmenfrist für den Bezug von Leistungen gemäss Art. 3, 4 und 5 des Gesetzes entspricht der um zwei Jahre verlängerten Rahmenfrist für den Leistungsbezug nach der obligatorischen Arbeitslosenversicherung. Arbeitslosen Personen, deren Bezugsberechtigung bei der obligatorischen Arbeitslosenversicherung erschöpft ist, werden solche gleichartigen Leistungen in der Regel nur einmal innerhalb der Rahmenfrist gewährt.
 
-Die Programme dauern in der Regel höchstens ein Jahr.
+###### § 5a \* Wirtschaftlich bescheidene Verhältnisse
 
-Vorrangig werden die Kosten für Lohn und Sozialversicherungsbeiträge der
-Teilnehmerinnen und Teilnehmer von Anstellungsprogrammen übernommen. Der Träger eines Anstellungsprogramms muss jedoch mindestens
-20% der Lohn- und Lohnnebenkosten selbst übernehmen. In besonderen
-Fällen, insbesondere bei Anstellungsprogrammen mit einer Dauer von weniger als drei Monaten, kann von einer Selbstbeteiligung der Träger abgesehen werden.
-3
+<sup>1</sup> Wirtschaftlich bescheidene Verhältnisse liegen vor, wenn das anrechenbare Einkommen zusammen mit dem anrechenbaren Teil des Vermögens weniger als 35 Prozent des Höchstbetrags des versicherten Verdienstes nach Art. 23 Abs. 1 AVIG beträgt. Dieser Prozentsatz erhöht sich:
 
-Zudem können dem Träger für die Projektierung und Durchführung von Anstellungsprogrammen weitere Beiträge gewährt werden, höchstens jedoch
-im Umfang der in der obligatorischen Arbeitslosenversicherung vorgesehenen anrechenbaren Kosten für Beschäftigungsprogramme.
-4
+- a) um 10 Prozent, wenn die arbeitslose Person verheiratet oder in eingetragener Partnerschaft ist
+- b) um 10 Prozent für das erste Kind und 5 Prozent für jedes weitere Kind, für das eine Unterhaltspflicht im Sinne der arbeitslosenversicherungsrechtlichen Bestimmungen besteht, höchstens aber um 30 Prozent
 
-Anträge sind rechtzeitig, mindestens jedoch einen Monat vor der Durchführung von Anstellungsprogrammen, begründet und mit den notwendigen Unterlagen beim kantonalen Arbeitsamt einzureichen. *
-5
+<sup>2</sup> Das anrechenbare Einkommen und der anrechenbare Teil des Vermögens werden grundsätzlich aufgrund der Einkommens- und Vermögensverhältnisse der letzten zwölf Monate vor Antragsstellung auf Arbeitslosenhilfe berechnet. Anrechenbar sind:
 
-2
+- a) das Einkommen der versicherten Person
+- b) 10 Prozent des Vermögens der versicherten Person
 
-Kanton Schaffhausen
-§ 5*
+<sup>3</sup> Als anrechenbares Einkommen gilt das Einkommen aus unselbständiger sowie selbständiger Erwerbstätigkeit im Sinne der AHV-Gesetzgebung, korrigiert um die nachfolgenden Elemente:
 
-837.101
+- a) Aufrechnung allfälliger weiterer finanzieller Zuflüsse
+- b) Abzug allfälliger familienrechtlicher Unterhaltsbeiträge sowie weiterer wiederkehrender finanzieller Aufwendungen im Zusammenhang mit Immobilien
 
-Rahmenfrist
+<sup>4</sup> Bei der Bestimmung des anrechenbaren Teils des Vermögens werden nur Grundpfandschulden als Abzüge berücksichtigt.
 
-Die Rahmenfrist für den Bezug von Leistungen gemäss Art. 3, 4 und 5 des
-Gesetzes entspricht der um zwei Jahre verlängerten Rahmenfrist für den
-Leistungsbezug nach der obligatorischen Arbeitslosenversicherung. Arbeitslosen Personen, deren Bezugsberechtigung bei der obligatorischen Arbeitslosenversicherung erschöpft ist, werden solche gleichartigen Leistungen in
-der Regel nur einmal innerhalb der Rahmenfrist gewährt.
-1
+<sup>5</sup> Das Einkommen und Vermögen der Ehepartnerin, eingetragenen Partnerin oder Lebenspartnerin oder des Ehepartners, eingetragenen Partners oder Lebenspartners wird in gleicher Weise angerechnet wie dasjenige der anspruchsberechtigten Person. Eine Lebenspartnerschaft wird angenommen, wenn eine Lebensgemeinschaft im Sinne der sozialversicherungsrechtlichen Rechtsprechung vorliegt.
 
-§ 5a *
+<sup>6</sup> Im Übrigen richtet sich die Bestimmung des anrechenbaren Einkommens sowie des anrechenbaren Teils des Vermögens nach den im Anhang aufgeführten Einkommens- und Vermögenspositionen.
 
-Wirtschaftlich bescheidene Verhältnisse
+###### § 6 Anschlusstaggelder: Bemessung
 
-Wirtschaftlich bescheidene Verhältnisse liegen vor, wenn das anrechenbare Einkommen zusammen mit dem anrechenbaren Teil des Vermögens weniger als 35 Prozent des Höchstbetrags des versicherten Verdienstes nach
-Art. 23 Abs. 1 AVIG beträgt. Dieser Prozentsatz erhöht sich:
-1
+<sup>1</sup> Die Anschlusstaggelder betragen 90% des zuletzt bezogenen Taggeldes der obligatorischen Arbeitslosenversicherung. Die anspruchsberechtigte Person erhält zudem einen Zuschlag, der den auf den Tag umgerechneten gesetzlichen Kinder- und Ausbildungszulagen entspricht, auf die sie Anspruch hätte, wenn sie in einem Arbeitsverhältnis stünde. Dieser Zuschlag wird nur ausbezahlt, soweit diese Zulagen während der Arbeitslosigkeit nicht ausgerichtet werden.
 
-a)
-b)
+<sup>2</sup> Die Anschlusstaggelder werden gekürzt, soweit sie zusammen mit dem anrechenbaren Einkommen sowie dem anrechenbaren Teil des Vermögens den in § 5a Abs. 1 festgelegten Grenzbetrag für wirtschaftlich bescheidene Verhältnisse übersteigen. \*
 
-um 10 Prozent, wenn die arbeitslose Person verheiratet oder in eingetragener Partnerschaft ist
-um 10 Prozent für das erste Kind und 5 Prozent für jedes weitere
-Kind, für das eine Unterhaltspflicht im Sinne der arbeitslosenversicherungsrechtlichen Bestimmungen besteht, höchstens aber um 30 Prozent
+<sup>3</sup> … \*
 
-Das anrechenbare Einkommen und der anrechenbare Teil des Vermögens
-werden grundsätzlich aufgrund der Einkommens- und Vermögensverhältnisse der letzten zwölf Monate vor Antragsstellung auf Arbeitslosenhilfe berechnet. Anrechenbar sind:
-2
+<sup>4</sup> Anspruchsberechtigte Personen haben bei einer vorübergehenden Beschäftigung Anspruch auf die Differenz zwischen dem erzielten Einkommen und den Anschlusstaggeldern. Die Berechnung und Auszahlung der Anschlusstaggelder erfolgt ansonsten sinngemäss nach den Bestimmungen der obligatorischen Arbeitslosenversicherung ohne Abzug von Sozialversicherungsbeiträgen.
 
-a)
-b)
+###### § 7 Anschlusstaggelder: Rahmenfrist und Bezugsdauer
 
-das Einkommen der versicherten Person
-10 Prozent des Vermögens der versicherten Person
+<sup>1</sup> Die Rahmenfrist für den Bezug von Anschlusstaggeldern entspricht der um zwei Jahre verlängerten Rahmenfrist für den Leistungsbezug nach der obligatorischen Arbeitslosenversicherung. Anschlusstaggelder werden innerhalb dieser Rahmenfrist gemäss Art. 6 des Gesetzes ausgerichtet.
 
-Als anrechenbares Einkommen gilt das Einkommen aus unselbständiger
-sowie selbständiger Erwerbstätigkeit im Sinne der AHV-Gesetzgebung, korrigiert um die nachfolgenden Elemente:
-3
+<sup>2</sup> Ist die anspruchsberechtigte Person wegen Krankheit, Unfall oder Mutterschaft nicht oder nur vermindert arbeits- und vermittlungsfähig, können für diese Zeit Anschlusstaggelder im Rahmen von Art. 28 Abs. 1 AVIG ausbezahlt werden. Die Arbeits- und Vermittlungsunfähigkeit muss innert einer Woche seit deren Beginn dem kantonalen Arbeitsamt gemeldet werden. \*
 
-a)
-b)
+<sup>3</sup> Leistet eine anspruchsberechtigte Person schweizerischen Militär-, Zivilschutz- oder Zivildienst, ausgenommen Rekrutenschule und Beförderungsdienste, und ist ihre Erwerbsausfallentschädigung geringer als die Anschlusstaggelder, die sie ohne Dienstleistung beziehen könnte, so wird ihr die Differenz im Rahmen des Höchstanspruchs ausgerichtet.
 
-Aufrechnung allfälliger weiterer finanzieller Zuflüsse
-Abzug allfälliger familienrechtlicher Unterhaltsbeiträge sowie weiterer
-wiederkehrender finanzieller Aufwendungen im Zusammenhang mit
-Immobilien
+<sup>4</sup> Bei Krankheit, Unfall, Mutterschaft und kontrollfreien Bezugstagen wird der Anspruch unabhängig von demjenigen in der obligatorischen Arbeitslosenversicherung berechnet.
 
-Bei der Bestimmung des anrechenbaren Teils des Vermögens werden nur
-Grundpfandschulden als Abzüge berücksichtigt.
-4
+###### § 8 Anschlusstaggelder: Kontrollvorschriften und Pflichten
 
-3
+<sup>1</sup> Anträge für Anschlusstaggelder sind auf dem dafür vorgesehenen Formular bei der kantonalen Arbeitslosenkasse einzureichen.
 
-837.101
+<sup>2</sup> Das kantonale Arbeitsamt macht die anspruchsberechtigten Personen auf die Möglichkeit des Bezugs von Anschlusstaggeldern rechtzeitig aufmerksam. \*
 
-Kanton Schaffhausen
+<sup>3</sup> Für den Bezug von Anschlusstaggeldern gelten die gleichen Kontrollvorschriften und Pflichten wie in der obligatorischen Arbeitslosenversicherung.
 
-Das Einkommen und Vermögen der Ehepartnerin, eingetragenen Partnerin
-oder Lebenspartnerin oder des Ehepartners, eingetragenen Partners oder
-Lebenspartners wird in gleicher Weise angerechnet wie dasjenige der anspruchsberechtigten Person. Eine Lebenspartnerschaft wird angenommen,
-wenn eine Lebensgemeinschaft im Sinne der sozialversicherungsrechtlichen
-Rechtsprechung vorliegt.
-5
+<sup>4</sup> Das kantonale Arbeitsamt kann in begründeten Einzelfällen die anspruchsberechtigte Person von einzelnen Pflichten entbinden. \*
 
-Im Übrigen richtet sich die Bestimmung des anrechenbaren Einkommens
-sowie des anrechenbaren Teils des Vermögens nach den im Anhang aufgeführten Einkommens- und Vermögenspositionen.
-6
+###### § 9 Anschlusstaggelder: Einstellung in der Anspruchsberechtigung
 
-§ 6
+<sup>1</sup> Die Einstellung in der Anspruchsberechtigung erfolgt nach den Bestimmungen der obligatorischen Arbeitslosenversicherung.
 
-Anschlusstaggelder: Bemessung
+<sup>2</sup> Weigert sich eine Person, an einer individuellen oder kollektiven Massnahme teilzunehmen, entfällt ihr Anspruch auf Anschlusstaggelder. Es entsteht kein neuer Anspruch, auch wenn diese Person zu einem späteren Zeitpunkt zur Mitwirkung an einer individuellen oder kollektiven Massnahme bereit ist.
 
-Die Anschlusstaggelder betragen 90% des zuletzt bezogenen Taggeldes
-der obligatorischen Arbeitslosenversicherung. Die anspruchsberechtigte
-Person erhält zudem einen Zuschlag, der den auf den Tag umgerechneten
-gesetzlichen Kinder- und Ausbildungszulagen entspricht, auf die sie Anspruch hätte, wenn sie in einem Arbeitsverhältnis stünde. Dieser Zuschlag
-wird nur ausbezahlt, soweit diese Zulagen während der Arbeitslosigkeit nicht
-ausgerichtet werden.
-1
+###### § 10 Anspruch bei Wegfall der Karenzfrist
 
-Die Anschlusstaggelder werden gekürzt, soweit sie zusammen mit dem anrechenbaren Einkommen sowie dem anrechenbaren Teil des Vermögens
-den in § 5a Abs. 1 festgelegten Grenzbetrag für wirtschaftlich bescheidene
-Verhältnisse übersteigen. *
-2
+<sup>1</sup> Arbeitslosen Personen, die seit weniger als einem Jahr im Kanton Schaffhausen Wohnsitz haben, aufgrund von Art. 2 Abs. 1 des Gesetzes aber einen Anspruch geltend machen können, werden die im früheren Wohnsitzkanton bezogenen Arbeitslosenhilfeleistungen angerechnet.
 
-3
+###### § 11 Härtefälle
 
-…*
+<sup>1</sup> Sofern die Vermittlungsfähigkeit wesentlich verbessert wird, können zur Vermeidung von Härten im begründeten Einzelfall individuelle und kollektive Leistungen ausgerichtet werden, auch wenn kein Anspruch auf Leistungen der obligatorischen Arbeitslosenversicherung besteht.
 
-Anspruchsberechtigte Personen haben bei einer vorübergehenden Beschäftigung Anspruch auf die Differenz zwischen dem erzielten Einkommen
-und den Anschlusstaggeldern. Die Berechnung und Auszahlung der Anschlusstaggelder erfolgt ansonsten sinngemäss nach den Bestimmungen
-der obligatorischen Arbeitslosenversicherung ohne Abzug von Sozialversicherungsbeiträgen.
-4
+<sup>2</sup> Anschlusstaggelder können in Härtefällen nur im Zusammenhang mit individuellen oder kollektiven Eingliederungsmassnahmen gewährt werden.
 
-§ 7
+<sup>3</sup> Für die Beurteilung, ob ein Härtefall vorliegt, ist die persönliche, familiäre und wirtschaftliche Situation der arbeitslosen Person zu berücksichtigen.
 
-Anschlusstaggelder: Rahmenfrist und Bezugsdauer
+# 2 Organisation und Durchführung
 
-Die Rahmenfrist für den Bezug von Anschlusstaggeldern entspricht der um
-zwei Jahre verlängerten Rahmenfrist für den Leistungsbezug nach der obligatorischen Arbeitslosenversicherung. Anschlusstaggelder werden innerhalb
-dieser Rahmenfrist gemäss Art. 6 des Gesetzes ausgerichtet.
-1
+###### § 12 Kantonale Arbeitslosenkasse: Leitung
 
-4
+<sup>1</sup> Für die Führung der kantonalen Arbeitslosenkasse verantwortlich im Sinne von Art. 103 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIV) ist die Leitung der kantonalen AHV-Ausgleichskasse.
 
-Kanton Schaffhausen
+<sup>2</sup> Die Leitung kann Vollzugsaufgaben delegieren.
 
-837.101
+<sup>3</sup> Soweit nichts anderes bestimmt ist, gelten für die Leitung der kantonalen Arbeitslosenkasse die Bestimmungen des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung.
 
-Ist die anspruchsberechtigte Person wegen Krankheit, Unfall oder Mutterschaft nicht oder nur vermindert arbeits- und vermittlungsfähig, können für
-diese Zeit Anschlusstaggelder im Rahmen von Art. 28 Abs. 1 AVIG ausbezahlt werden. Die Arbeits- und Vermittlungsunfähigkeit muss innert einer
-Woche seit deren Beginn dem kantonalen Arbeitsamt gemeldet werden. *
-2
+###### § 13 Kantonale Arbeitslosenkasse: Aufgaben
 
-Leistet eine anspruchsberechtigte Person schweizerischen Militär-, Zivilschutz- oder Zivildienst, ausgenommen Rekrutenschule und Beförderungsdienste, und ist ihre Erwerbsausfallentschädigung geringer als die Anschlusstaggelder, die sie ohne Dienstleistung beziehen könnte, so wird ihr
-die Differenz im Rahmen des Höchstanspruchs ausgerichtet.
-3
+<sup>1</sup> Die kantonale Arbeitslosenkasse erfüllt alle Aufgaben, die ihr durch das AVIG sowie weitere Erlasse des Bundes zugewiesen werden. Im Bereich der kantonalen Arbeitslosenhilfe obliegen ihr insbesondere folgende Aufgaben:
 
-Bei Krankheit, Unfall, Mutterschaft und kontrollfreien Bezugstagen wird der
-Anspruch unabhängig von demjenigen in der obligatorischen Arbeitslosenversicherung berechnet.
-4
+- a) der Bezug der Beiträge der Arbeitgeberinnen und Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer
+- b) die Abrechnung mit dem Kanton und den Gemeinden
+- c) die Verwaltung des Sozialfonds
+- d) \* die Einstellung in der Anspruchsberechtigung, soweit diese Befugnis nicht dem kantonalen Arbeitsamt zusteht
+- e) die Berechnung und Auszahlung der Leistungen
+- f) der Erlass von Verfügungen
+- g) das Erstellen von Jahresbericht und Jahresrechnung
 
-§ 8
+<sup>2</sup> Die kantonale Arbeitslosenkasse unterbreitet einen Fall dem kantonalen Arbeitsamt zum Entscheid, wenn Zweifel bestehen: \*
 
-Anschlusstaggelder: Kontrollvorschriften und Pflichten
+- a) ob die Anspruchsvoraussetzungen erfüllt sind
+- b) ob, für wie viele Tage oder auf welchen Zeitpunkt eine anspruchsberechtigte Person in der Anspruchsberechtigung eingestellt werden muss
 
-Anträge für Anschlusstaggelder sind auf dem dafür vorgesehenen Formular bei der kantonalen Arbeitslosenkasse einzureichen.
-1
+###### § 14 Kantonale Arbeitslosenkasse: Aufsicht
 
-Das kantonale Arbeitsamt macht die anspruchsberechtigten Personen auf
-die Möglichkeit des Bezugs von Anschlusstaggeldern rechtzeitig aufmerksam. *
-2
+<sup>1</sup> Kantonale Aufsichtsbehörde der kantonalen Arbeitslosenkasse ist die Verwaltungskommission der Sozialversicherungsanstalt Schaffhausen soweit nicht der Regierungsrat oder das Departement des Innern zuständig ist. \*
 
-Für den Bezug von Anschlusstaggeldern gelten die gleichen Kontrollvorschriften und Pflichten wie in der obligatorischen Arbeitslosenversicherung.
-3
+<sup>2</sup> Der Verwaltungskommission obliegt die Behandlung von Aufsichtsbeschwerden, welche nicht in die Zuständigkeit der Bundesbehörden fallen. \*
 
-Das kantonale Arbeitsamt kann in begründeten Einzelfällen die anspruchsberechtigte Person von einzelnen Pflichten entbinden. *
-4
+<sup>3</sup> Dem Regierungsrat obliegt:
 
-§ 9
+- a) \* die Festlegung des Satzes für die Beiträge der Arbeitgeberinnen und Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer gemäss Art. 17 Abs. 1 lit. d des Gesetzes;
+- b) \* die Bestimmung über die Verwendung des Vermögens des Sozialfonds.
+- c) \* …
 
-Anschlusstaggelder: Einstellung in der Anspruchsberechtigung
+<sup>3<sup>bis</sup></sup> Dem Departement des Innern obliegt: \*
 
-Die Einstellung in der Anspruchsberechtigung erfolgt nach den Bestimmungen der obligatorischen Arbeitslosenversicherung.
-1
+- a die Vereinbarung mit der Sozialversicherungsanstalt Schaffhausen über die Deckung der Verwaltungskosten;
+- b die Genehmigung von Jahresrechnung und Jahresbericht der AHV-Ausgleichskasse betreffend die Durchführung dieses Gesetzes.
 
-Weigert sich eine Person, an einer individuellen oder kollektiven Massnahme teilzunehmen, entfällt ihr Anspruch auf Anschlusstaggelder. Es entsteht
-kein neuer Anspruch, auch wenn diese Person zu einem späteren Zeitpunkt
-zur Mitwirkung an einer individuellen oder kollektiven Massnahme bereit ist.
-2
+<sup>4</sup> Die Buchhaltung und die Geschäftsführung der kantonalen Arbeitslosenkasse betreffend die kantonale Arbeitslosenhilfe wird jährlich von einer unabhängigen Revisionsstelle geprüft, die auch für die Revision der AHV-Ausgleichskasse zuständig ist. Diese stellt den Bericht dem Departement des Innern zu. \*
 
-5
+###### § 15 Kantonale Amtsstelle: Aufgaben
 
-837.101
-§ 10
+<sup>1</sup> Das kantonale Arbeitsamt als kantonale Amtsstelle im Sinne von Art. 85 AVIG erfüllt alle Aufgaben, die ihm durch das AVIG zugewiesen werden. Es kann dazu weitere Amtsstellen oder Private beiziehen. \*
 
-Kanton Schaffhausen
-Anspruch bei Wegfall der Karenzfrist
+<sup>2</sup> Ob eine Aufgabe von der kantonalen Arbeitslosenkasse oder von der kantonalen Amtsstelle wahrgenommen wird, bestimmt sich in der Regel gemäss der Aufgabenzuteilung in der obligatorischen Arbeitslosenversicherung.
 
-Arbeitslosen Personen, die seit weniger als einem Jahr im Kanton Schaffhausen Wohnsitz haben, aufgrund von Art. 2 Abs. 1 des Gesetzes aber
-einen Anspruch geltend machen können, werden die im früheren Wohnsitzkanton bezogenen Arbeitslosenhilfeleistungen angerechnet.
-1
+<sup>3</sup> Für die Zusprache von Leistungen und Beiträgen gemäss Art. 3, 4, 5 und 7 des Gesetzes im Rahmen des Budgets ist die gemeinsame Zustimmung der kantonalen Arbeitslosenkasse und der kantonalen Amtsstelle erforderlich. Bestehen unterschiedliche Auffassungen, entscheidet der Regierungsrat. \*
 
-§ 11
+###### § 16 Kantonale Amtsstelle: Aufsicht
 
-Härtefälle
+<sup>1</sup> Kantonale Aufsichtsbehörde der kantonalen Amtsstelle ist das Volkswirtschaftsdepartement; vorbehalten bleibt die Befugnis des Regierungsrates nach Abs. 3.
 
-Sofern die Vermittlungsfähigkeit wesentlich verbessert wird, können zur
-Vermeidung von Härten im begründeten Einzelfall individuelle und kollektive
-Leistungen ausgerichtet werden, auch wenn kein Anspruch auf Leistungen
-der obligatorischen Arbeitslosenversicherung besteht.
-1
+<sup>2</sup> Dem Volkswirtschaftsdepartement obliegt insbesondere:
 
-Anschlusstaggelder können in Härtefällen nur im Zusammenhang mit individuellen oder kollektiven Eingliederungsmassnahmen gewährt werden.
-2
+- a) die Vereinbarung mit Gemeinden über die Delegation von Aufgaben an die kantonale Amtsstelle
+- b) die Vereinbarung mit der kantonalen Amtsstelle über die Deckung der Verwaltungskosten
 
-Für die Beurteilung, ob ein Härtefall vorliegt, ist die persönliche, familiäre
-und wirtschaftliche Situation der arbeitslosen Person zu berücksichtigen.
-3
+<sup>3</sup> Dem Regierungsrat obliegt die Behandlung von Aufsichtsbeschwerden, welche nicht in die Zuständigkeit der Bundesbehörden fallen.
 
-2 Organisation und Durchführung
-§ 12
+###### § 17 Tripartite Kommission
 
-Kantonale Arbeitslosenkasse: Leitung
+<sup>1</sup> Die Tripartite Kommission kann als Konsultativorgan beigezogen werden:
 
-Für die Führung der kantonalen Arbeitslosenkasse verantwortlich im Sinne
-von Art. 103 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIV) ist die Leitung der kantonalen
-AHV-Ausgleichskasse.
-1
+- a) für den Erlass von Richtlinien
+- b) bei grundsätzlichen oder schwierigen Entscheiden
+- c) bei der Zuteilung der bewilligten Mittel gemäss Art. 21 des Gesetzes an kollektive Massnahmen gemäss Art. 4 oder an Anstellungsprogramme gemäss Art. 5 des Gesetzes
+- d) bei kollektiven Massnahmen, die Kosten von mehr als Fr. 50'000.00 Franken verursachen
+- e) bei der Festlegung der Voraussetzungen, der Art und des Umfangs sowie der Bedingungen bei Anstellungsprogrammen
+- f) beim Entscheid, welche Anstellungsprogramme in welchem Umfange unterstützt werden
 
-2
+###### § 18 Geschäftsjahr
 
-Die Leitung kann Vollzugsaufgaben delegieren.
+<sup>1</sup> Als Geschäftsjahr gilt das Kalenderjahr.
 
-Soweit nichts anderes bestimmt ist, gelten für die Leitung der kantonalen
-Arbeitslosenkasse die Bestimmungen des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die
-Invalidenversicherung.
-3
+###### § 19 \* …
 
-6
+###### § 20 \* Auskunfts- und Schweigepflicht
 
-Kanton Schaffhausen
-§ 13
+<sup>1</sup> Organe, die mit der Durchführung, der Kontrolle oder der Beaufsichtigung des Gesetzes betraut sind, dürfen Daten nach Massgabe von Art. 97a AVIG bekannt geben.
 
-837.101
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^1] sowie des AVIG betreffend Auskunfts- und Schweigepflicht.
 
-Kantonale Arbeitslosenkasse: Aufgaben
+# 3 Finanzierung
 
-Die kantonale Arbeitslosenkasse erfüllt alle Aufgaben, die ihr durch das
-AVIG sowie weitere Erlasse des Bundes zugewiesen werden. Im Bereich
-der kantonalen Arbeitslosenhilfe obliegen ihr insbesondere folgende Aufgaben:
-1
+###### § 21 Kostenverteiler
 
-a)
-b)
-c)
-d) *
-e)
-f)
-g)
+<sup>1</sup> Die Beiträge des Kantons und der Gemeinden an den Sozialfonds werden von der AHV-Ausgleichskasse im Rahmen des Budgets jährlich im voraus bestimmt. Die Berechnung erfolgt gemäss Art. 18 und 19 des Gesetzes. Die Beiträge des Kantons und der Gemeinden sollen dabei je einem Sechstel der voraussichtlichen Beiträge der Arbeitgeberinnen und Arbeitgeber sowie Arbeitnehmerinnen und Arbeitnehmer entsprechen.
 
-der Bezug der Beiträge der Arbeitgeberinnen und Arbeitgeber sowie
-der Arbeitnehmerinnen und Arbeitnehmer
-die Abrechnung mit dem Kanton und den Gemeinden
-die Verwaltung des Sozialfonds
-die Einstellung in der Anspruchsberechtigung, soweit diese Befugnis
-nicht dem kantonalen Arbeitsamt zusteht
-die Berechnung und Auszahlung der Leistungen
-der Erlass von Verfügungen
-das Erstellen von Jahresbericht und Jahresrechnung
+<sup>2</sup> Die AHV-Ausgleichskasse orientiert Kanton und Gemeinden rechtzeitig über die Beiträge für das folgende Jahr. Sie stellt dem Kanton und den Gemeinden jeweils im zweiten Quartal Rechnung für die Beiträge des laufenden Jahres.
 
-Die kantonale Arbeitslosenkasse unterbreitet einen Fall dem kantonalen
-Arbeitsamt zum Entscheid, wenn Zweifel bestehen: *
-2
+###### § 22 Beitragsbezug
 
-a)
-b)
+<sup>1</sup> Bei den Arbeitgeberinnen und Arbeitgebern, die mit der kantonalen AHV-Ausgleichskasse abrechnen, erfolgt der Beitragsbezug gemäss den Bestimmungen des Gesetzes über die Alters- und Hinterlassenenversicherung (AHVG).
 
-§ 14
+<sup>2</sup> Bei den übrigen Arbeitgeberinnen und Arbeitgebern wird die massgebende Lohnsumme am Ende des Jahres erhoben und der Beitrag zu Anfang des folgenden Jahres in Rechnung gestellt. Die zu erwartenden Beiträge werden in der Jahresrechnung berücksichtigt, für die sie geschuldet sind.
 
-ob die Anspruchsvoraussetzungen erfüllt sind
-ob, für wie viele Tage oder auf welchen Zeitpunkt eine anspruchsberechtigte Person in der Anspruchsberechtigung eingestellt werden
-muss
-Kantonale Arbeitslosenkasse: Aufsicht
+<sup>3</sup> Die AHV-Ausgleichskasse kann AHV-Verbandsausgleichskassen den Beitragsbezug für deren Mitglieder übertragen.
 
-Kantonale Aufsichtsbehörde der kantonalen Arbeitslosenkasse ist das Departement des Innern; vorbehalten bleiben die Befugnisse des Regierungsrates nach Abs. 3. *
-1
+<sup>4</sup> Soweit nichts anderes bestimmt ist, gilt für den Bereich der Beiträge die AHV-Gesetzgebung sinngemäss.
 
-2
+# 4 Schlussbestimmungen
 
-Dem Departement des Innern obliegt insbesondere: *
+###### § 23–24 \* …
 
-a)
-b)
-c)
-3
+###### § 25 Inkrafttreten
 
-die Genehmigung der internen Organisation und des Reglements
-die Vereinbarung mit der AHV-Ausgleichskasse über die Deckung
-der Verwaltungskosten
-die Genehmigung von Jahresrechnung und Jahresbericht der AHVAusgleichskasse betreffend die Durchführung des Gesetzes
+<sup>1</sup> Diese Verordnung tritt unter dem Vorbehalt der Genehmigung durch den Bund[^2] rückwirkend auf den 1. Oktober 1997 in Kraft. Sie ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
 
-Dem Regierungsrat obliegt:
+<sup>2</sup> Sie ersetzt die Verordnung des Regierungsrates des Kantons Schaffhausen zum Gesetz über die Arbeitslosenversicherung, Arbeitslosenfürsorge und über Präventivmassnahmen vom 28. November 1983.
 
-a)
-b)
+# A1 Anhang 1: Einkommens- und Vermögenspositionen zur Bestimung des anrechenbaren Einkommens sowie des anrechenbaren Teils des Vermögens \*
 
-die Festlegung des Satzes für die Beiträge der Arbeitgeberinnen und
-Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer gemäss
-Art. 17 Abs. 1 lit. d des Gesetzes
-die Bestimmung über die Verwendung des Vermögens des Sozialfonds
-7
+###### § A1-1 \*
 
-837.101
-c)
+<sup>1</sup> Einkommens- und Vermögenspositionen zur Bestimung des anrechenbaren Einkommens sowie des anrechenbaren Teils des Vermögens:
 
-Kanton Schaffhausen
-
-die Behandlung von Aufsichtsbeschwerden, welche nicht in die Zuständigkeit der Bundesbehörden fallen
-
-Die Buchhaltung und Geschäftsführung der kantonalen Arbeitslosenkasse
-betreffend die kantonale Arbeitslosenhilfe wird jährlich von einer unabhängigen Revisionsstelle geprüft, die auch für die Revision der AHV-Ausgleichskasse zuständig ist. Diese stellt den Bericht dem Departement des Innern
-zu. *
-4
-
-§ 15
-
-Kantonale Amtsstelle: Aufgaben
-
-Das kantonale Arbeitsamt als kantonale Amtsstelle im Sinne von Art. 85
-AVIG erfüllt alle Aufgaben, die ihm durch das AVIG zugewiesen werden. Es
-kann dazu weitere Amtsstellen oder Private beiziehen. *
-1
-
-Ob eine Aufgabe von der kantonalen Arbeitslosenkasse oder von der
-kantonalen Amtsstelle wahrgenommen wird, bestimmt sich in der Regel gemäss der Aufgabenzuteilung in der obligatorischen Arbeitslosenversicherung.
-2
-
-Für die Zusprache von Leistungen und Beiträgen gemäss Art. 3, 4, 5 und 7
-des Gesetzes im Rahmen des Budgets ist die gemeinsame Zustimmung der
-kantonalen Arbeitslosenkasse und der kantonalen Amtsstelle erforderlich.
-Bestehen unterschiedliche Auffassungen, entscheidet der Regierungsrat. *
-3
-
-§ 16
-
-Kantonale Amtsstelle: Aufsicht
-
-Kantonale Aufsichtsbehörde der kantonalen Amtsstelle ist das Volkswirtschaftsdepartement; vorbehalten bleibt die Befugnis des Regierungsrates
-nach Abs. 3.
-1
-
-2
-
-Dem Volkswirtschaftsdepartement obliegt insbesondere:
-
-a)
-b)
-
-die Vereinbarung mit Gemeinden über die Delegation von Aufgaben
-an die kantonale Amtsstelle
-die Vereinbarung mit der kantonalen Amtsstelle über die Deckung der
-Verwaltungskosten
-
-Dem Regierungsrat obliegt die Behandlung von Aufsichtsbeschwerden,
-welche nicht in die Zuständigkeit der Bundesbehörden fallen.
-3
-
-§ 17
-1
-
-Die Tripartite Kommission kann als Konsultativorgan beigezogen werden:
-
-a)
-8
-
-Tripartite Kommission
-für den Erlass von Richtlinien
-
-Kanton Schaffhausen
-b)
-c)
-d)
-e)
-f)
-
-bei grundsätzlichen oder schwierigen Entscheiden
-bei der Zuteilung der bewilligten Mittel gemäss Art. 21 des Gesetzes
-an kollektive Massnahmen gemäss Art. 4 oder an Anstellungsprogramme gemäss Art. 5 des Gesetzes
-bei kollektiven Massnahmen, die Kosten von mehr als Fr. 50'000.00
-Franken verursachen
-bei der Festlegung der Voraussetzungen, der Art und des Umfangs
-sowie der Bedingungen bei Anstellungsprogrammen
-beim Entscheid, welche Anstellungsprogramme in welchem Umfange
-unterstützt werden
-
-§ 18
-1
-
-837.101
-
-Geschäftsjahr
-
-Als Geschäftsjahr gilt das Kalenderjahr.
-
-§ 19 *
-
-…
-
-§ 20 *
-
-Auskunfts- und Schweigepflicht
-
-Organe, die mit der Durchführung, der Kontrolle oder der Beaufsichtigung
-des Gesetzes betraut sind, dürfen Daten nach Massgabe von Art. 97a AVIG
-bekannt geben.
-1
-
-Im Übrigen gelten die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) 1) sowie des AVIG betreffend Auskunfts- und Schweigepflicht.
-2
-
-3 Finanzierung
-§ 21
-
-Kostenverteiler
-
-Die Beiträge des Kantons und der Gemeinden an den Sozialfonds werden
-von der AHV-Ausgleichskasse im Rahmen des Budgets jährlich im voraus
-bestimmt. Die Berechnung erfolgt gemäss Art. 18 und 19 des Gesetzes. Die
-Beiträge des Kantons und der Gemeinden sollen dabei je einem Sechstel
-der voraussichtlichen Beiträge der Arbeitgeberinnen und Arbeitgeber sowie
-Arbeitnehmerinnen und Arbeitnehmer entsprechen.
-1
-
-1)
-
-SR 830.1.
-
-9
-
-837.101
-
-Kanton Schaffhausen
-
-Die AHV-Ausgleichskasse orientiert Kanton und Gemeinden rechtzeitig
-über die Beiträge für das folgende Jahr. Sie stellt dem Kanton und den
-Gemeinden jeweils im zweiten Quartal Rechnung für die Beiträge des laufenden Jahres.
-2
-
-§ 22
-
-Beitragsbezug
-
-Bei den Arbeitgeberinnen und Arbeitgebern, die mit der kantonalen AHVAusgleichskasse abrechnen, erfolgt der Beitragsbezug gemäss den Bestimmungen des Gesetzes über die Alters- und Hinterlassenenversicherung
-(AHVG).
-1
-
-Bei den übrigen Arbeitgeberinnen und Arbeitgebern wird die massgebende
-Lohnsumme am Ende des Jahres erhoben und der Beitrag zu Anfang des
-folgenden Jahres in Rechnung gestellt. Die zu erwartenden Beiträge werden
-in der Jahresrechnung berücksichtigt, für die sie geschuldet sind.
-2
-
-Die AHV-Ausgleichskasse kann AHV-Verbandsausgleichskassen den Beitragsbezug für deren Mitglieder übertragen.
-3
-
-Soweit nichts anderes bestimmt ist, gilt für den Bereich der Beiträge die
-AHV-Gesetzgebung sinngemäss.
-4
-
-4 Schlussbestimmungen
-§ 23–24 * …
-§ 25
-
-Inkrafttreten
-
-Diese Verordnung tritt unter dem Vorbehalt der Genehmigung durch den
-Bund2) rückwirkend auf den 1. Oktober 1997 in Kraft. Sie ist im Amtsblatt zu
-veröffentlichen3) und in die kantonale Gesetzessammlung aufzunehmen.
-1
-
-Sie ersetzt die Verordnung des Regierungsrates des Kantons Schaffhausen zum Gesetz über die Arbeitslosenversicherung, Arbeitslosenfürsorge
-und über Präventivmassnahmen vom 28. November 1983.
-2
-
-Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am 5. November
-1997.
-3)
-Amtsblatt 1997, S. 1343.
-2)
-
-10
-
-Kanton Schaffhausen
-
-837.101
-
-A1 Anhang 1: Einkommens- und Vermögenspositionen zur
-Bestimung des anrechenbaren Einkommens sowie des
-anrechenbaren Teils des Vermögens *
-§ A1-1 *
-Einkommens- und Vermögenspositionen zur Bestimung des anrechenbaren Einkommens sowie des anrechenbaren Teils des Vermögens:
-1
-
-1.
-
-2.
-
-3.
-
-Einkommen
-1.01 Einkommen aus unselbständigem Erwerb
-1.02 Einkommen aus selbständigem Erwerb
-1.03 Einkommen aus Nebenerwerb
-1.04 Taggelder der Arbeitslosenkasse/Arbeitslosenhilfe
-1.05 Ersatzeinkommen (Taggelder aus Invaliden-, Kranken-, Unfallund Hafpflichtversicherungen, Erwerbsausfallentschädigungen
-/ Ergänzungsleistungen / Mutterschaftsentschädigungen
-1.06 Pensionen / Renten (Pensionen / Alters- und Hinterbliebenenrenten / Leibrenten, Invalidenrenten und Renten aus Versicherungsvetrag / SUVA-Renten
-1.07 Kantonale Sozialzulagen (Erwerbsersatzleistungen für Eltern,
-Krankenkassenprämienverbilligungen)
-1.08 Allimenten / Unterhaltsbeiträge
-1.09 Kinder- / Ausbildungszulagen
-1.10 Zinserträge (Sparhefte / Wertschriften / Kapitalanlagen)
-1.11 Erbschaften
-1.12 Einkommen aus Grundeigentum (Eigenmietwert bei Wohneigentum/Liegenschaftserträge)
-1.13 Übriges Einkommen (Toto-Lottogewinne / Lotteriegewinne)
-Abzüge Einkommen
-2.01 Familienrechtliche Unterhaltsbeiträge (Alimente etc., Entschädigungen an den getrennt lebenden Ehepartner)
-2.02 Schuldzinsen / dauernde Lasten (Hypothekarzinsen, Gebäudeunterhaltskosten)
-Vermögen
-3.01 Sparguthaben (Sparhefte, Postkontoguthaben, Bargeld /
-Gold / Edelmetalle, sonstige Kapitalanlagen)
-3.02 Rückkaufsfähige Lebens- und Rentenversicherungen
-3.03 Sonstige Vermögenswerte (z.B. unverteilte Erbschaften)
-3.04 Grundeigentum/Liegenschaften (In- und Ausland)
-11
-
-837.101
-4.
-
-12
-
-Kanton Schaffhausen
-
-Abzüge Vermögen
-4.01 Grundpfandschulden / Hypothekarschulden
-
-837.101
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-07.10.1997
-
-01.10.1997
-
-Erlass
-
-Erstfassung
+- 1. Einkommen
+  -  Einkommen aus unselbständigem Erwerb
+  -  Einkommen aus selbständigem Erwerb
+  -  Einkommen aus Nebenerwerb
+  -  Taggelder der Arbeitslosenkasse/Arbeitslosenhilfe
+  -  Ersatzeinkommen (Taggelder aus Invaliden-, Kranken-, Unfall- und Hafpflichtversicherungen, Erwerbsausfallentschädigungen / Ergänzungsleistungen / Mutterschaftsentschädigungen
+  -  Pensionen / Renten (Pensionen / Alters- und Hinterbliebenenrenten / Leibrenten, Invalidenrenten und Renten aus Versicherungsvetrag / SUVA-Renten
+  -  Kantonale Sozialzulagen (Erwerbsersatzleistungen für Eltern, Krankenkassenprämienverbilligungen)
+  -  Allimenten / Unterhaltsbeiträge
+  -  Kinder- / Ausbildungszulagen
+  -  Zinserträge (Sparhefte / Wertschriften / Kapitalanlagen)
+  -  Erbschaften
+  -  Einkommen aus Grundeigentum (Eigenmietwert bei Wohneigentum/Liegenschaftserträge)
+  -  Übriges Einkommen (Toto-Lottogewinne / Lotteriegewinne)
+- 2. Abzüge Einkommen
+  -  Familienrechtliche Unterhaltsbeiträge (Alimente etc., Entschädigungen an den getrennt lebenden Ehepartner)
+  -  Schuldzinsen / dauernde Lasten (Hypothekarzinsen, Gebäudeunterhaltskosten)
+- 3. Vermögen
+  -  Sparguthaben (Sparhefte, Postkontoguthaben, Bargeld / Gold / Edelmetalle, sonstige Kapitalanlagen)
+  -  Rückkaufsfähige Lebens- und Rentenversicherungen
+  -  Sonstige Vermögenswerte (z.B. unverteilte Erbschaften)
+  -  Grundeigentum/Liegenschaften (In- und Ausland)
+- 4. Abzüge Vermögen
+  -  Grundpfandschulden / Hypothekarschulden
 
 Abl. 1997, S. 1343
 
-14.12.1999
-
-01.01.2000
-
-§ 1 Abs. 4
-
-geändert
-
-Abl. 1999, S. 1833
-
-14.12.1999
-
-01.01.2000
-
-§ 2 Abs. 3
-
-geändert
-
-Abl. 1999, S. 1833
-
-14.12.1999
-
-01.01.2000
-
-§ 4 Abs. 5
-
-geändert
-
-Abl. 1999, S. 1833
-
-14.12.1999
-
-01.01.2000
-
-§ 7 Abs. 2
-
-geändert
-
-Abl. 1999, S. 1833
-
-14.12.1999
-
-01.01.2000
-
-§ 8 Abs. 2
-
-geändert
-
-Abl. 1999, S. 1833
-
-14.12.1999
-
-01.01.2000
-
-§ 8 Abs. 4
-
-geändert
-
-Abl. 1999, S. 1833
-
-14.12.1999
-
-01.01.2000
-
-§ 13 Abs. 1, d)
-
-geändert
-
-Abl. 1999, S. 1833
-
-14.12.1999
-
-01.01.2000
-
-§ 13 Abs. 2
-
-geändert
-
-Abl. 1999, S. 1833
-
-14.12.1999
-
-01.01.2000
-
-§ 14 Abs. 1
-
-geändert
-
-Abl. 1999, S. 1833
-
-14.12.1999
-
-01.01.2000
-
-§ 14 Abs. 2
-
-geändert
-
-Abl. 1999, S. 1833
-
-14.12.1999
-
-01.01.2000
-
-§ 14 Abs. 4
-
-geändert
-
-Abl. 1999, S. 1833
-
-14.12.1999
-
-01.01.2000
-
-§ 15 Abs. 1
-
-geändert
-
-Abl. 1999, S. 1833
-
-14.12.1999
-
-01.01.2000
-
-§ 23
-
-aufgehoben
-
-Abl. 1999, S. 1833
-
-05.07.2011
-
-01.08.2011
-
-§ 1 Abs. 1
-
-geändert
-
-Abl. 2011, S. 899
-
-05.07.2011
-
-01.08.2011
-
-§ 2a
-
-eingefügt
-
-Abl. 2011, S. 899
-
-05.07.2011
-
-01.08.2011
-
-§ 4 Abs. 1
-
-geändert
-
-Abl. 2011, S. 899
-
-05.07.2011
-
-01.08.2011
-
-§5
-
-totalrevidiert
-
-Abl. 2011, S. 899
-
-05.07.2011
-
-01.08.2011
-
-§ 5a
-
-eingefügt
-
-Abl. 2011, S. 899
-
-05.07.2011
-
-01.08.2011
-
-§ 6 Abs. 2
-
-geändert
-
-Abl. 2011, S. 899
-
-05.07.2011
-
-01.08.2011
-
-§ 6 Abs. 3
-
-aufgehoben
-
-Abl. 2011, S. 899
-
-05.07.2011
-
-01.08.2011
-
-§ 15 Abs. 3
-
-geändert
-
-Abl. 2011, S. 899
-
-05.07.2011
-
-01.08.2011
-
-§ 19
-
-aufgehoben
-
-Abl. 2011, S. 899
-
-05.07.2011
-
-01.08.2011
-
-§ 20
-
-totalrevidiert
-
-Abl. 2011, S. 899
-
-05.07.2011
-
-01.08.2011
-
-§ 24
-
-aufgehoben
-
-Abl. 2011, S. 899
-
-05.07.2011
-
-01.08.2011
-
-Titel A1
-
-eingefügt
-
-Abl. 2011, S. 899
-
-05.07.2011
-
-01.08.2011
-
-§ A1-1
-
-eingefügt
-
-Abl. 2011, S. 899
-
-13
-
-837.101
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-07.10.1997
-
-01.10.1997
-
-Erstfassung
-
-Abl. 1997, S. 1343
-
-§ 1 Abs. 1
-
-05.07.2011
-
-01.08.2011
-
-geändert
-
-Abl. 2011, S. 899
-
-§ 1 Abs. 4
-
-14.12.1999
-
-01.01.2000
-
-geändert
-
-Abl. 1999, S. 1833
-
-§ 2 Abs. 3
-
-14.12.1999
-
-01.01.2000
-
-geändert
-
-Abl. 1999, S. 1833
-
-§ 2a
-
-05.07.2011
-
-01.08.2011
-
-eingefügt
-
-Abl. 2011, S. 899
-
-§ 4 Abs. 1
-
-05.07.2011
-
-01.08.2011
-
-geändert
-
-Abl. 2011, S. 899
-
-§ 4 Abs. 5
-
-14.12.1999
-
-01.01.2000
-
-geändert
-
-Abl. 1999, S. 1833
-
-§5
-
-05.07.2011
-
-01.08.2011
-
-totalrevidiert
-
-Abl. 2011, S. 899
-
-§ 5a
-
-05.07.2011
-
-01.08.2011
-
-eingefügt
-
-Abl. 2011, S. 899
-
-§ 6 Abs. 2
-
-05.07.2011
-
-01.08.2011
-
-geändert
-
-Abl. 2011, S. 899
-
-§ 6 Abs. 3
-
-05.07.2011
-
-01.08.2011
-
-aufgehoben
-
-Abl. 2011, S. 899
-
-§ 7 Abs. 2
-
-14.12.1999
-
-01.01.2000
-
-geändert
-
-Abl. 1999, S. 1833
-
-§ 8 Abs. 2
-
-14.12.1999
-
-01.01.2000
-
-geändert
-
-Abl. 1999, S. 1833
-
-§ 8 Abs. 4
-
-14.12.1999
-
-01.01.2000
-
-geändert
-
-Abl. 1999, S. 1833
-
-§ 13 Abs. 1, d)
-
-14.12.1999
-
-01.01.2000
-
-geändert
-
-Abl. 1999, S. 1833
-
-§ 13 Abs. 2
-
-14.12.1999
-
-01.01.2000
-
-geändert
-
-Abl. 1999, S. 1833
-
-§ 14 Abs. 1
-
-14.12.1999
-
-01.01.2000
-
-geändert
-
-Abl. 1999, S. 1833
-
-§ 14 Abs. 2
-
-14.12.1999
-
-01.01.2000
-
-geändert
-
-Abl. 1999, S. 1833
-
-§ 14 Abs. 4
-
-14.12.1999
-
-01.01.2000
-
-geändert
-
-Abl. 1999, S. 1833
-
-§ 15 Abs. 1
-
-14.12.1999
-
-01.01.2000
-
-geändert
-
-Abl. 1999, S. 1833
-
-§ 15 Abs. 3
-
-05.07.2011
-
-01.08.2011
-
-geändert
-
-Abl. 2011, S. 899
-
-§ 19
-
-05.07.2011
-
-01.08.2011
-
-aufgehoben
-
-Abl. 2011, S. 899
-
-§ 20
-
-05.07.2011
-
-01.08.2011
-
-totalrevidiert
-
-Abl. 2011, S. 899
-
-§ 23
-
-14.12.1999
-
-01.01.2000
-
-aufgehoben
-
-Abl. 1999, S. 1833
-
-§ 24
-
-05.07.2011
-
-01.08.2011
-
-aufgehoben
-
-Abl. 2011, S. 899
-
-Titel A1
-
-05.07.2011
-
-01.08.2011
-
-eingefügt
-
-Abl. 2011, S. 899
-
-§ A1-1
-
-05.07.2011
-
-01.08.2011
-
-eingefügt
-
-Abl. 2011, S. 899
-
-14
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 07.10.1997 | 01.10.1997 | Erlass | Erstfassung | Abl. 1997, S. 1343 |
+| 14.12.1999 | 01.01.2000 | § 1 Abs. 4 | geändert | Abl. 1999, S. 1833 |
+| 14.12.1999 | 01.01.2000 | § 2 Abs. 3 | geändert | Abl. 1999, S. 1833 |
+| 14.12.1999 | 01.01.2000 | § 4 Abs. 5 | geändert | Abl. 1999, S. 1833 |
+| 14.12.1999 | 01.01.2000 | § 7 Abs. 2 | geändert | Abl. 1999, S. 1833 |
+| 14.12.1999 | 01.01.2000 | § 8 Abs. 2 | geändert | Abl. 1999, S. 1833 |
+| 14.12.1999 | 01.01.2000 | § 8 Abs. 4 | geändert | Abl. 1999, S. 1833 |
+| 14.12.1999 | 01.01.2000 | § 13 Abs. 1, d) | geändert | Abl. 1999, S. 1833 |
+| 14.12.1999 | 01.01.2000 | § 13 Abs. 2 | geändert | Abl. 1999, S. 1833 |
+| 14.12.1999 | 01.01.2000 | § 14 Abs. 1 | geändert | Abl. 1999, S. 1833 |
+| 14.12.1999 | 01.01.2000 | § 14 Abs. 2 | geändert | Abl. 1999, S. 1833 |
+| 14.12.1999 | 01.01.2000 | § 14 Abs. 4 | geändert | Abl. 1999, S. 1833 |
+| 14.12.1999 | 01.01.2000 | § 15 Abs. 1 | geändert | Abl. 1999, S. 1833 |
+| 14.12.1999 | 01.01.2000 | § 23 | aufgehoben | Abl. 1999, S. 1833 |
+| 05.07.2011 | 01.08.2011 | § 1 Abs. 1 | geändert | Abl. 2011, S. 899 |
+| 05.07.2011 | 01.08.2011 | § 2a | eingefügt | Abl. 2011, S. 899 |
+| 05.07.2011 | 01.08.2011 | § 4 Abs. 1 | geändert | Abl. 2011, S. 899 |
+| 05.07.2011 | 01.08.2011 | § 5 | totalrevidiert | Abl. 2011, S. 899 |
+| 05.07.2011 | 01.08.2011 | § 5a | eingefügt | Abl. 2011, S. 899 |
+| 05.07.2011 | 01.08.2011 | § 6 Abs. 2 | geändert | Abl. 2011, S. 899 |
+| 05.07.2011 | 01.08.2011 | § 6 Abs. 3 | aufgehoben | Abl. 2011, S. 899 |
+| 05.07.2011 | 01.08.2011 | § 15 Abs. 3 | geändert | Abl. 2011, S. 899 |
+| 05.07.2011 | 01.08.2011 | § 19 | aufgehoben | Abl. 2011, S. 899 |
+| 05.07.2011 | 01.08.2011 | § 20 | totalrevidiert | Abl. 2011, S. 899 |
+| 05.07.2011 | 01.08.2011 | § 24 | aufgehoben | Abl. 2011, S. 899 |
+| 05.07.2011 | 01.08.2011 | Titel A1 | eingefügt | Abl. 2011, S. 899 |
+| 05.07.2011 | 01.08.2011 | § A1-1 | eingefügt | Abl. 2011, S. 899 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 1 | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 2 | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 2, a) | aufgehoben | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 2, b) | aufgehoben | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 2, c) | aufgehoben | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 3, a) | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 3, b) | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 3, c) | aufgehoben | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 3<sup>bis</sup> | eingefügt | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 4 | geändert | 2026-08 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.10.1997 | 01.10.1997 | Erstfassung | Abl. 1997, S. 1343 |
+| § 1 Abs. 1 | 05.07.2011 | 01.08.2011 | geändert | Abl. 2011, S. 899 |
+| § 1 Abs. 4 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 2 Abs. 3 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 2a | 05.07.2011 | 01.08.2011 | eingefügt | Abl. 2011, S. 899 |
+| § 4 Abs. 1 | 05.07.2011 | 01.08.2011 | geändert | Abl. 2011, S. 899 |
+| § 4 Abs. 5 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 5 | 05.07.2011 | 01.08.2011 | totalrevidiert | Abl. 2011, S. 899 |
+| § 5a | 05.07.2011 | 01.08.2011 | eingefügt | Abl. 2011, S. 899 |
+| § 6 Abs. 2 | 05.07.2011 | 01.08.2011 | geändert | Abl. 2011, S. 899 |
+| § 6 Abs. 3 | 05.07.2011 | 01.08.2011 | aufgehoben | Abl. 2011, S. 899 |
+| § 7 Abs. 2 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 8 Abs. 2 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 8 Abs. 4 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 13 Abs. 1, d) | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 13 Abs. 2 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 14 Abs. 1 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 14 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 14 Abs. 2 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 14 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 14 Abs. 2, a) | 28.04.2026 | 01.08.2026 | aufgehoben | 2026-08 |
+| § 14 Abs. 2, b) | 28.04.2026 | 01.08.2026 | aufgehoben | 2026-08 |
+| § 14 Abs. 2, c) | 28.04.2026 | 01.08.2026 | aufgehoben | 2026-08 |
+| § 14 Abs. 3, a) | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 14 Abs. 3, b) | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 14 Abs. 3, c) | 28.04.2026 | 01.08.2026 | aufgehoben | 2026-08 |
+| § 14 Abs. 3<sup>bis</sup> | 28.04.2026 | 01.08.2026 | eingefügt | 2026-08 |
+| § 14 Abs. 4 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 14 Abs. 4 | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 15 Abs. 1 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 15 Abs. 3 | 05.07.2011 | 01.08.2011 | geändert | Abl. 2011, S. 899 |
+| § 19 | 05.07.2011 | 01.08.2011 | aufgehoben | Abl. 2011, S. 899 |
+| § 20 | 05.07.2011 | 01.08.2011 | totalrevidiert | Abl. 2011, S. 899 |
+| § 23 | 14.12.1999 | 01.01.2000 | aufgehoben | Abl. 1999, S. 1833 |
+| § 24 | 05.07.2011 | 01.08.2011 | aufgehoben | Abl. 2011, S. 899 |
+| Titel A1 | 05.07.2011 | 01.08.2011 | eingefügt | Abl. 2011, S. 899 |
+| § A1-1 | 05.07.2011 | 01.08.2011 | eingefügt | Abl. 2011, S. 899 |
+
+[^1]: SR 830.1.
+[^2]: Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am 5. November 1997.
+[^3]: Amtsblatt 1997, S. 1343.
