@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2023-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/4130/show_as_json"
+version: "2026-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/4836/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.08.2023)
+vom 06.06.2006 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -257,11 +257,11 @@ beschliesst:
 
 <sup>1</sup> Für die Schulen mit Berufsmaturitätsangebot gilt das Reglement über die Berufsmaturität vom 2. Juli 2013[^6].
 
-###### § 26a \* Wirtschaftsmittelschulen
+###### § 26a \* Wirtschaftsmittelschule \*
 
-<sup>1</sup> Die Ausbildung an den Wirtschaftsmittelschulen führt zum eidgenössischen Fähigkeitszeugnis Kaufmann / Kauffrau mit integrierter Berufsmaturität. Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss ohne Berufsmaturität bewilligen.
+<sup>1</sup> Die Ausbildung an der Wirtschaftsmittelschule führt zum eidgenössischen Fähigkeitszeugnis Kaufmann / Kauffrau mit integrierter Berufsmaturität. Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss ohne Berufsmaturität bewilligen. \*
 
-<sup>2</sup> Die Ausbildung an Wirtschaftsmittelschulen dauert vier Jahre. Während des vierten Ausbildungsjahres wird als Voraussetzung für die Zulassung zum Qualifikationsverfahren ein zwölfmonatiges Praktikum absolviert.
+<sup>2</sup> Die Ausbildung an der Wirtschaftsmittelschule dauert vier Jahre. Während des vierten Ausbildungsjahres wird als Voraussetzung für die Zulassung zum Qualifikationsverfahren ein zwölfmonatiges Praktikum absolviert. \*
 
 ###### § 26b \* Gesundheitsmittelschule
 
@@ -283,7 +283,7 @@ beschliesst:
 
 ###### § 26d \* Lehrpläne und Wochenstundentafeln
 
-<sup>1</sup> An Wirtschaftsmittelschulen, an der Gesundheitsmittelschule, an der Informatikmittelschule sowie in der Fachklasse Grafik richten sich die Lehrpläne und Wochenstundentafeln nach den Vorgaben des Bundes. Über zusätzliche Fächerangebote entscheidet auf Antrag der Schule die Dienststelle Berufs- und Weiterbildung. \*
+<sup>1</sup> An der Wirtschaftsmittelschule, an der Gesundheitsmittelschule, an der Informatikmittelschule sowie in der Fachklasse Grafik richten sich die Lehrpläne und Wochenstundentafeln nach den Vorgaben des Bundes. Über zusätzliche Fächerangebote entscheidet auf Antrag der Schule die Dienststelle Berufs- und Weiterbildung. \*
 
 ###### § 27 \* Fachmittelschulen
 
@@ -313,7 +313,7 @@ beschliesst:
 
 <sup>2</sup> Lernende mit Lehrvertrag haben den Unterricht an jener Berufsfachschule zu besuchen, welcher der Beruf zugewiesen ist. Über Ausnahmen entscheidet im Einzelfall die Dienststelle Berufs- und Weiterbildung nach Rücksprache mit den betroffenen Schulleitungen und den Anbietern der Bildung in beruflicher Praxis.
 
-<sup>3</sup> Lernende der Wirtschaftsmittelschulen und der Fachmittelschulen können von der zuständigen Dienststelle einem Schulstandort mit einem entsprechenden Schulangebot zugeteilt werden. \*
+<sup>3</sup> Lernende der Fachmittelschulen können von der zuständigen Dienststelle einem Schulstandort mit einem entsprechenden Schulangebot zugeteilt werden. \*
 
 ###### § 31 Ausserkantonale Lernende
 
@@ -855,15 +855,20 @@ G 2006 116
 | § 25 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 26 | 02.07.2013 | 01.08.2013 | geändert | G 2013 296 |
 | § 26a | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
+| § 26a | 02.04.2026 | 01.08.2026 | Titel geändert | G 2026-021 |
+| § 26a Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 26a Abs. 2 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
 | § 26b | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 26c | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 26c<sup>bis</sup> | 14.02.2017 | 01.03.2017 | eingefügt | G 2017-041 |
 | § 26d | 13.11.2012 | 01.08.2010 | eingefügt | G 2012 272 |
 | § 26d Abs. 1 | 14.02.2017 | 01.03.2017 | geändert | G 2017-041 |
+| § 26d Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
 | § 27 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 28 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 29 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 30 Abs. 3 | 27.06.2017 | 01.08.2017 | eingefügt | G 2017-072 |
+| § 30 Abs. 3 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
 | § 32 Abs. 3 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 32a | 27.02.2018 | 01.08.2018 | eingefügt | G 2018-017 |
 | § 37 Abs. 2 | 27.09.2011 | 01.01.2012 | aufgehoben | G 2011 276 |
@@ -1039,6 +1044,11 @@ G 2006 116
 | 13.06.2023 | 01.08.2023 | § 22a Abs. 3, Tabelle, "I" | aufgehoben | G 2023-058 |
 | 13.06.2023 | 01.08.2023 | § 22a Abs. 3, Tabelle, "II" | aufgehoben | G 2023-058 |
 | 13.06.2023 | 01.08.2023 | § 22a Abs. 3, Tabelle, "III" | aufgehoben | G 2023-058 |
+| 02.04.2026 | 01.08.2026 | § 26a | Titel geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 26a Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 26a Abs. 2 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 26d Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 30 Abs. 3 | geändert | G 2026-021 |
 
 [^1]: SRL Nr. 430
 [^2]: SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
