@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.250"
 title: "Dekret über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2020-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/3714/show_as_json"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/3951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Dekret<br>über die Beteiligung der Gemeinden am Personalaufwand der Volksschule
 
 (Gemeindebeteiligungsdekret, GbD)
 
-Vom 22.02.2005 (Stand 01.08.2020)
+Vom 22.02.2005 (Stand 01.08.2026)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf § 66 Abs. 2 und 3 des Schulgesetzes vom 17. März 1981[^1],
+gestützt auf § 100 Abs. 1 und 2 des Volksschulgesetzes (VSG) vom 23. September 2025[^1], \*
 
 beschliesst:
 
@@ -135,6 +135,7 @@ i.V. Meier
 | 07.01.2020 | 01.08.2020 | § 2 Abs. 4 | geändert | 2020/9-04 |
 | 07.01.2020 | 01.08.2020 | § 5 Abs. 2 | geändert | 2020/9-04 |
 | 07.01.2020 | 01.08.2020 | § 5 Abs. 3 | eingefügt | 2020/9-04 |
+| 23.09.2025 | 01.08.2026 | Ingress | geändert | 2026/05-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -142,6 +143,7 @@ i.V. Meier
 |---|---|---|---|---|
 | Erlass | 22.02.2005 | 01.01.2006 | Erstfassung | 2005 S. 584 |
 | Erlasstitel | 12.01.2010 | 01.01.2010 | geändert | 2010 S.26 |
+| Ingress | 23.09.2025 | 01.08.2026 | geändert | 2026/05-03 |
 | § 1 Abs. 1, lit. a) | 12.01.2010 | 01.01.2010 | geändert | 2010 S.26 |
 | § 1 Abs. 1, lit. c) | 13.09.2016 | 01.01.2017 | geändert | 2016/7-14 |
 | § 1 Abs. 1, lit. d) | 01.06.2010 | 01.01.2011 | geändert | 2010/5-10 |
@@ -176,7 +178,7 @@ i.V. Meier
 | § 5 Abs. 3 | 07.01.2020 | 01.08.2020 | eingefügt | 2020/9-04 |
 | § 7 | 12.01.2010 | 01.01.2010 | aufgehoben | 2010 S.26 |
 
-[^1]: SAR 401.100
+[^1]: SAR 421.100
 [^2]: SAR 411.210
 [^3]: AGS 2004 S. 197 (SAR 411.210)
 [^4]: RRB vom 16. November 2005 (AGS 2005 S. 589)
