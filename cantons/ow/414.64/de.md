@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.64"
 title: "Leistungsvereinbarung mit der Schweizerischen Sportmittelschule Engelberg AG"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/253050/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261446/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13570"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Leistungsvereinbarung
 mit der Schweizerischen Sportmittelschule
 Engelberg AG
-vom 26. September 2017 (Stand 1. August 2018)
+vom 26. September 2017 (Stand 1. August 2026)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Ziffer 2 des Kantonsratsbeschlusses über die Genehmigung
 der Vereinbarung über die Aufnahme von Schülern aus dem Kanton Obwalden in die Schweizerische Sportmittelschule Engelberg vom 6. Juni
@@ -119,10 +119,9 @@ Höhe des Kantonsbeitrags 2 ist die Differenz zwischen dem
 Kantonsbeitrag an die Schülerinnen und Schüler der Stiftsschule 5)
 und dem Jahrestarif der Hochbegabtenvereinbarung sowie dem
 Schulgeld gemäss dem für die Kantonsschule Sarnen geltenden Ansatz;
-c.
-der Anzahl Lernenden in der Berufsbildung für die der Bund einen
+c. * der Anzahl Lernenden in der Berufsbildung für die der Bund einen
 Beitrag entrichtet. Die Höhe des Kantonsbeitrags 2 beträgt Fr.
-1 900.–.
+4 000.–.
 3
 
 Die Kantonsbeiträge werden unter dem Vorbehalt der jeweiligen Budgetgenehmigung durch den Kantonsrat ausbezahlt.
@@ -203,19 +202,21 @@ Inkrafttreten
 
 Element
 
+26.09.2017
+10.06.2025
+
+01.08.2018
+01.08.2026
+
+Erlass
+Erstfassung
+Art. 5 Abs. 2, c. geändert
+
 Änderung
 
 Fundstelle
-
-26.09.2017
-
-01.08.2018
-
-Erlass
-
-Erstfassung
-
 OGS 2017, 48
+OGS 2025, 29
 
 5
 
@@ -226,23 +227,26 @@ Element
 
 Beschluss
 
+Erlass
+26.09.2017
+Art. 5 Abs. 2, c. 10.06.2025
+
+6
+
 Inkrafttreten
 
 Änderung
 
 Fundstelle
 
-Erlass
-
-26.09.2017
-
 01.08.2018
+01.08.2026
 
 Erstfassung
+geändert
 
 OGS 2017, 48
-
-6
+OGS 2025, 29
 
 414.64
 Kantonsratsbeschluss
