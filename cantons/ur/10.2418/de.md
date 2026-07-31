@@ -1,568 +1,180 @@
 ---
 jurisdiction: "UR"
 number: "10.2418"
-title: "Reglement über die Beurteilung und die Promotion an der Kantonalen Mittelschule Uri"
+title: "Reglement über die Promotion an der Kantonalen Mittelschule Uri"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/256662/de"
+version: "2026-08-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.2418/versions/1156/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18004"
-format: "pdf"
+format: "lexwork"
 ---
 
 10.2418
 
-Kanton Uri
+Reglement<br>über die Promotion an der Kantonalen Mittelschule Uri
 
-Reglement
-über die Beurteilung und die Promotion an
-der Kantonalen Mittelschule Uri *
-(PRR)
-Vom 30. Juni 2004 (Stand 1. August 2022)
-Der Erziehungsrat und der Mittelschulrat des Kantons Uri,
-gestützt auf Artikel 27 der Schulverordnung (RB 10.1115) und Artikel 17 der
-Verordnung vom 5. April 2001 über die Kantonale Mittelschule Uri (Mittelschulverordnung, RB 10.2401),
-beschliessen:
+(Promotionsreglement, PromR)
 
-1 Allgemeine Bestimmungen
-Artikel 1
+Vom 01.07.2026 (Stand 01.08.2026)
 
-Gegenstand
+Der Mittelschulrat des Kantons Uri,
 
-Dieses Reglement regelt die Beurteilung und die Promotion der Schülerinnen und Schüler des Gymnasiums der Kantonalen Mittelschule Uri. *
-1
+gestützt auf Artikel 17 der Mittelschulverordnung vom 5. April 2000 (RB 10.2401),
 
-Artikel 2
-1
+beschliesst:
 
-Begriffe
+# 1 Allgemeine Bestimmungen
 
-Die Beurteilung umfasst das Beurteilungsgespräch und das Zeugnis.
+###### Artikel 1 Geltungsbereich
 
-Das Beurteilungsgespräch informiert die Eltern und die Schülerin oder den
-Schüler über den Lernstand und die Lernfortschritte in den einzelnen Fächern.
-2
+<sup>1</sup> Dieses Reglement regelt die Leistungsbeurteilung und die Promotion an der Kantonalen Mittelschule Uri.
 
-3
+<sup>2</sup> Für die 6. Klasse, die Maturitätsnoten und das Maturitätszeugnis bleiben die Bestimmungen des Reglements über die Maturitätsprüfungen an der Kantonalen Mittelschule Uri (RB 10.2414) vorbehalten.
 
-Das Zeugnis orientiert über den Lernstand in den einzelnen Fächern.
+###### Artikel 2 Begriffe
 
-4
+<sup>1</sup> Der Promotionsentscheid legt fest, ob eine Schülerin oder ein Schüler promoviert, eine Klassenstufe wiederholt oder das Schulverhältnis beendet wird.
 
-Unter Promotion wird der Aufstieg in die nächsthöhere Klasse verstanden.
+<sup>2</sup> Promotion bezeichnet das Ergebnis eines Promotionsentscheids, wonach eine Schülerin oder ein Schüler berechtigt ist, in die nächste Klassenstufe aufzusteigen.
 
-1
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Repetition bezeichnet das Ergebnis eines Promotionsentscheids, wonach eine Schülerin oder ein Schüler eine Klassenstufe wiederholen kann. Die Wiederholung ist der Vollzug dieses Ergebnisses durch die Schülerin oder den Schüler.
 
-10.2418
+<sup>4</sup> Beendigung des Schulverhältnisses bezeichnet das Ergebnis eines Promotionsentscheids, der zum Austritt aus der Schule führt.
 
-Kanton Uri
+<sup>5</sup> Die Promotionskonferenz ist das für den Promotionsentscheid zuständige Organ. Sie tritt am Ende des Schuljahres zur Beschlussfassung zusammen.
 
-2 Beurteilungsgespräch
-Artikel 3
+<sup>6</sup> Die Gesamtbeurteilung ist die Beurteilung der schulischen Leistungen einer Schülerin oder eines Schülers unter Einbezug der Noten in den Promotionsfächern sowie der Einschätzung der unterrichtenden Lehrpersonen hinsichtlich der weiteren schulischen Entwicklung.
 
-Durchführung
+# 2 Beurteilung
 
-In der 1. und 2. Klasse des Gymnasiums führt die Klassenlehrperson jährlich mit allen Schülerinnen und Schülern und den Eltern ein Beurteilungsgespräch durch.
-1
+###### Artikel 3 Information
 
-Ab der 3. Klasse des Gymnasiums führt die Klassenlehrperson jährlich mit
-allen Schülerinnen und Schülern ein Beurteilungsgespräch durch. Bei Bedarf
-werden die Eltern miteinbezogen. *
-2
+<sup>1</sup> Die Schule informiert die Schülerinnen und Schüler über ihren Leistungsstand mittels Zeugnis und Zwischenzeugnis.
 
-Die Schulleitung erlässt Weisungen zur Durchführung des Beurteilungsgesprächs.
-3
+<sup>2</sup> Die Schule sorgt für eine angemessene Information der Erziehungsberechtigten minderjähriger Schülerinnen und Schüler.
 
-3 Zeugnis
-Artikel 4
+###### Artikel 4 Notengebung
 
-Abgabe
+<sup>1</sup> Für die Leistungen werden folgende ganze und dazwischen liegende halbe Noten erteilt:
 
-Im Gymnasium werden jährlich zwei Zeugnisse abgegeben und zwar ein
-Zwischenzeugnis am Ende des ersten Semesters und ein Jahreszeugnis am
-Ende des Schuljahres. *
-1
+- a) 6 = sehr gut
+- b) 5 = gut
+- c) 4 = genügend
+- d) 3 = ungenügend
+- e) 2 = schwach
+- f) 1 = sehr schwach
 
-Alle Schülerinnen und Schüler des Gymnasiums erhalten am Ende des
-ersten Semesters ein Zwischenzeugnis. *
-2
+<sup>2</sup> In den Fächern, die nicht promotionswirksam sind, kann die Fachschaft bei der Beurteilung der Leistungen auf Noten verzichten. Der Eintrag ins Zeugnis erfolgt durch: «Lernziel erreicht» oder «Lernziel nicht erreicht».
 
-Die Schülerinnen und Schüler der 1. bis 5. Klasse des Gymnasiums erhalten am Ende des Schuljahres ein Jahreszeugnis. *
-3
+###### Artikel 5 Zeugnis
 
-In der 6. Klasse des Gymnasiums sind die Jahresnoten Bestandteil des
-Maturitätszeugnisses. *
-4
+<sup>1</sup> Das Zeugnis enthält:
 
-Bei Austritten während eines Semesters werden in der Regel nur Bestätigungen über den Schulbesuch abgegeben.
-5
+- a) den Promotionsentscheid
+- b) die Angaben über die Leistungen in den einzelnen Fächern
+- c) die Bestätigung über den Besuch des Unterrichts in weiteren Fächern
+- d) den Vermerk über unentschuldigte Absenzen im abgelaufenen Schuljahr
+- e) den Vermerk über einen Ein- und Austritt während des Schuljahrs
+- f) Beschlüsse und allfällige Bemerkungen der Promotionskonferenz und
+- g) die Rechtsmittelbelehrung
 
-Artikel 5
+###### Artikel 6 Zeitpunkt
 
-Noteneintrag
+<sup>1</sup> Die promotionswirksame Beurteilung der Schülerinnen und Schüler erfolgt am Ende des Schuljahrs mittels Zeugnis.
 
-Die Leistungen werden in allen Fächern beurteilt. Die Bewertung der Leistungen und der Eintrag ins Zeugnis erfolgt in ganzen und halben Noten mit
-Ziffern von 6 bis 1. Vorbehalten bleibt Artikel 6.
-1
+<sup>2</sup> Die Erhebung des Leistungsstandes aller Schülerinnen und Schüler mittels Zwischenzeugnis erfolgt am Ende des 1. Semesters jedes Schuljahrs. Das Zwischenzeugnis ist nicht promotionswirksam.
 
-Die Noten des Zwischenzeugnisses sind die auf ganze oder halbe Noten
-gerundeten arithmetischen Mittel aller im Verlauf des ersten Semesters erreichten mündlichen und schriftlichen Leistungen.
-2
+# 3 Promotion
 
-2
+###### Artikel 7 Promotionsfächer
 
-10.2418
+<sup>1</sup> Für die Promotion massgebliche Fächer sind:
 
-Kanton Uri
+- a) in der 1. Klasse: Deutsch, Französisch, Englisch, Mathematik, Natur und Technik, Geschichte, Geografie, Bildende Kunst, Musik
+- b) in der 2. Klasse: Deutsch, Französisch, Englisch, Mathematik, Natur und Technik, Geschichte, Geografie, Bildende Kunst, Musik
+- c) in der 3. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch), Mathematik, Biologie, Chemie, Geschichte, Geografie, Wirtschaft und Recht, Bildende Kunst, Musik, Schwerpunktfach, Sport
+- d) in der 4. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch), Mathematik, Informatik, Physik, Biologie, Chemie, Geschichte, Geografie, Wirtschaft und Recht, Bildende Kunst oder Musik; Schwerpunktfach, Sport
+- e) in der 5. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch), Mathematik, Informatik, Physik, Biologie, Chemie, Geografie, Wirtschaft und Recht, Philosophie, Schwerpunktfach, Ergänzungsfach, Sport
 
-Die Jahresnoten sind die auf ganze oder halbe Noten gerundeten arithmetischen Mittel aller während des ganzen Schuljahres erreichten mündlichen
-und schriftlichen Leistungen.
-3
+###### Artikel 8 Promotionsbedingungen
 
-Eine Beurteilung gilt als genügend, wenn mindestens die Note 4 erreicht
-wird.
-4
+<sup>1</sup> Schülerinnen und Schüler erfüllen die Promotionsbedingungen, wenn:
 
-Artikel 6
+- a) in den Promotionsfächern die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben und
+- b) nicht mehr als drei Noten unter 4 erteilt wurden
 
-Verzicht auf Noten
+###### Artikel 9 Repetition
 
-In den Fächern, die nicht promotionswirksam sind, kann die Lehrperson bei
-der Beurteilung der Leistungen auf Noten verzichten.
-1
+<sup>1</sup> Schülerinnen und Schüler der 1. bis 5. Klasse, die am Ende des Schuljahrs die Promotionsbedingungen nicht erfüllen, wiederholen das Schuljahr, sofern sie ihr Repetitionsrecht für diese Klasse noch nicht ausgeschöpft haben.
 
-Der Eintrag ins Zeugnis erfolgt durch: «Ziel erreicht» oder «Ziel nicht erreicht».
-2
+<sup>2</sup> In der 1. und 2. Klasse besteht ein Repetitionsrecht von einem Schuljahr. Eine Schülerin oder ein Schüler, die oder der bereits die 1. Klasse wiederholt hat, kann die 2. Klasse nicht nochmals wiederholen.
 
-4 Promotion
-Artikel 7
+<sup>3</sup> Schülerinnen und Schüler der 3. bis 5. Klasse haben das Recht, einmal zu repetieren, unabhängig davon, ob sie bereits die 1. oder 2. Klasse wiederholt haben.
 
-Promotionsfächer: Grundsatz
+<sup>4</sup> Bei einer Repetition besteht kein Anspruch auf die erneute Führung sämtlicher bisher besuchter Fächer.
 
-Die Noten in den promotionswirksamen Fächern (Promotionsfächern) entscheiden über den Aufstieg in die nächsthöhere Klasse.
-1
+###### Artikel 10 Freiwillige Repetition
 
-Alle Promotionsfächer haben unabhängig von der Zahl der Wochenstunden die gleiche Gewichtung.
-2
+<sup>1</sup> Schülerinnen und Schüler können bei der Schulleitung einen Antrag auf freiwillige Repetition des Schuljahres stellen, auch wenn sie die Promotionsbedingungen erfüllt haben.
 
-Weicht das Zustandekommen der Noten von den Vorgaben der Prüfungsreglemente ab, entscheidet die Konferenz der Lehrpersonen über die Promotion. *
-3
+<sup>2</sup> Eine freiwillige Repetition ist nur im Rahmen der in Artikel 9 festgelegten Höchstzahl von Wiederholungen zulässig.
 
-Artikel 8
+<sup>3</sup> Die Schulleitung entscheidet über den Antrag unter Berücksichtigung der Gesamtbeurteilung und der weiteren schulischen Entwicklung.
 
-Promotionsfächer: Promotionsfächer in der 1. und 2. Gymnasialklasse
+<sup>4</sup> Bei einer freiwilligen Repetition besteht kein Anspruch auf die erneute Führung sämtlicher bisher besuchter Fächer.
 
-Als Promotionsfächer gelten Deutsch, Französisch, Englisch, Mathematik,
-Geografie, Geschichte, Integrierte Naturlehre, Bildnerisches Gestalten und
-Musik.
-1
+###### Artikel 11 Beendigung des Schulverhältnisses
 
-Nicht promotionswirksam sind Religion-Ethik-Lebenskunde, Sport, Informatik, Technisches Gestalten und Hauswirtschaft. *
-2
+<sup>1</sup> Erreicht eine Schülerin oder ein Schüler nach Ausschöpfung der Repetitionsrechte gemäss Art. 9 die Promotionsbedingungen nicht, wird das Schulverhältnis beendet. Dies gilt auch, wenn die Wiederholung freiwillig erfolgt ist.
 
-3
+# 4 Promotionskonferenz
 
-10.2418
+###### Artikel 12 Zusammensetzung
 
-Kanton Uri
+<sup>1</sup> Die Promotionskonferenz bilden alle Lehrpersonen der Klasse, die promotionswirksame Zeugnisnoten erteilen, die Klassenlehrperson sowie ein Mitglied der Schulleitung.
 
-Artikel 9
+<sup>2</sup> Den Vorsitz führt die Klassenlehrperson, bei deren Abwesenheit ein Mitglied der Schulleitung.
 
-Promotionsfächer: Promotionsfächer in der 3. bis 6. Gymnasialklasse
+###### Artikel 13 Aufgaben
 
-Als Promotionsfächer gelten Deutsch, das gewählte Fach Französisch oder
-Italienisch, Eng-lisch, Philosophie, Mathematik, Physik, Biologie, Chemie,
-Geschichte, Geografie, Wirtschaft und Recht, Bildnerisches Gestalten, Musik, Sport, Raumdarstellung und Informatik (RDI), Informatik, eines der beiden Fächer Bildnerisches Gestalten oder Musik, das Schwerpunktfach und
-das Ergänzungsfach. *
-1
+<sup>1</sup> Die Promotionskonferenz entscheidet abschliessend über:
 
-2
+- a) die Promotion
+- b) die Repetition oder
+- c) die Beendigung des Schulverhältnisses
 
-Nicht promotionswirksam sind Freifächer.
+<sup>2</sup> Die Promotionskonferenz entscheidet auf der Grundlage der von den einzelnen Lehrpersonen erteilten Noten. Sie kann ausnahmsweise von dem sich aus den Noten ergebenden Promotionsentscheid abweichen, wenn ein offensichtlich unbilliges Ergebnis entstünde; der Entscheid ist zu protokollieren.
 
-Artikel 10 *…
-Artikel 11 Promotion
-Die Voraussetzungen für die Promotion sind erfüllt, wenn am Ende des
-Schuljahres in den Promotionsfächern:
-1
+<sup>3</sup> In begründeten Ausnahmefällen kann die Promotionskonferenz zugunsten der Schülerin oder des Schülers von den Bestimmungen der Artikel 8 und 9 abweichen. Dabei trägt sie namentlich ausserordentlichen Belastungssituationen im persönlichen Umfeld und der Prognose der weiteren schulischen Entwicklung Rechnung; der Entscheid ist zu protokollieren.
 
-a)
-b) *
+###### Artikel 14 Stimmrecht
 
-die doppelte Summe aller Notenabweichungen von 4 nach unten
-nicht grösser ist als die Summe aller Notenabweichungen von 4 nach
-oben und
-die Summe der fünf tiefsten Noten mindestens 19 beträgt
+<sup>1</sup> Stimmberechtigte Mitglieder der Promotionskonferenz sind:
 
-Wer die Voraussetzungen für die Promotion nach Absatz 1 nicht erfüllt,
-kann dennoch promovieren, wenn die Voraussetzungen für den erfolgreichen Besuch der nächsthöheren Klasse eindeutig gegeben sind. Zuständig
-für den Entscheid ist die Konferenz der Lehrpersonen.
-2
+- a) das Mitglied der Schulleitung
+- b) die Klassenlehrperson und
+- c) die Fachlehrpersonen der promotionswirksamen Fächer
 
-Artikel 12 Gefährdete Promotion
-Ist die Promotion gefährdet, sind die Eltern oder ab erfülltem 18. Altersjahr
-die Schülerin oder der Schüler spätestens zu Beginn des zweiten Semesters
-eines Schuljahres schriftlich zu benachrichtigen.
-1
+###### Artikel 15 Beschlüsse
 
-Artikel 13 Klassenwiederholung
-Wer die Voraussetzungen für die Promotion nach Artikel 11 am Ende des
-Schuljahres nicht erfüllt, promoviert nicht und muss die Klasse wiederholen.
-1
+<sup>1</sup> Beschlüsse der Promotionskonferenz werden mit einfachem Mehr der teilnehmenden Stimmberechtigten gefällt.
 
-Während der sechsjährigen Gymnasialausbildung darf insgesamt nur zweimal eine Klasse wiederholt werden und zwar einmal im Verlauf der 1. bis
-3. Gymnasialklasse und einmal im Verlauf der 4. bis 6. Gymnasialklasse.
-2
+<sup>2</sup> Bei Stimmengleichheit liegt der Stichentscheid beim Vorsitz.
 
-3
+###### Artikel 16 Übergangsbestimmung
 
-4
+<sup>1</sup> Für Schülerinnen und Schüler, die die Ausbildung vor dem Schuljahr 2026/2027 begonnen haben, gilt das bisherige Recht.
 
-Die gleiche Gymnasialklasse kann nur einmal wiederholt werden.
+2026-15
 
-Kanton Uri
+# Änderungstabelle - Nach Beschluss
 
-10.2418
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 01.07.2026 | 01.08.2026 | Erlass | Erstfassung | 2026-15 |
 
-Absätze 2 und 3 kommen bei nicht bestandener Maturaprüfung nicht zur
-Anwendung.
-4
+# Änderungstabelle - Nach Artikel
 
-5
-
-…*
-
-5 Rechtsschutz
-Artikel 14
-Der Rechtsschutz richtet sich sinngemäss nach den Bestimmungen des
-Schulgesetzes (RB 10.1111) und der Schulverordnung.
-1
-
-6 Schlussbestimmungen
-Artikel 15 Aufhebung bisherigen Rechts
-Das Promotionsreglement vom 11. April 2001 für die 1. und 2. Gymnasialklassen der Kantonalen Mittelschule Uri und das Promotionsreglement 3. bis
-6. Klassen (MAR) vom 30. April 1998 werden aufgehoben.
-1
-
-Artikel 16 Inkrafttreten
-1
-
-Dieses Reglement tritt am 1. August 2004 in Kraft.
-
-5
-
-10.2418
-
-Kanton Uri
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-CRS Fundstelle
-
-30.06.2004
-
-01.08.2004
-
-Erlass
-
-Erstfassung
-
-AB 09.07.2004
-
-25.03.2010
-
-01.08.2010
-
-Erlasstitel
-
-geändert
-
-AB 30.04.2010
-
-25.03.2010
-
-01.08.2010
-
-Artikel 8 Abs. 2
-
-geändert
-
-AB 30.04.2010
-
-28.09.2011
-
-01.08.2011
-
-Artikel 1 Abs. 1
-
-geändert
-
-AB 07.10.2011
-
-28.09.2011
-
-01.08.2011
-
-Artikel 3 Abs. 2
-
-geändert
-
-AB 07.10.2011
-
-28.09.2011
-
-01.08.2011
-
-Artikel 4 Abs. 1
-
-geändert
-
-AB 07.10.2011
-
-28.09.2011
-
-01.08.2011
-
-Artikel 4 Abs. 2
-
-geändert
-
-AB 07.10.2011
-
-28.09.2011
-
-01.08.2011
-
-Artikel 4 Abs. 3
-
-geändert
-
-AB 07.10.2011
-
-28.09.2011
-
-01.08.2011
-
-Artikel 4 Abs. 4
-
-geändert
-
-AB 07.10.2011
-
-28.09.2011
-
-01.08.2011
-
-Artikel 10
-
-aufgehoben
-
-AB 07.10.2011
-
-28.09.2011
-
-01.08.2011
-
-Artikel 13 Abs. 5
-
-aufgehoben
-
-AB 07.10.2011
-
-02.04.2014
-
-01.08.2014
-
-Artikel 11 Abs. 1,
-b)
-
-geändert
-
-AB 11.04.2014
-
-31.03.2021
-
-01.05.2021
-
-Artikel 7 Abs. 3
-
-eingefügt
-
-AB 09.04.2021
-
-06.07.2022
-
-01.08.2022
-
-Artikel 9 Abs. 1
-
-geändert
-
-AB 15.07.2022
-
-6
-
-10.2418
-
-Kanton Uri
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-CRS Fundstelle
-
-Erlass
-
-30.06.2004
-
-01.08.2004
-
-Erstfassung
-
-AB 09.07.2004
-
-Erlasstitel
-
-25.03.2010
-
-01.08.2010
-
-geändert
-
-AB 30.04.2010
-
-Artikel 1 Abs. 1
-
-28.09.2011
-
-01.08.2011
-
-geändert
-
-AB 07.10.2011
-
-Artikel 3 Abs. 2
-
-28.09.2011
-
-01.08.2011
-
-geändert
-
-AB 07.10.2011
-
-Artikel 4 Abs. 1
-
-28.09.2011
-
-01.08.2011
-
-geändert
-
-AB 07.10.2011
-
-Artikel 4 Abs. 2
-
-28.09.2011
-
-01.08.2011
-
-geändert
-
-AB 07.10.2011
-
-Artikel 4 Abs. 3
-
-28.09.2011
-
-01.08.2011
-
-geändert
-
-AB 07.10.2011
-
-Artikel 4 Abs. 4
-
-28.09.2011
-
-01.08.2011
-
-geändert
-
-AB 07.10.2011
-
-Artikel 7 Abs. 3
-
-31.03.2021
-
-01.05.2021
-
-eingefügt
-
-AB 09.04.2021
-
-Artikel 8 Abs. 2
-
-25.03.2010
-
-01.08.2010
-
-geändert
-
-AB 30.04.2010
-
-Artikel 9 Abs. 1
-
-06.07.2022
-
-01.08.2022
-
-geändert
-
-AB 15.07.2022
-
-Artikel 10
-
-28.09.2011
-
-01.08.2011
-
-aufgehoben
-
-AB 07.10.2011
-
-Artikel 11 Abs. 1,
-b)
-
-02.04.2014
-
-01.08.2014
-
-geändert
-
-AB 11.04.2014
-
-Artikel 13 Abs. 5
-
-28.09.2011
-
-01.08.2011
-
-aufgehoben
-
-AB 07.10.2011
-
-7
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.07.2026 | 01.08.2026 | Erstfassung | 2026-15 |
