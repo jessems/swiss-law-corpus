@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/6"
 title: "Reglement über den Bildungsgang Sportschule der Kantonsschule Glarus"
 lang: "de"
-version: "2020-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/6/versions/2180/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/6/versions/2666/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32768"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Bildungsgang Sportschule der Kantonsschule Glarus
 
 (Sportschulreglement, RSpSch)
 
-Vom 12.06.2020 (Stand 01.08.2020)
+Vom 12.06.2020 (Stand 01.08.2026)
 
 Der Kantonsschulrat,
 
@@ -62,26 +62,9 @@ erlässt:
 
 <sup>2</sup> Der Übertritt aus der Sportschule an eine Regelschule kann auf Quartalsbeginn erfolgen.
 
-# 3. Disziplinarrecht
+# 3. … \*
 
-###### Art. 7 Disziplinarmassnahmen
-
-<sup>1</sup> Verstösse gegen Vorschriften der Schule können insbesondere durch folgende Massnahmen geahndet werden:
-
-- a. Arbeit im Dienste der Schule;
-- b. Nachsitzen;
-- c. Ermahnung oder Verweis durch die Schulleitung;
-- d. vorübergehender Ausschluss vom Unterricht.
-
-###### Art. 8 Ausschluss
-
-<sup>1</sup> Nach erfolgter schriftlicher Verwarnung kann die Schulleitung Lernende aus disziplinarischen Gründen, aufgrund mangelnder Leistungsbereitschaft, bei Nachweis der unerlaubten Einnahme von Suchtmitteln oder bei ausstehendem Elternbeitrag von der Schule weisen.
-
-<sup>2</sup> Bei schweren Verfehlungen können Lernende ohne vorgängige Verwarnung ausgeschlossen werden.
-
-###### Art. 9 Absenzenwesen
-
-<sup>1</sup> Das Absenzenwesen richtet sich nach der Weisung der Schulleitung.
+###### Art. 7–9 \* …
 
 # 4. Promotion
 
@@ -96,12 +79,20 @@ SBE 2020 28
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 12.06.2020 | 01.08.2020 | Erlass | Erstfassung | SBE 2020 28 |
+| 11.06.2026 | 01.08.2026 | Titel 3. | aufgehoben | SBE 2026 34 |
+| 11.06.2026 | 01.08.2026 | Art. 7 | aufgehoben | SBE 2026 34 |
+| 11.06.2026 | 01.08.2026 | Art. 8 | aufgehoben | SBE 2026 34 |
+| 11.06.2026 | 01.08.2026 | Art. 9 | aufgehoben | SBE 2026 34 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.06.2020 | 01.08.2020 | Erstfassung | SBE 2020 28 |
+| Titel 3. | 11.06.2026 | 01.08.2026 | aufgehoben | SBE 2026 34 |
+| Art. 7 | 11.06.2026 | 01.08.2026 | aufgehoben | SBE 2026 34 |
+| Art. 8 | 11.06.2026 | 01.08.2026 | aufgehoben | SBE 2026 34 |
+| Art. 9 | 11.06.2026 | 01.08.2026 | aufgehoben | SBE 2026 34 |
 
 [^1]: GS IV B/1/4
 [^2]: GS IV B/31/4
