@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.112"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/3864/show_as_json"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/3958/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1811"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Schuldienste
 
 (V Schuldienste)
 
-Vom 03.05.2017 (Stand 01.01.2026)
+Vom 03.05.2017 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 60 Abs. 3, 60a Abs. 4, 5 und 8, 61 Abs. 5 und 6, 61a Abs. 2, 62 Abs. 1–4 sowie 63 Abs. 2 und 5 des Schulgesetzes vom 17. März 1981[^1],
+gestützt auf die §§ 113 Abs. 3 und 120 Abs. 1 und 2 des Volksschulgesetzes (VSG) vom 23. September 2025[^1], § 21a Abs. 3 lit. b und c des Gesetzes über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^2], die §§ 42 Abs. 4, 42a Abs. 1 und 2, 42b Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007[^3] sowie § 42 Abs. 3 des Mittelschulgesetzes (MSG) vom 23. September 2025[^4], \*
 
 beschliesst:
 
@@ -66,11 +66,11 @@ beschliesst:
 
 <sup>1</sup> Der Schulpsychologische Dienst ist verpflichtet, den Verlauf und die Ergebnisse der Beratungen und Abklärungen schriftlich zu dokumentieren.
 
-<sup>2</sup> Bezüglich Aufbewahrungspflicht, Aufbewahrungsfrist, Vernichtung von Dokumenten sowie Einsichts- und Auskunftsrechte der Betroffenen gelten die Bestimmungen des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^2] und der Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (VIDAG) vom 26. September 2007[^3].
+<sup>2</sup> Bezüglich Aufbewahrungspflicht, Aufbewahrungsfrist, Vernichtung von Dokumenten sowie Einsichts- und Auskunftsrechte der Betroffenen gelten die Bestimmungen des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^5] und der Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (VIDAG) vom 26. September 2007[^6].
 
 ###### § 8 Standorte
 
-<sup>1</sup> Der Schulpsychologische Dienst führt Regionalstellen in Aarau, Baden, Bad Zurzach[^4], Rheinfelden, Wohlen und Zofingen.
+<sup>1</sup> Der Schulpsychologische Dienst führt Regionalstellen in Aarau, Baden, Bad Zurzach[^7], Lenzburg, Rheinfelden, Wohlen und Zofingen. \*
 
 <sup>2</sup> Das BKS legt das Einzugsgebiet der Regionalstellen fest. Dabei berücksichtigt es die Erreichbarkeit mit öffentlichen Verkehrsmitteln.
 
@@ -82,7 +82,7 @@ beschliesst:
 
 <sup>1</sup> Die Berufs-, Studien- und Laufbahnberatung steht Jugendlichen und Erwachsenen offen, die im Kanton Aargau Aufenthalt beziehungsweise zivilrechtlichen Wohnsitz haben oder eine Ausbildung absolvieren.
 
-<sup>2</sup> Die schul- und jugendpsychologische Beratung an der Sekundarstufe II steht Jugendlichen dieser Stufe offen, die im Kanton Aargau zivilrechtlichen Wohnsitz haben oder eine Ausbildung absolvieren.
+<sup>2</sup> Die jugendpsychologische Beratung an der Sekundarstufe II steht Jugendlichen dieser Stufe offen, die im Kanton Aargau zivilrechtlichen Wohnsitz haben oder eine Ausbildung absolvieren. \*
 
 <sup>3</sup> Die Lehrpersonenberatung steht Lehrpersonen und Schulleitenden offen, die im Kanton Aargau arbeiten oder zivilrechtlichen Wohnsitz haben.
 
@@ -97,7 +97,7 @@ beschliesst:
 - c) Gruppenberatungen,
 - d) Informationsveranstaltungen.
 
-<sup>2</sup> Das unentgeltliche Grundangebot der schul- und jugendpsychologischen Beratung umfasst:
+<sup>2</sup> Das unentgeltliche Grundangebot der jugendpsychologischen Beratung umfasst: \*
 
 - a) Auskunftserteilung und Informationsvermittlung,
 - b) Beurteilung von Leistungs- und Verhaltensbesonderheiten sowie von psychischen und psychosozialen Schwierigkeiten, die sich auf den Ausbildungserfolg auswirken,
@@ -179,8 +179,8 @@ beschliesst:
 <sup>1</sup> Die Schulärztin oder der Schularzt
 
 - a) berät auf Anfrage Schulbehörden, Schulleitungen, Lehrpersonen und Eltern zu schulrelevanten Gesundheitsthemen,
-- b) steht den Schülerinnen und Schülern in besonderen Situationen als Anlaufstelle zur Verfügung,
-- c) nimmt auf Anfrage von Schulleitungen und Anstellungsbehörden Stellung zu ärztlichen Zeugnissen von Schülerinnen und Schülern beziehungsweise von an der Schule beschäftigten Personen,
+- b) \* steht den Schülerinnen, Schülern und Studierenden in besonderen Situationen als Anlaufstelle zur Verfügung,
+- c) \* nimmt auf Anfrage von Schulleitungen und Anstellungsbehörden Stellung zu ärztlichen Zeugnissen von Schülerinnen, Schülern und Studierenden beziehungsweise von an der Schule beschäftigten Personen,
 - d) arbeitet mit anderen Ärztinnen und Ärzten, den zuständigen Beratungs- und Fachstellen sowie den übrigen Schuldiensten zusammen.
 
 ###### § 20 Prävention
@@ -372,33 +372,48 @@ Trivigno
 | 18.06.2025 | 01.01.2026 | § 10 Abs. 1, lit. b<sup>ter</sup>) | eingefügt | 2025/06-07 |
 | 18.06.2025 | 01.01.2026 | § 37 Abs. 2 | aufgehoben | 2025/06-07 |
 | 18.06.2025 | 01.01.2026 | § 37 Abs. 3 | eingefügt | 2025/06-07 |
+| 18.02.2026 | 01.08.2026 | Ingress | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 8 Abs. 1 | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 9 Abs. 2 | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 10 Abs. 2 | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 19 Abs. 1, lit. b) | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 19 Abs. 1, lit. c) | geändert | 2026/05-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2017 | 01.01.2018 | Erstfassung | 2017/8-03 |
+| Ingress | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 | § 4 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 4 Abs. 1 | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
 | § 5 Abs. 1, lit. a) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 5 Abs. 1, lit. a) | 29.04.2020 | 01.08.2020 | aufgehoben | 2020/9-07 |
+| § 8 Abs. 1 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
+| § 9 Abs. 2 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 | § 10 Abs. 1, lit. b<sup>bis</sup>) | 15.09.2021 | 01.01.2022 | eingefügt | 2021/18-11 |
 | § 10 Abs. 1, lit. b<sup>bis</sup>) | 07.09.2022 | 01.01.2023 | geändert | 2022/15-07 |
 | § 10 Abs. 1, lit. b<sup>bis</sup>) | 18.06.2025 | 01.01.2026 | aufgehoben | 2025/06-07 |
 | § 10 Abs. 1, lit. b<sup>ter</sup>) | 18.06.2025 | 01.01.2026 | eingefügt | 2025/06-07 |
+| § 10 Abs. 2 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 | § 10 Abs. 3, lit. e) | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
 | § 10 Abs. 3, lit. f) | 27.02.2019 | 01.05.2019 | eingefügt | 2019/2-03 |
 | § 10 Abs. 5 | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
 | § 11 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 17 Abs. 1 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 17 Abs. 2 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 19 Abs. 1, lit. b) | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
+| § 19 Abs. 1, lit. c) | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 | § 24 Abs. 2, lit. a) | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 37 Abs. 2 | 07.09.2022 | 01.01.2023 | eingefügt | 2022/15-07 |
 | § 37 Abs. 2 | 11.12.2024 | 01.01.2025 | geändert | 2024/10-28 |
 | § 37 Abs. 2 | 18.06.2025 | 01.01.2026 | aufgehoben | 2025/06-07 |
 | § 37 Abs. 3 | 18.06.2025 | 01.01.2026 | eingefügt | 2025/06-07 |
 
-[^1]: SAR 401.100
-[^2]: SAR 150.700
-[^3]: SAR 150.711
-[^4]: Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 2020-1646)
+[^1]: SAR 421.100
+[^2]: SAR 411.200
+[^3]: SAR 422.200
+[^4]: SAR 423.100
+[^5]: SAR 150.700
+[^6]: SAR 150.711
+[^7]: Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 2020-1646)
