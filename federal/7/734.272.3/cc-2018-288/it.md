@@ -4,8 +4,8 @@ sr: "734.272.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/288"
 title: "Ordinanza del DATEC del 30 aprile 2018 sugli impianti elettrici a bassa tensione"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-288-20240101-it-xml-2.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20260801/it/xml/fedlex-data-admin-ch-eli-cc-2018-288-20260801-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DATEC <br>sugli impianti elettrici a bassa tensione
 
-del 30 aprile 2018 (Stato 1° gennaio 2024)
+del 30 aprile 2018 (Stato 1° agosto 2026)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia <br>e delle comunicazioni (DATEC),
 
@@ -59,23 +59,27 @@ Devono essere allegati all’iscrizione all’esame pratico:
   - 1. modulo 1: sicurezza e regole della tecnica,
   - 2. modulo 2: controllo degli impianti e della sicurezza,
   - 3. modulo 3: perizia sugli impianti e sulla sicurezza;
-- d. la descrizione del lavoro pratico.
+- d.[^3] la descrizione del progetto pratico.
 
-###### Art. 4 Contenuto
+###### Art. 4[^4] Contenuto
 
-<sup>1</sup> Prima dell’esame deve essere presentato un lavoro pratico scritto. Esso è parte integrante dell’esame.
+<sup>1</sup>
 
-<sup>2</sup>
+L’esame pratico comprende le parti seguenti:
 
-L’esame pratico comprende:
+- a. una prova nei settori sicurezza, installazione di impianti ed elettrotecnica pratica;
+- b. la presentazione del progetto pratico con relativa discussione tecnica;
+- c. un lavoro su un caso nel settore norme e sicurezza;
+- d. uno studio di un caso nel settore installazione di impianti e sicurezza;
+- e. un’analisi tecnica di progetto.
 
-- a. la presentazione del lavoro pratico con relativa discussione tecnica, 80 minuti;
-- b. un caso di studio nel settore norme e sicurezza: preparazione, 60 minuti; prova scritta/pratica/orale, 80 minuti;
-- c. una prova inerente alla sicurezza, installazione di impianti ed elettrotecnica pratica: prova scritta/pratica/orale, 80 minuti;
-- d. un caso di studio nel settore installazione di impianti e sicurezza: preparazione, 60 minuti; prova scritta/orale, 80 minuti;
-- e. un’analisi tecnica di progetto: preparazione, 60 minuti; prova scritta/orale, 80 minuti.
+<sup>2</sup> Ciascuna parte d’esame dura 60 minuti.
 
-<sup>3</sup> La Commissione per la garanzia della qualità (CGQ) dell’Unione svizzera degli installatori elettricisti (USIE) stabilisce le prove d’esame, ne determina lo svolgimento e designa gli esperti per le singole prove.
+<sup>3</sup> Le parti d’esame sono orali. Le parti d’esame di cui al capoverso 1 lettere a e c–e possono comprendere elementi scritti e pratici.
+
+<sup>4</sup> I documenti per la preparazione delle parti d’esame di cui al capoverso 1 lettere c–e sono messi a disposizione in formato elettronico sulla piattaforma esami dell’associazione EIT.swiss almeno sette giorni prima del giorno dell’esame.
+
+<sup>5</sup> La Commissione per la garanzia della qualità dell’associazione EIT.swiss stabilisce le prove d’esame, ne determina lo svolgimento e designa gli esperti per le singole prove.
 
 # Sezione 3: Esami per il conseguimento delle autorizzazioni d’installazione limitate
 
@@ -87,7 +91,7 @@ La Commissione d’esame è composta:
 
 - a. dal direttore dell’Ispettorato federale degli impianti a corrente forte (Ispettorato);
 - b. da due collaboratori dell’Ispettorato nominati dal direttore aventi qualità di persone del mestiere o autorizzati a eseguire controlli;
-- c.[^3] da due rappresentanti delle usuali organizzazioni del mondo del lavoro (OrLav) aventi qualità di esperti.
+- c.[^5] da due rappresentanti delle usuali organizzazioni del mondo del lavoro (OrLav) aventi qualità di esperti.
 
 <sup>2</sup> La Commissione d’esame è presieduta dal direttore dell’Ispettorato.
 
@@ -118,15 +122,15 @@ L’esame comprende le materie seguenti:
 - b. utilizzazione sicura dell’elettricità;
 - c. prescrizioni e norme d’installazione;
 - d. controllo degli impianti e metrologia;
-- e. tecnica di raccordo e scienza dei materiali.[^4]
+- e. tecnica di raccordo e scienza dei materiali.[^6]
 
-<sup>3</sup> La Commissione d’esame stabilisce la durata dell’esame di ogni singola materia.[^5]
+<sup>3</sup> La Commissione d’esame stabilisce la durata dell’esame di ogni singola materia.[^7]
 
 ###### Art. 8 Esame per l’installazione di impianti elettrici speciali e per il raccordo di materiali elettrici
 
 <sup>1</sup> Durante l’esame per l’installazione di impianti elettrici speciali e per il raccordo di materiali elettrici si verifica se il candidato possiede le necessarie capacità e conoscenze.
 
-<sup>2</sup> Alle materie e alla durata dell’esame di ogni singola materia si applica per analogia l’articolo 7 capoversi 2 e 3.[^6]
+<sup>2</sup> Alle materie e alla durata dell’esame di ogni singola materia si applica per analogia l’articolo 7 capoversi 2 e 3.[^8]
 
 <sup>3</sup> I requisiti e le materie d’esame sono definiti di volta in volta dalla Commissione d’esame in funzione del tipo d’impianto per il quale deve essere sostenuto l’esame.
 
@@ -134,9 +138,9 @@ L’esame comprende le materie seguenti:
 
 <sup>1</sup> La Commissione d’esame organizza gli esami almeno una volta all’anno.
 
-<sup>2</sup> L’iscrizione all’esame può essere presentata per iscritto o in formato elettronico. Vanno allegati i documenti comprovanti l’adempimento delle condizioni di ammissione, in particolare certificati di capacità, diplomi e attestati di lavoro a dimostrazione dell’attività pratica svolta.[^7]
+<sup>2</sup> L’iscrizione all’esame può essere presentata per iscritto o in formato elettronico. Vanno allegati i documenti comprovanti l’adempimento delle condizioni di ammissione, in particolare certificati di capacità, diplomi e attestati di lavoro a dimostrazione dell’attività pratica svolta.[^9]
 
-<sup>3</sup> La Commissione d’esame decide sull’ammissione dei candidati e comunica loro la decisione per iscritto al più tardi quattro settimane prima dell’esame. Se il candidato ha acconsentito alla trasmissione per via elettronica, la comunicazione della decisione può essere notificata in formato elettronico.[^8]
+<sup>3</sup> La Commissione d’esame decide sull’ammissione dei candidati e comunica loro la decisione per iscritto al più tardi quattro settimane prima dell’esame. Se il candidato ha acconsentito alla trasmissione per via elettronica, la comunicazione della decisione può essere notificata in formato elettronico.[^10]
 
 <sup>4</sup> Gli esami sono svolti in tedesco, francese o italiano.
 
@@ -212,9 +216,9 @@ Esso deve essere redatto per i seguenti controlli:
 
 # Sezione 5: Tasse
 
-###### Art. 15[^9]
+###### Art. 15[^11]
 
-<sup>1</sup> Per lo svolgimento degli esami l’Ispettorato riscuote tasse conformemente agli articoli 9 e 10 dell’ordinanza del 7 dicembre 1992[^10] sull’Ispettorato federale degli impianti a corrente forte. Al momento dell’iscrizione l’Ispettorato richiede il pagamento anticipato della tassa d’esame.
+<sup>1</sup> Per lo svolgimento degli esami l’Ispettorato riscuote tasse conformemente agli articoli 9 e 10 dell’ordinanza del 7 dicembre 1992[^12] sull’Ispettorato federale degli impianti a corrente forte. Al momento dell’iscrizione l’Ispettorato richiede il pagamento anticipato della tassa d’esame.
 
 <sup>2</sup> La tassa è ridotta se il candidato non può partecipare all’esame per motivi validi subentrati dopo l’iscrizione. In questo caso la quota corrispondente del pagamento anticipato è rimborsata.
 
@@ -222,7 +226,7 @@ Esso deve essere redatto per i seguenti controlli:
 
 ###### Art. 16 Abrogazione di altri atti normativi
 
-L’ordinanza del DATEC del 15 maggio 2002[^11] sugli impianti elettrici a bassa tensione è abrogata.
+L’ordinanza del DATEC del 15 maggio 2002[^13] sugli impianti elettrici a bassa tensione è abrogata.
 
 ###### Art. 17 Entrata in vigore
 
@@ -230,12 +234,14 @@ La presente ordinanza entra in vigore il 1° giugno 2018.
 
 [^1]: RS 734.27
 [^2]: RS 412.101
-[^3]: Nuovo testo giusta il n. I dell’O del DATEC del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 767).
-[^4]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
-[^5]: Introdotto dal n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
-[^6]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
-[^7]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
-[^8]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
-[^9]: Nuovo testo giusta il n. I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
-[^10]: RS 734.24
-[^11]: [RU 2002 1367]
+[^3]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 mag. 2026, in vigore dal 1° ago. 2026 (RU 2026 303).
+[^4]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 mag. 2026, in vigore dal 1° ago. 2026 (RU 2026 303).
+[^5]: Nuovo testo giusta la cifra I dell’O del DATEC del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 767).
+[^6]: Nuovo testo giusta la cifra I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^7]: Introdotto dalla cifra I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^8]: Nuovo testo giusta la cifra I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^9]: Nuovo testo giusta la cifra I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^10]: Nuovo testo giusta la cifra I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^11]: Nuovo testo giusta la cifra I dell’O del DATEC del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 801).
+[^12]: RS 734.24
+[^13]: [RU 2002 1367]

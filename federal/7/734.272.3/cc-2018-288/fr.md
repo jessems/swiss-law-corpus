@@ -4,8 +4,8 @@ sr: "734.272.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/288"
 title: "Ordonnance du DETEC du 30 avril 2018 sur les installations électriques à basse tension"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-288-20240101-fr-xml-2.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2018-288-20260801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DETEC<br>sur les installations électriques à basse tension
 
-du 30 avril 2018 (État le 1<sup>er</sup> janvier 2024)
+du 30 avril 2018 (État le 1<sup>er</sup> août 2026)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),
 
@@ -59,23 +59,27 @@ Il doit joindre à son inscription à l’examen:
   - 1. module 1: sécurité et règles techniques,
   - 2. module 2: contrôle des installations et de la sécurité,
   - 3. module 3: expertise des installations et de la sécurité;
-- d. le descriptif du travail pratique.
+- d.[^3] le descriptif du projet pratique.
 
-###### Art. 4 Contenu
+###### Art. 4[^4] Contenu
 
-<sup>1</sup> Avant l’examen, le candidat doit remettre un travail pratique sous forme écrite. Ce travail fait partie intégrante de l’examen.
-
-<sup>2</sup>
+<sup>1</sup>
 
 L’examen pratique comprend:
 
-- a. la présentation du travail pratique, suivie d’un entretien technique: 80 min;
-- b. une étude de cas dans le domaine des normes et de la sécurité: préparation de 60 min., épreuve écrite/pratique/orale de 80 min.;
-- c. un examen dans le domaine de la sécurité, des travaux d’installation et de l’électrotechnique pratique: épreuve écrite/pratique/orale de 80 min.;
-- d. une étude de cas dans le domaine des travaux d’installation et de la sécurité: préparation de 60 min., épreuve écrite/orale de 80 min.;
-- e. une analyse technique de projet: préparation de 60 min., épreuve écrite/orale de 80 min.
+- a. un examen dans le domaine de la sécurité, des travaux d’installation et de l’électrotechnique pratique;
+- b. la présentation du projet pratique, suivie d’un entretien technique;
+- c. une étude de cas dans le domaine des normes et de la sécurité;
+- d. une étude de cas dans le domaine des travaux d’installation et de la sécurité;
+- e. une analyse technique de projet.
 
-<sup>3</sup> La commission chargée de l’assurance qualité (commission AQ) rattachée à l’Union suisse des installateurs-électriciens (USIE) détermine les sujets d’examen ainsi que le déroulement de l’examen et désigne les experts pour les différentes épreuves.
+<sup>2</sup> Chaque partie de l’examen dure 60 minutes.
+
+<sup>3</sup> Les parties de l’examen se déroulent par oral. Les parties visées à l’al. 1, let. a et c à e, peuvent comprendre des éléments écrits et pratiques.
+
+<sup>4</sup> Les documents nécessaires à la préparation des parties de l’examen visés à l’al. 1, let. c à e, sont mis à disposition sous forme électronique sur la plateforme d’examen de l’association EIT.swiss au moins sept jours ouvrables avant la date de l’examen.
+
+<sup>5</sup> La commission de l’association EIT.swiss chargée de l’assurance qualité détermine les sujets d’examen ainsi que le déroulement de l’examen et désigne les experts pour les différentes épreuves.
 
 # Section 3 Examens permettant d’obtenir des autorisations d’installer limitées
 
@@ -87,7 +91,7 @@ La commission d’examen se compose:
 
 - a. du directeur de l’Inspection fédérale des installations à courant fort (Inspection);
 - b. de deux collaborateurs de l’Inspection nommés par le directeur, qui sont du métier ou qui sont habilités à effectuer les contrôles;
-- c.[^3] de deux représentants des organisations du monde du travail (Ortra) de la branche, qui disposent de l’expertise requise.
+- c.[^5] de deux représentants des organisations du monde du travail (Ortra) de la branche, qui disposent de l’expertise requise.
 
 <sup>2</sup> La commission d’examen est présidée par le directeur de l’Inspection.
 
@@ -118,15 +122,15 @@ L’examen porte sur:
 - b. l’utilisation de l’électricité en toute sécurité;
 - c. les normes et prescriptions d’installation;
 - d. le contrôle de l’installation et la métrologie;
-- e. les techniques de raccordement et la connaissance du matériel.[^4]
+- e. les techniques de raccordement et la connaissance du matériel.[^6]
 
-<sup>3</sup> La commission d’examen fixe la durée des différentes parties de l’examen.[^5]
+<sup>3</sup> La commission d’examen fixe la durée des différentes parties de l’examen.[^7]
 
 ###### Art. 8 Examen de montage d’installations électriques spéciales et de raccordement de matériels électriques
 
 <sup>1</sup> Le candidat à l’examen de montage d’installations électriques spéciales ou de raccordement de matériels électriques doit prouver qu’il possède les capacités et les connaissances requises pour procéder au montage d’installations électriques spéciales et au raccordement de matériels électriques.
 
-<sup>2</sup> L’art. 7, al. 2 et 3, s’applique par analogie au contenu de l’examen et à la durée de ses différentes parties.[^6]
+<sup>2</sup> L’art. 7, al. 2 et 3, s’applique par analogie au contenu de l’examen et à la durée de ses différentes parties.[^8]
 
 <sup>3</sup> Les exigences et les sujets sont fixés par la commission d’examen en fonction du genre de travaux que le candidat se propose d’exécuter.
 
@@ -134,9 +138,9 @@ L’examen porte sur:
 
 <sup>1</sup> La commission d’examen organise les examens au moins une fois par année.
 
-<sup>2</sup> L’inscription à l’examen peut s’effectuer par écrit ou par voie électronique. La demande doit être accompagnée des pièces prouvant que les conditions d’admission sont remplies, en particulier des certificats de capacité, des diplômes et des certificats de travail attestant la pratique du candidat.[^7]
+<sup>2</sup> L’inscription à l’examen peut s’effectuer par écrit ou par voie électronique. La demande doit être accompagnée des pièces prouvant que les conditions d’admission sont remplies, en particulier des certificats de capacité, des diplômes et des certificats de travail attestant la pratique du candidat.[^9]
 
-<sup>3</sup> La commission d’examen décide de l’admission et en informe le candidat par écrit au plus tard quatre semaines avant la session d’examen. Si le candidat a accepté d’être informé par voie électronique, il est possible de lui notifier son admission à l’examen par ce biais.[^8]
+<sup>3</sup> La commission d’examen décide de l’admission et en informe le candidat par écrit au plus tard quatre semaines avant la session d’examen. Si le candidat a accepté d’être informé par voie électronique, il est possible de lui notifier son admission à l’examen par ce biais.[^10]
 
 <sup>4</sup> Les examens ont lieu en allemand, en français ou en italien.
 
@@ -212,9 +216,9 @@ Il est établi pour les contrôles suivants:
 
 # Section 5 Émoluments
 
-###### Art. 15[^9]
+###### Art. 15[^11]
 
-<sup>1</sup> L’Inspection perçoit des émoluments pour l’organisation des examens conformément aux art. 9 et 10 de l’ordonnance du 7 décembre 1992 sur l’Inspection fédérale des installations à courant fort[^10]. Lors de l’inscription, elle demande le paiement anticipé de l’émolument.
+<sup>1</sup> L’Inspection perçoit des émoluments pour l’organisation des examens conformément aux art. 9 et 10 de l’ordonnance du 7 décembre 1992 sur l’Inspection fédérale des installations à courant fort[^12]. Lors de l’inscription, elle demande le paiement anticipé de l’émolument.
 
 <sup>2</sup> L’émolument est réduit si des motifs valables survenus après l’inscription empêchent le candidat de se présenter à l’examen. Dans ce cas, la partie du paiement anticipé correspondant aux frais d’examen est remboursée.
 
@@ -222,7 +226,7 @@ Il est établi pour les contrôles suivants:
 
 ###### Art. 16 Abrogation
 
-L’ordonnance du DETEC du 15 mai 2002 sur les installations électriques à basse tension[^11] est abrogée.
+L’ordonnance du DETEC du 15 mai 2002 sur les installations électriques à basse tension[^13] est abrogée.
 
 ###### Art. 17 Entrée en vigueur
 
@@ -230,12 +234,14 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2018.
 
 [^1]: RS 734.27
 [^2]: RS 412.101
-[^3]: Nouvelle teneur selon le ch. I de l’O du DETEC du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 767).
-[^4]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
-[^5]: Introduit par le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
+[^3]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 mai 2026, en vigueur depuis le 1er août 2026 (RO 2026 303).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 mai 2026, en vigueur depuis le 1er août 2026 (RO 2026 303).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DETEC du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 767).
 [^6]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
-[^7]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
+[^7]: Introduit par le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
 [^8]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
 [^9]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
-[^10]: RS 734.24
-[^11]: [RO 2002 1367; 2004 2147]
+[^10]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
+[^12]: RS 734.24
+[^13]: [RO 2002 1367; 2004 2147]
