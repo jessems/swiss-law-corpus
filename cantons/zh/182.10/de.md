@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2025-01-01"
-source: "https://zh.odat.ch/cc/182.10-129.html"
+version: "2026-08-01"
+source: "https://zh.odat.ch/cc/182.10-134.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -207,6 +207,8 @@ Initiativbegehren, welche den Erlass, die Aufhebung oder die Änderung von einze
 
 <sup>2</sup> Mitglieder der Synode können dreimal und die Mitglieder des Synodalrates zweimal wiedergewählt werden. Angebrochene Amtsdauern werden nicht mitgezählt. Für die Mitglieder der Rekurskommission gilt keine Amtszeitbeschränkung.
 
+<sup>3</sup> Erreicht die Präsidentin oder der Präsident nach einer einzigen vollen Amtsdauer im Präsidium die Amtszeitbeschränkung gemäss Abs. 2, kann sie oder er einmalig für eine weitere Amtsdauer als Mitglied des Synodalrates und dessen Präsidentin oder Präsident gewählt werden. Kommt die Wahl zur Präsidentin oder zum Präsidenten nicht zustande, wird die vorgängige Wahl als Mitglied des Synodalrates hinfällig.[^8]
+
 ###### Art. 19b[^6] Amtsgeheimnis und Entbindung
 
 <sup>1</sup> Mitglieder von Behörden, Organen, Kommissionen und Arbeitsgruppen sind über Angelegenheiten, die sie in ihrer amtlichen oder dienstlichen Stellung wahrgenommen haben, zur Verschwiegenheit verpflichtet, wenn an der Geheimhaltung ein überwiegendes kirchliches, öffentliches oder privates Interesse gemäss dem Gesetz über die Information und den Datenschutz besteht oder wenn eine besondere Vorschrift dies vorsieht.
@@ -283,7 +285,7 @@ Die Synode ist neben der Gesamtheit der Stimmberechtigten die Legislative der K�
 
 ###### Art. 22[^4] Wahlverfahren
 
-<sup>1</sup> Für das Wahlverfahren an der Urne gelten die Bestimmungen des kantonalen Gesetzes über die politischen Rechte[^8] sinngemäss als subsidiäres Recht gemäss Art. 6. Sind die Voraussetzungen für die stille Wahl nicht erfüllt, werden gedruckte Wahlvorschläge verwendet.
+<sup>1</sup> Für das Wahlverfahren an der Urne gelten die Bestimmungen des kantonalen Gesetzes über die politischen Rechte[^9] sinngemäss als subsidiäres Recht gemäss Art. 6. Sind die Voraussetzungen für die stille Wahl nicht erfüllt, werden gedruckte Wahlvorschläge verwendet.
 
 <sup>2</sup> Findet die Wahl an der Kirchgemeindeversammlung oder durch das Kirchgemeindeparlament statt, sind für das Wahlverfahren die Bestimmungen des Kirchgemeindereglements anwendbar.
 
@@ -327,19 +329,19 @@ Die Synode ist zuständig für:
 - c. Wahl der Präsidentin oder des Präsidenten und der Mitglieder der Rekurskommission,
 - d. Wahl der Ombudspersonen der Personalombudsstelle,
 - e. Wahl ihrer Vertretung in Organisationen,
-- f. [^9] Wahl der Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände.
+- f. [^10] Wahl der Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände.
 
 <sup>2</sup> Folgende Rechtserlasse:
 
 - a. Beschlüsse über die Kirchenordnung nach Massgabe von Art. 11 und 12,
 - b. Geschäftsordnung der Synode,
 - c. Reglement über die Rekurskommission,
-- d. [^10] Finanzordnung[^11],
+- d. [^11] Finanzordnung[^12],
 - e. Reglement über Baukostenbeiträge an die Kirchgemeinden,
 - f. Reglement über die Entschädigung der Organe,
 - g. Anstellungsordnung für die Angestellten der Kirchgemeinden und der Körperschaft,
-- h. Reglement über die Wahl der Pfarrer und Pfarreibeauftragten[^12],
-- i. Kirchgemeindereglement[^13] und Finanzreglement der Kirchgemeinden[^14],
+- h. Reglement über die Wahl der Pfarrer und Pfarreibeauftragten[^13],
+- i. Kirchgemeindereglement[^14] und Finanzreglement der Kirchgemeinden[^15],
 - j. weitere Reglemente von grundlegender Bedeutung.
 
 <sup>3</sup> Folgende allgemeine Verwaltungshandlungen:
@@ -464,7 +466,7 @@ Dem Synodalrat kommen zu:
 - i. Anstellung der Generalsekretärin oder des Generalsekretärs,
 - j. Wahl von Kommissionen, die nicht von der Synode gewählt werden,
 - k. Aufsicht über die Dienststellen der Körperschaft und Erlass einer Dienststellenordnung,
-- l. [^10] Vollzug des Finanzausgleichs gemäss Finanzordnung[^11],
+- l. [^11] Vollzug des Finanzausgleichs gemäss Finanzordnung[^12],
 - m. Entscheide über Streitigkeiten zwischen Kirchgemeinden, Kirchgemeinden und Zweckverbänden oder Letzteren,
 - n. Oberaufsicht über die Kirchgemeinden und Zweckverbände,
 - o. Entscheide über Rekurse zu personalrechtlichen Anordnungen der Kirchgemeinden und Zweckverbände,
@@ -491,7 +493,7 @@ Der Synodalrat beschliesst über:
 
 ###### Art. 42b[^6] Aufsicht über die Kirchgemeinden und Zweckverbände
 
-<sup>1</sup> Die allgemeine Aufsicht über die Kirchgemeinden und Zweckverbände obliegt einer eigenständigen Kommission des Synodalrates. Sie führt Visitationen durch und ordnet die im Kirchgemeindereglement[^13] vorgesehenen aufsichtsrechtlichen Massnahmen an.
+<sup>1</sup> Die allgemeine Aufsicht über die Kirchgemeinden und Zweckverbände obliegt einer eigenständigen Kommission des Synodalrates. Sie führt Visitationen durch und ordnet die im Kirchgemeindereglement[^14] vorgesehenen aufsichtsrechtlichen Massnahmen an.
 
 <sup>2</sup> Die Aufsichtskommission über Kirchgemeinden und Zweckverbände besteht aus einer Präsidentin oder einem Präsidenten und vier weiteren Mitgliedern. Sie konstituiert sich selbst.
 
@@ -501,7 +503,7 @@ Der Synodalrat beschliesst über:
 
 ## D. Rekurskommission[^4]
 
-###### Art. 43[^15] Bestand
+###### Art. 43[^16] Bestand
 
 <sup>1</sup> Die Rekurskommission ist die Judikative der Körperschaft. Sie ist unabhängig und nur dem Recht verpflichtet.
 
@@ -541,17 +543,17 @@ Mit Rekurs können angefochten werden:
 
 ###### Art. 48[^4] Rekursverfahren
 
-<sup>1</sup> Für das Rekursverfahren finden die für das Verwaltungsgericht geltenden Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^16] als subsidiäres Recht gemäss Art. 6 Anwendung.[^15]
+<sup>1</sup> Für das Rekursverfahren finden die für das Verwaltungsgericht geltenden Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^17] als subsidiäres Recht gemäss Art. 6 Anwendung.[^16]
 
 <sup>2</sup> Die Rekurskommission kann bei Rekursen in Stimmrechtssachen die Vernehmlassungsfrist auf längstens 30 Tage ansetzen.
 
-<sup>3</sup> Für die Revision von erstinstanzlichen Anordnungen und von Entscheiden der Rekurskommission gilt der vierte Abschnitt des Verwaltungsrechtspflegegesetze[^16].
+<sup>3</sup> Für die Revision von erstinstanzlichen Anordnungen und von Entscheiden der Rekurskommission gilt der vierte Abschnitt des Verwaltungsrechtspflegegesetze[^17].
 
 ###### Art. 49[^4] Besondere Ausstands-bestimmung
 
 Ein Mitglied der Rekurskommission hat in Angelegenheiten der eigenen Kirchgemeinde in den Ausstand zu treten.
 
-###### Art. 50[^17]
+###### Art. 50[^18]
 
 ###### Art. 51 Berichterstattung
 
@@ -587,7 +589,7 @@ Die Rekurskommission gibt sich eine Geschäftsordnung und kann ihr Sekretariat b
 
 ###### Art. 55[^4] Organisation
 
-<sup>1</sup> Die Kirchgemeinden regeln ihre Organisation sowie Zuständigkeit und Aufgaben ihrer Organe im Rahmen des Kirchengesetzes[^3], der Kirchenordnung, des Kirchgemeindereglements[^13] und des Finanzreglements der Kirchgemeinden[^14] in einer Kirchgemeindeordnung.
+<sup>1</sup> Die Kirchgemeinden regeln ihre Organisation sowie Zuständigkeit und Aufgaben ihrer Organe im Rahmen des Kirchengesetzes[^3], der Kirchenordnung, des Kirchgemeindereglements[^14] und des Finanzreglements der Kirchgemeinden[^15] in einer Kirchgemeindeordnung.
 
 <sup>2</sup> Die Kirchgemeinden können anstelle der Kirchgemeindeversammlung ein Kirchgemeindeparlament einführen. Das Kirchgemeindereglement regelt die Einzelheiten.
 
@@ -621,11 +623,11 @@ Die Rekurskommission gibt sich eine Geschäftsordnung und kann ihr Sekretariat b
 
 <sup>4</sup> Pfarradministratoren mit Gemeindeleitungsfunktion müssen sich nach spätestens zwei Jahren der Wahl unterziehen.
 
-<sup>5</sup> Die Wahlverfahren werden im Reglement über die Wahl der Pfarrer und Pfarreibeauftragten[^12] geregelt.
+<sup>5</sup> Die Wahlverfahren werden im Reglement über die Wahl der Pfarrer und Pfarreibeauftragten[^13] geregelt.
 
 ###### Art. 59[^4] Wahl der Pfarreibeauftragten
 
-Kann kein Priester als Pfarrer gewählt werden, wählt die Kirchgemeinde in der Kirchgemeindeversammlung die Pfarreibeauftragte oder den Pfarreibeauftragten auf eine Amtsdauer von sechs Jahren nach dem Reglement über die Wahl der Pfarrer und Pfarreibeauftragten[^12].
+Kann kein Priester als Pfarrer gewählt werden, wählt die Kirchgemeinde in der Kirchgemeindeversammlung die Pfarreibeauftragte oder den Pfarreibeauftragten auf eine Amtsdauer von sechs Jahren nach dem Reglement über die Wahl der Pfarrer und Pfarreibeauftragten[^13].
 
 ###### Art. 59a[^6] Vorzeitige Entlassung der Pfarrer und Pfarreibeauftragten
 
@@ -639,7 +641,7 @@ Die vorzeitige Entlassung gewählter Pfarrer und der Pfarreibeauftragten ist im 
 
 ###### Art. 61 Zusammenarbeit unter den Kirchgemeinden
 
-<sup>1</sup> Die Kirchgemeinden können sich zu Zweckverbänden zusammenschliessen.[^15]
+<sup>1</sup> Die Kirchgemeinden können sich zu Zweckverbänden zusammenschliessen.[^16]
 
 <sup>2</sup> Sie können auch vertraglich eine Zusammenarbeit vereinbaren, namentlich für die Organisation von Seelsorgeräumen und für die Seelsorge Anderssprachiger.
 
@@ -649,7 +651,7 @@ Die vorzeitige Entlassung gewählter Pfarrer und der Pfarreibeauftragten ist im 
 
 <sup>2</sup> Der Synodalrat kann den Kirchgemeinden die Verwendung von Softwareprogrammen vorschreiben, wenn diese für die Erfüllung seiner Aufgaben gemäss Abs. 1 notwendig sind.
 
-###### Art. 62[^15] Aufsicht
+###### Art. 62[^16] Aufsicht
 
 Die Kirchgemeinden und ihre Verbindungen unterstehen der Aufsicht der Aufsichtskommission über Kirchgemeinden und Zweckverbände sowie der Oberaufsicht des Synodalrates.
 
@@ -677,7 +679,7 @@ Die Körperschaft finanziert sich insbesondere durch:
 - a. die Finanzierung ihrer Aufgaben,
 - b. Baukostenbeiträge und allfällige weitere Leistungen an die Kirchgemeinden.
 
-<sup>2</sup> Die Verwendung von Beiträgen des Kantons an die Körperschaft richtet sich nach den gesetzlichen Bestimmungen und der Finanzordnung[^11].
+<sup>2</sup> Die Verwendung von Beiträgen des Kantons an die Körperschaft richtet sich nach den gesetzlichen Bestimmungen und der Finanzordnung[^12].
 
 ###### Art. 66 Finanzausgleich
 
@@ -691,25 +693,25 @@ Die Körperschaft finanziert sich insbesondere durch:
 
 <sup>1</sup> Zur Ermittlung der Beiträge der Kirchgemeinden an die Körperschaft und der Finanzausgleichsleistungen stellen die Kirchgemeinden der Körperschaft die erforderlichen Finanzdaten elektronisch zur Verfügung.
 
-<sup>2</sup> Erfolgt die Datenübermittlung nicht innert der in der Finanzordnung[^11] festgelegten Frist, setzt der Synodalrat den Beitrag fest.
+<sup>2</sup> Erfolgt die Datenübermittlung nicht innert der in der Finanzordnung[^12] festgelegten Frist, setzt der Synodalrat den Beitrag fest.
 
 ###### Art. 68 Baukostenbeiträge
 
 <sup>1</sup> An Bauten, die zur Entfaltung des kirchlichen Lebens nötig sind, werden den Kirchgemeinden Beiträge ausgerichtet.
 
-<sup>2</sup> Das Reglement über Baukostenbeiträge[^18] regelt die Ausgestaltung der Beiträge, die sich insbesondere an den Kriterien der Nachhaltigkeit und der Ökologie orientieren, und das Verfahren.[^4]
+<sup>2</sup> Das Reglement über Baukostenbeiträge[^19] regelt die Ausgestaltung der Beiträge, die sich insbesondere an den Kriterien der Nachhaltigkeit und der Ökologie orientieren, und das Verfahren.[^4]
 
 ###### Art. 69 Sonderbeiträge
 
 <sup>1</sup> An Ausgaben, welche die Finanzkraft einer Kirchgemeinde übermässig beanspruchen, können Sonderbeiträge ausgerichtet werden.
 
-<sup>2</sup> Die Finanzordnung[^11] regelt die Einzelheiten für die Ausrichtung von Beiträgen für Sonderaufwendungen.[^10]
+<sup>2</sup> Die Finanzordnung[^12] regelt die Einzelheiten für die Ausrichtung von Beiträgen für Sonderaufwendungen.[^11]
 
-###### Art. 70[^10] Kürzung von Finanzausgleichsbeiträgen
+###### Art. 70[^11] Kürzung von Finanzausgleichsbeiträgen
 
-Der Synodalrat kann Beiträge der Kirchgemeinden aus dem Finanzausgleich oder an den Finanzausgleich gemäss den Bestimmungen der Finanzordnung[^11] kürzen.
+Der Synodalrat kann Beiträge der Kirchgemeinden aus dem Finanzausgleich oder an den Finanzausgleich gemäss den Bestimmungen der Finanzordnung[^12] kürzen.
 
-###### Art. 71[^19]
+###### Art. 71[^20]
 
 ###### Art. 72 Steuer-Zweckverbände
 
@@ -739,7 +741,7 @@ Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem
 
 ###### Art. 74 Inkrafttreten
 
-<sup>1</sup> Die Kirchenordnung tritt nach Annahme durch die Stimmberechtigten und Genehmigung durch den Regierungsrat[^20] zusammen mit dem neuen kantonalen Kirchengesetz[^3] in Kraft[^21].
+<sup>1</sup> Die Kirchenordnung tritt nach Annahme durch die Stimmberechtigten und Genehmigung durch den Regierungsrat[^21] zusammen mit dem neuen kantonalen Kirchengesetz[^3] in Kraft[^22].
 
 <sup>2</sup> Sie ersetzt die Kirchenordnung vom 28. November 1982 mit seitherigen Änderungen.
 
@@ -759,8 +761,8 @@ Erhöht sich aufgrund der Änderung von Art. 21 Abs. 2 die Zahl der auf eine Kir
 |---|---|
 | Adliswil | Adliswil |
 | Affoltern a. A. | Aeugst a. A., Affoltern a. A., Hedingen, Obfelden, Ottenbach |
-| Andelfingen-Feuerthalen<sup>[^22]</sup><sup>[^23]</sup><sup>[^24]</sup> | Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Stammheim, Trüllikon, Truttikon |
-| Bauma<sup>[^25]</sup> | Bäretswil, Bauma, Fischenthal |
+| Andelfingen-Feuerthalen<sup>[^23]</sup><sup>[^24]</sup><sup>[^25]</sup> | Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Stammheim, Trüllikon, Truttikon |
+| Bauma<sup>[^26]</sup> | Bäretswil, Bauma, Fischenthal |
 | Birmensdorf | Aesch, Birmensdorf, Uitikon |
 | Bonstetten | Bonstetten, Stallikon, Wettswil a. A. |
 | Bülach | Bachenbülach, Bülach, Hochfelden, Höri, Winkel |
@@ -768,17 +770,17 @@ Erhöht sich aufgrund der Änderung von Art. 21 Abs. 2 die Zahl der auf eine Kir
 | Dietikon | Dietikon |
 | Dübendorf | Dübendorf, Fällanden, Schwerzenbach |
 | Egg | Egg, Maur, Mönchaltorf, Oetwil a. S. |
-| Elgg<sup>[^26]</sup> | Elgg, Hagenbuch |
+| Elgg<sup>[^27]</sup> | Elgg, Hagenbuch |
 | Geroldswil | Geroldswil, Oetwil a. d. L., Weiningen |
-| Glattfelden-Eglisau-Rafz<sup>[^27]</sup> | Eglisau, Glattfelden, Hüntwangen, Rafz, Stadel, Wasterkingen, Weiach, Wil |
+| Glattfelden-Eglisau-Rafz<sup>[^28]</sup> | Eglisau, Glattfelden, Hüntwangen, Rafz, Stadel, Wasterkingen, Weiach, Wil |
 | Hausen-Mettmenstetten | Hausen a. A., Kappel a. A., Knonau, Maschwanden, Mettmenstetten, Rifferswil |
 | Herrliberg | Herrliberg |
 | Hinwil | Hinwil |
 
-| Hombrechtikon<sup>[^28]</sup> | Bubikon (Gemeindeteil Wolfhausen), Grüningen, Hombrechtikon |
+| Hombrechtikon<sup>[^29]</sup> | Bubikon (Gemeindeteil Wolfhausen), Grüningen, Hombrechtikon |
 |---|---|
-| Horgen<sup>[^29]</sup><sup>[^30]</sup> | Horgen |
-| Illnau-Effretikon<sup>[^31]</sup><sup>[^32]</sup> | Brütten, Illnau-Effretikon, Lindau, Weisslingen |
+| Horgen<sup>[^30]</sup><sup>[^31]</sup> | Horgen |
+| Illnau-Effretikon<sup>[^32]</sup><sup>[^33]</sup> | Brütten, Illnau-Effretikon, Lindau, Weisslingen |
 | Kilchberg | Kilchberg |
 | Kloten | Bassersdorf, Kloten, Nürensdorf |
 | Küsnacht-Erlenbach | Erlenbach, Küsnacht |
@@ -792,12 +794,12 @@ Erhöht sich aufgrund der Änderung von Art. 21 Abs. 2 die Zahl der auf eine Kir
 | Regensdorf | Boppelsen, Buchs, Dällikon, Dänikon, Hüttikon, Otelfingen, Regensdorf |
 | Rheinau | Rheinau |
 | Richterswil | Richterswil |
-| Rickenbach-Seuzach<sup>[^33]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
+| Rickenbach-Seuzach<sup>[^34]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
 | Rümlang | Rümlang |
-| Rüti<sup>[^28]</sup> | Bubikon (Gemeindeteil Bubikon), Dürnten, Rüti |
+| Rüti<sup>[^29]</sup> | Bubikon (Gemeindeteil Bubikon), Dürnten, Rüti |
 | Schlieren | Schlieren |
-| St. Petrus Embrachertal<sup>[^34]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
-| St. Pirminius Pfungen<sup>[^35]</sup> | Berg a. I., Buch a. I., Dättlikon, Dorf, Flaach, Henggart, Neftenbach, Pfungen, Volken |
+| St. Petrus Embrachertal<sup>[^35]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
+| St. Pirminius Pfungen<sup>[^36]</sup> | Berg a. I., Buch a. I., Dättlikon, Dorf, Flaach, Henggart, Neftenbach, Pfungen, Volken |
 | Stäfa | Stäfa |
 | Thalwil-Rüschlikon | Rüschlikon, Thalwil |
 | Turbenthal | Turbenthal, Wila, Wildberg |
@@ -805,13 +807,13 @@ Erhöht sich aufgrund der Änderung von Art. 21 Abs. 2 die Zahl der auf eine Kir
 | Urdorf | Urdorf |
 |---|---|
 | Uster | Greifensee, Uster, Volketswil |
-| Wädenswil<sup>[^36]</sup><sup>[^30]</sup> | Wädenswil |
+| Wädenswil<sup>[^37]</sup><sup>[^31]</sup> | Wädenswil |
 | Wald | Wald |
 | Wallisellen | Dietlikon, Wallisellen, Wangen-Brüttisellen |
 | Wetzikon | Gossau, Seegräben, Wetzikon |
 | Winterthur | Winterthur |
-| Zell<sup>[^31]</sup><sup>[^32]</sup> | Schlatt, Zell |
-| Zollikon-Zumikon<sup>[^37]</sup> | Zollikon, Zumikon |
+| Zell<sup>[^32]</sup><sup>[^33]</sup> | Schlatt, Zell |
+| Zollikon-Zumikon<sup>[^38]</sup> | Zollikon, Zumikon |
 | Zürich-Allerheiligen | Zürich (Teile der Quartiere Affoltern, Seebach, Oerlikon und Unterstrass) |
 | Zürich-Bruder Klaus | Zürich (Teile der Quartiere Oberstrass und Unterstrass) |
 | Zürich-Dreikönigen | Zürich (Quartier Enge) |
@@ -845,34 +847,35 @@ Erhöht sich aufgrund der Änderung von Art. 21 Abs. 2 die Zahl der auf eine Kir
 [^5]: LS 101.
 [^6]: Eingefügt durch B vom 1. Dezember 2022 (OS 78, 427; ABl 2022-12-16). In Kraft seit 1. Januar 2024.
 [^7]: LS 170.4.
-[^8]: LS 161.
-[^9]: Eingefügt durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
-[^10]: Fassung gemäss B vom 12. April 2018 (OS 73, 427; ABl 2018-06-08). In Kraft seit 1. Januar 2019.
-[^11]: LS 182.25.
-[^12]: LS 182.22.
-[^13]: LS 182.60.
-[^14]: LS 182.63.
-[^15]: Fassung gemäss B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
-[^16]: LS 175.2.
-[^17]: Aufgehoben durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
-[^18]: LS 182.26.
-[^19]: Aufgehoben durch B vom 1. Dezember 2022 (OS 78, 427; ABl 2022-12-16). In Kraft seit 1. Januar 2024.
-[^20]: Vom Regierungsrat genehmigt am 25. November 2009.
-[^21]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
-[^22]: Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
-[^23]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
-[^24]: Fassung gemäss B vom 28. November 2022 (ABl 2022-12-09). In Kraft seit 1. Januar 2023.
-[^25]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
-[^26]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
-[^27]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
-[^28]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 457; ABl 2016-06-10). In Kraft seit 1. Januar 2017.
-[^29]: Fassung gemäss B vom 27. August 2018 (OS 73, 434; ABl 2018-09-14). In Kraft seit 1. Oktober 2018.
-[^30]: Die Kirchgemeinde Hirzel-Schönenberg-Hütten wurde nach dem Zusammenschluss der Politischen Gemeinden Horgen bzw. Wädenswil auf den 1. Januar 2020 aufgelöst und der entsprechenden Kirchgemeinde zugeordnet (OS 74, 565; ABl 2019-10-11). In Kraft seit 1. Januar 2020.
-[^31]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft seit 26. Oktober 2016.
-[^32]: Fassung gemäss B vom 25. November 2024 (ABl 2024-12-06). In Kraft seit 1. Januar 2025.
-[^33]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^34]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
-[^35]: Fassung gemäss B vom 17. Juni 2021 (ABl 2021-07-02). In Kraft seit 2. Juli 2021.
-[^36]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
-[^37]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
-[^38]: Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
+[^8]: Eingefügt durch B vom 4. Dezember 2025 (OS 81, 329; ABl 2026-06-12). In Kraft seit 1. August 2026.
+[^9]: LS 161.
+[^10]: Eingefügt durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^11]: Fassung gemäss B vom 12. April 2018 (OS 73, 427; ABl 2018-06-08). In Kraft seit 1. Januar 2019.
+[^12]: LS 182.25.
+[^13]: LS 182.22.
+[^14]: LS 182.60.
+[^15]: LS 182.63.
+[^16]: Fassung gemäss B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^17]: LS 175.2.
+[^18]: Aufgehoben durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^19]: LS 182.26.
+[^20]: Aufgehoben durch B vom 1. Dezember 2022 (OS 78, 427; ABl 2022-12-16). In Kraft seit 1. Januar 2024.
+[^21]: Vom Regierungsrat genehmigt am 25. November 2009.
+[^22]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
+[^23]: Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
+[^24]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
+[^25]: Fassung gemäss B vom 28. November 2022 (ABl 2022-12-09). In Kraft seit 1. Januar 2023.
+[^26]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^27]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+[^28]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
+[^29]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 457; ABl 2016-06-10). In Kraft seit 1. Januar 2017.
+[^30]: Fassung gemäss B vom 27. August 2018 (OS 73, 434; ABl 2018-09-14). In Kraft seit 1. Oktober 2018.
+[^31]: Die Kirchgemeinde Hirzel-Schönenberg-Hütten wurde nach dem Zusammenschluss der Politischen Gemeinden Horgen bzw. Wädenswil auf den 1. Januar 2020 aufgelöst und der entsprechenden Kirchgemeinde zugeordnet (OS 74, 565; ABl 2019-10-11). In Kraft seit 1. Januar 2020.
+[^32]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft seit 26. Oktober 2016.
+[^33]: Fassung gemäss B vom 25. November 2024 (ABl 2024-12-06). In Kraft seit 1. Januar 2025.
+[^34]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^35]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
+[^36]: Fassung gemäss B vom 17. Juni 2021 (ABl 2021-07-02). In Kraft seit 2. Juli 2021.
+[^37]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+[^38]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
+[^39]: Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
