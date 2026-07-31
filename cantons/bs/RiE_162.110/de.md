@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 162.110"
 title: "Personalreglement"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/6718/show_as_json"
+version: "2026-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/6838/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4957"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 162.110
 
 Personalreglement
 
-Vom 16. Juli 2002 (Stand 1. Januar 2026)
+Vom 16. Juli 2002 (Stand 1. August 2026)
 
 Der Gemeinderat Riehen
 
@@ -566,6 +566,8 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>2</sup> Der mindestens zweiwöchige Aufenthalt des Neugeborenen im Spital sowie die effektive Dauer des Spitalaufenthalts des Neugeborenen sind mit ärztlichem Attest zu belegen. \*
 
+<sup>2<sup>bis</sup></sup> Im Falle des Todes des anderen Elternteils während der sechs Monate nach der Geburt des Kindes hat die Mitarbeiterin Anspruch auf einen zusätzlichen Urlaub gemäss § 46a. Sie kann diesen Urlaub innert einer Rahmenfrist von sechs Monaten ab dem Tag nach dem Tod wochen- oder tageweise beziehen. \*
+
 <sup>3</sup> Der Anspruch auf Mutterschaftsentschädigung endet vorzeitig am Tag der Wiederaufnahme einer Erwerbstätigkeit, unabhängig vom Beschäftigungsgrad. \*
 
 <sup>4</sup> Die Ferien dürfen nicht gekürzt werden, wenn: \*
@@ -611,17 +613,32 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Krankheit oder Unfall nach Antritt des Adoptionsurlaubs verlängert den Urlaub nicht. \*
 
-###### § 46a \* Bezahlter Vaterschaftsurlaub \*
+###### § 46a \* Bezahlter Urlaub des anderen Elternteils \*
 
-<sup>1</sup> Mitarbeiter, die im Zeitpunkt der Geburt eines Kindes dessen rechtlicher Vater sind oder dies innerhalb der folgenden sechs Monate werden, sowie die Ehefrau der Mutter im Sinne von Art. 255a Abs. 1 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 haben einen Anspruch auf einen Vaterschaftsurlaub von zwanzig Arbeitstagen. \*
+<sup>1</sup> Anspruch auf bezahlten Urlaub des anderen Elternteils von 20 Arbeitstagen hat: \*
 
-<sup>2</sup> Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden. Er kann wochen- oder tageweise bezogen werden.
+- a) \* der Mitarbeiter, der im Zeitpunkt der Geburt des Kindes rechtlicher Vater ist oder dies innert der folgenden sechs Monaten wird;
+- b) \* die Mitarbeiterin, die im Zeitpunkt der Geburt des Kindes der rechtliche andere Elternteil ist.
 
-<sup>3</sup> Wird der Vaterschaftsurlaub bezogen, dürfen die Ferien nicht gekürzt werden. \*
+<sup>2</sup> Der Urlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden. Er kann wochen- oder tageweise bezogen werden. \*
 
-<sup>4</sup> Kündigt die Arbeitgeberin das Arbeitsverhältnis und hat der betreffende Mitarbeiter bzw. die Ehefrau der Mutter Anspruch auf einen Vaterschaftsurlaub, wird die Kündigungsfrist um die noch nicht bezogenen Urlaubstage verlängert. \*
+<sup>3</sup> Wird der Urlaub bezogen, dürfen die Ferien nicht gekürzt werden. \*
+
+<sup>4</sup> Kündigt die Arbeitgeberin das Arbeitsverhältnis und hat die oder der betreffende Mitarbeitende Anspruch auf einen bezahlten Urlaub gemäss Abs. 1, wird die Kündigungsfrist um die noch nicht bezogenen Urlaubstage verlängert. \*
 
 <sup>5</sup> Der Anspruch besteht auch bei Totgeburt, sofern die Schwangerschaft der Mutter des Kindes mindestens 23 Wochen gedauert hat. \*
+
+###### § 46a<sup>bis</sup> \* Urlaub im Falle des Todes der Mutter
+
+<sup>1</sup> Stirbt die Mutter am Tag der Niederkunft oder während der 16 Wochen danach, so hat der andere Elternteil Anspruch auf einen Urlaub von 16 Wochen; dieser Urlaub muss ab dem Tag nach dem Tod an aufeinanderfolgenden Tagen bezogen werden.
+
+<sup>2</sup> Der andere Elternteil hat Anspruch auf den Urlaub, wenn das Kindesverhältnis am Todestag begründet ist oder während der 16 Wochen danach begründet wird.
+
+<sup>3</sup> Bei Hospitalisierung des Neugeborenen nach § 42 Abs. 1 verlängert sich der Urlaub nach Absatz 1 um die Dauer der Hospitalisierung, höchstens jedoch um acht Wochen.
+
+<sup>4</sup> Die Ferien dürfen nicht gekürzt werden.
+
+<sup>5</sup> Die Frist für den Urlaub des anderen Elternteils steht während des Urlaubs gemäss Abs. 1 still.
 
 ###### § 46b \* Betreuungsurlaub für die Pflege schwer beeinträchtigter Kinder
 
@@ -637,13 +654,18 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>6</sup> Die Ferien dürfen nicht gekürzt werden, wenn eine Mitarbeiterin oder ein Mitarbeiter einen Betreuungsurlaub bezieht.
 
-<sup>7</sup> Solange der Anspruch auf Betreuungsurlaub besteht, darf die Arbeitgeberin das Arbeitsverhältnis nicht kündigen, längstens aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen beginnt.
+<sup>7</sup> … \*
 
-###### § 46c \* Bezahlter Urlaub bei eingetragener Partnerschaft
+###### § 46c \* …
 
-<sup>1</sup> Die Mitarbeiterin, deren eingetragene Partnerin ein Kind zur Welt bringt, hat Anspruch auf einen bezahlten Urlaub von zwanzig Arbeitstagen.
+###### § 46c<sup>bis</sup> \* Kündigung zur Unzeit beim Bezug von bezahltem Elternurlaub
 
-<sup>2</sup> Die Modalitäten des Urlaubs richten sich nach § 46a.
+<sup>1</sup> Ergänzend zur Sperrfrist gemäss § 34 Abs. 2 Personalordnung darf die Arbeitgeberin das Arbeitsverhältnis in folgenden Fällen nicht kündigen:
+
+- a) vor Ende des verlängerten Mutterschaftsurlaub gemäss § 42 Abs. 1;
+- b) zwischen dem Beginn des Urlaubs im Falle des Todes des anderen Elternteils gemäss § 42 Abs. 2<sup>bis</sup> und dem letzten bezogenen Urlaubstag. Längstens aber während drei Monaten ab dem Ende der Sperrfrist nach § 34 Abs. 2 Personalordnung;
+- c) während des Urlaubs im Falle des Todes der Mutter gemäss § 46a<sup>bis</sup>;
+- d) solange der Anspruch auf Betreuungsurlaub für die Pflege schwer beeinträchtigter Kinder gemäss § 46b besteht, längstens aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen beginnt.
 
 ###### § 46d \* Unbezahlter Eltern- oder Adoptionsurlaub
 
@@ -1198,6 +1220,18 @@ KB 24.07.2002
 | 02.12.2025 | 01.01.2026 | § 66 Abs. 2, lit. f) | geändert | KB 06.12.2025 |
 | 02.12.2025 | 01.01.2026 | § 66 Abs. 2, lit. g) | eingefügt | KB 06.12.2025 |
 | 09.12.2025 | 01.01.2026 | § 59 Abs. 4 | eingefügt | KB 13.12.2025 |
+| 16.06.2026 | 01.08.2026 | § 42 Abs. 2<sup>bis</sup> | eingefügt | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a | Titel geändert | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a Abs. 1 | geändert | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a Abs. 1, lit. a) | eingefügt | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a Abs. 1, lit. b) | eingefügt | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a Abs. 2 | geändert | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a Abs. 3 | geändert | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a Abs. 4 | geändert | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a<sup>bis</sup> | eingefügt | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46b Abs. 7 | aufgehoben | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46c | aufgehoben | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46c<sup>bis</sup> | eingefügt | KB 16.06.2026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1355,6 +1389,7 @@ KB 24.07.2002
 | § 42 Abs. 1, lit. a) | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
 | § 42 Abs. 1, lit. b) | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
 | § 42 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 42 Abs. 2<sup>bis</sup> | 16.06.2026 | 01.08.2026 | eingefügt | KB 16.06.2026 |
 | § 42 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
 | § 42 Abs. 4 | 15.12.2020 | 01.01.2021 | eingefügt | KB 19.12.2020 |
 | § 45a | 17.12.2013 | 29.12.2013 | eingefügt | - |
@@ -1373,13 +1408,24 @@ KB 24.07.2002
 | § 46 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
 | § 46a | 15.12.2020 | 01.01.2021 | eingefügt | KB 19.12.2020 |
 | § 46a | 19.12.2023 | 01.01.2024 | Titel geändert | KB 23.12.2023 |
+| § 46a | 16.06.2026 | 01.08.2026 | Titel geändert | KB 16.06.2026 |
 | § 46a Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 46a Abs. 1 | 16.06.2026 | 01.08.2026 | geändert | KB 16.06.2026 |
+| § 46a Abs. 1, lit. a) | 16.06.2026 | 01.08.2026 | eingefügt | KB 16.06.2026 |
+| § 46a Abs. 1, lit. b) | 16.06.2026 | 01.08.2026 | eingefügt | KB 16.06.2026 |
+| § 46a Abs. 2 | 16.06.2026 | 01.08.2026 | geändert | KB 16.06.2026 |
 | § 46a Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 46a Abs. 3 | 16.06.2026 | 01.08.2026 | geändert | KB 16.06.2026 |
 | § 46a Abs. 4 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 46a Abs. 4 | 16.06.2026 | 01.08.2026 | geändert | KB 16.06.2026 |
 | § 46a Abs. 5 | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 46a<sup>bis</sup> | 16.06.2026 | 01.08.2026 | eingefügt | KB 16.06.2026 |
 | § 46b | 06.07.2021 | 15.07.2021 | eingefügt | KB 10.07.2021 |
 | § 46b Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 46b Abs. 7 | 16.06.2026 | 01.08.2026 | aufgehoben | KB 16.06.2026 |
 | § 46c | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 46c | 16.06.2026 | 01.08.2026 | aufgehoben | KB 16.06.2026 |
+| § 46c<sup>bis</sup> | 16.06.2026 | 01.08.2026 | eingefügt | KB 16.06.2026 |
 | § 46d | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
 | § 46e | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
 | § 51 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
