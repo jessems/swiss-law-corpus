@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.401"
 title: "Verordnung über die Arbeitsverhältnisse der Lehrpersonen an den öffentlichen Schulen"
 lang: "de"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/251046/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261906/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14000"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Schaffhausen
 Verordnung über die Arbeitsverhältnisse der
 Lehrpersonen an den öffentlichen Schulen
 (Lehrerverordnung)
-Vom 25. Oktober 2005 (Stand 1. Februar 2025)
+Vom 25. Oktober 2005 (Stand 1. August 2026)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 55 des Schulgesetzes vom 27. April 1981, auf § 13 Abs. 2
 des Dekrets über die Schaffhauser Sonderschulen vom 19. Januar 2004, auf
@@ -1019,8 +1019,13 @@ zwei Jahren
 85%
 
 Ab dem zweiten Jahr der kantonalen
-In der Schweiz aner--Intensivbegleitung zum Einstieg in den kannter höchstmögliLehrberuf
-cher Fachabschluss im
+Intensivbegleitung zum Einstieg in den
+Lehrberuf; Während der Absolvierung
+des berufsintegrierten Studiengangs
+27+ an der Pädagogischen Hochschule Schaffhausen nach erfolgreichem
+Abschluss der Eignungsabklärung *
+
+In der Schweiz aner--kannter höchstmöglicher Fachabschluss im
 Unterrichtsfach; Vollständiger Besuch eines EDK anerkannten
 Studiengangs einer
 unteren Schulstufe an
@@ -1154,10 +1159,11 @@ pflichtiges Pensum
 Master Schulische
 Heilpädagogik
 
-EDK anerkanntes
-Lehrdiplom, Unbefristete Anstellung als
-Lehrperson im Kanton
-Schaffhausen, Konferenzpflichtiges Pensum während des gesamten Studiums
+Unbefristete Anstellung als Lehrperson im
+Kanton Schaffhausen,
+Konferenzpflichtiges
+Pensum während des
+gesamten Studiums *
 
 100%
 
@@ -1807,6 +1813,24 @@ geändert
 
 2024-07
 
+18.08.2026 01.08.2026
+
+§ A1-1 Abs. 1, Tabelle, "85%" /
+"Lehrpersonen"
+
+geändert
+
+2026-23
+
+18.08.2026 01.08.2026
+
+§ A2-1 Abs. 1, Tabelle, "Master
+Schulische Heilpädagogik" / "Voraussetzungen"
+
+geändert
+
+2026-23
+
 25
 
 410.401
@@ -2313,6 +2337,15 @@ Abl. 2023, S. 835
 totalrevidiert Abl. 07.06.2024,
 S. 9
 
+§ A1-1 Abs. 1, Tabelle, "85%" /
+"Lehrpersonen"
+
+18.08.2026 01.08.2026
+
+geändert
+
+2026-23
+
 § A1-2
 
 09.05.2023 01.08.2023
@@ -2338,6 +2371,15 @@ eingefügt
 
 Abl. 07.06.2024,
 S. 9
+
+§ A2-1 Abs. 1, Tabelle, "Master
+Schulische Heilpädagogik" / "Voraussetzungen"
+
+18.08.2026 01.08.2026
+
+geändert
+
+2026-23
 
 § A2-1 Abs. 1, Tabelle, "Master
 Schulische Heilpädagogik" / "Bezahlter Urlaub"
