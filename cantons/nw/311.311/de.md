@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.311"
 title: "Regionales Schulabkommen Zentralschweiz"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254808/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12952"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 311.311
 Regionales Schulabkommen Zentralschweiz
 (RSZ)
-vom 19. Mai 2011 (Stand 1. August 2025)
+vom 19. Mai 2011 (Stand 1. August 2026)
 Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden
 und Zug treffen folgendes Abkommen:
 1 Allgemeine Bestimmungen
@@ -369,26 +369,37 @@ Geschäftsstelle eintreffen.
 
 A1 Anhang 1: Höhe der Beiträge und Regelung des Wohnsitzes
 Art. A1-1
+Ausbildungstyp
+
+Beitrag pro
+Schuljahr5)
+
+Anwendbare
+Wohnsitzregelung
+
 1
 
 Sekundarstufe I (inkl. Untergymnasium)
 
-Ausbildungstyp
-
-Beitrag pro Schuljahr5)
-
-Anwendbare Wohnsitzregelung
-
-Sekundarstufe I (inkl.
-Untergymnasium)
-
-16'700.– *
+16'700.-
 
 Art. 4 dieser Vereinbarung
 
 2
 
-Sekundarstufe II:
+Sekundarstufe II
+
+2.1 Gymnasien (nach MAR)
+
+19'800.-
+
+Art. 4 dieser Vereinbarung
+
+2.2 Fachmittelschulen, Vollzeitausbildung
+
+18'000.-
+
+Art. 4 dieser Vereinbarung
 
 5)
 
@@ -400,86 +411,50 @@ Rechnung gestellt
 311.311
 Ausbildungstyp
 
-Beitrag pro Schuljahr6)
+2.3 Maturitätskurse für Erwachsene
 
-Anwendbare Wohnsitzregelung
+Beitrag pro
+Schuljahr)
 
-Gymnasien (nach
-MAR)
+Anwendbare
+Wohnsitzregelung
 
-19'800.– *
-
-Art. 4 dieser Vereinbarung
-
-Fachmittelschulen,
-Vollzeitausbildung
-
-18'000.– *
+8'400.-
 
 Art. 4 dieser Vereinbarung
 
-Maturitätskurse für Er- 8'400.– *
-wachsene
-
-Art. 4 dieser Vereinbarung
-
-Fachmaturitätsjahr und 670.– *
-Vorbereitungskurse
-auf Hochschulstudiengänge, Teilzeitausbildungen je Jahreswochenlektion
-
-Art. 4 dieser Vereinbarung
-
+2.4 Fachmaturitätsjahr und Vorbe- 670.reitungskurse auf Hochschulstudiengänge, Teilzeitausbildungen je Jahreswochenlektion
 3
 
-Tertiärstufe:
+Art. 4 dieser Vereinbarung
 
-Ausbildungstyp
+Tertiärstufe
 
-Beitrag pro Schuljahr7)
+3.1 Höhere Fachschulen, Vollzeit- 11'330.ausbildungen
 
-Anwendbare Wohnsitzregelung
+Art. 4 dieser Vereinbarung
 
-Fachschulen und Höhere Fachschulen,
-Vollzeitausbildungen
+3.2 Höhere Fachschulen, Teilzeit- 380.ausbildungen je Jahreswochenlektion
 
-11'330.– *
+Art. 4 dieser Vereinbarung
 
-Art. 4 dieser Vereinbarung *
+3.3 aufgehoben per 1.8.2015
+3.4 Pädagogische Hochschulen
+Je ECTS-Punkt Interkantonale
+Luzern und Zug: Diplomerwei- 1/60 des jeweils Fachhochschulterungsstudien (Erwerb einer geltenden FHV- vereinbarung
+Lehrbefähigung für ein zusätz- Tarifs für die
+liches Fach) je ECTS-Punkt
+Lehrerbildung
+1–3
 
-Fachschulen und Hö- 380.– *
-here Fachschulen,
-Teilzeitausbildungen je
-Jahreswochenlektion
+…*
 
-Art. 4 dieser Vereinbarung *
-
-Pädagogische Hochschulen Luzern und
-Zug: Diplomerweiterungsstudien (Erwerb
-einer Lehrbefähigung
-für ein zusätzliches
-Fach) je ECTS-Punkt
-
-Interkantonale Fachhochschulvereinbarung *
-
-Je ECTS-Punkt 1/60
-von 25'800.– *
-
-Bei einer Abrechnung nach Semestern wird 50 Prozent des Beitrags pro Schuljahr in
-Rechnung gestellt
-7)
-Bei einer Abrechnung nach Semestern wird 50 Prozent des Beitrags pro Schuljahr in
-Rechnung gestellt
-6)
-
-8
-
-311.311
 A2 Anhang 2: Liste der Schulen
 Art. A2-1
-Die Liste der Schulen und die jeweilige Übernahme des Kantonsbeitrags kann auf der Bildungsdirektion oder im Internet unter bildungz.ch/bkz/organisation/arbeiten/schulabkommen eingesehen werden.
+Die Liste der Schulen und die jeweilige Übernahme des Kantonsbeitrags kann auf der Bildungsdirektion oder im Internet unter https://bildung-z.ch/bkz/arbeiten/schulabkommen eingesehen werden. *
 1
 
-9
+8
 
 311.311
 
@@ -594,7 +569,7 @@ telschulen, Vollzeitausbildung" / "Beitrag pro Schuljahr"
 
 2022-014
 
-10
+9
 
 311.311
 Beschluss Inkrafttreten Element
@@ -716,6 +691,55 @@ pro Schuljahr"
 
 2025-020
 
+06.03.2026 01.08.2026
+
+Art. A1-1 Abs. 1a
+
+2026-012
+
+10
+
+eingefügt
+
+311.311
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+06.03.2026 01.08.2026
+
+Art. A1-1 Abs. 1
+
+aufgehoben
+
+2026-012
+
+06.03.2026 01.08.2026
+
+Art. A1-1 Abs. 2
+
+aufgehoben
+
+2026-012
+
+06.03.2026 01.08.2026
+
+Art. A1-1 Abs. 3
+
+aufgehoben
+
+2026-012
+
+06.03.2026 01.08.2026
+
+Art. A2-1 Abs. 1
+
+geändert
+
+2026-012
+
 11
 
 311.311
@@ -756,12 +780,36 @@ geändert
 
 2024-008
 
+Art. A1-1 Abs. 1a
+
+06.03.2026 01.08.2026
+
+eingefügt
+
+2026-012
+
+Art. A1-1 Abs. 1
+
+06.03.2026 01.08.2026
+
+aufgehoben
+
+2026-012
+
 Art. A1-1 Abs. 1, Tabelle, "Sekundar- 09.02.2020 01.08.2022
 stufe I (inkl. Untergymnasium)" / "Beitrag pro Schuljahr"
 
 geändert
 
 2022-014
+
+Art. A1-1 Abs. 2
+
+06.03.2026 01.08.2026
+
+aufgehoben
+
+2026-012
 
 Art. A1-1 Abs. 2, Tabelle, "Gymnasien (nach MAR)" / "Beitrag pro Schuljahr"
 
@@ -831,14 +879,31 @@ aufgehoben
 
 2022-013
 
-Art. A1-1 Abs. 3, Tabelle, "Fachschu- 06.03.2017 01.08.2017
-len und Höhere Fachschulen, Vollzeitausbildungen" / "Beitrag pro
-Schuljahr"
+Art. A1-1 Abs. 3
+
+06.03.2026 01.08.2026
+
+aufgehoben
+
+2026-012
 
 geändert
 
 A 2017, 500; A
 2018, 441
+
+Art. A1-1 Abs. 3, Tabelle, "Fachschu- 06.03.2017 01.08.2017
+len und Höhere Fachschulen, Vollzeitausbildungen" / "Beitrag pro
+Schuljahr"
+
+12
+
+311.311
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
 
 Art. A1-1 Abs. 3, Tabelle, "Fachschu- 06.03.2017 01.08.2017
 len und Höhere Fachschulen, Vollzeitausbildungen" / "Anwendbare
@@ -856,15 +921,6 @@ geändert
 
 A 2017, 500; A
 2018, 441
-
-12
-
-311.311
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Art. A1-1 Abs. 3, Tabelle, "Fachschu- 06.03.2017 01.08.2017
 len und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion" / "Anwendbare Wohnsitzregelung"
@@ -942,6 +998,17 @@ geändert
 A 2017, 500; A
 2018, 441
 
+10.02.2015 01.08.2015
+
+13
+
+311.311
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Art. A1-1 Abs. 3, Tabelle, "Pädagogi- 09.02.2023 01.08.2023
 sche Hochschulen Luzern und Zug:
 Diplomerweiterungsstudien (Erwerb
@@ -951,6 +1018,12 @@ geändert
 
 2023-010
 
-10.02.2015 01.08.2015
+Art. A2-1 Abs. 1
 
-13
+geändert
+
+2026-012
+
+14
+
+06.03.2026 01.08.2026
