@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Verordnung vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS)"
 short: "EDAV-DS"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2015-843-20260101-de-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2015-843-20260801-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ein-, Durch- und Ausfuhr von Tieren <br>und Tierprodukt
 
 (EDAV-DS)
 
-vom 18. November 2015 (Stand am 1. Januar 2026)
+vom 18. November 2015 (Stand am 1. August 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1554,7 +1554,7 @@ Gesundheitsbescheinigungen nach den Artikeln 48–50, für die im E-Cert eine Vo
 
 ###### Art. 115[^202] Übergangsbestimmung zur Änderung vom 28. Mai 2025
 
-Pelze und Pelzprodukte, die nicht unter Artikel 10*c* oder 10*d*fallen, dürfen noch bis zum 30. Juni 2027 eingeführt und bis zum 30. Juni 2029 verkauft werden.
+Pelze und Pelzprodukte, die nicht unter Artikel 10*c* oder 10*d*fallen, dürfen noch bis zum 30. Juni 2029 eingeführt und bis zum 30. Juni 2030 verkauft werden.
 
 Anhang
 
@@ -1777,7 +1777,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^199]: SR 641.20
 [^200]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 411).
 [^201]: Eingefügt durch Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 267).
-[^202]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 373).
+[^202]: Eingefügt durch Ziff. I der V vom 28. Mai 2025 (AS 2025 373). Fassung gemäss Ziff. I 1 der V vom 5. Juni 2026 über die Verlängerung der Übergangsfristen zum Einfuhrverbot für tierquälerisch erzeugte Pelze und Pelzprodukte, in Kraft seit 1. Aug. 2026 (AS 2026 327).
 [^203]: [AS 2007 1847; 2008 2985 Anhang 6 Ziff. II 1, 4157, 5197; 2009 1567; 2011 2699 Anhang 8 Ziff. II 6, 5803 Anhang 2 Ziff. II 7; 2012 2855; 2013 949, 3041 Ziff. I 15; 2014 1691 Anhang 3 Ziff. II 10, 2243 Anhang Ziff. 3]
 [^204]: [AS 2007 2743; 2008 4167, 4867; 2012 2861, 6407 Anhang 2 Ziff. 3; 2014 4521 Anhang 6 Ziff. II 3]
 [^205]: [AS 2008 4173, 4869; 2009 1569; 2011 2699 Anhang 8 Ziff. II 7; 2012 2863; 2015 1827 Ziff. II]

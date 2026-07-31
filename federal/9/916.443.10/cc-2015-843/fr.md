@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Ordonnance du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT)"
 short: "OITE-PT"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-843-20260101-fr-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2015-843-20260801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>réglant les échanges d’importation, de transit et d’exporta
 
 (OITE-PT)
 
-du 18 novembre 2015 (État le 1<sup>er</sup> janvier 2026)
+du 18 novembre 2015 (État le 1<sup>er</sup> août 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1552,9 +1552,9 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 Les certificats sanitaires établis conformément aux art. 48 à 50 et pour lesquels des modèles sont disponibles dans eCert pour l’exportation d’animaux et de produits animaux vers les pays tiers peuvent encore être établis et traités sur papier jusqu’au 31 décembre 2024.
 
-###### Art. 115[^206] Disposition transitoire de la modification du 28 mai 2025
+###### Art. 115[^206] Disposition transitoire relative à la modification du 28 mai 2025
 
-Les fourrures et les produits de la pelleterie qui ne relèvent pas de l’art. 10*c* ou 10*d* peuvent encore être importés jusqu’au 30 juin 2027 et vendus jusqu’au 30 juin 2029.
+Les fourrures et les produits de la pelleterie qui ne relèvent pas de l’art. 10*c* ou 10*d* peuvent encore être importés jusqu’au 30 juin 2029 et vendus jusqu’au 30 juin 2030.
 
 Annexe
 
@@ -1781,7 +1781,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^203]: RS 641.20
 [^204]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
 [^205]: Introduit par le ch. I de l’O du 31 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 267).
-[^206]: Introduit par le ch. I de l’O du 28 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 373).
+[^206]: Introduit par le ch. I de l’O du 28 mai 2025 (RO 2025 373). Nouvelle teneur selon le ch. I 1 de l’O du 5 juin 2026 sur la prolongation des délais transitoires relatifs à l’interdiction d’importer des fourrures et produits de la pelleterie obtenus par des méthodes cruelles pour les animaux, en vigueur depuis le 1er août 2026 (RO 2026 327).
 [^207]: [RO 2007 1847, 2008 2985 annexe 6 ch. II 1 4157 5197, 2009 1567, 2011 2699 annexe 8 ch. II 6 5803 annexe 2 ch. II 7, 2012 2855, 2013 949 3041 I 15, 2014 1691 annexe 3 ch. II 10 2243 annexe ch. 3]
 [^208]: [RO 2007 2743, 2008 4167 4867, 2012 28616407 annexe 2 ch. 3, 2014 4521 annexe 6 ch. II 3]
 [^209]: [RO 2008 4173 4869, 2009 1569, 2011 2699 annexe 8 ch. II 7, 2012 2863, 2015 1827 II]

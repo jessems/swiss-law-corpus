@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT)"
 short: "OITE-PT"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2015-843-20260101-it-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20260801/it/xml/fedlex-data-admin-ch-eli-cc-2015-843-20260801-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente l’importazione, il transito e l’esportazione <br>d
 
 (OITE-PT)
 
-del 18 novembre 2015 (Stato 1° gennaio 2026)
+del 18 novembre 2015 (Stato 1° agosto 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1556,7 +1556,7 @@ I certificati sanitari secondo gli articoli 48–50 per l’esportazione di anim
 
 ###### Art. 115[^204] Disposizione transitoria della modifica del 28 maggio 2025
 
-Le pellicce e i prodotti di pellicceria non contemplati dagli articoli 10*c* o 10*d* possono essere importati fino al 30 giugno 2027 e venduti fino al 30 giugno 2029.
+Le pellicce e i prodotti di pellicceria non contemplati dagli articoli 10*c* o 10*d*possono essere importati fino al 30 giugno 2029 e venduti fino al 30 giugno 2030.
 
 Allegato
 
@@ -1781,7 +1781,7 @@ I seguenti atti normativi sono modificati come segue:
 [^201]: RS 641.20
 [^202]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
 [^203]: Introdotto della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^204]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 373).
+[^204]: Introdotto dalla cifra I dell’O del 28 mag. 2025 (RU 2025 373). Nuovo testo giusta la cifra I n. 1 dell’O del 5 giu. 2026 concernente la proroga dei termini transitori relativi al divieto di importazione di pellicce e prodotti di pellicceria ottenuti con metodi che infliggono sofferenze agli animali, in vigore dal 1° ago. 2026 (RU 2026 327).
 [^205]: [RU 2007 1847; 2008 2985 all. 6 cifra II n. 1, 4157, 5197; 2009 1567; 2011 2699 all. 8 cifra II n. 6, 5803 all. 2 cifra II n. 7; 2012 2855; 2013 949, 3041 cifra I n. 15; 2014 1691 all. 3 cifra II n. 10, 2243 all. n. 3]
 [^206]: [RU 2007 2743; 2008 4167, 4867; 2012 2861, 6407 all. 2 n. 3; 2014 4521 all. 6 cifra II n. 3]
 [^207]: [RU 2008 4173, 4869; 2009 1569; 2011 2699 all. 8 cifra II n. 7; 2012 2863; 2015 1827 II]
