@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.215"
 title: "Verordnung über die Aus-, Fort- und Weiterbildung sowie den Bildungsurlaub"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.215/versions/2516/show_as_json"
+version: "2026-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.215/versions/3045/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20675"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Aus-, Fort- und Weiterbildung sowie den Bildungsurlaub
 
 (Weiterbildungsverordnung; WBVO)
 
-Vom 5. Dezember 2023 (Stand 1. Januar 2024)
+Vom 5. Dezember 2023 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung gilt für alle in einem öffentlich-rechtlichen Arbeitsverhältnis stehenden Mitarbeiterinnen und Mitarbeiter des Kantons.
 
-<sup>2</sup> Vorbehalten bleiben besondere Bestimmungen, namentlich für Lehrpersonen sowie für Mitarbeiterinnen und Mitarbeiter der Polizei.
+<sup>2</sup> Vorbehalten bleiben besondere Bestimmungen, namentlich für Lehrpersonen, Teile des Hochschulpersonals sowie für Mitarbeiterinnen und Mitarbeiter der Polizei. \*
 
 <sup>3</sup> Die Justizverwaltung, die Datenschutzstelle sowie die Ombudsstelle sind von der Pflicht ausgenommen:
 
@@ -272,12 +272,14 @@ GS 2023/081
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 05.12.2023 | 01.01.2024 | Erlass | Erstfassung | GS 2023/081 |
+| 07.07.2026 | 01.08.2026 | § 2 Abs. 2 | geändert | GS 2026/031 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.12.2023 | 01.01.2024 | Erstfassung | GS 2023/081 |
+| § 2 Abs. 2 | 07.07.2026 | 01.08.2026 | geändert | GS 2026/031 |
 
 [^1]: BGS 154.21
 [^2]: BGS 154.211
