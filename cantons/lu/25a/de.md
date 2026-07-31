@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257251/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 25a
 Verordnung
 zum Registergesetz
 (Registerverordnung)
-vom 27. November 2009 (Stand 1. Januar 2026)
+vom 27. November 2009 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -216,6 +216,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
@@ -248,6 +249,7 @@ Beschlussdatum
 28.11.2023
 19.11.2024
 09.12.2025
+16.06.2026
 11.11.2014
 11.12.2018
 10.12.2019
@@ -280,6 +282,7 @@ Inkrafttreten
 01.04.2024
 01.01.2025
 01.01.2026
+01.08.2026
 01.01.2015
 01.01.2019
 01.01.2020
@@ -298,6 +301,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -344,6 +348,7 @@ G 2023-092
 G 2023-092
 G 2024-084
 G 2025-098
+2026-037
 G 2014 374
 G 2018-101
 G 2019-074
@@ -391,6 +396,7 @@ Beschlussdatum
 19.11.2024
 19.11.2024
 09.12.2025
+16.06.2026
 
 Inkrafttreten
 01.01.2010
@@ -423,6 +429,7 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2026
+01.08.2026
 
 Element
 Erlass
@@ -455,6 +462,7 @@ Anhang 2
 Anhang 1
 Anhang 2
 Anhang 1
+Anhang 1
 
 Änderung
 Erstfassung
@@ -477,6 +485,7 @@ Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -519,9 +528,10 @@ G 2023-092
 G 2024-084
 G 2024-084
 G 2025-098
+2026-037
 
 Anhang 1
-(Stand 01.01.2026)
+(Stand 01.08.2026)
 
 Zugriffsberechtigungen kantonale Einwohnerplattform
 (§ 9 Registergesetz; § 4 Registerverordnung)
@@ -1250,6 +1260,7 @@ X
 –
 
 Lustat Statistik Luzern
+
 Zentrale Statistikstelle und registerführende Stelle
 
 Gemeinden
@@ -1594,6 +1605,30 @@ X
 
 X
 
+DS Soziales und Gesellschaft: Kindheit-Jugend-Familie
+und Integration
+
+A, B, D,
+E, F
+
+M4
+
+X
+
+–
+
+–
+
+A, B, D, E
+
+KT
+
+X
+
+X
+
+X
+
 DS Soziales und Gesellschaft: Rechtsdienst
 
 M2
@@ -1604,8 +1639,6 @@ X
 
 X
 
-A, B, D,
-E, F
 B, C, E
 
 KT
@@ -1834,6 +1867,17 @@ X
 
 –
 
+Bildungs- und Kulturdepartement
+
+Finanzdepartement
+
+Justiz- und Sicherheitsdepartement
+Departementssekretariat: Anlaufstelle
+Bedrohungsmanagement
+
+Departementssekretariat, Abteilung Gemeinden,
+Fachbereich Zivilstandswesen
+
 M1
 
 X
@@ -1852,6 +1896,8 @@ X
 
 –
 
+Luzerner Polizei
+
 M2
 
 X
@@ -1869,17 +1915,6 @@ X
 X
 
 X
-
-Bildungs- und Kulturdepartement
-
-Finanzdepartement
-
-Justiz- und Sicherheitsdepartement
-Departementssekretariat: Anlaufstelle
-Bedrohungsmanagement
-Departementssekretariat, Abteilung Gemeinden,
-Fachbereich Zivilstandswesen
-Luzerner Polizei
 
 Luzerner Polizei: Kantonales Passbüro
 
@@ -2061,7 +2096,7 @@ X
 
 X
 
-B, C, E
+B, C, E, F
 
 KT
 
