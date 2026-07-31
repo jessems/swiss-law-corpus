@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.11"
 title: "Dienstordnung der Bildungs-, Kultur- und Sportdirektion"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257077/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3103"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Bildungs-, Kultur- und Sportdirektion (Do BKSD)
-Vom 14. Dezember 2021 (Stand 1. Januar 2026)
+Vom 14. Dezember 2021 (Stand 1. August 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 24 Abs. 1 des Gesetzes über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft vom 28. September 20172),
@@ -249,8 +249,10 @@ a.
 die Schulinformatik;
 b.
 die Schulabkommen;
+*
 c.
-Bildungsprojekte und das Bildungsmonitoring.
+Bildungsprojekte und das Bildungsmonitoring;
+d. * die Verfahren zur Erteilung und Aufhebung von Verboten der Unterrichtstätigkeit.
 2.3 Dienststelle Amt für Kind, Jugend und Behindertenangebote (AKJB)
 § 13
 Organisation
@@ -1223,6 +1225,26 @@ eingefügt
 
 2026.002
 
+16.06.2026
+
+01.08.2026
+
+§ 12 Abs. 4, Bst. c.
+
+geändert
+
+2026.039
+
+16.06.2026
+
+01.08.2026
+
+§ 12 Abs. 4, Bst. d.
+
+eingefügt
+
+2026.039
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.118
@@ -1251,6 +1273,26 @@ Erlass
 Erstfassung
 
 GS 2021.118
+
+§ 12 Abs. 4, Bst. c.
+
+16.06.2026
+
+01.08.2026
+
+geändert
+
+2026.039
+
+§ 12 Abs. 4, Bst. d.
+
+16.06.2026
+
+01.08.2026
+
+eingefügt
+
+2026.039
 
 § 30 Abs. 1, Bst. b.
 
