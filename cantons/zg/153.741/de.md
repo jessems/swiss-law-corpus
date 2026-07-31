@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.741"
 title: "Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raum und Verkehr; Baurecht an das Amt für Raum und Verkehr bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung, Schutz des ökologischen Gleichgewichts, Energiebeiträge an das Amt für Umwelt; Bewilligungen zur Personenbeförderung und zur Abgabe von Stellungnahmen zu Konzessionsgesuchen des Bundesamts für Verkehr an das Amt für Raum und Verkehr"
 lang: "de"
-version: "2024-04-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/2546/show_as_json"
+version: "2026-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/3035/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20099"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nac
 
 (Delegationsverfügung der Baudirektion)
 
-Vom 12. Mai 2003 (Stand 1. April 2024)
+Vom 12. Mai 2003 (Stand 1. August 2026)
 
 Die Baudirektion des Kantons Zug,
 
@@ -39,46 +39,51 @@ verfügt:
 - b) \* Entscheide des Kantons gemäss § 10 PBG;
 - c) \* Entscheide über Ausnahmen von kantonalen Plänen und Bauvorschriften im Rahmen des PBG gemäss § 14 PBG;
 - d) \* Vorprüfung von gemeindlichen Bauvorschriften, Zonen- oder Bebauungsplänen gemäss § 39 Abs. 1 PBG, falls das einfache Verfahren gemäss § 40 PBG zulässig ist. Die Vorprüfung aller gemeindlichen Erschliessungs-, Baulinien- und Strassenpläne erfolgt jedoch durch das Tiefbauamt;
-- e) \* Genehmigung der gemeindlichen Richtpläne gemäss §§ 5 Abs. 2 Bst. c und 43 PBG.
+- e) \* …
+- f) \* Prüfung und Entscheid über Abbruchprämiengesuche sowie Kontrolle und Auszahlung der Abbruchprämie nach § 3 der Einführungsverordnung zum Bundesgesetz über die Raumplanung vom 23. Juni 2026 (EV RPG)[^6];
+- g) \* Prüfung und Entscheid über Ausnahmebewilligungen nach § 7 Abs. 6 EV RPG;
+- h) \* Prüfung und Entscheid über den ausnahmsweisen Verzicht auf die Wiederherstellung des rechtmässigen Zustands nach § 8 Abs. 1 EV RPG;
+- i) \* Prüfung und Entscheid über umweltschutzrechtliche Erleichterungen nach § 12 EV RPG.
 
 ###### Ziff. 3
 
 <sup>1</sup> Die Befugnisse der Baudirektion im Submissionsrecht werden wie folgt delegiert: \*
 
-- a) \* Das Amt, das die Vergabe vorbereitet, bestimmt die Verfahrensart (§ 6 Abs. 1 Bst. c der Submissionsverordnung vom 20. Februar 2024, SubV[^6]). Im Rahmen der Anweisungsberechtigung können die Abteilungen und Mitarbeitenden die Verfahrensart selber bestimmen.
+- a) \* Das Amt, das die Vergabe vorbereitet, bestimmt die Verfahrensart (§ 6 Abs. 1 Bst. c der Submissionsverordnung vom 20. Februar 2024, SubV[^7]). Im Rahmen der Anweisungsberechtigung können die Abteilungen und Mitarbeitenden die Verfahrensart selber bestimmen.
 - b) \* Die Zuschlagskompetenzen der Ämter, Abteilungen und Mitarbeitenden ergeben sich aus der Anweisungsberechtigung.
 
 <sup>2</sup> Die Befugnis der Baudirektion zur Kreditfreigabe, zur Einholung von verwaltungsexternen Gutachten und zur Verabschiedung der Schlussabrechnung wird im Rahmen der Anweisungsberechtigung an die Amtsleitung bzw. die stellvertretende Amtsleitung delegiert, welche das Projekt führt. \*
 
 ###### Ziff. 4
 
-<sup>1</sup> Die der Baudirektion gemäss § 3 Abs. 2 der Verordnung zum Gesetz über Strassen und Wege vom 18. Februar 1997 (V GSW)[^7] übertragene Kompetenz zur Erteilung von Konzessionen für Sondernutzungen an kantonalen Strassen und Wegen wird dem Tiefbauamt übertragen. \*
+<sup>1</sup> Die der Baudirektion gemäss § 3 Abs. 2 der Verordnung zum Gesetz über Strassen und Wege vom 18. Februar 1997 (V GSW)[^8] übertragene Kompetenz zur Erteilung von Konzessionen für Sondernutzungen an kantonalen Strassen und Wegen wird dem Tiefbauamt übertragen. \*
 
 ###### Ziff. 5
 
-<sup>1</sup> Folgende der Baudirektion (§ 3 Abs. 1 des Gesetzes über die Gewässer vom 25. November 1999, GewG[^8]) zustehenden Befugnisse werden dem Amt für Raum und Verkehr übertragen: \*
+<sup>1</sup> Folgende der Baudirektion (§ 3 Abs. 1 des Gesetzes über die Gewässer vom 25. November 1999, GewG[^9]) zustehenden Befugnisse werden dem Amt für Raum und Verkehr übertragen: \*
 
-- a) \* Ausnahmen zur Eindeckung und Eindolung von Fliessgewässern gemäss Art. 38 Abs. 2 Bundesgesetz über den Schutz der Gewässer vom 24. Januar 1991 (Gewässerschutzgesetz, GSchG)[^9].
+- a) \* Ausnahmen zur Eindeckung und Eindolung von Fliessgewässern gemäss Art. 38 Abs. 2 Bundesgesetz über den Schutz der Gewässer vom 24. Januar 1991 (Gewässerschutzgesetz, GSchG)[^10].
 - b) \* …
 
 ###### Ziff. 6 \* …
 
 ###### Ziff. 6a \*
 
-<sup>1</sup> Folgende der Baudirektion (§ 2 Abs. 1 Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 29. Januar 1998, EG USG[^10]; § 7 Abs. 1 Ziff. 6 Delegationsverordnung vom 28. November 2017, DelV[^11]) zustehenden Befugnisse werden dem Amt für Umwelt übertragen: \*
+<sup>1</sup> Folgende der Baudirektion (§ 2 Abs. 1 Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 29. Januar 1998, EG USG[^11]; § 7 Abs. 1 Ziff. 6 Delegationsverordnung vom 28. November 2017, DelV[^12]) zustehenden Befugnisse werden dem Amt für Umwelt übertragen: \*
 
-- a) \* Verfügung betreffend Untersuchung, Überwachung und Sanierung belasteter Standorte gemäss Art. 32c Abs. 3 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 (USG)[^12];
+- a) \* Verfügung betreffend Untersuchung, Überwachung und Sanierung gemäss Art. 32c Abs. 1 und 3 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 (USG)[^13];
 - b) \* Verfügung betreffend Rückerstattung von Kosten für die notwendigen Untersuchungsmassnahmen gemäss Art. 32d Abs. 5 USG;
 - c) \* Verfügung betreffend Sicherstellung der Kostendeckung nach Art. 32d<sup>bis</sup> Abs. 1 und 2 USG;
 - d) \* Bewilligung zur Veräusserung oder Teilung eines im Kataster der belasteten Standorte (KbS) eingetragenen Grundstücks gemäss Art. 32d<sup>bis</sup> Abs. 3 USG;
 - e) \* Verfügung betreffend Auszahlung von Förderbeiträgen im Rahmen des Gebäudeprogramms bis zu 1500 Franken;
-- f) \* Verfügungen betreffend Ausfallkosten nach Art. 32d Abs. 3 USG.
+- f) \* Verfügungen betreffend Ausfallkosten nach Art. 32d Abs. 3 USG;
+- g) \* Genehmigung von einzelnen oder mehreren Teilprojekten der generellen Entwässerungsplanung (GEP), mit Ausnahme des Massnahmenplans.
 
 ###### Ziff. 6b \*
 
-<sup>1</sup> Folgende der Baudirektion (§ 4 Abs. 3 Bst. h und i des Gesetzes über den öffentlichen Verkehr vom 22. Februar 2007[^13]; § 1 der Einführungsverordnung zur Verordnung des Bundes über die Personenbeförderung vom 17. August 1999[^14]) zustehenden Befugnisse werden dem Amt für Raum und Verkehr übertragen: \*
+<sup>1</sup> Folgende der Baudirektion (§ 4 Abs. 3 Bst. h und i des Gesetzes über den öffentlichen Verkehr vom 22. Februar 2007[^14]; § 1 der Einführungsverordnung zur Verordnung des Bundes über die Personenbeförderung vom 17. August 1999[^15]) zustehenden Befugnisse werden dem Amt für Raum und Verkehr übertragen: \*
 
-- a) Erteilung und Führung der Verzeichnisse der kantonalen Bewilligungen für Personentransporte gemäss Art. 7, Art. 30 ff. und Art. 80 der Verordnung des Bundes über die Personenbeförderung vom 4. November 2009 (VPB)[^15];
+- a) Erteilung und Führung der Verzeichnisse der kantonalen Bewilligungen für Personentransporte gemäss Art. 7, Art. 30 ff. und Art. 80 der Verordnung des Bundes über die Personenbeförderung vom 4. November 2009 (VPB)[^16];
 - b) Abgabe der kantonalen Stellungnahme zu den vom Bundesamt für Verkehr den Kantonen unterbreiteten Konzessionsgesuchen.
 
 ###### Ziff. 7
@@ -145,6 +150,14 @@ GS 27, 751
 | 26.03.2024 | 01.04.2024 | Ziff. 3 Abs. 1, a) | geändert | GS 2024/022 |
 | 26.03.2024 | 01.04.2024 | Ziff. 6a Abs. 1, e) | geändert | GS 2024/022 |
 | 26.03.2024 | 01.04.2024 | Ziff. 6a Abs. 1, f) | eingefügt | GS 2024/022 |
+| 06.07.2026 | 01.08.2026 | Ziff. 2 Abs. 1, e) | aufgehoben | GS 2026/032 |
+| 06.07.2026 | 01.08.2026 | Ziff. 2 Abs. 1, f) | eingefügt | GS 2026/032 |
+| 06.07.2026 | 01.08.2026 | Ziff. 2 Abs. 1, g) | eingefügt | GS 2026/032 |
+| 06.07.2026 | 01.08.2026 | Ziff. 2 Abs. 1, h) | eingefügt | GS 2026/032 |
+| 06.07.2026 | 01.08.2026 | Ziff. 2 Abs. 1, i) | eingefügt | GS 2026/032 |
+| 06.07.2026 | 01.08.2026 | Ziff. 6a Abs. 1, a) | geändert | GS 2026/032 |
+| 06.07.2026 | 01.08.2026 | Ziff. 6a Abs. 1, f) | geändert | GS 2026/032 |
+| 06.07.2026 | 01.08.2026 | Ziff. 6a Abs. 1, g) | eingefügt | GS 2026/032 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -167,6 +180,11 @@ GS 27, 751
 | Ziff. 2 Abs. 1, d) | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 2 Abs. 1, e) | 12.03.2012 | 01.04.2012 | eingefügt | GS 31, 423 |
 | Ziff. 2 Abs. 1, e) | 22.11.2018 | 01.01.2019 | geändert | GS 2018/041 |
+| Ziff. 2 Abs. 1, e) | 06.07.2026 | 01.08.2026 | aufgehoben | GS 2026/032 |
+| Ziff. 2 Abs. 1, f) | 06.07.2026 | 01.08.2026 | eingefügt | GS 2026/032 |
+| Ziff. 2 Abs. 1, g) | 06.07.2026 | 01.08.2026 | eingefügt | GS 2026/032 |
+| Ziff. 2 Abs. 1, h) | 06.07.2026 | 01.08.2026 | eingefügt | GS 2026/032 |
+| Ziff. 2 Abs. 1, i) | 06.07.2026 | 01.08.2026 | eingefügt | GS 2026/032 |
 | Ziff. 3 Abs. 1 | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 3 Abs. 1, a) | 12.03.2012 | 01.04.2012 | eingefügt | GS 31, 423 |
 | Ziff. 3 Abs. 1, a) | 17.12.2014 | 01.01.2015 | geändert | GS 2014/071 |
@@ -192,12 +210,15 @@ GS 27, 751
 | Ziff. 6a Abs. 1 | 22.11.2018 | 01.01.2019 | geändert | GS 2018/041 |
 | Ziff. 6a Abs. 1 | 29.03.2022 | 02.04.2022 | geändert | GS 2022/017 |
 | Ziff. 6a Abs. 1, a) | 29.03.2022 | 02.04.2022 | geändert | GS 2022/017 |
+| Ziff. 6a Abs. 1, a) | 06.07.2026 | 01.08.2026 | geändert | GS 2026/032 |
 | Ziff. 6a Abs. 1, b) | 29.03.2022 | 02.04.2022 | eingefügt | GS 2022/017 |
 | Ziff. 6a Abs. 1, c) | 29.03.2022 | 02.04.2022 | eingefügt | GS 2022/017 |
 | Ziff. 6a Abs. 1, d) | 29.03.2022 | 02.04.2022 | eingefügt | GS 2022/017 |
 | Ziff. 6a Abs. 1, e) | 29.03.2022 | 02.04.2022 | eingefügt | GS 2022/017 |
 | Ziff. 6a Abs. 1, e) | 26.03.2024 | 01.04.2024 | geändert | GS 2024/022 |
 | Ziff. 6a Abs. 1, f) | 26.03.2024 | 01.04.2024 | eingefügt | GS 2024/022 |
+| Ziff. 6a Abs. 1, f) | 06.07.2026 | 01.08.2026 | geändert | GS 2026/032 |
+| Ziff. 6a Abs. 1, g) | 06.07.2026 | 01.08.2026 | eingefügt | GS 2026/032 |
 | Ziff. 6b | 22.11.2018 | 01.01.2019 | eingefügt | GS 2018/041 |
 | Ziff. 6b Abs. 1 | 29.03.2022 | 02.04.2022 | geändert | GS 2022/017 |
 
@@ -206,13 +227,14 @@ GS 27, 751
 [^3]: BGS 432.1
 [^4]: BGS 432.2
 [^5]: SR 700.1
-[^6]: BGS 721.53
-[^7]: BGS 751.141
-[^8]: BGS 731.1
-[^9]: SR 814.20
-[^10]: BGS 811.1
-[^11]: BGS 153.3
-[^12]: SR 814.01
-[^13]: BGS 751.31
-[^14]: BGS 751.312
-[^15]: SR 745.11
+[^6]: BGS 711.11
+[^7]: BGS 721.53
+[^8]: BGS 751.141
+[^9]: BGS 731.1
+[^10]: SR 814.20
+[^11]: BGS 811.1
+[^12]: BGS 153.3
+[^13]: SR 814.01
+[^14]: BGS 751.31
+[^15]: BGS 751.312
+[^16]: SR 745.11
