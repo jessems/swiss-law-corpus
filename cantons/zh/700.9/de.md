@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.9"
 title: "Mehrwertausgleichsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193119/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33204"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ b. Umzonung einer Zone für öffentliche Bauten.
 2 Auf Planungsvorteile, die durch die Festsetzung von Gestaltungsplänen im Sinne von § 44 a PBG entstehen, wird keine Mehrwertabgabe
 erhoben.
 
-1. 1. 21 - 111
+1. 10. 26 - 134
 
 1
 
@@ -138,7 +138,7 @@ wertabgabe Rechnung mittels Verfügung.
 3 Zahlungsfrist, Mahnung und Verzugszins richten sich nach § 29 a
 des Verwaltungsrechtspflegegesetzes vom 24. Mai 19595.
 
-1. 1. 21 - 111
+1. 10. 26 - 134
 
 3
 
@@ -161,10 +161,16 @@ C. Kantonaler Mehrwertausgleichsfonds
 § 14. Die Erträge aus dem kantonalen Mehrwertausgleich fliessen
 in den kantonalen Mehrwertausgleichsfonds.
 
-Verwaltung
+Verwaltung,
+Verschuldung
 
-§ 15. 1 Der Fonds wird von der Direktion verwaltet.
-2 Die Kosten für die Äufnung der Fondserträge und der Fondsverwaltung werden dem Fonds belastet. Dafür ist eine vorübergehende Verschuldung zulässig.
+§ 15.9 1 Der Fonds wird von der Direktion verwaltet.
+2 Die Kosten der Äufnung der Fondserträge und der Fondsverwaltung
+werden dem Fonds belastet.
+3 Der Fonds kann sich vorübergehend verschulden für:
+a. die Kosten gemäss Abs. 2,
+b. Beiträge an Entschädigungen gemäss § 16 Abs. 1 lit. a im Umfang
+von höchstens 50 Mio. Franken.
 
 Verwendung
 der Fondsmittel
@@ -188,15 +194,14 @@ oder Dritter gedeckt sind.
 2 Der Regierungsrat regelt die Höhe der Beiträge in einer Verordnung. Für Entschädigungen gemäss § 16 Abs. 1 lit. a kann auf eine schematische, formelmässige Bewertung abgestellt werden. Bei Massnahmen
 nach § 16 Abs. 1 lit. b ist die Bedeutung der Massnahme zu berücksichtigen.
 
-c. Staatsbeitragsrecht
-
-§ 18. Das Verhältnis zwischen Fonds und regionalen Planungsverbänden sowie Gemeinden richtet sich im Übrigen nach den Bestimmungen der Staatsbeitragsgesetzgebung4.
-
 4
 
 Mehrwertausgleichsgesetz (MAG)
 
 700.9
+
+§ 18. Das Verhältnis zwischen Fonds und regionalen Planungs- c. Staatsverbänden sowie Gemeinden richtet sich im Übrigen nach den Bestim- beitragsrecht
+mungen der Staatsbeitragsgesetzgebung4.
 
 D. Kommunaler Mehrwertausgleich
 § 19. 1 Die Gemeinden regeln den Ausgleich von Planungsvor- Regelungen
@@ -227,13 +232,8 @@ in einer Verordnung.
 Bauherrschaft und Gemeinwesen im Zusammenhang mit der Verwirk- Verträge
 a. Inhalt
 lichung eines Bauvorhabens.
-2 Gegenstand der Verträge können insbesondere sein:
-a. die Beteiligung der Bauherrschaft an der Infrastruktur, insbesondere an der Förderung des öffentlichen Verkehrs und der Zugänglichkeit der Haltestellen,
-b. die Beteiligung der Bauherrschaft an der Gestaltung des öffentlichen
-Raums, insbesondere an der Erstellung und Gestaltung von Parks,
-Plätzen, Grünanlagen und Erholungseinrichtungen und anderen öffentlich zugänglichen Freiräumen,
 
-1. 1. 21 - 111
+1. 10. 26 - 134
 
 5
 
@@ -241,6 +241,13 @@ Plätzen, Grünanlagen und Erholungseinrichtungen und anderen öffentlich zugän
 
 Mehrwertausgleichsgesetz (MAG)
 
+2
+
+Gegenstand der Verträge können insbesondere sein:
+a. die Beteiligung der Bauherrschaft an der Infrastruktur, insbesondere an der Förderung des öffentlichen Verkehrs und der Zugänglichkeit der Haltestellen,
+b. die Beteiligung der Bauherrschaft an der Gestaltung des öffentlichen
+Raums, insbesondere an der Erstellung und Gestaltung von Parks,
+Plätzen, Grünanlagen und Erholungseinrichtungen und anderen öffentlich zugänglichen Freiräumen,
 c. die Beteiligung der Bauherrschaft an öffentlichen Einrichtungen
 von kommunaler Bedeutung für Soziales, Gesundheit und Bildung,
 d. der Abtausch oder die Abtretung von Grundstücken oder Grundstücksteilen, die Einräumung von Bau- oder Nutzungsrechten für
@@ -269,27 +276,23 @@ Pfandrecht
 Verträgen steht den Gemeinden an den von der Planungsmassnahme
 betroffenen Grundstücken ein gesetzliches Pfandrecht zu.
 
-E. Rechtsschutz
-Rekursinstanz
-
-§ 25. 1 Anordnungen über die Festsetzung oder den Bezug der
-Mehrwertabgabe können beim Baurekursgericht angefochten werden.
-2 Gegen Anordnungen über den Bezug der Mehrwertabgabe können
-keine Rügen erhoben werden, die bereits gegen die Festsetzung hätten
-vorgebracht werden können.
-
 6
 
 Mehrwertausgleichsgesetz (MAG)
 
 700.9
 
+E. Rechtsschutz
+§ 25. 1 Anordnungen über die Festsetzung oder den Bezug der Rekursinstanz
+Mehrwertabgabe können beim Baurekursgericht angefochten werden.
+2 Gegen Anordnungen über den Bezug der Mehrwertabgabe können
+keine Rügen erhoben werden, die bereits gegen die Festsetzung hätten
+vorgebracht werden können.
 3 Städtebauliche Verträge können von Dritten im Anschluss an die
 Veröffentlichung und Auflage gemäss § 5 Abs. 3 PBG wie Planungsmassnahmen angefochten werden, soweit damit Regelungen getroffen
 werden, die Anordnungen im Sinne von § 329 Abs. 1 PBG entsprechen.
 4 Für die Anfechtung von Anordnungen über Beiträge aus einem
 Mehrwertausgleichsfonds gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes5.
-
 § 26. 1 Gegen Rekursentscheide, die Anordnungen im Zuständig- Behördenkeitsbereich der Direktion ganz oder teilweise aufheben, kann diese beschwerde
 zur Wahrung öffentlicher Interessen Beschwerde erheben.
 2 Ausgenommen sind Verfahren gemäss § 25 Abs. 4.
@@ -304,15 +307,15 @@ G. Schlussbestimmungen
 a. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April bisherigen
 Rechts
 1911 (LS 230): . . .8
-b. Steuergesetz vom 8. Juni 1997 (LS 631.1): . . .8
+8
+b. Steuergesetz vom 8. Juni 1997 (LS 631.1): . . .
 § 29. 1 Dieses Gesetz ist anwendbar auf Planungsmassnahmen, die Übergangsbestimmung
 nach dessen Inkrafttreten festgesetzt werden.
 2 Vor dem Inkrafttreten bestehende Ausgleichsregelungen oder auf
 Übung beruhende Ausgleichsinstrumente der Gemeinden sind nach
 Inkrafttreten und bis zu einem Beschluss der Gemeindelegislative im
 Sinne von § 19 nicht mehr anwendbar. Davon ausgenommen sind rechtsgültige städtebauliche Verträge.
-
-1. 1. 21 - 111
+1. 10. 26 - 134
 
 7
 
@@ -324,7 +327,7 @@ Mehrwertausgleichsgesetz (MAG)
 festgesetzt werden und eine Mehrwertabgabe zur Folge haben, werden
 vollständig angerechnet.
 4 Die Gemeinden ändern ihre Bau- und Zonenordnungen gemäss
-§ 19 bis 1. März 2025.
+§ 19 bis 1. März 2028.9
 
 1
 
@@ -336,6 +339,8 @@ Inkrafttreten: 1. Januar 2021.
 6 LS 700.1.
 7 SR 700.
 8 Text siehe OS 75, 626.
+9 Fassung gemäss G vom 26. Januar 2026 (OS 81, 353: ABl 2024-07-05). In Kraft
+seit 1. August 2026.
 2
 
 8
