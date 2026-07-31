@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/2"
 title: "Verordnung über den Vollzug der Gesetzgebung zur Volksschule"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/2/versions/2394/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/2/versions/2640/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7246"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Verordnung über den Vollzug der Gesetzgebung zur Volksschule \*
 
 (Volksschulvollzugsverordnung, VSVV)
 
-Vom 09.02.2010 (Stand 01.01.2023)
+Vom 09.02.2010 (Stand 01.08.2026)
 
 Der Regierungsrat,
 
-gestützt auf die Artikel 49 Absatz 2, 50 Absatz 2, 51 Absatz 2, 54 Absatz 4, 79, 82 Absatz 3, 93 Absatz 2 und 94 Absatz 3 des Gesetzes über Schule und Bildung (Bildungsgesetz)[^1], Artikel 2 Absatz 2 Buchstabe a der eidgenössischen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) sowie auf Artikel 3 der Volksschulverordnung[^2], \*
+gestützt auf das Bildungsgesetz[^1] sowie auf Artikel 3 der Volksschulverordnung[^2], \*
 
-verordnet:
+erlässt:
 
 # 1. Allgemeines
 
@@ -53,9 +53,7 @@ verordnet:
 
 Die Fächer Textiles und Technisches Gestalten und zusätzlich auf der Sekundarstufe I Wirtschaft/Arbeit/Haushalt sowie Medien und Informatik werden in der Regel in Halbklassen unterrichtet.
 
-###### Art. 3 Altersentlastung der Lehrpersonen bei Teilpensen
-
-<sup>1</sup> Die Entlastung (Art. 94 Abs. 3 BiG) beträgt bei einem Pensum von 10-20 Lektionen eine Jahreswochenlektion. Grössere Pensen werden mit zwei Lektionen entlastet, Pensen unter zehn Lektionen erhalten keine Entlastung.
+###### Art. 3 \* …
 
 ###### Art. 4 Schulweg
 
@@ -91,7 +89,7 @@ Die Fächer Textiles und Technisches Gestalten und zusätzlich auf der Sekundars
 
 ###### Art. 9 Kurse in heimatlicher Sprache und Kultur (HSK-Kurse)
 
-<sup>1</sup> In Zusammenarbeit mit der kantonalen Fachstelle Integration vermitteln die Schulleitungen den Zugang zu Kursen in heimatlicher Sprache und Kultur für fremdsprachige Lernende. \*
+<sup>1</sup> In Zusammenarbeit mit der kantonalen Fachstelle Gesellschaft vermitteln die Schulleitungen den Zugang zu Kursen in heimatlicher Sprache und Kultur für fremdsprachige Lernende. \*
 
 ###### Art. 10 Bemessung der Angebote
 
@@ -147,21 +145,11 @@ Die Fächer Textiles und Technisches Gestalten und zusätzlich auf der Sekundars
 
 ###### Art. 20 Ausbildung
 
-<sup>1</sup> Mitglieder der Schulleitungen der Volksschulen sollen über eine spezifische, anerkannte Ausbildung oder über eine ausreichende Berufs- und Führungserfahrung verfügen.
+<sup>1</sup> Die Schulleitungen der Volksschulen verfügen über eine spezifische, anerkannte Ausbildung oder über eine ausreichende Berufs- und Führungserfahrung. \*
 
-<sup>2</sup> Eine Mehrheit der Mitglieder verfügt über eine Lehrbefähigung.
+<sup>2</sup> … \*
 
-###### Art. 21 Organisation
-
-<sup>1</sup> Die Gemeinden erlassen über die Organisation und den Geschäftsgang ihrer Schulleitung ein Reglement.
-
-<sup>2</sup> Dieses regelt insbesondere die Zusammensetzung der Schulleitung, die Kompetenzen der hauptverantwortlichen Leitungsperson gegenüber den weiteren Mitgliedern sowie die Abläufe bei förmlichen Entscheiden.
-
-###### Art. 22 Qualitätsmanagement
-
-<sup>1</sup> Im Rahmen der pädagogischen Führung ist die Schulleitung verantwortlich für das Qualitätsmanagement in ihrer Schule.
-
-<sup>2</sup> Insbesondere ist sie zur internen Evaluation ihrer Schule sowie zur Zusammenarbeit mit der evaluationsbasierten Schulaufsicht des Kantons verpflichtet.
+###### Art. 21–22 \* …
 
 # 6. Schlussbestimmungen
 
@@ -266,6 +254,13 @@ SBE XI/5 305
 | 13.12.2022 | 01.01.2023 | Art. 14c | aufgehoben | SBE 2022 63 |
 | 13.12.2022 | 01.01.2023 | Art. 14d | aufgehoben | SBE 2022 63 |
 | 13.12.2022 | 01.01.2023 | Art. 15 | aufgehoben | SBE 2022 63 |
+| 10.03.2026 | 01.08.2026 | Ingress | geändert | SBE 2026 18 |
+| 10.03.2026 | 01.08.2026 | Art. 3 | aufgehoben | SBE 2026 18 |
+| 10.03.2026 | 01.08.2026 | Art. 9 Abs. 1 | geändert | SBE 2026 18 |
+| 10.03.2026 | 01.08.2026 | Art. 20 Abs. 1 | geändert | SBE 2026 18 |
+| 10.03.2026 | 01.08.2026 | Art. 20 Abs. 2 | aufgehoben | SBE 2026 18 |
+| 10.03.2026 | 01.08.2026 | Art. 21 | aufgehoben | SBE 2026 18 |
+| 10.03.2026 | 01.08.2026 | Art. 22 | aufgehoben | SBE 2026 18 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -275,6 +270,7 @@ SBE XI/5 305
 | Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
 | Erlasstitel | 10.11.2015 | 01.08.2017 | geändert | SBE 2015 50 |
 | Ingress | 02.07.2015 | 01.08.2015 | geändert | SBE 2015 25 |
+| Ingress | 10.03.2026 | 01.08.2026 | geändert | SBE 2026 18 |
 | Art. 2 | 10.11.2015 | 01.08.2017 | Sachüberschrift geänd. | SBE 2015 50 |
 | Art. 2 Abs. 1 | 10.11.2015 | 01.08.2017 | geändert | SBE 2015 50 |
 | Art. 2 Abs. 1, a. | 10.11.2015 | 01.08.2017 | geändert | SBE 2015 50 |
@@ -291,7 +287,9 @@ SBE XI/5 305
 | Art. 2 Abs. 3, a. | 10.11.2015 | 01.08.2017 | geändert | SBE 2015 50 |
 | Art. 2 Abs. 3, b. | 10.11.2015 | 01.08.2017 | geändert | SBE 2015 50 |
 | Art. 2 Abs. 3, c. | 10.11.2015 | 01.08.2017 | geändert | SBE 2015 50 |
+| Art. 3 | 10.03.2026 | 01.08.2026 | aufgehoben | SBE 2026 18 |
 | Art. 9 Abs. 1 | 10.11.2015 | 01.08.2017 | geändert | SBE 2015 50 |
+| Art. 9 Abs. 1 | 10.03.2026 | 01.08.2026 | geändert | SBE 2026 18 |
 | Titel 3. | 02.07.2015 | 01.08.2015 | geändert | SBE 2015 25 |
 | Titel 3. | 13.12.2022 | 01.01.2023 | aufgehoben | SBE 2022 63 |
 | Art. 13 | 13.12.2022 | 01.01.2023 | aufgehoben | SBE 2022 63 |
@@ -307,6 +305,10 @@ SBE XI/5 305
 | Art. 15 | 13.12.2022 | 01.01.2023 | aufgehoben | SBE 2022 63 |
 | Art. 15 Abs. 1 | 02.07.2015 | 01.08.2015 | geändert | SBE 2015 25 |
 | Art. 15 Abs. 2 | 02.07.2015 | 01.08.2015 | eingefügt | SBE 2015 25 |
+| Art. 20 Abs. 1 | 10.03.2026 | 01.08.2026 | geändert | SBE 2026 18 |
+| Art. 20 Abs. 2 | 10.03.2026 | 01.08.2026 | aufgehoben | SBE 2026 18 |
+| Art. 21 | 10.03.2026 | 01.08.2026 | aufgehoben | SBE 2026 18 |
+| Art. 22 | 10.03.2026 | 01.08.2026 | aufgehoben | SBE 2026 18 |
 | Art. A1-1 Abs. 1, Tabelle, "1. Klasse" / "Lektionen gesamt" | 10.11.2015 | 01.08.2017 | geändert | SBE 2015 50 |
 | Art. A1-1 Abs. 1, Tabelle, "1. Klasse" / "ganze Klasse" | 10.11.2015 | 01.08.2017 | geändert | SBE 2015 50 |
 | Art. A1-1 Abs. 1, Tabelle, "1. Klasse" / "Halbklasse total" | 10.11.2015 | 01.08.2017 | geändert | SBE 2015 50 |
