@@ -3,462 +3,215 @@ jurisdiction: "AG"
 number: "122.515"
 title: "Verordnung über die Integration der ausländischen Bevölkerung"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/256926/de"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.515/versions/3954/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1409"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.515
 
-Verordnung
-über die Integration der ausländischen Bevölkerung
+Verordnung<br>über die Integration der ausländischen Bevölkerung
+
 (IntegrationsV)
-Vom 14. Januar 2009 (Stand 1. Januar 2026)
+
+Vom 14.01.2009 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 29 Abs. 3 des Einführungsgesetzes zum Ausländerrecht (EGAR) vom
-25. November 2008 1) und § 47 Abs. 1 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 2), *
+
+gestützt auf § 29 Abs. 3 des Einführungsgesetzes zum Ausländerrecht (EGAR) vom 25. November 2008[^1] und § 47 Abs. 1 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^2], \*
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-§ 1
-Gegenstand
-1 Diese Verordnung regelt die Voraussetzungen und das Verfahren der Finanzierung
-von Integrationsmassnahmen für Ausländerinnen und Ausländer sowie die Organisation und Aufgaben der Migrationskommission.
+# 1. Allgemeine Bestimmungen
 
-2. Finanzierung von Integrationsmassnahmen
-§ 2
-Beitragsgewährung
-1 Das Amt für Migration und Integration Kanton Aargau (MIKA) richtet nach Massgabe des Bundesrechts und des kantonalen Rechts finanzielle Beiträge an Integrationsmassnahmen aus. *
-2 Als Integrationsmassnahmen gelten Kurse und andere Veranstaltungen, welche öffentlich zugänglich sowie politisch und konfessionell neutral sind.
+###### § 1 Gegenstand
 
-1)
-2)
+<sup>1</sup> Diese Verordnung regelt die Voraussetzungen und das Verfahren der Finanzierung von Integrationsmassnahmen für Ausländerinnen und Ausländer sowie die Organisation und Aufgaben der Migrationskommission.
 
-SAR 122.600
-SAR 612.300
+# 2. Finanzierung von Integrationsmassnahmen
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 2 Beitragsgewährung
 
-1
+<sup>1</sup> Das Amt für Migration und Integration Kanton Aargau (MIKA) richtet nach Massgabe des Bundesrechts und des kantonalen Rechts finanzielle Beiträge an Integrationsmassnahmen aus. \*
 
-122.515
-§ 3
-Beitragsempfängerinnen
-1 Adressatinnen der finanziellen Beiträge können Vereine, Gruppen oder Institutionen
-des privaten oder öffentlichen Rechts sein, die sich um die Förderung der Integration
-von Ausländerinnen und Ausländern bemühen.
-§ 4
-Förderungsbereiche
-1 Gesuche um Finanzierung haben den Zielen der Förderungsbereiche gemäss den
-Vorgaben des Staatssekretariats für Migration (SEM) möglichst zu entsprechen.
-Übersteigt die Zahl der eingereichten oder zu erwartenden Gesuche die verfügbaren
-Mittel, haben die Gesuche Vorrang, welche den Zielen dieser Förderungsbereiche am
-besten entsprechen. *
-§ 5
-Leistungsverträge *
-1 Mit den Beitragsempfängerinnen werden Leistungsverträge abgeschlossen. Diese
-beinhalten namentlich Angaben zur Zweckbindung der Gelder, zur Ausrichtung und
-Zielsetzung der Massnahmen sowie zur Berichterstattung und Messung der Zielerreichung. *
-§ 6
-Verfahren
-1 Das MIKA entscheidet über die Gewährung von finanziellen Beiträgen. Es erlässt
-Weisungen über die Modalitäten des Gesuchsverfahrens und der Auszahlung. *
+<sup>2</sup> Als Integrationsmassnahmen gelten Kurse und andere Veranstaltungen, welche öffentlich zugänglich sowie politisch und konfessionell neutral sind.
 
-2a. Finanzierung von Pilotprojekten der Deutschförderung vor
-dem Kindergarten *
-§ 6a * Beiträge an Gemeinden
-1 Das Departement Bildung, Kultur und Sport (BKS) kann Gemeinden Beiträge an die
-Kosten von Pilotprojekten der Deutschförderung vor dem Kindergarten für Kinder
-mit unzureichenden Deutschkenntnissen an zwei Halbtagen pro Woche ausrichten. *
-2 Beitragsberechtigt sind Pilotprojekte, die alltagsintegriert in einer Kindertagesstätte,
-Spielgruppe oder Tagesfamilie an mindestens zwei Halbtagen pro Woche im Schuljahr vor dem Kindergarteneintritt stattfinden.
-3 Die Gemeinden können Dritte durch Leistungsverträge beauftragen.
-§ 6b * Leistungsverträge
-1 Das BKS schliesst mit den Gemeinden Leistungsverträge ab. § 5 Abs. 1 gilt sinngemäss.
-§ 6c *
+###### § 3 Beitragsempfängerinnen
 
-…
+<sup>1</sup> Adressatinnen der finanziellen Beiträge können Vereine, Gruppen oder Institutionen des privaten oder öffentlichen Rechts sein, die sich um die Förderung der Integration von Ausländerinnen und Ausländern bemühen.
 
-§ 6d * …
-2
+###### § 4 Förderungsbereiche
 
-122.515
-2b. Kantonale Beiträge an die Deutschförderung vor dem
-Kindergarten *
-§ 6e * Beiträge an die Gemeinden
-1 Für die jährliche Erhebung der Deutschkenntnisse (Sprachstandserhebung) von Kindern, die im übernächsten Schuljahr in den Kindergarten eintreten, erhalten die Gemeinden Pauschalbeiträge des Kantons.
-2 Die Sprachstandserhebungen müssen gemäss Vorgaben des BKS durchgeführt werden. Die Pauschalbeiträge richten sich nach der Einwohnerzahl der Gemeinde:
-a)
-bis 2'000 Einwohner
-Fr. 5'000.–
-b)
-2'001–5'000 Einwohner
-Fr. 6'000.–
-c)
-5'001–9'000 Einwohner
-Fr. 8'000.–
-d)
-ab 9'001 Einwohner
-Fr. 9'000.–
-3 Die Pauschalbeiträge können auch verwendet werden für den Aufbau, die Qualitätssicherung und die Weiterentwicklung von Angeboten der alltagsintegrierten frühen
-Sprachförderung, insbesondere in Kindertagesstätten und Spielgruppen.
-4 Das Beitragsgesuch ist nach erfolgter Auswertung der Sprachstandserhebungen bis
-spätestens 30. April beim BKS einzureichen.
-§ 6f * Datenbearbeitungen
-1 Die zuständigen Stellen der Gemeinden oder beauftragte Dritte erhalten auf Anfrage
-von der Einwohnerkontrolle folgende Daten von Kindern, die im übernächsten Schuljahr in den Kindergarten eintreten:
-a)
-Vor- und Nachnamen, Geburtsdatum, Wohnadresse und Nationalität,
-b)
-AHV-Nummer gemäss Art. 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 3),
-c)
-Vor- und Nachnamen sowie Wohnadressen und Nationalitäten der gesetzlichen
-Vertretung, soweit diese Daten bei der Einwohnerkontrolle vorhanden sind.
-2 Sie bearbeiten und geben einander diejenigen Personendaten der Kinder bekannt,
-die für die Durchführung und die Auswertung der Sprachstandserhebungen sowie die
-Vorbereitung und Durchführung der frühen Sprachförderung notwendig sind.
-3 Die Personendaten werden vor der Weitergabe anonymisiert, soweit es der Bearbeitungszweck erlaubt.
-§ 6g * Leistungen des BKS
-1 Das BKS erbringt insbesondere folgende Leistungen für die Gemeinden:
-a)
-Auswertung der Sprachstandserhebungen,
-b)
-Bereitstellung von Kommunikationsmitteln für die Gemeinden.
-2 Es kann Dritte durch einen Leistungsvertrag beauftragen.
+<sup>1</sup> Gesuche um Finanzierung haben den Zielen der Förderungsbereiche gemäss den Vorgaben des Staatssekretariats für Migration (SEM) möglichst zu entsprechen. Übersteigt die Zahl der eingereichten oder zu erwartenden Gesuche die verfügbaren Mittel, haben die Gesuche Vorrang, welche den Zielen dieser Förderungsbereiche am besten entsprechen. \*
 
-3)
+###### § 5 Leistungsverträge \*
 
-SR 831.10
+<sup>1</sup> Mit den Beitragsempfängerinnen werden Leistungsverträge abgeschlossen. Diese beinhalten namentlich Angaben zur Zweckbindung der Gelder, zur Ausrichtung und Zielsetzung der Massnahmen sowie zur Berichterstattung und Messung der Zielerreichung. \*
 
-3
+###### § 6 Verfahren
 
-122.515
-3. Migrationskommission
-§ 7
-Zweck
-1 Die Kantonale Migrationskommission berät und unterstützt den Regierungsrat bei
-der Integration der ausländischen Bevölkerung.
-§ 8
-Zusammensetzung und Wahl
-1 Die Migrationskommission besteht aus 10–12 Mitgliedern.
-2 Die Mitglieder sollen die wichtigsten gesellschaftlichen Bereiche vertreten, namentlich die Wirtschaft, Bildung, Religion, Kultur, Gesundheit, Stadt- und Quartierplanung sowie Freizeit. Rund die Hälfte der Mitglieder soll nach Möglichkeit über einen
-Migrationshintergrund verfügen.
-3 Der Regierungsrat wählt die Mitglieder auf Vorschlag des Departements Volkswirtschaft und Inneres. Er sorgt nach Möglichkeit für eine angemessene Vertretung der
-verschiedenen Herkunftsregionen, Religionen sowie beider Geschlechter.
-4 Die Amtsdauer beträgt 4 Jahre. Eine Wiederwahl ist möglich.
-5 Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres
-und die Leitung des MIKA sind von Amtes wegen Mitglieder der Migrationskommission. *
-§ 9
-Organisation
-1 Die Migrationskommission ist administrativ dem Departement Volkswirtschaft und
-Inneres angegliedert.
-2 Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres
-präsidiert die Migrationskommission. Die Leitung des MIKA bekleidet das Vizepräsidium. *
-3 Die Kommissionssprache ist Deutsch.
-§ 10
-Aufgaben
-1 Die Migrationskommission
-a)
-beobachtet die Entwicklung im Ausländerbereich,
-b)
-klärt die Bedürfnisse beim Zusammenleben der ausländischen und der schweizerischen Bevölkerung ab und entwickelt Lösungsvorschläge,
-c)
-erfüllt im Einzelfall besondere Aufträge des Regierungsrats, insbesondere das
-Verfassen von Stellungnahmen und Berichten zu Integrationsfragen.
+<sup>1</sup> Das MIKA entscheidet über die Gewährung von finanziellen Beiträgen. Es erlässt Weisungen über die Modalitäten des Gesuchsverfahrens und der Auszahlung. \*
 
-4
+# 2a. Finanzierung von Pilotprojekten der Deutschförderung vor dem Kindergarten \*
 
-122.515
-§ 11
-Kompetenzen
-1 Die Migrationskommission kann
-a)
-im Rahmen ihres Aufgabenbereichs von Behörden und Privaten Auskünfte einholen,
-b)
-Vertreterinnen oder Vertreter von Departementen sowie weitere geeignete
-Fachleute zu ihren Sitzungen einladen.
-§ 12
-Entschädigung
-1 Die Entschädigung der Kommissionsmitglieder richtet sich nach dem Dekret über
-Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 4).
+###### § 6a \* Beiträge an Gemeinden
 
-4. Schlussbestimmung
-§ 13
-Publikation und Inkrafttreten
-1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. März
-2009 in Kraft.
-2 Die §§ 6a und 6b sowie 6e–6g gelten bis 31. Dezember 2028. *
+<sup>1</sup> Das Departement Bildung, Kultur und Sport (BKS) kann Gemeinden Beiträge an die Kosten von Pilotprojekten der Deutschförderung vor dem Kindergarten für Kinder mit unzureichenden Deutschkenntnissen an zwei Halbtagen pro Woche ausrichten. \*
+
+<sup>2</sup> Beitragsberechtigt sind Pilotprojekte, die alltagsintegriert in einer Kindertagesstätte, Spielgruppe oder Tagesfamilie an mindestens zwei Halbtagen pro Woche im Schuljahr vor dem Kindergarteneintritt stattfinden.
+
+<sup>3</sup> Die Gemeinden können Dritte durch Leistungsverträge beauftragen.
+
+###### § 6b \* Leistungsverträge
+
+<sup>1</sup> Das BKS schliesst mit den Gemeinden Leistungsverträge ab. § 5 Abs. 1 gilt sinngemäss.
+
+###### § 6c \* …
+
+###### § 6d \* …
+
+# 2b. … \*
+
+###### § 6e \* …
+
+###### § 6f \* …
+
+###### § 6g \* …
+
+# 3. Migrationskommission
+
+###### § 7 Zweck
+
+<sup>1</sup> Die Kantonale Migrationskommission berät und unterstützt den Regierungsrat bei der Integration der ausländischen Bevölkerung.
+
+###### § 8 Zusammensetzung und Wahl
+
+<sup>1</sup> Die Migrationskommission besteht aus 10–12 Mitgliedern.
+
+<sup>2</sup> Die Mitglieder sollen die wichtigsten gesellschaftlichen Bereiche vertreten, namentlich die Wirtschaft, Bildung, Religion, Kultur, Gesundheit, Stadt- und Quartierplanung sowie Freizeit. Rund die Hälfte der Mitglieder soll nach Möglichkeit über einen Migrationshintergrund verfügen.
+
+<sup>3</sup> Der Regierungsrat wählt die Mitglieder auf Vorschlag des Departements Volkswirtschaft und Inneres. Er sorgt nach Möglichkeit für eine angemessene Vertretung der verschiedenen Herkunftsregionen, Religionen sowie beider Geschlechter.
+
+<sup>4</sup> Die Amtsdauer beträgt 4 Jahre. Eine Wiederwahl ist möglich.
+
+<sup>5</sup> Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres und die Leitung des MIKA sind von Amtes wegen Mitglieder der Migrationskommission. \*
+
+###### § 9 Organisation
+
+<sup>1</sup> Die Migrationskommission ist administrativ dem Departement Volkswirtschaft und Inneres angegliedert.
+
+<sup>2</sup> Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres präsidiert die Migrationskommission. Die Leitung des MIKA bekleidet das Vizepräsidium. \*
+
+<sup>3</sup> Die Kommissionssprache ist Deutsch.
+
+###### § 10 Aufgaben
+
+<sup>1</sup> Die Migrationskommission
+
+- a) beobachtet die Entwicklung im Ausländerbereich,
+- b) klärt die Bedürfnisse beim Zusammenleben der ausländischen und der schweizerischen Bevölkerung ab und entwickelt Lösungsvorschläge,
+- c) erfüllt im Einzelfall besondere Aufträge des Regierungsrats, insbesondere das Verfassen von Stellungnahmen und Berichten zu Integrationsfragen.
+
+###### § 11 Kompetenzen
+
+<sup>1</sup> Die Migrationskommission kann
+
+- a) im Rahmen ihres Aufgabenbereichs von Behörden und Privaten Auskünfte einholen,
+- b) Vertreterinnen oder Vertreter von Departementen sowie weitere geeignete Fachleute zu ihren Sitzungen einladen.
+
+###### § 12 Entschädigung
+
+<sup>1</sup> Die Entschädigung der Kommissionsmitglieder richtet sich nach dem Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^3].
+
+# 4. Schlussbestimmung
+
+###### § 13 Publikation und Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. März 2009 in Kraft.
+
+<sup>2</sup> Titel 2a sowie die §§ 6a und 6b betreffend die Finanzierung von Pilotprojekten der Deutschförderung vor dem Kindergarten gelten bis 31. Juli 2027. \*
 
 Aarau, 14. Januar 2009
 
 Regierungsrat Aargau
+
 Landammann
-BEYELER
+
+Beyeler
+
 Staatsschreiber
-DR. GRÜNENFELDER
 
-4)
+Dr. Grünenfelder
 
-SAR 165.170
-
-5
-
-122.515
-Änderungstabelle - Nach Beschluss
-Beschluss
-14.01.2009
-11.05.2011
-11.05.2011
-11.05.2011
-11.05.2011
-03.06.2020
-03.06.2020
-03.06.2020
-03.06.2020
-03.06.2020
-03.06.2020
-03.06.2020
-03.06.2020
-03.06.2020
-17.05.2023
-17.05.2023
-12.03.2025
-12.03.2025
-12.03.2025
-12.03.2025
-12.03.2025
-12.03.2025
-12.03.2025
-
-6
-
-Inkrafttreten
-01.03.2009
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.09.2020
-01.08.2023
-01.08.2023
-01.01.2026
-01.01.2026
-01.01.2026
-01.01.2026
-01.01.2026
-01.01.2026
-01.01.2026
-
-Element
-Erlass
-§ 2 Abs. 1
-§ 6 Abs. 1
-§ 8 Abs. 5
-§ 9 Abs. 2
-Ingress
-§ 4 Abs. 1
-§5
-§ 5 Abs. 1
-Titel 2a.
-§ 6a
-§ 6b
-§ 6c
-§ 6d
-§ 6a Abs. 1
-§ 13 Abs. 2
-§ 6c
-§ 6d
-Titel 2b.
-§ 6e
-§ 6f
-§ 6g
-§ 13 Abs. 2
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-
-AGS Fundstelle
 2009 S. 40
-2011/3-28
-2011/3-28
-2011/3-28
-2011/3-28
-2020/9-11
-2020/9-11
-2020/9-11
-2020/9-11
-2020/9-11
-2020/9-11
-2020/9-11
-2020/9-11
-2020/9-11
-2023/05-03
-2023/05-03
-2025/07-01
-2025/07-01
-2025/07-01
-2025/07-01
-2025/07-01
-2025/07-01
-2025/07-01
 
-122.515
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-Ingress
-§ 2 Abs. 1
-§ 4 Abs. 1
-§5
-§ 5 Abs. 1
-§ 6 Abs. 1
-Titel 2a.
-§ 6a
-§ 6a Abs. 1
-§ 6b
-§ 6c
-§ 6c
-§ 6d
-§ 6d
-Titel 2b.
-§ 6e
-§ 6f
-§ 6g
-§ 8 Abs. 5
-§ 9 Abs. 2
-§ 13 Abs. 2
-§ 13 Abs. 2
+# Änderungstabelle - Nach Beschluss
 
-Beschluss
-14.01.2009
-03.06.2020
-11.05.2011
-03.06.2020
-03.06.2020
-03.06.2020
-11.05.2011
-03.06.2020
-03.06.2020
-17.05.2023
-03.06.2020
-03.06.2020
-12.03.2025
-03.06.2020
-12.03.2025
-12.03.2025
-12.03.2025
-12.03.2025
-12.03.2025
-11.05.2011
-11.05.2011
-17.05.2023
-12.03.2025
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 14.01.2009 | 01.03.2009 | Erlass | Erstfassung | 2009 S. 40 |
+| 11.05.2011 | 01.08.2011 | § 2 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 6 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 8 Abs. 5 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 9 Abs. 2 | geändert | 2011/3-28 |
+| 03.06.2020 | 01.09.2020 | Ingress | geändert | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 4 Abs. 1 | geändert | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 5 | Titel geändert | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 5 Abs. 1 | geändert | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | Titel 2a. | eingefügt | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 6a | eingefügt | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 6b | eingefügt | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 6c | eingefügt | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 6d | eingefügt | 2020/9-11 |
+| 17.05.2023 | 01.08.2023 | § 6a Abs. 1 | geändert | 2023/05-03 |
+| 17.05.2023 | 01.08.2023 | § 13 Abs. 2 | eingefügt | 2023/05-03 |
+| 12.03.2025 | 01.01.2026 | § 6c | aufgehoben | 2025/07-01 |
+| 12.03.2025 | 01.01.2026 | § 6d | aufgehoben | 2025/07-01 |
+| 12.03.2025 | 01.01.2026 | Titel 2b. | eingefügt | 2025/07-01 |
+| 12.03.2025 | 01.01.2026 | § 6e | eingefügt | 2025/07-01 |
+| 12.03.2025 | 01.01.2026 | § 6f | eingefügt | 2025/07-01 |
+| 12.03.2025 | 01.01.2026 | § 6g | eingefügt | 2025/07-01 |
+| 12.03.2025 | 01.01.2026 | § 13 Abs. 2 | geändert | 2025/07-01 |
+| 18.02.2026 | 01.08.2026 | Titel 2b. | aufgehoben | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 6e | aufgehoben | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 6f | aufgehoben | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 6g | aufgehoben | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 13 Abs. 2 | geändert | 2026/05-05 |
 
-Inkrafttreten
-01.03.2009
-01.09.2020
-01.08.2011
-01.09.2020
-01.09.2020
-01.09.2020
-01.08.2011
-01.09.2020
-01.09.2020
-01.08.2023
-01.09.2020
-01.09.2020
-01.01.2026
-01.09.2020
-01.01.2026
-01.01.2026
-01.01.2026
-01.01.2026
-01.01.2026
-01.08.2011
-01.08.2011
-01.08.2023
-01.01.2026
+# Änderungstabelle - Nach Paragraph
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.01.2009 | 01.03.2009 | Erstfassung | 2009 S. 40 |
+| Ingress | 03.06.2020 | 01.09.2020 | geändert | 2020/9-11 |
+| § 2 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 4 Abs. 1 | 03.06.2020 | 01.09.2020 | geändert | 2020/9-11 |
+| § 5 | 03.06.2020 | 01.09.2020 | Titel geändert | 2020/9-11 |
+| § 5 Abs. 1 | 03.06.2020 | 01.09.2020 | geändert | 2020/9-11 |
+| § 6 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| Titel 2a. | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
+| § 6a | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
+| § 6a Abs. 1 | 17.05.2023 | 01.08.2023 | geändert | 2023/05-03 |
+| § 6b | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
+| § 6c | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
+| § 6c | 12.03.2025 | 01.01.2026 | aufgehoben | 2025/07-01 |
+| § 6d | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
+| § 6d | 12.03.2025 | 01.01.2026 | aufgehoben | 2025/07-01 |
+| Titel 2b. | 12.03.2025 | 01.01.2026 | eingefügt | 2025/07-01 |
+| Titel 2b. | 18.02.2026 | 01.08.2026 | aufgehoben | 2026/05-05 |
+| § 6e | 12.03.2025 | 01.01.2026 | eingefügt | 2025/07-01 |
+| § 6e | 18.02.2026 | 01.08.2026 | aufgehoben | 2026/05-05 |
+| § 6f | 12.03.2025 | 01.01.2026 | eingefügt | 2025/07-01 |
+| § 6f | 18.02.2026 | 01.08.2026 | aufgehoben | 2026/05-05 |
+| § 6g | 12.03.2025 | 01.01.2026 | eingefügt | 2025/07-01 |
+| § 6g | 18.02.2026 | 01.08.2026 | aufgehoben | 2026/05-05 |
+| § 8 Abs. 5 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 9 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 13 Abs. 2 | 17.05.2023 | 01.08.2023 | eingefügt | 2023/05-03 |
+| § 13 Abs. 2 | 12.03.2025 | 01.01.2026 | geändert | 2025/07-01 |
+| § 13 Abs. 2 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 
-AGS Fundstelle
-2009 S. 40
-2020/9-11
-2011/3-28
-2020/9-11
-2020/9-11
-2020/9-11
-2011/3-28
-2020/9-11
-2020/9-11
-2023/05-03
-2020/9-11
-2020/9-11
-2025/07-01
-2020/9-11
-2025/07-01
-2025/07-01
-2025/07-01
-2025/07-01
-2025/07-01
-2011/3-28
-2011/3-28
-2023/05-03
-2025/07-01
-
-7
+[^1]: SAR 122.600
+[^2]: SAR 612.300
+[^3]: SAR 165.170
