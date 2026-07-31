@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "de"
-version: "2024-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/7956/show_as_json"
+version: "2026-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.1/versions/8634/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gewässergesetz
 
 (GewG)
 
-vom 18.12.2009 (Fassung in Kraft getreten am 01.03.2024)
+vom 18.12.2009 (Fassung in Kraft getreten am 01.08.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -247,7 +247,9 @@ beschliesst:
 
 <sup>2</sup> Ist der Gewässerraum nicht festgelegt, so wird er von der zuständigen Dienststelle fallweise für die ihr unterbreiteten Projekte bestimmt. Wird er nicht festgelegt, so beträgt er 20 Meter ab dem mittleren Hochwasserstand.
 
-<sup>3</sup> Bauten müssen einen Mindestabstand von 4 Metern zur Grenzlinie des Gewässerraums einhalten.
+<sup>3</sup> Bei eingedolten Wasserläufen, für die kein Gewässerraum entlang des gegenwärtigen Verlaufs abgegrenzt worden ist, wird eine Baugrenze festgelegt. Diese beträgt beidseits der Rohrachse mindestens 4 Meter.
+
+<sup>3a</sup> Die Gemeinden können überdies einen Bauabstand von 4 Metern zur Grenzlinie des Gewässerraums festlegen.
 
 <sup>4</sup> Der Gewässerraum wird über den Zonennutzungsplan als Schutzzone definiert. Andernfalls ist er Gegenstand einer besonderen Schutzmassnahme. Es gilt das Genehmigungsverfahren für die Zonennutzungspläne und deren Reglemente.
 
@@ -446,7 +448,7 @@ beschliesst:
 
 <sup>1</sup> Die im Richtplan des Einzugsgebiets vorgesehenen oder als Folge von Naturgewalten notwendigen Ausbau-, Instandsetzungs- und Unterhaltsarbeiten können subventioniert werden. Der Staatsrat legt die Bedingungen für die Gewährung einer solchen Subvention sowie den Höchstsatz fest. Die Subvention umfasst den Anteil des Staats und die Beiträge, die der Staat im Rahmen der Programmvereinbarungen mit dem Bund erhält.
 
-<sup>2</sup> Der Gesamtbetrag der von der öffentlichen Hand gewährten Beiträge für ein bestimmtes Objekt darf 80 % der anrechenbaren Ausgaben nicht übersteigen. Die Spezialgesetzgebung und der Artikel 23 Abs. 2 des Subventionsgesetzes vom 17. November 1999 (SubG) bleiben vorbehalten.
+<sup>2</sup> In Abweichung von Artikel 23 Abs. 1 des Subventionsgesetzes vom 17. November 1999 (SubG) kann der Gesamtbetrag der von der öffentlichen Hand gewährten Beiträge bis zu 95 % der anrechenbaren Ausgaben betragen.
 
 <sup>3</sup> Wenn die Kosten der Ausbau- und Instandsetzungsarbeiten im Verhältnis zu den Schutzgütern unverhältnismässig hoch sind, wird keine Subvention gewährt; die Revitalisierungsarbeiten und Notfallmassnahmen werden dabei nicht berücksichtigt.
 
@@ -469,11 +471,11 @@ beschliesst:
 - a) bei Wild- oder Gebirgsbächen;
 - b) beim Erwerb und Aufteilen von Grundstücken im Rahmen eines Bodenverbesserungsprojekts.
 
-###### Art. 49 Zusätzliche Subventionen – Revitalisierungs- und Unterhaltsarbeiten
+###### Art. 49 Zusätzliche Subventionen – Ausbau- und Unterhaltsarbeiten
 
 <sup>1</sup> Eine zusätzliche Subvention kann gewährt werden:
 
-- a) für die im Richtplan des Einzugsgebiets vorgesehenen prioritären Revitalisierungsarbeiten; der Satz wird entsprechend der ökologischen Bedeutung der Arbeiten festgelegt;
+- a) für Ausbauarbeiten, die Biodiversität, Klima und Risikomanagement sowie sozioökonomische Aspekte besonders berücksichtigen;
 - b) für Unterhaltsarbeiten an naturnahen oder revitalisierten Fliessgewässern, sofern diese Arbeiten gemäss einem von der zuständigen Dienststelle genehmigten Unterhaltsplan ausgeführt werden.
 
 ###### Art. 50 Mindestkosten
@@ -686,6 +688,11 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | 24.11.2023 | Art. 25 Abs. 6 | geändert | 01.03.2024 | 2023_113 |
 | 24.11.2023 | Art. 25 Abs. 7 | geändert | 01.03.2024 | 2023_113 |
 | 24.11.2023 | Art. 32 Abs. 1 | geändert | 01.03.2024 | 2023_113 |
+| 21.05.2026 | Art. 25 Abs. 3 | geändert | 01.08.2026 | 2026_046 |
+| 21.05.2026 | Art. 25 Abs. 3a | eingefügt | 01.08.2026 | 2026_046 |
+| 21.05.2026 | Art. 47 Abs. 2 | geändert | 01.08.2026 | 2026_046 |
+| 21.05.2026 | Art. 49 | Titel geändert | 01.08.2026 | 2026_046 |
+| 21.05.2026 | Art. 49 Abs. 1, a) | geändert | 01.08.2026 | 2026_046 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -706,6 +713,8 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Art. 25 Abs. 1 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 25 Abs. 2 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 25 Abs. 3 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
+| Art. 25 Abs. 3 | geändert | 21.05.2026 | 01.08.2026 | 2026_046 |
+| Art. 25 Abs. 3a | eingefügt | 21.05.2026 | 01.08.2026 | 2026_046 |
 | Art. 25 Abs. 4 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 25 Abs. 5 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
 | Art. 25 Abs. 6 | geändert | 24.11.2023 | 01.03.2024 | 2023_113 |
@@ -715,9 +724,12 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Art. 37 | aufgehoben | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 42 Abs. 1, a) | geändert | 04.02.2020 | 01.03.2020 | 2020_015 |
 | Art. 45 Abs. 3 | geändert | 14.10.2022 | 01.12.2022 | 2022_109 |
+| Art. 47 Abs. 2 | geändert | 21.05.2026 | 01.08.2026 | 2026_046 |
 | Art. 47 Abs. 3a | eingefügt | 14.10.2022 | 01.12.2022 | 2022_109 |
 | Art. 47 Abs. 4 | aufgehoben | 14.10.2022 | 01.12.2022 | 2022_109 |
 | Art. 47a | eingefügt | 14.10.2022 | 01.12.2022 | 2022_109 |
+| Art. 49 | Titel geändert | 21.05.2026 | 01.08.2026 | 2026_046 |
+| Art. 49 Abs. 1, a) | geändert | 21.05.2026 | 01.08.2026 | 2026_046 |
 | Abschnitt 5.3 | aufgehoben | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 53 | aufgehoben | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 54 | aufgehoben | 05.11.2021 | 01.01.2023 | 2021_147 |
