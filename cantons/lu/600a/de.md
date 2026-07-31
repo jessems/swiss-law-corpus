@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2025-12-31"
-source: "https://www.lexfind.ch/tolv/259594/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11784"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Steuerung der Finanzen und
 Leistungen
 (FLV)
-vom 17. Dezember 2010 (Stand 31. Dezember 2025)
+vom 17. Dezember 2010 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9 Absatz 1, 20f Absatz 2, 20h Absatz 3, 20i Absatz 5, 23 Absatz 2,
@@ -531,7 +531,8 @@ die Luzerner Pensionskasse,
 die Hochschule Luzern,
 3.
 die Luzerner Kantonalbank AG,
-4. * die Luzerner Kantonsspital AG.
+4. * die Luzerner Kantonsspital AG,
+5. * die Immobilien Campus Luzern-Horw AG.
 
 § 27b * Intensität der Steuerung
 1
@@ -1196,6 +1197,8 @@ Titel 2.0
 Titel 2.6
 § 27a
 § 27a Abs. 3, 4.
+§ 27a Abs. 3, 4.
+§ 27a Abs. 3, 5.
 § 27b
 § 27c
 § 27d
@@ -1229,8 +1232,6 @@ Titel 2.6
 § 53 Abs. 2
 § 55 Abs. 1, f.
 § 59
-Anhang 1
-Anhang 1
 
 Beschlussdatum
 17.12.2010
@@ -1258,6 +1259,8 @@ Beschlussdatum
 06.12.2012
 06.12.2012
 27.09.2022
+30.06.2026
+30.06.2026
 06.12.2012
 06.12.2012
 06.12.2012
@@ -1291,8 +1294,6 @@ Beschlussdatum
 30.04.2013
 19.12.2017
 18.03.2025
-19.12.2017
-27.09.2022
 
 Inkrafttreten
 01.01.2011
@@ -1320,6 +1321,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.11.2022
+01.08.2026
+01.08.2026
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1353,8 +1356,6 @@ Inkrafttreten
 01.06.2013
 30.12.2017
 31.12.2025
-30.12.2017
-01.11.2022
 
 Änderung
 Erstfassung
@@ -1382,6 +1383,8 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1415,8 +1418,6 @@ geändert
 geändert
 aufgehoben
 eingefügt
-Inhalt geändert
-Inhalt geändert
 
 Fundstelle G
 G 2010 371
@@ -1444,6 +1445,8 @@ G 2013 187
 G 2012 389
 G 2012 389
 G 2022-054
+2026-040
+2026-040
 G 2012 389
 G 2012 389
 G 2012 389
@@ -1477,11 +1480,11 @@ G 2025-028
 G 2013 187
 G 2017-119
 G 2025-028
-G 2017-119
-G 2022-054
 
 22
 Element
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 2
 Anhang 2
@@ -1490,6 +1493,8 @@ Anhang 2
 
 Nr. 600a
 Beschlussdatum
+19.12.2017
+27.09.2022
 10.12.2024
 21.05.2013
 27.11.2015
@@ -1497,6 +1502,8 @@ Beschlussdatum
 10.12.2024
 
 Inkrafttreten
+30.12.2017
+01.11.2022
 01.01.2025
 01.08.2013
 01.01.2016
@@ -1509,8 +1516,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
+G 2017-119
+G 2022-054
 G 2024-098
 G 2013 266
 G 2015 348
@@ -1839,6 +1850,8 @@ Beschlussdatum
 18.03.2025
 18.03.2025
 18.03.2025
+30.06.2026
+30.06.2026
 
 Nr. 600a
 Inkrafttreten
@@ -1847,6 +1860,8 @@ Inkrafttreten
 31.12.2025
 31.12.2025
 31.12.2025
+01.08.2026
+01.08.2026
 
 Element
 § 52 Abs. 2, bbis.
@@ -1854,11 +1869,15 @@ Element
 § 52 Abs. 2, d.
 § 52 Abs. 3
 § 59
+§ 27a Abs. 3, 4.
+§ 27a Abs. 3, 5.
 
 Änderung
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
 geändert
 eingefügt
 
@@ -1868,6 +1887,8 @@ G 2025-028
 G 2025-028
 G 2025-028
 G 2025-028
+2026-040
+2026-040
 
 Nr. 600a-A1
 
