@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/846"
 title: "Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE)"
 short: "OITE-UE"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2015-846-20250701-it-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20260801/it/xml/fedlex-data-admin-ch-eli-cc-2015-846-20260801-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione, il transito e l’esportazione <br>di
 
 (OITE-UE)
 
-del 18 novembre 2015 (Stato 1° luglio 2025)
+del 18 novembre 2015 (Stato 1° agosto 2026)
 
 Il Consiglio federale svizzero,
 
@@ -634,7 +634,7 @@ Il veterinario cantonale o il chimico cantonale notifica all’autorità compete
 
 ###### Art. 52[^100] Disposizione transitoria della modifica del 28 maggio 2025
 
-Le pellicce e i prodotti di pellicceria non contemplati dagli articoli 5*c* o 5*d*possono essere importati fino al 30 giugno 2027 e venduti fino al 30 giugno 2029.
+Le pellicce e i prodotti di pellicceria non contemplati dagli articoli 5*c* o 5*d* possono essere importati fino al 30 giugno 2029 e venduti fino al 30 giugno 2030.
 
 [^1]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 269).
 [^2]: RS 455
@@ -671,7 +671,7 @@ Le pellicce e i prodotti di pellicceria non contemplati dagli articoli 5*c* o 5*
 [^33]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
 [^34]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
 [^35]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
-[^36]: La norma può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^36]: La norma può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
 [^37]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
 [^38]: La norma può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
 [^39]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
@@ -735,4 +735,4 @@ Le pellicce e i prodotti di pellicceria non contemplati dagli articoli 5*c* o 5*
 [^97]: RS 631.0
 [^98]: RS 641.20
 [^99]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 423).
-[^100]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 374).
+[^100]: Introdotto dalla cifra I dell’O del 28 mag. 2025 (RU 2025 374). Nuovo testo giusta la cifra I n. 2 dell’O del 5 giu. 2026 concernente la proroga dei termini transitori relativi al divieto di importazione di pellicce e prodotti di pellicceria ottenuti con metodi che infliggono sofferenze agli animali, in vigore dal 1° ago. 2026 (RU 2026 327).

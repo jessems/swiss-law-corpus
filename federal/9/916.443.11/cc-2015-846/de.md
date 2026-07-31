@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/846"
 title: "Verordnung vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU)"
 short: "EDAV-EU"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2015-846-20250701-de-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2015-846-20260801-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Ein-, Durch- und Ausfuhr von Tieren und <br>Tierprodukte
 
 (EDAV-EU)
 
-vom 18. November 2015 (Stand am 1. Juli 2025)
+vom 18. November 2015 (Stand am 1. August 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -634,7 +634,7 @@ Die Kantonstierärztin, der Kantonstierarzt, die Kantonschemikerin oder der Kant
 
 ###### Art. 52[^100] Übergangsbestimmung zur Änderung vom 28. Mai 2025
 
-Pelze und Pelzprodukte, die nicht unter Artikel 5*c* oder 5*d*fallen, dürfen noch bis zum 30. Juni 2027 eingeführt und bis zum 30. Juni 2029 verkauft werden.
+Pelze und Pelzprodukte, die nicht unter Artikel 5*c* oder 5*d*fallen, dürfen noch bis zum 30. Juni 2029 eingeführt und bis zum 30. Juni 2030 verkauft werden.
 
 [^1]: Fassung gamäss Ziff. I der V vom 31. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 269).
 [^2]: SR 455
@@ -671,9 +671,9 @@ Pelze und Pelzprodukte, die nicht unter Artikel 5*c* oder 5*d*fallen, dürfen no
 [^33]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
 [^34]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
 [^35]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
-[^36]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^36]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^37]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
-[^38]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^38]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^39]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
 [^40]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
 [^41]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
@@ -735,4 +735,4 @@ Pelze und Pelzprodukte, die nicht unter Artikel 5*c* oder 5*d*fallen, dürfen no
 [^97]: SR 631.0
 [^98]: SR 641.20
 [^99]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 423).
-[^100]: Eingefügt durch Ziff. I der V vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 374).
+[^100]: Eingefügt durch Ziff. I der V vom 28. Mai 2025 (AS 2025 374). Fassung gemäss Ziff. I 2 der V vom 5. Juni 2026 über die Verlängerung der Übergangsfristen zum Einfuhrverbot für tierquälerisch erzeugte Pelze und Pelzprodukte, in Kraft seit 1. Aug. 2026 (AS 2026 327).
