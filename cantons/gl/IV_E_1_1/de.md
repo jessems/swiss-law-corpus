@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV E/1/1"
 title: "Gesetz über die Ausbildungs- und Schulgeldbeiträge"
 lang: "de"
-version: "2012-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20E/1/1/versions/655/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20E/1/1/versions/2653/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7608"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Ausbildungs- und Schulgeldbeiträge
 
 (Stipendiengesetz)
 
-Vom 06.05.2012 (Stand 01.08.2012)
+Vom 06.05.2012 (Stand 01.08.2026)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -108,8 +108,8 @@ Vom 06.05.2012 (Stand 01.08.2012)
 
 <sup>1</sup> Der Maximalbetrag für ein Jahresstipendium beträgt:
 
-- a. für eine in Ausbildung stehende Person 16 000 Franken;
-- b. für Personen, die für den Unterhalt von Kindern aufkommen müssen, erhöht sich der Maximalbetrag um 5000 Franken pro Kind.
+- a. \* für eine in Ausbildung stehende Person 17 000 Franken[^1];
+- b. \* für Personen, die für den Unterhalt von Kindern aufkommen müssen, erhöht sich der Maximalbetrag um 5300 Franken pro Kind[^2].
 
 <sup>2</sup> Für Schul- und Studiengelder werden bei der Berechnung der Stipendien maximal 1500 Franken pro Jahr angerechnet. Der Regierungsrat kann höhere Schul- und Studiengelder berücksichtigen und bestimmen, dass sich der Maximalbetrag für ein Jahresstipendium im Umfang der entsprechenden Differenz erhöht.
 
@@ -208,7 +208,7 @@ Vom 06.05.2012 (Stand 01.08.2012)
 
 <sup>1</sup> Der Landrat kann den Beitritt des Kantons zu interkantonalen Vereinbarungen beschliessen, welche die Gewährung von Ausbildungsbeiträgen zum Gegenstand haben und mit dem Inhalt dieses Gesetzes vereinbar sind.
 
-###### Art. 26 Änderung bisherigen Rechts[^1]
+###### Art. 26 Änderung bisherigen Rechts[^3]
 
 ###### Art. 27 Aufhebung bisherigen Rechts
 
@@ -220,7 +220,7 @@ Vom 06.05.2012 (Stand 01.08.2012)
 
 ###### Art. 29 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.[^2]
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.[^4]
 
 SBE XII/4 236
 
@@ -229,12 +229,18 @@ SBE XII/4 236
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 06.05.2012 | 01.08.2012 | Erlass | Erstfassung | SBE XII/4 236 |
+| 23.06.2026 | 01.08.2026 | Art. 12 Abs. 1, a. | geändert | SBE 2026 25 |
+| 23.06.2026 | 01.08.2026 | Art. 12 Abs. 1, b. | geändert | SBE 2026 25 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.05.2012 | 01.08.2012 | Erstfassung | SBE XII/4 236 |
+| Art. 12 Abs. 1, a. | 23.06.2026 | 01.08.2026 | geändert | SBE 2026 25 |
+| Art. 12 Abs. 1, b. | 23.06.2026 | 01.08.2026 | geändert | SBE 2026 25 |
 
-[^1]: Die Änderung wurde im betroffenen Erlass eingefügt.
-[^2]: Gemäss Art. 40 Stipendienverordnung (GS IV E/1/3) am 1. August 2012.
+[^1]: Betrag geändert gemäss Artikel 38a Absatz 2 Buchstabe a der Stipendienverordnung (SBE 2026 24)
+[^2]: Betrag geändert gemäss Artikel 38a Absatz 2 Buchstabe b der Stipendienverordnung (SBE 2026 24)
+[^3]: Die Änderung wurde im betroffenen Erlass eingefügt.
+[^4]: Gemäss Art. 40 Stipendienverordnung (GS IV E/1/3) am 1. August 2012.
