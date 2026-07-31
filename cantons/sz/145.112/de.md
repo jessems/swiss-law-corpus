@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.112"
 title: "Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/230371/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16669"
 format: "pdf-layout"
 ---
@@ -15,44 +15,40 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf §§ 21 Bst. h, 23 Abs. 3, 32 Abs. 2 Bst. d, 33, 44, 51 Abs. 2, 55, 60 Bst. a und 67 Abs. 3 des Personalgesetzes vom 26. Juni 1991[^2] sowie auf § 8 Abs. 3 und 4 des Gesetzes über die Berufsbildung, Berufsberatung und Weiterbildung vom 17. Mai 2006[^3] und § 25 Abs. 2 des Mittelschulgesetzes,[^4]
+gestützt auf §§ 23 Abs. 3, 32 Abs. 2 Bst. d, 33 Abs. 2, 44 und 67 Abs. 3 des Personal- und Besoldungsgesetzes vom 26. Juni 1991 (Personalgesetz, PG)[^2] so- wie auf § 8 Abs. 4 des Gesetzes über die Berufsbildung, Berufsberatung und Weiterbildung vom 17. Mai 2006[^3] und § 25 Abs. 2 des Mittelschulgesetzes vom 20. Mai 2009[^4],
 
-beschliesst:
+beschliesst:[^5]
 
 # I. Allgemeine Bestimmungen
 
-###### § 1[^5] Geltungsbereich
+###### § 1[^6] Geltungsbereich
 
 <sup>1</sup> Dieses Reglement gilt für alle Lehrpersonen, die an den kantonalen Mittel- und Berufsfachschulen Unterricht erteilen.
 
-<sup>2</sup> Das Arbeitsverhältnis und die Besoldung der Lehrpersonen richten sich grundsätzlich nach dem Personalgesetz[^6] und den entsprechenden Ausführungserlassen.
+<sup>2</sup> Das Arbeitsverhältnis und die Besoldung der Lehrpersonen richten sich grundsätzlich nach dem Personalgesetz[^7] und den entsprechenden Ausführungserlassen.
 
 <sup>3</sup> In Abweichung davon enthält dieses Reglement Bestimmungen über die spezielle Beschaffenheit des Arbeitsverhältnisses der Lehrpersonen.
 
-###### § 2 Sprachliche Gleichbehandlung
-
-In dieser Verordnung enthaltene Personenbezeichnungen beziehen sich auf beide Geschlechter.
+###### § 2[^8]
 
 # II. Arbeitsverhältnisse
 
-###### § 3[^7] Stellenplan
+###### § 3[^9] Stellenplan
 
-Für den Stellenplan gelten die Bestimmungen des Personalgesetzes[^8] und der entsprechenden Ausführungserlasse.
+Für den Stellenplan gelten die Bestimmungen des Personalgesetzes[^10] und der entsprechenden Ausführungserlasse.
 
-###### § 4[^9] Anstellungsbehörde
+###### § 4[^11] Anstellungsbehörde
 
 <sup>1</sup> Die Zuständigkeit der Anstellung richtet sich:
 
-- a) in den Berufsfachschulen nach dem Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung;[^10]
-- b) in den Mittelschulen nach dem Mittelschulgesetz.[^11]
+- a) in den Berufsfachschulen nach dem Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung;[^12]
+- b) in den Mittelschulen nach dem Mittelschulgesetz.[^13]
 
-###### § 5 Probeverhältnis
+###### § 5[^14] Probeverhältnis
 
-<sup>1</sup> Das erste Semester des unbefristeten Arbeitsverhältnisses gilt als Probezeit.
+<sup>1</sup> Die ersten sechs Monate eines neuen Arbeitsverhältnisses gelten als Probezeit.
 
-<sup>2</sup> Bei Eintritt während eines Semesters legt die Anstellungsbehörde die Probezeit fest.
-
-<sup>3</sup> Während der Probezeit beträgt die Kündigungsfrist beidseitig zwei Monate auf das Ende des Semesters.
+<sup>2</sup> Während der Probezeit beträgt die Kündigungsfrist beidseitig zwei Monate auf das Ende eines Monats.
 
 ###### § 6 Kündigung
 
@@ -60,41 +56,33 @@ Für den Stellenplan gelten die Bestimmungen des Personalgesetzes[^8] und der en
 
 <sup>2</sup> Das befristete Arbeitsverhältnis endigt ohne Kündigung durch Ablauf der Vertragsdauer.
 
-###### § 7[^12] Pensionierung
+###### § 7[^15] Pensionierung
 
 Das unbefristete Arbeitsverhältnis endigt ohne Kündigung am letzten Tag des jeweiligen Semesters, in welchem die Lehrperson die Altersgrenze erreicht. Es kann im Sinne von § 18 Abs. 4 Personalgesetz verlängert werden.
 
 # III. Beruflicher Auftrag, Pflichten und Rechte
 
-###### § 8 Beruflicher Auftrag
+###### § 8[^16] Beruflicher Auftrag
 
-Die Lehrpersonen erfüllen im Regelfall einen dreiteiligen beruflichen Auftrag:
+Die Lehrpersonen erfüllen einen dreiteiligen beruflichen Auftrag:
 
 - a) Unterricht, einschliesslich Vor- und Nachbereiten des Unterrichts, Beratung und Betreuung einzelner Schüler sowie Zusammenarbeit mit allen an der Ausbildung Beteiligten;
-- b) Mitarbeit in der Schule, einschliesslich Mitbeteiligung an Schulaktivitäten, in Fach- und Arbeitsgruppen sowie an der Schulentwicklung;
+- b) Mitarbeit in der Schule, einschliesslich Mitbeteiligung an Schulaktivitäten, in Fach- und Arbeitsgruppen sowie an der Schulentwicklung. Die Rektoren bestimmen, in welchen Bereichen die Mitarbeit in der Schule zu erbringen ist;
 - c) Erhaltung und Förderung der eigenen, berufsbezogenen Kompetenzen, einschliesslich Fort- und Weiterbildung.
 
-###### § 9 Reduzierter beruflicher Auftrag
+###### § 9[^17]
 
-<sup>1</sup> Lehrpersonen, die ein Pensum von weniger als neun Lektionen pro Woche unterrichten oder die ausschliesslich Weiterbildungskurse für die Bevölkerung erteilen, erfüllen einen reduzierten beruflichen Auftrag. Sie sind von der Mitarbeit in der Schule nach § 8 Bst. b dispensiert.
-
-<sup>2</sup> Der reduzierte berufliche Auftrag wird bei der Lohneinweisung berücksichtigt.
-
-<sup>3</sup> Unterrichtet eine Lehrperson an mehreren Schulen im Kanton, kann das Pensum zusammengezählt werden. Die Rektoren bestimmen nach Absprache, wo der Hauptteil der Mitarbeit in der Schule gemäss § 8 Bst. b zu erbringen ist.
-
-###### § 10 Unterrichtsverpflichtung
+###### § 10[^18] Unterrichtsverpflichtung
 
 <sup>1</sup> Das Vollpensum der Unterrichtsverpflichtung an Mittelschulen beträgt:
 
 - a) 23 Lektionen pro Woche im Regelfall;
-- b) 25 Lektionen pro Woche für Lehrpersonen in den Fächern Bildnerisches Gestalten, Sport, Musik;
-- c) 29 Lektionen pro Woche für Instrumentallehrpersonen.
+- b) 24 Lektionen pro Woche für Lehrpersonen des obligatorischen Fachs Sport am Gymnasium;
+- c) 29 Lektionen pro Woche für Instrumentallehrpersonen, inkl. Gesang.
 
-<sup>2</sup> Das Vollpensum der Unterrichtsverpflichtung an Berufsfachschulen beträgt für alle Lehrpersonen 25 Lektionen pro Woche.
+<sup>2</sup> Das Vollpensum der Unterrichtsverpflichtung an Berufsfachschulen beträgt für alle Lehrpersonen 24 Lektionen pro Woche.
 
 <sup>3</sup> Eine Lektion dauert in der Regel 45 Minuten.
-
-<sup>4</sup> Das Bildungsdepartement regelt die Handhabung von ausfallenden Lektionen während der Unterrichtswochen in einer Weisung.
 
 ###### § 11 Prüfungen
 
@@ -102,17 +90,16 @@ Die Lehrpersonen erfüllen im Regelfall einen dreiteiligen beruflichen Auftrag:
 
 <sup>2</sup> Ausnahmen regelt der Regierungsrat.
 
-###### § 12[^13] Schulleitung
+###### § 12[^19] Schulleitung
 
 Lehrpersonen, die Schulleitungsaufgaben übernehmen, welche weniger als 50 Prozent betragen, werden für diese Führungstätigkeit um ein Lohnband höher eingereiht als für die Lehrtätigkeit.
 
-###### § 13 Altersentlastung
+###### § 13[^20] Altersentlastung
 
 <sup>1</sup> Die wöchentliche Unterrichtsverpflichtung für Lehrpersonen an Mittel- und Berufsfachschulen wird im Sinne einer Entlastung reduziert:
 
-- a) um eine Lektion ab dem 58. Altersjahr;
-- b) um zwei Lektionen ab dem 60. Altersjahr;
-- c) um drei Lektionen ab dem 62. Altersjahr.
+- a) um zwei Lektionen ab dem erfüllten 58. Altersjahr;
+- b) um drei Lektionen ab dem erfüllten 62. Altersjahr.
 
 <sup>2</sup> Für Lehrpersonen, die im Teilpensum unterrichten, wird die Unterrichtsverpflichtung anteilmässig reduziert.
 
@@ -132,9 +119,9 @@ Lehrpersonen, die Schulleitungsaufgaben übernehmen, welche weniger als 50 Proze
 
 <sup>2</sup> Über die ordentliche Unterrichtsverpflichtung hinausgehende, effektiv erteilte Einzellektionen werden zu je 1/40 der anteilmässigen Besoldung für eine Jahreslektion entschädigt.
 
-###### § 16[^14] Entschädigung für besondere Funktionen und Aufgaben
+###### § 16[^21] Entschädigung für besondere Funktionen und Aufgaben
 
-<sup>1</sup> Lehrpersonen, die ausserhalb ihres beruflichen Auftrages gemäss § 8 eine Kommissionstätigkeit im Auftrag der Schule oder des Kantons wahrnehmen, werden nach dem Gesetz über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder vom 29. Oktober 1997[^15] entschädigt.
+<sup>1</sup> Lehrpersonen, die ausserhalb ihres beruflichen Auftrages gemäss § 8 eine Kommissionstätigkeit im Auftrag der Schule oder des Kantons wahrnehmen, werden nach dem Gesetz über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder vom 29. Oktober 1997[^22] entschädigt.
 
 <sup>2</sup> Der Regierungsrat erlässt Richtlinien über die Entschädigung und die Festsetzung von Entlastungen für Lehrpersonen, die neben ihrem beruflichen Auftrag gemäss § 8 zusätzliche besondere Funktionen oder Aufgaben im Dienst der Schule übernehmen.
 
@@ -152,13 +139,13 @@ Es gelten die vom Kanton festgesetzten arbeitsfreien Tage.
 
 Mutterschaftsurlaub, der in die Schulferien fällt, kann nicht zusätzlich bezogen werden.
 
-###### § 20 Langzeitweiterbildung
+###### § 20[^23] Langzeitweiterbildung
 
-<sup>1</sup> Eine besoldete Langzeitweiterbildung kann bewilligt werden, wenn eine Lehrperson seit mindestens zehn Jahren ununterbrochen an einer der kantonalen Mittel- oder Berufsfachschulen mit einem durchschnittlichen Pensum von mindestens 50% unterrichtet hat und höchstens 58 Jahre alt ist.
+<sup>1</sup> Eine besoldete Langzeitweiterbildung kann bewilligt werden, wenn eine Lehrperson seit mindestens zehn Jahren ununterbrochen an einer der kantonalen Mittel- oder Berufsfachschulen mit einem durchschnittlichen Pensum von 50 Prozent unterrichtet hat und höchstens 60 Jahre alt ist.
 
 <sup>2</sup> Der Vorsteher des Bildungsdepartements entscheidet über die besoldete Langzeitweiterbildung. Es besteht kein Anspruch auf Langzeitweiterbildung.
 
-<sup>3</sup> Der Regierungsrat erlässt Richtlinien über die Langzeitweiterbildung.
+<sup>3</sup> Das Bildungsdepartement erlässt Richtlinien über die Langzeitweiterbildung.
 
 # IV. Besoldung
 
@@ -166,11 +153,9 @@ Mutterschaftsurlaub, der in die Schulferien fällt, kann nicht zusätzlich bezog
 
 Die Lehrpersonen werden nach Massgabe der Richtpositionen im Anhang dieses Reglements eingereiht und anteilmässig zum Vollpensum besoldet.
 
-###### § 22 Befristetes Arbeitsverhältnis und Stellvertretungen
+###### § 22[^24] Befristetes Arbeitsverhältnis und Stellvertretungen
 
-<sup>1</sup> Der Jahreslohn bei Lehrpersonen mit befristetem Arbeitsverhältnis wird in zwölf gleichen Teilbeträgen ausbezahlt.
-
-<sup>2</sup> Die Stellvertretungen werden im Umfang der effektiv erteilten Einzellektionen zu je 1/40 der anteilmässigen Besoldung für eine Jahreslektion besoldet.
+Die Stellvertretungen werden im Umfang der effektiv erteilten Einzellektionen zu je 1/40 der anteilmässigen Besoldung für eine Jahreslektion besoldet.
 
 ###### § 23 Dienstaltersgeschenk
 
@@ -178,68 +163,74 @@ Das Dienstaltersgeschenk kann nicht in Form eines besoldeten Urlaubs bezogen wer
 
 # V. Übergangs- und Schlussbestimmungen
 
-###### § 24 Übergangsbestimmung
-
-<sup>1</sup> Für Lehrpersonen, die eine Altersentlastung nach bisherigem Reglement erhalten, gilt diese Regelung weiter.
-
-<sup>2</sup> Lehrpersonen, die innerhalb der ersten zwei Jahre seit Inkrafttreten des neuen Reglements eine Altersentlastung nach bisherigem Reglement erhalten würden, können wählen, nach welcher Regelung die Altersentlastung gewährt wird.
+###### § 24[^25]
 
 ###### § 25 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Reglements wird das Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000[^16] aufgehoben.
+Mit Inkrafttreten dieses Reglements wird das Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000[^26] aufgehoben.
 
 ###### § 26 Inkrafttreten, Veröffentlichung
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2013 in Kraft.[^17]
+<sup>1</sup> Dieses Reglement tritt am 1. August 2013 in Kraft.[^27]
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-# Anhang: Richtpositionen der Lehrpersonen an Mittel- und Berufsfachschulen[^18]
+# Anhang: Richtpositionen der Lehrpersonen an Mittel- und Berufsfachschulen[^28]
 
 Tiefere Einreihung in den Lohnbändern Für alle Richtpositionen gilt:
 
-- – Fehlt der verlangte (Fach)Ausbildungsabschluss oder die didaktische Ausbildung, erfolgt die Einreihung ein Lohnband tiefer.
-- – Fehlen beide Voraussetzungen, erfolgt die Einreihung um zwei Lohnbänder tiefer.
-- – Die fehlende Ausbildung muss innert nützlicher Frist nachgeholt werden.
+- − Fehlt der verlangte (Fach)Ausbildungsabschluss oder ist ein ausländisches Diplom noch nicht schweizerisch anerkannt, erfolgt die Einreihung ein Lohnband tiefer.
+- − Die fehlende Ausbildung muss innert nützlicher Frist nachgeholt werden.
+- − Lehrpersonen mit einer Leistungsvereinbarung (Einsätze auf Abruf, Aushilfe, etc.) werden ein Lohnband tiefer eingereiht.
 
-# A. Lehrpersonen mit vollem beruflichem Auftrag gemäss § 8[^19]
+# A. Lehrpersonen mit vollem beruflichem Auftrag gemäss § 8[^29]
 
-Lohnband 15
-
-- – Lehrpersonen an Mittelschulen mit einem Masterabschluss einer Universität oder einer Fachhochschule und einer didaktischen Ausbildung, die zum Unterricht an der Mittelschule befähigt
-- – Lehrpersonen an Berufsfachschulen mit einem Masterabschluss einer Universität oder einer Fachhochschule und einer didaktischen Ausbildung, die zum Unterricht an der Berufsmittelschule befähigt
+Lohnband 15 Lehrpersonen mit Masterabschluss einer Universität oder einer Fachhochschule und einer didaktischen Ausbildung, die zum Unterricht an einer Mittel-, Berufsmittel- oder Berufsfachschule befähigt.
 
 Lohnband 14
 
-- – Lehrpersonen an Mittel- oder Berufsfachschulen mit einem Bachelorabschluss einer Universität oder einer Fachhochschule und einer didaktischen Ausbildung
+- – Lehrpersonen mit Masterabschluss einer Universität oder einer Fachhochschule ohne didaktische Ausbildung, die zum Unterricht an einer Mittel-, Berufsmittel- oder Berufsfachschule befähigt
+- – Lehrpersonen mit einem Bachelorabschluss einer Universität oder einer Fachhochschule und einer didaktischen Ausbildung (300 Lernstunden), die zum Unterricht an einer Berufsmittel- oder Berufsfachschule befähigt
 - – Lehrpersonen an Berufsfachschulen mit einem eidg. Diplom als Berufsschullehrperson (1800 Lernstunden)
-- – Lehrpersonen an Berufsfachschulen mit einem Abschluss einer Höheren Fachschule oder einer abgeschlossenen Berufs- bzw. Meisterprüfung und einer didaktischen Ausbildung
+- – Lehrpersonen an Berufsfachschulen mit einem Abschluss einer Höheren Fachschule oder einer abgeschlossenen Berufs- bzw. Meisterprüfung mit einer didaktischen Ausbildung, die zum Unterricht an einer Berufsmittel- oder Berufsfachschule befähigt (300 Lernstunden)
 
-Lohnband 13 Lehrpersonen an Berufsfachschulen mit einem Berufsabschluss und einer didaktischen Ausbildung
+Lohnband 13
+
+- − Lehrpersonen an Berufsfachschulen mit einem Berufsabschluss und einer didaktischen Ausbildung (300 Lernstunden), die zum Unterricht an einer Berufsmittel- oder Berufsfachschule befähigt
+- − Lehrpersonen mit einem Bachelorabschluss einer Universität oder einer Fachhochschule ohne didaktische Ausbildung, die zum Unterricht an einer Berufsmittel- oder Berufsfachschule befähigt
+- − Lehrpersonen an Berufsfachschulen mit einem Abschluss einer Höheren Fachschule oder einer abgeschlossenen Berufs- bzw. Meisterprüfung ohne eine didaktische Ausbildung, die zum Unterricht an einer Berufsmittel- oder Berufsfachschule befähigt
 
 Lohnband 12 Lehrpersonen an Berufsfachschulen mit einem Berufsabschluss ohne didaktische Ausbildung
 
-# B. Lehrpersonen mit reduziertem beruflichem Auftrag gemäss § 9[^20]
+# B. Lehrpersonen mit reduziertem beruflichem Auftrag gemäss § 9[^30]
 
-Die Richtpositionen sind ein Lohnband tiefer als die unter A definierten Richtpositionen.
-
-[^1]: GS 23-54 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 6. Dezember 2022 (PV, GS 26-94b).
+[^1]: GS 23-54 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 6. Dezember 2022 (PV, GS 26-94b) und vom 10. Februar 2026 (GS 28-15).
 [^2]: SRSZ 145.110.
 [^3]: SRSZ 622.110.
 [^4]: SRSZ 623.110.
-[^5]: Abs. 2 in der Fassung vom 17. Dezember 2013.
-[^6]: SRSZ 145.110.
-[^7]: Fassung vom 17. Dezember 2013.
-[^8]: SRSZ 145.110.
+[^5]: Ingress in der Fassung vom 10. Februar 2026.
+[^6]: Abs. 2 in der Fassung vom 17. Dezember 2013.
+[^7]: SRSZ 145.110.
+[^8]: Aufgehoben am 10. Februar 2026.
 [^9]: Fassung vom 17. Dezember 2013.
-[^10]: SRSZ 622.110.
-[^11]: SRSZ 623.110.
-[^12]: Fassung vom 6. Dezember 2022.
-[^13]: Fassung vom 6. Dezember 2022.
-[^14]: Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^15]: SRSZ 140.520.
-[^16]: GS 19-624.
-[^17]: Abl 2012 2534; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3097) in Kraft getreten.
-[^18]: Fassung vom 6. Dezember 2022.
+[^10]: SRSZ 145.110.
+[^11]: Fassung vom 17. Dezember 2013.
+[^12]: SRSZ 622.110.
+[^13]: SRSZ 623.110.
+[^14]: Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 10. Februar 2026.
+[^15]: Fassung vom 6. Dezember 2022.
+[^16]: Abs. 1 Einleitungssatz und Bst. b in der Fassung vom 10. Februar 2026.
+[^17]: Aufgehoben am 10. Februar 2026.
+[^18]: Abs. 1 Bst. b und c, Abs. 2 in der Fassung vom, Abs. 4 aufgehoben am 10. Februar 2026.
 [^19]: Fassung vom 6. Dezember 2022.
-[^20]: Fassung vom 6. Dezember 2022.
+[^20]: Abs. 1 Bst. a und b in der Fassung vom, Bst. c aufgehoben am 10. Februar 2026.
+[^21]: Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^22]: SRSZ 140.520.
+[^23]: Abs. 1 und 3 in der Fassung vom 10. Februar 2026.
+[^24]: Abs. 1 aufgehoben am 10. Februar 2026, bisheriger Abs. 2 wird zu Abs. 1.
+[^25]: Aufgehoben am 10. Februar 2026.
+[^26]: GS 19-624.
+[^27]: Abl 2012 2534; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3097) und vom 10. Februar 2026 am 1. August 2026 (Abl RE-SZ19-0000000005) in Kraft getreten.
+[^28]: Fassung vom 10. Februar 2026.
+[^29]: Fassung vom 10. Februar 2026.
+[^30]: Aufgehoben am 10. Februar 2026.
