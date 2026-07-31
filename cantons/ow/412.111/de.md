@@ -3,1491 +3,666 @@ jurisdiction: "OW"
 number: "412.111"
 title: "Ausführungsbestimmungen über das Beurteilen, die Promotion und das Übertrittsverfahren in der Volksschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/227727/de"
+version: "2026-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/412.111/versions/2022/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13237"
-format: "pdf"
+format: "lexwork"
 ---
 
 412.111
-Ausführungsbestimmungen
-über das Beurteilen, die Promotion und das
-Übertrittsverfahren in der Volksschule
-vom 11. Januar 2005 (Stand 1. August 2020)
+
+Ausführungsbestimmungen<br>über das Beurteilen, die Promotion und das Übertrittsverfahren in der Volksschule
+
+vom 11.01.2005 (Stand 01.08.2026)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 8 Absatz 2 der Volksschulverordnung vom 16. März
-20061), *
+
+gestützt auf Artikel 8 Absatz 2 der Volksschulverordnung vom 16. März 2006[^1], \*
+
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
 
-Beurteilen und Fördern
+# 1. Allgemeine Bestimmungen
 
-In der Volksschule wird kompetenz- und förderorientiert beurteilt. Die
-Lernziele orientieren sich an den Kompetenzen des Lehrplans und beinhalten neben dem zu erwerbenden Wissen auch dessen Anwendung. *
-1
+###### Art. 1 Beurteilen und Fördern
 
-Die Beurteilung der Lernenden vom Kindergarten bis zum Ende der obligatorischen Schulzeit stützt sich auf:
-a.
-die Fremd- und Selbstbeurteilung;
-b. * …
-c.
-Beurteilungsgespräche mit den Lernenden und Erziehungsberechtigten.
-2
+<sup>1</sup> In der Volksschule wird kompetenz- und förderorientiert beurteilt. Die Lernziele orientieren sich an den Kompetenzen des Lehrplans und beinhalten neben dem zu erwerbenden Wissen auch dessen Anwendung. \*
 
-Die Beurteilung erfolgt ganzheitlich und umfasst vom Kindergarten bis
-zum Abschluss der obligatorischen Schulzeit folgende Kompetenzbereiche gemäss gültigem Lehrplan: *
-a. * Fachliche Kompetenzen: Leistungen in den einzelnen Fächern gemäss Stundentafel;
-b. * Überfachliche Kompetenzen: Personale, soziale und methodische
-Kompetenzen;
-c. * …
-3
+<sup>2</sup> Die Beurteilung der Schülerinnen und Schüler vom Kindergarten bis zum Ende der obligatorischen Schulzeit stützt sich auf: \*
 
-1)
+- a. die Fremd- und Selbstbeurteilung;
+- b. \* …
+- c. \* Beurteilungsgespräche mit den Schülerinnen und Schülern sowie den Eltern bzw. Erziehungsberechtigten.
 
-GDB 412.11
+<sup>3</sup> Die Beurteilung erfolgt ganzheitlich und umfasst vom Kindergarten bis zum Abschluss der obligatorischen Schulzeit folgende Kompetenzbereiche gemäss gültigem Lehrplan: \*
 
-OGS 2005, 4
+- a. \* Fachliche Kompetenzen: Leistungen in den einzelnen Fächern gemäss Stundentafel;
+- b. \* Überfachliche Kompetenzen: Personale, soziale und methodische Kompetenzen;
+- c. \* …
 
-412.111
-Art. 2
+###### Art. 2 Schulzeugnis und Lernzielerreichung
 
-Schulzeugnis und Lernzielerreichung
+<sup>1</sup> Das Schulzeugnis gibt bis und mit 3. Klasse der Primarschule Auskunft über den Schulbesuch und das Beurteilungsgespräch. Ab der 4. Klasse der Primarschule werden im Schulzeugnis zudem die fachlichen und überfachlichen Kompetenzen nach Massgabe von Art. 10 dieser Ausführungsbestimmungen beurteilt. \*
 
-Das Schulzeugnis gibt Auskunft über die Erreichung der Lernziele. Ab
-der 4. Klasse werden die fachlichen Kompetenzen im Schulzeugnis mit
-Noten beurteilt. *
-1
+<sup>2</sup> Erreichen Schülerinnen und Schüler die Lernziele in einem Fach wiederholt und in erheblichem Ausmass nicht, können ab der 3. Klasse der Primarschule bei schwachen Leistungen zusätzlich zur Förderung angepasste Lernziele festgelegt werden. Bei Schülerinnen und Schülern mit besonderem Bildungsbedarf (Art. Art. 76 Abs. 1 Bst. b BiG[^2]) können in den fachlichen und überfachlichen Kompetenzen angepasste Lernziele bereits ab Kindergarten vereinbart werden. \*
 
-Werden die Lernziele wiederholt und in erheblichem Ausmass nicht erreicht, können bei ungenügenden Leistungen individuelle Lernziele festgelegt werden.
-2
+<sup>3</sup> Angepasste Lernziele werden zeitlich befristet vereinbart, regelmässig überprüft und nach Möglichkeit wieder aufgehoben, insbesondere beim Übertritt in die Sekundarstufe I. \*
 
-Schülerinnen und Schüler mit individuellen Lernzielen erhalten integrative Förderung. *
-3
+###### Art. 3 \* Promotion und Klassenwiederholung a. Allgemeine Bestimmungen
 
-Art. 3 *
+<sup>1</sup> Schülerinnen und Schüler steigen grundsätzlich in die nächsthöhere Klasse. \*
 
-Promotion und Klassenwiederholung
-a. Allgemeine Bestimmungen
+<sup>2</sup> Die drei obligatorischen Schuljahre bis und mit 2. Klasse der Primarschule können in zwei bis vier Jahren durchlaufen werden. \*
 
-Die Promotion in die nächsthöhere Klasse erfolgt, wenn auf Grund der
-ganzheitlichen Beurteilung die Lernziele in den fachlichen und den überfachlichen Kompetenzen mehrheitlich oder vollständig erreicht sind. *
-1
+<sup>3</sup> Eine Klassenwiederholung ab der 3. Klasse der Primarschule erfolgt nur, wenn sie zur bestmöglichen Förderung und unter Berücksichtigung des Alters sinnvoll ist. Die Wiederholung der 6. Klasse der Primarschule ist nur in begründeten Ausnahmefällen erlaubt und darf nicht zur Umgehung des Übertrittsentscheids missbraucht werden. \*
 
-Ab der 4. Klasse sind zusätzlich die Schulzeugnisnoten für den Promotionsentscheid zu berücksichtigen. Als ungenügend gelten Noten unter 4.0.
-2
+<sup>4</sup> Eine Verlängerung der obligatorischen Schulzeit ist maximal zwei Mal möglich. \*
 
-Schülerinnen und Schüler mit individuellen Lernzielen steigen grundsätzlich in die nächsthöhere Klasse.
-3
+<sup>5–7</sup> … \*
 
-Eine Klassenwiederholung erfolgt nur dann, wenn diese unter dem
-Aspekt der bestmöglichen Förderung sinnvoll ist.
-4
+###### Art. 4 b. Zuständigkeit und Verfahren
 
-Anstelle einer Wiederholung der 1. beziehungsweise 2. Primarklasse ist
-eine Verteilung des Schulstoffes von zwei auf drei Jahre möglich. *
-5
+<sup>1</sup> Eine Rückstellung vom Eintritt in die Primarschule richtet sich nach Art. 13 Abs. 3 VSchV[^3]. \*
 
-Die Wiederholung der 6. Primarklasse ist nur in begründeten Ausnahmefällen erlaubt und darf nicht zur Umgehung des Übertrittsentscheids missbraucht werden. Über Ausnahmen entscheidet auf Antrag der Erziehungsberechtigten der Schulrat.
-6
+<sup>2</sup> Über eine andere Abweichung von der regulären Schuldauer bis und mit 2. Klasse der Primarschule entscheiden die Klassenlehrperson und die Eltern bzw. Erziehungsberechtigten nach Anhörung der Schülerin oder des Schülers bis 30. April des laufenden Schuljahres gemeinsam. Ist keine Einigung möglich, so entscheidet der Schulrat. \*
 
-Klassenwiederholungen bzw. die Verteilung des Schulstoffes gemäss
-Absatz 5 sind grundsätzlich höchstens einmal in der Primarschule und
-einmal in der Orientierungsschule zulässig.
-7
+<sup>3</sup> Eine Klassenwiederholung ab der 3. Klasse der Primarschule ist von der Klassenlehrperson nach Anhörung der Eltern bzw. Erziehungsberechtigten sowie der Schülerin oder des Schülers bis 30. April des laufenden Schuljahres dem Schulrat zu beantragen. \*
 
-Art. 4
+<sup>4</sup> Der Entscheid des Schulrats ist den Eltern bzw. Erziehungsberechtigten spätestens eine Woche vor Schulschluss schriftlich zuzustellen. \*
 
-b. Zuständigkeit und Verfahren
+# 2. Beurteilungsgespräch \*
 
-Über die Promotion in die nächste Klasse entscheiden die Lehrperson,
-die Erziehungsberechtigten und die Schülerin oder der Schüler gemeinsam. Ist keine Einigung möglich, so entscheidet der Schulrat.
-1
+###### Art. 5 Zweck
 
-2
+<sup>1</sup> Das Beurteilungsgespräch dient der Förderung und Beurteilung der Schülerinnen und Schüler sowie dem Einbezug der Eltern bzw. Erziehungsberechtigten in den Lernprozess. Es unterstützt die Zusammenarbeit der Beteiligten und dient der Planung der weiteren Schullaufbahn. \*
 
-412.111
-Über eine Promotionsgefährdung sind die Erziehungsberechtigten durch
-die Klassenlehrperson frühzeitig mündlich und spätestens bis 30. April
-schriftlich zu informieren. Eine Klassenwiederholung ist von der Klassenlehrperson nach Anhörung der Erziehungsberechtigten dem Schulrat zu
-beantragen. Ein negativer Promotionsentscheid ist mit einer Rechtsmittelbelehrung versehen den Erziehungsberechtigten spätestens eine Woche
-vor Schulschluss schriftlich zuzustellen.
-2
+###### Art. 6 Inhalt
 
-2. Beurteilungsgespräche
-Art. 5
+<sup>1</sup> Im Beurteilungsgespräch wird der aktuelle Stand des Lernprozesses anhand der Lernziele in den fachlichen und den überfachlichen Kompetenzbereichen festgestellt. \*
 
-Zweck
+<sup>2</sup> Die Lernziele werden entsprechend den Kompetenzen des Lehrplans bzw. nach alters- und entwicklungsspezifischen Anforderungen formuliert. \*
 
-Das Beurteilungsgespräch dient der Förderung und Beurteilung der Lernenden sowie dem Einbezug der Erziehungsberechtigten in den Lernprozess. Es unterstützt die Zusammenarbeit der Beteiligten und dient der
-Planung der weiteren Schullaufbahn.
-1
+<sup>3</sup> Die Leistungen werden in Bezug auf die Lernzielerreichung beurteilt mit: \*
 
-Art. 6
+- a. \* sehr gut erreicht;
+- b. \* erreicht;
+- c. \* teilweise erreicht;
+- d. \* noch nicht erreicht.
 
-Inhalt
+<sup>4</sup> Für die weitere schulische Förderung werden im Beurteilungsgespräch Perspektiven aufgezeigt und entsprechende Lernvereinbarungen getroffen.
 
-Im Beurteilungsgespräch wird der aktuelle Stand des Lernprozesses anhand der Lernziele in den fachlichen und den überfachlichen Kompetenzbereichen festgestellt. *
-1
+###### Art. 7 Durchführung
 
-Die Lernziele werden entsprechend den Kompetenzen des Lehrplans
-bzw. nach alters- und entwicklungsspezifischen Anforderungen formuliert. *
-2
+<sup>1</sup> Die Klassenlehrperson führt das Beurteilungsgespräch mit den Schülerinnen und Schülern sowie den Eltern bzw. Erziehungsberechtigten. Sie organisiert einmal jährlich ein Gespräch. Bei Bedarf sind weitere Gespräche einzuberufen. \*
 
-Die Leistungen werden in Bezug auf die Lernzielerreichung beurteilt
-mit: *
-a.
-erreicht;
-b.
-teilweise erreicht;
-c.
-nicht erreicht.
-3
-
-Für die weitere schulische Förderung werden im Beurteilungsgespräch
-Perspektiven aufgezeigt und entsprechende Lernvereinbarungen getroffen.
-4
-
-Art. 7
-
-Durchführung
-
-Die Klassenlehrperson führt das Beurteilungsgespräch mit den Lernenden und den Erziehungsberechtigten. Sie organisiert einmal jährlich ein
-Gespräch. Bei Bedarf sind weitere Gespräche einzuberufen.
-1
-
-3
-
-412.111
-Art. 8
-
-Dokumentation
-
-Die Lehrperson trägt die wichtigsten Informationen aus dem Beurteilungsgespräch in den kantonalen Beurteilungsbogen ein. Dieser enthält
-Angaben zum Erreichungsgrad der Lernziele in den fachlichen und den
-überfachlichen Kompetenzbereichen und über die getroffenen Lernvereinbarungen. *
-1
-
-Das Original wird von den Gesprächsteilnehmenden im Sinne einer
-Kenntnisnahme unterschrieben und den Erziehungsberechtigten abgegeben.
-2
-
-Wird die Unterschrift verweigert, so ist dies von der Klassenlehrperson
-mit „Unterschrift verweigert“ im Beurteilungsbogen zu vermerken. *
-3
-
-Die Klassenlehrperson behält eine Kopie des unterschriebenen Formulars. Bei der Klassenübergabe ist jeweils die aktuellste Formularkopie an
-die nächste Klassenlehrperson weiterzuleiten. *
-4
-
-3. Inhalt und Gestaltung des Schulzeugnisses
-Art. 9
-
-Allgemeines
-
-Das Schulzeugnis der Volksschule ist als Schulzeugnismappe gestaltet
-und enthält obligatorisch:
-a. * die Personalien des Schülers oder der Schülerin sowie der Erziehungsberechtigten,
-b.
-die Bestätigung des jährlichen Schulbesuchs mit Angaben zu Absenzen,
-c.
-die Bestätigung der Durchführung der Beurteilungsgespräche,
-d.
-den jährlich zu fällenden Laufbahnentscheid.
-1
-
-Ab der 4. Klasse enthält das Schulzeugnis zusätzlich pro Semester folgende Informationen:
-a. * die Benotung der fachlichen Kompetenzen, ausser den unter Buchstabe b aufgeführten,
-b. * den Vermerk „besucht“ anstelle von Noten in den Fächern „Konfessioneller Religionsunterricht“ und Lebenskunde,
-c. * die Bewertung der überfachlichen Kompetenzen gemäss Art. 10
-Abs. 1 Bst. c dieser Ausführungsbestimmungen.
-2
-
-4
-
-412.111
-In der 5. und 6. Klasse enthält das Schulzeugnis zusätzlich den Notendurchschnitt, welcher sich auf eine Stelle nach dem Komma gerundet aus
-folgenden Schulzeugnisnoten zusammensetzt: Deutsch, Mathematik, Natur/Mensch/Gesellschaft, Durchschnitt der beiden Fremdsprachen Französisch und Englisch, ausgenommen bei der Beurteilung mit individuellen
-Lernzielen. *
-3
-
-Die Klassenlehrperson erstellt das Schulzeugnis jeweils auf Ende Schuljahr, ab der 4. Klasse zusätzlich am Ende des ersten Semesters.
-4
-
-Das Schulzeugnis ist von den Erziehungsberechtigten einzusehen, zu
-unterschreiben und der Klassenlehrperson zurückzugeben. Mit der Unterschrift bestätigen die Erziehungsberechtigten die Kenntnisnahme.
-5
-
-Wird die Unterschrift verweigert, so ist dies von der Klassenlehrperson
-mit „Unterschrift verweigert“ im Schulzeugnis zu vermerken.
-6
-
-Art. 10
-
-Eintragung der Leistungen
-a. im Allgemeinen
-
-Die Bewertung der Leistungen ab der 4. Primarklasse wird wie folgt vorgenommen und ins Notenblatt eingetragen:
-a.
-die zu benotenden Fächer mit den Ziffern 1 bis 6, halbe Noten werden mit 5.5, 4.5 usw. dargestellt;
-b.
-dabei bedeuten:
-1.
-6 = sehr gut,
-2.
-5 = gut,
-3.
-4 = genügend,
-4.
-3 = ungenügend,
-5.
-2 = schwach,
-6.
-1 = sehr schwach;
-c. * die Bewertung der Lernziele in den überfachlichen Kompetenzbereichen erfolgt mit den Begriffen:
-1.
-erreicht,
-2.
-teilweise erreicht,
-3.
-nicht erreicht.
-1
-
-5
-
-412.111
-Art. 11 *
-
-b. bei besonderen pädagogischen Bedürfnissen
-
-Für Lernende mit besonderen pädagogischen Bedürfnissen können in
-einem oder in mehreren Fächern individuelle Lernziele (ILZ) vereinbart
-werden. Anstelle von Noten werden im Zeugnis folgende Bemerkungen
-eingetragen: *
-a. * ILZ: Individuelle Lernziele infolge Mehrsprachigkeit;
-b. * ILZ: Individuelle Lernziele.
-c.–d. *
-…
-1
-
-Bei Lernenden mit einer Verhaltensbehinderung können in einer oder
-mehreren überfachlichen Kompetenzen individuelle Lernziele vereinbart
-und im Zeugnis eingetragen werden. *
-1a
-
-Bei Lernenden mit individuellen Lernzielen ist dem Schulzeugnis das
-Beiblatt „Beurteilungsformular ILZ“ beizulegen.
-2
-
-Für Lernende, welche in einzelnen Fächern mit erweiterten Lernzielen
-gefördert werden, kann dies zusätzlich in der Rubrik Bemerkungen mit
-„Erweiterte Lernziele im Fach / in den Fächern... “ eingetragen werden.
-3
-
-Für den Promotionsentscheid bzw. das Übertrittsverfahren ist das Vorliegen von Mehrsprachigkeit oder einer Lese- und Rechtschreibstörung
-angemessen zu berücksichtigen.
-4
-
-Art. 12 *
-
-Bemerkungen und Absenzen
-
-In der Rubrik Bemerkungen sind ausschliesslich administrative Eintragungen zulässig.
-1
-
-Diese umfassen beispielsweise den Ein- und Austritt während des
-Schuljahres, die Begründung längerer Absenzen oder die Vermerke „Erstsprache: ...“, „Erweiterte Lernziele im Fach / in den Fächern...“, „Klassenwiederholung“ sowie „Klasse übersprungen“. *
-2
-
-Bei Lernenden mit verstärkten Massnahmen und mindestens einem individuellen Lernziel wird unter den Bemerkungen der Eintrag "Integrative
-Sonderschulung" getätigt. *
-2a
-
-Entschuldigte Absenzen werden ab der 1. Klasse in Anzahl Halbtagen
-eingetragen, unentschuldigte Absenzen in Anzahl Lektionen, sofern diese
-vier Lektionen pro Semester übersteigen.
-3
-
-6
-
-412.111
-Bemerkungen sind bezüglich folgender disziplinarischer Massnahmen
-gemäss Bildungsverordnung (BiV) gestattet, sofern sie rechtsgültig
-sind:
-a.
-Ausschluss vom Unterricht für längstens vier Wochen (Art. 21 Abs. 2
-Bst. c BiV);
-b.
-Versetzung in eine andere Schule (Art. 21 Abs. 3 BiV);
-c.
-vorzeitige Entlassung aus der Schule (Art. 21 Abs. 3 Bst. a BiV);
-d.
-Ausschluss aus der Schule (Art. 21 Abs. 4 BiV).
-4
-
-Das Erwähnen weiterer disziplinarischer Massnahmen oder abwertende
-Bemerkungen sind unzulässig.
-5
-
-Art. 13 *
-
-Abschlussarbeiten am Ende der Orientierungsschule
-
-Die Abschlussarbeiten im 3. Schuljahr der Orientierungsschule werden
-mit Titel und Note im Schulzeugnis eingetragen.
-1
-
-Liegt keine beurteilbare Abschlussarbeit vor, wird im Zeugnis keine Note
-und in der Rubrik «Bemerkungen» «Keine beurteilbare Abschlussarbeit
-abgegeben» eingetragen. *
-2
-
-4. Übertritt in die Sekundarstufe l
-Art. 14
-1
-
-Grundsatz
-
-Der Übertritt in die Sekundarstufe l erfolgt nach der 6. Primarklasse.
-
-Das Übertrittsverfahren soll für Schülerinnen und Schüler der 6. Primarklasse eine eignungsgerechte Aufnahme in die Sekundarstufe l
-gewährleisten.
-2
-
-Das Übertrittsverfahren in die Sekundarstufe l beginnt mit dem Eintritt in
-die 5. Klasse und endet im zweiten Semester der 6. Klasse mit dem Aufnahmeentscheid, der auf einem Zuweisungsantrag basiert.
-3
-
-Gestützt auf die Leistungen in den fachlichen und den überfachlichen
-Kompetenzbereichen und die Beurteilungsgespräche im Verlauf der 5.
-und 6. Klasse füllt die Lehrperson in enger Zusammenarbeit mit den Erziehungsberechtigten und der Schülerin oder dem Schüler den Zuweisungsantrag aus. *
-4
-
-Für den Aufnahmeentscheid ist an der Orientierungsschule der Schulrat,
-an der Kantonsschule die vom Bildungs- und Kulturdepartement ernannte
-Aufnahmekommission zuständig.
-5
-
-7
-
-412.111
-Art. 15
-
-Grundlagen für den Zuweisungsantrag
-
-Für den Zuweisungsantrag ist eine ganzheitliche Beurteilung der Schülerin oder des Schülers gemäss Art. 1 Abs. 3 dieser Ausführungsbestimmungen massgebend. *
-1
-
-Als Grundlagen für den Zuweisungsantrag gelten:
-a.
-die Gesamtbeurteilung der Leistungsentwicklung und der Lernzielerreichung in der 5. und 6. Primarklasse;
-b.
-der Notendurchschnitt des zweiten Semesters der 5. Klasse und des
-ersten Semesters der 6. Klasse gemäss Artikel 9 Absatz 3 dieser
-Ausführungsbestimmungen;
-c.–d. *
-…
-e.
-die Beurteilung der Entwicklungsperspektiven in Bezug auf das Anforderungsprofil des gewählten Schultyps.
-2
-
-Weitere Grundlagen für den Zuweisungsantrag (wie z.B. schul-psychologische Eignungsabklärungen) sind erstinstanzlich nicht zulässig.
-3
-
-Art. 16
-
-Aufnahmebedingungen
-
-Aus der Gesamtbeurteilung soll hervorgehen, dass die Anforderungen in
-den fachlichen und den überfachlichen Kompetenzbereichen für den
-angestrebten Schultyp der Sekundarstufe I erfüllt sind. *
-1
-
-Im Rahmen der Gesamtbeurteilung des Schülers oder der Schülerin
-sind folgende Richtwerte für den Notendurchschnitt gemäss Art. 9 Abs. 3
-dieser Ausführungsbestimmungen zu berücksichtigen: *
-a.
-für die Aufnahme in die Stammklasse A ein Notendurchschnitt von
-4.5;
-b.
-für die Aufnahme in die Kantonsschule ein Notendurchschnitt von
-5.2.
-2
-
-Für die Zuteilung in die Niveaugruppen A bzw. B der Orientierungsschule ist die Lernzielerreichung des entsprechenden Faches massgebend.
-Die Einteilung in die Niveaugruppe A erfolgt ab einem Durchschnitt von
-4.5. *
-3
-
-8
-
-412.111
-Art. 17
-
-Verfahren
-a. Orientierung der Erziehungsberechtigten und Lernenden
+###### Art. 8 Dokumentation
 
-Im ersten Semester der 5. Klasse stellt die Klassenlehrperson den Lernenden und den Erziehungsberechtigten das Übertrittsverfahren, die
-Laufbahnmöglichkeiten und Anforderungsprofile der verschiedenen
-Schultypen der Sekundarstufe l sowie die Aufnahmebedingungen vor. Dabei arbeiten Lehrpersonen der Primar- und Orientierungsschule und die
-Schulleitungen der Gymnasien zusammen. Bei Bedarf werden weitere
-Fachpersonen beigezogen.
-1
+<sup>1</sup> Als Grundlage für das Beurteilungsgespräch dient der kantonale Beurteilungsbogen. Dieser enthält Angaben zum Erreichungsgrad der Lernziele in den fachlichen und den überfachlichen Kompetenzbereichen und über die getroffenen Lernvereinbarungen. Ab der 4. Klasse der Primarschule sind die Angaben zu den fachlichen Kompetenzen im Beurteilungsbogen freiwillig. \*
 
-Am Ende des zweiten Semesters der 5. Klasse wird im Beurteilungs-formular eine erste unverbindliche Prognose für den Laufbahnentscheid
-nach der 6. Klasse abgegeben. Dabei werden die Zuweisungsvorstellungen der Beteiligten festgehalten.
-2
+<sup>2</sup> Das Original wird von den Gesprächsteilnehmenden im Sinne einer Kenntnisnahme unterschrieben und den Eltern bzw. Erziehungsberechtigten abgegeben. \*
 
-Die Lehrperson hat den Erziehungsberechtigten in angemessener Form
-bis Ende November einen Zwischenstand mitzuteilen.
-3
+<sup>3</sup> Wird die Unterschrift verweigert, so ist dies von der Klassenlehrperson mit „Unterschrift verweigert“ im Beurteilungsbogen zu vermerken. \*
 
-Art. 18
+<sup>4</sup> Die Klassenlehrperson behält eine Kopie des unterschriebenen Beurteilungsbogens. Bei der Klassenübergabe ist jeweils die aktuellste Kopie an die nächste Klassenlehrperson weiterzuleiten. \*
 
-b. Zuweisungsantrag
+# 3. Schulzeugnis \*
 
-Zu Beginn des zweiten Semesters der 6. Primarklasse wird anlässlich
-des Beurteilungsgesprächs der Zuweisungsantrag ausgefüllt und von allen Beteiligten unterschrieben. *
-1
+###### Art. 9 Allgemeines
 
-Bei Uneinigkeit können die Beteiligten bis spätestens 10. April ein zweites Gespräch durchführen, zu dem eine sachkundige Drittperson (z.B.
-eine Lehrperson der Orientierungsschule) beratend beigezogen werden
-kann.
-2
+<sup>1</sup> Das Schulzeugnis der Volksschule ist als Schulzeugnismappe gestaltet und enthält: \*
 
-Bleibt die Uneinigkeit bestehen, so gilt der Zuweisungsantrag der Lehrperson. Die Uneinigkeit wird im Zuweisungsantrag schriftlich festgehalten
-und von den Beteiligten unterschrieben.
-3
+- a. \* die Personalien der Schülerin oder des Schülers sowie der Eltern bzw. Erziehungsberechtigten,
+- b. die Bestätigung des jährlichen Schulbesuchs mit Angaben zu Absenzen,
+- c. \* die Bestätigung der Durchführung der Beurteilungsgespräche und
+- d. den jährlich zu fällenden Laufbahnentscheid.
 
-Die Klassenlehrperson leitet den von allen Beteiligten unterschriebenen
-Zuweisungsantrag an die Aufnahmeinstanz weiter. *
-4
+<sup>2</sup> Ab der 4. Klasse der Primarschule enthält das Schulzeugnis zusätzlich pro Semester folgende Informationen: \*
 
-Wird die Unterschrift verweigert, so ist dies von der Lehrperson mit „Unterschrift verweigert“ im Zuweisungsantrag zu vermerken. *
-5
+- a. \* die Benotung der fachlichen Kompetenzen, ausser den unter Buchstabe b aufgeführten,
+- b. \* den Vermerk „besucht“ anstelle von Noten in den Fächern Projektunterricht und Lebenskunde und
+- c. \* die Bewertung der überfachlichen Kompetenzen gemäss Art. 10 Abs. 1 Bst. c dieser Ausführungsbestimmungen.
 
-Der Zuweisungsantrag ist der Aufnahmeinstanz spätestens bis 15. April
-vorzulegen. *
-6
+<sup>2a</sup> Fächer, die nur modul-, quartals- oder semesterweise angeboten werden, werden im Zeugnis des zweiten Semesters mit der Jahresnote eingetragen. \*
 
-9
+<sup>3</sup> In der 5. und 6. Klasse der Primarschule enthält das Schulzeugnis zusätzlich den Notendurchschnitt, welcher sich auf eine Stelle nach dem Komma gerundet aus folgenden Schulzeugnisnoten zusammensetzt: Deutsch, Mathematik, Natur/Mensch/Gesellschaft, Durchschnitt der beiden Fremdsprachen Französisch und Englisch. Bei angepassten Lernzielen und bei generellen Dispensationen von einzelnen dieser Fächer wird kein Durchschnitt berechnet. \*
 
-412.111
-Art. 19
+<sup>4</sup> Die Klassenlehrperson erstellt das Schulzeugnis jeweils auf Ende Schuljahr, ab der 4. Klasse der Primarschule zusätzlich am Ende des ersten Semesters. \*
 
-c. Aufnahmeentscheid
+<sup>5</sup> Das Schulzeugnis ist von den Eltern bzw. Erziehungsberechtigten einzusehen, zu unterschreiben und der Klassenlehrperson zurückzugeben. Mit der Unterschrift bestätigen die Eltern bzw. Erziehungsberechtigten die Kenntnisnahme. \*
 
-Besteht zwischen Erziehungsberechtigten und Lehrperson Einigkeit, so
-bestätigt der Schulrat in der Regel den Zuweisungsantrag für die Orientierungsschule mit einem formalen Aufnahmeentscheid.
-1
+<sup>6</sup> Wird die Unterschrift verweigert, so ist dies von der Klassenlehrperson mit „Unterschrift verweigert“ im Schulzeugnis zu vermerken.
 
-Bei Uneinigkeit entscheidet der Schulrat nach Sichtung der Zuweisungsgrundlagen im eigenen Ermessen über die Aufnahme.
-2
+###### Art. 10 Eintragung der Leistungen a. Grundsatz \*
 
-Für die Aufnahme in die Kantonsschule wird der Aufnahmeentscheid gemäss Absatz 1 und 2 von der Aufnahmekommission gefällt.
-3
+<sup>1</sup> Die Bewertung der Leistungen ab der 4. Klasse der Primarschule wird wie folgt vorgenommen und ins Notenblatt eingetragen: \*
 
-Die Erziehungsberechtigten erhalten bis spätestens 15. Mai den schriftlichen Aufnahmeentscheid mit einer Rechtsmittelbelehrung.
-4
+- a. die zu benotenden Fächer mit den Ziffern 1 bis 6, halbe Noten werden mit 5.5, 4.5 usw. dargestellt;
+- b. dabei bedeuten:
+  -  6 = sehr gut,
+  -  5 = gut,
+  -  4 = genügend,
+  -  3 = ungenügend,
+  -  2 = schwach,
+  -  1 = sehr schwach;
+- c. \* die Bewertung der Lernziele in den überfachlichen Kompetenzbereichen erfolgt mit den Begriffen:
+  -  sehr gut erreicht,
+  -  erreicht,
+  -  teilweise erreicht,
+  -  noch nicht erreicht.
 
-Art. 20 *
+###### Art. 11 \* b. Ausnahmen \*
 
-…
+<sup>1</sup> Bei angepassten Lernzielen in einem oder mehreren Fächern gemäss Art. 2 Abs. 2 dieser Ausführungsbestimmungen werden anstelle von Noten das Kürzel ALZ und folgende Bemerkungen eingetragen: \*
 
-Art. 21
+- a. \* ALZ: Angepasste Lernziele infolge Mehrsprachigkeit;
+- b. \* ALZ: Angepasste Lernziele.
+- c.–d. \* …
 
-Gültigkeit des Entscheid
+<sup>1a</sup> Bei Schülerinnen und Schülern mit besonderem Bildungsbedarf bzw. verstärkten Massnahmen können angepasste Lernziele in überfachlichen Kompetenzen ab der 4. Klasse der Primarschule im Zeugnis eingetragen werden. \*
 
-Grundsätzlich gilt der Aufnahmeentscheid für das ganze erste Schuljahr
-in der Sekundarstufe I. In begründeten Ausnahmefällen kann die Klassenlehrperson im Einverständnis mit den Erziehungsberechtigten eine Umteilung innerhalb des ersten Schuljahres beantragen.
-1
+<sup>2</sup> Bei Schülerinnen und Schülern mit angepassten Lernzielen ist dem Schulzeugnis das Beiblatt „Beurteilungsformular ALZ“ beizulegen. \*
 
-5. Übertritt aus der Orientierungsschule in die Kantonsschule
-Art. 22
+<sup>3</sup> Bei Schülerinnen und Schülern, welche in einzelnen Kompetenzbereichen mit erweiterten Lernzielen (ELZ) gefördert werden, wird der Lernstand im „Beurteilungsformular ELZ" dokumentiert. \*
 
-Zeitpunkt und Verfahren
+<sup>4</sup> Bei Schülerinnen und Schülern mit generellen Dispensationen von einzelnen Fächern wird anstelle von Noten die Dispensation vermerkt. \*
 
-Der Übertritt aus der Orientierungsschule in die Kantonsschule ist nach
-der 2. oder 3. Orientierungsschule möglich. Voraussetzung dazu ist, dass
-alle Niveaufächer im Niveau A belegt worden sind und dass in der kooperativen Orientierungsschule die Stammklasse A besucht worden ist. *
-1
+###### Art. 12 \* Bemerkungen und Absenzen
 
-Für den Übertritt gilt sinngemäss das Übertrittsverfahren gemäss Art. 14
-bis 21 dieser Ausführungsbestimmungen, ausgenommen die Bestimmungen nach Absatz 3. *
-2
+<sup>1</sup> In der Rubrik Bemerkungen sind ausschliesslich administrative Eintragungen zulässig.
 
-Der in Art. 16 Abs. 2 Bst. b dieser Ausführungsbestimmungen genannte
-Durchschnitt für die Aufnahme in die Kantonsschule setzt sich aus folgenden Schulzeugnisnoten zusammen: Deutsch A, Mathematik A, Durchschnitt der beiden Fremdsprachen Französisch A und Englisch A, Durchschnitt der beiden Fächer Natur und Technik sowie Räume/Zeiten/Gesellschaften. *
-3
+<sup>2</sup> Diese umfassen beispielsweise den Ein- und Austritt während des Schuljahres, die Begründung längerer Absenzen oder die Vermerke „Klassenwiederholung“ sowie „Klasse übersprungen“. \*
 
-10
+<sup>2a</sup> Bei Schülerinnen und Schülern mit besonderem Bildungsbedarf bzw. verstärkten Massnahmen und mindestens einem angepassten Lernziel wird unter den Bemerkungen der Eintrag „Integrative Sonderschulung“ angebracht. \*
 
-412.111
-6. Stammklassen- und Niveauwechsel in der Orientierungsschule
-Art. 23
+<sup>3</sup> Entschuldigte Absenzen werden in Anzahl Halbtagen eingetragen, unentschuldigte Absenzen in Anzahl Lektionen, sofern diese vier Lektionen pro Semester übersteigen. \*
 
-Grundsatz
+<sup>4</sup> Bemerkungen sind bezüglich folgender disziplinarischer Massnahmen gemäss Bildungsverordnung (BiV) gestattet, sofern sie rechtsgültig sind: \*
 
-Als Niveaufächer werden in der kooperativen Orientierungsschule Mathematik, Französisch und/oder Englisch geführt. In der integrativen Orientierungsschule wird zusätzlich das Fach Deutsch als Niveaufach geführt.
-1
+- a. Ausschluss vom Unterricht für längstens vier Wochen (Art. 21 Abs. 2 Bst. c BiV);
+- b. Versetzung in eine andere Schule (Art. 21 Abs. 3 BiV);
+- c. \* vorzeitige Entlassung aus der Schule (Art. 21 Abs. 3 BiV);
+- d. Ausschluss aus der Schule (Art. 21 Abs. 4 BiV).
 
-Stammklassen- und Niveauwechsel sind in der Regel auf Beginn eines
-neuen Semesters vorzunehmen.
-2
+<sup>5</sup> Das Erwähnen weiterer disziplinarischer Massnahmen oder abwertende Bemerkungen sind unzulässig.
 
-Art. 24
+###### Art. 13 \* Abschlussarbeiten am Ende der Orientierungsschule
 
-Wechsel der Stammklasse
-in kooperativen Orientierungsschulen
+<sup>1</sup> Die Abschlussarbeiten im 3. Schuljahr der Orientierungsschule werden mit Titel und Note im Schulzeugnis eingetragen.
 
-Umstufungen müssen auf einer ganzheitlichen Beurteilung basieren, die
-neben der Beurteilung der fachlichen Kompetenzen auch jene der überfachlichen Kompetenzen mit einbezieht. *
-1
+<sup>2</sup> Liegt keine beurteilbare Abschlussarbeit vor, wird im Zeugnis anstelle der Note „Keine beurteilbare Abschlussarbeit abgegeben" vermerkt. \*
 
-Eine Umstufung von der Stammklasse B zur Stammklasse A kann vorgenommen werden, wenn alle Lernziele gut erreicht sind und ein anhaltend guter bis sehr guter Notendurchschnitt in den Stammklassenfächern
-Deutsch, Räume/Zeiten/Gesellschaften, Natur & Technik und der allfälligen in der Stammklasse unterrichteten Fremdsprache vorliegt. *
-2
+# 4. Übertritt in die Sekundarstufe l
 
-Die Bereitschaft der Schülerin oder des Schülers, allfällige fachliche
-Lücken in der Stammklasse A mit entsprechenden Förderangeboten aufzuarbeiten, wird vorausgesetzt.
-3
+###### Art. 14 Grundsatz
 
-Eine Umstufung von der Stammklasse A zur Stammklasse B erfolgt,
-wenn die Lernziele in der Stammklasse A nicht erreicht werden und der
-Notendurchschnitt in den Stammklassenfächern Deutsch, Räume/
-Zeiten/Gesellschaften, Natur & Technik und der allfälligen in der Stammklasse unterrichteten Fremdsprache über mindestens ein Semester ungenügend ist. *
-4
+<sup>1</sup> Der Übertritt in die Sekundarstufe l erfolgt nach der 6. Klasse der Primarschule. \*
 
-Bei Uneinigkeit entscheidet der Schulrat über den Wechsel der Stammklasse im Sinne von Artikel 19 Absatz 2 dieser Ausführungsbestimmungen.
-5
+<sup>2</sup> Das Übertrittsverfahren soll für Schülerinnen und Schüler der 6. Klasse der Primarschule eine eignungsgerechte Aufnahme in die Sekundarstufe l gewährleisten. \*
 
-Art. 25 *
+<sup>3</sup> Das Übertrittsverfahren in die Sekundarstufe l beginnt mit dem Eintritt in die 5. Klasse der Primarschule und endet im zweiten Semester der 6. Klasse der Primarschule mit dem Aufnahmeentscheid, der auf einem Zuweisungsantrag basiert. \*
 
-…
+<sup>4</sup> Gestützt auf die Leistungen in den fachlichen und den überfachlichen Kompetenzbereichen und die Beurteilungsgespräche im Verlauf der 5. und 6. Klasse der Primarschule füllt die Lehrperson in enger Zusammenarbeit mit den Eltern bzw. Erziehungsberechtigten und der Schülerin oder dem Schüler den Zuweisungsantrag aus. \*
 
-11
+<sup>5</sup> Für den Aufnahmeentscheid ist an der Orientierungsschule der Schulrat, an der Kantonsschule die vom Bildungs- und Kulturdepartement ernannte Aufnahmekommission zuständig.
 
-412.111
-Art. 26
+###### Art. 15 Grundlagen für den Zuweisungsantrag
 
-Wechsel des Niveaufaches
-a. Wechsel in einem Fach von Niveau A ins Niveau B
+<sup>1</sup> Für den Zuweisungsantrag ist eine ganzheitliche Beurteilung der Schülerin oder des Schülers gemäss Art. 1 Abs. 3 dieser Ausführungsbestimmungen massgebend. Das Vorliegen von Mehrsprachigkeit oder einer Lese- und Rechtschreibstörung ist angemessen zu berücksichtigen. \*
 
-Ist eine Schülerin oder ein Schüler im Niveau A überfordert, so kann in
-Absprache zwischen Erziehungsberechtigten, Lernenden und Klassenlehrperson ein sofortiger Wechsel ins Niveau B erfolgen. Das Einverständnis der Erziehungsberechtigten wird von der Lehrperson schriftlich
-festgehalten und von den Erziehungsberechtigten unterschrieben.
-1
+<sup>2</sup> Als Grundlagen für den Zuweisungsantrag gelten:
 
-Erreicht eine Schülerin oder ein Schüler die vorgegebenen Lernziele des
-Faches im Niveau A während eines Semesters nicht, so folgt eine Bewährungsphase von höchstens einem Semester. Die Erziehungsberechtigten
-sind durch die Klassenlehrperson frühzeitig zu informieren.
-2
+- a. \* die Gesamtbeurteilung der Leistungsentwicklung und der Lernzielerreichung in der 5. und 6. Klasse der Primarschule;
+- b. \* der Notendurchschnitt des zweiten Semesters der 5. Klasse der Primarschule und des ersten Semesters der 6. Klasse der Primarschule gemäss Art. 9 Abs. 3 dieser Ausführungsbestimmungen;
+- c.–d. \* …
+- e. die Beurteilung der Entwicklungsperspektiven in Bezug auf das Anforderungsprofil des gewählten Schultyps.
 
-Werden während der Bewährungsphase die Lernziele nicht erreicht, so
-verfügt die Schulleitung eine Umteilung ins Niveau B. Dieser Entscheid ist
-den Erziehungsberechtigten schriftlich mitzuteilen.
-3
+<sup>3</sup> Weitere Grundlagen für den Zuweisungsantrag (wie z.B. schulpsychologische Eignungsabklärungen) sind nicht zulässig. \*
 
-Art. 27
+###### Art. 16 Aufnahmebedingungen
 
-b. Wechsel in einem Fach von Niveau B ins Niveau A
+<sup>1</sup> Aus der Gesamtbeurteilung soll hervorgehen, dass die Anforderungen in den fachlichen und den überfachlichen Kompetenzbereichen für den angestrebten Schultyp der Sekundarstufe I erfüllt sind. \*
 
-Voraussetzungen für einen Wechsel ins Niveau A sind anhaltend gute
-bis sehr gute Fachleistungen und die Bereitschaft der Schülerin oder des
-Schülers, allfällige fachliche Lücken im Niveau A mit entsprechenden Förderangeboten aufzuarbeiten.
-1
+<sup>2</sup> Im Rahmen der Gesamtbeurteilung des Schülers oder der Schülerin sind folgende Richtwerte für den Notendurchschnitt gemäss Art. 9 Abs. 3 dieser Ausführungsbestimmungen zu berücksichtigen: \*
 
-Die Klassenlehrperson beantragt der Schulleitung nach Absprache mit
-der entsprechenden Fachlehrperson sowie in Zusammenarbeit mit den
-Erziehungsberechtigten und den Lernenden eine Zuteilung ins Niveau A.
-Es kann eine Probezeit vereinbart werden.
-2
+- a. für die Aufnahme in die Stammklasse A ein Notendurchschnitt von 4.5;
+- b. für die Aufnahme in die Kantonsschule ein Notendurchschnitt von 5.2.
 
-Die Schulleitung verfügt eine Umteilung ins Niveau A. Dieser Entscheid
-ist den Erziehungsberechtigten schriftlich mitzuteilen.
-3
+<sup>3</sup> Für die Zuteilung in die Niveaugruppen A bzw. B der Orientierungsschule ist die Lernzielerreichung des entsprechenden Faches massgebend. Die Einteilung in die Niveaugruppe A erfolgt ab einem Durchschnitt von 4.5. Bei angepassten Lernzielen in der 6. Klasse der Primarschule erfolgt die Zuteilung in einem Fach in der Regel in die Niveaugruppe B. \*
 
-7. Übergangs- und Schlussbestimmungen
-Art. 27a *
+###### Art. 17 Verfahren a. Orientierung der Eltern bzw. Erziehungsberechtigten sowie der Schülerinnen und Schüler \*
 
-Rechtsschutz
+<sup>1</sup> Im ersten Semester der 5. Klasse der Primarschule stellt die Klassenlehrperson den Schülerinnen und Schülern sowie den Eltern bzw. Erziehungsberechtigten das Übertrittsverfahren, die Laufbahnmöglichkeiten und Anforderungsprofile der verschiedenen Schultypen der Sekundarstufe l sowie die Aufnahmebedingungen vor. Dabei arbeiten die Lehrpersonen der Primarschule mit jenen der Orientierungsschule und mit den Rektoraten der Gymnasien zusammen. Bei Bedarf wird die Berufs- und Weiterbildungsberatung beigezogen. \*
 
-Gegen Beurteilungen oder Bemerkungen im Zeugnis kann innert 20 Tagen seit der Übergabe schriftlich und begründet bei der Schulleitung Beschwerde eingereicht werden.
-1
+<sup>2</sup> Am Ende des zweiten Semesters der 5. Klasse der Primarschule wird im Beurteilungsformular eine erste unverbindliche Prognose für den Laufbahnentscheid nach der 6. Klasse der Primarschule abgegeben. Dabei werden die Zuweisungsvorstellungen der Beteiligten festgehalten. \*
 
-12
+<sup>3</sup> Die Lehrperson hat den Eltern bzw. Erziehungsberechtigten sowie den Schülerinnen und Schülern in angemessener Form bis Ende November der 6. Klasse der Primarschule einen Zwischenstand mitzuteilen. \*
 
-412.111
-Gegen den Aufnahmeentscheid im Übertrittsverfahren von der Primarstufe in die Sekundarstufe I kann innert 20 Tagen seit der Zustellung
-schriftlich und begründet beim Bildungs- und Kulturdepartement Beschwerde eingereicht werden. Die Beschwerdeinstanz kann weitere Entscheidungsgrundlagen, z.B. eine schulpsychologische Eignungsabklärung, erstellen lassen.
-2
+###### Art. 18 b. Zuweisungsantrag
 
-Art. 28 *
+<sup>1</sup> Zu Beginn des zweiten Semesters der 6. Klasse der Primarschule wird anlässlich des Beurteilungsgesprächs der Zuweisungsantrag ausgefüllt und von allen Beteiligten unterschrieben. \*
 
-Übergangsbestimmung
+<sup>2</sup> Bei Uneinigkeit können die Beteiligten bis spätestens 10. April ein zweites Gespräch durchführen, zu dem eine sachkundige Drittperson (z.B. eine Lehrperson der Orientierungsschule) beratend beigezogen werden kann.
 
-Für die Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 6., 8.
-oder 9. Klasse besuchen, gelten bis 31. Juli 2012 die bisherigen Bestimmungen.
-1
+<sup>3</sup> Bleibt die Uneinigkeit bestehen, so gilt der Zuweisungsantrag der Lehrperson. Die Uneinigkeit wird im Zuweisungsantrag schriftlich festgehalten und von den Beteiligten unterschrieben.
 
-Für die Schülerinnen und Schüler der separativen Orientierungsschule
-der Gemeinde Engelberg gelten bis zur Einführung der integrierten Orientierungsschule die bisherigen Bestimmungen von Art. 25 dieser Ausführungsbestimmungen.
-2
+<sup>4</sup> Die Klassenlehrperson leitet den von allen Beteiligten unterschriebenen Zuweisungsantrag an die Aufnahmeinstanz weiter. \*
 
-Art. 29
+<sup>5</sup> Wird die Unterschrift verweigert, so ist dies von der Lehrperson mit „Unterschrift verweigert“ im Zuweisungsantrag zu vermerken. \*
 
-Aufhebung bisherigen Rechts
+<sup>6</sup> Der Zuweisungsantrag ist der Aufnahmeinstanz spätestens bis 15. April vorzulegen. \*
 
-Es werden aufgehoben:
-a.
-die Ausführungsbestimmungen über das Übertrittsverfahren in die
-Oberstufe der Volksschule vom 5. Juni 19902);
-b.
-die Ausführungsbestimmungen über die Aufnahme in die Kantonsschule vom 20. Mai 19973);
-c.
-die Vollzugs- und Promotionsbestimmungen des Erziehungsdepartements zum Primarschulzeugnis vom Mai 19964);
-d.
-die Vollzugsvorschriften des Erziehungsrats für das Zeugnis der Orientierungsstufe vom 24. Juni 19985).
-1
+###### Art. 19 c. Aufnahmeentscheid
 
-Art. 30
-1
+<sup>1</sup> Besteht zwischen Eltern bzw. Erziehungsberechtigten und Lehrperson Einigkeit, so bestätigt der Schulrat in der Regel den Zuweisungsantrag für die Orientierungsschule mit einem formalen Aufnahmeentscheid. \*
 
-2)
-3)
-4)
-5)
+<sup>2</sup> Bei Uneinigkeit entscheidet der Schulrat nach Sichtung der Zuweisungsgrundlagen im eigenen Ermessen über die Aufnahme.
 
-Inkrafttreten
+<sup>3</sup> Für die Aufnahme in die Kantonsschule wird der Aufnahmeentscheid gemäss Absatz 1 und 2 von der Aufnahmekommission gefällt.
 
-Diese Ausführungsbestimmungen treten am 1. August 2005 in Kraft.
+<sup>4</sup> Die Eltern bzw. Erziehungsberechtigten erhalten bis spätestens 15. Mai den schriftlichen Aufnahmeentscheid. \*
 
-OGS 1991, 21
-OGS 1997, 80
-Nicht veröffentlicht
-Nicht veröffentlicht
-13
+###### Art. 20 \* …
 
-412.111
-Informationen zum Erlass
+###### Art. 21 Gültigkeit des Entscheids \*
+
+<sup>1</sup> Grundsätzlich gilt der Aufnahmeentscheid für das ganze erste Schuljahr in der Sekundarstufe I. In begründeten Ausnahmefällen kann die Klassenlehrperson im Einverständnis mit den Eltern bzw. Erziehungsberechtigten eine Umteilung innerhalb des ersten Schuljahres beantragen. \*
+
+# 5. Übertritt aus der Orientierungsschule in die Kantonsschule
+
+###### Art. 22 Zeitpunkt und Verfahren
+
+<sup>1</sup> Der Übertritt aus der Orientierungsschule in die Kantonsschule ist nach der 2. oder 3. Klasse der Orientierungsschule möglich. Voraussetzung dazu ist, dass alle Niveaufächer im Niveau A belegt worden sind und dass in der kooperativen Orientierungsschule die Stammklasse A besucht worden ist. \*
+
+<sup>2</sup> Für den Übertritt gilt sinngemäss das Übertrittsverfahren gemäss Art. 14 bis 21 dieser Ausführungsbestimmungen, ausgenommen die Bestimmungen nach Absatz 3. \*
+
+<sup>3</sup> Der in Art. 16 Abs. 2 Bst. b dieser Ausführungsbestimmungen genannte Durchschnitt für die Aufnahme in die Kantonsschule setzt sich aus folgenden Schulzeugnisnoten zusammen: Deutsch A, Mathematik A, Durchschnitt der beiden Fremdsprachen Französisch A und Englisch A, Durchschnitt der beiden Fächer Natur und Technik sowie Räume/Zeiten/Gesellschaften. \*
+
+# 6. Stammklassen- und Niveauwechsel in der Orientierungsschule
+
+###### Art. 23 Grundsatz
+
+<sup>1</sup> Als Niveaufächer werden in der kooperativen Orientierungsschule Mathematik, Französisch und/oder Englisch geführt. In der integrativen Orientierungsschule wird zusätzlich das Fach Deutsch als Niveaufach geführt.
+
+<sup>2</sup> Stammklassen- und Niveauwechsel sind in der Regel auf Beginn eines neuen Semesters vorzunehmen.
+
+###### Art. 24 Wechsel der Stammklasse in kooperativen Orientierungsschulen
+
+<sup>1</sup> Umstufungen müssen auf einer ganzheitlichen Beurteilung basieren, die neben der Beurteilung der fachlichen Kompetenzen auch jene der überfachlichen Kompetenzen mit einbezieht. \*
+
+<sup>2</sup> Eine Umstufung von der Stammklasse B zur Stammklasse A kann vorgenommen werden, wenn alle Lernziele erreicht oder sehr gut erreicht sind und ein anhaltend guter bis sehr guter Notendurchschnitt in den Stammklassenfächern Deutsch, Räume/Zeiten/Gesellschaften, Natur & Technik und der allfälligen in der Stammklasse unterrichteten Fremdsprache vorliegt. \*
+
+<sup>3</sup> Die Bereitschaft der Schülerin oder des Schülers, allfällige fachliche Lücken in der Stammklasse A mit entsprechenden Förderangeboten aufzuarbeiten, wird vorausgesetzt.
+
+<sup>4</sup> Eine Umstufung von der Stammklasse A zur Stammklasse B erfolgt, wenn die Lernziele in der Stammklasse A nicht erreicht werden und der Notendurchschnitt in den Stammklassenfächern Deutsch, Räume/Zeiten/Gesellschaften, Natur & Technik und der allfälligen in der Stammklasse unterrichteten Fremdsprache über mindestens ein Semester ungenügend ist. \*
+
+<sup>5</sup> Bei Uneinigkeit entscheidet der Schulrat über den Wechsel der Stammklasse im Sinne von Art. 19 Abs. 2 dieser Ausführungsbestimmungen. \*
+
+###### Art. 25 \* …
+
+###### Art. 26 Wechsel des Niveaufaches a. Wechsel in einem Fach von Niveau A ins Niveau B
+
+<sup>1</sup> Ist eine Schülerin oder ein Schüler im Niveau A überfordert, so kann in Absprache zwischen Eltern bzw. Erziehungsberechtigten, Schülerin oder Schüler und Klassenlehrperson ein sofortiger Wechsel ins Niveau B erfolgen. Das Einverständnis der Eltern bzw. Erziehungsberechtigten wird von der Lehrperson schriftlich festgehalten und von den Eltern bzw. Erziehungsberechtigten unterschrieben. \*
+
+<sup>2</sup> Erreicht eine Schülerin oder ein Schüler die vorgegebenen Lernziele des Faches im Niveau A während eines Semesters nicht, so folgt eine Bewährungsphase von höchstens einem Semester. Die Eltern bzw. Erziehungsberechtigten sind durch die Klassenlehrperson frühzeitig zu informieren. \*
+
+<sup>3</sup> Werden während der Bewährungsphase die Lernziele nicht erreicht, so verfügt die Schulleitung eine Umteilung ins Niveau B. Dieser Entscheid ist den Eltern bzw. Erziehungsberechtigten schriftlich mitzuteilen. \*
+
+###### Art. 27 b. Wechsel in einem Fach von Niveau B ins Niveau A
+
+<sup>1</sup> Voraussetzungen für einen Wechsel ins Niveau A sind anhaltend gute bis sehr gute Fachleistungen und die Bereitschaft der Schülerin oder des Schülers, allfällige fachliche Lücken im Niveau A mit entsprechenden Förderangeboten aufzuarbeiten.
+
+<sup>2</sup> Die Klassenlehrperson beantragt der Schulleitung nach Absprache mit der entsprechenden Fachlehrperson sowie in Zusammenarbeit mit den Eltern bzw. Erziehungsberechtigten und der Schülerin oder dem Schüler eine Zuteilung ins Niveau A. Es kann eine Probezeit vereinbart werden. \*
+
+<sup>3</sup> Die Schulleitung verfügt eine Umteilung ins Niveau A. Dieser Entscheid ist den Eltern bzw. Erziehungsberechtigten schriftlich mitzuteilen. \*
+
+# 7. Übergangs- und Schlussbestimmungen
+
+###### Art. 27a \* Rechtsschutz
+
+<sup>1</sup> Gegen Beurteilungen oder Bemerkungen im Zeugnis kann innert 20 Tagen seit der Übergabe schriftlich und begründet bei der Schulleitung Beschwerde eingereicht werden.
+
+<sup>2</sup> Gegen den Aufnahmeentscheid im Übertrittsverfahren von der Primarstufe in die Sekundarstufe I kann innert 20 Tagen seit der Zustellung schriftlich und begründet beim Bildungs- und Kulturdepartement Beschwerde eingereicht werden. Die Beschwerdeinstanz kann weitere Entscheidungsgrundlagen, z.B. eine schulpsychologische Eignungsabklärung, erstellen lassen.
+
+###### Art. 28 \* Übergangsbestimmung
+
+<sup>1</sup> Für die Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 6., 8. oder 9. Klasse besuchen, gelten bis 31. Juli 2012 die bisherigen Bestimmungen.
+
+<sup>2</sup> Für die Schülerinnen und Schüler der separativen Orientierungsschule der Gemeinde Engelberg gelten bis zur Einführung der integrierten Orientierungsschule die bisherigen Bestimmungen von Art. 25 dieser Ausführungsbestimmungen.
+
+###### Art. 29 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a. die Ausführungsbestimmungen über das Übertrittsverfahren in die Oberstufe der Volksschule vom 5. Juni 1990[^4];
+- b. die Ausführungsbestimmungen über die Aufnahme in die Kantonsschule vom 20. Mai 1997[^5];
+- c. die Vollzugs- und Promotionsbestimmungen des Erziehungsdepartements zum Primarschulzeugnis vom Mai 1996[^6];
+- d. die Vollzugsvorschriften des Erziehungsrats für das Zeugnis der Orientierungsstufe vom 24. Juni 1998[^7].
+
+###### Art. 30 Inkrafttreten
+
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. August 2005 in Kraft.
+
+**Informationen zum Erlass**
+
 Ursprüngliche Fundstelle: OGS 2005, 4
+
 geändert durch
-- Nachtrag vom 28. Juni 2011, in Kraft seit 1. August 2011 (OGS 2011, 42
-und 45),
+
+- Nachtrag vom 28. Juni 2011, in Kraft seit 1. August 2011 (OGS 2011, 42 und 45),
 - Nachtrag vom 2. Mai 2016, in Kraft seit 1. August 2017 (OGS 2016, 31),
 - Nachtrag vom 2. Mai 2016, in Kraft seit 1. August 2017 (OGS 2016, 31),
-- Nachtrag vom 23. Juni 2020, in Kraft seit 1. August 2020 (OGS, 2020,
-31)
-
-14
-
-412.111
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-11.01.2005
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-
-01.08.2005
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-
-Erstfassung
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-geändert
-geändert
+- Nachtrag vom 23. Juni 2020, in Kraft seit 1. August 2020 (OGS 2020, 31),
+- Nachtrag vom 28. April 2026, in Kraft seit 1. August 2026 (OGS 2026, 011)
 
 OGS 2005, 4
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
 
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-aufgehoben
-
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-
-28.06.2011
-
-01.08.2011
-
-aufgehoben
-
-OGS 2011, 42
-
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-
-Erlass
-Ingress
-Art. 2 Abs. 1
-Art. 3
-Art. 6 Abs. 3
-Art. 8 Abs. 1
-Art. 8 Abs. 3
-Art. 8 Abs. 4
-Art. 10 Abs. 1,
-c.
-Art. 11
-Art. 12
-Art. 13
-Art. 14 Abs. 4
-Art. 15 Abs. 1
-Art. 15 Abs. 2,
-c.
-Art. 15 Abs. 2,
-d.
-Art. 16 Abs. 2
-Art. 16 Abs. 3
-Art. 18 Abs. 1
-Art. 18 Abs. 4
-Art. 18 Abs. 5
-Art. 18 Abs. 6
-Art. 20
-Art. 24 Abs. 2
-Art. 24 Abs. 4
-Art. 25
-Art. 28
-Art. 27a
-
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-totalrevidiert
-eingefügt
-
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-
-Art. 1 Abs. 1
-Art. 1 Abs. 2, b.
-Art. 1 Abs. 3
-Art. 1 Abs. 3, a.
-Art. 1 Abs. 3, b.
-Art. 1 Abs. 3, c.
-
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-und 45
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-15
-
-412.111
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-13.06.2020
-13.06.2020
-13.06.2020
-
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2020
-01.08.2020
-01.08.2020
-
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2020, 31
-OGS 2020, 31
-OGS 2020, 31
-
-13.06.2020
-
-01.08.2020
-
-geändert
-
-OGS 2020, 31
-
-13.06.2020
-
-01.08.2020
-
-aufgehoben
-
-OGS 2020, 31
-
-13.06.2020
-
-01.08.2020
-
-aufgehoben
-
-OGS 2020, 31
-
-13.06.2020
-13.06.2020
-13.06.2020
-
-01.08.2020
-01.08.2020
-01.08.2020
-
-Art. 2 Abs. 1
-Art. 2 Abs. 3
-Art. 3 Abs. 1
-Art. 3 Abs. 5
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 8 Abs. 1
-Art. 9 Abs. 1, a.
-Art. 9 Abs. 2, a.
-Art. 9 Abs. 2, b.
-Art. 9 Abs. 2, c.
-Art. 9 Abs. 3
-Art. 10 Abs. 1,
-c.
-Art. 13 Abs. 2
-Art. 14 Abs. 4
-Art. 16 Abs. 1
-Art. 22 Abs. 1
-Art. 22 Abs. 2
-Art. 22 Abs. 3
-Art. 24 Abs. 1
-Art. 24 Abs. 2
-Art. 24 Abs. 4
-Art. 1 Abs. 1
-Art. 11 Abs. 1
-Art. 11 Abs. 1,
-a.
-Art. 11 Abs. 1,
-b.
-Art. 11 Abs. 1,
-c.
-Art. 11 Abs. 1,
-d.
-Art. 11 Abs. 1a
-Art. 12 Abs. 2
-Art. 12 Abs. 2a
-
-eingefügt
-geändert
-eingefügt
-
-OGS 2020, 31
-OGS 2020, 31
-OGS 2020, 31
-
-16
-
-412.111
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Ingress
-Art. 1 Abs. 1
-Art. 1 Abs. 1
-Art. 1 Abs. 2, b.
-Art. 1 Abs. 3
-Art. 1 Abs. 3, a.
-Art. 1 Abs. 3, b.
-Art. 1 Abs. 3, c.
-Art. 2 Abs. 1
-Art. 2 Abs. 1
-Art. 2 Abs. 3
-Art. 3
-Art. 3 Abs. 1
-Art. 3 Abs. 5
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 6 Abs. 3
-Art. 8 Abs. 1
-Art. 8 Abs. 1
-Art. 8 Abs. 3
-Art. 8 Abs. 4
-Art. 9 Abs. 1, a.
-Art. 9 Abs. 2, a.
-Art. 9 Abs. 2, b.
-Art. 9 Abs. 2, c.
-Art. 9 Abs. 3
-Art. 10 Abs. 1,
-c.
-Art. 10 Abs. 1,
-c.
-Art. 11
-Art. 11 Abs. 1
-Art. 11 Abs. 1,
-a.
-Art. 11 Abs. 1,
-b.
-
-11.01.2005
-28.06.2011
-02.05.2016
-13.06.2020
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-28.06.2011
-02.05.2016
-02.05.2016
-28.06.2011
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-28.06.2011
-28.06.2011
-02.05.2016
-28.06.2011
-28.06.2011
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-28.06.2011
-
-01.08.2005
-01.08.2011
-01.08.2017
-01.08.2020
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2011
-01.08.2017
-01.08.2017
-01.08.2011
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2011
-01.08.2011
-01.08.2017
-01.08.2011
-01.08.2011
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2011
-
-Erstfassung
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-OGS 2005, 4
-OGS 2011, 42
-OGS 2016, 31
-OGS 2020, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2011, 42
-OGS 2016, 31
-OGS 2016, 31
-OGS 2011, 42
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2011, 42
-OGS 2011, 42
-OGS 2016, 31
-OGS 2011, 42
-OGS 2011, 42
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2011, 42
-
-02.05.2016
-
-01.08.2017
-
-geändert
-
-OGS 2016, 31
-
-28.06.2011
-13.06.2020
-13.06.2020
-
-01.08.2011
-01.08.2020
-01.08.2020
-
-totalrevidiert
-geändert
-geändert
-
-OGS 2011, 42
-OGS 2020, 31
-OGS 2020, 31
-
-13.06.2020
-
-01.08.2020
-
-geändert
-
-OGS 2020, 31
-
-17
-
-412.111
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 11 Abs. 1,
-c.
-Art. 11 Abs. 1,
-d.
-Art. 11 Abs. 1a
-Art. 12
-Art. 12 Abs. 2
-Art. 12 Abs. 2a
-Art. 13
-Art. 13 Abs. 2
-Art. 14 Abs. 4
-Art. 14 Abs. 4
-Art. 15 Abs. 1
-Art. 15 Abs. 2,
-c.
-Art. 15 Abs. 2,
-d.
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-Art. 16 Abs. 3
-Art. 18 Abs. 1
-Art. 18 Abs. 4
-Art. 18 Abs. 5
-Art. 18 Abs. 6
-Art. 20
-Art. 22 Abs. 1
-Art. 22 Abs. 2
-Art. 22 Abs. 3
-Art. 24 Abs. 1
-Art. 24 Abs. 2
-Art. 24 Abs. 2
-Art. 24 Abs. 4
-Art. 24 Abs. 4
-Art. 25
-Art. 27a
-
-13.06.2020
-
-01.08.2020
-
-aufgehoben
-
-OGS 2020, 31
-
-13.06.2020
-
-01.08.2020
-
-aufgehoben
-
-OGS 2020, 31
-
-13.06.2020
-28.06.2011
-13.06.2020
-13.06.2020
-28.06.2011
-02.05.2016
-28.06.2011
-02.05.2016
-28.06.2011
-28.06.2011
-
-01.08.2020
-01.08.2011
-01.08.2020
-01.08.2020
-01.08.2011
-01.08.2017
-01.08.2011
-01.08.2017
-01.08.2011
-01.08.2011
-
-eingefügt
-totalrevidiert
-geändert
-eingefügt
-totalrevidiert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-
-OGS 2020, 31
-OGS 2011, 42
-OGS 2020, 31
-OGS 2020, 31
-OGS 2011, 42
-OGS 2016, 31
-OGS 2011, 42
-OGS 2016, 31
-OGS 2011, 42
-OGS 2011, 42
-
-28.06.2011
-
-01.08.2011
-
-aufgehoben
-
-OGS 2011, 42
-
-02.05.2016
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-02.05.2016
-02.05.2016
-02.05.2016
-02.05.2016
-28.06.2011
-02.05.2016
-28.06.2011
-02.05.2016
-28.06.2011
-28.06.2011
-
-01.08.2017
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2011
-01.08.2017
-01.08.2011
-01.08.2017
-01.08.2011
-01.08.2011
-
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-
-Art. 28
-
-28.06.2011
-
-01.08.2011
-
-totalrevidiert
-
-OGS 2016, 31
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2011, 42
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2016, 31
-OGS 2011, 42
-OGS 2016, 31
-OGS 2011, 42
-OGS 2016, 31
-OGS 2011, 42
-OGS 2011, 42
-und 45
-OGS 2011, 42
-
-18
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.01.2005 | 01.08.2005 | Erlass | Erstfassung | OGS 2005, 4 |
+| 28.06.2011 | 01.08.2011 | Ingress | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 2 Abs. 1 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 3 | totalrevidiert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 6 Abs. 3 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 8 Abs. 1 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 8 Abs. 3 | eingefügt | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 8 Abs. 4 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 10 Abs. 1, c. | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 11 | totalrevidiert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 12 | totalrevidiert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 13 | totalrevidiert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 14 Abs. 4 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 15 Abs. 1 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 15 Abs. 2, c. | aufgehoben | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 15 Abs. 2, d. | aufgehoben | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 16 Abs. 2 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 16 Abs. 3 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 18 Abs. 1 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 18 Abs. 4 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 18 Abs. 5 | eingefügt | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 18 Abs. 6 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 20 | aufgehoben | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 24 Abs. 2 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 24 Abs. 4 | geändert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 25 | aufgehoben | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 28 | totalrevidiert | OGS 2011, 42 |
+| 28.06.2011 | 01.08.2011 | Art. 27a | eingefügt | OGS 2011, 42 und 45 |
+| 02.05.2016 | 01.08.2017 | Art. 1 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 1 Abs. 2, b. | aufgehoben | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 1 Abs. 3 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 1 Abs. 3, a. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 1 Abs. 3, b. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 1 Abs. 3, c. | aufgehoben | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 2 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 2 Abs. 3 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 3 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 3 Abs. 5 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 6 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 6 Abs. 2 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 8 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 9 Abs. 1, a. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 9 Abs. 2, a. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 9 Abs. 2, b. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 9 Abs. 2, c. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 9 Abs. 3 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 10 Abs. 1, c. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 13 Abs. 2 | eingefügt | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 14 Abs. 4 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 16 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 22 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 22 Abs. 2 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 22 Abs. 3 | eingefügt | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 24 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 24 Abs. 2 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 24 Abs. 4 | geändert | OGS 2016, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 1 Abs. 1 | geändert | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 11 Abs. 1 | geändert | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 11 Abs. 1, a. | geändert | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 11 Abs. 1, b. | geändert | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 11 Abs. 1, c. | aufgehoben | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 11 Abs. 1, d. | aufgehoben | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 11 Abs. 1a | eingefügt | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 12 Abs. 2 | geändert | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 12 Abs. 2a | eingefügt | OGS 2020, 31 |
+| 28.04.2026 | 01.08.2026 | Art. 1 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 1 Abs. 2, c. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 2 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 2 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 2 Abs. 3 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 3 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 3 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 3 Abs. 3 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 3 Abs. 4 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 3 Abs. 5 | aufgehoben | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 3 Abs. 6 | aufgehoben | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 3 Abs. 7 | aufgehoben | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 4 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 4 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 4 Abs. 3 | eingefügt | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 4 Abs. 4 | eingefügt | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Titel 2. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 5 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 6 Abs. 3, a. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 6 Abs. 3, b. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 6 Abs. 3, c. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 6 Abs. 3, d. | eingefügt | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 7 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 8 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 8 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 8 Abs. 4 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Titel 3. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 9 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 9 Abs. 1, a. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 9 Abs. 1, c. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 9 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 9 Abs. 2, b. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 9 Abs. 2a | eingefügt | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 9 Abs. 3 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 9 Abs. 4 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 9 Abs. 5 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 10 | Titel geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 10 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 10 Abs. 1, c., 1. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 10 Abs. 1, c., 2. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 10 Abs. 1, c., 3. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 10 Abs. 1, c., 4. | eingefügt | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 11 | Titel geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 11 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 11 Abs. 1, a. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 11 Abs. 1, b. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 11 Abs. 1a | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 11 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 11 Abs. 3 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 11 Abs. 4 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 12 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 12 Abs. 2a | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 12 Abs. 3 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 12 Abs. 4 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 12 Abs. 4, c. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 13 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 14 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 14 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 14 Abs. 3 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 14 Abs. 4 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 15 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 15 Abs. 2, a. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 15 Abs. 2, b. | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 15 Abs. 3 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 16 Abs. 3 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 17 | Titel geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 17 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 17 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 17 Abs. 3 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 18 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 19 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 19 Abs. 4 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 21 | Titel geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 21 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 22 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 24 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 24 Abs. 5 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 26 Abs. 1 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 26 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 26 Abs. 3 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 27 Abs. 2 | geändert | 2026, 11 |
+| 28.04.2026 | 01.08.2026 | Art. 27 Abs. 3 | geändert | 2026, 11 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.01.2005 | 01.08.2005 | Erstfassung | OGS 2005, 4 |
+| Ingress | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 1 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 1 Abs. 1 | 13.06.2020 | 01.08.2020 | geändert | OGS 2020, 31 |
+| Art. 1 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 1 Abs. 2, b. | 02.05.2016 | 01.08.2017 | aufgehoben | OGS 2016, 31 |
+| Art. 1 Abs. 2, c. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 1 Abs. 3 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 1 Abs. 3, a. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 1 Abs. 3, b. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 1 Abs. 3, c. | 02.05.2016 | 01.08.2017 | aufgehoben | OGS 2016, 31 |
+| Art. 2 Abs. 1 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 2 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 2 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 2 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 2 Abs. 3 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 2 Abs. 3 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 3 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+| Art. 3 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 3 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 3 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 3 Abs. 3 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 3 Abs. 4 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 3 Abs. 5 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 3 Abs. 5 | 28.04.2026 | 01.08.2026 | aufgehoben | 2026, 11 |
+| Art. 3 Abs. 6 | 28.04.2026 | 01.08.2026 | aufgehoben | 2026, 11 |
+| Art. 3 Abs. 7 | 28.04.2026 | 01.08.2026 | aufgehoben | 2026, 11 |
+| Art. 4 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 4 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 4 Abs. 3 | 28.04.2026 | 01.08.2026 | eingefügt | 2026, 11 |
+| Art. 4 Abs. 4 | 28.04.2026 | 01.08.2026 | eingefügt | 2026, 11 |
+| Titel 2. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 5 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 6 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 6 Abs. 2 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 6 Abs. 3 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 6 Abs. 3, a. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 6 Abs. 3, b. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 6 Abs. 3, c. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 6 Abs. 3, d. | 28.04.2026 | 01.08.2026 | eingefügt | 2026, 11 |
+| Art. 7 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 8 Abs. 1 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 8 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 8 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 8 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 8 Abs. 3 | 28.06.2011 | 01.08.2011 | eingefügt | OGS 2011, 42 |
+| Art. 8 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 8 Abs. 4 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Titel 3. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 9 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 9 Abs. 1, a. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 9 Abs. 1, a. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 9 Abs. 1, c. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 9 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 9 Abs. 2, a. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 9 Abs. 2, b. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 9 Abs. 2, b. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 9 Abs. 2, c. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 9 Abs. 2a | 28.04.2026 | 01.08.2026 | eingefügt | 2026, 11 |
+| Art. 9 Abs. 3 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 9 Abs. 3 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 9 Abs. 4 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 9 Abs. 5 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 10 | 28.04.2026 | 01.08.2026 | Titel geändert | 2026, 11 |
+| Art. 10 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 10 Abs. 1, c. | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 10 Abs. 1, c. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 10 Abs. 1, c., 1. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 10 Abs. 1, c., 2. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 10 Abs. 1, c., 3. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 10 Abs. 1, c., 4. | 28.04.2026 | 01.08.2026 | eingefügt | 2026, 11 |
+| Art. 11 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+| Art. 11 | 28.04.2026 | 01.08.2026 | Titel geändert | 2026, 11 |
+| Art. 11 Abs. 1 | 13.06.2020 | 01.08.2020 | geändert | OGS 2020, 31 |
+| Art. 11 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 11 Abs. 1, a. | 13.06.2020 | 01.08.2020 | geändert | OGS 2020, 31 |
+| Art. 11 Abs. 1, a. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 11 Abs. 1, b. | 13.06.2020 | 01.08.2020 | geändert | OGS 2020, 31 |
+| Art. 11 Abs. 1, b. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 11 Abs. 1, c. | 13.06.2020 | 01.08.2020 | aufgehoben | OGS 2020, 31 |
+| Art. 11 Abs. 1, d. | 13.06.2020 | 01.08.2020 | aufgehoben | OGS 2020, 31 |
+| Art. 11 Abs. 1a | 13.06.2020 | 01.08.2020 | eingefügt | OGS 2020, 31 |
+| Art. 11 Abs. 1a | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 11 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 11 Abs. 3 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 11 Abs. 4 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 12 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+| Art. 12 Abs. 2 | 13.06.2020 | 01.08.2020 | geändert | OGS 2020, 31 |
+| Art. 12 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 12 Abs. 2a | 13.06.2020 | 01.08.2020 | eingefügt | OGS 2020, 31 |
+| Art. 12 Abs. 2a | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 12 Abs. 3 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 12 Abs. 4 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 12 Abs. 4, c. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 13 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+| Art. 13 Abs. 2 | 02.05.2016 | 01.08.2017 | eingefügt | OGS 2016, 31 |
+| Art. 13 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 14 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 14 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 14 Abs. 3 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 14 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 14 Abs. 4 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 14 Abs. 4 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 15 Abs. 1 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 15 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 15 Abs. 2, a. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 15 Abs. 2, b. | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 15 Abs. 2, c. | 28.06.2011 | 01.08.2011 | aufgehoben | OGS 2011, 42 |
+| Art. 15 Abs. 2, d. | 28.06.2011 | 01.08.2011 | aufgehoben | OGS 2011, 42 |
+| Art. 15 Abs. 3 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 16 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 16 Abs. 2 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 16 Abs. 3 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 16 Abs. 3 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 17 | 28.04.2026 | 01.08.2026 | Titel geändert | 2026, 11 |
+| Art. 17 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 17 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 17 Abs. 3 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 18 Abs. 1 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 18 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 18 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 18 Abs. 5 | 28.06.2011 | 01.08.2011 | eingefügt | OGS 2011, 42 |
+| Art. 18 Abs. 6 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 19 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 19 Abs. 4 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 20 | 28.06.2011 | 01.08.2011 | aufgehoben | OGS 2011, 42 |
+| Art. 21 | 28.04.2026 | 01.08.2026 | Titel geändert | 2026, 11 |
+| Art. 21 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 22 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 22 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 22 Abs. 2 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 22 Abs. 3 | 02.05.2016 | 01.08.2017 | eingefügt | OGS 2016, 31 |
+| Art. 24 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 24 Abs. 2 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 24 Abs. 2 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 24 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 24 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 24 Abs. 4 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 24 Abs. 5 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 25 | 28.06.2011 | 01.08.2011 | aufgehoben | OGS 2011, 42 |
+| Art. 26 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 26 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 26 Abs. 3 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 27 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 27 Abs. 3 | 28.04.2026 | 01.08.2026 | geändert | 2026, 11 |
+| Art. 27a | 28.06.2011 | 01.08.2011 | eingefügt | OGS 2011, 42 und 45 |
+| Art. 28 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+
+[^1]: GDB 412.11
+[^2]: GDB 410.1
+[^3]: GDB 412.11
+[^4]: OGS 1991, 21
+[^5]: OGS 1997, 80
+[^6]: Nicht veröffentlicht
+[^7]: Nicht veröffentlicht
