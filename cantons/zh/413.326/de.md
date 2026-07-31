@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.326"
 title: "Berufsmaturitätsreglement"
 lang: "de"
-version: "2022-08-01"
-source: "https://zh.odat.ch/cc/413.326-117.html"
+version: "2026-08-01"
+source: "https://zh.odat.ch/cc/413.326-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22975"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -54,9 +54,9 @@ beschliesst:
 
 Bei Gruppenarbeiten kann der gemeinschaftliche Teil der Leistung mit einer einheitlichen Note bewertet werden.
 
-###### § 21 Projektwochen
+###### § 21[^7] Projektwochen
 
-Die Anbieter führen im Bildungsgang während der beruflichen Grundbildung (BM 1) mindestens eine Projektwoche zur Förderung des interdisziplinären Arbeitens oder der Fremdsprachenkompetenzen durch. Diese gilt als schulische Präsenzzeit im Sinne von Art. 5 Abs. 3 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^7].
+Die Anbieter führen im Bildungsgang während der beruflichen Grundbildung (BM 1) mindestens eine Projektwoche zur Förderung des interdisziplinären Arbeitens oder der Fremdsprachenkompetenzen durch. Diese gilt als Schulunterricht im Sinne von Art. 5 Abs. 3 der Verordnung vom 13. Juni 2025 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV[^8]).
 
 ###### § 22 Unregelmässigkeiten
 
@@ -74,11 +74,19 @@ Die Anbieter führen im Bildungsgang während der beruflichen Grundbildung (BM 1
 
 <sup>3</sup> Die Prüfungen sind nicht öffentlich.
 
-###### § 24 b. Prüfungsstoff und Prüfungsfächer
+###### § 24 Abschlussprüfungen – b. Prüfungsstoff und Prüfungsfächer
 
 <sup>1</sup> Der Prüfungsstoff orientiert sich am Rahmenlehrplan des Bundes für die Berufsmaturität und am kantonalen Lehrplan.
 
-<sup>2</sup> Die Anbieter melden der kantonalen Berufsmaturitätskommission, welche Fächer vorzeitig abgeschlossen werden (Art. 22 Abs. 2 BMV).
+<sup>2</sup> Die Anbieter melden der kantonalen Berufsmaturitätskommission, welche Fächer vorzeitig abgeschlossen werden (Art. 21 Abs. 2 BMV).[^7]
+
+###### § 24a[^9] c. Fremdsprachendiplome
+
+<sup>1</sup> Die Kantonale Berufsmaturitätskommission bezeichnet die Fremdsprachendiplomprüfungen, die zum Ersatz der Abschlussprüfungen führen, und macht Vorgaben für die Umrechnung von deren Ergebnissen in Prüfungsnoten (Art. 22 Abs. 2 und 3 BMV).
+
+<sup>2</sup> Sie richtet sich dabei nach den Empfehlungen der Schweizerischen Berufsbildungsämter-Konferenz (SBBK).
+
+<sup>3</sup> Diplome, die zu Beginn des Berufsmaturitätsunterrichts anrechenbar waren, ersetzen die Abschlussprüfungen, auch wenn sie die Anrechenbarkeit im Verlauf des Unterrichts verlieren.
 
 ###### § 25 Dispensation von Abschlussprüfungen
 
@@ -102,7 +110,7 @@ Die kantonale Berufsmaturitätskommission entscheidet über Dispensationsgesuche
 
 <sup>3</sup> Stört eine Kandidatin oder ein Kandidat trotz Ermahnung durch die mit der Prüfungsaufsicht betraute Person andere Teilnehmende, kann sie oder er von der Prüfung ausgeschlossen werden. Die bis zum Ausschluss erstellte Arbeit wird bewertet.
 
-###### § 28[^8] c. Unregelmässigkeiten und Plagiat bei der interdisziplinären Projektarbeit
+###### § 28[^10] c. Unregelmässigkeiten und Plagiat bei der interdisziplinären Projektarbeit
 
 <sup>1</sup> Wird die interdisziplinäre Projektarbeit nicht fristgemäss abgegeben oder nicht selbstständig und entsprechend den Rahmenbedingungen verfasst oder erfolgt die Präsentation nicht termingemäss, entscheidet nach Anhörung der Kandidatin oder des Kandidaten
 
@@ -115,13 +123,11 @@ Die kantonale Berufsmaturitätskommission entscheidet über Dispensationsgesuche
 
 Die Schulleitung erklärt die Berufsmaturitätsprüfung als nicht bestanden, wenn eine Kandidatin oder ein Kandidat unerlaubte Hilfsmittel verwendet oder zu verwenden versucht, während einer Prüfung unerlaubterweise mit Dritten kommuniziert oder die Zulassung mit unrichtigen oder unvollständigen Angaben erwirkt hat.
 
-###### § 30 Entscheid
+###### § 30[^7] Entscheid
 
 <sup>1</sup> Die kantonale Berufsmaturitätskommission erwahrt die Prüfungsergebnisse. Die Schulleitung eröffnet den Entscheid.
 
-<sup>2</sup> Zählen die Prüfungsergebnisse sowohl für das EFZ als auch für die Berufsmaturität während der beruflichen Grundbildung (BM 1), so kann die kantonale Berufsmaturitätskommission die für das EFZ zuständige Prüfungskommission ermächtigen, diese zu erwahren und zu eröffnen.
-
-<sup>3</sup> Die kantonale Berufsmaturitätskommission oder die zuständige Prüfungskommission kann bei ihren Entscheiden über das Bestehen der Berufsmaturität besonderen Umständen angemessen Rechnung tragen.
+<sup>2</sup> Die kantonale Berufsmaturitätskommission kann bei ihren Entscheiden über das Bestehen der Berufsmaturität besonderen Umständen angemessen Rechnung tragen.
 
 ###### § 31 Wiederholung
 
@@ -144,12 +150,20 @@ Der Einsprache unterstehen
 
 <sup>2</sup> Für Kandidatinnen und Kandidaten, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige Recht.
 
+# Übergangsbestimmung zur Änderung vom 2. März 2026
+
+(OS 81, 277)
+
+Für Kandidatinnen und Kandidaten gemäss Art. 31 Abs. 1–3 der Verordnung des SBFI vom 16. August 2021 über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) gilt § 30 Abs. 2 in der Fassung vom 8. September 2014.
+
 [^1]: OS 69, 461; Begründung siehe ABl 2014-09-19.
 [^2]: Inkrafttreten: 1. Januar 2015.
 [^3]: LS 413.31.
 [^4]: Fassung gemäss Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 284; ABl 2022-03-25). In Kraft seit 1. August 2022.
 [^5]: LS 413.325.
 [^6]: Aufgehoben durch Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 284; ABl 2022-03-25). In Kraft seit 1. August 2022.
-[^7]: SR 412.103.1.
-[^8]: Fassung gemäss Beschluss des Bildungsrates vom 12. März 2018 (OS 73, 172; ABl 2018-03-23). In Kraft seit 1. August 2018.
-[^9]: Obsolet.
+[^7]: Fassung gemäss RRB vom 2. März 2026 (OS 81, 277; ABl 2026-03-13). In Kraft seit 1. August 2026.
+[^8]: SR 412.103.1.
+[^9]: Eingefügt durch RRB vom 2. März 2026 (OS 81, 277; ABl 2026-03-13). In Kraft seit 1. August 2026.
+[^10]: Fassung gemäss Beschluss des Bildungsrates vom 12. März 2018 (OS 73, 172; ABl 2018-03-23). In Kraft seit 1. August 2018.
+[^11]: Obsolet.
