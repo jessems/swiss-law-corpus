@@ -3,182 +3,124 @@ jurisdiction: "GL"
 number: "II C/4/3"
 title: "Verordnung über die Einreihung der Lehrpersonen in die Lohnbänder"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/242877/de"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/4/3/versions/2637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7439"
-format: "pdf"
+format: "lexwork"
 ---
 
 II C/4/3
-Verordnung über die Einreihung der Lehrpersonen in
-die Lohnbänder
+
+Verordnung über die Einreihung der Lehrpersonen in die Lohnbänder
+
 (Lehrpersoneneinreihungsverordnung, LPEV)
-Vom 5. Juni 2018 (Stand 1. Juli 2018)
+
+Vom 05.06.2018 (Stand 01.08.2026)
 
 Der Regierungsrat,
-gestützt auf Artikel 7 Absatz 5 sowie Artikel 10 der Lohnverordnung1),
+
+gestützt auf Artikel 7 Absatz 5 sowie Artikel 10 der Lohnverordnung[^1],
+
 erlässt:
 
-1. Allgemeines
-Art. 1
+# 1. Allgemeines
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Diese Verordnung regelt die Einreihung der Funktionen der Lehrpersonen
-in die Lohnbänder sowie die Entlöhnung von Unterrichtstätigkeit ohne ausreichende Ausbildung.
-1
+<sup>1</sup> Diese Verordnung regelt die Einreihung der Funktionen der Lehrpersonen in die Lohnbänder sowie die Entlöhnung von Unterrichtstätigkeit ohne ausreichende Ausbildung.
 
-Art. 2
+###### Art. 2 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Diese Verordnung ist anwendbar auf kantonale Schulen sowie auf private Schulen mit öffentlicher Aufgabenerfüllung gemäss Artikel 8 des Bildungsgesetzes[^2].
 
-Diese Verordnung ist anwendbar auf kantonale Schulen sowie auf private
-Schulen mit öffentlicher Aufgabenerfüllung gemäss Artikel 8 des Bildungsgesetzes2).
-1
+###### Art. 3 Funktionsbewertung und Lohnbandzuordnung
 
-Art. 3
+<sup>1</sup> Gestützt auf eine Funktionsbewertung wird jede Funktion in ein Lehrpersonenlohnband eingereiht.
 
-Funktionsbewertung und Lohnbandzuordnung
+###### Art. 4 Funktionszuordnung
 
-Gestützt auf eine Funktionsbewertung wird jede Funktion in ein Lehrpersonenlohnband eingereiht.
-1
+<sup>1</sup> Die Lehrpersonen werden der Funktion zugeordnet, in der sie unterrichten.
 
-Art. 4
-1
+###### Art. 5 Ergänzung der Einreihung
 
-Funktionszuordnung
+<sup>1</sup> In Ergänzung zur Zuordnung zur Funktion kann die Einreihung in ein Lehrpersonenlohnband mit einem Abschlag oder einem Zuschlag verknüpft werden.
 
-Die Lehrpersonen werden der Funktion zugeordnet, in der sie unterrichten.
+###### Art. 6 Abschlag bei Fehlen einer anerkannten Ausbildung
 
-Art. 5
+<sup>1</sup> Eine Lehrperson ohne anerkannte, stufengemässe Ausbildung wird mit einem Abschlag von mindestens sieben Prozent des für die Tätigkeit vorgesehenen Lohnes entlöhnt, wenn sie:
 
-Ergänzung der Einreihung
+- a. mindestens ein Hochschulstudium abgeschlossen hat; oder
+- b. das pädagogische Studium, welches zur Unterrichtsbefähigung im unterrichteten Fachbereich führt, bereits weitgehend absolviert hat.
 
-In Ergänzung zur Zuordnung zur Funktion kann die Einreihung in ein Lehrpersonenlohnband mit einem Abschlag oder einem Zuschlag verknüpft werden.
-1
+<sup>2</sup> Ein doppelter Abschlag erfolgt, wenn:
 
-Art. 6
+- a. das zu erteilende Fach lediglich von einer Berufsausbildung abgedeckt ist; oder
+- b. das entsprechende Fachstudium respektive der Bildungsgang der höheren Berufsbildung noch nicht abgeschlossen wurde.
 
-Abschlag bei Fehlen einer anerkannten Ausbildung
+###### Art. 7 Zuschlag
 
-Eine Lehrperson ohne anerkannte, stufengemässe Ausbildung wird mit einem Abschlag von mindestens sieben Prozent des für die Tätigkeit vorgesehenen Lohnes entlöhnt, wenn sie:
-a.
-mindestens ein Hochschulstudium abgeschlossen hat; oder
-1
+<sup>1</sup> Ein Zuschlag erfolgt, wenn eine über den Berufsauftrag hinausgehende, erweiterte Aufgabe ausgeübt wird.
 
-1)
-2)
+# 2. Einreihung der Funktionen in die Lohnbänder
 
-GS II C/1/1
-GS IV B/1/3
+###### Art. 8 Sportschule
+
+<sup>1</sup> Die Lehrpersonen der Sportschule werden der Funktion Sekundarlehrperson zugeordnet.
+
+###### Art. 9 Brückenangebote (GBA)
+
+<sup>1</sup> Die Lehrpersonen, welche im Bereich GBA/Integration unterrichten, werden der Funktion Sekundarlehrperson zugeordnet, wenn sie ausschliesslich unterrichten.
+
+<sup>2</sup> Übernehmen sie auch Betreuungs- und Coaching-Funktionen, so erfolgt die Zuordnung zur Funktion „GBA/I-Lehrperson“.
+
+###### Art. 10 Berufsfachschulen
+
+<sup>1</sup> Die Funktionen von Lehrpersonen an den Berufsfachschulen werden wie folgt eingereiht:
+
+- a. Berufsmaturitätsunterricht:
+- b. Unterricht an höherer Fachschule (HF):
+- c. Hauptamtlicher Unterricht:
+- d. Nebenamtlicher Unterricht mit paralleler Berufstätigkeit:
+
+###### Art. 11 Kantonsschule
+
+<sup>1</sup> Lehrpersonen an der Kantonsschule werden in das dritte Lehrpersonenlohnband eingereiht.
+
+###### Art. 12 Schulische Heilpädagoginnen und Heilpädagogen (SHP)
+
+<sup>1</sup> Schulische Heilpädagoginnen und Heilpädagogen werden unabhängig von der Stufe ihrer Tätigkeit der Funktion Sekundarlehrpersonen zugeordnet.
+
+###### Art. 13 \* …
+
+###### Art. 14 Schulleitungsfunktionen
+
+<sup>1</sup> Die Schulleitung und die Prorektorate werden nicht als Lehrpersonen, sondern als Angestellte mit Leitungsfunktionen in die Lohnbänder der Staatsangestellten eingereiht. \*
+
+# 3. Übergangsbestimmungen
+
+###### Art. 15 Besitzstand
+
+<sup>1</sup> Übersteigt der Lohn einer Lehrperson im Zeitpunkt des Inkrafttretens dieser Verordnung das Maximum des Lohnbandes, so wird der Besitzstand gewahrt.
+
+<sup>2</sup> Lohnerhöhungen sind erst dann und nur insoweit möglich, als das Maximum nicht überschritten wird.
 
 SBE 2018 13
 
-1
+# Änderungstabelle - Nach Beschluss
 
-II C/4/3
-das pädagogische Studium, welches zur Unterrichtsbefähigung im
-unterrichteten Fachbereich führt, bereits weitgehend absolviert
-hat.
-2
-Ein doppelter Abschlag erfolgt, wenn:
-a.
-das zu erteilende Fach lediglich von einer Berufsausbildung abgedeckt ist; oder
-b.
-das entsprechende Fachstudium respektive der Bildungsgang der
-höheren Berufsbildung noch nicht abgeschlossen wurde.
-b.
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 05.06.2018 | 01.07.2018 | Erlass | Erstfassung | SBE 2018 13 |
+| 10.03.2026 | 01.08.2026 | Art. 13 | aufgehoben | SBE 2026 15 |
+| 10.03.2026 | 01.08.2026 | Art. 14 Abs. 1 | geändert | SBE 2026 15 |
 
-Art. 7
+# Änderungstabelle - Nach Artikel
 
-Zuschlag
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.06.2018 | 01.07.2018 | Erstfassung | SBE 2018 13 |
+| Art. 13 | 10.03.2026 | 01.08.2026 | aufgehoben | SBE 2026 15 |
+| Art. 14 Abs. 1 | 10.03.2026 | 01.08.2026 | geändert | SBE 2026 15 |
 
-Ein Zuschlag erfolgt, wenn eine über den Berufsauftrag hinausgehende, erweiterte Aufgabe ausgeübt wird.
-1
-
-2. Einreihung der Funktionen in die Lohnbänder
-Art. 8
-
-Sportschule
-
-Die Lehrpersonen der Sportschule werden der Funktion Sekundarlehrperson zugeordnet.
-1
-
-Art. 9
-
-Brückenangebote (GBA)
-
-Die Lehrpersonen, welche im Bereich GBA/Integration unterrichten, werden der Funktion Sekundarlehrperson zugeordnet, wenn sie ausschliesslich
-unterrichten.
-2
-Übernehmen sie auch Betreuungs- und Coaching-Funktionen, so erfolgt
-die Zuordnung zur Funktion „GBA/I-Lehrperson“.
-1
-
-Art. 10
-
-Berufsfachschulen
-
-Die Funktionen von Lehrpersonen an den Berufsfachschulen werden wie
-folgt eingereiht:
-a.
-Berufsmaturitätsunterricht:
-Lehrpersonenlohnband 3;
-b.
-Unterricht an höherer Fachschule (HF): Lehrpersonenlohnband 3;
-c.
-Hauptamtlicher Unterricht:
-Lehrpersonenlohnband 2;
-d.
-Nebenamtlicher Unterricht mit paralleler Berufstätigkeit:
-Lehrpersonenlohnband 2.
-1
-
-Art. 11
-
-Kantonsschule
-
-Lehrpersonen an der Kantonsschule werden in das dritte Lehrpersonenlohnband eingereiht.
-1
-
-2
-
-II C/4/3
-Art. 12
-
-Schulische Heilpädagoginnen und Heilpädagogen (SHP)
-
-Schulische Heilpädagoginnen und Heilpädagogen werden unabhängig von
-der Stufe ihrer Tätigkeit der Funktion Sekundarlehrpersonen zugeordnet.
-1
-
-Art. 13
-
-Monofachlehrpersonen der Volksschule
-
-Lehrpersonen mit einer Lehrbefähigung für weniger als drei Fächer werden
-im Bereich der Volksschule der Funktion ihrer Schulstufe zugeordnet.
-2
-Ihre Einreihung ins Lohnband wird mit einem Abschlag verknüpft.
-1
-
-Art. 14
-
-Schulleitungsfunktionen
-
-Eine hauptverantwortliche Schulleitung sowie die weiteren Mitglieder der
-Schulleitung werden nicht als Lehrpersonen, sondern als Führungsfunktion
-in die Lohnbänder der Staatsangestellten eingereiht.
-1
-
-3. Übergangsbestimmungen
-Art. 15
-
-Besitzstand
-
-Übersteigt der Lohn einer Lehrperson im Zeitpunkt des Inkrafttretens dieser Verordnung das Maximum des Lohnbandes, so wird der Besitzstand gewahrt.
-2
-Lohnerhöhungen sind erst dann und nur insoweit möglich, als das Maximum nicht überschritten wird.
-1
-
-3
+[^1]: GS II C/1/1
+[^2]: GS IV B/1/3
