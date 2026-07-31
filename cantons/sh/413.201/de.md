@@ -3,2403 +3,593 @@ jurisdiction: "SH"
 number: "413.201"
 title: "Verordnung des Erziehungsrates über Aufnahme, Promotionen und Zeugnisse der Schülerinnen und Schüler der Maturitätsschule sowie über die Maturitätsprüfungen an der Kantonsschule Schaffhausen"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/246220/de"
+version: "2026-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/413.201/versions/2122/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14473"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Schaffhausen
-
 413.201
 
-Verordnung des Erziehungsrates über
-Aufnahme, Promotionen und Zeugnisse der
-Schülerinnen und Schüler der
-Maturitätsschule sowie über die
-Maturitätsprüfungen an der Kantonsschule
-Schaffhausen
+Verordnung des Erziehungsrates über Aufnahme, Promotionen und Zeugnisse der Schülerinnen und Schüler der Maturitätsschule sowie über die Maturitätsprüfungen an der Kantonsschule Schaffhausen
+
 (Promotions- und Maturitätsverordnung)
-Vom 12. Dezember 1996 (Stand 1. August 2022)
+
+Vom 12.12.1996 (Stand 01.08.2026)
+
 Der Erziehungsrat des Kantons Schaffhausen,
-gestützt auf §§ 17, 20 und 54 Abs. 1 lit. a des kantonalen Schuldekrets vom
-27. April 19811) sowie auf das Maturitäts-Anerkennungsreglement (MAR) der
-schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) vom
-16. Januar 19952),
+
+gestützt auf §§ 17, 20 und 54 Abs. 1 lit. a des kantonalen Schuldekrets vom 27. April 1981[^1] sowie auf das Maturitäts-Anerkennungsreglement (MAR) der schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) vom 16. Januar 1995[^2],
+
 beschliesst:
 
-1 Aufnahme und Austritt
-1.1 Allgemeine Bestimmungen
-§ 1*
+# 1 Aufnahme und Austritt
 
-Aufnahmeprüfung
+## 1.1 Allgemeine Bestimmungen
 
-Die Aufnahme der Schülerinnen und Schüler erfolgt nur auf Beginn eines
-neuen Schuljahres. Alle angemeldeten Schülerinnen und Schüler müssen
-eine Aufnahmeprüfung absolvieren. Vorbehalten bleiben Aufnahmen gemäss § 5 und §§ 13–18.
-1
+###### § 1 \* Aufnahmeprüfung
 
-1)
-2)
+<sup>1</sup> Die Aufnahme der Schülerinnen und Schüler erfolgt nur auf Beginn eines neuen Schuljahres. Alle angemeldeten Schülerinnen und Schüler müssen eine Aufnahmeprüfung absolvieren. Vorbehalten bleiben Aufnahmen gemäss § 5 und §§ 13–18.
 
-SHR 410.110.
-SHR 413.001.
+###### § 2 Anmeldung
 
-1
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die Anmeldung zur Aufnahmeprüfung muss die Noten des letzten Zeugnisses in den Prüfungsfächern enthalten, ergänzt mit einer umfassenden Beurteilung der Eignung der Schülerinnen und Schüler für die Maturitätsschule sowie einer begründeten Stellungnahme («empfohlen» oder «nicht empfohlen») der Klassenlehrerin oder des Klassenlehrers. Die Meinung der anderen Fachlehrerinnen und Fachlehrer muss darin miteinbezogen sein.
 
-413.201
-§ 2
+<sup>2</sup> Nur in besonderen Fällen darf eine Schülerin oder ein Schüler als «noch nicht beurteilbar» qualifiziert werden.
 
-Kanton Schaffhausen
-Anmeldung
+###### § 3 Alter
 
-Die Anmeldung zur Aufnahmeprüfung muss die Noten des letzten Zeugnisses in den Prüfungsfächern enthalten, ergänzt mit einer umfassenden Beurteilung der Eignung der Schülerinnen und Schüler für die Maturitätsschule
-sowie einer begründeten Stellungnahme («empfohlen» oder «nicht empfohlen») der Klassenlehrerin oder des Klassenlehrers. Die Meinung der anderen Fachlehrerinnen und Fachlehrer muss darin miteinbezogen sein.
-1
+<sup>1</sup> Schülerinnen und Schüler, die mehr als zwei Jahre älter sind als diejenigen des entsprechenden Schülerjahrganges, werden nur mit Zustimmung der Schulleitung zur Aufnahmeprüfung zugelassen (§ 17 Abs. 1 Schuldekret). Sie müssen ihrer Anmeldung ein begründetes Gesuch beilegen.
 
-Nur in besonderen Fällen darf eine Schülerin oder ein Schüler als «noch
-nicht beurteilbar» qualifiziert werden.
-2
+###### § 4 Aufnahmeprüfungskonferenz
 
-§ 3
+<sup>1</sup> Alle prüfenden Lehrkräfte bilden die Aufnahmeprüfungskonferenz. Diese entscheidet über die Aufnahme.
 
-Alter
+<sup>2</sup> Jede Kandidatin, jeder Kandidat muss durch eine Lehrkraft der bisherigen Schule (wenn möglich durch die Klassenlehrerin oder des Klassenlehrers) vertreten sein. Sie nimmt mit beratender Stimme und Antragsrecht an den Verhandlungen teil.
 
-Schülerinnen und Schüler, die mehr als zwei Jahre älter sind als diejenigen
-des entsprechenden Schülerjahrganges, werden nur mit Zustimmung der
-Schulleitung zur Aufnahmeprüfung zugelassen (§ 17 Abs. 1 Schuldekret).
-Sie müssen ihrer Anmeldung ein begründetes Gesuch beilegen.
-1
+###### § 5 Übertritt aus anderen Mittelschulen
 
-§ 4
+<sup>1</sup> Schülerinnen und Schüler aus anderen schweizerischen Mittelschulen, welche mit einer eidgenössischen anerkannten Maturität abschliessen, können jederzeit prüfungsfrei eintreten.
 
-Aufnahmeprüfungskonferenz
+<sup>2</sup> Die genauen Übertrittsbedingungen – auch aus allen übrigen Mittelschulen – werden von der Schulleitung festgelegt. \*
 
-Alle prüfenden Lehrkräfte bilden die Aufnahmeprüfungskonferenz. Diese
-entscheidet über die Aufnahme.
-1
+###### § 6 \* Vorzeitiger freiwilliger Austritt
 
-Jede Kandidatin, jeder Kandidat muss durch eine Lehrkraft der bisherigen
-Schule (wenn möglich durch die Klassenlehrerin oder des Klassenlehrers)
-vertreten sein. Sie nimmt mit beratender Stimme und Antragsrecht an den
-Verhandlungen teil.
-2
+<sup>1</sup> Nach Erfüllung der obligatorischen Schulzeit ist ein vorzeitiger freiwilliger Austritt aus der Schule jederzeit möglich. Er erfolgt gestützt auf die schriftliche Mitteilung:
 
-§ 5
+- a) der noch nicht volljährigen Schülerin bzw. des noch nicht volljährigen Schülers und der erziehungsberechtigten Person oder
+- b) der volljährigen Schülerin bzw. des volljährigen Schülers
 
-Übertritt aus anderen Mittelschulen
+###### § 6a \* Förderprogramm Sport und Kultur
 
-Schülerinnen und Schüler aus anderen schweizerischen Mittelschulen,
-welche mit einer eidgenössischen anerkannten Maturität abschliessen, können jederzeit prüfungsfrei eintreten.
-1
+<sup>1</sup> Über die Aufnahme in das Förderprogramm Sport und Kultur entscheidet die Schulleitung auf Antrag der Schulkoordinatorin bzw. des Schulkoordinators Sport und Kultur.
 
-Die genauen Übertrittsbedingungen – auch aus allen übrigen Mittelschulen
-– werden von der Schulleitung festgelegt. *
-2
+<sup>2</sup> Die Voraussetzungen für die Aufnahme sind im entsprechenden Reglement der Schulleitung geregelt.
 
-2
+###### § 6b \* Zweisprachige Maturität
 
-Kanton Schaffhausen
-§ 6*
+<sup>1</sup> Über die Aufnahme in Ausbildungsgänge, die zu einer zweisprachigen Maturität führen (Immersionsunterricht und Maturité bilingue), entscheidet die Schulleitung.
 
-413.201
+<sup>2</sup> Das Nähere betreffend diese beiden Ausbildungsgänge regelt die Schulleitung durch Reglement.
 
-Vorzeitiger freiwilliger Austritt
+## 1.2 Aufnahme in die erste Klasse
 
-Nach Erfüllung der obligatorischen Schulzeit ist ein vorzeitiger freiwilliger
-Austritt aus der Schule jederzeit möglich. Er erfolgt gestützt auf die schriftliche Mitteilung:
-1
+###### § 7 Voraussetzungen
 
-a)
-b)
-§ 6a *
+<sup>1</sup> Voraussetzung für den Eintritt in die erste Klasse ist die erfolgreiche Absolvierung der 2. Klasse der Sekundarschule. \*
 
-der noch nicht volljährigen Schülerin bzw. des noch nicht volljährigen
-Schülers und der erziehungsberechtigten Person oder
-der volljährigen Schülerin bzw. des volljährigen Schülers
-Förderprogramm Sport und Kultur
+<sup>2</sup> Kandidatinnen und Kandidaten mit anderen Bildungsgängen müssen eine entsprechende Vorbildung nachweisen.
 
-Über die Aufnahme in das Förderprogramm Sport und Kultur entscheidet
-die Schulleitung auf Antrag der Schulkoordinatorin bzw. des Schulkoordinators Sport und Kultur.
-1
+###### § 8 \* Prüfungsfächer
 
-Die Voraussetzungen für die Aufnahme sind im entsprechenden Reglement der Schulleitung geregelt.
-2
+<sup>1</sup> Die Prüfungsfächer sind Deutsch und Mathematik. \*
 
-§ 6b *
+<sup>2</sup> Es wird schriftlich geprüft.
 
-Zweisprachige Maturität
+###### § 9 Prüfungsstoff
 
-Über die Aufnahme in Ausbildungsgänge, die zu einer zweisprachigen Maturität führen (Immersionsunterricht und Maturité bilingue), entscheidet die
-Schulleitung.
-1
+<sup>1</sup> Die Prüfung erstreckt sich über den Stoff der ersten und zweiten Klasse der Sekundarschule.
 
-Das Nähere betreffend diese beiden Ausbildungsgänge regelt die Schulleitung durch Reglement.
-2
+<sup>2</sup> Schülerinnen und Schülern, die erst nach der 3. Sekundarklasse in die 1. Klasse der Maturitätsschule eintreten wollen, können auch Aufgaben aus dem Stoff der 3. Sekundarklasse gestellt werden.
 
-1.2 Aufnahme in die erste Klasse
-§ 7
+<sup>3</sup> Über die genaue Abgrenzung des Prüfungsstoffes verständigt sich die Kantonsschule mit der Sekundarschule.
 
-Voraussetzungen
+###### § 10 Durchführung und Vorbereitung
 
-Voraussetzung für den Eintritt in die erste Klasse ist die erfolgreiche Absolvierung der 2. Klasse der Sekundarschule. *
-1
+<sup>1</sup> Die Prüfung wird von der Kantonsschule durchgeführt. Zur Vorbereitung der Prüfungsaufgaben werden Lehrkräfte der Sekundarschule beigezogen.
 
-Kandidatinnen und Kandidaten mit anderen Bildungsgängen müssen eine
-entsprechende Vorbildung nachweisen.
-2
+###### § 11 Aufnahme
 
-§ 8*
+<sup>1</sup> Provisorische Aufnahme erfolgt, wenn die Notensumme der Prüfungsfächer mindestens 8 beträgt. \*
 
-Prüfungsfächer
+<sup>2</sup> Bei Nichterreichen dieser Notensumme erfolgt die provisorische Aufnahme durch Beschluss der Prüfungskonferenz auf Antrag der Klassenlehrerin oder des Klassenlehrers. Das Antragsrecht besteht nur, wenn die Schülerin oder der Schüler auf dem Anmeldeblatt empfohlen oder mit zureichender Begründung als noch nicht beurteilbar qualifiziert worden ist. Auf dem Anmeldeblatt empfohlen werden sollen nur Schülerinnen und Schüler, welche die Klassenlehrerin oder der Klassenlehrer aufgrund ihrer bisherigen Leistungen für die Maturitätsschule geeignet hält. Stellt der Klassenlehrer oder die Klassenlehrerin keinen Antrag auf provisorische Aufnahme, obwohl die Schülerin oder der Schüler auf dem Anmeldeblatt empfohlen worden ist, so hat er oder sie dies an der Prüfungskonferenz zu begründen. \*
 
-1
+<sup>3</sup> Die Aspekte der Mündlichkeit können im Antrag der Klassenlehrerin oder des Klassenlehrers erwähnt werden und sind angemessen zu berücksichtigen. \*
 
-Die Prüfungsfächer sind Deutsch und Mathematik. *
+###### § 12 \* Probezeit
 
-2
+<sup>1</sup> Die Probezeit dauert ein Semester. \*
 
-Es wird schriftlich geprüft.
+<sup>2</sup> … \*
 
-3
+<sup>3</sup> Auf Ende des ersten Semesters entscheidet die Promotionskonferenz über die definitive Aufnahme oder Abweisung nach den ordentlichen Promotionsbedingungen (§ 23 und § 24).
 
-413.201
-§ 9
+<sup>4</sup> In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Schulleitung empfehlen, die Probezeit für einzelne Schülerinnen und Schüler zu verlängern. Die Schulleitung entscheidet und bestimmt die Dauer der Verlängerung. \*
 
-Kanton Schaffhausen
-Prüfungsstoff
+<sup>5</sup> Bei Nichterfüllung der Promotionsbestimmungen nach verlängerter Probezeit kann die 1. Klasse nicht wiederholt werden. \*
 
-Die Prüfung erstreckt sich über den Stoff der ersten und zweiten Klasse der
-Sekundarschule.
-1
+## 1.3 Aufnahme in die zweite Klasse
 
-Schülerinnen und Schülern, die erst nach der 3. Sekundarklasse in die
-1. Klasse der Maturitätsschule eintreten wollen, können auch Aufgaben aus
-dem Stoff der 3. Sekundarklasse gestellt werden.
-2
+###### § 13 \* Voraussetzungen
 
-Über die genaue Abgrenzung des Prüfungsstoffes verständigt sich die
-Kantonsschule mit der Sekundarschule.
-3
+<sup>1</sup> Bei entsprechender Vorbildung kann eine Aufnahme in die 2. Klasse der Maturitätsschule erfolgen. Bei dieser Aufnahme entscheidet die Schulleitung aufgrund der Zeugnisse und Empfehlungen der bisher besuchten Schulen und / oder Ausbildungsinstitutionen, ob die Schülerin bzw. der Schüler zur Prüfung zugelassen wird.
 
-§ 10
+###### § 14 \* Prüfungsfächer, Prüfungsstoff und Prüfungstermin
 
-Durchführung und Vorbereitung
+<sup>1</sup> Die Prüfung erstreckt sich auf die Fächer, in denen aufgrund der Vorbildung Stofflücken vorhanden sind. Verlangt wird die Beherrschung des Lehrstoffes der 1. Klasse der Maturitätsschule des entsprechenden Ausbildungsprofils.
 
-Die Prüfung wird von der Kantonsschule durchgeführt. Zur Vorbereitung
-der Prüfungsaufgaben werden Lehrkräfte der Sekundarschule beigezogen.
-1
+<sup>2</sup> Die Schulleitung legt die Prüfungsfächer und die Prüfungsformen fest.
 
-§ 11
+<sup>3</sup> Die Schulleitung legt die Prüfungstermine fest.
 
-Aufnahme
+###### § 15 Vorbereitung und Durchführung
 
-Provisorische Aufnahme erfolgt, wenn die Notensumme der Prüfungsfächer mindestens 8 beträgt. *
-1
+<sup>1</sup> Die Prüfung wird von Lehrkräften der Kantonsschule vorbereitet und durchgeführt.
 
-Bei Nichterreichen dieser Notensumme erfolgt die provisorische Aufnahme
-durch Beschluss der Prüfungskonferenz auf Antrag der Klassenlehrerin oder
-des Klassenlehrers. Das Antragsrecht besteht nur, wenn die Schülerin oder
-der Schüler auf dem Anmeldeblatt empfohlen oder mit zureichender Begründung als noch nicht beurteilbar qualifiziert worden ist. Auf dem Anmeldeblatt
-empfohlen werden sollen nur Schülerinnen und Schüler, welche die Klassenlehrerin oder der Klassenlehrer aufgrund ihrer bisherigen Leistungen für
-die Maturitätsschule geeignet hält. Stellt der Klassenlehrer oder die Klassenlehrerin keinen Antrag auf provisorische Aufnahme, obwohl die Schülerin
-oder der Schüler auf dem Anmeldeblatt empfohlen worden ist, so hat er oder
-sie dies an der Prüfungskonferenz zu begründen. *
-2
+###### § 16 Aufnahme
 
-Die Aspekte der Mündlichkeit können im Antrag der Klassenlehrerin oder
-des Klassenlehrers erwähnt werden und sind angemessen zu berücksichtigen. *
-3
+<sup>1</sup> Provisorische Aufnahme erfolgt, wenn die Durchschnittsnote in den Prüfungsfächern mindestens 4 beträgt. Bei Prüfungsversagen kann die Prüfungskonferenz die provisorische Aufnahme auf begründeten Antrag der Schulleitung hin beschliessen.
 
-§ 12 *
-1
+<sup>2</sup> … \*
 
-4
+###### § 17 \* Aufnahme aus der FMS
 
-Probezeit
+<sup>1</sup> Für Schülerinnen und Schüler aus der FMS besteht die Möglichkeit eines Übertritts in die 2. Klasse der Maturitätsschule. Zur Prüfung zugelassen wird, wer am Ende der FMS-Probezeit in den Promotionsfächern einen Notendurchschnitt von mindestens 5 erreicht.
 
-Die Probezeit dauert höchstens ein Semester und verläuft in zwei Phasen.
+<sup>2</sup> Für einen Eintritt ins Ausbildungsprofil M ist in den Fächern Deutsch, Französisch und Mathematik eine Prüfung abzulegen, falls am Ende der FMS-Probezeit in diesen Fächern nicht mindestens die Note 5 erreicht wurde.
 
-Kanton Schaffhausen
+<sup>3</sup> Für einen Eintritt ins Ausbildungsprofil N ist in Mathematik eine Prüfung abzulegen. Zusätzlich ist in den Fächern Deutsch und Französisch eine Prüfung abzulegen, falls am Ende der FMS-Probezeit in diesen Fächern nicht mindestens die Note 5 erreicht wurde.
 
-413.201
+<sup>4</sup> Für einen Eintritt ins Ausbildungsprofil S ist in Latein eine Prüfung abzulegen. Zusätzlich ist in den Fächern Deutsch, Französisch und Mathematik eine Prüfung abzulegen, falls am Ende der FMS-Probezeit in diesen Fächern nicht mindestens die Note 5 erreicht wurde.
 
-Nach 11 bis 13 Schulwochen erfolgt die erste Promotion. Die Schulleitung
-bestimmt die Dauer dieser ersten Phase. Erreicht eine Schülerin oder ein
-Schüler in den Aufnahmeprüfungsfächern Deutsch und Mathematik nicht
-mindestens eine Notensumme von 8 Punkten, so gilt die Probezeit als nicht
-bestanden und die Maturitätsschule muss verlassen werden. Bei einer günstigen Prognose kann die Promotionskonferenz auf Antrag einer Fachlehrerin
-oder eines Fachlehrers jedoch den weiteren Verbleib in der Probezeit beschliessen. *
-2
+<sup>5</sup> In denjenigen Promotionsfächern des Zielprofils M, N oder S, in denen am Ende der FMS-Probezeit keine genügende Note erreicht wurde, ist ebenfalls eine Prüfung abzulegen.
 
-Auf Ende des ersten Semesters entscheidet die Promotionskonferenz über
-die definitive Aufnahme oder Abweisung nach den ordentlichen Promotionsbedingungen (§ 23 und § 24).
-3
+<sup>6</sup> Die Prüfungen finden vor den Sommerferien statt. Die Schulleitung legt die Termine fest.
 
-In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Schulleitung empfehlen, die Probezeit für einzelne Schülerinnen und Schüler zu verlängern. Die Schulleitung entscheidet und bestimmt
-die Dauer der Verlängerung. *
-4
+<sup>7</sup> Die provisorische Aufnahme erfolgt, wenn die Durchschnittsnote mindestens 4 beträgt. Dabei wird in Latein die Prüfungsnote, bei den Prüfungen mit Vornote der Durchschnitt aus der Prüfungsnote und der Zeugnisnote am Ende der 1. FMS-Klasse, für die übrigen Promotionsfächer die Zeugnisnote am Ende der 1. FMS-Klasse eingesetzt.
 
-1.3 Aufnahme in die zweite Klasse
-§ 13 *
+###### § 18 Provisorium
 
-Voraussetzungen
+<sup>1</sup> Das Provisorium dauert ein Semester. Die Promotionskonferenz entscheidet nach den ordentlichen Promotionsbestimmungen über definitive Aufnahme oder Remotion.
 
-Bei entsprechender Vorbildung kann eine Aufnahme in die 2. Klasse der
-Maturitätsschule erfolgen. Bei dieser Aufnahme entscheidet die Schulleitung
-aufgrund der Zeugnisse und Empfehlungen der bisher besuchten Schulen
-und / oder Ausbildungsinstitutionen, ob die Schülerin bzw. der Schüler zur
-Prüfung zugelassen wird.
-1
+<sup>2</sup> In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Schulleitung empfehlen, das Provisorium für einzelne Schülerinnen und Schüler zu verlängern. Die Schulleitung entscheidet und bestimmt die Dauer der Verlängerung. \*
 
-§ 14 *
+## 1.4 Hospitantinnen und Hospitanten \*
 
-Prüfungsfächer, Prüfungsstoff und Prüfungstermin
+###### § 19 Hospitanten und Hospitantinnen
 
-Die Prüfung erstreckt sich auf die Fächer, in denen aufgrund der Vorbildung Stofflücken vorhanden sind. Verlangt wird die Beherrschung des Lehrstoffes der 1. Klasse der Maturitätsschule des entsprechenden Ausbildungsprofils.
-1
+<sup>1</sup> Die Aufsichtskommission kann Schülerinnen oder Schülern, die nicht mehr der Schulpflicht unterstellt sind, die Aufnahme als Hospitantin bzw. Hospitant ermöglichen (§ 18 Abs. 1 Schuldekret).
 
-2
+<sup>2</sup> Die Hospitantinnen und Hospitantanten sind der Schulordnung unterstellt, nicht aber der Promotions- und Maturitätsverordnung; sie erhalten keine Schulzeugnisse.
 
-Die Schulleitung legt die Prüfungsfächer und die Prüfungsformen fest.
+###### § 20 \* …
 
-3
+# 2 Übertritt innerhalb der Maturitätsschule
 
-Die Schulleitung legt die Prüfungstermine fest.
+###### § 21 Wechsel des Ausbildungsprofils oder des Schwerpunktfaches
 
-§ 15
+<sup>1</sup> Schülerinnen und Schüler, welche auf gleicher Stufe in ein anderes Ausbildungsprofil übertreten wollen, müssen in denjenigen Promotionsfächern, welche im zukünftigen Profil für sie neu sind oder wesentlich andere Anforderungen stellen, eine Prüfung ablegen. Dieselbe Regelung gilt auch für den Wechsel des Schwerpunktfaches.
 
-Vorbereitung und Durchführung
+<sup>2</sup> Der Übertritt oder der Wechsel des Schwerpunktfaches ist nur auf Beginn eines Schulsemesters möglich, spätestens jedoch zu Beginn der 3. Klasse.
 
-Die Prüfung wird von Lehrkräften der Kantonsschule vorbereitet und durchgeführt.
-1
+<sup>3</sup> Der Übertritt auf gleicher Stufe ist nur durch definitive Aufnahme möglich. Diese erfolgt, wenn die Schülerin oder der Schüler im bisherigen Ausbildungsprofil definitiv oder provisorisch promoviert wird und im Übertrittsverfahren die ordentlichen Promotionsbestimmungen, bezogen auf das neue Ausbildungsprofil, erfüllt. Dabei wird in den Prüfungsfächern die Prüfungsnote, in den übrigen Fächern die Zeugnisnote gezählt.
 
-5
+<sup>4</sup> Ein Wechsel des Schwerpunktfaches ist nur möglich, wenn die Schülerin oder der Schüler definitiv oder provisorisch promoviert wird und in der Prüfung im neuen Schwerpunktfach mindestens die Note 4 erreicht. Für den im nächsten Semester gültigen Promotionsstatus wird im Schwerpunktfach die Prüfungsnote eingesetzt.
 
-413.201
-§ 16
+<sup>5</sup> Über den Übertritt gemäss Abs. 1 bis 4 entscheidet die Prüfungskonferenz.
 
-Kanton Schaffhausen
-Aufnahme
+<sup>6</sup> Über den Wechsel des Schwerpunktfachs und über den Übertritt in ein anderes Ausbildungsprofil nach einer Remotion entscheidet die Schulleitung. \*
 
-Provisorische Aufnahme erfolgt, wenn die Durchschnittsnote in den Prüfungsfächern mindestens 4 beträgt. Bei Prüfungsversagen kann die Prüfungskonferenz die provisorische Aufnahme auf begründeten Antrag der
-Schulleitung hin beschliessen.
-1
+# 3 Zeugnisse und Promotion
 
-2
+###### § 22 Zeugnisse, Noten
 
-…*
+<sup>1</sup> Am Ende der Probezeit, am Ende jedes Schuljahres und in der Mitte der 2. Klasse wird je ein Zeugnis ausgestellt. Schülerinnen und Schüler, die am Ende der 2. Klasse nur provisorisch promoviert werden konnten, erhalten auch in der Mitte der 3. Klasse ein Zeugnis. Das Zeugnis am Schluss der 3. Klasse beurteilt aber in jedem Fall die Leistungen über das ganze Schuljahr. \*
 
-§ 17 *
+<sup>2</sup> Die Leistungen werden in ganzen und halben Noten ausgedrückt. 6 ist die höchste und 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 
-Aufnahme aus der FMS
+###### § 23 \* Promotionsfächer
 
-Für Schülerinnen und Schüler aus der FMS besteht die Möglichkeit eines
-Übertritts in die 2. Klasse der Maturitätsschule. Zur Prüfung zugelassen wird,
-wer am Ende der FMS-Probezeit in den Promotionsfächern einen Notendurchschnitt von mindestens 5 erreicht.
-1
+<sup>1</sup> Promotionsfächer sind die Grundlagenfächer, nämlich: Deutsch, Französisch, die 2. Fremdsprache (Latein oder Englisch), Mathematik, Physik, Biologie, Chemie, Geschichte / Staatskunde, Geographie / Geologie, Bildnerisches Gestalten, Musik.
 
-Für einen Eintritt ins Ausbildungsprofil M ist in den Fächern Deutsch, Französisch und Mathematik eine Prüfung abzulegen, falls am Ende der FMSProbezeit in diesen Fächern nicht mindestens die Note 5 erreicht wurde.
-2
+<sup>2</sup> Weitere Promotionsfächer sind: Englisch in der 1. Klasse des Ausbildungsprofils S, Sport (ab dem 2. Semester der 1. Klasse), Einführung in Wirtschaft und Recht, Informatik, das Schwerpunktfach und das Ergänzungsfach. \*
 
-Für einen Eintritt ins Ausbildungsprofil N ist in Mathematik eine Prüfung
-abzulegen. Zusätzlich ist in den Fächern Deutsch und Französisch eine Prüfung abzulegen, falls am Ende der FMS-Probezeit in diesen Fächern nicht
-mindestens die Note 5 erreicht wurde.
-3
+###### § 24 Promotionsbedingungen
 
-Für einen Eintritt ins Ausbildungsprofil S ist in Latein eine Prüfung abzulegen. Zusätzlich ist in den Fächern Deutsch, Französisch und Mathematik eine Prüfung abzulegen, falls am Ende der FMS-Probezeit in diesen Fächern
-nicht mindestens die Note 5 erreicht wurde.
-4
+<sup>1</sup> Eine Schülerin oder ein Schüler der Maturitätsschule wird definitiv promoviert, wenn:
 
-In denjenigen Promotionsfächern des Zielprofils M, N oder S, in denen am
-Ende der FMS-Probezeit keine genügende Note erreicht wurde, ist ebenfalls
-eine Prüfung abzulegen.
-5
+- a) in den Promotionsfächern die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben und
+- b) \* nicht mehr als vier Noten unter 4 erteilt wurden
 
-Die Prüfungen finden vor den Sommerferien statt. Die Schulleitung legt die
-Termine fest.
-6
+<sup>2</sup> Im ersten Semester (Probezeit) und im zweiten Semester muss in den Fächern Deutsch und Mathematik zudem mindestens eine Notensumme von 7 Punkten erreicht werden. \*
 
-Die provisorische Aufnahme erfolgt, wenn die Durchschnittsnote mindestens 4 beträgt. Dabei wird in Latein die Prüfungsnote, bei den Prüfungen mit
-Vornote der Durchschnitt aus der Prüfungsnote und der Zeugnisnote am Ende der 1. FMS-Klasse, für die übrigen Promotionsfächer die Zeugnisnote am
-Ende der 1. FMS-Klasse eingesetzt.
-7
+###### § 25 Promotion, Remotion
 
-6
+<sup>1</sup> Die Promotion erfolgt aufgrund der Zeugnisnoten in den Promotionsfächern durch Beschluss der Promotionskonferenz.
 
-Kanton Schaffhausen
-§ 18
+<sup>2</sup> Die definitive Promotion erfolgt, wenn die Zeugnisnoten den ordentlichen Promotionsbedingungen genügen. Sind die Bedingungen für die definitive Promotion gemäss § 24 nicht erfüllt, wird in den ersten beiden Jahren für die Dauer eines Semesters ein Provisorium verfügt. Genügen die Leistungen auch nach Ablauf dieses Semesters nicht, erfolgt die Remotion.
 
-413.201
+<sup>3</sup> Am Ende der 3. Klasse kann aufgrund der ordentlichen Promotionsbedingungen nur eine definitive Promotion oder eine Remotion erfolgen.
 
-Provisorium
+<sup>4</sup> Das Zeugnis am Ende der 4. Klasse hat keine Promotionswirkung. Die Promotionskonferenz bestätigt die Noten auf dem Zirkularweg. \*
 
-Das Provisorium dauert ein Semester. Die Promotionskonferenz entscheidet nach den ordentlichen Promotionsbestimmungen über definitive Aufnahme oder Remotion.
-1
+<sup>5</sup> In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Schulleitung empfehlen, das Provisorium für einzelne Schülerinnen und Schüler zu verlängern. Die Schulleitung entscheidet und bestimmt die Dauer der Verlängerung. \*
 
-In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz das Provisorium für einzelne Schülerinnen und Schüler verlängern. Die Schulleitung bestimmt die Dauer der Verlängerung. *
-2
+<sup>6</sup> Eine freiwillige Repetition zählt als Remotion. \*
 
-1.4 Hospitantinnen und Hospitanten *
-§ 19
+<sup>7</sup> Wird bei Absolvierenden des Förderprogramms Sport und Kultur ein Schuljahr auf zwei Jahre aufgeteilt, so erfolgt die Promotion nach den ordentlichen Promotionsbedingungen dann, wenn das ganze Schuljahr absolviert ist. \*
 
-Hospitanten und Hospitantinnen
+###### § 26 Zwischenbericht
 
-Die Aufsichtskommission kann Schülerinnen oder Schülern, die nicht mehr
-der Schulpflicht unterstellt sind, die Aufnahme als Hospitantin bzw. Hospitant
-ermöglichen (§ 18 Abs. 1 Schuldekret).
-1
+<sup>1</sup> Die Leistungen der provisorisch promovierten Schülerinnen und Schüler sowie der Schülerinnen und Schüler in der Probezeit werden jeweils nach einem Quartal in einem schriftlichen Zwischenbericht beurteilt. \*
 
-Die Hospitantinnen und Hospitantanten sind der Schulordnung unterstellt,
-nicht aber der Promotions- und Maturitätsverordnung; sie erhalten keine
-Schulzeugnisse.
-2
+<sup>2</sup> In der 3. und 4. Klasse werden alle Schülerinnen und Schüler jeweils nach dem ersten Semester in einem schriftlichen Zwischenbericht beurteilt.
 
-§ 20 *
+###### § 27 Repetition
 
-…
+<sup>1</sup> Repetentinnen und Repetenten werden nur provisorisch in eine entsprechend tiefere Klasse aufgenommen.
 
-2 Übertritt innerhalb der Maturitätsschule
-§ 21
+###### § 28 Ausschluss
 
-Wechsel des Ausbildungsprofils oder des Schwerpunktfaches
+<sup>1</sup> Die zweite Remotion führt zum Ausschluss aus der Schule.
 
-Schülerinnen und Schüler, welche auf gleicher Stufe in ein anderes Ausbildungsprofil übertreten wollen, müssen in denjenigen Promotionsfächern,
-welche im zukünftigen Profil für sie neu sind oder wesentlich andere Anforderungen stellen, eine Prüfung ablegen. Dieselbe Regelung gilt auch für den
-Wechsel des Schwerpunktfaches.
-1
+<sup>2</sup> Das Nichtbestehen der Maturität gilt nicht als Remotion.
 
-Der Übertritt oder der Wechsel des Schwerpunktfaches ist nur auf Beginn
-eines Schulsemesters möglich, spätestens jedoch zu Beginn der 3. Klasse.
-2
+###### § 29 Bemerkungen im Zeugnis
 
-7
+<sup>1</sup> Unter der Rubrik «Bemerkungen» können im Zeugnis Eintragungen über die Absenzen und das Betragen der Schülerin oder des Schülers gemacht werden.
 
-413.201
+<sup>2</sup> Ist das Betragen einer Schülerin oder eines Schülers zu beanstanden, können im Zeugnis die Bemerkungen «Betragen nicht immer befriedigend» oder «Betragen unbefriedigend» eingetragen werden. Diese Zensuren bedürfen eines Beschlusses der Promotionskonferenz.
 
-Kanton Schaffhausen
+###### § 29a \* Ausschluss aus dem Förderprogramm Sport und Kultur
 
-Der Übertritt auf gleicher Stufe ist nur durch definitive Aufnahme möglich.
-Diese erfolgt, wenn die Schülerin oder der Schüler im bisherigen Ausbildungsprofil definitiv oder provisorisch promoviert wird und im Übertrittsverfahren die ordentlichen Promotionsbestimmungen, bezogen auf das neue
-Ausbildungsprofil, erfüllt. Dabei wird in den Prüfungsfächern die Prüfungsnote, in den übrigen Fächern die Zeugnisnote gezählt.
-3
+<sup>1</sup> Insbesondere bei ungenügenden schulischen oder sportlichen bzw. kulturellen Leistungen oder bei Verletzung von Richtlinien können Schülerinnen und Schüler aus dem Förderprogramm Sport und Kultur ausgeschlossen werden. Die Schulleitung entscheidet auf Antrag der Schulkoordinatorin bzw. des Schulkoordinators Sport und Kultur.
 
-Ein Wechsel des Schwerpunktfaches ist nur möglich, wenn die Schülerin
-oder der Schüler definitiv oder provisorisch promoviert wird und in der Prüfung im neuen Schwerpunktfach mindestens die Note 4 erreicht. Für den im
-nächsten Semester gültigen Promotionsstatus wird im Schwerpunktfach die
-Prüfungsnote eingesetzt.
-4
+<sup>2</sup> Näheres regelt die Schulleitung in einem Reglement.
 
-5
+# 4 Beurteilung der Leistungen in der Maturaarbeit, in den kantonalen Wahlfächern und in den Freifächern
 
-Über den Übertritt gemäss Abs. 1 bis 4 entscheidet die Prüfungskonferenz.
+###### § 30 \* Maturaarbeit
 
-Über den Wechsel des Schwerpunktfachs und über den Übertritt in ein
-anderes Ausbildungsprofil nach einer Remotion entscheidet die Schulleitung. *
-6
+<sup>1</sup> Die Maturaarbeit ist eine grössere, eigenständige, schriftliche oder schriftlich kommentierte Arbeit, die am Schluss mündlich präsentiert wird. \*
 
-3 Zeugnisse und Promotion
-§ 22
+<sup>1<sup>bis</sup></sup> Die Kantonsschulkonferenz erlässt Richtlinien zur Organisation und zu den Anforderungen an die Maturitätsarbeit. \*
 
-Zeugnisse, Noten
+<sup>2–4</sup> … \*
 
-Am Ende der Probezeit, am Ende jedes Schuljahres und in der Mitte der
-2. Klasse wird je ein Zeugnis ausgestellt. Schülerinnen und Schüler, die am
-Ende der 2. Klasse nur provisorisch promoviert werden konnten, erhalten
-auch in der Mitte der 3. Klasse ein Zeugnis. Das Zeugnis am Schluss der
-3. Klasse beurteilt aber in jedem Fall die Leistungen über das ganze Schuljahr. *
-1
+###### § 30a \* Unredlichkeit bei der Maturaarbeit
 
-Die Leistungen werden in ganzen und halben Noten ausgedrückt. 6 ist die
-höchste und 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leis tungen.
-2
+<sup>1</sup> Die Maturaarbeit wird zurückgewiesen, wenn ihr Inhalt ganz oder teilweise undeklariert übernommen wurde (Plagiat). Schülerinnen und Schüler, deren Maturaarbeit zurückgewiesen wird, werden nicht zur Maturitätsprüfung zugelassen. Die Maturität gilt als nicht bestanden. Die Schulleitung entscheidet nach vorgängiger Anhörung der betroffenen Person.
 
-§ 23 *
+<sup>2</sup> Das Schuljahr vor der Maturitätsprüfung sowie die Maturaarbeit sind zu wiederholen.
 
-Promotionsfächer
+###### § 31 \* Kantonale Wahlfächer
 
-Promotionsfächer sind die Grundlagenfächer, nämlich: Deutsch, Französisch, die 2. Fremdsprache (Latein oder Englisch), Mathematik, Physik, Biologie, Chemie, Geschichte / Staatskunde, Geographie / Geologie, Bildnerisches Gestalten, Musik.
-1
+<sup>1</sup> Im obligatorisch zu belegenden kantonalen Wahlfach wird im Zeugnis eine Note gesetzt.
 
-Weitere Promotionsfächer sind: Englisch in der 1. Klasse des Ausbildungsprofils S, Sport (ab dem 2. Semester der 1. Klasse), Einführung in Wirtschaft
-und Recht, Informatik, das Schwerpunktfach und das Ergänzungsfach. *
-2
+###### § 32 \* Freifächer
 
-8
+<sup>1</sup> In den sprachlichen Freifächern und im Fach Instrument werden Noten erteilt. In allen übrigen Freifächern wird der Vermerk «besucht» ins Zeugnis eingetragen.
 
-Kanton Schaffhausen
-§ 24
+# 5 Maturitätsprüfung
 
-413.201
+###### § 33 \* Zulassung
 
-Promotionsbedingungen
+<sup>1</sup> Zur Maturitätsprüfung sind diejenigen Schülerinnen und Schüler zugelassen, welche das letzte Jahr vor der Maturitätsprüfung an der Kantonsschule Schaffhausen absolviert haben.
 
-Eine Schülerin oder ein Schüler der Maturitätsschule wird definitiv promoviert, wenn:
-1
+###### § 34 \* Maturitätsprüfungskommission
 
-a)
-b) *
-§ 25
+<sup>1</sup> Die Maturitätsprüfung steht unter Aufsicht der Maturitätsprüfungskommission. Die Aufsicht beinhaltet die Überwachung des Ablaufs und der Durchführung der Maturitätsprüfung. Die Maturitätsprüfungskommission ist diesbezüglich weisungsberechtigt. Die Aufsichtsaufgabe beinhaltet insbesondere auch die Teilnahme mit beratender Stimme an der Sitzung der Maturitätsprüfungskonferenz.
 
-in den Promotionsfächern die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller
-Notenabweichungen von 4 nach oben und
-nicht mehr als vier Noten unter 4 erteilt wurden
-Promotion, Remotion
+<sup>2</sup> Dieser Kommission gehören an: Ein Mitglied des Erziehungsrates als Präsidentin bzw. Präsident, zwei Mitglieder der Aufsichtskommission, die Rektorin bzw. der Rektor und ein weiteres Mitglied der Schulleitung.
 
-Die Promotion erfolgt aufgrund der Zeugnisnoten in den Promotionsfächern
-durch Beschluss der Promotionskonferenz.
-1
+###### § 35 Maturitätsfächer
 
-Die definitive Promotion erfolgt, wenn die Zeugnisnoten den ordentlichen
-Promotionsbedingungen genügen. Sind die Bedingungen für die definitive
-Promotion gemäss § 24 nicht erfüllt, wird in den ersten beiden Jahren für die
-Dauer eines Semesters ein Provisorium verfügt. Genügen die Leistungen
-auch nach Ablauf dieses Semesters nicht, erfolgt die Remotion.
-2
+<sup>1</sup> Die Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die Maturaarbeit bilden die Maturitätsfächer. \*
 
-Am Ende der 3. Klasse kann aufgrund der ordentlichen Promotionsbedingungen nur eine definitive Promotion oder eine Remotion erfolgen.
-3
+<sup>2</sup> Grundlagenfächer sind: Deutsch, Französisch, Latein oder Englisch, Mathematik, Physik, Biologie, Chemie, Geschichte / Staatskunde, Geographie / Geologie und Bildnerisches Gestalten oder Musik. \*
 
-Das Zeugnis am Ende der 4. Klasse hat keine Promotionswirkung. Die Promotionskonferenz bestätigt die Noten auf dem Zirkularweg. *
-4
+<sup>3</sup> Das Schwerpunktfach und das Ergänzungsfach werden von den Schülerinnen oder Schülern im Rahmen der Stundentafeln frei gewählt.
 
-In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Schulleitung empfehlen, das Provisorium für einzelne Schülerinnen und Schüler zu verlängern. Die Schulleitung entscheidet und bestimmt die Dauer der Verlängerung. *
-5
+###### § 35a \* Weitere obligatorische Fächer
 
-6
+<sup>1</sup> Weitere obligatorische Fächer sind: Einführung in Wirtschaft und Recht, Informatik und Sport.
 
-Eine freiwillige Repetition zählt als Remotion. *
+###### § 36 Prüfungsfächer
 
-Wird bei Absolvierenden des Förderprogramms Sport und Kultur ein Schuljahr auf zwei Jahre aufgeteilt, so erfolgt die Promotion nach den ordentlichen
-Promotionsbedingungen dann, wenn das ganze Schuljahr absolviert ist. *
-7
+<sup>1</sup> Es wird in fünf Fächern geprüft.
 
-§ 26
+<sup>2</sup> Die vorgegebenen Prüfungsfächer sind: Deutsch, Französisch, Mathematik und das gewählte Schwerpunktfach.
 
-Zwischenbericht
+<sup>3</sup> Beim 5. Prüfungsfach kann gewählt werden zwischen dem Ergänzungsfach oder den übrigen Grundlagenfächern, die im letzten Jahr vor der Matur besucht und mindestens zwei Jahre unterrichtet worden sind.
 
-Die Leistungen der provisorisch promovierten Schülerinnen und Schüler
-werden jeweils nach einem Quartal in einem schriftlichen Zwischenbericht
-beurteilt.
-1
+<sup>4</sup> In allen fünf Prüfungsfächern wird schriftlich und mündlich geprüft.
 
-In der 3. und 4. Klasse werden alle Schülerinnen und Schüler jeweils nach
-dem ersten Semester in einem schriftlichen Zwischenbericht beurteilt.
-2
+###### § 37 \* Vorbereitung und Durchführung
 
-9
+<sup>1</sup> Die Prüfung wird in der Regel von der Lehrperson vorbereitet und abgenommen, die im letzten Schuljahr das betreffende Fach unterrichtet hat. Die prüfende Lehrperson und eine Expertin oder ein Experte beurteilen die Leistungen der Kandidatinnen und der Kandidaten gemeinsam.
 
-413.201
-§ 27
+###### § 38 Prüfungsstoff, Prüfungsdauer
 
-Kanton Schaffhausen
-Repetition
+<sup>1</sup> Die Prüfung erstreckt sich im Wesentlichen über den Unterrichtsstoff der letzten beiden Jahre.
 
-Repetentinnen und Repetenten werden nur provisorisch in eine entsprechend tiefere Klasse aufgenommen.
-1
+<sup>2</sup> Eine mündliche oder praktische Prüfung (Instrument) dauert mindestens 15 Minuten, eine schriftliche Arbeit höchstens 4 Stunden. Die Dauer wird von der Schulleitung festgelegt. \*
 
-§ 28
+###### § 39 \* Hilfsmittel
 
-Ausschluss
+<sup>1</sup> Die Rektorin bzw. der Rektor entscheidet auf Antrag der Fachlehrpersonen über die erlaubten Hilfsmittel.
 
-1
+<sup>2</sup> Die Schülerinnen und Schüler sind frühzeitig schriftlich über die erlaubten Hilfsmittel zu informieren.
 
-Die zweite Remotion führt zum Ausschluss aus der Schule.
+###### § 40 Erfahrungsnoten, Maturitätsnoten
 
-2
+<sup>1</sup> Vor Beginn der Prüfung wird für jedes Maturitätsfach aufgrund der Leistungen im letzten Ausbildungsjahr die Erfahrungsnote festgestellt. \*
 
-Das Nichtbestehen der Maturität gilt nicht als Remotion.
+<sup>2</sup> Die Maturitätsnote ergibt sich als Durchschnitt aus der Erfahrungs- und der Prüfungsnote. In Fächern, in denen nicht geprüft wird, ist die mathematisch gerundete Erfahrungsnote die Maturitätsnote. \*
 
-§ 29
+<sup>3</sup> Die Prüfungsnoten und die Maturitätsnoten werden in ganzen oder halben Zahlen ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 
-Bemerkungen im Zeugnis
+<sup>4</sup> Liegt die Maturitätsnote eines Prüfungsfaches genau in der Mitte zwischen zwei möglichen Schlussnoten, beantragt die prüfende Lehrperson in Absprache mit der Expertin bzw. dem Experten die Schlussnote bei der Maturitätsprüfungskonferenz. \*
 
-Unter der Rubrik «Bemerkungen» können im Zeugnis Eintragungen über
-die Absenzen und das Betragen der Schülerin oder des Schülers gemacht
-werden.
-1
+###### § 41 Bestehensnormen
 
-Ist das Betragen einer Schülerin oder eines Schülers zu beanstanden, können im Zeugnis die Bemerkungen «Betragen nicht immer befriedigend» oder
-«Betragen unbefriedigend» eingetragen werden. Diese Zensuren bedürfen
-eines Beschlusses der Promotionskonferenz.
-2
+<sup>1</sup> Die Maturität ist bestanden, wenn in den Maturitätsfächern: \*
 
-§ 29a *
+- a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben und
+- b) \* nicht mehr als vier Noten unter 4 erteilt wurden
 
-Ausschluss aus dem Förderprogramm Sport und Kultur
+###### § 41a \* Maturitätsprüfungskonferenz
 
-Insbesondere bei ungenügenden schulischen oder sportlichen bzw. kulturellen Leistungen oder bei Verletzung von Richtlinien können Schülerinnen
-und Schüler aus dem Förderprogramm Sport und Kultur ausgeschlossen
-werden. Die Schulleitung entscheidet auf Antrag der Schulkoordinatorin bzw.
-des Schulkoordinators Sport und Kultur.
-1
+<sup>1</sup> Die Maturitätsprüfungskonferenz besteht aus:
 
-2
+- a) einem Schulleitungsmitglied, das die Konferenz mit beratender Stimme leitet
+- b) allen prüfenden Lehrpersonen
 
-Näheres regelt die Schulleitung in einem Reglement.
+<sup>2</sup> Die Maturitätsprüfungskonferenz hat folgende Aufgaben:
 
-4 Beurteilung der Leistungen in der Maturaarbeit, in den
-kantonalen Wahlfächern und in den Freifächern
-§ 30 *
+- a) Sie entscheidet über die Notengebung in Fällen gemäss § 40 Abs. 4 dieser Verordnung
+- b) Sie entscheidet Fälle, welche die Bestehensnormen gemäss § 41 dieser Verordnung nicht erfüllen und beschliesst über die Anhebung einer Schlussnote auf Antrag der prüfenden Lehrperson des entsprechenden Fachs nach Konsultation der beteiligten Expertin bzw. des beteiligten Experten
 
-Maturaarbeit
+<sup>3</sup> Die Entscheide werden von der Sitzungsleiterin bzw. vom Sitzungsleiter im Namen der Maturitätsprüfungskonferenz unterzeichnet. Die Leiterin bzw. der Leiter der Administration schreibt das Protokoll.
 
-Die Maturaarbeit ist eine grössere, eigenständige, schriftliche oder schriftlich kommentierte Arbeit, die am Schluss mündlich präsentiert wird. *
-1
+###### § 42 \* Unredlichkeit bei der Maturitätsprüfung
 
-Die Kantonsschulkonferenz erlässt Richtlinien zur Organisation und zu
-den Anforderungen an die Maturitätsarbeit. *
-1bis
+<sup>1</sup> Unredlichkeiten, insbesondere die Mitnahme oder Verwendung unerlaubter Hilfsmittel sowie Verstösse gegen die Prüfungsanweisungen, oder der Versuch zur Begehung einer Unredlichkeit haben in der Regel den Ausschluss von der Maturitätsprüfung zur Folge. Bei Ausschluss gilt die Maturität als nicht bestanden. Die Schulleitung entscheidet nach vorgängiger Anhörung der betroffenen Person.
 
-10
+<sup>2</sup> Das Schuljahr vor der Maturitätsprüfung, die Maturaarbeit und die Maturitätsprüfung sind zu wiederholen.
 
-Kanton Schaffhausen
-2–4
+###### § 43 \* Wiederholung der Maturitätsprüfung
 
-413.201
+<sup>1</sup> Zur Erlangung des Maturitätsausweises sind zwei Versuche zulässig. Das Schuljahr vor der Maturitätsprüfung, die Maturaarbeit und die Maturitätsprüfung sind zu wiederholen.
 
-…*
+###### § 44 Maturitätsausweis
 
-§ 30a *
+<sup>1</sup> Der Maturitätsausweis enthält:
 
-Unredlichkeit bei der Maturaarbeit
+- a) die Aufschrift «Schweizerische Eidgenossenschaft» sowie den Untertitel «Kanton Schaffhausen»; darunter der Vermerk: «Maturitätsausweis, ausgestellt nach dem Erlass des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar / 17. Februar 1995»
+- b) Kantonsschule Schaffhausen
+- c) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers
+- d) die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat
+- e) die Maturitätsnoten der Maturitätsfächer nach § 35
+- f) \* das Thema und die Note der Maturaarbeit
+- g) die Note im Fach Sport
+- h) \* …
+- i) \* die Unterschrift des Rektors und des Vorstehers des Erziehungsdepartementes
 
-Die Maturaarbeit wird zurückgewiesen, wenn ihr Inhalt ganz oder teilweise
-undeklariert übernommen wurde (Plagiat). Schülerinnen und Schüler, deren
-Maturaarbeit zurückgewiesen wird, werden nicht zur Maturitätsprüfung zugelassen. Die Maturität gilt als nicht bestanden. Die Schulleitung entscheidet
-nach vorgängiger Anhörung der betroffenen Person.
-1
+# 5a Besondere Fälle \*
 
-Das Schuljahr vor der Maturitätsprüfung sowie die Maturaarbeit sind zu
-wiederholen.
-2
+###### § 44a \* Nicht geregelte Fälle
 
-§ 31 *
+<sup>1</sup> In allen nicht geregelten Fällen entscheidet die Schulleitung.
 
-Kantonale Wahlfächer
+# 6 Rekurswesen
 
-Im obligatorisch zu belegenden kantonalen Wahlfach wird im Zeugnis eine
-Note gesetzt.
-1
+###### § 45 Instanzen, Fristen, Verfahren
 
-§ 32 *
+<sup>1</sup> Gegen Entscheide der Schulleitung, der Aufnahmeprüfungskonferenz, der Promotionskonferenz und der Maturitätsprüfungskonferenz kann bei der Aufsichtskommission Rekurs erhoben werden. \*
 
-Freifächer
+<sup>2</sup> Gegen Entscheide der Aufsichtskommission kann beim Erziehungsrat Rekurs erhoben werden. \*
 
-In den sprachlichen Freifächern und im Fach Instrument werden Noten erteilt. In allen übrigen Freifächern wird der Vermerk «besucht» ins Zeugnis
-eingetragen.
-1
+<sup>3</sup> Die Frist für sämtliche Rekurse beträgt 20 Tage, sofern nicht in besonders dringlichen Fällen die anordnende Behörde die Frist abkürzt.
 
-5 Maturitätsprüfung
-§ 33 *
+<sup>4</sup> Das Verfahren richtet sich nach den Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen[^3].
 
-Zulassung
+###### § 46 Eröffnung und Rechtsmittelbelehrung
 
-Zur Maturitätsprüfung sind diejenigen Schülerinnen und Schüler zugelassen, welche das letzte Jahr vor der Maturitätsprüfung an der Kantonsschule
-Schaffhausen absolviert haben.
-1
+<sup>1</sup> Sämtliche Entscheide müssen den Betroffenen unter Bekanntgabe der Gründe mit einer Rechtsmittelbelehrung schriftlich zugestellt werden.
 
-§ 34 *
+# 7 Schlussbestimmungen
 
-Maturitätsprüfungskommission
+###### § 47 Inkraftsetzung
 
-Die Maturitätsprüfung steht unter Aufsicht der Maturitätsprüfungskommission. Die Aufsicht beinhaltet die Überwachung des Ablaufs und der Durchführung der Maturitätsprüfung. Die Maturitätsprüfungskommission ist diesbezüglich weisungsberechtigt. Die Aufsichtsaufgabe beinhaltet insbesondere
-auch die Teilnahme mit beratender Stimme an der Sitzung der Maturitätsprüfungskonferenz.
-1
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1997 in Kraft. Sie ist im Amtsblatt zu veröffentlichen[^4] und in die kantonale Gesetzessammlung aufzunehmen.
 
-11
+<sup>2</sup> Sie ersetzt:
 
-413.201
+- a) die Verordnung über Aufnahme, Zeugnisse und Promotion der Schüler der Mittelschule vom 26. Januar 1984
+- b) die Verordnung über die Maturitätsprüfung an der Kantonsschule Schaffhausen vom 26. Januar 1984
 
-Kanton Schaffhausen
+###### § 48 \* Übergangsbestimmung
 
-Dieser Kommission gehören an: Ein Mitglied des Erziehungsrates als Präsidentin bzw. Präsident, zwei Mitglieder der Aufsichtskommission, die Rektorin bzw. der Rektor und ein weiteres Mitglied der Schulleitung.
-2
+<sup>1</sup> Für Schülerinnen und Schüler, welche im Schuljahr 2008/2009 in die 1. Klasse der Maturitätsschule eintreten, gelten die am 1. August 2008 in Kraft tretenden Bestimmungen dieser Verordnung.
 
-§ 35
-
-Maturitätsfächer
-
-Die Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die
-Maturaarbeit bilden die Maturitätsfächer. *
-1
-
-Grundlagenfächer sind: Deutsch, Französisch, Latein oder Englisch, Mathematik, Physik, Biologie, Chemie, Geschichte / Staatskunde, Geographie /
-Geologie und Bildnerisches Gestalten oder Musik. *
-2
-
-Das Schwerpunktfach und das Ergänzungsfach werden von den Schülerinnen oder Schülern im Rahmen der Stundentafeln frei gewählt.
-3
-
-§ 35a *
-
-Weitere obligatorische Fächer
-
-Weitere obligatorische Fächer sind: Einführung in Wirtschaft und Recht, Informatik und Sport.
-1
-
-§ 36
-1
-
-Prüfungsfächer
-
-Es wird in fünf Fächern geprüft.
-
-Die vorgegebenen Prüfungsfächer sind: Deutsch, Französisch, Mathematik
-und das gewählte Schwerpunktfach.
-2
-
-Beim 5. Prüfungsfach kann gewählt werden zwischen dem Ergänzungsfach
-oder den übrigen Grundlagenfächern, die im letzten Jahr vor der Matur besucht und mindestens zwei Jahre unterrichtet worden sind.
-3
-
-4
-
-In allen fünf Prüfungsfächern wird schriftlich und mündlich geprüft.
-
-§ 37 *
-
-Vorbereitung und Durchführung
-
-Die Prüfung wird in der Regel von der Lehrperson vorbereitet und abgenommen, die im letzten Schuljahr das betreffende Fach unterrichtet hat. Die
-prüfende Lehrperson und eine Expertin oder ein Experte beurteilen die Leistungen der Kandidatinnen und der Kandidaten gemeinsam.
-1
-
-12
-
-Kanton Schaffhausen
-§ 38
-
-413.201
-
-Prüfungsstoff, Prüfungsdauer
-
-Die Prüfung erstreckt sich im Wesentlichen über den Unterrichtsstoff der
-letzten beiden Jahre.
-1
-
-Eine mündliche oder praktische Prüfung (Instrument) dauert mindestens
-15 Minuten, eine schriftliche Arbeit höchstens 4 Stunden. Die Dauer wird
-von der Schulleitung festgelegt. *
-2
-
-§ 39 *
-
-Hilfsmittel
-
-Die Rektorin bzw. der Rektor entscheidet auf Antrag der Fachlehrpersonen
-über die erlaubten Hilfsmittel.
-1
-
-Die Schülerinnen und Schüler sind frühzeitig schriftlich über die erlaubten
-Hilfsmittel zu informieren.
-2
-
-§ 40
-
-Erfahrungsnoten, Maturitätsnoten
-
-Vor Beginn der Prüfung wird für jedes Maturitätsfach aufgrund der Leistungen im letzten Ausbildungsjahr die Erfahrungsnote festgestellt. *
-1
-
-Die Maturitätsnote ergibt sich als Durchschnitt aus der Erfahrungs- und der
-Prüfungsnote. In Fächern, in denen nicht geprüft wird, ist die mathematisch
-gerundete Erfahrungsnote die Maturitätsnote. *
-2
-
-Die Prüfungsnoten und die Maturitätsnoten werden in ganzen oder halben
-Zahlen ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
-3
-
-Liegt die Maturitätsnote eines Prüfungsfaches genau in der Mitte zwischen
-zwei möglichen Schlussnoten, beantragt die prüfende Lehrperson in Absprache mit der Expertin bzw. dem Experten die Schlussnote bei der Maturitätsprüfungskonferenz. *
-4
-
-§ 41
-1
-
-Bestehensnormen
-
-Die Maturität ist bestanden, wenn in den Maturitätsfächern: *
-
-a)
-b) *
-
-die doppelte Summe aller Notenabweichungen von 4 nach unten
-nicht grösser ist als die Summe aller Notenabweichungen von 4 nach
-oben und
-nicht mehr als vier Noten unter 4 erteilt wurden
-
-13
-
-413.201
-§ 41a *
-1
-
-Maturitätsprüfungskonferenz
-
-Die Maturitätsprüfungskonferenz besteht aus:
-
-a)
-b)
-2
-
-Kanton Schaffhausen
-
-einem Schulleitungsmitglied, das die Konferenz mit beratender Stimme leitet
-allen prüfenden Lehrpersonen
-
-Die Maturitätsprüfungskonferenz hat folgende Aufgaben:
-
-a)
-b)
-
-Sie entscheidet über die Notengebung in Fällen gemäss § 40 Abs. 4
-dieser Verordnung
-Sie entscheidet Fälle, welche die Bestehensnormen gemäss § 41
-dieser Verordnung nicht erfüllen und beschliesst über die Anhebung
-einer Schlussnote auf Antrag der prüfenden Lehrperson des entsprechenden Fachs nach Konsultation der beteiligten Expertin bzw. des
-beteiligten Experten
-
-Die Entscheide werden von der Sitzungsleiterin bzw. vom Sitzungsleiter im
-Namen der Maturitätsprüfungskonferenz unterzeichnet. Die Leiterin bzw. der
-Leiter der Administration schreibt das Protokoll.
-3
-
-§ 42 *
-
-Unredlichkeit bei der Maturitätsprüfung
-
-Unredlichkeiten, insbesondere die Mitnahme oder Verwendung unerlaubter
-Hilfsmittel sowie Verstösse gegen die Prüfungsanweisungen, oder der Versuch zur Begehung einer Unredlichkeit haben in der Regel den Ausschluss
-von der Maturitätsprüfung zur Folge. Bei Ausschluss gilt die Maturität als
-nicht bestanden. Die Schulleitung entscheidet nach vorgängiger Anhörung
-der betroffenen Person.
-1
-
-Das Schuljahr vor der Maturitätsprüfung, die Maturaarbeit und die Maturitätsprüfung sind zu wiederholen.
-2
-
-§ 43 *
-
-Wiederholung der Maturitätsprüfung
-
-Zur Erlangung des Maturitätsausweises sind zwei Versuche zulässig. Das
-Schuljahr vor der Maturitätsprüfung, die Maturaarbeit und die Maturitätsprüfung sind zu wiederholen.
-1
-
-14
-
-Kanton Schaffhausen
-§ 44
-1
-
-413.201
-
-Maturitätsausweis
-
-Der Maturitätsausweis enthält:
-
-a)
-
-b)
-c)
-d)
-e)
-f) *
-g)
-h) *
-i) *
-
-die Aufschrift «Schweizerische Eidgenossenschaft» sowie den Untertitel «Kanton Schaffhausen»; darunter der Vermerk: «Maturitätsausweis, ausgestellt nach dem Erlass des Bundesrates und der EDK
-über die Anerkennung von gymnasialen Maturitätsausweisen vom
-16. Januar / 17. Februar 1995»
-Kantonsschule Schaffhausen
-den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der
-Inhaberin oder des Inhabers
-die Angabe der Zeit, während der die Inhaberin oder der Inhaber die
-Schule besucht hat
-die Maturitätsnoten der Maturitätsfächer nach § 35
-das Thema und die Note der Maturaarbeit
-die Note im Fach Sport
-…
-die Unterschrift des Rektors und des Vorstehers des Erziehungsdepartementes
-
-5a Besondere Fälle *
-§ 44a *
-1
-
-Nicht geregelte Fälle
-
-In allen nicht geregelten Fällen entscheidet die Schulleitung.
-
-6 Rekurswesen
-§ 45
-
-Instanzen, Fristen, Verfahren
-
-Gegen Entscheide der Schulleitung, der Aufnahmeprüfungskonferenz, der
-Promotionskonferenz und der Maturitätsprüfungskonferenz kann bei der Aufsichtskommission Rekurs erhoben werden. *
-1
-
-Gegen Entscheide der Aufsichtskommission kann beim Erziehungsrat Rekurs erhoben werden. *
-2
-
-Die Frist für sämtliche Rekurse beträgt 20 Tage, sofern nicht in besonders
-dringlichen Fällen die anordnende Behörde die Frist abkürzt.
-3
-
-15
-
-413.201
-
-Kanton Schaffhausen
-
-Das Verfahren richtet sich nach den Vorschriften des Gesetzes über den
-Rechtsschutz in Verwaltungssachen3).
-4
-
-§ 46
-
-Eröffnung und Rechtsmittelbelehrung
-
-Sämtliche Entscheide müssen den Betroffenen unter Bekanntgabe der
-Gründe mit einer Rechtsmittelbelehrung schriftlich zugestellt werden.
-1
-
-7 Schlussbestimmungen
-§ 47
-
-Inkraftsetzung
-
-Diese Verordnung tritt am 1. Januar 1997 in Kraft. Sie ist im Amtsblatt zu
-veröffentlichen4) und in die kantonale Gesetzessammlung aufzunehmen.
-1
-
-2
-
-Sie ersetzt:
-
-a)
-b)
-
-§ 48 *
-
-die Verordnung über Aufnahme, Zeugnisse und Promotion der Schüler der Mittelschule vom 26. Januar 1984
-die Verordnung über die Maturitätsprüfung an der Kantonsschule
-Schaffhausen vom 26. Januar 1984
-Übergangsbestimmung
-
-Für Schülerinnen und Schüler, welche im Schuljahr 2008/2009 in die
-1. Klasse der Maturitätsschule eintreten, gelten die am 1. August 2008 in
-Kraft tretenden Bestimmungen dieser Verordnung.
-1
-
-Für Schülerinnen und Schüler, welche im Schuljahr 2008/2009 die 2., 3.
-oder 4. Klasse der Maturitätsschule absolvieren, gelten bis und mit Abschluss der Maturitätsschule weiterhin die bis 31. Juli 2008 gültigen Bestimmungen dieser Verordnung.
-2
-
-3)
-4)
-
-16
-
-SHR 172.200.
-Amtsblatt 1996, S. 1855.
-
-413.201
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-12.12.1996
-
-01.01.1997
-
-Erlass
-
-Erstfassung
+<sup>2</sup> Für Schülerinnen und Schüler, welche im Schuljahr 2008/2009 die 2., 3. oder 4. Klasse der Maturitätsschule absolvieren, gelten bis und mit Abschluss der Maturitätsschule weiterhin die bis 31. Juli 2008 gültigen Bestimmungen dieser Verordnung.
 
 Abl. 1996, S. 1855
 
-24.10.2001
-
-01.01.2002
-
-§ 18 Abs. 2
-
-eingefügt
-
-Abl. 2001, S. 1635
-
-24.10.2001
-
-01.01.2002
-
-Titel 1.4
-
-geändert
-
-Abl. 2001, S. 1635
-
-24.10.2001
-
-01.01.2002
-
-§ 20
-
-aufgehoben
-
-Abl. 2001, S. 1635
-
-24.10.2001
-
-01.01.2002
-
-§ 22 Abs. 1
-
-geändert
-
-Abl. 2001, S. 1635
-
-24.10.2001
-
-01.01.2002
-
-§ 25 Abs. 6
-
-eingefügt
-
-Abl. 2001, S. 1635
-
-24.10.2001
-
-01.01.2002
-
-§ 40 Abs. 2
-
-geändert
-
-Abl. 2001, S. 1635
-
-24.10.2001
-
-01.01.2002
-
-Titel 5a
-
-eingefügt
-
-Abl. 2001, S. 1635
-
-24.10.2001
-
-01.01.2002
-
-§ 44a
-
-eingefügt
-
-Abl. 2001, S. 1635
-
-21.11.2001
-
-01.01.2002
-
-§ 30
-
-totalrevidiert
-
-Abl. 2001, S. 1789
-
-17.12.2003
-
-01.01.2004
-
-§ 12
-
-totalrevidiert
-
-Abl. 2003, S. 1885
-
-11.05.2005
-
-01.08.2005
-
-§8
-
-totalrevidiert
-
-Abl. 2005, S. 678
-
-11.05.2005
-
-01.08.2005
-
-§ 32
-
-totalrevidiert
-
-Abl. 2005, S. 678
-
-07.03.2007
-
-08.03.2007
-
-§ 6a
-
-eingefügt
-
-Abl. 2007, S. 399
-
-07.03.2007
-
-08.03.2007
-
-§ 25 Abs. 7
-
-eingefügt
-
-Abl. 2007, S. 399
-
-07.03.2007
-
-08.03.2007
-
-§ 29a
-
-eingefügt
-
-Abl. 2007, S. 399
-
-12.12.2007
-
-01.01.2008
-
-§ 11 Abs. 2
-
-geändert
-
-Abl. 2008, S. 29
-
-09.04.2008
-
-01.08.2008
-
-§ 17
-
-totalrevidiert
-
-Abl. 2008, S. 497
-
-09.04.2008
-
-01.08.2008
-
-§ 23
-
-totalrevidiert
-
-Abl. 2008, S. 497
-
-09.04.2008
-
-01.08.2008
-
-§ 24 Abs. 1, b)
-
-geändert
-
-Abl. 2008, S. 497
-
-09.04.2008
-
-01.08.2008
-
-§ 30 Abs. 2
-
-aufgehoben
-
-Abl. 2008, S. 497
-
-09.04.2008
-
-01.08.2008
-
-§ 35 Abs. 1
-
-geändert
-
-Abl. 2008, S. 497
-
-09.04.2008
-
-01.08.2008
-
-§ 35 Abs. 2
-
-geändert
-
-Abl. 2008, S. 497
-
-09.04.2008
-
-01.08.2008
-
-§ 35a
-
-eingefügt
-
-Abl. 2008, S. 497
-
-09.04.2008
-
-01.08.2008
-
-§ 40 Abs. 1
-
-geändert
-
-Abl. 2008, S. 497
-
-09.04.2008
-
-01.08.2008
-
-§ 41 Abs. 1
-
-geändert
-
-Abl. 2008, S. 497
-
-09.04.2008
-
-01.08.2008
-
-§ 41 Abs. 1, b)
-
-geändert
-
-Abl. 2008, S. 497
-
-09.04.2008
-
-01.08.2008
-
-§ 44 Abs. 1, f)
-
-geändert
-
-Abl. 2008, S. 497
-
-09.04.2008
-
-01.08.2008
-
-§ 48
-
-totalrevidiert
-
-Abl. 2008, S. 497
-
-22.10.2008
-
-01.08.2009
-
-§ 6b
-
-eingefügt
-
-Abl. 2008, S. 1781
-
-26.01.2011
-
-01.02.2011
-
-§ 25 Abs. 4
-
-geändert
-
-Abl. 2011, S. 147
-
-23.07.2014
-
-01.08.2014
-
-§ 44 Abs. 1, i)
-
-eingefügt
-
-Abl. 2014, S. 1130
-
-17
-
-413.201
-
-Kanton Schaffhausen
-
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-05.07.2017
-
-01.08.2018
-
-§1
-
-totalrevidiert
-
-Abl. 2017, S. 1145
-
-05.07.2017
-
-01.08.2018
-
-§ 13
-
-totalrevidiert
-
-Abl. 2017, S. 1145
-
-05.07.2017
-
-01.08.2018
-
-§ 14
-
-totalrevidiert
-
-Abl. 2017, S. 1145
-
-05.07.2017
-
-01.08.2018
-
-§ 16 Abs. 2
-
-aufgehoben
-
-Abl. 2017, S. 1145
-
-05.07.2017
-
-01.08.2018
-
-§ 17
-
-totalrevidiert
-
-Abl. 2017, S. 1145
-
-05.07.2017
-
-01.08.2018
-
-§ 18 Abs. 2
-
-geändert
-
-Abl. 2017, S. 1145
-
-07.11.2017
-
-01.08.2018
-
-§ 31
-
-totalrevidiert
-
-Abl. 2017, S. 1819
-
-07.11.2017
-
-01.08.2018
-
-§ 44 Abs. 1, h)
-
-aufgehoben
-
-Abl. 2017, S. 1819
-
-23.01.2019
-
-01.02.2020
-
-§ 7 Abs. 1
-
-geändert
-
-Abl. 2019, S. 190
-
-23.01.2019
-
-01.02.2020
-
-§ 8 Abs. 1
-
-geändert
-
-Abl. 2019, S. 190
-
-23.01.2019
-
-01.02.2020
-
-§ 11 Abs. 1
-
-geändert
-
-Abl. 2019, S. 190
-
-23.01.2019
-
-01.02.2020
-
-§ 11 Abs. 3
-
-geändert
-
-Abl. 2019, S. 190
-
-23.06.2021
-
-01.08.2022
-
-§ 23 Abs. 2
-
-geändert
-
-Abl. 2022, S. 723
-
-22.06.2022
-
-01.08.2022
-
-§ 5 Abs. 2
-
-geändert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§6
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 6a
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 12 Abs. 2
-
-geändert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 12 Abs. 4
-
-geändert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 21 Abs. 6
-
-geändert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 25 Abs. 5
-
-geändert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 29a
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 30 Abs. 1
-
-geändert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 30 Abs. 1bis
-
-eingefügt
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 30 Abs. 3
-
-aufgehoben
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 30 Abs. 4
-
-aufgehoben
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 30a
-
-eingefügt
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 33
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 34
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 37
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 38 Abs. 2
-
-geändert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 39
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 40 Abs. 4
-
-geändert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 41a
-
-eingefügt
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 42
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 43
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-18
-
-413.201
-
-Kanton Schaffhausen
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-22.06.2022
-
-01.08.2022
-
-§ 44a
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 45 Abs. 1
-
-geändert
-
-Abl. 2022, S. 1335
-
-22.06.2022
-
-01.08.2022
-
-§ 45 Abs. 2
-
-geändert
-
-Abl. 2022, S. 1335
-
-19
-
-413.201
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-12.12.1996
-
-01.01.1997
-
-Erstfassung
-
-Abl. 1996, S. 1855
-
-§1
-
-05.07.2017
-
-01.08.2018
-
-totalrevidiert
-
-Abl. 2017, S. 1145
-
-§ 5 Abs. 2
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-Abl. 2022, S. 1335
-
-§6
-
-22.06.2022
-
-01.08.2022
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-§ 6a
-
-07.03.2007
-
-08.03.2007
-
-eingefügt
-
-Abl. 2007, S. 399
-
-§ 6a
-
-22.06.2022
-
-01.08.2022
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-§ 6b
-
-22.10.2008
-
-01.08.2009
-
-eingefügt
-
-Abl. 2008, S. 1781
-
-§ 7 Abs. 1
-
-23.01.2019
-
-01.02.2020
-
-geändert
-
-Abl. 2019, S. 190
-
-§8
-
-11.05.2005
-
-01.08.2005
-
-totalrevidiert
-
-Abl. 2005, S. 678
-
-§ 8 Abs. 1
-
-23.01.2019
-
-01.02.2020
-
-geändert
-
-Abl. 2019, S. 190
-
-§ 11 Abs. 1
-
-23.01.2019
-
-01.02.2020
-
-geändert
-
-Abl. 2019, S. 190
-
-§ 11 Abs. 2
-
-12.12.2007
-
-01.01.2008
-
-geändert
-
-Abl. 2008, S. 29
-
-§ 11 Abs. 3
-
-23.01.2019
-
-01.02.2020
-
-geändert
-
-Abl. 2019, S. 190
-
-§ 12
-
-17.12.2003
-
-01.01.2004
-
-totalrevidiert
-
-Abl. 2003, S. 1885
-
-§ 12 Abs. 2
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-Abl. 2022, S. 1335
-
-§ 12 Abs. 4
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-Abl. 2022, S. 1335
-
-§ 13
-
-05.07.2017
-
-01.08.2018
-
-totalrevidiert
-
-Abl. 2017, S. 1145
-
-§ 14
-
-05.07.2017
-
-01.08.2018
-
-totalrevidiert
-
-Abl. 2017, S. 1145
-
-§ 16 Abs. 2
-
-05.07.2017
-
-01.08.2018
-
-aufgehoben
-
-Abl. 2017, S. 1145
-
-§ 17
-
-09.04.2008
-
-01.08.2008
-
-totalrevidiert
-
-Abl. 2008, S. 497
-
-§ 17
-
-05.07.2017
-
-01.08.2018
-
-totalrevidiert
-
-Abl. 2017, S. 1145
-
-§ 18 Abs. 2
-
-24.10.2001
-
-01.01.2002
-
-eingefügt
-
-Abl. 2001, S. 1635
-
-§ 18 Abs. 2
-
-05.07.2017
-
-01.08.2018
-
-geändert
-
-Abl. 2017, S. 1145
-
-Titel 1.4
-
-24.10.2001
-
-01.01.2002
-
-geändert
-
-Abl. 2001, S. 1635
-
-§ 20
-
-24.10.2001
-
-01.01.2002
-
-aufgehoben
-
-Abl. 2001, S. 1635
-
-§ 21 Abs. 6
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-Abl. 2022, S. 1335
-
-§ 22 Abs. 1
-
-24.10.2001
-
-01.01.2002
-
-geändert
-
-Abl. 2001, S. 1635
-
-§ 23
-
-09.04.2008
-
-01.08.2008
-
-totalrevidiert
-
-Abl. 2008, S. 497
-
-§ 23 Abs. 2
-
-23.06.2021
-
-01.08.2022
-
-geändert
-
-Abl. 2022, S. 723
-
-§ 24 Abs. 1, b)
-
-09.04.2008
-
-01.08.2008
-
-geändert
-
-Abl. 2008, S. 497
-
-§ 25 Abs. 4
-
-26.01.2011
-
-01.02.2011
-
-geändert
-
-Abl. 2011, S. 147
-
-§ 25 Abs. 5
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-Abl. 2022, S. 1335
-
-20
-
-413.201
-
-Kanton Schaffhausen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 25 Abs. 6
-
-24.10.2001
-
-01.01.2002
-
-eingefügt
-
-Abl. 2001, S. 1635
-
-§ 25 Abs. 7
-
-07.03.2007
-
-08.03.2007
-
-eingefügt
-
-Abl. 2007, S. 399
-
-§ 29a
-
-07.03.2007
-
-08.03.2007
-
-eingefügt
-
-Abl. 2007, S. 399
-
-§ 29a
-
-22.06.2022
-
-01.08.2022
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-§ 30
-
-21.11.2001
-
-01.01.2002
-
-totalrevidiert
-
-Abl. 2001, S. 1789
-
-§ 30 Abs. 1
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-Abl. 2022, S. 1335
-
-§ 30 Abs. 1bis
-
-22.06.2022
-
-01.08.2022
-
-eingefügt
-
-Abl. 2022, S. 1335
-
-§ 30 Abs. 2
-
-09.04.2008
-
-01.08.2008
-
-aufgehoben
-
-Abl. 2008, S. 497
-
-§ 30 Abs. 3
-
-22.06.2022
-
-01.08.2022
-
-aufgehoben
-
-Abl. 2022, S. 1335
-
-§ 30 Abs. 4
-
-22.06.2022
-
-01.08.2022
-
-aufgehoben
-
-Abl. 2022, S. 1335
-
-§ 30a
-
-22.06.2022
-
-01.08.2022
-
-eingefügt
-
-Abl. 2022, S. 1335
-
-§ 31
-
-07.11.2017
-
-01.08.2018
-
-totalrevidiert
-
-Abl. 2017, S. 1819
-
-§ 32
-
-11.05.2005
-
-01.08.2005
-
-totalrevidiert
-
-Abl. 2005, S. 678
-
-§ 33
-
-22.06.2022
-
-01.08.2022
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-§ 34
-
-22.06.2022
-
-01.08.2022
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-§ 35 Abs. 1
-
-09.04.2008
-
-01.08.2008
-
-geändert
-
-Abl. 2008, S. 497
-
-§ 35 Abs. 2
-
-09.04.2008
-
-01.08.2008
-
-geändert
-
-Abl. 2008, S. 497
-
-§ 35a
-
-09.04.2008
-
-01.08.2008
-
-eingefügt
-
-Abl. 2008, S. 497
-
-§ 37
-
-22.06.2022
-
-01.08.2022
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-§ 38 Abs. 2
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-Abl. 2022, S. 1335
-
-§ 39
-
-22.06.2022
-
-01.08.2022
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-§ 40 Abs. 1
-
-09.04.2008
-
-01.08.2008
-
-geändert
-
-Abl. 2008, S. 497
-
-§ 40 Abs. 2
-
-24.10.2001
-
-01.01.2002
-
-geändert
-
-Abl. 2001, S. 1635
-
-§ 40 Abs. 4
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-Abl. 2022, S. 1335
-
-§ 41 Abs. 1
-
-09.04.2008
-
-01.08.2008
-
-geändert
-
-Abl. 2008, S. 497
-
-§ 41 Abs. 1, b)
-
-09.04.2008
-
-01.08.2008
-
-geändert
-
-Abl. 2008, S. 497
-
-§ 41a
-
-22.06.2022
-
-01.08.2022
-
-eingefügt
-
-Abl. 2022, S. 1335
-
-§ 42
-
-22.06.2022
-
-01.08.2022
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-§ 43
-
-22.06.2022
-
-01.08.2022
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-§ 44 Abs. 1, f)
-
-09.04.2008
-
-01.08.2008
-
-geändert
-
-Abl. 2008, S. 497
-
-§ 44 Abs. 1, h)
-
-07.11.2017
-
-01.08.2018
-
-aufgehoben
-
-Abl. 2017, S. 1819
-
-§ 44 Abs. 1, i)
-
-23.07.2014
-
-01.08.2014
-
-eingefügt
-
-Abl. 2014, S. 1130
-
-Titel 5a
-
-24.10.2001
-
-01.01.2002
-
-eingefügt
-
-Abl. 2001, S. 1635
-
-§ 44a
-
-24.10.2001
-
-01.01.2002
-
-eingefügt
-
-Abl. 2001, S. 1635
-
-§ 44a
-
-22.06.2022
-
-01.08.2022
-
-totalrevidiert
-
-Abl. 2022, S. 1335
-
-21
-
-413.201
-
-Kanton Schaffhausen
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 45 Abs. 1
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-Abl. 2022, S. 1335
-
-§ 45 Abs. 2
-
-22.06.2022
-
-01.08.2022
-
-geändert
-
-Abl. 2022, S. 1335
-
-§ 48
-
-09.04.2008
-
-01.08.2008
-
-totalrevidiert
-
-Abl. 2008, S. 497
-
-22
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 12.12.1996 | 01.01.1997 | Erlass | Erstfassung | Abl. 1996, S. 1855 |
+| 24.10.2001 | 01.01.2002 | § 18 Abs. 2 | eingefügt | Abl. 2001, S. 1635 |
+| 24.10.2001 | 01.01.2002 | Titel 1.4 | geändert | Abl. 2001, S. 1635 |
+| 24.10.2001 | 01.01.2002 | § 20 | aufgehoben | Abl. 2001, S. 1635 |
+| 24.10.2001 | 01.01.2002 | § 22 Abs. 1 | geändert | Abl. 2001, S. 1635 |
+| 24.10.2001 | 01.01.2002 | § 25 Abs. 6 | eingefügt | Abl. 2001, S. 1635 |
+| 24.10.2001 | 01.01.2002 | § 40 Abs. 2 | geändert | Abl. 2001, S. 1635 |
+| 24.10.2001 | 01.01.2002 | Titel 5a | eingefügt | Abl. 2001, S. 1635 |
+| 24.10.2001 | 01.01.2002 | § 44a | eingefügt | Abl. 2001, S. 1635 |
+| 21.11.2001 | 01.01.2002 | § 30 | totalrevidiert | Abl. 2001, S. 1789 |
+| 17.12.2003 | 01.01.2004 | § 12 | totalrevidiert | Abl. 2003, S. 1885 |
+| 11.05.2005 | 01.08.2005 | § 8 | totalrevidiert | Abl. 2005, S. 678 |
+| 11.05.2005 | 01.08.2005 | § 32 | totalrevidiert | Abl. 2005, S. 678 |
+| 07.03.2007 | 08.03.2007 | § 6a | eingefügt | Abl. 2007, S. 399 |
+| 07.03.2007 | 08.03.2007 | § 25 Abs. 7 | eingefügt | Abl. 2007, S. 399 |
+| 07.03.2007 | 08.03.2007 | § 29a | eingefügt | Abl. 2007, S. 399 |
+| 12.12.2007 | 01.01.2008 | § 11 Abs. 2 | geändert | Abl. 2008, S. 29 |
+| 09.04.2008 | 01.08.2008 | § 17 | totalrevidiert | Abl. 2008, S. 497 |
+| 09.04.2008 | 01.08.2008 | § 23 | totalrevidiert | Abl. 2008, S. 497 |
+| 09.04.2008 | 01.08.2008 | § 24 Abs. 1, b) | geändert | Abl. 2008, S. 497 |
+| 09.04.2008 | 01.08.2008 | § 30 Abs. 2 | aufgehoben | Abl. 2008, S. 497 |
+| 09.04.2008 | 01.08.2008 | § 35 Abs. 1 | geändert | Abl. 2008, S. 497 |
+| 09.04.2008 | 01.08.2008 | § 35 Abs. 2 | geändert | Abl. 2008, S. 497 |
+| 09.04.2008 | 01.08.2008 | § 35a | eingefügt | Abl. 2008, S. 497 |
+| 09.04.2008 | 01.08.2008 | § 40 Abs. 1 | geändert | Abl. 2008, S. 497 |
+| 09.04.2008 | 01.08.2008 | § 41 Abs. 1 | geändert | Abl. 2008, S. 497 |
+| 09.04.2008 | 01.08.2008 | § 41 Abs. 1, b) | geändert | Abl. 2008, S. 497 |
+| 09.04.2008 | 01.08.2008 | § 44 Abs. 1, f) | geändert | Abl. 2008, S. 497 |
+| 09.04.2008 | 01.08.2008 | § 48 | totalrevidiert | Abl. 2008, S. 497 |
+| 22.10.2008 | 01.08.2009 | § 6b | eingefügt | Abl. 2008, S. 1781 |
+| 26.01.2011 | 01.02.2011 | § 25 Abs. 4 | geändert | Abl. 2011, S. 147 |
+| 23.07.2014 | 01.08.2014 | § 44 Abs. 1, i) | eingefügt | Abl. 2014, S. 1130 |
+| 05.07.2017 | 01.08.2018 | § 1 | totalrevidiert | Abl. 2017, S. 1145 |
+| 05.07.2017 | 01.08.2018 | § 13 | totalrevidiert | Abl. 2017, S. 1145 |
+| 05.07.2017 | 01.08.2018 | § 14 | totalrevidiert | Abl. 2017, S. 1145 |
+| 05.07.2017 | 01.08.2018 | § 16 Abs. 2 | aufgehoben | Abl. 2017, S. 1145 |
+| 05.07.2017 | 01.08.2018 | § 17 | totalrevidiert | Abl. 2017, S. 1145 |
+| 05.07.2017 | 01.08.2018 | § 18 Abs. 2 | geändert | Abl. 2017, S. 1145 |
+| 07.11.2017 | 01.08.2018 | § 31 | totalrevidiert | Abl. 2017, S. 1819 |
+| 07.11.2017 | 01.08.2018 | § 44 Abs. 1, h) | aufgehoben | Abl. 2017, S. 1819 |
+| 23.01.2019 | 01.02.2020 | § 7 Abs. 1 | geändert | Abl. 2019, S. 190 |
+| 23.01.2019 | 01.02.2020 | § 8 Abs. 1 | geändert | Abl. 2019, S. 190 |
+| 23.01.2019 | 01.02.2020 | § 11 Abs. 1 | geändert | Abl. 2019, S. 190 |
+| 23.01.2019 | 01.02.2020 | § 11 Abs. 3 | geändert | Abl. 2019, S. 190 |
+| 23.06.2021 | 01.08.2022 | § 23 Abs. 2 | geändert | Abl. 2022, S. 723 |
+| 22.06.2022 | 01.08.2022 | § 5 Abs. 2 | geändert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 6 | totalrevidiert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 6a | totalrevidiert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 12 Abs. 2 | geändert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 12 Abs. 4 | geändert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 21 Abs. 6 | geändert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 25 Abs. 5 | geändert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 29a | totalrevidiert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 30 Abs. 1 | geändert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 30 Abs. 1<sup>bis</sup> | eingefügt | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 30 Abs. 3 | aufgehoben | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 30 Abs. 4 | aufgehoben | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 30a | eingefügt | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 33 | totalrevidiert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 34 | totalrevidiert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 37 | totalrevidiert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 38 Abs. 2 | geändert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 39 | totalrevidiert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 40 Abs. 4 | geändert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 41a | eingefügt | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 42 | totalrevidiert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 43 | totalrevidiert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 44a | totalrevidiert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 45 Abs. 1 | geändert | Abl. 2022, S. 1335 |
+| 22.06.2022 | 01.08.2022 | § 45 Abs. 2 | geändert | Abl. 2022, S. 1335 |
+| 06.05.2026 | 01.08.2026 | § 12 Abs. 1 | geändert | 2026-13 |
+| 06.05.2026 | 01.08.2026 | § 12 Abs. 2 | aufgehoben | 2026-13 |
+| 06.05.2026 | 01.08.2026 | § 12 Abs. 5 | eingefügt | 2026-13 |
+| 06.05.2026 | 01.08.2026 | § 18 Abs. 2 | geändert | 2026-13 |
+| 06.05.2026 | 01.08.2026 | § 24 Abs. 2 | eingefügt | 2026-13 |
+| 06.05.2026 | 01.08.2026 | § 26 Abs. 1 | geändert | 2026-13 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.12.1996 | 01.01.1997 | Erstfassung | Abl. 1996, S. 1855 |
+| § 1 | 05.07.2017 | 01.08.2018 | totalrevidiert | Abl. 2017, S. 1145 |
+| § 5 Abs. 2 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
+| § 6 | 22.06.2022 | 01.08.2022 | totalrevidiert | Abl. 2022, S. 1335 |
+| § 6a | 07.03.2007 | 08.03.2007 | eingefügt | Abl. 2007, S. 399 |
+| § 6a | 22.06.2022 | 01.08.2022 | totalrevidiert | Abl. 2022, S. 1335 |
+| § 6b | 22.10.2008 | 01.08.2009 | eingefügt | Abl. 2008, S. 1781 |
+| § 7 Abs. 1 | 23.01.2019 | 01.02.2020 | geändert | Abl. 2019, S. 190 |
+| § 8 | 11.05.2005 | 01.08.2005 | totalrevidiert | Abl. 2005, S. 678 |
+| § 8 Abs. 1 | 23.01.2019 | 01.02.2020 | geändert | Abl. 2019, S. 190 |
+| § 11 Abs. 1 | 23.01.2019 | 01.02.2020 | geändert | Abl. 2019, S. 190 |
+| § 11 Abs. 2 | 12.12.2007 | 01.01.2008 | geändert | Abl. 2008, S. 29 |
+| § 11 Abs. 3 | 23.01.2019 | 01.02.2020 | geändert | Abl. 2019, S. 190 |
+| § 12 | 17.12.2003 | 01.01.2004 | totalrevidiert | Abl. 2003, S. 1885 |
+| § 12 Abs. 1 | 06.05.2026 | 01.08.2026 | geändert | 2026-13 |
+| § 12 Abs. 2 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
+| § 12 Abs. 2 | 06.05.2026 | 01.08.2026 | aufgehoben | 2026-13 |
+| § 12 Abs. 4 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
+| § 12 Abs. 5 | 06.05.2026 | 01.08.2026 | eingefügt | 2026-13 |
+| § 13 | 05.07.2017 | 01.08.2018 | totalrevidiert | Abl. 2017, S. 1145 |
+| § 14 | 05.07.2017 | 01.08.2018 | totalrevidiert | Abl. 2017, S. 1145 |
+| § 16 Abs. 2 | 05.07.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1145 |
+| § 17 | 09.04.2008 | 01.08.2008 | totalrevidiert | Abl. 2008, S. 497 |
+| § 17 | 05.07.2017 | 01.08.2018 | totalrevidiert | Abl. 2017, S. 1145 |
+| § 18 Abs. 2 | 24.10.2001 | 01.01.2002 | eingefügt | Abl. 2001, S. 1635 |
+| § 18 Abs. 2 | 05.07.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1145 |
+| § 18 Abs. 2 | 06.05.2026 | 01.08.2026 | geändert | 2026-13 |
+| Titel 1.4 | 24.10.2001 | 01.01.2002 | geändert | Abl. 2001, S. 1635 |
+| § 20 | 24.10.2001 | 01.01.2002 | aufgehoben | Abl. 2001, S. 1635 |
+| § 21 Abs. 6 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
+| § 22 Abs. 1 | 24.10.2001 | 01.01.2002 | geändert | Abl. 2001, S. 1635 |
+| § 23 | 09.04.2008 | 01.08.2008 | totalrevidiert | Abl. 2008, S. 497 |
+| § 23 Abs. 2 | 23.06.2021 | 01.08.2022 | geändert | Abl. 2022, S. 723 |
+| § 24 Abs. 1, b) | 09.04.2008 | 01.08.2008 | geändert | Abl. 2008, S. 497 |
+| § 24 Abs. 2 | 06.05.2026 | 01.08.2026 | eingefügt | 2026-13 |
+| § 25 Abs. 4 | 26.01.2011 | 01.02.2011 | geändert | Abl. 2011, S. 147 |
+| § 25 Abs. 5 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
+| § 25 Abs. 6 | 24.10.2001 | 01.01.2002 | eingefügt | Abl. 2001, S. 1635 |
+| § 25 Abs. 7 | 07.03.2007 | 08.03.2007 | eingefügt | Abl. 2007, S. 399 |
+| § 26 Abs. 1 | 06.05.2026 | 01.08.2026 | geändert | 2026-13 |
+| § 29a | 07.03.2007 | 08.03.2007 | eingefügt | Abl. 2007, S. 399 |
+| § 29a | 22.06.2022 | 01.08.2022 | totalrevidiert | Abl. 2022, S. 1335 |
+| § 30 | 21.11.2001 | 01.01.2002 | totalrevidiert | Abl. 2001, S. 1789 |
+| § 30 Abs. 1 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
+| § 30 Abs. 1<sup>bis</sup> | 22.06.2022 | 01.08.2022 | eingefügt | Abl. 2022, S. 1335 |
+| § 30 Abs. 2 | 09.04.2008 | 01.08.2008 | aufgehoben | Abl. 2008, S. 497 |
+| § 30 Abs. 3 | 22.06.2022 | 01.08.2022 | aufgehoben | Abl. 2022, S. 1335 |
+| § 30 Abs. 4 | 22.06.2022 | 01.08.2022 | aufgehoben | Abl. 2022, S. 1335 |
+| § 30a | 22.06.2022 | 01.08.2022 | eingefügt | Abl. 2022, S. 1335 |
+| § 31 | 07.11.2017 | 01.08.2018 | totalrevidiert | Abl. 2017, S. 1819 |
+| § 32 | 11.05.2005 | 01.08.2005 | totalrevidiert | Abl. 2005, S. 678 |
+| § 33 | 22.06.2022 | 01.08.2022 | totalrevidiert | Abl. 2022, S. 1335 |
+| § 34 | 22.06.2022 | 01.08.2022 | totalrevidiert | Abl. 2022, S. 1335 |
+| § 35 Abs. 1 | 09.04.2008 | 01.08.2008 | geändert | Abl. 2008, S. 497 |
+| § 35 Abs. 2 | 09.04.2008 | 01.08.2008 | geändert | Abl. 2008, S. 497 |
+| § 35a | 09.04.2008 | 01.08.2008 | eingefügt | Abl. 2008, S. 497 |
+| § 37 | 22.06.2022 | 01.08.2022 | totalrevidiert | Abl. 2022, S. 1335 |
+| § 38 Abs. 2 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
+| § 39 | 22.06.2022 | 01.08.2022 | totalrevidiert | Abl. 2022, S. 1335 |
+| § 40 Abs. 1 | 09.04.2008 | 01.08.2008 | geändert | Abl. 2008, S. 497 |
+| § 40 Abs. 2 | 24.10.2001 | 01.01.2002 | geändert | Abl. 2001, S. 1635 |
+| § 40 Abs. 4 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
+| § 41 Abs. 1 | 09.04.2008 | 01.08.2008 | geändert | Abl. 2008, S. 497 |
+| § 41 Abs. 1, b) | 09.04.2008 | 01.08.2008 | geändert | Abl. 2008, S. 497 |
+| § 41a | 22.06.2022 | 01.08.2022 | eingefügt | Abl. 2022, S. 1335 |
+| § 42 | 22.06.2022 | 01.08.2022 | totalrevidiert | Abl. 2022, S. 1335 |
+| § 43 | 22.06.2022 | 01.08.2022 | totalrevidiert | Abl. 2022, S. 1335 |
+| § 44 Abs. 1, f) | 09.04.2008 | 01.08.2008 | geändert | Abl. 2008, S. 497 |
+| § 44 Abs. 1, h) | 07.11.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1819 |
+| § 44 Abs. 1, i) | 23.07.2014 | 01.08.2014 | eingefügt | Abl. 2014, S. 1130 |
+| Titel 5a | 24.10.2001 | 01.01.2002 | eingefügt | Abl. 2001, S. 1635 |
+| § 44a | 24.10.2001 | 01.01.2002 | eingefügt | Abl. 2001, S. 1635 |
+| § 44a | 22.06.2022 | 01.08.2022 | totalrevidiert | Abl. 2022, S. 1335 |
+| § 45 Abs. 1 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
+| § 45 Abs. 2 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
+| § 48 | 09.04.2008 | 01.08.2008 | totalrevidiert | Abl. 2008, S. 497 |
+
+[^1]: SHR 410.110.
+[^2]: SHR 413.001.
+[^3]: SHR 172.200.
+[^4]: Amtsblatt 1996, S. 1855.
