@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254767/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Sekundarschule
-Vom 13. Mai 2003 (Stand 1. August 2025)
+Vom 13. Mai 2003 (Stand 1. August 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 88 Bst. f des Bildungsgesetzes vom 6. Juni 20022), *
@@ -203,10 +203,10 @@ motivierte Schülerinnen und Schüler mit entsprechendem Potential des gleichen 
 § 11b * Lektionendeputat
 1
 Der Schule steht pro Klasse ein Deputat an Lehrpersonenlektionen für den
-Unterricht einschliesslich des Wahlpflichtfachunterrichtes, des Ergänzenden
-Angebots sowie der Spezialfunktion für Klassenlehrpersonen zur Verfügung:
-a. * 1. bis 3. Klasse
-43 1/3 Lektionen;
+Unterricht einschliesslich des Wahlpflichtfachunterrichts, des ergänzenden
+Angebots sowie der Spezialfunktion für Klassenlehrpersonen zur Verfügung: *
+a. * 1.–3. Klasse
+42 1/6 Lektionen;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -214,12 +214,12 @@ GS 34.0968
 642.11
 
 5
-b. *
-c. *
 
-1. bis 3. Kleinklasse oder Mehrjahrgangskleinklasse
-39 Lektionen;
-3. Klasse für den Leistungszug A zusätzlich 1 Lektion für das Wahlpflichtfach.
+b. * 1.–3. Kleinklasse oder Mehrjahrgangskleinklasse
+37 Lektionen;
+bbis. * Fremdsprachenintegrationsklassen
+31 Lektionen;
+c. * 3. Klasse für den Leistungszug A zusätzlich 1 Lektion für das Wahlpflichtfach.
 2
 Das Amt für Volksschulen kann auf Antrag der Schulleitung für jeden Leistungszug A, E und P eines Jahrgangs ohne Parallelklasse 2 bis 4 Zusatzlektionen bewilligen.
 § 12 *
@@ -3263,6 +3263,46 @@ eingefügt
 
 GS 2024.023
 
+17.12.2024
+
+01.08.2026
+
+§ 11b Abs. 1
+
+geändert
+
+GS 2024.079
+
+17.12.2024
+
+01.08.2026
+
+§ 11b Abs. 1, Bst. a.
+
+geändert
+
+GS 2024.079
+
+17.12.2024
+
+01.08.2026
+
+§ 11b Abs. 1, Bst. b.
+
+geändert
+
+GS 2024.079
+
+17.12.2024
+
+01.08.2026
+
+§ 11b Abs. 1, Bst. bbis.
+
+eingefügt
+
+GS 2024.079
+
 17.06.2025
 
 01.08.2025
@@ -3282,6 +3322,16 @@ GS 2025.027
 eingefügt
 
 GS 2025.027
+
+13.01.2026
+
+01.08.2026
+
+§ 11b Abs. 1, Bst. a.
+
+geändert
+
+2026.033
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3779,7 +3829,47 @@ eingefügt
 
 GS 2017.029
 
+§ 11b Abs. 1
+
+17.12.2024
+
+01.08.2026
+
+geändert
+
+GS 2024.079
+
 § 11b Abs. 1, Bst. a.
+
+07.12.2021
+
+01.08.2022
+
+geändert
+
+GS 2021.111
+
+§ 11b Abs. 1, Bst. a.
+
+17.12.2024
+
+01.08.2026
+
+geändert
+
+GS 2024.079
+
+§ 11b Abs. 1, Bst. a.
+
+13.01.2026
+
+01.08.2026
+
+geändert
+
+2026.033
+
+§ 11b Abs. 1, Bst. b.
 
 07.12.2021
 
@@ -3791,13 +3881,23 @@ GS 2021.111
 
 § 11b Abs. 1, Bst. b.
 
-07.12.2021
+17.12.2024
 
-01.08.2022
+01.08.2026
 
 geändert
 
-GS 2021.111
+GS 2024.079
+
+§ 11b Abs. 1, Bst. bbis.
+
+17.12.2024
+
+01.08.2026
+
+eingefügt
+
+GS 2024.079
 
 § 11b Abs. 1, Bst. c.
 
@@ -4059,6 +4159,23 @@ aufgehoben
 
 GS 2021.058
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+30
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 19
 
 22.06.2021
@@ -4108,23 +4225,6 @@ GS 35.863
 aufgehoben
 
 GS 2021.058
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-30
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Titel 3.4
 
@@ -4486,6 +4586,23 @@ eingefügt
 
 GS 2024.003
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+31
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 31a
 
 19.12.2023
@@ -4535,23 +4652,6 @@ GS 2024.003
 aufgehoben
 
 GS 2024.003
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-31
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 33
 
@@ -4913,6 +5013,23 @@ eingefügt
 
 GS 2024.003
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+32
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 46 Abs. 3
 
 19.12.2023
@@ -4962,23 +5079,6 @@ GS 2024.003
 aufgehoben
 
 GS 2024.003
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-32
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 46 Abs. 5
 
@@ -5340,6 +5440,23 @@ aufgehoben
 
 GS 2024.003
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+33
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 53a Abs. 1
 
 04.12.2012
@@ -5389,23 +5506,6 @@ GS 36.763
 geändert
 
 GS 2024.003
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-33
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 53c Abs. 2
 
