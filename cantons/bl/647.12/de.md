@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/252284/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Schulleitung und die Schulsekretariate *
-Vom 13. Mai 2003 (Stand 1. August 2024)
+Vom 13. Mai 2003 (Stand 1. August 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -343,24 +343,27 @@ Den Schulen der Sekundarstufe I stehen für Schulleitungsaufgaben folgende
 Stellenprozente zur Verfügung:
 a. * Birsfelden und Reigoldswil
 je 135 %;
-b. * Aesch, Frenkendorf und Waldenburgertal
+b. * Aesch und Waldenburgertal
 je 170 %;
-c. * Gelterkinden, Oberwil, Pratteln, Reinach und Therwil
+c. * Frenkendorf, Gelterkinden, Oberwil, Pratteln, Reinach und
+Therwil
 je 200 %;
-*
-d.
-Laufen-Zwingen
+d. * Laufen-Zwingen
 210 %;
-e. * Allschwil, Binningen und Muttenz
+*
+e.
+Binningen und Muttenz
 je 225 %;
 f. * Arlesheim-Münchenstein
 235 %;
-*
-g.
-Sissach
+g. * Allschwil
 255 %;
-h. * Liestal
-295 %.
+gbis. * Sissach
+285 %;
+*
+h.
+Liestal
+315 %.
 1bis
 Die Stelle der Rektorin oder des Rektors ist mit mindestens 60 % und maximal 100 % zu besetzen. Bei Co-Rektoraten können maximal 100 Stellenprozente auf die Funktion des Co-Rektorats aufgeteilt werden. Zusätzliche Anstellungsprozente als Konrektorin oder Konrektor im Rahmen der verfügbaren
 Stellenprozente für die Schulleitung sind möglich. *
@@ -407,28 +410,32 @@ Stellenplan
 Den Schulen der Sekundarstufe II stehen für Schulleitungsaufgaben folgende
 Stellenprozente zur Verfügung:
 a. * Berufsfachschulen Gesundheit Baselland
-240 %;
+340 %;
 bis *
 a . Berufsbildungszentrum Baselland
 480 %;
 b. * Berufsbildungszentrum Baselland für die Führung der Höheren Fachschule für Informations- und Kommunikationstechnologie (hf ict)
 30 %;
+*
 c.
-Gymnasien Muttenz, Münchenstein, Oberwil
-je 295 %;
+Gymnasium Muttenz
+295 %;
+cbis. * Gymnasien Münchenstein und Oberwil
+je 315 %;
 d.
 Gymnasium Liestal
 365 %;
 e.
 Gymnasium Laufental-Thierstein
 225 %;
-f. * Hauptabteilung Berufs- und Mittelschulen der Dienststelle
+*
+f.
+Hauptabteilung Berufs- und Mittelschulen der Dienststelle
 BMH für die besonderen Schulleitungsaufgaben
 100 %.
 1bis
 Die Stelle der Rektorin oder des Rektors ist mit mindestens 60 % und maximal 100 % zu besetzen. Bei Co-Rektoraten können maximal 100 Stellenprozente auf die Funktion des Co-Rektorats aufgeteilt werden. Zusätzliche Anstellungsprozente als Konrektorin oder Konrektor im Rahmen der verfügbaren
 Stellenprozente für die Schulleitung sind möglich. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -447,6 +454,11 @@ Für die Schulleitungskonferenzen der Sekundarstufe II stehen insgesamt 50
 Stellenprozente zur Verfügung. Davon entfallen 30 Stellenprozente auf den
 Vorstand der Schulleitungskonferenz der Gymnasien und 20 Stellenprozente
 auf die Schulleitungskonferenz der Berufsfachschulen. *
+3
+Die Leitungszeit wird alle 4 Jahre durch die Dienststelle BMH überprüft und
+bei Bedarf angepasst. *
+4
+Die Schulleitungsaufgaben werden spätestens alle 4 Jahre durch die Dienststelle BMH überprüft. *
 1ter
 
 § 17 *
@@ -706,20 +718,23 @@ Die Bildungs-, Kultur- und Sportdirektion nimmt die Einreihung in das Lohnband u
 Den Schulen der Sekundarstufe I stehen für Schulsekretariatsaufgaben folgende Stellenprozente zur Verfügung: *
 a. * Birsfelden und Reigoldswil
 je 60 %;
-b. * Aesch, Frenkendorf und Waldenburgertal
+b. * Aesch und Waldenburgertal
 je 80 %;
-c. * Gelterkinden, Oberwil, Pratteln, Reinach und Therwil
+c. * Frenkendorf, Gelterkinden, Oberwil, Pratteln, Reinach und
+Therwil
 je 110 %;
-d. * Allschwil, Binningen, Laufen-Zwingen und Muttenz
+d. * Binningen, Laufen-Zwingen und Muttenz
 je 120 %;
-*
-e.
-Arlesheim-Münchenstein
+e. * Arlesheim-Münchenstein
 130 %;
-f. * Sissach
+*
+f.
+Allschwil
 140 %;
-g. * Liestal
-160 %.
+g. * Sissach
+160 %;
+h. * Liestal
+180 %.
 2
 …*
 3
@@ -741,15 +756,6 @@ Schulleitung bei der zuständigen Dienststelle der BKSD die Schulleitungszeit in
 Sekretariatszeit umgewandelt werden. Der Umrechnungsfaktor erschliesst sich
 aus der Lohnbanddifferenz zwischen Schulleitung und Sekretariat. Die Umwandlung ist immer befristet und bedarf einer schriftlichen Anzeige mit Begründung an die Abteilung Personal der BKSD. *
 
-8 Schlussbestimmungen *
-§ 33
-Aufhebung bisherigen Rechts
-1
-Mit dieser Verordnung werden aufgehoben:
-a.
-Verordnung vom 17. Juli 20014) über die zeitliche und finanzielle Abgeltung der Tätigkeit als Mitglied einer Schulleitung im Volksschulbereich;
-4) GS 34.232
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -758,16 +764,22 @@ GS 34.1027
 
 647.12
 
+8 Schlussbestimmungen *
+§ 33
+Aufhebung bisherigen Rechts
+1
+Mit dieser Verordnung werden aufgehoben:
+a.
+Verordnung vom 17. Juli 20014) über die zeitliche und finanzielle Abgeltung der Tätigkeit als Mitglied einer Schulleitung im Volksschulbereich;
 b.
-
 Regierungsratsverordnung vom 2. Dezember 19805) über die Pflichten
 und Rechte der Schulleiter an den Volksschulen.
-
 § 34
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
+4) GS 34.232
 5) GS 27.615
 
 * Änderungstabellen am Schluss des Erlasses
@@ -3224,6 +3236,86 @@ geändert
 
 GS 2024.003
 
+09.12.2025
+
+01.08.2026
+
+§ 13a Abs. 1, Bst. b.
+
+geändert
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 13a Abs. 1, Bst. c.
+
+geändert
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 13a Abs. 1, Bst. e.
+
+geändert
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 13a Abs. 1, Bst. g.
+
+geändert
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 13a Abs. 1, Bst. gbis.
+
+eingefügt
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 13a Abs. 1, Bst. h.
+
+geändert
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 16 Abs. 1, Bst. a.
+
+geändert
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 16 Abs. 1, Bst. c.
+
+geändert
+
+GS 2025.069
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -3231,6 +3323,113 @@ GS 34.1027
 647.12
 
 22
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+09.12.2025
+
+01.08.2026
+
+§ 16 Abs. 1, Bst. cbis.
+
+eingefügt
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 16 Abs. 3
+
+eingefügt
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 16 Abs. 4
+
+eingefügt
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 32d Abs. 1, Bst. b.
+
+geändert
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 32d Abs. 1, Bst. c.
+
+geändert
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 32d Abs. 1, Bst. d.
+
+geändert
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 32d Abs. 1, Bst. f.
+
+geändert
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 32d Abs. 1, Bst. g.
+
+geändert
+
+GS 2025.069
+
+09.12.2025
+
+01.08.2026
+
+§ 32d Abs. 1, Bst. h.
+
+eingefügt
+
+GS 2025.069
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+23
 
 Änderungstabelle - Nach Paragraf
 Element
@@ -3629,7 +3828,7 @@ GS 34.1027
 
 647.12
 
-23
+24
 Element
 
 Beschlussdatum
@@ -4056,7 +4255,7 @@ GS 34.1027
 
 647.12
 
-24
+25
 Element
 
 Beschlussdatum
@@ -4297,6 +4496,16 @@ geändert
 
 GS 2022.015
 
+§ 13a Abs. 1, Bst. b.
+
+09.12.2025
+
+01.08.2026
+
+geändert
+
+GS 2025.069
+
 § 13a Abs. 1, Bst. c.
 
 18.01.2022
@@ -4306,6 +4515,16 @@ GS 2022.015
 geändert
 
 GS 2022.015
+
+§ 13a Abs. 1, Bst. c.
+
+09.12.2025
+
+01.08.2026
+
+geändert
+
+GS 2025.069
 
 § 13a Abs. 1, Bst. d.
 
@@ -4327,6 +4546,16 @@ geändert
 
 GS 2022.015
 
+§ 13a Abs. 1, Bst. e.
+
+09.12.2025
+
+01.08.2026
+
+geändert
+
+GS 2025.069
+
 § 13a Abs. 1, Bst. f.
 
 18.01.2022
@@ -4347,6 +4576,26 @@ eingefügt
 
 GS 2022.015
 
+§ 13a Abs. 1, Bst. g.
+
+09.12.2025
+
+01.08.2026
+
+geändert
+
+GS 2025.069
+
+§ 13a Abs. 1, Bst. gbis.
+
+09.12.2025
+
+01.08.2026
+
+eingefügt
+
+GS 2025.069
+
 § 13a Abs. 1, Bst. h.
 
 18.01.2022
@@ -4356,6 +4605,16 @@ GS 2022.015
 eingefügt
 
 GS 2022.015
+
+§ 13a Abs. 1, Bst. h.
+
+09.12.2025
+
+01.08.2026
+
+geändert
+
+GS 2025.069
 
 § 13a Abs. 1bis
 
@@ -4417,6 +4676,23 @@ eingefügt
 
 GS 2022.015
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+26
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 13a Abs. 5
 
 18.01.2022
@@ -4476,23 +4752,6 @@ GS 2020.087
 geändert
 
 GS 2020.087
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-25
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 14
 
@@ -4574,6 +4833,16 @@ geändert
 
 GS 2024.003
 
+§ 16 Abs. 1, Bst. a.
+
+09.12.2025
+
+01.08.2026
+
+geändert
+
+GS 2025.069
+
 § 16 Abs. 1, Bst. abis.
 
 03.12.2019
@@ -4593,6 +4862,26 @@ GS 2019.073
 geändert
 
 GS 2019.073
+
+§ 16 Abs. 1, Bst. c.
+
+09.12.2025
+
+01.08.2026
+
+geändert
+
+GS 2025.069
+
+§ 16 Abs. 1, Bst. cbis.
+
+09.12.2025
+
+01.08.2026
+
+eingefügt
+
+GS 2025.069
 
 § 16 Abs. 1, Bst. f.
 
@@ -4663,6 +4952,26 @@ GS 2021.118
 geändert
 
 GS 2024.003
+
+§ 16 Abs. 3
+
+09.12.2025
+
+01.08.2026
+
+eingefügt
+
+GS 2025.069
+
+§ 16 Abs. 4
+
+09.12.2025
+
+01.08.2026
+
+eingefügt
+
+GS 2025.069
 
 § 17
 
@@ -4794,6 +5103,23 @@ aufgehoben
 
 GS 2024.003
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+27
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 20 Abs. 1, Bst. h.
 
 19.12.2023
@@ -4903,23 +5229,6 @@ Titel 6.2
 aufgehoben
 
 GS 2024.003
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-26
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 26
 
@@ -5221,6 +5530,23 @@ Titel geändert
 
 GS 2017.025
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+28
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 32b Abs. 1
 
 13.11.2012
@@ -5331,23 +5657,6 @@ eingefügt
 
 GS 37.21
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-27
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 32d
 
 04.04.2017
@@ -5438,6 +5747,16 @@ geändert
 
 GS 2023.006
 
+§ 32d Abs. 1, Bst. b.
+
+09.12.2025
+
+01.08.2026
+
+geändert
+
+GS 2025.069
+
 § 32d Abs. 1, Bst. c.
 
 04.04.2017
@@ -5468,6 +5787,16 @@ geändert
 
 GS 2023.006
 
+§ 32d Abs. 1, Bst. c.
+
+09.12.2025
+
+01.08.2026
+
+geändert
+
+GS 2025.069
+
 § 32d Abs. 1, Bst. d.
 
 04.04.2017
@@ -5497,6 +5826,16 @@ GS 2022.015
 geändert
 
 GS 2023.006
+
+§ 32d Abs. 1, Bst. d.
+
+09.12.2025
+
+01.08.2026
+
+geändert
+
+GS 2025.069
 
 § 32d Abs. 1, Bst. e.
 
@@ -5557,6 +5896,16 @@ GS 2022.015
 geändert
 
 GS 2023.006
+
+§ 32d Abs. 1, Bst. f.
+
+09.12.2025
+
+01.08.2026
+
+geändert
+
+GS 2025.069
 
 § 32d Abs. 1, Bst. g.
 
@@ -5567,6 +5916,26 @@ GS 2023.006
 eingefügt
 
 GS 2023.006
+
+§ 32d Abs. 1, Bst. g.
+
+09.12.2025
+
+01.08.2026
+
+geändert
+
+GS 2025.069
+
+§ 32d Abs. 1, Bst. h.
+
+09.12.2025
+
+01.08.2026
+
+eingefügt
+
+GS 2025.069
 
 § 32d Abs. 2
 
@@ -5587,6 +5956,23 @@ GS 2017.025
 aufgehoben
 
 GS 2017.025
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+29
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 32d Abs. 4
 
