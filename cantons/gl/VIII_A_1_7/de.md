@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/1/7"
 title: "Verordnung über die Ausbildungspflicht im Bereich der Pflege"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/1/7/versions/2486/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/1/7/versions/2651/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34692"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Ausbildungspflicht im Bereich der Pflege
 
 (Ausbildungspflichtverordnung, APV)
 
-Vom 20.02.2024 (Stand 01.07.2024)
+Vom 20.02.2024 (Stand 01.08.2026)
 
 Der Regierungsrat,
 
@@ -83,6 +83,8 @@ erlässt:
 
 <sup>6</sup> Für die Berechnung wird auf den Durchschnittswert aus zwölf Monatswerten des Vorjahres (Juli bis Juni) abgestellt.
 
+<sup>7</sup> Bei einer wesentlichen Reduktion der relevanten Vollzeitäquivalente kann auf Antrag der Einrichtung auf die aktuellen Werte abgestellt werden. \*
+
 ###### Art. 7 Standardwerte
 
 <sup>1</sup> Die Standardwerte werden einheitlich für alle Einrichtungen verbindlich pro Vollzeitäquivalent festgelegt. Die Standardwerte bezeichnen den Bedarf an Ausbildungsplätzen pro Vollzeitäquivalent.
@@ -136,7 +138,7 @@ erlässt:
 
 <sup>3</sup> Bei einem Ausbildungsabbruch innerhalb eines Schuljahres werden die Ausbildungsplätze ganz angerechnet, sofern der Abbruch erst nach sieben ganzen Monaten Ausbildung während des Schuljahres erfolgte. Bei Abbrüchen innerhalb der ersten sechs Monate wird der Platz hälftig angerechnet.
 
-<sup>4</sup> Bildet eine Einrichtung in einer Qualifikationsstufe mehr aus, als sie verpflichtet wäre, werden ihr Ausbildungsplätze vollumfänglich angerechnet, sofern sie die verpflichteten Ausbildungsplätze auf der jeweiligen Qualifikationsstufe nicht um mehr als 30 Prozent überschreitet. Zusätzliche Ausbildungsplätze werden nur hälftig angerechnet.
+<sup>4</sup> Bildet eine Einrichtung in einer Qualifikationsstufe mehr aus, als sie verpflichtet wäre, werden ihr Ausbildungsplätze vollumfänglich angerechnet, sofern sie die verpflichteten Ausbildungsplätze auf der jeweiligen Qualifikationsstufe nicht um mehr als 40 Prozent überschreitet. Zusätzliche Ausbildungsplätze werden nur hälftig angerechnet. \*
 
 ###### Art. 13 Berechnung
 
@@ -189,12 +191,16 @@ SBE 2024 11
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.02.2024 | 01.07.2024 | Erlass | Erstfassung | SBE 2024 11 |
+| 23.06.2026 | 01.08.2026 | Art. 6 Abs. 7 | eingefügt | SBE 2026 23 |
+| 23.06.2026 | 01.08.2026 | Art. 12 Abs. 4 | geändert | SBE 2026 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.02.2024 | 01.07.2024 | Erstfassung | SBE 2024 11 |
+| Art. 6 Abs. 7 | 23.06.2026 | 01.08.2026 | eingefügt | SBE 2026 23 |
+| Art. 12 Abs. 4 | 23.06.2026 | 01.08.2026 | geändert | SBE 2026 23 |
 
 [^1]: GS VIII A/1/5
 [^2]: GS VIII A/1/1
