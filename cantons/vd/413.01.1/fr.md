@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "413.01.1"
 title: "RÈGLEMENT d'application de la loi du 9 juin 2009 sur la formation professionnelle"
 lang: "fr"
-version: "2016-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6349a8c6-d562-4712-92b4-42f671adc062/html"
+version: "2026-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/413.01.1?id=abca1d40-c011-46fe-8d74-0256215b72f1"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19342"
 format: "portal-html"
 ---
@@ -49,6 +49,8 @@ arrête
 - e. un représentant des Ecoles supérieures ;
 - f. deux directeurs d'établissements d'enseignement postobligatoire ;
 - g. deux enseignants, membres de la Conférence cantonale des présidents au sens de l'article 40 du présent règlement.
+- h. un représentant du service en charge de l'enseignement obligatoire.
+- i. un représentant du conseil de la fondation pour la formation professionnelle.
 
 ###### Art. 3 c) Désignation et organisation
 
@@ -110,7 +112,7 @@ arrête
 
 ###### Art. 11 Matériel de travail[^5]
 
-<sup>1</sup> L'entreprise formatrice met à la disposition de l'apprenti le matériel nécessaire à l'exercice de la profession.
+<sup>1</sup> L'entreprise formatrice met gratuitement à la disposition de l'apprenti le matériel nécessaire à l'exercice de la profession.
 
 ###### Art. 12 Participation aux cours obligatoires et aux examens
 
@@ -131,6 +133,8 @@ arrête
 ###### Art. 15 Fréquentation des cours en cas de rupture du contrat d'apprentissage[^6]
 
 <sup>1</sup> En cas de rupture du contrat d'apprentissage, l'apprenti dispose d'un délai de trois mois pour retrouver une nouvelle place d'apprentissage. Durant cette période, il est autorisé à suivre les cours à l'école professionnelle.
+
+<sup>1bis</sup> En principe, cette mesure ne peut être appliquée qu'une seule fois au cours de la formation.
 
 <sup>2</sup> Le département statue sur les cas particuliers.
 
@@ -427,25 +431,25 @@ arrête
 
 <sup>1</sup> Le département veille à ce que les personnes souffrant d'un handicap puissent être intégrées au sein de la formation professionnelle.
 
-###### Art. 55 Mesure prise durant la formation en cas de problème de santé ou de handicap (art. 62 al. 5 LVLFPr)[^10]
+###### Art. 55 Mesure prise durant la formation et lors des procédures de qualification en cas de problème de santé ou de handicap (art. 62 al. 5 LVLFPr)[^10]
 
-<sup>1</sup> L'apprenti qui désire bénéficier de mesures particulières en raison d'un problème de santé ou d'un handicap pendant les travaux écrits ou oraux, et lors des procédures de qualification dont l'organisation incombe aux établissements, en informe le directeur qui statue sur la demande.
+<sup>1</sup> L'apprenti qui désire bénéficier de mesures particulières en raison d'un problème de santé ou d'un handicap pendant sa formation et lors des procédures de qualification dépose une demande selon la procédure prévue par le département, lequel statue sur sa demande.
 
-<sup>2</sup> Le directeur peut, le cas échéant, demander l'avis de l'infirmier scolaire ou du médecin-conseil.
+<sup>2</sup> ...
 
 <sup>3</sup> Selon le type de demande, l'apprenti peut être astreint à des tests ou bilans spécifiques effectués par un spécialiste.
 
 <sup>4</sup> Les mesures particulières peuvent consister en moyens auxiliaires ou supplément de temps.
 
-###### Art. 56 Mesure prise lors des procédures de qualification en cas de problème de santé ou de handicap (art. 62 al. 5 LVLFPr)[^11]
+###### Art. 56 ...[^11]
 
-<sup>1</sup> Pour les procédures de qualification organisées par le département, ce dernier se prononce sur les demandes de moyens auxiliaires spécifiques ou de supplément de temps d'un candidat.
+<sup>1</sup> ...
 
-<sup>2</sup> L'établissement informe les candidats aux procédures de qualification de l'obligation d'annoncer l'existence d'un handicap pouvant affecter le déroulement de celles-ci.
+<sup>2</sup> ...
 
-<sup>3</sup> Les demandes motivées, accompagnées d'un certificat médical, sont remises au directeur qui les transmet au département.
+<sup>3</sup> ...
 
-<sup>4</sup> Le département consulte le cas échéant le médecin-conseil.
+<sup>4</sup> ...
 
 #### Sous-section IV Fréquentation des cours
 
@@ -531,7 +535,7 @@ arrête
 
 ###### Art. 69 Inscription[^13]
 
-<sup>1</sup> Les délais et les modalités d'inscription sont annoncés dans la "Feuille des avis officiels du Canton de Vaud" et sur le site internet du département.
+<sup>1</sup> Les délais et les modalités d'inscription sont annoncés sur le site internet du département.
 
 <sup>2</sup> Le département fixe le montant d'une éventuelle taxe d'inscription.
 
@@ -587,9 +591,9 @@ arrête
 
 ###### Art. 77 Promotion provisoire[^14]
 
-<sup>1</sup> L'apprenti qui ne remplit pas les conditions de promotion peut, s'il s'agit d'un cas limite ou qu'il fait valoir des circonstances particulières, être promu à titre provisoire par le directeur, sur préavis de la Conférence du corps enseignant, dans le cadre fixé par le département. Il ne peut être promu à titre provisoire qu'une seule fois au cours de sa formation.
+<sup>1</sup> L'apprenti qui ne remplit pas les conditions de promotion peut être promu à titre provisoire par le directeur, sur préavis de la Conférence du corps enseignant, dans le cadre fixé par le département. Il ne peut être promu à titre provisoire qu'une seule fois au cours de sa formation.
 
-<sup>2</sup> Un apprenti promu provisoirement doit obtenir un bulletin suffisant au semestre suivant, faute de quoi il n'est pas autorisé à continuer sa classe. Les cas limites et les circonstances particulières sont appréciés par le directeur, sur préavis de la Conférence du corps enseignant, dans le cadre fixé par le département.
+<sup>2</sup> Un apprenti promu provisoirement doit obtenir un bulletin suffisant au semestre suivant, faute de quoi il n'est pas autorisé à continuer sa classe.
 
 <sup>3</sup> …
 
@@ -597,7 +601,7 @@ arrête
 
 <sup>1</sup> L'apprenti a droit à un seul redoublement durant sa formation.
 
-<sup>2</sup> Un apprenti qui redouble doit obtenir un bulletin suffisant au premier semestre de l'année répétée, faute de quoi il n'est pas autorisé à continuer sa classe. Les cas limites et les circonstances particulières sont appréciés par le directeur, sur préavis de la Conférence du corps enseignant, dans le cadre fixé par le département.
+<sup>2</sup> Un apprenti qui redouble doit obtenir un bulletin suffisant au premier semestre de l'année répétée, faute de quoi il n'est pas autorisé à continuer sa classe.
 
 ## Chapitre IV Cours interentreprises
 
@@ -667,16 +671,16 @@ arrête
 
 <sup>2</sup> Tous les apprentis sont automatiquement inscrits aux procédures de qualification à moins qu'ils y renoncent expressément dans les délais impartis par le département.
 
-###### Art. 91 Cas limites et circonstances particulières[^16]
+###### Art. 91 ...[^16]
 
-<sup>1</sup> Le Conseil de direction apprécie, pour ce qui concerne la partie scolaire, les cas limites et les circonstances particulières, dans le cadre fixé par le département.
+<sup>1</sup> ...
 
 ###### Art. 92 Session supplémentaire d'examens[^17]
 
-<sup>1</sup> Une session supplémentaire a lieu dans un délai fixé par le département. Elle est réservée :
+<sup>1</sup> Une session supplémentaire peut avoir lieu dans un délai fixé par le département. Elle est réservée
 
 - a. aux apprentis qui, pour de justes motifs, n'ont pas pu se présenter à la session ordinaire ;
-- b. aux apprentis qui sont en échec à la seule partie scolaire des examens finals d'apprentissage.
+- b. ...
 
 <sup>2</sup> Le département se détermine sur les justes motifs invoqués.
 
@@ -688,7 +692,7 @@ arrête
 
 ###### Art. 94 Candidats des écoles privées accréditées[^19]
 
-<sup>1</sup> Les notes d'école attribuées par les écoles privées accréditées non subventionnées ne sont pas prises en considération lors des procédures de qualification standard.
+<sup>1</sup> Les notes d'école attribuées par les écoles privées accréditées non subventionnées sont prises en considération lors des procédures de qualification standard à condition que les exigences des art. 61 à 63 du présent règlement soient appliquées par l'école.
 
 ###### Art. 95 Absence de longue durée
 
@@ -698,9 +702,9 @@ arrête
 
 <sup>1</sup> Une absence à la procédure de qualification dont le motif n'est pas reconnu valable conduit, en principe, à l'attribution de la note 1 à l'épreuve manquée.
 
-###### Art. 97 Examens avancés[^20]
+###### Art. 97 ...[^20]
 
-<sup>1</sup> L'examen relatif à un domaine de qualification ou un examen partiel peut être organisé de manière anticipée durant la formation.
+<sup>1</sup> ...
 
 ###### Art. 98 Commissions de qualification
 
@@ -792,7 +796,7 @@ arrête
 
 <sup>1</sup> La présente section précise les règles relatives aux formations menant à la maturité professionnelle dans les écoles professionnelles ou de métiers.
 
-<sup>2</sup> Les formations menant à la maturité professionnelle dispensées en Ecole de culture générale et de commerce sont précisées par le règlement des gymnases[^25].
+<sup>2</sup> ...
 
 ###### Art. 111 Organisation
 
@@ -802,31 +806,32 @@ arrête
 
 <sup>3</sup> Les cours préparant à la maturité professionnelle selon le modèle "post-CFC" à temps partiel peuvent être organisés sur une durée plus longue.
 
-###### Art. 112 a) Admission modèle "intégré"[^26]
+###### Art. 112 a) Admission modèle "intégré"[^25]
 
-<sup>1</sup> Sont admissibles en écoles de maturité professionnelle du modèle "intégré" les candidats qui remplissent, à la fin de la scolarité obligatoire, les conditions requises pour l'admission à l'école de maturité ou de culture générale et de commerce, en application du règlement des gymnases[^25].
+<sup>1</sup> Sont admissibles en écoles de maturité professionnelle du modèle "intégré" les candidats qui remplissent, à la fin de la scolarité obligatoire, les conditions requises pour l'admission à l'école de maturité ou de culture générale, en application du règlement des gymnases.
 
 <sup>2</sup> Sont également admissibles :
 
-- a. les candidats qui ont réussi l'examen d'admission en école de maturité ou en école de culture générale et de commerce ;
+- a. les candidats qui ont réussi l'examen d'admission en école de maturité ou en école de culture générale.
 - b. les candidats qui remplissent les conditions d'admission et dont la candidature a été retenue à l'issue de la procédure d'admission dans leur canton de domicile.
 
-<sup>3</sup> Le département peut exceptionnellement admettre des candidats ne remplissant pas les conditions d'admission si des circonstances particulières le justifient.
+<sup>3</sup> Le département peut exceptionnellement admettre des candidats ne remplissant pas les conditions d'admission lorsque les circonstances du cas le justifient.
 
-###### Art. 113 b) Admission en modèle "post-CFC"[^27]
+###### Art. 113 b) Admission en modèle "post-CFC"[^26]
 
 <sup>1</sup> Sont admissibles dans les classes de maturité professionnelle du modèle post-CFC, les titulaires d'un CFC qui :
 
 - a. répondent aux exigences de l'article précédent ou
 - b. ont satisfait aux exigences d'un examen spécifique organisé par le département.
+- c. ont satisfait aux exigences des cours préparatoires à la maturité professionnelle organisés par le département.
 
-<sup>2</sup> Le département peut exceptionnellement admettre des candidats ne remplissant pas les conditions si des circonstances particulières le justifient.
+<sup>2</sup> Le département peut exceptionnellement admettre des candidats ne remplissant pas les conditions d'admission lorsque les circonstances du cas le justifient.
 
-###### Art. 114 Branches mixtes[^28]
+###### Art. 114 ...[^27]
 
-<sup>1</sup> Sous réserve d'une disposition fédérale contraire, si une branche figure à la fois aux programmes de maturité professionnelle et de CFC (modèle intégré), les moyennes semestrielles et les notes d'examen sont reprises dans les deux bulletins de notes.
+<sup>1</sup> ...
 
-###### Art. 115 …[^29]
+###### Art. 115 …[^28]
 
 ###### Art. 116 Organisation de l'examen final
 
@@ -842,19 +847,19 @@ arrête
 
 <sup>3</sup> Les enseignants des écoles publiques qui œuvrent en qualité d'experts bénéficient d'une décharge ou d'une rétribution, déterminée par le département, en fonction de l'importance de la tâche.
 
-###### Art. 118 Appréciation des cas limites en cas d'échec à l'examen final[^30]
+###### Art. 118 ...[^29]
 
-<sup>1</sup> La Conférence du corps enseignant apprécie les cas limites et les circonstances particulières dans le cadre fixé par le département.
+<sup>1</sup> ...
 
-###### Art. 119 Examens avancés[^31]
+###### Art. 119 Examens anticipés[^30]
 
-<sup>1</sup> Le nombre de branches faisant l'objet d'un examen avancé au sens de l'article 25 de l'ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (ci-après : OMPr)[^32] est limité à deux.
+<sup>1</sup> Le nombre de branches faisant l'objet d'un examen anticipé au sens de l'article 21 de l'ordonnance du 13 juin 2025 sur la maturité professionnelle fédérale (ci-après : OMPr) est limité à trois.
 
-<sup>2</sup> Les examens avancés ont lieu à la fin d'un semestre et sont coordonnés par le département comme l'examen final.
+<sup>2</sup> Les examens anticipés ont lieu à la fin d'un semestre et sont coordonnés par le département comme l'examen final.
 
-<sup>3</sup> Les notes des examens avancés sont communiquées aux candidats à l'issue de la session d'examens considérée.
+<sup>3</sup> Les notes des examens anticipés sont communiquées aux candidats à l'issue de la session d'examens considérée.
 
-<sup>4</sup> La répétition d'un ou deux examens avancés insuffisants ne peut avoir lieu qu'à la session suivant le terme de la procédure complète de l'examen final.
+<sup>4</sup> La répétition des examens anticipés insuffisants ne peut avoir lieu qu'à la session suivant le terme de la procédure complète de l'examen final.
 
 ###### Art. 120 Octroi du certificat de maturité
 
@@ -876,7 +881,7 @@ arrête
 
 ### Section III Formations professionnelles accélérées
 
-###### Art. 122 But[^33]
+###### Art. 122 But[^31]
 
 <sup>1</sup> La formation professionnelle accélérée (ci-après : FPA) permet d'obtenir un CFC en deux ans. Elle est destinée aux candidats détenteurs d'une maturité gymnasiale, d'une maturité professionnelle ou d'un certificat de culture générale.
 
@@ -956,13 +961,13 @@ arrête
 
 ### Section II Ecole de la transition
 
-###### Art. 134a[^34]
+###### Art. 134a[^32]
 
 <sup>1</sup> Les dispositions suivantes de la LVLFPr[^1] s'appliquent par analogie à l'Ecole de la transition : articles 1 à 7, 24 à 32, 37 à 38, 82 à 86, 88, 101 à 105 et 108 à 110.
 
 <sup>2</sup> Les dispositions suivantes du présent règlement s'appliquent par analogie à l'Ecole de la transition : articles 18, 20, 22 à 35, 37, 41 à 49, 51, 53 à 55, 57 à 60, 63 à 67, 69, 70, alinéa 1 et 156 à 176.
 
-###### Art. 135 But[^35]
+###### Art. 135 But[^33]
 
 <sup>1</sup> L'école de la transition prépare à l'entrée en apprentissage tout en offrant des mesures d'orientation professionnelles, de développement personnel et d'appuis spécialisés. L'enseignement vise notamment :
 
@@ -973,13 +978,13 @@ arrête
 
 <sup>3</sup> Le département peut confier à l'école de la transition d'autres missions.
 
-###### Art. 135a Pédagogie, programme référentiel de compétences et grille horaire[^36]
+###### Art. 135a Pédagogie, programme référentiel de compétences et grille horaire[^34]
 
 <sup>1</sup> Les besoins de l'élève peuvent être pris en compte par une pédagogie différenciée, un enseignement modulaire ou un suivi individualisé.
 
 <sup>2</sup> Les programmes, le référentiel de compétences et la grille horaire sont validés par le département.
 
-###### Art. 136 Organisation de la formation[^37]
+###### Art. 136 Organisation de la formation[^35]
 
 <sup>1</sup> …
 
@@ -989,13 +994,13 @@ arrête
 
 <sup>4</sup> Les offres de formation en école de la transition sont organisées en fonction des besoins des élèves, notamment en ce qui concerne la part respective des cours théoriques ainsi que de la formation pratique sous forme de stages d'initiation et de projets pratiques orientés vers les formations subséquentes.
 
-###### Art. 136a Effectif des classes[^38]
+###### Art. 136a Effectif des classes[^36]
 
 <sup>1</sup> L'effectif des classes tient compte du niveau scolaire et du profil des élèves. En principe, il ne dépasse pas 24 et n'est pas inférieur à 16.
 
 <sup>2</sup> Dans les classes d'accueil et dans celles regroupant des élèves nécessitant un accompagnement particulier, l'effectif ne dépasse en principe pas 12 élèves.
 
-###### Art. 136b Encadrement pluridisciplinaire[^39]
+###### Art. 136b Encadrement pluridisciplinaire[^37]
 
 <sup>1</sup> Les classes sont confiées à des équipes pluridisciplinaires. Elles bénéficient de mesures d'encadrement dans les domaines de l'orientation professionnelle, du soutien psychosocial ou de la santé, ainsi que de mesures permettant de favoriser les contacts avec les entreprises et les milieux économiques.
 
@@ -1003,11 +1008,11 @@ arrête
 
 <sup>3</sup> Le directeur de l'école de la transition participe au choix de tous les collaborateurs intervenant dans le cadre de l'encadrement pluridisciplinaire lorsqu'ils ne relèvent pas de l'autorité d'engagement de l'école de la transition.
 
-###### Art. 136c Maîtrise de classe[^40]
+###### Art. 136c Maîtrise de classe[^38]
 
 <sup>1</sup> Chaque classe est placée sous la responsabilité d'un maître de classe. Le département, en collaboration avec le directeur de l'école de la transition, décrit ses tâches et fixe la décharge afférente.
 
-###### Art. 136d Conditions d'admission en école de la transition[^41]
+###### Art. 136d Conditions d'admission en école de la transition[^39]
 
 <sup>1</sup> Dans le cadre de la procédure d'admission, l'école de la transition collabore avec les autres services de l'Etat actifs dans le domaine de la transition.
 
@@ -1022,21 +1027,21 @@ arrête
 
 <sup>5</sup> A l'issue de la période probatoire définie par le département, le directeur confirme l'admission des élèves qui remplissent les conditions fixées par le département.
 
-###### Art. 136e Classe d'accueil – définition et admission[^42]
+###### Art. 136e Classe d'accueil – définition et admission[^40]
 
 <sup>1</sup> Les classes d'accueil sont destinées aux candidats âgés de 15 ans révolus à 20 ans révolus au 31 juillet de l'année scolaire en cours, arrivés récemment en Suisse, ayant besoin prioritairement d'apprentissage du français, d'accompagnement socioculturel et d'orientation professionnelle.
 
 <sup>2</sup> Le conseil de direction statue sur les demandes d'admission selon les directives fixées par le département.
 
-###### Art. 136f Conditions d'admission particulières[^43]
+###### Art. 136f Conditions d'admission particulières[^41]
 
 <sup>1</sup> Les conditions particulières d'admission dans les autres filières de formation confiées à l'école de la transition au sens de l'article 135, alinéa 3 sont définies par le département.
 
-###### Art. 136g Comportement et assiduité[^44]
+###### Art. 136g Comportement et assiduité[^42]
 
 <sup>1</sup> Le directeur peut exclure temporairement ou définitivement un élève dont le comportement est répréhensible ou le travail insuffisant.
 
-###### Art. 136h Evaluation[^45]
+###### Art. 136h Evaluation[^43]
 
 <sup>1</sup> Le travail des élèves donne lieu à des évaluations régulières sous forme de notes, d'évaluation de compétences ou d'appréciations.
 
@@ -1044,13 +1049,13 @@ arrête
 
 <sup>3</sup> Le département fixe le cadre de l'évaluation.
 
-###### Art. 136i Interruption volontaire des études[^46]
+###### Art. 136i Interruption volontaire des études[^44]
 
 <sup>1</sup> Sur demande écrite et motivée de l'élève majeur ou du représentant légal de l'élève mineur, la formation peut être interrompue en cours d'année.
 
 <sup>2</sup> L'élève ayant interrompu volontairement sa formation en cours d'année, sans justes motifs, n'est, en principe, plus admis à l'école de la transition.
 
-###### Art. 136j Bilan de fin de formation[^47]
+###### Art. 136j Bilan de fin de formation[^45]
 
 <sup>1</sup> En fin d'année scolaire, les élèves reçoivent un bilan de formation :
 
@@ -1060,7 +1065,7 @@ arrête
 
 <sup>2</sup> Dans les classes d'accueil, le bilan de formation se fonde sur une évaluation des compétences, mentionnant les objectifs atteints et la progression réalisée.
 
-###### Art. 136k Aide pour frais de transport et repas[^48]
+###### Art. 136k Aide pour frais de transport et repas[^46]
 
 <sup>1</sup> Une aide aux frais de transport et de repas peut être allouée par le directeur aux élèves selon les conditions et modalités définies par le département.
 
@@ -1148,7 +1153,7 @@ arrête
 
 <sup>3</sup> L'école peut demander la production d'un extrait du casier judiciaire.
 
-###### Art. 149 Autorisation de fréquenter une école supérieure dans un autre canton[^49]
+###### Art. 149 Autorisation de fréquenter une école supérieure dans un autre canton[^47]
 
 <sup>1</sup> Les accords intercantonaux s'appliquent.
 
@@ -1174,7 +1179,7 @@ arrête
 
 ###### Art. 154 d) Experts
 
-<sup>1</sup> Le directeur de l'école supérieure est compétent pour désigner les experts, notamment ceux proposés par les organisations du monde du travail au sens de l'article 9, alinéa 4 de l'ordonnance du DFE du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures[^50] .
+<sup>1</sup> Le directeur de l'école supérieure est compétent pour désigner les experts, notamment ceux proposés par les organisations du monde du travail au sens de l'article 9, alinéa 4 de l'ordonnance du DFE du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures[^48] .
 
 ###### Art. 155 Diplôme des écoles supérieures
 
@@ -1190,11 +1195,11 @@ arrête
 
 <sup>1</sup> Les titres nécessaires pour enseigner dans le domaine de la formation postobligatoire ou professionnelle sont définis par le Conseil d'Etat.
 
-<sup>2</sup> Le maître d'enseignement postobligatoire ou professionnel est engagé par contrat de durée indéterminée, sous réserve des articles 80 de la loi scolaire du 12 juin 1984 (ci-après : LS)[^51] et 19 de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers)[^52] .
+<sup>2</sup> Le maître d'enseignement postobligatoire ou professionnel est engagé par contrat de durée indéterminée, sous réserve des articles 80 de la loi scolaire du 12 juin 1984 (ci-après : LS)[^49] et 19 de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers)[^50] .
 
 ###### Art. 158 Chargé de cours
 
-<sup>1</sup> Le chargé de cours dispose des titres professionnels ainsi que de l'expérience professionnelle requis par la législation fédérale sur la formation professionnelle[^53]. Il enseigne à titre accessoire des branches en lien direct avec la pratique de l'activité professionnelle qu'il exerce à titre principal, à condition qu'elles ne puissent pas être dispensées par des enseignants réguliers. Il ne peut enseigner une autre branche. Le chargé de cours ne peut enseigner plus de huit périodes hebdomadaires.
+<sup>1</sup> Le chargé de cours dispose des titres professionnels ainsi que de l'expérience professionnelle requis par la législation fédérale sur la formation professionnelle[^51]. Il enseigne à titre accessoire des branches en lien direct avec la pratique de l'activité professionnelle qu'il exerce à titre principal, à condition qu'elles ne puissent pas être dispensées par des enseignants réguliers. Il ne peut enseigner une autre branche. Le chargé de cours ne peut enseigner plus de huit périodes hebdomadaires.
 
 <sup>2</sup> Son enseignement figure à la grille horaire.
 
@@ -1216,17 +1221,17 @@ arrête
 
 ###### Art. 161 Cas de pénurie
 
-<sup>1</sup> En cas de pénurie et pour assurer l'enseignement, une personne ne disposant pas des titres professionnels ou de l'expérience requis peut être engagée par contrat de durée déterminée d'une année au maximum. Le contrat peut être renouvelé conformément aux dispositions de la LPers[^52] et de son règlement d'application[^54] .
+<sup>1</sup> En cas de pénurie et pour assurer l'enseignement, une personne ne disposant pas des titres professionnels ou de l'expérience requis peut être engagée par contrat de durée déterminée d'une année au maximum. Le contrat peut être renouvelé conformément aux dispositions de la LPers[^50] et de son règlement d'application[^52] .
 
 <sup>2</sup> Les conditions de rémunération sont fixées par le Conseil d'Etat.
 
-###### Art. 162 Engagement des enseignants[^55]
+###### Art. 162 Engagement des enseignants[^53]
 
 <sup>1</sup> Lorsqu'un poste est vacant dans un établissement, le directeur demande au département la mise au concours.
 
-<sup>2</sup> Avant de mettre un poste au concours, le département vérifie que l'article 83 LS[^51] a été appliqué.
+<sup>2</sup> Avant de mettre un poste au concours, le département vérifie que l'article 83 LS[^49] a été appliqué.
 
-<sup>3</sup> Le département annonce le concours dans la "Feuille des avis officiels du Canton de Vaud", en précisant la nature du poste, les titres exigés, le niveau salarial, les conditions requises (au sens des articles 46 OFPr[^18] et 21 OMPr[^32] ) et le délai de postulation.
+<sup>3</sup> Le département publie le concours en précisant la nature du poste, les titres exigés, le niveau salarial, les conditions requises (au sens des articles 46 OFPr et 29 OMPr ) et le délai de postulation.
 
 <sup>4</sup> Le département reçoit les dossiers de candidature, les étudie du point de vue de la recevabilité et les transmet au directeur.
 
@@ -1234,9 +1239,9 @@ arrête
 
 ###### Art. 163 Conditions de détachements et transferts
 
-<sup>1</sup> Un enseignant peut demander son détachement partiel ou son transfert dans un autre établissement ou service, conformément aux dispositions de la LPers[^52] .
+<sup>1</sup> Un enseignant peut demander son détachement partiel ou son transfert dans un autre établissement ou service, conformément aux dispositions de la LPers[^50] .
 
-<sup>2</sup> En cas de détachement partiel au sens de l'article 83 LS[^51] , les directeurs concernés se concertent pour la répartition et l'horaire d'enseignement afin de limiter les déplacements nécessaires.
+<sup>2</sup> En cas de détachement partiel au sens de l'article 83 LS[^49] , les directeurs concernés se concertent pour la répartition et l'horaire d'enseignement afin de limiter les déplacements nécessaires.
 
 <sup>3</sup> L'accord de l'enseignant est réservé si les horaires prévus lui imposent un déplacement dans la même demi-journée. L'enseignant bénéficie des indemnités prévues par le département pour maîtres itinérants.
 
@@ -1296,9 +1301,9 @@ arrête
 
 ###### Art. 171 Formation continue, décharges et congés sabbatiques
 
-<sup>1</sup> Les articles 76a, 87 et 87a LS[^51] et les dispositions réglementaires y relatives s'appliquent aux membres du corps enseignant des écoles professionnelles du degré secondaire II.
+<sup>1</sup> Les articles 76a, 87 et 87a LS[^49] et les dispositions réglementaires y relatives s'appliquent aux membres du corps enseignant des écoles professionnelles du degré secondaire II.
 
-<sup>2</sup> Les dispositions relatives à l'octroi des décharges en fin de carrière sont régies par les articles 137a, 137b, 137c et 137d du règlement d'application de la LS[^56] .
+<sup>2</sup> Les dispositions relatives à l'octroi des décharges en fin de carrière sont régies par les articles 137a, 137b, 137c et 137d du règlement d'application de la LS[^54] .
 
 <sup>3</sup> Les modalités concernant l'octroi des congés sabbatiques prévus par l'article 87a LS sont réglées par un règlement spécifique commun aux ordres d'enseignement bénéficiant de cette mesure.
 
@@ -1306,7 +1311,7 @@ arrête
 
 <sup>1</sup> En cas de besoin, l'enseignant peut être astreint à effectuer des périodes supplémentaires.
 
-<sup>2</sup> Les règles de la LPers[^52] s'appliquent.
+<sup>2</sup> Les règles de la LPers[^50] s'appliquent.
 
 ###### Art. 173 Travaux spéciaux
 
@@ -1395,7 +1400,7 @@ arrête
 
 <sup>1</sup> Les membres du Conseil de fondation reçoivent une indemnité pour leur participation aux séances.
 
-<sup>2</sup> L'arrêté sur les commissions[^57] s'applique par analogie.
+<sup>2</sup> L'arrêté sur les commissions[^55] s'applique par analogie.
 
 <sup>3</sup> Le président du Conseil de Fondation reçoit, en plus des indemnités de séances et des frais, une indemnité annuelle.
 
@@ -1444,7 +1449,7 @@ arrête
 
 <sup>1</sup> Lorsque les apprentis d'une entreprise assujettie à la fondation suivent des cours interentreprises en dehors du canton, la fondation verse aux organisateurs de cours interentreprises hors canton des prestations équivalentes à celles versées dans le canton.
 
-<sup>2</sup> Les prestataires de cours interentreprises bénéficiant d'une dérogation du département au sens de l'article 23, alinéa 3 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^53] reçoivent pour chaque apprenti un montant au maximum équivalent à la prise en charge financière des cours suivis par les apprentis des entreprises astreintes.
+<sup>2</sup> Les prestataires de cours interentreprises bénéficiant d'une dérogation du département au sens de l'article 23, alinéa 3 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^51] reçoivent pour chaque apprenti un montant au maximum équivalent à la prise en charge financière des cours suivis par les apprentis des entreprises astreintes.
 
 # Titre IX Dispositions transitoires et finales
 
@@ -1460,7 +1465,7 @@ arrête
 
 <sup>1</sup> Les écoles professionnelles, de métiers et de maturité professionnelle publiques disposent d'un an pour élaborer des règlements internes conformes à la loi[^1] et au présent règlement ; à défaut, ils seront imposés par le département.
 
-###### Art. 194 Abrogation[^58]
+###### Art. 194 Abrogation[^56]
 
 <sup>1</sup> Le présent règlement abroge :
 
@@ -1476,63 +1481,70 @@ arrête
 
 <sup>1</sup> Le département est chargé de l'exécution du présent règlement qui entre en vigueur le 1er août 2010.
 
+###### Art. 197 Dispositions transitoires de la modification du 30 septembre 2026[^57]
+
+<sup>1</sup> Les élèves qui ont débuté leur formation dans les écoles de culture générale et de commerce avant le 1er août 2026 l'achèvent selon l'ancien droit.
+
+<sup>2</sup> Les candidats des écoles privées accréditées non-subventionnées ayant commencé leur formation avant le 1er août 2026 l'achèvent selon l'ancien droit.
+
 [^1]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
 [^2]: Voir l'organigramme de l'Etat de Vaud
-[^3]: Historique: Modif. 3 du 30.09.2026 (Introduction Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
+[^3]: Historique: Modif. 3 du 30.09.2026 (Introduction Al. 2, h-i; entrée en vigueur au 01.08.2026)
 [^4]: Historique: Modif. 2 du 06.07.2016 (Modification Al. 3; entrée en vigueur au 01.08.2016)
-[^5]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Modification Al. 1; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^6]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Al. 1bis; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
+[^5]: Historique: Modif. 3 du 30.09.2026 (Modification Al. 1; entrée en vigueur au 01.08.2026)
+[^6]: Historique: Modif. 3 du 30.09.2026 (Introduction Al. 1bis; entrée en vigueur au 01.08.2026)
 [^7]: Historique: Modif. 2 du 06.07.2016 (Modification Al. 1 b; entrée en vigueur au 01.08.2016)
 [^8]: Historique: Modif. 2 du 06.07.2016 (Modification Al. 1; entrée en vigueur au 01.08.2016)
 [^9]: Historique: Modif. 2 du 06.07.2016 (Introduction Al. 2; entrée en vigueur au 01.08.2016)
-[^10]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Modification tArt; entrée en vigueur au 01.08.2026; Modification Al. 1; entrée en vigueur au 01.08.2026; Abrogation Al. 2; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^11]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Abrogation tArt; entrée en vigueur au 01.08.2026; Abrogation Al. 1-4; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
+[^10]: Historique: Modif. 3 du 30.09.2026 (Modification tArt; entrée en vigueur au 01.08.2026; Modification Al. 1; entrée en vigueur au 01.08.2026; Abrogation Al. 2; entrée en vigueur au 01.08.2026)
+[^11]: Historique: Modif. 3 du 30.09.2026 (Abrogation tArt; entrée en vigueur au 01.08.2026; Abrogation Al. 1-4; entrée en vigueur au 01.08.2026)
 [^12]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^13]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Modification Al. 1; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^14]: Historique: Modif. 1 du 16.02.2011 (Modification Al. 1,2; entrée en vigueur au 01.03.2011; Abrogation Al. 3; entrée en vigueur au 01.03.2011) / Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Modification Al. 1-2; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^15]: Historique: Modif. 1 du 16.02.2011 (Modification Al. 2; entrée en vigueur au 01.03.2011) / Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Modification Al. 2; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^16]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Abrogation tArt; entrée en vigueur au 01.08.2026; Abrogation Al. 1; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^17]: Historique: Modif. 1 du 16.02.2011 (Modification Al. 2; entrée en vigueur au 01.03.2011) / Modif. 2 du 06.07.2016 (Modification Al. 1; entrée en vigueur au 01.08.2016) / Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Modification Al. 1; entrée en vigueur au 01.08.2026; Abrogation Al. 1, b; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
+[^13]: Historique: Modif. 3 du 30.09.2026 (Modification Al. 1; entrée en vigueur au 01.08.2026)
+[^14]: Historique: Modif. 1 du 16.02.2011 (Modification Al. 1,2; entrée en vigueur au 01.03.2011; Abrogation Al. 3; entrée en vigueur au 01.03.2011) / Modif. 3 du 30.09.2026 (Modification Al. 1-2; entrée en vigueur au 01.08.2026)
+[^15]: Historique: Modif. 1 du 16.02.2011 (Modification Al. 2; entrée en vigueur au 01.03.2011) / Modif. 3 du 30.09.2026 (Modification Al. 2; entrée en vigueur au 01.08.2026)
+[^16]: Historique: Modif. 3 du 30.09.2026 (Abrogation tArt; entrée en vigueur au 01.08.2026; Abrogation Al. 1; entrée en vigueur au 01.08.2026)
+[^17]: Historique: Modif. 1 du 16.02.2011 (Modification Al. 2; entrée en vigueur au 01.03.2011) / Modif. 2 du 06.07.2016 (Modification Al. 1; entrée en vigueur au 01.08.2016) / Modif. 3 du 30.09.2026 (Modification Al. 1; entrée en vigueur au 01.08.2026; Abrogation Al. 1, b; entrée en vigueur au 01.08.2026)
 [^18]: Ordonnance du 19.11.2003 sur la formation professionnelle (RS 412.101)
-[^19]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Modification Al. 1; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^20]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Abrogation tArt; entrée en vigueur au 01.08.2026; Abrogation Al. 1; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
+[^19]: Historique: Modif. 3 du 30.09.2026 (Modification Al. 1; entrée en vigueur au 01.08.2026)
+[^20]: Historique: Modif. 3 du 30.09.2026 (Abrogation tArt; entrée en vigueur au 01.08.2026; Abrogation Al. 1; entrée en vigueur au 01.08.2026)
 [^21]: Historique: Modif. 2 du 06.07.2016 (Modification Art. 99; entrée en vigueur au 01.08.2016)
 [^22]: Historique: Modif. 2 du 06.07.2016 (Modification Al. 1; entrée en vigueur au 01.08.2016)
 [^23]: Historique: Modif. 2 du 06.07.2016 (Modification Art. 107; entrée en vigueur au 01.08.2016)
-[^24]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Abrogation Al. 2; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^25]: Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
-[^26]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Modification Al. 1; entrée en vigueur au 01.08.2026; Modification Al. 2, a; entrée en vigueur au 01.08.2026; Modification Al. 3; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^27]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Introduction Al. 1, c; entrée en vigueur au 01.08.2026; Modification Al. 2; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^28]: Historique: Modif. 2 du 06.07.2016 (Modification Al. 1; entrée en vigueur au 01.08.2016) / Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Abrogation tArt; entrée en vigueur au 01.08.2026; Abrogation Al. 1; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^29]: Historique: Modif. 2 du 06.07.2016 (Abrogation Art. 115; entrée en vigueur au 01.08.2016)
-[^30]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Abrogation tArt; entrée en vigueur au 01.08.2026; Abrogation Al. 1; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^31]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Modification tArt; entrée en vigueur au 01.08.2026; Modification Al. 1-4; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^32]: Ordonnance du 24.06.2009 sur la maturité professionnelle fédérale (RS 412.103.1)
-[^33]: Historique: Modif. 2 du 06.07.2016 (Modification Al. 1; entrée en vigueur au 01.08.2016; Introduction Al. a; entrée en vigueur au 01.08.2016)
-[^34]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 134a; entrée en vigueur au 01.08.2016)
-[^35]: Historique: Modif. 2 du 06.07.2016 (Modification Al. 1,2; entrée en vigueur au 01.08.2016; Introduction Al. 3; entrée en vigueur au 01.08.2016)
-[^36]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 135a; entrée en vigueur au 01.08.2016)
-[^37]: Historique: Modif. 2 du 06.07.2016 (Abrogation Al. 1,2; entrée en vigueur au 01.08.2016; Introduction Al. 3,4; entrée en vigueur au 01.08.2016)
-[^38]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136a; entrée en vigueur au 01.08.2016)
-[^39]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136b; entrée en vigueur au 01.08.2016)
-[^40]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136c; entrée en vigueur au 01.08.2016)
-[^41]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136d; entrée en vigueur au 01.08.2016)
-[^42]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136e; entrée en vigueur au 01.08.2016)
-[^43]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136f; entrée en vigueur au 01.08.2016)
-[^44]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136g; entrée en vigueur au 01.08.2016)
-[^45]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136h; entrée en vigueur au 01.08.2016)
-[^46]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136i; entrée en vigueur au 01.08.2016)
-[^47]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136j; entrée en vigueur au 01.08.2016)
-[^48]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136k; entrée en vigueur au 01.08.2016)
-[^49]: Historique: Modif. 2 du 06.07.2016 (Modification Al. 1; entrée en vigueur au 01.08.2016)
-[^50]: Ordonnance du 11.03.2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (RS 412.101.61)
-[^51]: Loi scolaire du 12.06.1984 (BLV 400.01)
-[^52]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^53]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-[^54]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
-[^55]: Historique: Modif. 3 du 30.09.2026 (Introduction Art. 2, Al. 2, h-i; entrée en vigueur au 01.08.2026; Introduction Art. 15, Al. 1bis; entrée en vigueur au 01.08.2026; Introduction Art. 113, Al. 1, c; entrée en vigueur au 01.08.2026; Modification Al. 3; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
-[^56]: Règlement du 25.06.1997 d'application de la loi scolaire du 12.06.1984 (BLV 400.01.1)
-[^57]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5 )
-[^58]: Historique: Modif. 2 du 06.07.2016 (Introduction Al. 1 Tiret 3; entrée en vigueur au 01.08.2016)
+[^24]: Historique: Modif. 3 du 30.09.2026 (Abrogation Al. 2; entrée en vigueur au 01.08.2026)
+[^25]: Historique: Modif. 3 du 30.09.2026 (Modification Al. 1; entrée en vigueur au 01.08.2026; Modification Al. 2, a; entrée en vigueur au 01.08.2026; Modification Al. 3; entrée en vigueur au 01.08.2026)
+[^26]: Historique: Modif. 3 du 30.09.2026 (Introduction Al. 1, c; entrée en vigueur au 01.08.2026; Modification Al. 2; entrée en vigueur au 01.08.2026)
+[^27]: Historique: Modif. 2 du 06.07.2016 (Modification Al. 1; entrée en vigueur au 01.08.2016) / Modif. 3 du 30.09.2026 (Abrogation tArt; entrée en vigueur au 01.08.2026; Abrogation Al. 1; entrée en vigueur au 01.08.2026)
+[^28]: Historique: Modif. 2 du 06.07.2016 (Abrogation Art. 115; entrée en vigueur au 01.08.2016)
+[^29]: Historique: Modif. 3 du 30.09.2026 (Abrogation tArt; entrée en vigueur au 01.08.2026; Abrogation Al. 1; entrée en vigueur au 01.08.2026)
+[^30]: Historique: Modif. 3 du 30.09.2026 (Modification tArt; entrée en vigueur au 01.08.2026; Modification Al. 1-4; entrée en vigueur au 01.08.2026)
+[^31]: Historique: Modif. 2 du 06.07.2016 (Modification Al. 1; entrée en vigueur au 01.08.2016; Introduction Al. a; entrée en vigueur au 01.08.2016)
+[^32]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 134a; entrée en vigueur au 01.08.2016)
+[^33]: Historique: Modif. 2 du 06.07.2016 (Modification Al. 1,2; entrée en vigueur au 01.08.2016; Introduction Al. 3; entrée en vigueur au 01.08.2016)
+[^34]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 135a; entrée en vigueur au 01.08.2016)
+[^35]: Historique: Modif. 2 du 06.07.2016 (Abrogation Al. 1,2; entrée en vigueur au 01.08.2016; Introduction Al. 3,4; entrée en vigueur au 01.08.2016)
+[^36]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136a; entrée en vigueur au 01.08.2016)
+[^37]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136b; entrée en vigueur au 01.08.2016)
+[^38]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136c; entrée en vigueur au 01.08.2016)
+[^39]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136d; entrée en vigueur au 01.08.2016)
+[^40]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136e; entrée en vigueur au 01.08.2016)
+[^41]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136f; entrée en vigueur au 01.08.2016)
+[^42]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136g; entrée en vigueur au 01.08.2016)
+[^43]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136h; entrée en vigueur au 01.08.2016)
+[^44]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136i; entrée en vigueur au 01.08.2016)
+[^45]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136j; entrée en vigueur au 01.08.2016)
+[^46]: Historique: Modif. 2 du 06.07.2016 (Introduction Art. 136k; entrée en vigueur au 01.08.2016)
+[^47]: Historique: Modif. 2 du 06.07.2016 (Modification Al. 1; entrée en vigueur au 01.08.2016)
+[^48]: Ordonnance du 11.03.2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (RS 412.101.61)
+[^49]: Loi scolaire du 12.06.1984 (BLV 400.01)
+[^50]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^51]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
+[^52]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
+[^53]: Historique: Modif. 3 du 30.09.2026 (Modification Al. 3; entrée en vigueur au 01.08.2026)
+[^54]: Règlement du 25.06.1997 d'application de la loi scolaire du 12.06.1984 (BLV 400.01.1)
+[^55]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5 )
+[^56]: Historique: Modif. 2 du 06.07.2016 (Introduction Al. 1 Tiret 3; entrée en vigueur au 01.08.2016)
+[^57]: Historique: Modif. 3 du 30.09.2026 (Introduction tArt; entrée en vigueur au 01.08.2026; Introduction Al. 1-2; entrée en vigueur au 01.08.2026; Introduction Art. 197; entrée en vigueur au 01.08.2026)
+[^58]: Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
 [^59]: Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
 [^60]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
+[^61]: Ordonnance du 24.06.2009 sur la maturité professionnelle fédérale (RS 412.103.1)
