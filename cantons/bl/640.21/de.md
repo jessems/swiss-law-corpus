@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.21"
 title: "Verordnung über die schulische Laufbahn"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/258597/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/262150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2079"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die schulische Laufbahn (Laufbahnverordnung)
-Vom 11. Juni 2013 (Stand 1. August 2025)
+Vom 11. Juni 2013 (Stand 1. August 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 88 Bst. f des Bildungsgesetzes vom 6. Juni 20021),
 beschliesst:
@@ -358,8 +358,8 @@ Massnahmen zum Nachteilsausgleich fest. *
 In der dualen Berufsbildung legt die Prüfungsleitung in Rücksprache mit der
 zuständigen Lehraufsicht und unter Berücksichtigung allfälliger spezieller Vorgaben des Bundes die Massnahmen zum Nachteilsausgleich fest.
 6
-Die Schulleitung bzw. die Prüfungsleitung kann die indizierende Fachstelle für
-die Festlegung der Massnahme beiziehen. *
+Die Schulleitung bzw. die Prüfungsleitung kann den Schulpsychologischen
+Dienst (SPD) für die Festlegung der Massnahme beiziehen. *
 § 19
 
 Leistungserhebung und -beurteilung bei individuellen Lernzielen *
@@ -463,8 +463,9 @@ bewilligt.
 § 24
 Leistungsstörungen
 1
-Die Schulleitung kann auf Antrag des Klassenkonvents aufgrund von vorübergehenden Umständen, welche die Schülerin oder den Schüler im Lernen erheblich behindern, nötigenfalls auf der Grundlage der Abklärung durch eine
-Fachstelle, von den Bestimmungen dieser Verordnung abweichen. Der Vermerk im Zeugnis lautet «Leistungsbeurteilung gemäss § 24 Abs. 1».
+Die Schulleitung kann auf Antrag des Klassenkonvents aufgrund von vorübergehenden Umständen, welche die Schülerin oder den Schüler im Lernen erheblich behindern, nötigenfalls auf der Grundlage der Abklärung durch den
+SPD, von den Bestimmungen dieser Verordnung abweichen. Der Vermerk im
+Zeugnis lautet «Leistungsbeurteilung gemäss § 24 Abs. 1». *
 2
 Beim Übertritt von der Primarstufe in die Sekundarstufe I und von der Sekundarstufe I in die Sekundarstufe II sowie im letzten Unterrichtsjahr eines Fachs
 kommt Abs. 1 in der Regel nicht zur Anwendung. Die Schulleitung der abgebenden Schule kann aus triftigen Gründen Ausnahmen bewilligen. Der Vermerk im Zeugnis lautet «Leistungsbeurteilung gemäss § 24 Abs. 2». *
@@ -605,7 +606,7 @@ der Schulleitung bewilligt werden.
 2
 Die freiwillige Wiederholung der 6. Klasse der Primarschule ist in der Regel
 nicht möglich. Die Schulleitung kann Ausnahmen nur mit der entsprechenden
-Empfehlung der zuständigen Fachstelle bewilligen.
+Empfehlung des SPD bewilligen. *
 
 2.2 Übertritt aus der Primarstufe
 § 35
@@ -762,8 +763,8 @@ Die Schülerin oder der Schüler, die oder der im gleichen Leistungszug zum
 2. Mal nicht befördert wird, tritt ohne Wiederholung in einen Leistungszug mit
 tieferen Anforderungen über.
 2
-Beim Leistungszug A entscheidet die Schulleitung nach entsprechender Abklärung durch die zuständige Fachstelle und im Einvernehmen mit den Erziehungsberechtigten über Massnahmen der Speziellen Förderung. Kommt kein
-Einvernehmen zustande, erfolgt eine 2. Wiederholung. *
+Beim Leistungszug A entscheidet die Schulleitung nach entsprechender Abklärung durch den SPD und im Einvernehmen mit den Erziehungsberechtigten
+über Massnahmen der Speziellen Förderung. Kommt kein Einvernehmen zustande, erfolgt eine 2. Wiederholung. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -855,8 +856,7 @@ a. * die Ergebnisse des Checks S2 in der 2. Klasse der Sekundarstufe I;
 b. * die Noten des Zeugnisses am Ende des Schuljahres der 3. Klasse in den
 Fächern Deutsch, Mathematik, Französisch und Englisch sowie die
 Durchschnittsnote der Fächer Biologie und Physik;
-c
-das Ergebnis der Projektarbeit des 2. Semesters der 3. Klasse der Sekundarstufe I;
+c* …
 d. * das Ergebnis des Checks S3 in der 3. Klasse der Sekundarstufe I.
 
 2.4 Übertritt aus der Sekundarstufe I
@@ -3893,6 +3893,76 @@ geändert
 
 2026.004
 
+16.06.2026
+
+01.08.2026
+
+§ 47 Abs. 2, Bst. c
+
+aufgehoben
+
+2026.040
+
+16.06.2026
+
+01.08.2026
+
+Anhang 2
+
+Inhalt geändert
+
+2026.040
+
+23.06.2026
+
+01.08.2026
+
+§ 18 Abs. 6
+
+geändert
+
+2026.041
+
+23.06.2026
+
+01.08.2026
+
+§ 24 Abs. 1
+
+geändert
+
+2026.041
+
+23.06.2026
+
+01.08.2026
+
+§ 34 Abs. 2
+
+geändert
+
+2026.041
+
+23.06.2026
+
+01.08.2026
+
+§ 43 Abs. 2
+
+geändert
+
+2026.041
+
+25.08.2026
+
+01.08.2026
+
+Anhang 2
+
+Inhalt geändert
+
+2026.044
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -4142,6 +4212,16 @@ eingefügt
 
 GS 2021.058
 
+§ 18 Abs. 6
+
+23.06.2026
+
+01.08.2026
+
+geändert
+
+2026.041
+
 § 19
 
 19.05.2015
@@ -4282,16 +4362,6 @@ geändert
 
 GS 2015.033
 
-§ 23 Abs. 3
-
-21.05.2024
-
-01.08.2024
-
-geändert
-
-GS 2024.022
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -4308,6 +4378,26 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 23 Abs. 3
+
+21.05.2024
+
+01.08.2024
+
+geändert
+
+GS 2024.022
+
+§ 24 Abs. 1
+
+23.06.2026
+
+01.08.2026
+
+geändert
+
+2026.041
 
 § 24 Abs. 2
 
@@ -4469,6 +4559,16 @@ eingefügt
 
 GS 2021.058
 
+§ 34 Abs. 2
+
+23.06.2026
+
+01.08.2026
+
+geändert
+
+2026.041
+
 § 35 Abs. 1bis
 
 21.05.2024
@@ -4609,6 +4709,16 @@ geändert
 
 GS 2015.033
 
+§ 43 Abs. 2
+
+23.06.2026
+
+01.08.2026
+
+geändert
+
+2026.041
+
 § 44 Abs. 3
 
 21.05.2024
@@ -4679,6 +4789,23 @@ eingefügt
 
 GS 2017.026
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+40
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 45 Abs. 1, Bst. e.
 
 19.06.2018
@@ -4719,23 +4846,6 @@ geändert
 
 GS 2016.016
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-640.21
-
-40
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 47 Abs. 2, Bst. b.
 
 19.06.2018
@@ -4755,6 +4865,16 @@ GS 2018.045
 geändert
 
 GS 2020.071
+
+§ 47 Abs. 2, Bst. c
+
+16.06.2026
+
+01.08.2026
+
+aufgehoben
+
+2026.040
 
 § 47 Abs. 2, Bst. d.
 
@@ -5096,6 +5216,23 @@ aufgehoben
 
 GS 2019.035
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+41
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 51 Abs. 1, Bst. b.
 
 31.05.2016
@@ -5145,23 +5282,6 @@ GS 2025.002
 geändert
 
 GS 2016.016
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-640.21
-
-41
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 51 Abs. 2, Bst. b.
 
@@ -5523,6 +5643,23 @@ totalrevidiert
 
 GS 2025.036
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+42
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 56
 
 18.06.2019
@@ -5572,23 +5709,6 @@ GS 2019.035
 geändert
 
 GS 2024.022
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-640.21
-
-42
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 59 Abs. 1
 
@@ -5950,6 +6070,23 @@ geändert
 
 GS 2015.033
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+43
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 70 Abs. 1bis
 
 31.05.2016
@@ -5999,23 +6136,6 @@ GS 2021.064
 eingefügt
 
 GS 2023.048
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-640.21
-
-43
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 70 Abs. 2
 
@@ -6146,6 +6266,26 @@ Anhang 2
 Inhalt geändert
 
 GS 2022.070
+
+Anhang 2
+
+16.06.2026
+
+01.08.2026
+
+Inhalt geändert
+
+2026.040
+
+Anhang 2
+
+25.08.2026
+
+01.08.2026
+
+Inhalt geändert
+
+2026.044
 
 Anhang 3a
 
@@ -6322,39 +6462,37 @@ Anhang Verordnung über die schulische Laufbahn
 A. Anhang zur Verordnung über die schulische Laufbahn (SGS 640.21)
 Übersicht der für die Promotion resp. für den Übertritt relevanten Fächer
 
-  Musik
-
-  Sport
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
   Textiles Gestalen
 
   Technisches Gestalten
 
+  Musik
+
+  Sport
+
   Bildnerisches Gestalten
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Projektarbeit
+
+x
 
 x
 
@@ -6362,13 +6500,9 @@ x
 
 x
 
-x
-
   Physik
 
 x
-
-11.
 
   Chemie
 
@@ -6388,21 +6522,34 @@ x
   Geschichte
 
 x
-x x x
-x x
-x x x x x
-x x
-x x x
-Keine Promotion im letzten Sekundarschuljahr
+
+x
+
+x
+x
 
   MINT
 
 x
+
+11.
+
 x
+
+x
+x x x
+x
+x x x x
+x x
+x
+x
+Keine Promotion im letzten Sekundarschuljahr
 
   Mathematik
 
   Englisch
+x
+x
 
   LINGUA mit Italienisch
 
@@ -6426,11 +6573,12 @@ x = promotions- oder übertrittsrelevant
 
 x
 
+x
+
 Nicht benotet werden:
 - das Fach Medien und Informatik
 - das Fach Ethik, Religionen, Gemeinschaft
 - das Fach Berufliche Orientierung
-- die Projektarbeit im Rahmen des Abschlusszertifikats
 - die Freifächer
 
 Anhang Verordnung über die schulische Laufbahn
