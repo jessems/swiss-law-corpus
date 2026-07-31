@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Loi fédérale du 21 mars 2003 sur l'application du génie génétique au domaine non humain (Loi sur le génie génétique, LGG)"
 short: "LGG"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-705-20220101-fr-xml-9.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2003-705-20260801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’application du génie génétique au domaine non humai
 
 (Loi sur le génie génétique, LGG)
 
-du 21 mars 2003 (État le 1<sup>er</sup> janvier 2022)
+du 21 mars 2003 (État le 1<sup>er</sup> août 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -445,7 +445,7 @@ L’utilisation, dans le cadre de disséminations expérimentales, de gènes qui
 
 ###### Art. 37a[^26] Délai transitoire pour la mise en circulation d’organismes génétiquement modifiés
 
-<sup>1</sup> Aucune autorisation ne peut être délivrée pour la période allant jusqu’au 31 décembre 2025 pour la mise en circulation, à des fins agricoles, horticoles ou forestières, de plantes et de parties de plantes génétiquement modifiées, de semences et d’autre matériel végétal de multiplication génétiquement modifiés, ou d’animaux génétiquement modifiés.
+<sup>1</sup> Aucune autorisation ne peut être délivrée pour la période allant jusqu’au 31 décembre 2030 pour la mise en circulation, à des fins agricoles, horticoles ou forestières, de plantes et de parties de plantes génétiquement modifiées, de semences et d’autre matériel végétal de multiplication génétiquement modifiés, ou d’animaux génétiquement modifiés.[^27]
 
 <sup>2</sup> Le Conseil fédéral soumet à l’Assemblée fédérale, d’ici à la fin du premier semestre 2024 au plus tard, un projet d’acte visant à instaurer un régime d’homologation fondé sur les risques applicable aux plantes, parties de plantes, semences et autre matériel végétal de multiplication destinés à être utilisés à des fins agricoles, horticoles ou forestières, obtenus au moyen des nouvelles techniques de sélection, auxquels aucun matériel génétique transgénique n’a été ajouté et qui, par rapport aux méthodes de sélection usuelles, offrent une réelle plus-value pour l’agriculture, l’environnement ou les consommateurs.
 
@@ -455,7 +455,7 @@ L’utilisation, dans le cadre de disséminations expérimentales, de gènes qui
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2004[^27]<br>Annexe ch. 4, art. 54 al. 2, 2<sup>e</sup> phrase: 1<sup>er</sup> août 2005[^28]<br>Annexe ch. 3, art. 7*a*, 7*c* et 29, ch. 1, let. a<sup>bis</sup> et a<sup>quater</sup>: 2 mai 2006[^29]<br>Les autres art.: ultérieurement
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2004[^28]<br>Annexe ch. 4, art. 54 al. 2, 2<sup>e</sup> phrase: 1<sup>er</sup> août 2005[^29]<br>Annexe ch. 3, art. 7*a*, 7*c* et 29, ch. 1, let. a<sup>bis</sup> et a<sup>quater</sup>: 2 mai 2006[^30]<br>Les autres art.: ultérieurement
 
 Annexe
 
@@ -463,7 +463,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^30]
+…[^31]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6667; FF 2016 6301).
@@ -491,7 +491,8 @@ Annexe
 [^24]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
 [^25]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6667; FF 2016 6301).
 [^26]: Introduit par le ch. I de la LF du 19 mars 2010 (RO 2010 3233; FF 2009 4887). Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 415; FF 2021 1655).
-[^27]: ACF du 19 nov. 2003
-[^28]: RO 2005 2601, 2293
-[^29]: RO 2006 1425
-[^30]: Les mod. peuvent être consultées au RO 2003 4803.
+[^27]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2025, en vigueur depuis le 1er août 2026 (RO 2026 417; FF 2024 3134; 2025 412).
+[^28]: ACF du 19 nov. 2003
+[^29]: RO 2005 2601, 2293
+[^30]: RO 2006 1425
+[^31]: Les mod. peuvent être consultées au RO 2003 4803.

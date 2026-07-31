@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Federal Act of 21 March 2003 on Non-Human Gene Technology (Gene Technology Act, GTA)"
 short: "GTA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2003-705-20220101-en-xml-7.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20260801/en/xml/fedlex-data-admin-ch-eli-cc-2003-705-20260801-en-xml.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ English is not an official language of the Swiss Confederation. This translation
 
 Federal Act<br>on Non-Human Gene Technology
 
-(Gene Technology Act, GTA)
+(Gene Technology Act, GTA )
 
-of 21 March 2003 (Status as of 1 January 2022)
+of 21 March 2003 (Last amended on 1 August 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -448,7 +448,7 @@ Resistance genes to antibiotics used in human and veterinary medicine may be use
 
 ###### Art. 37a[^27] Transitional period for putting genetically modified organisms into circulation
 
-<sup>1</sup> No authorisations may be granted until 31 December 2021 for putting into circulation genetically modified plants and parts of plants, genetically modified seeds and other plant propagation material and genetically modified animals for agricultural, horticultural or silvicultural purposes.
+<sup>1</sup> No authorisations may be granted until 31 December 2030 for putting into circulation genetically modified plants and parts of plants, genetically modified seeds and other plant propagation material and genetically modified animals for agricultural, horticultural or silvicultural purposes.[^28]
 
 <sup>2</sup> The Federal Council shall submit draft legislation to the Federal Assembly by mid-2024 at the latest on a risk-based authorisation regime for plants, parts of plants, seeds and other plant propagation material for agricultural, horticultural or silvicultural purposes which have been cultivated using methods of new cultivation technologies, into which no transgenic genetic material has been inserted and which have a proven added value for agriculture, the environment or consumers compared with conventional cultivation methods.
 
@@ -458,7 +458,7 @@ Resistance genes to antibiotics used in human and veterinary medicine may be use
 
 <sup>2</sup> The Federal Council determines the commencement date.
 
-Commencement date: 1 January 2004[^28] <br>Annex No 4 Art. 54 para. 2 second sentence: 1 August 2005[^29]<br>Annex No 3 Art. 7*a*, 7*c* and 29 No 1 let. a<sup>bis</sup> and a<sup>quater</sup>: 2 May 2006[^30]<br>the other articles in Annex No 3: at a later date
+Commencement date: 1 January 2004[^29] <br>Annex No 4 Art. 54 para. 2 second sentence: 1 August 2005[^30]<br>Annex No 3 Art. 7*a*, 7*c* and 29 No 1 let. a<sup>bis</sup> and a<sup>quater</sup>: 2 May 2006[^31]<br>the other articles in Annex No 3: at a later date
 
 Annex
 
@@ -466,7 +466,7 @@ Annex
 
 # Amendment of current legislation
 
-…[^31]
+…[^32]
 
 [^1]: SR 101
 [^2]: Amended by No I of the FA of 16 June 2017, in force since 1 Jan. 2018 (AS 2017 6667; BBl 2016 6521).
@@ -495,7 +495,8 @@ Annex
 [^25]: Amended by No I of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^26]: Inserted by No I of the FA of 16 June 2017, in force since 1 Jan. 2018 (AS 2017 6667; BBl 2016 6521).
 [^27]: Inserted by No I of the FA of 19 March 2010 (AS 2010 3233; BBl 2009 5435). Amended by No I of the FA of 18 March 2022, in force since 1 Jan. 2022 (AS 2022 415; BBl 2021 1655).
-[^28]: FCD of 19 Nov. 2003.
-[^29]: AS 2005 2601, 2293
-[^30]: AS 2006 1425
-[^31]: The amendments may be consulted under AS 2003 4803.
+[^28]: Amended by No I of the FA of 20 June 2025, in force since 1 Aug. 2026 (AS 2026 417; BBl 2024 3134; 2025 412).
+[^29]: FCD of 19 Nov. 2003.
+[^30]: AS 2005 2601, 2293
+[^31]: AS 2006 1425
+[^32]: The amendments may be consulted under AS 2003 4803.

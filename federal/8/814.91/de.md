@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Bundesgesetz vom 21. März 2003 über die Gentechnik im Ausserhumanbereich (Gentechnikgesetz, GTG)"
 short: "GTG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2003-705-20220101-de-xml-8.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2003-705-20260801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Gentechnik im Ausserhumanbereich
 
 (Gentechnikgesetz, GTG)
 
-vom 21. März 2003 (Stand am 1. Januar 2022)
+vom 21. März 2003 (Stand am 1. August 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -445,7 +445,7 @@ Resistenzgene gegen in der Human- und Veterinärmedizin eingesetzte Antibiotika 
 
 ###### Art. 37a[^27] Übergangsfrist für das Inverkehrbringen gentechnisch veränderter Organismen
 
-<sup>1</sup> Für das Inverkehrbringen von gentechnisch veränderten Pflanzen und Pflanzenteilen, gentechnisch verändertem Saatgut und anderem pflanzlichem Vermehrungsmaterial sowie gentechnisch veränderten Tieren zu landwirtschaftlichen, gartenbaulichen oder waldwirtschaftlichen Zwecken dürfen für den Zeitraum bis zum 31. Dezember 2025 keine Bewilligungen erteilt werden.
+<sup>1</sup> Für das Inverkehrbringen von gentechnisch veränderten Pflanzen und Pflanzenteilen, gentechnisch verändertem Saatgut und anderem pflanzlichem Vermehrungsmaterial sowie gentechnisch veränderten Tieren zu landwirtschaftlichen, gartenbaulichen oder waldwirtschaftlichen Zwecken dürfen für den Zeitraum bis zum 31. Dezember 2030 keine Bewilligungen erteilt werden.[^28]
 
 <sup>2</sup> Der Bundesrat unterbreitet der Bundesversammlung spätestens bis Mitte 2024 einen Erlassentwurf für eine risikobasierte Zulassungsregelung für Pflanzen, Pflanzenteile, Saatgut und anderes pflanzliches Vermehrungsmaterial zu landwirtschaftlichen, gartenbaulichen oder waldwirtschaftlichen Zwecken, die mit Methoden der neuen Züchtungstechnologien gezüchtet wurden, denen kein transgenes Erbmaterial eingefügt wurde und die gegenüber den herkömmlichen Züchtungsmethoden einen nachgewiesenen Mehrwert für die Landwirtschaft, die Umwelt oder die Konsumentinnen und Konsumenten haben.
 
@@ -455,7 +455,7 @@ Resistenzgene gegen in der Human- und Veterinärmedizin eingesetzte Antibiotika 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2004[^28] <br>Anhang Ziff. 4 Art. 54 Abs. 2 zweiter Satz: 1. August 2005[^29] <br>Anhang Ziff. 3 Art. 7*a*, 7*c* und 29 Ziff. 1 Bst. a<sup>bis</sup> und a<sup>quater</sup>: 2. Mai 2006[^30] <br>die anderen Art. des Anhangs Ziff. 3: zu einem späteren Zeitpunkt
+Datum des Inkrafttretens: 1. Januar 2004[^29] <br>Anhang Ziff. 4 Art. 54 Abs. 2 zweiter Satz: 1. August 2005[^30] <br>Anhang Ziff. 3 Art. 7*a*, 7*c* und 29 Ziff. 1 Bst. a<sup>bis</sup> und a<sup>quater</sup>: 2. Mai 2006[^31] <br>die anderen Art. des Anhangs Ziff. 3: zu einem späteren Zeitpunkt
 
 Anhang
 
@@ -463,7 +463,7 @@ Anhang
 
 # Änderung bisherigen Rechts
 
-…[^31]
+…[^32]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6667; BBl 2016 6521).
@@ -492,7 +492,8 @@ Anhang
 [^25]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^26]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6667; BBl 2016 6521).
 [^27]: Eingefügt durch Ziff. I des BG vom 19. März 2010 (AS 2010 3233; BBl 2009 5435). Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2022 (AS 2022 415; BBl 2021 1655).
-[^28]: BRB vom 19. Nov. 2003
-[^29]: AS 2005 2601, 2293
-[^30]: AS 2006 1425
-[^31]: Die Änderungen können unter AS 2003 4803 konsultiert werden.
+[^28]: Fassung gemäss Ziff. I des BG vom 20. Juni 2025, in Kraft seit 1. Aug. 2026 (AS 2026 417; BBl 2024 3134; 2025 412).
+[^29]: BRB vom 19. Nov. 2003
+[^30]: AS 2005 2601, 2293
+[^31]: AS 2006 1425
+[^32]: Die Änderungen können unter AS 2003 4803 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Legge federale del 21 marzo 2003 sull'ingegneria genetica nel settore non umano (Legge sull'ingegneria genetica, LIG)"
 short: "LIG"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2003-705-20220101-it-xml-9.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20260801/it/xml/fedlex-data-admin-ch-eli-cc-2003-705-20260801-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sull’ingegneria genetica nel settore non umano
 
 (Legge sull’ingegneria genetica, LIG)
 
-del 21 marzo 2003 (Stato 1° gennaio 2022)
+del 21 marzo 2003 (Stato 1° agosto 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -447,15 +447,17 @@ I geni resistenti agli antibiotici impiegati nella medicina umana e veterinaria 
 
 ###### Art. 37a[^26] Periodo transitorio per la messa in commercio di organismi geneticamente modificati
 
-<sup>1</sup> Fino al 31 dicembre 2025 non possono essere rilasciate autorizzazioni per la messa in commercio, per fini agricoli, orticoli o forestali, di piante e parti di piante geneticamente modificate, di sementi geneticamente modificate e di altro materiale vegetale di moltiplicazione geneticamente modificato, nonché di animali geneticamente modificati.
+<sup>1</sup> Fino al 31 dicembre 2030 non possono essere rilasciate autorizzazioni per la messa in commercio, per fini agricoli, orticoli o forestali, di piante e parti di piante geneticamente modificate, di sementi geneticamente modificate e di altro materiale vegetale di moltiplicazione geneticamente modificato, nonché di animali geneticamente modificati.[^27]
 
 <sup>2</sup> Al più tardi entro la metà del 2024, il Consiglio federale sottopone all’Assemblea federale un disegno di legge volto a introdurre un regime di autorizzazione basato sui rischi applicabile a piante, parti di piante, sementi e altro materiale vegetale di moltiplicazione destinati all’impiego per fini agricoli, orticoli o forestali e ottenuti mediante nuove tecnologie di selezione senza inoculazione di materiale genetico transgenico, sempreché queste apportino per l’agricoltura, l’ambiente e i consumatori un valore aggiunto comprovato rispetto alle tecniche di selezione convenzionali.
+
+###### Art. 38 Referendum ed entrata in vigore
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2004[^27]<br>All. n. 4, art. 54 cpv. 2 II° per.: 1° agosto 2005[^28]<br>All. n. 3, art. 7*a*, 7*c* e 29 n. 1 lett. a<sup>bis</sup> e a<sup>quater</sup>: 2 maggio 2006[^29]<br>All. n. 3, rimanenti modifiche: ulteriormente
+Data dell’entrata in vigore: 1° gennaio 2004[^28]<br>All. n. 4, art. 54 cpv. 2 II° per.: 1° agosto 2005[^29]<br>All. n. 3, art. 7*a*, 7*c* e 29 n. 1 lett. a<sup>bis</sup> e a<sup>quater</sup>: 2 maggio 2006[^30]<br>All. n. 3, rimanenti modifiche: ulteriormente
 
 Allegato
 
@@ -463,35 +465,36 @@ Allegato
 
 # Modifica del diritto vigente
 
-…[^30]
+…[^31]
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6667; FF 2016 5883).
+[^2]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6667; FF 2016 5883).
 [^3]: RS 0.451.43
 [^4]: RS 0.451.431
 [^5]: FF 2000 2145
 [^6]: Boll. Uff., Allegati, Consiglio degli Stati, Sessione estiva 2001, pag. 22.
-[^7]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
-[^8]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
+[^7]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
+[^8]: Introdotto dalla cifra I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
 [^9]: RS 172.021
-[^10]: Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721). Di detta mod. é tenuto conto in tutto il presente testo.
+[^10]: Nuova espr. giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721). Di detta mod. é tenuto conto in tutto il presente testo.
 [^11]: RS 814.01
 [^12]: Nuovo testo giusta l’art. 2 n. 3 del DF del 27 set. 2013 (Convenzione di Aarhus), in vigore dal 1° giu. 2014 (RU 2014 1021; FF 2012 3841).
-[^13]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6667; FF 2016 5883).
+[^13]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6667; FF 2016 5883).
 [^14]: Nuovo testo giusta l’all. n. 33 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 [^15]: Nuovo testo giusta l’all. n. 93 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197, 1069; FF 2001 3764).
 [^16]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
-[^17]: Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721). Di detta mod. é tenuto conto in tutto il presente testo.
-[^18]: Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
+[^17]: Nuova espr. giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721). Di detta mod. é tenuto conto in tutto il presente testo.
+[^18]: Nuova espr. giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
 [^19]: RS 220
-[^20]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6667; FF 2016 5883).
-[^21]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6667; FF 2016 5883).
-[^22]: Nuovo testo della comminatoria giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
-[^23]: Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
-[^24]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
-[^25]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6667; FF 2016 5883).
-[^26]: Introdotto dal n. I della LF del 19 mar. 2010 (RU 2010 3233; FF 2009 4721). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2022 (RU 2022 415; FF 2021 1655).
-[^27]: DCF del 19 nov. 2003.
-[^28]: RU 2005 2601, 2293
-[^29]: RU 2006 1425
-[^30]: Le mod. possono essere consultate alla RU 2003 4803.
+[^20]: Nuovo testo giusta la cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6667; FF 2016 5883).
+[^21]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6667; FF 2016 5883).
+[^22]: Nuovo testo della comminatoria giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
+[^23]: Abrogato dalla cifra I della LF del 19 mar. 2010, con effetto dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
+[^24]: Nuovo testo giusta la cifra I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
+[^25]: Introdotto dalla cifra I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6667; FF 2016 5883).
+[^26]: Introdotto dalla cifra I della LF del 19 mar. 2010 (RU 2010 3233; FF 2009 4721). Nuovo testo giusta la cifra I della LF del 18 mar. 2022, in vigore dal 1° gen. 2022 (RU 2022 415; FF 2021 1655).
+[^27]: Nuovo testo giusta la cifra I della LF del 20 giu. 2025, in vigore dal 1° ago. 2026 (RU 2026 417; FF 2024 3134; 2025 412).
+[^28]: DCF del 19 nov. 2003.
+[^29]: RU 2005 2601, 2293
+[^30]: RU 2006 1425
+[^31]: Le mod. possono essere consultate alla RU 2003 4803.
