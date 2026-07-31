@@ -3,636 +3,159 @@ jurisdiction: "OW"
 number: "451.511"
 title: "Ausführungsbestimmungen über die Kantonsbibliothek"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/227783/de"
+version: "2026-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/451.511/versions/2032/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13475"
-format: "pdf"
+format: "lexwork"
 ---
 
 451.511
-Ausführungsbestimmungen
-über die Kantonsbibliothek
-vom 27. Oktober 2009 (Stand 1. Juni 2016)
+
+Ausführungsbestimmungen<br>über die Kantonsbibliothek
+
+vom 01.07.2026 (Stand 01.08.2026)
+
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 46 Absatz 2 des Bildungsgesetzes vom 16.
-März 20061),
-gestützt auf Artikel 121 Absatz 7 Buchstabe b sowie Artikel 132 Absatz 3
-Buchstabe e des Bildungsgesetzes vom 16. März 2006 2),
+
+gestützt auf Artikel 4 Absatz 2 Buchstabe c und Artikel 19 Absatz 2 des Kulturgesetzes vom 10. März 2016[^1],
+
 beschliesst:
-1. Aufgaben und Aufbau der Kantonsbibliothek
-Art. 1
 
-Aufgaben
+###### Art. 1 Aufgaben
 
-Die Kantonsbibliothek hat folgende Aufgaben: Sie *
-a. * ist eine der Öffentlichkeit zugängliche Studien- und Bildungsbibliothek;
-b. * sammelt, erschliesst, erhält und vermittelt Dokumente und Medien,
-die den Kanton Obwalden thematisieren und/oder die von Obwaldnerinnen und Obwaldnern geschaffen wurden (Obwaldensia);
-c. * sammelt Publiziertes aus den Gebieten der Staats- und Gemeindeverwaltung;
-d. * ist die Schul- und Gemeindebibliothek der Gemeinde Sarnen.
-1
+<sup>1</sup> Die Kantonsbibliothek
 
-Art. 2 *
+- a. ist eine der Öffentlichkeit zugängliche Bibliothek, die der Bildung, der Forschung und dem gesellschaftlichen Austausch dient;
+- b. sammelt, erschliesst, erhält und vermittelt Publikationen, die den Kanton Obwalden thematisieren und/oder die von Personen oder Institutionen aus Obwalden geschaffen wurden (Obwaldensia);
+- c. stellt ein Raum- und Infrastukturangebot bereit, das für das Lesen und Schreiben, das Studium, die Recherche sowie den gemeinsamen Austausch und Aufenthalt geeignet ist;
+- d. berät bei der Mediennutzung und Recherche;
+- e. ist die Gemeinde- und Schulbibliothek der Einwohnergemeinde Sarnen.
 
-…
+###### Art. 2 Tätigkeitsbereich
 
-Art. 3
+<sup>1</sup> Die Kantonsbibliothek erfüllt ihre Aufgaben durch:
 
-Tätigkeitsbereich
+- a. Ausleihe ihres Medienbestands;
+- b. Einrichtung und Unterhalt des Raum- und Infrastrukturangebots;
+- c. Führung digitaler Kataloge;
+- d. Durchführung von Publikumsveranstaltungen und Einführungen in die Bibliotheksnutzung;
+- e. Zusammenarbeit mit der Schule der Einwohnergemeinde Sarnen;
+- f. Zusammenarbeit mit den Gemeinde- und Schulbibliotheken.
 
-Die Kantonsbibliothek erfüllt ihren Zweck durch:
-a.
-Ausleihe ihrer Bestände im Rahmen der Benutzungsbestimmungen;
-b. * Vermittlung von Büchern im interbibliothekarischen Leihverkehr;
-1
+###### Art. 3 Kantonsbibliothekarin oder Kantonsbibliothekar
 
-1)
-2)
+<sup>1</sup> Die Kantonsbibliothekarin oder der Kantonsbibliothekar ist verantwortlich für die operative Führung und die fachliche Weiterentwicklung der Kantonsbibliothek. Sie oder er erlässt eine Benutzungsordnung.
 
-GDB 410.1
-GDB 410.1
+###### Art. 4 Bibliotheksausweis
 
-OGS 2009, 49
+<sup>1</sup> Die Ausleihberechtigung sowie die Zutrittsberechtigung ausserhalb des bedienten Ausleihbetriebs setzt eine persönliche Einschreibung und einen gültigen Bibliotheksausweis voraus.
 
-451.511
-c.
-d.
-e.
+<sup>2</sup> Mit der persönlichen Einschreibung erklären sich die Nutzerinnen und Nutzer schriftlich mit der Benutzungsordnung einverstanden.
 
-Führung eines entsprechenden Kataloges;
-Informationsdienste;
-Zusammenarbeit mit den Gemeinde- und Schulbibliotheken, namentlich deren Unterstützung bei bibliothekarischen und bibliothekstechnischen Belangen sowie im Rahmen von Weiterbildungsanlässen.
+<sup>3</sup> Nutzerinnen und Nutzer bis zum vollendeten 16. Altersjahr benötigen die schriftliche Einverständniserklärung eines Erziehungsberechtigten.
 
-Art. 4
+<sup>4</sup> Die Kantonsbibliothek stellt eingeschriebenen Nutzerinnen und Nutzern einen Bibliotheksausweis aus. Dieser ist persönlich und nicht übertragbar.
 
-Kantonsbibliothekarin oder Kantonsbibliothekar
+<sup>5</sup> Änderungen von Personalien sowie der Verlust des Bibliotheksausweises sind der Kantonsbibliothek unverzüglich zu melden.
 
-Die Kantonsbibliothekarin oder der Kantonsbibliothekar hat insbesondere folgende Aufgaben:
-a.
-sie oder er ist zuständig für die Entwicklung der Strategie zuhanden
-des Departementsvorstehers und die operative und kundenorientierte Führung der Kantonsbibliothek;
-b.
-sie oder er sogt für die richtige Handhabung der Benutzungsbestimmungen;
-c.
-sie oder er ist verantwortlich für den Bestand;
-d.
-sie oder er verfasst alljährlich zuhanden des Bildungs- und Kulturdepartements einen Tätigkeitsbericht.
-1
+###### Art. 5 Ausleihe
 
-2. Benützung der Kantonsbibliothek und Gebühren
-Art. 5
+<sup>1</sup> Die Kantonsbibliothek führt einen bedienten und unbedienten Ausleihbetrieb.
 
-Bibliotheksausweis
+<sup>2</sup> Der bediente und unbediente Ausleihbetrieb erfolgt in der Regel an sechs Tagen pro Woche.
 
-Für die Ausleihe aus der Kantonsbibliothek ist ein von der Kantonsbiblio thek ausgestellter Bibliotheksausweis erforderlich. Dieser ist persönlich
-und nicht übertragbar.
-1
+<sup>3</sup> Die Kantonsbibliothekarin oder der Kantonsbibliothekar legt Ausleihbeschränkungen, die Anzahl möglicher Ausleihen pro Person sowie die Ausleihfrist fest.
 
-Der Bibliotheksausweis muss bei jedem Ausleihvorgang vorgewiesen
-werden.
-2
+<sup>4</sup> Die Ausleihfrist kann verlängert werden, sofern keine Reservation für das entsprechende Medium vorliegt. Bereits ausgeliehene Medien können reserviert werden.
 
-Änderungen der Personalien sowie der Verlust des Ausweises sind der
-Bibliothek sofort zu melden.
-3
+<sup>5</sup> Der Medienbestand für Erwachsene darf nur an Personen ab 12 Jahren ausgeliehen werden. Bei der Ausleihe von Medien, deren Inhalte dem Jugendschutz unterliegen, gilt die offizielle Altersfreigabe. Vorbehalten bleiben Ausleihen an Kinder unter 12 Jahren in Begleitung der Eltern.
 
-Art. 6
+<sup>6</sup> Titel aus dem Medienbestand ausserhalb des Freihandbereichs (Magazin) können bestellt und in der Kantonsbibliothek abgeholt werden.
 
-Ausleihe
+###### Art. 6 Interbibliothekarischer Leihverkehr
 
-Die Ausleihfrist wird von der Kantonsbibliothek festgelegt. Sie kann unter
-Angabe der Ausweisnummer verlängert werden, sofern keine Reservation
-für das entsprechende Medium vorliegt.
-1
+<sup>1</sup> Medien, die in der Kantonsbibliothek nicht geführt werden, können gegen Gebühr im In- oder Ausland über den interbibliothekarischen Leihverkehr bestellt werden.
 
-2
+###### Art. 7 Videoüberwachung
 
-2
+<sup>1</sup> Zum Schutz vor Diebstahl, Sachbeschädigung, Belästigung und Verunreinigung werden Eingang und Räumlichkeiten der Kantonsbibliothek während des unbedienten Ausleihbetriebs mit einer Videoanlage überwacht.
 
-Bereits ausgeliehene Medien können reserviert werden.
+<sup>2</sup> Die Kantonsbibliothek informiert die Nutzerinnen und Nutzer angemessen über die Videoüberwachung während des unbedienten Ausleihbetriebs.
 
-451.511
-Die Anzahl gleichzeitig ausgeliehener Medien pro Person wird von der
-Kantonsbibliothek festgelegt.
-3
+<sup>3</sup> Der Betrieb, die Wartung und die Bearbeitung der Daten der Videoüberwachung obliegen der Kantonsbibliothekarin, dem Kantonsbibliothekar oder ihrer Stellvertretung.
 
-Art. 7
+###### Art. 8 Gebühren
 
-Ausleihbeschränkungen
+<sup>1</sup> Die Kantonsbibliothek erhebt folgende Gebühren:
 
-Für wertvolle Medien sowie für Bücher und Zeitschriften können von der
-Kantonsbibliothek Ausleihbeschränkungen festgelegt werden. Medien, die
-den Ausleihbeschränkungen unterliegen, können im Lesesaal eingesehen
-werden.
-1
+- a. Einschreibegebühr inklusive Bibliotheksausweis (einmalig): Fr. 5.–;
+- b. Ersatz eines verlorenen Bibliotheksausweises: Fr. 10.–;
+- c. Jahresgebühren für Erwachsene:
+  -  Fr. 30.– für die Ausleihe von analogen Medien sowie die Nutzung der Open Library,
+  -  Fr. 20.– für die Nutzung des digitalen Medienangebots;
+- d. Ausleihe von Video-Spielen: Fr. 5.– pro Medium (zusätzlich zur Jahresgebühr);
+- e. Ausleihe von DVDs: Fr. 2.– pro Medium (zusätzlich zur Jahresgebühr);
+- f. Mahnung von Medien, welche die Ausleihfrist überschritten haben:
+  -  erste Mahnung (zwei Tage nach Ablauf der Leihfrist) Fr. 5.–,
+  -  zweite Mahnung (14 Tage nach Ablauf der Leihfrist) Fr. 15.–,
+  -  dritte Mahnung (25 Tage nach Ablauf der Leihfrist) Fr. 20.–;
+- g. nicht zurückgebrachte oder beschädigte Medien: Fr. 15.– sowie der Neupreis des Mediums;
+- h. Reservation ausgeliehener Medien: Fr. 2.–;
+- i. interbibliothekarischer Leihverkehr:
+  -  Inland: Fr. 12.– pro Medium sowie allfällige weitere Gebühren der ausleihenden Bibliothek,
+  -  Ausland: Die effektiven Kosten der ausleihenden Bibliothek, mindestens aber Fr. 20.–,
+  -  Fr. 5.– pro 20 Seiten bei Kopienbestellungen für Medien fremder Bibliotheken;
+- j. Fotokopien bei Selbstkopieren:
+  -  Schwarz-Weiss-Kopien pro Seite: A4 Fr. –.20, A3 Fr. –.40,
+  -  Farbkopien pro Seite: A4 Fr. –.50, A3 Fr. 1.–;
+- k. Kopieraufträge: Fr. 10.– und Betrag pro Seite gemäss Buchstabe j.
 
-Bücher mit Druckjahr vor 1950 werden nicht ausgeliehen und können im
-Lesesaal eingesehen werden.
-2
+<sup>2</sup> Unentgeltlich ist die Nutzung analoger Medien innerhalb der Bibliothek. Ebenfalls unentgeltlich ist die Ausleihe von Medien für:
 
-Der Erwachsenenbestand darf nur an Personen ab 12 Jahren (Bücher)
-beziehungsweise 14 Jahren (DVD’s) ausgeliehen werden.
-3
+- a. Jugendliche bis zum vollendeten 18. Altersjahr;
+- b. den amtlichen Gebrauch in der kantonalen Verwaltung (inkl. Lehrpersonen der kantonalen Schulen);
+- c. die Schule der Einwohnergemeinde Sarnen.
 
-Art. 8
+<sup>3</sup> In Härtefällen können Gebühren gemäss Absatz 1 Buchstabe a bis c teilweise oder ganz erlassen werden.
 
-Interbibliothekarischer Leihverkehr
+###### Art. 9 Publikumsveranstaltungen
 
-Fachbücher und Zeitschriftenartikel, die in der Kantonsbibliothek nicht
-vorhanden sind, können im Inland gegen Gebühr über den interbibliothekarischen Leihverkehr bestellt werden.
-1
+<sup>1</sup> Die Kantonsbibliothek organisiert regelmässig öffentliche Veranstaltungen in verschiedenen Formaten für unterschiedliche Zielgruppen.
 
-Art. 9
+<sup>2</sup> Bei der Planung und Durchführung der Veranstaltungen wird die Zusammenarbeit mit lokalen und regionalen Partnerinnen und Partnern angestrebt.
 
-Ausschluss
+<sup>3</sup> Für den Zugang zu Publikumsveranstaltungen können Eintrittspreise erhoben werden.
 
-Wer die Benutzungsbestimmungen schwerwiegend oder wiederholt verletzt, kann von der Kantonsbibliothek befristet oder ganz von der
-Bibliotheksbenützung ausgeschlossen werden.
-1
+###### Art. 10 Ausschluss
 
-Art. 10
+<sup>1</sup> Wer die Benutzungsordnung schwerwiegend oder wiederholt verletzt, kann befristet oder ganz von der Nutzung der Kantonsbibliothek ausgeschlossen werden.
 
-Führungen
+###### Art. 11 Öffnungszeiten
 
-Das Personal der Kantonsbibliothek führt interessierte Gruppen und
-Schulklassen auf Voranmeldung durch die Bibliothek und informiert über
-die verschiedenen Möglichkeiten der Bibliotheksbenützung.
-1
+<sup>1</sup> Das Bildungs- und Kulturdepartement legt die Öffnungszeiten fest.
 
-Art. 11
+**Informationen zum Erlass**
 
-Öffnungszeiten
+Ursprüngliche Fundstelle: OGS 2026, 021
 
-Das Bildungs- und Kulturdepartement legt die Öffnungszeiten der
-Kantonsbibliothek in Absprache mit der Kantonsbibliothekarin oder dem
-Kantonsbibliothekar fest.
-1
+Ursprüngliches Inkrafttreten: 1. August 2026
 
-3
+Aufgehobener Erlass:
 
-451.511
-Art. 12
+AB über die Kantonsbibliothek vom 27. Oktober 2009 (OGS 2009, 49, OGS 2016 21)
 
-Gebühren
+2026, 021
 
-Die Benützung der Medien innerhalb der Bibliothek sowie die Ausleihe
-für den amtlichen Gebrauch in der kantonalen Verwaltung ist unentgeltlich.
-1
+# Änderungstabelle - Nach Beschluss
 
-Die Kantonsbibliothek erhebt folgende Gebühren:
-a. * Bibliotheksausweis: Fr. 5.– und für den Ersatz eines verlorenen
-Bibliotheksausweises Fr. 10.–;
-b. * Jahresgebühren für Erwachsene (für Kinder und Jugendliche wird
-keine Jahresgebühr erhoben):
-1. * Fr. 30.– für die Ausleihe von physischen Medien (beispielsweise die Ausleihe von Büchern, Videos, CDs) und
-2. * Fr. 20.– für die Benützung der Digitalen Bibliothek Zentralschweiz (DiBiZentral);
-c. * Ausleihe von DVDs und Videos: Fr. 2.– pro Medium;
-d. * Mahnung von Medien, welche die Ausleihfrist überschritten haben:
-1.
-erste Mahnung (zwei Tage nach Ablauf der Leihfrist) Fr. 5.–,
-2.
-zweite Mahnung (14 Tage nach Ablauf der Leihfrist) Fr. 10.–,
-3.
-dritte Mahnung (25 Tage nach Ablauf der Leihfrist) Fr. 15.–;
-e. * nicht zurückgebrachte oder beschädigte Medien: Bearbeitungsgebühr von Fr. 10.– sowie die Ersatzkosten des Mediums;
-f. * Reservation ausgeliehener Medien (eingeschlossen die schriftliche
-Mitteilung): Fr. 2.–;
-g. * interbibliothekarischer Leihverkehr: Fr. 12.– pro Medium (eingeschlossen die schriftliche Mitteilung) sowie weitere allfällige Gebühren der ausleihenden Bibliothek; Fr. 5.– pro 20 Seiten bei Kopienbestellungen; bei Bestellungen aus dem Ausland werden die effektiven
-Kosten der ausleihenden Bibliothek, aber mindestens Fr. 20.- verrechnet;
-h. * Fotokopien bei Selbstkopieren:
-1. * Schwarz/weiss Kopien: A4 Fr. –.20, A3 Fr. –.40;
-2. * Farbkopien: A4 Fr. –.50, A3 Fr. 1.–;
-i. * Kopieraufträge: Bearbeitungsgebühr von Fr. 10.– und Betrag pro
-Kopie gemäss Buchstabe h.
-2
-
-In Härtefällen kann die Gebühr für den Bibliotheksausweis und die
-Jahresgebühr gemäss Absatz 2 Buchstabe a und b dieses Artikels erlassen werden. *
-3
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.07.2026 | 01.08.2026 | Erlass | Erstfassung | 2026, 021 |
 
-451.511
-3. Schlussbestimmungen
-Art. 13
+# Änderungstabelle - Nach Artikel
 
-Ablösung und Aufhebung bisherigen Rechts
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.07.2026 | 01.08.2026 | Erstfassung | 2026, 021 |
 
-Durch diese Ausführungsbestimmungen wird im Sinne von Art. 132 Abs.
-3 Bst. e des Bildungsgesetzes 3) die Verordnung über die Kantonsbibliothek und die Schulbibliotheken (Bibliothekenverordnung) vom 7. September 19784) abgelöst und ausser Kraft gesetzt.
-1
-
-Die Ausführungsbestimmungen über die Benützung der Kantonsbibliothek vom 9. Juli 19965) werden aufgehoben.
-2
-
-Art. 14
-1
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten am 1. Dezember 2009 in Kraft.
-
-Informationen zum Erlass
-Ursprüngliche Fundstelle: OGS 2016, 49
-Ursprüngliches Inkrafttreten: 1. Dezember 2009
-Geändert durch:
-- Nachtrag vom 5. April 2016, in Kraft seit 1. Juni 2016 (OGS 2016, 21)
-
-3)
-4)
-5)
-
-GDB 410.1
-OGS 1978, 45, OGS 1997, 32, OGS 2001, 83, OGS 2007, 13
-OGS 1997, 22, OGS 1999, 28, OGS 2001, 39, OGS 2003, 5, OGS 2004, 25
-5
-
-451.511
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-27.10.2009
-05.04.2016
-05.04.2016
-05.04.2016
-05.04.2016
-05.04.2016
-05.04.2016
-05.04.2016
-05.04.2016
-
-01.12.2009
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-
-OGS 2009, 49
-OGS 2006, 21
-OGS 2006, 21
-OGS 2006, 21
-OGS 2006, 21
-OGS 2006, 21
-OGS 2006, 21
-OGS 2006, 21
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-eingefügt
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-eingefügt
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-eingefügt
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-eingefügt
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-eingefügt
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-Erlass
-Art. 1 Abs. 1
-Art. 1 Abs. 1, a.
-Art. 1 Abs. 1, b.
-Art. 1 Abs. 1, c.
-Art. 1 Abs. 1, d.
-Art. 2
-Art. 3 Abs. 1, b.
-Art. 12 Abs. 2,
-a.
-Art. 12 Abs. 2,
-b.
-Art. 12 Abs. 2,
-b., 1.
-Art. 12 Abs. 2,
-b., 2.
-Art. 12 Abs. 2,
-c.
-Art. 12 Abs. 2,
-d.
-Art. 12 Abs. 2,
-e.
-Art. 12 Abs. 2,
-f.
-Art. 12 Abs. 2,
-g.
-Art. 12 Abs. 2,
-h.
-Art. 12 Abs. 2,
-h., 1.
-Art. 12 Abs. 2,
-h., 2.
-Art. 12 Abs. 2,
-i.
-Art. 12 Abs. 3
-
-geändert
-
-OGS 2006, 21
-
-6
-
-451.511
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 1 Abs. 1
-Art. 1 Abs. 1, a.
-Art. 1 Abs. 1, b.
-Art. 1 Abs. 1, c.
-Art. 1 Abs. 1, d.
-Art. 2
-Art. 3 Abs. 1, b.
-Art. 12 Abs. 2,
-a.
-Art. 12 Abs. 2,
-b.
-Art. 12 Abs. 2,
-b., 1.
-Art. 12 Abs. 2,
-b., 2.
-Art. 12 Abs. 2,
-c.
-Art. 12 Abs. 2,
-d.
-Art. 12 Abs. 2,
-e.
-Art. 12 Abs. 2,
-f.
-Art. 12 Abs. 2,
-g.
-Art. 12 Abs. 2,
-h.
-Art. 12 Abs. 2,
-h., 1.
-Art. 12 Abs. 2,
-h., 2.
-Art. 12 Abs. 2,
-i.
-Art. 12 Abs. 3
-
-27.10.2009
-05.04.2016
-05.04.2016
-05.04.2016
-05.04.2016
-05.04.2016
-05.04.2016
-05.04.2016
-05.04.2016
-
-01.12.2009
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-
-OGS 2009, 49
-OGS 2006, 21
-OGS 2006, 21
-OGS 2006, 21
-OGS 2006, 21
-OGS 2006, 21
-OGS 2006, 21
-OGS 2006, 21
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-eingefügt
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-eingefügt
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-eingefügt
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-eingefügt
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-eingefügt
-
-OGS 2006, 21
-
-05.04.2016
-
-01.06.2016
-
-geändert
-
-OGS 2006, 21
-
-7
+[^1]: GDB 451.1
