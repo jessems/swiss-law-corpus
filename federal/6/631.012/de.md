@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260601-de-xml-1.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260801-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über Zollerleichterungen für Waren <br>je nach Verwendu
 
 (Zollerleichterungsverordnung, ZEV)
 
-vom 4. April 2007 (Stand am 1. Juni 2026)
+vom 4. April 2007 (Stand am 1. August 2026)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -374,14 +374,14 @@ Anhang 1
 | 1003. 90 49 | Gerste | zur Herstellung von Malzextrakten für Nahrungsmittel | 1.85 |
 | 1004. 10 00 | *Avena Strigosa* Schreb. | zur Gründüngung | —.10 |
 | 1005. 90 29 | Maiskörner | zur Herstellung von Pop-Corn zur menschlichen Ernährung | —.50 |
-| 1007. 90 29 | Körnersorghum | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 3.00 |
+| 1007. 90 29 | Körnersorghum | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 2.— |
 | 1008. 10 29 | Buchweizen | zur Herstellung von Nahrungsmitteln ohne Futtermittelanfall | —.60 |
 | 1008. 10 29 | Buchweizen | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 29 29 | Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 30 20 | Kanariensaat | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 40 29 | Fonio *(Digitaria spp.)* | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.00 |
 | 1008. 50 29 | Quinoa *(Chenopodium quinoa)* | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.00 |
-| 1008. 60 39 | Triticale | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 6.00 |
+| 1008. 60 39 | Triticale | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.— |
 | 1008. 90 27 | Anderes Getreide | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.00 |
 | 1101. 00 43 | Dinkelmehl | zur industriellen Herstellung von Stärke, Kleber und Glukose | —.75 |
 | 1101. 00 48 | Weizenmehl | zur industriellen Herstellung von Stärke, Kleber und Glukose | —.75 |
