@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.12"
 title: "Verordnung über das Anstellungsverhältnis der Lehrpersonen"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257348/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13704"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über das Anstellungsverhältnis der Lehrpersonen
 (Lehrpersonenverordnung, LPV)
-vom 25. April 2008 (Stand 1. Januar 2026)
+vom 25. April 2008 (Stand 1. August 2026)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 36 und 120 des Bildungsgesetzes vom 16. März
 20061),
@@ -34,8 +34,8 @@ Anwendbare Vorschriften
 1
 
 Soweit diese Verordnung keine abweichenden Bestimmungen enthält,
-richtet sich das Anstellungsverhältnis nach Artikel 32 ff. des Staatsverwaltungsgesetzes2), nach Artikel 26 bis 35 sowie 92 des Bildungsgesetzes3)
-und nach der Personalverordnung4).
+richtet sich das Anstellungsverhältnis nach Artikel 32 ff. des Staatsverwaltungsgesetzes2), nach Artikel 26 bis 35 des Bildungsgesetzes 3) und nach
+der Personalverordnung4). *
 
 1)
 2)
@@ -61,8 +61,12 @@ Die Lehrbewilligung wird vom Bildungs- und Kulturdepartement zuhanden der Anstel
 welchen die Anforderungen gemäss Art. 27 Abs. 1 und 2 des Bildungsgesetzes5) erfüllt sind.
 2
 
-Werden die Anforderungen gemäss Art. 27 Abs. 1 und 2 des Bildungsgesetzes nicht erfüllt, so hat die Lehrperson unter Mitwirkung der Anstellungsinstanz an das Bildungs- und Kulturdepartement unaufgefordert ein
-Gesuch um Erteilung der befristeten Lehrbewilligung zu stellen.
+Werden die Anforderungen gemäss Art. 27 Abs. 1 und 2 des Bildungsgesetzes an den Schulen der Einwohnergemeinde nicht erfüllt, so hat die
+Lehrperson unter Mitwirkung der Anstellungsinstanz an das Bildungs- und
+Kulturdepartement unaufgefordert ein Gesuch um Erteilung der befristeten Lehrbewilligung zu stellen. *
+2a
+
+Werden die Anforderungen gemäss Art. 27 Abs. 1 und 2 des Bildungsgesetzes an den kantonalen Schulen nicht erfüllt, so wird mit dem Anstellungsvertrag eine befristete Lehrbewilligung erteilt. *
 3
 
 Mit der Erteilung der befristeten Lehrbewilligung ist die Auflage zu verbinden, innert angemessener Frist die Anforderungen gemäss Art. 27
@@ -84,22 +88,17 @@ a.
 den beruflichen Auftrag;
 b.
 die Ressourcen für Klassenlehrpersonen;
-c.
-die Ressourcen für besondere Aufgaben (Schulbetriebs- und Schulentwicklungspool);
+c. * die Ressourcen für besondere Aufgaben (z.B. Schulbetriebs- und
+Schulentwicklungspool);
 d.
 die Altersentlastung, Kompensation.
 Art. 4
+1
 
 Beruflicher Auftrag der Lehrpersonen
 
-1
-
-Der berufliche Auftrag der Lehrpersonen umfasst die Auftragsfelder Unterricht, Schülerinnen und Schüler bzw. Studierende, Schule und Lehrperson.
-2
-
-Die Lehrpersonen arbeiten mit den Erziehungsberechtigten und weiteren
-an der Schule Beteiligten zusammen.
-
+Der berufliche Auftrag der Lehrpersonen umfasst die Auftragsfelder Unterricht, Schülerinnen und Schüler, Studierende bzw. Lernende, Schule
+und Lehrperson. *
 5)
 
 2
@@ -107,12 +106,17 @@ an der Schule Beteiligten zusammen.
 GDB 410.1
 
 410.12
+2
+
+Die Lehrpersonen arbeiten mit den Eltern bzw. Erziehungsberechtigten
+und weiteren an der Schule Beteiligten zusammen. *
 3
 
 Die prozentuale Verteilung der Jahresarbeitszeit gemäss Art. 10 dieser
 Verordnung auf die Auftragsfelder der Volksschullehrpersonen gilt wie
-folgt: Unterricht ca. 87,5% (ca. 1632 Stunden), Schülerinnen und Schüler
-bzw. Studierende ca. 5% (ca. 93 Stunden), Schule ca. 5% (ca. 93 Stunden), Lehrperson ca. 2,5% (ca. 47 Stunden). *
+folgt: Unterricht ca. 87,5% (ca. 1632 Stunden), Schülerinnen und Schüler,
+Studierende bzw. Lernende ca. 5% (ca. 93 Stunden), Schule ca. 5% (ca.
+93 Stunden), Lehrperson ca. 2,5% (ca. 47 Stunden). *
 4
 
 Der berufliche Auftrag gilt im Grundsatz für Vollzeit und Teilzeit arbeitende Lehrpersonen. Teilzeit arbeitende Lehrpersonen erfüllen die einzelnen
@@ -137,9 +141,8 @@ Verordnung hinausgehen, vereinbart das Rektorat bzw. die Schulleitung
 mit der Lehrperson im gegenseitigen Einverständnis. *
 9
 
-Lehrpersonen sind verpflichtet, den Unterricht nach anerkannten methodischen und didaktischen Grundsätzen durchzuführen und die ihnen anvertrauten Schülerinnen und Schüler bzw. Studierenden ihren Fähigkeiten
-entsprechend zu fördern und zu fordern und ihnen mit Wertschätzung zu
-begegnen.
+Lehrpersonen sind verpflichtet, den Unterricht nach anerkannten methodischen und didaktischen Grundsätzen durchzuführen und die ihnen anvertrauten Schülerinnen und Schüler, Studierenden bzw. Lernenden ihren
+Fähigkeiten entsprechend zu fördern und zu fordern und ihnen mit Wertschätzung zu begegnen. *
 Art. 5
 
 Auftragsfeld Unterricht
@@ -149,37 +152,35 @@ Auftragsfeld Unterricht
 Das Auftragsfeld Unterricht umfasst:
 a.
 den Unterricht planen, vorbereiten, organisieren, durchführen, auswerten und dokumentieren;
-b.
-ausgerichtet auf die Selbst-, Sozial- und Sachkompetenz der Schülerinnen und Schüler bzw. Studierenden lehren und erziehen;
-c.
-Schülerinnen und Schüler bzw. Studierende regelmässig lernzielund förderorientiert beurteilen;
-d.
-unterrichtsbezogen mit andern Lehrpersonen zusammenarbeiten;
+b. * ausgerichtet auf die fachlichen und überfachlichen Kompetenzen der
+Schülerinnen und Schüler, Studierenden bzw. Lernenden lehren und
+erziehen;
 3
 
 410.12
+c. * Schülerinnen und Schüler, Studierende bzw. Lernende regelmässig
+lernziel- und förderorientiert beurteilen;
+d.
+unterrichtsbezogen mit andern Lehrpersonen zusammenarbeiten;
 e.
-
 vor und nach dem Unterricht sowie in den Unterrichtspausen präsent sein.
-
 Art. 6
 
-Auftragsfeld Schülerinnen und Schüler bzw. Studierende
+Auftragsfeld Schülerinnen und Schüler, Studierende bzw.
+Lernende *
 
 1
 
-Das Auftragsfeld Schülerinnen und Schüler bzw. Studierende umfasst:
+Das Auftragsfeld Schülerinnen und Schüler, Studierende bzw. Lernende
+umfasst: *
 a.
 ausserhalb des Auftragsfeldes Unterricht lehren und beraten (Lernbegleitung);
-b.
-regelmässig und bei Bedarf (je nach Stufe) mit den Erziehungsberechtigten und den Schülerinnen und Schülern bzw. Studierenden
-den Entwicklungsverlauf, den Lernerfolg und die Beurteilungsdokumentation besprechen;
+b. * regelmässig und bei Bedarf (je nach Stufe) mit den Eltern bzw. Erziehungsberechtigten und den Schülerinnen und Schülern, Studierenden bzw. Lernenden den Entwicklungsverlauf, den Lernerfolg
+und die Beurteilungsdokumentation besprechen;
 c.
 mit Schuldiensten, andern Amtsstellen, abnehmenden Schulen und
 Institutionen zusammenarbeiten;
-d.
-das Umfeld der Schülerinnen und Schüler bzw. Studierenden über
-Elternabende bzw. Elternanlässe fördern;
+d. * das Umfeld der Schülerinnen und Schüler, Studierenden bzw. Lernenden über Elternabende bzw. Elternanlässe fördern;
 e.
 für die nötige Information und Kommunikation sorgen.
 Art. 7
@@ -204,12 +205,13 @@ f.
 an der Qualitätssicherung und Qualitätsentwicklung der Schule mitarbeiten (zum Beispiel in Hospitationsgruppen und kantonal organisierten Veranstaltungen);
 g.
 an Vernehmlassungen mit bildungspolitischem Inhalt teilnehmen;
-h.
-allenfalls die Verantwortung für und die Betreuung von Arbeitsräumen, Geräten usw. übernehmen.
-
 4
 
 410.12
+h.
+
+allenfalls die Verantwortung für und die Betreuung von Arbeitsräumen, Geräten usw. übernehmen.
+
 Art. 8
 
 Auftragsfeld Lehrperson
@@ -280,17 +282,19 @@ Umlagerungen der Arbeitszeit zwischen den Auftragsfeldern
 
 1
 
-Lehrpersonen, die innerhalb des beruflichen Auftrags Aufgaben im Sinne von Art. 30 und 31 dieser Verordnung übernehmen, erhalten hierfür
-von der Anstellungsinstanz eine Pensenreduktion im Auftragsfeld Unterricht.
+Lehrpersonen, die innerhalb des beruflichen Auftrags Aufgaben im Sinne von Art. 30, 31 oder 31a dieser Verordnung übernehmen, erhalten
+hierfür von der Anstellungsinstanz eine Pensenreduktion im Auftragsfeld
+Unterricht. *
 2
 
-In Ausnahmefällen können Aufgaben im Sinne von Art. 30 und 31 dieser
-Verordnung ganz oder teilweise zu Lasten eines unterrichtsfreien Auftragsfeldes geleistet werden.
+In Ausnahmefällen können Aufgaben im Sinne von Art. 30, 31 oder 31a
+dieser Verordnung ganz oder teilweise zu Lasten eines unterrichtsfreien
+Auftragsfeldes geleistet werden. *
 3
 
 Grundsätzlich sollen beruflicher Auftrag und Aufgaben im Sinne von Art.
-30 und 31 dieser Verordnung zusammen ein 100 Prozent-Pensum nicht
-übersteigen.
+30, 31 und 31a dieser Verordnung zusammen ein 100 Prozent-Pensum
+nicht übersteigen. *
 Art. 13
 
 Herabsetzung der Unterrichtsverpflichtung
@@ -379,20 +383,16 @@ einer Lektionsentlastung gewährt werden.
 2
 
 Wenn folgende private Ereignisse und Verpflichtungen in die Unterrichtszeit fallen, haben Lehrpersonen Anspruch auf bezahlten Urlaub:
-a.
-einen freien Tag für die eigene Trauung, die Geburt eines eigenen
-Kindes, die Trauung eines eigenen Kindes oder für den Umzug des
-eigenen Haushalts;
+a. * einen freien Tag für die eigene Trauung, die Trauung eines eigenen
+Kindes oder für den Umzug des eigenen Haushalts;
 b.
 bis drei Tage bei Todesfällen in der eigenen Familie (Ehe- oder Lebenspartner, Kinder, Eltern oder Schwiegereltern).
 3
 
 Für die Bewilligung von zusätzlichem bezahltem Urlaub sind zuständig:
-a.
-die Schulleitung für einen Arbeitstag pro Jahr;
-b.
-die Departementsvorsteherin oder der Departementsvorsteher bis
-zu zehn Arbeitstagen pro Jahr;
+a. * das Rektorat bzw. die Schulleitung für einen Arbeitstag pro Jahr;
+b. * die Departementsvorsteherin oder der Departementsvorsteher bzw.
+das Schulratspräsidium bis zu zehn Arbeitstagen pro Jahr;
 c.
 der Regierungsrat bzw. der Einwohnergemeinderat bei mehr als
 zehn Arbeitstagen.
@@ -410,11 +410,12 @@ Für die Bewilligung von unbezahltem Urlaub ist das Rektorat bzw. die
 Schulleitung zuständig.
 Art. 20
 
-Mutterschaftsurlaub
+Mutterschafts- und Vaterschaftsurlaub *
 
 1
 
-Mutterschaftsurlaub, welcher in die Schulferien fällt, kann nicht nachbezogen werden.
+Mutterschafts- und Vaterschaftsurlaub, welcher in die Schulferien fällt,
+kann nicht nachbezogen werden. *
 4. Beurteilung
 Art. 21
 1
@@ -453,9 +454,9 @@ b.
 die umfassende Beurteilung erfolgt ganzheitlich und berücksichtigt
 die didaktischen und methodischen Fähigkeiten sowie das Lehr- und
 Teamverhalten;
-c.
-die umfassende Beurteilung durch das Rektorat bzw. die Schulleitung stützt sich insbesondere auf deren eigene Beobachtungen, auf
-die Selbstevaluation durch die Lehrperson sowie auf die Rückmeldung der Schülerinnen und Schüler bzw. der Studierenden, der Erziehungsberechtigten und allfälliger weiterer Partner der Schule;
+c. * die umfassende Beurteilung durch das Rektorat bzw. die Schulleitung stützt sich insbesondere auf deren eigene Beobachtungen, auf
+die Selbstevaluation durch die Lehrperson sowie auf die Rückmeldung der Schülerinnen und Schüler, Studierenden bzw. Lernenden,
+der Eltern bzw. Erziehungsberechtigten und allfälliger weiterer Partner der Schule;
 d.
 die Lehrpersonen werden anhand von mindestens drei Beurteilungsstufen beurteilt.
 5. Entlöhnung, Sozialleistungen, Versicherungen
@@ -485,7 +486,7 @@ b. Ausnahmen
 
 1
 
-Lehrpersonen mit einer Lehrbewilligung, welche nicht für die unterrichtete Stufe gilt, werden ein Lohnband tiefer eingereiht.
+Lehrpersonen mit einer Lehrbewilligung, welche nicht für die unterrichtete Stufe gilt, werden in der Regel ein Lohnband tiefer eingereiht. *
 2
 
 Personen ohne Lehrdiplom werden unter Berücksichtigung von Vorbildung und beruflicher Erfahrung mindestens zwei Lohnbänder tiefer eingestuft.
@@ -546,8 +547,7 @@ Stellvertretungen, deren Einsatz mehr als drei Monate dauert, werden
 mit einem öffentlich-rechtlichen Anstellungsvertrag ordentlich angestellt.
 6
 
-Festangestellte Lehrpersonen, die eine Stellvertretung übernehmen, erhalten für die Zeitdauer der Stellvertretung eine Pensenerweiterung zu
-den Anstellungsbedingungen der festen Anstellung.
+Festangestellte Lehrpersonen, die eine Stellvertretung übernehmen, erhalten für die Zeitdauer der Stellvertretung in der Regel eine Pensenerweiterung zu den Anstellungsbedingungen der festen Anstellung. *
 Art. 29
 
 Steuerung des Lohnaufwandes
@@ -606,11 +606,11 @@ Klassenpool
 1
 
 Die Einwohnergemeinde stellt für anspruchsvolle Klassensituationen
-einen Klassenpool zur Verfügung, der mindestens 3/4 Lektionen bzw.
-2.59 Stellenprozente pro Klasse beträgt.
+einen Klassenpool zur Verfügung, der mindestens eine halbe Lektion
+bzw. 1.72 Stellenprozente pro Klasse beträgt. *
 2
 
-Der Klassenpool wird nur für die Schulen der Volksschulstufen geschaffen.
+Der Klassenpool wird nur für die Schulen der Einwohnergemeinde geschaffen. *
 3
 
 Der Klassenpool stellt den Lehrpersonen Ressourcen für die Bewältigung anspruchsvoller Aufgaben bei der Klassenführung zur Verfügung.
@@ -652,10 +652,8 @@ a.
 schulinterne Weiterbildungen;
 b.
 kantonale Bildungstage;
-c.
-thematisch verpflichtende Weiterbildungskurse;
-d.
-thematisch frei wählbare Weiterbildungskurse;
+c. * verpflichtende berufliche Weiterbildungskurse;
+d. * frei wählbare berufliche Weiterbildungskurse;
 e.
 Zusatzausbildungen zur Ausübung einer Kaderfunktion;
 f.
@@ -666,9 +664,9 @@ h.
 Intensivweiterbildungen.
 2
 
-Nachqualifikationen für die Erlangung der Lehrbewilligung in einzelnen
-Unterrichtsfächern gelten als Ausbildungen und sind nicht Gegenstand
-dieser Verordnung.
+Nachqualifikationen für die Erlangung der Lehrbewilligung für eine Stufe
+oder in einzelnen Unterrichtsfächern gelten in der Regel als Ausbildungen
+und sind nicht Gegenstand dieser Verordnung. *
 3
 
 Die Weiterbildungsangebote sind regelmässig zu evaluieren.
@@ -682,10 +680,9 @@ Intensivweiterbildung
 Intensivweiterbildungen dauern in der Regel drei Monate. Während dieser Zeit sind die Lehrpersonen von der Unterrichtstätigkeit befreit und beziehen den ordentlichen Lohn.
 2
 
-Intensivweiterbildungen können die Rektorate bzw. Schulleitungen in
-Absprache mit dem Bildungs- und Kulturdepartement im Rahmen der zur
-Verfügung stehenden Voranschlagskredite jenen Lehrpersonen gewähren, die mindestens zehn Jahre unterrichtet haben. Eine wiederholte
-Gewährung von Intensivweiterbildung ist möglich.
+Intensivweiterbildungen können die Rektorate bzw. Schulleitungen im
+Rahmen der zur Verfügung stehenden Budgetkredite jenen Lehrpersonen
+gewähren, die mindestens zehn Jahre unterrichtet haben. Eine wiederholte Gewährung von Intensivweiterbildung ist möglich. *
 3
 
 Es besteht kein Anrecht auf Intensivweiterbildung.
@@ -701,40 +698,33 @@ a.
 die Rektorate bzw. Schulleitungen für schulinterne Weiterbildungen;
 b.
 das zuständige Amt für die kantonalen Bildungstage;
-c.
-das zuständige Amt bzw. die Rektorate und Schulleitungen für die
-thematisch verpflichtenden Weiterbildungen.
-
+c. * das zuständige Amt oder die Rektorate für die frei wählbaren und
+verpflichtenden beruflichen Weiterbildungen;
+d. * das zuständige Amt oder die Rektorate für die Berufseinführung;
+e. * das zuständige Amt oder die Rektorate für die Intensivweiterbildungen.
 13
 
 410.12
 2
 
-Die thematisch frei wählbaren Weiterbildungskurse, die Berufseinführungen und die Intensivweiterbildungen werden in der Regel von den anerkannten Aus- und Weiterbildungsinstitutionen, allenfalls auf Bestellung
-des zuständigen Amts, angeboten.
+…*
+
 Art. 37
 
-Kostentragung, Teilnehmendenbeiträge, Weiterbildungsvertrag
+Kostentragung *
 
 1
 
-Die Kurskosten werden, nach Abzug der Teilnehmendenbeiträge im
-Volksschulbereich von der Einwohnergemeinde, in welcher die betreffende Lehrperson unterrichtet, im Gymnasial- und Berufsbildungsbereich
-vom Kanton getragen. *
-2
-
-…*
-
-3
-
-Für die thematisch frei wählbaren Weiterbildungskurse werden Teilnehmendenbeiträge erhoben, die vom Bildungs- und Kulturdepartement festgelegt werden.
-4
+Unter Vorbehalt von Absatz 5 werden die Weiterbildungskosten (Kurskosten, Spesen und allfällige Stellvertretungskosten) im Volksschulbereich von der Einwohnergemeinde, in welcher die betreffende Lehrperson
+unterrichtet, im Gymnasial- und Berufsbildungsbereich vom Kanton getragen. *
+2–4
 
 …*
 
 5
 
-Bei Zusatzausbildungen und Intensivweiterbildungen ist ein Weiterbildungsvertrag abzuschliessen.
+Insbesondere bei Zusatzausbildungen und Intensivweiterbildungen ist
+ein Weiterbildungsvertrag abzuschliessen. *
 Art. 38
 
 Verfahren
@@ -743,7 +733,7 @@ Verfahren
 
 Die Rektorate bzw. Schulleitungen ermitteln im Rahmen der Personalführung zusammen mit den Lehrpersonen den Weiterbildungsbedarf. Sie
 bewilligen den Besuch von Weiterbildungsangeboten gemäss Art. 34 Abs.
-1 Bst. c, d und g dieser Verordnung.
+1 Bst. d dieser Verordnung. *
 7. Stellenausschreibung und Anstellungsbefugnisse
 Art. 39
 
@@ -754,14 +744,6 @@ Stellenausschreibung
 Offene Stellen werden grundsätzlich durch das Personalamt (für die
 kantonalen Schulen) oder die Schulleitung (für die Schulen der
 Einwohnergemeinden) gemäss Art. 8 der Personalverordnung6) ausgeschrieben.
-
-6)
-
-14
-
-GDB 141.11
-
-410.12
 Art. 40
 
 Anstellungsinstanz
@@ -774,8 +756,16 @@ Schulleiterin bzw. der stellvertretende Schulleiter der Schulen der
 Einwohnergemeinden vom Einwohnergemeinderat.
 2
 
-Der Prorektor oder die Prorektorin der kantonalen Schulen werden vom
-zuständigen Amt angestellt.
+Die Prorektoren und Prorektorinnen der kantonalen Schulen werden in
+Zusammenarbeit mit dem Personalamt vom zuständigen Amt angestellt. *
+
+6)
+
+14
+
+GDB 141.11
+
+410.12
 3
 
 Die Lehrpersonen der kantonalen Schulen werden in Zusammenarbeit
@@ -813,22 +803,33 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 die Verordnung über den Kindergarten und die Volksschule (Schulverordnung) vom 30. Juni 19787);
-
+b.
+...8)
+c.
+die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer an der Kantonsschule vom 14. Mai 19859);
+d.
+die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer an der kantonalen Berufsschule vom 10. Januar 198910);
 7)
+
+8)
+
+9)
+
+10)
 
 OGS 1978, 38, OGS 1986, 102, OGS 1993, 57, OGS 1995, 47, OGS 1997, 114,
 OGS 1999, 117, OGS 2004, 73, OGS 2006, 95, S. 87
+Die Änderungen sind im entsprechenden Erlass nachgeführt und können unter
+OGS 2008, 39 konsultiert werden
+OGS 1986, 67, OGS 1989, 24, OGS 1991, 1, OGS 1991, 60, OGS 1993, 15, OGS
+1993, 68, OGS 1999, 35, OGS 2003, 12, OGS 2003, 45
+OGS 1989, 106, OGS 1991, 32, OGS 1993, 69, OGS 1999, 36, OGS 2003, 13,
+OGS 2005, 81
 15
 
 410.12
-b.
-c.
-d.
 e.
 
-...8)
-die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer an der Kantonsschule vom 14. Mai 19859);
-die Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer an der kantonalen Berufsschule vom 10. Januar 198910);
 der Erziehungsratsbeschluss betreffend die Lehrerpflichtstunden
 und Lektionsdauer vom 30. November 198811).
 
@@ -839,23 +840,11 @@ Inkrafttreten
 
 Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt12).
 
-8)
-
-9)
-
-10)
-
 11)
 12)
 
 16
 
-Die Änderungen sind im entsprechenden Erlass nachgeführt und können unter
-OGS 2008, 39 konsultiert werden
-OGS 1986, 67, OGS 1989, 24, OGS 1991, 1, OGS 1991, 60, OGS 1993, 15, OGS
-1993, 68, OGS 1999, 35, OGS 2003, 12, OGS 2003, 45
-OGS 1989, 106, OGS 1991, 32, OGS 1993, 69, OGS 1999, 36, OGS 2003, 13,
-OGS 2005, 81
 Nicht veröffentlicht
 Vom Regierungsrat auf 1. August 2008 in Kraft gesetzt
 
@@ -903,6 +892,9 @@ Botschaft und Vorlage des Regierungsrats vom 22. März 2021, Kantonsratssitzunge
 - Nachtrag zum Staatsverwaltungsgesetz vom 31. Oktober 2024 (OGS
 2024, 27), Botschaft und Vorlage des Regierungsrats vom 25. Juni 2024,
 Kantonsratssitzung vom 31. Oktober 2024 (22.24.06), in Kraft seit 1. Januar 2025 (OGS 2024, 39),
+- Nachtrag zum Bildungsgesetz vom 22. Mai 2025 (OGS 2025, 7), Botschaft und Vorlage des Regierungsrats vom 10. Dezember 2024,
+Kantonsratssitzungen vom 20. März und 22. Mai 2025 (22.24.08), angenommen an der Volksabstimmung vom 30. November 2025, in Kraft seit
+1. August 2026 (ABl vom 2. April 2026),
 - Nachtrag vom 16. September 2025, in Kraft seit 1. Januar 2026 (OGS
 2025, 26 und 34 [Korrigendum]) *
 * Änderung des Anhangs 2 durch den Regierungsrat
@@ -1013,20 +1005,71 @@ Anhang 1
 
 31.10.2024
 31.10.2024
-16.09.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
 
 01.01.2025
 01.01.2025
-01.01.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
 
 Art. 4 Abs. 3
 Art. 10 Abs. 1
-Anhang 1
+Art. 2 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 2a
+Art. 3a Abs. 1,
+c.
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 9
+Art. 5 Abs. 1, b.
+Art. 5 Abs. 1, c.
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 1, b.
 
 Name und Inhalt geändert
 geändert
 geändert
-Inhalt geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 
 OGS 2018, 24
 OGS 2018, 24
@@ -1048,9 +1091,234 @@ und 35
 OGS 2023, 32
 OGS 2024, 27
 OGS 2024, 27
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+19
+
+410.12
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+
+geändert
+geändert
+geändert
+geändert
+geändert
+
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+
+22.05.2025
+
+01.08.2026
+
+geändert
+
+OGS 2025, 7
+
+22.05.2025
+
+01.08.2026
+
+geändert
+
+OGS 2025, 7
+
+22.05.2025
+22.05.2025
+22.05.2025
+
+01.08.2026
+01.08.2026
+01.08.2026
+
+Titel geändert
+geändert
+geändert
+
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+
+geändert
+geändert
+geändert
+geändert
+geändert
+
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+
+22.05.2025
+
+01.08.2026
+
+geändert
+
+OGS 2025, 7
+
+22.05.2025
+22.05.2025
+22.05.2025
+
+01.08.2026
+01.08.2026
+01.08.2026
+
+geändert
+geändert
+geändert
+
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+
+22.05.2025
+
+01.08.2026
+
+eingefügt
+
+OGS 2025, 7
+
+22.05.2025
+
+01.08.2026
+
+eingefügt
+
+OGS 2025, 7
+
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+16.09.2025
+
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.01.2026
+
+Art. 6 Abs. 1, d.
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 18 Abs. 2,
+a.
+Art. 18 Abs. 3,
+a.
+Art. 18 Abs. 3,
+b.
+Art. 20
+Art. 20 Abs. 1
+Art. 23 Abs. 1,
+c.
+Art. 25 Abs. 1
+Art. 28 Abs. 6
+Art. 31a Abs. 1
+Art. 31a Abs. 2
+Art. 34 Abs. 1,
+c.
+Art. 34 Abs. 1,
+d.
+Art. 34 Abs. 2
+Art. 35 Abs. 2
+Art. 36 Abs. 1,
+c.
+Art. 36 Abs. 1,
+d.
+Art. 36 Abs. 1,
+e.
+Art. 36 Abs. 2
+Art. 37
+Art. 37 Abs. 1
+Art. 37 Abs. 3
+Art. 37 Abs. 5
+Art. 38 Abs. 1
+Art. 40 Abs. 2
+Anhang 1
+Anhang 1
+
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
 OGS 2025, 34
 
-19
+20
 
 410.12
 
@@ -1066,75 +1334,354 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 2 Abs. 1
 Titel 2.
+Art. 3 Abs. 2
+Art. 3 Abs. 2a
 Art. 3a
+Art. 3a Abs. 1,
+c.
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
 Art. 4 Abs. 3
 Art. 4 Abs. 3
 Art. 4 Abs. 8
+Art. 4 Abs. 9
+Art. 5 Abs. 1, b.
+Art. 5 Abs. 1, c.
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 1, b.
+Art. 6 Abs. 1, d.
 Art. 10 Abs. 1
 Art. 10 Abs. 2
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
 Art. 13 Abs. 1
+Art. 18 Abs. 2,
+a.
+Art. 18 Abs. 3,
+a.
+Art. 18 Abs. 3,
+b.
+Art. 20
+Art. 20 Abs. 1
+Art. 23 Abs. 1,
+c.
 Art. 24 Abs. 3
-Art. 27 Abs. 1
-Art. 30 Abs. 1
-Art. 31a
-Art. 37 Abs. 1
-Art. 37 Abs. 2
-Art. 37 Abs. 4
-Anhang 1
 
 25.04.2008
+22.05.2025
 29.06.2018
+22.05.2025
+22.05.2025
 29.06.2018
-29.06.2018
-31.10.2024
-29.06.2018
-31.10.2024
-29.06.2018
-10.09.2020
-27.05.2021
-27.05.2021
-10.09.2020
-10.09.2020
-29.06.2018
-29.06.2018
-29.06.2018
-10.12.2013
+22.05.2025
 
 01.08.2008
+01.08.2026
 01.08.2019
+01.08.2026
+01.08.2026
 01.08.2019
-01.08.2019
-01.01.2025
-01.08.2019
-01.01.2025
-01.08.2019
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2014
+01.08.2026
+
+Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 
 OGS 2008, 39
+OGS 2025, 7
 OGS 2018, 24
+OGS 2025, 7
+OGS 2025, 7
 OGS 2018, 24
+OGS 2025, 7
+
+22.05.2025
+22.05.2025
+29.06.2018
+31.10.2024
+22.05.2025
+29.06.2018
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+22.05.2025
+31.10.2024
+29.06.2018
+22.05.2025
+22.05.2025
+22.05.2025
+10.09.2020
+22.05.2025
+
+01.08.2026
+01.08.2026
+01.08.2019
+01.01.2025
+01.08.2026
+01.08.2019
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.01.2025
+01.08.2019
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2021
+01.08.2026
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+OGS 2025, 7
+OGS 2025, 7
 OGS 2018, 24
 OGS 2024, 27
+OGS 2025, 7
 OGS 2018, 24
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
 OGS 2024, 27
 OGS 2018, 24
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
 OGS 2020, 38
+OGS 2025, 7
+
+22.05.2025
+
+01.08.2026
+
+geändert
+
+OGS 2025, 7
+
+22.05.2025
+
+01.08.2026
+
+geändert
+
+OGS 2025, 7
+
+22.05.2025
+22.05.2025
+22.05.2025
+
+01.08.2026
+01.08.2026
+01.08.2026
+
+Titel geändert
+geändert
+geändert
+
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+
+27.05.2021
+
+01.08.2021
+
+geändert
+
 OGS 2021, 20
+21
+
+410.12
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 25 Abs. 1
+Art. 27 Abs. 1
+Art. 28 Abs. 6
+Art. 30 Abs. 1
+Art. 31a
+Art. 31a Abs. 1
+Art. 31a Abs. 2
+Art. 34 Abs. 1,
+c.
+Art. 34 Abs. 1,
+d.
+Art. 34 Abs. 2
+Art. 35 Abs. 2
+Art. 36 Abs. 1,
+c.
+Art. 36 Abs. 1,
+d.
+Art. 36 Abs. 1,
+e.
+Art. 36 Abs. 2
+Art. 37
+Art. 37 Abs. 1
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 37 Abs. 3
+Art. 37 Abs. 4
+Art. 37 Abs. 5
+Art. 38 Abs. 1
+Art. 40 Abs. 2
+Anhang 1
+
+22.05.2025
+27.05.2021
+22.05.2025
+10.09.2020
+10.09.2020
+22.05.2025
+22.05.2025
+22.05.2025
+
+01.08.2026
+01.08.2021
+01.08.2026
+01.08.2021
+01.08.2021
+01.08.2026
+01.08.2026
+01.08.2026
+
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+OGS 2025, 7
 OGS 2021, 20
+OGS 2025, 7
 OGS 2020, 38
 OGS 2020, 38
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+
+22.05.2025
+
+01.08.2026
+
+geändert
+
+OGS 2025, 7
+
+22.05.2025
+22.05.2025
+22.05.2025
+
+01.08.2026
+01.08.2026
+01.08.2026
+
+geändert
+geändert
+geändert
+
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
+
+22.05.2025
+
+01.08.2026
+
+eingefügt
+
+OGS 2025, 7
+
+22.05.2025
+
+01.08.2026
+
+eingefügt
+
+OGS 2025, 7
+
+22.05.2025
+22.05.2025
+29.06.2018
+22.05.2025
+29.06.2018
+22.05.2025
+29.06.2018
+22.05.2025
+22.05.2025
+22.05.2025
+10.12.2013
+
+01.08.2026
+01.08.2026
+01.01.2020
+01.08.2026
+01.01.2020
+01.08.2026
+01.01.2020
+01.08.2026
+01.08.2026
+01.08.2026
+01.01.2014
+
+OGS 2025, 7
+OGS 2025, 7
 OGS 2018, 26
+OGS 2025, 7
 OGS 2018, 26
+OGS 2025, 7
 OGS 2018, 26
+OGS 2025, 7
+OGS 2025, 7
+OGS 2025, 7
 OGS 2013, 51
 
 Anhang 1
@@ -1149,22 +1696,16 @@ Anhang 1
 01.08.2021
 01.01.2023
 
-Erstfassung
+aufgehoben
+Titel geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
 Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1177,14 +1718,18 @@ Anhang 1
 01.01.2024
 
 Anhang 1
+Anhang 1
 
+22.05.2025
 16.09.2025
 
+01.08.2026
 01.01.2026
 
-20
+22
 
 Name und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 OGS 2020, 38
@@ -1192,6 +1737,7 @@ OGS 2021, 20
 OGS 2022, 31
 und 35
 OGS 2023, 32
+OGS 2025, 7
 OGS 2025, 34
 
 410.12
@@ -1203,9 +1749,9 @@ Unterrichtsverpflichtung und Funktionsstufenzuteilung
 1.1
 
 Bei Klassenlehrpersonen von Klassen bis zum Abschluss der
-obligatorischen Schulpflicht vermindert sich die Unterrichtsverpflichtung jeweils um eine Lektion. Das Pflichtenheft wird vom
-Bildungs- und Kulturdepartement erlassen. Die Aufgaben der
-Klassenlehrpersonen werden dem Auftragsfeld Unterricht gemäss Art. 5 der Verordnung zugeordnet.
+obligatorischen Schulzeit vermindert sich die Unterrichtsverpflichtung in der Volksschule jeweils um zwei Lektionen, im
+Gymnasium um eine Lektion. Das Pflichtenheft wird vom Bildungs- und Kulturdepartement erlassen. Die Aufgaben der
+Klassenlehrpersonen werden dem Auftragsfeld Unterricht gemäss Art. 5 der Verordnung zugeordnet.1
 
 1.2
 
@@ -1219,16 +1765,13 @@ abdeckt.
 
 2. Einstufung der Lehrpersonen
 2.1 Lehrperson für den Kindergarten
-
-1
-
 Unterrichtsverpflichtung:
 
 29 Lektionen
 
 Funktionsstufe:
 
-L 101
+L 102
 
 Ergänzungen zum beruflichen Auftrag:
 
@@ -1238,10 +1781,18 @@ am Morgen und zwei Lektionen
 für die geleiteten Pausen am
 Morgen inbegriffen
 
+2.2 Lehrperson für den Heilpädagogischen Kindergarten
+
+1
+
+Geändert durch Nachtrag zum Bildungsgesetz vom 22. Mai 2025
+
+2
+
 Geändert durch Nachtrag vom 10. September 2020
 
 410.12
-2.2 Lehrperson für den Heilpädagogischen Kindergarten
+
 Unterrichtsverpflichtung:
 
 29 Lektionen
@@ -1282,9 +1833,10 @@ keine
 
 Gilt auch für Lehrpersonen der Musikschulen, die bei der integrierten
 musikalischen Grundschulung mitwirken.
-2.5 Schulische Heilpädagogin und Schulischer Heilpädagoge
+2.53 Schulische Heilpädagogin und Schulischer Heilpädagoge
 (Kiga und PS)
-Unterricht als Lehrperson für integrative Förderung oder als Kleinklassen- und Sonderschullehrperson
+Unterricht als Lehrperson für integrative Förderung sowie integrative
+Sonderschulung oder als Sonderschullehrperson
 Unterrichtsverpflichtung:
 29 Lektionen
 Funktionsstufe:
@@ -1293,14 +1845,18 @@ L 12
 
 Ergänzungen zum beruflichen Auftrag:
 
-Behandlung von Lernbehinderungen, Verhaltensauffälligkeiten, Interkulturalität, Umgang
-mit bildungsfernen Schichten,
-Begabtenförderung
+Einsatz bei besonderen pädagogischen Bedürfnissen und
+Behinderungen
 
 Bei Lehrpersonen für integrative Förderung reduziert sich die Unterrichtsverpflichtung je zu betreuende Klasse um eine halbe Lektion.
-2.6 Lehrperson für die Orientierungsschule
+
+3
+
+Geändert durch Nachtrag zum Bildungsgesetz vom 22. Mai 2025
 
 410.12
+
+2.64 Lehrperson für die Orientierungsschule
 Unterrichtsverpflichtung:
 
 29 Lektionen
@@ -1313,34 +1869,51 @@ Ergänzungen zum beruflichen Auftrag:
 
 keine
 
-2.7 Schulische Heilpädagogin und Schulischer Heilpädagoge (OS)
-Unterricht als Lehrperson für integrative Förderung oder als Kleinklassen- und Sonderschullehrperson
+Bei Lehrpersonen für den Projektunterricht im neunten Schuljahr reduziert sich die Unterrichtsverpflichtung je zu betreuende Klasse um eine
+Lektion.
+2.75 Schulische Heilpädagogin und Schulischer Heilpädagoge
+(OS)
+Unterricht als Lehrperson für integrative Förderung sowie integrative
+Sonderschulung oder als Sonderschullehrperson
 Unterrichtsverpflichtung:
 29 Lektionen
 Funktionsstufe:
 
-L 13
+L 14
 
 Ergänzungen zum beruflichen Auftrag:
 
-Behandlung von Lernbehinderungen, Verhaltensauffälligkeiten, Interkulturalität, Umgang
-mit bildungsfernen Schichten,
-Begabtenförderung
+Einsatz bei besonderen pädagogischen Bedürfnissen und
+Behinderungen
 
 Bei Lehrpersonen für integrative Förderung reduziert sich die Unterrichtsverpflichtung je zu betreuende Klasse um eine halbe Lektion.
-2.8 Lehrperson für die Kantonsschule2
-Unterrichtsverpflichtung am Unter-gymnasium (1. und 2. Klasse):
+2.8 Lehrperson für die Kantonsschule6
+Unterrichtsverpflichtung am Untergymnasium (1. und 2. Klasse):
 
 23 Lektionen (Naturlehre)
 25 Lektionen (übrige Fächer)
 
-Unterrichtsverpflichtung am Ober-gymnasium (3. bis 6. Klasse):
+Unterrichtsverpflichtung am Obergymnasium (3. bis 6. Klasse):
 
 21 Lektionen (Chemie, Biologie
 und Physik inkl. Physikanteil im
 Schwerpunktfach PAM)
 25 Lektionen (Sport/Hauswirtschaft)
 23 Lektionen (alle übrigen Fächer)
+
+4
+
+Geändert durch Nachtrag zum Bildungsgesetz vom 22. Mai 2025
+
+5
+
+Geändert durch Nachtrag zum Bildungsgesetz vom 22. Mai 2025
+
+6
+
+Fassung von Ziff. 2.8 gemäss Nachtrag vom 28. Oktober 2010
+
+410.12
 
 Funktionsstufe:
 
@@ -1351,12 +1924,6 @@ Ergänzungen zum beruflichen Auftrag:
 keine
 
 2.9 Lehrperson für die Berufsmaturitätsschule
-
-2
-
-Fassung von Ziff. 2.8 gemäss Nachtrag vom 28. Oktober 2010
-
-410.12
 Unterrichtsverpflichtung:
 
 23 Lektionen
@@ -1371,12 +1938,9 @@ Ergänzungen zum beruflichen Auftrag:
 keine
 
 2.10 Lehrperson für das Berufs- und Weiterbildungszentrum
-
-3
-
 Unterrichtsverpflichtung:
 
-253 Lektionen
+257 Lektionen
 
 Funktionsstufe:
 
@@ -1386,19 +1950,34 @@ Ergänzungen zum beruflichen Auftrag:
 
 keine
 
+2.118 Weiterbildungs-Lehrperson für das Berufs- und Weiterbildungszentrum
+Unterrichtsverpflichtung:
+
+29 Lektionen
+
+Funktionsstufe:
+
+L 8 – L 10
+
+Ergänzungen zum beruflichen Auftrag:
+
+Gemäss separaten Vollzugsrichtlinien
+
+7
+
 Geändert durch Nachtrag vom 28. Oktober 2010
+
+8
+
+Geändert durch Nachtrag zum Bildungsgesetz vom 22. Mai 2025
 
 410.12
 
-Anhang 24
+Anhang 29
 Entlöhnung nach Funktionsstufen
 
-1. Funktionsstufen Lehrpersonen5
+1. Funktionsstufen Lehrpersonen10
 Funktionsstufe Funktionswert
-
-4
-
-5
 
 Lohnminimum
 
@@ -1566,12 +2145,18 @@ L 16
 
 11'763
 
+9
+
 Fassung von Anhang 2 gemäss AB über die Anpassungen im Lohnsystem des
 Staatspersonals und der Lehrpersonen vom 9. September 2008
+
+10
+
 Fassung von Anhang 2 Ziff. 1 gemäss Nachtrag vom 16. September 2025
 
 410.12
-2. Parameter für die Berechnung der Lohnleitlinien6
+
+2. Parameter für die Berechnung der Lohnleitlinien11
 Die Bandbreiten b, c und d umfassen je 6 Prozent bezogen auf die
 Lohnleitlinie.
 Lohnband
@@ -1705,14 +2290,12 @@ L 16
 Das Personalamt hält die graphischen Darstellungen der Lohnbänder
 der Funktionsstufen 1 bis 16 zur Einsichtnahme zur Verfügung.
 
-6
+Anhang 312
+11
 
 Fassung gemäss Nachtrag vom 10. Dezember 2013
 
-410.12
-Anhang 37
-
-7
+12
 
 Geändert durch Nachtrag vom 10. Dezember 2013, aufgehoben durch Nachtrag
 vom 27. Mai 2021
