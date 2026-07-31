@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Verordnung vom 3. Oktober 1994 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsverordnung, FZV)"
 short: "FZV"
 lang: "de"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20240301/de/xml/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20240301-de-xml-3.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20260801/de/xml/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20260801-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Freizügigkeit in der beruflichen Alters-, <br>Hinterla
 
 (Freizügigkeitsverordnung, FZV)
 
-vom 3. Oktober 1994 (Stand am 1. März 2024)
+vom 3. Oktober 1994 (Stand am 1. August 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -85,7 +85,7 @@ Der Zinsrahmen für den technischen Zinssatz beträgt 1,0–3,5 Prozent.
 
 ###### Art. 8a[^16] Zinssatz bei der Teilung der Austrittsleistung infolge Scheidung oder gerichtlicher Auflösung einer eingetragenen Partnerschaft[^17]
 
-<sup>1</sup> Bei der Teilung der Austrittsleistung infolge Scheidung nach Artikel 22 FZG wird für die Aufzinsung der im Zeitpunkt der Eheschliessung erworbenen Austritts- und Freizügigkeitsleistungen und der Einmaleinlagen bis zum Zeitpunkt der Ehescheidung der im entsprechenden Zeitraum gültige BVG-Mindestzinssatz nach Artikel 12 BVV 2[^18] angewandt. Artikel 65*d* Absatz 4 BVG[^19] ist nicht anwendbar.[^20]
+<sup>1</sup> Bei der Teilung der Austrittsleistung infolge Scheidung nach Artikel 22 FZG wird für die Aufzinsung der im Zeitpunkt der Eheschliessung erworbenen Austritts- und Freizügigkeitsleistungen und der Einmaleinlagen bis zum Zeitpunkt der Einleitung des Scheidungsverfahrens der im entsprechenden Zeitraum gültige BVG-Mindestzinssatz nach Artikel 12 BVV 2[^18] angewandt. Artikel 65*d* Absatz 4 BVG[^19] ist nicht anwendbar.[^20]
 
 <sup>1bis</sup> Absatz 1 gilt sinngemäss bei der Teilung der Austrittsleistung infolge gerichtlicher Auflösung einer eingetragenen Partnerschaft, nach Artikel 22*d* FZG.[^21]
 
@@ -368,7 +368,7 @@ Anhang
 [^17]: Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 [^18]: SR 831.441.1
 [^19]: SR 831.40
-[^20]: Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4643).
+[^20]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2026, in Kraft seit 1. Aug. 2026 (AS 2026 325).
 [^21]: Eingefügt durch Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 [^22]: Aufgehoben durch Anhang Ziff. 3 der V vom 27. Okt. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4643).
 [^23]: SR 831.40
