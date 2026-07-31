@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinance of 4 December 2015 on the Avoidance and the Disposal of Waste (Waste Ordinance, ADWO)"
 short: "ADWO"
 lang: "en"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20260101/en/xml/fedlex-data-admin-ch-eli-cc-2015-891-20260101-en-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20260801/en/xml/fedlex-data-admin-ch-eli-cc-2015-891-20260801-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Avoidance and the Disposal of Waste
 
 (Waste Ordinance, ADWO)
 
-of 4 December 2015 (Last amended on 1 January 2026)
+of 4 December 2015 (Last amended on 1 August 2026)
 
 The Swiss Federal Council,
 
@@ -48,27 +48,33 @@ In this Ordinance:
   *municipal waste* means:
   - 1. waste from households,
   - 2. waste from businesses with fewer than 250 full-time employees the composition of which in ingredients and proportions is similar to waste from households,
-  - 3. waste from public authorities the composition of which in ingredients and proportions is similar to waste from households;
+  - 3. waste from public authorities the composition of which in ingredients and proportions is similar to waste from households,
+  - 4.[^5] all residues produced by facilities for the incineration of the waste specified in points 1–3, until they have been recovered or deposited;
 - b. *undertaking* means a legal entity with its own identification number or such entities combined in a group with a jointly organised waste disposal system;
-- c. *special waste* means waste designated as special waste in the list of wastes issued in Article 2 of the Ordinance of 22 June 2005[^5] on Movements of Waste (OMW);
+- c. *special waste* means waste designated as special waste in the list of wastes issued in Article 2 of the Ordinance of 22 June 2005[^6] on Movements of Waste (OMW);
 - d. *biogenic waste* means waste of vegetable, animal or microbial origin;
 - e. *construction waste* means waste produced in the construction, conversion or dismantling of fixed installations;
 - f. *excavated material*means material that is excavated or extracted in the course of construction work, with the exception of any topsoil and subsoil removed;
-- f<sup>bis</sup>.[^6]
+- f<sup>bis</sup>.[^7]
   mercury waste:
   - 1. waste that contains mercury or mercury compounds,
-  - 2. mercury or mercury compounds originating from the treatment of mercury waste in terms of number 1; the foregoing does not apply to mercury that has been authorised for export under Annex 1.7 Numbers 2.2.4 or 4.2 of the Chemical Risk Reduction Ordinance of 18 May 2005[^7] (ORRChem),
+  - 2. mercury or mercury compounds originating from the treatment of mercury waste in terms of number 1; the foregoing does not apply to mercury that has been authorised for export under Annex 1.7 Numbers 2.2.4 or 4.2 of the Chemical Risk Reduction Ordinance of 18 May 2005[^8] (ORRChem),
   - 3. mercury or mercury compounds that is or are no longer required in industrial processes;
 - g. *waste disposal facility* means an installation in which waste is treated, recovered, deposited or temporarily stored, with the exception of material extraction sites in which excavated material is recovered;
-- h.[^8] ...
+- h.[^9] ...
 - i. *composting facility*means a waste disposal facility in which biogenic waste decomposes while exposed to the air;
-- j.[^9] *fermentation facility*means a waste disposal facility in which biogenic waste is allowed to ferment in the absence of air;
+- j.[^10] *fermentation facility*means a waste disposal facility in which biogenic waste is allowed to ferment in the absence of air;
 - k. *landfill* means a waste disposal facility in which waste is deposited;
 - l. *incineration* means the treatment of waste at a temperature that is sufficiently high that substances hazardous to the environment are destroyed or physically or chemically bonded by mineralisation;
 - m.
   *state of the art* means the latest stage of development of procedures, installations and operating methods which:
   - 1. have been successfully tested in comparable facilities or activities in Switzerland or abroad or have been used successfully in trials and may be used in other facilities or activities in accordance with the rules of the technology, and
-  - 2. is economically viable in a medium-sized and economically sound enterprise in the relevant industry.
+  - 2. is economically viable in a medium-sized and economically sound enterprise in the relevant industry;
+- n.[^11] *re-use* means a process whereby objects and their components, which are not waste or which have ceased to be waste following a recovery process, are reused for the same purpose for which they were originally intended, or for a comparable purpose;
+- o.[^12] *preparation for re-use* means a recovery process in which waste is prepared in stages such as inspection, cleaning and repair so that it can be reused;
+- p.[^13] *recycling* means a recovery process in which the material properties of waste are used by treating the waste in such a way that it can be reused as secondary raw materials;
+- q.[^14] *material and energy recovery*means a recovery process in which waste is recovered both as a material and for energy;
+- r.[^15] *energy recovery* means a recovery process in which waste is used as a source of energy as part of its disposal.
 
 # Chapter 2 Planning and Reporting
 
@@ -83,10 +89,10 @@ The cantons shall each draw up a waste management plan for their territory. It s
 - c. the number of facilities required to dispose of municipal waste and other types of waste that the cantons are responsible for disposing of;
 - d. the landfill volume required and the locations of landfills (landfill plan);
 - e. the required catchment areas;
-- f.[^10] the measures to use the energy content of the waste generated by its incineration;
-- g.[^11] the measures to be taken in the event of interruptions in the operation of incineration facilities for municipal waste and waste of similar composition, in particular with regard to the disposal or temporary storage of such waste; the cantons, in conjunction with the incineration facilities for municipal waste, shall ensure that temporary storage for at least three months is available.
+- f.[^16] the measures to use the energy content of the waste generated by its incineration;
+- g.[^17] the measures to be taken in the event of interruptions in the operation of incineration facilities for municipal waste and waste of similar composition, in particular with regard to the disposal or temporary storage of such waste; the cantons, in conjunction with the incineration facilities for municipal waste, shall ensure that temporary storage for at least three months is available.
 
-<sup>2</sup> The cantons shall work together on their waste management plans, in particular on the matters mentioned in paragraph 1 letters c–g and shall if necessary designate intercantonal planning regions for this purpose.[^12]
+<sup>2</sup> The cantons shall work together on their waste management plans, in particular on the matters mentioned in paragraph 1 letters c–g and shall if necessary designate intercantonal planning regions for this purpose.[^18]
 
 <sup>3</sup> They shall review their waste management plans every five years and amend them if necessary.
 
@@ -104,15 +110,15 @@ The cantons shall each draw up a waste management plan for their territory. It s
 
 Each year, the cantons shall draw up publicly accessible lists with the following information and submit the same to the FOEN:
 
-- a. quantities of categories of waste[^13] mentioned in Annex 1 that are disposed of on their territory;
-- b.[^14] facilities for treating construction waste and facilities for treating metallic waste on their territory in which more than 1000 t waste is treated each year;
+- a. quantities of categories of waste[^19] mentioned in Annex 1 that are disposed of on their territory;
+- b.[^20] facilities for treating construction waste and facilities for treating metallic waste on their territory in which more than 1000 t waste is treated each year;
 - c. other waste disposal facilities on their territory in which more than 100 t waste is disposed of each year.
 
 <sup>2</sup> The Federal Department of the Environment, Transport, Energy and Communications may the revise the categories of waste specified in Annex 1 to take account of technical developments.
 
 <sup>3</sup>
 
-The cantons shall submit a report to the FOEN on request on the operation and condition of the landfills on their territory.[^15] The report shall contain the following information in particular:
+The cantons shall submit a report to the FOEN on request on the operation and condition of the landfills on their territory.[^21] The report shall contain the following information in particular:
 
 - a. the quantity and type of the deposited waste as well as remaining quantities of existing landfills;
 - b. in the case of new landfills and alterations to existing landfill sites: evidence that the facilities on the site satisfy the requirements of Annex 2 numbers 2.1–2.4;
@@ -132,13 +138,13 @@ The cantons shall submit a report to the FOEN on request on the operation and co
 
 In cooperation with the cantons and employment organisations, the Confederation shall ensure that persons carrying out activities in connection with the disposal of waste are taught the state of the art in their basic and continuing professional training.
 
-###### Art. 9[^16] Mixing ban
+###### Art. 9[^22] Mixing ban
 
 Waste of one types may not be mixed with other waste or with aggregates if this is primarily intended to reduce the pollutant or foreign substance content of the waste by dilution and thereby to comply with regulations on the consignment, recovery or landfill of waste.
 
-###### Art. 10 Obligation to incinerate
+###### Art. 10[^23] Obligation to incinerate
 
-Municipal waste and waste of similar composition, sewage sludge, combustible fractions of construction waste and other combustible waste must be incinerated in appropriate facilities, unless their constituents may be recovered.
+Municipal waste in accordance with Article 3 letter a numbers 1–3 and waste of similar composition, sewage sludge, combustible fractions of construction waste and other combustible waste must be incinerated in appropriate facilities, unless their constituents may be re-used or recovered either as a material or as a minimum for energy.
 
 ## Section 2 Avoidance of Waste
 
@@ -150,51 +156,45 @@ Municipal waste and waste of similar composition, sewage sludge, combustible fra
 
 ## Section 3 Recovery of Waste
 
-###### Art. 12 General recovery obligation according to the state of the art
+###### Art. 12[^24] General obligation to recover waste according to the state of the art
 
-<sup>1</sup>
-
-Waste must be recycled or recovered for energy provided recovery does less harm to the environment than:
-
-- a. any other form of disposal; and
-- b. the manufacture of new products or the acquisition of other heating fuels.
-
-<sup>2</sup> Recovery must be carried out according to the state of the art.
+Any recovery in accordance with Article 30*d* paragraphs 1–3 EPA must be carried out according to the state of the art.
 
 ###### Art. 13 Municipal waste and waste of similar composition
 
-<sup>1</sup> The cantons shall ensure that that the recoverable parts of municipal waste such as glass, paper, cardboard, metals, garden waste and textiles are if possible collected separately and recycled.
+<sup>1</sup> The cantons shall ensure that the recoverable parts of municipal waste in accordance with Article 3 letter a numbers 1–3 such as glass, paper, cardboard, metals, biogenic waste and textiles are if possible collected separately and prepared for re-use or recycled as a material.[^25]
 
 <sup>2</sup>
 
 They shall ensure that the following are collected and disposed of separately:
 
 - a. special waste from households;
-- b.[^17] non-business-specific special waste of up to 20 kg per collection from businesses and public authorities with fewer than 10 full-time employment positions.
+- b.[^26] non-business-specific special waste of up to 20 kg per collection from businesses and public authorities with fewer than 10 full-time employment positions.
 
 <sup>3</sup> They shall ensure that the infrastructure required to comply with paragraphs 1 and 2 is provided, and in particular that collection points are set up. If necessary they shall also ensure that regular collections are made.
 
-<sup>4</sup> The proprietors of waste from businesses with 250 or more full-time employment positions must as far as possible and reasonable collect and recycle the recoverable parts of their waste that are similar in their composition to municipal waste.
+<sup>4</sup> The proprietors of waste from businesses with 250 or more full-time employment positions must as far as possible and reasonable collect and prepare for re-use or recycle as material their waste that are similar in their composition to municipal waste in accordance with Article 3 letter a numbers 1–3.[^27]
 
-###### Art. 14 Biogenic waste
+###### Art. 14[^28] Biogenic waste
 
-<sup>1</sup>
+<sup>1</sup> Biogenic waste suitable for recovery in accordance with paragraph 2 must be collected separately and any foreign substances must be removed as early as possible.
+
+<sup>2</sup>
 
 Biogenic waste must be recovered solely by recycling or by fermentation, provided:
 
 - a. it is suitable for this purpose as a result of its properties, in particular its nutrient and pollutant content;
-- b. it has been collected separately; and
-- c. recovery is not prohibited by other provisions of federal law.
+- b. recovery is not prohibited by other provisions of federal law.
 
-<sup>2</sup> Biogenic waste that need not be recovered in accordance with paragraph 1 must as far as possible and reasonable simply be recovered for energy or incinerated in appropriate facilities. In doing so, its energy content must be used.
+<sup>3</sup> Biogenic waste that need not be recovered in accordance with paragraph 2 must as far as possible and reasonable be recovered purely for energy or incinerated in appropriate facilities. In doing so, its energy content must be used.
 
-###### Art. 14a[^18] Wood waste
+###### Art. 14a[^29] Wood waste
 
 <sup>1</sup> Wood waste that meets the requirements of Annex 7 number 1 may be used for recycling as composite wood.
 
-<sup>2</sup> Wood waste, that meets the requirements of Annex 7 number 2 may be thermally recycled in waste wood furnaces.
+<sup>2</sup> Wood waste that meets the requirements set out in Annex 7 number 2 may be used for energy recovery in waste wood combustion plants.[^30]
 
-###### Art. 15[^19] Phosphorus-rich waste
+###### Art. 15[^31] Phosphorus-rich waste
 
 <sup>1</sup> Phosphorus must be recovered from municipal waste water, from sewage sludge from central waste water treatment plants and from the ash produced by the incineration of such sewage sludge, and then recycled.
 
@@ -202,7 +202,7 @@ Biogenic waste must be recovered solely by recycling or by fermentation, provide
 
 <sup>3</sup> The provisions on the recycling of phosphorus-rich waste also apply to imported sewage sludge and imported animal and bone meal.
 
-###### Art. 15a[^20] Recovery of phosphorus from phosphorus-rich waste
+###### Art. 15a[^32] Recovery of phosphorus from phosphorus-rich waste
 
 <sup>1</sup> When recovering phosphorus from phosphorus-rich waste, the pollutants in the waste must be removed according to the state of the art.
 
@@ -210,7 +210,7 @@ Biogenic waste must be recovered solely by recycling or by fermentation, provide
 
 <sup>3</sup> Phosphorus from animal and bone meal must be fully recovered.
 
-###### Art. 15b[^21] Proof of phosphorus recovery
+###### Art. 15b[^33] Proof of phosphorus recovery
 
 <sup>1</sup> Any person disposing of phosphorus-rich waste must provide the cantonal authority with proof that the prescribed amount of phosphorus is being recovered.
 
@@ -218,7 +218,7 @@ Biogenic waste must be recovered solely by recycling or by fermentation, provide
 
 <sup>3</sup> If domestic treatment capacities for phosphorus recovery are insufficient to provide the proof required under paragraphs 1 and 2, waste producers shall provide the cantonal authorities with proof of the shortfall in treatment capacity. In such cases, the enforcement authority may grant authorisation primarily for the recycling of sewage sludge or animal and bone meal for material and energy recovery, and secondarily for the energy recovery alone.
 
-###### Art. 15c[^22] Reporting and verification of phosphorus recovery
+###### Art. 15c[^34] Reporting and verification of phosphorus recovery
 
 <sup>1</sup>
 
@@ -254,7 +254,7 @@ In the case of construction work, special waste must be separated and disposed o
 - e. combustible waste that is not recyclable;
 - f. other waste.
 
-<sup>2</sup> If the separation of other construction waste on the construction site is not operationally possible, the waste must be separated in suitable facilities.[^23]
+<sup>2</sup> If the separation of other construction waste on the construction site is not operationally possible, the waste must be separated in suitable facilities.[^35]
 
 <sup>3</sup> The authority may require further separation if additional parts of the waste may be recovered thereby.
 
@@ -265,7 +265,7 @@ In the case of construction work, special waste must be separated and disposed o
 Removed topsoil and subsoil must be recovered in full if possible provided:
 
 - a. it is suitable for the intended recovery owing to its properties;
-- b. it meets the benchmark values in Annexes 1 and 2 of the Ordinance of 1 July 1998[^24] on the Pollution of Soil (SoilPO); and
+- b. it meets the benchmark values in Annexes 1 and 2 of the Ordinance of 1 July 1998[^36] on the Pollution of Soil (SoilPO); and
 - c. it does not contain foreign substances or invasive alien organisms.
 
 <sup>2</sup> In the case of recovery, the topsoil and subsoil must be processed in accordance with Articles 6 and 7 SoilPO.
@@ -287,23 +287,23 @@ Excavated material that satisfies the requirements of Annex 3 number 2 must be r
 
 - a. as a raw material for the manufacture of hydraulic or bituminous bound construction materials;
 - b. as construction material for landfills of Types B–E;
-- c.[^25] as a raw material in the manufacture of cement clinker;
-- d.[^26] in the case of civil engineering work, on the site where the material is produced, provided any treatment required for the material is carried out on or directly adjacent to the site; Article 3 of the Contaminated Sites Ordinance of 26 August 1998[^27] (CSO) remains reserved.
+- c.[^37] as a raw material in the manufacture of cement clinker;
+- d.[^38] in the case of civil engineering work, on the site where the material is produced, provided any treatment required for the material is carried out on or directly adjacent to the site; Article 3 of the Contaminated Sites Ordinance of 26 August 1998[^39] (CSO) remains reserved.
 
 <sup>3</sup>
 
-Excavated material that does not satisfy the requirements of Annex 3 number 2 may not be recovered. The foregoing does not apply to recovery at a cement works in accordance with Annex 4 number 1 and the recovery of excavated material that satisfies the requirements of Annex 5 number 2.3:[^28]
+Excavated material that does not satisfy the requirements of Annex 3 number 2 may not be recovered. The foregoing does not apply to recovery at a cement works in accordance with Annex 4 number 1 and the recovery of excavated material that satisfies the requirements of Annex 5 number 2.3:[^40]
 
 - a. as construction material for landfills of Types C–E; or
-- b.[^29] as part of the remediation of the contaminated site that produces the material; a any treatment required for the material is carried out at or directly adjacent to the contaminated site.
+- b.[^41] as part of the remediation of the contaminated site that produces the material; a any treatment required for the material is carried out at or directly adjacent to the contaminated site.
 
-###### Art. 20 Mineral waste from the dismantling of buildings and other structures[^30]
+###### Art. 20 Mineral waste from the dismantling of buildings and other structures[^42]
 
-<sup>1</sup> Excavated asphalt containing up to 250 mg PAH per kg, concrete rubble, road surface rubble, mixed rubble, excavated material from railway tracks and brick rubble must to the fullest extent possible be recovered as raw material for the manufacture of construction materials.[^31]
+<sup>1</sup> Excavated asphalt containing up to 250 mg PAH per kg, concrete rubble, road surface rubble, mixed rubble, excavated material from railway tracks and brick rubble must to the fullest extent possible be recovered as raw material for the manufacture of construction materials.[^43]
 
 <sup>2</sup> Excavated asphalt containing more than 250 mg PAH per kg may not be not recovered.
 
-<sup>3</sup> …<sup>[^32]</sup>
+<sup>3</sup> …[^44]
 
 ###### Art. 21 Lightweight fraction from the shredding of waste containing metal
 
@@ -313,24 +313,24 @@ Metal fragments must be removed from the lightest fraction obtained by shredding
 
 <sup>1</sup> Recoverable parts such as chippings, sand and gravel must be separated from sludge and sweepings from street gullies that are primarily of mineral composition and recycled.
 
-<sup>2</sup> The remaining parts of street sweepings in accordance with paragraph 1 and other street sweepings, municipal waste or waste of similar composition or with high biogenic content must be incinerated in appropriate facilities.
+<sup>2</sup> The remaining parts of street sweepings in accordance with paragraph 1 and other street sweepings, municipal waste in accordance with Article 3 letter a numbers 1–3 or waste of similar composition or with high biogenic content must be incinerated in appropriate facilities.[^45]
 
-###### Art. 23 Electric arc furnace slag[^33]
+###### Art. 23 Electric arc furnace slag[^46]
 
-Electric arc furnace slag may only be recovered with the consent of the cantonal authority if:[^34]
+Electric arc furnace slag may only be recovered with the consent of the cantonal authority if:[^47]
 
 - a. recovery is carried out in the course of construction work in hydraulically or bituminously bound form or under a surface impermeable to water; and
 - b. the electric arc furnace slag originates from the manufacture of unalloyed or low alloyed steels subsequent to 1989.
 
 ###### Art. 24 Recovery of waste in the production of cement and concrete
 
-<sup>1</sup> Waste may be used as a raw material, as raw meal corrective substances, as heating fuels or as additives or aggregates in the production of cement and concrete provided it satisfies the requirements under Annex 4. However, mixed municipal waste may not be used as a raw material or as a heating fuel even if collected and subsequently sorted. Sorting residues resulting from the treatment of separately collected municipal waste that cannot be recovered may be used as fuel in the manufacture of cement and concrete.[^35]
+<sup>1</sup> Waste may be used as a raw material, as raw meal corrective substances, as heating fuels or as additives or aggregates in the production of cement and concrete provided it satisfies the requirements under Annex 4. However, municipal waste in accordance with Article 3 letter a numbers 1–3 that is mixed or collected mixed may not be used as a raw material or as a heating fuel even if subsequently sorted. Sorting residues resulting from the treatment of separately collected municipal waste that cannot be recovered may be used as fuel in the manufacture of cement and concrete.[^48]
 
 <sup>2</sup> Dusts from the exhaust filtering at facilities producing cement clinker must be recovered as aggregates for grinding cement clinker or as additives in the production of cement. The heavy metal content of the cement produced must not exceed the limit values in Annex 4 number 3.2.
 
 ## Section 4 Landfilling of Waste
 
-###### Art. 25 General regulations[^36]
+###### Art. 25 General regulations[^49]
 
 <sup>1</sup> Waste may only be deposited in landfills if the landfills satisfy the requirements of Annex 5. The construction and operating licence may include additional restrictions.
 
@@ -338,7 +338,7 @@ Electric arc furnace slag may only be recovered with the consent of the cantonal
 
 <sup>3</sup> Liquid, explosive, infectious and combustible waste may not be deposited.
 
-###### Art. 25a[^37] Mercury waste
+###### Art. 25a[^50] Mercury waste
 
 <sup>1</sup> Mercury waste in terms of Article 3 letter f<sup>bis</sup> numbers 1 and 2 are environmentally compatible and must be disposed of according to the state of the art.
 
@@ -360,11 +360,11 @@ Electric arc furnace slag may only be recovered with the consent of the cantonal
 
 Proprietors of waste disposal facilities must:
 
-- a.[^38] operate the facilities so that no harmful effects or nuisances are occasioned to the environment if possible;
+- a.[^51] operate the facilities so that no harmful effects or nuisances are occasioned to the environment if possible;
 - b. check the waste on receipt and ensure that only acceptable waste is disposed of in the facilities;
 - c. dispose of residues forming in the facilities in an environmentally compatible manner;
 - d. ensure that the energy content of the waste is exploited as far as possible in its disposal;
-- e.[^39] keep a record of the quantities of waste disposed of with details of their origin and of the residues and emissions arising in the facilities, and submit that record to the authority each year; the foregoing does not apply to temporary storage sites in accordance with Articles 29 and 30;
+- e.[^52] keep a record of the quantities of waste disposed of with details of their origin and of the residues and emissions arising in the facilities, and submit that record to the authority each year; the foregoing does not apply to temporary storage sites in accordance with Articles 29 and 30;
 - f. ensure that they themselves and their staff have the required specialist knowledge to operate the facilities properly and provide the authority on its request with the relevant proof of basic and continuing education and training;
 - g. check and maintain the facilities regularly and in particular verify by measuring emissions whether the requirements of environmental and waters protection legislation are being met;
 - h. in the case of mobile facilities, ensure that waste produced at the operation site concerned is treated.
@@ -379,7 +379,7 @@ Proprietors of waste disposal facilities must:
 
 ## Section 2 Temporary Storage Sites
 
-###### Art. 29[^40] Construction
+###### Art. 29[^53] Construction
 
 <sup>1</sup> Temporary storage sites may only be constructed if the requirements of environmental and in particular waters protection legislation are satisfied.
 
@@ -387,25 +387,25 @@ Proprietors of waste disposal facilities must:
 
 <sup>3</sup> The waste stored temporarily must be kept separate from the waste landfill.
 
-###### Art. 30 Operation and provision of security[^41]
+###### Art. 30 Operation and provision of security[^54]
 
 <sup>1</sup> Waste may be temporarily stored for a maximum of five years. On expiry of the storage period, the authority may on one occasion only extend the temporary storage by no more than five years provided suitable disposal was demonstrably not possible within the previous storage period.
 
-<sup>2</sup> Waste suitable for fermentation and decomposition that is compressed into bales may be temporarily stored in landfills of types C-E and at facilities for the incineration of waste.[^42]
+<sup>2</sup> Waste suitable for fermentation and decomposition that is compressed into bales may be temporarily stored in landfills of types C-E and at facilities for the incineration of waste.[^55]
 
-- [tab] <sup>3</sup> The cantonal authority may require the proprietors of temporary storage sites to provide security in the form of a bank guarantee or insurance to cover the costs of a damaging event.[^43]
+<sup>3</sup> The cantonal authority may require the proprietors of temporary storage sites to provide security in the form of a bank guarantee or insurance to cover the costs of a damaging event.[^56]
 
-<sup>4</sup> ...[^44]
+<sup>4</sup> ...[^57]
 
 ## Section 3 Facilities for the Incineration of Waste
 
 ###### Art. 31 Construction
 
-Facilities may be constructed or their capacity increased for the incineration of waste provided the structural elements guarantee that:[^45]
+Facilities may be constructed or their capacity increased for the incineration of waste provided the structural elements guarantee that:[^58]
 
 - a. no diffuse waste gases are emitted;
-- b.[^46] at facilities that treat liquid waste with a flashpoint below 60 °C and infectious special waste, such waste can be placed in the incineration chamber separately from the other waste and as directly as possible;
-- c.[^47] at facilities that incinerate municipal waste or waste of similar composition, at least 80 per cent of the energy content is used outside the facilities; the use of energy to capture CO<sub>2</sub> from flue gas is regarded as use outside the facilities.
+- b.[^59] at facilities that treat liquid waste with a flashpoint below 60 °C and infectious special waste, such waste can be placed in the incineration chamber separately from the other waste and as directly as possible;
+- c.[^60] at facilities that incinerate municipal waste in accordance with Article 3 letter a numbers 1–3 or waste of similar composition, at least 80 per cent of the energy content is used outside the facilities; the use of energy to capture CO<sub>2</sub> from flue gas is regarded as use outside the facilities.
 
 ###### Art. 32 Operation
 
@@ -415,14 +415,14 @@ Facilities may be constructed or their capacity increased for the incineration o
 
 Proprietors of facilities must operate them so that:
 
-- a.[^48] at least 55 per cent of the energy content of municipal waste and waste of similar composition is used outside the facilities; the use of energy to capture CO<sub>2</sub> from flue gas is regarded as use outside the facilities;
+- a.[^61] at least 55 per cent of the energy content of municipal waste in accordance with Article 3 letter a numbers 1–3 and waste of similar composition is used outside the facilities; the use of energy to capture CO<sub>2</sub> from flue gas is regarded as use outside the facilities;
 - b. on treatment, halogenated organic compounds are broken down as completely as possible and only reform to a minimal extent;
-- c.[^49] special waste that contains more than one per cent by weight of organically bonded halogens is treated at a minimum temperature of 1100 °C for at least 2 seconds; the authority may permit other minimum temperatures and treatment times if it is proven that this does not result in more residues from incineration and that the residues do not contain higher levels of organic pollutants such as PAKs, PCDDs, PCDFs or PCBs;
-- d.[^50] liquid waste with a flashpoint below 60 °C and infectious special waste are placed in the incineration chamber separately from the other waste and as directly as possible;
+- c.[^62] special waste that contains more than one per cent by weight of organically bonded halogens is treated at a minimum temperature of 1100 °C for at least 2 seconds; the authority may permit other minimum temperatures and treatment times if it is proven that this does not result in more residues from incineration and that the residues do not contain higher levels of organic pollutants such as PAKs, PCDDs, PCDFs or PCBs;
+- d.[^63] liquid waste with a flashpoint below 60 °C and infectious special waste are placed in the incineration chamber separately from the other waste and as directly as possible;
 - e. the slag contains no more than two per cent by weight unburned parts, measured as total organic carbon (TOC);
 - f. in the event of disruption to operations, the treatment of any waste in the incineration chamber is completed;
-- g. at facilities that incinerate municipal waste or waste of similar composition, metals are recovered from the filter ash;
-- h.[^51] in the event of any interruption in the supply of necessary operating resources, a reserve is available to ensure normal operation for at least two months.
+- g.[^64] at facilities that incinerate municipal waste in accordance with Article 3 letter a numbers 1–3 or waste of similar composition, metals are recovered from the filter ash;
+- h.[^65] in the event of any interruption in the supply of necessary operating resources, a reserve is available to ensure normal operation for at least two months.
 
 ## Section 4 Composting and Fermentation Facilities
 
@@ -440,18 +440,20 @@ The structural elements must guarantee that:
 
 <sup>3</sup> Storage capacity in the facility of at least three months for compost and solid digestates and of at least five months for liquid digestates must be available or contractually guaranteed. The authority may require a longer storage capacity for facilities in the mountain region or in unfavourable climatic or special agronomic conditions.
 
-###### Art. 34 Operation
+###### Art. 34[^66] Operation
 
-<sup>1</sup> In composting and fermentation facilities that accept more than 100 t of waste each year, biogenic waste may only be allowed to decompose or ferment if it is suitable for the relevant procedure due to its properties, and in particular its nutrient and pollutant content, and for recovery as fertiliser as defined in Article 5 of the Fertiliser Ordinance of 10 January 2001[^52] (FertO). Waste that is fermented in facilities for co-fermentation in waste water treatment plants is exempt from the requirement of suitability as fertiliser.
+<sup>1</sup> In composting and fermentation facilities, biogenic waste may only be allowed to be composted or to ferment if it is suitable for the relevant procedure due to its properties, in particular its nutrient, pollutant and foreign substance content, and for recovery as fertiliser as defined in Article 2 paragraph 1 letter a of the Fertilisers Ordinance of 1 November 2023[^67] (FertO). Waste that is fermented in facilities for co-fermentation in waste water treatment plants is exempt from the requirement of suitability as fertiliser.
 
-<sup>2</sup>
+<sup>2</sup> Unmixed, nutrient-rich biogenic waste must, as a priority, be processed in composting and fermentation facilities outside of wastewater treatment works.
 
-Packaged biogenic waste may only be allowed to decompose or ferment in composting and fermentation facilities in accordance with paragraph 1 other than waste water treatment plants if:
+<sup>3</sup>
 
-- a. the packaging is bio-degradable and suitable for the procedure concerned; or
-- b. the packaging is as far as possible removed before or during decomposition or fermentation.
+Packaged biogenic waste may only be allowed to be composted or to ferment in composting and fermentation facilities in accordance with paragraph 1 other than waste water treatment plants if:
 
-<sup>3</sup> The regulations in the FertO and the ORRChem[^53] relating to compost and digestates also apply.
+- a. the packaging and labelling are bio-degradable and suitable for the procedure concerned;
+- b. the packaging and labelling must be removed to the extent possible, preferably before or at the latest during composting or fermentation.
+
+<sup>4</sup> The regulations in the FertO and the ORRChem[^68] relating to compost and digestates also apply.
 
 ## Section 5 Landfills
 
@@ -481,7 +483,7 @@ Type E landfills may not be constructed underground. Other landfills may be cons
 
 - a. the waste is deposited in a stable cavity until the end of the after-care phase;
 - b. it is demonstrated that the landfills, with the exception of Type A landfills, cannot harm the environment until the end of the after-care phase;
-- c. in the case of Type D landfills, only slag is deposited that originates from facilities in which municipal waste or waste of similar composition is incinerated and appropriate measures are taken to prevent the build-up of gases.
+- c.[^69] in the case of Type D landfills, only slag is deposited that originates from facilities in which municipal waste in accordance with Article 3 letter a numbers 1–3 or waste of similar composition is incinerated and appropriate measures are taken to prevent the build-up of gases.
 
 <sup>3</sup>
 
@@ -607,7 +609,7 @@ The proprietor of a landfill or a compartment must ensure for the entire after-c
 
 ###### Art. 45 Geoinformation
 
-The FOEN shall specify the minimum geodata models and representation models for basic geographical data under this Ordinance; in this respect it is designated as the specialist federal authority in Annex 1 to the Geoinformation Ordinance of 21 May 2008[^54].
+The FOEN shall specify the minimum geodata models and representation models for basic geographical data under this Ordinance; in this respect it is designated as the specialist federal authority in Annex 1 to the Geoinformation Ordinance of 21 May 2008[^70].
 
 ###### Art. 46 FOEN implementation guide
 
@@ -617,7 +619,7 @@ The FOEN shall issue an implementation guide on the application of this Ordinanc
 
 ###### Art. 47 Repeal of other legislation
 
-The Technical Ordinance on Waste of 10 December 1990[^55] is repealed.
+The Technical Ordinance on Waste of 10 December 1990[^71] is repealed.
 
 ###### Art. 48 Amendment of other legislation
 
@@ -625,9 +627,9 @@ The amendment of other legislation is regulated in Annex 6.
 
 ## Section 3 Transitional Provisions
 
-###### Art. 49 and 50[^56]
+###### Art. 49 and 50[^72]
 
-###### Art. 51[^57] Phosphorus-rich waste
+###### Art. 51[^73] Phosphorus-rich waste
 
 <sup>1</sup> The cantonal authority must incorporate plans for the recovery of phosphorus from phosphorus-rich waste into its sewage sludge disposal plan and waste management plan by 1 January 2028 and submit them to the FOEN.
 
@@ -642,15 +644,15 @@ Excavated asphalt containing more than 250 mg PAH per kg may be recovered in the
 - a. the excavated asphalt contains no more than 1000 mg PAH per kg and is mixed in appropriate facilities with other material so that it contains no more than 250 mg PAH per kg on recovery; or
 - b. the excavated asphalt is used with consent the cantonal authority so that no emissions of PAH occur. The cantonal authority shall record the precise level of PAH in the excavated asphalt as well as the location of recovery and shall retain the information for at least 25 years.
 
-<sup>2</sup> Excavated asphalt containing more than 250 mg PAH per kg may be deposited until 31 December 2027 in a landfill of Type E.[^58]
+<sup>2</sup> Excavated asphalt containing more than 250 mg PAH per kg may be deposited until 31 December 2027 in a landfill of Type E.[^74]
 
-<sup>3</sup> Excavated asphalt containing may be deposited until 31 December 2027 in a landfill of Type B.[^59]
+<sup>3</sup> Excavated asphalt containing may be deposited until 31 December 2027 in a landfill of Type B.[^75]
 
-###### Art. 52a[^60] Wood ash
+###### Art. 52a[^76] Wood ash
 
-Filter ash and dust from the incineration of wood that is not wood fuel as defined in Annex 5 number 31 paragraph 2 of the Air Pollution Control Ordinance of 16 December 1985[^61] (OAPC) may be deposited until 31 December 2033in landfills of types D and E (Annex 5 Nos 4.1 and 5.1).
+Filter ash and dust from the incineration of wood that is not wood fuel as defined in Annex 5 number 31 paragraph 2 of the Air Pollution Control Ordinance of 16 December 1985[^77] (OAPC) may be deposited until 31 December 2033in landfills of types D and E (Annex 5 Nos 4.1 and 5.1).
 
-###### Art. 52b[^62] Dioxins and furans
+###### Art. 52b[^78] Dioxins and furans
 
 Residues from the incineration of waste shall have as low a content of dioxins (PCDD) and furans (PCDF) as the state of the art permits (Annex 5 numbers 3.3 and 4.2). Until 31 December 2026, they may contain a maximum of 3 μg toxic equivalents (TEQ) per kg.
 
@@ -660,7 +662,7 @@ Residues from the incineration of waste shall have as low a content of dioxins (
 
 <sup>2</sup> The cantonal authority shall assess by 31 December 2020 at the latest whether the landfills or compartments will cause harm or nuisance to the environment or whether they are likely to cause harm or nuisance within 50 years of closure (risk assessment). The proprietors of the landfills shall provide the authority with the data required for this purpose.
 
-<sup>3</sup> Where the risk assessment finds that a landfill or compartment is causing harm or nuisance to the environment or that there is a specific danger of such harm or nuisance, the landfill or compartment may not continue in operation unless improvements are made in accordance with the CSO[^63].
+<sup>3</sup> Where the risk assessment finds that a landfill or compartment is causing harm or nuisance to the environment or that there is a specific danger of such harm or nuisance, the landfill or compartment may not continue in operation unless improvements are made in accordance with the CSO[^79].
 
 <sup>4</sup> Where the risk assessment finds that a landfill or compartment is likely to cause harm or nuisance within 50 years of closure or that there is a specific risk of such harm or nuisance, the landfill or compartment may continue in operation, provided the potential harm or nuisance is prevented through appropriate measures.
 
@@ -670,13 +672,13 @@ Residues from the incineration of waste shall have as low a content of dioxins (
 
 <sup>1</sup> Waste disposal facilities other than landfills and compartments that come into operation before this Ordinance comes into force must satisfy the requirements of this Ordinance for structural modifications by 31 December 2020 at the latest. The other requirements apply from the date on which this Ordinance comes into force, subject to paragraphs 2 and 3.
 
-<sup>2</sup> The duty under Article 32 paragraph 2 letter a to use at least 55 per cent of the energy content of municipal waste and waste of similar composition in facilities for the incineration of waste applies from 1 January 2026. For facilities that will be decommissioned by 31 December 2035, the FOEN may grant exemptions to the canton and the operator on request.[^64]
+<sup>2</sup> The duty under Article 32 paragraph 2 letter a to use at least 55 per cent of the energy content of municipal waste and waste of similar composition in facilities for the incineration of waste applies from 1 January 2026. For facilities that will be decommissioned by 31 December 2035, the FOEN may grant exemptions to the canton and the operator on request.[^80]
 
-<sup>3</sup> The duty under Article 32 paragraph 2 letter g to recover metals from filter ash produced in the treatment of municipal waste and waste of similar composition applies from 1 January 2028.[^65] Until that date, filter ash may be deposited in hydraulically bound form without the recovery of metals in Type C landfills or compartments provided there are no available treatment capacities for recovery.[^66]
+<sup>3</sup> The duty under Article 32 paragraph 2 letter g to recover metals from filter ash produced in the treatment of municipal waste and waste of similar composition applies from 1 January 2028.[^81] Until that date, filter ash may be deposited in hydraulically bound form without the recovery of metals in Type C landfills or compartments provided there are no available treatment capacities for recovery.[^82]
 
-###### Art. 54a[^67] Amendment of another enactment
+###### Art. 54a[^83] Amendment of another enactment
 
-…[^68]
+…[^84]
 
 ## Section 4 Commencement
 
@@ -736,11 +738,11 @@ Annex 1
 | 4105 | Waste containing asbestos |
 | 4106 | Other special mineral waste |
 | 4107 | Refractory materials |
-| 4201 | Contaminated excavation waste not containing hazardous substances[^69] |
+| 4201 | Contaminated excavation waste not containing hazardous substances[^85] |
 | 4202 | Excavated asphalt containing from 250 to 1000 mg PAH per kg |
 | 4203 | Mixed and contaminated construction waste not containing hazardous substances |
-| 4301 | Uncontaminated excavation waste[^70] |
-| 4302 | Lightly contaminated excavation waste[^71] |
+| 4301 | Uncontaminated excavation waste[^86] |
+| 4302 | Lightly contaminated excavation waste[^87] |
 | 4303 | Concrete rubble |
 | 4304 | Mixed rubble |
 | 4305 | Brick rubble |
@@ -808,9 +810,9 @@ Annex 2
 - 1.1.1 Landfills may not be constructed in groundwater protection zones and groundwater protection areas.
 - 1.1.2 Landfills may not be located in an area at high risk of flooding, rockfalls, landslides or erosion.
 - 1.1.3
-  Landfills and compartments of Types B, C, D and E may not be located above exploitable underground waters or in adjoining zones required for the protection of such waters. The foregoing does not apply to the construction of a Type B landfill or compartment in the zone adjoining exploitable underground waters. The authority may grant exemptions in accordance with Annex 4 Number 211 paragraph 1 of the Waters Protection Ordinance of 28 October 1998[^72] (WPO) for the vertical or horizontal expansion of existing landfills of Types C, D and E that were constructed before 1 July 2007 if proof is provided that:
+  Landfills and compartments of Types B, C, D and E may not be located above exploitable underground waters or in adjoining zones required for the protection of such waters. The foregoing does not apply to the construction of a Type B landfill or compartment in the zone adjoining exploitable underground waters. The authority may grant exemptions in accordance with Annex 4 Number 211 paragraph 1 of the Waters Protection Ordinance of 28 October 1998[^88] (WPO) for the vertical or horizontal expansion of existing landfills of Types C, D and E that were constructed before 1 July 2007 if proof is provided that:
   - a. despite a comprehensive site evaluation in the intercantonal planning region (Art. 4 para. 2 ADWO), no additional landfill volume can be created outside the exploitable underground waters zone or in adjoining zones required for the protection of such waters within a reasonable period of time;
-  - b. the site is not located within the catchment area of a groundwater well or recharge installation serving the public interest in accordance with Article 20 of the Waters Protection Act of 24 January 1991[^73] (WPA) or a groundwater protection area in accordance with Article 21 WPA; and
+  - b. the site is not located within the catchment area of a groundwater well or recharge installation serving the public interest in accordance with Article 20 of the Waters Protection Act of 24 January 1991[^89] (WPA) or a groundwater protection area in accordance with Article 21 WPA; and
   - c. the requirements for the protection of waters have been met and can be confirmed by providing the necessary documentation (Art. 32 para. 3 WPO).
 - 1.1.4 Landfills and compartments of Types A and B and an expansion of existing landfills of Types C, D and E in accordance with the exemption described in Number 1.1.3 that are located above exploitable underground waters or in adjoining zones required for the protection of such waters must lie at least 2 m above the highest maximum natural ten-year groundwater level. In the case of a recharge installation, the actual level of the water table applies if it is higher than the maximum ten-year high.
 - 1.1.5 In the case of exemptions under Number 1.1.3, the additional landfill volume must in the first instance be created by the vertical expansion of the existing landfill body. In the second instance, the authority may approve a horizontal expansion if proof is provided that the additional need for landfill volume cannot be met by vertical enlargement.
@@ -1000,7 +1002,7 @@ Annex 4
 | **** ∑6BTEX: benzene, toluene, ethyl benzene, *o*-xylene, *m*-xylene, *p*-xylene |  |
 | ***** ∑16 EPA-PAH: naphthalene, acenaphthylene, 1,2-dihydroacenaphthylene, fluorene, phenanthrene, anthracene, fluoranthene, pyrene, benz[*a*]anthracene, chrysene, benzo[*a*]pyrene, benzo[*b*]fluoranthene, benzo[*k]*fluoranthene, dibenz[*a,h*]anthracene, benzo[*g,h,i*]perylene, and indeno[1,2,3-*c,d*]pyrene |  |
 
-- 1.2 The authority may permit higher levels of organic substances in specific cases if proof is provided that appropriate measures are being taken to satisfy the requirements of the Air Pollution Control Ordinance of 16 December 1985[^74] (APCO) relating to limiting emissions of the substances concerned.
+- 1.2 The authority may permit higher levels of organic substances in specific cases if proof is provided that appropriate measures are being taken to satisfy the requirements of the Air Pollution Control Ordinance of 16 December 1985[^90] (APCO) relating to limiting emissions of the substances concerned.
 - 1.3
   Waste that consists primarily of calcium, aluminium, iron or silicon may be used as raw meal corrective substances if it:
   - a. contains no more than 10 mg cadmium per kg;
@@ -1082,6 +1084,8 @@ Annex 4
 | Zinc | 750 |
 | Tin | 25 |
 
+- 2.4 If, when used as heating fuel, at least 20 per cent by weight of the waste is recovered as material, this is regarded as material and energy recovery.
+
 ## 3 Using waste as additives and aggregates
 
 - 3.1
@@ -1119,7 +1123,7 @@ Annex 5
   The following waste may be deposited in Type A landfills and compartments, provided it is not contaminated with other waste:
   - a. excavated material that satisfies the requirements of Annex 3 number 1, provided recoverable material is removed beforehand;
   - b. gravel-wash sludge from the treatment of excavated material in accordance with letter a;
-  - c. removed topsoil and subsoil if they meet the benchmark values in Annexes 1 and 2 SoilPO[^75];
+  - c. removed topsoil and subsoil if they meet the benchmark values in Annexes 1 and 2 SoilPO[^91];
   - d. bedload from sediment retention basins.
 
 ## 2 Type B acceptable waste
@@ -1202,8 +1206,8 @@ Annex 5
 
 - 3.1
   The following waste may be deposited in Type C landfills and compartments, provided it satisfies the requirements of the numbers 3.2–3.5:
-  - a. residues from flue gas cleaning from facilities in which municipal waste or waste of similar composition is incinerated, provided metals are recovered beforehand in accordance with Article 32 paragraph 2 letter g;
-  - b. residues from flue gas cleaning in the incineration of waste in industry and commerce that are not similar to municipal waste;
+  - a. residues from flue gas cleaning from facilities in which municipal waste in accordance with Article 3 letter a numbers 1–3 or waste of similar composition is incinerated, provided metals are recovered beforehand in accordance with Article 32 paragraph 2 letter g;
+  - b. residues from flue gas cleaning in the incineration of waste in industry and commerce that are not similar to municipal waste in accordance with Article 3 letter a numbers 1–3;
   - c. residues from the treatment of waste water produced in facilities for the incineration of waste;
   - d. furnace linings;
   - e. other metal-containing, inorganic and poorly soluble waste, provided the metals are recovered beforehand.
@@ -1262,23 +1266,23 @@ Test 2
 | Total organic carbon released up to 400°C (TOC 400) | 20 000 |
 | *, **, ***, ****, ***** See the explanatory notes for number 2.3 letter b |  |
 
-- 3.5 The total mercury content of waste containing metal, and inorganic or poorly soluble waste in accordance with number 3.1 letter e may not exceed 5 mg per kg in relation to the dry matter,.
+- 3.5 The total mercury content of waste containing metal, and inorganic or poorly soluble waste in accordance with number 3.1 letter e may not exceed 5 mg per kg in relation to the dry matter.
 
 ## 4 Type D acceptable waste
 
 - 4.1
   The following waste may be deposited on landfills and compartments of Type D:
-  - a. filter ash from facilities in which municipal waste or waste of similar composition is incinerated, provided metals in accordance with Article 32 paragraph 2 letter g are recovered beforehand;
+  - a. filter ash from facilities in which municipal waste in accordance with Article 3 letter a numbers 1–3 or waste of similar composition is incinerated, provided metals in accordance with Article 32 paragraph 2 letter g are recovered beforehand;
   - b. screen glass, after its coating has been completely removed;
   - c. vitrified residues in accordance with number 2.2;
   - d. slag containing no more than 20 000 mg TOC per kg from facilities in which special waste is incinerated;
   - e. filter ash that has undergone acid scrubbing;
-  - f. bed and grate ash as well as filter ash and dust from the thermal use of wood fuel in accordance with Annex 5 number 31 paragraph 1 of the Air Pollution Control Ordinance of 16 December 1985[^76] (OAPC);
+  - f. bed and grate ash as well as filter ash and dust from the thermal use of wood fuel in accordance with Annex 5 number 31 paragraph 1 of the Air Pollution Control Ordinance of 16 December 1985[^92] (OAPC);
   - g. bed and grate ash from the incineration of wood that is not wood fuel as defined in Annex 5 number 31 paragraph 2 OAPC containing no more than 20 000 mg TOC per kg;
   - h. non-combustible mineral shot butt material.
 - 4.2 Residues from the incineration of waste shall have as low a content of dioxins (PCDD) and furans (PCDF) as the state of the art permits, and no more than 1 μg toxic equivalents (TEQ) per kg. The calculation of the content is carried out on the basis of the toxic equivalence factors (TEF) according to the state of the art.
 - 4.3
-  Slag from facilities in which municipal waste or waste of similar composition is incinerated may be deposited in Type D landfills or compartments if:
+  Slag from facilities in which municipal waste in accordance with Article 3 letter a numbers 1–3 or waste of similar composition is incinerated may be deposited in Type D landfills or compartments if:
   - a. the non-ferrous particulate metals contained in the slag have been recovered beforehand at least to the extent that their proportion in the slag does not exceed 1.5 per cent by weight. In order to determine the content in non-ferrous metals, the slag is ground to a particle size of 2 mm;
   - b. it contains no more than 20 000 mg TOC per kg.
 - 4.4
@@ -1367,13 +1371,13 @@ Annex 6
 
 The following enactments are amended as follows:
 
-...[^77]
+...[^93]
 
 Annex 7
 
 (Art. 14*a*)
 
-# Requirements for the recycling and thermal recycling of wood waste
+# Requirements for wood waste intended for material and energy recovery
 
 ## 1 Recycling of wood waste
 
@@ -1396,9 +1400,9 @@ Wood waste may be recycled as composite wood provided the following limit values
 | * ∑6 congeners × 4.3 (IUPAC_Nr.): 28, 52, 101, 138, 153, 180 |  |
 | ** ∑16 EPA-PAH: naphthalene, acenaphthylene, 1,2-dihydroacenaphthylene, fluorene, phenanthrene, anthracene, fluoranthene, pyrene, benz[*a*]anthracene, chrysene, benzo[*a*]pyrene, benzo[*b*]fluoranthene, benzo[*k]*fluoranthene, dibenz[*a,h*]anthracene, benzo[*g,h,i*]perylene, and indeno[1,2,3-*c,d*]pyrene |  |
 
-## 2 Thermal recycling of wood waste
+## 2 Energy recovery of wood waste
 
-Wood waste may be thermally recycled in waste wood furnaces provided the following limit values (total content) are not exceeded:
+Wood waste may be recovered as energy in waste wood furnaces provided the following limit values (total content) are not exceeded:
 
 | Substance | Limit value in mg/kg of dry matter |
 |---|---|
@@ -1420,76 +1424,92 @@ Wood waste may be thermally recycled in waste wood furnaces provided the followi
 [^2]: SR 814.20
 [^3]: Amended by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
 [^4]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
-[^5]: SR 814.610
-[^6]: Inserted by No II 1 of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5963).
-[^7]: SR 814.81
-[^8]: Repealed by No I of the O of 12 Feb. 2020, with effect from 1 April 2020 (AS 2020 801).
-[^9]: The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
-[^10]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
-[^11]: Inserted by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
-[^12]: Amended by No I of the O of 25. Juni 2025, in force since 1 Aug. 2025 (AS 2025 453).
-[^13]: Term in accordance with No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161). This change has been made throughout the text, other than in Art. 2.
-[^14]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
-[^15]: Amended by No I of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3515).
-[^16]: Amended by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
-[^17]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
-[^18]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 778).
-[^19]: Amended by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
-[^20]: Inserted by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
-[^21]: Inserted by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
-[^22]: Inserted by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
-[^23]: The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
-[^24]: SR 814.12
-[^25]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+[^5]: Inserted by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^6]: SR 814.610
+[^7]: Inserted by No II 1 of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5963).
+[^8]: SR 814.81
+[^9]: Repealed by No I of the O of 12 Feb. 2020, with effect from 1 April 2020 (AS 2020 801).
+[^10]: The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
+[^11]: Inserted by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^12]: Inserted by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^13]: Inserted by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^14]: Inserted by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^15]: Inserted by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^16]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
+[^17]: Inserted by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
+[^18]: Amended by No I of the O of 25. Juni 2025, in force since 1 Aug. 2025 (AS 2025 453).
+[^19]: Term in accordance with No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161). This change has been made throughout the text, other than in Art. 2.
+[^20]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+[^21]: Amended by No I of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3515).
+[^22]: Amended by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
+[^23]: Amended by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^24]: Amended by No I o the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^25]: Amended by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
 [^26]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
-[^27]: SR 814.680
-[^28]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
-[^29]: The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
-[^30]: Amended by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
-[^31]: Amended by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
-[^32]: Repealed by No I of the O of 25 June 2025, with effect from 1 Aug. 2025 (AS 2025 453).
-[^33]: The correction of 3 Oct. 2017 relates to the French text only (AS 2017 5137).
-[^34]: The correction of 3 Oct. 2017 relates to the French text only (AS 2017 5137).
-[^35]: Amended by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
-[^36]: Inserted by No II 1 of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5963).
-[^37]: Inserted by No II 1 of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5963).
-[^38]: The correction of 19 July 2016 relates to the French text only (AS 2016 2629).
-[^39]: Amended by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
+[^27]: Amended by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^28]: Amended by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^29]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 778).
+[^30]: Amended by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^31]: Amended by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
+[^32]: Inserted by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
+[^33]: Inserted by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
+[^34]: Inserted by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
+[^35]: The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
+[^36]: SR 814.12
+[^37]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+[^38]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+[^39]: SR 814.680
 [^40]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
-[^41]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
-[^42]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
-[^43]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
-[^44]: Repealed by No I of the O of 12 Feb. 2020, with effect from 1 April 2020 (AS 2020 801).
-[^45]: Amended by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
-[^46]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
-[^47]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
-[^48]: Amended by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
-[^49]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
-[^50]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
-[^51]: Inserted by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
-[^52]: [AS 2001 522; 2003 940 Annex No 3, 4793 No I 7, 4923; 2005 2695 No II 18; 2007 6295; 2008 4377 Annex No 12; 2010 2631 Annex No 3; 2011 2403, 2699 Annex 8 No II 3; 2013 3971; 2015 1903 Annex 6 No 7; 2016 277 Annex No 8; 2018 4205; 2020 5125 Annex 4; 2021 686; 2022 265 Annex No 2. AS 2023 711 Annex 5 No I]. See the O of 1 Nov. 2023 (SR 916.171).
-[^53]: SR 814.81
-[^54]: SR 510.620
-[^55]: [AS 1991 169, 628; 1993 3022 No IV 4; 1996 905; 1998 2261 Art. 26; 2000 703 No II 15; 2004 3079 Art. 43 para. 2 No 2; 2005 2695 No II 11, 4199 Annex 3 No II 6; 2007 2929, 4477 No IV 32; 2008 2809 Annex 2 No 10, 4771 Annex No II 1; 2009 6259 No II III; 2011 2699 Annex 8 No II 1]
-[^56]: Repealed by No I of the O of 29 Oct. 2025, with effect from 1 Dec. 2025 (AS 2025 745).
-[^57]: Amended by No I of the O of 29 October 2025, in force since 1 Dec. 2025 (AS 2025 745).
+[^41]: The correction of 19 July 2016 relates to the Italian text only (AS 2016 2629).
+[^42]: Amended by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
+[^43]: Amended by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
+[^44]: Repealed by No I of the O of 25 June 2025, with effect from 1 Aug. 2025 (AS 2025 453).
+[^45]: Amended by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^46]: The correction of 3 Oct. 2017 relates to the French text only (AS 2017 5137).
+[^47]: The correction of 3 Oct. 2017 relates to the French text only (AS 2017 5137).
+[^48]: Amended by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^49]: Inserted by No II 1 of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5963).
+[^50]: Inserted by No II 1 of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5963).
+[^51]: The correction of 19 July 2016 relates to the French text only (AS 2016 2629).
+[^52]: Amended by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
+[^53]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+[^54]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+[^55]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+[^56]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+[^57]: Repealed by No I of the O of 12 Feb. 2020, with effect from 1 April 2020 (AS 2020 801).
 [^58]: Amended by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
-[^59]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
-[^60]: Inserted by No I of the O of 21 Sept. 2018 (AS 2018 3515). Amended by No I of the O of 26 Nov. 2025, in force since 1 Jan. 2026 (AS 2025 799).
-[^61]: SR 814.318.142.1
-[^62]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
-[^63]: SR 814.680
-[^64]: Amended by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
-[^65]: Amended by No I of the O of 26 Nov. 2025, in force since 1 Jan. 2026 (AS 2025 799).
-[^66]: Amended by No I of the O of 11 Dec. 2020, in force since 1 Jan. 2021 (AS 2020 6283).
-[^67]: Inserted by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
-[^68]: The amendment may be consulted under AS 2025 745.
-[^69]: Excavation material that does not meet the requirements of Annex 3 number 2.
-[^70]: Excavated material that meets the requirements of Annex 3 number 1.
-[^71]: Excavated material that meets the requirements of Annex 3 number 2.
-[^72]: SR 814.201
-[^73]: SR 814.20
-[^74]: SR 814.318.142.1
-[^75]: SR 814.12
-[^76]: SR 814.318.142.1
-[^77]: The amendments may be consulted under AS 2015 5699.
+[^59]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+[^60]: Inserted by No I of the O of 23 Feb. 2022 (AS 2022 161). Amended by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^61]: Amended by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^62]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+[^63]: Amended by No I of the O of 12 Feb. 2020, in force since 1 April 2020 (AS 2020 801).
+[^64]: Amended by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^65]: Inserted by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
+[^66]: Amended by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^67]: SR 916.171
+[^68]: SR 814.81
+[^69]: Amended by No I of the O of 24 June 2026, in force since 1 Aug. 2026 (AS 2026 357).
+[^70]: SR 510.620
+[^71]: [AS 1991 169, 628; 1993 3022 No IV 4; 1996 905; 1998 2261 Art. 26; 2000 703 No II 15; 2004 3079 Art. 43 para. 2 No 2; 2005 2695 No II 11, 4199 Annex 3 No II 6; 2007 2929, 4477 No IV 32; 2008 2809 Annex 2 No 10, 4771 Annex No II 1; 2009 6259 No II III; 2011 2699 Annex 8 No II 1]
+[^72]: Repealed by No I of the O of 29 Oct. 2025, with effect from 1 Dec. 2025 (AS 2025 745).
+[^73]: Amended by No I of the O of 29 October 2025, in force since 1 Dec. 2025 (AS 2025 745).
+[^74]: Amended by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
+[^75]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
+[^76]: Inserted by No I of the O of 21 Sept. 2018 (AS 2018 3515). Amended by No I of the O of 26 Nov. 2025, in force since 1 Jan. 2026 (AS 2025 799).
+[^77]: SR 814.318.142.1
+[^78]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 April 2022 (AS 2022 161).
+[^79]: SR 814.680
+[^80]: Amended by No I of the O of 25 June 2025, in force since 1 Aug. 2025 (AS 2025 453).
+[^81]: Amended by No I of the O of 26 Nov. 2025, in force since 1 Jan. 2026 (AS 2025 799).
+[^82]: Amended by No I of the O of 11 Dec. 2020, in force since 1 Jan. 2021 (AS 2020 6283).
+[^83]: Inserted by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 745).
+[^84]: The amendment may be consulted under AS 2025 745.
+[^85]: Excavation material that does not meet the requirements of Annex 3 number 2.
+[^86]: Excavated material that meets the requirements of Annex 3 number 1.
+[^87]: Excavated material that meets the requirements of Annex 3 number 2.
+[^88]: SR 814.201
+[^89]: SR 814.20
+[^90]: SR 814.318.142.1
+[^91]: SR 814.12
+[^92]: SR 814.318.142.1
+[^93]: The amendments may be consulted under AS 2015 5699.
