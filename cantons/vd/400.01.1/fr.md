@@ -3,1645 +3,2753 @@ jurisdiction: "VD"
 number: "400.01.1"
 title: "RÈGLEMENT d'application de la loi scolaire du 12 juin 1984"
 lang: "fr"
-version: "2019-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/68801184-62c9-4261-93d0-d4a16a22a64b/html"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20211"
-format: "portal-html"
+format: "pdf"
 ---
 
+Entrée en vigueur dès le 01.08.2026 (Actuelle)
+Document généré le : 01.08.2026
+
 RÈGLEMENT
-
 d'application de la loi scolaire du 12 juin 1984
-
 (RLS)
 
+400.01.1
+
 du 25 juin 1997
-
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-
-vu la loi scolaire du 12 juin 1984[^1]
-
-vu le préavis du Département de l'instruction publique et des cultes[^2]
-
+vu la loi scolaire du 12 juin 1984 [A]
+vu le préavis du Département de l'instruction publique et des cultes [B]
 arrête
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
+[B] Voir l'organigramme de l'Etat de Vaud
 
-# Chapitre I ...[^3]
+Chapitre I
 
-## Section I ...[^4]
+... 9
 
-###### Art. 1 ...[^5]
+Section I
 
-<sup>1</sup> ...
+... 9
 
-<sup>2</sup> ...
+Art. 1
 
-###### Art. 2 ...[^6]
+... 9
 
-<sup>1</sup> ...
+1 ...
+2 ...
 
-###### Art. 3 ...[^7]
+Art. 2
 
-<sup>1</sup> ...
+... 8, 9
 
-###### Art. 4 ...[^8]
+1 ...
 
-<sup>1</sup> ...
+Art. 3
 
-<sup>2</sup> ...
+... 1, 8, 9
 
-<sup>3</sup> …
+1 ...
 
-###### Art. 4a ...[^9]
+Art. 4
 
-<sup>1</sup> ...
+... 1, 8, 9
 
-<sup>2</sup> ...
+1 ...
+2 ...
+3…
 
-<sup>3</sup> ...
+9
+8
+1
 
-<sup>4</sup> ...
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
 
-###### Art. 5 ...[^10]
+1
 
-<sup>1</sup> ...
+Art. 4a
 
-<sup>2</sup> ...
+... 1, 8, 9
 
-<sup>3</sup> ...
+1 ...
+2 ...
+3 ...
+4 ...
 
-###### Art. 6 ...[^11]
+Art. 5
 
-<sup>1</sup> ...
+... 8, 9
 
-<sup>2</sup> ...
+1 ...
+2 ...
+3 ...
 
-<sup>3</sup> ...
+Art. 6
 
-###### Art. 7 ...[^12]
+... 9
 
-<sup>1</sup> ...
+1 ...
+2 ...
+3 ...
 
-<sup>2</sup> ...
+Art. 7
 
-###### Art. 8 ...[^13]
+... 1, 9
 
-<sup>1</sup> ...
+1 ...
+2 ...
 
-<sup>2</sup> ...
+Art. 8
 
-<sup>3</sup> ...
+... 7, 9
 
-###### Art. 8a ...[^14]
+1 ...
+2 ...
+3 ...
 
-<sup>1</sup> ...
+Art. 8a
 
-<sup>2</sup> ...
+... 8, 9
 
-<sup>3</sup> ...
+1 ...
+2 ...
+3 ...
 
-## Section II ...[^15]
+1
+8
+9
+7
 
-### Sous-section I ...[^16]
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
 
-###### Art. 9 ...[^17]
+2
 
-<sup>1</sup> ...
+Section II
 
-<sup>2</sup> ...
+... 9
 
-###### Art. 9a ...[^18]
+Sous-section I
 
-<sup>1</sup> ...
+... 9
 
-###### Art. 10 ...[^19]
+Art. 9
 
-<sup>1</sup> ...
+... 1, 7, 9
 
-###### Art. 11 ...[^20]
+1 ...
+2 ...
 
-<sup>1</sup> ...
+Art. 9a
 
-<sup>2</sup> …
+... 7, 9
 
-<sup>3</sup> …
+1 ...
 
-###### Art. 12 ...[^21]
+Art. 10
 
-<sup>1</sup> ...
+... 1, 7, 9
 
-<sup>2</sup> ...
+1 ...
 
-<sup>3</sup> ...
+Art. 11
 
-<sup>4</sup> ...
+... 1, 7, 9
 
-###### Art. 12a …[^22]
+1 ...
+2…
+3…
 
-###### Art. 13 ...[^23]
+Art. 12
 
-<sup>1</sup> ...
+... 1, 7, 9
 
-<sup>2</sup> …
+1 ...
+2 ...
+3 ...
+4 ...
 
-### Sous-section II ...[^24]
+Art. 12a
 
-###### Art. 14 ...[^25]
+… 1, 7
 
-<sup>1</sup> ...
+Art. 13
 
-- ...
-- ...
-- ...
-- ...
-- ...
+... 1, 7, 9
 
-<sup>2</sup> ...
+1 ...
+2…
 
-<sup>3</sup> ...
+9
+1
+7
 
-### Sous-section III ...[^26]
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
 
-###### Art. 15 ...[^27]
+3
 
-<sup>1</sup> ...
+Sous-section II
+Art. 14
 
-<sup>2</sup> ...
+... 9
 
-<sup>3</sup> ...
+... 7, 9
 
-<sup>4</sup> ...
+1 ...
 
-###### Art. 16 ...[^28]
+-
 
-<sup>1</sup> ...
+...
 
-<sup>2</sup> …
+-
 
-<sup>3</sup> …
+...
 
-<sup>4</sup> …
+-
 
-### Sous-section IV ...[^29]
+...
 
-###### Art. 17 ...[^30]
+-
 
-<sup>1</sup> ...
+...
 
-- a. ...
-- b. ...
-- c. ...
+-
 
-<sup>2</sup> ...
+...
 
-<sup>3</sup> …
+2 ...
+3 ...
 
-<sup>4</sup> …
+Sous-section III
+Art. 15
 
-<sup>5</sup> …
+... 9
 
-###### Art. 18 ...[^31]
+... 1, 3, 7, 9
 
-<sup>1</sup> ...
+1 ...
+2 ...
+3 ...
+4 ...
 
-<sup>2</sup> ...
+Art. 16
 
-<sup>3</sup> ...
+... 1, 3, 7, 9
 
-###### Art. 19 ...[^32]
+1 ...
+2…
+3…
+4…
 
-<sup>1</sup> ...
+Sous-section IV
+Art. 17
 
-###### Art. 20 ...[^33]
+... 9
 
-<sup>1</sup> ...
+... 1, 7, 9
 
-<sup>2</sup> ...
+1 ...
 
-<sup>3</sup> ...
+9
+7
+1
+3
 
-<sup>4</sup> ...
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 09.07.2001 entré en vigueur le 01.08.2001
 
-###### Art. 21 ...[^34]
+4
 
-<sup>1</sup> ...
+a.
 
-# Chapitre II ...[^35]
+...
 
-## Section I ...[^36]
+b.
 
-###### Art. 22 ...[^37]
+...
 
-<sup>1</sup> ...
+c.
 
-<sup>2</sup> ...
+...
 
-## Section II ...[^38]
+2 ...
+3…
+4…
+5…
 
-### Sous-section I ...[^39]
+Art. 18
 
-###### Art. 23 ...[^40]
+... 7, 9
 
-<sup>1</sup> ...
+1 ...
+2 ...
+3 ...
 
-<sup>2</sup> ...
+Art. 19
 
-- a. ...
-- b. ...
-- c. ...
+... 7, 9
 
-<sup>3</sup> ...
+1 ...
 
-###### Art. 24 ...[^41]
+Art. 20
 
-<sup>1</sup> ...
+... 7, 9
 
-<sup>2</sup> ...
+1 ...
+2 ...
+3 ...
+4 ...
 
-###### Art. 25 ...[^42]
+Art. 21
 
-<sup>1</sup> ...
+... 7, 9
 
-<sup>2</sup> …
+1 ...
 
-<sup>3</sup> ...
+Chapitre II
 
-###### Art. 26 ...[^43]
+... 9
 
-<sup>1</sup> ...
+Section I
 
-- a. ...
-- b. ...
-- c. ...
+... 9
 
-<sup>2</sup> ...
+Art. 22
 
-###### Art. 27 …[^44]
+... 1, 9
 
-###### Art. 28 ...[^45] – ...
+1 ...
+2 ...
 
-<sup>1</sup> ...
+7
+9
+1
 
-- a. ...
-- b. ...
-- c. ...
-- d. ...
-- e. ...
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
 
-<sup>2</sup> ...
+5
 
-- a. ...
-- b. ...
-- c. ...
-- d. ...
+Section II
 
-###### Art. 29 ...[^46]
+... 9
 
-<sup>1</sup> ...
+Sous-section I
 
-###### Art. 30 ...[^47]
+... 9
 
-<sup>1</sup> ...
+Art. 23
 
-###### Art. 31 ...[^48]
+... 1, 7, 9
 
-<sup>1</sup> ...
+1 ...
+2 ...
 
-<sup>2</sup> ...
+a.
 
-###### Art. 32 ...[^49]
+...
 
-<sup>1</sup> ...
+b.
 
-###### Art. 33 ...[^50]
+...
 
-<sup>1</sup> ...
+c.
 
-### Sous-section II ...[^51]
+...
 
-###### Art. 34 ...[^52]
+3 ...
 
-<sup>1</sup> ...
+Art. 24
 
-<sup>2</sup> ...
+... 7, 9
 
-<sup>3</sup> ...
+1 ...
+2 ...
 
-###### Art. 35 ...[^53] – ...
+Art. 25
 
-<sup>1</sup> ...
+... 7, 9
 
-<sup>2</sup> ...
+1 ...
+2…
+3 ...
 
-- a. ...
-- b. ...
-- c. ...
+Art. 26
 
-<sup>3</sup> ...
+... 8, 9
 
-<sup>4</sup> ...
+1 ...
 
-###### Art. 36 ...[^54]
+a.
 
-<sup>1</sup> ...
+...
 
-<sup>2</sup> ...
+b.
 
-<sup>3</sup> ...
+...
 
-###### Art. 37 ...[^55]
+c.
 
-<sup>1</sup> ...
+...
 
-<sup>2</sup> ...
+2 ...
 
-###### Art. 38 ...[^56] – ...
+9
+1
+7
+8
 
-<sup>1</sup> ...
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
 
-###### Art. 39 ...[^57]
+6
 
-<sup>1</sup> ...
+Art. 27
 
-<sup>2</sup> …
+… 1, 7
 
-<sup>3</sup> ...
+Art. 28
 
-###### Art. 40 ...[^58]
+... 7, 9
 
-<sup>1</sup> ...
+...
 
-<sup>2</sup> ...
+1 ...
 
-###### Art. 41 ...[^59]
+a.
 
-<sup>1</sup> ...
+...
 
-<sup>2</sup> ...
+b.
 
-###### Art. 42 ...[^60]
+...
 
-<sup>1</sup> ...
+c.
 
-###### Art. 43 ...[^61]
+...
 
-<sup>1</sup> ...
+d.
 
-###### Art. 44 ...[^62]
+...
 
-<sup>1</sup> ...
+e.
 
-<sup>2</sup> ...
+...
 
-## Section III ...[^63]
+2 ...
 
-###### Art. 45 ...[^64]
+a.
 
-<sup>1</sup> ...
+...
 
-###### Art. 46 ...[^65] – ...
+b.
 
-<sup>1</sup> ...
+...
 
-- ...
-- ...
+c.
 
-<sup>2</sup> ...
+...
 
-###### Art. 47 ...[^66]
+d.
 
-<sup>1</sup> ...
+...
 
-- ...
-- ...
+Art. 29
 
-<sup>2</sup> ...
+... 7, 9
 
-###### Art. 48 ...[^67]
+1 ...
 
-<sup>1</sup> ...
+Art. 30
 
-###### Art. 49 ...[^68]
+... 7, 9
 
-<sup>1</sup> ...
+1 ...
 
-###### Art. 50 ...[^69]
+Art. 31
 
-<sup>1</sup> ...
+... 9
 
-- ...
-- ...
+1 ...
+2 ...
 
-<sup>2</sup> ...
+Art. 32
 
-###### Art. 51 ...[^70]
+... 9
 
-<sup>1</sup> ...
+1 ...
 
-###### Art. 52 ...[^71]
+Art. 33
 
-<sup>1</sup> ...
+... 9
 
-<sup>2</sup> ...
+1 ...
 
-###### Art. 53 ...[^72]
+1
+7
+9
 
-<sup>1</sup> ...
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
-###### Art. 54 ...[^73]
+7
 
-<sup>1</sup> ...
+Sous-section II
+Art. 34
 
-###### Art. 55 ...[^74]
+... 9
 
-<sup>1</sup> ...
+... 1, 9
 
-###### Art. 56 Exception à l'engagement du corps enseignant
+1 ...
+2 ...
+3 ...
 
-<sup>1</sup> Les maîtres qui effectuent leur année de stage en responsabilité n'enseignent en principe pas dans les classes de raccordement.
+Art. 35
 
-# Chapitre III ...[^75]
+... 7, 9
 
-## Section I ...[^76]
+...
 
-###### Art. 57 ...[^77]
+1 ...
+2 ...
 
-<sup>1</sup> ...
+a.
 
-<sup>2</sup> ...
+...
 
-<sup>3</sup> ...
+b.
 
-<sup>4</sup> ...
+...
 
-###### Art. 58 ...[^78] – ...
+c.
 
-<sup>1</sup> ...
+...
 
-###### Art. 59 ...[^79]
+3 ...
+4 ...
 
-<sup>1</sup> ...
+Art. 36
 
-<sup>2</sup> ...
+... 7, 9
 
-###### Art. 60 ...[^80]
+1 ...
+2 ...
+3 ...
 
-<sup>1</sup> ...
+Art. 37
 
-<sup>2</sup> ...
+... 9
 
-- a. ...
-- b. ...
-- c. ...
+1 ...
+2 ...
 
-###### Art. 61 …[^81]
+Art. 38
 
-###### Art. 62 ...[^82]
+... 9
 
-<sup>1</sup> ...
+...
 
-<sup>2</sup> ...
+1 ...
 
-###### Art. 63 ...[^83]
+9
+1
+7
 
-<sup>1</sup> ...
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
 
-## Section II ...[^84]
+8
 
-###### Art. 64 ...[^85]
+Art. 39
 
-<sup>1</sup> ...
+... 3, 7, 9
 
-<sup>2</sup> ...
+1 ...
+2…
+3 ...
 
-<sup>3</sup> ...
+Art. 40
 
-###### Art. 64a ...[^86]
+... 9
 
-<sup>1</sup> ...
+1 ...
+2 ...
 
-<sup>2</sup> ...
+Art. 41
 
-<sup>3</sup> ...
+... 9
 
-###### Art. 65 ...[^87]
+1 ...
+2 ...
 
-<sup>1</sup> ...
+Art. 42
 
-<sup>2</sup> ...
+... 9
 
-###### Art. 66 ...[^88]
+1 ...
 
-<sup>1</sup> ...
+Art. 43
 
-<sup>2</sup> ...
+... 9
 
-###### Art. 66a ...[^89]
+1 ...
 
-<sup>1</sup> ...
+Art. 44
 
-<sup>2</sup> ...
+... 1, 9
 
-###### Art. 66b ...[^90]
+1 ...
+2 ...
 
-<sup>1</sup> ...
+Section III
+Art. 45
 
-###### Art. 67 ...[^91]
+... 9
+... 1, 9
 
-<sup>1</sup> ...
+1 ...
 
-<sup>2</sup> ...
+Art. 46
 
-<sup>3</sup> ...
+... 9
 
-<sup>4</sup> ...
+...
 
-###### Art. 67a ...[^92]
+1 ...
 
-<sup>1</sup> ...
+-
 
-<sup>2</sup> ...
+3
+7
+9
+1
 
-###### Art. 67b ...[^93]
+...
 
-<sup>1</sup> ...
+Modifié par le règlement du 09.07.2001 entré en vigueur le 01.08.2001
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
 
-<sup>2</sup> ...
+9
 
-<sup>3</sup> ...
+-
 
-<sup>4</sup> ...
+...
 
-###### Art. 68 ...[^94]
+2 ...
 
-<sup>1</sup> ...
+Art. 47
 
-<sup>2</sup> ...
+... 9
 
-<sup>3</sup> ...
+1 ...
 
-###### Art. 68a ...[^95]
+-
 
-<sup>1</sup> ...
+...
 
-<sup>2</sup> ...
+-
 
-###### Art. 68b ...[^96]
+...
 
-<sup>1</sup> ...
+2 ...
 
-<sup>2</sup> ...
+Art. 48
 
-###### Art. 68c ...[^97]
+... 9
 
-<sup>1</sup> ...
+1 ...
 
-###### Art. 68d ...[^98]
+Art. 49
 
-<sup>1</sup> ...
+... 9
 
-###### Art. 69 ...[^99]
+1 ...
 
-<sup>1</sup> ...
+Art. 50
 
-# Chapitre IV ...[^100]
+... 9
 
-###### Art. 70 …[^101]
+1 ...
 
-###### Art. 71 ...[^102]
+-
 
-<sup>1</sup> …
+...
 
-<sup>2</sup> ...
+-
 
-###### Art. 72 …[^103]
+...
 
-###### Art. 73 ...[^104]
+2 ...
 
-<sup>1</sup> ...
+Art. 51
 
-###### Art. 74 …[^105]
+... 1, 9
 
-###### Art. 75 …[^106]
+1 ...
 
-# Chapitre V ...[^107]
+Art. 52
 
-## Section I ...[^108]
+... 9
 
-###### Art. 76 ...[^109]
+1 ...
+2 ...
 
-<sup>1</sup> ...
+Art. 53
 
-###### Art. 77 ...[^110]
+... 9
 
-<sup>1</sup> ...
+1 ...
 
-<sup>2</sup> ...
+Art. 54
 
-- a. ...
-- b. ...
-- c. ...
-- d. ...
-- e. ...
+... 9
 
-<sup>3</sup> ...
+1 ...
 
-###### Art. 78 ...[^111]
+9
+1
 
-<sup>1</sup> ...
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
 
-###### Art. 79 ...[^112]
+10
 
-<sup>1</sup> ...
+Art. 55
 
-###### Art. 80 …[^113]
+... 9
 
-###### Art. 81 …[^114]
+1 ...
 
-###### Art. 82 ...[^115]
+Art. 56
 
-<sup>1</sup> ...
+Exception à l'engagement du corps enseignant
 
-## Section II ...[^116]
+1 Les maîtres qui effectuent leur année de stage en responsabilité n'enseignent en principe pas dans
 
-### Sous-section I ...
+les classes de raccordement.
 
-###### Art. 83 …[^117]
+Chapitre III
 
-###### Art. 84 …[^118]
+... 9
 
-### Sous-section II ...
+Section I
 
-###### Art. 84a …[^119]
+... 9
 
-###### Art. 85 …[^120]
+Art. 57
 
-###### Art. 86 …[^121]
+... 1, 4, 9
 
-###### Art. 87 ...[^122]
+1 ...
+2 ...
+3 ...
+4 ...
 
-<sup>1</sup> ...
+Art. 58
 
-###### Art. 88 ...[^123]
+... 1, 9
 
-<sup>1</sup> ...
+...
 
-###### Art. 89 …[^124]
+1 ...
 
-###### Art. 90 …[^125]
+Art. 59
 
-###### Art. 91 …[^126]
+... 9
 
-###### Art. 92 …[^127]
+1 ...
+2 ...
 
-### Sous-section III …
+Art. 60
 
-### Sous-section IV …
+... 9
 
-### Sous-section V …
+1 ...
+2 ...
 
-# Chapitre VI Corps enseignant (ch. VII de la loi)[^1]
+9
+1
+4
 
-## Section I Titres et engagements
+a.
 
-###### Art. 100 ...[^128]
+...
 
-<sup>1</sup> ...
+b.
 
-<sup>2</sup> ...
+...
 
-<sup>3</sup> ...
+c.
 
-<sup>4</sup> ...
+...
 
-###### Art. 101 ...[^129]
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 02.12.2002 entré en vigueur le 02.12.2002
 
-<sup>1</sup> ...
+11
 
-<sup>2</sup> ...
+Art. 61
 
-<sup>3</sup> ...
+…8
 
-###### Art. 102 ...[^130]
+Art. 62
 
-<sup>1</sup> ...
+... 9
 
-<sup>2</sup> ...
+1 ...
+2 ...
 
-<sup>3</sup> ...
+Art. 63
 
-###### Art. 103 ...[^131]
+... 9
 
-<sup>1</sup> ...
+1 ...
 
-- ...
-- ...
-- ...
-- ...
-- ...
+Section II
+Art. 64
 
-<sup>2</sup> ...
+... 9
+... 4, 9
 
-###### Art. 103a ...[^132]
+1 ...
+2 ...
+3 ...
 
-<sup>1</sup> ...
+Art. 64a
 
-<sup>2</sup> ...
+... 4, 9
 
-<sup>3</sup> ...
+1 ...
+2 ...
+3 ...
 
-<sup>4</sup> ...
+Art. 65
 
-<sup>5</sup> ...
+... 4, 9
 
-<sup>6</sup> ...
+1 ...
+2 ...
 
-<sup>7</sup> ...
+Art. 66
 
-<sup>8</sup> ...
+... 4, 9
 
-<sup>9</sup> ...
+1 ...
+2 ...
 
-###### Art. 104 Mise au concours[^133]
+Art. 66a
 
-<sup>1</sup> Sur demande du directeur d'un établissement, et avec l'accord de la conférence régionale, le service met au concours les postes nécessaires avec, en principe, une entrée en fonction au début de l'année scolaire.
+... 4, 9
 
-<sup>2</sup> Avant de mettre un poste au concours, le service vérifie que l'article 83 de la loi[^1] a été appliqué.
+1 ...
+2 ...
 
-###### Art. 105 Procédure[^134]
+8
+9
+4
 
-<sup>1</sup> Les postes vacants sont inscrits sur le site internet du département.
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 02.12.2002 entré en vigueur le 02.12.2002
 
-<sup>2</sup> Un avis indiquant que des postes sont mis au concours paraît chaque fois dans la « Feuille des avis officiels du Canton de Vaud ».
+12
 
-<sup>3</sup> Les offres sont adressées, par écrit et dans le délai fixé par l'annonce, au directeur de l'établissement concerné.
+Art. 66b
 
-###### Art. 106 …[^135]
+... 4, 9
 
-###### Art. 107 …[^136]
+1 ...
 
-###### Art. 108 e) Premier engagement par contrat de durée déterminée d'une année, puis désignation par contrat de durée indéterminée[^137]
+Art. 67
 
-<sup>1</sup> A la fin de la première année scolaire d'engagement, si l'enseignement du maître a donné satisfaction, un nouveau contrat est établi par le service pour une durée indéterminée, sur la base d'un rapport d'évaluation et d'un préavis établis par le conseil de direction de l'établissement. Ce contrat de durée indéterminée tient lieu de désignation au sens de l'article 33 du règlement général de la loi sur le personnel[^138] .
+... 4, 9
 
-<sup>2</sup> Si, à l'issue de cette première année d'enseignement, l'activité professionnelle du maître ne répond pas aux exigences de l'enseignement, l'engagement prend fin et le service ne peut pas reconduire un contrat de durée déterminée.
+1 ...
+2 ...
+3 ...
+4 ...
 
-###### Art. 109 Cumul de postes partiels[^139]
+Art. 67a
 
-<sup>1</sup> Si un maître est engagé par plusieurs services avec des contrats de postes à temps partiel, le cumul des taux d'activité ne peut pas dépasser les normes définies à l'article 75c de la loi scolaire[^1] .
+... 4, 9
 
-###### Art. 109a Affectation principale[^140]
+1 ...
+2 ...
 
-<sup>1</sup> Si le contrat d'engagement d'un maître prévoit un enseignement dans deux ou plusieurs établissements relevant du même service, l'un est réputé, dans les dispositions contractuelles, établissement d'affectation principale.
+Art. 67b
 
-<sup>2</sup> Les activités professionnelles liées au temps de travail non librement géré, au sens de l'article 75a de la loi[^1] , sont prioritairement dues à l'établissement d'affectation principale.
+... 4, 9
 
-###### Art. 110 Tâches particulières
+1 ...
+2 ...
+3 ...
+4 ...
 
-<sup>1</sup> Les chefs de file, les maîtres de classe et les enseignants auxquels des tâches particulières sont confiées, peuvent être libérés d'une partie de leur enseignement, dans les limites fixées par le département, ou être rétribués d'après le barème des périodes supplémentaires ou celui des périodes occasionnelles.
+Art. 68
 
-###### Art. 111 …[^141]
+... 4, 9
 
-###### Art. 111a Dossier personnel[^142]
+1 ...
+2 ...
+3 ...
 
-<sup>1</sup> Un dossier personnel est tenu par l'établissement. Les documents figurant dans le dossier font l'objet d'un bordereau.
+Art. 68a
 
-<sup>2</sup> Un dossier technique se trouve au service du personnel de l'Etat de Vaud et auprès du service autorité d'engagement.
+... 4, 9
 
-<sup>3</sup> De plus, le service autorité d'engagement conserve les pièces du dossier qui lui sont soumises ou qu'il émet; un bordereau en est tenu à jour.
+1 ...
+2 ...
 
-###### Art. 111b Aspects salariaux[^143]
+Art. 68b
 
-<sup>1</sup> L'autorité chargée de rendre une décision de blocage de salaire ou d'augmentation annuelle supplémentaire est le chef de service, sur proposition du directeur.
+... 4, 9
 
-<sup>2</sup> Le responsable départemental des ressources humaines établit des comparaisons entre les pratiques des différents services d'enseignement.
+1 ...
+2 ...
 
-###### Art. 112 …[^144]
+4
+9
 
-###### Art. 113 …[^145]
+Modifié par le règlement du 02.12.2002 entré en vigueur le 02.12.2002
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
-###### Art. 114 ...[^146]
+13
 
-<sup>1</sup> ...
+Art. 68c
 
-###### Art. 115 Maîtres remplaçants[^147]
+... 4, 9
 
-<sup>1</sup> Les titres requis pour les maîtres remplaçants sont, en principe, les mêmes que ceux qui sont exigés pour être titulaire du poste. Leur statut horaire et les conditions de rémunération sont alors ceux correspondant à leur titre d'enseignement.
+1 ...
 
-<sup>2</sup> Si le service doit engager un maître remplaçant non pourvu des titres requis, les conditions relatives à son statut horaire et à sa rémunération sont les mêmes que les conditions initiales prévues pour la fonction correspondante de maître auxiliaire, au sens de l'article 117a du présent règlement.
+Art. 68d
 
-###### Art. 116 …[^148]
+... 4, 9
 
-###### Art. 117 …[^149]
+1 ...
 
-###### Art. 117a ...[^150]
+Art. 69
 
-<sup>1</sup> Cet article n'est jamais entré en vigueur.
+... 4, 9
 
-###### Art. 117b Chargé de cours[^151]
+1 ...
 
-<sup>1</sup> En principe, l'enseignement donné par un chargé de cours est une activité accessoire par rapport à son activité principale; il est engagé par contrat de droit privé, de durée déterminée et renouvelable, pour des activités ne figurant pas à la grille horaire.
+Chapitre IV
+Art. 70
 
-<sup>2</sup> L'autorité d'engagement vérifie l'adéquation entre le profil du candidat et l'activité prévue.
+… 1, 7
 
-<sup>3</sup> Les conditions de rémunération et le statut horaire sont fixées par le département. Toutefois, les chargés de cours au bénéfice d'un contrat d'enseignant porteur des titres requis sont engagés aux conditions de leur contrat d'enseignant.
+Art. 71
 
-###### Art. 117c Maître détaché[^152]
+... 8, 9
 
-<sup>1</sup> En cas de détachement partiel au sens de l'article 83, alinéa 1 de la loi[^1] , les directeurs concernés se concertent pour la répartition et l'horaire d'enseignement afin de limiter les déplacements nécessaires.
+... 9
 
-<sup>2</sup> Toutefois, si des déplacements ont lieu dans une même demi-journée, le maître bénéficie des indemnités prévues par le département pour le maître itinérant.
+1…
+2 ...
 
-<sup>3</sup> Le temps de déplacement est inclus dans le temps de travail non librement géré, au sens de l'article 75a de la loi.
+Art. 72
 
-###### Art. 118 Services militaire et civil
+…8
 
-<sup>1</sup> L'Etat prend à sa charge tous les frais de remplacement causés par le service militaire, le service civil de remplacement et la protection civile; en contrepartie, il encaisse la totalité des allocations pour perte de gain.
+Art. 73
 
-###### Art. 119 Maîtres itinérants – a) Définition
+... 9
 
-<sup>1</sup> Est considéré comme maître itinérant tout maître que l'organisation de l'enseignement contraint à des déplacements importants.
+1 ...
 
-<sup>2</sup> Le département règle les modalités par des instructions.
+Art. 74
 
-###### Art. 120 b) Indemnités
+…8
 
-<sup>1</sup> Le maître itinérant est indemnisé selon les instructions du département.
+Art. 75
 
-## Section II Obligations des membres du corps enseignant
+…8
 
-###### Art. 121 En général[^153]
+Chapitre V
 
-<sup>1</sup> Dans le cadre général de ses compétences, le corps enseignant accomplit ses tâches pédagogiques et éducatives en se conformant aux instructions du département, du directeur ainsi que des autorités chargées d'assurer la bonne marche de l'école.
+... 9
 
-###### Art. 121a Formation continue personnelle[^154]
+Section I
 
-<sup>1</sup> Par année scolaire, un maître peut prendre sur son horaire d'enseignement la moitié de sa formation continue obligatoire, telle que définie par l'article 79 du règlement de la Haute école pédagogique[^155] . Le maître travaillant à temps partiel bénéficie pleinement de cette mesure, quel que soit son taux d'activité.
+... 9
 
-<sup>2</sup> Pour faciliter l'organisation des remplacements, le maître, quel que soit son taux d'activité, est à disposition de l'établissement pour 6 à 7 périodes, ou plus avec son accord. Ces périodes de remplacement sont rémunérées, selon des modalités et un tarif fixés par le département.
+Art. 76
 
-<sup>3</sup> Les périodes prévues aux alinéas 1 et 2 ne peuvent pas être reportées sur une autre année scolaire.
+... 9
 
-<sup>4</sup> Le maître présente au directeur une demande de congé dès que les dates de la formation continue à laquelle il s'inscrit sont connues.
+1 ...
 
-<sup>5</sup> Le solde de formation continue individuelle obligatoire est pris sur le travail librement géré.
+Art. 77
 
-###### Art. 121b ...[^156]
+... 9
 
-<sup>1</sup> ...
+1 ...
 
-<sup>2</sup> ...
+4
+9
+1
+7
+8
 
-###### Art. 121c Journées de formation supplémentaires[^157]
+Modifié par le règlement du 02.12.2002 entré en vigueur le 02.12.2002
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
 
-<sup>1</sup> Les jours de formation supplémentaires se prennent hors du temps d'enseignement, sauf congé particulier accordé par le directeur ou le service.
+14
 
-###### Art. 121d Formation organisée par le département[^158]
+2 ...
 
-<sup>1</sup> Certaines actions de formation continue de grande envergure (introduction de nouveaux moyens d'enseignement, par exemple) peuvent être organisées par le département en partie sur temps d'enseignement.
+a.
 
-<sup>2</sup> Dans ce cas, l'accueil des élèves dont les parents en font la demande est assuré par chaque établissement.
+...
 
-###### Art. 122 ...[^159]
+b.
 
-<sup>1</sup> ...
+...
 
-###### Art. 123 Obligations administratives
+c.
 
-<sup>1</sup> Le corps enseignant assume les obligations administratives et les responsabilités de surveillance que nécessite la bonne marche de la classe ou de l'établissement. Il est notamment tenu de surveiller les récréations et de contrôler les absences.
+...
 
-###### Art. 124 Accueil des élèves
+d.
 
-<sup>1</sup> L'enseignant doit être en classe au moins 5 minutes avant le début des cours du matin et de l'après-midi pour y accueillir et surveiller les élèves.
+...
 
-###### Art. 125 Accidents
+e.
 
-<sup>1</sup> En cas d'accident survenant à l'un des élèves de sa classe pendant les heures d'école, le maître établit un rapport circonstancié à l'intention du directeur.
+...
 
-<sup>2</sup> Les rapports d'accident sont conservés dans les archives des établissements.
+3 ...
 
-###### Art. 126 Attitude des maîtres
+Art. 78
 
-<sup>1</sup> Les maîtres s'abstiennent de tout acte de violence physique ou verbale.
+... 8, 9
 
-###### Art. 127 Absences
+1 ...
 
-<sup>1</sup> Sous réserve des cas d'urgence, l'enseignant ne peut manquer une leçon ou quitter sa classe sans en avoir obtenu l'autorisation du directeur.
+Art. 79
 
-###### Art. 128 Excursion
+... 1, 9
 
-<sup>1</sup> L'enseignant ne peut faire une excursion avec ses élèves sans autorisation du directeur.
+1 ...
 
-###### Art. 129 Manifestations scolaires et parascolaires
+Art. 80
 
-<sup>1</sup> Les enseignants collaborent aux manifestations scolaires et parascolaires.
+…6
 
-###### Art. 130 Leçons privées
+Art. 81
 
-<sup>1</sup> Les enseignants ne sont pas autorisés à donner des leçons privées à leurs propres élèves.
+… 1, 8
 
-###### Art. 131 Travaux scolaires
+Art. 82
 
-<sup>1</sup> Les membres du corps enseignant ne peuvent imposer aux élèves des travaux sans rapport avec l'activité scolaire.
+... 1, 9
 
-###### Art. 132 ...[^160]
+1 ...
 
-<sup>1</sup> ...
+8
+9
+1
+6
 
-<sup>2</sup> ...
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
 
-<sup>3</sup> ...
+15
 
-###### Art. 133 ...[^161]
+Section II
 
-<sup>1</sup> ...
+... 8, 9
 
-<sup>2</sup> ...
+Sous-section I
 
-<sup>3</sup> ...
+...
 
-###### Art. 134 ...[^162]
+Art. 83
 
-<sup>1</sup> ...
+…8
 
-## Section III Droits des membres du corps enseignant
+Art. 84
 
-###### Art. 135 …[^163]
+…8
 
-###### Art. 136 Assemblée de maîtres
+Sous-section II
+Art. 84a
 
-<sup>1</sup> En principe, les assemblées pédagogiques, culturelles, corporatives ou syndicales ne peuvent donner lieu à un congé que si leur déroulement pendant le temps d'école se justifie par une organisation touchant d'autres secteurs d'enseignement, d'autres cantons ou d'autres pays.
+… 1, 8
 
-###### Art. 137 ...[^164]
+Art. 85
 
-<sup>1</sup> ...
+…8
 
-<sup>2</sup> ...
+Art. 86
 
-<sup>3</sup> ...
+…8
 
-<sup>4</sup> ...
+Art. 87
 
-###### Art. 137a Répartition des six périodes de décharge en fin de carrière[^165]
+... 8, 9
 
-<sup>1</sup> Le nombre total de décharges prévu à l'article 76a de la loi[^1] peut être réparti sur les trois dernières années scolaires entières précédant l'âge effectif de la retraite.
+...
 
-<sup>2</sup> L'enseignant informe son directeur de son intention de répartition des six périodes de décharge au moins trois ans et demi avant l'âge de sa retraite.
+1 ...
 
-<sup>3</sup> Il présente sa demande auprès du directeur au plus tard le 28 février pour le début de l'année scolaire suivante.
+Art. 88
 
-<sup>4</sup> En cas de difficultés liées à l'organisation de l'enseignement résultant de cette répartition, le directeur cherche avec l'enseignant une autre solution. Si les difficultés persistent, le cas est soumis au service, qui tranche.
+... 8, 9
 
-###### Art. 137b Décharges de fin de carrière pour les maîtres engagés à temps partiel[^166]
+1 ...
 
-<sup>1</sup> Le droit aux décharges pour les enseignants travaillant à temps partiel est calculé sur la moyenne du taux d'activité sur les sept dernières années scolaires précédant ce droit selon tableau ci-dessous :
+Art. 89
 
-| jusqu'à 26% non compris, mais au moins 5 périodes : | 2 périodes |
-|---|---|
-| de 26% à 51% non compris : | 3 périodes |
-| de 51% à 71% non compris : | 4 périodes |
-| de 71% à 91% non compris : | 5 périodes |
-| de 91% à 100% : | 6 périodes |
+… 1, 8
 
-###### Art. 137c Cas des maîtres enseignant dans plusieurs établissements scolaires[^167]
+Art. 90
 
-<sup>1</sup> Pour les maîtres enseignant dans plusieurs ordres d'enseignement, auxquels le principe des décharges s'applique, le taux d'activité pris en compte pour l'attribution des périodes de décharges est le total des taux d'activité dans chaque ordre d'enseignement.
+…8
 
-<sup>2</sup> La répartition des décharges pour les différentes activités se fait en nombres entiers en fonction du taux de chaque activité.
+Art. 91
 
-###### Art. 137d Cas des maîtres détachés partiellement dans une activité ne donnant pas droit aux décharges de fin de carrière[^168]
+…8
 
-<sup>1</sup> Pour les maîtres engagés par un service concerné par la disposition légale relative aux décharges de fin de carrière et détachés partiellement dans un secteur ne bénéficiant pas de cette disposition, c'est le taux intégral de l'engagement de base qui est pris en compte pour l'octroi des périodes de décharge. La décharge ainsi octroyée est attribuée entièrement à l'activité d'enseignement définie dans le contrat de base.
+Art. 92
 
-###### Art. 137e Congés sabbatiques[^169]
+…8
 
-<sup>1</sup> Les modalités concernant l'octroi des congés sabbatiques prévus par l'article 87a[^1] de la loi scolaire sont réglées par un règlement spécifique commun aux ordres d'enseignement bénéficiant de cette mesure.
+Sous-section III
 
-# Chapitre VII ...[^170]
+…
 
-###### Art. 138 ...[^171] – ...
+Sous-section IV
 
-<sup>1</sup> ...
+…
 
-- a. ...
-- b. ...
-- c. ...
-- d. ...
-- e. ...
+Sous-section V
 
-###### Art. 139 ...[^172]
+…
 
-<sup>1</sup> ...
+Chapitre VI
 
-- a. ...
-- b. ...
-- c. ...
-- d. ...
-- e. ...
-- f. ...
+Corps enseignant (ch. VII de la loi) [A]
 
-<sup>2</sup> ...
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-###### Art. 140 ...[^173] – ...
+8
+9
+1
 
-<sup>1</sup> ...
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
 
-<sup>2</sup> ...
+16
 
-###### Art. 141 ...[^174]
+Section I
+Art. 100
 
-<sup>1</sup> ...
+Titres et engagements
+... 1, 6, 9
 
-###### Art. 142 ...[^175]
+1 ...
+2 ...
+3 ...
+4 ...
 
-<sup>1</sup> ...
+Art. 101
 
-###### Art. 143 ...[^176]
+... 9
 
-<sup>1</sup> ...
+1 ...
+2 ...
+3 ...
 
-###### Art. 144 ...[^177]
+Art. 102
 
-<sup>1</sup> ...
+... 6, 9
 
-- a. ...
-- b. ...
-- c. ...
-- d. ...
-- e. ...
+1 ...
+2 ...
+3 ...
 
-###### Art. 145 ...[^178]
+Art. 103
 
-<sup>1</sup> ...
+... 6, 9
 
-###### Art. 146 ...[^179] – ...
+1 ...
 
-<sup>1</sup> ...
+-
 
-<sup>2</sup> ...
+...
 
-###### Art. 147 ...[^180]
+-
 
-<sup>1</sup> ...
+...
 
-<sup>2</sup> ...
+-
 
-###### Art. 148 ...[^181]
+...
 
-<sup>1</sup> ...
+-
 
-###### Art. 149 ...[^182]
+...
 
-<sup>1</sup> ...
+-
 
-<sup>2</sup> ...
+...
 
-###### Art. 150 ...[^183]
+2 ...
 
-<sup>1</sup> ...
+Art. 103a
 
-<sup>2</sup> ...
+... 6, 9
 
-- a. ...
-- b. ...
-- c. ...
+1 ...
+2 ...
+3 ...
 
-###### Art. 151 ...[^184]
+6
+9
 
-<sup>1</sup> ...
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
-<sup>2</sup> ...
+17
 
-# Chapitre VIII ...[^185]
+4 ...
+5 ...
+6 ...
+7 ...
+8 ...
+9 ...
 
-## Section I ...[^186]
+Art. 104
 
-###### Art. 152 ...[^187]
+Mise au concours 6
 
-<sup>1</sup> ...
+1 Sur demande du directeur d'un établissement, et avec l'accord de la conférence régionale, le service
 
-###### Art. 153 ...[^188] – ...
+met au concours les postes nécessaires avec, en principe, une entrée en fonction au début de l'année
+scolaire.
+2 Avant de mettre un poste au concours, le service vérifie que l'article 83 de la loi [A] a été appliqué.
 
-<sup>1</sup> ...
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-###### Art. 154 ...[^189]
+Art. 105
 
-<sup>1</sup> ...
+Procédure 1, 2, 6
 
-###### Art. 155 ...[^190]
+1 Les postes vacants sont inscrits sur le site internet du département.
+2 Un avis indiquant que des postes sont mis au concours paraît chaque fois dans la « Feuille des avis
 
-<sup>1</sup> ...
+officiels du Canton de Vaud ».
 
-- ...
-- ...
+3 Les offres sont adressées, par écrit et dans le délai fixé par l'annonce, au directeur de l'établissement
 
-<sup>2</sup> ...
+concerné.
 
-<sup>3</sup> ...
+Art. 106
 
-###### Art. 156 ...[^191]
+…6
 
-<sup>1</sup> ...
+Art. 107
 
-###### Art. 157 ...[^192] – ...
+… 1, 6
 
-<sup>1</sup> ...
+Art. 108
 
-###### Art. 158 ...[^193]
+e) Premier engagement par contrat de durée déterminée d'une année, puis
+désignation par contrat de durée indéterminée 1, 6
 
-<sup>1</sup> ...
+1 A la fin de la première année scolaire d'engagement, si l'enseignement du maître a donné satisfaction,
 
-###### Art. 159 ...[^194]
+un nouveau contrat est établi par le service pour une durée indéterminée, sur la base d'un rapport
+d'évaluation et d'un préavis établis par le conseil de direction de l'établissement. Ce contrat de durée
+indéterminée tient lieu de désignation au sens de l'article 33 du règlement général de la loi sur le
+personnel [C] .
+2 Si, à l'issue de cette première année d'enseignement, l'activité professionnelle du maître ne répond
 
-<sup>1</sup> ...
+pas aux exigences de l'enseignement, l'engagement prend fin et le service ne peut pas reconduire un
+contrat de durée déterminée.
 
-<sup>2</sup> ...
+6
+1
+2
 
-<sup>3</sup> ...
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 04.09.2000 entré en vigueur le 04.09.2000
 
-###### Art. 160 ...[^195] – ...
+18
 
-<sup>1</sup> ...
+[C] Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud
 
-###### Art. 161 ...[^196]
+(BLV 172.31.1)
 
-<sup>1</sup> ...
+Art. 109
 
-###### Art. 162 ...[^197]
+Cumul de postes partiels 6
 
-<sup>1</sup> ...
+1 Si un maître est engagé par plusieurs services avec des contrats de postes à temps partiel, le cumul
 
-<sup>2</sup> ...
+des taux d'activité ne peut pas dépasser les normes définies à l'article 75c de la loi scolaire [A] .
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-###### Art. 163 ...[^198]
+Art. 109a
 
-<sup>1</sup> ...
+Affectation principale 6
 
-<sup>2</sup> …
+1 Si le contrat d'engagement d'un maître prévoit un enseignement dans deux ou plusieurs
 
-<sup>3</sup> ...
+établissements relevant du même service, l'un est réputé, dans les dispositions contractuelles,
+établissement d'affectation principale.
+2 Les activités professionnelles liées au temps de travail non librement géré, au sens de l'article 75a de
 
-## Section II ...[^199]
+la loi [A] , sont prioritairement dues à l'établissement d'affectation principale.
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-###### Art. 164 ...[^200]
+Art. 110
 
-<sup>1</sup> ...
+Tâches particulières
 
-- a. ...
-- b. ...
-- c. ...
-- d. ...
+1 Les chefs de file, les maîtres de classe et les enseignants auxquels des tâches particulières sont
 
-###### Art. 165 ...[^201]
+confiées, peuvent être libérés d'une partie de leur enseignement, dans les limites fixées par le
+département, ou être rétribués d'après le barème des périodes supplémentaires ou celui des périodes
+occasionnelles.
 
-<sup>1</sup> ...
+Art. 111
 
-- a. ...
-- b. ...
-- c. ...
-- d. ...
+… 1, 6
 
-<sup>2</sup> ...
+Art. 111a
 
-# Chapitre IX ...[^202]
+Dossier personnel 6
 
-## Section I ...[^203]
+1 Un dossier personnel est tenu par l'établissement. Les documents figurant dans le dossier font l'objet
 
-###### Art. 166 ...[^204]
+d'un bordereau.
 
-<sup>1</sup> ...
+2 Un dossier technique se trouve au service du personnel de l'Etat de Vaud et auprès du service autorité
 
-###### Art. 167 ...[^205] – ...
+d'engagement.
 
-<sup>1</sup> ...
+3 De plus, le service autorité d'engagement conserve les pièces du dossier qui lui sont soumises ou qu'il
 
-###### Art. 168 ...[^206]
+émet; un bordereau en est tenu à jour.
 
-<sup>1</sup> ...
+Art. 111b
 
-- a. ...
-- b. ...
-- c. ...
+Aspects salariaux 6
 
-###### Art. 169 ...[^207]
+1 L'autorité chargée de rendre une décision de blocage de salaire ou d'augmentation annuelle
 
-<sup>1</sup> ...
+supplémentaire est le chef de service, sur proposition du directeur.
 
-###### Art. 170 ...[^208]
+6
+1
 
-<sup>1</sup> ...
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
 
-###### Art. 171 ...[^209]
+19
 
-<sup>1</sup> ...
+2 Le responsable départemental des ressources humaines établit des comparaisons entre les pratiques
 
-###### Art. 172 ...[^210]
+des différents services d'enseignement.
 
-<sup>1</sup> ...
+Art. 112
 
-###### Art. 173 ...[^211]
+…8
 
-<sup>1</sup> ...
+Art. 113
 
-## Section II ...[^212]
+…8
 
-###### Art. 174 ...[^213]
+Art. 114
 
-<sup>1</sup> ...
+... 1, 9
 
-###### Art. 175 ...[^214]
+1 ...
 
-<sup>1</sup> ...
+Art. 115
 
-<sup>2</sup> ...
+Maîtres remplaçants 6, 10
 
-## Section III ...[^215]
+1 Les maîtres remplaçants au sens de l'article 88 de la loi doivent en principe disposer des mêmes titres
 
-###### Art. 176 ...[^216]
+que le titulaire du poste.
 
-<sup>1</sup> ...
+2 Pour les remplacements visés à l'article 88, alinéa 3, de la loi qui sont effectués par des personnes
 
-<sup>2</sup> ...
+titulaires d'un titre pédagogique ou en formation pour l'obtenir, les conditions de rémunération sont
+fixées à l'annexe 1.
 
-<sup>3</sup> ...
+3 En l'absence de tout titre d'enseignement, les rapports de travail d'un maître qui remplace un maître
 
-###### Art. 177 ...[^217]
+titulaire sont régis par l'article 115a.
 
-<sup>1</sup> ...
+Art. 115a
 
-###### Art. 178 …[^218]
+Maîtres auxiliaires 10
 
-###### Art. 179 ...[^219]
+1 Les maîtres auxiliaires sont ceux qui ne disposent d'aucun titre d'enseignement, qu'ils soient ou non
 
-<sup>1</sup> ...
+au bénéfice d'une formation de base et qui ne suivent pas une formation pour obtenir le titre
+d'enseignement requis.
 
-<sup>2</sup> ...
+2 Les conditions de rémunération des maîtres auxiliaires effectuant des remplacements visés à l'article
 
-###### Art. 180 ...[^220]
+88, alinéa 3, de la loi sont fixées à l'annexe 1. Pour le secteur de la scolarité obligatoire, l'annexe 1 régit
+également les conditions de rémunération des maîtres auxiliaires effectuant des remplacements visés
+à l'article 88, alinéa 2, de la loi.
 
-<sup>1</sup> ...
+3 Le contrat de durée déterminée des maîtres auxiliaires n'est renouvelé que si le poste ne peut pas être
 
-## Section IV ...[^221]
+occupé par un maître porteur des titres requis. Le contrat ne peut pas être renouvelé plus de deux fois.
 
-###### Art. 181 ...[^222]
+Art. 116
 
-<sup>1</sup> ...
+…6
 
-###### Art. 182 ...[^223]
+Art. 117
 
-<sup>1</sup> ...
+…6
 
-###### Art. 183 ...[^224]
+Art. 117a
 
-<sup>1</sup> ...
+... 9
 
-###### Art. 184 ...[^225]
+1 Cet article n'est jamais entré en vigueur.
 
-<sup>1</sup> ...
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+9
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+6
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+10 Modifié par le règlement du 01.07.2026 entré en vigueur le 01.08.2026
+8
+1
 
-- a. ...
-- b. ...
-- c. ...
-- d. ...
-- e. ...
-- f. ...
-- g. ...
-- h. ...
+20
 
-###### Art. 185 ...[^226]
+Art. 117b
 
-<sup>1</sup> ...
+Chargé de cours 6
 
-<sup>2</sup> ...
+1 En principe, l'enseignement donné par un chargé de cours est une activité accessoire par rapport à
 
-###### Art. 186 ...[^227]
+son activité principale; il est engagé par contrat de droit privé, de durée déterminée et renouvelable,
+pour des activités ne figurant pas à la grille horaire.
+2 L'autorité d'engagement vérifie l'adéquation entre le profil du candidat et l'activité prévue.
+3 Les conditions de rémunération et le statut horaire sont fixées par le département. Toutefois, les
 
-<sup>1</sup> ...
+chargés de cours au bénéfice d'un contrat d'enseignant porteur des titres requis sont engagés aux
+conditions de leur contrat d'enseignant.
 
-<sup>2</sup> ...
+Art. 117c
 
-<sup>3</sup> ...
+Maître détaché 6
 
-<sup>4</sup> ...
+1 En cas de détachement partiel au sens de l'article 83, alinéa 1 de la loi [A] , les directeurs concernés se
 
-# Chapitre X ...[^228]
+concertent pour la répartition et l'horaire d'enseignement afin de limiter les déplacements nécessaires.
+2 Toutefois, si des déplacements ont lieu dans une même demi-journée, le maître bénéficie des
 
-## Section I ...[^229]
+indemnités prévues par le département pour le maître itinérant.
 
-###### Art. 187 ...[^230]
+3 Le temps de déplacement est inclus dans le temps de travail non librement géré, au sens de l'article
 
-<sup>1</sup> ...
+75a de la loi.
 
-<sup>2</sup> ...
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-<sup>3</sup> ...
+Art. 118
 
-###### Art. 188 ...[^231]
+Services militaire et civil
 
-<sup>1</sup> ...
+1 L'Etat prend à sa charge tous les frais de remplacement causés par le service militaire, le service civil
 
-###### Art. 189 ...[^232]
+de remplacement et la protection civile; en contrepartie, il encaisse la totalité des allocations pour
+perte de gain.
 
-<sup>1</sup> ...
+Art. 119
 
-<sup>2</sup> …
+Maîtres itinérants
 
-###### Art. 190 ...[^233]
+a) Définition
 
-<sup>1</sup> ...
+1 Est considéré comme maître itinérant tout maître que l'organisation de l'enseignement contraint à des
 
-<sup>2</sup> ...
+déplacements importants.
 
-###### Art. 191 ...[^234]
+2 Le département règle les modalités par des instructions.
 
-<sup>1</sup> ...
+Art. 120
 
-<sup>2</sup> ...
+b) Indemnités
 
-## Section II ...[^235]
+1 Le maître itinérant est indemnisé selon les instructions du département.
 
-###### Art. 192 ...[^236]
+6
 
-<sup>1</sup> ...
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
 
-###### Art. 193 ...[^237]
+21
 
-<sup>1</sup> ...
+Section II
+Art. 121
 
-###### Art. 194 ...[^238]
+Obligations des membres du corps enseignant
+En général 1
 
-<sup>1</sup> ...
+1 Dans le cadre général de ses compétences, le corps enseignant accomplit ses tâches pédagogiques
 
-<sup>2</sup> ...
+et éducatives en se conformant aux instructions du département, du directeur ainsi que des autorités
+chargées d'assurer la bonne marche de l'école.
 
-## Section III ...[^239]
+Art. 121a
 
-###### Art. 195 ...[^240]
+Formation continue personnelle 6
 
-<sup>1</sup> ...
+1 Par année scolaire, un maître peut prendre sur son horaire d'enseignement la moitié de sa formation
 
-###### Art. 196 ...[^241]
+continue obligatoire, telle que définie par l'article 79 du règlement de la Haute école pédagogique [D] . Le
+maître travaillant à temps partiel bénéficie pleinement de cette mesure, quel que soit son taux
+d'activité.
+2 Pour faciliter l'organisation des remplacements, le maître, quel que soit son taux d'activité, est à
 
-<sup>1</sup> ...
+disposition de l'établissement pour 6 à 7 périodes, ou plus avec son accord. Ces périodes de
+remplacement sont rémunérées, selon des modalités et un tarif fixés par le département.
 
-# Chapitre XI ...[^242]
+3 Les périodes prévues aux alinéas 1 et 2 ne peuvent pas être reportées sur une autre année scolaire.
+4 Le maître présente au directeur une demande de congé dès que les dates de la formation continue à
 
-###### Art. 197 ...[^243]
+laquelle il s'inscrit sont connues.
 
-<sup>1</sup> ...
+5 Le solde de formation continue individuelle obligatoire est pris sur le travail librement géré.
 
-###### Art. 198 ...[^244]
+[D] Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
 
-<sup>1</sup> ...
+BLV 419.11.1)
 
-###### Art. 199 ...[^245]
+Art. 121b
 
-<sup>1</sup> ...
+... 6, 8, 9
 
-[^1]: Loi scolaire du 12.06.1984 (BLV 400.01)
-[^2]: Voir l'organigramme de l'Etat de Vaud
-[^3]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^4]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^5]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^6]: Historique: Modif. 8 du 24.01.2007 (Modification Art. 2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^7]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 3; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Modification Art. 3; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^8]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000; Abrogation Al. 3; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^9]: Historique: Modif. 1 du 22.12.1999 (Introduction Art. 4a; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Modification Art. 4a; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^10]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1,2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^11]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^12]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^13]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 8; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^14]: Historique: Modif. 8 du 24.01.2007 (Introduction Art. 8a; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^15]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^16]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^17]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 9; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Art. 9; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^18]: Historique: Modif. 7 du 23.02.2005 (Introduction Art. 9a; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^19]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 10; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Art. 10; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^20]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 11; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Al. t,1; entrée en vigueur au 01.08.2005; Abrogation Al. 2,3; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^21]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 12; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Art. 12; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^22]: Historique: Modif. 1 du 22.12.1999 (Introduction Art. 12a; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Abrogation Art. 12a; entrée en vigueur au 01.08.2005)
-[^23]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Al. t,1; entrée en vigueur au 01.08.2005; Abrogation Al. 2; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^24]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^25]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 14; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^26]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^27]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 15; entrée en vigueur au 01.01.2000) / Modif. 3 du 09.07.2001 (Modification Art. 15; entrée en vigueur au 01.08.2001) / Modif. 7 du 23.02.2005 (Modification Art. 15; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^28]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 16; entrée en vigueur au 01.01.2000) / Modif. 3 du 09.07.2001 (Modification Art. 16; entrée en vigueur au 01.08.2001) / Modif. 7 du 23.02.2005 (Modification Al. t,1; entrée en vigueur au 01.08.2005; Abrogation Al. 2-4; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^29]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^30]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 3,5; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Al. t,1,2; entrée en vigueur au 01.08.2005; Abrogation Al. 3-5; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^31]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 18; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^32]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 19; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^33]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 20; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^34]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 21; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^35]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^36]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^37]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^38]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^39]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^40]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Al. 1; entrée en vigueur au 01.08.2005; Abrogation Al. 4; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^41]: Historique: Modif. 7 du 23.02.2005 (Modification Al. t,2; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^42]: Historique: Modif. 7 du 23.02.2005 (Abrogation Al. 2; entrée en vigueur au 01.08.2005; Modification Al. 3; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1,3; entrée en vigueur au 01.08.2013)
-[^43]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^44]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Abrogation Art. 27; entrée en vigueur au 01.08.2005)
-[^45]: Historique: Modif. 7 du 23.02.2005 (Modification Al. t,1; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^46]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 29; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^47]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 30; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^48]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^49]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^50]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^51]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^52]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^53]: Historique: Modif. 7 du 23.02.2005 (Modification Al. t,2; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^54]: Historique: Modif. 7 du 23.02.2005 (Modification Al. 2; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^55]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^56]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^57]: Historique: Modif. 3 du 09.07.2001 (Modification Al. 1; entrée en vigueur au 01.08.2001; Abrogation Al. 2; entrée en vigueur au 01.08.2001) / Modif. 7 du 23.02.2005 (Modification Al. 1; entrée en vigueur au 01.08.2005; Abrogation Al. 2; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1,3; entrée en vigueur au 01.08.2013)
-[^58]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^59]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^60]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^61]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^62]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^63]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^64]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 45; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^65]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^66]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^67]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^68]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^69]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^70]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 51; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^71]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^72]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^73]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^74]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^75]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^76]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^77]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 4 du 02.12.2002 (Modification Art. 57; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^78]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 58; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^79]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^80]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^81]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 61; entrée en vigueur au 01.01.2007)
-[^82]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^83]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^84]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2019)
-[^85]: Historique: Modif. 4 du 02.12.2002 (Modification Art. 64; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-3; entrée en vigueur au 01.08.2019)
-[^86]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 64a; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-3; entrée en vigueur au 01.08.2019)
-[^87]: Historique: Modif. 4 du 02.12.2002 (Modification Art. 65; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
-[^88]: Historique: Modif. 4 du 02.12.2002 (Modification Art. 66; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
-[^89]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 66a; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
-[^90]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 66b; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1; entrée en vigueur au 01.08.2019)
-[^91]: Historique: Modif. 4 du 02.12.2002 (Modification Art. 67; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-4; entrée en vigueur au 01.08.2019)
-[^92]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 67a; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
-[^93]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 67b; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-4; entrée en vigueur au 01.08.2019)
-[^94]: Historique: Modif. 4 du 02.12.2002 (Modification Art. 68; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-3; entrée en vigueur au 01.08.2019)
-[^95]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 68a; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
-[^96]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 68b; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
-[^97]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 68c; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1; entrée en vigueur au 01.08.2019)
-[^98]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 68d; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1; entrée en vigueur au 01.08.2019)
-[^99]: Historique: Modif. 4 du 02.12.2002 (Modification Art. 69; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1; entrée en vigueur au 01.08.2019)
-[^100]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^101]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Abrogation Art. 70; entrée en vigueur au 01.08.2005)
-[^102]: Historique: Modif. 8 du 24.01.2007 (Abrogation Al. 1; entrée en vigueur au 01.01.2007; Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 2; entrée en vigueur au 01.08.2013)
-[^103]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 72; entrée en vigueur au 01.01.2007)
-[^104]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^105]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 74; entrée en vigueur au 01.01.2007)
-[^106]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 75; entrée en vigueur au 01.01.2007)
-[^107]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^108]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^109]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^110]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^111]: Historique: Modif. 8 du 24.01.2007 (Modification Art. 78; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^112]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 79; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^113]: Historique: Modif. 6 du 17.11.2004 (Abrogation Art. 80; entrée en vigueur au 01.08.2004)
-[^114]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 81; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Abrogation Art. 81; entrée en vigueur au 01.01.2007)
-[^115]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 82; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^116]: Historique: Modif. 8 du 24.01.2007 (Modification ; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^117]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 83; entrée en vigueur au 01.01.2007)
-[^118]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 84; entrée en vigueur au 01.01.2007)
-[^119]: Historique: Modif. 1 du 22.12.1999 (Introduction Art. 84a; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Abrogation Art. 84a; entrée en vigueur au 01.01.2007)
-[^120]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 85; entrée en vigueur au 01.01.2007)
-[^121]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 86; entrée en vigueur au 01.01.2007)
-[^122]: Historique: Modif. 8 du 24.01.2007 (Modification Art. 87; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^123]: Historique: Modif. 8 du 24.01.2007 (Modification Art. 88; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^124]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 89; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Abrogation Art. 89; entrée en vigueur au 01.01.2007)
-[^125]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 90; entrée en vigueur au 01.01.2007)
-[^126]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 91; entrée en vigueur au 01.01.2007)
-[^127]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 92; entrée en vigueur au 01.01.2007)
-[^128]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 6 du 17.11.2004 (Modification Art. 100; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^129]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^130]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 102; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^131]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 103; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^132]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 103a; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-9; entrée en vigueur au 01.08.2013)
-[^133]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 104; entrée en vigueur au 01.08.2004)
-[^134]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000) / Modif. 2 du 04.09.2000 (Modification Al. 2; entrée en vigueur au 04.09.2000) / Modif. 6 du 17.11.2004 (Modification Art. 105; entrée en vigueur au 01.08.2004)
-[^135]: Historique: Modif. 6 du 17.11.2004 (Abrogation Art. 106; entrée en vigueur au 01.08.2004)
-[^136]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 6 du 17.11.2004 (Abrogation Art. 107; entrée en vigueur au 01.08.2004)
-[^137]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 6 du 17.11.2004 (Modification Art. 108; entrée en vigueur au 01.08.2004)
-[^138]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
-[^139]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 109; entrée en vigueur au 01.08.2004)
-[^140]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 109a; entrée en vigueur au 01.08.2004)
-[^141]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 6 du 17.11.2004 (Abrogation Art. 111; entrée en vigueur au 01.08.2004)
-[^142]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 111a; entrée en vigueur au 01.08.2004)
-[^143]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 111b; entrée en vigueur au 01.08.2004)
-[^144]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 112; entrée en vigueur au 01.01.2007)
-[^145]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 113; entrée en vigueur au 01.01.2007)
-[^146]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 114; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^147]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 115; entrée en vigueur au 01.08.2004) / Modif. 10 du 01.07.2026 (Modification Al. 1-2; entrée en vigueur au 01.08.2026; Introduction Al. 3; entrée en vigueur au 01.08.2026; Introduction Art. 115a; entrée en vigueur au 01.08.2026; Introduction Annexes, Ann. 1; entrée en vigueur au 01.08.2026)
-[^148]: Historique: Modif. 6 du 17.11.2004 (Abrogation Art. 116; entrée en vigueur au 01.08.2004)
-[^149]: Historique: Modif. 6 du 17.11.2004 (Abrogation Art. 117; entrée en vigueur au 01.08.2004)
-[^150]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013)
-[^151]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 117b; entrée en vigueur au 01.08.2004)
-[^152]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 117c; entrée en vigueur au 01.08.2004)
-[^153]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 121; entrée en vigueur au 01.01.2000)
-[^154]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 121a; entrée en vigueur au 01.08.2004)
-[^155]: Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11.1)
-[^156]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 121b; entrée en vigueur au 01.08.2004) / Modif. 8 du 24.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^157]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 121c; entrée en vigueur au 01.08.2004)
-[^158]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 121d; entrée en vigueur au 01.08.2004)
-[^159]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^160]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^161]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^162]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^163]: Historique: Modif. 6 du 17.11.2004 (Abrogation Art. 135; entrée en vigueur au 01.08.2004)
-[^164]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 137; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^165]: Historique: Modif. 5 du 19.02.2003 (Introduction Art. 137a; entrée en vigueur au 01.03.2003)
-[^166]: Historique: Modif. 5 du 19.02.2003 (Introduction Art. 137b; entrée en vigueur au 01.03.2003)
-[^167]: Historique: Modif. 5 du 19.02.2003 (Introduction Art. 137c; entrée en vigueur au 01.03.2003)
-[^168]: Historique: Modif. 5 du 19.02.2003 (Introduction Art. 137d; entrée en vigueur au 01.03.2003)
-[^169]: Historique: Modif. 5 du 19.02.2003 (Introduction Art. 137e; entrée en vigueur au 01.03.2003)
-[^170]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^171]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^172]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^173]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^174]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 141; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^175]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 142; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^176]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^177]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 144; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^178]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^179]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^180]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^181]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^182]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^183]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^184]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^185]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^186]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^187]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^188]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 153; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^189]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^190]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1,3; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^191]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^192]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^193]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^194]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^195]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^196]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^197]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^198]: Historique: Modif. 5 du 19.02.2003 (Abrogation Al. 2; entrée en vigueur au 01.03.2003) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1,3; entrée en vigueur au 01.08.2013)
-[^199]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^200]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^201]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^202]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^203]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^204]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^205]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^206]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1 a,1 c; entrée en vigueur au 01.01.2007; Abrogation Al. 1 b; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^207]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^208]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^209]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^210]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^211]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^212]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^213]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^214]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^215]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^216]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^217]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^218]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 178; entrée en vigueur au 01.01.2007)
-[^219]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^220]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^221]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^222]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^223]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^224]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^225]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^226]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^227]: Historique: Modif. 1 du 22.12.1999 (Introduction Al. 4; entrée en vigueur au 01.01.2000) / Modif. 2 du 04.09.2000 (Modification Al. 4; entrée en vigueur au 04.09.2000) / Modif. 8 du 24.01.2007 (Modification Art. 186; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^228]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^229]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^230]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1,2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^231]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^232]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007; Abrogation Al. 2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^233]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^234]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^235]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^236]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^237]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 193; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^238]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^239]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^240]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^241]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^242]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^243]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^244]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^245]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^246]: Règlement des gymnases du 07.05.1997 (BLV 412.11.1)
-[^247]: Règlement du 16.07.1986 concernant les indemnités pour frais de transport et de pension des élèves de la scolarité obligatoire (BLV 400.01.1.3)
-[^248]: Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+1 ...
+2 ...
+
+Art. 121c
+
+Journées de formation supplémentaires 6
+
+1 Les jours de formation supplémentaires se prennent hors du temps d'enseignement, sauf congé
+
+particulier accordé par le directeur ou le service.
+
+Art. 121d
+
+Formation organisée par le département 6
+
+1 Certaines actions de formation continue de grande envergure (introduction de nouveaux moyens
+
+d'enseignement, par exemple) peuvent être organisées par le département en partie sur temps
+d'enseignement.
+
+1
+6
+8
+9
+
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+22
+
+2 Dans ce cas, l'accueil des élèves dont les parents en font la demande est assuré par chaque
+
+établissement.
+
+Art. 122
+
+... 9
+
+1 ...
+
+Art. 123
+
+Obligations administratives
+
+1 Le corps enseignant assume les obligations administratives et les responsabilités de surveillance que
+
+nécessite la bonne marche de la classe ou de l'établissement. Il est notamment tenu de surveiller les
+récréations et de contrôler les absences.
+
+Art. 124
+
+Accueil des élèves
+
+1 L'enseignant doit être en classe au moins 5 minutes avant le début des cours du matin et de l'après-
+
+midi pour y accueillir et surveiller les élèves.
+
+Art. 125
+
+Accidents
+
+1 En cas d'accident survenant à l'un des élèves de sa classe pendant les heures d'école, le maître établit
+
+un rapport circonstancié à l'intention du directeur.
+
+2 Les rapports d'accident sont conservés dans les archives des établissements.
+
+Art. 126
+
+Attitude des maîtres
+
+1 Les maîtres s'abstiennent de tout acte de violence physique ou verbale.
+
+Art. 127
+
+Absences
+
+1 Sous réserve des cas d'urgence, l'enseignant ne peut manquer une leçon ou quitter sa classe sans en
+
+avoir obtenu l'autorisation du directeur.
+
+Art. 128
+
+Excursion
+
+1 L'enseignant ne peut faire une excursion avec ses élèves sans autorisation du directeur.
+
+Art. 129
+
+Manifestations scolaires et parascolaires
+
+1 Les enseignants collaborent aux manifestations scolaires et parascolaires.
+
+Art. 130
+
+Leçons privées
+
+1 Les enseignants ne sont pas autorisés à donner des leçons privées à leurs propres élèves.
+
+9
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+23
+
+Art. 131
+
+Travaux scolaires
+
+1 Les membres du corps enseignant ne peuvent imposer aux élèves des travaux sans rapport avec
+
+l'activité scolaire.
+
+Art. 132
+
+... 1, 8, 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 133
+
+... 1, 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 134
+
+... 9
+
+1 ...
+
+Section III
+
+Droits des membres du corps enseignant
+
+Art. 135
+
+…6
+
+Art. 136
+
+Assemblée de maîtres
+
+1 En principe, les assemblées pédagogiques, culturelles, corporatives ou syndicales ne peuvent donner
+
+lieu à un congé que si leur déroulement pendant le temps d'école se justifie par une organisation
+touchant d'autres secteurs d'enseignement, d'autres cantons ou d'autres pays.
+
+Art. 137
+
+... 6, 9
+
+1 ...
+2 ...
+3 ...
+4 ...
+
+1
+8
+9
+6
+
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+
+24
+
+Art. 137a
+
+Répartition des six périodes de décharge en fin de carrière 5
+
+1 Le nombre total de décharges prévu à l'article 76a de la loi [A] peut être réparti sur les trois dernières
+
+années scolaires entières précédant l'âge effectif de la retraite.
+
+2 L'enseignant informe son directeur de son intention de répartition des six périodes de décharge au
+
+moins trois ans et demi avant l'âge de sa retraite.
+
+3 Il présente sa demande auprès du directeur au plus tard le 28 février pour le début de l'année scolaire
+
+suivante.
+
+4 En cas de difficultés liées à l'organisation de l'enseignement résultant de cette répartition, le directeur
+
+cherche avec l'enseignant une autre solution. Si les difficultés persistent, le cas est soumis au service,
+qui tranche.
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
+
+Art. 137b
+
+Décharges de fin de carrière pour les maîtres engagés à temps partiel 5
+
+1 Le droit aux décharges pour les enseignants travaillant à temps partiel est calculé sur la moyenne du
+
+taux d'activité sur les sept dernières années scolaires précédant ce droit selon tableau ci-dessous :
+jusqu'à 26% non compris, mais au moins 5 périodes : 2 périodes
+de 26% à 51% non compris :
+
+3 périodes
+
+de 51% à 71% non compris :
+
+4 périodes
+
+de 71% à 91% non compris :
+
+5 périodes
+
+de 91% à 100% :
+
+6 périodes
+
+Art. 137c
+
+Cas des maîtres enseignant dans plusieurs établissements scolaires 5
+
+1 Pour les maîtres enseignant dans plusieurs ordres d'enseignement, auxquels le principe des
+
+décharges s'applique, le taux d'activité pris en compte pour l'attribution des périodes de décharges est
+le total des taux d'activité dans chaque ordre d'enseignement.
+2 La répartition des décharges pour les différentes activités se fait en nombres entiers en fonction du
+
+taux de chaque activité.
+
+Art. 137d
+
+Cas des maîtres détachés partiellement dans une activité ne donnant pas droit
+aux décharges de fin de carrière 5
+
+1 Pour les maîtres engagés par un service concerné par la disposition légale relative aux décharges de
+
+fin de carrière et détachés partiellement dans un secteur ne bénéficiant pas de cette disposition, c'est
+le taux intégral de l'engagement de base qui est pris en compte pour l'octroi des périodes de décharge.
+La décharge ainsi octroyée est attribuée entièrement à l'activité d'enseignement définie dans le contrat
+de base.
+
+5
+
+Modifié par le règlement du 19.02.2003 entré en vigueur le 01.03.2003
+
+25
+
+Art. 137e
+
+Congés sabbatiques 5
+
+1 Les modalités concernant l'octroi des congés sabbatiques prévus par l'article 87a [A] de la loi scolaire
+
+sont réglées par un règlement spécifique commun aux ordres d'enseignement bénéficiant de cette
+mesure.
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
+
+Chapitre VII
+Art. 138
+
+... 9
+
+... 9
+
+...
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+e.
+
+...
+
+Art. 139
+
+... 9
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+e.
+
+...
+
+f.
+
+...
+
+2 ...
+
+Art. 140
+
+... 1, 9
+
+...
+
+1 ...
+2 ...
+
+5
+9
+1
+
+Modifié par le règlement du 19.02.2003 entré en vigueur le 01.03.2003
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+
+26
+
+Art. 141
+
+... 6, 9
+
+1 ...
+
+Art. 142
+
+... 6, 9
+
+1 ...
+
+Art. 143
+
+... 9
+
+1 ...
+
+Art. 144
+
+... 7, 9
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+e.
+
+...
+
+Art. 145
+
+... 9
+
+1 ...
+
+Art. 146
+
+... 9
+
+...
+
+1 ...
+2 ...
+
+Art. 147
+
+... 9
+
+1 ...
+2 ...
+
+Art. 148
+
+... 9
+
+1 ...
+
+6
+9
+7
+
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+
+27
+
+Art. 149
+
+... 8, 9
+
+1 ...
+2 ...
+
+Art. 150
+
+... 9
+
+1 ...
+2 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+Art. 151
+
+... 9
+
+1 ...
+2 ...
+
+Chapitre VIII
+
+... 9
+
+Section I
+
+... 9
+
+Art. 152
+
+... 9
+
+1 ...
+
+Art. 153
+
+... 1, 9
+
+...
+
+1 ...
+
+Art. 154
+
+... 9
+
+1 ...
+
+Art. 155
+
+... 1, 9
+
+1 ...
+
+8
+9
+1
+
+-
+
+...
+
+-
+
+...
+
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+
+28
+
+2 ...
+3 ...
+
+Art. 156
+
+... 9
+
+1 ...
+
+Art. 157
+
+... 9
+
+...
+
+1 ...
+
+Art. 158
+
+... 9
+
+1 ...
+
+Art. 159
+
+... 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 160
+
+... 9
+
+...
+
+1 ...
+
+Art. 161
+
+... 9
+
+1 ...
+
+Art. 162
+
+... 9
+
+1 ...
+2 ...
+
+Art. 163
+
+... 5, 9
+
+1 ...
+2…
+3 ...
+
+9
+5
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 19.02.2003 entré en vigueur le 01.03.2003
+
+29
+
+Section II
+Art. 164
+
+... 9
+... 9
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+Art. 165
+
+... 9
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+2 ...
+
+Chapitre IX
+
+... 9
+
+Section I
+
+... 9
+
+Art. 166
+
+... 9
+
+1 ...
+
+Art. 167
+
+... 9
+
+...
+
+1 ...
+
+Art. 168
+
+... 8, 9
+
+1 ...
+
+9
+8
+
+a.
+
+...
+
+b.
+
+...
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+
+30
+
+c.
+
+...
+
+Art. 169
+
+... 9
+
+1 ...
+
+Art. 170
+
+... 9
+
+1 ...
+
+Art. 171
+
+... 9
+
+1 ...
+
+Art. 172
+
+... 9
+
+1 ...
+
+Art. 173
+
+... 9
+
+1 ...
+
+Section II
+Art. 174
+
+... 9
+... 9
+
+1 ...
+
+Art. 175
+
+... 9
+
+1 ...
+2 ...
+
+Section III
+Art. 176
+
+... 9
+... 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 177
+
+... 9
+
+1 ...
+
+9
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+31
+
+Art. 178
+
+…8
+
+Art. 179
+
+... 9
+
+1 ...
+2 ...
+
+Art. 180
+
+... 9
+
+1 ...
+
+Section IV
+Art. 181
+
+... 9
+... 9
+
+1 ...
+
+Art. 182
+
+... 9
+
+1 ...
+
+Art. 183
+
+... 9
+
+1 ...
+
+Art. 184
+
+... 9
+
+1 ...
+
+8
+9
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+e.
+
+...
+
+f.
+
+...
+
+g.
+
+...
+
+h.
+
+...
+
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+32
+
+Art. 185
+
+... 8, 9
+
+1 ...
+2 ...
+
+Art. 186
+
+... 1, 2, 8, 9
+
+1 ...
+2 ...
+3 ...
+4 ...
+
+Chapitre X
+
+... 9
+
+Section I
+
+... 9
+
+Art. 187
+
+... 8, 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 188
+
+... 9
+
+1 ...
+
+Art. 189
+
+... 8, 9
+
+1 ...
+2…
+
+Art. 190
+
+... 1, 9
+
+1 ...
+2 ...
+
+8
+9
+1
+2
+
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 04.09.2000 entré en vigueur le 04.09.2000
+
+33
+
+Art. 191
+
+... 8, 9
+
+1 ...
+2 ...
+
+Section II
+Art. 192
+
+... 9
+... 9
+
+1 ...
+
+Art. 193
+
+... 1, 9
+
+1 ...
+
+Art. 194
+
+... 9
+
+1 ...
+2 ...
+
+Section III
+Art. 195
+
+... 9
+... 9
+
+1 ...
+
+Art. 196
+
+... 9
+
+1 ...
+
+Chapitre XI
+Art. 197
+
+... 9
+
+... 9
+
+1 ...
+
+Art. 198
+
+... 9
+
+1 ...
+
+Art. 199
+
+... 9
+
+1 ...
+
+8
+9
+1
+
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+
+34
+
+Annexes 10
+1. Annexe 1
+
+10
+
+Modifié par le règlement du 01.07.2026 entré en vigueur le 01.08.2026
+
+35
+
+Annexe 1
+
+Annexe 1
+Conditions de rémunération des maîtres remplaçants
+I - Maître remplaçant au bénéfice d’un titre pédagogique ou en cours de formation, non soumis
+à la loi sur le personnel de l'Etat de Vaud (art. 88, al. 3 LS et 115, al. 2 RLS)
+Les conditions de rémunération posées à l’article 6 du règlement du 28 novembre 2008 relatif au
+système de rétribution des collaborateurs de l'Etat de Vaud (RSRC) sont applicables.
+A moins que le remplaçant concerné ne soit titulaire d’un autre poste d’enseignement par
+ailleurs, la rémunération correspond à l’échelon « 0 » de la classe salariale déterminée tant que
+le remplacement effectué de manière ininterrompue dans un même établissement n’excède pas
+trois mois. Dans ces cas, il n’est pas procédé à une fixation du salaire initial valorisant les
+expériences professionnelles antérieures.
+Au-delà de 3 mois, toutes les conditions de rémunération du RSRC trouvent application.
+II – Maître remplaçant auxiliaire (115a, al.2, RLS)
+a) de l’enseignement obligatoire
+Pour les maîtres auxiliaires qui effectuent des remplacements au sein de l’école obligatoire, à
+savoir ceux qui ne sont détenteurs d’aucun titre pédagogique, les conditions de rémunération,
+quelle que soit la durée de l’engagement (article 88, alinéas 2 et 3, LS) sont définies comme suit :
+
+Intitulé emploi
+
+Classes salariales*
+Base de calcul (périodes
+de référence)
+Salaire minimum en
+CHF s/13
+Salaire maximum en
+CHF s/13
+Augmentation annuelle
+en CHF s/13
+Salaire horaire (à la
+période) en CHF**
+Vacances et temps
+librement géré (36.41 %)
+1er août (0.43 %)
+13e salaire (8.333 %)
+Salaire horaire total
+selon décision CE
+Indexation
+Prévoyance
+professionnelle
+
+Secteur primaire
+(1-8 H)
+admissible au
+sans titre,
+bachelor P
+non
+admissible
+
+Maître auxiliaire
+Secteur secondaire
+Secteur enseignement
+(9-11H)
+spécialisé (1-11H)
+admissible au
+sans titre,
+admissible
+non
+MS 1
+non
+au Master ES
+admissible
+(branche
+admissible
+au Master ES
+enseignable)
+8 = 11C
+7 = 11D
+8 = 11C
+7 = 11D
+
+Secteur disciplines spéciales
+(1-11H)
+admissible
+non
+en
+admissible à
+formation
+PIRACEF
+PIRACEF
+7 = 10C
+6 = 10D
+
+6 = 9C
+
+5 = 9D
+
+28
+
+28
+
+25
+
+28
+
+28
+
+28
+
+28
+
+28
+
+61’749
+
+58’440
+
+71’379
+
+66’300
+
+71’379
+
+66’300
+
+66’300
+
+61’749
+
+61’749
+
+58’440
+
+71’379
+
+66’300
+
+71’379
+
+66’300
+
+66’300
+
+61’749
+
+Pas d'augmentation annuelle
+39.15
+
+37.05
+
+50.68
+
+42.03
+
+45.25
+
+42.03
+
+42.03
+
+39.15
+
+14.26
+
+13.49
+
+18.45
+
+15.30
+
+16.48
+
+15.30
+
+15.30
+
+14.26
+
+0.17
+4.46
+
+0.16
+4.23
+
+0.22
+5.78
+
+0.18
+4.79
+
+0.19
+5.16
+
+0.18
+4.79
+
+0.18
+4.79
+
+0.17
+4.46
+
+58.05
+
+54.90
+
+75.15
+
+62.30
+
+67.10
+
+62.30
+
+62.30
+
+58.05
+
+Système LPers (analogie au RA-UL)
+Retraites Populaires
+
+*Le symbole « = » signifie « équivalent »
+**Calcul : salaire annuel sur 12 mois / nb périodes de référence / 52 semaines
+
+b) de l’enseignement postobligatoire
+Les conditions de rémunérations posées à l’article 6 RSRC sont applicables.
+Si le remplacement effectué de manière ininterrompue dans un même établissement n’excède
+pas trois mois, la rémunération correspond à l’échelon « 0 » de la classe salariale déterminée.
+Dans ce cas, il n’est pas procédé à une fixation du salaire initial valorisant les expériences
+professionnelles antérieures.
+Au-delà de 3 mois, toutes les conditions de rémunération du RSRC trouvent application.
