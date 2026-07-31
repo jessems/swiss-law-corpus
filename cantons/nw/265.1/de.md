@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.1"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/265.1/versions/1438/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/265.1/versions/1519/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13016"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Verwaltungsverfahren und die Verwaltungsrechtspflege \*
 
 (Verwaltungsrechtspflegegesetz, VRG)
 
-vom 08.02.1985 (Stand 01.01.2026)
+vom 08.02.1985 (Stand 01.08.2026)
 
 Der Landrat von Nidwalden,
 
@@ -244,6 +244,8 @@ beschliesst:
 ###### Art. 28 Öffentlichkeit
 
 <sup>1</sup> Die Parteiverhandlungen und Beratungen vor den Verwaltungsbehörden sind nicht öffentlich.
+
+<sup>2</sup> Die Öffentlichkeit kann über die Rechtsprechung informiert werden. Die Veröffentlichung der Beschwerdeentscheide im Verwaltungsrechtspflegeverfahren hat grundsätzlich in anonymisierter Form zu erfolgen. \*
 
 ## 3.5 Formvorschriften
 
@@ -1343,6 +1345,7 @@ A 1985, 183, 489
 | 29.03.2023 | 01.08.2023 | Art. 116 Abs. 2 | geändert | 2023-025 |
 | 23.10.2024 | 01.01.2026 | Art. 55a | eingefügt | 2025-052 |
 | 23.10.2024 | 01.01.2026 | Art. 57 Abs. 2 | aufgehoben | 2025-052 |
+| 26.11.2025 | 01.08.2026 | Art. 28 Abs. 2 | eingefügt | 2026-026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1363,6 +1366,7 @@ A 1985, 183, 489
 | Art. 24 Abs. 3 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
 | Art. 24 Abs. 4 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
 | Art. 24 Abs. 5 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
+| Art. 28 Abs. 2 | 26.11.2025 | 01.08.2026 | eingefügt | 2026-026 |
 | Art. 33a | 21.05.2014 | 01.01.2015 | eingefügt | A 2014, 874, 2227, 2228 |
 | Art. 33a Abs. 3 | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
 | Art. 33a Abs. 3, 2., f) | 12.04.2017 | 01.08.2017 | geändert | A 2017, 593, 1263 |
