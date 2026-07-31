@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260601-fr-xml-1.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (État le 1<sup>er</sup> juin 2026)
+du 4 avril 2007 (État le 1<sup>er</sup> août 2026)
 
 Le Département fédéral des finances (DFF),
 
@@ -374,14 +374,14 @@ Annexe 1
 | 1003. 90 49 | Orge | pour la fabrication d’extraits de malt pour denrées alimentaires | 1.85 |
 | 1004. 10 00 | *Avena Strigosa* Schreb. | pour l’enrichissement par engrais verts | —.10 |
 | 1005. 90 29 | Grains de maïs | pour la fabrication de pop-corn pour l’alimentation humaine | —.50 |
-| 1007. 90 29 | Sorgho à grains | pour la fabrication <br>de denrées alimentaires avec résidus pour l’affouragement | 3.00 |
+| 1007. 90 29 | Sorgho à grains | pour la fabrication <br>de denrées alimentaires avec résidus pour l’affouragement | 2.— |
 | 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires sans résidus pour l’affouragement | —.60 |
 | 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 29 29 | Millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 30 20 | Alpiste | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 40 29 | Fonio (*Digitaria spp*.) | pour la fabrication <br>de denrées alimentaires avec résidus pour l’affouragement | 5.00 |
 | 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | pour la fabrication <br>de denrées alimentaires avec résidus pour l’affouragement | 5.00 |
-| 1008. 60 39 | Triticale | pour la fabrication <br>de denrées alimentaires avec résidus pour l’affouragement | 6.00 |
+| 1008. 60 39 | Triticale | pour la fabrication <br>de denrées alimentaires avec résidus pour l’affouragement | 5.— |
 | 1008. 90 27 | Autres céréales | pour la fabrication <br>de denrées alimentaires avec résidus pour l’affouragement | 5.00 |
 | 1101. 00 43 | Farine d’épeautre | pour la fabrication industrielle d’amidon, de gluten et de glucose | —.75 |
 | 1101. 00 48 | Farine de froment | pour la fabrication industrielle d’amidon, de gluten et de glucose | —.75 |
