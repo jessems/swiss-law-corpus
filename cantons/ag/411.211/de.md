@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.211"
 title: "Verordnung über die Anstellung und Löhne der Lehrpersonen"
 lang: "de"
-version: "2024-12-01"
-source: "https://www.lexfind.ch/tolv/247926/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1283"
 format: "pdf"
 ---
@@ -13,17 +13,17 @@ format: "pdf"
 
 Verordnung
 über die Anstellung und Löhne der Lehrpersonen (VALL)
-Vom 13. Oktober 2004 (Stand 1. Dezember 2024)
+Vom 13. Oktober 2004 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 3 Abs. 3, 4 Abs. 1, 6, 17 Abs. 2, 24 Abs. 2, 26 Abs. 3, 28 Abs. 2,
-30 Abs. 3, 33 Abs. 3, 39 Abs. 3 und 44 Abs. 2 des Gesetzes über die Anstellung von
-Lehrpersonen (GAL) vom 17. Dezember 2002 1), die §§ 6 Abs. 6, 9 Abs. 2, 10, 15
-Abs. 2, 16 Abs. 3, 23 Abs. 1 und 2, 31, 43 sowie Anhang IV Ziffer 1 Abs. 2 des
-Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom
-24. August 2004 2) und auf § 5 Abs. 1 des Organisationsgesetzes (Gesetz über die
-Organisation des Regierungsrates und der kantonalen Verwaltung) vom 26. März
-1985 3),
+gestützt auf die §§ 3 Abs. 3, 4 Abs. 1, 6, 6b Abs. 4, 8 Abs. 1bis, 17 Abs. 2, 24 Abs. 2,
+26 Abs. 3, 28 Abs. 2, 30 Abs. 3, 33 Abs. 3, 39 Abs. 3 und 44 Abs. 2 des Gesetzes über
+die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002 1), die §§ 6 Abs. 6,
+9 Abs. 2, 10, 15 Abs. 2, 16 Abs. 3, 23 Abs. 1 und 2, 31, 43 sowie Anhang IV Ziffer 1
+Abs. 2 des Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen,
+LDLP) vom 24. August 2004 2) und auf § 5 Abs. 1 des Organisationsgesetzes (Gesetz
+über die Organisation des Regierungsrates und der kantonalen Verwaltung) vom
+26. März 1985 3), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -32,11 +32,14 @@ Geltungsbereich
 1 Diese Verordnung gilt für alle Lehrpersonen gemäss § 1 des Gesetzes über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002 4).
 2 Sie ist auch auf Schulleiterinnen und Schulleiter, externe Fachpersonen sowie Assistenzpersonen der Volksschule anwendbar. *
 3…*
+§ 1a *
 
 1)
 2)
 3)
 4)
+
+…
 
 SAR 411.200
 SAR 411.210
@@ -48,58 +51,24 @@ SAR 411.200
 1
 
 411.211
-§ 1a * Datenschutz
-1 Der Kanton führt eine elektronische Datenbank
+§ 1b * Datenbearbeitungs- und Informationssysteme
+1 Zugriff auf die Datenbearbeitungs- und Informationssysteme gemäss § 6a GAL haben
 a)
-zur Administration der Anstellung und der Löhne der Personen im Geltungsbereich dieser Verordnung;
+die Schulleitungen,
 b)
-zur Erfassung von Abwesenheiten und Stellvertretungen;
+die Schulverwaltungen,
 c)
-zur Bewirtschaftung und zum Controlling der personellen Ressourcen der
-Schulen.
-2 Das Departement Bildung, Kultur und Sport macht den Schulleitungen und Schulsekretariaten der öffentlichen Schulen die dafür erforderlichen Personendaten und
-Ressourcendaten in einem Abrufverfahren zugänglich.
-3 Das Abrufverfahren ermöglicht den berechtigten Stellen und Personen Zugang zu
-folgenden Personendaten:
-1.
-Personalnummer;
-2.
-Name und Vorname;
-3.
-Geschlecht;
-4.
-Geburtsdatum;
-5.
-Telefonnummern und Mailadresse;
-6.
-Steuerrechtlicher Wohnsitz;
-7.
-Sozialversicherungsnummer;
-8.
-Nationalität;
-9.
-Ausländerstatus;
-10. Konfession;
-11. Zivilstand und Datum der Änderung;
-12. Vorname, Name, Geburtsdatum, Nationalität und Berufstätigkeit des Ehepartners beziehungsweise des eingetragenen Partners;
-13. Vornamen, Namen, Geschlecht und Nationalität der Kinder;
-14. Funktion, Schulstufe und Schultyp;
-15. Beschäftigungsgrad und Unterrichtspensum;
-16. Lohn, Lohnzuschläge und Lohnabzüge;
-17. Postkonto oder Bankverbindung;
-18. Rentenbezüge Pensionskasse und/oder Invalidenversicherung;
-19. Abwesenheiten, Abwesenheitsgrund (Krankheit, Unfall oder Urlaub) und Stellvertretung;
-20. Belege zur Abwesenheit (Dauer und Grad einer allfälligen Arbeitsunfähigkeit);
-21. Anstellungsbehörde und Arbeitsort;
-22. Lehrdiplome;
-23. übrige berufliche Tätigkeit, die vom Kanton Aargau besoldet wurde.
+die für die Bewirtschaftung der Anstellungen und Löhne verantwortlichen Stellen im BKS und im Departement Finanzen und Ressourcen (DFR),
+d)
+die für die Ressourcierung der Volksschule verantwortlichen Stellen im BKS,
+e)
+die für das Controlling verantwortlichen Stellen im BKS.
+2 Das BKS legt die Zugriffsberechtigungen in einem Rollenkonzept fest und trifft die
+für die Gewährleistung der Datensicherheit notwendigen technischen und organisatorischen Massnahmen.
 § 2*
-
-2
 
 …
 
-411.211
 § 3
 Verfügungen
 1 In der Form der Verfügung werden erlassen:
@@ -133,14 +102,17 @@ weitere Kompetenzen gemäss dieser Verordnung.
 Aufgaben und Kompetenzen der Schulleitungen
 1 Die Schulleitungen tragen die Führungsverantwortung für die ihnen unterstellten
 Lehrpersonen.
-2 Die Schulleitungen haben das Recht und die Pflicht, bei Entscheiden der Anstellungsbehörden mitzuwirken, welche die ihnen unterstellten Lehrpersonen betreffen.
+
+2
+
+411.211
+2 Die Schulleitungen haben das Recht und die Pflicht, bei Entscheiden der Anstel-
+
+lungsbehörden mitzuwirken, welche die ihnen unterstellten Lehrpersonen betreffen.
 3 Lehrpersonen, die mit einem Führungsentscheid der Schulleitung nicht einverstanden sind, können einen Entscheid der Anstellungsbehörde verlangen. Lehrpersonen,
 deren Schulleitung zugleich Anstellungsbehörde ist, können einen Entscheid der vorgesetzten Behörde verlangen.
 § 6
-
-Anstellungsbehörden
-a) Departement Bildung, Kultur und Sport; Schulleitungen kantonaler
-Schulen
+Kantonale Anstellungsbehörden *
 1 Das Departement Bildung, Kultur und Sport stellt die Mitglieder der Schulleitung
 der kantonalen Schulen an.
 2 Die Schulleitungen stellen die Lehrpersonen der kantonalen Schulen an.
@@ -148,9 +120,6 @@ der kantonalen Schulen an.
 
 …
 
-3
-
-411.211
 § 8*
 
 …
@@ -178,18 +147,16 @@ Probezeit
 1 Der erste Monat des Anstellungsverhältnisses gilt als Probezeit.
 2 Die Anstellungsbehörde kann mit der Lehrperson vereinbaren, auf eine Probezeit zu
 verzichten oder die Probezeit auf maximal drei Monate zu verlängern.
+3
+
+411.211
 3 Während der Probezeit kann das Anstellungsverhältnis beidseitig jederzeit mit einer
+
 Frist von 7 Tagen gekündigt werden.
 § 12
 Befristung des Vertrags
 1 Das Anstellungsverhältnis ist in der Regel unbefristet.
-
-4
-
-411.211
-2 Die Befristung eines Vertrags und dessen Verlängerung sind nur in begründeten Fäl-
-
-len zulässig, namentlich *
+2 Die Befristung eines Vertrags und dessen Verlängerung sind nur in begründeten Fällen zulässig, namentlich *
 a) * bei Stellvertretungen,
 b) * bei Anstellungen von Lehrpersonen mit einem Beschäftigungsgrad von 25 %
 oder weniger,
@@ -226,14 +193,15 @@ g)
 Auflösung infolge dauernder Arbeitsunfähigkeit wegen Krankheit oder Unfall;
 h)
 Tod.
+
+4
+
+411.211
 § 15
 Formvorschriften
 1 Die Auflösung im gegenseitigen Einvernehmen ist schriftlich zu vereinbaren.
 2 Die Anstellungsbehörde hat die Kündigung und die fristlose Auflösung gegenüber
 der betroffenen Lehrperson schriftlich begründet zu eröffnen und mit einer Rechtsmittelbelehrung zu versehen.
-5
-
-411.211
 § 16
 Kündigungsvorbehalt bei befristeten Verträgen
 1 Befristete Verträge können mit einem Kündigungsvorbehalt vereinbart werden.
@@ -259,22 +227,20 @@ Schutz der Persönlichkeit
 und informieren die Lehrpersonen über die Wahrnehmung ihrer Rechte.
 2 Der Regierungsrat bezeichnet eine Anlaufstelle für Lehrpersonen, die von sexueller
 Belästigung oder von Mobbing betroffen sind. *
+
+5)
+
+SR 831.20
+
+5
+
+411.211
 § 21
 Schutz vor ungerechtfertigten Angriffen
 1 Falls eine Lehrperson bei ungerechtfertigten Angriffen oder Ansprüchen, die im Zusammenhang mit ihrer Aufgabenerfüllung stehen, den Rechtsweg beschreiten muss,
 prüft der Arbeitgeber beziehungsweise die Arbeitgeberin auf Gesuch hin die Übernahme der Kosten für den Rechtsschutz. Ausgenommen sind interne arbeitsrechtliche
 Auseinandersetzungen.
-
-5)
-
-6
-
-SR 831.20
-
-411.211
-2 Gerichts- und Anwaltskosten sind vom Arbeitgeber beziehungsweise der Arbeitge-
-
-berin zu übernehmen, wenn eine rechtliche Vertretung und beziehungsweise oder die
+2 Gerichts- und Anwaltskosten sind vom Arbeitgeber beziehungsweise der Arbeitgeberin zu übernehmen, wenn eine rechtliche Vertretung und beziehungsweise oder die
 Beschreitung des Rechtswegs notwendig ist, um die Rechte der Lehrperson zu wahren
 oder finanziellen Schaden abzuwenden oder zu beseitigen.
 § 22
@@ -292,14 +258,17 @@ Mitarbeiterinnen- und Mitarbeitergespräch
 vorsieht, kann das Mitarbeiterinnen- und Mitarbeitergespräch auf die entsprechende
 Stufe delegiert werden, bei Assistenzpersonen und externen Fachpersonen auch an
 Lehrpersonen, die mit diesen zusammen arbeiten. *
-4
-Auf Grund einer Vereinbarung mit der Lehrperson können in allen Fällen weitere
+4 Auf Grund einer Vereinbarung mit der Lehrperson können in allen Fällen weitere
 Personen beigezogen werden.
 5 Die wesentlichsten Punkte des Mitarbeiterinnen- und Mitarbeitergesprächs, insbesondere vereinbarte oder angeordnete Personalentwicklungsmassnahmen, sind
 schriftlich festzuhalten.
 § 24
 Information und Mitsprache
 1 Lehrpersonen haben Anspruch auf eine schriftliche Stellungnahme ihres Arbeitgebers beziehungsweise ihrer Arbeitgeberin zu Fragen der Arbeitssicherheit und des Gesundheitsschutzes.
+
+6
+
+411.211
 § 25
 Vertrauensärztliche Untersuchung
 1 Die Anstellungsbehörde kann eine vertrauensärztliche Untersuchung anordnen,
@@ -309,9 +278,6 @@ Lehrperson bestehen.
 
 …
 
-7
-
-411.211
 § 27
 Befreiung vom Amtsgeheimnis
 1 Lehrpersonen können vom Amtsgeheimnis befreit werden, wenn sie als Partei, Zeugin beziehungsweise Zeuge oder gerichtliche Sachverständige vor einem Organ der
@@ -337,6 +303,9 @@ Arbeitszeugnis
 1 Die Anstellungsbehörde händigt der Lehrperson spätestens am letzten Arbeitstag das
 Arbeitszeugnis aus. Zwischenzeugnisse werden innerhalb von 14 Tagen ausgestellt.
 
+7
+
+411.211
 6. Berufsauftrag, Arbeitszeit, Ferien, Urlaub
 § 30
 Allgemeiner Berufsauftrag
@@ -345,10 +314,6 @@ Allgemeiner Berufsauftrag
 Lehrpersonen. Abänderungen, Ergänzungen oder spezielle Gewichtungen beim konkreten Berufsauftrag werden im Anstellungsvertrag festgehalten.
 3 Ein reduzierter Beschäftigungsgrad verändert den Berufsauftrag grundsätzlich
 nicht. *
-
-8
-
-411.211
 § 31 *
 
 …
@@ -374,20 +339,19 @@ bezüglich Fach-, Methoden-, Sozial- und Führungskompetenz weiter. *
 § 33a * c) Externe Fachpersonen und Assistenzpersonen
 1 Externe Fachpersonen unterstützen die Schulen, indem sie die vorhandenen personellen und fachlichen Ressourcen stärken oder Kompetenzen einbringen, die in der
 Schule nicht oder nicht ausreichend vorhanden sind. *
+
+8
+
+411.211
 2 Assistenzpersonen unterstützen die Lehrpersonen in Alltagstätigkeiten, indem sie
+
 Begleitungs- und Beaufsichtigungsaufgaben übernehmen. *
 3 Die Anstellungsbehörde hat den Berufsauftrag in einem Pflichtenheft näher auszugestalten. Dieses ist mit den betreffenden Personen vorab auszuhandeln und bildet
 Bestandteil der jeweiligen Anstellungsverträge. *
 § 33b * d) Schulische Heilpädagogik
 1 Die Lehrpersonen für schulische Heilpädagogik unterstützen in Regel- und Kleinklassen diejenigen Kinder und Jugendlichen, die infolge von Lernschwierigkeiten
 oder einer Behinderung eine heilpädagogische Unterstützung benötigen.
-
-9
-
-411.211
-2 Sie
-
-sind hauptverantwortlich für die Förderdiagnostik sowie die Förderplanung
+2 Sie sind hauptverantwortlich für die Förderdiagnostik sowie die Förderplanung
 und beraten Eltern, Lehrpersonen und die Schulleitung bezüglich Massnahmen im
 Zusammenhang mit der spezifischen Förderung.
 3 Unterstützung und Förderdiagnostik erfolgen im Rahmen der im Pensenplan festgelegten Unterrichtslektionen.
@@ -406,7 +370,19 @@ b) * Planen, Vor- und Nachbereiten des Unterrichts,
 c) * Entwickeln und Evaluieren des Unterrichts,
 d) * Durchführen der organisatorischen und administrativen Aufträge im Zusammenhang mit der Klasse,
 e) * Planen und Durchführen von Klassenveranstaltungen,
-f) * Zusammenarbeit mit Kolleginnen und Kollegen für die Klasse respektive Abteilung oder einzelne Fächer,
+
+6)
+7)
+
+SAR 161.115
+SAR 165.111
+
+9
+
+411.211
+f) *
+
+Zusammenarbeit mit Kolleginnen und Kollegen für die Klasse respektive Abteilung oder einzelne Fächer,
 g) * Beurteilen,
 h) * Beraten und Betreuen,
 i) * Zusammenarbeit mit den Eltern,
@@ -418,17 +394,9 @@ Pensenplan gemäss Anhang 1 verankerten Lektionen gelten dabei als Richtwerte. *
 3…*
 4…*
 § 36 *
-6)
-7)
-
-10
 
 …*
 
-SAR 161.115
-SAR 165.111
-
-411.211
 § 37 *
 
 …*
@@ -441,8 +409,7 @@ b) * institutionelle und vereinbarte individuelle Weiterbildung,
 c) * Zusammenarbeit mit Kolleginnen und Kollegen für die ganze Schule oder einzelne Stufen,
 d) * Teilnahme an Sitzungen, Konferenzen und Koordinationsanlässen,
 e) * Teilnahme an der Öffentlichkeitsarbeit sowie an Schul- und Elternmitwirkungsanlässen.
-2
-…*
+2…*
 3…*
 4…*
 5…*
@@ -452,6 +419,10 @@ erteilte Lektion die entsprechende Anzahl Stunden einzuplanen.
 2 Für die im Berufsfeld gemäss § 38 zu leistenden Aufgabenbereiche ist sodann ein
 Richtwert von rund 8 % der Jahresarbeitszeit einzuplanen, höchstens jedoch bis zum
 Erreichen der jährlich gemäss Lohndekret Lehrpersonen festgelegten Jahresarbeitszeit. *
+
+10
+
+411.211
 § 38b * Klassenlehrpersonen
 1 Der zusätzlichen Aufgabe der Klassenlehrperson an der Volksschule und am Kindergarten ist mit einer entsprechenden zeitlichen Entlastung von 60 Stunden pro
 Schuljahr Rechnung zu tragen. *
@@ -462,13 +433,7 @@ der in den verschiedenen Berufsfeldern zu erfüllenden Aufgaben und den dafür b
 1 Aus persönlichen Zeiterfassungen können keine Ansprüche auf Überstundenkompensation oder Überstundenentschädigung abgeleitet werden.
 2 Von der Schulleitung angeordnete und vom zuständigen Departement vorab zusätzlich bewilligte Überstunden werden auf das folgende Schuljahr übertragen oder ausbezahlt.
 3 Es dürfen maximal 300 Stunden als Überstunden übertragen werden.
-
-11
-
-411.211
-4 Die Überstundenentschädigung berechnet sich auf der Grundlage des für die jewei-
-
-lige Funktion vorgesehenen Jahreslohns ohne Zulagen. Es werden keine Lohnzuschläge ausbezahlt.
+4 Die Überstundenentschädigung berechnet sich auf der Grundlage des für die jeweilige Funktion vorgesehenen Jahreslohns ohne Zulagen. Es werden keine Lohnzuschläge ausbezahlt.
 § 39
 Ferien der Lehrpersonen
 1 Die Ferien der Lehrpersonen sind im Laufe des Schuljahrs jeweils während der offiziellen Schulferien zu beziehen.
@@ -481,6 +446,10 @@ Feiertage
 1 Feiertage sind den Sonntagen gleichgestellt. Als Feiertage gelten der Bundesfeiertag, Weihnachten, der Stephanstag, Neujahr, der Berchtoldstag, Karfreitag, Ostermontag, der Nachmittag des 1. Mai, der Auffahrtstag und Pfingstmontag.
 2 Die Anstellungsbehörde kann Lehrpersonen an den übrigen lokalen Feiertagen, an
 denen der reguläre Schulunterricht ausfällt, zur Teilnahme an speziellen Schulveranstaltungen verpflichten.
+
+11
+
+411.211
 § 41
 Bezahlter und unbezahlter Kurzurlaub
 1 Lehrpersonen erhalten bezahlten Kurzurlaub für
@@ -515,13 +484,7 @@ bis 2 Tage
 sind rechtzeitig zu informieren, soweit dies möglich ist.
 3 Die Anstellungsbehörde kann bei Vorliegen wichtiger persönlicher Gründe weiteren
 bezahlten Kurzurlaub bis maximal fünf Tage pro Jahr bewilligen.
-
-12
-
-411.211
-4 Lehrpersonen bis zum 30. Altersjahr haben für ausserschulische, unentgeltliche Ju-
-
-gendarbeit Anspruch auf einen unbezahlten Urlaub bis maximal 5 Tage pro Jahr. Der
+4 Lehrpersonen bis zum 30. Altersjahr haben für ausserschulische, unentgeltliche Jugendarbeit Anspruch auf einen unbezahlten Urlaub bis maximal 5 Tage pro Jahr. Der
 gewünschte Zeitpunkt des Jugendurlaubes ist der Anstellungsbehörde mindestens drei
 Monate im Voraus mitzuteilen. *
 5 Abwesenheiten gemäss Absatz 1, die in die unterrichtsfreie Zeit fallen, können nicht
@@ -535,7 +498,12 @@ die berufliche Weiterbildung und Arbeitseinsätze, die im öffentlichen Interess
 § 43
 Urlaub bei Schwangerschaft und Mutterschaft
 1 Lehrerinnen haben Anspruch auf Schwangerschafts- und Mutterschaftsurlaub während 13 Schulwochen.
+
+12
+
+411.211
 2 Mindestens 14 Wochen des bezahlten Schwangerschafts- und Mutterschaftsurlaubs
+
 sind ab der Niederkunft zu beziehen. Er wird durch die in den Urlaub fallenden Schulferien entsprechend verlängert. *
 2bis Schiebt die Lehrerin den Anspruch auf Mutterschaftsentschädigung gemäss
 Art. 16c Abs. 2 des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und
@@ -547,13 +515,6 @@ Schulferien ruhen die dem Berufsauftrag zugrunde liegenden Pflichten.
 Geburt des Kindes zu beziehen. *
 2 Während dieses Urlaubs wird der bisherige Lohn bezahlt.
 
-8)
-
-SR 834.1
-
-13
-
-411.211
 7. Lohn
 § 44
 
@@ -574,7 +535,18 @@ a) * einen Mindestbeschäftigungsgrad von 30 % umfasste,
 b) * eine ununterbrochene Anstellungsdauer von mindestens 170 Tagen einschloss
 und
 c) * eine öffentliche oder staatlich anerkannte Schule betraf.
+
+8)
+9)
+
+SR 834.1
+SAR 411.210
+
+13
+
+411.211
 4 Die Tätigkeit an einer Volkshochschule, im Erwachsenenbereich oder im Verhältnis
+
 mit einer privaten Schulung wird im Rahmen der übrigen Erfahrung gemäss Anhang
 2 angerechnet. *
 5 Das BKS kann bei Funktionswechseln und bei Wiedereinstiegen nach Anstellungsunterbrüchen vereinfachte Einstufungen bezüglich der Anrechnung von Erfahrungsjahren vornehmen. Zudem kann es in besonderen Fällen von einzelnen Vorgaben zur
@@ -590,14 +562,6 @@ c)
 das pflichtgemässe Ermessen der Anstellungsbehörde in den Fällen von § 46
 dieser Verordnung.
 § 45a * …
-
-9)
-
-14
-
-SAR 411.210
-
-411.211
 § 46
 Eingriff in die Lohnentwicklung
 1 Bei andauernd ungenügenden Leistungen oder mangelnder Bereitschaft, die im Anstellungsvertrag vereinbarte Arbeit zu verrichten, stoppt die Anstellungsbehörde nach
@@ -617,6 +581,10 @@ Zeitpunkt der Fälligkeit gekündigt ist und die Lehrtätigkeit in keiner andere
 mit direkt vom Kanton entlöhnten Lehrpersonen weitergeführt wird.
 4 Bei andauernd ungenügenden Leistungen oder mangelnder Bereitschaft, die im Anstellungsvertrag vereinbarte Arbeit zu verrichten, kann die Anstellungsbehörde auf
 die Ausrichtung eines Dienstaltersgeschenks verzichten.
+
+14
+
+411.211
 § 48
 Prämien
 1 Das Departement Bildung, Kultur und Sport entscheidet auf Antrag der Anstellungsbehörde im Rahmen der zur Verfügung stehenden ordentlichen Mittel über die Ausrichtung von einmaligen Prämien bis Fr. 5'000.– als Naturalgeschenke, in bar oder in
@@ -626,18 +594,13 @@ Quantität der Leistungen sowie das Arbeitsverhalten.
 § 49
 Arbeitsmarktzulage
 1 Das Departement Bildung, Kultur und Sport klärt auf Antrag der Anstellungsbehörde ab, ob die Voraussetzungen für die ausnahmsweise Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen oder für einzelne Lehrpersonen gegeben sind.
-2
-Der Regierungsrat entscheidet über die ausnahmsweise Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen oder für einzelne Lehrpersonen sowie über die
+2 Der Regierungsrat entscheidet über die ausnahmsweise Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen oder für einzelne Lehrpersonen sowie über die
 Höhe und Zeitdauer dieser Arbeitsmarktzulage.
 § 50
 Lohnfortzahlung bei Krankheit und Unfall
 1 Arbeitsverhinderungen als Folge derselben oder anderer Krankheiten oder Unfälle
 werden bei der Ermittlung des Anspruchs auf Lohnfortzahlung zusammengerechnet.
-15
-
-411.211
 2 Wird die Arbeit nach der Beendigung der Lohnfortzahlung und Lohnersatzleistung
-
 für mindestens 3 Monate wieder aufgenommen, wird ein neuer Anspruch begründet. *
 3 Dauert die Arbeitsunfähigkeit länger als drei Tage, so können die Vorgesetzten ein
 Arztzeugnis verlangen. Bestehen berechtigte Zweifel an der Arbeitsunfähigkeit, kann
@@ -649,97 +612,25 @@ Lohnfortzahlung bei Militär-, Zivilschutz-, Feuerwehr- und zivilem Ersatzdienst
 für den Bezug notwendigen Unterlagen nicht einreicht.
 
 8. Schluss- und Übergangsbestimmungen
-§ 52
-Aufhebung geltenden Rechts
-1 Mit dem Inkrafttreten dieser Verordnung werden die Vollziehungsverordnung zum
-Dekret über das Dienstverhältnis und die Besoldung der Lehrer an öffentlichen Schulen (Vollziehungsverordnung zum Lehrerbesoldungsdekret) vom 17. Dezember
-1971 10) und die Verordnung über das Verfahren zur Besetzung der Lehrstellen und
-zur Wahl der Lehrer an der Volksschule (Lehrerwahlverordnung) vom 14. September
-1987 11) aufgehoben.
-§ 53
-Änderung geltenden Rechts
-1 Die Verordnung zum Einreihungsplan vom 25. Oktober 2000 12) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-2 Die Verordnung über die Staatsbeiträge an das Volksschulwesen vom 6. November
-1978 13) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-3 Die Verordnung über die psychologischen und ärztlichen Schuldienste vom 25. April 1988 14) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
+§ 52 *
 
-10)
+…
 
-AGS Bd. 7 S. 769; Bd. 11 S. 63; Bd. 12 S. 171; Bd. 13 S. 43, 169
-AGS Bd. 12 S. 257; Bd. 13 S. 571; Bd. 14 S. 43; 1997 S. 142, 241
-12)
-AGS 2000 S. 282; 2001 S. 39, 242; 2002 S. 185; 2003 S. 33, 127, 311; 2004 S. 42
-(SAR 165.131)
-13)
-AGS Bd. 9 S. 627; aufgehoben (AGS 2006 S. 215)
-14)
-AGS Bd. 12 S. 587; Bd. 13 S. 53, 281; Bd. 14 S. 125, 657 1995 S. 51; 1997 S. 387; 2003
-S. 247, 325 (SAR 405.111)
-11)
+§ 53 *
 
-16
+…
 
-411.211
-4 Die Verordnung über den Urlaub von Lehrkräften an öffentlichen Schulen (Urlaubs-
-
-verordnung) vom 12. Mai 1975 15) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-5 Die Verordnung über die Volksschule vom 29. April 1985 16) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-6 Die Verordnung über den Vollzug der Berufsbildungsgesetzgebung (Berufsbildungsverordnung) vom 23. Dezember 1985 17) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-7 Die Verordnung über die Organisation der Kantonalen Schule für Berufsbildung in
-Aarau vom 28. September 1981 18) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-8 Die Verordnung über die Schweizerischen Bauschule Aarau (SBA) vom 12. September 2000 19) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-9 Die Verordnung über die Mittelschulen (Mittelschulverordnung) vom 28. Juni
-1995 20) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-10 Die Verordnung über die Sonderschulung vom 2. Mai 1988 21) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-11 Die Verordnung über die Verteilung der Kosten von Sonderschulung und Heimaufenthalt vom 2. Dezember 1985 22) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-12 Die Verordnung über die Aargauische Maturitätsschule für Erwachsene vom
-9. September 1991 23) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
 § 54 *
 
 …
 
-15)
-
-AGS Bd. 9 S. 105; aufgehoben (AGS 2006 S. 268)
-AGS Bd. 11 S. 489, 577; Bd. 12 S. 101; Bd. 13 S. 9, 135, 529; Bd. 14 S. 101; 1996 S. 119;
-1998 S. 181; 2000 S. 81; 2002 S. 188, 422; 2003 S. 251; 2004 S. 68 (SAR 421.311)
-17)
-AGS Bd. 11 S. 625; aufgehoben (AGS 2007 S. 420)
-18)
-AGS Bd. 10 S. 436; aufgehoben (AGS 2004 S. 317)
-19)
-AGS 2000 S. 123; aufgehoben (AGS 2007 S. 420)
-20)
-AGS 1995 S. 77; 1996 S. 46; 1999 S. 132; 2000 S. 98; 2001 S. 26; 2002 S. 99, 151, 171;
-2003 S. 25, 77; 253; 2004 S. 73, 91 (SAR 423.111)
-21)
-AGS Bd. 12 S. 605; aufgehoben (AGS 2006 S. 231)
-22)
-AGS Bd. 11 S. 609; aufgehoben (AGS 2006 S. 216)
-23)
-AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 78
-(SAR 453.111)
-16)
-
-17
-
-411.211
 § 55 *
 
 …
 
+15
+
+411.211
 § 56 *
 
 …
@@ -781,7 +672,7 @@ BROGLI
 Staatsschreiber
 DR. GRÜNENFELDER
 
-18
+16
 
 411.211
 Änderungstabelle - Nach Beschluss
@@ -1115,7 +1006,7 @@ AGS Fundstelle
 2011/3-30
 2011/3-30
 
-19
+17
 
 411.211
 Beschluss
@@ -1325,7 +1216,7 @@ Anhang I
 § 12 Abs. 2, lit. c)
 § 12 Abs. 2, lit. d)
 
-20
+18
 
 Änderung
 aufgehoben
@@ -1494,6 +1385,12 @@ Beschluss
 13.11.2024
 13.11.2024
 13.11.2024
+18.02.2026
+18.02.2026
+18.02.2026
+18.02.2026
+18.02.2026
+18.02.2026
 
 Inkrafttreten
 01.01.2021
@@ -1525,6 +1422,12 @@ Inkrafttreten
 01.12.2024
 01.12.2024
 01.12.2024
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
 
 Element
 § 41 Abs. 1, lit. c)
@@ -1556,6 +1459,12 @@ Anhang 2
 § 43a
 § 43a Abs. 1
 § 44 Abs. 3, lit. b)
+Ingress
+§ 1a
+§ 1b
+§6
+§ 52
+§ 53
 
 Änderung
 aufgehoben
@@ -1587,6 +1496,12 @@ eingefügt
 Titel geändert
 geändert
 geändert
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2020/15-19
@@ -1618,21 +1533,31 @@ AGS Fundstelle
 2024/09-01
 2024/09-01
 2024/09-01
+2026/05-05
+2026/05-05
+2026/05-05
+2026/05-05
+2026/05-05
+2026/05-05
 
-21
+19
 
 411.211
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Ingress
 § 1 Abs. 2
 § 1 Abs. 2
 § 1 Abs. 3
 § 1a
+§ 1a
+§ 1b
 §2
 § 3 Abs. 1, lit. f)
 § 3 Abs. 1, lit. g)
 § 3 Abs. 1, lit. g)
+§6
 §7
 §8
 § 9 Abs. 3
@@ -1684,23 +1609,23 @@ Erlass
 § 35 Abs. 1, lit. c)
 § 35 Abs. 1, lit. d)
 § 35 Abs. 1, lit. e)
-§ 35 Abs. 1, lit. f)
-§ 35 Abs. 1, lit. f)
-§ 35 Abs. 1, lit. g)
-§ 35 Abs. 1, lit. g)
 
-22
+20
 
 Beschluss
 13.10.2004
+18.02.2026
 11.05.2011
 27.06.2012
 16.11.2005
 02.12.2015
+18.02.2026
+18.02.2026
 11.05.2011
 26.10.2016
 16.12.2015
 14.02.2018
+18.02.2026
 11.05.2011
 07.04.2021
 05.07.2006
@@ -1752,21 +1677,21 @@ Beschluss
 11.05.2011
 11.05.2011
 11.05.2011
-11.05.2011
-19.02.2020
-11.05.2011
-19.02.2020
 
 Inkrafttreten
 01.01.2005
+01.08.2026
 01.08.2011
 01.08.2013
 01.01.2006
 01.02.2016
+01.08.2026
+01.08.2026
 01.08.2011
 01.01.2017
 01.08.2016
 01.08.2018
+01.08.2026
 01.08.2011
 01.01.2022
 01.09.2006
@@ -1818,21 +1743,21 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
-01.08.2011
-01.08.2021
-01.08.2011
-01.08.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+aufgehoben
+eingefügt
 aufgehoben
 eingefügt
 aufgehoben
 geändert
 eingefügt
 geändert
+Titel geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1884,21 +1809,21 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
 
 AGS Fundstelle
 2004 S. 242
+2026/05-05
 2011/3-30
 2012/7-11
 2005 S. 699
 2015/6-30
+2026/05-05
+2026/05-05
 2011/3-30
 2016/7-29
 2016/3-16
 2018/4-12
+2026/05-05
 2011/3-30
 2021/12-18
 2006 S. 50
@@ -1950,13 +1875,13 @@ AGS Fundstelle
 2011/3-30
 2011/3-30
 2011/3-30
-2011/3-30
-2021/04-01
-2011/3-30
-2021/04-01
 
 411.211
 Element
+§ 35 Abs. 1, lit. f)
+§ 35 Abs. 1, lit. f)
+§ 35 Abs. 1, lit. g)
+§ 35 Abs. 1, lit. g)
 § 35 Abs. 1, lit. h)
 § 35 Abs. 1, lit. i)
 § 35 Abs. 1, lit. j)
@@ -2020,12 +1945,12 @@ Element
 § 44 Abs. 2
 § 44 Abs. 2
 § 44 Abs. 3
-§ 44 Abs. 3
-§ 44 Abs. 3, lit. a)
-§ 44 Abs. 3, lit. b)
-§ 44 Abs. 3, lit. b)
 
 Beschluss
+11.05.2011
+19.02.2020
+11.05.2011
+19.02.2020
 19.02.2020
 19.02.2020
 19.02.2020
@@ -2089,12 +2014,12 @@ Beschluss
 10.03.2021
 23.11.2022
 10.03.2021
-23.11.2022
-23.11.2022
-23.11.2022
-13.11.2024
 
 Inkrafttreten
+01.08.2011
+01.08.2021
+01.08.2011
+01.08.2021
 01.08.2021
 01.08.2021
 01.08.2021
@@ -2158,13 +2083,13 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2022
-01.01.2023
-01.01.2023
-01.01.2023
-01.12.2024
 
 Änderung
 eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2226,13 +2151,13 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 
 AGS Fundstelle
+2011/3-30
+2021/04-01
+2011/3-30
+2021/04-01
 2021/04-01
 2021/04-01
 2021/04-01
@@ -2296,15 +2221,15 @@ AGS Fundstelle
 2021/12-10
 2022/18-19
 2021/12-10
-2022/18-19
-2022/18-19
-2022/18-19
-2024/09-01
 
-23
+21
 
 411.211
 Element
+§ 44 Abs. 3
+§ 44 Abs. 3, lit. a)
+§ 44 Abs. 3, lit. b)
+§ 44 Abs. 3, lit. b)
 § 44 Abs. 3, lit. c)
 § 44 Abs. 4
 § 44 Abs. 4
@@ -2315,6 +2240,8 @@ Element
 § 48 Abs. 2
 § 50 Abs. 2
 § 50 Abs. 3
+§ 52
+§ 53
 § 54
 § 55
 § 56
@@ -2330,6 +2257,10 @@ Anhang I
 
 Beschluss
 23.11.2022
+23.11.2022
+23.11.2022
+13.11.2024
+23.11.2022
 10.03.2021
 23.11.2022
 23.11.2022
@@ -2339,6 +2270,8 @@ Beschluss
 11.05.2011
 24.10.2012
 24.10.2012
+18.02.2026
+18.02.2026
 11.05.2011
 11.05.2011
 11.05.2011
@@ -2354,6 +2287,10 @@ Beschluss
 
 Inkrafttreten
 01.01.2023
+01.01.2023
+01.01.2023
+01.12.2024
+01.01.2023
 01.01.2022
 01.01.2023
 01.01.2023
@@ -2363,6 +2300,8 @@ Inkrafttreten
 01.08.2011
 01.01.2013
 01.01.2013
+01.08.2026
+01.08.2026
 01.08.2011
 01.08.2011
 01.08.2011
@@ -2397,9 +2336,13 @@ Anhang I
 01.08.2017
 01.01.2022
 
-24
+22
 
 Änderung
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2410,6 +2353,8 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2431,6 +2376,10 @@ aufgehoben
 
 AGS Fundstelle
 2022/18-19
+2022/18-19
+2022/18-19
+2024/09-01
+2022/18-19
 2021/12-10
 2022/18-19
 2022/18-19
@@ -2440,6 +2389,8 @@ AGS Fundstelle
 2011/3-30
 2012/7-24
 2012/7-24
+2026/05-05
+2026/05-05
 2011/3-30
 2011/3-30
 2011/3-30
