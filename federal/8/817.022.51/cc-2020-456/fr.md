@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Ordonnance du DFI du 27 mai 2020 sur les denrées alimentaires génétiquement modifiées (ODAlGM)"
 short: "ODAlGM"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-456-20260101-fr-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2020-456-20260801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>sur les denrées alimentaires génétiquement modifiées
 
 (ODAlGM)
 
-du 27 mai 2020 (État le 1<sup>er</sup> janvier 2026)
+du 27 mai 2020 (État le 1<sup>er</sup> août 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -290,8 +290,11 @@ Annexe 2
 | Maïs Bt11 x MIR162 x 1507 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × MON‑ØØØ21-9 | aucune |
 | Maïs Bt11 x MIR162 x MIR604 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON‑ØØØ21-9 | aucune |
 | Maïs Bt11 x MIR162 x MIR604 x 1507 x 5307 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS‑Ø15Ø7‑1 × SYN‑Ø53Ø7‑1 × MON‑ØØØ21‑9 | aucune |
+| Maïs DAS1131 | DAS-Ø1131-3 | aucune |
 | Maïs DAS-40278-9 | DAS-4Ø278-9 | aucune |
 | Maïs DP202216 | DP-2Ø2216-6 | aucune |
+| Maïs DP51291 | DP-Ø51291-2 | aucune |
+| Maïs DP910521 | DP-91Ø521-2 | aucune |
 | Maïs DP915635 | DP-915635-4 | aucune |
 | Maïs GA21 | MON-ØØØ21-9 | aucune |
 | Maïs MIR 162 | SYN-IR162-4 | aucune |
