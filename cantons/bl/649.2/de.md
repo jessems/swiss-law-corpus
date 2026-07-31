@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "649.2"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/258801/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1953"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Regionales Schulabkommen über die gegenseitige
 Aufnahme von Auszubildenden und Ausrichtung von
 Beiträgen (RSA 2009)
-Vom 19. August 2008 (Stand 1. August 2025)
+Vom 19. August 2008 (Stand 1. August 2026)
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone
 genannt, wird folgendes Abkommen getroffen:
 
@@ -369,6 +369,16 @@ Inhalt geändert
 
 2026.003
 
+13.03.2026
+
+01.08.2026
+
+Anhang II
+
+Inhalt geändert
+
+2026.036
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0189
@@ -428,6 +438,16 @@ Inhalt geändert
 
 2026.003
 
+Anhang II
+
+13.03.2026
+
+01.08.2026
+
+Inhalt geändert
+
+2026.036
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0189
@@ -451,5 +471,5 @@ Anhang II: Listen der beitragsberechtigten Schulen und
 Ausbildungslehrgänge der Kantone Aargau, BaselLandschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern,
 Solothurn, Wallis und Zürich RSA 2009
 
-Die Listen der für das Schuljahr 2025/2026 beitragsberechtigten Schulen und
+Die Listen der für das Schuljahr 2026/2027 beitragsberechtigten Schulen und
 Ausbildungslehrgänge in den Abkommenskantonen können auf der entsprechenden Webseite der NW EDK http://www.nwedk.ch/regionales-schulabkommen unter den dort am linken Rand aufgeführten RSA-Listen SJ 25/26 eingesehen werden.
