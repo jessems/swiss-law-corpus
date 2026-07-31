@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/153"
 title: "Ordonnance du DFI du 16 décembre 2016 sur l'eau potable et l'eau des installations de baignade et de douche accessibles au public (OPBD)"
 short: "OPBD"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-153-20260101-fr-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2017-153-20260801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur l’eau potable et l’eau des installations de baignad
 
 (OPBD)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> janvier 2026)
+du 16 décembre 2016 (État le 1<sup>er</sup> août 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -154,6 +154,14 @@ Les installations de traitement des eaux et les installations de douche doivent 
 
 <sup>2</sup> Si le respect des exigences microbiologiques concernant l’eau des installations de baignade et de douche ne peut être assuré qu’après un assainissement des bâtiments, cet assainissement doit être effectué avant le 30 avril 2027. Dans ce cas, les exigences ne sont pas applicables durant cette période, mais il faut prendre toutes les autres mesures prévues par la présente ordonnance afin de garantir la protection de la santé.
 
+###### Art. 16a[^20] Dispositions transitoires relatives à la modification du 19 juin 2026
+
+<sup>1</sup> L’eau potable qui dépasse les valeurs maximales fixées pour les acides haloacétiques (AHA5) ou la microcystine-LR peut être remise au consommateur selon l’ancien droit jusqu’au 31 juillet 2027.
+
+<sup>2</sup> L’eau potable qui contient du plomb à raison de 5 à 10 µg/l peut être remise au consommateur selon l’ancien droit jusqu’au 31 janvier 2036.
+
+<sup>3</sup> L’eau potable qui dépasse la valeur maximale fixée pour la mélamine peut être remise au consommateur selon l’ancien droit jusqu’au 31 juillet 2029.
+
 ###### Art. 17 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
@@ -167,7 +175,7 @@ art. 3, al. 2)
 | Ch. | Produit | Paramètre | Valeur maximale UFC<sup><sup>*</sup></sup> | Méthode d’analyse de référence<sup><sup>*</sup></sup>* | Remarques |
 |---|---|---|---|---|---|
 | 1 | Eau potable |  |  |  |  |
-| 1.1 | au captage, non traitée | Germes aérobies mésophiles Escherichia coli Entérocoques | 100/ml nd[^20]/100 ml nd/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Température d’incubation: 30 °C Durée d’incubation: 72 heures |
+| 1.1 | au captage, non traitée | Germes aérobies mésophiles Escherichia coli Entérocoques | 100/ml nd[^21]/100 ml nd/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Température d’incubation: 30 °C Durée d’incubation: 72 heures |
 | 1.2 | après traitement | Escherichia coli Entérocoques | nd/100 ml nd/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
 | 1.3 | dans le réseau de distribution, traitée ou non traitée | Germes aérobies mésophiles Escherichia coli Entérocoques | 300/ml nd/100 ml nd/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Température d’incubation: 30 °C Durée d’incubation: 72 heures |
 | 1.4 | dans les installations domestiques | Escherichia coli Entérocoques | nd/100 ml nd/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
@@ -187,9 +195,12 @@ Annexe 2
 
 # Exigences chimiques relatives à l’eau potable
 
+## 1 Liste des valeurs maximales pour l’eau potable
+
 | Paramètres | Valeurs maximales | Unités | Remarques |
 |---|---|---|---|
 | Acide éthylènediamine-tétraacétique (EDTA) | 0,2 | mg/l |  |
+| Acides haloacétiques (AHA5) | 60 | µg/l | Provenant du traitement de l’eau potable. Ce paramètre est la somme des cinq substances suivantes: acides monochloro-, dichloro- et trichloroacétiques et acides mono- et dibromoacétiques |
 | Acide nitrilotriacétique (NTA) | 0,2 | mg/l |  |
 | Acrylamide | 0,1 | µg/l | La valeur paramétrique se réfère à la concentration résiduelle en monomères dans l’eau, calculée conformément aux spécifications de la migration maximale du polymère correspondant en contact avec l’eau. |
 | Aluminium | 0,2 | mg/l |  |
@@ -210,8 +221,7 @@ Annexe 2
 | Chlorite | 0,2 | mg/l | Provenant du traitement de l’eau potable, sans compromettre la désinfection. |
 | Chloroethène (chlorure de vinyle) | 0,5 | µg/l | La valeur paramétrique se réfère à la concentration résiduelle en monomères dans l’eau, calculée conformément aux spécifications de la migration maximale du polymère correspondant en contact avec l’eau. |
 | Chlorométhyloxirane (épichlorhydrine) | 0,1 | µg/l | La valeur paramétrique se réfère à la concentration résiduelle en monomères dans l’eau, calculée conformément aux spécifications de la migration maximale du polymère correspondant en contact avec l’eau. |
-| Chrome | 50 | µg/l |  |
-| Chrome (VI) | 20 | µg/l |  |
+| Chrome | 20 | µg/l |  |
 | Composé chimique organique de toxicité inconnue mais à la structure chimique connue, ayant des caractéristiques structurelles suggérant un potentiel génotoxique | 0,1 | µg/l | Applicable à tous les composés organiques pour lesquels il n’existe pas de base de données suffisante sur la toxicité et qui sont classés dans la catégorie «substances avec un potentiel génotoxique». En sont exclus les composés de type aflatoxine, les composés azoxy et les composés nitrosés, ainsi que les métaux non essentiels et les composés contenant des métaux, les dioxines et les substances analogues, les stéroïdes et les protéines. |
 | Composé chimique organique de toxicité inconnue mais à la structure chimique connue, sans caractéristique structurelle suggérant un potentiel génotoxique | 10 | µg/l | Applicable à tous les composés organiques pour lesquels il n’existe pas de base de données suffisante sur la toxicité et qui sont classés dans l’une des quatre catégories suivantes: «substances sans potentiel génotoxique» mais avec une toxicité élevée, moyenne ou faible (classes de structure I, II et III selon la classification de Cramer) et organophosphates. En sont exclus les métaux non essentiels et les composés contenant des métaux, les dioxines et les substances analogues, les stéroïdes et les protéines. |
 | Cuivre | 1 | mg/l | Pour les analyses effectuées au niveau des installations domestiques, des échantillons d’un litre sont prélevés sans faire couler l’eau au préalable. |
@@ -228,6 +238,7 @@ Annexe 2
 | Indice hydrocarbure C<sub>10</sub>–C<sub>40</sub> | 20 | µg/l | Détermination avec une méthode similaire à la méthode ISO 9377-2, mais avec une limite de quantification plus basse. |
 | Manganèse | 50 | µg/l | Manganèse |
 | Mercure | 1 | µg/l |  |
+| Microcystine-LR | 1 | µg/l | Provenant de l’environnement (efflorescences de cyanobactéries dans les eaux de surface). Ce paramètre est mesuré en cas d’efflorescences ou d’efflorescences potentielles dans la ressource. |
 | Nickel | 20 | µg/l | Pour les analyses effectuées au niveau des installations domestiques, des échantillons d’un litre sont prélevés sans faire couler l’eau au préalable. |
 | Nitrate | 40 | mg/l |  |
 | Nitrite | 0,1 | mg/l |  |
@@ -236,18 +247,75 @@ Annexe 2
 | Perfluorohexanesulfonate (PFHxS) | 0,3 | µg/l |  |
 | Perfluorooctanesulfonate (PFOS) | 0,3 | µg/l |  |
 | Perfluorooctanoate (PFOA) | 0,5 | µg/l |  |
-| Pesticides | 0,1 | µg/l | Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a de l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale (OPOVA)[^21], ainsi que les métabolites pertinents pour l’eau potable. La valeur maximale s’applique à chaque pesticide particulier. En ce qui concerne l’aldrine, la dieldrine, l’heptachlore et l’heptachlorépoxyde, la valeur maximale est de 0,030 *μ*g/l. |
-| Pesticides (somme) | 0,5 | µg/l | Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a, OPOVA, ainsi que les métabolites pertinents pour l’eau potable. Par la somme des pesticides, on entend la somme de tous les pesticides particuliers détectés et quantifiés dans le cadre de la procédure de contrôle. |
+| Pesticides | 0,1 | µg/l | Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a, de l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale (OPOVA)[^22], ainsi que les métabolites pertinents pour l’eau potable visés au ch. 2. La valeur maximale s’applique à chaque pesticide particulier. En ce qui concerne l’aldrine, la dieldrine, l’heptachlore et l’heptachlorépoxyde, la valeur maximale est de 0,030 μg/l. |
+| Pesticides (somme) | 0,5 | µg/l | Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a, OPOVA, ainsi que les métabolites pertinents pour l’eau potable visés au ch. 2. Par «pesticides (somme)», on entend la somme de tous les pesticides particuliers détectés et quantifiés dans le cadre de la procédure de contrôle. |
 | Phosphate | 1 | mg/l | Ajouté uniquement pour l’eau chaude, calculée en phosphore. |
-| Plomb | 10 | µg/l | Pour les analyses effectuées au niveau des installations domestiques, des échantillons d’un litre sont prélevés sans faire couler l’eau au préalable. |
+| Plomb | 5 | µg/l | Pour les analyses effectuées au niveau des installations domestiques, des échantillons d’un litre sont prélevés sans faire couler l’eau au préalable. |
 | Sélénium | 10 | µg/l |  |
 | Sodium | 200 | mg/l |  |
-| Substances figurant aux annexes 2, 9 et 13 de l’ordonnance du 16 décembre 2016 sur les matériaux et objets[^22] | LMS/20 | mg/l | Les concentrations de substances utilisées pour la fabrication de matériaux et objets en matière plastique et silicone ainsi que de substances contenues dans les vernis et revêtements ne doivent pas dépasser les valeurs limites de migration spécifiques (LMS) figurant aux annexes 2, 9 et 13 de l’ordonnance sur les matériaux et objets divisées par 20 (LMS<sub>eau</sub> = LMS/20), et en aucun cas la valeur de 0,5 mg/l exprimée en carbone organique total (v. annexe 3, carbone organique total). Cette valeur (0,5 mg/l) s’applique également aux substances pour lesquelles aucune valeur limite de migration spécifique n’est prévue aux annexes 2, 9 et 13 de l’ordonnance sur les matériaux et objets. |
+| Substances figurant aux annexes 2, 9 et 13 de l’ordonnance du 16 décembre 2016 sur les matériaux et objets[^23] | LMS/20 | mg/l | Les concentrations de substances utilisées pour la fabrication de matériaux et objets en matière plastique et silicone ainsi que de substances contenues dans les vernis et revêtements ne doivent pas dépasser les valeurs limites de migration spécifiques (LMS) figurant aux annexes 2, 9 et 13 de l’ordonnance sur les matériaux et objets divisées par 20 (LMS<sub>eau</sub> = LMS/20), et en aucun cas la valeur de 0,5 mg/l exprimée en carbone organique total (v. annexe 3, carbone organique total). Cette valeur (0,5 mg/l) s’applique également aux substances pour lesquelles aucune valeur limite de migration spécifique n’est prévue aux annexes 2, 9 et 13 de l’ordonnance sur les matériaux et objets. |
 | Tétra- et trichloroéthylène | 10 | µg/l | Somme des concentrations de paramètres spécifiés |
 | Tétrachlorométhane | 2 | µg/l |  |
 | Trihalométhanes (somme) THM | 50 | µg/l | Somme du chloroforme, du bromoforme, du dibromochlorométhane et du bromodichlorométhane. Une analyse de l’eau potable dans le réseau de distribution n’est pas nécessaire si la concentration en THM ne dépasse pas 10 µg/l au terme du traitement. |
 | Uranium | 30 | µg/l |  |
 | Zinc | 5 | mg/l |  |
+
+# 2 Liste des métabolites pertinents pour l’eau potable
+
+| Métabolite | Nom chimique du métabolite | Substance active | Remarques |
+|---|---|---|---|
+| IT-14 | 3-bromo-6-fluoro-2-methyl-1-[(1-methyl-1H-1,2,4-triazol-3-yl)sulfonyl]-1H-indole | Amisulbrom | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| IT-4 | 3-bromo-6-fluoro-2-methyl-1-(1H-1,2,4-triazol-3-ylsulfonyl)-1H-indole | Amisulbrom | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| Déséthyl-atrazine | 2-amino-4-chloro-6-isopropylamino-1,3,5-triazine | Atrazine | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| Désisopropyl-atrazine | 2-amino-4-chloro-6-ethylamino-1,3,5-triazine | Atrazine | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| Éthirimol | 5-butyl-2-ethylamino-6-methyl pyrimidin-4-ol | Bupirimate | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| R471811 (M4) | 2,4-dicarbamoyl-3,5,6-trichlorobenzene-1-sulfonic acid | Chlorothalonil | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| R417888 (M12) | 2-carbamoyl-3,5,6-trichloro-4-cyanobenzene-1-sulfonic acid | Chlorothalonil | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| R611965 (M5) | 3-carbamoyl-2,4,5-trichlorobenzoic acid | Chlorothalonil | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN548581 (M11) | 4-carbamoyl-2,3,5-trichloro-6-cyanobenzene-1-sulfonic acid | Chlorothalonil | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN507900 (SDS-66882) | 2,3,6-trichloro-5-cyano-4-hydroxybenzamide | Chlorothalonil | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| R611968 (M9) | 2,4,5-trichloro-3-cyano-6-hydroxybenzamide | Chlorothalonil | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| R418503 (M13) | 2,5-dichloro-4,6-dicyanobenzene-1,3-disulfonic acid | Chlorothalonil | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| R419492 (M8) | 4-carbamoyl-2,5-dichloro-6-cyanobenzene-1,3-disulfonic acid | Chlorothalonil | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN548008 (M3) | 4,6-dicarbamoyl-2,5-dichlorobenzene-1,3-disulfonic acid | Chlorothalonil | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| M10 |  | Chlorothalonil | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| M7 |  | Chlorothalonil | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN548580 (M2) | 2,4,5-trichloro-6-hydroxy-benzene-1,3-dicarboxamide | Chlorothalonil | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| Mélamine | 1,3,5-triazine-2,4,6-triamine | Cyromazine | Métabolites pertinents dans le cadre de la procédure d’homologation des produits biocides |
+| Isothiocyanate de méthyle (MITC) | Methyl isothiocyanate | Dazomet | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| 1,2,4-Triazole | 1H-1,2,4-triazole | Difénoconazole, méfentrifluconazole | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| AE F075736 | methyl 2-(4-methoxy-6-methyl-1,3,5-triazin-2-ylcarbamoylsulfamoyl)benzoate | Iodosulfuron-méthyl-sodium | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires. Le métabolite correspond à la substance active Metsulfuron-méthyl. |
+| PMPA <br>(p-méthylphénéthylamine) | (1RS)-1-(4-methylphenyl)ethanamine | Iprovalicarbe | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| Désméthyl-isoproturon (M1) | 1-(4-isopropylphenyl)-3-methylurea | Isoproturon | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| RPA 202248 | (2RS)-3-cyclopropyl-2-[2-(methylsulfonyl)-4-(trifluoromethyl)benzoyl]-3-oxopropanenitrile | Isoxaflutole | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| MNBA | 4-(methylsulfonyl)-2-nitrobenzoic acid | Mésotrione | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| AMBA | 2-amino-4-(methylsulfonyl)benzoic acid | Mésotrione | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| BH 479-11 | methyl N-(2,6-dimethylphenyl)-N-(1H-pyrazol-1-ylmethyl) aminocarbonylmethyl sulfoxide | Métazachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| BH 479-09 | N-(2,6-dimethylphenyl)-N-(1H-pyrazol-1-ylmethyl)aminocarbonylmethylsulfinyl acetic acid | Métazachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| OR-15 | 2-ethyl-7-nitro-1H-benzimidazole-5-sulfonamide | Oryzalin | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| OR-20 | 4-hydroxy-3,5-dinitro-benzenesulfonamide | Oryzalin | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| NOA 407854 (M2) | 8-(2,6-diethyl-4-methyl-phenyl)-tetra-hydro-pyrazolo[1,2-d][1,4,5]oxadiazepine-7,9-dione | Pinoxaden | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| Propachlore-ESA | 2-[(1-methylethyl)-phenylamino]-2-oxo-ethanesulfonic acid | Propachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| M09 | 4-methyl-5-oxo-3-propoxy-4,5-dihydro-1H-1,2,4-triazole-1-carboxamide | Propoxycarbazone-sodium | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN 545026 | N-(2-acetyl-6-methylphenyl)-N-(carboxycarbonyl)alanine | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN 545027 | N-[2-(1-hydroxyethyl)-6-methylphenyl]alanine | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| CGA 50720 | N-(2-ethyl-6-methyl-phenyl)-oxalamic acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| CGA 368208 | (2-ethyl-6-methyl-phenylcarbamoyl)-methanesulfonic acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| CGA 357704 | 2-[(2-ethyl-6-methyl-phenyl)-oxalyl-amino]-propionic acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN 542491 | 2-[2-(1-hydroxyethyl)-6-methyl-Noxalo-anilino]propanoic acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| NOA 413173 | 2-[(2-ethyl-6-methyl-phenyl)-sulfoacetyl-amino]-propionic acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN 542489 | 2-[2-(1-hydroxyethyl)-N-(2-methoxy-1-methyl-ethyl)-6-methyl-anilino]-2-oxoacetic-acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN 542488 | N-(2-carboxymethyl-6-methyl-phenyl)-N-(2-methoxy-1-methyl-ethyl)-oxalamic acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN 542490 | 2-(2-acetyl-N-(2-methoxy-1-methylethyl)-6-methyl-anilino)-2-oxoethanesulfonic acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| NOA 436611 (SYN546829) | {[(2-ethyl-6-methyl-phenyl)-(2-methoxy-1-methyl-ethyl)-carbamoyl]-methanesulfinyl}-acetic acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| Métolachlore-OXA <br>(CGA 51202) | 2-(2-ethyl-N-(2-methoxy-1-methyl-ethyl)-6-methyl-anilino)-2-keto-acetic acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| Métolachlore-ESA (CGA 354743) | 2-[(2-ethyl-6-methylphenyl)(2-methoxy-1-methylethyl)-amino]-2-oxo-ethanesulfonic acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN 547969 | 3-ethyl-2-[(2-methoxy-1-methyl-ethyl)oxalo-amino]benzoic acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN 547977 |  | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN 542492 | 3-ethyl-2-[(2-hydroxyacetyl)-(2-methoxy-1-methyl-ethyl)amino]benzoic acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| SYN 542607 | 2-[2-(1-hydroxyethyl)-N-(2-methoxy-1methyl-ethyl)-6-methyl-anilino]-2-oxoethanesulfonic acid | S-métolachlore | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| MT1 (déséthyl-terbuthylazine) | N-tert-butyl-6-chloro-1,3,5-triazine-2,4-diamine | Terbuthylazine | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
+| M30 (acide sulfonique du thiaclopride) | 2-(3-carbamoyl-1-((6-chloropyridin-3-yl)methyl)ureido)ethane-1-sulfonic acid | Thiaclopride | Métabolites jugés pertinents dans le cadre de la procédure d’homologation des produits phytosanitaires |
 
 Annexe 3
 
@@ -263,7 +331,7 @@ Annexe 3
 | 2 Radioactivité |  |  | La surveillance du radon, du tritium ou de la valeur indicative de la dose globale (DI) n’est pas nécessaire si, par une surveillance représentative ou des informations fiables, il peut être démontré que ces valeurs pour le radon, le tritium ou la DI ne sont pas dépassées. |
 | Radon | ≤100 | Bq/l |  |
 | Tritium | ≤100 | Bq/l | Des niveaux élevés de tritium peuvent indiquer la présence d’autres radionucléides artificiels. Si la concentration de tritium est supérieure à sa valeur indicative, une analyse de la présence d’autres radionucléides artificiels est nécessaire. |
-| Valeur indicative de la dose globale (DI) selon l’art. 1*a* de l’ordonnance du 16 décembre 2016 sur les contaminants[^23] | ≤ 0,1 | mSv/an | Dose efficace engagée (pour une année d’ingestion) résultant de tous les radionucléïdes naturels et artificiels dont la présence a été détectée dans l’eau potable, à l’exclusion du tritium, du potassium-40, du radon et des descendants du radon à vie courte. |
+| Valeur indicative de la dose globale (DI) selon l’art. 1*a* de l’ordonnance du 16 décembre 2016 sur les contaminants[^24] | ≤ 0,1 | mSv/an | Dose efficace engagée (pour une année d’ingestion) résultant de tous les radionucléïdes naturels et artificiels dont la présence a été détectée dans l’eau potable, à l’exclusion du tritium, du potassium-40, du radon et des descendants du radon à vie courte. |
 
 Annexe 4
 
@@ -473,7 +541,7 @@ Annexe 5
 | Ch. | Catégorie | Critères d’examen | Valeurs maximales UFC* | Méthode d’analyse de référence** |
 |---|---|---|---|---|
 | 1 | Eau des bains | Germes aérobies mésophiles | 1000/ml | EN ISO 6222 Température d’incubation: 30 °C Durée d’incubation: 72 heures |
-|  |  | *Escherichia coli* | nd[^24]/100 ml | EN ISO 9308-1 |
+|  |  | *Escherichia coli* | nd[^25]/100 ml | EN ISO 9308-1 |
 |  |  | *Pseudomonas aeruginosa* | nd/100 ml | EN ISO 16266 |
 | 2 | Eau des installations de baignade avec régénération biologique des eaux | Entérocoques | 50/100 ml | EN ISO 7899-2 |
 |  |  | *Escherichia coli* | 100/100 ml | EN ISO 9308-1 |
@@ -519,10 +587,7 @@ Annexe 6
 |  | Tous les bassins | pH (in situ) | 6,8 | 7,6 |
 |  | Bassins nageurs ou non nageurs | Chlore libre | 0,2 mg/l | 0,8 mg/l |
 |  | Bassins à eau bouillonnante | Chlore libre | 0,7 mg/l | 1,5 mg/l |
-| 3 | Désinfection à base de brome |  |  |  |
-|  | Tous les bassins | pH (in situ) | 6,8 | 7,2 |
-|  | Bassins nageurs ou non nageurs | Brome libre | 0,5 mg/l | 1,4 mg/l |
-|  | Bassins à eau bouillonnante | Brome libre | 1,2 mg/l | 2,2 mg/l |
+| 3 | … |  |  |  |
 | 4 | Bassins avec régénération biologique des eaux |  |  |  |
 |  |  | pH (in situ) | 6,0 | 9,0 |
 |  |  | Visibilité/limpidité | > 2,0 m, sur tout le fonds |  |
@@ -538,7 +603,7 @@ Annexe 7
 | Ch. | Catégorie | Critères d’examen | Valeurs maximales |
 |---|---|---|---|
 | 1 | Eau dans les bains accessibles au public |  |  |
-|  | Tous les bains | Bromate | 0,2 mg/l[^25] |
+|  | Tous les bains | Bromate | 0,2 mg/l[^26] |
 |  | Tous les bains | Chlorate | 10 mg/l |
 |  | Tous les bains | Ozone | 0,02 mg/l |
 |  | Piscines en plein air | Urée | 3 mg/l |
@@ -547,9 +612,7 @@ Annexe 7
 |  | Tous les bains | Chlore combiné | 0,2 mg/l |
 |  | Piscines en plein air | Trihalométhanes (THM, en équivalents chloroformes) | 50 µg/l |
 |  | Piscines couvertes | Trihalométhanes (THM, en équivalents chloroformes) | 20 μg/l |
-| 3 | Désinfection à base de brome |  |  |
-|  | Tous les bains | Brome combiné | 0,5 mg/l |
-|  | Tous les bains | Bromures | 50 mg/l |
+| 3 | … |  |  |
 | 4 | Eau dans les bassins avec régénération biologique |  |  |
 |  |  | Phosphore total | 10 μg/l |
 
@@ -572,9 +635,10 @@ Annexe 7
 [^17]: RS 814.812.31
 [^18]: Nouvelle teneur selon l’annexe 5 ch. II de l’O du DFI du 28 nov. 2025 relative au permis pour l’emploi des désinfectants pour l’eau des piscines publiques, en vigueur depuis le 1er janv. 2026 (RO 2025 793).
 [^19]: Abrogés par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2287).
-[^20]: nd: non décelable
-[^21]: RS 817.021.23
-[^22]: RS 817.023.21
-[^23]: RS 817.022.15
-[^24]: nd: non décelable
-[^25]: Provenant du traitement de l’eau de baignade, sans compromettre la désinfection
+[^20]: Introduit par le ch. I de l’O de l’OSAV du 19 juin 2026, en vigueur depuis le 1er août 2026 (RO 2026 369).
+[^21]: nd: non décelable
+[^22]: RS 817.021.23
+[^23]: RS 817.023.21
+[^24]: RS 817.022.15
+[^25]: nd: non décelable
+[^26]: Provenant du traitement de l’eau de baignade, sans compromettre la désinfection
