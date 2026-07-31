@@ -3,588 +3,210 @@ jurisdiction: "UR"
 number: "70.1131"
 title: "Reglement über die Berufsvorbereitungsschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/256853/de"
+version: "2026-08-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.1131/versions/1151/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17915"
-format: "pdf"
+format: "lexwork"
 ---
 
 70.1131
 
-Kanton Uri
+Reglement<br>über die Berufsvorbereitungsschule
 
-Reglement
-über die Berufsvorbereitungsschule
-Vom 3. März 2009 (Stand 1. August 2017)
+Vom 03.03.2009 (Stand 01.08.2026)
+
 Der Regierungsrat des Kantons Uri,
+
 gestützt auf Artikel 6 Absatz 4 der Verordnung über die Berufs- und Weiterbildung (BWV, RB 70.1103),
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Artikel 1
+# 1 Allgemeine Bestimmungen
 
-Gegenstand
+###### Artikel 1 Gegenstand
 
-Dieses Reglement regelt das Angebot, die Organisation und das Aufnahmeverfahren der Berufsvorbereitungsschule (BVS).
-1
+<sup>1</sup> Dieses Reglement regelt das Angebot, die Organisation und das Aufnahmeverfahren der Berufsvorbereitungsschule (BVS).
 
-Artikel 2
-1
+###### Artikel 2 Ziele der BVS
 
-Ziele der BVS
+<sup>1</sup> Die BVS verfolgt die Ziele nach Artikel 6 Absatz 2 der BWV.
 
-Die BVS verfolgt die Ziele nach Artikel 6 Absatz 2 der BWV.
+# 2 Angebot
 
-2 Angebot
-Artikel 3
-1
+###### Artikel 3
 
-Die BVS bietet bei entsprechendem Bedarf folgende Angebote an:
+<sup>1</sup> Die BVS bietet bei entsprechendem Bedarf folgende Angebote an:
 
-a)
-b)
-c) *
+- a) ein schulisches Angebot mit wöchentlich vier Schultagen und einem Tag Praktikum
+- b) ein kombiniertes Angebot mit wöchentlich einem bis zwei Schultagen und drei bis vier Tagen Praktikum
+- c) \* ein integratives Angebot mit wöchentlich vier bis fünf Schultagen
 
-ein schulisches Angebot mit wöchentlich vier Schultagen und einem
-Tag Praktikum
-ein kombiniertes Angebot mit wöchentlich einem bis zwei Schultagen
-und drei bis vier Tagen Praktikum
-ein integratives Angebot mit wöchentlich vier bis fünf Schultagen
+<sup>2</sup> Das schulische Angebot richtet sich an Schülerinnen und Schüler im mittleren bis oberen Leistungsbereich mit hoher Motivation für den Besuch einer Schule.
 
-Das schulische Angebot richtet sich an Schülerinnen und Schüler im mittleren bis oberen Leistungsbereich mit hoher Motivation für den Besuch einer
-Schule.
-2
+<sup>3</sup> Das kombinierte Angebot richtet sich an Schülerinnen und Schüler im unteren Leistungsbereich mit eher tieferer Motivation für den Besuch eines vorwiegend schulischen Unterrichts.
 
-1
-* Änderungstabellen am Schluss des Erlasses
+<sup>3a</sup> Das integrative Angebot richtet sich an spät zugewanderte Jugendliche und junge Erwachsene aus dem Ausland, für die es aufgrund des zu geringen Bildungsstands und der Fremdsprachigkeit nicht möglich ist, das schulische oder kombinierte Angebot zu nutzen. \*
 
-70.1131
+<sup>4</sup> Das schulische und das kombinierte Angebot der BVS dauern ein Jahr; das integrative Angebot der BVS dauert in der Regel zwei Jahre. \*
 
-Kanton Uri
+###### Artikel 4 Schulgelder
 
-Das kombinierte Angebot richtet sich an Schülerinnen und Schüler im unteren Leistungsbereich mit eher tieferer Motivation für den Besuch eines vorwiegend schulischen Unterrichts.
-3
+<sup>1</sup> Die Schülerinnen und Schüler haben ein jährliches Schulgeld von 500 Franken zu entrichten.
 
-Das integrative Angebot richtet sich an spät zugewanderte Jugendliche
-und junge Erwachsene aus dem Ausland, für die es aufgrund des zu geringen Bildungsstands und der Fremdsprachigkeit nicht möglich ist, das schulische oder kombinierte Angebot zu nutzen. *
-3a
+<sup>2</sup> Für Schülerinnen und Schüler mit Wohnsitz ausserhalb des Kantons Uri wird zusätzlich der entsprechende Betrag gemäss interkantonaler Vereinbarung dem Wohnortskanton in Rechnung gestellt. Übernimmt der Wohnortskanton diese Kosten nicht, sind sie von der Schülerin oder dem Schüler zu tragen.
 
-4
+<sup>3</sup> Die Schülerinnen und Schüler tragen die übrigen Kosten wie jene für Lehrmittel, für Schulmaterialien, für Exkursionen und für Reisespesen.
 
-Die BVS dauert ein Jahr.
+# 3 Organisation
 
-Artikel 4
+###### Artikel 5 Schulträger
 
-Schulgelder
+<sup>1</sup> Schulträger ist die Berufsfachschule Uri. Soweit dieses Reglement nichts anderes bestimmt, gelten die Bestimmungen über die Berufsfachschule sinngemäss auch für die BVS.
 
-Die Schülerinnen und Schüler haben ein jährliches Schulgeld von
-500 Franken zu entrichten.
-1
+###### Artikel 6 Lehrpersonen
 
-Für Schülerinnen und Schüler mit Wohnsitz ausserhalb des Kantons Uri
-wird zusätzlich der entsprechende Betrag gemäss interkantonaler Vereinbarung dem Wohnortskanton in Rechnung gestellt. Übernimmt der Wohnortskanton diese Kosten nicht, sind sie von der Schülerin oder dem Schüler zu
-tragen.
-2
+<sup>1</sup> Die Lehrpersonen verfügen in der Regel über ein Lehrdiplom für die Sekundarstufe I (schulisches und kombiniertes Angebot) oder der Primarstufe (integratives Angebot). \*
 
-Die Schülerinnen und Schüler tragen die übrigen Kosten wie jene für Lehrmittel, für Schulmaterialien, für Exkursionen und für Reisespesen.
-3
+###### Artikel 7 \* Amt für Berufsbildung
 
-3 Organisation
-Artikel 5
+<sup>1</sup> Das Amt für Berufsbildung übt die Aufsicht über die BVS aus.
 
-Schulträger
+###### Artikel 8 Schulkommission
 
-Schulträger ist die Berufsfachschule Uri. Soweit dieses Reglement nichts
-anderes bestimmt, gelten die Bestimmungen über die Berufsfachschule
-sinngemäss auch für die BVS.
-1
+<sup>1</sup> Die Schulkommission regelt die organisatorische Eingliederung der BVS in die Berufsfachschule. Sie wählt die Leitung der BVS und übernimmt weitere Aufgaben, die ihr in diesem Reglement zugewiesen werden.
 
-Artikel 6
+###### Artikel 9 Aufnahmekommission
 
-Lehrpersonen
+<sup>1</sup> Für das schulische und das kombinierte Angebot wählt die Bildungs- und Kulturdirektion eine Aufnahmekommission aus höchstens acht Mitgliedern. Diese setzt sich aus Vertretungen der kantonalen Berufsfachschule Uri, der Oberstufe und der Berufs-, Studien- und Laufbahnberatung zusammen. Das Präsidium führt ein Mitglied der Schulkommission. \*
 
-Die Lehrpersonen verfügen in der Regel über ein Lehrdiplom für die Sekundarstufe I (schulisches und kombiniertes Angebot) oder der Primarstufe
-(integratives Angebot). *
-1
+<sup>1a</sup> Für das integrative Angebot wählt die Bildungs- und Kulturdirektion eine Aufnahmekommission aus höchstens fünf Mitgliedern. Diese setzt sich aus Vertretungen der kantonalen Berufsfachschule Uri, der Schulkommission, der Ansprechstelle Integration und der für die Integration der Flüchtlinge zuständigen Organisation (beispielsweise Schweizerisches Rotes Kreuz) zusammen. Das Präsidium führt ein Mitglied der Schulkommission. \*
 
-Artikel 7 * Amt für Berufsbildung
-1
+<sup>2</sup> Die Aufnahmekommission ist zuständig für die Planung und Durchführung des Aufnahmeverfahrens. Sie entscheidet über die Aufnahme und Zuweisung zu einem Angebot; in begründeten Fällen kann eine Aufnahme auch während des Schuljahrs erfolgen. \*
 
-2
+# 4 Aufnahme
 
-Das Amt für Berufsbildung übt die Aufsicht über die BVS aus.
+###### Artikel 10 Aufnahmebeschränkung
 
-70.1131
+<sup>1</sup> Reicht die vorhandene Studienplatzzahl nicht aus, erlässt die Aufnahmekommission Aufnahmebeschränkungen. Sie berücksichtigt dabei namentlich die Zumutbarkeit und Angemessenheit einer anderen Lösung und die Wahrscheinlichkeit, dass eine andere Lösung gefunden werden kann.
 
-Kanton Uri
-Artikel 8
+###### Artikel 11 Aufnahmegesuch
 
-Schulkommission
+<sup>1</sup> Das Gesuch um Aufnahme in die BVS ist an die Aufnahmekommission zu richten.
 
-Die Schulkommission regelt die organisatorische Eingliederung der BVS in
-die Berufsfachschule. Sie wählt die Leitung der BVS und übernimmt weitere
-Aufgaben, die ihr in diesem Reglement zugewiesen werden.
-1
-
-Artikel 9
+<sup>2</sup> Für das schulische und das kombinierte Angebot ist das Aufnahmegesuch fristgerecht mit dem Formular einzureichen, das die Aufnahmekommission zur Verfügung stellt. Beizulegen sind: \*
 
-Aufnahmekommission
-
-Für das schulische und das kombinierte Angebot wählt die Bildungs- und
-Kulturdirektion eine Aufnahmekommission aus höchstens acht Mitgliedern.
-Diese setzt sich aus Vertretungen der kantonalen Berufsfachschule Uri, der
-Oberstufe und der Berufs-, Studien- und Laufbahnberatung zusammen. Das
-Präsidium führt ein Mitglied der Schulkommission. *
-1
+- a) ein persönliches Bewerbungsschreiben, in dem die Bewerberin oder der Bewerber darlegt, dass sie oder er die Voraussetzungen für die Aufnahme nach 12 erfüllt
+- b) ein Lebenslauf
+- c) Zeugniskopien der 1. und 2. Klasse sowie des 1. Semesters der 3. Klasse der besuchten Oberstufe
 
-Für das integrative Angebot wählt die Bildungs- und Kulturdirektion eine
-Aufnahmekommission aus höchstens fünf Mitgliedern. Diese setzt sich aus
-Vertretungen der kantonalen Berufsfachschule Uri, der Schulkommission,
-der Ansprechstelle Integration und der für die Integration der Flüchtlinge zuständigen Organisation (beispielsweise Schweizerisches Rotes Kreuz) zusammen. Das Präsidium führt ein Mitglied der Schulkommission. *
-1a
+<sup>3</sup> Für das integrative Angebot ist das Aufnahmegesuch fristgerecht mit dem Formular einzureichen, das die Aufnahmekommission zur Verfügung stellt. \*
 
-Die Aufnahmekommission ist zuständig für die Planung und Durchführung
-des Aufnahmeverfahrens. Sie entscheidet über die Aufnahme und Zuweisung zu einem Angebot.
-2
+###### Artikel 12 \* Voraussetzungen für die Aufnahme
 
-4 Aufnahme
-Artikel 10 Aufnahmebeschränkung
-Reicht die vorhandene Studienplatzzahl nicht aus, erlässt die Aufnahmekommission Aufnahmebeschränkungen. Sie berücksichtigt dabei namentlich
-die Zumutbarkeit und Angemessenheit einer anderen Lösung und die Wahrscheinlichkeit, dass eine andere Lösung gefunden werden kann.
-1
+<sup>1</sup> Für das schulische und das kombinierte Angebot ist vorausgesetzt: dass:
 
-Artikel 11 Aufnahmegesuch
-Das Gesuch um Aufnahme in die BVS ist an die Aufnahmekommission zu
-richten.
-1
+- a) die Bewerberin oder der Bewerber die Promotion in der 3. Klasse des Gymnasiums und der 3. Oberstufe erfüllt
+- b) die Bewerberin oder der Bewerber den Nachweis über einen Praktikumsplatz erbringt
+- c) sich die Bewerberin oder der Bewerber aktiv mit der Berufswahl auseinandergesetzt hat und ein realistisches Berufsziel verfolgt
+- d) die Lernbereitschaft und die Motivation der Bewerberin oder des Bewerbers erkennbar sind und
+- e) der Besuch der BVS sinnvoll oder notwendig ist
 
-3
+<sup>2</sup> Für das integrative Angebot ist vorausgesetzt: dass:
 
-70.1131
+- a) die Bewerberin oder der Bewerber über den Sprachstand A2 gemäss GER (Gemeinsamer Europäischer Referenzrahmen für Sprachen) der deutschen Sprache verfügt
+- b) die Lernbereitschaft und die Motivation der Bewerberin oder des Bewerbers erkennbar sind und
+- c) der Besuch der BVS sinnvoll oder notwendig ist
 
-Kanton Uri
+###### Artikel 13 Aufnahmegespräch
 
-Für das schulische und das kombinierte Angebot ist das Aufnahmegesuch
-fristgerecht mit dem Formular einzureichen, das die Aufnahmekommission
-zur Verfügung stellt. Beizulegen sind: *
-2
+<sup>1</sup> Die Aufnahmekommission führt in der Regel mit der Bewerberin oder dem Bewerber ein Aufnahmegespräch.
 
-a)
-b)
-c)
+###### Artikel 14 Bericht der abgebenden Schule
 
-ein persönliches Bewerbungsschreiben, in dem die Bewerberin oder
-der Bewerber darlegt, dass sie oder er die Voraussetzungen für die
-Aufnahme nach 12 erfüllt
-ein Lebenslauf
-Zeugniskopien der 1. und 2. Klasse sowie des 1. Semesters der
-3. Klasse der besuchten Oberstufe
+<sup>1</sup> Die Aufnahmekommission kann bei der abgebenden Schule eine Beurteilung der Bewerberin oder des Bewerbers einholen.
 
-Für das integrative Angebot ist das Aufnahmegesuch fristgerecht mit dem
-Formular einzureichen, das die Aufnahmekommission zur Verfügung stellt. *
-3
+###### Artikel 15 Aufnahmeentscheid
 
-Artikel 12 *Voraussetzungen für die Aufnahme
-1
+<sup>1</sup> Die Aufnahmekommission entscheidet gestützt auf das Aufnahmegesuch, das allenfalls durchgeführte Aufnahmegespräch und den allenfalls eingeholten Bericht der abgebenden Schule über die Aufnahme in die BVS und die Zuweisung zu einem Angebot. Artikel 6 Absatz 3 BWV bleibt vorbehalten.
 
-Für das schulische und das kombinierte Angebot ist vorausgesetzt: dass:
+<sup>2</sup> Der Aufnahmeentscheid kann mit Auflagen und Bedingungen verbunden werden.
 
-a)
-b)
-c)
-d)
-e)
-2
+###### Artikel 15a \* Ergebnisse des Testsystems «Stellwerk»
 
-die Bewerberin oder der Bewerber die Promotion in der 3. Klasse des
-Gymnasiums und der 3. Oberstufe erfüllt
-die Bewerberin oder der Bewerber den Nachweis über einen Praktikumsplatz erbringt
-sich die Bewerberin oder der Bewerber aktiv mit der Berufswahl auseinandergesetzt hat und ein realistisches Berufsziel verfolgt
-die Lernbereitschaft und die Motivation der Bewerberin oder des Bewerbers erkennbar sind und
-der Besuch der BVS sinnvoll oder notwendig ist
+<sup>1</sup> Lernende haben beim Eintritt in die BVS die Detailergebnisse des Testsystems «Stellwerk» vorzuweisen, sofern vorhanden. \*
 
-Für das integrative Angebot ist vorausgesetzt: dass:
+# 5 Unterricht
 
-a)
-b)
-c)
+###### Artikel 16 Unterrichtsfächer
 
-die Bewerberin oder der Bewerber über den Sprachstand A2 gemäss
-GER (Gemeinsamer Europäischer Referenzrahmen für Sprachen)
-der deutschen Sprache verfügt
-die Lernbereitschaft und die Motivation der Bewerberin oder des Bewerbers erkennbar sind und
-der Besuch der BVS sinnvoll oder notwendig ist
+<sup>1</sup> Die Unterrichtsfächer und die Unterrichtsanteile der einzelnen Fächer richten sich nach dem Rahmenlehrplan Brückenangebote Zentralschweiz.
 
-Artikel 13 Aufnahmegespräch
-Die Aufnahmekommission führt in der Regel mit der Bewerberin oder dem
-Bewerber ein Aufnahmegespräch.
-1
+<sup>2</sup> In diesem Rahmen bestimmt die Schulkommission die Unterrichtsfächer und die Anzahl der Wochenlektionen.
 
-4
+###### Artikel 17 Praktikum
 
-70.1131
+<sup>1</sup> Das Praktikum dauert in der Regel ein Jahr. Ein Wechsel des Praktikumsbetriebs ist aus wichtigen Gründen möglich. Die Leitung der BVS entscheidet über einen Wechsel.
 
-Kanton Uri
-Artikel 14 Bericht der abgebenden Schule
+###### Artikel 18 Vertrag
 
-Die Aufnahmekommission kann bei der abgebenden Schule eine Beurteilung der Bewerberin oder des Bewerbers einholen.
-1
+<sup>1</sup> Die Schule schliesst mit der Schülerin oder dem Schüler einen Vertrag über den Besuch des Unterrichts ab.
 
-Artikel 15 Aufnahmeentscheid
-Die Aufnahmekommission entscheidet gestützt auf das Aufnahmegesuch,
-das allenfalls durchgeführte Aufnahmegespräch und den allenfalls eingeholten Bericht der abgebenden Schule über die Aufnahme in die BVS und die
-Zuweisung zu einem Angebot. Artikel 6 Absatz 3 BWV bleibt vorbehalten.
-1
+<sup>2</sup> Der Praktikumsbetrieb schliesst mit der Schülerin oder dem Schüler einen Vertrag über das Praktikum ab. \*
 
-Der Aufnahmeentscheid kann mit Auflagen und Bedingungen verbunden
-werden.
-2
+# 6 Rechtsschutz
 
-Artikel 15a *
+###### Artikel 19 Rechtsmittel
 
-Ergebnisse des Testsystems «Stellwerk»
+<sup>1</sup> Die Entscheide der Aufnahmekommission können mit Verwaltungsbeschwerde bei der Bildungs- und Kulturdirektion angefochten werden.
 
-Lernende haben beim Eintritt in die BVS die Detailergebnisse des Testsystems «Stellwerk» vorzuweisen, sofern vorhanden. *
-1
+<sup>2</sup> Gegen die Beschwerdeentscheide der Bildungs- und Kulturdirektion kann beim Obergericht Verwaltungsgerichtsbeschwerde erhoben werden.
 
-5 Unterricht
-Artikel 16 Unterrichtsfächer
-Die Unterrichtsfächer und die Unterrichtsanteile der einzelnen Fächer richten sich nach dem Rahmenlehrplan Brückenangebote Zentralschweiz.
-1
+<sup>3</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-In diesem Rahmen bestimmt die Schulkommission die Unterrichtsfächer
-und die Anzahl der Wochenlektionen.
-2
+# 7 Schlussbestimmungen
 
-Artikel 17 Praktikum
-Das Praktikum dauert in der Regel ein Jahr. Ein Wechsel des Praktikumsbetriebs ist aus wichtigen Gründen möglich. Die Leitung der BVS entscheidet über einen Wechsel.
-1
+###### Artikel 20 Inkrafttreten
 
-Artikel 18 Vertrag
-Die Schule schliesst mit der Schülerin oder dem Schüler einen Vertrag
-über den Besuch des Unterrichts ab.
-1
-
-5
-
-70.1131
-
-Kanton Uri
-
-Der Praktikumsbetrieb schliesst mit der Schülerin oder dem Schüler einen
-Vertrag über das Praktikum ab. *
-2
-
-6 Rechtsschutz
-Artikel 19 Rechtsmittel
-Die Entscheide der Aufnahmekommission können mit Verwaltungsbeschwerde bei der Bildungs- und Kulturdirektion angefochten werden.
-1
-
-Gegen die Beschwerdeentscheide der Bildungs- und Kulturdirektion kann
-beim Obergericht Verwaltungsgerichtsbeschwerde erhoben werden.
-2
-
-Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
-3
-
-7 Schlussbestimmungen
-Artikel 20 Inkrafttreten
-1
-
-6
-
-Dieses Reglement tritt am 1. April 2009 in Kraft.
-
-70.1131
-
-Kanton Uri
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-CRS Fundstelle
-
-03.03.2009
-
-01.04.2009
-
-Erlass
-
-Erstfassung
+<sup>1</sup> Dieses Reglement tritt am 1. April 2009 in Kraft.
 
 AB 20.03.2009
 
-04.02.2014
-
-01.08.2014
-
-Artikel 15a
-
-eingefügt
-
-AB 14.02.2014
-
-28.03.2017
-
-01.08.2017
-
-Artikel 3 Abs. 1, c)
-
-eingefügt
-
-AB 01.09.2017
-
-28.03.2017
-
-01.08.2017
-
-Artikel 3 Abs. 3a
-
-eingefügt
-
-AB 01.09.2017
-
-28.03.2017
-
-01.08.2017
-
-Artikel 6 Abs. 1
-
-geändert
-
-AB 01.09.2017
-
-28.03.2017
-
-01.08.2017
-
-Artikel 7
-
-totalrevidiert
-
-AB 01.09.2017
-
-28.03.2017
-
-01.08.2017
-
-Artikel 9 Abs. 1
-
-geändert
-
-AB 01.09.2017
-
-28.03.2017
-
-01.08.2017
-
-Artikel 9 Abs. 1a
-
-eingefügt
-
-AB 01.09.2017
-
-28.03.2017
-
-01.08.2017
-
-Artikel 11 Abs. 2
-
-geändert
-
-AB 01.09.2017
-
-28.03.2017
-
-01.08.2017
-
-Artikel 11 Abs. 3
-
-eingefügt
-
-AB 01.09.2017
-
-28.03.2017
-
-01.08.2017
-
-Artikel 12
-
-totalrevidiert
-
-AB 01.09.2017
-
-28.03.2017
-
-01.08.2017
-
-Artikel 15a Abs. 1
-
-geändert
-
-AB 01.09.2017
-
-28.03.2017
-
-01.08.2017
-
-Artikel 18 Abs. 2
-
-geändert
-
-AB 01.09.2017
-
-7
-
-70.1131
-
-Kanton Uri
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-CRS Fundstelle
-
-Erlass
-
-03.03.2009
-
-01.04.2009
-
-Erstfassung
-
-AB 20.03.2009
-
-Artikel 3 Abs. 1, c)
-
-28.03.2017
-
-01.08.2017
-
-eingefügt
-
-AB 01.09.2017
-
-Artikel 3 Abs. 3a
-
-28.03.2017
-
-01.08.2017
-
-eingefügt
-
-AB 01.09.2017
-
-Artikel 6 Abs. 1
-
-28.03.2017
-
-01.08.2017
-
-geändert
-
-AB 01.09.2017
-
-Artikel 7
-
-28.03.2017
-
-01.08.2017
-
-totalrevidiert
-
-AB 01.09.2017
-
-Artikel 9 Abs. 1
-
-28.03.2017
-
-01.08.2017
-
-geändert
-
-AB 01.09.2017
-
-Artikel 9 Abs. 1a
-
-28.03.2017
-
-01.08.2017
-
-eingefügt
-
-AB 01.09.2017
-
-Artikel 11 Abs. 2
-
-28.03.2017
-
-01.08.2017
-
-geändert
-
-AB 01.09.2017
-
-Artikel 11 Abs. 3
-
-28.03.2017
-
-01.08.2017
-
-eingefügt
-
-AB 01.09.2017
-
-Artikel 12
-
-28.03.2017
-
-01.08.2017
-
-totalrevidiert
-
-AB 01.09.2017
-
-Artikel 15a
-
-04.02.2014
-
-01.08.2014
-
-eingefügt
-
-AB 14.02.2014
-
-Artikel 15a Abs. 1
-
-28.03.2017
-
-01.08.2017
-
-geändert
-
-AB 01.09.2017
-
-Artikel 18 Abs. 2
-
-28.03.2017
-
-01.08.2017
-
-geändert
-
-AB 01.09.2017
-
-8
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 03.03.2009 | 01.04.2009 | Erlass | Erstfassung | AB 20.03.2009 |
+| 04.02.2014 | 01.08.2014 | Artikel 15a | eingefügt | AB 14.02.2014 |
+| 28.03.2017 | 01.08.2017 | Artikel 3 Abs. 1, c) | eingefügt | AB 01.09.2017 |
+| 28.03.2017 | 01.08.2017 | Artikel 3 Abs. 3a | eingefügt | AB 01.09.2017 |
+| 28.03.2017 | 01.08.2017 | Artikel 6 Abs. 1 | geändert | AB 01.09.2017 |
+| 28.03.2017 | 01.08.2017 | Artikel 7 | totalrevidiert | AB 01.09.2017 |
+| 28.03.2017 | 01.08.2017 | Artikel 9 Abs. 1 | geändert | AB 01.09.2017 |
+| 28.03.2017 | 01.08.2017 | Artikel 9 Abs. 1a | eingefügt | AB 01.09.2017 |
+| 28.03.2017 | 01.08.2017 | Artikel 11 Abs. 2 | geändert | AB 01.09.2017 |
+| 28.03.2017 | 01.08.2017 | Artikel 11 Abs. 3 | eingefügt | AB 01.09.2017 |
+| 28.03.2017 | 01.08.2017 | Artikel 12 | totalrevidiert | AB 01.09.2017 |
+| 28.03.2017 | 01.08.2017 | Artikel 15a Abs. 1 | geändert | AB 01.09.2017 |
+| 28.03.2017 | 01.08.2017 | Artikel 18 Abs. 2 | geändert | AB 01.09.2017 |
+| 23.06.2026 | 01.08.2026 | Artikel 3 Abs. 4 | geändert | 2026-13 |
+| 23.06.2026 | 01.08.2026 | Artikel 9 Abs. 2 | geändert | 2026-13 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.03.2009 | 01.04.2009 | Erstfassung | AB 20.03.2009 |
+| Artikel 3 Abs. 1, c) | 28.03.2017 | 01.08.2017 | eingefügt | AB 01.09.2017 |
+| Artikel 3 Abs. 3a | 28.03.2017 | 01.08.2017 | eingefügt | AB 01.09.2017 |
+| Artikel 3 Abs. 4 | 23.06.2026 | 01.08.2026 | geändert | 2026-13 |
+| Artikel 6 Abs. 1 | 28.03.2017 | 01.08.2017 | geändert | AB 01.09.2017 |
+| Artikel 7 | 28.03.2017 | 01.08.2017 | totalrevidiert | AB 01.09.2017 |
+| Artikel 9 Abs. 1 | 28.03.2017 | 01.08.2017 | geändert | AB 01.09.2017 |
+| Artikel 9 Abs. 1a | 28.03.2017 | 01.08.2017 | eingefügt | AB 01.09.2017 |
+| Artikel 9 Abs. 2 | 23.06.2026 | 01.08.2026 | geändert | 2026-13 |
+| Artikel 11 Abs. 2 | 28.03.2017 | 01.08.2017 | geändert | AB 01.09.2017 |
+| Artikel 11 Abs. 3 | 28.03.2017 | 01.08.2017 | eingefügt | AB 01.09.2017 |
+| Artikel 12 | 28.03.2017 | 01.08.2017 | totalrevidiert | AB 01.09.2017 |
+| Artikel 15a | 04.02.2014 | 01.08.2014 | eingefügt | AB 14.02.2014 |
+| Artikel 15a Abs. 1 | 28.03.2017 | 01.08.2017 | geändert | AB 01.09.2017 |
+| Artikel 18 Abs. 2 | 28.03.2017 | 01.08.2017 | geändert | AB 01.09.2017 |
