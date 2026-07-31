@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257255/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Januar 2026)
+vom 24. September 2002 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 2, 21 Absatz 3, 22 Absatz 4, 27a
@@ -3089,6 +3089,7 @@ Inhalt geändert
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
@@ -3103,6 +3104,7 @@ Anhang 2
 29.03.2022
 06.12.2022
 04.02.2025
+31.03.2026
 04.12.2012
 24.05.2016
 24.05.2016
@@ -3117,6 +3119,7 @@ Anhang 2
 01.08.2022
 01.08.2023
 01.08.2025
+01.08.2026
 01.08.2015
 01.08.2016
 01.01.2017
@@ -3128,6 +3131,7 @@ Anhang 2
 01.08.2022
 01.08.2025
 
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3151,6 +3155,7 @@ G 2020-051 | G 2020051k
 G 2022-020
 G 2022-079
 G 2025-020
+G 2026-016
 G 2012 377
 G 2016 83
 G 2016 83
@@ -4175,6 +4180,7 @@ Beschlussdatum
 18.11.2025
 18.11.2025
 18.11.2025
+31.03.2026
 
 Nr. 52
 Inkrafttreten
@@ -4197,6 +4203,7 @@ Inkrafttreten
 01.01.2026
 01.01.2026
 01.01.2026
+01.08.2026
 
 Element
 § 26 Abs. 1
@@ -4218,6 +4225,7 @@ Element
 § 66 Abs. 2, a.
 § 66 Abs. 3
 § 67 Abs. 2
+Anhang 1
 
 Änderung
 geändert
@@ -4239,6 +4247,7 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 
 Fundstelle G
 G 2025-084
@@ -4260,12 +4269,13 @@ G 2025-084
 G 2025-084
 G 2025-084
 G 2025-084
+G 2026-016
 
 Nr. 52-A1
 
 1
 Anhang 1
-(Stand 01.08.2025)
+(Stand 01.08.2026)
 
 Unterrichtsverpflichtungen (§ 77 Absatz 4)
 A. Volksschulen
@@ -4437,6 +4447,9 @@ Klassenlehrpersonen an Obergymnasien
 –
 Klassenlehrpersonen an Kurzzeitgymnasien
 (2. bis 4. Klasse)
+–
+Betreuung einer Maturaarbeit an Gymnasien
+und an der Maturitätsschule für Erwachsene
 
 25 Lektionen zu 45 Minuten
 24 Lektionen zu 45 Minuten
@@ -4451,6 +4464,8 @@ Klassenlehrpersonen an Kurzzeitgymnasien
 Klasse
 1 Lektion pro Woche und Klasse
 1 Lektion pro Woche und Klasse
+0,3 Lektionen pro Woche und
+Maturaarbeit
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
 Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
