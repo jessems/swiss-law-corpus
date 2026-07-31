@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "70.1131"
 title: "Reglement über die Berufsvorbereitungsschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.1131/versions/830/show_as_json"
+version: "2026-08-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.1131/versions/1151/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17915"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Berufsvorbereitungsschule
 
-Vom 03.03.2009 (Stand 01.08.2017)
+Vom 03.03.2009 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Uri,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>3a</sup> Das integrative Angebot richtet sich an spät zugewanderte Jugendliche und junge Erwachsene aus dem Ausland, für die es aufgrund des zu geringen Bildungsstands und der Fremdsprachigkeit nicht möglich ist, das schulische oder kombinierte Angebot zu nutzen. \*
 
-<sup>4</sup> Die BVS dauert ein Jahr.
+<sup>4</sup> Das schulische und das kombinierte Angebot der BVS dauern ein Jahr; das integrative Angebot der BVS dauert in der Regel zwei Jahre. \*
 
 ###### Artikel 4 Schulgelder
 
@@ -81,7 +81,7 @@ beschliesst:
 
 <sup>1a</sup> Für das integrative Angebot wählt die Bildungs- und Kulturdirektion eine Aufnahmekommission aus höchstens fünf Mitgliedern. Diese setzt sich aus Vertretungen der kantonalen Berufsfachschule Uri, der Schulkommission, der Ansprechstelle Integration und der für die Integration der Flüchtlinge zuständigen Organisation (beispielsweise Schweizerisches Rotes Kreuz) zusammen. Das Präsidium führt ein Mitglied der Schulkommission. \*
 
-<sup>2</sup> Die Aufnahmekommission ist zuständig für die Planung und Durchführung des Aufnahmeverfahrens. Sie entscheidet über die Aufnahme und Zuweisung zu einem Angebot.
+<sup>2</sup> Die Aufnahmekommission ist zuständig für die Planung und Durchführung des Aufnahmeverfahrens. Sie entscheidet über die Aufnahme und Zuweisung zu einem Angebot; in begründeten Fällen kann eine Aufnahme auch während des Schuljahrs erfolgen. \*
 
 # 4 Aufnahme
 
@@ -188,6 +188,8 @@ AB 20.03.2009
 | 28.03.2017 | 01.08.2017 | Artikel 12 | totalrevidiert | AB 01.09.2017 |
 | 28.03.2017 | 01.08.2017 | Artikel 15a Abs. 1 | geändert | AB 01.09.2017 |
 | 28.03.2017 | 01.08.2017 | Artikel 18 Abs. 2 | geändert | AB 01.09.2017 |
+| 23.06.2026 | 01.08.2026 | Artikel 3 Abs. 4 | geändert | 2026-13 |
+| 23.06.2026 | 01.08.2026 | Artikel 9 Abs. 2 | geändert | 2026-13 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -196,10 +198,12 @@ AB 20.03.2009
 | Erlass | 03.03.2009 | 01.04.2009 | Erstfassung | AB 20.03.2009 |
 | Artikel 3 Abs. 1, c) | 28.03.2017 | 01.08.2017 | eingefügt | AB 01.09.2017 |
 | Artikel 3 Abs. 3a | 28.03.2017 | 01.08.2017 | eingefügt | AB 01.09.2017 |
+| Artikel 3 Abs. 4 | 23.06.2026 | 01.08.2026 | geändert | 2026-13 |
 | Artikel 6 Abs. 1 | 28.03.2017 | 01.08.2017 | geändert | AB 01.09.2017 |
 | Artikel 7 | 28.03.2017 | 01.08.2017 | totalrevidiert | AB 01.09.2017 |
 | Artikel 9 Abs. 1 | 28.03.2017 | 01.08.2017 | geändert | AB 01.09.2017 |
 | Artikel 9 Abs. 1a | 28.03.2017 | 01.08.2017 | eingefügt | AB 01.09.2017 |
+| Artikel 9 Abs. 2 | 23.06.2026 | 01.08.2026 | geändert | 2026-13 |
 | Artikel 11 Abs. 2 | 28.03.2017 | 01.08.2017 | geändert | AB 01.09.2017 |
 | Artikel 11 Abs. 3 | 28.03.2017 | 01.08.2017 | eingefügt | AB 01.09.2017 |
 | Artikel 12 | 28.03.2017 | 01.08.2017 | totalrevidiert | AB 01.09.2017 |
