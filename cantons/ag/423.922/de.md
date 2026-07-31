@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.922"
 title: "Verordnung über den Instrumentalunterricht an den Mittelschulen"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.922/versions/3735/show_as_json"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.922/versions/3994/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1797"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über den Instrumentalunterricht an den Mittelschulen
 
-Vom 03.05.2017 (Stand 01.07.2024)
+Vom 03.05.2017 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 33a Abs. 4 und 5 des Schulgesetzes vom 17. März 1981[^1] sowie die §§ 7 Abs. 1 und 50 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009[^2],
+gestützt auf die §§ 9 Abs. 2 und 21 Abs. 1 des Mittelschulgesetzes (MSG) vom 23. September 2025[^1], \*
 
 beschliesst:
 
@@ -68,15 +68,15 @@ beschliesst:
   -  für die Schülerinnen und Schüler mit Schwerpunktfach Musik auf einem Zweitinstrument,
   -  …
 - b) \* an der Fachmittelschule für die Schülerinnen und Schüler, die den Instrumentalunterricht ausserhalb des Grundlagenfachs Musik besuchen,
-- c) an der Handels- und an der Informatikmittelschule für alle Schülerinnen und Schüler.
+- c) \* an der Wirtschafts- und der Informatikmittelschule für alle Schülerinnen und Schüler.
 
-<sup>2</sup> Im 2. Semester der Abschlussklasse des Gymnasiums und der Fachmittelschule, der Abschlussklasse der schulischen Ausbildung der Handels- und der Informatikmittelschule sowie in den Fachmaturitätslehrgängen wird das Freifach Instrumentalunterricht nicht angeboten.
+<sup>2</sup> Im 2. Semester der Abschlussklasse des Gymnasiums und der Fachmittelschule, der Abschlussklasse der schulischen Ausbildung der Wirtschafts- und der Informatikmittelschule sowie in den Fachmaturitätslehrgängen wird das Freifach Instrumentalunterricht nicht angeboten. \*
 
 <sup>3</sup> Im Rahmen des Freifachunterrichts kann eine Schülerin oder ein Schüler eine halbe Lektion Instrumentalunterricht pro Woche belegen. Es besteht keine Wahl hinsichtlich der Lehrperson, die den Instrumentalunterricht erteilt. \*
 
 ###### § 8 Anmeldung
 
-<sup>1</sup> Die Anmeldung für das Freifach Instrumentalunterricht erfolgt schriftlich und für ein ganzes Schuljahr. Sie gilt für ein halbes Schuljahr in der Abschlussklasse des Gymnasiums und der Fachmittelschule sowie in der Abschlussklasse der schulischen Ausbildung der Handels- und der Informatikmittelschule. Sie ist verbindlich.
+<sup>1</sup> Die Anmeldung für das Freifach Instrumentalunterricht erfolgt schriftlich und für ein ganzes Schuljahr. Sie gilt für ein halbes Schuljahr in der Abschlussklasse des Gymnasiums und der Fachmittelschule sowie in der Abschlussklasse der schulischen Ausbildung der Wirtschafts- und der Informatikmittelschule. Sie ist verbindlich. \*
 
 ###### § 9 \* …
 
@@ -86,11 +86,7 @@ beschliesst:
 
 # 4. … \*
 
-###### § 11a \* Übergangsbestimmung
-
-<sup>1</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2018/19 begonnen haben, gelten die Bestimmungen des bisherigen Rechts.
-
-<sup>2</sup> Für Schülerinnen und Schüler, die ihre Ausbildung an der Fachmittelschule im Bereich Erziehung und Gestaltung im Schuljahr 2017/18 begonnen haben, gelten die Bestimmungen des bisherigen Rechts, sofern sie dies wünschen.
+###### § 11a \* …
 
 ###### § 12 Inkrafttreten
 
@@ -138,12 +134,18 @@ Trivigno
 | 13.03.2024 | 01.07.2024 | § 9 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 10 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 11 | aufgehoben | 2024/04-03 |
+| 13.05.2026 | 01.08.2026 | Ingress | geändert | 2026/05-11 |
+| 13.05.2026 | 01.08.2026 | § 7 Abs. 1, lit. c) | geändert | 2026/05-11 |
+| 13.05.2026 | 01.08.2026 | § 7 Abs. 2 | geändert | 2026/05-11 |
+| 13.05.2026 | 01.08.2026 | § 8 Abs. 1 | geändert | 2026/05-11 |
+| 13.05.2026 | 01.08.2026 | § 11a | aufgehoben | 2026/05-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2017 | 01.08.2017 | Erstfassung | 2017/5-21 |
+| Ingress | 13.05.2026 | 01.08.2026 | geändert | 2026/05-11 |
 | Titel 1. | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-15 |
 | Titel 2. | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-15 |
 | § 4 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-15 |
@@ -159,7 +161,10 @@ Trivigno
 | § 7 Abs. 1, lit. a), 3. | 25.09.2019 | 01.08.2020 | aufgehoben | 2020/9-03 |
 | § 7 Abs. 1, lit. b) | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
 | § 7 Abs. 1, lit. b) | 15.05.2019 | 01.08.2019 | geändert | 2019/3-15 |
+| § 7 Abs. 1, lit. c) | 13.05.2026 | 01.08.2026 | geändert | 2026/05-11 |
+| § 7 Abs. 2 | 13.05.2026 | 01.08.2026 | geändert | 2026/05-11 |
 | § 7 Abs. 3 | 25.09.2019 | 01.08.2020 | geändert | 2020/9-03 |
+| § 8 Abs. 1 | 13.05.2026 | 01.08.2026 | geändert | 2026/05-11 |
 | § 9 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 9 Abs. 1 | 25.09.2019 | 01.08.2020 | geändert | 2020/9-03 |
 | § 10 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
@@ -167,6 +172,6 @@ Trivigno
 | Titel 4. | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
 | Titel 4. | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-15 |
 | § 11a | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
+| § 11a | 13.05.2026 | 01.08.2026 | aufgehoben | 2026/05-11 |
 
-[^1]: SAR 401.100
-[^2]: SAR 423.120
+[^1]: SAR 423.100
