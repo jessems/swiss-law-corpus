@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.512"
 title: "Ausführungsbestimmungen über die Schulgesundheit"
 lang: "de"
-version: "2024-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/410.512/versions/1865/show_as_json"
+version: "2026-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.512/versions/2006/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13936"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Schulgesundheit
 
-vom 19.01.2016 (Stand 01.08.2024)
+vom 19.01.2016 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### Art. 3 Gesundheitskontrollen, Gesundheitsberatung und zahnprophylaktische Massnahmen
 
-<sup>1</sup> Die zahnprophylaktischen Massnahmen und die folgenden Gesundheitskontrollen und die Gesundheitsberatung werden für Schüler und Schülerinnen, deren Erziehungsberechtigte im Kanton zivilrechtlichen Wohnsitz haben, kostenlos durchgeführt:
+<sup>1</sup> Die zahnprophylaktischen Massnahmen und die folgenden Gesundheitskontrollen und die Gesundheitsberatung werden für Schüler und Schülerinnen, deren Eltern bzw. Erziehungsberechtigte im Kanton zivilrechtlichen Wohnsitz haben, kostenlos durchgeführt: \*
 
 - a. \* …
 - b. \* eine standardisierte Hörkontrolle im Kindergarten und in der Primarschule (Reihenuntersuch);
@@ -74,7 +74,7 @@ beschliesst:
 
 - a. \* die fachliche Aufsicht der ärztlichen Gesundheitskontrollen und der Gesundheitsberatung in Schulklassen;
 - b. die allgemeine Anordnung des ärztlich bedingten Schulausschlusses und anderer Massnahmen;
-- c. die Orientierung der Erziehungsberechtigten und nötigenfalls anderer Instanzen, in Absprache mit dem Bildungs- und Kulturdepartement bzw. Einwohnergemeinderat;
+- c. \* die Orientierung der Eltern bzw. Erziehungsberechtigten und nötigenfalls anderer Instanzen, in Absprache mit dem Bildungs- und Kulturdepartement bzw. Einwohnergemeinderat;
 - d. die Beratung des schulpsychologischen und logopädischen Diensts;
 - e. das Schliessen von Klassen oder Schulen bei Massenerkrankungen in Absprache mit dem Bildungs- und Kulturdepartement bzw. Einwohnergemeinderat.
 
@@ -98,7 +98,7 @@ beschliesst:
 
 ###### Art. 9 Schulrat
 
-<sup>1</sup> Schüler und Schülerinnen mit psychischen Störungen, Anzeichen von Milieuschäden oder Verwahrlosung überweist der Schulrat nach Absprache mit dem Gemeindearzt bzw. der Gemeindeärztin und den Erziehungsberechtigten dem schulpsychologischen Dienst oder nötigenfalls nach Rücksprache mit dem schulpsychologischen Dienst einem Facharzt bzw. einer Fachärztin oder anderen Fachpersonen oder -stellen.
+<sup>1</sup> Schüler und Schülerinnen mit psychischen Störungen, Anzeichen von Milieuschäden oder Verwahrlosung überweist der Schulrat nach Absprache mit dem Gemeindearzt bzw. der Gemeindeärztin und den Eltern bzw. Erziehungsberechtigten dem schulpsychologischen Dienst oder nötigenfalls nach Rücksprache mit dem schulpsychologischen Dienst einem Facharzt bzw. einer Fachärztin oder anderen Fachpersonen oder -stellen. \*
 
 ###### Art. 10 Privatschulen
 
@@ -106,11 +106,11 @@ beschliesst:
 
 <sup>2</sup> Die Sonderschule Rütimattli sorgt für die Durchführung von zahnprophylaktischen Massnahmen im Kindergartenalter (zwei Mal pro Jahr) und im Primarschulalter (ein Mal pro Jahr). Die zahnprophylaktischen Massnahmen umfassen fachgerechten theoretischen und praktischen Mund- und Zahnpflegeunterricht.
 
-###### Art. 11 Erziehungsberechtigte
+###### Art. 11 Eltern bzw. Erziehungsberechtigte \*
 
-<sup>1</sup> Bei auffälligen Befunden ist es Sache der Erziehungsberechtigten, für weitere ärztliche und zahnärztliche Abklärungen und Behandlungen zu sorgen.
+<sup>1</sup> Bei auffälligen Befunden ist es Sache der Eltern bzw. Erziehungsberechtigten, für weitere ärztliche und zahnärztliche Abklärungen und Behandlungen zu sorgen. \*
 
-<sup>2</sup> Es ist Sache der Erziehungsberechtigten, die Lehrerschaft über ärztliche Befunde zu orientieren, welche im Unterricht von Bedeutung sein können.
+<sup>2</sup> Es ist Sache der Eltern bzw. Erziehungsberechtigten, die Lehrerschaft über ärztliche Befunde zu orientieren, welche im Unterricht von Bedeutung sein können. \*
 
 # 3. Finanzielle Bestimmungen
 
@@ -133,9 +133,9 @@ beschliesst:
 
 <sup>2</sup> Die Sonderschule Rütimattli trägt die Kosten für die Durchführung der zahnprophylaktischen Massnahmen.
 
-###### Art. 14 Kosten der Erziehungsberechtigten
+###### Art. 14 Kosten der Eltern bzw. Erziehungsberechtigten \*
 
-<sup>1</sup> Sämtliche medizinischen und zahnmedizinischen Behandlungskosten, eingeschlossen Kiefer- und Zahnregulierungen sowie Impfungen, gehen zulasten der Erziehungsberechtigten.
+<sup>1</sup> Sämtliche medizinischen und zahnmedizinischen Behandlungskosten, eingeschlossen Kiefer- und Zahnregulierungen sowie Impfungen, gehen zulasten der Eltern bzw. Erziehungsberechtigten. \*
 
 ## 3.2. Tarife und Taxen
 
@@ -162,7 +162,8 @@ geändert durch:
 - Nachtrag vom 7. Juni 2016, in Kraft seit 1. Juli 2016 (OGS 2016, 40),
 - Nachtrag vom 5. Februar 2019, in Kraft seit 1. Juli 2019 (OGS 2019, 15),
 - Nachtrag vom 7. Juni 2022, in Kraft seit 1. August 2022 (OGS 2022, 17),
-- Nachtrag vom 4. Juni 2024, in Kraft seit 1. August 2024 (OGS 2024, 9)
+- Nachtrag vom 4. Juni 2024, in Kraft seit 1. August 2024 (OGS 2024, 9),
+- Mantelerlass über die Änderung von Ausführungsbestimmungen im Bildungsbereich vom 23. März 2026, in Kraft seit 1. August 2026 (OGS 2026, 9)
 
 OGS 2016, 4
 
@@ -196,12 +197,21 @@ OGS 2016, 4
 | 07.06.2022 | 01.08.2022 | Art. 15 Abs. 1, a. | aufgehoben | OGS 2022, 17 |
 | 07.06.2022 | 01.08.2022 | Art. 15 Abs. 1, c. | aufgehoben | OGS 2022, 17 |
 | 04.06.2024 | 01.08.2024 | Art. 15 Abs. 1, f. | geändert | OGS 2024, 9 |
+| 23.03.2026 | 01.08.2026 | Art. 3 Abs. 1 | geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 5 Abs. 1, c. | geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 9 Abs. 1 | geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 11 | Titel geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 11 Abs. 1 | geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 11 Abs. 2 | geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 14 | Titel geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 14 Abs. 1 | geändert | 2026, 009 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.01.2016 | 01.02.2016 | Erstfassung | OGS 2016, 4 |
+| Art. 3 Abs. 1 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
 | Art. 3 Abs. 1, a. | 07.06.2022 | 01.08.2022 | aufgehoben | OGS 2022, 17 |
 | Art. 3 Abs. 1, b. | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
 | Art. 3 Abs. 1, d. | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
@@ -212,12 +222,19 @@ OGS 2016, 4
 | Art. 4 Abs. 1, b. | 07.06.2022 | 01.08.2022 | aufgehoben | OGS 2022, 17 |
 | Art. 4a | 07.06.2022 | 01.08.2022 | eingefügt | OGS 2022, 17 |
 | Art. 5 Abs. 1, a. | 07.06.2022 | 01.08.2022 | geändert | OGS 2022, 17 |
+| Art. 5 Abs. 1, c. | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
 | Art. 6 Abs. 3 | 07.06.2022 | 01.08.2022 | geändert | OGS 2022, 17 |
 | Art. 8 Abs. 2 | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
 | Art. 8 Abs. 2 | 07.06.2022 | 01.08.2022 | aufgehoben | OGS 2022, 17 |
+| Art. 9 Abs. 1 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
 | Art. 10 Abs. 1 | 07.06.2022 | 01.08.2022 | geändert | OGS 2022, 17 |
+| Art. 11 | 23.03.2026 | 01.08.2026 | Titel geändert | 2026, 009 |
+| Art. 11 Abs. 1 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
+| Art. 11 Abs. 2 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
 | Art. 12 Abs. 1, c. | 07.06.2022 | 01.08.2022 | geändert | OGS 2022, 17 |
 | Art. 12 Abs. 1, d. | 07.06.2022 | 01.08.2022 | geändert | OGS 2022, 17 |
+| Art. 14 | 23.03.2026 | 01.08.2026 | Titel geändert | 2026, 009 |
+| Art. 14 Abs. 1 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
 | Art. 15 Abs. 1, a. | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
 | Art. 15 Abs. 1, a. | 07.06.2022 | 01.08.2022 | aufgehoben | OGS 2022, 17 |
 | Art. 15 Abs. 1, b. | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
