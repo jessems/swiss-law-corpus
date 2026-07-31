@@ -3,496 +3,235 @@ jurisdiction: "VS"
 number: "400.21"
 title: "Reglement über die Subventionierung der individuellen Weiterbildung des Lehrpersonals der obligatorischen Schulzeit und der allgemeinbildenden Sekundarstufe II"
 lang: "fr"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/244939/fr"
+version: "2026-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.21/versions/3630/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34739"
-format: "pdf"
+format: "lexwork"
 ---
 
 400.21
 
-Règlement
-concernant le subventionnement de la
-formation continue individuelle pour le
-personnel enseignant de la scolarité
-obligatoire et du secondaire II général
+Règlement<br>concernant le subventionnement de la formation continue individuelle pour le personnel enseignant de la scolarité obligatoire et du secondaire II général
+
 (RSubFCE)
-du 22.05.2024 (état 01.08.2024)
+
+du 22.05.2024 (état 01.08.2026)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l’article 57 alinéa 1 de la Constitution cantonale;
+
 vu la loi fédérale sur la formation continue du 20 juin 2014 (LFCo);
+
 vu la loi sur la formation continue des adultes du 13 mars 2020 (LFCA);
-vu l’article 55 alinéa 2 lettres b et c de la loi sur le personnel de la scolarité
-obligatoire et de l’enseignement secondaire du deuxième degré général et
-professionnel du 14 septembre 2011 (LPSO);
-vu l’article 22 alinéa 1 lettre c de la loi sur le traitement du personnel de la
-scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel du 14 septembre 2011 (LTSO);
-vu l’article 24 de l’ordonnance sur le personnel de la scolarité obligatoire et
-de l’enseignement secondaire du deuxième degré général et professionnel
-du 20 juin 2012 (OPSO);
-vu l’article 1 alinéa 2 du règlement sur les indemnités de déplacement du 24
-juin 2010;
+
+vu l’article 55 alinéa 2 lettres b et c de la loi sur le personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel du 14 septembre 2011 (LPSO);
+
+vu l’article 22 alinéa 1 lettre c de la loi sur le traitement du personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel du 14 septembre 2011 (LTSO);
+
+vu l’article 24 de l’ordonnance sur le personnel de la scolarité obligatoire et de l’enseignement secondaire du deuxième degré général et professionnel du 20 juin 2012 (OPSO);
+
+vu l’article 1 alinéa 2 du règlement sur les indemnités de déplacement du 24 juin 2010;
+
 sur la proposition du département en charge de la formation;
-ordonne 1):
 
-Dans le présent règlement, toute désignation de personne, de statut ou de fonction
-vise indifféremment l'homme ou la femme.
-* Tableaux des modifications à la fin du document
-1)
+ordonne [^1]:
 
-1
+# 1 Dispositions générales
 
-400.21
-1 Dispositions générales
-Art. 1
+###### Art. 1 Champ d'application
 
-Champ d'application
+<sup>1</sup> Le présent règlement règle le subventionnement de la formation continue individuelle (ci-après: la formation continue individuelle) pour le personnel enseignant de la scolarité obligatoire, du secondaire II général ainsi qu’aux personnes ayant le statut d’enseignant (y compris les inspecteurs et les conseillers pédagogiques).
 
-Le présent règlement règle le subventionnement de la formation continue
-individuelle (ci-après: la formation continue individuelle) pour le personnel
-enseignant de la scolarité obligatoire, du secondaire II général ainsi qu’aux
-personnes ayant le statut d’enseignant (y compris les inspecteurs et les
-conseillers pédagogiques).
-1
+<sup>2</sup> Les cours de formation continue individuelle sont proposés par des entreprises privées et des institutions publiques (hors catalogue de la Haute école pédagogique du Valais (ci-après: HEP-VS).
 
-Les cours de formation continue individuelle sont proposés par des entreprises privées et des institutions publiques (hors catalogue de la Haute école
-pédagogique du Valais (ci-après: HEP-VS).
-2
+<sup>3</sup> Le présent règlement ne s'applique pas au personnel enseignant engagé pour une durée déterminée ainsi qu’aux formations proposées dans le catalogue HEP-VS.
 
-Le présent règlement ne s'applique pas au personnel enseignant engagé
-pour une durée déterminée ainsi qu’aux formations proposées dans le catalogue HEP-VS.
-3
+<sup>4</sup> Les formations continues des directions d’école relatives à leur fonction de direction sont réglées par d’autres dispositions.
 
-Les formations continues des directions d’école relatives à leur fonction de
-direction sont réglées par d’autres dispositions.
-4
+<sup>5</sup> Les formations continues des collaborateurs du centre ICT-VS relatives à leur fonction technique sont réglées par d’autres dispositions.
 
-Les formations continues des collaborateurs du centre ICT-VS relatives à
-leur fonction technique sont réglées par d’autres dispositions.
-5
+###### Art. 2 Principes de base
 
-Art. 2
+<sup>1</sup> La formation continue individuelle est un pilier important de la politique liée au personnel enseignant, afin de soutenir, maintenir et développer ses compétences tout au long de sa carrière.
 
-Principes de base
+<sup>2</sup> Le personnel enseignant participe prioritairement à des cours de formation continue individuelle répondant aux axes de formation définis par le Service en charge de l’enseignement.
 
-La formation continue individuelle est un pilier important de la politique liée
-au personnel enseignant, afin de soutenir, maintenir et développer ses compétences tout au long de sa carrière.
-1
+<sup>3</sup> Le personnel enseignant privilégie la participation à des cours de formation continue individuelle offerts par des institutions de formation en Valais et ayant lieu hors temps d’enseignement en présentiel.
 
-Le personnel enseignant participe prioritairement à des cours de formation
-continue individuelle répondant aux axes de formation définis par le Service
-en charge de l’enseignement.
-2
+###### Art. 3 Définitions
 
-Le personnel enseignant privilégie la participation à des cours de formation
-continue individuelle offerts par des institutions de formation en Valais et
-ayant lieu hors temps d’enseignement en présentiel.
-3
+<sup>1</sup> La formation continue individuelle, au sens du présent règlement, couvre l'ensemble des activités favorisant:
 
-Art. 3
+- a) l'acquisition et le développement des compétences nécessaires à l'exécution du cahier des charges de la personne concernée;
+- b) le développement et la mise à jour des compétences pédagogiques et didactiques répondant aux missions de l’institution;
+- c) l'acquisition et le développement de compétences et d’aptitudes directement liées aux exigences professionnelles actuelles et futures.
 
-Définitions
+<sup>2</sup> La formation continue individuelle (en présentiel ou à distance) comprend:
 
-La formation continue individuelle, au sens du présent règlement, couvre
-l'ensemble des activités favorisant:
-1
+- a) les cours de perfectionnement qui délivrent une attestation de formation;
+- b) les formations qui délivrent un Certificate of Advanced Studies (ci-après: CAS) reconnu (max. 15 ECTS);
+- c) les séjours linguistiques;
+- d) les certificats internationaux de langue.
 
-a)
+<sup>3</sup> La prise en charge des cas particuliers est examinée par le service en charge de l’enseignement et le service en charge des hautes écoles.
 
-2
+###### Art. 4 Responsabilités
 
-l'acquisition et le développement des compétences nécessaires à
-l'exécution du cahier des charges de la personne concernée;
+<sup>1</sup> Le personnel enseignant a le devoir de se former régulièrement comme le lui oblige et le stipule son cahier des charges. Il soumet des demandes de formation continue.
 
-400.21
-b)
-c)
-2
+<sup>2</sup> Les directions d’école encouragent le personnel enseignant à la formation continue individuelle et le soutiennent dans ses démarches.
 
-le développement et la mise à jour des compétences pédagogiques et
-didactiques répondant aux missions de l’institution;
-l'acquisition et le développement de compétences et d’aptitudes directement liées aux exigences professionnelles actuelles et futures.
+<sup>3</sup> La coordination et le suivi de la mise en pratique de la formation continue individuelle font partie intégrante du processus de conduite dans lequel les directions d’école et le service en charge de l’enseignement donnent un préavis.
 
-La formation continue individuelle (en présentiel ou à distance) comprend:
+<sup>4</sup> Le service en charge des hautes écoles décide de la prise en charge financière.
 
-a)
-b)
-c)
-d)
+<sup>5</sup> Dans le cadre de ses activités, le service en charge des hautes écoles est autorisé à traiter des données personnelles. \*
 
-les cours de perfectionnement qui délivrent une attestation de formation;
-les formations qui délivrent un Certificate of Advanced Studies (ciaprès: CAS) reconnu (max. 15 ECTS);
-les séjours linguistiques;
-les certificats internationaux de langue.
+###### Art. 5 Besoins en matière de formation continue individuelle
 
-La prise en charge des cas particuliers est examinée par le service en
-charge de l’enseignement et le service en charge des hautes écoles.
-3
+<sup>1</sup> L’enseignant et sa direction d’école analysent les besoins en matière de formation continue individuelle et les définissent ensemble.
 
-Art. 4
+<sup>2</sup> En fonction des priorités fixées et des disponibilités budgétaires, le service en charge de l’enseignement et le service en charge des hautes écoles évaluent les demandes qui répondent à un besoin de formation identifié par:
 
-Responsabilités
+- a) l’enseignant et/ou sa direction d’école;
+- b) le service en charge de l’enseignement.
 
-Le personnel enseignant a le devoir de se former régulièrement comme le
-lui oblige et le stipule son cahier des charges. Il soumet des demandes de
-formation continue.
-1
+# 2 Coûts de la formation continue individuelle
 
-Les directions d’école encouragent le personnel enseignant à la formation
-continue individuelle et le soutiennent dans ses démarches.
-2
+###### Art. 6 Financement
 
-La coordination et le suivi de la mise en pratique de la formation continue
-individuelle font partie intégrante du processus de conduite dans lequel les
-directions d’école et le service en charge de l’enseignement donnent un préavis.
-3
+<sup>1</sup> Sous réserve des disponibilités budgétaires accordées au service en charge des hautes écoles, les demandes de formation continue individuelles du personnel enseignant conformes à l’article 3 sont soutenues financièrement.
 
-Le service en charge des hautes écoles décide de la prise en charge financière.
-4
+###### Art. 7 Autorisation et subventionnement
 
-Art. 5
+<sup>1</sup> Pour chaque participation à une formation continue individuelle, indépendamment de sa durée et de son coût, une autorisation préalable est obligatoire. L’autorisation préalable du service en charge des hautes écoles est délivrée avant le début de la formation dans l’application web dédiée à la gestion des demandes de formation continue individuelles disponible dans l’environnement numérique de travail des enseignants. Les situations exceptionnelles d’autorisation subséquente demeurant réservées.
 
-Besoins en matière de formation continue individuelle
+<sup>2</sup> Pour les formations qui délivrent un CAS, l’autorisation préalable doit être obtenue avant le dépôt du dossier d’inscription. Une convention de formation établie par le service en charge des hautes écoles est obligatoire. Le cumul des formations délivrant un CAS afin d’obtenir un Diploma of Advanced Studies (DAS) ou un Master of Advanced Studies (MAS) est en principe refusé.
 
-L’enseignant et sa direction d’école analysent les besoins en matière de
-formation continue individuelle et les définissent ensemble.
-1
+<sup>3</sup> L’enseignant doit être au bénéfice d’un préavis positif de sa direction d’école et du service en charge de l’enseignement. Le préavis du service en charge de l’enseignement est positif si la formation continue envisagée est:
 
-En fonction des priorités fixées et des disponibilités budgétaires, le service
-en charge de l’enseignement et le service en charge des hautes écoles évaluent les demandes qui répondent à un besoin de formation identifié par:
-2
+- a) demandée par la direction d’école ou l’inspecteur ou le conseiller pédagogique;
+- b) en lien direct avec les matières enseignées et le programme de branche, ou
+- c) lorsque la direction d’école justifie l’intérêt de cette formation pour mener à bien les missions de l’institution.
 
-a)
-b)
+<sup>4</sup> A la fin de la formation, pour obtenir le subventionnement, les pièces suivantes doivent être transmises au plus tard dans le trimestre qui suit la fin de la formation (date de l’attestation de cours):
 
-l’enseignant et/ou sa direction d’école;
-le service en charge de l’enseignement.
-3
+- a) la preuve de paiement de l’inscription au cours;
+- b) la copie de la facture;
+- c) l’attestation du suivi du cours;
+- d) les justificatifs de transports publics pour les formations dispensées hors canton;
+- e) l’IBAN ou coordonnées bancaires complètes pour virement;
+- f) le questionnaire d’évaluation disponible online.
 
-400.21
-2 Coûts de la formation continue individuelle
-Art. 6
-
-Financement
-
-Sous réserve des disponibilités budgétaires accordées au service en
-charge des hautes écoles, les demandes de formation continue individuelles
-du personnel enseignant conformes à l’article 3 sont soutenues financièrement.
-1
-
-Art. 7
+###### Art. 8 Frais de formation continue individuelle
 
-Autorisation et subventionnement
-
-Pour chaque participation à une formation continue individuelle, indépendamment de sa durée et de son coût, une autorisation préalable est obligatoire. L’autorisation préalable du service en charge des hautes écoles est
-délivrée avant le début de la formation dans l’application web dédiée à la
-gestion des demandes de formation continue individuelles disponible dans
-l’environnement numérique de travail des enseignants. Les situations exceptionnelles d’autorisation subséquente demeurant réservées.
-1
+<sup>1</sup> Le service en charge des hautes écoles peut prendre en charge, selon les alinéas suivants, les frais de formation continue individuelle concernant:
 
-Pour les formations qui délivrent un CAS, l’autorisation préalable doit être
-obtenue avant le dépôt du dossier d’inscription. Une convention de formation
-établie par le service en charge des hautes écoles est obligatoire. Le cumul
-des formations délivrant un CAS afin d’obtenir un Diploma of Advanced Studies (DAS) ou un Master of Advanced Studies (MAS) est en principe refusé.
-2
-
-L’enseignant doit être au bénéfice d’un préavis positif de sa direction
-d’école et du service en charge de l’enseignement. Le préavis du service en
-charge de l’enseignement est positif si la formation continue envisagée est:
-3
-
-a)
-b)
-c)
+- a) les frais d'inscription;
+- b) les frais d'examens;
+- c) les frais de déplacements hors canton en relation avec la formation continue.
 
-demandée par la direction d’école ou l’inspecteur ou le conseiller pédagogique;
-en lien direct avec les matières enseignées et le programme de
-branche, ou
-lorsque la direction d’école justifie l’intérêt de cette formation pour mener à bien les missions de l’institution.
+<sup>2</sup> Sous réserve des disponibilités budgétaires, la participation cantonale maximale aux frais d’inscriptions est la suivante:
 
-A la fin de la formation, pour obtenir le subventionnement, les pièces suivantes doivent être transmises au plus tard dans le trimestre qui suit la fin de
-la formation (date de l’attestation de cours):
-4
+- a) un jour de formation
+- b) 2 jours de formation
+- c) 3 jours de formation
+- d) 4 jours de formation
+- e) égal ou supérieur à 5 jours de formation
 
-a)
-b)
-c)
+<sup>3</sup> Un montant forfaitaire pour la participation à des séjours linguistiques dans la deuxième langue officielle ou une autre langue enseignée par le personnel enseignant est calculée de la manière suivante:
 
-4
+- a) une semaine de formation
+- b) 2 semaines de formation
+- c) égal ou supérieur à 3 semaines de formation
 
-la preuve de paiement de l’inscription au cours;
-la copie de la facture;
-l’attestation du suivi du cours;
+<sup>4</sup> Le remboursement des certificats internationaux de langue 2 et langue 3 (certificat international de niveau B2 au moins, respectivement C1/C2) se fait selon les frais effectifs, mais au maximum à hauteur de 450 francs.
 
-400.21
-d)
-e)
-f)
+<sup>5</sup> Concernant les formations qui délivrent un CAS, un maximum de 50 pourcent des frais d’inscription en fonction des priorités fixées et des disponibilités budgétaires est pris en charge par l’employeur.
 
-les justificatifs de transports publics pour les formations dispensées
-hors canton;
-l’IBAN ou coordonnées bancaires complètes pour virement;
-le questionnaire d’évaluation disponible online.
+<sup>6</sup> Une prise en charge d’un CAS de plus de 50 pourcent nécessite une décision du Conseil d’Etat.
 
-Art. 8
+###### Art. 9 Frais de déplacements et indemnités journalières
 
-Frais de formation continue individuelle
+<sup>1</sup> La participation cantonale maximale aux frais de déplacement pour les cours hors canton correspond aux tarifs des transports publics en première classe, du lieu de travail au lieu de cours et retour, ou du lieu de domicile si celui-ci est plus proche du lieu de cours:
 
-Le service en charge des hautes écoles peut prendre en charge, selon les
-alinéas suivants, les frais de formation continue individuelle concernant:
-1
+- a) en cas de jours isolés de formation: le nombre de déplacements admis (aller-retour) correspond au nombre de jours de cours (au maximum 5 déplacements);
+- b) en cas de jours consécutifs: un seul déplacement (aller-retour) est admis pour la durée du cours;
+- c) les frais de déplacements à l’étranger sont pris en charge jusqu’au montant maximum de 300 francs.
 
-a)
-b)
-c)
+<sup>2</sup> Pour les formations qui délivrent un CAS, les frais effectifs de déplacement hors canton sont pris en charge jusqu’au montant maximum de 800 francs.
 
-les frais d'inscription;
-les frais d'examens;
-les frais de déplacements hors canton en relation avec la formation
-continue.
-
-Sous réserve des disponibilités budgétaires, la participation cantonale
-maximale aux frais d’inscriptions est la suivante:
-2
+<sup>3</sup> Les indemnités journalières forfaitaires (repas, hôtel, matériel) se montent à:
 
-a)
-b)
-c)
-d)
-e)
+- a) 60 francs par jour (dès 2 jours consécutifs, au maximum 5 jours par cours, soit 300 francs);
+- b) les jours de cours isolés ne donnent droit à aucune indemnité;
+- c) pour les formations qui délivrent un CAS, les séjours linguistiques ainsi que les formations à distance, aucune indemnité journalière n’est accordée.
 
-un jour de formation
-2 jours de formation
-3 jours de formation
-4 jours de formation
-égal ou supérieur à 5 jours de formation
+<sup>4</sup> Les cas particuliers demeurent réservés et font l’objet d’une décision du Chef du service en charge des hautes écoles.
 
-Fr. 250.–
-Fr. 350.–
-Fr. 400.–
-Fr. 475.–
-Fr. 550.–
+# 3 Convention de formation et obligation de remboursement
 
-Un montant forfaitaire pour la participation à des séjours linguistiques dans
-la deuxième langue officielle ou une autre langue enseignée par le personnel enseignant est calculée de la manière suivante:
-3
+###### Art. 10 Principes
 
-a)
-b)
-c)
+<sup>1</sup> Pour les formations qui délivrent un CAS, une convention de formation doit être signée, avant le début de la formation, par l'enseignant et par le service en charge de l’enseignement qui est responsable de vérifier la poursuite de l’activité d’enseignement de l’enseignant.
 
-une semaine de formation
-2 semaines de formation
-égal ou supérieur à 3 semaines de formation
+<sup>2</sup> Par la signature de cette convention, l'enseignant s'engage à rester auprès de l'employeur pour une durée déterminée (redevance-temps).
 
-Fr. 500 .–
-Fr. 1'000.–
-Fr. 1’500.–
+<sup>3</sup> Si l’enseignant quitte l'employeur pendant la durée de la redevance-temps, il est tenu de rembourser conformément à l’article 11 du présent règlement la participation financière qui lui a été accordée par l'employeur.
 
-Le remboursement des certificats internationaux de langue 2 et langue 3
-(certificat international de niveau B2 au moins, respectivement C1/C2) se fait
-selon les frais effectifs, mais au maximum à hauteur de 450 francs.
-4
+<sup>4</sup> A la fin de la formation, pour obtenir le subventionnement, les pièces conformes à l’article 7 doivent être transmises au plus tard dans le trimestre qui suit la fin de la formation (date du CAS).
 
-Concernant les formations qui délivrent un CAS, un maximum de 50
-pourcent des frais d’inscription en fonction des priorités fixées et des disponibilités budgétaires est pris en charge par l’employeur.
-5
+###### Art. 11 Remboursement
 
-Une prise en charge d’un CAS de plus de 50 pourcent nécessite une décision du Conseil d’Etat.
-6
+<sup>1</sup> En cas de fin des rapports de service (démission, résiliation) dans les 3 ans après la fin de la formation sujette à convention les frais de formation doivent être remboursés pro rata temporis comme suit:
 
-5
+- a) retrait durant le 1<sup>er</sup> mois suivant la fin de la formation: 36/36 (la totalité des frais doit être remboursée);
+- b) retrait durant le 2<sup>e</sup> mois suivant la fin de la formation: 35/36;
+- c) retrait durant le 3<sup>e</sup> mois suivant la fin de la formation: 34/36, etc.
 
-400.21
-Art. 9
+<sup>2</sup> En cas de fin des rapports de service, le service en charge de l’enseignement informe le service en charge des hautes écoles qui est responsable de demander le remboursement.
 
-Frais de déplacements et indemnités journalières
+###### Art. 12 Début de la redevance-temps
 
-La participation cantonale maximale aux frais de déplacement pour les
-cours hors canton correspond aux tarifs des transports publics en première
-classe, du lieu de travail au lieu de cours et retour, ou du lieu de domicile si
-celui-ci est plus proche du lieu de cours:
-1
+<sup>1</sup> La redevance-temps débute dès la fin de la formation continue, soit dès l’obtention du certificat ou, en cas d'abandon, le dernier jour de formation suivi.
 
-a)
+<sup>2</sup> La formation continue à plusieurs modules est considérée comme une formation unique.
 
-b)
-c)
+###### Art. 13 Renonciation au remboursement
 
-en cas de jours isolés de formation: le nombre de déplacements admis
-(aller-retour) correspond au nombre de jours de cours (au maximum 5
-déplacements);
-en cas de jours consécutifs: un seul déplacement (aller-retour) est admis pour la durée du cours;
-les frais de déplacements à l’étranger sont pris en charge jusqu’au
-montant maximum de 300 francs.
+<sup>1</sup> L’autorité compétente peut exceptionnellement, pour des motifs importants, renoncer totalement ou partiellement au remboursement. Sont considérés notamment comme motifs importants:
 
-Pour les formations qui délivrent un CAS, les frais effectifs de déplacement
-hors canton sont pris en charge jusqu’au montant maximum de 800 francs.
-2
+- a) accident ou maladie grave de longue durée;
+- b) maternité ou adoption;
+- c) résiliation fondée des rapports de service sans faute de l'employé.
 
-Les indemnités journalières forfaitaires (repas, hôtel, matériel) se montent
-à:
-3
+<sup>2</sup> Le service en charge de l’enseignement est seul compétent pour décider qui est libéré de la convention de formation sur la base des critères ci-dessus et, par conséquent, de l'obligation de rembourser les frais.
 
-a)
-b)
-c)
+# 4 Dispositions transitoires et finales
 
-60 francs par jour (dès 2 jours consécutifs, au maximum 5 jours par
-cours, soit 300 francs);
-les jours de cours isolés ne donnent droit à aucune indemnité;
-pour les formations qui délivrent un CAS, les séjours linguistiques ainsi
-que les formations à distance, aucune indemnité journalière n’est accordée.
+###### Art. 14 Droit transitoire
 
-Les cas particuliers demeurent réservés et font l’objet d’une décision du
-Chef du service en charge des hautes écoles.
-4
+<sup>1</sup> Les décisions de formation continue conclues avant l’entrée en vigueur du présent règlement conservent leur validité et demeurent soumises aux dispositions en vigueur au moment de l’autorisation de la formation.
 
-3 Convention de formation et obligation de remboursement
-Art. 10
+###### Art. 15 Abrogation du droit antérieur
 
-Principes
+<sup>1</sup> Avec l'entrée en vigueur du présent règlement, les directives concernant le subventionnement des activités de formation continue des enseignants et la rétribution des intervenants dans le cadre de la formation continue des enseignants participant à un cours en établissement du 3 décembre 2014 et les décisions antérieures relatives à la formation continue sont abrogées, sous réserve de celles prévues à l’article 14 du présent règlement.
 
-Pour les formations qui délivrent un CAS, une convention de formation doit
-être signée, avant le début de la formation, par l'enseignant et par le service
-en charge de l’enseignement qui est responsable de vérifier la poursuite de
-l’activité d’enseignement de l’enseignant.
-1
+RCV RO/AGS 2024-056
 
-Par la signature de cette convention, l'enseignant s'engage à rester auprès
-de l'employeur pour une durée déterminée (redevance-temps).
-2
+# Tableau des modifications par date de décision
 
-6
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 22.05.2024 | 01.08.2024 | Acte législatif | première version | RO/AGS 2024-056 |
+| 24.06.2026 | 01.08.2026 | Art. 4 al. 5 | introduit | RO/AGS 2026-079 |
 
-400.21
-Si l’enseignant quitte l'employeur pendant la durée de la redevance-temps,
-il est tenu de rembourser conformément à l’article 11 du présent règlement
-la participation financière qui lui a été accordée par l'employeur.
-3
+# Tableau des modifications par disposition
 
-A la fin de la formation, pour obtenir le subventionnement, les pièces
-conformes à l’article 7 doivent être transmises au plus tard dans le trimestre
-qui suit la fin de la formation (date du CAS).
-4
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 22.05.2024 | 01.08.2024 | première version | RO/AGS 2024-056 |
+| Art. 4 al. 5 | 24.06.2026 | 01.08.2026 | introduit | RO/AGS 2026-079 |
 
-Art. 11
-
-Remboursement
-
-En cas de fin des rapports de service (démission, résiliation) dans les 3
-ans après la fin de la formation sujette à convention les frais de formation
-doivent être remboursés pro rata temporis comme suit:
-1
-
-a)
-b)
-c)
-
-retrait durant le 1er mois suivant la fin de la formation: 36/36 (la totalité
-des frais doit être remboursée);
-retrait durant le 2e mois suivant la fin de la formation: 35/36;
-retrait durant le 3e mois suivant la fin de la formation: 34/36, etc.
-
-En cas de fin des rapports de service, le service en charge de l’enseignement informe le service en charge des hautes écoles qui est responsable de
-demander le remboursement.
-2
-
-Art. 12
-
-Début de la redevance-temps
-
-La redevance-temps débute dès la fin de la formation continue, soit dès
-l’obtention du certificat ou, en cas d'abandon, le dernier jour de formation
-suivi.
-1
-
-La formation continue à plusieurs modules est considérée comme une formation unique.
-2
-
-Art. 13
-
-Renonciation au remboursement
-
-L’autorité compétente peut exceptionnellement, pour des motifs importants,
-renoncer totalement ou partiellement au remboursement. Sont considérés
-notamment comme motifs importants:
-1
-
-a)
-b)
-c)
-
-accident ou maladie grave de longue durée;
-maternité ou adoption;
-résiliation fondée des rapports de service sans faute de l'employé.
-
-Le service en charge de l’enseignement est seul compétent pour décider
-qui est libéré de la convention de formation sur la base des critères ci-dessus et, par conséquent, de l'obligation de rembourser les frais.
-2
-
-7
-
-400.21
-4 Dispositions transitoires et finales
-Art. 14
-
-Droit transitoire
-
-Les décisions de formation continue conclues avant l’entrée en vigueur du
-présent règlement conservent leur validité et demeurent soumises aux dispositions en vigueur au moment de l’autorisation de la formation.
-1
-
-Art. 15
-
-Abrogation du droit antérieur
-
-Avec l'entrée en vigueur du présent règlement, les directives concernant le
-subventionnement des activités de formation continue des enseignants et la
-rétribution des intervenants dans le cadre de la formation continue des enseignants participant à un cours en établissement du 3 décembre 2014 et
-les décisions antérieures relatives à la formation continue sont abrogées,
-sous réserve de celles prévues à l’article 14 du présent règlement.
-1
-
-8
-
-400.21
-
-Tableau des modifications par date de décision
-Adoption
-22.05.2024
-
-Entrée en vigueur
-01.08.2024
-
-Elément
-Acte législatif
-
-Modification
-première version
-
-Source publication
-RO/AGS 2024-056
-
-9
-
-400.21
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-
-10
-
-Adoption
-22.05.2024
-
-Entrée en vigueur
-01.08.2024
-
-Modification
-première version
-
-Source publication
-RO/AGS 2024-056
+[^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.

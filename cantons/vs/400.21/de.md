@@ -3,476 +3,235 @@ jurisdiction: "VS"
 number: "400.21"
 title: "Reglement über die Subventionierung der individuellen Weiterbildung des Lehrpersonals der obligatorischen Schulzeit und der allgemeinbildenden Sekundarstufe II"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/244939/de"
+version: "2026-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.21/versions/3630/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34739"
-format: "pdf"
+format: "lexwork"
 ---
 
 400.21
 
-Reglement
-über die Subventionierung der individuellen
-Weiterbildung des Lehrpersonals der
-obligatorischen Schulzeit und der
-allgemeinbildenden Sekundarstufe II
+Reglement<br>über die Subventionierung der individuellen Weiterbildung des Lehrpersonals der obligatorischen Schulzeit und der allgemeinbildenden Sekundarstufe II
+
 (RSubIWL)
-vom 22.05.2024 (Stand 01.08.2024)
+
+vom 22.05.2024 (Stand 01.08.2026)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen Artikel 57 Absatz 1 der Kantonsverfassung;
-eingesehen das Bundesgesetz über die Weiterbildung vom 20. Juni 2014
-(WeBiG);
+
+eingesehen das Bundesgesetz über die Weiterbildung vom 20. Juni 2014 (WeBiG);
+
 eingesehen das Weiterbildungsgesetz vom 13. März 2020 (WBG);
-eingesehen Artikel 55 Absatz 2 Buchstaben b und c des Gesetzes über das
-Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und
-Berufsfachschule vom 14. September 2011 (GPOS);
+
+eingesehen Artikel 55 Absatz 2 Buchstaben b und c des Gesetzes über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 14. September 2011 (GPOS);
+
 eingesehen Artikel 22 Absatz 1 Buchstabe c des Gesetzes über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 14. September 2011 (GBOS);
-eingesehen Artikel 24 der Verordnung über das Personal der obligatorischen
-Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 20.
-Juni 2012 (VPOS);
+
+eingesehen Artikel 24 der Verordnung über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 20. Juni 2012 (VPOS);
+
 eingesehen Artikel 1 Absatz 2 des Spesenreglements vom 24. Juni 2010;
+
 auf Antrag des für die Bildung zuständigen Departements;
-verordnet 1):
 
-Im vorliegenden Reglement gilt jede Bezeichnung der Person, Status oder der Funktion in gleicher Weise für Mann und Frau.
-* Änderungstabellen am Schluss des Erlasses
-1)
+verordnet [^1]:
 
-1
+# 1 Allgemeine Bestimmungen
 
-400.21
-1 Allgemeine Bestimmungen
-Art. 1
+###### Art. 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Das vorliegende Reglement legt die Subventionierung der individuellen Weiterbildung für Lehrpersonen der obligatorischen Schulzeit, der allgemeinbildenden Sekundarstufe II sowie für Personen mit Lehrerstatus (einschliesslich Inspektoren und pädagogische Berater) (nachfolgend: individuelle Weiterbildung) fest.
 
-Das vorliegende Reglement legt die Subventionierung der individuellen
-Weiterbildung für Lehrpersonen der obligatorischen Schulzeit, der allgemeinbildenden Sekundarstufe II sowie für Personen mit Lehrerstatus (einschliesslich Inspektoren und pädagogische Berater) (nachfolgend: individuelle Weiterbildung) fest.
-1
+<sup>2</sup> Individuelle Weiterbildungskurse werden von privaten Unternehmen und öffentlichen Institutionen angeboten (ausserhalb des Katalogs der Pädagogischen Hochschule Wallis (nachfolgend: PH-VS).
 
-Individuelle Weiterbildungskurse werden von privaten Unternehmen und öffentlichen Institutionen angeboten (ausserhalb des Katalogs der Pädagogischen Hochschule Wallis (nachfolgend: PH-VS).
-2
+<sup>3</sup> Das vorliegende Reglement gilt nicht für Lehrpersonen, die für eine bestimmte Zeit angestellt sind, sowie für Ausbildungen, die im Katalog der PH-VS angeboten werden.
 
-Das vorliegende Reglement gilt nicht für Lehrpersonen, die für eine bestimmte Zeit angestellt sind, sowie für Ausbildungen, die im Katalog der PHVS angeboten werden.
-3
+<sup>4</sup> Die Weiterbildungen der Schuldirektionen in Bezug auf ihre Führungsfunktion sind durch andere Bestimmungen geregelt.
 
-Die Weiterbildungen der Schuldirektionen in Bezug auf ihre Führungsfunktion sind durch andere Bestimmungen geregelt.
-4
+<sup>5</sup> Die Weiterbildungen der Mitarbeiter des Zentrums ICT-VS in Bezug auf ihre technische Fachkompetenz sind durch anderen Bestimmungen geregelt.
 
-Die Weiterbildungen der Mitarbeiter des Zentrums ICT-VS in Bezug auf ihre technische Fachkompetenz sind durch anderen Bestimmungen geregelt.
-5
+###### Art. 2 Grundsätze
 
-Art. 2
+<sup>1</sup> Die individuelle Weiterbildung ist ein wichtiger Pfeiler der Personalpolitik für Lehrpersonen, um deren Kompetenzen während ihrer gesamten Laufbahn zu unterstützen, zu erhalten und weiterzuentwickeln.
 
-Grundsätze
+<sup>2</sup> Das Lehrpersonal nimmt vorrangig an individuellen Weiterbildungskursen teil, die den Ausbildungsschwerpunkten entsprechen, die von der für das Unterrichtswesen zuständigen Dienststelle festgelegt werden.
 
-Die individuelle Weiterbildung ist ein wichtiger Pfeiler der Personalpolitik für
-Lehrpersonen, um deren Kompetenzen während ihrer gesamten Laufbahn
-zu unterstützen, zu erhalten und weiterzuentwickeln.
-1
+<sup>3</sup> Das Lehrpersonal wählt vorrangig individuelle Weiterbildungskurse, die von Bildungsstätten im Wallis angeboten werden und ausserhalb der Präsenzunterrichtszeit stattfinden.
 
-Das Lehrpersonal nimmt vorrangig an individuellen Weiterbildungskursen
-teil, die den Ausbildungsschwerpunkten entsprechen, die von der für das
-Unterrichtswesen zuständigen Dienststelle festgelegt werden.
-2
+###### Art. 3 Begriffe
 
-Das Lehrpersonal wählt vorrangig individuelle Weiterbildungskurse, die von
-Bildungsstätten im Wallis angeboten werden und ausserhalb der Präsenzunterrichtszeit stattfinden.
-3
+<sup>1</sup> Die individuelle Weiterbildung im Sinne des vorliegenden Reglements deckt sämtliche Aktivitäten ab, die Folgendes fördern:
 
-Art. 3
+- a) Aneignung und Entwicklung der Kompetenzen, die zur Ausführung des Pflichtenhefts der betreffenden Person notwendig sind;
+- b) Entwicklung und Aktualisierung der pädagogischen und didaktischen Kompetenzen, die den Aufgaben der Institution entsprechen;
+- c) Erwerb und Entwicklung von Kompetenzen und Qualifikationen, die unmittelbar mit den aktuellen und künftigen beruflichen Anforderungen zusammenhängen.
 
-Begriffe
+<sup>2</sup> Als individuelle Weiterbildung (in Form von Präsenz- oder Fernunterricht) gelten:
 
-Die individuelle Weiterbildung im Sinne des vorliegenden Reglements
-deckt sämtliche Aktivitäten ab, die Folgendes fördern:
-1
+- a) Weiterbildungskurse mit Bescheinigung;
+- b) Ausbildungen, bei denen ein anerkanntes Certificate of Advanced Studies (nachfolgend: CAS) ausgestellt wird (max. 15 ECTS-Punkte);
+- c) Sprachaufenthalte;
+- d) internationale Sprachzertifikate.
 
-a)
+<sup>3</sup> Die Behandlung von Sonderfällen wird von der für das Unterrichtswesen und der für das Hochschulwesen zuständigen Dienststellen geprüft.
 
-2
+###### Art. 4 Verantwortlichkeiten
 
-Aneignung und Entwicklung der Kompetenzen, die zur Ausführung des
-Pflichtenhefts der betreffenden Person notwendig sind;
+<sup>1</sup> Das Lehrpersonal ist verpflichtet, sich regelmässig weiterzubilden, wie es in seinem Pflichtenheft vorgeschrieben und festgelegt ist. Es reicht Weiterbildungsgesuche ein.
 
-400.21
-b)
-c)
+<sup>2</sup> Die Schuldirektionen ermutigen das Lehrpersonal zur individuellen Weiterbildung und unterstützen es dabei.
 
-Entwicklung und Aktualisierung der pädagogischen und didaktischen
-Kompetenzen, die den Aufgaben der Institution entsprechen;
-Erwerb und Entwicklung von Kompetenzen und Qualifikationen, die
-unmittelbar mit den aktuellen und künftigen beruflichen Anforderungen
-zusammenhängen.
+<sup>3</sup> Die Koordination und Überwachung der Umsetzung der individuellen Weiterbildung ist Teil des Führungsprozesses, bei dem die Schuldirektionen und die für das Unterrichtswesen zuständige Dienststelle eine Vormeinung abgeben.
 
-Als individuelle Weiterbildung (in Form von Präsenz- oder Fernunterricht)
-gelten:
-2
+<sup>4</sup> Die für das Hochschulwesen zuständige Dienststelle entscheidet über die Kostenübernahme.
 
-a)
-b)
-c)
-d)
+<sup>5</sup> Im Rahmen ihrer Tätigkeiten ist die für Hochschulen zuständige Dienststelle berechtigt, Personendaten zu verarbeiten. \*
 
-Weiterbildungskurse mit Bescheinigung;
-Ausbildungen, bei denen ein anerkanntes Certificate of Advanced Studies (nachfolgend: CAS) ausgestellt wird (max. 15 ECTS-Punkte);
-Sprachaufenthalte;
-internationale Sprachzertifikate.
+###### Art. 5 Bedarf an individueller Weiterbildung
 
-Die Behandlung von Sonderfällen wird von der für das Unterrichtswesen
-und der für das Hochschulwesen zuständigen Dienststellen geprüft.
-3
+<sup>1</sup> Die Lehrperson und ihre Schuldirektion analysieren den Bedarf an individueller Weiterbildung und legen diesen gemeinsam fest.
 
-Art. 4
+<sup>2</sup> Entsprechend den festgelegten Prioritäten und den verfügbaren Budgetmitteln beurteilen die für das Unterrichtswesen und die für das Hochschulwesen zuständigen Dienststellen die Gesuche, die einem Ausbildungsbedarf entsprechen. Dieser Ausbildungsbedarf wurde eruiert von:
 
-Verantwortlichkeiten
+- a) der Lehrperson und/oder ihrer Schuldirektion;
+- b) der für das Unterrichtswesen zuständigen Dienststelle.
 
-Das Lehrpersonal ist verpflichtet, sich regelmässig weiterzubilden, wie es
-in seinem Pflichtenheft vorgeschrieben und festgelegt ist. Es reicht Weiterbildungsgesuche ein.
-1
+# 2 Kosten der individuellen Weiterbildung
 
-Die Schuldirektionen ermutigen das Lehrpersonal zur individuellen Weiterbildung und unterstützen es dabei.
-2
-
-Die Koordination und Überwachung der Umsetzung der individuellen Weiterbildung ist Teil des Führungsprozesses, bei dem die Schuldirektionen und
-die für das Unterrichtswesen zuständige Dienststelle eine Vormeinung abgeben.
-3
+###### Art. 6 Finanzierung
 
-Die für das Hochschulwesen zuständige Dienststelle entscheidet über die
-Kostenübernahme.
-4
+<sup>1</sup> Unter Vorbehalt der verfügbaren Budgetmittel der für das Hochschulwesen zuständigen Dienststelle werden Gesuche für individuelle Weiterbildungen des Lehrpersonals, die Artikel 3 entsprechen, finanziell unterstützt.
 
-Art. 5
+###### Art. 7 Genehmigung und Subventionierung
 
-Bedarf an individueller Weiterbildung
+<sup>1</sup> Für jede Teilnahme an einer individuellen Weiterbildung, unabhängig von ihrer Dauer und den Kosten, ist eine vorgängige Genehmigung erforderlich. Die vorgängige Genehmigung der für das Hochschulwesen zuständigen Dienststelle wird vor Beginn der Ausbildung in der Webanwendung erteilt, die der Verwaltung der individuellen Weiterbildungsgesuche gewidmet ist und in der digitalen Arbeitsumgebung der Lehrpersonen zur Verfügung steht. Ausnahmesituationen für eine nachträgliche Genehmigung bleiben vorbehalten.
 
-Die Lehrperson und ihre Schuldirektion analysieren den Bedarf an individueller Weiterbildung und legen diesen gemeinsam fest.
-1
+<sup>2</sup> Für Ausbildungen, die zu einem CAS führen, muss die vorgängige Genehmigung eingeholt werden, bevor die Anmeldeunterlagen eingereicht werden. Eine von der für das Hochschulwesen zuständigen Dienststelle ausgestellte Ausbildungsvereinbarung ist obligatorisch. Die Kumulierung von Ausbildungen, die zu einem CAS führen, im Hinblick auf die Erlangung eines Diploma of Advanced Studies (DAS) oder eines Master of Advanced Studies (MAS), wird grundsätzlich abgelehnt.
 
-Entsprechend den festgelegten Prioritäten und den verfügbaren Budgetmitteln beurteilen die für das Unterrichtswesen und die für das Hochschulwesen
-zuständigen Dienststellen die Gesuche, die einem Ausbildungsbedarf entsprechen. Dieser Ausbildungsbedarf wurde eruiert von:
-2
+<sup>3</sup> Die Lehrperson muss über eine positive Vormeinung ihrer Schuldirektion und der für das Unterrichtswesen zuständigen Dienststelle verfügen. Die Vormeinung der für das Unterrichtswesen zuständigen Dienststelle fällt positiv aus, wenn die geplante Weiterbildung:
 
-a)
+- a) von der Schuldirektion oder dem Inspektor oder dem pädagogischen Berater verlangt wird;
+- b) in direktem Zusammenhang mit den unterrichteten Fächern und dem Fachlehrplan steht, oder
+- c) wenn die Schuldirektion angibt, dass diese Ausbildung zur erfolgreichen Erfüllung der Aufgaben der Institution beiträgt.
 
-der Lehrperson und/oder ihrer Schuldirektion;
-3
-
-400.21
-b)
+<sup>4</sup> Für den Bezug der Subventionierung müssen spätestens innerhalb eines Quartals nach Abschluss der Ausbildung (Datum der Kursbescheinigung) die folgenden Unterlagen eingereicht werden:
 
-der für das Unterrichtswesen zuständigen Dienststelle.
-
-2 Kosten der individuellen Weiterbildung
-Art. 6
-
-Finanzierung
+- a) Zahlungsnachweis für die Kurseinschreibung;
+- b) Kopie der Rechnung;
+- c) Bescheinigung über die Teilnahme am Kurs;
+- d) Belege für öffentliche Verkehrsmittel für Ausbildungen, die ausserhalb des Kantons stattfinden;
+- e) IBAN oder vollständige Bankverbindung für die Überweisung;
+- f) online verfügbarer Bewertungsfragebogen.
 
-Unter Vorbehalt der verfügbaren Budgetmittel der für das Hochschulwesen
-zuständigen Dienststelle werden Gesuche für individuelle Weiterbildungen
-des Lehrpersonals, die Artikel 3 entsprechen, finanziell unterstützt.
-1
+###### Art. 8 Kosten für individuelle Weiterbildungen
 
-Art. 7
+<sup>1</sup> Die für das Hochschulwesen zuständige Dienststelle kann gemäss den nachstehenden Absätzen die folgenden Kosten im Zusammenhang mit individuellen Weiterbildungen übernehmen:
 
-Genehmigung und Subventionierung
+- a) Einschreibegebühren;
+- b) Prüfungsgebühren;
+- c) Spesen für Reisen ausserhalb des Kantons, die im Zusammenhang mit der Weiterbildung stehen.
 
-Für jede Teilnahme an einer individuellen Weiterbildung, unabhängig von
-ihrer Dauer und den Kosten, ist eine vorgängige Genehmigung erforderlich.
-Die vorgängige Genehmigung der für das Hochschulwesen zuständigen
-Dienststelle wird vor Beginn der Ausbildung in der Webanwendung erteilt,
-die der Verwaltung der individuellen Weiterbildungsgesuche gewidmet ist
-und in der digitalen Arbeitsumgebung der Lehrpersonen zur Verfügung
-steht. Ausnahmesituationen für eine nachträgliche Genehmigung bleiben
-vorbehalten.
-1
+<sup>2</sup> Unter Vorbehalt der verfügbaren Budgetmittel beteiligt sich der Kanton an den Einschreibegebühren höchstens wie folgt:
 
-Für Ausbildungen, die zu einem CAS führen, muss die vorgängige Genehmigung eingeholt werden, bevor die Anmeldeunterlagen eingereicht werden.
-Eine von der für das Hochschulwesen zuständigen Dienststelle ausgestellte
-Ausbildungsvereinbarung ist obligatorisch. Die Kumulierung von Ausbildungen, die zu einem CAS führen, im Hinblick auf die Erlangung eines Diploma
-of Advanced Studies (DAS) oder eines Master of Advanced Studies (MAS),
-wird grundsätzlich abgelehnt.
-2
+- a) ein Ausbildungstag
+- b) 2 Ausbildungstage
+- c) 3 Ausbildungstage
+- d) 4 Ausbildungstage
+- e) 5 oder mehr Ausbildungstage
 
-Die Lehrperson muss über eine positive Vormeinung ihrer Schuldirektion
-und der für das Unterrichtswesen zuständigen Dienststelle verfügen. Die
-Vormeinung der für das Unterrichtswesen zuständigen Dienststelle fällt positiv aus, wenn die geplante Weiterbildung:
-3
+<sup>3</sup> Ein Pauschalbetrag für die Teilnahme an Sprachaufenthalten in der zweiten Amtssprache oder einer anderen vom Lehrpersonal unterrichteten Sprache wird wie folgt berechnet:
 
-a)
-b)
-c)
+- a) eine Ausbildungswoche
+- b) 2 Ausbildungswochen
+- c) 3 oder mehr Ausbildungswochen
 
-4
+<sup>4</sup> Die Rückerstattung von internationalen Sprachzertifikaten in der 2. und 3. Sprache (internationales Zertifikat mindestens auf Niveau B2 bzw. C1/C2) erfolgt nach den effektiven Kosten, jedoch höchstens bis zu einem Betrag von 450 Franken.
 
-von der Schuldirektion oder dem Inspektor oder dem pädagogischen
-Berater verlangt wird;
-in direktem Zusammenhang mit den unterrichteten Fächern und dem
-Fachlehrplan steht, oder
-wenn die Schuldirektion angibt, dass diese Ausbildung zur erfolgreichen Erfüllung der Aufgaben der Institution beiträgt.
+<sup>5</sup> Bei Ausbildungen, die zu einem CAS führen, werden je nach Prioritätensetzung und verfügbaren Budgetmitteln höchstens 50 Prozent der Einschreibegebühren vom Arbeitgeber übernommen.
 
-400.21
-Für den Bezug der Subventionierung müssen spätestens innerhalb eines
-Quartals nach Abschluss der Ausbildung (Datum der Kursbescheinigung)
-die folgenden Unterlagen eingereicht werden:
-4
+<sup>6</sup> Die Übernahme eines CAS zu mehr als 50 Prozent erfordert einen Staatsratsentscheid.
 
-a)
-b)
-c)
-d)
-e)
-f)
+###### Art. 9 Reisespesen und Tagespauschalen
 
-Zahlungsnachweis für die Kurseinschreibung;
-Kopie der Rechnung;
-Bescheinigung über die Teilnahme am Kurs;
-Belege für öffentliche Verkehrsmittel für Ausbildungen, die ausserhalb
-des Kantons stattfinden;
-IBAN oder vollständige Bankverbindung für die Überweisung;
-online verfügbarer Bewertungsfragebogen.
+<sup>1</sup> Bei ausserkantonalen Kursen beteiligt sich der Kanton an den Reisespesen höchstens in der Höhe der Kosten eines Fahrausweises der 1. Klasse (Hin- und Rückfahrt) zwischen Arbeits- und Kursort oder zwischen Wohn- und Kursort, falls dieser näher liegt. Dabei gilt:
 
-Art. 8
+- a) bei einzelnen Kurstagen: Die Anzahl der zugelassenen Reisen (Hin- und Rückfahrt) entspricht der Anzahl Kurstage (maximal 5 Reisen).
+- b) bei aufeinanderfolgenden Kurstagen: Für die gesamte Kursdauer ist nur eine Reise (Hin- und Rückfahrt) zugelassen.
+- c) die Kosten für Auslandreisen werden bis zu einem Höchstbetrag von 300 Franken übernommen.
 
-Kosten für individuelle Weiterbildungen
+<sup>2</sup> Bei Ausbildungen, die zu einem CAS führen, werden die effektiven Kosten für Reisen ausserhalb des Kantons bis zu einem Höchstbetrag von 800 Franken übernommen.
 
-Die für das Hochschulwesen zuständige Dienststelle kann gemäss den
-nachstehenden Absätzen die folgenden Kosten im Zusammenhang mit individuellen Weiterbildungen übernehmen:
-1
+<sup>3</sup> Die Tagespauschalen (für Mahlzeiten, Hotel, Material) betragen:
 
-a)
-b)
-c)
+- a) 60 Franken pro Tag (ab 2 aufeinanderfolgenden Kurstagen, höchstens 5 Tage pro Kurs, d.h. 300 Franken);
+- b) einzelne Kurstage geben keinen Anspruch auf Entschädigung;
+- c) für Ausbildungen, die zu einem CAS führen, Sprachaufenthalte sowie Fernlehrgänge wird keine Tagespauschale gewährt.
 
-Einschreibegebühren;
-Prüfungsgebühren;
-Spesen für Reisen ausserhalb des Kantons, die im Zusammenhang
-mit der Weiterbildung stehen.
+<sup>4</sup> Sonderfälle bleiben vorbehalten und sind Gegenstand eines Entscheids des Chefs der für das Hochschulwesen zuständigen Dienststelle.
 
-Unter Vorbehalt der verfügbaren Budgetmittel beteiligt sich der Kanton an
-den Einschreibegebühren höchstens wie folgt:
-2
+# 3 Ausbildungsvereinbarung und Rückerstattungspflicht
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 10 Grundsätze
 
-ein Ausbildungstag
-2 Ausbildungstage
-3 Ausbildungstage
-4 Ausbildungstage
-5 oder mehr Ausbildungstage
+<sup>1</sup> Für Ausbildungen, die zu einem CAS führen, muss vor Beginn der Ausbildung eine Ausbildungsvereinbarung zwischen der Lehrperson und der für das Unterrichtswesen zuständigen Dienststelle unterzeichnet werden, die dafür verantwortlich ist, die weitere Lehrtätigkeit der Lehrperson zu überprüfen.
 
-Fr. 250.Fr. 350.Fr. 400.Fr. 475.Fr. 550.-
+<sup>2</sup> Mit der Unterzeichnung dieser Vereinbarung verpflichtet sich die Lehrperson, während einer festgelegten Dauer beim Arbeitgeber zu verbleiben (Verpflichtungszeit).
 
-Ein Pauschalbetrag für die Teilnahme an Sprachaufenthalten in der zweiten Amtssprache oder einer anderen vom Lehrpersonal unterrichteten Sprache wird wie folgt berechnet:
-3
+<sup>3</sup> Verlässt die Lehrperson während der Verpflichtungszeit den Arbeitgeber, muss sie gemäss Artikel 11 des vorliegenden Reglements die Kostenbeteiligung, die ihr vom Arbeitgeber gewährt wurde, zurückerstatten.
 
-a)
-b)
-c)
+<sup>4</sup> Für den Bezug der Subventionierung müssen spätestens innerhalb eines Quartals nach Abschluss der Ausbildung (Datum des CAS) die unter Artikel 7 genannten Unterlagen eingereicht werden.
 
-eine Ausbildungswoche
-2 Ausbildungswochen
-3 oder mehr Ausbildungswochen
+###### Art. 11 Rückerstattung
 
-Fr. 500.Fr. 1'000.Fr. 1'500.-
+<sup>1</sup> Bei Beendigung des Dienstverhältnisses (Kündigung, Entlassung) innerhalb von 3 Jahren nach Abschluss der vereinbarungspflichtigen Ausbildung sind die Ausbildungskosten pro rata temporis wie folgt zurückzuerstatten:
 
-5
+- a) Austritt innerhalb des 1. Monats nach Ende der Ausbildung: 36/36 (die gesamten Kosten müssen zurückerstattet werden);
+- b) Austritt im 2. Monat nach Ende der Ausbildung: 35/36;
+- c) Austritt im 3. Monat nach Ende des Ausbildung: 34/36, usw.
 
-400.21
-Die Rückerstattung von internationalen Sprachzertifikaten in der 2. und 3.
-Sprache (internationales Zertifikat mindestens auf Niveau B2 bzw. C1/C2)
-erfolgt nach den effektiven Kosten, jedoch höchstens bis zu einem Betrag
-von 450 Franken.
-4
+<sup>2</sup> Bei Beendigung des Dienstverhältnisses informiert die für das Unterrichtswesen zuständige Dienststelle die für das Hochschulwesen zuständige Dienststelle, die für die Beantragung der Rückerstattung verantwortlich ist.
 
-Bei Ausbildungen, die zu einem CAS führen, werden je nach Prioritätensetzung und verfügbaren Budgetmitteln höchstens 50 Prozent der Einschreibegebühren vom Arbeitgeber übernommen.
-5
+###### Art. 12 Beginn der Verpflichtungszeit
 
-Die Übernahme eines CAS zu mehr als 50 Prozent erfordert einen Staatsratsentscheid.
-6
+<sup>1</sup> Die Verpflichtungszeit beginnt mit dem Ende der Weiterbildung, d. h. mit dem Erhalt des Zertifikats oder, im Falle eines Abbruchs, mit dem letzten besuchten Ausbildungstag.
 
-Art. 9
+<sup>2</sup> Eine Weiterbildung, die aus mehreren Teilmodulen besteht, gilt als eine einzige Weiterbildung.
 
-Reisespesen und Tagespauschalen
+###### Art. 13 Verzicht auf Rückerstattung
 
-Bei ausserkantonalen Kursen beteiligt sich der Kanton an den Reisespesen höchstens in der Höhe der Kosten eines Fahrausweises der 1. Klasse
-(Hin- und Rückfahrt) zwischen Arbeits- und Kursort oder zwischen Wohnund Kursort, falls dieser näher liegt. Dabei gilt:
-1
+<sup>1</sup> Die zuständige Behörde kann ausnahmsweise aus wichtigen Gründen auf die Rückerstattung ganz oder teilweise verzichten. Als wichtige Gründe gelten namentlich:
 
-a)
-b)
-c)
+- a) schwerer Unfall oder schwere Krankheit von längerer Dauer;
+- b) Mutterschaft oder Adoption;
+- c) unverschuldete Auflösung des Arbeitsverhältnisses.
 
-bei einzelnen Kurstagen: Die Anzahl der zugelassenen Reisen (Hinund Rückfahrt) entspricht der Anzahl Kurstage (maximal 5 Reisen).
-bei aufeinanderfolgenden Kurstagen: Für die gesamte Kursdauer ist
-nur eine Reise (Hin- und Rückfahrt) zugelassen.
-die Kosten für Auslandreisen werden bis zu einem Höchstbetrag von
-300 Franken übernommen.
+<sup>2</sup> Die für das Unterrichtswesen zuständige Dienststelle hat die alleinige Zuständigkeit, über die Entbindung von der Weiterbildungsvereinbarung und der damit verbundenen Kostenrückerstattungspflicht zu entscheiden.
 
-Bei Ausbildungen, die zu einem CAS führen, werden die effektiven Kosten
-für Reisen ausserhalb des Kantons bis zu einem Höchstbetrag von 800
-Franken übernommen.
-2
+# 4 Übergangs- und Schlussbestimmungen
 
-3
+###### Art. 14 Übergangsrecht
 
-Die Tagespauschalen (für Mahlzeiten, Hotel, Material) betragen:
+<sup>1</sup> Weiterbildungsentscheide, die vor Inkrafttreten des vorliegenden Reglements gefällt wurden, behalten ihre Gültigkeit und unterliegen weiterhin den Bestimmungen, die zum Zeitpunkt der Genehmigung der Weiterbildung galten.
 
-a)
-b)
-c)
+###### Art. 15 Aufhebung des bisherigen Rechts
 
-60 Franken pro Tag (ab 2 aufeinanderfolgenden Kurstagen, höchstens
-5 Tage pro Kurs, d.h. 300 Franken);
-einzelne Kurstage geben keinen Anspruch auf Entschädigung;
-für Ausbildungen, die zu einem CAS führen, Sprachaufenthalte sowie
-Fernlehrgänge wird keine Tagespauschale gewährt.
+<sup>1</sup> Mit Inkrafttreten des vorliegenden Reglements werden die Weisungen über die Finanzierung der Weiterbildungen von Lehrpersonen und die Entschädigung von Referenten bei schulinternen Weiterbildungskursen für Lehrpersonen vom 3. Dezember 2014 sowie frühere Entscheide zur Weiterbildung vorbehaltlich der in Artikel 14 des vorliegenden Reglements vorgesehenen Entscheide aufgehoben.
 
-Sonderfälle bleiben vorbehalten und sind Gegenstand eines Entscheids
-des Chefs der für das Hochschulwesen zuständigen Dienststelle.
-4
+CSW RO/AGS 2024-056
 
-6
+# Änderungstabelle - Nach Beschluss
 
-400.21
-3 Ausbildungsvereinbarung und Rückerstattungspflicht
-Art. 10
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 22.05.2024 | 01.08.2024 | Erlass | Erstfassung | RO/AGS 2024-056 |
+| 24.06.2026 | 01.08.2026 | Art. 4 Abs. 5 | eingefügt | RO/AGS 2026-079 |
 
-Grundsätze
+# Änderungstabelle - Nach Artikel
 
-Für Ausbildungen, die zu einem CAS führen, muss vor Beginn der Ausbildung eine Ausbildungsvereinbarung zwischen der Lehrperson und der für
-das Unterrichtswesen zuständigen Dienststelle unterzeichnet werden, die
-dafür verantwortlich ist, die weitere Lehrtätigkeit der Lehrperson zu überprüfen.
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 22.05.2024 | 01.08.2024 | Erstfassung | RO/AGS 2024-056 |
+| Art. 4 Abs. 5 | 24.06.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-079 |
 
-Mit der Unterzeichnung dieser Vereinbarung verpflichtet sich die Lehrperson, während einer festgelegten Dauer beim Arbeitgeber zu verbleiben (Verpflichtungszeit).
-2
-
-Verlässt die Lehrperson während der Verpflichtungszeit den Arbeitgeber,
-muss sie gemäss Artikel 11 des vorliegenden Reglements die Kostenbeteiligung, die ihr vom Arbeitgeber gewährt wurde, zurückerstatten.
-3
-
-Für den Bezug der Subventionierung müssen spätestens innerhalb eines
-Quartals nach Abschluss der Ausbildung (Datum des CAS) die unter Artikel
-7 genannten Unterlagen eingereicht werden.
-4
-
-Art. 11
-
-Rückerstattung
-
-Bei Beendigung des Dienstverhältnisses (Kündigung, Entlassung) innerhalb von 3 Jahren nach Abschluss der vereinbarungspflichtigen Ausbildung
-sind die Ausbildungskosten pro rata temporis wie folgt zurückzuerstatten:
-1
-
-a)
-b)
-c)
-
-Austritt innerhalb des 1. Monats nach Ende der Ausbildung: 36/36 (die
-gesamten Kosten müssen zurückerstattet werden);
-Austritt im 2. Monat nach Ende der Ausbildung: 35/36;
-Austritt im 3. Monat nach Ende des Ausbildung: 34/36, usw.
-
-Bei Beendigung des Dienstverhältnisses informiert die für das Unterrichtswesen zuständige Dienststelle die für das Hochschulwesen zuständige
-Dienststelle, die für die Beantragung der Rückerstattung verantwortlich ist.
-2
-
-Art. 12
-
-Beginn der Verpflichtungszeit
-
-Die Verpflichtungszeit beginnt mit dem Ende der Weiterbildung, d. h. mit
-dem Erhalt des Zertifikats oder, im Falle eines Abbruchs, mit dem letzten besuchten Ausbildungstag.
-1
-
-Eine Weiterbildung, die aus mehreren Teilmodulen besteht, gilt als eine
-einzige Weiterbildung.
-2
-
-7
-
-400.21
-Art. 13
-
-Verzicht auf Rückerstattung
-
-Die zuständige Behörde kann ausnahmsweise aus wichtigen Gründen auf
-die Rückerstattung ganz oder teilweise verzichten. Als wichtige Gründe gelten namentlich:
-1
-
-a)
-b)
-c)
-
-schwerer Unfall oder schwere Krankheit von längerer Dauer;
-Mutterschaft oder Adoption;
-unverschuldete Auflösung des Arbeitsverhältnisses.
-
-Die für das Unterrichtswesen zuständige Dienststelle hat die alleinige Zuständigkeit, über die Entbindung von der Weiterbildungsvereinbarung und
-der damit verbundenen Kostenrückerstattungspflicht zu entscheiden.
-2
-
-4 Übergangs- und Schlussbestimmungen
-Art. 14
-
-Übergangsrecht
-
-Weiterbildungsentscheide, die vor Inkrafttreten des vorliegenden Reglements gefällt wurden, behalten ihre Gültigkeit und unterliegen weiterhin den
-Bestimmungen, die zum Zeitpunkt der Genehmigung der Weiterbildung galten.
-1
-
-Art. 15
-
-Aufhebung des bisherigen Rechts
-
-Mit Inkrafttreten des vorliegenden Reglements werden die Weisungen über
-die Finanzierung der Weiterbildungen von Lehrpersonen und die Entschädigung von Referenten bei schulinternen Weiterbildungskursen für Lehrpersonen vom 3. Dezember 2014 sowie frühere Entscheide zur Weiterbildung vorbehaltlich der in Artikel 14 des vorliegenden Reglements vorgesehenen Entscheide aufgehoben.
-1
-
-8
-
-400.21
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-22.05.2024
-
-Inkrafttreten
-01.08.2024
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2024-056
-
-9
-
-400.21
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-10
-
-Beschluss
-22.05.2024
-
-Inkrafttreten
-01.08.2024
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2024-056
+[^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, Status oder der Funktion in gleicher Weise für Mann und Frau.
