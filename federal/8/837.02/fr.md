@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20260101-fr-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20260801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assurance-chômage obligatoire et l’indemnité en cas d�
 
 (Ordonnance sur l’assurance-chômage, OACI)
 
-du 31 août 1983 (État le 1<sup>er</sup> janvier 2026)
+du 31 août 1983 (État le 1<sup>er</sup> août 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1969,7 +1969,7 @@ Annexe
 [^183]: Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
 [^184]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 [^185]: Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
-[^186]: Introduit par le ch. I de l’O du 11 fév. 2009 (RO 2009 1027). Nouvelle teneur selon le ch. I de l’O du 8 oct. 2025, en vigueur du 1er nov. 2025 au 31 juil. 2026 (RO 2025 617).
+[^186]: Introduit par le ch. I de l’O du 11 fév. 2009 (RO 2009 1027). Nouvelle teneur selon le ch. I de l’O du 27 mai 2026, en vigueur du 1er août 2026 au 31 janv. 2027 (RO 2026 258).
 [^187]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 [^188]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
 [^189]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
