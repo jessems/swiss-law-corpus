@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2024-03-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/172.101/versions/1809/show_as_json"
+version: "2026-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/172.101/versions/2089/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation der kantonalen Verwaltung
 
 (Organisationsverordnung)
 
-Vom 06.05.1986 (Stand 01.03.2024)
+Vom 06.05.1986 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -56,10 +56,10 @@ beschliesst:
 - d) \* Gesundheitsamt (mit Kantonsärztlichem Dienst)
 - e)–f) \* …
 - g) Sozialamt
-- h) Sozialversicherungsamt
+- h) \* …
 - i) \* KSD
 
-<sup>3</sup> Ausserdem werden dem Departement des Innern die selbständigen Anstalten der Sozialversicherungen und die Spitäler Schaffhausen zugeordnet. \*
+<sup>3</sup> Ausserdem werden dem Departement des Innern die selbständige Sozialversicherungsanstalt Schaffhausen und die Spitäler Schaffhausen zugeordnet. \*
 
 ###### § 2 \* Erziehungsdepartement
 
@@ -322,6 +322,8 @@ Abl. 1986, S. 435
 | 29.03.2022 | 01.04.2022 | § 4 Abs. 1, g) | geändert | Abl. 2022, S. 619 |
 | 13.02.2024 | 01.03.2024 | § 2 Abs. 2, a) | geändert | Abl. 16.02.2024, S. 11 |
 | 13.02.2024 | 01.03.2024 | § 2 Abs. 2, g) | geändert | Abl. 16.02.2024, S. 11 |
+| 28.04.2026 | 01.08.2026 | § 1 Abs. 2, h) | aufgehoben | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 1 Abs. 3 | geändert | 2026-08 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -341,8 +343,10 @@ Abl. 1986, S. 435
 | § 1 Abs. 2, d) | 19.12.2017 | 01.01.2018 | geändert | Abl. 2017, S. 2054 |
 | § 1 Abs. 2, e) | 20.12.2005 | 01.01.2006 | aufgehoben | Abl. 2005, S. 1785 |
 | § 1 Abs. 2, f) | 18.01.2005 | 01.01.2005 | aufgehoben | Abl. 2005, S. 115 |
+| § 1 Abs. 2, h) | 28.04.2026 | 01.08.2026 | aufgehoben | 2026-08 |
 | § 1 Abs. 2, i) | 25.06.2019 | 01.07.2019 | eingefügt | Abl. 2019, S. 1067 |
 | § 1 Abs. 3 | 20.12.2005 | 01.01.2006 | geändert | Abl. 2005, S. 1785 |
+| § 1 Abs. 3 | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
 | § 2 | 10.07.2007 | 01.01.2008 | totalrevidiert | Abl. 2007, S.1031 |
 | § 2 Abs. 1, o) | 23.09.2008 | 01.01.2009 | geändert | Abl. 2008, S. 1354 |
 | § 2 Abs. 1, q) | 10.01.2017 | 01.01.2017 | geändert | Abl. 2017, S. 58 |
