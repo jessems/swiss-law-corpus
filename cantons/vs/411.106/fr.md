@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "411.106"
 title: "Verordnung über die Beurteilung der Leistungen der Schülerinnen und Schüler der obligatorischen Schulzeit"
 lang: "fr"
-version: "2015-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.106/versions/1724/show_as_json"
+version: "2026-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.106/versions/3610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19087"
 format: "lexwork"
 ---
 
 411.106
 
-Ordonnance<br>relative à l'évaluation du travail des élèves à l'école obligatoire
+Ordonnance<br>relative à l'évaluation du travail des élèves à l'école obligatoire \*
 
-du 17.06.2015 (état 01.08.2015)
+(OÉval)
+
+du 17.06.2015 (état 01.08.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -269,7 +271,9 @@ ordonne:[^1]
 
 ###### Art. 28 Double échec
 
-<sup>1</sup> En cas d'un deuxième échec, un passage au degré supérieur avec des mesures particulières telles que définies aux articles 32 à 35 de la présente ordonnance est proposé par le directeur et décidé par l'inspecteur.
+<sup>1</sup> En cas d'un deuxième échec, un passage au degré supérieur avec des mesures particulières telles que définies aux articles 32 à 35 de la présente ordonnance est proposé par le directeur. \*
+
+<sup>2</sup> La décision est prise par l'inspecteur. \*
 
 ###### Art. 29 Conditions de passation particulière des épreuves
 
@@ -441,11 +445,17 @@ RCV BO/Abl. 26/2015
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 17.06.2015 | 01.08.2015 | Acte législatif | première version | BO/Abl. 26/2015 |
+| 20.05.2026 | 01.08.2026 | Titre de l'acte législatif | modifié | RO/AGS 2026-067 |
+| 20.05.2026 | 01.08.2026 | Art. 28 al. 1 | modifié | RO/AGS 2026-067 |
+| 20.05.2026 | 01.08.2026 | Art. 28 al. 2 | introduit | RO/AGS 2026-067 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 17.06.2015 | 01.08.2015 | première version | BO/Abl. 26/2015 |
+| Titre de l'acte législatif | 20.05.2026 | 01.08.2026 | modifié | RO/AGS 2026-067 |
+| Art. 28 al. 1 | 20.05.2026 | 01.08.2026 | modifié | RO/AGS 2026-067 |
+| Art. 28 al. 2 | 20.05.2026 | 01.08.2026 | introduit | RO/AGS 2026-067 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
