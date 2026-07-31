@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.515"
 title: "Verordnung über die Integration der ausländischen Bevölkerung"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.515/versions/3873/show_as_json"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.515/versions/3954/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1409"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Integration der ausländischen Bevölkerung
 
 (IntegrationsV)
 
-Vom 14.01.2009 (Stand 01.01.2026)
+Vom 14.01.2009 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -71,43 +71,13 @@ beschliesst:
 
 ###### § 6d \* …
 
-# 2b. Kantonale Beiträge an die Deutschförderung vor dem Kindergarten \*
+# 2b. … \*
 
-###### § 6e \* Beiträge an die Gemeinden
+###### § 6e \* …
 
-<sup>1</sup> Für die jährliche Erhebung der Deutschkenntnisse (Sprachstandserhebung) von Kindern, die im übernächsten Schuljahr in den Kindergarten eintreten, erhalten die Gemeinden Pauschalbeiträge des Kantons.
+###### § 6f \* …
 
-<sup>2</sup> Die Sprachstandserhebungen müssen gemäss Vorgaben des BKS durchgeführt werden. Die Pauschalbeiträge richten sich nach der Einwohnerzahl der Gemeinde:
-
-- a) bis 2'000 Einwohner
-- b) 2'001–5'000 Einwohner
-- c) 5'001–9'000 Einwohner
-- d) ab 9'001 Einwohner
-
-<sup>3</sup> Die Pauschalbeiträge können auch verwendet werden für den Aufbau, die Qualitätssicherung und die Weiterentwicklung von Angeboten der alltagsintegrierten frühen Sprachförderung, insbesondere in Kindertagesstätten und Spielgruppen.
-
-<sup>4</sup> Das Beitragsgesuch ist nach erfolgter Auswertung der Sprachstandserhebungen bis spätestens 30. April beim BKS einzureichen.
-
-###### § 6f \* Datenbearbeitungen
-
-<sup>1</sup> Die zuständigen Stellen der Gemeinden oder beauftragte Dritte erhalten auf Anfrage von der Einwohnerkontrolle folgende Daten von Kindern, die im übernächsten Schuljahr in den Kindergarten eintreten:
-
-- a) Vor- und Nachnamen, Geburtsdatum, Wohnadresse und Nationalität,
-- b) AHV-Nummer gemäss Art. 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^3],
-- c) Vor- und Nachnamen sowie Wohnadressen und Nationalitäten der gesetzlichen Vertretung, soweit diese Daten bei der Einwohnerkontrolle vorhanden sind.
-
-<sup>2</sup> Sie bearbeiten und geben einander diejenigen Personendaten der Kinder bekannt, die für die Durchführung und die Auswertung der Sprachstandserhebungen sowie die Vorbereitung und Durchführung der frühen Sprachförderung notwendig sind.
-
-<sup>3</sup> Die Personendaten werden vor der Weitergabe anonymisiert, soweit es der Bearbeitungszweck erlaubt.
-
-###### § 6g \* Leistungen des BKS
-
-<sup>1</sup> Das BKS erbringt insbesondere folgende Leistungen für die Gemeinden:
-
-- a) Auswertung der Sprachstandserhebungen,
-- b) Bereitstellung von Kommunikationsmitteln für die Gemeinden.
-
-<sup>2</sup> Es kann Dritte durch einen Leistungsvertrag beauftragen.
+###### § 6g \* …
 
 # 3. Migrationskommission
 
@@ -152,7 +122,7 @@ beschliesst:
 
 ###### § 12 Entschädigung
 
-<sup>1</sup> Die Entschädigung der Kommissionsmitglieder richtet sich nach dem Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^4].
+<sup>1</sup> Die Entschädigung der Kommissionsmitglieder richtet sich nach dem Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^3].
 
 # 4. Schlussbestimmung
 
@@ -160,7 +130,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. März 2009 in Kraft.
 
-<sup>2</sup> Die §§ 6a und 6b sowie 6e–6g gelten bis 31. Dezember 2028. \*
+<sup>2</sup> Titel 2a sowie die §§ 6a und 6b betreffend die Finanzierung von Pilotprojekten der Deutschförderung vor dem Kindergarten gelten bis 31. Juli 2027. \*
 
 Aarau, 14. Januar 2009
 
@@ -203,6 +173,11 @@ Dr. Grünenfelder
 | 12.03.2025 | 01.01.2026 | § 6f | eingefügt | 2025/07-01 |
 | 12.03.2025 | 01.01.2026 | § 6g | eingefügt | 2025/07-01 |
 | 12.03.2025 | 01.01.2026 | § 13 Abs. 2 | geändert | 2025/07-01 |
+| 18.02.2026 | 01.08.2026 | Titel 2b. | aufgehoben | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 6e | aufgehoben | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 6f | aufgehoben | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 6g | aufgehoben | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 13 Abs. 2 | geändert | 2026/05-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -224,15 +199,19 @@ Dr. Grünenfelder
 | § 6d | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
 | § 6d | 12.03.2025 | 01.01.2026 | aufgehoben | 2025/07-01 |
 | Titel 2b. | 12.03.2025 | 01.01.2026 | eingefügt | 2025/07-01 |
+| Titel 2b. | 18.02.2026 | 01.08.2026 | aufgehoben | 2026/05-05 |
 | § 6e | 12.03.2025 | 01.01.2026 | eingefügt | 2025/07-01 |
+| § 6e | 18.02.2026 | 01.08.2026 | aufgehoben | 2026/05-05 |
 | § 6f | 12.03.2025 | 01.01.2026 | eingefügt | 2025/07-01 |
+| § 6f | 18.02.2026 | 01.08.2026 | aufgehoben | 2026/05-05 |
 | § 6g | 12.03.2025 | 01.01.2026 | eingefügt | 2025/07-01 |
+| § 6g | 18.02.2026 | 01.08.2026 | aufgehoben | 2026/05-05 |
 | § 8 Abs. 5 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 9 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 13 Abs. 2 | 17.05.2023 | 01.08.2023 | eingefügt | 2023/05-03 |
 | § 13 Abs. 2 | 12.03.2025 | 01.01.2026 | geändert | 2025/07-01 |
+| § 13 Abs. 2 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 
 [^1]: SAR 122.600
 [^2]: SAR 612.300
-[^3]: SR 831.10
-[^4]: SAR 165.170
+[^3]: SAR 165.170
