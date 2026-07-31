@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.11"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2024-05-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.11/versions/3629/show_as_json"
+version: "2026-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.11/versions/3920/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14967"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Mittelschulverordnung
 
 (MSV)
 
-vom 17.03.1981 (Stand 01.05.2024)
+vom 17.03.1981 (Stand 01.08.2026)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -304,9 +304,9 @@ als Verordnung:[^2]
 
 <sup>2</sup> Die Rektorin oder der Rektor kann in Randwochen der unterrichtsfreien Zeit Fortbildungsveranstaltungen anordnen. Sie oder er kündigt diese Arbeitstage rechtzeitig an.
 
-###### Art. 39\* Fortbildungssemester
+###### Art. 39\* Intensivweiterbildung\*
 
-<sup>1</sup> Das Bildungsdepartement kann Hauptlehrpersonen nach dem 15. Laufbahnjahr[^9] und nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule im Kanton ein bezahltes Fortbildungssemester gewähren.
+<sup>1</sup> Das Bildungsdepartement kann Hauptlehrpersonen nach dem 15. und nach dem 25. Laufbahnjahr[^9] sowie nach wenigstens fünfjährigem Unterricht an einer staatlichen Mittelschule im Kanton je eine bezahlte Intensivweiterbildung von 12 Wochen, wovon 10 Wochen in die Unterrichtszeit fallen, gewähren.\*
 
 <sup>2</sup> …
 
@@ -379,6 +379,12 @@ als Verordnung:[^2]
 
 <sup>1</sup> Diese Verordnung wird ab Beginn des Schuljahres 1981/82 angewendet.
 
+###### Art. 50\* Übergangsbestimmung
+
+<sup>1</sup> Das Bildungsdepartement kann Hauptlehrpersonen, die bis zum 31. Juli 2026 das 15. Laufbahnjahr erfüllt und wenigstens fünf Jahre an einer staatlichen Mittelschule im Kanton unterrichtet haben, ein bezahltes Fortbildungssemester gewähren.
+
+<sup>2</sup> Lehrpersonen, die ein Fortbildungssemester bezogen haben, kann keine Intensivweiterbildung gewährt werden.
+
 **Übergangsbestimmung des IV. Nachtrags vom 27. März 2012**[^18]
 
 II.
@@ -428,6 +434,8 @@ nGS 47–70
 | Art. 38 | aufgehoben | 47–69 | 27.03.2012 | *keine Angabe* |
 | Art. 38a | eingefügt | 2015-046 | 24.03.2015 | 01.08.2015 |
 | Art. 39 | geändert | 47–69 | 27.03.2012 | *keine Angabe* |
+| Art. 39 | Artikeltitel geändert | 2026-027 | 23.06.2026 | 01.08.2026 |
+| Art. 39, Abs. 1 | geändert | 2026-027 | 23.06.2026 | 01.08.2026 |
 | Art. 40 | geändert | 47–69 | 27.03.2012 | *keine Angabe* |
 | Art. 41 | geändert | 24–31 | 02.05.1989 | *keine Angabe* |
 | Art. 42 | geändert | 47–69 | 27.03.2012 | *keine Angabe* |
@@ -437,6 +445,7 @@ nGS 47–70
 | Art. 47 | aufgehoben | 42–101 | 30.10.2007 | *keine Angabe* |
 | Gliederungstitel 5<sup>bis</sup>. | eingefügt | 24-31 | 02.05.1989 | *keine Angabe* |
 | Art. 47<sup>bis</sup> | geändert | 35–37 | 06.06.2000 | *keine Angabe* |
+| Art. 50 | eingefügt | 2026-027 | 23.06.2026 | 01.08.2026 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -488,6 +497,9 @@ nGS 47–70
 | 27.03.2012 | *keine Angabe* | Art. 45 | geändert | 47–69 |
 | 24.03.2015 | 01.08.2015 | Art. 38a | eingefügt | 2015-046 |
 | 02.04.2024 | 01.05.2024 | Art. 16<sup>bis</sup> | eingefügt | 2024-010 |
+| 23.06.2026 | 01.08.2026 | Art. 39 | Artikeltitel geändert | 2026-027 |
+| 23.06.2026 | 01.08.2026 | Art. 39, Abs. 1 | geändert | 2026-027 |
+| 23.06.2026 | 01.08.2026 | Art. 50 | eingefügt | 2026-027 |
 
 [^1]: sGS 215.1.
 [^2]: Abgekürzt MSV. nGS 16–19; nGS 44–76. Im Amtlichen Schulblatt veröffentlicht am 15. April 1981, SchBl 1981, 99; in Vollzug ab Beginn des Schuljahres 1981/82.
