@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.411.9"
 title: "Weisung zur externen Nutzung von Räumen und Anlagen der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/414.411.9-115.html"
+version: "2026-08-01"
+source: "https://zh.odat.ch/cc/414.411.9-135.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22124"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -54,7 +54,7 @@ Die Verwaltungsdirektion verweigert die externe Nutzung von Räumen und Anlagen,
 
 <sup>2</sup> Die Schulküche, die Medien- und die Werkräume (einschliesslich Ateliers) werden nur mit einer Zusatzvereinbarung und nach vorheriger Einführung vermietet.
 
-###### § 5[^5] Nutzungsdauer
+###### § 5[^5] Nutzungszeiten
 
 <sup>1</sup> Die Nutzungszeiten gestalten sich in der Regel wie folgt. Verlängerungen sind im Vertrag festzulegen.
 
@@ -73,15 +73,15 @@ Die Verwaltungsdirektion verweigert die externe Nutzung von Räumen und Anlagen,
 
 <sup>5</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor kann die Nutzungszeiten aus betrieblichen Gründen beschränken.
 
-<sup>6</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor kann die Nutzungszeiten analog § 3 Abs. 1 der Weisung zur Allgemeinen Hausordnung der Pädagogischen Hochschule Zürich aufgrund begründeter Anlässe oder aussergewöhnlicher Umstände beschränken.
+<sup>6</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor kann die Nutzungszeiten oder den Zutritt mittels elektronischer Eingangskontrolle analog § 3 Abs. 1 der Weisung zur Allgemeinen Hausordnung der Pädagogischen Hochschule Zürich für bestimmte Personengruppen beschränken.[^6]
 
 ###### § 6 Verpflegung
 
-<sup>1</sup> Das Anbieten von Speisen und Getränken ist der PHZH und den von ihr zugelassenen Cateringunternehmen vorbehalten. Über Ausnahmen entscheidet das Eventmanagement bzw. das Tagungszentrum Schloss Au.[^6]
+<sup>1</sup> Das Anbieten von Speisen und Getränken ist der PHZH und den von ihr zugelassenen Cateringunternehmen vorbehalten. Über Ausnahmen entscheidet das Eventmanagement bzw. das Tagungszentrum Schloss Au.[^7]
 
 <sup>2</sup> Verpflegung darf nur an den dafür vorgesehenen Orten stattfinden. Die Benutzung entsprechender Räumlichkeiten bzw. Flächen wird verrechnet.[^5]
 
-###### § 7[^6] Einhaltung der geltenden Bestimmungen
+###### § 7[^7] Einhaltung der geltenden Bestimmungen
 
 Die Veranstaltenden sind dafür verantwortlich, dass geltende Bestimmungen, Auflagen sowie Anweisungen des Hausdienstes auch von den weiteren Beteiligten (Veranstaltungsteilnehmenden, Gästen, Mitarbeitenden usw.) befolgt werden.
 
@@ -97,11 +97,11 @@ Die Veranstaltenden sind dafür verantwortlich, dass geltende Bestimmungen, Aufl
 
 # C. Nutzungsgesuch und Vertrag
 
-###### § 9[^6] Nutzungsgesuche
+###### § 9[^7] Nutzungsgesuche
 
 Interessentinnen und Interessenten richten ihre Anfrage an das Eventmanagement bzw. das Tagungszentrum Schloss Au. Sie haben den Zweck der Nutzung und die hinter der Veranstaltung stehende Person oder Organisation offenzulegen.
 
-###### § 10[^6] Beurteilung der Nutzungsgesuche
+###### § 10[^7] Beurteilung der Nutzungsgesuche
 
 <sup>1</sup> Das Eventmanagement bzw. das Tagungszentrum Schloss Au entscheidet über die Nutzungsgesuche gemäss dem Raumreservationskonzept der PHZH. Es wird geprüft, ob Gründe für einen Nutzungsausschluss gemäss § 3 vorliegen. Die Nutzung kann mit Auflagen verbunden werden.
 
@@ -117,7 +117,7 @@ Interessentinnen und Interessenten richten ihre Anfrage an das Eventmanagement b
 
 <sup>3</sup> Das Eventmanagement bzw. das Tagungszentrum Schloss Au kann der Veranstalterin oder dem Veranstalter kurzfristig andere als die bestellten Räume oder Anlagen zuweisen, soweit dies zumutbar ist. § 13 bleibt vorbehalten.
 
-###### § 11a[^7] Buchung mittels Online-Applikation für den Campus
+###### § 11a[^8] Buchung mittels Online-Applikation für den Campus
 
 <sup>1</sup> Das Eventmanagement kann Räumlichkeiten am Campus für Online-Buchungen freigeben.
 
@@ -144,15 +144,15 @@ Die Verwaltungsdirektorin oder der Verwaltungsdirektor ist jederzeit berechtigt,
 
 # D. Tarife
 
-###### § 14[^6] Tarifordnung
+###### § 14[^7] Tarifordnung
 
 <sup>1</sup> Die Gebühren für die externe Nutzung von Räumen und Anlagen richten sich nach der Tarifordnung im Anhang dieser Weisung.
 
 <sup>2</sup> Die Preise für das Verpflegungsangebot werden im Campus von den Cateringpartnern und im Tagungszentrum Schloss Au von der Betriebsleitung bzw. den Cateringpartnern festgesetzt.
 
-<sup>3</sup> Eine allfällige Mehrwertsteuer ist in den Tarifen und Preisen inbegriffen.[^8]
+<sup>3</sup> Eine allfällige Mehrwertsteuer ist in den Tarifen und Preisen inbegriffen.[^9]
 
-###### § 15[^9] Ermässigung und Erlass
+###### § 15[^10] Ermässigung und Erlass
 
 <sup>1</sup> Auf begründetes Gesuch hin kann bei Grossveranstaltungen von öffentlich-rechtlichen Institutionen oder privaten Organisationen mit ideeller Zwecksetzung der Tarif ermässigt oder die Nutzungsgebühr erlassen werden, wenn die Durchführung nichtwirtschaftlichen Zielen dient und im strategischen Interesse der PHZH liegt.
 
@@ -160,11 +160,11 @@ Die Verwaltungsdirektorin oder der Verwaltungsdirektor ist jederzeit berechtigt,
 
 <sup>3</sup> Über konkrete Gesuche entscheidet die Verwaltungsdirektorin oder der Verwaltungsdirektor. Gegen ablehnende Entscheide kann innert zehn Tagen Einsprache bei der Hochschulleitung erhoben werden.
 
-<sup>4</sup> Gruppen- und Seminarräume (bis 57 Personen) im Campus werden der Bildungsdirektion des Kantons Zürich, den Zürcher Lehrerinnen- und Lehrerorganisationen, den Zürcher Verbänden der Schulpräsidien und der Schulleiterinnen und -leiter sowie der kantonalen Elternmitwirkungsorganisation für Sitzungen unentgeltlich zur Verfügung gestellt.[^6]
+<sup>4</sup> Gruppen- und Seminarräume (bis 57 Personen) im Campus werden der Bildungsdirektion des Kantons Zürich, den Zürcher Lehrerinnen- und Lehrerorganisationen, den Zürcher Verbänden der Schulpräsidien und der Schulleiterinnen und -leiter sowie der kantonalen Elternmitwirkungsorganisation für Sitzungen unentgeltlich zur Verfügung gestellt.[^7]
 
 ###### § 16 Zusätzliche Gerätenutzungen und Aufwendungen
 
-<sup>1</sup> Die Nutzung von Geräten, die nicht zur Grundausstattung eines Raums oder einer Anlage gehören, ausserordentliche Dienstleistungen und die Kosten für die Behebung von Schäden werden nach Aufwand zusätzlich in Rechnung gestellt.[^6]
+<sup>1</sup> Die Nutzung von Geräten, die nicht zur Grundausstattung eines Raums oder einer Anlage gehören, ausserordentliche Dienstleistungen und die Kosten für die Behebung von Schäden werden nach Aufwand zusätzlich in Rechnung gestellt.[^7]
 
 <sup>2</sup> Allfällige Drittkosten (Blumenschmuck, Sicherheitsdienst usw.) werden weiterverrechnet.
 
@@ -178,11 +178,11 @@ Tarifänderungen bleiben vorbehalten, wenn der Zeitraum zwischen Vertragsabschlu
 
 Diese Weisung ersetzt die Weisung zur Vermietung von Räumen der Pädagogischen Hochschule Zürich vom 26. November 2007 sowie die Weisung zum Tagungszentrum Schloss Au der Pädagogischen Hochschule Zürich vom 19. März 2007.
 
-###### § 19[^10]
+###### § 19[^11]
 
 # Anhang Tarife für die externe Nutzung von Räumen und Anlagen der Pädagogischen Hochschule Zürich
 
-## 1. Allgemeine Bestimmungen 1.1 Inbegriffene Leistungen[^6]
+## 1. Allgemeine Bestimmungen 1.1 Inbegriffene Leistungen[^7]
 
 Mit den Nutzungsgebühren gemäss Ziff. 2 und 3 dieses Anhangs werden folgende Leistungen abgegolten:
 
@@ -190,9 +190,9 @@ Mit den Nutzungsgebühren gemäss Ziff. 2 und 3 dieses Anhangs werden folgende L
 - b. Nutzung der im jeweiligen Raum vorhandenen technischen Standardausstattung (in der Regel: Beamer, Visualizer, WLAN, Flipcharts, Whiteboard, Pinnwand),
 - c. Endreinigung.
 
-## 1.2 Nicht inbegriffene Leistungen[^11]
+## 1.2 Nicht inbegriffene Leistungen[^12]
 
-Zusätzliche Gerätenutzungen und Leistungen werden in Rechnung gestellt, namentlich[^6]:
+Zusätzliche Gerätenutzungen und Leistungen werden in Rechnung gestellt, namentlich[^7]:
 
 - a. Reinigungsaufwand bei aussergewöhnlicher Verschmutzung der genutzten Räume und Anlagen,
 - b. Betreuung der Veranstaltenden und der Cateringunternehmen durch Mitarbeitende der PHZH (Pflege der Toilettenanlagen, Garderobe, Abendkasse, technischer Support usw.),
@@ -200,12 +200,12 @@ Zusätzliche Gerätenutzungen und Leistungen werden in Rechnung gestellt, nament
 - d. Verlängerungen und Nutzung der gemieteten und weiteren Räume und Anlagen für Vorbereitungsarbeiten am Vortag einer eintägigen Nutzung,
 - e. Drittkosten (Sicherheitsdienst, Hotels, Blumenschmuck, Übersetzungsanlage usw.).
 
-## 1.3 Tarifarten[^6]
+## 1.3 Tarifarten[^7]
 
 <sup>1</sup> Für den Campus gelten folgende Tarife:
 
 - a. Tagestarif (Abgeltung der Nutzung pro Tag) für eintägige und mehrtägige Veranstaltungen,
-- b. [^9] Semestertarif (Abgeltung der regelmässigen Nutzung über zehn Wochen bis längstens für ein Semester, an maximal einem Tag pro Woche). Der Semestertarif gilt für nichtgewinnorientierte Vereine mit sportlicher oder kultureller Ausrichtung und ist für Sporthallen und Musik-/Performance-Räume im Campus PH Zürich anwendbar.
+- b. [^10] Semestertarif (Abgeltung der regelmässigen Nutzung über zehn Wochen bis längstens für ein Semester, an maximal einem Tag pro Woche). Der Semestertarif gilt für nichtgewinnorientierte Vereine mit sportlicher oder kultureller Ausrichtung und ist für Sporthallen und Musik-/Performance-Räume im Campus PH Zürich anwendbar.
 
 <sup>2</sup> Für das Tagungszentrum Schloss Au gelten folgende Tarife:
 
@@ -219,23 +219,23 @@ Zusätzliche Gerätenutzungen und Leistungen werden in Rechnung gestellt, nament
 
 <sup>5</sup> Bei einer mehrtägigen Nutzung wird ab dem 3. Tag ein Rabatt von 25% gewährt. Für Semestertarife entfällt der Rabatt.
 
-## 1.4 Rechnungstellung[^6]
+## 1.4 Rechnungstellung[^7]
 
 <sup>1</sup> Die Veranstaltungen werden nach der Durchführung in Rechnung gestellt. Die Rechnungsstellung bei Semesternutzung erfolgt nach Vertragsende.
 
 <sup>2</sup> Es kann eine angemessene Vorauszahlung oder Sicherheitsleistung verlangt werden.
 
-## 2. Tarife Raum- und Anlagennutzung im Allgemeinen[^6]
+## 2. Tarife Raum- und Anlagennutzung im Allgemeinen[^7]
 
 Die folgenden Tarife gelten für Veranstaltungen von Dritten sowie von Angehörigen der PHZH, wenn sie die Räume oder Anlagen ausserhalb ihrer Auftragserledigung, ihres Studiums oder ihrer Weiterbildung an der PHZH nutzen. Vorbehalten sind die Tarife für Privatveranstaltungen im Tagungszentrum Schloss Au (vgl. Ziff. 3).
 
-## Campus Gruppenräume[^9]
+## Campus Gruppenräume[^10]
 
 | Raumtyp | Grösse | Max. Plätze | Ausstattung | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester (vgl. Ziff. 1.3 des Anhangs) |
 |---|---|---|---|---|---|
 | Gruppenraum | bis 50 m<sup>2</sup> | 16 | beweglich möbliert | 300 |  |
 
-## Seminarräume[^9]
+## Seminarräume[^10]
 
 | Raumtyp | Grösse | Max. Plätze | Ausstattung | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester (vgl. Ziff. 1.3 des Anhangs) |
 |---|---|---|---|---|---|
@@ -280,7 +280,7 @@ Die folgenden Tarife gelten für Veranstaltungen von Dritten sowie von Angehöri
 | Badehaus | 48 m<sup>2</sup> | 15 | für Gastronomie und kulturelle Nutzung | 300 |
 | Trottenkeller | 137 m<sup>2</sup> | 100 | für kulturelle Nutzung | 300 |
 
-## 3. Tarife für Privatveranstaltungen im Tagungszentrum Schloss Au[^6][^5]
+## 3. Tarife für Privatveranstaltungen im Tagungszentrum Schloss Au[^7][^5]
 
 Die folgenden Tarife gelten für Veranstaltungen im Tagungszentrum Schloss Au von Privatpersonen, Unternehmungen und anderen privaten Organisationen zu privaten Zwecken. Für öffentliche Veranstaltungen, deren Durchführung nicht wirtschaftlichen Zwecken dient (bildungspolitische und kulturelle Anlässe sowie weitere Veranstaltungen im öffentlichen Interesse), richten sich die Tarife auch bei privater Organisation nach Ziff. 2, wobei am Wochenende ein Zuschlag von Fr. 500 pauschal anfällt.
 
@@ -307,16 +307,11 @@ Für die Nutzung an Wochenenden besteht ein Zuschlag von Fr. 500 pauschal.[^5]
 
 | Gerät | Tarif in Fr. |
 |---|---|
-| Kopierer | schwarzweiss: |
-| 0.10 pro Seite A4 |  |
-| 0.20 pro Seite A3 |  |
-| farbig: |  |
-|  | 0.20 pro Seite A4 |
-| 0.80 pro Seite A3 |  |
+| Kopierer | schwarzweiss: 0.10 pro Seite A4 0.20 pro Seite A3 farbig: 0.20 pro Seite A4 0.80 pro Seite A3 |
 | Mikrofonanlage (Headset oder Handmikrofon) | 100 pro Veranstaltung |
 | Andere Geräte, soweit verfügbar | 100 pro Veranstaltung |
 
-## 5. Tarife Gerätenutzung Tagungszentrum Schloss Au[^7]
+## 5. Tarife Gerätenutzung Tagungszentrum Schloss Au[^8]
 
 | Gerät | Tarif in Fr. |
 |---|---|
@@ -345,9 +340,10 @@ Für die Nutzung an Wochenenden besteht ein Zuschlag von Fr. 500 pauschal.[^5]
 [^3]: LS 414.10.
 [^4]: LS 414.410.
 [^5]: Fassung gemäss B vom 6. Oktober 2021 (OS 76, 556; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
-[^6]: Fassung gemäss B vom 30. Mai 2018 (OS 73, 329; ABl 2018-06-08). In Kraft seit 1. September 2018.
-[^7]: Eingefügt durch B vom 6. Oktober 2021 (OS 76, 556; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
-[^8]: Eingefügt durch B vom 29. August 2012 (OS 67, 549; ABl 2012-09-14). In Kraft seit 1. Dezember 2012.
-[^9]: Fassung gemäss B vom 11. Juli 2019 (OS 74, 515; ABl 2019-07-19). In Kraft seit 1. Januar 2020.
-[^10]: Aufgehoben durch B vom 30. Mai 2018 (OS 73, 329; ABl 2018-06-08). In Kraft seit 1. September 2018.
-[^11]: Fassung gemäss B vom 29. August 2012 (OS 67, 549; ABl 2012-09-14). In Kraft seit 1. Dezember 2012.
+[^6]: Fassung gemäss B vom 19. August 2026 (OS 81, 434; ABl 2026-08-28). In Kraft seit 1. August 2026.
+[^7]: Fassung gemäss B vom 30. Mai 2018 (OS 73, 329; ABl 2018-06-08). In Kraft seit 1. September 2018.
+[^8]: Eingefügt durch B vom 6. Oktober 2021 (OS 76, 556; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
+[^9]: Eingefügt durch B vom 29. August 2012 (OS 67, 549; ABl 2012-09-14). In Kraft seit 1. Dezember 2012.
+[^10]: Fassung gemäss B vom 11. Juli 2019 (OS 74, 515; ABl 2019-07-19). In Kraft seit 1. Januar 2020.
+[^11]: Aufgehoben durch B vom 30. Mai 2018 (OS 73, 329; ABl 2018-06-08). In Kraft seit 1. September 2018.
+[^12]: Fassung gemäss B vom 29. August 2012 (OS 67, 549; ABl 2012-09-14). In Kraft seit 1. Dezember 2012.
