@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2026-05-01"
-source: "https://www.lexfind.ch/tolv/260028/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.05.2026)
+vom 22.02.1995 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -2923,6 +2923,8 @@ Anhang 04A
 19.11.2025
 19.11.2025
 04.03.2026
+10.06.2026
+10.06.2026
 
 01.04.2025
 01.04.2025
@@ -2931,6 +2933,8 @@ Anhang 04A
 01.01.2026
 01.01.2026
 01.05.2026
+01.08.2026
+01.08.2026
 
 Anhang 02H
 Anhang 05A
@@ -2939,6 +2943,8 @@ Anhang 03A
 Anhang 02B
 Anhang 02C
 Anhang 05A
+Anhang 05A
+Anhang 05B
 
 Änderung
 Inhalt geändert
@@ -2966,6 +2972,8 @@ geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3003,6 +3011,8 @@ BAG-Fundstelle
 25-101
 25-101
 26-010
+26-027
+26-027
 
 154.21
 
@@ -4500,6 +4510,7 @@ Anhang 05A
 
 Anhang 05A
 Anhang 05A
+Anhang 05A
 Anhang 05B
 Anhang 05B
 Anhang 05B
@@ -4523,6 +4534,7 @@ Anhang 05B
 
 19.02.2025
 04.03.2026
+10.06.2026
 20.12.1995
 24.04.1996
 20.11.1996
@@ -4546,6 +4558,7 @@ Anhang 05B
 
 01.04.2025
 01.05.2026
+01.08.2026
 01.03.1996
 01.07.1996
 01.01.1997
@@ -4568,6 +4581,7 @@ Anhang 05B
 01.06.2024
 
 Anhang 05B
+Anhang 05B
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -4581,11 +4595,10 @@ Anhang 05C
 Anhang 05C
 Anhang 05C
 Anhang 05C
-Anhang 06
-Anhang 06
 Anhang 06
 
 19.02.2025
+10.06.2026
 26.02.1997
 17.09.2003
 23.03.2005
@@ -4600,10 +4613,9 @@ Anhang 06
 01.12.2021
 23.11.2022
 18.10.1995
-27.11.2002
-20.10.2004
 
 01.04.2025
+01.08.2026
 01.05.1997
 01.01.2004
 01.06.2005
@@ -4618,8 +4630,6 @@ Anhang 06
 01.01.2022
 01.01.2023
 01.01.1996
-01.01.2003
-01.01.2005
 
 Änderung
 Name und Inhalt
@@ -4648,12 +4658,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
+Inhalt geändert
 Name geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4674,6 +4684,7 @@ BAG-Fundstelle
 24-019
 25-018
 26-010
+26-027
 96-10
 96-35
 97-1
@@ -4695,6 +4706,7 @@ BAG-Fundstelle
 21-127
 24-019
 25-018
+26-027
 97-28
 03-88
 05-25
@@ -4709,14 +4721,14 @@ BAG-Fundstelle
 21-127
 22-109
 95-86
-03-4
-04-86
 
 154.21
 
 36
 
 Element
+Anhang 06
+Anhang 06
 Anhang 06
 Anhang 06
 Anhang 06
@@ -4748,6 +4760,8 @@ Anhang 07
 Anhang 07
 
 Beschluss
+27.11.2002
+20.10.2004
 27.04.2005
 30.06.2010
 09.11.2011
@@ -4779,6 +4793,8 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2003
+01.01.2005
 01.07.2005
 01.09.2010
 01.01.2012
@@ -4822,8 +4838,6 @@ Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
-Anhang 08
-Anhang 08
 
 24.11.2021
 20.03.2024
@@ -4838,8 +4852,6 @@ Anhang 08
 24.08.2005
 26.10.2005
 16.08.2006
-20.06.2007
-29.10.2008
 
 01.01.2022
 01.04.2024
@@ -4854,10 +4866,10 @@ Anhang 08
 01.11.2005
 01.01.2006
 01.11.2006
-01.09.2007
-01.01.2009
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4901,10 +4913,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+03-4
+04-86
 05-35
 10-60
 11-134
@@ -4947,11 +4959,11 @@ BAG-Fundstelle
 05-104
 05-129
 06-91
-07-75
-08-124
 
 37
 Element
+Anhang 08
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4988,6 +5000,8 @@ Anhang 10
 
 154.21
 Beschluss
+20.06.2007
+29.10.2008
 29.10.2008
 14.10.2009
 22.09.2010
@@ -5023,6 +5037,8 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.09.2007
+01.01.2009
 01.01.2009
 01.01.2010
 01.01.2011
@@ -5074,6 +5090,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Name geändert
 Inhalt geändert
 aufgehoben
@@ -5093,6 +5111,8 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+07-75
+08-124
 08-125
 09-118
 10-76
@@ -7828,7 +7848,7 @@ BSG 215.326.2
 
 Anhang 5A: Gebührentarif der Sicherheitsdirektion
 (ohne SVSA und Kapo)
-(Stand 01.05.2026)
+(Stand 01.08.2026)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -7854,10 +7874,8 @@ Erteilung des Kantonsbürgerrechts an Schweizerinnen und Schweizer pro Gesuch
 Prüfung und Beurkundung des kommunalen Einbürgerungsentscheids bei bestehendem Kantonsbürgerrecht pro Gesuch (Art. 8 Abs. 1 KBüG)
 Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an ausländische Einzelpersonen mit oder ohne minderjährige Kinder pro Gesuch (Art. 16
 KBüG)
-Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an ausländische Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft
-leben, mit oder ohne minderjährige Kinder pro Gesuch (Art. 16 KBüG)
-Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an minderjährige Ausländerinnen und Ausländer, die sich ohne ihre Eltern einbürgern lassen
-(Art. 16 KBüG)
+Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an ausländische Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, mit oder ohne minderjährige Kinder pro Gesuch (Art. 16 KBüG)
+Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an minderjährige Ausländerinnen und Ausländer, die sich ohne ihre Eltern einbürgern lassen (Art. 16 KBüG)
 Nichtigerklärung der ordentlichen Einbürgerung (Art. 36 Abs. 3 BüG2)
 Entlassung aus dem Schweizer Bürgerrecht pro Gesuch
 (Art. 37 Abs. 1 BüG)
@@ -7931,19 +7949,17 @@ Taxpunkte
 3.2.2
 4.
 4.1
+4.2
+4.3
+4.4
+4.4.1
+4.4.2
+4.5
 5.
 5.1
 5.1.1
 5.1.2 bis
 5.1.4
-5.1.5
-5.1.6
-5.1.7
-5.2
-5.2.1
-5.2.2
-5.3
-5.3.1
 
 1
 2
@@ -7963,18 +7979,33 @@ ZStV2 sowie Art. 16 Abs. 1 ZV3)
 a auf Anfrage im Einzelfall
 b systematische Ereignismitteilung, pro Ereignis
 c Bestandeslisten, pro Liste
-Bearbeitung von Anträgen zum Bürgerrecht nach Gemeindezusammenschlüssen pro
-Antrag (Art. 3 Abs. 2 und Art. 31 Abs. 1 KBüG)
+Bearbeitung von Anträgen zum Bürgerrecht nach Gemeindezusammenschlüssen
+pro Antrag (Art. 3 Abs. 2 und Art. 31 Abs. 1 KBüG)
 Die übrigen Gebühren des Zivilstandsdienstes richten sich nach der Gebührenverordnung des Bundes
 Abteilung Pass- und Identitätskartendienst
 Anbringen einer Richtigkeitsbescheinigung auf einer durch die Abteilung Pass- und
 Identitätskartendienst erstellten Ausweiskopie (Art. 15 EV AwG4), inklusive Kopie
 …
 Amt für Justizvollzug
-Prüfung von Gesuchen um Erteilung von Vollzugs- oder Betriebsbewilligungen an private Einrichtungen (Art. 14 Abs. 1 und 2 JVG 5)
+Prüfung von Gesuchen um Erteilung von Vollzugs- oder Betriebsbewilligungen an
+private Einrichtungen (Art. 14 Abs. 1 und 2 JVG 5)
+Versandabwicklung im Zusammenhang mit nicht zulässigen Gegenständen von eingewiesenen Personen
+Einlagerung nicht zulässiger Gegenstände anstelle des kostenpflichtigen Versands
+Zellenreinigung
+Teilreinigung der Zelle durch Mitarbeiterinnen und Mitarbeiter der Vollzugseinrichtung (Ersatzvornahme)
+Totalreinigung der Zelle durch Mitarbeiterinnen und Mitarbeiter der Vollzugseinrichtung (Ersatzvornahme)
+Individualisierung elektronischer Geräte für den persönlichen Freizeitgebrauch der
+eingewiesenen Person
 Amt für Bevölkerungsschutz, Sport und Militär
 Prüfung von Schutzraum-Baubewilligungsgesuchen nach den «Technischen Weisungen für den privaten Schutzraumbau, TWP 1984»
 pro Schutzraum bis 50 SP
+...
+
+SR 210
+SR 211.112.2
+BSG 212.121
+BSG 123.22
+BSG 341.1
 
 240 bis 1000
 
@@ -7992,37 +8023,27 @@ kostenfrei
 17
 
 100 bis 1000
+10
+20
+45
+90
+nach Aufwand
 
 240
-
-...
-pro Schutzraum 51 bis 200 SP
-...
-…
-Prüfung von Schutzraum-Baubewilligungsgesuchen nach den «Technischen Weisungen für spezielle Schutzräume, TWS 1982», pro Schutzraum
-...
-...
-Abnahme der fertiggestellten Schutzräume nach den «Technischen Weisungen für
-den privaten Schutzraumbau, TWP 1984»
-pro Schutzraum bis 50 SP
-
-SR 210
-SR 211.112.2
-BSG 212.121
-BSG 123.22
-BSG 341.1
-
-360
-
-480
-
-180
 
 3
 
 154.21-A5A
-Taxpunkte
-5.3.2 –
+5.1.5
+5.1.6
+5.1.7
+5.2
+5.2.1
+5.2.2
+5.3
+5.3.1
+5.3.2
+5.3.3
 5.3.4
 5.3.5
 5.3.6
@@ -8030,6 +8051,10 @@ Taxpunkte
 5.4
 5.4.1
 5.4.2
+5.4.3
+5.4.4
+5.4.5
+5.4.6
 5.5
 5.6
 5.7
@@ -8045,30 +8070,33 @@ Taxpunkte
 5.13.3
 5.13.4
 5.14
-5.14.1
-5.14.2
-5.14.3
-5.15
-5.15.1
 
-5.15.2
-5.15.2.1
-
-5.15.2.2
-
-5.16
-
-...
 pro Schutzraum 51 bis 200 SP
 ...
 …
+Prüfung von Schutzraum-Baubewilligungsgesuchen nach den «Technischen Weisungen für spezielle Schutzräume, TWS 1982», pro Schutzraum
+...
+...
+Abnahme der fertiggestellten Schutzräume nach den «Technischen Weisungen für
+den privaten Schutzraumbau, TWP 1984»
+pro Schutzraum bis 25 SP
+pro Schutzraum 26 bis 50 SP
+pro Schutzraum 51 bis 100 SP
+pro Schutzraum 101 bis 200 SP
+pro Schutzraum 201 bis 400 SP
+pro Schutzraum 401 bis 800 SP
+pro Schutzraum ab 801 SP
 Abnahme der fertiggestellten Schutzräume nach den «Technischen Weisungen für
 spezielle Schutzräume, TWS 1982», pro Schutzraum
-...
-...
+pro Schutzraum bis 50 SP
+pro Schutzraum 51 bis 100 SP
+pro Schutzraum 101 bis 200 SP
+pro Schutzraum 201 bis 400 SP
+pro Schutzraum 401 bis 800 SP
+pro Schutzraum ab 801 SP
 Bei nachträglichen Projektänderungen und Änderungsgesuchen von bestehenden
-Schutzräumen bzw. für ausserordentliche Abnahmen können die Tarife gemäss 5.1
-bis 5.4 bis zum zweifachen erhöht werden.
+Schutzräumen bzw. für ausserordentliche Abnahmen können die Tarife gemäss Ziff.
+5.1 bis 5.4 bis zum Zweifachen erhöht werden.
 Prüfung von Schutzraum-Befreiungsgesuchen, pro Gesuch
 Prüfung von Schutzraum-Aufhebungsgesuchen, pro Gesuch
 Prüfung von Schutzraum-Anpassungsgesuchen, pro Gesuch
@@ -8087,24 +8115,29 @@ zwischen den Kantonen Bern, Solothurn, Basel-Landschaft, Basel-Stadt und Aargau
 folgen den in der Leistungsvereinbarung festgelegten Tarifen.
 Eintägige Fachkurse der Fachstelle Schulung Führungsorgane, pro Teilnehmerin
 oder Teilnehmer
-Zwei- oder mehrtägige Fachkurse der Fachstelle Schulung Führungsorgane, pro Teilnehmerin oder Teilnehmer
+Zwei- oder mehrtägige Fachkurse der Fachstelle Schulung Führungsorgane, pro
+Teilnehmerin oder Teilnehmer
 Ausbildungs- und Kursunterlagen und Ausbildungs- und Kursmaterial Bevölkerungsschutz und Zivilschutz
-Führungsplakate schwarz/weiss, ein Satz pro Kalenderjahr kostenlos, exkl. Porto
-Führungsplakate schwarz/weiss, jedes weitere Blatt, exkl. Porto
-Meldezettelblock, pro Stück, inkl. Porto
-Räumlichkeiten Kasernenareal
-Die Gebühren für die Miete von Räumlichkeiten auf dem Kasernenareal richten sich
-nach der Preisliste «Kurzvermietungen armasuisse Immobilien, Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport VBS».
-Besondere Tarife
-Für Jugend-, Schul-, Pfadfinder- und J+S-Anlässe sowie für karitative und gemeinnützige Organisationen und Behindertenorganisationen können bis 50% Rabatt auf die
-Nettomietkosten gewährt werden.
-Reservationen für ausserdienstliche Anlässe sind gebührenfrei, sofern die Bewilligung des Bereichs Schiesswesen und ausserdienstliche Tätigkeiten des VBS bei der
-Übergabe der Infrastruktur vorliegt.
-Parkplätze
 
-240
+Taxpunkte
+360
 
-300
+480
+
+160
+250
+350
+550
+1120
+1670
+2000
+
+450
+570
+790
+1120
+1670
+2000
 
 90
 90
@@ -8118,21 +8151,32 @@ Parkplätze
 100
 200
 
-10
-8
-
 4
 
 154.21-A5A
 Taxpunkte
+5.14.1
+5.14.2
+5.14.3
+5.15
+5.15.1
+
+5.15.2
+5.15.2.1
+
+5.15.2.2
+
+5.16
 5.16.1
 
 5.16.2
+
 5.16.2.1
 5.16.2.2
 5.16.2.3
 5.16.2.4
 5.16.2.5
+5.16.3
 5.17
 5.17.1
 5.17.2
@@ -8147,6 +8191,69 @@ Taxpunkte
 5.19.2
 5.20
 5.20.1
+
+1
+
+Führungsplakate schwarz/weiss, ein Satz pro Kalenderjahr kostenlos, exkl. Porto
+Führungsplakate schwarz/weiss, jedes weitere Blatt, exkl. Porto
+Meldezettelblock, pro Stück, inkl. Porto
+Räumlichkeiten Kasernenareal
+Die Gebühren für die Miete von Räumlichkeiten auf dem Kasernenareal richten sich
+nach der Preisliste «Kurzvermietungen armasuisse Immobilien, Eidgenössisches
+Departement für Verteidigung, Bevölkerungsschutz und Sport VBS».
+Besondere Tarife
+Für Jugend-, Schul-, Pfadfinder- und J+S-Anlässe sowie für karitative und gemeinnützige Organisationen und Behindertenorganisationen können bis 50% Rabatt auf
+die Nettomietkosten gewährt werden.
+Reservationen für ausserdienstliche Anlässe sind gebührenfrei, sofern die Bewilligung des Bereichs Schiesswesen und ausserdienstliche Tätigkeiten des VBS bei
+der Übergabe der Infrastruktur vorliegt.
+Parkplätze
+Die Gebühren für die Parkplätze auf dem Kasernenareal richten sich nach der Preisliste «Kurzvermietungen armasuisse Immobilien, Eidgenössisches Departement für
+Verteidigung, Bevölkerungsschutz und Sport VBS».
+Die Gebühren für die Parkplätze auf dem Zeughausareal sowie an der Kasernenund Papiermühlestrasse orientieren sich gemäss Artikel 7 Absatz 2 Buchstabe b und
+c BPV1 an den ortsüblichen Preisen.
+…
+…
+…
+…
+…
+Umtriebsentschädigung bei Nichteinhaltung des Parkplatzreglements (inkl. MwSt)
+Weitere Gebühren Kasernen- und Zeughausareal
+Aufwandgebühren bei Verlust einer Badgekarte weiss, pro Karte
+Aufwandgebühren bei Verlust eines Rondo Badge blau, pro Badge
+Aufwandgebühren bei Verlust eines mechatronischen Schlüssels, pro Schlüssel
+Aufwandgebühren bei Verlust eines mechanischen Schlüssels, für 1 Zylinder und 3
+Schlüssel
+Kantonale Militäraufgaben: Gebühren für Duplikate
+...
+...
+Duplikat des militärischen Leistungsausweises
+Mobile Sportanlagen
+Pumptrack Miet- und Transportkosten, pro Miete bis 8 Wochen, exkl. MwSt.
+Street Floorball Anlage Miet- und Transportkosten, pro Miete bis 8 Wochen, exkl.
+MwSt.
+Sportanhänger
+Miete Sportanhänger, Grundpauschale, exkl. MwSt.
+
+BSG 761.612.1
+
+10
+8
+
+50
+30
+50
+150
+200
+
+100
+1000
+600
+
+80
+
+5
+
+154.21-A5A
 5.20.2
 5.21
 5.21.1
@@ -8154,35 +8261,11 @@ Taxpunkte
 5.21.3
 5.21.4
 
-Die Gebühren für die Parkplätze auf dem Kasernenareal richten sich nach der Preisliste «Kurzvermietungen armasuisse Immobilien, Eidgenössisches Departement für
-Verteidigung, Bevölkerungsschutz und Sport VBS».
-…
-…
-…
-…
-…
-…
-Weitere Gebühren Kasernenareal
-Aufwandgebühren bei Verlust einer Badgekarte weiss, pro Karte
-Aufwandgebühren bei Verlust eines Rondo Badge blau, pro Badge
-Aufwandgebühren bei Verlust eines mechatronischen Schlüssels, pro Schlüssel
-Aufwandgebühren bei Verlust eines mechanischen Schlüssels, für 1 Zylinder und 3
-Schlüssel
-Kantonale Militäraufgaben: Gebühren für Duplikate
-Duplikat des Dienstbüchleins vor der Rekrutenschule
-Duplikat des Dienstbüchleins nach der Rekrutenschule
-Duplikat des militärischen Leistungsausweises
-Mobile Sportanlagen
-Pumptrack Miet- und Transportkosten, pro Miete à 4 Wochen, exkl. MwSt.
-Street Floorball Anlage Miet- und Transportkosten, pro Miete à 4 Wochen, exkl.
-MwSt.
-Sportanhänger
-Miete Sportanhänger, Grundpauschale, exkl. MwSt.
-Miete Sportanhänger, pro Halbtag, exkl. MwSt.; der Übergabehalbtag wird dabei nicht
-verrechnet.
+Miete Sportanhänger, pro Halbtag, exkl. MwSt.; der Übergabehalbtag wird dabei
+nicht verrechnet.
 Referate und Vorträge von Mitarbeiterinnen und Mitarbeitern des BSM für Dritte
-Referat oder Vortrag, Einsatzdauer bis zu einer Stunde, Einsatzort Kanton Bern, inkl.
-Spesen, exkl. MwSt.
+Referat oder Vortrag, Einsatzdauer bis zu einer Stunde, Einsatzort Kanton Bern,
+inkl. Spesen, exkl. MwSt.
 Referat oder Vortrag, Einsatzdauer bis zu einer Stunde, Einsatzort übrige Schweiz,
 inkl. Spesen, exkl. MwSt.
 Referat oder Vortrag, Einsatzdauer ab einer Stunde bis zu vier Stunden, Einsatzort
@@ -8190,18 +8273,7 @@ Kanton Bern, inkl. Spesen, exkl. MwSt.
 Referat oder Vortrag, Einsatzdauer ab einer Stunde bis zu vier Stunden, Einsatzort
 übrige Schweiz, inkl. Spesen, exkl. MwSt.
 
-30
-50
-100
-200
-
-100
-200
-20
-1‘000
-600
-
-80
+Taxpunkte
 10
 
 150-200
@@ -8215,7 +8287,7 @@ Referat oder Vortrag, Einsatzdauer ab einer Stunde bis zu vier Stunden, Einsatzo
 
 Anhang 5B: Gebührentarif des Strassenverkehrs- und Schifffahrtsamtes
 (SVSA)
-(Stand 01.04.2025)
+(Stand 01.08.2026)
 Die nachstehenden Gebühren sind in Franken angegeben.
 Franken
 1.
@@ -8279,13 +8351,11 @@ SR 741.521
 80.– bis 400.–
 80.– bis 400.–
 80.– bis 400.–
-
 100.– bis 300.–
 400.– bis 800.–
 Ansatz gemäss Prüfungsgebühr der
 entsprechenden Kategorie
 80.– bis 400.–
-
 20.– bis 100.–
 30.– bis 150.–
 
@@ -8374,7 +8444,6 @@ oder den Importeur, Daten- und Ausrüstungskontrolle, Ausmessungen, Nachprüfung
 120.– bis 600.–
 60.– bis 300.–
 60.– bis 300.–
-
 30.– bis 150.–
 Ansatz gemäss Prüfungsgebühr der
 entsprechenden Kategorie
@@ -8409,7 +8478,75 @@ Verspätetes Abmelden oder Fernbleiben von einer Prüfung
 1.13.2
 
 Eingang der Abmeldung später als auf der Prüfungseinladung ausdrücklich vermerkt
-a Fahrzeugprüfung, praktische oder theoretische Prüfungen von Fahrzeugführerinnen und Fahrzeugführern
+a Fahrzeugprüfung, praktische oder theoretische Prüfungen von Fahrzeugführerinnen und -führern
+
+1.13.4
+1.14
+1.14.1
+
+1.14.2
+1.15
+1.16
+2.
+2.1
+2.1.1
+2.1.2
+2.1.3
+2.1.4
+2.2
+2.2.1
+2.2.2
+2.2.3
+
+Ansatz gemäss Prüfungsgebühr der
+entsprechenden
+Prüfung
+
+20.– bis 100.–
+
+Ansatz gemäss Prüfungsgebühr der
+entsprechenden
+Prüfung
+Ansatz gemäss PrüEingang der Meldung über die Ausserverkehrsetzung später als auf der Prüfungsfungsgebühr der
+einladung ausdrücklich vermerkt
+entsprechenden
+Prüfung
+Nichteinhalten der Fristen für die Nachkontrolle ohne Abmeldung
+20.– bis 100.–
+Nichtdurchführung, Abbruch oder Verzicht bei Prüfungen und Kontrollfahrten
+Nichtdurchführung oder Abbruch einer Führer-, Fahrzeug- oder Schiffsprüfung in- Ansatz gemäss Prüfolge von Umständen, welche die betroffene Person zu vertreten hat, oder auffungsgebühr der
+grund von Schäden am Fahrzeug oder Schiff, welche eine Prüfung nicht zulasentsprechenden
+sen.
+Prüfung
+Aufwandentschädigung für die Vorbereitung/Disposition einer Kontrollprüfung
+oder Kontrollfahrt, wenn auf die Durchführung der Kontrollprüfung oder Kontroll80.– bis 400.–
+fahrt durch die betroffene Person verzichtet wird.
+Terminverschiebungen oder Behandlung von Gesuchen im Zusammenhang mit
+20.– bis 100.–
+Prüfaufträgen für Führer-, Fahrzeug-, Schiffs- und Schiffsführerprüfungen
+Terminverschiebungen unter Einhaltung der Abmeldefristen über das Online-Disgebührenfrei
+positionsportal des SVSA für Motorfahrzeugprüfungen
+Aufsicht
+Autorisierte Betriebe zur Selbstabnahme von Neufahrzeugen und neuen Schiffen
+Instruktionskurs (pro Tag/pro Person)
+60.– bis 300.–
+Ermächtigung (Betrieb)
+60.– bis 300.–
+Ermächtigung (Person)
+60.– bis 300.–
+Überprüfung oder Mutation
+60.– bis 300.–
+Fahrschulen, Fahrlehrerinnen und Fahrlehrer
+Inspektion von Fahrschulen im Zusammenhang mit der Einhaltung von Vorschrif120.– bis 600.–
+ten zur Berufsausübung
+Inspektion von Verkehrskundeunterricht (VKU)
+120.– bis 600.–
+Inspektion der praktischen Grundschulung für Motorradfahrschüler (PGS)
+120.– bis 600.–
+b Schiffsprüfung, praktische oder theoretische Prüfungen von Schiffsführerinnen
+und -führern
+
+1.13.3
 
 Franken
 50.– bis 300.–
@@ -8418,60 +8555,6 @@ Franken
 100.– bis 400.–
 30.– bis 120.–
 20.– bis 100.–
-Ansatz gemäss Prüfungsgebühr der
-entsprechenden
-Prüfung
-
-30.– bis 150.–
-
-Ansatz gemäss Prüfungsgebühr der
-entsprechenden
-Prüfung
-Ansatz gemäss PrüEingang der Meldung über die Ausserverkehrsetzung später als auf der Prüfungsfungsgebühr der
-1.13.3
-einladung ausdrücklich vermerkt
-entsprechenden
-Prüfung
-1.13.4 Nichteinhalten der Fristen für die Nachkontrolle ohne Abmeldung
-20.– bis 100.–
-Nichtdurchführung oder Abbruch einer Führer-, Fahrzeug- oder Schiffsprüfung in- Ansatz gemäss Prüfolge von Umständen, welche die betroffene Person zu vertreten hat, oder auffungsgebühr der
-1.14
-grund von Schäden am Fahrzeug oder Schiff, welche eine Prüfung nicht zulasentsprechenden
-sen.
-Prüfung
-Aufwandentschädigung für die Vorbereitung/Disposition einer Kontrollprüfung
-1.14.1 oder Kontrollfahrt, wenn auf die Durchführung der Kontrollpüfung oder Kontroll80.– bis 400.–
-fahrt durch die betroffene Person verzichtet wird.
-Terminverschiebungen oder Behandlung von Gesuchen im Zusammenhang mit
-1.15
-20.– bis 100.–
-Prüfaufträgen für Führer-, Fahrzeug-, Schiffs- und Schiffsführerprüfungen
-Terminverschiebungen unter Einhaltung der Abmeldefristen über das Online-Dis1.16
-gebührenfrei
-positionsportal des SVSA für Motorfahrzeugprüfungen
-2.
-Aufsicht
-2.1
-Autorisierte Betriebe zur Selbstabnahme von Neufahrzeugen und neuen Schiffen
-2.1.1 Instruktionskurs (pro Tag/pro Person)
-60.– bis 300.–
-2.1.2 Ermächtigung (Betrieb)
-60.– bis 300.–
-2.1.3 Ermächtigung (Person)
-60.– bis 300.–
-2.1.4 Überprüfung oder Mutation
-60.– bis 300.–
-2.2
-Fahrschulen, Fahrlehrerinnen und Fahrlehrer
-Inspektion von Fahrschulen im Zusammenhang mit der Einhaltung von Vorschrif2.2.1
-120.– bis 600.–
-ten zur Berufsausübung
-2.2.2 Inspektion von Verkehrskundeunterricht (VKU)
-120.– bis 600.–
-2.2.3 Inspektion der praktischen Grundschulung für Motorradfahrschüler (PGS)
-120.– bis 600.–
-b Schiffsprüfung, praktische oder theoretische Prüfungen von Schiffsführerinnen
-und Schiffsführern
 
 4
 
@@ -8506,10 +8589,11 @@ PGS (Erfassen, Löschen, Ändern von Kursen, Terminen, Teilnehmerinnen und
 Teilnehmern, Kursleiterinnen und Kursleitern usw.)
 a verspätetes Ein- oder Austragen von Kursen oder Schulungen (vor Kurs- oder
 Schulungsdurchführung)
-b verspätetes Ein- oder Austragen von Kurs- oder Schulungsteilnehmenden (vor
-Kurs- oder Schulungsdurchführung)
+b verspätetes Ein- oder Austragen von Kurs- oder Schulungsteilnehmerinnen
+und -teilnehmern (vor Kurs- oder Schulungsdurchführung)
 c Meldung von Kursen oder Schulungen nach deren Durchführung
-d Meldung von Kurs- oder Schulungsteilnehmenden (nach Kurs- oder Schulungsdurchführung)
+d Meldung von Kurs- oder Schulungsteilnehmerinnen und -teilnehmern (nach
+Kurs- oder Schulungsdurchführung)
 Nichtdurchführung oder Abbruch einer Inspektion infolge von Umständen, welche
 die betroffene Person zu vertreten hat
 Andere Aufsichtstätigkeiten gegenüber Fahrschulen, Fahrlehrerinnen und Fahrlehrern
@@ -8654,10 +8738,8 @@ e nautische Veranstaltungen
 
 30.– bis 150.–
 5.– bis 25.–
-
 10.– bis 50.–
 30.– bis 60.–
-
 100.– bis 500.–
 20.– bis 100.–
 10.– bis 50.–
@@ -8745,7 +8827,6 @@ Franken
 20.– bis 100.–
 60.– bis 300.–
 40.– bis 100.–
-
 50.– bis 250.–
 100.– bis 500.–
 
@@ -8940,7 +9021,6 @@ a Halbjährliche Steuerveranlagung je Halbjahr und je Kontrollschild
 200.– bis 1000.–
 150.– bis 750.–
 100.– bis 500.––
-
 100.– bis 500.–
 80.– bis 400.–
 
@@ -8962,9 +9042,7 @@ nach vertraglicher
 Vereinbarung
 10.– bis 100.–
 nach Aufwand
-50.- bis 250.-
-
-10.– bis 50.–
+50.- bis 250.10.– bis 50.–
 
 9
 
