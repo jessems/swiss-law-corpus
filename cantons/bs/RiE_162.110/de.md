@@ -3,6855 +3,1502 @@ jurisdiction: "BS"
 number: "RiE 162.110"
 title: "Personalreglement"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257108/de"
+version: "2026-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/6838/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4957"
-format: "pdf"
+format: "lexwork"
 ---
 
-Personalreglement
-
 RiE 162.110
 
 Personalreglement
-Vom 16. Juli 2002 (Stand 1. Januar 2026)
+
+Vom 16. Juli 2002 (Stand 1. August 2026)
+
 Der Gemeinderat Riehen
-erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002 1) folgendes Reglement:
-
-I. Allgemeines *
-§ 1
-
-Geltungsbereich
-
-Dieses Reglement gilt für alle Mitarbeiterinnen und Mitarbeiter der Gemeinde.
-Nicht dem vorliegenden Reglement unterstellt sind die Mitarbeiterinnen und Mitarbeiter mit privat rechtlichen Arbeitsverträgen. Der privatrechtliche Arbeitsvertrag kann das Reglement für teilweise anwendbar erklären.
-3
-Für den Abschluss eines privatrechtlichen Arbeitsvertrags ist die Anstellungsinstanz gemäss § 7 dieses Reglements zuständig.
-1
-2
-
-§ 2
-
-Beschlüsse und generelle Weisungen
-
-Der Gemeinderat kann das vorliegende Reglement durch Beschlüsse weiter ausführen.
-Die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär
-sowie die Abteilungsleitenden und die Leitung Personal können das vorliegende Reglement in ihrem
-Verantwortungsbereich durch generelle Richtlinien und Weisungen konkretisieren. *
-3
-Beschlüsse und generelle Weisungen unterliegen nicht der Publikation, sind aber den betroffenen
-Mitarbeiterinnen und Mitarbeitern in geeigneter Form zur Kenntnis zu bringen. Sie dürfen nichts ent halten, was der Personalordnung, dem vorliegenden Reglement oder den individuellen Zusicherungen
-im Arbeitsvertrag widerspricht.
-1
-2
-
-§ 3
-1
-
-Arbeitsverträge
-
-Der Arbeitsvertrag nennt die Vertragsparteien und regelt insbesondere folgende Punkte:
-a)
-Beginn und Dauer des Arbeitsverhältnisses
-b)
-Probezeit
-c)
-Funktion und Aufgabenbereich
-d)
-Beschäftigungsgrad
-e)
-Lohneinstufung
-
-Der Arbeitsvertrag kann weitere Punkte beinhalten, so namentlich betreffend Wohnsitz und Bezug einer Dienstwohnung. Individuelle Zusicherungen an die Mitarbeiterin oder den Mitarbeiter sind als sol che zu kennzeichnen.
-3
-Änderungen der Funktion oder des Aufgabenbereichs sind zulässig, wenn sie dienstlich erforderlich
-und zumutbar sind. Sie werden der Arbeitnehmerin oder dem Arbeitnehmer schriftlich im Sinne von §
-59 Abs. 1 dieses Reglements mitgeteilt. Vorbehalten bleibt in jedem Fall § 42 Abs. 2 Personalordnung.
-2
-
-§ 4
-
-Vertragsänderungen *
-
-Der Inhalt des Arbeitsvertrags kann durch Änderung der Personalordnung, der Lohnordnung oder
-durch spezialrechtliche Regelungen für bestimmte Berufsgruppen sowie durch nachgeordnete Bestimmungen auf Reglementsstufe jederzeit modifiziert werden.
-1
-
-1)
-
-RiE 162.100.
-
-1
-
-Personalreglement
-
-§ 5
-
-RiE 162.110
-
-Weisungsrecht
-
-Die direkten Vorgesetzten üben das Weisungsrecht im Einzelfall gemäss § 9 Abs. 1 Personalordnung
-aus.
-1
-
-§ 5a *
-
-Bearbeitung von Personendaten und Akteneinsicht
-
-Personendaten von Mitarbeiterinnen und Mitarbeitern sowie von Stellenbewerberinnen und Stellenbewerber dürfen bearbeitet werden, soweit eine Bearbeitung für die Beurteilung der Eignung, der
-Leistung und des Verhaltens sowie für die Lohnbuchhaltung im Rahmen des Arbeitsverhältnisses notwendig ist. *
-1bis
-Besondere Personendaten der Mitarbeiterinnen und Mitarbeiter dürfen bearbeitet werden, soweit eine Datenbearbeitung im Zusammenhang mit dem Betrieblichen Gesundheitsmanagement, mit der Abwicklung der Sozialversicherungsleistungen oder mit personalrechtlichen Massnahmen notwendig
-ist. *
-1ter
-Die Arbeitgeberin betreibt ein digitales Personalinformationssystem, in welchem auch besondere
-Personendaten bearbeitet werden dürfen. Die Mitarbeiterinnen und Mitarbeiter des Personalbereichs
-und der Lohnbuchhaltung sowie die direkten Vorgesetzten, die Anstellungsinstanz und die für den
-technischen Support verantwortliche Stelle haben Zugriff auf das Personalinformationssystem, soweit
-dies für ihre Aufgabenerfüllung notwendig ist. *
-2
-Das Akteneinsichtsrecht der Mitarbeiterinnen und Mitarbeiter in ihre Personalakten richtet sich nach
-dem kantonalen Informations- und Datenschutzrecht. *
-3
-Unterlagen mit Personendaten sind bei Nichtanstellung zurückzugeben oder zu vernichten. Vorbehalten bleibt eine weitere Aufbewahrung mit Zustimmung der betroffenen Person.
-4
-Die Verwaltungsleiterin oder der Verwaltungsleiter regelt gemeinsam mit der Leitung Personal in einer Richtlinie die datenschutzrechtlichen Vorgaben für das digitale Personalinformationssystem, ins besondere die Datenbearbeitung, die Zugriffsberechtigungen, die Aufbewahrung und die Löschung
-von Personaldaten. *
-1
-
-§ 5b *
-
-Schutz vor Diskriminierungen und sexuellen Belästigungen
-
-Alle Mitarbeiterinnen und Mitarbeiter mit einem Arbeitseinsatz bei der Gemeinde Riehen haben ein
-Recht auf Schutz ihrer persönlichen Integrität am Arbeitsplatz. Diskriminierungen, Mobbing und se xuelle Belästigungen werden von der Arbeitgeberin nicht geduldet.
-2
-Die Arbeitgeberin sorgt mit geeigneten Informations-, Schulungs- und Präventionsmassnahmen für
-ein Arbeitsklima, das Diskriminierungen, Mobbing und sexuelle Belästigungen am Arbeitsplatz nicht
-aufkommen lässt.
-3
-Führungsverantwortliche sind in ihrem Zuständigkeitsbereich für eine diskriminierungs- und belästigungsfreie Arbeitsatmosphäre verantwortlich.
-4
-Die Verwaltungsleiterin oder der Verwaltungsleiter regelt in Richtlinien den Schutz der persönlichen
-Integrität und das interne Verfahren bei Vorfällen im Zusammenhang mit Mobbing oder sexueller Belästigung.
-1
-
-II. Anstellung, Stellenwechsel und Beförderung
-§ 6
-
-Stellenausschreibung
-
-Offene Stellen werden in der Regel ausgeschrieben.
-Sind geeignete, fachlich und persönlich qualifizierte Bewerberinnen oder Bewerber vorhanden, können die Stellen ohne öffentliche Ausschreibung intern besetzt werden.
-3
-Bei Teilzeitstellen mit kleinem Pensum und bei befristeten Arbeitsverträgen kann die Anstellungsinstanz von einer Ausschreibung absehen.
-1
-2
-
-2
-
-Personalreglement
-
-§ 7
-
-RiE 162.110
-
-Anstellungsinstanz
-
-Der Gemeinderat entscheidet über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse der Verwaltungsleiterin oder des Verwaltungsleiters, der Generalsekretärin oder des Generalsekretärs, der Abteilungsleitenden sowie der Leitungen der Stabsstellen. *
-2
-Die Verwaltungsleiterin oder der Verwaltungsleiter sowie die Generalsekretärin oder der Generalsekretär entscheiden in ihrem Zuständigkeitsbereich über die Begründung, Änderung und Beendigung
-der Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter, welche direkt den Abteilungsleitenden
-und den Leitungen der Stabsstellen unterstellt sind. Bei der Begründung, Änderung oder Beendigung
-von Arbeitsverhältnissen der Stellvertretungen von Abteilungs- oder Stabsleitenden sowie weiteren
-Schlüsselstellen, ist die Zustimmung des zuständigen Mitglieds des Gemeinderats notwendig. *
-3
-Die Abteilungsleitenden entscheiden über die Begründung, Änderung und Beendigung der Arbeits verhältnisse des übrigen Personals der Verwaltung. Vorbehalten bleiben abweichende Regelungen im
-Schulrecht. *
-4
-Die Anstellungsinstanzen treffen ihren Entscheid unter Beizug der direkten Vorgesetzten der betroffenen Mitarbeiterinnen und Mitarbeiter sowie der Leitung Personal. *
-1
-
-§ 8
-
-Vertrauensärztliche Untersuchung
-
-Im Rahmen der Stellenbewerbungen dienen die vertrauensärztlichen Untersuchungen der Abklärung,
-ob sich Stellenbewerberinnen und Stellenbewerber zur Ausübung der entsprechenden Stelle eignen,
-insbesondere, wenn Zweifel an der gesundheitlichen Eignung bestehen, wenn die zu besetzende Stelle
-mit erheblicher körperlicher Arbeit verbunden ist oder wenn in anderer Weise ein guter gesundheitlicher Allgemeinzustand der Stellenbewerbenden für die Aufgabenerfüllung notwendig ist. *
-2
-Kann das Ergebnis der Untersuchung nicht vor Ablauf der Probezeit erlangt werden, verlängert sich
-die Probezeit bis zum Zeitpunkt der Kenntnisnahme des Ergebnisses, längstens jedoch bis zu sechs
-Monaten.
-3
-Die Anordnung einer vertrauensärztlichen Untersuchung nach Ablauf der Probezeit ist möglich,
-wenn Zweifel an der Eignung der Mitarbeiterin oder des Mitarbeiters zur weiteren Ausübung der entsprechenden Stelle bestehen. Die Anordnung ist in jedem Fall möglich, wenn die Arbeitnehmerin oder
-der Arbeitnehmer mehr als drei Monate innerhalb eines Jahres durch Unfall oder Krankheit verhindert
-ist oder begründete Zweifel an der Richtigkeit eingereichter Arztzeugnisse bestehen.
-4
-Die Anordnung einer vertrauensärztlichen Untersuchung erfolgt durch die für das Betriebliche Gesundheitsmanagement zuständige Person nach Rücksprache mit der Anstellungsinstanz. Bei Anordnung einer vertrauensärztlichen Untersuchung wahren die Anstellungsinstanz und alle Beteiligten die
-Persönlichkeitsrechte der betroffenen Person bestmöglich. *
-5
-Die Arbeitgeberin beauftragt eine externe Stelle aus dem Bereich Arbeitsmedizin zur Durchführung
-von vertrauensärztlichen Untersuchungen. Ihr Ergebnis geht einem privaten Zeugnis der Mitarbeiterin
-oder des Mitarbeiters vor. *
-6
-Vorbehalten bleibt die Anordnung einer vertrauensärztlichen Untersuchung zum Abschluss von Versicherungen gemäss § 26 Personalordnung und zur Wahrung der entsprechenden Ansprüche.
-1
-
-§ 9
-
-Strafregisterauszüge *
-
-Die Anstellungsinstanz verlangt vor der Anstellung einer Mitarbeiterin oder eines Mitarbeiters einen
-aktuellen Privatauszug aus dem massgeblichen Strafregister. *
-1bis
-Von Stellenbewerberinnen und Stellenbewerbern, die sich für eine Tätigkeit bewerben, die einen regelmässigen Kontakt mit Minderjährigen oder mit anderen besonders schutzbedürftigen Personen umfasst, verlangt die Anstellungsinstanz einen aktuellen Privat- und Sonderprivatauszug aus dem massgeblichen Strafregister. Dies gilt auch im Rahmen eines Funktionswechsels oder bei einer Änderung
-der bisherigen Funktion. *
-1
-
-3
-
-Personalreglement
 
-RiE 162.110
-
-Privat- und Sonderprivatauszüge werden während des Arbeitsverhältnisses verlangt, wenn ein begründeter Verdacht auf eine strafbare Handlung besteht oder eine Mitarbeiterin oder ein Mitarbeiter
-auf zulässige Fragen der Anstellungsinstanz nach Vorstrafen möglicherweise unrichtige Auskünfte erteilt hat. *
-3
-Die Sonderprivatauszüge werden regelmässig überprüft. *
-2
+erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgendes Reglement:
 
-§ 10 *
+# I. Allgemeines \*
 
-…
+###### § 1 Geltungsbereich
 
-§ 11
-
-Probezeit
+<sup>1</sup> Dieses Reglement gilt für alle Mitarbeiterinnen und Mitarbeiter der Gemeinde.
 
-Während der Probezeit kann das Arbeitsverhältnis von beiden Seiten ohne Angabe von Gründen
-schriftlich gekündigt werden. *
-2
-Rekurse gegen Kündigungen im Probeverhältnis haben keine aufschiebende Wirkung.
-1
+<sup>2</sup> Nicht dem vorliegenden Reglement unterstellt sind die Mitarbeiterinnen und Mitarbeiter mit privatrechtlichen Arbeitsverträgen. Der privatrechtliche Arbeitsvertrag kann das Reglement für teilweise anwendbar erklären.
 
-§ 12
+<sup>3</sup> Für den Abschluss eines privatrechtlichen Arbeitsvertrags ist die Anstellungsinstanz gemäss § 7 dieses Reglements zuständig.
 
-Interner Stellenwechsel *
-
-Der interne Stellen- oder Funktionswechsel erfolgt durch den Abschluss eines neuen Arbeitsvertrags
-oder durch eine ergänzende schriftliche Vereinbarung. Zuständig auf Seiten der Arbeitgeberin sind die
-bisherige und die neue Anstellungsinstanz. *
-2
-Die Vereinbarung einer neuen Probezeit ist nicht statthaft. Dagegen kann vereinbart werden, dass die
-neue Anstellungsinstanz sowie die betreffende Mitarbeiterin oder der betreffende Mitarbeiter das
-Recht haben, innert einer bestimmten Frist die Rückkehr an den bisherigen Arbeitsplatz zu verlangen.
-Bei einer Rückkehr zur bisherigen Stelle bleiben die Ansprüche der Mitarbeiterin oder des Mitarbei ters gewahrt.
-1
+###### § 2 Beschlüsse und generelle Weisungen
 
-§ 13 *
-
-…
-
-§ 14
-
-Beschäftigung von Mitarbeitenden nach Erreichen der ordentlichen Altersgrenze *
-
-Mitarbeitende, welche die ordentliche Altersgrenze erreicht haben, können aus betrieblichen Gründen
-gemäss § 39 Abs. 2 der Personalordnung 2) befristet weiter beschäftigt werden. Dies gilt auch für ehemalige oder neue Mitarbeitende, die nach dem Erreichen ihrer ordentlichen Altersgrenze eingesetzt
-werden sollen. *
-2
-Die Anstellung erfolgt mit einem befristeten privatrechtlichen Arbeitsvertrag. Er kann zweimal verlängert werden, maximal bis zum Erreichen des 70. Altersjahres. *
-3
-Abweichend von Abs. 2 kann das Arbeitsverhältnis von Mitarbeitenden der Gemeindeschulen, die
-während eines Schulsemesters die ordentliche Altersgrenze erreicht haben, bis zum Semesterende mit
-einem befristeten öffentlich-rechtlichen Arbeitsvertrag verlängert werden. Erfolgt im Anschluss eine
-Weiterbeschäftigung, gilt Abs. 2. *
-4
-…*
-1
-
-III. Arbeitszeit
-§ 15
-
-Jahresarbeitszeit (JAZ)
-
-Die Mitarbeiterinnen und Mitarbeiter leisten ihre Arbeit grundsätzlich auf der Basis einer Jahresar beitszeit (JAZ).
-2
-Die Jahresarbeitszeit dient der effizienten, termin- und qualitätsgerechten Erfüllung von Aufträgen
-und Dienstleistungen der Gemeinde. Zugleich soll sie den Mitarbeiterinnen und Mitarbeitern erlauben,
-ihre Arbeitszeit und ihren Tagesablauf flexibler zu gestalten.
-3
-Die Verwaltungsleiterin oder der Verwaltungsleiter und die Leitung Personal können das Jahresarbeitszeitmodell durch generelle Weisungen weiter konkretisieren. *
-1
+<sup>1</sup> Der Gemeinderat kann das vorliegende Reglement durch Beschlüsse weiter ausführen.
 
-2)
+<sup>2</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär sowie die Abteilungsleitenden und die Leitung Personal können das vorliegende Reglement in ihrem Verantwortungsbereich durch generelle Richtlinien und Weisungen konkretisieren. \*
 
-SG RiE 162.100
+<sup>3</sup> Beschlüsse und generelle Weisungen unterliegen nicht der Publikation, sind aber den betroffenen Mitarbeiterinnen und Mitarbeitern in geeigneter Form zur Kenntnis zu bringen. Sie dürfen nichts enthalten, was der Personalordnung, dem vorliegenden Reglement oder den individuellen Zusicherungen im Arbeitsvertrag widerspricht.
 
-4
+###### § 3 Arbeitsverträge
 
-Personalreglement
+<sup>1</sup> Der Arbeitsvertrag nennt die Vertragsparteien und regelt insbesondere folgende Punkte:
 
-RiE 162.110
+- a) Beginn und Dauer des Arbeitsverhältnisses
+- b) Probezeit
+- c) Funktion und Aufgabenbereich
+- d) Beschäftigungsgrad
+- e) Lohneinstufung
 
-Die Verwaltungsleiterin oder der Verwaltungsleiter kann für gewisse Funktionen oder Funktionsgruppen Weisungen erlassen, die vom Grundmodell der Jahresarbeitszeit abweichen. Im Schulbereich
-regelt das Schulrecht die Zuständigkeiten für abweichende Regelungen. *
-4
-
-§ 15a *
-
-Einsätze bei Wahlen und Abstimmungen
-
-Einsätze von Mitarbeiterinnen und Mitarbeitern bei Wahlen und Abstimmungen gelten nicht als
-Arbeitszeit nach Personalrecht. Es kommen die besonderen Regelungen zu den politischen Rechten
-zur Anwendung.
-1
+<sup>2</sup> Der Arbeitsvertrag kann weitere Punkte beinhalten, so namentlich betreffend Wohnsitz und Bezug einer Dienstwohnung. Individuelle Zusicherungen an die Mitarbeiterin oder den Mitarbeiter sind als solche zu kennzeichnen.
 
-§ 16
+<sup>3</sup> Änderungen der Funktion oder des Aufgabenbereichs sind zulässig, wenn sie dienstlich erforderlich und zumutbar sind. Sie werden der Arbeitnehmerin oder dem Arbeitnehmer schriftlich im Sinne von § 59 Abs. 1 dieses Reglements mitgeteilt. Vorbehalten bleibt in jedem Fall § 42 Abs. 2 Personalordnung.
 
-Soll-Arbeitszeit
-
-Die durchschnittliche wöchentliche Soll-Arbeitszeit beträgt bei einem Beschäftigungsgrad von 100
-Prozent 41 Stunden und 30 Minuten (täglich 8 Stunden und 18 Minuten). Für Teilzeitbeschäftigte reduziert sie sich entsprechend dem Beschäftigungsgrad.
-1
-
-§ 17
-
-Zeiterfassung und Absenzen *
-
-Mitarbeitende müssen ihre tägliche Arbeitszeit und ihre Absenzen im digitalen Personalinformationssystem erfassen. *
-1bis
-Die Mitarbeitenden sind verantwortlich für die korrekte Erfassung der Arbeitszeit und Absenzen. *
-2
-Bei missbräuchlicher Zeiterfassung können personalrechtliche Massnahmen ergriffen werden. *
-1
-
-§ 18
-
-Bezahlte Abwesenheit *
-
-Bei bezahlter Abwesenheit wird Arbeitszeit bis höchstens 8 Stunden 18 Minuten pro Tag angerechnet. *
-2
-Bei Dienstreisen wird mit Zustimmung der direkten Vorgesetzten die effektive Reise- und Arbeitszeit
-bis maximal 10 Stunden pro Tag angerechnet. Dies gilt auch für Kursbesuche der Weiterbildung im
-Interesse der Arbeitgeberin, wobei individuelle Vereinbarungen vorbehalten bleiben. *
-3
-Die Teilnahme als Zuhörerin oder Zuhörer an öffentlichen Informationsveranstaltungen sowie die
-Wahrnehmung allfälliger Repräsentationspflichten gelten für Mitarbeiterinnen und Mitarbeiter ab dem
-Anforderungsniveau 9 nicht als Arbeitszeit. Bei anderen Mitarbeiterinnen und Mitarbeitern gilt die
-Teilnahme an solchen Veranstaltungen als Arbeitszeit, soweit sie von den direkten Vorgesetzten angeordnet wurde. *
-1
-
-§ 19
-
-Werktagsarbeit, Tagesarbeit
-
-Mitarbeiterinnen und Mitarbeiter erledigen ihre Arbeit in der Regel von Montag bis Freitag (Werk tagsarbeit) im Zeitfenster von 6 Uhr bis 20 Uhr (Tagesarbeit). Vorbehalten bleiben abweichende
-Arbeitszeiten, die sich aufgrund betriebsspezifischer Öffnungszeiten, eines betriebsbedingten Dienstplans oder aufgrund der ausgeübten Funktion ergeben. *
-2
-Als Abendarbeit gilt die Zeit, welche von 20 Uhr bis 23 Uhr geleistet wird.
-3
-Als Nachtarbeit gilt die Zeit, welche vor 6 Uhr oder nach 23 Uhr geleistet wird.
-4
-Als Samstagsarbeit gilt die Zeit, welche von Freitag, 23 Uhr, bis Samstag, 23 Uhr geleistet wird.
-5
-Als Sonn- und Feiertagsarbeit gilt die Zeit, welche von Samstag, 23 Uhr, bis Sonntag, 23 Uhr, sowie
-im gleichen Zeitrahmen an gesetzlichen Feiertagen geleistet wird. *
-1
-
-§ 19a *
-
-Zuschläge für Nacht- sowie Sonn- und Feiertagsarbeit
-
-Für Arbeit in der Nacht sowie an Sonn- und Feiertagen wird ein Zuschlag ausgerichtet, sofern die
-Arbeit von der Vorgesetzten oder dem Vorgesetzten angeordnet ist.
-2
-Bezüglich Anspruchsberechtigung und Höhe der Zuschläge gelten die Bestimmungen der Lohnordnung.
-1
-
-5
-
-Personalreglement
-
-§ 19b *
-
-RiE 162.110
-
-Zuschläge für kurzfristig angeordnete Abend- oder Samstagsarbeit
-
-Wird Abend- oder Samstagsarbeit weniger als 48 Stunden vor Beginn des Arbeitseinsatzes angeordnet, wird ein Zuschlag ausgerichtet.
-2
-Bezüglich Anspruchsberechtigung und Höhe der Zuschläge gelten die Bestimmungen der Lohnordnung.
-1
-
-§ 19c *
-
-Homeoffice
-
-Homeoffice ermöglicht den Mitarbeiterinnen und Mitarbeitern, unter Berücksichtigung der betrieblichen Anforderungen regelmässig einen Teil ihrer Arbeitszeit im Rahmen des Jahresarbeitszeitmodells
-ausserhalb des Betriebs zu erbringen.
-2
-Homeoffice wird auf Antrag der Vorgesetzten von der Anstellungsinstanz bewilligt, sofern sich der
-Aufgabenbereich dafür eignet und der ausserbetriebliche Arbeitsplatz die erforderlichen Voraussetzungen erfüllt.
-3
-In einer Vereinbarung werden die Präsenzzeiten und die maximale Arbeitszeit definiert, die im Rahmen des Homeoffice geleistet werden dürfen. Zuständig ist die Anstellungsinstanz.
-4
-Die Bestimmungen betreffend Zuschläge für Arbeit in der Nacht sowie an Sonn- und Feiertagen sind
-beim Homeoffice nicht anwendbar, sofern die Arbeit nicht ausdrücklich für diese Zeiträume angeordnet wurde.
-5
-Die Verwaltungsleiterin oder der Verwaltungsleiter regelt die Einzelheiten in einer Richtlinie. *
-1
-
-§ 19d *
-
-Vertrauensarbeitszeit
-
-Für die Verwaltungsleiterin oder den Verwaltungsleiter, die Generalsekretärin oder den Generalse kretär sowie für die Abteilungsleitungen und die Leitungen der Stabsstellen, welche Mitglieder der Erweiterten Geschäftsleitung sind, gilt die Vertrauensarbeitszeit. Sie sind von der Erfassung der Arbeitszeit gemäss § 17 befreit. § 19c bleibt vorbehalten. *
-2
-Die Vertrauensarbeitszeit orientiert sich an der Jahresarbeitszeit auf der Basis von 41.5 Stunden pro
-Woche.
-3
-Die durchschnittliche wöchentliche Höchstarbeitszeit von 50 Stunden soll nicht überschritten werden. Die Aufgaben sind so zu organisieren, dass genügend Ruhe- und Erholungszeit gewährleistet ist.
-4
-Die §§ 18 Abs. 1 und 2, 19 bis 19b sowie 21 bis 23a kommen nicht zur Anwendung.
-5
-Abwesenheiten in Folge von Ferien, Weiterbildungen, unverschuldeter Arbeitsunfähigkeit oder bezahltem Urlaub sind zu dokumentieren. *
-6
-Die Arbeitsbelastung wird regelmässig mit der oder dem Vorgesetzten sowie dem zuständigen
-Gemeinderatsmitglied besprochen. Bei einer länger dauernden Überbeanspruchung trifft der
-Gemeinderat entsprechende Massnahmen. *
-1
-
-§ 19e *
-
-Ausgleich Vertrauensarbeitszeit
-
-Als Ausgleich für allfällige Mehrleistungen werden den Mitarbeitenden mit Vertrauensarbeitszeit
-fünf Ferientage pro Kalenderjahr gutgeschrieben.
-2
-Der Bezug dieser Ferientage richtet sich nach den personalrechtlichen Bestimmungen zum Ferienbe zug.
-3
-Wird das Arbeitsverhältnis unterjährig aufgelöst, reduziert sich der Anspruch auf zusätzliche Ferientage gemäss Abs. 1 anteilmässig.
-1
-
-6
-
-Personalreglement
-
-§ 20
-
-RiE 162.110
-
-Zeiteinteilung
-
-Mitarbeiterinnen und Mitarbeiter sprechen ihre Arbeitszeit mit ihren direkten Vorgesetzten und dem
-Arbeitsteam ab. Sie informieren weitere Mitarbeiterinnen und Mitarbeiter, die von der Zeiteinteilung
-Kenntnis haben müssen. Bei Uneinigkeit entscheiden die direkten Vorgesetzten, wobei diese auf die
-Interessen des Betriebs und die Interessen der betroffenen Mitarbeiterin oder des betroffenen Mitarbeiters sowie des Arbeitsteams angemessen Rücksicht nehmen.
-2
-Die flexible Zeiteinteilung berücksichtigt namentlich
-a)
-die Erfüllung der Aufträge und Dienstleistungen der Gemeinde,
-b)
-die Teamarbeit,
-c)
-die generelle Erreichbarkeit der Mitarbeiterin oder des Mitarbeiters,
-d)
-die individuellen Bedürfnisse der Mitarbeiterinnen und Mitarbeiter.
-1
-
-Die Anstellungsinstanz ist befugt, im Sinne von Abs. 2 lit. a – c Präsenzzeiten für einzelne ihr unter stellte Mitarbeitende anzuordnen. § 15 Abs. 3 und 4 bleiben vorbehalten. *
-3
-
-§ 21
-1
-
-Einschränkungen
-
-Für die Erbringung der Arbeitsleistungen gelten folgende Einschränkungen: *
-a)
-Die tägliche Arbeitszeit beträgt maximal 12 Stunden.
-b)
-Die wöchentliche Arbeitszeit beträgt maximal 50 Stunden.
-c) *
-Bei Nachtarbeit darf die tägliche Arbeitszeit der Mitarbeitenden neun Stunden nicht überschreiten; sie muss, mit Einschluss der Pausen, innerhalb eines Zeitraums von zehn Stunden liegen.
-d) *
-Abend-, Nacht-, Samstags- oder Sonn- und Feiertagsarbeit darf nur ausnahmsweise geleistet werden. Diese muss den betroffenen Mitarbeitenden möglichst früh im Voraus
-angezeigt werden. Vorbehalten bleibt § 19 Abs. 1 Satz 2.
-e) *
-Die tägliche Arbeitszeit von Jugendlichen unter 18 Jahren beträgt maximal 9 Stunden pro
-Tag.
-f) *
-Bei der Einteilung der Arbeitszeit ist auf die persönlichen und familiären Verpflichtungen
-der Mitarbeitenden angemessen Rücksicht zu nehmen.
-
-Abweichungen von den Einschränkungen gemäss Abs. 1 lit. a, b und e müssen von den Vorgesetzen
-genehmigt werden. *
-2
-Diese Bestimmung findet auch auf Teilzeitbeschäftigte Anwendung. Bei der Bemessung der Höchstarbeitszeiten gemäss Bst. a und b wird die Verpflichtung der Teilzeitbeschäftigten aus anderen
-Arbeitsverhältnissen berücksichtigt. *
-3
-Lärm verursachende Tätigkeiten werden nur in Ausnahmefällen vor 7 Uhr, zwischen 12 und 13 Uhr
-sowie nach 19 Uhr ausgeführt.
-4
-…*
-1bis
-
-§ 21a *
-
-Pausen und Ruhezeiten
-
-Pro Arbeitstag können zwei Arbeitspausen von insgesamt 30 Minuten eingelegt werden. Die Zeit der
-Arbeitspausen gilt als Arbeitszeit.
-2
-Nach spätestens sechs Stunden Arbeitszeit erfolgt eine unbezahlte Mittags- bzw. Verpflegungspause,
-welche mindestens 30 Minuten dauert und es den Mitarbeitenden erlaubt, den Arbeitsplatz zu verlassen. Aus betrieblichen Gründen können die Abteilungsleitungen längere Pausen anordnen.
-3
-Den Mitarbeitenden ist eine tägliche Ruhezeit von mindestens elf Stunden zu gewähren.
-4
-Die Ruhezeit kann für Mitarbeitende ab 18 Jahren einmal während der Woche bis auf acht Stunden
-herabgesetzt werden, sofern die Dauer von elf Stunden im Durchschnitt von zwei Wochen eingehalten
-wird. *
-5
-Innert zwei Wochen muss wenigstens einmal ein Sonntag als wöchentlicher Ruhetag unmittelbar vor
-oder nach der täglichen Ruhezeit freigegeben werden.
-1
-
-7
-
-Personalreglement
-
-RiE 162.110
-
-Sonntagsarbeit von einer Dauer von fünf Stunden ist durch Freizeit auszugleichen. Dauert sie länger
-als fünf Stunden, so ist während der vorhergehenden oder der nachfolgenden Woche im Anschluss an
-die tägliche Ruhezeit ein auf einen Arbeitstag fallender Ersatzruhetag von mindestens 24 aufeinander
-folgenden Stunden zu gewähren.
-6
-
-§ 21b *
-
-Pikettdienst
-
-Als Pikettdienst gilt die angeordnete und auf die sofortige Abrufmöglichkeit beschränkte Einsatzbereitschaft, die ausserhalb des angestammten Arbeitsortes und ausserhalb der vereinbarten Sollarbeits zeit geleistet wird.
-2
-Sie kann durch die zuständige Betriebsleitung oder Abteilungsleitung angeordnet werden, um ausserordentliche Situationen abzudecken. Mitarbeitende mit Betreuungspflichten dürfen nur mit deren
-Einwilligung eingesetzt werden.
-3
-Mitarbeitende dürfen im Zeitraum von vier Wochen an höchstens sieben Tagen auf Pikett sein oder
-Piketteinsätze leisten. Nach Beendigung des letzten Pikettdienstes dürfen betroffene Mitarbeitende
-während den zwei darauf folgenden Wochen nicht mehr zum Pikettdienst aufgeboten werden.
-4
-Ausnahmsweise können Mitarbeitende im Zeitraum von vier Wochen an höchstens 14 Tagen auf Pikett sein, sofern die Anzahl der tatsächlichen Piketteinsätze im Durchschnitt eines Kalenderjahres
-nicht mehr als fünf Einsätze pro Monat ausmacht.
-5
-Bei Teilzeitmitarbeitenden erfolgt die Anordnung von Pikettdienst maximal proportional zum vertraglich vereinbarten Beschäftigungsgrad. Schwangere und stillende Mütter dürfen nicht über die vereinbarte ordentliche Dauer der täglichen Arbeit hinaus beschäftigt und für Pikettdienst aufgeboten
-werden.
-6
-Im Falle eines Piketteinsatzes wird die effektive Arbeitszeit angerechnet sowie eine Wegpauschale
-gemäss Lohnreglement gewährt.
-7
-Die Pikettdienstentschädigung und allfällige Zuschläge für den eigentlichen Piketteinsatz richten sich
-nach dem Lohnreglement. Es wird keine zusätzliche Vergütung für ausserordentliche Einsätze
-gewährt.
-1
-
-§ 21c *
-
-Einsatz bei ausserordentlichen Ereignissen
-
-Bei ausserordentlichen Ereignissen, insbesondere bei Schneefall, Glatteis, Unwetter, Katastrophen
-oder Cyberangriffen, können von der zuständigen Einsatzleitung zusätzlich zu den Mitarbeitenden, die
-einen Piketteinsatz leisten, weitere Mitarbeitende für Soforteinsätze aufgeboten werden.
-2
-Die Vergütung für diese Soforteinsätze richtet sich nach dem Lohnreglement.
-1
-
-§ 22 *
-
-Jahresarbeitszeitsaldo und Bandbreiten der Arbeitszeitschwankungen
-
-Die effektiv geleistete Arbeitszeit soll pro Kalenderjahr der hochgerechneten wöchentlichen Arbeitszeit gemäss § 16 dieses Reglements entsprechen.
-2
-Führen Arbeitszeitschwankungen zu Mehr- oder Minderleistungen, dürfen diese jeweils am von der
-Verwaltungsleiterin oder dem Verwaltungsleiter festgelegten Stichtag maximal plus 40 respektive mi nus 40 Stunden erreichen. *
-3
-Mehrleistungen von über 40 Stunden verfallen, sofern sie nicht als betrieblich bedingt vom oder von
-der direkten Vorgesetzten genehmigt wurden. Bei Minderleistungen erfolgt ab der 41. Stunde ein entsprechender Lohnabzug.
-4
-Wenn es die Interessen des Betriebs erfordern, können die direkten Vorgesetzten unter Berücksichtigung von § 21 dieses Reglements zeitweilig die Bandbreite der Arbeitszeitschwankungen bis zu plus
-80 Stunden erweitern.
-5
-Im gleichen Sinne kann die Anstellungsinstanz auf schriftlichen Antrag der Vorgesetzten die Band breite der Arbeitszeitschwankungen auf plus 120 respektive minus 60 Stunden erweitern. Mit dem Antrag muss ein Vorschlag unterbreitet werden, mit welchen Massnahmen der Jahreszeitsaldo im Umfang von Abs. 2 innert nützlicher Frist wieder erreicht werden soll.
-1
-
-8
-
-Personalreglement
-
-RiE 162.110
-
-Vorbehalten bleiben besondere Bestimmungen für bestimmte Funktionen oder Funktionsgruppen
-gemäss § 15 Abs. 4 sowie für Teilzeitbeschäftigte gemäss § 22a dieses Reglements.
-6
-…
-5bis
-
-§ 22a *
-
-Jahresarbeitszeitsaldo für Teilzeitbeschäftigte
-
-Für Teilzeitbeschäftigte gelten grundsätzlich bezüglich der maximalen Abweichung die gleichen
-Werte wie für Vollzeitbeschäftigte.
-2
-…*
-3
-Sollen Teilzeitbeschäftigte während eines längeren Zeitraums betriebsbedingt Mehrleistungen erbringen, kann die Anstellungsinstanz eine befristete Vertragsänderung vereinbaren. Dauern die Mehrleistungen mehr als vier Monate, ist das Pensum anzupassen. *
-4
-Ist eine befristete Vertragsänderung gemäss Abs. 3 aus betrieblichen Gründen nicht zweckmässig, da
-der zusätzliche Arbeitseinsatz zeitlich nicht planbar ist, kann die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär bzw. die Gemeindepräsidentin oder der
-Gemeindepräsident als Anstellungsinstanz eine Barvergütung vereinbaren. *
-5
-Insgesamt darf die Mehrarbeit das Pensum einer Vollzeitbeschäftigung nicht übersteigen.
-6
-Beträgt das Pensum weniger als 50 %, kann die Anstellungsinstanz die Bandbreiten der Arbeitszeit schwankungen gemäss § 22 anpassen. Die Einschränkung muss der oder dem betroffenen Mitarbeitenden mindestens einen Monat im Voraus schriftlich mitgeteilt werden. *
-1
-
-§ 22b *
-
-Steuerung des Jahresarbeitszeitsaldos
-
-Die Mitarbeitenden schliessen ihre Zeiterfassung jeweils bis zum von der Verwaltungsleiterin oder
-dem Verwaltungsleiter festgelegten Stichtag ab. Die Vorgesetzten kontrollieren und visieren diese anschliessend bis zum dafür festgelegten Stichtag. *
-2
-Mindestens zweimal pro Jahr besprechen die direkten Vorgesetzten mit ihren Mitarbeiterinnen und
-Mitarbeitern die Arbeitszeitplanung.
-3
-Weicht die effektiv geleistete Arbeitszeit erheblich von der Arbeitszeitplanung ab, treffen die direkten Vorgesetzten nach Anhörung der Mitarbeiterinnen und Mitarbeiter die notwendigen Massnahmen.
-4
-Sie können die Bandbreite der Arbeitszeitschwankungen gemäss § 22 Abs. 2 hiervor auf plus 20 oder
-minus 20 Stunden herabsetzen. Eine solche Einschränkung muss den Mitarbeiterinnen und Mitarbeitern mindestens einen Monat im Voraus schriftlich mitgeteilt werden.
-1
-
-§ 23 *
-
-Kompensation
-
-Mehrleistungen sind in der Regel durch Freizeit zu kompensieren. Die Kompensation kann stundenoder tageweise erfolgen.
-2
-Die Kompensation darf den Bezug des Ferienguthabens des laufenden Kalenderjahrs nicht beeinträchtigen.
-3
-Der Abbau positiver Arbeitszeitsaldi ist wie die Zeiteinteilung gemäss § 20 dieses Reglements mit
-den direkten Vorgesetzten abzusprechen.
-4
-Ist eine Kompensation betriebsbedingt nicht oder nur teilweise möglich, kommt § 23a zur Anwendung.
-1
-
-§ 23a *
-
-Barvergütung
-
-Sind Mehrleistungen innert zwölf Monaten ausnahmsweise nicht kompensierbar, kann die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär bzw. die
-Gemeindepräsidentin oder der Gemeindepräsident als Anstellungsinstanz auf schriftlichen Antrag der
-Vorgesetzten und nach Rücksprache mit der Leitung Personal eine Barvergütung bewilligen. *
-1bis
-Die einzelnen Gemeinderatsmitglieder werden über Bewilligungen von Barvergütungen in ihrem
-Ressort informiert. *
-2
-…*
-1
-
-9
-
-Personalreglement
-
-RiE 162.110
-
-Die Bewilligung einer Barvergütung erfordert die Zustimmung der oder des betroffenen Mitarbeitenden. *
-3
-
-§ 24
-
-Austritt
-
-Auf den Austritt einer Mitarbeiterin oder eines Mitarbeiters hin ist ein Saldo von null anzustreben.
-Ist eine Kompensation bis zum Ende des Arbeitsverhältnisses aus betrieblichen Gründen nicht mög lich, so wird ein positiver Saldo zum üblichen Stundenansatz entschädigt. In gleicher Weise führen
-Minderleistungen zu einem entsprechenden Lohnabzug.
-1
-2
-
-§ 25 *
-
-…
-
-IV. Ferien
-§ 26
-
-Umfang
-
-Die Arbeitgeberin gewährt ihren Mitarbeiterinnen und Mitarbeitern Ferien im Umfang von § 13 Personalordnung.
-2
-…*
-3
-…*
-1
-
-§ 27
-
-Bestimmung des Zeitpunktes
-
-Der Zeitpunkt der Ferien der Mitarbeitenden wird in Absprache mit den direkten Vorgesetzten und
-dem Arbeitsteam festgelegt. Die direkten Vorgesetzten nehmen auf die Wünsche der Mitarbeitenden
-und die Interessen des Betriebs angemessen Rücksicht. *
-2
-Pro Jahr sollen mindestens zwei Ferienwochen ohne Unterbrechung bezogen werden. Dauert die Abwesenheit mehr als vier Wochen, muss vorgängig die Zustimmung der Anstellungsinstanz eingeholt
-werden.
-1
-
-§ 28
-
-Übertragung der Ferien
-
-Ferien, die aus betrieblichen Gründen nicht bezogen werden können, werden auf das folgende Jahr
-übertragen.
-2
-Freiwillig nicht bezogene Ferien können bis zum 31. März des Folgejahres nachgeholt werden.
-1
-
-§ 29
-
-Ersatz bei Krankheit oder Unfall in den Ferien
-
-Verunfallen oder erkranken Mitarbeiterinnen oder Mitarbeiter während den Ferien, so haben sie Anspruch auf Ersatz der ausgefallenen Ferientage, sofern die Krankheit oder der Unfall unverzüglich gemeldet und Grad und Dauer der Arbeitsunfähigkeit ärztlich bescheinigt wird.
-1
-
-§ 30
-
-Arbeitsfreie Tage
-
-1
-
-Neben den gesetzlichen Feiertagen sind folgende Nachmittage arbeitsfrei:
-a)
-Fasnachtsmontag und Fasnachtsmittwoch
-b)
-Gründonnerstag
-c)
-Heiliger Abend
-d)
-Silvester
-
-2
-
-Die Verwaltungsleiterin oder der Verwaltungsleiter erklärt zwei weitere Tage für arbeitsfrei. *
-
-§ 31
-
-Austritt und Todesfall
-
-Sind beim Austritt einer Mitarbeiterin oder eines Mitarbeiters noch Ferien ausstehend, kann eine fi nanzielle Abgeltung nur beansprucht werden, wenn die verbleibenden Ferientage aus betrieblichen
-Gründen nicht bezogen werden können.
-1
-
-10
-
-Personalreglement
-
-RiE 162.110
-
-Den Mitarbeiterinnen und Mitarbeitern, die bis zum Austritt mehr Ferien bezogen haben, als ihnen
-zugestanden hätten, wird der Lohn entsprechend gekürzt, falls sie das Arbeitsverhältnis selbst gekündigt haben oder dieses wegen Gründen, die in der Person der Mitarbeiterin oder des Mitarbeiters lie gen, aufgelöst wird.
-3
-Beim Tod einer Mitarbeiterin oder eines Mitarbeiters haben bereits bezogene oder noch ausstehende
-Ferien keine Auswirkung auf Lohn oder Weiterzahlung des Lohns.
-2
-
-V. Urlaub
-§ 32
-
-Gesuch
-
-Das Gesuch um bezahlten Urlaub wird nach Massgabe von § 14 Abs. 3 Personalordnung und den Regelungen dieses Reglements bewilligt. *
-2
-Über die Bewilligung von bezahltem Urlaub bis zu fünf Arbeitstagen entscheiden die direkten Vorgesetzten. Bei länger dauerndem oder wiederkehrendem Urlaub entscheidet die Anstellungsinstanz nach
-Rücksprache mit der Leitung Personal. *
-1
-
-§ 33
-
-Öffentliches Amt
-
-1
-
-Als Ausübung eines öffentlichen Amts gemäss § 14 Personalordnung gelten
-a)
-die Arbeit als Mitglied eidgenössischer, kantonaler und kommunaler Behörden und Kommissionen sowie kirchlicher Behörden;
-b)
-die Tätigkeit als Expertin oder Experte an staatlichen oder staatlich anerkannten Prüfungen.
-
-2
-
-Die Bestimmungen über die Nebenbeschäftigungen gelten sinngemäss. 3)
-
-§ 34
-1
-
-Sitzung der Personalverbände und Personalausschüsse
-
-Als Teilnahme an Sitzungen der Personalverbände gemäss § 14 Personalordnung gilt die Mitwirkung
-a)
-als Mitglied der von Personalverbänden gewählten Vorstände;
-b)
-als Delegierte oder Delegierter von Personalverbänden in Dachorganisationen oder zwischenverbandlichen Arbeitsgemeinschaften;
-c)
-als Mitglied der von Personalverbänden zur Behandlung von Personal- oder Fachfragen
-gebildeten Kommissionen oder von gewählten Personalausschüssen.
-
-§ 35 *
-
-Jubiläumstag
-
-Bei jedem Dienstjubiläum gemäss § 18 der Lohnordnung hat die Mitarbeiterin oder der Mitarbeiter
-Anspruch auf einen Jubiläumstag in Form eines arbeitsfreien Tages.
-2
-Der Jubiläumstag ist spätestens innert sechs Monaten seit dem Zeitpunkt des Jubiläums zu beziehen.
-Ansonsten verfällt der Anspruch. *
-1
-
-§ 36
-
-Persönliche Angelegenheiten *
-
-Persönliche Angelegenheiten werden nach Möglichkeit ausserhalb der Arbeitszeit erledigt. *
-Anspruch auf bezahlten Urlaub für persönliche Angelegenheiten besteht bei folgenden Ereignissen
-im nachgenannten Umfang: *
-a) *
-Heirat der Mitarbeiterin oder des Mitarbeiters: 2 Tage; Heirat naher Angehöriger: 1 Tag
-b) *
-…
-c) *
-…
-d) *
-Todesfall naher Angehöriger oder vergleichbar nahestehender Personen: Bis zu 4 Tagen,
-je nach Aufwand und Reisezeit
-1
-2
-
-3)
-
-§ 33 Abs. 2 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-
-11
-
-Personalreglement
-
-e) *
-f) *
-g) *
-
-RiE 162.110
-
-Betreuung von nahen Angehörigen mit gesundheitlicher Beeinträchtigung bis zu 3 Tagen
-pro Ereignis; der Betreuungsurlaub beträgt höchstens zehn Tage pro Kalenderjahr
-Wohnungswechsel: 1 Tag
-Bei Vorladungen vor eine Behörde oder ein Gericht als Partei, Zeugin oder Zeuge, Auskunftsperson oder Expertin oder Experte im erforderlichen Umfang
-
-Als nahe Angehörige im Sinne dieses Reglements gelten alle Verwandten in auf- und absteigender
-Linie und die Geschwister sowie die Ehegattin bzw. der Ehegatte, die eingetragene Partnerin bzw. der
-eingetragene Partner, die Person, mit welcher eine faktische Lebensgemeinschaft geführt wird, und die
-Schwiegereltern. Als Kinder gelten diejenigen Personen, zu denen ein Kindesverhältnis im zivilrechtlichen Sinne besteht. *
-4
-In begründeten Fällen können die Vorgesetzten ausnahmsweise von der Mitarbeiterin bzw. dem Mitarbeiter einen Nachweis für den Urlaubsgrund verlangen. *
-3
-
-§ 37
-
-Weiterbildung
-
-Die Arbeitgeberin fördert die Weiterbildung ihrer Mitarbeiterinnen und Mitarbeiter.
-Sie gewährt in der Regel bezahlten Urlaub und übernimmt die Kosten, wenn Mitarbeiterinnen und
-Mitarbeiter Weiterbildungskurse im Interesse der Arbeitgeberin besuchen. Weiterbildung im überwiegenden Interesse der Mitarbeiterin oder des Mitarbeiters kann angemessen unterstützt werden.
-3
-Über die Gewährung von bezahltem Urlaub entscheiden direkte Vorgesetzte und Anstellungsinstanz
-nach Massgabe von § 32 dieses Reglements. Eine Kombination von bezahltem und unbezahltem Urlaub ist möglich.
-4
-Hinsichtlich der Tragung der Kurskosten und weiterer Spesen entscheidet die Anstellungsinstanz
-nach Rücksprache mit der Leitung Personal im Rahmen ihrer Finanzkompetenzen und des Spesenre glements. *
-5
-Leistet die Arbeitgeberin Beiträge an die Weiterbildung einer Mitarbeiterin oder eines Mitarbeiters
-von über CHF 5'000, werden die Modalitäten schriftlich vereinbart. Die Vereinbarung sieht eine vollständige oder teilweise Rückzahlung dieses Beitrags vor, wenn das Arbeitsverhältnis vor einem bestimmten Zeitpunkt ohne Zutun der Arbeitgeberin aufgelöst wird. *
-1
-2
-
-§ 37a *
-
-Bezahlter Urlaub für Lernende
-
-Lernende, die eine Berufslehre absolvieren, haben insbesondere für Prüfungsvorbereitungen Anspruch auf fünf Tage bezahlten Urlaub pro Lehrjahr (sogenannte Lerntage). Die Lerntage stehen den
-Lernenden zur flexiblen Nutzung zur Verfügung.
-2
-Der Bezug der Lerntage ist von den direkten Vorgesetzten unter besonderer Beachtung der Bedürfnisse der Lernenden sowie unter Berücksichtigung der betrieblichen Bedürfnisse zu bewilligen.
-3
-Werden innert eines Lehrjahres Lerntage nicht bezogen, verfällt der Anspruch am Ende des Lehrjahres.
-1
-
-§ 37b *
-
-Bezahlter Urlaub für ausserschulische Jugendarbeit
-
-Mitarbeiterinnen und Mitarbeiter erhalten bis zum vollendeten 30. Altersjahr bezahlten Urlaub von
-bis zu fünf Arbeitstagen pro Kalenderjahr für unentgeltliche leitende, betreuende oder beratende Tätigkeit im Rahmen der ausserschulischen Jugendarbeit in einer kulturellen, sportlichen oder sozialen Organisation. Der Urlaub wird auch für die notwendige Aus- und Weiterbildung gewährt.
-2
-Der Zeitpunkt und die Dauer des Urlaubs werden frühzeitig mit den Vorgesetzten vereinbart. Dabei
-werden die beidseitigen Interessen berücksichtigt.
-3
-Die Lohnzahlung erfolgt unter Verrechnung mit allfälligen Lohnersatzzahlungen Dritter.
-1
-
-12
-
-Personalreglement
-
-§ 38 *
-
-RiE 162.110
-
-Weiterer bezahlter und unbezahlter Urlaub
-
-Die Anstellungsinstanz kann nach Rücksprache mit der Leitung Personal folgende Urlaube bewilligen: *
-a)
-bezahlten oder unbezahlten Urlaub, namentlich zur Teilnahme von Mitarbeiterinnen oder
-Mitarbeitern an kulturellen und sportlichen Anlässen von nationaler Bedeutung;
-b)
-unbezahlten Urlaub für die Betreuung und Begleitung von Angehörigen bei schweren Erkrankungen oder in schweren Lebenskrisen.
-1
-
-Im Falle von Bst. b) wird der bisherige Arbeitsplatz im Rahmen der betrieblichen Möglichkeiten ga rantiert.
-2
-
-§ 39
-
-Unbezahlter Urlaub
-
-Über die Gewährung von unbezahltem Urlaub entscheiden direkte Vorgesetzte und Anstellungsinstanz nach Massgabe von § 32 dieses Reglements.
-1bis
-Der Bezug des Ferienguthabens des laufenden Kalenderjahrs und der Abbau älterer Ferienguthaben
-sind zu berücksichtigen. *
-2
-Bei unbezahltem Urlaub von mehr als drei Monaten wird der Ferienanspruch entsprechend gekürzt.
-1
-
-§ 40
-
-Kompensation
-
-Fällt der Urlaubsgrund in die Ferien oder auf einen arbeitsfreien Tag einschliesslich dienstfreier
-Samstag oder Sonntag, so wird der Urlaub nicht vor- oder nachgewährt.
-2
-Freiwillig nicht bezogener Urlaub begründet keinen Anspruch auf Ersatz.
-3
-Krankheit nach Antritt des Urlaubs verlängert diesen nicht.
-1
-
-VI. Schwangerschafts-, Mutterschafts- und Elternurlaub *
-§ 41
-
-Meldung
-
-Die Mitarbeiterin spricht den Beginn des Schwangerschafts- und des geplanten Mutterschaftsurlaubs
-gemäss § 15 Abs. 1 Personalordnung mit ihren direkten Vorgesetzten frühzeitig ab, spätestens aber
-drei Monate vor der voraussichtlichen Niederkunft. *
-2
-…*
-1
-
-§ 41a *
-1
-
-Anspruch auf Mutterschaftsurlaub
-
-Der Anspruch auf bezahlten Mutterschaftsurlaub entsteht:
-a)
-wenn das Kind lebensfähig geboren wird oder
-b)
-bei einer Totgeburt, sofern die Schwangerschaft mindestens 23 Wochen gedauert hat.
-
-Eine verspätete Geburt zieht keine Kürzung des vereinbarten Mutterschaftsurlaubs nach sich.
-Bei befristeten Arbeitsverhältnissen endet der Lohnanspruch mit Ablauf der Befristung. Danach richtet sich die Mutterschaftsentschädigung nach dem Bundesgesetz über den Erwerbsersatz (Erwerbsersatzgesetz, EOG) vom 25. September 1952.
-2
-3
-
-§ 41b *
-
-Krankheit und Unfall
-
-Krankheit oder Unfall nach Antritt des Mutterschaftsurlaubs verlängert den Urlaub nicht.
-Mitarbeiterinnen, die vor der Niederkunft einen Teil ihres Mutterschaftsurlaubs gemäss § 15 Abs. 1
-der Personalordnung als Schwangerschaftsurlaub beziehen und während dieses Urlaubs krank werden
-oder verunfallen, haben Anspruch auf Verlängerung des Mutterschaftsurlaubs im Ausmass der ärztlich
-bescheinigten Absenz in den letzten zwei Wochen vor der Niederkunft.
-1
-2
-
-13
-
-Personalreglement
-
-RiE 162.110
-
-Auf Gesuch der Mitarbeiterin kann, sofern der Gesundheitszustand oder die arbeitsmedizinische Notwendigkeit ärztlich bescheinigt wird, die Gesamtdauer des Schwangerschafts- und Mutterschaftsurlaubs um höchstens vier Wochen verlängert werden. Der frühestmögliche Beginn des verlängerten
-Schwangerschafts- und Mutterschaftsurlaubs kann um maximal sechs Wochen vor dem errechneten
-Geburtstermin vorverschoben werden.
-3
-
-§ 42
-
-Dauer des Mutterschaftsurlaubs *
-
-Bei einem Spitalaufenthalt eines Neugeborenen verlängert sich der Mutterschaftsurlaub bzw. der Anspruch auf Mutterschaftsentschädigung gemäss Art. 16c Abs. 3 des Erwerbsersatzgesetzes um die
-Dauer der Hospitalisierung, höchstens aber um acht Wochen, sofern: *
-a) *
-das Neugeborene unmittelbar nach der Geburt ununterbrochen während mindestens zwei
-Wochen im Spital verweilt und
-b) *
-der Nachweis vorliegt, dass bereits vor der Niederkunft beschlossen wurde, die Erwerbstätigkeit nach Ende des Mutterschaftsurlaubs fortzusetzen.
-1
-
-Der mindestens zweiwöchige Aufenthalt des Neugeborenen im Spital sowie die effektive Dauer des
-Spitalaufenthalts des Neugeborenen sind mit ärztlichem Attest zu belegen. *
-3
-Der Anspruch auf Mutterschaftsentschädigung endet vorzeitig am Tag der Wiederaufnahme einer Erwerbstätigkeit, unabhängig vom Beschäftigungsgrad. *
-4
-Die Ferien dürfen nicht gekürzt werden, wenn: *
-a)
-eine Mitarbeiterin wegen Schwangerschaft bis zu zwei Monaten an der Arbeitsleistung
-verhindert ist;
-b)
-eine Mitarbeiterin einen Mutterschaftsurlaub nach § 15 Abs. 1 der Personalordnung bezieht.
-2
-
-§ 43
-
-Sicherung des Arbeitsplatzes
-
-Für die Zeit eines Schwangerschafts- oder Elternurlaubs wird der Mitarbeiterin oder dem Mitarbeiter
-der bisherige Arbeitsplatz im Rahmen der betrieblichen Möglichkeiten garantiert.
-1
-
-§ 44
-
-Änderung des Beschäftigungsgrads
-
-Unter Berücksichtigung der betrieblichen Verhältnisse kann auf Gesuch der Mitarbeiterin sowohl für
-die Zeit der Schwangerschaft als auch für die Zeit nach der Schwangerschaft der bisherige Beschäfti gungsgrad geändert werden. Zuständig ist die Anstellungsinstanz.
-2
-Diese Bestimmung ist sinngemäss auf Väter anwendbar, welche Erziehungs- und Betreuungspflichten übernehmen.
-1
-
-§ 45
-
-Vertragliche Einigung
-
-Urlaub, Reduktion des Beschäftigungsgrads und weitere Punkte werden in einer Vereinbarung gere gelt.
-2
-Zuständig ist die Anstellungsinstanz, welche sowohl den betrieblichen Erfordernissen wie auch den
-Interessen der Mitarbeiterin oder des Mitarbeiters angemessen Rechnung trägt.
-1
-
-§ 45a *
-
-Arbeitszeit und Stillzeit bei Schwangerschaft und Mutterschaft *
-
-Schwangere und stillende Mitarbeiterinnen dürfen nicht über die vereinbarte ordentliche Dauer der
-täglichen Arbeit hinaus beschäftigt werden, jedoch keinesfalls über 9 Stunden. *
-2
-Wird die Erwerbstätigkeit wieder aufgenommen, ist während des ersten Lebensjahres des Kindes die
-für das Stillen oder für das Abpumpen von Milch erforderliche Zeit freizugeben. Davon wird als be zahlte Arbeitszeit angerechnet: *
-a) *
-bei einer täglichen Arbeitszeit von bis zu 4 Stunden: 30 Minuten
-b) *
-bei einer täglichen Arbeitszeit von mehr als 4 Stunden: 60 Minuten
-1
-
-14
-
-Personalreglement
-
-c) *
-
-RiE 162.110
-
-bei einer täglichen Arbeitszeit von mehr als 7 Stunden: 90 Minuten
-
-Die Anrechnung der Arbeitszeit erfolgt unabhängig davon, ob die stillenden Mitarbeiterinnen den
-Arbeitsplatz verlassen. *
-4
-Die Stillzeit darf keine Mehrleistungen generieren. *
-3
-
-§ 46 *
-
-Bezahlter Adoptionsurlaub *
-
-Bei Aufnahme eines Kindes im Hinblick auf eine spätere Adoption haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten Urlaub im Umfang von acht Wochen, sofern das Adoptivkind bisher
-nicht im gleichen Haushalt lebte und nicht älter als 5 Jahre ist. *
-2
-Arbeiten beide künftigen Adoptiveltern bei der Gemeinde, so besteht insgesamt nur ein Anspruch auf
-bezahlten Urlaub im Umfang von acht Wochen. Die künftigen Adoptiveltern können den Anspruch
-nach eigenem Ermessen und unter Berücksichtigung der betrieblichen Bedürfnisse unter sich aufteilen. *
-3
-Krankheit oder Unfall nach Antritt des Adoptionsurlaubs verlängert den Urlaub nicht. *
-1
-
-§ 46a *
-
-Bezahlter Vaterschaftsurlaub *
-
-Mitarbeiter, die im Zeitpunkt der Geburt eines Kindes dessen rechtlicher Vater sind oder dies innerhalb der folgenden sechs Monate werden, sowie die Ehefrau der Mutter im Sinne von Art. 255a Abs. 1
-des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 haben einen Anspruch auf einen Vaterschaftsurlaub von zwanzig Arbeitstagen. *
-2
-Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden. Er
-kann wochen- oder tageweise bezogen werden.
-3
-Wird der Vaterschaftsurlaub bezogen, dürfen die Ferien nicht gekürzt werden. *
-4
-Kündigt die Arbeitgeberin das Arbeitsverhältnis und hat der betreffende Mitarbeiter bzw. die Ehefrau
-der Mutter Anspruch auf einen Vaterschaftsurlaub, wird die Kündigungsfrist um die noch nicht bezogenen Urlaubstage verlängert. *
-5
-Der Anspruch besteht auch bei Totgeburt, sofern die Schwangerschaft der Mutter des Kindes mindestens 23 Wochen gedauert hat. *
-1
-
-§ 46b *
-
-Betreuungsurlaub für die Pflege schwer beeinträchtigter Kinder
-
-Hat eine Mitarbeiterin oder ein Mitarbeiter Anspruch auf eine Betreuungsentschädigung nach den
-Art. 16n–16s des Erwerbsersatzgesetzes, weil ihr oder sein Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat sie oder er Anspruch auf einen Betreuungsurlaub von höchstens 14 Wochen. *
-2
-Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist
-beginnt mit dem Tag, für den das erste Taggeld bezogen wird.
-3
-Sind beide Eltern berufstätig, so hat jeder Elternteil Anspruch auf einen Betreuungsurlaub von höchstens sieben Wochen. Sie können eine abweichende Aufteilung des Urlaubs wählen.
-4
-Der Urlaub kann am Stück oder tageweise bezogen werden.
-5
-Die Anstellungsinstanz und die bzw. der Vorgesetzte sind unverzüglich über die Modalitäten des Urlaubsbezugs sowie über Änderungen zu informieren.
-6
-Die Ferien dürfen nicht gekürzt werden, wenn eine Mitarbeiterin oder ein Mitarbeiter einen Betreu ungsurlaub bezieht.
-7
-Solange der Anspruch auf Betreuungsurlaub besteht, darf die Arbeitgeberin das Arbeitsverhältnis
-nicht kündigen, längstens aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen
-beginnt.
-1
-
-15
-
-Personalreglement
-
-§ 46c *
-
-RiE 162.110
-
-Bezahlter Urlaub bei eingetragener Partnerschaft
-
-Die Mitarbeiterin, deren eingetragene Partnerin ein Kind zur Welt bringt, hat Anspruch auf einen be zahlten Urlaub von zwanzig Arbeitstagen.
-2
-Die Modalitäten des Urlaubs richten sich nach § 46a.
-1
-
-§ 46d *
-
-Unbezahlter Eltern- oder Adoptionsurlaub
-
-Mitarbeiterinnen und Mitarbeitern kann auf Gesuch hin bei Geburt eines eigenen Kindes oder eines
-Kindes einer Partnerin oder Ehegattin sowie bei der Aufnahme eines Kindes im Hinblick auf eine Ad option ein unbezahlter Urlaub gemäss § 15 Abs. 2 Personalordnung gewährt werden. Der unbezahlte
-Urlaub soll die Dauer von einem Jahr nach Niederkunft oder Adoption in der Regel nicht überschreiten.
-2
-Für die Gewährung eines unbezahlten Elternurlaubs ist die Anstellungsinstanz zuständig.
-3
-Den betroffenen Mitarbeiterinnen und Mitarbeitern wird während des unbezahlten Urlaubs der bisherige Arbeitsplatz im Rahmen der betrieblichen Möglichkeiten garantiert.
-4
-Arbeiten beide Eltern oder künftige Adoptiveltern bei der Gemeinde, so besteht insgesamt nur ein
-Anspruch auf unbezahlten Urlaub gemäss Abs. 1. Die Eltern bzw. künftigen Adoptiveltern können den
-unbezahlten Urlaub frei untereinander aufteilen.
-5
-Die individuelle Regelung des unbezahlten Eltern- oder Adoptivurlaubs ist spätestens vier Monate
-vor dem voraussichtlichen Geburtstermin bzw. vier Wochen vor Beginn des Adoptionsurlaubs schriftlich mit der Anstellungsinstanz zu vereinbaren.
-1
-
-§ 46e *
-
-Vorbezug des 13. Monatslohns für unbezahlten Eltern- oder Adoptionsurlaub
-
-Unbefristet angestellte Mitarbeiterinnen und Mitarbeiter können nach Ablauf der Probezeit zur Fi nanzierung eines unbezahlten Eltern- oder Adoptivurlaubs ihren 13. Monatslohn vorbeziehen.
-2
-Bei einem vorzeitigen Austritt findet eine Verrechnung mit der letzten Lohnzahlung statt.
-1
-
-VII. Nebenbeschäftigung
-§ 47
-
-Begriff
-
-Als Nebenbeschäftigung gelten alle Tätigkeiten gegen Entgelt, die ausserhalb der vertraglichen Ver pflichtungen gegenüber der Arbeitgeberin ausgeführt werden.
-1
-
-§ 48
-
-Meldepflicht
-
-Die Meldung der Nebenbeschäftigung erfolgt an die Anstellungsinstanz. Diese kann verlangen, dass
-die Mitarbeiterin oder der Mitarbeiter mündlich oder schriftlich weitere Auskünfte erteilt. Vorbehalten
-bleiben Amts- und Berufsgeheimnisse.
-2
-Nebenbeschäftigungen, bei denen das Entgelt monatlich den Betrag von 250 Franken oder der Zeitaufwand fünf Stunden pro Monat unterschreitet, sind nicht meldepflichtig. Vorbehalten und damit bewilligungspflichtig bleiben in jedem Fall jedoch Nebenbeschäftigungen, welche die Voraussetzungen
-von § 16 Abs. 2 lit. b und c Personalordnung erfüllen.
-1
-
-§ 49
-
-Bewilligung
-
-Für die Erteilung einer Bewilligung nach § 16 Abs. 2 Personalordnung ist die Anstellungsinstanz zuständig. Der Inhalt der Bewilligung kann auch ursprünglich oder nachträglich im Arbeitsvertrag vereinbart werden.
-2
-Eine Bewilligung ist in der Regel zu verweigern, wenn
-a)
-die aufgewendete Zeit einer vollbeschäftigten Mitarbeiterin oder eines vollbeschäftigten
-Mitarbeiters mehr als 40 Stunden pro Monat beträgt;
-b)
-die Nebenbeschäftigung zu erheblichen Beeinträchtigungen der Arbeit führt;
-1
-
-16
-
-Personalreglement
-
-c)
-d)
-
-RiE 162.110
-
-die Nebenbeschäftigung während den Ferien der Mitarbeiterin oder des Mitarbeiters ausgeübt werden soll und der Erholungszweck dadurch gefährdet erscheint;
-die Mitarbeiterin oder der Mitarbeiter eine Nebenbeschäftigung nicht ordnungsgemäss
-gemeldet hat.
-
-In den übrigen Fällen entscheidet die Anstellungsinstanz nach pflichtgemässem Ermessen. Sie ver sieht die Bewilligung mit den notwendigen Auflagen, namentlich zum Ausgleich von unvermeidlich
-in Anspruch genommener Arbeitszeit oder zur Vermeidung von Ungleichbehandlungen der Mitarbeiterinnen und Mitarbeiter. Bei Nebeneinnahmen über 10'000 Franken pro Jahr kann der darüber hinausgehende Betrag bis zu 80% abgeschöpft werden.
-4
-Bei teilzeitbeschäftigten Mitarbeiterinnen und Mitarbeitern besteht eine Melde-, Bewilligungs- oder
-Abgabepflicht nur, wenn die voraussichtliche Gesamtarbeitszeit einen Beschäftigungsgrad von 100%
-überschreitet oder eine Bedingung von § 16 Personalordnung erfüllt ist. Die vorstehenden Bestimmungen gelten sinngemäss.
-3
-
-§ 50
-
-Massnahmen
-
-Ist eine Nebenbeschäftigung nicht ordnungsgemäss gemeldet oder zur Bewilligung beantragt worden,
-ist die Anstellungsinstanz berechtigt, den künftigen Lohn der Mitarbeiterin oder des Mitarbeiters bis
-maximal zum eingenommenen Entgelt der Nebenbeschäftigung zu kürzen, soweit die Mitarbeiterin
-oder der Mitarbeiter Arbeitszeit für die Nebenbeschäftigung in Anspruch genommen oder zusammen
-mit der Nebenbeschäftigung einen Beschäftigungsgrad von 100% überschritten hat. Art. 323b Abs. 2
-des Obligationrechts ist anwendbar.
-2
-Arbeitsrechtliche Massnahmen bleiben vorbehalten.
-1
-
-VIII. Weitere Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter
-§ 51
-
-Trinkgelder und Geschenke
-
-Die Annahme von Vorteilen gemäss § 20 Personalordnung und gemäss Art. 322 quater und Art. 322sexies
-des Strafgesetzbuches vom 21. Dezember 1937 ist den Mitarbeiterinnen und Mitarbeitern verboten. *
-2
-Erhalten Mitarbeiterinnen und Mitarbeiter übliche Trinkgelder, übergeben sie diese unaufgefordert
-den in den verschiedenen Abteilungen und Gruppen bezeichneten Kassen. Über die Verwendung entscheiden die mit Trinkgeldern bedachten Arbeitsteams gemeinschaftlich. Sie haben über ihre Kasse
-nach Weisungen der Leitung Personal Buch zu führen und die Abteilungsleitenden und die Leitung
-Personal über den Verwendungszweck zu orientieren. Diese nehmen periodisch Einblick in die Buchführung und ergreifen die erforderlichen Massnahmen, wenn die Zuwendungen den Charakter unzulässiger Vorteile annehmen. *
-3
-Sozial übliche Naturalgeschenke dürfen bis zum Wert von hundert Franken angenommen werden.
-Übersteigen die Geschenke diesen Wert, entscheidet die Anstellungsinstanz unter Beizug der Leitung
-Personal über deren Verwendung. *
-1
-
-§ 51a *
-
-Abschiedsgeschenk bei Pensionierung
-
-Die Arbeitgeberin richtet den Mitarbeiterinnen und Mitarbeitern, die ihr Arbeitsverhältnis in Folge
-einer vorzeitigen oder ordentlichen Pensionierung beenden, ein Abschiedsgeschenk bis zum Wert von
-CHF 300 aus.
-2
-Zuständig ist die Leitung Personal. *
-1
-
-§ 51b *
-
-Freiwillige Nebenleistungen
-
-Auf Antrag der Verwaltungsleiterin oder des Verwaltungsleiters genehmigt der Gemeinderat einen
-Katalog von freiwilligen Nebenleistungen mit entsprechendem Budgetrahmen. *
-1
-
-17
-
-Personalreglement
-
-§ 52
-
-RiE 162.110
-
-Arbeitskleider
-
-Mitarbeiterinnen und Mitarbeiter können zum Tragen von speziellen Kleidern verpflichtet werden,
-wenn dies aus betrieblichen Gründen geboten ist. Als solche Gründe gelten etwa die Sicherheit am
-Arbeitsplatz und der Auftritt der Gemeinde gegen aussen.
-2
-Aus der Pflicht zum Tragen von speziellen Kleidern dürfen den Mitarbeiterinnen und Mitarbeitern
-keine Mehrkosten entstehen.
-1
-
-§ 53 *
-
-Sachschäden an Privateigentum von Mitarbeiterinnen und Mitarbeitern
-
-Die Arbeitgeberin kann den Mitarbeiterinnen und Mitarbeitern Sachschäden an Privateigentum ersetzen, wenn
-a)
-der Schaden mit der dienstlichen Tätigkeit zusammenhängt,
-b)
-die Mitarbeiterin oder der Mitarbeiter den Schaden weder vorsätzlich noch grobfahrlässig
-verursacht hat und
-c)
-der Schaden nicht von dritter Seite gedeckt wird.
-1
-
-§ 54
-
-Rechtsschutz
-
-Die Anstellungsinstanz kann den betreffenden Mitarbeiterinnen und Mitarbeitern auf Gesuch Rechtsschutz im Sinne von § 25 Personalordnung gewähren, wenn
-a)
-das Verfahren mit der dienstlichen Tätigkeit zusammenhängt;
-b)
-die fragliche Handlung oder Unterlassung weder grobfahrlässig noch vorsätzlich begangen wurde.
-1
-
-Der Rechtsschutz erfolgt in der Regel durch vollständige oder teilweise Übernahme der Partei- und
-Prozesskosten. Bevorschussung ist möglich.
-3
-Ist mit Kosten von über 5000 Franken zu rechnen, entscheidet der Gemeinderat.
-2
-
-§ 55
-
-Arbeitsunfähigkeit
-
-Dauert die Arbeitsunfähigkeit gemäss § 12 Personalordnung länger als drei Arbeitstage, reicht die
-Mitarbeiterin oder der Mitarbeiter den direkten Vorgesetzten unaufgefordert und spätestens sieben Tage nach Beginn der Arbeitsunfähigkeit ein Arztzeugnis ein. *
-1bis
-Dauert die Arbeitsunfähigkeit länger als drei Monate, ist ein fachärztliches Arztzeugnis einzureichen. *
-2
-Fehlen Mitarbeiterinnen und Mitarbeiter wiederholt, können die direkten Vorgesetzten nach Rücksprache mit der Leitung Personal ein Arztzeugnis ab dem ersten Tag verlangen. *
-3
-Bestehen Zweifel an einem eingereichten Arztzeugnis, kann eine Anordnung einer vertrauensärztli chen Untersuchung gemäss § 8 dieses Reglements erfolgen. *
-1
-
-IX. Konfliktlösung, Beratung und Massnahmen
-§ 56
-1
-
-Einvernehmliche Streitbeilegung
-
-Streitigkeiten betreffend das Arbeitsverhältnis werden wenn immer möglich einvernehmlich geregelt.
-
-§ 57
-
-Leitung Personal *
-
-Die Leitung Personal stellt die Beratung und Unterstützung der Vorgesetzten bei der Umsetzung der
-übergeordneten Personalstrategie und der Führungsrichtlinien sicher. Sie wirkt darauf hin, dass in der
-Gemeindeverwaltung professionelle und zeitgemässe Personalarbeit geleistet wird, und erbringt abteilungsübergreifende Dienstleistungen im Bereich des Personalmanagements. *
-2
-Zur Erfüllung dieser Aufgaben hat die Leitung Personal fachliche Weisungskompetenz. Die Funktion
-ist direkt der Verwaltungsleiterin oder dem Verwaltungsleiter unterstellt. *
-1
-
-18
-
-Personalreglement
-
-§ 58
-
-RiE 162.110
-
-Beratungsangebote *
-
-Der Personalbereich berät die Mitarbeiterinnen und Mitarbeiter sowie die Vorgesetzte bei dienstli chen oder einfachen privaten Fragestellungen. Entsprechende Anfragen werden vertraulich behandelt.
-Bei Bedarf wird an eine externe Fachstelle vermittelt. *
-2
-Die Arbeitgeberin sorgt ausserdem: *
-a) *
-für eine niederschwellige externe Sozialberatung;
-b) *
-…
-c) *
-für externe Beratungsangebote im Zusammenhang mit Konflikten, Mobbing oder sexueller Belästigung.
-1
-
-3
-4
-
-…*
-Die Beratungen werden vertraulich behandelt. *
-
-§ 58a *
-
-Sexuelle Belästigung
-
-Von sexueller Belästigung betroffene Personen haben einen Anspruch auf Beratung und Begleitung
-durch eine externe Vertrauensperson. Die externen Vertrauenspersonen können auch von Vorgesetzten
-beigezogen werden.
-2
-Es stehen mindestens eine weibliche und eine männliche Vertrauensperson zur Verfügung. Es ist zu
-gewährleisten, dass sich Betroffene an Vertrauenspersonen des gleichen Geschlechts wenden können.
-3
-Zu den Aufgaben der externen Vertrauenspersonen gehören insbesondere:
-a)
-Beratung und Unterstützung der betroffenen Person;
-b)
-Ergreifen informeller Schritte auf Wunsch und in Zusammenarbeit mit der betroffenen
-Person, mit dem Ziel, den sexuellen Belästigungen ein Ende zu setzen;
-c)
-Information über das aufsichtsrechtliche Anzeigeverfahren, Aufzeigen der straf- bzw. zivilrechtlichen Möglichkeiten und Darlegung der Voraussetzungen sowie der möglichen
-Konsequenzen dieser Schritte gegenüber der betroffenen Person.
-1
-
-Aus sexueller Belästigung dürfen der betroffenen Person, sowie Personen, die solche Vorfälle mel den oder Beratung und Unterstützung in Anspruch nehmen, keine Nachteile im Arbeitsverhältnis entstehen.
-4
-
-§ 58b *
-
-Abklärungsverfahren
-
-Abklärungen im Zusammenhang mit sexueller Belästigung erfolgen durch eine von der Arbeitgeberin
-eingesetzte externe, unabhängige Untersuchungsperson mit einer juristischen Ausbildung.
-2
-Sie ermittelt den Sachverhalt, sobald betroffene Personen bei ihr vorstellig werden, führt das Abklärungsverfahren mit den beteiligten Personen durch, befragt die Vertrauenspersonen und zieht nach
-Rücksprache mit der Arbeitgeberin weitere Fachpersonen bei.
-3
-Je nach Ausgang des Abklärungsverfahrens beantragt sie angemessene Massnahmen bei der Anstellungsinstanz.
-4
-Die untersuchende Person wird auch mit der Durchführung des Abklärungsverfahrens beauftragt,
-wenn Dritte von Mitarbeitenden am Arbeitsort oder Einsatzort sexuell belästigt werden oder wenn
-Dritte Mitarbeitende am Arbeitsort oder Einsatzort sexuell belästigen. Die Abs. 2 und 3 gelten in diesen Fällen sinngemäss.
-1
-
-§ 59
-
-Schriftliche Mitteilung
-
-Wichtige individuelle Mitteilungen werden der Mitarbeiterin oder dem Mitarbeiter schriftlich mitgeteilt. Als wichtige Mitteilungen gelten namentlich die Bemängelung des Verhaltens nach § 31 Abs. 3
-Personalordnung oder der Verweis nach § 42 Abs. 2 Personalordnung durch die direkten Vorgesetzten.
-1
-
-19
-
-Personalreglement
-
-RiE 162.110
-
-Beschwerden betreffend das Arbeitsverhältnis gemäss § 44 Personalordnung, Gesuche und andere
-Anliegen beantworten direkte Vorgesetzte und Anstellungsinstanz auf Verlangen schriftlich. Das
-Recht auf Aussprache gemäss § 44 Abs. 1 Personalordnung bleibt vorbehalten.
-3
-Verlangen Mitarbeiterinnen und Mitarbeiter zusätzlich zur persönlichen oder schriftlichen Mitteilung
-den Erlass einer rekursfähigen Verfügung, so haben sie dies innert 10 Tagen bei der Anstellungsinstanz anzumelden.
-4
-Die Auferlegung einer Bewährungsfrist kann nicht selbständig mittels Rekurs angefochten werden.
-Allfällige Einwendungen können im Rahmen eines Rekursverfahrens gegen eine nachfolgende Kündigung oder eine rekursfähige Massnahme geltend gemacht werden. *
-2
-
-§ 60
-
-Verfügung
-
-Für den Erlass von Verfügungen gegenüber Mitarbeiterinnen und Mitarbeiter sind die Anstellungsinstanzen bzw. die Vorgesetzten gemäss Personalordnung zuständig. Die Anstellungsinstanzen ziehen
-vor ihrem Entscheid die Leitung Personal und die direkten Vorgesetzten bei. Sind die direkten Vorge setzten zuständig, ziehen diese ebenfalls die Leitung Personal bei. *
-2
-Die verfügende Instanz hört die betroffenen Mitarbeiterinnen und Mitarbeiter vor Erlass der Verfü gung mündlich oder schriftlich an. Bei einer mündlichen Anhörung können sich die Betroffenen von
-einer Person ihres Vertrauens begleiten oder vertreten lassen. *
-3
-Bei Verfügungen im Zusammenhang mit sexueller Belästigung werden zusätzlich die beauftragte externe Vertrauensperson und die beauftragte untersuchende Person angehört. *
-4
-Mitarbeitende, welche von einer sexuellen Belästigung betroffen sind, können nach Abschluss des
-Abklärungsverfahrens eine Verfügung verlangen mit der: *
-a) *
-eine drohende sexuelle Belästigung verboten oder unterlassen wird;
-b) *
-eine bestehende sexuelle Belästigung beseitigt wird;
-c) *
-eine sexuelle Belästigung festgestellt wird, wenn sich diese weiterhin störend auswirkt;
-d) *
-gegebenenfalls eine Entschädigung festgesetzt wird.
-1
-
-Mitarbeitende, die einer sexuellen Belästigung verdächtigt werden, können nach Abschluss des Ab klärungsverfahrens bei ihrer Anstellungsinstanz den Erlass einer Verfügung verlangen, mit der festgestellt wird, dass keine sexuelle Belästigung erfolgt ist. *
-5
-
-§ 61
-
-Vorsorgliche Massnahmen
-
-Die Anordnung vorsorglicher Massnahmen im Sinne von § 43 Abs. 1 Personalordnung ist namentlich
-zulässig, wenn
-a)
-ein Verbrechen oder Vergehen in Frage steht;
-b)
-zu befürchten ist, dass die weitere Abklärung des Sachverhalts erschwert würde;
-c)
-zu befürchten ist, dass durch die weitere Beschäftigung der Arbeitsbetrieb oder die
-Dienstleistungen der Gemeinde beeinträchtigt würden;
-d)
-eine von sexueller Belästigung betroffene Person zu schützen ist.
-1
-
-Unaufschiebbare Massnahmen im Sinne von § 43 Abs. 2 Personalordnung werden angeordnet, wenn
-unmittelbar Gefahr für Leib, Leben oder für Sachgüter besteht.
-3
-Vorsorgliche Massnahmen sind so rasch als möglich durch definitive Massnahmen zu ersetzen.
-2
-
-§ 62
-
-Abfindungen
-
-Bei Aushandlung und Festsetzung von Abfindungen gemäss § 35 Abs. 3 Personalordnung und § 37
-Abs. 1 Personalordnung berücksichtigt die Anstellungsinstanz namentlich folgende Gesichtspunkte:
-a)
-Mitverschulden von Mitarbeiterin oder Mitarbeiter und Arbeitgeberin;
-b)
-bisherige Leistungen der Mitarbeiterin oder des Mitarbeiters;
-c)
-bisherige Leistungen der Mitarbeiterin oder des Mitarbeiters;
-d)
-Dauer des Arbeitsverhältnisses;
-1
-
-20
-
-Personalreglement
-
-e)
-
-RiE 162.110
-
-Prozessrisiko.
-
-Über Abfindungen entscheidet in jedem Fall der Gemeinderat. Im übrigen gelten die allgemeinen Finanzkompetenzen.
-2
-
-§ 62a *
-
-Rechtsmittelverfahren
-
-Gegen die Verfügung der Anstellungsinstanz kann gemäss § 45 Personalordnung Rekurs bzw. Einsprache an den Gemeinderat ergriffen werden.
-2
-Die aufschiebende Wirkung richtet sich nach § 46 Personalordnung.
-3
-Bei Verfahren betreffend sexueller Belästigung sind die zuständige Vertrauensperson und die beauftragte untersuchende Person anzuhören. Sie geben eine fachliche Empfehlung ab.
-4
-Die von einer sexuellen Belästigung Betroffenen können beantragen, dass im Rahmen einer allfälligen Anhörung auf eine Gegenüberstellung verzichtet wird.
-1
-
-X. Orientierung und Mitwirkung
-§ 63
-
-Orientierung der Mitarbeiterinnen und Mitarbeiter
-
-Die Verwaltungsleiterin oder der Verwaltungsleiter sowie die Abteilungsleitenden sorgen für eine gebührende Orientierung der Mitarbeiterinnen und Mitarbeiter. *
-1
-
-§ 64
-
-Bildung von Personalausschüssen
-
-Ein Personalausschuss wird eingesetzt, wenn dies in einer Abteilung der Gemeindeverwaltung die
-Mehrheit der Mitarbeiterinnen und Mitarbeiter schriftlich verlangt.
-2
-Im übrigen gelten sinngemäss die Bestimmungen der kantonalen Verordnung betreffend Personalausschüsse in der öffentlichen Verwaltung vom 11. Februar 1973.
-1
-
-§ 65
-
-Mitwirkung der Personalverbände und Personalausschüsse
-
-Beim Erlass von Beschlüssen des Gemeinderats und von generellen Weisungen der Verwaltungsleiterin oder des Verwaltungsleiters, welche eine Vielzahl von Mitarbeiterinnen und Mitarbeitern betreffen, werden Personalverbände und Personalausschüsse angehört. Weichen der Gemeinderat bzw. die
-Verwaltungsleiterin oder der Verwaltungsleiter von deren Stellungnahmen ab, so begründen sie ihre
-Haltung auf Verlangen schriftlich. *
-2
-Bei Gesetzgebungsvorhaben und wichtigen Projekten kann der Gemeinderat zur Vorbereitung des
-Geschäfts eine paritätisch zusammengesetzte Kommission einsetzen.
-1
-
-XI. Ausführungs-, Übergangs- und Schlussbestimmungen *
-§ 66
-
-Ergänzende Richtlinien und Weisungen *
-
-Die Verwaltungsleiterin oder der Verwaltungsleiter erlässt gemeinsam mit der Leitung Personal ergänzende Weisungen oder Richtlinien. *
-2
-Diese regeln insbesondere: *
-a)
-die Jahresarbeitszeit
-bis
-a )*
-die Gestaltung der Arbeitszeit
-b)
-die Übertragung von Ferien auf das nächste Kalenderjahr
-c)
-die Gewährung von Urlaub zur Regelung dringender persönlicher Angelegenheiten und
-den weiteren Urlaub
-d)
-die Entgegennahme von Trinkgeldern und Geschenken
-e)
-die Ausrichtung eines Abschiedsgeschenks bei Pensionierung
-f) *
-die Personalwohnungen
-g) *
-die Sollarbeitszeit und Absenzen bei Teilzeitmitarbeitenden
-1
-
-21
-
-Personalreglement
-
-§ 66a *
-
-RiE 162.110
-
-Saldierung allfälliger positiver Mehrleistungsguthaben per 31.12.2015
-
-Sollten Mehrleistungsguthaben im 2015 aus betrieblichen Gründen nicht oder nur teilweise durch
-Freizeit kompensiert werden können, werden die Jahresarbeitszeitsaldi von über 20 Stunden für alle
-Mitarbeiterinnen und Mitarbeiter per 31.12.2015 auf 20 Stunden gekürzt.
-2
-Die gekürzten Mehrleistungen werden durch eine einmalige Barvergütung abgegolten.
-3
-Vorbehalten bleiben die besonderen Regelungen für einzelne Funktionen oder Funktionsgruppen mit
-besonders starken saisonalen Schwankungen.
-1
-
-§ 66b *
-
-…
-
-§ 67 *
-
-…
-
-§ 68 *
-
-…
-
-§ 69 *
-
-…
-
-§ 70 *
-§ 71 *
-
-…
-
-§ 72 *
-
-…
-
-§ 73 *
-
-…
-
-§ 73a *
-
-Fakultative Vertrauensarbeitszeit 4)
-
-Für Abteilungsleitungen und Leitungen der Stabsstellen, die am 31. Dezember 2024 Mitglieder der
-Erweiterten Geschäftsleitung sind, ist die Vertrauensarbeitszeit gemäss § 19d fakultativ und wird individuell vereinbart.
-2
-Im Rahmen der Vereinbarung zur Vertrauensarbeitszeit regeln die Vertragsparteien die Modalitäten
-für den Umgang eines allfälligen bestehenden Guthabens von Mehrleistungen im Zeitpunkt des Beginns der Vertrauensarbeitszeit.
-3
-Wird die Vereinbarung betreffend Vertrauensarbeitszeit unterjährig oder mit Beendigung des
-Arbeitsverhältnisses aufgehoben, reduziert sich der Anspruch auf zusätzliche Ferientage gemäss § 19e
-anteilmässig.
-1
-
-§ 74
-1
-
-4)
-
-Aufhebung bisherigen Rechts
-
-Folgende Erlasse werden aufgehoben:
-a)
-Ordnung betreffend den Wohnsitz von Beamten und Angestellten vom 1. Januar 1977
-b)
-Reglement betreffend die Anordnung und Vergütung von Überzeitarbeit vom 1. Januar
-1977
-c)
-Reglement betreffend die Nebenbeschäftigung der Beamten und Angestellten der
-Gemeinde Riehen vom 9. August 1994
-d)
-Reglement betreffend Ferien und Urlaub der Beamtinnen, Beamten und Angestellten der
-Gemeinde Riehen vom 3. Oktober 1995
-e)
-Reglement für die gleitende Arbeitszeit (GAZ) für die Mitarbei¬ter der Gemeindeverwaltung vom 9. März 1988
-f)
-Ordnung betreffend die Abgabe von Dienst- und Arbeitskleidern vom 17. März 1982
-befristet bis 31. Dezember 2026 (KB 18.11.2024)
-
-22
-
-Personalreglement
-
-§ 75
-1
-
-5)
-
-RiE 162.110
-
-Publikation und Wirksamkeit
-
-Dieses Reglement wird publiziert; es wird rückwirkend auf den 1. Juli 2002 wirksam. 5)
-
-Publiziert am 24. 7. 2002.
-
-23
-
-RiE 162.110
-
-Personalreglement
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-16.07.2002
-
-01.07.2002
-
-Erlass
-
-Erstfassung
+###### § 4 Vertragsänderungen \*
+
+<sup>1</sup> Der Inhalt des Arbeitsvertrags kann durch Änderung der Personalordnung, der Lohnordnung oder durch spezialrechtliche Regelungen für bestimmte Berufsgruppen sowie durch nachgeordnete Bestimmungen auf Reglementsstufe jederzeit modifiziert werden.
+
+###### § 5 Weisungsrecht
+
+<sup>1</sup> Die direkten Vorgesetzten üben das Weisungsrecht im Einzelfall gemäss § 9 Abs. 1 Personalordnung aus.
+
+###### § 5a \* Bearbeitung von Personendaten und Akteneinsicht
+
+<sup>1</sup> Personendaten von Mitarbeiterinnen und Mitarbeitern sowie von Stellenbewerberinnen und Stellenbewerber dürfen bearbeitet werden, soweit eine Bearbeitung für die Beurteilung der Eignung, der Leistung und des Verhaltens sowie für die Lohnbuchhaltung im Rahmen des Arbeitsverhältnisses notwendig ist. \*
+
+<sup>1<sup>bis</sup></sup> Besondere Personendaten der Mitarbeiterinnen und Mitarbeiter dürfen bearbeitet werden, soweit eine Datenbearbeitung im Zusammenhang mit dem Betrieblichen Gesundheitsmanagement, mit der Abwicklung der Sozialversicherungsleistungen oder mit personalrechtlichen Massnahmen notwendig ist. \*
+
+<sup>1<sup>ter</sup></sup> Die Arbeitgeberin betreibt ein digitales Personalinformationssystem, in welchem auch besondere Personendaten bearbeitet werden dürfen. Die Mitarbeiterinnen und Mitarbeiter des Personalbereichs und der Lohnbuchhaltung sowie die direkten Vorgesetzten, die Anstellungsinstanz und die für den technischen Support verantwortliche Stelle haben Zugriff auf das Personalinformationssystem, soweit dies für ihre Aufgabenerfüllung notwendig ist. \*
+
+<sup>2</sup> Das Akteneinsichtsrecht der Mitarbeiterinnen und Mitarbeiter in ihre Personalakten richtet sich nach dem kantonalen Informations- und Datenschutzrecht. \*
+
+<sup>3</sup> Unterlagen mit Personendaten sind bei Nichtanstellung zurückzugeben oder zu vernichten. Vorbehalten bleibt eine weitere Aufbewahrung mit Zustimmung der betroffenen Person.
+
+<sup>4</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter regelt gemeinsam mit der Leitung Personal in einer Richtlinie die datenschutzrechtlichen Vorgaben für das digitale Personalinformationssystem, insbesondere die Datenbearbeitung, die Zugriffsberechtigungen, die Aufbewahrung und die Löschung von Personaldaten. \*
+
+###### § 5b \* Schutz vor Diskriminierungen und sexuellen Belästigungen
+
+<sup>1</sup> Alle Mitarbeiterinnen und Mitarbeiter mit einem Arbeitseinsatz bei der Gemeinde Riehen haben ein Recht auf Schutz ihrer persönlichen Integrität am Arbeitsplatz. Diskriminierungen, Mobbing und sexuelle Belästigungen werden von der Arbeitgeberin nicht geduldet.
+
+<sup>2</sup> Die Arbeitgeberin sorgt mit geeigneten Informations-, Schulungs- und Präventionsmassnahmen für ein Arbeitsklima, das Diskriminierungen, Mobbing und sexuelle Belästigungen am Arbeitsplatz nicht aufkommen lässt.
+
+<sup>3</sup> Führungsverantwortliche sind in ihrem Zuständigkeitsbereich für eine diskriminierungs- und belästigungsfreie Arbeitsatmosphäre verantwortlich.
+
+<sup>4</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter regelt in Richtlinien den Schutz der persönlichen Integrität und das interne Verfahren bei Vorfällen im Zusammenhang mit Mobbing oder sexueller Belästigung.
+
+# II. Anstellung, Stellenwechsel und Beförderung
+
+###### § 6 Stellenausschreibung
+
+<sup>1</sup> Offene Stellen werden in der Regel ausgeschrieben.
+
+<sup>2</sup> Sind geeignete, fachlich und persönlich qualifizierte Bewerberinnen oder Bewerber vorhanden, können die Stellen ohne öffentliche Ausschreibung intern besetzt werden.
+
+<sup>3</sup> Bei Teilzeitstellen mit kleinem Pensum und bei befristeten Arbeitsverträgen kann die Anstellungsinstanz von einer Ausschreibung absehen.
+
+###### § 7 Anstellungsinstanz
+
+<sup>1</sup> Der Gemeinderat entscheidet über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse der Verwaltungsleiterin oder des Verwaltungsleiters, der Generalsekretärin oder des Generalsekretärs, der Abteilungsleitenden sowie der Leitungen der Stabsstellen. \*
+
+<sup>2</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter sowie die Generalsekretärin oder der Generalsekretär entscheiden in ihrem Zuständigkeitsbereich über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter, welche direkt den Abteilungsleitenden und den Leitungen der Stabsstellen unterstellt sind. Bei der Begründung, Änderung oder Beendigung von Arbeitsverhältnissen der Stellvertretungen von Abteilungs- oder Stabsleitenden sowie weiteren Schlüsselstellen, ist die Zustimmung des zuständigen Mitglieds des Gemeinderats notwendig. \*
+
+<sup>3</sup> Die Abteilungsleitenden entscheiden über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse des übrigen Personals der Verwaltung. Vorbehalten bleiben abweichende Regelungen im Schulrecht. \*
+
+<sup>4</sup> Die Anstellungsinstanzen treffen ihren Entscheid unter Beizug der direkten Vorgesetzten der betroffenen Mitarbeiterinnen und Mitarbeiter sowie der Leitung Personal. \*
+
+###### § 8 Vertrauensärztliche Untersuchung
+
+<sup>1</sup> Im Rahmen der Stellenbewerbungen dienen die vertrauensärztlichen Untersuchungen der Abklärung, ob sich Stellenbewerberinnen und Stellenbewerber zur Ausübung der entsprechenden Stelle eignen, insbesondere, wenn Zweifel an der gesundheitlichen Eignung bestehen, wenn die zu besetzende Stelle mit erheblicher körperlicher Arbeit verbunden ist oder wenn in anderer Weise ein guter gesundheitlicher Allgemeinzustand der Stellenbewerbenden für die Aufgabenerfüllung notwendig ist. \*
+
+<sup>2</sup> Kann das Ergebnis der Untersuchung nicht vor Ablauf der Probezeit erlangt werden, verlängert sich die Probezeit bis zum Zeitpunkt der Kenntnisnahme des Ergebnisses, längstens jedoch bis zu sechs Monaten.
+
+<sup>3</sup> Die Anordnung einer vertrauensärztlichen Untersuchung nach Ablauf der Probezeit ist möglich, wenn Zweifel an der Eignung der Mitarbeiterin oder des Mitarbeiters zur weiteren Ausübung der entsprechenden Stelle bestehen. Die Anordnung ist in jedem Fall möglich, wenn die Arbeitnehmerin oder der Arbeitnehmer mehr als drei Monate innerhalb eines Jahres durch Unfall oder Krankheit verhindert ist oder begründete Zweifel an der Richtigkeit eingereichter Arztzeugnisse bestehen.
+
+<sup>4</sup> Die Anordnung einer vertrauensärztlichen Untersuchung erfolgt durch die für das Betriebliche Gesundheitsmanagement zuständige Person nach Rücksprache mit der Anstellungsinstanz. Bei Anordnung einer vertrauensärztlichen Untersuchung wahren die Anstellungsinstanz und alle Beteiligten die Persönlichkeitsrechte der betroffenen Person bestmöglich. \*
+
+<sup>5</sup> Die Arbeitgeberin beauftragt eine externe Stelle aus dem Bereich Arbeitsmedizin zur Durchführung von vertrauensärztlichen Untersuchungen. Ihr Ergebnis geht einem privaten Zeugnis der Mitarbeiterin oder des Mitarbeiters vor. \*
+
+<sup>6</sup> Vorbehalten bleibt die Anordnung einer vertrauensärztlichen Untersuchung zum Abschluss von Versicherungen gemäss § 26 Personalordnung und zur Wahrung der entsprechenden Ansprüche.
+
+###### § 9 Strafregisterauszüge \*
+
+<sup>1</sup> Die Anstellungsinstanz verlangt vor der Anstellung einer Mitarbeiterin oder eines Mitarbeiters einen aktuellen Privatauszug aus dem massgeblichen Strafregister. \*
+
+<sup>1<sup>bis</sup></sup> Von Stellenbewerberinnen und Stellenbewerbern, die sich für eine Tätigkeit bewerben, die einen regelmässigen Kontakt mit Minderjährigen oder mit anderen besonders schutzbedürftigen Personen umfasst, verlangt die Anstellungsinstanz einen aktuellen Privat- und Sonderprivatauszug aus dem massgeblichen Strafregister. Dies gilt auch im Rahmen eines Funktionswechsels oder bei einer Änderung der bisherigen Funktion. \*
+
+<sup>2</sup> Privat- und Sonderprivatauszüge werden während des Arbeitsverhältnisses verlangt, wenn ein begründeter Verdacht auf eine strafbare Handlung besteht oder eine Mitarbeiterin oder ein Mitarbeiter auf zulässige Fragen der Anstellungsinstanz nach Vorstrafen möglicherweise unrichtige Auskünfte erteilt hat. \*
+
+<sup>3</sup> Die Sonderprivatauszüge werden regelmässig überprüft. \*
+
+###### § 10 \* …
+
+###### § 11 Probezeit
+
+<sup>1</sup> Während der Probezeit kann das Arbeitsverhältnis von beiden Seiten ohne Angabe von Gründen schriftlich gekündigt werden. \*
+
+<sup>2</sup> Rekurse gegen Kündigungen im Probeverhältnis haben keine aufschiebende Wirkung.
+
+###### § 12 Interner Stellenwechsel \*
+
+<sup>1</sup> Der interne Stellen- oder Funktionswechsel erfolgt durch den Abschluss eines neuen Arbeitsvertrags oder durch eine ergänzende schriftliche Vereinbarung. Zuständig auf Seiten der Arbeitgeberin sind die bisherige und die neue Anstellungsinstanz. \*
+
+<sup>2</sup> Die Vereinbarung einer neuen Probezeit ist nicht statthaft. Dagegen kann vereinbart werden, dass die neue Anstellungsinstanz sowie die betreffende Mitarbeiterin oder der betreffende Mitarbeiter das Recht haben, innert einer bestimmten Frist die Rückkehr an den bisherigen Arbeitsplatz zu verlangen. Bei einer Rückkehr zur bisherigen Stelle bleiben die Ansprüche der Mitarbeiterin oder des Mitarbeiters gewahrt.
+
+###### § 13 \* …
+
+###### § 14 Beschäftigung von Mitarbeitenden nach Erreichen der ordentlichen Altersgrenze \*
+
+<sup>1</sup> Mitarbeitende, welche die ordentliche Altersgrenze erreicht haben, können aus betrieblichen Gründen gemäss § 39 Abs. 2 der Personalordnung[^2] befristet weiter beschäftigt werden. Dies gilt auch für ehemalige oder neue Mitarbeitende, die nach dem Erreichen ihrer ordentlichen Altersgrenze eingesetzt werden sollen. \*
+
+<sup>2</sup> Die Anstellung erfolgt mit einem befristeten privatrechtlichen Arbeitsvertrag. Er kann zweimal verlängert werden, maximal bis zum Erreichen des 70. Altersjahres. \*
+
+<sup>3</sup> Abweichend von Abs. 2 kann das Arbeitsverhältnis von Mitarbeitenden der Gemeindeschulen, die während eines Schulsemesters die ordentliche Altersgrenze erreicht haben, bis zum Semesterende mit einem befristeten öffentlich-rechtlichen Arbeitsvertrag verlängert werden. Erfolgt im Anschluss eine Weiterbeschäftigung, gilt Abs. 2. \*
+
+<sup>4</sup> … \*
+
+# III. Arbeitszeit
+
+###### § 15 Jahresarbeitszeit (JAZ)
+
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter leisten ihre Arbeit grundsätzlich auf der Basis einer Jahresarbeitszeit (JAZ).
+
+<sup>2</sup> Die Jahresarbeitszeit dient der effizienten, termin- und qualitätsgerechten Erfüllung von Aufträgen und Dienstleistungen der Gemeinde. Zugleich soll sie den Mitarbeiterinnen und Mitarbeitern erlauben, ihre Arbeitszeit und ihren Tagesablauf flexibler zu gestalten.
+
+<sup>3</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter und die Leitung Personal können das Jahresarbeitszeitmodell durch generelle Weisungen weiter konkretisieren. \*
+
+<sup>4</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter kann für gewisse Funktionen oder Funktionsgruppen Weisungen erlassen, die vom Grundmodell der Jahresarbeitszeit abweichen. Im Schulbereich regelt das Schulrecht die Zuständigkeiten für abweichende Regelungen. \*
+
+###### § 15a \* Einsätze bei Wahlen und Abstimmungen
+
+<sup>1</sup> Einsätze von Mitarbeiterinnen und Mitarbeitern bei Wahlen und Abstimmungen gelten nicht als Arbeitszeit nach Personalrecht. Es kommen die besonderen Regelungen zu den politischen Rechten zur Anwendung.
+
+###### § 16 Soll-Arbeitszeit
+
+<sup>1</sup> Die durchschnittliche wöchentliche Soll-Arbeitszeit beträgt bei einem Beschäftigungsgrad von 100 Prozent 41 Stunden und 30 Minuten (täglich 8 Stunden und 18 Minuten). Für Teilzeitbeschäftigte reduziert sie sich entsprechend dem Beschäftigungsgrad.
+
+###### § 17 Zeiterfassung und Absenzen \*
+
+<sup>1</sup> Mitarbeitende müssen ihre tägliche Arbeitszeit und ihre Absenzen im digitalen Personalinformationssystem erfassen. \*
+
+<sup>1<sup>bis</sup></sup> Die Mitarbeitenden sind verantwortlich für die korrekte Erfassung der Arbeitszeit und Absenzen. \*
+
+<sup>2</sup> Bei missbräuchlicher Zeiterfassung können personalrechtliche Massnahmen ergriffen werden. \*
+
+###### § 18 Bezahlte Abwesenheit \*
+
+<sup>1</sup> Bei bezahlter Abwesenheit wird Arbeitszeit bis höchstens 8 Stunden 18 Minuten pro Tag angerechnet. \*
+
+<sup>2</sup> Bei Dienstreisen wird mit Zustimmung der direkten Vorgesetzten die effektive Reise- und Arbeitszeit bis maximal 10 Stunden pro Tag angerechnet. Dies gilt auch für Kursbesuche der Weiterbildung im Interesse der Arbeitgeberin, wobei individuelle Vereinbarungen vorbehalten bleiben. \*
+
+<sup>3</sup> Die Teilnahme als Zuhörerin oder Zuhörer an öffentlichen Informationsveranstaltungen sowie die Wahrnehmung allfälliger Repräsentationspflichten gelten für Mitarbeiterinnen und Mitarbeiter ab dem Anforderungsniveau 9 nicht als Arbeitszeit. Bei anderen Mitarbeiterinnen und Mitarbeitern gilt die Teilnahme an solchen Veranstaltungen als Arbeitszeit, soweit sie von den direkten Vorgesetzten angeordnet wurde. \*
+
+###### § 19 Werktagsarbeit, Tagesarbeit
+
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter erledigen ihre Arbeit in der Regel von Montag bis Freitag (Werktagsarbeit) im Zeitfenster von 6 Uhr bis 20 Uhr (Tagesarbeit). Vorbehalten bleiben abweichende Arbeitszeiten, die sich aufgrund betriebsspezifischer Öffnungszeiten, eines betriebsbedingten Dienstplans oder aufgrund der ausgeübten Funktion ergeben. \*
+
+<sup>2</sup> Als Abendarbeit gilt die Zeit, welche von 20 Uhr bis 23 Uhr geleistet wird.
+
+<sup>3</sup> Als Nachtarbeit gilt die Zeit, welche vor 6 Uhr oder nach 23 Uhr geleistet wird.
+
+<sup>4</sup> Als Samstagsarbeit gilt die Zeit, welche von Freitag, 23 Uhr, bis Samstag, 23 Uhr geleistet wird.
+
+<sup>5</sup> Als Sonn- und Feiertagsarbeit gilt die Zeit, welche von Samstag, 23 Uhr, bis Sonntag, 23 Uhr, sowie im gleichen Zeitrahmen an gesetzlichen Feiertagen geleistet wird. \*
+
+###### § 19a \* Zuschläge für Nacht- sowie Sonn- und Feiertagsarbeit
+
+<sup>1</sup> Für Arbeit in der Nacht sowie an Sonn- und Feiertagen wird ein Zuschlag ausgerichtet, sofern die Arbeit von der Vorgesetzten oder dem Vorgesetzten angeordnet ist.
+
+<sup>2</sup> Bezüglich Anspruchsberechtigung und Höhe der Zuschläge gelten die Bestimmungen der Lohnordnung.
+
+###### § 19b \* Zuschläge für kurzfristig angeordnete Abend- oder Samstagsarbeit
+
+<sup>1</sup> Wird Abend- oder Samstagsarbeit weniger als 48 Stunden vor Beginn des Arbeitseinsatzes angeordnet, wird ein Zuschlag ausgerichtet.
+
+<sup>2</sup> Bezüglich Anspruchsberechtigung und Höhe der Zuschläge gelten die Bestimmungen der Lohnordnung.
+
+###### § 19c \* Homeoffice
+
+<sup>1</sup> Homeoffice ermöglicht den Mitarbeiterinnen und Mitarbeitern, unter Berücksichtigung der betrieblichen Anforderungen regelmässig einen Teil ihrer Arbeitszeit im Rahmen des Jahresarbeitszeitmodells ausserhalb des Betriebs zu erbringen.
+
+<sup>2</sup> Homeoffice wird auf Antrag der Vorgesetzten von der Anstellungsinstanz bewilligt, sofern sich der Aufgabenbereich dafür eignet und der ausserbetriebliche Arbeitsplatz die erforderlichen Voraussetzungen erfüllt.
+
+<sup>3</sup> In einer Vereinbarung werden die Präsenzzeiten und die maximale Arbeitszeit definiert, die im Rahmen des Homeoffice geleistet werden dürfen. Zuständig ist die Anstellungsinstanz.
+
+<sup>4</sup> Die Bestimmungen betreffend Zuschläge für Arbeit in der Nacht sowie an Sonn- und Feiertagen sind beim Homeoffice nicht anwendbar, sofern die Arbeit nicht ausdrücklich für diese Zeiträume angeordnet wurde.
+
+<sup>5</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter regelt die Einzelheiten in einer Richtlinie. \*
+
+###### § 19d \* Vertrauensarbeitszeit
+
+<sup>1</sup> Für die Verwaltungsleiterin oder den Verwaltungsleiter, die Generalsekretärin oder den Generalsekretär sowie für die Abteilungsleitungen und die Leitungen der Stabsstellen, welche Mitglieder der Erweiterten Geschäftsleitung sind, gilt die Vertrauensarbeitszeit. Sie sind von der Erfassung der Arbeitszeit gemäss § 17 befreit. § 19c bleibt vorbehalten. \*
+
+<sup>2</sup> Die Vertrauensarbeitszeit orientiert sich an der Jahresarbeitszeit auf der Basis von 41.5 Stunden pro Woche.
+
+<sup>3</sup> Die durchschnittliche wöchentliche Höchstarbeitszeit von 50 Stunden soll nicht überschritten werden. Die Aufgaben sind so zu organisieren, dass genügend Ruhe- und Erholungszeit gewährleistet ist.
+
+<sup>4</sup> Die §§ 18 Abs. 1 und 2, 19 bis 19b sowie 21 bis 23a kommen nicht zur Anwendung.
+
+<sup>5</sup> Abwesenheiten in Folge von Ferien, Weiterbildungen, unverschuldeter Arbeitsunfähigkeit oder bezahltem Urlaub sind zu dokumentieren. \*
+
+<sup>6</sup> Die Arbeitsbelastung wird regelmässig mit der oder dem Vorgesetzten sowie dem zuständigen Gemeinderatsmitglied besprochen. Bei einer länger dauernden Überbeanspruchung trifft der Gemeinderat entsprechende Massnahmen. \*
+
+###### § 19e \* Ausgleich Vertrauensarbeitszeit
+
+<sup>1</sup> Als Ausgleich für allfällige Mehrleistungen werden den Mitarbeitenden mit Vertrauensarbeitszeit fünf Ferientage pro Kalenderjahr gutgeschrieben.
+
+<sup>2</sup> Der Bezug dieser Ferientage richtet sich nach den personalrechtlichen Bestimmungen zum Ferienbezug.
+
+<sup>3</sup> Wird das Arbeitsverhältnis unterjährig aufgelöst, reduziert sich der Anspruch auf zusätzliche Ferientage gemäss Abs. 1 anteilmässig.
+
+###### § 20 Zeiteinteilung
+
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter sprechen ihre Arbeitszeit mit ihren direkten Vorgesetzten und dem Arbeitsteam ab. Sie informieren weitere Mitarbeiterinnen und Mitarbeiter, die von der Zeiteinteilung Kenntnis haben müssen. Bei Uneinigkeit entscheiden die direkten Vorgesetzten, wobei diese auf die Interessen des Betriebs und die Interessen der betroffenen Mitarbeiterin oder des betroffenen Mitarbeiters sowie des Arbeitsteams angemessen Rücksicht nehmen.
+
+<sup>2</sup> Die flexible Zeiteinteilung berücksichtigt namentlich
+
+- a) die Erfüllung der Aufträge und Dienstleistungen der Gemeinde,
+- b) die Teamarbeit,
+- c) die generelle Erreichbarkeit der Mitarbeiterin oder des Mitarbeiters,
+- d) die individuellen Bedürfnisse der Mitarbeiterinnen und Mitarbeiter.
+
+<sup>3</sup> Die Anstellungsinstanz ist befugt, im Sinne von Abs. 2 lit. a – c Präsenzzeiten für einzelne ihr unterstellte Mitarbeitende anzuordnen. § 15 Abs. 3 und 4 bleiben vorbehalten. \*
+
+###### § 21 Einschränkungen
+
+<sup>1</sup> Für die Erbringung der Arbeitsleistungen gelten folgende Einschränkungen: \*
+
+- a) Die tägliche Arbeitszeit beträgt maximal 12 Stunden.
+- b) Die wöchentliche Arbeitszeit beträgt maximal 50 Stunden.
+- c) \* Bei Nachtarbeit darf die tägliche Arbeitszeit der Mitarbeitenden neun Stunden nicht überschreiten; sie muss, mit Einschluss der Pausen, innerhalb eines Zeitraums von zehn Stunden liegen.
+- d) \* Abend-, Nacht-, Samstags- oder Sonn- und Feiertagsarbeit darf nur ausnahmsweise geleistet werden. Diese muss den betroffenen Mitarbeitenden möglichst früh im Voraus angezeigt werden. Vorbehalten bleibt § 19 Abs. 1 Satz 2.
+- e) \* Die tägliche Arbeitszeit von Jugendlichen unter 18 Jahren beträgt maximal 9 Stunden pro Tag.
+- f) \* Bei der Einteilung der Arbeitszeit ist auf die persönlichen und familiären Verpflichtungen der Mitarbeitenden angemessen Rücksicht zu nehmen.
+
+<sup>1<sup>bis</sup></sup> Abweichungen von den Einschränkungen gemäss Abs. 1 lit. a, b und e müssen von den Vorgesetzen genehmigt werden. \*
+
+<sup>2</sup> Diese Bestimmung findet auch auf Teilzeitbeschäftigte Anwendung. Bei der Bemessung der Höchstarbeitszeiten gemäss Bst. a und b wird die Verpflichtung der Teilzeitbeschäftigten aus anderen Arbeitsverhältnissen berücksichtigt. \*
+
+<sup>3</sup> Lärm verursachende Tätigkeiten werden nur in Ausnahmefällen vor 7 Uhr, zwischen 12 und 13 Uhr sowie nach 19 Uhr ausgeführt.
+
+<sup>4</sup> … \*
+
+###### § 21a \* Pausen und Ruhezeiten
+
+<sup>1</sup> Pro Arbeitstag können zwei Arbeitspausen von insgesamt 30 Minuten eingelegt werden. Die Zeit der Arbeitspausen gilt als Arbeitszeit.
+
+<sup>2</sup> Nach spätestens sechs Stunden Arbeitszeit erfolgt eine unbezahlte Mittags- bzw. Verpflegungspause, welche mindestens 30 Minuten dauert und es den Mitarbeitenden erlaubt, den Arbeitsplatz zu verlassen. Aus betrieblichen Gründen können die Abteilungsleitungen längere Pausen anordnen.
+
+<sup>3</sup> Den Mitarbeitenden ist eine tägliche Ruhezeit von mindestens elf Stunden zu gewähren.
+
+<sup>4</sup> Die Ruhezeit kann für Mitarbeitende ab 18 Jahren einmal während der Woche bis auf acht Stunden herabgesetzt werden, sofern die Dauer von elf Stunden im Durchschnitt von zwei Wochen eingehalten wird. \*
+
+<sup>5</sup> Innert zwei Wochen muss wenigstens einmal ein Sonntag als wöchentlicher Ruhetag unmittelbar vor oder nach der täglichen Ruhezeit freigegeben werden.
+
+<sup>6</sup> Sonntagsarbeit von einer Dauer von fünf Stunden ist durch Freizeit auszugleichen. Dauert sie länger als fünf Stunden, so ist während der vorhergehenden oder der nachfolgenden Woche im Anschluss an die tägliche Ruhezeit ein auf einen Arbeitstag fallender Ersatzruhetag von mindestens 24 aufeinander folgenden Stunden zu gewähren.
+
+###### § 21b \* Pikettdienst
+
+<sup>1</sup> Als Pikettdienst gilt die angeordnete und auf die sofortige Abrufmöglichkeit beschränkte Einsatzbereitschaft, die ausserhalb des angestammten Arbeitsortes und ausserhalb der vereinbarten Sollarbeitszeit geleistet wird.
+
+<sup>2</sup> Sie kann durch die zuständige Betriebsleitung oder Abteilungsleitung angeordnet werden, um ausserordentliche Situationen abzudecken. Mitarbeitende mit Betreuungspflichten dürfen nur mit deren Einwilligung eingesetzt werden.
+
+<sup>3</sup> Mitarbeitende dürfen im Zeitraum von vier Wochen an höchstens sieben Tagen auf Pikett sein oder Piketteinsätze leisten. Nach Beendigung des letzten Pikettdienstes dürfen betroffene Mitarbeitende während den zwei darauf folgenden Wochen nicht mehr zum Pikettdienst aufgeboten werden.
+
+<sup>4</sup> Ausnahmsweise können Mitarbeitende im Zeitraum von vier Wochen an höchstens 14 Tagen auf Pikett sein, sofern die Anzahl der tatsächlichen Piketteinsätze im Durchschnitt eines Kalenderjahres nicht mehr als fünf Einsätze pro Monat ausmacht.
+
+<sup>5</sup> Bei Teilzeitmitarbeitenden erfolgt die Anordnung von Pikettdienst maximal proportional zum vertraglich vereinbarten Beschäftigungsgrad. Schwangere und stillende Mütter dürfen nicht über die vereinbarte ordentliche Dauer der täglichen Arbeit hinaus beschäftigt und für Pikettdienst aufgeboten werden.
+
+<sup>6</sup> Im Falle eines Piketteinsatzes wird die effektive Arbeitszeit angerechnet sowie eine Wegpauschale gemäss Lohnreglement gewährt.
+
+<sup>7</sup> Die Pikettdienstentschädigung und allfällige Zuschläge für den eigentlichen Piketteinsatz richten sich nach dem Lohnreglement. Es wird keine zusätzliche Vergütung für ausserordentliche Einsätze gewährt.
+
+###### § 21c \* Einsatz bei ausserordentlichen Ereignissen
+
+<sup>1</sup> Bei ausserordentlichen Ereignissen, insbesondere bei Schneefall, Glatteis, Unwetter, Katastrophen oder Cyberangriffen, können von der zuständigen Einsatzleitung zusätzlich zu den Mitarbeitenden, die einen Piketteinsatz leisten, weitere Mitarbeitende für Soforteinsätze aufgeboten werden.
+
+<sup>2</sup> Die Vergütung für diese Soforteinsätze richtet sich nach dem Lohnreglement.
+
+###### § 22 \* Jahresarbeitszeitsaldo und Bandbreiten der Arbeitszeitschwankungen
+
+<sup>1</sup> Die effektiv geleistete Arbeitszeit soll pro Kalenderjahr der hochgerechneten wöchentlichen Arbeitszeit gemäss § 16 dieses Reglements entsprechen.
+
+<sup>2</sup> Führen Arbeitszeitschwankungen zu Mehr- oder Minderleistungen, dürfen diese jeweils am von der Verwaltungsleiterin oder dem Verwaltungsleiter festgelegten Stichtag maximal plus 40 respektive minus 40 Stunden erreichen. \*
+
+<sup>3</sup> Mehrleistungen von über 40 Stunden verfallen, sofern sie nicht als betrieblich bedingt vom oder von der direkten Vorgesetzten genehmigt wurden. Bei Minderleistungen erfolgt ab der 41. Stunde ein entsprechender Lohnabzug.
+
+<sup>4</sup> Wenn es die Interessen des Betriebs erfordern, können die direkten Vorgesetzten unter Berücksichtigung von § 21 dieses Reglements zeitweilig die Bandbreite der Arbeitszeitschwankungen bis zu plus 80 Stunden erweitern.
+
+<sup>5</sup> Im gleichen Sinne kann die Anstellungsinstanz auf schriftlichen Antrag der Vorgesetzten die Bandbreite der Arbeitszeitschwankungen auf plus 120 respektive minus 60 Stunden erweitern. Mit dem Antrag muss ein Vorschlag unterbreitet werden, mit welchen Massnahmen der Jahreszeitsaldo im Umfang von Abs. 2 innert nützlicher Frist wieder erreicht werden soll.
+
+<sup>5<sup>bis</sup></sup> Vorbehalten bleiben besondere Bestimmungen für bestimmte Funktionen oder Funktionsgruppen gemäss § 15 Abs. 4 sowie für Teilzeitbeschäftigte gemäss § 22a dieses Reglements.
+
+<sup>6</sup> …
+
+###### § 22a \* Jahresarbeitszeitsaldo für Teilzeitbeschäftigte
+
+<sup>1</sup> Für Teilzeitbeschäftigte gelten grundsätzlich bezüglich der maximalen Abweichung die gleichen Werte wie für Vollzeitbeschäftigte.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Sollen Teilzeitbeschäftigte während eines längeren Zeitraums betriebsbedingt Mehrleistungen erbringen, kann die Anstellungsinstanz eine befristete Vertragsänderung vereinbaren. Dauern die Mehrleistungen mehr als vier Monate, ist das Pensum anzupassen. \*
+
+<sup>4</sup> Ist eine befristete Vertragsänderung gemäss Abs. 3 aus betrieblichen Gründen nicht zweckmässig, da der zusätzliche Arbeitseinsatz zeitlich nicht planbar ist, kann die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär bzw. die Gemeindepräsidentin oder der Gemeindepräsident als Anstellungsinstanz eine Barvergütung vereinbaren. \*
+
+<sup>5</sup> Insgesamt darf die Mehrarbeit das Pensum einer Vollzeitbeschäftigung nicht übersteigen.
+
+<sup>6</sup> Beträgt das Pensum weniger als 50 %, kann die Anstellungsinstanz die Bandbreiten der Arbeitszeitschwankungen gemäss § 22 anpassen. Die Einschränkung muss der oder dem betroffenen Mitarbeitenden mindestens einen Monat im Voraus schriftlich mitgeteilt werden. \*
+
+###### § 22b \* Steuerung des Jahresarbeitszeitsaldos
+
+<sup>1</sup> Die Mitarbeitenden schliessen ihre Zeiterfassung jeweils bis zum von der Verwaltungsleiterin oder dem Verwaltungsleiter festgelegten Stichtag ab. Die Vorgesetzten kontrollieren und visieren diese anschliessend bis zum dafür festgelegten Stichtag. \*
+
+<sup>2</sup> Mindestens zweimal pro Jahr besprechen die direkten Vorgesetzten mit ihren Mitarbeiterinnen und Mitarbeitern die Arbeitszeitplanung.
+
+<sup>3</sup> Weicht die effektiv geleistete Arbeitszeit erheblich von der Arbeitszeitplanung ab, treffen die direkten Vorgesetzten nach Anhörung der Mitarbeiterinnen und Mitarbeiter die notwendigen Massnahmen.
+
+<sup>4</sup> Sie können die Bandbreite der Arbeitszeitschwankungen gemäss § 22 Abs. 2 hiervor auf plus 20 oder minus 20 Stunden herabsetzen. Eine solche Einschränkung muss den Mitarbeiterinnen und Mitarbeitern mindestens einen Monat im Voraus schriftlich mitgeteilt werden.
+
+###### § 23 \* Kompensation
+
+<sup>1</sup> Mehrleistungen sind in der Regel durch Freizeit zu kompensieren. Die Kompensation kann stunden- oder tageweise erfolgen.
+
+<sup>2</sup> Die Kompensation darf den Bezug des Ferienguthabens des laufenden Kalenderjahrs nicht beeinträchtigen.
+
+<sup>3</sup> Der Abbau positiver Arbeitszeitsaldi ist wie die Zeiteinteilung gemäss § 20 dieses Reglements mit den direkten Vorgesetzten abzusprechen.
+
+<sup>4</sup> Ist eine Kompensation betriebsbedingt nicht oder nur teilweise möglich, kommt § 23a zur Anwendung.
+
+###### § 23a \* Barvergütung
+
+<sup>1</sup> Sind Mehrleistungen innert zwölf Monaten ausnahmsweise nicht kompensierbar, kann die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär bzw. die Gemeindepräsidentin oder der Gemeindepräsident als Anstellungsinstanz auf schriftlichen Antrag der Vorgesetzten und nach Rücksprache mit der Leitung Personal eine Barvergütung bewilligen. \*
+
+<sup>1<sup>bis</sup></sup> Die einzelnen Gemeinderatsmitglieder werden über Bewilligungen von Barvergütungen in ihrem Ressort informiert. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Die Bewilligung einer Barvergütung erfordert die Zustimmung der oder des betroffenen Mitarbeitenden. \*
+
+###### § 24 Austritt
+
+<sup>1</sup> Auf den Austritt einer Mitarbeiterin oder eines Mitarbeiters hin ist ein Saldo von null anzustreben.
+
+<sup>2</sup> Ist eine Kompensation bis zum Ende des Arbeitsverhältnisses aus betrieblichen Gründen nicht möglich, so wird ein positiver Saldo zum üblichen Stundenansatz entschädigt. In gleicher Weise führen Minderleistungen zu einem entsprechenden Lohnabzug.
+
+###### § 25 \* …
+
+# IV. Ferien
+
+###### § 26 Umfang
+
+<sup>1</sup> Die Arbeitgeberin gewährt ihren Mitarbeiterinnen und Mitarbeitern Ferien im Umfang von § 13 Personalordnung.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+###### § 27 Bestimmung des Zeitpunktes
+
+<sup>1</sup> Der Zeitpunkt der Ferien der Mitarbeitenden wird in Absprache mit den direkten Vorgesetzten und dem Arbeitsteam festgelegt. Die direkten Vorgesetzten nehmen auf die Wünsche der Mitarbeitenden und die Interessen des Betriebs angemessen Rücksicht. \*
+
+<sup>2</sup> Pro Jahr sollen mindestens zwei Ferienwochen ohne Unterbrechung bezogen werden. Dauert die Abwesenheit mehr als vier Wochen, muss vorgängig die Zustimmung der Anstellungsinstanz eingeholt werden.
+
+###### § 28 Übertragung der Ferien
+
+<sup>1</sup> Ferien, die aus betrieblichen Gründen nicht bezogen werden können, werden auf das folgende Jahr übertragen.
+
+<sup>2</sup> Freiwillig nicht bezogene Ferien können bis zum 31. März des Folgejahres nachgeholt werden.
+
+###### § 29 Ersatz bei Krankheit oder Unfall in den Ferien
+
+<sup>1</sup> Verunfallen oder erkranken Mitarbeiterinnen oder Mitarbeiter während den Ferien, so haben sie Anspruch auf Ersatz der ausgefallenen Ferientage, sofern die Krankheit oder der Unfall unverzüglich gemeldet und Grad und Dauer der Arbeitsunfähigkeit ärztlich bescheinigt wird.
+
+###### § 30 Arbeitsfreie Tage
+
+<sup>1</sup> Neben den gesetzlichen Feiertagen sind folgende Nachmittage arbeitsfrei:
+
+- a) Fasnachtsmontag und Fasnachtsmittwoch
+- b) Gründonnerstag
+- c) Heiliger Abend
+- d) Silvester
+
+<sup>2</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter erklärt zwei weitere Tage für arbeitsfrei. \*
+
+###### § 31 Austritt und Todesfall
+
+<sup>1</sup> Sind beim Austritt einer Mitarbeiterin oder eines Mitarbeiters noch Ferien ausstehend, kann eine finanzielle Abgeltung nur beansprucht werden, wenn die verbleibenden Ferientage aus betrieblichen Gründen nicht bezogen werden können.
+
+<sup>2</sup> Den Mitarbeiterinnen und Mitarbeitern, die bis zum Austritt mehr Ferien bezogen haben, als ihnen zugestanden hätten, wird der Lohn entsprechend gekürzt, falls sie das Arbeitsverhältnis selbst gekündigt haben oder dieses wegen Gründen, die in der Person der Mitarbeiterin oder des Mitarbeiters liegen, aufgelöst wird.
+
+<sup>3</sup> Beim Tod einer Mitarbeiterin oder eines Mitarbeiters haben bereits bezogene oder noch ausstehende Ferien keine Auswirkung auf Lohn oder Weiterzahlung des Lohns.
+
+# V. Urlaub
+
+###### § 32 Gesuch
+
+<sup>1</sup> Das Gesuch um bezahlten Urlaub wird nach Massgabe von § 14 Abs. 3 Personalordnung und den Regelungen dieses Reglements bewilligt. \*
+
+<sup>2</sup> Über die Bewilligung von bezahltem Urlaub bis zu fünf Arbeitstagen entscheiden die direkten Vorgesetzten. Bei länger dauerndem oder wiederkehrendem Urlaub entscheidet die Anstellungsinstanz nach Rücksprache mit der Leitung Personal. \*
+
+###### § 33 Öffentliches Amt
+
+<sup>1</sup> Als Ausübung eines öffentlichen Amts gemäss § 14 Personalordnung gelten
+
+- a) die Arbeit als Mitglied eidgenössischer, kantonaler und kommunaler Behörden und Kommissionen sowie kirchlicher Behörden;
+- b) die Tätigkeit als Expertin oder Experte an staatlichen oder staatlich anerkannten Prüfungen.
+
+<sup>2</sup> Die Bestimmungen über die Nebenbeschäftigungen gelten sinngemäss.[^3]
+
+###### § 34 Sitzung der Personalverbände und Personalausschüsse
+
+<sup>1</sup> Als Teilnahme an Sitzungen der Personalverbände gemäss § 14 Personalordnung gilt die Mitwirkung
+
+- a) als Mitglied der von Personalverbänden gewählten Vorstände;
+- b) als Delegierte oder Delegierter von Personalverbänden in Dachorganisationen oder zwischenverbandlichen Arbeitsgemeinschaften;
+- c) als Mitglied der von Personalverbänden zur Behandlung von Personal- oder Fachfragen gebildeten Kommissionen oder von gewählten Personalausschüssen.
+
+###### § 35 \* Jubiläumstag
+
+<sup>1</sup> Bei jedem Dienstjubiläum gemäss § 18 der Lohnordnung hat die Mitarbeiterin oder der Mitarbeiter Anspruch auf einen Jubiläumstag in Form eines arbeitsfreien Tages.
+
+<sup>2</sup> Der Jubiläumstag ist spätestens innert sechs Monaten seit dem Zeitpunkt des Jubiläums zu beziehen. Ansonsten verfällt der Anspruch. \*
+
+###### § 36 Persönliche Angelegenheiten \*
+
+<sup>1</sup> Persönliche Angelegenheiten werden nach Möglichkeit ausserhalb der Arbeitszeit erledigt. \*
+
+<sup>2</sup> Anspruch auf bezahlten Urlaub für persönliche Angelegenheiten besteht bei folgenden Ereignissen im nachgenannten Umfang: \*
+
+- a) \* Heirat der Mitarbeiterin oder des Mitarbeiters: 2 Tage; Heirat naher Angehöriger: 1 Tag
+- b) \* …
+- c) \* …
+- d) \* Todesfall naher Angehöriger oder vergleichbar nahestehender Personen: Bis zu 4 Tagen, je nach Aufwand und Reisezeit
+- e) \* Betreuung von nahen Angehörigen mit gesundheitlicher Beeinträchtigung bis zu 3 Tagen pro Ereignis; der Betreuungsurlaub beträgt höchstens zehn Tage pro Kalenderjahr
+- f) \* Wohnungswechsel: 1 Tag
+- g) \* Bei Vorladungen vor eine Behörde oder ein Gericht als Partei, Zeugin oder Zeuge, Auskunftsperson oder Expertin oder Experte im erforderlichen Umfang
+
+<sup>3</sup> Als nahe Angehörige im Sinne dieses Reglements gelten alle Verwandten in auf- und absteigender Linie und die Geschwister sowie die Ehegattin bzw. der Ehegatte, die eingetragene Partnerin bzw. der eingetragene Partner, die Person, mit welcher eine faktische Lebensgemeinschaft geführt wird, und die Schwiegereltern. Als Kinder gelten diejenigen Personen, zu denen ein Kindesverhältnis im zivilrechtlichen Sinne besteht. \*
+
+<sup>4</sup> In begründeten Fällen können die Vorgesetzten ausnahmsweise von der Mitarbeiterin bzw. dem Mitarbeiter einen Nachweis für den Urlaubsgrund verlangen. \*
+
+###### § 37 Weiterbildung
+
+<sup>1</sup> Die Arbeitgeberin fördert die Weiterbildung ihrer Mitarbeiterinnen und Mitarbeiter.
+
+<sup>2</sup> Sie gewährt in der Regel bezahlten Urlaub und übernimmt die Kosten, wenn Mitarbeiterinnen und Mitarbeiter Weiterbildungskurse im Interesse der Arbeitgeberin besuchen. Weiterbildung im überwiegenden Interesse der Mitarbeiterin oder des Mitarbeiters kann angemessen unterstützt werden.
+
+<sup>3</sup> Über die Gewährung von bezahltem Urlaub entscheiden direkte Vorgesetzte und Anstellungsinstanz nach Massgabe von § 32 dieses Reglements. Eine Kombination von bezahltem und unbezahltem Urlaub ist möglich.
+
+<sup>4</sup> Hinsichtlich der Tragung der Kurskosten und weiterer Spesen entscheidet die Anstellungsinstanz nach Rücksprache mit der Leitung Personal im Rahmen ihrer Finanzkompetenzen und des Spesenreglements. \*
+
+<sup>5</sup> Leistet die Arbeitgeberin Beiträge an die Weiterbildung einer Mitarbeiterin oder eines Mitarbeiters von über CHF 5'000, werden die Modalitäten schriftlich vereinbart. Die Vereinbarung sieht eine vollständige oder teilweise Rückzahlung dieses Beitrags vor, wenn das Arbeitsverhältnis vor einem bestimmten Zeitpunkt ohne Zutun der Arbeitgeberin aufgelöst wird. \*
+
+###### § 37a \* Bezahlter Urlaub für Lernende
+
+<sup>1</sup> Lernende, die eine Berufslehre absolvieren, haben insbesondere für Prüfungsvorbereitungen Anspruch auf fünf Tage bezahlten Urlaub pro Lehrjahr (sogenannte Lerntage). Die Lerntage stehen den Lernenden zur flexiblen Nutzung zur Verfügung.
+
+<sup>2</sup> Der Bezug der Lerntage ist von den direkten Vorgesetzten unter besonderer Beachtung der Bedürfnisse der Lernenden sowie unter Berücksichtigung der betrieblichen Bedürfnisse zu bewilligen.
+
+<sup>3</sup> Werden innert eines Lehrjahres Lerntage nicht bezogen, verfällt der Anspruch am Ende des Lehrjahres.
+
+###### § 37b \* Bezahlter Urlaub für ausserschulische Jugendarbeit
+
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter erhalten bis zum vollendeten 30. Altersjahr bezahlten Urlaub von bis zu fünf Arbeitstagen pro Kalenderjahr für unentgeltliche leitende, betreuende oder beratende Tätigkeit im Rahmen der ausserschulischen Jugendarbeit in einer kulturellen, sportlichen oder sozialen Organisation. Der Urlaub wird auch für die notwendige Aus- und Weiterbildung gewährt.
+
+<sup>2</sup> Der Zeitpunkt und die Dauer des Urlaubs werden frühzeitig mit den Vorgesetzten vereinbart. Dabei werden die beidseitigen Interessen berücksichtigt.
+
+<sup>3</sup> Die Lohnzahlung erfolgt unter Verrechnung mit allfälligen Lohnersatzzahlungen Dritter.
+
+###### § 38 \* Weiterer bezahlter und unbezahlter Urlaub
+
+<sup>1</sup> Die Anstellungsinstanz kann nach Rücksprache mit der Leitung Personal folgende Urlaube bewilligen: \*
+
+- a) bezahlten oder unbezahlten Urlaub, namentlich zur Teilnahme von Mitarbeiterinnen oder Mitarbeitern an kulturellen und sportlichen Anlässen von nationaler Bedeutung;
+- b) unbezahlten Urlaub für die Betreuung und Begleitung von Angehörigen bei schweren Erkrankungen oder in schweren Lebenskrisen.
+
+<sup>2</sup> Im Falle von Bst. b) wird der bisherige Arbeitsplatz im Rahmen der betrieblichen Möglichkeiten garantiert.
+
+###### § 39 Unbezahlter Urlaub
+
+<sup>1</sup> Über die Gewährung von unbezahltem Urlaub entscheiden direkte Vorgesetzte und Anstellungsinstanz nach Massgabe von § 32 dieses Reglements.
+
+<sup>1<sup>bis</sup></sup> Der Bezug des Ferienguthabens des laufenden Kalenderjahrs und der Abbau älterer Ferienguthaben sind zu berücksichtigen. \*
+
+<sup>2</sup> Bei unbezahltem Urlaub von mehr als drei Monaten wird der Ferienanspruch entsprechend gekürzt.
+
+###### § 40 Kompensation
+
+<sup>1</sup> Fällt der Urlaubsgrund in die Ferien oder auf einen arbeitsfreien Tag einschliesslich dienstfreier Samstag oder Sonntag, so wird der Urlaub nicht vor- oder nachgewährt.
+
+<sup>2</sup> Freiwillig nicht bezogener Urlaub begründet keinen Anspruch auf Ersatz.
+
+<sup>3</sup> Krankheit nach Antritt des Urlaubs verlängert diesen nicht.
+
+# VI. Schwangerschafts-, Mutterschafts- und Elternurlaub \*
+
+###### § 41 Meldung
+
+<sup>1</sup> Die Mitarbeiterin spricht den Beginn des Schwangerschafts- und des geplanten Mutterschaftsurlaubs gemäss § 15 Abs. 1 Personalordnung mit ihren direkten Vorgesetzten frühzeitig ab, spätestens aber drei Monate vor der voraussichtlichen Niederkunft. \*
+
+<sup>2</sup> … \*
+
+###### § 41a \* Anspruch auf Mutterschaftsurlaub
+
+<sup>1</sup> Der Anspruch auf bezahlten Mutterschaftsurlaub entsteht:
+
+- a) wenn das Kind lebensfähig geboren wird oder
+- b) bei einer Totgeburt, sofern die Schwangerschaft mindestens 23 Wochen gedauert hat.
+
+<sup>2</sup> Eine verspätete Geburt zieht keine Kürzung des vereinbarten Mutterschaftsurlaubs nach sich.
+
+<sup>3</sup> Bei befristeten Arbeitsverhältnissen endet der Lohnanspruch mit Ablauf der Befristung. Danach richtet sich die Mutterschaftsentschädigung nach dem Bundesgesetz über den Erwerbsersatz (Erwerbsersatzgesetz, EOG) vom 25. September 1952.
+
+###### § 41b \* Krankheit und Unfall
+
+<sup>1</sup> Krankheit oder Unfall nach Antritt des Mutterschaftsurlaubs verlängert den Urlaub nicht.
+
+<sup>2</sup> Mitarbeiterinnen, die vor der Niederkunft einen Teil ihres Mutterschaftsurlaubs gemäss § 15 Abs. 1 der Personalordnung als Schwangerschaftsurlaub beziehen und während dieses Urlaubs krank werden oder verunfallen, haben Anspruch auf Verlängerung des Mutterschaftsurlaubs im Ausmass der ärztlich bescheinigten Absenz in den letzten zwei Wochen vor der Niederkunft.
+
+<sup>3</sup> Auf Gesuch der Mitarbeiterin kann, sofern der Gesundheitszustand oder die arbeitsmedizinische Notwendigkeit ärztlich bescheinigt wird, die Gesamtdauer des Schwangerschafts- und Mutterschaftsurlaubs um höchstens vier Wochen verlängert werden. Der frühestmögliche Beginn des verlängerten Schwangerschafts- und Mutterschaftsurlaubs kann um maximal sechs Wochen vor dem errechneten Geburtstermin vorverschoben werden.
+
+###### § 42 Dauer des Mutterschaftsurlaubs \*
+
+<sup>1</sup> Bei einem Spitalaufenthalt eines Neugeborenen verlängert sich der Mutterschaftsurlaub bzw. der Anspruch auf Mutterschaftsentschädigung gemäss Art. 16c Abs. 3 des Erwerbsersatzgesetzes um die Dauer der Hospitalisierung, höchstens aber um acht Wochen, sofern: \*
+
+- a) \* das Neugeborene unmittelbar nach der Geburt ununterbrochen während mindestens zwei Wochen im Spital verweilt und
+- b) \* der Nachweis vorliegt, dass bereits vor der Niederkunft beschlossen wurde, die Erwerbstätigkeit nach Ende des Mutterschaftsurlaubs fortzusetzen.
+
+<sup>2</sup> Der mindestens zweiwöchige Aufenthalt des Neugeborenen im Spital sowie die effektive Dauer des Spitalaufenthalts des Neugeborenen sind mit ärztlichem Attest zu belegen. \*
+
+<sup>2<sup>bis</sup></sup> Im Falle des Todes des anderen Elternteils während der sechs Monate nach der Geburt des Kindes hat die Mitarbeiterin Anspruch auf einen zusätzlichen Urlaub gemäss § 46a. Sie kann diesen Urlaub innert einer Rahmenfrist von sechs Monaten ab dem Tag nach dem Tod wochen- oder tageweise beziehen. \*
+
+<sup>3</sup> Der Anspruch auf Mutterschaftsentschädigung endet vorzeitig am Tag der Wiederaufnahme einer Erwerbstätigkeit, unabhängig vom Beschäftigungsgrad. \*
+
+<sup>4</sup> Die Ferien dürfen nicht gekürzt werden, wenn: \*
+
+- a) eine Mitarbeiterin wegen Schwangerschaft bis zu zwei Monaten an der Arbeitsleistung verhindert ist;
+- b) eine Mitarbeiterin einen Mutterschaftsurlaub nach § 15 Abs. 1 der Personalordnung bezieht.
+
+###### § 43 Sicherung des Arbeitsplatzes
+
+<sup>1</sup> Für die Zeit eines Schwangerschafts- oder Elternurlaubs wird der Mitarbeiterin oder dem Mitarbeiter der bisherige Arbeitsplatz im Rahmen der betrieblichen Möglichkeiten garantiert.
+
+###### § 44 Änderung des Beschäftigungsgrads
+
+<sup>1</sup> Unter Berücksichtigung der betrieblichen Verhältnisse kann auf Gesuch der Mitarbeiterin sowohl für die Zeit der Schwangerschaft als auch für die Zeit nach der Schwangerschaft der bisherige Beschäftigungsgrad geändert werden. Zuständig ist die Anstellungsinstanz.
+
+<sup>2</sup> Diese Bestimmung ist sinngemäss auf Väter anwendbar, welche Erziehungs- und Betreuungspflichten übernehmen.
+
+###### § 45 Vertragliche Einigung
+
+<sup>1</sup> Urlaub, Reduktion des Beschäftigungsgrads und weitere Punkte werden in einer Vereinbarung geregelt.
+
+<sup>2</sup> Zuständig ist die Anstellungsinstanz, welche sowohl den betrieblichen Erfordernissen wie auch den Interessen der Mitarbeiterin oder des Mitarbeiters angemessen Rechnung trägt.
+
+###### § 45a \* Arbeitszeit und Stillzeit bei Schwangerschaft und Mutterschaft \*
+
+<sup>1</sup> Schwangere und stillende Mitarbeiterinnen dürfen nicht über die vereinbarte ordentliche Dauer der täglichen Arbeit hinaus beschäftigt werden, jedoch keinesfalls über 9 Stunden. \*
+
+<sup>2</sup> Wird die Erwerbstätigkeit wieder aufgenommen, ist während des ersten Lebensjahres des Kindes die für das Stillen oder für das Abpumpen von Milch erforderliche Zeit freizugeben. Davon wird als bezahlte Arbeitszeit angerechnet: \*
+
+- a) \* bei einer täglichen Arbeitszeit von bis zu 4 Stunden: 30 Minuten
+- b) \* bei einer täglichen Arbeitszeit von mehr als 4 Stunden: 60 Minuten
+- c) \* bei einer täglichen Arbeitszeit von mehr als 7 Stunden: 90 Minuten
+
+<sup>3</sup> Die Anrechnung der Arbeitszeit erfolgt unabhängig davon, ob die stillenden Mitarbeiterinnen den Arbeitsplatz verlassen. \*
+
+<sup>4</sup> Die Stillzeit darf keine Mehrleistungen generieren. \*
+
+###### § 46 \* Bezahlter Adoptionsurlaub \*
+
+<sup>1</sup> Bei Aufnahme eines Kindes im Hinblick auf eine spätere Adoption haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten Urlaub im Umfang von acht Wochen, sofern das Adoptivkind bisher nicht im gleichen Haushalt lebte und nicht älter als 5 Jahre ist. \*
+
+<sup>2</sup> Arbeiten beide künftigen Adoptiveltern bei der Gemeinde, so besteht insgesamt nur ein Anspruch auf bezahlten Urlaub im Umfang von acht Wochen. Die künftigen Adoptiveltern können den Anspruch nach eigenem Ermessen und unter Berücksichtigung der betrieblichen Bedürfnisse unter sich aufteilen. \*
+
+<sup>3</sup> Krankheit oder Unfall nach Antritt des Adoptionsurlaubs verlängert den Urlaub nicht. \*
+
+###### § 46a \* Bezahlter Urlaub des anderen Elternteils \*
+
+<sup>1</sup> Anspruch auf bezahlten Urlaub des anderen Elternteils von 20 Arbeitstagen hat: \*
+
+- a) \* der Mitarbeiter, der im Zeitpunkt der Geburt des Kindes rechtlicher Vater ist oder dies innert der folgenden sechs Monaten wird;
+- b) \* die Mitarbeiterin, die im Zeitpunkt der Geburt des Kindes der rechtliche andere Elternteil ist.
+
+<sup>2</sup> Der Urlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden. Er kann wochen- oder tageweise bezogen werden. \*
+
+<sup>3</sup> Wird der Urlaub bezogen, dürfen die Ferien nicht gekürzt werden. \*
+
+<sup>4</sup> Kündigt die Arbeitgeberin das Arbeitsverhältnis und hat die oder der betreffende Mitarbeitende Anspruch auf einen bezahlten Urlaub gemäss Abs. 1, wird die Kündigungsfrist um die noch nicht bezogenen Urlaubstage verlängert. \*
+
+<sup>5</sup> Der Anspruch besteht auch bei Totgeburt, sofern die Schwangerschaft der Mutter des Kindes mindestens 23 Wochen gedauert hat. \*
+
+###### § 46a<sup>bis</sup> \* Urlaub im Falle des Todes der Mutter
+
+<sup>1</sup> Stirbt die Mutter am Tag der Niederkunft oder während der 16 Wochen danach, so hat der andere Elternteil Anspruch auf einen Urlaub von 16 Wochen; dieser Urlaub muss ab dem Tag nach dem Tod an aufeinanderfolgenden Tagen bezogen werden.
+
+<sup>2</sup> Der andere Elternteil hat Anspruch auf den Urlaub, wenn das Kindesverhältnis am Todestag begründet ist oder während der 16 Wochen danach begründet wird.
+
+<sup>3</sup> Bei Hospitalisierung des Neugeborenen nach § 42 Abs. 1 verlängert sich der Urlaub nach Absatz 1 um die Dauer der Hospitalisierung, höchstens jedoch um acht Wochen.
+
+<sup>4</sup> Die Ferien dürfen nicht gekürzt werden.
+
+<sup>5</sup> Die Frist für den Urlaub des anderen Elternteils steht während des Urlaubs gemäss Abs. 1 still.
+
+###### § 46b \* Betreuungsurlaub für die Pflege schwer beeinträchtigter Kinder
+
+<sup>1</sup> Hat eine Mitarbeiterin oder ein Mitarbeiter Anspruch auf eine Betreuungsentschädigung nach den Art. 16n–16s des Erwerbsersatzgesetzes, weil ihr oder sein Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat sie oder er Anspruch auf einen Betreuungsurlaub von höchstens 14 Wochen. \*
+
+<sup>2</sup> Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld bezogen wird.
+
+<sup>3</sup> Sind beide Eltern berufstätig, so hat jeder Elternteil Anspruch auf einen Betreuungsurlaub von höchstens sieben Wochen. Sie können eine abweichende Aufteilung des Urlaubs wählen.
+
+<sup>4</sup> Der Urlaub kann am Stück oder tageweise bezogen werden.
+
+<sup>5</sup> Die Anstellungsinstanz und die bzw. der Vorgesetzte sind unverzüglich über die Modalitäten des Urlaubsbezugs sowie über Änderungen zu informieren.
+
+<sup>6</sup> Die Ferien dürfen nicht gekürzt werden, wenn eine Mitarbeiterin oder ein Mitarbeiter einen Betreuungsurlaub bezieht.
+
+<sup>7</sup> … \*
+
+###### § 46c \* …
+
+###### § 46c<sup>bis</sup> \* Kündigung zur Unzeit beim Bezug von bezahltem Elternurlaub
+
+<sup>1</sup> Ergänzend zur Sperrfrist gemäss § 34 Abs. 2 Personalordnung darf die Arbeitgeberin das Arbeitsverhältnis in folgenden Fällen nicht kündigen:
+
+- a) vor Ende des verlängerten Mutterschaftsurlaub gemäss § 42 Abs. 1;
+- b) zwischen dem Beginn des Urlaubs im Falle des Todes des anderen Elternteils gemäss § 42 Abs. 2<sup>bis</sup> und dem letzten bezogenen Urlaubstag. Längstens aber während drei Monaten ab dem Ende der Sperrfrist nach § 34 Abs. 2 Personalordnung;
+- c) während des Urlaubs im Falle des Todes der Mutter gemäss § 46a<sup>bis</sup>;
+- d) solange der Anspruch auf Betreuungsurlaub für die Pflege schwer beeinträchtigter Kinder gemäss § 46b besteht, längstens aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen beginnt.
+
+###### § 46d \* Unbezahlter Eltern- oder Adoptionsurlaub
+
+<sup>1</sup> Mitarbeiterinnen und Mitarbeitern kann auf Gesuch hin bei Geburt eines eigenen Kindes oder eines Kindes einer Partnerin oder Ehegattin sowie bei der Aufnahme eines Kindes im Hinblick auf eine Adoption ein unbezahlter Urlaub gemäss § 15 Abs. 2 Personalordnung gewährt werden. Der unbezahlte Urlaub soll die Dauer von einem Jahr nach Niederkunft oder Adoption in der Regel nicht überschreiten.
+
+<sup>2</sup> Für die Gewährung eines unbezahlten Elternurlaubs ist die Anstellungsinstanz zuständig.
+
+<sup>3</sup> Den betroffenen Mitarbeiterinnen und Mitarbeitern wird während des unbezahlten Urlaubs der bisherige Arbeitsplatz im Rahmen der betrieblichen Möglichkeiten garantiert.
+
+<sup>4</sup> Arbeiten beide Eltern oder künftige Adoptiveltern bei der Gemeinde, so besteht insgesamt nur ein Anspruch auf unbezahlten Urlaub gemäss Abs. 1. Die Eltern bzw. künftigen Adoptiveltern können den unbezahlten Urlaub frei untereinander aufteilen.
+
+<sup>5</sup> Die individuelle Regelung des unbezahlten Eltern- oder Adoptivurlaubs ist spätestens vier Monate vor dem voraussichtlichen Geburtstermin bzw. vier Wochen vor Beginn des Adoptionsurlaubs schriftlich mit der Anstellungsinstanz zu vereinbaren.
+
+###### § 46e \* Vorbezug des 13. Monatslohns für unbezahlten Eltern- oder Adoptionsurlaub
+
+<sup>1</sup> Unbefristet angestellte Mitarbeiterinnen und Mitarbeiter können nach Ablauf der Probezeit zur Finanzierung eines unbezahlten Eltern- oder Adoptivurlaubs ihren 13. Monatslohn vorbeziehen.
+
+<sup>2</sup> Bei einem vorzeitigen Austritt findet eine Verrechnung mit der letzten Lohnzahlung statt.
+
+# VII. Nebenbeschäftigung
+
+###### § 47 Begriff
+
+<sup>1</sup> Als Nebenbeschäftigung gelten alle Tätigkeiten gegen Entgelt, die ausserhalb der vertraglichen Verpflichtungen gegenüber der Arbeitgeberin ausgeführt werden.
+
+###### § 48 Meldepflicht
+
+<sup>1</sup> Die Meldung der Nebenbeschäftigung erfolgt an die Anstellungsinstanz. Diese kann verlangen, dass die Mitarbeiterin oder der Mitarbeiter mündlich oder schriftlich weitere Auskünfte erteilt. Vorbehalten bleiben Amts- und Berufsgeheimnisse.
+
+<sup>2</sup> Nebenbeschäftigungen, bei denen das Entgelt monatlich den Betrag von 250 Franken oder der Zeitaufwand fünf Stunden pro Monat unterschreitet, sind nicht meldepflichtig. Vorbehalten und damit bewilligungspflichtig bleiben in jedem Fall jedoch Nebenbeschäftigungen, welche die Voraussetzungen von § 16 Abs. 2 lit. b und c Personalordnung erfüllen.
+
+###### § 49 Bewilligung
+
+<sup>1</sup> Für die Erteilung einer Bewilligung nach § 16 Abs. 2 Personalordnung ist die Anstellungsinstanz zuständig. Der Inhalt der Bewilligung kann auch ursprünglich oder nachträglich im Arbeitsvertrag vereinbart werden.
+
+<sup>2</sup> Eine Bewilligung ist in der Regel zu verweigern, wenn
+
+- a) die aufgewendete Zeit einer vollbeschäftigten Mitarbeiterin oder eines vollbeschäftigten Mitarbeiters mehr als 40 Stunden pro Monat beträgt;
+- b) die Nebenbeschäftigung zu erheblichen Beeinträchtigungen der Arbeit führt;
+- c) die Nebenbeschäftigung während den Ferien der Mitarbeiterin oder des Mitarbeiters ausgeübt werden soll und der Erholungszweck dadurch gefährdet erscheint;
+- d) die Mitarbeiterin oder der Mitarbeiter eine Nebenbeschäftigung nicht ordnungsgemäss gemeldet hat.
+
+<sup>3</sup> In den übrigen Fällen entscheidet die Anstellungsinstanz nach pflichtgemässem Ermessen. Sie versieht die Bewilligung mit den notwendigen Auflagen, namentlich zum Ausgleich von unvermeidlich in Anspruch genommener Arbeitszeit oder zur Vermeidung von Ungleichbehandlungen der Mitarbeiterinnen und Mitarbeiter. Bei Nebeneinnahmen über 10'000 Franken pro Jahr kann der darüber hinausgehende Betrag bis zu 80% abgeschöpft werden.
+
+<sup>4</sup> Bei teilzeitbeschäftigten Mitarbeiterinnen und Mitarbeitern besteht eine Melde-, Bewilligungs- oder Abgabepflicht nur, wenn die voraussichtliche Gesamtarbeitszeit einen Beschäftigungsgrad von 100% überschreitet oder eine Bedingung von § 16 Personalordnung erfüllt ist. Die vorstehenden Bestimmungen gelten sinngemäss.
+
+###### § 50 Massnahmen
+
+<sup>1</sup> Ist eine Nebenbeschäftigung nicht ordnungsgemäss gemeldet oder zur Bewilligung beantragt worden, ist die Anstellungsinstanz berechtigt, den künftigen Lohn der Mitarbeiterin oder des Mitarbeiters bis maximal zum eingenommenen Entgelt der Nebenbeschäftigung zu kürzen, soweit die Mitarbeiterin oder der Mitarbeiter Arbeitszeit für die Nebenbeschäftigung in Anspruch genommen oder zusammen mit der Nebenbeschäftigung einen Beschäftigungsgrad von 100% überschritten hat. Art. 323b Abs. 2 des Obligationrechts ist anwendbar.
+
+<sup>2</sup> Arbeitsrechtliche Massnahmen bleiben vorbehalten.
+
+# VIII. Weitere Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter
+
+###### § 51 Trinkgelder und Geschenke
+
+<sup>1</sup> Die Annahme von Vorteilen gemäss § 20 Personalordnung und gemäss Art. 322<sup>quater</sup> und Art. 322<sup>sexies</sup> des Strafgesetzbuches vom 21. Dezember 1937 ist den Mitarbeiterinnen und Mitarbeitern verboten. \*
+
+<sup>2</sup> Erhalten Mitarbeiterinnen und Mitarbeiter übliche Trinkgelder, übergeben sie diese unaufgefordert den in den verschiedenen Abteilungen und Gruppen bezeichneten Kassen. Über die Verwendung entscheiden die mit Trinkgeldern bedachten Arbeitsteams gemeinschaftlich. Sie haben über ihre Kasse nach Weisungen der Leitung Personal Buch zu führen und die Abteilungsleitenden und die Leitung Personal über den Verwendungszweck zu orientieren. Diese nehmen periodisch Einblick in die Buchführung und ergreifen die erforderlichen Massnahmen, wenn die Zuwendungen den Charakter unzulässiger Vorteile annehmen. \*
+
+<sup>3</sup> Sozial übliche Naturalgeschenke dürfen bis zum Wert von hundert Franken angenommen werden. Übersteigen die Geschenke diesen Wert, entscheidet die Anstellungsinstanz unter Beizug der Leitung Personal über deren Verwendung. \*
+
+###### § 51a \* Abschiedsgeschenk bei Pensionierung
+
+<sup>1</sup> Die Arbeitgeberin richtet den Mitarbeiterinnen und Mitarbeitern, die ihr Arbeitsverhältnis in Folge einer vorzeitigen oder ordentlichen Pensionierung beenden, ein Abschiedsgeschenk bis zum Wert von CHF 300 aus.
+
+<sup>2</sup> Zuständig ist die Leitung Personal. \*
+
+###### § 51b \* Freiwillige Nebenleistungen
+
+<sup>1</sup> Auf Antrag der Verwaltungsleiterin oder des Verwaltungsleiters genehmigt der Gemeinderat einen Katalog von freiwilligen Nebenleistungen mit entsprechendem Budgetrahmen. \*
+
+###### § 52 Arbeitskleider
+
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter können zum Tragen von speziellen Kleidern verpflichtet werden, wenn dies aus betrieblichen Gründen geboten ist. Als solche Gründe gelten etwa die Sicherheit am Arbeitsplatz und der Auftritt der Gemeinde gegen aussen.
+
+<sup>2</sup> Aus der Pflicht zum Tragen von speziellen Kleidern dürfen den Mitarbeiterinnen und Mitarbeitern keine Mehrkosten entstehen.
+
+###### § 53 \* Sachschäden an Privateigentum von Mitarbeiterinnen und Mitarbeitern
+
+<sup>1</sup> Die Arbeitgeberin kann den Mitarbeiterinnen und Mitarbeitern Sachschäden an Privateigentum ersetzen, wenn
+
+- a) der Schaden mit der dienstlichen Tätigkeit zusammenhängt,
+- b) die Mitarbeiterin oder der Mitarbeiter den Schaden weder vorsätzlich noch grobfahrlässig verursacht hat und
+- c) der Schaden nicht von dritter Seite gedeckt wird.
+
+###### § 54 Rechtsschutz
+
+<sup>1</sup> Die Anstellungsinstanz kann den betreffenden Mitarbeiterinnen und Mitarbeitern auf Gesuch Rechtsschutz im Sinne von § 25 Personalordnung gewähren, wenn
+
+- a) das Verfahren mit der dienstlichen Tätigkeit zusammenhängt;
+- b) die fragliche Handlung oder Unterlassung weder grobfahrlässig noch vorsätzlich begangen wurde.
+
+<sup>2</sup> Der Rechtsschutz erfolgt in der Regel durch vollständige oder teilweise Übernahme der Partei- und Prozesskosten. Bevorschussung ist möglich.
+
+<sup>3</sup> Ist mit Kosten von über 5000 Franken zu rechnen, entscheidet der Gemeinderat.
+
+###### § 55 Arbeitsunfähigkeit
+
+<sup>1</sup> Dauert die Arbeitsunfähigkeit gemäss § 12 Personalordnung länger als drei Arbeitstage, reicht die Mitarbeiterin oder der Mitarbeiter den direkten Vorgesetzten unaufgefordert und spätestens sieben Tage nach Beginn der Arbeitsunfähigkeit ein Arztzeugnis ein. \*
+
+<sup>1<sup>bis</sup></sup> Dauert die Arbeitsunfähigkeit länger als drei Monate, ist ein fachärztliches Arztzeugnis einzureichen. \*
+
+<sup>2</sup> Fehlen Mitarbeiterinnen und Mitarbeiter wiederholt, können die direkten Vorgesetzten nach Rücksprache mit der Leitung Personal ein Arztzeugnis ab dem ersten Tag verlangen. \*
+
+<sup>3</sup> Bestehen Zweifel an einem eingereichten Arztzeugnis, kann eine Anordnung einer vertrauensärztlichen Untersuchung gemäss § 8 dieses Reglements erfolgen. \*
+
+# IX. Konfliktlösung, Beratung und Massnahmen
+
+###### § 56 Einvernehmliche Streitbeilegung
+
+<sup>1</sup> Streitigkeiten betreffend das Arbeitsverhältnis werden wenn immer möglich einvernehmlich geregelt.
+
+###### § 57 Leitung Personal \*
+
+<sup>1</sup> Die Leitung Personal stellt die Beratung und Unterstützung der Vorgesetzten bei der Umsetzung der übergeordneten Personalstrategie und der Führungsrichtlinien sicher. Sie wirkt darauf hin, dass in der Gemeindeverwaltung professionelle und zeitgemässe Personalarbeit geleistet wird, und erbringt abteilungsübergreifende Dienstleistungen im Bereich des Personalmanagements. \*
+
+<sup>2</sup> Zur Erfüllung dieser Aufgaben hat die Leitung Personal fachliche Weisungskompetenz. Die Funktion ist direkt der Verwaltungsleiterin oder dem Verwaltungsleiter unterstellt. \*
+
+###### § 58 Beratungsangebote \*
+
+<sup>1</sup> Der Personalbereich berät die Mitarbeiterinnen und Mitarbeiter sowie die Vorgesetzte bei dienstlichen oder einfachen privaten Fragestellungen. Entsprechende Anfragen werden vertraulich behandelt. Bei Bedarf wird an eine externe Fachstelle vermittelt. \*
+
+<sup>2</sup> Die Arbeitgeberin sorgt ausserdem: \*
+
+- a) \* für eine niederschwellige externe Sozialberatung;
+- b) \* …
+- c) \* für externe Beratungsangebote im Zusammenhang mit Konflikten, Mobbing oder sexueller Belästigung.
+
+<sup>3</sup> … \*
+
+<sup>4</sup> Die Beratungen werden vertraulich behandelt. \*
+
+###### § 58a \* Sexuelle Belästigung
+
+<sup>1</sup> Von sexueller Belästigung betroffene Personen haben einen Anspruch auf Beratung und Begleitung durch eine externe Vertrauensperson. Die externen Vertrauenspersonen können auch von Vorgesetzten beigezogen werden.
+
+<sup>2</sup> Es stehen mindestens eine weibliche und eine männliche Vertrauensperson zur Verfügung. Es ist zu gewährleisten, dass sich Betroffene an Vertrauenspersonen des gleichen Geschlechts wenden können.
+
+<sup>3</sup> Zu den Aufgaben der externen Vertrauenspersonen gehören insbesondere:
+
+- a) Beratung und Unterstützung der betroffenen Person;
+- b) Ergreifen informeller Schritte auf Wunsch und in Zusammenarbeit mit der betroffenen Person, mit dem Ziel, den sexuellen Belästigungen ein Ende zu setzen;
+- c) Information über das aufsichtsrechtliche Anzeigeverfahren, Aufzeigen der straf- bzw. zivilrechtlichen Möglichkeiten und Darlegung der Voraussetzungen sowie der möglichen Konsequenzen dieser Schritte gegenüber der betroffenen Person.
+
+<sup>4</sup> Aus sexueller Belästigung dürfen der betroffenen Person, sowie Personen, die solche Vorfälle melden oder Beratung und Unterstützung in Anspruch nehmen, keine Nachteile im Arbeitsverhältnis entstehen.
+
+###### § 58b \* Abklärungsverfahren
+
+<sup>1</sup> Abklärungen im Zusammenhang mit sexueller Belästigung erfolgen durch eine von der Arbeitgeberin eingesetzte externe, unabhängige Untersuchungsperson mit einer juristischen Ausbildung.
+
+<sup>2</sup> Sie ermittelt den Sachverhalt, sobald betroffene Personen bei ihr vorstellig werden, führt das Abklärungsverfahren mit den beteiligten Personen durch, befragt die Vertrauenspersonen und zieht nach Rücksprache mit der Arbeitgeberin weitere Fachpersonen bei.
+
+<sup>3</sup> Je nach Ausgang des Abklärungsverfahrens beantragt sie angemessene Massnahmen bei der Anstellungsinstanz.
+
+<sup>4</sup> Die untersuchende Person wird auch mit der Durchführung des Abklärungsverfahrens beauftragt, wenn Dritte von Mitarbeitenden am Arbeitsort oder Einsatzort sexuell belästigt werden oder wenn Dritte Mitarbeitende am Arbeitsort oder Einsatzort sexuell belästigen. Die Abs. 2 und 3 gelten in diesen Fällen sinngemäss.
+
+###### § 59 Schriftliche Mitteilung
+
+<sup>1</sup> Wichtige individuelle Mitteilungen werden der Mitarbeiterin oder dem Mitarbeiter schriftlich mitgeteilt. Als wichtige Mitteilungen gelten namentlich die Bemängelung des Verhaltens nach § 31 Abs. 3 Personalordnung oder der Verweis nach § 42 Abs. 2 Personalordnung durch die direkten Vorgesetzten.
+
+<sup>2</sup> Beschwerden betreffend das Arbeitsverhältnis gemäss § 44 Personalordnung, Gesuche und andere Anliegen beantworten direkte Vorgesetzte und Anstellungsinstanz auf Verlangen schriftlich. Das Recht auf Aussprache gemäss § 44 Abs. 1 Personalordnung bleibt vorbehalten.
+
+<sup>3</sup> Verlangen Mitarbeiterinnen und Mitarbeiter zusätzlich zur persönlichen oder schriftlichen Mitteilung den Erlass einer rekursfähigen Verfügung, so haben sie dies innert 10 Tagen bei der Anstellungsinstanz anzumelden.
+
+<sup>4</sup> Die Auferlegung einer Bewährungsfrist kann nicht selbständig mittels Rekurs angefochten werden. Allfällige Einwendungen können im Rahmen eines Rekursverfahrens gegen eine nachfolgende Kündigung oder eine rekursfähige Massnahme geltend gemacht werden. \*
+
+###### § 60 Verfügung
+
+<sup>1</sup> Für den Erlass von Verfügungen gegenüber Mitarbeiterinnen und Mitarbeiter sind die Anstellungsinstanzen bzw. die Vorgesetzten gemäss Personalordnung zuständig. Die Anstellungsinstanzen ziehen vor ihrem Entscheid die Leitung Personal und die direkten Vorgesetzten bei. Sind die direkten Vorgesetzten zuständig, ziehen diese ebenfalls die Leitung Personal bei. \*
+
+<sup>2</sup> Die verfügende Instanz hört die betroffenen Mitarbeiterinnen und Mitarbeiter vor Erlass der Verfügung mündlich oder schriftlich an. Bei einer mündlichen Anhörung können sich die Betroffenen von einer Person ihres Vertrauens begleiten oder vertreten lassen. \*
+
+<sup>3</sup> Bei Verfügungen im Zusammenhang mit sexueller Belästigung werden zusätzlich die beauftragte externe Vertrauensperson und die beauftragte untersuchende Person angehört. \*
+
+<sup>4</sup> Mitarbeitende, welche von einer sexuellen Belästigung betroffen sind, können nach Abschluss des Abklärungsverfahrens eine Verfügung verlangen mit der: \*
+
+- a) \* eine drohende sexuelle Belästigung verboten oder unterlassen wird;
+- b) \* eine bestehende sexuelle Belästigung beseitigt wird;
+- c) \* eine sexuelle Belästigung festgestellt wird, wenn sich diese weiterhin störend auswirkt;
+- d) \* gegebenenfalls eine Entschädigung festgesetzt wird.
+
+<sup>5</sup> Mitarbeitende, die einer sexuellen Belästigung verdächtigt werden, können nach Abschluss des Abklärungsverfahrens bei ihrer Anstellungsinstanz den Erlass einer Verfügung verlangen, mit der festgestellt wird, dass keine sexuelle Belästigung erfolgt ist. \*
+
+###### § 61 Vorsorgliche Massnahmen
+
+<sup>1</sup> Die Anordnung vorsorglicher Massnahmen im Sinne von § 43 Abs. 1 Personalordnung ist namentlich zulässig, wenn
+
+- a) ein Verbrechen oder Vergehen in Frage steht;
+- b) zu befürchten ist, dass die weitere Abklärung des Sachverhalts erschwert würde;
+- c) zu befürchten ist, dass durch die weitere Beschäftigung der Arbeitsbetrieb oder die Dienstleistungen der Gemeinde beeinträchtigt würden;
+- d) eine von sexueller Belästigung betroffene Person zu schützen ist.
+
+<sup>2</sup> Unaufschiebbare Massnahmen im Sinne von § 43 Abs. 2 Personalordnung werden angeordnet, wenn unmittelbar Gefahr für Leib, Leben oder für Sachgüter besteht.
+
+<sup>3</sup> Vorsorgliche Massnahmen sind so rasch als möglich durch definitive Massnahmen zu ersetzen.
+
+###### § 62 Abfindungen
+
+<sup>1</sup> Bei Aushandlung und Festsetzung von Abfindungen gemäss § 35 Abs. 3 Personalordnung und § 37 Abs. 1 Personalordnung berücksichtigt die Anstellungsinstanz namentlich folgende Gesichtspunkte:
+
+- a) Mitverschulden von Mitarbeiterin oder Mitarbeiter und Arbeitgeberin;
+- b) bisherige Leistungen der Mitarbeiterin oder des Mitarbeiters;
+- c) bisherige Leistungen der Mitarbeiterin oder des Mitarbeiters;
+- d) Dauer des Arbeitsverhältnisses;
+- e) Prozessrisiko.
+
+<sup>2</sup> Über Abfindungen entscheidet in jedem Fall der Gemeinderat. Im übrigen gelten die allgemeinen Finanzkompetenzen.
+
+###### § 62a \* Rechtsmittelverfahren
+
+<sup>1</sup> Gegen die Verfügung der Anstellungsinstanz kann gemäss § 45 Personalordnung Rekurs bzw. Einsprache an den Gemeinderat ergriffen werden.
+
+<sup>2</sup> Die aufschiebende Wirkung richtet sich nach § 46 Personalordnung.
+
+<sup>3</sup> Bei Verfahren betreffend sexueller Belästigung sind die zuständige Vertrauensperson und die beauftragte untersuchende Person anzuhören. Sie geben eine fachliche Empfehlung ab.
+
+<sup>4</sup> Die von einer sexuellen Belästigung Betroffenen können beantragen, dass im Rahmen einer allfälligen Anhörung auf eine Gegenüberstellung verzichtet wird.
+
+# X. Orientierung und Mitwirkung
+
+###### § 63 Orientierung der Mitarbeiterinnen und Mitarbeiter
+
+<sup>1</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter sowie die Abteilungsleitenden sorgen für eine gebührende Orientierung der Mitarbeiterinnen und Mitarbeiter. \*
+
+###### § 64 Bildung von Personalausschüssen
+
+<sup>1</sup> Ein Personalausschuss wird eingesetzt, wenn dies in einer Abteilung der Gemeindeverwaltung die Mehrheit der Mitarbeiterinnen und Mitarbeiter schriftlich verlangt.
+
+<sup>2</sup> Im übrigen gelten sinngemäss die Bestimmungen der kantonalen Verordnung betreffend Personalausschüsse in der öffentlichen Verwaltung vom 11. Februar 1973.
+
+###### § 65 Mitwirkung der Personalverbände und Personalausschüsse
+
+<sup>1</sup> Beim Erlass von Beschlüssen des Gemeinderats und von generellen Weisungen der Verwaltungsleiterin oder des Verwaltungsleiters, welche eine Vielzahl von Mitarbeiterinnen und Mitarbeitern betreffen, werden Personalverbände und Personalausschüsse angehört. Weichen der Gemeinderat bzw. die Verwaltungsleiterin oder der Verwaltungsleiter von deren Stellungnahmen ab, so begründen sie ihre Haltung auf Verlangen schriftlich. \*
+
+<sup>2</sup> Bei Gesetzgebungsvorhaben und wichtigen Projekten kann der Gemeinderat zur Vorbereitung des Geschäfts eine paritätisch zusammengesetzte Kommission einsetzen.
+
+# XI. Ausführungs-, Übergangs- und Schlussbestimmungen \*
+
+###### § 66 Ergänzende Richtlinien und Weisungen \*
+
+<sup>1</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter erlässt gemeinsam mit der Leitung Personal ergänzende Weisungen oder Richtlinien. \*
+
+<sup>2</sup> Diese regeln insbesondere: \*
+
+- a) die Jahresarbeitszeit
+- a<sup>bis</sup>) \* die Gestaltung der Arbeitszeit
+- b) die Übertragung von Ferien auf das nächste Kalenderjahr
+- c) die Gewährung von Urlaub zur Regelung dringender persönlicher Angelegenheiten und den weiteren Urlaub
+- d) die Entgegennahme von Trinkgeldern und Geschenken
+- e) die Ausrichtung eines Abschiedsgeschenks bei Pensionierung
+- f) \* die Personalwohnungen
+- g) \* die Sollarbeitszeit und Absenzen bei Teilzeitmitarbeitenden
+
+###### § 66a \* Saldierung allfälliger positiver Mehrleistungsguthaben per 31.12.2015
+
+<sup>1</sup> Sollten Mehrleistungsguthaben im 2015 aus betrieblichen Gründen nicht oder nur teilweise durch Freizeit kompensiert werden können, werden die Jahresarbeitszeitsaldi von über 20 Stunden für alle Mitarbeiterinnen und Mitarbeiter per 31.12.2015 auf 20 Stunden gekürzt.
+
+<sup>2</sup> Die gekürzten Mehrleistungen werden durch eine einmalige Barvergütung abgegolten.
+
+<sup>3</sup> Vorbehalten bleiben die besonderen Regelungen für einzelne Funktionen oder Funktionsgruppen mit besonders starken saisonalen Schwankungen.
+
+###### § 66b \* …
+
+###### § 67 \* …
+
+###### § 68 \* …
+
+###### § 69 \* …
+
+###### § 70 \*
+
+###### § 71 \* …
+
+###### § 72 \* …
+
+###### § 73 \* …
+
+###### § 73a \* Fakultative Vertrauensarbeitszeit[^4]
+
+<sup>1</sup> Für Abteilungsleitungen und Leitungen der Stabsstellen, die am 31. Dezember 2024 Mitglieder der Erweiterten Geschäftsleitung sind, ist die Vertrauensarbeitszeit gemäss § 19d fakultativ und wird individuell vereinbart.
+
+<sup>2</sup> Im Rahmen der Vereinbarung zur Vertrauensarbeitszeit regeln die Vertragsparteien die Modalitäten für den Umgang eines allfälligen bestehenden Guthabens von Mehrleistungen im Zeitpunkt des Beginns der Vertrauensarbeitszeit.
+
+<sup>3</sup> Wird die Vereinbarung betreffend Vertrauensarbeitszeit unterjährig oder mit Beendigung des Arbeitsverhältnisses aufgehoben, reduziert sich der Anspruch auf zusätzliche Ferientage gemäss § 19e anteilmässig.
+
+###### § 74 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
+
+- a) Ordnung betreffend den Wohnsitz von Beamten und Angestellten vom 1. Januar 1977
+- b) Reglement betreffend die Anordnung und Vergütung von Überzeitarbeit vom 1. Januar 1977
+- c) Reglement betreffend die Nebenbeschäftigung der Beamten und Angestellten der Gemeinde Riehen vom 9. August 1994
+- d) Reglement betreffend Ferien und Urlaub der Beamtinnen, Beamten und Angestellten der Gemeinde Riehen vom 3. Oktober 1995
+- e) Reglement für die gleitende Arbeitszeit (GAZ) für die Mitarbei¬ter der Gemeindeverwaltung vom 9. März 1988
+- f) Ordnung betreffend die Abgabe von Dienst- und Arbeitskleidern vom 17. März 1982
+
+###### § 75 Publikation und Wirksamkeit
+
+<sup>1</sup> Dieses Reglement wird publiziert; es wird rückwirkend auf den 1. Juli 2002 wirksam.[^5]
 
 KB 24.07.2002
 
-09.12.2008
-
-01.01.2009
-
-Titel I.
-
-geändert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§4
-
-Titel geändert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 5a
-
-eingefügt
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 15a
-
-eingefügt
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 18 Abs. 1
-
-geändert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 18 Abs. 3
-
-geändert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 19 Abs. 1
-
-eingefügt
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 19 Abs. 5
-
-eingefügt
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 19a
-
-eingefügt
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 19b
-
-eingefügt
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 21 Abs. 4
-
-aufgehoben
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 25
-
-aufgehoben
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 35
-
-totalrevidiert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 36 Abs. 2, lit. a)
-
-geändert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 36 Abs. 2, lit. b)
-
-geändert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 36 Abs. 2, lit. c)
-
-geändert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 36 Abs. 2, lit. d)
-
-geändert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 36 Abs. 2, lit. e)
-
-geändert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 36 Abs. 2, lit. f)
-
-eingefügt
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 37 Abs. 5
-
-geändert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 38
-
-totalrevidiert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 42 Abs. 1
-
-geändert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 46
-
-totalrevidiert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 51b
-
-eingefügt
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 53
-
-totalrevidiert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 66 Abs. 2
-
-geändert
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 67
-
-aufgehoben
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 68
-
-aufgehoben
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 69
-
-aufgehoben
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 70
-
-aufgehoben
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 71
-
-aufgehoben
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 72
-
-aufgehoben
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 73
-
-aufgehoben
-
--
-
-16.06.2009
-
-01.08.2009
-
-§ 26 Abs. 3
-
-aufgehoben
-
--
-
-17.12.2013
-
-29.12.2013
-
-§ 45a
-
-eingefügt
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 7 Abs. 4
-
-geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 12
-
-Titel geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 12 Abs. 1
-
-geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 13
-
-aufgehoben
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 15 Abs. 3
-
-geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 19c
-
-eingefügt
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 21 Abs. 1
-
-geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 21 Abs. 1
-
-eingefügt
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 21 Abs. 2
-
-geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 22
-
-totalrevidiert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 22a
-
-totalrevidiert
-
--
-
-bis
-
-24
-
-RiE 162.110
-
-Personalreglement
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-23.12.2014
-
-01.01.2015
-
-§ 22b
-
-eingefügt
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 23
-
-totalrevidiert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 23a
-
-eingefügt
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 32 Abs. 2
-
-geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 37 Abs. 4
-
-geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 38 Abs. 1
-
-geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 39 Abs. 1
-
-eingefügt
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 51 Abs. 2
-
-geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 51a
-
-totalrevidiert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 55 Abs. 2
-
-geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 57
-
-Titel geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 58 Abs. 1
-
-geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 60 Abs. 1
-
-geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-Titel XI.
-
-geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 66
-
-Titel geändert
-
--
-
-23.12.2014
-
-01.01.2015
-
-§ 66a
-
-eingefügt
-
--
-
-23.12.2015
-
-01.01.2015
-
-§ 57 Abs. 1
-
-geändert
-
--
-
-19.04.2016
-
-01.07.2016
-
-§ 2 Abs. 2
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 5a Abs. 4
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 7 Abs. 1
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 7 Abs. 2
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 7 Abs. 3
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 14 Abs. 1
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 14 Abs. 3
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 14 Abs. 4
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 15 Abs. 3
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 15 Abs. 4
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 19c Abs. 5
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 19d
-
-eingefügt
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 20 Abs. 3
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 22a Abs. 4
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 23a Abs. 2
-
-aufgehoben
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 30 Abs. 2
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 51b Abs. 1
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 57 Abs. 2
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 63 Abs. 1
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 65 Abs. 1
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 66 Abs. 1
-
-geändert
-
-KB 30.04.2016
-
-19.04.2016
-
-01.07.2016
-
-§ 66b
-
-aufgehoben
-
-KB 30.04.2016
-
-15.12.2020
-
-01.01.2021
-
-§ 36 Abs. 2, lit. b)
-
-geändert
-
-KB 19.12.2020
-
-15.12.2020
-
-01.01.2021
-
-§ 42 Abs. 4
-
-eingefügt
-
-KB 19.12.2020
-
-15.12.2020
-
-01.01.2021
-
-§ 46a
-
-eingefügt
-
-KB 19.12.2020
-
-06.07.2021
-
-15.07.2021
-
-§ 36 Abs. 2, lit. e)
-
-geändert
-
-KB 10.07.2021
-
-06.07.2021
-
-15.07.2021
-
-§ 36 Abs. 3
-
-eingefügt
-
-KB 10.07.2021
-
-06.07.2021
-
-15.07.2021
-
-§ 36 Abs. 4
-
-eingefügt
-
-KB 10.07.2021
-
-06.07.2021
-
-15.07.2021
-
-§ 46b
-
-eingefügt
-
-KB 10.07.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 5b
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§9
-
-Titel geändert
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 9 Abs. 1
-
-geändert
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 9 Abs. 1
-
-eingefügt
-
-KB 11.12.2021
-
-bis
-
-bis
-
-25
-
-RiE 162.110
-
-Personalreglement
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-07.12.2021
-
-01.01.2022
-
-§ 9 Abs. 2
-
-geändert
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 9 Abs. 3
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 58
-
-Titel geändert
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 58 Abs. 1
-
-geändert
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 58 Abs. 2
-
-geändert
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 58 Abs. 2, lit. a)
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 58 Abs. 2, lit. b)
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 58 Abs. 2, lit. c)
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 58 Abs. 3
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 58 Abs. 4
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 58a
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 58b
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 60 Abs. 2
-
-geändert
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 60 Abs. 3
-
-geändert
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 60 Abs. 4
-
-geändert
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 60 Abs. 4, lit. a)
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 60 Abs. 4, lit. b)
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 60 Abs. 4, lit. c)
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 60 Abs. 4, lit. d)
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 60 Abs. 5
-
-eingefügt
-
-KB 11.12.2021
-
-07.12.2021
-
-01.01.2022
-
-§ 62a
-
-eingefügt
-
-KB 11.12.2021
-
-04.07.2023
-
-01.10.2023
-
-§ 21 Abs. 1, lit. c)
-
-geändert
-
-KB 08.07.2023
-
-04.07.2023
-
-01.10.2023
-
-§ 21 Abs. 1, lit. d)
-
-geändert
-
-KB 08.07.2023
-
-04.07.2023
-
-01.10.2023
-
-§ 21 Abs. 1, lit. f)
-
-geändert
-
-KB 08.07.2023
-
-04.07.2023
-
-01.10.2023
-
-§ 21 Abs. 1bis
-
-geändert
-
-KB 08.07.2023
-
-04.07.2023
-
-01.10.2023
-
-§ 21a
-
-eingefügt
-
-KB 08.07.2023
-
-04.07.2023
-
-01.10.2023
-
-§ 21b
-
-eingefügt
-
-KB 08.07.2023
-
-04.07.2023
-
-01.10.2023
-
-§ 21c
-
-eingefügt
-
-KB 08.07.2023
-
-04.07.2023
-
-01.10.2023
-
-§ 66 Abs. 2
-
-geändert
-
-KB 08.07.2023
-
-04.07.2023
-
-01.10.2023
-
-§ 66 Abs. 2, lit. a )
-
-eingefügt
-
-KB 08.07.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 2 Abs. 2
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 5a Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 5a Abs. 1bis
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 5a Abs. 1
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 5a Abs. 2
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 5a Abs. 4
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 7 Abs. 2
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 7 Abs. 3
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 7 Abs. 4
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 8 Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 8 Abs. 4
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 8 Abs. 5
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 11 Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 15 Abs. 3
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 17 Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 17 Abs. 2
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 23a Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 23a Abs. 1
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 32 Abs. 2
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 36 Abs. 2, lit. a)
-
-geändert
-
-KB 23.12.2023
-
-bis
-
-ter
-
-bis
-
-26
-
-RiE 162.110
-
-Personalreglement
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-19.12.2023
-
-01.01.2024
-
-§ 36 Abs. 2, lit. b)
-
-aufgehoben
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 36 Abs. 2, lit. c)
-
-aufgehoben
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 36 Abs. 2, lit. d)
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 36 Abs. 2, lit. e)
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 36 Abs. 4
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 37 Abs. 4
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 37a
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 37b
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 38 Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-Titel VI.
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 41 Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 41 Abs. 2
-
-aufgehoben
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 41a
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 41b
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 42
-
-Titel geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 42 Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 42 Abs. 1, lit. a)
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 42 Abs. 1, lit. b)
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 42 Abs. 2
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 42 Abs. 3
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 45a
-
-Titel geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 45a Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 45a Abs. 2
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 45a Abs. 2, lit. a)
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 45a Abs. 2, lit. b)
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 45a Abs. 2, lit. c)
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 45a Abs. 3
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 45a Abs. 4
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 46
-
-Titel geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 46 Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 46 Abs. 2
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 46 Abs. 3
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 46a
-
-Titel geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 46a Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 46a Abs. 3
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 46a Abs. 4
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 46a Abs. 5
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 46b Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 46c
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 46d
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 46e
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 51 Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 51 Abs. 2
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 51 Abs. 3
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 51a Abs. 2
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 55 Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 55 Abs. 1bis
-
-eingefügt
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 55 Abs. 2
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 55 Abs. 3
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 57
-
-Titel geändert
-
-KB 23.12.2023
-
-27
-
-RiE 162.110
-
-Personalreglement
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-19.12.2023
-
-01.01.2024
-
-§ 57 Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 57 Abs. 2
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 58 Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 58 Abs. 2, lit. b)
-
-aufgehoben
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 58 Abs. 3
-
-aufgehoben
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 60 Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 60 Abs. 2
-
-geändert
-
-KB 23.12.2023
-
-19.12.2023
-
-01.01.2024
-
-§ 66 Abs. 1
-
-geändert
-
-KB 23.12.2023
-
-05.11.2024
-
-01.01.2025
-
-§ 19d Abs. 1
-
-geändert
-
-KB 16.11.2024
-
-05.11.2024
-
-01.01.2025
-
-§ 19d Abs. 5
-
-geändert
-
-KB 16.11.2024
-
-05.11.2024
-
-01.01.2025
-
-§ 19d Abs. 6
-
-geändert
-
-KB 16.11.2024
-
-05.11.2024
-
-01.01.2025
-
-§ 19e
-
-eingefügt
-
-KB 16.11.2024
-
-05.11.2024
-
-01.01.2025
-
-§ 73a
-
-eingefügt
-
-KB 16.11.2024
-
-03.12.2024
-
-01.01.2025
-
-§ 14
-
-Titel geändert
-
-KB 07.12.2024
-
-03.12.2024
-
-01.01.2025
-
-§ 14 Abs. 1
-
-geändert
-
-KB 07.12.2024
-
-03.12.2024
-
-01.01.2025
-
-§ 14 Abs. 2
-
-geändert
-
-KB 07.12.2024
-
-03.12.2024
-
-01.01.2025
-
-§ 14 Abs. 3
-
-geändert
-
-KB 07.12.2024
-
-03.12.2024
-
-01.01.2025
-
-§ 14 Abs. 4
-
-aufgehoben
-
-KB 07.12.2024
-
-17.12.2024
-
-01.01.2025
-
-§ 10
-
-aufgehoben
-
-KB 21.12.2024
-
-02.12.2025
-
-01.01.2026
-
-§ 17
-
-Titel geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 17 Abs. 1
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 17 Abs. 1bis
-
-eingefügt
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 17 Abs. 2
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 18
-
-Titel geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 18 Abs. 1
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 18 Abs. 2
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 19d Abs. 1
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 20 Abs. 3
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 21 Abs. 1, lit. e)
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 21a Abs. 4
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 22 Abs. 2
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 22a Abs. 2
-
-aufgehoben
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 22a Abs. 3
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 22a Abs. 4
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 22a Abs. 6
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 22b Abs. 1
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 23a Abs. 1
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 23a Abs. 3
-
-eingefügt
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 26 Abs. 2
-
-aufgehoben
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 27 Abs. 1
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 32 Abs. 1
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 32 Abs. 2
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 35 Abs. 2
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 36
-
-Titel geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 36 Abs. 1
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 36 Abs. 2
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 36 Abs. 2, lit. g)
-
-eingefügt
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 66 Abs. 2, lit. f)
-
-geändert
-
-KB 06.12.2025
-
-02.12.2025
-
-01.01.2026
-
-§ 66 Abs. 2, lit. g)
-
-eingefügt
-
-KB 06.12.2025
-
-09.12.2025
-
-01.01.2026
-
-§ 59 Abs. 4
-
-eingefügt
-
-KB 13.12.2025
-
-28
-
-RiE 162.110
-
-Personalreglement
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-16.07.2002
-
-01.07.2002
-
-Erstfassung
-
-KB 24.07.2002
-
-Titel I.
-
-09.12.2008
-
-01.01.2009
-
-geändert
-
--
-
-§ 2 Abs. 2
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 2 Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§4
-
-09.12.2008
-
-01.01.2009
-
-Titel geändert
-
--
-
-§ 5a
-
-09.12.2008
-
-01.01.2009
-
-eingefügt
-
--
-
-§ 5a Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 5a Abs. 1bis
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 5a Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 5a Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 5a Abs. 4
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 5a Abs. 4
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 5b
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 7 Abs. 1
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 7 Abs. 2
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 7 Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 7 Abs. 3
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 7 Abs. 3
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 7 Abs. 4
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
--
-
-§ 7 Abs. 4
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 8 Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 8 Abs. 4
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 8 Abs. 5
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§9
-
-07.12.2021
-
-01.01.2022
-
-Titel geändert
-
-KB 11.12.2021
-
-§ 9 Abs. 1
-
-07.12.2021
-
-01.01.2022
-
-geändert
-
-KB 11.12.2021
-
-§ 9 Abs. 1bis
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 9 Abs. 2
-
-07.12.2021
-
-01.01.2022
-
-geändert
-
-KB 11.12.2021
-
-§ 9 Abs. 3
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 10
-
-17.12.2024
-
-01.01.2025
-
-aufgehoben
-
-KB 21.12.2024
-
-§ 11 Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 12
-
-23.12.2014
-
-01.01.2015
-
-Titel geändert
-
--
-
-§ 12 Abs. 1
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
--
-
-§ 13
-
-23.12.2014
-
-01.01.2015
-
-aufgehoben
-
--
-
-§ 14
-
-03.12.2024
-
-01.01.2025
-
-Titel geändert
-
-KB 07.12.2024
-
-§ 14 Abs. 1
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 14 Abs. 1
-
-03.12.2024
-
-01.01.2025
-
-geändert
-
-KB 07.12.2024
-
-§ 14 Abs. 2
-
-03.12.2024
-
-01.01.2025
-
-geändert
-
-KB 07.12.2024
-
-§ 14 Abs. 3
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 14 Abs. 3
-
-03.12.2024
-
-01.01.2025
-
-geändert
-
-KB 07.12.2024
-
-§ 14 Abs. 4
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 14 Abs. 4
-
-03.12.2024
-
-01.01.2025
-
-aufgehoben
-
-KB 07.12.2024
-
-§ 15 Abs. 3
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
--
-
-§ 15 Abs. 3
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 15 Abs. 3
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 15 Abs. 4
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 15a
-
-09.12.2008
-
-01.01.2009
-
-eingefügt
-
--
-
-§ 17
-
-02.12.2025
-
-01.01.2026
-
-Titel geändert
-
-KB 06.12.2025
-
-ter
-
-29
-
-RiE 162.110
-
-Personalreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 17 Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 17 Abs. 1
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 17 Abs. 1
-
-02.12.2025
-
-01.01.2026
-
-eingefügt
-
-KB 06.12.2025
-
-§ 17 Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 17 Abs. 2
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 18
-
-02.12.2025
-
-01.01.2026
-
-Titel geändert
-
-KB 06.12.2025
-
-§ 18 Abs. 1
-
-09.12.2008
-
-01.01.2009
-
-geändert
-
--
-
-§ 18 Abs. 1
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 18 Abs. 2
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 18 Abs. 3
-
-09.12.2008
-
-01.01.2009
-
-geändert
-
--
-
-§ 19 Abs. 1
-
-09.12.2008
-
-01.01.2009
-
-eingefügt
-
--
-
-§ 19 Abs. 5
-
-09.12.2008
-
-01.01.2009
-
-eingefügt
-
--
-
-§ 19a
-
-09.12.2008
-
-01.01.2009
-
-eingefügt
-
--
-
-§ 19b
-
-09.12.2008
-
-01.01.2009
-
-eingefügt
-
--
-
-§ 19c
-
-23.12.2014
-
-01.01.2015
-
-eingefügt
-
--
-
-§ 19c Abs. 5
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 19d
-
-19.04.2016
-
-01.07.2016
-
-eingefügt
-
-KB 30.04.2016
-
-§ 19d Abs. 1
-
-05.11.2024
-
-01.01.2025
-
-geändert
-
-KB 16.11.2024
-
-§ 19d Abs. 1
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 19d Abs. 5
-
-05.11.2024
-
-01.01.2025
-
-geändert
-
-KB 16.11.2024
-
-§ 19d Abs. 6
-
-05.11.2024
-
-01.01.2025
-
-geändert
-
-KB 16.11.2024
-
-§ 19e
-
-05.11.2024
-
-01.01.2025
-
-eingefügt
-
-KB 16.11.2024
-
-§ 20 Abs. 3
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 20 Abs. 3
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 21 Abs. 1
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
--
-
-§ 21 Abs. 1, lit. c)
-
-04.07.2023
-
-01.10.2023
-
-geändert
-
-KB 08.07.2023
-
-§ 21 Abs. 1, lit. d)
-
-04.07.2023
-
-01.10.2023
-
-geändert
-
-KB 08.07.2023
-
-§ 21 Abs. 1, lit. e)
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 21 Abs. 1, lit. f)
-
-04.07.2023
-
-01.10.2023
-
-geändert
-
-KB 08.07.2023
-
-§ 21 Abs. 1
-
-bis
-
-23.12.2014
-
-01.01.2015
-
-eingefügt
-
--
-
-§ 21 Abs. 1bis
-
-04.07.2023
-
-01.10.2023
-
-geändert
-
-KB 08.07.2023
-
-§ 21 Abs. 2
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
--
-
-§ 21 Abs. 4
-
-09.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-§ 21a
-
-04.07.2023
-
-01.10.2023
-
-eingefügt
-
-KB 08.07.2023
-
-§ 21a Abs. 4
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 21b
-
-04.07.2023
-
-01.10.2023
-
-eingefügt
-
-KB 08.07.2023
-
-§ 21c
-
-04.07.2023
-
-01.10.2023
-
-eingefügt
-
-KB 08.07.2023
-
-§ 22
-
-23.12.2014
-
-01.01.2015
-
-totalrevidiert
-
--
-
-§ 22 Abs. 2
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 22a
-
-23.12.2014
-
-01.01.2015
-
-totalrevidiert
-
--
-
-§ 22a Abs. 2
-
-02.12.2025
-
-01.01.2026
-
-aufgehoben
-
-KB 06.12.2025
-
-§ 22a Abs. 3
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 22a Abs. 4
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 22a Abs. 4
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 22a Abs. 6
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 22b
-
-23.12.2014
-
-01.01.2015
-
-eingefügt
-
--
-
-§ 22b Abs. 1
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 23
-
-23.12.2014
-
-01.01.2015
-
-totalrevidiert
-
--
-
-§ 23a
-
-23.12.2014
-
-01.01.2015
-
-eingefügt
-
--
-
-§ 23a Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-bis
-
-30
-
-RiE 162.110
-
-Personalreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 23a Abs. 1
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 23a Abs. 1bis
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 23a Abs. 2
-
-19.04.2016
-
-01.07.2016
-
-aufgehoben
-
-KB 30.04.2016
-
-§ 23a Abs. 3
-
-02.12.2025
-
-01.01.2026
-
-eingefügt
-
-KB 06.12.2025
-
-§ 25
-
-09.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-§ 26 Abs. 2
-
-02.12.2025
-
-01.01.2026
-
-aufgehoben
-
-KB 06.12.2025
-
-§ 26 Abs. 3
-
-16.06.2009
-
-01.08.2009
-
-aufgehoben
-
--
-
-§ 27 Abs. 1
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 30 Abs. 2
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 32 Abs. 1
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 32 Abs. 2
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
--
-
-§ 32 Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 32 Abs. 2
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 35
-
-09.12.2008
-
-01.01.2009
-
-totalrevidiert
-
--
-
-§ 35 Abs. 2
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 36
-
-02.12.2025
-
-01.01.2026
-
-Titel geändert
-
-KB 06.12.2025
-
-§ 36 Abs. 1
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 36 Abs. 2
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 36 Abs. 2, lit. a)
-
-09.12.2008
-
-01.01.2009
-
-geändert
-
--
-
-§ 36 Abs. 2, lit. a)
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 36 Abs. 2, lit. b)
-
-09.12.2008
-
-01.01.2009
-
-geändert
-
--
-
-§ 36 Abs. 2, lit. b)
-
-15.12.2020
-
-01.01.2021
-
-geändert
-
-KB 19.12.2020
-
-§ 36 Abs. 2, lit. b)
-
-19.12.2023
-
-01.01.2024
-
-aufgehoben
-
-KB 23.12.2023
-
-§ 36 Abs. 2, lit. c)
-
-09.12.2008
-
-01.01.2009
-
-geändert
-
--
-
-§ 36 Abs. 2, lit. c)
-
-19.12.2023
-
-01.01.2024
-
-aufgehoben
-
-KB 23.12.2023
-
-§ 36 Abs. 2, lit. d)
-
-09.12.2008
-
-01.01.2009
-
-geändert
-
--
-
-§ 36 Abs. 2, lit. d)
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 36 Abs. 2, lit. e)
-
-09.12.2008
-
-01.01.2009
-
-geändert
-
--
-
-§ 36 Abs. 2, lit. e)
-
-06.07.2021
-
-15.07.2021
-
-geändert
-
-KB 10.07.2021
-
-§ 36 Abs. 2, lit. e)
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 36 Abs. 2, lit. f)
-
-09.12.2008
-
-01.01.2009
-
-eingefügt
-
--
-
-§ 36 Abs. 2, lit. g)
-
-02.12.2025
-
-01.01.2026
-
-eingefügt
-
-KB 06.12.2025
-
-§ 36 Abs. 3
-
-06.07.2021
-
-15.07.2021
-
-eingefügt
-
-KB 10.07.2021
-
-§ 36 Abs. 4
-
-06.07.2021
-
-15.07.2021
-
-eingefügt
-
-KB 10.07.2021
-
-§ 36 Abs. 4
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 37 Abs. 4
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
--
-
-§ 37 Abs. 4
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 37 Abs. 5
-
-09.12.2008
-
-01.01.2009
-
-geändert
-
--
-
-§ 37a
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 37b
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 38
-
-09.12.2008
-
-01.01.2009
-
-totalrevidiert
-
--
-
-§ 38 Abs. 1
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
--
-
-§ 38 Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 39 Abs. 1
-
-23.12.2014
-
-01.01.2015
-
-eingefügt
-
--
-
-Titel VI.
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 41 Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 41 Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-aufgehoben
-
-KB 23.12.2023
-
-§ 41a
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 41b
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 42
-
-19.12.2023
-
-01.01.2024
-
-Titel geändert
-
-KB 23.12.2023
-
-bis
-
-31
-
-RiE 162.110
-
-Personalreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 42 Abs. 1
-
-09.12.2008
-
-01.01.2009
-
-geändert
-
--
-
-§ 42 Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 42 Abs. 1, lit. a)
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 42 Abs. 1, lit. b)
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 42 Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 42 Abs. 3
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 42 Abs. 4
-
-15.12.2020
-
-01.01.2021
-
-eingefügt
-
-KB 19.12.2020
-
-§ 45a
-
-17.12.2013
-
-29.12.2013
-
-eingefügt
-
--
-
-§ 45a
-
-19.12.2023
-
-01.01.2024
-
-Titel geändert
-
-KB 23.12.2023
-
-§ 45a Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 45a Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 45a Abs. 2, lit. a)
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 45a Abs. 2, lit. b)
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 45a Abs. 2, lit. c)
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 45a Abs. 3
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 45a Abs. 4
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 46
-
-09.12.2008
-
-01.01.2009
-
-totalrevidiert
-
--
-
-§ 46
-
-19.12.2023
-
-01.01.2024
-
-Titel geändert
-
-KB 23.12.2023
-
-§ 46 Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 46 Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 46 Abs. 3
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 46a
-
-15.12.2020
-
-01.01.2021
-
-eingefügt
-
-KB 19.12.2020
-
-§ 46a
-
-19.12.2023
-
-01.01.2024
-
-Titel geändert
-
-KB 23.12.2023
-
-§ 46a Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 46a Abs. 3
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 46a Abs. 4
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 46a Abs. 5
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 46b
-
-06.07.2021
-
-15.07.2021
-
-eingefügt
-
-KB 10.07.2021
-
-§ 46b Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 46c
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 46d
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 46e
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 51 Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 51 Abs. 2
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
--
-
-§ 51 Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 51 Abs. 3
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 51a
-
-23.12.2014
-
-01.01.2015
-
-totalrevidiert
-
--
-
-§ 51a Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 51b
-
-09.12.2008
-
-01.01.2009
-
-eingefügt
-
--
-
-§ 51b Abs. 1
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 53
-
-09.12.2008
-
-01.01.2009
-
-totalrevidiert
-
--
-
-§ 55 Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 55 Abs. 1bis
-
-19.12.2023
-
-01.01.2024
-
-eingefügt
-
-KB 23.12.2023
-
-§ 55 Abs. 2
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
--
-
-§ 55 Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 55 Abs. 3
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 57
-
-23.12.2014
-
-01.01.2015
-
-Titel geändert
-
--
-
-§ 57
-
-19.12.2023
-
-01.01.2024
-
-Titel geändert
-
-KB 23.12.2023
-
-§ 57 Abs. 1
-
-23.12.2015
-
-01.01.2015
-
-geändert
-
--
-
-§ 57 Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-32
-
-RiE 162.110
-
-Personalreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 57 Abs. 2
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 57 Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 58
-
-07.12.2021
-
-01.01.2022
-
-Titel geändert
-
-KB 11.12.2021
-
-§ 58 Abs. 1
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
--
-
-§ 58 Abs. 1
-
-07.12.2021
-
-01.01.2022
-
-geändert
-
-KB 11.12.2021
-
-§ 58 Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 58 Abs. 2
-
-07.12.2021
-
-01.01.2022
-
-geändert
-
-KB 11.12.2021
-
-§ 58 Abs. 2, lit. a)
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 58 Abs. 2, lit. b)
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 58 Abs. 2, lit. b)
-
-19.12.2023
-
-01.01.2024
-
-aufgehoben
-
-KB 23.12.2023
-
-§ 58 Abs. 2, lit. c)
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 58 Abs. 3
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 58 Abs. 3
-
-19.12.2023
-
-01.01.2024
-
-aufgehoben
-
-KB 23.12.2023
-
-§ 58 Abs. 4
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 58a
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 58b
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 59 Abs. 4
-
-09.12.2025
-
-01.01.2026
-
-eingefügt
-
-KB 13.12.2025
-
-§ 60 Abs. 1
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
--
-
-§ 60 Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 60 Abs. 2
-
-07.12.2021
-
-01.01.2022
-
-geändert
-
-KB 11.12.2021
-
-§ 60 Abs. 2
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 60 Abs. 3
-
-07.12.2021
-
-01.01.2022
-
-geändert
-
-KB 11.12.2021
-
-§ 60 Abs. 4
-
-07.12.2021
-
-01.01.2022
-
-geändert
-
-KB 11.12.2021
-
-§ 60 Abs. 4, lit. a)
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 60 Abs. 4, lit. b)
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 60 Abs. 4, lit. c)
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 60 Abs. 4, lit. d)
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 60 Abs. 5
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 62a
-
-07.12.2021
-
-01.01.2022
-
-eingefügt
-
-KB 11.12.2021
-
-§ 63 Abs. 1
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 65 Abs. 1
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-Titel XI.
-
-23.12.2014
-
-01.01.2015
-
-geändert
-
--
-
-§ 66
-
-23.12.2014
-
-01.01.2015
-
-Titel geändert
-
--
-
-§ 66 Abs. 1
-
-19.04.2016
-
-01.07.2016
-
-geändert
-
-KB 30.04.2016
-
-§ 66 Abs. 1
-
-19.12.2023
-
-01.01.2024
-
-geändert
-
-KB 23.12.2023
-
-§ 66 Abs. 2
-
-09.12.2008
-
-01.01.2009
-
-geändert
-
--
-
-§ 66 Abs. 2
-
-04.07.2023
-
-01.10.2023
-
-geändert
-
-KB 08.07.2023
-
-§ 66 Abs. 2, lit. a )
-
-04.07.2023
-
-01.10.2023
-
-eingefügt
-
-KB 08.07.2023
-
-§ 66 Abs. 2, lit. f)
-
-02.12.2025
-
-01.01.2026
-
-geändert
-
-KB 06.12.2025
-
-§ 66 Abs. 2, lit. g)
-
-02.12.2025
-
-01.01.2026
-
-eingefügt
-
-KB 06.12.2025
-
-§ 66a
-
-23.12.2014
-
-01.01.2015
-
-eingefügt
-
--
-
-§ 66b
-
-19.04.2016
-
-01.07.2016
-
-aufgehoben
-
-KB 30.04.2016
-
-§ 67
-
-09.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-§ 68
-
-09.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-§ 69
-
-09.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-§ 70
-
-09.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-§ 71
-
-09.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-§ 72
-
-09.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-§ 73
-
-09.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-§ 73a
-
-05.11.2024
-
-01.01.2025
-
-eingefügt
-
-KB 16.11.2024
-
-bis
-
-33
-
-Personalreglement
-
-RiE 162.110
-
-34
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.07.2002 | 01.07.2002 | Erlass | Erstfassung | KB 24.07.2002 |
+| 09.12.2008 | 01.01.2009 | Titel I. | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 4 | Titel geändert | - |
+| 09.12.2008 | 01.01.2009 | § 5a | eingefügt | - |
+| 09.12.2008 | 01.01.2009 | § 15a | eingefügt | - |
+| 09.12.2008 | 01.01.2009 | § 18 Abs. 1 | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 18 Abs. 3 | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 19 Abs. 1 | eingefügt | - |
+| 09.12.2008 | 01.01.2009 | § 19 Abs. 5 | eingefügt | - |
+| 09.12.2008 | 01.01.2009 | § 19a | eingefügt | - |
+| 09.12.2008 | 01.01.2009 | § 19b | eingefügt | - |
+| 09.12.2008 | 01.01.2009 | § 21 Abs. 4 | aufgehoben | - |
+| 09.12.2008 | 01.01.2009 | § 25 | aufgehoben | - |
+| 09.12.2008 | 01.01.2009 | § 35 | totalrevidiert | - |
+| 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. a) | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. b) | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. c) | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. d) | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. e) | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. f) | eingefügt | - |
+| 09.12.2008 | 01.01.2009 | § 37 Abs. 5 | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 38 | totalrevidiert | - |
+| 09.12.2008 | 01.01.2009 | § 42 Abs. 1 | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 46 | totalrevidiert | - |
+| 09.12.2008 | 01.01.2009 | § 51b | eingefügt | - |
+| 09.12.2008 | 01.01.2009 | § 53 | totalrevidiert | - |
+| 09.12.2008 | 01.01.2009 | § 66 Abs. 2 | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 67 | aufgehoben | - |
+| 09.12.2008 | 01.01.2009 | § 68 | aufgehoben | - |
+| 09.12.2008 | 01.01.2009 | § 69 | aufgehoben | - |
+| 09.12.2008 | 01.01.2009 | § 70 | aufgehoben | - |
+| 09.12.2008 | 01.01.2009 | § 71 | aufgehoben | - |
+| 09.12.2008 | 01.01.2009 | § 72 | aufgehoben | - |
+| 09.12.2008 | 01.01.2009 | § 73 | aufgehoben | - |
+| 16.06.2009 | 01.08.2009 | § 26 Abs. 3 | aufgehoben | - |
+| 17.12.2013 | 29.12.2013 | § 45a | eingefügt | - |
+| 23.12.2014 | 01.01.2015 | § 7 Abs. 4 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 12 | Titel geändert | - |
+| 23.12.2014 | 01.01.2015 | § 12 Abs. 1 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 13 | aufgehoben | - |
+| 23.12.2014 | 01.01.2015 | § 15 Abs. 3 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 19c | eingefügt | - |
+| 23.12.2014 | 01.01.2015 | § 21 Abs. 1 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 21 Abs. 1<sup>bis</sup> | eingefügt | - |
+| 23.12.2014 | 01.01.2015 | § 21 Abs. 2 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 22 | totalrevidiert | - |
+| 23.12.2014 | 01.01.2015 | § 22a | totalrevidiert | - |
+| 23.12.2014 | 01.01.2015 | § 22b | eingefügt | - |
+| 23.12.2014 | 01.01.2015 | § 23 | totalrevidiert | - |
+| 23.12.2014 | 01.01.2015 | § 23a | eingefügt | - |
+| 23.12.2014 | 01.01.2015 | § 32 Abs. 2 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 37 Abs. 4 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 38 Abs. 1 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 39 Abs. 1<sup>bis</sup> | eingefügt | - |
+| 23.12.2014 | 01.01.2015 | § 51 Abs. 2 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 51a | totalrevidiert | - |
+| 23.12.2014 | 01.01.2015 | § 55 Abs. 2 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 57 | Titel geändert | - |
+| 23.12.2014 | 01.01.2015 | § 58 Abs. 1 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 60 Abs. 1 | geändert | - |
+| 23.12.2014 | 01.01.2015 | Titel XI. | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 66 | Titel geändert | - |
+| 23.12.2014 | 01.01.2015 | § 66a | eingefügt | - |
+| 23.12.2015 | 01.01.2015 | § 57 Abs. 1 | geändert | - |
+| 19.04.2016 | 01.07.2016 | § 2 Abs. 2 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 5a Abs. 4 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 7 Abs. 1 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 7 Abs. 2 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 7 Abs. 3 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 14 Abs. 1 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 14 Abs. 3 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 14 Abs. 4 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 15 Abs. 3 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 15 Abs. 4 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 19c Abs. 5 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 19d | eingefügt | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 20 Abs. 3 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 22a Abs. 4 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 23a Abs. 2 | aufgehoben | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 30 Abs. 2 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 51b Abs. 1 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 57 Abs. 2 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 63 Abs. 1 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 65 Abs. 1 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 66 Abs. 1 | geändert | KB 30.04.2016 |
+| 19.04.2016 | 01.07.2016 | § 66b | aufgehoben | KB 30.04.2016 |
+| 15.12.2020 | 01.01.2021 | § 36 Abs. 2, lit. b) | geändert | KB 19.12.2020 |
+| 15.12.2020 | 01.01.2021 | § 42 Abs. 4 | eingefügt | KB 19.12.2020 |
+| 15.12.2020 | 01.01.2021 | § 46a | eingefügt | KB 19.12.2020 |
+| 06.07.2021 | 15.07.2021 | § 36 Abs. 2, lit. e) | geändert | KB 10.07.2021 |
+| 06.07.2021 | 15.07.2021 | § 36 Abs. 3 | eingefügt | KB 10.07.2021 |
+| 06.07.2021 | 15.07.2021 | § 36 Abs. 4 | eingefügt | KB 10.07.2021 |
+| 06.07.2021 | 15.07.2021 | § 46b | eingefügt | KB 10.07.2021 |
+| 07.12.2021 | 01.01.2022 | § 5b | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 9 | Titel geändert | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 9 Abs. 1 | geändert | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 9 Abs. 1<sup>bis</sup> | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 9 Abs. 2 | geändert | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 9 Abs. 3 | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 58 | Titel geändert | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 58 Abs. 1 | geändert | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 58 Abs. 2 | geändert | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 58 Abs. 2, lit. a) | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 58 Abs. 2, lit. b) | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 58 Abs. 2, lit. c) | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 58 Abs. 3 | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 58 Abs. 4 | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 58a | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 58b | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 60 Abs. 2 | geändert | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 60 Abs. 3 | geändert | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 60 Abs. 4 | geändert | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 60 Abs. 4, lit. a) | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 60 Abs. 4, lit. b) | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 60 Abs. 4, lit. c) | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 60 Abs. 4, lit. d) | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 60 Abs. 5 | eingefügt | KB 11.12.2021 |
+| 07.12.2021 | 01.01.2022 | § 62a | eingefügt | KB 11.12.2021 |
+| 04.07.2023 | 01.10.2023 | § 21 Abs. 1, lit. c) | geändert | KB 08.07.2023 |
+| 04.07.2023 | 01.10.2023 | § 21 Abs. 1, lit. d) | geändert | KB 08.07.2023 |
+| 04.07.2023 | 01.10.2023 | § 21 Abs. 1, lit. f) | geändert | KB 08.07.2023 |
+| 04.07.2023 | 01.10.2023 | § 21 Abs. 1<sup>bis</sup> | geändert | KB 08.07.2023 |
+| 04.07.2023 | 01.10.2023 | § 21a | eingefügt | KB 08.07.2023 |
+| 04.07.2023 | 01.10.2023 | § 21b | eingefügt | KB 08.07.2023 |
+| 04.07.2023 | 01.10.2023 | § 21c | eingefügt | KB 08.07.2023 |
+| 04.07.2023 | 01.10.2023 | § 66 Abs. 2 | geändert | KB 08.07.2023 |
+| 04.07.2023 | 01.10.2023 | § 66 Abs. 2, lit. a<sup>bis</sup>) | eingefügt | KB 08.07.2023 |
+| 19.12.2023 | 01.01.2024 | § 2 Abs. 2 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 5a Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 5a Abs. 1<sup>bis</sup> | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 5a Abs. 1<sup>ter</sup> | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 5a Abs. 2 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 5a Abs. 4 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 7 Abs. 2 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 7 Abs. 3 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 7 Abs. 4 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 8 Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 8 Abs. 4 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 8 Abs. 5 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 11 Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 15 Abs. 3 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 17 Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 17 Abs. 2 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 23a Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 23a Abs. 1<sup>bis</sup> | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 32 Abs. 2 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 36 Abs. 2, lit. a) | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 36 Abs. 2, lit. b) | aufgehoben | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 36 Abs. 2, lit. c) | aufgehoben | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 36 Abs. 2, lit. d) | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 36 Abs. 2, lit. e) | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 36 Abs. 4 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 37 Abs. 4 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 37a | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 37b | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 38 Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | Titel VI. | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 41 Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 41 Abs. 2 | aufgehoben | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 41a | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 41b | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 42 | Titel geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 42 Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 42 Abs. 1, lit. a) | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 42 Abs. 1, lit. b) | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 42 Abs. 2 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 42 Abs. 3 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 45a | Titel geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 45a Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 45a Abs. 2 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 45a Abs. 2, lit. a) | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 45a Abs. 2, lit. b) | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 45a Abs. 2, lit. c) | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 45a Abs. 3 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 45a Abs. 4 | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 46 | Titel geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 46 Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 46 Abs. 2 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 46 Abs. 3 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 46a | Titel geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 46a Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 46a Abs. 3 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 46a Abs. 4 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 46a Abs. 5 | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 46b Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 46c | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 46d | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 46e | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 51 Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 51 Abs. 2 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 51 Abs. 3 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 51a Abs. 2 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 55 Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 55 Abs. 1<sup>bis</sup> | eingefügt | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 55 Abs. 2 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 55 Abs. 3 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 57 | Titel geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 57 Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 57 Abs. 2 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 58 Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 58 Abs. 2, lit. b) | aufgehoben | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 58 Abs. 3 | aufgehoben | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 60 Abs. 1 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 60 Abs. 2 | geändert | KB 23.12.2023 |
+| 19.12.2023 | 01.01.2024 | § 66 Abs. 1 | geändert | KB 23.12.2023 |
+| 05.11.2024 | 01.01.2025 | § 19d Abs. 1 | geändert | KB 16.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 19d Abs. 5 | geändert | KB 16.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 19d Abs. 6 | geändert | KB 16.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 19e | eingefügt | KB 16.11.2024 |
+| 05.11.2024 | 01.01.2025 | § 73a | eingefügt | KB 16.11.2024 |
+| 03.12.2024 | 01.01.2025 | § 14 | Titel geändert | KB 07.12.2024 |
+| 03.12.2024 | 01.01.2025 | § 14 Abs. 1 | geändert | KB 07.12.2024 |
+| 03.12.2024 | 01.01.2025 | § 14 Abs. 2 | geändert | KB 07.12.2024 |
+| 03.12.2024 | 01.01.2025 | § 14 Abs. 3 | geändert | KB 07.12.2024 |
+| 03.12.2024 | 01.01.2025 | § 14 Abs. 4 | aufgehoben | KB 07.12.2024 |
+| 17.12.2024 | 01.01.2025 | § 10 | aufgehoben | KB 21.12.2024 |
+| 02.12.2025 | 01.01.2026 | § 17 | Titel geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 17 Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 17 Abs. 1<sup>bis</sup> | eingefügt | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 17 Abs. 2 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 18 | Titel geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 18 Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 18 Abs. 2 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 19d Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 20 Abs. 3 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 21 Abs. 1, lit. e) | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 21a Abs. 4 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 22 Abs. 2 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 22a Abs. 2 | aufgehoben | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 22a Abs. 3 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 22a Abs. 4 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 22a Abs. 6 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 22b Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 23a Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 23a Abs. 3 | eingefügt | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 26 Abs. 2 | aufgehoben | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 27 Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 32 Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 32 Abs. 2 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 35 Abs. 2 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 36 | Titel geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 36 Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 36 Abs. 2 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 36 Abs. 2, lit. g) | eingefügt | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 66 Abs. 2, lit. f) | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 66 Abs. 2, lit. g) | eingefügt | KB 06.12.2025 |
+| 09.12.2025 | 01.01.2026 | § 59 Abs. 4 | eingefügt | KB 13.12.2025 |
+| 16.06.2026 | 01.08.2026 | § 42 Abs. 2<sup>bis</sup> | eingefügt | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a | Titel geändert | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a Abs. 1 | geändert | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a Abs. 1, lit. a) | eingefügt | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a Abs. 1, lit. b) | eingefügt | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a Abs. 2 | geändert | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a Abs. 3 | geändert | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a Abs. 4 | geändert | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46a<sup>bis</sup> | eingefügt | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46b Abs. 7 | aufgehoben | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46c | aufgehoben | KB 16.06.2026 |
+| 16.06.2026 | 01.08.2026 | § 46c<sup>bis</sup> | eingefügt | KB 16.06.2026 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.07.2002 | 01.07.2002 | Erstfassung | KB 24.07.2002 |
+| Titel I. | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 2 Abs. 2 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 2 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 4 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
+| § 5a | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 5a Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 5a Abs. 1<sup>bis</sup> | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 5a Abs. 1<sup>ter</sup> | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 5a Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 5a Abs. 4 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 5a Abs. 4 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 5b | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 7 Abs. 1 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 7 Abs. 2 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 7 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 7 Abs. 3 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 7 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 7 Abs. 4 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 7 Abs. 4 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 8 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 8 Abs. 4 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 8 Abs. 5 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 9 | 07.12.2021 | 01.01.2022 | Titel geändert | KB 11.12.2021 |
+| § 9 Abs. 1 | 07.12.2021 | 01.01.2022 | geändert | KB 11.12.2021 |
+| § 9 Abs. 1<sup>bis</sup> | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 9 Abs. 2 | 07.12.2021 | 01.01.2022 | geändert | KB 11.12.2021 |
+| § 9 Abs. 3 | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 10 | 17.12.2024 | 01.01.2025 | aufgehoben | KB 21.12.2024 |
+| § 11 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 12 | 23.12.2014 | 01.01.2015 | Titel geändert | - |
+| § 12 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 13 | 23.12.2014 | 01.01.2015 | aufgehoben | - |
+| § 14 | 03.12.2024 | 01.01.2025 | Titel geändert | KB 07.12.2024 |
+| § 14 Abs. 1 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 14 Abs. 1 | 03.12.2024 | 01.01.2025 | geändert | KB 07.12.2024 |
+| § 14 Abs. 2 | 03.12.2024 | 01.01.2025 | geändert | KB 07.12.2024 |
+| § 14 Abs. 3 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 14 Abs. 3 | 03.12.2024 | 01.01.2025 | geändert | KB 07.12.2024 |
+| § 14 Abs. 4 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 14 Abs. 4 | 03.12.2024 | 01.01.2025 | aufgehoben | KB 07.12.2024 |
+| § 15 Abs. 3 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 15 Abs. 3 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 15 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 15 Abs. 4 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 15a | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 17 | 02.12.2025 | 01.01.2026 | Titel geändert | KB 06.12.2025 |
+| § 17 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 17 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 17 Abs. 1<sup>bis</sup> | 02.12.2025 | 01.01.2026 | eingefügt | KB 06.12.2025 |
+| § 17 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 17 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 18 | 02.12.2025 | 01.01.2026 | Titel geändert | KB 06.12.2025 |
+| § 18 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 18 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 18 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 18 Abs. 3 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 19 Abs. 1 | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 19 Abs. 5 | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 19a | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 19b | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 19c | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| § 19c Abs. 5 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 19d | 19.04.2016 | 01.07.2016 | eingefügt | KB 30.04.2016 |
+| § 19d Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | KB 16.11.2024 |
+| § 19d Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 19d Abs. 5 | 05.11.2024 | 01.01.2025 | geändert | KB 16.11.2024 |
+| § 19d Abs. 6 | 05.11.2024 | 01.01.2025 | geändert | KB 16.11.2024 |
+| § 19e | 05.11.2024 | 01.01.2025 | eingefügt | KB 16.11.2024 |
+| § 20 Abs. 3 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 20 Abs. 3 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 21 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 21 Abs. 1, lit. c) | 04.07.2023 | 01.10.2023 | geändert | KB 08.07.2023 |
+| § 21 Abs. 1, lit. d) | 04.07.2023 | 01.10.2023 | geändert | KB 08.07.2023 |
+| § 21 Abs. 1, lit. e) | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 21 Abs. 1, lit. f) | 04.07.2023 | 01.10.2023 | geändert | KB 08.07.2023 |
+| § 21 Abs. 1<sup>bis</sup> | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| § 21 Abs. 1<sup>bis</sup> | 04.07.2023 | 01.10.2023 | geändert | KB 08.07.2023 |
+| § 21 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 21 Abs. 4 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 21a | 04.07.2023 | 01.10.2023 | eingefügt | KB 08.07.2023 |
+| § 21a Abs. 4 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 21b | 04.07.2023 | 01.10.2023 | eingefügt | KB 08.07.2023 |
+| § 21c | 04.07.2023 | 01.10.2023 | eingefügt | KB 08.07.2023 |
+| § 22 | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
+| § 22 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 22a | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
+| § 22a Abs. 2 | 02.12.2025 | 01.01.2026 | aufgehoben | KB 06.12.2025 |
+| § 22a Abs. 3 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 22a Abs. 4 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 22a Abs. 4 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 22a Abs. 6 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 22b | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| § 22b Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 23 | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
+| § 23a | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| § 23a Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 23a Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 23a Abs. 1<sup>bis</sup> | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 23a Abs. 2 | 19.04.2016 | 01.07.2016 | aufgehoben | KB 30.04.2016 |
+| § 23a Abs. 3 | 02.12.2025 | 01.01.2026 | eingefügt | KB 06.12.2025 |
+| § 25 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 26 Abs. 2 | 02.12.2025 | 01.01.2026 | aufgehoben | KB 06.12.2025 |
+| § 26 Abs. 3 | 16.06.2009 | 01.08.2009 | aufgehoben | - |
+| § 27 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 30 Abs. 2 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 32 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 32 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 32 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 32 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 35 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 35 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 36 | 02.12.2025 | 01.01.2026 | Titel geändert | KB 06.12.2025 |
+| § 36 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 36 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 36 Abs. 2, lit. a) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 36 Abs. 2, lit. a) | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 36 Abs. 2, lit. b) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 36 Abs. 2, lit. b) | 15.12.2020 | 01.01.2021 | geändert | KB 19.12.2020 |
+| § 36 Abs. 2, lit. b) | 19.12.2023 | 01.01.2024 | aufgehoben | KB 23.12.2023 |
+| § 36 Abs. 2, lit. c) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 36 Abs. 2, lit. c) | 19.12.2023 | 01.01.2024 | aufgehoben | KB 23.12.2023 |
+| § 36 Abs. 2, lit. d) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 36 Abs. 2, lit. d) | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 36 Abs. 2, lit. e) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 36 Abs. 2, lit. e) | 06.07.2021 | 15.07.2021 | geändert | KB 10.07.2021 |
+| § 36 Abs. 2, lit. e) | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 36 Abs. 2, lit. f) | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 36 Abs. 2, lit. g) | 02.12.2025 | 01.01.2026 | eingefügt | KB 06.12.2025 |
+| § 36 Abs. 3 | 06.07.2021 | 15.07.2021 | eingefügt | KB 10.07.2021 |
+| § 36 Abs. 4 | 06.07.2021 | 15.07.2021 | eingefügt | KB 10.07.2021 |
+| § 36 Abs. 4 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 37 Abs. 4 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 37 Abs. 4 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 37 Abs. 5 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 37a | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 37b | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 38 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 38 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 38 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 39 Abs. 1<sup>bis</sup> | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| Titel VI. | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 41 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 41 Abs. 2 | 19.12.2023 | 01.01.2024 | aufgehoben | KB 23.12.2023 |
+| § 41a | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 41b | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 42 | 19.12.2023 | 01.01.2024 | Titel geändert | KB 23.12.2023 |
+| § 42 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 42 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 42 Abs. 1, lit. a) | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 42 Abs. 1, lit. b) | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 42 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 42 Abs. 2<sup>bis</sup> | 16.06.2026 | 01.08.2026 | eingefügt | KB 16.06.2026 |
+| § 42 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 42 Abs. 4 | 15.12.2020 | 01.01.2021 | eingefügt | KB 19.12.2020 |
+| § 45a | 17.12.2013 | 29.12.2013 | eingefügt | - |
+| § 45a | 19.12.2023 | 01.01.2024 | Titel geändert | KB 23.12.2023 |
+| § 45a Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 45a Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 45a Abs. 2, lit. a) | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 45a Abs. 2, lit. b) | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 45a Abs. 2, lit. c) | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 45a Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 45a Abs. 4 | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 46 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 46 | 19.12.2023 | 01.01.2024 | Titel geändert | KB 23.12.2023 |
+| § 46 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 46 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 46 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 46a | 15.12.2020 | 01.01.2021 | eingefügt | KB 19.12.2020 |
+| § 46a | 19.12.2023 | 01.01.2024 | Titel geändert | KB 23.12.2023 |
+| § 46a | 16.06.2026 | 01.08.2026 | Titel geändert | KB 16.06.2026 |
+| § 46a Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 46a Abs. 1 | 16.06.2026 | 01.08.2026 | geändert | KB 16.06.2026 |
+| § 46a Abs. 1, lit. a) | 16.06.2026 | 01.08.2026 | eingefügt | KB 16.06.2026 |
+| § 46a Abs. 1, lit. b) | 16.06.2026 | 01.08.2026 | eingefügt | KB 16.06.2026 |
+| § 46a Abs. 2 | 16.06.2026 | 01.08.2026 | geändert | KB 16.06.2026 |
+| § 46a Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 46a Abs. 3 | 16.06.2026 | 01.08.2026 | geändert | KB 16.06.2026 |
+| § 46a Abs. 4 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 46a Abs. 4 | 16.06.2026 | 01.08.2026 | geändert | KB 16.06.2026 |
+| § 46a Abs. 5 | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 46a<sup>bis</sup> | 16.06.2026 | 01.08.2026 | eingefügt | KB 16.06.2026 |
+| § 46b | 06.07.2021 | 15.07.2021 | eingefügt | KB 10.07.2021 |
+| § 46b Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 46b Abs. 7 | 16.06.2026 | 01.08.2026 | aufgehoben | KB 16.06.2026 |
+| § 46c | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 46c | 16.06.2026 | 01.08.2026 | aufgehoben | KB 16.06.2026 |
+| § 46c<sup>bis</sup> | 16.06.2026 | 01.08.2026 | eingefügt | KB 16.06.2026 |
+| § 46d | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 46e | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 51 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 51 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 51 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 51 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 51a | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
+| § 51a Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 51b | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 51b Abs. 1 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 53 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 55 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 55 Abs. 1<sup>bis</sup> | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
+| § 55 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 55 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 55 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 57 | 23.12.2014 | 01.01.2015 | Titel geändert | - |
+| § 57 | 19.12.2023 | 01.01.2024 | Titel geändert | KB 23.12.2023 |
+| § 57 Abs. 1 | 23.12.2015 | 01.01.2015 | geändert | - |
+| § 57 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 57 Abs. 2 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 57 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 58 | 07.12.2021 | 01.01.2022 | Titel geändert | KB 11.12.2021 |
+| § 58 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 58 Abs. 1 | 07.12.2021 | 01.01.2022 | geändert | KB 11.12.2021 |
+| § 58 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 58 Abs. 2 | 07.12.2021 | 01.01.2022 | geändert | KB 11.12.2021 |
+| § 58 Abs. 2, lit. a) | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 58 Abs. 2, lit. b) | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 58 Abs. 2, lit. b) | 19.12.2023 | 01.01.2024 | aufgehoben | KB 23.12.2023 |
+| § 58 Abs. 2, lit. c) | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 58 Abs. 3 | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 58 Abs. 3 | 19.12.2023 | 01.01.2024 | aufgehoben | KB 23.12.2023 |
+| § 58 Abs. 4 | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 58a | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 58b | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 59 Abs. 4 | 09.12.2025 | 01.01.2026 | eingefügt | KB 13.12.2025 |
+| § 60 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 60 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 60 Abs. 2 | 07.12.2021 | 01.01.2022 | geändert | KB 11.12.2021 |
+| § 60 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 60 Abs. 3 | 07.12.2021 | 01.01.2022 | geändert | KB 11.12.2021 |
+| § 60 Abs. 4 | 07.12.2021 | 01.01.2022 | geändert | KB 11.12.2021 |
+| § 60 Abs. 4, lit. a) | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 60 Abs. 4, lit. b) | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 60 Abs. 4, lit. c) | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 60 Abs. 4, lit. d) | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 60 Abs. 5 | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 62a | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 63 Abs. 1 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 65 Abs. 1 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| Titel XI. | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 66 | 23.12.2014 | 01.01.2015 | Titel geändert | - |
+| § 66 Abs. 1 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 66 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 66 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 66 Abs. 2 | 04.07.2023 | 01.10.2023 | geändert | KB 08.07.2023 |
+| § 66 Abs. 2, lit. a<sup>bis</sup>) | 04.07.2023 | 01.10.2023 | eingefügt | KB 08.07.2023 |
+| § 66 Abs. 2, lit. f) | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 66 Abs. 2, lit. g) | 02.12.2025 | 01.01.2026 | eingefügt | KB 06.12.2025 |
+| § 66a | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| § 66b | 19.04.2016 | 01.07.2016 | aufgehoben | KB 30.04.2016 |
+| § 67 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 68 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 69 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 70 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 71 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 72 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 73 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 73a | 05.11.2024 | 01.01.2025 | eingefügt | KB 16.11.2024 |
+
+[^1]: RiE 162.100.
+[^2]: SG RiE 162.100
+[^3]: § 33 Abs. 2 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+[^4]: befristet bis 31. Dezember 2026 (KB 18.11.2024)
+[^5]: Publiziert am 24. 7. 2002.
