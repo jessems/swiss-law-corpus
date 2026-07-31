@@ -4,8 +4,8 @@ sr: "817.022.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/182"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les arômes et les additifs alimentaires ayant des propriétés aromatisantes utilisés dans ou sur les denrées alimentaires (Ordonnance sur les arômes)"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/182/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-182-20250701-fr-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/182/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2017-182-20260801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur les arômes et les additifs alimentaires ayant des prop
 
 (Ordonnance sur les arômes)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> juillet 2025)
+du 16 décembre 2016 (État le 1<sup>er</sup> août 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -229,6 +229,10 @@ Les denrées alimentaires non conformes à la modification du 8 décembre 2023 p
 
 Les denrées alimentaires non conformes à la modification du 2 juin 2025 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 juin 2026 et remises au consommateur jusqu’à épuisement des stocks.
 
+###### Art. 11e[^16] Disposition transitoire relative à la modification du 19 juin 2026
+
+Les denrées alimentaires non conformes à la modification du 19 juin 2026 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 janvier 2027 et remises au consommateur jusqu’à épuisement des stocks.
+
 ###### Art. 12 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
@@ -248,7 +252,7 @@ Annexe 1
 - 7. Séchage
 - 8. Émulsification
 - 9. Évaporation
-- 10. Extraction, y compris extraction à l’aide de solvants conformément à l’ordonnance du DFI du 16 décembre 2016 sur les processus et auxiliaires technologiques utilisés pour la fabrication de denrées alimentaires[^16]
+- 10. Extraction, y compris extraction à l’aide de solvants conformément à l’ordonnance du DFI du 16 décembre 2016 sur les processus et auxiliaires technologiques utilisés pour la fabrication de denrées alimentaires[^17]
 - 11. Fermentation
 - 12. Filtration
 - 13. Broyage
@@ -289,7 +293,7 @@ Annexe 3
 
 (art. 4, al. 2 et 3, let. b, 5, al. 2, et 6, al. 1)
 
-# Liste des substances aromatisantes admises[^17]
+# Liste des substances aromatisantes admises[^18]
 
 Annexe 4
 
@@ -322,7 +326,7 @@ Annexe 4
 | numéro | Dénomination de la substance | Denrée alimentaire composée dans laquelle la présence de la substance est soumise à restriction | Quantité maximale mg/kg |
 |---|---|---|---|
 | 2.1 | Bêta-asarone | Boissons alcoolisées | 1.0 |
-| 2.2 | 1-allyl-4-méthoxybenzène Estragol[^18] | Produits laitiers | 50 |
+| 2.2 | 1-allyl-4-méthoxybenzène Estragol[^19] | Produits laitiers | 50 |
 |  |  | Fruits et légumes transformés, y compris champignons, légumineuses, noix et semences | 50 |
 |  |  | Produits à base de poisson | 50 |
 |  |  | Boissons non alcoolisées | 10 |
@@ -336,7 +340,7 @@ Annexe 4
 |  |  | Micro-confiseries destinées à rafraîchir l’haleine | 3000 |
 |  |  | Chewing-gum | 1000 |
 |  |  | Boissons alcoolisées contenant de la menthe ou de la menthe poivrée | 200 |
-| 2.7 | 4-allyl-1,2- diméthoxybenzène, méthyleugénol[^19] | Produits laitiers | 20 |
+| 2.7 | 4-allyl-1,2- diméthoxybenzène, méthyleugénol[^20] | Produits laitiers | 20 |
 |  |  | Préparations et produits à base de viande, y compris volaille et gibier | 15 |
 |  |  | Préparations et produits à base de poisson | 10 |
 |  |  | Potages et sauces | 60 |
@@ -350,12 +354,12 @@ Annexe 4
 | 2.9 | Quassine | Boissons non alcoolisées | 0.5 |
 |  |  | produits de boulangerie | 1 |
 |  |  | Boissons alcoolisées | 1.5 |
-| 2.10 | 1-allyl-3,4-méthylènedioxy-benzène, safrole[^20] | Préparations et produits à base de viande, y compris volaille et gibier | 15 |
+| 2.10 | 1-allyl-3,4-méthylènedioxy-benzène, safrole[^21] | Préparations et produits à base de viande, y compris volaille et gibier | 15 |
 |  |  | Préparations et produits à base de poisson | 15 |
 |  |  | Potages et sauces | 25 |
 |  |  | Boissons non alcoolisées | 1 |
-| 2.11 | Teucrine A | Boissons spiritueuses au goût amer, ou bitters[^21] | 5 |
-|  |  | Liqueurs[^22] au goût amer | 5 |
+| 2.11 | Teucrine A | Boissons spiritueuses au goût amer, ou bitters[^22] | 5 |
+|  |  | Liqueurs[^23] au goût amer | 5 |
 |  |  | Autres boissons alcoolisées | 2 |
 | 2.12 | Thuyone (alpha et bêta) | Boissons alcoolisées, à l’exception de celles produites à partir des espèces d’Artemisia | 10 |
 |  |  | Boissons alcoolisées produites à partir des espèces d’Artemisia | 35 |
@@ -415,10 +419,11 @@ art. 4, al. 7)
 [^13]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2403).
 [^14]: Introduit par le ch. I de l’O de l’OSAV du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 828).
 [^15]: Introduit par le ch. I de l’O de l'OSAV du 2 juin 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 393).
-[^16]: RS 817.022.42
-[^17]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/393 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^18]: Les quantités maximales ne s’appliquent pas lorsqu’une denrée alimentaire composée ne contient aucun arôme ajouté et lorsque les seuls ingrédients possédant des propriétés aromatisantes qui lui ont été ajoutés sont des herbes fraîches, séchées ou surgelées, ou des épices.
+[^16]: Introduit par le ch. I de l’O de l’OSAV du 19 juin 2026, en vigueur depuis le 1er août 2026 (RO 2026 372).
+[^17]: RS 817.022.42
+[^18]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/372 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^19]: Les quantités maximales ne s’appliquent pas lorsqu’une denrée alimentaire composée ne contient aucun arôme ajouté et lorsque les seuls ingrédients possédant des propriétés aromatisantes qui lui ont été ajoutés sont des herbes fraîches, séchées ou surgelées, ou des épices.
 [^20]: Les quantités maximales ne s’appliquent pas lorsqu’une denrée alimentaire composée ne contient aucun arôme ajouté et lorsque les seuls ingrédients possédant des propriétés aromatisantes qui lui ont été ajoutés sont des herbes fraîches, séchées ou surgelées, ou des épices.
-[^21]: Tels que définis à l’art. 148 de l’ordonnance du DFI du ... sur les boissons (RS …)
-[^22]: Telles que définies à l’art. 149 de l’ordonnance du DFI du ... sur les boissons (RS …)
+[^21]: Les quantités maximales ne s’appliquent pas lorsqu’une denrée alimentaire composée ne contient aucun arôme ajouté et lorsque les seuls ingrédients possédant des propriétés aromatisantes qui lui ont été ajoutés sont des herbes fraîches, séchées ou surgelées, ou des épices.
+[^22]: Tels que définis à l’art. 149 de l’ordonnance du DFI du 16 déc. 2016 sur les boissons (RS 817.022.12)
+[^23]: Telles que définies à l’art. 149 de l’ordonnance du DFI du 16 déc. 2016 sur les boissons (RS 817.022.12)

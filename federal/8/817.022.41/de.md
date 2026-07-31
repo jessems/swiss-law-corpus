@@ -4,8 +4,8 @@ sr: "817.022.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/182"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Aromen und Lebensmittelzutaten mit Aromaeigenschaften in und auf Lebensmitteln (Aromenverordnung)"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/182/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2017-182-20250701-de-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/182/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2017-182-20260801-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI<br>über Aromen und Lebensmittelzutaten mit Aromaeigenschafte
 
 (Aromenverordnung)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2025)
+vom 16. Dezember 2016 (Stand am 1. August 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -229,6 +229,10 @@ Lebensmittel, die der Änderung vom 8. Dezember 2023 nicht entsprechen, dürfen 
 
 Lebensmittel, die der Änderung vom 2. Juni 2025 nicht entsprechen, dürfen noch bis zum 30. Juni 2026 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
+###### Art. 11e[^16] Übergangsbestimmung zur Änderung vom 19. Juni 2026
+
+Lebensmittel, die der Änderung vom 19. Juni 2026 nicht entsprechen, dürfen noch bis zum 31. Januar 2027 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
 ###### Art. 12 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
@@ -248,7 +252,7 @@ Anhang 1
 - 7. Trocknen
 - 8. Emulgieren
 - 9. Verdampfen
-- 10. Extraktion, einschliesslich Extraktion mit den Lösungsmitteln nach der Verordnung des EDI vom 16. Dezember 2016[^16] über technologische Verfahren und technische Hilfsstoffe in Lebensmitteln.
+- 10. Extraktion, einschliesslich Extraktion mit den Lösungsmitteln nach der Verordnung des EDI vom 16. Dezember 2016[^17] über technologische Verfahren und technische Hilfsstoffe in Lebensmitteln.
 - 11. Vergären
 - 12. Filtern
 - 13. Zermahlen
@@ -287,9 +291,9 @@ Der pH-Wert darf bei der Verarbeitung 8,0 nicht überschreiten.
 
 Anhang 3
 
-(Art. 4 Abs. 2 und 3 Bst. b, 5 Abs. 2 und 6 Abs. 1)
+(Art. 4 Abs. 2 und 3 Bst. b, 5 Abs. 2 sowie 6 Abs. 1)
 
-# Liste der zulässigen Aromastoffe[^17]
+# Liste der zulässigen Aromastoffe[^18]
 
 Anhang 4
 
@@ -322,7 +326,7 @@ Anhang 4
 | Nummer | Bezeichnung des Stoffes | Zusammengesetzte Lebensmittel, in denen die Menge dieses Stoffes eingeschränkt ist | Höchstmenge mg/kg |
 |---|---|---|---|
 | 2.1 | Beta-Asaron | Alkoholische Getränke | 1.0 |
-| 2.2 | 1-Allyl-4-methoxybenzol Estragol[^18] | Milcherzeugnisse | 50 |
+| 2.2 | 1-Allyl-4-methoxybenzol Estragol[^19] | Milcherzeugnisse | 50 |
 |  |  | Verarbeitetes Obst und Gemüse, einschliesslich Pilze, Hülsenfrüchte, Nüsse und Samen | 50 |
 |  |  | Fischerzeugnisse | 50 |
 |  |  | Alkoholfreie Getränke | 10 |
@@ -336,7 +340,7 @@ Anhang 4
 |  |  | Sehr kleine Süsswaren zur Erfrischung des Atems | 3000 |
 |  |  | Kaugummi | 1000 |
 |  |  | Alkoholische Getränke mit Minze/ Pfefferminze | 200 |
-| 2.7 | 4-Allyl-1,2-dimethoxybenzol,Methyleugenol[^19] | Milcherzeugnisse | 20 |
+| 2.7 | 4-Allyl-1,2-dimethoxybenzol,Methyleugenol[^20] | Milcherzeugnisse | 20 |
 |  |  | Fleischzubereitungen und Fleischerzeugnisse, einschliesslich Geflügel und Wild | 15 |
 |  |  | Fischzubereitungen und Fischerzeugnisse | 10 |
 |  |  | Suppen und Saucen | 60 |
@@ -350,12 +354,12 @@ Anhang 4
 | 2.9 | Quassin | Alkoholfreie Getränke | 0.5 |
 |  |  | Backwaren | 1 |
 |  |  | Alkoholische Getränke | 1.5 |
-| 2.10 | 1-Allyl-3,4-methylendioxibenzol, Safrol[^20] | Fleischzubereitungen und Fleischerzeugnisse einschliesslich Geflügel und Wild | 15 |
+| 2.10 | 1-Allyl-3,4-methylendioxibenzol, Safrol[^21] | Fleischzubereitungen und Fleischerzeugnisse einschliesslich Geflügel und Wild | 15 |
 |  |  | Fischzubereitungen und Fischerzeugnisse | 15 |
 |  |  | Suppen und Saucen | 25 |
 |  |  | Alkoholfreie Getränke | 1 |
-| 2.11 | Teucrin A | Spirituosen mit bitterem Geschmack oder bitter[^21] | 5 |
-|  |  | Liköre[^22] mit bitterem Geschmack | 5 |
+| 2.11 | Teucrin A | Spirituosen mit bitterem Geschmack oder bitter[^22] | 5 |
+|  |  | Liköre[^23] mit bitterem Geschmack | 5 |
 |  |  | Andere alkoholische Getränke | 2 |
 | 2.12 | Thujon (alpha- und beta-) | Alkoholische Getränke, mit Ausnahme der aus Artemisia-Arten hergestellten | 10 |
 |  |  | aus Artemisia-Arten hergestellte alkoholische Getränke | 35 |
@@ -415,10 +419,11 @@ Anhang 6
 [^13]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2403).
 [^14]: Eingefügt durch Ziff. I der V des BLV vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 828).
 [^15]: Eingefügt durch Ziff. I der V des BLV vom 2. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 393).
-[^16]: SR 817.022.42
-[^17]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/393 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^18]: Die Höchstwerte gelten nicht, wenn ein zusammengesetztes Lebensmittel keine hinzugefügten Aromen enthält und die einzigen Zutaten mit Aromaeigenschaften, die hinzugefügt wurden, frische, getrocknete oder tiefgekühlte Kräuter oder Gewürze sind.
+[^16]: Eingefügt durch Ziff. I der V des BLV vom 19. Juni 2026, in Kraft seit 1. Aug. 2026 (AS 2026 372).
+[^17]: SR 817.022.42
+[^18]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/372 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^19]: Die Höchstwerte gelten nicht, wenn ein zusammengesetztes Lebensmittel keine hinzugefügten Aromen enthält und die einzigen Zutaten mit Aromaeigenschaften, die hinzugefügt wurden, frische, getrocknete oder tiefgekühlte Kräuter oder Gewürze sind.
 [^20]: Die Höchstwerte gelten nicht, wenn ein zusammengesetztes Lebensmittel keine hinzugefügten Aromen enthält und die einzigen Zutaten mit Aromaeigenschaften, die hinzugefügt wurden, frische, getrocknete oder tiefgekühlte Kräuter oder Gewürze sind.
-[^21]: Im Sinne von Artikel 148 der Verordnung des EDI vom 16. Dez. 2016 über Getränke (SR 817.022.12).
-[^22]: Im Sinne von Artikel 149 der Verordnung des EDI vom 16. Dez. 2016 über Getränke (SR 817.022.12).
+[^21]: Die Höchstwerte gelten nicht, wenn ein zusammengesetztes Lebensmittel keine hinzugefügten Aromen enthält und die einzigen Zutaten mit Aromaeigenschaften, die hinzugefügt wurden, frische, getrocknete oder tiefgekühlte Kräuter oder Gewürze sind.
+[^22]: Im Sinne von Artikel 148 der Verordnung des EDI vom 16. Dez. 2016 über Getränke (SR 817.022.12).
+[^23]: Im Sinne von Artikel 149 der Verordnung des EDI vom 16. Dez. 2016 über Getränke (SR 817.022.12).
