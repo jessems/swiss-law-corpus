@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.233"
 title: "Verordnung über die Berufsfachschule Gesundheit und Soziales und die Höhere Fachschule Gesundheit und Soziales"
 lang: "de"
-version: "2025-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.233/versions/3845/show_as_json"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.233/versions/3980/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34771"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Berufsfachschule Gesundheit und Soziales und die Höhere
 
 (V BFGS und HFGS)
 
-Vom 05.06.2024 (Stand 01.09.2025)
+Vom 05.06.2024 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 16 Abs. 4, 29 Abs. 3, 30 Abs. 3 und 46 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007[^1] sowie die §§ 4 Abs. 3, 6 und 7 des Dekrets über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^2],
+gestützt auf die §§ 5 Abs. 1, 27, 32 Abs. 1 und 34 Abs. 3 und 4 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^1], die §§ 16 Abs. 4, 29 Abs. 3, 30 Abs. 3 und 46 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007[^2] sowie die §§ 4 Abs. 3, 6 und 7 des Dekrets über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^3], \*
 
 beschliesst:
 
@@ -33,7 +33,7 @@ beschliesst:
 - b) das schulische Angebot der BFGS und HFGS,
 - c) die Aufsicht über die BFGS und HFGS,
 - d) den «Lernbereich Schule» und den «Lernbereich Praxis» in den Bildungsgängen der HFGS,
-- e) die Zulassungsverfahren, die Struktur der Bildungsgänge, die Leistungsbeurteilungen und Promotionen sowie die abschliessenden Qualifikationsverfahren in den Bildungsgängen der HFGS gemäss Art. 14 der Verordnung des WBF über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschule (MiVo-HF) vom 11. September 2017[^3].
+- e) die Zulassungsverfahren, die Struktur der Bildungsgänge, die Leistungsbeurteilungen und Promotionen sowie die abschliessenden Qualifikationsverfahren in den Bildungsgängen der HFGS gemäss Art. 14 der Verordnung des WBF über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschule (MiVo-HF) vom 11. September 2017[^4].
 
 ###### § 2 Trägerschaft
 
@@ -41,9 +41,9 @@ beschliesst:
 
 ###### § 3 Schulleitung
 
-<sup>1</sup> Die Schulleitung der BFGS und diejenige der HFGS bestehen aus einer Rektorin beziehungsweise einem Rektor, einer Stellvertreterin beziehungsweise einem Stellvertreter und mindestens einem weiteren Mitglied. Die Rektorin beziehungsweise der Rektor steht der Schulleitung vor.
+<sup>1</sup> Die Schulleitung der BFGS und diejenige der HFGS bestehen aus einer Rektorin oder einem Rektor, einer Stellvertreterin oder einem Stellvertreter und mindestens einem weiteren Mitglied. Die Rektorin oder der Rektor steht der Schulleitung vor. \*
 
-<sup>2</sup> Die Aufgaben und Kompetenzen der Mitglieder der Schulleitung ergeben sich aus dem Berufsauftrag der Schulleitung und den Pflichtenheften gemäss § 33 der Verordnung über die Anstellung und Löhne der Lehrpersonen (VALL) vom 13. Oktober 2004[^4].
+<sup>2</sup> Die Aufgaben und Kompetenzen der Mitglieder der Schulleitung ergeben sich aus dem Berufsauftrag der Schulleitung und den Pflichtenheften gemäss den §§ 5 und 33 der Verordnung über die Anstellung und Löhne der Lehrpersonen (VALL) vom 13. Oktober 2004[^5]. \*
 
 <sup>3</sup> Den einzelnen Mitgliedern der Schulleitung können durch die Pflichtenhefte insbesondere die Verantwortung für bestimmte Bildungsgänge oder weitere schulische Angebote zugewiesen werden.
 
@@ -51,15 +51,15 @@ beschliesst:
 
 <sup>1</sup> Das Departement Bildung, Kultur und Sport (BKS) wählt für die BFGS und die HFGS eine Schulkommission von fünf bis sieben Mitgliedern für eine Amtsdauer von vier Jahren.
 
-<sup>2</sup> Der Schulkommission gehören Persönlichkeiten, insbesondere aus den Bereichen Organisation der Arbeitswelt, Fachdisziplinen, Bildung und Politik an. Die Rektorin beziehungsweise der Rektor nimmt an den Sitzungen der Schulkommission teil.
+<sup>2</sup> Der Schulkommission gehören Persönlichkeiten, insbesondere aus den Bereichen Organisation der Arbeitswelt, Fachdisziplinen, Bildung und Politik an. Die Rektorin oder der Rektor nimmt an den Sitzungen der Schulkommission beratend teil. \*
 
 <sup>3</sup> Die Amtszeit ist auf 12 Jahre beschränkt.
 
 ###### § 5 b) Organisation
 
-<sup>1</sup> Die Präsidentin beziehungsweise der Präsident beruft die Schulkommission ein, wenn es die Geschäfte erfordern oder auf Begehren von mindestens einem Drittel der Mitglieder. Die Sitzungen sind durch eine Vertretung der Schule zu protokollieren.
+<sup>1</sup> Die Präsidentin oder der Präsident beruft die Schulkommission ein, wenn es die Geschäfte erfordern oder auf Begehren von mindestens einem Drittel der Mitglieder. Die Sitzungen sind durch eine Vertretung der Schule zu protokollieren. \*
 
-<sup>2</sup> Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Bei Stimmengleichheit hat die Präsidentin beziehungsweise der Präsident den Stichentscheid.
+<sup>2</sup> Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid. \*
 
 <sup>3</sup> Beschlüsse können auch auf dem Zirkulationsweg gefasst werden.
 
@@ -75,9 +75,9 @@ beschliesst:
 
 ###### § 7 Qualitätsmanagement
 
-<sup>1</sup> Die BFGS und HFGS gewährleisten ein angemessenes Qualitätsmanagement.
+<sup>1</sup> Die Schulleitungen der BFGS und HFGS gewährleisten ein angemessenes Qualitätsmanagement mit Qualitätssicherung und -entwicklung. \*
 
-<sup>2</sup> Die Verantwortung für die Qualitätssicherung und Qualitätsentwicklung obliegt der Schulleitung.
+<sup>2</sup> … \*
 
 ###### § 8 Aufsicht
 
@@ -87,7 +87,7 @@ beschliesst:
 
 ###### § 9 Subsidiäres Recht
 
-<sup>1</sup> Soweit diese Verordnung keine besonderen Bestimmungen enthält, sind die Bestimmungen der Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007[^5] sinngemäss anwendbar.
+<sup>1</sup> Soweit diese Verordnung keine besonderen Bestimmungen enthält, sind die Bestimmungen der Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007[^6] sinngemäss anwendbar.
 
 # 2. Berufsfachschule Gesundheit und Soziales (BFGS)
 
@@ -99,9 +99,9 @@ beschliesst:
 
 <sup>3</sup> Zur Wahrnehmung ihres Bildungsauftrags kann sie mit Dritten, insbesondere Bildungsinstitutionen, Berufs- und Branchenverbänden sowie Organisationen der Arbeitswelt zusammenarbeiten.
 
-###### § 10a \* Urlaubswesen
+###### § 10a \* Schulordnung \*
 
-<sup>1</sup> Die Schulleitung regelt das Urlaubswesen.
+<sup>1</sup> Die Schulleitung regelt das Verhalten auf dem Schulareal und im Schulbetrieb sowie das Absenzen- und Urlaubswesen in einer Schulordnung. \*
 
 # 3. Höhere Fachschule Gesundheit und Soziales (HFGS)
 
@@ -269,7 +269,7 @@ beschliesst:
 
 ###### § 27 Rahmenlehrplan und Lehrplan
 
-<sup>1</sup> Der Bildungsgang richtet sich nach dem Rahmenlehrplan der Nationalen Dach-Organisation der Arbeitswelt Gesundheit (OdA Santé) und des Verbands Bildungszentren Gesundheit Schweiz (BGS) für den Bildungsgang «Pflege HF» vom 24. September 2021[^6] sowie dem konkretisierenden Lehrplan der HFGS.
+<sup>1</sup> Der Bildungsgang richtet sich nach dem Rahmenlehrplan der Nationalen Dach-Organisation der Arbeitswelt Gesundheit (OdA Santé) und des Verbands Bildungszentren Gesundheit Schweiz (BGS) für den Bildungsgang «Pflege HF» vom 24. September 2021[^7] sowie dem konkretisierenden Lehrplan der HFGS.
 
 ###### § 28 Anrechnung von Bildungsleistungen
 
@@ -437,7 +437,7 @@ beschliesst:
 
 ###### § 42 Rahmenlehrplan und Lehrplan
 
-<sup>1</sup> Der Bildungsgang richtet sich nach dem Rahmenlehrplan der Nationalen Dach-Organisation der Arbeitswelt Gesundheit (OdA Santé) und des Verbands Bildungszentren Gesundheit Schweiz (BGS) für den Bildungsgang «Operationstechnik HF» vom 7. Februar 2022[^7] sowie dem konkretisierenden Lehrplan der HFGS.
+<sup>1</sup> Der Bildungsgang richtet sich nach dem Rahmenlehrplan der Nationalen Dach-Organisation der Arbeitswelt Gesundheit (OdA Santé) und des Verbands Bildungszentren Gesundheit Schweiz (BGS) für den Bildungsgang «Operationstechnik HF» vom 7. Februar 2022[^8] sowie dem konkretisierenden Lehrplan der HFGS.
 
 ###### § 43 Anrechnung von Bildungsleistungen
 
@@ -578,7 +578,7 @@ beschliesst:
 
 ###### § 58 Rahmenlehrplan und Lehrplan
 
-<sup>1</sup> Der Bildungsgang richtet sich nach dem Rahmenlehrplan der Schweizerischen Dachorganisation der Arbeitswelt Soziales (SAVOIRSOCIAL) und der Schweizerischen Plattform der Ausbildungen im Sozialbereich (SPAS) für den Bildungsgang «Sozialpädagogik HF» vom 17. August 2021[^8] sowie dem konkretisierenden Lehrplan der HFGS.
+<sup>1</sup> Der Bildungsgang richtet sich nach dem Rahmenlehrplan der Schweizerischen Dachorganisation der Arbeitswelt Soziales (SAVOIRSOCIAL) und der Schweizerischen Plattform der Ausbildungen im Sozialbereich (SPAS) für den Bildungsgang «Sozialpädagogik HF» vom 17. August 2021[^9] sowie dem konkretisierenden Lehrplan der HFGS.
 
 ###### § 59 Anrechnung von Bildungsleistungen
 
@@ -756,13 +756,33 @@ Filippi
 | 25.06.2025 | 01.09.2025 | § 68 Abs. 1, lit. a) | geändert | 2025/05-09 |
 | 25.06.2025 | 01.09.2025 | § 68 Abs. 2 | geändert | 2025/05-09 |
 | 25.06.2025 | 01.09.2025 | § 74 Abs. 2 | eingefügt | 2025/05-09 |
+| 13.05.2026 | 01.08.2026 | Ingress | geändert | 2026/05-10 |
+| 13.05.2026 | 01.08.2026 | § 3 Abs. 1 | geändert | 2026/05-10 |
+| 13.05.2026 | 01.08.2026 | § 3 Abs. 2 | geändert | 2026/05-10 |
+| 13.05.2026 | 01.08.2026 | § 4 Abs. 2 | geändert | 2026/05-10 |
+| 13.05.2026 | 01.08.2026 | § 5 Abs. 1 | geändert | 2026/05-10 |
+| 13.05.2026 | 01.08.2026 | § 5 Abs. 2 | geändert | 2026/05-10 |
+| 13.05.2026 | 01.08.2026 | § 7 Abs. 1 | geändert | 2026/05-10 |
+| 13.05.2026 | 01.08.2026 | § 7 Abs. 2 | aufgehoben | 2026/05-10 |
+| 13.05.2026 | 01.08.2026 | § 10a | Titel geändert | 2026/05-10 |
+| 13.05.2026 | 01.08.2026 | § 10a Abs. 1 | geändert | 2026/05-10 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.06.2024 | 15.09.2024 | Erstfassung | 2024/07-03 |
+| Ingress | 13.05.2026 | 01.08.2026 | geändert | 2026/05-10 |
+| § 3 Abs. 1 | 13.05.2026 | 01.08.2026 | geändert | 2026/05-10 |
+| § 3 Abs. 2 | 13.05.2026 | 01.08.2026 | geändert | 2026/05-10 |
+| § 4 Abs. 2 | 13.05.2026 | 01.08.2026 | geändert | 2026/05-10 |
+| § 5 Abs. 1 | 13.05.2026 | 01.08.2026 | geändert | 2026/05-10 |
+| § 5 Abs. 2 | 13.05.2026 | 01.08.2026 | geändert | 2026/05-10 |
+| § 7 Abs. 1 | 13.05.2026 | 01.08.2026 | geändert | 2026/05-10 |
+| § 7 Abs. 2 | 13.05.2026 | 01.08.2026 | aufgehoben | 2026/05-10 |
 | § 10a | 25.06.2025 | 01.09.2025 | eingefügt | 2025/05-09 |
+| § 10a | 13.05.2026 | 01.08.2026 | Titel geändert | 2026/05-10 |
+| § 10a Abs. 1 | 13.05.2026 | 01.08.2026 | geändert | 2026/05-10 |
 | § 29 Abs. 1 | 25.06.2025 | 01.09.2025 | geändert | 2025/05-09 |
 | § 29 Abs. 2 | 25.06.2025 | 01.09.2025 | geändert | 2025/05-09 |
 | § 33 | 25.06.2025 | 01.09.2025 | Titel geändert | 2025/05-09 |
@@ -797,11 +817,12 @@ Filippi
 | § 68 Abs. 2 | 25.06.2025 | 01.09.2025 | geändert | 2025/05-09 |
 | § 74 Abs. 2 | 25.06.2025 | 01.09.2025 | eingefügt | 2025/05-09 |
 
-[^1]: SAR 422.200
-[^2]: SAR 165.170
-[^3]: SR 412.101.61
-[^4]: SAR 411.211
-[^5]: SAR 422.211
-[^6]: Der Rahmenlehrplan ist auf der Website des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) abrufbar.
+[^1]: SAR 153.100
+[^2]: SAR 422.200
+[^3]: SAR 165.170
+[^4]: SR 412.101.61
+[^5]: SAR 411.211
+[^6]: SAR 422.211
 [^7]: Der Rahmenlehrplan ist auf der Website des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) abrufbar.
 [^8]: Der Rahmenlehrplan ist auf der Website des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) abrufbar.
+[^9]: Der Rahmenlehrplan ist auf der Website des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) abrufbar.
