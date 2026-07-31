@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "323.1"
 title: "Gesetz über die Aktenführung und die Archivierung"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/323.1/versions/1442/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/323.1/versions/1520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12772"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Aktenführung und die Archivierung \*
 
 (Archivierungsgesetz, ArchG)
 
-vom 17.12.2008 (Stand 01.01.2026)
+vom 17.12.2008 (Stand 01.08.2026)
 
 Der Landrat von Nidwalden,
 
@@ -208,6 +208,8 @@ beschliesst:
 - 1. überwiegende öffentliche oder private Interessen es gebieten;
 - 2. Archivgut für nicht personenbezogene Forschung, Planung oder Statistik benötigt wird.
 
+<sup>2</sup> Die Archive geben Einsicht in Archivgut gemäss dem Kantonalen Öffentlichkeitsgesetz[^2]. Sie berücksichtigen dabei die Anliegen nicht personenbezogener Forschung, Planung und Statistik angemessen. \*
+
 ###### Art. 26 Rechte betroffener Personen
 
 <sup>1</sup> Betroffene Personen können Auskunft über ihre Personendaten im Archivgut verlangen.
@@ -278,19 +280,19 @@ beschliesst:
 
 ###### Art. 33 Änderung bisherigen Rechts 1. Personalgesetz
 
-<sup>1</sup> Das Gesetz vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz)[^2] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz)[^3] wird wie folgt geändert: …
 
 ###### Art. 34 2. Gemeindegesetz
 
-<sup>1</sup> Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz)[^3] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz)[^4] wird wie folgt geändert: …
 
 ###### Art. 35 3. Steuergesetz
 
-<sup>1</sup> Das Gesetz vom 22. März 2000 über die Steuern des Kantons und der Gemeinden (Steuergesetz)[^4] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 22. März 2000 über die Steuern des Kantons und der Gemeinden (Steuergesetz)[^5] wird wie folgt geändert: …
 
 ###### Art. 36 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 12. Juni 1975 über das Staatsarchiv[^5] wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 12. Juni 1975 über das Staatsarchiv[^6] wird aufgehoben.
 
 ###### Art. 37 Vollzug
 
@@ -309,7 +311,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^6] fest.
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^7] fest.
 
 A 2008, 2545, A 2009, 355
 
@@ -325,6 +327,7 @@ A 2008, 2545, A 2009, 355
 | 30.08.2023 | 01.01.2025 | Art. 20 Abs. 2 | geändert | 2024-041 |
 | 23.10.2024 | 01.01.2026 | Art. 13 Abs. 4 | eingefügt | 2025-052 |
 | 23.10.2024 | 01.01.2026 | Art. 16 Abs. 2 | eingefügt | 2025-052 |
+| 26.11.2025 | 01.08.2026 | Art. 25 Abs. 2 | eingefügt | 2026-026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -336,12 +339,14 @@ A 2008, 2545, A 2009, 355
 | Art. 16 Abs. 2 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
 | Art. 20 Abs. 1 | 30.08.2023 | 01.01.2025 | geändert | 2024-041 |
 | Art. 20 Abs. 2 | 30.08.2023 | 01.01.2025 | geändert | 2024-041 |
+| Art. 25 Abs. 2 | 26.11.2025 | 01.08.2026 | eingefügt | 2026-026 |
 | Art. 29 Abs. 3, 9. | 24.06.2020 | 01.01.2021 | geändert | A 2020, 1384, 1846 |
 | Art. 31 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 
 [^1]: NG 232.1
-[^2]: NG 165.1
-[^3]: NG 171.1
-[^4]: NG 521.1
-[^5]: A 1975, 975, 1243
-[^6]: Datum des Inkrafttretens: 1. Mai 2009
+[^2]: NG 232.3
+[^3]: NG 165.1
+[^4]: NG 171.1
+[^5]: NG 521.1
+[^6]: A 1975, 975, 1243
+[^7]: Datum des Inkrafttretens: 1. Mai 2009
