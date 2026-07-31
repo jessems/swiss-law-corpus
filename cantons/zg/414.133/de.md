@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.133"
 title: "Promotionsordnung für das Kurzzeitgymnasium der Kantonsschule Menzingen"
 lang: "de"
-version: "2023-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.133/versions/2461/show_as_json"
+version: "2026-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.133/versions/3038/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21585"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Promotionsordnung für das Kurzzeitgymnasium der Kantonsschule Menzingen
 
 (PO KZG KSM)
 
-Vom 26. März 2015 (Stand 1. August 2023)
+Vom 26. März 2015 (Stand 1. August 2026)
 
 Die Schulkommission der kantonalen Mittelschulen des Kantons Zug,
 
@@ -126,7 +126,7 @@ beschliesst:
 
 - a) \* 1. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Basissprache Latein oder Italienisch), Geschichte, Geografie, Mathematik, Informatik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach;
 - b) \* 2. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Italienisch oder Latein), Geschichte, Geografie, Wirtschaft und Recht, Mathematik, Informatik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach;
-- c) 3. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Italienisch oder Latein), Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach;
+- c) \* 3. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch oder Italienisch), Basissprache Latein, Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach;
 - d) 4. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Italienisch oder Latein), Integrationsfach Geistes- und Sozialwissenschaften, Mathematik, Integrationsfach Naturwissenschaften, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach.
 
 ## 3.3. Promotionsbedingungen
@@ -209,6 +209,7 @@ GS 2015/027
 | 22.05.2023 | 01.08.2023 | § 15 Abs. 2 | aufgehoben | GS 2023/039 |
 | 22.05.2023 | 01.08.2023 | § 15 Abs. 3 | aufgehoben | GS 2023/039 |
 | 22.05.2023 | 01.08.2023 | § 16 Abs. 1 | aufgehoben | GS 2023/039 |
+| 18.05.2026 | 01.08.2026 | § 10 Abs. 1, c) | geändert | GS 2026/034 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -235,6 +236,7 @@ GS 2015/027
 | § 7 Abs. 3 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/039 |
 | § 10 Abs. 1, a) | 23.10.2019 | 01.08.2020 | geändert | GS 2020/038 |
 | § 10 Abs. 1, b) | 23.10.2019 | 01.08.2020 | geändert | GS 2020/038 |
+| § 10 Abs. 1, c) | 18.05.2026 | 01.08.2026 | geändert | GS 2026/034 |
 | § 14 Abs. 1 | 22.05.2023 | 01.08.2023 | geändert | GS 2023/039 |
 | Titel 4. | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/039 |
 | § 15 Abs. 1 | 22.05.2023 | 01.08.2023 | aufgehoben | GS 2023/039 |
