@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2023-08-01"
-source: "https://zh.odat.ch/cc/412.101-121.html"
+version: "2026-08-01"
+source: "https://zh.odat.ch/cc/412.101-134.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -462,7 +462,9 @@ Die Trägerschaft erlässt ein pädagogisches Konzept. Dieses enthält insbesond
 - b. die Ziele der Betreuung,
 - c. die Ausgestaltung des Angebots,
 - d. die Zusammenarbeit mit den Eltern und der Schule,
-- e. allfällige Massnahmen gemäss § 32 d.
+- e. allfällige Massnahmen gemäss
+
+###### § 32d
 
 ###### § 32i[^20] c. Organisation
 
@@ -478,11 +480,12 @@ Angaben
 
 ###### § 32j[^20] d. Personal
 
-<sup>1</sup> Die Trägerschaft belegt, dass
+<sup>1</sup> Die Trägerschaft belegt, dass[^21]
 
 - a. ausreichend Personal, insbesondere mit den erforderlichen Ausbildungen gemäss § 32 f, angestellt ist,
-- b. vor der Einstellung der Mitarbeitenden und danach alle vier Jahre ein aktueller Strafregisterauszug eingeholt wurde,
-- c. bei Kinderhorten mit mehr als 22 Plätzen ein ausreichendes Pensum für die pädagogische und personelle Leitung zur Verfügung steht.
+- b. vor der Einstellung von Mitarbeitenden, die ihren Wohnsitz im Ausland oder seit weniger als fünf Jahren in der Schweiz haben, ein aktueller Auszug aus dem Strafregister ihres Wohnorts- oder Herkunftsstaates oder ein gleichwertiges Dokument eingeholt wurde,
+- c. bei Mitarbeitenden mit Wohnsitz im Ausland alle zwei Jahre ein aktueller Auszug aus dem Strafregister ihres Wohnortsstaates oder ein gleichwertiges Dokument eingeholt wurde,
+- d. bei Kinderhorten mit mehr als 22 Plätzen ein ausreichendes Pensum für die pädagogische und personelle Leitung zur Verfügung steht.
 
 <sup>2</sup> Die Leitung des Kinderhortes verfügt über eine Ausbildung gemäss § 32 f und über die erforderlichen Fähigkeiten in der Personalführung.
 
@@ -568,7 +571,7 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 ###### § 40 Wechsel innerhalb der Sekundarstufe
 
-<sup>1</sup> Ein Wechsel in eine andere Abteilung oder in eine andere Anforderungsstufe kann in der ersten Klasse auf Ende November, Mitte April und Anfang Schuljahr, in den übrigen Klassen auf Ende Januar und Anfang Schuljahr erfolgen.
+<sup>1</sup> Ein Wechsel in eine andere Abteilung oder in eine andere Anforderungsstufe kann auf Ende Januar und Anfang Schuljahr erfolgen, in der ersten Klasse auch auf Ende November.[^21]
 
 <sup>2</sup> Für einen Wechsel in eine andere Abteilung gelten die Verfahren gemäss § 33 Abs. 2 und 3 sowie § 34 Abs. 2 und 3 sinngemäss.
 
@@ -600,15 +603,15 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 ###### § 44 Schulpflege (§ 42 VSG)
 
-<sup>1</sup> . . .[^21]
+<sup>1</sup> . . .[^22]
 
 <sup>2</sup> Die Schulpflege kann die Vorbereitung ihrer Geschäfte einer Schulleitung oder mehreren Schulleitungen gemeinsam, der Schulverwaltung, der Leitung Bildung oder einer anderen von ihr angestellten Person übertragen.[^4]
 
-###### § 45[^21]
+###### § 45[^22]
 
 ###### § 46 Schulkonferenz (§ 45 VSG)
 
-<sup>1</sup> Der Schulkonferenz gehören die Schulleitung und alle Lehrpersonen mit einem Beschäftigungsgrad von wenigstens 35% an der entsprechenden Schule an.[^22]
+<sup>1</sup> Der Schulkonferenz gehören die Schulleitung und alle Lehrpersonen mit einem Beschäftigungsgrad von wenigstens 35% an der entsprechenden Schule an.[^23]
 
 <sup>2</sup> Die Schulpflege regelt die Teilnahme und das Stimmrecht weiterer Mitarbeiterinnen und Mitarbeiter an den Sitzungen der Schulkonferenz.
 
@@ -618,10 +621,10 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 Die Qualitätssicherung erfolgt über
 
-- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^23] vom 1. Juli 2002,
+- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^24] vom 1. Juli 2002,
 - b. die schulinterne Qualitätssicherung,
 - c. die externe Beurteilung durch die Fachstelle für Schulbeurteilung,
-- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^24][^25].
+- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^25][^26].
 
 ###### § 48[^14] Schulinterne Qualitätssicherung
 
@@ -654,7 +657,7 @@ Die Qualitätssicherung erfolgt über
 
 <sup>2</sup> Die Beurteilungsteams werden so zusammengesetzt, dass die für die Beurteilung notwendigen Qualifikationen wie Erfahrung im Schulbereich, theoretisch-wissenschaftliche Kenntnisse und Evaluationserfahrung angemessen vertreten sind.
 
-###### § 51[^26] c. Berichterstattung
+###### § 51[^27] c. Berichterstattung
 
 <sup>1</sup> Die Fachstelle erstellt einen Bericht über die Ergebnisse der Schulbeurteilung. Dieser wird der Schule und der Schulpflege zugestellt.
 
@@ -668,7 +671,7 @@ Stellt die Fachstelle wesentliche Qualitätsmängel fest, informiert die Schulpf
 
 <sup>1</sup> Lehrpersonen, Schulleitung und Schulpflege arbeiten mit der Fachstelle für Schulbeurteilung zusammen. Sie halten sich insbesondere für Gespräche zur Verfügung und gewähren dem Beurteilungsteam die für die Beurteilung erforderliche Akteneinsicht.
 
-<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer Personen. Sie wird dabei von der Fachstelle unterstützt.[^26]
+<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer Personen. Sie wird dabei von der Fachstelle unterstützt.[^27]
 
 ## 5. Abschnitt: Stellung der Schülerinnen und Schüler sowie der Eltern
 
@@ -851,7 +854,7 @@ Nimmt eine Privatschule Schülerinnen und Schüler auf oder entlässt sie solche
 
 ###### § 76[^6] Aufhebung bisherigen Rechts
 
-Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^27] wird auf den 17. August 2008 aufgehoben.
+Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^28] wird auf den 17. August 2008 aufgehoben.
 
 ###### § 77 Inkrafttreten
 
@@ -897,12 +900,13 @@ Die Gemeinden setzen §§ 32 b–32 f für die von ihnen geführten Kinderhorte 
 [^18]: Aufgehoben durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
 [^19]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
 [^20]: Eingefügt durch RRB vom 12. Juni 2019 (OS 74, 343; ABl 2019-06-21). In Kraft seit 1. August 2019.
-[^21]: Aufgehoben durch RRB vom 21. Oktober 2020 (OS 75, 568; ABl 2020-10-30). In Kraft seit 1. Januar 2021.
-[^22]: Fassung gemäss RRB vom 18. März 2015 (OS 71, 77; ABl 2015-03-27). In Kraft seit 1. August 2017.
-[^23]: LS 410.1.
-[^24]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^25]: LS 412.311. Heute: Lehrpersonalverordnung.
-[^26]: Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft seit 1. August 2012.
-[^27]: LS 412.111.
-[^28]: SR 210.
-[^29]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
+[^21]: Fassung gemäss RRB vom 15. April 2026 (OS 81, 331; ABl 2026-04-30). In Kraft seit 1. August 2026.
+[^22]: Aufgehoben durch RRB vom 21. Oktober 2020 (OS 75, 568; ABl 2020-10-30). In Kraft seit 1. Januar 2021.
+[^23]: Fassung gemäss RRB vom 18. März 2015 (OS 71, 77; ABl 2015-03-27). In Kraft seit 1. August 2017.
+[^24]: LS 410.1.
+[^25]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^26]: LS 412.311. Heute: Lehrpersonalverordnung.
+[^27]: Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft seit 1. August 2012.
+[^28]: LS 412.111.
+[^29]: SR 210.
+[^30]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
