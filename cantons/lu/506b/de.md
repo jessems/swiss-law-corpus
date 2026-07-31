@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "506b"
 title: "Reglement über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen"
 lang: "de"
-version: "2023-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/506b/versions/4113/show_as_json"
+version: "2026-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/506b/versions/4825/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10022"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen \*
 
-vom 16.11.2004 (Stand 01.08.2023)
+vom 16.11.2004 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -95,7 +95,9 @@ beschliesst:
 
 ###### § 11
 
-<sup>1</sup> Zu den Ergänzungsprüfungen an der Maturitätsschule für Erwachsene werden Studierende zugelassen, welche den ganzen Lehrgang an der Maturitätsschule für Erwachsene absolviert haben.
+<sup>1</sup> Zu den Ergänzungsprüfungen an der Maturitätsschule für Erwachsene werden Studierende zugelassen, die den Lehrgang an der Maturitätsschule für Erwachsene vollständig absolviert haben. \*
+
+<sup>2</sup> Als vollständig absolviert gilt der Lehrgang, wenn mindestens 80 Prozent des Präsenzunterrichts und 80 Prozent der Unterrichtstunden in den einzelnen Fächern besucht wurden. Die Schulleitung kann in begründeten Fällen Ausnahmen bewilligen. \*
 
 # 5 Kosten und Rechtsmittel
 
@@ -138,6 +140,8 @@ G 2004 523
 | § 7 Abs. 3 | 04.04.2023 | 01.08.2023 | geändert | G 2023-032 |
 | § 7 Abs. 3, a. | 04.04.2023 | 01.08.2023 | eingefügt | G 2023-032 |
 | § 7 Abs. 3, b. | 04.04.2023 | 01.08.2023 | eingefügt | G 2023-032 |
+| § 11 Abs. 1 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
+| § 11 Abs. 2 | 31.03.2026 | 01.08.2026 | eingefügt | G 2026-016 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -160,6 +164,8 @@ G 2004 523
 | 04.04.2023 | 01.08.2023 | § 7 Abs. 3 | geändert | G 2023-032 |
 | 04.04.2023 | 01.08.2023 | § 7 Abs. 3, a. | eingefügt | G 2023-032 |
 | 04.04.2023 | 01.08.2023 | § 7 Abs. 3, b. | eingefügt | G 2023-032 |
+| 31.03.2026 | 01.08.2026 | § 11 Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 11 Abs. 2 | eingefügt | G 2026-016 |
 
 [^1]: SRL Nr. 430
 [^2]: SRL Nr. 501
