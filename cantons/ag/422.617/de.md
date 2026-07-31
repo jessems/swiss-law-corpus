@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.617"
 title: "Verordnung über das Landwirtschaftliche Zentrum Liebegg"
 lang: "de"
-version: "2025-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.617/versions/3848/show_as_json"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.617/versions/3981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1590"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Landwirtschaftliche Zentrum Liebegg
 
 (LZLV)
 
-Vom 23.05.2012 (Stand 01.09.2025)
+Vom 23.05.2012 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>3</sup> Die Geschäftsleitung des LZL besteht aus der Direktorin beziehungsweise dem Direktor, der Stellvertreterin beziehungsweise dem Stellvertreter sowie mindestens einem weiteren Mitglied.
 
-<sup>4</sup> Neben den sich aus der Personalgesetzgebung ergebenden Aufgaben und Kompetenzen obliegen der Geschäftsleitung die Führung des lokalen Qualitätsmanagements, die Organisation und Administration des gesamten Betriebs, die Regelung des Urlaubswesens der Lernenden sowie die Information und Kommunikation. \*
+<sup>4</sup> Neben den sich aus der Personalgesetzgebung ergebenden Aufgaben und Kompetenzen obliegen der Geschäftsleitung die Führung des lokalen Qualitätsmanagements, die Organisation und Administration des gesamten Betriebs, die Regelung des Verhaltens auf dem Schulareal und im Schulbetrieb, die Regelung des Absenzen- und Urlaubswesens der Lernenden sowie die Information und Kommunikation. \*
 
 <sup>5</sup> … \*
 
@@ -243,6 +243,7 @@ Grünenfelder
 | 13.03.2024 | 01.07.2024 | § 11 Abs. 3 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 11b | aufgehoben | 2024/04-03 |
 | 25.06.2025 | 01.09.2025 | § 3 Abs. 4 | geändert | 2025/05-09 |
+| 13.05.2026 | 01.08.2026 | § 3 Abs. 4 | geändert | 2026/05-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -257,6 +258,7 @@ Grünenfelder
 | § 3 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-05 |
 | § 3 Abs. 2 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-05 |
 | § 3 Abs. 4 | 25.06.2025 | 01.09.2025 | geändert | 2025/05-09 |
+| § 3 Abs. 4 | 13.05.2026 | 01.08.2026 | geändert | 2026/05-10 |
 | § 3 Abs. 5 | 20.03.2019 | 01.05.2019 | aufgehoben | 2019/2-05 |
 | § 6 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-05 |
 | § 6 Abs. 2 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-05 |
