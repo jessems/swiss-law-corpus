@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV C/1/3"
 title: "Reglement über die Weiterbildung der Lehrpersonen"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20C/1/3/versions/775/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20C/1/3/versions/2655/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7372"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV C/1/3
 
 Reglement über die Weiterbildung der Lehrpersonen
 
-Vom 26.01.2011 (Stand 01.08.2011)
+Vom 26.01.2011 (Stand 01.08.2026)
 
 Das Departement,
 
@@ -43,7 +43,7 @@ regelt:
 
 <sup>1</sup> Für die Weiterbildung ausserhalb des kantonalen Grundangebots sind gemäss Artikel 72 Absatz 3 des Bildungsgesetzes die Gemeinden zuständig.
 
-<sup>2</sup> Für die Lehrpersonen der Sonderschulen und der Sportschule sind die entsprechenden Aufsichtsinstanzen zuständig.
+<sup>2</sup> Für die Lehrpersonen der Sonderschulen und der Sportschule sind die entsprechenden Schulleitungen zuständig. \*
 
 ###### Art. 5 Umfang
 
@@ -80,11 +80,13 @@ SBE XII/1 13
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 26.01.2011 | 01.08.2011 | Erlass | Erstfassung | SBE XII/1 13 |
+| 24.06.2026 | 01.08.2026 | Art. 4 Abs. 2 | geändert | SBE 2026 27 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.01.2011 | 01.08.2011 | Erstfassung | SBE XII/1 13 |
+| Art. 4 Abs. 2 | 24.06.2026 | 01.08.2026 | geändert | SBE 2026 27 |
 
 [^1]: GS IV B/1/3
