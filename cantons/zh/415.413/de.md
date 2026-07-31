@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.413"
 title: "Verordnung über die Promotion zur Doktorin / zum Doktor der Rechtswissenschaft (Dr. iur.) an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2018-03-01"
-source: "https://zh.odat.ch/cc/415.413-100.html"
+version: "2026-08-01"
+source: "https://zh.odat.ch/cc/415.413-134.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22807"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,23 +26,19 @@ Der Universitätsrat beschliesst:
 
 <sup>2</sup> Besondere Regelungen aus Vereinbarungen mit anderen Fakultäten bleiben vorbehalten.
 
-###### § 2 Ergänzende Bestimmungen
+###### § 2[^2] Ergänzende Bestimmungen
 
-<sup>1</sup> Die nähere Ausgestaltung der Doktoratsprogramme gemäss § 4 Abs. 2 erfolgt in den hierzu erlassenen Doktoratsordnungen.
+<sup>1</sup> Die nähere Ausgestaltung des Doktorats erfolgt in der hierzu erlassenen Doktoratsordnung.
 
-<sup>2</sup> Für Fragen, die in dieser Promotionsverordnung und in den Doktoratsordnungen nicht geregelt sind, gilt die Rahmenordnung für das Studium in den Bachelor- und Master-Studiengängen an der Rechtswissenschaftlichen Fakultät der Universität Zürich sowie die Studienordnung Master of Law sinngemäss.
+<sup>2</sup> Für Fragen, die in dieser Promotionsverordnung und in der Doktoratsordnung nicht geregelt sind, gelten die Rahmenverordnung über den Bachelor- und den Masterstudiengang an der Rechtswissenschaftlichen Fakultät der Universität Zürich (RVO RWF)[^3] sowie die Studienordnung für den Bachelor- und den Masterstudiengang sowie die Minor-Studienprogramme und die besonderen Programme an der Rechtswissenschaftlichen Fakultät der Universität Zürich (StudO RWF) sinngemäss.
 
-<sup>3</sup> Über Fragen, die auch dort nicht geregelt sind, beschliesst die Fakultätsversammlung.
+<sup>3</sup> Über Fragen, die auch dort nicht geregelt sind, entscheidet der Fakultätsvorstand.
 
-<sup>4</sup> Die Dekanin oder der Dekan entscheidet im Einzelfall.
+###### § 3[^2] Informationspflicht
 
-###### § 3 Mitteilungen
+<sup>1</sup> Alle studienrelevanten Informationen werden in geeigneter Weise bekannt gegeben und sind verbindlich.
 
-<sup>1</sup> Auf der Website der Rechtswissenschaftlichen Fakultät werden für jedes Semester das kommentierte Vorlesungsverzeichnis (Web VVZ) sowie für das Doktorat wesentliche Mitteilungen publiziert.
-
-<sup>2</sup> Informationen, welche das Doktorat betreffen, werden den Doktorierenden zudem über ein persönliches UniAccess-Konto zugesandt, welches mit der Immatrikulation eröffnet wird. Die Informationen gelten als zugegangen, sobald sie von der UniAccess-Mailbox abrufbar sind.
-
-<sup>3</sup> Die Einwendung, dass jemand den Inhalt einer zugestellten E-Mail beziehungsweise des vom Dekanat bezeichneten Publikationsorgans oder der gültigen Merkblätter nicht gekannt habe, ist ausgeschlossen.
+<sup>2</sup> Die Studienanwärterinnen und Studienanwärter sowie die Doktorierenden sind verpflichtet, sich über sämtliche relevanten Belange, geltenden Erlasse und Fristen selbstständig zu informieren.
 
 ## 2. Abschnitt: Arten, Aufbau und Ziele des Doktorats
 
@@ -55,27 +51,29 @@ Der Universitätsrat beschliesst:
 - a. dem Doktoratsprogramm der Rechtswissenschaftlichen Fakultät (RWF) und
 - b. den fakultätsübergreifenden Doktoratsprogrammen.
 
-###### § 5 Aufbau des Doktorats
+###### § 5[^2] Aufbau des Doktorats
 
 <sup>1</sup> Das allgemeine Doktorat umfasst:
 
-- a. das Verfassen einer Dissertation gemäss § 18,
-- b. den Besuch von mindestens zwei Kolloquien gemäss § 24 im Umfang von mindestens 12 Kreditpunkten.
+- a. das Verfassen einer Dissertation gemäss § 17 b,
+- b. den Besuch von mindestens zwei Kolloquien gemäss § 24 im Umfang von mindestens 12 ECTS Credits,
+- c. die Verteidigung.
 
 <sup>2</sup> Die Doktoratsprogramme umfassen:
 
-- a. das Verfassen einer Dissertation gemäss § 18,
-- b. Module gemäss § 23 im Umfang von mindestens 30 Kreditpunkten.
+- a. das Verfassen einer Dissertation gemäss § 17 b,
+- b. Kolloquien sowie weitere Module gemäss §§ 24 und 25 im Umfang von mindestens 30 ECTS Credits,
+- c. die Verteidigung.
 
-<sup>3</sup> Für die fakultätsübergreifenden Doktoratsprogramme können die Doktoratsordnungen weitere Anforderungen vorsehen.
+<sup>3</sup> Für die fakultätsübergreifenden Doktoratsprogramme kann die Doktoratsordnung weitere Anforderungen vorsehen.
 
-###### § 6 Ziele des Doktorats
+###### § 6[^2] Ziele des Doktorats
 
-<sup>1</sup> Die Dissertation soll einen selbstständigen Beitrag zur Forschung leisten.
+<sup>1</sup> Ziel des Doktorats ist die Befähigung zur selbstständigen wissenschaftlichen Forschung.
 
 <sup>2</sup> Das Doktoratsprogramm RWF zielt darüber hinaus auf die Vermittlung der Kompetenzen für eine Tätigkeit in Forschung und Lehre. Dabei sollen im Hinblick auf eine allfällige akademische Karriere auch didaktische Kompetenzen vermittelt und gefördert werden.
 
-<sup>3</sup> Die Ziele der fakultätsübergreifenden Doktoratsprogramme werden in den jeweiligen Doktoratsordnungen festgelegt.
+<sup>3</sup> Die weiteren Ziele der fakultätsübergreifenden Doktoratsprogramme werden in der Doktoratsordnung festgelegt.
 
 ## 3. Abschnitt: Organisation und Durchführung
 
@@ -89,55 +87,58 @@ Die Organisation und Durchführung des allgemeinen Doktorats erfolgt durch die F
 
 <sup>2</sup> Für das Aufnahmeverfahren setzt der Fakultätsvorstand eine Aufnahmekommission ein.
 
-<sup>3</sup> Für jede Doktorierende und jeden Doktorierenden ist nach Massgabe der Doktoratsordnung eine Promotionskommission zu bestimmen, welche die angemessene Betreuung der oder des Doktorierenden sicherstellt.
+<sup>3</sup> Für jede Doktorierende und jeden Doktorierenden ist nach Massgabe der Doktoratsordnung eine Promotionskommission zu bestimmen, welche die angemessene Betreuung der oder des Doktorierenden sicherstellt. Der Promotionskommission gehören mindestens die Erstbetreuerin oder der Erstbetreuer sowie die Zweitbetreuerin oder der Zweitbetreuer an.[^2]
 
-###### § 9 Fakultätsübergreifende Doktoratsprogramme
+###### § 9[^2] Fakultätsübergreifende Doktoratsprogramme
 
 <sup>1</sup> Die an einem fakultätsübergreifenden Doktoratsprogramm beteiligten Fakultäten bestimmen ein gemeinsames Organ, welchem mindestens je ein Mitglied der beteiligten Fakultäten angehört und das den interfakultären Kontakt sicherstellt.
 
-<sup>2</sup> Es können weitere Organe, insbesondere eine fakultäre Doktoratskommission sowie eine Koordinationsstelle, geschaffen werden, welche für die Planung, Umsetzung und Koordination des Doktoratsprogramms sowie für die Betreuung der Doktorierenden der Rechtswissenschaftlichen Fakultät zuständig sind.
+<sup>2</sup> Es können weitere Organe geschaffen werden, insbesondere:
 
-<sup>3</sup> Die nähere Ausgestaltung der Organisation, des Doktoratsprogramms sowie der zu erbringenden Leistungsnachweise regelt die jeweilige Doktoratsordnung.
+- a. eine fakultäre Doktoratskommission sowie eine Koordinationsstelle, welche für die Planung, Umsetzung und Koordination des Doktoratsprogramms zuständig sind,
+- b. eine Promotionskommission, deren Aufgaben in der Doktoratsordnung festgehalten werden.
+
+<sup>3</sup> Die nähere Ausgestaltung der Organisation, des Doktoratsprogramms sowie der zu erbringenden Leistungsnachweise regelt die Doktoratsordnung.
 
 # 2. Teil: Zulassung zum Doktorat
 
 ## 1. Abschnitt: Zulassung zum allgemeinen Doktorat
 
-###### § 10 Absolventinnen und Absolventen der Universität Zürich
+###### § 10 Absolventinnen und Absolventen der Rechtswissenschaftlichen Fakultät der Universität Zürich
 
 <sup>1</sup> Einen Anspruch auf Zulassung hat, wer den akademischen Grad eines Master of Law oder eines Lizenziats der Rechtswissenschaft der Universität Zürich mit dem Prädikat summa cum laude oder magna cum laude erlangt hat.
 
-<sup>2</sup> Wer das in Absatz 1 genannte Prädikat nicht erreicht, wird zum Doktorat zugelassen, wenn sich ein Fakultätsmitglied bereit erklärt, die Betreuung zu übernehmen.
+<sup>2</sup> Wer das in Abs. 1 genannte Prädikat nicht erreicht, wird zum Doktorat zugelassen, wenn sich eine Erstbetreuerin oder ein Erstbetreuer und eine Zweitbetreuerin oder ein Zweitbetreuer bereit erklären, die Betreuung zu übernehmen.[^2]
 
-###### § 11 Absolventinnen und Absolventen anderer Schweizer Universitäten
+###### § 11[^2] Absolventinnen und Absolventen anderer Schweizer Universitäten
 
-Personen, die den akademischen Grad eines Master of Law oder eines Lizenziats der Rechtswissenschaft einer anderen Schweizer Universität erlangt haben, werden zugelassen, wenn sich ein Fakultätsmitglied bereit erklärt, die Betreuung zu übernehmen.
+Absolventinnen und Absolventen, die den akademischen Grad eines Master of Law oder eines Lizenziats der Rechtswissenschaft einer anderen schweizerischen universitären Hochschule erlangt haben, werden zugelassen, wenn sich eine Erstbetreuerin oder ein Erstbetreuer sowie eine Zweitbetreuerin oder ein Zweitbetreuer bereit erklären, die Betreuung zu übernehmen.
 
-###### § 12 Absolventinnen und Absolventen ausländischer Rechtsfakultäten
+###### § 12[^2] Absolventinnen und Absolventen ausländischer Rechtsfakultäten
 
-<sup>1</sup> Absolventinnen und Absolventen, die den akademischen Grad eines Master of Law oder einen als gleichwertig anerkannten Abschluss gemäss § 41 lit. b der Verordnung über die Zulassung zum Studium an der Universität Zürich einer ausländischen Rechtsfakultät erlangt haben, werden zugelassen, wenn sich ein Fakultätsmitglied bereit erklärt, die Betreuung zu übernehmen.
+<sup>1</sup> Absolventinnen und Absolventen, die den akademischen Grad eines Master of Law oder einen gleichwertigen Abschluss einer staatlich anerkannten ausländischen universitären Hochschule erlangt haben, werden zugelassen, wenn sich eine Erstbetreuerin oder ein Erstbetreuer sowie eine Zweitbetreuerin oder ein Zweitbetreuer bereit erklären, die Betreuung zu übernehmen.
 
-<sup>2</sup> Die Zulassung kann an Bedingungen oder Auflagen geknüpft werden.
+<sup>2</sup> ..[^4]
 
-<sup>3</sup> Über die Zulassung entscheidet die Dekanin oder der Dekan.
+<sup>3</sup> Über die Zulassung entscheidet die Fakultätsversammlung. Sie kann diese Kompetenz delegieren.
 
-###### § 13 Zulassung bei fachfremden Abschlüssen
+###### § 13[^2] Zulassung bei fachfremden Abschlüssen
 
-<sup>1</sup> Die Zulassung mit einem fachfremden universitären Masterabschluss, welcher von der Universität Zürich anerkannt wird, oder einer als gleichwertig anerkannten universitären Vorbildung ist im Einzelfall möglich. §§ 10–12 gelten sinngemäss. Es besteht kein Rechtsanspruch auf Zulassung.
+<sup>1</sup> Die Zulassung von Absolventinnen und Absolventen mit einem fachfremden anerkannten universitären Masterabschluss oder einem gleichwertigen Abschluss einer staatlich anerkannten universitären Hochschule ist im Einzelfall möglich. §§ 10–12 gelten sinngemäss. Es besteht kein Rechtsanspruch auf Zulassung.
 
-<sup>2</sup> Die Zulassung kann an Bedingungen oder Auflagen geknüpft werden.
+<sup>2</sup> ..[^4]
 
-<sup>3</sup> Über die Zulassung entscheidet die Dekanin oder der Dekan.
+<sup>3</sup> Über die Zulassung entscheidet die Fakultätsversammlung. Sie kann diese Kompetenz delegieren.
 
-<sup>4</sup> Weiterbildungsabschlüsse der Stufe Master of Advanced Studies und gleichwertiger Lehrgänge berechtigen nicht zur Zulassung zum Doktorat. Sie können jedoch beim Zulassungsentscheid berücksichtigt werden, sofern die Weiterbildung im Bereich der Rechtswissenschaft erfolgreich absolviert wurde.
+<sup>4</sup> Weiterbildungsabschlüsse der Stufe Master of Advanced Studies und gleichwertiger Studiengänge berechtigen nicht zur Zulassung zum Doktorat. Sie können jedoch beim Zulassungsentscheid berücksichtigt werden, sofern die Weiterbildung im Bereich der Rechtswissenschaft erfolgreich absolviert wurde.
 
-###### § 14 Verweigerung der Zulassung
+###### § 14[^2] Verweigerung der Zulassung
 
-Wer an der Rechtswissenschaftlichen Fakultät der Universität Zürich oder an einer anderen Rechtsfakultät wegen Nichtbestehens von Prüfungen oder Nichteinhaltung von Prüfungsfristen endgültig abgewiesen worden ist, wird zum Doktorat nicht zugelassen.
+Wer an der Rechtswissenschaftlichen Fakultät der Universität Zürich oder an einer anderen Rechtsfakultät endgültig abgewiesen worden ist, wird, unter Vorbehalt von § 32 Abs. 3, zum Doktorat nicht zugelassen.
 
-###### § 15 Anmeldung
+###### § 15[^2] Bewerbung
 
-Die Anmeldung richtet sich nach der Verordnung über die Zulassung zum Studium an der Universität Zürich[^2].
+Die Bewerbung richtet sich nach der Verordnung über die Zulassung zum Studium an der Universität Zürich[^5].
 
 ## 2. Abschnitt: Zulassung zu den Doktoratsprogrammen
 
@@ -145,49 +146,87 @@ Die Anmeldung richtet sich nach der Verordnung über die Zulassung zum Studium a
 
 <sup>1</sup> Die Bestimmungen über die Zulassung zum allgemeinen Doktorat gelten sinngemäss. Es besteht jedoch kein Anspruch auf Zulassung.
 
-<sup>2</sup> Es können Zulassungsbeschränkungen sowie Bedingungen und Auflagen vorgesehen werden.
+<sup>2</sup> In der Doktoratsordnung können zusätzliche Zulassungsvoraussetzungen vorgesehen werden.[^2]
 
-###### § 17 Anmeldung
+###### § 17[^2] Bewerbung
 
-<sup>1</sup> Die Anmeldung richtet sich nach der Verordnung über die Zulassung zum Studium an der Universität Zürich[^2] und erfordert den Nachweis über die Aufnahme in ein Doktoratsprogramm.
+<sup>1</sup> Die Bewerbung richtet sich nach der Verordnung über die Zulassung zum Studium an der Universität Zürich und erfordert den Nachweis über die Aufnahme in ein Doktoratsprogramm.
 
-<sup>2</sup> Das Aufnahmeverfahren wird in der jeweiligen Doktoratsordnung geregelt.
+<sup>2</sup> Das Aufnahmeverfahren wird in der Doktoratsordnung geregelt.
 
-# 3. Teil: Dissertation
+## 3. Abschnitt: Bedingungen und Auflagen[^2]
 
-###### § 18 Inhalt der Dissertation
+###### § 17a[^6] Bedingungen und Auflagen
 
-<sup>1</sup> Die Dissertation ist in Form einer Monografie zu verfassen. Kommentare werden nicht als Dissertation anerkannt. Im Übrigen gilt § 6 Abs. 1
+Die Zulassung kann an Bedingungen oder Auflagen geknüpft werden.
 
-<sup>2</sup> In begründeten Fällen kann auch eine bereits veröffentlichte Arbeit als Dissertation abgenommen werden; das gilt nicht für eine Arbeit, die bereits an einer anderen schweizerischen oder ausländischen Universität zum Zweck der Erlangung eines akademischen Grades eingereicht worden ist.
+###### § 17b[^6] Dissertationsleistung
 
-###### § 19 Sprache der Dissertation
+Die Dissertation ist eine eigenständige wissenschaftliche Forschungsleistung, die vertiefte Fachkenntnisse und methodische Kompetenz nachweist.
 
-Die Dissertation ist in deutscher Sprache zu verfassen. Die hauptverantwortliche Betreuungsperson kann die Abfassung in französischer, italienischer oder englischer Sprache bewilligen, die Fakultätsversammlung die Abfassung in einer anderen Sprache.
+###### § 18[^2] Form der Dissertation
 
-###### § 20 Unlauteres Verhalten
+<sup>1</sup> Die Dissertation ist in Form einer Monografie oder einer kumulativen Dissertation zu verfassen. Kommentare werden nicht als Dissertation anerkannt.
 
-<sup>1</sup> Mit der Einreichung der Dissertation bestätigt die oder der Doktorierende, dass sie oder er die Arbeit selbstständig verfasst hat. Die mehr oder weniger wörtliche Übernahme von Texten aus Schriften anderer Autorinnen oder Autoren ohne Quellenangabe (Plagiat) ist unzulässig. Solche Dissertationen werden als ungenügend abgewiesen.
+<sup>1bis</sup> Ein Wechsel von der Monografie zur kumulativen Dissertation und umgekehrt bedarf der Anpassung der Doktoratsvereinbarung. Die Vorgaben gemäss §§ 18 a und 22 a bleiben unberührt. Ein mehrfacher Wechsel ist nicht möglich.
 
-<sup>2</sup> Disziplinarische Massnahmen wegen unlauterem Verhalten bleiben vorbehalten.
+<sup>2</sup> In begründeten Fällen kann auch eine bereits veröffentlichte Monografie als Dissertation abgenommen werden; das gilt nicht für eine Arbeit, die bereits an einer anderen schweizerischen oder ausländischen universitären Hochschule zum Zweck der Erlangung eines akademischen Grades eingereicht worden ist.
 
-###### § 21 Betreuung der Doktorierenden
+<sup>2bis</sup> Eine Masterarbeit kann die Grundlage für eine Dissertation bilden. Die Doktoratsordnung regelt die Einzelheiten.
 
-<sup>1</sup> Zur hauptverantwortlichen Betreuung von Doktorierenden sind die Professorinnen und Professoren, die Emeritae und Emeriti sowie die Privatdozentinnen und -dozenten der Rechtswissenschaftlichen Fakultät berechtigt.
+###### § 18a[^6] Kumulative Dissertation
 
-<sup>2</sup> Wird die Dissertation durch eine Privatdozentin oder einen Privatdozenten betreut, wirkt stets ein Fakultätsmitglied als weitere Betreuungsperson mit.
+<sup>1</sup> Die kumulative Dissertation muss ein übergeordnetes Forschungsthema aufweisen und einen inneren Zusammenhang zwischen den Aufsätzen herstellen.
 
-<sup>3</sup> Beim allgemeinen Doktorat gilt der Grundsatz der Einzelbetreuung. Auf Antrag des oder der Doktorierenden und mit Zustimmung der hauptverantwortlichen Betreuungsperson wird eine weitere Betreuungsperson beigezogen. Der Antrag muss beim Dekanat eingereicht werden.
+<sup>2</sup> Sie besteht aus mindestens vier Aufsätzen, die in renommierten nationalen oder internationalen Fachzeitschriften oder vergleichbaren Publikationsorganen veröffentlicht oder zumindest zur Veröffentlichung angenommen sein müssen.
 
-<sup>4</sup> Wird die Dissertation im Rahmen eines Doktoratsprogramms verfasst, ist sie in jedem Fall von mindestens einer weiteren Person mitzubetreuen. Die hauptverantwortliche Betreuungsperson muss ein Mitglied der Rechtswissenschaftlichen Fakultät sein.
+<sup>3</sup> Abschliessend hat ein separates Dokument insbesondere die Erkenntnisse der einzelnen Aufsätze in das übergeordnete Forschungsthema einzuordnen, den inneren Zusammenhang zwischen den Aufsätzen herzustellen, ihre theoretische und praktische Relevanz herauszuarbeiten und ihre Verortung innerhalb des Fachs deutlich werden zu lassen.
 
-###### § 22 Doktoratsvereinbarung
+<sup>4</sup> Die Mehrheit der Aufsätze muss während des Doktoratsstudiums verfasst werden und den Hauptteil der Dissertation ausmachen.
+
+<sup>5</sup> Mindestens zwei Aufsätze müssen in Alleinautorschaft verfasst werden und den Hauptteil der Dissertation ausmachen. Bei den übrigen Aufsätzen ist Co-Autorschaft gestattet, wobei der Anteil der oder des Doktorierenden massgeblich sein muss.
+
+<sup>6</sup> Wenn mindestens ein vorgesehenes Publikationsorgan Alleinautorschaft nicht vorsieht, müssen insgesamt mindestens drei Aufsätze jeweils in Alleinautorschaft beziehungsweise Hauptautorschaft verfasst werden. Im Übrigen ist Co-Autorschaft gestattet, wobei der Anteil der oder des Doktorierenden massgeblich sein muss. Sofern zwei Aufsätze in Alleinautorschaft verfasst werden, gilt Abs. 5.
+
+<sup>7</sup> Hauptautorschaft und Co-Autorschaften sowie die erbrachte Eigenleistung müssen erkenn- und nachweisbar sein. Falls diese nicht direkt aus den einzelnen Aufsätzen hervorgehen, muss der Nachweis im Dokument gemäss Abs. 3 erfolgen.
+
+<sup>8</sup> Die Doktoratsordnung regelt die Einzelheiten. Sie kann weitere Vorgaben, insbesondere zu Mindestumfang der einzelnen Teile der Dissertation, zusätzlichen Validierungsmethoden der Aufsätze sowie zeitliche Beschränkungen enthalten.
+
+###### § 19[^2] Sprache der Dissertation
+
+Die Dissertation ist in deutscher Sprache zu verfassen. In der Doktoratsvereinbarung kann die Abfassung in französischer, italienischer oder englischer Sprache vereinbart werden. Die Fakultätsversammlung kann die Abfassung in einer anderen Sprache bewilligen.
+
+###### § 20[^4]
+
+###### § 21[^2] Betreuung der Doktorierenden
+
+<sup>1</sup> Es gilt der Grundsatz der Doppelbetreuung.
+
+<sup>2</sup> Zur hauptverantwortlichen Betreuung (Erstbetreuerin oder Erstbetreuer) von Doktorierenden sind die Professorinnen und Professoren, die Emeritae und Emeriti sowie die Privatdozentinnen und -dozenten der Rechtswissenschaftlichen Fakultät berechtigt.
+
+<sup>3</sup> Als Zweitbetreuerin oder Zweitbetreuer können auch Professorinnen und Professoren, Emeritae und Emeriti sowie Privatdozentinnen und -dozenten anderer Fakultäten oder Hochschulen wirken.
+
+<sup>4</sup> Die Doktoratsordnung kann für die Doktoratsprogramme Ausnahmen von Abs. 3 vorsehen.
+
+<sup>5</sup> Ist die Erstbetreuerin oder der Erstbetreuer eine Privatdozentin oder ein Privatdozent, muss die Zweitbetreuerin oder der Zweitbetreuer ein Fakultätsmitglied der Rechtswissenschaftlichen Fakultät sein.
+
+<sup>6</sup> Die Doktoratsordnung kann bei den Doktoratsprogrammen zusätzliche Betreuungspersonen vorsehen.
+
+###### § 22[^2] Doktoratsvereinbarung
 
 <sup>1</sup> Die Betreuungspersonen beziehungsweise die Promotionskommission und die oder der Doktorierende einigen sich in einer schriftlichen Vereinbarung im Sinne eines Hilfs- und Orientierungsinstruments über die Ziele, den Ablauf, die Zeitspanne, Art und Umfang der Betreuung sowie die weiteren Rahmenbedingungen des Doktorats.
 
-<sup>2</sup> Die Doktoratsvereinbarung gibt zudem Auskunft über die Modulwahl, die Anforderungen an die zu erbringenden Leistungsnachweise sowie die Anzahl Kreditpunkte, welche dafür vergeben werden.
+<sup>2</sup> Die Doktoratsvereinbarung hält zudem die Modulwahl, die Anforderungen an die zu erbringenden Leistungsnachweise sowie die Anzahl ECTS Credits, welche dafür vergeben werden, fest.
+
+<sup>2bis</sup> Bei einer kumulativen Dissertation ist der Forschungsplan Bestandteil der Doktoratsvereinbarung.
 
 <sup>3</sup> Die Doktoratsvereinbarung kann an veränderte Umstände angepasst werden.
+
+###### § 22a[^6] Forschungsplan bei kumulativer Dissertation
+
+<sup>1</sup> Der Forschungsplan beschreibt das übergeordnete Forschungsthema, das Forschungsziel, die Forschungsfragen sowie die Forschungsmethoden.
+
+<sup>2</sup> Er legt die geplante Anzahl und Art der Aufsätze, die anvisierten Publikationsorte und -arten sowie den inneren Zusammenhang der Aufsätze dar.
 
 # 4. Teil: Curriculum der Doktoratsprogramme
 
@@ -200,11 +239,13 @@ Die Doktoratsprogramme sind modular aufgebaut und umfassen:
 - a. Module in Form von Kolloquien,
 - b. weitere Module.
 
-###### § 24 Kolloquien
+###### § 24[^2] Kolloquien
 
-<sup>1</sup> Die Kolloquien dienen der wissenschaftlichen Auseinandersetzung mit der Dissertation.
+<sup>1</sup> Die Kolloquien dienen der Vertiefung und Erweiterung der rechtswissenschaftlichen Methodenkompetenz oder der wissenschaftlichen Auseinandersetzung mit der Dissertation. Mit Einverständnis der Erstbetreuerin oder des Erstbetreuers können auch andere akademische Leistungen als Kolloquium angerechnet werden.
 
-<sup>2</sup> Jede Fachgruppe gewährleistet, dass die Doktorierenden, welche von einem ihrer Mitglieder oder einer ihrem Fachbereich zugewiesenen Person betreut werden, wenigstens einmal jährlich ein Kolloquium besuchen können. Kolloquien können von mehreren Mitgliedern der Fachgruppe gemeinsam oder von einem Mitglied allein durchgeführt werden.
+<sup>1bis</sup> Die Fakultät gewährleistet, dass die Doktorierenden wenigstens einmal jährlich ein Kolloquium zur Vertiefung und Erweiterung der rechtswissenschaftlichen Methodenkompetenz besuchen können.
+
+<sup>2</sup> Jede Fachgruppe gewährleistet, dass die Doktorierenden, welche von einem ihrer Mitglieder oder einer ihrem Fachbereich zugewiesenen Person betreut werden, wenigstens einmal jährlich ein Kolloquium zur wissenschaftlichen Auseinandersetzung mit ihrer Dissertation besuchen können. Kolloquien können von mehreren Mitgliedern der Fachgruppe gemeinsam oder von einem Mitglied allein durchgeführt werden.
 
 <sup>3</sup> Die fakultätsübergreifenden Doktoratsprogramme können eigene Kolloquien vorsehen.
 
@@ -222,55 +263,116 @@ Die weiteren Module bestehen insbesondere aus Lehrveranstaltungen, Tagungen, Kol
 
 <sup>3</sup> Ein Leistungsnachweis kann ausnahmsweise gemeinschaftlich erbracht werden, sofern es sachlich geboten und der Beitrag jedes einzelnen Doktorierenden klar erkennbar ist.
 
-###### § 27 Bewertung der Leistungsnachweise
+###### § 27[^2] Bewertung von Leistungsnachweisen
 
-<sup>1</sup> Bestandene Leistungsnachweise werden mit «bestanden (pass)», nicht bestandene mit «nicht bestanden (fail)» bewertet.
+<sup>1</sup> Bestandene Leistungsnachweise werden mit «bestanden», nicht bestandene mit «nicht bestanden» bewertet.
 
-<sup>2</sup> Für bestandene Leistungsnachweise werden die in den Doktoratsordnungen vorgesehenen Kreditpunkte vergeben.
+<sup>2</sup> Für bestandene Leistungsnachweise werden die in der Doktoratsordnung vorgesehenen ECTS Credits vergeben.
 
-<sup>3</sup> Für die Bewertung der Leistungsnachweise ist, wenn nichts anderes vereinbart wird, die für das Modul verantwortliche Person zuständig, ausnahmsweise die hauptverantwortliche Betreuungsperson.
+<sup>3</sup> Für die Bewertung der Leistungsnachweise ist, wenn nichts anderes vereinbart wird, die für das Modul verantwortliche Person zuständig, ausnahmsweise die Erstbetreuerin oder der Erstbetreuer.
 
-###### § 28 Wiederholungsregeln
+###### § 28[^2] Wiederholungsregeln
 
-Etwaige Wiederholungsregeln werden in den Doktoratsordnungen aufgenommen.
+Etwaige Wiederholungsregeln werden in der Doktoratsordnung aufgenommen.
 
-###### § 29 Anrechnung von Leistungen und Kreditpunkten
+###### § 29[^2] Anerkennung und Anrechnung von Leistungen und ECTS Credits
 
-Die Anrechnung von Leistungen und Kreditpunkten regeln die Doktoratsordnungen.
+Die Anerkennung und Anrechnung von Leistungen und ECTS Credits regelt die Doktoratsordnung.
 
-###### § 30 Unlauteres Verhalten
+# 5. Teil: Unlauteres Verhalten[^2]
 
-Werden anlässlich der Erbringung eines Leistungsnachweises unerlaubte Hilfsmittel mitgenommen oder verwendet oder werden sonstige Unredlichkeiten begangen, so wird der betroffene Leistungsnachweis als nicht bestanden erklärt. Im Übrigen gelten die Bestimmungen von § 20 sinngemäss.
+###### § 30[^2] Unlauteres Verhalten
 
-# 5. Teil: Abschluss des Doktorats
+<sup>1</sup> Mit der Einreichung der Dissertation bestätigt die oder der Doktorierende, dass sie oder er die Arbeit selbstständig und nach Massgabe der Verordnung über den Umgang mit wissenschaftlichem Fehlverhalten an der Universität Zürich (Integritätsverordnung) verfasst hat.
 
-###### § 31 Promotionsantrag
+<sup>2</sup> Auf unlauteres Verhalten bei der Erbringung von Leistungsnachweisen sind die entsprechenden Bestimmungen der RVO RWF sinngemäss anwendbar.
+
+# 6. Teil: Abschluss des Doktorats[^6]
+
+###### § 31[^2] Promotionsantrag
 
 <sup>1</sup> Die Einreichung des Promotionsantrages setzt die Immatrikulation im betreffenden Semester voraus.
 
-<sup>2</sup> Sind alle Bedingungen gemäss der Promotionsverordnung sowie der Doktoratsordnung erfüllt, kann der Promotionsantrag beim Dekanat mit folgenden Unterlagen eingereicht werden:
+<sup>2</sup> Sind alle Bedingungen gemäss der vorliegenden Promotionsverordnung sowie der Doktoratsordnung erfüllt, kann der Promotionsantrag eingereicht werden. Die einzureichenden Unterlagen werden in der Doktoratsordnung festgelegt.
 
-- a. Anmeldeformular,
-- b. Lebenslauf,
-- c. Nachweis der Immatrikulation als Doktorierende oder Doktorierender an der Universität Zürich gemäss der Verordnung über die Zulassung zum Studium an der Universität Zürich,
-- d. Nachweis über die erfolgreich erworbenen Kreditpunkte gemäss Doktoratsprogramm,
-- e. Nachweis, dass allfällige Auflagen erfüllt sind.
+<sup>3</sup> Gleichzeitig ist die Dissertation an die Erstbetreuerin oder den Erstbetreuer zu übergeben.
 
-<sup>3</sup> Gleichzeitig ist die Dissertation an die hauptverantwortliche Betreuungsperson zu übergeben.
+<sup>4</sup> Die Fakultät stellt die Dissertation unverzüglich allen für den Entscheid gemäss § 32 stimmberechtigten Mitgliedern der Fakultätsversammlung auf geeignete Weise zur Einsicht zur Verfügung.
 
-###### § 32 Abnahme der Dissertation
+###### § 31a[^6] Gutachten
 
-<sup>1</sup> Die Abnahme der Dissertation erfolgt durch die Fakultätsversammlung gestützt auf das Gutachten der hauptverantwortlichen Betreuungsperson gemäss § 21 sowie ein Zweitgutachten.
+<sup>1</sup> Es werden ein Erst- und ein Zweitgutachten erstellt.
 
-<sup>2</sup> Der Fakultätsvorstand bestimmt auf Vorschlag der oder des Doktorierenden sowie der hauptverantwortlichen Betreuungsperson den Zweitgutachter oder die Zweitgutachterin in der Regel aus dem Kreis der Fakultät; in besonderen Fällen können auch fakultätsexterne Personen beigezogen werden.
+<sup>2</sup> Die Erstbetreuerin oder der Erstbetreuer erstellt das Erstgutachten.
 
-<sup>3</sup> Besteht gestützt auf § 21 eine Mehrfachbetreuung, so sind grundsätzlich die weiteren Betreuungspersonen bei der Auswahl der Zweitgutachterin oder des Zweitgutachters zu berücksichtigen.
+<sup>3</sup> Der Fakultätsvorstand bestimmt auf Vorschlag des oder der Doktorierenden sowie der Erstbetreuerin oder des Erstbetreuers die Zweitgutachterin oder den Zweitgutachter:
 
-<sup>4</sup> Die Ablieferung der Gutachten zuhanden der Fakultätsversammlung erfolgt in der Regel innert sechs Monaten nach Einreichung des Promotionsantrages.
+- a. Grundsätzlich wird die Zweitbetreuerin oder der Zweitbetreuer als Zweitgutachterin oder Zweitgutachter bestimmt.
+- b. Ist dies nicht möglich, wird eine Person aus dem Kreis der Fakultät bestimmt. In besonderen Fällen können auch fakultätsexterne Personen beigezogen werden.
 
-<sup>5</sup> Wird die Dissertation nicht abgenommen, kann sie nicht noch einmal eingereicht werden.
+<sup>4</sup> Der Fakultätsvorstand kann die in Abs. 3 genannte Kompetenz an das Studiendekanat delegieren.
 
-###### § 33[^3] Prädikate
+<sup>5</sup> Ein allfälliges Peer-Review sowie weitere Validierungsverfahren gemäss § 18 a Abs. 8 sind für die Gutachterinnen und Gutachter nicht bindend.
+
+<sup>6</sup> Die Erstellung der Gutachten erfolgt in der Regel innert sechs Monaten nach Einreichung des Promotionsantrages.
+
+<sup>7</sup> Die Fakultät stellt die Gutachten unverzüglich allen für den Entscheid gemäss § 32 stimmberechtigten Mitgliedern der Fakultätsversammlung auf geeignete Weise zur Einsicht zur Verfügung.
+
+###### § 31b[^6] Verteidigung
+
+<sup>1</sup> Ein positives Erst- und Zweitgutachten sind Voraussetzung für die Verteidigung.
+
+<sup>2</sup> Die Verteidigung ist öffentlich. Sie wird zeitnah nach Abschluss der Gutachten angesetzt und kann bei Bedarf online durchgeführt werden.
+
+<sup>3</sup> Die oder der Doktorierende stellt während 20 Minuten die Ergebnisse der Dissertation vor. Sie oder er verteidigt diese im anschliessenden Fachgespräch. Dabei hat sie oder er vertiefte Kenntnisse auf dem Gebiet der Dissertation nachzuweisen.
+
+<sup>4</sup> Im Anschluss an die Verteidigung bewertet die Verteidigungskommission diese mit «bestanden» oder «nicht bestanden».
+
+###### § 31c[^6] Wiederholung
+
+<sup>1</sup> Eine nicht bestandene Verteidigung kann einmal wiederholt werden.
+
+<sup>2</sup> Die Wiederholung der Verteidigung wird protokolliert und mit einer Tonaufzeichnung ergänzt.
+
+###### § 31d[^6] Verteidigungskommission
+
+<sup>1</sup> Die Verteidigungskommission besteht aus der Erstgutachterin oder dem Erstgutachter, der Zweitgutachterin oder dem Zweitgutachter sowie einem Fakultätsmitglied des Fakultätsausschusses, das vom Fakultätsvorstand als Vorsitz der Verteidigungskommission bestimmt wird. Der Fakultätsvorstand kann aus sachlichen Gründen höchstens zwei weitere Mitglieder mit einer Qualifikation gemäss § 21 Abs. 2 und 3 benennen.
+
+<sup>2</sup> In den fakultätsübergreifenden Doktoratsprogrammen wird anstelle des Fakultätsmitglieds des Fakultätsausschusses ein weiteres Mitglied der Doktoratskommission als Vorsitz der Verteidigungskommission bestimmt.
+
+<sup>3</sup> Die Leitung der Verteidigung obliegt dem Vorsitz der Verteidigungskommission.
+
+<sup>4</sup> Der Fakultätsvorstand bestimmt für den Verhinderungsfall Ersatzmitglieder. Er kann aus sachlichen Gründen auch Fakultätsmitglieder, die nicht dem Fakultätsausschuss angehören, als Mitglieder der Verteidigungskommission bestimmen.
+
+###### § 31e[^6] Grundsatz: Entscheid der Verteidigungskommission
+
+<sup>1</sup> Die Verteidigungskommission entscheidet gestützt auf die Gutachten und die Verteidigung über das Bestehen oder Nichtbestehen der Verteidigung, die Abnahme der Dissertation und das Prädikat.
+
+<sup>2</sup> Sie eröffnet den Entscheid unmittelbar im Anschluss an die Verteidigung mündlich.
+
+###### § 31f[^6] Ausnahme: Entscheid der Fakultätsversammlung auf Antrag der Verteidigungskommission
+
+<sup>1</sup> In folgenden Fällen obliegt der Entscheid über die Abnahme der Dissertation und das Prädikat der Fakultätsversammlung:
+
+- a. wenn ein für den Entscheid gemäss § 32 stimmberechtigtes Mitglied der Fakultätsversammlung oder ein Mitglied der Verteidigungskommission dies verlangt. Das Verlangen muss nicht begründet werden. Es ist an die Verteidigungskommission zu richten. Es kann jederzeit bis zur Eröffnung des Entscheides (§ 31 f Abs. 2) mitgeteilt werden,
+- b. wenn die Verteidigungskommission vom in den Gutachten beantragten Prädikat abweichen will,
+- c. wenn die Gutachten unterschiedliche Prädikate beantragen,
+- d. wenn nicht beide Gutachten positiv gemäss § 31 b Abs. 1 sind,
+- e. wenn die Verteidigung zum zweiten Mal als «nicht bestanden» bewertet wird.
+
+<sup>2</sup> In den Fällen von Abs. 1 lit. a–c erstellt die Verteidigungskommission gestützt auf die Gutachten sowie die Verteidigung einen Vorschlag für das Prädikat und stellt zuhanden der nächstmöglichen Sitzung der Fakultätsversammlung Antrag auf Abnahme der Dissertation.
+
+<sup>3</sup> In den Fällen von Abs. 1 lit. d und e beantragt die Verteidigungskommission zuhanden der Fakultätsversammlung die Nichtabnahme der Dissertation sowie die endgültige Abweisung.
+
+###### § 32[^2] Entscheid der Fakultätsversammlung
+
+<sup>1</sup> Die bestandene Verteidigung ist Voraussetzung der Abnahme durch die Fakultätsversammlung.
+
+<sup>2</sup> Die Nichtabnahme der Dissertation führt zur endgültigen Abweisung durch die Fakultätsversammlung.
+
+<sup>3</sup> Die endgültige Abweisung bewirkt keine Sperre; die Aufnahme eines neuen Doktorats zu einem neuen Thema ist möglich, sofern sich eine Erstbetreuerin oder ein Erstbetreuer sowie eine Zweitbetreuerin oder ein Zweitbetreuer bereit erklären, die Betreuung zu übernehmen und die weiteren Zulassungsvoraussetzungen erfüllt sind.
+
+###### § 33[^7] Prädikate
 
 Dissertationen werden wie folgt bewertet:
 
@@ -279,13 +381,15 @@ Dissertationen werden wie folgt bewertet:
 - c. cum laude,
 - d. rite.
 
-###### § 34 Pflichtexemplare
+###### § 34[^2] Pflichtexemplare
 
-<sup>1</sup> Innerhalb von zwei Jahren nach Abnahme der Dissertation sind der Zentralbibliothek der Universität Zürich die Pflichtexemplare abzuliefern. Das Dekanat kann diese Frist auf begründetes Gesuch verlängern. Wird die Frist erneut nicht eingehalten, so ist beim Dekanat eine Genehmigung zur Ablieferung der Pflichtexemplare einzuholen, die von der Aktualisierung der Dissertation abhängig gemacht werden kann. In begründeten Fällen kann die Fakultätsversammlung die endgültige Abweisung verfügen.
+<sup>1</sup> Innerhalb von zwei Jahren nach Abnahme der Dissertation sind der Zentralbibliothek sowie der Universitätsbibliothek (UB Recht) Zürich die Pflichtexemplare abzuliefern.
 
-<sup>2</sup> Die Fakultätsversammlung erlässt ein Reglement, das die Zahl der abzuliefernden Pflichtexemplare, eine allfällige Internetpublikation sowie die Modalitäten der Veröffentlichung und Ablieferung regelt.
+<sup>2</sup> Das Dekanat kann diese Frist auf begründetes Gesuch hin verlängern. Wird die Frist erneut nicht eingehalten, so ist beim Dekanat eine Genehmigung zur Ablieferung der Pflichtexemplare einzuholen, die von der Aktualisierung der Dissertation abhängig gemacht werden kann. In begründeten Fällen kann die Fakultätsversammlung die endgültige Abweisung verfügen.
 
-<sup>3</sup> Die Dissertation ist mit dem von der Fakultätsversammlung genehmigten Inhalt zu publizieren. Erweisen sich nach der Abnahme der Dissertation durch die Fakultätsversammlung Nachführungen oder Ergänzungen des Textes als notwendig, so sind sie der hauptverantwortlichen Betreuungsperson zur Genehmigung vorzulegen.
+<sup>3</sup> Die Doktoratsordnung regelt die Zahl der abzuliefernden Pflichtexemplare, eine allfällige Internetpublikation sowie die Modalitäten der Veröffentlichung und Ablieferung. Sie bestimmt namentlich, in welcher Form die zu einer kumulativen Dissertation zählenden Dokumente als Pflichtexemplare abzuliefern sind.
+
+<sup>4</sup> Die Dissertation ist mit dem von der Fakultät genehmigten Inhalt zu publizieren. Erweisen sich nach der Abnahme der Dissertation durch die Fakultätsversammlung Nachführungen oder Ergänzungen des Textes als notwendig, so sind sie der Erstbetreuerin oder dem Erstbetreuer zur Genehmigung vorzulegen.
 
 ###### § 35 Doktortitel
 
@@ -293,44 +397,44 @@ Dissertationen werden wie folgt bewertet:
 
 <sup>2</sup> Dem Titel «Dr. iur.» entspricht die englische Übersetzung «PhD».
 
-<sup>3</sup> Vor Aushändigung der Promotionsurkunde ist die Führung des Doktortitels untersagt, es kann jedoch der Titel «Dr. iur. des.» verwendet werden.
+<sup>3</sup> Die Verleihung des Titels erfolgt mit der Aushändigung der unterzeichneten Promotionsurkunde. Vor Aushändigung der Promotionsurkunde ist die Führung des Titels untersagt.[^2]
 
 <sup>4</sup> Die Aushändigung der Promotionsurkunde erfolgt erst nach Ablieferung der vorgeschriebenen Anzahl Pflichtexemplare.
 
-###### § 36 Promotionsurkunde
+###### § 36[^2] Promotionsurkunde
 
-<sup>1</sup> Die Promotionsurkunde enthält den Titel sowie das Prädikat der Dissertation. Sie trägt überdies die Unterschriften der Dekanin oder des Dekans und der Rektorin oder des Rektors sowie das Siegel der Universität.[^3]
+<sup>1</sup> Die Promotionsurkunde enthält den Titel und das Prädikat der Dissertation sowie das Datum der Verteidigung. Sie trägt überdies die Unterschriften der Dekanin oder des Dekans und der Rektorin oder des Rektors sowie das Siegel der Universität.
 
-<sup>2</sup> Die Promotionsurkunde wird in deutscher Sprache abgefasst, auf Verlangen auch in einer anderen Landessprache. Es wird eine englische Übersetzung ausgestellt.
+<sup>2</sup> Die Promotionsurkunde wird in deutscher Sprache abgefasst. Es wird eine englische Übersetzung ausgestellt.
 
-###### § 37 Diploma Supplement und Academic Record
+###### § 37[^2] Diploma Supplement und Academic Record
 
-<sup>1</sup> Zu jeder Promotionsurkunde werden ein Diploma Supplement in deutscher und englischer Sprache mit Angaben über den Studiengang (Diplomzusatz) sowie ein Academic Record (Zeugnis) ausgestellt.
+<sup>1</sup> Zu jeder Promotionsurkunde werden jeweils in deutscher und englischer Sprache ein Diploma Supplement mit Angaben über den Studiengang sowie ein Academic Record (Abschlusszeugnis) ausgestellt.
 
-<sup>2</sup> Der Academic Record enthält die Liste sämtlicher im betreffenden Studiengang erfolgreich absolvierten Module und die Anzahl Kreditpunkte. Bei Leistungsnachweisen, die nicht an der Universität Zürich erbracht worden sind, wird zusätzlich angegeben, an welcher Universität die Leistungsüberprüfung stattgefunden hat.
+<sup>2</sup> Der Academic Record enthält die Liste sämtlicher im betreffenden Studiengang erfolgreich absolvierten Module und die Anzahl ECTS Credits. Leistungsnachweise, die nicht an der Universität Zürich erbracht worden sind, werden entsprechend gekennzeichnet.
 
 ###### § 38 Entzug des Doktortitels
 
 Stellt sich nach Verleihung des akademischen Grades heraus, dass
 
 - a. die Zulassung zum Doktorat erschlichen worden ist oder
-- b. ein unlauteres Verhalten im Sinne von §§ 20 und 30 vorliegt, wird dieser durch die Fakultätsversammlung aberkannt; allfällige Urkunden werden eingezogen.
+- b. [^2] ein unlauteres Verhalten im Sinne von § 30 vorliegt, wird dieser durch die Fakultätsversammlung aberkannt; allfällige Urkunden werden eingezogen.
 
-# 6. Teil: Rechtsschutz
+# 7. Teil: Rechtsschutz[^2]
 
-###### § 39 Akteneinsicht
+###### § 39[^2] Akteneinsicht
 
-Nach Abnahme oder Abweisung der Dissertation besteht ein Akteneinsichtsrecht.
+Nach Abnahme oder Nichtabnahme der Dissertation besteht ein Akteneinsichtsrecht.
 
-###### § 40 Einsprache und Rekurs
+###### § 40[^2] Rechtsschutz
 
-<sup>1</sup> Der Beschluss der Fakultätsversammlung betreffend Abnahme oder Abweisung der Dissertation, betreffend die endgültige Abweisung von einem Doktoratsprogramm oder betreffend den Entzug des Doktortitels sowie der Entscheid der Aufnahmekommission gemäss § 8 Abs. 2 über die Zulassung zum Doktoratsprogramm RWF unterliegen dem Rekurs.
+<sup>1</sup> Leistungsausweise gemäss § 26 Abs. 1 unterliegen bezüglich der für die im letzten Semester neu ausgewiesenen Leistungen der Einsprache an den Fakultätsvorstand. Die Einsprache ist beim Fakultätsvorstand innerhalb von 30 Tagen nach Empfang des Leistungsausweises schriftlich und begründet einzureichen. Der Einspracheentscheid unterliegt dem Rekurs.
 
-<sup>2</sup> Sämtliche übrigen Verfügungen, die gestützt auf diese Promotionsverordnung ergehen, insbesondere die Mitteilung der Studienresultate nach jedem Semester (Transcript of Records), unterliegen der Einsprache an den Fakultätsvorstand. Die Einsprache ist innert 30 Tagen seit Empfang der Verfügung beim Dekanat einzureichen.
+<sup>2</sup> Die übrigen Verfügungen gemäss dieser Promotionsverordnung unterliegen dem Rekurs.
 
-<sup>3</sup> Der Einspracheentscheid des Fakultätsvorstands unterliegt dem Rekurs.
+<sup>3</sup> Für den Rekurs zuständig ist die Rekurskommission der Zürcher Hochschulen.
 
-# 7. Teil: Ehrenpromotion
+# 8.[^2] Teil: Ehrenpromotion
 
 ###### § 41 Anlass
 
@@ -344,7 +448,11 @@ Für hervorragende Verdienste um Recht oder Rechtswissenschaft kann die Fakultä
 
 <sup>3</sup> Die Fakultätsversammlung entscheidet über den Antrag durch geheime Abstimmung. Erklären sich mehr als ein Fünftel der anwesenden Fakultätsmitglieder gegen die Ehrenpromotion, so ist der Antrag abgelehnt.
 
-# 8. Teil: Übergangs- und Schlussbestimmungen
+# 9. Teil: Übergangs- und Schlussbestimmungen[^6]
+
+###### § 42a[^6] Evaluation
+
+Zur Qualitätssicherung wird alle fünf Jahre, spätestens fünf Jahre nach der Einführung der kumulativen Dissertation, eine Evaluation durchgeführt.
 
 ###### § 43 Inkrafttreten
 
@@ -362,11 +470,25 @@ Doktorierende, welche mit dem Doktorat gemäss der Promotionsordnung vom 30. Aug
 
 <sup>2</sup> Ein erneuter Wechsel zur alten Ordnung ist ausgeschlossen.
 
-###### § 46[^4] Abschluss nach alter Ordnung
+###### § 46[^8] Abschluss nach alter Ordnung – Inkrafttreten
 
 Dem gemäss der Promotionsordnung vom 30. August 1994 erworbenen Titel «Dr. iur.» entspricht die englische Übersetzung «PhD».
 
+# Übergangsbestimmung zur Änderung vom 5. Mai 2026[^6]
+
+(OS 81, 332)
+
+###### § 47[^6]
+
+<sup>1</sup> Doktorierende, die vor dem Inkrafttreten der Änderung mit dem Doktorat begonnen haben, schliessen das Doktorat nach den bisherigen Bestimmungen ab.
+
+<sup>2</sup> Ein Wechsel zur kumulativen Dissertation gemäss § 18 Abs. 1<sup>bis</sup> ist möglich. Nach dem Wechsel gelten die neuen Bestimmungen.
+
 [^1]: OS 64, 313.
-[^2]: LS 415.31.
-[^3]: Fassung gemäss URB vom 11. Dezember 2017 (OS 73, 111; ABl 2017-12-22). In Kraft seit 1. März 2018.
-[^4]: Eingefügt durch URB vom 1. Dezember 2009 (OS 64, 728). In Kraft seit 1. Januar 2010.
+[^2]: Fassung gemäss URB vom 5. Mai 2026 (OS 81, 332; ABl 2026-05-15). In Kraft seit 1. August 2026.
+[^3]: LS 415.415.1.
+[^4]: Aufgehoben durch URB vom 5. Mai 2026 (OS 81, 332; ABl 2026-05-15). In Kraft seit 1. August 2026.
+[^5]: LS 415.31.
+[^6]: Eingefügt durch URB vom 5. Mai 2026 (OS 81, 332; ABl 2026-05-15). In Kraft seit 1. August 2026.
+[^7]: Fassung gemäss URB vom 11. Dezember 2017 (OS 73, 111; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^8]: Eingefügt durch URB vom 1. Dezember 2009 (OS 64, 728). In Kraft seit 1. Januar 2010.
