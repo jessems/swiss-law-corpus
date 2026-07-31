@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "403.711"
 title: "Verordnung über die Unfallversicherung von Schülerinnen und Schülern"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/243913/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/927"
 format: "pdf"
 ---
@@ -14,35 +14,35 @@ format: "pdf"
 Verordnung
 über die Unfallversicherung von Schülerinnen und
 Schülern * (V Schulunfallversicherung)
-Vom 22. Oktober 1997 (Stand 1. Januar 2022)
+Vom 22. Oktober 1997 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 8 des Schulgesetzes vom 17. März 1981 1), *
+gestützt auf § 39 Abs. 3 des Volksschulgesetzes (VSG) vom 23. September 2025 1)
+sowie § 11 Abs. 3 des Mittelschulgesetzes (MSG) vom 23. September 2025 2), *
 beschliesst:
 § 1*
 Versicherungspflicht *
 1
 Die Schulträger der Volksschule haben in Ergänzung zur obligatorischen privaten
 Krankenversicherung gemäss Bundesgesetz über die Krankenversicherung (KVG)
-vom 18. März 1994 2) alle ihre Schülerinnen und Schüler gegen Unfälle im Zusammenhang mit dem Schulbetrieb zu versichern. *
+vom 18. März 1994 3) alle ihre Schülerinnen und Schüler gegen Unfälle im Zusammenhang mit dem Schulbetrieb zu versichern. *
 2
 Der Kanton versichert die Schülerinnen und Schüler an den kantonalen Mittelschulen sowie an der Kantonalen Schule für Berufsbildung gemäss Absatz 1. *
 3
-Das Versicherungsverhältnis untersteht dem Bundesgesetz über den Versicherungsvertrag (Versicherungsvertragsgesetz, VVG) vom 2. April 1908 3). *
+Das Versicherungsverhältnis untersteht dem Bundesgesetz über den Versicherungsvertrag (Versicherungsvertragsgesetz, VVG) vom 2. April 1908 4). *
 § 2*
 Schulunfälle *
 1
 Als Schulunfälle zu versichern sind Unfälle *
 a) * während der Unterrichtsstunden (inkl. Musikschule und freiwilligem Sportunterricht) und der dazwischenliegenden Pausen,
 b) * ausserhalb des Grundstücks des von der versicherten Person bewohnten Hauses auf dem direkten Weg zu und von der Schule, während der Zeit, die hierfür normalerweise benötigt wird,
-c) * bei Schulveranstaltungen und -tätigkeiten ausserhalb der Schulgrundstücke
-auf dem direkten Weg zum Besammlungsort oder zum Ort der Tätigkeit und
-zurück, während der Zeit, die hierfür normalerweise benötigt wird,
 1)
 2)
 3)
+4)
 
-SAR 401.100
+SAR 421.100
+SAR 423.100
 SR 832.10
 SR 221.229.1
 
@@ -51,6 +51,9 @@ SR 221.229.1
 1
 
 403.711
+c) * bei Schulveranstaltungen und -tätigkeiten ausserhalb der Schulgrundstücke
+auf dem direkten Weg zum Besammlungsort oder zum Ort der Tätigkeit und
+zurück, während der Zeit, die hierfür normalerweise benötigt wird,
 d) * bei Freistunden (Zwischenstunden) auf dem Schulareal sowie bei Einnahme
 der Mittagsverpflegung auf demselben oder in einem von der Schule zugewiesenen Lokal,
 e) * während von der Schule organisierten Veranstaltungen (Schulreisen, Klassenlager, Exkursionen, Diplom- und Abschlussreisen, Umzügen, Aufführungen
@@ -58,7 +61,9 @@ und anderen Betätigungen), die sich im Rahmen von Schulgesetzgebung beziehungsw
 können und unter Leitung von Lehr- oder anderen von der Schule beauftragten Aufsichtspersonen stattfinden. Bei Umzügen und Aufführungen (inklusive
 Proben) im Rahmen von Festen gilt die Versicherung nur, wenn die Schule
 daran offiziell beteiligt ist,
-f) * anlässlich der Konsultation der Schuldienste (Jugendpsychologischer und psychiatrischer Dienst, Schul-, Berufs- und Laufbahnberatung, Schulärztin beziehungsweise -arzt, Schulzahnpflege)
+f) * anlässlich der Konsultation der Schuldienste (Kinder- und jugendpsychiatrische Dienstleistungen, Schulpsychologischer und Jugendpsychologischer
+Dienst, Beratungsangebote für Ausbildung und Beruf, Schulsozialarbeit,
+Schulärztlicher Dienst, Schulzahnpflege).
 2
 Zusätzlich in Heimen zu versichern sind Unfälle *
 a)
@@ -66,8 +71,8 @@ bei Heimbewohnerinnen und -bewohnern während des gesamten Heimaufenthalts, eing
 b)
 bei externen Schülerinnen und Schülern sowie betreuten Personen gemäss Absatz 1.
 3
-Art. 4 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000 4) und Art. 6 Abs. 2 des Bundesgesetzes über
-die Unfallversicherung (UVG) vom 20. März 1981 5) sind sinngemäss anwendbar. *
+Art. 4 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000 5) und Art. 6 Abs. 2 des Bundesgesetzes über
+die Unfallversicherung (UVG) vom 20. März 1981 6) sind sinngemäss anwendbar. *
 § 3
 Leistungen, Grundsatz *
 1
@@ -83,13 +88,9 @@ bei Tod
 Fr. 5'000.–;
 b) * bei Invalidität, mit progressiver Erhöhung der Versicherungsleistung auf maximal 350 % ab einem Invaliditätsgrad von 26 %
 Fr. 275'000.–.
-§ 3a * Invalidität
-1
-Die jeweiligen Leistungen bei Invalidität richten sich nach Anhang 1. Wenn der
-Verlust oder die Gebrauchsunfähigkeit nur teilweise besteht, bezahlt die Schulunfallversicherung einen entsprechend geringeren Prozentsatz.
 
-4)
 5)
+6)
 
 2
 
@@ -97,8 +98,11 @@ SR 830.1
 SR 832.20
 
 403.711
+§ 3a * Invalidität
+1
+Die jeweiligen Leistungen bei Invalidität richten sich nach Anhang 1. Wenn der
+Verlust oder die Gebrauchsunfähigkeit nur teilweise besteht, bezahlt die Schulunfallversicherung einen entsprechend geringeren Prozentsatz.
 2
-
 Sind von einem Unfall mehrere Körperteile betroffen, werden die Prozentsätze zusammengezählt. Das Ausmass der Invalidität beträgt aber nie mehr als 100 %.
 3
 Ist die versicherte Person aufgrund eines früheren Unfalls vor dem jetzigen Unfall
@@ -138,6 +142,10 @@ Die Wahl des Versicherers ist im Rahmen der submissionsrechtlichen Vorgaben
 frei. *
 2
 Die vorliegende Verordnung bildet integrierenden Bestandteil der jeweiligen Policen. *
+
+3
+
+403.711
 § 6*
 
 …
@@ -146,9 +154,6 @@ Die vorliegende Verordnung bildet integrierenden Bestandteil der jeweiligen Poli
 
 …
 
-3
-
-403.711
 § 8*
 
 …
@@ -207,6 +212,8 @@ Beschluss
 24.11.2021
 24.11.2021
 24.11.2021
+18.02.2026
+18.02.2026
 
 Inkrafttreten
 01.01.1998
@@ -247,6 +254,8 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2026
+01.08.2026
 
 Element
 Erlass
@@ -287,6 +296,8 @@ Erlasstitel
 §8
 Anhang 1
 Anhang 2
+Ingress
+§ 2 Abs. 1, lit. f)
 
 Änderung
 Erstfassung
@@ -327,6 +338,8 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 1997 S. 270
@@ -367,6 +380,8 @@ AGS Fundstelle
 2021/18-22
 2021/18-22
 2021/18-22
+2026/05-05
+2026/05-05
 
 5
 
@@ -377,6 +392,7 @@ Element
 Erlass
 Erlasstitel
 Erlasstitel
+Ingress
 Ingress
 §1
 §1
@@ -391,6 +407,7 @@ Ingress
 § 2 Abs. 1, lit. c)
 § 2 Abs. 1, lit. d)
 § 2 Abs. 1, lit. e)
+§ 2 Abs. 1, lit. f)
 § 2 Abs. 1, lit. f)
 § 2 Abs. 2
 § 2 Abs. 3
@@ -420,6 +437,7 @@ Beschluss
 14.11.2007
 24.11.2021
 14.11.2007
+18.02.2026
 14.11.2007
 24.11.2021
 24.11.2021
@@ -434,6 +452,7 @@ Beschluss
 24.11.2021
 24.11.2021
 24.11.2021
+18.02.2026
 24.11.2021
 24.11.2021
 24.11.2021
@@ -460,6 +479,7 @@ Inkrafttreten
 01.01.2008
 01.01.2022
 01.01.2008
+01.08.2026
 01.01.2008
 01.01.2022
 01.01.2022
@@ -474,6 +494,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.08.2026
 01.01.2022
 01.01.2022
 01.01.2022
@@ -500,6 +521,7 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 Titel geändert
 geändert
@@ -514,6 +536,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -540,6 +563,7 @@ AGS Fundstelle
 2007 S. 514
 2021/18-22
 2007 S. 514
+2026/05-05
 2007 S. 514
 2021/18-22
 2021/18-22
@@ -554,6 +578,7 @@ AGS Fundstelle
 2021/18-22
 2021/18-22
 2021/18-22
+2026/05-05
 2021/18-22
 2021/18-22
 2021/18-22
