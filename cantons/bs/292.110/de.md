@@ -3,790 +3,301 @@ jurisdiction: "BS"
 number: "292.110"
 title: "Verordnung zum Notariatsgesetz des Kantons Basel-Stadt"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/240379/de"
+version: "2026-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/292.110/versions/6847/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4649"
-format: "pdf"
+format: "lexwork"
 ---
 
-Notariatsverordnung
-
 292.110
 
-Verordnung zum Notariatsgesetz des Kantons Basel-Stadt
-(Notariatsverordnung, NoVo)
-Vom 18. Dezember 2007 (Stand 1. Juli 2016)
+Verordnung zum Notariatsgesetz des Kantons Basel-Stadt \*
+
+(Notariatsverordnung, NotV)
+
+Vom 18. Dezember 2007 (Stand 1. August 2026)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 5a Abs. 2, § 13 Abs. 2, § 14, § 38 Abs. 2, § 56 Abs. 3 und § 57 Abs. 1 des Notariatsgesetzes des Kantons Basel-Stadt vom 18. Januar 2006 1) und auf Antrag der Justizkommission, *
+
+gestützt auf § 5a Abs. 2, § 13 Abs. 2, § 14, § 56 Abs. 3 und § 57 Abs. 1 des Notariatsgesetzes des Kantons Basel-Stadt vom 18. Januar 2006[^1] und auf Antrag der Justizkommission, \*
+
 beschliesst:
 
-I. Notariatsprüfung (§§ 3–5a Notariatsgesetz) *
-§ 1
+# I. Notariatsprüfung (§§ 3–5a Notariatsgesetz) \*
 
-Gegenstand und Ablauf der Prüfung
+###### § 1 Gegenstand und Ablauf der Prüfung
 
-Die Notariatsprüfung erstreckt sich auf die für die Notariatstätigkeit massgebenden Teile des eidge nössischen und kantonalen Privat- und öffentlichen Rechts und auf die baselstädtische Notariatspraxis.
-Sie besteht aus einem schriftlichen und einem mündlichen Teil.
-1
+<sup>1</sup> Die Notariatsprüfung erstreckt sich auf die für die Notariatstätigkeit massgebenden Teile des eidgenössischen und kantonalen Privat- und öffentlichen Rechts und auf die baselstädtische Notariatspraxis. Sie besteht aus einem schriftlichen und einem mündlichen Teil.
 
-§ 2
+###### § 2 Schriftliche Prüfung
 
-Schriftliche Prüfung
+<sup>1</sup> Die schriftliche Prüfung wird als schriftliche Klausur von 12 Stunden Dauer durchgeführt und besteht im Wesentlichen in der Ausfertigung und Erläuterung notarialischer Akte und weiterer Eintragungsbelege für die Registerämter.
 
-Die schriftliche Prüfung wird als schriftliche Klausur von 12 Stunden Dauer durchgeführt und besteht im Wesentlichen in der Ausfertigung und Erläuterung notarialischer Akte und weiterer Eintra gungsbelege für die Registerämter.
-1
+###### § 3 Mündliche Prüfung
 
-§ 3
+<sup>1</sup> Zur mündlichen Prüfung wird zugelassen, wer die schriftliche Prüfung bestanden hat.
 
-Mündliche Prüfung
+<sup>2</sup> Die mündliche Prüfung umfasst in einem ersten Teil von einer halben Stunde Dauer den in § 1 umschriebenen Prüfungsstoff und in einem zweiten Teil von einer halben Stunde Dauer das baselstädtische Staats- und Verwaltungsrecht.
 
-Zur mündlichen Prüfung wird zugelassen, wer die schriftliche Prüfung bestanden hat.
-Die mündliche Prüfung umfasst in einem ersten Teil von einer halben Stunde Dauer den in § 1 um schriebenen Prüfungsstoff und in einem zweiten Teil von einer halben Stunde Dauer das baselstädti sche Staats- und Verwaltungsrecht.
-3
-Wer über ein baselstädtisches Anwaltspatent verfügt, ist vom zweiten Teil der mündlichen Prüfung
-befreit.
-1
-2
+<sup>3</sup> Wer über ein baselstädtisches Anwaltspatent verfügt, ist vom zweiten Teil der mündlichen Prüfung befreit.
 
-§ 4
+###### § 4 Termin und Prüfungsaufgaben
 
-Termin und Prüfungsaufgaben
+<sup>1</sup> Die Prüfungsbehörde legt die Termine der Prüfungen fest und bezeichnet die Mitglieder, welche die Prüfungsaufgaben stellen, ferner die Hilfsmittel und Erlasstexte, welche verwendet werden dürfen.
 
-Die Prüfungsbehörde legt die Termine der Prüfungen fest und bezeichnet die Mitglieder, welche die
-Prüfungsaufgaben stellen, ferner die Hilfsmittel und Erlasstexte, welche verwendet werden dürfen.
-1
+###### § 5 Prüfungsgebühr
 
-§ 5
+<sup>1</sup> Vor der Prüfung entrichten die kandidierenden Personen dem zuständigen Departement die Prüfungsgebühr von CHF 1'600 zuhanden der Prüfungsbehörde.
 
-Prüfungsgebühr
+<sup>2</sup> Kandidierenden Personen, die sich vor der schriftlichen Prüfung zurückziehen, wird die Prüfungsgebühr zurückerstattet.
 
-Vor der Prüfung entrichten die kandidierenden Personen dem zuständigen Departement die Prüfungsgebühr von CHF 1'600 zuhanden der Prüfungsbehörde.
-2
-Kandidierenden Personen, die sich vor der schriftlichen Prüfung zurückziehen, wird die Prüfungsgebühr zurückerstattet.
-3
-Kandidierenden Personen, die die schriftliche Prüfung nicht bestanden haben, werden CHF 800 zu rückerstattet; kandidierenden Personen, die die mündliche Prüfung nicht bestanden haben, werden
-CHF 400 zurückerstattet.
-4
-Die Mitglieder der Prüfungsbehörde werden nach den Bestimmungen der Weisung des Regierungsrates vom 5. Februar 2002 2) betreffend Ausrichtung von Sitzungsgeldern honoriert.
-1
+<sup>3</sup> Kandidierenden Personen, die die schriftliche Prüfung nicht bestanden haben, werden CHF 800 zurückerstattet; kandidierenden Personen, die die mündliche Prüfung nicht bestanden haben, werden CHF 400 zurückerstattet.
 
-1)
-2)
+<sup>4</sup> Die Mitglieder der Prüfungsbehörde werden nach den Bestimmungen der Weisung des Regierungsrates vom 5. Februar 2002[^2] betreffend Ausrichtung von Sitzungsgeldern honoriert.
 
-SG 292.100
-§ 5 Abs. 4: Datum redaktionell berichtigt.
+###### § 6 Versprechen
 
-1
+<sup>1</sup> Die oder der Vorsitzende der Prüfungsbehörde nimmt den kandidierenden Personen das Versprechen ab, anlässlich der schriftlichen Prüfung (Klausur) nur die gestatteten Hilfsmittel und Erlasstexte zu verwenden.
 
-Notariatsverordnung
+<sup>2</sup> Die Nichteinhaltung des Versprechens führt zum Nichtbestehen der Prüfung.
 
-§ 6
+###### § 7 Beurteilungen
 
-292.110
+<sup>1</sup> Die Prüfungsbehörde entscheidet mit Stimmenmehr, ob eine Prüfung bestanden ist oder nicht. \*
 
-Versprechen
+<sup>2</sup> Wer die mündliche Prüfung nicht bestanden hat, kann diese anlässlich des nächsten Prüfungstermins wiederholen.
 
-Die oder der Vorsitzende der Prüfungsbehörde nimmt den kandidierenden Personen das Versprechen
-ab, anlässlich der schriftlichen Prüfung (Klausur) nur die gestatteten Hilfsmittel und Erlasstexte zu
-verwenden.
-2
-Die Nichteinhaltung des Versprechens führt zum Nichtbestehen der Prüfung.
-1
+<sup>3</sup> Wer den schriftlichen Teil oder den mündlichen Teil der Notariatsprüfung dreimal nicht bestanden hat, wird nicht mehr zugelassen.
 
-§ 7
+# II. Unvereinbarkeit (§ 7 Notariatsgesetz)
 
-Beurteilungen
+###### § 8 Zulässige Anstellungsverhältnisse (§ 7 Abs. 2 Notariatsgesetz)
 
-Die Prüfungsbehörde entscheidet mit Stimmenmehr, ob eine Prüfung bestanden ist oder nicht. *
-Wer die mündliche Prüfung nicht bestanden hat, kann diese anlässlich des nächsten Prüfungstermins
-wiederholen.
-3
-Wer den schriftlichen Teil oder den mündlichen Teil der Notariatsprüfung dreimal nicht bestanden
-hat, wird nicht mehr zugelassen.
-1
-2
-
-II. Unvereinbarkeit (§ 7 Notariatsgesetz)
-§ 8
+<sup>1</sup> Der Anstellung bei einer Notarin oder einem Notar gleichgestellt ist die Anstellung bei einer Gesellschaft mit oder ohne juristische Persönlichkeit, deren Hauptzweck die Erbringung von notariellen und allenfalls anwaltlichen Rechtsdienstleistungen ist und die durch aktiv tätige Notarinnen und Notare entweder allein oder zusammen mit im Anwaltsregister eingetragenen Anwältinnen und Anwälten beherrscht wird.
 
-Zulässige Anstellungsverhältnisse (§ 7 Abs. 2 Notariatsgesetz)
+###### § 9 Unvereinbarkeit mit Organfunktionen und Kontrolle bei Unternehmen im Bereich des Liegenschaftshandels (§ 7 Abs. 2 Notariatsgesetz)
 
-Der Anstellung bei einer Notarin oder einem Notar gleichgestellt ist die Anstellung bei einer Gesellschaft mit oder ohne juristische Persönlichkeit, deren Hauptzweck die Erbringung von notariellen und
-allenfalls anwaltlichen Rechtsdienstleistungen ist und die durch aktiv tätige Notarinnen und Notare
-entweder allein oder zusammen mit im Anwaltsregister eingetragenen Anwältinnen und Anwälten beherrscht wird.
-1
+<sup>1</sup> Die Unvereinbarkeit liegt vor bei Unternehmen, deren statutarischer Hauptzweck oder deren Haupttätigkeit der Handel mit Liegenschaften ist. Das blosse Halten oder Vermitteln von Liegenschaften begründet keine Unvereinbarkeit, desgleichen eine Handelstätigkeit, die auf andere Kantone oder auf das Ausland beschränkt ist.
 
-§ 9
+<sup>2</sup> Wird für die Notarin oder den Notar ein Zustand der Unvereinbarkeit erkennbar, so hat sie oder er innert angemessener Frist entweder für die notwendigen Änderungen beim betreffenden Unternehmen zu sorgen oder sich aus der betreffenden Funktion zurückzuziehen.
 
-Unvereinbarkeit mit Organfunktionen und Kontrolle bei Unternehmen im Bereich des
-Liegenschaftshandels (§ 7 Abs. 2 Notariatsgesetz)
+<sup>3</sup> Die Notariatsaufsichtskommission prüft die Einhaltung dieser Vorschrift im Rahmen der periodischen Prüfungen bei den Notarinnen und Notaren (§ 14 Abs. 3 Notariatsgesetz), oder wenn sie Kenntnis von Umständen erhält, welche auf einen Verstoss gegen diese Vorschrift hindeuten. Gegebenenfalls ergreift sie disziplinarische Massnahmen. Die Gültigkeit der gefertigten Urkunden wird durch die Missachtung der Vorschrift nicht berührt. \*
 
-Die Unvereinbarkeit liegt vor bei Unternehmen, deren statutarischer Hauptzweck oder deren Haupttätigkeit der Handel mit Liegenschaften ist. Das blosse Halten oder Vermitteln von Liegenschaften begründet keine Unvereinbarkeit, desgleichen eine Handelstätigkeit, die auf andere Kantone oder auf das
-Ausland beschränkt ist.
-2
-Wird für die Notarin oder den Notar ein Zustand der Unvereinbarkeit erkennbar, so hat sie oder er in nert angemessener Frist entweder für die notwendigen Änderungen beim betreffenden Unternehmen
-zu sorgen oder sich aus der betreffenden Funktion zurückzuziehen.
-3
-Die Notariatsaufsichtskommission prüft die Einhaltung dieser Vorschrift im Rahmen der periodischen Prüfungen bei den Notarinnen und Notaren (§ 14 Abs. 3 Notariatsgesetz), oder wenn sie Kenntnis von Umständen erhält, welche auf einen Verstoss gegen diese Vorschrift hindeuten. Gegebenen falls ergreift sie disziplinarische Massnahmen. Die Gültigkeit der gefertigten Urkunden wird durch die
-Missachtung der Vorschrift nicht berührt. *
-1
-
-III. Notariatssiegel (§ 13 Notariatsgesetz)
-§ 10
-Das Notariatssiegel und der Notariatsstempel haben den Namen und das Familienwappen oder ein
-ähnliches Zeichen zu enthalten und in deutschen oder lateinischen Worten darauf hinzuweisen, dass
-die Amtstätigkeit als Basler Notarin oder Basler Notar ausgeübt wird. Siegel und Stempel müssen zur
-Individualisierung der Notarin oder des Notars taugen. Ihr Durchmesser beträgt 30–40 mm.
-1
-
-IV. Beurkundungsverfahren (§§ 23–46 Notariatsgesetz)
-§ 11
-1
-
-Willens- und Wissenserklärungen. Beurkundungsvorgang und Siegelung
-
-Pläne und andere Abbildungen sind den Erschienenen zur Durchsicht vorzulegen.
-2
-
-Notariatsverordnung
-
-292.110
-
-Beilagen zur Urkunde können mitbeurkundet werden, indem sie während des Beurkundungsvorgangs
-gelesen und genehmigt werden. Auf mitbeurkundete Beilagen ist in den Erklärungen der Parteien im
-Hauptteil der Urkunde zu verweisen.
-3
-Bei Beurkundungen für das Ausland können auf Begehren der Erschienenen Verfahrenserleichterungen des Staates beachtet werden, dessen materielles Recht die Beurkundung des Geschäfts verlangt.
-2
-
-§ 12
-
-Audiovisuell koordinierte Versammlungen an verschiedenen Orten
-
-Versammlungen, deren Teilnehmerinnen und Teilnehmer gleichzeitig an verschiedenen Orten tagen
-und miteinander audiovisuell verbunden sind, können unter den nachgenannten Voraussetzungen öffentlich beurkundet werden.
-2
-Für die Durchführung an verschiedenen Orten muss ein sachlicher Grund vorhanden sein. Er ist in
-der Urkunde anzugeben.
-3
-Die Versammlungsleitung muss an einem Versammlungsort innerhalb des Kantons erfolgen.
-4
-Befinden sich Tagungsorte in Kantonen oder Staaten, welche keine notarielle Amtstätigkeit auswärti ger Urkundspersonen zulassen, so soll die Notarin oder der Notar sicherstellen, dass keine Hoheitsrechte solcher anderer Gemeinwesen verletzt werden.
-5
-Die Notarin oder der Notar begleitet die Versammlung an der Seite der versammlungsleitenden Person. Die technischen Einrichtungen müssen so beschaffen sein, dass die Notarin oder der Notar während der Versammlung alle Wahrnehmungen der leitenden Person mitverfolgen kann. Von deren
-Standort aus müssen die Teilnehmerinnen und Teilnehmer an allen Tagungsorten überblickt werden
-können.
-6
-Die Notarin oder der Notar hat darauf zu achten, dass die Teilnehmerinnen und Teilnehmer an allen
-Tagungsorten die leitende Person entweder direkt oder durch audiovisuelle Übermittlung sehen und
-hören können.
-1
-
-§ 13
-
-Elektronische Beglaubigungen und andere Vermerkbeurkundungen
-
-Die Notarinnen und Notare sind ermächtigt, elektronische Ausfertigungen der von ihnen errichteten
-öffentlichen Urkunden zu erstellen sowie die Übereinstimmung der von ihnen erstellten elektronischen
-Kopien mit den Originaldokumenten auf Papier sowie die Echtheit von Unterschriften elektronisch zu
-beglaubigen. Zu diesem Behufe ist eine qualifizierte elektronische Signatur zu verwenden, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des
-Bundesgesetzes über Zertifizierungsdienste im Bereich der elektronischen Signatur (Bundesgesetz
-über die elektronische Signatur, ZertES) vom 19. Dezember 2003 beruht. Vorschriften des Bundesrechts, welche die Interoperabilität der Informatiksysteme sowie die Integrität, Authentizität und Sicherheit der Daten gewährleisten, bleiben vorbehalten.
-1
-
-V. Gestalt der öffentlichen Urkunden (§§ 47–54 Notariatsgesetz)
-(V.)1. Ingress 3)
-§ 14
-Im Ingress der Urkunde sind als Zeugnis der Notarin oder des Notars die erforderlichen Angaben
-über die Parteien und die erschienenen Personen zu machen, bei der Beurkundung von Versammlungen und anderen Vorgängen zudem der Ort derselben.
-2
-Die genaue Bezeichnung der am Beurkundungsverfahren anwesenden Parteien, Vertreterinnen und
-Vertreter, Dolmetscherinnen und Dolmetscher sowie Beurkundungszeuginnen und -zeugen umfasst
-neben deren Namen mindestens einen Vornamen, das Geburtsdatum, den Wohnsitz, den schweizerischen Heimatort oder die ausländische Nationalität sowie allenfalls die weiteren, aufgrund eidgenössi scher Erlasse erforderlichen Angaben.
-1
-
-3)
-
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-
-3
-
-Notariatsverordnung
-
-292.110
-
-Die gleichen Angaben sind bei der Protokollierung von Versammlungen und anderen Vorgängen zu
-machen bezüglich der leitenden Person. Ist diese im Handelsregister eingetragen, so genügen die dort
-enthaltenen Angaben.
-4
-Von nicht anwesenden Personen, die im Beurkundungsverfahren vertreten werden, sind neben Namen, Vornamen und Wohnsitz die weiteren aus der beglaubigten Vollmacht ersichtlichen Identifikationsmerkmale anzugeben.
-5
-Juristische Personen sind mit dem genauen Namen oder der Firma, Sitz und Rechtsform sowie allenfalls mit den weiteren aufgrund eidgenössischer Erlasse erforderlichen Angaben zu bezeichnen.
-6
-Anzugeben ist ferner die Art, wie die Notarin oder der Notar die Überzeugung von der Richtigkeit
-dieser Angaben erlangt hat. Die Identität von nicht persönlich bekannten Erschienenen ist durch Einsichtnahme in ein amtliches Ausweispapier zu prüfen.
-7
-Die Identität der nicht in leitender Funktion an der Versammlung teilnehmenden Personen sowie die
-Berechtigung ihrer Teilnahme und die Gültigkeit allfälliger Vertretungsverhältnisse sind von der Notarin oder dem Notar nicht zu prüfen. Dies gilt auch dann, wenn die an der Versammlung teilnehmenden
-Personen Erklärungen zu Protokoll abgeben. Ebenso sind schriftliche Erklärungen, deren Vorliegen
-die leitende Person bestätigt, von der Notarin oder dem Notar nicht zu prüfen.
-3
-
-(V.)2. Beurkundungsvermerk (Schlussvermerk)
-§ 15
-Bei der Beurkundung von Willens- oder Wissenserklärungen bezeugt die Notarin oder der Notar im
-Schlussvermerk, wie die Erschienenen von der Urkunde Kenntnis erhalten, ferner, dass sie die Urkunde nach erfolgter Kenntnisnahme genehmigt und unterzeichnet haben.
-2
-Anzugeben ist alles Weitere, was für die Beurteilung der Ordnungsmässigkeit des Beurkundungsverfahrens wesentlich ist. Dazu gehört insbesondere
-a)
-bei Verfügungen von Todes wegen die Angabe, dass und während welcher Verfahrensschritte die Zeuginnen und Zeugen anwesend waren;
-b)
-bei fremdsprachigen oder behinderten Teilnehmerinnen und Teilnehmern die Art, wie sie
-vom Inhalt der Urkunde Kenntnis erhalten und ihre Zustimmung geäussert haben.
-1
-
-3
-
-Für jede mitbeurkundete Beilage zur Urkunde ist anzugeben, wie die Mitbeurkundung erfolgt ist.
-
-VI. Urkundensammlungen und Register (§ 56 Notariatsgesetz)
-§ 16 *
-
-Registrierung der notariellen Akte
-
-Alle notariellen Akte, d.h. alle öffentlichen Urkunden, Leistungsaufforderungen gemäss Art. 350
-Abs. 1 ZPO, Bescheinigungen gemäss Art. 57 Abs. 4 LugÜ 4) und Beglaubigungen, sind in einem der
-folgenden chronologischen Register einzutragen:
-a)
-allgemeines Register (für alle Akte, die nicht unter b. oder c. fallen);
-b) *
-Erbrechts- und Güterrechtsregister (für Ehe- und Vermögensverträge, öffentliche letztwillige Verfügungen und Vorsorgeaufträge sowie Erbverträge);
-c)
-Beglaubigungsregister.
-1
-
-Auf jedem Akt ist dessen Zuordnung zum einschlägigen Register und die Registernummer anzuge ben.
-2
-
-4)
-
-§ 16 Abs. 1: Übereinkommen über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und
-Handelssachen (Lugano-Übereinkommen, LugÜ) vom 30. 10. 2007 (SR 0.275.12).
-
-4
-
-Notariatsverordnung
-
-§ 17 *
-
-292.110
-
-Urkundensammlungen
-
-Unmittelbar nach der Errichtung wird von jedem gemäss § 16 Abs. 1 Bst. a. und b. zu registrierenden
-Akt samt Beilagen auf haltbarem Papier und mit haltbarer Farbe eine vollständige Kopie hergestellt
-und diese entweder in der allgemeinen oder in der erb- und güterrechtlichen Urkundensammlung in
-chronologischer Reihenfolge gesammelt.
-2
-In Abweichung von Abs. 1 wird mit Vermerkbeurkundungen von Erbgängen auf Wertpapieren gemäss § 54 Abs. 2 des Notariatsgesetzes verfahren. Von Beglaubigungen werden keine Kopien hergestellt.
-3
-Muss ein Geschäft einer Behörde zur Genehmigung vorgelegt werden, so ist der Kopie der Urkunde
-eine Kopie der erteilten Genehmigung beizufügen.
-4
-Bei Leistungsaufforderungen und Bescheinigungen ist eine Kopie der vollstreckbaren öffentlichen
-Urkunde beizufügen, es sei denn, eine solche befinde sich bereits aufgrund einer früheren Beurkundung in der Urkundensammlung; bei Leistungsaufforderungen ist ausserdem eine Kopie des Nachweises der Zustellung (Empfangsnachweis) beizufügen, ferner eine Kopie der Bestätigung über die erfolgte Zustellung, sofern eine solche der berechtigten Partei ausgehändigt wurde.
-5
-Wird auf Begehren der Parteien das Original der Urkunde in der Urkundensammlung aufbewahrt, so
-gelten die für die Kopien aufgestellten Regeln sinngemäss.
-1
-
-§ 18 *
-1
-
-Führung der Register
-
-Die chronologischen Register enthalten für jeden Akt folgende Angaben:
-a)
-Datum des Aktes (Jahr, Monat und Tag);
-b)
-eine Registernummer, die das Jahr und eine am 1. Januar neu bei 1 beginnende oder eine
-über die Jahre fortlaufende Zahl enthält;
-c)
-das beurkundete Geschäft oder die beurkundeten Geschäfte (Bezeichnung in Anlehnung
-an die Tarifpositionen der geltenden Verordnung über den Notariatstarif), bei den Akten
-gemäss ZPO und LugÜ den Vermerk «Leistungsaufforderung» oder «Bescheinigung »
-mit Bezeichnung und Datum der Urkunde, auf die sich der Akt bezieht, bei Leistungsauf forderungen zudem die Zustellungsform;
-d)
-die Parteien, bei den Akten gemäss ZPO und LugÜ die berechtigte und die verpflichtete
-Partei, je unter Angabe von Vorname und Name oder Firma samt Wohnsitz oder Sitz;
-e)
-gegebenenfalls das oder die betroffenen Grundstücke.
-
-In den chronologischen Registern sind allfällige Bemerkungen nachzutragen, wie beispielsweise die
-Übergabe an eine Aufbewahrungsstelle, Aufhebung von Ehe- und Vermögensverträgen sowie Erbverträgen oder Widerruf letztwilliger Verfügungen, falls diese der Notarin oder dem Notar bekannt werden.
-3
-Die chronologischen Register werden gesondert in Buchform oder im Loseblattsystem geführt.
-4
-Das chronologische Register der Beglaubigungen (Beglaubigungsjournal) enthält abweichend von
-Abs. 1 Bst. c. bis e. hievor für jede Beglaubigung folgende Angaben:
-a)
-eine kurze Bezeichnung des Inhalts des Schriftstücks, auf welches sich die beglaubigte
-Unterschrift oder (bei Kopien, Auszügen, Übersetzungen etc.) die Beglaubigung bezieht;
-b)
-bei Unterschriftsbeglaubigungen: Vorname, Name und Wohnsitz der Person, deren Unterschrift beglaubigt wird, sowie die Tatsachen, aufgrund welcher sich die Notarin oder
-der Notar von der Identität der unterzeichnenden Person und von der Echtheit der Unterschrift überzeugt hat; bei Organverhältnissen ausserdem der vertretene Rechtsträger sowie die Eigenschaft und die Art der Zeichnung der zeichnungsberechtigten Person.
-2
-
-5
-
-Notariatsverordnung
-
-§ 19 *
-
-292.110
-
-Führung der Urkundensammlungen; Aufbewahrung der Urkundensammlungen und
-Register
-
-Die Urkundensammlungen sind mindestens alle zwei Jahre zusammen mit je einem alphabethischen
-Register zu einem Band zu binden oder in einen Ring- oder Stiftordner mit 4-Ring- oder 4-StiftMechanik einzulegen sowie mit dem Ordner in der Weise mit Schnur und Siegel zu verbinden, dass
-aus diesem nichts herausgenommen werden kann; in jedem Band oder Ordner hat die Notarin oder der
-Notar unter Angabe der darin enthaltenen Registernummern dessen Vollständigkeit zu bescheinigen.
-2
-Das alphabethische Register hat zu jeder Partei die Registernummern derjenigen Urkunden anzuge ben, in denen die Partei eine Erklärung abgibt oder in denen sie oder eine sie betreffende Angelegenheit Gegenstand einer Sachbeurkundung ist. Bei den Akten gemäss ZPO und LugÜ ist zu jeder berechtigten und verpflichteten Partei die entsprechende Registernummer anzugeben.
-3
-Die Urkundensammlungen samt ihren alphabethischen Registern und Vollständigkeitsbescheinigungen sowie die chronologischen Register sind bis zu ihrer Ablieferung an das Staatsarchiv in den Amtsräumen der Notarin oder des Notars oder im Falle des § 11 Abs. 3 des Notariatsgesetzes der aufbewahrenden Notarin oder des aufbewahrenden Notars zu verwahren.
-4
-Für die Urkundensammlung und das Register der Erbrechts- und Güterrechtsurkunden gilt zusätzlich,
-dass die Verwahrung an einem Ort erfolgen muss, zu dem nur die Notarin oder der Notar oder im Fal le des § 11 Abs. 3 des Notariatsgesetzes die aufbewahrende Notarin oder der aufbewahrende Notar
-Zugriff hat.
-1
-
-§ 20
-1
-2
-
-Notariatsarchiv (§ 11, § 14 Abs. 2 und § 56 Notariatsgesetz) *
-
-Das Notariatsarchiv wird vom Staatsarchiv geführt.
-Ist die Beurkundungsbefugnis erloschen, so sind
-a)
-die Bände und Ordner der Urkundensammlungen samt alphabetischen Registern und
-Vollständigkeitsbescheinigungen sowie die chronologischen Register,
-b)
-die Siegel und
-c)
-die Stempel
+# III. Notariatssiegel (§ 13 Notariatsgesetz)
+
+###### § 10
+
+<sup>1</sup> Das Notariatssiegel und der Notariatsstempel haben den Namen und das Familienwappen oder ein ähnliches Zeichen zu enthalten und in deutschen oder lateinischen Worten darauf hinzuweisen, dass die Amtstätigkeit als Basler Notarin oder Basler Notar ausgeübt wird. Siegel und Stempel müssen zur Individualisierung der Notarin oder des Notars taugen. Ihr Durchmesser beträgt 30–40 mm.
+
+# IV. Beurkundungsverfahren (§§ 23–46 Notariatsgesetz)
+
+###### § 11 Willens- und Wissenserklärungen. Beurkundungsvorgang und Siegelung
+
+<sup>1</sup> Pläne und andere Abbildungen sind den Erschienenen zur Durchsicht vorzulegen.
+
+<sup>2</sup> Beilagen zur Urkunde können mitbeurkundet werden, indem sie während des Beurkundungsvorgangs gelesen und genehmigt werden. Auf mitbeurkundete Beilagen ist in den Erklärungen der Parteien im Hauptteil der Urkunde zu verweisen.
+
+<sup>3</sup> Bei Beurkundungen für das Ausland können auf Begehren der Erschienenen Verfahrenserleichterungen des Staates beachtet werden, dessen materielles Recht die Beurkundung des Geschäfts verlangt.
+
+###### § 12 \* …
+
+###### § 13 Elektronische Beglaubigungen und andere Vermerkbeurkundungen
+
+<sup>1</sup> Die Notarinnen und Notare sind ermächtigt, elektronische Ausfertigungen der von ihnen errichteten öffentlichen Urkunden zu erstellen sowie die Übereinstimmung der von ihnen erstellten elektronischen Kopien mit den Originaldokumenten auf Papier sowie die Echtheit von Unterschriften elektronisch zu beglaubigen. Zu diesem Behufe ist eine qualifizierte elektronische Signatur zu verwenden, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes über Zertifizierungsdienste im Bereich der elektronischen Signatur (Bundesgesetz über die elektronische Signatur, ZertES) vom 19. Dezember 2003 beruht. Vorschriften des Bundesrechts, welche die Interoperabilität der Informatiksysteme sowie die Integrität, Authentizität und Sicherheit der Daten gewährleisten, bleiben vorbehalten.
+
+# V. Gestalt der öffentlichen Urkunden (§§ 47–54 Notariatsgesetz)
+
+## (V.)1. Ingress[^3]
+
+###### § 14
+
+<sup>1</sup> Im Ingress der Urkunde sind als Zeugnis der Notarin oder des Notars die erforderlichen Angaben über die Parteien und die erschienenen Personen zu machen, bei der Beurkundung von Versammlungen und anderen Vorgängen zudem der Ort derselben.
+
+<sup>2</sup> Die genaue Bezeichnung der am Beurkundungsverfahren anwesenden Parteien, Vertreterinnen und Vertreter, Dolmetscherinnen und Dolmetscher sowie Beurkundungszeuginnen und -zeugen umfasst neben deren Namen mindestens einen Vornamen, das Geburtsdatum, den Wohnsitz, den schweizerischen Heimatort oder die ausländische Nationalität sowie allenfalls die weiteren, aufgrund eidgenössischer Erlasse erforderlichen Angaben.
+
+<sup>3</sup> Die gleichen Angaben sind bei der Protokollierung von Versammlungen und anderen Vorgängen zu machen bezüglich der leitenden Person. Ist diese im Handelsregister eingetragen, so genügen die dort enthaltenen Angaben.
+
+<sup>4</sup> Von nicht anwesenden Personen, die im Beurkundungsverfahren vertreten werden, sind neben Namen, Vornamen und Wohnsitz die weiteren aus der beglaubigten Vollmacht ersichtlichen Identifikationsmerkmale anzugeben.
+
+<sup>5</sup> Juristische Personen sind mit dem genauen Namen oder der Firma, Sitz und Rechtsform sowie allenfalls mit den weiteren aufgrund eidgenössischer Erlasse erforderlichen Angaben zu bezeichnen.
+
+<sup>6</sup> Anzugeben ist ferner die Art, wie die Notarin oder der Notar die Überzeugung von der Richtigkeit dieser Angaben erlangt hat. Die Identität von nicht persönlich bekannten Erschienenen ist durch Einsichtnahme in ein amtliches Ausweispapier zu prüfen.
+
+<sup>7</sup> Die Identität der nicht in leitender Funktion an der Versammlung teilnehmenden Personen sowie die Berechtigung ihrer Teilnahme und die Gültigkeit allfälliger Vertretungsverhältnisse sind von der Notarin oder dem Notar nicht zu prüfen. Dies gilt auch dann, wenn die an der Versammlung teilnehmenden Personen Erklärungen zu Protokoll abgeben. Ebenso sind schriftliche Erklärungen, deren Vorliegen die leitende Person bestätigt, von der Notarin oder dem Notar nicht zu prüfen.
+
+## (V.)2. Beurkundungsvermerk (Schlussvermerk)
+
+###### § 15
+
+<sup>1</sup> Bei der Beurkundung von Willens- oder Wissenserklärungen bezeugt die Notarin oder der Notar im Schlussvermerk, wie die Erschienenen von der Urkunde Kenntnis erhalten, ferner, dass sie die Urkunde nach erfolgter Kenntnisnahme genehmigt und unterzeichnet haben.
+
+<sup>2</sup> Anzugeben ist alles Weitere, was für die Beurteilung der Ordnungsmässigkeit des Beurkundungsverfahrens wesentlich ist. Dazu gehört insbesondere
+
+- a) bei Verfügungen von Todes wegen die Angabe, dass und während welcher Verfahrensschritte die Zeuginnen und Zeugen anwesend waren;
+- b) bei fremdsprachigen oder behinderten Teilnehmerinnen und Teilnehmern die Art, wie sie vom Inhalt der Urkunde Kenntnis erhalten und ihre Zustimmung geäussert haben.
+
+<sup>3</sup> Für jede mitbeurkundete Beilage zur Urkunde ist anzugeben, wie die Mitbeurkundung erfolgt ist.
+
+# VI. Urkundensammlungen und Register (§ 56 Notariatsgesetz)
+
+###### § 16 \* Registrierung der notariellen Akte
+
+<sup>1</sup> Alle notariellen Akte, d.h. alle öffentlichen Urkunden, Leistungsaufforderungen gemäss Art. 350 Abs. 1 ZPO, Bescheinigungen gemäss Art. 57 Abs. 4 LugÜ[^4] und Beglaubigungen, sind in einem der folgenden chronologischen Register einzutragen:
+
+- a) allgemeines Register (für alle Akte, die nicht unter b. oder c. fallen);
+- b) \* Erbrechts- und Güterrechtsregister (für Ehe- und Vermögensverträge, öffentliche letztwillige Verfügungen und Vorsorgeaufträge sowie Erbverträge);
+- c) Beglaubigungsregister.
+
+<sup>2</sup> Auf jedem Akt ist dessen Zuordnung zum einschlägigen Register und die Registernummer anzugeben.
+
+###### § 17 \* Urkundensammlungen
+
+<sup>1</sup> Unmittelbar nach der Errichtung wird von jedem gemäss § 16 Abs. 1 Bst. a. und b. zu registrierenden Akt samt Beilagen auf haltbarem Papier und mit haltbarer Farbe eine vollständige Kopie hergestellt und diese entweder in der allgemeinen oder in der erb- und güterrechtlichen Urkundensammlung in chronologischer Reihenfolge gesammelt.
+
+<sup>2</sup> In Abweichung von Abs. 1 wird mit Vermerkbeurkundungen von Erbgängen auf Wertpapieren gemäss § 54 Abs. 2 des Notariatsgesetzes verfahren. Von Beglaubigungen werden keine Kopien hergestellt.
+
+<sup>3</sup> Muss ein Geschäft einer Behörde zur Genehmigung vorgelegt werden, so ist der Kopie der Urkunde eine Kopie der erteilten Genehmigung beizufügen.
+
+<sup>4</sup> Bei Leistungsaufforderungen und Bescheinigungen ist eine Kopie der vollstreckbaren öffentlichen Urkunde beizufügen, es sei denn, eine solche befinde sich bereits aufgrund einer früheren Beurkundung in der Urkundensammlung; bei Leistungsaufforderungen ist ausserdem eine Kopie des Nachweises der Zustellung (Empfangsnachweis) beizufügen, ferner eine Kopie der Bestätigung über die erfolgte Zustellung, sofern eine solche der berechtigten Partei ausgehändigt wurde.
+
+<sup>5</sup> Wird auf Begehren der Parteien das Original der Urkunde in der Urkundensammlung aufbewahrt, so gelten die für die Kopien aufgestellten Regeln sinngemäss.
+
+###### § 18 \* Führung der Register
+
+<sup>1</sup> Die chronologischen Register enthalten für jeden Akt folgende Angaben:
+
+- a) Datum des Aktes (Jahr, Monat und Tag);
+- b) eine Registernummer, die das Jahr und eine am 1. Januar neu bei 1 beginnende oder eine über die Jahre fortlaufende Zahl enthält;
+- c) das beurkundete Geschäft oder die beurkundeten Geschäfte (Bezeichnung in Anlehnung an die Tarifpositionen der geltenden Verordnung über den Notariatstarif), bei den Akten gemäss ZPO und LugÜ den Vermerk «Leistungsaufforderung» oder «Bescheinigung » mit Bezeichnung und Datum der Urkunde, auf die sich der Akt bezieht, bei Leistungsaufforderungen zudem die Zustellungsform;
+- d) die Parteien, bei den Akten gemäss ZPO und LugÜ die berechtigte und die verpflichtete Partei, je unter Angabe von Vorname und Name oder Firma samt Wohnsitz oder Sitz;
+- e) gegebenenfalls das oder die betroffenen Grundstücke.
+
+<sup>2</sup> In den chronologischen Registern sind allfällige Bemerkungen nachzutragen, wie beispielsweise die Übergabe an eine Aufbewahrungsstelle, Aufhebung von Ehe- und Vermögensverträgen sowie Erbverträgen oder Widerruf letztwilliger Verfügungen, falls diese der Notarin oder dem Notar bekannt werden.
+
+<sup>3</sup> Die chronologischen Register werden gesondert in Buchform oder im Loseblattsystem geführt.
+
+<sup>4</sup> Das chronologische Register der Beglaubigungen (Beglaubigungsjournal) enthält abweichend von Abs. 1 Bst. c. bis e. hievor für jede Beglaubigung folgende Angaben:
+
+- a) eine kurze Bezeichnung des Inhalts des Schriftstücks, auf welches sich die beglaubigte Unterschrift oder (bei Kopien, Auszügen, Übersetzungen etc.) die Beglaubigung bezieht;
+- b) bei Unterschriftsbeglaubigungen: Vorname, Name und Wohnsitz der Person, deren Unterschrift beglaubigt wird, sowie die Tatsachen, aufgrund welcher sich die Notarin oder der Notar von der Identität der unterzeichnenden Person und von der Echtheit der Unterschrift überzeugt hat; bei Organverhältnissen ausserdem der vertretene Rechtsträger sowie die Eigenschaft und die Art der Zeichnung der zeichnungsberechtigten Person.
+
+###### § 19 \* Führung der Urkundensammlungen; Aufbewahrung der Urkundensammlungen und Register
+
+<sup>1</sup> Die Urkundensammlungen sind mindestens alle zwei Jahre zusammen mit je einem alphabethischen Register zu einem Band zu binden oder in einen Ring- oder Stiftordner mit 4-Ring- oder 4-Stift-Mechanik einzulegen sowie mit dem Ordner in der Weise mit Schnur und Siegel zu verbinden, dass aus diesem nichts herausgenommen werden kann; in jedem Band oder Ordner hat die Notarin oder der Notar unter Angabe der darin enthaltenen Registernummern dessen Vollständigkeit zu bescheinigen.
+
+<sup>2</sup> Das alphabethische Register hat zu jeder Partei die Registernummern derjenigen Urkunden anzugeben, in denen die Partei eine Erklärung abgibt oder in denen sie oder eine sie betreffende Angelegenheit Gegenstand einer Sachbeurkundung ist. Bei den Akten gemäss ZPO und LugÜ ist zu jeder berechtigten und verpflichteten Partei die entsprechende Registernummer anzugeben.
+
+<sup>3</sup> Die Urkundensammlungen samt ihren alphabethischen Registern und Vollständigkeitsbescheinigungen sowie die chronologischen Register sind bis zu ihrer Ablieferung an das Staatsarchiv in den Amtsräumen der Notarin oder des Notars oder im Falle des § 11 Abs. 3 des Notariatsgesetzes der aufbewahrenden Notarin oder des aufbewahrenden Notars zu verwahren.
+
+<sup>4</sup> Für die Urkundensammlung und das Register der Erbrechts- und Güterrechtsurkunden gilt zusätzlich, dass die Verwahrung an einem Ort erfolgen muss, zu dem nur die Notarin oder der Notar oder im Falle des § 11 Abs. 3 des Notariatsgesetzes die aufbewahrende Notarin oder der aufbewahrende Notar Zugriff hat.
+
+###### § 20 Notariatsarchiv (§ 11, § 14 Abs. 2 und § 56 Notariatsgesetz) \*
+
+<sup>1</sup> Das Notariatsarchiv wird vom Staatsarchiv geführt.
+
+<sup>2</sup> Ist die Beurkundungsbefugnis erloschen, so sind
+
+- a) die Bände und Ordner der Urkundensammlungen samt alphabetischen Registern und Vollständigkeitsbescheinigungen sowie die chronologischen Register,
+- b) die Siegel und
+- c) die Stempel
 
 zu inventarisieren und mitsamt einem Exemplar des Inventars dem Staatsarchiv abzuliefern.
-3
-Werden die Bände und Ordner der Urkundensammlungen samt alphabetischen Registern und Vollständigkeitsbescheinigungen sowie die chronologischen Register gemäss § 11 Abs. 4 des Notariatsgesetzes aufbewahrt, so ist ein Exemplar des Inventars dem Staatsarchiv und eines der aufbewahrenden
-Notarin oder dem aufbewahrenden Notar abzuliefern. Spätestens 30 Jahre nach Erlöschen der Beurkundungsbefugnis ist das aufbewahrte Gut dem Staatsarchiv abzuliefern.
-§ 21
 
-Benützung im Notariatsarchiv aufbewahrten Archivguts *
+<sup>3</sup> Werden die Bände und Ordner der Urkundensammlungen samt alphabetischen Registern und Vollständigkeitsbescheinigungen sowie die chronologischen Register gemäss § 11 Abs. 4 des Notariatsgesetzes aufbewahrt, so ist ein Exemplar des Inventars dem Staatsarchiv und eines der aufbewahrenden Notarin oder dem aufbewahrenden Notar abzuliefern. Spätestens 30 Jahre nach Erlöschen der Beurkundungsbefugnis ist das aufbewahrte Gut dem Staatsarchiv abzuliefern.
 
-Über schriftliche Gesuche um Benützung von im Notariatsarchiv aufbewahrten Archivguts, das 100
-Jahre alt oder jünger ist, entscheidet die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsde partementes. *
-2
-Für die Anfertigung einer Kopie eines Urkundenoriginals oder einer Urkundenkopie aus den archivierten Urkundensammlungen wird eine Gebühr von CHF 100 erhoben.
-1
+###### § 21 Benützung im Notariatsarchiv aufbewahrten Archivguts \*
 
-§ 22
+<sup>1</sup> Über schriftliche Gesuche um Benützung von im Notariatsarchiv aufbewahrten Archivguts, das 100 Jahre alt oder jünger ist, entscheidet die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartementes. \*
 
-Staatsarchiv
+<sup>2</sup> Für die Anfertigung einer Kopie eines Urkundenoriginals oder einer Urkundenkopie aus den archivierten Urkundensammlungen wird eine Gebühr von CHF 100 erhoben.
 
-Über Gesuche um Benützung von im Notariatsarchiv aufbewahrten mehr als 100 Jahre alten Archivguts entscheidet die Staatsarchivarin oder der Staatsarchivar.
-2
-Gebühren werden gemäss der Verordnung betreffend die Erhebung von Gebühren durch das Staatsarchiv vom 23. November 2004 erhoben.
-1
+###### § 22 Staatsarchiv
 
-6
+<sup>1</sup> Über Gesuche um Benützung von im Notariatsarchiv aufbewahrten mehr als 100 Jahre alten Archivguts entscheidet die Staatsarchivarin oder der Staatsarchivar.
 
-Notariatsverordnung
+<sup>2</sup> Gebühren werden gemäss der Verordnung betreffend die Erhebung von Gebühren durch das Staatsarchiv vom 23. November 2004 erhoben.
 
-292.110
+# VII. Honorar für die notariellen Verrichtungen (§ 57 Notariatsgesetz)
 
-VII. Honorar für die notariellen Verrichtungen (§ 57 Notariatsgesetz)
-§ 23
-Der den Notarinnen und Notaren für ihre Bemühungen zustehende Honoraranspruch ist in der Verordnung über den Notariatstarif vom 19. Juni 2001 geregelt.
-1
+###### § 23
 
-§ 24
-Die Gebühren, die die Notariatsaufsichtskommission für die gemäss § 57 Abs. 3 und 4 des Notariatsgesetzes vorzunehmenden Beurteilungen von Streitigkeiten über tarifarische und nicht-tarifarische Bemühungen erhebt, richten sich nach den Bestimmungen der Verordnung vom 20. Juni 1972 zum Gesetz über die Verwaltungsgebühren. *
-1
+<sup>1</sup> Der den Notarinnen und Notaren für ihre Bemühungen zustehende Honoraranspruch ist in der Verordnung über den Notariatstarif vom 19. Juni 2001 geregelt.
 
-VIIbis. Zuständigkeit *
-§ 24a *
-1
+###### § 24
 
-Das Justiz- und Sicherheitsdepartement ist das zuständige Departement gemäss dem Notariatsgesetz.
+<sup>1</sup> Die Gebühren, die die Notariatsaufsichtskommission für die gemäss § 57 Abs. 3 und 4 des Notariatsgesetzes vorzunehmenden Beurteilungen von Streitigkeiten über tarifarische und nicht-tarifarische Bemühungen erhebt, richten sich nach den Bestimmungen der Verordnung vom 20. Juni 1972 zum Gesetz über die Verwaltungsgebühren. \*
 
-VIII. Schlussbestimmungen
+# VII<sup>bis</sup>. Zuständigkeit \*
+
+###### § 24a \*
+
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist das zuständige Departement gemäss dem Notariatsgesetz.
+
+# VIII. Schlussbestimmungen
 
 1. Aufhebung bisherigen Rechts
+
 a) Die Verordnung betreffend Protokolle der Notare vom 21. Dezember 1971 wird aufgehoben.
+
 b) Die Verordnung betreffend die Erhebung einer Spruchgebühr bei Entscheidungen über Notariatskostenrechnungen vom 6. Juli 1964 wird aufgehoben.
+
 c) Das Reglement über die Prüfung der Notariatskandidaten vom 9. Juli 1913 wird aufgehoben.
+
 2. Publikation, Genehmigung, Wirksamkeit
+
 Diese Verordnung ist zu publizieren. Sie bedarf der Genehmigung des Bundes. Sie wird auf den 1. Januar 2008 wirksam.
 
-7
-
-292.110
-
-Notariatsverordnung
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-18.12.2007
-
-01.01.2008
-
-Erlass
-
-Erstfassung
-
 KB 22.12.2007
 
-09.12.2008
-
-01.01.2009
-
-§ 21 Abs. 1
-
-geändert
-
--
-
-09.12.2008
-
-01.01.2009
-
-Titel VII .
-
-eingefügt
-
--
-
-09.12.2008
-
-01.01.2009
-
-§ 24a
-
-eingefügt
-
--
-
-20.01.2009
-
-03.12.2009
-
-§ 7 Abs. 1
-
-aufgehoben
-
--
-
-06.12.2011
-
-01.01.2011
-
-§ 16
-
-totalrevidiert
-
--
-
-06.12.2011
-
-01.01.2011
-
-§ 17
-
-totalrevidiert
-
--
-
-06.12.2011
-
-01.01.2011
-
-§ 18
-
-totalrevidiert
-
--
-
-06.12.2011
-
-01.01.2011
-
-§ 19
-
-totalrevidiert
-
--
-
-06.12.2011
-
-01.01.2011
-
-§ 20
-
-Titel geändert
-
--
-
-06.12.2011
-
-01.01.2011
-
-§ 21
-
-Titel geändert
-
--
-
-28.06.2016
-
-01.07.2016
-
-Ingress
-
-geändert
-
-KB 02.07.2016
-
-28.06.2016
-
-01.07.2016
-
-Titel I.
-
-geändert
-
-KB 02.07.2016
-
-28.06.2016
-
-01.07.2016
-
-§ 9 Abs. 3
-
-geändert
-
-KB 02.07.2016
-
-28.06.2016
-
-01.07.2016
-
-§ 16 Abs. 1, lit. b)
-
-geändert
-
-KB 02.07.2016
-
-28.06.2016
-
-01.07.2016
-
-§ 24 Abs. 1
-
-geändert
-
-KB 02.07.2016
-
-bis
-
-8
-
-292.110
-
-Notariatsverordnung
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-18.12.2007
-
-01.01.2008
-
-Erstfassung
-
-KB 22.12.2007
-
-Ingress
-
-28.06.2016
-
-01.07.2016
-
-geändert
-
-KB 02.07.2016
-
-Titel I.
-
-28.06.2016
-
-01.07.2016
-
-geändert
-
-KB 02.07.2016
-
-§ 7 Abs. 1
-
-20.01.2009
-
-03.12.2009
-
-aufgehoben
-
--
-
-§ 9 Abs. 3
-
-28.06.2016
-
-01.07.2016
-
-geändert
-
-KB 02.07.2016
-
-§ 16
-
-06.12.2011
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 16 Abs. 1, lit. b)
-
-28.06.2016
-
-01.07.2016
-
-geändert
-
-KB 02.07.2016
-
-§ 17
-
-06.12.2011
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 18
-
-06.12.2011
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 19
-
-06.12.2011
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 20
-
-06.12.2011
-
-01.01.2011
-
-Titel geändert
-
--
-
-§ 21
-
-06.12.2011
-
-01.01.2011
-
-Titel geändert
-
--
-
-§ 21 Abs. 1
-
-09.12.2008
-
-01.01.2009
-
-geändert
-
--
-
-§ 24 Abs. 1
-
-28.06.2016
-
-01.07.2016
-
-geändert
-
-KB 02.07.2016
-
-Titel VII .
-
-09.12.2008
-
-01.01.2009
-
-eingefügt
-
--
-
-§ 24a
-
-09.12.2008
-
-01.01.2009
-
-eingefügt
-
--
-
-bis
-
-9
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 18.12.2007 | 01.01.2008 | Erlass | Erstfassung | KB 22.12.2007 |
+| 09.12.2008 | 01.01.2009 | § 21 Abs. 1 | geändert | - |
+| 09.12.2008 | 01.01.2009 | Titel VII<sup>bis</sup>. | eingefügt | - |
+| 09.12.2008 | 01.01.2009 | § 24a | eingefügt | - |
+| 20.01.2009 | 03.12.2009 | § 7 Abs. 1 | aufgehoben | - |
+| 06.12.2011 | 01.01.2011 | § 16 | totalrevidiert | - |
+| 06.12.2011 | 01.01.2011 | § 17 | totalrevidiert | - |
+| 06.12.2011 | 01.01.2011 | § 18 | totalrevidiert | - |
+| 06.12.2011 | 01.01.2011 | § 19 | totalrevidiert | - |
+| 06.12.2011 | 01.01.2011 | § 20 | Titel geändert | - |
+| 06.12.2011 | 01.01.2011 | § 21 | Titel geändert | - |
+| 28.06.2016 | 01.07.2016 | Ingress | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | Titel I. | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 9 Abs. 3 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 16 Abs. 1, lit. b) | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 24 Abs. 1 | geändert | KB 02.07.2016 |
+| 30.06.2026 | 01.08.2026 | Erlasstitel | geändert | KB 4.7.2026 |
+| 30.06.2026 | 01.08.2026 | Ingress | geändert | KB 4.7.2026 |
+| 30.06.2026 | 01.08.2026 | § 12 | aufgehoben | KB 4.7.2026 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.12.2007 | 01.01.2008 | Erstfassung | KB 22.12.2007 |
+| Erlasstitel | 30.06.2026 | 01.08.2026 | geändert | KB 4.7.2026 |
+| Ingress | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| Ingress | 30.06.2026 | 01.08.2026 | geändert | KB 4.7.2026 |
+| Titel I. | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 7 Abs. 1 | 20.01.2009 | 03.12.2009 | aufgehoben | - |
+| § 9 Abs. 3 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 12 | 30.06.2026 | 01.08.2026 | aufgehoben | KB 4.7.2026 |
+| § 16 | 06.12.2011 | 01.01.2011 | totalrevidiert | - |
+| § 16 Abs. 1, lit. b) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 17 | 06.12.2011 | 01.01.2011 | totalrevidiert | - |
+| § 18 | 06.12.2011 | 01.01.2011 | totalrevidiert | - |
+| § 19 | 06.12.2011 | 01.01.2011 | totalrevidiert | - |
+| § 20 | 06.12.2011 | 01.01.2011 | Titel geändert | - |
+| § 21 | 06.12.2011 | 01.01.2011 | Titel geändert | - |
+| § 21 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 24 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| Titel VII<sup>bis</sup>. | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 24a | 09.12.2008 | 01.01.2009 | eingefügt | - |
+
+[^1]: SG 292.100
+[^2]: § 5 Abs. 4: Datum redaktionell berichtigt.
+[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+[^4]: § 16 Abs. 1: Übereinkommen über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen, LugÜ) vom 30. 10. 2007 (SR 0.275.12).
