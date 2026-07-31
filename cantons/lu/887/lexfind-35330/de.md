@@ -3,369 +3,286 @@ jurisdiction: "LU"
 number: "887"
 title: "Gesetz über die familienergänzende Kinderbetreuung"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/260091/de"
+version: "2026-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/887/versions/4835/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35330"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 887
-Gesetz
-über die familienergänzende Kinderbetreuung
+887
+
+Gesetz<br>über die familienergänzende Kinderbetreuung
+
 (Kinderbetreuungsgesetz, KiBeG)
-vom 16. Juni 2025 (Stand 1. Januar 2026)
+
+vom 16.06.2025 (Stand 01.08.2026)
 
 Der Kantonsrat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 17. Dezember 20241,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 17. Dezember 2024[^1],
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-§ 1
+# 1 Allgemeine Bestimmungen
 
-Zweck
-Dieses Gesetz bezweckt, die Qualität, die Verfügbarkeit und die Finanzierung der vorschulischen familienergänzenden Kinderbetreuung zu gewährleisten. Es soll insbesondere
-a.
-die Vereinbarkeit von Familie und Erwerbstätigkeit oder Ausbildung erleichtern,
-b.
-ein ausreichendes Angebot der vorschulischen familienergänzenden Kinderbetreuung und die Qualität dieser Betreuungsangebote sicherstellen,
-c.
-die Chancengerechtigkeit für die Kinder verbessern und sie in ihrer Entwicklung
-fördern.
-2
-Es regelt die Organisation, die Bewilligung von Angeboten der vorschulischen familienergänzenden Kinderbetreuung und deren Aufsicht sowie die Gewährung von Beiträgen für die familienergänzende Kinderbetreuung und die Finanzierung dieser Beiträge.
-1
+###### § 1 Zweck
 
-1
+<sup>1</sup> Dieses Gesetz bezweckt, die Qualität, die Verfügbarkeit und die Finanzierung der vorschulischen familienergänzenden Kinderbetreuung zu gewährleisten. Es soll insbesondere
 
-*
+- a. die Vereinbarkeit von Familie und Erwerbstätigkeit oder Ausbildung erleichtern,
+- b. ein ausreichendes Angebot der vorschulischen familienergänzenden Kinderbetreuung und die Qualität dieser Betreuungsangebote sicherstellen,
+- c. die Chancengerechtigkeit für die Kinder verbessern und sie in ihrer Entwicklung fördern.
 
-B 42-2024
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>2</sup> Es regelt die Organisation, die Bewilligung von Angeboten der vorschulischen familienergänzenden Kinderbetreuung und deren Aufsicht sowie die Gewährung von Beiträgen für die familienergänzende Kinderbetreuung und die Finanzierung dieser Beiträge.
 
-G 2025-095
+###### § 2 Geltungsbereich
 
-2
+<sup>1</sup> Dieses Gesetz gilt für folgende Angebote der familienergänzenden Kinderbetreuung mit Standort im Kanton Luzern, die regelmässig und gegen Entgelt für Kinder im Vorschulalter zur Verfügung stehen:
 
-Nr. 887
+- a. die Betreuung in Kindertagesstätten,
+- b. die Betreuung in Tagesfamilien,
+- c. die Vermittlung und die Begleitung durch Tagesfamilienorganisationen.
 
-§ 2
+<sup>2</sup> Es ist teilweise anwendbar für Spielgruppen.
 
-Geltungsbereich
-Dieses Gesetz gilt für folgende Angebote der familienergänzenden Kinderbetreuung
-mit Standort im Kanton Luzern, die regelmässig und gegen Entgelt für Kinder im Vorschulalter zur Verfügung stehen:
-a.
-die Betreuung in Kindertagesstätten,
-b.
-die Betreuung in Tagesfamilien,
-c.
-die Vermittlung und die Begleitung durch Tagesfamilienorganisationen.
-2
-Es ist teilweise anwendbar für Spielgruppen.
-1
+###### § 3 Begriffsbestimmungen
 
-§ 3
+<sup>1</sup> Es gelten folgende Begriffsbestimmungen:
 
-Begriffsbestimmungen
-Es gelten folgende Begriffsbestimmungen:
-a.
-Kindertagesstätte: Ein Betreuungsangebot für Kinder im Vorschulalter, welches
-regelmässig an mindestens fünf Halbtagen pro Woche geöffnet ist und mehr als
-fünf Betreuungsplätze anbietet.
-b.
-Tagesfamilie: Eine Familie, die regelmässig ein bis maximal fünf Kinder gegen
-Entgelt tagsüber in ihrem Haushalt stundenweise oder ganztägig betreut.
-c.
-Tagesfamilienorganisation: Eine Organisation, die Tagesfamilien anstellt, an Erziehungsberechtigte vermittelt und das Betreuungsangebot fachlich begleitet.
-d.
-Spielgruppe: Ein Spielangebot, in welchem sich Kinder im Vorschulalter einmal
-oder mehrmals wöchentlich während je maximal eines halben Tages treffen.
-e.
-Kind im Vorschulalter: Ein Kind im Alter von drei Monaten bis zum Eintritt ins
-obligatorische Kindergartenjahr.
-f.
-Erziehungsberechtigte: Die Eltern oder der Elternteil, der nach Massgabe des
-Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 19072 zur Betreuung des Kindes berechtigt ist.
-g.
-Standardkosten: Die für die Berechnung der Betreuungsgutscheine massgebenden
-Kosten pro Betreuungsplatz oder Betreuungsstunde.
-h.
-Betreuungsgutschein: Finanzieller Beitrag der Wohnsitzgemeinde an die Erziehungsberechtigten für die familienergänzende Betreuung eines Kindes im Vorschulalter durch eine Kindertagesstätte oder durch eine einer Tagesfamilienorganisation angeschlossene Tagesfamilie.
-1
+- a. Kindertagesstätte: Ein Betreuungsangebot für Kinder im Vorschulalter, welches regelmässig an mindestens fünf Halbtagen pro Woche geöffnet ist und mehr als fünf Betreuungsplätze anbietet.
+- b. Tagesfamilie: Eine Familie, die regelmässig ein bis maximal fünf Kinder gegen Entgelt tagsüber in ihrem Haushalt stundenweise oder ganztägig betreut.
+- c. Tagesfamilienorganisation: Eine Organisation, die Tagesfamilien anstellt, an Erziehungsberechtigte vermittelt und das Betreuungsangebot fachlich begleitet.
+- d. Spielgruppe: Ein Spielangebot, in welchem sich Kinder im Vorschulalter einmal oder mehrmals wöchentlich während je maximal eines halben Tages treffen.
+- e. Kind im Vorschulalter: Ein Kind im Alter von drei Monaten bis zum Eintritt ins obligatorische Kindergartenjahr.
+- f. Erziehungsberechtigte: Die Eltern oder der Elternteil, der nach Massgabe des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^2] zur Betreuung des Kindes berechtigt ist.
+- g. Standardkosten: Die für die Berechnung der Betreuungsgutscheine massgebenden Kosten pro Betreuungsplatz oder Betreuungsstunde.
+- h. Betreuungsgutschein: Finanzieller Beitrag der Wohnsitzgemeinde an die Erziehungsberechtigten für die familienergänzende Betreuung eines Kindes im Vorschulalter durch eine Kindertagesstätte oder durch eine einer Tagesfamilienorganisation angeschlossene Tagesfamilie.
 
-2 Organisation
-§ 4
+# 2 Organisation
 
-Kanton
-Der Regierungsrat legt nach Anhörung der Gemeinden die Mindestvorgaben für die
-Qualitätsstandards von Kindertagesstätten und privaten Tagesfamilienorganisationen
-fest. Er kann Empfehlungen von privaten oder öffentlichen Organisationen für verbindlich erklären.
-1
+###### § 4 Kanton
 
-2
+<sup>1</sup> Der Regierungsrat legt nach Anhörung der Gemeinden die Mindestvorgaben für die Qualitätsstandards von Kindertagesstätten und privaten Tagesfamilienorganisationen fest. Er kann Empfehlungen von privaten oder öffentlichen Organisationen für verbindlich erklären.
 
-SR 210
+<sup>2</sup> Er bestimmt die Standardkosten für die Kindertagesstätten und für die einer Tagesfamilienorganisation angeschlossenen Tagesfamilien. Die Standardkosten werden alle zwei Jahre überprüft und bei Bedarf angepasst. Die Standardkosten entsprechen den anrechenbaren Durchschnittskosten zur Erfüllung der Mindestvorgaben für die Qualitätsstandards. Sie umfassen insbesondere die Personal-, Verwaltungs-, Miet- und Infrastrukturkosten sowie die Kosten für Hauswirtschaft, Qualitätssicherung und Weiterentwicklung.
 
-Nr. 887
+<sup>3</sup> Die zuständige Dienststelle führt ein Kompetenzzentrum für die vorschulische familienergänzende Kinderbetreuung. Dieses sorgt für die Weiterentwicklung und die Koordination der Angebote und bietet Beratung für den Aufbau solcher Angebote an.
 
-3
+<sup>4</sup> Sie führt ein regelmässiges Monitoring der familienergänzenden Kinderbetreuung durch, das Aufschluss gibt über die Nutzung und die Bedarfsorientierung des Angebots sowie über die Wirkung der Betreuungsgutscheine.
 
-2
+<sup>5</sup> Sie richtet den anspruchsberechtigten Betreuungsangeboten die Beiträge für den erhöhten Betreuungsaufwand gemäss § 22 aus.
 
-Er bestimmt die Standardkosten für die Kindertagesstätten und für die einer Tagesfamilienorganisation angeschlossenen Tagesfamilien. Die Standardkosten werden alle
-zwei Jahre überprüft und bei Bedarf angepasst. Die Standardkosten entsprechen den anrechenbaren Durchschnittskosten zur Erfüllung der Mindestvorgaben für die Qualitätsstandards. Sie umfassen insbesondere die Personal-, Verwaltungs-, Miet- und Infrastrukturkosten sowie die Kosten für Hauswirtschaft, Qualitätssicherung und Weiterentwicklung.
-3
+###### § 5 Gemeinden
 
-Die zuständige Dienststelle führt ein Kompetenzzentrum für die vorschulische familienergänzende Kinderbetreuung. Dieses sorgt für die Weiterentwicklung und die Koordination der Angebote und bietet Beratung für den Aufbau solcher Angebote an.
-4
+<sup>1</sup> Die Gemeinden stellen ein ausreichendes Angebot an vorschulischer familienergänzender Kinderbetreuung von hinreichender Qualität sicher.
 
-Sie führt ein regelmässiges Monitoring der familienergänzenden Kinderbetreuung
-durch, das Aufschluss gibt über die Nutzung und die Bedarfsorientierung des Angebots
-sowie über die Wirkung der Betreuungsgutscheine.
-5
+<sup>2</sup> Sie können das Angebot selbst oder gemeinsam mit anderen Gemeinden erbringen oder durch Leistungsvereinbarungen mit Dritten sicherstellen.
 
-Sie richtet den anspruchsberechtigten Betreuungsangeboten die Beiträge für den erhöhten Betreuungsaufwand gemäss § 22 aus.
+<sup>3</sup> Sie prüfen den Anspruch auf Betreuungsgutscheine und richten den Erziehungsberechtigten die Beiträge aus.
 
-§ 5
+###### § 6 Kommunale Qualitätsstandards
 
-Gemeinden
-Die Gemeinden stellen ein ausreichendes Angebot an vorschulischer familienergänzender Kinderbetreuung von hinreichender Qualität sicher.
-1
+<sup>1</sup> Die Gemeinden können für die auf ihrem Gemeindegebiet tätigen Kindertagesstätten über die Mindestvorgaben hinausgehende Qualitätsstandards festlegen. Diese sind von der zuständigen Dienststelle zu genehmigen.
 
-2
+<sup>2</sup> Gelten höhere kommunale Qualitätsstandards, hat die Gemeinde den Kindertagesstätten die dadurch verursachten Mehrkosten zu vergüten.
 
-Sie können das Angebot selbst oder gemeinsam mit anderen Gemeinden erbringen
-oder durch Leistungsvereinbarungen mit Dritten sicherstellen.
-3
+# 3 Bewilligung und Aufsicht
 
-Sie prüfen den Anspruch auf Betreuungsgutscheine und richten den Erziehungsberechtigten die Beiträge aus.
+###### § 7 Bewilligungspflicht
 
-§ 6
+<sup>1</sup> Kindertagesstätten und private Tagesfamilienorganisationen bedürfen einer Bewilligung der zuständigen Dienststelle. Die Bewilligungserteilung kann Dritten übertragen werden.
 
-Kommunale Qualitätsstandards
-Die Gemeinden können für die auf ihrem Gemeindegebiet tätigen Kindertagesstätten
-über die Mindestvorgaben hinausgehende Qualitätsstandards festlegen. Diese sind von
-der zuständigen Dienststelle zu genehmigen.
-1
+<sup>2</sup> Die Bewilligung wird erteilt, wenn das Angebot
 
-2
+- a. den Bestimmungen der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^3] entspricht und
+- b. die kantonalen Vorgaben und Qualitätsstandards einhält.
 
-Gelten höhere kommunale Qualitätsstandards, hat die Gemeinde den Kindertagesstätten die dadurch verursachten Mehrkosten zu vergüten.
-
-3 Bewilligung und Aufsicht
-§ 7
-
-Bewilligungspflicht
-Kindertagesstätten und private Tagesfamilienorganisationen bedürfen einer Bewilligung der zuständigen Dienststelle. Die Bewilligungserteilung kann Dritten übertragen
-werden.
-1
-
-4
-
-Nr. 887
-
-2
-
-Die Bewilligung wird erteilt, wenn das Angebot
-a.
-den Bestimmungen der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 19773 entspricht und
-b.
-die kantonalen Vorgaben und Qualitätsstandards einhält.
 Die Bewilligung kann mit Auflagen und Bedingungen verbunden und befristet werden.
-3
 
-Gelten höhere kommunale Qualitätsstandards, ist die Gemeinde zuständig für die Bewilligung der auf ihrem Gemeindegebiet tätigen Kindertagesstätten.
-4
+<sup>3</sup> Gelten höhere kommunale Qualitätsstandards, ist die Gemeinde zuständig für die Bewilligung der auf ihrem Gemeindegebiet tätigen Kindertagesstätten.
 
-Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
-§ 8
+###### § 8 Meldepflicht
 
-Meldepflicht
-Wer eine Spielgruppe führt, hat dies der Gemeinde zu melden, in der das Spielangebot
-stattfindet.
-1
+<sup>1</sup> Wer eine Spielgruppe führt, hat dies der Gemeinde zu melden, in der das Spielangebot stattfindet.
 
-2
+<sup>2</sup> Die Meldepflicht der Tagesfamilien an die Gemeinde richtet sich nach Artikel 12 der Pflegekinderverordnung[^4].
 
-Die Meldepflicht der Tagesfamilien an die Gemeinde richtet sich nach Artikel 12 der
-Pflegekinderverordnung4.
-3
+<sup>3</sup> Die Tagesfamilien haben nachzuweisen, dass sie den Bestimmungen der Pflegekinderverordnung[^5] entsprechen.
 
-Die Tagesfamilien haben nachzuweisen, dass sie den Bestimmungen der Pflegekinderverordnung5 entsprechen.
-4
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
-Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+###### § 9 Aufsicht
 
-§ 9
+<sup>1</sup> Die zuständigen Stellen gemäss § 7 Absätze 1 und 3 sowie § 8 Absatz 2 üben die Aufsicht nach den Bestimmungen der Pflegekinderverordnung[^6] aus. Sie begleiten und überwachen die Einhaltung der Bewilligungsvoraussetzungen und prüfen die Voraussetzungen für die Weiterführung des Pflegeverhältnisses nach diesem Gesetz und der Verordnung.
 
-Aufsicht
-Die zuständigen Stellen gemäss § 7 Absätze 1 und 3 sowie § 8 Absatz 2 üben die Aufsicht nach den Bestimmungen der Pflegekinderverordnung6 aus. Sie begleiten und überwachen die Einhaltung der Bewilligungsvoraussetzungen und prüfen die Voraussetzungen für die Weiterführung des Pflegeverhältnisses nach diesem Gesetz und der Verordnung.
-1
+<sup>2</sup> Gemeinden, die gemäss § 7 Absatz 3 für die Bewilligung für die auf ihrem Gemeindegebiet tätigen Kindertagesstätten zuständig sind, haben der zuständigen Dienststelle über ihre Aufsichtstätigkeit Bericht zu erstatten.
 
-2
+###### § 10 Mitwirkungspflichten
 
-Gemeinden, die gemäss § 7 Absatz 3 für die Bewilligung für die auf ihrem Gemeindegebiet tätigen Kindertagesstätten zuständig sind, haben der zuständigen Dienststelle über
-ihre Aufsichtstätigkeit Bericht zu erstatten.
+<sup>1</sup> Die Angebote der familienergänzenden Kinderbetreuung gemäss § 2 sind verpflichtet, die für die Bewilligung und die Aufsicht sowie für die Bestimmung der Standardkosten erforderlichen Daten zu erheben, der zuständigen Behörde die erforderlichen Unterlagen bereitzustellen und die erforderlichen Auskünfte zu erteilen sowie ihr den Zutritt zu den Räumlichkeiten zu gewähren.
 
-§ 10
+<sup>2</sup> Sie haben einen Wechsel der Trägerschaft, der pädagogischen und betriebswirtschaftlichen Leitung, Änderungen in der Organisation sowie Vorkommnisse von besonderer Tragweite, welche die Gesundheit oder die Sicherheit der betreuten Kinder betreffen, umgehend zu melden.
 
-Mitwirkungspflichten
-Die Angebote der familienergänzenden Kinderbetreuung gemäss § 2 sind verpflichtet,
-die für die Bewilligung und die Aufsicht sowie für die Bestimmung der Standardkosten
-erforderlichen Daten zu erheben, der zuständigen Behörde die erforderlichen Unterlagen
-bereitzustellen und die erforderlichen Auskünfte zu erteilen sowie ihr den Zutritt zu den
-Räumlichkeiten zu gewähren.
-1
+###### § 11 Widerruf der Bewilligung und Aufnahmeverbot
 
-3
-4
-5
-6
+<sup>1</sup> Die Bewilligung zur Führung einer Kindertagesstätte oder einer Tagesfamilienorganisation wird entzogen, wenn die Voraussetzungen gemäss diesem Gesetz und der Verordnung nicht mehr erfüllt sind, oder wenn wiederholt oder schwerwiegend gegen dieses Gesetz oder die darauf gestützten Erlasse und Entscheide verstossen wurde.
 
-SR 211.222.338
-SR 211.222.338
-SR 211.222.338
-SR 211.222.338
+<sup>2</sup> Die zuständige Behörde verfügt die sofortige Schliessung des Betreuungsangebots, wenn das Kindeswohl wiederholt oder akut gefährdet ist.
 
-Nr. 887
+<sup>3</sup> Das Aufnahmeverbot betreffend die Tagesfamilien richtet sich nach Artikel 12 der Pflegekinderverordnung[^7].
 
-5
+# 4 Betreuungsgutscheine
 
-2
+###### § 12 \* Anspruchsberechtigung
 
-Sie haben einen Wechsel der Trägerschaft, der pädagogischen und betriebswirtschaftlichen Leitung, Änderungen in der Organisation sowie Vorkommnisse von besonderer
-Tragweite, welche die Gesundheit oder die Sicherheit der betreuten Kinder betreffen,
-umgehend zu melden.
+<sup>1</sup> Erwerbstätigen, stellensuchenden oder sich in Ausbildung befindenden Erziehungsberechtigten mit Wohnsitz im Kanton Luzern werden auf Gesuch hin Beiträge an die Kosten für die familienergänzende Betreuung ihrer Vorschulkinder gewährt.
 
-§ 11
+<sup>2</sup> Die Betreuungsgutscheine werden gewährt für Angebote der vorschulischen familienergänzenden Kinderbetreuung im Kanton Luzern sowie für entsprechende ausserkantonale Angebote, wenn diese einer öffentlichen Aufsicht unterstehen.
 
-Widerruf der Bewilligung und Aufnahmeverbot
-Die Bewilligung zur Führung einer Kindertagesstätte oder einer Tagesfamilienorganisation wird entzogen, wenn die Voraussetzungen gemäss diesem Gesetz und der Verordnung nicht mehr erfüllt sind, oder wenn wiederholt oder schwerwiegend gegen dieses
-Gesetz oder die darauf gestützten Erlasse und Entscheide verstossen wurde.
-1
+<sup>3</sup> Für die Inanspruchnahme eines Angebots der schulergänzenden Kinderbetreuung während des freiwilligen Kindergartenjahres werden keine Betreuungsgutscheine ausgerichtet.
 
-2
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung, insbesondere den Mindestumfang der Erwerbstätigkeit, der Ausbildung und der Stellensuche. Er kann unabhängig von der zeitlichen Inanspruchnahme durch Erwerbstätigkeit, Ausbildung oder Stellensuche (Beschäftigungsgrad) einen Anspruch auf Betreuungsgutscheine aus anderen Gründen vorsehen.
 
-Die zuständige Behörde verfügt die sofortige Schliessung des Betreuungsangebots,
-wenn das Kindeswohl wiederholt oder akut gefährdet ist.
-3
+###### § 13 \* Höhe der Betreuungsgutscheine
 
-Das Aufnahmeverbot betreffend die Tagesfamilien richtet sich nach Artikel 12 der
-Pflegekinderverordnung7.
+<sup>1</sup> Massgebend für die Höhe der Betreuungsgutscheine sind der Beschäftigungsgrad und das Einkommen der Erziehungsberechtigten sowie der Umfang der familienergänzenden Betreuung des Kindes.
 
-4…
-5 Beiträge für erhöhten Betreuungsaufwand
-§ 22
+<sup>2</sup> Der Regierungsrat legt nach Anhörung der Gemeinden die Höhe der Betreuungsgutscheine und die den Anspruch ausschliessende Obergrenze des massgebenden Einkommens fest. Er berücksichtigt dabei, dass
 
-Beiträge für erhöhten Betreuungsaufwand
-Den Angeboten der familienergänzenden Kinderbetreuung nach § 2 Absatz 1 werden
-Beiträge zur Abgeltung der Mehrkosten für die Betreuung von Kindern mit erhöhtem
-Betreuungsbedarf gewährt.
-1
+- a. die Betreuungsgutscheine die kantonalen Standardkosten nicht übersteigen,
+- b. die Höhe der Betreuungsgutscheine sich nach der wirtschaftlichen Leistungsfähigkeit der erziehungsberechtigten Personen richtet,
+- c. die wirtschaftliche Leistungsfähigkeit aufgrund des massgebenden Einkommens gemäss § 14 unter Berücksichtigung wesentlicher Einkommensveränderungen ermittelt wird,
+- d. Erziehungsberechtigte sowohl mit tiefem als auch mit mittlerem Einkommen Betreuungsgutscheine erhalten,
+- e. das Subventionsmodell wirkungsvolle Arbeitsanreize setzt und
+- f. den Erziehungsberechtigten ein Eigenbeitrag von mindestens 10 Franken pro Betreuungstag verbleibt.
 
-2
+###### § 14 \* Massgebendes Einkommen
 
-Die Beiträge sind von den Angeboten der familienergänzenden Kinderbetreuung bei
-der zuständigen Dienststelle zu beantragen. Mit der Antragstellung gilt für die Angebote
-sinngemäss die Auskunftspflicht gemäss § 16 Absatz 1.
-3
+<sup>1</sup> Das für den Anspruch auf Betreuungsgutscheine massgebende Einkommen errechnet sich nach den Bestimmungen des Gesetzes über die Verbilligung der Prämien der Krankenversicherung vom 24. Januar 1995[^8] sowie der Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung vom 12. Dezember 1995[^9]. Dies gilt auch für Personen, die an der Quelle besteuert werden.
 
-Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+<sup>2</sup> Haben sich die wirtschaftlichen Verhältnisse seit der letzten rechtskräftigen Steuerveranlagung wesentlich geändert, können beim Entscheid die tatsächlichen Einkommens- und Vermögensverhältnisse berücksichtigt werden.
 
-§ 23
+<sup>3</sup> Haben sich die persönlichen, die familiären oder die wirtschaftlichen Verhältnisse seit der letzten Festsetzung der Betreuungsgutscheine wesentlich geändert, wird die Höhe der Betreuungsgutscheine auf Gesuch hin oder von Amtes wegen angepasst.
 
-Finanzierung
-Die Kosten der Beiträge sowie die Verwaltungskosten werden je zur Hälfte vom
-Kanton und von der Gesamtheit der Gemeinden getragen. Der Anteil der einzelnen
-Gemeinden berechnet sich nach Massgabe ihrer ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern.
-1
+###### § 15 \* Gesuch
 
-7
+<sup>1</sup> Das Gesuch um Betreuungsgutscheine ist von der erziehungsberechtigten Person an ihrem zivilrechtlichen Wohnsitz bei der Gemeinde nach deren Vorgaben einzureichen.
 
-SR 211.222.338
+<sup>2</sup> Die Gemeinde prüft das Gesuch auf Vollständigkeit und veranlasst, wenn nötig, zusätzliche Abklärungen. Sie kontrolliert die Personalien und trägt die zur Berechnung des Anspruchs notwendigen Steuerdaten ein. Zu diesem Zweck kann sie die erforderlichen Daten von der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^10] sowie von der Steuerdatenbank gemäss § 135 des Steuergesetzes vom 22. November 1999[^11] abrufen.
 
-6
+###### § 16 \* Auskunftspflicht
 
-Nr. 887
+<sup>1</sup> Personen, die um Betreuungsgutscheine ersuchen, haben den zuständigen Organen die nötigen Auskünfte wahrheitsgetreu zu erteilen und nötigenfalls zu belegen. Mit der Gesuchstellung werden die zuständigen Organe ermächtigt, die zur Anspruchsprüfung und -berechnung erforderlichen Informationen bei Behörden und den Angeboten der familienergänzenden Kinderbetreuung gemäss § 2 Absatz 1 einzuholen.
 
-6 Schlussbestimmungen
-§ 24
+<sup>2</sup> Die Verwaltungs- und Rechtspflegeorgane des Kantons und der Gemeinden sowie die Angebote der familienergänzenden Kinderbetreuung gemäss § 2 Absatz 1 sind verpflichtet, den zuständigen Organen kostenlos die erforderlichen Auskünfte zu erteilen und die nötigen Unterlagen zur Verfügung zu stellen.
 
-Schweigepflicht
-Alle Personen, die mit der Durchführung dieses Gesetzes betraut sind, haben über ihre
-Wahrnehmungen Verschwiegenheit zu bewahren. Die Vorschriften über den Datenschutz sind einzuhalten.
-1
+###### § 17 \* Auszahlung
 
-§ 25
+<sup>1</sup> Die Betreuungsgutscheine werden von der Gemeinde an die Gesuchstellenden ausbezahlt. Kommen diese ihren finanziellen Verpflichtungen gegenüber den betreuenden Institutionen nicht nach, kann die Auszahlung direkt an das Betreuungsangebot erfolgen.
 
-Rechtsmittel
-Gegen Entscheide über die Gewährung von Betreuungsgutscheinen ist die Einsprache
-zulässig.
-1
+###### § 18 \* Meldepflicht und Rückerstattung
 
-2
+<sup>1</sup> Die Erziehungsberechtigten sind verpflichtet, wesentliche Änderungen der tatsächlichen oder rechtlichen Verhältnisse, insbesondere einen Wohnsitzwechsel, eine Änderung des Beschäftigungsgrades, des Einkommens, des Betreuungsumfangs oder die Beendigung der familienergänzenden Betreuung, umgehend der zuständigen Gemeinde zu melden.
 
-Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege
-vom 3. Juli 19728.
+<sup>2</sup> Zu Unrecht erhaltene oder zweckentfremdete Betreuungsgutscheine sind zurückzuerstatten. Eine Verrechnung ist zulässig.
 
-§ 26
+<sup>3</sup> Der Anspruch auf Rückerstattung erlischt, wenn er von der zuständigen Behörde nicht innert eines Jahres seit Kenntnis eines Rückerstattungsgrundes geltend gemacht wird, jedoch spätestens zehn Jahre nach der Auszahlung der einzelnen Leistung.
 
-Übergangsbestimmungen
-Die Angebote der familienergänzenden Kinderbetreuung haben die Mindestvorgaben
-für die Qualitätsstandards gemäss § 4 Absatz 1 spätestens zwei Jahre nach Inkrafttreten
-dieses Gesetzes zu erfüllen.
-1
+###### § 19 \* Finanzierung
 
-2
+<sup>1</sup> Der Kanton vergütet den Gemeinden 50 Prozent der von ihnen ausgerichteten Betreuungsgutscheine.
 
-Nach bisherigem Recht erteilte Bewilligungen der Gemeinden für Kindertagesstätten
-behalten bis längstens zwei Jahre nach Inkrafttreten dieses Gesetzes ihre Gültigkeit. Private Tagesfamilienorganisationen müssen spätestens zwei Jahre nach Inkrafttreten dieses Gesetzes über eine Bewilligung verfügen.
-3
+<sup>2</sup> Die Gemeinden stellen dem Kanton für dessen Anteil halbjährlich Rechnung. Sie haben dem Kanton auf Verlangen hin Einsicht in die Rechnungsgrundlagen zu gewähren.
 
-Die Umsetzung der Beitragsgewährung zur Abgeltung von Mehrkosten bei erhöhtem
-Betreuungsaufwand gemäss § 22 in Tagesfamilien und Tagesfamilienorganisationen hat
-bis spätestens drei Jahre nach Inkrafttreten dieses Gesetzes zu erfolgen.
+###### § 20 \* Information
 
-8
+<sup>1</sup> Die Gemeinden und die zuständige kantonale Dienststelle sorgen gemeinsam für eine angemessene Information der Bevölkerung über die Möglichkeit der Betreuungsgutscheine.
 
-SRL Nr. 40
+###### § 21 \* Fallapplikation
 
-Nr. 887
+<sup>1</sup> Der Kanton stellt den Gemeinden für die Bewirtschaftung der Betreuungsgutscheine und die Bearbeitung der dazu erforderlichen Personendaten eine Fallapplikation zur Verfügung.
 
-7
+<sup>2</sup> Die zuständige Dienststelle regelt die Zugriffsberechtigung der Gemeinden, anderer Behörden, der Kindertagesstätten und der Tagesfamilienorganisationen sowie der anspruchsberechtigten Personen in einem Reglement.
 
-Änderungstabelle - nach Paragraf
-Element
-Erlass
+# 5 Beiträge für erhöhten Betreuungsaufwand
 
-Beschlussdatum
-16.06.2025
+###### § 22 Beiträge für erhöhten Betreuungsaufwand
 
-Inkrafttreten
-01.01.2026
+<sup>1</sup> Den Angeboten der familienergänzenden Kinderbetreuung nach § 2 Absatz 1 werden Beiträge zur Abgeltung der Mehrkosten für die Betreuung von Kindern mit erhöhtem Betreuungsbedarf gewährt.
 
-Änderung
-Erstfassung
+<sup>2</sup> Die Beiträge sind von den Angeboten der familienergänzenden Kinderbetreuung bei der zuständigen Dienststelle zu beantragen. Mit der Antragstellung gilt für die Angebote sinngemäss die Auskunftspflicht gemäss § 16 Absatz 1.
 
-Fundstelle G
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
+###### § 23 Finanzierung
+
+<sup>1</sup> Die Kosten der Beiträge sowie die Verwaltungskosten werden je zur Hälfte vom Kanton und von der Gesamtheit der Gemeinden getragen. Der Anteil der einzelnen Gemeinden berechnet sich nach Massgabe ihrer ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern.
+
+# 6 Schlussbestimmungen
+
+###### § 24 Schweigepflicht
+
+<sup>1</sup> Alle Personen, die mit der Durchführung dieses Gesetzes betraut sind, haben über ihre Wahrnehmungen Verschwiegenheit zu bewahren. Die Vorschriften über den Datenschutz sind einzuhalten.
+
+###### § 25 Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide über die Gewährung von Betreuungsgutscheinen ist die Einsprache zulässig.
+
+<sup>2</sup> Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^12].
+
+###### § 26 Übergangsbestimmungen
+
+<sup>1</sup> Die Angebote der familienergänzenden Kinderbetreuung haben die Mindestvorgaben für die Qualitätsstandards gemäss § 4 Absatz 1 spätestens zwei Jahre nach Inkrafttreten dieses Gesetzes zu erfüllen.
+
+<sup>2</sup> Nach bisherigem Recht erteilte Bewilligungen der Gemeinden für Kindertagesstätten behalten bis längstens zwei Jahre nach Inkrafttreten dieses Gesetzes ihre Gültigkeit. Private Tagesfamilienorganisationen müssen spätestens zwei Jahre nach Inkrafttreten dieses Gesetzes über eine Bewilligung verfügen.
+
+<sup>3</sup> Die Umsetzung der Beitragsgewährung zur Abgeltung von Mehrkosten bei erhöhtem Betreuungsaufwand gemäss § 22 in Tagesfamilien und Tagesfamilienorganisationen hat bis spätestens drei Jahre nach Inkrafttreten dieses Gesetzes zu erfolgen.
+
 G 2025-095
 
-8
+# Änderungstabelle - nach Paragraf
 
-Nr. 887
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 16.06.2025 | 01.01.2026 | Erstfassung | G 2025-095 |
+| § 12 | 16.06.2025 | 01.08.2026 | eingefügt | G 2025-095 |
+| § 13 | 16.06.2025 | 01.08.2026 | eingefügt | G 2025-095 |
+| § 14 | 16.06.2025 | 01.08.2026 | eingefügt | G 2025-095 |
+| § 15 | 16.06.2025 | 01.08.2026 | eingefügt | G 2025-095 |
+| § 16 | 16.06.2025 | 01.08.2026 | eingefügt | G 2025-095 |
+| § 17 | 16.06.2025 | 01.08.2026 | eingefügt | G 2025-095 |
+| § 18 | 16.06.2025 | 01.08.2026 | eingefügt | G 2025-095 |
+| § 19 | 16.06.2025 | 01.08.2026 | eingefügt | G 2025-095 |
+| § 20 | 16.06.2025 | 01.08.2026 | eingefügt | G 2025-095 |
+| § 21 | 16.06.2025 | 01.08.2026 | eingefügt | G 2025-095 |
 
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-16.06.2025
+# Änderungstabelle - nach Beschlussdatum
 
-Inkrafttreten
-01.01.2026
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 16.06.2025 | 01.01.2026 | Erlass | Erstfassung | G 2025-095 |
+| 16.06.2025 | 01.08.2026 | § 12 | eingefügt | G 2025-095 |
+| 16.06.2025 | 01.08.2026 | § 13 | eingefügt | G 2025-095 |
+| 16.06.2025 | 01.08.2026 | § 14 | eingefügt | G 2025-095 |
+| 16.06.2025 | 01.08.2026 | § 15 | eingefügt | G 2025-095 |
+| 16.06.2025 | 01.08.2026 | § 16 | eingefügt | G 2025-095 |
+| 16.06.2025 | 01.08.2026 | § 17 | eingefügt | G 2025-095 |
+| 16.06.2025 | 01.08.2026 | § 18 | eingefügt | G 2025-095 |
+| 16.06.2025 | 01.08.2026 | § 19 | eingefügt | G 2025-095 |
+| 16.06.2025 | 01.08.2026 | § 20 | eingefügt | G 2025-095 |
+| 16.06.2025 | 01.08.2026 | § 21 | eingefügt | G 2025-095 |
 
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2025-095
+[^1]: B 42-2024
+[^2]: SR 210
+[^3]: SR 211.222.338
+[^4]: SR 211.222.338
+[^5]: SR 211.222.338
+[^6]: SR 211.222.338
+[^7]: SR 211.222.338
+[^8]: SRL Nr. 866
+[^9]: SRL Nr. 866a
+[^10]: SRL Nr. 25
+[^11]: SRL Nr. 620
+[^12]: SRL Nr. 40
