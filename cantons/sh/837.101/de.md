@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "837.101"
 title: "Verordnung zum Arbeitslosenhilfegesetz"
 lang: "de"
-version: "2011-08-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/837.101/versions/1831/show_as_json"
+version: "2026-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/837.101/versions/2084/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14419"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zum Arbeitslosenhilfegesetz
 
-Vom 07.10.1997 (Stand 01.08.2011)
+Vom 07.10.1997 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -167,21 +167,22 @@ beschliesst:
 
 ###### § 14 Kantonale Arbeitslosenkasse: Aufsicht
 
-<sup>1</sup> Kantonale Aufsichtsbehörde der kantonalen Arbeitslosenkasse ist das Departement des Innern; vorbehalten bleiben die Befugnisse des Regierungsrates nach Abs. 3. \*
+<sup>1</sup> Kantonale Aufsichtsbehörde der kantonalen Arbeitslosenkasse ist die Verwaltungskommission der Sozialversicherungsanstalt Schaffhausen soweit nicht der Regierungsrat oder das Departement des Innern zuständig ist. \*
 
-<sup>2</sup> Dem Departement des Innern obliegt insbesondere: \*
-
-- a) die Genehmigung der internen Organisation und des Reglements
-- b) die Vereinbarung mit der AHV-Ausgleichskasse über die Deckung der Verwaltungskosten
-- c) die Genehmigung von Jahresrechnung und Jahresbericht der AHV-Ausgleichskasse betreffend die Durchführung des Gesetzes
+<sup>2</sup> Der Verwaltungskommission obliegt die Behandlung von Aufsichtsbeschwerden, welche nicht in die Zuständigkeit der Bundesbehörden fallen. \*
 
 <sup>3</sup> Dem Regierungsrat obliegt:
 
-- a) die Festlegung des Satzes für die Beiträge der Arbeitgeberinnen und Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer gemäss Art. 17 Abs. 1 lit. d des Gesetzes
-- b) die Bestimmung über die Verwendung des Vermögens des Sozialfonds
-- c) die Behandlung von Aufsichtsbeschwerden, welche nicht in die Zuständigkeit der Bundesbehörden fallen
+- a) \* die Festlegung des Satzes für die Beiträge der Arbeitgeberinnen und Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer gemäss Art. 17 Abs. 1 lit. d des Gesetzes;
+- b) \* die Bestimmung über die Verwendung des Vermögens des Sozialfonds.
+- c) \* …
 
-<sup>4</sup> Die Buchhaltung und Geschäftsführung der kantonalen Arbeitslosenkasse betreffend die kantonale Arbeitslosenhilfe wird jährlich von einer unabhängigen Revisionsstelle geprüft, die auch für die Revision der AHV-Ausgleichskasse zuständig ist. Diese stellt den Bericht dem Departement des Innern zu. \*
+<sup>3<sup>bis</sup></sup> Dem Departement des Innern obliegt: \*
+
+- a die Vereinbarung mit der Sozialversicherungsanstalt Schaffhausen über die Deckung der Verwaltungskosten;
+- b die Genehmigung von Jahresrechnung und Jahresbericht der AHV-Ausgleichskasse betreffend die Durchführung dieses Gesetzes.
+
+<sup>4</sup> Die Buchhaltung und die Geschäftsführung der kantonalen Arbeitslosenkasse betreffend die kantonale Arbeitslosenhilfe wird jährlich von einer unabhängigen Revisionsstelle geprüft, die auch für die Revision der AHV-Ausgleichskasse zuständig ist. Diese stellt den Bericht dem Departement des Innern zu. \*
 
 ###### § 15 Kantonale Amtsstelle: Aufgaben
 
@@ -317,6 +318,16 @@ Abl. 1997, S. 1343
 | 05.07.2011 | 01.08.2011 | § 24 | aufgehoben | Abl. 2011, S. 899 |
 | 05.07.2011 | 01.08.2011 | Titel A1 | eingefügt | Abl. 2011, S. 899 |
 | 05.07.2011 | 01.08.2011 | § A1-1 | eingefügt | Abl. 2011, S. 899 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 1 | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 2 | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 2, a) | aufgehoben | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 2, b) | aufgehoben | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 2, c) | aufgehoben | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 3, a) | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 3, b) | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 3, c) | aufgehoben | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 3<sup>bis</sup> | eingefügt | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 14 Abs. 4 | geändert | 2026-08 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -339,8 +350,18 @@ Abl. 1997, S. 1343
 | § 13 Abs. 1, d) | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
 | § 13 Abs. 2 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
 | § 14 Abs. 1 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 14 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
 | § 14 Abs. 2 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 14 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 14 Abs. 2, a) | 28.04.2026 | 01.08.2026 | aufgehoben | 2026-08 |
+| § 14 Abs. 2, b) | 28.04.2026 | 01.08.2026 | aufgehoben | 2026-08 |
+| § 14 Abs. 2, c) | 28.04.2026 | 01.08.2026 | aufgehoben | 2026-08 |
+| § 14 Abs. 3, a) | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 14 Abs. 3, b) | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 14 Abs. 3, c) | 28.04.2026 | 01.08.2026 | aufgehoben | 2026-08 |
+| § 14 Abs. 3<sup>bis</sup> | 28.04.2026 | 01.08.2026 | eingefügt | 2026-08 |
 | § 14 Abs. 4 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| § 14 Abs. 4 | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
 | § 15 Abs. 1 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
 | § 15 Abs. 3 | 05.07.2011 | 01.08.2011 | geändert | Abl. 2011, S. 899 |
 | § 19 | 05.07.2011 | 01.08.2011 | aufgehoben | Abl. 2011, S. 899 |
