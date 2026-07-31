@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "721.100"
 title: "Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2022-10-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/721.100/versions/1780/show_as_json"
+version: "2026-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/721.100/versions/2075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14653"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Wasserwirtschaftsgesetz
 
-Vom 18.05.1998 (Stand 01.10.2022)
+Vom 18.05.1998 (Stand 01.08.2026)
 
 Der Grosse Rat des Kantons Schaffhausen,
 
@@ -311,9 +311,9 @@ beschliesst:
 
 ###### Art. 29<sup>ter</sup> \* Beiträge: Rahmen
 
-<sup>1</sup> An Massnahmen zum baulichen Hochwasserschutz können Beiträge von 40 bis 60% der beitragsberechtigten Kosten geleistet werden. \*
+<sup>1</sup> An Massnahmen zum baulichen Hochwasserschutz können Beiträge von 40 bis 80 % der beitragsberechtigten Kosten geleistet werden. \*
 
-<sup>2</sup> An Massnahmen zur Gewässerrevitalisierung können Beiträge von 60 bis 80% der beitragsberechtigten Kosten geleistet werden. \*
+<sup>2</sup> An Massnahmen zur Gewässerrevitalisierung können Beiträge von 60 bis 80 % der beitragsberechtigten Kosten geleistet werden. \*
 
 <sup>3</sup> An Gewässerunterhaltsmassnahmen im Sinne von Art. 29<sup>bis</sup> Abs. 2 können Beiträge von 20 bis 40% der beitragsberechtigten Kosten geleistet werden.
 
@@ -469,6 +469,8 @@ Abl. 1998, S. 1851
 | 23.08.2021 | 01.01.2022 | Art. 30 | totalrevidiert | Abl. 2021, S. 1573, S. 2185 |
 | 23.08.2021 | 01.01.2022 | Art. 31 Abs. 2 | geändert | Abl. 2021, S. 1573, S. 2185 |
 | 30.05.2022 | 01.10.2022 | Art. 19 | totalrevidiert | Abl. 2022, S. 1011, S. 1683 |
+| 01.12.2025 | 01.08.2026 | Art. 29<sup>ter</sup> Abs. 1 | geändert | Abl. 5.12.2025, S. 12, Abl. 20.3.2026, S. 11 |
+| 01.12.2025 | 01.08.2026 | Art. 29<sup>ter</sup> Abs. 2 | geändert | Abl. 5.12.2025, S. 12, Abl. 20.3.2026, S. 11 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -490,7 +492,9 @@ Abl. 1998, S. 1851
 | Art. 29<sup>bis</sup> | 10.12.2012 | 01.06.2013 | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
 | Art. 29<sup>ter</sup> | 10.12.2012 | 01.06.2013 | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
 | Art. 29<sup>ter</sup> Abs. 1 | 23.08.2021 | 01.01.2022 | geändert | Abl. 2021, S. 1573, S. 2185 |
+| Art. 29<sup>ter</sup> Abs. 1 | 01.12.2025 | 01.08.2026 | geändert | Abl. 5.12.2025, S. 12, Abl. 20.3.2026, S. 11 |
 | Art. 29<sup>ter</sup> Abs. 2 | 23.08.2021 | 01.01.2022 | geändert | Abl. 2021, S. 1573, S. 2185 |
+| Art. 29<sup>ter</sup> Abs. 2 | 01.12.2025 | 01.08.2026 | geändert | Abl. 5.12.2025, S. 12, Abl. 20.3.2026, S. 11 |
 | Art. 29<sup>quater</sup> | 10.12.2012 | 01.06.2013 | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
 | Art. 29<sup>quater</sup> Abs. 4 | 23.08.2021 | 01.01.2022 | geändert | Abl. 2021, S. 1573, S. 2185 |
 | Art. 30 | 23.08.2021 | 01.01.2022 | totalrevidiert | Abl. 2021, S. 1573, S. 2185 |
