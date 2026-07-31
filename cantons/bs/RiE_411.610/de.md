@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.610"
 title: "Reglement für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2025-04-17"
-source: "https://www.lexfind.ch/tolv/251809/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4875"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Schulreglement
 
 Reglement für die Schulen der Gemeinden Bettingen und Riehen
 (Schulreglement)
-Vom 16. Juni 2009 (Stand 17. April 2025)
+Vom 16. Juni 2009 (Stand 1. August 2026)
 Der Gemeinderat Riehen
 erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und Riehen (Schulord nung) vom 25. März 2009 1) folgendes Reglement:
 
@@ -287,6 +287,7 @@ Vor dem Entscheid des zuständigen Gemeinderats ist der betreffenden Person Gele
 1
 
 II. Betrieb der Gemeindeschulen
+(II)1. Unterricht *
 § 13
 
 Schulgeld für auswärtige Schülerinnen und Schüler
@@ -348,8 +349,20 @@ Die Gesuche sind bei der Klassenlehrperson einzureichen, welche das Gesuch an di
 weiterleitet.
 1
 
+(II)2. Tagesstrukturen *
+§ 17a *
+
+Elternbeiträge
+
+Die Erziehungsberechtigten beteiligen sich mit Elternbeiträgen gemäss § 77j des Schulgesetzes vom
+4. April 1929 3) und §§ 9, 10 und 12 der Verordnung über die Tagesstrukturen und die Ferienangebote
+(TFV) vom 18. Juni 2024 4) an den Kosten des Tagesstrukturangebots, welches ihr Kind besucht.
+2
+Die Höhe der Elternbeiträge legt der Gemeinderat im Anhang 1 fest.
+1
+
 III. Besondere Bestimmungen zum Arbeitsverhältnis im Schulbereich
-(III.)1. Personalrechtliche Regelungen 3)
+(III.)1. Personalrechtliche Regelungen 5)
 § 18
 
 Anstellungsinstanzen
@@ -389,33 +402,37 @@ stunden- oder tageweise möglich.
 
 Befristete Arbeitsverhältnisse *
 
-Abweichend von § 19a der Schulordnung 4) werden für folgende Arbeitsverhältnisse befristete
+Abweichend von § 19a der Schulordnung 6) werden für folgende Arbeitsverhältnisse befristete
 Arbeitsverträge abgeschlossen: *
 a) *
 für den befristeten Einsatz von Stellvertretungen, sofern der Einsatz länger als zwei Monate dauert;
-b) *
-für die Anstellung von Lehrpersonen, deren Ausbildung unvollständig ist und denen nicht
-die Anstellungsfähigkeit nach § 93 Abs. 2 des Schulgesetzes vom 4. April 1929 5) zuerkannt wurde.
 1
-
-Eine befristete Anstellung darf maximal ein Jahr dauern. Liegen gewichtige betriebliche oder persönliche Gründe vor, kann das befristete Arbeitsverhältnis maximal zweimal um höchstens ein Jahr verlängert werden. *
-3
-…*
-2
 
 3)
 4)
 5)
+6)
 
+SG 410.100
+SG 412.600
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
 SG RiE 411.600
-SG 410.100
 
 5
 
 RiE 411.610
 
 Schulreglement
+
+b) *
+
+für die Anstellung von Lehrpersonen, deren Ausbildung unvollständig ist und denen nicht
+die Anstellungsfähigkeit nach § 93 Abs. 2 des Schulgesetzes vom 4. April 1929 7) zuerkannt wurde.
+
+Eine befristete Anstellung darf maximal ein Jahr dauern. Liegen gewichtige betriebliche oder persönliche Gründe vor, kann das befristete Arbeitsverhältnis maximal zweimal um höchstens ein Jahr verlängert werden. *
+3
+…*
+2
 
 § 21a *
 
@@ -485,9 +502,18 @@ sich nach den personalrechtlichen Regelungen. *
 § 25a *
 1
 
+7)
+
 Unbezahlter Urlaub
 
 Die Abteilungsleitung regelt die Modalitäten zum Bezug eines unbezahlten Urlaubs. *
+SG 410.100
+
+6
+
+RiE 411.610
+
+Schulreglement
 
 § 26
 
@@ -500,12 +526,6 @@ Sollen ausnahmsweise solche Weiterbildungen während der Unterrichtszeit stattfi
 der Genehmigung durch die zuständige Verwaltungsabteilung.
 1
 2
-
-6
-
-RiE 411.610
-
-Schulreglement
 
 § 27
 
@@ -568,6 +588,12 @@ Entschädigung für Stellvertretungen und Aushilfen in der Tagesstruktur *
 
 Für Stellvertretungen und Aushilfen in der Tagesstruktur gelten die §§ 29 und 30 sinngemäss. *
 
+7
+
+RiE 411.610
+
+Schulreglement
+
 § 32
 
 Entschädigung für Aufgaben ausserhalb des Berufsauftrags *
@@ -580,16 +606,9 @@ Die Höhe des Sitzungsgeldes richtet sich nach den kantonalen Richtlinien.
 Nebenämter und Mentorate, insbesondere für die Verwaltung von Material, die Betreuung der
 schulinternen Bibliotheken, die Pensenlegungen und für die Einsätze bei Aufnahmeprüfungen, werden
 mit einer Pauschalen entschädigt. Die Verwaltungsleiterin oder der Verwaltungsleiter legt diese in Absprache mit der Abteilungsleitung und der Leitung des Fachbereichs Personal in einer Weisung fest. *
-1
-
-7
-
-RiE 411.610
-
-Schulreglement
-
-Nachhilfeunterricht und freiwillige Hausaufgabenhilfe werden pro 2 Lektionen à 45 Minuten mit ei ner Unterrichtlektion entschädigt. *
 4
+Nachhilfeunterricht und freiwillige Hausaufgabenhilfe werden pro 2 Lektionen à 45 Minuten mit ei ner Unterrichtlektion entschädigt. *
+1
 
 § 33
 
@@ -643,7 +662,14 @@ mit der Förderung und Integration von Schülerinnen und Schülern, Platzierunge
 2
 Die Personendaten sind grundsätzlich bei den betroffenen Schülerinnen und Schülern oder Eltern zu
 erheben und dürfen nur zu schulischen Zwecken verwendet werden. Sofern dies für die Aufgabenerfüllung notwendig ist, können Daten auch beim Erziehungsdepartement erhoben werden.
-3
+1
+
+8
+
+RiE 411.610
+
+Schulreglement
+
 Die Verwaltungsleiterin oder der Verwaltungsleiter regelt gemeinsam mit der Abteilungsleitung und
 nach Rücksprache mit den Schulleitungen jeweils in einer Richtlinie: *
 a) *
@@ -652,17 +678,11 @@ b) *
 die datenschutzrechtlichen Vorgaben für das elektronische Dossier der Schülerinnen und
 Schüler, insbesondere die Zugriffsberechtigungen, die Aufbewahrung und die Löschung
 von Personendaten.
-1
+3
 
 § 37 *
 
 …
-
-8
-
-RiE 411.610
-
-Schulreglement
 
 (IV.)2. Akteneinsicht
 § 38
@@ -723,6 +743,12 @@ Der Entscheid ist möglichst rasch schriftlich zu eröffnen.
 Er ist den Gemeinderäten von Bettingen und Riehen mitzuteilen.
 1
 
+9
+
+RiE 411.610
+
+Schulreglement
+
 § 43
 
 Datenschutz
@@ -739,20 +765,13 @@ Nach Beendigung des Amts sind sie weiterhin zur Verschwiegenheit verpflichtet.
 Akteneinsicht
 
 Den Mitgliedern der Schulrekurskommission wird die zu ihrer Aufgabenerfüllung notwendige Akteneinsicht gewährt.
-1
-
-9
-
-RiE 411.610
-
-Schulreglement
-
+2
 Benötigen sie Auskünfte von Lehrpersonen oder Mitarbeiterinnen und Mitarbeiter der Schulverwaltung oder der Gemeindeverwaltung, kann die Präsidentin oder der Präsident deren Anhörung oder eine
 Stellungnahme anordnen.
 3
 Die Akteneinsicht der betroffenen Schülerinnen oder Schüler sowie deren Eltern richtet sich nach
 dem kantonalen Organisationsgesetz.
-2
+1
 
 VI. Übergangsbestimmungen
 (VI.)1. Kommunalisierung der Primarschule *
@@ -809,6 +828,12 @@ Der Bezug des Dienstaltersgeschenks in Ferientagen muss innert fünf Jahren seit
 Über den Bezug entscheidet die Leitung Gemeindeschulen im Rahmen der betrieblichen Möglichkeiten. Ist nur ein teilweiser Bezug in Ferientagen möglich, wird der nicht bezogene Teil des Dienstaltersgeschenks ausbezahlt. *
 1
 
+10
+
+RiE 411.610
+
+Schulreglement
+
 § 53
 
 Besitzstand Dienstaltersjahre der Lehrpersonen der Kindergärten der Gemeinden Bettingen und Riehen
@@ -821,12 +846,6 @@ Für die Berechnung der Dienstjahre gilt § 52 analog.
 3
 Über den Bezug der Treueprämien in Ferientagen entscheidet die Leitung Gemeindeschulen im Rahmen der betrieblichen Möglichkeiten.
 1
-
-10
-
-RiE 411.610
-
-Schulreglement
 
 § 54
 
@@ -879,18 +898,6 @@ auch für längere Befristungen.
 b)
 Haben sie beim Kanton im Schuljahr vor der Übernahme einen befristeten Jahresarbeitsvertrag im zweiten oder dritten Jahr in Folge, erhalten sie vorerst einen auf ein Jahr befristeten Arbeitsvertrag. Im Falle der Weiterbeschäftigung in den Gemeindeschulen wird
 ihr Arbeitsvertrag ab dem zweiten Jahr in einen unbefristeten Arbeitsvertrag überführt.
-c)
-Haben sie beim Kanton vor der Übernahme erstmals einen befristeten Jahresarbeitsvertrag, erhalten sie einen auf ein Jahr befristeten Arbeitsvertrag, welcher im Falle der Weiterbeschäftigung bei den Gemeindeschulen nochmals um ein Jahr verlängert wird. Wird
-anschliessend das Arbeitsverhältnis weiter geführt, wird ihr Arbeitsvertrag ab dem dritten
-Jahr in einen unbefristeten Arbeitsvertrag überführt.
-1
-
-(VI.)3. Übernahme von Fachpersonen Logopädie *
-§ 55d *
-
-Erstmalige Einreihung der Fachpersonen Logopädie
-
-Die bislang nach kantonalem Recht entlöhnte Funktion «Fachperson Logopädie» wird in das zutref fende Anforderungsniveau gemäss Lohnordnung eingereiht.
 1
 
 11
@@ -899,11 +906,24 @@ RiE 411.610
 
 Schulreglement
 
+c)
+
+Haben sie beim Kanton vor der Übernahme erstmals einen befristeten Jahresarbeitsvertrag, erhalten sie einen auf ein Jahr befristeten Arbeitsvertrag, welcher im Falle der Weiterbeschäftigung bei den Gemeindeschulen nochmals um ein Jahr verlängert wird. Wird
+anschliessend das Arbeitsverhältnis weiter geführt, wird ihr Arbeitsvertrag ab dem dritten
+Jahr in einen unbefristeten Arbeitsvertrag überführt.
+
+(VI.)3. Übernahme von Fachpersonen Logopädie *
+§ 55d *
+
+Erstmalige Einreihung der Fachpersonen Logopädie
+
+Die bislang nach kantonalem Recht entlöhnte Funktion «Fachperson Logopädie» wird in das zutref fende Anforderungsniveau gemäss Lohnordnung eingereiht.
+2
 Als nutzbare Erfahrung im Sinne von § 36 Abs. 1 der Lohnordnung gelten für die bislang nach kantonalem Recht entlöhnten Fachpersonen die im Zeitpunkt der Übernahme massgeblichen individuellen
 Lohnstufen.
 3
 Die jährliche Entlöhnung entspricht mindestens der zum Zeitpunkt der Übernahme vergüteten bisherigen individuellen Entlöhnung.
-2
+1
 
 § 55e *
 1
@@ -949,6 +969,12 @@ als Monofachlehrperson Primarstufe 3-8 oder als Lehrperson Primarstufe 3-8 unter
 Als nutzbare Erfahrung im Sinne von § 36 Abs. 1 der Lohnordnung gilt für die bislang bei der Mu sik-Akademie Basel entlöhnten Lehrpersonen die im Zeitpunkt der Übernahme massgebliche individuelle Lohnstufe.
 1
 
+12
+
+RiE 411.610
+
+Schulreglement
+
 § 55j *
 
 Besitzstand
@@ -973,12 +999,6 @@ Arbeitsverhältnis
 Bei der Musik-Akademie Basel unbefristet angestellte Lehrpersonen erhalten bei der Übernahme
 einen unbefristeten Arbeitsvertrag.
 1
-
-12
-
-RiE 411.610
-
-Schulreglement
 
 § 55m *
 
@@ -1032,6 +1052,12 @@ Das beim Kanton unbefristet angestellte Schulhauswartungspersonal erhält bei de
 unbefristeten Arbeitsvertrag.
 1
 
+13
+
+RiE 411.610
+
+Schulreglement
+
 § 55r. *
 
 Besitzstand Dienstaltersgeschenk
@@ -1048,26 +1074,10 @@ VII. Schlussbestimmungen
 Änderung bisherigen Rechts
 
 Das Reglement des Kindergartenwesens der Gemeinde Riehen (Kindergartenreglement) vom 25. Juni
-2002 6) wird wie folgt geändert: 7)
+2002 8) wird wie folgt geändert: 9)
 2
-Das Personalreglement vom 16. Juli 2002 8) wird wie folgt geändert: 9)
+Das Personalreglement vom 16. Juli 2002 10) wird wie folgt geändert: 11)
 1
-
-6)
-7)
-8)
-9)
-
-RiE 412.210.
-§ 56 Abs. 1: Die Änderung wird hier nicht abgedruckt.
-RiE 162.100.
-§ 56 Abs. 2: Die Änderung wird hier nicht abgedruckt.
-
-13
-
-RiE 411.610
-
-Schulreglement
 
 § 57
 
@@ -1078,6 +1088,16 @@ Für Lehrpersonen der Kindergärten der Gemeinde Riehen werden die §§ 29 bis 3
 55 per 1. Juli 2009 wirksam.
 1
 2
+
+8)
+9)
+10)
+11)
+
+RiE 412.210.
+§ 56 Abs. 1: Die Änderung wird hier nicht abgedruckt.
+RiE 162.100.
+§ 56 Abs. 2: Die Änderung wird hier nicht abgedruckt.
 
 14
 
@@ -2825,6 +2845,46 @@ geändert
 
 KB 12.04.2025
 
+09.12.2025
+
+01.08.2026
+
+Titel (II)1.
+
+eingefügt
+
+KB 20.12.2025
+
+09.12.2025
+
+01.08.2026
+
+Titel (II)2.
+
+eingefügt
+
+KB 20.12.2025
+
+09.12.2025
+
+01.08.2026
+
+§ 17a
+
+eingefügt
+
+KB 20.12.2025
+
+09.12.2025
+
+01.08.2026
+
+Anhang 1
+
+eingefügt
+
+KB 20.12.2025
+
 bis
 
 18
@@ -3489,6 +3549,16 @@ geändert
 
 -
 
+Titel (II)1.
+
+09.12.2025
+
+01.08.2026
+
+eingefügt
+
+KB 20.12.2025
+
 § 14 Abs. 2
 
 02.07.2019
@@ -3508,6 +3578,26 @@ KB 06.07.2019
 geändert
 
 KB 06.07.2019
+
+Titel (II)2.
+
+09.12.2025
+
+01.08.2026
+
+eingefügt
+
+KB 20.12.2025
+
+§ 17a
+
+09.12.2025
+
+01.08.2026
+
+eingefügt
+
+KB 20.12.2025
 
 § 18 Abs. 1
 
@@ -3799,6 +3889,21 @@ aufgehoben
 
 KB 13.09.2017
 
+20
+
+RiE 411.610
+
+Schulreglement
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 25 Abs. 4
 
 26.06.2018
@@ -3828,21 +3933,6 @@ KB 04.07.2018
 eingefügt
 
 -
-
-20
-
-RiE 411.610
-
-Schulreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 25a Abs. 1
 
@@ -3924,7 +4014,7 @@ geändert
 
 KB 23.07.2016
 
-§ 29 Abs. 1
+§ 29 Abs. 1bis
 
 12.07.2016
 
@@ -4114,9 +4204,7 @@ geändert
 
 KB 17.08.2024
 
-§ 36 Abs. 1
-
-bis
+§ 36 Abs. 1bis
 
 13.08.2024
 
@@ -4236,7 +4324,7 @@ eingefügt
 
 -
 
-bis
+§ 42 Abs. 2bis
 
 18.06.2013
 
@@ -4316,6 +4404,21 @@ eingefügt
 
 -
 
+21
+
+RiE 411.610
+
+Schulreglement
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 52 Abs. 5
 
 10.07.2012
@@ -4345,25 +4448,6 @@ eingefügt
 eingefügt
 
 -
-
-§ 42 Abs. 2
-
-bis
-
-21
-
-RiE 411.610
-
-Schulreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 55b
 
@@ -4575,4 +4659,134 @@ eingefügt
 
 KB 15.12.2018
 
+Anhang 1
+
+09.12.2025
+
+01.08.2026
+
+eingefügt
+
+KB 20.12.2025
+
 22
+
+Schulreglement
+
+Anhang 1
+
+RiE 411.610
+
+Anhang: Elternbeiträge betreffend Angebote für Schülerinnen und Schüler der
+Primarstufe1)
+Elternbeiträge für die schuleigenen und schulexternen Tagesstrukturen der Gemeindeschulen (§17a) ab 1. August 2026
+
+Prämiengruppe
+gemäss § 22 KVO
+
+1)
+
+Stundenansatz
+Vergünstigung
+in CHF
+
+Anteil für
+Anteil für das
+das
+Mittagessen
+Frühstück
+in CHF
+in CHF
+
+Normalbeitrag
+
+–
+
+7.50
+
+1.10
+
+7.50
+
+19 – 22
+
+8%
+
+6.90
+
+1.00
+
+6.90
+
+16 – 18
+
+16 %
+
+6.30
+
+0.95
+
+6.30
+
+13 – 15
+
+24 %
+
+5.70
+
+0.80
+
+5.70
+
+10 – 12
+
+32 %
+
+5.10
+
+0.75
+
+5.10
+
+7–9
+
+40 %
+
+4.50
+
+0.65
+
+4.50
+
+4–6
+
+50 %
+
+3.75
+
+0.55
+
+3.75
+
+1–3
+
+60 %
+
+3.00
+
+0.45
+
+3.00
+
+Sozialhilfe / IV mit
+Ergänzungsleistungen
+
+60 %
+
+3.00
+
+0.45
+
+3.00
+
+eingefügt am 09.12.2025, in Kraft seit 01.08.2026 (KB 20.12.2025)
