@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)"
 short: "OPair"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20260101-fr-xml-7.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20260801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la protection de l’air
 
 (OPair)
 
-du 16 décembre 1985 (État le 1<sup>er</sup> janvier 2026)
+du 16 décembre 1985 (État le 1<sup>er</sup> août 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1988,7 +1988,7 @@ Le présent chiffre s’applique aux installations pour la fabrication à sec de
 
 <sup>1</sup> Lorsqu’il s’agit d’une installation dans laquelle des produits sont traités directement au moyen des effluents gazeux de la combustion, on appliquera en outre le ch. 81.
 
-<sup>2</sup> En dérogation à l’al. 1, le bois usagé au sens de l’annexe 5, ch. 31, al. 2, let. a, peut être valorisé s’il se prête à la valorisation thermique visée à l’art. 14*a*, al. 2, OLED.
+<sup>2</sup> En dérogation à l’al. 1, le bois usagé au sens de l’annexe 5, ch. 31, al. 2, let. a, peut être valorisé s’il se prête à la valorisation énergie visée à l’art. 14*a*, al. 2, OLED.
 
 #### 843 Grandeur de référence
 

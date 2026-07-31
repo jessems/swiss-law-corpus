@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20260101-it-xml-7.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20260801/it/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20260801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>contro l’inquinamento atmosferico
 
 (OIAt)[^1]
 
-del 16 dicembre 1985 (Stato 1° gennaio 2026)
+del 16 dicembre 1985 (Stato 1° agosto 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1993,7 +1993,7 @@ Le disposizioni della presente cifra valgono per gli impianti nei quali i pannel
 
 <sup>1</sup> Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto con i gas di combustione valgono inoltre le disposizioni della cifra 81.
 
-<sup>2</sup> In deroga al capoverso 1, il legname di scarto di cui all’allegato 5 cifra 31 capoverso 2 lettera a può essere riciclato se è idoneo per la valorizzazione termica secondo l’articolo 14*a* capoverso 2 OPSR.
+<sup>2</sup> In deroga al capoverso 1, il legname di scarto di cui all’allegato 5 cifra 31 capoverso 2 lettera a può essere riciclato se è idoneo per la valorizzazione energetica secondo l’articolo 14*a* capoverso 2 OPSR.
 
 #### 843 Grandezze di riferimento
 

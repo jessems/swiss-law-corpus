@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 short: "LRV"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20260101-de-xml-7.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20260801/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20260801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Luftreinhalte-Verordnung
 
 (LRV)
 
-vom 16. Dezember 1985 (Stand am 1. Januar 2026)
+vom 16. Dezember 1985 (Stand am 1. August 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -2003,7 +2003,7 @@ Die Bestimmungen dieser Ziffer gelten für Anlagen, in denen Holzspan- und Holzf
 
 <sup>1</sup> Für Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen behandelt werden, gelten zusätzlich die Bestimmungen von Ziffer 81.
 
-<sup>2</sup> Abweichend von Absatz 1 darf Altholz nach Anhang 5 Ziffer 31 Absatz 2 Buchstabe a verwertet werden, wenn es nach Artikel 14*a* Absatz 2 der VVEA für die thermische Verwertung geeignet ist.
+<sup>2</sup> Abweichend von Absatz 1 darf Altholz nach Anhang 5 Ziffer 31 Absatz 2 Buchstabe a verwertet werden, wenn es nach Artikel 14*a* Absatz 2 der VVEA für die energetische Verwertung geeignet ist.
 
 #### 843 Bezugsgrösse
 
