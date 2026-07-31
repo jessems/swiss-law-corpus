@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/6"
 title: "Verordnung über den privaten Einzelunterricht und die Privatschulen"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/6/versions/2369/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/6/versions/2635/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34102"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den privaten Einzelunterricht und die Privatschulen
 
 (Privatbeschulungsverordnung, PSchuV)
 
-Vom 22.11.2022 (Stand 01.01.2023)
+Vom 22.11.2022 (Stand 01.08.2026)
 
 Der Regierungsrat,
 
@@ -70,7 +70,7 @@ erlässt:
 
 <sup>1</sup> Schülerinnen und Schüler, die eine Privatschule besuchen oder privat unterrichtet werden, können an ihrem Wohnort Logopädie und Psychomotorik einschliesslich der dafür notwendigen Abklärungen besuchen.
 
-<sup>2</sup> Die Schulkommission entscheidet über Art und Umfang dieser Leistungen.
+<sup>2</sup> Die Hauptschulleitung entscheidet über Art und Umfang dieser Leistungen. \*
 
 <sup>3</sup> Im Übrigen besteht kein Anspruch auf die ausserhalb des ordentlichen Unterrichts von der öffentlichen Volksschule oder im Rahmen der Sonderschulung im Unterricht zur Verfügung gestellten Leistungen.
 
@@ -138,12 +138,14 @@ SBE 2022 49
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 22.11.2022 | 01.01.2023 | Erlass | Erstfassung | SBE 2022 49 |
+| 10.03.2026 | 01.08.2026 | Art. 8 Abs. 2 | geändert | SBE 2026 13 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.11.2022 | 01.01.2023 | Erstfassung | SBE 2022 49 |
+| Art. 8 Abs. 2 | 10.03.2026 | 01.08.2026 | geändert | SBE 2026 13 |
 
 [^1]: GS IV B/1/3
 [^2]: GS III G/1
