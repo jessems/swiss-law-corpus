@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2025-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/4512/show_as_json"
+version: "2026-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/4827/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schul- und Studiengelder sowie die Gebühren an kantonal
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2025)
+vom 03.03.2015 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -50,7 +50,7 @@ beschliesst:
 
 <sup>4</sup> Von den Hörerinnen und Hörern wird pro Semesterwochenstunde eine Gebühr von 150 Franken erhoben (max. Fr. 800.– pro Semester).
 
-<sup>5</sup> Die Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang vom Rektorat im Rahmen von 300 bis 45 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
+<sup>5</sup> Die Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von der Universität Luzern im Rahmen von 300 bis 45 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist. Die Universität Luzern kann in einem Reglement von dieser Verordnung abweichende Regelungen treffen, insbesondere für die Rechnungsstellung, die Kostenfolgen bei Rückzug oder Abbruch der Weiterbildung und den Gebührenerlass. \*
 
 ###### § 2 Pädagogische Hochschule Luzern
 
@@ -86,7 +86,7 @@ beschliesst:
 
 <sup>4</sup> Von den Hörerinnen und Hörern wird pro Semesterwochenstunde eine Gebühr von 150 Franken erhoben.
 
-<sup>5</sup> Die Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von der Prorektorin oder vom Prorektor Weiterbildung und Dienstleistungen im Rahmen von 50 bis 60 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist. \*
+<sup>5</sup> Die Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von der Pädagogischen Hochschule Luzern im Rahmen von 50 bis 60 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist. Die Pädagogische Hochschule kann in einem Reglement von dieser Verordnung abweichende Regelungen treffen, insbesondere für die Gebühren für Abschlussprüfungen, Abschlussarbeiten, Diplome und Zertifikate sowie für die Rechnungsstellung, die Kostenfolgen bei Rückzug oder Abbruch eines Weiterbildungsangebots und den Gebührenerlass. \*
 
 <sup>6</sup> Bei Kooperationsstudiengängen können je nach anwendbarem Recht auch die Studiengebühren sowie weitere Abgaben der Kooperationspartner zur Anwendung kommen.
 
@@ -108,6 +108,7 @@ beschliesst:
   -  …
   -  …
   -  Mahlzeitenbeiträge (hauswirtschaftlicher Unterricht), pro Jahreskurs
+  -  obligatorischer Instrumental- oder Gesangsunterricht (nach Erfüllen der obligatorischen Schulzeit)
 - c. \* In Talentklassen kann für die schulische Talentförderung eine Gebühr von höchstens 650 Franken pro Schuljahr erhoben werden.
 
 <sup>2</sup> Es werden an der Maturitätsschule für Erwachsene folgende Gebühren und Schulgelder erhoben:
@@ -116,6 +117,7 @@ beschliesst:
 - b. Schulgelder pro Semester:
   -  Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
   -  Den übrigen Studierenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
+- c. \* Schulgeld pro Schuljahr für den obligatorischen Instrumental- oder Gesangsunterricht
 
 <sup>3</sup> Es werden am Passerellen-Lehrgang für Inhaberinnen und Inhaber einer Berufsmaturität oder einer gesamtschweizerisch anerkannten Fachmaturität folgende Gebühren und Schulgelder erhoben: \*
 
@@ -139,6 +141,7 @@ beschliesst:
 - d. \* …
 - e. \* …
 - f. \* Grundlagenkurs Grafik
+- g. \* obligatorischer Instrumental- oder Gesangsunterricht
 
 <sup>3</sup> Es werden für Schulmaterial für Lernende der Fachklasse Grafik folgende Gebühren erhoben:
 
@@ -335,6 +338,7 @@ G 2015 94
 |---|---|---|---|---|
 | Erlass | 03.03.2015 | 01.07.2015 | Erstfassung | G 2015 94 |
 | § 1 Abs. 3<sup>bis</sup> | 11.02.2025 | 01.08.2025 | eingefügt | G 2025-022 |
+| § 1 Abs. 5 | 30.06.2026 | 01.08.2026 | geändert | 2026-041 |
 | § 2 Abs. 1, a. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 2 Abs. 3, a. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 2 Abs. 3, a. | 29.03.2022 | 01.08.2022 | geändert | G 2022-019 |
@@ -346,6 +350,7 @@ G 2015 94
 | § 2 Abs. 3<sup>bis</sup> | 13.03.2018 | 01.08.2018 | eingefügt | G 2018-021 |
 | § 2 Abs. 3<sup>ter</sup> | 22.01.2021 | 01.02.2021 | eingefügt | G 2021-011 |
 | § 2 Abs. 5 | 11.02.2025 | 01.08.2025 | geändert | G 2025-022 |
+| § 2 Abs. 5 | 30.06.2026 | 01.08.2026 | geändert | 2026-041 |
 | § 3 Abs. 1, a. | 11.02.2025 | 01.08.2025 | geändert | G 2025-022 |
 | § 3 Abs. 1, b., 3. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 3 Abs. 1, b., 3.1. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
@@ -361,7 +366,9 @@ G 2015 94
 | § 3 Abs. 1, b., 4.3. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 3 Abs. 1, b., 5. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 3 Abs. 1, b., 6. | 11.02.2025 | 01.08.2025 | geändert | G 2025-022 |
+| § 3 Abs. 1, b., 7. | 31.03.2026 | 01.08.2026 | eingefügt | G 2026-016 |
 | § 3 Abs. 1, c. | 11.02.2025 | 01.08.2025 | eingefügt | G 2025-022 |
+| § 3 Abs. 2, c. | 31.03.2026 | 01.08.2026 | eingefügt | G 2026-016 |
 | § 3 Abs. 3 | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 4 | 14.02.2017 | 01.03.2017 | Titel geändert | G 2017-041 |
 | § 4 Abs. 1, b. | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
@@ -374,6 +381,7 @@ G 2015 94
 | § 4 Abs. 2, d., 2. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 4 Abs. 2, e. | 11.02.2025 | 01.08.2025 | aufgehoben | G 2025-022 |
 | § 4 Abs. 2, f. | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
+| § 4 Abs. 2, g. | 31.03.2026 | 01.08.2026 | eingefügt | G 2026-016 |
 | § 5 Abs. 1 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
 | § 5 Abs. 2, a. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 5 Abs. 2, b. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
@@ -552,6 +560,11 @@ G 2015 94
 | 11.02.2025 | 01.08.2025 | § 15 Abs. 1 | geändert | G 2025-022 |
 | 11.02.2025 | 01.08.2025 | § 20 Abs. 1 | geändert | G 2025-022 |
 | 11.02.2025 | 01.08.2025 | § 22 Abs. 1 | geändert | G 2025-022 |
+| 31.03.2026 | 01.08.2026 | § 3 Abs. 1, b., 7. | eingefügt | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 3 Abs. 2, c. | eingefügt | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 4 Abs. 2, g. | eingefügt | G 2026-016 |
+| 30.06.2026 | 01.08.2026 | § 1 Abs. 5 | geändert | 2026-041 |
+| 30.06.2026 | 01.08.2026 | § 2 Abs. 5 | geändert | 2026-041 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 400a
