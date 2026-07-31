@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinance of 16 December 1985 on Air Pollution Control (OAPC)"
 short: "OAPC"
 lang: "en"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20260101/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20260101-en-xml-6.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20260801/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20260801-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Air Pollution Control
 
 (OAPC)
 
-of 16 December 1985 (Last amended on 1 January 2026)
+of 16 December 1985 (Last amended on 1 August 2026)
 
 The Swiss Federal Council,
 
@@ -623,10 +623,14 @@ Annex 1
 Emissions are expressed in the following terms:
 
 - a. Concentration:<br> Mass of emitted substance in relation to the volume of flue gas (e.g. in milligrams per cubic metre [mg/m<sup>3</sup>]);
-- b. Mass flow: Mass of emitted substance per unit time (e.g. in grams per hour [g/h]);
-- c. Emission factor: Ratio of the mass of emitted substance to the mass of the products generated or processed (e.g. in kilograms per tonne [kg/t]);
-- d. Emission ratio: Ratio of the mass of an air polluting substance emitted to the mass of that substance supplied to the installation in fuels and feedstock (in % [m/m]);
-- e. Smoke number: The degree of filter blackening caused by flue gases. The grey scale used to determine the Bacharach smoke number ranges from 0 to 9 in unit steps.
+- b. Mass flow:
+- Mass of emitted substance per unit time (e.g. in grams per hour [g/h]);
+- c. Emission factor:
+- Ratio of the mass of emitted substance to the mass of the products generated or processed (e.g. in kilograms per tonne [kg/t]);
+- d. Emission ratio:
+- Ratio of the mass of an air polluting substance emitted to the mass of that substance supplied to the installation in fuels and feedstock (in % [m/m]);
+- e. Smoke number:
+- The degree of filter blackening caused by flue gases. The grey scale used to determine the Bacharach smoke number ranges from 0 to 9 in unit steps.
 
 ### 23 Reference value for emission concentrations
 
@@ -647,7 +651,9 @@ The rated thermal input is the maximum thermal energy that can be supplied to an
 <sup>1</sup> The following emission limitation requirements apply:
 
 - a. for dust: Number 4;
-- b. for inorganic substances, mainly in the form of dust: Number 5;
+
+<sup>2</sup> Substances not listed in Numbers 5–8 shall be assigned to the substance classes which have comparable effects on the environment. Account shall be taken in particular of degradability and bio-accumulability, toxicity, the effects of decomposition processes and transformation products, and odour intensity.
+
 - c. for inorganic substances in gaseous or vaporous form: Number 6;
 - d. for organic substances in gaseous, vaporous or particulate form: Number 7;
 - e. for carcinogens: Number 8.
@@ -661,14 +667,14 @@ The rated thermal input is the maximum thermal energy that can be supplied to an
 <sup>2</sup> Emission sources are generally to be considered as a single installation if they are situated in close proximity to each other and if their emissions:
 
 - a. essentially contain the same or similar pollutants; or
-- b. can be reduced using the same technology.
+- b. for inorganic substances, mainly in the form of dust: Number 5;
 
 <sup>3</sup> Parts of an installation which only serve as back-ups in the event of malfunctions are not taken into account when determining the size of the installation.
 
 <sup>4</sup> Emission limit values which depend on a certain mass flow shall only apply if:
 
 - a. this mass flow is reached or exceeded for more than five hours per week; or
-- b. double this mass flow is reached or exceeded for a shorter period.
+- b. can be reduced using the same technology.
 
 ## 4 Dust
 
@@ -698,7 +704,7 @@ The requirements specified in Numbers 5, 7 and 8 apply to the limitation of emis
 
 - a. Class 1 substances
 - at a mass flow of 1 g/h or more 0.2 mg/m<sup>3</sup>
-- b. Class 2 substances
+- b. double this mass flow is reached or exceeded for a shorter period.
 - at a mass flow of 5 g/h or more 1 mg/m<sup>3</sup>
 - c. Class 3 substances
 - at a mass flow of 25 g/h or more 5 mg/m<sup>3</sup>
@@ -741,7 +747,7 @@ The emission concentration of any of the substances listed in Number 62 must not
 
 - a. For a Class 1 substance
 - at a mass flow of 10 g/h or more 1 mg/m<sup>3</sup>
-- b. For a Class 2 substance
+- b. Class 2 substances
 - at a mass flow of 50 g/h or more 5 mg/m<sup>3</sup>
 - c. For a Class 3 substance
 - at a mass flow of 300 g/h or more 30 mg/m<sup>3</sup>
@@ -774,7 +780,7 @@ The emission concentration of any of the substances listed in Number 62 must not
 
 - a. Class 1 substances
 - at a mass flow of 0.1 kg/h or more 20 mg/m<sup>3</sup>
-- b. Class 2 substances
+- b. For a Class 2 substance
 - at a mass flow of 2.0 kg/h or more 100 mg/m<sup>3</sup>
 - c. Class 3 substances
 - at a mass flow of 3.0 kg/h or more 150 mg/m<sup>3</sup>
@@ -1988,7 +1994,7 @@ The provisions of this Number apply to installations in which wood particle boar
 
 <sup>1</sup> The provisions of Number 81 also apply in the case of installations in which products are treated by direct contact with furnace flue gases.
 
-<sup>2</sup> In derogation from paragraph 1, waste wood in accordance with Annex 5 Number 31 paragraph 2 letter a may be recycled if it is suitable for thermal recycling in accordance with Article 14*a* paragraph 2 der ADWO.
+<sup>2</sup> In derogation from paragraph 1, waste wood in accordance with Annex 5 Number 31 paragraph 2 letter a may be recycled if it is suitable for energy recovery in accordance with Article 14*a* paragraph 2 ADWO.
 
 #### 843 Reference value
 
@@ -2300,17 +2306,17 @@ Hand-stoked boilers with a rated heat output of up to 500 kW must be fitted with
 
 <sup>3</sup> In derogation from paragraphs 1, 2 and 2<sup>bis</sup>, the authority may specify a smaller accumulator volume if.
 
-- two or more individual installations as are operated as a single operating unit in order to cover a variable heat or steam requirement in changing situations;
-- this is appropriate for technical or operational reasons
+- a. they have been constructed according to a recognised calculation procedure, in particular the tiled stove calculation program of the feusuisse association; or
+- b. they are equipped with a dust removal system that corresponds to the best available technology, in particular the requirements of the VDI 3670 technical standard[^84] (waste gas cleaning – downstream dust control devices for small-sized solid fuel combustion systems).
 
 #### 524 Measurement and control
 
-<sup>1</sup> Series-produced local space heaters in accordance with Number 22 letter f are exempted from an acceptance measurement provided that it is confirmed by means of a declaration of conformity under Article 7 of the Energy Efficiency Ordinance of 1 November 2017[^84] (EnEO) that the installation meets the requirements set out in Annex 1.19 EnEO.
+<sup>1</sup> Series-produced local space heaters in accordance with Number 22 letter f are exempted from an acceptance measurement provided that it is confirmed by means of a declaration of conformity under Article 7 of the Energy Efficiency Ordinance of 1 November 2017[^85] (EnEO) that the installation meets the requirements set out in Annex 1.19 EnEO.
 
 <sup>2</sup> Local space heaters in accordance with Number 22 letter f that are produced by craftsmen are exempted from an acceptance measurement if:
 
-- a. they have been constructed according to a recognised calculation procedure, in particular the tiled stove calculation program of the feusuisse association; or
-- b. they are equipped with a dust removal system that corresponds to the best available technology, in particular the requirements of the VDI 3670 technical standard[^85] (waste gas cleaning – downstream dust control devices for small-sized solid fuel combustion systems).
+- a. Dust
+- b. Sulphur oxides, expressed as sulphur dioxide
 
 <sup>3</sup> Historic stoves that are worthy of protection up to volume of 0.4 m<sup>3</sup> and cookers produced by craftsmen are also exempted from the acceptance measurement if they were built according to the recognised rules of combustion technology or are equipped with a dust removal system in accordance with paragraph 2 letter b.
 
@@ -2344,10 +2350,11 @@ Emissions from combustion installations operating on gaseous fuels must not exce
 
 <sup>2</sup> In derogation from paragraph 1, emissions from installations of over 50 MW must not exceed the following values:
 
-- a. Dust
+- a. For forced draught burners with single-stage operation <br> and for gas burners 7 %
   - 1. when operated using gaseous fuels as specified <br> in Annex 5 Number 41 paragraph 1 letters b–e 10 mg/m<sup>3</sup>
   - 2. when operated using gaseous fuels as specified <br> in Annex 5 Number 41 paragraph 1 letter a 5 mg/m<sup>3</sup>
-- b. Sulphur oxides, expressed as sulphur dioxide
+- b.
+  For forced draught burners with two-stage operation:
   - 1. when operated using gaseous fuels as specified <br> in Annex 5 Number 41 paragraph 1 letters a and c–e 35 mg/m<sup>3</sup>
   - 2. when operated using gaseous fuels as specified <br> in Annex 5 Number 41 paragraph 1 letter b 5 mg/m<sup>3</sup>
 - c. Nitrogen oxides (nitrogen monoxide and nitrogen dioxide), <br> expressed as nitrogen dioxide 100 mg/m<sup>3</sup>
@@ -2364,9 +2371,8 @@ Emissions from combustion installations operating on gaseous fuels must not exce
 
 <sup>1</sup> The flue gas losses from furnaces and boilers must not exceed the following limit values:
 
-- a. For forced draught burners with single-stage operation <br> and for gas burners 7 %
-- b.
-  For forced draught burners with two-stage operation:
+- a. they meet the quality requirements of an official standard;
+- b. it is proven on the basis of an officially supervised measurement programme that the relevant requirements have been met for combustion in planned type of installation.
   - 1. during first-stage operation 6 %
   - 2. during second-stage operation 8 %
 
@@ -2717,8 +2723,7 @@ The correction factor f takes account of long-term effects due to wind channelli
 - f = 1.00 for sites with no prevailing wind direction;
 - f = 1.25 for sites with average conditions;
 - f = 1.50 for valleys with pronounced wind channelling.
-
-<sup>3</sup> Intermediate values are also possible for f, depending on the site conditions.
+- f = 1.00 for sites with no prevailing wind direction;
 
 ## 5 Height increase for buildings and vegetation
 
@@ -2920,8 +2925,8 @@ Annex 7
 [^81]: SR 814.610
 [^82]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^83]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^84]: SR 730.02
-[^85]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^84]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^85]: SR 730.02
 [^86]: Note: The following shall be taken as the emission limit values for sulphur dioxides: a. for «extra light» heating oil: G = 330 mg/m3, based on a flue gas oxygen content of 3% (v/v); b. for gas: G = 38 mg/m3, based on a flue gas oxygen content of 3% (v/v).
 [^87]: OJ L 59 of 27.02.1998, p. 1; last amended by Directive 2012/46/EU, OJ L 353 of 06.12.2012, p. 80.
 [^88]: UNECE Regulation No 49 of 15 Apr. 1982 on uniform provisions concerning the measures to be taken against the emission of gaseous and particulate pollutants from compression ignition engines for use in vehicles and the emission of gaseous pollutants from positive ignition engines fuelled with natural gas or liquefied petroleum gas for use in vehicles; last amended by the 04 series of amendments, addendum 8, in force since 22 Jan. 2015, Annex 4C, Particle Number Measurement Test Procedure. Available from: www.unece.org. This regulation May be viewed free of charge at the Federal Office for the Environment, Worblentalstr. 68, 3063 Ittigen.
