@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.135"
 title: "Aufnahmereglement für die Fachmittelschule"
 lang: "de"
-version: "2023-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.135/versions/5374/show_as_json"
+version: "2026-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.135/versions/5609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15472"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Aufnahmereglement für die Fachmittelschule
 
-Vom 07.09.2012 (Stand 01.08.2023)
+Vom 07.09.2012 (Stand 01.08.2026)
 
 Das Departement für Bildung und Kultur
 
@@ -61,11 +61,11 @@ beschliesst:
 
 ###### § 7 Empfehlung der bisherigen Schule
 
-<sup>1</sup> Die bisherige Schule bewertet die Eignung der Schülerin oder des Schülers anhand von vorgegebenen Kriterien mit den Punktzahlen 1 (empfohlen) und 0 (nicht empfohlen).
+<sup>1</sup> …\*
 
 ###### § 8 Aufnahmeentscheid
 
-<sup>1</sup> Aufgenommen wird, wer an der Prüfung in den Fächern Deutsch, Fremdsprachen (ungerundeter Durchschnitt aus Französisch und Englisch) und Mathematik (doppelt gezählt) zusammen mit der Empfehlung der bisherigen Schule mindestens 16 Punkte erreicht.
+<sup>1</sup> Aufgenommen wird, wer an der Prüfung in den Fächern Deutsch, Fremdsprachen (ungerundeter Durchschnitt aus Französisch und Englisch) und Mathematik (doppelt gezählt) mindestens 16 Punkte erreicht.\*
 
 <sup>2</sup> Über die Prüfungsergebnisse entscheidet die Konferenz der Mitglieder der Korrekturteams unter dem Vorsitz der Abteilungsleitung der Fachmittelschule.
 
@@ -187,12 +187,16 @@ GS 2012, 64
 | 31.03.2015 | 01.08.2015 | § 17 Abs. 1 | geändert | GS 2015, 15 |
 | 31.03.2015 | 01.08.2015 | § 17 Abs. 2 | geändert | GS 2015, 15 |
 | 28.06.2023 | 01.08.2023 | § 19<sup>bis</sup> | eingefügt | GS 2023, 28 |
+| 01.03.2026 | 01.08.2026 | § 7 Abs. 1 | aufgehoben | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 8 Abs. 1 | geändert | GS 2026, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.09.2012 | 01.08.2013 | Erstfassung | GS 2012, 64 |
+| § 7 Abs. 1 | 01.03.2026 | 01.08.2026 | aufgehoben | GS 2026, 3 |
+| § 8 Abs. 1 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
 | § 16 | 31.03.2015 | 01.08.2015 | Sachüberschrift geändert | GS 2015, 15 |
 | § 16 Abs. 1 | 31.03.2015 | 01.08.2015 | geändert | GS 2015, 15 |
 | § 16 Abs. 2 | 31.03.2015 | 01.08.2015 | eingefügt | GS 2015, 15 |
