@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.111"
 title: "Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/416.111/versions/1238/show_as_json"
+version: "2026-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/416.111/versions/2009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12871"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Berufsbildung und die Weiterbildung
 
-vom 27.03.2007 (Stand 01.01.2018)
+vom 27.03.2007 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -197,7 +197,7 @@ beschliesst:
 
 ###### Art. 21 Disziplin und Massnahmen
 
-<sup>1</sup> Das Rektorat und die Lehrpersonen benachrichtigen spätestens bei wiederholten disziplinarischen Verstössen den Lehrbetrieb sowie die Erziehungsberechtigten minderjähriger Lernender. \*
+<sup>1</sup> Das Rektorat und die Lehrpersonen benachrichtigen spätestens bei wiederholten disziplinarischen Verstössen den Lehrbetrieb sowie die Eltern bzw. Erziehungsberechtigten minderjähriger Lernender. \*
 
 ###### Art. 22 Dispensation
 
@@ -392,7 +392,7 @@ beschliesst:
 - e. die Weiterbildung gemäss Art. 34 dieser Ausführungsbestimmungen bis zu 50 Prozent;
 - f. obligatorische Kurse für Berufsbildnerinnen und Berufsbildner bis zu 80 Prozent (Art. 45 BBG);
 - g. Projekte gemäss Art. 3 dieser Ausführungsbestimmungen. Die Beiträge an Dritte decken höchstens 60 Prozent der Kosten;
-- h. private Bildungsinstitutionen in der Grundbildung, für die der Bund eine Pauschale pro Studierende entrichtet, mit höchstens Fr. 4 000.– pro Studierenden. Die kantonalen Aufwendungen müssen abgegolten sein.
+- h. \* private Bildungsinstitutionen in der Grundbildung, für die der Bund eine Pauschale pro Lernende entrichtet, mit höchstens Fr. 4 000.– pro Lernenden. Die kantonalen Aufwendungen müssen abgegolten sein.
 
 <sup>2</sup> Die Kantonsbeiträge können in Form von Pauschalen ausgerichtet werden.
 
@@ -452,7 +452,8 @@ geändert durch
 - die Ausführungsbestimmungen über die Kantonsschule (Organisationsstatut) vom 20. Juni 2011, in Kraft seit 1. August 2011 (OGS 2011, 35),
 - die AB zur V betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 48),
 - Nachtrag vom 26. März 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 22),
-- Nachtrag vom 12. September 2017, in Kraft seit 1. Januar 2018 (OGS 2017, 46)
+- Nachtrag vom 12. September 2017, in Kraft seit 1. Januar 2018 (OGS 2017, 46),
+- Mantelerlass über die Änderung von Ausführungsbestimmungen im Bildungsbereich vom 23. März 2026, in Kraft seit 1. August 2026 (OGS 2026, 9)
 
 OGS 2007, 15
 
@@ -474,6 +475,8 @@ OGS 2007, 15
 | 26.03.2013 | 01.01.2014 | Art. 46 Abs. 1, f. | geändert | OGS 2013, 22 |
 | 26.03.2013 | 01.01.2014 | Art. 46 Abs. 1, g. | eingefügt | OGS 2013, 22 |
 | 12.09.2017 | 01.01.2018 | Art. 49 Abs. 1 | geändert | OGS 2017, 46 |
+| 23.03.2026 | 01.08.2026 | Art. 21 Abs. 1 | geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 47 Abs. 1, h. | geändert | 2026, 009 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -485,11 +488,13 @@ OGS 2007, 15
 | Art. 9a | 26.03.2013 | 01.01.2014 | eingefügt | OGS 2013, 22 |
 | Art. 20 Abs. 1 | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
 | Art. 21 Abs. 1 | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
+| Art. 21 Abs. 1 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
 | Art. 23 Abs. 2 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 100 |
 | Art. 23 Abs. 2 | 20.06.2011 | 01.08.2011 | geändert | OGS 2011, 35 |
 | Art. 30 Abs. 3 | 12.05.2009 | 01.08.2009 | geändert | OGS 2009, 25 |
 | Art. 46 Abs. 1, f. | 26.03.2013 | 01.01.2014 | geändert | OGS 2013, 22 |
 | Art. 46 Abs. 1, g. | 26.03.2013 | 01.01.2014 | eingefügt | OGS 2013, 22 |
+| Art. 47 Abs. 1, h. | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
 | Art. 49 Abs. 1 | 19.08.2008 | 01.08.2008 | geändert | OGS 2008, 64 |
 | Art. 49 Abs. 1 | 12.09.2017 | 01.01.2018 | geändert | OGS 2017, 46 |
 | Art. 49 Abs. 2 | 17.03.2009 | 01.01.2010 | geändert | OGS 2009, 16 |
