@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "836.101"
 title: "Verordnung zum Gesetz über Familien- und Sozialzulagen"
 lang: "de"
-version: "2016-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/836.101/versions/1032/show_as_json"
+version: "2026-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/836.101/versions/2085/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14303"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über Familien- und Sozialzulagen
 
 (FSV)
 
-Vom 09.12.2008 (Stand 01.01.2016)
+Vom 09.12.2008 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -85,7 +85,7 @@ beschliesst:
 
 ###### § 7 Aufsicht kantonale Familienausgleichskasse
 
-<sup>1</sup> Kantonale Aufsichtsbehörde der kantonalen Familienausgleichskassen ist das Departement des Innern; vorbehalten bleiben die Befugnisse des Regierungsrates gemäss Art. 5 des Gesetzes.
+<sup>1</sup> Das zuständige Departement gemäss Art. 5 des Gesetzes ist das Departement des Innern. \*
 
 # 2 Familienzulagen für Arbeitnehmende
 
@@ -206,12 +206,14 @@ Abl. 2008, S. 1869
 | 21.12.2010 | 01.01.2011 | § 10 | totalrevidiert | Abl. 2010, S. 1896 |
 | 22.11.2011 | 01.01.2012 | § 11 | totalrevidiert | Abl. 2011, S. 1606 |
 | 27.10.2015 | 01.01.2016 | § 16 | aufgehoben | Abl. 2015, S. 1515 |
+| 28.04.2026 | 01.08.2026 | § 7 Abs. 1 | geändert | 2026-08 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.12.2008 | 01.01.2009 | Erstfassung | Abl. 2008, S. 1869 |
+| § 7 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
 | § 10 | 21.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1896 |
 | § 11 | 22.11.2011 | 01.01.2012 | totalrevidiert | Abl. 2011, S. 1606 |
 | § 16 | 27.10.2015 | 01.01.2016 | aufgehoben | Abl. 2015, S. 1515 |
