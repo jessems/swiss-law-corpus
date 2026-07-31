@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les matériaux et objets destinés à entrer en contact avec les denrées alimentaires (Ordonnance sur les matériaux et objets)"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-164-20260101-fr-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2017-164-20260801-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur les matériaux et objets destinés à entrer en contact
 
 (Ordonnance sur les matériaux et objets)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> janvier 2026)
+du 16 décembre 2016 (État le 1<sup>er</sup> août 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -533,11 +533,7 @@ Les autorisations visées à l’art. 10 de l’ordonnance du DFI du 23 novembre
 
 ###### Art. 43a[^36]
 
-###### Art. 43b[^37] Dispositions transitoires de la modification du 8 décembre 2023
-
-<sup>1</sup> Les matériaux et objets qui ne sont pas conformes aux dispositions des art. 35 à 35*b* et de l’annexe 15 de la modification du 8 décembre 2023 peuvent encore être importés, fabriqués et étiquetés selon l’ancien droit jusqu’au 31 janvier 2026 et être remis aux consommateurs jusqu’à cette même date.
-
-<sup>2</sup> Les matériaux et objets qui ne sont pas conformes aux autres dispositions de la modification du 8 décembre 2023 peuvent encore être importés, fabriqués et étiquetés selon l’ancien droit jusqu’au 31 janvier 2025. Ils peuvent être remis aux consommateurs jusqu’à épuisement des stocks.
+###### Art. 43b[^37]
 
 ###### Art. 43c[^38] Dispositions transitoires relatives à la modification du 2 juin 2025
 
@@ -555,6 +551,12 @@ Les autorisations visées à l’art. 10 de l’ordonnance du DFI du 23 novembre
 
 Les matériaux et objets qui ne sont pas conformes aux exigences de la modification du 26 novembre 2025 peuvent encore être importés, fabriqués, étiquetés et remis aux consommateurs selon l’ancien droit jusqu’au 1<sup>er</sup> janvier 2027.
 
+###### Art. 43e[^41] Dispositions transitoires relatives à la modification du 19 juin 2026
+
+<sup>1</sup> Les matériaux et objets qui ne sont pas conformes aux dispositions de la modification du 19 juin 2026 peuvent encore être importés, fabriqués et étiquetés selon l’ancien droit jusqu’au 1<sup>er</sup> août 2027 et être remis aux consommateurs jusqu’à cette même date.
+
+<sup>2</sup> Les matériaux et objets finis réutilisables qui contiennent des substances selon l’entrée 136, tableau 1, annexe 2, ou selon l’entrée 136, tableau 1, annexe 10, de la présente ordonnance dans sa version du 13 novembre 2024[^42] ainsi que les matériaux et objets finis réutilisables qui ne sont pas conformes aux exigences de l’annexe 13, ch. 2, ou de l’annexe 14 de la modification du 2 juin 2025[^43] peuvent encore être importés, fabriqués, étiquetés et mis sur le marché selon l’ancien droit jusqu’au 20 juillet 2026. Ils peuvent être remis aux consommateurs jusqu’au 20 juillet 2027.
+
 ###### Art. 44 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
@@ -571,7 +573,7 @@ Annexe 2
 
 (art. 11, al. 1, 2, let. d et g, et 4, 13, al. 1 et 2, let. a et b,<br>14, al. 1, let. b, 24, al. 3, 32, al. 1, 35, let. a, et 43, al. 3)
 
-# Liste des substances admises pour la fabrication de couches en matière plastique de matériaux et objets en matière plastique, exigences qui s’y rapportent[^41]
+# Liste des substances admises pour la fabrication de couches en matière plastique de matériaux et objets en matière plastique, exigences qui s’y rapportent[^44]
 
 Annexe 3
 
@@ -591,7 +593,7 @@ La déclaration de conformité visée à l’art. 15, al. 2, contient les inform
   aux stades intermédiaires, ces informations doivent inclure l’identification et la quantité des substances ci-après présentes dans le matériau intermédiaire:
   - 1. les substances qui font l’objet de restrictions et/ou de spécifications aux ch. 2.3.1 et 2.3.2 de l’annexe 2, ou
   - 2. les substances pour lesquelles la génotoxicité n’a pas été exclue, qui proviennent d’une utilisation intentionnelle, pendant une étape de la fabrication, de ce matériau intermédiaire et qui pourraient être présentes dans une quantité qui donne vraisemblablement lieu à une migration individuelle, à partir du matériau ou de l’objet en matière plastique final, dans les denrées alimentaires supérieure à 0,00015 mg/kg de denrée alimentaire;
-- g. des informations adéquates relatives aux substances faisant l’objet d’une restriction dans les denrées alimentaires, obtenues par des données expérimentales ou un calcul théorique de leur niveau de migration spécifique et, le cas échéant, les critères de pureté conformément à l’OAdd[^42], pour permettre à l’utilisateur de ces matériaux ou objets de se conformer aux dispositions applicables aux denrées alimentaires;
+- g. des informations adéquates relatives aux substances faisant l’objet d’une restriction dans les denrées alimentaires, obtenues par des données expérimentales ou un calcul théorique de leur niveau de migration spécifique et, le cas échéant, les critères de pureté conformément à l’OAdd[^45], pour permettre à l’utilisateur de ces matériaux ou objets de se conformer aux dispositions applicables aux denrées alimentaires;
 - h.
   des spécifications relatives à l’utilisation du matériau ou de l’objet, telles que:
   - 1. les types de denrées alimentaires destinées à être mises en contact avec celui-ci,
@@ -744,12 +746,13 @@ Tableau 2 Affectation des simulants aux denrées alimentaires
 | 07.02 | Lait fermenté, tel que le yoghourt, le lait battu et les produits similaires |  | X(*) |  | X |  |  |
 | 07.03 | Crème et crème aigre |  | X(*) |  | X |  |  |
 | 07.04 | Fromages: |  |  |  |  |  |  |
-|  | A. entiers, à croûte non comestible |  |  |  |  |  | X |
-|  | B. fromage naturel sans croûte ou à croûte comestible (gouda, camembert et autres) et fromage fondant |  |  |  |  | X/3(**) |  |
-|  | C. fromage transformé (fromage à pâte molle, cottage et autres) |  | X(*) |  | X |  |  |
-|  | D. conserves de fromage: |  |  |  |  |  |  |
-|  | I. en milieu huileux | X |  |  |  | X |  |
-|  | II. en milieu aqueux (féta, mozzarella et autres) |  | X(*) |  | X |  |  |
+|  | A. fromages entiers, à croûte non comestible |  |  |  |  |  | X |
+|  | B. fromages à pâte molle non affinés (frais), par ex. cottage cheese, fromage blanc, ricotta, cream cheese, fromage frais et autres fromages de même type |  | X(*) |  | X |  |  |
+|  | C. fromages affinés à pâte molle, ferme ou dure, en tranches ou entiers, à croûte comestible, par ex. gouda, cheddar, gruyère, parmesan, stilton, tallegio, beaufort, tomino, brie, camembert, et autres fromages de même type |  |  |  |  | X/3 |  |
+|  | D. fromages transformés, par ex. fromages en portions, à tartiner et en tranches |  |  |  |  | X/3 |  |
+|  | E. fromages saumurés ou frais préservés en milieu liquide, par ex. feta et mozzarella: |  |  |  |  |  |  |
+|  | I. en milieu huileux |  |  |  |  | X |  |
+|  | II. en milieu aqueux <br>(feta, mozzarella et autres) |  | X(*) |  | X |  |  |
 | 08 | Produits divers |  |  |  |  |  |  |
 | 08.01 | Vinaigre |  | X |  |  |  |  |
 | 08.02 | Denrées alimentaires frites ou rôties: |  |  |  |  |  |  |
@@ -804,30 +807,44 @@ Par dérogation aux affectations des simulants de denrées alimentaires aux poin
 
 ## 2 Essais de conformité
 
-Les essais de conformité de la migration à partir des matériaux et objets en matière plastique destinés à entrer en contact avec des denrées alimentaires sont régis par les règles générales exposées ci-après.
+Aux fins des essais de conformité de la migration à partir des matériaux et objets en matière plastique destinés à entrer en contact avec des denrées alimentaires, une méthode d’analyse conforme aux exigences de l’art. 34 du règlement (UE) 2017/625[^46] est employée, en appliquant les critères de performance spécifiques suivants:
+
+- i)
+  La plage analytique des méthodes d’analyse est au minimum comprise entre R<sub>L</sub> × LMS et R<sub>U</sub> × LMS, comme décrit dans les documents d’orientation pertinents, où:
+  - – R<sub>L</sub> correspond à la limite inférieure de la plage analytique de la méthode;
+  - – R<sub>U</sub> correspond à la limite supérieure de la plage analytique de la méthode;
+  - – R<sub>U</sub> est égal à 2. R<sub>L</sub> est égal à 0,2, sauf si la valeur 0,2 × LMS est inférieure au seuil de quantification analytique de la substance; dans ce cas, R<sub>L</sub> × LMS est fixé au seuil de quantification analytique de la substance.
+- ii) Avant de procéder au contrôle de la conformité à une LMS, il est nécessaire de corriger le résultat de l’essai de migration spécifique en tenant compte, s’il y a lieu:
+- (1) du véritable rapport surface/volume [(S/V)<sub>real</sub>] et du rapport surface/volume (S/V)<sub>test</sub> conformément au ch. 2.1 de la présente annexe, ou
+- (2) du facteur de correction (CT2) établi dans les sous-colonnes correspondant aux simulants D2 et E dans le tableau 2 de la présente annexe, ou
+- (3) du facteur de réduction lié à la teneur en matières grasses de la denrée alimentaire (FRTMG), conformément au ch. 2.5.1 de la présente annexe.
+- Lorsque les résultats sont corrigés moyennant l’application combinée du facteur de correction C<sub>T2</sub> et du FRTMG conformément au ch. 2.5.1, le facteur de correction combiné ne doit pas être supérieur à 5, sauf si le facteur de correction établi dans le tableau 2 est supérieur à 5.
+- iii) Le coefficient de variation de la reproductibilité, CV<sub>R</sub>, que l’on peut exprimer en pourcentage en le multipliant par 100, est utilisé pour calculer l’incertitude type de mesure relative aux fins de l’évaluation de la conformité. CV<sub>R</sub> est calculé à l’aide des formules suivantes:
+- CV<sub>R</sub> = 0,22 quand *m**<sub>c</sub>* < 0,12 × 10<sup>–6</sup> kg/kg, et
+- CV<sub>R</sub> = 2<sup>(1–½log[m</sup>c<sup>)]</sup>/100 quand 0,12 × 10<sup>–6</sup> kg/kg ≤ *m**<sub>c</sub>* ≤ 0,138 kg/kg.
+- Quand *m**<sub>c</sub>* est le résultat de l’essai de migration spécifique d’une substance ou, le cas échéant, le résultat corrigé d’un essai de migration spécifique à évaluer en fonction de la LMS établie dans la présente ordonnance, l’incertitude type de mesure du *m**<sub>c</sub>* d’une substance, u(*m**<sub>c</sub>*), est déterminée comme suit: u(*m**<sub>c</sub>*) = CV<sub>R</sub> × *m**<sub>c</sub>*.
+- iv) La conformité avec la LMS est alors évaluée en appliquant le critère de performance spécifique suivant, *m**<sub>c</sub>* devant être évalué en fonction de la LMS:
+- Si (*m**<sub>c</sub>* – LMS)/[u(*m**<sub>c</sub>*)] > 1,64, alors *m**<sub>c</sub>* dépasse la LMS.
+- Si *m**<sub>c</sub>* est supérieur à la LMS, le résultat *m**<sub>c</sub>* d’une substance est considéré comme non conforme. En outre, les règles des ch. 2.3 à 2.5.1 de la présente annexe s’appliquent.
 
 ### 2.1 Expression des résultats des essais de migration
 
-Aux fins de la vérification de la conformité, les valeurs de migration spécifiques sont exprimées en mg/kg, sur la base du véritable rapport surface/volume dans les conditions d’utilisation réelles ou prévues.
-
-Par dérogation au par. 1, la valeur de migration est exprimée en mg/kg, sur la base d’un rapport surface/volume de 6 dm<sup>2</sup> par kg de denrée alimentaire pour:
-
-- a. les récipients et autres objets contenant ou destinés à contenir moins de 500 millilitres ou grammes ou plus de 10 litres;
-- b. les matériaux et objets pour lesquels, en raison de leur forme, il n’est pas possible d’estimer le rapport entre la surface des matériaux et objets et la quantité de denrées alimentaires en contact avec eux;
-- c. les feuilles et films qui ne sont pas encore en contact avec des denrées alimentaires;
-- d. les feuilles et films contenant moins de 500 millilitres ou grammes ou plus de 10 litres.
-
-Le par. 2 ne s’applique pas aux matériaux et objets en matière plastique qui sont destinés à entrer en contact ou qui sont déjà en contact avec des denrées alimentaires pour nourrissons et enfants en bas âge au sens de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers[^43].
-
-Par dérogation au par. 1, pour les capsules, joints, bouchons et autres dispositifs de fermeture, la valeur de migration spécifique est exprimée en:
-
-- a. mg/kg, sur la base du contenu réel du récipient auquel la fermeture est destinée, en appliquant la surface de contact totale du dispositif de fermeture et du récipient fermé, si la destination de l’objet est connue, compte tenu également des dispositions du par. 2;
-- b. mg/objet si la destination de l’objet est inconnue.
-
-Pour les capsules, joints, bouchons et autres dispositifs de fermeture, la valeur de migration globale est exprimée en:
-
-- a. mg/dm<sup>2</sup>, sur la base de la surface de contact totale du dispositif de fermeture et du récipient fermé, si la destination de l’objet est connue;
-- b. mg/objet si la destination de l’objet est inconnue.
+- 1. Aux fins de la vérification de la conformité, les valeurs de migration spécifiques sont exprimées en mg/kg, sur la base du véritable rapport surface/volume dans les conditions d’utilisation réelles ou prévues.
+- 2.
+  Par dérogation au al. 1, un rapport surface/volume supérieur ou égal à 6 dm<sup>2</sup> par kg de denrée alimentaire peut être appliqué pour les matériaux et objets suivants:
+  - a. les récipients et autres objets contenant ou destinés à contenir un volume inférieur à 500 millilitres ou supérieur à 10 litres;
+  - b. les matériaux et objets pour lesquels, en raison de leur forme, il n’est pas possible d’estimer le rapport entre leur surface et la quantité de denrées alimentaires en contact avec eux;
+  - c. les feuilles et films qui ne sont pas encore en contact avec des denrées alimentaires;
+  - d. les feuilles et films contenant un volume inférieur à 500 millilitres ou supérieur à 10 litres.
+- Le présent al. ne s’applique pas aux matériaux et objets en matière plastique qui sont destinés à entrer en contact ou qui sont déjà en contact avec des denrées alimentaires pour nourrissons et enfants en bas âge au sens de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers[^47].
+- 3.
+  Par dérogation au al.. 1, pour les capsules, joints, bouchons et autres dispositifs de fermeture, la valeur de migration spécifique est exprimée en:
+  - a. mg/kg, sur la base du contenu réel du récipient auquel la fermeture est destinée, en appliquant la surface de contact totale du dispositif de fermeture et du récipient fermé, si la destination de l’objet est connue, compte tenu également des dispositions du al. 2;
+  - b. mg/objet si la destination de l’objet est inconnue.
+- 4.
+  Pour les capsules, joints, bouchons et autres dispositifs de fermeture, la valeur de migration globale est exprimée en:
+  - a. mg/dm<sup>2</sup>, sur la base de la surface de contact totale du dispositif de fermeture et du récipient fermé, si la destination de l’objet est connue;
+  - b. mg/objet si la destination de l’objet est inconnue.
 
 ### 2.2 Règles relatives à l’évaluation de la conformité aux limites de migration
 
@@ -895,15 +912,15 @@ Tableau 5 Essai substitutif pour l’essai MG7 avec le simulant D2
 
 ##### 2.3.3.1 Matériaux et objets à usage unique
 
-Au terme de la durée de contact prescrite, aux fins du contrôle de la conformité, la migration globale est analysée dans le simulant à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 11 du règlement (UE) 2017/625[^44].
+Au terme de la durée de contact prescrite, aux fins du contrôle de la conformité, la migration globale est analysée dans le simulant à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 11 du règlement (UE) 2017/625[^48].
 
 ##### 2.3.3.2 Matériaux et objets réutilisables
 
-L’essai de migration globale applicable est effectué trois fois sur un échantillon unique, en utilisant chaque fois une autre portion de simulant. La migration est déterminée à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 34 du règlement (CE) n<sup>o</sup> 2017/625[^45]. La migration globale lors du deuxième essai est inférieure à celle du premier essai, et la migration globale lors du troisième essai est inférieure à celle du deuxième essai. La conformité avec la limite de migration globale est vérifiée sur la base du niveau de migration globale constaté lors du troisième essai.
+L’essai de migration globale applicable est effectué trois fois sur un échantillon unique, en utilisant chaque fois une portion différente de simulant. La migration est déterminée à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 34 du règlement (UE) 2017/625. La conformité à la limite de migration globale est contrôlée sur la base du niveau de migration globale constaté lors du troisième essai et sur la base de la stabilité du matériau ou de l’objet: la migration globale lors du deuxième essai ne doit pas dépasser le niveau observé lors du premier essai, et la migration globale lors du troisième essai ne doit pas dépasser le niveau observé lors du deuxième essai. La conformité est évaluée à l’aide des critères de performance spécifiques décrits au ch. 2.4.2.1.6. Il convient néanmoins, pour déterminer u(*m*), d’utiliser l’incertitude type de mesure de la méthode d’analyse, telle que déterminée par le laboratoire, plutôt que l’incertitude type de mesure calculée comme indiqué au ch. 2.
 
-S’il est techniquement impossible de soumettre le même échantillon à trois essais, comme dans le cas d’un essai effectué dans de l’huile, l’essai de migration globale peut être effectué par des essais de différents échantillons pendant trois périodes différentes d’une durée correspondant à un, deux et trois fois la durée d’essai de contact applicable. La différence entre les résultats des troisième et deuxième essais est considérée comme représentant la migration globale. La conformité est vérifiée sur la base de cette différence, qui ne dépasse pas la limite de migration globale. De plus, la différence entre les résultats du deuxième et du premier essai doit être inférieure aux résultats du premier essai et la différence entre les résultats du troisième et du deuxième essai doit être inférieure à la différence entre les résultats du deuxième et du premier essai.
+S’il est techniquement impossible de soumettre le même échantillon à trois essais, comme dans le cas d’un essai effectué dans de l’huile végétale, l’essai de migration globale peut être effectué par des essais de différents échantillons pendant trois périodes différentes d’une durée correspondant à un, deux et trois fois la durée d’essai de contact applicable. La première migration, la différence entre la deuxième et la première migration et la différence entre la troisième et la deuxième migration sont considérées comme représentant les trois migrations globales successives.
 
-Par dérogation au premier alinéa, lorsque, sur la base de données scientifiques, il est établi que pour le matériau ou l’objet soumis à l’essai, la migration globale diminue au cours des deuxième et troisième essais et que la limite de migration globale n’est pas dépassée lors du premier essai, le premier essai est suffisant.
+Cependant, s’il est scientifiquement prouvé que le niveau de migration, tel que décrit au ch. 2.4.2.1.6, n’augmente pas lors du deuxième et du troisième essai de migration, et si la limite de migration n’est pas dépassée lors du premier essai de migration, le matériau ou l’objet est considéré comme conforme à la limite de migration globale.
 
 #### 2.3.4 Méthodes d’examen
 
@@ -931,7 +948,7 @@ La denrée alimentaire est traitée conformément aux instructions de cuisson fi
 
 ##### 2.4.1.3 Analyse des substances cédées
 
-La migration spécifique est analysée dans la denrée alimentaire à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 46 de l’ordonnance du <br>16 décembre 2016 sur l’exécution de la législation sur les denrées alimentaires <br>(OELDAl)[^46].
+La migration spécifique est analysée dans la denrée alimentaire à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 46 de l’ordonnance du <br>16 décembre 2016 sur l’exécution de la législation sur les denrées alimentaires <br>(OELDAl)[^49].
 
 ##### 2.4.1.4 Prise en compte de substances provenant d’autres sources
 
@@ -1032,19 +1049,28 @@ Lorsqu’un matériau ou objet est destiné à plusieurs applications correspond
 
 Si le matériau ou l’objet est destiné à une application de contact avec des denrées alimentaires où il est soumis successivement à une combinaison d’au moins deux durées et températures, l’essai de migration est effectué en soumettant l’échantillon successivement à toutes les pires conditions prévisibles et en utilisant la même portion de simulant.
 
-##### 2.4.2.1.6Objets réutilisables
+##### 2.4.2.1.6Matériaux et objets réutilisables
 
-Lorsqu’un matériau ou objet est destiné à entrer en contact répété avec des denrées alimentaires, l’essai (les essais) de migration doit (doivent) être effectué(s) trois fois sur un échantillon unique, en utilisant chaque fois une autre portion de simulant. La migration spécifique lors du deuxième essai ne peut dépasser le niveau observé lors du premier essai. La migration spécifique lors du troisième essai ne peut dépasser le niveau observé lors du deuxième essai.
-
-La conformité du matériau ou de l’objet doit alors être contrôlée sur la base du niveau de migration constaté lors du troisième essai et sur la base de la stabilité du matériau ou de l’objet du premier au troisième essai de migration. La stabilité du matériau doit être considérée comme insuffisante si une migration est observée dans une proportion supérieure au niveau de détection lors de l’un des trois essais de migration et si elle augmente entre le premier et le troisième essai de migration. En cas de stabilité insuffisante, la conformité du matériau n’est pas établie, même si la limite de migration spécifique n’est dépassée dans aucun des trois essais.
-
-Cependant, s’il existe une preuve scientifique décisive que le niveau de migration diminue aux deuxième et troisième essais, et si les limites de migration ne sont pas dépassées au premier essai, il n’est pas nécessaire de procéder à un nouvel essai.
-
-En dérogation aux dispositions ci-dessus, un matériau ou objet ne peut jamais être considéré comme conforme si, au premier essai, une substance est détectée, pour laquelle la limite de migration spécifique est fixée comme non décelable.
+- 1. Lorsqu’un matériau ou objet est destiné à entrer en contact répété avec des denrées alimentaires, l’essai de migration doit être effectué trois fois sur un échantillon unique, en utilisant chaque fois une autre portion de simulant de denrée alimentaire. La conformité du matériau ou de l’objet doit alors être contrôlée sur la base du niveau de migration spécifique observé lors du troisième essai de migration et sur la base de la stabilité du matériau ou de l’objet. La migration spécifique observée lors du deuxième essai de migration ne peut dépasser le niveau observé lors du premier essai, et la migration spécifique lors du troisième essai ne peut dépasser le niveau observé lors du deuxième essai.
+- 2. Aux fins du al. 1, l’échantillon est considéré comme non conforme si:
+- *m**<sub>c</sub>*<sub>, 3</sub> > LMS, ou
+- *m**<sub>c</sub>*<sub>, 1</sub> < *m**<sub>c</sub>*<sub>, 2</sub>, ou
+- *m**<sub>c</sub>*<sub>, 2</sub> < *m**<sub>c</sub>*<sub>, 3</sub>, ou
+- *m**<sub>c</sub>*<sub>, 1</sub> < *m**<sub>c</sub>*<sub>, 3</sub>,
+- où *m**<sub>c</sub>*<sub>, 1</sub>, *m**<sub>c</sub>*<sub>, 2</sub> et *m**<sub>c</sub>*<sub>, 3</sub> sont les résultats *m**<sub>c</sub>* respectivement, du premier, du deuxième et du troisième essai de migration effectué conformément au al. 1.
+- 3.
+  Le respect de la LMS et de la règle relative à la stabilité est évalué à l’aide des critères suivants:
+  - – si (*m**<sub>c</sub>*<sub>, 3</sub> – LMS)/[u(*m**<sub>c</sub>*<sub>, 3</sub>)] > 1,64, alors la troisième migration est supérieure à la LMS;
+  - – si (*m**<sub>c</sub>*<sub>, 2</sub> – *m**<sub>c</sub>*<sub>, 1</sub>)/[u(*m**<sub>c</sub>*<sub>, 2</sub>) + u(*m**<sub>c</sub>*<sub>, 1</sub>)] > 1,64, alors la première migration est inférieure à la deuxième migration;
+  - – si (*m**<sub>c</sub>*<sub>, 3</sub> – *m**<sub>c</sub>*<sub>, 2</sub>)/[u(*m**<sub>c</sub>*<sub>, 3</sub>) + u(*m**<sub>c</sub>*<sub>, 2</sub>)] > 1,64, alors la deuxième migration est inférieure à la troisième migration;
+  - – si (*m**<sub>c</sub>*<sub>, 3</sub> – *m**<sub>c</sub>*<sub>, 1</sub>)/[u(*m**<sub>c</sub>*<sub>, 3</sub>) + u(*m**<sub>c</sub>*<sub>, 1</sub>)] > 1,64, alors la première migration est inférieure à la troisième migration.
+- 4. Dans le cas où *m**<sub>c</sub>* est inférieur à R<sub>L</sub> × LMS, on considère que *m**<sub>c</sub>* est égal à R<sub>L</sub> × LMS. Cette valeur *m**<sub>c</sub>* est utilisée pour calculer l’incertitude type de mesure correspondante et pour évaluer la conformité avec le critère de performance établi au présent point.
+- 5. Cependant, s’il est scientifiquement prouvé que le niveau de migration spécifique n’augmente pas de la manière décrite au al. 2 lors des deuxième et troisième essais de migration, et si la LMS n’est pas dépassée lors du premier essai de migration, le matériau ou l’objet est considéré comme conforme à la LMS établie dans le présent règlement.
+- 6. En dérogation aux dispositions ci-dessus, un matériau ou objet ne peut jamais être considéré comme conforme si, lors d’un essai de migration, une substance est détectée, pour laquelle la limite de migration spécifique est fixée comme non décelable.
 
 ##### 2.4.2.1.7Analyse des substances cédées
 
-Au terme de la durée de contact prescrite, la migration spécifique est analysée dans la denrée alimentaire ou le simulant à l’aide d’une méthode d’analyse conforme aux dispositions de l’art. 46 OELDAl.
+Au terme de la durée de contact prescrite, la migration spécifique est analysée dans la denrée alimentaire ou le simulant à l’aide d’une méthode d’analyse conforme aux critères de performance applicables, établis dans la présente annexe.
 
 ##### 2.4.2.1.8Contrôle de la conformité par la teneur résiduelle par surface en contact avec les denrées alimentaires (QMS)
 
@@ -1097,22 +1123,25 @@ Annexe 5
 
 (art. 20, let. a, ch. 3)
 
-# Système d’assurance qualité pour les procédés de recyclage des matières plastiques destinés à entrer en contact avec des denrées alimentaires
+# Exigences minimales applicables à un système d’assurance de la qualité dans les établissements de recyclage pour les matières plastiques destinées à entrer en contact avec des denrées alimentaires
 
-Le système d’assurance qualité mis en œuvre par le recycleur doit fournir des assurances appropriées sur la capacité du procédé de recyclage à garantir la conformité du plastique recyclé avec les exigences légales.
-
-Tous les éléments, exigences et dispositions adoptés par le recycleur pour son système d’assurance qualité doivent figurer dans une documentation tenue de manière systématique et ordonnée, fixant par écrit les politiques et procédures suivies.
-
-Cette documentation du système de qualité doit permettre une interprétation uniforme des politiques et des procédures en matière de qualité, telles que les programmes, les plans, les manuels, les enregistrements et les mesures effectuées pour assurer la traçabilité.
-
-Elle doit notamment comprendre:
-
-- a. un manuel de la politique de qualité contenant une définition claire des objectifs du recycleur dans ce domaine, de l’organisation de l’entreprise et en particulier de ses structures organisationnelles, des responsabilités de l’équipe d’encadrement et de sa compétence organisationnelle s’agissant de la fabrication du plastique recyclé;
-- b. des plans de contrôle de la qualité, y compris pour la spécification des matières premières et du plastique recyclé, les qualifications des fournisseurs, les procédés de tri, de lavage, de nettoyage poussé, de chauffage, ou toute autre partie du procédé influant sur la qualité du plastique recyclé, y compris le choix de points critiques pour le contrôle de la qualité des plastiques recyclés;
-- c. les procédures de gestion et d’exploitation mises en œuvre pour surveiller et contrôler l’ensemble du procédé de recyclage, notamment les techniques d’inspection et d’assurance qualité à toutes les étapes de la fabrication, particulièrement l’établissement de limites critiques à des points critiques pour la qualité des plastiques recyclés;
-- d. des méthodes pour surveiller le fonctionnement efficace du système de qualité, et notamment son aptitude à garantir la qualité voulue de plastique recyclé, y compris le contrôle des produits non conformes;
-- e. les tests et protocoles d’analyse ou toute autre méthode scientifique utilisée avant, pendant et après la production du plastique recyclé, leur fréquence et le matériel utilisé pour les tests; la traçabilité de l’étalonnage du matériel utilisé pour les tests doit être assurée;
-- f. les outils de documentation adoptés.
+- 1. Le système d’assurance de la qualité mis en œuvre par le recycleur doit donner des gages suffisants de la capacité de l’ensemble des opérations de recyclage effectuées au sein de l’établissement de garantir la conformité du plastique recyclé avec les exigences légales.
+- 2 Tous les éléments, exigences et dispositions adoptés par le recycleur pour son système d’assurance qualité doivent figurer dans une documentation tenue de manière systématique et ordonnée, fixant par écrit les politiques et procédures suivies.
+- Cette documentation du système de qualité doit permettre une interprétation uniforme des politiques et des procédures en matière de qualité, telles que les programmes, les plans, les manuels, les enregistrements et les mesures effectuées pour assurer la traçabilité.
+-
+  Elle doit notamment comprendre:
+  - a. un manuel de la politique de qualité contenant une définition claire des objectifs du recycleur dans ce domaine, de l’organisation de l’entreprise et en particulier de ses structures organisationnelles, des responsabilités de l’équipe d’encadrement et de sa compétence organisationnelle s’agissant de la fabrication du plastique recyclé;
+  - b. des plans de contrôle de la qualité, y compris pour la spécification des matières premières et du plastique recyclé, les qualifications des fournisseurs, les procédés de tri, de lavage, de nettoyage poussé, de chauffage, ou toute autre partie du procédé influant sur la qualité du plastique recyclé, y compris le choix de points critiques pour le contrôle de la qualité des plastiques recyclés;
+  - c. les procédures de gestion et d’exploitation mises en œuvre pour surveiller et contrôler l’ensemble du procédé de recyclage, notamment les techniques d’inspection et d’assurance qualité à toutes les étapes de la fabrication, particulièrement l’établissement de limites critiques à des points critiques pour la qualité des plastiques recyclés;
+  - d. des méthodes pour surveiller le fonctionnement efficace du système de qualité, et notamment son aptitude à garantir la qualité voulue de plastique recyclé, y compris le contrôle des produits non conformes;
+  - e. les tests et protocoles d’analyse ou toute autre méthode scientifique utilisée avant, pendant et après la production du plastique recyclé, leur fréquence et le matériel utilisé pour les tests; la traçabilité de l’étalonnage du matériel utilisé pour les tests doit être assurée;
+  - f. les outils de documentation adoptés.
+- 3. Le système d’assurance de la qualité mis en œuvre par le recycleur porte notamment sur des opérations spécifiques du procédé de recyclage, les «étapes d’évaluation de la qualité», au cours desquelles le recycleur évalue la qualité de chaque lot de matériau directement issu d’une étape de fabrication.
+-
+  Cette évaluation vise à contrôler la qualité du matériau en question, en vérifiant:
+  - – si les limites critiques applicables visées au ch. 2, let. c, ont été respectées lors de chaque opération unitaire faisant partie de l’étape de fabrication, et
+  - – si la qualité du matériau obtenu satisfait à certains critères préalablement définis, au moyen des tests, des protocoles et des méthodes scientifiques visés au ch. 2, let. e, qui sont applicables à l’étape de fabrication.
+- L’évaluation doit permettre de décider si le lot peut être considéré comme étant d’une qualité conforme aux exigences légales et propre à une transformation ultérieure, si sa qualité doit être corrigée avant toute transformation ultérieure ou si le lot doit être écarté ou destiné à des applications non alimentaires.
 
 Annexe 6
 
@@ -1284,7 +1313,7 @@ Annexe 8
 |  | cadmium | 0,1 mg/l |
 
 - 2. Lorsqu’un objet est constitué d’un récipient muni d’un couvercle, le récipient et la surface interne du couvercle sont examinés dans les mêmes conditions. La somme des deux taux de cession de plomb ou de cadmium ainsi obtenue est rapportée, selon le cas, à la surface (al. 1, let. a) ou au volume (al. 1, let. b et c) du seul récipient. Pour l’appréciation, il y a lieu de tenir compte de la valeur limite exprimée en mg/dm2 ou en mg/l, telle que fixée à l’al. 1 pour le récipient en question.
-- 3. La mesure de la cession du plomb et du cadmium et les méthodes d’analyse à utiliser se fondent sur les annexes I et II de la directive 84/500/CEE[^47].
+- 3. La mesure de la cession du plomb et du cadmium et les méthodes d’analyse à utiliser se fondent sur les annexes I et II de la directive 84/500/CEE[^50].
 
 Annexe 8a
 
@@ -1305,13 +1334,13 @@ Annexe 9
 
 (art. 32, al. 1 et 2)
 
-# Liste des substances admises pour la fabrication des matériaux et objets en silicone et exigences qui s’y rapportent[^48]
+# Liste des substances admises pour la fabrication des matériaux et objets en silicone et exigences qui s’y rapportent[^51]
 
 Annexe 10
 
 (art. 35, let. a et b)
 
-# Liste des substances admises pour la fabrication des encres d’emballage et exigences y relatives[^49]
+# Liste des substances admises pour la fabrication des encres d’emballage et exigences y relatives[^52]
 
 Annexe 11
 
@@ -1382,9 +1411,8 @@ Annexe 13
 
 ## 2 Bisphénol A
 
-- 2.1 Le 2,2-bis(4-hydroxyphényl)propane (BPA, n<sup>o</sup> CAS 80-05-7) et ses sels ne peuvent être utilisés que conformément aux dispositions de l’art. 3, par. 2, et de l’annexe II du règlement (UE) 2024/3190[^50].
-- 2.2 En dérogation au ch. 2.1, le BPA peut être utilisé comme monomère ou substance de départ dans la fabrication de résines époxy liquides en vue de leur application sur des matériaux ou objets autoporteurs d’une capacité supérieure à 1000 litres. La migration dans les denrées alimentaires ne doit pas être détectable. La limite de détection est fixée à 1 μg/kg de denrée alimentaire. Les objets finis entrant en contact avec des denrées alimentaires sont nettoyés et rincés avant d’être mis en contact pour la première fois avec des denrées alimentaires.
-- 2.3 Une méthode d’extraction est utilisée pour vérifier qu’un matériau ou un objet ne contient pas de BPA. La limite de détection de la méthode doit être de 1 μg/kg.
+- 2.1 Le 2,2-bis(4-hydroxyphényl)propane (BPA, n<sup>o</sup> CAS 80-05-7) et ses sels ne peuvent être utilisés que conformément aux dispositions de l’art. 3, al. 2, et de l’annexe II du règlement (UE) 2024/3190[^53].
+- 2.2 Une méthode d’extraction est utilisée pour vérifier qu’un matériau ou un objet ne contient pas de BPA. La limite de détection de la méthode doit être de 1 μg/kg.
 
 ## 3 Bisphénols et dérivés des bisphénols
 
@@ -1396,7 +1424,7 @@ Annexe 13
 | X désigne tout groupe de liaison séparant les deux anneaux de phényle par un seul atome. L’atome peut toutefois avoir n’importe quel(s) substituant(s). R<sub>1</sub> à R<sub>10</sub> désignent tout substituant. Au moins un des substituants n’est pas un atome d’hydrogène (H). |  |
 
 - 3.2 Les vernis et les revêtements de matériaux et objets fabriqués à l’aide d’un autre bisphénol ou dérivé des bisphénols ne doivent pas contenir de résidus de 2,2-bis(4-hydroxyphényl)propane (BPA, n<sup>o</sup> CAS 80‑05‑7).
-- 3.3 Un bisphénol dangereux ou un dérivé dangereux des bisphénols est un bisphénol ou un dérivé des bisphénols répertorié à l’annexe 2, ch. 1, OChim[^51] en raison de sa classification harmonisée dans la catégorie 1A ou 1B «mutagène», «cancérogène», «toxique pour la reproduction» ou la catégorie 1 «perturbateur endocrinien» pour la santé humaine (substance CMRPE).
+- 3.3 Un bisphénol dangereux ou un dérivé dangereux des bisphénols est un bisphénol ou un dérivé des bisphénols répertorié à l’annexe 2, ch. 1, OChim[^54] en raison de sa classification harmonisée dans la catégorie 1A ou 1B «mutagène», «cancérogène», «toxique pour la reproduction» ou la catégorie 1 «perturbateur endocrinien» pour la santé humaine.
 - 3.4 Les bisphénols dangereux autres que le BPA ou les dérivés dangereux des bisphénols ne peuvent être utilisés que conformément aux dispositions de l’art. 5, par. 2 et 3, et de l’annexe II du règlement (UE) 2024/3190.
 - 3.5 Une méthode d’extraction est utilisée pour vérifier qu’un matériau ou un objet ne contient pas de bisphénol dangereux ou de dérivé dangereux des bisphénols. La limite de détection de la méthode doit être de 1 μg/kg.
 
@@ -1429,7 +1457,7 @@ La déclaration de conformité visée à l’art. 35*a*, al. 2, contient les inf
 - 4. la date de la déclaration;
 - 5. la confirmation de la conformité des couches d’encres d’emballage en tant que partie des matériaux et objets, des encres d’emballage ainsi que des substances destinées à la fabrication des encres d’emballages aux exigences pertinentes de la section 12 de la présente ordonnance et de l’ ODAlOUs;
 - 6. des informations adéquates relatives aux substances utilisées ou à leurs produits de dégradation ou de réaction ainsi qu’aux impuretés, afin de permettre aux exploitants en aval d’assurer le respect des dispositions de l’ordonnance; ces informations comprennent notamment l’identification et la quantité des substances présentes dans le matériau à chaque stade intermédiaire de la fabrication et susceptibles de migrer du matériau fini vers les denrées alimentaires ou les simulants de denrées alimentaires;
-- 7. des informations adéquates relatives aux substances faisant l’objet d’une restriction dans les denrées alimentaires, obtenues par des données expérimentales ou un calcul théorique de leur niveau de migration spécifique et, le cas échéant, les critères de pureté conformément à l’OAdd[^52], pour permettre à l’utilisateur de ces matériaux ou objets de se conformer aux dispositions applicables aux denrées alimentaires;
+- 7. des informations adéquates relatives aux substances faisant l’objet d’une restriction dans les denrées alimentaires, obtenues par des données expérimentales ou un calcul théorique de leur niveau de migration spécifique et, le cas échéant, les critères de pureté conformément à l’OAdd[^55], pour permettre à l’utilisateur de ces matériaux ou objets de se conformer aux dispositions applicables aux denrées alimentaires;
 - 8. des spécifications relatives à l’util**is**ation des encres d’emballages, telles que:
 - 8.1 les groupes de matériaux et d’objets sur lesquels les encres d’emballages peuvent être utilisées,
 - 8.2 les denrées alimentaires mises en contact avec les matériaux et objets imprimés:
@@ -1474,19 +1502,22 @@ La déclaration de conformité visée à l’art. 35*a*, al. 2, contient les inf
 [^34]: [RO 2005 6363, 2006 4989, 2008 1061 6047, 2010 977, 2013 899]
 [^35]: RO 2005 6363
 [^36]: Introduit par le ch. I de l’O du DFI du 23 oct. 2019 (RO 2019 3371). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 812).
-[^37]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 836).
+[^37]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023 (RO 2023 836). Abrogé par le ch. I de l’O de l’OSAV du 19 juin 2026, avec effet au 1er août 2026 (RO 2026 374).
 [^38]: Introduit par le ch. I de l’O de l’OSAV du 2 juin 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 395).
 [^39]: RO 2024 755
 [^40]: Introduit par le ch. I de l’O de l’OSAV du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 812).
-[^41]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/812 > Informations générales > Portée de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^42]: RS 817.022.31
-[^43]: RS 817.022.104
-[^44]: Règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017 concernant les contrôles officiels et les autres activités officielles servant à assurer le respect de la législation alimentaire et de la législation relative aux aliments pour animaux ainsi que des règles relatives à la santé et au bien-être des animaux, à la santé des végétaux et aux produits phytopharmaceutiques, modifiant les règlements du Parlement européen et du Conseil (CE) no 999/2001, (CE) no 396/2005, (CE) no 1069/2009, (CE) no 1107/2009, (UE) no 1151/2012, (UE) no 652/2014, (UE) 2016/429 et (UE) 2016/2031, les règlements du Conseil (CE) no 1/2005 et (CE) no 1099/2009 ainsi que les directives du Conseil 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE et 2008/120/CE, et abrogeant les règlements du Parlement européen et du Conseil (CE) no 854/2004 et (CE) no 882/2004, les directives du Conseil 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE et 97/78/CE ainsi que la décision 92/438/CEE du Conseil (règlement sur les contrôles officiels), JO L 95 du 7.4.2017, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2021/1756, JO L 357 du 8.10.2021, p. 27.
-[^45]: Cf. note de bas de page relative à l’annexe 4, ch. 2.3.3.1.
-[^46]: [RO 2017 359; 2018 1251. RO 2020 2465 art. 116]. Voir actuellement l’O du 27 mai 2020 (RS 817.042).
-[^47]: Directive 84/500/CEE du Conseil du 15 octobre 1984 relative au rapprochement des législations des États membres en ce qui concerne les objets céramiques destinés à entrer en contact avec les denrées alimentaires, JO L 277 du 20.10.1984, p. 12; modifiée en dernier lieu par la directive 2005/31/CE, JO L 110 du 30.4.2005, p. 36.
-[^48]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/836 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^49]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/812 > Informations générales > Portée de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^50]: Règlement (UE) 2024/3190 de la Commission du 19 décembre 2024 relatif à l’utilisation du bisphénol A (BPA) et d’autres bisphénols et dérivés des bisphénols faisant l’objet d’une classification harmonisée en raison de propriétés dangereuses spécifiques dans certains matériaux et objets destinés à entrer en contact avec des denrées alimentaires, modifiant le règlement (UE) no 10/2011 et abrogeant le règlement (UE) 2018/213, version du JO L, 2024/3190, 31.12.2024.
-[^51]: RS 813.11
-[^52]: RS 817.022.31
+[^41]: Introduit par le ch. I de l’O de l’OSAV du 19 juin 2026, en vigueur depuis le 1er août 2026 (RO 2026 374).
+[^42]: RO 2024 755
+[^43]: RO 2025 395
+[^44]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/374 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^45]: RS 817.022.31
+[^46]: Règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017 concernant les contrôles officiels et les autres activités officielles servant à assurer le respect de la législation alimentaire et de la législation relative aux aliments pour animaux ainsi que des règles relatives à la santé et au bien-être des animaux, à la santé des végétaux et aux produits phytopharmaceutiques, modifiant les règlements du Parlement européen et du Conseil (CE) no 999/2001, (CE) no 396/2005, (CE) no 1069/2009, (CE) no 1107/2009, (UE) no 1151/2012, (UE) no 652/2014, (UE) 2016/429 et (UE) 2016/2031, les règlements du Conseil (CE) no 1/2005 et (CE) no 1099/2009 ainsi que les directives du Conseil 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE et 2008/120/CE, et abrogeant les règlements du Parlement européen et du Conseil (CE) no 854/2004 et (CE) no 882/2004, les directives du Conseil 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE et 97/78/CE ainsi que la décision 92/438/CEE du Conseil (règlement sur les contrôles officiels), JO L 95 du 7.4.2017, p. 1; modifié en dernier lieu par le règlement (UE) 2024/3115, JO L, 2024/3115, 16.12.2024.
+[^47]: RS 817.022.104
+[^48]: Règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017 concernant les contrôles officiels et les autres activités officielles servant à assurer le respect de la législation alimentaire et de la législation relative aux aliments pour animaux ainsi que des règles relatives à la santé et au bien-être des animaux, à la santé des végétaux et aux produits phytopharmaceutiques, modifiant les règlements du Parlement européen et du Conseil (CE) no 999/2001, (CE) no 396/2005, (CE) no 1069/2009, (CE) no 1107/2009, (UE) no 1151/2012, (UE) no 652/2014, (UE) 2016/429 et (UE) 2016/2031, les règlements du Conseil (CE) no 1/2005 et (CE) no 1099/2009 ainsi que les directives du Conseil 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE et 2008/120/CE, et abrogeant les règlements du Parlement européen et du Conseil (CE) no 854/2004 et (CE) no 882/2004, les directives du Conseil 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE et 97/78/CE ainsi que la décision 92/438/CEE du Conseil (règlement sur les contrôles officiels), JO L 95 du 7.4.2017, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2021/1756, JO L 357 du 8.10.2021, p. 27.
+[^49]: [RO 2017 359; 2018 1251. RO 2020 2465 art. 116]. Voir actuellement l’O du 27 mai 2020 (RS 817.042).
+[^50]: Directive 84/500/CEE du Conseil du 15 octobre 1984 relative au rapprochement des législations des États membres en ce qui concerne les objets céramiques destinés à entrer en contact avec les denrées alimentaires, JO L 277 du 20.10.1984, p. 12; modifiée en dernier lieu par la directive 2005/31/CE, JO L 110 du 30.4.2005, p. 36.
+[^51]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/836 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^52]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/374 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^53]: Règlement (UE) 2024/3190 de la Commission du 19 décembre 2024 relatif à l’utilisation du bisphénol A (BPA) et d’autres bisphénols et dérivés des bisphénols faisant l’objet d’une classification harmonisée en raison de propriétés dangereuses spécifiques dans certains matériaux et objets destinés à entrer en contact avec des denrées alimentaires, modifiant le règlement (UE) no 10/2011 et abrogeant le règlement (UE) 2018/213, JO. L, 2024/3190, 31.12.2024, modifié en dernier lieu par le règlement (UE) 2026/250, JO L, 2026/250, 3.2.2026
+[^54]: RS 813.11
+[^55]: RS 817.022.31
