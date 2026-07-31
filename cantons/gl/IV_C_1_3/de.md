@@ -3,123 +3,90 @@ jurisdiction: "GL"
 number: "IV C/1/3"
 title: "Reglement über die Weiterbildung der Lehrpersonen"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/243007/de"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20C/1/3/versions/2655/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7372"
-format: "pdf"
+format: "lexwork"
 ---
 
 IV C/1/3
+
 Reglement über die Weiterbildung der Lehrpersonen
-Vom 26. Januar 2011 (Stand 1. August 2011)
+
+Vom 26.01.2011 (Stand 01.08.2026)
 
 Das Departement,
-gestützt auf Artikel 72 Absatz 2 des Gesetzes über Schule und Bildung (Bildungsgesetz),1)
+
+gestützt auf Artikel 72 Absatz 2 des Gesetzes über Schule und Bildung (Bildungsgesetz),[^1]
+
 regelt:
-Art. 1
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Dieses Reglement regelt Art, Umfang und Finanzierung des Grundangebotes der Weiterbildung für Lehrpersonen des Kindergartens, der Primarstufe
-und der Sekundarstufe I der Volksschule, der Sonderschulen sowie der
-kantonalen Sportschule.
-1
+<sup>1</sup> Dieses Reglement regelt Art, Umfang und Finanzierung des Grundangebotes der Weiterbildung für Lehrpersonen des Kindergartens, der Primarstufe und der Sekundarstufe I der Volksschule, der Sonderschulen sowie der kantonalen Sportschule.
 
-Art. 2
+###### Art. 2 Zweck der Weiterbildung
 
-Zweck der Weiterbildung
+<sup>1</sup> Die Weiterbildung dient der Ergänzung der Grundausbildung der Lehrpersonen und wirkt damit als Instrument zur Sicherung und Entwicklung der Schul- und Unterrichtsqualität.
 
-Die Weiterbildung dient der Ergänzung der Grundausbildung der Lehrpersonen und wirkt damit als Instrument zur Sicherung und Entwicklung der
-Schul- und Unterrichtsqualität.
-2
-Sie soll die Lehrpersonen bei der Erhaltung ihrer Berufskompetenz unterstützen und damit auch der Zufriedenheit bei der Ausübung des Lehrberufes
-dienen.
-1
+<sup>2</sup> Sie soll die Lehrpersonen bei der Erhaltung ihrer Berufskompetenz unterstützen und damit auch der Zufriedenheit bei der Ausübung des Lehrberufes dienen.
 
-Art. 3
+###### Art. 3 Kantonales Angebot
 
-Kantonales Angebot
+<sup>1</sup> Das kantonale Kursangebot umfasst:
 
-Das kantonale Kursangebot umfasst:
-a.
-obligatorische Weiterbildung (Kurse für Lehrmitteleinführung,
-Berufseinführung, zum Lehrplan, fachspezifische Ergänzungskurse
-sowie Kurse zu grundlegenden Themen);
-b.
-wahlfreie Weiterbildung (Angebot an unterrichts- respektive qualitätsbezogenen Individualkursen);
-c.
-schulinterne Weiterbildung (Schilw).
-1
+- a. obligatorische Weiterbildung (Kurse für Lehrmitteleinführung, Berufseinführung, zum Lehrplan, fachspezifische Ergänzungskurse sowie Kurse zu grundlegenden Themen);
+- b. wahlfreie Weiterbildung (Angebot an unterrichts- respektive qualitätsbezogenen Individualkursen);
+- c. schulinterne Weiterbildung (Schilw).
 
-Art. 4
+###### Art. 4 Ergänzendes Angebot
 
-Ergänzendes Angebot
+<sup>1</sup> Für die Weiterbildung ausserhalb des kantonalen Grundangebots sind gemäss Artikel 72 Absatz 3 des Bildungsgesetzes die Gemeinden zuständig.
 
-Für die Weiterbildung ausserhalb des kantonalen Grundangebots sind gemäss Artikel 72 Absatz 3 des Bildungsgesetzes die Gemeinden zuständig.
-2
-Für die Lehrpersonen der Sonderschulen und der Sportschule sind die entsprechenden Aufsichtsinstanzen zuständig.
-1
+<sup>2</sup> Für die Lehrpersonen der Sonderschulen und der Sportschule sind die entsprechenden Schulleitungen zuständig. \*
 
-1)
+###### Art. 5 Umfang
 
-GS IV B/1/3
+<sup>1</sup> Der Umfang der vom Kanton angebotenen Weiterbildung richtet sich nach den Bedürfnissen und der Nachfrage sowie dem dafür vorgesehenen Budget.
+
+<sup>2</sup> Übersteigt die Nachfrage den Rahmen des Budgets wird die Zulassung zu den Angeboten in Absprache mit den Schulleitungen priorisiert.
+
+###### Art. 6 Organisation
+
+<sup>1</sup> Die Abteilung Volksschule erlässt Richtlinien über die Organisation und die Administration der Weiterbildung.
+
+###### Art. 7 Kosten
+
+<sup>1</sup> Die Kosten für die Veranstaltung der Kurse gemäss Artikel 3 Buchstaben a und b werden vom Kanton getragen.
+
+<sup>2</sup> An die Kosten der Angebote gemäss Artikel 3 Buchstabe c leistet der Kanton Kurspauschalen.
+
+###### Art. 8 Kosten von Nachqualifikationskursen
+
+<sup>1</sup> Für Kurse zur systematischen Nachqualifikation von Lehrpersonen regelt das Departement im Rahmen des entsprechenden Projektes die Kostentragung zwischen Kanton, Gemeinden und Lehrpersonen.
+
+###### Art. 9 Kostenbeteiligung der Lehrpersonen
+
+<sup>1</sup> Für kurzfristige Abmeldungen von Individualkursen, kann den Lehrpersonen eine Umtriebsentschädigung auferlegt werden, falls keine ausreichende Begründung für das Fernbleiben vorgebracht wird. Die Abteilung Volksschule regelt das Weitere.
+
+###### Art. 10 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt am 1. August 2011 in Kraft und ersetzt das Reglement vom 12. Mai 2003 betreffend die Weiterbildung der Lehrpersonen.
 
 SBE XII/1 13
 
-1
+# Änderungstabelle - Nach Beschluss
 
-IV C/1/3
-Art. 5
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 26.01.2011 | 01.08.2011 | Erlass | Erstfassung | SBE XII/1 13 |
+| 24.06.2026 | 01.08.2026 | Art. 4 Abs. 2 | geändert | SBE 2026 27 |
 
-Umfang
+# Änderungstabelle - Nach Artikel
 
-Der Umfang der vom Kanton angebotenen Weiterbildung richtet sich nach
-den Bedürfnissen und der Nachfrage sowie dem dafür vorgesehenen Budget.
-2
-Übersteigt die Nachfrage den Rahmen des Budgets wird die Zulassung zu
-den Angeboten in Absprache mit den Schulleitungen priorisiert.
-1
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.01.2011 | 01.08.2011 | Erstfassung | SBE XII/1 13 |
+| Art. 4 Abs. 2 | 24.06.2026 | 01.08.2026 | geändert | SBE 2026 27 |
 
-Art. 6
-
-Organisation
-
-Die Abteilung Volksschule erlässt Richtlinien über die Organisation und die
-Administration der Weiterbildung.
-1
-
-Art. 7
-
-Kosten
-
-Die Kosten für die Veranstaltung der Kurse gemäss Artikel 3 Buchstaben a
-und b werden vom Kanton getragen.
-2
-An die Kosten der Angebote gemäss Artikel 3 Buchstabe c leistet der
-Kanton Kurspauschalen.
-1
-
-Art. 8
-
-Kosten von Nachqualifikationskursen
-
-Für Kurse zur systematischen Nachqualifikation von Lehrpersonen regelt
-das Departement im Rahmen des entsprechenden Projektes die Kostentragung zwischen Kanton, Gemeinden und Lehrpersonen.
-1
-
-Art. 9
-
-Kostenbeteiligung der Lehrpersonen
-
-Für kurzfristige Abmeldungen von Individualkursen, kann den Lehrpersonen eine Umtriebsentschädigung auferlegt werden, falls keine ausreichende
-Begründung für das Fernbleiben vorgebracht wird. Die Abteilung Volksschule regelt das Weitere.
-1
-
-Art. 10
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. August 2011 in Kraft und ersetzt das Reglement vom 12. Mai 2003 betreffend die Weiterbildung der Lehrpersonen.
-1
-
-2
+[^1]: GS IV B/1/3
