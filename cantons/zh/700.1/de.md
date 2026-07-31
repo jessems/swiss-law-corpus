@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2026-06-01"
-source: "https://zh.odat.ch/cc/700.1-133.html"
+version: "2026-08-01"
+source: "https://zh.odat.ch/cc/700.1-134.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23183"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -237,7 +237,8 @@ Der Plan der öffentlichen Bauten und Anlagen enthält die für die Raumplanung 
 - c. die Kultur und die gemeinschaftliche Begegnung,
 - d. die Kultuspflege und das Bestattungswesen,
 - e. das Gesundheitswesen,
-- f. die Erholung und den Sport. §§ 27−29.25
+- f. die Erholung und den Sport. §§ 27 −
+- 29. [^9]
 
 ### C. Der regionale Richtplan[^6]
 
@@ -1626,7 +1627,7 @@ Kraft öffentlichen Rechts erworbene Schutzobjekte können vom Erwerber an Perso
 
 Für Bauten und Anlagen, die in ungewöhnlicher Weise benutzt werden, besonders starken Verkehr auslösen oder für Benützer und Nachbarschaft erhöhte Gefahren in sich bergen, sind durch Verordnung oder, solange eine solche darüber nichts bestimmt, im Einzelfall strengere Bauvorschriften aufzustellen.
 
-###### § 220 C. Ausnahmebewilligungen
+###### § 220 C. Ausnahmebewilligungen – I. Im Allgemeinen
 
 <sup>1</sup> Von Bauvorschriften ist im Einzelfall zu befreien, wenn besondere Verhältnisse vorliegen, bei denen die Durchsetzung der Vorschriften unverhältnismässig erscheint.[^6]
 
@@ -1634,7 +1635,11 @@ Für Bauten und Anlagen, die in ungewöhnlicher Weise benutzt werden, besonders 
 
 <sup>3</sup> Ein Nachbar darf durch Ausnahmebewilligungen von Vorschriften, die auch ihn schützen, nicht unzumutbar benachteiligt werden; Ausnahmebewilligungen dürfen jedoch nicht von der Zustimmung des Nachbarn abhängig gemacht werden.
 
-###### § 221[^9]
+###### § 221[^9][^32] II. Zwischennutzungen
+
+<sup>1</sup> Die örtliche Baubehörde kann befristete Zwischennutzungen zulassen, die von der zulässigen Nutzweise abweichen. Sie erlässt sichernde Nebenbestimmungen.
+
+<sup>2</sup> Die Befreiung von weiteren Bauvorschriften ist unter den Voraussetzungen von § 220 möglich.
 
 ###### § 222 D. Gemeinschaftswerke – I. Inhalt und Voraussetzungen
 
@@ -1719,7 +1724,7 @@ Wo ein öffentliches Interesse entgegenstehende private Interessen überwiegt, k
 
 <sup>3</sup> Das Gemeinwesen hat auf seine Kosten Anpassungen oder Verlegungen vorzunehmen, wenn Änderungen am Grundstück oder an Bauten und Anlagen es gebieten und keine wichtigen öffentlichen Interessen beeinträchtigt werden.
 
-###### § 232a[^32] G. Bahntransport von Aushub und Gesteinskörnung
+###### § 232a[^33] G. Bahntransport von Aushub und Gesteinskörnung
 
 <sup>1</sup> Die zuständige Direktion legt im Baubewilligungsverfahren die Pflicht zum Bahntransport von Aushub und Gesteinskörnung fest, wenn
 
@@ -1756,7 +1761,7 @@ Planungsrechtliche Festlegungen, deren Fehlen einem Bauvorhaben entgegengehalten
 
 ###### § 236 IV. Erschliessung – 1. Im Allgemeinen
 
-<sup>1</sup> Erschlossen ist ein Grundstück, wenn es für die darauf vorgesehenen Bauten und Anlagen genügend zugänglich ist, wenn diese ausreichend mit Wasser und Energie versorgt werden können und wenn die einwandfreie Behandlung von Abwässern, Abfallstoffen und Altlasten gewährleistet ist.[^33]
+<sup>1</sup> Erschlossen ist ein Grundstück, wenn es für die darauf vorgesehenen Bauten und Anlagen genügend zugänglich ist, wenn diese ausreichend mit Wasser und Energie versorgt werden können und wenn die einwandfreie Behandlung von Abwässern, Abfallstoffen und Altlasten gewährleistet ist.[^34]
 
 <sup>2</sup> Wo entsprechende Pläne bestehen, sind sie für Art, Lage, Ausgestaltung und Leistungsvermögen der Erschliessungs- und Versorgungsanlagen sowie Ausstattungen und Ausrüstungen auch dann verbindlich, wenn beabsichtigt ist, vorerst nur einzelne Grundstücke entsprechend zu nutzen; wo das Planungsrecht und die Verhältnisse es gestatten, ist jedoch unter sichernden Nebenbestimmungen die etappenweise Erstellung zuzulassen.
 
@@ -1764,7 +1769,7 @@ Planungsrechtliche Festlegungen, deren Fehlen einem Bauvorhaben entgegengehalten
 
 <sup>1</sup> Genügende Zugänglichkeit bedingt in tatsächlicher Hinsicht eine der Art, Lage und Zweckbestimmung der Bauten oder Anlagen entsprechende Zufahrt für die Fahrzeuge der öffentlichen Dienste und der Benützer. Bei grösseren Überbauungen muss überdies die Erreichbarkeit mit dem öffentlichen Verkehr gewährleistet sein. Bei Bauten und Anlagen mit grossem Güterverkehr sind Gleisanschlüsse zu verlangen, wo dies technisch möglich und zumutbar ist.[^6]
 
-<sup>2</sup> Zufahrten sollen für jedermann verkehrssicher sein. Der Regierungsrat erlässt über die Anforderungen Normalien[^34].[^6]
+<sup>2</sup> Zufahrten sollen für jedermann verkehrssicher sein. Der Regierungsrat erlässt über die Anforderungen Normalien[^35].[^6]
 
 <sup>3</sup> Wo ein Bedürfnis besteht, die Verhältnisse es gestatten und es wirtschaftlich zumutbar ist, insbesondere bei grösseren Überbauungen, soll der Fussgänger- vom Fahrverkehr getrennt werden, und es kann, sofern das öffentliche Interesse entgegenstehende private Interessen wesentlich überwiegt, der Fahrverkehr unter den Boden gewiesen oder die Überdeckung der Fahrbahn verlangt werden.
 
@@ -1776,9 +1781,9 @@ Planungsrechtliche Festlegungen, deren Fehlen einem Bauvorhaben entgegengehalten
 
 <sup>2</sup> Auf Objekte des Natur- und Heimatschutzes ist besondere Rücksicht zu nehmen; sie dürfen auch durch Nutzungsänderungen und Unterhaltsarbeiten nicht beeinträchtigt werden, für die keine baurechtliche Bewilligung nötig ist.
 
-<sup>3</sup> ...[^35]
+<sup>3</sup> ...[^36]
 
-<sup>4</sup> Genügend angepasste energetische Verbesserungen und Anlagen zur Nutzung erneuerbarer Energien, insbesondere Solaranlagen, werden bewilligt, sofern nicht überwiegende öffentliche Interessen entgegenstehen.[^36]
+<sup>4</sup> Genügend angepasste energetische Verbesserungen und Anlagen zur Nutzung erneuerbarer Energien, insbesondere Solaranlagen, werden bewilligt, sofern nicht überwiegende öffentliche Interessen entgegenstehen.[^37]
 
 ###### § 238a[^10] II. Begrünung im Besonderen
 
@@ -1796,29 +1801,29 @@ Planungsrechtliche Festlegungen, deren Fehlen einem Bauvorhaben entgegengehalten
 
 <sup>1</sup> Bauten und Anlagen müssen nach Fundation, Konstruktion und Material den anerkannten Regeln der Baukunde entsprechen. Sie dürfen weder bei ihrer Erstellung noch durch ihren Bestand Personen oder Sachen gefährden.
 
-<sup>2</sup> Die verwendeten Materialien dürfen zu keinen gesundheitlichen Beeinträchtigungen führen und müssen einwandfrei entsorgt werden können. Beim Abbruch von Bauten und Anlagen sind die Materialien im Hinblick auf eine einwandfreie Entsorgung zweckmässig zu trennen.[^33]
+<sup>2</sup> Die verwendeten Materialien dürfen zu keinen gesundheitlichen Beeinträchtigungen führen und müssen einwandfrei entsorgt werden können. Beim Abbruch von Bauten und Anlagen sind die Materialien im Hinblick auf eine einwandfreie Entsorgung zweckmässig zu trennen.[^34]
 
-<sup>3</sup> Bei Neubauten ist bei der Gestaltung von Fassaden sowie Glas- und Fensterflächen gebührend Rücksicht auf den Vogelschutz zu nehmen.[^37]
+<sup>3</sup> Bei Neubauten ist bei der Gestaltung von Fassaden sowie Glas- und Fensterflächen gebührend Rücksicht auf den Vogelschutz zu nehmen.[^38]
 
-<sup>4</sup> Bauten müssen nach aussen wie im Innern den Geboten der Wohn- und Arbeitshygiene sowie des Brandschutzes genügen. Im Hinblick auf einen möglichst geringen Energieverbrauch sind Bauten und Anlagen ausreichend zu isolieren sowie Ausstattungen und Ausrüstungen fachgerecht zu erstellen und zu betreiben.[^38]
+<sup>4</sup> Bauten müssen nach aussen wie im Innern den Geboten der Wohn- und Arbeitshygiene sowie des Brandschutzes genügen. Im Hinblick auf einen möglichst geringen Energieverbrauch sind Bauten und Anlagen ausreichend zu isolieren sowie Ausstattungen und Ausrüstungen fachgerecht zu erstellen und zu betreiben.[^39]
 
-<sup>5</sup> ...[^39]
+<sup>5</sup> ...[^40]
 
-###### § 239a[^40] D. Behindertengerechtes Bauen – I. Neu- und Umbauten – 1. Im Allgemeinen
+###### § 239a[^41] D. Behindertengerechtes Bauen – I. Neu- und Umbauten – 1. Im Allgemeinen
 
-<sup>1</sup> Öffentlich zugängliche Bauten und Anlagen im Sinne von Art. 3 Bst. a des Behindertengleichstellungsgesetzes vom 13. Dezember 2002 (BehiG)[^41] und Art. 2 Bst. c der Behindertengleichstellungsverordnung vom 19. November 2003[^42] sind so zu gestalten, dass sie auch für Menschen mit Behinderungen nach Art. 2 Abs. 1 BehiG zugänglich und benützbar sind.
+<sup>1</sup> Öffentlich zugängliche Bauten und Anlagen im Sinne von Art. 3 Bst. a des Behindertengleichstellungsgesetzes vom 13. Dezember 2002 (BehiG)[^42] und Art. 2 Bst. c der Behindertengleichstellungsverordnung vom 19. November 2003[^43] sind so zu gestalten, dass sie auch für Menschen mit Behinderungen nach Art. 2 Abs. 1 BehiG zugänglich und benützbar sind.
 
 <sup>2</sup> Bei Wohngebäuden mit mehr als acht Wohneinheiten müssen alle Einheiten für Menschen mit Behinderungen zugänglich sein. Das Innere der einzelnen Wohneinheiten muss an die Bedürfnisse von Menschen mit Behinderungen anpassbar sein.
 
 <sup>3</sup> Gebäude mit mehr als 50 Arbeitsplätzen oder mit mehr als 1000 m² Geschossfläche, die einer arbeitsplatzintensiven Nutzung dient, müssen für Menschen mit Behinderungen zugänglich und im Innern an deren Bedürfnisse anpassbar sein.
 
-###### § 239b[^40] 2. Wohngebäude mit fünf bis acht Wohneinheiten im Besonderen
+###### § 239b[^41] 2. Wohngebäude mit fünf bis acht Wohneinheiten im Besonderen
 
 <sup>1</sup> Bei Neubauten von Wohngebäuden mit fünf bis acht Wohneinheiten müssen die Einheiten wenigstens eines Geschosses für Menschen mit Behinderungen zugänglich sein. Der Zugang zu den übrigen Wohneinheiten muss anpassbar sein.
 
 <sup>2</sup> Das Innere der einzelnen Wohneinheiten muss an die Bedürfnisse von Menschen mit Behinderungen anpassbar sein.
 
-###### § 239c[^40] 3. Gemeinsame Bestimmungen
+###### § 239c[^41] 3. Gemeinsame Bestimmungen
 
 <sup>1</sup> Das Nähere zu den nach §§ 239 a und 239 b erforderlichen baulichen Massnahmen bestimmt sich nach den anerkannten Regeln der Baukunde. Der Regierungsrat bezeichnet die massgebenden Regelwerke.
 
@@ -1826,9 +1831,9 @@ Planungsrechtliche Festlegungen, deren Fehlen einem Bauvorhaben entgegengehalten
 
 <sup>3</sup> Bauliche Massnahmen nach §§ 239 a und 239 b müssen verhältnismässig sein. Die Verhältnismässigkeit beurteilt sich nach Art. 11 und 12 BehiG.
 
-###### § 239d[^40] II. Anpassung öffentlicher Bauten
+###### § 239d[^41] II. Anpassung öffentlicher Bauten
 
-<sup>1</sup> Wer öffentliche Aufgaben erfüllt, stellt unabhängig von einem bewilligungspflichtigen Umbau oder Sanierungsvorhaben sicher, dass die öffentlich genutzten Bauten und Anlagen für Menschen mit Behinderungen zugänglich und benützbar sind (Art. 11 Abs. 4 KV[^43]).
+<sup>1</sup> Wer öffentliche Aufgaben erfüllt, stellt unabhängig von einem bewilligungspflichtigen Umbau oder Sanierungsvorhaben sicher, dass die öffentlich genutzten Bauten und Anlagen für Menschen mit Behinderungen zugänglich und benützbar sind (Art. 11 Abs. 4 KV[^44]).
 
 <sup>2</sup> Das Nähere zu den nach Abs. 1 erforderlichen baulichen Massnahmen bestimmt sich nach den anerkannten Regeln der Baukunde. Der Regierungsrat bezeichnet die massgebenden Regelwerke.
 
@@ -1848,7 +1853,7 @@ Planungsrechtliche Festlegungen, deren Fehlen einem Bauvorhaben entgegengehalten
 
 <sup>2</sup> Das anordnende Gemeinwesen hat eine für die Grundstücknutzung unerlässliche Ersatzzufahrt zu schaffen, die in ihrer Benützbarkeit der bisherigen Zufahrt, jedoch höchstens der erlaubten Grundstücknutzung entsprechen muss; es steht ihm zu diesem Zweck das Enteignungsrecht zu.
 
-###### § 242[^44] F. Fahrzeugabstellplätze – I. Zahl
+###### § 242[^45] F. Fahrzeugabstellplätze – I. Zahl
 
 <sup>1</sup> Die Bau- und Zonenordnung legt die Zahl der Abstellplätze für Verkehrsmittel fest, die nach den örtlichen Verhältnissen, nach dem Angebot des öffentlichen Verkehrs sowie nach Ausnützung und Nutzweise des Grundstücks für Bewohner, Beschäftigte und Besucher erforderlich sind.
 
@@ -1862,11 +1867,11 @@ Planungsrechtliche Festlegungen, deren Fehlen einem Bauvorhaben entgegengehalten
 - b. bei allgemeinen baulichen Änderungen, die einen erheblichen Teil der Baute oder Anlage erfassen oder durch die eine wesentlich andere Nutzung als bisher ermöglicht wird,
 - c. bei Nutzungsänderungen, die voraussichtlich wesentlich andere Verkehrsbedürfnisse schaffen.
 
-<sup>2</sup> Auf Antrag der Bauherrschaft kann in der Baubewilligung eine tiefere Zahl an erforderlichen Abstellplätzen festgelegt werden, wenn sichergestellt ist, dass dadurch die Abstellplätze auf öffentlichem Grund nicht übermässig in Anspruch genommen werden.[^44]
+<sup>2</sup> Auf Antrag der Bauherrschaft kann in der Baubewilligung eine tiefere Zahl an erforderlichen Abstellplätzen festgelegt werden, wenn sichergestellt ist, dass dadurch die Abstellplätze auf öffentlichem Grund nicht übermässig in Anspruch genommen werden.[^45]
 
 <sup>3</sup> Bei bestehenden Bauten und Anlagen kann ohne Zusammenhang mit Änderungen die Schaffung oder Aufhebung von Abstellplätzen verlangt werden, wenn der bisherige Zustand regelmässig Verkehrsstörungen oder andere Übelstände bewirkt oder wenn die Beschäftigtenparkplätze die festgesetzte Gesamtzahl erheblich überschreiten. Die Verpflichtung muss nach den Umständen technisch und wirtschaftlich zumutbar sein.
 
-###### § 244[^44] III. Lage und Gestaltung
+###### § 244[^45] III. Lage und Gestaltung
 
 <sup>1</sup> Die Abstellplätze müssen gut zugänglich sein und in nützlicher Entfernung zum Baugrundstück liegen. Dabei sind die Verkehrsmittel unterschiedlich zu betrachten.
 
@@ -1899,7 +1904,7 @@ Planungsrechtliche Festlegungen, deren Fehlen einem Bauvorhaben entgegengehalten
 
 ###### § 247 V. Ersatzabgabe – 2. Pflichten der Gemeinden
 
-<sup>1</sup> Die Gemeinden legen die Abgaben in einen Fonds, der nur für die Mobilität verwendet werden darf. Sie können den Verwendungszweck einschränken. Die entsprechende Regelung ist zu veröffentlichen.[^44]
+<sup>1</sup> Die Gemeinden legen die Abgaben in einen Fonds, der nur für die Mobilität verwendet werden darf. Sie können den Verwendungszweck einschränken. Die entsprechende Regelung ist zu veröffentlichen.[^45]
 
 <sup>2</sup> Die Fondsmittel sind jeweils einzusetzen, sobald die Umstände es erlauben.
 
@@ -1948,7 +1953,7 @@ Die Vorschriften über die Bauweise bestimmen, ob und unter welchen Voraussetzun
 
 Die Vorschriften über die Nutzweise bestimmen, welchem Zweck Bauten dienen dürfen oder müssen.
 
-###### § 253a[^45][^17] Aussenwärmedämmung
+###### § 253a[^46][^17] Aussenwärmedämmung
 
 <sup>1</sup> An bestehenden Gebäuden dürfen Aussenwärmedämmungen bis zu 35 cm Dicke unbesehen rechtlicher Abstandsvorschriften, Längenmasse und Höhenmasse angebracht werden. Entgegenstehende überwiegende öffentliche Interessen bleiben vorbehalten.
 
@@ -1974,7 +1979,7 @@ Die Vorschriften über die Nutzweise bestimmen, welchem Zweck Bauten dienen dür
 
 <sup>1</sup> Die Überbauungsziffer ist das Verhältnis der anrechenbaren Gebäudefläche zur anrechenbaren Grundstücksfläche. Als anrechenbare Gebäudefläche gilt die Fläche innerhalb der projizierten Fassadenlinie.
 
-<sup>2</sup> Wird die Konstruktionsstärke der Fassade aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem Mass zu berücksichtigen.[^45]
+<sup>2</sup> Wird die Konstruktionsstärke der Fassade aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem Mass zu berücksichtigen.[^46]
 
 ###### § 257[^22] C. Grünflächenziffer
 
@@ -1982,7 +1987,7 @@ Die Vorschriften über die Nutzweise bestimmen, welchem Zweck Bauten dienen dür
 
 <sup>2</sup> Als anrechenbare Grünfläche gelten natürliche oder bepflanzte Bodenflächen eines Grundstücks, die nicht versiegelt sind und die nicht als Abstellflächen dienen.
 
-<sup>3</sup> Wird die Konstruktionsstärke der Fassade aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem Mass zu berücksichtigen.[^45]
+<sup>3</sup> Wird die Konstruktionsstärke der Fassade aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem Mass zu berücksichtigen.[^46]
 
 <sup>4</sup> Die Bau- und Zonenordnung kann den teilweisen Ersatz von anrechenbaren Grünflächen durch zusätzliche Begrünungsmassnahmen vorsehen. Als zusätzliche Begrünungsmassnahmen gelten auch dauernd begrünte Fassadenteile.
 
@@ -2016,7 +2021,7 @@ Die Vorschriften über die Nutzweise bestimmen, welchem Zweck Bauten dienen dür
 
 <sup>4</sup> Gebäude, deren Gesamthöhe nicht mehr als 1,5 m beträgt und die eine Bodenfläche von höchstens 2 m² überlagern, müssen keine Grenz- und Gebäudeabstände einhalten.
 
-##### 2. Abstände von Territorialgrenzen, Wald, Gewässern und von durch Baulinien gesicherten Anlagen
+##### 2. Abstände von Territorialgrenzen, Wald und von durch Baulinien gesicherten Anlagen[^47]
 
 ###### § 261 A. Politische Grenzen
 
@@ -2032,7 +2037,7 @@ Gebäude dürfen politische Grenzen nicht überstellen.
 
 <sup>4</sup> Im Übrigen gelten für Bauten und Anlagen im Abstandsbereich die Vorschriften des Forstpolizeirechts.
 
-###### § 263[^46]
+###### § 263[^48]
 
 ###### § 264 D. Abstand von Verkehrsanlagen – I. Allgemein
 
@@ -2146,7 +2151,7 @@ Wo die Bau- und Zonenordnung nichts anderes bestimmt, dürfen Kleinbauten und An
 
 <sup>4</sup> Wird die Konstruktionsstärke der Wärmedämmung grösser als 20 cm, so darf die zulässige Fassadenhöhe im entsprechenden Umfang, jedoch höchstens um 25 cm, überschritten werden.
 
-##### 3. Gesamthöhe[^47]
+##### 3. Gesamthöhe[^49]
 
 ###### § 281[^16][^17] Begriff
 
@@ -2172,7 +2177,7 @@ Hochhäuser sind Gebäude mit einer Fassadenhöhe von mehr als 25
 
 <sup>4</sup> Die Nachbarschaft darf nicht wesentlich beeinträchtigt werden, insbesondere nicht durch Schattenwurf in Wohnzonen oder gegenüber bewohnten Gebäuden.
 
-###### § 285[^48]
+###### § 285[^50]
 
 #### V. Die offene und die geschlossene Überbauung
 
@@ -2241,7 +2246,7 @@ Wo kein geringeres oder grösseres Mass bestimmt ist, dürfen Dachaufbauten, aus
 
 <sup>1</sup> Werden Heizungen mit Brennstoffen betrieben, die Luftverschmutzungen bewirken, so sind die Überbauungen mit standortgerechten Heizzentralen auszurüsten, die auch Abwärme und Energie aus erneuerbaren Quellen nutzen können.
 
-<sup>2</sup> Wenn eine öffentliche Fernwärmeversorgung lokale Abwärme oder erneuerbare Energien nutzt und die Wärme zu technisch und wirtschaftlich gleichwertigen Bedingungen wie aus konventionellen Anlagen anbietet, kann der Staat oder die Gemeinde Grundeigentümer verpflichten, ihr Gebäude innert angemessener Frist an das Leitungsnetz anzuschliessen und Durchleitungsrechte zu gewähren.[^49]
+<sup>2</sup> Wenn eine öffentliche Fernwärmeversorgung lokale Abwärme oder erneuerbare Energien nutzt und die Wärme zu technisch und wirtschaftlich gleichwertigen Bedingungen wie aus konventionellen Anlagen anbietet, kann der Staat oder die Gemeinde Grundeigentümer verpflichten, ihr Gebäude innert angemessener Frist an das Leitungsnetz anzuschliessen und Durchleitungsrechte zu gewähren.[^51]
 
 ###### § 296 Beförderungsanlagen
 
@@ -2323,7 +2328,7 @@ Küchen dürfen ohne Abtrennung mit Wohnräumen verbunden sein, wenn sie den Erf
 
 ### A. Das Baugesuch
 
-###### § 309[^50] Bewilligungspflicht
+###### § 309[^52] Bewilligungspflicht
 
 <sup>1</sup> Eine baurechtliche Bewilligung ist nötig für:
 
@@ -2367,7 +2372,7 @@ Küchen dürfen ohne Abtrennung mit Wohnräumen verbunden sein, wenn sie den Erf
 
 <sup>2</sup> Die Aussteckungen müssen mindestens während der ganzen Auflagefrist stehen; werden sie vor der rechtskräftigen Erledigung des Baugesuchs entfernt, kann in streitigen Fällen die Wiedererstellung angeordnet werden.
 
-###### § 312[^51] Ort der Gesuchseinreichung
+###### § 312[^53] Ort der Gesuchseinreichung
 
 Baugesuche und Gesuche um Erteilung weiterer für die Ausführung des Bauvorhabens notwendiger Bewilligungen sind ohne Rücksicht auf die sachliche Zuständigkeit bei der örtlichen Baubehörde einzureichen.
 
@@ -2399,7 +2404,7 @@ Baugesuche und Gesuche um Erteilung weiterer für die Ausführung des Bauvorhabe
 
 <sup>2</sup> Die örtliche Baubehörde gibt dem Bauherrn nach Fristablauf und weiteren Instanzen, die eine baurechtliche Bewilligung zu erteilen haben, von solchen Begehren samt den darin vorgebrachten Einwendungen Kenntnis.
 
-<sup>3</sup> Ein Einspracheverfahren wird nicht durchgeführt.[^52]
+<sup>3</sup> Ein Einspracheverfahren wird nicht durchgeführt.[^54]
 
 ###### § 316 II. Verwirkung
 
@@ -2409,7 +2414,7 @@ Baugesuche und Gesuche um Erteilung weiterer für die Ausführung des Bauvorhabe
 
 ###### § 317 B. Privatrecht
 
-Die Wahrung anderer Ansprüche richtet sich inhaltlich nach dem Privatrecht und für das Verfahren nach dem Zivilprozessrecht[^53].
+Die Wahrung anderer Ansprüche richtet sich inhaltlich nach dem Privatrecht und für das Verfahren nach dem Zivilprozessrecht[^55].
 
 ### C. Der baurechtliche Entscheid
 
@@ -2417,7 +2422,7 @@ Die Wahrung anderer Ansprüche richtet sich inhaltlich nach dem Privatrecht und 
 
 Die örtliche Baubehörde entscheidet über Baugesuche, soweit durch Verordnung nichts anderes bestimmt ist.
 
-###### § 319[^51] Verfahrensgang
+###### § 319[^53] Verfahrensgang
 
 <sup>1</sup> Die kantonalen und kommunalen Behörden treffen ihre Entscheide innert zwei Monaten seit der Vorprüfung; für die erstmalige Beurteilung von Neubau- und grösseren Umbauvorhaben steht eine Zeitspanne von vier Monaten seit der Vorprüfung zur Verfügung.
 
@@ -2467,7 +2472,7 @@ Vorentscheide sind hinsichtlich der behandelten Fragen in gleicher Weise verbind
 
 <sup>2</sup> Der Gemeindevorstand[^11] kann für Bewilligungen im vereinfachten oder im Anzeigeverfahren die Zuständigkeit an den Bauvorstand oder an einen sachkundigen Beamten delegieren und überdies für das Anzeigeverfahren ein Audienzverfahren einführen.
 
-###### § 325a[^45] Energetische Sanierungen
+###### § 325a[^46] Energetische Sanierungen
 
 Energetische Sanierungen der Gebäudehülle werden im Anzeigeverfahren beurteilt.
 
@@ -2511,11 +2516,11 @@ Mit der Ausführung eines Vorhabens darf nur begonnen werden, wenn
 
 ###### § 328b[^7] Form
 
-<sup>1</sup> Unterschriftsbedürftige Eingaben sind mit einer qualifizierten elektronischen Signatur gemäss dem Bundesgesetz vom 18. März 2016 über Zertifizierungsdienste im Bereich der elektronischen Signatur und anderer Anwendungen digitaler Zertifikate (Bundesgesetz über die elektronische Signatur)[^54] zu versehen.
+<sup>1</sup> Unterschriftsbedürftige Eingaben sind mit einer qualifizierten elektronischen Signatur gemäss dem Bundesgesetz vom 18. März 2016 über Zertifizierungsdienste im Bereich der elektronischen Signatur und anderer Anwendungen digitaler Zertifikate (Bundesgesetz über die elektronische Signatur)[^56] zu versehen.
 
 <sup>2</sup> Der Regierungsrat kann andere Verfahren vorsehen, die eine eindeutige Identifikation der eingebenden Person sicherstellen.
 
-<sup>3</sup> Anordnungen sind mit einer elektronischen Signatur gemäss dem Bundesgesetz über die elektronische Signatur zu versehen, zu begründen und mit einer Rechtsmittelbelehrung zu versehen. Die übrigen Voraussetzungen richten sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959 (VRG)[^55].
+<sup>3</sup> Anordnungen sind mit einer elektronischen Signatur gemäss dem Bundesgesetz über die elektronische Signatur zu versehen, zu begründen und mit einer Rechtsmittelbelehrung zu versehen. Die übrigen Voraussetzungen richten sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959 (VRG)[^57].
 
 <sup>4</sup> Der Regierungsrat erlässt die für die elektronische Verfahrensführung erforderliche Verordnung, insbesondere über:
 
@@ -2559,13 +2564,13 @@ Elektronische Eingaben müssen spätestens am letzten Tag der Frist zuhanden der
 
 ###### § 329[^3] A. Rekursinstanz
 
-<sup>1</sup> Anordnungen, die in Anwendung des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung[^13], des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz[^54] oder dieses Gesetzes ergehen, können beim Baurekursgericht (BRG) angefochten werden.
+<sup>1</sup> Anordnungen, die in Anwendung des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung[^13], des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz[^56] oder dieses Gesetzes ergehen, können beim Baurekursgericht (BRG) angefochten werden.
 
 <sup>2</sup> Ausgenommen sind Akte des Regierungsrates.
 
-§§ 330–332.[^48]
+§§ 330–332.[^50]
 
-###### § 333[^56] B. Baurekursgericht – I. Sitz und Organisation
+###### § 333[^58] B. Baurekursgericht – I. Sitz und Organisation
 
 <sup>1</sup> Der Kantonsrat bestimmt den Sitz des Baurekursgerichts.
 
@@ -2573,7 +2578,7 @@ Elektronische Eingaben müssen spätestens am letzten Tag der Frist zuhanden der
 
 <sup>3</sup> Landwirtschaftliche Streitigkeiten gemäss den §§ 68 ff. des Landwirtschaftsgesetzes vom 2. September 1979[^25] werden stets derselben Abteilung zugewiesen. Die Abteilung wird hierfür mit den nach § 334 Abs. 1 gewählten Fachleuten der Land- und Forstwirtschaft besetzt.
 
-###### § 334[^56] II. Zusammensetzung und Wahl
+###### § 334[^58] II. Zusammensetzung und Wahl
 
 <sup>1</sup> Der Kantonsrat legt nach Anhörung des Verwaltungsgerichts die Zahl der Mitglieder und deren Beschäftigungsgrad sowie die Zahl der Ersatzmitglieder einschliesslich der Fachleute der Land- und Forstwirtschaft fest.
 
@@ -2581,15 +2586,15 @@ Elektronische Eingaben müssen spätestens am letzten Tag der Frist zuhanden der
 
 <sup>3</sup> Als Mitglied oder Ersatzmitglied ist wählbar, wer im Kanton Zürich stimmberechtigt ist.
 
-###### § 334a[^57] III. Unvereinbarkeit; Offenlegung von Interessenbindungen
+###### § 334a[^59] III. Unvereinbarkeit; Offenlegung von Interessenbindungen
 
 <sup>1</sup> Das Amt eines Mitglieds des Baurekursgerichts ist mit der berufsmässigen Vertretung Dritter vor dem Baurekursgericht und dem Verwaltungsgericht unvereinbar.
 
-<sup>2</sup> Für die Offenlegung von Interessenbindungen gilt § 7 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010[^58] sinngemäss.
+<sup>2</sup> Für die Offenlegung von Interessenbindungen gilt § 7 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010[^60] sinngemäss.
 
-<sup>3</sup> Der Ausstand richtet sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^55].
+<sup>3</sup> Der Ausstand richtet sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^57].
 
-###### § 335[^56] IV. Besetzung
+###### § 335[^58] IV. Besetzung
 
 <sup>1</sup> Das Baurekursgericht trifft seinen Entscheid in Dreierbesetzung.
 
@@ -2600,19 +2605,19 @@ Elektronische Eingaben müssen spätestens am letzten Tag der Frist zuhanden der
 
 <sup>3</sup> In Fällen von grundsätzlicher Bedeutung kann die Sache einer Dreierbesetzung zum Entscheid unterbreitet werden.
 
-###### § 336[^56] V. Unabhängigkeit und Aufsicht
+###### § 336[^58] V. Unabhängigkeit und Aufsicht
 
 <sup>1</sup> Das Baurekursgericht ist in seiner rechtsprechenden Tätigkeit unabhängig.
 
 <sup>2</sup> Es ist administrativ dem Verwaltungsgericht unterstellt.
 
-###### § 337[^56] VI. Juristisches und administratives Personal
+###### § 337[^58] VI. Juristisches und administratives Personal
 
 <sup>1</sup> Das Verwaltungsgericht bestimmt nach Anhörung des Baurekursgerichts die Zahl der Stellen des juristischen und administrativen Personals.
 
 <sup>2</sup> Das Baurekursgericht stellt das Personal an. Die Wahl des Kanzleichefs bedarf der Genehmigung durch das Verwaltungsgericht.
 
-###### § 337a[^57] VII. Verordnungen und Geschäftsordnung
+###### § 337a[^59] VII. Verordnungen und Geschäftsordnung
 
 <sup>1</sup> Das Verwaltungsgericht regelt nach Anhörung des Baurekursgerichts durch Verordnung
 
@@ -2621,7 +2626,7 @@ Elektronische Eingaben müssen spätestens am letzten Tag der Frist zuhanden der
 
 <sup>2</sup> Das Baurekursgericht erlässt eine Geschäftsordnung. Diese bedarf der Genehmigung durch das Verwaltungsgericht.
 
-###### § 338[^56] VIII. Gebühren
+###### § 338[^58] VIII. Gebühren
 
 <sup>1</sup> Das Baurekursgericht legt die Gerichtsgebühr nach seinem Zeitaufwand, nach der Schwierigkeit des Falls und nach dem Streitwert oder dem tatsächlichen Streitinteresse fest.
 
@@ -2629,7 +2634,7 @@ Elektronische Eingaben müssen spätestens am letzten Tag der Frist zuhanden der
 
 ###### § 338a[^3] C. Rekurs- und Beschwerdelegitimation – I. Allgemein
 
-Zum Rekurs und zur Beschwerde ist berechtigt, wer durch die angefochtene Anordnung berührt ist und ein schutzwürdiges Interesse an ihrer Aufhebung oder Änderung hat. Dasselbe gilt für die Anfechtung von Erlassen.[^59]
+Zum Rekurs und zur Beschwerde ist berechtigt, wer durch die angefochtene Anordnung berührt ist und ein schutzwürdiges Interesse an ihrer Aufhebung oder Änderung hat. Dasselbe gilt für die Anfechtung von Erlassen.[^61]
 
 ###### § 338b[^24] II. Kantonale Verbandsbeschwerde
 
@@ -2661,7 +2666,7 @@ Gegen Rekursentscheide, welche die Anordnung einer kantonalen Instanz ganz oder 
 
 <sup>2</sup> Über den Umfang der aufschiebenden Wirkung und über den Erlass von vorsorglichen Massnahmen entscheidet auf Gesuch einer Partei oder von Amtes wegen der Präsident der Rekurs- oder Beschwerdeinstanz.[^3]
 
-###### § 339a[^60] E. Behandlungsfristen
+###### § 339a[^62] E. Behandlungsfristen
 
 <sup>1</sup> Die kantonalen Behörden entscheiden über ein Rechtsmittel innert sechs Monaten nach dessen Eingang.
 
@@ -2675,7 +2680,7 @@ Schadenersatzansprüche wegen rechtsmissbräuchlicher und treuwidriger Erhebung 
 
 ###### § 340 Strafen
 
-<sup>1</sup> Wer gegen dieses Gesetz oder ausführende Verfügungen vorsätzlich verstösst, wird unter Vorbehalt des gemeinen Strafrechts[^61] mit Busse bis zu Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe bestraft.[^62]
+<sup>1</sup> Wer gegen dieses Gesetz oder ausführende Verfügungen vorsätzlich verstösst, wird unter Vorbehalt des gemeinen Strafrechts[^63] mit Busse bis zu Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe bestraft.[^64]
 
 <sup>2</sup> Handelt der Täter fahrlässig, ist die Strafe Busse bis zu Fr. 5000.
 
@@ -2741,7 +2746,7 @@ Das Baugesetz für Ortschaften mit städtischen Verhältnissen vom 23. April 189
 
 ###### § 349 2. Änderungen
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^63]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^65]
 
 ###### § 350[^9] B. Ausnahmen
 
@@ -2787,13 +2792,13 @@ Nach den bisherigen Vorschriften nicht bewilligungsbedürftige Vorhaben unterlie
 
 <sup>4</sup> Die baurechtliche Bewilligung kann verlangen, dass Verbesserungen gegenüber dem bestehenden Zustand vorgenommen werden, die im öffentlichen Interesse liegen und nach den Umständen zumutbar sind.
 
-<sup>5</sup> Bauvorschriften, die eine zweckmässige Anpassung bestehender Bauten und Anlagen an Vorschriften im überwiegenden öffentlichen Interesse nicht zulassen, können durch Verordnung entsprechend gemildert werden. Nachbarn dürfen nicht unzumutbar benachteiligt werden. Solange keine Verordnung darüber besteht, sind Anpassungen im Einzelfall zulässig.[^64]
+<sup>5</sup> Bauvorschriften, die eine zweckmässige Anpassung bestehender Bauten und Anlagen an Vorschriften im überwiegenden öffentlichen Interesse nicht zulassen, können durch Verordnung entsprechend gemildert werden. Nachbarn dürfen nicht unzumutbar benachteiligt werden. Solange keine Verordnung darüber besteht, sind Anpassungen im Einzelfall zulässig.[^66]
 
 ###### § 358 II. Von Amtes wegen
 
 Verbesserungen können unabhängig von Änderungsbegehren des Grundeigentümers angeordnet werden, wenn dadurch erhebliche polizeiliche Missstände beseitigt werden.
 
-###### § 358a[^65] E. Bauten und Anlagen ausserhalb der Bauzonen
+###### § 358a[^67] E. Bauten und Anlagen ausserhalb der Bauzonen
 
 <sup>1</sup> Ausserhalb der Bauzonen dürfen Bauten und Anlagen nach Massgabe des Bundesrechts errichtet, geändert, erweitert oder wieder aufgebaut werden.
 
@@ -2804,7 +2809,7 @@ Verbesserungen können unabhängig von Änderungsbegehren des Grundeigentümers 
 
 ## 4. Abschnitt: Vollziehungsbestimmungen
 
-###### § 359[^66] Verordnungen
+###### § 359[^68] Verordnungen
 
 <sup>1</sup> Der Regierungsrat erlässt die erforderlichen Verordnungen, insbesondere über
 
@@ -2822,7 +2827,7 @@ Verbesserungen können unabhängig von Änderungsbegehren des Grundeigentümers 
 - m. die kommunalen Erholungsflächen,
 - n. den Natur- und Heimatschutz,
 - o. den preisgünstigen Wohnraum,
-- p. [^32] den Bahntransport von Aushub und Gesteinskörnung[^34].
+- p. [^33] den Bahntransport von Aushub und Gesteinskörnung[^35].
 
 <sup>2</sup> Die Bestimmungen über die in lit. d, e, k, m, n und o genannten Sachverhalte bedürfen der Genehmigung durch den Kantonsrat.
 
@@ -2838,7 +2843,7 @@ Verbesserungen können unabhängig von Änderungsbegehren des Grundeigentümers 
 
 ###### § 361 Inkraftsetzung
 
-Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^67]. Dabei ist der Regierungsrat befugt, die Bestimmungen des Gesetzes örtlich und sachlich stufenweise in Kraft zu setzen.
+Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^69]. Dabei ist der Regierungsrat befugt, die Bestimmungen des Gesetzes örtlich und sachlich stufenweise in Kraft zu setzen.
 
 ## Übergangsbestimmungen G vom 1. September 1991
 
@@ -2860,7 +2865,7 @@ Art. III[^15]
 
 (OS 54, 268)
 
-Art. XV Abs. 3[^52]
+Art. XV Abs. 3[^54]
 
 Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittelverfahren bestimmt sich nach bisherigem Recht. Im Übrigen findet das neue Recht auf hängige Verfahren Anwendung.
 
@@ -2884,7 +2889,7 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 
 (OS 72, 52)
 
-<sup>1</sup> Die Gemeinden passen ihre Bau- und Zonenordnungen bis spätestens acht Jahre ab Inkrafttreten dieses Gesetzes an die Änderung vom 14. September 2015 an.
+<sup>1</sup> Die Gemeinden passen ihre Bau- und Zonenordnungen bis spätestens am 29. Februar 2028 an die Änderung vom 14. September 2015 an.[^47]
 
 <sup>2</sup> Bis zur Anpassung der Bau- und Zonenordnung bleiben die folgenden Bestimmungen in der vor Inkrafttreten der Änderung vom 14. September 2015
 
@@ -3026,7 +3031,7 @@ Die zulässige Ausnützung wird festgelegt:
 - a. durch Ausnützungs-, Überbauungs-, Freiflächen- und Baumassenziffern,
 - b. durch die Bestimmungen über die Abstände, über die Geschosszahl sowie über den Grenzbau, das Zusammenbauen, die Gebäudelänge und die Gebäudebreite.
 
-###### § 253a[^45] Aussenwärmedämmung
+###### § 253a[^46] Aussenwärmedämmung
 
 <sup>1</sup> An bestehenden Gebäuden dürfen Aussenwärmedämmungen bis zu 35 cm Dicke unbesehen rechtlicher Abstandsvorschriften, Längenmasse und Höhenmasse angebracht werden. Entgegenstehende überwiegende öffentliche Interessen bleiben vorbehalten.
 
@@ -3054,7 +3059,7 @@ Die zulässige Ausnützung wird festgelegt:
 
 <sup>2</sup> Ausser Ansatz fallen dabei oberirdische geschlossene Vorsprünge bis zu einer Tiefe von 1,5 m, oberirdische Vorsprünge wie Balkone bis zu einer Tiefe von 2 m, Erker und Laubengänge jedoch nur, soweit sie nicht mehr als ein Drittel der betreffenden Fassade messen.[^6]
 
-<sup>3</sup> Wird die Konstruktionsstärke der Fassade aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem Mass zu berücksichtigen.[^45]
+<sup>3</sup> Wird die Konstruktionsstärke der Fassade aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem Mass zu berücksichtigen.[^46]
 
 ###### § 257 III. Freiflächenziffer
 
@@ -3064,7 +3069,7 @@ Die zulässige Ausnützung wird festgelegt:
 
 <sup>3</sup> Durch Verordnung können sonst nicht anrechenbare Flächen, die dem Zweck der Freiflächenziffer entsprechen, als anrechenbar erklärt werden.
 
-<sup>4</sup> Wird die Konstruktionsstärke der Fassade aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem Mass zu berücksichtigen.[^45]
+<sup>4</sup> Wird die Konstruktionsstärke der Fassade aufgrund der Wärmedämmung grösser als 35 cm, ist sie nur bis zu diesem Mass zu berücksichtigen.[^46]
 
 ###### § 258 IV. Baumassenziffer
 
@@ -3154,7 +3159,7 @@ Wo die Bau- und Zonenordnung nichts anderes bestimmt, dürfen Gebäude, die nich
 
 <sup>2</sup> Wenn Baulinien die Gebäudehöhe beeinflussen, wird diese auf die Niveaulinien gemessen.
 
-<sup>3</sup> Wird die Konstruktionsstärke der Wärmedämmung grösser als 20 cm, so darf die zulässige Gebäudehöhe im entsprechenden Umfang, jedoch höchstens um 25 cm, überschritten werden.[^45]
+<sup>3</sup> Wird die Konstruktionsstärke der Wärmedämmung grösser als 20 cm, so darf die zulässige Gebäudehöhe im entsprechenden Umfang, jedoch höchstens um 25 cm, überschritten werden.[^46]
 
 ###### § 281[^6] B. Firsthöhe
 
@@ -3165,7 +3170,7 @@ Wo die Bau- und Zonenordnung nichts anderes bestimmt, dürfen Gebäude, die nich
 
 <sup>2</sup> Ist eine Dachneigung steiler als 45°, ist die Gebäudehöhe auf die Ebene zu projizieren, die das Dach unter 45° berührt.
 
-<sup>3</sup> Wird die Konstruktionsstärke der Wärmedämmung grösser als 20 cm, so darf die zulässige Firsthöhe im entsprechenden Umfang, jedoch höchstens um 25 cm, überschritten werden.[^45]
+<sup>3</sup> Wird die Konstruktionsstärke der Wärmedämmung grösser als 20 cm, so darf die zulässige Firsthöhe im entsprechenden Umfang, jedoch höchstens um 25 cm, überschritten werden.[^46]
 
 ### 3. Hochhäuser
 
@@ -3221,48 +3226,50 @@ Wo nichts anderes bestimmt ist, dürfen Dachaufbauten, ausgenommen Kamine, Anlag
 [^29]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
 [^30]: Fassung gemäss G vom 15. März 2004 (OS 59, 488; ABl 2003, 1643). In Kraft seit 1. März 2005 (OS 60, 63).
 [^31]: Fassung gemäss G über die Finanzierung von Massnahmen für den Natur- und Heimatschutz und für Erholungsgebiete vom 14. Dezember 2020 (OS 76, 331; ABl 2019-11-29). In Kraft seit 1. September 2025.
-[^32]: Eingefügt durch G vom 31. August 2020 (OS 76, 156; ABl 2019-04-12). In Kraft seit 1. Juli 2021.
-[^33]: Fassung gemäss Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft seit 1. Januar 1996 (OS 53, 46).
-[^34]: LS 700.5.
-[^35]: Aufgehoben durch G vom 8. April 2024 (OS 79, 420; ABl 2022-09-30). In Kraft seit 1. Dezember 2024.
-[^36]: Fassung gemäss Energiegesetz vom 19. April 2021 (OS 77, 363; ABl 2020-05-15). In Kraft seit 1. September 2022.
-[^37]: Eingefügt durch G vom 27. Januar 2025 (OS 80, 277; ABl 2024-05-31). In Kraft seit 1. November 2025.
-[^38]: Fassung gemäss Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Juli 1986 (OS 49, 589).
-[^39]: Aufgehoben durch G vom 22. Oktober 2012 (OS 68, 189; ABl 2011, 1161). In Kraft seit 1. Juni 2013.
-[^40]: Eingefügt durch G vom 22. Oktober 2012 (OS 68, 189; ABl 2011, 1161). In Kraft seit 1. Juni 2013.
-[^41]: SR 151.3.
-[^42]: SR 151.31.
-[^43]: LS 101.
-[^44]: Fassung gemäss G vom 27. Januar 2025 (OS 80, 177; ABl 2024-07-05). In Kraft seit 1. August 2025.
-[^45]: Eingefügt durch G vom 26. März 2012 (OS 68, 123; ABl 2011, 2240). In Kraft seit 1. April 2013.
-[^46]: Aufgehoben durch das Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Februar 1993 (OS 52, 255).
-[^47]: Eingefügt durch G vom 14. September 2015 (OS 72, 52; ABl 2014-02-07). In Kraft seit 1. März 2017.
-[^48]: Aufgehoben durch G vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-[^49]: Eingefügt durch Energiegesetz vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
-[^50]: Fassung gemäss Gesetz über die Nutzung des Untergrundes vom 25. Mai 2020 (OS 78, 228; ABl 2016-12-02). In Kraft seit 1. Juli 2023.
-[^51]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^52]: Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^53]: SR 272.
-[^54]: SR 943.03.
-[^55]: LS 175.2.
-[^56]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-[^57]: Eingefügt durch G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-[^58]: LS 211.1.
-[^59]: Eingefügt durch G vom 20. Mai 1984 (OS 49, 113). In Kraft seit 1. Januar 1985 (OS 49, 193).
-[^60]: Eingefügt durch G vom 27. Oktober 2008 (OS 64, 161; ABl 2008, 486). In Kraft seit 1. Juli 2009.
-[^61]: SR 311.0.
-[^62]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^63]: Text siehe OS 45, 643 ff., und OS 51, 848.
-[^64]: Eingefügt durch Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Januar 1984 (OS 48, 844).
-[^65]: Eingefügt durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
-[^66]: Fassung gemäss G vom 28. Oktober 2013 (OS 74, 547; ABl 2013-06-21). In Kraft seit 1. November 2019.
-[^67]: Inkrafttreten: 1. April 1976 (OS 46, 41) und 1. Juli 1978 (OS 46, 833).
-[^68]: LS 131.1.
-[^69]: Fassung gemäss G vom 28. September 1997 (OS 54, 372). In Kraft seit 1. Januar 1998 (OS 54, 417).
-[^70]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^71]: Aufgehoben durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
-[^72]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^73]: Fassung gemäss Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (OG RR) vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit 1. Januar 2006 (OS 60, 344).
-[^74]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 586; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^75]: Nummerierung gemäss G vom 1. Februar 2021 (OS 76, 437; ABl 2018-06-29). In Kraft seit 1. November 2021.
-[^76]: Weitergeltung gemäss (OS 72, 52).
+[^32]: Eingefügt durch G vom 26. Januar 2026 (OS 81, 350; ABl 2023-03-07). In Kraft seit 1. August 2026.
+[^33]: Eingefügt durch G vom 31. August 2020 (OS 76, 156; ABl 2019-04-12). In Kraft seit 1. Juli 2021.
+[^34]: Fassung gemäss Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft seit 1. Januar 1996 (OS 53, 46).
+[^35]: LS 700.5.
+[^36]: Aufgehoben durch G vom 8. April 2024 (OS 79, 420; ABl 2022-09-30). In Kraft seit 1. Dezember 2024.
+[^37]: Fassung gemäss Energiegesetz vom 19. April 2021 (OS 77, 363; ABl 2020-05-15). In Kraft seit 1. September 2022.
+[^38]: Eingefügt durch G vom 27. Januar 2025 (OS 80, 277; ABl 2024-05-31). In Kraft seit 1. November 2025.
+[^39]: Fassung gemäss Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Juli 1986 (OS 49, 589).
+[^40]: Aufgehoben durch G vom 22. Oktober 2012 (OS 68, 189; ABl 2011, 1161). In Kraft seit 1. Juni 2013.
+[^41]: Eingefügt durch G vom 22. Oktober 2012 (OS 68, 189; ABl 2011, 1161). In Kraft seit 1. Juni 2013.
+[^42]: SR 151.3.
+[^43]: SR 151.31.
+[^44]: LS 101.
+[^45]: Fassung gemäss G vom 27. Januar 2025 (OS 80, 177; ABl 2024-07-05). In Kraft seit 1. August 2025.
+[^46]: Eingefügt durch G vom 26. März 2012 (OS 68, 123; ABl 2011, 2240). In Kraft seit 1. April 2013.
+[^47]: Fassung gemäss G vom 26. Januar 2026 (OS 81, 350; ABl 2023-03-07). In Kraft seit 1. August 2026.
+[^48]: Aufgehoben durch das Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Februar 1993 (OS 52, 255).
+[^49]: Eingefügt durch G vom 14. September 2015 (OS 72, 52; ABl 2014-02-07). In Kraft seit 1. März 2017.
+[^50]: Aufgehoben durch G vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^51]: Eingefügt durch Energiegesetz vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
+[^52]: Fassung gemäss Gesetz über die Nutzung des Untergrundes vom 25. Mai 2020 (OS 78, 228; ABl 2016-12-02). In Kraft seit 1. Juli 2023.
+[^53]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^54]: Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^55]: SR 272.
+[^56]: SR 943.03.
+[^57]: LS 175.2.
+[^58]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^59]: Eingefügt durch G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^60]: LS 211.1.
+[^61]: Eingefügt durch G vom 20. Mai 1984 (OS 49, 113). In Kraft seit 1. Januar 1985 (OS 49, 193).
+[^62]: Eingefügt durch G vom 27. Oktober 2008 (OS 64, 161; ABl 2008, 486). In Kraft seit 1. Juli 2009.
+[^63]: SR 311.0.
+[^64]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^65]: Text siehe OS 45, 643 ff., und OS 51, 848.
+[^66]: Eingefügt durch Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Januar 1984 (OS 48, 844).
+[^67]: Eingefügt durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
+[^68]: Fassung gemäss G vom 28. Oktober 2013 (OS 74, 547; ABl 2013-06-21). In Kraft seit 1. November 2019.
+[^69]: Inkrafttreten: 1. April 1976 (OS 46, 41) und 1. Juli 1978 (OS 46, 833).
+[^70]: LS 131.1.
+[^71]: Fassung gemäss G vom 28. September 1997 (OS 54, 372). In Kraft seit 1. Januar 1998 (OS 54, 417).
+[^72]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^73]: Aufgehoben durch G vom 26. August 2002 (OS 57, 345; ABl 2001, 1302). In Kraft seit 1. März 2003 (OS 58, 13).
+[^74]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^75]: Fassung gemäss Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (OG RR) vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit 1. Januar 2006 (OS 60, 344).
+[^76]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 586; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^77]: Nummerierung gemäss G vom 1. Februar 2021 (OS 76, 437; ABl 2018-06-29). In Kraft seit 1. November 2021.
+[^78]: Weitergeltung gemäss (OS 72, 52).
