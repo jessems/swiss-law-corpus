@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.234"
 title: "Verordnung über die Referenzfunktionen, den Einreihungsplan und die Lohneinreihung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/243809/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34501"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Referenzfunktionen, den Einreihungsplan und die
 Lohneinreihung
 (Lohneinreihungsverordnung, LEVO)
-Vom 22. November 2022 (Stand 1. Januar 2024)
+Vom 22. November 2022 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Zug
 gestützt auf § 44bis des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz, PG) vom 1. September 1994 1) sowie im Einvernehmen
@@ -30,9 +30,7 @@ Die Verordnung gilt für alle Mitarbeiterinnen und Mitarbeiter des Kantons
 und der Justiz.
 2
 Vorbehalten bleiben besondere Bestimmungen für Lehrpersonen, Teile des
-Hochschulpersonals (Mitglieder der Hochschulleitung, Dozierende, besondere wissenschaftliche Mitarbeitende und wissenschaftliche Assistierende),
-Mitarbeiterinnen bzw. Mitarbeiter der Polizei mit hoheitlicher polizeilicher
-Gewalt sowie für die gewählten Behörden gemäss § 45 Personalgesetz.2)
+Hochschulpersonals (Mitglieder der Hochschulleitung, Dozierende, wissenschaftliche Mitarbeitende und wissenschaftliche Assistierende), Mitarbeiterinnen bzw. Mitarbeiter der Polizei mit hoheitlicher polizeilicher Gewalt sowie für die gewählten Behörden gemäss § 45 Personalgesetz.2) *
 § 2
 Lohnbänder und Lohnklassen
 1
@@ -118,38 +116,48 @@ ein höherer Lohn ausgerichtet wird.
 Änderungstabelle - Nach Beschluss
 Beschluss
 22.11.2022
+07.07.2026
 
 4
 
 Inkrafttreten
 01.01.2024
+01.08.2026
 
 Element
 Erlass
+§ 1 Abs. 2
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2023/083
+GS 2026/031
 
 154.234
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 1 Abs. 2
 
 Beschluss
 22.11.2022
+07.07.2026
 
 Inkrafttreten
 01.01.2024
+01.08.2026
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2023/083
+GS 2026/031
 
 5
 
