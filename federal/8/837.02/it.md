@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20260101-it-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20260801/it/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20260801-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione obbligatoria contro <br>la disoccupazione e l�
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI[^1])
 
-del 31 agosto 1983 (Stato 1° gennaio 2026)
+del 31 agosto 1983 (Stato 1° agosto 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1110,7 +1110,7 @@ Un assicurato è considerato difficilmente collocabile se, tenuto conto della si
 - b. è impedito fisicamente, psichicamente o mentalmente;
 - c.[^244] ha requisiti professionali insufficienti;
 - d. ha già riscosso 150 indennità giornaliere;
-- [tab] e.[^245] dispone di scarsa esperienza professionale in un periodo di elevata disoccupazione. [^246]
+- e.[^245] dispone di scarsa esperienza professionale in un periodo di elevata disoccupazione. [^246]
 
 <sup>1bis</sup> Gli assegni per il periodo di introduzione possono essere versati per un periodo di 12 mesi al massimo se, in base alla situazione personale dell’assicurato, si deve dedurre che lo scopo dell’introduzione al lavoro non possa essere raggiunto in sei mesi.[^247]
 
@@ -1969,7 +1969,7 @@ Allegato
 [^182]: Introdotto dalla cifra I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
 [^183]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 [^184]: Introdotto dalla cifra I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-[^185]: Introdotto dalla cifra I dell’O dell’11 feb. 2009 (RU 2009 1027). Nuovo testo giusta la cifra I dell’O dell’8 ott. 2025, in vigore dal 1° nov. 2025 al 31 lug. 2026 (RU 2025 617).
+[^185]: Introdotto dalla cifra I dell’O dell’11 feb. 2009 (RU 2009 1027). Nuovo testo giusta la cifra I dell’O del 27 mag. 2026, in vigore dal 1° ago. 2026 al 31 gen. 2027 (RU 2026 258).
 [^186]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 [^187]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^188]: Nuovo testo giusta la cifra I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
