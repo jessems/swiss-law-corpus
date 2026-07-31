@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.14"
 title: "Verordnung über die Gefängnisse und Vollzugsanstalten"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/962.14/versions/3787/show_as_json"
+version: "2026-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/962.14/versions/3922/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15654"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gefängnisse und Vollzugsanstalten
 
-vom 13.06.2000 (Stand 01.08.2025)
+vom 13.06.2000 (Stand 01.08.2026)
 
 Die Regierung des Kantons St.Gallen
 
@@ -31,13 +31,13 @@ als Verordnung:[^2]
 
 <sup>1</sup> Diese Verordnung gilt für:
 
-- a)\* das Regionalgefängnis Altstätten, das Kantonale Gefängnis sowie die Gefängnisse in St.Gallen, Flums und Gossau;
+- a)\* das Regionalgefängnis Altstätten, das Kantonale Gefängnis sowie die Gefängnisse in St.Gallen, Flums, Uznach, Bazenheid und Gossau;
 - b) die Strafanstalt Saxerriet und das Massnahmenzentrum Bitzi;
 - c) das Jugendheim Platanenhof.
 
 ###### Art. 2\* Aufgaben a) Gefängnisse
 
-<sup>1</sup> Das Regionalgefängnis Altstätten, das Kantonale Gefängnis sowie die Gefängnisse in St.Gallen, Flums und Gossau dienen der Unterbringung von Personen:\*
+<sup>1</sup> Das Regionalgefängnis Altstätten, das Kantonale Gefängnis sowie die Gefängnisse in St.Gallen, Flums, Uznach, Bazenheid und Gossau dienen der Unterbringung von Personen:\*
 
 - a)\* in Untersuchungs-, Sicherheits- und Auslieferungshaft;
 - b) in ausländerrechtlicher Haft;
@@ -550,8 +550,10 @@ nGS 35–46
 | Erlass | Grunderlass | 35–46 | 13.06.2000 | 01.07.2000 |
 | Art. 1 | geändert | 37–34 | 12.03.2002 | *keine Angabe* |
 | Art. 1, Abs. 1, a) | geändert | 2025-021 | 17.06.2025 | 01.08.2025 |
+| Art. 1, Abs. 1, a) | geändert | 2026-028 | 23.06.2026 | 01.08.2026 |
 | Art. 2 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 2, Abs. 1 | geändert | 2025-021 | 17.06.2025 | 01.08.2025 |
+| Art. 2, Abs. 1 | geändert | 2026-028 | 23.06.2026 | 01.08.2026 |
 | Art. 2, Abs. 1, a) | geändert | 2018-030 | 06.02.2018 | 30.01.2018 |
 | Art. 2, Abs. 2 | geändert | 2018-030 | 06.02.2018 | 30.01.2018 |
 | Art. 2, Abs. 2 | geändert | 2025-021 | 17.06.2025 | 01.08.2025 |
@@ -1016,6 +1018,8 @@ nGS 35–46
 | 17.06.2025 | 01.08.2025 | Art. 49<sup>ter</sup>, Abs. 1 | geändert | 2025-021 |
 | 17.06.2025 | 01.08.2025 | Art. 49<sup>ter</sup>, Abs. 2 | geändert | 2025-021 |
 | 17.06.2025 | 01.08.2025 | Art. 50, Abs. 3 | geändert | 2025-021 |
+| 23.06.2026 | 01.08.2026 | Art. 1, Abs. 1, a) | geändert | 2026-028 |
+| 23.06.2026 | 01.08.2026 | Art. 2, Abs. 1 | geändert | 2026-028 |
 
 [^1]: sGS 962.1.
 [^2]: nGS 35–46. Im Amtsblatt veröffentlicht am 26. Juni 2000, ABl 2000, 1640; in Vollzug ab 1. Juli 2000.
