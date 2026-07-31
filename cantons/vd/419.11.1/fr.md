@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "419.11.1"
 title: "RÈGLEMENT d'application de la loi du 12 décembre 2007 sur la Haute école pédagogique"
 lang: "fr"
-version: "2020-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cb3f587c-83ed-4584-bc3f-47dc32207cb0/html"
+version: "2026-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/419.11.1?id=97270429-01f6-4a3b-b765-29c9fbf3883e"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24217"
 format: "portal-html"
 ---
@@ -876,12 +876,12 @@ arrête
 
 ###### Art. 91 Décisions sujettes à recours[^70]
 
-<sup>1</sup> La Commission de recours (ci-après : la Commission) connaît des recours contre les décisions du Comité de direction qui concernent notamment :
+<sup>1</sup> La Commission de recours (ci-après : La Commission) connaît des recours contre les décisions rendues sur réclamation par le Comité de Direction.
 
-- a. les équivalences de titres à l'admission ;
-- b. les admissions ;
-- c. les résultats d'examens, de stages et de mémoire ;
-- d. les sanctions disciplinaires.
+- a. ...
+- b. ...
+- c. ...
+- d. ...
 
 ###### Art. 92 Désignation
 
