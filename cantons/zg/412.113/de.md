@@ -3,1012 +3,467 @@ jurisdiction: "ZG"
 number: "412.113"
 title: "Reglement über die Promotion an den öffentlichen Schulen"
 lang: "de"
-version: "2022-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.113/versions/2359/show_as_json"
+version: "2026-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.113/versions/2983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19772"
 format: "lexwork"
 ---
 
 412.113
 
-Reglement<br>über die Promotion an den öffentlichen Schulen \*
+Reglement<br>über die Promotion an den öffentlichen Schulen
 
 (Promotionsreglement, PromR)
 
-Vom 5. Juni 1982 (Stand 1. August 2022)
+Vom 10. September 2025 (Stand 1. August 2026)
 
 Der Bildungsrat des Kantons Zug,
 
-gestützt auf § 17 Abs. 3 und § 65 Abs. 3a Bst. a des Schulgesetzes vom 27. September 1990[^1] in Verbindung mit § 5 Abs. 1 des Gesetzes über die kantonalen Schulen vom 27. September 1990[^2], \*
+gestützt auf § 17 Abs. 3 und § 65 Abs. 3a Bst. a und c des Schulgesetzes (SchulG) vom 27. September 1990[^1] in Verbindung mit § 5 Abs. 1 des Gesetzes über die kantonalen Schulen vom 27. September 1990[^2],
 
 beschliesst:
 
 # 1. Allgemeine Bestimmungen
 
-###### § 1 \* Beurteilen und Fördern
+###### § 1 Beurteilen und Fördern
 
-<sup>1</sup> Die Beurteilung stützt sich auf die «Grundsätze Beurteilen und Fördern B&F».
+<sup>1</sup> Die Beurteilung und Förderung stützen sich auf die «Grundsätze Beurteilen und Fördern».
 
-<sup>2</sup> Die Schüler der Primarstufe und Sekundarstufe I werden in den fachlichen, methodischen, sozialen und personalen Kompetenzen beurteilt und gefördert. \*
+<sup>2</sup> Die Beurteilung durch die Lehrperson erfolgt formativ, summativ und prognostisch.
 
-###### § 1a \* Zeugnisse
+<sup>3</sup> Die formative Beurteilung ist eine produkt- und prozessbezogene systematische Rückmeldung an die Schülerinnen und Schüler und dient der Verbesserung, Steuerung und Kontrolle des Lernprozesses.
 
-<sup>1</sup> Jede Klassenlehrperson hat für ihre Schüler Ende Schuljahr und ab der 2. Primarklasse zusätzlich Ende Januar ein Zeugnis auszustellen. \*
+<sup>4</sup> Die summative Beurteilung ist eine abschliessende, zusammenfassende Bilanz über die erworbenen Kenntnisse und Fähigkeiten in Bezug auf die Kompetenzziele gemäss Lehrplan.
 
-<sup>2</sup> Das Zeugnis enthält ab der 2. Primarklasse die Bewertung der fachlichen Kompetenzen in Noten und ab der 3. Primarklasse zusätzlich die Bewertung der personalen und sozialen Kompetenzen. Die Bewertung der methodischen Kompetenzen wird bei den fachlichen Kompetenzen miteinbezogen. \*
+<sup>5</sup> Die prognostische Beurteilung bildet die Grundlage für Schullaufbahnentscheide und ist im Sinne einer Gesamtbeurteilung der Schülerin oder des Schülers auszuführen.
 
-###### § 2 \* Noten
+<sup>6</sup> Mit der Sachnorm wird eine Leistung im Vergleich zu festgelegten Lernzielen beurteilt.
 
-<sup>1</sup> Es gilt folgende Notenskala, wobei die Noten den Erfüllungsgrad der Lernziele in den Fachkompetenzen aufzeigen:
+<sup>7</sup> Mit der Individualnorm wird eine Leistung im Vergleich zum individuellen Lernfortschritt beurteilt.
 
-- a) 6 = Lernziele sehr gut erreicht
-- b) 5 = Lernziele gut erreicht
-- c) 4 = Lernziele erreicht
-- d) Noten <4 bis 1 = Lernziele noch nicht erreicht
+<sup>8</sup> Bis zum Ende der 1. Klasse der Primarstufe gilt bei der Beurteilung die Individualnorm.
 
-<sup>2</sup> Die Leistungen werden in ganzen und halben Noten mit den Ziffern 6 bis1 bewertet.
+<sup>9</sup> Ab der 2. Klasse der Primarstufe bis zur 3. Klasse der Sekundarstufe I werden die Schülerinnen und Schüler in den fachlichen und überfachlichen Kompetenzen des Lehrplans 21 beurteilt und gefördert. Die Beurteilung der methodischen Kompetenzen (Sprachfähigkeit, Informationen nutzen, Aufgaben/Probleme lösen) wird bei den fachlichen Kompetenzen miteinbezogen.
 
-<sup>3</sup> Die Zeugnisnoten setzen sich aus Bewertungen von unterschiedlichen Leistungssituationen zusammen.
+<sup>10</sup> In der 2. Klasse der Primarstufe gilt bei der Beurteilung in den Fächern Mathematik, Deutsch und Natur, Mensch und Gesellschaft (NMG) die Sachnorm, bei den überfachlichen Kompetenzen die Individualnorm.
 
-<sup>4</sup> Die für die Zeugnisnoten berücksichtigten Leistungsbewertungen müssen dokumentiert und in genügender Anzahl vorhanden sein.
+<sup>11</sup> Ab der 3. Klasse der Primarstufe gilt bei der Beurteilung die Sachnorm bei den fachlichen und den überfachlichen Kompetenzen.
 
-<sup>5</sup> Im Religionsunterricht richtet sich die Pflicht zur Zeugnisnote nach den Weisungen der Katholischen Kirche Zug bzw. der Reformierten Kirche Kanton Zug. Anstelle der Zeugnisnote kann der Besuch des Religionsunterrichts nach Weisungen der öffentlich-rechtlich anerkannten Kirchen mit dem Vermerk «besucht» bestätigt werden. \*
+###### § 2 Notenskala
 
-###### § 3 \* Beurteilung der sozialen und personalen Kompetenzen \*
+<sup>1</sup> Für Zeugnisnoten und für summative Leistungsbeurteilungen gilt die nachfolgende Notenskala, wobei die Noten den Erfüllungsgrad der Lernziele in den fachlichen Kompetenzen aufzeigen:
 
-<sup>1</sup> Bei den sozialen Kompetenzen werden folgende Bereiche beurteilt: \*
+- a) 6: Lernziele sehr gut erreicht
+- b) 5: Lernziele gut erreicht
+- c) 4: Lernziele genügend erreicht
+- d) 3: Lernziele überwiegend nicht erreicht
+- e) 2: Lernziele in geringem Umfang erreicht
+- f) 1: Lernziele in sehr geringem Umfang oder nicht erreicht
 
-- a) \* Dialog- und Kooperationsfähigkeit
-- b) \* Konfliktfähigkeit
-- c) \* Respektvoller Umgang
-- d) \* …
-- e) \* …
-- f) \* …
+<sup>2</sup> Noten ≥ 4 bedeuten: Lernziele erreicht.
 
-<sup>1a</sup> Bei den personalen Kompetenzen werden folgende Bereiche beurteilt: \*
+# 2. Leistungsbeurteilungen
+
+###### § 3 Rahmenvorgaben für summative Leistungsbeurteilungen
+
+<sup>1</sup> Leistungsbeurteilungen werden mit einem Ergebnis in Form von Noten, Prädikaten oder Verbalaussagen ausgewiesen. Wenn Prädikate oder Verbalaussagen verwendet werden, müssen diese so formuliert sein, dass sie der Notenskala gemäss § 2 zugeordnet werden können.
+
+<sup>2</sup> Bei der Beurteilung in Form von Noten werden Viertel-, halbe und ganze Noten erteilt.
+
+<sup>3</sup> Die der Beurteilung zugrunde liegende Notenskala ist in der Regel linear oder partiell linear. Die Notenskala wird den Schülerinnen und Schülern transparent gemacht.
+
+<sup>4</sup> Werden Leistungen unter Zuhilfenahme unerlaubter Mittel erbracht, erfolgt eine angemessene Massnahme. Als angemessene Massnahmen gelten insbesondere:
+
+- a) mündliche oder schriftliche Ermahnungen;
+- b) Notenabzüge;
+- c) die Annullierung der betreffenden Leistung.
+
+<sup>5</sup> Leistungsbeurteilungen werden zeitnah an die Schülerinnen und Schüler zurückgegeben.
+
+<sup>6</sup> Pro Semester sind mindestens so viele Leistungsbeurteilungen vorzusehen, wie im betreffenden Fach pro Woche Lektionen erteilt werden. Bei Fächern, die nur mit einer Lektion pro Woche dotiert sind, sind mindestens zwei Leistungsbeurteilungen vorzusehen.
+
+<sup>7</sup> Die Aufbewahrungspflicht für Leistungsbeurteilungen endet mit Ablauf der Beschwerdefrist für das Zeugnis. Verlangen die Erziehungsberechtigten innert dieser Frist die Rückgabe der Leistungsbeurteilungen nicht, sind die Leistungsbeurteilungen durch die Lehrperson zu vernichten.
+
+# 3. Zeugnis
+
+###### § 4 Zeugniserstellung
+
+<sup>1</sup> Jede Klassenlehrperson hat für ihre Schülerinnen und Schüler jeweils am Ende des Schuljahrs und ab der 2. Klasse der Primarstufe zusätzlich Ende Januar des ersten Semesters ein Zeugnis auszustellen.
+
+<sup>2</sup> Das Zeugnis enthält ab der 2. Klasse der Primarstufe die Beurteilung der fachlichen Kompetenzen in Noten und ab der 3. Klasse der Primarstufe zusätzlich die Beurteilung der personalen und sozialen Kompetenzen.
+
+###### § 5 Zeugnisnoten
+
+<sup>1</sup> Im Zeugnis werden die Leistungen der Schülerinnen und Schüler in den festgelegten Fächern mit ganzen und halben Noten beurteilt.
+
+<sup>2</sup> Die Zeugnisnote ergibt sich grundsätzlich aus dem Durchschnitt der Leistungsbeurteilungen.
+
+<sup>3</sup> Im Religionsunterricht richtet sich die Pflicht zur Zeugnisnote nach den Weisungen der Vereinigung der Katholischen Kirchgemeinden des Kantons Zug bzw. der Reformierten Kirche Kanton Zug. Anstelle der Zeugnisnote kann der Besuch des Religionsunterrichts nach Weisungen der öffentlich-rechtlich anerkannten Kirchen mit dem Vermerk «besucht» bestätigt werden.
+
+###### § 6 Beurteilung der sozialen und personalen Kompetenzen im Zeugnis
+
+<sup>1</sup> Bei den sozialen Kompetenzen werden folgende Bereiche beurteilt:
+
+- a) Dialog- und Kooperationsfähigkeit
+- b) Konfliktfähigkeit
+- c) Respektvoller Umgang
+
+<sup>2</sup> Bei den personalen Kompetenzen werden folgende Bereiche beurteilt:
 
 - a) Selbstreflexion
-- b) Selbständigkeit
+- b) Selbstständigkeit
 - c) Eigenständigkeit
 
-<sup>2</sup> Die Wahrnehmungen in Bezug auf den Erfüllungsgrad der Lernziele werden auf einer vierstufigen Skala aufgezeigt:
+<sup>3</sup> Die Beurteilung in Bezug auf den Erfüllungsgrad der Kompetenzen wird auf einer vierstufigen Skala aufgezeigt:
 
-- a) \* • • • • übertrifft die Anforderungen
-- b) \* • • • erfüllt die Anforderungen
-- c) \* • • erfüllt die Anforderungen mehrheitlich
-- d) \* • erfüllt die Anforderungen kaum
+- a) • • • • übertrifft die Anforderungen
+- b) • • • erfüllt die Anforderungen
+- c) • • erfüllt die Anforderungen mehrheitlich
+- d) • erfüllt die Anforderungen kaum
 
-<sup>2a</sup> Für die Erfüllung der Lernziele in den sozialen und personalen Kompetenzen ist \*
+<sup>4</sup> Für die Erfüllung der Lernziele in den sozialen und personalen Kompetenzen ist «• • • erfüllt die Anforderungen» als Normbereich definiert.
 
-- • • • \* erfüllt die Anforderungen
+<sup>5</sup> Als Grundlage für die Beurteilung der sozialen und personalen Kompetenzen im Zeugnis dienen die Beobachtungs- und Beurteilungsunterlagen des Amts für gemeindliche Schulen.
 
-als Normbereich definiert.
+###### § 7 Zeugnisnote in heimatlicher Sprache und Kultur
 
-<sup>3</sup> Als Grundlage für die Beurteilung der sozialen und personalen Kompetenzen im Zeugnis dienen die Beobachtungs- und Beurteilungsunterlagen des Amts für gemeindliche Schulen. \*
+<sup>1</sup> Für Schülerinnen und Schüler, die den Unterricht in ihrer heimatlichen Sprache und Kultur besuchen, wird im Zeugnis eine Note eingetragen. Für den Fall, dass keine Note vorliegt, wird der Vermerk «besucht» eingetragen. Unter Bemerkungen im Zeugnis wird festgehalten, dass es sich um ein ausserschulisches Kursangebot handelt.
 
-###### § 4 Zeugnisnote in heimatlicher Sprache und Kultur \*
+###### § 8 Beurteilung im Zeugnis mit Lernbericht
 
-<sup>1</sup> Für Kinder, die den Unterricht in ihrer heimatlichen Sprache und Kultur besuchen, wird im Zeugnis eine Note eingetragen. Für den Fall, dass keine Note vorliegt, wird der Vermerk «besucht» eingetragen. \*
+<sup>1</sup> Bei Lernzielanpassungen wird anstelle der Zeugnisnoten ein Lernbericht erstellt.
 
-###### § 5 \* Beurteilung bei Lernbericht \*
+<sup>2</sup> Der Lernbericht ist Bestandteil des Zeugnisses, beinhaltet den Grund der Lernzielanpassung und beurteilt die Erreichung der angepassten Lernziele.
 
-<sup>1</sup> … \*
+<sup>3</sup> Der Lernbericht wird im Zeugnis in der Rubrik «Bemerkungen» erwähnt.
 
-<sup>1a</sup> Bei Lernzielanpassungen wird anstelle der Zeugnisnoten ein Lernbericht erstellt. \*
+<sup>4</sup> Bei integrativer und separativer Sonderschulung erfolgt die Beurteilung in Bezug auf die von der Behinderung betroffenen Fächer in erster Linie mittels Lernbericht.
 
-- a) Der Lernbericht ist Bestandteil des Zeugnisses, beinhaltet den Grund der Lernzielanpassung und beurteilt die Erreichung der Lernziele;
-- b) Der Lernbericht wird im Zeugnis in der Rubrik «Bemerkungen» erwähnt.
-
-<sup>2</sup> … \*
-
-<sup>3</sup> … \*
-
-<sup>4</sup> Bei integrativer und separativer Sonderschulung erfolgt die Beurteilung in erster Linie mittels Lernbericht. Sollte es sich auf Grund der erbrachten Leistungen als sinnvoll und förderlich erweisen, dürfen Sonderschulen mit einer Bewilligung des Bildungsrats Zeugnisse, auf der Vorlage des Kantons, abgeben. \*
-
-<sup>5</sup> … \*
-
-<sup>6</sup> … \*
-
-###### § 6 \* Zeugnisrubrik Bemerkungen
+###### § 9 Zeugnisrubrik «Bemerkungen»
 
 <sup>1</sup> In der Zeugnisrubrik «Bemerkungen» werden insbesondere folgende Eintragungen vorgenommen:
 
-- a) \* …
-- b) \* …
-- c) \* Beurteilung mit Lernbericht wegen vorübergehend oder überdauernd angepasster Lernziele
-- d) \* …
-- e) \* …
-- f) \* …
-- g) \* Ersatzangebot oder Begleitetes Studium oder Wahlfach anstelle von Französisch oder Englisch
+- a) Beurteilung mit Lernbericht wegen vorübergehend angepasster Lernziele;
+- b) Beurteilung mit Lernbericht wegen überdauernd angepasster Lernziele;
+- c) Ersatzangebot oder Begleitetes Studium oder Wahlfach anstelle von Französisch oder Englisch.
 
-<sup>2</sup> Der Grund für längere Absenzen sowie Ein- und Austritte während des Schuljahres werden vermerkt.
+<sup>2</sup> Das Amt für gemeindliche Schulen kann bei Bedarf weitere, den operativen Schulbetrieb betreffende Bemerkungen für die Zeugnisrubrik «Bemerkungen» festlegen.
 
-<sup>3</sup> Bemerkungen allgemeiner Art (Charaktereigenschaften usw.) sind im Zeugnis zu unterlassen. \*
+<sup>3</sup> Der Grund für längere Absenzen sowie Ein- und Austritte während des Schuljahrs werden vermerkt.
 
-###### § 6a \* Gespräch zum Eintritt in die 1. Primarklasse
+<sup>4</sup> Bemerkungen allgemeiner Art (etwa zu Charaktereigenschaften und dgl.) sind im Zeugnis nicht gestattet.
 
-<sup>1</sup> Die Kindergarten-Klassenlehrperson orientiert die Erziehungsberechtigten und deren Kind über den Lernstand in den entwicklungsorientierten Zugängen und in den fachlichen Kompetenzen im Übergang zur 1. Klasse.
+# 4. Gespräche zum Eintritt in die 1. Klasse der Primarstufe und Orientierungsgespräche
 
-###### § 7 \* Orientierungsgespräche
+###### § 10 Gespräch zum Eintritt in die 1. Klasse der Primarstufe
 
-<sup>1</sup> Die Klassenlehrperson orientiert die Erziehungsberechtigten und deren Kind über die Leistungsanforderungen, die Leistungserfüllung, den Lernfortschritt und die Leistungsentwicklung in den fachlichen Kompetenzen, in welche die Beurteilung der methodischen Kompetenzen miteinzubeziehen ist, sowie in den sozialen und personalen Kompetenzen. Als Grundlage dienen Leistungsbelege und die Beobachtungs- und Beurteilungsunterlagen. \*
+<sup>1</sup> Die Klassenlehrperson orientiert die Erziehungsberechtigten und deren Kind im Übergang zur 1. Klasse der Primarstufe über den Kompetenzerwerb.
 
-<sup>2</sup> Orientierungsgespräche finden in der 1. bis 4. Primarklasse sowie in der 1. und 2. Klasse der Sekundarstufe I statt. \*
+###### § 11 Orientierungsgespräche
 
-<sup>3</sup> In der 5. und 6. Primarklasse richten sich die Orientierungsgespräche nach dem «Reglement betreffend das Übertrittsverfahren[^3]».
+<sup>1</sup> Orientierungsgespräche finden von der 1. Klasse der Primarstufe bis zur 2. Klasse der Sekundarstufe I statt.
 
-<sup>4</sup> In der 2. Klasse der Sekundarstufe I wird im Rahmen des Orientierungsgesprächs die Lernvereinbarung für die 3. Klasse der Sekundarstufe I getroffen. \*
+<sup>2</sup> In der 5. und 6. Klasse der Primarstufe richten sich die Orientierungsgespräche und das Zuweisungsgespräch nach dem Reglement betreffend das Übertrittsverfahren vom 17. Dezember 1991[^3].
 
-# 2. Primarstufe der gemeindlichen Schulen \*
+<sup>3</sup> In der 2. Klasse der Sekundarstufe I wird im Rahmen des Orientierungsgesprächs die Lernvereinbarung für die 3. Klasse der Sekundarstufe I getroffen.
 
-###### § 8 \* Promotion
+###### § 12 Orientierungsgespräch in der 1. Klasse der Primarstufe
 
-<sup>1</sup> Die Schüler sind unter Vorbehalt von Abs. 2 am Ende des Schuljahres für die nächst höhere Klasse promoviert.
+<sup>1</sup> Die Klassenlehrperson orientiert die Erziehungsberechtigten und deren Kind über den Kompetenzerwerb. Als Grundlage dienen Leistungsbeurteilungen und die Beobachtungs- und Beurteilungsunterlagen des Amts für gemeindliche Schulen.
 
-<sup>2</sup> Die Repetition einer Klasse ist nur in besonderen Fällen möglich. Der Rektor entscheidet über die Repetition, wenn die Gesamtbeurteilung durch die beteiligten Lehrpersonen dies als angezeigt erscheinen lässt.
+###### § 13 Orientierungsgespräche ab der 2. Klasse der Primarstufe
 
-<sup>3</sup> Der Rektor entscheidet auf Antrag der Klassenlehrperson über eine Rückversetzung während des Schuljahres.
+<sup>1</sup> Die Klassenlehrperson orientiert die Erziehungsberechtigten und deren Kind über den Kompetenzerwerb in den fachlichen Kompetenzen, in welche die Beurteilung der methodischen Kompetenzen miteinzubeziehen ist, sowie in den sozialen und personalen Kompetenzen. Als Grundlage dienen Leistungsbeurteilungen und die Beobachtungs- und Beurteilungsunterlagen des Amts für gemeindliche Schulen.
 
-###### § 8a \* Zeugnisnoten 2. Primarklasse
+# 5. Primarstufe der gemeindlichen Schulen
 
-<sup>1</sup> In den nachstehenden Fächern bzw. Fachbereichen sind Zeugnisnoten zu erteilen: \*
+###### § 14 Promotion
+
+<sup>1</sup> Die Schülerinnen und Schüler sind unter Vorbehalt von Abs. 2 am Ende des Schuljahrs für die nächst höhere Klasse promoviert.
+
+<sup>2</sup> Die Repetition einer Klasse ist nur in besonderen Fällen möglich. Die Rektorin oder der Rektor entscheidet über die Repetition, wenn die Gesamtbeurteilung durch die beteiligten Lehrpersonen dies als angezeigt erscheinen lässt.
+
+<sup>3</sup> Die Rektorin oder der Rektor entscheidet auf Antrag der Klassenlehrperson über eine Rückversetzung während des Schuljahrs.
+
+###### § 15 Zeugnisnoten der 2. Klasse der Primarstufe
+
+<sup>1</sup> In den nachstehenden Fächern sind Zeugnisnoten zu erteilen:
 
 - a) Mathematik
 - b) Deutsch
-- c) \* «Natur, Mensch, Gesellschaft»
+- c) Natur, Mensch, Gesellschaft
 
-<sup>2</sup> Die Zeugnisnote in Deutsch setzt sich aus Hören, Lesen, Sprechen, Schreiben, Sprache im Fokus und Literatur im Fokus zusammen. \*
+###### § 16 Zeugnisnoten der 3. bis 6. Klasse der Primarstufe
 
-###### § 9 \* Zeugnisnoten 3. – 6. Primarklasse \*
-
-<sup>1</sup> In den nachstehenden Fächern bzw. Fachbereichen sind Zeugnisnoten zu erteilen: \*
+<sup>1</sup> In den nachstehenden Fächern sind Zeugnisnoten zu erteilen:
 
 - a) Mathematik
-- b) \* Deutsch
-- c) \* …
-- d) \* «Natur, Mensch, Gesellschaft»
-- e) \* Englisch
-- f) \* Französisch (ab der 5. Primarklasse)
-- g) \* Bildnerisches Gestalten
-- h) \* Textiles und Technisches Gestalten
-- i) \* …
-- j) \* Musik
-- k) \* Bewegung und Sport
-- l) \* Medien und Informatik (ab der 5. Primarklasse)
+- b) Deutsch
+- c) Natur, Mensch, Gesellschaft
+- d) Englisch
+- e) Französisch (ab der 5. Klasse der Primarstufe)
+- f) Bildnerisches Gestalten
+- g) Textiles und Technisches Gestalten
+- h) Musik
+- i) Bewegung und Sport
+- j) Medien und Informatik (ab der 5. Klasse der Primarstufe)
 
-<sup>2</sup> Die Zeugnisnote in Deutsch setzt sich aus Hören, Lesen, Sprechen, Schreiben, Sprache im Fokus und Literatur im Fokus zusammen. \*
+# 6. Sekundarstufe I der gemeindlichen Schulen
 
-<sup>3</sup> Die Zeugnisnoten in Englisch und Französisch setzen sich aus Hören, Lesen, Sprechen, Schreiben, Sprache im Fokus und Kulturen im Fokus zusammen. \*
+###### § 17 Zeugnisnoten
 
-###### § 10 \* ...
+<sup>1</sup> In den nachstehenden Fächern sind Zeugnisnoten zu erteilen:
 
-# 3. … \*
+- a) Mathematik
+- b) Englisch
+- c) Deutsch
+- d) Französisch
+- e) Räume, Zeiten, Gesellschaften
+- f) Natur und Technik
+- g) Wirtschaft, Arbeit, Haushalt
+- h) Bildnerisches Gestalten
+- i) Textiles und Technisches Gestalten
+- j) Musik
+- k) Bewegung und Sport
+- l) Medien und Informatik
 
-###### § 11 \* …
+<sup>2</sup> In den nachstehenden Fächern wird im Zeugnis nur der Besuch des entsprechenden Fachs mit dem Vermerk «besucht» bestätigt:
 
-###### § 12 \* …
+- a) Ethik, Religionen, Gemeinschaft
+- b) Begleitetes Studium
+- c) Berufliche Orientierung
+- d) Projektunterricht
 
-###### § 13 \* …
+<sup>3</sup> In den nachstehenden kantonalen Wahlfächern sind Zeugnisnoten zu erteilen:
 
-###### § 14 \* …
+- a) Geometrisches Zeichnen
+- b) Hauswirtschaft
+- c) Bildnerisches Gestalten
+- d) Textiles und Technisches Gestalten
+- e) Musik
 
-###### § 15 \* …
+<sup>4</sup> In den nachstehenden kantonalen Wahlfächern wird im Zeugnis der Besuch des entsprechenden Fachs mit dem Vermerk «besucht» bestätigt:
 
-###### § 16 \* …
+- a) Begleitetes Studium
+- b) Begleitetes Studium Sprachen
+- c) Begleitetes Studium Mathematik
+- d) Deutsch
+- e) Informatik
+- f) Mathematik, Informatik, Naturwissenschaften und Technik (MINT)
 
-###### § 17 \* …
+<sup>5</sup> Die Rektorin oder der Rektor entscheidet, ob in den gemeindlichen Wahlfächern Zeugnisnoten erteilt werden oder im Zeugnis der Besuch des entsprechenden Wahlfachs mit dem Vermerk «besucht» bestätigt wird.
 
-###### § 18 \* …
+<sup>6</sup> Im zweiten Semester der 3. Klasse der Sekundarstufe I ist für die Abschlussarbeit eine Note zu erteilen. Titel und Note der Abschlussarbeit sind im Zeugnis auszuweisen.
 
-###### § 19 \* …
+<sup>7</sup> Am Ende des 2. Semesters der 3. Klasse der Sekundarstufe I erhalten die Schülerinnen und Schüler die Zeugnismappe mit allen Zeugnissen.
 
-###### § 20 \* …
+###### § 18 Abschlussarbeit
 
-###### § 21 \* …
-
-# 4. Sekundarstufe I der gemeindlichen Schulen \*
-
-###### § 22 \* Zeugnisnoten \*
-
-<sup>1</sup> In den nachstehenden Fächern bzw. Fachbereichen sind Zeugnisnoten zu erteilen: \*
-
-- a) \* Mathematik
-  -  …
-  -  …
-- b) \* Englisch
-- c) \* …
-- d) \* Deutsch
-- e) \* …
-- f) \* Französisch
-- g) \* …
-- h) \* «Räume, Zeiten, Gesellschaften»
-- i) \* Natur und Technik
-- ii) \* …
-- j) \* «Wirtschaft, Arbeit, Haushalt»
-- k) \* …
-- l) \* …
-- m) Bildnerisches Gestalten
-- n) \* Textiles und Technisches Gestalten
-- o) Musik
-- p) \* Bewegung und Sport
-- q) \* Medien und Informatik
-
-<sup>1a</sup> Die Zeugnisnote in Deutsch setzt sich aus Hören, Lesen, Sprechen, Schreiben, Sprache im Fokus und Literatur im Fokus zusammen. \*
-
-<sup>1aa</sup> Die Zeugnisnoten in Englisch und Französisch setzen sich aus Hören, Lesen, Sprechen, Schreiben, Sprache im Fokus und Kulturen im Fokus zusammen. \*
-
-<sup>1b</sup> In den nachstehenden Fächern bzw. Fachbereichen wird im Zeugnis nur der Besuch des entsprechenden Fachs bzw. Fachbereichs mit dem Vermerk «besucht» bestätigt: \*
-
-- a) \* «Ethik, Religionen, Gemeinschaft»
-- b) \* Begleitetes Studium
-- c) \* Berufliche Orientierung
-- d) \* Projektunterricht
-
-<sup>2</sup> In den nachstehenden kantonalen Wahlfächern sind Zeugnisnoten zu erteilen: \*
-
-- a) \* …
-- a1) \* Deutsch
-- b) \* …
-- c) \* …
-- d) \* …
-- e) Geometrisches Zeichnen
-- f) \* …
-- g) \* …
-- h) \* …
-- i) Hauswirtschaft
-- j) Bildnerisches Gestalten
-- k) \* Textiles und Technisches Gestalten
-- l) Musik
-- m) \* Informatik
-
-<sup>3</sup> In den nachstehenden kantonalen Wahlfächern wird im Zeugnis nur der Besuch des entsprechenden Fachs mit dem Vermerk «besucht» bestätigt: \*
-
-- a) \* …
-- b) \* …
-- c) \* …
-- d) \* …
-- e) \* …
-- f) \* Begleitetes Studium
-- g) \* Begleitetes Studium Sprachen
-- h) \* Begleitetes Studium Mathematik
-
-<sup>3a</sup> Der Rektor entscheidet, ob in den gemeindlichen Wahlfächern Zeugnisnoten erteilt werden oder im Zeugnis der Besuch des entsprechenden Wahlfachs mit dem Vermerk «besucht» bestätigt wird. \*
-
-<sup>4</sup> Im zweiten Semester der 3. Klasse der Sekundarstufe I ist für die Abschlussarbeit eine Note zu erteilen. Titel und Note der Abschlussarbeit sind im Zeugnis auszuweisen. \*
-
-<sup>5</sup> Am Ende des 2. Semesters der 3. Klasse der Sekundarstufe I erhalten die Schüler die Zeugnismappe. Diese bildet das Abschlussdossier. Darin enthalten sind: \*
-
-- a) Zeugnis
-- b) Beurteilung der Abschlussarbeit
-- c) Dokumentation der Lernvereinbarung
-
-###### § 22a \* Abschlussarbeit
-
-<sup>1</sup> Die Schüler führen im Projektunterricht eine Abschlussarbeit durch. Die Abschlussarbeit findet in der Regel im 2. Semester der 3. Klasse der Sekundarstufe I statt. Zu Beginn der Abschlussarbeit trifft die Lehrperson mit dem Schüler eine Projektvereinbarung.
+<sup>1</sup> Die Schülerinnen und Schüler führen im Projektunterricht eine Abschlussarbeit durch. Die Abschlussarbeit findet in der Regel im 2. Semester der 3. Klasse der Sekundarstufe I statt. Zu Beginn der Abschlussarbeit trifft die Lehrperson mit der Schülerin oder dem Schüler eine Projektvereinbarung.
 
 <sup>2</sup> Die Abschlussarbeit besteht aus drei Teilen: Produkt, Projektdokumentation und -präsentation.
 
-<sup>3</sup> Die Beurteilung der Abschlussarbeit erfolgt aufgrund von vorgegebenen, den Schülern kommunizierten Kriterien und wird in der Zeugnismappe ausgewiesen. \*
+<sup>3</sup> Die Beurteilung der Abschlussarbeit erfolgt aufgrund von vorgegebenen, den Schülerinnen und Schülern kommunizierten Kriterien und wird im Zeugnis mit Titel und Note ausgewiesen.
 
-###### § 23 \* …
+###### § 19 Wechsel der Schulart
 
-###### § 24 Wechsel der Schulart \*
+<sup>1</sup> Als Wechsel der Schulart gelten der Wechsel von der Real- in die Sekundarschule sowie der Wechsel von der Sekundar- in die Realschule.
 
-<sup>1</sup> Als Wechsel der Schulart gelten der Wechsel von der Real- in die Sekundarschule sowie der Wechsel von der Sekundar- in die Realschule. \*
+<sup>2</sup> Für den Wechsel der Schulart sind die Leistungen und die mutmassliche Entwicklung der Schülerin oder des Schülers massgebend.
 
-<sup>2</sup> Für den Wechsel der Schulart sind die Leistungen und die mutmassliche Entwicklung des Schülers massgebend. \*
+<sup>3</sup> Folgende Kriterien sind aufgrund einer Gesamtbeurteilung massgebend für einen Wechsel der Schulart:
 
-<sup>3</sup> Folgende Kriterien sind aufgrund einer Gesamtbeurteilung massgebend: \*
+- a) die fachlichen Kompetenzen der Schülerin oder des Schülers, in welche die Beurteilung der methodischen Kompetenzen miteinzubeziehen ist, in den Fächern Mathematik, Deutsch, Französisch, Englisch, «Räume, Zeiten, Gesellschaft» und Natur und Technik unter Berücksichtigung der Niveauzugehörigkeit und der Leistungsentwicklung, wobei
+  -  Realschülerinnen und Realschüler überwiegend gute Leistungen erbringen;
+  -  Sekundarschülerinnen und Sekundarschüler überwiegend ungenügende Leistungen erbringen;
+- b) die sozialen und personalen Kompetenzen der Schülerin oder des Schülers;
+- c) die Neigungen und Interessen der Schülerin oder des Schülers.
 
-- a) \* die fachlichen Kompetenzen des Schülers, in welche die Beurteilung der methodischen Kompetenzen miteinzubeziehen ist, in den Fächern bzw. Fachbereichen Mathematik, Deutsch, Französisch, Englisch, «Räume, Zeiten, Gesellschaft» und Natur und Technik unter Berücksichtigung der Niveauzugehörigkeit und der Leistungsentwicklung, wobei
-  -  Realschüler überwiegend gute Leistungen erbringen;
-  -  Sekundarschüler überwiegend ungenügende Leistungen erbringen;
-- b) \* die sozialen und personalen Kompetenzen des Schülers;
-- c) \* die Neigungen und Interessen des Schülers.
+<sup>4</sup> Der Wechsel der Schulart erfolgt auf Beginn eines Schuljahrs. Die Lehrpersonen der betreffenden Schülerin oder des betreffenden Schülers und die Erziehungsberechtigten entscheiden gemeinsam. Können sie sich nicht einigen, entscheidet die Rektorin oder der Rektor.
 
-<sup>4</sup> Der Wechsel der Schulart erfolgt auf Beginn eines Schuljahres. Das Lehrerteam des betreffenden Schülers und die Erziehungsberechtigten entscheiden gemeinsam. Können sie sich nicht einigen, entscheidet der Rektor. \*
+<sup>5</sup> Sofern eine deutliche Unter- oder Überforderung feststellbar ist, ist ausnahmsweise auf Empfehlung der Lehrpersonen der betreffenden Schülerin oder des betreffenden Schülers sowie im Einverständnis mit den Erziehungsberechtigten ein Wechsel der Schulart während des Schuljahrs möglich.
 
-<sup>5</sup> Sofern eine deutliche Unter- oder Überforderung feststellbar ist, ist ausnahmsweise auf Empfehlung des Lehrerteams des betreffenden Schülers sowie im Einverständnis mit den Erziehungsberechtigten ein Wechsel der Schulart während des Schuljahres möglich. \*
+###### § 20 Repetition
 
-###### § 25 Repetition \*
+<sup>1</sup> Die Repetition einer Klasse ist nur in besonderen Fällen möglich. Die Rektorin oder der Rektor entscheidet über die Repetition, wenn die Gesamtbeurteilung der Schülerin oder des Schülers durch die Lehrpersonen der betreffenden Klasse dies als angezeigt erscheinen lässt.
 
-<sup>1</sup> Die Repetition einer Klasse ist nur in besonderen Fällen möglich. Der Rektor entscheidet über die Repetition, wenn die Gesamtbeurteilung durch das Lehrerteam der betreffenden Klasse dies als angezeigt erscheinen lässt. \*
+###### § 21 Zuweisung in die Niveaus
 
-###### § 26 Zuweisung in die Niveaukurse \*
+<sup>1</sup> Schülerinnen und Schüler, die am Ende der 6. Klasse der Primarstufe in Mathematik und Englisch eine Zeugnisnote von mindestens 4,5 erreichen, werden dem jeweilig höheren Niveau zugewiesen. Dies gilt auch für die Fächer Deutsch und Französisch, sofern diese auf der Sekundarstufe I als Niveaufächer geführt werden.
 
-<sup>1</sup> Schüler, die am Ende der 6. Primarklasse in Mathematik und Englisch eine Zeugnisnote von mindestens 4,5 erreichen, werden dem jeweilig höheren Niveaukurs zugewiesen. Werden pro Fach drei Niveaus geführt, ist das tiefste Niveau ausschliesslich lernbehinderten Schülern vorbehalten. \*
+<sup>2</sup> Werden pro Fach drei Niveaus geführt, ist das tiefste Niveau ausschliesslich lernbehinderten Schülerinnen und Schülern vorbehalten.
 
-<sup>2</sup> … \*
+###### § 22 Wechsel der Niveaus
 
-###### § 27 Wechsel der Niveaukurse \*
+<sup>1</sup> Für den Wechsel des Niveaus auf Beginn eines Semesters sind die Leistungen und die mutmassliche Entwicklung der Schülerin oder des Schülers massgebend. Mit Leistungen ≥ 5 ist ein Wechsel vom tieferen in das höhere Niveau möglich. Mit Leistungen < 3,5 erfolgt ein Wechsel vom höheren in das tiefere Niveau.
 
-<sup>1</sup> Für den Wechsel des Niveaukurses auf Beginn eines Semesters sind die Leistungen und die mutmassliche Entwicklung des Schülers massgebend. Das Lehrerteam des betreffenden Schülers und die Erziehungsberechtigten entscheiden gemeinsam. Können sie sich nicht einigen, entscheidet der Rektor. \*
+<sup>2</sup> Die Lehrpersonen der betreffenden Schülerin oder des betreffenden Schülers und die Erziehungsberechtigten entscheiden gemeinsam. Können sie sich nicht einigen, entscheidet die Rektorin oder der Rektor.
 
-<sup>2</sup> … \*
+<sup>3</sup> Ausnahmsweise ist auf Empfehlung der Lehrpersonen der betreffenden Schülerin oder des betreffenden Schülers sowie im Einverständnis mit den Erziehungsberechtigten ein Wechsel der Niveaus während des Semesters möglich.
 
-<sup>3</sup> Ausnahmsweise ist auf Empfehlung des Lehrerteams des betreffenden Schülers sowie im Einverständnis mit den Erziehungsberechtigten ein Wechsel der Niveaukurse während des Semesters möglich. \*
+###### § 23 Absenzen
 
-###### § 27a \* Absenzen
+<sup>1</sup> Im Zeugnis der Sekundarstufe I werden bewilligte bzw. begründete und nicht bewilligte bzw. unbegründete Absenzen in Halbtagen festgehalten.
 
-<sup>1</sup> Im Zeugnis der Sekundarstufe I werden bewilligte bzw. begründete und nicht bewilligte bzw. unbegründete Absenzen in Halbtagen festgehalten. \*
+<sup>2</sup> Als Absenz eines Halbtages gilt, wenn die Schülerin oder der Schüler die Mehrheit der Unterrichtslektionen an einem Vor- bzw. Nachmittag fehlt.
 
-<sup>2</sup> Als Absenz eines Halbtages gilt, wenn der Schüler die Mehrheit der Unterrichtslektionen an einem Vor- bzw. Nachmittag fehlt. \*
+# 7. Berufsmaturität Sek+
 
-# 5. Übertritt Sekundarstufe I – kantonale Mittelschulen \*
+###### § 24 Zweck und Zielsetzung
 
-###### § 27b \* Geltungsbereich
+<sup>1</sup> Die Berufsmaturität Sek+ ermöglicht es leistungsstarken Schülerinnen und Schülern der 3. Sekundarklasse, bereits während der Schulpflicht mit der Berufsmaturität zu beginnen.
 
-<sup>1</sup> Die §§ 27b ff. regeln die Zuweisung der Schüler von der 2. und 3. Klasse der Sekundarschule der gemeindlichen und privaten Schulen in die kantonalen Mittelschulen.
+###### § 25 Zielgruppe und Voraussetzungen
+
+<sup>1</sup> Schülerinnen und Schüler der 2. Sekundarklasse, die eine technische oder gewerblich-industrielle Berufslehre anstreben, können sich zum Lehrgang «Berufsmaturität Sek+» anmelden.
+
+<sup>2</sup> Voraussetzung für den Besuch der Berufsmaturität Sek+ ist ein Zuweisungsentscheid gemäss § 33. Dabei gilt bei der Erfahrungsnote derselbe Orientierungswert wie für den Eintritt in die Fach- und Wirtschaftsmittelschule.
+
+###### § 26 Unterrichtsorganisation
+
+<sup>1</sup> Die Schülerinnen und Schüler besuchen den Unterricht gemäss Stundenplan an der Sekundarschule, sind jedoch in der Regel von allen Wahlpflichtfächern dispensiert.
+
+<sup>2</sup> An einem festgelegten Wochentag (Mittwoch) besuchen die Schülerinnen und Schüler den Berufsmaturitätsunterricht an der entsprechenden Berufsmaturitätsschule.
+
+<sup>3</sup> Das eigenverantwortliche Nacharbeiten allfälligen verpassten Stoffs an der Sekundarschule liegt in der Verantwortung der Schülerinnen und Schüler.
+
+###### § 27 Beurteilung und Zeugnisse
+
+<sup>1</sup> Die Schülerinnen und Schüler erhalten von der Sekundarschule und von der Berufsmaturitätsschule je ein separates Zeugnis.
+
+<sup>2</sup> Im Zeugnis der Sekundarschule wird der Besuch der Berufsmaturität Sek+ vermerkt.
+
+###### § 28 Anmeldung und Aufnahmeverfahren
+
+<sup>1</sup> Die Anmeldung erfolgt durch die Erziehungsberechtigten bis zum 1. März direkt bei der zuständigen Berufsmaturitätsschule. Dem Anmeldeformular ist der Zuweisungsentscheid in den Lehrgang «Berufsmaturität Sek+» beizulegen.
+
+<sup>2</sup> Eine Zusage für eine Lehrstelle muss bei der Anmeldung nicht vorliegen.
+
+<sup>3</sup> Die zuständige Berufsmaturitätsschule entscheidet über die Aufnahme.
+
+<sup>4</sup> Die Kosten für Schulmaterial, Lehrmittel, weitere Unterrichtsmaterialien und Reise werden mit dem Rektorat abgerechnet.
+
+# 8. Übertritt Sekundarstufe I – kantonale Mittelschulen
+
+###### § 29 Geltungsbereich
+
+<sup>1</sup> Die §§ 29 ff. regeln die Zuweisung der Schülerinnen und Schüler von der 2. und 3. Klasse der Sekundarschule der gemeindlichen und privaten Schulen in die kantonalen Mittelschulen.
 
 <sup>2</sup> Mit kantonalen Mittelschulen werden das Kurzzeitgymnasium, die Wirtschaftsmittelschule und die Fachmittelschule bezeichnet.
 
-<sup>3</sup> Das Aufnahmeverfahren an die Berufsmaturitätsschule ist in den Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung[^4] geregelt.
+<sup>3</sup> Das Aufnahmeverfahren an die lehrbegleitenden Berufsmaturitätsschulen ist in den Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung vom 5. Juni 2012[^4] geregelt.
 
-###### § 27c \* Grundsatz
+###### § 30 Grundsatz
 
-<sup>1</sup> Ziel dieses Übertrittsverfahrens ist es, betroffene Schüler am Ende der 2. und 3. Klasse der Sekundarschule derjenigen kantonalen Mittelschule zuzuweisen, für die sie aufgrund ihrer Fähigkeiten und ihrer mutmasslichen Entwicklung die entsprechenden Voraussetzungen mitbringen.
+<sup>1</sup> Ziel dieses Übertrittsverfahrens ist es, betroffene Schülerinnen und Schüler am Ende der 2. und 3. Klasse der Sekundarschule derjenigen kantonalen Mittelschule zuzuweisen, für die sie aufgrund ihrer Fähigkeiten und ihrer mutmasslichen Entwicklung die entsprechenden Voraussetzungen mitbringen.
 
-<sup>2</sup> Massgebend ist der von der Lehrperson und den Erziehungsberechtigten, unter Einbezug der Wünsche und Vorstellungen des Schülers, gemeinsam getroffene Zuweisungsentscheid.
+<sup>2</sup> Massgebend ist der von der Lehrperson und den Erziehungsberechtigten, unter Einbezug der Wünsche und Vorstellungen der Schülerin oder des Schülers, gemeinsam getroffene Zuweisungsentscheid.
 
-###### § 27d \* Übertritte
+###### § 31 Übertritte
 
-<sup>1</sup> Erfüllen Schüler der 2. Sekundarklasse die Voraussetzungen, können sie in die 1. Klasse des Kuzzeitgymnasiums übertreten.
+<sup>1</sup> Erfüllen Schülerinnen und Schüler der 2. Sekundarklasse die Voraussetzungen, können sie in die 1. Klasse des Kuzzeitgymnasiums übertreten.
 
-<sup>2</sup> Erfüllen Schüler der 3. Sekundarklasse die Voraussetzungen, können sie entweder in die 1. Klasse des Kurzzeitgymnasiums, die Wirtschaftsmittelschule oder die Fachmittelschule übertreten.
+<sup>2</sup> Erfüllen Schülerinnen und Schüler der 3. Sekundarklasse die Voraussetzungen, können sie entweder in die 1. Klasse des Kurzzeitgymnasiums, die Wirtschaftsmittelschule oder die Fachmittelschule übertreten.
 
-###### § 27e \* Übertrittskommission II
+###### § 32 Übertrittskommission II
 
 <sup>1</sup> Die von der Direktion für Bildung und Kultur eingesetzte Übertrittskommission II hat folgende Aufgaben:
 
 - a) Sie organisiert und koordiniert den Abklärungstest für den Besuch der kantonalen Mittelschulen.
 - b) Sie trifft den Zuweisungsentscheid, sofern
-  -  Schüler am Abklärungstest teilnehmen;
-  -  es einer Klassenlehrperson aufgrund eines späteren Eintritts eines Schülers in die 2. oder 3. Klasse der Sekundarschule nicht möglich ist, eine Zuweisung vorzunehmen;
-  -  begründete Ausnahmesituationen gemäss § 30a Abs. 4 vorliegen.
+  -  Schülerinnen und Schüler am Abklärungstest teilnehmen;
+  -  es einer Klassenlehrperson aufgrund eines späteren Eintritts einer Schülerin oder eines Schülers in die 2. oder 3. Klasse der Sekundarschule nicht möglich ist, eine Zuweisung vorzunehmen;
+  -  begründete Ausnahmesituationen gemäss § 37 Abs. 4 vorliegen.
 - c) Sie begleitet und überwacht das Übertrittsverfahren von der Sekundarschule in die kantonalen Mittelschulen.
-- d) Sie erstattet dem Bildungsrat jährlich Bericht über das Verfahren.
+- d) Sie erstattet dem Bildungsrat jährlich Bericht über das Verfahren, inklusive der Erfahrungsnoten aller den Mittelschulen zugewiesenen Schülerinnen und Schüler.
 
-###### § 27f \* Zuweisung
+###### § 33 Zuweisung
 
-<sup>1</sup> Die Zuweisung richtet sich nach den Leistungen und der mutmasslichen Entwicklung des Schülers.
+<sup>1</sup> Die Zuweisung richtet sich nach den Leistungen und der mutmasslichen Entwicklung der Schülerin oder des Schülers.
 
 <sup>2</sup> Für den Zuweisungsentscheid sind folgende Kriterien massgebend:
 
 - a) Besuch des Niveaus A in den Niveaufächern;
-- b) \* die fachlichen Kompetenzen, in welche die Beurteilung der methodischen Kompetenzen miteinzubeziehen ist, in den Fächern, welche die Erfahrungsnote bilden. Für den Eintritt ins Kurzzeitgymnasium gilt bei der Erfahrungsnote ein Orientierungswert von 5,2, für den Eintritt in die Fach- und die Wirtschaftsmittelschule gilt ein Orientierungswert von 5,0;
-- b1) \* der Verlauf der Entwicklung des Schülers im ersten Semester des Schuljahres, an dessen Ende ein Übertritt in eine kantonale Mittelschule beabsichtigt ist;
-- c) \* die sozialen und personalen Kompetenzen des Schülers;
-- d) die Neigungen und Interessen des Schülers.
+- b) die fachlichen Kompetenzen, in welche die Beurteilung der methodischen Kompetenzen miteinzubeziehen ist, in den Fächern, welche die Erfahrungsnote bilden. Für den Eintritt ins Kurzzeitgymnasium gilt bei der Erfahrungsnote ein Orientierungswert von 5,2, für den Eintritt in die Fach- und die Wirtschaftsmittelschule gilt ein Orientierungswert von 5,0;
+- c) der Verlauf der Entwicklung der Schülerin, des Schülers im ersten Semester des Schuljahrs, an dessen Ende ein Übertritt in eine kantonale Mittelschule beabsichtigt ist;
+- d) die sozialen und personalen Kompetenzen der Schülerin, des Schülers;
+- e) die Neigungen und Interessen der Schülerin, des Schülers.
 
-<sup>3</sup> Die Lehrperson hält entsprechende Feststellungen in den Beobachtungs- und Beurteilungsunterlagen fest.
+<sup>3</sup> Die Lehrperson hält entsprechende Feststellungen in den Beobachtungs- und Beurteilungsunterlagen des Amts für gemeindliche Schulen fest.
 
-###### § 28 \* Erfahrungsnote
+###### § 34 Erfahrungsnote
 
-<sup>1</sup> Voraussetzung für die Berechnung der Erfahrungsnote ist der Besuch des Niveaus A in den Niveaufächern. \*
+<sup>1</sup> Voraussetzung für die Berechnung der Erfahrungsnote ist der Besuch des Niveaus A in den Niveaufächern.
 
-<sup>2</sup> Die Erfahrungsnote wird mit den Zeugnisnoten wie folgt berechnet: Die Summe aus Deutsch, Englisch, Französisch, Mathematik verdoppelt und dem Durchschnitt aus «Räume, Zeiten, Gesellschaften» und «Natur und Technik» wird durch sechs geteilt. \*
+<sup>2</sup> Die Erfahrungsnote wird aus den Zeugnisnoten folgender Fächer berechnet:
 
-<sup>3</sup> Die Erfahrungsnote ist auszuweisen. \*
+- 1. Deutsch
+- 2. Englisch
+- 3. Französisch
+- 4. Mathematik (doppelt gezählt)
+- 5. Durchschnitt aus «Räume, Zeiten, Gesellschaften» und «Natur und Technik»
 
-###### § 28a \* …
+<sup>3</sup> Die Erfahrungsnote ergibt sich aus der Summe der Zeugnisnoten im Sinne von Abs. 2 Ziff. 1–5 geteilt durch sechs.
 
-###### § 28b \* Zuweisungsgespräch und Zuweisungsentscheid \*
+<sup>4</sup> Die Erfahrungsnote ist auszuweisen.
 
-<sup>1</sup> Die Klassenlehrperson der 2. bzw. 3. Klasse der Sekundarschule ermittelt im Zuweisungsgespräch mit den Erziehungsberechtigten und dem Schüler bis spätestens 15. März, ob die Fähigkeiten, Interessen und die mutmassliche Entwicklung des Schülers der gewünschten kantonalen Mittelschule entsprechen.
+###### § 35 Zuweisungsgespräch und Zuweisungsentscheid
 
-<sup>2</sup> Der Zuweisungsentscheid wird von den Erziehungsberechtigten und der Klassenlehrperson unter Einbezug der Wünsche und Vorstellungen des Schülers bis spätestens 15. März gefällt.
+<sup>1</sup> Die Klassenlehrperson der 2. bzw. 3. Klasse der Sekundarschule ermittelt im Zuweisungsgespräch mit den Erziehungsberechtigten und der Schülerin bzw. dem Schüler bis spätestens 1. März, ob die Fähigkeiten, Interessen und die mutmassliche Entwicklung der Schülerin bzw. des Schülers der gewünschten kantonalen Mittelschule entsprechen.
 
-###### § 29 \* … \*
+<sup>2</sup> Der Zuweisungsentscheid wird von den Erziehungsberechtigten und der Klassenlehrperson unter Einbezug der Wünsche und Vorstellungen der Schülerin bzw. des Schülers bis spätestens 1. März gefällt.
 
-###### § 29a \* …
+###### § 36 Abklärungstest
 
-###### § 30 Abklärungstest \*
+<sup>1</sup> Sofern die Klassenlehrperson die Zuweisung nicht unterstützt und somit kein Zuweisungsentscheid vorliegt, kann die Schülerin bzw. der Schüler auf Anmeldung am Abklärungstest teilnehmen, wenn sie bzw. er folgende Voraussetzungen erfüllt:
 
-<sup>1</sup> Sofern die Klassenlehrperson die Zuweisung nicht unterstützt und somit kein Zuweisungsentscheid vorliegt, kann der Schüler auf Anmeldung am Abklärungstest teilnehmen, wenn er folgende Voraussetzungen erfüllt: \*
+- a) Besuch des Niveaus A in den Niveaufächern;
+- b) eine Erfahrungsnote von mindestens 4,5 für die Fachmittelschule und die Wirtschaftsmittelschule sowie von 4,8 für das Kurzzeitgymnasium im ersten Semester des betreffenden Schuljahrs.
 
-- a) \* Besuch des Niveaus A in den Niveaufächern;
-- b) \* eine Erfahrungsnote von mindestens 4,5 für die Fachmittelschule und die Wirtschaftsmittelschule sowie von 4,8 für das Kurzzeitgymnasium im ersten Semester des betreffenden Schuljahres.
+<sup>2</sup> Die Anmeldung zum Abklärungstest erfolgt bis spätestens 20. März durch die Erziehungsberechtigten. Der Anmeldung beizulegen sind folgende Vorakten:
 
-<sup>2</sup> Die Anmeldung zum Abklärungstest erfolgt bis spätestens 20. März durch die Erziehungsberechtigten. Der Anmeldung beizulegen sind folgende Vorakten: \*
+- a) Kopien der Zeugnisnoten der 1., 2. bzw. 3. Klasse der Sekundarschule;
+- b) Kopien der von der Klassenlehrperson ausgefüllten Beobachtungs- und Beurteilungsunterlagen des Amts für gemeindliche Schulen.
 
-- a) \* Kopien der Zeugnisnoten der 1., 2. bzw. 3. Klasse der Sekundarschule;
-- b) \* Kopien der von der Klassenlehrperson ausgefüllten Beobachtungs- und Beurteilungsunterlagen.
+<sup>3</sup> Für das Gymnasium umfasst der Abklärungstest für Schülerinnen und Schüler der 2. Sekundarklasse den Unterrichtsstoff der ersten drei Semester, für Schülerinnen und Schüler der 3. Sekundarklasse den Unterrichtsstoff der ersten fünf Semester der Sekundarschule. Die Stoffabgrenzung erfolgt durch die Übertrittskommission II.
 
-<sup>3</sup> Für das Gymnasium umfasst der Abklärungstest für Schüler der 2. Sekundarklasse den Unterrichtsstoff der ersten drei Semester, für Schüler der 3. Sekundarklasse den Unterrichtsstoff der ersten fünf Semester der Sekundarschule. Die Stoffabgrenzung erfolgt durch die Übertrittskommission II. \*
+<sup>4</sup> Für die Wirtschaftsmittelschule und die Fachmittelschule wird der Unterrichtsstoff der ersten fünf Semester der Sekundarschule geprüft.
 
-<sup>4</sup> Für die Wirtschaftsmittelschule und die Fachmittelschule wird der Unterrichtsstoff der ersten fünf Semester der Sekundarschule geprüft. \*
+<sup>5</sup> Die Übertrittskommission II trifft aufgrund der Ergebnisse beim Abklärungstest sowie aufgrund der weiteren Vorakten bis spätestens Mitte Mai den beschwerdefähigen Zuweisungsentscheid.
 
-<sup>5</sup> Die Übertrittskommission II trifft aufgrund der Ergebnisse beim Abklärungstest sowie aufgrund der weiteren Vorakten bis spätestens Mitte Mai den beschwerdefähigen Zuweisungsentscheid. \*
-
-###### § 30a \* Spezialfälle
+###### § 37 Spezialfälle
 
 <sup>1</sup> Ergebnisse ausserkantonaler Zuweisungsverfahren werden anerkannt.
 
-<sup>2</sup> Bei Schülern, die erst im Verlauf des Schuljahres in die 2. oder 3. Klasse der Sekundarschule eingetreten sind, ist die Beurteilung durch die ehemalige Klassenlehrperson beim Zuweisungsentscheid nach Möglichkeit mit zu berücksichtigen.
+<sup>2</sup> Bei Schülerinnen und Schülern, die erst im Verlauf des Schuljahrs in die 2. oder 3. Klasse der Sekundarschule eingetreten sind, ist die Beurteilung durch die ehemalige Klassenlehrperson beim Zuweisungsentscheid nach Möglichkeit mit zu berücksichtigen.
 
-<sup>3</sup> Ist es einer Klassenlehrperson aufgrund eines späteren Eintritts eines Schülers in die 2. oder 3. Klasse der Sekundarschule nicht möglich, eine Zuweisung vorzunehmen, entscheidet die Übertrittskommission II individuell über das Zuweisungsverfahren.
+<sup>3</sup> Ist es einer Klassenlehrperson aufgrund eines späteren Eintritts einer Schülerin bzw. eines Schülers in die 2. oder 3. Klasse der Sekundarschule nicht möglich, eine Zuweisung vorzunehmen, entscheidet die Übertrittskommission II individuell über das Zuweisungsverfahren.
 
 <sup>4</sup> Sofern ein Aufnahmegesuch den kantonalen Mittelschulen erst nach dem offiziellen Zuweisungsverfahren eingereicht wird, entscheidet die Übertrittskommission II in begründeten Ausnahmesituationen individuell über die Zuweisung.
 
-###### § 30b \* Rückmeldegespräche
+###### § 38 Rückmeldegespräche
 
-<sup>1</sup> Der Präsident der Übertrittskommission II kann eine gemeinsame Konferenz der Klassenlehrpersonen der 1. Klassen der kantonalen Mittelschulen mit den ihren Schulen zuweisenden Klassenlehrpersonen der 2. und 3. Sekundarklassen einberufen. Die Organisation dieser Konferenz obliegt den Rektoren der kantonalen Mittelschulen. Anlässlich dieser Konferenz werden die Beobachtungen ausgetauscht.
+<sup>1</sup> Die Präsidentin bzw. der Präsident der Übertrittskommission II kann eine gemeinsame Konferenz der Klassenlehrpersonen der 1. Klassen der kantonalen Mittelschulen mit den ihren Schulen zuweisenden Klassenlehrpersonen der 2. und 3. Sekundarklassen einberufen. Die Organisation dieser Konferenz obliegt den Rektorinnen und Rektoren der kantonalen Mittelschulen. Anlässlich dieser Konferenz werden die Beobachtungen ausgetauscht.
 
 <sup>2</sup> Bei Bedarf kann die Klassenlehrperson der 1. Klasse der kantonalen Mittelschule ein Einzelgespräch mit der Lehrperson der 2. und 3. Sekundarklasse führen.
 
-###### § 30b <sup>bis</sup> \* …
+###### § 39 Rechtsmittel
 
-###### § 30c \* Rechtsmittel
+<sup>1</sup> Das Rechtsmittelverfahren richtet sich nach den Bestimmungen des Schulgesetzes vom 27. September 1990[^5] und des Verwaltungsrechtspflegegesetzes vom 1. April 1976[^6] .
 
-<sup>1</sup> Das Rechtsmittelverfahren richtet sich nach den Bestimmungen des Schulgesetzes[^5] und des Verwaltungsrechtspflegegesetzes[^6] .
-
-# 6. Schlussbestimmungen
-
-###### § 31
-
-<sup>1</sup> Dieses Reglement tritt vorbehältlich der Genehmigung durch den Regierungsrat auf Beginn des Schuljahres 1982/83 in Kraft.
-
-<sup>2</sup> Gleichzeitig werden alle widersprechenden Vorschriften über die Promotion an der Volksschule, insbesondere die Verordnung III zum Schulgesetz über die Abgabe der Schulzeugnisse in der Volksschule vom 28. Januar 1971[^7] in der Fassung vom 13. August 1981[^8], aufgehoben.
-
-###### § 32 Übergangsbestimmung \*
-
-<sup>1</sup> … \*
-
-<sup>2</sup> … \*
-
-<sup>3</sup> … \*
-
-<sup>4</sup> … \*
-
-<sup>5</sup> Die im Zusammenhang mit dem Projekt «Sek I plus: Neugestaltung 9. Schuljahr» eingefügten Bestimmungen in den §§ 7 Abs. 4, 22 Abs. 1c, 22 Abs. 3 Bst. f, 22 Abs. 4 und 22a sind bis zum Schuljahr 2021/22 umzusetzen. Ab dem Schuljahr 2015/16 können diese Bestimmungen angewendet werden. Sie gelten spätestens für die Schüler der 3. Klassen der Sekundarstufe I im Schuljahr 2021/22. \*
-
-<sup>6</sup> … \*
-
-<sup>7</sup> … \*
-
-<sup>8</sup> Der im Zusammenhang mit dem Lehrplan 21 eingefügte § 9 Abs. 1 Bst. l ist bis zum Schuljahr 2021/22 umzusetzen. Bis dahin wird im Fachbereich «Medien und Informatik» der 5. und 6. Klasse im Zeugnis nur der Besuch des Fachbereichs mit dem Vermerk «besucht» bestätigt. \*
-
-GS 22, 291
+GS 2026/009
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 05.06.1982 | 16.08.1982 | Erlass | Erstfassung | GS 22, 291 |
-| 17.12.1991 | 01.08.1992 | Titel 3. | aufgehoben | GS 23, 895 |
-| 17.12.1991 | 01.08.1992 | § 11 | aufgehoben | GS 23, 895 |
-| 17.12.1991 | 01.08.1992 | § 12 | aufgehoben | GS 23, 895 |
-| 17.12.1991 | 01.08.1992 | § 13 | aufgehoben | GS 23, 895 |
-| 17.12.1991 | 01.08.1992 | § 14 | aufgehoben | GS 23, 895 |
-| 17.12.1991 | 01.08.1992 | § 15 | aufgehoben | GS 23, 895 |
-| 17.12.1991 | 01.08.1992 | § 16 | aufgehoben | GS 23, 895 |
-| 17.12.1991 | 01.08.1992 | § 17 | aufgehoben | GS 23, 895 |
-| 17.12.1991 | 01.08.1992 | § 18 | aufgehoben | GS 23, 895 |
-| 17.12.1991 | 01.08.1992 | § 19 | aufgehoben | GS 23, 895 |
-| 17.12.1991 | 01.08.1992 | § 20 | aufgehoben | GS 23, 895 |
-| 17.12.1991 | 01.08.1992 | § 21 | aufgehoben | GS 23, 895 |
-| 01.05.1996 | 01.08.1996 | Erlasstitel | geändert | GS 25, 269 |
-| 18.08.1999 | 01.08.2000 | Titel 4. | geändert | GS 26, 405 |
-| 18.08.1999 | 01.08.2000 | § 24 | Titel geändert | GS 26, 405 |
-| 18.08.1999 | 01.08.2000 | § 26 | Titel geändert | GS 26, 405 |
-| 18.08.1999 | 01.08.2000 | § 27 | Titel geändert | GS 26, 405 |
-| 18.08.1999 | 01.08.2000 | § 32 | Titel geändert | GS 26, 405 |
-| 13.07.2005 | 01.08.2005 | § 29 | Titel geändert | GS 28, 405 |
-| 08.06.2006 | 01.08.2006 | § 29a | totalrevidiert | GS 28, 719 |
-| 09.07.2007 | 01.08.2007 | § 24 Abs. 4 | geändert | GS 29, 287 |
-| 09.07.2007 | 01.08.2007 | § 26 Abs. 1 | geändert | GS 29, 287 |
-| 09.07.2007 | 01.08.2007 | § 26 Abs. 2 | geändert | GS 29, 287 |
-| 09.07.2007 | 01.08.2007 | § 27 Abs. 2 | geändert | GS 29, 287 |
-| 14.01.2009 | 01.02.2009 | § 9 Abs. 1, c) | geändert | GS 30, 265 |
-| 14.01.2009 | 01.02.2009 | § 9 Abs. 1, d) | geändert | GS 30, 265 |
-| 14.01.2009 | 01.02.2009 | § 9 Abs. 1, e) | geändert | GS 30, 265 |
-| 14.01.2009 | 01.02.2009 | § 9 Abs. 1, f) | geändert | GS 30, 265 |
-| 14.01.2009 | 01.02.2009 | § 9 Abs. 1, g) | geändert | GS 30, 265 |
-| 14.01.2009 | 01.02.2009 | § 9 Abs. 1, h) | geändert | GS 30, 265 |
-| 14.01.2009 | 01.02.2009 | § 9 Abs. 1, i) | geändert | GS 30, 265 |
-| 14.01.2009 | 01.02.2009 | § 9 Abs. 1, j) | eingefügt | GS 30, 265 |
-| 14.01.2009 | 01.02.2009 | § 9 Abs. 1, k) | eingefügt | GS 30, 265 |
-| 14.01.2009 | 01.02.2009 | § 32 Abs. 4 | eingefügt | GS 30, 265 |
-| 17.03.2010 | 08.05.2010 | § 30 Abs. 3 | geändert | GS 30, 477 |
-| 28.02.2011 | 01.08.2011 | § 1 | totalrevidiert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 1a | eingefügt | GS 31. 83 |
-| 28.02.2011 | 01.08.2011 | § 2 | totalrevidiert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 3 | totalrevidiert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 4 | Titel geändert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 4 Abs. 1 | geändert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 5 | totalrevidiert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 6 | totalrevidiert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 7 | totalrevidiert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | Titel 2. | geändert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 8 | totalrevidiert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 9 | totalrevidiert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 10 | aufgehoben | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 22 | Titel geändert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 22 | totalrevidiert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 23 | aufgehoben | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 25 | Titel geändert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 25 Abs. 1 | geändert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 26 Abs. 1 | geändert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 27a | eingefügt | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 28 | eingefügt | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 28a | eingefügt | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 30 | Titel geändert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 30 Abs. 1 | geändert | GS 31, 83 |
-| 28.02.2011 | 01.08.2011 | § 30 Abs. 2 | geändert | GS 31, 83 |
-| 20.03.2013 | 01.08.2013 | § 1a Abs. 1 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 1a Abs. 2 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 3 Abs. 2, a) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 3 Abs. 2, b) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 3 Abs. 2, c) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 3 Abs. 2, d) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 3 Abs. 2a | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 3 Abs. 3 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 5 Abs. 1 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 5 Abs. 4 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 5 Abs. 5 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 5 Abs. 6 | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 6 Abs. 1, a) | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 6 Abs. 1, b) | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 6 Abs. 1, c) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 6 Abs. 1, d) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 6 Abs. 1, e) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 6 Abs. 1, f) | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 6 Abs. 3 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 7 Abs. 2 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 8a | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 9 | Titel geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 9 Abs. 1, b) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 9 Abs. 1, c) | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 9 Abs. 1, d) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 9 Abs. 1, e) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 9 Abs. 1, f) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 9 Abs. 2 | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1, a) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1, a), 1. | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1, a), 2. | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1, b) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1, c) | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1, d) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1, e) | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1, f) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1, g) | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1, h) | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1, ii) | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1, k) | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1, l) | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 1a | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 22 Abs. 2, f) | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 23 | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 24 Abs. 1 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 24 Abs. 2 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 24 Abs. 3 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 24 Abs. 3, a) | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 24 Abs. 3, b) | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 24 Abs. 3, c) | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 24 Abs. 4 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 24 Abs. 5 | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 26 Abs. 1 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 26 Abs. 2 | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 27 Abs. 1 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 27 Abs. 2 | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 27 Abs. 3 | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 27a Abs. 1 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 27a Abs. 2 | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | Titel 5. | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 27b | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 27c | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 27d | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 27e | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 27f | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 28 Abs. 1 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 28 Abs. 2 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 28a | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 28b | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 28b | Titel geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 29 | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 29a | aufgehoben | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 30 | Titel geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 30 Abs. 1 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 30 Abs. 1, a) | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 30 Abs. 1, b) | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 30 Abs. 2 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 30 Abs. 2, a) | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 30 Abs. 2, b) | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 30 Abs. 3 | geändert | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 30 Abs. 4 | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 30 Abs. 5 | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 30a | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 30b | eingefügt | GS 2013/044 |
-| 20.03.2013 | 01.08.2013 | § 30c | eingefügt | GS 2013/044 |
-| 01.08.2015 | 01.08.2015 | § 7 Abs. 4 | eingefügt | GS 2015/036 |
-| 01.08.2015 | 01.08.2015 | § 22 Abs. 1b | eingefügt | GS 2015/036 |
-| 01.08.2015 | 01.08.2015 | § 22 Abs. 3, d) | aufgehoben | GS 2015/036 |
-| 01.08.2015 | 01.08.2015 | § 22 Abs. 3, e) | aufgehoben | GS 2015/036 |
-| 01.08.2015 | 01.08.2015 | § 22 Abs. 3, f) | eingefügt | GS 2015/036 |
-| 01.08.2015 | 01.08.2015 | § 22 Abs. 4 | eingefügt | GS 2015/036 |
-| 01.08.2015 | 01.08.2015 | § 22 Abs. 5 | eingefügt | GS 2015/036 |
-| 01.08.2015 | 01.08.2015 | § 22a | eingefügt | GS 2015/036 |
-| 01.08.2015 | 01.08.2015 | § 32 Abs. 1 | aufgehoben | GS 2015/036 |
-| 01.08.2015 | 01.08.2015 | § 32 Abs. 2 | aufgehoben | GS 2015/036 |
-| 01.08.2015 | 01.08.2015 | § 32 Abs. 3 | aufgehoben | GS 2015/036 |
-| 01.08.2015 | 01.08.2015 | § 32 Abs. 4 | aufgehoben | GS 2015/036 |
-| 01.08.2015 | 01.08.2015 | § 32 Abs. 5 | eingefügt | GS 2015/036 |
-| 02.09.2015 | 01.01.2016 | § 27f Abs. 2, b) | geändert | GS 2015/048 |
-| 02.09.2015 | 01.01.2016 | § 27f Abs. 2, b1) | eingefügt | GS 2015/048 |
-| 02.09.2015 | 01.01.2016 | § 28 Abs. 3 | eingefügt | GS 2015/048 |
-| 02.09.2015 | 01.01.2016 | § 30b <sup>bis</sup> | eingefügt | GS 2015/048 |
-| 02.09.2015 | 01.01.2016 | § 32 Abs. 6 | eingefügt | GS 2015/048 |
-| 01.06.2016 | 01.08.2016 | § 22 Abs. 1, b) | geändert | GS 2016/021 |
-| 01.06.2016 | 01.08.2016 | § 22 Abs. 1, f) | geändert | GS 2016/021 |
-| 01.06.2016 | 01.08.2016 | § 26 Abs. 1 | geändert | GS 2016/021 |
-| 01.06.2016 | 01.08.2016 | § 28 Abs. 2 | geändert | GS 2016/021 |
-| 01.06.2016 | 01.08.2016 | § 32 Abs. 7 | eingefügt | GS 2016/021 |
-| 07.12.2016 | 01.02.2017 | § 22 Abs. 5 | geändert | GS 2017/002 |
-| 07.12.2016 | 01.02.2017 | § 22a Abs. 3 | geändert | GS 2017/002 |
-| 07.12.2016 | 01.02.2017 | § 26 Abs. 1 | geändert | GS 2017/002 |
-| 05.09.2018 | 01.08.2019 | § 2 Abs. 5 | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 4 Abs. 1 | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 5 | Titel geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 5 Abs. 1 | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 5 Abs. 1a | eingefügt | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 5 Abs. 2 | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 5 Abs. 3 | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 5 Abs. 4 | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 5 Abs. 5 | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 5 Abs. 6 | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 6 Abs. 1, c) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 6 Abs. 1, d) | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 6 Abs. 1, e) | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 6 Abs. 1, g) | eingefügt | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 8a Abs. 1 | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 8a Abs. 1, c) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 8a Abs. 2 | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 9 Abs. 1 | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 9 Abs. 1, d) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 9 Abs. 1, f) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 9 Abs. 1, h) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 9 Abs. 1, i) | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 9 Abs. 1, k) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 9 Abs. 1, l) | eingefügt | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 9 Abs. 2 | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 9 Abs. 3 | eingefügt | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1 | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1, a), 1. | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1, a), 2. | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1, h) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1, i) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1, ii) | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1, j) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1, n) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1, p) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1, q) | eingefügt | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1a | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1aa | eingefügt | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1b | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1b, a) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1b, b) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1b, c) | eingefügt | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 1b, d) | eingefügt | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 2 | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 2, a) | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 2, a1) | eingefügt | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 2, b) | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 2, c) | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 2, d) | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 2, g) | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 2, h) | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 2, k) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 2, m) | eingefügt | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 3 | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 3, a) | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 3, b) | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 3, c) | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 3, g) | eingefügt | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 3, h) | eingefügt | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 22 Abs. 3a | eingefügt | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 24 Abs. 3, a) | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 28 Abs. 2 | geändert | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 30b <sup>bis</sup> | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 32 Abs. 6 | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 32 Abs. 7 | aufgehoben | GS 2019/041 |
-| 05.09.2018 | 01.08.2019 | § 32 Abs. 8 | eingefügt | GS 2019/041 |
-| 03.03.2021 | 01.08.2022 | Erlasstitel | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | Ingress | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 1 Abs. 2 | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 1a Abs. 2 | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 | Titel geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 1 | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 1, a) | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 1, b) | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 1, c) | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 1, d) | aufgehoben | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 1, e) | aufgehoben | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 1, f) | aufgehoben | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 1a | eingefügt | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 2, a) | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 2, b) | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 2, c) | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 2, d) | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 2a | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 2a, • • • | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 3 Abs. 3 | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 6a | eingefügt | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 7 Abs. 1 | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 24 Abs. 3, a) | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 24 Abs. 3, b) | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 27f Abs. 2, b) | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 27f Abs. 2, c) | geändert | GS 2022/043 |
-| 03.03.2021 | 01.08.2022 | § 30 Abs. 1, b) | geändert | GS 2022/043 |
+| 10.09.2025 | 01.08.2026 | Erlass | Erstfassung | GS 2026/009 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 05.06.1982 | 16.08.1982 | Erstfassung | GS 22, 291 |
-| Erlasstitel | 01.05.1996 | 01.08.1996 | geändert | GS 25, 269 |
-| Erlasstitel | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| Ingress | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 1 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
-| § 1 Abs. 2 | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 1a | 28.02.2011 | 01.08.2011 | eingefügt | GS 31. 83 |
-| § 1a Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 1a Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 1a Abs. 2 | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 2 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
-| § 2 Abs. 5 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 3 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
-| § 3 | 03.03.2021 | 01.08.2022 | Titel geändert | GS 2022/043 |
-| § 3 Abs. 1 | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 3 Abs. 1, a) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 3 Abs. 1, b) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 3 Abs. 1, c) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 3 Abs. 1, d) | 03.03.2021 | 01.08.2022 | aufgehoben | GS 2022/043 |
-| § 3 Abs. 1, e) | 03.03.2021 | 01.08.2022 | aufgehoben | GS 2022/043 |
-| § 3 Abs. 1, f) | 03.03.2021 | 01.08.2022 | aufgehoben | GS 2022/043 |
-| § 3 Abs. 1a | 03.03.2021 | 01.08.2022 | eingefügt | GS 2022/043 |
-| § 3 Abs. 2, a) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 3 Abs. 2, a) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 3 Abs. 2, b) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 3 Abs. 2, b) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 3 Abs. 2, c) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 3 Abs. 2, c) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 3 Abs. 2, d) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 3 Abs. 2, d) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 3 Abs. 2a | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 3 Abs. 2a | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 3 Abs. 2a, • • • | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 3 Abs. 3 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 3 Abs. 3 | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 4 | 28.02.2011 | 01.08.2011 | Titel geändert | GS 31, 83 |
-| § 4 Abs. 1 | 28.02.2011 | 01.08.2011 | geändert | GS 31, 83 |
-| § 4 Abs. 1 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 5 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
-| § 5 | 05.09.2018 | 01.08.2019 | Titel geändert | GS 2019/041 |
-| § 5 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 5 Abs. 1 | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 5 Abs. 1a | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
-| § 5 Abs. 2 | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 5 Abs. 3 | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 5 Abs. 4 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 5 Abs. 4 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 5 Abs. 5 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 5 Abs. 5 | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 5 Abs. 6 | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 5 Abs. 6 | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 6 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
-| § 6 Abs. 1, a) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 6 Abs. 1, b) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 6 Abs. 1, c) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 6 Abs. 1, c) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 6 Abs. 1, d) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 6 Abs. 1, d) | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 6 Abs. 1, e) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 6 Abs. 1, e) | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 6 Abs. 1, f) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 6 Abs. 1, g) | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
-| § 6 Abs. 3 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 6a | 03.03.2021 | 01.08.2022 | eingefügt | GS 2022/043 |
-| § 7 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
-| § 7 Abs. 1 | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 7 Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 7 Abs. 4 | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
-| Titel 2. | 28.02.2011 | 01.08.2011 | geändert | GS 31, 83 |
-| § 8 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
-| § 8a | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 8a Abs. 1 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 8a Abs. 1, c) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 8a Abs. 2 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 9 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
-| § 9 | 20.03.2013 | 01.08.2013 | Titel geändert | GS 2013/044 |
-| § 9 Abs. 1 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 9 Abs. 1, b) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 9 Abs. 1, c) | 14.01.2009 | 01.02.2009 | geändert | GS 30, 265 |
-| § 9 Abs. 1, c) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 9 Abs. 1, d) | 14.01.2009 | 01.02.2009 | geändert | GS 30, 265 |
-| § 9 Abs. 1, d) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 9 Abs. 1, d) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 9 Abs. 1, e) | 14.01.2009 | 01.02.2009 | geändert | GS 30, 265 |
-| § 9 Abs. 1, e) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 9 Abs. 1, f) | 14.01.2009 | 01.02.2009 | geändert | GS 30, 265 |
-| § 9 Abs. 1, f) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 9 Abs. 1, f) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 9 Abs. 1, g) | 14.01.2009 | 01.02.2009 | geändert | GS 30, 265 |
-| § 9 Abs. 1, h) | 14.01.2009 | 01.02.2009 | geändert | GS 30, 265 |
-| § 9 Abs. 1, h) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 9 Abs. 1, i) | 14.01.2009 | 01.02.2009 | geändert | GS 30, 265 |
-| § 9 Abs. 1, i) | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 9 Abs. 1, j) | 14.01.2009 | 01.02.2009 | eingefügt | GS 30, 265 |
-| § 9 Abs. 1, k) | 14.01.2009 | 01.02.2009 | eingefügt | GS 30, 265 |
-| § 9 Abs. 1, k) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 9 Abs. 1, l) | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
-| § 9 Abs. 2 | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 9 Abs. 2 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 9 Abs. 3 | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
-| § 10 | 28.02.2011 | 01.08.2011 | aufgehoben | GS 31, 83 |
-| Titel 3. | 17.12.1991 | 01.08.1992 | aufgehoben | GS 23, 895 |
-| § 11 | 17.12.1991 | 01.08.1992 | aufgehoben | GS 23, 895 |
-| § 12 | 17.12.1991 | 01.08.1992 | aufgehoben | GS 23, 895 |
-| § 13 | 17.12.1991 | 01.08.1992 | aufgehoben | GS 23, 895 |
-| § 14 | 17.12.1991 | 01.08.1992 | aufgehoben | GS 23, 895 |
-| § 15 | 17.12.1991 | 01.08.1992 | aufgehoben | GS 23, 895 |
-| § 16 | 17.12.1991 | 01.08.1992 | aufgehoben | GS 23, 895 |
-| § 17 | 17.12.1991 | 01.08.1992 | aufgehoben | GS 23, 895 |
-| § 18 | 17.12.1991 | 01.08.1992 | aufgehoben | GS 23, 895 |
-| § 19 | 17.12.1991 | 01.08.1992 | aufgehoben | GS 23, 895 |
-| § 20 | 17.12.1991 | 01.08.1992 | aufgehoben | GS 23, 895 |
-| § 21 | 17.12.1991 | 01.08.1992 | aufgehoben | GS 23, 895 |
-| Titel 4. | 18.08.1999 | 01.08.2000 | geändert | GS 26, 405 |
-| § 22 | 28.02.2011 | 01.08.2011 | Titel geändert | GS 31, 83 |
-| § 22 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
-| § 22 Abs. 1 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 22 Abs. 1, a) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 22 Abs. 1, a), 1. | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 22 Abs. 1, a), 1. | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 22 Abs. 1, a), 2. | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 22 Abs. 1, a), 2. | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 22 Abs. 1, b) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 22 Abs. 1, b) | 01.06.2016 | 01.08.2016 | geändert | GS 2016/021 |
-| § 22 Abs. 1, c) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 22 Abs. 1, d) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 22 Abs. 1, e) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 22 Abs. 1, f) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 22 Abs. 1, f) | 01.06.2016 | 01.08.2016 | geändert | GS 2016/021 |
-| § 22 Abs. 1, g) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 22 Abs. 1, h) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 22 Abs. 1, h) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 22 Abs. 1, i) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 22 Abs. 1, ii) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 22 Abs. 1, ii) | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 22 Abs. 1, j) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 22 Abs. 1, k) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 22 Abs. 1, l) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 22 Abs. 1, n) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 22 Abs. 1, p) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 22 Abs. 1, q) | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
-| § 22 Abs. 1a | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 22 Abs. 1a | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 22 Abs. 1aa | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
-| § 22 Abs. 1b | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
-| § 22 Abs. 1b | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 22 Abs. 1b, a) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 22 Abs. 1b, b) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 22 Abs. 1b, c) | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
-| § 22 Abs. 1b, d) | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
-| § 22 Abs. 2 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 22 Abs. 2, a) | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 22 Abs. 2, a1) | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
-| § 22 Abs. 2, b) | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 22 Abs. 2, c) | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 22 Abs. 2, d) | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 22 Abs. 2, f) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 22 Abs. 2, g) | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 22 Abs. 2, h) | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 22 Abs. 2, k) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 22 Abs. 2, m) | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
-| § 22 Abs. 3 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 22 Abs. 3, a) | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 22 Abs. 3, b) | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 22 Abs. 3, c) | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 22 Abs. 3, d) | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
-| § 22 Abs. 3, e) | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
-| § 22 Abs. 3, f) | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
-| § 22 Abs. 3, g) | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
-| § 22 Abs. 3, h) | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
-| § 22 Abs. 3a | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
-| § 22 Abs. 4 | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
-| § 22 Abs. 5 | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
-| § 22 Abs. 5 | 07.12.2016 | 01.02.2017 | geändert | GS 2017/002 |
-| § 22a | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
-| § 22a Abs. 3 | 07.12.2016 | 01.02.2017 | geändert | GS 2017/002 |
-| § 23 | 28.02.2011 | 01.08.2011 | aufgehoben | GS 31, 83 |
-| § 23 | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 24 | 18.08.1999 | 01.08.2000 | Titel geändert | GS 26, 405 |
-| § 24 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 24 Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 24 Abs. 3 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 24 Abs. 3, a) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 24 Abs. 3, a) | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 24 Abs. 3, a) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 24 Abs. 3, b) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 24 Abs. 3, b) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 24 Abs. 3, c) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 24 Abs. 4 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 287 |
-| § 24 Abs. 4 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 24 Abs. 5 | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 25 | 28.02.2011 | 01.08.2011 | Titel geändert | GS 31, 83 |
-| § 25 Abs. 1 | 28.02.2011 | 01.08.2011 | geändert | GS 31, 83 |
-| § 26 | 18.08.1999 | 01.08.2000 | Titel geändert | GS 26, 405 |
-| § 26 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 287 |
-| § 26 Abs. 1 | 28.02.2011 | 01.08.2011 | geändert | GS 31, 83 |
-| § 26 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 26 Abs. 1 | 01.06.2016 | 01.08.2016 | geändert | GS 2016/021 |
-| § 26 Abs. 1 | 07.12.2016 | 01.02.2017 | geändert | GS 2017/002 |
-| § 26 Abs. 2 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 287 |
-| § 26 Abs. 2 | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 27 | 18.08.1999 | 01.08.2000 | Titel geändert | GS 26, 405 |
-| § 27 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 27 Abs. 2 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 287 |
-| § 27 Abs. 2 | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 27 Abs. 3 | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 27a | 28.02.2011 | 01.08.2011 | eingefügt | GS 31, 83 |
-| § 27a Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 27a Abs. 2 | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| Titel 5. | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 27b | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 27c | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 27d | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 27e | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 27f | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 27f Abs. 2, b) | 02.09.2015 | 01.01.2016 | geändert | GS 2015/048 |
-| § 27f Abs. 2, b) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 27f Abs. 2, b1) | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/048 |
-| § 27f Abs. 2, c) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 28 | 28.02.2011 | 01.08.2011 | eingefügt | GS 31, 83 |
-| § 28 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 28 Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 28 Abs. 2 | 01.06.2016 | 01.08.2016 | geändert | GS 2016/021 |
-| § 28 Abs. 2 | 05.09.2018 | 01.08.2019 | geändert | GS 2019/041 |
-| § 28 Abs. 3 | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/048 |
-| § 28a | 28.02.2011 | 01.08.2011 | eingefügt | GS 31, 83 |
-| § 28a | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 28b | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 28b | 20.03.2013 | 01.08.2013 | Titel geändert | GS 2013/044 |
-| § 29 | 13.07.2005 | 01.08.2005 | Titel geändert | GS 28, 405 |
-| § 29 | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 29a | 08.06.2006 | 01.08.2006 | totalrevidiert | GS 28, 719 |
-| § 29a | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
-| § 30 | 28.02.2011 | 01.08.2011 | Titel geändert | GS 31, 83 |
-| § 30 | 20.03.2013 | 01.08.2013 | Titel geändert | GS 2013/044 |
-| § 30 Abs. 1 | 28.02.2011 | 01.08.2011 | geändert | GS 31, 83 |
-| § 30 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 30 Abs. 1, a) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 30 Abs. 1, b) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 30 Abs. 1, b) | 03.03.2021 | 01.08.2022 | geändert | GS 2022/043 |
-| § 30 Abs. 2 | 28.02.2011 | 01.08.2011 | geändert | GS 31, 83 |
-| § 30 Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 30 Abs. 2, a) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 30 Abs. 2, b) | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 30 Abs. 3 | 17.03.2010 | 08.05.2010 | geändert | GS 30, 477 |
-| § 30 Abs. 3 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
-| § 30 Abs. 4 | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 30 Abs. 5 | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 30a | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 30b | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 30b <sup>bis</sup> | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/048 |
-| § 30b <sup>bis</sup> | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 30c | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
-| § 32 | 18.08.1999 | 01.08.2000 | Titel geändert | GS 26, 405 |
-| § 32 Abs. 1 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
-| § 32 Abs. 2 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
-| § 32 Abs. 3 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
-| § 32 Abs. 4 | 14.01.2009 | 01.02.2009 | eingefügt | GS 30, 265 |
-| § 32 Abs. 4 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
-| § 32 Abs. 5 | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
-| § 32 Abs. 6 | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/048 |
-| § 32 Abs. 6 | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 32 Abs. 7 | 01.06.2016 | 01.08.2016 | eingefügt | GS 2016/021 |
-| § 32 Abs. 7 | 05.09.2018 | 01.08.2019 | aufgehoben | GS 2019/041 |
-| § 32 Abs. 8 | 05.09.2018 | 01.08.2019 | eingefügt | GS 2019/041 |
+| Erlass | 10.09.2025 | 01.08.2026 | Erstfassung | GS 2026/009 |
 
 [^1]: BGS 412.11
 [^2]: BGS 414.11
@@ -1016,5 +471,3 @@ GS 22, 291
 [^4]: BGS 413.111
 [^5]: BGS 412.11
 [^6]: BGS 162.1
-[^7]: GS 20, 7
-[^8]: GS 22, 187
