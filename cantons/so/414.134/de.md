@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.134"
 title: "Verordnung über die Erteilung des Fachmittelschulausweises an kantonalen Fachmittelschulen"
 lang: "de"
-version: "2023-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.134/versions/5392/show_as_json"
+version: "2026-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.134/versions/5645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16336"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Erteilung des Fachmittelschulausweises an kantonalen Fachmi
 
 (Prüfungsverordnung für die Abschlussprüfungen der Fachmittelschule FMS)
 
-Vom 10.05.2004 (Stand 01.08.2023)
+Vom 10.05.2004 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -35,9 +35,21 @@ beschliesst
 
 <sup>1</sup> Die Abschlussprüfungen der Fachmittelschule finden am Ende des dritten Ausbildungsjahres vor den Sommerferien statt.
 
+###### § 2<sup>bis</sup>\* Anmeldepflicht
+
+<sup>1</sup> Der Schüler oder die Schülerin meldet sich bis spätestens Ende des ersten Semesters des Abschlussjahres zur Abschlussprüfung an.
+
+###### § 2<sup>ter</sup>\* Erhebung der Prüfungsgebühr
+
+<sup>1</sup> Der Schüler oder die Schülerin entrichtet nach der Anmeldung zur Abschlussprüfung die Prüfungsgebühr. Die Gebühr richtet sich nach dem Gebührentarif vom 8. März 2016[^2].
+
+<sup>2</sup> Bei Fernbleiben oder Prüfungsabbruch ohne wichtigen Grund besteht kein Anspruch auf Rückerstattung der Prüfungsgebühr; eine Anrechnung für eine spätere Prüfung ist ausgeschlossen.
+
+<sup>3</sup> Für die Wiederholung der Abschlussprüfung ist die Prüfungsgebühr erneut zu entrichten.
+
 ###### § 3 Zulassung
 
-<sup>1</sup> Zu den Prüfungen werden Schüler und Schülerinnen zugelassen, welche die Schule mindestens während des letzten Jahres besucht haben.
+<sup>1</sup> Zur Abschlussprüfung werden Schüler und Schülerinnen zugelassen, welche die Schule mindestens während des letzten Jahres besucht und die Prüfungsgebühr entrichtet haben.\*
 
 <sup>2</sup> Schüler und Schülerinnen, welche die Prüfung nicht bestanden haben, können diese einmal wiederholen, nachdem sie grundsätzlich den Unterricht des letzten Schuljahres noch einmal besucht haben. Über Dispensationen entscheidet die Schulleitung der Fachmittelschule.\*
 
@@ -97,7 +109,7 @@ beschliesst
 
 <sup>2</sup> Die Leitungen der Fachmittelschulen bestimmen jährlich in gegenseitiger Absprache dieselbe Prüfungsart in den Fächern der Berufsfelder Gesundheit und Soziale Arbeit. In diesen Berufsfeldern wird immer ein Fach mündlich und ein Fach schriftlich geprüft.\*
 
-<sup>3</sup> Während der Ausbildung in der Fachmittelschule erworbene Sprachdiplome können die Prüfung in der entsprechenden Sprache ganz oder teilweise ersetzen. Das Departement für Bildung und Kultur regelt die Einzelheiten.
+<sup>3</sup> Während der Ausbildung in der Fachmittelschule erworbene Sprachdiplome können die Prüfung in der entsprechenden Sprache ganz oder teilweise ersetzen. Das Departement regelt die Einzelheiten.\*
 
 ###### § 8 Information über das Prüfungsverfahren
 
@@ -183,17 +195,17 @@ beschliesst
 
 ###### § 20 Schulversuche
 
-<sup>1</sup> Im Rahmen von Schulversuchen kann in Absprache mit dem Departement für Bildung und Kultur von dieser Verordnung abgewichen werden.
+<sup>1</sup> Im Rahmen von Schulversuchen kann in Absprache mit dem Departement von dieser Verordnung abgewichen werden.\*
 
 ###### § 21 Rechtsmittel
 
-<sup>1</sup> Gegen Entscheide aufgrund dieser Verordnung kann innerhalb von zehn Tagen beim Departement für Bildung und Kultur Beschwerde eingereicht werden.\*
+<sup>1</sup> Gegen Entscheide aufgrund dieser Verordnung kann innerhalb von zehn Tagen beim Departement Beschwerde eingereicht werden.\*
 
 # 2. Übergangs- und Schlussbestimmungen
 
 ###### § 22 Aufhebung geltenden Rechts
 
-<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Diplommittelschule vom 13. Mai 1991[^2] ist aufgehoben. Vorbehalten bleibt Absatz 2.
+<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Diplommittelschule vom 13. Mai 1991[^3] ist aufgehoben. Vorbehalten bleibt Absatz 2.
 
 <sup>2</sup> Für die zweijährigen Diplommittelschulen gelten bis Ende des Schuljahrs 2004/2005 die bisherigen Rechtsgrundlagen.
 
@@ -272,12 +284,21 @@ GS 99, 116
 | 14.09.2021 | 01.08.2021 | § 23<sup>bis</sup> | eingefügt | GS 2021, 35 |
 | 30.05.2023 | 01.08.2023 | § 3 Abs. 3 | geändert | GS 2023, 19 |
 | 30.05.2023 | 01.08.2023 | § 5 Abs. 1, l) | geändert | GS 2023, 19 |
+| 10.03.2026 | 01.08.2026 | § 2<sup>bis</sup> | eingefügt | GS 2026, 8 |
+| 10.03.2026 | 01.08.2026 | § 2<sup>ter</sup> | eingefügt | GS 2026, 8 |
+| 10.03.2026 | 01.08.2026 | § 3 Abs. 1 | geändert | GS 2026, 8 |
+| 10.03.2026 | 01.08.2026 | § 7 Abs. 3 | geändert | GS 2026, 8 |
+| 10.03.2026 | 01.08.2026 | § 20 Abs. 1 | geändert | GS 2026, 8 |
+| 10.03.2026 | 01.08.2026 | § 21 Abs. 1 | geändert | GS 2026, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.05.2004 | 01.08.2004 | Erstfassung | GS 99, 116 |
+| § 2<sup>bis</sup> | 10.03.2026 | 01.08.2026 | eingefügt | GS 2026, 8 |
+| § 2<sup>ter</sup> | 10.03.2026 | 01.08.2026 | eingefügt | GS 2026, 8 |
+| § 3 Abs. 1 | 10.03.2026 | 01.08.2026 | geändert | GS 2026, 8 |
 | § 3 Abs. 2 | 12.05.2009 | 01.08.2009 | geändert | - |
 | § 3 Abs. 3 | 30.05.2023 | 01.08.2023 | geändert | GS 2023, 19 |
 | § 5 | 12.05.2009 | 01.08.2009 | totalrevidiert | - |
@@ -303,6 +324,7 @@ GS 99, 116
 | § 7 Abs. 1, c) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
 | § 7 Abs. 1, d) | 27.04.2021 | 01.08.2021 | eingefügt | GS 2021, 15 |
 | § 7 Abs. 2 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
+| § 7 Abs. 3 | 10.03.2026 | 01.08.2026 | geändert | GS 2026, 8 |
 | § 8 Abs. 2 | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
 | § 10 Abs. 1 | 12.05.2009 | 01.08.2009 | geändert | - |
 | § 11 Abs. 1 | 12.05.2009 | 01.08.2009 | geändert | - |
@@ -325,9 +347,12 @@ GS 99, 116
 | § 16 Abs. 1, c) | 27.04.2021 | 01.08.2021 | geändert | GS 2021, 15 |
 | § 16 Abs. 2 | 27.04.2021 | 01.08.2021 | eingefügt | GS 2021, 15 |
 | § 19 | 27.04.2021 | 01.08.2021 | aufgehoben | GS 2021, 15 |
+| § 20 Abs. 1 | 10.03.2026 | 01.08.2026 | geändert | GS 2026, 8 |
 | § 21 Abs. 1 | 13.01.2009 | 01.01.2009 | geändert | - |
+| § 21 Abs. 1 | 10.03.2026 | 01.08.2026 | geändert | GS 2026, 8 |
 | § 23 | 12.05.2009 | 01.08.2009 | aufgehoben | - |
 | § 23<sup>bis</sup> | 14.09.2021 | 01.08.2021 | eingefügt | GS 2021, 35 |
 
 [^1]: BGS 414.131.
-[^2]: GS 92, 107 (BGS 414.132).
+[^2]: BGS 615.11.
+[^3]: GS 92, 107 (BGS 414.132).
