@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.215"
 title: "Verordnung über die Berufsmaturität an den Berufsfachschulen"
 lang: "de"
-version: "2023-02-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.215/versions/2622/show_as_json"
+version: "2026-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.215/versions/3045/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18571"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Berufsmaturität an den Berufsfachschulen \*
 
 (BbM)
 
-vom 27.04.2015 (Stand 01.02.2023)
+vom 27.04.2015 (Stand 01.08.2026)
 
 # 1. Allgemeine Bestimmungen
 
@@ -153,11 +153,11 @@ vom 27.04.2015 (Stand 01.02.2023)
 
 ###### § 14 Aufnahmeverfahren
 
-<sup>1</sup> Wer während der beruflichen Grundbildung eine Durchschnittsnote von 5.0 in den schulischen Fächern aufweist und den Berufsmaturitätsunterricht im gleichen Berufsfeld wie die berufliche Grundbildung besuchen will, wird prüfungsfrei zur entsprechenden Ausrichtung BM 2 zugelassen. Mit Abschluss Kaufmann / Kauffrau EFZ genügt ein Durchschnitt von 4.7 für die prüfungsfreie Aufnahme zur BM 2 Wirtschaft und Dienstleistungen, Typ Wirtschaft. \*
+<sup>1</sup> Wer während der beruflichen Grundbildung eine Durchschnittsnote von 5.0 in den für das Qualifikationsverfahren relevanten schulischen Semesterzeugnisnoten oder eine Gesamtnote des eidgenössischen Fähigkeitszeugnisses von mindestens 5.0 aufweist, wird prüfungsfrei zur BM 2 zugelassen. Mit Abschluss Kaufmann / Kauffrau EFZ genügt ein Durchschnitt von 4.7 in den für das Qualifikationsverfahren relevanten Semesterzeugnisnoten oder der Gesamtnote des eidgenössischen Fähigkeitszeugnisses für die prüfungsfreie Aufnahme zur BM 2 Wirtschaft und Dienstleistungen, Typ Wirtschaft. \*
 
-<sup>2</sup> Alle übrigen Personen haben eine Aufnahmeprüfung der ausbildenden Schule zu bestehen, welche sich auf die Ausrichtung der Berufsmaturität bezieht. Genügende Vorleistungen können zur Dispensation von einzelnen Teilprüfungen führen. Die Schulen bieten Vorkurse und Beratung an.
+<sup>2</sup> Alle übrigen Personen müssen die Aufnahmeprüfung bestehen. Die Schulen bieten Vorkurse und Beratung an. \*
 
-<sup>3</sup> Das Amt bestimmt die für die Durchschnittsnote massgebenden Fächer, die massgebenden Berufsfelder zur entsprechenden Ausrichtung der Berufsmaturität, die Fächer der Aufnahmeprüfungen und die anrechenbaren Vorleistungen. \*
+<sup>3</sup> Das Amt bestimmt die für die Durchschnittsnote gemäss Abs. 1 massgebenden Semesterzeugnisnoten und die Fächer der Aufnahmeprüfung gemäss Abs. 2. \*
 
 <sup>4</sup> Die Aufnahme erfolgt definitiv.
 
@@ -171,7 +171,11 @@ vom 27.04.2015 (Stand 01.02.2023)
 
 ###### § 16 Organisation der Berufsmaturitätsprüfung
 
-<sup>1</sup> Die Berufsmaturitätsprüfung wird von der Schulleitung organisiert und in der Regel von den Lehrpersonen abgenommen, welche die Kandidatinnen und Kandidaten in den Prüfungsfächern unterrichtet haben.
+<sup>1</sup> Die Berufsmaturitätsschulen bezeichnen je eine Prüfungskoordinatorin oder einen Prüfungskoordinator. \*
+
+<sup>2</sup> Die Berufsmaturitätsprüfung wird von den Prüfungskoordinatorinnen und Prüfungskoordinatoren der Berufsmaturitätsschulen organisiert und in der Regel von den Lehrpersonen abgenommen, welche die Kandidatinnen und Kandidaten in den Prüfungsfächern unterrichtet haben. \*
+
+<sup>3</sup> Wird eine Ausrichtung der Berufsmaturität an mehr als einer Schule im Kanton angeboten, werden die schriftlichen Abschlussprüfungen gemeinsam erstellt und zum gleichen Zeitpunkt durchgeführt. Verantwortlich sind die Prüfungskoordinatorinnen und Prüfungskoordinatoren. \*
 
 ###### § 17 Prüfungsfächer, -stoff und -modalitäten
 
@@ -179,7 +183,7 @@ vom 27.04.2015 (Stand 01.02.2023)
 
 ###### § 18 Hilfsmittel
 
-<sup>1</sup> Die Schulleitung bezeichnet die erlaubten Hilfsmittel.
+<sup>1</sup> Die Prüfungskoordinatorinnen und Prüfungskoordinatoren bezeichnen die erlaubten Hilfsmittel. \*
 
 ###### § 19 Bestehen der Prüfung
 
@@ -240,7 +244,14 @@ vom 27.04.2015 (Stand 01.02.2023)
 | § 11 Abs. 3 | 24.05.2022 | 01.02.2023 | geändert | 22/2022 |
 | § 11a | 24.05.2022 | 01.02.2023 | eingefügt | 22/2022 |
 | § 14 Abs. 1 | 21.12.2021 | 01.01.2022 | geändert | 51/2021 |
+| § 14 Abs. 1 | 22.09.2026 | 01.08.2026 | geändert | 39/2026 |
+| § 14 Abs. 2 | 22.09.2026 | 01.08.2026 | geändert | 39/2026 |
 | § 14 Abs. 3 | 24.05.2022 | 01.02.2023 | geändert | 22/2022 |
+| § 14 Abs. 3 | 22.09.2026 | 01.08.2026 | geändert | 39/2026 |
+| § 16 Abs. 1 | 22.09.2026 | 01.08.2026 | geändert | 39/2026 |
+| § 16 Abs. 2 | 22.09.2026 | 01.08.2026 | eingefügt | 39/2026 |
+| § 16 Abs. 3 | 22.09.2026 | 01.08.2026 | eingefügt | 39/2026 |
+| § 18 Abs. 1 | 22.09.2026 | 01.08.2026 | geändert | 39/2026 |
 | Titel 5. | 21.12.2021 | 01.01.2022 | aufgehoben | 51/2021 |
 | § 23 | 21.12.2021 | 01.01.2022 | aufgehoben | 51/2021 |
 
