@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/51/9"
 title: "Schulordnung Bildungszentrum Gesundheit und Soziales"
 lang: "de"
-version: "2022-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/9/versions/2646/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/9/versions/2647/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33998"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Schulordnung Bildungszentrum Gesundheit und Soziales
 
 (Schulordnung BZGS, SOBZGS)
 
-Vom 30.05.2022 (Stand 01.08.2022)
+Vom 30.05.2022 (Stand 01.08.2026)
 
 Die Aufsichtskommission,
 
-gestützt auf Artikel 8 der Schulorganisationsverordnung[^1] und Artikel 3 Absatz 1 der Bildungsangebotsverordnung (BAV)[^2],
+gestützt auf Artikel 8 und 12 der Schulorganisationsverordnung[^1] sowie Artikel 2 der Bildungsangebotsverordnung (BAV)[^2], \*
 
 erlässt:
 
@@ -35,7 +35,7 @@ erlässt:
 
 ###### Art. 2 Konvent der Lehrpersonen
 
-<sup>1</sup> Mindestens einmal im Jahr findet ein Konvent aller Lehrpersonen statt.
+<sup>1</sup> Mindestens einmal im Jahr findet auf Einladung der Schulleitung hin ein Konvent aller Lehrpersonen statt. \*
 
 <sup>2</sup> Die Schulleitung kann die weiteren Mitarbeitenden oder eine Vertretung der Lernenden zum Konvent einladen. Ihnen kommt beratende Stimme zu.
 
@@ -47,9 +47,9 @@ erlässt:
 
 ###### Art. 4 Disziplinarrecht
 
-<sup>1</sup> Die Schulleitung erlässt Verhaltensregeln für die Lernenden bezüglich Absenzen, Disziplin und dem in betrieblichen Belangen geforderten Verhalten.
+<sup>1</sup> Die Schulleitung erlässt für Studierende und Lernende, die schuldhaft zu Beanstandungen Anlass geben, eine Disziplinarordnung, worin unter anderem das Absenzenwesen sowie die weitergehenden Massnahmen nach Artikel 45 Absatz 2 des Bildungsgesetzes[^3], wie Arbeit im Dienst der Schule, vorübergehender Ausschluss vom Unterricht und ähnliche Massnahmen, geregelt sind. \*
 
-<sup>2</sup> Für Lernende in Bildungsgängen der dualen Berufsbildung kann die Schulleitung für disziplinarische Verstösse, namentlich für unentschuldigte Absenzen, Bussen vorsehen. Die Bussen betragen maximal 100 Franken pro Fall.
+<sup>2</sup> Für Lernende in Bildungsgängen der dualen Berufsbildung kann die Schulleitung für disziplinarische Verstösse, namentlich für unentschuldigte Absenzen, Bussen gemäss Artikel 12 der Schulorganisationsverordnung vorsehen. Die Bussen betragen maximal 100 Franken pro Fall. Die weiteren Details regelt die Schulleitung in der Disziplinarordnung. \*
 
 <sup>3</sup> Die Disziplinarordnung untersteht der Genehmigung durch die Aufsichtskommission.
 
@@ -61,13 +61,13 @@ erlässt:
 
 <sup>3</sup> Die Schulleitung kann diese Ansätze in Härtefällen reduzieren.
 
-###### Art. 6 Erstattung der Kosten für Material und Lehrmittel
+###### Art. 6 Kostenbeteiligung gemäss Artikel 11 des Bildungsgesetzes \*
 
-<sup>1</sup> Für Fotokopien, Schulmaterial und digitalen Support wird den Lernenden jährlich eine von der Schulleitung festgelegte kostendeckende Pauschale in Rechnung gestellt.
+<sup>1</sup> Die Schulleitung ist die zuständige Behörde im Sinne von Artikel 11 Absätze 3 und 4 des Bildungsgesetzes. \*
 
-<sup>2</sup> Die Kosten für die Lehrmittel werden den Lernenden nach Aufwand in Rechnung gestellt.
+<sup>2</sup> Die Erstattung der Kosten nach Artikel 11 Absatz 3 des Bildungsgesetzes für die Studierenden und Lernenden kann nach Aufwand oder durch eine Pauschale erfolgen, welche die Schulleitung festlegt. \*
 
-<sup>3</sup> Die Schulleitung entscheidet über Härtefälle gemäss Artikel 11 Absatz 4 des Bildungsgesetzes[^3].
+<sup>3</sup> … \*
 
 # 3. Bildungsgänge der beruflichen Grundbildung
 
@@ -167,12 +167,28 @@ SBE 2022 22
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 30.05.2022 | 01.08.2022 | Erlass | Erstfassung | SBE 2022 22 |
+| 18.05.2026 | 01.08.2026 | Ingress | geändert | SBE 2026 21 |
+| 18.05.2026 | 01.08.2026 | Art. 2 Abs. 1 | geändert | SBE 2026 21 |
+| 18.05.2026 | 01.08.2026 | Art. 4 Abs. 1 | geändert | SBE 2026 21 |
+| 18.05.2026 | 01.08.2026 | Art. 4 Abs. 2 | geändert | SBE 2026 21 |
+| 18.05.2026 | 01.08.2026 | Art. 6 | Sachüberschrift geänd. | SBE 2026 21 |
+| 18.05.2026 | 01.08.2026 | Art. 6 Abs. 1 | geändert | SBE 2026 21 |
+| 18.05.2026 | 01.08.2026 | Art. 6 Abs. 2 | geändert | SBE 2026 21 |
+| 18.05.2026 | 01.08.2026 | Art. 6 Abs. 3 | aufgehoben | SBE 2026 21 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.05.2022 | 01.08.2022 | Erstfassung | SBE 2022 22 |
+| Ingress | 18.05.2026 | 01.08.2026 | geändert | SBE 2026 21 |
+| Art. 2 Abs. 1 | 18.05.2026 | 01.08.2026 | geändert | SBE 2026 21 |
+| Art. 4 Abs. 1 | 18.05.2026 | 01.08.2026 | geändert | SBE 2026 21 |
+| Art. 4 Abs. 2 | 18.05.2026 | 01.08.2026 | geändert | SBE 2026 21 |
+| Art. 6 | 18.05.2026 | 01.08.2026 | Sachüberschrift geänd. | SBE 2026 21 |
+| Art. 6 Abs. 1 | 18.05.2026 | 01.08.2026 | geändert | SBE 2026 21 |
+| Art. 6 Abs. 2 | 18.05.2026 | 01.08.2026 | geändert | SBE 2026 21 |
+| Art. 6 Abs. 3 | 18.05.2026 | 01.08.2026 | aufgehoben | SBE 2026 21 |
 
 [^1]: GS IV B/1/4
 [^2]: GS IV B/1/5
