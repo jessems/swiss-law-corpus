@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/151"
 title: "Ordinanza del DFI del 16 dicembre 2016 concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA)"
 short: "OAOVA"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-151-20260101-it-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20260801/it/xml/fedlex-data-admin-ch-eli-cc-2017-151-20260801-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente i livelli massimi per i residui di antiparassit
 
 (OAOVA)
 
-del 16 dicembre 2016 (Stato 1° gennaio 2026)
+del 16 dicembre 2016 (Stato 1° agosto 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -187,6 +187,10 @@ Le derrate alimentari contenenti le sostanze attive per le quali la modifica del
 
 Le derrate alimentari contenenti le sostanze attive per le quali la modifica del 26 novembre 2025 stabilisce un livello massimo inferiore possono ancora essere importate e fabbricate con il livello massimo secondo il diritto anteriore fino al 30 giugno 2026 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
 
+###### Art. 13j[^27] Disposizione transitoria della modifica del 24 giugno 2026
+
+Le derrate alimentari contenenti le sostanze attive per le quali la modifica del 24 giugno 2026 stabilisce un livello massimo inferiore possono ancora essere importate e fabbricate con il livello massimo secondo il diritto anteriore fino al 31 gennaio 2027 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
+
 ###### Art. 14 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
@@ -199,7 +203,7 @@ Allegato 1
 
 ## 1 Nota esplicativa
 
-Si applica la lista dei prodotti di origine vegetale e animale di cui all’allegato I, parte A e parte B, del regolamento (CE) n. 396/2005<sup>[^27]</sup>. I prodotti non elencati in tale lista sono elencati nella tabella del presente allegato.
+Si applica la lista dei prodotti di origine vegetale e animale di cui all’allegato I, parte A e parte B, del regolamento (CE) n. 396/2005[^28]. I prodotti non elencati in tale lista sono elencati nella tabella del presente allegato.
 
 ## 2 Nota esplicativa sull’allegato I del regolamento (CE) n. 396/2005
 
@@ -221,7 +225,7 @@ Allegato 2
 
 (art. 3 cpv. 3 e 5, 8 cpv. 1 lett. a e 3 lett. c)
 
-# Livelli massimi consentiti per i residui di antiparassitari[^28]
+# Livelli massimi consentiti per i residui di antiparassitari[^29]
 
 Allegato 3
 
@@ -427,5 +431,6 @@ In questa tabella sono elencate combinazioni di sostanza attiva e prodotto per l
 [^24]: Introdotto dalla cifra I dell’O dell’USAV del 13 nov. 2024 (RU 2024 754). Abrogato dalla cifra I dell’O dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 806).
 [^25]: Introdotto dalla cifra I dell’O dell’USAV del 2 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 388).
 [^26]: Introdotto dalla cifra I dell’O dell’USAV del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 806).
-[^27]: Regolamento (CE) n. 396/2005 del Parlamento europeo e del Consiglio, del 23 febbraio 2005, concernente i livelli massimi di residui di antiparassitari nei o sui prodotti alimentari e mangimi di origine vegetale e animale e che modifica la direttiva 91/414/CEE del Consiglio, GU L 70 del 16.3.2005, pag. 1, modificato da ultimo dal regolamento (UE) n. 2018/1049; GU L 189 del 26.07.2018, pag. 9.
-[^28]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/806 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^27]: Introdotto dalla cifra I dell’O dell’USAV del 24 giu. 2026, in vigore dal 1° ago. 2026 (RU 2026 368).
+[^28]: Regolamento (CE) n. 396/2005 del Parlamento europeo e del Consiglio, del 23 febbraio 2005, concernente i livelli massimi di residui di antiparassitari nei o sui prodotti alimentari e mangimi di origine vegetale e animale e che modifica la direttiva 91/414/CEE del Consiglio, GU L 70 del 16.3.2005, pag. 1; modificato da ultimo dal regolamento (UE) 2024/3196, GU L, 2024/3196, 19.12.2024.
+[^29]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/368 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
