@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "fr"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254749/fr"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261347/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles à journée continue (OEC)
-du 28.05.2008 (état au 01.08.2025)
+du 28.05.2008 (état au 01.08.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14d, alinéa 5,14e, alinéa 2,14f, alinéa 3,14h, alinéa 3, 17, alinéa
@@ -142,8 +142,8 @@ décompte
 Art. 8 Coûts de traitements normatifs
 1
 Les coûts de traitements normatifs par heure et par enfant se montent à
-a * 11,14 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
-b * 5,57 francs pour les modules d’école à journée continue dont le niveau
+a * 11,22 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+b * 5,61 francs pour les modules d’école à journée continue dont le niveau
 d’exigences pédagogiques est peu élevé.
 2
 Les coûts de traitements normatifs par heure de prise en charge d’enfants nécessitant des mesures pédagogiques particulières ou un encadrement particulier peuvent atteindre jusqu’à une fois et demi le tarif mentionné à l’alinéa 1,
@@ -171,7 +171,7 @@ avant le début de l’année scolaire. *
 
 Elles annoncent à l’OECO le nombre d’heures de prise en charge effectuées
 et les coûts de traitements normatifs selon l’article 8, alinéa 1, au plus tard
-deux mois après la fin de l’année scolaire.
+deux mois après la fin de l’année scolaire. *
 3
 
 Dans le calcul du montant admis à la compensation des charges, les émoluments versés à la commune par les parents au titre de la prise en charge sont
@@ -228,13 +228,11 @@ c * les contributions d’entretien reçues pour autant qu’elles soient imposa
 conformément à la législation cantonale sur les impôts;
 d
 cinq pour cent de la fortune nette (fortune brute moins les dettes);
-e
-le bénéfice commercial imposable figurant dans la déclaration d’impôt
-(moyenne des trois dernières années);
+e * le bénéfice commercial (moyenne des trois dernières années);
 f * les revenus bruts de la fortune mobilière et de la fortune immobilière;
 g * les autres revenus imposables.
 2
-Le revenu déterminant est calculé en prenant en compte la situation financière de l’année précédente.
+Le revenu déterminant est calculé en prenant en compte la situation financière de l’année précédente. *
 3
 
 Pour autant que les parents en fassent la demande et que l'ensemble des justificatifs requis aient été remis, l'année en cours sert de base pour le calcul à
@@ -249,8 +247,7 @@ a * les contributions d’entretien versées à des conjoints divorcés ou à de
 conjoints séparés judiciairement ou de fait,
 b * les contributions d’entretien versées à un des membres du couple vivant
 séparément pour les enfants placés sous sa garde,
-c * les intérêts de la dette et les frais d'obtention du revenu pris en compte
-fiscalement.
+c * les intérêts de la dette, les frais d’administration de titres et les frais immobiliers pour autant qu'ils soient déductibles en vertu de la législation cantonale sur les impôts.
 
 432.211.2
 
@@ -285,19 +282,19 @@ la déduction pour enfant prévue à l’article 40, alinéas 3 et 4 de la loi d
 2000 sur les impôts (LI)2) est admise.
 Art. 15 * Tarif
 1
-Le tarif minimal pouvant être facturé se monte à 0,83 franc par heure de prise
+Le tarif minimal pouvant être facturé se monte à 0,84 franc par heure de prise
 en charge. *
 2
 
 Le tarif maximal pouvant être facturé par heure de prise en charge se monte
 
 à
-a * 13,05 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
-b * 6,52 francs pour les modules d’école à journée continue dont le niveau
+a * 13,14 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+b * 6,57 francs pour les modules d’école à journée continue dont le niveau
 d’exigences pédagogiques est peu élevé.
 3
-Le tarif minimal est facturé jusqu’à un revenu déterminant de 43'000 francs; le
-tarif maximal est facturé à partir d’un revenu déterminant de 160'000 francs. *
+Le tarif minimal est facturé jusqu’à un revenu déterminant de 49'000 francs; le
+tarif maximal est facturé à partir d’un revenu déterminant de 170'000 francs. *
 4
 
 Le tarif par heure de prise en charge est fixé de manière linéaire entre le tarif
@@ -883,6 +880,14 @@ Décision
 17.01.2025
 17.01.2025
 17.01.2025
+17.09.2025
+17.09.2025
+17.09.2025
+17.09.2025
+17.09.2025
+17.09.2025
+17.09.2025
+30.01.2026
 
 432.211.2
 Entrée en vigueur
@@ -922,6 +927,14 @@ Entrée en vigueur
 01.08.2025
 01.08.2025
 01.08.2025
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
 
 Elément
 
@@ -965,6 +978,14 @@ Art. 8 al. 1, b
 Art. 15 al. 1
 Art. 15 al. 2, a
 Art. 15 al. 2, b
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 12 al. 1, b
+Art. 12 al. 1, e
+Art. 12 al. 2
+Art. 12 al. 4, c
+Art. 15 al. 3
+Art. 8 al. 1, a
 
 modifié
 modifié
@@ -992,6 +1013,14 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1039,10 +1068,53 @@ modifié
 25-011
 25-011
 25-011
+25-075
+25-075
+25-075
+25-075
+25-075
+25-075
+25-075
+26-015
 
 432.211.2
+Décision
+30.01.2026
+30.01.2026
+30.01.2026
+30.01.2026
 
 12
+Entrée en vigueur
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 8 al. 1, b
+Art. 15 al. 1
+Art. 15 al. 2, a
+Art. 15 al. 2, b
+
+modifié
+modifié
+modifié
+modifié
+
+26-015
+26-015
+26-015
+26-015
+
+13
+
+432.211.2
 
 Tableau des modifications par disposition
 Elément
@@ -1062,6 +1134,8 @@ Art. 8 al. 1, a
 Art. 8 al. 1, a
 Art. 8 al. 1, a
 Art. 8 al. 1, a
+Art. 8 al. 1, a
+Art. 8 al. 1, b
 Art. 8 al. 1, b
 Art. 8 al. 1, b
 Art. 8 al. 1, b
@@ -1079,17 +1153,15 @@ Art. 8 al. 3
 Art. 8 al. 4
 Art. 9 al. 1
 Art. 9 al. 1
+Art. 9 al. 1
+Art. 9 al. 2
 Art. 9 al. 3
 Art. 9 al. 4
 Art. 11 al. 3
 Art. 12
 Art. 12 al. 1, a
 Art. 12 al. 1, b
-Art. 12 al. 1, c
-Art. 12 al. 1, f
-Art. 12 al. 1, g
-Art. 12 al. 3
-Art. 12 al. 3
+Art. 12 al. 1, b
 
 28.05.2008
 22.04.2009
@@ -1104,6 +1176,7 @@ Art. 12 al. 3
 25.01.2023
 25.01.2024
 17.01.2025
+30.01.2026
 22.04.2009
 18.01.2012
 20.02.2014
@@ -1116,22 +1189,21 @@ Art. 12 al. 3
 25.01.2023
 25.01.2024
 17.01.2025
+30.01.2026
 18.01.2012
 18.01.2012
 29.01.2020
 18.01.2012
 29.01.2020
+17.09.2025
+17.09.2025
 18.01.2012
 29.01.2020
 18.01.2012
 18.01.2012
 24.11.2021
 15.11.2023
-24.11.2021
-24.11.2021
-24.11.2021
-13.02.2019
-24.11.2021
+17.09.2025
 
 Entrée en vigueur
 01.08.2008
@@ -1147,6 +1219,7 @@ Entrée en vigueur
 01.08.2023
 01.08.2024
 01.08.2025
+01.08.2026
 01.08.2009
 01.08.2012
 01.08.2014
@@ -1159,22 +1232,21 @@ Entrée en vigueur
 01.08.2023
 01.08.2024
 01.08.2025
+01.08.2026
 01.08.2012
 01.08.2012
 01.03.2020
 01.08.2012
 01.03.2020
+01.08.2026
+01.08.2026
 01.08.2012
 01.03.2020
 01.08.2012
 01.08.2012
 01.01.2022
 01.01.2024
-01.01.2022
-01.01.2022
-01.01.2022
-01.04.2019
-01.01.2022
+01.08.2026
 
 Modification
 
@@ -1210,15 +1282,15 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 introduit
 modifié
 modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 
@@ -1235,6 +1307,7 @@ modifié
 23-008
 24-006
 25-011
+26-015
 09-48
 12-20
 14-30
@@ -1247,36 +1320,43 @@ modifié
 23-008
 24-006
 25-011
+26-015
 12-20
 12-20
 20-015
 12-20
 20-015
+25-075
+25-075
 12-20
 20-015
 12-20
 12-20
 21-123
 23-077
-21-123
-21-123
-21-123
-19-009
-21-123
-
-13
+25-075
 
 432.211.2
+
+14
 
 Elément
 
 Décision
 
+Art. 12 al. 1, c
+Art. 12 al. 1, e
+Art. 12 al. 1, f
+Art. 12 al. 1, g
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 12 al. 3
 Art. 12 al. 3, a
 Art. 12 al. 3, b
 Art. 12 al. 4
 Art. 12 al. 4, a
 Art. 12 al. 4, b
+Art. 12 al. 4, c
 Art. 12 al. 4, c
 Art. 12 al. 5
 Art. 14
@@ -1308,21 +1388,21 @@ Art. 14 al. 1, d
 Art. 14 al. 1, d
 Art. 15
 Art. 15 al. 1
-Art. 15 al. 1
-Art. 15 al. 1
-Art. 15 al. 1
-Art. 15 al. 1
-Art. 15 al. 1
-Art. 15 al. 1
-Art. 15 al. 1
-Art. 15 al. 1
 
 24.11.2021
+17.09.2025
+24.11.2021
+24.11.2021
+17.09.2025
+13.02.2019
 24.11.2021
 24.11.2021
 24.11.2021
 24.11.2021
 24.11.2021
+24.11.2021
+24.11.2021
+17.09.2025
 24.11.2021
 18.01.2012
 03.09.2008
@@ -1353,22 +1433,22 @@ Art. 15 al. 1
 13.02.2019
 18.01.2012
 20.02.2014
-29.01.2016
-06.02.2017
-30.01.2018
-08.02.2019
-03.03.2020
-25.01.2023
-25.01.2024
-17.01.2025
 
 Entrée en vigueur
 01.01.2022
+01.08.2026
+01.01.2022
+01.01.2022
+01.08.2026
+01.04.2019
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2022
+01.01.2022
+01.08.2026
 01.01.2022
 01.08.2012
 01.08.2008
@@ -1399,25 +1479,25 @@ Entrée en vigueur
 01.04.2019
 01.08.2012
 01.08.2014
-01.08.2016
-01.08.2017
-01.08.2018
-01.08.2019
-01.08.2020
-01.08.2023
-01.08.2024
-01.08.2025
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 introduit
 introduit
 modifié
 introduit
 introduit
 introduit
+modifié
 modifié
 titre modifié
 modifié
@@ -1448,21 +1528,21 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 21-123
+25-075
+21-123
+21-123
+25-075
+19-009
 21-123
 21-123
 21-123
 21-123
 21-123
+21-123
+21-123
+25-075
 21-123
 12-20
 08-98
@@ -1493,23 +1573,25 @@ modifié
 19-009
 12-20
 14-30
-16-015
-17-016
-18-022
-19-008
-20-042
-23-008
-24-006
-25-011
+
+15
 
 432.211.2
-
-14
 
 Elément
 
 Décision
 
+Art. 15 al. 1
+Art. 15 al. 1
+Art. 15 al. 1
+Art. 15 al. 1
+Art. 15 al. 1
+Art. 15 al. 1
+Art. 15 al. 1
+Art. 15 al. 1
+Art. 15 al. 1
+Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, a
@@ -1532,6 +1614,8 @@ Art. 15 al. 2, b
 Art. 15 al. 2, b
 Art. 15 al. 2, b
 Art. 15 al. 2, b
+Art. 15 al. 2, b
+Art. 15 al. 3
 Art. 15 al. 3
 Art. 15 al. 3
 Art. 15 al. 3
@@ -1542,11 +1626,16 @@ Art. 18 al. 1
 Titre T1
 Art. T1-1
 Titre T2
-Art. T2-1
-Titre T3
-Art. T3-1
-Annexe 1
 
+29.01.2016
+06.02.2017
+30.01.2018
+08.02.2019
+03.03.2020
+25.01.2023
+25.01.2024
+17.01.2025
+30.01.2026
 22.04.2009
 20.02.2014
 29.01.2016
@@ -1558,6 +1647,7 @@ Annexe 1
 25.01.2023
 25.01.2024
 17.01.2025
+30.01.2026
 22.04.2009
 20.02.2014
 29.01.2016
@@ -1569,22 +1659,29 @@ Annexe 1
 25.01.2023
 25.01.2024
 17.01.2025
+30.01.2026
 20.02.2014
 29.01.2016
 06.02.2017
 30.01.2018
 13.02.2019
+17.09.2025
 29.01.2020
 18.01.2012
 13.02.2019
 13.02.2019
 23.02.2022
-23.02.2022
-15.11.2023
-15.11.2023
-18.01.2012
 
 Entrée en vigueur
+01.08.2016
+01.08.2017
+01.08.2018
+01.08.2019
+01.08.2020
+01.08.2023
+01.08.2024
+01.08.2025
+01.08.2026
 01.08.2009
 01.08.2014
 01.08.2016
@@ -1596,6 +1693,7 @@ Entrée en vigueur
 01.08.2023
 01.08.2024
 01.08.2025
+01.08.2026
 01.08.2009
 01.08.2014
 01.08.2016
@@ -1607,20 +1705,18 @@ Entrée en vigueur
 01.08.2023
 01.08.2024
 01.08.2025
+01.08.2026
 01.08.2014
 01.08.2016
 01.08.2017
 01.08.2018
 01.04.2019
+01.08.2026
 01.03.2020
 01.08.2012
 01.04.2019
 01.04.2019
 01.01.2022
-01.01.2022
-01.01.2024
-01.01.2024
-01.08.2012
 
 Modification
 
@@ -1655,14 +1751,31 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
-Contenu modifié
 
+16-015
+17-016
+18-022
+19-008
+20-042
+23-008
+24-006
+25-011
+26-015
 09-48
 14-30
 16-015
@@ -1674,6 +1787,7 @@ Contenu modifié
 23-008
 24-006
 25-011
+26-015
 09-48
 14-30
 16-015
@@ -1685,16 +1799,52 @@ Contenu modifié
 23-008
 24-006
 25-011
+26-015
 14-30
 16-015
 17-016
 18-022
 19-009
+25-075
 20-015
 12-20
 19-009
 19-009
 22-015
+
+432.211.2
+
+16
+
+Elément
+
+Décision
+
+Art. T2-1
+Titre T3
+Art. T3-1
+Annexe 1
+
+23.02.2022
+15.11.2023
+15.11.2023
+18.01.2012
+
+Entrée en vigueur
+01.01.2022
+01.01.2024
+01.01.2024
+01.08.2012
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+introduit
+Contenu modifié
+
 22-015
 23-077
 23-077
