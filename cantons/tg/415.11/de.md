@@ -3,430 +3,228 @@ jurisdiction: "TG"
 number: "415.11"
 title: "Sportförderungs- und Sportfondsverordnung"
 lang: "de"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253118/de"
+version: "2026-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/415.11/versions/3032/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17675"
-format: "pdf"
+format: "lexwork"
 ---
 
 415.11
 
-Sportförderungs- und Sportfondsverordnung * (SSV)
-vom 15. Mai 2012 (Stand 1. Juni 2025)
+Sportförderungs- und Sportfondsverordnung \*
 
-1. Grundsätze
-§ 1
-Fördergrundsätze
-1 Der Kanton fördert insbesondere nicht gewinnorientierte Sport- und Bewegungsangebote von Verbänden, Vereinen und Institutionen. Priorisiert werden thurgauische
-Organisationen und ihre Mitglieder. *
-2 Er fördert vereinsunabhängige Sport- und Bewegungsangebote, wenn sie eine
-grosse Breitenwirkung erzielen, sowie Angebote für ältere Menschen und Menschen
-mit Behinderungen.
-3 Besonderes Gewicht wird auf die Regelmässigkeit der sportlichen Aktivitäten gelegt. *
-§ 2
-Fördermittel
-1 Förderung erfolgt durch Bereitstellen und Vermitteln von Wissen und durch die
-Gewährung von Beiträgen.
+(SSV)
 
-2. Sportfonds
-§ 3*
+vom 15.05.2012 (Stand 01.08.2026)
 
-…
+# 1. Grundsätze
 
-§ 4
-Förderbeiträge *
-1 Beiträge aus dem Sportfonds an sport- und bewegungsfördernde Vorhaben werden
-insbesondere ausgerichtet als: *
-1. * Erfolgsbeiträge für die Teilnahme an einer internationalen Meisterschaft und
-im Elitemannschaftssport für Meistertitel, Cupsiege sowie Aufstiege in die
-beiden höchsten Ligen
-2. * Projektbeiträge zur Förderung von Leistungssportlerinnen und Leistungssportlern nach Massgabe der Bedeutung des Projekts, der Qualifikation der Trainerinnen und Trainer sowie der Anzahl Swiss Olympic Cards
-3. * Beiträge für Grossanlässe nach Massgabe ihrer Bedeutung, Grösse und Dauer
-sowie ihres Aufwandes
+###### § 1 Fördergrundsätze
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Der Kanton fördert insbesondere nicht gewinnorientierte Sport- und Bewegungsangebote von Verbänden, Vereinen und Institutionen. Priorisiert werden thurgauische Organisationen und ihre Mitglieder. \*
 
-1
+<sup>2</sup> Er fördert vereinsunabhängige Sport- und Bewegungsangebote, wenn sie eine grosse Breitenwirkung erzielen, sowie Angebote für ältere Menschen und Menschen mit Behinderungen.
 
-415.11
-4. *
-5. *
-6. *
-7. *
-2 … *
+<sup>3</sup> Besonderes Gewicht wird auf die Regelmässigkeit der sportlichen Aktivitäten gelegt. \*
 
-SSV
+###### § 2 Fördermittel
 
-Beiträge an grössere Materialanschaffungen
-Beiträge an Bauten und Anlagen nach Massgabe ihrer überregionalen Bedeutung gemäss kantonalem Richtplan und kantonalem Sportanlagenkonzept
-(KASAK)
-zusätzliche Förderung von Vereinen mit nationalen Kaderathletinnen und Kaderathleten sowie mit Mannschaften aus den beiden höchsten Ligen
-…
+<sup>1</sup> Förderung erfolgt durch Bereitstellen und Vermitteln von Wissen und durch die Gewährung von Beiträgen.
 
-§ 5
-Verbandsbeiträge
-1 Den kantonalen Sportverbänden werden jährlich Beiträge ausgerichtet. Sie betragen gesamthaft in der Regel einen Drittel des Jahresanteils des Sportfonds. *
-2 In Ausnahmefällen können Beiträge an Regionalverbände gewährt werden. *
-3 Die Verbandsbeiträge sind für den Trainings- und Wettkampfbetrieb, für Aus- und
-Weiterbildungen und Materialanschaffungen zu verwenden. *
-4 Sie werden jährlich festgesetzt. Massgebend sind folgende Kriterien: *
-1.
-Bedeutung der Sportart für den Kanton
-2.
-Einstufung der Sportart bei Swiss Olympic
-3.
-Anzahl der zugehörigen Vereine
-4.
-Höhe der Auszahlungen von Jugend und Sport (J+S)
-§ 5a *
-Finanzierungsgrundsätze
-1 Für die Gewährung von Beiträgen müssen angemessene Eigenleistungen erbracht
-und Bemühungen zur Erschliessung von Leistungen Dritter, insbesondere der
-Gemeinden, auf deren Gebiet ein Vorhaben umgesetzt wird, unternommen werden.
-Beiträge können an die Bedingung der finanziellen Beteiligung Dritter geknüpft
-werden.
-2 Andere Quellen wie Beiträge von Gemeinden, J+S, Swiss Olympic oder Sponsoren
-sind vorab auszuschöpfen.
-§ 5b *
-Gesuche
-1 Das Sportamt legt fest, in welchen Fällen ein Gesuch um Ausrichtung von Beiträgen erforderlich ist.
-2 Gesuche sind frühzeitig vor Start des Vorhabens beim Sportamt einzureichen.
-3 Das Sportamt regelt die Form der Gesuche, die einzureichenden Angaben und Unterlagen sowie die Einreichungsfristen.
+# 2. Sportfonds
 
-2
+###### § 3–4 \* … \*
 
-SSV
+###### § 4a \* Förderbereiche
 
-415.11
+<sup>1</sup> Der Kanton richtet Beiträge aus dem Sportfonds in folgenden Förderbereichen aus:
 
-§ 6
-Zuständigkeit *
-1 Der Regierungsrat entscheidet über Beiträge gemäss § 6 Abs. 1 des Gesetzes über
-den Lotterie- und Sportfonds (LSG)1). *
-2 Das Departement für Erziehung und Kultur entscheidet über Beiträge bis zu einer
-Höhe von Fr. 40'000. *
-3 Das Sportamt entscheidet über Beiträge bis zu einer Höhe von Fr. 20'000 und
-spricht die jährlichen Verbandsbeiträge gemäss § 5 zu. *
-§ 6a *
-Auszahlung
-1 Bei der Zusage eines Beitrags handelt es sich um einen provisorischen Maximalbetrag, der aufgrund der definitiven Abrechnung nach unten angepasst werden kann.
-2 Bei der Gewährung eines Beitrags werden die Voraussetzungen und Modalitäten
-der Auszahlung festgelegt.
-§ 6b *
-Publikation
-1 Das Sportamt legt auf seiner Webseite mindestens vierteljährlich die gesprochenen
-Beiträge offen und nennt Empfängerinnen und Empfänger, Vorhaben und Beitragshöhe.
-2 Die Empfängerinnen und Empfänger haben auf die Herkunft der Mittel öffentlich
-hinzuweisen.
-§ 6c *
-Kontrolle
-1 Auf Verlangen erteilen die Empfängerinnen und Empfänger dem Departement
-Auskunft über sämtliche Belange im Zusammenhang mit der Ausrichtung und Verwendung der Beiträge und gewähren Einblick in die entsprechenden Geschäftsunterlagen.
+- 1. Breitensport
+- 2. Schulsport
+- 3. Nachwuchsförderung
+- 4. Leistungssport
 
-3. Organisation
-§ 7
-Sportkommission
-1 Die Sportkommission besteht aus höchstens 13 Mitgliedern. Ihr gehören namentlich an: die Chefin oder der Chef des Departementes für Erziehung und Kultur, je eine Vertretung des Verbandes Thurgauer Gemeinden, des Verbandes Thurgauer
-Schulgemeinden, der Vereinigung Thurgauer Sportverbände, des Vereins sportunterrichtender Lehrpersonen und der Sportstiftung Thurgau sowie die Vertreterinnen
-oder Vertreter der Sportverbände. *
-1)
+###### § 4b \* Breitensport
 
-RB 935.1
+<sup>1</sup> Der Förderbereich Breitensport umfasst Massnahmen zur Förderung von Bewegung und Sport in der breiten Bevölkerung. Er beinhaltet insbesondere Beiträge an:
 
-3
+- 1. Kantonale Sportverbände und deren Grundtätigkeit
+- 2. Struktur- und Vereinsentwicklungsprojekte
+- 3. Sportveranstaltungen und Jubiläen
+- 4. Schnupperangebote und niederschwellige Sportangebote
+- 5. Materialanschaffungen sowie Sportbauten und frei zugängliche Sportanlagen
+- 6. Innovative Projekte mit breiter Bewegungswirkung
 
-415.11
+###### § 4c \* Schulsport
 
-SSV
+<sup>1</sup> Der Förderbereich Schulsport umfasst Massnahmen zur Stärkung von Bewegung und Sport im schulischen Umfeld. Er beinhaltet insbesondere Beiträge an den freiwilligen Schulsport.
 
-Den Vorsitz hat die Chefin oder der Chef des Departementes für Erziehung und
-Kultur.
-3 Das Sportamt führt das Sekretariat.
-2
+###### § 4d \* Nachwuchsförderung
 
-§ 8
-Aufgaben der Sportkommission
-1 Die Sportkommission berät das Departement in Fragen der Sport- und Bewegungsförderung und nimmt Stellung zu Beiträgen aus dem Sportfonds von mehr als
-Fr. 200'000. *
-2 Sie unterstützt die Zusammenarbeit zwischen den verschiedenen Behörden und
-Verbänden im Bereich der Sport- und Bewegungsförderung.
-3 Sie erhält Einsicht in die Vergabe der Mittel aus dem Sportfonds und wird bei der
-Festlegung der Vergabekriterien angehört. *
-§ 9
-Sportamt
-1 Das Sportamt koordiniert die Massnahmen zur Förderung von Sport und Bewegung. Es erfüllt namentlich folgende Aufgaben:
-1. * Umsetzung des J+S-Programms
-2. * Betreuung und Beratung der Verbände, Vereine und Schulen
-3.
-Sicherstellung der Zusammenarbeit mit den Gemeinden, den Sportverbänden
-und anderen Institutionen
-4. * Sicherstellung der Aus- und Weiterbildung der Lehrpersonen
-5.
-Durchführung von Sportanlässen und Jugendsportlagern
-6.
-Beratung bei der Errichtung und Erneuerung von Sportanlagen
-7. * Zusammenarbeit mit den kantonalen Bildungsämtern
-2 Das Sportamt bearbeitet die Geschäfte des Sportfonds. Es erlässt eine Wegleitung
-über die Gewährung von Beiträgen aus dem Sportfonds. *
+<sup>1</sup> Der Förderbereich Nachwuchsförderung umfasst Massnahmen zur sportlichen Entwicklung von Kindern, Jugendlichen und jungen Erwachsenen. Er beinhaltet insbesondere Beiträge an:
 
-4. Schlussbestimmungen
-§ 10–11 * …
+- 1. Nachwuchs- und Talentförderung
+- 2. Leistungsorientierte Projekte
+- 3. Sportschulen
 
-4
+###### § 4e \* Leistungssport
 
-415.11
+<sup>1</sup> Der Förderbereich Leistungssport umfasst Massnahmen zur Förderung des leistungsorientierten Sports. Er beinhaltet insbesondere Beiträge an:
 
-SSV
+- 1. Athletinnen und Athleten mit bestimmter Leistungsanerkennung
+- 2. Mannschaften in den obersten nationalen Ligen
+- 3. Erfolgsbeiträge für besondere sportliche Leistungen
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-Erlasstitel
-Erlasstitel
-§ 1 Abs. 1
-§ 1 Abs. 3
-§3
-§4
-§ 4 Abs. 1
-§ 4 Abs. 1
-§ 4 Abs. 1, 1.
-§ 4 Abs. 1, 2.
-§ 4 Abs. 1, 3.
-§ 4 Abs. 1, 4.
-§ 4 Abs. 1, 5.
-§ 4 Abs. 1, 6.
-§ 4 Abs. 1, 7.
-§ 4 Abs. 2
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 4
-§ 5a
-§ 5b
-§6
-§ 6 Abs. 1
-§ 6 Abs. 1
-§ 6 Abs. 2
-§ 6 Abs. 2
-§ 6 Abs. 3
-§ 6 Abs. 3
-§ 6 Abs. 3
-§ 6a
-§ 6b
-§ 6c
-§ 7 Abs. 1
-§ 8 Abs. 1
-§ 8 Abs. 1
-§ 8 Abs. 3
-§ 9 Abs. 1, 1.
-§ 9 Abs. 1, 2.
-§ 9 Abs. 1, 4.
-§ 9 Abs. 1, 7.
-§ 9 Abs. 2
-§ 10
+###### § 5 \* …
 
-Beschluss
-15.05.2012
-08.12.2020
-08.04.2025
-08.12.2020
-08.12.2020
-21.08.2018
-08.12.2020
-21.08.2018
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-13.12.2016
-08.12.2020
-08.12.2020
-08.04.2025
-13.12.2016
-08.12.2020
-08.04.2025
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-13.12.2016
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
+###### § 5a \* Finanzierungsgrundsätze
 
-Inkrafttreten
-01.06.2012
-01.01.2021
-01.06.2025
-01.01.2021
-01.01.2021
-01.01.2019
-01.01.2021
-01.01.2019
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2017
-01.01.2021
-01.01.2021
-01.06.2025
-01.01.2017
-01.01.2021
-01.06.2025
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2017
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
+<sup>1</sup> Für die Gewährung von Beiträgen müssen angemessene Eigenleistungen erbracht und Bemühungen zur Erschliessung von Leistungen Dritter, insbesondere der Gemeinden, auf deren Gebiet ein Vorhaben umgesetzt wird, unternommen werden. Beiträge können an die Bedingung der finanziellen Beteiligung Dritter geknüpft werden.
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
+<sup>2</sup> Andere Quellen wie Beiträge von Gemeinden, J+S, Swiss Olympic oder Sponsoren sind vorab auszuschöpfen.
 
-Amtsblatt
+###### § 5b \* Gesuche
+
+<sup>1</sup> Das Sportamt legt fest, in welchen Fällen ein Gesuch um Ausrichtung von Beiträgen erforderlich ist.
+
+<sup>2</sup> Gesuche sind frühzeitig vor Start des Vorhabens beim Sportamt einzureichen.
+
+<sup>3</sup> Das Sportamt regelt die Form der Gesuche, die einzureichenden Angaben und Unterlagen sowie die Einreichungsfristen.
+
+###### § 6 Zuständigkeit \*
+
+<sup>1</sup> Der Regierungsrat entscheidet über Beiträge gemäss § 6 Abs. 1 des Gesetzes über den Lotterie- und Sportfonds (LSG)[^1]. \*
+
+<sup>2</sup> Das Departement für Erziehung und Kultur entscheidet über Beiträge bis zu einer Höhe von Fr. 40'000. \*
+
+<sup>3</sup> Das Sportamt entscheidet über Beiträge bis zu einer Höhe von Fr. 20'000 und spricht die jährlichen Verbandsbeiträge zu. \*
+
+###### § 6a \* Auszahlung
+
+<sup>1</sup> Bei der Zusage eines Beitrags handelt es sich um einen provisorischen Maximalbetrag, der aufgrund der definitiven Abrechnung nach unten angepasst werden kann.
+
+<sup>2</sup> Bei der Gewährung eines Beitrags werden die Voraussetzungen und Modalitäten der Auszahlung festgelegt.
+
+###### § 6b \* Publikation
+
+<sup>1</sup> Das Sportamt legt auf seiner Webseite mindestens vierteljährlich die gesprochenen Beiträge offen und nennt Empfängerinnen und Empfänger, Vorhaben und Beitragshöhe.
+
+<sup>2</sup> Die Empfängerinnen und Empfänger haben auf die Herkunft der Mittel öffentlich hinzuweisen.
+
+###### § 6c \* Kontrolle
+
+<sup>1</sup> Auf Verlangen erteilen die Empfängerinnen und Empfänger dem Departement Auskunft über sämtliche Belange im Zusammenhang mit der Ausrichtung und Verwendung der Beiträge und gewähren Einblick in die entsprechenden Geschäftsunterlagen.
+
+# 3. Organisation
+
+###### § 7 Sportkommission
+
+<sup>1</sup> Die Sportkommission besteht aus höchstens 13 Mitgliedern. Ihr gehören namentlich an: \*
+
+- 1. \* die Chefin oder der Chef des Departementes für Erziehung und Kultur
+- 2. \* eine Vertretung des Verbandes Thurgauer Gemeinden
+- 3. \* eine Vertretung des Verbandes Thurgauer Schulgemeinden
+- 4. \* eine Vertretung von Sport Thurgau
+- 5. \* eine Vertretung des Vereins sportunterrichtender Lehrpersonen
+- 6. \* eine Vertretung der Sportstiftung Thurgau
+- 7. \* Vertreterinnen oder Vertreter der Sportverbände
+
+<sup>2</sup> Den Vorsitz hat die Chefin oder der Chef des Departementes für Erziehung und Kultur.
+
+<sup>3</sup> Das Sportamt führt das Sekretariat.
+
+###### § 8 Aufgaben der Sportkommission
+
+<sup>1</sup> Die Sportkommission berät das Departement in Fragen der Sport- und Bewegungsförderung und nimmt Stellung zu Beiträgen aus dem Sportfonds von mehr als Fr. 200'000. \*
+
+<sup>2</sup> Sie unterstützt die Zusammenarbeit zwischen den verschiedenen Behörden und Verbänden im Bereich der Sport- und Bewegungsförderung.
+
+<sup>3</sup> Sie erhält Einsicht in die Vergabe der Mittel aus dem Sportfonds und wird bei der Festlegung der Vergabekriterien angehört. \*
+
+###### § 9 Sportamt
+
+<sup>1</sup> Das Sportamt koordiniert die Massnahmen zur Förderung von Sport und Bewegung. Es erfüllt namentlich folgende Aufgaben:
+
+- 1. \* Umsetzung des J+S-Programms
+- 2. \* Betreuung und Beratung der Verbände, Vereine und Schulen
+- 3. Sicherstellung der Zusammenarbeit mit den Gemeinden, den Sportverbänden und anderen Institutionen
+- 4. \* Sicherstellung der Aus- und Weiterbildung der Lehrpersonen
+- 5. Durchführung von Sportanlässen und Jugendsportlagern
+- 6. Beratung bei der Errichtung und Erneuerung von Sportanlagen
+- 7. \* Zusammenarbeit mit den kantonalen Bildungsämtern
+
+<sup>2</sup> Das Sportamt bearbeitet die Geschäfte des Sportfonds. Es erlässt eine Wegleitung über die Gewährung von Beiträgen aus dem Sportfonds. \*
+
+# 4. Schlussbestimmungen
+
+###### § 10–11 \* …
+
 21/2012
-50/2020
-15/2025
-50/2020
-50/2020
-34/2018
-50/2020
-34/2018
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2016
-50/2020
-50/2020
-15/2025
-50/2016
-50/2020
-15/2025
-50/2020
-50/2020
-50/2020
-50/2020
-50/2016
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
-50/2020
 
-5
+# Änderungstabelle - Nach Paragraph
 
-415.11
-Element
-§ 11
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 15.05.2012 | 01.06.2012 | Erstfassung | 21/2012 |
+| Erlasstitel | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| Erlasstitel | 08.04.2025 | 01.06.2025 | geändert | 15/2025 |
+| § 1 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 1 Abs. 3 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 3 | 21.08.2018 | 01.01.2019 | aufgehoben | 34/2018 |
+| § 4 | 08.12.2020 | 01.01.2021 | Titel geändert | 50/2020 |
+| § 4 | 23.06.2026 | 01.08.2026 | aufgehoben | 26/2026 |
+| § 4 Abs. 1 | 21.08.2018 | 01.01.2019 | geändert | 34/2018 |
+| § 4 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 4 Abs. 1, 1. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 4 Abs. 1, 2. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 4 Abs. 1, 3. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 4 Abs. 1, 4. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 4 Abs. 1, 5. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 4 Abs. 1, 6. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 4 Abs. 1, 7. | 08.12.2020 | 01.01.2021 | aufgehoben | 50/2020 |
+| § 4 Abs. 2 | 08.12.2020 | 01.01.2021 | aufgehoben | 50/2020 |
+| § 4a | 23.06.2026 | 01.08.2026 | eingefügt | 26/2026 |
+| § 4b | 23.06.2026 | 01.08.2026 | eingefügt | 26/2026 |
+| § 4c | 23.06.2026 | 01.08.2026 | eingefügt | 26/2026 |
+| § 4d | 23.06.2026 | 01.08.2026 | eingefügt | 26/2026 |
+| § 4e | 23.06.2026 | 01.08.2026 | eingefügt | 26/2026 |
+| § 5 | 23.06.2026 | 01.08.2026 | aufgehoben | 26/2026 |
+| § 5 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 5 Abs. 2 | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 5 Abs. 3 | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 5 Abs. 4 | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 5a | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 5b | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 6 | 08.12.2020 | 01.01.2021 | Titel geändert | 50/2020 |
+| § 6 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
+| § 6 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 6 Abs. 2 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 6 Abs. 2 | 08.04.2025 | 01.06.2025 | geändert | 15/2025 |
+| § 6 Abs. 3 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
+| § 6 Abs. 3 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 6 Abs. 3 | 08.04.2025 | 01.06.2025 | geändert | 15/2025 |
+| § 6 Abs. 3 | 23.06.2026 | 01.08.2026 | geändert | 26/2026 |
+| § 6a | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 6b | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 6c | 08.12.2020 | 01.01.2021 | eingefügt | 50/2020 |
+| § 7 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 7 Abs. 1 | 23.06.2026 | 01.08.2026 | geändert | 26/2026 |
+| § 7 Abs. 1, 1. | 23.06.2026 | 01.08.2026 | eingefügt | 26/2026 |
+| § 7 Abs. 1, 2. | 23.06.2026 | 01.08.2026 | eingefügt | 26/2026 |
+| § 7 Abs. 1, 3. | 23.06.2026 | 01.08.2026 | eingefügt | 26/2026 |
+| § 7 Abs. 1, 4. | 23.06.2026 | 01.08.2026 | eingefügt | 26/2026 |
+| § 7 Abs. 1, 5. | 23.06.2026 | 01.08.2026 | eingefügt | 26/2026 |
+| § 7 Abs. 1, 6. | 23.06.2026 | 01.08.2026 | eingefügt | 26/2026 |
+| § 7 Abs. 1, 7. | 23.06.2026 | 01.08.2026 | eingefügt | 26/2026 |
+| § 8 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
+| § 8 Abs. 1 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 8 Abs. 3 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 9 Abs. 1, 1. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 9 Abs. 1, 2. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 9 Abs. 1, 4. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 9 Abs. 1, 7. | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 9 Abs. 2 | 08.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 10 | 08.12.2020 | 01.01.2021 | aufgehoben | 50/2020 |
+| § 11 | 08.12.2020 | 01.01.2021 | aufgehoben | 50/2020 |
 
-6
-
-SSV
-
-Beschluss
-08.12.2020
-
-Inkrafttreten
-01.01.2021
-
-Änderung
-aufgehoben
-
-Amtsblatt
-50/2020
+[^1]: RB 935.1
