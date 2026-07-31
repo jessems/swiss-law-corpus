@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.228"
 title: "Verordnung über die Informatikmittelschule der Kantonsschule Frauenfeld"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/237301/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/262564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18005"
 format: "pdf"
 ---
@@ -12,15 +12,16 @@ format: "pdf"
 413.228
 
 Verordnung über die Informatikmittelschule der
-Kantonsschule Frauenfeld *
-vom 14. Januar 2020 (Stand 1. April 2022)
+Kantonsschule Frauenfeld * (IMS-Verordnung)
+vom 14. Januar 2020 (Stand 1. August 2026)
 
 1. Allgemeines
 § 1
 Abschluss
 1 An der Informatikmittelschule (IMS) der Kantonsschule Frauenfeld können das
-eidgenössische Fähigkeitszeugnis (EFZ) Informatiker oder Informatikerin Fachrichtung Applikationsentwicklung und die eidgenössische Berufsmaturität (BM)
-Wirtschaft und Dienstleistung, Typ Wirtschaft, erworben werden.
+eidgenössische Fähigkeitszeugnis (EFZ) Informatikerin/Informatiker Fachrichtung
+Applikationsentwicklung und die eidgenössische Berufsmaturität (BM) Wirtschaft
+und Dienstleistung, Typ Wirtschaft, erworben werden. *
 § 2
 Ausbildungsmodell
 1 Die Ausbildung erfolgt nach dem Modell 3 + 1. Sie setzt sich aus einer dreijährigen
@@ -31,7 +32,7 @@ der Verordnung über die Berufsbildung (BBV)1).
 Anwendbares Recht
 1 Die Ausbildung richtet sich nach den Vorschriften des Bundes, namentlich der
 Verordnung des SBFI über die berufliche Grundbildung Informatikerin/Informatiker
-mit eidgenössischem Fähigkeitszeugnis EFZ2) und die Verordnung über die eidgenössische Berufsmaturität (BMV)3).
+mit eidgenössischem Fähigkeitszeugnis EFZ2) und der Verordnung über die eidgenössische Berufsmaturität (BMV)3). *
 2 Die Bestimmungen der vorliegenden Verordnung sind ergänzend anwendbar.
 § 4
 Bildungsbewilligung
@@ -54,7 +55,7 @@ SR 412.10
 
 413.228
 
-RRV Informatikmittelschule der Kantonsschule Frauenfeld
+IMS-Verordnung
 
 2. Aufnahme
 § 5
@@ -87,19 +88,18 @@ Promotionsbestimmungen definitiv promoviert werden kann.
 § 8
 Unterricht
 1 Der Unterricht richtet sich nach der Stundentafel im Anhang.
-2 Zusätzlich ist im Laufe der Ausbildung eine selbständige Arbeit zu verfassen.
+2 … *
 § 9
 Beurteilung
 1 Am Ende eines Semesters erhalten die Schülerinnen und Schüler ein Zeugnis.
 
 2
 
-RRV Informatikmittelschule der Kantonsschule Frauenfeld
+IMS-Verordnung
 
 413.228
 
-Die EFZ- und die BM-Fächer gemäss Stundentafel und die selbständige Arbeit
-werden wie folgt mit Noten bewertet:
+Die EFZ- und die BM-Fächer gemäss Stundentafel werden wie folgt mit Noten bewertet: *
 1.
 Note 6: sehr gut
 2.
@@ -146,7 +146,7 @@ der IMS nicht mehr als einmal provisorisch promoviert worden ist.
 
 413.228
 
-RRV Informatikmittelschule der Kantonsschule Frauenfeld
+IMS-Verordnung
 
 § 13
 Nichtpromotion, Repetition
@@ -176,14 +176,13 @@ die kantonale OdA. Die Höhe des Betrags legt das Departement für Erziehung und
 Kultur (DEK) fest.
 § 18
 Interdisziplinäre Projektarbeit (IDPA)
-1 Zur Erlangung der Berufsmaturität ist im 4. Ausbildungsjahr die IDPA zu absolvieren. Themenwahl, Betreuung, Durchführung, Bewertung und Bestehensnorm richten
-sich nach dem Rahmenlehrplan des Bundes für die Berufsmaturität Wirtschaft und
-Dienstleistung, Typ Wirtschaft (Rahmenlehrplan), und den darauf aufbauenden Allgemeinen Bestimmungen der IMS zur IDPA.
+1 Zur Erlangung der Berufsmaturität ist im 3. Ausbildungsjahr die IDPA zu absolvieren. Themenwahl, Betreuung, Durchführung, Bewertung und Bestehensnorm richten
+sich nach dem eidgenössischen Rahmenlehrplan für die Berufsmaturität und den allgemeinen Bestimmungen der IMS zur IDPA. *
 2 Die Bewertung erfolgt mit Noten gemäss § 9 Abs. 2 und Abs. 3.
 
 4
 
-RRV Informatikmittelschule der Kantonsschule Frauenfeld
+IMS-Verordnung
 
 413.228
 
@@ -202,6 +201,8 @@ Arbeiten zu nehmen.
 Ausweise
 1 Die Resultate der Informatik-Grundbildung, der Module der überbetrieblichen
 Kurse und der IPA werden dem ABB mitgeteilt.
+1bis Die schriftlichen Prüfungen werden gemeinsam mit dem Bildungszentrum für
+Wirtschaft Weinfelden erstellt. *
 2 Das Eidgenössische Fähigkeitszeugnis wird vom ABB, der Notenausweis von der
 Schule ausgestellt.
 
@@ -221,7 +222,7 @@ Prüfungstermin
 
 413.228
 
-RRV Informatikmittelschule der Kantonsschule Frauenfeld
+IMS-Verordnung
 
 § 24
 Zulassung
@@ -234,7 +235,8 @@ Prüfungsfächer, Prüfungsdauer und Verrechnung der Prüfungsnoten
 1 Die Prüfungsfächer, Prüfungsdauer sowie die Verrechnung der Prüfungsnoten richten sich nach der BMV und dem Rahmenlehrplan.
 § 26
 Hilfsmittel
-1 Die Schulleitung bezeichnet auf Antrag der Fachlehrpersonen die erlaubten Hilfsmittel.
+1 Die erlaubten Hilfsmittel werden entsprechend § 22 Abs. 1bis gemeinsam festgelegt
+und von der Schulleitung bestätigt. *
 § 27
 Prüfungskommission
 1 Die Prüfungskommission besteht aus den beteiligten Lehrpersonen sowie den Expertinnen und Experten.
@@ -245,13 +247,10 @@ Bestehen der Prüfung. Sie kann unter Würdigung aller Umstände eine Berufsmatu
 Bestehen der Prüfung
 1 Für das Bestehen der Prüfung sind die BMV und der Rahmenlehrplan massgebend.
 2 Die Prüfung ist bestanden, wenn
-1.
-ein Notendurchschnitt von mindestens 4 erreicht wird,
-2.
-nicht mehr als zwei Berufsmaturanoten unter 4 erteilt wurden und
-3.
-die Differenz der ungenügenden Berufsmaturanoten zur Note 4 gesamthaft
-den Wert 2 nicht übersteigt.
+1. * die Gesamtnote mindestens 4 beträgt,
+2. * nicht mehr als zwei Abschlussnoten unter 4 erteilt wurden und
+3. * die Differenz der ungenügenden Abschlussnoten zur Note 4 gesamthaft den
+Wert 2 nicht übersteigt.
 3 Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile
 verschafft, hat die Prüfung nicht bestanden.
 § 29
@@ -262,7 +261,7 @@ in den nicht bestandenen Fächern die Prüfung einmal wiederholen.
 
 6
 
-RRV Informatikmittelschule der Kantonsschule Frauenfeld
+IMS-Verordnung
 
 413.228
 
@@ -279,86 +278,152 @@ von der Rektorin oder vom Rektor unterzeichnet.
 
 413.228
 
-RRV Informatikmittelschule der Kantonsschule Frauenfeld
+IMS-Verordnung
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
 Erlasstitel
+Erlasstitel
+§ 1 Abs. 1
+§ 3 Abs. 1
+§ 8 Abs. 2
+§ 9 Abs. 2
+§ 18 Abs. 1
+§ 21 Abs. 1bis
+§ 26 Abs. 1
+§ 28 Abs. 2, 1.
+§ 28 Abs. 2, 2.
+§ 28 Abs. 2, 3.
 Anhang 1
-
-8
 
 Beschluss
 14.01.2020
 29.03.2022
+15.09.2026
+15.09.2026
+15.09.2026
+15.09.2026
+15.09.2026
+15.09.2026
+15.09.2026
+15.09.2026
+15.09.2026
+15.09.2026
+15.09.2026
 29.03.2022
 
 Inkrafttreten
 01.02.2020
 01.04.2022
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
 01.04.2022
+
+Anhang 1
+
+15.09.2026
+
+01.08.2026
+
+8
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 
 Amtsblatt
 3/2020
 13/2022
+38/2026
+38/2026
+38/2026
+38/2026
+38/2026
+38/2026
+38/2026
+38/2026
+38/2026
+38/2026
+38/2026
 13/2022
+38/2026
 
 413.228
 
-RRV Ausbildung an der Informatikmittelschule
+IMS-Verordnung
 
 Anhang: Stundentafel der Informatikmittelschule
-(ab Eintritt Schuljahr 2021/2022)
-Klasse
+(ab Eintritt Schuljahr 2026/2027)
+
+Semester (Herbst/Frühling)
+und Semesternummer
+BM-Fächer
+Grundlagenbereich
+Deutsch (D)
+Französisch
+Englisch
+Mathematik (M)
+Schwerpunktbereich
+Finanz- und Rechnungswesen
+Wirtschaft und Recht (WR)
+Ergänzungsbereich
+Geschichte und Politik
+(GuP)
+Technik und Umwelt (TuU)
+IDPA
+EFZ-Fächer
+
+1)
+
+2)
+
+Lektionen
+1. Klasse
+
+Lektionen
+2. Klasse
+
+Lektionen
+3. Klasse
+
+H1
+
+H3
+
+H5
+
+F2
+
+F4
 
 Total
 Jahreslektionen
 
-1. Klasse
-
-2. Klasse
-
-3. Klasse
-
-H
-1
-
-F
-2
-
-H
-3
-
-F
-4
-
-H
-5
-
-F
-6
-
-4
-2
-3
-3
-
-4
-2
-3
-3
-
-4
-2
-3
-3
+F6
 
 4
 2
@@ -380,19 +445,9 @@ F
 9
 9
 
-Schwerpunktbereich
-Finanz- und Rechnungswesen
-Wirtschaft und Recht (WR)
-
 3
 
 3
-
-3
-
-3
-
-2
 
 2
 
@@ -402,190 +457,136 @@ Wirtschaft und Recht (WR)
 
 2
 
-2
-
-2
-
-4
-
 4
 
 8
 
-Ergänzungsbereich
-Geschichte und Politik
-(GuP)
-Technik und Umwelt (TuU)
-
 2
 
 2
-
-2
-
-2
-
--
 
 -
 
 4
 
 2
+-
 
 2
 
+Informatik-Module 1)
+8
+Zusatzleistungen Grundbildung
+
+10
+
+Office Werkzeuge
+Überbetriebliche Kurse
+Informatik-Projektwochen 2)
+Sport
+
+2
+(2)
+3
+
+Total
+
+34
+
+-
+
 2
 
--
+12
 
--
+10
 
--
+x
+
+x
+
+(2)
+3
 
 3
 
-Semester (Herbst/Frühling)
-Semesternummer
-BM-Fächer
-Grundlagenbereich
-Deutsch (D)
-Französisch
-Englisch
-Mathematik (M)
+33
+
+3
+1
+29
+
+-
+
+34
+
+-
+
+31
+
+2
+(2)
+9
+100
+
+Die EFZ-Fächer umfassen 8 Jahreslektionen (JL) Application Engineering, 5 JL Web Engineering, 4 JL Data Management, 7 JL Network Management und 5 JL Business Engineering
+und Project Management. Details siehe separates Dokument.
+Durchführung in Sonderwochen
 
 1
 
 413.228
 
-RRV Ausbildung an der Informatikmittelschule
+IMS-Verordnung
 
-Total
-Jahreslektionen
+Nachweis des Interdisziplinären Arbeitens in den BM-Fächern (IDAF) gemäss
+Art. 11 Abs. 4 BMV
+Vier IDAF-Elemente, in zwei verschiedenen Semestern, die je eine Vornote ergeben:
+2. Sem.: IDAF 1 (TuU, M) und IDAF 2 (D, WR)
+144 Lektionen
+4. Sem.: IDAF 3 (WR, Sprachen) und IDAF 4 (GuP, Sprachen)
+40 Lektionen
 
-Klasse
+2
 
-1. Klasse
+413.228
 
-2. Klasse
+IMS-Verordnung
 
-3. Klasse
+Anhang: Stundentafel der Informatikmittelschule
+(bis und mit Schuljahr 2025/2026)
 
 Semester (Herbst/Frühling)
-Semesternummer
+und Semesternummer
+BM-Fächer
+Grundlagenbereich
 
-H
-1
+Lektionen
+1. Klasse
 
-F
-2
+Lektionen
+2. Klasse
 
-H
-3
+Lektionen
+3. Klasse
 
-F
-4
+H1
 
-H
-5
+H3
 
-F
-6
+H5
 
-2
-2
-2
-2
-
-2
-2
-4
-
-2
-2
-2
-4
-
-4
-2
-2
--
-
-4
-2
-
-4
-2
-2
-
-8
-5
-4
-7
-
--
-
-2
-
--
-
-2
-
-4
-
-2
-
-5
-
-2 2
-- [2]1)
--
-
-x
-- [2]1)
-2
-
-x
--
-
--
-
-2
-[2]
-1
-
--
-
--
-
--
-
--
-
-2
-
--
-
-1
-
-3
-
-3
-
-3
-
-3
-
-3
-
-3
-
-9
-
-33 31
-
-101
-
+Deutsch (D)
+Französisch
+Englisch
+Mathematik (M)
+Schwerpunktbereich
+Finanz- und Rechnungswesen
+Wirtschaft und Recht (WR)
+Ergänzungsbereich
+Geschichte und Politik
+(GuP)
+Technik und Umwelt (TuU)
 EFZ-Fächer
 Application Engineering
 Web Engineering
@@ -593,81 +594,16 @@ Data Management
 Network Management
 Business Engineering und
 Projekt Management
-Zusatzleistungen Grundbildung
-Office Werkzeuge
-Überbetriebliche Kurse
-Informatik-Projektwochen
-Visuelles Gestalten
-Semester-Programmierarbeit
-Sport
-Total
+Informatik-Module
 
-34 36
+F2
 
-34 34
-
-Nachweise
-IDAF Interdisziplinäres Arbeiten in den BM-Fächern:
-vier IDAF-Elemente, in zwei verschiedenen Semestern,
-die je eine Vornote ergeben.
-Anzahl
-2. Sem.: IDAF 1 (TuU, M) und IDAF 2 (D, WR);
-Lektionen
-4. Sem.: IDAF 3 (WR, Sprachen) und IDAF 4 (GuP, Sprachen) 144+402)
-1) Durchführung in Sonderwochen
-2) Die IDPA wird im Praktikumsjahr erstellt und umfasst 40 Lektionen.
-
-2
-
-413.228
-
-RRV Ausbildung an der Informatikmittelschule
-
-Stundentafel der Informatikmittelschule
-(bis Eintritt Schuljahr 2020/2021)
-Klasse
+F4
 
 Total
 Jahreslektionen
 
-1. Klasse
-
-2. Klasse
-
-3. Klasse
-
-H
-1
-
-F
-2
-
-H
-3
-
-F
-4
-
-H
-5
-
-F
-6
-
-4
-2
-3
-3
-
-4
-2
-3
-3
-
-4
-2
-3
-3
+F6
 
 4
 2
@@ -689,19 +625,9 @@ F
 9
 9
 
-Schwerpunktbereich
-Finanz- und Rechnungswesen
-Wirtschaft und Recht (WR)
-
 3
 
 3
-
-3
-
-3
-
-2
 
 2
 
@@ -711,7 +637,30 @@ Wirtschaft und Recht (WR)
 
 2
 
+4
+
+8
+
 2
+
+2
+
+-
+
+4
+
+2
+2
+
+-
+
+2
+
+-
+
+-
+
+3
 
 2
 
@@ -720,204 +669,146 @@ Wirtschaft und Recht (WR)
 4
 
 8
+5
+4
+7
 
-Ergänzungsbereich
-Geschichte und Politik
-(GuP)
-Technik und Umwelt (TuU)
-
+2
 2
 
 2
+2
+
+-
 
 2
+
+4
+
+4
+
+-
+
+-
 
 2
 
 -
 
--
+2
+
+10
+
+12
+
+8
+
+2
+2
 
 4
 
 2
+10
 
-2
-
-2
-
--
-
--
-
--
-
-3
-
-Semester (Herbst/Frühling)
-Semesternummer
-BM-Fächer
-Grundlagenbereich
-Deutsch (D)
-Französisch
-Englisch
-Mathematik (M)
+5
+29
 
 3
 
 413.228
 
-RRV Ausbildung an der Informatikmittelschule
+IMS-Verordnung
+
+Lektionen
+1. Klasse
+Semester (Herbst/Frühling)
+H1
+und Semesternummer
+Zusatzleistungen Grundbildung
+Office Werkzeuge
+Überbetriebliche Kurse
+Informatik-Projektwochen 1)
+Visuelles Gestalten
+Semester-Programmierarbeit
+Sport
+Total
+
+F2
+2
+(2)
+-
+
+34
+
+Lektionen
+2. Klasse
+
+Lektionen
+3. Klasse
+
+H3
+
+H5
+
+F4
+-
+
+x
+
+-
+
+-
+
+x
+
+-
+
+3
+
+3
+36
+
+34
+
+-
+
+2
+
+-
+
+F6
+-
+
+(2)
+2
+
+3
+
+33
 
 Total
 Jahreslektionen
 
-Klasse
-
-1. Klasse
-
-2. Klasse
-
-3. Klasse
-
-Semester (Herbst/Frühling)
-Semesternummer
-
-H
-1
-
-F
 2
-
-H
-3
-
-F
-4
-
-H
-5
-
-F
-6
-
-2
-4
-2
-2
--
-
-2
-2
-
-3
-
-3
-
-3
-
-2
-2
-2
-2
-2
-3
-
-2
-2
-2
-2
-2
-3
-
-4
-
-4
-2
-
-2
-2
-2
-2
-
--
-
-[2]1)
--
-
-x
-- [2]1)
-2
-2
-
-x
--
-
--
-
-[2]
+(2)
 1
 1
+9
 
--
-
--
-
--
-
-2
-
--
-
-1
-
-33 33
+31
 
 101
 
-EFZ-Fächer
-Office
-Tech 1-6
-Data 1-6
-Prog 1-6
-Web
-Projektmanagement
-Sport
-Zusatzleistungen Grundbildung
-Überbetriebliche Kurse
-Informatik-Projektwochen
-Visuelles Gestalten
-Programmiermodul
-Semester-Programmierarbeit
-Total
+Nachweis des Interdisziplinären Arbeitens in den BM-Fächern (IDAF) gemäss
+Art. 11 Abs. 4 BMV
+Vier IDAF-Elemente, in zwei verschiedenen Semestern, die je eine Vornote ergeben:
+2. Sem.: IDAF 1 (TuU, M) und IDAF 2 (D, WR): 144 Lektionen
+4. Sem.: IDAF 3 (WR, Sprachen) und IDAF 4 (GuP, Sprachen): 40 Lektionen
+Die IDPA wird im Praktikumsjahr erstellt und umfasst 40 Lektionen.
 
-34 34
-
--
-
-34 34
-
-2
-2
-3
-
-2
-8
-4
-9
-5
-2
-9
-
-Nachweise
-IDAF Interdisziplinäres Arbeiten in den BM-Fächern:
-vier IDAF-Elemente, in zwei verschiedenen Semestern,
-die je eine Vornote ergeben.
-Anzahl
-2. Sem.: IDAF 1 (TuU, M) und IDAF 2 (D, WR);
-Lektionen
-4. Sem.: IDAF 3 (WR, Sprachen) und IDAF 4 (GuP, Sprachen) 144+402)
-1) Durchführung in Sonderwochen
-2) Die IDPA wird im Praktikumsjahr erstellt und umfasst 40 Lektionen.
+1)
 
 4
+
+Durchführung in Sonderwochen
