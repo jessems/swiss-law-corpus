@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.110"
 title: "Aufnahmereglement der Mittelschule"
 lang: "de"
-version: "2025-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.110/versions/3800/show_as_json"
+version: "2026-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.110/versions/3919/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17024"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Aufnahmereglement der Mittelschule
 
-vom 13.08.2025 (Stand 01.10.2025)
+vom 13.08.2025 (Stand 01.08.2026)
 
 Der Bildungsrat des Kantons St.Gallen
 
@@ -53,16 +53,16 @@ als Reglement:[^2]
 - a) aufgenommen, wer die Aufnahmeprüfung im dritten Quartal des der Aufnahme vorangehenden Schuljahres bestanden hat;
 - b) prüfungsfrei aufgenommen, wer das Untergymnasium an der Kantonsschule am Burggraben St.Gallen besucht und am Ende des vierten Semesters die Voraussetzungen des Promotionsreglements des Untergymnasiums für die definitive Promotion erfüllt.
 
-<sup>3</sup> In die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule wird aufgenommen, wer:
+<sup>3</sup> In die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule wird aufgenommen, wer die Einheitsaufnahmeprüfung im der Aufnahme vorangehenden Schuljahr bestanden hat.\*
 
-- a) die Einheitsaufnahmeprüfung im ersten Quartal des der Aufnahme vorangehenden Schuljahres bestanden hat;
-- b) nach nicht bestandenem ersten Semester an der Wirtschaftsmittelschule, der Informatikmittelschule, der Fachmittelschule oder dem Gymnasium die Einheitsaufnahmeprüfung im dritten Quartal des der Aufnahme vorangehenden Schuljahres bestanden hat. Die Rektorin oder der Rektor kann in begründeten Fällen Ausnahmen bestimmen.
+- a)\* …
+- b)\* …
 
 ###### Art. 4 Prüfungstermine
 
 <sup>1</sup> Die Aufnahmeprüfung für das Gymnasium findet im dritten Quartal des Schuljahres statt.
 
-<sup>2</sup> Die Einheitsaufnahmeprüfung für die Wirtschaftsmittelschule, die Informatikmittelschule und die Fachmittelschule findet im ersten Quartal des Schuljahres und in Fällen nach Art. 3 Abs. 3 Bst. b dieses Erlasses im dritten Quartal des Schuljahres statt.
+<sup>2</sup> Die Einheitsaufnahmeprüfung für die Wirtschaftsmittelschule, die Informatikmittelschule und die Fachmittelschule findet im ersten und im dritten Quartal des Schuljahres statt.\*
 
 ## (2.2.) 2. Zulassung zur Prüfung
 
@@ -102,7 +102,7 @@ als Reglement:[^2]
 
 <sup>1</sup> Prüfungsfächer sind Deutsch, Französisch und Mathematik. Geprüft wird schriftlich. In Mathematik finden zwei schriftliche Prüfungen (Mathematik I und Mathematik II) statt.
 
-<sup>2</sup> Für die Aufnahme in das Gymnasium sind zudem die Noten der Oberstufe in den Fächern Deutsch, Französisch, Englisch, Mathematik und Natur, Mensch, Gesellschaft (NMG) massgebend.
+<sup>2</sup> Für die Aufnahme in das Gymnasium sind zudem die Noten des laufenden Schuljahres der öffentlichen st.gallischen oder diesen gleichgestellten Oberstufenschulen in den Fächern Deutsch, Französisch, Englisch, Mathematik und Natur, Mensch, Gesellschaft (NMG) massgebend.\*
 
 ###### Art. 10 Eignungstest Informatikmittelschule
 
@@ -187,7 +187,7 @@ als Reglement:[^2]
 
 <sup>1</sup> Die Prüfungspunktzahl ist die Summe der Noten in den Fächern Deutsch, Französisch, Mathematik I und Mathematik II.
 
-<sup>2</sup> Für die Aufnahmeprüfung des Gymnasiums zählen zudem die Noten des letzten Zeugnisses der Oberstufe in den Fächern:
+<sup>2</sup> Für die Aufnahmeprüfung des Gymnasiums zählen zudem die Noten des letzten Zeugnisses der öffentlichen st.gallischen oder dieser gleichgestellten Oberstufe in den Fächern:\*
 
 - a) Deutsch;
 - b) Fremdsprachen (Mittel aus Französisch und Englisch);
@@ -251,7 +251,10 @@ als Reglement:[^2]
 
 ###### Art. 25 Prüfungswiederholung
 
-<sup>1</sup> Wer aufgrund der Prüfung oder am Ende des ersten Semesters abgewiesen wird, kann die Aufnahmeprüfung für denselben Ausbildungsgang (Gymnasium oder Wirtschaftsmittelschule, Informatikmittelschule bzw. Fachmittelschule) frühestens beim nächsten ordentlichen Termin wiederholen.
+<sup>1</sup> Wer aufgrund der Prüfung oder am Ende des ersten Semesters abgewiesen wird, kann:\*
+
+- a)\* die Aufnahmeprüfung für das Gymnasium frühestens beim nächsten ordentlichen Termin wiederholen;
+- b)\* die Einheitsaufnahmeprüfung frühestens im ersten Quartal des der Aufnahme vorangehenden Schuljahres wiederholen.
 
 <sup>2</sup> Eine zweite Wiederholung ist ausgeschlossen.
 
@@ -321,12 +324,30 @@ nGS 2025-036
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2025-036 | 13.08.2025 | 01.10.2025 |
+| Art. 3, Abs. 3 | geändert | 2026-024 | 20.05.2026 | 01.08.2026 |
+| Art. 3, Abs. 3, a) | aufgehoben | 2026-024 | 20.05.2026 | 01.08.2026 |
+| Art. 3, Abs. 3, b) | aufgehoben | 2026-024 | 20.05.2026 | 01.08.2026 |
+| Art. 4, Abs. 2 | geändert | 2026-024 | 20.05.2026 | 01.08.2026 |
+| Art. 9, Abs. 2 | geändert | 2026-024 | 20.05.2026 | 01.08.2026 |
+| Art. 19, Abs. 2 | geändert | 2026-024 | 20.05.2026 | 01.08.2026 |
+| Art. 25, Abs. 1 | geändert | 2026-024 | 20.05.2026 | 01.08.2026 |
+| Art. 25, Abs. 1, a) | eingefügt | 2026-024 | 20.05.2026 | 01.08.2026 |
+| Art. 25, Abs. 1, b) | eingefügt | 2026-024 | 20.05.2026 | 01.08.2026 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 13.08.2025 | 01.10.2025 | Erlass | Grunderlass | 2025-036 |
+| 20.05.2026 | 01.08.2026 | Art. 3, Abs. 3 | geändert | 2026-024 |
+| 20.05.2026 | 01.08.2026 | Art. 3, Abs. 3, a) | aufgehoben | 2026-024 |
+| 20.05.2026 | 01.08.2026 | Art. 3, Abs. 3, b) | aufgehoben | 2026-024 |
+| 20.05.2026 | 01.08.2026 | Art. 4, Abs. 2 | geändert | 2026-024 |
+| 20.05.2026 | 01.08.2026 | Art. 9, Abs. 2 | geändert | 2026-024 |
+| 20.05.2026 | 01.08.2026 | Art. 19, Abs. 2 | geändert | 2026-024 |
+| 20.05.2026 | 01.08.2026 | Art. 25, Abs. 1 | geändert | 2026-024 |
+| 20.05.2026 | 01.08.2026 | Art. 25, Abs. 1, a) | eingefügt | 2026-024 |
+| 20.05.2026 | 01.08.2026 | Art. 25, Abs. 1, b) | eingefügt | 2026-024 |
 
 [^1]: sGS 215.1.
 [^2]: In Vollzug ab 1. Oktober 2025.
