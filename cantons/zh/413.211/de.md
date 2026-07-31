@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.211"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2026-04-01"
-source: "https://zh.odat.ch/cc/413.211-132.html"
+version: "2026-08-01"
+source: "https://zh.odat.ch/cc/413.211-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21693"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -212,21 +212,25 @@ Der Kanton führt folgende Schultypen:
 
 <sup>2</sup> Die Lang- und Kurzgymnasien können zusätzlich Angebote führen, in denen ein Teil des Unterrichts in einer Fremdsprache erteilt wird.
 
+###### § 19d[^12] Dauer einer Lektion
+
+Eine Lektion dauert 45 Minuten.
+
 ###### § 20 Umteilung
 
 <sup>1</sup> Schulen, die überbelegt oder mangelhaft ausgelastet sind, sorgen durch die Umteilung von Schülerinnen und Schülern untereinander für den notwendigen Ausgleich.
 
 <sup>2</sup> Das Mittelschul- und Berufsbildungsamt entscheidet über die Umteilung, wenn keine Einigung erzielt werden kann. Massgebend sind dabei Kriterien wie das gewählte Profil, die Verbindungen mit öffentlichen Verkehrsmitteln oder das Alter der Schülerinnen und Schüler.
 
-<sup>3</sup> Über Umteilungen, die das Liceo artistico betreffen, entscheidet die Schulleitung des Liceo artistico insbesondere aufgrund der künstlerischen Eignung der Schülerinnen und Schüler. Die Schulleitung bestimmt die einzureichenden Unterlagen. Das Mittelschul- und Berufsbildungsamt entscheidet über die Umteilung, wenn keine Einigung erzielt werden kann.[^12]
+<sup>3</sup> Über Umteilungen, die das Liceo artistico betreffen, entscheidet die Schulleitung des Liceo artistico insbesondere aufgrund der künstlerischen Eignung der Schülerinnen und Schüler. Die Schulleitung bestimmt die einzureichenden Unterlagen. Das Mittelschul- und Berufsbildungsamt entscheidet über die Umteilung, wenn keine Einigung erzielt werden kann.[^13]
 
-# 7.[^9] Absenzen, Dispensationen und Jokertage[^13]
+# 7.[^9] Absenzen, Dispensationen und Jokertage[^14]
 
-###### § 21[^14] Geltungsbereich
+###### § 21[^15] Geltungsbereich
 
 §§ 22–35 gelten nicht für die Kantonale Maturitätsschule für Erwachsene.
 
-###### § 22[^14] Absenzen – a. Grundsatz
+###### § 22[^15] Absenzen – a. Grundsatz
 
 <sup>1</sup> Eine Abwesenheit gilt als Absenz, wenn eine Schülerin oder ein Schüler dem Unterricht ganz oder teilweise fernbleibt:
 
@@ -236,7 +240,7 @@ Der Kanton führt folgende Schultypen:
 
 <sup>2</sup> Als entschuldigt gilt eine Absenz, für welche die Schülerin oder der Schüler einen Entschuldigungsgrund nachweisen kann.
 
-###### § 23[^14] b. Entschuldigungsgründe
+###### § 23[^15] b. Entschuldigungsgründe
 
 <sup>1</sup> Als Entschuldigungsgründe gelten:
 
@@ -247,7 +251,7 @@ Der Kanton führt folgende Schultypen:
 
 <sup>2</sup> Die Schulleitung kann im Einzelfall weitere besondere Umstände als Entschuldigungsgründe anerkennen.
 
-###### § 24[^14] Dispensationen – a. Grundsatz
+###### § 24[^15] Dispensationen – a. Grundsatz
 
 <sup>1</sup> Möchte eine Schülerin oder ein Schüler dem Unterricht aus vorhersehbaren Gründen fernbleiben, ersucht sie oder er vorgängig um Dispensation.
 
@@ -255,7 +259,7 @@ Der Kanton führt folgende Schultypen:
 
 <sup>3</sup> Eine vollständige Dispensation von promotionsrelevanten Fächern ist nicht zulässig.
 
-###### § 25[^13] b. Dispensationsgründe
+###### § 25[^14] b. Dispensationsgründe
 
 <sup>1</sup> Als Dispensationsgründe gelten:
 
@@ -265,12 +269,11 @@ Der Kanton führt folgende Schultypen:
 - d. Vorbereitung und aktive Teilnahme an bedeutenden kulturellen und sportlichen Anlässen,
 - e. aussergewöhnlicher Förderbedarf von besonderen schulischen, künstlerischen oder sportlichen Begabungen,
 - f. Informationsveranstaltungen von Einrichtungen der Tertiärstufe, Schnupperlehren oder ähnliche Anlässe für die Berufsvorbereitung,
-- g. Militär-, ziviler Ersatz-, Zivilschutz- und Feuerwehrdienst,
-- h. [^7] vorhersehbare Abwesenheiten im Zusammenhang mit der Nutzung des Angebots an Schulsozialarbeit.
+- g. Militär-, zisviler Ersatz-, Zivilschutz- und Feuerwehrdienst, h.[^7] vorhersehbare Abwesenheiten im Zusammenhang mit der Nutzung des Angebots an Schulsozialarbeit.
 
 <sup>2</sup> Die Schulleitung kann im Einzelfall weitere besondere Umstände als Dispensationsgründe anerkennen.
 
-###### § 26[^13] Gesuch – a. Form
+###### § 26[^14] Gesuch – a. Form
 
 <sup>1</sup> Schülerinnen und Schüler reichen das Gesuch um Entschuldigung einer Absenz oder um Dispensation schriftlich und unterzeichnet der Schulleitung oder der von ihr bezeichneten Stelle ein und legen die von der Schulleitung bezeichneten Unterlagen bei.
 
@@ -278,7 +281,7 @@ Der Kanton führt folgende Schultypen:
 
 <sup>3</sup> Bis zur Volljährigkeit ist das Gesuch durch die Inhaberin oder den Inhaber der elterlichen Sorge oder andere Erziehungsberechtigte zu unterzeichnen. Gesuche um Entschuldigung einer Absenz gemäss § 23 Abs. 1 lit. d oder um Dispensation gemäss § 25 Abs. 1 lit. h können auch von den Schulsozialarbeitenden unterzeichnet werden.[^9]
 
-###### § 27[^13] b. ärztliches Zeugnis
+###### § 27[^14] b. ärztliches Zeugnis
 
 <sup>1</sup> Bleiben Schülerinnen und Schüler dem Unterricht wegen Krankheit oder Unfall fern, reichen sie mit dem Gesuch ein ärztliches Zeugnis ein bei
 
@@ -288,18 +291,18 @@ Der Kanton führt folgende Schultypen:
 
 <sup>2</sup> Die Schulleitung kann eine Untersuchung bei einer von ihr bezeichneten Vertrauensärztin oder einem von ihr bezeichneten Vertrauensarzt anordnen, wenn begründete Zweifel an der Richtigkeit des ärztlichen Zeugnisses bestehen.
 
-###### § 28[^13] c. Frist
+###### § 28[^14] c. Frist
 
 Schülerinnen und Schüler reichen das Gesuch ein bei
 
 - a. Absenzen, sobald es die Umstände erlauben,
 - b. Dispensationen mindestens 14 Tage im Voraus.
 
-###### § 29[^13] d. Entscheid
+###### § 29[^14] d. Entscheid
 
 Die Schulleitung oder die von ihr bezeichnete Stelle entscheidet über das Gesuch schriftlich.
 
-###### § 30[^13] Jokertage – a. Grundsatz
+###### § 30[^14] Jokertage – a. Grundsatz
 
 <sup>1</sup> Schülerinnen und Schüler können dem Unterricht während zweier Tage pro Schuljahr ohne Vorliegen von Dispensationsgründen fernbleiben (Jokertage).
 
@@ -307,13 +310,13 @@ Die Schulleitung oder die von ihr bezeichnete Stelle entscheidet über das Gesuc
 
 <sup>3</sup> Nicht bezogene Jokertage verfallen am Ende jedes Schuljahres.
 
-###### § 31[^13] b. Mitteilung
+###### § 31[^14] b. Mitteilung
 
 <sup>1</sup> Schülerinnen und Schüler teilen der Schulleitung oder der von ihr bezeichneten Stelle den Bezug eines Jokertages mindestens 14 Tage im Voraus schriftlich mit.
 
 <sup>2</sup> Bis zur Volljährigkeit ist die Mitteilung durch die Inhaberin oder den Inhaber der elterlichen Sorge oder andere Erziehungsberechtigte zu unterzeichnen.
 
-###### § 32[^13] c. Sperrtage
+###### § 32[^14] c. Sperrtage
 
 <sup>1</sup> Die Schulleitung kann bestimmen, dass bei besonderen Veranstaltungen wie Sporttagen oder Projektwochen keine Jokertage bezogen werden können.
 
@@ -321,15 +324,15 @@ Die Schulleitung oder die von ihr bezeichnete Stelle entscheidet über das Gesuc
 
 <sup>3</sup> Die Schulleitung teilt die Sperrtage zu Beginn jedes Semesters mit.
 
-###### § 33[^13] d. Ablehnung
+###### § 33[^14] d. Ablehnung
 
 Die Schulleitung oder die von ihr bezeichnete Stelle teilt der Schülerin oder dem Schüler eine Ablehnung schriftlich mit.
 
-###### § 34[^13] Vermerk im Zeugnis
+###### § 34[^14] Vermerk im Zeugnis
 
 Das Zeugnis enthält keine Angaben zu Absenzen, Dispensationen und Jokertagen. Davon ausgenommen ist der Vermerk, dass eine Schülerin oder ein Schüler von einem Fach vollständig dispensiert worden ist.
 
-###### § 35[^13] Nachholen von Unterrichtsstoff und Leistungsbeurteilungen
+###### § 35[^14] Nachholen von Unterrichtsstoff und Leistungsbeurteilungen
 
 <sup>1</sup> Schülerinnen und Schüler, die den Unterricht wegen einer Absenz, einer Dispensation oder eines Jokertages verpassen, holen den versäumten Unterrichtsstoff selbstständig nach.
 
@@ -337,7 +340,7 @@ Das Zeugnis enthält keine Angaben zu Absenzen, Dispensationen und Jokertagen. D
 
 # 8.[^9] Finanzen
 
-###### § 36[^15][^16] Kostenbeitrag der Gemeinden
+###### § 36[^16][^17] Kostenbeitrag der Gemeinden
 
 <sup>1</sup> Die Beiträge gemäss § 31 Abs. 2 des Mittelschulgesetzes[^8] werden vom Mittelschul- und Berufsbildungsamt bei den für das Oberstufenschulwesen zuständigen Gemeinden erhoben.
 
@@ -349,25 +352,27 @@ Das Zeugnis enthält keine Angaben zu Absenzen, Dispensationen und Jokertagen. D
 
 <sup>5</sup> Die Bildungsdirektion erlässt Weisungen über die Berechnungsmodalitäten und den Verfahrensablauf.
 
-###### § 37[^17][^16] Entschädigung
+###### § 37[^18] Entschädigung
+
+, 14
 
 Die Bildungsdirektion regelt die Entschädigung für die Mitwirkung bei den Aufnahme- und Abschlussprüfungen an Mittelschulen.
 
 # 9.[^9] Übergangs- und Schlussbestimmungen
 
-###### § 38[^16] Professortitel
+###### § 38[^17] Professortitel
 
-Lehrpersonen kantonaler Mittelschulen, denen der Regierungsrat gestützt auf § 197 des Unterrichtsgesetzes[^18] den Titel einer Professorin oder eines Professors verliehen hat, können diesen weiterhin führen.
+Lehrpersonen kantonaler Mittelschulen, denen der Regierungsrat gestützt auf § 197 des Unterrichtsgesetzes[^19] den Titel einer Professorin oder eines Professors verliehen hat, können diesen weiterhin führen.
 
-###### § 39[^16] Zugehörigkeit zum Gesamtkonvent
+###### § 39[^17] Zugehörigkeit zum Gesamtkonvent
 
 Bis zur Überführung der Anstellungsverhältnisse der Lehrpersonen gemäss § 15 der Mittel- und Berufsschullehrerverordnung[^6] gelten für die Teilnahme der Lehrpersonen die bisherigen Konventsordnungen der Schulen.
 
-###### § 40[^16] Amtszeitbeschränkung
+###### § 40[^17] Amtszeitbeschränkung
 
 Die für die Anwendung der Amtszeitbeschränkung massgebliche Amtszeit beginnt mit dem Frühlingssemester 2000.
 
-###### § 41[^16] Inkrafttreten
+###### § 41[^17] Inkrafttreten
 
 Diese Verordnung tritt auf Beginn des Frühlingssemesters 2000 in Kraft.
 
@@ -382,11 +387,12 @@ Diese Verordnung tritt auf Beginn des Frühlingssemesters 2000 in Kraft.
 [^9]: Fassung gemäss RRB vom 24. September 2025 (OS 81, 92; ABl 2025-10-10). In Kraft seit 1. April 2026.
 [^10]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 607; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
 [^11]: Eingefügt durch RRB vom 25. August 2021 (OS 77, 104; ABl 2021-09-03). In Kraft seit 1. August 2023.
-[^12]: Eingefügt durch RRB vom 3. April 2019 (OS 74, 351; ABl 2019-04-12). In Kraft seit 1. August 2022 (OS 76, 266).
-[^13]: Eingefügt durch RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
-[^14]: Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
-[^15]: Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
-[^16]: Nummerierung gemäss RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
-[^17]: Eingefügt durch RRB vom 25. Mai 2005 (OS 60, 166). In Kraft seit 1. Mai 2005.
-[^18]: Aufgehoben.
-[^19]: Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
+[^12]: Eingefügt durch RRB vom 25. August 2021 (OS 77, 104; ABl 2021-09-03). In Kraft seit 1. August 2026.
+[^13]: Eingefügt durch RRB vom 3. April 2019 (OS 74, 351; ABl 2019-04-12). In Kraft seit 1. August 2022 (OS 76, 266).
+[^14]: Eingefügt durch RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^15]: Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^16]: Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
+[^17]: Nummerierung gemäss RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^18]: Eingefügt durch RRB vom 25. Mai 2005 (OS 60, 166). In Kraft seit 1. Mai 2005.
+[^19]: Aufgehoben.
+[^20]: Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
