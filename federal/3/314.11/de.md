@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2026-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20260701-de-xml-2.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20260801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 1. Juli 2026)
+vom 16. Januar 2019 (Stand am 1. August 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -671,6 +671,11 @@ Anhang 2
 | IX. Umweltschutzgesetz vom 7. Oktober 1983[^29] (USG) |  |
 | 9001. Benutzen einer öffentlichen Wertstoffsammelstelle ausserhalb der vorgeschriebenen Betriebszeiten (Art. 61 Abs. 1 Bst. a, Art. 12 Abs. 1 Bst. c USG) | [tab]50 |
 | 9002. Nichtmitführen des Begleitscheins beim Transport von Abfällen (Art. 61 Abs. 1 Bst. k USG, Art. 31 Abs. 4<sup>bis</sup> und 6 VeVA[^30]) | [tab]100 |
+| 9003. Wegwerfen oder Liegenlassen von kleinen Mengen von Siedlungsabfällen ausserhalb der vorgesehenen Sammlungen und Entsorgen von grösseren Mengen von Siedlungsabfällen ausserhalb der vorgesehenen Sammlungen oder Sammelstellen |  |
+| 1. Einzelner Kleinabfall wie ein Zigarettenstummel, eine Verpackung, eine Dose, eine Flasche, ein Kaugummi oder eine Zeitung (Art. 61 Abs. 4 und Art. 31*b* Abs. 7 USG) | 80 |
+| 2. Mehrere Kleinabfälle wie Zigarettenstummel, Verpackungen, Dosen, Flaschen, Kaugummi oder Zeitungen, ab zwei Stück bis zu einem Volumen von weniger als 17 Litern (Art. 61 Abs. 4 und Art. 31*b* Abs. 7 USG) | 100 |
+| 3. Siedlungsabfälle mit einer Gesamtmenge von 17 Litern oder mehr bis zu einem Volumen von 35 Litern (Art. 61 Abs. 1 Bst. i und Art. 31*b* Abs. 3 USG) | 150 |
+| 4. Siedlungsabfälle mit einer Gesamtmenge von mehr als 35 Litern bis zu einem Volumen von 110 Litern (Art. 61 Abs. 1 Bst. i und Art. 31*b* Abs. 3 USG) | 250 |
 | X. Bundesgesetz vom 3. Oktober 2008[^31] zum Schutz vor Passivrauchen |  |
 | 10001. Rauchen in geschlossenen, öffentlich zugänglichen Räumen <br>(Art. 2 Abs. 1, Art. 5 Abs. 1 Bst. a des Bundesgesetzes zum Schutz vor Passivrauchen) | [tab]80 |
 | XI. Waldgesetz vom 4. Oktober 1991[^32] (WaG) |  |
