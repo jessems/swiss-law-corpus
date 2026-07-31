@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "426.123"
 title: "Verordnung über das gestalterische Propädeutikum"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/244100/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1800"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Verordnung
 über das gestalterische Propädeutikum
-Vom 3. Mai 2017 (Stand 1. Juli 2024)
+Vom 3. Mai 2017 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 33a Abs. 2 und 5 des Schulgesetzes vom 17. März 1981 1) sowie § 50
-des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 2), *
+gestützt auf § 21 Abs. 1 des Mittelschulgesetzes (MSG) vom 23. September
+2025 1), *
 beschliesst:
 
 1. Allgemeines
@@ -37,46 +37,44 @@ Trägerschaft und Kursort
 Träger des gestalterischen Propädeutikums ist der Förderverein Medien Print Design. Das Propädeutikum wird an der Schule für Gestaltung Aargau in Aarau durchgeführt. *
 
 1)
-2)
 
-SAR 401.100
-SAR 423.120
+SAR 423.100
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 426.123
-2. Aufnahme
+2. Zulassung *
 § 4
-Aufnahme
+Zulassung *
 1
-In das gestalterische Propädeutikum wird aufgenommen, wer über einen Fachmittelschulausweis im Berufsfeld Gestaltung und Kunst verfügt und das zweistufige
-Aufnahmeverfahren erfolgreich durchlaufen hat. *
+In das gestalterische Propädeutikum wird zugelassen, wer über einen Fachmittelschulausweis im Berufsfeld Gestaltung und Kunst verfügt und das zweistufige Zulassungsverfahren erfolgreich durchlaufen hat. *
 § 5
-Zweistufiges Aufnahmeverfahren
+Zweistufiges Zulassungsverfahren *
 1
-In der ersten Stufe des Aufnahmeverfahrens haben die Kandidatinnen und Kandidaten ein gestalterisches Portfolio vorzulegen und ein Motivationsschreiben einzureichen.
+In der ersten Stufe des Zulassungsverfahrens haben die Kandidatinnen und Kandidaten ein gestalterisches Portfolio vorzulegen und ein Motivationsschreiben einzureichen. *
 2
-In der zweiten Stufe des Aufnahmeverfahrens haben die Kandidatinnen und Kandidaten im Rahmen einer Aufnahmeprüfung eine Aufgabenstellung aus verschiedenen
-Fachgruppen gemäss Anhang zu bearbeiten und an einem Aufnahmegespräch teilzunehmen.
+In der zweiten Stufe des Zulassungsverfahrens haben die Kandidatinnen und Kandidaten im Rahmen einer Zulassungsprüfung eine Aufgabenstellung aus verschiedenen Fachgruppen gemäss Anhang zu bearbeiten und an einem Zulassungsgespräch
+teilzunehmen. *
 § 6
 Zuständigkeit, Entscheid, Bewertung und Wiederholung
 1
 Das vom Organisationsstatut bezeichnete Organ entscheidet über die Zulassung zur
-zweiten Stufe des Aufnahmeverfahrens und über die Aufnahme.
+zweiten Stufe des Zulassungsverfahrens und über die Zulassung ins gestalterische
+Propädeutikum. *
 2
-Zur zweiten Stufe des Aufnahmeverfahrens wird nur zugelassen, wer in der ersten
-Stufe mindestens eine genügende Leistung erbracht hat.
+Zur zweiten Stufe des Zulassungsverfahrens wird nur zugelassen, wer in der ersten
+Stufe mindestens eine genügende Leistung erbracht hat. *
 3
 Wer in der zweiten Stufe eine mindestens genügende Leistung erbrachte, hat das
-zweistufige Aufnahmeverfahren erfolgreich durchlaufen.
+zweistufige Zulassungsverfahren erfolgreich durchlaufen. *
 4
 Bei der Bewertung stützt sich das vom Organisationsstatut bezeichnete Organ auf
 verschiedene Kriterien wie Originalität, Innovation, Form, Inhalt, Präsentation und
 Motivation.
 5
-Das zweistufige Aufnahmeverfahren kann frühestens nach Ablauf eines Jahrs einmal wiederholt werden.
+Das zweistufige Zulassungsverfahren kann frühestens nach Ablauf eines Jahrs einmal wiederholt werden. *
 
 3. Schülerinnen und Schüler
 § 7
@@ -129,26 +127,23 @@ Einen Ausweis über die erfolgreiche Absolvierung des gestalterischen Propädeut
 § 15
 Subsidiäres Recht
 1
-Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 3) anwendbar.
+Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 2) anwendbar.
 
 5. Schlussbestimmung
 § 16
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2017 in Kraft.
+§ 17 *
+2)
 
-3)
+…
 
 SAR 422.211
 
 3
 
 426.123
-§ 17 * Übergangsbestimmung
-1
-Schülerinnen und Schüler, die den Fachmittelschulausweis im Berufsfeld Erziehung und Gestaltung im Schuljahr 2021/22 oder zuvor erworben haben, werden in
-das gestalterische Propädeutikum aufgenommen, wenn sie das zweistufige Aufnahmeverfahren erfolgreich durchlaufen haben.
-
 Aarau, 3. Mai 2017
 
 Regierungsrat Aargau
@@ -174,6 +169,18 @@ Beschluss
 13.03.2024
 13.03.2024
 13.03.2024
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
 
 Inkrafttreten
 01.08.2017
@@ -187,6 +194,18 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.07.2024
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
 
 Element
 Erlass
@@ -200,6 +219,18 @@ Titel 4.
 § 12
 § 13
 § 14
+Ingress
+Titel 2.
+§4
+§ 4 Abs. 1
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 5
+§ 17
 
 Änderung
 Erstfassung
@@ -212,6 +243,18 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 
 AGS Fundstelle
@@ -226,6 +269,18 @@ AGS Fundstelle
 2024/04-03
 2024/04-03
 2024/04-03
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
 
 5
 
@@ -235,14 +290,26 @@ AGS Fundstelle
 Element
 Erlass
 Ingress
+Ingress
 § 1 Abs. 1
 § 3 Abs. 1
+Titel 2.
+§4
 § 4 Abs. 1
+§ 4 Abs. 1
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 5
 Titel 4.
 § 11
 § 12
 § 13
 § 14
+§ 17
 § 17
 
 6
@@ -250,31 +317,66 @@ Titel 4.
 Beschluss
 03.05.2017
 13.03.2024
+13.05.2026
 27.10.2021
 18.03.2020
+13.05.2026
+13.05.2026
 27.10.2021
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
 13.03.2024
 13.03.2024
 13.03.2024
 13.03.2024
 13.03.2024
 27.10.2021
+13.05.2026
 
 Inkrafttreten
 01.08.2017
 01.07.2024
+01.08.2026
 01.08.2022
 01.05.2020
+01.08.2026
+01.08.2026
 01.08.2022
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
 01.07.2024
 01.07.2024
 01.07.2024
 01.07.2024
 01.07.2024
 01.08.2022
+01.08.2026
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -285,19 +387,32 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
 
 AGS Fundstelle
 2017/5-23
 2024/04-03
+2026/05-11
 2022/10-04
 2020/5-09
+2026/05-11
+2026/05-11
 2022/10-04
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
+2026/05-11
 2024/04-03
 2024/04-03
 2024/04-03
 2024/04-03
 2024/04-03
 2022/10-04
+2026/05-11
 
 423.123
 Anhang 1 (Stand 1. August 2017)
