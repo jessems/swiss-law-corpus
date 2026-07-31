@@ -3,225 +3,118 @@ jurisdiction: "GR"
 number: "421.850"
 title: "Verordnung über die Schulzahnpflege"
 lang: "it"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/242172/it"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/263025/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8920"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-421.850
-
 Ordinanza sul servizio dentistico scolastico
-del 3 luglio 2007 (stato 1 agosto 2012)
 
-emanata dal Governo il 3 luglio 2007
-visti l'art. 6 della legge sulle scuole dell'infanzia del 17 maggio 1992 1), l'art. 9 della
-legge scolastica del 26 novembre 2000 2) e l'art. 5a della legge sugli andicappati del
-18 febbraio 19793)
+del 7 aprile 2026 (stato 1 agosto 2026)
 
-1. In generale
-Art. 1
-Campo d'applicazione
-1
-Sono soggetti al servizio dentistico scolastico i bambini di scuola dell'infanzia e gli
-allievi durante la scolarità obbligatoria.
-Art. 2
-Oggetto
-1
-Il servizio dentistico scolastico comprende:
-a)
-provvedimenti per il mantenimento dell'igiene orale;
-b)
-il controllo annuale della dentatura.
-Art. 3
-Cantone
-1
-L'Ufficio dell'igiene pubblica è competente per la vigilanza sullo svolgimento del
-servizio dentistico scolastico.
-Art. 4
-Dentisti scolastici
-1
-Gli enti responsabili designano i dentisti scolastici e li incaricano di svolgere il
-controllo annuale della dentatura. Essi possono gestire una propria clinica dentaria
-scolastica.
+emanata dal Governo il 7 aprile 2026
 
-1)
-2)
-3)
+visti l'art. 45 cpv. 1 della Costituzione cantonale[^1] e l'art. 51 della legge per le scuole popolari del Cantone dei Grigioni[^2]
 
-CSC 420.500
-CSC 421.000
-CSC 440.000
+# 1. In generale
 
-* Tabelle con le modifiche in fondo all'atto normativo
+###### Art. 1 Campo d'applicazione
 
-1
+<sup>1</sup> Sono soggetti al servizio dentistico scolastico tutti i bambini e gli adolescenti per la durata dell'obbligo scolastico.
 
-421.850
-Art. 5
-Istruttori
-1
-L'Ordine dei dentisti grigionesi rispettivamente i comuni che gestiscono una propria clinica dentaria scolastica designano il numero di istruttori necessario per attuare i provvedimenti per il mantenimento dell'igiene orale. Essi provvedono alla formazione e al perfezionamento adeguati degli istruttori.
-Art. 6
-Coordinatori
-1
-Gli enti responsabili designano di regola per ogni scuola dell'infanzia rispettivamente per ogni sede scolastica una persona competente per il coordinamento del servizio dentistico scolastico.
-Art. 7
-Regolamenti, contratti
-1
-Gli enti responsabili sono tenuti a consegnare all'Ufficio dell'igiene pubblica una
-copia dei regolamenti sul servizio dentistico scolastico e dei contratti stipulati con i
-dentisti scolastici.
+###### Art. 2 Oggetto
 
-2. Svolgimento
-Art. 8
-Provvedimenti per il mantenimento dell'igiene orale
-1
-I coordinatori provvedono allo svolgimento dei provvedimenti per il mantenimento
-dell'igiene orale.
-2
-Due volte per anno scolastico, gli istruttori tengono in ogni classe della scuola
-dell'infanzia e della scuola elementare una lezione sul mantenimento dell'igiene orale.
-3
-Essi provvedono a istruire le persone esercitanti l'autorità parentale riguardo ai
-provvedimenti adeguati per il mantenimento dell'igiene orale.
-4
-Gli insegnanti rispettivamente gli assistenti dentari scolastici incaricati dagli enti
-responsabili svolgono inoltre quattro volte per anno scolastico esercizi sulla tecnica
-di spazzolatura secondo le indicazioni degli istruttori.
-Art. 9
-Controllo della dentatura
-1
-I coordinatori provvedono allo svolgimento dell'annuale controllo della dentatura.
-2
-I dentisti scolastici controllano la dentatura dei bambini e degli adolescenti una
-volta per anno scolastico. Nell'ultimo anno di scuola obbligatoria deve inoltre essere
-effettuata una radiografia bite-wing.
-3
-Al momento della sua ammissione alla scuola dell'infanzia rispettivamente alla
-scuola popolare ogni bambino riceve un libretto del servizio dentistico scolastico, in
-cui vengono iscritti i reperti.
+<sup>1</sup> Il servizio dentistico scolastico comprende:
 
-2
+- a) provvedimenti per il mantenimento dell'igiene orale;
+- b) il controllo annuale della dentatura.
 
-421.850
-4
+###### Art. 3 Cantone
 
-Gli enti responsabili possono permettere alle persone esercitanti l'autorità parentale
-di far effettuare il controllo della dentatura a proprie spese dal dentista privato. Gli
-enti responsabili devono in questo caso assicurarsi che il controllo della dentatura
-venga effettuato entro la fine di ogni anno scolastico e che la radiografia bite-wing
-venga effettuata entro la fine dell'ultimo anno scolastico della scolarità obbligatoria.
-Art. 10
-Cura
-1
-La cura dei bambini e degli adolescenti da parte del dentista scolastico necessita
-dell'autorizzazione delle persone esercitanti l'autorità parentale. *
-2
-Le persone esercitanti l'autorità parentale sono libere di far curare i bambini o gli
-adolescenti dal dentista privato.
+<sup>1</sup> L'Ufficio della sanità è competente per la vigilanza sullo svolgimento del servizio dentistico scolastico.
 
-3. Finanziamento
-Art. 11
+###### Art. 4 Dentisti scolastici
 
-Assunzione delle spese
-1. Cantone
-1
-Le spese per l'istruzione e l'intervento degli istruttori, incluso il materiale didattico,
-sono a carico del Cantone.
-2
-Il Governo disciplina in un mandato di prestazioni le prestazioni da fornire
-dall'Ordine dei dentisti grigionesi rispettivamente dai comuni che gestiscono una
-propria clinica dentaria scolastica e il relativo indennizzo.
-Art. 12
-2. Enti responsabili
-1
-Le spese per l'intervento dei coordinatori, per gli esercizi sulla tecnica di spazzola tura e per il materiale necessario allo svolgimento dei provvedimenti per il mantenimento dell'igiene orale sono a carico degli enti responsabili.
-2
-Le spese per il controllo della dentatura da parte dei dentisti scolastici sono a carico
-degli enti responsabili.
-Art. 13
-3. Persone esercitanti l'autorità parentale
-1
-Le spese di cura sono a carico delle persone esercitanti l'autorità parentale.
-Art. 14
-Tariffa
-1
-I dentisti scolastici vengono indennizzati secondo la tariffa per dentisti scolastici
-della Società svizzera di odontologia e stomatologia (estratto della tariffa dentistica
-generale per la medicina dentaria infantile e la profilassi scolastica). La stessa tariffa
-deve essere applicata anche per il calcolo delle quote a carico delle persone esercitanti l'autorità parentale.
+<sup>1</sup> Gli enti responsabili designano i dentisti scolastici e li incaricano di svolgere il controllo annuale della dentatura. Essi possono gestire una propria clinica dentaria scolastica.
 
-3
+###### Art. 5 Istruttori
 
-421.850
-Art. 15
-Fatturazione
-1
-Al più tardi alla fine dell'anno scolastico, i dentisti scolastici presentano agli enti
-responsabili fatture separate per i controlli e le cure. Gli enti responsabili provvedono alla riscossione delle quote a carico delle persone esercitanti l'autorità parentale.
-Le spese non recuperabili sono a carico degli enti responsabili.
+<sup>1</sup> L'Ordine dei dentisti grigionesi rispettivamente i comuni che gestiscono una propria clinica dentaria scolastica designano il numero di istruttori necessario per attuare i provvedimenti per il mantenimento dell'igiene orale. Essi provvedono alla formazione e al perfezionamento adeguati degli istruttori.
 
-4. Disposizioni finali
-Art. 16
-Entrata in vigore
-1
-La presente ordinanza entra in vigore il 1° agosto 2007 e si applica la prima volta
-per l'anno di scuola dell'infanzia rispettivamente per l'anno scolastico 2007/2008.
-2
-L'ordinanza concernente il servizio dentistico nelle scuole del 5 settembre 1995 4) è
-abrogata.
+###### Art. 6 Coordinatori
 
-4)
+<sup>1</sup> Gli enti responsabili designano di regola per ogni scuola dell'infanzia rispettivamente per ogni sede scolastica una persona competente per il coordinamento del servizio dentistico scolastico.
 
-4
+###### Art. 7 Regolamenti, contratti
 
-AGS 1995, 3440 e AGS 2003, FUC 482
+<sup>1</sup> Gli enti responsabili sono tenuti a trasmettere all'Ufficio della sanità e al segretariato dell'Ordine dei dentisti grigionesi (ODG) una copia ciascuno dei regolamenti sul servizio dentistico scolastico e dei contratti stipulati con i dentisti scolastici.
 
-421.850
+# 2. Svolgimento
+
+###### Art. 8 Provvedimenti per il mantenimento dell'igiene orale
+
+<sup>1</sup> I coordinatori provvedono allo svolgimento dei provvedimenti per il mantenimento dell'igiene orale.
+
+<sup>2</sup> Due volte per anno scolastico, gli istruttori tengono in ogni classe della scuola dell'infanzia e della scuola elementare una lezione sul mantenimento dell'igiene orale.
+
+<sup>3</sup> Essi provvedono a istruire le persone esercitanti l'autorità parentale riguardo ai provvedimenti adeguati per il mantenimento dell'igiene orale.
+
+<sup>4</sup> In aggiunta, quattro volte per anno scolastico gli insegnanti svolgono esercizi sulla tecnica di spazzolatura in base alle indicazioni degli istruttori.
+
+###### Art. 9 Controllo della dentatura
+
+<sup>1</sup> I coordinatori provvedono allo svolgimento dell'annuale controllo della dentatura.
+
+<sup>2</sup> I dentisti scolastici controllano la dentatura dei bambini e degli adolescenti una volta per anno scolastico. Nell'ultimo anno di scuola obbligatoria devono inoltre essere effettuate radiografie bite-wing.
+
+<sup>3</sup> Durante la scolarità obbligatoria, per i bambini e gli adolescenti viene tenuto un libretto del servizio dentistico scolastico, sul quale vengono riportati i referti. Il libretto del servizio dentistico scolastico viene consegnato ai bambini e agli adolescenti al momento dell'uscita.
+
+<sup>4</sup> Gli enti responsabili possono permettere alle persone esercitanti l'autorità parentale di far effettuare il controllo della dentatura a proprie spese dal dentista privato. Gli enti responsabili devono in questo caso assicurarsi che il controllo della dentatura venga effettuato entro la fine di ogni anno scolastico e che le radiografie bite-wing vengano effettuate entro la fine dell'ultimo anno scolastico della scolarità obbligatoria.
+
+###### Art. 10 Cure
+
+<sup>1</sup> Affinché il dentista scolastico possa prestare cure ai bambini e agli adolescenti è necessaria l'autorizzazione delle persone esercitanti l'autorità parentale.
+
+<sup>2</sup> Le persone esercitanti l'autorità parentale sono libere di far curare i bambini o gli adolescenti dal dentista privato.
+
+# 3. Finanziamento
+
+###### Art. 11 Assunzione delle spese 1. Cantone
+
+<sup>1</sup> Le spese per l'istruzione e l'intervento degli istruttori, incluso il materiale didattico, sono a carico del Cantone.
+
+<sup>2</sup> Il Governo disciplina in un mandato di prestazioni le prestazioni da fornire dall'Ordine dei dentisti grigionesi rispettivamente dai comuni che gestiscono una propria clinica dentaria scolastica e il relativo indennizzo.
+
+###### Art. 12 2. Enti responsabili
+
+<sup>1</sup> Le spese per l'intervento dei coordinatori, per gli esercizi sulla tecnica di spazzolatura e per il materiale necessario allo svolgimento dei provvedimenti per il mantenimento dell'igiene orale sono a carico degli enti responsabili.
+
+<sup>2</sup> Le spese per il controllo della dentatura da parte dei dentisti scolastici sono a carico degli enti responsabili.
+
+###### Art. 13 3. Persone esercitanti l'autorità parentale
+
+<sup>1</sup> Le spese di cura sono a carico delle persone esercitanti l'autorità parentale.
+
+###### Art. 14 Tariffa
+
+<sup>1</sup> Per i controlli della dentatura, i dentisti scolastici vengono indennizzati secondo la tariffa dei dentisti AINF/AM/AI concordata tra la Società svizzera di odontologia e stomatologia (SSO) e le assicurazioni sociali federali (assicurazione infortuni, militare e per l'invalidità). Il valore del punto tariffario ammonta a 1.00 franchi.
+
+###### Art. 15 Fatturazione
+
+<sup>1</sup> I dentisti scolastici presentano agli enti responsabili la fattura per i controlli annuali della dentatura al più tardi alla fine dell'anno scolastico.
 
 Tabella modifiche - Secondo decisione
-Decisione
-03.07.2007
-16.04.2012
 
-Entrata in vigore
-01.08.2007
-01.08.2012
-
-Elemento
-atto normativo
-Art. 10 cpv. 1
-
-Cambiamento
-prima versione
-modifica
-
-Rimando AGS
--
-
-5
-
-421.850
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 07.04.2026 | 01.08.2026 | atto normativo | prima versione | 2026-007 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 10 cpv. 1
 
-6
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 07.04.2026 | 01.08.2026 | prima versione | 2026-007 |
 
-Decisione
-03.07.2007
-16.04.2012
-
-Entrata in vigore
-01.08.2007
-01.08.2012
-
-Cambiamento
-prima versione
-modifica
-
-Rimando AGS
--
+[^1]: CSC 110.100
+[^2]: CSC 421.000

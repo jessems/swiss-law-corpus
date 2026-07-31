@@ -3,213 +3,118 @@ jurisdiction: "GR"
 number: "421.850"
 title: "Verordnung über die Schulzahnpflege"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/242172/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/263025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8920"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-421.850
-
 Verordnung über die Schulzahnpflege
-Vom 3. Juli 2007 (Stand 1. August 2012)
 
-Gestützt Art. 6 des Kindergartengesetzes vom 17. Mai 19921), Art. 9 des Schulgesetzes vom 26. November 20002) und Art. 5a des Behindertengesetzes vom 18. Februar
-19793)
-von der Regierung erlassen am 3. Juli 2007
+Vom 7. April 2026 (Stand 1. August 2026)
 
-1. Allgemeines
-Art. 1
-Geltungsbereich
-1
-Der Schulzahnpflege unterstehen die Kinder des Kindergartens und die Schülerinnen und Schüler während der Dauer der Schulpflicht.
-Art. 2
-Gegenstand
-1
-Die Schulzahnpflege umfasst:
-a)
-Massnahmen zur Erhaltung der Mundgesundheit;
-b)
-die jährliche Kontrolle des Gebisses.
-Art. 3
-Kanton
-1
-Das Gesundheitsamt ist für die Aufsicht über die Durchführung der Schulzahnpflege zuständig.
-Art. 4
-Schulzahnärztinnen/-ärzte
-1
-Die Trägerschaften bezeichnen die Schulzahnärztinnen beziehungsweise Schulzahnärzte und beauftragen diese mit der jährlichen Kontrolle des Gebisses. Sie können eine eigene Schulzahnklinik führen.
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung[^1] und Art. 51 des Gesetzes für die Volksschulen des Kantons Graubünden[^2]
 
-1)
-2)
-3)
+von der Regierung erlassen am 7. April 2026
 
-BR 420.500
-BR 421.000
-BR 440.000
+# 1. Allgemeines
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 1 Geltungsbereich
 
-1
+<sup>1</sup> Der Schulzahnpflege unterstehen die Kinder und Jugendlichen während der Dauer der obligatorischen Schulpflicht.
 
-421.850
-Art. 5
-Instruktorinnen/Instruktoren
-1
-Die Graubündner Zahnärztegesellschaft beziehungsweise die Gemeinden mit einer
-eigenen Schulzahnklinik bezeichnen die für die Durchführung der Massnahmen zur
-Erhaltung der Mundgesundheit notwendige Anzahl Instruktorinnen beziehungsweise
-Instruktoren. Sie sorgen für eine adäquate Aus- und Weiterbildung der Instruktorinnen beziehungsweise Instruktoren.
-Art. 6
-Koordinatorinnen/Koordinatoren
-1
-Die Trägerschaften bezeichnen in der Regel für jeden Kindergarten beziehungsweise für jedes Schulhaus eine für die Koordination der Schulzahnpflege zuständige
-Person.
-Art. 7
-Reglemente, Verträge
-1
-Reglemente über die Schulzahnpflege und Verträge mit Schulzahnärztinnen beziehungsweise Schulzahnärzten sind von den Trägerschaften in je einer Ausfertigung
-dem Gesundheitsamt zuzustellen.
+###### Art. 2 Gegenstand
 
-2. Durchführung
-Art. 8
-Massnahmen zur Erhaltung der Mundgesundheit
-1
-Die Koordinatorinnen beziehungsweise Koordinatoren sorgen für die Durchführung der Massnahmen zur Erhaltung der Mundgesundheit.
-2
-Die Instruktorinnen beziehungsweise Instruktoren halten in jeder Klasse des Kindergartens und der Primarschule zweimal pro Schuljahr eine Lektion zur Erhaltung
-der Mundgesundheit.
-3
-Sie sorgen für die Aufklärung der Erziehungsberechtigten über zweckmässige
-Massnahmen zur Erhaltung der Mundgesundheit.
-4
-Die Lehrpersonen beziehungsweise die von den Trägerschaften beauftragten
-Schulzahnpflege-Helferinnen beziehungsweise Schulzahnpflege-Helfer führen gemäss den Vorgaben der Instruktorinnen beziehungsweise Instruktoren zusätzlich
-viermal pro Schuljahr eine Zahnbürstübung durch.
-Art. 9
-Kontrolle des Gebisses
-1
-Die Koordinatorinnen beziehungsweise Koordinatoren sorgen für die Durchführung der jährlichen Kontrolle des Gebisses.
-2
-Die Schulzahnärztinnen beziehungsweise Schulzahnärzte kontrollieren das Gebiss
-der Kinder und Jugendlichen einmal pro Schuljahr. Im letzten obligatorischen Schuljahr ist zusätzlich eine Bissflügel-Röntgenaufnahme (Bite-Wing-Aufnahme) durchzuführen.
+<sup>1</sup> Die Schulzahnpflege umfasst:
 
-2
+- a) Massnahmen zur Erhaltung der Mundgesundheit;
+- b) die jährliche Kontrolle des Gebisses.
 
-421.850
-3
+###### Art. 3 Kanton
 
-Jedes Kind erhält beim Eintritt in den Kindergarten beziehungsweise in die Schule
-ein Schulzahnpflegeheft, in welches Befunde eingetragen werden.
-4
-Die Trägerschaften können den Erziehungsberechtigten gestatten, die Kontrolle des
-Gebisses auf eigene Kosten durch die Privatzahnärztin beziehungsweise den Privatzahnarzt vornehmen zu lassen. Die Trägerschaften haben diesfalls sicherzustellen,
-dass die Kontrolle des Gebisses jeweils bis zum Ende des Schuljahres und die Bissflügel-Röntgenaufnahmen bis zum Ende des letzten Schuljahres der obligatorischen
-Schulzeit vorgenommen werden.
-Art. 10
-Behandlung
-1
-Eine Behandlung der Kinder und Jugendlichen durch die Schulzahnärztinnen beziehungsweise Schulzahnärzte bedarf der Zustimmung der Erziehungsberechtigten. *
-2
-Den Erziehungsberechtigten steht es frei, die Kinder oder Jugendlichen bei der Privatzahnärztin beziehungsweise dem Privatzahnarzt behandeln zu lassen.
+<sup>1</sup> Das Gesundheitsamt ist für die Aufsicht über die Durchführung der Schulzahnpflege zuständig.
 
-3. Finanzierung
-Art. 11
+###### Art. 4 Schulzahnärztinnen/-ärzte
 
-Kostentragung
-1. Kanton
-1
-Die Kosten für die Schulung und den Einsatz der Instruktorinnen beziehungsweise
-Instruktoren einschliesslich der Lehrmittel gehen zu Lasten des Kantons.
-2
-Die Regierung regelt in einem Leistungsauftrag die von der Graubündner Zahnärztegesellschaft beziehungsweise den Gemeinden mit einer eigenen Schulzahnklinik
-zu erbringenden Leistungen und deren Entschädigung.
-Art. 12
-2. Trägerschaften
-1
-Die Kosten des Einsatzes der Koordinatorinnen beziehungsweise Koordinatoren,
-der Zahnbürstübungen und des für die Durchführung der Massnahmen zur Erhaltung
-der Mundgesundheit notwendigen Materials gehen zu Lasten der Trägerschaften.
-2
-Die Kosten für die Kontrolle des Gebisses durch die Schulzahnärztinnen beziehungsweise Schulzahnärzte gehen zu Lasten der Trägerschaften.
-Art. 13
-3. Erziehungsberechtigte
-1
-Behandlungskosten gehen zu Lasten der Erziehungsberechtigten.
+<sup>1</sup> Die Trägerschaften bezeichnen die Schulzahnärztinnen beziehungsweise Schulzahnärzte und beauftragen diese mit der jährlichen Kontrolle des Gebisses. Sie können eine eigene Schulzahnklinik führen.
 
-3
+###### Art. 5 Instruktorinnen/Instruktoren
 
-421.850
-Art. 14
-Tarif
-1
-Die Schulzahnärztinnen beziehungsweise Schulzahnärzte werden nach dem Schulzahnpflegetarif der Schweizerischen Zahnärztegesellschaft (Auszug aus dem allgemeinen Zahnarzt-Tarif für Kinderzahnmedizin und Schulprophylaxe) entschädigt.
-Dieser Tarif ist ebenfalls für die Berechnung der Kostenanteile der Erziehungsberechtigten anzuwenden.
-Art. 15
-Rechnungsstellung
-1
-Die Schulzahnärztinnen beziehungsweise Schulzahnärzte stellen den Trägerschaften spätestens auf Ende des Schuljahres für Kontrollen und Behandlungen getrennt
-Rechnung. Die Trägerschaften besorgen den Einzug der Kostenanteile der Erziehungsberechtigten. Nicht einbringbare Kosten gehen zu Lasten der Trägerschaften.
+<sup>1</sup> Die Graubündner Zahnärztegesellschaft beziehungsweise die Gemeinden mit einer eigenen Schulzahnklinik bezeichnen die für die Durchführung der Massnahmen zur Erhaltung der Mundgesundheit notwendige Anzahl Instruktorinnen beziehungsweise Instruktoren. Sie sorgen für eine adäquate Aus- und Weiterbildung der Instruktorinnen beziehungsweise Instruktoren.
 
-4. Schlussbestimmungen
-Art. 16
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. August 2007 in Kraft und findet erstmals für das
-Kindergartenjahr beziehungsweise das Schuljahr 2007/2008 Anwendung.
-2
-Die Verordnung über die Schulzahnpflege vom 5. September 19954) wird aufgehoben.
+###### Art. 6 Koordinatorinnen/Koordinatoren
 
-4)
+<sup>1</sup> Die Trägerschaften bezeichnen in der Regel für jeden Kindergarten beziehungsweise für jedes Schulhaus eine für die Koordination der Schulzahnpflege zuständige Person.
 
-4
+###### Art. 7 Reglemente, Verträge
 
-AGS 1995, 3440 und AGS 2003, KA 482
+<sup>1</sup> Reglemente über die Schulzahnpflege und Verträge mit Schulzahnärztinnen beziehungsweise Schulzahnärzten sind von den Trägerschaften in je einer Ausfertigung dem Gesundheitsamt und der Geschäftsstelle der Graubündner Zahnärztegesellschaft (GZG) zuzustellen.
 
-421.850
+# 2. Durchführung
+
+###### Art. 8 Massnahmen zur Erhaltung der Mundgesundheit
+
+<sup>1</sup> Die Koordinatorinnen beziehungsweise Koordinatoren sorgen für die Durchführung der Massnahmen zur Erhaltung der Mundgesundheit.
+
+<sup>2</sup> Die Instruktorinnen beziehungsweise Instruktoren halten in jeder Klasse des Kindergartens und der Primarschule zweimal pro Schuljahr eine Lektion zur Erhaltung der Mundgesundheit.
+
+<sup>3</sup> Sie sorgen für die Aufklärung der Erziehungsberechtigten über zweckmässige Massnahmen zur Erhaltung der Mundgesundheit.
+
+<sup>4</sup> Die Lehrpersonen führen gemäss den Vorgaben der Instruktorinnen beziehungsweise Instruktoren zusätzlich viermal pro Schuljahr eine Zahnbürstübung durch.
+
+###### Art. 9 Kontrolle des Gebisses
+
+<sup>1</sup> Die Koordinatorinnen beziehungsweise Koordinatoren sorgen für die Durchführung der jährlichen Kontrolle des Gebisses.
+
+<sup>2</sup> Die Schulzahnärztinnen beziehungsweise Schulzahnärzte kontrollieren das Gebiss der Kinder und Jugendlichen einmal pro Schuljahr. Im letzten obligatorischen Schuljahr sind zusätzlich Bissflügel-Röntgenaufnahmen (Bite-Wing-Aufnahmen) durchzuführen.
+
+<sup>3</sup> Während der obligatorischen Schulzeit wird für die Kinder und Jugendlichen ein Schulzahnpflegeheft geführt, in welches Befunde eingetragen werden. Das Schulzahnpflegeheft wird den Kindern und Jugendlichen beim Austritt ausgehändigt.
+
+<sup>4</sup> Die Trägerschaften können den Erziehungsberechtigten gestatten, die Kontrolle des Gebisses auf eigene Kosten durch die Privatzahnärztin beziehungsweise den Privatzahnarzt vornehmen zu lassen. Die Trägerschaften haben diesfalls sicherzustellen, dass die Kontrolle des Gebisses jeweils bis zum Ende des Schuljahres und die Bissflügel-Röntgenaufnahmen bis zum Ende des letzten Schuljahres der obligatorischen Schulzeit vorgenommen werden.
+
+###### Art. 10 Behandlung
+
+<sup>1</sup> Eine Behandlung der Kinder und Jugendlichen durch die Schulzahnärztinnen beziehungsweise Schulzahnärzte bedarf der Zustimmung der Erziehungsberechtigten.
+
+<sup>2</sup> Den Erziehungsberechtigten steht es frei, die Kinder oder Jugendlichen bei der Privatzahnärztin beziehungsweise dem Privatzahnarzt behandeln zu lassen.
+
+# 3. Finanzierung
+
+###### Art. 11 Kostentragung 1. Kanton
+
+<sup>1</sup> Die Kosten für die Schulung und den Einsatz der Instruktorinnen beziehungsweise Instruktoren einschliesslich der Lehrmittel gehen zu Lasten des Kantons.
+
+<sup>2</sup> Die Regierung regelt in einem Leistungsauftrag die von der Graubündner Zahnärztegesellschaft beziehungsweise den Gemeinden mit einer eigenen Schulzahnklinik zu erbringenden Leistungen und deren Entschädigung.
+
+###### Art. 12 2. Trägerschaften
+
+<sup>1</sup> Die Kosten des Einsatzes der Koordinatorinnen beziehungsweise Koordinatoren, der Zahnbürstübungen und des für die Durchführung der Massnahmen zur Erhaltung der Mundgesundheit notwendigen Materials gehen zu Lasten der Trägerschaften.
+
+<sup>2</sup> Die Kosten für die Kontrolle des Gebisses durch die Schulzahnärztinnen beziehungsweise Schulzahnärzte gehen zu Lasten der Trägerschaften.
+
+###### Art. 13 3. Erziehungsberechtigte
+
+<sup>1</sup> Behandlungskosten gehen zu Lasten der Erziehungsberechtigten.
+
+###### Art. 14 Tarif
+
+<sup>1</sup> Die Schulzahnärztinnen beziehungsweise Schulzahnärzte werden für die Kontrollen der Gebisse nach dem zwischen der Schweizerischen Zahnärzte-Gesellschaft (SSO) und den eidgenössischen Sozialversicherungen (Unfall-, Militär- und Invalidenversicherung) vereinbarten Zahnarzt-Tarif UV/MV/IV entschädigt. Der Taxpunktwert beträgt 1.00 Franken.
+
+###### Art. 15 Rechnungsstellung
+
+<sup>1</sup> Die Schulzahnärztinnen beziehungsweise Schulzahnärzte stellen den Trägerschaften spätestens auf Ende des Schuljahres für die jährlichen Kontrollen des Gebisses Rechnung.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-03.07.2007
-16.04.2012
 
-Inkrafttreten
-01.08.2007
-01.08.2012
-
-Element
-Erlass
-Art. 10 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-
-AGS Fundstelle
--
-
-5
-
-421.850
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 07.04.2026 | 01.08.2026 | Erlass | Erstfassung | 2026-007 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 10 Abs. 1
 
-6
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.04.2026 | 01.08.2026 | Erstfassung | 2026-007 |
 
-Beschluss
-03.07.2007
-16.04.2012
-
-Inkrafttreten
-01.08.2007
-01.08.2012
-
-Änderung
-Erstfassung
-geändert
-
-AGS Fundstelle
--
+[^1]: BR 110.100
+[^2]: BR 421.000
