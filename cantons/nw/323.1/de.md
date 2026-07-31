@@ -3,794 +3,350 @@ jurisdiction: "NW"
 number: "323.1"
 title: "Gesetz über die Aktenführung und die Archivierung"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257320/de"
+version: "2026-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/323.1/versions/1520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12772"
-format: "pdf"
+format: "lexwork"
 ---
 
 323.1
-Gesetz
-über die Aktenführung und die Archivierung *
+
+Gesetz<br>über die Aktenführung und die Archivierung \*
+
 (Archivierungsgesetz, ArchG)
-vom 17. Dezember 2008 (Stand 1. Januar 2026)
+
+vom 17.12.2008 (Stand 01.08.2026)
 
 Der Landrat von Nidwalden,
+
 gestützt auf Art. 23, 24 und 60 der Kantonsverfassung,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Dieses Gesetz bezweckt die Nachvollziehbarkeit staatlichen Handelns,
-die langfristige Gewährleistung der Rechtssicherheit, die rationelle Verwaltungsführung sowie die Förderung der Forschung und die Sicherstellung des Datenschutzes im Archivbereich.
-1
+<sup>1</sup> Dieses Gesetz bezweckt die Nachvollziehbarkeit staatlichen Handelns, die langfristige Gewährleistung der Rechtssicherheit, die rationelle Verwaltungsführung sowie die Förderung der Forschung und die Sicherstellung des Datenschutzes im Archivbereich.
 
-Es gewährleistet eine dauerhafte, zuverlässige und authentische Überlieferung staatlichen Handelns und eine möglichst breite Dokumentation
-der Nidwaldner Geschichte für die Öffentlichkeit und den Staat.
-2
+<sup>2</sup> Es gewährleistet eine dauerhafte, zuverlässige und authentische Überlieferung staatlichen Handelns und eine möglichst breite Dokumentation der Nidwaldner Geschichte für die Öffentlichkeit und den Staat.
 
-Art. 2
+###### Art. 2 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieses Gesetz gilt für die Aktenführung und Archivierung von Akten kantonaler und kommunaler Organe sowie für die Archivierung von Unterlagen Dritter in den Archiven.
 
-Dieses Gesetz gilt für die Aktenführung und Archivierung von Akten
-kantonaler und kommunaler Organe sowie für die Archivierung von Unterlagen Dritter in den Archiven.
-1
+<sup>2</sup> Vorbehalten bleiben besondere Bestimmungen eidgenössischer oder kantonaler Erlasse.
 
-Vorbehalten bleiben besondere Bestimmungen eidgenössischer oder
-kantonaler Erlasse.
-2
+###### Art. 3 Begriffe
 
-Art. 3
+<sup>1</sup> Organe sind Behörden oder Verwaltungsstellen:
 
-Begriffe
+- 1. des Kantons;
+- 2. der Gemeinden und Gemeindeverbände;
+- 3. der kantonalen und kommunalen selbständigen öffentlich-rechtlichen Körperschaften und Anstalten.
 
-Organe sind Behörden oder Verwaltungsstellen:
-1.
-des Kantons;
-2.
-der Gemeinden und Gemeindeverbände;
-3.
-der kantonalen und kommunalen selbständigen öffentlich-rechtlichen Körperschaften und Anstalten.
-1
+<sup>2</sup> Organe sind auch natürliche und juristische Personen, soweit sie von Organen gemäss Abs. 1 öffentliche Aufgaben zur Erfüllung übertragen bekommen haben.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Unterlagen sind, unabhängig von der Art des Informationsträgers, aufgezeichnete Informationen, die gelesen, betrachtet, gehört oder auf andere Weise erfasst werden können. Dazu gehören auch Hilfsmittel und ergänzende Daten, die für das Verständnis der Informationen und deren Nutzung notwendig sind.
 
-1
+<sup>4</sup> Akten sind diejenigen Unterlagen von Organen oder ihren Rechtsvorgängerinnen und Rechtsvorgängern, die Aufgaben, Organisation, Mittel und Abläufe der Organe beschreiben, oder die für die Organe geschäftsrelevant sind, indem sie ihr Handeln in den wesentlichen Arbeitsschritten und im Ergebnis nachvollziehbar machen.
 
-323.1
-Organe sind auch natürliche und juristische Personen, soweit sie von
-Organen gemäss Abs. 1 öffentliche Aufgaben zur Erfüllung übertragen
-bekommen haben.
-2
+<sup>5</sup> Als Archivgut gelten archivwürdige Unterlagen, die ein Archiv zur Aufbewahrung übernommen hat.
 
-Unterlagen sind, unabhängig von der Art des Informationsträgers, aufgezeichnete Informationen, die gelesen, betrachtet, gehört oder auf
-andere Weise erfasst werden können. Dazu gehören auch Hilfsmittel
-und ergänzende Daten, die für das Verständnis der Informationen und
-deren Nutzung notwendig sind.
-3
+<sup>6</sup> Archivwürdig sind Unterlagen, die administrativ, rechtlich, politisch, wirtschaftlich, sozial, historisch oder kulturell für Nidwalden von Bedeutung sind oder der Nachvollziehbarkeit staatlichen Handelns oder der Rechtssicherheit dienen.
 
-Akten sind diejenigen Unterlagen von Organen oder ihren Rechtsvorgängerinnen und Rechtsvorgängern, die Aufgaben, Organisation, Mittel
-und Abläufe der Organe beschreiben, oder die für die Organe geschäftsrelevant sind, indem sie ihr Handeln in den wesentlichen Arbeitsschritten und im Ergebnis nachvollziehbar machen.
-4
+<sup>7</sup> Für die Begriffe «Personendaten», «besonders schützenswerte Personendaten», «Persönlichkeitsprofil» und «betroffene Person» gelten die Definitionen des Gesetzes über den Datenschutz (Kantonales Datenschutzgesetz)[^1].
 
-Als Archivgut gelten archivwürdige Unterlagen, die ein Archiv zur Aufbewahrung übernommen hat.
-5
+###### Art. 4 Eigentumsverhältnisse
 
-Archivwürdig sind Unterlagen, die administrativ, rechtlich, politisch,
-wirtschaftlich, sozial, historisch oder kulturell für Nidwalden von Bedeutung sind oder der Nachvollziehbarkeit staatlichen Handelns oder der
-Rechtssicherheit dienen.
-6
+<sup>1</sup> Akten und Archivgut sind unveräusserliches Eigentum der öffentlichen Hand. Der Regierungsrat kann Ausnahmen bewilligen.
 
-Für die Begriffe «Personendaten», «besonders schützenswerte Personendaten», «Persönlichkeitsprofil» und «betroffene Person» gelten die
-Definitionen des Gesetzes über den Datenschutz (Kantonales Datenschutzgesetz)1).
-7
+<sup>2</sup> Dritte können Akten und Archivgut auch durch Ersitzung nicht erwerben.
 
-Art. 4
+# 2 Aktenführung
 
-Eigentumsverhältnisse
+###### Art. 5 Zuständigkeit
 
-Akten und Archivgut sind unveräusserliches Eigentum der öffentlichen
-Hand. Der Regierungsrat kann Ausnahmen bewilligen.
-1
+<sup>1</sup> Die Aktenführung obliegt den Organen.
 
-Dritte können Akten und Archivgut auch durch Ersitzung nicht erwerben.
-2
+<sup>2</sup> Organe, die öffentliche Aufgaben an natürliche oder juristische Personen übertragen haben, bleiben für die Einhaltung dieses Gesetzes verantwortlich.
 
-2 Aktenführung
-Art. 5
+###### Art. 6 Grundsätze
 
-Zuständigkeit
+<sup>1</sup> Die Organe führen ihre Akten so, dass ihr Handeln jederzeit in den wesentlichen Arbeitsschritten und im Ergebnis nachvollzogen werden kann und die Authentizität der Akten gewahrt bleibt.
 
-1
+<sup>2</sup> Die Aktenführung umfasst das Erstellen, Empfangen, Bearbeiten und Ablegen der Akten bis zur Ablieferung in die Archive.
 
-Die Aktenführung obliegt den Organen.
+###### Art. 7 Zwischenablagen
 
-1)
+<sup>1</sup> Die Organe bewahren ihre Akten in einer Zwischenablage auf, wo sie vor Beschädigung und Verlust geschützt sind.
 
-NG 232.1
+<sup>2</sup> Sie arbeiten bei der Einrichtung der Zwischenablage mit dem für sie zuständigen Archiv zusammen.
 
-2
+###### Art. 8 Anbietepflicht
 
-323.1
-Organe, die öffentliche Aufgaben an natürliche oder juristische Personen übertragen haben, bleiben für die Einhaltung dieses Gesetzes verantwortlich.
-2
+<sup>1</sup> Die Organe haben nicht mehr häufig benötigte Akten dem für sie zuständigen Archiv zur Übernahme anzubieten.
 
-Art. 6
+<sup>2</sup> Diese Verpflichtung gilt auch für Akten, die als geheim klassiert sind oder besonders schützenswerte Personendaten enthalten.
 
-Grundsätze
+<sup>3</sup> Akten aus dem Geschäftsverkehr der NKB mit Bankkunden und kommerziell sensible Akten aus dem Geschäftsverkehr der kantonalen selbständigen öffentlich-rechtlichen Körperschaften und Anstalten sowie ihrer privatrechtlichen Tochtergesellschaften fallen nicht unter die Anbietepflicht gemäss Abs. 1.
 
-Die Organe führen ihre Akten so, dass ihr Handeln jederzeit in den wesentlichen Arbeitsschritten und im Ergebnis nachvollzogen werden kann
-und die Authentizität der Akten gewahrt bleibt.
-1
+###### Art. 9 Aufbewahrung
 
-Die Aktenführung umfasst das Erstellen, Empfangen, Bearbeiten und
-Ablegen der Akten bis zur Ablieferung in die Archive.
-2
+<sup>1</sup> Die Organe bewahren ihre Akten bis zur Ablieferung an das Archiv auf.
 
-Art. 7
+###### Art. 10 Archivwürdigkeit
 
-Zwischenablagen
+<sup>1</sup> Die Archive beurteilen in Zusammenarbeit mit den anbietenden Organen, ob Akten archivwürdig sind.
 
-Die Organe bewahren ihre Akten in einer Zwischenablage auf, wo sie
-vor Beschädigung und Verlust geschützt sind.
-1
+<sup>2</sup> Das Staatsarchiv kann Akten als archivwürdig bezeichnen, die von den anderen Archiven als nicht archivwürdig eingestuft worden sind.
 
-Sie arbeiten bei der Einrichtung der Zwischenablage mit dem für sie
-zuständigen Archiv zusammen.
-2
+###### Art. 11 Ablieferung, Vernichtung
 
-Art. 8
+<sup>1</sup> Die Organe liefern Akten, die als archivwürdig bezeichnet worden sind, ihrem Archiv ab.
 
-Anbietepflicht
+<sup>2</sup> Sie vernichten die Akten, die auch das Staatsarchiv als nicht archivwürdig bezeichnet hat und nicht übernimmt. Jede solche Vernichtung ist zu dokumentieren.
 
-Die Organe haben nicht mehr häufig benötigte Akten dem für sie zuständigen Archiv zur Übernahme anzubieten.
-1
+# 3 Archivierung
 
-Diese Verpflichtung gilt auch für Akten, die als geheim klassiert sind
-oder besonders schützenswerte Personendaten enthalten.
-2
+###### Art. 12 Archive
 
-Akten aus dem Geschäftsverkehr der NKB mit Bankkunden und kommerziell sensible Akten aus dem Geschäftsverkehr der kantonalen selbständigen öffentlich-rechtlichen Körperschaften und Anstalten sowie ihrer privatrechtlichen Tochtergesellschaften fallen nicht unter die Anbietepflicht gemäss Abs. 1.
-3
+<sup>1</sup> Der Kanton, die Gemeinden und Gemeindeverbände sowie die kantonalen und kommunalen selbständigen öffentlich-rechtlichen Körperschaften und Anstalten sind zuständig für die Archivierung der Akten ihrer Organe und der von diesen beauftragten Organe gemäss Art. 3 Abs. 2.
 
-Art. 9
-1
+<sup>2</sup> Sie führen je ein Archiv, bezeichnen die verantwortliche Archivleitung und melden diese dem Staatsarchiv.
 
-Aufbewahrung
+<sup>3</sup> Die Archive sorgen für die dauerhafte Aufbewahrung, Erschliessung, Sicherung und Vermittlung des Archivguts.
 
-Die Organe bewahren ihre Akten bis zur Ablieferung an das Archiv auf.
+###### Art. 13 Aufgaben der Archivleitung
 
-Art. 10
+<sup>1</sup> Die Archivleitung erfüllt die den Archiven zugewiesenen Aufgaben und Befugnisse.
 
-Archivwürdigkeit
+<sup>2</sup> Die anderen Archivleitungen haben gegenüber ihren Organen die gleichen Aufgaben und Befugnisse wie das Staatsarchiv.
 
-Die Archive beurteilen in Zusammenarbeit mit den anbietenden Organen, ob Akten archivwürdig sind.
-1
+<sup>3</sup> Die Verfügungskompetenz der anderen Archive obliegt dem administrativen Rat, dem Vorstand von Gemeindeverbänden sowie der Geschäftsleitung der kantonalen und kommunalen selbständigen öffentlich-rechtlichen Körperschaften und Anstalten.
 
-Das Staatsarchiv kann Akten als archivwürdig bezeichnen, die von den
-anderen Archiven als nicht archivwürdig eingestuft worden sind.
-2
+<sup>4</sup> Die Gemeinde kann die Verfügungskompetenz in der Gesetzgebung einer Organisationseinheit übertragen. \*
 
-3
+###### Art. 14 Grundsätze
 
-323.1
-Art. 11
+<sup>1</sup> Archivgut wird dauerhaft aufbewahrt.
 
-Ablieferung, Vernichtung
+<sup>2</sup> Es darf ausser zur Bestandeserhaltung oder in begründeten Einzelfällen zu wissenschaftlichen Zwecken nicht verändert werden.
 
-Die Organe liefern Akten, die als archivwürdig bezeichnet worden sind,
-ihrem Archiv ab.
-1
+<sup>3</sup> Jede Veränderung ist zu dokumentieren.
 
-Sie vernichten die Akten, die auch das Staatsarchiv als nicht archivwürdig bezeichnet hat und nicht übernimmt. Jede solche Vernichtung ist
-zu dokumentieren.
-2
+###### Art. 15 Erschliessung, Sicherung, Restaurierung
 
-3 Archivierung
-Art. 12
+<sup>1</sup> Die Archive erschliessen das Archivgut fachgerecht durch Verzeichnisse.
 
-Archive
+<sup>2</sup> Sie bewahren das Archivgut sicher und sachgemäss auf und schützen es vor Beschädigung und Verlust.
 
-Der Kanton, die Gemeinden und Gemeindeverbände sowie die kantonalen und kommunalen selbständigen öffentlich-rechtlichen Körperschaften und Anstalten sind zuständig für die Archivierung der Akten ihrer Organe und der von diesen beauftragten Organe gemäss Art. 3
-Abs. 2.
-1
+<sup>3</sup> Ist Archivgut beschädigt, wird dieses restauriert oder eine Ersatzüberlieferung gebildet.
 
-Sie führen je ein Archiv, bezeichnen die verantwortliche Archivleitung
-und melden diese dem Staatsarchiv.
-2
+###### Art. 16 Anbieterecht
 
-Die Archive sorgen für die dauerhafte Aufbewahrung, Erschliessung,
-Sicherung und Vermittlung des Archivguts.
-3
+<sup>1</sup> Die Archivierungspflichtigen sind berechtigt, ihr Archivgut auf ihre Kosten dem Staatsarchiv zur Erschliessung oder dauernden Aufbewahrung zu übergeben.
 
-Art. 13
+<sup>2</sup> Die administrativen Räte der Gemeinden sind ermächtigt, die Verträge mit dem Staatsarchiv zur Übertragung des Archivguts abzuschliessen. Eine Genehmigung durch die Gemeindeversammlung ist nicht erforderlich. \*
 
-Aufgaben der Archivleitung
+###### Art. 17 Entzug des Archivierungsauftrags
 
-Die Archivleitung erfüllt die den Archiven zugewiesenen Aufgaben und
-Befugnisse.
-1
+<sup>1</sup> Das Staatsarchiv kann den anderen Archiven den Archivierungsauftrag entziehen, wenn sie ihre Aufgaben nicht wahrnehmen.
 
-Die anderen Archivleitungen haben gegenüber ihren Organen die gleichen Aufgaben und Befugnisse wie das Staatsarchiv.
-2
+<sup>2</sup> Es kann die Archivierung unter Kostenfolge zu Lasten des oder der Archivierungspflichtigen selbst übernehmen. Die Kosten beinhalten diejenigen für die Übernahme, die weitere Erschliessung, die Aufbewahrung und die Wiederherstellung von beschädigtem Archivgut.
 
-Die Verfügungskompetenz der anderen Archive obliegt dem
-administrativen Rat, dem Vorstand von Gemeindeverbänden sowie der
-Geschäftsleitung der kantonalen und kommunalen selbständigen öffentlich-rechtlichen Körperschaften und Anstalten.
-3
+###### Art. 18 Sammlungen, Archivdeposita, Schenkungen
 
-Die Gemeinde kann die Verfügungskompetenz in der Gesetzgebung
-einer Organisationseinheit übertragen. *
-4
+<sup>1</sup> Die Archive können archivwürdige Unterlagen Dritter, welche die staatliche Überlieferung sinnvoll ergänzen, sammeln oder diese als Archivdeposita oder als Schenkungen übernehmen.
 
-Art. 14
-1
+<sup>2</sup> Die Übernahme von Archivdeposita und Schenkungen ist vertraglich zu regeln.
 
-Grundsätze
+###### Art. 19 Vernichtung von Archivgut
 
-Archivgut wird dauerhaft aufbewahrt.
+<sup>1</sup> Die Auswahl des zu vernichtenden Archivguts erfolgt nach archivwissenschaftlichen Grundsätzen.
 
-Es darf ausser zur Bestandeserhaltung oder in begründeten Einzelfällen zu wissenschaftlichen Zwecken nicht verändert werden.
-2
+<sup>2</sup> Die Archive vernichten kein Archivgut ohne Rücksprache mit dem Organ, das die Akten hergestellt hat.
 
-4
+<sup>3</sup> Das Staatsarchiv kann aus betrieblichen Gründen weniger wichtiges Archivgut vernichten.
 
-323.1
-3
+<sup>4</sup> Soll Archivgut aus den anderen Archiven vernichtet werden, ist dies dem Staatsarchiv zu melden. Das Staatsarchiv entscheidet über die Vernichtung.
 
-Jede Veränderung ist zu dokumentieren.
+<sup>5</sup> Jede Vernichtung ist zu dokumentieren.
 
-Art. 15
+# 4 Öffentlichkeit und Nutzung des Archivguts
 
-Erschliessung, Sicherung, Restaurierung
+###### Art. 20 Einsichtsrecht
 
-Die Archive erschliessen das Archivgut fachgerecht durch Verzeichnisse.
-1
+<sup>1</sup> Die Organe können Archivgut, das sie oder ihre Rechtsvorgängerinnen und Rechtsvorgänger abgeliefert haben, jederzeit einsehen, wenn dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist oder im Interesse einer betroffenen Person liegt. \*
 
-Sie bewahren das Archivgut sicher und sachgemäss auf und schützen
-es vor Beschädigung und Verlust.
-2
+<sup>2</sup> Die Archive machen das Archivgut und die dazugehörenden Verzeichnungsdaten nach dem Ablauf der massgebenden Schutzfrist für die Öffentlichkeit frei zugänglich. Dieser Zugang kann auch im Internet gewährt werden, wenn mit geeigneten Massnahmen der automatisierte Bezug von Personendaten verhindert wird. \*
 
-Ist Archivgut beschädigt, wird dieses restauriert oder eine Ersatzüberlieferung gebildet.
-3
+###### Art. 21 Beschränkung des Einsichtsrechts
 
-Art. 16
+<sup>1</sup> Die Archive können die Einsichtnahme einschränken oder aufschieben, wenn der Erhalt des Archivguts durch die Benützung schwerwiegend gefährdet ist.
 
-Anbieterecht
+<sup>2</sup> In Einzelfällen kann der Regierungsrat auf begründetes Gesuch die Schutzfristen nach Art. 22 und 23 einmalig um bis zu höchstens 30 Jahren verlängern, wenn ein überwiegendes schutzwürdiges öffentliches oder privates Interesse gegen die Einsichtnahme besteht.
 
-Die Archivierungspflichtigen sind berechtigt, ihr Archivgut auf ihre
-Kosten dem Staatsarchiv zur Erschliessung oder dauernden Aufbewahrung zu übergeben.
-1
+###### Art. 22 Schutzfristen 1. Grundsatz
 
-Die administrativen Räte der Gemeinden sind ermächtigt, die Verträge
-mit dem Staatsarchiv zur Übertragung des Archivguts abzuschliessen.
-Eine Genehmigung durch die Gemeindeversammlung ist nicht erforderlich. *
-2
+<sup>1</sup> Archivgut, das nicht bereits bei der Entstehung öffentlich zugänglich war, unterliegt einer Schutzfrist von 30 Jahren seit der Entstehung der Akten.
 
-Art. 17
+###### Art. 23 2. bei besonders schützenswerten Personendaten oder Persönlichkeitsprofilen
 
-Entzug des Archivierungsauftrags
+<sup>1</sup> Archivgut, das besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthält, unterliegt einer Schutzfrist von 100 Jahren seit der Entstehung der Akten.
 
-Das Staatsarchiv kann den anderen Archiven den Archivierungsauftrag entziehen, wenn sie ihre Aufgaben nicht wahrnehmen.
-1
+<sup>2</sup> Diese Schutzfrist entfällt, wenn die betroffene Person einer Einsichtnahme zustimmt und endet vorzeitig, wenn seit dem Tod der betroffenen Person 10 Jahre vergangen sind. Der Todesnachweis ist durch diejenige Person zu erbringen, die Einsicht in das Archivgut nehmen will.
 
-Es kann die Archivierung unter Kostenfolge zu Lasten des oder der Archivierungspflichtigen selbst übernehmen. Die Kosten beinhalten diejenigen für die Übernahme, die weitere Erschliessung, die Aufbewahrung
-und die Wiederherstellung von beschädigtem Archivgut.
-2
+###### Art. 24 3. bei Archivdeposita
 
-Art. 18
+<sup>1</sup> Eine Deponentin oder ein Deponent kann mit dem Archiv für das Archivdepot besondere Schutzfristen vereinbaren. Andernfalls gelten die ordentlichen Schutzfristen.
 
-Sammlungen, Archivdeposita, Schenkungen
+###### Art. 25 Einsichtnahme vor Ablauf der Schutzfrist
 
-Die Archive können archivwürdige Unterlagen Dritter, welche die staatliche Überlieferung sinnvoll ergänzen, sammeln oder diese als Archivdeposita oder als Schenkungen übernehmen.
-1
+<sup>1</sup> Die Archive können auf begründetes Gesuch hin die Einsichtnahme in das Archivgut vor Ablauf der Schutzfrist bewilligen, wenn:
 
-Die Übernahme von Archivdeposita und Schenkungen ist vertraglich
-zu regeln.
-2
+- 1. überwiegende öffentliche oder private Interessen es gebieten;
+- 2. Archivgut für nicht personenbezogene Forschung, Planung oder Statistik benötigt wird.
 
-Art. 19
+<sup>2</sup> Die Archive geben Einsicht in Archivgut gemäss dem Kantonalen Öffentlichkeitsgesetz[^2]. Sie berücksichtigen dabei die Anliegen nicht personenbezogener Forschung, Planung und Statistik angemessen. \*
 
-Vernichtung von Archivgut
+###### Art. 26 Rechte betroffener Personen
 
-Die Auswahl des zu vernichtenden Archivguts erfolgt nach archivwissenschaftlichen Grundsätzen.
-1
+<sup>1</sup> Betroffene Personen können Auskunft über ihre Personendaten im Archivgut verlangen.
 
-5
+<sup>2</sup> Die Archive können die Auskunftserteilung aufschieben oder einschränken, wenn der Aufwand unverhältnismässig hoch ist.
 
-323.1
-Die Archive vernichten kein Archivgut ohne Rücksprache mit dem Organ, das die Akten hergestellt hat.
-2
+<sup>3</sup> Bestreitet eine betroffene Person die Richtigkeit ihrer Personendaten im Archivgut, kann sie verlangen, dass eine Gegendarstellung beigefügt wird. Sie kann keine Vernichtung oder Berichtigung von Archivgut verlangen.
 
-Das Staatsarchiv kann aus betrieblichen Gründen weniger wichtiges
-Archivgut vernichten.
-3
+###### Art. 27 Ausleihe von Archivgut
 
-Soll Archivgut aus den anderen Archiven vernichtet werden, ist dies
-dem Staatsarchiv zu melden. Das Staatsarchiv entscheidet über die
-Vernichtung.
-4
+<sup>1</sup> Archivgut wird nicht ausgeliehen.
 
-5
+<sup>2</sup> Sofern eine sachgerechte Behandlung und die Sicherheit gewährleistet sind, können die Archive das Archivgut ausleihen:
 
-Jede Vernichtung ist zu dokumentieren.
+- 1. an Organe, wenn es für die Erfüllung ihrer Aufgaben nötig ist;
+- 2. an Fachinstitutionen für wissenschaftliche Forschungen sowie zu Ausstellungszwecken.
 
-4 Öffentlichkeit und Nutzung des Archivguts
-Art. 20
+<sup>3</sup> Ausgeliehenes Archivgut darf nicht verändert werden.
 
-Einsichtsrecht
+###### Art. 28 Gebühren
 
-Die Organe können Archivgut, das sie oder ihre Rechtsvorgängerinnen
-und Rechtsvorgänger abgeliefert haben, jederzeit einsehen, wenn dies
-zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist oder im Interesse einer betroffenen Person liegt. *
-1
+<sup>1</sup> Die Einsichtnahme in Archivgut ist unentgeltlich.
 
-Die Archive machen das Archivgut und die dazugehörenden Verzeichnungsdaten nach dem Ablauf der massgebenden Schutzfrist für die Öffentlichkeit frei zugänglich. Dieser Zugang kann auch im Internet
-gewährt werden, wenn mit geeigneten Massnahmen der automatisierte
-Bezug von Personendaten verhindert wird. *
-2
+<sup>2</sup> Für aufwendige Leistungen und bei Inanspruchnahme der Archive für gewerbliche Zwecke wird eine Gebühr erhoben.
 
-Art. 21
+# 5 Staatsarchiv
 
-Beschränkung des Einsichtsrechts
+###### Art. 29 Aufgaben
 
-Die Archive können die Einsichtnahme einschränken oder aufschieben, wenn der Erhalt des Archivguts durch die Benützung schwerwiegend gefährdet ist.
-1
+<sup>1</sup> Das Staatsarchiv ist das Archiv des Kantons und seiner Rechtsvorgängerinnen und Rechtsvorgänger.
 
-In Einzelfällen kann der Regierungsrat auf begründetes Gesuch die
-Schutzfristen nach Art. 22 und 23 einmalig um bis zu höchstens 30
-Jahren verlängern, wenn ein überwiegendes schutzwürdiges öffentliches oder privates Interesse gegen die Einsichtnahme besteht.
-2
+<sup>2</sup> Es stellt eine dauerhafte, zuverlässige und authentische Überlieferung staatlichen Handelns und eine möglichst breite Dokumentation der Nidwaldner Geschichte sicher.
 
-Art. 22
+<sup>3</sup> Das Staatsarchiv:
 
-Schutzfristen
-1. Grundsatz
+- 1. berät die Organe bei der Aktenführung;
+- 2. übt die Aufsicht über die anderen Archive aus und erstellt Richtlinien über die Ermittlung der Archivwürdigkeit;
+- 3. entscheidet über die Archivwürdigkeit;
+- 4. sorgt für die fachgerechte Erschliessung, dauerhafte Aufbewahrung, Sicherung und Vermittlung des Archivguts;
+- 5. gewährleistet die fachgerechte Benützung des Archivguts;
+- 6. fördert und betreibt Forschung zur Kultur und zur Geschichte Nidwaldens;
+- 7. führt eine Präsenzbibliothek zu Forschungszwecken;
+- 8. sorgt für den fachlichen Austausch mit anderen Archiven und fachverwandten Institutionen;
+- 9. \* unterstützt im Bereich des Archivguts die für den Kulturgüterschutz zuständige Instanz;
+- 10. übernimmt weitere ihm zugewiesene Aufgaben.
 
-Archivgut, das nicht bereits bei der Entstehung öffentlich zugänglich
-war, unterliegt einer Schutzfrist von 30 Jahren seit der Entstehung der
-Akten.
-1
+###### Art. 30 Befugnisse
 
-6
+<sup>1</sup> Das Staatsarchiv:
 
-323.1
-Art. 23
+- 1. kann unter Vorbehalt der Genehmigung durch den Regierungsrat mit den anderen Archiven Verträge über die Übernahme von Archivgut abschliessen;
+- 2. hat Zugang zu den anderen Archiven und kann ihnen gegenüber Weisungen über die Archivierung erteilen;
+- 3. hat Zugang zu den Zwischenablagen der Organe und kann ihnen Weisungen über die Aktenführung und ‑ablieferung erteilen;
+- 4. hat ein Mitspracherecht bei Projekten zur elektronischen Aktenführung in kantonalen Behörden und in der kantonalen Verwaltung;
+- 5. entscheidet über die Benutzung seiner Bestände unter Berücksichtigung konservatorischer Gesichtspunkte und des Datenschutzes.
 
-2. bei besonders schützenswerten Personendaten oder
-Persönlichkeitsprofilen
+# 6 Rechtsschutz , Übergangs , Vollzugs- und Schlussbestimmun-gen
 
-Archivgut, das besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthält, unterliegt einer Schutzfrist von 100 Jahren
-seit der Entstehung der Akten.
-1
+###### Art. 31 \* …
 
-Diese Schutzfrist entfällt, wenn die betroffene Person einer Einsichtnahme zustimmt und endet vorzeitig, wenn seit dem Tod der betroffenen Person 10 Jahre vergangen sind. Der Todesnachweis ist durch diejenige Person zu erbringen, die Einsicht in das Archivgut nehmen will.
-2
+###### Art. 32 Übergangsbestimmungen
 
-Art. 24
+<sup>1</sup> Das Staatsarchiv erstellt binnen eines Jahres nach dem Inkrafttreten dieses Gesetzes eine Liste der Archive im Kanton.
 
-3. bei Archivdeposita
+<sup>2</sup> Die Aktenführung und die Archivierung nach den Bestimmungen dieses Gesetzes sind binnen vier Jahre nach dem Inkrafttreten dieses Gesetzes sicherzustellen.
 
-Eine Deponentin oder ein Deponent kann mit dem Archiv für das Archivdepot besondere Schutzfristen vereinbaren. Andernfalls gelten die
-ordentlichen Schutzfristen.
-1
+<sup>3</sup> Die Aufarbeitung des bisherigen Archivgutes der anderen Archive erfolgt in Absprache mit dem Staatsarchiv binnen zehn Jahren nach dem Inkrafttreten dieses Gesetzes.
 
-Art. 25
+###### Art. 33 Änderung bisherigen Rechts 1. Personalgesetz
 
-Einsichtnahme vor Ablauf der Schutzfrist
+<sup>1</sup> Das Gesetz vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz)[^3] wird wie folgt geändert: …
 
-Die Archive können auf begründetes Gesuch hin die Einsichtnahme in
-das Archivgut vor Ablauf der Schutzfrist bewilligen, wenn:
-1.
-überwiegende öffentliche oder private Interessen es gebieten;
-2.
-Archivgut für nicht personenbezogene Forschung, Planung oder
-Statistik benötigt wird.
-1
+###### Art. 34 2. Gemeindegesetz
 
-Art. 26
+<sup>1</sup> Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz)[^4] wird wie folgt geändert: …
 
-Rechte betroffener Personen
+###### Art. 35 3. Steuergesetz
 
-Betroffene Personen können Auskunft über ihre Personendaten im Archivgut verlangen.
-1
+<sup>1</sup> Das Gesetz vom 22. März 2000 über die Steuern des Kantons und der Gemeinden (Steuergesetz)[^5] wird wie folgt geändert: …
 
-Die Archive können die Auskunftserteilung aufschieben
-einschränken, wenn der Aufwand unverhältnismässig hoch ist.
-2
+###### Art. 36 Aufhebung bisherigen Rechts
 
-oder
+<sup>1</sup> Die Verordnung vom 12. Juni 1975 über das Staatsarchiv[^6] wird aufgehoben.
 
-Bestreitet eine betroffene Person die Richtigkeit ihrer Personendaten
-im Archivgut, kann sie verlangen, dass eine Gegendarstellung beigefügt
-wird. Sie kann keine Vernichtung oder Berichtigung von Archivgut verlangen.
-3
+###### Art. 37 Vollzug
 
-Art. 27
-1
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen, insbesondere über:
 
-Ausleihe von Archivgut
+- 1. die Aktenführung;
+- 2. die Anlage von Zwischenablagen;
+- 3. die Archivierung;
+- 4. die Benutzung des Archivguts;
+- 5. die Dokumentation der Vernichtung von Akten und Archivgut;
+- 6. die Benutzungsordnung für das Staatsarchiv;
+- 7. den Datenschutz;
+- 8. die Höhe der Gebühren.
 
-Archivgut wird nicht ausgeliehen.
+###### Art. 38 Inkrafttreten
 
-Sofern eine sachgerechte Behandlung und die Sicherheit gewährleistet sind, können die Archive das Archivgut ausleihen:
-1.
-an Organe, wenn es für die Erfüllung ihrer Aufgaben nötig ist;
-2
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-7
-
-323.1
-2.
-3
-
-an Fachinstitutionen für wissenschaftliche Forschungen sowie zu
-Ausstellungszwecken.
-
-Ausgeliehenes Archivgut darf nicht verändert werden.
-
-Art. 28
-1
-
-Gebühren
-
-Die Einsichtnahme in Archivgut ist unentgeltlich.
-
-Für aufwendige Leistungen und bei Inanspruchnahme der Archive für
-gewerbliche Zwecke wird eine Gebühr erhoben.
-2
-
-5 Staatsarchiv
-Art. 29
-
-Aufgaben
-
-Das Staatsarchiv ist das Archiv des Kantons und seiner Rechtsvorgängerinnen und Rechtsvorgänger.
-1
-
-Es stellt eine dauerhafte, zuverlässige und authentische Überlieferung
-staatlichen Handelns und eine möglichst breite Dokumentation der Nidwaldner Geschichte sicher.
-2
-
-Das Staatsarchiv:
-1.
-berät die Organe bei der Aktenführung;
-2.
-übt die Aufsicht über die anderen Archive aus und erstellt Richtlinien über die Ermittlung der Archivwürdigkeit;
-3.
-entscheidet über die Archivwürdigkeit;
-4.
-sorgt für die fachgerechte Erschliessung, dauerhafte Aufbewahrung, Sicherung und Vermittlung des Archivguts;
-5.
-gewährleistet die fachgerechte Benützung des Archivguts;
-6.
-fördert und betreibt Forschung zur Kultur und zur Geschichte Nidwaldens;
-7.
-führt eine Präsenzbibliothek zu Forschungszwecken;
-8.
-sorgt für den fachlichen Austausch mit anderen Archiven und
-fachverwandten Institutionen;
-9. * unterstützt im Bereich des Archivguts die für den Kulturgüterschutz zuständige Instanz;
-10. übernimmt weitere ihm zugewiesene Aufgaben.
-3
-
-8
-
-323.1
-Art. 30
-
-Befugnisse
-
-Das Staatsarchiv:
-1.
-kann unter Vorbehalt der Genehmigung durch den Regierungsrat
-mit den anderen Archiven Verträge über die Übernahme von Archivgut abschliessen;
-2.
-hat Zugang zu den anderen Archiven und kann ihnen gegenüber
-Weisungen über die Archivierung erteilen;
-3.
-hat Zugang zu den Zwischenablagen der Organe und kann ihnen
-Weisungen über die Aktenführung und -ablieferung erteilen;
-4.
-hat ein Mitspracherecht bei Projekten zur elektronischen Aktenführung in kantonalen Behörden und in der kantonalen Verwaltung;
-5.
-entscheidet über die Benutzung seiner Bestände unter Berücksichtigung konservatorischer Gesichtspunkte und des Datenschutzes.
-1
-
-6 Rechtsschutz , Übergangs , Vollzugs- und Schlussbestimmungen
-Art. 31 *
-
-…
-
-Art. 32
-
-Übergangsbestimmungen
-
-Das Staatsarchiv erstellt binnen eines Jahres nach dem Inkrafttreten
-dieses Gesetzes eine Liste der Archive im Kanton.
-1
-
-Die Aktenführung und die Archivierung nach den Bestimmungen dieses Gesetzes sind binnen vier Jahre nach dem Inkrafttreten dieses Gesetzes sicherzustellen.
-2
-
-Die Aufarbeitung des bisherigen Archivgutes der anderen Archive erfolgt in Absprache mit dem Staatsarchiv binnen zehn Jahren nach dem
-Inkrafttreten dieses Gesetzes.
-3
-
-Art. 33
-
-Änderung bisherigen Rechts
-1. Personalgesetz
-
-Das Gesetz vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz)2) wird wie folgt geändert: …
-1
-
-2)
-
-NG 165.1
-
-9
-
-323.1
-Art. 34
-
-2. Gemeindegesetz
-
-Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der
-Gemeinden (Gemeindegesetz)3) wird wie folgt geändert: …
-1
-
-Art. 35
-
-3. Steuergesetz
-
-Das Gesetz vom 22. März 2000 über die Steuern des Kantons und der
-Gemeinden (Steuergesetz)4) wird wie folgt geändert: …
-1
-
-Art. 36
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 12. Juni 1975 über das Staatsarchiv5) wird aufgehoben.
-1
-
-Art. 37
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen, insbesondere über:
-1.
-die Aktenführung;
-2.
-die Anlage von Zwischenablagen;
-3.
-die Archivierung;
-4.
-die Benutzung des Archivguts;
-5.
-die Dokumentation der Vernichtung von Akten und Archivgut;
-6.
-die Benutzungsordnung für das Staatsarchiv;
-7.
-den Datenschutz;
-8.
-die Höhe der Gebühren.
-1
-
-Art. 38
-
-Inkrafttreten
-
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum.
-
-2
-
-Der Regierungsrat legt den Zeitpunkt des Inkrafttretens6) fest.
-
-NG 171.1
-NG 521.1
-5)
-A 1975, 975, 1243
-6)
-Datum des Inkrafttretens: 1. Mai 2009
-3)
-4)
-
-10
-
-323.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-17.12.2008
-
-01.05.2009
-
-Erlass
-
-Erstfassung
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^7] fest.
 
 A 2008, 2545, A 2009, 355
 
-27.05.2015
-
-01.01.2016
-
-Erlasstitel
-
-geändert
-
-A 2015, 881, 1338
-
-27.05.2015
-
-01.01.2016
-
-Art. 31
-
-aufgehoben
-
-A 2015, 881, 1338
-
-24.06.2020
-
-01.01.2021
-
-Art. 29 Abs. 3, 9.
-
-geändert
-
-A 2020, 1384, 1846
-
-30.08.2023
-
-01.01.2025
-
-Art. 20 Abs. 1
-
-geändert
-
-2024-041
-
-30.08.2023
-
-01.01.2025
-
-Art. 20 Abs. 2
-
-geändert
-
-2024-041
-
-23.10.2024
-
-01.01.2026
-
-Art. 13 Abs. 4
-
-eingefügt
-
-2025-052
-
-23.10.2024
-
-01.01.2026
-
-Art. 16 Abs. 2
-
-eingefügt
-
-2025-052
-
-11
-
-323.1
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-17.12.2008
-
-01.05.2009
-
-Erstfassung
-
-A 2008, 2545, A 2009, 355
-
-Erlasstitel
-
-27.05.2015
-
-01.01.2016
-
-geändert
-
-A 2015, 881, 1338
-
-Art. 13 Abs. 4
-
-23.10.2024
-
-01.01.2026
-
-eingefügt
-
-2025-052
-
-Art. 16 Abs. 2
-
-23.10.2024
-
-01.01.2026
-
-eingefügt
-
-2025-052
-
-Art. 20 Abs. 1
-
-30.08.2023
-
-01.01.2025
-
-geändert
-
-2024-041
-
-Art. 20 Abs. 2
-
-30.08.2023
-
-01.01.2025
-
-geändert
-
-2024-041
-
-Art. 29 Abs. 3, 9.
-
-24.06.2020
-
-01.01.2021
-
-geändert
-
-A 2020, 1384, 1846
-
-Art. 31
-
-27.05.2015
-
-01.01.2016
-
-aufgehoben
-
-A 2015, 881, 1338
-
-12
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 17.12.2008 | 01.05.2009 | Erlass | Erstfassung | A 2008, 2545, A 2009, 355 |
+| 27.05.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 31 | aufgehoben | A 2015, 881, 1338 |
+| 24.06.2020 | 01.01.2021 | Art. 29 Abs. 3, 9. | geändert | A 2020, 1384, 1846 |
+| 30.08.2023 | 01.01.2025 | Art. 20 Abs. 1 | geändert | 2024-041 |
+| 30.08.2023 | 01.01.2025 | Art. 20 Abs. 2 | geändert | 2024-041 |
+| 23.10.2024 | 01.01.2026 | Art. 13 Abs. 4 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 16 Abs. 2 | eingefügt | 2025-052 |
+| 26.11.2025 | 01.08.2026 | Art. 25 Abs. 2 | eingefügt | 2026-026 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.12.2008 | 01.05.2009 | Erstfassung | A 2008, 2545, A 2009, 355 |
+| Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| Art. 13 Abs. 4 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 16 Abs. 2 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 20 Abs. 1 | 30.08.2023 | 01.01.2025 | geändert | 2024-041 |
+| Art. 20 Abs. 2 | 30.08.2023 | 01.01.2025 | geändert | 2024-041 |
+| Art. 25 Abs. 2 | 26.11.2025 | 01.08.2026 | eingefügt | 2026-026 |
+| Art. 29 Abs. 3, 9. | 24.06.2020 | 01.01.2021 | geändert | A 2020, 1384, 1846 |
+| Art. 31 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+
+[^1]: NG 232.1
+[^2]: NG 232.3
+[^3]: NG 165.1
+[^4]: NG 171.1
+[^5]: NG 521.1
+[^6]: A 1975, 975, 1243
+[^7]: Datum des Inkrafttretens: 1. Mai 2009
