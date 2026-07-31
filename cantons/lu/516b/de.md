@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516b"
 title: "Studienreglement über die Weiterbildung der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2024-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/516b/versions/4219/show_as_json"
+version: "2026-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/516b/versions/4842/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11846"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Studienreglement<br>über die Weiterbildung der Pädagogischen Hochschule Luzern
 
 (PH-Weiterbildungsreglement)
 
-vom 20.09.2013 (Stand 01.08.2024)
+vom 20.09.2013 (Stand 01.08.2026)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
-gestützt auf § 14 Absatz 1j des Gesetzes über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule Luzern (PH-Gesetz) vom 10. Dezember 2012[^1] sowie auf Artikel 9 Absatz 2h des Statuts der Pädagogischen Hochschule Luzern (PH-Statut) vom 20. September 2013[^2],
+gestützt auf § 14 Absatz 1j des Gesetzes über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule Luzern (PH-Gesetz) vom 10. Dezember 2012[^1], auf die §§ 2 Absatz 5 und 13 der Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern (Schulgeldverordnung) vom 3. März 2015[^2] sowie auf Artikel 9 Absatz 2h des Statuts der Pädagogischen Hochschule Luzern (PH-Statut) vom 20. September 2013[^3], \*
 
 beschliesst:
 
@@ -32,11 +32,12 @@ beschliesst:
 - a. das Verfahren für die Aufnahme von Bewerberinnen und Bewerbern in einen Weiterbildungsstudiengang an der Pädagogischen Hochschule Luzern (im Folgenden: PH Luzern) sowie die Voraussetzungen für das Bestehen von Studienleistungen und für den Abschluss eines Studiengangs,
 - b. die Aufnahme in einen Weiterbildungskurs und dessen Abschluss,
 - c. die Aufgaben der für die Weiterbildung zuständigen Organe,
-- d. das Disziplinarwesen.
+- d. \* das Disziplinarwesen,
+- e. \* die Erhebung von Gebühren und Kosten für Weiterbildungsangebote.
 
 ###### Art. 2 Weiterbildungsangebot
 
-<sup>1</sup> Als Weiterbildung im Sinne dieses Reglements gelten Weiterbildungsstudiengänge und Weiterbildungskurse.
+<sup>1</sup> Als Weiterbildungsangebot im Sinne dieses Reglements gelten Weiterbildungsstudiengänge und übrige Weiterbildungsangebote (z. B. Weiterbildungskurse). \*
 
 <sup>2</sup> Die PH Luzern bietet folgende Arten von Weiterbildungsstudiengängen an:
 
@@ -73,7 +74,7 @@ beschliesst:
 
 ###### Art. 5 Grundsätze
 
-<sup>1</sup> Die Aufnahme in einen Weiterbildungsstudiengang der PH Luzern, der von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkannt ist (Zusatzausbildung), richtet sich nach dem massgebenden Anerkennungsreglement sowie nach den massgebenden Richtlinien und Profilen der EDK[^3], sofern diese in den Ausführungsbestimmungen nicht ergänzt werden.
+<sup>1</sup> Die Aufnahme in einen Weiterbildungsstudiengang der PH Luzern, der von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkannt ist (Zusatzausbildung), richtet sich nach dem massgebenden Anerkennungsreglement sowie nach den massgebenden Richtlinien und Profilen der EDK[^4], sofern diese in den Ausführungsbestimmungen nicht ergänzt werden.
 
 <sup>2</sup> Die Aufnahme in einen Weiterbildungsstudiengang der PH Luzern, der nicht von der EDK anerkannt werden muss, wird in den Ausführungsbestimmungen geregelt. Die Ausführungsbestimmungen können die Aufnahme «sur dossier» vorsehen. Im Übrigen sind die Bestimmungen der EDK zur Aufnahme analog anwendbar.
 
@@ -113,9 +114,9 @@ beschliesst:
 
 ###### Art. 10 Wiederholung
 
-<sup>1</sup> Ein nicht bestandener Leistungsnachweis kann einmal wiederholt werden. Studierende, welche den Leistungsnachweis im Rahmen der Wiederholung nicht bestehen, müssen das ganze Modul wiederholen.
+<sup>1</sup> Ein nicht bestandener Leistungsnachweis kann zweimal wiederholt werden. Module, die aufgrund verletzter Präsenzpflicht nicht bestanden werden, können einmal wiederholt werden. \*
 
-<sup>2</sup> Ein Modul kann einmal wiederholt werden. Für die Wiederholung sind die gesamten Kosten des Moduls zu entrichten. Studierende, welche ein Modul auch im Rahmen der Wiederholung nicht bestehen, können das Studium nicht weiterführen.
+<sup>2</sup> Studierende, welche einen Leistungsnachweis oder ein Modul auch im Rahmen der letzten Wiederholungsmöglichkeit nicht bestehen, können das Studium nicht weiterführen. \*
 
 ## 2.4 Abschluss eines Weiterbildungsstudiengangs
 
@@ -151,16 +152,16 @@ beschliesst:
 
 <sup>1</sup> Das Diplom gilt als Ausweis über den bestandenen Studienabschluss und enthält den mit dem Studiengang verbundenen Titel.
 
-<sup>2</sup> Das Diplom wird von der Rektorin oder vom Rektor und von der Studiengangsleiterin oder dem Studiengangsleiter unterzeichnet. Sind andere anerkannte Hochschulen oder Bildungsinstitutionen an der Organisation und Durchführung eines Weiterbildungsstudiengangs beteiligt, kann ein gemeinsames Diplom ausgestellt werden. Es wird von der Rektorin oder vom Rektor und der Studiengangsleiterin oder dem Studiengangsleiter der PH Luzern sowie von den zuständigen Organen der beteiligten Hochschulen unterzeichnet.
+<sup>2</sup> Das Diplom wird von der Prorektorin oder vom Prorektor Weiterbildung und Dienstleistungen und von der Studiengangsleiterin oder dem Studiengangsleiter unterzeichnet. Sind andere anerkannte Hochschulen oder Bildungsinstitutionen an der Organisation und Durchführung eines Weiterbildungsstudiengangs beteiligt, kann ein gemeinsames Diplom ausgestellt werden. Es wird von der Prorektorin oder vom Prorektor Weiterbildung und Dienstleistungen und der Studiengangsleiterin oder dem Studiengangsleiter der PH Luzern sowie von den zuständigen Organen der beteiligten Hochschulen unterzeichnet. \*
 
-<sup>3</sup> Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
+<sup>3</sup> Zusätzlich zum Diplom wird folgendes Dokument ausgestellt: \*
 
-- a. ein Diplomzusatz, welcher den absolvierten Weiterbildungsstudiengang und die Ausbildungsziele näher beschreibt sowie
-- b. eine Notenabschrift, welche die Lern- und Leistungsdokumentation enthält.
+- a. \* …
+- b. \* eine Zusammenstellung der Studienleistungen, welche die Lern- und Leistungsdokumentation enthält.
 
 ###### Art. 17 Titel
 
-<sup>1</sup> Der mit dem Diplom verliehene Titel richtet sich nach dem massgebenden Anerkennungsreglement, nach den massgebenden Richtlinien und Profilen sowie nach dem Titelreglement[^4] der EDK, sofern diese im Folgenden nicht ergänzt werden. \*
+<sup>1</sup> Der mit dem Diplom verliehene Titel richtet sich nach dem massgebenden Anerkennungsreglement, nach den massgebenden Richtlinien und Profilen sowie nach dem Titelreglement[^5] der EDK, sofern diese im Folgenden nicht ergänzt werden. \*
 
 <sup>2</sup> Die verliehenen Titel lauten
 
@@ -186,11 +187,14 @@ beschliesst:
 
 <sup>1</sup> Im Rahmen der operativen Leitung der PH Luzern trägt die Rektorin oder der Rektor die Gesamtverantwortung über die angebotene Weiterbildung.
 
-###### Art. 21 Prorektorin oder Prorektor Weiterbildung
+###### Art. 21 Prorektorin oder Prorektor Weiterbildung und Dienstleistungen \*
 
-<sup>1</sup> Die Prorektorin oder der Prorektor Weiterbildung ist für sämtliche Belange zuständig, welche die Weiterbildung als Ganzes betreffen.
+<sup>1</sup> Die Prorektorin oder der Prorektor Weiterbildung und Dienstleistungen ist für sämtliche Belange zuständig, welche die Weiterbildung als Ganzes betreffen. \*
 
-<sup>2</sup> Sie oder er erlässt die Ausführungsbestimmungen zu diesem Reglement.
+<sup>2</sup> Sie oder er hat insbesondere folgende Aufgaben. Sie oder er \*
+
+- a. \* legt die Gebühren und Kosten für Weiterbildungsangebote nach Massgabe der Schulgeldverordnung[^6] fest,
+- b. \* erlässt die Ausführungsbestimmungen zu diesem Reglement.
 
 ###### Art. 22 Programmleitung
 
@@ -247,17 +251,55 @@ beschliesst:
 
 <sup>1</sup> Die Programmleitung und die Studiengangsleiterin oder der Studiengangsleiter sind befugt, die Disziplinarmassnahmen gemäss Artikel 27 Absatz 1a bis d zu erteilen. \*
 
-<sup>2</sup> Der Prorektorin oder dem Prorektor Weiterbildung stehen alle Disziplinarkompetenzen zu. \*
+<sup>2</sup> Der Prorektorin oder dem Prorektor Weiterbildung und Dienstleistungen stehen alle Disziplinarkompetenzen zu. \*
+
+# 5a Gebühren und Kosten \*
+
+###### Art. 28a \* Grundsatz
+
+<sup>1</sup> Auf Gebühren und Kosten für Weiterbildungsangebote ist die Schulgeldverordnung anwendbar, sofern diese im Folgenden nicht ergänzt wird.
+
+###### Art. 28b \* Anmeldung zu einem Weiterbildungsangebot
+
+<sup>1</sup> Für die Teilnahme an einem Weiterbildungsangebot ist eine Anmeldung erforderlich. Das Nähere kann in Ausführungsbestimmungen festgelegt werden.
+
+<sup>2</sup> Die Anmeldung ist verbindlich.
+
+###### Art. 28c \* Rechnungstellung
+
+<sup>1</sup> Die Gebühren und Kosten für ein Weiterbildungsangebot werden in der Ausschreibung ausgewiesen. Sie werden mit der Rechnungstellung fällig.
+
+<sup>2</sup> Für Weiterbildungsstudiengänge werden die Gebühren und Kosten in der Regel zu Beginn und nach Ablauf der halben Studiendauer je hälftig in Rechnung gestellt.
+
+<sup>3</sup> Bei Holkursen und massgeschneiderten Angeboten werden die Kursgebühren für die gesamte Kursgruppe der Antragstellerin oder dem Antragsteller in Rechnung gestellt.
+
+<sup>4</sup> Die Gebühr für ein Aufnahmeverfahren ist separat in Rechnung zu stellen.
+
+###### Art. 28d \* Kostenfolgen bei Beendigung eines Weiterbildungsstudiengangs
+
+<sup>1</sup> Die Abmeldung von einem Weiterbildungsstudiengang oder dessen Abbruch sind der Studiengangsleiterin oder dem Studiengangsleiter schriftlich mitzuteilen.
+
+<sup>2</sup> Die Abmeldung von einem Weiterbildungsstudiengang ist bis spätestens 60 Tage vor Studienbeginn ohne Kostenfolge möglich. Wer die Anmeldung weniger als 60 Tage vor Studienbeginn zurückzieht oder das Studium bis 30 Tage nach Studienbeginn abbricht, hat 50 Prozent der Studiengebühren zu entrichten.
+
+<sup>3</sup> Wer einen Weiterbildungsstudiengang später als 30 Tage nach Studienbeginn abbricht, hat die gesamten Gebühren und Kosten zu entrichten.
+
+<sup>4</sup> Über Ausnahmen aus wichtigen Gründen hinsichtlich der Kostenfolge entscheidet die Prorektorin oder der Prorektor Weiterbildung und Dienstleistungen.
+
+<sup>5</sup> Im Falle einer Abmeldung von einer Studienleistung (z. B. Abschlussarbeit) nach Ablauf der Anmeldefrist wird die Gebühr nicht rückerstattet.
+
+<sup>6</sup> Gebühren für Aufnahmeverfahren werden nicht rückerstattet.
+
+###### Art. 28e \* Kostenfolgen bei Beendigung von übrigen Weiterbildungsangeboten
+
+<sup>1</sup> Die Abmeldung ist der PH Luzern schriftlich mitzuteilen. Sie ist bis spätestens 30 Tage vor Beginn des Weiterbildungsangebots ohne Kostenfolge möglich.
+
+<sup>2</sup> Wer sich innerhalb von 30 Tagen vor Beginn abmeldet oder ein Weiterbildungsangebot nach Beginn abbricht, hat die gesamten Gebühren und Kosten gemäss Kursausschreibung zu entrichten. Über Ausnahmen aus wichtigen Gründen entscheidet die Prorektorin oder der Prorektor Weiterbildung und Dienstleistungen.
+
+<sup>3</sup> Gebühren für Aufnahmeverfahren werden nicht rückerstattet.
 
 # 6 Schlussbestimmungen
 
-###### Art. 29 Rückzug der Anmeldung und Abbruch der Weiterbildung
-
-<sup>1</sup> Der Rückzug der Anmeldung zu einem Weiterbildungsangebot und dessen vorzeitige Beendigung sind der Studiengangsleiterin oder dem Studiengangsleiter schriftlich mitzuteilen.
-
-<sup>2</sup> Wer die Anmeldung für einen Studiengang innerhalb von 30 Tagen vor Studienbeginn zurückzieht, hat 50 Prozent der Studiengebühren zu entrichten, wenn keine Ersatzteilnehmerin oder kein Ersatzteilnehmer gefunden wird. Wer die Anmeldung zu einem anderen Weiterbildungsangebot innerhalb von 30 Tagen vor Beginn zurückzieht, hat die gesamten Kosten zu zahlen.
-
-<sup>3</sup> Wer eine Weiterbildung vorzeitig abbricht, hat die gesamten Kosten der Weiterbildung zu entrichten. Vorbehalten bleibt ein teilweiser Erlass bei Vorliegen triftiger Gründe.
+###### Art. 29 \* …
 
 ###### Art. 30 Verhinderung
 
@@ -267,7 +309,7 @@ beschliesst:
 
 ###### Art. 31 Rechtsmittel
 
-<sup>1</sup> Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^5] beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^7] beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
 <sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
@@ -281,7 +323,7 @@ beschliesst:
 
 ###### Art. 33 Inkrafttreten
 
-<sup>1</sup> Das Weiterbildungsreglement tritt rückwirkend auf den 1. August 2013 in Kraft. Es ist durch das Bildungs- und Kulturdepartement des Kantons Luzern zu genehmigen.[^6]
+<sup>1</sup> Das Weiterbildungsreglement tritt rückwirkend auf den 1. August 2013 in Kraft. Es ist durch das Bildungs- und Kulturdepartement des Kantons Luzern zu genehmigen.[^8]
 
 <sup>2</sup> Das Weiterbildungsreglement ist zu veröffentlichen.
 
@@ -292,10 +334,34 @@ G 2013 468
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 20.09.2013 | 01.08.2013 | Erstfassung | G 2013 468 |
+| Ingress | 01.07.2026 | 01.08.2026 | geändert | 2026-047 |
+| Art. 1 Abs. 1, d. | 01.07.2026 | 01.08.2026 | geändert | 2026-047 |
+| Art. 1 Abs. 1, e. | 01.07.2026 | 01.08.2026 | eingefügt | 2026-047 |
+| Art. 2 Abs. 1 | 01.07.2026 | 01.08.2026 | geändert | 2026-047 |
+| Art. 10 Abs. 1 | 01.07.2026 | 01.08.2026 | geändert | 2026-047 |
+| Art. 10 Abs. 2 | 01.07.2026 | 01.08.2026 | geändert | 2026-047 |
+| Art. 16 Abs. 2 | 01.07.2026 | 01.08.2026 | geändert | 2026-047 |
+| Art. 16 Abs. 3 | 01.07.2026 | 01.08.2026 | geändert | 2026-047 |
+| Art. 16 Abs. 3, a. | 01.07.2026 | 01.08.2026 | aufgehoben | 2026-047 |
+| Art. 16 Abs. 3, b. | 01.07.2026 | 01.08.2026 | geändert | 2026-047 |
 | Art. 17 Abs. 1 | 28.02.2024 | 01.08.2024 | geändert | G 2024-005 |
+| Art. 17 Abs. 1 | 01.07.2026 | 01.08.2026 | geändert | 2026-047 |
 | Art. 17 Abs. 3 | 28.02.2024 | 01.08.2024 | eingefügt | G 2024-005 |
+| Art. 21 | 01.07.2026 | 01.08.2026 | Titel geändert | 2026-047 |
+| Art. 21 Abs. 1 | 01.07.2026 | 01.08.2026 | geändert | 2026-047 |
+| Art. 21 Abs. 2 | 01.07.2026 | 01.08.2026 | geändert | 2026-047 |
+| Art. 21 Abs. 2, a. | 01.07.2026 | 01.08.2026 | eingefügt | 2026-047 |
+| Art. 21 Abs. 2, b. | 01.07.2026 | 01.08.2026 | eingefügt | 2026-047 |
 | Art. 28 Abs. 1 | 01.06.2021 | 01.08.2021 | geändert | G 2021-050 |
 | Art. 28 Abs. 2 | 01.06.2021 | 01.08.2021 | geändert | G 2021-050 |
+| Art. 28 Abs. 2 | 01.07.2026 | 01.08.2026 | geändert | 2026-047 |
+| Titel 5a | 01.07.2026 | 01.08.2026 | eingefügt | 2026-047 |
+| Art. 28a | 01.07.2026 | 01.08.2026 | eingefügt | 2026-047 |
+| Art. 28b | 01.07.2026 | 01.08.2026 | eingefügt | 2026-047 |
+| Art. 28c | 01.07.2026 | 01.08.2026 | eingefügt | 2026-047 |
+| Art. 28d | 01.07.2026 | 01.08.2026 | eingefügt | 2026-047 |
+| Art. 28e | 01.07.2026 | 01.08.2026 | eingefügt | 2026-047 |
+| Art. 29 | 01.07.2026 | 01.08.2026 | aufgehoben | 2026-047 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -306,10 +372,36 @@ G 2013 468
 | 01.06.2021 | 01.08.2021 | Art. 28 Abs. 2 | geändert | G 2021-050 |
 | 28.02.2024 | 01.08.2024 | Art. 17 Abs. 1 | geändert | G 2024-005 |
 | 28.02.2024 | 01.08.2024 | Art. 17 Abs. 3 | eingefügt | G 2024-005 |
+| 01.07.2026 | 01.08.2026 | Ingress | geändert | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 1 Abs. 1, d. | geändert | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 1 Abs. 1, e. | eingefügt | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 2 Abs. 1 | geändert | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 10 Abs. 1 | geändert | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 10 Abs. 2 | geändert | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 16 Abs. 2 | geändert | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 16 Abs. 3 | geändert | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 16 Abs. 3, a. | aufgehoben | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 16 Abs. 3, b. | geändert | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 17 Abs. 1 | geändert | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 21 | Titel geändert | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 21 Abs. 1 | geändert | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 21 Abs. 2 | geändert | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 21 Abs. 2, a. | eingefügt | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 21 Abs. 2, b. | eingefügt | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 28 Abs. 2 | geändert | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Titel 5a | eingefügt | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 28a | eingefügt | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 28b | eingefügt | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 28c | eingefügt | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 28d | eingefügt | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 28e | eingefügt | 2026-047 |
+| 01.07.2026 | 01.08.2026 | Art. 29 | aufgehoben | 2026-047 |
 
 [^1]: SRL Nr. 515
-[^2]: SRL Nr. 516
-[^3]: Reglement über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf vom 17. Juni 2004 (Ziff. 4.2.2.7. Erlasssammlung der EDK); Profil für die Zusatzausbildungen für Ausbildende im Bereich Medienpädagogik/ICT vom 10. Dezember 2004 (Ziff. 4.2.2.7.1. Erlasssammlung der EDK); Profil für die Zusatzausbildung «Fachlehrerin/Fachlehrer Berufswahlunterricht» vom 25. Oktober 2007 (Ziff. 4.2.2.7.2. Erlasssammlung der EDK); Profil für Zusatzausbildungen Schulleitung vom 29. Oktober 2009 (Ziff. 4.2.2.7.3. Erlasssammlung der EDK); Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und Lehrerbildung vom 15. Dezember 2005 (Ziff. 4.2.2.8. Erlasssammlung der EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
-[^4]: Reglement über die Benennung der Diplome und der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 (Erlasssammlung der EDK Ziff. 4.2.2.6. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.).
-[^5]: SRL Nr. 40
-[^6]: Vom Bildungs- und Kulturdepartement des Kantons Luzern genehmigt am 20. September 2013.
+[^2]: SRL Nr. 544
+[^3]: SRL Nr. 516
+[^4]: Reglement über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf vom 17. Juni 2004 (Ziff. 4.2.2.7. Erlasssammlung der EDK); Profil für die Zusatzausbildungen für Ausbildende im Bereich Medienpädagogik/ICT vom 10. Dezember 2004 (Ziff. 4.2.2.7.1. Erlasssammlung der EDK); Profil für die Zusatzausbildung «Fachlehrerin/Fachlehrer Berufswahlunterricht» vom 25. Oktober 2007 (Ziff. 4.2.2.7.2. Erlasssammlung der EDK); Profil für Zusatzausbildungen Schulleitung vom 29. Oktober 2009 (Ziff. 4.2.2.7.3. Erlasssammlung der EDK); Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und Lehrerbildung vom 15. Dezember 2005 (Ziff. 4.2.2.8. Erlasssammlung der EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
+[^5]: Reglement über die Benennung der Diplome der schulischen Berufe der Sonderpädagogik im Rahmen der Bologna-Reform und der Weiterbildungsabschlüsse im Bereich der Lehrerinnen- und Lehrerbildung (Titelreglement) vom 28. Oktober 2005 (Ziff. 4.2.2.6 Erlasssammlung der EDK). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^6]: SRL Nr. 544. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^7]: SRL Nr. 40
+[^8]: Vom Bildungs- und Kulturdepartement des Kantons Luzern genehmigt am 20. September 2013.
