@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.18"
 title: "Verordnung über die Vergütung von Mandaten an unselbständig Erwerbende"
 lang: "de"
-version: "2025-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.18/versions/4246/show_as_json"
+version: "2026-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.18/versions/4494/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3890"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Vergütung von Mandaten an unselbständig Erwerbende
 
-Vom 12.03.2013 (Stand 01.04.2025)
+Vom 12.03.2013 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -154,7 +154,9 @@ beschliesst:
 
 ###### § 22 Spezielle Tätigkeiten Sekundarstufe II
 
-<sup>1</sup> Die organisatorische Leitung der Orientierungsarbeiten (11. Schuljahr) an den Gymnasien des Kantons Basel-Landschaft wird gemäss Lohnband 13, Erfahrungswert 8, vergütet. \*
+<sup>1</sup> … \*
+
+<sup>2</sup> Die Betreuung des Praxiseinsatzes von Schülerinnen und Schülern des Fachmaturitätskurses Pädagogik an einer Schule der Primarstufe wird mit einer Pauschale von CHF 600.– entschädigt. \*
 
 ###### § 23 Referate an Schulen
 
@@ -327,6 +329,8 @@ GS 38.0081
 | 18.02.2025 | 01.04.2025 | § 32 Abs. 1 | geändert | GS 2025.009 |
 | 18.02.2025 | 01.04.2025 | § 32 Abs. 1, Bst. a. | eingefügt | GS 2025.009 |
 | 18.02.2025 | 01.04.2025 | § 32 Abs. 1, Bst. b. | eingefügt | GS 2025.009 |
+| 16.09.2025 | 01.08.2026 | § 22 Abs. 1 | aufgehoben | 2026.031 |
+| 16.09.2025 | 01.08.2026 | § 22 Abs. 2 | eingefügt | 2026.031 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -339,6 +343,8 @@ GS 38.0081
 | § 21 Abs. 3, Bst. a. | 14.05.2019 | 01.01.2019 | eingefügt | GS 2019.023 |
 | § 21 Abs. 3, Bst. b. | 14.05.2019 | 01.01.2019 | eingefügt | GS 2019.023 |
 | § 22 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
+| § 22 Abs. 1 | 16.09.2025 | 01.08.2026 | aufgehoben | 2026.031 |
+| § 22 Abs. 2 | 16.09.2025 | 01.08.2026 | eingefügt | 2026.031 |
 | § 25 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 26 Abs. 1 | 26.04.2022 | 01.05.2022 | geändert | GS 2022.047 |
 | § 27 | 04.06.2013 | 01.06.2013 | aufgehoben | GS 38.133 |
