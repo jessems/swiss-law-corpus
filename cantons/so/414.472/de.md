@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.472"
 title: "Reglement über die gymnasialen Maturitätsprüfungen"
 lang: "de"
-version: "2022-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.472/versions/5181/show_as_json"
+version: "2026-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.472/versions/5626/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16459"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Reglement über die gymnasialen Maturitätsprüfungen
 
-Vom 01.07.2013 (Stand 01.04.2022)
+Vom 01.07.2013 (Stand 01.08.2026)
 
-Das Departement für Bildung und Kultur des Kantons Solothurn
+Das Departement für Bildung, Kultur und Sport des Kantons Solothurn
 
 gestützt auf § 10 des Mittelschulgesetzes vom 29. Juni 2005[^1]
 
@@ -33,9 +33,21 @@ erlässt:
 
 <sup>2</sup> …\*
 
+###### § 2<sup>bis</sup>\* Anmeldepflicht
+
+<sup>1</sup> Der Schüler oder die Schülerin meldet sich bis spätestens Ende des ersten Semesters des Maturitätsjahres für die Maturitätsprüfung an.
+
+###### § 2<sup>ter</sup>\* Erhebung der Prüfungsgebühr
+
+<sup>1</sup> Der Schüler oder die Schülerin entrichtet nach der Anmeldung zur Maturitätsprüfung die Prüfungsgebühr. Die Gebühr richtet sich nach dem Gebührentarif vom 8. März 2016[^2].
+
+<sup>2</sup> Bei Fernbleiben oder Prüfungsabbruch ohne wichtigen Grund besteht kein Anspruch auf Rückerstattung der Prüfungsgebühr; eine Anrechnung für eine spätere Prüfung ist ausgeschlossen.
+
+<sup>3</sup> Für die Wiederholung der Maturitätsprüfung ist die Prüfungsgebühr erneut zu entrichten.
+
 ###### § 3 Zulassung
 
-<sup>1</sup> Zur Maturitätsprüfung wird zugelassen, wer die Schule mindestens während des letzten Jahres besucht und eine Maturaarbeit verfasst hat.
+<sup>1</sup> Zur Maturitätsprüfung werden Schüler und Schülerinnen zugelassen, welche die Schule mindestens während des letzten Jahres besucht, eine Maturitätsarbeit verfasst und die Prüfungsgebühr entrichtet haben.\*
 
 <sup>2</sup> Wer zweimal eine Maturitätsprüfung nicht bestanden hat, wird zu keiner weiteren Maturitätsprüfung zugelassen.
 
@@ -169,7 +181,7 @@ erlässt:
 
 ###### § 21 Maturitätsausweis
 
-<sup>1</sup> Form und Inhalt des Maturitätsausweises richten sich nach Artikel 20 der Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV)[^2].
+<sup>1</sup> Form und Inhalt des Maturitätsausweises richten sich nach Artikel 20 der Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV)[^3].
 
 <sup>2</sup> Zusätzlich im Maturitätsausweis aufgeführt wird das Thema der Maturaarbeit.
 
@@ -242,6 +254,9 @@ GS 2013, 24
 | 15.03.2022 | 01.04.2022 | § 23 Abs. 2 | aufgehoben | GS 2022, 8 |
 | 15.03.2022 | 01.04.2022 | § 23 Abs. 3 | aufgehoben | GS 2022, 8 |
 | 15.03.2022 | 01.04.2022 | § 23 Abs. 5 | aufgehoben | GS 2022, 8 |
+| 03.04.2026 | 01.08.2026 | § 2<sup>bis</sup> | eingefügt | GS 2026, 12 |
+| 03.04.2026 | 01.08.2026 | § 2<sup>ter</sup> | eingefügt | GS 2026, 12 |
+| 03.04.2026 | 01.08.2026 | § 3 Abs. 1 | geändert | GS 2026, 12 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -249,6 +264,9 @@ GS 2013, 24
 |---|---|---|---|---|
 | Erlass | 01.07.2013 | 01.08.2013 | Erstfassung | GS 2013, 24 |
 | § 2 Abs. 2 | 27.03.2018 | 01.08.2018 | aufgehoben | GS 2018, 6 |
+| § 2<sup>bis</sup> | 03.04.2026 | 01.08.2026 | eingefügt | GS 2026, 12 |
+| § 2<sup>ter</sup> | 03.04.2026 | 01.08.2026 | eingefügt | GS 2026, 12 |
+| § 3 Abs. 1 | 03.04.2026 | 01.08.2026 | geändert | GS 2026, 12 |
 | § 7 Abs. 1, a) | 27.03.2018 | 01.08.2018 | geändert | GS 2018, 6 |
 | § 7 Abs. 1, c) | 27.03.2018 | 01.08.2018 | geändert | GS 2018, 6 |
 | § 7 Abs. 1, e) | 27.03.2018 | 01.08.2018 | geändert | GS 2018, 6 |
@@ -272,4 +290,5 @@ GS 2013, 24
 | § 24 | 27.03.2018 | 01.08.2018 | eingefügt | GS 2018, 6 |
 
 [^1]: BGS 414.11.
-[^2]: SR 413.11.
+[^2]: BGS 615.11.
+[^3]: SR 413.11.
