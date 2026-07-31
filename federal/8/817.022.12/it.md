@@ -4,8 +4,8 @@ sr: "817.022.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/220"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle bevande"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2017-220-20250701-it-xml-1.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20260801/it/xml/fedlex-data-admin-ch-eli-cc-2017-220-20260801-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFI<br>sulle bevande
 
-del 16 dicembre 2016 (Stato 1° luglio 2025)
+del 16 dicembre 2016 (Stato 1° agosto 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -1588,13 +1588,15 @@ Sono abrogate:
 - 2. l’ordinanza del DFI del 29 novembre 2013[^72] sulle bevande alcoliche;
 - 3. l’ordinanza del DFI del 23 novembre 2005[^73] sulle bevande analcoliche (in particolare tè, tè di erbe, caffè, succhi, sciroppi, gazose).
 
-###### Art. 161a[^74] Disposizione transitoria della modifica dell’8 dicembre 2023
-
-Le derrate alimentari non conformi alla modifica dell’8 dicembre 2023 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 gennaio 2025 e consegnate ai consumatori fino a esaurimento delle scorte.
+###### Art. 161a[^74]
 
 ###### Art. 161b[^75] Disposizione transitoria della modifica del 28 maggio 2025
 
 Le derrate alimentari non conformi alla modifica del 28 maggio 2025 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 30 giugno 2027 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
+
+###### Art. 161c[^76] Disposizione transitoria della modifica del 19 giugno 2026
+
+Le derrate alimentari non conformi alla modifica del 19 giugno 2026 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 1° agosto 2027 e consegnate ai consumatori fino a esaurimento delle scorte.
 
 ###### Art. 162 Entrata in vigore
 
@@ -1711,7 +1713,7 @@ Per le derrate alimentari di cui all’articolo 16 capoversi 1–4 e 6, nonché 
 - 6. bentonite;
 - 7. gel di silice;
 - 8. carboni;
-- 9. coadiuvanti di filtrazione e agenti precipitanti chimicamente inerti (perlite, diatomite lavata, cellulosa, poliammide insolubile, polivinilpolipirolidone, polistirene), conformi al regolamento (CE) n. 1935/2004[^76];
+- 9. coadiuvanti di filtrazione e agenti precipitanti chimicamente inerti (perlite, diatomite lavata, cellulosa, poliammide insolubile, polivinilpolipirolidone, polistirene), conformi al regolamento (CE) n. 1935/2004[^77];
 - 10. coadiuvanti di assorbimento chimicamente inerti conformi al regolamento (CE) n. 1935/2004, utilizzati per ridurre il tenore di limonoidi e naringina del succo di agrumi senza incidere in modo rilevante sul tenore di glucosidi dei limonoidi, acido, zuccheri (compresi gli oligosaccaridi) o minerali;
 - 11. per i succhi di frutta: proteine vegetali ottenute da piselli.
 
@@ -1868,16 +1870,15 @@ Allegato 9
 
 # Elenco delle pratiche e dei trattamenti enologici consentiti e loro limiti e condizioni
 
-Le pratiche e i trattamenti enologici consentiti corrispondono a quelli descritti negli allegati I, II A e III A del regolamento delegato (UE) 2019/934[^77]. Salvo se altrimenti specificato, la pratica o il trattamento descritti possono essere utilizzati per il vino (1), il vino nuovo ancora in fermentazione (2), il vino liquoroso (3), il vino spumante (4), il vino spumante di qualità (5), il vino spumante di qualità del tipo aromatico (6), il vino spumante gassificato (7), il vino frizzante (8), il vino frizzante gassificato (9), il mosto d’uva (10), il mosto d’uva parzialmente fermentato (11), il mosto d’uva parzialmente fermentato ottenuto con uve appassite (12), il mosto d’uva concentrato (13), il mosto d’uva concentrato rettificato (14), il vino ottenuto da uve appassite (15), il vino di uve stramature (16) nonché per le uve fresche e il mosto d’uva parzialmente fermentato destinato al consumo umano diretto tal quale.
+Le pratiche e i trattamenti enologici consentiti corrispondono a quelli descritti negli allegati I, II A e III A del regolamento delegato (UE) 2019/934[^78]. Salvo se altrimenti specificato, la pratica o il trattamento descritti possono essere utilizzati per il vino (1), il vino nuovo ancora in fermentazione (2), il vino liquoroso (3), il vino spumante (4), il vino spumante di qualità (5), il vino spumante di qualità del tipo aromatico (6), il vino spumante gassificato (7), il vino frizzante (8), il vino frizzante gassificato (9), il mosto d’uva (10), il mosto d’uva parzialmente fermentato (11), il mosto d’uva parzialmente fermentato ottenuto con uve appassite (12), il mosto d’uva concentrato (13), il mosto d’uva concentrato rettificato (14), il vino ottenuto da uve appassite (15), il vino di uve stramature (16) nonché per le uve fresche e il mosto d’uva parzialmente fermentato destinato al consumo umano diretto tal quale.
 
-La Svizzera è considerata parte della zona B in base a quanto definito nell’appendice I del regolamento (UE) 1308/2013[^78].
+La Svizzera è considerata parte della zona B in base a quanto definito nell’appendice I del regolamento (UE) n. 1308/2013[^79].
 
 Sono riconosciuti anche le pratiche e i trattamenti enologici consentiti secondo l’allegato VIII del regolamento (UE) n. 1308/2013. In deroga:
 
 - a. all’allegato VIII parte I sezione A punto 2 lettera b, l’aumento del titolo alcolometrico volumico naturale non può superare il 2,5 per cento in volume;
-- b. all’allegato VIII parte I sezione B punto 6 lettera b, nel caso del vino rosso il limite massimo del titolo alcolometrico volumico totale delle uve fresche, del mosto di uve, del mosto di uve parzialmente fermentato, del vino nuovo ancora in fermentazione o del vino può essere aumentato al 12,5 per cento in volume.
-
-c. all’allegato VIII parte I sezione B punto 6 lettera b, il titolo alcolometrico volumico totale delle uve fresche, del mosto di uve, del mosto di uve parzialmente fermentato, del vino nuovo ancora in fermentazione o del vino destinato alla produzione di vini a denominazione di origine controllata può raggiungere un tenore del 15 per cento in volume, se previsto dalla legislazione cantonale.
+- b. all’allegato VIII parte I sezione B punto 6 lettera b, nel caso del vino rosso il limite massimo del titolo alcolometrico volumico totale delle uve fresche, del mosto di uve, del mosto di uve parzialmente fermentato, del vino nuovo ancora in fermentazione o del vino può essere aumentato al 12,5 per cento in volume;
+- c. all’allegato VIII parte I sezione B punto 6 lettera b, il titolo alcolometrico volumico totale delle uve fresche, del mosto di uve, del mosto di uve parzialmente fermentato, del vino nuovo ancora in fermentazione o del vino destinato alla produzione di vini a denominazione di origine controllata può raggiungere un tenore del 15 per cento in volume, se previsto dalla legislazione cantonale.
 
 Allegato 10
 
@@ -1959,7 +1960,7 @@ Allegato 15
 # Titolo alcolometrico volumico minimo (tenore di alcool) delle bevande spiritose
 
 - a. Pastis di Marsiglia, assenzio 45,0 %
-- b. Whisky, acquavite di patate, pastis, assenzio, Mistrà[^79] 40,0 %
+- b. Whisky, acquavite di patate, pastis, assenzio, Mistrà[^80] 40,0 %
 - c. Acquavite di fecce, acquavite di birra, sambuca 38,0 %
 - c<sup>bis</sup>. Topinambur 38,0 %
 - d. Acquavite di vino, acquavite di vinacce, marc, acquavite di frutta, acquavite di castagne, acquavite di sidro di mele o di sidro di pere, acquavite di residui di frutta, acquavite di fecce di frutta, acquavite di [nome del frutto] ottenuta dalla macerazione e dalla distillazione, gin, gin distillato, London gin, acquavite di genziana, rum, acquavite di erbe, vodka, aquavit, acquavite di uve essiccate o raisin brandy, Geist 37,5 %
@@ -2072,10 +2073,11 @@ Allegato 16
 [^70]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 6).
 [^71]: [RU 2005 5929; 2013 2731, 4915]
 [^72]: [RU 2013 4977]
-[^73]: [RU 2005 6135, 2006 4975, 2008 1021, 2009 2023, 2013 5017]
-[^74]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020 (RU 2020 2299). Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2024 6).
+[^73]: [RU 2005 6135; 2006 4975; 2008 1021; 2009 2023; 2013 5017]
+[^74]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020 (RU 2020 2299). Abrogato dalla cifra I dell’O del USAV del 19 giu. 2026, con effetto dal 1° ago. 2026 (RU 2026 370).
 [^75]: Introdotto dalla cifra I dell’O del DFI del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 370).
-[^76]: Regolamento (CE) n. 1935/2004 del Parlamento europeo e del Consiglio del 27 ottobre 2004 riguardante i materiali e gli oggetti destinati a venire a contatto con i prodotti alimentari e che abroga le direttive 80/590/CEE e 89/109/CEE, GU L 338 del 13.11.2004, pag. 4; modificato da ultimo dal regolamento (CE) n. 596/2009, GU L 188 del 18.07.2009, pag. 14.
-[^77]: Regolamento delegato (UE) 2019/934 della Commissione, del 12 marzo 2019, che integra il regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio per quanto riguarda le zone viticole in cui il titolo alcolometrico può essere aumentato, le pratiche enologiche autorizzate e le restrizioni applicabili in materia di produzione e conservazione dei prodotti vitivinicoli, la percentuale minima di alcole per i sottoprodotti e la loro eliminazione, nonché la pubblicazione delle schede dell’OIV, GU L 149 del 7.6.2019, pag. 1, modificato da ultimo dal regolamento delegato (UE) 2022/68, GU L 12 del 19.1.2022, pag. 1.
-[^78]: V. nota a piè di pagina relativa all’art. 61 cpv. 3.
-[^79]: Il titolo alcolometrico volumico minimo del Mistrà è pari al 40 % e il suo titolo alcolometrico volumico massimo è pari al 47 %.
+[^76]: Introdotto dalla cifra I dell’O del USAV del 19 giu. 2026, in vigore dal 1° ago. 2026 (RU 2026 370).
+[^77]: Regolamento (CE) n. 1935/2004 del Parlamento europeo e del Consiglio del 27 ottobre 2004 riguardante i materiali e gli oggetti destinati a venire a contatto con i prodotti alimentari e che abroga le direttive 80/590/CEE e 89/109/CEE, GU L 338 del 13.11.2004, pag. 4; modificato da ultimo dal regolamento (CE) n. 596/2009, GU L 188 del 18.07.2009, pag. 14.
+[^78]: Regolamento delegato (UE) 2019/934 della Commissione, del 12 marzo 2019, che integra il regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio per quanto riguarda le zone viticole in cui il titolo alcolometrico può essere aumentato, le pratiche enologiche autorizzate e le restrizioni applicabili in materia di produzione e conservazione dei prodotti vitivinicoli, la percentuale minima di alcole per i sottoprodotti e la loro eliminazione, nonché la pubblicazione delle schede dell’OIV, GU L 149 del 7.6.2019, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2024/3085, GU L, 2024/3085, 9.12.2024.
+[^79]: V. nota a piè di pagina relativa all’art. 61 cpv. 3.
+[^80]: Il titolo alcolometrico volumico minimo del Mistrà è pari al 40 % e il suo titolo alcolometrico volumico massimo è pari al 47 %.

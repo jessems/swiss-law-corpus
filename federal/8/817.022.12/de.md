@@ -4,8 +4,8 @@ sr: "817.022.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/220"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Getränke"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2017-220-20250701-de-xml-1.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2017-220-20260801-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EDI<br>über Getränke
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2025)
+vom 16. Dezember 2016 (Stand am 1. August 2026)
 
 Das Eidgenössische Departement des Innern (EDI)
 
@@ -1588,13 +1588,15 @@ Die folgenden Erlasse werden aufgehoben:
 - 2. Verordnung des EDI vom 29. November 2013[^71] über alkoholische Getränke;
 - 3. Verordnung des EDI vom 23. November 2005[^72] über alkoholfreie Getränke (insbesondere Tee, Kräutertee, Kaffee, Säfte, Sirup, Limonaden).
 
-###### Art. 161a[^73] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
-
-Lebensmittel, die der Änderung vom 8. Dezember 2023 nicht entsprechen, dürfen noch bis zum 31. Januar 2025 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+###### Art. 161a[^73]
 
 ###### Art. 161b[^74] Übergangsbestimmung zur Änderung vom 28. Mai 2025
 
 Lebensmittel, die der Änderung vom 28. Mai 2025 nicht entsprechen, dürfen noch bis zum 30. Juni 2027 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+###### Art. 161c[^75] Übergangsbestimmungen zur Änderung vom 19. Juni 2026
+
+Lebensmittel, die der Änderung vom 19. Juni 2026 nicht entsprechen, dürfen noch bis zum 1. August 2027 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
 ###### Art. 162 Inkrafttreten
 
@@ -1711,7 +1713,7 @@ Für die Lebensmittel nach Artikel 16 Absätze 1–4 und 6 sowie Artikel 25 sind
 - 6. Bentonite;
 - 7. Kieselsol;
 - 8. Kohle;
-- 9. chemisch inerte Filterstoffe und Fällungsmittel wie Perlit, Kieselgur, Zellulose, unlösliches Polyamid, Polyvinylpolypyrolidon oder Polystyren, die mit der Verordnung (EU) Nr. 1935/2004[^75] im Einklang stehen;
+- 9. chemisch inerte Filterstoffe und Fällungsmittel wie Perlit, Kieselgur, Zellulose, unlösliches Polyamid, Polyvinylpolypyrolidon oder Polystyren, die mit der Verordnung (EU) Nr. 1935/2004[^76] im Einklang stehen;
 - 10. chemisch inerte Adsorptionsstoffe, die mit der Verordnung (EG) Nr. 1935/2004 in Einklang stehen und dazu verwendet werden, den Limonoid- und Naringingehalt des Zitrussafts zu verringern, ohne hierdurch den Gehalt an limonoiden Glucosiden, Säure, Zucker (einschliesslich der Oligosaccharide) oder Mineralien erheblich zu vermindern.
 - 11. für Fruchtsäfte: Proteine pflanzlichen Ursprungs aus Erbsen.
 
@@ -1868,9 +1870,9 @@ Anhang 9
 
 # Zulässige önologische Verfahren und Behandlungen sowie ihre Grenzen und Bedingungen
 
-Die zulässigen önologischen Verfahren und Behandlungen entsprechen jenen nach den Anhängen I, II A und III A der delegierten Verordnung (EU) 2019/934[^76]. Sofern nicht ausdrücklich anders angegeben, kann das beschriebene Verfahren oder die beschriebene Behandlung zur Anwendung kommen bei Wein (1), Jungwein (2), Likörwein (3) Schaumwein (4), Qualitätsschaumwein (5), aromatischem Qualitätsschaumwein (6), Schaumwein mit zugesetzter Kohlensäure (7), Perlwein (8), Perlwein mit zugesetzter Kohlensäure (9), Traubenmost (10), teilweise gegorenem Traubenmost (11), teilweise gegorenem Traubenmost aus eingetrockneten Trauben (12), konzentriertem Traubenmost (13), rektifiziertem Traubenmostkonzentrat (14), Wein aus eingetrockneten Trauben (15), Wein aus überreifen Trauben (16) sowie bei frischen Weintrauben und in unverarbeiteter Form zum unmittelbaren menschlichen Verbrauch bestimmtem teilweise vergorenem Traubenmost.
+Die zulässigen önologischen Verfahren und Behandlungen entsprechen jenen nach den Anhängen I, II A und III A der delegierten Verordnung (EU) 2019/934[^77]. Sofern nicht ausdrücklich anders angegeben, kann das beschriebene Verfahren oder die beschriebene Behandlung zur Anwendung kommen bei Wein (1), Jungwein (2), Likörwein (3), Schaumwein (4), Qualitätsschaumwein (5), aromatischem Qualitätsschaumwein (6), Schaumwein mit zugesetzter Kohlensäure (7), Perlwein (8), Perlwein mit zugesetzter Kohlensäure (9), Traubenmost (10), teilweise gegorenem Traubenmost (11), teilweise gegorenem Traubenmost aus eingetrockneten Trauben (12), konzentriertem Traubenmost (13), rektifiziertem Traubenmostkonzentrat (14), Wein aus eingetrockneten Trauben (15), Wein aus überreifen Trauben (16) sowie bei frischen Weintrauben und in unverarbeiteter Form zum unmittelbaren menschlichen Verbrauch bestimmtem teilweise vergorenem Traubenmost.
 
-Die Schweiz zählt zur Zone B gemäss Anlage I der Verordnung (EU) Nr. 1308/2013[^77].
+Die Schweiz zählt zur Zone B gemäss Anlage I der Verordnung (EU) Nr. 1308/2013[^78].
 
 Die gemäss Anhang VIII der Verordnung (EU) Nr. 1308/2013 zulässigen önologischen Verfahren und Behandlungen sind ebenfalls anerkannt. In Abweichung von:
 
@@ -1958,7 +1960,7 @@ Anhang 15
 # Mindestalkoholgehalt von Spirituosen
 
 - a. Pastis de Marseille, Absinth 45,0 %
-- b. Whisky, Kartoffelbrand, Pastis, Mistrà[^78] 40,0 %
+- b. Whisky, Kartoffelbrand, Pastis, Mistrà[^79] 40,0 %
 - c. Hefebrand (Brand aus Trub, Drusenbrand), Bierbrand, Sambuca 38,0 %
 - c<sup>bis</sup>. Topinambur 38,0 %
 - d. Branntwein, Tresterbrand, Trester, Marc, Obstbrand, Kastanienbrand, Brand aus Apfel- oder Birnenwein, Brand aus Obsttrester, Obstdrusenbrand, durch Einmaischen und Destillation gewonnener …‑brand, Gin, destillierter Gin, London Gin, Enzian, Rum, Kräuterbrand, Wodka, Aquavit, Korinthenbrand oder Raisin Brandy, Geist 37,5 %
@@ -2071,9 +2073,10 @@ Anhang 16
 [^70]: [AS 2005 5929; 2013 4915]
 [^71]: [AS 2013 4977]
 [^72]: [AS 2005 6135; 2006 4975; 2008 1021; 2009 2023; 2013 5017]
-[^73]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020 (AS 2020 2299). Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2024 6).
+[^73]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020 (AS 2020 2299). Aufgehoben durch Ziff. I der V des BLV vom 19. Juni 2026, mit Wirkung seit 1. Aug. 2026 (AS 2026 370).
 [^74]: Eingefügt durch Ziff. I der V des EDI vom 28. Mai 2025, in Kraft seit 1. Juli 2025 (AS 2025 370).
-[^75]: Verordnung (EG) Nr. 1935/2004 des Europäischen Parlaments und des Rates vom 27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG, ABl. L 338 vom 13.11.2004, S. 4; zuletzt geändert durch die Verordnung (EU) Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
-[^76]: Delegierte Verordnung (EU) 2019/934 der Kommission vom 12. März 2019 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anbauflächen, auf denen der Alkoholgehalt der Weine erhöht werden darf, der zugelassenen önologischen Verfahren und der Einschränkungen für die Erzeugung und Haltbarmachung von Weinbauerzeugnissen, des Mindestalkoholgehalts von Nebenerzeugnissen und deren Beseitigung sowie der Veröffentlichung von OIV-Dossiers, ABl. L 149 vom 7.6.2019, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2022/68, ABl. L 12 vom 19.1.2022, S. 1.
-[^77]: Siehe Fussnote zu Art. 61 Abs. 3.
-[^78]: Der Alkoholgehalt von Mistrà muss mindestens 40,0 Volumenprozent und darf höchstens 47,0 Volumenprozent betragen.
+[^75]: Eingefügt durch Ziff. I der V des BLV vom 19. Juni 2026, in Kraft seit 1. Aug. 2026 (AS 2026 370).
+[^76]: Verordnung (EG) Nr. 1935/2004 des Europäischen Parlaments und des Rates vom 27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG, ABl. L 338 vom 13.11.2004, S. 4; zuletzt geändert durch die Verordnung (EU) Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+[^77]: Delegierte Verordnung (EU) 2019/934 der Kommission vom 12. März 2019 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anbauflächen, auf denen der Alkoholgehalt der Weine erhöht werden darf, der zugelassenen önologischen Verfahren und der Einschränkungen für die Erzeugung und Haltbarmachung von Weinbauerzeugnissen, des Mindestalkoholgehalts von Nebenerzeugnissen und deren Beseitigung sowie der Veröffentlichung von OIV-Dossiers, ABl. L 149 vom 7.6.2019, S. 1; zuletzt geändert durch delegierte Verordnung (EU) 2024/3085, ABl. L, 2024/3085, 9.12.2024.
+[^78]: Siehe Fussnote zu Art. 61 Abs. 3.
+[^79]: Der Alkoholgehalt von Mistrà muss mindestens 40,0 Volumenprozent und darf höchstens 47,0 Volumenprozent betragen.
