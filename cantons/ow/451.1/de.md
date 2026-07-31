@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "451.1"
 title: "Kulturgesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/451.1/versions/1716/show_as_json"
+version: "2026-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/451.1/versions/2018/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13947"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kulturgesetz
 
 (KuG)
 
-vom 10.03.2016 (Stand 01.07.2016)
+vom 10.03.2016 (Stand 01.08.2026)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -64,7 +64,8 @@ beschliesst:
 - g. beantragt dem Kantonsrat die Ausrichtung von jährlich wiederkehrenden Ausgaben an Kantone mit Kultureinrichtungen von überregionaler Bedeutung, soweit die Ausgabenbefugnis des Regierungsrats überschritten wird;
 - h. beantragt dem Kantonsrat den Beitritt zu interkantonalen Vereinbarungen, soweit die Ausgabenbefugnis des Regierungsrats überschritten wird;
 - i. beschliesst innerhalb des Budgetkredits jährlich wiederkehrende Ausgaben an interkantonale oder kantonale Projekte bis Fr. 50 000.– ;
-- k. beschliesst innerhalb des Budgetkredits einmalige Beiträge an interkantonale oder kantonale Projekte und Kulturinstitutionen bis Fr. 200 000.–.
+- k. \* beschliesst innerhalb des Budgetkredits einmalige Beiträge an interkantonale oder kantonale Projekte und Kulturinstitutionen bis Fr. 200 000.–;
+- l. \* schliesst eine vertragliche Regelung mit der Einwohnergemeinde Sarnen ab betreffend Beteiligung an den Betriebskosten der Kantonsbibliothek gemäss Art. 20 Abs. 2 dieses Gesetzes.
 
 <sup>2</sup> Er erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen. Er regelt insbesondere:
 
@@ -285,6 +286,10 @@ Aufgehobener Erlass:
 
 - Verordnung über die Kulturförderung und Kulturpflege [Kulturverordnung] vom 25. April 1985 (OGS 1986, 59, OGS 1991, 5, OGS 1993, 88, OGS 1999, 4, OGS 2007, 13)
 
+Geändert durch:
+
+- Nachtrag zum Bildungsgesetz vom 22. Mai 2025 (OGS 2025, 7), Botschaft und Vorlage des Regierungsrats vom 10. Dezember 2024, Kantonsratssitzungen vom 20. März und 22. Mai 2025 (22.24.08), angenommen an der Volksabstimmung vom 30. November 2025, in Kraft seit 1. August 2026 (ABl vom 2. April 2026).
+
 OGS 2016, 17
 
 # Änderungstabelle - Nach Beschluss
@@ -292,12 +297,16 @@ OGS 2016, 17
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 10.03.2016 | 01.07.2016 | Erlass | Erstfassung | OGS 2016, 17 |
+| 22.05.2025 | 01.08.2026 | Art. 4 Abs. 1, k. | geändert | OGS 2025, 7 |
+| 22.05.2025 | 01.08.2026 | Art. 4 Abs. 1, l. | eingefügt | OGS 2025, 7 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.03.2016 | 01.07.2016 | Erstfassung | OGS 2016, 17 |
+| Art. 4 Abs. 1, k. | 22.05.2025 | 01.08.2026 | geändert | OGS 2025, 7 |
+| Art. 4 Abs. 1, l. | 22.05.2025 | 01.08.2026 | eingefügt | OGS 2025, 7 |
 
 [^1]: GDB 101.0
 [^2]: GDB 451.21
