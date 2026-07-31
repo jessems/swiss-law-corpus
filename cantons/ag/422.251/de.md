@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.251"
 title: "Verordnung über die Berufsmaturität an Berufsfachschulen"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254718/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261315/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1333"
 format: "pdf"
 ---
@@ -12,13 +12,12 @@ format: "pdf"
 422.251
 
 Verordnung
-über die Berufsmaturität an Berufsfachschulen * (V
-Berufsmaturität BFS)
-Vom 7. November 2007 (Stand 1. August 2025)
+über die Berufsmaturität an Berufsfachschulen * (V BM)
+Vom 7. November 2007 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 18 Abs. 2 und 35 Abs. 1 des Gesetzes über die Berufs- und Wei terbildung (GBW) vom 6. März 2007 1) sowie Art. 8 Abs. 2, 14 Abs. 1, 20 Abs. 1
-und 27 Abs. 2 der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung; BMV) vom 24. Juni 2009 2), *
+gestützt auf die §§ 17b Abs. 2, 18 Abs. 2, 22 Abs. 3 und 35 Abs. 1 des Gesetzes über
+die Berufs- und Weiterbildung (GBW) vom 6. März 2007 1), *
 beschliesst:
 
 1. Aufnahme
@@ -27,52 +26,55 @@ beschliesst:
 Bildungsgänge für Lernende der beruflichen Grundbildung (BM I) *
 1
 In das erste Semester eines Berufsmaturitätsbildungsgangs für Lernende der beruflichen Grundbildung wird definitiv aufgenommen, wer *
-a) * am Ende des ersten oder zweiten Semesters der 3. Klasse der Bezirks- beziehungsweise Sekundarschule in den Fächern und nach Berechnung gemäss Anhang 5 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,4 beziehungsweise 5,3 erzielt hat.
+a) * am Ende des ersten oder zweiten Semesters der 3. Klasse der Bezirks- oder
+Sekundarschule an einer öffentlichen Schule in den Fächern und nach Berechnung gemäss Anhang 5 einen arithmetisch auf eine Dezimalstelle gerundeten
+Notendurchschnitt von mindestens 4,4 beziehungsweise 5,3 erzielt hat.
 b) * …
 1bis
-Die in Absatz 1 aufgeführten Notendurchschnitte berechtigen zur einmaligen
-Aufnahme auf Beginn eines der beiden Schuljahre, die im Anschluss an die 3. Klasse der Bezirks- oder Sekundarschule folgen. *
+Die Notendurchschnitte gemäss Absatz 1 berechtigen zur Aufnahme jeweils auf
+den Beginn der zwei Schuljahre, die im Anschluss an die 3. Klasse der Bezirks- oder
+Sekundarschule folgen. *
+2
+Wer die Voraussetzungen gemäss Absatz 1 nicht erfüllt, hat eine Aufnahmeprüfung gemäss den §§ 5–10 zu bestehen. *
 
 1)
-2)
 
 SAR 422.200
-SR 412.103.1
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 422.251
-2
-
-Wer die Voraussetzungen von Absatz 1 nicht erfüllt, hat eine Aufnahmeprüfung
-gemäss §§ 5 ff. zu bestehen.
 § 1a * Übertritt aus dem Gymnasium *
 1
-Wer aus dem Gymnasium austritt, ist berechtigt, im laufenden oder darauffolgenden Schuljahr prüfungsfrei in einen Berufsmaturitätsbildungsgang an einer Berufsfachschule überzutreten. *
+Wer aus dem Gymnasium austritt, ist berechtigt, im laufenden oder den zwei darauffolgenden Schuljahren prüfungsfrei in einen Berufsmaturitätsbildungsgang an einer Berufsfachschule überzutreten. *
 2
-Wer die Voraussetzungen von Absatz 1 nicht erfüllt, hat eine Aufnahmeprüfung
-gemäss den §§ 5 ff. zu bestehen. *
+Wer die Voraussetzungen gemäss Absatz 1 nicht erfüllt, hat eine Aufnahmeprüfung gemäss den §§ 5–10 zu bestehen. *
 § 2
 Bildungsgänge für gelernte Berufsleute (BM II) *
 1
 In das erste Semester eines Berufsmaturitätsbildungsgangs für gelernte Berufsleute
-wird aufgenommen, wer eine Aufnahmeprüfung gemäss den §§ 5 ff. bestanden hat
+wird aufgenommen, wer eine Aufnahmeprüfung gemäss den §§ 5–10 bestanden hat
 und über ein eidgenössisches Fähigkeitszeugnis gemäss der Berufsbildungsgesetzgebung des Bundes oder einen gleichwertigen Ausbildungsabschluss verfügt. *
+1bis
+Prüfungsfrei in das erste Semester aufgenommen wird, wer über ein eidgenössisches Fähigkeitszeugnis verfügt und *
+a)
+dieses mit einem Notendurchschnitt von mindestens 5,0 abgeschlossen hat
+oder
+b)
+mit den Semesterzeugnisnoten des ersten bis vorletzten Semesters an der
+Berufsfachschule in den schulischen Qualifikationsbereichen einen Notendurchschnitt von mindestens 5,0 erzielt hat.
+1ter
+Die prüfungsfreie Aufnahme gemäss Absatz 1bis lit. b gilt nur für das Schuljahr
+nach Abschluss des eidgenössischen Fähigkeitszeugnisses. Danach gilt Absatz 1bis
+lit. a. *
 2
 …*
 3
-In das erste Semester des Typs Wirtschaft der Ausrichtung Wirtschaft und Dienstleistungen wird prüfungsfrei aufgenommen, wer über ein eidgenössisches Fähigkeitszeugnis Kauffrau/Kaufmann verfügt und *
-a) * dieses mit einem Notendurchschnitt von mindestens 4,7 im Qualifikationsbereich "Berufskenntnisse und Allgemeinbildung" (Gewichtung ½) sowie der
-Erfahrungsnote (½) abgeschlossen hat oder
-b) * mit den Zeugnisnoten des 5. Semesters im Qualifikationsbereich "Berufskenntnisse und Allgemeinbildung", einschliesslich der optionsspezifischen
-Berufskenntnisse, einen Notendurchschnitt von mindestens 4,7 erzielt hat.
+…*
 3bis
-In das erste Semester des Typs Dienstleistungen der Ausrichtung Wirtschaft und
-Dienstleistungen sowie der übrigen Ausrichtungen wird prüfungsfrei aufgenommen,
-wer im eidgenössischen Fähigkeitszeugnis einen Notendurchschnitt von mindestens
-5,0 erzielt hat. *
+…*
 § 3
 Laufende Bildungsgänge *
 1
@@ -100,7 +102,7 @@ Die Abteilung Berufsbildung und Mittelschule publiziert den Anmeldetermin für
 die Aufnahmeprüfung auf Vorschlag der Schulleitungen. *
 § 5a * Wegleitung
 1
-Die Berufsfachschulen erstellen eine einheitliche Prüfungswegleitung und unterbreiten diese der Abteilung Berufsbildung und Mittelschule zur Genehmigung. *
+Die Abteilung Berufsbildung und Mittelschule erstellt eine einheitliche Prüfungswegleitung zuhanden der Berufsfachschulen. *
 § 6
 Ausarbeitung der Aufgaben und Validierung *
 1
@@ -158,35 +160,61 @@ Die Noten in sämtlichen Prüfungsfächern und die Fachnote Fremdsprachen werden
 auf halbe Noten gerundet. Der Durchschnitt der drei Fachnoten wird auf eine Dezimalstelle gerundet.
 § 10 * Gültigkeit
 1
-Eine bestandene Aufnahmeprüfung berechtigt zum Eintritt auf Beginn eines der
-beiden auf die Prüfung folgenden Schuljahre.
+Eine bestandene Aufnahmeprüfung berechtigt zum Eintritt jeweils auf den Beginn
+der zwei auf die Prüfung folgenden Schuljahre. *
 
 2. Unterricht und Promotion
 § 11
 Grundlagenfächer Sprachen
 1
-Folgende Sprachen sind Grundlagenfächer für sämtliche Ausbildungsrichtungen:
+Neben Englisch gemäss Art. 8 Abs. 1 lit. c der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung; BMV) vom 13. Juni 2025 2) sind
+folgende Landessprachen Grundlagenfächer für sämtliche Ausbildungsrichtungen: *
 a)
 Deutsch (erste Landessprache),
-b)
-Französisch (zweite Landessprache),
-c)
-Englisch (dritte Sprache).
+b) * Französisch (zweite Landessprache).
+c) * …
 § 12
 Dispensationen
 1
-Wer in einem Fach über die erforderlichen Kenntnisse und Fähigkeiten verfügt,
-kann auf Gesuch hin von der Schulleitung vom Unterricht in diesem Fach dispensiert werden. Im Semesterzeugnis wird der Vermerk «dispensiert» eingetragen. *
+Die Schulleitung erteilt auf Gesuch hin Dispensationen vom Unterricht in einzelnen Fächern gemäss Art. 15 Abs. 1 BMV. *
 2
 …*
+§ 12a * Disziplinarmassnahmen
+1
+Bei Verstössen gegen die Schulordnung werden verhältnismässige Disziplinarmassnahmen gemäss § 22 GBW und § 16 der Verordnung über die Berufs- und
+Weiterbildung (VBW) vom 7. November 2007 3) ergriffen.
+2)
+3)
+
+4
+
+SR 412.103.1
+SAR 422.211
+
+422.251
+2
+
+Bei unbegründeten Absenzen von Lernenden in einem Bildungsgang für gelernte
+Berufsleute (BM II) werden nacheinander folgende Disziplinarmassnahmen ergriffen:
+a)
+schriftliche Verwarnung durch die Schulleitung,
+b)
+definitive Wegweisung von der Schule durch die Abteilung Berufsbildung
+und Mittelschule des Departements Bildung, Kultur und Sport (BKS) auf Antrag der Schulleitung.
+3
+Unbegründete Absenzen sind das Fernbleiben, Zuspätkommen oder frühzeitige
+Verlassen des Unterrichts
+a)
+ohne Bewilligung der Lehrperson oder
+b)
+ohne Entschuldigungsgründe gemäss § 15 VBW.
+4
+Die Schulleitung und die Lehrpersonen orientieren die Lernenden zum Schuljahresbeginn schriftlich und mündlich über die Disziplinarregelungen.
 § 13
 Promotionsentscheid
 1
 Die Schulleitung entscheidet über die Promotion.
 
-4
-
-422.251
 3. Berufsmaturitätsabschluss
 3.1. Allgemeine Bestimmungen
 § 14
@@ -197,37 +225,41 @@ und Mittelschule.
 2
 Für die Durchführung des Qualifikationsverfahrens ist die Schulleitung beziehungsweise die Prüfungsleitung zuständig. *
 3
-Die Berufsfachschulen erstellen eine einheitliche Prüfungswegleitung und unterbreiten diese der Abteilung Berufsbildung und Mittelschule zur Genehmigung. *
-§ 14a * Prüfungsaufgaben
-1
-Beim Typ Wirtschaft der Ausrichtung Wirtschaft und Dienstleistungen sind die
-schriftlichen Prüfungen an allen Berufsfachschulen gleich, mit denselben Hilfsmitteln zu lösen und finden zum gleichen Zeitpunkt statt. Bei der Ausrichtung Technik,
-Architektur und Life Sciences gilt dasselbe für das Fach Mathematik. *
-2
-Die mündlichen Prüfungen werden von den jeweiligen Berufsfachschulen individuell erarbeitet und organisiert. *
-§ 14b * Validierung
-1
-Die Validierung der Prüfungsaufgaben obliegt der Abteilung Berufsbildung und
-Mittelschule. Sie kann die Validierung Dritten übertragen.
-§ 15
-Fachexpertinnen und -experten *
-1
-Die Abteilung Berufsbildung und Mittelschule kann zur Qualitätssicherung Fachexpertinnen und -experten mit der Beurteilung von mündlichen und schriftlichen
-Prüfungen beauftragen. *
-2
-Fachexpertinnen und -experten können gleichzeitig auch die Funktion der Koexaminatorinnen beziehungsweise -examinatoren übernehmen. *
-§ 16
-Information der Berufsmaturandinnen und Berufsmaturanden
-1
-Die Schulleitung gibt den Berufsmaturandinnen beziehungsweise Berufsmaturanden die Prüfungsfächer spätestens ein Semester vor dem jeweiligen Abschluss
-schriftlich bekannt.
-§ 17 *
+Die Abteilung Berufsbildung und Mittelschule erstellt eine einheitliche Prüfungswegleitung zuhanden der Berufsfachschulen sowie der Wirtschafts- und Informatikmittelschulen. *
+§ 14a * …
+§ 14b * …
+§ 15 *
 
 …*
 
 5
 
 422.251
+§ 15a * Prüfungsaufgaben und Validierung
+1
+Die schriftlichen Abschlussprüfungen in einer Ausrichtung der Berufsmaturität
+sind an allen Berufsfachschulen identisch, mit denselben Hilfsmitteln zu lösen und
+sie finden zum gleichen Zeitpunkt statt.
+2
+Bei der Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, werden dieselben schriftlichen Abschlussprüfungen wie an den Wirtschafts- und Informatikmittelschulen absolviert. Sie sind mit denselben Hilfsmitteln zu lösen und finden zum
+gleichen Zeitpunkt statt.
+3
+Die Validierung der Prüfungsaufgaben obliegt den Berufsfachschulen gemeinsam
+mit den Wirtschafts- und Informatikmittelschulen in Zusammenarbeit mit den Fachhochschulen.
+4
+Die mündlichen Abschlussprüfungen werden von den Berufsfachschulen individuell erarbeitet und organisiert.
+5
+Nachprüfungen werden von den Berufsfachschulen individuell organisiert und
+müssen validiert sein.
+§ 16
+Information der Lernenden *
+1
+Die Schulleitung gibt den Lernenden die Prüfungsfächer spätestens ein Semester
+vor dem jeweiligen Abschluss schriftlich bekannt. *
+§ 17 *
+
+…*
+
 § 18
 Qualifikationsentscheid
 1
@@ -246,12 +278,17 @@ während der Schulzeit und mindestens eines weiteren Jahrs oder bis zur rechtskr
 2
 Die Schulen bewahren die Berufsmaturitätszeugnisse und die Notenausweise während 50 Jahren nach ihrer Ausstellung derart auf, dass bei Bedarf jederzeit Duplikate
 erstellt werden können. *
+6
+
+422.251
 3
+
 Die elektronische Aufbewahrung ist zulässig, wenn wirksame technische und organisatorische Massnahmen getroffen werden, um die Authentizität, Integrität, Verfügbarkeit und Lesbarkeit der Dokumente sicherzustellen. *
 § 21
 Subsidiäres Recht
 1
-Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 3) anwendbar.
+Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die VBW
+anwendbar. *
 
 3.2. Fächer, Form und Dauer
 § 22 *
@@ -260,21 +297,15 @@ Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnu
 
 § 22a * Dispensation
 1
-Wer in einem Fach die erforderlichen Kenntnisse und Fähigkeiten nachweist, kann
-auf Gesuch hin durch die Abteilung Berufsbildung und Mittelschule von der Abschlussprüfung dispensiert werden. Im Berufsmaturitätszeugnis wird der Vermerk
-«erfüllt» eingetragen.
-
-3)
-
-6
-
-SAR 422.211
-
-422.251
+Die Abteilung Berufsbildung und Mittelschule erteilt auf Gesuch hin Dispensationen von der Abschlussprüfung in einzelnen Fächern gemäss Art. 15 Abs. 2 BMV. *
 § 23
-Fremdsprachen
+Fremdsprachendiplome *
 1
-Bei Fremdsprachen kann das Ergebnis einer Diplomprüfung eines vom SBFI anerkannten Fremdsprachendiploms die ganze Abschlussprüfung ersetzen. *
+Anerkannte Fremdsprachendiplomprüfungen können die Abschlussprüfung in der
+betreffenden Fremdsprache ersetzen und werden in eine Prüfungsnote umgerechnet.
+Es gilt die Empfehlung der Schweizerischen Berufsbildungsämter-Konferenz
+(SBBK) betreffend Berücksichtigung und Umrechnung der Fremdsprachendiplome
+im Rahmen der Berufsmaturität. *
 1bis
 Die Schulleitung setzt den Zeitpunkt fest, bis zu welchem die Schülerinnen und
 Schüler entscheiden müssen, ob das Ergebnis der Diplomprüfung oder dasjenige der
@@ -299,6 +330,9 @@ b) * …
 
 …
 
+7
+
+422.251
 § 26
 Vorzeitige Prüfung
 1
@@ -307,8 +341,8 @@ letzten Semester statt, in welchem das entsprechende Fach unterrichtet worden is
 § 27
 Nachprüfung
 1
-Die Schulleitung ordnet für Berufsmaturandinnen beziehungsweise Berufsmaturanden, die aus entschuldbaren Gründen an Fachprüfungen nicht teilnehmen konnten,
-eine Nachprüfung an, sobald der Hinderungsgrund weggefallen ist.
+Die Schulleitung ordnet für Lernende, die aus entschuldbaren Gründen an Fachprüfungen nicht teilnehmen konnten, eine Nachprüfung an, sobald der Hinderungsgrund
+weggefallen ist. *
 2
 Dauert die Hinderung seit dem Prüfungstermin länger als drei Monate an, ist die
 Nachprüfung in der Regel im Rahmen der nächsten ordentlichen Prüfungsperiode
@@ -321,31 +355,69 @@ abzulegen. *
 
 …
 
-7
-
-422.251
 4. Übergangs- und Schlussbestimmungen
-§ 30
-1
-…*
+§ 30 *
 
-Aufnahmeprüfungsfach Englisch
+…
 
 § 30a * Übergangsbestimmungen für Lernende in der beruflichen Grundbildung
 Kauffrau/Kaufmann EFZ
+a) Ersatzprüfung für das E-Profil *
 1
-Für Lernende, die ihre berufliche Grundbildung Kauffrau/Kaufmann EFZ vor dem
-Schuljahr 2023/24 begonnen haben, gelten bis längstens zum 31. Dezember 2027 die
-Bestimmungen des bisherigen Rechts zur
-a)
-prüfungsfreien Aufnahme in einen Bildungsgang für gelernte Berufsleute
-(BM II) gemäss § 2 Abs. 3,
-b)
-Ersatzprüfung für Kaufleute gemäss den §§ 28 und 29.
+Lernende, die ihre berufliche Grundbildung Kauffrau/Kaufmann EFZ vor dem
+Schuljahr 2023/24 begonnen und ihren Berufsmaturitätsabschluss nicht bestanden
+haben und auch die Bedingungen für die erweiterte Grundbildung (E-Profil) nicht
+erfüllen, können bis längstens 31. Dezember 2027 eine Ersatzprüfung für das E-Profil absolvieren. Es gelten die Bestimmungen des bisherigen Rechts zur Ersatzprüfung für Kaufleute gemäss den §§ 28 und 29. *
+a) * …
+b) * …
 2
+…*
+
+8
+
+422.251
+§ 30b * b) Aufnahme in einen Bildungsgang für gelernte Berufsleute (BM II)
+1
+Lernende, die ihre berufliche Grundbildung Kauffrau/Kaufmann EFZ vor dem
+Schuljahr 2023/24 begonnen haben, werden bis und mit Schuljahr 2030/31 in einen
+Bildungsgang für gelernte Berufsleute (BM II) des Typs Wirtschaft der Ausrichtung
+Wirtschaft und Dienstleistungen prüfungsfrei aufgenommen, wenn sie über ein eidgenössisches Fähigkeitszeugnis Kauffrau/Kaufmann erweiterte Grundbildung (EProfil) verfügen und
+a)
+dieses mit einer schulischen Gesamtnote von mindestens 4,7 abgeschlossen
+haben oder
+b)
+mit den Zeugnisnoten des 5. Semesters in den Fächern Wirtschaft und Gesellschaft (Gewichtung 2/5), Deutsch (Gewichtung 1/5), Französisch (Gewichtung 1/5) und mit der Zeugnisnote des 4. Semesters im Fach Englisch
+(Gewichtung 1/5) einen Notendurchschnitt von mindestens 4,7 erzielt haben.
+2
+Lernende, die ihre berufliche Grundbildung Kauffrau/Kaufmann EFZ in den Schuljahren 2023/24 bis 2025/26 begonnen haben, werden bis und mit Schuljahr 2030/31
+in einen Bildungsgang für gelernte Berufsleute (BM II) des Typs Wirtschaft der
+Ausrichtung Wirtschaft und Dienstleistungen prüfungsfrei aufgenommen, wenn sie
+über ein eidgenössisches Fähigkeitszeugnis Kauffrau/Kaufmann verfügen und
+a)
+dieses mit einem Notendurchschnitt von mindestens 4,7 im Qualifikationsbereich "Berufskenntnisse und Allgemeinbildung" (Gewichtung ½) sowie der
+Erfahrungsnote (½) abgeschlossen haben oder
+b)
+mit den Zeugnisnoten des 5. Semesters im Qualifikationsbereich "Berufskenntnisse und Allgemeinbildung", einschliesslich der optionsspezifischen
+Berufskenntnisse, einen Notendurchschnitt von mindestens 4,7 erzielt haben.
+3
+Die prüfungsfreie Aufnahme mit den Zeugnisnoten des 5. Semesters gilt nur für
+das Schuljahr nach Abschluss des Qualifikationsverfahrens, danach gilt der Notendurchschnitt im eidgenössischen Fähigkeitszeugnis.
+4
 Für Lernende gemäss Absatz 1, die auf ihren schriftlichen Antrag hin das Qualifikationsverfahren gemäss Art. 31 Abs. 3 der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis
-(EFZ) vom 16. August 2021 4) nach neuem Recht absolvieren, gilt auch für die prüfungsfreie Aufnahme in einen Bildungsgang für gelernte Berufsleute (BM II) das
-neue Recht gemäss § 2 Abs. 3.
+(EFZ) vom 16. August 2021 4) nach neuem Recht absolvieren, gilt für die prüfungsfreie Aufnahme in einen Bildungsgang für gelernte Berufsleute (BM II) die Aufnahmebestimmung gemäss Absatz 2.
+§ 30c * Übergangsbestimmung zur totalrevidierten eidgenössischen Berufsmaturitätsverordnung vom 13. Juni 2025
+1
+Für Lernende, die einen Berufsmaturitätsbildungsgang vor dem Schuljahr 2026/27
+begonnen haben, gilt das bisherige Recht bis längstens 31. Juli 2033 weiter. § 30b
+bleibt vorbehalten.
+
+4)
+
+SR 412.101.221.73
+
+9
+
+422.251
 § 31
 Publikation und Inkrafttreten
 1
@@ -359,11 +431,7 @@ HASLER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-4)
-
-8
-
-SR 412.101.221.73
+10
 
 422.251
 
@@ -683,7 +751,7 @@ AGS Fundstelle
 2015/6-03
 2015/6-03
 
-9
+11
 
 422.251
 Beschluss
@@ -890,7 +958,7 @@ Anhang 4
 § 1 Abs. 1, lit. a)
 § 1 Abs. 1, lit. b)
 
-10
+12
 
 Änderung
 aufgehoben
@@ -1038,6 +1106,45 @@ Beschluss
 28.05.2025
 28.05.2025
 28.05.2025
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
 
 Inkrafttreten
 01.08.2022
@@ -1056,6 +1163,45 @@ Inkrafttreten
 01.08.2025
 01.08.2025
 01.08.2025
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
 
 Element
 § 1 Abs. 1bis
@@ -1074,6 +1220,45 @@ Anhang 5
 § 28
 § 29
 § 30a
+Erlasstitel
+Ingress
+§ 1 Abs. 1, lit. a)
+§ 1 Abs. 1bis
+§ 1 Abs. 2
+§ 1a Abs. 1
+§ 1a Abs. 2
+§ 2 Abs. 1
+§ 2 Abs. 1bis
+§ 2 Abs. 1ter
+§ 2 Abs. 3
+§ 2 Abs. 3bis
+§ 5a Abs. 1
+§ 10 Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 1, lit. b)
+§ 11 Abs. 1, lit. c)
+§ 12 Abs. 1
+§ 12a
+§ 14 Abs. 3
+§ 14a
+§ 14b
+§ 15
+§ 15a
+§ 16
+§ 16 Abs. 1
+§ 21 Abs. 1
+§ 22a Abs. 1
+§ 23
+§ 23 Abs. 1
+§ 27 Abs. 1
+§ 30
+§ 30a
+§ 30a Abs. 1
+§ 30a Abs. 1, lit. a)
+§ 30a Abs. 1, lit. b)
+§ 30a Abs. 2
+§ 30b
+§ 30c
 
 Änderung
 geändert
@@ -1091,6 +1276,45 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -1110,8 +1334,47 @@ AGS Fundstelle
 2025/04-18
 2025/04-18
 2025/04-18
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
 
-11
+13
 
 422.251
 
@@ -1119,6 +1382,8 @@ AGS Fundstelle
 Element
 Erlass
 Erlasstitel
+Erlasstitel
+Ingress
 Ingress
 Ingress
 §1
@@ -1126,29 +1391,39 @@ Ingress
 § 1 Abs. 1
 § 1 Abs. 1, lit. a)
 § 1 Abs. 1, lit. a)
+§ 1 Abs. 1, lit. a)
 § 1 Abs. 1, lit. b)
 § 1 Abs. 1, lit. b)
 § 1 Abs. 1bis
 § 1 Abs. 1bis
 § 1 Abs. 1bis
+§ 1 Abs. 1bis
+§ 1 Abs. 2
 § 1a
 § 1a
 § 1a Abs. 1
 § 1a Abs. 1
+§ 1a Abs. 1
+§ 1a Abs. 2
 § 1a Abs. 2
 §2
 § 2 Abs. 1
 § 2 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 1bis
+§ 2 Abs. 1ter
 § 2 Abs. 2
 § 2 Abs. 3
 § 2 Abs. 3
 § 2 Abs. 3
+§ 2 Abs. 3
 § 2 Abs. 3, lit. a)
 § 2 Abs. 3, lit. a)
 § 2 Abs. 3, lit. a)
 § 2 Abs. 3, lit. b)
 § 2 Abs. 3, lit. b)
 § 2 Abs. 3, lit. b)
+§ 2 Abs. 3bis
 § 2 Abs. 3bis
 §3
 § 3 Abs. 1
@@ -1160,11 +1435,269 @@ Ingress
 § 5a
 § 5a Abs. 1
 § 5a Abs. 1
+§ 5a Abs. 1
 §6
 § 6 Abs. 1
 § 6 Abs. 1
 § 6 Abs. 1
 §7
+
+14
+
+Beschluss
+07.11.2007
+23.05.2018
+27.05.2026
+19.05.2010
+14.05.2014
+27.05.2026
+23.05.2018
+19.05.2010
+23.05.2018
+03.06.2015
+13.05.2020
+27.05.2026
+03.06.2015
+13.05.2020
+14.05.2014
+03.06.2015
+13.05.2020
+27.05.2026
+27.05.2026
+03.06.2015
+23.05.2018
+23.05.2018
+22.04.2020
+27.05.2026
+22.04.2020
+27.05.2026
+23.05.2018
+23.05.2018
+22.04.2020
+27.05.2026
+27.05.2026
+27.05.2026
+23.05.2018
+14.05.2014
+23.05.2018
+28.05.2025
+27.05.2026
+14.05.2014
+23.05.2018
+28.05.2025
+14.05.2014
+23.05.2018
+28.05.2025
+22.04.2020
+27.05.2026
+23.05.2018
+23.05.2018
+23.05.2018
+14.05.2014
+14.05.2014
+03.06.2015
+23.05.2018
+14.05.2014
+03.06.2015
+23.05.2018
+27.05.2026
+14.05.2014
+14.05.2014
+03.06.2015
+23.05.2018
+23.05.2018
+
+Inkrafttreten
+01.01.2008
+01.08.2018
+01.08.2026
+01.08.2010
+01.08.2014
+01.08.2026
+01.08.2018
+01.08.2010
+01.08.2018
+01.07.2016
+01.08.2022
+01.08.2026
+01.07.2016
+01.08.2022
+01.08.2014
+01.07.2016
+01.08.2022
+01.08.2026
+01.08.2026
+01.07.2016
+01.08.2018
+01.08.2018
+01.10.2020
+01.08.2026
+01.10.2020
+01.08.2026
+01.08.2018
+01.08.2018
+01.10.2020
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2018
+01.08.2014
+01.08.2018
+01.08.2025
+01.08.2026
+01.08.2014
+01.08.2018
+01.08.2025
+01.08.2014
+01.08.2018
+01.08.2025
+01.10.2020
+01.08.2026
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2014
+01.08.2014
+01.07.2016
+01.08.2018
+01.08.2014
+01.07.2016
+01.08.2018
+01.08.2026
+01.08.2014
+01.08.2014
+01.07.2016
+01.08.2018
+01.08.2018
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+
+AGS Fundstelle
+2007 S. 463
+2018/4-23
+2026/05-17
+2010 S. 113
+2014/3-19
+2026/05-17
+2018/4-23
+2010 S. 113
+2018/4-23
+2015/6-03
+2020/9-08
+2026/05-17
+2015/6-03
+2020/9-08
+2014/3-19
+2015/6-03
+2020/9-08
+2026/05-17
+2026/05-17
+2015/6-03
+2018/4-23
+2018/4-23
+2020/12-02
+2026/05-17
+2020/12-02
+2026/05-17
+2018/4-23
+2018/4-23
+2020/12-02
+2026/05-17
+2026/05-17
+2026/05-17
+2018/4-23
+2014/3-19
+2018/4-23
+2025/04-18
+2026/05-17
+2014/3-19
+2018/4-23
+2025/04-18
+2014/3-19
+2018/4-23
+2025/04-18
+2020/12-02
+2026/05-17
+2018/4-23
+2018/4-23
+2018/4-23
+2014/3-19
+2014/3-19
+2015/6-03
+2018/4-23
+2014/3-19
+2015/6-03
+2018/4-23
+2026/05-17
+2014/3-19
+2014/3-19
+2015/6-03
+2018/4-23
+2018/4-23
+
+422.251
+Element
 § 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 1
@@ -1178,263 +1711,6 @@ Ingress
 § 8 Abs. 2
 § 8 Abs. 2
 § 8 Abs. 2, lit. b)
-
-12
-
-Beschluss
-07.11.2007
-23.05.2018
-19.05.2010
-14.05.2014
-23.05.2018
-19.05.2010
-23.05.2018
-03.06.2015
-13.05.2020
-03.06.2015
-13.05.2020
-14.05.2014
-03.06.2015
-13.05.2020
-03.06.2015
-23.05.2018
-23.05.2018
-22.04.2020
-22.04.2020
-23.05.2018
-23.05.2018
-22.04.2020
-23.05.2018
-14.05.2014
-23.05.2018
-28.05.2025
-14.05.2014
-23.05.2018
-28.05.2025
-14.05.2014
-23.05.2018
-28.05.2025
-22.04.2020
-23.05.2018
-23.05.2018
-23.05.2018
-14.05.2014
-14.05.2014
-03.06.2015
-23.05.2018
-14.05.2014
-03.06.2015
-23.05.2018
-14.05.2014
-14.05.2014
-03.06.2015
-23.05.2018
-23.05.2018
-14.05.2014
-03.06.2015
-23.05.2018
-13.05.2020
-23.05.2018
-14.05.2014
-03.06.2015
-23.05.2018
-22.04.2020
-28.05.2025
-14.05.2014
-23.05.2018
-27.06.2012
-
-Inkrafttreten
-01.01.2008
-01.08.2018
-01.08.2010
-01.08.2014
-01.08.2018
-01.08.2010
-01.08.2018
-01.07.2016
-01.08.2022
-01.07.2016
-01.08.2022
-01.08.2014
-01.07.2016
-01.08.2022
-01.07.2016
-01.08.2018
-01.08.2018
-01.10.2020
-01.10.2020
-01.08.2018
-01.08.2018
-01.10.2020
-01.08.2018
-01.08.2014
-01.08.2018
-01.08.2025
-01.08.2014
-01.08.2018
-01.08.2025
-01.08.2014
-01.08.2018
-01.08.2025
-01.10.2020
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2014
-01.08.2014
-01.07.2016
-01.08.2018
-01.08.2014
-01.07.2016
-01.08.2018
-01.08.2014
-01.08.2014
-01.07.2016
-01.08.2018
-01.08.2018
-01.08.2014
-01.07.2016
-01.08.2018
-01.08.2022
-01.08.2018
-01.08.2014
-01.07.2016
-01.08.2018
-01.10.2020
-01.08.2025
-01.08.2014
-01.08.2018
-01.01.2013
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2007 S. 463
-2018/4-23
-2010 S. 113
-2014/3-19
-2018/4-23
-2010 S. 113
-2018/4-23
-2015/6-03
-2020/9-08
-2015/6-03
-2020/9-08
-2014/3-19
-2015/6-03
-2020/9-08
-2015/6-03
-2018/4-23
-2018/4-23
-2020/12-02
-2020/12-02
-2018/4-23
-2018/4-23
-2020/12-02
-2018/4-23
-2014/3-19
-2018/4-23
-2025/04-18
-2014/3-19
-2018/4-23
-2025/04-18
-2014/3-19
-2018/4-23
-2025/04-18
-2020/12-02
-2018/4-23
-2018/4-23
-2018/4-23
-2014/3-19
-2014/3-19
-2015/6-03
-2018/4-23
-2014/3-19
-2015/6-03
-2018/4-23
-2014/3-19
-2014/3-19
-2015/6-03
-2018/4-23
-2018/4-23
-2014/3-19
-2015/6-03
-2018/4-23
-2020/9-08
-2018/4-23
-2014/3-19
-2015/6-03
-2018/4-23
-2020/12-02
-2025/04-18
-2014/3-19
-2018/4-23
-2012/6-09
-
-422.251
-Element
 § 8 Abs. 2, lit. c)
 § 8 Abs. 3
 § 8 Abs. 3
@@ -1449,19 +1725,32 @@ Element
 §9
 § 9 Abs. 2, lit. a)
 § 10
+§ 10 Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 1, lit. b)
+§ 11 Abs. 1, lit. c)
+§ 12 Abs. 1
 § 12 Abs. 1
 § 12 Abs. 2
+§ 12a
 § 14 Abs. 2
 § 14 Abs. 3
 § 14 Abs. 3
+§ 14 Abs. 3
+§ 14a
 § 14a
 § 14a Abs. 1
 § 14a Abs. 1
 § 14a Abs. 2
 § 14b
+§ 14b
+§ 15
 § 15
 § 15 Abs. 1
 § 15 Abs. 2
+§ 15a
+§ 16
+§ 16 Abs. 1
 § 17
 § 17
 § 17 Abs. 1
@@ -1473,8 +1762,289 @@ Element
 § 19 Abs. 1
 § 20 Abs. 2
 § 20 Abs. 3
+§ 21 Abs. 1
 § 22
+
+Beschluss
+14.05.2014
+03.06.2015
+23.05.2018
+13.05.2020
+23.05.2018
+14.05.2014
+03.06.2015
+23.05.2018
+22.04.2020
+28.05.2025
+14.05.2014
+23.05.2018
+27.06.2012
+27.06.2012
+14.05.2014
+03.06.2015
+23.05.2018
+22.04.2020
+03.06.2015
+27.06.2012
+03.06.2015
+27.06.2012
+03.06.2015
+03.06.2015
+19.11.2008
+22.04.2020
+19.11.2008
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+14.05.2014
+27.05.2026
+14.05.2014
+27.05.2026
+19.05.2010
+14.05.2014
+23.05.2018
+27.05.2026
+14.05.2014
+27.05.2026
+23.05.2018
+22.04.2020
+23.05.2018
+14.05.2014
+27.05.2026
+14.05.2014
+27.05.2026
+14.05.2014
+14.05.2014
+27.05.2026
+27.05.2026
+27.05.2026
+23.05.2018
+22.04.2020
+19.05.2010
+14.05.2014
+23.05.2018
+19.05.2010
+23.05.2018
+22.04.2020
+22.04.2020
+21.05.2025
+21.05.2025
+27.05.2026
+14.05.2014
+
+Inkrafttreten
+01.08.2014
+01.07.2016
+01.08.2018
+01.08.2022
+01.08.2018
+01.08.2014
+01.07.2016
+01.08.2018
+01.10.2020
+01.08.2025
+01.08.2014
+01.08.2018
+01.01.2013
+01.01.2013
+01.08.2014
+01.07.2016
+01.08.2018
+01.10.2020
+01.07.2016
+01.01.2013
+01.07.2016
+01.01.2013
+01.07.2016
+01.07.2016
+01.01.2009
+01.10.2020
+01.01.2009
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2014
+01.08.2026
+01.08.2014
+01.08.2026
+01.08.2010
+01.08.2014
+01.08.2018
+01.08.2026
+01.08.2014
+01.08.2026
+01.08.2018
+01.10.2020
+01.08.2018
+01.08.2014
+01.08.2026
+01.08.2014
+01.08.2026
+01.08.2014
+01.08.2014
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2018
+01.10.2020
+01.08.2010
+01.08.2014
+01.08.2018
+01.08.2010
+01.08.2018
+01.10.2020
+01.10.2020
+01.08.2025
+01.08.2025
+01.08.2026
+01.08.2014
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+Titel geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+
+AGS Fundstelle
+2014/3-19
+2015/6-03
+2018/4-23
+2020/9-08
+2018/4-23
+2014/3-19
+2015/6-03
+2018/4-23
+2020/12-02
+2025/04-18
+2014/3-19
+2018/4-23
+2012/6-09
+2012/6-09
+2014/3-19
+2015/6-03
+2018/4-23
+2020/12-02
+2015/6-03
+2012/6-09
+2015/6-03
+2012/6-09
+2015/6-03
+2015/6-03
+2008 S. 549
+2020/12-02
+2008 S. 549
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2014/3-19
+2026/05-17
+2014/3-19
+2026/05-17
+2010 S. 92
+2014/3-19
+2018/4-23
+2026/05-17
+2014/3-19
+2026/05-17
+2018/4-23
+2020/12-02
+2018/4-23
+2014/3-19
+2026/05-17
+2014/3-19
+2026/05-17
+2014/3-19
+2014/3-19
+2026/05-17
+2026/05-17
+2026/05-17
+2018/4-23
+2020/12-02
+2010 S. 92
+2014/3-19
+2018/4-23
+2010 S. 92
+2018/4-23
+2020/12-02
+2020/12-02
+2025/04-14
+2025/04-14
+2026/05-17
+2014/3-19
+
+15
+
+422.251
+Element
 § 22a
+§ 22a Abs. 1
+§ 23
+§ 23 Abs. 1
 § 23 Abs. 1
 § 23 Abs. 1
 § 23 Abs. 1bis
@@ -1491,6 +2061,7 @@ Element
 § 24 Abs. 4
 § 24 Abs. 4
 § 25
+§ 27 Abs. 1
 § 27 Abs. 2
 § 28
 § 28 Abs. 1
@@ -1498,53 +2069,26 @@ Element
 § 28 Abs. 3
 § 29
 § 29 Abs. 2
+§ 30
 § 30 Abs. 1
 § 30a
+§ 30a
+§ 30a Abs. 1
+§ 30a Abs. 1, lit. a)
+§ 30a Abs. 1, lit. b)
+§ 30a Abs. 2
+§ 30b
+§ 30c
+Anhang 1
 Anhang 1
 
 Beschluss
-27.06.2012
 14.05.2014
-03.06.2015
-23.05.2018
-22.04.2020
-03.06.2015
-27.06.2012
-03.06.2015
-27.06.2012
-03.06.2015
-03.06.2015
-19.11.2008
-22.04.2020
-19.11.2008
-14.05.2014
-14.05.2014
-19.05.2010
-14.05.2014
-23.05.2018
-14.05.2014
-23.05.2018
-22.04.2020
-23.05.2018
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-23.05.2018
-22.04.2020
-19.05.2010
-14.05.2014
-23.05.2018
-19.05.2010
-23.05.2018
-22.04.2020
-22.04.2020
-21.05.2025
-21.05.2025
-14.05.2014
-14.05.2014
+27.05.2026
+27.05.2026
 14.05.2014
 03.05.2017
+27.05.2026
 03.05.2017
 14.05.2014
 03.05.2017
@@ -1559,6 +2103,7 @@ Beschluss
 19.11.2008
 14.05.2014
 14.05.2014
+27.05.2026
 22.04.2020
 28.05.2025
 23.05.2018
@@ -1566,224 +2111,59 @@ Beschluss
 23.05.2018
 28.05.2025
 14.05.2014
+27.05.2026
 23.05.2018
 28.05.2025
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
+27.05.2026
 03.06.2015
-
-Inkrafttreten
-01.01.2013
-01.08.2014
-01.07.2016
-01.08.2018
-01.10.2020
-01.07.2016
-01.01.2013
-01.07.2016
-01.01.2013
-01.07.2016
-01.07.2016
-01.01.2009
-01.10.2020
-01.01.2009
-01.08.2014
-01.08.2014
-01.08.2010
-01.08.2014
-01.08.2018
-01.08.2014
-01.08.2018
-01.10.2020
-01.08.2018
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2018
-01.10.2020
-01.08.2010
-01.08.2014
-01.08.2018
-01.08.2010
-01.08.2018
-01.10.2020
-01.10.2020
-01.08.2025
-01.08.2025
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2017
-01.08.2017
-01.08.2014
-01.08.2017
-01.08.2014
-01.08.2018
-01.08.2014
-01.08.2014
-01.01.2009
-01.08.2014
-01.01.2009
-01.08.2014
-01.01.2009
-01.08.2014
-01.08.2014
-01.10.2020
-01.08.2025
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2025
-01.08.2014
-01.08.2018
-01.08.2025
-01.07.2016
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-
-AGS Fundstelle
-2012/6-09
-2014/3-19
-2015/6-03
-2018/4-23
-2020/12-02
-2015/6-03
-2012/6-09
-2015/6-03
-2012/6-09
-2015/6-03
-2015/6-03
-2008 S. 549
-2020/12-02
-2008 S. 549
-2014/3-19
-2014/3-19
-2010 S. 92
-2014/3-19
-2018/4-23
-2014/3-19
-2018/4-23
-2020/12-02
-2018/4-23
-2014/3-19
-2014/3-19
-2014/3-19
-2014/3-19
-2018/4-23
-2020/12-02
-2010 S. 92
-2014/3-19
-2018/4-23
-2010 S. 92
-2018/4-23
-2020/12-02
-2020/12-02
-2025/04-14
-2025/04-14
-2014/3-19
-2014/3-19
-2014/3-19
-2017/5-20
-2017/5-20
-2014/3-19
-2017/5-20
-2014/3-19
-2018/4-23
-2014/3-19
-2014/3-19
-2008 S. 549
-2014/3-19
-2008 S. 549
-2014/3-19
-2008 S. 549
-2014/3-19
-2014/3-19
-2020/12-02
-2025/04-18
-2018/4-23
-2018/4-23
-2018/4-23
-2025/04-18
-2014/3-19
-2018/4-23
-2025/04-18
-2015/6-03
-
-13
-
-422.251
-Element
-Anhang 1
-
-Beschluss
 23.05.2018
 
 Inkrafttreten
+01.08.2014
+01.08.2026
+01.08.2026
+01.08.2014
+01.08.2017
+01.08.2026
+01.08.2017
+01.08.2014
+01.08.2017
+01.08.2014
+01.08.2018
+01.08.2014
+01.08.2014
+01.01.2009
+01.08.2014
+01.01.2009
+01.08.2014
+01.01.2009
+01.08.2014
+01.08.2014
+01.08.2026
+01.10.2020
+01.08.2025
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2025
+01.08.2014
+01.08.2026
+01.08.2018
+01.08.2025
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.07.2016
 01.08.2018
 
 Anhang 1
@@ -1831,9 +2211,48 @@ Anhang 5
 01.08.2022
 01.08.2022
 
-14
+16
 
 Änderung
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 Name und Inhalt geändert
 aufgehoben
 eingefügt
@@ -1848,6 +2267,45 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+2014/3-19
+2026/05-17
+2026/05-17
+2014/3-19
+2017/5-20
+2026/05-17
+2017/5-20
+2014/3-19
+2017/5-20
+2014/3-19
+2018/4-23
+2014/3-19
+2014/3-19
+2008 S. 549
+2014/3-19
+2008 S. 549
+2014/3-19
+2008 S. 549
+2014/3-19
+2014/3-19
+2026/05-17
+2020/12-02
+2025/04-18
+2018/4-23
+2018/4-23
+2018/4-23
+2025/04-18
+2014/3-19
+2026/05-17
+2018/4-23
+2025/04-18
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2026/05-17
+2015/6-03
 2018/4-23
 2020/9-08
 2015/6-03
