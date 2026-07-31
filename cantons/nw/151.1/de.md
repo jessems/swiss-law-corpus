@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "151.1"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrates"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/151.1/versions/1426/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/151.1/versions/1517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13284"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Geschäftsführung des Landrates \*
 
 (Landratsgesetz, LRG)
 
-vom 04.02.1998 (Stand 01.01.2026)
+vom 04.02.1998 (Stand 01.08.2026)
 
 Der Landrat von Nidwalden,
 
@@ -158,6 +158,7 @@ beschliesst:
 - 8. Vorberatung von Vorstössen und Vorlagen, die den Landrat betreffen;
 - 9. Vernehmlassung zu Beschwerden gegen landrätliche Erlasse und Beschlüsse zuhanden der zuständigen Gerichte;
 - 10. Vorbereitung und Antragstellung bei Disziplinarverfahren;
+- 10a. \* Entscheid über Gesuche gemäss dem Kantonalen Öffentlichkeitsgesetz[^11], die den Landrat und seine Organe betreffen;
 - 11. Erfüllung der weitern ihm durch die Gesetzgebung übertragenen Aufgaben.
 
 <sup>2</sup> Wahlvorschläge im Sinne von Abs. 1 Ziffer 3 können dem Landratsbüro einreichen:
@@ -221,9 +222,9 @@ beschliesst:
 
 ###### Art. 21 \* Finanzkommission
 
-<sup>1</sup> Die Finanzkommission überwacht die Haushaltführung des Kantons nach Massgabe der Finanzhaushaltgesetzgebung[^11].
+<sup>1</sup> Die Finanzkommission überwacht die Haushaltführung des Kantons nach Massgabe der Finanzhaushaltgesetzgebung[^12].
 
-<sup>2</sup> Sie prüft insbesondere das Legislaturprogramm, den Finanzplan, die Jahreszielplanung, den Voranschlag, die Veränderungen des Leistungsauftrags im Sinne des Personalgesetzes[^12], die Nachtragskredite und die Staatsrechnung.
+<sup>2</sup> Sie prüft insbesondere das Legislaturprogramm, den Finanzplan, die Jahreszielplanung, den Voranschlag, die Veränderungen des Leistungsauftrags im Sinne des Personalgesetzes[^13], die Nachtragskredite und die Staatsrechnung.
 
 <sup>3</sup> Der Finanzkommission obliegt die Prüfung und Begutachtung der Vorlagen über Bürgschaften, An- und Verkauf von Grundstücken des Finanzvermögens sowie Gewährung ausserordentlicher Beiträge und Unterstützungen.
 
@@ -241,7 +242,7 @@ beschliesst:
 
 <sup>1</sup> Die Justizkommission prüft und überwacht aufgrund der Rechenschaftsberichte sowie durch eigene Kontrollen die Geschäftsführung der Gerichte und der Staatsanwaltschaft. In diesem Zusammenhang kann sie verbindliche Weisungen erteilen, insbesondere über den Inhalt und die Gestaltung der Rechenschaftsberichte und die Veröffentlichung von Urteilen.
 
-<sup>2</sup> Die Justizkommission ist zuständig für die Behandlung von Aufsichtsbeschwerden gegen Mitglieder der Gerichte gemäss Art. 59 Gerichtsgesetz[^13].
+<sup>2</sup> Die Justizkommission ist zuständig für die Behandlung von Aufsichtsbeschwerden gegen Mitglieder der Gerichte gemäss Art. 59 Gerichtsgesetz[^14].
 
 <sup>3</sup> Die Justizkommission ist ferner zuständig für die Vorberatung von:
 
@@ -347,7 +348,7 @@ beschliesst:
 
 <sup>1</sup> Die Verhandlungen des Landratsbüros und der Kommissionen sind vertraulich; die Teilnehmenden unterlassen insbesondere Aussagen über die Voten und Anträge Einzelner.
 
-<sup>2</sup> Soweit Kommissionsmitglieder und die übrigen Teilnehmenden an Kommissionssitzungen Kenntnis von Äusserungen oder Akten erhalten, die unter das Amtsgeheimnis fallen, sind sie ihrerseits an das Amtsgeheimnis gemäss dem Behördengesetz[^14] gebunden.
+<sup>2</sup> Soweit Kommissionsmitglieder und die übrigen Teilnehmenden an Kommissionssitzungen Kenntnis von Äusserungen oder Akten erhalten, die unter das Amtsgeheimnis fallen, sind sie ihrerseits an das Amtsgeheimnis gemäss dem Behördengesetz[^15] gebunden.
 
 ## 3.2 Beratungen
 
@@ -432,7 +433,7 @@ beschliesst:
 
 <sup>1</sup> Personen aus der Verwaltung sind verpflichtet, der Untersuchungskommission über Wahrnehmungen bezüglich des Untersuchungsgegenstandes, die sie in Ausübung ihres Dienstes gemacht haben und die ihre dienstlichen Obliegenheiten betreffen, wahrheitsgemäss Auskunft zu erteilen sowie allfällige Akten zu nennen, die den Gegenstand der Untersuchung betreffen.
 
-<sup>2</sup> Das Recht zur Zeugnisverweigerung richtet sich nach dem Verwaltungsrechtspflegegesetz[^15]. \*
+<sup>2</sup> Das Recht zur Zeugnisverweigerung richtet sich nach dem Verwaltungsrechtspflegegesetz[^16]. \*
 
 ###### Art. 44 Aktenherausgabe
 
@@ -502,23 +503,23 @@ beschliesst:
 
 ###### Art. 54 Änderung bisherigen Rechts 1. Behördengesetz
 
-<sup>1</sup> Das Gesetz vom 25. April 1971 über die kantonalen und kommunalen Behörden (Behördengesetz)[^16] wird wie folgt ergänzt: …
+<sup>1</sup> Das Gesetz vom 25. April 1971 über die kantonalen und kommunalen Behörden (Behördengesetz)[^17] wird wie folgt ergänzt: …
 
 ###### Art. 55 2. Proporzgesetz
 
-<sup>1</sup> Das Gesetz vom 26. April 1981 über die Verhältniswahl des Landrates[^17] wird wie folgt ergänzt: …
+<sup>1</sup> Das Gesetz vom 26. April 1981 über die Verhältniswahl des Landrates[^18] wird wie folgt ergänzt: …
 
 ###### Art. 56 3. Gesetz über das Veterinärwesen
 
-<sup>1</sup> Das Gesetz vom 27. April 1969 über das Veterinärwesen[^18] lautet neu: …
+<sup>1</sup> Das Gesetz vom 27. April 1969 über das Veterinärwesen[^19] lautet neu: …
 
 ###### Art. 57 4. Forstgesetz
 
-<sup>1</sup> Das Einführungsgesetz vom 27. April 1975 zur Bundesgesetzgebung betreffend die eidgenössische Oberaufsicht über die Forstpolizei (Forstgesetz)[^19] lautet neu: …
+<sup>1</sup> Das Einführungsgesetz vom 27. April 1975 zur Bundesgesetzgebung betreffend die eidgenössische Oberaufsicht über die Forstpolizei (Forstgesetz)[^20] lautet neu: …
 
 ###### Art. 58 5. Umweltschutzgesetz
 
-<sup>1</sup> Das Einführungsgesetz vom 27. April 1986 zur Bundesgesetzgebung über den Umweltschutz (Umweltschutzgesetz)[^20] lautet neu: …
+<sup>1</sup> Das Einführungsgesetz vom 27. April 1986 zur Bundesgesetzgebung über den Umweltschutz (Umweltschutzgesetz)[^21] lautet neu: …
 
 ###### Art. 59 6. Umbenennungen
 
@@ -546,7 +547,7 @@ beschliesst:
 
 <sup>2</sup> Es tritt auf den 1. Juli 1998 in Kraft und ist in die Gesetzessammlung aufzunehmen.
 
-<sup>3</sup> Alle mit ihm im Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Verordnung vom 24. Juni 1992 über die Organisation und das Verfahren des Landrates (Landratsverordnung)[^21].
+<sup>3</sup> Alle mit ihm im Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Verordnung vom 24. Juni 1992 über die Organisation und das Verfahren des Landrates (Landratsverordnung)[^22].
 
 A 1998, 197, 699
 
@@ -597,6 +598,7 @@ A 1998, 197, 699
 | 27.08.2025 | 01.01.2026 | Art. 23 Abs. 3, 2. | aufgehoben | 2025-049 |
 | 27.08.2025 | 01.01.2026 | Art. 32 Abs. 2 | geändert | 2025-049 |
 | 27.08.2025 | 01.01.2026 | Art. 35a | aufgehoben | 2025-049 |
+| 26.11.2025 | 01.08.2026 | Art. 16 Abs. 1, 10a. | eingefügt | 2026-026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -615,6 +617,7 @@ A 1998, 197, 699
 | Art. 15 | 28.03.2012 | 01.07.2012 | totalrevidiert | A 2012, 525, 996 |
 | Art. 16 Abs. 1, 3a. | 22.10.2003 | 01.07.2004 | eingefügt | A 2003, 1461, A 2004, 56 |
 | Art. 16 Abs. 1, 4. | 21.11.2012 | 01.03.2013 | geändert | A 2012, 1789; A 2013, 322 |
+| Art. 16 Abs. 1, 10a. | 26.11.2025 | 01.08.2026 | eingefügt | 2026-026 |
 | Art. 16 Abs. 2, 4. | 23.06.1999 | 29.11.1999 | totalrevidiert | A 1999, 937, 1906 |
 | Art. 16 Abs. 2, 5. | 22.10.2003 | 01.07.2004 | aufgehoben | A 2003, 1461, A 2004, 56 |
 | Art. 16 Abs. 3 | 22.10.2003 | 01.07.2004 | geändert | A 2003, 1461, A 2004, 56 |
@@ -656,14 +659,15 @@ A 1998, 197, 699
 [^8]: NG 111
 [^9]: NG 111
 [^10]: NG 165
-[^11]: NG 511.1
-[^12]: NG 165.1
-[^13]: NG 261.1
-[^14]: NG 161.1
-[^15]: NG 265.1
-[^16]: NG 161.1
-[^17]: NG 132.1/132.11
-[^18]: NG 826.1
-[^19]: NG 831.1 (heute Waldgesetz)
-[^20]: NG 721.1
-[^21]: A 1992, 1093, usw.
+[^11]: NG 232.3
+[^12]: NG 511.1
+[^13]: NG 165.1
+[^14]: NG 261.1
+[^15]: NG 161.1
+[^16]: NG 265.1
+[^17]: NG 161.1
+[^18]: NG 132.1/132.11
+[^19]: NG 826.1
+[^20]: NG 831.1 (heute Waldgesetz)
+[^21]: NG 721.1
+[^22]: A 1992, 1093, usw.
