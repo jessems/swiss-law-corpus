@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2026-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20260701-it-xml-2.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20260801/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20260801-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 1° luglio 2026)
+del 16 gennaio 2019 (Stato 1° agosto 2026)
 
 Il Consiglio federale svizzero,
 
@@ -671,6 +671,11 @@ Allegato 2
 | IX. Legge del 7 ottobre 1983[^29] sulla protezione dell’ambiente (LPAmb) |  |
 | 9001. Utilizzo di un punto di raccolta dei materiali riciclabili al di fuori degli orari d’esercizio prescritti (art. 61 cpv. 1 lett. a, art. 12 cpv. 1 lett. C LPAmb) | [tab]50 |
 | 9002. Omissione di allegare il modulo di accompagnamento in occasione del trasporto di rifiuti (art. 61 cpv. 1 lett. k LPAmb, art. 31 cpv. 4<sup>bis</sup> e 6 OTRif[^30]) | [tab]100 |
+| 9003. Gettare o abbandonare piccole quantità di rifiuti urbani al di fuori dei posti di raccolta stabiliti e smaltire grosse quantità di rifiuti urbani al di fuori dei posti di raccolta stabiliti o dei centri di raccolta |  |
+| 1. Singoli rifiuti di piccole dimensioni, come un mozzicone di sigaretta, un imballaggio, una lattina, una bottiglia, una gomma da masticare o un giornale (art. 61 cpv. 4 e art. 31*b* cpv. 7 LPAmb) | [tab]80 |
+| 2. Vari rifiuti di piccole dimensioni, come mozziconi di sigaretta, imballaggi, lattine, bottiglie, gomme da masticare o giornali, a partire da due unità fino a un volume inferiore a 17 litri (art. 61 cpv. 4 e art. 31*b* cpv. 7 LPAmb) | [tab]100 |
+| 3. Rifiuti urbani con un volume totale pari o superiore a 17 litri e fino a 35 litri (art. 61 cpv. 1 lett. i e art. 31*b* cpv. 3 LPAmb) | [tab]150 |
+| 4. Rifiuti urbani con un volume totale superiore a 35 litri e fino a 110 litri (art. 61 cpv. 1 lett. i e art. 31*b* cpv. 3 LPAmb) | [tab]250 |
 | X. Legge federale del 3 ottobre 2008[^31] concernente la protezione contro il fumo passivo |  |
 | 10001. Fumare in locali chiusi accessibili al pubblico (art. 2 cpv. 1 e 5 cpv. 1 lett. a della LF concernente la protezione contro il fumo passivo) | [tab]80 |
 | XI. Legge forestale del 4 ottobre 1991[^32] (LFo) |  |

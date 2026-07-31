@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2026-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20260701-fr-xml-2.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20260801-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (État le 1<sup>er</sup> juillet 2026)
+du 16 janvier 2019 (État le 1<sup>er</sup> août 2026)
 
 Le Conseil fédéral suisse,
 
@@ -670,6 +670,11 @@ Annexe 2
 | **IX.****Loi du 7 octobre 1983 sur la protection de l’environnement (LPE)**[^29] |  |
 | 9001. Utiliser un point de collecte des déchets public en dehors des horaires prescrits (art. 61, al. 1, let. a, art. 12, al. 1, let. c, LPE) | 50 |
 | 9002. Ne pas être muni du document de suivi lors du transport de déchets (art. 61, al. 1, let. k, LPE, art. 31, al. 4<sup>bis</sup> et 6, OMoD[^30]) | 100 |
+| 9003. Jeter ou abandonner de petites quantités de déchets urbains ailleurs que dans des collectes prévues à cet effet et éliminer de grandes quantités de déchets urbains ailleurs que dans des collectes ou des points de collecte prévus à cet effet |  |
+| 1. déchet individuel de petite taille tel qu’un mégot, un emballage, une canette, une bouteille, un chewing-gum ou un journal (art. 61, al. 4, et art. 31*b*, al. 7, LPE) | 80 |
+| 2. plusieurs déchets de petite taille tels que des mégots, emballages, canettes, bouteilles, chewing-gums et journaux, à partir de deux pièces et pour un volume total inférieur à 17 litres (art. 61, al. 4, et art. 31*b*, al. 7, LPE) | 100 |
+| 3. déchets urbains d’un volume total de 17 à 35 litres (art. 61, al. 1, let. i, et art. 31*b*, al. 3, LPE) | 150 |
+| 4. déchets urbains d’un volume total supérieur à 35 litres et allant jusqu’à 110 litres (art. 61, al. 1, let. i, et art. 31*b*, al. 3, LPE) | 250 |
 | **X.****Loi fédérale du 3 octobre 2008 sur la protection contre le tabagisme passif**[^31] |  |
 | 10001. Fumer dans des espaces fermés accessibles au public (art. 2, al. 1, et art. 5, al. 1, let. a, de la loi sur la protection contre le tabagisme passif) | 80 |
 | **XI.****Loi du 4 octobre 1991 sur les forêts (LFo)**[^32] |  |
