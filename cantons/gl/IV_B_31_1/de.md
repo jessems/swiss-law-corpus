@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/1"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/1/versions/2392/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/1/versions/2631/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6925"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Verordnung über die Volksschule \*
 
 (Volksschulverordnung, VSV)
 
-Vom 23.12.2009 (Stand 01.01.2023)
+Vom 23.12.2009 (Stand 01.08.2026)
 
 Der Landrat,
 
-gestützt auf die Artikel 25, 43, 104, 105, 105a und 115 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz)[^1], \*
+gestützt auf das Bildungsgesetz[^1], \*
 
-verordnet:
+erlässt:
 
 # 1. Allgemeine Bestimmungen
 
@@ -45,35 +45,28 @@ verordnet:
 
 <sup>2</sup> Die Schulleitung ist für den Stundenplan verantwortlich und sorgt für dessen Festlegung bis Ende Mai. Auf der Sekundarstufe I dürfen im obligatorischen Teil des Unterrichts nicht mehr als neun Lektionen pro Tag unterrichtet werden.
 
-###### Art. 5 Wöchentliche Unterrichtszeit der Lehrpersonen
+###### Art. 5 \* …
 
-<sup>1</sup> Die wöchentliche Unterrichtszeit der Lehrpersonen beträgt 30 Lektionen und setzt sich aus Unterrichts- und Präsenzlektionen zusammen. Sie teilt sich grundsätzlich in 28 Unterrichts- und zwei Präsenzlektionen auf. Das weitere regelt die Gemeinde im Rahmen des Berufsauftrages sowie ihrer Schulorganisation.
+###### Art. 5a \* Altersentlastung
 
-<sup>2</sup> Die Präsenzlektionen, welche im Stundenplan einzutragen sind, dienen insbesondere der Teamarbeit und Gesprächen mit den Erziehungsberechtigten.
+<sup>1</sup> Lehrpersonen haben bei gleicher Besoldung nach erfülltem 55. Altersjahr Anspruch auf zwei Lektionen Entlastung je Woche und nach erfülltem 60. Altersjahr auf drei Lektionen je Woche, wenn ihr Pensum mindestens zwei Drittel eines Vollzeitpensums umfasst.
 
-<sup>3</sup> Lehrpersonen mit einem Vollpensum können auf Anordnung der Schulleitung vorübergehend maximal vier weitere Unterrichtslektionen übernehmen. Die Mehrbelastung ist später zu kompensieren und nur im Ausnahmefall abzugelten.
+<sup>2</sup> Bei einem Pensum von mindestens einem Drittel des Vollzeitpensums wird nach erfülltem 60. Altersjahr mit einer Lektion entlastet.
+
+<sup>3</sup> Lehrpersonen, die im Genusse der Altersentlastung stehen, sollen keine Überstunden leisten. Die Entlastungslektionen sollen bezogen und nicht ausbezahlt werden.
 
 ###### Art. 6 Klassengrössen
 
 <sup>1</sup> Die Klassengrösse beträgt auf den folgenden Stufen
 
-- a. im Kindergarten: minimal 16, maximal 24
-- a1. \* Basisstufe: minimal 20, maximal 26
-- b. auf der Primarstufe
-  -  1-klassige Abteilungen: minimal 16, maximal 24
-  -  2-klassige Abteilungen: minimal 16, maximal 22
-  -  mehr als 2-klassige Abteilungen: Beurteilung im Einzelfall
-  -  Einführungsklassen: minimal 8, maximal 14
-  -  Kleinklassen: minimal 8, maximal 14
-- c. auf der Sekundarstufe I
-  -  Kleinklassen: minimal 8, maximal 14
-  -  Oberschule: minimal 12, maximal 16
-  -  Realschule: minimal 16, maximal 22
-  -  Sekundarschule: minimal 16, maximal 24
+- a. \* im Kindergarten: maximal 22
+- a1. \* Basisstufe: maximal 26
+- b. \* auf der Primarstufe: maximal 22; bei Einführungs- und Kleinklassen maximal 14
+- c. \* auf der Sekundarstufe I: maximal 22; bei Klein- und Oberschulklassen maximal 14
 
 <sup>2</sup> Wird eine Klasse durch integrativen Unterricht besonders belastet, ist die maximale Klassengrösse angemessen zu reduzieren.
 
-<sup>3</sup> Müssen die minimalen oder maximalen Klassengrössen aus unausweichlichen, betrieblichen Gründen unter- oder überschritten werden, so sind die für eine Klasse eingesetzten Pensen angemessen anzupassen.
+<sup>3</sup> Müssen die maximalen Klassengrössen aus unausweichlichen, betrieblichen Gründen überschritten werden, so sind die für eine Klasse eingesetzten Pensen angemessen anzupassen. \*
 
 <sup>4</sup> Für den Unterricht in Halbklassen ist die Klassengrösse dem Fach und den betrieblichen Bedingungen angemessen anzupassen.
 
@@ -81,11 +74,11 @@ verordnet:
 
 <sup>1</sup> Werden Kinder schulpflichtig, so treten sie grundsätzlich in den Kindergarten ein.
 
-<sup>2</sup> Die Schulkommission kann über den Zeitpunkt des Eintritts abweichend entscheiden, wenn der Entwicklungsstand des Kindes dies erfordert.
+<sup>2</sup> Die Hauptschulleitung kann über den Zeitpunkt des Eintritts abweichend entscheiden, wenn der Entwicklungsstand des Kindes dies erfordert. \*
 
-<sup>3</sup> Ein Gesuch der Erziehungsberechtigten im Sinne von Artikel 43 Absatz 2 Bildungsgesetz ist bei der Schulleitung einzureichen. Diese veranlasst allenfalls nötige Abklärungen und stellt der Schulkommission sodann Antrag.
+<sup>3</sup> Ein Gesuch der Erziehungsberechtigten im Sinne von Artikel 43 Absatz 2 Bildungsgesetz ist bei der Hauptschulleitung einzureichen. Diese veranlasst allenfalls nötige Abklärungen. \*
 
-<sup>4</sup> Falls die geografischen Verhältnisse dies erfordern, kann die Schulkommission Kinder auf Gesuch der Erziehungsberechtigten vom ersten Jahr der Schulpflicht ganz oder teilweise dispensieren.
+<sup>4</sup> Falls die geografischen Verhältnisse dies erfordern, kann die Hauptschulleitung Kinder auf Gesuch der Erziehungsberechtigten vom ersten Jahr der Schulpflicht ganz oder teilweise dispensieren. \*
 
 ###### Art. 7a \* Basisstufe
 
@@ -220,11 +213,11 @@ verordnet:
 
 ###### Art. 25 Rechtsschutz
 
-<sup>1</sup> Bei Streitigkeiten aus dem Schulverhältnis, an denen private Schulen mit öffentlichem Auftrag beteiligt sind, kann das Departement angerufen werden, welches darüber einen Entscheid trifft.
+<sup>1</sup> Bei Streitigkeiten aus dem Schulverhältnis und aus dem Anstellungsverhältnis der Lehrpersonen, an denen Privatschulen mit öffentlicher Aufgabenerfüllung beteiligt sind, kann nach Ausschöpfung des internen Instanzenzugs beim Departement Beschwerde erhoben werden. \*
 
-<sup>2</sup> Bei Streitigkeiten aus dem Schulverhältnis und aus dem Anstellungsverhältnis von Lehrpersonen, an denen als öffentliche Schulen anerkannte Einrichtungen mit privater Trägerschaft beteiligt sind, entscheidet die oberste Schulinstanz als kantonale Schulbehörde im Sinne von Artikel 114 Absatz 3 des Bildungsgesetzes.
+<sup>2</sup> … \*
 
-<sup>3</sup> Um Übrigen richtet sich der Rechtsschutz gegen Entscheide gestützt auf diese Verordnung nach Artikel 114 des Bildungsgesetzes.
+<sup>3</sup> Im Übrigen richtet sich der Rechtsschutz gegen Entscheide gestützt auf diese Verordnung nach Artikel 114 des Bildungsgesetzes. \*
 
 ###### Art. 26 Aufhebung bisherigen Rechts
 
@@ -256,6 +249,29 @@ SBE XI/4 290
 | 24.02.2016 | 01.08.2017 | Art. 2 Abs. 2 | aufgehoben | SBE 2016 06 |
 | 24.02.2016 | 01.08.2017 | Art. 10 Abs. 1 | geändert | SBE 2016 06 |
 | 07.12.2022 | 01.01.2023 | Art. 22 | aufgehoben | SBE 2022 62 |
+| 25.02.2026 | 01.08.2026 | Ingress | geändert | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 5 | aufgehoben | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 5a | eingefügt | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 1, a. | geändert | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 1, a1. | geändert | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 1, b. | geändert | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 1, b., 1. | aufgehoben | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 1, b., 2. | aufgehoben | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 1, b., 3. | aufgehoben | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 1, b., 4. | aufgehoben | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 1, b., 5. | aufgehoben | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 1, c. | geändert | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 1, c., 1. | aufgehoben | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 1, c., 2. | aufgehoben | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 1, c., 3. | aufgehoben | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 1, c., 4. | aufgehoben | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 6 Abs. 3 | geändert | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 7 Abs. 2 | geändert | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 7 Abs. 3 | geändert | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 7 Abs. 4 | geändert | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 25 Abs. 1 | geändert | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 25 Abs. 2 | aufgehoben | SBE 2026 09 |
+| 25.02.2026 | 01.08.2026 | Art. 25 Abs. 3 | geändert | SBE 2026 09 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -264,9 +280,29 @@ SBE XI/4 290
 | Erlass | 23.12.2009 | 01.08.2011 | Erstfassung | SBE XI/4 290 |
 | Erlasstitel | 24.02.2016 | 01.08.2017 | geändert | SBE 2016 06 |
 | Ingress | 24.06.2015 | 01.08.2015 | geändert | SBE 2015 24 |
+| Ingress | 25.02.2026 | 01.08.2026 | geändert | SBE 2026 09 |
 | Art. 2 Abs. 1 | 24.02.2016 | 01.08.2017 | geändert | SBE 2016 06 |
 | Art. 2 Abs. 2 | 24.02.2016 | 01.08.2017 | aufgehoben | SBE 2016 06 |
+| Art. 5 | 25.02.2026 | 01.08.2026 | aufgehoben | SBE 2026 09 |
+| Art. 5a | 25.02.2026 | 01.08.2026 | eingefügt | SBE 2026 09 |
+| Art. 6 Abs. 1, a. | 25.02.2026 | 01.08.2026 | geändert | SBE 2026 09 |
 | Art. 6 Abs. 1, a1. | 24.10.2012 | 01.08.2013 | eingefügt | SBE XII/5 |
+| Art. 6 Abs. 1, a1. | 25.02.2026 | 01.08.2026 | geändert | SBE 2026 09 |
+| Art. 6 Abs. 1, b. | 25.02.2026 | 01.08.2026 | geändert | SBE 2026 09 |
+| Art. 6 Abs. 1, b., 1. | 25.02.2026 | 01.08.2026 | aufgehoben | SBE 2026 09 |
+| Art. 6 Abs. 1, b., 2. | 25.02.2026 | 01.08.2026 | aufgehoben | SBE 2026 09 |
+| Art. 6 Abs. 1, b., 3. | 25.02.2026 | 01.08.2026 | aufgehoben | SBE 2026 09 |
+| Art. 6 Abs. 1, b., 4. | 25.02.2026 | 01.08.2026 | aufgehoben | SBE 2026 09 |
+| Art. 6 Abs. 1, b., 5. | 25.02.2026 | 01.08.2026 | aufgehoben | SBE 2026 09 |
+| Art. 6 Abs. 1, c. | 25.02.2026 | 01.08.2026 | geändert | SBE 2026 09 |
+| Art. 6 Abs. 1, c., 1. | 25.02.2026 | 01.08.2026 | aufgehoben | SBE 2026 09 |
+| Art. 6 Abs. 1, c., 2. | 25.02.2026 | 01.08.2026 | aufgehoben | SBE 2026 09 |
+| Art. 6 Abs. 1, c., 3. | 25.02.2026 | 01.08.2026 | aufgehoben | SBE 2026 09 |
+| Art. 6 Abs. 1, c., 4. | 25.02.2026 | 01.08.2026 | aufgehoben | SBE 2026 09 |
+| Art. 6 Abs. 3 | 25.02.2026 | 01.08.2026 | geändert | SBE 2026 09 |
+| Art. 7 Abs. 2 | 25.02.2026 | 01.08.2026 | geändert | SBE 2026 09 |
+| Art. 7 Abs. 3 | 25.02.2026 | 01.08.2026 | geändert | SBE 2026 09 |
+| Art. 7 Abs. 4 | 25.02.2026 | 01.08.2026 | geändert | SBE 2026 09 |
 | Art. 7a | 24.10.2012 | 01.08.2013 | eingefügt | SBE XII/5 |
 | Art. 10 Abs. 1 | 24.02.2016 | 01.08.2017 | geändert | SBE 2016 06 |
 | Art. 16 Abs. 1 | 24.10.2012 | 01.01.2013 | geändert | SBE XII/5 |
@@ -277,6 +313,9 @@ SBE XI/4 290
 | Art. 22 Abs. 3 | 24.06.2015 | 01.08.2015 | geändert | SBE 2015 24 |
 | Art. 22 Abs. 4 | 24.06.2015 | 01.08.2015 | geändert | SBE 2015 24 |
 | Art. 22 Abs. 5 | 24.06.2015 | 01.08.2015 | geändert | SBE 2015 24 |
+| Art. 25 Abs. 1 | 25.02.2026 | 01.08.2026 | geändert | SBE 2026 09 |
+| Art. 25 Abs. 2 | 25.02.2026 | 01.08.2026 | aufgehoben | SBE 2026 09 |
+| Art. 25 Abs. 3 | 25.02.2026 | 01.08.2026 | geändert | SBE 2026 09 |
 
 [^1]: GS IV B/1/3
 [^2]: Art. 3 in Kraft ab 1. August 2010 (B RR 09.02.2010); Art. 8–10, 12–19 und 24 in Kraft ab 1. August 2010 (B RR 15.06.2010)
