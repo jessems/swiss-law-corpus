@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/412.103-115.html"
+version: "2026-08-01"
+source: "https://zh.odat.ch/cc/412.103-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -268,11 +268,11 @@ Sonderschulung kann auch teilintegriert angeboten werden. Die Verantwortung trä
 
 <sup>2</sup> Die Abklärung wird in der Regel beim zuständigen schulpsychologischen Dienst durchgeführt. Dieser kann weitere Unterlagen beiziehen.
 
-<sup>3</sup> Er veranlasst eine Abklärung durch Fachleute, wenn besondere, vor allem medizinische, logopädische oder psychomotorische Kenntnisse notwendig sind.
+<sup>3</sup> Er empfiehlt eine Abklärung durch Fachleute, wenn besondere, vor allem medizinische, logopädische oder psychomotorische Kenntnisse notwendig sind.[^18]
 
 <sup>4</sup> Er verfasst einen Bericht und gibt bei Bedarf eine Empfehlung für eine sonderpädagogische Massnahme ab. Separative Massnahmen müssen besonders begründet werden.
 
-<sup>5</sup> Abklärungen zur Prüfung der Zuweisung zu einer Sonderschulung erfolgen mit dem standardisierten Abklärungsverfahren (SAV) nach Art. 6 Abs. 3 der Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik vom 25. Oktober 2007[^18].
+<sup>5</sup> Abklärungen zur Prüfung der Zuweisung zu einer Sonderschulung erfolgen mit dem standardisierten Abklärungsverfahren (SAV) nach Art. 6 Abs. 3 der Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik vom 25. Oktober 2007[^19].
 
 <sup>6</sup> Das Volksschulamt kann Fachleute für die Abklärungen gemäss Abs. 3 bezeichnen.
 
@@ -294,7 +294,7 @@ Sonderschulung kann auch teilintegriert angeboten werden. Die Verantwortung trä
 
 ###### § 28 Überprüfung
 
-<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^19]
+<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^20]
 
 <sup>2</sup> Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder andere Fachleute können beigezogen werden.
 
@@ -328,10 +328,12 @@ Sonderschulung kann auch teilintegriert angeboten werden. Die Verantwortung trä
 
 ###### § 29a[^17] DaZ-Lehrpersonen
 
-Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen oder an Aufnahmeklassen Asyl unterrichten, benötigen
+<sup>1</sup> Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen oder an Aufnahmeklassen Asyl unterrichten, benötigen
 
 - a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
 - b. den Abschluss eines zertifizierten Lehrganges in DaZ für die Volksschule.
+
+<sup>2</sup> Das Volksschulamt kann im Einzelfall anstelle des Abschlusses eines zertifizierten Lehrganges in DaZ für die Volksschule gleichwertige Ausbildungen oder berufsspezifische Aus- und Weiterbildungen in Verbindung mit Berufserfahrung als genügende Zusatzausbildung anerkennen.[^21]
 
 ###### § 29b[^17] Übrige Lehr- und Fachpersonen
 
@@ -367,7 +369,7 @@ Die übrigen in der Sonderpädagogik tätigen Lehr- und Fachpersonen verfügen f
 
 <sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 (18. August 2008) in Kraft.
 
-<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^20] gelten die Bestimmungen dieser Verordnung
+<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^22] gelten die Bestimmungen dieser Verordnung
 
 - a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09, ausgenommen §§ 8 und 11,
 - b. für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
@@ -391,6 +393,8 @@ Die übrigen in der Sonderpädagogik tätigen Lehr- und Fachpersonen verfügen f
 [^15]: LS 412.101.
 [^16]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
 [^17]: Eingefügt durch RRB vom 6. Oktober 2021 (OS 76, 567; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
-[^18]: LS 410.32.
-[^19]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
-[^20]: LS 412.100.2.
+[^18]: Fassung gemäss RRB vom 4. März 2026 (OS 81, 276; ABl 2026-03-20). In Kraft seit 1. August 2026.
+[^19]: LS 410.32.
+[^20]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
+[^21]: Eingefügt durch RRB vom 4. März 2026 (OS 81, 276; ABl 2026-03-20). In Kraft seit 1. August 2026.
+[^22]: LS 412.100.2.
