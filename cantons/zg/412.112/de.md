@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.112"
 title: "Reglement zum Schulgesetz"
 lang: "de"
-version: "2024-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.112/versions/2590/show_as_json"
+version: "2026-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.112/versions/2982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20475"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>zum Schulgesetz \*
 
 (Schulreglement; SchulR)
 
-Vom 10. Juni 1992 (Stand 1. August 2024)
+Vom 10. Juni 1992 (Stand 1. August 2026)
 
 Der Bildungsrat des Kantons Zug,
 
@@ -73,9 +73,9 @@ beschliesst:
 
 ### 2.2.1. Stundentafel Kindergartenstufe \*
 
-###### § 4a \* Entwicklungsorientierte Zugänge
+###### § 4a \* Kompetenzerwerb \*
 
-<sup>1</sup> Der Unterricht im obligatorischen Kindergarten orientiert sich an folgenden entwicklungsorientierten Zugängen: \*
+<sup>1</sup> In der Kindergartenstufe erfolgt der Kompetenzerwerb über die folgenden entwicklungsorientierten Zugänge: \*
 
 - a) Körper, Gesundheit und Motorik
 - b) Wahrnehmung
@@ -90,6 +90,10 @@ beschliesst:
 <sup>2</sup> Die Stundentafel für den Kindergarten umfasst 23 2/3 Lektionen. \*
 
 ### 2.2.2. Stundentafel Primarstufe \*
+
+###### § 4a1 \* Kompetenzerwerb
+
+<sup>1</sup> Im Verlauf der 1. Klasse der Primarstufe wechselt der Zugang zum Kompetenzerwerb von den entwicklungsorientierten Zugängen zur Fächerorientierung.
 
 ###### § 4b \* …
 
@@ -196,7 +200,7 @@ beschliesst:
 
 <sup>2</sup> Wahlfächer sind in der 2. und 3. Klasse der Sekundarstufe I innerhalb des Unterrichtspflichtpensums anzubieten. In der 2. Klasse der Sekundarstufe I hat die Schülerin oder der Schüler drei Lektionen und in der 3. Klasse sechs Lektionen innerhalb des Unterrichtspflichtpensums mit Wahlfächern zu belegen. \*
 
-<sup>3</sup> In der 2. Klasse der Sekundarstufe I sind innerhalb des Unterrichtspflichtpensums ausschliesslich kantonale Wahlfächer zu belegen. In der 3. Klasse der Sekundarstufe I sind mindestens vier Lektionen mit kantonalen Wahlfächern und maximal zwei Lektionen mit gemeindlichen Wahlfächern innerhalb des Unterrichtspflichtpensums zu belegen.
+<sup>3</sup> In der 2. Klasse der Sekundarstufe I sind innerhalb des Unterrichtspflichtpensums ausschliesslich kantonale Wahlfächer zu belegen. In der 3. Klasse der Sekundarstufe I sind mindestens vier Lektionen mit kantonalen Wahlfächern und maximal zwei Lektionen mit gemeindlichen Wahlfächern innerhalb des Unterrichtspflichtpensums zu belegen. Anstelle von zwei Lektionen mit kantonalen und zwei Lektionen mit gemeindlichen Wahlfächern können Schülerinnen und Schüler im Rahmen des Wahlfachs «Praxisplatz» einen halben Tag in einem Betrieb arbeiten, sofern die Gemeinde das Wahlfach «Praxisplatz» anbietet. \*
 
 <sup>4</sup> Für das kantonale Wahlfachangebot definiert der Kanton die Fächer. Die zeitliche Ausgestaltung des einzelnen Wahlfachs ist durch die Gemeinde zu bestimmen. \*
 
@@ -259,7 +263,7 @@ beschliesst:
 
 <sup>1</sup> Die Hausaufgaben dienen dazu,
 
-- a) \* die in der Schule erworbenen Kenntnisse zu festigen und auf Leistungsbewertungen vorzubereiten;
+- a) \* die in der Schule erworbenen Kenntnisse zu festigen und auf Leistungsbeurteilungen vorzubereiten;
 - b) \* die Schülerinnen und Schüler durch persönliches Beobachten und angemessene Materialbeschaffung für den Unterricht zu interessieren;
 - c) \* den Erziehungsberechtigten einen Einblick in die schulische Arbeit der Kinder zu ermöglichen.
 
@@ -600,6 +604,11 @@ GS 24, 71
 | 26.06.2024 | 01.08.2024 | Titel 13. | aufgehoben | GS 2024/044 |
 | 26.06.2024 | 01.08.2024 | § 26 | aufgehoben | GS 2024/044 |
 | 26.06.2024 | 01.08.2024 | § 27 Abs. 1 | aufgehoben | GS 2024/044 |
+| 10.09.2025 | 01.08.2026 | § 4a | Titel geändert | GS 2026/009 |
+| 10.09.2025 | 01.08.2026 | § 4a Abs. 1 | geändert | GS 2026/009 |
+| 10.09.2025 | 01.08.2026 | § 4a1 | eingefügt | GS 2026/009 |
+| 10.09.2025 | 01.08.2026 | § 4i Abs. 3 | geändert | GS 2026/009 |
+| 10.09.2025 | 01.08.2026 | § 7 Abs. 1, a) | geändert | GS 2026/009 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -646,9 +655,12 @@ GS 24, 71
 | § 4 Abs. 4 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | Titel 2.2.1. | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
 | § 4a | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 4a | 10.09.2025 | 01.08.2026 | Titel geändert | GS 2026/009 |
 | § 4a Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4a Abs. 1 | 10.09.2025 | 01.08.2026 | geändert | GS 2026/009 |
 | § 4a Abs. 2 | 26.06.2024 | 01.08.2024 | eingefügt | GS 2024/044 |
 | Titel 2.2.2. | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
+| § 4a1 | 10.09.2025 | 01.08.2026 | eingefügt | GS 2026/009 |
 | § 4b | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
 | § 4b | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
 | § 4c | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
@@ -700,6 +712,7 @@ GS 24, 71
 | § 4i | 22.03.2017 | 01.08.2019 | eingefügt | GS 2017/020 |
 | § 4i Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 4i Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 4i Abs. 3 | 10.09.2025 | 01.08.2026 | geändert | GS 2026/009 |
 | § 4i Abs. 4 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 4i Abs. 5 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 4i Abs. 6 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
@@ -741,6 +754,7 @@ GS 24, 71
 | § 6c | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
 | § 6c Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 7 Abs. 1, a) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
+| § 7 Abs. 1, a) | 10.09.2025 | 01.08.2026 | geändert | GS 2026/009 |
 | § 7 Abs. 1, b) | 26.06.2024 | 01.08.2024 | geändert | GS 2024/044 |
 | § 7 Abs. 1, c) | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 8 Abs. 1 | 26.06.2024 | 01.08.2024 | aufgehoben | GS 2024/044 |
