@@ -3,4943 +3,1570 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/256943/de"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/3968/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
-format: "pdf"
+format: "lexwork"
 ---
 
 428.511
 
-Verordnung
-über die Einrichtungen für Menschen mit besonderen
-Betreuungsbedürfnissen * (Betreuungsverordnung, BeV)
-Vom 8. November 2006 (Stand 1. Januar 2026)
+Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen \*
+
+(Betreuungsverordnung, BeV)
+
+Vom 08.11.2006 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2,
-17a Abs. 3, 19 Abs. 5, 21 Abs. 2, 22a Abs. 2, 23 Abs. 2bis, 24 Abs. 1bis, 25 Abs. 1, 1bis,
-2 und 4, 27 Abs. 1, 1bis, 2 und 5, 29a Abs. 5, 29b Abs. 3, 32 Abs. 4, 32a Abs. 3, 33
-Abs. 2 und 34 Abs. 2 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BeG) vom 2. Mai 2006 1), § 18
-Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB)
-vom 27. Juni 2017 2), die §§ 28 Abs. 5 und 91 des Schulgesetzes vom 17. März 1981 3)
-sowie § 3 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom
-15. März 1994 4), *
+
+gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2, 17a Abs. 3, 19 Abs. 5, 21 Abs. 2, 22a Abs. 2, 23 Abs. 2<sup>bis</sup>, 24 Abs. 1<sup>bis</sup>, 25 Abs. 1, 1<sup>bis</sup>, 2 und 4, 27 Abs. 1, 1<sup>bis</sup>, 2 und 5, 29a Abs. 5, 29b Abs. 3, 32 Abs. 4, 32a Abs. 3, 33 Abs. 2 und 34 Abs. 2 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BeG) vom 2. Mai 2006[^1], § 18 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^2] sowie § 3 des Gesetzes über die SVA Aargau (SVAG) vom 15. März 1994[^3], \*
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-1.1. Einrichtungen für Kinder, Jugendliche, junge Erwachsene und
-Familien *
-§ 1
-Einrichtungen für besondere Förder- und Stützmassnahmen *
-1 Als Einrichtungen für besondere Förder- und Stützmassnahmen gemäss Schulgesetzgebung gelten *
-a) * Fachstellen für heilpädagogische Früherziehung,
-b) * Fachstellen für Psychomotorik-Therapie,
-
-1)
-2)
-3)
-4)
-
-SAR 428.500
-SAR 210.300
-SAR 401.100
-SAR 831.100
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-428.511
-c) * Fachstellen für Beratung und Begleitung von Kindern und Jugendlichen mit
-Behinderungen,
-d) * Fachstellen für Logopädie bei Säuglingen und Kleinkindern,
-e) * Fachstellen für Sozialberatung von Eltern mit Kindern und Jugendlichen mit
-Behinderungen.
-2 Die behinderungsspezifischen Voraussetzungen für den Leistungsbezug sind in der
-Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen (VSBF) vom 8. November 2006 5)
-geregelt. *
-§ 1a * Einrichtungen mit Angeboten der aufsuchenden Familienarbeit
-1 Einrichtungen mit Angeboten der aufsuchenden Familienarbeit beraten, begleiten
-und unterstützen Kinder und Jugendliche sowie deren Familien in ihrem Umfeld bei
-der Bewältigung von Krisen, Konflikten und gravierenden Alltagsproblemen mit dem
-Ziel, einen Aufenthalt in einer stationären Einrichtung oder einer Pflegefamilie zu
-vermeiden.
-1bis Die Angebote haben auch zum Ziel, eine problematische Situation in einer Regelklasse zu entschärfen oder einen Aufenthalt in einer Tagessonderschule zu vermeiden. *
-2 Die Angebote umfassen auch die Nachbetreuung von Kindern und Jugendlichen in
-ihrem familiären Umfeld nach einem Aufenthalt in einer stationären Einrichtung oder
-einer Pflegefamilie.
-§ 1b * Einrichtungen mit ambulanten Angeboten zur Entlastung von Familien mit
-Kindern und Jugendlichen mit schweren Behinderungen
-1 Einrichtungen mit ambulanten Angeboten zur Entlastung von Familien mit Kindern
-und Jugendlichen mit schweren Behinderungen übernehmen stunden- oder tageweise
-die Betreuung und Pflege im familiären Umfeld, um Aufenthalte in einer stationären
-Einrichtung oder einer Pflegefamilie zu vermeiden und den Eltern die notwendige
-Erholung zu ermöglichen.
-2 Eine schwere Behinderung liegt vor bei Kindern und Jugendlichen, die gemäss Art.
-42ter Abs. 3 des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni
-1959 6) Anspruch auf einen Intensivpflegezuschlag zur Hilflosenentschädigung haben
-und im Tagesdurchschnitt einen invaliditätsbedingten Betreuungsaufwand von mindestens 6 Stunden pro Tag aufweisen. *
-§ 2
-Sonderschulen
-1 Stationäre Sonderschulen und Tagessonderschulen einschliesslich Sonderkindergärten sind Einrichtungen, die vier und mehr Kindern und Jugendlichen mit Behinderungen Bildung und Förderung im Sinne von § 28 des Schulgesetzes anbieten.
-5)
-6)
-
-2
-
-SAR 428.513
-SR 831.20
-
-428.511
-2 Die behinderungsspezifischen Voraussetzungen für die Zuweisung in eine Sonder-
-
-schule sind in der VSBF geregelt. *
-§ 3
-Stationäre Kinder- und Jugendeinrichtungen
-1 Als stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen, gelten alle Wohnangebote, die vier oder mehr Personen Unterkunft, Verpflegung und Betreuung anbieten, wenn diese aufgrund gravierender familiärer oder sozialer Problemsituationen oder aufgrund einer Behinderung einer stationären sozialpädagogischen Betreuung bedürfen. Zusätzlich können Pflege und berufliche Grundbildung angeboten werden. *
-1bis Die Angebote umfassen auch die Vorbereitung und Begleitung der Rückkehr von
-Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist. Junge Erwachsene werden in die Selbständigkeit begleitet. *
-2 Diese Einrichtungen fallen unter den Begriff der Heimpflege gemäss Art. 13 Abs. 1
-lit. a der bundesrätlichen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977 7). *
-3 Junge Erwachsene können bis zum vollendeten 20. Altersjahr beziehungsweise bis
-zum späteren Abschluss der Erstausbildung, jedoch längstens bis zum vollendeten
-25. Altersjahr beherbergt werden, sofern sie vor Erreichen der Volljährigkeit in eine
-Einrichtung eingetreten sind. Bei jugendstrafrechtlichen Massnahmen liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr. *
-§ 3a * Dienstleistungsanbieter in der Familienpflege
-1 Dienstleistungsanbieter in der Familienpflege vermitteln Kinder, Jugendliche
-und junge Erwachsene in inner- und ausserkantonale Pflegefamilien, die ihnen Unterkunft, Verpflegung, Betreuung und Pflege anbieten. Die Vermittlung umfasst die Eignungsabklärung der Pflegeeltern und die Passung zwischen dem Kind, der oder dem
-Jugendlichen oder der jungen erwachsenen Person und der Pflegefamilie. Zudem stellen Dienstleistungsanbieter in der Familienpflege die Qualität des Pflegeverhältnisses
-sicher, begleiten und unterstützen die Pflegefamilien und entrichten den Pflegeeltern
-ein angemessenes Pflegegeld. *
-2 Die Angebote umfassen auch die Vorbereitung und Begleitung der Rückkehr von
-Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist. Junge Erwachsene werden in die Selbständigkeit begleitet. *
-3 Als junge Erwachsene gelten volljährige Personen gemäss § 3 Abs. 3 Satz 1. *
-§ 3b * Kinder oder Jugendliche mit Behinderungen
-1 Kinder und Jugendliche mit Behinderungen sind minderjährige Personen, bei denen
-eine Behinderung gemäss § 2a VSBF nachgewiesen ist.
-
-7)
-
-SR 211.222.338
-
-3
-
-428.511
-1.2. Einrichtungen für Erwachsene
-§ 4
-Stationäre Einrichtungen
-1 Stationäre Einrichtungen für erwachsene Menschen mit Behinderungen sind Einrichtungen, die vier oder mehr Personen Unterkunft, Verpflegung, Betreuung und
-Pflege anbieten. *
-2 Stationäre Einrichtungen für erwachsene Menschen in familiären oder sozialen Notlagen sind Einrichtungen, die vier oder mehr Personen Unterkunft, Verpflegung und
-Betreuung anbieten. *
-§ 4a *
-
-Einrichtungen mit ambulanten Angeboten zur Unterstützung des selbständigen Wohnens
-1 Einrichtungen mit ambulanten Angeboten zur Unterstützung des selbständigen
-Wohnens unterstützen und begleiten erwachsene Menschen mit Behinderungen, die
-selbstbestimmt in einer selbständigen Wohnform leben und die *
-a) * in der Regel einen Invaliditätsgrad von mindestens 40 % aufweisen, und
-b) * die Voraussetzungen für den Bezug eines Assistenzbeitrags gemäss Art. 42quater
-IVG nicht erfüllen oder nicht in der Lage sind, die Arbeitgeberfunktion gegenüber der Assistenzperson wahrzunehmen.
-2 Als selbständige Wohnformen gelten Wohnverhältnisse, welche die Voraussetzungen gemäss Art. 35ter Abs. 4 der Verordnung über die Invalidenversicherung (IVV)
-vom 17. Januar 1961 8) erfüllen.
-3 Die Angebote umfassen auch die Vorbereitung auf ein selbstbestimmtes Leben in
-einer selbständigen Wohnform.
-§ 5
-Werk- und Tagesstätten *
-1 Werk- und Tagesstätten bieten betreute Arbeit und Tagesstruktur sowie Verpflegung
-für vier oder mehr erwachsene Menschen mit Behinderungen an. Sie können ertragsorientiert sein. *
-2 Die betreuten Beschäftigten haben geregelte Arbeitszeiten und Anspruch auf eine
-angemessene Entschädigung unter Berücksichtigung ihrer Leistung. *
-3 Zum Leistungsangebot gehören Beschäftigungsangebote, geschützte Arbeitsplätze
-in eigenen Werkstattabteilungen oder von der Werk- und Tagesstätte betreute Arbeitsplätze im ersten Arbeitsmarkt. *
-§ 6*
-
-…
-
-§ 7*
-
-…
-
-8)
-
-4
-
-SR 831.201
-
-428.511
-§ 7a *
-
-Einrichtungen mit ambulanten Angeboten zur Begleitung im ersten Arbeitsmarkt
-1 Einrichtungen mit ambulanten Angeboten zur Begleitung im ersten Arbeitsmarkt
-beraten, unterstützen und begleiten erwachsene Menschen mit Behinderungen, die in
-der Regel einen Invaliditätsgrad von mindestens 70 % aufweisen müssen, sowie deren
-Arbeitgebende an inner- oder ausserkantonalen Arbeitsplätzen. Die begleitenden
-Leistungen können gegen Entschädigung teilweise an die Arbeitgebenden delegiert
-werden. *
-2 Die Angebote umfassen auch die Prüfung des beruflichen Potenzials und die Unterstützung bei der Suche einer geeigneten Arbeitsstelle.
-§ 8
-Erwachsene Menschen mit Behinderungen
-1 Erwachsene Menschen mit Behinderungen sind *
-a) * volljährige Personen, die gemäss Art. 8 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000 9) sowie
-Art. 4 und 5 IVG als invalid gelten,
-b) * Personen im AHV-Alter, die bereits beim Erreichen desselben gemäss Litera a
-als invalid galten.
-§ 9
-Jugendliche *
-1 Jugendliche, die gemäss § 8 Abs. 1 lit. a als invalid gelten und die Schulpflicht erfüllt
-haben, können ebenfalls von Einrichtungen für erwachsene Menschen mit Behinderungen aufgenommen werden beziehungsweise Leistungen beziehen. *
-
-1.3. Zuständigkeit
-§ 10
-Zuständiges Departement
-1 Das Departement Bildung, Kultur und Sport (BKS) ist das zuständige Departement
-gemäss Betreuungsgesetz sowie die zuständige Behörde für die Einrichtungen der
-Heimpflege gemäss § 18 Abs. 1 lit. a EG ZGB. *
-
-9)
-
-SR 830.1
-
-5
-
-428.511
-2. Betriebsbewilligung, Anerkennung und Aufsicht
-2.1. Einrichtungen mit Betriebsbewilligung
-§ 11
-Bewilligungsvoraussetzungen
-1 Die fachkundige Leitung gemäss § 5 Abs. 1 lit. a BeG gilt als sichergestellt, wenn
-die für die Leitung der Einrichtung vorgesehenen Personen dazu fachlich qualifiziert
-sind sowie nach Persönlichkeit und Gesundheit als geeignet erscheinen. *
-2 Bestand und Ausbildung der Mitarbeitenden müssen dergestalt sein, dass die fachlich angemessene, dem jeweiligen Zweck entsprechende Leistungserbringung gewährleistet ist. *
-3 Raumangebot, Raumanordnung, Ausstattung, Sicherheitseinrichtungen und die Umgebung der Einrichtung haben den besonderen Bedürfnissen der aufzunehmenden
-Menschen zu entsprechen.
-
-2.2. Einrichtungen mit Anerkennung
-§ 12
-Betriebsführung
-1 Die Betriebsführung erfolgt nach betriebswirtschaftlichen Grundsätzen unter Beizug
-anerkannter Methoden.
-2 Die erforderlichen Ausbildungen und fachlichen Voraussetzungen der Mitarbeitenden sind abhängig vom konkreten Leistungsangebot der anerkannten Einrichtung und
-den besonderen Betreuungsbedürfnissen der unterstützten oder betreuten Menschen.
-Sie orientieren sich an interkantonalen Standards und werden in den Leistungsverträgen festgelegt. *
-3 Das quantitative Verhältnis zwischen Mitarbeitenden und unterstützten oder betreuten Menschen muss eine qualitativ gute Leistungserbringung ermöglichen. In den
-Leistungsverträgen werden entsprechende Vorgaben festgehalten. *
-§ 13
-Trägerschaft
-1 Die Unabhängigkeit der Trägerschaft von der operativen Ebene der anerkannten Einrichtung gilt als gewährleistet, wenn die Mitglieder des geschäftsführenden Organs
-der Trägerschaft und die Geschäftsleitung der anerkannten Einrichtung nicht persönlich verbunden sind. *
-2 Das geschäftsführende Organ der Trägerschaft muss sich aus mindestens fünf Mitgliedern zusammensetzen, die nicht persönlich verbunden sind.
-3 Persönliche Verbundenheit besteht unter Ehegatten, Partnern und Partnerinnen, die
-in eingetragener Partnerschaft oder in stabiler eheähnlicher Beziehung leben, sowie
-unter Verwandten und Verschwägerten bis und mit dem zweiten Grade.
-
-6
-
-428.511
-4 Mitarbeitende der anerkannten Einrichtung und von ihr Beauftragte dürfen der Trä-
-
-gerschaft nicht angehören. *
-§ 14
-Organisation
-1 Die anerkannten Einrichtungen erstellen ein Strategie-, ein Leistungs- und ein Strukturkonzept. Diese bilden integralen Bestandteil des Rahmenvertrags. *
-2 Die privatrechtlichen Trägerschaften von anerkannten Einrichtungen sind im Handelsregister einzutragen. *
-§ 15
-Strategiekonzept *
-1 Das Strategiekonzept beschreibt für die aktuelle Situation und einen Zeithorizont
-von 8 bis 12 Jahren *
-a)
-das Leistungsangebot,
-b)
-Ziel und Zweck des Angebots,
-c) * die fachlichen Grundhaltungen bezüglich Leistungserbringung,
-d) * die Nutzung der Infrastruktur, soweit sie für die Leistungserbringung zugunsten
-von unterstützten oder betreuten Menschen relevant ist.
-§ 16
-Leistungskonzept
-1 Das Leistungskonzept beinhaltet
-a)
-die Beschreibung der Leistungen,
-b)
-die Adressaten der Leistungen,
-c)
-das Einzugsgebiet,
-d) * …
-§ 17
-Strukturkonzept
-1 Das Strukturkonzept beinhaltet
-a)
-die Führungsgrundsätze,
-b)
-das Organigramm,
-c)
-das Funktionendiagramm,
-d)
-das Qualitätssystem.
-2 In begründeten Fällen kann das BKS anerkannte Einrichtungen von der Erstellung
-des Strukturkonzepts oder einzelner Bestandteile davon befreien. *
-§ 18
-Qualitätsstandards *
-1 Im Leistungsvertrag gemäss § 19 BeG werden Qualitätsstandards sowie überprüfbare Qualitätsindikatoren in den folgenden Bereichen vereinbart: *
-a) * Grundlagen,
-b) * Infrastruktur, soweit sie für die Leistungserbringung zugunsten von unterstützten oder betreuten Menschen relevant ist,
-c) * Leitung und Mitarbeitende,
-d) * unterstützte oder betreute Personen.
-7
-
-428.511
-2 Die anerkannten Einrichtungen können im Leistungskonzept weitere Qualitätsstan-
-
-dards sowie überprüfbare Qualitätsindikatoren definieren. *
-3 Die anerkannten Einrichtungen sind verpflichtet, die Erfüllung der Qualitätsstandards gemäss Absatz 1 mindestens alle vier Jahre durch eine externe Auditgesellschaft
-überprüfen zu lassen. Der Auditbericht ist unverzüglich an das BKS weiterzuleiten.
-Die Durchführung des externen Audits richtet sich nach den Vorgaben des BKS. *
-§ 19
-Bau und Räumlichkeiten
-1 Bei Leistungserbringung in Räumlichkeiten der anerkannten Einrichtung haben
-Raumangebot, Raumanordnung, Ausstattung, Sicherheitseinrichtungen und die Umgebungsgestaltung den besonderen Bedürfnissen der unterstützten oder betreuten
-Menschen zu entsprechen. *
-2 Vor dem Kauf oder der Anmietung von Räumlichkeiten ist die Genehmigung des
-BKS einzuholen. Für Bauvorhaben gelten die §§ 40–46. *
-§ 20
-Rechnungsführung und Jahresrechnung
-1 Grundlage für die Rechnungsführung bildet der Kontenrahmen für soziale Einrichtungen IVSE 10) von ARTISET 11). Für die Rechnungsführung und Jahresrechnung
-gelten folgende Grundsätze: *
-a)
-Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes der
-Vermögens- und Ertragslage,
-b)
-Fortführung der Tätigkeit,
-c)
-Stetigkeit in Darstellung und Bewertung,
-d)
-Klarheit und Vollständigkeit,
-e)
-Bruttoprinzip,
-f)
-Periodengerechtigkeit,
-g)
-Vorsichtsprinzip,
-h)
-die Jahresrechnung umfasst Bilanz, Betriebsrechnung und Anhang sowie den
-Bericht der Revisionsstelle.
-1bis … *
-2 Bei anerkannten Einrichtungen mit kommunaler oder interkommunaler öffentlichrechtlicher Trägerschaft erfolgt die Rechnungslegung entweder nach den Vorgaben
-des kantonalen Finanzrechts für Gemeinden sowie dem Handbuch des Rechnungswesens der Gemeinden oder nach dem Rechnungslegungsstandard der Fachempfehlung
-21 der Stiftung für Fachempfehlungen zur Rechnungslegung (Swiss GAAP FER
-21). *
-
-10)
-
-Interkantonale Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002
-(SAR 428.030)
-11)
-Föderation der Branchenverbände der Dienstleister für Menschen mit Unterstützungsbedarf
-
-8
-
-428.511
-2bis Bei
-
-anerkannten Einrichtungen mit privatrechtlicher Trägerschaft erfolgt die
-Rechnungslegung obligatorisch nach dem Rechnungslegungsstandard Swiss GAAP
-FER 21, wenn die maximale jährliche Leistungsabgeltung in zwei aufeinander folgenden Jahren 10 Millionen Franken übersteigt. *
-3 Anerkannte Einrichtungen führen eine Kostenrechnung nach den Vorgaben des
-BKS. *
-
-2.3. Gemeinsame Bestimmungen
-§ 21
-Gesuche, Angaben und Unterlagen
-1 Betriebsbewilligungs- und Anerkennungsgesuche sind dem BKS schriftlich einzureichen und müssen folgende Angaben und Unterlagen enthalten: *
-a)
-1.
-bei Betriebsbewilligungsgesuchen: Betriebskonzept mit Angaben über
-Art und Umfang der aufzunehmenden Personengruppen, das Betreuungsund Pflegeangebot sowie die Organisations- und Führungsstruktur,
-2. * bei Anerkennungsgesuchen: Strategie-, Leistungs- und Strukturkonzept
-sowie Handelsregisterauszug bei privatrechtlichen Trägerschaften,
-b) *
-1. * bei privatrechtlichen Trägerschaften: Statuten oder Stiftungsurkunden
-sowie die Personalien der Mitglieder des geschäftsführenden Trägerschaftsorgans,
-2. * bei kommunalen oder interkommunalen öffentlich-rechtlichen Trägerschaften: Anstaltsordnung oder Satzungen, massgebliche Reglemente sowie die Personalien der Mitglieder des geschäftsführenden Trägerschaftsorgans,
-c) * Personalien, Qualifikation und aktuellen Strafregisterauszug der Leiterin oder
-des Leiters der Einrichtung,
-d)
-Stellenplan,
-e) * …
-f) * …
-g) * aktuelles Budget und Finanzplan für die nächsten drei Jahre.
-h) * …
-2 Das BKS kann von der Trägerschaft und der Leitung zusätzliche Unterlagen einfordern. *
-3 Bei Gesuchen, die diesen Anforderungen nicht genügen, ist eine angemessene Nachfrist zur Verbesserung anzusetzen unter Androhung des Nichteintretens.
-§ 22 *
-
-…
-
-9
-
-428.511
-§ 23
-
-Gesuche von Sonderschulen und Einrichtungen für besondere Förder- und
-Stützmassnahmen mit privatrechtlicher Trägerschaft *
-1 Betriebsbewilligungsgesuche von Sonderschulen mit privatrechtlicher Trägerschaft
-müssen zusätzlich zu den §§ 21 und 22 Angaben zu den nach der Schulgesetzgebung
-für die Privatschulen geltenden Bewilligungsvoraussetzungen enthalten. *
-2 Anerkennungsgesuche von Sonderschulen und Einrichtungen für besondere Förderund Stützmassnahmen gemäss § 1 Abs. 1 lit. c und d mit privatrechtlicher Trägerschaft müssen zusätzlich zu den §§ 21 und 22 Angaben zur Ausgestaltung der Anstellungsverhältnisse und Entlöhnung ihrer Lehrpersonen und Sprachheilfachpersonen
-enthalten. *
-§ 24
-Änderung der Verhältnisse
-1 Wesentliche Änderungen der Organisation oder der Tätigkeit sind
-a)
-Änderungen der Statuten oder der Stiftungsurkunde,
-b)
-Wechsel der leitenden Person der Einrichtung oder des Präsidiums der Trägerschaft,
-c)
-Standortwechsel der Einrichtung und massgebliche Änderungen bei den Räumlichkeiten,
-d) * Änderungen des Strategie-, des Leistungs- und des Strukturkonzepts bei den
-anerkannten Einrichtungen beziehungsweise des Betriebskonzepts bei den Einrichtungen mit Betriebsbewilligung.
-§ 25
-Aufsicht
-1 Das BKS überprüft die Einrichtungen mit Betriebsbewilligung auf der Grundlage
-einer jährlichen standardisierten Berichterstattung auf die Einhaltung der Betriebsbewilligungsvoraussetzungen. Mindestens alle vier Jahre findet eine Überprüfung vor
-Ort statt. *
-2 Bei den anerkannten Einrichtungen wird die Einhaltung der Anerkennungsvoraussetzungen im Rahmen der Leistungsüberprüfung gemäss § 38 überprüft.
-3 Bei erheblichen Hinweisen auf eine mangelhafte Leistungserbringung oder bei Verdacht auf erhebliche Qualitätsdefizite kann das BKS ein externes Audit anordnen. Die
-Kosten trägt das BKS. *
-§ 26 *
-
-…
-
-3. … *
-§ 27 *
-
-…
-
-§ 28 *
-
-…
-
-§ 29 *
-
-…
-
-10
-
-428.511
-§ 30 *
-
-…
-
-§ 31 *
-
-…
-
-§ 32 *
-
-…
-
-3bis. Abklärungsstelle *
-§ 32a * Zuständigkeit
-1 Die Abklärungsstelle ist zuständig für die Bemessung des individuellen Unterstützungs- oder Betreuungsbedarfs von Menschen mit Behinderungen, die ambulante
-Leistungen von anerkannten Einrichtungen gemäss den §§ 4a und 7a beziehen. *
-2 Für den Bezug von ambulanten Leistungen ist eine vorgängige Abklärung durch die
-Abklärungsstelle erforderlich. Bei zeitlicher Dringlichkeit kann der Leistungsbezug
-mit Einverständnis der Abklärungsstelle bereits vor der Abklärung beginnen.
-§ 32b * Verfahren und Ergebnis der Abklärung
-1 Der individuelle Unterstützungs- oder Betreuungsbedarf wird mit dem Instrument
-des Individuellen Hilfeplans (IHP) ermittelt. Der IHP basiert in der Regel auf einer
-Selbsteinschätzung der gesuchstellenden Person und wird durch eine Fremdeinschätzung aus ihrem persönlichen Umfeld ergänzt.
-2 Das Ergebnis der Abklärung begründet keinen Rechtsanspruch auf einen Leistungsbezug.
-§ 32c * Überprüfung
-1 Der individuelle Unterstützungs- oder Betreuungsbedarf wird in der Regel alle drei
-Jahre überprüft.
-2 Die leistungsbeziehende Person oder ihre gesetzliche Vertretung kann eine Überprüfung verlangen, wenn sie eine wesentliche Veränderung der tatsächlichen Verhältnisse glaubhaft machen kann.
-
-4. Planung und Steuerung
-4.1. Leistungsverträge *
-§ 33
-Grundsatz und Form der Leistungsabgeltung
-1 Die Leistungsabgeltung bezieht sich auf diejenigen Leistungen, die im Leistungsvertrag zwischen dem Kanton und den anerkannten Einrichtungen festgehalten sind. *
-
-11
-
-428.511
-2 Die Leistungsabgeltung erfolgt mit Fall-, Tages- oder Monatspauschalen oder einer
-
-Pauschale pro Stunde der Leistungserbringung. *
-a) * …
-b) * …
-c) * …
-d) * …
-e) * …
-2bis Die Leistungsabgeltung von anerkannten Werk- und Tagesstätten sowie anerkannten stationären Einrichtungen für erwachsene Menschen mit Behinderungen erfolgt
-mit Tages- oder Monatspauschalen, die nach dem individuellen Betreuungsbedarf abgestuft werden. Der individuelle Betreuungsbedarf wird mit dem Instrument "Individueller Betreuungsbedarf (IBB) der SODK Ost+ZH" 12) erhoben. *
-3 Im Rahmenvertrag können abweichende Leistungsabgeltungen vereinbart werden,
-wenn dies aufgrund besonderer Umstände als sachgerecht erscheint. *
-4…*
-§ 34 * Berechnung der Leistungsabgeltung
-1 Die Leistungsabgeltung orientiert sich an kantonalen Durchschnittswerten und deckt
-die für die Leistungserbringung erforderlichen Personal- und Sachkosten abzüglich
-der anrechenbaren Erträge sowie der Betriebsbeiträge des Bundes. *
-2 Die Leistungsabgeltung der Aufwendungen für immobile Sachanlagen, inklusive
-Instandsetzungs- und Instandhaltungskosten, sowie Aufwendungen zur Miete von immobilen Sachanlagen richten sich nach den sachlich erforderlichen Kosten und den
-Vorgaben gemäss den §§ 35, 43 und 46. *
-§ 35
-Anrechenbare Aufwendungen
-1 Die anrechenbaren Aufwendungen entsprechen grundsätzlich den Kontenklassen
-drei und vier des Kontenrahmens für soziale Einrichtungen IVSE von ARTISET. *
-1bis Auf ausstehende Forderungen kann höchstens ein Delkredere von 5 %, auf solche
-gegenüber dem Kanton kein Delkredere vorgenommen werden. *
-1ter Debitorenverluste können nur bei Vorliegen von Verlustscheinen geltend gemacht
-werden. Das BKS kann Ausnahmen bewilligen. *
-1quater Folgende Aufwendungen können nur mit Genehmigung des BKS geltend gemacht werden: *
-a)
-Kauf- und Mietkosten von immobilen Sachanlagen,
-b)
-Fremdkapitalkosten von immobilen Sachanlagen.
-1quinquies Der Beitrag an die Instandhaltung der immobilen Sachanlagen zu Gunsten des
-Instandhaltungsfonds gemäss § 39a berechnet sich nach einem vom BKS vorgegebenen Immobilienbewirtschaftungssystem. *
-
-12)
-
-12
-
-IBB der Schweizerischen Sozialdirektorenkonferenz Ost plus Kanton Zürich
-
-428.511
-2 Abschreibungen sind nach betriebswirtschaftlichen Grundsätzen linear vom An-
-
-schaffungswert vorzunehmen. Es gelten folgende maximalen Abschreibungssätze:
-a) * 3 % auf immobilen Sachanlagen,
-b) * 20 % auf Mobilien, Maschinen und Fahrzeugen,
-c)
-33 ⅓ % auf Informatik- und Kommunikationssystemen.
-2bis Das BKS kann in begründeten Fällen Ausnahmen vom maximalen Abschreibungssatz gemäss Absatz 2 lit. a bewilligen. *
-3 Objekte mit einem Anschaffungswert von Fr. 3'000.– oder mehr sowie immobile
-Sachanlagen und Instandsetzungen mit einem Anschaffungswert von Fr. 50'000.–
-oder mehr sind zu aktivieren. Bei Anschaffungen von mehreren gleichen Objekten ist
-der gesamte Anschaffungswert für die Aktivierung massgebend. *
-4
-…*
-5 Nicht als anrechenbare Aufwendungen gelten
-a) * Abschreibungen auf bebautem und unbebautem Land,
-b)
-individuelle Nebenkosten der Betreuten insbesondere für Kleider, Taschengeld,
-individuelle Freizeitaktivitäten ausserhalb der Einrichtung, externe Therapien,
-ärztliche und zahnärztliche Behandlungen sowie individuelle Medikamente,
-c) * Kosten für Schülertransporte.
-6…*
-§ 36
-Anrechenbare Erträge
-1 Als anrechenbare Erträge gelten
-a) * Erträge aus Dienstleistungen, Handel und Produktion,
-b) * Erträge aus Nebenbetrieben,
-c)
-Miet- und Kapitalzinsertrag,
-d) * Erträge aus Leistungen an Mitarbeitende und Dritte,
-e) * Erträge aus übrigen Dienstleistungen für Betreute,
-f) * individuelle Beiträge wie Einzelbeiträge der Sozialversicherungen für medizinisch-therapeutische Massnahmen an Leistungen, die in der Kostenrechnung
-nicht separat erfasst und nicht verrechnet werden, im Aufwand jedoch enthalten
-sind,
-g) * Beiträge der Sozialversicherungen an die Finanzierung des Aufenthalts in einer
-Einrichtung zu Ausbildungszwecken.
-§ 36a * Spenden
-1 Die Verbuchung von Spendengeldern erfolgt nach den jeweils aktuellen IVSERichtlinien zur Leistungsabgeltung und zur Kostenrechnung 13). *
-
-13)
-
-Diese Richtlinie kann unter www.sodk.ch eingesehen werden.
-
-13
-
-428.511
-2 Spendengelder ohne einschränkende Zweckbestimmung können unter Berücksich-
-
-tigung der Grundsätze gemäss § 20 einbezogen werden *
-a) * zur Kostentragung von Vorhaben der anerkannten Einrichtungen,
-b) * zur Deckung eines Negativsaldos des Rücklagenfonds gemäss § 39.
-3 Das BKS legt nach Anhörung der anerkannten Einrichtung fest, ob beziehungsweise
-in welchem Umfang ein Einbezug von Spendengeldern gemäss Absatz 2 lit. a stattfindet. *
-§ 37
-Rechnungsstellung und Abzüge
-1 Die anerkannten Einrichtungen stellen dem BKS monatlich eine Sammelrechnung
-für die von ihnen unterstützten oder betreuten Menschen zu. Im Leistungsvertrag kann
-eine andere Rechnungsperiode vereinbart werden. *
-2 Von der vereinbarten Leistungsabgeltung abgezogen werden: *
-a) * Individuelle Leistungen wie Einzelbeiträge der Sozialversicherungen, die nicht
-als anrechenbarer Ertrag gemäss § 36 Abs. 1 lit. f gelten,
-b) * Beiträge der Gemeinden gemäss den §§ 25, 27 Abs. 3, 29a Abs. 4 und 30 Abs. 3
-und 4 BeG,
-c) * Beiträge und allfällige Hilflosenentschädigungen der Sozialversicherungen sowie Zuschläge der Invalidenversicherung (IV) von Eltern und erwachsenen
-Menschen gemäss den §§ 27, 29a, 29b und 30 BeG.
-3 Bei anerkannten Sonderschulen mit kommunaler oder interkommunaler öffentlichrechtlicher Trägerschaft wird zusätzlich der Personalaufwand für die durch den Kanton besoldeten Lehrpersonen in Abzug gebracht. *
-4…*
-5 Von den anerkannten Einrichtungen nicht eingeforderte Betriebsbeiträge des Bundes sowie Beiträge gemäss Absatz 2 sind von den Einrichtungen selber zu bezahlen. *
-§ 38
-Leistungsüberprüfung
-1 Die Erfüllung des Leistungsvertrags wird jährlich durch die anerkannte Einrichtung
-und das BKS überprüft. Grundlage für die Leistungsüberprüfung durch das BKS bilden folgende Unterlagen der anerkannten Einrichtung: *
-a) * standardisierter Bericht zur quantitativen und qualitativen Leistungserbringung,
-b) * …
-c)
-Bericht über aktuelle Entwicklungen,
-d) * …
-e) * geprüfte Betriebsabrechnung und geprüfte Jahresrechnung beziehungsweise
-Gemeinderechnung sowie Revisionsstellenbericht.
-2 Das BKS kann in der anerkannten Einrichtung insbesondere die Betriebsabrechnung
-inklusive deren Basisdaten prüfen. Es teilt der anerkannten Einrichtung die Resultate
-seiner Überprüfung mit. Diese werden bei Bedarf gemeinsam besprochen. *
-
-14
-
-428.511
-3 Die Resultate der Überprüfung beziehungsweise das Ergebnis der Besprechung bil-
-
-den die Grundlage für die Festlegung von Menge und Leistungsabgeltung im nächsten
-Leistungsvertrag sowie für allfällige Anpassungen bei den Entwicklungsschwerpunkten. *
-4 Die anerkannten Einrichtungen können vom BKS verpflichtet werden, die Revision
-auf weitere von der Betreuungsgesetzgebung oder dem Leistungsvertrag vorgeschriebene Elemente auszuweiten. *
-§ 39
-Rücklagenfonds *
-1 Die anerkannten Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge einem Rücklagenfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen. *
-2 Der Saldo des Rücklagenfonds darf folgende Maximalbeträge nicht überschreiten: *
-a) * Anerkannte Einrichtungen mit einer jährlichen Leistungsabgeltung von weniger als 1 Million Franken: 40 % der jährlichen Leistungsabgeltung,
-b) * Anerkannte Einrichtungen mit einer jährlichen Leistungsabgeltung zwischen
-1 Million und 3 Millionen Franken: 30 % der jährlichen Leistungsabgeltung,
-c) * Anerkannte Einrichtungen mit einer jährlichen Leistungsabgeltung von mehr
-als 3 Millionen Franken: 20 % der jährlichen Leistungsabgeltung.
-2bis Ein über den Maximalbetrag gemäss Absatz 2 hinausgehender Betrag ist dem BKS
-zu erstatten. *
-3 Der Rücklagenfonds dient dem Ausgleich von Schwankungen im Betriebsergebnis
-und zur Deckung von Rückstellungsrisiken. *
-4 Ausserdem kann das zuständige Organ der Trägerschaft dem Rücklagenfonds, unter
-Berücksichtigung der Grundsätze gemäss § 20 und wenn kein Negativsaldo besteht,
-pro Jahr bis 30 % des zugewiesenen Überschusses des Vorjahres entnehmen und für
-Angebote oder Vorhaben im Rahmen des Vertragszwecks verwenden. Für darüber
-hinausgehende Entnahmen ist die Zustimmung des BKS erforderlich. *
-4bis Besteht beim Rücklagenfonds am Ende des Rechnungsjahrs ein Negativsaldo, der
-20 % der jährlichen Leistungsabgeltung überschreitet, sind die notwendigen Sanierungsmassnahmen im Leistungsvertrag zu vereinbaren. Kommt keine Einigung zustande, werden sie vom BKS angeordnet. *
-4ter Ein Negativsaldo des Rücklagenfonds wird bei Wegfall der Anerkennung vom
-BKS weder übernommen noch durch Zahlung ausgeglichen. *
-5…*
-6…*
-§ 39a * Instandhaltungsfonds
-1 Die anerkannten Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge der
-Instandhaltungsfinanzierung der immobilen Sachanlagen einem Instandhaltungsfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen. *
-15
-
-428.511
-2 Der Saldo des Instandhaltungsfonds darf den Betrag von höchstens 200 % der jähr-
-
-lich für die Instandhaltung vorgesehenen Kosten nicht überschreiten. Ein darüber hinausgehender Betrag ist dem BKS zu erstatten. *
-3 Der Instandhaltungsfonds dient dem Ausgleich von Schwankungen der Instandhaltungsfinanzierung.
-4 Die Verwendung der Fondsmittel richtet sich nach den Richtlinien des BKS. *
-
-4.2. Bauvorhaben der anerkannten Einrichtungen
-§ 40
-Definition
-1
-Genehmigungspflichtige Bauvorhaben von anerkannten Einrichtungen sind Neu-,
-Um- und Erweiterungsbauten sowie Instandsetzungen gemäss der Norm SIA 469 «Erhaltung von Bauwerken» des Schweizerischen Ingenieur- und Architektenvereins
-(SIA) 14). *
-§ 41
-Phasen des Genehmigungsverfahrens
-1 Das Genehmigungsverfahren eines Bauvorhabens umfasst folgende Phasen:
-a) * Anmeldung des Bauvorhabens mit Bedarfsnachweis und Raumprogramm sowie betrieblichen und finanziellen Auswirkungen,
-b) * …
-c) * …
-d) * …
-e) * Bauprojekt,
-f) * Bauabrechnung.
-2…*
-3 Das BKS kann in begründeten Fällen das Genehmigungsverfahren verkürzen. *
-§ 42
-Ablauf des Genehmigungsverfahrens
-1 Das Genehmigungsverfahren richtet sich im Einzelnen nach den Richtlinien des
-BKS für Bauvorhaben anerkannter Einrichtungen. Für das Raumprogramm ist das
-Richtraumprogramm des BKS massgebend. *
-2 Das BKS überprüft die ihm eingereichten Angaben und Unterlagen und entscheidet
-über die Genehmigung der einzelnen Phasen. *
-3 Die Genehmigung eines Bauprojekts setzt voraus, dass die dazu erforderlichen Mittel im kantonalen Aufgaben- und Finanzplan eingestellt worden sind. *
-
-14)
-
-16
-
-Die SIA-Norm kann bezogen werden unter www.webnorm.ch und ist einsehbar beim BKS.
-
-428.511
-§ 43 * Anrechenbare Anlagekosten
-1 Mit der Genehmigung des angemeldeten Bauvorhabens legt das BKS einen Kostenrahmen für die anrechenbaren Anlagekosten fest. Die definitiv anrechenbaren Anlagekosten und der Einbezug von Spendengeldern gemäss § 36a werden mit der Genehmigung des Bauprojekts festgelegt. *
-2 Wird bei Projektänderungen vorgängig keine Genehmigung eingeholt oder wird sie
-abgelehnt, kann das BKS die anrechenbaren Anlagekosten kürzen. *
-§ 43a * Eigenmittel und Fremdnutzung
-1 Wenn die Trägerschaft ein Bauvorhaben über die festgelegten anrechenbaren Anlagekosten hinaus mit Eigenmitteln oder mit einer Fremdnutzung realisieren will, hat
-sie aufzuzeigen, wie sie die Refinanzierung dieser Kosten sicherstellt. Zeigen diese
-Darlegungen nach betriebswirtschaftlichen Grundsätzen keine genügende Refinanzierung auf, kann das BKS die Genehmigung des Bauvorhabens verweigern. *
-§ 44
-Planung und Ausführung
-1 Die Vergabe der Planungs- und Ausführungsarbeiten sowie die Auswahl des Investors oder der Investorin bei Bauvorhaben mit Investoren erfolgt nach den Bestimmungen des Submissionsdekrets. *
-2 Mit der Bauausführung darf erst nach der Genehmigung des Bauprojekts begonnen
-werden.
-3 Änderungen des Projekts während der Bauausführung müssen vor Beginn der betreffenden Arbeiten genehmigt werden.
-§ 45
-Bauabrechnung
-1 Die Bauabrechnung ist in der Regel 12 Monate nach Bauvollendung dem BKS einzureichen. Nicht anrechenbare Kosten sowie Mehr- oder Minderkosten infolge Teuerung oder Änderungen des Projekts während der Bauausführung sind gesondert auszuweisen. *
-§ 46
-Bauvorhaben mit Investoren
-1 Bei Bauvorhaben, welche die Trägerschaft mit einer Investorin oder einem Investor
-realisiert, muss das Raumprogramm vom BKS nach Massgabe seines Richtraumprogramms genehmigt werden. Gleichzeitig mit der Genehmigung des Raumprogramms
-werden die maximal anrechenbaren Mietkosten festgelegt. *
-
-4.3. … *
-§ 47 *
-§ 48 *
-17
-
-428.511
-5. Finanzierung und Kostenverteilung
-5.1. Bewilligungsvoraussetzungen für Leistungen ausserkantonaler
-Einrichtungen
-§ 49
-Sonderschulen, stationäre Kinder- und Jugendeinrichtungen
-1 Leistungen ausserkantonaler Sonderschulen und stationärer Kinder- und Jugendeinrichtungen werden bewilligt, wenn *
-a) * ein begründetes Gesuch der zuständigen Behörde gemäss § 32 Abs. 1 und 3
-BeG mit einem Bericht einer vom BKS zugelassenen Fachstelle vorliegt,
-b)
-im Kanton Aargau kein geeigneter Platz in einer anerkannten Einrichtung zur
-Verfügung steht und
-c) * die ausserkantonale Einrichtung die Kriterien der §§ 2 Abs. 1 beziehungsweise
-3 Abs. 1 erfüllt und vom Standortkanton der IVSE unterstellt worden ist.
-2 Auf die Erfüllung der Voraussetzung gemäss Absatz 1 lit. b kann aus wichtigen
-Gründen verzichtet werden.
-3 Leistungen werden nicht bewilligt, wenn das Preis-/Leistungsverhältnis im Vergleich mit gleichartigen Einrichtungen ungenügend ist und eine andere der IVSE unterstellte Einrichtung mit einem wesentlich besseren Preis-/Leistungsverhältnis zur
-Verfügung steht, welche den Bedürfnissen der betreffenden Person ebenfalls in angemessener Weise entspricht und bezüglich Standort zumutbar ist. *
-§ 49a * Kosten für Schülertransporte
-1 Das BKS entscheidet über die notwendigen Transportkosten für den Besuch ausserkantonaler Sonderschulen. *
-2 Notwendige Transportkosten meint die kostengünstigste Variante für Fahrten der
-Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Schule
-und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 70 Rappen
-(Personenwagen) oder die Auslagen einer kostengünstigen Variante für Taxifahrten
-vergütet. *
-3 Sofern der Schülertransport nicht durch die ausserkantonale Sonderschule durchgeführt wird und diese dem BKS die Transportkosten nicht direkt in Rechnung stellt,
-hat die gesetzliche Vertretung des Kindes oder des Jugendlichen dem BKS ein Gesuch
-um Übernahme der Transportkosten einzureichen. *
-
-18
-
-428.511
-§ 50
-Einrichtungen für erwachsene Menschen mit Behinderungen
-1 Leistungen ausserkantonaler stationärer Einrichtungen sowie Werk- und Tagesstätten für erwachsene Menschen mit Behinderungen werden bewilligt, wenn *
-a) * ein begründetes Gesuch der Person mit Behinderung beziehungsweise ihrer gesetzlichen Vertretung und bei fürsorgerischer Unterbringung ein Antrag der zuständigen Behörde vorliegt,
-b) * für den Aufenthalt in einer stationären Einrichtung eine Kopie der Anmeldung
-bei der SVA Aargau um Berechnung der individuellen Beiträge oder eine
-schriftliche Bestätigung der Person mit Behinderung beziehungsweise deren
-gesetzlichen Vertretung, dass die Beiträge gemäss § 56a Abs. 2 selber bezahlt
-werden (Selbstzahlerbestätigung), vorliegt und
-c) * die ausserkantonale Einrichtung die entsprechenden Kriterien der §§ 4 oder 5
-erfüllt und vom Standortkanton der IVSE unterstellt worden ist.
-2 Leistungen werden nicht bewilligt, wenn das Preis-/Leistungsverhältnis im Vergleich mit gleichartigen Einrichtungen ungenügend ist und eine andere der IVSE unterstellte Einrichtung mit einem wesentlich besseren Preis-/Leistungsverhältnis zur
-Verfügung steht, welche den Bedürfnissen der betreffenden Person ebenfalls in angemessener Weise entspricht und bezüglich Standort zumutbar ist. *
-§ 51
-Frauenhäuser
-1 Leistungen, die ausserkantonale Frauenhäuser für Frauen in familiären oder sozialen
-Notlagen mit Unterstützungswohnsitz im Kanton Aargau erbringen, werden bewilligt,
-wenn
-a)
-ein Gesuch um Kostenübernahmegarantie des ausserkantonalen Frauenhauses
-vorliegt,
-b)
-das ausserkantonale Frauenhaus Mitglied des Vereins Dachorganisation Frauenhäuser (DAO) ist,
-c)
-im Kanton Aargau kein Platz in einem anerkannten Frauenhaus zur Verfügung
-steht oder aus Sicherheitsgründen ein ausserkantonaler Platz notwendig ist.
-2 Das BKS informiert die Gemeinden am Unterstützungswohnsitz der Frauen und bei
-mitgebrachten Kindern und Jugendlichen zusätzlich deren Wohnsitzgemeinden über
-die bewilligten Leistungen. *
-§ 52
-Gemeinsame Bestimmungen
-1 Bewilligungen für Leistungen in ausserkantonalen Einrichtungen sind in der Regel
-zu befristen. Sie können mit Auflagen und Bedingungen verbunden werden.
-2 Mit der Bewilligung leistet das BKS der ausserkantonalen Einrichtung die Kostenübernahmegarantie für die Dauer der Bewilligung. *
-
-19
-
-428.511
-5.1bis. Andere Leistungspflichtige beim Bezug ambulanter
-Leistungen *
-§ 52a * Leistungsbezug von anerkannten Einrichtungen mit ambulanten Angeboten
-1 Beim Leistungsbezug von anerkannten Einrichtungen mit ambulanten Angeboten
-gemäss den §§ 1b und 4a sind die Vergütungen für Krankheits- und Behinderungskosten gemäss den §§ 12, 18 und 18bis der Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV-AG) vom
-17. November 2010 15) nicht auszuschöpfen.
-
-5.2. Beiträge an anerkannte Einrichtungen für Kinder, Jugendliche,
-junge Erwachsene und Familien *
-§ 53
-Beiträge der Gemeinden
-1 Die Gemeindebeiträge betragen für *
-a) * anerkannte Tagessonderschulen Fr. 620.– pro Person und Kalendermonat,
-b) * anerkannte stationäre Sonderschulen sowie anerkannte stationäre Kinder- und
-Jugendeinrichtungen sowie anerkannte Dienstleistungsanbieter in der Familienpflege Fr. 1'240.– pro Person und Kalendermonat,
-c) * anerkannte Einrichtungen mit Angeboten der aufsuchenden Familienarbeit
-Fr. 930.– pro Familie und Kalendermonat.
-1bis Der Gemeindebeitrag an anerkannte Einrichtungen gemäss Absatz 1 lit. c beträgt
-Fr. 310.–, wenn ein Kind derselben Familie eine anerkannte Tagessonderschule besucht. Besuchen zwei oder mehr Kinder derselben Familie eine anerkannte Tagessonderschule, wird kein Gemeindebeitrag gemäss Absatz 1 lit. c erhoben. *
-1ter Anerkannte Einrichtungen mit stationären oder ambulanten Angeboten zur Entlastung von Familien mit Kindern und Jugendlichen mit schweren Behinderungen erheben keinen Gemeindebeitrag. *
-2 Bei Ein- und Austritten während eines Kalendermonats hat die Gemeinde der anerkannten Einrichtung den ganzen Monatsbeitrag zu leisten. Vorbehalten ist Absatz 3. *
-3 Wechselt eine Person die anerkannte Einrichtung während des Kalendermonats, hat
-die Gemeinde für diesen Monat derjenigen anerkannten Einrichtung den ganzen Monatsbeitrag zu leisten, welche die Person zuvor unterstützte oder betreute. *
-4 Verlegt eine Person ihren Aufenthaltsort beziehungsweise ihren zivilrechtlichen
-Wohnsitz während eines Kalendermonats in eine andere Gemeinde oder in einen anderen Kanton, hat die bisherige Aufenthalts- beziehungsweise Wohnsitzgemeinde der
-anerkannten Einrichtung den ganzen Monatsbeitrag zu leisten. *
-4bis … *
-
-15)
-
-20
-
-SAR 831.315
-
-428.511
-5 Begründet eine Person, die sich in einer anerkannten stationären Einrichtung aufhält
-
-oder in einer Pflegefamilie, die von einem anerkannten Dienstleistungsanbieter in der
-Familienpflege begleitet wird, ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung beziehungsweise der Pflegefamilie, wird kein Gemeindebeitrag erhoben. *
-§ 54
-Beiträge der Eltern
-1 Die Elternbeiträge betragen für *
-a) * anerkannte Tagessonderschulen Fr. 10.– pro Kind und Mittag,
-b) * anerkannte stationäre Sonderschulen sowie anerkannte stationäre Kinder- und
-Jugendeinrichtungen Fr. 25.– pro Kind und Übernachtung,
-c) * anerkannte Dienstleistungsanbieter in der Familienpflege Fr. 25.– pro Kind und
-Übernachtung,
-d) * anerkannte Einrichtungen mit Angeboten der aufsuchenden Familienarbeit
-Fr. 180.– pro Familie und Kalendermonat.
-1bis Der Elternbeitrag an anerkannte Einrichtungen gemäss Absatz 1 lit. d entfällt,
-wenn ein Kind derselben Familie eine anerkannte Tagessonderschule besucht. *
-1ter Der Elternbeitrag an anerkannte Tagessonderschulen gemäss Absatz 1 lit. a entfällt, wenn ein Elternbeitrag an eine anerkannte Einrichtung gemäss Absatz 1 lit. b
-oder c zu leisten ist. *
-2…*
-3 Die Eltern von Kindern mit Behinderungen entrichten anerkannten Einrichtungen
-gemäss Absatz 1 lit. c bezogene Hilflosenentschädigungen der Sozialversicherungen
-sowie Zuschläge der IV anteilsmässig pro Kind und Übernachtung. *
-4 Anerkannte Einrichtungen mit ambulanten Angeboten zur Entlastung von Familien
-mit Kindern und Jugendlichen mit schweren Behinderungen erheben keinen Elternbeitrag. *
-§ 55
-
-Beiträge bei Tagesaufenthalt in anerkannten stationären Jugendeinrichtungen *
-1 Für Jugendliche und junge Erwachsene in gravierenden familiären oder sozialen
-Problemsituationen, die sich zur Absolvierung einer beruflichen Grundbildung tagsüber in einer anerkannten stationären Jugendeinrichtung aufhalten, leisten die Wohnsitzgemeinden eine Pauschale von Fr. 620.– pro Person und Monat und die Eltern
-einen Beitrag von Fr. 10.– pro Mittag. *
-
-5.3 Beiträge an anerkannte Einrichtungen für Erwachsene *
-§ 56 *
-
-…*
-
-21
-
-428.511
-§ 56a * Beiträge der erwachsenen Menschen mit Behinderungen in anerkannten
-stationären Einrichtungen
-1 Erwachsene Menschen mit Behinderungen entrichten den anerkannten stationären
-Einrichtungen individuelle Beiträge sowie Hilflosenentschädigungen der Sozialversicherungen, die zusammen höchstens der Pauschale für die bezogene Leistung gemäss
-§ 33 entsprechen.
-2 Der individuelle Beitrag wird nach Massgabe der finanziellen Leistungskraft durch
-die SVA Aargau nach den Vorgaben gemäss § 29a Abs. 2 BeG und pro Kalendertag
-bemessen. Er beträgt höchstens
-a)
-Fr. 120.– für Personen ohne Hilflosenentschädigung oder mit einer Hilflosenentschädigung leichten Grades,
-b)
-Fr. 150.– für Personen mit einer Hilflosenentschädigung mittleren oder schweren Grades.
-3 Selbstzahlende entrichten als individuellen Beitrag die Höchstbeiträge gemäss Absatz 2.
-4 Hilflosenentschädigungen der Sozialversicherungen sind nicht an die anerkannte
-stationäre Einrichtung zu entrichten, wenn erwachsene Menschen mit Sinnesbehinderungen, insbesondere für ihre gesellschaftliche Teilhabe, auf zusätzliche Unterstützung oder Begleitung angewiesen sind, die nicht von der Einrichtung angeboten wird.
-5 Der individuelle Beitrag pro Kalendertag reduziert sich um Fr. 20.–, wenn die Person
-an diesem Tag nicht in der anerkannten Einrichtung übernachtet. Hilflosenentschädigungen der Sozialversicherungen sind für diesen Tag nicht zu entrichten.
-§ 56b * Beiträge der erwachsenen Menschen mit Behinderungen beim Bezug ambulanter Leistungen
-1 Erwachsene Menschen mit Behinderungen, die keinen Anspruch auf jährliche Ergänzungsleistungen der IV oder der Alters- und Hinterlassenenversicherung
-(AHV) haben, leisten den anerkannten Einrichtungen mit ambulanten Angeboten zur
-Unterstützung des selbständigen Wohnens individuelle Beiträge.
-2 Der individuelle Beitrag wird nach Massgabe der finanziellen Leistungskraft durch
-die SVA Aargau nach den Vorgaben gemäss § 29b Abs. 2 BeG und pro Kalendermonat bemessen. Er darf 50 % der Leistungsabgeltung gemäss § 33 und 80 % des Beitrags gemäss § 56a Abs. 2 nicht übersteigen.
-3 Selbstzahlende entrichten als individuellen Beitrag 50 % der Leistungsabgeltung gemäss § 33, aber höchstens 80 % des Beitrags gemäss § 56a Abs. 2.
-4 Anerkannte Einrichtungen mit ambulanten Angeboten zur Begleitung im ersten Arbeitsmarkt erheben keine individuellen Beiträge.
-
-22
-
-428.511
-§ 57
-Anmeldung bei der SVA Aargau *
-1 Für die Anmeldung bei der SVA Aargau zur Berechnung des individuellen Beitrags
-ist die Person mit Behinderung beziehungsweise ihre gesetzliche Vertretung verantwortlich. Eine Anmeldung hat vor dem Eintritt in die anerkannte Einrichtung beziehungsweise vor dem Bezug einer ambulanten Leistung zu erfolgen; bei einer Notplatzierung oder bei einem Leistungsbezug gemäss § 32a Abs. 2 bis spätestens 30 Tage
-nach dem Eintritt beziehungsweise nach dem Beginn des Leistungsbezugs. Keine Anmeldung ist erforderlich, wenn die Person mit Behinderung der anerkannten Einrichtung die Beiträge selber entrichtet (Selbstzahlende). Bei nicht rechtzeitiger Anmeldung sind bis zur Anmeldung ebenfalls die Beiträge für Selbstzahlende zu entrichten. *
-2 Die SVA Aargau teilt der Person mit Behinderung beziehungsweise ihrer gesetzlichen Vertretung den individuellen Beitrag mit den Detailangaben zur Berechnung
-schriftlich mit. Sie stellt dem BKS eine Kopie dieses Schreibens zu. *
-3 Die SVA Aargau teilt der betroffenen anerkannten Einrichtung die Höhe des individuellen Beitrags und einer allfälligen Hilflosenentschädigung der Sozialversicherungen zugunsten der Person mit Behinderung mit. *
-§ 58
-Leistungsvertrag mit der SVA Aargau *
-1 Das BKS regelt die Zusammenarbeit mit der SVA Aargau sowie die Abgeltung deren Dienstleistungen für das BKS durch Leistungsvertrag. *
-§ 58a * Änderung der persönlichen oder finanziellen Verhältnisse
-1 Die erwachsenen Menschen mit Behinderungen beziehungsweise deren gesetzliche
-Vertretungen sind verpflichtet, jede Änderung der persönlichen Verhältnisse sowie
-wesentliche Änderungen der finanziellen Verhältnisse umgehend der SVA Aargau zu
-melden.
-2 Die anerkannten stationären Einrichtungen und die anerkannten Einrichtungen mit
-ambulanten Angeboten zur Unterstützung des selbständigen Wohnens sind verpflichtet, die erwachsenen Menschen mit Behinderungen beziehungsweise deren gesetzliche Vertretungen einmal jährlich schriftlich auf ihre Meldepflicht gemäss Absatz 1
-hinzuweisen.
-3 Die SVA Aargau ist verpflichtet, eine neue Festlegung der Beiträge gemäss den
-§§ 56a und 56b vorzunehmen, wenn sie sozialversicherungsrechtliche Leistungsansprüche des erwachsenen Menschen mit Behinderungen neu festlegt oder davon
-Kenntnis erhält. Für das weitere Verfahren gilt § 57 Abs. 2 und 3.
-§ 59 *
-
-…
-
-23
-
-428.511
-6. Weitere Bestimmungen
-§ 60
-Verwendung des Vermögens beim Wegfall der Anerkennung
-1 Das Vermögen, welches die Trägerschaft einer anerkannten Einrichtung dem Kanton beim Wegfall der Anerkennung zu erstatten hat, umfasst bei Auflösung der Trägerschaft den Verkaufs- und Liquidationserlös und in den übrigen Fällen den tatsächlichen Wert der anerkannten Einrichtung. Davon in Abzug gebracht werden *
-a)
-allfällige Rückerstattungsforderungen des Bundes und der IV,
-b) * Vermögen, welches die anerkannte Einrichtung nicht mit Geldern von Bund,
-IV, Kanton und Gemeinden gebildet hat.
-2 Die Erstattungspflicht gilt unabhängig davon, aus welchem Grund die Anerkennung
-weggefallen ist.
-3 Der Kanton verwendet das ihm erstattete Vermögen zur Reduktion der von Kanton
-und Gemeinden zu tragenden Restkosten gemäss § 24 BeG. *
-§ 61
-Beiträge an Organisationen
-1 Folgende Dienstleistungen von gemeinnützigen Organisationen können vom Kanton
-mit Beiträgen unterstützt werden: *
-a) * kantonsweite Entlastung, Erwachsenenbildung sowie Rechts- und Sozialberatung für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau,
-b) * das Betreiben einer Ombudsstelle für Menschen mit Behinderungen in Einrichtungen im Kanton Aargau,
-c) * Selbstvertretung der Interessen von Menschen mit Behinderungen in Einrichtungen im Kanton Aargau,
-d) * Angebotsplattformen für Menschen mit besonderen Betreuungsbedürfnissen
-mit zivilrechtlichem Wohnsitz im Kanton Aargau.
-
-7. Schluss- und Übergangsbestimmungen
-§ 62 *
-
-…
-
-§ 63 *
-
-…
-
-§ 63a * …
-§ 63b * Abschreibung von immobilen Sachanlagen
-1 Für immobile Sachanlagen, die vor dem 1. Januar 2020 gekauft, errichtet oder erneuert wurden, gilt in Abweichung von § 35 Abs. 2 lit. a der bisherige Abschreibungssatz bis zur vollständigen Abschreibung.
-
-24
-
-428.511
-§ 63c * Verzinsung von Eigenkapital
-1 Für die vor dem 1. Januar 2020 als anrechenbare Aufwendung vom BKS genehmigte
-Verzinsung von für den Betrieb eingesetztem Eigenkapital ohne den Rücklagenfonds
-gemäss § 39 Abs. 1 gilt bis zur vollständigen Abschreibung gemäss § 63b das bisherige Recht. *
-§ 63d * Swiss GAAP FER 21
-1 Die Rechnungslegung nach dem Rechnungslegungsstandard Swiss GAAP FER 21
-ist für die Einrichtungen gemäss § 20 Abs. 2bis ab Jahresabschluss 2027 obligatorisch.
-§ 63e * Aufsuchende Familienarbeit
-1 Der Gemeindebeitrag gemäss § 53 Abs. 1 lit. c und der Elternbeitrag gemäss § 54
-Abs. 1 lit. d betragen für den Zeitraum vom 1. Januar 2026 bis 31. Dezember 2027
-Fr. 620.– anstatt Fr. 930.– beziehungsweise Fr. 120.– anstatt Fr. 180.– pro Familie
-und Kalendermonat.
-§ 64
-Publikation und Inkrafttreten
-1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar
-2007 in Kraft.
-2 § 1a Abs. 1bis ist befristet bis 31. Dezember 2027. *
+# 1. Allgemeine Bestimmungen
+
+## 1.1. Einrichtungen für Kinder, Jugendliche, junge Erwachsene und Familien \*
+
+###### § 1 Einrichtungen mit Angeboten der Sonderschulung \*
+
+<sup>1</sup> Als Einrichtungen mit Angeboten der Sonderschulung gemäss § 25 des Volksschulgesetzes (VSG) vom 23. September 2025[^4] gelten \*
+
+- a) \* Fachstellen für heilpädagogische Früherziehung,
+- b) \* Fachstellen für Psychomotorik-Therapie,
+- c) \* Fachstellen für Beratung und Begleitung für den Unterricht von Kindern und Jugendlichen mit Behinderungen,
+- d) \* Fachstellen für Logopädie bei Säuglingen und Kleinkindern,
+- e) \* Fachstellen für Sozialberatung von Eltern mit Kindern und Jugendlichen mit Behinderungen.
+
+<sup>2</sup> Die Voraussetzungen für den Leistungsbezug sind in der Volksschulverordnung (V VSG) vom 18. Februar 2026[^5] geregelt. \*
+
+###### § 1a \* Einrichtungen mit Angeboten der aufsuchenden Familienarbeit
+
+<sup>1</sup> Einrichtungen mit Angeboten der aufsuchenden Familienarbeit beraten, begleiten und unterstützen Kinder und Jugendliche sowie deren Familien in ihrem Umfeld bei der Bewältigung von Krisen, Konflikten und gravierenden Alltagsproblemen mit dem Ziel, einen Aufenthalt in einer stationären Einrichtung oder einer Pflegefamilie zu vermeiden.
+
+<sup>1<sup>bis</sup></sup> Die Angebote haben auch zum Ziel, eine problematische Situation in einer Regelklasse zu entschärfen oder einen Aufenthalt in einer Tagessonderschule zu vermeiden. \*
+
+<sup>2</sup> Die Angebote umfassen auch die Nachbetreuung von Kindern und Jugendlichen in ihrem familiären Umfeld nach einem Aufenthalt in einer stationären Einrichtung oder einer Pflegefamilie.
+
+###### § 1b \* Einrichtungen mit ambulanten Angeboten zur Entlastung von Familien mit Kindern und Jugendlichen mit schweren Behinderungen
+
+<sup>1</sup> Einrichtungen mit ambulanten Angeboten zur Entlastung von Familien mit Kindern und Jugendlichen mit schweren Behinderungen übernehmen stunden- oder tageweise die Betreuung und Pflege im familiären Umfeld, um Aufenthalte in einer stationären Einrichtung oder einer Pflegefamilie zu vermeiden und den Eltern die notwendige Erholung zu ermöglichen.
+
+<sup>2</sup> Eine schwere Behinderung liegt vor bei Kindern und Jugendlichen, die gemäss Art. 42<sup>ter</sup> Abs. 3 des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni 1959[^6] Anspruch auf einen Intensivpflegezuschlag zur Hilflosenentschädigung haben und im Tagesdurchschnitt einen invaliditätsbedingten Betreuungsaufwand von mindestens 6 Stunden pro Tag aufweisen. \*
+
+###### § 2 Sonderschulen
+
+<sup>1</sup> Stationäre Sonderschulen und Tagessonderschulen einschliesslich Sonderkindergärten sind Einrichtungen, die vier und mehr Kindern und Jugendlichen mit Behinderungen Bildung und Förderung gemäss § 24 VSG anbieten. \*
+
+<sup>2</sup> … \*
+
+###### § 3 Stationäre Kinder- und Jugendeinrichtungen
+
+<sup>1</sup> Als stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen, gelten alle Wohnangebote, die vier oder mehr Personen Unterkunft, Verpflegung und Betreuung anbieten, wenn diese aufgrund gravierender familiärer oder sozialer Problemsituationen oder aufgrund einer Behinderung einer stationären sozialpädagogischen Betreuung bedürfen. Zusätzlich können Pflege und berufliche Grundbildung angeboten werden. \*
+
+<sup>1<sup>bis</sup></sup> Die Angebote umfassen auch die Vorbereitung und Begleitung der Rückkehr von Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist. Junge Erwachsene werden in die Selbständigkeit begleitet. \*
+
+<sup>2</sup> Diese Einrichtungen fallen unter den Begriff der Heimpflege gemäss Art. 13 Abs. 1 lit. a der bundesrätlichen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^7]. \*
+
+<sup>3</sup> Junge Erwachsene können bis zum vollendeten 20. Altersjahr beziehungsweise bis zum späteren Abschluss der Erstausbildung, jedoch längstens bis zum vollendeten 25. Altersjahr beherbergt werden, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind. Bei jugendstrafrechtlichen Massnahmen liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr. \*
+
+###### § 3a \* Dienstleistungsanbieter in der Familienpflege
+
+<sup>1</sup> Dienstleistungsanbieter in der Familienpflege vermitteln Kinder, Jugendliche und junge Erwachsene in inner- und ausserkantonale Pflegefamilien, die ihnen Unterkunft, Verpflegung, Betreuung und Pflege anbieten. Die Vermittlung umfasst die Eignungsabklärung der Pflegeeltern und die Passung zwischen dem Kind, der oder dem Jugendlichen oder der jungen erwachsenen Person und der Pflegefamilie. Zudem stellen Dienstleistungsanbieter in der Familienpflege die Qualität des Pflegeverhältnisses sicher, begleiten und unterstützen die Pflegefamilien und entrichten den Pflegeeltern ein angemessenes Pflegegeld. \*
+
+<sup>2</sup> Die Angebote umfassen auch die Vorbereitung und Begleitung der Rückkehr von Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist. Junge Erwachsene werden in die Selbständigkeit begleitet. \*
+
+<sup>3</sup> Als junge Erwachsene gelten volljährige Personen gemäss § 3 Abs. 3 Satz 1. \*
+
+###### § 3b \* Kinder oder Jugendliche mit Behinderungen
+
+<sup>1</sup> Kinder und Jugendliche mit Behinderungen sind minderjährige Personen, bei denen eine Behinderung gemäss § 16 V VSG nachgewiesen ist. \*
+
+## 1.2. Einrichtungen für Erwachsene
+
+###### § 4 Stationäre Einrichtungen
+
+<sup>1</sup> Stationäre Einrichtungen für erwachsene Menschen mit Behinderungen sind Einrichtungen, die vier oder mehr Personen Unterkunft, Verpflegung, Betreuung und Pflege anbieten. \*
+
+<sup>2</sup> Stationäre Einrichtungen für erwachsene Menschen in familiären oder sozialen Notlagen sind Einrichtungen, die vier oder mehr Personen Unterkunft, Verpflegung und Betreuung anbieten. \*
+
+###### § 4a \* Einrichtungen mit ambulanten Angeboten zur Unterstützung des selbständigen Wohnens
+
+<sup>1</sup> Einrichtungen mit ambulanten Angeboten zur Unterstützung des selbständigen Wohnens unterstützen und begleiten erwachsene Menschen mit Behinderungen, die selbstbestimmt in einer selbständigen Wohnform leben und die \*
+
+- a) \* in der Regel einen Invaliditätsgrad von mindestens 40 % aufweisen, und
+- b) \* die Voraussetzungen für den Bezug eines Assistenzbeitrags gemäss Art. 42<sup>quater</sup> IVG nicht erfüllen oder nicht in der Lage sind, die Arbeitgeberfunktion gegenüber der Assistenzperson wahrzunehmen.
+
+<sup>2</sup> Als selbständige Wohnformen gelten Wohnverhältnisse, welche die Voraussetzungen gemäss Art. 35<sup>ter</sup> Abs. 4 der Verordnung über die Invalidenversicherung (IVV) vom 17. Januar 1961[^8] erfüllen.
+
+<sup>3</sup> Die Angebote umfassen auch die Vorbereitung auf ein selbstbestimmtes Leben in einer selbständigen Wohnform.
+
+###### § 5 Werk- und Tagesstätten \*
+
+<sup>1</sup> Werk- und Tagesstätten bieten betreute Arbeit und Tagesstruktur sowie Verpflegung für vier oder mehr erwachsene Menschen mit Behinderungen an. Sie können ertragsorientiert sein. \*
+
+<sup>2</sup> Die betreuten Beschäftigten haben geregelte Arbeitszeiten und Anspruch auf eine angemessene Entschädigung unter Berücksichtigung ihrer Leistung. \*
+
+<sup>3</sup> Zum Leistungsangebot gehören Beschäftigungsangebote, geschützte Arbeitsplätze in eigenen Werkstattabteilungen oder von der Werk- und Tagesstätte betreute Arbeitsplätze im ersten Arbeitsmarkt. \*
+
+###### § 6 \* …
+
+###### § 7 \* …
+
+###### § 7a \* Einrichtungen mit ambulanten Angeboten zur Begleitung im ersten Arbeitsmarkt
+
+<sup>1</sup> Einrichtungen mit ambulanten Angeboten zur Begleitung im ersten Arbeitsmarkt beraten, unterstützen und begleiten erwachsene Menschen mit Behinderungen, die in der Regel einen Invaliditätsgrad von mindestens 70 % aufweisen müssen, sowie deren Arbeitgebende an inner- oder ausserkantonalen Arbeitsplätzen. Die begleitenden Leistungen können gegen Entschädigung teilweise an die Arbeitgebenden delegiert werden. \*
+
+<sup>2</sup> Die Angebote umfassen auch die Prüfung des beruflichen Potenzials und die Unterstützung bei der Suche einer geeigneten Arbeitsstelle.
+
+###### § 8 Erwachsene Menschen mit Behinderungen
+
+<sup>1</sup> Erwachsene Menschen mit Behinderungen sind \*
+
+- a) \* volljährige Personen, die gemäss Art. 8 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^9] sowie Art. 4 und 5 IVG als invalid gelten,
+- b) \* Personen im AHV-Alter, die bereits beim Erreichen desselben gemäss Litera a als invalid galten.
+
+###### § 9 Jugendliche \*
+
+<sup>1</sup> Jugendliche, die gemäss § 8 Abs. 1 lit. a als invalid gelten und die Schulpflicht erfüllt haben, können ebenfalls von Einrichtungen für erwachsene Menschen mit Behinderungen aufgenommen werden beziehungsweise Leistungen beziehen. \*
+
+## 1.3. Zuständigkeit
+
+###### § 10 Zuständiges Departement
+
+<sup>1</sup> Das Departement Bildung, Kultur und Sport (BKS) ist das zuständige Departement gemäss Betreuungsgesetz sowie die zuständige Behörde für die Einrichtungen der Heimpflege gemäss § 18 Abs. 1 lit. a EG ZGB. \*
+
+# 2. Betriebsbewilligung, Anerkennung und Aufsicht
+
+## 2.1. Einrichtungen mit Betriebsbewilligung
+
+###### § 11 Bewilligungsvoraussetzungen
+
+<sup>1</sup> Die fachkundige Leitung gemäss § 5 Abs. 1 lit. a BeG gilt als sichergestellt, wenn die für die Leitung der Einrichtung vorgesehenen Personen dazu fachlich qualifiziert sind sowie nach Persönlichkeit und Gesundheit als geeignet erscheinen. \*
+
+<sup>2</sup> Bestand und Ausbildung der Mitarbeitenden müssen dergestalt sein, dass die fachlich angemessene, dem jeweiligen Zweck entsprechende Leistungserbringung gewährleistet ist. \*
+
+<sup>3</sup> Raumangebot, Raumanordnung, Ausstattung, Sicherheitseinrichtungen und die Umgebung der Einrichtung haben den besonderen Bedürfnissen der aufzunehmenden Menschen zu entsprechen.
+
+## 2.2. Einrichtungen mit Anerkennung
+
+###### § 12 Betriebsführung
+
+<sup>1</sup> Die Betriebsführung erfolgt nach betriebswirtschaftlichen Grundsätzen unter Beizug anerkannter Methoden.
+
+<sup>2</sup> Die erforderlichen Ausbildungen und fachlichen Voraussetzungen der Mitarbeitenden sind abhängig vom konkreten Leistungsangebot der anerkannten Einrichtung und den besonderen Betreuungsbedürfnissen der unterstützten oder betreuten Menschen. Sie orientieren sich an interkantonalen Standards und werden in den Leistungsverträgen festgelegt. \*
+
+<sup>3</sup> Das quantitative Verhältnis zwischen Mitarbeitenden und unterstützten oder betreuten Menschen muss eine qualitativ gute Leistungserbringung ermöglichen. In den Leistungsverträgen werden entsprechende Vorgaben festgehalten. \*
+
+###### § 13 Trägerschaft
+
+<sup>1</sup> Die Unabhängigkeit der Trägerschaft von der operativen Ebene der anerkannten Einrichtung gilt als gewährleistet, wenn die Mitglieder des geschäftsführenden Organs der Trägerschaft und die Geschäftsleitung der anerkannten Einrichtung nicht persönlich verbunden sind. \*
+
+<sup>2</sup> Das geschäftsführende Organ der Trägerschaft muss sich aus mindestens fünf Mitgliedern zusammensetzen, die nicht persönlich verbunden sind.
+
+<sup>3</sup> Persönliche Verbundenheit besteht unter Ehegatten, Partnern und Partnerinnen, die in eingetragener Partnerschaft oder in stabiler eheähnlicher Beziehung leben, sowie unter Verwandten und Verschwägerten bis und mit dem zweiten Grade.
+
+<sup>4</sup> Mitarbeitende der anerkannten Einrichtung und von ihr Beauftragte dürfen der Trägerschaft nicht angehören. \*
+
+###### § 14 Organisation
+
+<sup>1</sup> Die anerkannten Einrichtungen erstellen ein Strategie-, ein Leistungs- und ein Strukturkonzept. Diese bilden integralen Bestandteil des Rahmenvertrags. \*
+
+<sup>2</sup> Die privatrechtlichen Trägerschaften von anerkannten Einrichtungen sind im Handelsregister einzutragen. \*
+
+###### § 15 Strategiekonzept \*
+
+<sup>1</sup> Das Strategiekonzept beschreibt für die aktuelle Situation und einen Zeithorizont von 8 bis 12 Jahren \*
+
+- a) das Leistungsangebot,
+- b) Ziel und Zweck des Angebots,
+- c) \* die fachlichen Grundhaltungen bezüglich Leistungserbringung,
+- d) \* die Nutzung der Infrastruktur, soweit sie für die Leistungserbringung zugunsten von unterstützten oder betreuten Menschen relevant ist.
+
+###### § 16 Leistungskonzept
+
+<sup>1</sup> Das Leistungskonzept beinhaltet
+
+- a) die Beschreibung der Leistungen,
+- b) die Adressaten der Leistungen,
+- c) das Einzugsgebiet,
+- d) \* …
+
+###### § 17 Strukturkonzept
+
+<sup>1</sup> Das Strukturkonzept beinhaltet
+
+- a) die Führungsgrundsätze,
+- b) das Organigramm,
+- c) das Funktionendiagramm,
+- d) das Qualitätssystem.
+
+<sup>2</sup> In begründeten Fällen kann das BKS anerkannte Einrichtungen von der Erstellung des Strukturkonzepts oder einzelner Bestandteile davon befreien. \*
+
+###### § 18 Qualitätsstandards \*
+
+<sup>1</sup> Im Leistungsvertrag gemäss § 19 BeG werden Qualitätsstandards sowie überprüfbare Qualitätsindikatoren in den folgenden Bereichen vereinbart: \*
+
+- a) \* Grundlagen,
+- b) \* Infrastruktur, soweit sie für die Leistungserbringung zugunsten von unterstützten oder betreuten Menschen relevant ist,
+- c) \* Leitung und Mitarbeitende,
+- d) \* unterstützte oder betreute Personen.
+
+<sup>2</sup> Die anerkannten Einrichtungen können im Leistungskonzept weitere Qualitätsstandards sowie überprüfbare Qualitätsindikatoren definieren. \*
+
+<sup>3</sup> Die anerkannten Einrichtungen sind verpflichtet, die Erfüllung der Qualitätsstandards gemäss Absatz 1 mindestens alle vier Jahre durch eine externe Auditgesellschaft überprüfen zu lassen. Der Auditbericht ist unverzüglich an das BKS weiterzuleiten. Die Durchführung des externen Audits richtet sich nach den Vorgaben des BKS. \*
+
+###### § 19 Bau und Räumlichkeiten
+
+<sup>1</sup> Bei Leistungserbringung in Räumlichkeiten der anerkannten Einrichtung haben Raumangebot, Raumanordnung, Ausstattung, Sicherheitseinrichtungen und die Umgebungsgestaltung den besonderen Bedürfnissen der unterstützten oder betreuten Menschen zu entsprechen. \*
+
+<sup>2</sup> Vor dem Kauf oder der Anmietung von Räumlichkeiten ist die Genehmigung des BKS einzuholen. Für Bauvorhaben gelten die §§ 40–46. \*
+
+###### § 20 Rechnungsführung und Jahresrechnung
+
+<sup>1</sup> Grundlage für die Rechnungsführung bildet der Kontenrahmen für soziale Einrichtungen IVSE[^10] von ARTISET[^11]. Für die Rechnungsführung und Jahresrechnung gelten folgende Grundsätze: \*
+
+- a) Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes der Vermögens- und Ertragslage,
+- b) Fortführung der Tätigkeit,
+- c) Stetigkeit in Darstellung und Bewertung,
+- d) Klarheit und Vollständigkeit,
+- e) Bruttoprinzip,
+- f) Periodengerechtigkeit,
+- g) Vorsichtsprinzip,
+- h) die Jahresrechnung umfasst Bilanz, Betriebsrechnung und Anhang sowie den Bericht der Revisionsstelle.
+
+<sup>1<sup>bis</sup></sup> … \*
+
+<sup>2</sup> Bei anerkannten Einrichtungen mit kommunaler oder interkommunaler öffentlich-rechtlicher Trägerschaft erfolgt die Rechnungslegung entweder nach den Vorgaben des kantonalen Finanzrechts für Gemeinden sowie dem Handbuch des Rechnungswesens der Gemeinden oder nach dem Rechnungslegungsstandard der Fachempfehlung 21 der Stiftung für Fachempfehlungen zur Rechnungslegung (Swiss GAAP FER 21). \*
+
+<sup>2<sup>bis</sup></sup> Bei anerkannten Einrichtungen mit privatrechtlicher Trägerschaft erfolgt die Rechnungslegung obligatorisch nach dem Rechnungslegungsstandard Swiss GAAP FER 21, wenn die maximale jährliche Leistungsabgeltung in zwei aufeinander folgenden Jahren 10 Millionen Franken übersteigt. \*
+
+<sup>3</sup> Anerkannte Einrichtungen führen eine Kostenrechnung nach den Vorgaben des BKS. \*
+
+## 2.3. Gemeinsame Bestimmungen
+
+###### § 21 Gesuche, Angaben und Unterlagen
+
+<sup>1</sup> Betriebsbewilligungs- und Anerkennungsgesuche sind dem BKS schriftlich einzureichen und müssen folgende Angaben und Unterlagen enthalten: \*
+
+- a)
+  -  bei Betriebsbewilligungsgesuchen: Betriebskonzept mit Angaben über Art und Umfang der aufzunehmenden Personengruppen, das Betreuungs- und Pflegeangebot sowie die Organisations- und Führungsstruktur,
+  -  bei Anerkennungsgesuchen: Strategie-, Leistungs- und Strukturkonzept sowie Handelsregisterauszug bei privatrechtlichen Trägerschaften,
+- b) \*
+  -  bei privatrechtlichen Trägerschaften: Statuten oder Stiftungsurkunden sowie die Personalien der Mitglieder des geschäftsführenden Trägerschaftsorgans,
+  -  bei kommunalen oder interkommunalen öffentlich-rechtlichen Trägerschaften: Anstaltsordnung oder Satzungen, massgebliche Reglemente sowie die Personalien der Mitglieder des geschäftsführenden Trägerschaftsorgans,
+- c) \* Personalien, Qualifikation und aktuellen Strafregisterauszug der Leiterin oder des Leiters der Einrichtung,
+- d) Stellenplan,
+- e) \* …
+- f) \* …
+- g) \* aktuelles Budget und Finanzplan für die nächsten drei Jahre.
+- h) \* …
+
+<sup>2</sup> Das BKS kann von der Trägerschaft und der Leitung zusätzliche Unterlagen einfordern. \*
+
+<sup>3</sup> Bei Gesuchen, die diesen Anforderungen nicht genügen, ist eine angemessene Nachfrist zur Verbesserung anzusetzen unter Androhung des Nichteintretens.
+
+###### § 22 \* …
+
+###### § 23 Gesuche von Sonderschulen und Einrichtungen mit Angeboten der Sonderschulung mit privatrechtlicher Trägerschaft \*
+
+<sup>1</sup> Betriebsbewilligungsgesuche von Sonderschulen mit privatrechtlicher Trägerschaft müssen zusätzlich zu § 21 Angaben zu den nach der Volksschulgesetzgebung für die Privatschulen geltenden Bewilligungsvoraussetzungen enthalten. \*
+
+<sup>2</sup> Anerkennungsgesuche von Sonderschulen und Einrichtungen mit Angeboten der Sonderschulung gemäss § 1 Abs. 1 lit. c und d mit privatrechtlicher Trägerschaft müssen zusätzlich zu § 21 Angaben zur Ausgestaltung der Anstellungsverhältnisse und Entlöhnung ihrer Lehrpersonen und Sprachheilfachpersonen enthalten. \*
+
+###### § 24 Änderung der Verhältnisse
+
+<sup>1</sup> Wesentliche Änderungen der Organisation oder der Tätigkeit sind
+
+- a) Änderungen der Statuten oder der Stiftungsurkunde,
+- b) Wechsel der leitenden Person der Einrichtung oder des Präsidiums der Trägerschaft,
+- c) Standortwechsel der Einrichtung und massgebliche Änderungen bei den Räumlichkeiten,
+- d) \* Änderungen des Strategie-, des Leistungs- und des Strukturkonzepts bei den anerkannten Einrichtungen beziehungsweise des Betriebskonzepts bei den Einrichtungen mit Betriebsbewilligung.
+
+###### § 25 Aufsicht
+
+<sup>1</sup> Das BKS überprüft die Einrichtungen mit Betriebsbewilligung auf der Grundlage einer jährlichen standardisierten Berichterstattung auf die Einhaltung der Betriebsbewilligungsvoraussetzungen. Mindestens alle vier Jahre findet eine Überprüfung vor Ort statt. \*
+
+<sup>2</sup> Bei den anerkannten Einrichtungen wird die Einhaltung der Anerkennungsvoraussetzungen im Rahmen der Leistungsüberprüfung gemäss § 38 überprüft.
+
+<sup>3</sup> Bei erheblichen Hinweisen auf eine mangelhafte Leistungserbringung oder bei Verdacht auf erhebliche Qualitätsdefizite kann das BKS ein externes Audit anordnen. Die Kosten trägt das BKS. \*
+
+###### § 26 \* …
+
+# 3. … \*
+
+###### § 27 \* …
+
+###### § 28 \* …
+
+###### § 29 \* …
+
+###### § 30 \* …
+
+###### § 31 \* …
+
+###### § 32 \* …
+
+# 3<sup>bis</sup>. Abklärungsstelle \*
+
+###### § 32a \* Zuständigkeit
+
+<sup>1</sup> Die Abklärungsstelle ist zuständig für die Bemessung des individuellen Unterstützungs- oder Betreuungsbedarfs von Menschen mit Behinderungen, die ambulante Leistungen von anerkannten Einrichtungen gemäss den §§ 4a und 7a beziehen. \*
+
+<sup>2</sup> Für den Bezug von ambulanten Leistungen ist eine vorgängige Abklärung durch die Abklärungsstelle erforderlich. Bei zeitlicher Dringlichkeit kann der Leistungsbezug mit Einverständnis der Abklärungsstelle bereits vor der Abklärung beginnen.
+
+###### § 32b \* Verfahren und Ergebnis der Abklärung
+
+<sup>1</sup> Der individuelle Unterstützungs- oder Betreuungsbedarf wird mit dem Instrument des Individuellen Hilfeplans (IHP) ermittelt. Der IHP basiert in der Regel auf einer Selbsteinschätzung der gesuchstellenden Person und wird durch eine Fremdeinschätzung aus ihrem persönlichen Umfeld ergänzt.
+
+<sup>2</sup> Das Ergebnis der Abklärung begründet keinen Rechtsanspruch auf einen Leistungsbezug.
+
+###### § 32c \* Überprüfung
+
+<sup>1</sup> Der individuelle Unterstützungs- oder Betreuungsbedarf wird in der Regel alle drei Jahre überprüft.
+
+<sup>2</sup> Die leistungsbeziehende Person oder ihre gesetzliche Vertretung kann eine Überprüfung verlangen, wenn sie eine wesentliche Veränderung der tatsächlichen Verhältnisse glaubhaft machen kann.
+
+# 4. Planung und Steuerung
+
+## 4.1. Leistungsverträge \*
+
+###### § 33 Grundsatz und Form der Leistungsabgeltung
+
+<sup>1</sup> Die Leistungsabgeltung bezieht sich auf diejenigen Leistungen, die im Leistungsvertrag zwischen dem Kanton und den anerkannten Einrichtungen festgehalten sind. \*
+
+<sup>2</sup> Die Leistungsabgeltung erfolgt mit Fall-, Tages- oder Monatspauschalen oder einer Pauschale pro Stunde der Leistungserbringung. \*
+
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+
+<sup>2<sup>bis</sup></sup> Die Leistungsabgeltung von anerkannten Werk- und Tagesstätten sowie anerkannten stationären Einrichtungen für erwachsene Menschen mit Behinderungen erfolgt mit Tages- oder Monatspauschalen, die nach dem individuellen Betreuungsbedarf abgestuft werden. Der individuelle Betreuungsbedarf wird mit dem Instrument "Individueller Betreuungsbedarf (IBB) der SODK Ost+ZH"[^12] erhoben. \*
+
+<sup>3</sup> Im Rahmenvertrag können abweichende Leistungsabgeltungen vereinbart werden, wenn dies aufgrund besonderer Umstände als sachgerecht erscheint. \*
+
+<sup>4</sup> … \*
+
+###### § 34 \* Berechnung der Leistungsabgeltung
+
+<sup>1</sup> Die Leistungsabgeltung orientiert sich an kantonalen Durchschnittswerten und deckt die für die Leistungserbringung erforderlichen Personal- und Sachkosten abzüglich der anrechenbaren Erträge sowie der Betriebsbeiträge des Bundes. \*
+
+<sup>2</sup> Die Leistungsabgeltung der Aufwendungen für immobile Sachanlagen, inklusive Instandsetzungs- und Instandhaltungskosten, sowie Aufwendungen zur Miete von immobilen Sachanlagen richten sich nach den sachlich erforderlichen Kosten und den Vorgaben gemäss den §§ 35, 43 und 46. \*
+
+###### § 35 Anrechenbare Aufwendungen
+
+<sup>1</sup> Die anrechenbaren Aufwendungen entsprechen grundsätzlich den Kontenklassen drei und vier des Kontenrahmens für soziale Einrichtungen IVSE von ARTISET. \*
+
+<sup>1<sup>bis</sup></sup> Auf ausstehende Forderungen kann höchstens ein Delkredere von 5 %, auf solche gegenüber dem Kanton kein Delkredere vorgenommen werden. \*
+
+<sup>1<sup>ter</sup></sup> Debitorenverluste können nur bei Vorliegen von Verlustscheinen geltend gemacht werden. Das BKS kann Ausnahmen bewilligen. \*
+
+<sup>1<sup>quater</sup></sup> Folgende Aufwendungen können nur mit Genehmigung des BKS geltend gemacht werden: \*
+
+- a) Kauf- und Mietkosten von immobilen Sachanlagen,
+- b) Fremdkapitalkosten von immobilen Sachanlagen.
+
+<sup>1<sup>quinquies</sup></sup> Der Beitrag an die Instandhaltung der immobilen Sachanlagen zu Gunsten des Instandhaltungsfonds gemäss § 39a berechnet sich nach einem vom BKS vorgegebenen Immobilienbewirtschaftungssystem. \*
+
+<sup>2</sup> Abschreibungen sind nach betriebswirtschaftlichen Grundsätzen linear vom Anschaffungswert vorzunehmen. Es gelten folgende maximalen Abschreibungssätze:
+
+- a) \* 3 % auf immobilen Sachanlagen,
+- b) \* 20 % auf Mobilien, Maschinen und Fahrzeugen,
+- c) 33 ⅓ % auf Informatik- und Kommunikationssystemen.
+
+<sup>2<sup>bis</sup></sup> Das BKS kann in begründeten Fällen Ausnahmen vom maximalen Abschreibungssatz gemäss Absatz 2 lit. a bewilligen. \*
+
+<sup>3</sup> Objekte mit einem Anschaffungswert von Fr. 3'000.– oder mehr sowie immobile Sachanlagen und Instandsetzungen mit einem Anschaffungswert von Fr. 50'000.– oder mehr sind zu aktivieren. Bei Anschaffungen von mehreren gleichen Objekten ist der gesamte Anschaffungswert für die Aktivierung massgebend. \*
+
+<sup>4</sup> … \*
+
+<sup>5</sup> Nicht als anrechenbare Aufwendungen gelten
+
+- a) \* Abschreibungen auf bebautem und unbebautem Land,
+- b) individuelle Nebenkosten der Betreuten insbesondere für Kleider, Taschengeld, individuelle Freizeitaktivitäten ausserhalb der Einrichtung, externe Therapien, ärztliche und zahnärztliche Behandlungen sowie individuelle Medikamente,
+- c) \* Kosten für Schülertransporte.
+
+<sup>6</sup> … \*
+
+###### § 36 Anrechenbare Erträge
+
+<sup>1</sup> Als anrechenbare Erträge gelten
+
+- a) \* Erträge aus Dienstleistungen, Handel und Produktion,
+- b) \* Erträge aus Nebenbetrieben,
+- c) Miet- und Kapitalzinsertrag,
+- d) \* Erträge aus Leistungen an Mitarbeitende und Dritte,
+- e) \* Erträge aus übrigen Dienstleistungen für Betreute,
+- f) \* individuelle Beiträge wie Einzelbeiträge der Sozialversicherungen für medizinisch-therapeutische Massnahmen an Leistungen, die in der Kostenrechnung nicht separat erfasst und nicht verrechnet werden, im Aufwand jedoch enthalten sind,
+- g) \* Beiträge der Sozialversicherungen an die Finanzierung des Aufenthalts in einer Einrichtung zu Ausbildungszwecken.
+
+###### § 36a \* Spenden
+
+<sup>1</sup> Die Verbuchung von Spendengeldern erfolgt nach den jeweils aktuellen IVSE-Richtlinien zur Leistungsabgeltung und zur Kostenrechnung[^13]. \*
+
+<sup>2</sup> Spendengelder ohne einschränkende Zweckbestimmung können unter Berücksichtigung der Grundsätze gemäss § 20 einbezogen werden \*
+
+- a) \* zur Kostentragung von Vorhaben der anerkannten Einrichtungen,
+- b) \* zur Deckung eines Negativsaldos des Rücklagenfonds gemäss § 39.
+
+<sup>3</sup> Das BKS legt nach Anhörung der anerkannten Einrichtung fest, ob beziehungsweise in welchem Umfang ein Einbezug von Spendengeldern gemäss Absatz 2 lit. a stattfindet. \*
+
+###### § 37 Rechnungsstellung und Abzüge
+
+<sup>1</sup> Die anerkannten Einrichtungen stellen dem BKS monatlich eine Sammelrechnung für die von ihnen unterstützten oder betreuten Menschen zu. Im Leistungsvertrag kann eine andere Rechnungsperiode vereinbart werden. \*
+
+<sup>2</sup> Von der vereinbarten Leistungsabgeltung abgezogen werden: \*
+
+- a) \* Individuelle Leistungen wie Einzelbeiträge der Sozialversicherungen, die nicht als anrechenbarer Ertrag gemäss § 36 Abs. 1 lit. f gelten,
+- b) \* Beiträge der Gemeinden gemäss den §§ 25, 27 Abs. 3, 29a Abs. 4 und 30 Abs. 3 und 4 BeG,
+- c) \* Beiträge und allfällige Hilflosenentschädigungen der Sozialversicherungen sowie Zuschläge der Invalidenversicherung (IV) von Eltern und erwachsenen Menschen gemäss den §§ 27, 29a, 29b und 30 BeG.
+
+<sup>3</sup> Bei anerkannten Sonderschulen mit kommunaler oder interkommunaler öffentlich-rechtlicher Trägerschaft wird zusätzlich der Personalaufwand für die durch den Kanton besoldeten Lehrpersonen in Abzug gebracht. \*
+
+<sup>4</sup> … \*
+
+<sup>5</sup> Von den anerkannten Einrichtungen nicht eingeforderte Betriebsbeiträge des Bundes sowie Beiträge gemäss Absatz 2 sind von den Einrichtungen selber zu bezahlen. \*
+
+###### § 38 Leistungsüberprüfung
+
+<sup>1</sup> Die Erfüllung des Leistungsvertrags wird jährlich durch die anerkannte Einrichtung und das BKS überprüft. Grundlage für die Leistungsüberprüfung durch das BKS bilden folgende Unterlagen der anerkannten Einrichtung: \*
+
+- a) \* standardisierter Bericht zur quantitativen und qualitativen Leistungserbringung,
+- b) \* …
+- c) Bericht über aktuelle Entwicklungen,
+- d) \* …
+- e) \* geprüfte Betriebsabrechnung und geprüfte Jahresrechnung beziehungsweise Gemeinderechnung sowie Revisionsstellenbericht.
+
+<sup>2</sup> Das BKS kann in der anerkannten Einrichtung insbesondere die Betriebsabrechnung inklusive deren Basisdaten prüfen. Es teilt der anerkannten Einrichtung die Resultate seiner Überprüfung mit. Diese werden bei Bedarf gemeinsam besprochen. \*
+
+<sup>3</sup> Die Resultate der Überprüfung beziehungsweise das Ergebnis der Besprechung bilden die Grundlage für die Festlegung von Menge und Leistungsabgeltung im nächsten Leistungsvertrag sowie für allfällige Anpassungen bei den Entwicklungsschwerpunkten. \*
+
+<sup>4</sup> Die anerkannten Einrichtungen können vom BKS verpflichtet werden, die Revision auf weitere von der Betreuungsgesetzgebung oder dem Leistungsvertrag vorgeschriebene Elemente auszuweiten. \*
+
+###### § 39 Rücklagenfonds \*
+
+<sup>1</sup> Die anerkannten Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge einem Rücklagenfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen. \*
+
+<sup>2</sup> Der Saldo des Rücklagenfonds darf folgende Maximalbeträge nicht überschreiten: \*
+
+- a) \* Anerkannte Einrichtungen mit einer jährlichen Leistungsabgeltung von weniger als 1 Million Franken: 40 % der jährlichen Leistungsabgeltung,
+- b) \* Anerkannte Einrichtungen mit einer jährlichen Leistungsabgeltung zwischen 1 Million und 3 Millionen Franken: 30 % der jährlichen Leistungsabgeltung,
+- c) \* Anerkannte Einrichtungen mit einer jährlichen Leistungsabgeltung von mehr als 3 Millionen Franken: 20 % der jährlichen Leistungsabgeltung.
+
+<sup>2<sup>bis</sup></sup> Ein über den Maximalbetrag gemäss Absatz 2 hinausgehender Betrag ist dem BKS zu erstatten. \*
+
+<sup>3</sup> Der Rücklagenfonds dient dem Ausgleich von Schwankungen im Betriebsergebnis und zur Deckung von Rückstellungsrisiken. \*
+
+<sup>4</sup> Ausserdem kann das zuständige Organ der Trägerschaft dem Rücklagenfonds, unter Berücksichtigung der Grundsätze gemäss § 20 und wenn kein Negativsaldo besteht, pro Jahr bis 30 % des zugewiesenen Überschusses des Vorjahres entnehmen und für Angebote oder Vorhaben im Rahmen des Vertragszwecks verwenden. Für darüber hinausgehende Entnahmen ist die Zustimmung des BKS erforderlich. \*
+
+<sup>4<sup>bis</sup></sup> Besteht beim Rücklagenfonds am Ende des Rechnungsjahrs ein Negativsaldo, der 20 % der jährlichen Leistungsabgeltung überschreitet, sind die notwendigen Sanierungsmassnahmen im Leistungsvertrag zu vereinbaren. Kommt keine Einigung zustande, werden sie vom BKS angeordnet. \*
+
+<sup>4<sup>ter</sup></sup> Ein Negativsaldo des Rücklagenfonds wird bei Wegfall der Anerkennung vom BKS weder übernommen noch durch Zahlung ausgeglichen. \*
+
+<sup>5</sup> … \*
+
+<sup>6</sup> … \*
+
+###### § 39a \* Instandhaltungsfonds
+
+<sup>1</sup> Die anerkannten Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge der Instandhaltungsfinanzierung der immobilen Sachanlagen einem Instandhaltungsfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen. \*
+
+<sup>2</sup> Der Saldo des Instandhaltungsfonds darf den Betrag von höchstens 200 % der jährlich für die Instandhaltung vorgesehenen Kosten nicht überschreiten. Ein darüber hinausgehender Betrag ist dem BKS zu erstatten. \*
+
+<sup>3</sup> Der Instandhaltungsfonds dient dem Ausgleich von Schwankungen der Instandhaltungsfinanzierung.
+
+<sup>4</sup> Die Verwendung der Fondsmittel richtet sich nach den Richtlinien des BKS. \*
+
+## 4.2. Bauvorhaben der anerkannten Einrichtungen
+
+###### § 40 Definition
+
+<sup>1</sup> Genehmigungspflichtige Bauvorhaben von anerkannten Einrichtungen sind Neu-, Um- und Erweiterungsbauten sowie Instandsetzungen gemäss der Norm SIA 469 «Erhaltung von Bauwerken» des Schweizerischen Ingenieur- und Architektenvereins (SIA)[^14]. \*
+
+###### § 41 Phasen des Genehmigungsverfahrens
+
+<sup>1</sup> Das Genehmigungsverfahren eines Bauvorhabens umfasst folgende Phasen:
+
+- a) \* Anmeldung des Bauvorhabens mit Bedarfsnachweis und Raumprogramm sowie betrieblichen und finanziellen Auswirkungen,
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* Bauprojekt,
+- f) \* Bauabrechnung.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Das BKS kann in begründeten Fällen das Genehmigungsverfahren verkürzen. \*
+
+###### § 42 Ablauf des Genehmigungsverfahrens
+
+<sup>1</sup> Das Genehmigungsverfahren richtet sich im Einzelnen nach den Richtlinien des BKS für Bauvorhaben anerkannter Einrichtungen. Für das Raumprogramm ist das Richtraumprogramm des BKS massgebend. \*
+
+<sup>2</sup> Das BKS überprüft die ihm eingereichten Angaben und Unterlagen und entscheidet über die Genehmigung der einzelnen Phasen. \*
+
+<sup>3</sup> Die Genehmigung eines Bauprojekts setzt voraus, dass die dazu erforderlichen Mittel im kantonalen Aufgaben- und Finanzplan eingestellt worden sind. \*
+
+###### § 43 \* Anrechenbare Anlagekosten
+
+<sup>1</sup> Mit der Genehmigung des angemeldeten Bauvorhabens legt das BKS einen Kostenrahmen für die anrechenbaren Anlagekosten fest. Die definitiv anrechenbaren Anlagekosten und der Einbezug von Spendengeldern gemäss § 36a werden mit der Genehmigung des Bauprojekts festgelegt. \*
+
+<sup>2</sup> Wird bei Projektänderungen vorgängig keine Genehmigung eingeholt oder wird sie abgelehnt, kann das BKS die anrechenbaren Anlagekosten kürzen. \*
+
+###### § 43a \* Eigenmittel und Fremdnutzung
+
+<sup>1</sup> Wenn die Trägerschaft ein Bauvorhaben über die festgelegten anrechenbaren Anlagekosten hinaus mit Eigenmitteln oder mit einer Fremdnutzung realisieren will, hat sie aufzuzeigen, wie sie die Refinanzierung dieser Kosten sicherstellt. Zeigen diese Darlegungen nach betriebswirtschaftlichen Grundsätzen keine genügende Refinanzierung auf, kann das BKS die Genehmigung des Bauvorhabens verweigern. \*
+
+###### § 44 Planung und Ausführung
+
+<sup>1</sup> Die Vergabe der Planungs- und Ausführungsarbeiten sowie die Auswahl des Investors oder der Investorin bei Bauvorhaben mit Investoren erfolgt nach den Bestimmungen des Submissionsdekrets. \*
+
+<sup>2</sup> Mit der Bauausführung darf erst nach der Genehmigung des Bauprojekts begonnen werden.
+
+<sup>3</sup> Änderungen des Projekts während der Bauausführung müssen vor Beginn der betreffenden Arbeiten genehmigt werden.
+
+###### § 45 Bauabrechnung
+
+<sup>1</sup> Die Bauabrechnung ist in der Regel 12 Monate nach Bauvollendung dem BKS einzureichen. Nicht anrechenbare Kosten sowie Mehr- oder Minderkosten infolge Teuerung oder Änderungen des Projekts während der Bauausführung sind gesondert auszuweisen. \*
+
+###### § 46 Bauvorhaben mit Investoren
+
+<sup>1</sup> Bei Bauvorhaben, welche die Trägerschaft mit einer Investorin oder einem Investor realisiert, muss das Raumprogramm vom BKS nach Massgabe seines Richtraumprogramms genehmigt werden. Gleichzeitig mit der Genehmigung des Raumprogramms werden die maximal anrechenbaren Mietkosten festgelegt. \*
+
+## 4.3. … \*
+
+###### § 47 \*
+
+###### § 48 \*
+
+# 5. Finanzierung und Kostenverteilung
+
+## 5.1. Bewilligungsvoraussetzungen für Leistungen ausserkantonaler Einrichtungen
+
+###### § 49 Sonderschulen, stationäre Kinder- und Jugendeinrichtungen
+
+<sup>1</sup> Leistungen ausserkantonaler Sonderschulen und stationärer Kinder- und Jugendeinrichtungen werden bewilligt, wenn \*
+
+- a) \* ein begründetes Gesuch der zuständigen Behörde gemäss § 32 Abs. 1 und 3 BeG mit einem Bericht einer vom BKS zugelassenen Fachstelle vorliegt,
+- b) im Kanton Aargau kein geeigneter Platz in einer anerkannten Einrichtung zur Verfügung steht und
+- c) \* die ausserkantonale Einrichtung die Kriterien der §§ 2 Abs. 1 beziehungsweise 3 Abs. 1 erfüllt und vom Standortkanton der IVSE unterstellt worden ist.
+
+<sup>2</sup> Auf die Erfüllung der Voraussetzung gemäss Absatz 1 lit. b kann aus wichtigen Gründen verzichtet werden.
+
+<sup>3</sup> Leistungen werden nicht bewilligt, wenn das Preis-/Leistungsverhältnis im Vergleich mit gleichartigen Einrichtungen ungenügend ist und eine andere der IVSE unterstellte Einrichtung mit einem wesentlich besseren Preis-/Leistungsverhältnis zur Verfügung steht, welche den Bedürfnissen der betreffenden Person ebenfalls in angemessener Weise entspricht und bezüglich Standort zumutbar ist. \*
+
+###### § 49a \* Kosten für Schülertransporte
+
+<sup>1</sup> Das BKS entscheidet über die notwendigen Transportkosten für den Besuch ausserkantonaler Sonderschulen. \*
+
+<sup>2</sup> Notwendige Transportkosten meint die kostengünstigste Variante für Fahrten der Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Schule und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 70 Rappen (Personenwagen) oder die Auslagen einer kostengünstigen Variante für Taxifahrten vergütet. \*
+
+<sup>3</sup> Sofern der Schülertransport nicht durch die ausserkantonale Sonderschule durchgeführt wird und diese dem BKS die Transportkosten nicht direkt in Rechnung stellt, hat die gesetzliche Vertretung des Kindes oder des Jugendlichen dem BKS ein Gesuch um Übernahme der Transportkosten einzureichen. \*
+
+###### § 50 Einrichtungen für erwachsene Menschen mit Behinderungen
+
+<sup>1</sup> Leistungen ausserkantonaler stationärer Einrichtungen sowie Werk- und Tagesstätten für erwachsene Menschen mit Behinderungen werden bewilligt, wenn \*
+
+- a) \* ein begründetes Gesuch der Person mit Behinderung beziehungsweise ihrer gesetzlichen Vertretung und bei fürsorgerischer Unterbringung ein Antrag der zuständigen Behörde vorliegt,
+- b) \* für den Aufenthalt in einer stationären Einrichtung eine Kopie der Anmeldung bei der SVA Aargau um Berechnung der individuellen Beiträge oder eine schriftliche Bestätigung der Person mit Behinderung beziehungsweise deren gesetzlichen Vertretung, dass die Beiträge gemäss § 56a Abs. 2 selber bezahlt werden (Selbstzahlerbestätigung), vorliegt und
+- c) \* die ausserkantonale Einrichtung die entsprechenden Kriterien der §§ 4 oder 5 erfüllt und vom Standortkanton der IVSE unterstellt worden ist.
+
+<sup>2</sup> Leistungen werden nicht bewilligt, wenn das Preis-/Leistungsverhältnis im Vergleich mit gleichartigen Einrichtungen ungenügend ist und eine andere der IVSE unterstellte Einrichtung mit einem wesentlich besseren Preis-/Leistungsverhältnis zur Verfügung steht, welche den Bedürfnissen der betreffenden Person ebenfalls in angemessener Weise entspricht und bezüglich Standort zumutbar ist. \*
+
+###### § 51 Frauenhäuser
+
+<sup>1</sup> Leistungen, die ausserkantonale Frauenhäuser für Frauen in familiären oder sozialen Notlagen mit Unterstützungswohnsitz im Kanton Aargau erbringen, werden bewilligt, wenn
+
+- a) ein Gesuch um Kostenübernahmegarantie des ausserkantonalen Frauenhauses vorliegt,
+- b) das ausserkantonale Frauenhaus Mitglied des Vereins Dachorganisation Frauenhäuser (DAO) ist,
+- c) im Kanton Aargau kein Platz in einem anerkannten Frauenhaus zur Verfügung steht oder aus Sicherheitsgründen ein ausserkantonaler Platz notwendig ist.
+
+<sup>2</sup> Das BKS informiert die Gemeinden am Unterstützungswohnsitz der Frauen und bei mitgebrachten Kindern und Jugendlichen zusätzlich deren Wohnsitzgemeinden über die bewilligten Leistungen. \*
+
+###### § 52 Gemeinsame Bestimmungen
+
+<sup>1</sup> Bewilligungen für Leistungen in ausserkantonalen Einrichtungen sind in der Regel zu befristen. Sie können mit Auflagen und Bedingungen verbunden werden.
+
+<sup>2</sup> Mit der Bewilligung leistet das BKS der ausserkantonalen Einrichtung die Kostenübernahmegarantie für die Dauer der Bewilligung. \*
+
+## 5.1<sup>bis</sup>. Andere Leistungspflichtige beim Bezug ambulanter Leistungen \*
+
+###### § 52a \* Leistungsbezug von anerkannten Einrichtungen mit ambulanten Angeboten
+
+<sup>1</sup> Beim Leistungsbezug von anerkannten Einrichtungen mit ambulanten Angeboten gemäss den §§ 1b und 4a sind die Vergütungen für Krankheits- und Behinderungskosten gemäss den §§ 12, 18 und 18<sup>bis</sup> der Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV-AG) vom 17. November 2010[^15] nicht auszuschöpfen.
+
+## 5.2. Beiträge an anerkannte Einrichtungen für Kinder, Jugendliche, junge Erwachsene und Familien \*
+
+###### § 53 Beiträge der Gemeinden
+
+<sup>1</sup> Die Gemeindebeiträge betragen für \*
+
+- a) \* anerkannte Tagessonderschulen Fr. 620.– pro Person und Kalendermonat,
+- b) \* anerkannte stationäre Sonderschulen sowie anerkannte stationäre Kinder- und Jugendeinrichtungen sowie anerkannte Dienstleistungsanbieter in der Familienpflege Fr. 1'240.– pro Person und Kalendermonat,
+- c) \* anerkannte Einrichtungen mit Angeboten der aufsuchenden Familienarbeit Fr. 930.– pro Familie und Kalendermonat.
+
+<sup>1<sup>bis</sup></sup> Der Gemeindebeitrag an anerkannte Einrichtungen gemäss Absatz 1 lit. c beträgt Fr. 310.–, wenn ein Kind derselben Familie eine anerkannte Tagessonderschule besucht. Besuchen zwei oder mehr Kinder derselben Familie eine anerkannte Tagessonderschule, wird kein Gemeindebeitrag gemäss Absatz 1 lit. c erhoben. \*
+
+<sup>1<sup>ter</sup></sup> Anerkannte Einrichtungen mit stationären oder ambulanten Angeboten zur Entlastung von Familien mit Kindern und Jugendlichen mit schweren Behinderungen erheben keinen Gemeindebeitrag. \*
+
+<sup>2</sup> Bei Ein- und Austritten während eines Kalendermonats hat die Gemeinde der anerkannten Einrichtung den ganzen Monatsbeitrag zu leisten. Vorbehalten ist Absatz 3. \*
+
+<sup>3</sup> Wechselt eine Person die anerkannte Einrichtung während des Kalendermonats, hat die Gemeinde für diesen Monat derjenigen anerkannten Einrichtung den ganzen Monatsbeitrag zu leisten, welche die Person zuvor unterstützte oder betreute. \*
+
+<sup>4</sup> Verlegt eine Person ihren Aufenthaltsort beziehungsweise ihren zivilrechtlichen Wohnsitz während eines Kalendermonats in eine andere Gemeinde oder in einen anderen Kanton, hat die bisherige Aufenthalts- beziehungsweise Wohnsitzgemeinde der anerkannten Einrichtung den ganzen Monatsbeitrag zu leisten. \*
+
+<sup>4<sup>bis</sup></sup> … \*
+
+<sup>5</sup> Begründet eine Person, die sich in einer anerkannten stationären Einrichtung aufhält oder in einer Pflegefamilie, die von einem anerkannten Dienstleistungsanbieter in der Familienpflege begleitet wird, ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung beziehungsweise der Pflegefamilie, wird kein Gemeindebeitrag erhoben. \*
+
+###### § 54 Beiträge der Eltern
+
+<sup>1</sup> Die Elternbeiträge betragen für \*
+
+- a) \* anerkannte Tagessonderschulen Fr. 10.– pro Kind und Mittag,
+- b) \* anerkannte stationäre Sonderschulen sowie anerkannte stationäre Kinder- und Jugendeinrichtungen Fr. 25.– pro Kind und Übernachtung,
+- c) \* anerkannte Dienstleistungsanbieter in der Familienpflege Fr. 25.– pro Kind und Übernachtung,
+- d) \* anerkannte Einrichtungen mit Angeboten der aufsuchenden Familienarbeit Fr. 180.– pro Familie und Kalendermonat.
+
+<sup>1<sup>bis</sup></sup> Der Elternbeitrag an anerkannte Einrichtungen gemäss Absatz 1 lit. d entfällt, wenn ein Kind derselben Familie eine anerkannte Tagessonderschule besucht. \*
+
+<sup>1<sup>ter</sup></sup> Der Elternbeitrag an anerkannte Tagessonderschulen gemäss Absatz 1 lit. a entfällt, wenn ein Elternbeitrag an eine anerkannte Einrichtung gemäss Absatz 1 lit. b oder c zu leisten ist. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Die Eltern von Kindern mit Behinderungen entrichten anerkannten Einrichtungen gemäss Absatz 1 lit. c bezogene Hilflosenentschädigungen der Sozialversicherungen sowie Zuschläge der IV anteilsmässig pro Kind und Übernachtung. \*
+
+<sup>4</sup> Anerkannte Einrichtungen mit ambulanten Angeboten zur Entlastung von Familien mit Kindern und Jugendlichen mit schweren Behinderungen erheben keinen Elternbeitrag. \*
+
+###### § 55 Beiträge bei Tagesaufenthalt in anerkannten stationären Jugendeinrichtungen \*
+
+<sup>1</sup> Für Jugendliche und junge Erwachsene in gravierenden familiären oder sozialen Problemsituationen, die sich zur Absolvierung einer beruflichen Grundbildung tagsüber in einer anerkannten stationären Jugendeinrichtung aufhalten, leisten die Wohnsitzgemeinden eine Pauschale von Fr. 620.– pro Person und Monat und die Eltern einen Beitrag von Fr. 10.– pro Mittag. \*
+
+## 5.3 Beiträge an anerkannte Einrichtungen für Erwachsene \*
+
+###### § 56 \* … \*
+
+###### § 56a \* Beiträge der erwachsenen Menschen mit Behinderungen in anerkannten stationären Einrichtungen
+
+<sup>1</sup> Erwachsene Menschen mit Behinderungen entrichten den anerkannten stationären Einrichtungen individuelle Beiträge sowie Hilflosenentschädigungen der Sozialversicherungen, die zusammen höchstens der Pauschale für die bezogene Leistung gemäss § 33 entsprechen.
+
+<sup>2</sup> Der individuelle Beitrag wird nach Massgabe der finanziellen Leistungskraft durch die SVA Aargau nach den Vorgaben gemäss § 29a Abs. 2 BeG und pro Kalendertag bemessen. Er beträgt höchstens
+
+- a) Fr. 120.– für Personen ohne Hilflosenentschädigung oder mit einer Hilflosenentschädigung leichten Grades,
+- b) Fr. 150.– für Personen mit einer Hilflosenentschädigung mittleren oder schweren Grades.
+
+<sup>3</sup> Selbstzahlende entrichten als individuellen Beitrag die Höchstbeiträge gemäss Absatz 2.
+
+<sup>4</sup> Hilflosenentschädigungen der Sozialversicherungen sind nicht an die anerkannte stationäre Einrichtung zu entrichten, wenn erwachsene Menschen mit Sinnesbehinderungen, insbesondere für ihre gesellschaftliche Teilhabe, auf zusätzliche Unterstützung oder Begleitung angewiesen sind, die nicht von der Einrichtung angeboten wird.
+
+<sup>5</sup> Der individuelle Beitrag pro Kalendertag reduziert sich um Fr. 20.–, wenn die Person an diesem Tag nicht in der anerkannten Einrichtung übernachtet. Hilflosenentschädigungen der Sozialversicherungen sind für diesen Tag nicht zu entrichten.
+
+###### § 56b \* Beiträge der erwachsenen Menschen mit Behinderungen beim Bezug ambulanter Leistungen
+
+<sup>1</sup> Erwachsene Menschen mit Behinderungen, die keinen Anspruch auf jährliche Ergänzungsleistungen der IV oder der Alters- und Hinterlassenenversicherung (AHV) haben, leisten den anerkannten Einrichtungen mit ambulanten Angeboten zur Unterstützung des selbständigen Wohnens individuelle Beiträge.
+
+<sup>2</sup> Der individuelle Beitrag wird nach Massgabe der finanziellen Leistungskraft durch die SVA Aargau nach den Vorgaben gemäss § 29b Abs. 2 BeG und pro Kalendermonat bemessen. Er darf 50 % der Leistungsabgeltung gemäss § 33 und 80 % des Beitrags gemäss § 56a Abs. 2 nicht übersteigen.
+
+<sup>3</sup> Selbstzahlende entrichten als individuellen Beitrag 50 % der Leistungsabgeltung gemäss § 33, aber höchstens 80 % des Beitrags gemäss § 56a Abs. 2.
+
+<sup>4</sup> Anerkannte Einrichtungen mit ambulanten Angeboten zur Begleitung im ersten Arbeitsmarkt erheben keine individuellen Beiträge.
+
+###### § 57 Anmeldung bei der SVA Aargau \*
+
+<sup>1</sup> Für die Anmeldung bei der SVA Aargau zur Berechnung des individuellen Beitrags ist die Person mit Behinderung beziehungsweise ihre gesetzliche Vertretung verantwortlich. Eine Anmeldung hat vor dem Eintritt in die anerkannte Einrichtung beziehungsweise vor dem Bezug einer ambulanten Leistung zu erfolgen; bei einer Notplatzierung oder bei einem Leistungsbezug gemäss § 32a Abs. 2 bis spätestens 30 Tage nach dem Eintritt beziehungsweise nach dem Beginn des Leistungsbezugs. Keine Anmeldung ist erforderlich, wenn die Person mit Behinderung der anerkannten Einrichtung die Beiträge selber entrichtet (Selbstzahlende). Bei nicht rechtzeitiger Anmeldung sind bis zur Anmeldung ebenfalls die Beiträge für Selbstzahlende zu entrichten. \*
+
+<sup>2</sup> Die SVA Aargau teilt der Person mit Behinderung beziehungsweise ihrer gesetzlichen Vertretung den individuellen Beitrag mit den Detailangaben zur Berechnung schriftlich mit. Sie stellt dem BKS eine Kopie dieses Schreibens zu. \*
+
+<sup>3</sup> Die SVA Aargau teilt der betroffenen anerkannten Einrichtung die Höhe des individuellen Beitrags und einer allfälligen Hilflosenentschädigung der Sozialversicherungen zugunsten der Person mit Behinderung mit. \*
+
+###### § 58 Leistungsvertrag mit der SVA Aargau \*
+
+<sup>1</sup> Das BKS regelt die Zusammenarbeit mit der SVA Aargau sowie die Abgeltung deren Dienstleistungen für das BKS durch Leistungsvertrag. \*
+
+###### § 58a \* Änderung der persönlichen oder finanziellen Verhältnisse
+
+<sup>1</sup> Die erwachsenen Menschen mit Behinderungen beziehungsweise deren gesetzliche Vertretungen sind verpflichtet, jede Änderung der persönlichen Verhältnisse sowie wesentliche Änderungen der finanziellen Verhältnisse umgehend der SVA Aargau zu melden.
+
+<sup>2</sup> Die anerkannten stationären Einrichtungen und die anerkannten Einrichtungen mit ambulanten Angeboten zur Unterstützung des selbständigen Wohnens sind verpflichtet, die erwachsenen Menschen mit Behinderungen beziehungsweise deren gesetzliche Vertretungen einmal jährlich schriftlich auf ihre Meldepflicht gemäss Absatz 1 hinzuweisen.
+
+<sup>3</sup> Die SVA Aargau ist verpflichtet, eine neue Festlegung der Beiträge gemäss den §§ 56a und 56b vorzunehmen, wenn sie sozialversicherungsrechtliche Leistungsansprüche des erwachsenen Menschen mit Behinderungen neu festlegt oder davon Kenntnis erhält. Für das weitere Verfahren gilt § 57 Abs. 2 und 3.
+
+###### § 59 \* …
+
+# 6. Weitere Bestimmungen
+
+###### § 60 Verwendung des Vermögens beim Wegfall der Anerkennung
+
+<sup>1</sup> Das Vermögen, welches die Trägerschaft einer anerkannten Einrichtung dem Kanton beim Wegfall der Anerkennung zu erstatten hat, umfasst bei Auflösung der Trägerschaft den Verkaufs- und Liquidationserlös und in den übrigen Fällen den tatsächlichen Wert der anerkannten Einrichtung. Davon in Abzug gebracht werden \*
+
+- a) allfällige Rückerstattungsforderungen des Bundes und der IV,
+- b) \* Vermögen, welches die anerkannte Einrichtung nicht mit Geldern von Bund, IV, Kanton und Gemeinden gebildet hat.
+
+<sup>2</sup> Die Erstattungspflicht gilt unabhängig davon, aus welchem Grund die Anerkennung weggefallen ist.
+
+<sup>3</sup> Der Kanton verwendet das ihm erstattete Vermögen zur Reduktion der von Kanton und Gemeinden zu tragenden Restkosten gemäss § 24 BeG. \*
+
+###### § 61 Beiträge an Organisationen
+
+<sup>1</sup> Folgende Dienstleistungen von gemeinnützigen Organisationen können vom Kanton mit Beiträgen unterstützt werden: \*
+
+- a) \* kantonsweite Entlastung, Erwachsenenbildung sowie Rechts- und Sozialberatung für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau,
+- b) \* das Betreiben einer Ombudsstelle für Menschen mit Behinderungen in Einrichtungen im Kanton Aargau,
+- c) \* Selbstvertretung der Interessen von Menschen mit Behinderungen in Einrichtungen im Kanton Aargau,
+- d) \* Angebotsplattformen für Menschen mit besonderen Betreuungsbedürfnissen mit zivilrechtlichem Wohnsitz im Kanton Aargau.
+
+# 7. Schluss- und Übergangsbestimmungen
+
+###### § 62 \* …
+
+###### § 63 \* …
+
+###### § 63a \* …
+
+###### § 63b \* Abschreibung von immobilen Sachanlagen
+
+<sup>1</sup> Für immobile Sachanlagen, die vor dem 1. Januar 2020 gekauft, errichtet oder erneuert wurden, gilt in Abweichung von § 35 Abs. 2 lit. a der bisherige Abschreibungssatz bis zur vollständigen Abschreibung.
+
+###### § 63c \* Verzinsung von Eigenkapital
+
+<sup>1</sup> Für die vor dem 1. Januar 2020 als anrechenbare Aufwendung vom BKS genehmigte Verzinsung von für den Betrieb eingesetztem Eigenkapital ohne den Rücklagenfonds gemäss § 39 Abs. 1 gilt bis zur vollständigen Abschreibung gemäss § 63b das bisherige Recht. \*
+
+###### § 63d \* Swiss GAAP FER 21
+
+<sup>1</sup> Die Rechnungslegung nach dem Rechnungslegungsstandard Swiss GAAP FER 21 ist für die Einrichtungen gemäss § 20 Abs. 2<sup>bis</sup> ab Jahresabschluss 2027 obligatorisch.
+
+###### § 63e \* Aufsuchende Familienarbeit
+
+<sup>1</sup> Der Gemeindebeitrag gemäss § 53 Abs. 1 lit. c und der Elternbeitrag gemäss § 54 Abs. 1 lit. d betragen für den Zeitraum vom 1. Januar 2026 bis 31. Dezember 2027 Fr. 620.– anstatt Fr. 930.– beziehungsweise Fr. 120.– anstatt Fr. 180.– pro Familie und Kalendermonat.
+
+###### § 64 Publikation und Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2007 in Kraft.
+
+<sup>2</sup> § 1a Abs. 1<sup>bis</sup> ist befristet bis 31. Dezember 2027. \*
 
 Aarau, 8. November 2006
 
 Regierungsrat Aargau
+
 Landammann
-WERNLI
+
+Wernli
+
 Staatsschreiber
-DR. GRÜNENFELDER
 
-25
+Dr. Grünenfelder
 
-428.511
-Änderungstabelle - Nach Beschluss
-Beschluss
-08.11.2006
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-
-26
-
-Inkrafttreten
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-
-Element
-Erlass
-§ 3 Abs. 3
-§ 13 Abs. 4
-§ 14 Abs. 2
-§ 20 Abs. 1bis
-§ 21 Abs. 1, lit. a), 2.
-§ 33 Abs. 2, lit. a)
-§ 33 Abs. 2, lit. b)
-§ 33 Abs. 2, lit. c)
-§ 33 Abs. 2, lit. e)
-§ 33 Abs. 4
-§ 34
-§ 35 Abs. 2, lit. b)
-§ 35 Abs. 5, lit. a)
-§ 35 Abs. 5, lit. c)
-§ 36 Abs. 1, lit. a)
-§ 36 Abs. 1, lit. b)
-§ 36 Abs. 1, lit. e)
-§ 36 Abs. 1, lit. f)
-§ 36a
-§ 37 Abs. 2
-§ 37 Abs. 5
-§ 38 Abs. 1, lit. d)
-§ 38 Abs. 1, lit. e)
-§ 38 Abs. 2
-§ 38 Abs. 3
-§ 39 Abs. 3
-§ 39 Abs. 5
-§ 42 Abs. 3
-§ 43
-§ 47
-§ 48
-§ 49 Abs. 1, lit. a)
-§ 49 Abs. 1, lit. c)
-§ 49 Abs. 3
-§ 49a
-§ 50 Abs. 1, lit. c)
-§ 50 Abs. 2
-§ 53 Abs. 4bis
-§ 53 Abs. 5
-§ 56 Abs. 2
-§ 59
-§ 3 Abs. 1
-§ 4 Abs. 1
-§ 4 Abs. 2
-§ 14 Abs. 2
-§ 18 Abs. 1
-§ 21 Abs. 1, lit. a), 2.
-§ 21 Abs. 1, lit. c)
-§ 35 Abs. 4
-§ 49 Abs. 1, lit. a)
-§ 50 Abs. 1, lit. b)
-§ 54 Abs. 2
-§ 56
-§ 56 Abs. 1
-§ 56 Abs. 1, lit. a)
-§ 56 Abs. 1, lit. b)
-§ 56 Abs. 2
-§ 56 Abs. 3
-§ 57 Abs. 1
-§ 61 Abs. 1
-§ 61 Abs. 1, lit. a)
-§ 61 Abs. 1, lit. b)
-§ 62
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-totalrevidiert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-totalrevidiert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-
-AGS Fundstelle
 2006 S. 193
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2007 S. 519
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
-2010/5-18
 
-428.511
-Beschluss
-15.09.2010
-30.05.2012
-30.05.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-30.10.2013
-30.10.2013
-22.10.2014
-22.10.2014
-17.12.2014
-17.12.2014
-14.09.2016
-14.09.2016
-14.09.2016
-14.09.2016
-14.09.2016
-14.09.2016
-27.09.2017
-27.09.2017
-25.10.2017
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-
-Inkrafttreten
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-
-Element
-§ 63
-Ingress
-§ 50 Abs. 1, lit. a)
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 20 Abs. 1bis
-§ 35 Abs. 3
-§ 36a Abs. 2
-§ 37 Abs. 1
-§ 39
-§ 39 Abs. 1
-§ 39 Abs. 3
-§ 39 Abs. 4
-§ 39 Abs. 5
-§ 39 Abs. 6
-§ 40 Abs. 1
-§ 41 Abs. 1, lit. a)
-§ 41 Abs. 1, lit. b)
-§ 41 Abs. 1, lit. c)
-§ 41 Abs. 1, lit. d)
-§ 41 Abs. 1, lit. e)
-§ 41 Abs. 1, lit. f)
-§ 41 Abs. 2
-§ 41 Abs. 3
-§ 42 Abs. 1
-§ 42 Abs. 2
-§ 42 Abs. 3
-§ 43 Abs. 1
-§ 43 Abs. 2
-§ 43a
-§ 49 Abs. 1
-§ 49 Abs. 1, lit. a)
-§ 49 Abs. 1, lit. c)
-§ 50 Abs. 1
-§ 50 Abs. 1, lit. a)
-§ 50 Abs. 1, lit. c)
-§ 53 Abs. 1
-§ 54 Abs. 2
-§ 28
-§ 29
-§ 55 Abs. 1
-§ 61 Abs. 1, lit. a)
-§ 39 Abs. 2
-§ 63a
-Ingress
-Titel 3.
-§ 27
-§ 30
-§ 31
-§ 32
-Ingress
-§ 10 Abs. 1
-§ 3 Abs. 3
-§ 1 Abs. 1, lit. e)
-§ 1 Abs. 2
-§ 2 Abs. 2
-§ 33 Abs. 2
-§ 33 Abs. 2, lit. a)
-§ 33 Abs. 2, lit. b)
-§ 33 Abs. 2, lit. c)
-§ 33 Abs. 2, lit. d)
-§ 34 Abs. 1
-§ 35 Abs. 1bis
-§ 35 Abs. 1ter
-§ 35 Abs. 6
-§ 36a Abs. 2
-§ 39 Abs. 3
-
-Änderung
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-
-AGS Fundstelle
-2010/5-18
-2012/6-07
-2012/6-07
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2013/7-19
-2013/7-19
-2014/6-08
-2014/6-08
-2014/6-22
-2014/6-22
-2017/5-10
-2017/5-10
-2017/5-10
-2017/5-10
-2017/5-10
-2017/5-10
-2017/9-15
-2017/9-15
-2017/9-22
-2018/7-19
-2018/7-19
-2018/7-19
-2018/7-19
-2018/7-19
-2018/7-19
-2018/7-19
-2018/7-19
-2018/7-19
-2018/7-19
-2018/7-19
-2018/7-19
-2018/7-19
-2018/7-19
-
-27
-
-428.511
-Beschluss
-07.11.2018
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-
-28
-
-Inkrafttreten
-01.01.2019
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-
-Element
-§ 49a Abs. 2
-§ 11 Abs. 1
-§ 14 Abs. 1
-§ 15
-§ 15 Abs. 1
-§ 15 Abs. 1, lit. c)
-§ 15 Abs. 1, lit. d)
-§ 16 Abs. 1, lit. d)
-§ 18
-§ 18 Abs. 1
-§ 18 Abs. 1, lit. a)
-§ 18 Abs. 1, lit. b)
-§ 18 Abs. 1, lit. c)
-§ 18 Abs. 1, lit. d)
-§ 18 Abs. 2
-§ 18 Abs. 3
-§ 19 Abs. 2
-§ 21 Abs. 1, lit. a), 2.
-§ 21 Abs. 1, lit. e)
-§ 21 Abs. 1, lit. f)
-§ 21 Abs. 1, lit. h)
-§ 22
-§ 24 Abs. 1, lit. d)
-§ 25 Abs. 1
-§ 25 Abs. 3
-§ 34 Abs. 2
-§ 35 Abs. 1quater
-§ 35 Abs. 1quinquies
-§ 35 Abs. 2, lit. a)
-§ 35 Abs. 3
-§ 35 Abs. 4
-§ 38 Abs. 1, lit. a)
-§ 38 Abs. 1, lit. b)
-§ 38 Abs. 1, lit. d)
-§ 38 Abs. 1, lit. e)
-§ 38 Abs. 3
-§ 38 Abs. 4
-§ 39 Abs. 2
-§ 39 Abs. 2, lit. a)
-§ 39 Abs. 2, lit. b)
-§ 39 Abs. 2, lit. c)
-§ 39 Abs. 2bis
-§ 39a
-§ 41 Abs. 1, lit. a)
-§ 41 Abs. 1, lit. b)
-§ 41 Abs. 1, lit. c)
-§ 41 Abs. 1, lit. d)
-§ 43a Abs. 1
-§ 44 Abs. 1
-§ 45 Abs. 1
-Titel 4.3.
-§ 61 Abs. 1, lit. a)
-§ 63a
-§ 63b
-§ 63c
-Erlasstitel
-Ingress
-Titel 1.1.
-§1
-§ 1 Abs. 1
-§ 1 Abs. 1, lit. a)
-§ 1 Abs. 1, lit. b)
-§ 1 Abs. 1, lit. c)
-§ 1 Abs. 1, lit. d)
-§ 1 Abs. 1, lit. e)
-§ 1 Abs. 2
-§ 1a
-
-Änderung
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-AGS Fundstelle
-2018/7-19
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-
-428.511
-Beschluss
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-
-Inkrafttreten
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-
-Element
-§ 1b
-§ 2 Abs. 2
-§ 3 Abs. 1
-§ 3 Abs. 1bis
-§ 3a
-§ 3b
-§ 4a
-§5
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 5 Abs. 3
-§6
-§7
-§ 7a
-§ 8 Abs. 1
-§ 8 Abs. 1, lit. a)
-§ 8 Abs. 1, lit. b)
-§9
-§ 9 Abs. 1
-§ 10 Abs. 1
-§ 11 Abs. 1
-§ 11 Abs. 2
-§ 12 Abs. 2
-§ 12 Abs. 3
-§ 13 Abs. 1
-§ 13 Abs. 4
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 15 Abs. 1, lit. d)
-§ 17 Abs. 2
-§ 18 Abs. 1
-§ 18 Abs. 1, lit. b)
-§ 18 Abs. 1, lit. c)
-§ 18 Abs. 1, lit. d)
-§ 18 Abs. 2
-§ 18 Abs. 3
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 20 Abs. 1
-§ 20 Abs. 2
-§ 20 Abs. 3
-§ 21 Abs. 1
-§ 21 Abs. 1, lit. b)
-§ 21 Abs. 1, lit. b), 1.
-§ 21 Abs. 1, lit. b), 2.
-§ 21 Abs. 1, lit. c)
-§ 21 Abs. 1, lit. g)
-§ 21 Abs. 2
-§ 23
-§ 23 Abs. 1
-§ 23 Abs. 2
-§ 25 Abs. 1
-§ 25 Abs. 3
-§ 26 Abs. 1
-Titel 3bis.
-§ 32a
-§ 32b
-§ 32c
-Titel 4.1.
-§ 33 Abs. 1
-§ 33 Abs. 2
-§ 33 Abs. 2bis
-§ 33 Abs. 3
-§ 33 Abs. 4
-§ 35 Abs. 1ter
-§ 35 Abs. 1quater
-§ 35 Abs. 1quinquies
-
-Änderung
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-
-29
-
-428.511
-Beschluss
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-
-30
-
-Inkrafttreten
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-
-Element
-§ 36 Abs. 1, lit. d)
-§ 36 Abs. 1, lit. f)
-§ 36a Abs. 1
-§ 36a Abs. 2
-§ 36a Abs. 2, lit. a)
-§ 36a Abs. 2, lit. b)
-§ 36a Abs. 3
-§ 37 Abs. 1
-§ 37 Abs. 2
-§ 37 Abs. 2, lit. a)
-§ 37 Abs. 2, lit. b)
-§ 37 Abs. 2, lit. c)
-§ 37 Abs. 3
-§ 37 Abs. 4
-§ 37 Abs. 5
-§ 38 Abs. 1
-§ 38 Abs. 2
-§ 38 Abs. 4
-§ 39 Abs. 1
-§ 39 Abs. 2, lit. a)
-§ 39 Abs. 2, lit. b)
-§ 39 Abs. 2, lit. c)
-§ 39 Abs. 2bis
-§ 39 Abs. 4
-§ 39 Abs. 4bis
-§ 39a Abs. 1
-§ 39a Abs. 2
-§ 39a Abs. 4
-§ 40 Abs. 1
-§ 41 Abs. 3
-§ 42 Abs. 1
-§ 42 Abs. 2
-§ 43 Abs. 1
-§ 43 Abs. 2
-§ 43a Abs. 1
-§ 45 Abs. 1
-§ 46 Abs. 1
-§ 49a Abs. 1
-§ 49a Abs. 2
-§ 49a Abs. 3
-§ 50 Abs. 1
-§ 50 Abs. 1, lit. b)
-§ 50 Abs. 1, lit. c)
-§ 51 Abs. 2
-§ 52 Abs. 2
-Titel 5.1bis.
-§ 52a
-Titel 5.2.
-§ 53 Abs. 1
-§ 53 Abs. 1, lit. a)
-§ 53 Abs. 1, lit. b)
-§ 53 Abs. 1, lit. c)
-§ 53 Abs. 1bis
-§ 53 Abs. 1ter
-§ 53 Abs. 2
-§ 53 Abs. 3
-§ 53 Abs. 4
-§ 53 Abs. 4bis
-§ 53 Abs. 5
-§ 54 Abs. 1
-§ 54 Abs. 1, lit. a)
-§ 54 Abs. 1, lit. b)
-§ 54 Abs. 1, lit. c)
-§ 54 Abs. 1, lit. d)
-§ 54 Abs. 1bis
-§ 54 Abs. 1ter
-§ 54 Abs. 3
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-AGS Fundstelle
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-
-428.511
-Beschluss
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-26.10.2022
-13.03.2024
-13.03.2024
-30.10.2024
-30.10.2024
-30.10.2024
-30.10.2024
-30.10.2024
-30.10.2024
-30.10.2024
-30.10.2024
-30.10.2024
-13.08.2025
-13.08.2025
-13.08.2025
-
-Inkrafttreten
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.07.2024
-01.07.2024
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2026
-01.01.2026
-01.01.2026
-
-Element
-§ 54 Abs. 4
-§ 55
-§ 55 Abs. 1
-Titel 5.3
-§ 56
-§ 56a
-§ 56b
-§ 57
-§ 57 Abs. 1
-§ 57 Abs. 2
-§ 57 Abs. 3
-§ 58
-§ 58 Abs. 1
-§ 58a
-§ 59
-§ 60 Abs. 1
-§ 60 Abs. 1, lit. b)
-§ 60 Abs. 3
-§ 63c Abs. 1
-§ 1b Abs. 2
-§ 3 Abs. 1bis
-§ 3 Abs. 3
-§ 3a Abs. 1
-§ 3a Abs. 2
-§ 3a Abs. 3
-§ 4a Abs. 1
-§ 4a Abs. 1, lit. a)
-§ 4a Abs. 1, lit. b)
-§ 7a Abs. 1
-§ 20 Abs. 1
-§ 35 Abs. 1
-§ 35 Abs. 2bis
-§ 39 Abs. 4ter
-§ 61 Abs. 1, lit. b)
-§ 61 Abs. 1, lit. c)
-§ 61 Abs. 1, lit. d)
-Ingress
-§ 26
-§ 3 Abs. 3
-§ 20 Abs. 2
-§ 20 Abs. 2bis
-§ 32a Abs. 1
-§ 36 Abs. 1, lit. f)
-§ 36 Abs. 1, lit. g)
-§ 49 Abs. 1, lit. a)
-§ 53 Abs. 5
-§ 63d
-§ 1a Abs. 1bis
-§ 63e
-§ 64 Abs. 2
-
-Änderung
-eingefügt
-Titel geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-AGS Fundstelle
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2022/18-11
-2024/04-03
-2024/04-03
-2024/10-14
-2024/10-14
-2024/10-14
-2024/10-14
-2024/10-14
-2024/10-14
-2024/10-14
-2024/10-14
-2024/10-14
-2025/06-10
-2025/06-10
-2025/06-10
-
-31
-
-428.511
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-Erlasstitel
-Ingress
-Ingress
-Ingress
-Ingress
-Ingress
-Titel 1.1.
-§1
-§ 1 Abs. 1
-§ 1 Abs. 1, lit. a)
-§ 1 Abs. 1, lit. b)
-§ 1 Abs. 1, lit. c)
-§ 1 Abs. 1, lit. d)
-§ 1 Abs. 1, lit. e)
-§ 1 Abs. 1, lit. e)
-§ 1 Abs. 2
-§ 1 Abs. 2
-§ 1a
-§ 1a Abs. 1bis
-§ 1b
-§ 1b Abs. 2
-§ 2 Abs. 2
-§ 2 Abs. 2
-§ 3 Abs. 1
-§ 3 Abs. 1
-§ 3 Abs. 1
-§ 3 Abs. 1bis
-§ 3 Abs. 1bis
-§ 3 Abs. 2
-§ 3 Abs. 3
-§ 3 Abs. 3
-§ 3 Abs. 3
-§ 3 Abs. 3
-§ 3a
-§ 3a Abs. 1
-§ 3a Abs. 2
-§ 3a Abs. 3
-§ 3b
-§ 4 Abs. 1
-§ 4 Abs. 2
-§ 4a
-§ 4a Abs. 1
-§ 4a Abs. 1, lit. a)
-§ 4a Abs. 1, lit. b)
-§5
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 5 Abs. 3
-§6
-§7
-§ 7a
-§ 7a Abs. 1
-§ 8 Abs. 1
-§ 8 Abs. 1, lit. a)
-§ 8 Abs. 1, lit. b)
-§9
-§ 9 Abs. 1
-§ 10 Abs. 1
-§ 10 Abs. 1
-§ 11 Abs. 1
-§ 11 Abs. 1
-§ 11 Abs. 2
-§ 12 Abs. 2
-
-32
-
-Beschluss
-08.11.2006
-31.03.2021
-30.05.2012
-14.09.2016
-27.09.2017
-31.03.2021
-13.03.2024
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-07.11.2018
-31.03.2021
-07.11.2018
-31.03.2021
-31.03.2021
-13.08.2025
-31.03.2021
-26.10.2022
-07.11.2018
-31.03.2021
-15.09.2010
-07.11.2012
-31.03.2021
-31.03.2021
-26.10.2022
-07.11.2012
-07.11.2007
-25.10.2017
-26.10.2022
-30.10.2024
-31.03.2021
-26.10.2022
-26.10.2022
-26.10.2022
-31.03.2021
-15.09.2010
-15.09.2010
-31.03.2021
-26.10.2022
-26.10.2022
-26.10.2022
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-26.10.2022
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-27.09.2017
-31.03.2021
-26.06.2019
-31.03.2021
-31.03.2021
-31.03.2021
-
-Inkrafttreten
-01.01.2007
-01.01.2022
-01.01.2013
-01.08.2017
-01.01.2018
-01.01.2022
-01.07.2024
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2019
-01.01.2022
-01.01.2019
-01.01.2022
-01.01.2022
-01.01.2026
-01.01.2022
-01.01.2023
-01.01.2019
-01.01.2022
-01.01.2011
-01.01.2013
-01.01.2022
-01.01.2022
-01.01.2023
-01.01.2013
-01.01.2008
-01.01.2018
-01.01.2023
-01.01.2025
-01.01.2022
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2022
-01.01.2011
-01.01.2011
-01.01.2022
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2023
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2018
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2022
-01.01.2022
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2006 S. 193
-2021/12-16
-2012/6-07
-2017/5-10
-2017/9-15
-2021/12-16
-2024/04-03
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2018/7-19
-2021/12-16
-2018/7-19
-2021/12-16
-2021/12-16
-2025/06-10
-2021/12-16
-2022/18-11
-2018/7-19
-2021/12-16
-2010/5-18
-2012/7-30
-2021/12-16
-2021/12-16
-2022/18-11
-2012/7-30
-2007 S. 519
-2017/9-22
-2022/18-11
-2024/10-14
-2021/12-16
-2022/18-11
-2022/18-11
-2022/18-11
-2021/12-16
-2010/5-18
-2010/5-18
-2021/12-16
-2022/18-11
-2022/18-11
-2022/18-11
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2022/18-11
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2017/9-15
-2021/12-16
-2019/6-03
-2021/12-16
-2021/12-16
-2021/12-16
-
-428.511
-Element
-§ 12 Abs. 3
-§ 13 Abs. 1
-§ 13 Abs. 4
-§ 13 Abs. 4
-§ 14 Abs. 1
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 14 Abs. 2
-§ 14 Abs. 2
-§ 15
-§ 15 Abs. 1
-§ 15 Abs. 1, lit. c)
-§ 15 Abs. 1, lit. d)
-§ 15 Abs. 1, lit. d)
-§ 16 Abs. 1, lit. d)
-§ 17 Abs. 2
-§ 18
-§ 18 Abs. 1
-§ 18 Abs. 1
-§ 18 Abs. 1
-§ 18 Abs. 1, lit. a)
-§ 18 Abs. 1, lit. b)
-§ 18 Abs. 1, lit. b)
-§ 18 Abs. 1, lit. c)
-§ 18 Abs. 1, lit. c)
-§ 18 Abs. 1, lit. d)
-§ 18 Abs. 1, lit. d)
-§ 18 Abs. 2
-§ 18 Abs. 2
-§ 18 Abs. 3
-§ 18 Abs. 3
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 19 Abs. 2
-§ 20 Abs. 1
-§ 20 Abs. 1
-§ 20 Abs. 1bis
-§ 20 Abs. 1bis
-§ 20 Abs. 2
-§ 20 Abs. 2
-§ 20 Abs. 2bis
-§ 20 Abs. 3
-§ 21 Abs. 1
-§ 21 Abs. 1, lit. a), 2.
-§ 21 Abs. 1, lit. a), 2.
-§ 21 Abs. 1, lit. a), 2.
-§ 21 Abs. 1, lit. b)
-§ 21 Abs. 1, lit. b), 1.
-§ 21 Abs. 1, lit. b), 2.
-§ 21 Abs. 1, lit. c)
-§ 21 Abs. 1, lit. c)
-§ 21 Abs. 1, lit. e)
-§ 21 Abs. 1, lit. f)
-§ 21 Abs. 1, lit. g)
-§ 21 Abs. 1, lit. h)
-§ 21 Abs. 2
-§ 22
-§ 23
-§ 23 Abs. 1
-§ 23 Abs. 2
-§ 24 Abs. 1, lit. d)
-§ 25 Abs. 1
-§ 25 Abs. 1
-§ 25 Abs. 3
-§ 25 Abs. 3
-§ 26
-§ 26 Abs. 1
-
-Beschluss
-31.03.2021
-31.03.2021
-07.11.2007
-31.03.2021
-26.06.2019
-31.03.2021
-07.11.2007
-15.09.2010
-31.03.2021
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
-31.03.2021
-26.06.2019
-31.03.2021
-26.06.2019
-15.09.2010
-26.06.2019
-31.03.2021
-26.06.2019
-26.06.2019
-31.03.2021
-26.06.2019
-31.03.2021
-26.06.2019
-31.03.2021
-26.06.2019
-31.03.2021
-26.06.2019
-31.03.2021
-31.03.2021
-26.06.2019
-31.03.2021
-31.03.2021
-26.10.2022
-07.11.2007
-07.11.2012
-31.03.2021
-30.10.2024
-30.10.2024
-31.03.2021
-31.03.2021
-07.11.2007
-15.09.2010
-26.06.2019
-31.03.2021
-31.03.2021
-31.03.2021
-15.09.2010
-31.03.2021
-26.06.2019
-26.06.2019
-31.03.2021
-26.06.2019
-31.03.2021
-26.06.2019
-31.03.2021
-31.03.2021
-31.03.2021
-26.06.2019
-26.06.2019
-31.03.2021
-26.06.2019
-31.03.2021
-13.03.2024
-31.03.2021
-
-Inkrafttreten
-01.01.2022
-01.01.2022
-01.01.2008
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2008
-01.01.2011
-01.01.2022
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2011
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2022
-01.01.2023
-01.01.2008
-01.01.2013
-01.01.2022
-01.01.2025
-01.01.2025
-01.01.2022
-01.01.2022
-01.01.2008
-01.01.2011
-01.01.2020
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2011
-01.01.2022
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2022
-01.07.2024
-01.01.2022
-
-Änderung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-
-AGS Fundstelle
-2021/12-16
-2021/12-16
-2007 S. 519
-2021/12-16
-2019/6-03
-2021/12-16
-2007 S. 519
-2010/5-18
-2021/12-16
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2021/12-16
-2019/6-03
-2021/12-16
-2019/6-03
-2010/5-18
-2019/6-03
-2021/12-16
-2019/6-03
-2019/6-03
-2021/12-16
-2019/6-03
-2021/12-16
-2019/6-03
-2021/12-16
-2019/6-03
-2021/12-16
-2019/6-03
-2021/12-16
-2021/12-16
-2019/6-03
-2021/12-16
-2021/12-16
-2022/18-11
-2007 S. 519
-2012/7-30
-2021/12-16
-2024/10-14
-2024/10-14
-2021/12-16
-2021/12-16
-2007 S. 519
-2010/5-18
-2019/6-03
-2021/12-16
-2021/12-16
-2021/12-16
-2010/5-18
-2021/12-16
-2019/6-03
-2019/6-03
-2021/12-16
-2019/6-03
-2021/12-16
-2019/6-03
-2021/12-16
-2021/12-16
-2021/12-16
-2019/6-03
-2019/6-03
-2021/12-16
-2019/6-03
-2021/12-16
-2024/04-03
-2021/12-16
-
-33
-
-428.511
-Element
-Titel 3.
-§ 27
-§ 28
-§ 29
-§ 30
-§ 31
-§ 32
-Titel 3bis.
-§ 32a
-§ 32a Abs. 1
-§ 32b
-§ 32c
-Titel 4.1.
-§ 33 Abs. 1
-§ 33 Abs. 2
-§ 33 Abs. 2
-§ 33 Abs. 2, lit. a)
-§ 33 Abs. 2, lit. a)
-§ 33 Abs. 2, lit. b)
-§ 33 Abs. 2, lit. b)
-§ 33 Abs. 2, lit. c)
-§ 33 Abs. 2, lit. c)
-§ 33 Abs. 2, lit. d)
-§ 33 Abs. 2, lit. e)
-§ 33 Abs. 2bis
-§ 33 Abs. 3
-§ 33 Abs. 4
-§ 33 Abs. 4
-§ 34
-§ 34 Abs. 1
-§ 34 Abs. 2
-§ 35 Abs. 1
-§ 35 Abs. 1bis
-§ 35 Abs. 1ter
-§ 35 Abs. 1ter
-§ 35 Abs. 1quater
-§ 35 Abs. 1quater
-§ 35 Abs. 1quinquies
-§ 35 Abs. 1quinquies
-§ 35 Abs. 2, lit. a)
-§ 35 Abs. 2, lit. b)
-§ 35 Abs. 2bis
-§ 35 Abs. 3
-§ 35 Abs. 3
-§ 35 Abs. 4
-§ 35 Abs. 4
-§ 35 Abs. 5, lit. a)
-§ 35 Abs. 5, lit. c)
-§ 35 Abs. 6
-§ 36 Abs. 1, lit. a)
-§ 36 Abs. 1, lit. b)
-§ 36 Abs. 1, lit. d)
-§ 36 Abs. 1, lit. e)
-§ 36 Abs. 1, lit. f)
-§ 36 Abs. 1, lit. f)
-§ 36 Abs. 1, lit. f)
-§ 36 Abs. 1, lit. g)
-§ 36a
-§ 36a Abs. 1
-§ 36a Abs. 2
-§ 36a Abs. 2
-§ 36a Abs. 2
-§ 36a Abs. 2, lit. a)
-§ 36a Abs. 2, lit. b)
-§ 36a Abs. 3
-§ 37 Abs. 1
-§ 37 Abs. 1
-
-34
-
-Beschluss
-14.09.2016
-14.09.2016
-30.10.2013
-30.10.2013
-14.09.2016
-14.09.2016
-14.09.2016
-31.03.2021
-31.03.2021
-30.10.2024
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-07.11.2018
-31.03.2021
-07.11.2007
-07.11.2018
-07.11.2007
-07.11.2018
-07.11.2007
-07.11.2018
-07.11.2018
-07.11.2007
-31.03.2021
-31.03.2021
-07.11.2007
-31.03.2021
-07.11.2007
-07.11.2018
-26.06.2019
-26.10.2022
-07.11.2018
-07.11.2018
-31.03.2021
-26.06.2019
-31.03.2021
-26.06.2019
-31.03.2021
-26.06.2019
-07.11.2007
-26.10.2022
-07.11.2012
-26.06.2019
-15.09.2010
-26.06.2019
-07.11.2007
-07.11.2007
-07.11.2018
-07.11.2007
-07.11.2007
-31.03.2021
-07.11.2007
-07.11.2007
-31.03.2021
-30.10.2024
-30.10.2024
-07.11.2007
-31.03.2021
-07.11.2012
-07.11.2018
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-07.11.2012
-31.03.2021
-
-Inkrafttreten
-01.08.2017
-01.08.2017
-01.01.2014
-01.01.2014
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2022
-01.01.2022
-01.01.2025
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2019
-01.01.2022
-01.01.2008
-01.01.2019
-01.01.2008
-01.01.2019
-01.01.2008
-01.01.2019
-01.01.2019
-01.01.2008
-01.01.2022
-01.01.2022
-01.01.2008
-01.01.2022
-01.01.2008
-01.01.2019
-01.01.2020
-01.01.2023
-01.01.2019
-01.01.2019
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2008
-01.01.2023
-01.01.2013
-01.01.2020
-01.01.2011
-01.01.2020
-01.01.2008
-01.01.2008
-01.01.2019
-01.01.2008
-01.01.2008
-01.01.2022
-01.01.2008
-01.01.2008
-01.01.2022
-01.01.2025
-01.01.2025
-01.01.2008
-01.01.2022
-01.01.2013
-01.01.2019
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2013
-01.01.2022
-
-Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-eingefügt
-aufgehoben
-totalrevidiert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-
-AGS Fundstelle
-2017/5-10
-2017/5-10
-2013/7-19
-2013/7-19
-2017/5-10
-2017/5-10
-2017/5-10
-2021/12-16
-2021/12-16
-2024/10-14
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2018/7-19
-2021/12-16
-2007 S. 519
-2018/7-19
-2007 S. 519
-2018/7-19
-2007 S. 519
-2018/7-19
-2018/7-19
-2007 S. 519
-2021/12-16
-2021/12-16
-2007 S. 519
-2021/12-16
-2007 S. 519
-2018/7-19
-2019/6-03
-2022/18-11
-2018/7-19
-2018/7-19
-2021/12-16
-2019/6-03
-2021/12-16
-2019/6-03
-2021/12-16
-2019/6-03
-2007 S. 519
-2022/18-11
-2012/7-30
-2019/6-03
-2010/5-18
-2019/6-03
-2007 S. 519
-2007 S. 519
-2018/7-19
-2007 S. 519
-2007 S. 519
-2021/12-16
-2007 S. 519
-2007 S. 519
-2021/12-16
-2024/10-14
-2024/10-14
-2007 S. 519
-2021/12-16
-2012/7-30
-2018/7-19
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2012/7-30
-2021/12-16
-
-428.511
-Element
-§ 37 Abs. 2
-§ 37 Abs. 2
-§ 37 Abs. 2, lit. a)
-§ 37 Abs. 2, lit. b)
-§ 37 Abs. 2, lit. c)
-§ 37 Abs. 3
-§ 37 Abs. 4
-§ 37 Abs. 5
-§ 37 Abs. 5
-§ 38 Abs. 1
-§ 38 Abs. 1, lit. a)
-§ 38 Abs. 1, lit. b)
-§ 38 Abs. 1, lit. d)
-§ 38 Abs. 1, lit. d)
-§ 38 Abs. 1, lit. e)
-§ 38 Abs. 1, lit. e)
-§ 38 Abs. 2
-§ 38 Abs. 2
-§ 38 Abs. 3
-§ 38 Abs. 3
-§ 38 Abs. 4
-§ 38 Abs. 4
-§ 39
-§ 39 Abs. 1
-§ 39 Abs. 1
-§ 39 Abs. 2
-§ 39 Abs. 2
-§ 39 Abs. 2, lit. a)
-§ 39 Abs. 2, lit. a)
-§ 39 Abs. 2, lit. b)
-§ 39 Abs. 2, lit. b)
-§ 39 Abs. 2, lit. c)
-§ 39 Abs. 2, lit. c)
-§ 39 Abs. 2bis
-§ 39 Abs. 2bis
-§ 39 Abs. 3
-§ 39 Abs. 3
-§ 39 Abs. 3
-§ 39 Abs. 4
-§ 39 Abs. 4
-§ 39 Abs. 4bis
-§ 39 Abs. 4ter
-§ 39 Abs. 5
-§ 39 Abs. 5
-§ 39 Abs. 6
-§ 39a
-§ 39a Abs. 1
-§ 39a Abs. 2
-§ 39a Abs. 4
-§ 40 Abs. 1
-§ 40 Abs. 1
-§ 41 Abs. 1, lit. a)
-§ 41 Abs. 1, lit. a)
-§ 41 Abs. 1, lit. b)
-§ 41 Abs. 1, lit. b)
-§ 41 Abs. 1, lit. c)
-§ 41 Abs. 1, lit. c)
-§ 41 Abs. 1, lit. d)
-§ 41 Abs. 1, lit. d)
-§ 41 Abs. 1, lit. e)
-§ 41 Abs. 1, lit. f)
-§ 41 Abs. 2
-§ 41 Abs. 3
-§ 41 Abs. 3
-§ 42 Abs. 1
-§ 42 Abs. 1
-§ 42 Abs. 2
-
-Beschluss
-07.11.2007
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-07.11.2007
-31.03.2021
-31.03.2021
-26.06.2019
-26.06.2019
-07.11.2007
-26.06.2019
-07.11.2007
-26.06.2019
-07.11.2007
-31.03.2021
-07.11.2007
-26.06.2019
-26.06.2019
-31.03.2021
-07.11.2012
-07.11.2012
-31.03.2021
-17.12.2014
-26.06.2019
-26.06.2019
-31.03.2021
-26.06.2019
-31.03.2021
-26.06.2019
-31.03.2021
-26.06.2019
-31.03.2021
-07.11.2007
-07.11.2012
-07.11.2018
-07.11.2012
-31.03.2021
-31.03.2021
-26.10.2022
-07.11.2007
-07.11.2012
-07.11.2012
-26.06.2019
-31.03.2021
-31.03.2021
-31.03.2021
-07.11.2012
-31.03.2021
-07.11.2012
-26.06.2019
-07.11.2012
-26.06.2019
-07.11.2012
-26.06.2019
-07.11.2012
-26.06.2019
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-31.03.2021
-07.11.2012
-31.03.2021
-07.11.2012
-
-Inkrafttreten
-01.01.2008
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2008
-01.01.2022
-01.01.2022
-01.01.2020
-01.01.2020
-01.01.2008
-01.01.2020
-01.01.2008
-01.01.2020
-01.01.2008
-01.01.2022
-01.01.2008
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2013
-01.01.2013
-01.01.2022
-01.01.2015
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2008
-01.01.2013
-01.01.2019
-01.01.2013
-01.01.2022
-01.01.2022
-01.01.2023
-01.01.2008
-01.01.2013
-01.01.2013
-01.01.2020
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2013
-01.01.2022
-01.01.2013
-01.01.2020
-01.01.2013
-01.01.2020
-01.01.2013
-01.01.2020
-01.01.2013
-01.01.2020
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2022
-01.01.2013
-01.01.2022
-01.01.2013
-
-Änderung
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2007 S. 519
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2007 S. 519
-2021/12-16
-2021/12-16
-2019/6-03
-2019/6-03
-2007 S. 519
-2019/6-03
-2007 S. 519
-2019/6-03
-2007 S. 519
-2021/12-16
-2007 S. 519
-2019/6-03
-2019/6-03
-2021/12-16
-2012/7-30
-2012/7-30
-2021/12-16
-2014/6-22
-2019/6-03
-2019/6-03
-2021/12-16
-2019/6-03
-2021/12-16
-2019/6-03
-2021/12-16
-2019/6-03
-2021/12-16
-2007 S. 519
-2012/7-30
-2018/7-19
-2012/7-30
-2021/12-16
-2021/12-16
-2022/18-11
-2007 S. 519
-2012/7-30
-2012/7-30
-2019/6-03
-2021/12-16
-2021/12-16
-2021/12-16
-2012/7-30
-2021/12-16
-2012/7-30
-2019/6-03
-2012/7-30
-2019/6-03
-2012/7-30
-2019/6-03
-2012/7-30
-2019/6-03
-2012/7-30
-2012/7-30
-2012/7-30
-2012/7-30
-2021/12-16
-2012/7-30
-2021/12-16
-2012/7-30
-
-35
-
-428.511
-Element
-§ 42 Abs. 2
-§ 42 Abs. 3
-§ 42 Abs. 3
-§ 43
-§ 43 Abs. 1
-§ 43 Abs. 1
-§ 43 Abs. 2
-§ 43 Abs. 2
-§ 43a
-§ 43a Abs. 1
-§ 43a Abs. 1
-§ 44 Abs. 1
-§ 45 Abs. 1
-§ 45 Abs. 1
-§ 46 Abs. 1
-Titel 4.3.
-§ 47
-§ 48
-§ 49 Abs. 1
-§ 49 Abs. 1, lit. a)
-§ 49 Abs. 1, lit. a)
-§ 49 Abs. 1, lit. a)
-§ 49 Abs. 1, lit. a)
-§ 49 Abs. 1, lit. c)
-§ 49 Abs. 1, lit. c)
-§ 49 Abs. 3
-§ 49a
-§ 49a Abs. 1
-§ 49a Abs. 2
-§ 49a Abs. 2
-§ 49a Abs. 3
-§ 50 Abs. 1
-§ 50 Abs. 1
-§ 50 Abs. 1, lit. a)
-§ 50 Abs. 1, lit. a)
-§ 50 Abs. 1, lit. b)
-§ 50 Abs. 1, lit. b)
-§ 50 Abs. 1, lit. c)
-§ 50 Abs. 1, lit. c)
-§ 50 Abs. 1, lit. c)
-§ 50 Abs. 2
-§ 51 Abs. 2
-§ 52 Abs. 2
-Titel 5.1bis.
-§ 52a
-Titel 5.2.
-§ 53 Abs. 1
-§ 53 Abs. 1
-§ 53 Abs. 1, lit. a)
-§ 53 Abs. 1, lit. b)
-§ 53 Abs. 1, lit. c)
-§ 53 Abs. 1bis
-§ 53 Abs. 1ter
-§ 53 Abs. 2
-§ 53 Abs. 3
-§ 53 Abs. 4
-§ 53 Abs. 4bis
-§ 53 Abs. 4bis
-§ 53 Abs. 5
-§ 53 Abs. 5
-§ 53 Abs. 5
-§ 54 Abs. 1
-§ 54 Abs. 1, lit. a)
-§ 54 Abs. 1, lit. b)
-§ 54 Abs. 1, lit. c)
-§ 54 Abs. 1, lit. d)
-§ 54 Abs. 1bis
-
-36
-
-Beschluss
-31.03.2021
-07.11.2007
-07.11.2012
-07.11.2007
-07.11.2012
-31.03.2021
-07.11.2012
-31.03.2021
-07.11.2012
-26.06.2019
-31.03.2021
-26.06.2019
-26.06.2019
-31.03.2021
-31.03.2021
-26.06.2019
-07.11.2007
-07.11.2007
-07.11.2012
-07.11.2007
-15.09.2010
-07.11.2012
-30.10.2024
-07.11.2007
-07.11.2012
-07.11.2007
-07.11.2007
-31.03.2021
-07.11.2018
-31.03.2021
-31.03.2021
-07.11.2012
-31.03.2021
-30.05.2012
-07.11.2012
-15.09.2010
-31.03.2021
-07.11.2007
-07.11.2012
-31.03.2021
-07.11.2007
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-07.11.2012
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-07.11.2007
-31.03.2021
-07.11.2007
-31.03.2021
-30.10.2024
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-
-Inkrafttreten
-01.01.2022
-01.01.2008
-01.01.2013
-01.01.2008
-01.01.2013
-01.01.2022
-01.01.2013
-01.01.2022
-01.01.2013
-01.01.2020
-01.01.2022
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2022
-01.01.2020
-01.01.2008
-01.01.2008
-01.01.2013
-01.01.2008
-01.01.2011
-01.01.2013
-01.01.2025
-01.01.2008
-01.01.2013
-01.01.2008
-01.01.2008
-01.01.2022
-01.01.2019
-01.01.2022
-01.01.2022
-01.01.2013
-01.01.2022
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2022
-01.01.2008
-01.01.2013
-01.01.2022
-01.01.2008
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2013
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2008
-01.01.2022
-01.01.2008
-01.01.2022
-01.01.2025
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-
-Änderung
-geändert
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-AGS Fundstelle
-2021/12-16
-2007 S. 519
-2012/7-30
-2007 S. 519
-2012/7-30
-2021/12-16
-2012/7-30
-2021/12-16
-2012/7-30
-2019/6-03
-2021/12-16
-2019/6-03
-2019/6-03
-2021/12-16
-2021/12-16
-2019/6-03
-2007 S. 519
-2007 S. 519
-2012/7-30
-2007 S. 519
-2010/5-18
-2012/7-30
-2024/10-14
-2007 S. 519
-2012/7-30
-2007 S. 519
-2007 S. 519
-2021/12-16
-2018/7-19
-2021/12-16
-2021/12-16
-2012/7-30
-2021/12-16
-2012/6-07
-2012/7-30
-2010/5-18
-2021/12-16
-2007 S. 519
-2012/7-30
-2021/12-16
-2007 S. 519
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2012/7-30
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2007 S. 519
-2021/12-16
-2007 S. 519
-2021/12-16
-2024/10-14
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-
-428.511
-Element
-§ 54 Abs. 1ter
-§ 54 Abs. 2
-§ 54 Abs. 2
-§ 54 Abs. 3
-§ 54 Abs. 4
-§ 55
-§ 55 Abs. 1
-§ 55 Abs. 1
-Titel 5.3
-§ 56
-§ 56
-§ 56 Abs. 1
-§ 56 Abs. 1, lit. a)
-§ 56 Abs. 1, lit. b)
-§ 56 Abs. 2
-§ 56 Abs. 2
-§ 56 Abs. 3
-§ 56a
-§ 56b
-§ 57
-§ 57 Abs. 1
-§ 57 Abs. 1
-§ 57 Abs. 2
-§ 57 Abs. 3
-§ 58
-§ 58 Abs. 1
-§ 58a
-§ 59
-§ 59
-§ 60 Abs. 1
-§ 60 Abs. 1, lit. b)
-§ 60 Abs. 3
-§ 61 Abs. 1
-§ 61 Abs. 1, lit. a)
-§ 61 Abs. 1, lit. a)
-§ 61 Abs. 1, lit. a)
-§ 61 Abs. 1, lit. b)
-§ 61 Abs. 1, lit. b)
-§ 61 Abs. 1, lit. c)
-§ 61 Abs. 1, lit. d)
-§ 62
-§ 63
-§ 63a
-§ 63a
-§ 63b
-§ 63c
-§ 63c Abs. 1
-§ 63d
-§ 63e
-§ 64 Abs. 2
-
-Beschluss
-31.03.2021
-15.09.2010
-07.11.2012
-31.03.2021
-31.03.2021
-31.03.2021
-22.10.2014
-31.03.2021
-31.03.2021
-15.09.2010
-31.03.2021
-15.09.2010
-15.09.2010
-15.09.2010
-07.11.2007
-15.09.2010
-15.09.2010
-31.03.2021
-31.03.2021
-31.03.2021
-15.09.2010
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-07.11.2007
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-15.09.2010
-15.09.2010
-22.10.2014
-26.06.2019
-15.09.2010
-26.10.2022
-26.10.2022
-26.10.2022
-15.09.2010
-15.09.2010
-17.12.2014
-26.06.2019
-26.06.2019
-26.06.2019
-31.03.2021
-30.10.2024
-13.08.2025
-13.08.2025
-
-Inkrafttreten
-01.01.2022
-01.01.2011
-01.01.2013
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2015
-01.01.2022
-01.01.2022
-01.01.2011
-01.01.2022
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2011
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2008
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2011
-01.01.2011
-01.01.2015
-01.01.2020
-01.01.2011
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2011
-01.01.2011
-01.01.2015
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2025
-01.01.2026
-01.01.2026
-
-Änderung
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-totalrevidiert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-AGS Fundstelle
-2021/12-16
-2010/5-18
-2012/7-30
-2021/12-16
-2021/12-16
-2021/12-16
-2014/6-08
-2021/12-16
-2021/12-16
-2010/5-18
-2021/12-16
-2010/5-18
-2010/5-18
-2010/5-18
-2007 S. 519
-2010/5-18
-2010/5-18
-2021/12-16
-2021/12-16
-2021/12-16
-2010/5-18
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2007 S. 519
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2010/5-18
-2010/5-18
-2014/6-08
-2019/6-03
-2010/5-18
-2022/18-11
-2022/18-11
-2022/18-11
-2010/5-18
-2010/5-18
-2014/6-22
-2019/6-03
-2019/6-03
-2019/6-03
-2021/12-16
-2024/10-14
-2025/06-10
-2025/06-10
-
-37
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 08.11.2006 | 01.01.2007 | Erlass | Erstfassung | 2006 S. 193 |
+| 07.11.2007 | 01.01.2008 | § 3 Abs. 3 | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 13 Abs. 4 | eingefügt | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 14 Abs. 2 | eingefügt | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 20 Abs. 1<sup>bis</sup> | eingefügt | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 21 Abs. 1, lit. a), 2. | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 33 Abs. 2, lit. a) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 33 Abs. 2, lit. b) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 33 Abs. 2, lit. c) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 33 Abs. 2, lit. e) | aufgehoben | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 33 Abs. 4 | eingefügt | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 34 | totalrevidiert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 35 Abs. 2, lit. b) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 35 Abs. 5, lit. a) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 35 Abs. 5, lit. c) | eingefügt | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 36 Abs. 1, lit. a) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 36 Abs. 1, lit. b) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 36 Abs. 1, lit. e) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 36 Abs. 1, lit. f) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 36a | eingefügt | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 37 Abs. 2 | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 37 Abs. 5 | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 38 Abs. 1, lit. d) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 38 Abs. 1, lit. e) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 38 Abs. 2 | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 38 Abs. 3 | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 39 Abs. 3 | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 39 Abs. 5 | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 42 Abs. 3 | eingefügt | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 43 | totalrevidiert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 47 | aufgehoben | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 48 | aufgehoben | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 49 Abs. 1, lit. a) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 49 Abs. 1, lit. c) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 49 Abs. 3 | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 49a | eingefügt | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 50 Abs. 1, lit. c) | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 50 Abs. 2 | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 53 Abs. 4<sup>bis</sup> | eingefügt | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 53 Abs. 5 | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 56 Abs. 2 | geändert | 2007 S. 519 |
+| 07.11.2007 | 01.01.2008 | § 59 | totalrevidiert | 2007 S. 519 |
+| 15.09.2010 | 01.01.2011 | § 3 Abs. 1 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 4 Abs. 1 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 4 Abs. 2 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 14 Abs. 2 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 18 Abs. 1 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 21 Abs. 1, lit. a), 2. | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 21 Abs. 1, lit. c) | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 35 Abs. 4 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 49 Abs. 1, lit. a) | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 50 Abs. 1, lit. b) | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 54 Abs. 2 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 56 | Titel geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 56 Abs. 1 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 56 Abs. 1, lit. a) | eingefügt | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 56 Abs. 1, lit. b) | eingefügt | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 56 Abs. 2 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 56 Abs. 3 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 57 Abs. 1 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 61 Abs. 1 | geändert | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 61 Abs. 1, lit. a) | eingefügt | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 61 Abs. 1, lit. b) | eingefügt | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 62 | aufgehoben | 2010/5-18 |
+| 15.09.2010 | 01.01.2011 | § 63 | aufgehoben | 2010/5-18 |
+| 30.05.2012 | 01.01.2013 | Ingress | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 50 Abs. 1, lit. a) | geändert | 2012/6-07 |
+| 07.11.2012 | 01.01.2013 | § 3 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 3 Abs. 2 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 20 Abs. 1<sup>bis</sup> | aufgehoben | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 35 Abs. 3 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 36a Abs. 2 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 37 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 39 | Titel geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 39 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 39 Abs. 3 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 39 Abs. 4 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 39 Abs. 5 | aufgehoben | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 39 Abs. 6 | aufgehoben | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 40 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 1, lit. a) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 1, lit. b) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 1, lit. c) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 1, lit. d) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 1, lit. e) | eingefügt | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 1, lit. f) | eingefügt | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 2 | aufgehoben | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 41 Abs. 3 | eingefügt | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 42 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 42 Abs. 2 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 42 Abs. 3 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 43 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 43 Abs. 2 | eingefügt | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 43a | eingefügt | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 49 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 49 Abs. 1, lit. a) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 49 Abs. 1, lit. c) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 50 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 50 Abs. 1, lit. a) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 50 Abs. 1, lit. c) | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 53 Abs. 1 | geändert | 2012/7-30 |
+| 07.11.2012 | 01.01.2013 | § 54 Abs. 2 | aufgehoben | 2012/7-30 |
+| 30.10.2013 | 01.01.2014 | § 28 | aufgehoben | 2013/7-19 |
+| 30.10.2013 | 01.01.2014 | § 29 | aufgehoben | 2013/7-19 |
+| 22.10.2014 | 01.01.2015 | § 55 Abs. 1 | geändert | 2014/6-08 |
+| 22.10.2014 | 01.01.2015 | § 61 Abs. 1, lit. a) | geändert | 2014/6-08 |
+| 17.12.2014 | 01.01.2015 | § 39 Abs. 2 | geändert | 2014/6-22 |
+| 17.12.2014 | 01.01.2015 | § 63a | eingefügt | 2014/6-22 |
+| 14.09.2016 | 01.08.2017 | Ingress | geändert | 2017/5-10 |
+| 14.09.2016 | 01.08.2017 | Titel 3. | aufgehoben | 2017/5-10 |
+| 14.09.2016 | 01.08.2017 | § 27 | aufgehoben | 2017/5-10 |
+| 14.09.2016 | 01.08.2017 | § 30 | aufgehoben | 2017/5-10 |
+| 14.09.2016 | 01.08.2017 | § 31 | aufgehoben | 2017/5-10 |
+| 14.09.2016 | 01.08.2017 | § 32 | aufgehoben | 2017/5-10 |
+| 27.09.2017 | 01.01.2018 | Ingress | geändert | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 10 Abs. 1 | geändert | 2017/9-15 |
+| 25.10.2017 | 01.01.2018 | § 3 Abs. 3 | geändert | 2017/9-22 |
+| 07.11.2018 | 01.01.2019 | § 1 Abs. 1, lit. e) | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 1 Abs. 2 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 33 Abs. 2 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 33 Abs. 2, lit. a) | aufgehoben | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 33 Abs. 2, lit. b) | aufgehoben | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 33 Abs. 2, lit. c) | aufgehoben | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 33 Abs. 2, lit. d) | aufgehoben | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 34 Abs. 1 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 35 Abs. 1<sup>bis</sup> | eingefügt | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 35 Abs. 1<sup>ter</sup> | eingefügt | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 35 Abs. 6 | aufgehoben | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 36a Abs. 2 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 39 Abs. 3 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 49a Abs. 2 | geändert | 2018/7-19 |
+| 26.06.2019 | 01.01.2020 | § 11 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 14 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 15 | Titel geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 15 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 15 Abs. 1, lit. c) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 15 Abs. 1, lit. d) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 16 Abs. 1, lit. d) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 | Titel geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 1, lit. a) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 1, lit. b) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 1, lit. c) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 1, lit. d) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 2 | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 18 Abs. 3 | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 19 Abs. 2 | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 21 Abs. 1, lit. a), 2. | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 21 Abs. 1, lit. e) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 21 Abs. 1, lit. f) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 21 Abs. 1, lit. h) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 22 | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 24 Abs. 1, lit. d) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 25 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 25 Abs. 3 | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 34 Abs. 2 | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 35 Abs. 1<sup>quater</sup> | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 35 Abs. 1<sup>quinquies</sup> | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 35 Abs. 2, lit. a) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 35 Abs. 3 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 35 Abs. 4 | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 38 Abs. 1, lit. a) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 38 Abs. 1, lit. b) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 38 Abs. 1, lit. d) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 38 Abs. 1, lit. e) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 38 Abs. 3 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 38 Abs. 4 | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 39 Abs. 2 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 39 Abs. 2, lit. a) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 39 Abs. 2, lit. b) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 39 Abs. 2, lit. c) | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 39 Abs. 2<sup>bis</sup> | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 39a | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 41 Abs. 1, lit. a) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 41 Abs. 1, lit. b) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 41 Abs. 1, lit. c) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 41 Abs. 1, lit. d) | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 43a Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 44 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 45 Abs. 1 | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | Titel 4.3. | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 61 Abs. 1, lit. a) | geändert | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 63a | aufgehoben | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 63b | eingefügt | 2019/6-03 |
+| 26.06.2019 | 01.01.2020 | § 63c | eingefügt | 2019/6-03 |
+| 31.03.2021 | 01.01.2022 | Erlasstitel | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | Ingress | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | Titel 1.1. | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 1 | Titel geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 1 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 1 Abs. 1, lit. a) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 1 Abs. 1, lit. b) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 1 Abs. 1, lit. c) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 1 Abs. 1, lit. d) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 1 Abs. 1, lit. e) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 1 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 1a | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 1b | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 2 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 3 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 3 Abs. 1<sup>bis</sup> | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 3a | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 3b | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 4a | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 5 | Titel geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 5 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 5 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 5 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 6 | aufgehoben | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 7 | aufgehoben | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 7a | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 8 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 8 Abs. 1, lit. a) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 8 Abs. 1, lit. b) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 9 | Titel geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 9 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 10 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 11 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 11 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 12 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 12 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 13 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 13 Abs. 4 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 14 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 14 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 15 Abs. 1, lit. d) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 17 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 18 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 18 Abs. 1, lit. b) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 18 Abs. 1, lit. c) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 18 Abs. 1, lit. d) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 18 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 18 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 19 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 19 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 20 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 20 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 20 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 21 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 21 Abs. 1, lit. b) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 21 Abs. 1, lit. b), 1. | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 21 Abs. 1, lit. b), 2. | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 21 Abs. 1, lit. c) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 21 Abs. 1, lit. g) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 21 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 23 | Titel geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 23 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 23 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 25 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 25 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 26 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | Titel 3<sup>bis</sup>. | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 32a | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 32b | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 32c | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | Titel 4.1. | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 33 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 33 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 33 Abs. 2<sup>bis</sup> | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 33 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 33 Abs. 4 | aufgehoben | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 35 Abs. 1<sup>ter</sup> | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 35 Abs. 1<sup>quater</sup> | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 35 Abs. 1<sup>quinquies</sup> | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 36 Abs. 1, lit. d) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 36 Abs. 1, lit. f) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 36a Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 36a Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 36a Abs. 2, lit. a) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 36a Abs. 2, lit. b) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 36a Abs. 3 | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 37 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 37 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 37 Abs. 2, lit. a) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 37 Abs. 2, lit. b) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 37 Abs. 2, lit. c) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 37 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 37 Abs. 4 | aufgehoben | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 37 Abs. 5 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 38 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 38 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 38 Abs. 4 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 39 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 39 Abs. 2, lit. a) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 39 Abs. 2, lit. b) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 39 Abs. 2, lit. c) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 39 Abs. 2<sup>bis</sup> | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 39 Abs. 4 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 39 Abs. 4<sup>bis</sup> | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 39a Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 39a Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 39a Abs. 4 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 40 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 41 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 42 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 42 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 43 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 43 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 43a Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 45 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 46 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 49a Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 49a Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 49a Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 50 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 50 Abs. 1, lit. b) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 50 Abs. 1, lit. c) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 51 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 52 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | Titel 5.1<sup>bis</sup>. | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 52a | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | Titel 5.2. | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 53 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 53 Abs. 1, lit. a) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 53 Abs. 1, lit. b) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 53 Abs. 1, lit. c) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 53 Abs. 1<sup>bis</sup> | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 53 Abs. 1<sup>ter</sup> | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 53 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 53 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 53 Abs. 4 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 53 Abs. 4<sup>bis</sup> | aufgehoben | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 53 Abs. 5 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 54 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 54 Abs. 1, lit. a) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 54 Abs. 1, lit. b) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 54 Abs. 1, lit. c) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 54 Abs. 1, lit. d) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 54 Abs. 1<sup>bis</sup> | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 54 Abs. 1<sup>ter</sup> | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 54 Abs. 3 | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 54 Abs. 4 | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 55 | Titel geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 55 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | Titel 5.3 | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 56 | aufgehoben | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 56a | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 56b | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 57 | Titel geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 57 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 57 Abs. 2 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 57 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 58 | Titel geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 58 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 58a | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 59 | aufgehoben | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 60 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 60 Abs. 1, lit. b) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 60 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 63c Abs. 1 | geändert | 2021/12-16 |
+| 26.10.2022 | 01.01.2023 | § 1b Abs. 2 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 3 Abs. 1<sup>bis</sup> | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 3 Abs. 3 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 3a Abs. 1 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 3a Abs. 2 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 3a Abs. 3 | eingefügt | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 4a Abs. 1 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 4a Abs. 1, lit. a) | eingefügt | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 4a Abs. 1, lit. b) | eingefügt | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 7a Abs. 1 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 20 Abs. 1 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 35 Abs. 1 | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 35 Abs. 2<sup>bis</sup> | eingefügt | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 39 Abs. 4<sup>ter</sup> | eingefügt | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 61 Abs. 1, lit. b) | geändert | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 61 Abs. 1, lit. c) | eingefügt | 2022/18-11 |
+| 26.10.2022 | 01.01.2023 | § 61 Abs. 1, lit. d) | eingefügt | 2022/18-11 |
+| 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 13.03.2024 | 01.07.2024 | § 26 | aufgehoben | 2024/04-03 |
+| 30.10.2024 | 01.01.2025 | § 3 Abs. 3 | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 20 Abs. 2 | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 20 Abs. 2<sup>bis</sup> | eingefügt | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 32a Abs. 1 | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 36 Abs. 1, lit. f) | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 36 Abs. 1, lit. g) | eingefügt | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 49 Abs. 1, lit. a) | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 53 Abs. 5 | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 63d | eingefügt | 2024/10-14 |
+| 13.08.2025 | 01.01.2026 | § 1a Abs. 1<sup>bis</sup> | eingefügt | 2025/06-10 |
+| 13.08.2025 | 01.01.2026 | § 63e | eingefügt | 2025/06-10 |
+| 13.08.2025 | 01.01.2026 | § 64 Abs. 2 | eingefügt | 2025/06-10 |
+| 18.02.2026 | 01.08.2026 | Ingress | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 1 | Titel geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 1 Abs. 1 | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 1 Abs. 1, lit. c) | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 1 Abs. 2 | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 2 Abs. 1 | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 2 Abs. 2 | aufgehoben | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 3b Abs. 1 | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 23 | Titel geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 23 Abs. 1 | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 23 Abs. 2 | geändert | 2026/05-05 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 193 |
+| Erlasstitel | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| Ingress | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| Ingress | 14.09.2016 | 01.08.2017 | geändert | 2017/5-10 |
+| Ingress | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
+| Ingress | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| Ingress | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
+| Titel 1.1. | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 1 | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
+| § 1 | 18.02.2026 | 01.08.2026 | Titel geändert | 2026/05-05 |
+| § 1 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 1 Abs. 1 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
+| § 1 Abs. 1, lit. a) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 1 Abs. 1, lit. b) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 1 Abs. 1, lit. c) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 1 Abs. 1, lit. c) | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
+| § 1 Abs. 1, lit. d) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 1 Abs. 1, lit. e) | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 1 Abs. 1, lit. e) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 1 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 1 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 1 Abs. 2 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
+| § 1a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 1a Abs. 1<sup>bis</sup> | 13.08.2025 | 01.01.2026 | eingefügt | 2025/06-10 |
+| § 1b | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 1b Abs. 2 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 2 Abs. 1 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
+| § 2 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 2 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 2 Abs. 2 | 18.02.2026 | 01.08.2026 | aufgehoben | 2026/05-05 |
+| § 3 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 3 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 3 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 3 Abs. 1<sup>bis</sup> | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 3 Abs. 1<sup>bis</sup> | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 3 Abs. 2 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 3 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 3 Abs. 3 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-22 |
+| § 3 Abs. 3 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 3 Abs. 3 | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
+| § 3a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 3a Abs. 1 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 3a Abs. 2 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 3a Abs. 3 | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
+| § 3b | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 3b Abs. 1 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
+| § 4 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 4 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 4a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 4a Abs. 1 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 4a Abs. 1, lit. a) | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
+| § 4a Abs. 1, lit. b) | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
+| § 5 | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
+| § 5 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 5 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 5 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 6 | 31.03.2021 | 01.01.2022 | aufgehoben | 2021/12-16 |
+| § 7 | 31.03.2021 | 01.01.2022 | aufgehoben | 2021/12-16 |
+| § 7a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 7a Abs. 1 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 8 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 8 Abs. 1, lit. a) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 8 Abs. 1, lit. b) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 9 | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
+| § 9 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 10 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
+| § 10 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 11 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 11 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 11 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 12 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 12 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 13 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 13 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 13 Abs. 4 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 14 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 14 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 14 Abs. 2 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 14 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 14 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 15 | 26.06.2019 | 01.01.2020 | Titel geändert | 2019/6-03 |
+| § 15 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 15 Abs. 1, lit. c) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 15 Abs. 1, lit. d) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 15 Abs. 1, lit. d) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 16 Abs. 1, lit. d) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 17 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 18 | 26.06.2019 | 01.01.2020 | Titel geändert | 2019/6-03 |
+| § 18 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 18 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 18 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 18 Abs. 1, lit. a) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 18 Abs. 1, lit. b) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 18 Abs. 1, lit. b) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 18 Abs. 1, lit. c) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 18 Abs. 1, lit. c) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 18 Abs. 1, lit. d) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 18 Abs. 1, lit. d) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 18 Abs. 2 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 18 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 18 Abs. 3 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 18 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 19 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 19 Abs. 2 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 19 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 20 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 20 Abs. 1 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 20 Abs. 1<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 20 Abs. 1<sup>bis</sup> | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
+| § 20 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 20 Abs. 2 | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
+| § 20 Abs. 2<sup>bis</sup> | 30.10.2024 | 01.01.2025 | eingefügt | 2024/10-14 |
+| § 20 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 21 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 21 Abs. 1, lit. a), 2. | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 21 Abs. 1, lit. a), 2. | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 21 Abs. 1, lit. a), 2. | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 21 Abs. 1, lit. b) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 21 Abs. 1, lit. b), 1. | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 21 Abs. 1, lit. b), 2. | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 21 Abs. 1, lit. c) | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 21 Abs. 1, lit. c) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 21 Abs. 1, lit. e) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 21 Abs. 1, lit. f) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 21 Abs. 1, lit. g) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 21 Abs. 1, lit. h) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 21 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 22 | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 23 | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
+| § 23 | 18.02.2026 | 01.08.2026 | Titel geändert | 2026/05-05 |
+| § 23 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 23 Abs. 1 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
+| § 23 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 23 Abs. 2 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
+| § 24 Abs. 1, lit. d) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 25 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 25 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 25 Abs. 3 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 25 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 26 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
+| § 26 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| Titel 3. | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
+| § 27 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
+| § 28 | 30.10.2013 | 01.01.2014 | aufgehoben | 2013/7-19 |
+| § 29 | 30.10.2013 | 01.01.2014 | aufgehoben | 2013/7-19 |
+| § 30 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
+| § 31 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
+| § 32 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
+| Titel 3<sup>bis</sup>. | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 32a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 32a Abs. 1 | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
+| § 32b | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 32c | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| Titel 4.1. | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 33 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 33 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 33 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 33 Abs. 2, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 33 Abs. 2, lit. a) | 07.11.2018 | 01.01.2019 | aufgehoben | 2018/7-19 |
+| § 33 Abs. 2, lit. b) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 33 Abs. 2, lit. b) | 07.11.2018 | 01.01.2019 | aufgehoben | 2018/7-19 |
+| § 33 Abs. 2, lit. c) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 33 Abs. 2, lit. c) | 07.11.2018 | 01.01.2019 | aufgehoben | 2018/7-19 |
+| § 33 Abs. 2, lit. d) | 07.11.2018 | 01.01.2019 | aufgehoben | 2018/7-19 |
+| § 33 Abs. 2, lit. e) | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 519 |
+| § 33 Abs. 2<sup>bis</sup> | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 33 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 33 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 33 Abs. 4 | 31.03.2021 | 01.01.2022 | aufgehoben | 2021/12-16 |
+| § 34 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 519 |
+| § 34 Abs. 1 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 34 Abs. 2 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 35 Abs. 1 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 35 Abs. 1<sup>bis</sup> | 07.11.2018 | 01.01.2019 | eingefügt | 2018/7-19 |
+| § 35 Abs. 1<sup>ter</sup> | 07.11.2018 | 01.01.2019 | eingefügt | 2018/7-19 |
+| § 35 Abs. 1<sup>ter</sup> | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 35 Abs. 1<sup>quater</sup> | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 35 Abs. 1<sup>quater</sup> | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 35 Abs. 1<sup>quinquies</sup> | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 35 Abs. 1<sup>quinquies</sup> | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 35 Abs. 2, lit. a) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 35 Abs. 2, lit. b) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 35 Abs. 2<sup>bis</sup> | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
+| § 35 Abs. 3 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 35 Abs. 3 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 35 Abs. 4 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 35 Abs. 4 | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 35 Abs. 5, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 35 Abs. 5, lit. c) | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 35 Abs. 6 | 07.11.2018 | 01.01.2019 | aufgehoben | 2018/7-19 |
+| § 36 Abs. 1, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 36 Abs. 1, lit. b) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 36 Abs. 1, lit. d) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 36 Abs. 1, lit. e) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 36 Abs. 1, lit. f) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 36 Abs. 1, lit. f) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 36 Abs. 1, lit. f) | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
+| § 36 Abs. 1, lit. g) | 30.10.2024 | 01.01.2025 | eingefügt | 2024/10-14 |
+| § 36a | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 36a Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 36a Abs. 2 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 36a Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 36a Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 36a Abs. 2, lit. a) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 36a Abs. 2, lit. b) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 36a Abs. 3 | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 37 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 37 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 37 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 37 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 37 Abs. 2, lit. a) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 37 Abs. 2, lit. b) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 37 Abs. 2, lit. c) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 37 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 37 Abs. 4 | 31.03.2021 | 01.01.2022 | aufgehoben | 2021/12-16 |
+| § 37 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 37 Abs. 5 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 38 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 38 Abs. 1, lit. a) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 38 Abs. 1, lit. b) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 38 Abs. 1, lit. d) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 38 Abs. 1, lit. d) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 38 Abs. 1, lit. e) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 38 Abs. 1, lit. e) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 38 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 38 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 38 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 38 Abs. 3 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 38 Abs. 4 | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 38 Abs. 4 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 39 | 07.11.2012 | 01.01.2013 | Titel geändert | 2012/7-30 |
+| § 39 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 39 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 39 Abs. 2 | 17.12.2014 | 01.01.2015 | geändert | 2014/6-22 |
+| § 39 Abs. 2 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 39 Abs. 2, lit. a) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 39 Abs. 2, lit. a) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 39 Abs. 2, lit. b) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 39 Abs. 2, lit. b) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 39 Abs. 2, lit. c) | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 39 Abs. 2, lit. c) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 39 Abs. 2<sup>bis</sup> | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 39 Abs. 2<sup>bis</sup> | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 39 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 39 Abs. 3 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 39 Abs. 3 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 39 Abs. 4 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 39 Abs. 4 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 39 Abs. 4<sup>bis</sup> | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 39 Abs. 4<sup>ter</sup> | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
+| § 39 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 39 Abs. 5 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
+| § 39 Abs. 6 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
+| § 39a | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 39a Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 39a Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 39a Abs. 4 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 40 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 40 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 41 Abs. 1, lit. a) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 41 Abs. 1, lit. a) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 41 Abs. 1, lit. b) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 41 Abs. 1, lit. b) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 41 Abs. 1, lit. c) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 41 Abs. 1, lit. c) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 41 Abs. 1, lit. d) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 41 Abs. 1, lit. d) | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 41 Abs. 1, lit. e) | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
+| § 41 Abs. 1, lit. f) | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
+| § 41 Abs. 2 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
+| § 41 Abs. 3 | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
+| § 41 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 42 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 42 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 42 Abs. 2 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 42 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 42 Abs. 3 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 42 Abs. 3 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 43 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 519 |
+| § 43 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 43 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 43 Abs. 2 | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
+| § 43 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 43a | 07.11.2012 | 01.01.2013 | eingefügt | 2012/7-30 |
+| § 43a Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 43a Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 44 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 45 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 45 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 46 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| Titel 4.3. | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 47 | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 519 |
+| § 48 | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 519 |
+| § 49 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 49 Abs. 1, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 49 Abs. 1, lit. a) | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 49 Abs. 1, lit. a) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 49 Abs. 1, lit. a) | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
+| § 49 Abs. 1, lit. c) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 49 Abs. 1, lit. c) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 49 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 49a | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 49a Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 49a Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 49a Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 49a Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 50 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 50 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 50 Abs. 1, lit. a) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 50 Abs. 1, lit. a) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 50 Abs. 1, lit. b) | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 50 Abs. 1, lit. b) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 50 Abs. 1, lit. c) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 50 Abs. 1, lit. c) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 50 Abs. 1, lit. c) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 50 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 51 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 52 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| Titel 5.1<sup>bis</sup>. | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 52a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| Titel 5.2. | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 53 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 53 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 53 Abs. 1, lit. a) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 53 Abs. 1, lit. b) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 53 Abs. 1, lit. c) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 53 Abs. 1<sup>bis</sup> | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 53 Abs. 1<sup>ter</sup> | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 53 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 53 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 53 Abs. 4 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 53 Abs. 4<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 53 Abs. 4<sup>bis</sup> | 31.03.2021 | 01.01.2022 | aufgehoben | 2021/12-16 |
+| § 53 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 53 Abs. 5 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 53 Abs. 5 | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
+| § 54 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 54 Abs. 1, lit. a) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 54 Abs. 1, lit. b) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 54 Abs. 1, lit. c) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 54 Abs. 1, lit. d) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 54 Abs. 1<sup>bis</sup> | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 54 Abs. 1<sup>ter</sup> | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 54 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 54 Abs. 2 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
+| § 54 Abs. 3 | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 54 Abs. 4 | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 55 | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
+| § 55 Abs. 1 | 22.10.2014 | 01.01.2015 | geändert | 2014/6-08 |
+| § 55 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| Titel 5.3 | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 56 | 15.09.2010 | 01.01.2011 | Titel geändert | 2010/5-18 |
+| § 56 | 31.03.2021 | 01.01.2022 | aufgehoben | 2021/12-16 |
+| § 56 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 56 Abs. 1, lit. a) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
+| § 56 Abs. 1, lit. b) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
+| § 56 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 56 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 56 Abs. 3 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 56a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 56b | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 57 | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
+| § 57 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 57 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 57 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 57 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 58 | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
+| § 58 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 58a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 59 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 519 |
+| § 59 | 31.03.2021 | 01.01.2022 | aufgehoben | 2021/12-16 |
+| § 60 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 60 Abs. 1, lit. b) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 60 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 61 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| § 61 Abs. 1, lit. a) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
+| § 61 Abs. 1, lit. a) | 22.10.2014 | 01.01.2015 | geändert | 2014/6-08 |
+| § 61 Abs. 1, lit. a) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
+| § 61 Abs. 1, lit. b) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
+| § 61 Abs. 1, lit. b) | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 61 Abs. 1, lit. c) | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
+| § 61 Abs. 1, lit. d) | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
+| § 62 | 15.09.2010 | 01.01.2011 | aufgehoben | 2010/5-18 |
+| § 63 | 15.09.2010 | 01.01.2011 | aufgehoben | 2010/5-18 |
+| § 63a | 17.12.2014 | 01.01.2015 | eingefügt | 2014/6-22 |
+| § 63a | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
+| § 63b | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 63c | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
+| § 63c Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 63d | 30.10.2024 | 01.01.2025 | eingefügt | 2024/10-14 |
+| § 63e | 13.08.2025 | 01.01.2026 | eingefügt | 2025/06-10 |
+| § 64 Abs. 2 | 13.08.2025 | 01.01.2026 | eingefügt | 2025/06-10 |
+
+[^1]: SAR 428.500
+[^2]: SAR 210.300
+[^3]: SAR 831.100
+[^4]: SAR 421.100
+[^5]: SAR 421.315
+[^6]: SR 831.20
+[^7]: SR 211.222.338
+[^8]: SR 831.201
+[^9]: SR 830.1
+[^10]: Interkantonale Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002 (SAR 428.030)
+[^11]: Föderation der Branchenverbände der Dienstleister für Menschen mit Unterstützungsbedarf
+[^12]: IBB der Schweizerischen Sozialdirektorenkonferenz Ost plus Kanton Zürich
+[^13]: Diese Richtlinie kann unter www.sodk.ch eingesehen werden.
+[^14]: Die SIA-Norm kann bezogen werden unter www.webnorm.ch und ist einsehbar beim BKS.
+[^15]: SAR 831.315
