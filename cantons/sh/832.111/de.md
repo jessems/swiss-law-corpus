@@ -3,17 +3,15 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2026-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/832.111/versions/2035/show_as_json"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
-format: "lexwork"
+format: "pdf-tagged"
 ---
-
-832.111
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-Vom 09.07.1996 (Stand 01.01.2026)
+Vom 9. Juli 1996 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -29,11 +27,12 @@ beschliesst:
 
 <sup>2</sup> Aufgabe des Regierungsrates ist:
 
-- a) der Abschluss der Vereinbarung mit der AHV-Ausgleichskasse betreffend die Verwaltungskostenentschädigung
+- a) \*…
 - b) die Behandlung von Aufsichtsbeschwerden
 
 <sup>3</sup> Aufgabe des Departements des Innern ist:
 
+- d) \* der Abschluss der Vereinbarung mit der Sozialversicherungsanstalt Schaffhausen betreffend die Verwaltungskostenentschädigung
 - a) die Abrechnung mit dem Bund
 - b) die Genehmigung von Jahresrechnung und Jahresbericht der AHV-Ausgleichskasse betreffend die Durchführung des Dekrets
 - c) der Abschluss von allfälligen Vereinbarungen mit den Versicherern betreffend die Auszahlung an die Versicherer gemäss § 18 Abs. 1 des Dekrets
@@ -50,8 +49,8 @@ beschliesst:
 - f) die Abrechnung mit dem Kanton über die ausbezahlten Beiträge
 - g) der Entscheid über Gesuche um Befreiung von der Versicherungspflicht
 - h) \* die Vergütung des bundesrechtlich festgelegten Anteils der offenen Forderungen an die Versicherer und die Entgegennahme der Rückzahlungen gemäss Art. 64a Abs. 4 und 5 KVG
-- i) \* …
-- j) \* die Information der Gemeinden über säumige Prämienzahlerinnen und ‑zahler
+- i) \*…
+- j) \* die Information der Gemeinden über säumige Prämienzahlerinnen und -zahler
 
 <sup>2</sup> Die Buchhaltung und Geschäftsführung der AHV-Ausgleichskasse betreffend die Durchführung der Prämienverbilligung wird jährlich von einer unabhängigen Revisionsstelle geprüft, die auch für die Revision der AHV-Ausgleichskasse zuständig ist. Diese stellt den Bericht dem Departement des Innern zu.
 
@@ -61,7 +60,7 @@ beschliesst:
 
 - a) die Prüfung des Versicherungsobligatoriums
 - b) die Zuweisung von Personen, welche der Versicherungspflicht nicht nachkommen, zu einem Versicherer
-- c) \* …
+- c) \*…
 - d) \* die Mitwirkung bei der Überprüfung unvollständiger Anträge auf Prämienverbilligung
 - e) die Mitwirkung bei der Information der Bezugsberechtigten und der Bevölkerung
 - f) \* die Beratung und Unterstützung der Personen, die ihrer Prämienzahlungspflicht nicht nachkommen können gemäss § 26b Abs. 3 des Dekrets
@@ -165,7 +164,7 @@ beschliesst:
 
 <sup>3</sup> Sozialhilfebehörden und andere unterstützende Stellen können eine Auszahlung der Beiträge im Sinne von § 18 des Dekrets ohne ausdrückliche Zustimmung der Betroffenen verlangen, wenn sie nachweisen, dass sie die Prämien bezahlt haben.
 
-###### § 19–19<sup>bis</sup> \* …
+###### § 19–19<sup>bis</sup> \*…
 
 ###### § 20 Ergänzungsleistungen
 
@@ -221,7 +220,7 @@ beschliesst:
 
 <sup>1</sup> Die Sozialhilfebehörde meldet der AHV-Ausgleichskasse innert zwei Monaten nach Eingang der Meldung nach § 26b Abs. 2 des Dekrets die Personen, die wirtschaftliche Sozialhilfe beziehen.
 
-###### § 24b–24f \* …
+###### § 24b–24f \*…
 
 ###### § 24g \* Einem Verlustschein gleichzusetzende Rechtstitel
 
@@ -239,7 +238,7 @@ beschliesst:
 
 ###### § 25 Versicherungspflicht
 
-<sup>1</sup> Im Laufe des Jahres 1996 überprüfen die Gemeinden den Versicherungsschutz sämtlicher Gemeindeeinwohnerinnen und ‑einwohner.
+<sup>1</sup> Im Laufe des Jahres 1996 überprüfen die Gemeinden den Versicherungsschutz sämtlicher Gemeindeeinwohnerinnen und -einwohner.
 
 <sup>2</sup> Versicherungspflichtige Personen, bei denen das Bestehen eines genügenden Versicherungsschutzes nicht aufgrund der Mitgliederlisten der Krankenversicherer erkannt werden kann, sind durch die Gemeinden vor Ablauf des 3. Quartals schriftlich aufzufordern, einen Versicherungsnachweis beizubringen bzw. ein Gesuch um Befreiung von der Versicherungspflicht einzureichen.
 
@@ -259,24 +258,24 @@ beschliesst:
 
 ###### § A1-0.1 \* Schwellenwert für den Bezug der Steuer- und Personendaten gemäss § 14 Abs. 1 und 1<sup>bis</sup> des Dekrets
 
-<sup>1</sup>
+1
 
-- a) Reineinkommen
-- b) Steuerpflichtiges Vermögen
+- a) Reineinkommen Fr. 150'000.00
+- b) Steuerpflichtiges Vermögen Fr. 600'000.00
 
 ###### § A1-1 \* Berechnungsgrundlagen, ordentliches Verfahren
 
 <sup>1</sup> Die anrechenbaren Prämien gemäss § 11 des Dekrets (Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen und Neuhausen am Rheinfall) wie folgt festgelegt: \*
 
-- a) \* Personen der Jahrgänge 2000 und älter:
-- b) \* Personen der Jahrgänge 2001 – 2007:
-- c) \* Kinder (Jahrgänge 2008 und jünger):
+- a) \* Personen der Jahrgänge 2000 und älter: Fr. 5'947.00
+- b) \* Personen der Jahrgänge 2001 – 2007: Fr. 3'879.00
+- c) \* Kinder (Jahrgänge 2008 und jünger): Fr. 1'387.00
 
 <sup>2</sup> Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden) gelten folgende Richtprämien:
 
-- a) \* Personen der Jahrgänge 2000 und älter:
-- b) \* Personen der Jahrgänge 2001 – 2007:
-- c) \* Kinder (Jahrgänge 2008 und jünger):
+- a) \* Personen der Jahrgänge 2000 und älter: Fr. 5'620.00
+- b) \* Personen der Jahrgänge 2001 – 2007: Fr. 3'618.00
+- c) \* Kinder (Jahrgänge 2008 und jünger): Fr. 1'295.00
 
 <sup>3</sup> Zur Bestimmung des anrechenbaren Einkommens im Sinne von § 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2026 verfügbar sind. \*
 
@@ -284,31 +283,29 @@ beschliesst:
 
 <sup>1</sup> Antragsformulare sind durch die AHV-Ausgleichskasse in der Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12 des Dekrets über den Vollzug des Krankenversicherungsgesetzes die folgenden Grenzwerte unterschreitet:
 
-- a) \* Alleinstehende Jahrgang 2000 und älter:
-- b) \* Alleinstehende Jahrgang 2001 bis 2005:
-- c) \* Verheiratete (gemeinsam besteuert):
-- d) \* Zuschlag pro Kind Jahrgang 2008 und jünger:
-- e) \* Zuschlag pro Kind Jahrgang 2006 / 2007:
+- a) \* Alleinstehende Jahrgang 2000 und älter: Fr. 39'647.00
+- b) \* Alleinstehende Jahrgang 2001 bis 2005: Fr. 25'860.00
+- c) \* Verheiratete (gemeinsam besteuert): Fr. 79'294.00
+- d) \* Zuschlag pro Kind Jahrgang 2008 und jünger: Fr. 9'247.00
+- e) \* Zuschlag pro Kind Jahrgang 2006 / 2007: Fr. 25'860.00
 
 <sup>2</sup> Für die Prämienregion 2 gelten folgende Grenzwerte:
 
-- a) \* Alleinstehende Jahrgang 2000 und älter:
-- b) \* Alleinstehende Jahrgang 2001 bis 2005:
-- c) \* Verheiratete (gemeinsam besteuert):
-- d) \* Zuschlag pro Kind Jahrgang 2008 und jünger:
-- e) \* Zuschlag pro Kind Jahrgang 2006 / 2007:
+- a) \* Alleinstehende Jahrgang 2000 und älter: Fr. 37'467.00
+- b) \* Alleinstehende Jahrgang 2001 bis 2005: Fr. 24'120.00
+- c) \* Verheiratete (gemeinsam besteuert): Fr. 74'934.00
+- d) \* Zuschlag pro Kind Jahrgang 2008 und jünger: Fr. 8'634.00
+- e) \* Zuschlag pro Kind Jahrgang 2006 / 2007: Fr. 24'120.00
 
 ###### § A1-3 \* Fristen
 
 <sup>1</sup> Für das Antragsverfahren gelten die folgenden Termine:
 
-- a) \* Versand der Antragsformulare an ordentlich besteuerte Personen:
-- b) \* ordentliche Frist zur Einreichung der Anträge:
-- c) \* letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2:
+- a) \* Versand der Antragsformulare an ordentlich besteuerte Personen: bis 31. Januar 2026
+- b) \* ordentliche Frist zur Einreichung der Anträge: 30. April 2026
+- c) \* letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2: 15. Juni 2026
 
-Abl. 1996, S. 939
-
-# Änderungstabelle - Nach Beschluss
+Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
@@ -422,12 +419,16 @@ Abl. 1996, S. 939
 | 18.11.2025 | 01.01.2026 | § A1-3 Abs. 1, a) | geändert | 2025-25 |
 | 18.11.2025 | 01.01.2026 | § A1-3 Abs. 1, b) | geändert | 2025-25 |
 | 18.11.2025 | 01.01.2026 | § A1-3 Abs. 1, c) | geändert | 2025-25 |
+| 28.04.2026 | 01.08.2026 | § 1 Abs. 2, a) | aufgehoben | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 1 Abs. 3, d) | eingefügt | 2026-08 |
 
-# Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.07.1996 | 01.01.1996 | Erstfassung | Abl. 1996, S. 939 |
+| § 1 Abs. 2, a) | 28.04.2026 | 01.08.2026 | aufgehoben | 2026-08 |
+| § 1 Abs. 3, d) | 28.04.2026 | 01.08.2026 | eingefügt | 2026-08 |
 | § 2 Abs. 1, b) | 18.01.2005 | 01.01.2005 | geändert | Abl. 2005, S. 117 |
 | § 2 Abs. 1, h) | 22.05.2012 | 01.06.2012 | eingefügt | Abl. 2012, S. 745 |
 | § 2 Abs. 1, i) | 22.05.2012 | 01.06.2012 | eingefügt | Abl. 2012, S. 745 |
