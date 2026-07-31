@@ -3,500 +3,489 @@ jurisdiction: "ZG"
 number: "213.42"
 title: "Verordnung zum Gesetz über die familienergänzende Kinderbetreuung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/243291/de"
+version: "2026-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/213.42/versions/2997/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21082"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 213.42
 
-Verordnung
-zum Gesetz über die familienergänzende Kinderbetreuung
+Verordnung<br>zum Gesetz über die familienergänzende Kinderbetreuung
+
 (Kinderbetreuungsverordnung, KiBeV)
-Vom 14. November 2006 (Stand 1. Januar 2013)
+
+Vom 14. November 2006 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Zug,
-in Vollziehung der eidgenössischen Verordnung über die Aufnahme von
-Kindern zur Pflege und zur Adoption vom 19. Oktober 19771), des Gesetzes
-über die familienergänzende Kinderbetreuung vom 29. September 20052)
-sowie gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung3), *
+
+in Vollziehung der eidgenössischen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO)[^1] vom 19. Oktober 1977, des Gesetzes über die familienergänzende Kinderbetreuung (Kinderbetreuungsgesetz, KiBeG)[^2] vom 29. September 2005 sowie gestützt auf § 47 Abs. 1 Bst. d der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^3], \*
+
 beschliesst:
-§ 1
-Geltungsbereich
-1
-Diese Verordnung betrifft folgende Angebote der Tagesbetreuung, in denen Kinder unter zwölf Jahren regelmässig tagsüber betreut werden: *
-a) * Kindertagesstätten (Kinderkrippen, Horte usw.): Kindertagesstätten
-sind Einrichtungen, die mehr als 14 Wochen pro Jahr mehr als 25
-Stunden pro Woche geöffnet sind und Kinder auch über Mittag
-betreuen.
-1. * …
-2. * …
-3. * …
-b) * Tagesfamilien: Tagesfamilien betreuen Kinder tagsüber im eigenen
-Haushalt.
-c) * Mittagstische: Mittagstische sind Einrichtungen, die Betreuung und
-Verpflegung für Schulkinder während der Mittagszeit anbieten.
-d) * Randzeitenbetreuung: Die Randzeitenbetreuung ist eine Einrichtung
-zur Betreuung von Schulkindern ausserhalb der Unterrichtszeit.
 
-1)
-2)
-3)
+# 1. Allgemeine Bestimmungen \*
 
-SR 211.222.338
-BGS 213.4
-BGS 111.1
+###### § 1 Angebote der Tagesbetreuung \*
+
+<sup>1</sup> Als Angebote der Tagesbetreuung gemäss § 2 KiBeG[^4] gelten Angebote, in denen Kinder bis zum Abschluss der Oberstufe regelmässig tagsüber betreut werden. Darunter fallen: \*
+
+- a) \* Kindertagesstätten: Einrichtungen, die mehr als 14 Wochen pro Jahr während mehr als 25 Stunden pro Woche geöffnet sind und Kinder auch über Mittag betreuen. Die schulergänzende Betreuung sowie die Betreuung von Schulkindern ab Eintritt in den obligatorischen Kindergarten in Privatschulen gelten nicht als Kindertagesstätten.
+  -  …
+  -  …
+  -  …
+- b) \* Tagesfamilien: Betreuung von Kindern tagsüber im eigenen Haushalt.
+- c) \* Schulergänzende Betreuung: Betreuung von Schulkindern ab Eintritt in den freiwilligen Kindergarten ausserhalb der Unterrichtszeit im Rahmen des öffentlichen Schulbetriebs und in Sonderschulen, inkl. Ferienbetreuung. Schulische Ferienbetreuungsangebote, die ausserhalb der schulergänzenden Betreuungsstrukturen stattfinden, wie beispielsweise Sportwochen und Ferienlager, fallen nicht darunter.
+- d) \* Betreuung in Privatschulen: Betreuung von Schulkindern ab Eintritt in den obligatorischen Kindergarten ausserhalb der Unterrichtszeit in Privatschulen, inkl. Ferienbetreuung. Ferienbetreuungsangebote, die ausserhalb der schulischen Betreuungsstrukturen stattfinden, wie beispielsweise Sportwochen und Ferienlager, fallen nicht darunter.
+
+<sup>2</sup> Nicht als Angebot der Tagesbetreuung im Sinne des KiBeG gilt insbesondere die Kinderbetreuung durch Personen ohne Erwerbsabsicht (z.B. Betreuung durch Verwandte oder Nachbardienste) sowie durch Nannys. \*
+
+- a) \* …
+- b) \* …
+- c) \* …
+
+###### § 1a \* Mindestanforderungen an das bedarfsgerechte Angebot der Einwohnergemeinden in Kindertagesstätten und Tagesfamilien
+
+<sup>1</sup> Die Einwohnergemeinden können das bedarfsgerechte Angebot gemäss § 2a KiBeG[^5] in Zusammenarbeit mit privaten Einrichtungen sicherstellen.
+
+<sup>2</sup> Das bedarfsgerechte Angebot deckt mindestens die Dauer von Montag bis Freitag, 7.00 bis 18.00 Uhr, ab.
+
+<sup>3</sup> Nicht abgedeckt werden müssen höchstens zwei Ferienwochen in der Schulferienzeit der öffentlichen Schulen, die Weihnachtsferien der öffentlichen Schulen sowie Ostermontag, Pfingstmontag, der 1. August und die gesetzlich anerkannten kantonalen Feiertage.
+
+<sup>4</sup> Die Erziehungsberechtigten sind selbst für die Organisation eines Betreuungsplatzes zuständig. Gelingt ihnen dies nicht, unterstützen die Einwohnergemeinden beratend und vermittelnd, damit innert angemessener Frist ein geeigneter Platz von einem Betreuungsanbietenden angeboten werden kann.
+
+<sup>5</sup> Die Einwohnergemeinden stellen sicher, dass das bedarfsgerechte Angebot auch für Kinder mit besonderen Bedürfnissen gewährleistet ist.
+
+###### § 2 Betriebsbewilligung und Aufsicht \*
+
+<sup>1</sup> Bewilligungserteilung und Aufsicht erfolgen durch die Aufsichtsbehörden gestützt auf die PAVO[^6] sowie auf das KiBeG[^7] und die KiBeV. \*
+
+<sup>2</sup> Die Bestimmungen der PAVO finden insbesondere wie folgt Anwendung: \*
+
+- a) \* Kindertagesstätten und Betreuung in Privatschulen: Für die Bewilligung und Aufsicht gelten die Bestimmungen über die Heimpflege (Art. 13–20 PAVO).
+- b) \* Schulergänzende Betreuung: Für die Aufsicht gelten die Bestimmungen über die Heimpflege (Art. 19 PAVO). Eine Bewilligung ist nicht erforderlich.
+- c) \* Tagesfamilien: Für die Meldepflicht und die Aufsicht gelten die Bestimmungen über die Tagespflege (Art. 12 PAVO). Eine Bewilligung ist nicht erforderlich. Die Aufsichtsbehörden können die erforderlichen Massnahmen zur Behebung von Mängeln oder Schwierigkeiten sowie die Untersagung der Aufnahme von Pflegekindern gestützt auf Art. 12 Abs. 3 PAVO verfügen.
+
+<sup>3</sup> Der Gemeinderat reicht die erteilten Bewilligungen und jährlich einen Bericht über die Aufsichtsbesuche der Direktion des Innern ein (§ 3 Abs. 1 Bst. a KiBeG[^8]). \*
+
+<sup>4</sup> Die Aufsichtsbehörden können die Aufsichtstätigkeit an eine von der Betreuungseinrichtung organisatorisch und personell getrennte Verwaltungsstelle oder an geeignete Dritte, insbesondere Fachstellen oder Tagesfamilienorganisationen, delegieren. \*
+
+<sup>5</sup> Aufsichtsbehörde für die schulergänzende Betreuung in Sonderschulen ist die Direktion für Bildung und Kultur. Die Aufsichtstätigkeit erfolgt im Rahmen von § 13 Abs. 5 sowie § 35 Abs. 1 und 2 SchulG[^9]. \*
+
+###### § 3 Qualitätsanforderungen und Voraussetzungen \*
+
+<sup>1</sup> Die Qualitätsanforderungen gemäss dem Anhang dieser Verordnung sind in Kindertagesstätten, Tagesfamilien, schulergänzender Betreuung und Betreuung in Privatschulen einzuhalten. \*
+
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+- f) \* …
+- g) \* …
+- h) \* …
+
+<sup>1a</sup> Zusätzlich sind in Kindertagesstätten, schulergänzender Betreuung und Betreuung in Privatschulen folgende Voraussetzungen zu erfüllen: \*
+
+- a) die Betriebsorganisation ist geregelt;
+- b) die Startfinanzierung ist gesichert;
+- c) ein pädagogisches Konzept liegt vor;
+- d) Vorkehrungen für den Notfall sind getroffen (Notfallkonzept);
+- e) die notwendigen Hygienemassnahmen sind getroffen (Hygienekonzept);
+- f) ein ausreichender Versicherungsschutz ist gewährleistet;
+- g) ein Konzept zur Prävention gegen physische, psychische und sexuelle Gewalt liegt vor (Präventionskonzept).
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Angebote, welche sich an Oberstufenschülerinnen und -schüler richten, sind von den Qualitätsanforderungen gemäss Abs. 1 und den weiteren Voraussetzungen gemäss Abs. 1a ausgenommen. \*
+
+<sup>4</sup> Die Aufsichtsbehörden haben für die Einhaltung der Qualitätsanforderungen gemäss Abs. 1 sowie der weiteren Voraussetzungen gemäss Abs. 1a zu sorgen. Darüberhinausgehende Anforderungen an die Betreuungseinrichtungen sind unzulässig. \*
+
+<sup>5</sup> Abweichend von Abs. 4 sind bei der schulergänzenden Betreuung in Sonderschulen über die Qualitätsanforderungen hinausgehende Anforderungen zulässig und die Anforderungen im Anhang sind als Mindestvorgaben zu verstehen. \*
+
+<sup>6</sup> Die Aufsichtsbehörden können in begründeten Fällen befristete Abweichungen von den Qualitätsanforderungen genehmigen, sofern das Kindeswohl gewährleistet ist. \*
+
+###### § 4 \* …
+
+# 2. Finanzierung der Betreuung in Kindertagesstätten und Tagesfamilien \*
+
+###### § 4a \* Anspruch der Erziehungsberechtigten auf Kantonspauschale
+
+<sup>1</sup> Als Erziehungsberechtigte gelten die Inhaber, die Inhaberin oder der Inhaber der elterlichen Sorge oder auch Pflegeeltern, soweit die Vertretung der Erziehungsberechtigten zur Erfüllung ihrer Aufgabe angezeigt ist und keine abweichenden Anordnungen vorliegen (vgl. Art. 300 ZGB[^10]).
+
+<sup>2</sup> Die Erziehungsberechtigten reichen das Gesuch als elektronische Eingabe gemäss §§ 9a ff. VRG[^11] über eine digitale Plattform bei der Direktion des Innern oder von ihr bezeichneten Dritten ein. Änderungen sind ebenfalls als elektronische Eingabe über die Plattform vorzunehmen. In Ausnahmefällen ist eine schriftliche Eingabe möglich.
+
+<sup>3</sup> Für das Gesuch sind insbesondere folgende Angaben und Unterlagen erforderlich: Angaben zur familiären Situation, Betreuungsvertrag oder -bestätigung sowie Nachweis der Erwerbstätigkeit oder Ausbildung.
+
+<sup>4</sup> Eine Erwerbstätigkeit gemäss § 6a Abs. 3 Bst. d KiBeG[^12] liegt vor, wenn sie bei unselbständig Erwerbstätigen durch die Arbeitgeberin oder den Arbeitgeber und bei selbständig Erwerbstätigen durch die Ausgleichskasse bestätigt wird.
+
+<sup>5</sup> Eine Ausbildung gemäss § 6a Abs. 3 Bst. d KiBeG[^13] ist eine staatlich geregelte formale Bildung, die zu einem staatlich anerkannten Abschluss führt. Sie umfasst folgende Bildungsangebote:
+
+- a) Sekundarstufe I;
+- b) Brückenangebote am Übergang zur Sekundarstufe II;
+- c) Sekundarstufe II, insbesondere berufliche Grundbildungen und allgemeinbildende Schulen;
+- d) Tertiärstufe der höheren Berufsbildung und der Hochschulen.
+
+<sup>6</sup> Die Kantonspauschale wird für die Betreuung in beaufsichtigten inner- und ausserkantonalen Angeboten gewährt.
+
+<sup>7</sup> Der Anspruch auf die Kantonspauschale entsteht ab dem Folgemonat, in dem das vollständige Gesuch bei der Direktion des Innern oder den von ihr bezeichneten Dritten eingereicht wurde und das Betreuungsangebot in Anspruch genommen wird.
+
+<sup>8</sup> Die Kantonspauschale wird für höchstens ein Jahr gewährt. Die Gewährung erfolgt in der Regel von August bis Juli. Bei längerem Bedarf ist das Gesuch vor Ablauf dieser Frist zu erneuern.
+
+<sup>9</sup> Die Direktion des Innern oder die von ihr bezeichneten Dritten können zur Überprüfung des Anspruchs Stichproben durchführen und die dafür erforderlichen Unterlagen einverlangen.
+
+###### § 4b \* Höhe der Kantonspauschale
+
+<sup>1</sup> Die Kantonspauschale gemäss § 6a Abs. 2 KiBeG[^14] beträgt 33 % der durchschnittlichen Betreuungstarife von Kindertagesstätten oder Tagesfamilien im Kanton Zug. Die Direktion des Innern erhebt die durchschnittlichen Tarife jährlich und legt darauf gestützt den Betrag der Kantonspauschale jährlich fest.
+
+<sup>2</sup> Die Kantonspauschale wird für die Betreuung in Kindertagesstätten pro Betreuungstag und für die Betreuung in Tagesfamilien pro Betreuungsstunde festgelegt.
+
+<sup>3</sup> Die Kantonspauschale und die Betreuungsgutscheine der Einwohnergemeinden dürfen zusammen die von der Betreuungseinrichtung in Rechnung gestellten Betreuungskosten nicht übersteigen. Die Einwohnergemeinden stellen die Einhaltung dieser Vorgabe sicher und kürzen falls erforderlich ihre Betreuungsgutscheine.
+
+###### § 4c \* Ausrichtung der Kantonspauschale
+
+<sup>1</sup> Für die Gesuchprüfung, das Verfügen und die Auszahlung der Kantonspauschale ist die Direktion des Innern zuständig. Sie kann Dritte beiziehen. Deren Mitwirkung beschränkt sich auf die Gesuchprüfung und die Auszahlung der Kantonspauschale.
+
+<sup>2</sup> Kantonspauschale für die Betreuung in Kindertagesstätten:
+
+- a) Für die Berechnung des auszubezahlenden Betrags ist der vereinbarte Betreuungsumfang in Tagen und Halbtagen pro Woche massgebend; ein Halbtag entspricht der Hälfte der Kantonspauschale.
+- b) Die Auszahlung erfolgt in der Regel monatlich im Voraus.
+- c) Für die monatliche Berechnung wird die vereinbarte Anzahl Betreuungstage pro Woche mit vier multipliziert.
+- d) Zusätzlich vereinbarte und in Rechnung gestellte Betreuungstage und Betreuungshalbtage werden angerechnet, wenn sie innerhalb von drei Monaten nach ihrer Inanspruchnahme von den Erziehungsberechtigten beantragt werden.
+
+<sup>3</sup> Kantonspauschale für die Betreuung in Tagesfamilien:
+
+- a) Für die Berechnung des auszubezahlenden Betrags ist der erbrachte Betreuungsumfang in Stunden massgebend.
+- b) Die Tagesfamilien oder Tagesfamilienorganisationen melden die geleisteten Stunden jeweils monatlich an die auszahlende Stelle gemäss Abs. 1.
+- c) Die Auszahlung erfolgt in der Regel monatlich und im Nachhinein.
+
+<sup>4</sup> Unverschuldet unrechtmässig empfangene Kantonspauschalen sind zinslos zurückzuerstatten.
+
+<sup>5</sup> Das Verfahren zur Ausrichtung der Kantonspauschale ist kostenlos. Es werden keine Gebühren erhoben. \*
+
+# 3. Datenbearbeitung und Erhebungen \*
+
+###### § 5 Elektronische Datenerhebung \*
+
+<sup>1</sup> Die Direktion des Innern oder die von ihr bezeichneten Dritten sowie die zuständigen Organe der Einwohnergemeinden sind gestützt auf § 6d Abs. 1 KiBeG[^15] berechtigt, zur Prüfung von Beitragsansprüchen nachfolgende Personendaten der Erziehungsberechtigten elektronisch aus den kantonalen Personenregistern abzurufen. Der Zugriff erfolgt entweder über Einzelabfragen oder über systemtechnische Schnittstellen, die einen automatisierten Datenabgleich mit Fachanwendungen ermöglichen: \*
+
+- a) \* Vornamen und Namen;
+- b) \* Todesdatum;
+- c) \* Aufenthaltsadresse (Wohnadresse) und Zustelladresse;
+- d) \* Zuzugs- und Wegzugsdatum;
+- e) \* Beziehungen: Beistand;
+- h) \* Beziehungen: Kinder mit Sorgerecht;
+- i) \* Beziehungen: Kinder ohne Sorgerecht.
+
+<sup>2</sup> Die zuständigen Organe der Einwohnergemeinden sind gestützt auf § 6d Abs. 1 KiBeG[^16] berechtigt, zur Prüfung von Beitragsansprüchen bei Betreuungsgutscheinen nachfolgende Steuerdaten zu den Einkommens- und Vermögensverhältnissen der Erziehungsberechtigten elektronisch bei der kantonalen Steuerverwaltung abzurufen, soweit sie für ihre Berechnung erforderlich sind: \*
+
+- a) \* Total der Einkünfte;
+- b) \* Unterhaltsbeiträge an geschiedene beziehungsweise getrennte Ehegatten oder Partner;
+- c) \* Unterhaltsbeiträge für minderjährige Kinder;
+- d) \* Beiträge an die zweite Säule (inkl. Einkaufsbeiträgen) und soweit nicht im Lohnausweis enthalten;
+- e) \* Beiträge Säule 3a;
+- f) \* steuerbares Einkommen;
+- g) \* Reinvermögen;
+- h) \* steuerbares Gesamtvermögen.
+
+Der Zugriff erfolgt über Auswertungen oder systemtechnische Schnittstellen für den automatisierten Datenabgleich mit Fachanwendungen. Dabei stellt die Steuerapplikation der Steuerverwaltung auf Grundlage der von der Einwohnergemeinde übermittelten Personendaten jene Steuerdaten zur Verfügung, welche die Einwohnergemeinde für ihre Berechnungen benötigt.
+
+<sup>3</sup> Die Direktion des Innern oder die von ihr bezeichneten Dritten sowie die zuständigen Organe der Einwohnergemeinden sind gestützt auf § 6d Abs. 1 KiBeG[^17] berechtigt, zur Prüfung von Beitragsansprüchen nachfolgende Personendaten des Kindes elektronisch aus den kantonalen Personenregistern abzurufen. Der Zugriff erfolgt entweder über Einzelabfragen oder über systemtechnische Schnittstellen, die einen automatisierten Datenabgleich mit Fachanwendungen ermöglichen: \*
+
+- a) Vornamen und Namen;
+- b) Geburts- und Todesdatum;
+- c) Aufenthaltsadresse (Wohnadresse) und Zustelladresse;
+- d) Zuzugs- und Wegzugsdatum;
+- e) \* Beziehungen: Beistand und Vormund;
+- f) \* Beziehungen: Eltern mit Sorgerecht;
+- g) \* Beziehungen: Eltern ohne Sorgerecht.
+
+<sup>4</sup> Zur Identifikation der Erziehungsberechtigten sowie zur Gesuchsbearbeitung dürfen die Direktion des Innern und die zuständigen Organe der Einwohnergemeinden folgende Personendaten der Erziehungsberechtigten aus der elektronischen Identifikationslösung in die digitale Plattform übernehmen und für die Gesuchsbearbeitung verwenden: \*
+
+- a) Vornamen und Namen;
+- b) Geburtsdatum;
+- c) Adresse;
+- d) Telefonnummer;
+- e) E-Mail-Adresse.
+
+###### § 5a \* Verwendung und Bearbeitung von Personendaten \*
+
+<sup>1</sup> Zu Evaluationszwecken darf die Direktion des Innern die Kontaktdaten der gesuchstellenden Personen zur Durchführung von Befragungen verwenden.
+
+<sup>2</sup> Die Direktion des Innern und die zuständigen Organe der Einwohnergemeinden können Betreuungseinrichtungen über die digitale Plattform die für den Vollzug dieses Erlasses erforderlichen Personendaten der Erziehungsberechtigten und der betreuten Kinder zugänglich machen. Die Betreuungseinrichtungen prüfen diese Daten, bestätigen die massgeblichen Verhältnisse und melden Abweichungen. \*
+
+###### § 6 Angebotserhebung und Bedarfsermittlung \*
+
+<sup>1</sup> Die Einwohnergemeinden erheben die Angebote und ermitteln den aktuellen sowie künftigen Bedarf periodisch. Sie können dazu insbesondere: \*
+
+- a) \* von privaten und staatlichen Stellen die erforderlichen Daten anonymisiert einverlangen;
+- b) \* Befragungen bei den Erziehungsberechtigten oder den Anbietenden von Betreuungsplätzen durchführen.
+
+<sup>2</sup> Ist das Angebot nicht bedarfsgerecht gemäss § 2a Abs. 1 KiBeG[^18] und § 1a dieser Verordnung, haben die Einwohnergemeinden die Lücke innert nützlicher Frist mit geeigneten Massnahmen zu schliessen. \*
+
+<sup>3</sup> Die Direktion des Innern kann zur Analyse der Kinderbetreuung Erhebungen durchführen. \*
+
+# 4. Übergangsbestimmungen \*
+
+###### § 6a \* Übergangsbestimmung
+
+<sup>1</sup> Die Einwohnergemeinden nehmen innerhalb von 4 Jahren seit Inkrafttreten die erforderlichen Anpassungen betreffend die Mindestanforderungen an das bedarfsgerechte Angebot gemäss § 1a dieser Verordnung vor.
+
+<sup>2</sup> Für die Ausbildungsanforderungen gemäss § 3 Abs. 2 Bst. c des Anhangs[^19] gilt eine Übergangsfrist von 4 Jahren seit Inkrafttreten.
+
+<sup>3</sup> Gesuche für die Gewährung von Kantonspauschalen können bereits vor Inkrafttreten dieser Verordnung ab dem von der Direktion des Innern festgelegten Zeitpunkt eingereicht und nach neuem Recht verfügt werden. \*
+
+###### § 7 \* …
 
 GS 28, 849
 
-1
+# Änderungstabelle - Nach Beschluss
 
-213.42
-2
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 14.11.2006 | 01.01.2007 | Erlass | Erstfassung | GS 28, 849 |
+| 11.11.2008 | 01.01.2009 | § 4 | aufgehoben | GS 29, 971 |
+| 18.12.2012 | 01.01.2013 | Ingress | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, a) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, a), 1. | aufgehoben | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, a), 2. | aufgehoben | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, a), 3. | aufgehoben | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, b) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, c) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 1, d) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 2 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 2, a) | eingefügt | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 2, b) | eingefügt | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 1 Abs. 2, c) | eingefügt | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 2 | Titel geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 2 Abs. 2 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 2 Abs. 3 | eingefügt | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, a) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, b) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, c) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, d) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, e) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, f) | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, g) | aufgehoben | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 1, h) | aufgehoben | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 2 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 3 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 3 Abs. 4 | geändert | GS 31, 713 |
+| 18.12.2012 | 01.01.2013 | § 5 | Titel geändert | GS 31, 713 |
+| 20.01.2026 | 01.08.2026 | Ingress | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | Titel 1. | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 1 | Titel geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 1 Abs. 1 | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 1 Abs. 1, a) | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 1 Abs. 1, b) | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 1 Abs. 1, c) | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 1 Abs. 1, d) | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 1 Abs. 2 | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 1 Abs. 2, a) | aufgehoben | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 1 Abs. 2, b) | aufgehoben | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 1 Abs. 2, c) | aufgehoben | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 1a | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 2 | Titel geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 2 Abs. 1 | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 2 Abs. 2 | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 2 Abs. 2, a) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 2 Abs. 2, b) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 2 Abs. 2, c) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 2 Abs. 3 | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 2 Abs. 4 | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 2 Abs. 5 | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 | Titel geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 Abs. 1 | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 Abs. 1, a) | aufgehoben | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 Abs. 1, b) | aufgehoben | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 Abs. 1, c) | aufgehoben | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 Abs. 1, d) | aufgehoben | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 Abs. 1, e) | aufgehoben | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 Abs. 1, f) | aufgehoben | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 Abs. 1a | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 Abs. 2 | aufgehoben | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 Abs. 3 | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 Abs. 4 | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 Abs. 5 | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 3 Abs. 6 | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | Titel 2. | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 4a | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 4b | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 4c | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | Titel 3. | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 | Titel geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 1 | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 1, a) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 1, b) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 1, c) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 1, d) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 1, e) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 2 | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 2, a) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 2, b) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 2, c) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 2, d) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 2, e) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 2, f) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 2, g) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 2, h) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5 Abs. 3 | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 5a | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 6 | Titel geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 6 Abs. 1 | geändert | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 6 Abs. 1, a) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 6 Abs. 1, b) | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 6 Abs. 2 | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 6 Abs. 3 | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | Titel 4. | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 6a | eingefügt | GS 2026/005 |
+| 20.01.2026 | 01.08.2026 | § 7 | aufgehoben | GS 2026/005 |
+| 28.04.2026 | 01.08.2026 | § 4c Abs. 5 | eingefügt | GS 2026/018 |
+| 28.04.2026 | 01.08.2026 | § 5 Abs. 1, e) | geändert | GS 2026/018 |
+| 28.04.2026 | 01.08.2026 | § 5 Abs. 1, h) | eingefügt | GS 2026/018 |
+| 28.04.2026 | 01.08.2026 | § 5 Abs. 1, i) | eingefügt | GS 2026/018 |
+| 28.04.2026 | 01.08.2026 | § 5 Abs. 3, e) | geändert | GS 2026/018 |
+| 28.04.2026 | 01.08.2026 | § 5 Abs. 3, f) | eingefügt | GS 2026/018 |
+| 28.04.2026 | 01.08.2026 | § 5 Abs. 3, g) | eingefügt | GS 2026/018 |
+| 28.04.2026 | 01.08.2026 | § 5 Abs. 4 | eingefügt | GS 2026/018 |
+| 28.04.2026 | 01.08.2026 | § 5a | Titel geändert | GS 2026/018 |
+| 28.04.2026 | 01.08.2026 | § 5a Abs. 2 | eingefügt | GS 2026/018 |
+| 28.04.2026 | 01.08.2026 | § 6a Abs. 3 | geändert | GS 2026/018 |
 
-Nicht unter diese Verordnung fallen: *
-a) * die Kinderbetreuung durch Verwandte und durch Personen ohne Erwerbsabsicht (z.B. Nachbardienste);
-b) * die Kinderbetreuung in sozialen Einrichtungen gemäss dem Gesetz
-über soziale Einrichtungen (SEG)4) (z.B. Tagesbetreuung in Kinderheimen und Internaten); sowie
-c) * die schulergänzende Betreuung in anerkannten privaten Tagesschulen
-gemäss dem Schulgesetz5) mit integriertem Betreuungskonzept.
-§ 2
-Gesuche um eine Betriebsbewilligung und Aufsicht *
-1
-Bewilligungspflichtige Angebote der Tagesbetreuung, die mehr als drei
-Kinder gleichzeitig betreuen, reichen das Gesuch bei der Einwohnergemeinde (Standortgemeinde) ein (§ 4 Abs. 1 und 2 Kinderbetreuungsgesetz6)). *
-2
-Für das Verfahren und die Erteilung von Betriebsbewilligungen sowie für
-die Aufsicht finden die Bestimmungen der eidgenössischen Verordnung
-über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)7) Anwendung. Für Einrichtungen gelten die Bestimmungen über die Heimpflege
-(Art. 13–20 PAVO8)), für Tagesfamilien finden die Bestimmungen über die
-Familienpflege sinngemäss Anwendung (Art. 5, Art. 7, Art. 8 Abs. 1 und 3,
-Art. 9, Art. 10 Abs. 1 und 2 PAVO9)). *
-3
-Der Gemeinderat hat die erteilten Bewilligungen und jährlich einen Bericht über die Aufsichtsbesuche der Direktion des Innern einzureichen
-(§ 3 Abs. 1 Bst. a Kinderbetreuungsgesetz10)). *
-§ 3
-Qualitätsanforderungen
-1
-Private und gemeindliche Einrichtungen, die mehr als drei Kinder gleichzeitig betreuen, müssen die Qualitätsanforderungen im Anhang dieser Verordnung und folgende Voraussetzungen für den Betrieb erfüllen: *
-a) * die Betriebsorganisation ist geregelt;
-b) * die Startfinanzierung ist gesichert;
-c) * ein pädagogisches Konzept liegt vor;
-d) * Vorkehrungen für den Notfall wurden getroffen (Notfallkonzept);
-4)
+# Änderungstabelle - Nach Artikel
 
-BGS 861.5
-BGS 412.11
-6)
-BGS 213.4
-7)
-SR 211.222.338
-8)
-SR 211.222.338
-9)
-SR 211.222.338
-10)
-BGS 213.4
-5)
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.11.2006 | 01.01.2007 | Erstfassung | GS 28, 849 |
+| Ingress | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| Ingress | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| Titel 1. | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 1 | 20.01.2026 | 01.08.2026 | Titel geändert | GS 2026/005 |
+| § 1 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 1 Abs. 1 | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 1 Abs. 1, a) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 1 Abs. 1, a) | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 1 Abs. 1, a), 1. | 18.12.2012 | 01.01.2013 | aufgehoben | GS 31, 713 |
+| § 1 Abs. 1, a), 2. | 18.12.2012 | 01.01.2013 | aufgehoben | GS 31, 713 |
+| § 1 Abs. 1, a), 3. | 18.12.2012 | 01.01.2013 | aufgehoben | GS 31, 713 |
+| § 1 Abs. 1, b) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 1 Abs. 1, b) | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 1 Abs. 1, c) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 1 Abs. 1, c) | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 1 Abs. 1, d) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 1 Abs. 1, d) | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 1 Abs. 2 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 1 Abs. 2 | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 1 Abs. 2, a) | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 713 |
+| § 1 Abs. 2, a) | 20.01.2026 | 01.08.2026 | aufgehoben | GS 2026/005 |
+| § 1 Abs. 2, b) | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 713 |
+| § 1 Abs. 2, b) | 20.01.2026 | 01.08.2026 | aufgehoben | GS 2026/005 |
+| § 1 Abs. 2, c) | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 713 |
+| § 1 Abs. 2, c) | 20.01.2026 | 01.08.2026 | aufgehoben | GS 2026/005 |
+| § 1a | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 2 | 18.12.2012 | 01.01.2013 | Titel geändert | GS 31, 713 |
+| § 2 | 20.01.2026 | 01.08.2026 | Titel geändert | GS 2026/005 |
+| § 2 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 2 Abs. 1 | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 2 Abs. 2 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 2 Abs. 2 | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 2 Abs. 2, a) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 2 Abs. 2, b) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 2 Abs. 2, c) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 2 Abs. 3 | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 713 |
+| § 2 Abs. 3 | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 2 Abs. 4 | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 2 Abs. 5 | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 3 | 20.01.2026 | 01.08.2026 | Titel geändert | GS 2026/005 |
+| § 3 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1 | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 3 Abs. 1, a) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1, a) | 20.01.2026 | 01.08.2026 | aufgehoben | GS 2026/005 |
+| § 3 Abs. 1, b) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1, b) | 20.01.2026 | 01.08.2026 | aufgehoben | GS 2026/005 |
+| § 3 Abs. 1, c) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1, c) | 20.01.2026 | 01.08.2026 | aufgehoben | GS 2026/005 |
+| § 3 Abs. 1, d) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1, d) | 20.01.2026 | 01.08.2026 | aufgehoben | GS 2026/005 |
+| § 3 Abs. 1, e) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1, e) | 20.01.2026 | 01.08.2026 | aufgehoben | GS 2026/005 |
+| § 3 Abs. 1, f) | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 1, f) | 20.01.2026 | 01.08.2026 | aufgehoben | GS 2026/005 |
+| § 3 Abs. 1, g) | 18.12.2012 | 01.01.2013 | aufgehoben | GS 31, 713 |
+| § 3 Abs. 1, h) | 18.12.2012 | 01.01.2013 | aufgehoben | GS 31, 713 |
+| § 3 Abs. 1a | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 3 Abs. 2 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 2 | 20.01.2026 | 01.08.2026 | aufgehoben | GS 2026/005 |
+| § 3 Abs. 3 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 3 | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 3 Abs. 4 | 18.12.2012 | 01.01.2013 | geändert | GS 31, 713 |
+| § 3 Abs. 4 | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 3 Abs. 5 | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 3 Abs. 6 | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 4 | 11.11.2008 | 01.01.2009 | aufgehoben | GS 29, 971 |
+| Titel 2. | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 4a | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 4b | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 4c | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 4c Abs. 5 | 28.04.2026 | 01.08.2026 | eingefügt | GS 2026/018 |
+| Titel 3. | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 | 18.12.2012 | 01.01.2013 | Titel geändert | GS 31, 713 |
+| § 5 | 20.01.2026 | 01.08.2026 | Titel geändert | GS 2026/005 |
+| § 5 Abs. 1 | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 5 Abs. 1, a) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 1, b) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 1, c) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 1, d) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 1, e) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 1, e) | 28.04.2026 | 01.08.2026 | geändert | GS 2026/018 |
+| § 5 Abs. 1, h) | 28.04.2026 | 01.08.2026 | eingefügt | GS 2026/018 |
+| § 5 Abs. 1, i) | 28.04.2026 | 01.08.2026 | eingefügt | GS 2026/018 |
+| § 5 Abs. 2 | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 5 Abs. 2, a) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 2, b) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 2, c) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 2, d) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 2, e) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 2, f) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 2, g) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 2, h) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 3 | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5 Abs. 3, e) | 28.04.2026 | 01.08.2026 | geändert | GS 2026/018 |
+| § 5 Abs. 3, f) | 28.04.2026 | 01.08.2026 | eingefügt | GS 2026/018 |
+| § 5 Abs. 3, g) | 28.04.2026 | 01.08.2026 | eingefügt | GS 2026/018 |
+| § 5 Abs. 4 | 28.04.2026 | 01.08.2026 | eingefügt | GS 2026/018 |
+| § 5a | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 5a | 28.04.2026 | 01.08.2026 | Titel geändert | GS 2026/018 |
+| § 5a Abs. 2 | 28.04.2026 | 01.08.2026 | eingefügt | GS 2026/018 |
+| § 6 | 20.01.2026 | 01.08.2026 | Titel geändert | GS 2026/005 |
+| § 6 Abs. 1 | 20.01.2026 | 01.08.2026 | geändert | GS 2026/005 |
+| § 6 Abs. 1, a) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 6 Abs. 1, b) | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 6 Abs. 2 | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 6 Abs. 3 | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| Titel 4. | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 6a | 20.01.2026 | 01.08.2026 | eingefügt | GS 2026/005 |
+| § 6a Abs. 3 | 28.04.2026 | 01.08.2026 | geändert | GS 2026/018 |
+| § 7 | 20.01.2026 | 01.08.2026 | aufgehoben | GS 2026/005 |
 
-2
-
-213.42
-e) * die notwendigen Hygienemassnahmen wurden getroffen (Hygienekonzept);
-f) * ein ausreichender Versicherungsschutz ist gewährleistet.
-g) * …
-h) * …
-2
-Tagesfamilien müssen die Qualitätsanforderungen im Anhang dieser Verordnung erfüllen. *
-3
-Der zuständige Gemeinderat kann in begründeten Fällen Abweichungen
-von den Qualitätsanforderungen bewilligen, sofern das Wohl der Kinder
-trotzdem gewährleistet ist. *
-4
-Die zuständige Einwohnergemeinde überprüft regelmässig, ob die Qualitätsanforderungen eingehalten werden. *
-§ 4*
-
-…
-
-§ 5
-
-Mitwirkungspflicht in gemeindlichen und subventionierten
-Angeboten *
-1
-Die Erziehungsberechtigten sind verpflichtet, den zuständigen Organen die
-zur Berechnung der Beiträge erforderlichen Auskünfte vollständig und
-wahrheitsgemäss zu erteilen sowie die entsprechenden Unterlagen einzureichen.
-2
-Zur Aktualisierung der Wartelisten der Betreuungseinrichtungen erteilen
-die Erziehungsberechtigten den zuständigen gemeindlichen und kantonalen
-Stellen die Ermächtigung, die Personendaten (Vorname, Familienname und
-Geburtsdatum) der zur Betreuung angemeldeten Kinder zu verwenden.
-§ 6
-Bedarfsermittlung
-1
-Die Direktion des Innern kann von privaten und gemeindlichen Organen
-die für die Planung nötigen Daten einverlangen. Personendaten sind zu anonymisieren.
-§ 7
-Inkrafttreten
-1
-Das Gesetz über die familienergänzende Kinderbetreuung vom 29. September 200511) tritt zusammen mit dieser Verordnung am 1. Januar 2007 in
-Kraft.
-
-11)
-
-GS 28, 565 (BGS 213.4)
-
-3
-
-213.42
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-14.11.2006
-11.11.2008
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-
-4
-
-Inkrafttreten
-01.01.2007
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Element
-Erlass
-§4
-Ingress
-§ 1 Abs. 1
-§ 1 Abs. 1, a)
-§ 1 Abs. 1, a), 1.
-§ 1 Abs. 1, a), 2.
-§ 1 Abs. 1, a), 3.
-§ 1 Abs. 1, b)
-§ 1 Abs. 1, c)
-§ 1 Abs. 1, d)
-§ 1 Abs. 2
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, b)
-§ 1 Abs. 2, c)
-§2
-§ 2 Abs. 1
-§ 2 Abs. 2
-§ 2 Abs. 3
-§ 3 Abs. 1
-§ 3 Abs. 1, a)
-§ 3 Abs. 1, b)
-§ 3 Abs. 1, c)
-§ 3 Abs. 1, d)
-§ 3 Abs. 1, e)
-§ 3 Abs. 1, f)
-§ 3 Abs. 1, g)
-§ 3 Abs. 1, h)
-§ 3 Abs. 2
-§ 3 Abs. 3
-§ 3 Abs. 4
-§5
-
-Änderung
-Erstfassung
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-
-GS Fundstelle
-GS 28, 849
-GS 29, 971
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-
-213.42
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Ingress
-§ 1 Abs. 1
-§ 1 Abs. 1, a)
-§ 1 Abs. 1, a), 1.
-§ 1 Abs. 1, a), 2.
-§ 1 Abs. 1, a), 3.
-§ 1 Abs. 1, b)
-§ 1 Abs. 1, c)
-§ 1 Abs. 1, d)
-§ 1 Abs. 2
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, b)
-§ 1 Abs. 2, c)
-§2
-§ 2 Abs. 1
-§ 2 Abs. 2
-§ 2 Abs. 3
-§ 3 Abs. 1
-§ 3 Abs. 1, a)
-§ 3 Abs. 1, b)
-§ 3 Abs. 1, c)
-§ 3 Abs. 1, d)
-§ 3 Abs. 1, e)
-§ 3 Abs. 1, f)
-§ 3 Abs. 1, g)
-§ 3 Abs. 1, h)
-§ 3 Abs. 2
-§ 3 Abs. 3
-§ 3 Abs. 4
-§4
-§5
-
-Beschluss
-14.11.2006
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-11.11.2008
-18.12.2012
-
-Inkrafttreten
-01.01.2007
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2009
-01.01.2013
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-
-GS Fundstelle
-GS 28, 849
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 31, 713
-GS 29, 971
-GS 31, 713
-
-5
+[^1]: SR 211.222.338
+[^2]: BGS 213.4
+[^3]: BGS 111.1
+[^4]: BGS 213.4
+[^5]: BGS 213.4
+[^6]: SR 211.222.338
+[^7]: BGS 213.4
+[^8]: BGS 213.4
+[^9]: BGS 412.11
+[^10]: SR 210
+[^11]: BGS 162.1
+[^12]: BGS 213.4
+[^13]: BGS 213.4
+[^14]: BGS 213.4
+[^15]: BGS 213.4
+[^16]: BGS 213.4
+[^17]: BGS 213.4
+[^18]: BGS 213.4
+[^19]: BGS 213.42-A1
