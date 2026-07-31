@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordinanza del 3 ottobre 1994 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Ordinanza sul libero passaggio, OLP)"
 short: "OLP"
 lang: "it"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20240301/it/xml/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20240301-it-xml-3.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20260801/it/xml/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20260801-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul libero passaggio nella previdenza professionale<br>per la vecch
 
 (Ordinanza sul libero passaggio, OLP)
 
-del 3 ottobre 1994 (Stato 1° marzo 2024)
+del 3 ottobre 1994 (Stato 1° agosto 2026)
 
 Il Consiglio federale svizzero,
 
@@ -85,7 +85,7 @@ Il tasso d’interesse tecnico è fissato in un intervallo tra l’1,0 e il 3,5 
 
 ###### Art. 8a[^16] Tasso d’interesse in caso di spartizione della prestazione di uscita in seguito a divorzio o a scioglimento dell’unione domestica registrata[^17]
 
-<sup>1</sup> In caso di spartizione della prestazione di uscita in seguito a divorzio, secondo l’articolo 22 LFLP, il tasso d’interesse applicabile alle prestazioni di uscita e di libero passaggio acquisite al momento della conclusione del matrimonio e ai versamenti unici dovuti all’atto del divorzio corrisponde al tasso minimo LPP valido nel periodo corrispondente secondo l’articolo 12 OPP 2[^18]. L’articolo 65*d* capoverso 4 LPP[^19] non è applicabile.[^20]
+<sup>1</sup> In caso di spartizione della prestazione di uscita in seguito a divorzio, secondo l’articolo 22 LFLP, il tasso d’interesse applicabile alle prestazioni di uscita e di libero passaggio acquisite al momento della conclusione del matrimonio e ai versamenti unici effettuati fino al giorno del promovimento della procedura di divorzio corrisponde al tasso minimo LPP valido nel periodo corrispondente secondo l’articolo 12 OPP 2[^18]. L’articolo 65*d* capoverso 4 LPP[^19] non è applicabile.[^20]
 
 <sup>1bis</sup> Il capoverso 1 si applica per analogia in caso di spartizione della prestazione di uscita in caso di scioglimento di un’unione domestica registrata conformemente all’articolo 22*d* LFLP.[^21]
 
@@ -343,13 +343,10 @@ Allegato
 
 2. Ove:
 
-[Bild] designa il valore attuale della rendita vitalizia pagabile in rate mensili al coniuge debitore (in funzione del suo sesso e della sua età);
-
-[Bild] designa il valore attuale della rendita vitalizia pagabile in rate mensili al coniuge creditore (in funzione del suo sesso e della sua età);
-
-[Bild] designa l’aspettativa del coniuge debitore (in funzione del suo sesso e della sua età) a una rendita vedovile vitalizia pagabile in rate mensili, calcolata secondo il metodo collettivo;
-
-[Bild] il rapporto tra l’importo della rendita vedovile stabilita dal regolamento e quello della rendita corrente del coniuge debitore.
+- [Bild] designa il valore attuale della rendita vitalizia pagabile in rate mensili al coniuge debitore (in funzione del suo sesso e della sua età);
+- [Bild] designa il valore attuale della rendita vitalizia pagabile in rate mensili al coniuge creditore (in funzione del suo sesso e della sua età);
+- [Bild] designa l’aspettativa del coniuge debitore (in funzione del suo sesso e della sua età) a una rendita vedovile vitalizia pagabile in rate mensili, calcolata secondo il metodo collettivo;
+- [Bild] il rapporto tra l’importo della rendita vedovile stabilita dal regolamento e quello della rendita corrente del coniuge debitore.
 
 3. I valori attuali e le aspettative sono calcolati utilizzando le basi tecniche LPP pertinenti al momento determinante per il calcolo. Sono impiegate le tavole generazionali non consolidate applicabili nell’anno civile del calcolo e la media ponderata dei tassi d’interesse tecnici medi figuranti nell’ultimo rapporto sulla situazione finanziaria degli istituti di previdenza pubblicato dalla Commissione di alta vigilanza della previdenza professionale[^79].
 
@@ -372,7 +369,7 @@ Allegato
 [^17]: Nuovo testo giusta la cifra I n. 2 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
 [^18]: RS 831.441.1
 [^19]: RS 831.40
-[^20]: Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^20]: Nuovo testo giusta la cifra I n. 3 dell’O del 12 giu. 2026, in vigore dal 1° ago. 2028 (RU 2026 325).
 [^21]: Introdotto dalla cifra I n. 2 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
 [^22]: Abrogato dall’all. n. 3 dell’O del 27 ott. 2004, con effetto dal 1° gen. 2005 (RU 2004 4643).
 [^23]: RS 831.40
