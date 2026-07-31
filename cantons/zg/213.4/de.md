@@ -3,25 +3,27 @@ jurisdiction: "ZG"
 number: "213.4"
 title: "Gesetz über die familienergänzende Kinderbetreuung"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/213.4/versions/1093/show_as_json"
+version: "2026-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/213.4/versions/2974/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21089"
 format: "lexwork"
 ---
 
 213.4
 
-Gesetz<br>über die familienergänzende Kinderbetreuung
+Gesetz<br>über die familienergänzende Kinderbetreuung \*
 
-(Kinderbetreuungsgesetz)
+(Kinderbetreuungsgesetz, KiBeG)
 
-Vom 29. September 2005 (Stand 1. Januar 2013)
+Vom 29. September 2005 (Stand 1. August 2026)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1],
+in Vollziehung der eidgenössischen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^1] und gestützt auf § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^2], \*
 
 beschliesst:
+
+# 1. Allgemeine Bestimmungen \*
 
 ###### § 1 Zweck
 
@@ -40,49 +42,104 @@ beschliesst:
 <sup>2</sup> Angebote sind insbesondere:
 
 - a) \* Kindertagesstätten,
-- b) Mittagstische,
+- b) \* …
 - c) Tagesfamilien,
-- d) Randzeitenbetreuung für Schulkinder.
+- d) \* schulergänzende Betreuung.
+
+###### § 2a \* Sicherstellen eines bedarfsgerechten Angebots
+
+<sup>1</sup> Die Einwohnergemeinden stellen in ihrer Gemeinde ein bedarfsgerechtes Angebot an Kindertagesstätten oder Tagesfamilien für Kinder ab Ende des Mutterschaftsurlaubs bis zum Eintritt in den obligatorischen Kindergarten sicher.
+
+<sup>2</sup> Es besteht kein Rechtsanspruch auf einen bestimmten Betreuungstag.
+
+<sup>3</sup> Das Angebot gemäss Abs. 1 kann in Zusammenarbeit mit anderen Einwohnergemeinden sichergestellt werden.
+
+<sup>4</sup> Die Nutzung des Angebots durch die Erziehungsberechtigten ist freiwillig.
+
+<sup>5</sup> Es besteht kein Rechtsanspruch auf einen Betreuungsplatz in einer Kindertagesstätte oder Tagesfamilie.
+
+<sup>6</sup> Das Angebot der schulergänzenden Betreuung richtet sich nach dem Schulgesetz (SchulG) vom 27. September 1990[^3].
 
 ###### § 3 Kantonale Aufgaben
 
 <sup>1</sup> Die zuständige Direktion
 
 - a) führt die Oberaufsicht über die familienergänzenden Betreuungsangebote;
-- b) ermittelt periodisch den Bedarf an Einrichtungen;
-- c) berät und unterstützt die Einwohnergemeinden;
-- d) koordiniert und vernetzt das Angebot;
-- e) unterstützt die Einwohnergemeinden bei der Erarbeitung eines unverbindlichen Tarifmodelles für Angebote von Gemeinden und von subventionierten privaten Institutionen (§ 5).
+- b) \* …
+- c) \* berät und unterstützt die Einwohnergemeinden.
+- d) \* …
+- e) \* …
 
-<sup>2</sup> Der Regierungsrat legt abgestufte Qualitätsanforderungen an die privaten und gemeindlichen Angebote fest, welche die unterschiedlichen Anforderungen an die Betreuungsangebote berücksichtigen und entwickelt sie weiter.
+<sup>2</sup> Der Regierungsrat legt abgestufte Qualitätsanforderungen an die Betreuungsangebote fest, welche die unterschiedlichen Bedürfnisse berücksichtigen. \*
 
-###### § 4 Betriebsbewilligung für private Angebote und Aufsicht
+###### § 4 Betriebsbewilligung und Aufsicht \*
 
-<sup>1</sup> Der Gemeinderat erteilt eine Betriebsbewilligung für private Angebote, sofern nicht bereits eine Bewilligung aufgrund der eidgenössischen[^2] und der kantonalen Pflege- und Adoptionskinderverordnung[^3] vorliegt. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Bewilligung wird erteilt, sofern die Qualitätsanforderungen gemäss § 3 Abs. 2 erfüllt sind.
+<sup>2</sup> Der Gemeinderat erteilt die Bewilligung, sofern die Qualitätsanforderungen gemäss § 3 Abs. 2 erfüllt sind. \*
 
-<sup>3</sup> Der Gemeinderat führt die Aufsicht über private Angebote. \*
+<sup>3</sup> Dem Gemeinderat steht die Aufsicht über die Betreuungsangebote zu. \*
 
-###### § 5 Gemeindliche Beiträge an private Institutionen
+###### § 5 \* …
 
-<sup>1</sup> Die Einwohnergemeinde kann mit privaten Institutionen zusammenarbeiten und Beiträge ausrichten, sofern:
+# 2. Finanzierung der Betreuung in Kindertagesstätten und Tagesfamilien \*
 
-- a) eine Betriebsbewilligung vorliegt (§ 4);
-- b) die angebotenen Betreuungsmöglichkeiten ganz oder teilweise öffentlich sind;
-- c) das Angebot der Bedarfsplanung entspricht.
+###### § 6 Grundsatz \*
 
-###### § 6 Beiträge der Erziehungsberechtigten
+<sup>1</sup> Die Erziehungsberechtigten tragen die Kosten für die Betreuung in Kindertagesstätten und Tagesfamilien. \*
 
-<sup>1</sup> Bei der Festlegung der Beiträge der Erziehungsberechtigten für die Betreuung der Kinder in Angeboten von Gemeinden und subventionierten privaten Institutionen ist sicherzustellen, dass der Zugang zu den Angeboten auch für einkommensschwache Familien gewährleistet ist. \*
+<sup>2</sup> Die Einwohnergemeinden sorgen dafür, dass Erziehungsberechtigte von Kindern mit besonderen Bedürfnissen keine erhöhten Tarife zu entrichten haben. Für zusätzliche Unterstützungsleistungen entschädigt die Einwohnergemeinde die Betreuungseinrichtung. \*
+
+###### § 6a \* Kantonspauschale
+
+<sup>1</sup> Der Kanton beteiligt sich mit einer Pauschale an den Kosten der Erziehungsberechtigten.
+
+<sup>2</sup> Die Pauschale entspricht 25 % bis 35 % der durchschnittlichen Betreuungstarife einer Kindertagesstätte oder Tagesfamilie im Kanton Zug und wird vom Regierungsrat festgelegt. Die Direktion des Innern erhebt die durchschnittlichen Tarife jährlich und berücksichtigt dabei die unterschiedlichen Tarifarten.
+
+<sup>3</sup> Erziehungsberechtigte haben unter folgenden Voraussetzungen einen Anspruch auf eine Pauschale:
+
+- a) das Kind hat den dritten Lebensmonat vollendet;
+- b) das Kind hat zivilrechtlichen Wohnsitz im Kanton Zug;
+- c) die Betreuung erfolgt in einem beaufsichtigten Angebot;
+- d) die Erziehungsberechtigten sind erwerbstätig oder in Ausbildung.
+
+<sup>4</sup> Der Regierungsrat regelt die Modalitäten der Ausrichtung der Pauschale.
+
+###### § 6b \* Betreuungsgutscheine der Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden beteiligen sich mittels Betreuungsgutscheinen an den Kosten der Erziehungsberechtigten. Diese können inner- und ausserkantonal eingelöst werden.
+
+<sup>2</sup> Die Einwohnergemeinden legen die Voraussetzungen für den Anspruch der Erziehungsberechtigten fest und regeln die Grundsätze der Ausgestaltung sowie die Ausrichtung der Betreuungsgutscheine.
+
+###### § 6c \* Mitwirkungspflicht der Erziehungsberechtigten
+
+<sup>1</sup> Die Erziehungsberechtigten sind verpflichtet, den zuständigen Stellen die zur Prüfung und Berechnung der Pauschale und der Betreuungsgutscheine erforderlichen Auskünfte vollständig und wahrheitsgemäss zu erteilen sowie weitere erforderliche Daten und Unterlagen zur Verfügung zu stellen.
+
+<sup>2</sup> Die Erziehungsberechtigten sind verpflichtet, den zuständigen Stellen jede für die Kostenbeteiligung wesentliche Änderung der Verhältnisse umgehend zu melden.
+
+###### § 6d \* Datenbearbeitung
+
+<sup>1</sup> Die zuständigen Organe des Kantons und der Einwohnergemeinden können zur Prüfung des Anspruchs auf die Kantonspauschale sowie zur Prüfung des Anspruchs auf die Betreuungsgutscheine die dafür erforderlichen Daten der Kinder sowie der Erziehungsberechtigten im elektronischen Abrufverfahren bei der kantonalen Steuerverwaltung sowie aus den kantonalen Personenregistern erheben. Der Regierungsrat bestimmt die Daten, die im Abrufverfahren bezogen werden dürfen.
+
+###### § 6e \* Rückerstattung
+
+<sup>1</sup> Die Erziehungsberechtigten erstatten unrechtmässig bezogene oder zweckentfremdete Beiträge mit Zins zurück. Der Zinssatz richtet sich nach Art. 104 Abs. 1 OR[^4].
+
+<sup>2</sup> Die Rückerstattungsforderung verwirkt mit Ablauf von 10 Jahren seit Ausrichtung der letzten Beitragsleistung.
+
+###### § 6f \* Weitere Kantons- und Gemeindebeiträge
+
+<sup>1</sup> Die Einwohnergemeinden können den Betreuungseinrichtungen für besondere Leistungsangebote Beiträge leisten.
+
+# 3. Übergangsbestimmungen \*
 
 ###### § 7 \* …
 
-###### § 8 Inkrafttreten
+###### § 7a \* Übergangsbestimmung
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten[^4].
+<sup>1</sup> Die Einwohnergemeinden nehmen innerhalb von 4 Jahren seit Inkrafttreten die für das Sicherstellen eines bedarfsgerechten Angebots gemäss § 2a dieses Gesetzes erforderlichen Anpassungen vor.
 
-<sup>2</sup> … \*
+###### § 8 \* …
 
 GS 28, 565
 
@@ -98,21 +155,79 @@ GS 28, 565
 | 30.08.2012 | 01.01.2013 | § 6 Abs. 1 | geändert | GS 31, 633 |
 | 30.08.2012 | 01.01.2013 | § 7 | aufgehoben | GS 31, 633 |
 | 30.08.2012 | 01.01.2013 | § 8 Abs. 2 | aufgehoben | GS 31, 633 |
+| 30.01.2025 | 01.08.2026 | Erlasstitel | geändert | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | Ingress | geändert | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | Titel 1. | eingefügt | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 2 Abs. 2, b) | aufgehoben | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 2 Abs. 2, d) | geändert | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 2a | eingefügt | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 3 Abs. 1, b) | aufgehoben | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 3 Abs. 1, c) | geändert | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 3 Abs. 1, d) | aufgehoben | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 3 Abs. 1, e) | aufgehoben | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 3 Abs. 2 | geändert | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 4 | Titel geändert | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 4 Abs. 1 | aufgehoben | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 4 Abs. 2 | geändert | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 4 Abs. 3 | geändert | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 5 | aufgehoben | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | Titel 2. | eingefügt | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 6 | Titel geändert | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 6 Abs. 1 | geändert | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 6 Abs. 2 | eingefügt | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 6a | eingefügt | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 6b | eingefügt | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 6c | eingefügt | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 6d | eingefügt | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 6e | eingefügt | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 6f | eingefügt | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | Titel 3. | eingefügt | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 7a | eingefügt | GS 2026/004 |
+| 30.01.2025 | 01.08.2026 | § 8 | aufgehoben | GS 2026/004 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.09.2005 | 01.01.2007 | Erstfassung | GS 28, 565 |
+| Erlasstitel | 30.01.2025 | 01.08.2026 | geändert | GS 2026/004 |
+| Ingress | 30.01.2025 | 01.08.2026 | geändert | GS 2026/004 |
+| Titel 1. | 30.01.2025 | 01.08.2026 | eingefügt | GS 2026/004 |
 | § 2 | 30.08.2012 | 01.01.2013 | Titel geändert | GS 31, 633 |
 | § 2 Abs. 2, a) | 30.08.2012 | 01.01.2013 | geändert | GS 31, 633 |
+| § 2 Abs. 2, b) | 30.01.2025 | 01.08.2026 | aufgehoben | GS 2026/004 |
+| § 2 Abs. 2, d) | 30.01.2025 | 01.08.2026 | geändert | GS 2026/004 |
+| § 2a | 30.01.2025 | 01.08.2026 | eingefügt | GS 2026/004 |
+| § 3 Abs. 1, b) | 30.01.2025 | 01.08.2026 | aufgehoben | GS 2026/004 |
+| § 3 Abs. 1, c) | 30.01.2025 | 01.08.2026 | geändert | GS 2026/004 |
+| § 3 Abs. 1, d) | 30.01.2025 | 01.08.2026 | aufgehoben | GS 2026/004 |
+| § 3 Abs. 1, e) | 30.01.2025 | 01.08.2026 | aufgehoben | GS 2026/004 |
+| § 3 Abs. 2 | 30.01.2025 | 01.08.2026 | geändert | GS 2026/004 |
+| § 4 | 30.01.2025 | 01.08.2026 | Titel geändert | GS 2026/004 |
 | § 4 Abs. 1 | 30.08.2012 | 01.01.2013 | geändert | GS 31, 633 |
+| § 4 Abs. 1 | 30.01.2025 | 01.08.2026 | aufgehoben | GS 2026/004 |
+| § 4 Abs. 2 | 30.01.2025 | 01.08.2026 | geändert | GS 2026/004 |
 | § 4 Abs. 3 | 30.08.2012 | 01.01.2013 | geändert | GS 31, 633 |
+| § 4 Abs. 3 | 30.01.2025 | 01.08.2026 | geändert | GS 2026/004 |
+| § 5 | 30.01.2025 | 01.08.2026 | aufgehoben | GS 2026/004 |
+| Titel 2. | 30.01.2025 | 01.08.2026 | eingefügt | GS 2026/004 |
+| § 6 | 30.01.2025 | 01.08.2026 | Titel geändert | GS 2026/004 |
 | § 6 Abs. 1 | 30.08.2012 | 01.01.2013 | geändert | GS 31, 633 |
+| § 6 Abs. 1 | 30.01.2025 | 01.08.2026 | geändert | GS 2026/004 |
+| § 6 Abs. 2 | 30.01.2025 | 01.08.2026 | eingefügt | GS 2026/004 |
+| § 6a | 30.01.2025 | 01.08.2026 | eingefügt | GS 2026/004 |
+| § 6b | 30.01.2025 | 01.08.2026 | eingefügt | GS 2026/004 |
+| § 6c | 30.01.2025 | 01.08.2026 | eingefügt | GS 2026/004 |
+| § 6d | 30.01.2025 | 01.08.2026 | eingefügt | GS 2026/004 |
+| § 6e | 30.01.2025 | 01.08.2026 | eingefügt | GS 2026/004 |
+| § 6f | 30.01.2025 | 01.08.2026 | eingefügt | GS 2026/004 |
+| Titel 3. | 30.01.2025 | 01.08.2026 | eingefügt | GS 2026/004 |
 | § 7 | 30.08.2012 | 01.01.2013 | aufgehoben | GS 31, 633 |
+| § 7a | 30.01.2025 | 01.08.2026 | eingefügt | GS 2026/004 |
+| § 8 | 30.01.2025 | 01.08.2026 | aufgehoben | GS 2026/004 |
 | § 8 Abs. 2 | 30.08.2012 | 01.01.2013 | aufgehoben | GS 31, 633 |
 
-[^1]: BGS 111.1
-[^2]: SR 211.222.338
-[^3]: BGS 213.41
-[^4]: Inkrafttreten am 1. Jan. 2007
+[^1]: SR 211.222.338
+[^2]: BGS 111.1
+[^3]: BGS 412.11
+[^4]: SR 220
