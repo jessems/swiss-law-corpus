@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 lang: "de"
-version: "2024-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/506/versions/4224/show_as_json"
+version: "2026-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/506/versions/4820/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>für die Maturitätsprüfungen im Kanton Luzern
 
-vom 15.04.2008 (Stand 01.08.2024)
+vom 15.04.2008 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -33,22 +33,34 @@ beschliesst:
 
 ###### § 2 Zulassung zur Prüfung
 
-<sup>1</sup> Voraussetzungen für die Zulassung zu den Maturitätsprüfungen sind
+<sup>1</sup> Voraussetzungen für die Zulassung zu den Maturitätsprüfungen an den Gymnasien sind \*
 
-- a. an den Gymnasien der Besuch der betreffenden Schule mindestens während des ganzen der Maturitätsprüfung vorangehenden Schuljahres,
-- b. an der Maturitätsschule für Erwachsene der ordentliche Besuch der Schule im Kanton Luzern seit Beginn des dritten Semesters.
+- a. \* der Besuch der betreffenden Schule mindestens während des ganzen der Maturitätsprüfung vorangehenden Schuljahres, und
+- b. \* …
+- c. \* in allen für die Maturität relevanten Fächern das Vorliegen der Zeugnisnoten des letzten Schuljahres, in dem das Fach unterrichtet wurde.
+
+<sup>2</sup> Voraussetzung für die Zulassung zu den Maturitätsprüfungen an der Maturitätsschule für Erwachsene ist der ordentliche Besuch der Schule im Kanton Luzern seit Beginn des dritten Semesters. Vorbehalten bleibt § 33a Absatz 4 der Verordnung zum Gesetz über die Gymnasialbildung vom 19. Juni 2001[^3]. \*
+
+<sup>3</sup> Die Nichtzulassung gilt als nicht bestandener Versuch, die Maturität zu erlangen. \*
 
 # 2 Organe
 
 ###### § 3 Maturitätskommission
 
-<sup>1</sup> Der Regierungsrat wählt eine kantonale Maturitätskommission mit neun Mitgliedern und bestimmt deren Präsidentin oder deren Präsidenten. Die Schulleitungen der Maturitätsschulen sind mit drei Mitgliedern vertreten.
+<sup>1</sup> Der Regierungsrat wählt eine kantonale Maturitätskommission mit neun Mitgliedern und bestimmt deren Präsidentin oder deren Präsidenten. Die Schulleitungen der Maturitätsschulen sind mit drei Mitgliedern vertreten, die weiteren Mitglieder sind Fachpersonen insbesondere aus der Hochschulbildung. \*
 
 <sup>2</sup> Die Maturitätskommission koordiniert und beaufsichtigt die Maturitätsprüfung, setzt sich mit Fragen im Zusammenhang mit den Maturitätsschulen auseinander und übt gegenüber dem Bildungs- und Kulturdepartement eine Beratungsfunktion aus. Sie kann bei Bedarf Arbeitsgruppen und Expertengruppen einsetzen.
 
 <sup>3</sup> Sie erlässt Weisungen über die Organisation der Prüfungen, die Prüfungstermine, die Dauer der Prüfungen, die Prüfungsaufgaben, die Maturaarbeit, die Abschlussprüfung im Freifach und die Tätigkeit der Expertinnen und Experten sowie der Examinatorinnen und Examinatoren.
 
 <sup>4</sup> Sie trifft alle Entscheide im Bereich der Maturitätsprüfung, für welche nicht eine andere Behörde zuständig ist. \*
+
+###### § 3a \* Schulleitung
+
+<sup>1</sup> Die Schulleitung stellt die ordnungsgemässe Durchführung der Maturitätsprüfungen sicher. Sie entscheidet zudem über
+
+- a. die Nichtzulassung zu den Maturitätsprüfungen von Lernenden, welche die Voraussetzungen nach § 2 nicht erfüllen,
+- b. Massnahmen zum Ausgleich behinderungsbedingter Nachteile.
 
 ###### § 4 Maturitätskonferenz
 
@@ -170,9 +182,9 @@ beschliesst:
 
 ###### § 18 Erfahrungsnoten
 
-<sup>1</sup> An den Gymnasien wird die Erfahrungsnote in allen Maturitätsfächern aus dem Durchschnitt der Zeugnisnoten der letzten beiden Semester, in denen das Fach unterrichtet wurde, ermittelt.
+<sup>1</sup> Die Erfahrungsnote entspricht in allen Maturitätsfächern der Zeugnisnote des letzten Schuljahres, in dem das Fach unterrichtet wurde. \*
 
-<sup>2</sup> Bei Schulen mit Jahrespromotion besteht die Erfahrungsnote aus der Zeugnisnote des letzten Schuljahres, in dem das Fach unterrichtet wurde.
+<sup>2</sup> … \*
 
 ###### § 19 Prüfungsnoten
 
@@ -231,7 +243,7 @@ beschliesst:
 
 ###### § 24a \* Verhinderung
 
-<sup>1</sup> Wer eine oder mehrere Maturitätsprüfungen aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Schulleitung zu informieren und ein Arztzeugnis oder andere Dokumente, welche die Verhinderung belegen, nachzureichen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfungen anordnen.
+<sup>1</sup> Wer eine oder mehrere Maturitätsprüfungen aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Schulleitung zu informieren und ein Arztzeugnis oder andere Dokumente, welche die Verhinderung belegen, nachzureichen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfungen anordnen, die in der Regel bis spätestens am 30. September desselben Jahres absolviert sein müssen. \*
 
 <sup>2</sup> Ein wichtiger Grund liegt insbesondere vor, wenn mit einem Arztzeugnis nachgewiesen wird, dass die Prüfungen aus gesundheitlichen Gründen nicht angetreten oder zu Ende geführt werden konnten.
 
@@ -241,7 +253,7 @@ beschliesst:
 
 <sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, den Maturitätsprüfungen oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Maturitätskommission als nicht bestanden oder das Maturitätszeugnis als ungültig erklärt. Wenn noch nicht alle Prüfungen absolviert worden sind, wird die Maturandin oder der Maturand von der Maturitätskommission von den weiteren Prüfungen ausgeschlossen. \*
 
-<sup>1<sup>bis</sup></sup> Bei Unredlichkeiten im Zusammenhang mit den Erfahrungsnoten können an den kantonalen Schulen nach § 48 der Verordnung zum Gesetz über die Gymnasialbildung vom 19. Juni 2001[^3] und an den privaten Gymnasien nach deren Disziplinarordnung Disziplinarmassnahmen angeordnet werden. Wenn es die Schwere der Unredlichkeit rechtfertigt, kann die Maturitätskommission die Maturandin oder den Maturanden von der Maturitätsprüfung ausschliessen. In diesem Fall gilt die Prüfung als nicht bestanden. \*
+<sup>1<sup>bis</sup></sup> Bei Unredlichkeiten im Zusammenhang mit den Erfahrungsnoten können an den kantonalen Schulen nach § 48 der Verordnung zum Gesetz über die Gymnasialbildung vom 19. Juni 2001[^4] und an den privaten Gymnasien nach deren Disziplinarordnung Disziplinarmassnahmen angeordnet werden. Wenn es die Schwere der Unredlichkeit rechtfertigt, kann die Maturitätskommission die Maturandin oder den Maturanden von der Maturitätsprüfung ausschliessen. In diesem Fall gilt die Prüfung als nicht bestanden. \*
 
 <sup>2</sup> Die Maturitätskommission entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann. \*
 
@@ -255,17 +267,15 @@ beschliesst:
 
 ###### § 26 Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung[^4] und des Gesetzes über die Verwaltungsrechtspflege[^5] schriftlich und begründet Beschwerde geführt werden.
+<sup>1</sup> Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung[^5] und des Gesetzes über die Verwaltungsrechtspflege[^6] schriftlich und begründet Beschwerde geführt werden.
 
 <sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
 ###### § 27 Aufhebung eines Erlasses
 
-<sup>1</sup> Das Reglement für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999[^6] wird aufgehoben.
+<sup>1</sup> Das Reglement für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999[^7] wird aufgehoben.
 
-###### § 28 Übergangsbestimmung
-
-<sup>1</sup> Lernende, die sich im Schuljahr 2008/09 in der letzten oder vorletzten Klasse eines Gymnasiums befinden, legen die Maturitätsprüfungen nach den Bestimmungen des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999[^7] ab.
+###### § 28 \* …
 
 ###### § 29 Inkrafttreten
 
@@ -278,16 +288,28 @@ G 2008 164
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 15.04.2008 | 01.08.2008 | Erstfassung | G 2008 164 |
+| § 2 Abs. 1 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
+| § 2 Abs. 1, a. | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
+| § 2 Abs. 1, b. | 31.03.2026 | 01.08.2026 | aufgehoben | G 2026-016 |
+| § 2 Abs. 1, c. | 31.03.2026 | 01.08.2026 | eingefügt | G 2026-016 |
+| § 2 Abs. 2 | 31.03.2026 | 01.08.2026 | eingefügt | G 2026-016 |
+| § 2 Abs. 3 | 31.03.2026 | 01.08.2026 | eingefügt | G 2026-016 |
+| § 3 Abs. 1 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
 | § 3 Abs. 4 | 21.03.2017 | 01.08.2017 | eingefügt | G 2017-052 |
+| § 3a | 31.03.2026 | 01.08.2026 | eingefügt | G 2026-016 |
+| § 18 Abs. 1 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
+| § 18 Abs. 2 | 31.03.2026 | 01.08.2026 | aufgehoben | G 2026-016 |
 | § 23 Abs. 2, g. | 16.01.2018 | 01.02.2018 | geändert | G 2018-008 |
 | § 23 Abs. 2, g. | 18.05.2021 | 01.08.2021 | geändert | G 2021-035 |
 | Titel 8 | 14.05.2024 | 01.08.2024 | geändert | G 2024-023 |
 | § 24a | 14.05.2024 | 01.08.2024 | eingefügt | G 2024-023 |
+| § 24a Abs. 1 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
 | § 25 Abs. 1 | 21.03.2017 | 01.08.2017 | geändert | G 2017-052 |
 | § 25 Abs. 1<sup>bis</sup> | 21.03.2017 | 01.08.2017 | eingefügt | G 2017-052 |
 | § 25 Abs. 2 | 21.03.2017 | 01.08.2017 | geändert | G 2017-052 |
 | § 25 Abs. 5 | 21.03.2017 | 01.08.2017 | eingefügt | G 2017-052 |
 | Titel 9 | 14.05.2024 | 01.08.2024 | eingefügt | G 2024-023 |
+| § 28 | 31.03.2026 | 01.08.2026 | aufgehoben | G 2026-016 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -304,11 +326,23 @@ G 2008 164
 | 14.05.2024 | 01.08.2024 | Titel 8 | geändert | G 2024-023 |
 | 14.05.2024 | 01.08.2024 | § 24a | eingefügt | G 2024-023 |
 | 14.05.2024 | 01.08.2024 | Titel 9 | eingefügt | G 2024-023 |
+| 31.03.2026 | 01.08.2026 | § 2 Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 2 Abs. 1, a. | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 2 Abs. 1, b. | aufgehoben | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 2 Abs. 1, c. | eingefügt | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 2 Abs. 2 | eingefügt | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 2 Abs. 3 | eingefügt | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 3 Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 3a | eingefügt | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 18 Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 18 Abs. 2 | aufgehoben | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 24a Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 28 | aufgehoben | G 2026-016 |
 
 [^1]: SRL Nr. 501
 [^2]: Nr. 4.3.1.1. in der Sammlung der Rechtsgrundlagen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (vgl. www.edk.ch). Dieser Erlass entspricht der eidgenössischen Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV) vom 15. Februar 1995 (SR 413.11).
 [^3]: SRL Nr. 502
-[^4]: SRL Nr. 501
-[^5]: SRL Nr. 40
-[^6]: G 1999 158 (SRL Nr. 506)
+[^4]: SRL Nr. 502
+[^5]: SRL Nr. 501
+[^6]: SRL Nr. 40
 [^7]: G 1999 158 (SRL Nr. 506)
