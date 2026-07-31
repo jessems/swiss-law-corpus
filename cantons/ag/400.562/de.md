@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.562"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254719/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261316/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1364"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Interkantonale Vereinbarung
 über die Beiträge an die Ausbildungskosten in der
 beruflichen Grundbildung (Berufsfachschulvereinbarung,
 BFSV)
-Vom 22. Juni 2006 (Stand 1. August 2025)
+Vom 22. Juni 2006 (Stand 1. August 2026)
 
 1. Allgemeine Bestimmungen
 Art. 1 Zweck
@@ -272,6 +272,7 @@ Anhang 1
 21.10.2021
 28.10.2022
 26.10.2023
+25.10.2024
 
 01.08.2015
 01.08.2016
@@ -286,7 +287,9 @@ Anhang 1
 01.08.2023
 01.08.2024
 01.08.2025
+01.08.2026
 
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -317,6 +320,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2008 S. 21
@@ -334,6 +338,7 @@ AGS Fundstelle
 2022/15-02
 2024/01-01
 2025/02-01
+2025/08-03
 
 7
 
@@ -365,6 +370,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 25.10.2013
 30.10.2014
@@ -379,6 +385,7 @@ Anhang 1
 21.10.2021
 28.10.2022
 26.10.2023
+25.10.2024
 
 01.08.2015
 01.08.2016
@@ -393,12 +400,14 @@ Anhang 1
 01.08.2023
 01.08.2024
 01.08.2025
+01.08.2026
 
 8
 
 Änderung
 Erstfassung
 Name und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -429,10 +438,11 @@ AGS Fundstelle
 2022/15-02
 2024/01-01
 2025/02-01
+2025/08-03
 
 400.562
-Anhang 1 (Stand 1. August 2025)
-1. Angebote und Tarife (Schuljahr 2025/26)
+Anhang 1 (Stand 1. August 2026)
+1. Angebote und Tarife (Schuljahr 2026/27)
 Umfang
 
 Brückenangebote
@@ -441,12 +451,12 @@ Schulischer Anteil
 1–2,5 Tage pro
 Woche
 
-8'200
+8'400
 
 Schulischer Anteil
 3–5 Tage pro Woche
 
-15'800
+16'200
 
 Berufsfachschule 2)
 
@@ -476,23 +486,23 @@ Teilzeit 4)
 Duale Lehre (1–2 Tage) oder Nachholbildung gemäss
 Art. 32 BBV
 
-8'200
+8'400
 
 Vollzeit
 
 Lehrwerkstätten,
 HMS, Basislehrjahr
 
-15'800
+16'200
 
 Vollzeit 1 Jahr 5)
 
-15'800
+16'200
 
 berufsbegleitend,
 2 Jahre 5)
 
-8'200
+8'400
 
 überbetriebliche
 Kurse (üK)
@@ -504,6 +514,9 @@ Subventionierung
 von üK vom
 20. Februar 2018
 
+https://www.sbb
+k.ch/dienstleistungen/ueberbetriebliche-kurse
+
 Interkantonale
 Fachkurse (IFK)
 
@@ -514,13 +527,11 @@ Vorjahresrechnung
 Leistungsvereinbarungen zwischen
 Anbieter und SBBK
 
-https://www.s
-bbk.ch/dienstleistungen/ueberbetrieblichekurse
-https://www.s
-bbk.ch/dienstleistungen/interkantonalekurse
+https://www.sbb
+k.ch/dienstleistungen/interkantonale-kurse
 
 Anhang zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der
-beruflichen Grundbildung (Berufsfachschulvereinbarung; BFSV) vom 22. Juni 2006
+beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006
 (SAR 400.562)
 
 1
@@ -544,14 +555,14 @@ Phase 8)
 Validierungsverfahren gemäss
 Art. 31 BBV
 
-Maximal 8'200
+Maximal 8'400
 pro
 Validierungsverfahren
 
 1)
 
 Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des SBFI und des BfS für die
-Jahre 2019 bis 2021. In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe
+Jahre 2020 bis 2022. In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe
 von 10 % der Nettobetriebskosten enthalten (gemäss Art. 5 Abs. 2 lit. b).
 2)
 Das schulische Grundangebot der beruflichen Grundbildung ist vollumfänglich in den
@@ -568,7 +579,7 @@ In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei
 verschiedenen ausserkantonalen Orten stattfindet, ist maximal der ordentliche Tarif fällig.
 Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
 5)
-Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer Fr. 15'800.–).
+Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer Fr. 16'200.–).
 6)
 Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2007.
 7)
