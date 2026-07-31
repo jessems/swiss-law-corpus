@@ -3,496 +3,236 @@ jurisdiction: "GL"
 number: "IV B/4/2"
 title: "Reglement über den Bildungsgang Gymnasium der Kantonsschule Glarus"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257190/de"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/2/versions/2664/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32776"
-format: "pdf"
+format: "lexwork"
 ---
 
 IV B/4/2
-Reglement über den Bildungsgang Gymnasium der
-Kantonsschule Glarus
+
+Reglement über den Bildungsgang Gymnasium der Kantonsschule Glarus
+
 (Reglement Gymnasium, RGym)
-Vom 12. Juni 2020 (Stand 1. Januar 2026)
+
+Vom 12.06.2020 (Stand 01.08.2026)
 
 Der Kantonsschulrat,
-gestützt auf Artikel 8 der Schulorganisationsverordnung (SOV)1),
+
+gestützt auf Artikel 8 der Schulorganisationsverordnung (SOV)[^1],
+
 erlässt:
 
-1. Allgemeines
-Art. 1
+# 1. Allgemeines
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Die folgenden Bestimmungen gelten für die Lernenden des Gymnasiums
-an der Kantonsschule.
-1
+<sup>1</sup> Die folgenden Bestimmungen gelten für die Lernenden des Gymnasiums an der Kantonsschule.
 
-Art. 2
+###### Art. 2 Aufnahmeberechtigung
 
-Aufnahmeberechtigung
+<sup>1</sup> Anspruch auf Aufnahme ins Gymnasium haben Lernende mit Wohnsitz im Kanton Glarus, welche die Aufnahmebedingungen gemäss Artikel 3 und 4 erfüllen.
 
-Anspruch auf Aufnahme ins Gymnasium haben Lernende mit Wohnsitz im
-Kanton Glarus, welche die Aufnahmebedingungen gemäss Artikel 3 und 4
-erfüllen.
-2
-Lernende, welche ausserhalb des Kantons wohnen, können aufgenommen
-werden, soweit dies die Klassengrössen erlauben.
-3
-Vorbehalten bleiben anderslautende interkantonale Vereinbarungen.
-1
+<sup>2</sup> Lernende, welche ausserhalb des Kantons wohnen, können aufgenommen werden, soweit dies die Klassengrössen erlauben.
 
-2. Aufnahme
-Art. 3
+<sup>3</sup> Vorbehalten bleiben anderslautende interkantonale Vereinbarungen.
 
-Vorbildung
+# 2. Aufnahme
 
-Der Eintritt in die erste Klasse erfolgt aus der sechsten Klasse der Primarschule.
-2
-Der Eintritt in die dritte Klasse erfolgt aus der zweiten respektive dritten
-Klasse der Sekundarschule.
-1
+###### Art. 3 Vorbildung
 
-Art. 4
+<sup>1</sup> Der Eintritt in die erste Klasse erfolgt aus der sechsten Klasse der Primarschule.
 
-Ordentliche Aufnahme
+<sup>2</sup> Der Eintritt in die dritte Klasse erfolgt aus der zweiten respektive dritten Klasse der Sekundarschule.
 
-Für die Aufnahme ist eine Aufnahmeprüfung zu bestehen.
-Für das Bestehen der Aufnahmeprüfung sind die Prüfungsnoten in
-Deutsch, Mathematik und dem Prüfungsgespräch sowie die Beurteilung der
-Fachleistung durch die abgebende Schule ausschlaggebend.
-3
-Die Aufnahme erfolgt nach bestandener Aufnahmeprüfung definitiv.
-4
-Die Schulleitung erlässt eine Weisung zur Aufnahmeprüfung, in welcher sie
-insbesondere Anmeldung, Durchführung und Bestehen der Prüfung regelt.
-1
-2
+###### Art. 4 Ordentliche Aufnahme
 
-1)
+<sup>1</sup> Für die Aufnahme ist eine Aufnahmeprüfung zu bestehen.
 
-GS IV B/1/4
+<sup>2</sup> Für das Bestehen der Aufnahmeprüfung sind die Prüfungsnoten in Deutsch, Mathematik und dem Prüfungsgespräch sowie die Beurteilung der Fachleistung durch die abgebende Schule ausschlaggebend.
+
+<sup>3</sup> Die Aufnahme erfolgt nach bestandener Aufnahmeprüfung definitiv.
+
+<sup>4</sup> Die Schulleitung erlässt eine Weisung zur Aufnahmeprüfung, in welcher sie insbesondere Anmeldung, Durchführung und Bestehen der Prüfung regelt.
+
+<sup>5</sup> … \*
+
+<sup>6</sup> Für ausserkantonale Lernende wird eine Prüfungsgebühr erhoben.
+
+###### Art. 5 Ausserordentliche Aufnahme
+
+<sup>1</sup> Lernende aus ausserkantonalen, staatlich anerkannten Mittelschulen können gemäss ihrem Promotionsstand in die Kantonsschule aufgenommen werden. \*
+
+<sup>2</sup> Die Schulleitung kann einer Aufnahme auch zustimmen, wenn eine gleichwertige Vorbildung nachgewiesen ist.
+
+<sup>3</sup> Ein Übertritt aus der Fachmittelschule ans Gymnasium ist auf Gesuch hin möglich.
+
+<sup>4</sup> Eine Aufnahme nach Beginn des letzten Schuljahres ist nicht möglich.
+
+<sup>5</sup> Sind die Umstände einer ausserordentlichen Aufnahme nur teilweise klar oder ist die Prognose der schulischen Leistungen schwierig, kann die Schulleitung auch eine provisorische Aufnahme beschliessen.
+
+# 3. … \*
+
+###### Art. 6–8 \* …
+
+# 4. Promotion
+
+###### Art. 9 Zeugnisse und Zwischenberichte
+
+<sup>1</sup> Die Lernenden der ersten bis dritten Klassen erhalten auf Ende des Semesters ein Zeugnis, welches über die Leistungen im abgelaufenen Semester Aufschluss gibt.
+
+<sup>2</sup> Die Lernenden der vierten bis sechsten Klassen erhalten auf Ende des ersten Semesters schriftliche Zwischenberichte (Noten) und auf Ende des Schuljahres ein Jahreszeugnis, welches über die Leistungen im abgelaufenen Schuljahr Aufschluss gibt.
+
+<sup>3</sup> In besonderen Fällen, wie längere Abwesenheit infolge Krankheit oder Urlaub, kann von der Abgabe eines Zeugnisses oder Zwischenberichtes abgesehen werden.
+
+###### Art. 10 Notengebung
+
+<sup>1</sup> Die Leistungen werden in ganzen oder halben Noten mit folgender Bedeutung bewertet:
+
+- a. Note 6: sehr gut;
+- b. Note 5: gut;
+- c. Note 4: genügend;
+- d. Note 3: ungenügend;
+- e. Note 2: schwach;
+- f. Note 1: sehr schwach.
+
+<sup>2</sup> In den Fächern, die nicht für die Promotion zählen, kann an Stelle der Note im Zeugnis «besucht» eingetragen werden.
+
+###### Art. 11 Massgebende Fächer
+
+<sup>1</sup> Für die Promotionen sind die folgenden Fächer massgebend, soweit sie gemäss Stundentafel besucht werden mussten:
+
+- a. Deutsch;
+- b. Französisch;
+- c. Englisch oder Latein;
+- d. Mathematik;
+- e. Physik;
+- f. Informatik;
+- g. Biologie;
+- h. Chemie;
+- i. Geschichte und Staatskunde;
+- j. Geografie;
+- k. Wirtschaft und Recht;
+- l. Musik;
+- m. Bildnerisches Gestalten;
+- n. Schwerpunktfach;
+- o. Ergänzungsfach;
+- p. Kultur und Sprache der Antike;
+- q. Naturwissenschaftlicher Projektunterricht.
+
+###### Art. 12 Promotionsbedingungen
+
+<sup>1</sup> Voraussetzung für die Promotion ist das Erfüllen der Lernziele im Rahmen einer ganzheitlichen Beurteilung.
+
+<sup>2</sup> Für die Promotion sind alle massgebenden Fächer wirksam, die in der entsprechenden Periode unterrichtet wurden, wobei:
+
+- a. die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser sein darf als die Summe aller Notenabweichungen von 4 nach oben;
+- b. nicht mehr als vier Noten unter 4 erteilt worden sein dürfen.
+
+###### Art. 13 Promotionsrhythmus
+
+<sup>1</sup> Die Promotionstermine fallen für die ersten bis dritten Klassen auf die Zeugnistermine (Semesterende); für die vierten und fünften Klassen auf das Ende des Schuljahres.
+
+<sup>2</sup> Lernende der ersten bis dritten Klassen, welche die Promotionsbedingungen nicht erfüllen, werden provisorisch promoviert. \*
+
+<sup>3</sup> Erfüllen provisorisch promovierte Lernende am Ende der nächsten Zeugnisperiode die Promotionsbedingungen nicht, so werden sie nicht promoviert.
+
+<sup>4</sup> Wenn die Promotionsbedingungen am Ende der zweiten bis fünften Klassen nicht erfüllt sind, erfolgt eine direkte Nichtpromotion.
+
+###### Art. 14 Repetition
+
+<sup>1</sup> Nicht promovierte Lernende können die vorhergehende Klasse wiederholen und werden dort definitiv aufgenommen.
+
+<sup>2</sup> Auf der Unterstufe bzw. von der dritten bis sechsten Klasse darf höchstens je einmal repetiert werden.
+
+<sup>3</sup> Provisorisch promovierte Lernende der ersten Klasse, die am Ende des Schuljahres die Promotionsbedingungen nicht erfüllen, dürfen die erste Klasse nicht wiederholen.
+
+<sup>4</sup> Lernende, die aus der dritten Sekundarschule oder einer entsprechenden Stufe in die dritte Klasse übertreten, können dieses Schuljahr nicht wiederholen.
+
+<sup>5</sup> Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Absatz 2.
+
+<sup>6</sup> Wird bei der Repetition einer Klasse der Mittel- oder Oberstufe das bisherige Wahlangebot nicht durchgeführt, so muss ein neues Fach gewählt und nachgearbeitet werden.
+
+<sup>7</sup> Die Schulleitung kann auf Antrag eine freiwillige Repetition bewilligen und die dafür geltenden Bedingungen festlegen.
+
+###### Art. 15 Entscheidungsinstanz
+
+<sup>1</sup> Der Klassenkonvent nimmt die Gesamtbeurteilung vor und stellt der Schulleitung Antrag über Promotion respektive Nichtpromotion.
+
+<sup>2</sup> Aufgrund der Gesamtbeurteilung oder bei Vorliegen besonderer Umstände kann die Schulleitung von den Vorschriften in Artikel 12 abweichen.
+
+# 5. Unterricht \*
+
+###### Art. 16 Grundlagenfach
+
+<sup>1</sup> Ein Wechsel des Grundlagenfachs Latein zu Englisch kann während der dritten und vierten Klasse auf schriftliches Gesuch hin durch die Schulleitung jeweils auf Anfang einer Promotionsperiode bewilligt werden.
+
+###### Art. 17 Schwerpunktfach
+
+<sup>1</sup> Am Ende des ersten Semesters der vierten Klasse kann ein Wechsel des Schwerpunktfaches auf schriftliches Gesuch hin durch die Schulleitung bewilligt werden.
+
+<sup>2</sup> Nach der vierten Klasse erfolgt ein Wechsel eines Schwerpunktfaches nur noch, wenn sich dieser aufgrund einer Repetition oder einem Klassenwechsel zwingend ergibt.
+
+###### Art. 18 Ergänzungs- und Integrationsfach
+
+<sup>1</sup> Ergänzungs- und Integrationsfach können nur infolge eines Klassenwechsels neu gewählt werden, sofern in der neuen Klasse das entsprechende Fach nicht angeboten wird.
+
+###### Art. 18a \* Aufenthalt im französischen Sprachraum
+
+<sup>1</sup> Während der dritten oder vierten Klasse absolvieren die Lernenden einen zweiwöchigen Aufenthalt im französischen Sprachraum; in der Regel in der Schweiz.
+
+<sup>2</sup> Wird eine französischsprachige Mittelschule besucht, kann der Aufenthalt während des Semesters absolviert werden. Andernfalls findet er in den Ferien statt. Die Organisation liegt bei den Erziehungsberechtigten.
+
+# 6. Matura
+
+###### Art. 19 Zeitpunkt
+
+<sup>1</sup> Die Maturitätsprüfungen finden in der Regel im letzten Quartal der sechsten Klasse statt.
+
+<sup>2</sup> Die Durchführung und Bewertung der Maturaprüfungen und der Maturaarbeit richten sich nach den Weisungen der Schulleitung.
+
+###### Art. 20 Zulassung
+
+<sup>1</sup> Zur Maturitätsprüfung werden Lernende zugelassen, welche den Unterricht an der Kantonsschule mindestens während des vollen letzten Jahres regelmässig besucht haben.
+
+<sup>2</sup> Werden Lernende aus andern Schultypen in den gymnasialen Lehrgang aufgenommen, so haben sie den Unterricht der beiden letzten Jahre vor der Maturität zu besuchen.
+
+<sup>3</sup> Über Ausnahmen bezüglich der Zulassung entscheidet die Schulleitung.
+
+###### Art. 21 Ausführungsbestimmungen
+
+<sup>1</sup> Die Schulleitung der Kantonsschule erlässt die zum Vollzug dieses Reglements notwendigen Vorschriften.
 
 SBE 2020 26
 
-1
-
-IV B/4/2
-5
-6
-
-…*
-Für ausserkantonale Lernende wird eine Prüfungsgebühr erhoben.
-
-Art. 5
-
-Ausserordentliche Aufnahme
-
-Lernende aus ausserkantonalen, staatlich anerkannten Mittelschulen können gemäss ihrem Promotionsstand in die Kantonsschule aufgenommen
-werden. *
-2
-Die Schulleitung kann einer Aufnahme auch zustimmen, wenn eine gleichwertige Vorbildung nachgewiesen ist.
-3
-Ein Übertritt aus der Fachmittelschule ans Gymnasium ist auf Gesuch hin
-möglich.
-4
-Eine Aufnahme nach Beginn des letzten Schuljahres ist nicht möglich.
-5
-Sind die Umstände einer ausserordentlichen Aufnahme nur teilweise klar
-oder ist die Prognose der schulischen Leistungen schwierig, kann die Schulleitung auch eine provisorische Aufnahme beschliessen.
-1
-
-3. Disziplinarrecht
-Art. 6
-
-Disziplinarmassnahmen
-
-Verstösse gegen Vorschriften der Schule können insbesondere durch folgende Massnahmen geahndet werden:
-a.
-Arbeit im Dienste der Schule;
-b.
-Nachsitzen;
-c.
-Ermahnung oder Verweis durch die Klassenlehrperson oder die
-Schulleitung;
-d.
-Vorübergehender Ausschluss vom Unterricht;
-e.
-Wegweisung von einer Prüfung.
-1
-
-Art. 7
-
-Ausschluss
-
-Die Schulleitung kann Lernende, welche den Schulbetrieb durch Interesselosigkeit erschweren oder durch schlechte Disziplin stören, nach erfolgter
-schriftlicher Verwarnung von der Schule ausschliessen.
-2
-Bei schweren Verfehlungen können Lernende ohne vorgängige Verwarnung
-ausgeschlossen werden.
-1
-
-Art. 8
-1
-
-Absenzenwesen
-
-Das Absenzenwesen richtet sich nach den Weisungen der Schulleitung.
-
-2
-
-IV B/4/2
-4. Promotion
-Art. 9
-
-Zeugnisse und Zwischenberichte
-
-Die Lernenden der ersten bis dritten Klassen erhalten auf Ende des Semesters ein Zeugnis, welches über die Leistungen im abgelaufenen Semester
-Aufschluss gibt.
-2
-Die Lernenden der vierten bis sechsten Klassen erhalten auf Ende des ersten Semesters schriftliche Zwischenberichte (Noten) und auf Ende des
-Schuljahres ein Jahreszeugnis, welches über die Leistungen im abgelaufenen Schuljahr Aufschluss gibt.
-3
-In besonderen Fällen, wie längere Abwesenheit infolge Krankheit oder Urlaub, kann von der Abgabe eines Zeugnisses oder Zwischenberichtes abgesehen werden.
-1
-
-Art. 10
-
-Notengebung
-
-Die Leistungen werden in ganzen oder halben Noten mit folgender Bedeutung bewertet:
-a.
-Note 6: sehr gut;
-b.
-Note 5: gut;
-c.
-Note 4: genügend;
-d.
-Note 3: ungenügend;
-e.
-Note 2: schwach;
-f.
-Note 1: sehr schwach.
-2
-In den Fächern, die nicht für die Promotion zählen, kann an Stelle der Note
-im Zeugnis «besucht» eingetragen werden.
-1
-
-Art. 11
-
-Massgebende Fächer
-
-Für die Promotionen sind die folgenden Fächer massgebend, soweit sie
-gemäss Stundentafel besucht werden mussten:
-a.
-Deutsch;
-b.
-Französisch;
-c.
-Englisch oder Latein;
-d.
-Mathematik;
-e.
-Physik;
-f.
-Informatik;
-g.
-Biologie;
-h.
-Chemie;
-i.
-Geschichte und Staatskunde;
-j.
-Geografie;
-k.
-Wirtschaft und Recht;
-l.
-Musik;
-m.
-Bildnerisches Gestalten;
-n.
-Schwerpunktfach;
-1
-
-3
-
-IV B/4/2
-o.
-p.
-q.
-Art. 12
-
-Ergänzungsfach;
-Kultur und Sprache der Antike;
-Naturwissenschaftlicher Projektunterricht.
-Promotionsbedingungen
-
-Voraussetzung für die Promotion ist das Erfüllen der Lernziele im Rahmen
-einer ganzheitlichen Beurteilung.
-2
-Für die Promotion sind alle massgebenden Fächer wirksam, die in der entsprechenden Periode unterrichtet wurden, wobei:
-a.
-die doppelte Summe aller Notenabweichungen von 4 nach unten
-nicht grösser sein darf als die Summe aller Notenabweichungen
-von 4 nach oben;
-b.
-nicht mehr als vier Noten unter 4 erteilt worden sein dürfen.
-1
-
-Art. 13
-
-Promotionsrhythmus
-
-Die Promotionstermine fallen für die ersten bis dritten Klassen auf die
-Zeugnistermine (Semesterende); für die vierten und fünften Klassen auf das
-Ende des Schuljahres.
-2
-Lernende der ersten bis dritten Klassen, welche die Promotionsbedingungen nicht erfüllen, werden provisorisch promoviert. *
-3
-Erfüllen provisorisch promovierte Lernende am Ende der nächsten Zeugnisperiode die Promotionsbedingungen nicht, so werden sie nicht promoviert.
-4
-Wenn die Promotionsbedingungen am Ende der zweiten bis fünften Klassen nicht erfüllt sind, erfolgt eine direkte Nichtpromotion.
-1
-
-Art. 14
-
-Repetition
-
-Nicht promovierte Lernende können die vorhergehende Klasse wiederholen und werden dort definitiv aufgenommen.
-2
-Auf der Unterstufe bzw. von der dritten bis sechsten Klasse darf höchstens
-je einmal repetiert werden.
-3
-Provisorisch promovierte Lernende der ersten Klasse, die am Ende des
-Schuljahres die Promotionsbedingungen nicht erfüllen, dürfen die erste
-Klasse nicht wiederholen.
-4
-Lernende, die aus der dritten Sekundarschule oder einer entsprechenden
-Stufe in die dritte Klasse übertreten, können dieses Schuljahr nicht wiederholen.
-5
-Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Absatz 2.
-6
-Wird bei der Repetition einer Klasse der Mittel- oder Oberstufe das bisherige Wahlangebot nicht durchgeführt, so muss ein neues Fach gewählt und
-nachgearbeitet werden.
-1
-
-4
-
-IV B/4/2
-Die Schulleitung kann auf Antrag eine freiwillige Repetition bewilligen und
-die dafür geltenden Bedingungen festlegen.
-7
-
-Art. 15
-
-Entscheidungsinstanz
-
-Der Klassenkonvent nimmt die Gesamtbeurteilung vor und stellt der
-Schulleitung Antrag über Promotion respektive Nichtpromotion.
-2
-Aufgrund der Gesamtbeurteilung oder bei Vorliegen besonderer Umstände
-kann die Schulleitung von den Vorschriften in Artikel 12 abweichen.
-1
-
-5. Unterricht *
-Art. 16
-
-Grundlagenfach
-
-Ein Wechsel des Grundlagenfachs Latein zu Englisch kann während der
-dritten und vierten Klasse auf schriftliches Gesuch hin durch die Schulleitung jeweils auf Anfang einer Promotionsperiode bewilligt werden.
-1
-
-Art. 17
-
-Schwerpunktfach
-
-Am Ende des ersten Semesters der vierten Klasse kann ein Wechsel des
-Schwerpunktfaches auf schriftliches Gesuch hin durch die Schulleitung bewilligt werden.
-2
-Nach der vierten Klasse erfolgt ein Wechsel eines Schwerpunktfaches nur
-noch, wenn sich dieser aufgrund einer Repetition oder einem Klassenwechsel zwingend ergibt.
-1
-
-Art. 18
-
-Ergänzungs- und Integrationsfach
-
-Ergänzungs- und Integrationsfach können nur infolge eines Klassenwechsels neu gewählt werden, sofern in der neuen Klasse das entsprechende
-Fach nicht angeboten wird.
-1
-
-Art. 18a * Aufenthalt im französischen Sprachraum
-Während der dritten oder vierten Klasse absolvieren die Lernenden einen
-zweiwöchigen Aufenthalt im französischen Sprachraum; in der Regel in der
-Schweiz.
-2
-Wird eine französischsprachige Mittelschule besucht, kann der Aufenthalt
-während des Semesters absolviert werden. Andernfalls findet er in den Ferien statt. Die Organisation liegt bei den Erziehungsberechtigten.
-1
-
-5
-
-IV B/4/2
-6. Matura
-Art. 19
-
-Zeitpunkt
-
-Die Maturitätsprüfungen finden in der Regel im letzten Quartal der sechsten Klasse statt.
-2
-Die Durchführung und Bewertung der Maturaprüfungen und der Maturaarbeit richten sich nach den Weisungen der Schulleitung.
-1
-
-Art. 20
-
-Zulassung
-
-Zur Maturitätsprüfung werden Lernende zugelassen, welche den Unterricht
-an der Kantonsschule mindestens während des vollen letzten Jahres regelmässig besucht haben.
-2
-Werden Lernende aus andern Schultypen in den gymnasialen Lehrgang
-aufgenommen, so haben sie den Unterricht der beiden letzten Jahre vor der
-Maturität zu besuchen.
-3
-Über Ausnahmen bezüglich der Zulassung entscheidet die Schulleitung.
-1
-
-Art. 21
-
-Ausführungsbestimmungen
-
-Die Schulleitung der Kantonsschule erlässt die zum Vollzug dieses Reglements notwendigen Vorschriften.
-1
-
-6
-
-IV B/4/2
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
-
-15.02.2022
-
-01.03.2022
-
-Titel 5.
-
-geändert
-
-SBE 2022 08
-
-15.02.2022
-
-01.03.2022
-
-Art. 18a
-
-eingefügt
-
-SBE 2022 08
-
-12.06.2025
-
-01.01.2026
-
-Art. 4 Abs. 5
-
-aufgehoben
-
-SBE 2025 31
-
-12.06.2025
-
-01.01.2026
-
-Art. 5 Abs. 1
-
-geändert
-
-SBE 2025 31
-
-12.06.2025
-
-01.01.2026
-
-Art. 13 Abs. 2
-
-geändert
-
-SBE 2025 31
-
-7
-
-IV B/4/2
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Art. 4 Abs. 5
-
-12.06.2025
-
-01.01.2026
-
-aufgehoben
-
-SBE 2025 31
-
-Art. 5 Abs. 1
-
-12.06.2025
-
-01.01.2026
-
-geändert
-
-SBE 2025 31
-
-Art. 13 Abs. 2
-
-12.06.2025
-
-01.01.2026
-
-geändert
-
-SBE 2025 31
-
-Titel 5.
-
-15.02.2022
-
-01.03.2022
-
-geändert
-
-SBE 2022 08
-
-Art. 18a
-
-15.02.2022
-
-01.03.2022
-
-eingefügt
-
-SBE 2022 08
-
-8
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 12.06.2020 | 01.08.2020 | Erlass | Erstfassung | SBE 2020 26 |
+| 15.02.2022 | 01.03.2022 | Titel 5. | geändert | SBE 2022 08 |
+| 15.02.2022 | 01.03.2022 | Art. 18a | eingefügt | SBE 2022 08 |
+| 12.06.2025 | 01.01.2026 | Art. 4 Abs. 5 | aufgehoben | SBE 2025 31 |
+| 12.06.2025 | 01.01.2026 | Art. 5 Abs. 1 | geändert | SBE 2025 31 |
+| 12.06.2025 | 01.01.2026 | Art. 13 Abs. 2 | geändert | SBE 2025 31 |
+| 11.06.2026 | 01.08.2026 | Titel 3. | aufgehoben | SBE 2026 32 |
+| 11.06.2026 | 01.08.2026 | Art. 6 | aufgehoben | SBE 2026 32 |
+| 11.06.2026 | 01.08.2026 | Art. 7 | aufgehoben | SBE 2026 32 |
+| 11.06.2026 | 01.08.2026 | Art. 8 | aufgehoben | SBE 2026 32 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.06.2020 | 01.08.2020 | Erstfassung | SBE 2020 26 |
+| Art. 4 Abs. 5 | 12.06.2025 | 01.01.2026 | aufgehoben | SBE 2025 31 |
+| Art. 5 Abs. 1 | 12.06.2025 | 01.01.2026 | geändert | SBE 2025 31 |
+| Titel 3. | 11.06.2026 | 01.08.2026 | aufgehoben | SBE 2026 32 |
+| Art. 6 | 11.06.2026 | 01.08.2026 | aufgehoben | SBE 2026 32 |
+| Art. 7 | 11.06.2026 | 01.08.2026 | aufgehoben | SBE 2026 32 |
+| Art. 8 | 11.06.2026 | 01.08.2026 | aufgehoben | SBE 2026 32 |
+| Art. 13 Abs. 2 | 12.06.2025 | 01.01.2026 | geändert | SBE 2025 31 |
+| Titel 5. | 15.02.2022 | 01.03.2022 | geändert | SBE 2022 08 |
+| Art. 18a | 15.02.2022 | 01.03.2022 | eingefügt | SBE 2022 08 |
+
+[^1]: GS IV B/1/4
