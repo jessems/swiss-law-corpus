@@ -4,8 +4,8 @@ sr: "817.022.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/220"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les boissons"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-220-20250701-fr-xml-1.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2017-220-20260801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFI<br>sur les boissons
 
-du 16 décembre 2016 (État le 1<sup>er</sup> juillet 2025)
+du 16 décembre 2016 (État le 1<sup>er</sup> août 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1588,13 +1588,15 @@ Sont abrogées:
 - 2. l’ordonnance du DFI du 29 novembre 2013 sur les boissons alcooliques[^69];
 - 3. l’ordonnance du DFI du 23 novembre 2005 sur les boissons sans alcool (en particulier thé, infusions, café, jus, sirops, limonades)[^70].
 
-###### Art. 161a[^71] Disposition transitoire de la modification du 8 décembre 2023
-
-Les denrées alimentaires non conformes à la modification du 8 décembre 2023 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 janvier 2025 et remises au consommateur jusqu’à épuisement des stocks.
+###### Art. 161a[^71]
 
 ###### Art. 161b[^72] Disposition transitoire relative à la modification du 28 mai 2025
 
 Les denrées alimentaires non conformes à la modification du 28 mai 2025 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 juin 2027 et remises au consommateur jusqu’à épuisement des stocks.
+
+###### Art. 161c[^73] Disposition transitoire relative à la modification du 19 juin 2026
+
+Les denrées alimentaires non conformes à la modification du 19 juin 2026 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 1<sup>er</sup> août 2027 et remises au consommateur jusqu’à épuisement des stocks.
 
 ###### Art. 162 Entrée en vigueur
 
@@ -1711,7 +1713,7 @@ Les traitements et les substances ci-après sont autorisés pour les denrées al
 - 6. bentonite,
 - 7. gel de silice,
 - 8. charbons,
-- 9. adjuvants de filtration et adjuvants de précipitation chimiquement inertes (par exemple perlites, diatomite lavée, cellulose, polyamides insolubles, polyvinylpyrrolidone, polystyrène) conformes au règlement (CE) n<sup>o</sup> 1935/2004[^73],
+- 9. adjuvants de filtration et adjuvants de précipitation chimiquement inertes (par exemple perlites, diatomite lavée, cellulose, polyamides insolubles, polyvinylpyrrolidone, polystyrène) conformes au règlement (CE) n<sup>o</sup> 1935/2004[^74],
 - 10. adjuvants d’absorption chimiquement inertes conformes au Règlement (CE) n<sup>o</sup> 1935/2004 et utilisés pour réduire les teneurs en naringine et en limonoïdes des jus d’agrumes sans modifier sensiblement les teneurs en glucosides limonoïdes, en acides, en sucres (y compris les oligosaccharides) ou en minéraux.
 - 11. pour les jus de fruits: matières protéiques d’origine végétale issues de pois.
 
@@ -1868,15 +1870,15 @@ Annexe 9
 
 # Pratiques et traitements œnologiques admis, avec limites et conditions
 
-Les pratiques et traitements œnologiques admis correspondent à ceux décrits dans les annexes I, II A et III A du règlement délégué (UE) 2019/934[^74]. Sauf mention explicite, la pratique ou le traitement décrits peuvent être utilisés pour le vin (1), le vin nouveau encore en fermentation (2), le vin de liqueur (3), le vin mousseux (4), le vin mousseux de qualité (5), le vin mousseux de qualité type aromatique (6), le vin mousseux gazéifié (7), le vin pétillant (8), le vin pétillant gazéifié (9) le moût de raisins (10), le moût de raisins partiellement fermenté (11), le moût de raisins partiellement fermenté issu de raisins passerillés (12), le moût de raisins concentré (13), le moût de raisins concentré rectifié (14), le vin de raisins passerillés (15), le vin de raisins surmûris (16), ainsi que le raisin frais et le moût partiellement fermenté destiné à la consommation humaine directe en l’état.
+Les pratiques et traitements œnologiques admis correspondent à ceux décrits dans les annexes I, II A et III A du règlement délégué (UE) 2019/934[^75]. Sauf mention explicite, la pratique ou le traitement décrits peuvent être utilisés pour le vin (1), le vin nouveau encore en fermentation (2), les vins de liqueur (3), le vin mousseux (4), le vin mousseux de qualité (5), le vin mousseux de qualité type aromatique (6), le vin mousseux gazéifié (7), le vin pétillant (8), le vin pétillant gazéifié (9) le moût de raisins (10), le moût de raisins partiellement fermenté (11), le moût de raisins partiellement fermenté issu de raisins passerillés (12), le moût de raisins concentré (13), le moût de raisins concentré rectifié (14), le vin de raisins passerillés (15), le vin de raisins surmûris (16), ainsi que le raisin frais et le moût partiellement fermenté destiné à la consommation humaine directe en l’état.
 
-La Suisse est considérée comme faisant partie de la zone B, telle que définie à l’appendice I du règlement (UE) n<sup>o</sup> 1308/2013[^75].
+La Suisse est considérée comme faisant partie de la zone B, telle que définie à l’appendice I du règlement (UE) n<sup>o</sup> 1308/2013[^76].
 
 Les pratiques et traitements œnologiques admis selon l’annexe VIII du règlement (UE) n<sup>o</sup> 1308/2013 sont aussi reconnus. En dérogation à:
 
 - a. l’annexe VIII, partie I, section A, point 2, point b, l’augmentation du titre alcoométrique volumique naturel ne peut dépasser 2,5 % vol.;
-- b. l’annexe VIII, partie I, section B, point 6, point b, en ce qui concerne le vin rouge, la limite maximale du titre alcoométrique total des raisins frais, du moût de raisins, du moût de raisins partiellement fermenté, du vin nouveau ou du vin peut être portée à 12,5 % vol.
-- c. l’annexe VIII, partie I, section B, point 6, point b, la limite maximale du titre alcoométrique total des raisins frais, du moût de raisins, du moût de raisins partiellement fermenté, du vin nouveau ou du vin utilisé pour la production de vins bénéficiant d’une appellation d’origine peut atteindre 15 % vol., pour autant que la législation cantonale le prévoit.
+- b. l’annexe VIII, partie I, section B, point 6, point b, en ce qui concerne le vin rouge, la limite maximale du titre alcoométrique total des raisins frais, du moût de raisins, du moût de raisins partiellement fermenté, du vin nouveau ou du vin peut être portée à 12,5 % vol.;
+- c. l’annexe VIII, partie I, section B, point 6, point b, la limite maximale du titre alcoométrique total des raisins frais, du moût de raisins, du moût de raisins partiellement fermenté, du vin nouveau ou du vin utilisé pour la production de vins bénéficiant d’une appellation d’origine contrôlée peut atteindre 15 % vol., pour autant que la législation cantonale le prévoit.
 
 Annexe 10
 
@@ -1958,7 +1960,7 @@ Annexe 15
 # Titre alcoométrique volumique minimal (teneur en alcool) des boissons spiritueuses
 
 - a. Pastis de Marseille, absinthe 45,0 %
-- b. Whisky, eau-de-vie de pomme de terre, pastis, Mistrà[^76] 40,0 %
+- b. Whisky, eau-de-vie de pomme de terre, pastis, Mistrà[^77] 40,0 %
 - c. Eau-de-vie de lies, eau-de-vie de bière, Sambuca 38,0 %
 - c<sup>bis</sup>. Topinambour 38,0 %
 - d. Eau-de-vie de vin, eau-de-vie de marc, marc, eau-de-vie de fruit, eau‑de‑vie de châtaigne, eau-de-vie de cidre, eau-de-vie de poiré, eau‑de‑vie de marc de fruit, eau-de-vie de lies de fruit, eau-de-vie de … obtenue par macération et distillation, *gin*, *gin* distillé, *London gin*, eau‑de-vie de gentiane, rhum, eau-de-vie d’herbes, *vodka*, *aquavit*eau‑de-vie de raisin sec ou raisin *brandy*, *Geist*, gentiane 37,5 %
@@ -2069,9 +2071,10 @@ Annexe 16
 [^68]: [RO 2005 5929, 2013 4915]
 [^69]: [RO 2013 4977]
 [^70]: [RO 2005 6135, 2006 4975, 2008 1021, 2009 2023, 2013 5017]
-[^71]: Introduit par le ch. I de l’O du DFI du 27 mai 2020 (RO 2020 2299). Nouvelle teneur selon le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2024 6).
+[^71]: Introduit par le ch. I de l’O du DFI du 27 mai 2020 (RO 2020 2299). Abrogé par le ch. I de l’O de l’OSAV du 19 juin 2026, avec effet au 1er août 2026 (RO 2026 370).
 [^72]: Introduit par le ch. I de l’O du DFI du 28 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 370).
-[^73]: Règlement (CE) no 1935/2004 du Parlement européen et du Conseil du 27 octobre 2004 concernant les matériaux et objets destinés à entrer en contact avec des denrées alimentaires et abrogeant les directives 80/590/CEE et 89/109/CEE; JO L 338 du 13.11.2004, p. 4; modifié en dernier lieu par le règlement (CE) no 596/2009, JO L 188 du 18.7.2009, p. 14.
-[^74]: Règlement délégué (UE) 2019/934 de la Commission du 12 mars 2019 complétant le règlement (UE) no 1308/2013 du Parlement européen et du Conseil en ce qui concerne les zones viticoles où le titre alcoométrique peut être augmenté, les pratiques œnologiques autorisées et les restrictions applicables à la production et à la conservation de produits de la vigne, le pourcentage minimal d’alcool pour les sous-produits et leur élimination, et la publication des fiches de l’OIV, JO L 149 du 7.6.2019, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2022/68, JO L 12 du 19.1.2022, p. 1.
-[^75]: Cf. note de bas de page relative à l’art. 61, al. 3.
-[^76]: Le titre alcoométrique volumique minimal du Mistrà est de 40 % et son titre alcoométrique volumique maximal est de 47,0 %.
+[^73]: Introduit par ch. I de l’O de l’OSAV du 19 juin 2026, en vigueur depuis le 1er août 2026 (RO 2026 370).
+[^74]: Règlement (CE) no 1935/2004 du Parlement européen et du Conseil du 27 octobre 2004 concernant les matériaux et objets destinés à entrer en contact avec des denrées alimentaires et abrogeant les directives 80/590/CEE et 89/109/CEE; JO L 338 du 13.11.2004, p. 4; modifié en dernier lieu par le règlement (CE) no 596/2009, JO L 188 du 18.7.2009, p. 14.
+[^75]: Règlement délégué (UE) 2019/934 de la Commission du 12 mars 2019 complétant le règlement (UE) no 1308/2013 du Parlement européen et du Conseil en ce qui concerne les zones viticoles où le titre alcoométrique peut être augmenté, les pratiques œnologiques autorisées et les restrictions applicables à la production et à la conservation de produits de la vigne, le pourcentage minimal d’alcool pour les sous-produits et leur élimination, et la publication des fiches de l’OIV, JO L 149 du 7.6.2019, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2024/3085, JO L, 2024/3085, 9.12.2024.
+[^76]: Cf. note de bas de page relative à l’art. 61, al. 3.
+[^77]: Le titre alcoométrique volumique minimal du Mistrà est de 40 % et son titre alcoométrique volumique maximal est de 47,0 %.
