@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.21"
 title: "Reglement über die Subventionierung der individuellen Weiterbildung des Lehrpersonals der obligatorischen Schulzeit und der allgemeinbildenden Sekundarstufe II"
 lang: "de"
-version: "2024-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.21/versions/3316/show_as_json"
+version: "2026-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.21/versions/3630/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34739"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Subventionierung der individuellen Weiterbildung des Lehr
 
 (RSubIWL)
 
-vom 22.05.2024 (Stand 01.08.2024)
+vom 22.05.2024 (Stand 01.08.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -85,6 +85,8 @@ verordnet [^1]:
 <sup>3</sup> Die Koordination und Überwachung der Umsetzung der individuellen Weiterbildung ist Teil des Führungsprozesses, bei dem die Schuldirektionen und die für das Unterrichtswesen zuständige Dienststelle eine Vormeinung abgeben.
 
 <sup>4</sup> Die für das Hochschulwesen zuständige Dienststelle entscheidet über die Kostenübernahme.
+
+<sup>5</sup> Im Rahmen ihrer Tätigkeiten ist die für Hochschulen zuständige Dienststelle berechtigt, Personendaten zu verarbeiten. \*
 
 ###### Art. 5 Bedarf an individueller Weiterbildung
 
@@ -223,11 +225,13 @@ CSW RO/AGS 2024-056
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 22.05.2024 | 01.08.2024 | Erlass | Erstfassung | RO/AGS 2024-056 |
+| 24.06.2026 | 01.08.2026 | Art. 4 Abs. 5 | eingefügt | RO/AGS 2026-079 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 22.05.2024 | 01.08.2024 | Erstfassung | RO/AGS 2024-056 |
+| Art. 4 Abs. 5 | 24.06.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-079 |
 
 [^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, Status oder der Funktion in gleicher Weise für Mann und Frau.

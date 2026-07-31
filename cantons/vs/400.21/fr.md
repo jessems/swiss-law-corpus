@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.21"
 title: "Reglement über die Subventionierung der individuellen Weiterbildung des Lehrpersonals der obligatorischen Schulzeit und der allgemeinbildenden Sekundarstufe II"
 lang: "fr"
-version: "2024-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.21/versions/3316/show_as_json"
+version: "2026-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.21/versions/3630/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34739"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant le subventionnement de la formation continue individuel
 
 (RSubFCE)
 
-du 22.05.2024 (état 01.08.2024)
+du 22.05.2024 (état 01.08.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -85,6 +85,8 @@ ordonne [^1]:
 <sup>3</sup> La coordination et le suivi de la mise en pratique de la formation continue individuelle font partie intégrante du processus de conduite dans lequel les directions d’école et le service en charge de l’enseignement donnent un préavis.
 
 <sup>4</sup> Le service en charge des hautes écoles décide de la prise en charge financière.
+
+<sup>5</sup> Dans le cadre de ses activités, le service en charge des hautes écoles est autorisé à traiter des données personnelles. \*
 
 ###### Art. 5 Besoins en matière de formation continue individuelle
 
@@ -223,11 +225,13 @@ RCV RO/AGS 2024-056
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 22.05.2024 | 01.08.2024 | Acte législatif | première version | RO/AGS 2024-056 |
+| 24.06.2026 | 01.08.2026 | Art. 4 al. 5 | introduit | RO/AGS 2026-079 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 22.05.2024 | 01.08.2024 | première version | RO/AGS 2024-056 |
+| Art. 4 al. 5 | 24.06.2026 | 01.08.2026 | introduit | RO/AGS 2026-079 |
 
 [^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
