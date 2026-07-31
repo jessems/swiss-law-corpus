@@ -3,767 +3,568 @@ jurisdiction: "VS"
 number: "413.106"
 title: "Reglement der Handelsmittelschulen"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/244652/de"
+version: "2026-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.106/versions/3595/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18620"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.106
 
-Reglement
-der Handelsmittelschulen
+Reglement<br>der Handelsmittelschulen
+
 (RHMS)
-vom 19.04.2023 (Stand 01.08.2023)
+
+vom 19.04.2023 (Stand 01.08.2026)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Bundesgesetz über die Berufsbildung vom 13. Dezember
-2002 (BBG);
+
+eingesehen das Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (BBG);
+
 eingesehen die Bundesverordnung über die Berufsbildung vom 19. November 2003 (BBV);
+
 eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG);
-eingesehen die Verordnung zum Einführungsgesetz des Bundesgesetzes
-über die Berufsbildung vom 9. Februar 2011 (VOEGBBG);
-eingesehen die Verordnung über die eidgenössische Berufsmaturität vom
-24. Juni 2009 (Berufsmaturitätsverordnung, BMV);
-eingesehen den Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und Innovation (nachfolgend: SBFI) für die Berufsmaturität vom 18.
-Dezember 2012 (RLP-BM);
-eingesehen die kantonale Verordnung über die Organisation der Berufsmaturität vom 10. September 2014;
-eingesehen den Plan d’études romand pour la maturité professionnelle
-(PER-MP) vom 18. September 2014;
-eingesehen die Verordnung des SBFI über die berufliche Grundbildung
-Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) vom 16.
-August 2021;
-eingesehen den Bildungsplan zur Verordnung des SBFI vom 16. August
-2021 über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) der Schweizerischen Konferenz der kaufmännischen Ausbildungs- und Prüfungsbranchen (nachfolgend: SKKAB)
-vom 24. Juni 2021;
-eingesehen den Nationalen Lehrplan Berufsfachschule Kauffrau/Kaufmann
-EFZ, Fokus SOG EFZ mit BM der SKKAB vom 6. Mai 2022;
-auf Antrag des für die Bildung zuständigen Departements,
-* Änderungstabellen am Schluss des Erlasses
 
-1
+eingesehen die Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung vom 9. Februar 2011 (VOEGBBG);
 
-413.106
-verordnet:1)
+eingesehen die Verordnung über die eidgenössische Berufsmaturität vom 13. Juni 2025 (BMV);
 
-1 Allgemeines
-Art. 1
+eingesehen den Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und Innovation (nachfolgend: SBFI) für die Berufsmaturität vom 13. Juni 2025 (RLP-BM);
 
-Anwendungsbereich
+eingesehen den Plan d’études romand pour la maturité professionnelle vom 5. Dezember 2025 (PER-MP);
 
-Das vorliegende Reglement definiert die Aufgabe der Handelsmittelschulen
-des Kantons Wallis.
-1
+eingesehen die Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) vom 16. August 2021;
 
-Es legt die organisatorischen Bestimmungen fest und beschreibt die Besonderheiten dieser Ausbildungsrichtung, die zum gleichzeitigen Erwerb eines eidgenössischen Fähigkeitszeugnisses Kauffrau/Kaufmann (EFZ) und
-eines Berufsmaturitätszeugnisses Wirtschaft und Dienstleistungen, Typ
-Wirtschaft führt.
-2
+eingesehen das allgemeine Reglement über die Mittelschulen vom 17. Dezember 2003;
 
-Art. 2
+eingesehen die kantonale Verordnung über die Organisation der Berufsmaturität vom 25. Februar 2026 (VOBM);
 
-Definition
+auf Antrag des für die Bildung zuständigen Departements, \*
 
-Die Handelsmittelschulen sind berufsbildende Schulen der Sekundarstufe
-II, die:
-1
+verordnet:[^1]
 
-a)
+# 1 Allgemeines
 
-b)
+###### Art. 1 Anwendungsbereich
 
-c)
-d)
-e)
+<sup>1</sup> Das vorliegende Reglement definiert die Aufgabe der Handelsmittelschulen des Kantons Wallis.
 
-1)
+<sup>2</sup> Es legt die organisatorischen Bestimmungen fest und beschreibt die Besonderheiten dieser Ausbildungsrichtung, die zum gleichzeitigen Erwerb eines eidgenössischen Fähigkeitszeugnisses Kauffrau/Kaufmann (EFZ) und eines Berufsmaturitätszeugnisses Wirtschaft und Dienstleistungen, Typ Wirtschaft führt.
 
-2
+###### Art. 2 Definition
 
-basierend auf der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis
-(EFZ) eine schulisch organisierte berufliche Grundbildung (SOG) mit
-der in Artikel 6 Absatz 5 Buchstabe a genannten Option "Finanzen"
-vermitteln;
-im Rahmen der Variante SOG EFZ in 4 Jahren mit Berufsmaturität
-(BM) und Langzeitpraktikum, sprich 3 Jahre Vollzeit-Schule und ein
-Jahr Berufspraktikum in einem Betrieb, eine BM Wirtschaft und Dienstleistungen, Typ Wirtschaft anbieten. In Sport-Kunst-Ausbildungsstrukturen (SKA) ist der schulische Teil der Ausbildung auf 4 Jahre verteilt;
-auf das Studium an Fachhochschulen (FH) und höheren Fachschulen
-(HF) sowie auf Bildungsgänge der höheren Berufsbildung vorbereiten;
-nach Abschluss der Ausbildung einen direkten Zugang zum Arbeitsmarkt ermöglichen;
-die Entwicklung der Persönlichkeit fördern, indem die sozialen und
-persönlichen Kompetenzen gestärkt werden.
+<sup>1</sup> Die Handelsmittelschulen sind berufsbildende Schulen der Sekundarstufe II, die der Dienststelle für Unterrichtswesen (nachfolgend: DU) unterstellt sind und die: \*
 
-Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status oder der
-Funktion in gleicher Weise für Mann und Frau.
+- a) basierend auf der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) eine schulisch organisierte berufliche Grundbildung (SOG) mit der in Artikel 6 Absatz 5 Buchstabe a genannten Option "Finanzen" vermitteln;
+- b) im Rahmen der Variante SOG EFZ in 4 Jahren mit Berufsmaturität (BM) und Langzeitpraktikum, sprich 3 Jahre Vollzeit-Schule und ein Jahr Berufspraktikum in einem Betrieb, eine BM Wirtschaft und Dienstleistungen, Typ Wirtschaft anbieten. In Sport-Kunst-Ausbildungsstrukturen (SKA) ist der schulische Teil der Ausbildung auf 4 Jahre verteilt;
+- c) auf das Studium an Fachhochschulen (FH) und höheren Fachschulen (HF) sowie auf Bildungsgänge der höheren Berufsbildung vorbereiten;
+- d) nach Abschluss der Ausbildung einen direkten Zugang zum Arbeitsmarkt ermöglichen;
+- e) die Entwicklung der Persönlichkeit fördern, indem die sozialen und persönlichen Kompetenzen gestärkt werden.
 
-413.106
-Art. 3
+###### Art. 3 Ausgestellte Abschlüsse
 
-Ausgestellte Abschlüsse
+<sup>1</sup> Die Handelsmittelschulen stellen ein eidgenössisches Fähigkeitszeugnis Kauffrau/Kaufmann EFZ und ein eidgenössisches Berufsmaturitätszeugnis, Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft aus, die den diesbezüglichen eidgenössischen Bestimmungen entsprechen.
 
-Die Handelsmittelschulen stellen ein eidgenössisches Fähigkeitszeugnis
-Kauffrau/Kaufmann EFZ und ein eidgenössisches Berufsmaturitätszeugnis,
-Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft aus, die den
-diesbezüglichen eidgenössischen Bestimmungen entsprechen.
-1
+<sup>2</sup> Der Erwerb des Berufsmaturitätszeugnisses ist an das Bestehen des EFZ gekoppelt.
 
-Der Erwerb des Berufsmaturitätszeugnisses ist an das Bestehen des EFZ
-gekoppelt.
-2
+###### Art. 4 Eröffnung eines Ausbildungsganges
 
-Art. 4
+<sup>1</sup> Das für die Bildung zuständige Departement (nachfolgend: das Departement) entscheidet über die Eröffnung eines Bildungsgangs, der zur Berufsmaturität Wirtschaft und Dienstleistungen, Typ Wirtschaft, führt, eines zweisprachigen Bildungsganges oder eines Bildungsganges für Sportler und Künstler (SKA).
 
-Eröffnung eines Ausbildungsganges
+###### Art. 5 Unterrichtssprache
 
-Das für die Bildung zuständige Departement (nachfolgend: das Departement) entscheidet über die Eröffnung eines Bildungsgangs, der zur Berufsmaturität Wirtschaft und Dienstleistungen, Typ Wirtschaft, führt, eines zweisprachigen Bildungsganges oder eines Bildungsganges für Sportler und
-Künstler (SKA).
-1
+<sup>1</sup> Die Sprache, in der an der Schule offiziell unterrichtet wird, gilt als erste Landessprache.
 
-Art. 5
+<sup>2</sup> Die andere Amtssprache, also Französisch oder Deutsch, ist zwingend die zweite Landessprache, die unterrichtet wird.
 
-Unterrichtssprache
+<sup>3</sup> Vorbehalten bleibt die Umsetzung in Klassen mit mehrsprachigem Unterricht.
 
-Die Sprache, in der an der Schule offiziell unterrichtet wird, gilt als erste
-Landessprache.
-1
+# 2 Organisation der Ausbildung
 
-Die andere Amtssprache, also Französisch oder Deutsch, ist zwingend die
-zweite Landessprache, die unterrichtet wird.
-2
+###### Art. 6 Dauer der Ausbildung und Besuch des Unterrichts \*
 
-Vorbehalten bleibt die Umsetzung in Klassen mit mehrsprachigem Unterricht.
-3
+<sup>1</sup> Für den gleichzeitigen Erwerb des EFZ und der BM Wirtschaft und Dienstleistungen, Typ Wirtschaft ist eine Ausbildungsdauer von 4 Jahren vorgesehen.
 
-2 Organisation der Ausbildung
-Art. 6
+<sup>2</sup> Für den gleichzeitigen Erwerb des EFZ und der BM Wirtschaft und Dienstleistungen, Typ Wirtschaft ist für Sportler und Künstler, die in einer speziell für sie eingerichteten Struktur innerhalb der Handelsmittelschulen (nachfolgend: HMS-SKA) aufgenommen wurden, eine Ausbildungsdauer von 5 Jahren vorgesehen. Wird das Praktikum auf 2 Jahre verteilt, sind es deren 6. In diesem besonderen Ausbildungsgang entspricht jedes Schuljahr einem Semester der Berufsmaturität. \*
 
-Dauer der Ausbildung
+<sup>3</sup> Die Ausbildungsjahre müssen aufeinanderfolgend und ohne Unterbrechung absolviert werden, unter Vorbehalt medizinischer Gründe oder einer von der DU gewährten Ausnahme. \*
 
-Für den gleichzeitigen Erwerb des EFZ und der BM Wirtschaft und Dienstleistungen, Typ Wirtschaft ist eine Ausbildungsdauer von 4 Jahren vorgesehen.
-1
+<sup>4</sup> Es gelten die Regeln zum Besuch des Unterrichts, die in Artikel 19 der kantonalen Verordnung über die Organisation der Berufsmaturität (VOBM) festgelegt sind. \*
 
-Für den gleichzeitigen Erwerb des EFZ und der BM Wirtschaft und Dienstleistungen, Typ Wirtschaft ist für Sportler und Künstler, die in einer SKAStruktur aufgenommen wurden, eine Ausbildungsdauer von 5 Jahren vorgesehen. Wird das Praktikum auf 2 Jahre verteilt, sind es deren 6.
-2
+###### Art. 7 Lehrvertrag
 
-3
+<sup>1</sup> Zwischen dem Lernenden und der Handelsmittelschule muss ein Lehrvertrag abgeschlossen werden, den die für die Berufsbildung zuständige Dienststelle (nachfolgend: DB) zu genehmigen hat.
 
-413.106
-Die Ausbildungsjahre müssen aufeinanderfolgend und ohne Unterbrechung absolviert werden, unter Vorbehalt medizinischer Gründe oder einer
-von der für das Unterrichtswesen zuständigen Dienststelle (nachfolgend:
-DU) gewährten Ausnahme.
-3
+<sup>2</sup> Damit verpflichten sich die Vertragsparteien für die Dauer der Ausbildung, unter Vorbehalt eines Ausschlusses vom Ausbildungsgang, der in den Artikeln 16 und 16a des vorliegenden Reglements oder in Artikel 25 Absatz 1 Buchstabe c des allgemeinen Reglements über die Mittelschulen vorgesehen ist. \*
 
-Art. 7
+###### Art. 8 Lehrplan
 
-Lehrvertrag
+<sup>1</sup> Die Ausbildung wird in einem kantonalen Lehrplan geregelt, der von der DU genehmigt wird und für alle Handelsmittelschulen gilt.
 
-Zwischen dem Lernenden und der Handelsmittelschule muss ein Lehrvertrag abgeschlossen werden, den die für die Berufsbildung zuständige
-Dienststelle (nachfolgend: DB) zu genehmigen hat.
-1
+<sup>2</sup> Der kantonale Lehrplan beinhaltet den “Plan d’études romand pour la maturité professionnelle“ (PER-MP), der dem RLP-BM entspricht und vom SBFI anerkannt wird.
 
-2
+<sup>3</sup> Er richtet sich ausserdem nach:
 
-Damit verpflichten sich die Vertragsparteien für die Dauer der Ausbildung.
+- a) \* dem Bildungsplan zur Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) des auf nationaler Ebene für die Ausbildung zum Kaufmann/zur Kauffrau EFZ zuständigen Stelle (Bildung Kaufleute Schweiz - BIKAS);
+- b) \* dem Nationalen Lehrplan Berufsfachschule Kauffrau/Kaufmann EFZ, Fokus SOG EFZ mit BM, der von der BIKAS erstellt wurde.
 
-Art. 8
+<sup>4</sup> Die Lektionentafel, mit der der Lehrplan umgesetzt werden kann, wird vom Departement auf Vorschlag der DU validiert.
 
-Lehrplan
+###### Art. 9 Schulischer Unterricht und Bildung in beruflicher Praxis
 
-Die Ausbildung wird in einem kantonalen Lehrplan geregelt, der von der
-DU genehmigt wird und für alle Handelsmittelschulen gilt.
-1
+<sup>1</sup> Der schulische Unterricht erfolgt gemäss Lehrplan, welcher in Artikel 8 des vorliegenden Reglements behandelt wird.
 
-Der kantonale Lehrplan beinhaltet den “Plan d’études romand pour la maturité professionnelle“ (PER-MP), der dem RLP-BM entspricht und vom SBFI
-anerkannt wird.
-2
+<sup>2</sup> Die Ziele und Anforderungen nach Artikel 8 Absatz 1 der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) werden in Form von Handlungskompetenzen, gruppiert nach Handlungskompetenzbereichen (nachfolgend: HKB), folgendermassen festgelegt:
 
-3
+- A Handeln in agilen Arbeits- und Organisationsformen;
+- B Interagieren in einem vernetzten Arbeitsumfeld;
+- C Koordinieren von unternehmerischen Arbeitsprozessen;
+- D Gestalten von Kunden- oder Lieferantenbeziehungen;
+- E Einsetzen von Technologien der digitalen Arbeitswelt.
 
-Er richtet sich ausserdem nach:
+<sup>3</sup> In den Handelsmittelschulen erfolgt die Vermittlung der Berufskenntnisse in den HKB B bis D in den HKB-bezogenen Trainingseinheiten und in den schulischen Praxisaufträgen.
 
-a)
+<sup>4</sup> Die Vermittlung des HKB E richtet sich nach den Leistungszielen des Bildungsplans zur Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ), der von der BIKAS erstellt wurde. \*
 
-b)
+<sup>5</sup> Bei einem Bildungsgang mit lehrbegleitender BM gelten die Ziele des HKB A als durch das Programm der BM abgedeckt und die Lernenden sind vom entsprechenden Teil der Abschlussprüfung EFZ befreit.
 
-dem Bildungsplan zur Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis
-(EFZ) der SKKAB;
-dem Nationalen Lehrplan Berufsfachschule Kauffrau/Kaufmann EFZ,
-Fokus SOG EFZ mit BM der SKKAB.
+<sup>6</sup> Die Bildung in beruflicher Praxis wird in einem betrieblichen Langzeitpraktikum sowie in überbetrieblichen Kursen vermittelt.
 
-Die Lektionentafel, mit der der Lehrplan umgesetzt werden kann, wird vom
-Departement auf Vorschlag der DU validiert.
-4
+###### Art. 10 Überbetriebliche Kurse
 
-Art. 9
+<sup>1</sup> Die überbetrieblichen Kurse (üK) werden von den Berufsverbänden der anerkannten Ausbildungs- und Prüfungsbranchen organisiert.
 
-Schulischer Unterricht und Bildung in beruflicher Praxis
+<sup>2</sup> Diese Kurse dienen der Vermittlung von Grundfertigkeiten und fachspezifischen Kenntnissen der Ausbildungs- und Prüfungsbranche. Sie ergänzen die Bildung in beruflicher Praxis oder die schulische Bildung und bereiten die Lernenden auf die praktische Arbeit im Qualifikationsverfahren vor.
 
-Der schulische Unterricht erfolgt gemäss Lehrplan, welcher in Artikel 8 des
-vorliegenden Reglements behandelt wird.
-1
+<sup>3</sup> Während der Ausbildung sind zwischen 10 und 16 Tage für die überbetrieblichen Kurse vorgesehen.
 
-Die Ziele und Anforderungen nach Artikel 8 Absatz 1 der Verordnung des
-SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) werden in Form von Handlungskompetenzen, gruppiert nach Handlungskompetenzbereichen (nachfolgend: HKB), folgendermassen festgelegt:
-2
+###### Art. 11 Langzeitpraktikum
 
-A
-B
-4
+<sup>1</sup> Im 4. Ausbildungsjahr wird in einem Ausbildungsbetrieb ein Langzeitpraktikum von 12 Monaten in Vollzeit mit 5 Wochen Ferien absolviert. \*
 
-Handeln in agilen Arbeits- und Organisationsformen;
-Interagieren in einem vernetzten Arbeitsumfeld;
+<sup>1<sup>bis</sup></sup> Personen, die die Ausbildung innerhalb der HMS-SKA-Struktur machen, absolvieren dieses Praktikum im 5. Ausbildungsjahr. Es kann mit Genehmigung der DU, die auf der Grundlage eines ordnungsgemäss begründeten und von der Schuldirektion der betreffenden Schule validierten schriftlichen Antrags entscheidet, auf zwei Jahre verteilt werden. \*
 
-413.106
-C
-D
-E
+<sup>2</sup> … \*
 
-Koordinieren von unternehmerischen Arbeitsprozessen;
-Gestalten von Kunden- oder Lieferantenbeziehungen;
-Einsetzen von Technologien der digitalen Arbeitswelt.
+<sup>2<sup>bis</sup></sup> Lernende, die die Berufsmaturitätsprüfung nicht bestehen und beschliessen, den Unterricht während zwei Semestern nicht zu besuchen mit dem Ziel, diese Prüfung erneut abzulegen, können ihr Praktikum absolvieren und versuchen, das EFZ zu erlangen. \*
 
-In den Handelsmittelschulen erfolgt die Vermittlung der Berufskenntnisse in
-den HKB B bis D in den HKB-bezogenen Trainingseinheiten und in den
-schulischen Praxisaufträgen.
-3
+<sup>3</sup> Zwischen dem Lernenden oder seinem gesetzlichen Vertreter und dem Ausbildungsbetrieb muss ein Praktikumsvertrag geschlossen werden, den die DB bewilligt. \*
 
-Die Vermittlung des HKB E richtet sich nach den Leistungszielen des Bildungsplans zur Verordnung des SBFI über die berufliche Grundbildung
-Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) der
-SKKAB.
-4
+<sup>4</sup> Die Schulen achten darauf, dass genügend Praktikumsplätze zur Verfügung stehen. In diesem Sinne achten sie auf die Entwicklung des Angebots in ihrer Region und informieren die DU darüber. \*
 
-Bei einem Bildungsgang mit lehrbegleitender BM gelten die Ziele des HKB
-A als durch das Programm der BM abgedeckt und die Lernenden sind vom
-entsprechenden Teil der Abschlussprüfung EFZ befreit.
-5
+<sup>4<sup>bis</sup></sup> Die Verantwortung, einen Praktikumsplatz in einem von der DB anerkannten Ausbildungsbetrieb zu finden, liegt beim Lernenden. \*
 
-Die Bildung in beruflicher Praxis wird in einem betrieblichen Langzeitpraktikum sowie in überbetrieblichen Kursen vermittelt.
-6
+<sup>5</sup> Für die Praktikumsbetriebe gelten die Bestimmungen und Anforderungen, die gemäss der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) für die Lehrbetriebe gelten.
 
-Art. 10
+<sup>6</sup> Das Departement kann die Regeln für das Praktikum in Weisungen näher festlegen.
 
-Überbetriebliche Kurse
+# 3 Aufnahmen und Übertritte
 
-Die überbetrieblichen Kurse (üK) werden von den Berufsverbänden der anerkannten Ausbildungs- und Prüfungsbranchen organisiert.
-1
+###### Art. 12 Aufnahmen
 
-Diese Kurse dienen der Vermittlung von Grundfertigkeiten und fachspezifischen Kenntnissen der Ausbildungs- und Prüfungsbranche. Sie ergänzen
-die Bildung in beruflicher Praxis oder die schulische Bildung und bereiten die
-Lernenden auf die praktische Arbeit im Qualifikationsverfahren vor.
-2
+<sup>1</sup> Die Lernenden werden zu den in Artikel 10 VOBM festgelegten Bedingungen in die Handelsmittelschule aufgenommen. \*
 
-Während der Ausbildung sind zwischen 10 und 16 Tage für die überbetrieblichen Kurse vorgesehen.
-3
+<sup>2</sup> In HMS-SKA-Ausbildungsgängen regeln zusätzliche Bedingungen, die in den entsprechenden Weisungen des Departements beschrieben sind, die Aufnahme. \*
 
-Art. 11
+###### Art. 13 Übertritte
 
-Langzeitpraktikum
+<sup>1</sup> Übertritte zwischen den allgemeinen Mittelschulen, den Berufsfachschulen und den Handelsmittelschulen sind möglich.
 
-Im 4. Ausbildungsjahr wird in einem Ausbildungsbetrieb ein Langzeitpraktikum von 12 Monaten mit 5 Wochen Ferien absolviert. Für Personen, die ihre
-Ausbildung beim Bildungsgang für Sportler und Künstler (SKA) absolvieren,
-wird dieses Praktikum im 5. Ausbildungsjahr absolviert und kann auf 2 Jahre
-aufgeteilt werden.
-1
+<sup>2</sup> Die Bedingungen sind in den Weisungen des Departements betreffend die Promotionsbestimmungen und Übertritte von Handelsmittelschulen zum dualen System oder in den Weisungen des Departements betreffend den Übertritt zwischen den verschiedenen Ausbildungswegen der allgemeinen Mittelschulen festgelegt.
 
-Das Langzeitpraktikum absolvieren können nur jene Lernende, die auch
-das Qualifikationsverfahren der BM bestanden haben, ohne jedoch zu diesem Zeitpunkt die interdisziplinäre Projektarbeit (IDPA) zu berücksichtigen.
-Beim zweiten Nichtbestehen der BM-Abschlussprüfungen hat der Lernende
-die Möglichkeit, das Praktikum zu absolvieren, um so das EFZ zu erwerben.
-2
+# 4 Bedingungen für die Semesterpromotion
 
-5
+###### Art. 14 Notenskala
 
-413.106
-Zwischen der Handelsmittelschule, dem Lernenden oder seinem gesetzlichen Vertreter und dem Ausbildungsbetrieb muss ein Praktikumsvertrag geschlossen werden, den die DB bewilligt.
-3
+<sup>1</sup> Der Wert jeder schriftlichen und mündlichen Prüfung, der für die Ausstellung des Semesterzeugnisses berücksichtigt wird, ist auf eine Dezimalstelle gerundet in den folgenden Noten auszudrücken: \*
 
-Die Schulen achten darauf, eine ausreichende Anzahl Praktikumsplätze
-zur Verfügung zu stellen. Es liegt jedoch in der Verantwortung des Lernenden, einen Praktikumsplatz in einem von der DB anerkannten Ausbildungsbetrieb zu finden.
-4
+- a) 4.0 bis 6.0 für genügende Leistungen;
+- b) 1.0 bis 3.9 für ungenügende Leistungen.
 
-Für die Praktikumsbetriebe gelten die Bestimmungen und Anforderungen,
-die gemäss der Verordnung des SBFI über die berufliche Grundbildung
-Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) für die
-Lehrbetriebe gelten.
-5
+<sup>2</sup> Die Note 1 wird vergeben, wenn keinerlei Antwort erteilt wird, bei Betrug oder unentschuldigtem Fernbleiben von einer benoteten Leistung. \*
 
-Das Departement kann die Regeln für das Praktikum in Weisungen näher
-festlegen.
-6
+###### Art. 15 Bewertung der Leistungen und Semesterzeugnis \*
 
-3 Aufnahmen und Übertritte
-Art. 12
+<sup>1</sup> Am Ende jedes Semesters dokumentiert die Schule die von den Lernenden erbrachten Leistungen in Form eines Zeugnisses gemäss Artikel 16 der Verordnung über die eidgenössische Berufsmaturität (BMV) und Artikel 19 der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ). \*
 
-Aufnahmen
+<sup>2</sup> Die Vermittlung in Trainingseinheiten, die sich auf die HKB B bis D sowie den HKB E beziehen, wird mit Noten bewertet. Im Semesterzeugnis wird für jeden unterrichteten HKB eine Note ausgewiesen, die als Richtwert gilt und weder für die Promotion noch für die Qualifikationsverfahren berücksichtigt wird.
 
-Die Lernenden werden zu den in Artikel 6 der kantonalen Verordnung über
-die Organisation der Berufsmaturität festgelegten Bedingungen in die Handelsmittelschule aufgenommen.
-1
+###### Art. 16 Semesterpromotion
 
-In Sport-Kunst-Ausbildungsstrukturen (SKA) regeln zusätzliche Bedingungen, die in den entsprechenden Weisungen des Departements beschrieben
-sind, die Aufnahme.
-2
+<sup>1</sup> Für das nächste Semester promoviert ist jener Lernende, der für die im Stundenplan aufgeführten Berufsmaturitätsfächer folgende kumulativen Bedingungen erfüllt:
 
-Art. 13
+- a) die Gesamtnote beträgt mindestens 4,0;
+- b) \* höchstens zwei Fachnoten sind unter 4,0;
+- c) die Differenz der ungenügenden Fachnoten zur Note 4,0 übersteigt gesamthaft den Wert 2,0 nicht.
 
-Übertritte
+<sup>2</sup> Erfüllt ein Lernender die Bedingungen für die Semesterpromotion nicht, wird er provisorisch promoviert. Erfüllt er die Bedingungen während seines schulischen Teils ein zweites Mal nicht, wird er, unter Vorbehalt von Artikel 16a des vorliegenden Reglements, von der Ausbildung an der Handelsmittelschule ausgeschlossen. Der Ausschluss von der Ausbildung führt zur Auflösung des Lehrvertrags. \*
 
-Übertritte zwischen den allgemeinen Mittelschulen, den Berufsfachschulen
-und den Handelsmittelschulen sind möglich.
-1
+<sup>3</sup> … \*
 
-Die Bedingungen sind in den Weisungen des Departements betreffend die
-Promotionsbestimmungen und Übertritte von Handelsmittelschulen zum
-dualen System oder in den Weisungen des Departements betreffend den
-Übertritt zwischen den verschiedenen Ausbildungswegen der allgemeinen
-Mittelschulen festgelegt.
-2
+<sup>4</sup> … \*
 
-6
+<sup>5</sup> Wenn kein Semesterzeugnis ausgestellt werden kann, ist die Promotion ins nächste Semester der Ausbildung nicht möglich, was zur Auflösung des Lehrvertrags führt. Eine allfällige Wiederholung des Unterrichts unterliegt den in Artikel 16a des vorliegenden Reglements beschriebenen Bedingungen. \*
 
-413.106
-4 Bedingungen für die Semesterpromotion
-Art. 14
+<sup>6</sup> Sonderfälle regelt die DU. \*
 
-Notenskala
+###### Art. 16a \* Wiederholung des Unterrichts
 
-Der Wert jeder schriftlichen und mündlichen Prüfung ist auf eine Dezimalstelle gerundet in den folgenden Noten auszudrücken:
-1
+<sup>1</sup> Es kann höchstens ein Unterrichtsjahr wiederholt werden. Diese Wiederholung ist nur einmal möglich.
 
-a)
-b)
+<sup>2</sup> Im Falle der Wiederholung eines Unterrichtsjahres muss der Lehrvertrag verlängert werden.
 
-4.0 bis 6.0 für genügende Leistungen;
-1.0 bis 3.9 für ungenügende Leistungen.
+<sup>3</sup> Die Wiederholung bezieht sich auf das Semester, an dessen Ende die Promotionsvoraussetzungen zum zweiten Mal nicht erfüllt sind, sowie auf das vorhergehende Semester; im Sonderfall der HMS-SKA-Ausbildungsgänge kann das Schuljahr, an dessen Ende das zweite Nichtbestehen festgestellt wird, wiederholt werden.
 
-Die Note 1 wird gegeben, wenn keine Antwort erteilt wird oder Betrug vorliegt.
-2
+<sup>4</sup> Bei der Wiederholung eines Unterrichtsjahres muss dieses unabhängig von den erzielten Noten gesamthaft wiederholt werden. Der Lernende erhält somit für jedes wiederholte Semester neue Schulnoten in allen Fächern
 
-Art. 15
+<sup>5</sup> Erfüllt ein Lernender die Promotionsvoraussetzungen ein drittes Mal während des wiederholten Unterrichtsjahres oder zu einem späteren Zeitpunkt nicht, wird er endgültig vom BM-Unterricht während einer beruflichen Grundbildung ausgeschlossen. Er muss daher den Ausbildungsgang an der Handelsmittelschule verlassen, was zur Auflösung des Lehrvertrags führt.
 
-Bewertung der Leistungen und Notengebung
+###### Art. 17 Jahrespromotion für die Lernenden der HMS-SKA \*
 
-Die Berechnung der von den Lernenden erzielten Noten und Ergebnisse
-wird in Artikel 16 der eidgenössischen Verordnung über die eidgenössische
-Berufsmaturität (Berufsmaturitätsverordnung, BMV) und in der Verordnung
-des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) geregelt.
-1
+<sup>1</sup> … \*
 
-Die Vermittlung in Trainingseinheiten, die sich auf die HKB B bis D sowie
-den HKB E beziehen, wird mit Noten bewertet. Im Semesterzeugnis wird für
-jeden unterrichteten HKB eine Note ausgewiesen, die als Richtwert gilt und
-weder für die Promotion noch für die Qualifikationsverfahren berücksichtigt
-wird.
-2
+<sup>1<sup>bis</sup></sup> Im Rahmen der HMS-SKA-Struktur entspricht der Unterricht, der während des Schuljahres erteilt wird, einem Semester der Berufsmaturität. \*
 
-Art. 16
+<sup>1<sup>ter</sup></sup> Die in Artikel 16 des vorliegenden Reglements festgelegten Bestimmungen gelten sinngemäss. \*
 
-Semesterpromotion
+<sup>2</sup> … \*
 
-Für das nächste Semester promoviert ist jener Lernende, der für die im
-Stundenplan aufgeführten Berufsmaturitätsfächer folgende kumulativen Bedingungen erfüllt:
-1
+<sup>3</sup> … \*
 
-a)
-b)
-c)
+<sup>4</sup> … \*
 
-die Gesamtnote beträgt mindestens 4,0;
-es sind höchstens zwei Fachnoten ungenügend;
-die Differenz der ungenügenden Fachnoten zur Note 4,0 übersteigt gesamthaft den Wert 2,0 nicht.
+<sup>5</sup> … \*
 
-Erfüllt ein Lernender die Bedingungen für die Semesterpromotion nicht,
-wird er provisorisch promoviert. Erfüllt er die Bedingungen während seines
-schulischen Teils ein zweites Mal nicht, wird er, unter Vorbehalt von Absatz
-3 des vorliegenden Artikels, von der Ausbildung an der Handelsmittelschule
-ausgeschlossen.
-2
+###### Art. 18 Fächer, die zur Promotion zählen \*
 
-7
+<sup>1</sup> Bei der Semesterpromotion respektive der Jahrespromotion für die HMS-SKA-Struktur werden nur folgende im geltenden Stundenplan enthaltenen Fächer berücksichtigt: \*
 
-413.106
-Besteht ein Lernender die ersten beiden Semester nicht, muss er das Jahr
-wiederholen, wenn er die Fortsetzung der Ausbildung wünscht und sofern er
-nicht in mehr als 3 Maturitätsfächern eine Note unter 4,0 hat. Wenn ein Lernender in mehr als drei Maturitätsfächern eine Note unter 4,0 hat, wird er
-von der Ausbildung an der Handelsmittelschule ausgeschlossen.
-3
+- a) Grundlagenbereich:
+  -  erste Landessprache (Deutsch/Französisch),
+  -  zweite Landessprache (Französisch/Deutsch),
+  -  Englisch,
+  -  Mathematik;
+- b) Schwerpunktbereich:
+  -  Finanz- und Rechnungswesen,
+  -  Wirtschaft und Recht;
+- c) Ergänzungsbereich:
+  -  Geschichte und Politik,
+  -  Technik und Umwelt.
 
-Der Lernende, der das 1. Jahr unter den im dritten Absatz erwähnten Voraussetzungen wiederholt, gilt als provisorisch promoviert. Wird ein Semester
-erneut nicht bestanden, führt dies zum Ausschluss aus der Ausbildung.
-4
+# 5 Qualifikationsverfahren
 
-Für alle Semester der Ausbildung wird ein Notenblatt ausgestellt. Wenn es
-nicht möglich ist, ein gültiges Semesterzeugnis auszustellen, kann die Ausbildung nicht fortgesetzt werden. Vorbehalten sind Sonderfälle, namentlich
-aus medizinisch attestierten Gründen, die von der DU behandelt werden.
-5
+###### Art. 19 Zeitpunkt der Abschlussprüfungen \*
 
-Art. 17
+<sup>1</sup> Die Abschlussprüfungen der Berufsmaturität finden am Ende des BM-Unterrichts und vor dem Praktikum statt. \*
 
-Jahrespromotion für die Schüler der Sport-Kunst-Ausbildungsstruktur (SKA)
+<sup>1<sup>bis</sup></sup> Die schriftlichen Prüfungen der Ausrichtung Wirtschaft und Dienstleistungen, Typ "Wirtschaft" der BM werden auf kantonaler Ebene vorbereitet; sie müssen identisch sein und finden innerhalb der gleichen Sprachregion zur gleichen Zeit statt. \*
 
-Für das nächste Jahr promoviert ist jener Lernende, der für die im Stundenplan aufgeführten Maturitätsfächer folgende kumulativen Bedingungen
-erfüllt:
-1
+<sup>1<sup>ter</sup></sup> Die interdisziplinäre Projektarbeit (IDPA) wird in den letzten beiden Semestern des BM-Unterrichts durchgeführt. \*
 
-a)
-b)
-c)
+<sup>2</sup> Das Qualifikationsverfahren mit Abschlussprüfung über die berufliche Grundbildung findet gegen Ende des Schuljahres statt, in dem das Praktikum endet. Die Prüfungen werden auf nationaler Ebene verfasst und organisiert.
 
-die Gesamtnote beträgt mindestens 4,0;
-es sind höchstens zwei Fachnoten ungenügend;
-die Differenz der ungenügenden Fachnoten zur Note 4,0 übersteigt gesamthaft den Wert 2,0 nicht.
+###### Art. 20 Zulassungsbedingungen
 
-Besteht ein Lernender das 1. Jahr nicht, muss er das Jahr wiederholen,
-wenn er die Fortsetzung der Ausbildung wünscht und sofern er nicht in mehr
-als 3 Maturitätsfächern eine Note unter 4,0 hat. Wenn er in mehr als 3 Maturitätsfächern eine Note unter 4,0 hat, wird er von der Ausbildung an der Handelsmittelschule ausgeschlossen.
-2
+<sup>1</sup> Zu den BM-Abschlussprüfungen werden nur jene Lernenden zugelassen, die die Ausbildung gemäss vorliegendem Reglement und den gesetzlichen Grundlagen, von denen das Reglement abhängt, besucht haben.
 
-Der Lernende, der das Jahr unter den im zweiten Absatz erwähnten Voraussetzungen wiederholt, gilt als provisorisch promoviert. Wird das Jahr erneut nicht bestanden, führt dies zum Ausschluss aus der Ausbildung.
-3
+<sup>2</sup> Zum Qualifikationsverfahren mit Abschlussprüfung über die berufliche Grundbildung werden nur jene Lernenden zugelassen, die zudem über einen Praktikumsvertrag verfügen, der nach den Bestimmungen des vorliegenden Reglements und den Weisungen des Departements erfüllt wird.
 
-Werden die Promotionsbestimmungen während der schulischen Ausbildung ein zweites Mal nicht erfüllt, wird der Kandidat von der Ausbildung an
-der Handelsmittelschule ausgeschlossen.
-4
+###### Art. 21 Prüfungsaufsicht
 
-Für alle Ausbildungsjahre wird ein Notenblatt ausgestellt. Wenn es nicht
-möglich ist, ein gültiges Jahreszeugnis auszustellen, kann die Ausbildung
-nicht fortgesetzt werden. Vorbehalten sind Sonderfälle, namentlich aus medizinisch attestierten Gründen, die von der DU behandelt werden.
-5
+<sup>1</sup> In Anwendung der Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung (VOEGBBG) finden die Prüfungen unter der Aufsicht des Departements statt.
 
-8
+<sup>2</sup> Die Experten werden vom Departement ernannt.
 
-413.106
-Art. 18
+<sup>3</sup> Die interessierten Berufsverbände können für die Abschlussprüfungen EFZ im Teil "praktische Arbeit" Prüfungsexperten vorschlagen.
 
-Fächer, die zur Semesterpromotion bzw. für die Absolventen einer SKA-Struktur zur Jahrespromotion zählen
+###### Art. 22 Durchführung der Prüfungen
 
-1 Bei der Semesterpromotion respektive der Jahrespromotion für die Absolventen einer SKA-Struktur werden nur folgende im Stundenplan enthaltenen Fächer berücksichtigt:
-1
+<sup>1</sup> 1 Die Prüfungen laufen gemäss den in den eidgenössischen Regelungen über die berufliche Grundbildung Kauffrau/Kaufmann und die Berufsmaturität festgehaltenen Modalitäten ab. Für die Berufsmaturitätsprüfung gelten die Bestimmungen in Kapitel 5 der VOBM. \*
 
-a)
+<sup>2</sup> Die Organisation der Prüfungen des schulischen Teils ist, unter der Aufsicht der DU, Aufgabe der jeweiligen Schuldirektion, wobei diese die Rolle des Chefexperten an den Leiter des Ausbildungsgangs überträgt oder delegiert. \*
 
-b)
+<sup>3</sup> Die Durchführung des betrieblichen Teils des Qualifikationsverfahrens EFZ obliegt den betroffenen Berufsverbänden, die mit den Schuldirektionen zusammenarbeiten und unter der Kontrolle des Departements stehen.
 
-c)
+<sup>4</sup> Wenn die Umstände es rechtfertigen, kann das Departement auf Antrag der Schuldirektion eine ausserordentliche Prüfungssession durchführen.
 
-Grundlagenbereich:
-1.
-erste Landessprache (Deutsch/Französisch),
-2.
-zweite Landessprache (Französisch/Deutsch),
-3.
-Englisch,
-4.
-Mathematik;
-Schwerpunktbereich:
-1.
-Finanz- und Rechnungswesen,
-2.
-Wirtschaft und Recht;
-Ergänzungsbereich:
-1.
-Geschichte und Politik,
-2.
-Technik und Umwelt.
+###### Art. 23 Voraussetzungen für das Bestehen des BM-Teils der Ausbildung
 
-5 Qualifikationsverfahren
-Art. 19
+<sup>1</sup> Die Berechnung der Abschlussnoten in den BM-Fächern wird in Artikel 23 der BMV geregelt. \*
 
-Prüfungssessionen
+<sup>2</sup> Das Qualifikationsverfahren des BM-Teils ist bestanden, wenn folgende Bedingungen in den Endnoten kumulativ erfüllt sind:
 
-Die Abschlussprüfungen der Berufsmaturität finden am Ende des letzten
-schulischen Ausbildungsjahres vor dem Praktikum statt. Die IDPA wird während des Praktikumsjahres verfasst. Die Prüfungen werden auf kantonaler
-Ebene vorbereitet und von der DU validiert; sie müssen innerhalb einer
-Sprachregion identisch sein.
-1
+- a) \* die Gesamtnote, d. h. der Durchschnitt der Endnoten der Fächer der Grundlagen-, Schwerpunkt- und Ergänzungsbereiche gemäss Artikel 18 des vorliegenden Reglements sowie der Endnote der interdisziplinären Arbeit einschliesslich der interdisziplinären Arbeiten in den Fächern aller Unterrichtsbereiche (IDAF) und der IDPA beträgt 4,0 oder mehr;
+- b) höchstens zwei Endnoten liegen unter 4,0;
+- c) die Differenz der ungenügenden Fachnoten zur Note 4,0 übersteigt gesamthaft den Wert 2,0 nicht.
 
-Das Qualifikationsverfahren mit Abschlussprüfung über die berufliche
-Grundbildung findet gegen Ende des Schuljahres statt, in dem das Praktikum endet. Die Prüfungen werden auf nationaler Ebene verfasst und organisiert.
-2
+###### Art. 24 Voraussetzungen für das Bestehen des EFZ-Teils der Ausbildung
 
-Art. 20
+<sup>1</sup> Der Inhalt des Qualifikationsverfahrens für den EFZ-Teil ist in Artikel 23 der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann beschrieben.
 
-Zulassungsbedingungen
+<sup>2</sup> Die Notenberechnung und die Voraussetzungen für das Bestehen des Qualifikationsverfahrens mit Abschlussprüfung EFZ sind in Artikel 24 der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann festgelegt.
 
-Zu den BM-Abschlussprüfungen werden nur jene Lernenden zugelassen,
-die die Ausbildung gemäss vorliegendem Reglement und den gesetzlichen
-Grundlagen, von denen das Reglement abhängt, besucht haben.
-1
+<sup>3</sup> Die Entscheidung, den Unterricht während zwei Semestern nicht zu besuchen, mit dem Ziel, die BM-Abschlussprüfung ein weiteres Mal abzulegen, entspricht nicht einem Abbruch der BM. Die Bedingungen von Artikel 24 Absatz 4 der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann sowie von Artikel 9 Absatz 5 des vorliegenden Reglements bleiben in einer solchen Situation also weiterhin anwendbar. \*
 
-9
+###### Art. 25 Fernbleiben von der Prüfungssession \*
 
-413.106
-Zum Qualifikationsverfahren mit Abschlussprüfung über die berufliche
-Grundbildung werden nur jene Lernenden zugelassen, die zudem über
-einen Praktikumsvertrag verfügen, der nach den Bestimmungen des vorliegenden Reglements und den Weisungen des Departements erfüllt wird.
-2
+<sup>1</sup> Der Kandidat, der sich im Verlaufe der Prüfungen zurückzieht oder nicht zur Prüfung erscheint, hat nicht bestanden. \*
 
-Art. 21
+<sup>2</sup> Arztzeugnisse werden nur dann berücksichtigt, wenn sie vor der Prüfung oder spätestens am Tag danach vorgelegt werden. \*
 
-Prüfungsaufsicht
+<sup>3</sup> Vorbehalten bleiben Sonderfälle und Fälle höherer Gewalt, über die das Departement entscheidet. \*
 
-In Anwendung der Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung (VOEGBBG) finden die Prüfungen unter der Aufsicht des Departements statt.
-1
+###### Art. 26 \* …
 
-2
+###### Art. 27 Wiederholen nach der Abschlussprüfung der Berufsmaturität \*
 
-Die Experten werden vom Departement ernannt.
+<sup>1</sup> Der Lernende, der die Berufsmaturitätsprüfung nicht bestanden hat, kann sie nur einmal gemäss einer der folgenden Alternativen wiederholen: \*
 
-Die interessierten Berufsverbände können für die Abschlussprüfungen EFZ
-im Teil "praktische Arbeit" Prüfungsexperten vorschlagen.
-3
+- a) \* der Lernende besucht während zwei Semestern den Unterricht in den Berufsmaturitätsfächern, deren Abschlussnote ungenügend war, und seine neuen Noten werden gemäss Artikel 25 Absätze 3 und 5 BMV berücksichtigt, oder
+- b) \* der Lernende entscheidet sich dafür, den Unterricht nicht zu besuchen und in der nächsten Session nur die Abschlussprüfungen in den Berufsmaturitätsfächern abzulegen, deren Abschlussnote ungenügend war.
+- c) \* …
 
-Art. 22
+<sup>1<sup>bis</sup></sup> Die Wiederholung der Berufsmaturitätsprüfung findet am Ende des folgenden Schuljahres statt; eine allfällige Verschiebung auf eine andere Session kann in besonderen Fällen von der DU bewilligt werden. \*
 
-Durchführung der Prüfungen
+<sup>1<sup>ter</sup></sup> Genügende Fachnoten, die in der ersten Session erzielt wurden, bleiben gültig. \*
 
-Die Prüfungen laufen gemäss den in den eidgenössischen Regelungen
-über die berufliche Grundbildung Kauffrau/Kaufmann und die Berufsmaturität festgehaltenen Modalitäten ab.
-1
+<sup>2</sup> … \*
 
-Die Organisation der Prüfungen des schulischen Teils ist Aufgabe der einzelnen Schuldirektionen, unter der Kontrolle der DU.
-2
+<sup>3</sup> … \*
 
-Die Durchführung des betrieblichen Teils des Qualifikationsverfahrens EFZ
-obliegt den betroffenen Berufsverbänden, die mit den Schuldirektionen zusammenarbeiten und unter der Kontrolle des Departements stehen.
-3
+<sup>4</sup> Die in Absatz 1 Buchstabe a des vorliegenden Artikels beschriebene Wahl erfordert gegebenenfalls die Auflösung des in Artikel 11 Absatz 3 des vorliegenden Reglements erwähnten Praktikumsvertrags; das Einverständnis des Lehrbetriebs ist erforderlich. \*
 
-Wenn die Umstände es rechtfertigen, kann das Departement auf Antrag
-der Schuldirektion eine ausserordentliche Prüfungssession durchführen.
-4
+<sup>5</sup> Grundsätzlich ist die in Absatz 1 Buchstabe b des vorliegenden Artikels beschriebene Wahl den Lernenden vorbehalten, die über einen Praktikumsvertrag im Sinne von Artikel 11 Absatz 3 des vorliegenden Reglements verfügen. \*
 
-Art. 23
+<sup>6</sup> Für den Fall, dass der Lernende sich entscheidet, den Unterricht nicht zu besuchen, sondern nur die Abschlussprüfungen zu wiederholen, gelten die Wiederholungsmodalitäten gemäss Artikel 25 Absätze 4 und 5 der BMV. \*
 
-Voraussetzungen für das Bestehen des BM-Teils der Ausbildung
+<sup>7</sup> Die Wahl einer unter Absatz 1 Buchstaben a und b des vorliegenden Artikels aufgelisteten Möglichkeiten bildet Gegenstand eines formellen schriftlichen Antrags des Lernenden und seiner gesetzlichen Vertreter zuhanden der Schuldirektion. \*
 
-Die Berechnung der Abschlussnoten in den BM-Fächern wird in Artikel 24
-der Verordnung über die eidgenössische Berufsmaturität (BMV) geregelt.
-1
+###### Art. 28 Wiederholen nach Abschluss des Qualifikationsverfahrens fürs EFZ \*
 
-10
+<sup>1</sup> Das Wiederholen des Qualifikationsverfahrens EFZ ist in Artikel 25 der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann geregelt. Das Qualifikationsverfahren EFZ kann nur zweimal wiederholt werden.
 
-413.106
-Das Qualifikationsverfahren des BM-Teils ist bestanden, wenn folgende
-Bedingungen in den Endnoten kumulativ erfüllt sind:
-2
+<sup>2</sup> … \*
 
-a)
+###### Art. 29 Betrug
 
-b)
-c)
+<sup>1</sup> Die Verwendung nicht bewilligter Hilfsmittel oder jeglicher Betrug, die das Einschreiten der Aufsichtsperson oder des Experten zur Folge haben, werden sanktioniert. Solange die Sanktion nicht von der DU verhängt ist, setzt der Kandidat die Prüfung fort. \*
 
-die Gesamtnote, d.h. der Durchschnitt der Endnoten der Fächer der
-Grundlagen-, Schwerpunkt- und Ergänzungsbereiche gemäss Artikel
-18 des vorliegenden Reglements sowie der Endnote der interdisziplinären Arbeit einschliesslich der interdisziplinären Arbeiten in den Fächern aller Unterrichtsbereiche (IDAF) und der IDPA beträgt 4,0 oder
-mehr;
-höchstens zwei Endnoten liegen unter 4,0;
-die Differenz der ungenügenden Fachnoten zur Note 4,0 übersteigt gesamthaft den Wert 2,0 nicht.
+<sup>2</sup> In allen Fällen von Betrug hat die Aufsichtsperson oder der Experte einen schriftlichen Bericht an die Schuldirektion zu richten. Diese leitet den Bericht zusammen mit einem Sanktionsvorschlag sofort an die DU weiter. Letztere legt die Sanktion fest, welche insbesondere in der Vergabe der Note 1 für die betreffende Prüfung oder im Ausschluss von der Prüfungssession bestehen kann. \*
 
-Art. 24
+<sup>3</sup> Die Bestimmungen dieses Artikels und die Liste der bewilligten Hilfsmittel werden den Kandidaten vor der Prüfungssession ausdrücklich mitgeteilt.
 
-Voraussetzungen für das Bestehen des EFZ-Teils der Ausbildung
+###### Art. 30 Anwesenheit von Drittpersonen
 
-Der Inhalt des Qualifikationsverfahrens für den EFZ-Teil ist in Artikel 23 der
-Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann
-beschrieben.
-1
+<sup>1</sup> Die Prüfungen sind nicht öffentlich.
 
-Die Notenberechnung und die Voraussetzungen für das Bestehen des
-Qualifikationsverfahrens mit Abschlussprüfung EFZ sind in Artikel 24 der
-Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann
-festgelegt.
-2
+<sup>2</sup> Erlaubt ist die Anwesenheit von Aufsichtspersonen, Lehrpersonen, Experten, Direktionen der Handelsmittelschulen, Departementsvertretern und Vertretern des SBFI.
 
-Art. 25
+###### Art. 31 Erwerb des EFZ und des BM-Zeugnisses Wirtschaft und Dienstleistungen, Typ Wirtschaft
 
-Rückzug vor oder während den Prüfungen
+<sup>1</sup> Das EFZ Kauffrau/Kaufmann wird jenen Kandidaten erteilt, welche die in der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) festgehaltenen Bestimmungen erfüllen.
 
-Zieht sich ein Kandidat vor Beginn oder während der Prüfungen zurück, hat
-er nicht bestanden. Vorbehalten bleiben Fälle höherer Gewalt, über die das
-Departement entscheidet.
-1
+<sup>2</sup> Das eidgenössische Berufsmaturitätszeugnis Wirtschaft und Dienstleistungen, Typ Wirtschaft, wird jenen Kandidaten erteilt, die das EFZ Kauffrau/Kaufmann erworben haben und zusätzlich die in der BMV festgehaltenen Bestimmungen erfüllen. \*
 
-Arztzeugnisse werden nur dann für den Entscheid in Betracht gezogen,
-wenn sie vor der Prüfung abgegeben werden, unter Vorbehalt der restriktiven Bedingungen, die von der eidgenössischen Rechtsprechung in diesem
-Bereich zugelassen wurden.
-2
+# 6 Rechtsmittel \*
 
-Art. 26
+###### Art. 32 Einsprachen und Beschwerden \*
 
-Eröffnung der Ergebnisse
+<sup>1</sup> Gegen die Semesternoten der Schule, die für die Berufsmaturitätsprüfung übernommen werden, kann innert 30 Tagen nach Abgabe des Zeugnisses bei der Schuldirektion Einsprache erhoben werden. \*
 
-Auf Basis der Vorgaben des Artikels 11 Absatz 2 sind die Direktionen der
-Handelsmittelschulen dazu befugt, den Lernenden oder deren gesetzlichen
-Vertretern die Ergebnisse der BM-Abschlussprüfungen am Ende des schulischen Teils der Ausbildung zu kommunizieren.
-1
+<sup>2</sup> Gegen den Einspracheentscheid kann innert 30 Tagen nach dessen Eröffnung Beschwerde beim Departement eingereicht werden. \*
 
-11
+<sup>3</sup> Gegen andere Entscheide, die sich aus der Anwendung des vorliegenden Reglements ergeben, kann innert 30 Tagen seit ihrer Eröffnung beim Departement Beschwerde eingelegt werden. \*
 
-413.106
-Werden die Abschlussprüfungen nicht bestanden, teilt die Schuldirektion
-dem Kandidaten die genauen Bedingungen mit, unter denen die Prüfungen
-wiederholt werden können.
-2
+<sup>4</sup> Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) regelt das Verfahren. \*
 
-Art. 27
+# 7 Übergangsbestimmung
 
-Wiederholen nach den Abschlussprüfungen der Berufsmaturität
+###### Art. 33 Übergangsbestimmung
 
-Der Lernende, der am Ende des schulischen Teils die Abschlussprüfungen
-der Berufsmaturität nicht bestanden hat, ohne jedoch zu diesem Zeitpunkt
-die IDPA zu berücksichtigen, kann die Prüfung nur einmal gemäss einer der
-folgenden Alternativen wiederholen:
-1
+<sup>1</sup> Lernende, welche die Ausbildung bis zum August 2022 begonnen haben, schliessen sie nach dem Reglement über die Handelsmittelschulen vom 19. August 2015 ab, längstens jedoch bis zum 31. Dezember 2028.
 
-a)
+# T1-1 Übergangsbestimmung der Änderung vom 1. April 2026 \*
 
-b)
+###### Art. T1-1 \*
 
-c)
+<sup>1</sup> Lernende von Klassen, die die Ausbildung zwischen August 2023 und August 2025 begonnen haben, schliessen sie nach dem Reglement über die Handelsmittelschulen vom 19. April 2023 ab, spätestens jedoch am 31. Dezember 2031.
 
-der Lernende wiederholt das letzte schulische Ausbildungsjahr, besucht während dieses Jahres alle Kurse und wiederholt alle Prüfungen. In diesem Fall zählen nur die neuen Schul- und Prüfungsnoten;
-der Lernende wiederholt das letzte schulische Ausbildungsjahr und besucht während dieses Jahres nur jene Fächer, in denen er ungenügend war. In diesem Fall behalten die Noten der bestandenen Fächer
-ihre Gültigkeit, während in den wiederholten Fächern nur die neuen
-Schul- und Prüfungsnoten berücksichtigt werden, oder
-der Lernende entscheidet sich dafür, die Kurse nicht zu besuchen und
-nur die Abschlussprüfung bei der nächsten Session zu wiederholen.
+<sup>2</sup> Sie können allerdings verlangen, dass die in Artikel 11 Absatz 2<sup>bis</sup> und 27 des vorliegenden Reglements enthaltenen Bestimmungen sinngemäss auf sie angewandt werden.
 
-In Fällen, in denen der Lernende sich entscheidet, die Kurse nicht zu besuchen, sondern nur die Abschlussprüfungen zu wiederholen, finden die Wiederholungsmodalitäten der Verordnung über die eidgenössische Berufsmaturität Anwendung.
-2
+<sup>3</sup> Bei einem Unterbruch der Ausbildung gilt für den Schüler das Recht, das zum Zeitpunkt der Wiederaufnahme in Kraft ist.
 
-Die Wahl der unter Absatz 1 Buchstabe a, b und c des vorliegenden Artikels aufgelisteten Möglichkeiten bildet Gegenstand eines formellen schriftlichen Antrags des Lernenden und seiner gesetzlichen Vertreter zuhanden
-der Schuldirektion.
-3
+CSW RO/AGS 2023-047
 
-Art. 28
+# Änderungstabelle - Nach Beschluss
 
-Wiederholen nach Abschluss der Qualifikationsverfahren
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 19.04.2023 | 01.08.2023 | Erlass | Erstfassung | RO/AGS 2023-047 |
+| 01.04.2026 | 01.08.2026 | Ingress | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 2 Abs. 1 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 6 | Titel geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 6 Abs. 2 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 6 Abs. 3 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 6 Abs. 4 | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 7 Abs. 2 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 8 Abs. 3, a) | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 8 Abs. 3, b) | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 9 Abs. 4 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 Abs. 1 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 Abs. 2 | aufgehoben | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 Abs. 3 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 Abs. 4 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 Abs. 4<sup>bis</sup> | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 12 Abs. 1 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 12 Abs. 2 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 14 Abs. 1 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 14 Abs. 2 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 15 | Titel geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 15 Abs. 1 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16 Abs. 1, b) | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16 Abs. 2 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16 Abs. 3 | aufgehoben | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16 Abs. 4 | aufgehoben | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16 Abs. 5 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16 Abs. 6 | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16a | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 | Titel geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 Abs. 1 | aufgehoben | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 Abs. 2 | aufgehoben | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 Abs. 3 | aufgehoben | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 Abs. 4 | aufgehoben | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 Abs. 5 | aufgehoben | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 18 | Titel geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 18 Abs. 1 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 19 | Titel geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 19 Abs. 1 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 19 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 19 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 22 Abs. 1 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 22 Abs. 2 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 23 Abs. 1 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 23 Abs. 2, a) | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 24 Abs. 3 | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 25 | Titel geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 25 Abs. 1 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 25 Abs. 2 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 25 Abs. 3 | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 26 | aufgehoben | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 | Titel geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 Abs. 1 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 Abs. 1, a) | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 Abs. 1, b) | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 Abs. 1, c) | aufgehoben | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 Abs. 2 | aufgehoben | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 Abs. 3 | aufgehoben | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 Abs. 4 | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 Abs. 5 | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 Abs. 6 | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 Abs. 7 | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 28 | Titel geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 28 Abs. 2 | aufgehoben | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 29 Abs. 1 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 29 Abs. 2 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 31 Abs. 2 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Titel 6 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 32 | Titel geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 32 Abs. 1 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 32 Abs. 2 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 32 Abs. 3 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 32 Abs. 4 | geändert | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Titel T1-1 | eingefügt | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. T1-1 | eingefügt | RO/AGS 2026-043 |
 
-Das Wiederholen des Qualifikationsverfahrens EFZ ist in Artikel 25 der
-Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann
-geregelt. Das Qualifikationsverfahren EFZ kann nur zweimal wiederholt werden.
-1
+# Änderungstabelle - Nach Artikel
 
-Führt die Note der IDPA dazu, dass die Berufsmaturität nicht bestanden
-wird, finden die Wiederholungsmodalitäten der Verordnung über die eidgenössische Berufsmaturität Anwendung.
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 19.04.2023 | 01.08.2023 | Erstfassung | RO/AGS 2023-047 |
+| Ingress | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 2 Abs. 1 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 6 | 01.04.2026 | 01.08.2026 | Titel geändert | RO/AGS 2026-043 |
+| Art. 6 Abs. 2 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 6 Abs. 3 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 6 Abs. 4 | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 7 Abs. 2 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 8 Abs. 3, a) | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 8 Abs. 3, b) | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 9 Abs. 4 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 11 Abs. 1 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 11 Abs. 1<sup>bis</sup> | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 11 Abs. 2 | 01.04.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-043 |
+| Art. 11 Abs. 2<sup>bis</sup> | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 11 Abs. 3 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 11 Abs. 4 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 11 Abs. 4<sup>bis</sup> | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 12 Abs. 1 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 12 Abs. 2 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 14 Abs. 1 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 14 Abs. 2 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 15 | 01.04.2026 | 01.08.2026 | Titel geändert | RO/AGS 2026-043 |
+| Art. 15 Abs. 1 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 16 Abs. 1, b) | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 16 Abs. 2 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 16 Abs. 3 | 01.04.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-043 |
+| Art. 16 Abs. 4 | 01.04.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-043 |
+| Art. 16 Abs. 5 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 16 Abs. 6 | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 16a | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 17 | 01.04.2026 | 01.08.2026 | Titel geändert | RO/AGS 2026-043 |
+| Art. 17 Abs. 1 | 01.04.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-043 |
+| Art. 17 Abs. 1<sup>bis</sup> | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 17 Abs. 1<sup>ter</sup> | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 17 Abs. 2 | 01.04.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-043 |
+| Art. 17 Abs. 3 | 01.04.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-043 |
+| Art. 17 Abs. 4 | 01.04.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-043 |
+| Art. 17 Abs. 5 | 01.04.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-043 |
+| Art. 18 | 01.04.2026 | 01.08.2026 | Titel geändert | RO/AGS 2026-043 |
+| Art. 18 Abs. 1 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 19 | 01.04.2026 | 01.08.2026 | Titel geändert | RO/AGS 2026-043 |
+| Art. 19 Abs. 1 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 19 Abs. 1<sup>bis</sup> | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 19 Abs. 1<sup>ter</sup> | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 22 Abs. 1 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 22 Abs. 2 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 23 Abs. 1 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 23 Abs. 2, a) | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 24 Abs. 3 | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 25 | 01.04.2026 | 01.08.2026 | Titel geändert | RO/AGS 2026-043 |
+| Art. 25 Abs. 1 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 25 Abs. 2 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 25 Abs. 3 | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 26 | 01.04.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-043 |
+| Art. 27 | 01.04.2026 | 01.08.2026 | Titel geändert | RO/AGS 2026-043 |
+| Art. 27 Abs. 1 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 27 Abs. 1, a) | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 27 Abs. 1, b) | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 27 Abs. 1, c) | 01.04.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-043 |
+| Art. 27 Abs. 1<sup>bis</sup> | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 27 Abs. 1<sup>ter</sup> | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 27 Abs. 2 | 01.04.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-043 |
+| Art. 27 Abs. 3 | 01.04.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-043 |
+| Art. 27 Abs. 4 | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 27 Abs. 5 | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 27 Abs. 6 | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 27 Abs. 7 | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. 28 | 01.04.2026 | 01.08.2026 | Titel geändert | RO/AGS 2026-043 |
+| Art. 28 Abs. 2 | 01.04.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-043 |
+| Art. 29 Abs. 1 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 29 Abs. 2 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 31 Abs. 2 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Titel 6 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 32 | 01.04.2026 | 01.08.2026 | Titel geändert | RO/AGS 2026-043 |
+| Art. 32 Abs. 1 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 32 Abs. 2 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 32 Abs. 3 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Art. 32 Abs. 4 | 01.04.2026 | 01.08.2026 | geändert | RO/AGS 2026-043 |
+| Titel T1-1 | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
+| Art. T1-1 | 01.04.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-043 |
 
-12
-
-413.106
-Art. 29
-
-Betrug
-
-Die Verwendung nicht bewilligter Hilfsmittel oder jeglicher Betrug, welche
-das Einschreiten der Aufsichtsperson oder des Experten zur Folge haben,
-werden sanktioniert. Solange die Sanktion nicht vom Departement verhängt
-ist, setzt der Kandidat die Prüfung fort.
-1
-
-In allen Fällen von Betrug hat die Aufsichtsperson oder der Experte einen
-schriftlichen Bericht an die Schuldirektion zu richten. Diese leitet den Bericht
-zusammen mit einem Strafantrag sofort ans Departement weiter. Das Departement legt die Strafe fest, die bis zum Ausschluss von der Prüfungssession gehen kann.
-2
-
-Die Bestimmungen dieses Artikels und die Liste der bewilligten Hilfsmittel
-werden den Kandidaten vor der Prüfungssession ausdrücklich mitgeteilt.
-3
-
-Art. 30
-1
-
-Anwesenheit von Drittpersonen
-
-Die Prüfungen sind nicht öffentlich.
-
-Erlaubt ist die Anwesenheit von Aufsichtspersonen, Lehrpersonen, Experten, Direktionen der Handelsmittelschulen, Departementsvertretern und Vertretern des SBFI.
-2
-
-Art. 31
-
-Erwerb des EFZ und des BM-Zeugnisses Wirtschaft und Dienstleistungen, Typ Wirtschaft
-
-Das EFZ Kauffrau/Kaufmann wird jenen Kandidaten erteilt, welche die in
-der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) festgehaltenen Bestimmungen erfüllen.
-1
-
-Das eidgenössische Berufsmaturitätszeugnis Wirtschaft und Dienstleistungen, Typ Wirtschaft, wird jenen Kandidaten erteilt, die das EFZ Kauffrau/
-Kaufmann erworben haben und zusätzlich die in der Verordnung über die
-eidgenössische Berufsmaturität (BMV) festgehaltenen Bestimmungen erfüllen.
-2
-
-13
-
-413.106
-6 Beschwerdeverfahren
-Art. 32
-
-Beschwerde
-
-Gemäss Artikel 17 der Verordnung über die Organisation der Berufsmaturität kann gegen die Entscheide der Schule betreffend die Semesternoten, die
-für die Berufsmaturitätsprüfung übernommen werden, beim Departement innert 30 Tagen nach Übergabe des Notenblatts Beschwerde eingereicht werden.
-1
-
-Der Entscheid des Departementsvorstehers ist im Sinne von Artikel 74
-EGBBG endgültig. Im Falle einer Verletzung von verfassungsmässigen
-Rechten im Sinne von Artikel 116 des Bundesgesetzes über das Bundesgericht (BGG) ist die Beschwerde ans Kantonsgericht zulässig.
-2
-
-Gegen Entscheide des Departements betreffend den Erwerb der Berufsmaturität kann innert 30 Tagen nach deren Eröffnung beim Staatsrat Beschwerde eingereicht werden.
-3
-
-Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG).
-4
-
-7 Übergangsbestimmung
-Art. 33
-
-Übergangsbestimmung
-
-Lernende, welche die Ausbildung bis zum August 2022 begonnen haben,
-schliessen sie nach dem Reglement über die Handelsmittelschulen vom 19.
-August 2015 ab, längstens jedoch bis zum 31. Dezember 2028.
-1
-
-14
-
-413.106
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-19.04.2023
-
-Inkrafttreten
-01.08.2023
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2023-047
-
-15
-
-413.106
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-16
-
-Beschluss
-19.04.2023
-
-Inkrafttreten
-01.08.2023
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2023-047
+[^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.

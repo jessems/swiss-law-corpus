@@ -3,784 +3,568 @@ jurisdiction: "VS"
 number: "413.106"
 title: "Reglement der Handelsmittelschulen"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/244652/fr"
+version: "2026-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.106/versions/3595/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18620"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.106
 
-Règlement
-des écoles des métiers du commerce
+Règlement<br>des écoles des métiers du commerce
+
 (REC)
-du 19.04.2023 (état 01.08.2023)
+
+du 19.04.2023 (état 01.08.2026)
 
 Le Conseil d'Etat du canton du Valais
+
 vu la loi fédérale sur la formation professionnelle du 13 décembre 2002 (LFPr);
-vu l'ordonnance fédérale sur la formation professionnelle du 19 novembre
-2003 (OFPr);
-vu la loi d'application de la loi fédérale sur la formation professionnelle du 13
-juin 2008 (LALFPr);
+
+vu l'ordonnance fédérale sur la formation professionnelle du 19 novembre 2003 (OFPr);
+
+vu la loi d'application de la loi fédérale sur la formation professionnelle du 13 juin 2008 (LALFPr);
+
 vu l'ordonnance concernant la loi d'application de la loi fédérale sur la formation professionnelle du 9 février 2011 (OLALFPr);
-vu l'ordonnance sur la maturité professionnelle fédérale du 24 juin 2009
-(OMPr);
-vu le plan d'études cadre du Secrétariat d'Etat à la formation, à la recherche
-et à l'innovation (ci-après: SEFRI) pour la maturité professionnelle du 18 décembre 2012 (PEC-MP);
-vu l'ordonnance cantonale sur l'organisation de la maturité professionnelle
-du 10 septembre 2014;
-vu le plan d'études romand pour la maturité professionnelle du 18 septembre 2014 (PER-MP);
-vu l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat de capacité
-(CFC) du 16 août 2021;
-vu le plan de formation relatif à l’ordonnance du SEFRI du 16 août 2021 sur
-la formation professionnelle initiale d'employée de commerce / employé de
-commerce avec certificat fédéral de capacité (CFC) de la Conférence suisse
-des branches de formation et d'examens commerciales (ci-après: CSBFC)
-du 24 juin 2021;
-vu le plan d'études national pour l'enseignement à l'école professionnelle
-Employée / Employé de commerce CFC, Focus FIEc CFC avec MP de la
-CSBFC du 6 mai 2022;
-sur la proposition du département en charge de la formation,
-* Tableaux des modifications à la fin du document
 
-1
+vu l'ordonnance sur la maturité professionnelle fédérale du 13 juin 2025 (OMPr);
 
-413.106
-ordonne:1)
+vu le plan d'études cadre du Secrétariat d'Etat à la formation, à la recherche et à l'innovation (ci-après: SEFRI) pour la maturité professionnelle du 13 juin 2025 (PEC-MP);
 
-1 Généralités
-Art. 1
+vu le plan d'études romand pour la maturité professionnelle du 5 décembre 2025 (PER-MP);
 
-Champ d'application
+vu l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat de capacité (CFC) du 16 août 2021;
 
-Le présent règlement définit la mission des écoles des métiers du commerce du canton du Valais.
-1
+vu le règlement général concernant les établissements de l'enseignement secondaire du deuxième degré du 17 décembre 2003;
 
-Il fixe les modalités de l'organisation et décrit les particularités de cette fi lière qui conduit à l'obtention simultanée du certificat fédéral de capacité
-d'employée de commerce/employé de commerce (CFC) et du certificat fédéral de maturité professionnelle Economie et services, type économie.
-2
+vu l'ordonnance cantonale sur l'organisation de la maturité professionnelle du 25 février 2026 (OOMP);
 
-Art. 2
+sur la proposition du département en charge de la formation, \*
 
-Définition
+ordonne:[^1]
 
-Les écoles de commerce sont des écoles des métiers de l'enseignement
-secondaire du deuxième degré professionnel qui:
-1
+# 1 Généralités
 
-a)
+###### Art. 1 Champ d'application
 
-b)
+<sup>1</sup> Le présent règlement définit la mission des écoles des métiers du commerce du canton du Valais.
 
-c)
+<sup>2</sup> Il fixe les modalités de l'organisation et décrit les particularités de cette filière qui conduit à l'obtention simultanée du certificat fédéral de capacité d'employée de commerce/employé de commerce (CFC) et du certificat fédéral de maturité professionnelle Economie et services, type économie.
 
-d)
-e)
+###### Art. 2 Définition
 
-1)
+<sup>1</sup> Les écoles de commerce sont des écoles des métiers de l'enseignement secondaire du deuxième degré professionnel placées sous l'autorité du Service de l'enseignement (ci-après: SE) qui: \*
 
-2
+- a) dispensent une formation professionnelle initiale en école (FIEc) selon l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC), avec l'option "finances" mentionnée à son article 6 alinéa 5 lettre a;
+- b) dispensent la formation de la maturité professionnelle (MP) Economie et services, type économie, dans le cadre de la variante FIEc CFC en 4 ans avec MP et stage de longue durée, soit 3 années d'école à plein temps et une année de pratique professionnelle en entreprise. Dans les filières pour sportifs et artistes (SAF), la partie scolaire de la formation est répartie sur 4 années;
+- c) préparent aux études dans les Hautes Ecoles spécialisées (HES) et les Ecoles supérieures (ES) ainsi qu'aux formations professionnelles supérieures;
+- d) permettent d'accéder directement au marché de l'emploi, au terme de la formation;
+- e) favorisent le développement de la personnalité en renforçant les compétences sociales et personnelles.
 
-dispensent une formation professionnelle initiale en école (FIEc) selon
-l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat fédéral de
-capacité (CFC), avec l'option "finances" mentionnée à son article 6 alinéa 5 lettre a;
-dispensent la formation de la maturité professionnelle (MP) Economie
-et services, type économie, dans le cadre de la variante FIEc CFC en
-4 ans avec MP et stage de longue durée, soit 3 années d'école à plein
-temps et une année de pratique professionnelle en entreprise. Dans
-les filières pour sportifs et artistes (SAF), la partie scolaire de la formation est répartie sur 4 années;
-préparent aux études dans les Hautes Ecoles spécialisées (HES) et
-les Ecoles supérieures (ES) ainsi qu'aux formations professionnelles
-supérieures;
-permettent d'accéder directement au marché de l'emploi, au terme de
-la formation;
-favorisent le développement de la personnalité en renforçant les compétences sociales et personnelles.
+###### Art. 3 Certificats délivrés
 
-Dans le présent règlement, toute désignation de personne, de statut ou de fonction,
-concerne indifféremment l'homme ou la femme.
+<sup>1</sup> Les écoles des métiers du commerce délivrent un certificat fédéral de capacité d'employée de commerce CFC / employé de commerce CFC et un certificat fédéral de maturité professionnelle, orientation Economie et services, type économie, conformes aux dispositions fédérales y relatives.
 
-413.106
-Art. 3
+<sup>2</sup> L'obtention du certificat fédéral de maturité professionnelle est subordonnée à la réussite du CFC.
 
-Certificats délivrés
+###### Art. 4 Ouverture d'une filière d'enseignement
 
-Les écoles des métiers du commerce délivrent un certificat fédéral de capacité d'employée de commerce CFC / employé de commerce CFC et un
-certificat fédéral de maturité professionnelle, orientation Economie et services, type économie, conformes aux dispositions fédérales y relatives.
-1
+<sup>1</sup> Le département en charge de la formation (ci-après: le département) décide l'ouverture d'une filière d'enseignement conduisant à la maturité professionnelle Economie et services, type économie, d'une filière bilingue ou d'une filière réservée aux sportifs et artistes (SAF).
 
-L'obtention du certificat fédéral de maturité professionnelle est subordonnée à la réussite du CFC.
-2
+###### Art. 5 Langue d'enseignement
 
-Art. 4
+<sup>1</sup> La langue dans laquelle l'école donne officiellement ses cours est considérée comme première langue nationale.
 
-Ouverture d'une filière d'enseignement
+<sup>2</sup> L'autre langue cantonale, l'allemand ou le français, est obligatoirement la deuxième langue nationale enseignée.
 
-Le département en charge de la formation (ci-après: le département) décide l'ouverture d'une filière d'enseignement conduisant à la maturité professionnelle Economie et services, type économie, d'une filière bilingue ou
-d'une filière réservée aux sportifs et artistes (SAF).
-1
+<sup>3</sup> Demeure réservée la situation des classes concernées par l'enseignement multilingue.
 
-Art. 5
+# 2 Organisation de la formation
 
-Langue d'enseignement
+###### Art. 6 Durée de la formation et fréquentation des cours \*
 
-La langue dans laquelle l'école donne officiellement ses cours est considérée comme première langue nationale.
-1
+<sup>1</sup> La durée de la formation pour l'obtention simultanée du CFC et de la MP Economie et services, type économie, est de 4 ans.
 
-L'autre langue cantonale, l'allemand ou le français, est obligatoirement la
-deuxième langue nationale enseignée.
-2
+<sup>2</sup> Pour les sportifs et artistes admis dans une structure qui leur est spécifiquement dédiée au sein des écoles des métiers du commerce (ci-après: EC-SAF), la durée de la formation pour l'obtention simultanée du CFC et de la MP Economie et services, type économie, est de 5 ans, voire de 6 ans lorsque le stage est réparti sur 2 années. Dans cette filière particulière, chaque année scolaire correspond à un semestre de la maturité professionnelle. \*
 
-Demeure réservée la situation des classes concernées par l'enseignement
-multilingue.
-3
+<sup>3</sup> Les années de formation doivent se dérouler consécutivement, sans interruption, sous réserve de motifs médicaux ou d'une dérogation accordée par le SE. \*
 
-2 Organisation de la formation
-Art. 6
+<sup>4</sup> Les règles relatives à la fréquentation des cours, fixées à l'article 19 de l'ordonnance cantonale sur l'organisation de la maturité professionnelle (OOMP), sont applicables. \*
 
-Durée de la formation
+###### Art. 7 Contrat d'apprentissage
 
-La durée de la formation pour l'obtention simultanée du CFC et de la MP
-Economie et services, type économie, est de 4 ans.
-1
+<sup>1</sup> Un contrat d'apprentissage, soumis pour approbation au service en charge de la formation professionnelle (ci-après: SFOP), doit être conclu entre l'école et l'apprenti.
 
-Pour les sportifs et artistes admis dans une structure SAF, la durée de la
-formation pour l'obtention simultanée du CFC et de la MP Economie et services, type économie, est de 5 ans, voire de 6 ans lorsque le stage est réparti sur 2 années.
-2
+<sup>2</sup> Il engage les parties pour la durée de la formation, sous réserve d'une exclusion de la filière prévue aux articles 16 et 16a du présent règlement ou à l'article 25 alinéa 1 lettre c du règlement général concernant les établissements de l'enseignement secondaire du deuxième degré. \*
 
-Les années de formation doivent se dérouler consécutivement, sans interruption, sous réserve de motifs médicaux ou d'une dérogation accordée par
-le service en charge de l'enseignement (ci-après: SE).
-3
+###### Art. 8 Plan d'études
 
-3
+<sup>1</sup> La formation est régie par un plan d'études cantonal approuvé par le SE et valable pour toutes les écoles de commerce.
 
-413.106
-Art. 7
+<sup>2</sup> Le plan d'études cantonal intègre le plan d'études romand pour la maturité professionnelle (PER-MP), conforme au PEC-MP et reconnu par le SEFRI.
 
-Contrat d'apprentissage
+<sup>3</sup> Il se fonde également sur:
 
-Un contrat d'apprentissage, soumis pour approbation au service en charge
-de la formation professionnelle (ci-après: SFOP), doit être conclu entre
-l'école et l'apprenti.
-1
+- a) \* le plan de formation relatif à l’ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce / employé de commerce avec certificat fédéral de capacité (CFC) de l’organe responsable, au niveau national, de la formation d’employé de commerce CFC (Formation Commerciale Suisse – FOCOS);
+- b) \* le plan d'études national pour l'enseignement à l'école professionnelle Employée / Employé de commerce CFC, Focus FIEc CFC avec MP de la FOCOS.
 
-2
+<sup>4</sup> Le tableau des périodes d'enseignement permettant la mise en œuvre du plan d'études est validé par le département, sur proposition du SE.
 
-Il engage les parties pour la durée de la formation.
+###### Art. 9 Enseignement scolaire et formation à la pratique professionnelle
 
-Art. 8
+<sup>1</sup> L'enseignement scolaire est dispensé conformément au plan d'études, défini à l'article 8 du présent règlement.
 
-Plan d'études
+<sup>2</sup> Les objectifs et exigences figurant à l'article 8 alinéa 1 de l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce/employé de commerce CFC sont fixés en termes de compétences opérationnelles, regroupées en domaines de compétences opérationnelles (ci-après: DCO) dénommés comme suit:
 
-La formation est régie par un plan d'études cantonal approuvé par le SE et
-valable pour toutes les écoles de commerce.
-1
+- A travail au sein de structures d'activité et d'organisation dynamiques;
+- B interaction dans un milieu de travail interconnecté;
+- C coordination des processus de travail en entreprise;
+- D gestion des relations avec les clients et les fournisseurs;
+- E utilisation des technologies numériques du monde du travail.
 
-Le plan d'études cantonal intègre le plan d'études romand pour la maturité
-professionnelle (PER-MP), conforme au PEC-MP et reconnu par le SEFRI.
-2
+<sup>3</sup> Dans les écoles de commerce, l'enseignement des connaissances professionnelles dans les DCO B à D se fait dans le cadre des unités d’exercice pratique correspondant à ces DCO et des mandats pratiques scolaires.
 
-3
+<sup>4</sup> L'enseignement du DCO E se fonde sur les objectifs évaluateurs du plan de formation relatif à l’ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce / employé de commerce avec certificat fédéral de capacité (CFC) établi par la FOCOS. \*
 
-Il se fonde également sur:
+<sup>5</sup> S'agissant d'une filière avec MP en cours d'apprentissage, les objectifs du DCO A sont considérés comme couverts par le programme de la MP et les personnes en formation sont dispensées de la partie correspondante dans l'examen final CFC.
 
-a)
+<sup>6</sup> La formation à la pratique professionnelle est dispensée sous la forme d'un stage de longue durée en entreprise ainsi que dans le cadre des cours interentreprises.
 
-b)
+###### Art. 10 Cours interentreprises
 
-le plan de formation relatif à l’ordonnance du SEFRI sur la formation
-professionnelle initiale d'employée de commerce / employé de commerce avec certificat fédéral de capacité (CFC) de la CSBFC;
-le plan d'études national pour l'enseignement à l'école professionnelle
-Employée / Employé de commerce CFC, Focus FIEc CFC avec MP de
-la CSBFC.
+<sup>1</sup> Des cours interentreprises (CIE) sont organisés par les associations professionnelles des branches de formation et d'examens accréditées.
 
-Le tableau des périodes d'enseignement permettant la mise en œuvre du
-plan d'études est validé par le département, sur proposition du SE.
-4
+<sup>2</sup> Ces cours servent à transmettre les compétences de base et les connaissances spécifiques à la branche de formation et d’examens. Ils complètent la formation à la pratique professionnelle ou la formation scolaire, et préparent les personnes en formation au travail pratique de la procédure de qualification.
 
-Art. 9
+<sup>3</sup> Entre 10 et 16 jours sont consacrés aux cours interentreprises durant la formation.
 
-Enseignement scolaire et formation à la pratique professionnelle
+###### Art. 11 Stage de longue durée
 
-L'enseignement scolaire est dispensé conformément au plan d'études, défini à l'article 8 du présent règlement.
-1
+<sup>1</sup> Un stage de longue durée de 12 mois à plein temps, incluant 5 semaines de vacances, est effectué en 4<sup>e</sup> année de formation dans une entreprise formatrice. \*
 
-Les objectifs et exigences figurant à l'article 8 alinéa 1 de l'ordonnance du
-SEFRI sur la formation professionnelle initiale d'employée de commerce/employé de commerce CFC sont fixés en termes de compétences opérationnelles, regroupées en domaines de compétences opérationnelles (ci-après:
-DCO) dénommés comme suit:
-2
+<sup>1<sup>bis</sup></sup> Pour les personnes qui suivent la formation dans le cadre de la structure EC-SAF, ce stage est effectué en 5<sup>e</sup> année de formation. Il peut être réparti sur deux années moyennant une autorisation délivrée par le SE, qui statue sur la base d’une demande écrite dûment motivée et validée par la direction de l’école concernée. \*
 
-A
-B
-C
-D
-E
+<sup>2</sup> … \*
 
-4
+<sup>2<sup>bis</sup></sup> Les apprentis qui échouent à l’examen de maturité professionnelle et qui décident de ne pas suivre l’enseignement pendant deux semestres en vue de se représenter à cet examen peuvent effectuer leur stage pour essayer d'obtenir le CFC. \*
 
-travail au sein de structures d'activité et d'organisation dynamiques;
-interaction dans un milieu de travail interconnecté;
-coordination des processus de travail en entreprise;
-gestion des relations avec les clients et les fournisseurs;
-utilisation des technologies numériques du monde du travail.
+<sup>3</sup> Un contrat de stage, soumis pour approbation au SFOP, doit être conclu entre l'apprenti ou son représentant légal et l'entreprise formatrice. \*
 
-413.106
-Dans les écoles de commerce, l'enseignement des connaissances professionnelles dans les DCO B à D se fait dans le cadre des unités d’exercice
-pratique correspondant à ces DCO et des mandats pratiques scolaires.
-3
+<sup>4</sup> Les établissements scolaires veillent à ce que le nombre de places de stage soit suffisant. Ils sont attentifs, dans ce sens, à l’évolution de l’offre dans leur région et en informent le SE. \*
 
-L'enseignement du DCO E se fonde sur les objectifs évaluateurs du plan
-de formation relatif à l’ordonnance du SEFRI sur la formation professionnelle
-initiale d'employée de commerce / employé de commerce avec certificat fédéral de capacité (CFC) établi par la CSBFC.
-4
+<sup>4<sup>bis</sup></sup> La responsabilité d'obtenir une place de stage auprès d'une entreprise formatrice, reconnue comme telle par le SFOP, incombe à l'apprenti. \*
 
-S'agissant d'une filière avec MP en cours d'apprentissage, les objectifs du
-DCO A sont considérés comme couverts par le programme de la MP et les
-personnes en formation sont dispensées de la partie correspondante dans
-l'examen final CFC.
-5
+<sup>5</sup> Les entreprises de stage sont soumises aux dispositions et aux exigences posées aux entreprises formatrices conformément à l'ordonnance du SEFRI sur la formation professionnelle d'employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC).
 
-La formation à la pratique professionnelle est dispensée sous la forme d'un
-stage de longue durée en entreprise ainsi que dans le cadre des cours interentreprises.
-6
+<sup>6</sup> Le département peut préciser les règles relatives au stage dans des directives.
 
-Art. 10
+# 3 Admissions et transferts
 
-Cours interentreprises
+###### Art. 12 Admissions
 
-Des cours interentreprises (CIE) sont organisés par les associations professionnelles des branches de formation et d'examens accréditées.
-1
+<sup>1</sup> L'apprenti peut accéder à l'école des métiers du commerce aux conditions fixées à l'article 10 OOMP. \*
 
-Ces cours servent à transmettre les compétences de base et les connaissances spécifiques à la branche de formation et d’examens. Ils complètent
-la formation à la pratique professionnelle ou la formation scolaire, et préparent les personnes en formation au travail pratique de la procédure de
-qualification.
-2
+<sup>2</sup> Dans les filières EC-SAF, des conditions complémentaires, décrites dans les directives y relatives du département, réglementent l'admission. \*
 
-Entre 10 et 16 jours sont consacrés aux cours interentreprises durant la
-formation.
-3
+###### Art. 13 Transferts
 
-Art. 11
+<sup>1</sup> Les transferts entre les écoles du secondaire du deuxième degré général ou professionnel et l'école des métiers du commerce sont possibles.
 
-Stage de longue durée
+<sup>2</sup> Les conditions sont fixées par les directives du département relatives aux promotions et passerelles des écoles de métiers du commerce vers le système dual ou par les directives du département relatives aux transferts et passerelles entre les différentes voies de formation de l'enseignement du secondaire II général.
 
-Un stage de longue durée de 12 mois à plein temps, incluant 5 semaines
-de vacances, est effectué en 4e année de formation dans une entreprise formatrice. Pour les personnes qui suivent la formation dans le cadre de la filière dédiée aux sportifs et artistes (SAF), ce stage est effectué en 5e année
-de formation et peut être réparti sur 2 années.
-1
+# 4 Conditions de promotion semestrielle
 
-Seuls peuvent entrer en stage de longue durée les apprentis qui sont en situation de réussite de la procédure de qualification de la partie MP, sans tenir compte, à ce stade, du travail interdisciplinaire centré sur un projet (TIP).
-Si la répétition des examens finaux MP aboutit à un second échec, l'apprenti
-a la possibilité d'effectuer un stage pour obtenir le CFC.
-2
+###### Art. 14 Barème
 
-5
+<sup>1</sup> La valeur de chaque épreuve écrite ou orale prise en compte pour établir le bulletin semestriel doit être exprimée au dixième par les notes suivantes: \*
 
-413.106
-Un contrat de stage, soumis pour approbation au SFOP, doit être conclu
-entre l'école, l'apprenti ou son représentant légal et l'entreprise formatrice.
-3
+- a) de 4,0 à 6,0 pour les prestations suffisantes;
+- b) de 1,0 à 3,9 pour les prestations insuffisantes.
 
-Les établissements scolaires veillent à proposer un nombre de places de
-stage suffisant; la responsabilité d'obtenir une place de stage auprès d'une
-entreprise formatrice, reconnue comme telle par le SFOP, incombe toutefois
-à l'apprenti.
-4
+<sup>2</sup> La note 1 est donnée en l'absence de toute réponse, en cas de fraude ainsi qu'en cas d'absence injustifiée à une prestation notée. \*
 
-Les entreprises de stage sont soumises aux dispositions et aux exigences
-posées aux entreprises formatrices conformément à l'ordonnance du SEFRI
-sur la formation professionnelle d'employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC).
-5
+###### Art. 15 Appréciation des prestations et bulletin de notes semestriel \*
 
-Le département peut préciser les règles relatives au stage dans des directives.
-6
+<sup>1</sup> Au terme de chaque semestre, l'école documente sous forme d'un bulletin de notes les prestations fournies par les apprentis, conformément à l'article 16 de l'ordonnance sur la maturité professionnelle fédérale (OMPr) et à l'article 19 de l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC). \*
 
-3 Admissions et transferts
-Art. 12
+<sup>2</sup> L'enseignement dans le cadre des unités d’exercice pratique correspondant aux DCO B à D ainsi que dans le DCO E fait l'objet de notes. Une note figure au bulletin semestriel pour chaque DCO enseigné; cette note est indicative et n'est prise en compte ni pour la promotion, ni pour les procédures de qualification.
 
-Admissions
+###### Art. 16 Promotion semestrielle
 
-L'apprenti peut accéder à l'école des métiers du commerce aux conditions
-fixées à l'article 6 de l'ordonnance cantonale sur l'organisation de la maturité
-professionnelle.
-1
+<sup>1</sup> Est promu l'apprenti qui, par semestre de programme, et selon les branches de maturité professionnelle prévues à la grille horaire, remplit les conditions cumulatives suivantes:
 
-Dans les filières pour sportifs et artistes (SAF), des conditions complémentaires, décrites dans les directives y relatives du département, réglementent
-l'admission.
-2
+- a) la note globale est de 4,0 au minimum;
+- b) \* pas plus de deux notes de branche sont inférieures à 4,0;
+- c) la somme des écarts entre les notes de branche insuffisantes et la note 4,0 est inférieure ou égale à 2,0.
 
-Art. 13
+<sup>2</sup> L'apprenti qui ne remplit pas les conditions de promotion semestrielle est promu provisoirement. S'il ne remplit pas une seconde fois, durant le cursus scolaire, les conditions de promotion, il est exclu de la formation en école des métiers du commerce, sous réserve de l'article 16a du présent règlement. L'exclusion de la formation entraine la rupture du contrat d'apprentissage. \*
 
-Transferts
+<sup>3</sup> … \*
 
-Les transferts entre les écoles du secondaire du deuxième degré général
-ou professionnel et l'école des métiers du commerce sont possibles.
-1
+<sup>4</sup> … \*
 
-Les conditions sont fixées par les directives du département relatives aux
-promotions et passerelles des écoles de métiers du commerce vers le système dual ou par les directives du département relatives aux transferts et
-passerelles entre les différentes voies de formation de l'enseignement du
-secondaire II général.
-2
+<sup>5</sup> Lorsqu'un bulletin de notes semestriel ne peut pas être établi, la promotion au semestre suivant de la formation est impossible, ce qui entraine la rupture du contrat d'apprentissage. Une éventuelle répétition de l'enseignement est soumise aux conditions décrites à l'article 16a du présent règlement. \*
 
-6
+<sup>6</sup> Les cas particuliers relèvent du SE. \*
 
-413.106
-4 Conditions de promotion semestrielle
-Art. 14
+###### Art. 16a \* Répétition de l'enseignement
 
-Barème
+<sup>1</sup> Il est possible de répéter au plus une année d’enseignement. Cette répétition n'est possible qu'une seule fois.
 
-La valeur de chaque épreuve écrite ou orale doit être exprimée au dixième
-par les notes suivantes:
-1
+<sup>2</sup> En cas de répétition d'une année d'enseignement, le contrat d'apprentissage doit être prolongé.
 
-a)
-b)
-2
+<sup>3</sup> La répétition porte sur le semestre au terme duquel les conditions de promotion ne sont pas remplies pour la deuxième fois ainsi que celui qui le précède; dans le cas particulier des filières EC-SAF, c’est l’année scolaire au terme de laquelle le second échec est constaté qui peut être répétée.
 
-de 4,0 à 6,0 pour les prestations suffisantes;
-de 1,0 à 3,9 pour les prestations insuffisantes.
+<sup>4</sup> En cas de répétition d’une année d’enseignement, celle-ci doit être répétée dans son intégralité, indépendamment des notes obtenues. L’apprenti reçoit ainsi de nouvelles notes d’école dans toutes les branches pour chacun des semestres répétés.
 
-La note 1 est donnée en l'absence de toute réponse ou en cas de fraude.
+<sup>5</sup> Si un apprenti ne remplit pas les conditions de promotion une troisième fois au cours de l’année d’enseignement répétée ou à une date ultérieure, il est exclu définitivement de l’enseignement menant à la MP pendant une formation professionnelle initiale. Il doit donc quitter la filière en école des métiers du commerce, ce qui entraine la rupture du contrat d'apprentissage.
 
-Art. 15
+###### Art. 17 Promotion annuelle pour les apprentis EC-SAF \*
 
-Appréciation des prestations et établissement des notes
+<sup>1</sup> … \*
 
-Le calcul des notes et des résultats obtenus par les apprentis est fixé par
-l'article 16 de l'ordonnance fédérale sur la maturité professionnelle (OMPr)
-et l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC).
-1
+<sup>1<sup>bis</sup></sup> Dans le cadre de la structure EC-SAF, l'enseignement dispensé durant l'année scolaire correspond à un semestre de la maturité professionnelle. \*
 
-L'enseignement dans le cadre des unités d’exercice pratique correspondant aux DCO B à D ainsi que dans le DCO E fait l'objet de notes. Une note
-figure au bulletin semestriel pour chaque DCO enseigné; cette note est indicative et n'est prise en compte ni pour la promotion, ni pour les procédures
-de qualification.
-2
+<sup>1<sup>ter</sup></sup> Les règles fixées à l'article 16 du présent règlement sont appliquées par analogie. \*
 
-Art. 16
+<sup>2</sup> … \*
 
-Promotion semestrielle
+<sup>3</sup> … \*
 
-Est promu l'apprenti qui, par semestre de programme, et selon les
-branches de maturité professionnelle prévues à la grille horaire, remplit les
-conditions cumulatives suivantes:
-1
+<sup>4</sup> … \*
 
-a)
-b)
-c)
+<sup>5</sup> … \*
 
-la note globale est de 4,0 au minimum;
-pas plus de deux notes de branche sont insuffisantes;
-la somme des écarts entre les notes de branche insuffisantes et la
-note 4,0 est inférieure ou égale à 2,0.
+###### Art. 18 Branches comptant pour la promotion \*
 
-L'apprenti qui ne remplit pas les conditions de promotion semestrielle est
-promu provisoirement. S'il ne remplit pas une seconde fois, durant le cursus
-scolaire, les conditions de promotion, il est exclu de la formation en école
-des métiers du commerce, sous réserve de l'alinéa 3 du présent article.
-2
+<sup>1</sup> Seules les branches suivantes sont prises en compte lors de la promotion semestrielle, respectivement annuelle pour la structure EC-SAF, conformément à la grille-horaire en vigueur: \*
 
-7
+- a) domaine fondamental:
+  -  première langue nationale (français/allemand),
+  -  deuxième langue nationale (français/allemand),
+  -  anglais,
+  -  mathématiques;
+- b) domaine spécifique:
+  -  finances et comptabilité,
+  -  économie et droit;
+- c) domaine complémentaire:
+  -  histoire et institutions politiques,
+  -  technique et environnement.
 
-413.106
-En cas de double échec semestriel en fin de première année, l'apprenti
-doit répéter l'année, s'il souhaite poursuivre la formation, à la condition qu'il
-n'ait pas plus de 3 branches de maturité inférieures à 4,0. Si l'apprenti a plus
-de 3 branches de maturité inférieures à 4,0, il est exclu de la formation en
-école des métiers du commerce.
-3
+# 5 Procédure de qualification
 
-L'apprenti qui répète la 1re année dans les conditions prévues à l'alinéa 3
-est considéré en promotion provisoire. Un nouvel échec semestriel provoque
-l'exclusion de la formation.
-4
+###### Art. 19 Moment des examens finaux \*
 
-Tous les semestres de la formation font l'objet d'un bulletin de notes. S'il
-n'est pas possible d'établir valablement un bulletin de notes semestriel, la
-formation ne peut être poursuivie. Sont réservés les cas particuliers, notamment pour des raisons médicales attestées, qui sont traités par le SE.
-5
+<sup>1</sup> Les examens finaux de maturité professionnelle ont lieu à la fin de l’enseignement menant à la MP, avant le stage. \*
 
-Art. 17
+<sup>1<sup>bis</sup></sup> Les examens écrits de l’orientation Economie et services, type "économie" de la MP sont préparés à l'échelle cantonale; ils doivent être identiques et ont lieu au même moment, au sein d'une même région linguistique. \*
 
-Promotion annuelle pour les sportifs et artistes (SAF)
+<sup>1<sup>ter</sup></sup> Le travail interdisciplinaire centré sur un projet (TIP) est realisé au cours des deux derniers semestres de l'enseignement menant à la MP. \*
 
-Est promu l'apprenti qui, par année de programme, et selon les branches
-de maturité prévues à la grille horaire, remplit les conditions cumulatives suivantes:
-1
+<sup>2</sup> La procédure de qualification avec examen final relative à la formation professionnelle initiale a lieu vers la fin de l'année scolaire durant laquelle se termine le stage. Les examens sont rédigés et organisés au niveau national.
 
-a)
-b)
-c)
+###### Art. 20 Conditions d'admission
 
-la note globale est de 4,0 au minimum;
-pas plus de deux notes de branche sont insuffisantes;
-la somme des écarts entre les notes de branche insuffisantes et la
-note 4,0 est inférieure ou égale à 2,0.
+<sup>1</sup> Seuls peuvent demander leur admission aux examens finaux de la MP les apprentis qui ont suivi la formation conformément au présent règlement et aux bases légales dont ce dernier dépend.
 
-En cas d'échec en fin de 1re année, l'apprenti doit répéter l'année, s'il souhaite poursuivre la formation, à la condition qu'il n'ait pas plus de 3 branches
-de maturité inférieures à 4,0. Si l'apprenti a plus de 3 branches de maturité
-inférieures à 4,0, il est exclu de la formation en école des métiers du commerce.
-2
+<sup>2</sup> Seuls peuvent demander leur admission à la procédure de qualification avec examen final relative à la formation professionnelle initiale les apprentis qui, de plus, sont au bénéfice d'un contrat de stage exécuté conformément aux dispositions du présent règlement et aux directives du département.
 
-L'apprenti qui répète l'année dans les conditions prévues à l'alinéa 2 est
-considéré en promotion provisoire. Un nouvel échec annuel provoque l'exclusion de la formation.
-3
+###### Art. 21 Supervision des examens
 
-S'il ne remplit pas une seconde fois, durant le cursus scolaire, les conditions de promotion, il est exclu de la formation en école des métiers du commerce.
-4
+<sup>1</sup> Les examens ont lieu sous l'autorité du département en application de l'ordonnance concernant la loi d'application de la loi fédérale sur la formation professionnelle (OLALFPr).
 
-Toutes les années de la formation font l'objet d'un bulletin de notes. S'il
-n'est pas possible d'établir valablement un bulletin de notes annuel, la formation ne peut être poursuivie. Sont réservés les cas particuliers, notamment pour des raisons médicales attestées, qui sont traités par le SE.
-5
+<sup>2</sup> Les experts sont nommés par le département.
 
-8
+<sup>3</sup> Pour la partie "travail pratique" de l'examen final CFC, les associations professionnelles intéressées peuvent proposer des experts.
 
-413.106
-Art. 18
+###### Art. 22 Organisation des examens
 
-Branches comptant pour la promotion semestrielle, respectivement annuelle pour les sportifs et artistes (SAF)
+<sup>1</sup> Les examens se déroulent selon les modalités prévues par la réglementation fédérale relative à la formation professionnelle initiale d'employé de commerce et à la maturité professionnelle. Les dispositions figurant au chapitre 5 de l'OOMP sont applicables pour l’examen de maturité professionnelle. \*
 
-Seules les branches suivantes sont prises en compte lors de la promotion
-semestrielle, respectivement annuelle pour les sportifs et artistes (SAF),
-conformément à la grille-horaire en vigueur:
-1
+<sup>2</sup> L'organisation des examens de la partie scolaire incombe à la direction de chaque école, celle-ci endossant ou déléguant au responsable de la filière le rôle de chef-expert, sous le contrôle du SE. \*
 
-a)
+<sup>3</sup> L'organisation des parties de la procédure de qualification CFC liée à la pratique professionnelle en entreprise incombe aux associations professionnelles concernées, en collaboration avec la direction de chaque école et sous le contrôle du département.
 
-b)
+<sup>4</sup> Si des circonstances le justifient, le département peut, sur proposition de la direction de l'école, organiser une session extraordinaire.
 
-c)
+###### Art. 23 Conditions de réussite de la partie MP de la formation
 
-domaine fondamental:
-1.
-première langue nationale (français/allemand),
-2.
-deuxième langue nationale (français/allemand),
-3.
-anglais,
-4.
-mathématiques;
-domaine spécifique:
-1.
-finances et comptabilité,
-2.
-économie et droit;
-domaine complémentaire:
-1.
-histoire et institutions politiques,
-2.
-technique et environnement.
+<sup>1</sup> Le calcul des notes finales des branches MP est fixé par l'article 23 OMPr. \*
 
-5 Procédure de qualification
-Art. 19
+<sup>2</sup> La procédure de qualification de la partie MP est réussie lorsque les conditions cumulatives suivantes sont réunies par les notes finales:
 
-Sessions d'examens
+- a) \* la note globale, moyenne prenant en compte les notes finales des branches des trois domaines (fondamental, spécifique et complémentaire) mentionnés à l'article 18 du présent règlement ainsi que la note finale du travail interdisciplinaire, incluant le travail interdisciplinaire dans les branches de formation (TIB) et le TIP, est égale ou supérieure à 4,0;
+- b) deux notes finales au maximum sont inférieures à 4,0;
+- c) la somme des écarts entre les notes finales de branches insuffisantes et la note de 4,0 est inférieure ou égale à 2.
 
-Les examens finaux de maturité professionnelle ont lieu à l'issue de la dernière année de formation en école, avant le stage. Le TIP est rédigé durant
-l'année de stage. Les examens sont préparés à l'échelle cantonale et sont
-validés par le SE; ils doivent être identiques au sein d'une même région linguistique.
-1
+###### Art. 24 Conditions de réussite de la partie CFC de la formation
 
-La procédure de qualification avec examen final relative à la formation professionnelle initiale a lieu vers la fin de l'année scolaire durant laquelle se
-termine le stage. Les examens sont rédigés et organisés au niveau national.
-2
+<sup>1</sup> Le contenu de la procédure de qualification de la partie CFC est décrit dans l'article 23 de l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce / employé de commerce.
 
-Art. 20
+<sup>2</sup> Le calcul des notes et les conditions de réussite de la procédure de qualification avec examen final du CFC sont déterminés dans l'article 24 de l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce / employé de commerce.
 
-Conditions d'admission
+<sup>3</sup> Le choix de ne pas suivre l’enseignement pendant deux semestres en vue de se présenter une nouvelle fois à l'examen final de la MP ne correspond pas à un abandon de la MP. Les conditions de l'article 24 alinéa 4 de l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce / employé de commerce ainsi que celles de l'article 9 alinéa 5 du présent règlement demeurent donc applicables dans une telle situation. \*
 
-Seuls peuvent demander leur admission aux examens finaux de la MP les
-apprentis qui ont suivi la formation conformément au présent règlement et
-aux bases légales dont ce dernier dépend.
-1
+###### Art. 25 Absences à la session d'examen \*
 
-9
+<sup>1</sup> Le candidat qui se retire en cours de session, ou qui ne s’y présente pas, a échoué. \*
 
-413.106
-Seuls peuvent demander leur admission à la procédure de qualification
-avec examen final relative à la formation professionnelle initiale les apprentis
-qui, de plus, sont au bénéfice d'un contrat de stage exécuté conformément
-aux dispositions du présent règlement et aux directives du département.
-2
+<sup>2</sup> Seuls les certificats médicaux déposés avant la session ou, au plus tard, le lendemain de l'examen peuvent être pris en considération. \*
 
-Art. 21
+<sup>3</sup> Sont réservés les cas particuliers et de force majeure admis par le département. \*
 
-Supervision des examens
+###### Art. 26 \* …
 
-Les examens ont lieu sous l'autorité du département en application de l'ordonnance concernant la loi d'application de la loi fédérale sur la formation
-professionnelle (OLALFPr).
-1
+###### Art. 27 Répétition au terme de l'examen de maturité professionnelle \*
 
-2
+<sup>1</sup> L'apprenti qui a échoué à l'examen de maturité professionnelle ne peut se représenter qu'une seule fois selon l'une des alternatives suivantes: \*
 
-Les experts sont nommés par le département.
+- a) \* l'apprenti suit l'enseignement pendant deux semestres dans les branches de maturité professionnelle dont la note finale était insuffisante et ses nouvelles notes sont prises en compte conformément à l'article 25 alinéas 3 et 5 OMPr, ou
+- b) \* l'apprenti choisit de ne pas suivre les cours et de ne se présenter, lors de la prochaine session, qu'aux examens finaux des branches de maturité professionnelle dont la note finale était insuffisante.
+- c) \* …
 
-Pour la partie "travail pratique" de l'examen final CFC, les associations professionnelles intéressées peuvent proposer des experts.
-3
+<sup>1<sup>bis</sup></sup> La répétition de l'examen de maturité professionnelle a lieu au terme de l'année scolaire suivante; un report éventuel à une autre session peut, dans le cas de situations particulières, être autorisé par le SE. \*
 
-Art. 22
+<sup>1<sup>ter</sup></sup> Les notes de branche suffisantes obtenues lors de la première session restent acquises. \*
 
-Organisation des examens
+<sup>2</sup> … \*
 
-Les examens se déroulent selon les modalités prévues par la réglementation fédérale relative à la formation professionnelle initiale d'employé de
-commerce et à la maturité professionnelle.
-1
+<sup>3</sup> … \*
 
-L'organisation des examens de la partie scolaire incombe à la direction de
-chaque école sous le contrôle du SE.
-2
+<sup>4</sup> Le choix décrit à l'alinéa 1 lettre a du présent article nécessite, le cas échéant, l'annulation du contrat de stage évoqué à l'article 11 alinéa 3 du présent règlement; l'accord de l'entreprise formatrice est nécessaire. \*
 
-L'organisation des parties de la procédure de qualification CFC liée à la
-pratique professionnelle en entreprise incombe aux associations professionnelles concernées, en collaboration avec la direction de chaque école et
-sous le contrôle du département.
-3
+<sup>5</sup> En principe, le choix décrit à l'alinéa 1 lettre b du présent article est réservé aux apprentis qui sont au bénéfice d'un contrat de stage au sens de l'article 11 alinéa 3 du présent règlement. \*
 
-Si des circonstances le justifient, le département peut, sur proposition de la
-direction de l'école, organiser une session extraordinaire.
-4
+<sup>6</sup> Dans la situation où l'apprenti choisit de ne pas suivre les cours et de ne se présenter qu'aux examens finaux, les modalités de répétition figurant à l'article 25 alinéas 4 et 5 OMPr s'appliquent. \*
 
-Art. 23
+<sup>7</sup> Le choix de l'une des possibilités mentionnées à l'alinéa 1 lettres a et b du présent article fait l'objet d'une demande formelle écrite de l'apprenti et de ses représentants légaux auprès de la direction de l'école \*
 
-Conditions de réussite de la partie MP de la formation
+###### Art. 28 Répétition à l'issue de la procédure de qualification relative au CFC \*
 
-Le calcul des notes finales des branches MP est fixé par l'article 24 de l'ordonnance sur la maturité professionnelle fédérale (OMPr).
-1
+<sup>1</sup> La répétition de la procédure de qualification relative au CFC est réglée par l'article 25 de l’ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce / employé de commerce. La répétition de la procédure de qualification relative au CFC ne peut être effectuée plus de deux fois.
 
-La procédure de qualification de la partie MP est réussie lorsque les conditions cumulatives suivantes sont réunies par les notes finales:
-2
+<sup>2</sup> … \*
 
-a)
+###### Art. 29 Fraude
 
-10
+<sup>1</sup> L'utilisation de moyens auxiliaires non autorisés ou toute fraude entraînant l'intervention du surveillant ou de l'expert est passible de sanctions. Tant que la sanction n'est pas prononcée par le SE, le candidat poursuit l'examen. \*
 
-la note globale, moyenne prenant en compte les notes finales des
-branches des trois domaines (fondamental, spécifique et complémentaire) prévus à l'article 18 du présent règlement ainsi que la note finale
-du travail interdisciplinaire, incluant le travail interdisciplinaire dans les
-branches de formation (TIB) et le TIP, est égale ou supérieure à 4,0;
+<sup>2</sup> Dans tous les cas de fraude, le surveillant ou l'expert adresse un rapport écrit à la direction de l'établissement. Celle-ci transmet immédiatement le rapport accompagné de son préavis de sanction au SE. Ce dernier fixe la sanction qui peut notamment être l’attribution de la note 1 à l’examen concerné ou l'exclusion de la session d'examens. \*
 
-413.106
-b)
-c)
+<sup>3</sup> Les dispositions du présent article et la liste des moyens auxiliaires autorisés sont expressément communiquées aux candidats avant la session.
 
-deux notes finales au maximum sont inférieures à 4,0;
-la somme des écarts entre les notes finales de branches insuffisantes
-et la note de 4,0 est inférieure ou égale à 2.
+###### Art. 30 Présence de tiers
 
-Art. 24
+<sup>1</sup> Les examens ne sont pas publics.
 
-Conditions de réussite de la partie CFC de la formation
+<sup>2</sup> Sont admis à assister aux examens uniquement les surveillants, les enseignants, les experts, les directions des écoles des métiers du commerce, les délégués du département et du SEFRI.
 
-Le contenu de la procédure de qualification de la partie CFC est décrit
-dans l'article 23 de l'ordonnance du SEFRI sur la formation professionnelle
-initiale d'employée de commerce / employé de commerce.
-1
+###### Art. 31 Obtention du CFC et de la MP Economie et services, type économie
 
-Le calcul des notes et les conditions de réussite de la procédure de qualifi cation avec examen final du CFC sont déterminés dans l'article 24 de l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de
-commerce / employé de commerce.
-2
+<sup>1</sup> Le CFC d'employé de commerce est accordé au candidat qui répond aux conditions prévues par l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC).
 
-Art. 25
+<sup>2</sup> Le certificat fédéral de maturité professionnelle Economie et services, type économie, est accordé au candidat qui a obtenu son CFC d'employé de commerce et qui, de plus, répond aux conditions prévues par l'OMPr. \*
 
-Abandon avant ou pendant la session d'examens
+# 6 Voies de droit \*
 
-Le candidat qui se retire avant ou en cours de session a échoué, sont réservés les cas de force majeure admis par le département.
-1
+###### Art. 32 Réclamations et recours \*
 
-Seuls les certificats médicaux déposés au plus tard avant la session ou
-l'examen peuvent être pris en considération, sous réserve des conditions
-restrictives admises par la jurisprudence fédérale en la matière.
-2
+<sup>1</sup> Les décisions de l'école concernant les notes semestrielles, reprises pour l'examen de maturité professionnelle, sont susceptibles de réclamation auprès de la direction d'école dans les 30 jours dès la remise du bulletin. \*
 
-Art. 26
+<sup>2</sup> La décision sur réclamation peut faire l’objet d’un recours dans un délai de 30 jours suivant sa notification auprès du département. \*
 
-Communication des résultats
+<sup>3</sup> Les autres décisions découlant de l’application du présent règlement sont susceptibles de recours auprès du département dans un délai de 30 jours dès leur notification. \*
 
-En raison des conditions énoncées à l'article 11 alinéa 2 les directions des
-écoles des métiers du commerce sont autorisées à communiquer les résultats des examens finaux de la MP aux apprentis ou à leur représentant légal
-au terme de la partie scolaire de la formation.
-1
+<sup>4</sup> La loi sur la procédure et la juridiction administratives (LPJA) règle la procédure. \*
 
-En cas d'échec aux examens finaux, la direction de l'école communique au
-candidat concerné les conditions exactes dans lesquelles la répétition peut
-avoir lieu.
-2
+# 7 Disposition transitoire
 
-11
+###### Art. 33 Disposition transitoire
 
-413.106
-Art. 27
+<sup>1</sup> Les apprentis ayant débuté la formation jusqu'en août 2022 l'achèvent conformément au règlement de l'école des métiers du commerce du 19 août 2015, mais au plus tard le 31 décembre 2028.
 
-Répétition au terme des examens finaux de la maturité professionnelle
+# T1-1 Disposition transitoire de la modification du 1<sup>er</sup> avril 2026 \*
 
-L'apprenti qui, au terme de la partie scolaire, est en situation d'échec aux
-examens finaux de la maturité professionnelle, sans tenir compte, à ce
-stade, du TIP, ne peut se représenter qu'une seule fois selon l'une des alternatives suivantes:
-1
+###### Art. T1-1 \*
 
-a)
+<sup>1</sup> Les apprentis des classes ayant débuté la formation dès août 2023 et jusqu'en août 2025 l'achèvent conformément au règlement de l'école des métiers du commerce du 19 avril 2023, mais au plus tard le 31 décembre 2031.
 
-b)
+<sup>2</sup> Ils peuvent toutefois demander que les dispositions figurant aux articles 11 alinéa 2<sup>bis</sup> et 27 du présent règlement leur soient appliquées par analogie.
 
-c)
+<sup>3</sup> En cas d’interruption de la formation, l’élève est soumis au droit en vigueur au moment de la reprise.
 
-l'apprenti refait la dernière année de formation scolaire en suivant tous
-les cours et en refaisant tous les examens. Dans ce cas, seules les
-nouvelles notes d'école et d'examen sont prises en compte;
-l'apprenti refait la dernière année de formation scolaire en ne suivant
-que les branches dans lesquelles il était en échec. Dans ce cas, les
-notes de branches réussies sont conservées et, dans les branches refaites, seules les nouvelles notes d'école et d'examen sont prises en
-compte, ou
-l'apprenti choisit de ne pas suivre les cours et de ne se présenter
-qu'aux examens finaux lors de la prochaine session.
+RCV RO/AGS 2023-047
 
-Dans la situation où l'apprenti choisit de ne pas suivre les cours et de ne se
-présenter qu'aux examens finaux, les modalités de répétition figurant dans
-l'ordonnance sur la maturité professionnelle fédérale s'appliquent.
-2
+# Tableau des modifications par date de décision
 
-Le choix de l'une ou l'autre des possibilités mentionnées à l'alinéa 1 lettres
-a, b et c du présent article fait l'objet d'une demande formelle écrite de l'ap prenti et de ses représentants légaux auprès de la direction de l'école.
-3
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 19.04.2023 | 01.08.2023 | Acte législatif | première version | RO/AGS 2023-047 |
+| 01.04.2026 | 01.08.2026 | Préambule | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 2 al. 1 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 6 | titre modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 6 al. 2 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 6 al. 3 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 6 al. 4 | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 7 al. 2 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 8 al. 3, a) | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 8 al. 3, b) | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 9 al. 4 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 al. 1 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 al. 1<sup>bis</sup> | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 al. 2 | abrogé | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 al. 2<sup>bis</sup> | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 al. 3 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 al. 4 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 11 al. 4<sup>bis</sup> | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 12 al. 1 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 12 al. 2 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 14 al. 1 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 14 al. 2 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 15 | titre modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 15 al. 1 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16 al. 1, b) | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16 al. 2 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16 al. 3 | abrogé | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16 al. 4 | abrogé | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16 al. 5 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16 al. 6 | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 16a | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 | titre modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 al. 1 | abrogé | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 al. 1<sup>bis</sup> | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 al. 1<sup>ter</sup> | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 al. 2 | abrogé | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 al. 3 | abrogé | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 al. 4 | abrogé | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 17 al. 5 | abrogé | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 18 | titre modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 18 al. 1 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 19 | titre modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 19 al. 1 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 19 al. 1<sup>bis</sup> | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 19 al. 1<sup>ter</sup> | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 22 al. 1 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 22 al. 2 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 23 al. 1 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 23 al. 2, a) | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 24 al. 3 | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 25 | titre modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 25 al. 1 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 25 al. 2 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 25 al. 3 | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 26 | abrogé | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 | titre modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 al. 1 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 al. 1, a) | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 al. 1, b) | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 al. 1, c) | abrogé | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 al. 1<sup>bis</sup> | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 al. 1<sup>ter</sup> | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 al. 2 | abrogé | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 al. 3 | abrogé | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 al. 4 | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 al. 5 | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 al. 6 | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 27 al. 7 | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 28 | titre modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 28 al. 2 | abrogé | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 29 al. 1 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 29 al. 2 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 31 al. 2 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Titre 6 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 32 | titre modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 32 al. 1 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 32 al. 2 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 32 al. 3 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. 32 al. 4 | modifié | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Titre T1-1 | introduit | RO/AGS 2026-043 |
+| 01.04.2026 | 01.08.2026 | Art. T1-1 | introduit | RO/AGS 2026-043 |
 
-Art. 28
+# Tableau des modifications par disposition
 
-Répétition à l'issue des procédures de qualification
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 19.04.2023 | 01.08.2023 | première version | RO/AGS 2023-047 |
+| Préambule | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 2 al. 1 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 6 | 01.04.2026 | 01.08.2026 | titre modifié | RO/AGS 2026-043 |
+| Art. 6 al. 2 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 6 al. 3 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 6 al. 4 | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 7 al. 2 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 8 al. 3, a) | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 8 al. 3, b) | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 9 al. 4 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 11 al. 1 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 11 al. 1<sup>bis</sup> | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 11 al. 2 | 01.04.2026 | 01.08.2026 | abrogé | RO/AGS 2026-043 |
+| Art. 11 al. 2<sup>bis</sup> | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 11 al. 3 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 11 al. 4 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 11 al. 4<sup>bis</sup> | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 12 al. 1 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 12 al. 2 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 14 al. 1 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 14 al. 2 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 15 | 01.04.2026 | 01.08.2026 | titre modifié | RO/AGS 2026-043 |
+| Art. 15 al. 1 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 16 al. 1, b) | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 16 al. 2 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 16 al. 3 | 01.04.2026 | 01.08.2026 | abrogé | RO/AGS 2026-043 |
+| Art. 16 al. 4 | 01.04.2026 | 01.08.2026 | abrogé | RO/AGS 2026-043 |
+| Art. 16 al. 5 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 16 al. 6 | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 16a | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 17 | 01.04.2026 | 01.08.2026 | titre modifié | RO/AGS 2026-043 |
+| Art. 17 al. 1 | 01.04.2026 | 01.08.2026 | abrogé | RO/AGS 2026-043 |
+| Art. 17 al. 1<sup>bis</sup> | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 17 al. 1<sup>ter</sup> | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 17 al. 2 | 01.04.2026 | 01.08.2026 | abrogé | RO/AGS 2026-043 |
+| Art. 17 al. 3 | 01.04.2026 | 01.08.2026 | abrogé | RO/AGS 2026-043 |
+| Art. 17 al. 4 | 01.04.2026 | 01.08.2026 | abrogé | RO/AGS 2026-043 |
+| Art. 17 al. 5 | 01.04.2026 | 01.08.2026 | abrogé | RO/AGS 2026-043 |
+| Art. 18 | 01.04.2026 | 01.08.2026 | titre modifié | RO/AGS 2026-043 |
+| Art. 18 al. 1 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 19 | 01.04.2026 | 01.08.2026 | titre modifié | RO/AGS 2026-043 |
+| Art. 19 al. 1 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 19 al. 1<sup>bis</sup> | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 19 al. 1<sup>ter</sup> | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 22 al. 1 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 22 al. 2 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 23 al. 1 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 23 al. 2, a) | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 24 al. 3 | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 25 | 01.04.2026 | 01.08.2026 | titre modifié | RO/AGS 2026-043 |
+| Art. 25 al. 1 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 25 al. 2 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 25 al. 3 | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 26 | 01.04.2026 | 01.08.2026 | abrogé | RO/AGS 2026-043 |
+| Art. 27 | 01.04.2026 | 01.08.2026 | titre modifié | RO/AGS 2026-043 |
+| Art. 27 al. 1 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 27 al. 1, a) | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 27 al. 1, b) | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 27 al. 1, c) | 01.04.2026 | 01.08.2026 | abrogé | RO/AGS 2026-043 |
+| Art. 27 al. 1<sup>bis</sup> | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 27 al. 1<sup>ter</sup> | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 27 al. 2 | 01.04.2026 | 01.08.2026 | abrogé | RO/AGS 2026-043 |
+| Art. 27 al. 3 | 01.04.2026 | 01.08.2026 | abrogé | RO/AGS 2026-043 |
+| Art. 27 al. 4 | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 27 al. 5 | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 27 al. 6 | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 27 al. 7 | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. 28 | 01.04.2026 | 01.08.2026 | titre modifié | RO/AGS 2026-043 |
+| Art. 28 al. 2 | 01.04.2026 | 01.08.2026 | abrogé | RO/AGS 2026-043 |
+| Art. 29 al. 1 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 29 al. 2 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 31 al. 2 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Titre 6 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 32 | 01.04.2026 | 01.08.2026 | titre modifié | RO/AGS 2026-043 |
+| Art. 32 al. 1 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 32 al. 2 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 32 al. 3 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Art. 32 al. 4 | 01.04.2026 | 01.08.2026 | modifié | RO/AGS 2026-043 |
+| Titre T1-1 | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
+| Art. T1-1 | 01.04.2026 | 01.08.2026 | introduit | RO/AGS 2026-043 |
 
-La répétition de la procédure de qualification relative au CFC est réglée par
-l'article 25 de l’ordonnance du SEFRI sur la formation professionnelle initiale
-d'employée de commerce / employé de commerce. La répétition de la procédure de qualification relative au CFC ne peut être effectuée plus de deux
-fois.
-1
-
-Si la note attribuée au TIP conduit l'apprenti à un échec pour la maturité
-professionnelle, les modalités de répétition figurant dans l'ordonnance sur la
-maturité professionnelle fédérale s'appliquent.
-2
-
-Art. 29
-
-Fraude
-
-L'utilisation de moyens auxiliaires non autorisés ou toute fraude entraînant
-l'intervention du surveillant ou de l'expert est passible de sanctions. Tant que
-la sanction n'est pas prononcée par le département, le candidat poursuit
-l'examen.
-1
-
-12
-
-413.106
-Dans tous les cas de fraude, le surveillant ou l'expert adresse un rapport
-écrit à la direction de l'établissement. Celle-ci transmet immédiatement le
-rapport accompagné de son préavis de sanction au département. Ce dernier
-fixe la sanction qui peut aller jusqu'à l'exclusion de la session d'examens.
-2
-
-Les dispositions du présent article et la liste des moyens auxiliaires autorisés sont expressément communiquées aux candidats avant la session.
-3
-
-Art. 30
-1
-
-Présence de tiers
-
-Les examens ne sont pas publics.
-
-Sont admis à assister aux examens uniquement les surveillants, les enseignants, les experts, les directions des écoles des métiers du commerce, les
-délégués du département et du SEFRI.
-2
-
-Art. 31
-
-Obtention du CFC et de la MP Economie et services, type économie
-
-Le CFC d'employé de commerce est accordé au candidat qui répond aux
-conditions prévues par l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat
-fédéral de capacité (CFC).
-1
-
-Le certificat fédéral de maturité professionnelle Economie et services, type
-économie, est accordé au candidat qui a obtenu son CFC d'employé de
-commerce et qui, de plus, répond aux conditions prévues par l'ordonnance
-sur la maturité professionnelle fédérale (OMPr).
-2
-
-6 Procédure de recours
-Art. 32
-
-Recours
-
-Conformément à l'article 17 de l'ordonnance cantonale sur l'organisation
-de la maturité professionnelle, les décisions de l'école concernant les notes
-semestrielles, reprises pour l'examen de maturité professionnelle, sont susceptibles de recours auprès du département dans les 30 jours dès la remise
-du bulletin.
-1
-
-La décision du Chef de département est définitive au sens de l'article 74
-LALFPr. En cas de seule violation des droits constitutionnels au sens de l'article 116 de la loi sur le Tribunal fédéral (LTF), le recours devant le Tribunal
-cantonal est toutefois ouvert.
-2
-
-13
-
-413.106
-Les décisions du département concernant l'obtention de la maturité professionnelle peuvent faire l'objet d'un recours auprès du Conseil d'Etat dans les
-30 jours dès leur notification.
-3
-
-La procédure de recours est régie par la loi sur la procédure et la juridiction
-administrative (LPJA).
-4
-
-7 Disposition transitoire
-Art. 33
-
-Disposition transitoire
-
-Les apprentis ayant débuté la formation jusqu'en août 2022 l'achèvent
-conformément au règlement de l'école des métiers du commerce du 19 août
-2015, mais au plus tard le 31 décembre 2028.
-1
-
-14
-
-413.106
-
-Tableau des modifications par date de décision
-Adoption
-19.04.2023
-
-Entrée en vigueur
-01.08.2023
-
-Elément
-Acte législatif
-
-Modification
-première version
-
-Source publication
-RO/AGS 2023-047
-
-15
-
-413.106
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-
-16
-
-Adoption
-19.04.2023
-
-Entrée en vigueur
-01.08.2023
-
-Modification
-première version
-
-Source publication
-RO/AGS 2023-047
+[^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction, concerne indifféremment l'homme ou la femme.
