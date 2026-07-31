@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/3827/show_as_json"
+version: "2026-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/3828/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung
 
-vom 12.12.1995 (Stand 01.01.2026)
+vom 12.12.1995 (Stand 01.08.2026)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -115,7 +115,10 @@ als Verordnung:[^2]
 
 ###### Art. 11\* Ermittlung der Anspruchsberechtigten
 
-<sup>1</sup> Die Sozialversicherungsanstalt ermittelt im Januar des Bezugsjahres zusammen mit den Steuerbehörden die voraussichtlich anspruchsberechtigten Personen.\*
+<sup>1</sup> Die Sozialversicherungsanstalt ermittelt zusammen mit den Steuerbehörden:\*
+
+- a)\* bis spätestens 10. September des Jahres vor dem Bezugsjahr die voraussichtlich anspruchsberechtigten, ordentlich besteuerten Personen mit einem Anspruch auf Prämienverbilligung im Jahr vor dem Bezugsjahr. Als Basis gelten die Eckwerte nach Art. 19 dieses Erlasses für das Jahr vor dem Bezugsjahr;
+- b)\* bis spätestens 10. Januar des Bezugsjahres die weiteren, voraussichtlich anspruchsberechtigten Personen. Als Basis gelten die Eckwerte nach Art. 19 dieses Erlasses für das Bezugsjahr.
 
 <sup>2</sup> Ausgenommen sind Personen nach Art. 22 Abs. 2 dieser Verordnung.
 
@@ -261,7 +264,12 @@ als Verordnung:[^2]
 
 ###### Art. 22\* Anmeldeformular\*
 
-<sup>1</sup> Die Sozialversicherungsanstalt stellt der voraussichtlich anspruchsberechtigten Person, die am 1. Januar des Jahres der Prämienverbilligung ihren zivilrechtlichen Wohnsitz oder eine fremdenpolizeiliche Bewilligung zum Jahresaufenthalt (Ausweis B) im Kanton hat, bis spätestens 10. Januar einen Zugang zu einem vorausgefüllten elektronischen Anmeldeformular zu.\*
+<sup>1</sup> Die Sozialversicherungsanstalt stellt einen Zugang zu einem vorausgefüllten elektronischen Anmeldeformular zu:\*
+
+- a)\* Personen nach Art. 11 Abs. 1 Bst. a dieses Erlasses bis spätestens 10. September des Jahres vor dem Bezugsjahr;
+- b)\* Personen nach Art. 11 Abs. 1 Bst. b dieses Erlasses bis spätestens 10. Januar des Bezugsjahres.
+
+<sup>1<sup>bis</sup></sup> Der Zugang zu einem vorausgefüllten Anmeldeformular begründet keinen Anspruch der voraussichtlich anspruchsberechtigten Person auf Prämienverbilligung.\*
 
 <sup>2</sup> Keinen Zugang zu einem vorausgefüllten elektronischen Anmeldeformular erhalten versicherungspflichtige Personen mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich, erwerbstätige vorläufig aufgenommene Ausländerinnen und Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), erwerbstätige Schutzbedürftige (Ausweis S), Kurzaufenthalterinnen und Kurzaufenthalter (Ausweis L) mit einer bewilligten ununterbrochenen Aufenthaltsdauer von wenigstens drei Monaten und Personen, die nach Art. 177 des Steuergesetzes vom 9. April 1998[^24] nach Ermessen veranlagt werden sowie Personen mit Einkommen und Vermögen Null.\*
 
@@ -534,6 +542,9 @@ nGS 31–8
 | Art. 10<sup>bis</sup> | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 11 | geändert | 43–10 | 11.12.2007 | *keine Angabe* |
 | Art. 11, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 11, Abs. 1 | geändert | 2025-056 | 11.11.2025 | 01.08.2026 |
+| Art. 11, Abs. 1, a) | eingefügt | 2025-056 | 11.11.2025 | 01.08.2026 |
+| Art. 11, Abs. 1, b) | eingefügt | 2025-056 | 11.11.2025 | 01.08.2026 |
 | Art. 11, Abs. 3 | eingefügt | 2025-019 | 13.05.2025 | 01.07.2025 |
 | Art. 12 | geändert | 46-6 | 07.12.2010 | *keine Angabe* |
 | Art. 12 | Artikeltitel geändert | 2015-083 | 11.08.2015 | 01.01.2016 |
@@ -622,6 +633,10 @@ nGS 31–8
 | Art. 22, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 22, Abs. 1 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 22, Abs. 1 | geändert | 2024-034 | 10.09.2024 | 01.07.2025 |
+| Art. 22, Abs. 1 | geändert | 2025-056 | 11.11.2025 | 01.08.2026 |
+| Art. 22, Abs. 1, a) | eingefügt | 2025-056 | 11.11.2025 | 01.08.2026 |
+| Art. 22, Abs. 1, b) | eingefügt | 2025-056 | 11.11.2025 | 01.08.2026 |
+| Art. 22, Abs. 1<sup>bis</sup> | eingefügt | 2025-056 | 11.11.2025 | 01.08.2026 |
 | Art. 22, Abs. 2 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 22, Abs. 2 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 22, Abs. 2 | geändert | 2015-083 | 11.08.2015 | 01.01.2016 |
@@ -914,6 +929,13 @@ nGS 31–8
 | 13.05.2025 | 01.01.2026 | Art. 23 | aufgehoben | 2025-019 |
 | 13.05.2025 | 01.01.2026 | Art. 24<sup>bis</sup> | aufgehoben | 2025-019 |
 | 13.05.2025 | 01.01.2026 | Art. 51 | eingefügt | 2025-019 |
+| 11.11.2025 | 01.08.2026 | Art. 11, Abs. 1 | geändert | 2025-056 |
+| 11.11.2025 | 01.08.2026 | Art. 11, Abs. 1, a) | eingefügt | 2025-056 |
+| 11.11.2025 | 01.08.2026 | Art. 11, Abs. 1, b) | eingefügt | 2025-056 |
+| 11.11.2025 | 01.08.2026 | Art. 22, Abs. 1 | geändert | 2025-056 |
+| 11.11.2025 | 01.08.2026 | Art. 22, Abs. 1, a) | eingefügt | 2025-056 |
+| 11.11.2025 | 01.08.2026 | Art. 22, Abs. 1, b) | eingefügt | 2025-056 |
+| 11.11.2025 | 01.08.2026 | Art. 22, Abs. 1<sup>bis</sup> | eingefügt | 2025-056 |
 | 11.11.2025 | 01.01.2026 | Art. 38<sup>sexies</sup>, Abs. 5 | geändert | 2025-056 |
 | 11.11.2025 | 01.01.2026 | Art. 38<sup>sexies</sup>, Abs. 6 | geändert | 2025-056 |
 | 11.11.2025 | 01.01.2026 | Art. 38<sup>septies</sup>, Abs. 1 | geändert | 2025-056 |
