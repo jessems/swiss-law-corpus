@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2021-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/3152/show_as_json"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/3955/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Delegation von Kompetenzen des Regierungsrats
 
 (Delegationsverordnung, DelV)
 
-Vom 10.04.2013 (Stand 01.07.2021)
+Vom 10.04.2013 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -54,10 +54,11 @@ beschliesst:
 - b) die Vertretung des Kantons in der Gesellschafterversammlung des Zentrums für Demokratie Aarau (ZDA), bezüglich der Abnahme der Jahresrechnung des ZDA im Einvernehmen mit dem Departement Finanzen und Ressourcen,
 - c) die Vertretung des Kantons im Hochschulrat der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH), bezüglich der Abnahme der Jahresrechnung der HfH im Einvernehmen mit dem Departement Finanzen und Ressourcen,
 - d) die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Schulverlag Plus AG,
-- d<sup>bis</sup>) \* die Vertretung des Kantons an der Genossenschafter-Versammlung der Swisslos Interkantonale Landeslotterie Genossenschaft
+- d<sup>bis</sup>) \* die Vertretung des Kantons an der Genossenschafter-Versammlung der Swisslos Interkantonale Landeslotterie Genossenschaft,
 - e) den Entscheid über die Ausleihe des Silberschatzes aus dem Römermuseum an Dritte unter Vorbehalt von § 33 Abs. 1 der Verordnung zum Kulturgesetz (VKG) vom 4. November 2009[^3] sowie den Entscheid über die Anfertigung von Repliken einzelner Teile des Silberschatzes zu Verkaufszwecken,
-- f) die Erteilung von Ausnahmebewilligungen gemäss § 22 Abs. 2 des Schulgesetzes vom 17. März 1981[^4],
+- f) \* …
 - g) \* …
+- h) \* die Bewilligung von Talentschulung und Spezialangeboten der Gemeinden gemäss den §§ 20 und 23 des Volksschulgesetzes (VSG) vom 23. September 2025[^4].
 
 ###### § 3 Zuständigkeit des Departements Finanzen und Ressourcen
 
@@ -263,6 +264,9 @@ Grünenfelder
 | 17.03.2021 | 30.04.2021 | § 16a | Titel geändert | 2021/04-06 |
 | 17.03.2021 | 30.04.2021 | § 16a Abs. 1 | geändert | 2021/04-06 |
 | 26.05.2021 | 01.07.2021 | § 10 Abs. 1, lit. a) | geändert | 2021/07-12 |
+| 18.02.2026 | 01.08.2026 | § 2 Abs. 1, lit. d<sup>bis</sup>) | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 2 Abs. 1, lit. f) | aufgehoben | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 2 Abs. 1, lit. h) | eingefügt | 2026/05-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -274,8 +278,11 @@ Grünenfelder
 | § 1 Abs. 1, lit. f) | 26.06.2019 | 01.04.2020 | aufgehoben | 2020/1-03 |
 | § 1 Abs. 1, lit. o) | 29.04.2015 | 01.07.2015 | geändert | 2015/3-12 |
 | § 2 Abs. 1, lit. d<sup>bis</sup>) | 11.11.2020 | 01.01.2019 | eingefügt | 2020/15-24 |
+| § 2 Abs. 1, lit. d<sup>bis</sup>) | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
+| § 2 Abs. 1, lit. f) | 18.02.2026 | 01.08.2026 | aufgehoben | 2026/05-05 |
 | § 2 Abs. 1, lit. g) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
 | § 2 Abs. 1, lit. g) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
+| § 2 Abs. 1, lit. h) | 18.02.2026 | 01.08.2026 | eingefügt | 2026/05-05 |
 | § 5 Abs. 1, lit. h) | 29.08.2018 | 01.11.2018 | geändert | 2018/6-06 |
 | § 5 Abs. 1, lit. j) | 15.01.2020 | 01.03.2020 | geändert | 2020/1-10 |
 | § 5 Abs. 1, lit. k) | 15.01.2020 | 01.03.2020 | eingefügt | 2020/1-10 |
@@ -311,7 +318,7 @@ Grünenfelder
 [^1]: SAR 153.100
 [^2]: SAR 271.200
 [^3]: SAR 495.211
-[^4]: SAR 401.100
+[^4]: SAR 421.100
 [^5]: SR 832.10
 [^6]: SAR 761.600
 [^7]: SAR 785.110
