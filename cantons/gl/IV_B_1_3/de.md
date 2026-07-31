@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/3/versions/2586/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/3/versions/2590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6994"
 format: "lexwork"
 ---
 
 IV B/1/3
 
-Gesetz über Schule und Bildung
+Gesetz über Schule und Bildung \*
 
-(Bildungsgesetz)
+(Bildungsgesetz, BiG)
 
-Vom 06.05.2001 (Stand 01.01.2026)
+Vom 06.05.2001 (Stand 01.08.2026)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -99,9 +99,9 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>1</sup> Der Besuch der öffentlichen Schulen, die Abgabe von Lehr- und Unterrichtsmitteln sowie des allgemeinen Schulmaterials ist für Kantonseinwohner unentgeltlich, soweit das Gesetz nichts anderes bestimmt.
 
-<sup>2</sup> Während der obligatorischen Schulzeit können die Schulträger für Arbeiten, welche mit hohen Materialkosten verbunden sind sowie für Exkursionen, Schulverlegungen, Schulreisen und Projekte von den Erziehungsberechtigten einen Beitrag verlangen. \*
+<sup>2</sup> Während der obligatorischen Schulzeit können die Schulträger für Exkursionen, Schulverlegungen, Schulreisen und Projekte von den Erziehungsberechtigten einen Beitrag verlangen. \*
 
-<sup>3</sup> Im Freiwilligen Schulischen Zusatzangebot sowie in der Sekundarstufe II haben die Lernenden bzw. die Erziehungsberechtigten für die Lehr- und Unterrichtsmittel, für das allgemeine Schulmaterial und für spezielles Material selber aufzukommen. An Fachexkursionen, Schulverlegungen und Projekten haben sich die Lernenden bzw. die Erziehungsberechtigten angemessen zu beteiligen; die zuständige Behörde legt die Einzelheiten fest. \*
+<sup>3</sup> Im Brückenangebot sowie in der Sekundarstufe II haben die Lernenden bzw. die Erziehungsberechtigten für die Lehr- und Unterrichtsmittel, für das allgemeine Schulmaterial und für spezielles Material selber aufzukommen. An Fachexkursionen, Schulverlegungen und Projekten haben sich die Lernenden bzw. die Erziehungsberechtigten angemessen zu beteiligen; die zuständige Behörde legt die Einzelheiten fest. \*
 
 <sup>4</sup> In Härtefällen kann die zuständige Behörde die Kosten gemäss den Absätzen 2 und 3 reduzieren oder erlassen. \*
 
@@ -116,8 +116,8 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
   -  Primarstufe
   -  Sekundarstufe I: Oberschule, Realschule, Sekundarschule, Unterstufe und erster Teil Mittelstufe Gymnasium
   -  Sonderschulen
-- b. Freiwilliges Schulisches Zusatzangebot (Brückenangebot)
-- c. Sekundarstufe II: Fachmittelschule, Zweiter Teil Mittel- und Oberstufe Gymnasium, Berufsfachschulen
+- b. \* Brückenangebot
+- c. \* Sekundarstufe II: Fachmittelschule, zweiter Teil Mittel- und Oberstufe Gymnasium, Berufsfachschulen
 
 <sup>2</sup> Jeder Schultyp kann in ein- oder mehrklassigen Abteilungen geführt werden. Ober-, Real- und Sekundarschule können mit Bewilligung des Departements organisatorisch eng verknüpft oder zu einem Schultyp im Sinne der kooperativen oder integrativen Schulstruktur verbunden werden.
 
@@ -198,19 +198,13 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 - c. die speziellen Anforderungen an die Lehrpersonen,
 - d. den Anteil der Erziehungsberechtigten an den Betreuungskosten.
 
-###### Art. 26 \* Freiwilliges Schulisches Zusatzangebot
-
-<sup>1</sup> Der Kanton führt zur Ergänzung der in der obligatorischen Schulzeit erworbenen Kenntnisse und Fähigkeiten ein Brückenangebot. Es richtet sich an Jugendliche mit individuellen Bildungsdefiziten, dient der Festigung der Berufsreife sowie der Integration und erleichtert damit den Einstieg in Erwerbsleben oder in eine Berufsausbildung. Der Kanton kann die Führung von Teilbereichen Dritten übertragen.
-
-<sup>2</sup> Der Landrat regelt das Weitere auf Stufe Verordnung[^3].
-
-###### Art. 27–31 \* …
+###### Art. 26–31 \* …
 
 ###### Art. 32 Kantonsschule
 
 <sup>1</sup> Zur Vermittlung einer umfassenden Allgemeinbildung und als Vorbereitung auf das Studium an einer Hochschule, Universität oder einer Fachhochschule führt der Kanton eine Kantonsschule. Die Kantonsschule ist unterteilt in eine Fachmittelschule und in ein Gymnasium.
 
-<sup>2</sup> Die Kantonsschule wird von der Schulleitung geführt und steht unter der Aufsicht des Kantonsschulrats. Der Landrat regelt die Grundzüge der Organisation sowie der Aufsicht. \*
+<sup>2</sup> Der Landrat regelt die Grundzüge der Organisation sowie der Aufsicht[^3]. \*
 
 <sup>3</sup> … \*
 
@@ -252,13 +246,13 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>1</sup> Kinder, die bis zum 31. Juli das vierte Altersjahr erfüllt haben, werden auf Beginn des folgenden Schuljahres schulpflichtig.
 
-<sup>2</sup> Die Schulkommission kann auf Gesuch der Erziehungsberechtigten im Einzelfall über den Beginn der Schulpflicht abweichend entscheiden. Das Weitere bestimmt die landrätliche Schulverordnung.
+<sup>2</sup> Die Hauptschulleitung kann auf Gesuch der Erziehungsberechtigten im Einzelfall über den Beginn der Schulpflicht abweichend entscheiden. Das Weitere bestimmt die Volksschulverordnung[^4]. \*
 
 ###### Art. 44 \* Dauer der Schulpflicht und des Schulbesuchsrechts
 
 <sup>1</sup> Die obligatorische Schulpflicht dauert elf Jahre. Das Schulbesuchsrecht dauert bis zum ordentlichen Abschluss der Sekundarstufe I, auch wenn die Lernenden damit mehr als elf Schuljahre absolvieren.
 
-<sup>2</sup> In begründeten Ausnahmefällen kann die Schulkommission auf schriftliches Gesuch der Erziehungsberechtigten Lernende nach dem Absolvieren von zehn Schuljahren aus der Schulpflicht entlassen.
+<sup>2</sup> In begründeten Ausnahmefällen kann die Hauptschulleitung auf schriftliches Gesuch der Erziehungsberechtigten Lernende nach dem Absolvieren von zehn Schuljahren aus der Schulpflicht entlassen. \*
 
 ###### Art. 45 Disziplinarmassnahmen gegenüber Lernenden
 
@@ -266,15 +260,17 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>2</sup> Disziplinarische Anordnungen im Rahmen des Unterrichtsbetriebes treffen die Lehrpersonen nach pflichtgemässem Ermessen. Weitergehende Massnahmen dürfen nur aufgrund eines kantonalen oder kommunalen Erlasses angeordnet werden und fallen unter Vorbehalt von Absatz 3 in die Zuständigkeit der Schulleitung. \*
 
-<sup>3</sup> Nach erfolgloser schriftlicher Verwarnung kann die Schulkommission Lernende vom Schulbesuch ausschliessen. Bei schweren Verfehlungen ist ein sofortiger Ausschluss möglich. \*
+<sup>3</sup> Nach erfolgloser schriftlicher Verwarnung durch die Schulleitung kann die Hauptschulleitung, bei kantonalen Schulen die Schulleitung, Lernende vom Schulbesuch definitiv ausschliessen. Bei schweren Verfehlungen ist ein sofortiger Ausschluss ohne vorgängige Verwarnung möglich. \*
 
-<sup>4</sup> Sind die ausgeschlossenen Lernenden noch schulpflichtig, sorgt die Schulkommission dafür, dass die Schulpflicht an einem geeigneten Ort erfüllt werden kann. Im letzten Jahr der Schulpflicht kann die Schulkommission statt dessen für die Vermittlung einer Arbeitsstelle besorgt sein, wenn dies den Interessen des oder der Lernenden besser entspricht. Die Schulkommission teilt ihre Entscheide dem Departement in jedem Fall mit; den zuständigen Stellen im Sozial-, Kindes- und Erwachsenenschutzwesen jeweils dann, wenn dies angezeigt erscheint. \*
+<sup>4</sup> Sind die ausgeschlossenen Lernenden noch schulpflichtig, sorgt die Hauptschulleitung dafür, dass die Schulpflicht an einem geeigneten Ort erfüllt werden kann. Im letzten Jahr der Schulpflicht kann die Hauptschulleitung statt dessen für die Vermittlung einer Arbeitsstelle besorgt sein, wenn dies den Interessen des oder der Lernenden besser entspricht. Die Hauptschulleitung teilt ihre Entscheide dem Departement in jedem Fall mit; den zuständigen Stellen im Sozial-, Kindes- und Erwachsenenschutzwesen jeweils dann, wenn dies angezeigt erscheint. Die Schulleitung einer kantonalen Schule meldet den Ausschluss aus ihrer Schule der zuständigen Hauptschulleitung. \*
+
+<sup>5</sup> Der Landrat kann die Disziplinarmassnahmen gegenüber Lernenden an kantonalen Schulen nach Abschluss der obligatorischen Schulpflicht, die schuldhaft zu Beanstandungen Anlass geben, abweichend regeln. \*
 
 ###### Art. 46 \* Schulort, Schultransport
 
 <sup>1</sup> Jedes Kind hat grundsätzlich die Schule der Gemeinde zu besuchen, in der es sich dauernd aufhält. Die Schulleitung bestimmt die Zuteilung zu den einzelnen Standorten.
 
-<sup>2</sup> Falls der Schulbetrieb dies zulässt, kann auf Gesuch der Erziehungsberechtigten die Schule an einem anderen Standort besucht werden. Umteilungen, welche für den Schulbesuch oder die Kinderbetreuung wesentliche Erleichterungen ergeben, gehen dabei vor. Für die Bewilligung des Schulbesuchs ausserhalb der Gemeinde ist die Schulkommission der Wohngemeinde zuständig, über die Aufnahme entscheidet die Schulkommission am Standort der Schule. Die Schulkommissionen einigen sich über die Entschädigung der aufnehmenden durch die abgebende Gemeinde.
+<sup>2</sup> Falls der Schulbetrieb dies zulässt, kann auf Gesuch der Erziehungsberechtigten die Schule an einem anderen Standort besucht werden. Umteilungen, welche für den Schulbesuch oder die Kinderbetreuung wesentliche Erleichterungen ergeben, gehen dabei vor. Für die Bewilligung des Schulbesuchs ausserhalb der Gemeinde ist die Hauptschulleitung der Wohngemeinde zuständig, über die Aufnahme entscheidet die Hauptschulleitung am Standort der Schule. Die Hauptschulleitungen einigen sich über die Entschädigung der aufnehmenden durch die abgebende Gemeinde. \*
 
 <sup>3</sup> Für Kinder, die infolge geografischer Wohnlage die Volksschule einer ausserkantonalen Gemeinde besuchen, trifft das Departement die notwendigen Vereinbarungen; die betroffenen Gemeinden sind anzuhören.
 
@@ -284,7 +280,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>1</sup> Die Lernenden werden ganzheitlich und nachvollziehbar beurteilt.
 
-<sup>2</sup> Der Regierungsrat erlässt Promotionsvorschriften[^4], welche namentlich Inhalt und Art der Beurteilung, deren schulische Folgen und deren Eröffnung regeln.
+<sup>2</sup> Der Regierungsrat erlässt Promotionsvorschriften[^5], welche namentlich Inhalt und Art der Beurteilung, deren schulische Folgen und deren Eröffnung regeln.
 
 ###### Art. 48 \* Förderangebot Sprachheilkindergarten
 
@@ -294,29 +290,29 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>1</sup> Zur Stützung und Förderung von Lernenden, die wegen teilweisen oder generellen Lern- und Leistungsschwierigkeiten vorübergehend oder dauernd die Lernziele der Volksschule nicht oder nur teilweise erfüllen, treffen die Gemeinden ambulante Fördermassnahmen (Schulische Heilpädagogik, Logopädie, Psychomotorik). Sie können Einführungs- und Kleinklassen führen.
 
-<sup>2</sup> Der Regierungsrat regelt das Weitere[^5].
+<sup>2</sup> Der Regierungsrat regelt das Weitere[^6].
 
 ###### Art. 50 Förderangebot für besonders begabte Lernende
 
 <sup>1</sup> Besonders begabte Kinder können durch vorzeitige Einschulung, durch Schaffung von fachbezogenen Leistungsgruppen innerhalb der Volksschule, durch das Überspringen einer Klasse oder durch den vorzeitigen Übertritt in höhere Stufen gefördert werden. Die übersprungenen Jahre werden der obligatorischen Schulpflicht (Art. 44) angerechnet.
 
-<sup>2</sup> Der Regierungsrat regelt das Weitere[^6]. \*
+<sup>2</sup> Der Regierungsrat regelt das Weitere[^7]. \*
 
 ###### Art. 51 \* Förderangebot für fremdsprachige Lernende
 
 <sup>1</sup> Die Gemeinden ermöglichen fremdsprachigen Kindern den erleichterten Eintritt in eine Klasse der Volksschule durch besondere Fördermassnahmen.
 
-<sup>2</sup> Der Regierungsrat regelt das Weitere[^7].
+<sup>2</sup> Der Regierungsrat regelt das Weitere[^8].
 
 ###### Art. 52 \* Gesundheitsförderung
 
-<sup>1</sup> Die Förderung der Gesundheit der Lernenden und die Überwachung durch den Schulmedizinischen und Schulzahnärztlichen Dienst richten sich nach dem Gesundheitsgesetz[^8].
+<sup>1</sup> Die Förderung der Gesundheit der Lernenden und die Überwachung durch den Schulmedizinischen und Schulzahnärztlichen Dienst richten sich nach dem Gesundheitsgesetz[^9].
 
 ###### Art. 53 \* Soziale Massnahmen
 
-<sup>1</sup> Erscheint ein Kind in seinem leiblichen oder geistig-seelischen Wohl gefährdet oder ist es verwahrlost, so sind die Schulorgane verpflichtet, die zu seinem Schutz notwendigen sozialen Vorkehrungen einzuleiten. Die Schulorgane arbeiten dabei mit den gemäss Sozialhilfegesetz[^9] zuständigen Stellen zusammen.
+<sup>1</sup> Erscheint ein Kind in seinem leiblichen oder geistig-seelischen Wohl gefährdet oder ist es verwahrlost, so sind die Schulorgane verpflichtet, die zu seinem Schutz notwendigen sozialen Vorkehrungen einzuleiten. Die Schulorgane arbeiten dabei mit den gemäss Sozialhilfegesetz[^10] zuständigen Stellen zusammen.
 
-<sup>2</sup> Falls dies im Interesse des Kindes angezeigt erscheint, muss die Schulkommission der KESB Meldung erstatten. \*
+<sup>2</sup> Falls dies im Interesse des Kindes angezeigt erscheint, muss die Hauptschulleitung der KESB Meldung erstatten. \*
 
 ###### Art. 54 \* Blockzeiten und Tagesstrukturen
 
@@ -352,7 +348,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>3</sup> Sie haben Einsicht in die Beurteilung ihres Kindes zu nehmen und das Zeugnis oder den Schulbericht zu unterzeichnen.
 
-<sup>4</sup> Sie haben nach Massgabe der anwendbaren Bestimmungen über das Absenzenwesen[^10] (Art. 93 Abs. 2) für voraussehbare Absenzen eine Bewilligung einzuholen und für anderweitiges Fernbleiben ihres Kindes vom Schulunterricht den Grund mitzuteilen.
+<sup>4</sup> Sie haben nach Massgabe der anwendbaren Bestimmungen über das Absenzenwesen[^11] (Art. 93 Abs. 2) für voraussehbare Absenzen eine Bewilligung einzuholen und für anderweitiges Fernbleiben ihres Kindes vom Schulunterricht den Grund mitzuteilen.
 
 <sup>5</sup> … \*
 
@@ -360,13 +356,13 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 ###### Art. 58 \* Lehrpersonen
 
-<sup>1</sup> Sofern das Gesetz nicht ausdrücklich etwas anderes bestimmt, sind unter dem Begriff Lehrpersonen alle Lehrkräfte der Volks- und Sonderschule zu verstehen. Für die Lehrpersonen des Freiwilligen Schulischen Zusatzangebotes, der Kantonsschule und der Berufsfachschulen gelten die Bestimmungen dieses Gesetzes, soweit nicht spezielle Vorschriften anwendbar sind.
+<sup>1</sup> Sofern das Gesetz nicht ausdrücklich etwas anderes bestimmt, sind unter dem Begriff Lehrpersonen alle Lehrpersonen der Volks- und Sonderschule zu verstehen. Für die Lehrpersonen des Brückenangebotes, der Kantonsschule und der Berufsfachschulen gelten die Bestimmungen dieses Gesetzes, soweit nicht spezielle Vorschriften anwendbar sind. \*
 
 <sup>2</sup> Personen, die an kantonalen Schulen Funktionen der Schulleitung ausüben, unterstehen bezüglich der Unvereinbarkeiten den Bestimmungen für die Kantonsangestellten. \*
 
 ###### Art. 58a \* Anwendbares Recht
 
-<sup>1</sup> Soweit die Bildungsgesetzgebung keine eigene Regelung enthält, gelten für die Rechtsstellung der Lehrpersonen die Bestimmungen der kantonalen Personalgesetzgebung sinngemäss.
+<sup>1</sup> Soweit die Bildungsgesetzgebung keine eigene Regelung enthält, gelten für die Rechtsstellung der Lehrpersonen die Bestimmungen der jeweiligen Anstellungsinstanz. \*
 
 ###### Art. 59 Rechte der Lehrpersonen
 
@@ -386,7 +382,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 ###### Art. 61 \* Berufsauftrag
 
-<sup>1</sup> Lehrpersonen leisten ihre Arbeit im Rahmen eines durch das Departement nach Anhörung der Gemeinden festgelegten und vom Regierungsrat genehmigten Berufsauftrages. Darin sind ihre Aufgaben, Rechte und Pflichten umschrieben, insbesondere Planung, Vorbereitung und Durchführung des Unterrichts, Beratung, Weiterbildung, Gesamtarbeitszeit sowie Mitwirkung an gemeinschaftlichen Aufgaben und an der Beurteilung gemäss Artikel 73.
+<sup>1</sup> Lehrpersonen leisten ihre Arbeit im Rahmen eines durch das Departement nach Anhörung der Gemeinden festgelegten und vom Regierungsrat genehmigten Berufsauftrages. Darin sind ihre Aufgaben, Rechte und Pflichten umschrieben, insbesondere Planung, Vorbereitung und Durchführung des Unterrichts, Beratung, Weiterbildung, Jahresarbeitszeit sowie Mitwirkung an gemeinschaftlichen Aufgaben und an der Beurteilung gemäss Artikel 73. \*
 
 ###### Art. 62 Zulassung zum Schuldienst
 
@@ -394,45 +390,41 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>2</sup> Die Besetzung von Lehrstellen mit nicht stufengemäss ausgebildeten Lehrpersonen bedarf der Bewilligung des Departements. Diese Anstellungen sind in der Regel zu befristen. \*
 
-<sup>3</sup> Vorbehalten bleiben allfällige Spezialbestimmungen in den Erlassen über das Freiwillige Schulische Zusatzangebot und über die Berufsschulen.
+<sup>3</sup> … \*
 
-###### Art. 63 Anstellung; Teilzeitpensen
+###### Art. 63 Anstellung der Lehrpersonen an kantonalen Schulen; Teilzeitpensen \*
 
 <sup>1</sup> Die Anstellung der Lehrpersonen ist öffentlich-rechtlich und grundsätzlich unbefristet. Befristete Anstellungen erfolgen, wo es Gesetz oder Verordnungen vorschreiben. Im Übrigen können befristete Anstellungen vorgenommen werden, wenn dafür ein besonderer Bedarf besteht.
 
-<sup>2</sup> … \*
-
-<sup>3</sup> Das Anstellungsverhältnis wird durch einen schriftlichen Vertrag begründet. \*
+<sup>2–3</sup> … \*
 
 ###### Art. 64 Anstellungsinstanzen
 
-<sup>1</sup> Die Lehrpersonen der Volksschule werden durch die Schulkommission auf Antrag der Schulleitung angestellt. \*
+<sup>1</sup> Die Lehrpersonen der Volksschule werden durch die Hauptschulleitung auf Antrag der Schulleitung angestellt. \*
 
 <sup>2</sup> Die Zuständigkeiten bei der Anstellung der Lehrpersonen kantonaler Schulen richten sich nach den betreffenden Spezialvorschriften.
 
-###### Art. 65 Ausschreibung
+###### Art. 65 \* …
 
-<sup>1</sup> Zu besetzende Stellen sind öffentlich auszuschreiben. \*
-
-<sup>2</sup> Die Schulträgerschaften regeln die Ausnahmen von der Ausschreibungspflicht. \*
-
-###### Art. 66 Kündigung
+###### Art. 66 Kündigung der Lehrpersonen an kantonalen Schulen \*
 
 <sup>1</sup> Das unbefristete Anstellungsverhältnis kann beidseitig gekündigt werden.
 
-<sup>2</sup> Kündigungen können nur auf Ende eines Semesters erfolgen. Sie sind schriftlich bis 31. März bzw. 31. Oktober mitzuteilen. Kündigungen seitens der Ausstellungsinstanz sind zu begründen. \*
+<sup>2</sup> Kündigungen können nur auf Ende eines Semesters erfolgen. Sie sind schriftlich bis 31. März bzw. 31. Oktober mitzuteilen. Kündigungen seitens der Anstellungsinstanz sind zu begründen. \*
 
-<sup>3</sup> Teilen Lehrpersonen ein Vollpensum, hat die Kündigung auf Ende eines Semesters bis 28. Februar bzw. bis 30. September zu erfolgen. Kündigt eine der beiden Lehrkräfte, so kann die Anstellungsinstanz das Dienstverhältnis der anderen Lehrkraft ebenfalls auflösen. Für diese Kündigungen gelten die Fristen gemäss Absatz 2.
+<sup>3</sup> Teilen Lehrpersonen ein Vollpensum, hat die Kündigung auf Ende eines Semesters bis 28. Februar bzw. bis 30. September zu erfolgen. Kündigt eine der beiden Lehrpersonen, so kann die Anstellungsinstanz das Dienstverhältnis der anderen Lehrperson ebenfalls auflösen. Für diese Kündigungen gelten die Fristen gemäss Absatz 2. \*
 
 ###### Art. 67–70 \* …
 
-###### Art. 71 \* Mutterschaftsurlaub
+###### Art. 71 \* Mutterschaftsurlaub der Lehrerinnen an kantonalen Schulen \*
 
 <sup>1</sup> Fallen bei einer Lehrerin die ganzen Sommerferien in die Zeit des Mutterschaftsurlaubs, sind damit nicht sechs, sondern vier Wochen des Urlaubs abgegolten. \*
 
 ###### Art. 72 \* Weiterbildung
 
 <sup>1</sup> Der Kanton sorgt für ein Grundangebot im Bereich der Weiterbildung der Volksschullehrpersonen.
+
+<sup>1a</sup> Lehrpersonen kantonaler Schulen haben nach langjähriger Berufstätigkeit Anspruch auf eine Intensivweiterbildung. Der Regierungsrat regelt das Weitere. \*
 
 <sup>2</sup> Das Departement regelt Art, Umfang und Finanzierung des Grundangebots.
 
@@ -448,25 +440,19 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 ###### Art. 74 \* Besoldungen
 
-<sup>1</sup> Der Landrat regelt die Besoldung der Lehrpersonen durch Verordnung[^11].
+<sup>1</sup> Der Landrat regelt die Besoldung der Lehrpersonen durch Verordnung[^12].
 
 <sup>2</sup> Über die individuelle Einreihung sowie über Besoldungsanpassungen entscheidet in der Volksschule die zuständige Gemeindebehörde, bei den weiteren Lehrpersonen die Anstellungsinstanz.
 
-###### Art. 75 Lohnfortzahlung
+###### Art. 75–76 \* …
 
-<sup>1–3</sup> … \*
+###### Art. 77 \* Mitspracherecht in der Bildungskommission \*
 
-<sup>4</sup> Die Gemeinden können bezüglich der Lohnfortzahlung für ihre Lehrpersonen abweichende Bestimmungen erlassen. \*
+<sup>1</sup> Eine von den Lehrpersonen gewählte Vertretung, die Hauptschulleitung sowie im Bedarfsfall eine oder mehrere Schulleitungen wohnen den Sitzungen der Bildungskommission mit beratender Stimme bei. \*
 
-###### Art. 76 \* …
+<sup>2</sup> Die Lehrpersonenvertretung hat bei der Beratung und Abstimmung über Fragen, die das persönliche Interesse aller oder einzelner Lehrpersonen betreffen, in den Ausstand zu treten, nachdem ihr vorher Gelegenheit geboten wurde, sich zu äussern. Für die Haupt- und Schulleitungsvertretung gilt die Ausstandspflicht bei Fragen, die ihr persönliches Interesse betreffen. \*
 
-###### Art. 77 \* Mitspracherecht in der Schulkommission
-
-<sup>1</sup> Eine von den Lehrpersonen gewählte Vertretung sowie eine Vertretung der Schulleitung wohnen den Sitzungen der Schulkommission mit beratender Stimme bei.
-
-<sup>2</sup> Die Lehrpersonenvertretung hat bei der Beratung und Abstimmung über Fragen, die das persönliche Interesse aller oder einzelner Lehrpersonen betreffen, in den Ausstand zu treten, nachdem ihr vorher Gelegenheit geboten wurde, sich zu äussern. Für die Schulleitungsvertretung gilt die Ausstandspflicht bei Fragen, die ihr persönliches Interesse betreffen.
-
-<sup>3</sup> Die Vertretung der Lehrpersonen und der Schulleitung sind im Sinne des Gemeindegesetzes bzw. des Personalgesetzes[^12] zur Verschwiegenheit verpflichtet. \*
+<sup>3</sup> Die Vertretung der Lehrpersonen, der Haupt- und Schulleitung sind im Sinne des Gemeindegesetzes[^13] bzw. des kommunalen Personalrechts zur Verschwiegenheit verpflichtet. \*
 
 ###### Art. 78 \* Kantonale Berufsorganisation der Lehrpersonen
 
@@ -488,19 +474,33 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>4</sup> Es führt eine Abklärungsstelle zur Ermittlung des individuellen Bedarfs bei verstärkten sonderpädagogischen Massnahmen.
 
-###### Art. 81 \* Schulkommission
+###### Art. 80a \* Gemeinderat
 
-<sup>1</sup> Die Schulkommission ist zuständig für die strategische Führung und die Aufsicht über die Schule in der Gemeinde. Sie erfüllt die ihr durch dieses Gesetz und seine kantonalen und kommunalen Ausführungsbestimmungen übertragenen Aufgaben.
+<sup>1</sup> Der Gemeinderat trägt die Verantwortung für die Qualität der Schule, beschliesst auf Antrag der Hauptschulleitung das Schulbudget und wählt die Mitglieder der Bildungskommission. Er ist Anstellungsinstanz der Hauptschulleitung.
+
+<sup>2</sup> Ein zuständiges Mitglied wird als Bildungskommissionspräsidentin oder Bildungskommissionspräsident bestimmt, welche oder welcher sich regelmässig mit dem Departement austauscht.
+
+###### Art. 81 \* Bildungskommission \*
+
+<sup>1</sup> Die Bildungskommission ist dem Gemeinderat zugeordnet und zuständig für die strategische Führung der Schule in der Gemeinde. Sie berät den Gemeinderat und die Hauptschulleitung und erfüllt die ihr durch dieses Gesetz und seine kantonalen und kommunalen Ausführungsbestimmungen übertragenen Aufgaben. \*
 
 <sup>2</sup> Sie kann bestimmte Aufgaben anderen Kommissionen oder einer Verwaltungseinheit zuweisen. Entscheidbefugnisse können nur dann delegiert werden, wenn dies vom kantonalen Recht ausdrücklich vorgesehen ist und von der Gemeindeordnung nicht ausgeschlossen wird. \*
 
-<sup>3</sup> Bei kantonalen Schulen sowie Privatschulen mit öffentlicher Aufgabenerfüllung (Art. 8) tritt die in den entsprechenden Spezialvorschriften bestimmte Behörde an die Stelle der Schulkommission.
+<sup>3</sup> Bei kantonalen Schulen sowie Privatschulen mit öffentlicher Aufgabenerfüllung (Art. 8) tritt die in den entsprechenden Spezialvorschriften bestimmte Behörde an die Stelle der Bildungskommission. \*
+
+###### Art. 81a \* Hauptschulleitung
+
+<sup>1</sup> Jede Gemeinde setzt eine Hauptschulleitung ein. Sie erfüllt die ihr durch dieses Gesetz und seine kantonalen und kommunalen Ausführungsbestimmungen übertragenen Aufgaben.
+
+<sup>2</sup> Die Hauptschulleitung ist zuständig für die Entwicklung und Sicherung der Schul- und Unterrichtsqualität in der Gemeinde. Sie nimmt die personelle Führung der Schulleitungen wahr und ist die Anstellungsinstanz für die Lehrpersonen.
+
+<sup>3</sup> Die individuelle Lohneinreihung sowie die weiteren Anstellungsbedingungen richten sich nach dem Personalrecht für die Gemeindeangestellten.
 
 ###### Art. 82 \* Schulleitung
 
-<sup>1</sup> Jede Gemeinde setzt eine Schulleitung ein und bestimmt die hauptverantwortliche Schulleitungsperson.
+<sup>1</sup> Jede Gemeinde setzt Schulleitungen ein. \*
 
-<sup>2</sup> Die Schulleitung ist zuständig für die pädagogische und unmittelbare personelle Führung sowie die Organisation des Schulbetriebs.
+<sup>2</sup> Die Schulleitung ist zuständig für die pädagogische und unmittelbare personelle Führung der Lehrpersonen, das Qualitätsmanagement, die interne Evaluation, die schulinterne Weiterbildung sowie die Organisation des Schulbetriebs. \*
 
 <sup>3</sup> Die Funktion einer Schulleiterin oder eines Schulleiters wird im Hauptamt ausgeübt. Der Regierungsrat regelt das Weitere, namentlich die Mindestanforderungen an die Ausbildung auf Stufe Verordnung.
 
@@ -520,11 +520,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>3</sup> Der Kanton kann einen Lehrmittelverlag führen.
 
-###### Art. 90 Didaktisches Zentrum
-
-<sup>1</sup> Die Gemeinden gewährleisten den Betrieb eines gemeinsamen didaktischen Zentrums. \*
-
-<sup>2</sup> Es steht insbesondere den Lehrpersonen zur Information in pädagogischen und didaktischen Belangen zur Verfügung.
+###### Art. 90 \* …
 
 # 8. Organisation
 
@@ -546,15 +542,13 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>2</sup> Die Gemeinden erlassen ein Absenzenreglement und können darin die Bestrafung der Erziehungsberechtigten mit Busse vorsehen. Der Regierungsrat regelt die möglichen Urlaubs- und Dispensationsgründe in den Grundzügen.
 
-###### Art. 94 Gesamtarbeitszeit der Lehrpersonen
+###### Art. 94 Jahresarbeitszeit der Lehrpersonen \*
 
-<sup>1</sup> Die Gesamtarbeitszeit der Lehrpersonen setzt sich aus der jährlichen (Art. 91 Abs. 3) und der wöchentlichen Unterrichtszeit, der angeordneten Weiterbildung (Art. 72) sowie der unterrichtsfreien Arbeitszeit zusammen. Die Gesamtarbeitszeit wird im Berufsauftrag gemäss Artikel 61 geregelt. \*
+<sup>1</sup> Die Jahresarbeitszeit der Lehrpersonen setzt sich aus der jährlichen (Art. 91 Abs. 3) und der wöchentlichen Unterrichtszeit, der angeordneten Weiterbildung (Art. 72) sowie der unterrichtsfreien Arbeitszeit zusammen. Die Jahresarbeitszeit wird im Berufsauftrag gemäss Artikel 61 geregelt. \*
 
-<sup>2</sup> Lehrpersonen mit einem Vollpensum haben bei gleicher Besoldung nach erfülltem 60. Altersjahr Anspruch auf zwei Lektionen Entlastung je Woche.
+<sup>2</sup> Lehrpersonen haben bei gleicher Besoldung Anspruch auf eine Altersentlastung. Der Landrat regelt das Weitere. \*
 
-<sup>3</sup> Die Entlastung für Lehrpersonen mit einem Teilpensum wird durch den Regierungsrat festgelegt.
-
-<sup>4</sup> Lehrpersonen, die im Genusse der Altersentlastung stehen, sollen keine Überstunden erteilen.
+<sup>3–4</sup> … \*
 
 ###### Art. 95 Stundenplan
 
@@ -602,7 +596,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 ###### Art. 104 \* Schulverordnung
 
-<sup>1</sup> Der Landrat regelt durch Verordnung[^13] die organisatorischen Grundzüge des Volksschulbetriebs.
+<sup>1</sup> Der Landrat regelt durch Verordnung[^14] die organisatorischen Grundzüge des Volksschulbetriebs.
 
 # 9. Finanzielle Bestimmungen
 
@@ -620,17 +614,19 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 ###### Art. 113 Amtspflichtverletzung und Haftung
 
-<sup>1</sup> Jeder Person steht das Recht zu, Tatsachen aus der Führung und Verwaltung des Trägers einer öffentlichen Schule anzuzeigen, die eine Überprüfung oder ein Einschreiten der Aufsichtsbehörde erfordern. Die Behandlung der Anzeige richtet sich nach dem Gemeindegesetz bzw. dem Verwaltungsrechtspflegegesetz[^14].
+<sup>1</sup> Jeder Person steht das Recht zu, Tatsachen aus der Führung und Verwaltung des Trägers einer öffentlichen Schule anzuzeigen, die eine Überprüfung oder ein Einschreiten der Aufsichtsbehörde erfordern. Die Behandlung der Anzeige richtet sich nach dem Gemeindegesetz bzw. dem Verwaltungsrechtspflegegesetz[^15].
 
-<sup>2</sup> Die vermögensrechtliche Verantwortlichkeit der Organe und Amtsträger des Bildungswesens richtet sich nach dem Staatshaftungsgesetz[^15].
+<sup>2</sup> Die vermögensrechtliche Verantwortlichkeit der Organe und Amtsträger des Bildungswesens richtet sich nach dem Staatshaftungsgesetz[^16].
 
 ###### Art. 114 Beschwerdeinstanzen und Beschwerdefristen
 
-<sup>1</sup> Gegen Verfügungen von untergeordneten Schulorganen kann bei der Schulkommission Beschwerde erhoben werden. \*
+<sup>1</sup> Gegen Verfügungen von untergeordneten Schulorganen kann bei der Hauptschulleitung Beschwerde erhoben werden. \*
 
-<sup>2</sup> Gegen Verfügungen und Entscheide der kommunalen Schulkommission oder der Gemeindevorsteherschaft kann beim Departement Beschwerde erhoben werden. Die Beschwerdeentscheide des Departements unterliegen der Beschwerde an das Verwaltungsgericht. \*
+<sup>1a</sup> Gegen Verfügungen der Hauptschulleitung kann beim Gemeinderat Beschwerde erhoben werden. \*
 
-<sup>3</sup> Gegen Verfügungen des Departements sowie gegen Verfügungen und Entscheide des Kantonsschulrates und von Schulbehörden anderer kantonaler Schulen kann beim Regierungsrat und gegen dessen Beschwerdeentscheide beim Verwaltungsgericht Beschwerde erhoben werden. \*
+<sup>2</sup> Gegen Verfügungen der Schulleitungen kantonaler Schulen und Beschwerdeentscheide der Hauptschulleitung oder des Gemeinderates kann beim Departement Beschwerde erhoben werden. Die Beschwerdeentscheide des Departements unterliegen der Beschwerde an das Verwaltungsgericht. \*
+
+<sup>3</sup> Gegen Verfügungen des Departements kann beim Regierungsrat und gegen dessen Beschwerdeentscheide beim Verwaltungsgericht Beschwerde erhoben werden. \*
 
 <sup>4</sup> … \*
 
@@ -650,11 +646,11 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 ###### Art. 117 Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:[^16]
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:[^17]
 
 ###### Art. 118 \* Übergangsbestimmung zur Änderung vom 3. Mai 2009
 
-<sup>1</sup> Die Verschiebung des Stichtags auf das Datum gemäss Artikel 43 Absatz 1 erfolgt während drei Jahren gestaffelt um einen Monat pro Schuljahr. Der Regierungsrat legt den Beginn der Verschiebung fest, sobald das Harmos-Konkordat zustande gekommen ist.[^17]
+<sup>1</sup> Die Verschiebung des Stichtags auf das Datum gemäss Artikel 43 Absatz 1 erfolgt während drei Jahren gestaffelt um einen Monat pro Schuljahr. Der Regierungsrat legt den Beginn der Verschiebung fest, sobald das Harmos-Konkordat zustande gekommen ist.[^18]
 
 ###### Art. 118a \* Übergangsbestimmung zur Änderung vom 4. Mai 2025
 
@@ -828,6 +824,55 @@ SBE VII/9 448
 | 01.05.2022 | 01.01.2023 | Art. 54 Abs. 4 | aufgehoben | SBE 2022 61 |
 | 01.05.2022 | 01.01.2023 | Art. 105 Abs. 3 | aufgehoben | SBE 2022 61 |
 | 01.05.2022 | 01.01.2023 | Art. 105a | aufgehoben | SBE 2022 61 |
+| 04.05.2025 | 01.08.2026 | Erlasstitel | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 11 Abs. 2 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 11 Abs. 3 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 12 Abs. 1, b. | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 12 Abs. 1, c. | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 26 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 32 Abs. 2 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 43 Abs. 2 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 44 Abs. 2 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 45 Abs. 3 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 45 Abs. 4 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 45 Abs. 5 | eingefügt | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 46 Abs. 2 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 53 Abs. 2 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 58 Abs. 1 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 58a Abs. 1 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 61 Abs. 1 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 62 Abs. 3 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 63 | Sachüberschrift geänd. | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 63 Abs. 3 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 64 Abs. 1 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 65 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 66 | Sachüberschrift geänd. | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 66 Abs. 2 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 66 Abs. 3 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 71 | Sachüberschrift geänd. | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 72 Abs. 1a | eingefügt | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 75 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 77 | Sachüberschrift geänd. | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 77 Abs. 1 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 77 Abs. 2 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 77 Abs. 3 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 80a | eingefügt | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 81 | Sachüberschrift geänd. | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 81 Abs. 1 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 81 Abs. 3 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 81a | eingefügt | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 82 Abs. 1 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 82 Abs. 2 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 90 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 94 | Sachüberschrift geänd. | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 94 Abs. 1 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 94 Abs. 2 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 94 Abs. 3 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 94 Abs. 4 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 114 Abs. 1 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 114 Abs. 1a | eingefügt | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 114 Abs. 2 | geändert | SBE 2025 14 / SBE 2025 16 |
+| 04.05.2025 | 01.08.2026 | Art. 114 Abs. 3 | geändert | SBE 2025 14 / SBE 2025 16 |
 | 04.05.2025 | 01.06.2025 | Art. 114 Abs. 5 | geändert | SBE 2025 14 / SBE 2025 16 |
 | 04.05.2025 | 01.06.2025 | Art. 118a | eingefügt | SBE 2025 14 / SBE 2025 16 |
 | 04.05.2025 | 01.01.2026 | Art. 81 Abs. 2 | geändert | SBE 2025 30 |
@@ -837,6 +882,7 @@ SBE VII/9 448
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.05.2001 | 01.08.2002 | Erstfassung | SBE VII/9 448 |
+| Erlasstitel | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 1 Abs. 1 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 1 Abs. 3 | 03.05.2009 | 01.08.2011 | aufgehoben | SBE XI/2 144 |
 | Art. 3 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
@@ -848,9 +894,13 @@ SBE VII/9 448
 | Art. 6 Abs. 4 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 7 Abs. 1 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 11 Abs. 2 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
+| Art. 11 Abs. 2 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 11 Abs. 3 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
+| Art. 11 Abs. 3 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 11 Abs. 4 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 12 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 12 Abs. 1, b. | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
+| Art. 12 Abs. 1, c. | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 13 Abs. 1 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 13 Abs. 2 | 03.05.2009 | 01.08.2011 | aufgehoben | SBE XI/2 144 |
 | Art. 13 Abs. 4 | 03.05.2009 | 01.08.2011 | aufgehoben | SBE XI/2 144 |
@@ -870,12 +920,14 @@ SBE VII/9 448
 | Art. 25 | 03.05.2009 | 01.08.2010 | totalrevidiert | SBE XI/2 144 |
 | Art. 26 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 263 |
 | Art. 26 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 26 | 04.05.2025 | 01.08.2026 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
 | Art. 27 | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 263 |
 | Art. 28 | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 263 |
 | Art. 29 | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 263 |
 | Art. 30 | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 263 |
 | Art. 31 | 03.05.2009 | 01.08.2011 | aufgehoben | SBE XI/2 144 |
 | Art. 32 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 38 |
+| Art. 32 Abs. 2 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 32 Abs. 3 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
 | Art. 33 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
 | Art. 33 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
@@ -886,12 +938,18 @@ SBE VII/9 448
 | Art. 38 | 03.05.2009 | 01.08.2011 | aufgehoben | SBE XI/2 144 |
 | Art. 40 | 06.05.2012 | 01.08.2012 | aufgehoben | SBE XII/4 236 |
 | Art. 43 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 43 Abs. 2 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 44 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 44 Abs. 2 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 45 Abs. 2 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 45 Abs. 3 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
+| Art. 45 Abs. 3 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 45 Abs. 4 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 45 Abs. 4 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
+| Art. 45 Abs. 4 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
+| Art. 45 Abs. 5 | 04.05.2025 | 01.08.2026 | eingefügt | SBE 2025 14 / SBE 2025 16 |
 | Art. 46 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 46 Abs. 2 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 48 | 03.05.2009 | 01.01.2011 | totalrevidiert | SBE XI/2 144 |
 | Art. 49 | 03.05.2009 | 01.01.2011 | totalrevidiert | SBE XI/2 144 |
 | Art. 50 Abs. 2 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
@@ -900,6 +958,7 @@ SBE VII/9 448
 | Art. 52 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
 | Art. 53 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
 | Art. 53 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
+| Art. 53 Abs. 2 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 54 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
 | Art. 54 Abs. 2 | 03.05.2015 | 01.08.2015 | geändert | SBE 2015 23 |
 | Art. 54 Abs. 4 | 03.05.2015 | 01.08.2015 | geändert | SBE 2015 23 |
@@ -910,19 +969,30 @@ SBE VII/9 448
 | Art. 57 Abs. 1 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 57 Abs. 5 | 03.05.2009 | 01.08.2011 | aufgehoben | SBE XI/2 144 |
 | Art. 58 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 58 Abs. 1 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 58 Abs. 2 | 05.05.2013 | 25.06.2014 | eingefügt | SBE 2013 20 |
 | Art. 58a | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 38 |
+| Art. 58a Abs. 1 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 60 Abs. 3 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
 | Art. 61 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 61 Abs. 1 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 62 Abs. 1 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 62 Abs. 2 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
+| Art. 62 Abs. 3 | 04.05.2025 | 01.08.2026 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
+| Art. 63 | 04.05.2025 | 01.08.2026 | Sachüberschrift geänd. | SBE 2025 14 / SBE 2025 16 |
 | Art. 63 Abs. 2 | 03.05.2009 | 01.08.2011 | aufgehoben | SBE XI/2 144 |
 | Art. 63 Abs. 3 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 63 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 38 |
+| Art. 63 Abs. 3 | 04.05.2025 | 01.08.2026 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
 | Art. 64 Abs. 1 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
+| Art. 64 Abs. 1 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
+| Art. 65 | 04.05.2025 | 01.08.2026 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
 | Art. 65 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
 | Art. 65 Abs. 2 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 66 | 04.05.2025 | 01.08.2026 | Sachüberschrift geänd. | SBE 2025 14 / SBE 2025 16 |
 | Art. 66 Abs. 2 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
+| Art. 66 Abs. 2 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
+| Art. 66 Abs. 3 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 67 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
 | Art. 67 Abs. 2 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 67 Abs. 3 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
@@ -935,9 +1005,12 @@ SBE VII/9 448
 | Art. 70 Abs. 2 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 71 | 01.05.2005 | 01.07.2005 | totalrevidiert | SBE IX/4 217 |
 | Art. 71 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 71 | 04.05.2025 | 01.08.2026 | Sachüberschrift geänd. | SBE 2025 14 / SBE 2025 16 |
 | Art. 71 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
 | Art. 72 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 72 Abs. 1a | 04.05.2025 | 01.08.2026 | eingefügt | SBE 2025 14 / SBE 2025 16 |
 | Art. 74 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 75 | 04.05.2025 | 01.08.2026 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
 | Art. 75 Abs. 1 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 75 Abs. 1 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
 | Art. 75 Abs. 2 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
@@ -947,22 +1020,39 @@ SBE VII/9 448
 | Art. 76 | 01.05.2005 | 01.05.2005 | totalrevidiert | SBE IX/4 217 |
 | Art. 76 | 03.05.2009 | 01.08.2011 | aufgehoben | SBE XI/2 144 |
 | Art. 77 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 77 | 04.05.2025 | 01.08.2026 | Sachüberschrift geänd. | SBE 2025 14 / SBE 2025 16 |
+| Art. 77 Abs. 1 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
+| Art. 77 Abs. 2 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 77 Abs. 3 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 257 |
+| Art. 77 Abs. 3 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 78 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
 | Art. 80 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 80a | 04.05.2025 | 01.08.2026 | eingefügt | SBE 2025 14 / SBE 2025 16 |
 | Art. 81 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 81 | 04.05.2025 | 01.08.2026 | Sachüberschrift geänd. | SBE 2025 14 / SBE 2025 16 |
+| Art. 81 Abs. 1 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 81 Abs. 2 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 30 |
+| Art. 81 Abs. 3 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
+| Art. 81a | 04.05.2025 | 01.08.2026 | eingefügt | SBE 2025 14 / SBE 2025 16 |
 | Art. 82 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 82 Abs. 1 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
+| Art. 82 Abs. 2 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 83 | 03.05.2009 | 01.07.2010 | aufgehoben | SBE XI/2 144 |
 | Art. 84 | 03.05.2009 | 01.07.2010 | aufgehoben | SBE XI/2 144 |
 | Art. 85 | 03.05.2009 | 01.07.2010 | aufgehoben | SBE XI/2 144 |
 | Art. 86 | 03.05.2009 | 01.08.2011 | aufgehoben | SBE XI/2 144 |
 | Art. 87 | 03.05.2009 | 01.08.2011 | aufgehoben | SBE XI/2 144 |
 | Art. 88 | 03.05.2009 | 01.08.2011 | aufgehoben | SBE XI/2 144 |
+| Art. 90 | 04.05.2025 | 01.08.2026 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
 | Art. 90 Abs. 1 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 92 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
 | Art. 93 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
+| Art. 94 | 04.05.2025 | 01.08.2026 | Sachüberschrift geänd. | SBE 2025 14 / SBE 2025 16 |
 | Art. 94 Abs. 1 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
+| Art. 94 Abs. 1 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
+| Art. 94 Abs. 2 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
+| Art. 94 Abs. 3 | 04.05.2025 | 01.08.2026 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
+| Art. 94 Abs. 4 | 04.05.2025 | 01.08.2026 | aufgehoben | SBE 2025 14 / SBE 2025 16 |
 | Art. 97 Abs. 1 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
 | Art. 98 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
 | Art. 99 | 03.05.2009 | 01.08.2011 | totalrevidiert | SBE XI/2 144 |
@@ -988,9 +1078,13 @@ SBE VII/9 448
 | Art. 111 | 03.05.2009 | 31.12.2010 | aufgehoben | SBE XI/2 144 |
 | Art. 112 | 03.05.2009 | 01.08.2011 | aufgehoben | SBE XI/2 144 |
 | Art. 114 Abs. 1 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
+| Art. 114 Abs. 1 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
+| Art. 114 Abs. 1a | 04.05.2025 | 01.08.2026 | eingefügt | SBE 2025 14 / SBE 2025 16 |
 | Art. 114 Abs. 2 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 515 |
 | Art. 114 Abs. 2 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
+| Art. 114 Abs. 2 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 114 Abs. 3 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 515 |
+| Art. 114 Abs. 3 | 04.05.2025 | 01.08.2026 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 114 Abs. 4 | 04.05.2008 | 01.01.2009 | aufgehoben | SBE X/7 515 |
 | Art. 114 Abs. 5 | 04.05.2025 | 01.06.2025 | geändert | SBE 2025 14 / SBE 2025 16 |
 | Art. 115 Abs. 2 | 03.05.2009 | 01.08.2011 | geändert | SBE XI/2 144 |
@@ -1000,18 +1094,19 @@ SBE VII/9 448
 
 [^1]: GS II E/2
 [^2]: GS IV B/31/1
-[^3]: GS IV B/50/1
-[^4]: GS IV B/31/4, IV B/4/8, IV B/4/10
-[^5]: GS IV B/31/2
+[^3]: GS IV B/1/4
+[^4]: GS IV B/31/1
+[^5]: GS IV B/31/4, IV B/4/8, IV B/4/10
 [^6]: GS IV B/31/2
 [^7]: GS IV B/31/2
-[^8]: GS VIII A/1/1
-[^9]: GS VIII E/21/3
-[^10]: GS IV B/31/2; IV B/4/7
-[^11]: GS II C/1/1
-[^12]: GS II E/2 bzw. II A/6/1
-[^13]: GS IV B/31/1
-[^14]: GS III G/1
-[^15]: GS II F/2
-[^16]: Die Änderungen wurden in den betreffenden Erlassen eingefügt.
-[^17]: Beginn der Verschiebung: Schuljahr 2009/2010 (B RR 12. Mai 2009)
+[^8]: GS IV B/31/2
+[^9]: GS VIII A/1/1
+[^10]: GS VIII E/21/3
+[^11]: GS IV B/31/2; IV B/4/7
+[^12]: GS II C/1/1
+[^13]: GS II E/2
+[^14]: GS IV B/31/1
+[^15]: GS III G/1
+[^16]: GS II F/2
+[^17]: Die Änderungen wurden in den betreffenden Erlassen eingefügt.
+[^18]: Beginn der Verschiebung: Schuljahr 2009/2010 (B RR 12. Mai 2009)
