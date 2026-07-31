@@ -3,2002 +3,989 @@ jurisdiction: "VD"
 number: "419.11.1"
 title: "RÈGLEMENT d'application de la loi du 12 décembre 2007 sur la Haute école pédagogique"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/261095/fr"
+version: "2026-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/419.11.1?id=97270429-01f6-4a3b-b765-29c9fbf3883e"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24217"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2020 jusqu'au 31.07.2026 (Actuelle)
-Document généré le : 07.07.2026
-
 RÈGLEMENT
-419.11.1
-d'application de la loi du 12 décembre 2007 sur la Haute école
-pédagogique
+
+d'application de la loi du 12 décembre 2007 sur la Haute école pédagogique
+
 (RLHEP)
+
 du 3 juin 2009
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi du 12 décembre 2007 sur la Haute école pédagogique [A]
+
+vu la loi du 12 décembre 2007 sur la Haute école pédagogique[^1]
+
 vu le préavis du Département de la formation, de la jeunesse et de la culture
+
 arrête
-[A] Loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11)
 
-Chapitre I
-Art. 1
+# Chapitre I Dispositions générales
 
-Dispositions générales
-But et champ d'application
+###### Art. 1 But et champ d'application
 
-1 Le présent règlement précise les dispositions de la loi sur la Haute école pédagogique (ci-après : la
+<sup>1</sup> Le présent règlement précise les dispositions de la loi sur la Haute école pédagogique (ci-après : la LHEP[^1] ).
 
-LHEP [A] ).
+<sup>2</sup> Il régit les matières qui ne relèvent pas de règlements particuliers du Conseil d'Etat ou des règlements d'études de la Haute école pédagogique (ci-après : la HEP).
 
-2 Il régit les matières qui ne relèvent pas de règlements particuliers du Conseil d'Etat ou des règlements
+###### Art. 2 Terminologie
 
-d'études de la Haute école pédagogique (ci-après : la HEP).
+<sup>1</sup> La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
 
-[A] Loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11)
+###### Art. 3 Langue officielle
 
-Art. 2
+<sup>1</sup> La langue officielle de la HEP est le français. Des enseignements et des prestations peuvent être donnés dans d'autres langues.
 
-Terminologie
+###### Art. 4 Année académique[^2]
 
-1 La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
+<sup>1</sup> L'année académique commence le 1er août et se termine le 31 juillet. Elle se subdivise en un semestre d'automne et un semestre de printemps.
 
-Art. 3
+<sup>2</sup> Les cours de chaque semestre sont suivis d'une ou de deux sessions d'examens qui précèdent le début des cours du semestre suivant.
 
-Langue officielle
+<sup>3</sup> Le Comité de direction de la HEP (ci-après : le Comité de direction) fixe la date de début et de fin des cours et des sessions d'examens conformément aux recommandations des instances intercantonales.
 
-1 La langue officielle de la HEP est le français. Des enseignements et des prestations peuvent être
+###### Art. 5 Plan d'intentions[^3]
 
-donnés dans d'autres langues.
+<sup>1</sup> Le plan d'intentions prévu à l'article 23 LHEP[^1] constitue la contribution de la HEP à la négociation du plan stratégique pluriannuel avec le département en charge de la formation supérieure (ci-après : le département)[^4].
 
-Art. 4
+<sup>2</sup> Il précise notamment :
 
-Année académique 4
+- a. les objectifs que la HEP se propose d'atteindre durant la période considérée et leur impact financier ;
+- b. les indicateurs d'atteinte de ces objectifs ;
+- c. ...
 
-1 L'année académique commence le 1er août et se termine le 31 juillet. Elle se subdivise en un
+###### Art. 6 Surveillance de l'Etat
 
-semestre d'automne et un semestre de printemps.
+<sup>1</sup> Le Comité de direction adresse chaque année au département un rapport de gestion portant sur l'exercice écoulé.
 
-4
+<sup>2</sup> Ce rapport contient notamment des informations sur :
 
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+- a. le suivi du plan stratégique pluriannuel ;
+- b. les développements et l'évaluation des activités de la HEP ;
+- c. la gestion du personnel.
 
-1
+###### Art. 7 Evaluation des activités de la HEP[^5]
 
-2 Les cours de chaque semestre sont suivis d'une ou de deux sessions d'examens qui précèdent le
+<sup>1</sup> Le Comité de direction procède à l'évaluation des activités de la HEP à l'aide d'indicateurs fondés sur des critères quantitatifs et qualitatifs.
 
-début des cours du semestre suivant.
+<sup>2</sup> Les standards, critères et calendrier sont ceux définis en application de la loi fédérale sur l'encouragement des hautes écoles et la coordination dans le domaine des hautes écoles[^6] et de la réglementation intercantonale sur la reconnaissance des diplômes d'enseignement.
 
-3 Le Comité de direction de la HEP (ci-après : le Comité de direction) fixe la date de début et de fin des
+###### Art. 8 Collaborations
 
-cours et des sessions d'examens conformément aux recommandations des instances intercantonales.
+<sup>1</sup> Le Comité de direction peut conclure, au nom de la HEP, des accords, à titre onéreux ou non, dans le but de fournir des prestations de formation, de recherche ou de développement.
 
-Art. 5
+<sup>2</sup> Il s'assure de disposer au préalable des ressources nécessaires.
 
-Plan d'intentions 4
+<sup>3</sup> Ces accords sont portés à la connaissance du département.
 
-1 Le plan d'intentions prévu à l'article 23 LHEP [A] constitue la contribution de la HEP à la négociation du
+###### Art. 9 Associations
 
-plan stratégique pluriannuel avec le département en charge de la formation supérieure (ci-après : le
-département)[B].
-2 Il précise notamment :
+<sup>1</sup> Le Comité de direction peut reconnaître des associations actives au sein de la HEP, aux conditions cumulatives suivantes :
 
-a.
+- a. l'association est régulièrement constituée ;
+- b. l'association comprend majoritairement des membres de la communauté de la HEP ;
+- c. l'association a des buts ou des activités compatibles avec les missions de la HEP et les principes que celle-ci doit respecter.
 
-les objectifs que la HEP se propose d'atteindre durant la période considérée et leur impact financier ;
+<sup>2</sup> La demande de reconnaissance est présentée au Comité de direction, accompagnée des statuts.
 
-b.
+<sup>3</sup> Toute modification des statuts est communiquée au Comité de direction.
 
-les indicateurs d'atteinte de ces objectifs ;
+<sup>4</sup> Le Comité de direction peut accorder un soutien financier à une association reconnue si celui-ci est nécessaire aux activités d'intérêt général poursuivies par l'association.
 
-c.
+###### Art. 10 Locaux et infrastructures
 
-...
-[A] Loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11)
-[B] Voir l'organigramme de l'Etat de Vaud
+<sup>1</sup> Les conditions d'utilisation des locaux, des infrastructures et des équipements de la HEP, tant par les membres de la communauté de la HEP que par des tiers, sont définies par le Comité de direction.
 
-Art. 6
+# Chapitre II Structure et organes
 
-Surveillance de l'Etat
+## Section I Comité de direction
 
-1 Le Comité de direction adresse chaque année au département un rapport de gestion portant sur
+###### Art. 10a Engagement du recteur[^7] – a) Commission de sélection
 
-l'exercice écoulé.
+<sup>1</sup> Le département met sur pied une commission chargée d'examiner les candidatures au poste de recteur ainsi que de lui donner son avis.
 
-2 Ce rapport contient notamment des informations sur :
+<sup>2</sup> La commission est composée de neuf membres au plus, dont le représentant du Conseil de la HEP.
 
-a.
+###### Art. 10b b) Désignation du recteur[^8]
 
-le suivi du plan stratégique pluriannuel ;
+<sup>1</sup> La désignation intervient en principe au plus tard trois mois avant la fin du mandat du recteur en fonction.
 
-b.
+###### Art. 10c Renouvellement, non renouvellement ou fin anticipée des rapports de travail avec le recteur[^9]
 
-les développements et l'évaluation des activités de la HEP ;
+<sup>1</sup> Le recteur informe le Conseil d'Etat, par l'intermédiaire du département, de sa volonté de renouveler ou non son contrat au plus tard douze mois avant son échéance.
 
-c.
+<sup>2</sup> Si le recteur souhaite le renouvellement de son mandat, le département procède à une évaluation de l'activité du recteur au plus tard dix mois avant la fin de son mandat.
 
-la gestion du personnel.
+<sup>3</sup> Si le Conseil d'Etat entend refuser le choix du recteur, il renvoie le dossier au département au plus tard huit mois avant l'échéance du contrat du recteur. Il motive son refus et invite le département à lui présenter une nouvelle proposition.
 
-Art. 7
+<sup>4</sup> Le Conseil d'Etat et le recteur peuvent convenir d'une fin des rapports de travail avant l'échéance du contrat. Dans ce cas, ils passent une convention qui fixe les modalités.
 
-Evaluation des activités de la HEP 4
+###### Art. 10d Engagement des autres membres du Comité de direction[^10]
 
-1 Le Comité de direction procède à l'évaluation des activités de la HEP à l'aide d'indicateurs fondés sur
+<sup>1</sup> Le recteur propose les autres membres du Comité de direction au département. Ce dernier formule une proposition au Conseil d'Etat.
 
-des critères quantitatifs et qualitatifs.
+<sup>2</sup> Si un nouveau recteur a été désigné par le Conseil d'Etat, mais qu'il n'est pas encore entré en fonction, c'est le recteur désigné qui propose au département les autres membres du Comité de direction.
 
-2 Les standards, critères et calendrier sont ceux définis en application de la loi fédérale sur
+<sup>3</sup> La proposition du recteur ou du recteur désigné est transmise au département au plus tard quatre mois avant la fin du mandat du membre du Comité de direction concerné.
 
-l'encouragement des hautes écoles et la coordination dans le domaine des hautes écoles[C] et de la
-réglementation intercantonale sur la reconnaissance des diplômes d'enseignement.
-[C] Loi fédérale du 08.10.1999 sur l’aide aux universités et la coopération dans le domaine des
+<sup>4</sup> Le département recueille l'avis du représentant du Conseil de la HEP.
 
-hautes écoles (RS 414.20)
+<sup>5</sup> Si le Conseil d'Etat entend refuser la proposition, il invite le département à lui en présenter une nouvelle.
 
-4
+###### Art. 10e Délai d'annonce en cas de non renouvellement ou de fin anticipée des rapports de travail des autres membres du Comité de direction[^11]
 
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+<sup>1</sup> Si le Conseil d'Etat entend ne pas renouveler le contrat d'un autre membre du Comité de direction, il en informe ce dernier au moins six mois avant la fin de son engagement.
 
-2
+<sup>2</sup> Le Conseil d'Etat et un autre membre du Comité de direction peuvent convenir d'une fin des rapports de travail avant l'échéance du contrat. Dans ce cas, ils passent une convention qui fixe les modalités. Le recteur en est préalablement informé.
 
-Art. 8
+###### Art. 11 Fonctionnement
 
-Collaborations
+<sup>1</sup> Le Comité de direction est présidé par le recteur. Il se réunit en principe une fois par semaine, sur convocation de ce dernier.
 
-1 Le Comité de direction peut conclure, au nom de la HEP, des accords, à titre onéreux ou non, dans le
+<sup>2</sup> Les décisions sont prises de manière consensuelle. En cas de désaccord, le recteur tranche.
 
-but de fournir des prestations de formation, de recherche ou de développement.
-2 Il s'assure de disposer au préalable des ressources nécessaires.
-3 Ces accords sont portés à la connaissance du département.
+###### Art. 11a Exercice de la fonction[^12]
 
-Art. 9
+<sup>1</sup> Les membres du Comité de direction exercent leur fonction à plein temps.
 
-Associations
+<sup>2</sup> Pendant la durée de leur engagement, les membres du Comité de direction renoncent en principe à leur charge académique.
 
-1 Le Comité de direction peut reconnaître des associations actives au sein de la HEP, aux conditions
+<sup>3</sup> Des membres du Comité de direction peuvent être autorisés à exercer temporairement leur fonction à un taux plus bas, notamment pour pouvoir concilier vie familiale et professionnelle et à condition que ces personnes consacrent l'entier de leur taux d'activité à leur tâche de direction.
 
-cumulatives suivantes :
-a.
+###### Art. 11b Intégration au personnel d'enseignement et de recherche à l'issue du mandat[^13]
 
-l'association est régulièrement constituée ;
+<sup>1</sup> Les membres du Comité de direction qui, à l'issue de leur mandat, répondent aux conditions définies par les articles 42, 43 ou 44 LHEP, intègrent, s'ils en font la demande, le personnel d'enseignement et de recherche dans une fonction correspondant à leurs qualifications, sous réserve de la disponibilié d'un poste correspondant.
 
-b.
+###### Art. 11c Congé scientifique[^14]
 
-l'association comprend majoritairement des membres de la communauté de la HEP ;
+<sup>1</sup> Les membres du Comité de direction qui intègrent le personnel d'enseignement et de recherche à l'issue de leur mandat peuvent solliciter un congé scientifique d'une durée maximale de six mois avec versement intégral de leur salaire.
 
-c.
+<sup>2</sup> Le salaire versé correspond à celui de la fonction occupée au sein du personnel d'enseignement et de recherche.
 
-l'association a des buts ou des activités compatibles avec les missions de la HEP et les principes
-que celle-ci doit respecter.
+<sup>3</sup> Le congé fait l'objet d'une demande motivée indiquant les activités prévues pendant le congé.
 
-2 La demande de reconnaissance est présentée au Comité de direction, accompagnée des statuts.
-3 Toute modification des statuts est communiquée au Comité de direction.
-4 Le Comité de direction peut accorder un soutien financier à une association reconnue si celui-ci est
+<sup>4</sup> Le membre du Comité de direction qui sollicite un congé scientifique se récuse lors du traitement de sa demande. En cas de désaccord entre les deux membres restant, le département tranche.
 
-nécessaire aux activités d'intérêt général poursuivies par l'association.
+<sup>5</sup> Le Comité de direction tient compte, pour fixer la durée du congé, de la pertinence et de l'ampleur du programme scientifique à suivre et de la durée des fonctions assumées par les intéressés au sein du Comité de direction.
 
-Art. 10
+###### Art. 11d Activités accessoires[^15]
 
-Locaux et infrastructures
+<sup>1</sup> Les activités accessoires sont exercées pour un tiers, pour le propre compte et sous la propre responsabilité des membres du Comité de direction.
 
-1 Les conditions d'utilisation des locaux, des infrastructures et des équipements de la HEP, tant par les
+<sup>2</sup> L'autorité d'engagement peut interdire aux membres du Comité de direction l'exercice d'une activité accessoire notamment si elle est incompatible avec leur fonction.
 
-membres de la communauté de la HEP que par des tiers, sont définies par le Comité de direction.
+###### Art. 11e Modalités de rétrocession[^16]
 
-Chapitre II
+<sup>1</sup> Les revenus perçus par les membres du Comité de direction au titre d'activités accessoires qui présentent un lien avec l'activité principale sont soumis aux modalités de rétrocession en vigueur pour le personnel de l'Etat de Vaud.
 
-Structure et organes
+## Section II Conseil de la HEP
 
-Section I
+###### Art. 12 Modalités d'élection et de désignation des membres du Conseil de la HEP
 
-Comité de direction
+<sup>1</sup> Le corps professoral, le corps intermédiaire, le personnel administratif et technique, les étudiants, les praticiens formateurs et les directeurs d'établissements partenaires de formation constituent chacun un collège électoral distinct.
 
-Art. 10a
+<sup>2</sup> Les élections se déroulent au scrutin majoritaire à un tour au sein de chaque collège électoral. En cas d'égalité, il est procédé par tirage au sort.
 
-Engagement du recteur 4
+<sup>3</sup> Les élections sont organisées par le Comité de direction, qui en précise les modalités par voie de directive.
 
-a) Commission de sélection
+###### Art. 13 Organisation[^17]
 
-1 Le département met sur pied une commission chargée d'examiner les candidatures au poste de
+<sup>1</sup> Le Conseil de la HEP se réunit en séance constitutive au plus tard dans les deux mois suivant les élections, sous la présidence du président sortant de charge ou, à défaut, du recteur. Il élit son président, à la majorité absolue des membres présents.
 
-recteur ainsi que de lui donner son avis.
+<sup>2</sup> Pour le reste, le Conseil de la HEP s'organise lui-même.
 
-2 La commission est composée de neuf membres au plus, dont le représentant du Conseil de la HEP.
+## Section III Unité d'enseignement et de recherche
 
-Art. 10b
+###### Art. 14 Unité d'enseignement et de recherche[^18]
 
-b) Désignation du recteur 4
+<sup>1</sup> L'unité d'enseignement et de recherche (ci-après : l'UER) est une entité créée sur la base d'une thématique académique et professionnelle spécifique.
 
-1 La désignation intervient en principe au plus tard trois mois avant la fin du mandat du recteur en
+<sup>2</sup> Elle regroupe les membres du personnel d'enseignement et de recherche dont le domaine de compétence appartient à ces thématiques.
 
-fonction.
+###### Art. 15 Organisation[^19]
 
-4
+<sup>1</sup> Chaque UER est placée sous la responsabilité d'un membre du corps professoral désigné par le Comité de direction pour une durée de trois ans, renouvelable.
 
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+###### Art. 16 Attributions[^20]
 
-3
+<sup>1</sup> Dans son domaine de compétence, l'UER exerce les attributions suivantes :
 
-Art. 10c
+- a. assurer l'enseignement et toutes les tâches découlant de celui-ci dans le respect des plans d'études et dans le cadre des programmes placés sous la responsabilité des filières ;
+- b. réaliser les activités de recherche, de développement et d'expertise ;
+- c. participer à la formation doctorale ;
+- d. fournir des prestations de formation continue et de service ;
+- e. garantir la qualité scientifique et la pertinence professionnelle de ces activités ;
+- f. définir ses objectifs à l'intention du Comité de direction qui les approuve ;
+- g. rendre compte de l'atteinte de ses objectifs dans un rapport annuel à l'intention du Comité de direction comprenant, le cas échéant, des mesures d'adaptation.
 
-Renouvellement, non renouvellement ou fin anticipée des rapports de travail avec
-le recteur 4
+###### Art. 17 Ressources
 
-1 Le recteur informe le Conseil d'Etat, par l'intermédiaire du département, de sa volonté de renouveler ou
+<sup>1</sup> L'UER dispose des ressources mises à sa disposition par le Comité de direction sur la base de ses objectifs.
 
-non son contrat au plus tard douze mois avant son échéance.
+## Section IV Filière
 
-2 Si le recteur souhaite le renouvellement de son mandat, le département procède à une évaluation de
+###### Art. 18 Filière[^21]
 
-l'activité du recteur au plus tard dix mois avant la fin de son mandat.
+<sup>1</sup> La filière organise l'enseignement en programmes de formation cohérents et reconnus au niveau national et international.
 
-3 Si le Conseil d'Etat entend refuser le choix du recteur, il renvoie le dossier au département au plus tard
+###### Art. 19 Organisation[^22]
 
-huit mois avant l'échéance du contrat du recteur. Il motive son refus et invite le département à lui
-présenter une nouvelle proposition.
+<sup>1</sup> La filière est placée sous la direction du directeur chargé de la formation. Son activité est coordonnée par un responsable de filière. Celui-ci est un membre du corps professoral désigné par le Comité de direction pour une durée de trois ans, renouvelable.
 
-4 Le Conseil d'Etat et le recteur peuvent convenir d'une fin des rapports de travail avant l'échéance du
+###### Art. 20 Attributions[^23]
 
-contrat. Dans ce cas, ils passent une convention qui fixe les modalités.
+<sup>1</sup> La filière exerce les attributions suivantes :
 
-Art. 10d
+- a. organiser de manière durable et interdisciplinaire les activités d'enseignement et de formation de la HEP à l'intention d'une catégorie d'étudiants ou de participants définie ;
+- b. concevoir les plans d'études à l'intention du Comité de direction qui les adopte ;
+- c. préparer l'évaluation des plans d'études à l'intention du Comité de direction ;
+- d. rendre compte de l'atteinte de ses objectifs dans un rapport annuel à l'intention du Comité de direction comprenant, le cas échéant, des mesures d'adaptation ;
+- e. définir ses objectifs à l'intention du Comité de direction qui les approuve ;
+- f. garantir la qualité scientifique et la pertinence professionnelle des activités mentionnées aux lettre a à c.
 
-Engagement des autres membres du Comité de direction 4
+###### Art. 21 Ressources
 
-1 Le recteur propose les autres membres du Comité de direction au département. Ce dernier formule
+<sup>1</sup> La filière dispose des ressources mises à sa disposition par le Comité de direction.
 
-une proposition au Conseil d'Etat.
+###### Art. 22 Commission des études[^24]
 
-2 Si un nouveau recteur a été désigné par le Conseil d'Etat, mais qu'il n'est pas encore entré en fonction,
+<sup>1</sup> Chaque filière dispose d'une commission des études présidée par le responsable de filière.
 
-c'est le recteur désigné qui propose au département les autres membres du Comité de direction.
+<sup>2</sup> Elle est composée de représentants du personnel d'enseignement et de recherche, des étudiants et des praticiens formateurs lorsqu'ils interviennent dans la filière concernée, désignés par le Comité de direction sur proposition du responsable de filière.
 
-3 La proposition du recteur ou du recteur désigné est transmise au département au plus tard quatre
+<sup>3</sup> La commission des études a pour mission d'appuyer le responsable de filière dans la conduite de celle-ci.
 
-mois avant la fin du mandat du membre du Comité de direction concerné.
-4 Le département recueille l'avis du représentant du Conseil de la HEP.
+## Section V Unité de service
 
-5 Si le Conseil d'Etat entend refuser la proposition, il invite le département à lui en présenter une
+###### Art. 22a Unité de service[^25]
 
-nouvelle.
+<sup>1</sup> L'unité de service assure la réalisation de tâches transversales spécifiques, en matière de gestion administrative, de gestion académique ou de soutien particulier.
 
-Art. 10e
+###### Art. 22b Organisation[^26]
 
-Délai d'annonce en cas de non renouvellement ou de fin anticipée des rapports de
-travail des autres membres du Comité de direction 4
+<sup>1</sup> L'unité de service est placée sous la direction de l'un des membres du Comité de direction. Son activité est coordonnée par un responsable d'unité.
 
-1 Si le Conseil d'Etat entend ne pas renouveler le contrat d'un autre membre du Comité de direction, il en
+###### Art. 22c Attributions[^27]
 
-informe ce dernier au moins six mois avant la fin de son engagement.
+<sup>1</sup> L'unité de service exerce les attributions suivantes :
 
-2 Le Conseil d'Etat et un autre membre du Comité de direction peuvent convenir d'une fin des rapports
+- a. organiser les activités propres à son champ de compétence spécifique en fonction des besoins du Comité de direction, des unités d'enseignement et de recherche et des filières ;
+- b. garantir la qualité et la pertinence professionnelle de ces activités ;
+- c. définir son plan de développement à l'intention du Comité de direction qui l'approuve ;
+- d. rendre compte de l'atteinte de ses objectifs dans un rapport annuel à l'intention du Comité de direction comprenant, le cas échéant, des mesures d'adaptation.
 
-de travail avant l'échéance du contrat. Dans ce cas, ils passent une convention qui fixe les modalités.
-Le recteur en est préalablement informé.
+###### Art. 22d Ressources[^28]
 
-Art. 11
+<sup>1</sup> L'unité de service dispose des ressources mises à sa disposition par le Comité de direction.
 
-Fonctionnement
+# Chapitre III Personnel
 
-1 Le Comité de direction est présidé par le recteur. Il se réunit en principe une fois par semaine, sur
+## Section I Dispositions générales
 
-convocation de ce dernier.
+###### Art. 22e Principes[^29]
 
-2 Les décisions sont prises de manière consensuelle. En cas de désaccord, le recteur tranche.
+<sup>1</sup> La HEP gère de manière autonome l'ensemble de son personnel en collaboration avec le service en charge du personnel de l'Etat[^4].
 
-4
+<sup>2</sup> Une convention conclue entre la HEP et l'Etat, représenté par le service en charge du personnel et le service en charge de l'enseignement supérieur, précise la délégation et la répartition des tâches en matière de gestion du personnel dans le but d'assurer le respect de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^30] et ses règlements et directives d'application.
 
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+###### Art. 23 Cahier des charges
 
-4
+<sup>1</sup> Chaque collaborateur de la HEP exerce ses fonctions selon son cahier des charges.
 
-Art. 11a
+###### Art. 24 Engagements conjoints[^31]
 
-Exercice de la fonction 4
+<sup>1</sup> Le Comité de direction détermine précisément les raisons qui lui paraissent justifier l'engagement conjoint avec une autre haute école d'un membre du personnel d'enseignement et de recherche.
 
-1 Les membres du Comité de direction exercent leur fonction à plein temps.
-2 Pendant la durée de leur engagement, les membres du Comité de direction renoncent en principe à
+<sup>2</sup> Il consulte la Commission interinstitutionnelle.
 
-leur charge académique.
+<sup>3</sup> Les modalités de l'engagement conjoint, notamment en ce qui concerne le traitement, la caisse de pensions et leur répartition éventuelle, font l'objet d'une convention entre les institutions concernées.
 
-3 Des membres du Comité de direction peuvent être autorisés à exercer temporairement leur fonction à
+###### Art. 25 Commission du personnel
 
-un taux plus bas, notamment pour pouvoir concilier vie familiale et professionnelle et à condition que
-ces personnes consacrent l'entier de leur taux d'activité à leur tâche de direction.
+<sup>1</sup> La commission du personnel exerce les attributions prévues par la loi du 12 décembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers)[^30] et son règlement général d'application[^32] .
 
-Art. 11b
+## Section II Engagement du corps professoral
 
-Intégration au personnel d'enseignement et de recherche à l'issue du mandat 4
+###### Art. 26 Commission de planification
 
-1 Les membres du Comité de direction qui, à l'issue de leur mandat, répondent aux conditions définies
+<sup>1</sup> Le Comité de direction institue une commission de planification chargée de planifier pour une durée de cinq ans au maximum le maintien, la suppression ou la transformation des postes professoraux qui deviennent vacants ainsi que la création des nouveaux postes professoraux nécessaires.
 
-par les articles 42, 43 ou 44 LHEP, intègrent, s'ils en font la demande, le personnel d'enseignement et de
-recherche dans une fonction correspondant à leurs qualifications, sous réserve de la disponibilié d'un
-poste correspondant.
+<sup>2</sup> Le Comité de direction en fixe le fonctionnement.
 
-Art. 11c
+###### Art. 27 Commission de présentation
 
-Congé scientifique 4
+<sup>1</sup> Le Comité de direction constitue une commission de présentation, dont il définit la composition.
 
-1 Les membres du Comité de direction qui intègrent le personnel d'enseignement et de recherche à
+<sup>2</sup> La commission de présentation est chargée d'examiner les candidatures et de proposer l'engagement des membres du corps professoral au Comité de direction.
 
-l'issue de leur mandat peuvent solliciter un congé scientifique d'une durée maximale de six mois avec
-versement intégral de leur salaire.
-2 Le salaire versé correspond à celui de la fonction occupée au sein du personnel d'enseignement et de
+<sup>3</sup> La procédure de présentation fait l'objet d'une directive du Comité de direction.
 
-recherche.
+<sup>4</sup> Les travaux de la commission de présentation sont strictement confidentiels.
 
-3 Le congé fait l'objet d'une demande motivée indiquant les activités prévues pendant le congé.
-4 Le membre du Comité de direction qui sollicite un congé scientifique se récuse lors du traitement de
+###### Art. 28 Mise au concours[^33]
 
-sa demande. En cas de désaccord entre les deux membres restant, le département tranche.
+<sup>1</sup> Tout poste du corps professoral nouveau ou vacant est mis au concours et fait l'objet d'une annonce publique.
 
-5 Le Comité de direction tient compte, pour fixer la durée du congé, de la pertinence et de l'ampleur du
+<sup>2</sup> Toutefois, lorsque la HEP veut s'assurer la collaboration d'une personnalité éminente, un poste de professeur HEP ordinaire peut, à titre exceptionnel, être pourvu par voie d'appel.
 
-programme scientifique à suivre et de la durée des fonctions assumées par les intéressés au sein du
-Comité de direction.
+###### Art. 29 Engagement ad personam[^34]
 
-Art. 11d
+<sup>1</sup> Une personnalité possédant les qualifications requises au sens des articles 42 et 43 LHEP[^1], tant comme enseignant que comme chercheur, et exerçant ses activités pour une part au moins à la HEP, peut recevoir le titre de professeur HEP ordinaire ou de professeur HEP associé ad personam.
 
-Activités accessoires 4
+<sup>2</sup> Ce titre ne donne droit à aucune rémunération et n'entraîne pas la création d'un poste.
 
-1 Les activités accessoires sont exercées pour un tiers, pour le propre compte et sous la propre
+###### Art. 30 Communication[^35]
 
-responsabilité des membres du Comité de direction.
+<sup>1</sup> L'engagement de membres du corps professoral est communiqué pour information au service en charge de l'enseignement supérieur[^4].
 
-2 L'autorité d'engagement peut interdire aux membres du Comité de direction l'exercice d'une activité
+## Section III Engagement des chargés d'enseignement et des autres catégories d'enseignants
 
-accessoire notamment si elle est incompatible avec leur fonction.
+###### Art. 31 Chargé d'enseignement
 
-Art. 11e
+<sup>1</sup> Tout poste de chargé d'enseignement nouveau ou vacant est mis au concours et fait l'objet d'une annonce publique.
 
-Modalités de rétrocession 4
+###### Art. 32 Commission de présentation
 
-1 Les revenus perçus par les membres du Comité de direction au titre d'activités accessoires qui
+<sup>1</sup> Les candidatures à un poste de chargé d'enseignement sont examinées par une commission de présentation d'au moins trois membres, désignés par le Comité de direction.
 
-présentent un lien avec l'activité principale sont soumis aux modalités de rétrocession en vigueur pour
-le personnel de l'Etat de Vaud.
+<sup>2</sup> La procédure de présentation fait l'objet d'une directive du Comité de direction.
 
-4
+<sup>3</sup> Les travaux de la commission de présentation sont strictement confidentiels.
 
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+###### Art. 33 Intervenants extérieurs
 
-5
+<sup>1</sup> Les intervenants extérieurs sont engagés par contrat de durée déterminée. Ils sont rémunérés selon un barème de rétribution fixé par le Conseil d'Etat.
 
-Section II
-Art. 12
+## Section IV Renouvellement des fonctions et démission
 
-Conseil de la HEP
-Modalités d'élection et de désignation des membres du Conseil de la HEP
+###### Art. 34 Evaluation avant la fin de la période probatoire[^36]
 
-1 Le corps professoral, le corps intermédiaire, le personnel administratif et technique, les étudiants, les
+<sup>1</sup> Deux ans avant la fin de la période probatoire, les professeurs HEP ordinaires, les professeurs HEP associés et les chargés d'enseignement sont avisés par le Comité de direction qu'ils doivent remettre au responsable de l'unité ou de la filière à laquelle ils sont rattachés, dans un délai de deux mois, un rapport portant sur leurs activités telles que décrites dans le cahier des charges.
 
-praticiens formateurs et les directeurs d'établissements partenaires de formation constituent chacun
-un collège électoral distinct.
+<sup>2</sup> Ce rapport fait l'objet d'une évaluation par le responsable de l'unité ou de la filière qui donne un préavis. Le rapport et le préavis sont ensuite transmis au Comité de direction, lequel peut confirmer l'engagement ou y mettre fin conformément à l'article 47, alinéa 2 LHEP[^1].
 
-2 Les élections se déroulent au scrutin majoritaire à un tour au sein de chaque collège électoral. En cas
+<sup>3</sup> Lorsqu'ils font eux-mêmes l'objet d'une procédure d'évaluation, les responsables d'unité ou de filière transmettent leur rapport au membre du Comité de direction auquel ils sont rattachés.
 
-d'égalité, il est procédé par tirage au sort.
+<sup>4</sup> La procédure d'évaluation est fixée par une directive du Comité de direction.
 
-3 Les élections sont organisées par le Comité de direction, qui en précise les modalités par voie de
+###### Art. 35 Evaluation lors du renouvellement des fonctions[^37]
 
-directive.
+<sup>1</sup> Deux ans avant l'échéance de leur engagement, les professeurs HEP ordinaires, les professeurs HEP associés et les chargés d'enseignement font l'objet d'une procédure d'évaluation analogue à celle décrite à l'article 34 du présent règlement.
 
-Art. 13
+<sup>2</sup> Le Comité de direction renouvelle ou non l'engagement pour le début d'une année académique ; il en informe la personne concernée au moins six mois à l'avance.
 
-Organisation 4
+<sup>3</sup> S'il envisage de ne pas renouveler l'engagement, le Comité de direction en informe la personne concernée et l'invite à se déterminer à ce sujet.
 
-1 Le Conseil de la HEP se réunit en séance constitutive au plus tard dans les deux mois suivant les
+###### Art. 36 Démission
 
-élections, sous la présidence du président sortant de charge ou, à défaut, du recteur. Il élit son
-président, à la majorité absolue des membres présents.
-2 Pour le reste, le Conseil de la HEP s'organise lui-même.
+<sup>1</sup> La démission est en principe donnée pour la fin d'une année académique. La lettre de démission est adressée au Comité de direction par la voie de service, six mois au plus tard avant la fin de l'activité.
 
-Section III
-Art. 14
+###### Art. 37 Examens qui suivent la fin de l'enseignement[^38]
 
-Unité d'enseignement et de recherche
-Unité d'enseignement et de recherche 4
+<sup>1</sup> L'enseignant est tenu d'administrer les examens qui suivent la fin de son enseignement et qui précèdent le début des cours du semestre suivant. Aucune rétribution ou indemnité n'est due de ce chef.
 
-1 L'unité d'enseignement et de recherche (ci-après : l'UER) est une entité créée sur la base d'une
+## Section V Dispositions diverses
 
-thématique académique et professionnelle spécifique.
+###### Art. 38 Congé scientifique[^39] – a) Principe
 
-2 Elle regroupe les membres du personnel d'enseignement et de recherche dont le domaine de
+<sup>1</sup> Le professeur HEP ordinaire et le professeur HEP associé peuvent solliciter un congé scientifique après chaque période d'enseignement de six ans.
 
-compétence appartient à ces thématiques.
+<sup>2</sup> La durée du congé ne peut excéder douze mois. Le traitement est versé intégralement si le congé n'excède pas six mois ; à partir du septième mois, il est versé à 60%.
 
-Art. 15
+###### Art. 39 b) Conditions
 
-Organisation 4
+<sup>1</sup> Le congé fait l'objet d'une demande motivée dans laquelle l'enseignant indique les activités prévues en relation avec les objectifs suivants :
 
-1 Chaque UER est placée sous la responsabilité d'un membre du corps professoral désigné par le
+- a. approfondir ses connaissances ;
+- b. développer de nouvelles compétences ;
+- c. formuler de nouveaux projets de recherche ;
+- d. publier les résultats de recherches ;
+- e. établir des collaborations avec d'autres hautes écoles.
 
-Comité de direction pour une durée de trois ans, renouvelable.
+<sup>2</sup> La demande est adressée au responsable de l'UER qui la transmet, avec son préavis, au Comité de direction pour décision.
 
-Art. 16
+<sup>3</sup> Lorsque la requête émane d'un responsable d'UER, elle est adressée directement au recteur.
 
-Attributions 4
+<sup>4</sup> L'UER organise les suppléances nécessaires à la bonne marche de l'enseignement durant le congé.
 
-1 Dans son domaine de compétence, l'UER exerce les attributions suivantes :
+###### Art. 40 Suppléances[^40]
 
-4
+<sup>1</sup> Les fonctions de professeur HEP ordinaire, de professeur HEP associé et de chargé d'enseignement peuvent être temporairement assurées par des suppléants et suppléants invités.
 
-a.
+<sup>2</sup> Les suppléants et suppléants invités sont engagés par le Comité de direction sur proposition de l'UER concernée.
 
-assurer l'enseignement et toutes les tâches découlant de celui-ci dans le respect des plans d'études
-et dans le cadre des programmes placés sous la responsabilité des filières ;
+<sup>3</sup> Le barème de rétribution est fixé par le Conseil d'Etat.
 
-b.
+###### Art. 40a Modalités de rétrocession des revenus d'activités accessoires[^41]
 
-réaliser les activités de recherche, de développement et d'expertise ;
+<sup>1</sup> Les revenus d'activités accessoires autorisées qui présentent un lien avec l'activité principale exercée pour la haute école sont soumis à rétrocession, selon des modalités fixées par le Comité de direction et approuvées par le département.
 
-c.
+###### Art. 41 Indemnités
 
-participer à la formation doctorale ;
+<sup>1</sup> Les fonctions de responsable d'UER ou de filière peuvent faire l'objet d'une indemnisation sur décision du Comité de direction.
 
-d.
+<sup>2</sup> Les indemnités sont allouées par la HEP. Le département en fixe le montant sur la base d'un barème arrêté par le Conseil d'Etat.
 
-fournir des prestations de formation continue et de service ;
+###### Art. 41a Paiement du salaire en cas d'incapacité de travail[^42]
 
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+<sup>1</sup> En cas d'absence pour cause de maladie ou d'accident constaté par certificat médical, le salaire des professeurs HEP ordinaires, des professeurs HEP associés, des chargés d'enseignement et des professeurs formateurs au bénéfice du régime transitoire prévu par l'article 61a, alinéa 2, est payé en entier :
 
-6
+- durant les trois premiers mois d'engagement, pendant un mois.
+- dès le quatrième mois d'engagement, pendant les douze premiers mois et au quatre cinquième pendant les trois mois suivants.
 
-e.
+<sup>2</sup> Le droit au salaire cesse dès que le/la collaborateur-trice est reconnu-e définitivement invalide conformément aux dispositions régissant la Caisse de pensions de l'Etat de Vaud.
 
-garantir la qualité scientifique et la pertinence professionnelle de ces activités ;
+# Chapitre IV Praticien formateur
 
-f.
+###### Art. 42 Principes
 
-définir ses objectifs à l'intention du Comité de direction qui les approuve ;
+<sup>1</sup> Le praticien formateur est un enseignant qui concourt, sur le lieu de stage, à la formation des étudiants. Il assure notamment la transposition des acquis académiques vers l'enseignement.
 
-g.
+<sup>2</sup> Le praticien formateur accompagne le processus de formation et de certification des étudiants sur le lieu de stage.
 
-rendre compte de l'atteinte de ses objectifs dans un rapport annuel à l'intention du Comité de
-direction comprenant, le cas échéant, des mesures d'adaptation.
+<sup>3</sup> Les établissements partenaires de formation sont des établissements relevant de l'école obligatoire, du degré secondaire II ou des institutions d'enseignement spécialisé, dans tous les cas publics ou parapublics, qui accueillent des étudiants et qui réalisent, pour la HEP, les tâches de formation précisées à l'article 48 du présent règlement.
 
-Art. 17
+###### Art. 43 Affiliation
 
-Ressources
+<sup>1</sup> Le praticien formateur fait partie du corps enseignant de l'établissement scolaire ou de l'institution d'enseignement spécialisé auquel il appartient.
 
-1 L'UER dispose des ressources mises à sa disposition par le Comité de direction sur la base de ses
+<sup>2</sup> A ce titre, le praticien formateur est placé sous la responsabilité du directeur de l'établissement partenaire de formation concerné pour les activités d'enseignement qu'il dispense à ses élèves. Le directeur de l'établissement partenaire de formation veille à la qualité du cadre de travail qui est fait aux élèves lors des interventions des étudiants en stage.
 
-objectifs.
+<sup>3</sup> Pour ce qui concerne spécifiquement la formation que le praticien formateur dispense aux étudiants en stage, les dispositions de l'article 48 s'appliquent.
 
-Section IV
-Art. 18
+###### Art. 44 Conditions d'accès à la formation
 
-Filière
-Filière 4
+<sup>1</sup> En principe, l'accès à la formation certifiée de praticien formateur requiert une expérience professionnelle reconnue dans l'enseignement d'au moins dix ans.
 
-1 La filière organise l'enseignement en programmes de formation cohérents et reconnus au niveau
+###### Art. 45 Reconnaissance comme praticien formateur
 
-national et international.
+<sup>1</sup> Pour être reconnu comme praticien formateur, celui-ci doit :
 
-Art. 19
+- a. être porteur d'un titre l'autorisant à enseigner dans un secteur correspondant au titre visé par l'étudiant ;
+- b. justifier d'une formation spécifique certifiée de praticien formateur ;
+- c. en principe, exercer une activité d'enseignement au moins à un taux de 50%, décharges non comprises.
 
-Organisation 4
+<sup>2</sup> S'il remplit ces conditions, le praticien formateur peut demander à être inscrit sur la liste des praticiens formateurs de son établissement. En cas de refus de la part du directeur de l'établissement partenaire de formation, le praticien formateur peut saisir le département.
 
-1 La filière est placée sous la direction du directeur chargé de la formation. Son activité est coordonnée
+###### Art. 46 Désignation
 
-par un responsable de filière. Celui-ci est un membre du corps professoral désigné par le Comité de
-direction pour une durée de trois ans, renouvelable.
+<sup>1</sup> Sur proposition du Comité de direction, le département fixe le nombre de places de stage requises pour l'année académique.
 
-Art. 20
+<sup>2</sup> Sur proposition des directeurs d'établissements partenaires de formation, qui consultent les intéressés, les services employeurs établissent dans les meilleurs délais la liste départementale des praticiens formateurs désignés pour encadrer les étudiants stagiaires durant l'année académique.
 
-Attributions 4
+<sup>3</sup> Sur cette base, le Comité de direction affecte les étudiants aux différentes places de stage.
 
-1 La filière exerce les attributions suivantes :
+###### Art. 47 Désignation en cas de nombre insuffisant
 
-a.
+<sup>1</sup> Si le nombre de praticiens formateurs disponibles ne satisfait pas les besoins dans une discipline d'enseignement donnée ou un ordre d'enseignement, les services employeurs peuvent, en accord avec les directeurs d'établissements, autoriser le Comité de direction à attribuer des stagiaires à des enseignants dont la formation spécifique certifiée de praticien formateur sera entreprise dans les deux ans.
 
-organiser de manière durable et interdisciplinaire les activités d'enseignement et de formation de la
-HEP à l'intention d'une catégorie d'étudiants ou de participants définie ;
+<sup>2</sup> Le département règle les cas particuliers.
 
-b.
+###### Art. 48 Mandat
 
-concevoir les plans d'études à l'intention du Comité de direction qui les adopte ;
+<sup>1</sup> D'entente avec les directeurs d'établissements partenaires de formation, les services employeurs et les représentants des praticiens formateurs, la HEP définit le mandat de praticien formateur qui précise notamment ses tâches en ce qui concerne l'accueil, la formation et l'évaluation des étudiants sur le lieu de stage.
 
-c.
+<sup>2</sup> Le praticien formateur participe aux réunions convoquées par la HEP, ainsi qu'aux autres activités nécessaires à la bonne marche de la formation sur le lieu de stage. Il reste néanmoins lié prioritairement par ses obligations au sein de son établissement.
 
-préparer l'évaluation des plans d'études à l'intention du Comité de direction ;
+###### Art. 49 Conditions statutaires
 
-d.
+<sup>1</sup> Les conditions statutaires de l'activité du praticien formateur sont de la compétence du département.
 
-rendre compte de l'atteinte de ses objectifs dans un rapport annuel à l'intention du Comité de
-direction comprenant, le cas échéant, des mesures d'adaptation ;
+# Chapitre V Etudiants et auditeurs
 
-e.
+## Section I Définition
 
-définir ses objectifs à l'intention du Comité de direction qui les approuve ;
+###### Art. 50 Etudiant[^43]
 
-f.
+<sup>1</sup> Est étudiant celui qui est admis et immatriculé à la HEP en vue d'obtenir un titre correspondant au moins à un semestre d'études à plein temps.
 
-garantir la qualité scientifique et la pertinence professionnelle des activités mentionnées aux lettre a
-à c.
+###### Art. 51 Auditeurs, étudiants en mobilité, étudiants externes et participants à la formation continue
 
-Art. 21
+<sup>1</sup> Le Comité de direction peut autoriser des personnes à suivre des enseignements sous des conditions particulières. Il règle les différents statuts par voie de directives.
 
-Ressources
+## Section II Conditions générales d'admission
 
-1 La filière dispose des ressources mises à sa disposition par le Comité de direction.
+###### Art. 52 Principe
 
-4
+<sup>1</sup> L'admission n'est possible que pour le début d'un semestre académique, sauf décision contraire prise par le Comité de direction.
 
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+###### Art. 53 Bachelor et Diplôme d'enseignement pour les degrés préscolaire et primaire[^44]
 
-7
+<sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats en possession d'un des titres suivants ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission :
 
-Art. 22
+- a. un certificat de maturité gymnasiale ;
+- b. un titre d'une haute école universitaire ou spécialisée ;
+- c. une maturité spécialisée, orientation pédagogie ;
+- d. une maturité professionnelle ;
+- e. un titre jugé équivalent.
 
-Commission des études 4
+<sup>2</sup> Les candidats porteurs d'une maturité professionnelle doivent en outre avoir réussi l'examen complémentaire défini dans le règlement de la Conférence suisse des directeurs cantonaux de l'instruction publique (ci-après : CDIP) concernant la reconnaissance des certificats de maturité professionnelle pour l'admission dans les hautes écoles universitaires.
 
-1 Chaque filière dispose d'une commission des études présidée par le responsable de filière.
-2 Elle est composée de représentants du personnel d'enseignement et de recherche, des étudiants et
+<sup>3</sup> Le règlement d'études fixe les exigences spécifiques en matière de maîtrise des langues étrangères.
 
-des praticiens formateurs lorsqu'ils interviennent dans la filière concernée, désignés par le Comité de
-direction sur proposition du responsable de filière.
-3 La commission des études a pour mission d'appuyer le responsable de filière dans la conduite de
+###### Art. 54 Master en enseignement secondaire I et Diplôme d'enseignement pour le degré secondaire I[^45]
 
-celle-ci.
+<sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats en possession d'un Bachelor délivré par une haute école suisse, d'un titre jugé équivalent ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission.
 
-Section V
-Art. 22a
+<sup>2</sup> Pour être admis, le candidat doit en outre répondre aux exigences spécifiques à chaque discipline fixées par le règlement d'études, après consultation de la Commission interinstitutionnelle.
 
-Unité de service
-Unité de service 4
+<sup>3</sup> La liste des disciplines d'enseignement est fixée en fonction de la réglementation intercantonale sur la reconnaissance des titres.
 
-1 L'unité de service assure la réalisation de tâches transversales spécifiques, en matière de gestion
+###### Art. 55 Master of Advanced studies en enseignement secondaire II et Diplôme d'enseignement pour le degré secondaire II[^46]
 
-administrative, de gestion académique ou de soutien particulier.
+<sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats :
 
-Art. 22b
+- a. en possession d'un Master délivré par une haute école suisse, d'un titre jugé équivalent ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission ;
+- b. inscrits dans un programme menant à un Master organisé et/ou délivré conjointement par une autre haute école suisse et par la HEP.
 
-Organisation 4
+<sup>2</sup> Pour être admis, le candidat doit en outre répondre aux exigences spécifiques à chaque discipline fixées par le règlement d'études, après consultation de la Commission interinstitutionnelle.
 
-1 L'unité de service est placée sous la direction de l'un des membres du Comité de direction. Son
+<sup>3</sup> La liste des disciplines d'enseignement est fixée en fonction de la réglementation intercantonale sur la reconnaissance des titres.
 
-activité est coordonnée par un responsable d'unité.
+###### Art. 56 Master et Diplôme dans le domaine de la pédagogie spécialisée[^47]
 
-Art. 22c
+<sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats en possession d'un diplôme pour l'enseignement reconnu, au moins de niveau Bachelor, ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission.
 
-Attributions 4
+<sup>2</sup> Le règlement d'études fixe les modalités d'admission des porteurs d'un titre délivré par une haute école suisse dans un domaine d'études voisin, conformément à la réglementation intercantonale sur la reconnaissance des titres.
 
-1 L'unité de service exerce les attributions suivantes :
+###### Art. 57 Masters
 
-a.
+<sup>1</sup> L'accès à la procédure d'admission est ouvert aux candidats en possession d'un Bachelor délivré par la HEP ou une autre haute école suisse, d'un titre jugé équivalent ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission.
 
-organiser les activités propres à son champ de compétence spécifique en fonction des besoins du
-Comité de direction, des unités d'enseignement et de recherche et des filières ;
+<sup>2</sup> Les règlements d'études fixent les conditions particulières et les compléments éventuels en fonction des recommandations intercantonales.
 
-b.
+###### Art. 58 Master of Advanced Studies, Diplomas of Advanced Studies et Certificates of Advanced Studies
 
-garantir la qualité et la pertinence professionnelle de ces activités ;
+<sup>1</sup> Les règlements d'études de ces formations fixent les conditions et modalités d'admission.
 
-c.
+###### Art. 59 Décision d'admission et immatriculation[^48]
 
-définir son plan de développement à l'intention du Comité de direction qui l'approuve ;
+<sup>1</sup> Le Comité de direction admet à la HEP les candidats qui remplissent les conditions décrites aux articles 53 à 58.
 
-d.
+<sup>2</sup> Les candidats à l'admission ne doivent en outre pas avoir subi d'échec définitif au cours d'études précédentes menant au diplôme visé dans les cinq ans qui précèdent.
 
-rendre compte de l'atteinte de ses objectifs dans un rapport annuel à l'intention du Comité de
-direction comprenant, le cas échéant, des mesures d'adaptation.
+<sup>2bis</sup> Les candidats admis sont immatriculés à la HEP, sous réserve d'un désistement.
 
-Art. 22d
+<sup>3</sup> Les articles 61 à 71a du présent règlement sont réservés.
 
-Ressources 4
+## Section III Procédure
 
-1 L'unité de service dispose des ressources mises à sa disposition par le Comité de direction.
+###### Art. 60 Admission[^49]
 
-4
+<sup>1</sup> Les candidats déposent une demande d'admission et un dossier de candidature auprès de la HEP.
 
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+<sup>2</sup> Seuls sont pris en compte les demandes d'admission et les dossiers de candidature déposés dans les délais fixés par le Comité de direction.
 
-8
+<sup>3</sup> Le Comité de direction peut échelonner les délais de remise des différentes pièces du dossier de candidature.
 
-Chapitre III
+###### Art. 61 Dossier de candidature[^50]
 
-Personnel
+<sup>1</sup> Le dossier de candidature comprend nécessairement les pièces suivantes :
 
-Section I
+- a. les copies des titres obtenus ;
+- b. ...
+- c. une déclaration de santé sous pli fermé ;
+- d. un extrait du casier judiciaire ne remontant pas à plus de trois mois ;
+- e. ...
+- f. les attestations de séjours linguistiques.
 
-Dispositions générales
+<sup>1bis</sup> Les règlements d'études et les directives du Comité de direction énumèrent les pièces additionnelles nécessaires.
 
-Art. 22e
+<sup>1ter</sup> Lors du dépôt du dossier de candidature, le candidat est tenu de transmettre des renseignements exacts et complets.
 
-Principes 4
+<sup>1quater</sup> Toute omission ou remise de documents falsifiés peut conduire au refus de l'admission.
 
-1 La HEP gère de manière autonome l'ensemble de son personnel en collaboration avec le service en
+<sup>2</sup> Si le dossier de candidature est incomplet, la HEP impartit un délai au candidat pour produire les pièces manquantes.
 
-charge du personnel de l'Etat[B].
+<sup>3</sup> Si le candidat ne donne pas suite à cette requête dans le délai fixé, il est statué en l'état du dossier.
 
-2 Une convention conclue entre la HEP et l'Etat, représenté par le service en charge du personnel et le
+###### Art. 62 Casier judiciaire
 
-service en charge de l'enseignement supérieur, précise la délégation et la répartition des tâches en
-matière de gestion du personnel dans le but d'assurer le respect de la loi du 12 novembre 2001 sur le
-personnel de l'Etat de Vaud[D] et ses règlements et directives d'application.
-[B] Voir l'organigramme de l'Etat de Vaud
-[D] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+<sup>1</sup> L'admission peut être refusée au vu du casier judiciaire d'un candidat si l'infraction mentionnée est incompatible avec la profession d'enseignant.
 
-Art. 23
+###### Art. 63 Etat de santé
 
-Cahier des charges
+<sup>1</sup> En cas de problèmes de santé, le médecin conseil de la HEP, nommé par le médecin cantonal, rencontre le candidat pour déterminer les éventuelles suites à donner. Si ces problèmes sont incompatibles avec l'exercice de la profession d'enseignant, le médecin conseil transmet ses conclusions et propositions au Comité de direction, qui statue.
 
-1 Chaque collaborateur de la HEP exerce ses fonctions selon son cahier des charges.
+###### Art. 64 Finance d'inscription[^51]
 
-Art. 24
+<sup>1</sup> Une finance d'inscription de Fr. 100.-, non remboursable, est perçue lors du dépôt de la candidature.
 
-Engagements conjoints 4
+<sup>2</sup> Si le candidat ne s'est pas acquitté de la finance d'inscription à l'échéance du délai fixé conformément à l'article 60, la HEP lui impartit un ultime délai de 10 jours pour effectuer le paiement.
 
-1 Le Comité de direction détermine précisément les raisons qui lui paraissent justifier l'engagement
+<sup>3</sup> Si le paiement n'est pas effectué au terme du délai fixé, le dossier de candidature est refusé.
 
-conjoint avec une autre haute école d'un membre du personnel d'enseignement et de recherche.
-2 Il consulte la Commission interinstitutionnelle.
+###### Art. 65 Limitation des admissions[^52] – a) Bachelor et Diplôme d'enseignement pour les degrés préscolaire et primaire
 
-3 Les modalités de l'engagement conjoint, notamment en ce qui concerne le traitement, la caisse de
+<sup>1</sup> Lorsque le nombre de places de formation pratique disponibles est inférieur au nombre de candidats remplissant les conditions d'admission, une limitation des admissions est instaurée.
 
-pensions et leur répartition éventuelle, font l'objet d'une convention entre les institutions concernées.
+<sup>2</sup> Sont retenus, par ordre de priorité, les candidats :
 
-Art. 25
+- a. qui ont déposé un dossier dans le cadre de la procédure de l'année précédente et qui n'ont pas été retenus lors de l'application des mesures de limitation des admissions ;
+- b. qui disposent, à l'échéance du délai fixé pour le dépôt de la demande d'admission, de l'un des titres requis pour l'admission ;
+- c. qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
 
-Commission du personnel
+###### Art. 66 b) Master en enseignement secondaire I et Diplômes d'enseignement pour le degré secondaire I[^53]
 
-1 La commission du personnel exerce les attributions prévues par la loi du 12 décembre 2001 sur le
+<sup>1</sup> Lorsque le nombre de places de formation pratique disponibles par discipline d'enseignement est inférieur au nombre de candidats remplissant les conditions d'admission, une limitation des admissions est instaurée.
 
-personnel de l'Etat de Vaud (ci-après : LPers)[D] et son règlement général d'application[E] .
-[D] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+<sup>2</sup> Sont retenus, par ordre de priorité, les candidats :
 
-[E] Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud
+- a. qui répondent aux conditions de l'admission dans le plus de disciplines enseignables au degré secondaire I ;
+- b. qui ont déjà déposé un dossier dans le cadre de la procédure des années précédentes et qui cumulent le plus de refus d'admission lors de l'application des mesures de limitation des admissions ;
+- c. qui disposent, à l'échéance du délai fixé pour le dépôt de la demande d'admission, de l'un des titres requis pour l'admission ;
+- d. qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
 
-(BLV 172.31.1)
+###### Art. 67 c) Master of advanced studies en enseignement secondaire II et[^54] – c) diplôme d'enseignement pour le degré secondaire II
 
-Section II
-Art. 26
+<sup>1</sup> Lorsque le nombre de places de formation pratique disponibles par discipline d'enseignement est inférieur au nombre de candidats remplissant les conditions d'admission, une limitation des admissions est instaurée.
 
-Engagement du corps professoral
-Commission de planification
+<sup>2</sup> Sont retenus, par ordre de priorité, les candidats :
 
-1 Le Comité de direction institue une commission de planification chargée de planifier pour une durée
+- a. dont la discipline concernée constitue la première discipline des études de Master ;
+- b. qui ont déjà déposé un dossier dans le cadre de la procédure des années précédentes et qui cumulent le plus de refus d'admission lors de l'application des mesures de limitation des admissions ;
+- c. qui disposent, à l'échéance du délai fixé pour le dépôt de la demande d'admission, d'un doctorat dans la discipline concernée ;
+- d. qui sont inscrits dans un programme menant à un Master portant sur la discipline concernée, délivré conjointement par une autre haute école suisse et par la HEP ;
+- e. qui disposent de l'un des titres requis à l'article 55 du présent règlement au délai fixé à l'article 60 du présent règlement ;
+- f. qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
 
-de cinq ans au maximum le maintien, la suppression ou la transformation des postes professoraux qui
-deviennent vacants ainsi que la création des nouveaux postes professoraux nécessaires.
+###### Art. 68 d) Master et Diplôme dans le domaine de la pédagogie spécialisée orientation enseignement spécialisé[^55]
 
-4
+<sup>1</sup> Lorsque le nombre de places de formation pratique disponibles est inférieur au nombre de candidats remplissant les conditions d'admission, une limitation des admissions est instaurée.
 
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+<sup>2</sup> Sont retenus, par ordre de priorité, les candidats :
 
-9
+- a. qui disposent d'un diplôme pour l'enseignement reconnu ;
+- b. qui ont déposé un dossier dans le cadre de la procédure de l'année précédente et qui n'ont pas été retenus lors de l'application des mesures de limitation des admissions ;
+- c. qui disposent, à l'échéance du délai fixé pour le dépôt de la demande d'admission, de l'un des titres requis pour l'admission ;
+- d. qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
 
-2 Le Comité de direction en fixe le fonctionnement.
+###### Art. 68a e) Master et Diplôme dans le domaine de la pédagogie spécialisée orientation éducation précoce spécialisée[^56]
 
-Art. 27
+<sup>1</sup> Lorsque le nombre de places de formation pratique disponibles est inférieur au nombre de candidats remplissant les conditions d'admission, une limitation des admissions est instaurée.
 
-Commission de présentation
+<sup>2</sup> Sont retenus, par ordre de priorité, les candidats :
 
-1 Le Comité de direction constitue une commission de présentation, dont il définit la composition.
-2 La commission de présentation est chargée d'examiner les candidatures et de proposer l'engagement
+- a. qui ont déposé un dossier dans le cadre de la procédure de l'année précédente et qui n'ont pas été retenus lors de l'application des mesures de limitation des admissions ;
+- b. qui peuvent faire valoir le plus d'heures d'expérience attestée en milieu professionnel enfant-famille ou enfant-collectivité.
 
-des membres du corps professoral au Comité de direction.
+###### Art. 69 Epreuves de concours
 
-3 La procédure de présentation fait l'objet d'une directive du Comité de direction.
-4 Les travaux de la commission de présentation sont strictement confidentiels.
+<sup>1</sup> Lorsque la limitation des admissions est instaurée et qu'il n'a pas été possible de départager les candidats retenus en fonction des autres critères de priorité, la HEP organise à leur intention des épreuves de concours dont le contenu est précisé dans les règlements d'études.
 
-Art. 28
+<sup>2</sup> Sont retenus les candidats qui obtiennent le plus de points.
 
-Mise au concours 4
+###### Art. 70 Admission sur dossier et admission avec validation des acquis de l'expérience[^57]
 
-1 Tout poste du corps professoral nouveau ou vacant est mis au concours et fait l'objet d'une annonce
+<sup>1</sup> Pour autant que les exigences de la reconnaissance intercantonale des titres le permettent, les règlements d'études des différentes filières peuvent prévoir une admission sur dossier ou une admission avec validation des acquis de l'expérience (VAE).
 
-publique.
+<sup>2</sup> …
 
-2 Toutefois, lorsque la HEP veut s'assurer la collaboration d'une personnalité éminente, un poste de
+###### Art. 70a Finances[^58] – a) Admission sur dossier
 
-professeur HEP ordinaire peut, à titre exceptionnel, être pourvu par voie d'appel.
+<sup>1</sup> Le candidat à l'admission sur dossier s'acquitte, en sus de la finance d'inscription prévue à l'article 64 du présent règlement, d'une finance non remboursable de Fr. 200.- à titre de frais de traitement de la demande.
 
-Art. 29
+<sup>2</sup> Les frais de traitement de la demande sont perçus par la HEP lors de l'inscription.
 
-Engagement ad personam 4
+###### Art. 70b b) Admission avec validation des acquis de l'expérience[^59]
 
-1 Une personnalité possédant les qualifications requises au sens des articles 42 et 43 LHEP[A], tant
+<sup>1</sup> Le candidat à l'admission avec VAE s'acquitte, en sus de la finance d'inscription prévue à l'article 64 du présent règlement, d'une finance non remboursable de Fr. 100.- à titre de frais de traitement de la demande.
 
-comme enseignant que comme chercheur, et exerçant ses activités pour une part au moins à la HEP,
-peut recevoir le titre de professeur HEP ordinaire ou de professeur HEP associé ad personam.
-2 Ce titre ne donne droit à aucune rémunération et n'entraîne pas la création d'un poste.
+<sup>2</sup> Les frais de traitement de la demande sont perçus par la HEP lors de l'inscription.
 
-[A] Loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11)
+<sup>3</sup> Si le candidat choisit de poursuivre la préparation d'un dossier de VAE, il s'acquitte simultanément auprès de la HEP d'une finance non remboursable de Fr. 1'000.-, destinée à couvrir une partie des frais de constitution du dossier et d'entretien d'évaluation.
 
-Art. 30
+###### Art. 71 Changement de filière
 
-Communication 4
+<sup>1</sup> L'étudiant qui désire changer de filière d'études au sein de la HEP doit remplir les conditions d'admission de sa nouvelle filière.
 
-1 L'engagement de membres du corps professoral est communiqué pour information au service en
+<sup>2</sup> Les règlements de filière précisent le délai pendant lequel le changement est autorisé.
 
-charge de l'enseignement supérieur[B].
+<sup>3</sup> Le changement de filière n'est pas autorisé lorsque l'étudiant a été exclu pour des motifs correspondant aux lettres a à d de l'article 75 du présent règlement.
 
-[B] Voir l'organigramme de l'Etat de Vaud
+###### Art. 71a Immatriculation[^60]
 
-Section III
-Art. 31
+<sup>1</sup> Lors de l'immatriculation, le futur étudiant est tenu de se présenter notamment avec :
 
-Engagement des chargés d'enseignement et des autres
-catégories d'enseignants
-Chargé d'enseignement
+- a. ses papiers d'identité, et, le cas échéant, visa ou permis de séjour valable ;
+- b. les originaux des titres obtenus ou des copies certifiées ;
+- c. l'ensemble des données nécessaires à l'application des accords intercantonaux et requises par l'Office fédéral de la statistique.
 
-1 Tout poste de chargé d'enseignement nouveau ou vacant est mis au concours et fait l'objet d'une
+<sup>2</sup> Les règlements d'études et les directives du Comité de direction énumèrent les pièces additionnelles nécessaires.
 
-annonce publique.
+## Section IV Arrêt des études
 
-4
+###### Art. 72 Congés[^61]
 
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+<sup>1</sup> Sur demande écrite de l'étudiant, le Comité de direction peut accorder un congé d'un ou de deux semestres.
 
-10
+<sup>2</sup> Le congé est renouvelable une fois aux conditions fixées par le Comité de direction.
 
-Art. 32
+<sup>3</sup> Pendant le congé, l'étudiant conserve son statut. A ce titre, il est redevable de la taxe d'études et de la taxe semestrielle, sous réserve d'une décision contraire du Comité de direction.
 
-Commission de présentation
+###### Art. 73 Départ[^62]
 
-1 Les candidatures à un poste de chargé d'enseignement sont examinées par une commission de
+<sup>1</sup> L'étudiant qui désire arrêter définitivement ses études le communique par écrit au Comité de direction.
 
-présentation d'au moins trois membres, désignés par le Comité de direction.
+<sup>2</sup> Si la demande de départ est déposée moins de trois mois après le début d'un semestre, le Comité de direction prend acte de la demande et exmatricule l'étudiant.
 
-2 La procédure de présentation fait l'objet d'une directive du Comité de direction.
-3 Les travaux de la commission de présentation sont strictement confidentiels.
+<sup>3</sup> Si la demande de départ est déposée trois mois ou plus après le début d'un semestre, l'étudiant n'est exmatriculé qu'à l'issue de la session d'examen suivant la réception de cette demande. Le Comité de direction peut admettre des exceptions pour de justes motifs.
 
-Art. 33
+<sup>4</sup> Dans tous les cas, le Comité de Direction communique sa décision à l'étudiant dans les meilleurs délais.
 
-Intervenants extérieurs
+<sup>5</sup> En cas de nouvelle admission, les résultats acquis avant l'exmatriculation restent acquis durant cinq ans.
 
-1 Les intervenants extérieurs sont engagés par contrat de durée déterminée. Ils sont rémunérés selon
+###### Art. 74 Echec définitif[^63]
 
-un barème de rétribution fixé par le Conseil d'Etat.
+<sup>1</sup> L'étudiant qui échoue définitivement dans les cas prévus par les règlements d'études le concernant n'est plus autorisé à poursuivre ses études dans le même programme à la HEP. Il est exmatriculé.
 
-Section IV
-Art. 34
+<sup>2</sup> La décision émane du Comité de direction.
 
-Renouvellement des fonctions et démission
-Evaluation avant la fin de la période probatoire 4
+<sup>3</sup> En cas d'admission dans un autre programme, les résultats acquis avant l'exmatriculation dans des éléments de formation communs aux deux programmes restent acquis durant cinq ans.
 
-1 Deux ans avant la fin de la période probatoire, les professeurs HEP ordinaires, les professeurs HEP
+###### Art. 74a Exmatriculation[^64]
 
-associés et les chargés d'enseignement sont avisés par le Comité de direction qu'ils doivent remettre
-au responsable de l'unité ou de la filière à laquelle ils sont rattachés, dans un délai de deux mois, un
-rapport portant sur leurs activités telles que décrites dans le cahier des charges.
-2 Ce rapport fait l'objet d'une évaluation par le responsable de l'unité ou de la filière qui donne un
+<sup>1</sup> Est exmatriculé l'étudiant qui :
 
-préavis. Le rapport et le préavis sont ensuite transmis au Comité de direction, lequel peut confirmer
-l'engagement ou y mettre fin conformément à l'article 47, alinéa 2 LHEP[A].
-3 Lorsqu'ils font eux-mêmes l'objet d'une procédure d'évaluation, les responsables d'unité ou de filière
+- a. a obtenu le titre ;
+- b. est exclu pour cause d'échec définitif ;
+- c. est exclu suite à des sanctions disciplinaires ;
+- d. ne s'est pas acquitté des taxes d'études et semestrielle après un rappel ;
+- e. a renoncé par écrit ou a abandonné sa formation.
 
-transmettent leur rapport au membre du Comité de direction auquel ils sont rattachés.
-4 La procédure d'évaluation est fixée par une directive du Comité de direction.
+<sup>2</sup> L'exmatriculation entraîne une interdiction de reprise des études dans le même programme d'études durant une période de cinq ans dans les cas prévus aux lettres b) et c) de l'alinéa 1 du présent article. Dans le cas d'une sanction disciplinaire relevant d'un comportement incompatible avec l'exercice de la fonction d'enseignant, l'interdiction de reprise des études peut être prolongée par le Comité de direction au-delà de la durée prévue et étendue à d'autres programmes.
 
-[A] Loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11)
+<sup>3</sup> Dans les cas prévus aux lettres d) et e) de l'alinéa 1 du présent article, l'étudiant peut présenter une demande de réadmission. Dans le cas d'un non-paiement des taxes, la dette reste redevable en cas de nouvelle demande d'admission et l'étudiant ne pourra être réadmis qu'après règlement de sa dette
 
-Art. 35
+<sup>4</sup> Une nouvelle admission à la HEP est exclue :
 
-Evaluation lors du renouvellement des fonctions 4
+- a. après un second échec définitif dans le même programme ;
+- b. après un troisième échec définitif dans plusieurs programmes.
 
-1 Deux ans avant l'échéance de leur engagement, les professeurs HEP ordinaires, les professeurs HEP
+<sup>5</sup> Suite à une décision d'exmatriculation et en cas de reprise d'études, l'étudiant est astreint à se présenter à une procédure d'admission et d'immatriculation.
 
-associés et les chargés d'enseignement font l'objet d'une procédure d'évaluation analogue à celle
-décrite à l'article 34 du présent règlement.
+<sup>6</sup> Pour une formation organisée en coopération, l'exmatriculation est gérée par la haute école d'immatriculation.
 
-2 Le Comité de direction renouvelle ou non l'engagement pour le début d'une année académique ; il en
+<sup>7</sup> L'exmatriculation implique l'invalidation de la carte d'étudiant et des accès informatiques.
 
-informe la personne concernée au moins six mois à l'avance.
+<sup>8</sup> La HEP adresse à l'étudiant exmatriculé une confirmation écrite de son exmatriculation.
 
-3 S'il envisage de ne pas renouveler l'engagement, le Comité de direction en informe la personne
+## Section V Sanctions disciplinaires
 
-concernée et l'invite à se déterminer à ce sujet.
+###### Art. 75 Violation de ses obligations par l'étudiant[^65]
 
-Art. 36
+<sup>1</sup> Est passible de sanctions disciplinaires l'étudiant qui :
 
-Démission
+- a. se rend coupable de fraude ou de plagiat lors de l'admission ou d'une procédure d'évaluation ;
+- b. ne se conforme pas aux règles et consignes en vigueur dans les lieux de stages et à la HEP ;
+- c. manifeste un comportement incompatible avec l'exercice de la profession d'enseignant ;
+- d. ...
 
-1 La démission est en principe donnée pour la fin d'une année académique. La lettre de démission est
+<sup>2</sup> En règle générale, la suspension et l'exclusion ne peuvent être prononcées qu'après un avertissement. Toutefois, en cas de violation grave de ses devoirs, l'étudiant peut être suspendu ou exclu sans avertissement préalable.
 
-adressée au Comité de direction par la voie de service, six mois au plus tard avant la fin de l'activité.
-4
+###### Art. 76 Procédure
 
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+<sup>1</sup> L'étudiant doit être entendu par l'autorité appelée à statuer.
 
-11
+<sup>2</sup> Le prononcé disciplinaire émane du Comité de direction sur préavis du responsable de filière. Il est notifié par écrit avec indication des motifs et de la voie de recours.
 
-Art. 37
+## Section VI Taxes
 
-Examens qui suivent la fin de l'enseignement 4
+###### Art. 77 Taxe d'études[^66]
 
-1 L'enseignant est tenu d'administrer les examens qui suivent la fin de son enseignement et qui
+<sup>1</sup> Les étudiants et les auditeurs s'acquittent d'une taxe d'études se montant à Fr. 300.- par semestre.
 
-précèdent le début des cours du semestre suivant. Aucune rétribution ou indemnité n'est due de ce
-chef.
+<sup>2</sup> Les délais pour le paiement des taxes sont fixés par le Comité de direction.
 
-Section V
-Art. 38
+###### Art. 78 Dispense[^67]
 
-Dispositions diverses
-Congé scientifique 4
+<sup>1</sup> Sauf cas de force majeure, le congé, l'arrêt définitif des études ou l'exclusion en cours de semestre ne dispense pas du paiement de la taxe d'études relative au semestre courant.
 
-a) Principe
+###### Art. 79 Dégrèvement
 
-1 Le professeur HEP ordinaire et le professeur HEP associé peuvent solliciter un congé scientifique
+<sup>1</sup> Les étudiants de vingt-cinq ans au plus dont un frère ou une soeur est également élève, étudiant ou en formation professionnelle, ainsi que les étudiants ayant charge de famille bénéficient d'un dégrèvement. Le Comité de direction en fixe le montant.
 
-après chaque période d'enseignement de six ans.
+###### Art. 80 Taxe semestrielle
 
-2 La durée du congé ne peut excéder douze mois. Le traitement est versé intégralement si le congé
+<sup>1</sup> Les étudiants et les auditeurs s'acquittent d'une taxe semestrielle de Fr. 100.- pour permettre notamment l'organisation de manifestations et d'activités en marge du programme officiel ainsi que le financement de l'Association des étudiants.
 
-n'excède pas six mois ; à partir du septième mois, il est versé à 60%.
+<sup>2</sup> La perception est assurée par la HEP. Le Comité de direction décide du montant destiné à l'Association des étudiants après consultation de cette dernière.
 
-Art. 39
+<sup>3</sup> Sauf cas de force majeure, le congé, l'arrêt définitif des études ou l'exclusion en cours de semestre ne dispense pas du paiement de la taxe semestrielle relative au semestre courant.
 
-b) Conditions
+###### Art. 81 Délais[^68]
 
-1 Le congé fait l'objet d'une demande motivée dans laquelle l'enseignant indique les activités prévues
+<sup>1</sup> Les délais pour le paiement de la taxe d'études et de la taxe semestrielle sont fixés par le Comité de direction. Les étudiants en sont informés suffisamment tôt.
 
-en relation avec les objectifs suivants :
-a.
+## Section VII Associations des étudiants et des anciens étudiants
 
-approfondir ses connaissances ;
+###### Art. 82 Principe
 
-b.
+<sup>1</sup> Les étudiants de la HEP peuvent former une association au sens des articles 60 et suivants du Code civil suisse[^69]. L'article 9 du présent règlement s'applique par analogie.
 
-développer de nouvelles compétences ;
+<sup>2</sup> Les étudiants qui ne désirent pas faire partie de l'Association en informent par écrit le Comité de direction.
 
-c.
+###### Art. 83 Tâches
 
-formuler de nouveaux projets de recherche ;
+<sup>1</sup> L'Association des étudiants représente les étudiants vis-à-vis du Comité de direction et défend leurs intérêts.
 
-d.
+<sup>2</sup> Elle peut proposer des prestations de service et des activités culturelles ou sportives à ses membres ou à l'ensemble de la communauté de la HEP.
 
-publier les résultats de recherches ;
+###### Art. 84 Financement
 
-e.
+<sup>1</sup> L'Association des étudiants reçoit la part de la taxe semestrielle qui lui revient.
 
-établir des collaborations avec d'autres hautes écoles.
+###### Art. 85 Alumni
 
-2 La demande est adressée au responsable de l'UER qui la transmet, avec son préavis, au Comité de
+<sup>1</sup> Les anciens étudiants de la HEP peuvent former une association. Le Comité de direction peut lui accorder un soutien.
 
-direction pour décision.
+## Section VIII Dispositions diverses
 
-3 Lorsque la requête émane d'un responsable d'UER, elle est adressée directement au recteur.
-4 L'UER organise les suppléances nécessaires à la bonne marche de l'enseignement durant le congé.
+###### Art. 86 Présence
 
-Art. 40
+<sup>1</sup> La présence des étudiants est obligatoire dans le cadre des stages de formation pratique, ainsi que dans certains séminaires identifiés par le règlement d'études ou le plan d'études.
 
-Suppléances 2, 4
+<sup>2</sup> Dans les autres enseignements, l'octroi des crédits d'études ne peut être lié à la présence. L'étudiant est responsable de se tenir informé du contenu de l'enseignement et des consignes de travail ou d'évaluation.
 
-1 Les fonctions de professeur HEP ordinaire, de professeur HEP associé et de chargé d'enseignement
+###### Art. 87 Rétribution du stage professionnel
 
-peuvent être temporairement assurées par des suppléants et suppléants invités.
+<sup>1</sup> Le règlement d'études peut prévoir, durant la dernière partie de la formation, un stage professionnel sous forme d'un enseignement à temps partiel.
 
-2 Les suppléants et suppléants invités sont engagés par le Comité de direction sur proposition de l'UER
+<sup>2</sup> L'étudiant accomplit son stage professionnel dans des classes tenues par des praticiens formateurs ou en qualité de maître stagiaire. Dans le premier cas, il reçoit une indemnité unique dont le montant est fixé par le département. Dans le second cas, il reçoit une rémunération dont le montant est déterminé par l'autorité d'engagement.
 
-concernée.
+###### Art. 88 Mesures médicales
 
-3 Le barème de rétribution est fixé par le Conseil d'Etat.
+<sup>1</sup> Le médecin cantonal désigne un médecin conseil de la HEP. En cas de problème de santé qui pourrait constituer une entrave à la formation concernée, notamment dans sa partie pratique, le médecin conseil rencontre l'étudiant pour déterminer les éventuelles suites à donner. Il fait part de son préavis au Comité de direction, qui statue.
 
-4
-2
+# Chapitre VI Promotion de l'égalité et médiation
 
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-Modifié par le règlement du 25.06.2014 entré en vigueur le 01.07.2014
+###### Art. 89 Instance pour la promotion de l'égalité
 
-12
+<sup>1</sup> Le Comité de direction institue une instance indépendante chargée de la promotion de l'égalité, notamment entre femmes et hommes.
 
-Art. 40a
+###### Art. 90 Médiation
 
-Modalités de rétrocession des revenus d'activités accessoires 4
+<sup>1</sup> Le Comité de direction met sur pied une instance indépendante chargée de la médiation, dont la mission est d'offrir un processus de traitement des conflits, confidentiel et volontaire, visant au maintien ou au rétablissement de relations de travail ou d'études acceptables pour tous.
 
-1 Les revenus d'activités accessoires autorisées qui présentent un lien avec l'activité principale exercée
+# Chapitre VII Commission de recours
 
-pour la haute école sont soumis à rétrocession, selon des modalités fixées par le Comité de direction et
-approuvées par le département.
+###### Art. 91 Décisions sujettes à recours[^70]
 
-Art. 41
+<sup>1</sup> La Commission de recours (ci-après : La Commission) connaît des recours contre les décisions rendues sur réclamation par le Comité de Direction.
 
-Indemnités
+- a. ...
+- b. ...
+- c. ...
+- d. ...
 
-1 Les fonctions de responsable d'UER ou de filière peuvent faire l'objet d'une indemnisation sur décision
+###### Art. 92 Désignation
 
-du Comité de direction.
+<sup>1</sup> Le président et les membres de la Commission sont choisis en dehors de la HEP et des praticiens formateurs.
 
-2 Les indemnités sont allouées par la HEP. Le département en fixe le montant sur la base d'un
+<sup>2</sup> Le président doit avoir une formation juridique complète. Les autres membres doivent être compétents dans le domaine d'activité de la Commission.
 
-barème arrêté par le Conseil d'Etat.
+###### Art. 93 Organisation[^71]
 
-Art. 41a
+<sup>1</sup> La Commission s'organise elle-même ; elle adopte son propre règlement.
 
-Paiement du salaire en cas d'incapacité de travail 4
+<sup>2</sup> Elle dispose d'un secrétariat dont les frais sont pris en charge par le département.
 
-1 En cas d'absence pour cause de maladie ou d'accident constaté par certificat médical, le salaire des
+###### Art. 94 Statut des membres[^72]
 
-professeurs HEP ordinaires, des professeurs HEP associés, des chargés d'enseignement et des
-professeurs formateurs au bénéfice du régime transitoire prévu par l'article 61a, alinéa 2, est payé en
-entier :
--
+<sup>1</sup> Le président et les membres de la Commission exercent leur fonction à titre accessoire.
 
-durant les trois premiers mois d'engagement, pendant un mois.
+<sup>2</sup> Ils bénéficient d'une indemnité dont le montant est fixé par le Conseil d'Etat et qui est prise en charge par le département.
 
--
+###### Art. 95 Incompatibilités[^73]
 
-dès le quatrième mois d'engagement, pendant les douze premiers mois et au quatre
-cinquième pendant les trois mois suivants.
+<sup>1</sup> Le président et les membres de la Commission ne peuvent exercer une activité susceptible de nuire à l'exercice de leur fonction, à l'indépendance de la Commission ou à sa réputation.
 
-2 Le droit au salaire cesse dès que le/la collaborateur-trice est reconnu-e définitivement invalide
+<sup>2</sup> Les époux, les conjoints de frères ou sœurs, les parents et alliés en ligne directe et, dans la ligne collatérale, les parents et alliés jusqu'au troisième degré inclusivement ne peuvent siéger simultanément à la Commission.
 
-conformément aux dispositions régissant la Caisse de pensions de l'Etat de Vaud.
+<sup>3</sup> Les parents, conjoints ou enfants des membres du Comité de direction ou des membres du personnel d'enseignement et de recherche de la HEP ne peuvent siéger au sein de la Commission.
 
-Chapitre IV
-Art. 42
+# Chapitre VIII Dispositions transitoires et finales
 
-Praticien formateur
+###### Art. 96 Mise en vigueur
 
-Principes
+<sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er août 2009.
 
-1 Le praticien formateur est un enseignant qui concourt, sur le lieu de stage, à la formation des
-
-étudiants. Il assure notamment la transposition des acquis académiques vers l'enseignement.
-
-2 Le praticien formateur accompagne le processus de formation et de certification des étudiants sur le
-
-lieu de stage.
-
-3 Les établissements partenaires de formation sont des établissements relevant de l'école obligatoire,
-
-du degré secondaire II ou des institutions d'enseignement spécialisé, dans tous les cas publics ou
-parapublics, qui accueillent des étudiants et qui réalisent, pour la HEP, les tâches de formation
-précisées à l'article 48 du présent règlement.
-
-Art. 43
-
-Affiliation
-
-1 Le praticien formateur fait partie du corps enseignant de l'établissement scolaire ou de l'institution
-
-d'enseignement spécialisé auquel il appartient.
-
-4
-
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-
-13
-
-2 A ce titre, le praticien formateur est placé sous la responsabilité du directeur de l'établissement
-
-partenaire de formation concerné pour les activités d'enseignement qu'il dispense à ses élèves. Le
-directeur de l'établissement partenaire de formation veille à la qualité du cadre de travail qui est fait
-aux élèves lors des interventions des étudiants en stage.
-3 Pour ce qui concerne spécifiquement la formation que le praticien formateur dispense aux étudiants
-
-en stage, les dispositions de l'article 48 s'appliquent.
-
-Art. 44
-
-Conditions d'accès à la formation
-
-1 En principe, l'accès à la formation certifiée de praticien formateur requiert une expérience
-
-professionnelle reconnue dans l'enseignement d'au moins dix ans.
-
-Art. 45
-
-Reconnaissance comme praticien formateur
-
-1 Pour être reconnu comme praticien formateur, celui-ci doit :
-
-a.
-
-être porteur d'un titre l'autorisant à enseigner dans un secteur correspondant au titre visé par
-l'étudiant ;
-
-b.
-
-justifier d'une formation spécifique certifiée de praticien formateur ;
-
-c.
-
-en principe, exercer une activité d'enseignement au moins à un taux de 50%, décharges non
-comprises.
-
-2 S'il remplit ces conditions, le praticien formateur peut demander à être inscrit sur la liste des
-
-praticiens formateurs de son établissement. En cas de refus de la part du directeur de l'établissement
-partenaire de formation, le praticien formateur peut saisir le département.
-
-Art. 46
-
-Désignation
-
-1 Sur proposition du Comité de direction, le département fixe le nombre de places de stage requises
-
-pour l'année académique.
-
-2 Sur proposition des directeurs d'établissements partenaires de formation, qui consultent les
-
-intéressés, les services employeurs établissent dans les meilleurs délais la liste départementale des
-praticiens formateurs désignés pour encadrer les étudiants stagiaires durant l'année académique.
-3 Sur cette base, le Comité de direction affecte les étudiants aux différentes places de stage.
-
-Art. 47
-
-Désignation en cas de nombre insuffisant
-
-1 Si le nombre de praticiens formateurs disponibles ne satisfait pas les besoins dans une discipline
-
-d'enseignement donnée ou un ordre d'enseignement, les services employeurs peuvent, en accord avec
-les directeurs d'établissements, autoriser le Comité de direction à attribuer des stagiaires à des
-enseignants dont la formation spécifique certifiée de praticien formateur sera entreprise dans les deux
-ans.
-2 Le département règle les cas particuliers.
-
-14
-
-Art. 48
-
-Mandat
-
-1 D'entente avec les directeurs d'établissements partenaires de formation, les services employeurs et
-
-les représentants des praticiens formateurs, la HEP définit le mandat de praticien formateur qui précise
-notamment ses tâches en ce qui concerne l'accueil, la formation et l'évaluation des étudiants sur le lieu
-de stage.
-2 Le praticien formateur participe aux réunions convoquées par la HEP, ainsi qu'aux autres activités
-
-nécessaires à la bonne marche de la formation sur le lieu de stage. Il reste néanmoins lié
-prioritairement par ses obligations au sein de son établissement.
-
-Art. 49
-
-Conditions statutaires
-
-1 Les conditions statutaires de l'activité du praticien formateur sont de la compétence du département.
-
-Chapitre V
-
-Etudiants et auditeurs
-
-Section I
-
-Définition
-
-Art. 50
-
-Etudiant 4
-
-1 Est étudiant celui qui est admis et immatriculé à la HEP en vue d'obtenir un titre correspondant au
-
-moins à un semestre d'études à plein temps.
-
-Art. 51
-
-Auditeurs, étudiants en mobilité, étudiants externes et participants à la formation
-continue
-
-1 Le Comité de direction peut autoriser des personnes à suivre des enseignements sous des conditions
-
-particulières. Il règle les différents statuts par voie de directives.
-
-Section II
-Art. 52
-
-Conditions générales d'admission
-Principe
-
-1 L'admission n'est possible que pour le début d'un semestre académique, sauf décision contraire prise
-
-par le Comité de direction.
-
-Art. 53
-
-Bachelor et Diplôme d'enseignement pour les degrés préscolaire et primaire 4
-
-1 L'accès à la procédure d'admission est ouvert aux candidats en possession d'un des titres suivants
-
-ou qui le seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission :
-
-4
-
-a.
-
-un certificat de maturité gymnasiale ;
-
-b.
-
-un titre d'une haute école universitaire ou spécialisée ;
-
-c.
-
-une maturité spécialisée, orientation pédagogie ;
-
-d.
-
-une maturité professionnelle ;
-
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-
-15
-
-e.
-
-un titre jugé équivalent.
-
-2 Les candidats porteurs d'une maturité professionnelle doivent en outre avoir réussi l'examen
-
-complémentaire défini dans le règlement de la Conférence suisse des directeurs cantonaux de
-l'instruction publique (ci-après : CDIP) concernant la reconnaissance des certificats de maturité
-professionnelle pour l'admission dans les hautes écoles universitaires.
-3 Le règlement d'études fixe les exigences spécifiques en matière de maîtrise des langues étrangères.
-
-Art. 54
-
-Master en enseignement secondaire I et Diplôme d'enseignement pour le degré
-secondaire I 4
-
-1 L'accès à la procédure d'admission est ouvert aux candidats en possession d'un Bachelor délivré par
-
-une haute école suisse, d'un titre jugé équivalent ou qui le seront au plus tard au 31 juillet de l'année où
-se déroule la procédure d'admission.
-2 Pour être admis, le candidat doit en outre répondre aux exigences spécifiques à chaque discipline
-
-fixées par le règlement d'études, après consultation de la Commission interinstitutionnelle.
-
-3 La liste des disciplines d'enseignement est fixée en fonction de la réglementation intercantonale sur
-
-la reconnaissance des titres.
-
-Art. 55
-
-Master of Advanced studies en enseignement secondaire II et Diplôme
-d'enseignement pour le degré secondaire II 2, 4
-
-1 L'accès à la procédure d'admission est ouvert aux candidats :
-
-a.
-
-en possession d'un Master délivré par une haute école suisse, d'un titre jugé équivalent ou qui le
-seront au plus tard au 31 juillet de l'année où se déroule la procédure d'admission ;
-
-b.
-
-inscrits dans un programme menant à un Master organisé et/ou délivré conjointement par une autre
-haute école suisse et par la HEP.
-
-2 Pour être admis, le candidat doit en outre répondre aux exigences spécifiques à chaque discipline
-
-fixées par le règlement d'études, après consultation de la Commission interinstitutionnelle.
-
-3 La liste des disciplines d'enseignement est fixée en fonction de la réglementation intercantonale sur
-
-la reconnaissance des titres.
-
-Art. 56
-
-Master et Diplôme dans le domaine de la pédagogie spécialisée 1, 2, 4
-
-1 L'accès à la procédure d'admission est ouvert aux candidats en possession d'un diplôme pour
-
-l'enseignement reconnu, au moins de niveau Bachelor, ou qui le seront au plus tard au 31 juillet de
-l'année où se déroule la procédure d'admission.
-2 Le règlement d'études fixe les modalités d'admission des porteurs d'un titre délivré par une haute
-
-école suisse dans un domaine d'études voisin, conformément à la réglementation intercantonale sur la
-reconnaissance des titres.
-
-4
-2
-1
-
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-Modifié par le règlement du 25.06.2014 entré en vigueur le 01.07.2014
-Modifié par le règlement du 08.09.2010 entré en vigueur le 01.09.2010
-
-16
-
-Art. 57
-
-Masters
-
-1 L'accès à la procédure d'admission est ouvert aux candidats en possession d'un Bachelor délivré par
-
-la HEP ou une autre haute école suisse, d'un titre jugé équivalent ou qui le seront au plus tard
-au 31 juillet de l'année où se déroule la procédure d'admission.
-
-2 Les règlements d'études fixent les conditions particulières et les compléments éventuels en fonction
-
-des recommandations intercantonales.
-
-Art. 58
-
-Master of Advanced Studies, Diplomas of Advanced Studies et Certificates of
-Advanced Studies
-
-1 Les règlements d'études de ces formations fixent les conditions et modalités d'admission.
-
-Art. 59
-
-Décision d'admission et immatriculation 2, 4
-
-1 Le Comité de direction admet à la HEP les candidats qui remplissent les conditions décrites aux
-
-articles 53 à 58.
-
-2 Les candidats à l'admission ne doivent en outre pas avoir subi d'échec définitif au cours d'études
-
-précédentes menant au diplôme visé dans les cinq ans qui précèdent.
-
-2bis Les candidats admis sont immatriculés à la HEP, sous réserve d'un désistement.
-3 Les articles 61 à 71a du présent règlement sont réservés.
-
-Section III
-Art. 60
-
-Procédure
-Admission 4
-
-1 Les candidats déposent une demande d'admission et un dossier de candidature auprès de la HEP.
-2 Seuls sont pris en compte les demandes d'admission et les dossiers de candidature déposés dans les
-
-délais fixés par le Comité de direction.
-
-3 Le Comité de direction peut échelonner les délais de remise des différentes pièces du dossier de
-
-candidature.
-
-Art. 61
-
-Dossier de candidature 4
-
-1 Le dossier de candidature comprend nécessairement les pièces suivantes :
-
-2
-4
-
-a.
-
-les copies des titres obtenus ;
-
-b.
-
-...
-
-c.
-
-une déclaration de santé sous pli fermé ;
-
-d.
-
-un extrait du casier judiciaire ne remontant pas à plus de trois mois ;
-
-Modifié par le règlement du 25.06.2014 entré en vigueur le 01.07.2014
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-
-17
-
-e.
-
-...
-
-f.
-
-les attestations de séjours linguistiques.
-
-1bis Les règlements d'études et les directives du Comité de direction énumèrent les pièces
-
-additionnelles nécessaires.
-
-1ter Lors du dépôt du dossier de candidature, le candidat est tenu de transmettre des renseignements
-
-exacts et complets.
-
-1quater Toute omission ou remise de documents falsifiés peut conduire au refus de l'admission.
-2 Si le dossier de candidature est incomplet, la HEP impartit un délai au candidat pour produire les
-
-pièces manquantes.
-
-3 Si le candidat ne donne pas suite à cette requête dans le délai fixé, il est statué en l'état du dossier.
-
-Art. 62
-
-Casier judiciaire
-
-1 L'admission peut être refusée au vu du casier judiciaire d'un candidat si l'infraction mentionnée est
-
-incompatible avec la profession d'enseignant.
-
-Art. 63
-
-Etat de santé
-
-1 En cas de problèmes de santé, le médecin conseil de la HEP, nommé par le médecin
-
-cantonal, rencontre le candidat pour déterminer les éventuelles suites à donner. Si ces problèmes sont
-incompatibles avec l'exercice de la profession d'enseignant, le médecin conseil transmet ses
-conclusions et propositions au Comité de direction, qui statue.
-
-Art. 64
-
-Finance d'inscription 4
-
-1 Une finance d'inscription de Fr. 100.-, non remboursable, est perçue lors du dépôt de la candidature.
-2 Si le candidat ne s'est pas acquitté de la finance d'inscription à l'échéance du délai fixé conformément
-
-à l'article 60, la HEP lui impartit un ultime délai de 10 jours pour effectuer le paiement.
-
-3 Si le paiement n'est pas effectué au terme du délai fixé, le dossier de candidature est refusé.
-
-Art. 65
-
-Limitation des admissions 4
-
-a) Bachelor et Diplôme d'enseignement pour les degrés préscolaire et primaire
-
-1 Lorsque le nombre de places de formation pratique disponibles est inférieur au nombre de candidats
-
-remplissant les conditions d'admission, une limitation des admissions est instaurée.
-2 Sont retenus, par ordre de priorité, les candidats :
-
-4
-
-a.
-
-qui ont déposé un dossier dans le cadre de la procédure de l'année précédente et qui n'ont pas été
-retenus lors de l'application des mesures de limitation des admissions ;
-
-b.
-
-qui disposent, à l'échéance du délai fixé pour le dépôt de la demande d'admission, de l'un des titres
-requis pour l'admission ;
-
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-
-18
-
-c.
-
-qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
-
-Art. 66
-
-b) Master en enseignement secondaire I et Diplômes d'enseignement pour le
-degré secondaire I 4, 5
-
-1 Lorsque le nombre de places de formation pratique disponibles par discipline d'enseignement est
-
-inférieur au nombre de candidats remplissant les conditions d'admission, une limitation des
-admissions est instaurée.
-2 Sont retenus, par ordre de priorité, les candidats :
-
-a.
-
-qui répondent aux conditions de l'admission dans le plus de disciplines enseignables au degré
-secondaire I ;
-
-b.
-
-qui ont déjà déposé un dossier dans le cadre de la procédure des années précédentes et qui
-cumulent le plus de refus d'admission lors de l'application des mesures de limitation des
-admissions ;
-
-c.
-
-qui disposent, à l'échéance du délai fixé pour le dépôt de la demande d'admission, de l'un des titres
-requis pour l'admission ;
-
-d.
-
-qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
-
-Art. 67
-
-c) Master of advanced studies en enseignement secondaire II et 2, 4, 5
-
-c) diplôme d'enseignement pour le degré secondaire II
-
-1 Lorsque le nombre de places de formation pratique disponibles par discipline d'enseignement est
-
-inférieur au nombre de candidats remplissant les conditions d'admission, une limitation des
-admissions est instaurée.
-2 Sont retenus, par ordre de priorité, les candidats :
-
-4
-5
-2
-
-a.
-
-dont la discipline concernée constitue la première discipline des études de Master ;
-
-b.
-
-qui ont déjà déposé un dossier dans le cadre de la procédure des années précédentes et qui
-cumulent le plus de refus d'admission lors de l'application des mesures de limitation des
-admissions ;
-
-c.
-
-qui disposent, à l'échéance du délai fixé pour le dépôt de la demande d'admission, d'un doctorat dans
-la discipline concernée ;
-
-d.
-
-qui sont inscrits dans un programme menant à un Master portant sur la discipline concernée, délivré
-conjointement par une autre haute école suisse et par la HEP ;
-
-e.
-
-qui disposent de l'un des titres requis à l'article 55 du présent règlement au délai fixé à l'article 60 du
-présent règlement ;
-
-f.
-
-qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
-
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-Modifié par le règlement du 18.12.2019 entré en vigueur le 01.01.2020
-Modifié par le règlement du 25.06.2014 entré en vigueur le 01.07.2014
-
-19
-
-Art. 68
-
-d) Master et Diplôme dans le domaine de la pédagogie spécialisée orientation
-enseignement spécialisé 2, 4
-
-1 Lorsque le nombre de places de formation pratique disponibles est inférieur au nombre de candidats
-
-remplissant les conditions d'admission, une limitation des admissions est instaurée.
-2 Sont retenus, par ordre de priorité, les candidats :
-
-a.
-
-qui disposent d'un diplôme pour l'enseignement reconnu ;
-
-b.
-
-qui ont déposé un dossier dans le cadre de la procédure de l'année précédente et qui n'ont pas été
-retenus lors de l'application des mesures de limitation des admissions ;
-
-c.
-
-qui disposent, à l'échéance du délai fixé pour le dépôt de la demande d'admission, de l'un des titres
-requis pour l'admission ;
-
-d.
-
-qui ont accompli le plus d'heures de remplacement attestées dans l'enseignement.
-
-Art. 68a
-
-e) Master et Diplôme dans le domaine de la pédagogie spécialisée orientation
-éducation précoce spécialisée 4
-
-1 Lorsque le nombre de places de formation pratique disponibles est inférieur au nombre de candidats
-
-remplissant les conditions d'admission, une limitation des admissions est instaurée.
-2 Sont retenus, par ordre de priorité, les candidats :
-
-a.
-
-qui ont déposé un dossier dans le cadre de la procédure de l'année précédente et qui n'ont pas été
-retenus lors de l'application des mesures de limitation des admissions ;
-
-b.
-
-qui peuvent faire valoir le plus d'heures d'expérience attestée en milieu professionnel enfant-famille
-ou enfant-collectivité.
-
-Art. 69
-
-Epreuves de concours
-
-1 Lorsque la limitation des admissions est instaurée et qu'il n'a pas été possible de départager les
-
-candidats retenus en fonction des autres critères de priorité, la HEP organise à leur intention des
-épreuves de concours dont le contenu est précisé dans les règlements d'études.
-2 Sont retenus les candidats qui obtiennent le plus de points.
-
-Art. 70
-
-Admission sur dossier et admission avec validation des acquis de l'expérience 2, 3
-
-1 Pour autant que les exigences de la reconnaissance intercantonale des titres le permettent, les
-
-règlements d'études des différentes filières peuvent prévoir une admission sur dossier ou une
-admission avec validation des acquis de l'expérience (VAE).
-2…
-
-2
-4
-3
-
-Modifié par le règlement du 25.06.2014 entré en vigueur le 01.07.2014
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-Modifié par le règlement du 10.09.2014 entré en vigueur le 19.09.2014
-
-20
-
-Art. 70a
-
-Finances 3
-
-a) Admission sur dossier
-
-1 Le candidat à l'admission sur dossier s'acquitte, en sus de la finance d'inscription prévue à
-
-l'article 64 du présent règlement, d'une finance non remboursable de Fr. 200.- à titre de frais de
-traitement de la demande.
-2 Les frais de traitement de la demande sont perçus par la HEP lors de l'inscription.
-
-Art. 70b
-
-b) Admission avec validation des acquis de l'expérience 3
-
-1 Le candidat à l'admission avec VAE s'acquitte, en sus de la finance d'inscription prévue à
-
-l'article 64 du présent règlement, d'une finance non remboursable de Fr. 100.- à titre de frais de
-traitement de la demande.
-2 Les frais de traitement de la demande sont perçus par la HEP lors de l'inscription.
-3 Si le candidat choisit de poursuivre la préparation d'un dossier de VAE, il s'acquitte simultanément
-
-auprès de la HEP d'une finance non remboursable de Fr. 1'000.-, destinée à couvrir une partie des frais
-de constitution du dossier et d'entretien d'évaluation.
-
-Art. 71
-
-Changement de filière
-
-1 L'étudiant qui désire changer de filière d'études au sein de la HEP doit remplir les conditions
-
-d'admission de sa nouvelle filière.
-
-2 Les règlements de filière précisent le délai pendant lequel le changement est autorisé.
-3 Le changement de filière n'est pas autorisé lorsque l'étudiant a été exclu pour des motifs
-
-correspondant aux lettres a à d de l'article 75 du présent règlement.
-
-Art. 71a
-
-Immatriculation 4
-
-1 Lors de l'immatriculation, le futur étudiant est tenu de se présenter notamment avec :
-
-a.
-
-ses papiers d'identité, et, le cas échéant, visa ou permis de séjour valable ;
-
-b.
-
-les originaux des titres obtenus ou des copies certifiées ;
-
-c.
-
-l'ensemble des données nécessaires à l'application des accords intercantonaux et requises par
-l'Office fédéral de la statistique.
-
-2 Les règlements d'études et les directives du Comité de direction énumèrent les pièces additionnelles
-
-nécessaires.
-
-3
-4
-
-Modifié par le règlement du 10.09.2014 entré en vigueur le 19.09.2014
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-
-21
-
-Section IV
-Art. 72
-
-Arrêt des études
-Congés 4
-
-1 Sur demande écrite de l'étudiant, le Comité de direction peut accorder un congé d'un ou de deux
-
-semestres.
-
-2 Le congé est renouvelable une fois aux conditions fixées par le Comité de direction.
-3 Pendant le congé, l'étudiant conserve son statut. A ce titre, il est redevable de la taxe d'études et de la
-
-taxe semestrielle, sous réserve d'une décision contraire du Comité de direction.
-
-Art. 73
-
-Départ 4
-
-1 L'étudiant qui désire arrêter définitivement ses études le communique par écrit au Comité de
-
-direction.
-
-2 Si la demande de départ est déposée moins de trois mois après le début d'un semestre, le Comité de
-
-direction prend acte de la demande et exmatricule l'étudiant.
-
-3 Si la demande de départ est déposée trois mois ou plus après le début d'un semestre, l'étudiant n'est
-
-exmatriculé qu'à l'issue de la session d'examen suivant la réception de cette demande. Le Comité de
-direction peut admettre des exceptions pour de justes motifs.
-4 Dans tous les cas, le Comité de Direction communique sa décision à l'étudiant dans les meilleurs
-
-délais.
-
-5 En cas de nouvelle admission, les résultats acquis avant l'exmatriculation restent acquis durant cinq
-
-ans.
-
-Art. 74
-
-Echec définitif 4
-
-1 L'étudiant qui échoue définitivement dans les cas prévus par les règlements d'études le concernant
-
-n'est plus autorisé à poursuivre ses études dans le même programme à la HEP. Il est exmatriculé.
-2 La décision émane du Comité de direction.
-
-3 En cas d'admission dans un autre programme, les résultats acquis avant l'exmatriculation dans des
-
-éléments de formation communs aux deux programmes restent acquis durant cinq ans.
-
-Art. 74a
-
-Exmatriculation 4
-
-1 Est exmatriculé l'étudiant qui :
-
-4
-
-a.
-
-a obtenu le titre ;
-
-b.
-
-est exclu pour cause d'échec définitif ;
-
-c.
-
-est exclu suite à des sanctions disciplinaires ;
-
-d.
-
-ne s'est pas acquitté des taxes d'études et semestrielle après un rappel ;
-
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-
-22
-
-e.
-
-a renoncé par écrit ou a abandonné sa formation.
-
-2 L'exmatriculation entraîne une interdiction de reprise des études dans le même programme d'études
-
-durant une période de cinq ans dans les cas prévus aux lettres b) et c) de l'alinéa 1 du présent article.
-Dans le cas d'une sanction disciplinaire relevant d'un comportement incompatible avec l'exercice de la
-fonction d'enseignant, l'interdiction de reprise des études peut être prolongée par le Comité de direction
-au-delà de la durée prévue et étendue à d'autres programmes.
-3 Dans les cas prévus aux lettres d) et e) de l'alinéa 1 du présent article, l'étudiant peut présenter une
-
-demande de réadmission. Dans le cas d'un non-paiement des taxes, la dette reste redevable en cas de
-nouvelle demande d'admission et l'étudiant ne pourra être réadmis qu'après règlement de sa dette
-4 Une nouvelle admission à la HEP est exclue :
-
-a.
-
-après un second échec définitif dans le même programme ;
-
-b.
-
-après un troisième échec définitif dans plusieurs programmes.
-
-5 Suite à une décision d'exmatriculation et en cas de reprise d'études, l'étudiant est astreint à se
-
-présenter à une procédure d'admission et d'immatriculation.
-
-6 Pour une formation organisée en coopération, l'exmatriculation est gérée par la haute école
-
-d'immatriculation.
-
-7 L'exmatriculation implique l'invalidation de la carte d'étudiant et des accès informatiques.
-8 La HEP adresse à l'étudiant exmatriculé une confirmation écrite de son exmatriculation.
-
-Section V
-Art. 75
-
-Sanctions disciplinaires
-Violation de ses obligations par l'étudiant 4
-
-1 Est passible de sanctions disciplinaires l'étudiant qui :
-
-a.
-
-se rend coupable de fraude ou de plagiat lors de l'admission ou d'une procédure d'évaluation ;
-
-b.
-
-ne se conforme pas aux règles et consignes en vigueur dans les lieux de stages et à la HEP ;
-
-c.
-
-manifeste un comportement incompatible avec l'exercice de la profession d'enseignant ;
-
-d.
-
-...
-
-2 En règle générale, la suspension et l'exclusion ne peuvent être prononcées qu'après un avertissement.
-
-Toutefois, en cas de violation grave de ses devoirs, l'étudiant peut être suspendu ou exclu sans
-avertissement préalable.
-
-Art. 76
-
-Procédure
-
-1 L'étudiant doit être entendu par l'autorité appelée à statuer.
-2 Le prononcé disciplinaire émane du Comité de direction sur préavis du responsable de filière. Il est
-
-notifié par écrit avec indication des motifs et de la voie de recours.
-4
-
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-
-23
-
-Section VI
-Art. 77
-
-Taxes
-Taxe d'études 4
-
-1 Les étudiants et les auditeurs s'acquittent d'une taxe d'études se montant à Fr. 300.- par semestre.
-2 Les délais pour le paiement des taxes sont fixés par le Comité de direction.
-
-Art. 78
-
-Dispense 4
-
-1 Sauf cas de force majeure, le congé, l'arrêt définitif des études ou l'exclusion en cours de semestre ne
-
-dispense pas du paiement de la taxe d'études relative au semestre courant.
-
-Art. 79
-
-Dégrèvement
-
-1 Les étudiants de vingt-cinq ans au plus dont un frère ou une soeur est également élève, étudiant ou en
-
-formation professionnelle, ainsi que les étudiants ayant charge de famille bénéficient d'un
-dégrèvement. Le Comité de direction en fixe le montant.
-
-Art. 80
-
-Taxe semestrielle
-
-1 Les étudiants et les auditeurs s'acquittent d'une taxe semestrielle de Fr. 100.- pour permettre
-
-notamment l'organisation de manifestations et d'activités en marge du programme officiel ainsi que le
-financement de l'Association des étudiants.
-2 La perception est assurée par la HEP. Le Comité de direction décide du montant destiné à
-
-l'Association des étudiants après consultation de cette dernière.
-
-3 Sauf cas de force majeure, le congé, l'arrêt définitif des études ou l'exclusion en cours de semestre ne
-
-dispense pas du paiement de la taxe semestrielle relative au semestre courant.
-
-Art. 81
-
-Délais 4
-
-1 Les délais pour le paiement de la taxe d'études et de la taxe semestrielle sont fixés par le Comité de
-
-direction. Les étudiants en sont informés suffisamment tôt.
-
-Section VII
-Art. 82
-
-Associations des étudiants et des anciens étudiants
-
-Principe
-
-1 Les étudiants de la HEP peuvent former une association au sens des articles 60 et suivants du Code
-
-civil suisse[F]. L'article 9 du présent règlement s'applique par analogie.
-
-2 Les étudiants qui ne désirent pas faire partie de l'Association en informent par écrit le Comité de
-
-direction.
-
-[F] Code civil suisse du 10 décembre 1907, RS 210
-
-4
-
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-
-24
-
-Art. 83
-
-Tâches
-
-1 L'Association des étudiants représente les étudiants vis-à-vis du Comité de direction et défend leurs
-
-intérêts.
-
-2 Elle peut proposer des prestations de service et des activités culturelles ou sportives à ses membres
-
-ou à l'ensemble de la communauté de la HEP.
-
-Art. 84
-
-Financement
-
-1 L'Association des étudiants reçoit la part de la taxe semestrielle qui lui revient.
-
-Art. 85
-
-Alumni
-
-1 Les anciens étudiants de la HEP peuvent former une association. Le Comité de direction peut lui
-
-accorder un soutien.
-
-Section VIII
-Art. 86
-
-Dispositions diverses
-
-Présence
-
-1 La présence des étudiants est obligatoire dans le cadre des stages de formation pratique, ainsi que
-
-dans certains séminaires identifiés par le règlement d'études ou le plan d'études.
-
-2 Dans les autres enseignements, l'octroi des crédits d'études ne peut être lié à la présence. L'étudiant
-
-est responsable de se tenir informé du contenu de l'enseignement et des consignes de travail ou
-d'évaluation.
-
-Art. 87
-
-Rétribution du stage professionnel
-
-1 Le règlement d'études peut prévoir, durant la dernière partie de la formation, un stage professionnel
-
-sous forme d'un enseignement à temps partiel.
-
-2 L'étudiant accomplit son stage professionnel dans des classes tenues par des praticiens formateurs
-
-ou en qualité de maître stagiaire. Dans le premier cas, il reçoit une indemnité unique dont le montant
-est fixé par le département. Dans le second cas, il reçoit une rémunération dont le montant est
-déterminé par l'autorité d'engagement.
-
-Art. 88
-
-Mesures médicales
-
-1 Le médecin cantonal désigne un médecin conseil de la HEP. En cas de problème de santé qui pourrait
-
-constituer une entrave à la formation concernée, notamment dans sa partie pratique, le médecin
-conseil rencontre l'étudiant pour déterminer les éventuelles suites à donner. Il fait part de son préavis
-au Comité de direction, qui statue.
-
-Chapitre VI
-Art. 89
-
-Promotion de l'égalité et médiation
-
-Instance pour la promotion de l'égalité
-
-1 Le Comité de direction institue une instance indépendante chargée de la promotion de l'égalité,
-
-notamment entre femmes et hommes.
-
-25
-
-Art. 90
-
-Médiation
-
-1 Le Comité de direction met sur pied une instance indépendante chargée de la médiation, dont la
-
-mission est d'offrir un processus de traitement des conflits, confidentiel et volontaire, visant au
-maintien ou au rétablissement de relations de travail ou d'études acceptables pour tous.
-
-Chapitre VII
-Art. 91
-
-Commission de recours
-
-Décisions sujettes à recours
-
-1 La Commission de recours (ci-après : la Commission) connaît des recours contre les décisions du
-
-Comité de direction qui concernent notamment :
-a.
-
-les équivalences de titres à l'admission ;
-
-b.
-
-les admissions ;
-
-c.
-
-les résultats d'examens, de stages et de mémoire ;
-
-d.
-
-les sanctions disciplinaires.
-
-Art. 92
-
-Désignation
-
-1 Le président et les membres de la Commission sont choisis en dehors de la HEP et des praticiens
-
-formateurs.
-
-2 Le président doit avoir une formation juridique complète. Les autres membres doivent être
-
-compétents dans le domaine d'activité de la Commission.
-
-Art. 93
-
-Organisation 4, 5
-
-1 La Commission s'organise elle-même ; elle adopte son propre règlement.
-2 Elle dispose d'un secrétariat dont les frais sont pris en charge par le département.
-
-Art. 94
-
-Statut des membres 4, 5
-
-1 Le président et les membres de la Commission exercent leur fonction à titre accessoire.
-2 Ils bénéficient d'une indemnité dont le montant est fixé par le Conseil d'Etat et qui est prise en charge
-
-par le département.
-
-Art. 95
-
-Incompatibilités 4
-
-1 Le président et les membres de la Commission ne peuvent exercer une activité susceptible de nuire à
-
-l'exercice de leur fonction, à l'indépendance de la Commission ou à sa réputation.
-
-4
-5
-
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-Modifié par le règlement du 18.12.2019 entré en vigueur le 01.01.2020
-
-26
-
-2 Les époux, les conjoints de frères ou sœurs, les parents et alliés en ligne directe et, dans la ligne
-
-collatérale, les parents et alliés jusqu'au troisième degré inclusivement ne peuvent siéger
-simultanément à la Commission.
-
-3 Les parents, conjoints ou enfants des membres du Comité de direction ou des membres du personnel
-
-d'enseignement et de recherche de la HEP ne peuvent siéger au sein de la Commission.
-
-Chapitre VIII
-Art. 96
-
-Dispositions transitoires et finales
-
-Mise en vigueur
-
-1 Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent
-
-règlement qui entre en vigueur le 1er août 2009.
-
-27
+[^1]: Loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11)
+[^2]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018; Introduction Al. 2-3; entrée en vigueur au 01.08.2018)
+[^3]: Historique: Modif. 4 du 04.07.2018 (Abrogation Al. 2, c; entrée en vigueur au 01.08.2018)
+[^4]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Historique: Modif. 4 du 04.07.2018 (Introduction Al. 2; entrée en vigueur au 01.08.2018)
+[^6]: Loi fédérale du 08.10.1999 sur l’aide aux universités et la coopération dans le domaine des hautes écoles (RS 414.20)
+[^7]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10a; entrée en vigueur au 01.08.2018)
+[^8]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10b; entrée en vigueur au 01.08.2018)
+[^9]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10c; entrée en vigueur au 01.08.2018)
+[^10]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10d; entrée en vigueur au 01.08.2018)
+[^11]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 10e; entrée en vigueur au 01.08.2018)
+[^12]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11a; entrée en vigueur au 01.08.2018)
+[^13]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11b; entrée en vigueur au 01.08.2018)
+[^14]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11c; entrée en vigueur au 01.08.2018)
+[^15]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11d; entrée en vigueur au 01.08.2018)
+[^16]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 11e; entrée en vigueur au 01.08.2018)
+[^17]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^18]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.08.2018)
+[^19]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^20]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1, a; entrée en vigueur au 01.08.2018)
+[^21]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^22]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^23]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1, d; entrée en vigueur au 01.08.2018; Introduction Al. 1, e-f; entrée en vigueur au 01.08.2018)
+[^24]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.08.2018)
+[^25]: Historique: Modif. 4 du 04.07.2018 (Introduction ; entrée en vigueur au 01.08.2018; Introduction ; entrée en vigueur au 01.08.2018)
+[^26]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 22b; entrée en vigueur au 01.08.2018; Introduction Art. 22b; entrée en vigueur au 01.08.2018)
+[^27]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 22c; entrée en vigueur au 01.08.2018; Introduction Art. 22c; entrée en vigueur au 01.08.2018)
+[^28]: Historique: Modif. 4 du 04.07.2018 (Introduction ; entrée en vigueur au 01.08.2018; Introduction ; entrée en vigueur au 01.08.2018)
+[^29]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 22e; entrée en vigueur au 01.08.2018)
+[^30]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^31]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^32]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
+[^33]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.08.2018)
+[^34]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^35]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^36]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1-3; entrée en vigueur au 01.08.2018; Introduction Al. 4; entrée en vigueur au 01.08.2018)
+[^37]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^38]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^39]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^40]: Historique: Modif. 2 du 25.06.2014 (Modification Al. 1-2; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^41]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 40a; entrée en vigueur au 01.08.2018)
+[^42]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 41a; entrée en vigueur au 01.08.2018)
+[^43]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^44]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 53; entrée en vigueur au 01.08.2018; Introduction Al. 1, e; entrée en vigueur au 01.08.2018)
+[^45]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 54; entrée en vigueur au 01.08.2018)
+[^46]: Historique: Modif. 2 du 25.06.2014 (Modification Al. 1; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Art. 55; entrée en vigueur au 01.08.2018)
+[^47]: Historique: Modif. 1 du 08.09.2010 (Modification Al. 1; entrée en vigueur au 01.09.2010) / Modif. 2 du 25.06.2014 (Modification Al. t; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^48]: Historique: Modif. 2 du 25.06.2014 (Modification Al. 2; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Art. 59; entrée en vigueur au 01.08.2018; Modification Al. 1-2; entrée en vigueur au 01.08.2018; Introduction Al. 2bis; entrée en vigueur au 01.08.2018; Modification Al. 3; entrée en vigueur au 01.08.2018)
+[^49]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 60; entrée en vigueur au 01.08.2018; Modification Al. 2; entrée en vigueur au 01.08.2018; Introduction Al. 3; entrée en vigueur au 01.08.2018)
+[^50]: Historique: Modif. 4 du 04.07.2018 (Abrogation Al. 1, b,e; entrée en vigueur au 01.08.2018; Introduction Al. 1bis,1quater,1ter; entrée en vigueur au 01.08.2018)
+[^51]: Historique: Modif. 4 du 04.07.2018 (Introduction Al. 2-3; entrée en vigueur au 01.08.2018)
+[^52]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 65; entrée en vigueur au 01.08.2018; Modification Al. 2, b; entrée en vigueur au 01.08.2018)
+[^53]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 66; entrée en vigueur au 01.08.2018; Modification Al. 2, a,c; entrée en vigueur au 01.08.2018) / Modif. 5 du 18.12.2019 (Modification Al. 2, b; entrée en vigueur au 01.01.2020)
+[^54]: Historique: Modif. 2 du 25.06.2014 (Modification Al. 2 b,d-f; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Art. 67; entrée en vigueur au 01.08.2018; Modification Al. 2, c; entrée en vigueur au 01.08.2018) / Modif. 5 du 18.12.2019 (Modification Al. 2, b; entrée en vigueur au 01.01.2020)
+[^55]: Historique: Modif. 2 du 25.06.2014 (Modification Al. t,2 c; entrée en vigueur au 01.07.2014) / Modif. 4 du 04.07.2018 (Modification Art. 68; entrée en vigueur au 01.08.2018; Modification Al. 2, a-c; entrée en vigueur au 01.08.2018; Introduction Al. 2, d; entrée en vigueur au 01.08.2018)
+[^56]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 68a; entrée en vigueur au 01.08.2018)
+[^57]: Historique: Modif. 2 du 25.06.2014 (Modification Art. 70; entrée en vigueur au 01.07.2014) / Modif. 3 du 10.09.2014 (Abrogation Al. 2; entrée en vigueur au 19.09.2014)
+[^58]: Historique: Modif. 3 du 10.09.2014 (Introduction Art. 70a; entrée en vigueur au 19.09.2014)
+[^59]: Historique: Modif. 3 du 10.09.2014 (Introduction Art. 70b; entrée en vigueur au 19.09.2014)
+[^60]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 71a; entrée en vigueur au 01.08.2018)
+[^61]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 3; entrée en vigueur au 01.08.2018)
+[^62]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.08.2018; Introduction Al. 3-5; entrée en vigueur au 01.08.2018)
+[^63]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018; Introduction Al. 3; entrée en vigueur au 01.08.2018)
+[^64]: Historique: Modif. 4 du 04.07.2018 (Introduction Art. 74a; entrée en vigueur au 01.08.2018)
+[^65]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1, d; entrée en vigueur au 01.08.2018)
+[^66]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 77; entrée en vigueur au 01.08.2018; Modification Al. 1,1; entrée en vigueur au 01.08.2018; Introduction Al. 2; entrée en vigueur au 01.08.2018; Modification Al. 2; entrée en vigueur au 01.08.2018; Modification Art. 77; entrée en vigueur au 01.08.2018)
+[^67]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 78; entrée en vigueur au 01.08.2018; Modification Al. 1,1; entrée en vigueur au 01.08.2018)
+[^68]: Historique: Modif. 4 du 04.07.2018 (Modification Art. 81; entrée en vigueur au 01.08.2018; Modification Al. 1,1; entrée en vigueur au 01.08.2018)
+[^69]: Code civil suisse du 10 décembre 1907, RS 210
+[^70]: Historique: Modif. 6 du 01.07.2026 (Modification Al. 1; entrée en vigueur au 01.08.2026; Abrogation Al. 1, a-d; entrée en vigueur au 01.08.2026)
+[^71]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 2; entrée en vigueur au 01.01.2019) / Modif. 5 du 18.12.2019 (Modification Al. 2; entrée en vigueur au 01.01.2020)
+[^72]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018; Introduction Al. 2; entrée en vigueur au 01.01.2019) / Modif. 5 du 18.12.2019 (Modification Al. 2; entrée en vigueur au 01.01.2020)
+[^73]: Historique: Modif. 4 du 04.07.2018 (Modification Al. 3; entrée en vigueur au 01.08.2018)
+[^74]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
