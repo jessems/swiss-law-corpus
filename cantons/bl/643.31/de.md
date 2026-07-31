@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.31"
 title: "Verordnung über die Abschlussprüfungen der Fachmittelschule an den Gymnasien"
 lang: "de"
-version: "2024-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.31/versions/3870/show_as_json"
+version: "2026-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.31/versions/4499/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2010"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Abschlussprüfungen der Fachmittelschule an den Gymnasien \*
 
-Vom 18.12.2007 (Stand 01.08.2024)
+Vom 18.12.2007 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -21,7 +21,7 @@ gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. M
 
 beschliesst:
 
-# 1 Fachmittelschul-Ausweis
+# 1 Fachmittelschulausweis \*
 
 ###### § 1 Zweck der Prüfungen
 
@@ -29,13 +29,22 @@ beschliesst:
 
 ###### § 2 Zeitpunkt der Prüfungen
 
-<sup>1</sup> Die Abschlussprüfungen finden am Ende der Schulzeit statt.
+<sup>1</sup> Die Abschlussprüfungen finden in der Regel am Ende der Schulzeit statt. \*
 
 <sup>2</sup> Die Erstellung und die Präsentation der Selbständigen Arbeiten finden in den letzten beiden Ausbildungsjahren statt. \*
 
+###### § 2a \* Formen der Prüfungen
+
+<sup>1</sup> Für die Abschlussprüfungen bestehen folgende Durchführungsformen:
+
+- a. analog;
+- b. digital.
+
+<sup>2</sup> Für die Modalitäten gelten die Bestimmungen der Verordnung über die schulische Laufbahn (Laufbahnverordnung) vom 11. Juni 2012[^3] und die gestützt darauf ergangenen weiteren Regelungen sinngemäss.
+
 ###### § 3 Zulassung zu den Prüfungen
 
-<sup>1</sup> Zu den Prüfungen zugelassen werden Schüler und Schülerinnen, welche die Schule wenigstens während der letzten 3 Semester regelmässig besucht haben. Die Schulleitung kann in besonderen Fällen Ausnahmen bewilligen.
+<sup>1</sup> Zu den Prüfungen zugelassen werden Schülerinnen und Schüler, welche die Schule wenigstens während der letzten 3 Semester regelmässig besucht und das obligatorische Kurzpraktikum bis Ende des 2. Schuljahrs absolviert haben. Die Schulleitung kann in besonderen Fällen Ausnahmen bewilligen. \*
 
 <sup>2</sup> Schüler und Schülerinnen, die aus gesundheitlichen Gründen nicht zu allen Prüfungen erscheinen können, haben dies umgehend mit einem Arztzeugnis zu belegen. Die Schulleitung legt die Termine der Nachholprüfungen fest.
 
@@ -287,9 +296,9 @@ beschliesst:
 
 <sup>1</sup> Nach Abschluss der mündlichen Prüfungen kontrolliert die Prüfungsleitung die Berechnung aller Prüfungsnoten zur Feststellung und Erwahrung der Prüfungsergebnisse. \*
 
-<sup>2</sup> Die Summe aller Abweichungen der Fachmittelschul-Ausweisnoten von der Note 4 nach oben und nach unten sowie die Anzahl ungenügender Noten werden festgestellt. \*
+<sup>2</sup> Die Summe aller Abweichungen der Fachmittelschulausweisnoten von der Note 4 nach oben und nach unten sowie die Anzahl ungenügender Noten werden festgestellt. \*
 
-<sup>3</sup> Es wird in jedem einzelnen Fall festgestellt, ob gemäss § 20 der Fachmittelschul-Ausweis erteilt werden darf oder ob er verweigert werden muss. \*
+<sup>3</sup> Es wird in jedem einzelnen Fall festgestellt, ob gemäss § 20 der Fachmittelschulausweis erteilt werden darf oder ob er verweigert werden muss. \*
 
 ###### § 18 Schweigepflicht
 
@@ -299,9 +308,9 @@ beschliesst:
 
 ###### § 19 \* …
 
-###### § 20 \* Erteilung des Fachmittelschul-Ausweises
+###### § 20 \* Erteilung des Fachmittelschulausweises \*
 
-<sup>1</sup> Der Fachmittelschul-Ausweis wird erteilt, wenn die 3 nachfolgenden Bedingungen erfüllt sind : \*
+<sup>1</sup> Der Fachmittelschulausweis wird erteilt, wenn die 3 nachfolgenden Bedingungen erfüllt sind: \*
 
 - a. \* höchstens 3 Noten unter 4;
 - b. \* der Durchschnitt aus allen Noten beträgt mindestens 4.0;
@@ -325,11 +334,11 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-###### § 24 Fachmittelschul-Ausweis
+###### § 24 Fachmittelschulausweis \*
 
-<sup>1</sup> Der Fachmittelschul-Ausweis enthält:
+<sup>1</sup> Der Fachmittelschulausweis enthält: \*
 
-- a. die Hauptaufschrift: Kanton Basel-Landschaft; als Untertitel «Fachmittelschul-Ausweis», mit dem Vermerk «gesamtschweizerisch anerkannter Fachmittelschul-Ausweis»;
+- a. \* die Hauptaufschrift: «Kanton Basel-Landschaft»; als Untertitel «Fachmittelschulausweis», mit dem Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis»;
 - b. die Bezeichnung der Schule, die ihn ausstellt;
 - c. den Namen, Vornamen, Bürgerort (für Ausländer und Ausländerinnen: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
 - d. \* die Angabe der Zeit, während welcher die Fachmittelschule regelmässig besucht wurde, mit Datum des Ein- und Austritts;
@@ -350,13 +359,13 @@ beschliesst:
 
 ###### § 25 Zweck
 
-<sup>1</sup> Durch die nach dem Erwerb des Fachmittelschul-Ausweises zusätzlich erbrachten Leistungen weisen sich die Schülerinnen und Schüler der Berufsfelder Gesundheit/Naturwissenschaften, Soziale Arbeit, Gestaltung und Kunst sowie Musik über die Reife aus, die der Besuch einer dem Berufsfeld entsprechenden Fachhochschule erfordert. Die Schülerinnen und Schüler des Berufsfelds Pädagogik erbringen mit dem erfolgreichen Abschluss des Fachmaturitätskurses Pädagogik den Nachweis über die geforderte Reife und weisen sich über die zusätzlich zum Fachmittelschul-Ausweis geforderte erweiterte Allgemeinbildung aus. \*
+<sup>1</sup> Durch die nach dem Erwerb des Fachmittelschulausweises zusätzlich erbrachten Leistungen sowie durch das Verfassen einer Fachmaturitätsarbeit weisen sich die Schülerinnen und Schüler der Berufsfelder Gesundheit/Naturwissenschaften, Soziale Arbeit, Pädagogik, Gestaltung und Kunst sowie Musik über die Reife aus, die der Besuch einer dem Berufsfeld entsprechenden Fachhochschule erfordert. \*
 
-###### § 26 Zeitpunkt der Prüfungen
+###### § 26 Termine \*
 
-<sup>1</sup> Die zusätzlichen praktischen Leistungen für die Fachmaturitäten in den Berufsfeldern Gesundheit/Naturwissenschaften, Soziale Arbeit, Musik, Gestaltung und Kunst sowie die zusätzliche Allgemeinbildung für Pädagogik und das Verfassen der Fachmaturitätsarbeit werden in der Regel nach dem Erwerb des Fachmittelschul-Ausweises erbracht. \*
+<sup>1</sup> Die zusätzlichen Leistungen für die Fachmaturität sowie das Verfassen der Fachmaturitätsarbeit werden in der Regel nach dem Erwerb des Fachmittelschulausweises erbracht. \*
 
-<sup>1<sup>bis</sup></sup> In begründeten Fällen kann ein zeitlicher Unterbruch von höchstens 3 Jahren nach Erhalt des Fachmittelschulausweise akzeptiert werden. \*
+<sup>1<sup>bis</sup></sup> In begründeten Fällen kann ein zeitlicher Unterbruch von höchstens 3 Jahren nach Erhalt des Fachmittelschulausweises akzeptiert werden. \*
 
 <sup>2</sup> ... \*
 
@@ -366,7 +375,7 @@ beschliesst:
 
 <sup>1</sup> Das Fachmaturitätszeugnis enthält:
 
-- a. die Hauptaufschrift: Kanton Basel Landschaft; als Untertitel «Fachmaturitätszeugnis», mit dem Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»;
+- a. \* die Hauptaufschrift: «Kanton Basel-Landschaft»; als Untertitel «Fachmaturitätszeugnis», mit dem Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»;
 - b. die Bezeichnung der Schule, die ihn ausstellt;
 - c. den Namen, Vornamen, Bürgerort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
 - c<sup>bis</sup>. \* das gewählte Berufsfeld;
@@ -377,6 +386,8 @@ beschliesst:
 - h. das Thema und die Beurteilung der Fachmaturitätsarbeit;
 - i. die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers der Bildungs-, Kultur- und Sportdirektion sowie
 - k. \* den Ort der Fachmittelschule und das Datum.
+
+<sup>2</sup> Zuständig für die Erteilung des Fachmaturitätszeugnisses ist die ausbildende Fachmittelschule. \*
 
 ###### § 27a \* Rechtsmittel
 
@@ -397,7 +408,7 @@ beschliesst:
 
 <sup>3</sup> Für die zusätzlichen Leistungen kann die SLK Kooperationsvereinbarungen eingehen. \*
 
-<sup>4</sup> Die Leiterkonferenz der Fachmittelschule überwacht in Zusammenarbeit mit Praktikums- und Ausbildungsinstitutionen die zusätzlichen Leistungen der Schülerinnen und Schüler. \*
+<sup>4</sup> Die Leitungskonferenz der Fachmittelschule überwacht in Zusammenarbeit mit Praktikums- und Ausbildungsinstitutionen die zusätzlichen Leistungen der Schülerinnen und Schüler. \*
 
 ###### § 29 Fachmaturitätsarbeit
 
@@ -426,11 +437,11 @@ beschliesst:
 
 ###### § 31 Erteilung des Fachmaturitätszeugnisses
 
-<sup>1</sup> Das Fachmaturitätszeugnis wird erteilt, wenn die Schülerinnen und Schüler
+<sup>1</sup> Das Fachmaturitätszeugnis wird erteilt, wenn die Schülerinnen und Schüler folgende Kriterien erfüllt haben: \*
 
-- a. den Fachmittelschul-Ausweis im entsprechenden Berufsfeld erworben haben,
-- b. die Fachmaturitätsarbeit mit genügendem Resultat verfasst und präsentiert haben sowie
-- c. die ihrem Berufsfeld entsprechenden praktischen Leistungen erbracht haben.
+- a. \* Sie haben den Fachmittelschulausweis im entsprechenden Berufsfeld erworben.
+- b. \* Sie haben die Fachmaturitätsarbeit mit mindestens genügendem Resultat verfasst und präsentiert.
+- c. \* Sie haben die ihrem Berufsfeld entsprechenden praktischen Leistungen erfüllt.
 
 <sup>2</sup> Für Schülerinnen und Schüler mit einer Behinderung kann die SLK in Absprache mit der Anerkennungskommission der EDK besondere Regelungen erlassen.
 
@@ -440,15 +451,17 @@ beschliesst:
 
 # 2.3 Fachmaturität für das Berufsfeld Pädagogik
 
-###### § 33 Zusätzliche Leistung \*
+###### § 33 Zusätzliche Leistungen \*
 
-<sup>1</sup> Als zusätzliche Leistung gilt im Berufsfeld Pädagogik ein 1-semestriger Unterricht in allgemeinbildenden Fächern. \*
+<sup>1</sup> Als zusätzliche Leistungen gelten im Berufsfeld Pädagogik ein 1-semestriger Unterricht in allgemeinbildenden Fächern sowie das Absolvieren eines Praxiseinsatzes von 150 Arbeitsstunden an einer Schule der Primarstufe. \*
 
 ###### § 34 Fachmaturitätsarbeit
 
 <sup>1</sup> Jede Schülerin und jeder Schüler erstellt allein unter Betreuung einer Lehrerin oder eines Lehrers eine eigenständige, schriftliche Fachmaturitätsarbeit und präsentiert diese mündlich.
 
 <sup>2</sup> Ziel der Fachmaturitätsarbeit ist, dass sich die Schülerinnen und Schüler darüber ausweisen, die für ein Studium an einer Fachhochschule geforderte Methodenkompetenz zu besitzen, um eine Arbeit zu einem studien- oder ausbildungsbezogenen Thema zu verfassen und zu präsentieren.
+
+<sup>2<sup>bis</sup></sup> Die Fachmaturitätsarbeit wird im Zusammenhang mit dem Praxiseinsatz an einer Schule der Primarstufe erstellt und hat einen direkten Bezug zum Berufsfeld Pädagogik. \*
 
 <sup>3</sup> Die Fachmaturitätsarbeit und ihre Präsentation werden mit ganzen oder halben Noten bewertet.
 
@@ -508,7 +521,7 @@ beschliesst:
 - d. Naturwissenschaften, bestehend aus den Fächern Biologie, Chemie und Physik;
 - e. Geistes- und Sozialwissenschaften, bestehend aus den Fächern Geschichte und Geographie.
 
-<sup>3</sup> Schülerinnen und Schüler, welche in Französisch ein internationales Sprachzertifikat auf der Stufe B2 nach GER (Gemeinsamer Europäischer Referenzrahmen) erworben haben, können sich dieses anrechnen lassen. Die Umrechnung basiert auf dem Schlüssel des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) für die Berufsmatur. \*
+<sup>3</sup> Schülerinnen und Schüler, welche in Französisch ein internationales Sprachzertifikat auf der Stufe B2 nach GER (Gemeinsamer Europäischer Referenzrahmen) erworben haben, können sich dieses anrechnen lassen. Die zum Zeitpunkt der Prüfung gültige Liste der Schweizerischen Berufsbildungsämter-Konferenz (SBBK) zur Berücksichtigung und Umrechnung der Fremdsprachendiplome im Rahmen der Berufsmaturität findet Anwendung. \*
 
 ###### § 39 Art und Dauer der Prüfungen
 
@@ -559,6 +572,8 @@ beschliesst:
 
 <sup>1</sup> Die Leistungen in den schriftlichen und mündlichen Prüfungen werden in ganzen und halben Noten ausgedrückt.
 
+<sup>1<sup>bis</sup></sup> Die Noten der Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen zusammen. Sie werden auf ganze oder halbe Noten gerundet. \*
+
 <sup>2</sup> Liegt der Mittelwert genau in der Mitte zwischen einer ganzen und einer halben Note, ist er aufzurunden.
 
 ###### § 46 \* Kontrolle der Noten
@@ -587,7 +602,7 @@ beschliesst:
 
 ###### § 49 Wiederholung der Prüfung
 
-<sup>1</sup> Schüler und Schülerinnen, welche die Prüfung nicht bestanden haben oder ausgeschlossen worden sind, können diese einmal wiederholen. Der Fachmaturitätskurs ist dabei vorgängig zu wiederholen.
+<sup>1</sup> Schülerinnen und Schüler, welche die Prüfung nicht bestanden haben oder ausgeschlossen worden sind, können diese einmal an der nächsten Prüfungssession wiederholen. Der Fachmaturitätskurs ist dabei vorgängig zu wiederholen. \*
 
 <sup>2</sup> Auf Antrag der Schülerin oder des Schülers werden Fächer mit Note 5 oder höher bei der Wiederholung angerechnet. Der Unterricht in diesen abgeschlossenen Fächern entfällt. Die SLK erlässt die entsprechenden Weisungen.
 
@@ -601,13 +616,13 @@ beschliesst:
 
 ###### § 51 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 11. Mai 2004[^3] über die Abschlussprüfungen der Fachmaturitätsschule an den Gymnasien wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 11. Mai 2004[^4] über die Abschlussprüfungen der Fachmaturitätsschule an den Gymnasien wird aufgehoben.
 
 ###### § 51a \* Übergangsbestimmung zur Änderung vom 17. Mai 2011
 
-<sup>1</sup> Für die Abschlussprüfungen des Schuljahres 2011/2012 gelten die §§ 7, 8, 10, 16, 20 und 24 in der Fassung vom 18. Dezember 2007[^4].
+<sup>1</sup> Für die Abschlussprüfungen des Schuljahres 2011/2012 gelten die §§ 7, 8, 10, 16, 20 und 24 in der Fassung vom 18. Dezember 2007[^5].
 
-<sup>2</sup> Für Schülerinnen und Schüler, welche die Abschlussprüfung am Ende des Schuljahres 2011/2012 nicht bestehen, gelten die Bestimmungen dieser Verordnung gemäss der Änderung vom 17. Mai 2011[^5].
+<sup>2</sup> Für Schülerinnen und Schüler, welche die Abschlussprüfung am Ende des Schuljahres 2011/2012 nicht bestehen, gelten die Bestimmungen dieser Verordnung gemäss der Änderung vom 17. Mai 2011[^6].
 
 ###### § 51b \* Übergangsbestimmungen zur Änderung vom 29. Juni 2021
 
@@ -821,6 +836,37 @@ GS 36.0457
 | 19.12.2023 | 01.08.2024 | § 35 | Titel geändert | GS 2024.003 |
 | 19.12.2023 | 01.08.2024 | § 35 Abs. 4 | aufgehoben | GS 2024.003 |
 | 19.12.2023 | 01.08.2024 | § 50 Abs. 1 | geändert | GS 2024.003 |
+| 16.09.2025 | 01.08.2026 | § 25 Abs. 1 | geändert | 2026.031 |
+| 16.09.2025 | 01.08.2026 | § 26 | Titel geändert | 2026.031 |
+| 16.09.2025 | 01.08.2026 | § 26 Abs. 1 | geändert | 2026.031 |
+| 16.09.2025 | 01.08.2026 | § 26 Abs. 1<sup>bis</sup> | geändert | 2026.031 |
+| 16.09.2025 | 01.08.2026 | § 28 Abs. 4 | geändert | 2026.031 |
+| 16.09.2025 | 01.08.2026 | § 33 | Titel geändert | 2026.031 |
+| 16.09.2025 | 01.08.2026 | § 33 Abs. 1 | geändert | 2026.031 |
+| 16.09.2025 | 01.08.2026 | § 34 Abs. 2<sup>bis</sup> | eingefügt | 2026.031 |
+| 12.05.2026 | 01.08.2026 | Titel 1 | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 2 Abs. 1 | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 2a | eingefügt | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 3 Abs. 1 | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 8 Abs. 5, Bst. c., 2. | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 17 Abs. 2 | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 17 Abs. 3 | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 20 | Titel geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 20 Abs. 1 | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 24 | Titel geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 24 Abs. 1 | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 24 Abs. 1, Bst. a. | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 25 Abs. 1 | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 26 Abs. 1 | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 27 Abs. 1, Bst. a. | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 27 Abs. 2 | eingefügt | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 31 Abs. 1 | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 31 Abs. 1, Bst. a. | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 31 Abs. 1, Bst. b. | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 31 Abs. 1, Bst. c. | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 38 Abs. 3 | geändert | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 45 Abs. 1<sup>bis</sup> | eingefügt | 2026.035 |
+| 12.05.2026 | 01.08.2026 | § 49 Abs. 1 | geändert | 2026.035 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -828,7 +874,11 @@ GS 36.0457
 |---|---|---|---|---|
 | Erlass | 18.12.2007 | 01.08.2007 | Erstfassung | GS 36.0457 |
 | Erlasstitel | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| Titel 1 | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
+| § 2 Abs. 1 | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
 | § 2 Abs. 2 | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
+| § 2a | 12.05.2026 | 01.08.2026 | eingefügt | 2026.035 |
+| § 3 Abs. 1 | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
 | § 3 Abs. 3 | 14.03.2017 | 01.01.2017 | geändert | GS 2017.018 |
 | § 4 | 17.05.2011 | 01.08.2011 | totalrevidiert | GS 37.533 |
 | § 4 Abs. 2 | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
@@ -927,6 +977,7 @@ GS 36.0457
 | § 8 Abs. 5, Bst. b., 2. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 8 Abs. 5, Bst. c. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 8 Abs. 5, Bst. c., 2. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 8 Abs. 5, Bst. c., 2. | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
 | § 8 Abs. 5, Bst. c., 3. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 8 Abs. 5, Bst. c., 4. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.064 |
 | § 8 Abs. 5, Bst. d. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
@@ -958,12 +1009,16 @@ GS 36.0457
 | § 16 Abs. 1<sup>bis</sup> | 14.03.2017 | 01.01.2017 | eingefügt | GS 2017.018 |
 | § 17 Abs. 1 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 17 Abs. 2 | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
+| § 17 Abs. 2 | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
 | § 17 Abs. 3 | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
+| § 17 Abs. 3 | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
 | § 18 Abs. 1 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 18 Abs. 2 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 19 | 14.03.2017 | 01.08.2017 | aufgehoben | GS 2017.018 |
 | § 20 | 17.05.2011 | 01.08.2011 | totalrevidiert | GS 37.533 |
+| § 20 | 12.05.2026 | 01.08.2026 | Titel geändert | 2026.035 |
 | § 20 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 20 Abs. 1 | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
 | § 20 Abs. 1, Bst. a. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 20 Abs. 1, Bst. b. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 20 Abs. 1, Bst. c. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
@@ -971,17 +1026,28 @@ GS 36.0457
 | § 22 Abs. 2 | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
 | § 22 Abs. 3 | 28.06.2022 | 01.08.2022 | eingefügt | GS 2022.069 |
 | § 23 Abs. 2 | 14.03.2017 | 01.01.2017 | aufgehoben | GS 2017.018 |
+| § 24 | 12.05.2026 | 01.08.2026 | Titel geändert | 2026.035 |
+| § 24 Abs. 1 | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
+| § 24 Abs. 1, Bst. a. | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
 | § 24 Abs. 1, Bst. d. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
 | § 24 Abs. 1, Bst. d<sup>bis</sup>. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 | § 24 Abs. 1, Bst. i. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
 | § 24a | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | § 25 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 25 Abs. 1 | 16.09.2025 | 01.08.2026 | geändert | 2026.031 |
+| § 25 Abs. 1 | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
+| § 26 | 16.09.2025 | 01.08.2026 | Titel geändert | 2026.031 |
 | § 26 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 26 Abs. 1 | 16.09.2025 | 01.08.2026 | geändert | 2026.031 |
+| § 26 Abs. 1 | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
 | § 26 Abs. 1<sup>bis</sup> | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
+| § 26 Abs. 1<sup>bis</sup> | 16.09.2025 | 01.08.2026 | geändert | 2026.031 |
 | § 26 Abs. 2 | 19.11.2013 | 01.08.2013 | aufgehoben | GS 38.304 |
+| § 27 Abs. 1, Bst. a. | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
 | § 27 Abs. 1, Bst. c<sup>bis</sup>. | 29.06.2021 | 01.08.2021 | eingefügt | GS 2021.064 |
 | § 27 Abs. 1, Bst. g. | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 27 Abs. 1, Bst. k. | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
+| § 27 Abs. 2 | 12.05.2026 | 01.08.2026 | eingefügt | 2026.035 |
 | § 27a | 19.12.2023 | 01.08.2024 | eingefügt | GS 2024.003 |
 | Titel 2.2 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 28 | 29.06.2021 | 01.08.2021 | Titel geändert | GS 2021.064 |
@@ -994,6 +1060,7 @@ GS 36.0457
 | § 28 Abs. 3 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
 | § 28 Abs. 4 | 17.05.2011 | 01.08.2011 | geändert | GS 37.533 |
 | § 28 Abs. 4 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 28 Abs. 4 | 16.09.2025 | 01.08.2026 | geändert | 2026.031 |
 | § 29 Abs. 4 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 29 Abs. 5 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 29 Abs. 5, Bst. a. | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
@@ -1002,9 +1069,16 @@ GS 36.0457
 | § 30 | 15.05.2018 | 01.08.2018 | aufgehoben | GS 2018.033 |
 | § 30 Abs. 2 | 14.03.2017 | 01.08.2017 | aufgehoben | GS 2017.018 |
 | § 30a | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
+| § 31 Abs. 1 | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
+| § 31 Abs. 1, Bst. a. | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
+| § 31 Abs. 1, Bst. b. | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
+| § 31 Abs. 1, Bst. c. | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
 | § 32 Abs. 1 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 33 | 29.06.2021 | 01.08.2021 | Titel geändert | GS 2021.064 |
+| § 33 | 16.09.2025 | 01.08.2026 | Titel geändert | 2026.031 |
 | § 33 Abs. 1 | 29.06.2021 | 01.08.2021 | geändert | GS 2021.064 |
+| § 33 Abs. 1 | 16.09.2025 | 01.08.2026 | geändert | 2026.031 |
+| § 34 Abs. 2<sup>bis</sup> | 16.09.2025 | 01.08.2026 | eingefügt | 2026.031 |
 | § 34 Abs. 4 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 34 Abs. 5 | 14.03.2017 | 01.08.2017 | geändert | GS 2017.018 |
 | § 34 Abs. 5, Bst. a. | 14.03.2017 | 01.08.2017 | eingefügt | GS 2017.018 |
@@ -1012,12 +1086,15 @@ GS 36.0457
 | § 35 | 19.12.2023 | 01.08.2024 | Titel geändert | GS 2024.003 |
 | § 35 Abs. 4 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 38 Abs. 3 | 19.11.2013 | 01.08.2013 | geändert | GS 38.304 |
+| § 38 Abs. 3 | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
 | § 39 Abs. 1, Bst. b. | 19.11.2013 | 01.08.2013 | geändert | GS 38.304 |
 | § 39 Abs. 1, Bst. c. | 19.11.2013 | 01.08.2013 | geändert | GS 38.304 |
 | § 39 Abs. 1, Bst. d. | 19.11.2013 | 01.08.2013 | geändert | GS 38.304 |
 | § 40 | 19.11.2013 | 01.08.2013 | totalrevidiert | GS 38.304 |
+| § 45 Abs. 1<sup>bis</sup> | 12.05.2026 | 01.08.2026 | eingefügt | 2026.035 |
 | § 46 | 19.11.2013 | 01.08.2013 | totalrevidiert | GS 38.304 |
 | § 47 | 19.11.2013 | 01.08.2013 | aufgehoben | GS 38.304 |
+| § 49 Abs. 1 | 12.05.2026 | 01.08.2026 | geändert | 2026.035 |
 | § 50 | 19.11.2013 | 01.08.2013 | totalrevidiert | GS 38.304 |
 | § 50 Abs. 1 | 19.12.2023 | 01.08.2024 | geändert | GS 2024.003 |
 | § 51a | 17.05.2011 | 01.08.2011 | eingefügt | GS 37.533 |
@@ -1025,6 +1102,7 @@ GS 36.0457
 
 [^1]: SGS 100
 [^2]: SGS 640
-[^3]: GS 35.137
-[^4]: GS 36.457
-[^5]: GS 37.533
+[^3]: SGS 640.21
+[^4]: GS 35.137
+[^5]: GS 36.457
+[^6]: GS 37.533
