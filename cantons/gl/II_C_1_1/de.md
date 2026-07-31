@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 lang: "de"
-version: "2026-06-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/1/1/versions/2648/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/1/1/versions/2649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7350"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und L
 
 (Lohnverordnung, LohnV)
 
-Vom 28.06.2017 (Stand 01.06.2026)
+Vom 28.06.2017 (Stand 01.08.2026)
 
 Der Landrat,
 
@@ -46,7 +46,7 @@ erlässt:
 
 <sup>2</sup> Als Angestellte des Kantons gemäss Absatz 1 Buchstabe a gelten die nach Personalgesetz angestellten Personen der Verwaltung, der Gerichte sowie der öffentlich-rechtlichen kantonalen Anstalten und Körperschaften, soweit nicht besondere Bestimmungen etwas anderes vorsehen.
 
-<sup>3</sup> Die Gemeinden sind berechtigt, die Ansprüche ihrer Lehrpersonen auf Prämien, Zulagen, Inkonvenienzentschädigungen sowie Leistungen im Todesfall abweichend festzusetzen. Die entsprechenden Bestimmungen dieser Verordnung sind soweit anwendbar, als die Gemeinden keine eigenen Bestimmungen erlassen.
+<sup>3</sup> Für die Lehrpersonen der Gemeinden gelten die Artikel 5, 10 und 11 dieser Verordnung. Im Übrigen gilt das Arbeitsrecht der Anstellungsinstanz. \*
 
 ## 1.2. Lohnpolitik
 
@@ -506,12 +506,14 @@ SBE 2018 14
 | 22.11.2023 | 01.01.2024 | Art. 32 Abs. 1 | geändert | SBE 2023 41 |
 | 23.04.2025 | 01.06.2025 | Art. 25 Abs. 1 | geändert | SBE 2025 13 |
 | 23.04.2025 | 01.06.2026 | Art. 25 Abs. 1 | geändert | SBE 2025 13 |
+| 25.02.2026 | 01.08.2026 | Art. 2 Abs. 3 | geändert | SBE 2026 11 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.06.2017 | 01.07.2018 | Erstfassung | SBE 2018 14 |
+| Art. 2 Abs. 3 | 25.02.2026 | 01.08.2026 | geändert | SBE 2026 11 |
 | Art. 4 Abs. 4 | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
 | Art. 5 Abs. 2 | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
 | Art. 5 Abs. 3 | 23.11.2022 | 01.01.2023 | geändert | SBE 2022 51 |
