@@ -3,967 +3,4790 @@ jurisdiction: "BS"
 number: "RiE 411.610"
 title: "Reglement für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2025-04-17"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.610/versions/6581/show_as_json"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4875"
-format: "lexwork"
+format: "pdf"
 ---
 
 RiE 411.610
 
+Schulreglement
+
 Reglement für die Schulen der Gemeinden Bettingen und Riehen
-
 (Schulreglement)
-
-Vom 16. Juni 2009 (Stand 17. April 2025)
-
+Vom 16. Juni 2009 (Stand 1. August 2026)
 Der Gemeinderat Riehen
+erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und Riehen (Schulord nung) vom 25. März 2009 1) folgendes Reglement:
 
-erlässt gestützt auf die Ordnung für die Schulen der Gemeinden Bettingen und Riehen (Schulordnung) vom 25. März 2009[^1] folgendes Reglement:
+I. Organisation der Gemeindeschulen
+1. Zuständige Verwaltungsabteilung *
+§ 1*
+
+Gesamtverantwortung
+
+Die zuständige Abteilungsleitung legt nach Beratung in der Schulleitungssitzung die Angebotsprofile der Schulstandorte fest. *
+2
+Sie genehmigt die Anträge der Schulleitungen betreffend den Ausfall des Unterrichts an einem
+Schulstandort. *
+1
+
+1bis. … *
+§ 1a
+
+Übergeordnete Strategien
+
+Die Abteilungsleitung erarbeitet im Rahmen der kantonalen Vorgaben die Strategien für die Schulentwicklung, den Schulraum, das Qualitätsmanagement, die Förderangebote und Sonderschulung, die
+Tagesstrukturen und die Zusammenarbeit mit den Schulräten. *
+2
+Sie bezeichnet zu Handen der politischen Behörden den erforderlichen Schulraumbedarf.
+1
+
+§ 2
+
+Festlegung und Veränderung der Anzahl Unterrichtslektionen
+
+Die Abteilungsleitung verfügt pro Schuljahr für die Erfüllung ihres gesamten pädagogischen Auftrags über eine bestimmte Anzahl von Unterrichtslektionen. *
+2
+Sie schliesst mit den Schulleitungen eine Zielvereinbarung ab. Darin werden die zu erreichenden Ziele für die Schule und das dafür zur Verfügung stehende Budget festgelegt. *
+3
+Die Zielvereinbarungen werden jährlich von der zuständigen Verwaltungsabteilung überprüft.
+1
+
+§ 3
+1
+
+Organisation der Schule
+
+Die Abteilungsleitung bestimmt die einem Schulstandort zugeordneten Räumlichkeiten. *
+
+§ 4
+
+Zuständigkeit *
+
+Die Abteilungsleitung ist in folgenden Fällen zuständig für die Schülerinnen und Schüler in Anwendung des kantonalen Rechts: *
+a) *
+…
+b) *
+die vorzeitige Aufnahme und die Rückstellung von der Aufnahme in den Kindergarten;
+c) *
+die Zuteilung zu einem Schulstandort;
+d) *
+die Versetzung an einen anderen Schulstandort;
+e) *
+die verstärkten Massnahmen;
+1
+
+1)
+
+RiE 411.600.
+
+1
+
+RiE 411.610
+
+Schulreglement
+
+f) *
+g) *
+h) *
+i) *
+j) *
+
+den befristeten Schulausschluss ab fünf Tagen sowie den definitiven Schulausschluss
+vom Unterricht;
+die Elternbeiträge für den Besuch einer Schule mit Tagesstrukturen;
+das Schulgeld für auswärtige Schülerinnen und Schüler;
+Erlass von Ordnungsbussen gemäss kantonalem Schulrecht;
+den Ausschluss aus der schulinternen Tagesstruktur bei Nichtbezahlung der Elternbeiträge sowie Ausschluss aus der schulexternen Tagesstruktur bei Nichtbezahlung der Elternbeiträge oder aufgrund des Verhaltens einer Schülerin oder eines Schülers.
+
+Bei besonderen Vorkommnissen in der Schule legt die Abteilungsleitung in Absprache mit den
+Schulleitungen und den zuständigen Stellen der Gemeinde sowie in Koordination mit der Leiterin oder
+dem Leiter der Volksschule das Vorgehen fest. *
+3
+…*
+2
+
+§ 5
+
+Personalverantwortung *
+
+Die Abteilungsleitung nimmt die Personalverantwortung für die Schulleitungen und für die ihr direkt
+unterstellten Mitarbeiterinnen und Mitarbeiter in Zusammenarbeit mit der Leitung Fachbereich Personal wahr. Sie ist für die Personalentwicklung zuständig. *
+2
+Sie führt mit ihnen die jährlichen Mitarbeitergespräche.
+3
+Sie ergreift gegebenenfalls Massnahmen und sorgt für Beratung und Unterstützung.
+4
+Sie genehmigt als Anstellungsinstanz unter Einbezug der Leitung Fachbereich Personal *
+a) *
+auf Antrag der Schulleitungen die Begründung, Änderung und Beendigung der Arbeitsverhältnisse mit den Lehrpersonen sowie den Fachpersonen und Mitarbeiterinnen und
+Mitarbeitern der Schulverwaltung, die den Schulleitungen direkt unterstellt sind;
+b) *
+den Antrag der Schulleitungen gemäss kantonalem Schulrecht betreffend die Anstellungsfähigkeit von Lehrpersonen.
+1
+
+Sie ist zuständig für die Versetzung von Lehrpersonen oder Fachpersonen aus betrieblichen Gründen
+an eine andere Schule der gleichen Altersstufe. *
+6
+Sie genehmigt Massnahmen gemäss den §§ 42 und 43 der Personalordnung, sofern die Versetzung
+einer Lehrperson oder einer Fachperson in eine andere Schule angeordnet werden muss. *
+5
+
+§ 6
+1
+
+Weitere Aufgaben
+
+Die Abteilungsleitung hat insbesondere folgende Aufgaben: *
+a)
+Strategische Weiterentwicklung der Gemeindeschulen in Zusammenarbeit mit der kantonalen Volksschulleitung;
+b)
+Leitung schulübergreifender Projekte;
+c)
+Leitung der Schulleitungssitzung;
+d)
+Koordinationsaufgaben zwischen den Schulen und mit kantonalen Fachstellen;
+e)
+Krisenintervention in den Schulen, sofern Lösungen nicht vor Ort gefunden werden können;
+f) *
+Sicherstellung der einheitlichen Umsetzung des Schul- und Personalrechts in den teilautonom geführten Schulen.
+
+2. Schulleitungen
+§ 7
+
+Zuständigkeit
+
+Die Schulleitungen sind für Entscheide zuständig, sofern nicht die Abteilungsleitung gemäss den
+§§ 4 bis 6 zuständig ist. *
+1
+
+2
+
+RiE 411.610
+
+Schulreglement
+
+§ 8
+1
+
+Personalverantwortung Schulleitungen
+
+Die Schulleitungen nehmen die Personalverantwortung wahr *
+a) *
+als direkte Vorgesetzte für die ihnen direkt unterstellten Lehrpersonen, Fachpersonen,
+Mitarbeiterinnen und Mitarbeiter der Schulsekretariate und Betriebsleitungen der Tagesstrukturen,
+b) *
+als Anstellungsinstanz für die Fachpersonen und Mitarbeiterinnen und Mitarbeiter der Tagesstrukturen, welche den Betriebsleitungen unterstellt sind.
+
+Sie beachten die Bestimmungen des Personalrechts sowie die weiteren Vorgaben der Leitung Fachbereich Personal und der zuständigen Abteilungsleitung. *
+2
+Sie führen als direkte Vorgesetzte die jährlichen Mitarbeitergespräche durch, sind für die Personalentwicklung zuständig und nehmen die weiteren Aufgaben gemäss Personalrecht wahr. *
+3
+Sie ergreifen gegebenenfalls Massnahmen nach Rücksprache mit der Leitung Fachbereich Personal
+und sorgen für Beratung und Unterstützung. *
+4
+Sie machen bei den Lehrpersonen und den Fachpersonen Logopädie und Psychomotorik in der Regel
+einmal jährlich, mindestens aber alle zwei Jahre Unterrichtsbesuche. *
+5
+Sie entscheiden als Anstellungsinstanz auf Antrag der direkten Vorgesetzten und unter Einbezug der
+Leitung Fachbereich Personal über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse. *
+1bis
+
+§ 9*
+
+Schulsitzungen und Präsenzzeiten
+
+Die Schulsitzungen gehören zur unterrichtsfreien Arbeitszeit.
+Die Lehrpersonen, die Fachpersonen und die Mitarbeiterinnen und Mitarbeiter der Schulverwaltung
+sind Mitglieder der Schulsitzung.
+3
+Die Schulleitungen regeln gemeinsam die Präsenzzeit der Lehr- und Fachpersonen. *
+4
+Sie setzen die Präsenzzeit an ihrem Schulstandort unter Einbezug der Lehr- und Fachpersonen um
+und legen fest, wie die jährlichen Schwerpunkte im Kollegium und die Teamarbeit in den pädagogischen Teams erfolgen sollen. *
+1
+2
+
+3. Schulräte
+§ 10
+1
+
+Zusammensetzung der Schulräte, Amtsdauer
+
+Jeder Schulrat setzt sich wie folgt zusammen: *
+a) *
+eine schulexterne Präsidentin oder ein schulexterner Präsident;
+b) *
+drei bis sechs schulexterne Mitglieder:
+1.
+ein oder zwei vom Elternrat gewählte Elterndelegierte, deren Kinder die betreffende
+Schule besuchen,
+2.
+zwei oder drei an Schulfragen interessierte Personen,
+3.
+eine delegierte Person der Gemeindeversammlung Bettingen bzw. der zuständigen
+Sachkommission des Einwohnerrats Riehen, sofern diese eine Delegation vornehmen;
+c) *
+drei schulinterne Mitglieder:
+1.
+eine Vertretung der Schulleitung,
+2.
+eine Vertretung der Lehrpersonen,
+3.
+eine Vertretung der Tagesstrukturen.
+
+Der Elternrat ernennt die Elterndelegierten für den Schulrat gemäss den kantonalen Bestimmungen.
+Elterndelegierte können bis Ende der vierjährigen Amtsperiode im Amt bleiben, auch wenn ihre Kin der die betreffende Schule nicht mehr besuchen.
+3
+Die Entschädigung der schulexternen Mitglieder der Schulräte richtet sich nach kantonalem Recht.
+2
 
-# I. Organisation der Gemeindeschulen
+§ 10a *
+
+…
+3
+
+RiE 411.610
+
+Schulreglement
+
+§ 10b *
+
+Treffen der Präsidien und der Schulratsmitglieder
+
+Die Abteilungsleitung lädt alle Präsidentinnen und Präsidenten der Schulräte einmal pro Semester
+und die weiteren Schulratsmitglieder einmal pro Jahr zu einem Treffen ein. *
+2
+Diese Treffen dienen dem gegenseitigen Austausch von Informationen und der Diskussion von
+gemeinsamen Fragen der Schulentwicklung.
+1
+
+§ 10c *
+
+Weisung zu den Aufgaben der Schulräte *
+
+Die zuständige Abteilungsleitung erlässt eine Weisung betreffend Sitzungen des Schulrats, Vermitt lungsverfahren und Unterrichtsbesuche.
+1
+
+§ 11 *
+
+…
+
+§ 12
+
+Amtsenthebung
+
+Auf schriftliches Begehren eines oder mehrerer Mitglieder eines Schulrats oder des Schulausschusses
+kann der zuständige Gemeinderat die Präsidentin oder den Präsidenten sowie die schulexternen Mit glieder aus dem Amt entlassen. Davon ausgenommen sind die Delegierten der zuständigen Sachkommission des Einwohnerrats. *
+2
+Als Grund für eine Amtsenthebung gelten insbesondere die Nichterfüllung der Aufgaben sowie
+schwerwiegende Pflichtverletzungen. *
+3
+Vor dem Entscheid des zuständigen Gemeinderats ist der betreffenden Person Gelegenheit zur Stel lungnahme zu gewähren.
+1
+
+II. Betrieb der Gemeindeschulen
+(II)1. Unterricht *
+§ 13
+
+Schulgeld für auswärtige Schülerinnen und Schüler
+
+Die Höhe des Schulgeldes für die Aufnahme von auswärtigen Schülerinnen und Schülern richtet sich
+nach dem geltenden Tarif des regionalen Schulabkommens. 2)
+2
+Besondere Vereinbarungen betreffend Schülerinnen oder Schüler aus der Stadt Basel oder aus deut schen Nachbargemeinden bleiben vorbehalten.
+1
+
+§ 14
+
+Unterrichts- und Öffnungszeiten der Kindergärten
+
+Die reguläre Unterrichtszeit der Kindergärten beträgt 24 Stunden pro Schulwoche, nämlich Montag
+bis Freitag von 8.00 Uhr bis 12.00 Uhr und für den Abteilungsunterricht an zwei Nachmittagen von
+14.00 Uhr bis 16.00 Uhr. Am Mittwochnachmittag sind die Kindergärten geschlossen.
+2
+Einzelheiten und fallweise abweichende Unterrichtszeiten regelt die Abteilungsleitung. *
+3
+Die Öffnungszeiten der Areale und Gebäude der Kindergärten werden von den zuständigen Schulleitungen bestimmt.
+1
+
+§ 15
+
+Öffnungszeiten der Primarschule
+
+Die Öffnungszeiten der Schulareale und Gebäude der Primarschulen werden von den zuständigen
+Schulleitungen bestimmt.
+1
+
+§ 16
+
+Dispensation und Urlaub der Schülerinnen und Schüler
+
+Die Gesuche betreffend Dispensation und Urlaub der Schülerinnen und Schüler sind der Klassenlehrperson einzureichen. Diese leitet das Gesuch an die Schulleitung weiter, falls der Entscheid nicht in ihrer Kompetenz liegt.
+1
 
-## 1. Zuständige Verwaltungsabteilung \*
+2)
 
-###### § 1 \* Gesamtverantwortung
+Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23. 11.
+2007 (SG 419.700).
 
-<sup>1</sup> Die zuständige Abteilungsleitung legt nach Beratung in der Schulleitungssitzung die Angebotsprofile der Schulstandorte fest. \*
+4
 
-<sup>2</sup> Sie genehmigt die Anträge der Schulleitungen betreffend den Ausfall des Unterrichts an einem Schulstandort. \*
+RiE 411.610
 
-## 1<sup>bis</sup>. … \*
+Schulreglement
 
-###### § 1a Übergeordnete Strategien
+§ 17
 
-<sup>1</sup> Die Abteilungsleitung erarbeitet im Rahmen der kantonalen Vorgaben die Strategien für die Schulentwicklung, den Schulraum, das Qualitätsmanagement, die Förderangebote und Sonderschulung, die Tagesstrukturen und die Zusammenarbeit mit den Schulräten. \*
+Schulausflüge, Lager und Wintersportveranstaltungen
 
-<sup>2</sup> Sie bezeichnet zu Handen der politischen Behörden den erforderlichen Schulraumbedarf.
+Die Schulleitungen können nach Rücksprache mit der Abteilungsleitung die Übernahme der Kosten
+betreffend Schulausflüge, Lager und Wintersportveranstaltungen für Schülerinnen und Schüler, deren
+Eltern die Kosten nicht oder nur teilweise tragen können, teilweise oder ganz bewilligen. *
+2
+Die Gesuche sind bei der Klassenlehrperson einzureichen, welche das Gesuch an die Schulleitung
+weiterleitet.
+1
 
-###### § 2 Festlegung und Veränderung der Anzahl Unterrichtslektionen
+(II)2. Tagesstrukturen *
+§ 17a *
 
-<sup>1</sup> Die Abteilungsleitung verfügt pro Schuljahr für die Erfüllung ihres gesamten pädagogischen Auftrags über eine bestimmte Anzahl von Unterrichtslektionen. \*
+Elternbeiträge
 
-<sup>2</sup> Sie schliesst mit den Schulleitungen eine Zielvereinbarung ab. Darin werden die zu erreichenden Ziele für die Schule und das dafür zur Verfügung stehende Budget festgelegt. \*
+Die Erziehungsberechtigten beteiligen sich mit Elternbeiträgen gemäss § 77j des Schulgesetzes vom
+4. April 1929 3) und §§ 9, 10 und 12 der Verordnung über die Tagesstrukturen und die Ferienangebote
+(TFV) vom 18. Juni 2024 4) an den Kosten des Tagesstrukturangebots, welches ihr Kind besucht.
+2
+Die Höhe der Elternbeiträge legt der Gemeinderat im Anhang 1 fest.
+1
 
-<sup>3</sup> Die Zielvereinbarungen werden jährlich von der zuständigen Verwaltungsabteilung überprüft.
+III. Besondere Bestimmungen zum Arbeitsverhältnis im Schulbereich
+(III.)1. Personalrechtliche Regelungen 5)
+§ 18
 
-###### § 3 Organisation der Schule
+Anstellungsinstanzen
 
-<sup>1</sup> Die Abteilungsleitung bestimmt die einem Schulstandort zugeordneten Räumlichkeiten. \*
+…*
+Der Schulausschuss Bettingen / Riehen genehmigt gestützt auf den Schulvertrag die Begründung,
+Änderung und Beendigung der Arbeitsverhältnisse mit den Schulleitungen.
+3
+Die Aufgaben und Kompetenzen der Anstellungsinstanzen im Schulbereich richten sich nach den Bestimmungen des Personalrechts. *
+4
+…*
+5
+…*
+6
+…*
+1
+2
 
-###### § 4 Zuständigkeit \*
+§ 19
 
-<sup>1</sup> Die Abteilungsleitung ist in folgenden Fällen zuständig für die Schülerinnen und Schüler in Anwendung des kantonalen Rechts: \*
+Ferien *
 
-- a) \* …
-- b) \* die vorzeitige Aufnahme und die Rückstellung von der Aufnahme in den Kindergarten;
-- c) \* die Zuteilung zu einem Schulstandort;
-- d) \* die Versetzung an einen anderen Schulstandort;
-- e) \* die verstärkten Massnahmen;
-- f) \* den befristeten Schulausschluss ab fünf Tagen sowie den definitiven Schulausschluss vom Unterricht;
-- g) \* die Elternbeiträge für den Besuch einer Schule mit Tagesstrukturen;
-- h) \* das Schulgeld für auswärtige Schülerinnen und Schüler;
-- i) \* Erlass von Ordnungsbussen gemäss kantonalem Schulrecht;
-- j) \* den Ausschluss aus der schulinternen Tagesstruktur bei Nichtbezahlung der Elternbeiträge sowie Ausschluss aus der schulexternen Tagesstruktur bei Nichtbezahlung der Elternbeiträge oder aufgrund des Verhaltens einer Schülerin oder eines Schülers.
+Die Mitarbeiterinnen und Mitarbeiter der Gemeindeschulen müssen ihre Ferien in der Regel während
+den Schulferien beziehen. Davon ausgenommen ist der Ferienbezug im Rahmen der Auffahrtsbrücke. *
+1
 
-<sup>2</sup> Bei besonderen Vorkommnissen in der Schule legt die Abteilungsleitung in Absprache mit den Schulleitungen und den zuständigen Stellen der Gemeinde sowie in Koordination mit der Leiterin oder dem Leiter der Volksschule das Vorgehen fest. \*
+§ 20 *
 
-<sup>3</sup> … \*
+Kompensation
 
-###### § 5 Personalverantwortung \*
+Die Fachpersonen sowie die Mitarbeiterinnen und Mitarbeiter der Schulverwaltung können ihre positiven Arbeitszeitsaldi in der Regel nur während den Schulferien kompensieren. Die Kompensation ist
+stunden- oder tageweise möglich.
+1
 
-<sup>1</sup> Die Abteilungsleitung nimmt die Personalverantwortung für die Schulleitungen und für die ihr direkt unterstellten Mitarbeiterinnen und Mitarbeiter in Zusammenarbeit mit der Leitung Fachbereich Personal wahr. Sie ist für die Personalentwicklung zuständig. \*
+(III.)2. Besondere personalrechtliche Regelungen für die Lehrpersonen
+§ 21
 
-<sup>2</sup> Sie führt mit ihnen die jährlichen Mitarbeitergespräche.
+Befristete Arbeitsverhältnisse *
 
-<sup>3</sup> Sie ergreift gegebenenfalls Massnahmen und sorgt für Beratung und Unterstützung.
+Abweichend von § 19a der Schulordnung 6) werden für folgende Arbeitsverhältnisse befristete
+Arbeitsverträge abgeschlossen: *
+a) *
+für den befristeten Einsatz von Stellvertretungen, sofern der Einsatz länger als zwei Monate dauert;
+1
 
-<sup>4</sup> Sie genehmigt als Anstellungsinstanz unter Einbezug der Leitung Fachbereich Personal \*
+3)
+4)
+5)
+6)
 
-- a) \* auf Antrag der Schulleitungen die Begründung, Änderung und Beendigung der Arbeitsverhältnisse mit den Lehrpersonen sowie den Fachpersonen und Mitarbeiterinnen und Mitarbeitern der Schulverwaltung, die den Schulleitungen direkt unterstellt sind;
-- b) \* den Antrag der Schulleitungen gemäss kantonalem Schulrecht betreffend die Anstellungsfähigkeit von Lehrpersonen.
+SG 410.100
+SG 412.600
+Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+SG RiE 411.600
 
-<sup>5</sup> Sie ist zuständig für die Versetzung von Lehrpersonen oder Fachpersonen aus betrieblichen Gründen an eine andere Schule der gleichen Altersstufe. \*
+5
 
-<sup>6</sup> Sie genehmigt Massnahmen gemäss den §§ 42 und 43 der Personalordnung, sofern die Versetzung einer Lehrperson oder einer Fachperson in eine andere Schule angeordnet werden muss. \*
+RiE 411.610
 
-###### § 6 Weitere Aufgaben
+Schulreglement
 
-<sup>1</sup> Die Abteilungsleitung hat insbesondere folgende Aufgaben: \*
+b) *
 
-- a) Strategische Weiterentwicklung der Gemeindeschulen in Zusammenarbeit mit der kantonalen Volksschulleitung;
-- b) Leitung schulübergreifender Projekte;
-- c) Leitung der Schulleitungssitzung;
-- d) Koordinationsaufgaben zwischen den Schulen und mit kantonalen Fachstellen;
-- e) Krisenintervention in den Schulen, sofern Lösungen nicht vor Ort gefunden werden können;
-- f) \* Sicherstellung der einheitlichen Umsetzung des Schul- und Personalrechts in den teilautonom geführten Schulen.
+für die Anstellung von Lehrpersonen, deren Ausbildung unvollständig ist und denen nicht
+die Anstellungsfähigkeit nach § 93 Abs. 2 des Schulgesetzes vom 4. April 1929 7) zuerkannt wurde.
 
-## 2. Schulleitungen
+Eine befristete Anstellung darf maximal ein Jahr dauern. Liegen gewichtige betriebliche oder persönliche Gründe vor, kann das befristete Arbeitsverhältnis maximal zweimal um höchstens ein Jahr verlängert werden. *
+3
+…*
+2
 
-###### § 7 Zuständigkeit
+§ 21a *
 
-<sup>1</sup> Die Schulleitungen sind für Entscheide zuständig, sofern nicht die Abteilungsleitung gemäss den §§ 4 bis 6 zuständig ist. \*
+Lektionenzuteilung und Mehrleistungen
 
-###### § 8 Personalverantwortung Schulleitungen
+Die Anzahl Pflichtlektionen der Lehrpersonen im Kindergarten und in den Primarschulen richtet sich
+nach dem kantonalen Recht. *
+2
+Die Abteilungsleitung erlässt Weisungen betreffend die Lektionenzuteilung sowie die Mehrleistungen. *
+1
 
-<sup>1</sup> Die Schulleitungen nehmen die Personalverantwortung wahr \*
+§ 22
 
-- a) \* als direkte Vorgesetzte für die ihnen direkt unterstellten Lehrpersonen, Fachpersonen, Mitarbeiterinnen und Mitarbeiter der Schulsekretariate und Betriebsleitungen der Tagesstrukturen,
-- b) \* als Anstellungsinstanz für die Fachpersonen und Mitarbeiterinnen und Mitarbeiter der Tagesstrukturen, welche den Betriebsleitungen unterstellt sind.
+Einzellektionen- und Kompensationskonten *
 
-<sup>1<sup>bis</sup></sup> Sie beachten die Bestimmungen des Personalrechts sowie die weiteren Vorgaben der Leitung Fachbereich Personal und der zuständigen Abteilungsleitung. \*
+Die Schulleitungen sind für die Einhaltung der Limiten bei den Einzellektionen- und Kompensationskonten verantwortlich. *
+1
 
-<sup>2</sup> Sie führen als direkte Vorgesetzte die jährlichen Mitarbeitergespräche durch, sind für die Personalentwicklung zuständig und nehmen die weiteren Aufgaben gemäss Personalrecht wahr. \*
+§ 23
 
-<sup>3</sup> Sie ergreifen gegebenenfalls Massnahmen nach Rücksprache mit der Leitung Fachbereich Personal und sorgen für Beratung und Unterstützung. \*
+Teilpensen
 
-<sup>4</sup> Sie machen bei den Lehrpersonen und den Fachpersonen Logopädie und Psychomotorik in der Regel einmal jährlich, mindestens aber alle zwei Jahre Unterrichtsbesuche. \*
+Zur Führung eines Kindergartens oder einer Schulklasse können auch zwei Lehrpersonen in Teilpensen eingesetzt werden.
+1
 
-<sup>5</sup> Sie entscheiden als Anstellungsinstanz auf Antrag der direkten Vorgesetzten und unter Einbezug der Leitung Fachbereich Personal über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse. \*
+§ 23a *
 
-###### § 9 \* Schulsitzungen und Präsenzzeiten
+Krankheit und Unfall in den Schulferien
 
-<sup>1</sup> Die Schulsitzungen gehören zur unterrichtsfreien Arbeitszeit.
+Bei Krankheit und Unfall während den Schulferien entsteht kein Anspruch auf Ersatz der betroffenen
+Ferientage.
+1
 
-<sup>2</sup> Die Lehrpersonen, die Fachpersonen und die Mitarbeiterinnen und Mitarbeiter der Schulverwaltung sind Mitglieder der Schulsitzung.
+§ 24 *
 
-<sup>3</sup> Die Schulleitungen regeln gemeinsam die Präsenzzeit der Lehr- und Fachpersonen. \*
+…
 
-<sup>4</sup> Sie setzen die Präsenzzeit an ihrem Schulstandort unter Einbezug der Lehr- und Fachpersonen um und legen fest, wie die jährlichen Schwerpunkte im Kollegium und die Teamarbeit in den pädagogischen Teams erfolgen sollen. \*
+§ 25
 
-## 3. Schulräte
+Bezug des Urlaubskontos *
 
-###### § 10 Zusammensetzung der Schulräte, Amtsdauer
+Das auf dem Urlaubskonto der Lehrpersonen aufgelaufene Zeitguthaben muss bis Ende Schuljahr
+2027/2028 in folgender Form bezogen werden:
+*
+a)
+als in Jahreslektionen umgerechnete Unterrichtsentlastung;
+b) *
+…
+c) *
+als zeitlich unbegrenzte Verlängerung eines bezahlten Mutterschafts-, Vaterschafts- oder
+Adoptionsurlaubs, oder
+d) *
+als Kombination mit weiteren Formen des bezahlten oder unbezahlten Urlaubs.
+1
 
-<sup>1</sup> Jeder Schulrat setzt sich wie folgt zusammen: \*
+…*
+…*
+4
+Alle Bezüge aus dem Urlaubskonto müssen umgerechnet mindestens eine Woche umfassen. Resttage
+dürfen auch in Form von Einzellektionen bezogen werden. *
+5
+Für alle Bezüge sind jeweils die Interessen der Lehrpersonen als auch der betrieblichen Umsetzbarkeit sowie die jeweils geltenden Richtlinien zu beachten. Die Zuständigkeit für die Bewilligung richtet
+sich nach den personalrechtlichen Regelungen. *
+2
+3
 
-- a) \* eine schulexterne Präsidentin oder ein schulexterner Präsident;
-- b) \* drei bis sechs schulexterne Mitglieder:
-  -  ein oder zwei vom Elternrat gewählte Elterndelegierte, deren Kinder die betreffende Schule besuchen,
-  -  zwei oder drei an Schulfragen interessierte Personen,
-  -  eine delegierte Person der Gemeindeversammlung Bettingen bzw. der zuständigen Sachkommission des Einwohnerrats Riehen, sofern diese eine Delegation vornehmen;
-- c) \* drei schulinterne Mitglieder:
-  -  eine Vertretung der Schulleitung,
-  -  eine Vertretung der Lehrpersonen,
-  -  eine Vertretung der Tagesstrukturen.
+§ 25a *
+1
 
-<sup>2</sup> Der Elternrat ernennt die Elterndelegierten für den Schulrat gemäss den kantonalen Bestimmungen. Elterndelegierte können bis Ende der vierjährigen Amtsperiode im Amt bleiben, auch wenn ihre Kinder die betreffende Schule nicht mehr besuchen.
+7)
 
-<sup>3</sup> Die Entschädigung der schulexternen Mitglieder der Schulräte richtet sich nach kantonalem Recht.
+Unbezahlter Urlaub
 
-###### § 10a \* …
+Die Abteilungsleitung regelt die Modalitäten zum Bezug eines unbezahlten Urlaubs. *
+SG 410.100
 
-###### § 10b \* Treffen der Präsidien und der Schulratsmitglieder
+6
 
-<sup>1</sup> Die Abteilungsleitung lädt alle Präsidentinnen und Präsidenten der Schulräte einmal pro Semester und die weiteren Schulratsmitglieder einmal pro Jahr zu einem Treffen ein. \*
+RiE 411.610
 
-<sup>2</sup> Diese Treffen dienen dem gegenseitigen Austausch von Informationen und der Diskussion von gemeinsamen Fragen der Schulentwicklung.
+Schulreglement
 
-###### § 10c \* Weisung zu den Aufgaben der Schulräte \*
+§ 26
 
-<sup>1</sup> Die zuständige Abteilungsleitung erlässt eine Weisung betreffend Sitzungen des Schulrats, Vermittlungsverfahren und Unterrichtsbesuche.
+Weiterbildung
 
-###### § 11 \* …
+Für die Weiterbildung gelten die Bestimmungen des Personalreglements.
+Die Abteilungsleitung kann die Durchführung von Veranstaltungen, die der Weiterbildung der Lehrund Fachpersonen oder den Interessen der Schule dienen, während den Schulferien anordnen. *
+3
+Sollen ausnahmsweise solche Weiterbildungen während der Unterrichtszeit stattfinden, bedarf dies
+der Genehmigung durch die zuständige Verwaltungsabteilung.
+1
+2
 
-###### § 12 Amtsenthebung
+§ 27
 
-<sup>1</sup> Auf schriftliches Begehren eines oder mehrerer Mitglieder eines Schulrats oder des Schulausschusses kann der zuständige Gemeinderat die Präsidentin oder den Präsidenten sowie die schulexternen Mitglieder aus dem Amt entlassen. Davon ausgenommen sind die Delegierten der zuständigen Sachkommission des Einwohnerrats. \*
+Ausserordentliche Entlastung
 
-<sup>2</sup> Als Grund für eine Amtsenthebung gelten insbesondere die Nichterfüllung der Aufgaben sowie schwerwiegende Pflichtverletzungen. \*
+Für die ausserordentliche Entlastung in Form einer höchstens für ein Jahr festzusetzenden Herabset zung der Unterrichtsverpflichtung unter die im Schulgesetz festgelegte Pflichtstundenzahl kommen die
+Bestimmungen zum Urlaub und zur Weiterbildung des Personalrechts zur Anwendung.
+2
+In Ausnahmefällen ist eine längere ausserordentliche Entlastung möglich, wenn die Lehrperson eine
+pädagogische Aus- oder Weiterbildung absolviert, welche mehr als ein Jahr dauert.
+1
 
-<sup>3</sup> Vor dem Entscheid des zuständigen Gemeinderats ist der betreffenden Person Gelegenheit zur Stellungnahme zu gewähren.
+§ 28 *
 
-# II. Betrieb der Gemeindeschulen
+…
 
-###### § 13 Schulgeld für auswärtige Schülerinnen und Schüler
+§ 28a *
 
-<sup>1</sup> Die Höhe des Schulgeldes für die Aufnahme von auswärtigen Schülerinnen und Schülern richtet sich nach dem geltenden Tarif des regionalen Schulabkommens.[^2]
+…
 
-<sup>2</sup> Besondere Vereinbarungen betreffend Schülerinnen oder Schüler aus der Stadt Basel oder aus deutschen Nachbargemeinden bleiben vorbehalten.
+(III.)3. Besondere lohnrechtliche Regelungen *
+§ 29
 
-###### § 14 Unterrichts- und Öffnungszeiten der Kindergärten
+Entschädigung von Stellvertretungen *
 
-<sup>1</sup> Die reguläre Unterrichtszeit der Kindergärten beträgt 24 Stunden pro Schulwoche, nämlich Montag bis Freitag von 8.00 Uhr bis 12.00 Uhr und für den Abteilungsunterricht an zwei Nachmittagen von 14.00 Uhr bis 16.00 Uhr. Am Mittwochnachmittag sind die Kindergärten geschlossen.
+Übernimmt eine Lehr- oder Fachperson der Gemeindeschulen eine Stellvertretung, wird sie gemäss
+ihrer individuellen Einreihung sowie ihrer persönlichen Erfahrungsstufe entschädigt. *
+1bis
+Bei den Lehrpersonen wird die Pflichtstundenzahl der übernommenen Funktion berücksichtigt. *
+2
+Wird die Stellvertretung durch eine externe Lehr- oder Fachperson wahrgenommen, so richtet sich
+die Entschädigung nach den Lohnansätzen, welche die Verwaltungsleiterin oder der Verwaltungsleiter
+in Absprache mit der Abteilungsleitung und der Leitung Fachbereich Personal in einer Richtlinie festlegt. *
+3
+Bei Stellvertretungen nach Abs. 1 und 1 bis können die geleisteten Unterrichtslektionen bzw. Stunden
+auch kompensiert werden, sofern es die Interessen des Schulbetriebs zulassen. Die zuständige Schulleitung entscheidet nach Rücksprache mit der betroffenen Lehr- oder Fachperson über Entschädigung
+oder Kompensation. *
+1
 
-<sup>2</sup> Einzelheiten und fallweise abweichende Unterrichtszeiten regelt die Abteilungsleitung. \*
+§ 30
 
-<sup>3</sup> Die Öffnungszeiten der Areale und Gebäude der Kindergärten werden von den zuständigen Schulleitungen bestimmt.
+Entschädigung von Aushilfen
 
-###### § 15 Öffnungszeiten der Primarschule
+Die Entschädigungen für Aushilfen ohne entsprechenden Abschluss legt die Verwaltungsleiterin oder
+der Verwaltungsleiter in Absprache mit der Abteilungsleitung und der Leitung Fachbereich Personal
+in einer Richtlinie fest. *
+1
 
-<sup>1</sup> Die Öffnungszeiten der Schulareale und Gebäude der Primarschulen werden von den zuständigen Schulleitungen bestimmt.
+§ 31 *
 
-###### § 16 Dispensation und Urlaub der Schülerinnen und Schüler
+Entschädigung für Arbeitseinsätze in der Tagesstruktur *
 
-<sup>1</sup> Die Gesuche betreffend Dispensation und Urlaub der Schülerinnen und Schüler sind der Klassenlehrperson einzureichen. Diese leitet das Gesuch an die Schulleitung weiter, falls der Entscheid nicht in ihrer Kompetenz liegt.
+Wird eine Lehrperson der Gemeindeschulen zusätzlich zu ihrem ordentlichen Pensum in der Tagesstruktur eingesetzt, werden bis 20% dieses Pensums zum Ansatz ihres Lohns als Lehrperson angerechnet. *
+1
 
-###### § 17 Schulausflüge, Lager und Wintersportveranstaltungen
+§ 31a
+1
 
-<sup>1</sup> Die Schulleitungen können nach Rücksprache mit der Abteilungsleitung die Übernahme der Kosten betreffend Schulausflüge, Lager und Wintersportveranstaltungen für Schülerinnen und Schüler, deren Eltern die Kosten nicht oder nur teilweise tragen können, teilweise oder ganz bewilligen. \*
+Entschädigung für Stellvertretungen und Aushilfen in der Tagesstruktur *
 
-<sup>2</sup> Die Gesuche sind bei der Klassenlehrperson einzureichen, welche das Gesuch an die Schulleitung weiterleitet.
+Für Stellvertretungen und Aushilfen in der Tagesstruktur gelten die §§ 29 und 30 sinngemäss. *
 
-# III. Besondere Bestimmungen zum Arbeitsverhältnis im Schulbereich
+7
 
-## (III.)1. Personalrechtliche Regelungen[^3]
+RiE 411.610
 
-###### § 18 Anstellungsinstanzen
+Schulreglement
 
-<sup>1</sup> … \*
+§ 32
 
-<sup>2</sup> Der Schulausschuss Bettingen / Riehen genehmigt gestützt auf den Schulvertrag die Begründung, Änderung und Beendigung der Arbeitsverhältnisse mit den Schulleitungen.
+Entschädigung für Aufgaben ausserhalb des Berufsauftrags *
 
-<sup>3</sup> Die Aufgaben und Kompetenzen der Anstellungsinstanzen im Schulbereich richten sich nach den Bestimmungen des Personalrechts. \*
+Die Arbeit von Lehrpersonen in Arbeitsgruppen auf übergeordneter Ebene, namentlich in kommunalen, kantonalen oder regionalen Arbeitsgruppen, wird mit einem Sitzungsgeld entschädigt, sofern die
+Sitzungen in der unterrichtsfreien Zeit stattfinden.
+2
+Die Höhe des Sitzungsgeldes richtet sich nach den kantonalen Richtlinien.
+3
+Nebenämter und Mentorate, insbesondere für die Verwaltung von Material, die Betreuung der
+schulinternen Bibliotheken, die Pensenlegungen und für die Einsätze bei Aufnahmeprüfungen, werden
+mit einer Pauschalen entschädigt. Die Verwaltungsleiterin oder der Verwaltungsleiter legt diese in Absprache mit der Abteilungsleitung und der Leitung des Fachbereichs Personal in einer Weisung fest. *
+4
+Nachhilfeunterricht und freiwillige Hausaufgabenhilfe werden pro 2 Lektionen à 45 Minuten mit ei ner Unterrichtlektion entschädigt. *
+1
 
-<sup>4</sup> … \*
+§ 33
 
-<sup>5</sup> … \*
+Lohnzahlung bei einer ausserordentlichen Entlastung oder Altersentlastung
 
-<sup>6</sup> … \*
+Bei einer ausserordentlichen Entlastung oder bei einer Altersentlastung wird der bisherige Lohn weiterbezahlt. Der Lohn entwickelt sich gemäss § 25 der Schulordnung weiter.
+1
 
-###### § 19 Ferien \*
+§ 34
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter der Gemeindeschulen müssen ihre Ferien in der Regel während den Schulferien beziehen. Davon ausgenommen ist der Ferienbezug im Rahmen der Auffahrtsbrücke. \*
+Spesenvergütung bei Schulanlässen
 
-###### § 20 \* Kompensation
+Den Lehrpersonen werden die entstandenen Auslagen z.B. bei Schulausflügen, Exkursionen, Lagern
+und sportlichen Veranstaltungen gemäss kommunalem Spesenreglement vergütet.
+1
 
-<sup>1</sup> Die Fachpersonen sowie die Mitarbeiterinnen und Mitarbeiter der Schulverwaltung können ihre positiven Arbeitszeitsaldi in der Regel nur während den Schulferien kompensieren. Die Kompensation ist stunden- oder tageweise möglich.
+(III.)4. Besondere personal- und lohnrechtliche Regelungen für Fachpersonen Logopädie und
+Psychomotorik *
+§ 34a *
+1
 
-## (III.)2. Besondere personalrechtliche Regelungen für die Lehrpersonen
+Für Fachpersonen Logopädie und Psychomotorik gelten die §§ 21, 23a, 25a und 26 sinngemäss. *
 
-###### § 21 Befristete Arbeitsverhältnisse \*
+§ 34b *
+1
 
-<sup>1</sup> Abweichend von § 19a der Schulordnung[^4] werden für folgende Arbeitsverhältnisse befristete Arbeitsverträge abgeschlossen: \*
+Anstellungsbedingungen *
 
-- a) \* für den befristeten Einsatz von Stellvertretungen, sofern der Einsatz länger als zwei Monate dauert;
-- b) \* für die Anstellung von Lehrpersonen, deren Ausbildung unvollständig ist und denen nicht die Anstellungsfähigkeit nach § 93 Abs. 2 des Schulgesetzes vom 4. April 1929[^5] zuerkannt wurde.
+Entschädigung für Stellvertretung, Aushilfe, Teilnahme in Arbeitsgruppen und für Arbeitseinsätze in Schulen mit Tagesstrukturen
 
-<sup>2</sup> Eine befristete Anstellung darf maximal ein Jahr dauern. Liegen gewichtige betriebliche oder persönliche Gründe vor, kann das befristete Arbeitsverhältnis maximal zweimal um höchstens ein Jahr verlängert werden. \*
+Für Fachpersonen Logopädie und Psychomotorik gelten die §§ 29–31, 32 und 34 sinngemäss.
 
-<sup>3</sup> … \*
+IV. Verschiedene Bestimmungen
+(IV.)1. Bearbeitung von Personendaten
+§ 35 *
 
-###### § 21a \* Lektionenzuteilung und Mehrleistungen
+Personal der Gemeindeschulen
 
-<sup>1</sup> Die Anzahl Pflichtlektionen der Lehrpersonen im Kindergarten und in den Primarschulen richtet sich nach dem kantonalen Recht. \*
+Für die Erhebung, Aufbewahrung und Vernichtung von Personendaten der Lehrpersonen, Fachpersonen sowie der Mitarbeitenden der Schulverwaltung gilt § 5a des Personalreglements. *
+1
 
-<sup>2</sup> Die Abteilungsleitung erlässt Weisungen betreffend die Lektionenzuteilung sowie die Mehrleistungen. \*
+§ 36
 
-###### § 22 Einzellektionen- und Kompensationskonten \*
+Schülerinnen, Schüler und Eltern
 
-<sup>1</sup> Die Schulleitungen sind für die Einhaltung der Limiten bei den Einzellektionen- und Kompensationskonten verantwortlich. \*
+Personendaten der Schülerinnen und Schüler bzw. deren Eltern dürfen nur bearbeitet werden, wenn
+die Bearbeitung gesetzlich vorgesehen oder dies für die Aufgabenerfüllung der Schule notwendig ist.
+1bis
+Besondere Personendaten der Schülerinnen und Schüler dürfen insbesondere im Zusammenhang
+mit der Förderung und Integration von Schülerinnen und Schülern, Platzierungen in der Kriseninterventionsstelle oder im Zusammenhang mit Gefährdungsmeldungen bearbeitet werden. *
+2
+Die Personendaten sind grundsätzlich bei den betroffenen Schülerinnen und Schülern oder Eltern zu
+erheben und dürfen nur zu schulischen Zwecken verwendet werden. Sofern dies für die Aufgabenerfüllung notwendig ist, können Daten auch beim Erziehungsdepartement erhoben werden.
+1
 
-###### § 23 Teilpensen
+8
 
-<sup>1</sup> Zur Führung eines Kindergartens oder einer Schulklasse können auch zwei Lehrpersonen in Teilpensen eingesetzt werden.
+RiE 411.610
 
-###### § 23a \* Krankheit und Unfall in den Schulferien
+Schulreglement
 
-<sup>1</sup> Bei Krankheit und Unfall während den Schulferien entsteht kein Anspruch auf Ersatz der betroffenen Ferientage.
+Die Verwaltungsleiterin oder der Verwaltungsleiter regelt gemeinsam mit der Abteilungsleitung und
+nach Rücksprache mit den Schulleitungen jeweils in einer Richtlinie: *
+a) *
+die Datenbearbeitung im Zusammenhang mit Leistungstests sowie
+b) *
+die datenschutzrechtlichen Vorgaben für das elektronische Dossier der Schülerinnen und
+Schüler, insbesondere die Zugriffsberechtigungen, die Aufbewahrung und die Löschung
+von Personendaten.
+3
 
-###### § 24 \* …
+§ 37 *
 
-###### § 25 Bezug des Urlaubskontos \*
+…
 
-<sup>1</sup> Das auf dem Urlaubskonto der Lehrpersonen aufgelaufene Zeitguthaben muss bis Ende Schuljahr 2027/2028 in folgender Form bezogen werden:
+(IV.)2. Akteneinsicht
+§ 38
 
-\*
+Betroffene Personen
 
-- a) als in Jahreslektionen umgerechnete Unterrichtsentlastung;
-- b) \* …
-- c) \* als zeitlich unbegrenzte Verlängerung eines bezahlten Mutterschafts-, Vaterschafts- oder Adoptionsurlaubs, oder
-- d) \* als Kombination mit weiteren Formen des bezahlten oder unbezahlten Urlaubs.
+Die Akteneinsicht betroffener Personen in die eigenen Daten richtet sich nach dem kantonalen Informations- und Datenschutzrecht. *
+2
+Im Rahmen eines Schulrekurses richtet sich die Akteneinsicht nach § 44 Abs. 3.
+1
 
-<sup>2</sup> … \*
+§ 39
 
-<sup>3</sup> … \*
+Akteneinsicht im Rahmen der Aufgabenerfüllung *
 
-<sup>4</sup> Alle Bezüge aus dem Urlaubskonto müssen umgerechnet mindestens eine Woche umfassen. Resttage dürfen auch in Form von Einzellektionen bezogen werden. \*
+Der Abteilungsleitung, der Verwaltungsleitung, den Schulleitungen sowie den Mitgliedern des
+Schulausschusses Bettingen und Riehen wird die zu ihrer Aufgabenerfüllung notwendige Akteneinsicht gewährt. *
+2
+Der Schulrat stützt sich bei seiner Aufgabenerfüllung in der Regel auf Informationen der Schulleitung. Bei der Vermittlung von Konflikten erhält er in Ausnahmefällen Akteneinsicht, wenn die In formationen der Schulleitung nicht ausreichen. Die Akteneinsicht erfolgt durch das Präsidium. *
+3
+Die Akteneinsicht der Mitglieder der Schulrekurskommission richtet sich nach § 44 Abs. 1 und 2. *
+1
 
-<sup>5</sup> Für alle Bezüge sind jeweils die Interessen der Lehrpersonen als auch der betrieblichen Umsetzbarkeit sowie die jeweils geltenden Richtlinien zu beachten. Die Zuständigkeit für die Bewilligung richtet sich nach den personalrechtlichen Regelungen. \*
+V. Rekursverfahren der Schulrekurskommission
+§ 40
 
-###### § 25a \* Unbezahlter Urlaub
+Grundsatz
 
-<sup>1</sup> Die Abteilungsleitung regelt die Modalitäten zum Bezug eines unbezahlten Urlaubs. \*
+Die Schulrekurskommission entscheidet gemäss §§ 31 und 32 der Schulordnung über Rekurse gegen
+Verfügungen der Gemeindeverwaltung.
+2
+Das Verfahren ist kostenlos. Es wird keine Parteientschädigung zugesprochen. *
+1
 
-###### § 26 Weiterbildung
+§ 41
 
-<sup>1</sup> Für die Weiterbildung gelten die Bestimmungen des Personalreglements.
+Verfahren
 
-<sup>2</sup> Die Abteilungsleitung kann die Durchführung von Veranstaltungen, die der Weiterbildung der Lehr- und Fachpersonen oder den Interessen der Schule dienen, während den Schulferien anordnen. \*
+Die Präsidentin oder der Präsident der Schulrekurskommission trifft ohne Verzug die erforderlichen
+Anordnungen für die Durchführung des Verfahrens.
+2
+Das juristische Sekretariat koordiniert das Verfahren und die Vorbereitung der Sitzung der Schulre kurskommission.
+1
 
-<sup>3</sup> Sollen ausnahmsweise solche Weiterbildungen während der Unterrichtszeit stattfinden, bedarf dies der Genehmigung durch die zuständige Verwaltungsabteilung.
+§ 42
 
-###### § 27 Ausserordentliche Entlastung
+Beratung und Entscheid der Schulrekurskommission
 
-<sup>1</sup> Für die ausserordentliche Entlastung in Form einer höchstens für ein Jahr festzusetzenden Herabsetzung der Unterrichtsverpflichtung unter die im Schulgesetz festgelegte Pflichtstundenzahl kommen die Bestimmungen zum Urlaub und zur Weiterbildung des Personalrechts zur Anwendung.
+Die Schulrekurskommission stellt den Sachverhalt von Amtes wegen fest. Sie entscheidet in freier
+Kognition mit mindestens drei Mitgliedern. Die Präsidentin oder der Präsident führt den Vorsitz.
+2
+Ihre Entscheide fasst sie nach geheimer Beratung mit einfacher Stimmenmehrheit. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
+2bis
+Die Protokolle werden nur den Mitgliedern der Schulrekurskommission zugestellt und sind nicht öffentlich zugänglich. *
+3
+Der Entscheid ist möglichst rasch schriftlich zu eröffnen.
+4
+Er ist den Gemeinderäten von Bettingen und Riehen mitzuteilen.
+1
 
-<sup>2</sup> In Ausnahmefällen ist eine längere ausserordentliche Entlastung möglich, wenn die Lehrperson eine pädagogische Aus- oder Weiterbildung absolviert, welche mehr als ein Jahr dauert.
+9
 
-###### § 28 \* …
+RiE 411.610
 
-###### § 28a \* …
+Schulreglement
 
-## (III.)3. Besondere lohnrechtliche Regelungen \*
+§ 43
 
-###### § 29 Entschädigung von Stellvertretungen \*
+Datenschutz
 
-<sup>1</sup> Übernimmt eine Lehr- oder Fachperson der Gemeindeschulen eine Stellvertretung, wird sie gemäss ihrer individuellen Einreihung sowie ihrer persönlichen Erfahrungsstufe entschädigt. \*
+Die Mitglieder der Schulrekurskommission wahren den Datenschutz.
+Sie übergeben im Zeitpunkt der Beendigung ihres Amts alle Dokumente und Akten, die sie im Zusammenhang mit ihrem Amt erhalten haben, dem juristischen Sekretariat der Gemeinde Riehen.
+3
+Nach Beendigung des Amts sind sie weiterhin zur Verschwiegenheit verpflichtet.
+1
+2
 
-<sup>1<sup>bis</sup></sup> Bei den Lehrpersonen wird die Pflichtstundenzahl der übernommenen Funktion berücksichtigt. \*
+§ 44
 
-<sup>2</sup> Wird die Stellvertretung durch eine externe Lehr- oder Fachperson wahrgenommen, so richtet sich die Entschädigung nach den Lohnansätzen, welche die Verwaltungsleiterin oder der Verwaltungsleiter in Absprache mit der Abteilungsleitung und der Leitung Fachbereich Personal in einer Richtlinie festlegt. \*
+Akteneinsicht
 
-<sup>3</sup> Bei Stellvertretungen nach Abs. 1 und 1<sup>bis</sup> können die geleisteten Unterrichtslektionen bzw. Stunden auch kompensiert werden, sofern es die Interessen des Schulbetriebs zulassen. Die zuständige Schulleitung entscheidet nach Rücksprache mit der betroffenen Lehr- oder Fachperson über Entschädigung oder Kompensation. \*
+Den Mitgliedern der Schulrekurskommission wird die zu ihrer Aufgabenerfüllung notwendige Akteneinsicht gewährt.
+2
+Benötigen sie Auskünfte von Lehrpersonen oder Mitarbeiterinnen und Mitarbeiter der Schulverwaltung oder der Gemeindeverwaltung, kann die Präsidentin oder der Präsident deren Anhörung oder eine
+Stellungnahme anordnen.
+3
+Die Akteneinsicht der betroffenen Schülerinnen oder Schüler sowie deren Eltern richtet sich nach
+dem kantonalen Organisationsgesetz.
+1
 
-###### § 30 Entschädigung von Aushilfen
+VI. Übergangsbestimmungen
+(VI.)1. Kommunalisierung der Primarschule *
+§ 45 *
 
-<sup>1</sup> Die Entschädigungen für Aushilfen ohne entsprechenden Abschluss legt die Verwaltungsleiterin oder der Verwaltungsleiter in Absprache mit der Abteilungsleitung und der Leitung Fachbereich Personal in einer Richtlinie fest. \*
+…
 
-###### § 31 \* Entschädigung für Arbeitseinsätze in der Tagesstruktur \*
+§ 46 *
 
-<sup>1</sup> Wird eine Lehrperson der Gemeindeschulen zusätzlich zu ihrem ordentlichen Pensum in der Tagesstruktur eingesetzt, werden bis 20% dieses Pensums zum Ansatz ihres Lohns als Lehrperson angerechnet. \*
+…
 
-###### § 31a Entschädigung für Stellvertretungen und Aushilfen in der Tagesstruktur \*
+§ 47 *
 
-<sup>1</sup> Für Stellvertretungen und Aushilfen in der Tagesstruktur gelten die §§ 29 und 30 sinngemäss. \*
+…
 
-###### § 32 Entschädigung für Aufgaben ausserhalb des Berufsauftrags \*
+§ 48
 
-<sup>1</sup> Die Arbeit von Lehrpersonen in Arbeitsgruppen auf übergeordneter Ebene, namentlich in kommunalen, kantonalen oder regionalen Arbeitsgruppen, wird mit einem Sitzungsgeld entschädigt, sofern die Sitzungen in der unterrichtsfreien Zeit stattfinden.
+Schulräte
 
-<sup>2</sup> Die Höhe des Sitzungsgeldes richtet sich nach den kantonalen Richtlinien.
+1
 
-<sup>3</sup> Nebenämter und Mentorate, insbesondere für die Verwaltung von Material, die Betreuung der schulinternen Bibliotheken, die Pensenlegungen und für die Einsätze bei Aufnahmeprüfungen, werden mit einer Pauschalen entschädigt. Die Verwaltungsleiterin oder der Verwaltungsleiter legt diese in Absprache mit der Abteilungsleitung und der Leitung des Fachbereichs Personal in einer Weisung fest. \*
+Die Amtsdauer von vier Jahren beginnt erstmals am 1. August 2009.
 
-<sup>4</sup> Nachhilfeunterricht und freiwillige Hausaufgabenhilfe werden pro 2 Lektionen à 45 Minuten mit einer Unterrichtlektion entschädigt. \*
+§ 49 *
 
-###### § 33 Lohnzahlung bei einer ausserordentlichen Entlastung oder Altersentlastung
+…
 
-<sup>1</sup> Bei einer ausserordentlichen Entlastung oder bei einer Altersentlastung wird der bisherige Lohn weiterbezahlt. Der Lohn entwickelt sich gemäss § 25 der Schulordnung weiter.
+§ 50 *
 
-###### § 34 Spesenvergütung bei Schulanlässen
+Frei- und Feiertagsregelung
 
-<sup>1</sup> Den Lehrpersonen werden die entstandenen Auslagen z.B. bei Schulausflügen, Exkursionen, Lagern und sportlichen Veranstaltungen gemäss kommunalem Spesenreglement vergütet.
+§ 51
 
-## (III.)4. Besondere personal- und lohnrechtliche Regelungen für Fachpersonen Logopädie und Psychomotorik \*
+Erstmalige Einreihung der nach kantonalem Recht entlöhnten Lehrpersonen
 
-###### § 34a \* Anstellungsbedingungen \*
+Bei der Anrechnung der massgeblichen individuellen Lohnstufe gemäss § 39 Abs. 3 Schulordnung ist
+die für das Jahr 2009 aktuelle Lohnstufe massgebend.
+1
 
-<sup>1</sup> Für Fachpersonen Logopädie und Psychomotorik gelten die §§ 21, 23a, 25a und 26 sinngemäss. \*
+§ 52
 
-###### § 34b \* Entschädigung für Stellvertretung, Aushilfe, Teilnahme in Arbeitsgruppen und für Arbeitseinsätze in Schulen mit Tagesstrukturen
+Besitzstand Dienstaltersjahre der nach kantonalem Recht entlöhnten Lehrpersonen
 
-<sup>1</sup> Für Fachpersonen Logopädie und Psychomotorik gelten die §§ 29–31, 32 und 34 sinngemäss.
+Für die Berechnung der Dienstaltersjahre ist die absolvierte Dienstzeit massgebend. Sie gilt ab dem
+Eintrittsdatum ins Arbeitsverhältnis beim Kanton oder bei der Gemeinde Bettingen.
+2
+Allfällige unbezahlte Urlaube, welche mehr als zwei Monate dauerten, werden gemäss § 16 Abs. 2
+Lohnreglement abgezogen.
+3
+Ein Abzug erfolgt auch bei Unterbrechungen des Arbeitsverhältnisses.
+4
+Der Bezug des Dienstaltersgeschenks in Ferientagen muss innert fünf Jahren seit dem ersten Dienstjubiläum bei den Gemeindeschulen erfolgen. *
+5
+Über den Bezug entscheidet die Leitung Gemeindeschulen im Rahmen der betrieblichen Möglichkeiten. Ist nur ein teilweiser Bezug in Ferientagen möglich, wird der nicht bezogene Teil des Dienstaltersgeschenks ausbezahlt. *
+1
 
-# IV. Verschiedene Bestimmungen
+10
 
-## (IV.)1. Bearbeitung von Personendaten
+RiE 411.610
 
-###### § 35 \* Personal der Gemeindeschulen
+Schulreglement
 
-<sup>1</sup> Für die Erhebung, Aufbewahrung und Vernichtung von Personendaten der Lehrpersonen, Fachpersonen sowie der Mitarbeitenden der Schulverwaltung gilt § 5a des Personalreglements. \*
+§ 53
 
-###### § 36 Schülerinnen, Schüler und Eltern
+Besitzstand Dienstaltersjahre der Lehrpersonen der Kindergärten der Gemeinden Bettingen und Riehen
 
-<sup>1</sup> Personendaten der Schülerinnen und Schüler bzw. deren Eltern dürfen nur bearbeitet werden, wenn die Bearbeitung gesetzlich vorgesehen oder dies für die Aufgabenerfüllung der Schule notwendig ist.
+Lehrpersonen der Kindergärten der Gemeinden Bettingen und Riehen können Treueprämien gemäss
+§ 18 Lohnordnung aufgrund der rückwirkend anzurechnenden Dienstjahre gemäss § 44 Abs. 2 Schulordnung in Abweichung von § 53 Lohnreglement bis längstens zum 30. Juli 2010 bei der Leitung
+Gemeindeschulen geltend machen.
+2
+Für die Berechnung der Dienstjahre gilt § 52 analog.
+3
+Über den Bezug der Treueprämien in Ferientagen entscheidet die Leitung Gemeindeschulen im Rahmen der betrieblichen Möglichkeiten.
+1
 
-<sup>1<sup>bis</sup></sup> Besondere Personendaten der Schülerinnen und Schüler dürfen insbesondere im Zusammenhang mit der Förderung und Integration von Schülerinnen und Schülern, Platzierungen in der Kriseninterventionsstelle oder im Zusammenhang mit Gefährdungsmeldungen bearbeitet werden. \*
+§ 54
 
-<sup>2</sup> Die Personendaten sind grundsätzlich bei den betroffenen Schülerinnen und Schülern oder Eltern zu erheben und dürfen nur zu schulischen Zwecken verwendet werden. Sofern dies für die Aufgabenerfüllung notwendig ist, können Daten auch beim Erziehungsdepartement erhoben werden.
+Besitzstand Altersentlastung der Lehrpersonen der Kindergärten der Gemeinde Bettingen und Riehen
 
-<sup>3</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter regelt gemeinsam mit der Abteilungsleitung und nach Rücksprache mit den Schulleitungen jeweils in einer Richtlinie: \*
+In Abweichung von § 23 Abs. 1 Bst. a Schulordnung erhalten Lehrpersonen der Kindergärten der
+Gemeinden Bettingen und Riehen, welche vor dem 1. Juli 2009 eine Altersentlastung hatten, die Altersentlastung weiterhin gemäss bisheriger Regelung in entlasteten Stunden gutgeschrieben.
+1
 
-- a) \* die Datenbearbeitung im Zusammenhang mit Leistungstests sowie
-- b) \* die datenschutzrechtlichen Vorgaben für das elektronische Dossier der Schülerinnen und Schüler, insbesondere die Zugriffsberechtigungen, die Aufbewahrung und die Löschung von Personendaten.
+§ 55
 
-###### § 37 \* …
+Besitzstand von unbefristeten Arbeitsverhältnissen von Lehrpersonen
 
-## (IV.)2. Akteneinsicht
+Lehrpersonen, welche vor dem 1. August 2009 unbefristet beim Kanton Basel-Stadt oder der
+Gemeinden Bettingen und Riehen angestellt waren, erhalten bei einer Anstellung ab dem 1. August
+2009 in Abweichung von § 21 einen unbefristeten Arbeitsvertrag.
+2
+Davon ausgenommen sind Arbeitsverhältnisse, welche mit einem Funktionswechsel bei den
+Gemeindeschulen verbunden sind. Für diese gilt § 21.
+1
 
-###### § 38 Betroffene Personen
+(VI.)2. Schulharmonisierung *
+§ 55a *
 
-<sup>1</sup> Die Akteneinsicht betroffener Personen in die eigenen Daten richtet sich nach dem kantonalen Informations- und Datenschutzrecht. \*
+Lektionenkonto, Guthaben von Mehrleistungen und Ferien
 
-<sup>2</sup> Im Rahmen eines Schulrekurses richtet sich die Akteneinsicht nach § 44 Abs. 3.
+Die Guthaben von Lehrpersonen, welche diese gemäss § 45l der Schulordnung bei der Übernahme in
+die Gemeindeschulen mitbringen, sind in den Gemeindeschulen mit Kompensation oder Urlaub abzubauen.
+2
+Die betroffenen Lehrpersonen und die zuständige Schulleitung vereinbaren den Abbau der Guthaben.
+3
+Ist eine Kompensation oder der Bezug von Urlaub aus betrieblichen Gründen nicht möglich, genehmigt die Leitung Gemeindeschulen auf Antrag der Schulleitung eine finanzielle Vergütung der Guthaben.
+1
 
-###### § 39 Akteneinsicht im Rahmen der Aufgabenerfüllung \*
+§ 55b *
+1
 
-<sup>1</sup> Der Abteilungsleitung, der Verwaltungsleitung, den Schulleitungen sowie den Mitgliedern des Schulausschusses Bettingen und Riehen wird die zu ihrer Aufgabenerfüllung notwendige Akteneinsicht gewährt. \*
+Besitzstand Dienstaltersjahr
 
-<sup>2</sup> Der Schulrat stützt sich bei seiner Aufgabenerfüllung in der Regel auf Informationen der Schulleitung. Bei der Vermittlung von Konflikten erhält er in Ausnahmefällen Akteneinsicht, wenn die Informationen der Schulleitung nicht ausreichen. Die Akteneinsicht erfolgt durch das Präsidium. \*
+Für die Berechnung und den Bezug der Dienstaltersjahre gilt § 52 sinngemäss.
 
-<sup>3</sup> Die Akteneinsicht der Mitglieder der Schulrekurskommission richtet sich nach § 44 Abs. 1 und 2. \*
+§ 55c *
 
-# V. Rekursverfahren der Schulrekurskommission
+Beim Kanton befristet angestellte Lehrpersonen
 
-###### § 40 Grundsatz
+Lehrpersonen, die gemäss § 45i der Schulordnung von den Gemeindeschulen angestellt werden, er halten folgende Arbeitsverträge:
+a)
+Haben sie beim Kanton im Schuljahr vor der Übernahme einen befristeten Jahresarbeitsvertrag im vierten Jahr in Folge, erhalten sie einen unbefristeten Arbeitsvertrag. Dies gilt
+auch für längere Befristungen.
+b)
+Haben sie beim Kanton im Schuljahr vor der Übernahme einen befristeten Jahresarbeitsvertrag im zweiten oder dritten Jahr in Folge, erhalten sie vorerst einen auf ein Jahr befristeten Arbeitsvertrag. Im Falle der Weiterbeschäftigung in den Gemeindeschulen wird
+ihr Arbeitsvertrag ab dem zweiten Jahr in einen unbefristeten Arbeitsvertrag überführt.
+1
 
-<sup>1</sup> Die Schulrekurskommission entscheidet gemäss §§ 31 und 32 der Schulordnung über Rekurse gegen Verfügungen der Gemeindeverwaltung.
+11
 
-<sup>2</sup> Das Verfahren ist kostenlos. Es wird keine Parteientschädigung zugesprochen. \*
+RiE 411.610
 
-###### § 41 Verfahren
+Schulreglement
 
-<sup>1</sup> Die Präsidentin oder der Präsident der Schulrekurskommission trifft ohne Verzug die erforderlichen Anordnungen für die Durchführung des Verfahrens.
+c)
 
-<sup>2</sup> Das juristische Sekretariat koordiniert das Verfahren und die Vorbereitung der Sitzung der Schulrekurskommission.
+Haben sie beim Kanton vor der Übernahme erstmals einen befristeten Jahresarbeitsvertrag, erhalten sie einen auf ein Jahr befristeten Arbeitsvertrag, welcher im Falle der Weiterbeschäftigung bei den Gemeindeschulen nochmals um ein Jahr verlängert wird. Wird
+anschliessend das Arbeitsverhältnis weiter geführt, wird ihr Arbeitsvertrag ab dem dritten
+Jahr in einen unbefristeten Arbeitsvertrag überführt.
 
-###### § 42 Beratung und Entscheid der Schulrekurskommission
+(VI.)3. Übernahme von Fachpersonen Logopädie *
+§ 55d *
 
-<sup>1</sup> Die Schulrekurskommission stellt den Sachverhalt von Amtes wegen fest. Sie entscheidet in freier Kognition mit mindestens drei Mitgliedern. Die Präsidentin oder der Präsident führt den Vorsitz.
+Erstmalige Einreihung der Fachpersonen Logopädie
 
-<sup>2</sup> Ihre Entscheide fasst sie nach geheimer Beratung mit einfacher Stimmenmehrheit. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
+Die bislang nach kantonalem Recht entlöhnte Funktion «Fachperson Logopädie» wird in das zutref fende Anforderungsniveau gemäss Lohnordnung eingereiht.
+2
+Als nutzbare Erfahrung im Sinne von § 36 Abs. 1 der Lohnordnung gelten für die bislang nach kantonalem Recht entlöhnten Fachpersonen die im Zeitpunkt der Übernahme massgeblichen individuellen
+Lohnstufen.
+3
+Die jährliche Entlöhnung entspricht mindestens der zum Zeitpunkt der Übernahme vergüteten bisherigen individuellen Entlöhnung.
+1
 
-<sup>2<sup>bis</sup></sup> Die Protokolle werden nur den Mitgliedern der Schulrekurskommission zugestellt und sind nicht öffentlich zugänglich. \*
+§ 55e *
+1
 
-<sup>3</sup> Der Entscheid ist möglichst rasch schriftlich zu eröffnen.
+Besitzstand und Lohnentwicklung bei einer Positionierung unter der Lohnkurve C
 
-<sup>4</sup> Er ist den Gemeinderäten von Bettingen und Riehen mitzuteilen.
+Die §§ 40 und 41 der Schulordnung gelten auch für die Fachpersonen Logopädie.
 
-###### § 43 Datenschutz
+§ 55f *
 
-<sup>1</sup> Die Mitglieder der Schulrekurskommission wahren den Datenschutz.
+Arbeitsverhältnis
 
-<sup>2</sup> Sie übergeben im Zeitpunkt der Beendigung ihres Amts alle Dokumente und Akten, die sie im Zusammenhang mit ihrem Amt erhalten haben, dem juristischen Sekretariat der Gemeinde Riehen.
+Beim Kanton unbefristet angestellte Fachpersonen Logopädie erhalten bei der Übernahme einen unbefristeten Arbeitsvertrag.
+1
 
-<sup>3</sup> Nach Beendigung des Amts sind sie weiterhin zur Verschwiegenheit verpflichtet.
+§ 55g *
 
-###### § 44 Akteneinsicht
+Besitzstand Beschäftigungsgrad
 
-<sup>1</sup> Den Mitgliedern der Schulrekurskommission wird die zu ihrer Aufgabenerfüllung notwendige Akteneinsicht gewährt.
+Der Beschäftigungsgrad, welcher gemäss Arbeitsvertrag beim Kanton per 31. Juli 2012 vereinbart
+war, wird weiter gewährt.
+2
+Für Abweichungen vom Beschäftigungsgrad gemäss Abs. 1 gilt § 45e der Schulordnung sinngemäss.
+1
 
-<sup>2</sup> Benötigen sie Auskünfte von Lehrpersonen oder Mitarbeiterinnen und Mitarbeiter der Schulverwaltung oder der Gemeindeverwaltung, kann die Präsidentin oder der Präsident deren Anhörung oder eine Stellungnahme anordnen.
+§ 55h *
 
-<sup>3</sup> Die Akteneinsicht der betroffenen Schülerinnen oder Schüler sowie deren Eltern richtet sich nach dem kantonalen Organisationsgesetz.
+Besitzstand auf Guthaben aus Mehrleistungen, Ferien, Dienstaltersjahre und altrechtlichem Dienstaltersgeschenk des Kantons Basel-Stadt
 
-# VI. Übergangsbestimmungen
+Die §§ 43, 44 Abs. 1 und 45 der Schulordnung sowie § 52 gelten auch für die Fachpersonen Logopä die.
+1
 
-## (VI.)1. Kommunalisierung der Primarschule \*
+(VI.)4. Übernahme der Lehrpersonen Musik und Bewegung *
+§ 55i *
 
-###### § 45 \* …
+Erstmalige Einreihung der Lehrpersonen Musik und Bewegung
 
-###### § 46 \* …
+Die Funktion «Lehrperson Musik und Bewegung» wird mit der Übernahme durch die Gemeindeschulen per 1. August 2015 im zutreffenden Anforderungsniveau und auf der entsprechenden speziellen Lohnkurve zugeordnet.
+2
+Die individuelle Einreihung hängt davon ab, ob die übernommene Lehrperson Musik und Bewegung
+als Monofachlehrperson Primarstufe 3-8 oder als Lehrperson Primarstufe 3-8 unterrichten wird.
+3
+Als nutzbare Erfahrung im Sinne von § 36 Abs. 1 der Lohnordnung gilt für die bislang bei der Mu sik-Akademie Basel entlöhnten Lehrpersonen die im Zeitpunkt der Übernahme massgebliche individuelle Lohnstufe.
+1
 
-###### § 47 \* …
+12
 
-###### § 48 Schulräte
+RiE 411.610
 
-<sup>1</sup> Die Amtsdauer von vier Jahren beginnt erstmals am 1. August 2009.
+Schulreglement
 
-###### § 49 \* …
+§ 55j *
 
-###### § 50 \* Frei- und Feiertagsregelung
+Besitzstand
 
-###### § 51 Erstmalige Einreihung der nach kantonalem Recht entlöhnten Lehrpersonen
+Führt die Neueinreihung im Rahmen der Überführung zu einer Positionierung des individuellen Ge halts über der zutreffenden speziellen Lohnkurve, ergibt sich per 1. August 2015 eine frankenmässige
+Besitzstandssituation.
+1
 
-<sup>1</sup> Bei der Anrechnung der massgeblichen individuellen Lohnstufe gemäss § 39 Abs. 3 Schulordnung ist die für das Jahr 2009 aktuelle Lohnstufe massgebend.
+§ 55k *
 
-###### § 52 Besitzstand Dienstaltersjahre der nach kantonalem Recht entlöhnten Lehrpersonen
+Positionierung unter der speziellen Lohnkurve
 
-<sup>1</sup> Für die Berechnung der Dienstaltersjahre ist die absolvierte Dienstzeit massgebend. Sie gilt ab dem Eintrittsdatum ins Arbeitsverhältnis beim Kanton oder bei der Gemeinde Bettingen.
+Würde die Neueinreihung zu einer Positionierung des individuellen Gehalts unter der zutreffenden
+speziellen Lohnkurve führen, wird das Gehalt gemäss § 42e der Lohnordnung per 1. August 2015 auf
+der zutreffenden speziellen Lohnkurve festgelegt.
+1
 
-<sup>2</sup> Allfällige unbezahlte Urlaube, welche mehr als zwei Monate dauerten, werden gemäss § 16 Abs. 2 Lohnreglement abgezogen.
+§ 55l *
 
-<sup>3</sup> Ein Abzug erfolgt auch bei Unterbrechungen des Arbeitsverhältnisses.
+Arbeitsverhältnis
 
-<sup>4</sup> Der Bezug des Dienstaltersgeschenks in Ferientagen muss innert fünf Jahren seit dem ersten Dienstjubiläum bei den Gemeindeschulen erfolgen. \*
+Bei der Musik-Akademie Basel unbefristet angestellte Lehrpersonen erhalten bei der Übernahme
+einen unbefristeten Arbeitsvertrag.
+1
 
-<sup>5</sup> Über den Bezug entscheidet die Leitung Gemeindeschulen im Rahmen der betrieblichen Möglichkeiten. Ist nur ein teilweiser Bezug in Ferientagen möglich, wird der nicht bezogene Teil des Dienstaltersgeschenks ausbezahlt. \*
+§ 55m *
 
-###### § 53 Besitzstand Dienstaltersjahre der Lehrpersonen der Kindergärten der Gemeinden Bettingen und Riehen
+Besitzstand Beschäftigungsgrad
 
-<sup>1</sup> Lehrpersonen der Kindergärten der Gemeinden Bettingen und Riehen können Treueprämien gemäss § 18 Lohnordnung aufgrund der rückwirkend anzurechnenden Dienstjahre gemäss § 44 Abs. 2 Schulordnung in Abweichung von § 53 Lohnreglement bis längstens zum 30. Juli 2010 bei der Leitung Gemeindeschulen geltend machen.
+Der Beschäftigungsgrad, welcher gemäss Arbeitsvertrag der Musik-Akademie Basel betreffend den
+musikalischen Grundkurs in den Gemeindeschulen Bettingen und Riehen per 31. Juli 2015 vereinbart
+war, wird weiter gewährt.
+2
+Für Abweichungen vom Beschäftigungsgrad gemäss Abs. 1 gilt § 45e der Schulordnung sinngemäss.
+1
 
-<sup>2</sup> Für die Berechnung der Dienstjahre gilt § 52 analog.
+(VI.) 5. Weitere Bestimmungen *
+§ 55n *
 
-<sup>3</sup> Über den Bezug der Treueprämien in Ferientagen entscheidet die Leitung Gemeindeschulen im Rahmen der betrieblichen Möglichkeiten.
+Urlaubskonto
 
-###### § 54 Besitzstand Altersentlastung der Lehrpersonen der Kindergärten der Gemeinde Bettingen und Riehen
+Lehrpersonen, deren Guthaben per 31. Juli 2018 mindestens sieben Wochen betragen, dürfen bis Ende Schuljahr 2027/2028 ihr Guthaben in Form eines siebenwöchigen Sabbaticals zwischen Sommerund Herbstferien beziehen. Dabei sind sowohl die Interessen der Lehrperson als auch die betriebliche
+Umsetzbarkeit zu beachten.
+1
 
-<sup>1</sup> In Abweichung von § 23 Abs. 1 Bst. a Schulordnung erhalten Lehrpersonen der Kindergärten der Gemeinden Bettingen und Riehen, welche vor dem 1. Juli 2009 eine Altersentlastung hatten, die Altersentlastung weiterhin gemäss bisheriger Regelung in entlasteten Stunden gutgeschrieben.
+6. Übernahme des Schulhauswartungspersonals *
+§ 55o. *
 
-###### § 55 Besitzstand von unbefristeten Arbeitsverhältnissen von Lehrpersonen
+Erstmalige Einreihung des Schulhauswartungspersonals
 
-<sup>1</sup> Lehrpersonen, welche vor dem 1. August 2009 unbefristet beim Kanton Basel-Stadt oder der Gemeinden Bettingen und Riehen angestellt waren, erhalten bei einer Anstellung ab dem 1. August 2009 in Abweichung von § 21 einen unbefristeten Arbeitsvertrag.
+Die bislang nach kantonalem Recht entlöhnten Funktionen im Bereich Schulhauswartung werden in
+das zutreffende Anforderungsniveau gemäss Lohnordnung eingereiht.
+2
+Für die Festlegung der individuellen Erfahrungsstufe im Sinne der nutzbaren Erfahrung gilt § 39
+Schulordnung sinngemäss. Zusätzlich wird für die Anstellung per 1. Januar 2019 ein weiterer Stufenanstieg gewährt.
+1
 
-<sup>2</sup> Davon ausgenommen sind Arbeitsverhältnisse, welche mit einem Funktionswechsel bei den Gemeindeschulen verbunden sind. Für diese gilt § 21.
+§ 55p. *
 
-## (VI.)2. Schulharmonisierung \*
+Besitzstand und Lohnentwicklung bei einer Positionierung unter der Lohnkurve C
 
-###### § 55a \* Lektionenkonto, Guthaben von Mehrleistungen und Ferien
+Führt die Neueinreihung per 1. Januar 2019 im Rahmen der Überführung zu einer Positionierung des
+individuellen Gehalts über der Lohnkurve C, ergibt sich eine frankenmässige Besitzstandssituation,
+die sich nach § 40 Schulordnung richtet.
+2
+Die Lohnentwicklung bei einer Positionierung unter der Lohnkurve C richtet sich nach § 41 der
+Schulordnung.
+1
 
-<sup>1</sup> Die Guthaben von Lehrpersonen, welche diese gemäss § 45l der Schulordnung bei der Übernahme in die Gemeindeschulen mitbringen, sind in den Gemeindeschulen mit Kompensation oder Urlaub abzubauen.
+§ 55q. *
 
-<sup>2</sup> Die betroffenen Lehrpersonen und die zuständige Schulleitung vereinbaren den Abbau der Guthaben.
+Arbeitsvertrag
 
-<sup>3</sup> Ist eine Kompensation oder der Bezug von Urlaub aus betrieblichen Gründen nicht möglich, genehmigt die Leitung Gemeindeschulen auf Antrag der Schulleitung eine finanzielle Vergütung der Guthaben.
+Das beim Kanton unbefristet angestellte Schulhauswartungspersonal erhält bei der Übernahme einen
+unbefristeten Arbeitsvertrag.
+1
 
-###### § 55b \* Besitzstand Dienstaltersjahr
+13
 
-<sup>1</sup> Für die Berechnung und den Bezug der Dienstaltersjahre gilt § 52 sinngemäss.
+RiE 411.610
 
-###### § 55c \* Beim Kanton befristet angestellte Lehrpersonen
+Schulreglement
 
-<sup>1</sup> Lehrpersonen, die gemäss § 45i der Schulordnung von den Gemeindeschulen angestellt werden, erhalten folgende Arbeitsverträge:
+§ 55r. *
 
-- a) Haben sie beim Kanton im Schuljahr vor der Übernahme einen befristeten Jahresarbeitsvertrag im vierten Jahr in Folge, erhalten sie einen unbefristeten Arbeitsvertrag. Dies gilt auch für längere Befristungen.
-- b) Haben sie beim Kanton im Schuljahr vor der Übernahme einen befristeten Jahresarbeitsvertrag im zweiten oder dritten Jahr in Folge, erhalten sie vorerst einen auf ein Jahr befristeten Arbeitsvertrag. Im Falle der Weiterbeschäftigung in den Gemeindeschulen wird ihr Arbeitsvertrag ab dem zweiten Jahr in einen unbefristeten Arbeitsvertrag überführt.
-- c) Haben sie beim Kanton vor der Übernahme erstmals einen befristeten Jahresarbeitsvertrag, erhalten sie einen auf ein Jahr befristeten Arbeitsvertrag, welcher im Falle der Weiterbeschäftigung bei den Gemeindeschulen nochmals um ein Jahr verlängert wird. Wird anschliessend das Arbeitsverhältnis weiter geführt, wird ihr Arbeitsvertrag ab dem dritten Jahr in einen unbefristeten Arbeitsvertrag überführt.
+Besitzstand Dienstaltersgeschenk
 
-## (VI.)3. Übernahme von Fachpersonen Logopädie \*
+Die Dienstjahre, welche die von der Übernahme betroffene Person gemäss kantonalem Lohngesetz
+absolviert hat, werden für die Berechnung der Treueprämie gemäss Lohnordnung voll angerechnet.
+2
+Für die Berechnung und den Bezug der Dienstjahre gilt § 52.
+1
 
-###### § 55d \* Erstmalige Einreihung der Fachpersonen Logopädie
+VII. Schlussbestimmungen
+§ 56
 
-<sup>1</sup> Die bislang nach kantonalem Recht entlöhnte Funktion «Fachperson Logopädie» wird in das zutreffende Anforderungsniveau gemäss Lohnordnung eingereiht.
+Änderung bisherigen Rechts
 
-<sup>2</sup> Als nutzbare Erfahrung im Sinne von § 36 Abs. 1 der Lohnordnung gelten für die bislang nach kantonalem Recht entlöhnten Fachpersonen die im Zeitpunkt der Übernahme massgeblichen individuellen Lohnstufen.
+Das Reglement des Kindergartenwesens der Gemeinde Riehen (Kindergartenreglement) vom 25. Juni
+2002 8) wird wie folgt geändert: 9)
+2
+Das Personalreglement vom 16. Juli 2002 10) wird wie folgt geändert: 11)
+1
 
-<sup>3</sup> Die jährliche Entlöhnung entspricht mindestens der zum Zeitpunkt der Übernahme vergüteten bisherigen individuellen Entlöhnung.
+§ 57
 
-###### § 55e \* Besitzstand und Lohnentwicklung bei einer Positionierung unter der Lohnkurve C
+Wirksamkeit
 
-<sup>1</sup> Die §§ 40 und 41 der Schulordnung gelten auch für die Fachpersonen Logopädie.
+Dieses Reglement wird publiziert. Es wird am 1. August 2009 wirksam.
+Für Lehrpersonen der Kindergärten der Gemeinde Riehen werden die §§ 29 bis 34 und die §§ 51 bis
+55 per 1. Juli 2009 wirksam.
+1
+2
 
-###### § 55f \* Arbeitsverhältnis
+8)
+9)
+10)
+11)
 
-<sup>1</sup> Beim Kanton unbefristet angestellte Fachpersonen Logopädie erhalten bei der Übernahme einen unbefristeten Arbeitsvertrag.
+RiE 412.210.
+§ 56 Abs. 1: Die Änderung wird hier nicht abgedruckt.
+RiE 162.100.
+§ 56 Abs. 2: Die Änderung wird hier nicht abgedruckt.
 
-###### § 55g \* Besitzstand Beschäftigungsgrad
+14
 
-<sup>1</sup> Der Beschäftigungsgrad, welcher gemäss Arbeitsvertrag beim Kanton per 31. Juli 2012 vereinbart war, wird weiter gewährt.
+RiE 411.610
 
-<sup>2</sup> Für Abweichungen vom Beschäftigungsgrad gemäss Abs. 1 gilt § 45e der Schulordnung sinngemäss.
+Schulreglement
 
-###### § 55h \* Besitzstand auf Guthaben aus Mehrleistungen, Ferien, Dienstaltersjahre und altrechtlichem Dienstaltersgeschenk des Kantons Basel-Stadt
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-<sup>1</sup> Die §§ 43, 44 Abs. 1 und 45 der Schulordnung sowie § 52 gelten auch für die Fachpersonen Logopädie.
+Inkrafttreten
 
-## (VI.)4. Übernahme der Lehrpersonen Musik und Bewegung \*
+Element
 
-###### § 55i \* Erstmalige Einreihung der Lehrpersonen Musik und Bewegung
+Änderung
 
-<sup>1</sup> Die Funktion «Lehrperson Musik und Bewegung» wird mit der Übernahme durch die Gemeindeschulen per 1. August 2015 im zutreffenden Anforderungsniveau und auf der entsprechenden speziellen Lohnkurve zugeordnet.
+Fundstelle
 
-<sup>2</sup> Die individuelle Einreihung hängt davon ab, ob die übernommene Lehrperson Musik und Bewegung als Monofachlehrperson Primarstufe 3-8 oder als Lehrperson Primarstufe 3-8 unterrichten wird.
+16.06.2009
 
-<sup>3</sup> Als nutzbare Erfahrung im Sinne von § 36 Abs. 1 der Lohnordnung gilt für die bislang bei der Musik-Akademie Basel entlöhnten Lehrpersonen die im Zeitpunkt der Übernahme massgebliche individuelle Lohnstufe.
+01.08.2009
 
-###### § 55j \* Besitzstand
+Erlass
 
-<sup>1</sup> Führt die Neueinreihung im Rahmen der Überführung zu einer Positionierung des individuellen Gehalts über der zutreffenden speziellen Lohnkurve, ergibt sich per 1. August 2015 eine frankenmässige Besitzstandssituation.
-
-###### § 55k \* Positionierung unter der speziellen Lohnkurve
-
-<sup>1</sup> Würde die Neueinreihung zu einer Positionierung des individuellen Gehalts unter der zutreffenden speziellen Lohnkurve führen, wird das Gehalt gemäss § 42e der Lohnordnung per 1. August 2015 auf der zutreffenden speziellen Lohnkurve festgelegt.
-
-###### § 55l \* Arbeitsverhältnis
-
-<sup>1</sup> Bei der Musik-Akademie Basel unbefristet angestellte Lehrpersonen erhalten bei der Übernahme einen unbefristeten Arbeitsvertrag.
-
-###### § 55m \* Besitzstand Beschäftigungsgrad
-
-<sup>1</sup> Der Beschäftigungsgrad, welcher gemäss Arbeitsvertrag der Musik-Akademie Basel betreffend den musikalischen Grundkurs in den Gemeindeschulen Bettingen und Riehen per 31. Juli 2015 vereinbart war, wird weiter gewährt.
-
-<sup>2</sup> Für Abweichungen vom Beschäftigungsgrad gemäss Abs. 1 gilt § 45e der Schulordnung sinngemäss.
-
-### (VI.) 5. Weitere Bestimmungen \*
-
-###### § 55n \* Urlaubskonto
-
-<sup>1</sup> Lehrpersonen, deren Guthaben per 31. Juli 2018 mindestens sieben Wochen betragen, dürfen bis Ende Schuljahr 2027/2028 ihr Guthaben in Form eines siebenwöchigen Sabbaticals zwischen Sommer- und Herbstferien beziehen. Dabei sind sowohl die Interessen der Lehrperson als auch die betriebliche Umsetzbarkeit zu beachten.
-
-#### 6. Übernahme des Schulhauswartungspersonals \*
-
-###### § 55o. \* Erstmalige Einreihung des Schulhauswartungspersonals
-
-<sup>1</sup> Die bislang nach kantonalem Recht entlöhnten Funktionen im Bereich Schulhauswartung werden in das zutreffende Anforderungsniveau gemäss Lohnordnung eingereiht.
-
-<sup>2</sup> Für die Festlegung der individuellen Erfahrungsstufe im Sinne der nutzbaren Erfahrung gilt § 39 Schulordnung sinngemäss. Zusätzlich wird für die Anstellung per 1. Januar 2019 ein weiterer Stufenanstieg gewährt.
-
-###### § 55p. \* Besitzstand und Lohnentwicklung bei einer Positionierung unter der Lohnkurve C
-
-<sup>1</sup> Führt die Neueinreihung per 1. Januar 2019 im Rahmen der Überführung zu einer Positionierung des individuellen Gehalts über der Lohnkurve C, ergibt sich eine frankenmässige Besitzstandssituation, die sich nach § 40 Schulordnung richtet.
-
-<sup>2</sup> Die Lohnentwicklung bei einer Positionierung unter der Lohnkurve C richtet sich nach § 41 der Schulordnung.
-
-###### § 55q. \* Arbeitsvertrag
-
-<sup>1</sup> Das beim Kanton unbefristet angestellte Schulhauswartungspersonal erhält bei der Übernahme einen unbefristeten Arbeitsvertrag.
-
-###### § 55r. \* Besitzstand Dienstaltersgeschenk
-
-<sup>1</sup> Die Dienstjahre, welche die von der Übernahme betroffene Person gemäss kantonalem Lohngesetz absolviert hat, werden für die Berechnung der Treueprämie gemäss Lohnordnung voll angerechnet.
-
-<sup>2</sup> Für die Berechnung und den Bezug der Dienstjahre gilt § 52.
-
-# VII. Schlussbestimmungen
-
-###### § 56 Änderung bisherigen Rechts
-
-<sup>1</sup> Das Reglement des Kindergartenwesens der Gemeinde Riehen (Kindergartenreglement) vom 25. Juni 2002[^6] wird wie folgt geändert:[^7]
-
-<sup>2</sup> Das Personalreglement vom 16. Juli 2002[^8] wird wie folgt geändert:[^9]
-
-###### § 57 Wirksamkeit
-
-<sup>1</sup> Dieses Reglement wird publiziert. Es wird am 1. August 2009 wirksam.
-
-<sup>2</sup> Für Lehrpersonen der Kindergärten der Gemeinde Riehen werden die §§ 29 bis 34 und die §§ 51 bis 55 per 1. Juli 2009 wirksam.
+Erstfassung
 
 KB 24.06.2009
 
-# Änderungstabelle - Nach Beschluss
+14.12.2010
 
-| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
-|---|---|---|---|---|
-| 16.06.2009 | 01.08.2009 | Erlass | Erstfassung | KB 24.06.2009 |
-| 14.12.2010 | 30.12.2010 | § 5 Abs. 4 | eingefügt | - |
-| 14.12.2010 | 30.12.2010 | § 40 Abs. 2 | eingefügt | - |
-| 14.12.2010 | 30.12.2010 | § 50 | aufgehoben | - |
-| 10.07.2012 | 19.07.2012 | Titel 1. | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 1 | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 1 Abs. 2 | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 3 Abs. 1 | geändert | - |
-| 10.07.2012 | 19.07.2012 | § 4 | Titel geändert | - |
-| 10.07.2012 | 19.07.2012 | § 4 Abs. 1, lit. c) | geändert | - |
-| 10.07.2012 | 19.07.2012 | § 4 Abs. 1, lit. d) | geändert | - |
-| 10.07.2012 | 19.07.2012 | § 4 Abs. 1, lit. e) | geändert | - |
-| 10.07.2012 | 19.07.2012 | § 4 Abs. 1, lit. g) | geändert | - |
-| 10.07.2012 | 17.07.2012 | § 5 Abs. 4, lit. a) | geändert | - |
-| 10.07.2012 | 19.07.2012 | § 5 Abs. 5 | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 19 | Titel geändert | - |
-| 10.07.2012 | 19.07.2012 | § 20 | totalrevidiert | - |
-| 10.07.2012 | 19.07.2012 | § 21a | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 21a Abs. 1 | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 31 | totalrevidiert | - |
-| 10.07.2012 | 19.07.2012 | Titel (III.)4. | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 34a | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 34b | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | Titel (VI.)1. | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 52 Abs. 4 | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 52 Abs. 5 | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | Titel (VI.)2. | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 55a | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 55b | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 55c | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | Titel (VI.)3. | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 55d | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 55e | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 55f | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 55g | eingefügt | - |
-| 10.07.2012 | 19.07.2012 | § 55h | eingefügt | - |
-| 14.11.2012 | 30.12.2012 | § 5 Abs. 6 | eingefügt | - |
-| 18.06.2013 | 27.06.2013 | § 4 Abs. 1, lit. b) | geändert | - |
-| 18.06.2013 | 27.06.2013 | § 8 Abs. 4 | geändert | - |
-| 18.06.2013 | 27.06.2013 | § 9 | totalrevidiert | - |
-| 18.06.2013 | 27.06.2013 | § 10a | eingefügt | - |
-| 18.06.2013 | 27.06.2013 | § 10b | eingefügt | - |
-| 18.06.2013 | 27.06.2013 | § 12 Abs. 2 | geändert | - |
-| 18.06.2013 | 27.06.2013 | § 23a | eingefügt | - |
-| 18.06.2013 | 27.06.2013 | § 25a | eingefügt | - |
-| 18.06.2013 | 27.06.2013 | § 35 | totalrevidiert | - |
-| 18.06.2013 | 27.06.2013 | § 37 | aufgehoben | - |
-| 18.06.2013 | 27.06.2013 | § 38 Abs. 1 | geändert | - |
-| 18.06.2013 | 27.06.2013 | § 39 | Titel geändert | - |
-| 18.06.2013 | 27.06.2013 | § 39 Abs. 2 | geändert | - |
-| 18.06.2013 | 27.06.2013 | § 39 Abs. 3 | geändert | - |
-| 18.06.2013 | 27.06.2013 | § 42 Abs. 2<sup>bis</sup> | eingefügt | - |
-| 21.01.2014 | 02.02.2014 | § 45 | aufgehoben | - |
-| 21.01.2014 | 02.02.2014 | § 46 | aufgehoben | - |
-| 21.01.2014 | 02.02.2014 | § 47 | aufgehoben | - |
-| 21.01.2014 | 02.02.2014 | § 49 | aufgehoben | - |
-| 07.07.2015 | 01.08.2015 | § 5 Abs. 1 | geändert | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 5 Abs. 4 | geändert | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 6 Abs. 1, lit. f) | eingefügt | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 8 Abs. 1 | geändert | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 8 Abs. 1, lit. a) | eingefügt | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 8 Abs. 1, lit. b) | eingefügt | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 8 Abs. 1<sup>bis</sup> | eingefügt | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 8 Abs. 2 | geändert | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 8 Abs. 3 | geändert | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 8 Abs. 5 | geändert | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 21 Abs. 3 | eingefügt | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | Titel (VI.)4. | eingefügt | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 55i | eingefügt | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 55j | eingefügt | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 55k | eingefügt | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 55l | eingefügt | KB 25.07.2015 |
-| 07.07.2015 | 01.08.2015 | § 55m | eingefügt | KB 25.07.2015 |
-| 12.07.2016 | 24.07.2016 | § 4 Abs. 1, lit. a) | aufgehoben | KB 23.07.2016 |
-| 12.07.2016 | 24.07.2016 | § 9 Abs. 3 | geändert | KB 23.07.2016 |
-| 12.07.2016 | 24.07.2016 | § 9 Abs. 4 | geändert | KB 23.07.2016 |
-| 12.07.2016 | 24.07.2016 | § 28a Abs. 1 | geändert | KB 23.07.2016 |
-| 12.07.2016 | 24.07.2016 | § 29 | Titel geändert | KB 23.07.2016 |
-| 12.07.2016 | 24.07.2016 | § 29 Abs. 1 | geändert | KB 23.07.2016 |
-| 12.07.2016 | 24.07.2016 | § 29 Abs. 1<sup>bis</sup> | geändert | KB 23.07.2016 |
-| 12.07.2016 | 24.07.2016 | § 29 Abs. 3 | geändert | KB 23.07.2016 |
-| 12.07.2016 | 24.07.2016 | § 31 | Titel geändert | KB 23.07.2016 |
-| 12.07.2016 | 24.07.2016 | § 31 Abs. 1 | geändert | KB 23.07.2016 |
-| 12.07.2016 | 24.07.2016 | § 31a | Titel geändert | KB 23.07.2016 |
-| 12.07.2016 | 24.07.2016 | § 31a Abs. 1 | geändert | KB 23.07.2016 |
-| 05.09.2017 | 18.09.2017 | § 19 Abs. 1 | geändert | KB 13.09.2017 |
-| 05.09.2017 | 18.09.2017 | § 24 | aufgehoben | KB 13.09.2017 |
-| 05.09.2017 | 18.09.2017 | § 25 | Titel geändert | KB 13.09.2017 |
-| 05.09.2017 | 18.09.2017 | § 25 Abs. 1, lit. b) | aufgehoben | KB 13.09.2017 |
-| 05.09.2017 | 18.09.2017 | § 25 Abs. 2 | aufgehoben | KB 13.09.2017 |
-| 05.09.2017 | 18.09.2017 | § 25 Abs. 3 | aufgehoben | KB 13.09.2017 |
-| 26.06.2018 | 01.08.2018 | § 25 Abs. 1 | geändert | KB 04.07.2018 |
-| 26.06.2018 | 01.08.2018 | § 25 Abs. 1, lit. c) | geändert | KB 04.07.2018 |
-| 26.06.2018 | 01.08.2018 | § 25 Abs. 1, lit. d) | eingefügt | KB 04.07.2018 |
-| 26.06.2018 | 01.08.2018 | § 25 Abs. 4 | eingefügt | KB 04.07.2018 |
-| 26.06.2018 | 01.08.2018 | § 25 Abs. 5 | eingefügt | KB 04.07.2018 |
-| 26.06.2018 | 01.08.2018 | Titel (VI.) 5. | eingefügt | KB 04.07.2018 |
-| 26.06.2018 | 01.08.2018 | § 55n | eingefügt | KB 04.07.2018 |
-| 11.12.2018 | 01.01.2019 | Titel (III.)3. | geändert | KB 15.12.2018 |
-| 11.12.2018 | 01.01.2019 | Titel 6. | eingefügt | KB 15.12.2018 |
-| 11.12.2018 | 01.01.2019 | § 55o. | eingefügt | KB 15.12.2018 |
-| 11.12.2018 | 01.01.2019 | § 55p. | eingefügt | KB 15.12.2018 |
-| 11.12.2018 | 01.01.2019 | § 55q. | eingefügt | KB 15.12.2018 |
-| 11.12.2018 | 01.01.2019 | § 55r. | eingefügt | KB 15.12.2018 |
-| 02.07.2019 | 01.08.2019 | § 1 Abs. 1 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | Titel 1<sup>bis</sup>. | aufgehoben | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 1a Abs. 1 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 2 Abs. 1 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 2 Abs. 2 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 3 Abs. 1 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 4 Abs. 1 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 4 Abs. 1, lit. h) | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 4 Abs. 2 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 4 Abs. 3 | aufgehoben | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 5 | Titel geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 5 Abs. 1 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 5 Abs. 4, lit. b) | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 6 Abs. 1 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 10b Abs. 1 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 14 Abs. 2 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 17 Abs. 1 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 18 Abs. 1 | aufgehoben | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 18 Abs. 3 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 18 Abs. 4 | aufgehoben | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 18 Abs. 5 | aufgehoben | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 18 Abs. 6 | aufgehoben | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 21a Abs. 2 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 22 | Titel geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 22 Abs. 1 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 25a Abs. 1 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 26 Abs. 2 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 28a | aufgehoben | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 29 Abs. 2 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 30 Abs. 1 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 36 Abs. 3 | geändert | KB 06.07.2019 |
-| 02.07.2019 | 01.08.2019 | § 39 Abs. 1 | geändert | KB 06.07.2019 |
-| 06.07.2021 | 01.08.2021 | § 4 Abs. 1, lit. f) | geändert | KB 10.07.2021 |
-| 06.07.2021 | 01.08.2021 | § 4 Abs. 1, lit. i) | geändert | KB 10.07.2021 |
-| 06.07.2021 | 01.08.2021 | § 4 Abs. 1, lit. j) | eingefügt | KB 10.07.2021 |
-| 06.07.2021 | 01.08.2021 | § 7 Abs. 1 | geändert | KB 10.07.2021 |
-| 06.07.2021 | 01.08.2021 | § 10a Abs. 5 | geändert | KB 10.07.2021 |
-| 06.07.2021 | 01.08.2021 | § 32 | Titel geändert | KB 10.07.2021 |
-| 06.07.2021 | 01.08.2021 | § 32 Abs. 3 | eingefügt | KB 10.07.2021 |
-| 06.07.2021 | 01.08.2021 | § 32 Abs. 4 | eingefügt | KB 10.07.2021 |
-| 14.12.2021 | 01.01.2022 | § 10 Abs. 1 | geändert | KB 18.12.2021 |
-| 14.12.2021 | 01.01.2022 | § 10a | aufgehoben | KB 18.12.2021 |
-| 14.12.2021 | 01.01.2022 | § 10c | eingefügt | KB 18.12.2021 |
-| 14.12.2021 | 01.01.2022 | § 11 | aufgehoben | KB 18.12.2021 |
-| 14.12.2021 | 01.01.2022 | § 12 Abs. 1 | geändert | KB 18.12.2021 |
-| 13.08.2024 | 22.08.2024 | § 10 Abs. 1 | geändert | KB 17.08.2024 |
-| 13.08.2024 | 22.08.2024 | § 10 Abs. 1, lit. a) | eingefügt | KB 17.08.2024 |
-| 13.08.2024 | 22.08.2024 | § 10 Abs. 1, lit. b) | eingefügt | KB 17.08.2024 |
-| 13.08.2024 | 22.08.2024 | § 10 Abs. 1, lit. c) | eingefügt | KB 17.08.2024 |
-| 13.08.2024 | 22.08.2024 | § 10c | Titel geändert | KB 17.08.2024 |
-| 13.08.2024 | 22.08.2024 | § 35 Abs. 1 | geändert | KB 17.08.2024 |
-| 13.08.2024 | 22.08.2024 | § 36 Abs. 1<sup>bis</sup> | eingefügt | KB 17.08.2024 |
-| 13.08.2024 | 22.08.2024 | § 36 Abs. 3 | geändert | KB 17.08.2024 |
-| 13.08.2024 | 22.08.2024 | § 36 Abs. 3, lit. a) | eingefügt | KB 17.08.2024 |
-| 13.08.2024 | 22.08.2024 | § 36 Abs. 3, lit. b) | eingefügt | KB 17.08.2024 |
-| 08.04.2025 | 17.04.2025 | § 21 | Titel geändert | KB 12.04.2025 |
-| 08.04.2025 | 17.04.2025 | § 21 Abs. 1 | geändert | KB 12.04.2025 |
-| 08.04.2025 | 17.04.2025 | § 21 Abs. 1, lit. a) | eingefügt | KB 12.04.2025 |
-| 08.04.2025 | 17.04.2025 | § 21 Abs. 1, lit. b) | eingefügt | KB 12.04.2025 |
-| 08.04.2025 | 17.04.2025 | § 21 Abs. 2 | geändert | KB 12.04.2025 |
-| 08.04.2025 | 17.04.2025 | § 21 Abs. 3 | aufgehoben | KB 12.04.2025 |
-| 08.04.2025 | 17.04.2025 | § 28 | aufgehoben | KB 12.04.2025 |
-| 08.04.2025 | 17.04.2025 | § 34a | Titel geändert | KB 12.04.2025 |
-| 08.04.2025 | 17.04.2025 | § 34a Abs. 1 | geändert | KB 12.04.2025 |
+30.12.2010
 
-# Änderungstabelle - Nach Artikel
+§ 5 Abs. 4
 
-| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
-|---|---|---|---|---|
-| Erlass | 16.06.2009 | 01.08.2009 | Erstfassung | KB 24.06.2009 |
-| Titel 1. | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 1 | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 1 Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 1 Abs. 2 | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| Titel 1<sup>bis</sup>. | 02.07.2019 | 01.08.2019 | aufgehoben | KB 06.07.2019 |
-| § 1a Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 2 Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 2 Abs. 2 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 3 Abs. 1 | 10.07.2012 | 19.07.2012 | geändert | - |
-| § 3 Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 4 | 10.07.2012 | 19.07.2012 | Titel geändert | - |
-| § 4 Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 4 Abs. 1, lit. a) | 12.07.2016 | 24.07.2016 | aufgehoben | KB 23.07.2016 |
-| § 4 Abs. 1, lit. b) | 18.06.2013 | 27.06.2013 | geändert | - |
-| § 4 Abs. 1, lit. c) | 10.07.2012 | 19.07.2012 | geändert | - |
-| § 4 Abs. 1, lit. d) | 10.07.2012 | 19.07.2012 | geändert | - |
-| § 4 Abs. 1, lit. e) | 10.07.2012 | 19.07.2012 | geändert | - |
-| § 4 Abs. 1, lit. f) | 06.07.2021 | 01.08.2021 | geändert | KB 10.07.2021 |
-| § 4 Abs. 1, lit. g) | 10.07.2012 | 19.07.2012 | geändert | - |
-| § 4 Abs. 1, lit. h) | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 4 Abs. 1, lit. i) | 06.07.2021 | 01.08.2021 | geändert | KB 10.07.2021 |
-| § 4 Abs. 1, lit. j) | 06.07.2021 | 01.08.2021 | eingefügt | KB 10.07.2021 |
-| § 4 Abs. 2 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 4 Abs. 3 | 02.07.2019 | 01.08.2019 | aufgehoben | KB 06.07.2019 |
-| § 5 | 02.07.2019 | 01.08.2019 | Titel geändert | KB 06.07.2019 |
-| § 5 Abs. 1 | 07.07.2015 | 01.08.2015 | geändert | KB 25.07.2015 |
-| § 5 Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 5 Abs. 4 | 14.12.2010 | 30.12.2010 | eingefügt | - |
-| § 5 Abs. 4 | 07.07.2015 | 01.08.2015 | geändert | KB 25.07.2015 |
-| § 5 Abs. 4, lit. a) | 10.07.2012 | 17.07.2012 | geändert | - |
-| § 5 Abs. 4, lit. b) | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 5 Abs. 5 | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 5 Abs. 6 | 14.11.2012 | 30.12.2012 | eingefügt | - |
-| § 6 Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 6 Abs. 1, lit. f) | 07.07.2015 | 01.08.2015 | eingefügt | KB 25.07.2015 |
-| § 7 Abs. 1 | 06.07.2021 | 01.08.2021 | geändert | KB 10.07.2021 |
-| § 8 Abs. 1 | 07.07.2015 | 01.08.2015 | geändert | KB 25.07.2015 |
-| § 8 Abs. 1, lit. a) | 07.07.2015 | 01.08.2015 | eingefügt | KB 25.07.2015 |
-| § 8 Abs. 1, lit. b) | 07.07.2015 | 01.08.2015 | eingefügt | KB 25.07.2015 |
-| § 8 Abs. 1<sup>bis</sup> | 07.07.2015 | 01.08.2015 | eingefügt | KB 25.07.2015 |
-| § 8 Abs. 2 | 07.07.2015 | 01.08.2015 | geändert | KB 25.07.2015 |
-| § 8 Abs. 3 | 07.07.2015 | 01.08.2015 | geändert | KB 25.07.2015 |
-| § 8 Abs. 4 | 18.06.2013 | 27.06.2013 | geändert | - |
-| § 8 Abs. 5 | 07.07.2015 | 01.08.2015 | geändert | KB 25.07.2015 |
-| § 9 | 18.06.2013 | 27.06.2013 | totalrevidiert | - |
-| § 9 Abs. 3 | 12.07.2016 | 24.07.2016 | geändert | KB 23.07.2016 |
-| § 9 Abs. 4 | 12.07.2016 | 24.07.2016 | geändert | KB 23.07.2016 |
-| § 10 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | KB 18.12.2021 |
-| § 10 Abs. 1 | 13.08.2024 | 22.08.2024 | geändert | KB 17.08.2024 |
-| § 10 Abs. 1, lit. a) | 13.08.2024 | 22.08.2024 | eingefügt | KB 17.08.2024 |
-| § 10 Abs. 1, lit. b) | 13.08.2024 | 22.08.2024 | eingefügt | KB 17.08.2024 |
-| § 10 Abs. 1, lit. c) | 13.08.2024 | 22.08.2024 | eingefügt | KB 17.08.2024 |
-| § 10a | 18.06.2013 | 27.06.2013 | eingefügt | - |
-| § 10a | 14.12.2021 | 01.01.2022 | aufgehoben | KB 18.12.2021 |
-| § 10a Abs. 5 | 06.07.2021 | 01.08.2021 | geändert | KB 10.07.2021 |
-| § 10b | 18.06.2013 | 27.06.2013 | eingefügt | - |
-| § 10b Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 10c | 14.12.2021 | 01.01.2022 | eingefügt | KB 18.12.2021 |
-| § 10c | 13.08.2024 | 22.08.2024 | Titel geändert | KB 17.08.2024 |
-| § 11 | 14.12.2021 | 01.01.2022 | aufgehoben | KB 18.12.2021 |
-| § 12 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | KB 18.12.2021 |
-| § 12 Abs. 2 | 18.06.2013 | 27.06.2013 | geändert | - |
-| § 14 Abs. 2 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 17 Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 18 Abs. 1 | 02.07.2019 | 01.08.2019 | aufgehoben | KB 06.07.2019 |
-| § 18 Abs. 3 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 18 Abs. 4 | 02.07.2019 | 01.08.2019 | aufgehoben | KB 06.07.2019 |
-| § 18 Abs. 5 | 02.07.2019 | 01.08.2019 | aufgehoben | KB 06.07.2019 |
-| § 18 Abs. 6 | 02.07.2019 | 01.08.2019 | aufgehoben | KB 06.07.2019 |
-| § 19 | 10.07.2012 | 19.07.2012 | Titel geändert | - |
-| § 19 Abs. 1 | 05.09.2017 | 18.09.2017 | geändert | KB 13.09.2017 |
-| § 20 | 10.07.2012 | 19.07.2012 | totalrevidiert | - |
-| § 21 | 08.04.2025 | 17.04.2025 | Titel geändert | KB 12.04.2025 |
-| § 21 Abs. 1 | 08.04.2025 | 17.04.2025 | geändert | KB 12.04.2025 |
-| § 21 Abs. 1, lit. a) | 08.04.2025 | 17.04.2025 | eingefügt | KB 12.04.2025 |
-| § 21 Abs. 1, lit. b) | 08.04.2025 | 17.04.2025 | eingefügt | KB 12.04.2025 |
-| § 21 Abs. 2 | 08.04.2025 | 17.04.2025 | geändert | KB 12.04.2025 |
-| § 21 Abs. 3 | 07.07.2015 | 01.08.2015 | eingefügt | KB 25.07.2015 |
-| § 21 Abs. 3 | 08.04.2025 | 17.04.2025 | aufgehoben | KB 12.04.2025 |
-| § 21a | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 21a Abs. 1 | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 21a Abs. 2 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 22 | 02.07.2019 | 01.08.2019 | Titel geändert | KB 06.07.2019 |
-| § 22 Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 23a | 18.06.2013 | 27.06.2013 | eingefügt | - |
-| § 24 | 05.09.2017 | 18.09.2017 | aufgehoben | KB 13.09.2017 |
-| § 25 | 05.09.2017 | 18.09.2017 | Titel geändert | KB 13.09.2017 |
-| § 25 Abs. 1 | 26.06.2018 | 01.08.2018 | geändert | KB 04.07.2018 |
-| § 25 Abs. 1, lit. b) | 05.09.2017 | 18.09.2017 | aufgehoben | KB 13.09.2017 |
-| § 25 Abs. 1, lit. c) | 26.06.2018 | 01.08.2018 | geändert | KB 04.07.2018 |
-| § 25 Abs. 1, lit. d) | 26.06.2018 | 01.08.2018 | eingefügt | KB 04.07.2018 |
-| § 25 Abs. 2 | 05.09.2017 | 18.09.2017 | aufgehoben | KB 13.09.2017 |
-| § 25 Abs. 3 | 05.09.2017 | 18.09.2017 | aufgehoben | KB 13.09.2017 |
-| § 25 Abs. 4 | 26.06.2018 | 01.08.2018 | eingefügt | KB 04.07.2018 |
-| § 25 Abs. 5 | 26.06.2018 | 01.08.2018 | eingefügt | KB 04.07.2018 |
-| § 25a | 18.06.2013 | 27.06.2013 | eingefügt | - |
-| § 25a Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 26 Abs. 2 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 28 | 08.04.2025 | 17.04.2025 | aufgehoben | KB 12.04.2025 |
-| § 28a | 02.07.2019 | 01.08.2019 | aufgehoben | KB 06.07.2019 |
-| § 28a Abs. 1 | 12.07.2016 | 24.07.2016 | geändert | KB 23.07.2016 |
-| Titel (III.)3. | 11.12.2018 | 01.01.2019 | geändert | KB 15.12.2018 |
-| § 29 | 12.07.2016 | 24.07.2016 | Titel geändert | KB 23.07.2016 |
-| § 29 Abs. 1 | 12.07.2016 | 24.07.2016 | geändert | KB 23.07.2016 |
-| § 29 Abs. 1<sup>bis</sup> | 12.07.2016 | 24.07.2016 | geändert | KB 23.07.2016 |
-| § 29 Abs. 2 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 29 Abs. 3 | 12.07.2016 | 24.07.2016 | geändert | KB 23.07.2016 |
-| § 30 Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 31 | 10.07.2012 | 19.07.2012 | totalrevidiert | - |
-| § 31 | 12.07.2016 | 24.07.2016 | Titel geändert | KB 23.07.2016 |
-| § 31 Abs. 1 | 12.07.2016 | 24.07.2016 | geändert | KB 23.07.2016 |
-| § 31a | 12.07.2016 | 24.07.2016 | Titel geändert | KB 23.07.2016 |
-| § 31a Abs. 1 | 12.07.2016 | 24.07.2016 | geändert | KB 23.07.2016 |
-| § 32 | 06.07.2021 | 01.08.2021 | Titel geändert | KB 10.07.2021 |
-| § 32 Abs. 3 | 06.07.2021 | 01.08.2021 | eingefügt | KB 10.07.2021 |
-| § 32 Abs. 4 | 06.07.2021 | 01.08.2021 | eingefügt | KB 10.07.2021 |
-| Titel (III.)4. | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 34a | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 34a | 08.04.2025 | 17.04.2025 | Titel geändert | KB 12.04.2025 |
-| § 34a Abs. 1 | 08.04.2025 | 17.04.2025 | geändert | KB 12.04.2025 |
-| § 34b | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 35 | 18.06.2013 | 27.06.2013 | totalrevidiert | - |
-| § 35 Abs. 1 | 13.08.2024 | 22.08.2024 | geändert | KB 17.08.2024 |
-| § 36 Abs. 1<sup>bis</sup> | 13.08.2024 | 22.08.2024 | eingefügt | KB 17.08.2024 |
-| § 36 Abs. 3 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 36 Abs. 3 | 13.08.2024 | 22.08.2024 | geändert | KB 17.08.2024 |
-| § 36 Abs. 3, lit. a) | 13.08.2024 | 22.08.2024 | eingefügt | KB 17.08.2024 |
-| § 36 Abs. 3, lit. b) | 13.08.2024 | 22.08.2024 | eingefügt | KB 17.08.2024 |
-| § 37 | 18.06.2013 | 27.06.2013 | aufgehoben | - |
-| § 38 Abs. 1 | 18.06.2013 | 27.06.2013 | geändert | - |
-| § 39 | 18.06.2013 | 27.06.2013 | Titel geändert | - |
-| § 39 Abs. 1 | 02.07.2019 | 01.08.2019 | geändert | KB 06.07.2019 |
-| § 39 Abs. 2 | 18.06.2013 | 27.06.2013 | geändert | - |
-| § 39 Abs. 3 | 18.06.2013 | 27.06.2013 | geändert | - |
-| § 40 Abs. 2 | 14.12.2010 | 30.12.2010 | eingefügt | - |
-| § 42 Abs. 2<sup>bis</sup> | 18.06.2013 | 27.06.2013 | eingefügt | - |
-| Titel (VI.)1. | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 45 | 21.01.2014 | 02.02.2014 | aufgehoben | - |
-| § 46 | 21.01.2014 | 02.02.2014 | aufgehoben | - |
-| § 47 | 21.01.2014 | 02.02.2014 | aufgehoben | - |
-| § 49 | 21.01.2014 | 02.02.2014 | aufgehoben | - |
-| § 50 | 14.12.2010 | 30.12.2010 | aufgehoben | - |
-| § 52 Abs. 4 | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 52 Abs. 5 | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| Titel (VI.)2. | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 55a | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 55b | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 55c | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| Titel (VI.)3. | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 55d | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 55e | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 55f | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 55g | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| § 55h | 10.07.2012 | 19.07.2012 | eingefügt | - |
-| Titel (VI.)4. | 07.07.2015 | 01.08.2015 | eingefügt | KB 25.07.2015 |
-| § 55i | 07.07.2015 | 01.08.2015 | eingefügt | KB 25.07.2015 |
-| § 55j | 07.07.2015 | 01.08.2015 | eingefügt | KB 25.07.2015 |
-| § 55k | 07.07.2015 | 01.08.2015 | eingefügt | KB 25.07.2015 |
-| § 55l | 07.07.2015 | 01.08.2015 | eingefügt | KB 25.07.2015 |
-| § 55m | 07.07.2015 | 01.08.2015 | eingefügt | KB 25.07.2015 |
-| Titel (VI.) 5. | 26.06.2018 | 01.08.2018 | eingefügt | KB 04.07.2018 |
-| § 55n | 26.06.2018 | 01.08.2018 | eingefügt | KB 04.07.2018 |
-| Titel 6. | 11.12.2018 | 01.01.2019 | eingefügt | KB 15.12.2018 |
-| § 55o. | 11.12.2018 | 01.01.2019 | eingefügt | KB 15.12.2018 |
-| § 55p. | 11.12.2018 | 01.01.2019 | eingefügt | KB 15.12.2018 |
-| § 55q. | 11.12.2018 | 01.01.2019 | eingefügt | KB 15.12.2018 |
-| § 55r. | 11.12.2018 | 01.01.2019 | eingefügt | KB 15.12.2018 |
+eingefügt
 
-[^1]: RiE 411.600.
-[^2]: Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23. 11. 2007 (SG 419.700).
-[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-[^4]: SG RiE 411.600
-[^5]: SG 410.100
-[^6]: RiE 412.210.
-[^7]: § 56 Abs. 1: Die Änderung wird hier nicht abgedruckt.
-[^8]: RiE 162.100.
-[^9]: § 56 Abs. 2: Die Änderung wird hier nicht abgedruckt.
+-
+
+14.12.2010
+
+30.12.2010
+
+§ 40 Abs. 2
+
+eingefügt
+
+-
+
+14.12.2010
+
+30.12.2010
+
+§ 50
+
+aufgehoben
+
+-
+
+10.07.2012
+
+19.07.2012
+
+Titel 1.
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§1
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 1 Abs. 2
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 3 Abs. 1
+
+geändert
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§4
+
+Titel geändert
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 4 Abs. 1, lit. c)
+
+geändert
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 4 Abs. 1, lit. d)
+
+geändert
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 4 Abs. 1, lit. e)
+
+geändert
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 4 Abs. 1, lit. g)
+
+geändert
+
+-
+
+10.07.2012
+
+17.07.2012
+
+§ 5 Abs. 4, lit. a)
+
+geändert
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 5 Abs. 5
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 19
+
+Titel geändert
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 20
+
+totalrevidiert
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 21a
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 21a Abs. 1
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 31
+
+totalrevidiert
+
+-
+
+10.07.2012
+
+19.07.2012
+
+Titel (III.)4.
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 34a
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 34b
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+Titel (VI.)1.
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 52 Abs. 4
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 52 Abs. 5
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+Titel (VI.)2.
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 55a
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 55b
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 55c
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+Titel (VI.)3.
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 55d
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 55e
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 55f
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 55g
+
+eingefügt
+
+-
+
+10.07.2012
+
+19.07.2012
+
+§ 55h
+
+eingefügt
+
+-
+
+14.11.2012
+
+30.12.2012
+
+§ 5 Abs. 6
+
+eingefügt
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§ 4 Abs. 1, lit. b)
+
+geändert
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§ 8 Abs. 4
+
+geändert
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§9
+
+totalrevidiert
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§ 10a
+
+eingefügt
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§ 10b
+
+eingefügt
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§ 12 Abs. 2
+
+geändert
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§ 23a
+
+eingefügt
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§ 25a
+
+eingefügt
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§ 35
+
+totalrevidiert
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§ 37
+
+aufgehoben
+
+-
+
+15
+
+RiE 411.610
+
+Schulreglement
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.06.2013
+
+27.06.2013
+
+§ 38 Abs. 1
+
+geändert
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§ 39
+
+Titel geändert
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§ 39 Abs. 2
+
+geändert
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§ 39 Abs. 3
+
+geändert
+
+-
+
+18.06.2013
+
+27.06.2013
+
+§ 42 Abs. 2
+
+eingefügt
+
+-
+
+21.01.2014
+
+02.02.2014
+
+§ 45
+
+aufgehoben
+
+-
+
+21.01.2014
+
+02.02.2014
+
+§ 46
+
+aufgehoben
+
+-
+
+21.01.2014
+
+02.02.2014
+
+§ 47
+
+aufgehoben
+
+-
+
+21.01.2014
+
+02.02.2014
+
+§ 49
+
+aufgehoben
+
+-
+
+07.07.2015
+
+01.08.2015
+
+§ 5 Abs. 1
+
+geändert
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 5 Abs. 4
+
+geändert
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 6 Abs. 1, lit. f)
+
+eingefügt
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 8 Abs. 1
+
+geändert
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 8 Abs. 1, lit. a)
+
+eingefügt
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 8 Abs. 1, lit. b)
+
+eingefügt
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 8 Abs. 1bis
+
+eingefügt
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 8 Abs. 2
+
+geändert
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 8 Abs. 3
+
+geändert
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 8 Abs. 5
+
+geändert
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 21 Abs. 3
+
+eingefügt
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+Titel (VI.)4.
+
+eingefügt
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 55i
+
+eingefügt
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 55j
+
+eingefügt
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 55k
+
+eingefügt
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 55l
+
+eingefügt
+
+KB 25.07.2015
+
+07.07.2015
+
+01.08.2015
+
+§ 55m
+
+eingefügt
+
+KB 25.07.2015
+
+12.07.2016
+
+24.07.2016
+
+§ 4 Abs. 1, lit. a)
+
+aufgehoben
+
+KB 23.07.2016
+
+12.07.2016
+
+24.07.2016
+
+§ 9 Abs. 3
+
+geändert
+
+KB 23.07.2016
+
+12.07.2016
+
+24.07.2016
+
+§ 9 Abs. 4
+
+geändert
+
+KB 23.07.2016
+
+12.07.2016
+
+24.07.2016
+
+§ 28a Abs. 1
+
+geändert
+
+KB 23.07.2016
+
+12.07.2016
+
+24.07.2016
+
+§ 29
+
+Titel geändert
+
+KB 23.07.2016
+
+12.07.2016
+
+24.07.2016
+
+§ 29 Abs. 1
+
+geändert
+
+KB 23.07.2016
+
+12.07.2016
+
+24.07.2016
+
+§ 29 Abs. 1bis
+
+geändert
+
+KB 23.07.2016
+
+12.07.2016
+
+24.07.2016
+
+§ 29 Abs. 3
+
+geändert
+
+KB 23.07.2016
+
+12.07.2016
+
+24.07.2016
+
+§ 31
+
+Titel geändert
+
+KB 23.07.2016
+
+12.07.2016
+
+24.07.2016
+
+§ 31 Abs. 1
+
+geändert
+
+KB 23.07.2016
+
+12.07.2016
+
+24.07.2016
+
+§ 31a
+
+Titel geändert
+
+KB 23.07.2016
+
+12.07.2016
+
+24.07.2016
+
+§ 31a Abs. 1
+
+geändert
+
+KB 23.07.2016
+
+05.09.2017
+
+18.09.2017
+
+§ 19 Abs. 1
+
+geändert
+
+KB 13.09.2017
+
+05.09.2017
+
+18.09.2017
+
+§ 24
+
+aufgehoben
+
+KB 13.09.2017
+
+05.09.2017
+
+18.09.2017
+
+§ 25
+
+Titel geändert
+
+KB 13.09.2017
+
+05.09.2017
+
+18.09.2017
+
+§ 25 Abs. 1, lit. b)
+
+aufgehoben
+
+KB 13.09.2017
+
+05.09.2017
+
+18.09.2017
+
+§ 25 Abs. 2
+
+aufgehoben
+
+KB 13.09.2017
+
+05.09.2017
+
+18.09.2017
+
+§ 25 Abs. 3
+
+aufgehoben
+
+KB 13.09.2017
+
+26.06.2018
+
+01.08.2018
+
+§ 25 Abs. 1
+
+geändert
+
+KB 04.07.2018
+
+26.06.2018
+
+01.08.2018
+
+§ 25 Abs. 1, lit. c)
+
+geändert
+
+KB 04.07.2018
+
+26.06.2018
+
+01.08.2018
+
+§ 25 Abs. 1, lit. d)
+
+eingefügt
+
+KB 04.07.2018
+
+26.06.2018
+
+01.08.2018
+
+§ 25 Abs. 4
+
+eingefügt
+
+KB 04.07.2018
+
+26.06.2018
+
+01.08.2018
+
+§ 25 Abs. 5
+
+eingefügt
+
+KB 04.07.2018
+
+26.06.2018
+
+01.08.2018
+
+Titel (VI.) 5.
+
+eingefügt
+
+KB 04.07.2018
+
+bis
+
+16
+
+RiE 411.610
+
+Schulreglement
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+26.06.2018
+
+01.08.2018
+
+§ 55n
+
+eingefügt
+
+KB 04.07.2018
+
+11.12.2018
+
+01.01.2019
+
+Titel (III.)3.
+
+geändert
+
+KB 15.12.2018
+
+11.12.2018
+
+01.01.2019
+
+Titel 6.
+
+eingefügt
+
+KB 15.12.2018
+
+11.12.2018
+
+01.01.2019
+
+§ 55o.
+
+eingefügt
+
+KB 15.12.2018
+
+11.12.2018
+
+01.01.2019
+
+§ 55p.
+
+eingefügt
+
+KB 15.12.2018
+
+11.12.2018
+
+01.01.2019
+
+§ 55q.
+
+eingefügt
+
+KB 15.12.2018
+
+11.12.2018
+
+01.01.2019
+
+§ 55r.
+
+eingefügt
+
+KB 15.12.2018
+
+02.07.2019
+
+01.08.2019
+
+§ 1 Abs. 1
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+Titel 1 .
+
+aufgehoben
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 1a Abs. 1
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 2 Abs. 1
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 2 Abs. 2
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 3 Abs. 1
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 4 Abs. 1
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 4 Abs. 1, lit. h)
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 4 Abs. 2
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 4 Abs. 3
+
+aufgehoben
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§5
+
+Titel geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 5 Abs. 1
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 5 Abs. 4, lit. b)
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 6 Abs. 1
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 10b Abs. 1
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 14 Abs. 2
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 17 Abs. 1
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 18 Abs. 1
+
+aufgehoben
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 18 Abs. 3
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 18 Abs. 4
+
+aufgehoben
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 18 Abs. 5
+
+aufgehoben
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 18 Abs. 6
+
+aufgehoben
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 21a Abs. 2
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 22
+
+Titel geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 22 Abs. 1
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 25a Abs. 1
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 26 Abs. 2
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 28a
+
+aufgehoben
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 29 Abs. 2
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 30 Abs. 1
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 36 Abs. 3
+
+geändert
+
+KB 06.07.2019
+
+02.07.2019
+
+01.08.2019
+
+§ 39 Abs. 1
+
+geändert
+
+KB 06.07.2019
+
+06.07.2021
+
+01.08.2021
+
+§ 4 Abs. 1, lit. f)
+
+geändert
+
+KB 10.07.2021
+
+06.07.2021
+
+01.08.2021
+
+§ 4 Abs. 1, lit. i)
+
+geändert
+
+KB 10.07.2021
+
+06.07.2021
+
+01.08.2021
+
+§ 4 Abs. 1, lit. j)
+
+eingefügt
+
+KB 10.07.2021
+
+06.07.2021
+
+01.08.2021
+
+§ 7 Abs. 1
+
+geändert
+
+KB 10.07.2021
+
+06.07.2021
+
+01.08.2021
+
+§ 10a Abs. 5
+
+geändert
+
+KB 10.07.2021
+
+06.07.2021
+
+01.08.2021
+
+§ 32
+
+Titel geändert
+
+KB 10.07.2021
+
+06.07.2021
+
+01.08.2021
+
+§ 32 Abs. 3
+
+eingefügt
+
+KB 10.07.2021
+
+06.07.2021
+
+01.08.2021
+
+§ 32 Abs. 4
+
+eingefügt
+
+KB 10.07.2021
+
+14.12.2021
+
+01.01.2022
+
+§ 10 Abs. 1
+
+geändert
+
+KB 18.12.2021
+
+14.12.2021
+
+01.01.2022
+
+§ 10a
+
+aufgehoben
+
+KB 18.12.2021
+
+14.12.2021
+
+01.01.2022
+
+§ 10c
+
+eingefügt
+
+KB 18.12.2021
+
+bis
+
+17
+
+RiE 411.610
+
+Schulreglement
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.12.2021
+
+01.01.2022
+
+§ 11
+
+aufgehoben
+
+KB 18.12.2021
+
+14.12.2021
+
+01.01.2022
+
+§ 12 Abs. 1
+
+geändert
+
+KB 18.12.2021
+
+13.08.2024
+
+22.08.2024
+
+§ 10 Abs. 1
+
+geändert
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 10 Abs. 1, lit. a)
+
+eingefügt
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 10 Abs. 1, lit. b)
+
+eingefügt
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 10 Abs. 1, lit. c)
+
+eingefügt
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 10c
+
+Titel geändert
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 35 Abs. 1
+
+geändert
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 36 Abs. 1
+
+eingefügt
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 36 Abs. 3
+
+geändert
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 36 Abs. 3, lit. a)
+
+eingefügt
+
+KB 17.08.2024
+
+13.08.2024
+
+22.08.2024
+
+§ 36 Abs. 3, lit. b)
+
+eingefügt
+
+KB 17.08.2024
+
+08.04.2025
+
+17.04.2025
+
+§ 21
+
+Titel geändert
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 21 Abs. 1
+
+geändert
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 21 Abs. 1, lit. a)
+
+eingefügt
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 21 Abs. 1, lit. b)
+
+eingefügt
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 21 Abs. 2
+
+geändert
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 21 Abs. 3
+
+aufgehoben
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 28
+
+aufgehoben
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 34a
+
+Titel geändert
+
+KB 12.04.2025
+
+08.04.2025
+
+17.04.2025
+
+§ 34a Abs. 1
+
+geändert
+
+KB 12.04.2025
+
+09.12.2025
+
+01.08.2026
+
+Titel (II)1.
+
+eingefügt
+
+KB 20.12.2025
+
+09.12.2025
+
+01.08.2026
+
+Titel (II)2.
+
+eingefügt
+
+KB 20.12.2025
+
+09.12.2025
+
+01.08.2026
+
+§ 17a
+
+eingefügt
+
+KB 20.12.2025
+
+09.12.2025
+
+01.08.2026
+
+Anhang 1
+
+eingefügt
+
+KB 20.12.2025
+
+bis
+
+18
+
+RiE 411.610
+
+Schulreglement
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+16.06.2009
+
+01.08.2009
+
+Erstfassung
+
+KB 24.06.2009
+
+Titel 1.
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§1
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 1 Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 1 Abs. 2
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+Titel 1bis.
+
+02.07.2019
+
+01.08.2019
+
+aufgehoben
+
+KB 06.07.2019
+
+§ 1a Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 2 Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 2 Abs. 2
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 3 Abs. 1
+
+10.07.2012
+
+19.07.2012
+
+geändert
+
+-
+
+§ 3 Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§4
+
+10.07.2012
+
+19.07.2012
+
+Titel geändert
+
+-
+
+§ 4 Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 4 Abs. 1, lit. a)
+
+12.07.2016
+
+24.07.2016
+
+aufgehoben
+
+KB 23.07.2016
+
+§ 4 Abs. 1, lit. b)
+
+18.06.2013
+
+27.06.2013
+
+geändert
+
+-
+
+§ 4 Abs. 1, lit. c)
+
+10.07.2012
+
+19.07.2012
+
+geändert
+
+-
+
+§ 4 Abs. 1, lit. d)
+
+10.07.2012
+
+19.07.2012
+
+geändert
+
+-
+
+§ 4 Abs. 1, lit. e)
+
+10.07.2012
+
+19.07.2012
+
+geändert
+
+-
+
+§ 4 Abs. 1, lit. f)
+
+06.07.2021
+
+01.08.2021
+
+geändert
+
+KB 10.07.2021
+
+§ 4 Abs. 1, lit. g)
+
+10.07.2012
+
+19.07.2012
+
+geändert
+
+-
+
+§ 4 Abs. 1, lit. h)
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 4 Abs. 1, lit. i)
+
+06.07.2021
+
+01.08.2021
+
+geändert
+
+KB 10.07.2021
+
+§ 4 Abs. 1, lit. j)
+
+06.07.2021
+
+01.08.2021
+
+eingefügt
+
+KB 10.07.2021
+
+§ 4 Abs. 2
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 4 Abs. 3
+
+02.07.2019
+
+01.08.2019
+
+aufgehoben
+
+KB 06.07.2019
+
+§5
+
+02.07.2019
+
+01.08.2019
+
+Titel geändert
+
+KB 06.07.2019
+
+§ 5 Abs. 1
+
+07.07.2015
+
+01.08.2015
+
+geändert
+
+KB 25.07.2015
+
+§ 5 Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 5 Abs. 4
+
+14.12.2010
+
+30.12.2010
+
+eingefügt
+
+-
+
+§ 5 Abs. 4
+
+07.07.2015
+
+01.08.2015
+
+geändert
+
+KB 25.07.2015
+
+§ 5 Abs. 4, lit. a)
+
+10.07.2012
+
+17.07.2012
+
+geändert
+
+-
+
+§ 5 Abs. 4, lit. b)
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 5 Abs. 5
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 5 Abs. 6
+
+14.11.2012
+
+30.12.2012
+
+eingefügt
+
+-
+
+§ 6 Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 6 Abs. 1, lit. f)
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 25.07.2015
+
+§ 7 Abs. 1
+
+06.07.2021
+
+01.08.2021
+
+geändert
+
+KB 10.07.2021
+
+§ 8 Abs. 1
+
+07.07.2015
+
+01.08.2015
+
+geändert
+
+KB 25.07.2015
+
+§ 8 Abs. 1, lit. a)
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 25.07.2015
+
+§ 8 Abs. 1, lit. b)
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 25.07.2015
+
+§ 8 Abs. 1bis
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 25.07.2015
+
+§ 8 Abs. 2
+
+07.07.2015
+
+01.08.2015
+
+geändert
+
+KB 25.07.2015
+
+§ 8 Abs. 3
+
+07.07.2015
+
+01.08.2015
+
+geändert
+
+KB 25.07.2015
+
+§ 8 Abs. 4
+
+18.06.2013
+
+27.06.2013
+
+geändert
+
+-
+
+§ 8 Abs. 5
+
+07.07.2015
+
+01.08.2015
+
+geändert
+
+KB 25.07.2015
+
+§9
+
+18.06.2013
+
+27.06.2013
+
+totalrevidiert
+
+-
+
+§ 9 Abs. 3
+
+12.07.2016
+
+24.07.2016
+
+geändert
+
+KB 23.07.2016
+
+19
+
+RiE 411.610
+
+Schulreglement
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 9 Abs. 4
+
+12.07.2016
+
+24.07.2016
+
+geändert
+
+KB 23.07.2016
+
+§ 10 Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+KB 18.12.2021
+
+§ 10 Abs. 1
+
+13.08.2024
+
+22.08.2024
+
+geändert
+
+KB 17.08.2024
+
+§ 10 Abs. 1, lit. a)
+
+13.08.2024
+
+22.08.2024
+
+eingefügt
+
+KB 17.08.2024
+
+§ 10 Abs. 1, lit. b)
+
+13.08.2024
+
+22.08.2024
+
+eingefügt
+
+KB 17.08.2024
+
+§ 10 Abs. 1, lit. c)
+
+13.08.2024
+
+22.08.2024
+
+eingefügt
+
+KB 17.08.2024
+
+§ 10a
+
+18.06.2013
+
+27.06.2013
+
+eingefügt
+
+-
+
+§ 10a
+
+14.12.2021
+
+01.01.2022
+
+aufgehoben
+
+KB 18.12.2021
+
+§ 10a Abs. 5
+
+06.07.2021
+
+01.08.2021
+
+geändert
+
+KB 10.07.2021
+
+§ 10b
+
+18.06.2013
+
+27.06.2013
+
+eingefügt
+
+-
+
+§ 10b Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 10c
+
+14.12.2021
+
+01.01.2022
+
+eingefügt
+
+KB 18.12.2021
+
+§ 10c
+
+13.08.2024
+
+22.08.2024
+
+Titel geändert
+
+KB 17.08.2024
+
+§ 11
+
+14.12.2021
+
+01.01.2022
+
+aufgehoben
+
+KB 18.12.2021
+
+§ 12 Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+KB 18.12.2021
+
+§ 12 Abs. 2
+
+18.06.2013
+
+27.06.2013
+
+geändert
+
+-
+
+Titel (II)1.
+
+09.12.2025
+
+01.08.2026
+
+eingefügt
+
+KB 20.12.2025
+
+§ 14 Abs. 2
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 17 Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+Titel (II)2.
+
+09.12.2025
+
+01.08.2026
+
+eingefügt
+
+KB 20.12.2025
+
+§ 17a
+
+09.12.2025
+
+01.08.2026
+
+eingefügt
+
+KB 20.12.2025
+
+§ 18 Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+aufgehoben
+
+KB 06.07.2019
+
+§ 18 Abs. 3
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 18 Abs. 4
+
+02.07.2019
+
+01.08.2019
+
+aufgehoben
+
+KB 06.07.2019
+
+§ 18 Abs. 5
+
+02.07.2019
+
+01.08.2019
+
+aufgehoben
+
+KB 06.07.2019
+
+§ 18 Abs. 6
+
+02.07.2019
+
+01.08.2019
+
+aufgehoben
+
+KB 06.07.2019
+
+§ 19
+
+10.07.2012
+
+19.07.2012
+
+Titel geändert
+
+-
+
+§ 19 Abs. 1
+
+05.09.2017
+
+18.09.2017
+
+geändert
+
+KB 13.09.2017
+
+§ 20
+
+10.07.2012
+
+19.07.2012
+
+totalrevidiert
+
+-
+
+§ 21
+
+08.04.2025
+
+17.04.2025
+
+Titel geändert
+
+KB 12.04.2025
+
+§ 21 Abs. 1
+
+08.04.2025
+
+17.04.2025
+
+geändert
+
+KB 12.04.2025
+
+§ 21 Abs. 1, lit. a)
+
+08.04.2025
+
+17.04.2025
+
+eingefügt
+
+KB 12.04.2025
+
+§ 21 Abs. 1, lit. b)
+
+08.04.2025
+
+17.04.2025
+
+eingefügt
+
+KB 12.04.2025
+
+§ 21 Abs. 2
+
+08.04.2025
+
+17.04.2025
+
+geändert
+
+KB 12.04.2025
+
+§ 21 Abs. 3
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 25.07.2015
+
+§ 21 Abs. 3
+
+08.04.2025
+
+17.04.2025
+
+aufgehoben
+
+KB 12.04.2025
+
+§ 21a
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 21a Abs. 1
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 21a Abs. 2
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 22
+
+02.07.2019
+
+01.08.2019
+
+Titel geändert
+
+KB 06.07.2019
+
+§ 22 Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 23a
+
+18.06.2013
+
+27.06.2013
+
+eingefügt
+
+-
+
+§ 24
+
+05.09.2017
+
+18.09.2017
+
+aufgehoben
+
+KB 13.09.2017
+
+§ 25
+
+05.09.2017
+
+18.09.2017
+
+Titel geändert
+
+KB 13.09.2017
+
+§ 25 Abs. 1
+
+26.06.2018
+
+01.08.2018
+
+geändert
+
+KB 04.07.2018
+
+§ 25 Abs. 1, lit. b)
+
+05.09.2017
+
+18.09.2017
+
+aufgehoben
+
+KB 13.09.2017
+
+§ 25 Abs. 1, lit. c)
+
+26.06.2018
+
+01.08.2018
+
+geändert
+
+KB 04.07.2018
+
+§ 25 Abs. 1, lit. d)
+
+26.06.2018
+
+01.08.2018
+
+eingefügt
+
+KB 04.07.2018
+
+§ 25 Abs. 2
+
+05.09.2017
+
+18.09.2017
+
+aufgehoben
+
+KB 13.09.2017
+
+§ 25 Abs. 3
+
+05.09.2017
+
+18.09.2017
+
+aufgehoben
+
+KB 13.09.2017
+
+20
+
+RiE 411.610
+
+Schulreglement
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 25 Abs. 4
+
+26.06.2018
+
+01.08.2018
+
+eingefügt
+
+KB 04.07.2018
+
+§ 25 Abs. 5
+
+26.06.2018
+
+01.08.2018
+
+eingefügt
+
+KB 04.07.2018
+
+§ 25a
+
+18.06.2013
+
+27.06.2013
+
+eingefügt
+
+-
+
+§ 25a Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 26 Abs. 2
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 28
+
+08.04.2025
+
+17.04.2025
+
+aufgehoben
+
+KB 12.04.2025
+
+§ 28a
+
+02.07.2019
+
+01.08.2019
+
+aufgehoben
+
+KB 06.07.2019
+
+§ 28a Abs. 1
+
+12.07.2016
+
+24.07.2016
+
+geändert
+
+KB 23.07.2016
+
+Titel (III.)3.
+
+11.12.2018
+
+01.01.2019
+
+geändert
+
+KB 15.12.2018
+
+§ 29
+
+12.07.2016
+
+24.07.2016
+
+Titel geändert
+
+KB 23.07.2016
+
+§ 29 Abs. 1
+
+12.07.2016
+
+24.07.2016
+
+geändert
+
+KB 23.07.2016
+
+§ 29 Abs. 1bis
+
+12.07.2016
+
+24.07.2016
+
+geändert
+
+KB 23.07.2016
+
+§ 29 Abs. 2
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 29 Abs. 3
+
+12.07.2016
+
+24.07.2016
+
+geändert
+
+KB 23.07.2016
+
+§ 30 Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 31
+
+10.07.2012
+
+19.07.2012
+
+totalrevidiert
+
+-
+
+§ 31
+
+12.07.2016
+
+24.07.2016
+
+Titel geändert
+
+KB 23.07.2016
+
+§ 31 Abs. 1
+
+12.07.2016
+
+24.07.2016
+
+geändert
+
+KB 23.07.2016
+
+§ 31a
+
+12.07.2016
+
+24.07.2016
+
+Titel geändert
+
+KB 23.07.2016
+
+§ 31a Abs. 1
+
+12.07.2016
+
+24.07.2016
+
+geändert
+
+KB 23.07.2016
+
+§ 32
+
+06.07.2021
+
+01.08.2021
+
+Titel geändert
+
+KB 10.07.2021
+
+§ 32 Abs. 3
+
+06.07.2021
+
+01.08.2021
+
+eingefügt
+
+KB 10.07.2021
+
+§ 32 Abs. 4
+
+06.07.2021
+
+01.08.2021
+
+eingefügt
+
+KB 10.07.2021
+
+Titel (III.)4.
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 34a
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 34a
+
+08.04.2025
+
+17.04.2025
+
+Titel geändert
+
+KB 12.04.2025
+
+§ 34a Abs. 1
+
+08.04.2025
+
+17.04.2025
+
+geändert
+
+KB 12.04.2025
+
+§ 34b
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 35
+
+18.06.2013
+
+27.06.2013
+
+totalrevidiert
+
+-
+
+§ 35 Abs. 1
+
+13.08.2024
+
+22.08.2024
+
+geändert
+
+KB 17.08.2024
+
+§ 36 Abs. 1bis
+
+13.08.2024
+
+22.08.2024
+
+eingefügt
+
+KB 17.08.2024
+
+§ 36 Abs. 3
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 36 Abs. 3
+
+13.08.2024
+
+22.08.2024
+
+geändert
+
+KB 17.08.2024
+
+§ 36 Abs. 3, lit. a)
+
+13.08.2024
+
+22.08.2024
+
+eingefügt
+
+KB 17.08.2024
+
+§ 36 Abs. 3, lit. b)
+
+13.08.2024
+
+22.08.2024
+
+eingefügt
+
+KB 17.08.2024
+
+§ 37
+
+18.06.2013
+
+27.06.2013
+
+aufgehoben
+
+-
+
+§ 38 Abs. 1
+
+18.06.2013
+
+27.06.2013
+
+geändert
+
+-
+
+§ 39
+
+18.06.2013
+
+27.06.2013
+
+Titel geändert
+
+-
+
+§ 39 Abs. 1
+
+02.07.2019
+
+01.08.2019
+
+geändert
+
+KB 06.07.2019
+
+§ 39 Abs. 2
+
+18.06.2013
+
+27.06.2013
+
+geändert
+
+-
+
+§ 39 Abs. 3
+
+18.06.2013
+
+27.06.2013
+
+geändert
+
+-
+
+§ 40 Abs. 2
+
+14.12.2010
+
+30.12.2010
+
+eingefügt
+
+-
+
+§ 42 Abs. 2bis
+
+18.06.2013
+
+27.06.2013
+
+eingefügt
+
+-
+
+Titel (VI.)1.
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 45
+
+21.01.2014
+
+02.02.2014
+
+aufgehoben
+
+-
+
+§ 46
+
+21.01.2014
+
+02.02.2014
+
+aufgehoben
+
+-
+
+§ 47
+
+21.01.2014
+
+02.02.2014
+
+aufgehoben
+
+-
+
+§ 49
+
+21.01.2014
+
+02.02.2014
+
+aufgehoben
+
+-
+
+§ 50
+
+14.12.2010
+
+30.12.2010
+
+aufgehoben
+
+-
+
+§ 52 Abs. 4
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+21
+
+RiE 411.610
+
+Schulreglement
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 52 Abs. 5
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+Titel (VI.)2.
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 55a
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 55b
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 55c
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+Titel (VI.)3.
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 55d
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 55e
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 55f
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 55g
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+§ 55h
+
+10.07.2012
+
+19.07.2012
+
+eingefügt
+
+-
+
+Titel (VI.)4.
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 25.07.2015
+
+§ 55i
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 25.07.2015
+
+§ 55j
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 25.07.2015
+
+§ 55k
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 25.07.2015
+
+§ 55l
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 25.07.2015
+
+§ 55m
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 25.07.2015
+
+Titel (VI.) 5.
+
+26.06.2018
+
+01.08.2018
+
+eingefügt
+
+KB 04.07.2018
+
+§ 55n
+
+26.06.2018
+
+01.08.2018
+
+eingefügt
+
+KB 04.07.2018
+
+Titel 6.
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+KB 15.12.2018
+
+§ 55o.
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+KB 15.12.2018
+
+§ 55p.
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+KB 15.12.2018
+
+§ 55q.
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+KB 15.12.2018
+
+§ 55r.
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+KB 15.12.2018
+
+Anhang 1
+
+09.12.2025
+
+01.08.2026
+
+eingefügt
+
+KB 20.12.2025
+
+22
+
+Schulreglement
+
+Anhang 1
+
+RiE 411.610
+
+Anhang: Elternbeiträge betreffend Angebote für Schülerinnen und Schüler der
+Primarstufe1)
+Elternbeiträge für die schuleigenen und schulexternen Tagesstrukturen der Gemeindeschulen (§17a) ab 1. August 2026
+
+Prämiengruppe
+gemäss § 22 KVO
+
+1)
+
+Stundenansatz
+Vergünstigung
+in CHF
+
+Anteil für
+Anteil für das
+das
+Mittagessen
+Frühstück
+in CHF
+in CHF
+
+Normalbeitrag
+
+–
+
+7.50
+
+1.10
+
+7.50
+
+19 – 22
+
+8%
+
+6.90
+
+1.00
+
+6.90
+
+16 – 18
+
+16 %
+
+6.30
+
+0.95
+
+6.30
+
+13 – 15
+
+24 %
+
+5.70
+
+0.80
+
+5.70
+
+10 – 12
+
+32 %
+
+5.10
+
+0.75
+
+5.10
+
+7–9
+
+40 %
+
+4.50
+
+0.65
+
+4.50
+
+4–6
+
+50 %
+
+3.75
+
+0.55
+
+3.75
+
+1–3
+
+60 %
+
+3.00
+
+0.45
+
+3.00
+
+Sozialhilfe / IV mit
+Ergänzungsleistungen
+
+60 %
+
+3.00
+
+0.45
+
+3.00
+
+eingefügt am 09.12.2025, in Kraft seit 01.08.2026 (KB 20.12.2025)
