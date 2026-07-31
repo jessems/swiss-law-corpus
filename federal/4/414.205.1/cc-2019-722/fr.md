@@ -4,8 +4,8 @@ sr: "414.205.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/722"
 title: "Ordonnance du Conseil des hautes écoles du 29 novembre 2019 sur la coordination de l'enseignement dans les hautes écoles suisses"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/722/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-722-20240101-fr-xml-2.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/722/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2019-722-20260801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du Conseil des hautes écoles<br>sur la coordination de l’enseignement <br>dans les hautes écoles suisses
 
-du 29 novembre 2019 (État le 1<sup>er</sup> janvier 2024)
+du 29 novembre 2019 (État le 1<sup>er</sup> août 2026)
 
 Le Conseil des hautes écoles,
 
@@ -120,6 +120,10 @@ L’admission aux filières d’études de bachelor du ressort de la Conférence
 
 <sup>3</sup> Les hautes écoles universitaires et les autres institutions universitaires du domaine des hautes écoles définissent, pour l’admission aux études doctorales, les connaissances et les compétences supplémentaires qui doivent être acquises et attestées avant le début ou en cours de ces études.
 
+###### Art. 10a[^10] Refus de l’admission
+
+Les hautes écoles et les autres institutions du domaine des hautes écoles peuvent refuser l’admission afin de préserver la sécurité des connaissances ou d’autres intérêts en matière de sécurité, pour autant qu’elles disposent d’une base légale suffisante à cet effet.
+
 # Section 4 Titres
 
 ###### Art. 11 Titres délivrés par les institutions universitaires
@@ -193,8 +197,8 @@ Les hautes écoles pédagogiques peuvent délivrer les titres suivants:
 
 Sont abrogées:
 
-- 1. les directives de Bologne HEU du 28 mai 2015[^10];
-- 2. les directives de Bologne HES et HEP du 28 mai 2015[^11].
+- 1. les directives de Bologne HEU du 28 mai 2015[^11];
+- 2. les directives de Bologne HES et HEP du 28 mai 2015[^12].
 
 ###### Art. 16 Entrée en vigueur
 
@@ -209,5 +213,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020.
 [^7]: Introduite par le ch. I de l’O du Conseil des hautes écoles du 23 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 684).
 [^8]: www.swissuniversities.ch > Thèmes > Enseignement > Ordonnance coordination de l’enseignement > Branches d’études
 [^9]: www.swissuniversities.ch > Thèmes > Enseignement > Ordonnance coordination de l’enseignement > Liste de concordance
-[^10]: [RO 2015 1627]
-[^11]: [RO 2015 1631]
+[^10]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 22 mai 2026, en vigueur depuis le 1er août 2026 (RO 2026 361).
+[^11]: [RO 2015 1627]
+[^12]: [RO 2015 1631]
