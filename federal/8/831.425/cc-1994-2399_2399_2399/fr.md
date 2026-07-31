@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordonnance du 3 octobre 1994 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Ordonnance sur le libre passage, OLP)"
 short: "OLP"
 lang: "fr"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20240301-fr-xml-3.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20260801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le libre passage dans la prévoyance <br>professionnelle vieil
 
 (Ordonnance sur le libre passage, OLP)
 
-du 3 octobre 1994 (État le 1<sup>er</sup> mars 2024)
+du 3 octobre 1994 (État le 1<sup>er</sup> août 2026)
 
 Le Conseil fédéral suisse,
 
@@ -85,7 +85,7 @@ Le taux d’intérêt technique est fixé dans une fourchette comprise entre 1,0
 
 ###### Art. 8a[^16] Taux d’intérêt en cas de partage de la prestation de sortie<br>à la suite d’un divorce ou de la dissolution judiciaire d’un partenariat enregistré[^17]
 
-<sup>1</sup> Lors du partage de la prestation de sortie en cas de divorce, conformément à l’art. 22 LFLP, le taux d’intérêt applicable aux prestations de sortie et de libre passage acquises au moment de la conclusion du mariage et aux versements uniques effectués jusqu’au moment du divorce correspond au taux minimal fixé à l’art. 12 OPP 2[^18]. L’art. 65*d*, al. 4, LPP[^19] n’est pas applicable.[^20]
+<sup>1</sup> Lors du partage de la prestation de sortie en cas de divorce, conformément à l’art. 22 LFLP, le taux d’intérêt applicable aux prestations de sortie et de libre passage acquises au moment de la conclusion du mariage et aux versements uniques effectués jusqu’au jour de l’introduction de la procédure de divorce correspond au taux minimal fixé à l’art. 12 OPP 2[^18]. L’art. 65*d*, al. 4, LPP[^19] n’est pas applicable.[^20]
 
 <sup>1bis</sup> L’al. 1 s’applique par analogie lors du partage de la prestation de sortie en cas de dissolution judiciaire du partenariat enregistré, conformément à l’art. 22*d* LFLP.[^21]
 
@@ -368,7 +368,7 @@ Annexe
 [^17]: Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
 [^18]: RS 831.441.1
 [^19]: RS 831.40
-[^20]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
+[^20]: Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2026, en vigueur depuis le 1er août 2026 (RO 2026 325).
 [^21]: Introduit par le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
 [^22]: Abrogé par l’annexe ch. 3 de l’O du 27 oct. 2004, avec effet au 1er janv. 2005 (RO 2004 4643).
 [^23]: RS 831.40
@@ -413,7 +413,7 @@ Annexe
 [^62]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
 [^63]: Introduite par l’annexe ch. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2347).
 [^64]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
-[^65]: L’outil électronique de conversion sera disponible à partir du 1er janvier 2017 sur le site www.bsv.admin.ch/olp19h-conversion.
+[^65]: L’outil électronique de conversion sera disponible à partir du 1er janvier 2017 sur le site www.bsv.admin.ch/olp19h-conversion .
 [^66]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
 [^67]: RS 831.40
 [^68]: Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
