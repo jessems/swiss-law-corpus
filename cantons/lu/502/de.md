@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2023-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/502/versions/4112/show_as_json"
+version: "2026-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/502/versions/4818/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10039"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Gymnasialbildung
 
 (GymBV)
 
-vom 19.06.2001 (Stand 01.08.2023)
+vom 19.06.2001 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -86,19 +86,19 @@ beschliesst:
 
 <sup>3</sup> Bei der Festlegung des Angebots werden die finanziellen und die räumlichen Möglichkeiten der Schule und die Bedürfnisse der Lernenden berücksichtigt.
 
-<sup>4</sup> Die Lernenden dürfen mit Ausnahme des Instrumentalunterrichts in der Regel nur dann Freifächer belegen, wenn sie im letzten Zeugnis einen Durchschnitt von mindestens 4,2 gemäss § 34 erreicht haben. Über Ausnahmen entscheidet die Schulleitung.
+<sup>4</sup> … \*
 
 <sup>5</sup> Die Leistungsbeurteilung in Freifächern kann im Zeugnis aufgeführt werden.
 
 ###### § 8 Instrumentalunterricht
 
-<sup>1</sup> Für Studierende mit Musik als Maturafach (Grundlagenfach, Schwerpunktfach oder Ergänzungsfach) ist der Unterricht in einem Instrument oder in Sologesang obligatorisch. Zudem sind diese Studierenden verpflichtet, in einem ihrem Ausbildungsstand entsprechenden Ensemble, Chor oder Orchester der Gymnasien mitzuwirken. Die Schulleitung kann das Mitwirken in einem Ensemble einer Musikschule als Erfüllung des Ensemble-Obligatoriums anerkennen. \*
+<sup>1</sup> Für Lernende mit Musik als Maturafach (Grundlagenfach, Schwerpunktfach oder Ergänzungsfach) ist der Unterricht in einem Instrument oder in Sologesang obligatorisch. Zudem sind diese Lernenden verpflichtet, in einem ihrem Ausbildungsstand entsprechenden Ensemble, Chor oder Orchester der Gymnasien mitzuwirken. Die Schulleitung kann das Mitwirken in einem Ensemble einer Musikschule als Erfüllung des Ensemble-Obligatoriums anerkennen. \*
 
-<sup>2</sup> Die Schulleitung kann Studierende auf begründetes Gesuch hin vom Instrumental- oder vom Gesangsunterricht dispensieren.
+<sup>2</sup> Die Schulleitung kann Lernende auf begründetes Gesuch hin vom Instrumental- oder vom Gesangsunterricht dispensieren. \*
 
 <sup>3</sup> Der Instrumental- oder der Sologesangsunterricht wird in der Regel an der kommunalen Musikschule am Standort des Gymnasiums belegt. \*
 
-<sup>4</sup> Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. Das Schulgeld beträgt nach Erfüllen der obligatorischen Schulzeit 1030 Franken pro Schuljahr. \*
+<sup>4</sup> Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. Das Schulgeld richtet sich nach der Schulgeldverordnung des Kantons Luzern[^4]. \*
 
 ###### § 9 Klassenbestände
 
@@ -112,7 +112,7 @@ beschliesst:
 
 ###### § 9a \*
 
-<sup>1</sup> Die Dienststelle Gymnasialbildung ist die zuständige Dienststelle gemäss § 26a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^4].
+<sup>1</sup> Die Dienststelle Gymnasialbildung ist die zuständige Dienststelle gemäss § 26a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^5].
 
 ## 2.2 Schulkommission
 
@@ -120,7 +120,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat wählt für jede Kantonsschule eine Schulkommission von mindestens fünf Mitgliedern für eine Amtszeit von vier Jahren. Er bestimmt den Präsidenten bzw. die Präsidentin. Im Übrigen konstituiert und organisiert sich die Kommission selber.
 
-<sup>2</sup> Das Bildungs- und Kulturdepartement[^5] erstellt ein Anforderungsprofil für die Mitglieder der Schulkommission.
+<sup>2</sup> Das Bildungs- und Kulturdepartement[^6] erstellt ein Anforderungsprofil für die Mitglieder der Schulkommission.
 
 <sup>3</sup> In der Regel nehmen die Schulleitung und, sofern dies von der Schulkommission angeordnet wurde, eine Vertretung der Lehrpersonen mit beratender Stimme an den Sitzungen der Schulkommission teil. \*
 
@@ -135,7 +135,7 @@ beschliesst:
 - d. pflegt den Kontakt zu den Lehrpersonen,
 - e. gibt sich ein Geschäftsreglement.
 
-<sup>2</sup> Die Entschädigung für die Kommissionstätigkeit richtet sich nach der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^6].
+<sup>2</sup> Die Entschädigung für die Kommissionstätigkeit richtet sich nach der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^7].
 
 ###### § 12 Qualifizierung
 
@@ -189,7 +189,7 @@ beschliesst:
 
 ###### § 18 \* Übertritt aus der Volksschule
 
-<sup>1</sup> Für die Aufnahme in ein Langzeit- oder Kurzzeitgymnasium gelten die Bestimmungen der Verordnung über die Übertrittsverfahren in der Volksschule vom 15. Mai 2007[^7].
+<sup>1</sup> Für die Aufnahme in ein Langzeit- oder Kurzzeitgymnasium gelten die Bestimmungen der Verordnung über die Übertrittsverfahren in der Volksschule vom 15. Mai 2007[^8].
 
 <sup>2</sup> Der Übertritt von der Sekundarschule in die 2. oder 3. Klasse eines Langzeitgymnasiums ist in begründeten Fällen möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs sowie der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung und/oder eine schulpsychologische Eignungsabklärung anordnen.
 
@@ -313,11 +313,13 @@ beschliesst:
 
 ###### § 30 Festlegung der Noten
 
-<sup>1</sup> Die Zeugnisnoten werden von den Fachlehrpersonen gestützt auf die Lernkontrollen erteilt.
+<sup>1</sup> Die Zeugnisnoten werden von den Fachlehrpersonen gestützt auf schriftliche oder gleichwertig dokumentierte Leistungsnachweise erteilt. \*
 
-<sup>2</sup> Die Zeugnisnoten an Langzeit- und Kurzzeitgymnasien setzen sich aus der Bewertung von mindestens zwei schriftlichen oder gleichwertig dokumentierten Arbeiten je Semester zusammen. Die Schulleitung kann Ausnahmen vorsehen. \*
+<sup>2</sup> Die Zeugnisnoten an Langzeit- und Kurzzeitgymnasien setzen sich aus der Bewertung von mindestens vier, im Jahr der Maturitätsprüfungen von mindestens drei, Leistungsnachweisen zusammen. Diese sind angemessen auf das Schuljahr zu verteilen. Die Schulleitung kann Ausnahmen vorsehen. \*
 
-<sup>3</sup> Die Zeugnisnoten an der Maturitätsschule für Erwachsene setzen sich aus mindestens vier Einzelnoten, im Vorkurs aus mindestens zwei Einzelnoten, zusammen.
+<sup>2<sup>bis</sup></sup> Wird ein Fach nur während eines Semesters unterrichtet, setzt sich die Zeugnisnote aus der Bewertung von mindestens zwei Leistungsnachweisen zusammen. \*
+
+<sup>3</sup> Die Zeugnisnoten an der Maturitätsschule für Erwachsene setzen sich aus der Bewertung von mindestens zwei Leistungsnachweisen zusammen. \*
 
 <sup>4</sup> Liegen wichtige Gründe wie Krankheit, Unfall oder begründete Ortsabwesenheit über längere Zeit vor, kann die Schulleitung auf die Notengebung ganz oder teilweise verzichten.
 
@@ -345,7 +347,7 @@ beschliesst:
 - a. einen Durchschnitt gemäss § 34 Absatz 1 von mindestens 4,00 und in den Promotionsfächern gemäss § 34 Absatz 2 höchstens eineinhalb Mangelpunkte oder
 - b. einen Durchschnitt von mindestens 4,30 und höchstens zwei Mangelpunkte aufweist.
 
-<sup>4</sup> Von den Bestimmungen über die Wirkung der Einzelnoten können Ausnahmen gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen.
+<sup>4</sup> Von den Bestimmungen über die Wirkung der einzelnen Zeugnisnoten können Ausnahmen gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen. \*
 
 ###### § 33a \* Promotion an der Maturitätsschule für Erwachsene
 
@@ -353,7 +355,7 @@ beschliesst:
 
 <sup>2</sup> Lernende werden promoviert, wenn in ihrem Jahreszeugnis die doppelte Summe ihrer Mangelpunkte nicht grösser ist als die einfache Summe ihrer Pluspunkte.
 
-<sup>3</sup> Von den Bestimmungen über die Wirkung der Einzelnoten können Ausnahmen gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen.
+<sup>3</sup> Von den Bestimmungen über die Wirkung der einzelnen Zeugnisnoten können Ausnahmen gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen. \*
 
 <sup>4</sup> Die Promotion und die Zulassung zu den Abschlussprüfungen kann Lernenden verweigert werden, wenn sie nicht mindestens 85 Prozent des Präsenzunterrichts und 85 Prozent der Unterrichtstunden in den einzelnen Fächer besucht haben. \*
 
@@ -379,6 +381,8 @@ beschliesst:
 
 <sup>4</sup> Das gleiche Schuljahr kann nur einmal wiederholt werden.
 
+<sup>4<sup>bis</sup></sup> Während des letzten Schuljahres kann die Schulleitung auf begründetes Gesuch hin in der Regel bis spätestens am 30. November einen Abbruch des Schuljahres mit anschliessender Wiederholung bewilligen. Vorbehalten bleiben die Absätze 2 und 4. Erfolgt ein Abbruch nach dem 30. November, so gilt dieser als nicht bestandener Versuch, die Maturität zu erlangen. \*
+
 <sup>5</sup> Für Lernende, welche die Maturitätsprüfung nicht bestanden haben, gelten die Absätze 2 und 4 nicht.
 
 <sup>6</sup> An der Maturitätsschule für Erwachsene können der Vorkurs sowie ein weiteres Schuljahr wiederholt werden.
@@ -393,9 +397,9 @@ beschliesst:
 
 <sup>3</sup> Für das Schulmaterial kommen die Lernenden selber auf. Die Dienststelle Gymnasialbildung legt einen Höchstbetrag fest.
 
-###### § 40 Prüfungen
+###### § 40 Leistungsnachweise \*
 
-<sup>1</sup> Die Lernenden haben die von den Lehrpersonen angeordneten Prüfungen abzulegen.
+<sup>1</sup> Die Lernenden haben die von den Lehrpersonen angeordneten Leistungsnachweise abzulegen. \*
 
 <sup>2</sup> Lernende, die Unregelmässigkeiten begehen, können disziplinarisch bestraft werden.
 
@@ -403,7 +407,7 @@ beschliesst:
 
 <sup>1</sup> Die Lernenden einer Schule oder einer Abteilung können eine Organisation bilden.
 
-<sup>2</sup> Die Beziehung zwischen der Organisation und der Schulleitung ist in Statuten zu regeln. Die Statuten sind von der Schulkommission zu genehmigen.
+<sup>2</sup> Die Beziehung zwischen der Organisation und der Schulleitung ist in Statuten zu regeln. Die Statuten sind von der Schulleitung zu genehmigen. \*
 
 ###### § 42 Urlaub
 
@@ -564,15 +568,17 @@ beschliesst:
 
 ###### § 55 Angebote
 
-<sup>1</sup> Die Schule sorgt dafür, dass Lernende mit schulischen Defiziten aufgrund unterschiedlicher Vorbildung oder fremdsprachige Lernende im Verlauf der 1. Klasse des Lang- und Kurzzeitgymnasiums in einzelnen Fächern über eine bestimmte Zeit gefördert werden können.
+<sup>1</sup> Die Schule sorgt dafür, dass Lernende mit schulischen Defiziten aufgrund unterschiedlicher Vorbildung im Verlauf der 1. Klasse des Lang- und Kurzzeitgymnasiums in einzelnen Fächern über eine bestimmte Zeit gefördert werden können. \*
 
-<sup>2</sup> Bei fremdsprachigen Lernenden, die in eine höhere Klasse des Langzeit- oder Kurzzeitgymnasiums eintreten, entscheidet die Schulleitung über die notwendigen Fördermassnahmen.
+<sup>2</sup> Lernende, deren Erstsprache nicht Deutsch ist und die über ungenügende Kenntnisse der deutschen Sprache verfügen, werden mit Angeboten zur Sprachförderung in der Form von «Deutsch als Zweitsprache» (DaZ) unterstützt. \*
+
+<sup>3</sup> Die Schulleitung entscheidet nach den Vorgaben der Dienststelle Gymnasialbildung über die notwendigen Fördermassnahmen. \*
 
 ## 10.3 Schuldienste
 
 ###### § 56 \* Schulberatung
 
-<sup>1</sup> Die Inanspruchnahme der kantonalen Schulberatung richtet sich nach der Verordnung über die Schuldienste vom 21. Dezember 1999[^8].
+<sup>1</sup> Die Inanspruchnahme der kantonalen Schulberatung richtet sich nach der Verordnung über die Schuldienste vom 21. Dezember 1999[^9].
 
 # 10a Finanzielles \*
 
@@ -590,7 +596,7 @@ beschliesst:
 
 ###### § 57 Rechtsmittel
 
-<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung[^9] und des Gesetzes über die Verwaltungsrechtspflege[^10] schriftlich und begründet Beschwerde geführt werden.
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung[^10] und des Gesetzes über die Verwaltungsrechtspflege[^11] schriftlich und begründet Beschwerde geführt werden.
 
 <sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
@@ -598,11 +604,11 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse und Bestimmungen werden aufgehoben:
 
-- a. Aufnahme- und Promotionsreglement der Gymnasien des Kantons Luzern vom 1. Juli 1998[^11],
-- b. Schulordnung für die Luzerner Kantonsschulen vom 24. Oktober 1973[^12],
-- c. Aufnahme- und Promotionsreglement der Maturitätsschule für Erwachsene vom 7. Januar 1999[^13],
-- d. Reglement über die Freifächer an den Gymnasien des Kantons Luzern vom 5. November 1998[^14],
-- e. Reglement für die Aufsichtskommissionen der Kantonsschulen und der Seminare vom 24. Februar 1972[^15], soweit es die Kantonsschulen betrifft.
+- a. Aufnahme- und Promotionsreglement der Gymnasien des Kantons Luzern vom 1. Juli 1998[^12],
+- b. Schulordnung für die Luzerner Kantonsschulen vom 24. Oktober 1973[^13],
+- c. Aufnahme- und Promotionsreglement der Maturitätsschule für Erwachsene vom 7. Januar 1999[^14],
+- d. Reglement über die Freifächer an den Gymnasien des Kantons Luzern vom 5. November 1998[^15],
+- e. Reglement für die Aufsichtskommissionen der Kantonsschulen und der Seminare vom 24. Februar 1972[^16], soweit es die Kantonsschulen betrifft.
 
 ###### § 58a \* …
 
@@ -628,11 +634,15 @@ G 2001 170
 | § 4 Abs. 2 | 11.06.2019 | 01.08.2019 | geändert | G 2019-022 |
 | § 4 Abs. 2 | 18.05.2021 | 01.08.2021 | geändert | G 2021-035 |
 | § 5 Abs. 2 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
+| § 7 Abs. 4 | 31.03.2026 | 01.08.2026 | aufgehoben | G 2026-016 |
 | § 8 Abs. 1 | 03.07.2012 | 01.08.2012 | geändert | G 2012 180 |
+| § 8 Abs. 1 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
+| § 8 Abs. 2 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
 | § 8 Abs. 3 | 03.07.2012 | 01.08.2012 | geändert | G 2012 180 |
 | § 8 Abs. 3 | 10.03.2020 | 01.08.2020 | geändert | G 2020-017 |
 | § 8 Abs. 4 | 27.10.2009 | 01.08.2010 | geändert | G 2009 341 |
 | § 8 Abs. 4 | 10.03.2020 | 01.08.2020 | geändert | G 2020-017 |
+| § 8 Abs. 4 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
 | Titel 2.1 | 15.01.2008 | 20.01.2008 | eingefügt | G 2008 13 |
 | § 9a | 15.01.2008 | 20.01.2008 | eingefügt | G 2008 13 |
 | § 10 Abs. 3 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
@@ -653,17 +663,27 @@ G 2001 170
 | § 26 Abs. 1 | 27.10.2009 | 01.08.2010 | geändert | G 2009 341 |
 | § 26 Abs. 3 | 19.01.2010 | 01.08.2010 | geändert | G 2010 15 |
 | § 26 Abs. 4 | 27.10.2009 | 01.08.2010 | eingefügt | G 2009 341 |
+| § 30 Abs. 1 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
 | § 30 Abs. 2 | 27.10.2009 | 01.08.2010 | geändert | G 2009 341 |
+| § 30 Abs. 2 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
+| § 30 Abs. 2<sup>bis</sup> | 31.03.2026 | 01.08.2026 | eingefügt | G 2026-016 |
+| § 30 Abs. 3 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
 | § 31 | 27.10.2009 | 01.08.2010 | geändert | G 2009 341 |
 | § 33 | 27.10.2009 | 01.08.2010 | geändert | G 2009 341 |
+| § 33 Abs. 4 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
 | § 33a | 27.10.2009 | 01.08.2010 | eingefügt | G 2009 341 |
+| § 33a Abs. 3 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
 | § 33a Abs. 4 | 16.01.2018 | 01.02.2018 | geändert | G 2018-008 |
 | § 34 Abs. 2 | 11.06.2019 | 01.08.2019 | geändert | G 2019-022 |
 | § 35 | 27.10.2009 | 01.08.2010 | aufgehoben | G 2009 341 |
 | § 36 | 27.10.2009 | 01.08.2010 | aufgehoben | G 2009 341 |
 | § 37 | 27.10.2009 | 01.08.2010 | aufgehoben | G 2009 341 |
 | § 38 | 27.10.2009 | 01.08.2010 | geändert | G 2009 341 |
+| § 38 Abs. 4<sup>bis</sup> | 31.03.2026 | 01.08.2026 | eingefügt | G 2026-016 |
 | § 39 Abs. 2 | 18.12.2012 | 01.08.2013 | eingefügt | G 2012 419 |
+| § 40 | 31.03.2026 | 01.08.2026 | Titel geändert | G 2026-016 |
+| § 40 Abs. 1 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
+| § 41 Abs. 2 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
 | § 44 Abs. 3 | 27.10.2009 | 01.08.2010 | eingefügt | G 2009 341 |
 | § 44a | 27.10.2009 | 01.08.2010 | eingefügt | G 2009 341 |
 | § 45a | 03.07.2012 | 01.08.2012 | geändert | G 2012 180 |
@@ -676,6 +696,9 @@ G 2001 170
 | § 54 Abs. 1, c. | 04.04.2023 | 01.08.2023 | geändert | G 2023-032 |
 | § 54 Abs. 1, d. | 04.04.2023 | 01.08.2023 | eingefügt | G 2023-032 |
 | § 54a | 04.04.2023 | 01.08.2023 | eingefügt | G 2023-032 |
+| § 55 Abs. 1 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
+| § 55 Abs. 2 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
+| § 55 Abs. 3 | 31.03.2026 | 01.08.2026 | eingefügt | G 2026-016 |
 | § 56 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
 | Titel 10a | 24.03.2020 | 01.08.2020 | eingefügt | G 2020-022 |
 | § 56a | 24.03.2020 | 01.08.2020 | eingefügt | G 2020-022 |
@@ -749,19 +772,37 @@ G 2001 170
 | 04.04.2023 | 01.08.2023 | § 54 Abs. 1, c. | geändert | G 2023-032 |
 | 04.04.2023 | 01.08.2023 | § 54 Abs. 1, d. | eingefügt | G 2023-032 |
 | 04.04.2023 | 01.08.2023 | § 54a | eingefügt | G 2023-032 |
+| 31.03.2026 | 01.08.2026 | § 7 Abs. 4 | aufgehoben | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 8 Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 8 Abs. 2 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 8 Abs. 4 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 30 Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 30 Abs. 2 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 30 Abs. 2<sup>bis</sup> | eingefügt | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 30 Abs. 3 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 33 Abs. 4 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 33a Abs. 3 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 38 Abs. 4<sup>bis</sup> | eingefügt | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 40 | Titel geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 40 Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 41 Abs. 2 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 55 Abs. 1 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 55 Abs. 2 | geändert | G 2026-016 |
+| 31.03.2026 | 01.08.2026 | § 55 Abs. 3 | eingefügt | G 2026-016 |
 
 [^1]: SRL Nr. 501
 [^2]: SRL Nr. 506. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 [^3]: Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13), wurde in den §§ 5, 9, 12, 39 und 50 die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Gymnasialbildung» ersetzt.
-[^4]: SRL Nr. 501
-[^5]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 1, 5, 9, 10, 12, 13, 39 und 50 die Bezeichnung «Bildungsdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
-[^6]: SRL Nr. 73a
-[^7]: SRL Nr. 405b
-[^8]: SRL Nr. 408
-[^9]: SRL Nr. 501
-[^10]: SRL Nr. 40
-[^11]: G 1998 205 (SRL Nr. 505)
-[^12]: V XVIII 727 (SRL Nr. 508)
-[^13]: G 1999 5 (SRL Nr. 510)
-[^14]: G 1998 431 (SRL Nr. 508a)
-[^15]: G 1997 332 (SRL Nr. 504)
+[^4]: SRL Nr. 544
+[^5]: SRL Nr. 501
+[^6]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 1, 5, 9, 10, 12, 13, 39 und 50 die Bezeichnung «Bildungsdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
+[^7]: SRL Nr. 73a
+[^8]: SRL Nr. 405b
+[^9]: SRL Nr. 408
+[^10]: SRL Nr. 501
+[^11]: SRL Nr. 40
+[^12]: G 1998 205 (SRL Nr. 505)
+[^13]: V XVIII 727 (SRL Nr. 508)
+[^14]: G 1999 5 (SRL Nr. 510)
+[^15]: G 1998 431 (SRL Nr. 508a)
+[^16]: G 1997 332 (SRL Nr. 504)
