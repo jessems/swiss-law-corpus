@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "887a"
 title: "Verordnung zum Gesetz über die familienergänzende Kinderbetreuung"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/259523/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35329"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die familienergänzende
 Kinderbetreuung
 (Kinderbetreuungsverordnung, KiBeV)
-vom 9. Dezember 2025 (Stand 1. Januar 2026)
+vom 9. Dezember 2025 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 4 Absätze 1 und 2, 7 Absatz 4, 8 Absatz 4, 12 Absatz 4, 13 Absatz 2
@@ -211,9 +211,10 @@ Monat vor Aufnahme der Tätigkeit der entsprechenden Gemeinde zu melden.
 SR 211.222.338
 
 Nr. 887a
-2
 
 5
+
+2
 
 Die Meldung betreffend das Führen einer Spielgruppe muss mindestens folgende Angaben enthalten:
 a.
@@ -230,6 +231,119 @@ Die Dienststelle Soziales und Gesellschaft kann auf Hinweis der Gemeinde weitere
 Angaben von einer Spielgruppe einfordern, um zu prüfen, ob eine Bewilligung als Kindertagesstätte erforderlich ist.
 
 5 Betreuungsgutscheine
+§ 11 *
+
+Anspruchsberechtigung im Allgemeinen
+Anspruch auf Betreuungsgutscheine haben Erziehungsberechtigte, die ein Angebot der
+vorschulischen ausserfamiliären Kinderbetreuung infolge zeitlicher Inanspruchnahme
+durch Erwerbstätigkeit, Aus- und Weiterbildung oder Stellensuche nutzen. Die zeitliche
+Inanspruchnahme (Beschäftigungsgrad) hat mindestens zu umfassen:
+a.
+120 Prozent bei verheirateten, in eingetragener Partnerschaft oder in einem stabilen Konkubinat lebenden Erziehungsberechtigten (Paarhaushalte),
+b.
+20 Prozent bei alleinstehenden Erziehungsberechtigten (Alleinerziehende).
+2
+Als Aus- und Weiterbildungen gelten Bildungsangebote, die im Hinblick auf eine Erwerbstätigkeit verwertbar sind.
+1
+
+3
+
+Die Stellensuche wird im Umfang der von der Arbeitslosenversicherung anerkannten
+Vermittlungsfähigkeit berücksichtigt.
+
+§ 12 *
+
+Anspruchsberechtigung aus anderen Gründen
+Erziehungsberechtigten, die die Voraussetzung nach § 11 nicht erfüllen, können zum
+Wohl des Kindes aus folgenden Gründen Betreuungsgutscheine gewährt werden:
+a.
+bei Bedarf an früher Sprach-, Entwicklungs- und Integrationsförderung des Kindes,
+b.
+zur Entlastung der Erziehungsberechtigen, wenn dies zum Schutz und zur Unterstützung des Kindes angezeigt ist, oder
+c.
+zur Verhinderung einer wirtschaftlichen Notlage.
+2
+Der Anspruch gemäss Absatz 1 ist ausgeschlossen, wenn der oder die Erziehungsberechtigte mit wirtschaftlicher Sozialhilfe unterstützt wird.
+1
+
+6
+
+Nr. 887a
+
+§ 13 *
+
+Minimaler Eigenbeitrag und Einkommensgrenzen
+Der minimale Eigenbeitrag beträgt 10 Franken pro Betreuungstag in einer Kindertagesstätte und 1 Franken pro Betreuungsstunde in einer Tagesfamilie.
+1
+
+2
+
+Bis zu einem massgebenden Einkommen von 37'500 Franken bei Alleinerziehenden
+beziehungsweise von 47'000 Franken bei Paarhaushalten (Mindesteinkommen) besteht
+ein Anspruch auf Betreuungsgutscheine mit dem Maximalwert.
+3
+
+Ab einem massgebenden Einkommen von mehr als 120’000 Franken (Maximaleinkommen) besteht kein Anspruch auf Betreuungsgutscheine.
+
+§ 14 *
+
+Wert der Betreuungsgutscheine pro Betreuungstag oder Betreuungsstunde
+Der Wert des Betreuungsgutscheins für einen Betreuungstag oder eine Betreuungsstunde entspricht den Standardkosten abzüglich der Eigenbeteiligung, die sich bei steigendem Einkommen progressiv erhöht. Der Wert berechnet sich im Einzelfall gemäss den
+Vorgaben in Anhang 1.
+1
+
+2
+
+Übersteigt der Wert des Betreuungsgutscheins die effektiven Kosten abzüglich der
+Eigenbeteiligung, wird er entsprechend gekürzt.
+
+§ 15 *
+1
+
+Umfang des Anspruchs auf Betreuungsgutscheine
+Die Anzahl Betreuungsgutscheine pro Jahr richtet sich nach Anhang 1.
+
+2
+
+Die Anzahl gewährter Betreuungsgutscheine darf die effektiv beanspruchten Betreuungstage oder Betreuungsstunden nicht übersteigen.
+3
+
+In Kindertagesstätten entspricht die Ganztagesbetreuung 100 Prozent eines Betreuungstages, die Vormittags- oder Nachmittagsbetreuung ohne Mittagszeit je 50 Prozent
+und die Mittagsbetreuung 25 Prozent eines Betreuungstages.
+
+§ 16 *
+
+Datenbearbeitung
+Zur Prüfung des Anspruchs auf Betreuungsgutscheine dürfen folgende Daten erhoben
+und bearbeitet werden:
+a.
+Vorname, Name, Geburtsdatum, Zivilstand, Wohnort und AHV-Versichertennummer der erziehungsberechtigten Person und der mit ihr besteuerten Person sowie des im gleichen Haushalt lebenden Elternteils eines gemeinsamen Kindes,
+b.
+Vorname, Name, Geburtsdatum und AHV-Versichertennummer des betreuten
+Kindes,
+c.
+Beschäftigungsart und -grad der Personen gemäss Buchstabe a,
+d.
+Bezeichnung und UID-Nummer des Betreuungsangebotes, vereinbartes Betreuungspensum und Betreuungskosten,
+1
+
+Nr. 887a
+e.
+
+7
+
+Steuerdaten gemäss § 7 Absatz 2 des Gesetzes über die Verbilligung von Prämien
+der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 19953 sowie
+weitere notwendige Angaben zur Begründung eines Anspruchs nach § 12 Absatz 1.
+
+f.
+
+§ 17 *
+
+Kostengutsprachen
+Kostengutsprachen für Betreuungsgutscheine sind in der Regel für ein Jahr oder längstens bis zum Eintritt des betreuten Kindes in das obligatorische Kindergartenjahr zu erteilen. Vorbehalten bleiben Anpassungen an veränderte Verhältnisse gemäss § 14 Absatz 3 des Gesetzes.
+1
+
 6 Beiträge für erhöhten Betreuungsaufwand
 § 18
 
@@ -278,7 +392,11 @@ a.
 Stufe 1: kein spezieller Betreuungsaufwand bei leichter Beeinträchtigung,
 1
 
-6
+3
+
+SRL Nr. 866
+
+8
 
 Nr. 887a
 
@@ -336,7 +454,7 @@ ist in Abweichung von § 1 während der Übergangszeit gemäss § 26 Absatz 3 de
 Nr. 887a
 2
 
-7
+9
 
 Die Standardkosten werden als Basis für die ersten zwei Jahre ab Inkrafttreten in Abweichung von den §§ 5 Absatz 1 und 6 Absatz 1 wie folgt festgelegt:
 a.
@@ -348,44 +466,114 @@ Die Standardkosten für die Betreuung in einer Tagesfamilie betragen pro Stunde
 und Kind für Kinder unter 18 Monaten 16 Franken, für Kinder ab 18 Monaten 13
 Franken.
 
-8
+10
 
 Nr. 887a
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 11
+§ 12
+§ 13
+§ 14
+§ 15
+§ 16
+§ 17
 
 Beschlussdatum
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
 09.12.2025
 
 Inkrafttreten
 01.01.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
+G 2025-096
+G 2025-096
+G 2025-096
+G 2025-096
+G 2025-096
+G 2025-096
+G 2025-096
 G 2025-096
 
 Nr. 887a
 
-9
+11
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
+09.12.2025
 
 Inkrafttreten
 01.01.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
 
 Element
 Erlass
+§ 11
+§ 12
+§ 13
+§ 14
+§ 15
+§ 16
+§ 17
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
+G 2025-096
+G 2025-096
+G 2025-096
+G 2025-096
+G 2025-096
+G 2025-096
+G 2025-096
 G 2025-096
 
 Nr. 887a-A1
