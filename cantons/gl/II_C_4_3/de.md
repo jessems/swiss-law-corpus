@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II C/4/3"
 title: "Verordnung über die Einreihung der Lehrpersonen in die Lohnbänder"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/4/3/versions/2022/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/4/3/versions/2637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7439"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Einreihung der Lehrpersonen in die Lohnbänder
 
 (Lehrpersoneneinreihungsverordnung, LPEV)
 
-Vom 05.06.2018 (Stand 01.07.2018)
+Vom 05.06.2018 (Stand 01.08.2026)
 
 Der Regierungsrat,
 
@@ -90,15 +90,11 @@ erlässt:
 
 <sup>1</sup> Schulische Heilpädagoginnen und Heilpädagogen werden unabhängig von der Stufe ihrer Tätigkeit der Funktion Sekundarlehrpersonen zugeordnet.
 
-###### Art. 13 Monofachlehrpersonen der Volksschule
-
-<sup>1</sup> Lehrpersonen mit einer Lehrbefähigung für weniger als drei Fächer werden im Bereich der Volksschule der Funktion ihrer Schulstufe zugeordnet.
-
-<sup>2</sup> Ihre Einreihung ins Lohnband wird mit einem Abschlag verknüpft.
+###### Art. 13 \* …
 
 ###### Art. 14 Schulleitungsfunktionen
 
-<sup>1</sup> Eine hauptverantwortliche Schulleitung sowie die weiteren Mitglieder der Schulleitung werden nicht als Lehrpersonen, sondern als Führungsfunktion in die Lohnbänder der Staatsangestellten eingereiht.
+<sup>1</sup> Die Schulleitung und die Prorektorate werden nicht als Lehrpersonen, sondern als Angestellte mit Leitungsfunktionen in die Lohnbänder der Staatsangestellten eingereiht. \*
 
 # 3. Übergangsbestimmungen
 
@@ -115,12 +111,16 @@ SBE 2018 13
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 05.06.2018 | 01.07.2018 | Erlass | Erstfassung | SBE 2018 13 |
+| 10.03.2026 | 01.08.2026 | Art. 13 | aufgehoben | SBE 2026 15 |
+| 10.03.2026 | 01.08.2026 | Art. 14 Abs. 1 | geändert | SBE 2026 15 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.06.2018 | 01.07.2018 | Erstfassung | SBE 2018 13 |
+| Art. 13 | 10.03.2026 | 01.08.2026 | aufgehoben | SBE 2026 15 |
+| Art. 14 Abs. 1 | 10.03.2026 | 01.08.2026 | geändert | SBE 2026 15 |
 
 [^1]: GS II C/1/1
 [^2]: GS IV B/1/3
