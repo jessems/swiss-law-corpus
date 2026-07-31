@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.113.1"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2025-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.113.1/versions/5549/show_as_json"
+version: "2026-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.113.1/versions/5607/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16466"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Reglement über die Berufsmaturität
 
-Vom 05.06.2013 (Stand 01.08.2025)
+Vom 05.06.2013 (Stand 01.08.2026)
 
-Das Departement für Bildung und Kultur des Kantons Solothurn
+Das Departement für Bildung, Kultur und Sport des Kantons Solothurn
 
 gestützt auf die Artikel 8 Absatz 2, 14 Absatz 1, 20 Absatz 1, 27 Absatz 2 und 34 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^1] sowie § 44 Absatz 1 Buchstabe a des Gesetzes über die Berufsbildung (GBB) vom 3. September 2008[^2]
 
@@ -69,17 +69,11 @@ Die Bestimmungen von § 3 Absatz 2 gelten unter Vorbehalt von § 27 Absatz 1 die
 
 <sup>4</sup> Die Prüfungsanforderungen richten sich nach den Lernzielen der dritten Klasse der Sekundarschule E.
 
-###### § 6 Empfehlung der bisherigen Schule
-
-<sup>1</sup> Die bisherige Schule bewertet die Eignung der Lernenden für den Berufsmaturitätsunterricht anhand vorgegebener Kriterien mit den Punktzahlen 1 (empfohlen) und 0 (nicht empfohlen).
-
-<sup>2</sup> Bei Lernenden, die keine Empfehlung beibringen können, beträgt die Punktzahl 0.
-
-<sup>3</sup> Bei gelernten Berufsleuten wird keine Empfehlung berücksichtigt.
+###### § 6\* …
 
 ###### § 7 Bestehen der Aufnahmeprüfung
 
-<sup>1</sup> Die Prüfung besteht, wer in den Fächern Deutsch, Fremdsprachen (ungerundeter Durchschnitt aus Französisch und Englisch) und Mathematik (doppelt gezählt) zusammen mit der Empfehlung der bisherigen Schule mindestens 16 Punkte erreicht.
+<sup>1</sup> Die Prüfung besteht, wer in den Fächern Deutsch, Fremdsprachen (ungerundeter Durchschnitt aus Französisch und Englisch) und Mathematik (doppelt gezählt) mindestens 16 Punkte erreicht.\*
 
 <sup>2</sup> …\*
 
@@ -95,11 +89,11 @@ Die Bestimmungen von § 3 Absatz 2 gelten unter Vorbehalt von § 27 Absatz 1 die
 
 <sup>4</sup> …\*
 
-###### § 9 Aufnahmeverfahren in Zusammenarbeit mit der Fachmittelschule
+###### § 9 Aufnahmeverfahren in Zusammenarbeit mit der Fachmittelschule und dem Gymnasium\*
 
-<sup>1</sup> Die Berufsmaturitätskonferenz koordiniert das Aufnahmeverfahren mit der Fachmittelschule.
+<sup>1</sup> Die Berufsmaturitätskonferenz koordiniert das Aufnahmeverfahren mit der Fachmittelschule und dem Gymnasium.\*
 
-<sup>2</sup> Sie erarbeitet gemeinsam mit der Fachmittelschule die Aufnahmeprüfung, wertet sie aus und entwickelt sie weiter.
+<sup>2</sup> Sie erarbeitet gemeinsam mit der Fachmittelschule und dem Gymnasium die Aufnahmeprüfung, wertet sie aus und entwickelt sie weiter.\*
 
 ###### § 10 Sonderfälle
 
@@ -109,19 +103,19 @@ Die Bestimmungen von § 3 Absatz 2 gelten unter Vorbehalt von § 27 Absatz 1 die
 
 <sup>2<sup>bis</sup></sup> Ausserkantonale werden ohne weiteres Verfahren aufgenommen, wenn sie im Wohnsitzkanton die Bedingungen für den Berufsmaturitätsunterricht erfüllen.\*
 
-<sup>3</sup> In Einzelfällen kann das zuständige Rektorat ausnahmsweise von den Aufnahmebedingungen dieses Reglements abweichen.
+<sup>3</sup> …\*
 
 ###### § 11 Form der Aufnahme
 
-<sup>1</sup> Jede Aufnahme in den Berufsmaturitätsunterricht während der beruflichen Grundbildung erfolgt definitiv.
+<sup>1</sup> Jede Aufnahme in den Berufsmaturitätsunterricht erfolgt definitiv.\*
 
-<sup>2</sup> Jede Aufnahme in die Berufsmaturitätslehrgänge nach Abschluss der beruflichen Grundbildung erfolgt provisorisch.
+<sup>2</sup> …\*
 
 # 3. Unterricht und Promotion
 
 ###### § 12 Unterricht
 
-<sup>1</sup> Der Inhalt, die Struktur und der Umfang des Unterrichts richten sich nach der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^3], dem Rahmenlehrplan des Bundes und dem kantonalen Lehrplan.
+<sup>1</sup> Der Inhalt, die Struktur und der Umfang des Unterrichts richten sich nach der Verordnung vom 13. Juni 2025 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^3], dem Rahmenlehrplan des Bundes und dem kantonalen Lehrplan.\*
 
 ###### § 13 Sprachfächer im Grundlagenbereich
 
@@ -129,11 +123,11 @@ Die Bestimmungen von § 3 Absatz 2 gelten unter Vorbehalt von § 27 Absatz 1 die
 
 - a) Deutsch (erste Landessprache);
 - b) Französisch (zweite Landessprache);
-- c) Englisch (dritte Sprache).
+- c)\* Englisch.
 
 ###### § 14 Promotion
 
-<sup>1</sup> Die Promotion richtet sich nach Artikel 17 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^4].
+<sup>1</sup> Die Promotion richtet sich nach Artikel 16 der Verordnung vom 13. Juni 2025 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^4].\*
 
 # 4. Berufsmaturitätsprüfung
 
@@ -147,7 +141,7 @@ Die Bestimmungen von § 3 Absatz 2 gelten unter Vorbehalt von § 27 Absatz 1 die
 
 ###### § 17 Organisation
 
-<sup>1</sup> Die schriftlichen Prüfungen werden nach den Vorgaben des Departements regional vorbereitet und validiert.
+<sup>1</sup> Die schriftlichen Prüfungen werden nach den Vorgaben des Departements interkantonal vorbereitet und validiert.\*
 
 <sup>2</sup> Als Examinatoren oder Examinatorinnen wirken die unterrichtenden Lehrpersonen. Sie sind für die Ausarbeitung der Prüfungsaufgaben, die Durchführung der Prüfung sowie die Korrektur und Festlegung der einzelnen Prüfungsnoten verantwortlich und legen in Absprache mit den Fachexperten und Fachexpertinnen die Prüfungsnoten fest.
 
@@ -155,7 +149,7 @@ Die Bestimmungen von § 3 Absatz 2 gelten unter Vorbehalt von § 27 Absatz 1 die
 
 ###### § 18 Prüfungsfächer und -stoff
 
-<sup>1</sup> Die Prüfungsfächer und der Prüfungsstoff richten sich nach Art. 21 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^5], nach dem Rahmenlehrplan des Bundes und dem kantonalen Lehrplan.
+<sup>1</sup> Die Prüfungsfächer und der Prüfungsstoff richten sich nach Art. 20 der Verordnung vom 13. Juni 2025 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^5], nach dem Rahmenlehrplan des Bundes und dem kantonalen Lehrplan.\*
 
 ###### § 19 Prüfungswegleitung
 
@@ -186,19 +180,21 @@ Die Bestimmungen von § 3 Absatz 2 gelten unter Vorbehalt von § 27 Absatz 1 die
 
 ###### § 22 Bestehen der Prüfung
 
-<sup>1</sup> Das Bestehen der Prüfung richtet sich nach Artikel 25 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^6].
+<sup>1</sup> Das Bestehen der Prüfung richtet sich nach Artikel 24 der Verordnung vom 13. Juni 2025 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^6].\*
 
 <sup>2</sup> Wer unentschuldigt oder ohne zwingende Gründe der Prüfung fernbleibt oder von dieser zurücktritt, hat die Prüfung nicht bestanden.
 
-###### § 23 Eröffnung des Prüfungsergebnisses
+###### § 23 Eröffnung des Prüfungsergebnisses, Berufsmaturitätszeugnis\*
 
 <sup>1</sup> Die Berufsmaturitätskonferenz entscheidet über das Bestehen oder Nichtbestehen der Berufsmaturitätsprüfung.
 
 <sup>2</sup> Das zuständige Rektorat eröffnet den Prüfungsentscheid schriftlich.
 
+<sup>3</sup> Der Schüler oder die Schülerin erhält das Berufsmaturitätszeugnis nach erfolgreichem Bestehen der Berufsmaturitätsprüfung und des Qualifikationsverfahrens EFZ.\*
+
 ###### § 24 Folgen des Nichtbestehens
 
-<sup>1</sup> Die Folgen des Nichtbestehens der Berufsmaturitätsprüfung während der beruflichen Grundbildung richten sich nach Artikel 27 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^7].
+<sup>1</sup> Die Folgen des Nichtbestehens der Berufsmaturitätsprüfung während der beruflichen Grundbildung richten sich nach Artikel 26 der Verordnung vom 13. Juni 2025 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^7].\*
 
 <sup>2</sup> Die Ermittlung der Note für das Fach Allgemeinbildung richtet sich nach dem Reglement über das Qualifikationsverfahren im Fach Allgemeinbildung in der beruflichen Grundbildung (ABU-Prüfungsreglement) vom 17. Mai 2013[^8].
 
@@ -206,7 +202,7 @@ Die Bestimmungen von § 3 Absatz 2 gelten unter Vorbehalt von § 27 Absatz 1 die
 
 ###### § 25 Wiederholung
 
-<sup>1</sup> Die Wiederholung der Prüfung richtet sich nach Artikel 26 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^9].
+<sup>1</sup> Die Wiederholung der Prüfung richtet sich nach Artikel 25 der Verordnung vom 13. Juni 2025 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^9].\*
 
 <sup>2</sup> Sie findet in der Regel frühestens nach einem und spätestens nach drei Jahren an der gleichen Schule statt, an welcher die erste Prüfung absolviert wurde.
 
@@ -229,6 +225,12 @@ Die Bestimmungen von § 3 Absatz 2 gelten unter Vorbehalt von § 27 Absatz 1 die
 <sup>2</sup> Für Lernende der beruflichen Grundbildung und gelernte Berufsleute mit EFZ, welche die Aufnahmeprüfung in die BM 2 im Schuljahr 2020/2021 absolviert und bestanden haben, behält diese ihre Gültigkeit bis zur Aufnahme in die BM 2.
 
 <sup>3</sup> Für Lernende der beruflichen Grundbildung und gelernte Berufsleute mit EFZ, welche den von der Berufsmaturitätskonferenz anerkannten vorbereitenden Lehrgang (Vorbereitungskurs für Weiterbildungen VWB) im Schuljahr 2020/2021 erfolgreich absolviert haben oder bis 2022/2023 erfolgreich abschliessen werden, behält dieser die Gültigkeit bis zur Aufnahme in die BM 2.
+
+###### § 28\* Übergangsbestimmung zur Änderung vom 1. März 2026
+
+<sup>1</sup> Berufsmaturanden und Berufsmaturandinnen, die ihre Berufsmaturitätsausbildung vor dem Schuljahr 2026/2027 begonnen haben, schliessen sie nach bisherigem Recht ab.
+
+<sup>2</sup> Berufsmaturitätsprüfungen nach bisherigem Recht finden letztmals 2033 statt.
 
 Beschlossen vom Departement für Bildung und Kultur am 5. Juni 2013.
 
@@ -278,6 +280,25 @@ GS 2013, 21
 | 01.07.2025 | 01.08.2025 | § 3 Abs. 2, a), 3. | aufgehoben | GS 2025, 19 |
 | 01.07.2025 | 01.08.2025 | § 3 Abs. 2, b) | geändert | GS 2025, 19 |
 | 01.07.2025 | 01.08.2025 | § 3 Abs. 2, c) | aufgehoben | GS 2025, 19 |
+| 01.03.2026 | 01.08.2026 | § 6 | aufgehoben | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 7 Abs. 1 | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 9 | Sachüberschrift geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 9 Abs. 1 | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 9 Abs. 2 | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 10 Abs. 3 | aufgehoben | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 11 Abs. 1 | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 11 Abs. 2 | aufgehoben | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 12 Abs. 1 | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 13 Abs. 1, c) | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 14 Abs. 1 | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 17 Abs. 1 | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 18 Abs. 1 | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 22 Abs. 1 | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 23 | Sachüberschrift geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 23 Abs. 3 | eingefügt | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 24 Abs. 1 | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 25 Abs. 1 | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 28 | eingefügt | GS 2026, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -308,17 +329,36 @@ GS 2013, 21
 | § 3 Abs. 3 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021, 49 |
 | § 5 Abs. 2 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021, 49 |
 | § 5 Abs. 3 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021, 49 |
+| § 6 | 01.03.2026 | 01.08.2026 | aufgehoben | GS 2026, 3 |
+| § 7 Abs. 1 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
 | § 7 Abs. 2 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021, 49 |
 | § 7 Abs. 3 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021, 49 |
 | § 8 | 26.10.2021 | 01.11.2021 | Sachüberschrift geändert | GS 2021, 49 |
 | § 8 Abs. 4 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021, 49 |
+| § 9 | 01.03.2026 | 01.08.2026 | Sachüberschrift geändert | GS 2026, 3 |
+| § 9 Abs. 1 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
+| § 9 Abs. 2 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
 | § 10 Abs. 2 | 31.03.2015 | 01.08.2015 | geändert | GS 2015, 14 |
 | § 10 Abs. 2<sup>bis</sup> | 31.03.2015 | 01.08.2015 | eingefügt | GS 2015, 14 |
+| § 10 Abs. 3 | 01.03.2026 | 01.08.2026 | aufgehoben | GS 2026, 3 |
+| § 11 Abs. 1 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
+| § 11 Abs. 2 | 01.03.2026 | 01.08.2026 | aufgehoben | GS 2026, 3 |
+| § 12 Abs. 1 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
+| § 13 Abs. 1, c) | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
+| § 14 Abs. 1 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
+| § 17 Abs. 1 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
+| § 18 Abs. 1 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
+| § 22 Abs. 1 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
+| § 23 | 01.03.2026 | 01.08.2026 | Sachüberschrift geändert | GS 2026, 3 |
+| § 23 Abs. 3 | 01.03.2026 | 01.08.2026 | eingefügt | GS 2026, 3 |
+| § 24 Abs. 1 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
+| § 25 Abs. 1 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
 | Titel 4<sup>bis</sup>. | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 23 |
 | Titel 4<sup>bis</sup>. | 18.05.2020 | 01.09.2020 | aufgehoben | GS 2020, 23 |
 | § 25<sup>bis</sup> | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 23 |
 | § 25<sup>bis</sup> | 18.05.2020 | 01.09.2020 | aufgehoben | GS 2020, 23 |
 | § 27 | 26.10.2021 | 01.11.2021 | eingefügt | GS 2021, 49 |
+| § 28 | 01.03.2026 | 01.08.2026 | eingefügt | GS 2026, 3 |
 
 [^1]: SR 412.103.1.
 [^2]: BGS 416.111.
