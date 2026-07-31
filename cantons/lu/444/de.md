@@ -3,1436 +3,618 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257274/de"
+version: "2026-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/4838/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 444
-Reglement
-über die Berufsmaturität
-vom 2. Juli 2013 (Stand 1. Januar 2026)
+444
+
+Reglement<br>über die Berufsmaturität
+
+vom 02.07.2013 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
+
+gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^1],
+
 auf Antrag des Bildungs- und Kulturdepartementes,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-§ 1
+# 1 Allgemeine Bestimmungen
 
-Grundsätze
-Berufsmaturitätsangebote bereiten auf die Berufsmaturität vor. Mit der Berufsmaturität
-erhalten die Lernenden eine erweiterte Allgemeinbildung, die ihre berufliche Grundbildung ergänzt und die Voraussetzungen für ein Studium an einer Fachhochschule schafft.
-1
+###### § 1 Grundsätze
 
-2
+<sup>1</sup> Berufsmaturitätsangebote bereiten auf die Berufsmaturität vor. Mit der Berufsmaturität erhalten die Lernenden eine erweiterte Allgemeinbildung, die ihre berufliche Grundbildung ergänzt und die Voraussetzungen für ein Studium an einer Fachhochschule schafft.
 
-Die Berufsmaturitätsangebote und die Berufsmaturitätsprüfung richten sich nach den
-eidgenössischen Vorgaben zur Berufsmaturität, soweit diese im Folgenden nicht ergänzt
-werden.
-3
+<sup>2</sup> Die Berufsmaturitätsangebote und die Berufsmaturitätsprüfung richten sich nach den eidgenössischen Vorgaben zur Berufsmaturität, soweit diese im Folgenden nicht ergänzt werden.
 
-Es werden folgende Ausrichtungen angeboten:
-a.
-Technik, Architektur, Life Sciences,
-b.
-Natur, Landschaft und Lebensmittel,
-c.
-Wirtschaft und Dienstleistungen,
-d.
-Gestaltung und Kunst,
-e.
-Gesundheit und Soziales.
-4
-Im Übrigen legt das Bildungs- und Kulturdepartement die kantonalen Angebote im
-Rahmen der eidgenössischen Vorgaben fest. Diese bedürfen der Genehmigung des Regierungsrates.
-1
+<sup>3</sup> Es werden folgende Ausrichtungen angeboten:
 
-*
+- a. Technik, Architektur, Life Sciences,
+- b. Natur, Landschaft und Lebensmittel,
+- c. Wirtschaft und Dienstleistungen,
+- d. Gestaltung und Kunst,
+- e. Gesundheit und Soziales.
 
-SRL Nr. 430
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>4</sup> Im Übrigen legt das Bildungs- und Kulturdepartement die kantonalen Angebote im Rahmen der eidgenössischen Vorgaben fest. Diese bedürfen der Genehmigung des Regierungsrates.
+
+###### § 1a \* Landessprachen und Fremdsprachen
+
+<sup>1</sup> Im Grundlagenbereich wird als erste Landessprache Deutsch und als zweite Landessprache Französisch unterrichtet. Die zuständige Dienststelle kann Ausnahmen bewilligen.
+
+<sup>2</sup> Sie legt für jedes Berufsmaturitätsangebot das in den Fremdsprachen zu erreichende Sprachniveau fest.
+
+<sup>3</sup> Sie legt weiter fest, welche Fremdsprachendiplomprüfungen zum Ersatz der Abschlussprüfung führen und bestimmt, wie das Ergebnis der Fremdsprachendiplomprüfung in die Prüfungsnote umzurechnen ist. Sie orientiert sich dabei an interkantonalen Empfehlungen.
+
+###### § 2 Angebotsmodelle
+
+<sup>1</sup> Die Berufsmaturität kann schulisch organisiert, lehrbegleitend oder nach Abschluss der beruflichen Grundbildung erworben werden.
+
+<sup>2</sup> Schulisch organisierte Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung und die berufliche Grundbildung. Sie richten sich nach den eidgenössischen Vorgaben zur Berufsmaturität und nach den Vorgaben zur jeweiligen beruflichen Grundbildung. \*
+
+<sup>3</sup> Lehrbegleitende Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung in der Regel zeitlich parallel, aber organisatorisch getrennt von der beruflichen Grundbildung. Beim lehrbegleitenden Angebot mit vorgezogenem Berufsmaturitätsunterricht werden einzelne Fächer der erweiterten Allgemeinbildung schon während der 3. Sekundarklasse besucht. \*
+
+<sup>4</sup> Berufsmaturitätsangebote nach Abschluss der beruflichen Grundbildung vermitteln Inhaberinnen und Inhabern eines eidgenössischen Fähigkeitszeugnisses die erweiterte Allgemeinbildung. Sie sind als Voll- oder Teilzeitangebote ausgestaltet.
+
+###### § 3 Zuständige Dienststelle \*
+
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung organisiert und koordiniert die kantonalen Angebote. \*
+
+<sup>2</sup> Sie trifft alle diesbezüglichen Entscheide im Bereich der Berufsmaturität, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren. \*
+
+<sup>3</sup> … \*
+
+###### § 4 \* …
+
+###### § 5 \* …
+
+###### § 6 Notenkonferenz
+
+<sup>1</sup> Die Notenkonferenz setzt sich aus den Fachlehrpersonen einer Klasse eines Berufsmaturitätsangebotes zusammen. Die Schulleitung bestimmt die Leitung der Notenkonferenz.
+
+<sup>2</sup> Sie entscheidet gestützt auf die Semesterzeugnisnoten am Ende jedes Semesters über die Promotion. \*
+
+###### § 7 Schulleitung
+
+<sup>1</sup> Jedes Berufsmaturitätsangebot wird nach den Vorgaben der Dienststelle Berufs- und Weiterbildung durch eine Schulleitung geführt. Die Schulleitung ist für sämtliche Entscheide über ihr Angebot zuständig, soweit diese nicht einer anderen Behörde oder Stelle zugeordnet sind. \*
+
+<sup>2</sup> Die Schulleitung entscheidet insbesondere über die Aufnahme in ihr Angebot und über dessen Abschluss. Die Voraussetzungen für die Aufnahme und die Dispensation von der Aufnahmeprüfung sowie für die Durchführung der Abschlussprüfungen richten sich nach den Vorgaben der Dienststelle Berufs- und Weiterbildung. \*
+
+###### § 8 Examinierende
+
+<sup>1</sup> Die Fachlehrpersonen der jeweiligen Berufsmaturitätsangebote nehmen als Examinierende die Aufnahme- und die Abschlussprüfungen ab. \*
+
+<sup>2</sup> Die Noten der Abschlussprüfungen setzen sie unter Vorbehalt von § 9 Absatz 3 fest und bestätigen die Richtigkeit der gegebenen Noten durch ihre Unterschrift auf dem Notenblatt. \*
+
+###### § 9 Expertinnen und Experten
+
+<sup>1</sup> Die Expertinnen und Experten sind externe Fachleute. Sie werden von der Dienststelle Berufs- und Weiterbildung bestimmt. Diese berücksichtigt bei der Auswahl Vertreterinnen und Vertreter der Fachhochschulen angemessen. \*
+
+<sup>2</sup> Die Expertinnen und Experten validieren die schriftlichen Abschlussprüfungen. Über die Anerkennung interkantonal oder ausserkantonal validierter Prüfungen entscheidet die zuständige Dienststelle. \*
+
+<sup>3</sup> Die Expertinnen und Experten überwachen den ordnungsgemässen Verlauf der mündlichen und der praktischen Abschlussprüfungen, setzen in Absprache mit den Examinierenden die Noten fest und bestätigen die Richtigkeit der gegebenen Noten durch ihre Unterschrift auf dem Notenblatt. Bei Uneinigkeit entscheidet die Expertin oder der Experte. \*
+
+###### § 10 Leistungsbeurteilung
+
+<sup>1</sup> Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten auszudrücken:
+
+| Note | Bedeutung |
+|---|---|
+| 6 | sehr gut |
+| 5 | gut |
+| 4 | genügend |
+| 3 | ungenügend |
+| 2 | schwach |
+| 1 | sehr schwach |
+
+###### § 11 Verhaltensbeurteilung
+
+<sup>1</sup> Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden je mit den Prädikaten «übertroffen», «erreicht», «teilweise erreicht» und «nicht erreicht» beurteilt. Im Arbeitsverhalten werden die Kompetenzen «eigenverantwortlich arbeiten», «eigene Fähigkeiten einschätzen» und «Methoden und Arbeitswerkzeuge effektiv einsetzen» beurteilt. Im Verhalten in der Gemeinschaft werden die Kompetenzen «aktiv mit anderen zusammenarbeiten», «konstruktiv mit Kritik umgehen» und «respektvoll mit anderen umgehen» beurteilt. \*
+
+| Note | Bedeutung |
+|---|---|
+| I \* | … |
+| II \* | … |
+| III \* | … |
+
+<sup>2</sup> Nicht beurteilt werden das Arbeitsverhalten und das Verhalten in der Gemeinschaft bei Lernenden in Berufsmaturitätsangeboten, welche nach Abschluss der beruflichen Grundbildung absolviert werden. \*
+
+# 2 Aufnahmevoraussetzungen und -verfahren
+
+###### § 12 Aufnahme in ein schulisch organisiertes Angebot \*
+
+<sup>1</sup> Die Aufnahme in ein schulisch organisiertes Angebot setzt ein bestandenes Aufnahmeverfahren voraus. \*
+
+<sup>1<sup>bis</sup></sup> Voraussetzung für die definitive Aufnahme in das erste Semester ist, unter Vorbehalt der Absätze 2<sup>bis</sup>–4<sup>bis</sup>, \*
+
+- a. \* das Erzielen der Zeugnisnoten gemäss § 12b im zweiten Semester der 2. Klasse und im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
+- b. \* das Erzielen der Zeugnisnoten gemäss § 12b im zweiten Semester der 2. Klasse und im ersten Semester der 3. Klasse eines Langzeitgymnasiums,
+- b<sup>bis</sup>. \* das Erzielen der Zeugnisnoten gemäss § 12b im letzten Semester einer öffentlichen Sekundarschule vor Eintritt in ein Kurzzeitgymnasium und im ersten Semester der 1. Klasse eines Kurzzeitgymnasiums oder
+- c. \* das Bestehen der Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik und das Erzielen der Zeugnisnoten gemäss § 12b im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule oder eines Langzeitgymnasiums oder in der 1. Klasse eines Kurzzeitgymnasiums.
+
+<sup>1<sup>ter</sup></sup> Die Aufnahme erfolgt provisorisch, wenn in den Fällen nach Absatz 1<sup>bis</sup>a–b<sup>bis</sup> die Zeugnisnoten jeweils nur im ersten von beiden Semestern erreicht werden oder im Fall nach Absatz 1<sup>bis</sup>c nach dem Bestehen der Aufnahmeprüfung die Zeugnisnoten im folgenden Semester nicht erreicht werden. Provisorisch aufgenommene Lernende müssen am Ende des ersten Semesters die Voraussetzungen von § 15 Absatz 1 erfüllen. Ansonsten werden sie vom Angebot ausgeschlossen. \*
+
+<sup>2</sup> Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Inhalt des Lehrplans der öffentlichen Sekundarschule bis und mit dem letzten Semester vor der Aufnahmeprüfung. \*
+
+<sup>2<sup>bis</sup></sup> Aufgenommen wird nur, wer zu Beginn des ersten Schuljahres das 18. Altersjahr noch nicht vollendet hat. Die Schulleitung kann Ausnahmen bewilligen. \*
+
+<sup>3</sup> Die Aufnahme in die Fachklasse Grafik setzt zudem ein bestandenes gestalterisches Aufnahmeverfahren voraus. Die Aufnahme ist provisorisch. Die definitive Aufnahme hängt vom Bestehen einer Eignungsabklärung ab, welche gegen Ende des zweiten Semesters des ersten Schuljahres durchgeführt wird. Bei Nichtbestehen der Eignungsabklärung erfolgt der Ausschluss vom Angebot. Über Ausnahmen entscheidet die Schulleitung. \*
+
+<sup>4</sup> Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das dritte Ausbildungsjahr erforderlich. \*
+
+<sup>4<sup>bis</sup></sup> Die Aufnahme in die Informatikmittelschule setzt ein bestandenes Aufnahmeverfahren sowie den Nachweis über die berufspraktische Eignung voraus. Die Schulleitung legt die diesbezüglichen Anforderungen fest. \*
+
+<sup>5</sup> Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entscheidet über ausserordentliche Aufnahmen. Sie entscheidet auch über die erste Promotion nach einer probeweisen Aufnahme. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
+
+<sup>6</sup> … \*
+
+###### § 12a \* Aufnahme in ein lehrbegleitendes Angebot
+
+<sup>1</sup> Die Aufnahme in ein lehrbegleitendes Angebot setzt ein bestandenes Aufnahmeverfahren voraus.
+
+<sup>2</sup> Voraussetzung für die Aufnahme ist,
+
+- a. das Erzielen der Zeugnisnoten gemäss § 12b im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
+- b. das Erzielen der Zeugnisnoten gemäss § 12b im ersten Semester der 3. Klasse eines Langzeitgymnasiums,
+- c. das Erzielen der Zeugnisnoten gemäss § 12b im ersten Semester der 1. Klasse eines Kurzzeitgymnasiums oder
+- d. das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
+
+<sup>3</sup> Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Inhalt des Lehrplans der öffentlichen Sekundarschule bis und mit dem letzten Semester vor der Aufnahmeprüfung.
+
+<sup>4</sup> … \*
+
+<sup>5</sup> Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entscheidet über ausserordentliche Aufnahmen. Sie entscheidet auch über die erste Promotion nach einer probeweisen Aufnahme. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
+
+<sup>6</sup> Die Aufnahme in das lehrbegleitende Angebot mit vorgezogenem Berufsmaturitätsunterricht setzt das Erzielen der Zeugnisnoten für den Übertritt in ein Kurzzeitgymnasium im ersten Semester der 2. Klasse einer öffentlichen Sekundarschule im laufenden Schuljahr voraus.
+
+###### § 12b \* Zeugnisnoten für die Aufnahme in schulisch organisierte und lehrbegleitende Angebote
+
+<sup>1</sup> Im getrennt geführten Sekundarschulmodell sind für die Aufnahme mindestens drei Zeugnisnoten von mindestens 4,5 und maximal eine Zeugnisnote von mindestens 4 in den Niveaufächern im Niveau A Voraussetzung.
+
+<sup>2</sup> Im kooperativen und im integriert geführten Sekundarschulmodell sind für die Aufnahme eine Zeugnisnote von mindestens 4,5 in mindestens drei Niveaufächern des Niveaus A und in einem Niveaufach entweder eine Zeugnisnote von mindestens 4,5 im Niveau B oder von mindestens 4 im Niveau A Voraussetzung. \*
+
+<sup>3</sup> In allen Sekundarschulmodellen ist für die Aufnahme die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B im Fach Natur und Technik Voraussetzung.
+
+<sup>4</sup> Im Langzeit- und im Kurzzeitgymnasium sind für die Aufnahme in den Fächern Deutsch, Französisch, Englisch und Mathematik bei mindestens dreien eine Zeugnisnote von mindestens 4,5 und bei einem eine Zeugnisnote von mindestens 4 Voraussetzung. \*
+
+###### § 13 Aufnahme in Angebote nach Abschluss der beruflichen Grundbildung
+
+<sup>1</sup> Die Aufnahme in ein Angebot nach Abschluss der beruflichen Grundbildung setzt ein bestandenes Aufnahmeverfahren voraus. \*
+
+<sup>1<sup>bis</sup></sup> Voraussetzung für die Aufnahme ist, unter Vorbehalt der Absätze 2 und 3, \*
+
+- a. das Erlangen eines eidgenössischen Fähigkeitszeugnisses (EFZ) im letzten Kalenderjahr vor dem Eintritt mit einer Gesamtnote von mindestens 5,0,
+- b. sofern im Zeitpunkt des Aufnahmeentscheids das EFZ noch nicht vorliegt, das Erzielen einer Zulassungsnote von 5,0, die sich analog zum Qualifikationsverfahren aus den Noten der beruflichen Grundbildung bis zum Ende des ersten Semesters des letzten Schuljahres errechnet, oder
+- c. \* das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Englisch, Mathematik sowie in der zweiten Landessprache.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Die Aufnahme in ein Angebot mit der Ausrichtung Gestaltung und Kunst setzt zudem eine bestandene gestalterische Eignungsprüfung voraus. \*
+
+<sup>4</sup> Die ausserordentliche Aufnahme ist probeweise möglich. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
+
+###### § 13a \* Beschränkte Platzzahl
+
+<sup>1</sup> Bei beschränkter Platzzahl eines Angebotes sind für die Aufnahme, neben dem Wohnort im Kanton Luzern oder in einem Vereinbarungskanton, folgende Kriterien zulässig: \*
+
+- a. \* …
+- b. \* Rangierung in der Aufnahmeprüfung,
+- c. \* Rangierung in einem zusätzlich durchgeführten Eignungsverfahren,
+- d. \* Auswahl per Losentscheid.
+
+<sup>1<sup>bis</sup></sup> Die zuständige Dienststelle legt für das jeweilige Angebot die massgeblichen Kriterien gemäss Absatz 1 sowie deren Rangfolge fest. Eine Auswahl per Losentscheid ist nur zulässig, wenn anhand der übrigen Kriterien keine geeignete Auswahl erreicht werden kann. Die Dienststelle kann die Aufnahme zudem auf jene Lernenden beschränken, die sich bis zu einem bestimmten Zeitpunkt für das Angebot angemeldet haben. \*
+
+<sup>2</sup> … \*
+
+# 3 Semesterzeugnis und Promotion \*
+
+###### § 14 Semesterzeugnis \*
+
+<sup>1</sup> Am Ende jedes Semesters wird ein Semesterzeugnis ausgestellt, in dem die Semesterzeugnisnote für jedes unterrichtete Fach eingetragen ist. \*
+
+<sup>2</sup> Die Semesterzeugnisnote wird von der Fachlehrperson festgelegt. Sie ergibt sich aus mindestens zwei separat benoteten schriftlichen oder gleichwertig dokumentierten Leistungsnachweisen. Sie ist auf eine ganze oder halbe Note zu runden. \*
+
+<sup>3</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel sämtlicher zählender Semesterzeugnisnoten. \*
+
+###### § 15 Promotion im Allgemeinen
+
+<sup>1</sup> Die Promotion und die Folgen bei Nichterfüllen der Promotionsvoraussetzungen richten sich nach Artikel 16 der Verordnung über die eidgenössische Berufsmaturität (BMV) vom 13. Juni 2025[^2]. Vorbehalten bleiben Absatz 3 und die §§ 16 bis 17b. \*
+
+- a. \* …
+- b. \* …
+- c. \* …
+
+<sup>1<sup>bis</sup></sup> … \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> In schulisch organisierten Angeboten ist die einmalige Wiederholung eines Unterrichtsjahres möglich. Das erste Schuljahr kann in der Regel nicht wiederholt werden. Über Ausnahmen entscheidet die Schulleitung. \*
+
+<sup>3<sup>bis</sup></sup> … \*
+
+<sup>4</sup> … \*
+
+###### § 16 Promotion an Wirtschaftsmittelschulen
+
+<sup>1</sup> Lernende der Wirtschaftsmittelschule werden am Ende des Semesters definitiv promoviert, wenn die Voraussetzungen von § 15 erfüllt sind und der Durchschnitt im Fachbereich Berufskenntnisse mindestens 4 beträgt. \*
+
+- a. \* …
+- b. \* …
+- c. \* …
+
+<sup>2</sup> … \*
+
+###### § 17 Promotion in der Fachklasse Grafik
+
+<sup>1</sup> Lernende der Fachklasse Grafik werden am Ende des Semesters definitiv promoviert, wenn die Voraussetzungen von § 15 erfüllt sind und der Durchschnitt der Fachnoten im Fachbereich Gestaltung mindestens 4 beträgt. \*
+
+<sup>2</sup> … \*
+
+###### § 17a \* Promotion an der Informatikmittelschule
+
+<sup>1</sup> Lernende der Informatikmittelschule werden am Ende des Semesters definitiv promoviert, wenn die Voraussetzungen von § 15 erfüllt sind und der Durchschnitt der Fachnoten in den Informatikkompetenzen mindestens 4 beträgt. \*
+
+<sup>2</sup> … \*
+
+###### § 17b \* Promotion in Angeboten nach Abschluss der beruflichen Grundbildung
+
+<sup>1</sup> Lernenden in Angeboten nach Abschluss der beruflichen Grundbildung kann trotz Erfüllung der Voraussetzungen von § 15 die Promotion ins nächste Semester verweigert werden, wenn sie nicht mindestens 85 Prozent des gesamten Präsenzunterrichts und 85 Prozent der Präsenzlektionen in den einzelnen Fächer besucht haben.
+
+# 4 Berufsmaturitätsprüfung
+
+###### § 18 Zulassung zu den Abschlussprüfungen \*
+
+<sup>1</sup> Zu den Abschlussprüfungen wird zugelassen, wer ein Berufsmaturitätsangebot im Kanton Luzern besucht. \*
+
+<sup>2</sup> Im Weiteren muss die Kandidatin oder der Kandidat über einen anerkannten Berufsabschluss verfügen oder spätestens im Jahr nach den Abschlussprüfungen zum Qualifikationsverfahren zugelassen sein. \*
+
+<sup>2<sup>bis</sup></sup> In Angeboten nach Abschluss der beruflichen Grundbildung kann Lernenden die Zulassung zu den Abschlussprüfungen verweigert werden, wenn sie im letzten Semester vor den Abschlussprüfungen nicht mindestens 85 Prozent des gesamten Präsenzunterrichts und 85 Prozent der Präsenzlektionen in den einzelnen Fächer besucht haben. \*
+
+<sup>3</sup> Die Abschlussprüfungen werden in der Regel am Ort des Berufsmaturitätsangebotes abgelegt, an dem der Unterricht zuletzt besucht wurde. \*
+
+###### § 18a \* Verhinderung
+
+<sup>1</sup> Wer eine Abschlussprüfung aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Schulleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfungen anordnen.
+
+<sup>2</sup> Bleibt jemand unentschuldigt einer Prüfung fern, gilt die betreffende Prüfung als nicht bestanden. \*
+
+###### § 19 Wiederholung
+
+<sup>1</sup> Die Wiederholung der Berufsmaturitätsprüfung richtet sich nach Artikel 25 BMV[^3]. Sie findet in der Regel frühestens nach einem Jahr statt. Die Dienststelle Berufs- und Weiterbildung entscheidet über die Form allenfalls notwendiger Ersatzprüfungen. \*
+
+<sup>2</sup> In schulisch organisierten Angeboten entscheidet die Schulleitung nach den Vorgaben der Dienststelle Berufs- und Weiterbildung über den Zeitpunkt der Wiederholung. Diese Vorgaben können vorsehen, dass das Praktikum nicht vor der Wiederholung der schulischen Abschlussprüfungen absolviert werden kann. \*
+
+###### § 20 Unredlichkeiten
+
+<sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit den Abschlussprüfungen, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, kann die betreffende Abschlussprüfung von der Schulleitung als nicht bestanden erklärt werden. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> In besonders schweren Fällen kann die Schulleitung den Ausschluss für die gesamten Abschlussprüfungen verfügen. In diesem Fall gelten sämtliche Abschlussprüfungen als nicht bestanden. \*
+
+<sup>4</sup> … \*
+
+<sup>5</sup> Liegt der begründete Verdacht eines Prüfungsbetruges vor, stellt die Schulleitung dem Kandidaten oder der Kandidatin im betreffenden Fach neue Prüfungsaufgaben.
+
+###### § 21 \* …
+
+# 5 Schlussbestimmungen
+
+###### § 22 Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide über die Ergebnisse der Berufsmaturitätsprüfung kann innert 20 Tagen bei der Schulleitung Einsprache erhoben werden.
+
+<sup>2</sup> Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^4] schriftlich und begründet Beschwerde geführt werden.
+
+<sup>3</sup> Die Beschwerdefrist beträgt 20 Tage.
+
+###### § 22a \* …
+
+###### § 22b \* Übergangsbestimmung zur Änderung vom 2. April 2026
+
+<sup>1</sup> Für Lernende, die ihre Berufsmaturitätsausbildung vor dem 1. August 2026 begonnen haben, gilt das Reglement in der Fassung vom 1. Januar 2026.
+
+###### § 23 Aufhebung eines Erlasses
+
+<sup>1</sup> Das Reglement über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006[^5] wird aufgehoben.
+
+###### § 24 Änderung von Erlassen
+
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^6] geändert:
+
+- a. Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004[^7],
+- b. Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom 6. Juni 2006[^8].
+
+###### § 25 Inkrafttreten
+
+<sup>1</sup> Das Reglement tritt am 1. August 2013 in Kraft. Es ist zu veröffentlichen.
 
 G 2013 296
 
-2
-
-Nr. 444
-
-§ 2
-
-Angebotsmodelle
-Die Berufsmaturität kann schulisch organisiert, lehrbegleitend oder nach Abschluss der
-beruflichen Grundbildung erworben werden.
-1
-
-2
-
-Schulisch organisierte Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung und die berufliche Grundbildung.
-3
-
-Lehrbegleitende Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung
-in der Regel zeitlich parallel, aber organisatorisch getrennt von der beruflichen Grundbildung. Beim lehrbegleitenden Angebot mit vorgezogenem Berufsmaturitätsunterricht
-werden einzelne Fächer der erweiterten Allgemeinbildung schon während der 3. Sekundarklasse besucht. *
-4
-
-Berufsmaturitätsangebote nach Abschluss der beruflichen Grundbildung vermitteln Inhaberinnen und Inhabern eines eidgenössischen Fähigkeitszeugnisses die erweiterte Allgemeinbildung. Sie sind als Voll- oder Teilzeitangebote ausgestaltet.
-
-§ 3
-
-Zuständige Dienststellen *
-Die Dienststelle Berufs- und Weiterbildung organisiert und koordiniert die pädagogischen und fachlichen Belange der kantonalen Angebote. *
-1
-
-2
-
-Sie trifft alle diesbezüglichen Entscheide im Bereich der Berufsmaturität, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren. *
-3
-
-In personellen und betrieblichen Belangen ist die Dienststelle Berufs- und Weiterbildung zuständig für sämtliche Angebote mit Ausnahme der Wirtschaftsmittelschule Willisau. Für diese ist die Dienststelle Gymnasialbildung zuständig. *
-
-§ 4*
-
-…
-
-§ 5*
-
-…
-
-§ 6
-
-Notenkonferenz
-Die Notenkonferenz setzt sich aus den Fachlehrpersonen einer Klasse eines Berufsmaturitätsangebotes zusammen. Die Schulleitung bestimmt die Leitung der Notenkonferenz.
-1
-
-2
-
-Sie legt am Ende jedes Semesters die Fachnoten fest und entscheidet über die Promotion. Die Leitung der Notenkonferenz hat den Stichentscheid.
-
-Nr. 444
-
-3
-
-§ 7
-
-Schulleitung
-Jedes Berufsmaturitätsangebot wird nach den Vorgaben der Dienststelle Berufs- und
-Weiterbildung durch eine Schulleitung geführt. Die Schulleitung ist für sämtliche Entscheide über ihr Angebot zuständig, soweit diese nicht einer anderen Behörde oder Stelle zugeordnet sind. *
-1
-
-2
-
-Die Schulleitung entscheidet insbesondere über die Aufnahme in ihr Angebot und über
-dessen Abschluss. Die Voraussetzungen für die Aufnahme und die Dispensation von der
-Aufnahmeprüfung sowie für die Durchführung der Abschlussprüfungen richten sich
-nach den Vorgaben der Dienststelle Berufs- und Weiterbildung. *
-
-§ 8
-
-Examinierende
-Die Fachlehrpersonen der jeweiligen Berufsmaturitätsangebote nehmen als Examinierende die Aufnahme- und die Berufsmaturitätsprüfungen ab. *
-1
-
-2
-
-Die Maturitätsprüfungsnoten setzen sie in Absprache mit den Expertinnen und Experten fest und bestätigen die Richtigkeit der gegebenen Noten durch ihre Unterschrift auf
-dem Notenblatt. Bei Uneinigkeit entscheidet die Expertin oder der Experte. *
-
-§ 9
-
-Expertinnen und Experten
-Die Expertinnen und Experten sind von der Dienststelle Berufs- und Weiterbildung bestimmte externe Fachleute. *
-1
-
-2
-
-Sie begutachten die schriftlichen und überwachen den ordnungsgemässen Verlauf der
-mündlichen und der praktischen Berufsmaturitätsprüfungen. *
-3
-
-Sie setzen in Absprache mit den Examinierenden die Maturitätsprüfungsnoten fest und
-bestätigen die Richtigkeit der gegebenen Noten durch ihre Unterschrift auf dem Notenblatt. Bei Uneinigkeit entscheidet die Expertin oder der Experte.
-
-§ 10
-
-Leistungsbeurteilung
-Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden
-halben Noten auszudrücken:
-1
-
-Note
-
-Bedeutung
-
-6
-5
-4
-3
-2
-1
-
-sehr gut
-gut
-genügend
-ungenügend
-schwach
-sehr schwach
-
-4
-
-Nr. 444
-
-§ 11
-
-Verhaltensbeurteilung
-Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden je mit den Prädikaten «übertroffen», «erreicht», «teilweise erreicht» und «nicht erreicht» beurteilt. Im
-Arbeitsverhalten werden die Kompetenzen «eigenverantwortlich arbeiten», «eigene Fähigkeiten einschätzen» und «Methoden und Arbeitswerkzeuge effektiv einsetzen» beurteilt. Im Verhalten in der Gemeinschaft werden die Kompetenzen «aktiv mit anderen zusammenarbeiten», «konstruktiv mit Kritik umgehen» und «respektvoll mit anderen umgehen» beurteilt. *
-1
-
-Note
-
-Bedeutung
-
-I*
-…
-II *
-…
-III *
-…
-2
-Nicht beurteilt werden das Arbeitsverhalten und das Verhalten in der Gemeinschaft bei
-Lernenden in Berufsmaturitätsangeboten, welche nach Abschluss der beruflichen
-Grundbildung absolviert werden. *
-
-2 Aufnahmevoraussetzungen und -verfahren
-§ 12
-
-Aufnahme in ein schulisch organisiertes Angebot *
-Die Aufnahme in ein schulisch organisiertes Angebot setzt ein bestandenes Aufnahmeverfahren voraus. *
-1
-
-1bis
-
-Voraussetzung für die definitive Aufnahme in das erste Semester ist, unter Vorbehalt
-der Absätze 2bis–4bis, *
-a. * das Erzielen der Zeugnisnoten gemäss § 12b im zweiten Semester der 2. Klasse
-und im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
-b. * das Erzielen der Zeugnisnoten gemäss § 12b im zweiten Semester der 2. Klasse
-und im ersten Semester der 3. Klasse eines Langzeitgymnasiums,
-bbis. * das Erzielen der Zeugnisnoten gemäss § 12b im letzten Semester einer öffentlichen Sekundarschule vor Eintritt in ein Kurzzeitgymnasium und im ersten Semester der 1. Klasse eines Kurzzeitgymnasiums oder
-c. * das Bestehen der Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik und das Erzielen der Zeugnisnoten gemäss § 12b im ersten
-Semester der 3. Klasse einer öffentlichen Sekundarschule oder eines Langzeitgymnasiums oder in der 1. Klasse eines Kurzzeitgymnasiums.
-
-Nr. 444
-
-5
-
-1ter
-
-Die Aufnahme erfolgt provisorisch, wenn in den Fällen nach Absatz 1bisa–bbis die
-Zeugnisnoten jeweils nur im ersten von beiden Semestern erreicht werden oder im Fall
-nach Absatz 1bisc nach dem Bestehen der Aufnahmeprüfung die Zeugnisnoten im folgenden Semester nicht erreicht werden. Provisorisch aufgenommene Lernende müssen am
-Ende des ersten Semesters die Voraussetzungen von § 15 Absatz 1 erfüllen. Ansonsten
-werden sie vom Angebot ausgeschlossen. *
-2
-
-Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Inhalt des Lehrplans
-der öffentlichen Sekundarschule bis und mit dem letzten Semester vor der Aufnahmeprüfung. *
-2bis
-
-Aufgenommen wird nur, wer zu Beginn des ersten Schuljahres das 18. Altersjahr
-noch nicht vollendet hat. Die Schulleitung kann Ausnahmen bewilligen. *
-3
-
-Die Aufnahme in die Fachklasse Grafik setzt zudem ein bestandenes gestalterisches
-Aufnahmeverfahren voraus. Die Aufnahme ist provisorisch. Die definitive Aufnahme
-hängt vom Bestehen einer Eignungsabklärung ab, welche gegen Ende des zweiten Semesters des ersten Schuljahres durchgeführt wird. Bei Nichtbestehen der Eignungsabklärung erfolgt der Ausschluss vom Angebot. Über Ausnahmen entscheidet die Schulleitung. *
-4
-
-Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer
-Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Zusätzlich ist der
-Nachweis über einen Praktikumsplatz für das dritte Ausbildungsjahr erforderlich. *
-4bis
-
-Die Aufnahme in die Informatikmittelschule setzt ein bestandenes Aufnahmeverfahren sowie den Nachweis über praktische Erfahrung in einem Informatikbetrieb oder über
-eine gleichwertige Vorbildung voraus. *
-5
-
-Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entscheidet
-über ausserordentliche Aufnahmen. Sie entscheidet auch über die erste Promotion nach
-einer probeweisen Aufnahme. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
-6
-
-…*
-
-§ 12a *
-
-Aufnahme in ein lehrbegleitendes Angebot
-Die Aufnahme in ein lehrbegleitendes Angebot setzt ein bestandenes Aufnahmeverfahren voraus.
-1
-
-2
-
-Voraussetzung für die Aufnahme ist,
-a.
-das Erzielen der Zeugnisnoten gemäss § 12b im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule im laufenden oder im vorangegangenen Schuljahr,
-b.
-das Erzielen der Zeugnisnoten gemäss § 12b im ersten Semester der 3. Klasse eines Langzeitgymnasiums,
-c.
-das Erzielen der Zeugnisnoten gemäss § 12b im ersten Semester der 1. Klasse eines Kurzzeitgymnasiums oder
-
-6
-
-Nr. 444
-
-d.
-
-das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
-3
-Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Inhalt des Lehrplans
-der öffentlichen Sekundarschule bis und mit dem letzten Semester vor der Aufnahmeprüfung.
-4
-
-Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem eine bestandene gestalterische Eignungsprüfung voraus.
-5
-
-Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entscheidet
-über ausserordentliche Aufnahmen. Sie entscheidet auch über die erste Promotion nach
-einer probeweisen Aufnahme. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
-6
-
-Die Aufnahme in das lehrbegleitende Angebot mit vorgezogenem Berufsmaturitätsunterricht setzt das Erzielen der Zeugnisnoten für den Übertritt in ein Kurzzeitgymnasium
-im ersten Semester der 2. Klasse einer öffentlichen Sekundarschule im laufenden Schuljahr voraus.
-
-§ 12b * Zeugnisnoten für die Aufnahme in schulisch organisierte und lehrbegleitende Angebote
-Im getrennt geführten Sekundarschulmodell sind für die Aufnahme mindestens drei
-Zeugnisnoten von mindestens 4,5 und maximal eine Zeugnisnote von mindestens 4 in
-den Niveaufächern im Niveau A Voraussetzung.
-1
-
-2
-
-Im kooperativen und im integriert geführten Sekundarschulmodell sind für die Aufnahme eine Zeugnisnote von mindestens 4,5 in mindestens drei Niveaufächern des Niveaus
-A und eine Zeugnisnote von mindestens 4,5 in einem Niveaufach im Niveau B Voraussetzung.
-3
-
-In allen Sekundarschulmodellen ist für die Aufnahme die Zeugnisnote von mindestens
-4,5 im Anforderungsniveau A/B im Fach Natur und Technik Voraussetzung.
-4
-
-Im Langzeit- und im Kurzzeitgymnasium ist in den Fächern Deutsch, Französisch,
-Englisch und Mathematik eine Zeugnisnote von mindestens 4,5 Voraussetzung.
-
-§ 13
-
-Aufnahme in Angebote nach Abschluss der beruflichen Grundbildung
-Die Aufnahme in ein Angebot nach Abschluss der beruflichen Grundbildung setzt ein
-bestandenes Aufnahmeverfahren voraus. *
-1
-
-1bis
-
-Voraussetzung für die Aufnahme ist, unter Vorbehalt der Absätze 2 und 3, *
-das Erlangen eines eidgenössischen Fähigkeitszeugnisses (EFZ) im letzten Kalenderjahr vor dem Eintritt mit einer Gesamtnote von mindestens 5,0,
-b.
-sofern im Zeitpunkt des Aufnahmeentscheids das EFZ noch nicht vorliegt, das Erzielen einer Zulassungsnote von 5,0, die sich analog zum Qualifikationsverfahren
-aus den Noten der beruflichen Grundbildung bis zum Ende des ersten Semesters
-des letzten Schuljahres errechnet, oder
-a.
-
-Nr. 444
-c.
-
-7
-
-das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
-2
-Für die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen
-legt die Dienststelle Berufs- und Weiterbildung die Voraussetzungen für die prüfungsfreie Aufnahme fest. Ist eine Aufnahmeprüfung zu absolvieren, setzt sich diese aus
-den Fächern Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen sowie Wirtschaft und Recht zusammen. *
-3
-
-Die Aufnahme in ein Angebot mit der Ausrichtung Gestaltung und Kunst setzt zudem
-eine bestandene gestalterische Eignungsprüfung voraus. *
-4
-
-Die ausserordentliche Aufnahme ist probeweise möglich. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
-
-§ 13a *
-
-Beschränkte Platzzahl
-Bei beschränkter Platzzahl eines Angebots sind für die Aufnahme folgende Kriterien
-massgebend:
-a.
-Wohnort im Kanton Luzern oder in einem Vereinbarungskanton,
-b.
-Rangierung in der Aufnahmeprüfung.
-2
-…*
-1
-
-3 Zeugnis und Promotion
-§ 14
-
-Zeugnis
-Am Ende jedes Semesters wird ein Zeugnis ausgestellt, in dem die Beurteilung der
-Leistung für jedes unterrichtete Fach eingetragen ist.
-1
-
-2
-
-Die Fachnoten, die sich aus dem Mittelwert mehrerer bewerteter Leistungen ergeben,
-werden auf halbe oder ganze Noten gerundet.
-3
-
-Der Durchschnitt aller Fachnoten wird auf eine Dezimalstelle gerundet.
-
-§ 15
-
-Promotion im Allgemeinen
-Die Promotion in das nächste Semester erfolgt definitiv, wenn im Semesterzeugnis
-a.
-der Durchschnitt der Noten in den Promotionsfächern mindestens 4 beträgt,
-b.
-die Differenz der ungenügenden Noten in den Promotionsfächern zur Note 4 gesamthaft den Wert 2 nicht übersteigt und
-c.
-nicht mehr als zwei Noten in den Promotionsfächern ungenügend sind.
-1
-
-8
-
-Nr. 444
-
-1bis
-
-Die Promotionsfächer richten sich nach Artikel 17 Absatz 3 der Verordnung über die
-eidgenössische Berufsmaturität (BMV) vom 24. Juni 20092. In schulisch organisierten
-Angeboten kann die Dienststelle Berufs- und Weiterbildung auf Antrag der Schulleitung
-weitere Fächer als Promotionsfächer bestimmen. *
-2
-
-…*
-
-3
-
-Wer ein schulisch organisiertes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach
-die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal ein Unterrichtsjahr wiederholen oder wird vom Berufsmaturitätsangebot ausgeschlossen. Die
-Wiederholung des ersten Schuljahres ist in der Regel nicht möglich. Über Ausnahmen
-und den Umfang der Wiederholung entscheidet die Schulleitung. *
-3bis
-
-Wer ein lehrbegleitendes Angebot besucht und die Voraussetzungen für die definitive
-Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach die
-Voraussetzungen für die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen. *
-4
-
-Wer in allen übrigen Fällen die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen.
-
-§ 16
-
-Promotion an Wirtschaftsmittelschulen
-Die Promotion in das nächste Semester erfolgt definitiv, wenn im Semesterzeugnis die
-Promotionsbedingungen gemäss Artikel 17 Absätze 3 und 4 BMV3 erfüllt sind und bezüglich aller Promotionsfächer gemäss § 15 Absatz 1bis *
-a. * der Durchschnitt der Noten mindestens 4 beträgt,
-b. * die Differenz der ungenügenden Noten zur Note 4 gesamthaft den Wert 2,5 nicht
-übersteigt und
-c. * nicht mehr als drei Noten ungenügend sind.
-2
-…*
-1
-
-§ 17
-
-Promotion in der Fachklasse Grafik
-Lernende der Fachklasse Grafik werden am Ende des Semesters definitiv promoviert,
-wenn die Voraussetzungen von § 15 Absatz 1 erfüllt sind und der Durchschnitt der
-Fachnoten im Fachbereich Gestaltung mindestens 4 beträgt. *
-1
-
-2
-
-2
-3
-
-Im Übrigen gilt § 15.
-
-SR 412.103.1
-SR 412.103.1
-
-Nr. 444
-
-9
-
-§ 17a *
-
-Promotion an der Informatikmittelschule
-Lernende der Informatikmittelschule werden am Ende des Semesters definitiv promoviert, wenn die Voraussetzungen von § 15 Absatz 1 erfüllt sind und der Durchschnitt der
-Fachnoten in den Fächern des Qualifikationsbereiches Informatikkompetenzen mindestens 4 beträgt.
-1
-
-2
-
-Im Übrigen gilt § 15.
-
-4 Berufsmaturitätsprüfung
-§ 18
-
-Zulassung zur Berufsmaturitätsprüfung
-Zur Berufsmaturitätsprüfung wird zugelassen, wer ein Berufsmaturitätsangebot im
-Kanton Luzern besucht.
-1
-
-2
-
-Im Weiteren muss die Kandidatin oder der Kandidat über einen anerkannten Berufsabschluss verfügen oder spätestens im Jahr der Berufsmaturitätsabschlussprüfung
-zum Qualifikationsverfahren zugelassen sein. *
-3
-
-Die Prüfung wird in der Regel am Ort jenes Berufsmaturitätsangebotes abgelegt, an
-dem der Unterricht zuletzt besucht wurde. *
-
-§ 18a *
-
-Verhinderung
-Wer eine Abschlussprüfung aus wichtigen Gründen nicht antreten oder zu Ende führen
-kann, hat die Schulleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis
-beizubringen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfungen
-anordnen.
-1
-
-2
-
-Bleibt jemand unentschuldigt einer Prüfung fern, gilt diese als abgelegt und wird mit
-der Note 1 bewertet.
-
-§ 19
-
-Wiederholung
-Wer nicht bestanden hat, kann den Berufsmaturitätsabschluss einmal wiederholen. Dabei werden nur jene Fächer geprüft, in denen beim ersten Versuch eine ungenügende
-Fachnote erreicht wurde. Die Wiederholung findet in der Regel frühestens nach einem
-Jahr statt.
-1
-
-2
-
-In schulisch organisierten Angeboten entscheidet die Schulleitung nach den Vorgaben
-der Dienststelle Berufs- und Weiterbildung über den Zeitpunkt der Wiederholung. Diese
-Vorgaben können vorsehen, dass das Praktikum nicht vor der Wiederholung der schulischen Abschlussprüfungen absolviert werden kann und dass in bestimmten Fällen sämtliche Fächer beziehungsweise Module wiederholt werden müssen. *
-
-10
-
-Nr. 444
-
-§ 20
-
-Unredlichkeiten
-Bei Unredlichkeiten im Zusammenhang mit der Berufsmaturitätsprüfung, insbesondere
-durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, kann die Prüfung von der
-Schulleitung als nicht bestanden erklärt werden.
-1
-
-2
-
-…*
-
-3
-
-In besonders schweren Fällen kann die Schulleitung den Ausschluss für die gesamte
-Prüfung verfügen.
-4
-
-…*
-
-5
-
-Liegt der begründete Verdacht eines Prüfungsbetruges vor, stellt die Schulleitung dem
-Kandidaten oder der Kandidatin im betreffenden Fach neue Prüfungsaufgaben.
-
-§ 21 *
-
-…
-
-5 Schlussbestimmungen
-§ 22
-
-Rechtsmittel
-Gegen Entscheide über die Ergebnisse der Berufsmaturitätsprüfung kann innert 20 Tagen bei der Schulleitung Einsprache erhoben werden.
-1
-
-2
-
-Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung vom
-12. September 20054 schriftlich und begründet Beschwerde geführt werden.
-3
-
-Die Beschwerdefrist beträgt 20 Tage.
-
-§ 22a *
-
-Übergangsbestimmung der Änderung vom 12. November 2019
-Für Lernende der Informatikmittelschule, welche die Ausbildung vor dem 1. August
-2020 begonnen haben, gilt § 12 Absatz 4bis in der Fassung vom 1. August 2018.
-1
-
-§ 23
-
-Aufhebung eines Erlasses
-
-Das Reglement über die Berufsmaturität im Kanton Luzern vom 13. Juni 20065 wird
-aufgehoben.
-1
-
-4
-5
-
-SRL Nr. 430
-G 2006 143 (SRL Nr. 444)
-
-Nr. 444
-
-§ 24
-
-11
-Änderung von Erlassen
-
-Folgende Erlasse werden gemäss Anhang6 geändert:
-a.
-Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den
-Fachmittelschulen des Kantons Luzern vom 14. Dezember 20047,
-b.
-Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom 6. Juni 20068.
-1
-
-§ 25
-1
-
-6
-
-7
-8
-
-Inkrafttreten
-Das Reglement tritt am 1. August 2013 in Kraft. Es ist zu veröffentlichen.
-
-Die Erlassänderungen, die der Regierungsrat am 2. Juli 2013 zusammen mit dem Reglement über
-die Berufsmaturität beschlossen hat, bilden gemäss § 24 einen Bestandteil dieses Reglements. Sie
-wurden in einem Anhang wiedergegeben, der am 13. Juli 2013 in der Gesetzessammlung veröffentlicht wurde (G 2013 303). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs
-mit den Erlassänderungen verzichtet.
-SRL Nr. 438
-SRL Nr. 432
-
-12
-
-Nr. 444
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-§ 2 Abs. 3
-§ 2 Abs. 3
-§3
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 3 Abs. 3
-§4
-§5
-§ 7 Abs. 1
-§ 7 Abs. 2
-§ 8 Abs. 1
-§ 8 Abs. 2
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 11 Abs. 1
-§ 11 Abs. 1, Tabelle, "I"
-§ 11 Abs. 1, Tabelle, "II"
-§ 11 Abs. 1, Tabelle, "III"
-§ 11 Abs. 2
-§ 12
-§ 12 Abs. 1
-§ 12 Abs. 1bis
-§ 12 Abs. 1bis
-§ 12 Abs. 1bis, a.
-§ 12 Abs. 1bis, a.
-§ 12 Abs. 1bis, b.
-§ 12 Abs. 1bis, b.
-§ 12 Abs. 1bis, bbis.
-§ 12 Abs. 1bis, bbis.
-§ 12 Abs. 1bis, c.
-§ 12 Abs. 1ter
-§ 12 Abs. 2
-§ 12 Abs. 2bis
-§ 12 Abs. 2bis
-§ 12 Abs. 3
-§ 12 Abs. 3
-§ 12 Abs. 3
-§ 12 Abs. 4
-§ 12 Abs. 4
-§ 12 Abs. 4bis
-§ 12 Abs. 4bis
-§ 12 Abs. 4bis
-§ 12 Abs. 6
-§ 12 Abs. 6
-§ 12a
-§ 12b
-§ 13 Abs. 1
-§ 13 Abs. 1bis
-§ 13 Abs. 2
-§ 13 Abs. 2
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 13a
-§ 13a Abs. 2
-§ 15 Abs. 1bis
-§ 15 Abs. 2
-§ 15 Abs. 3
-§ 15 Abs. 3
-§ 15 Abs. 3
-
-Beschlussdatum
-02.07.2013
-14.02.2017
-25.08.2020
-05.06.2018
-05.06.2018
-05.06.2018
-05.06.2018
-10.11.2015
-14.02.2017
-14.02.2017
-14.02.2017
-12.11.2019
-12.11.2019
-18.11.2025
-12.11.2019
-13.06.2023
-13.06.2023
-13.06.2023
-13.06.2023
-14.02.2017
-19.09.2023
-19.09.2023
-12.11.2019
-19.09.2023
-13.06.2023
-19.09.2023
-13.06.2023
-19.09.2023
-13.06.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-12.11.2019
-19.09.2023
-10.11.2015
-14.02.2017
-19.09.2023
-14.02.2017
-19.09.2023
-14.02.2017
-12.11.2019
-19.09.2023
-25.08.2020
-19.09.2023
-19.09.2023
-19.09.2023
-05.07.2022
-05.07.2022
-14.02.2017
-12.11.2019
-05.07.2022
-05.07.2022
-06.01.2015
-27.06.2017
-14.02.2017
-10.11.2015
-10.11.2015
-14.02.2017
-19.09.2023
-
-Inkrafttreten
-01.08.2013
-01.08.2017
-01.01.2021
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.01.2016
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2020
-01.01.2020
-01.01.2026
-01.01.2020
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2017
-01.08.2024
-01.08.2024
-01.01.2020
-01.08.2024
-01.08.2023
-01.08.2024
-01.08.2023
-01.08.2024
-01.08.2023
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.01.2020
-01.08.2024
-01.01.2016
-01.08.2017
-01.08.2024
-01.08.2017
-01.08.2024
-01.03.2017
-01.01.2020
-01.08.2024
-01.01.2021
-01.08.2024
-01.08.2024
-01.08.2024
-01.09.2022
-01.09.2022
-01.08.2017
-01.01.2020
-01.09.2022
-01.09.2022
-01.02.2015
-01.08.2017
-01.08.2017
-01.01.2016
-01.01.2016
-01.08.2017
-01.08.2024
-
-Änderung
-Erstfassung
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-
-Fundstelle G
-G 2013 296
-G 2017-041
-G 2020-070
-G 2018-037
-G 2018-037
-G 2018-037
-G 2018-037
-G 2015 315
-G 2017-041
-G 2017-041
-G 2017-041
-G 2019-050
-G 2019-050
-G 2025-084
-G 2019-050
-G 2023-058
-G 2023-058
-G 2023-058
-G 2023-058
-G 2017-041
-G 2023-081
-G 2023-081
-G 2019-050
-G 2023-081
-G 2023-059
-G 2023-081
-G 2023-059
-G 2023-081
-G 2023-059
-G 2023-081
-G 2023-081
-G 2023-081
-G 2023-081
-G 2019-050
-G 2023-081
-G 2015 315
-G 2017-041
-G 2023-081
-G 2017-041
-G 2023-081
-G 2017-041
-G 2019-050
-G 2023-081
-G 2020-070
-G 2023-081
-G 2023-081
-G 2023-081
-G 2022-038
-G 2022-038
-G 2017-041
-G 2019-050
-G 2022-038
-G 2022-038
-G 2015 22
-G 2017-072
-G 2017-041
-G 2015 315
-G 2015 315
-G 2017-041
-G 2023-081
-
-Nr. 444
-Element
-§ 15 Abs. 3bis
-§ 16 Abs. 1
-§ 16 Abs. 1, a.
-§ 16 Abs. 1, b.
-§ 16 Abs. 1, c.
-§ 16 Abs. 2
-§ 17 Abs. 1
-§ 17a
-§ 18 Abs. 2
-§ 18 Abs. 3
-§ 18a
-§ 19 Abs. 2
-§ 20 Abs. 2
-§ 20 Abs. 4
-§ 21
-§ 22a
-
-13
-Beschlussdatum
-10.11.2015
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-19.09.2023
-14.02.2017
-14.02.2017
-14.02.2017
-12.11.2019
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-12.11.2019
-
-Inkrafttreten
-01.01.2016
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2024
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2020
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2020
-
-Änderung
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-
-Fundstelle G
-G 2015 315
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2023-081
-G 2017-041
-G 2017-041
-G 2017-041
-G 2019-050
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2019-050
-
-14
-
-Nr. 444
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-02.07.2013
-06.01.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-14.02.2017
-27.06.2017
-05.06.2018
-05.06.2018
-05.06.2018
-05.06.2018
-12.11.2019
-12.11.2019
-12.11.2019
-12.11.2019
-12.11.2019
-12.11.2019
-12.11.2019
-12.11.2019
-12.11.2019
-25.08.2020
-25.08.2020
-05.07.2022
-05.07.2022
-05.07.2022
-05.07.2022
-13.06.2023
-13.06.2023
-13.06.2023
-13.06.2023
-13.06.2023
-13.06.2023
-13.06.2023
-19.09.2023
-19.09.2023
-19.09.2023
-
-Inkrafttreten
-01.08.2013
-01.02.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.03.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2021
-01.01.2021
-01.09.2022
-01.09.2022
-01.09.2022
-01.09.2022
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2024
-01.08.2024
-01.08.2024
-
-Element
-Erlass
-§ 13a
-§4
-§ 12 Abs. 3
-§ 15 Abs. 2
-§ 15 Abs. 3
-§ 15 Abs. 3bis
-§ 2 Abs. 3
-§5
-§ 7 Abs. 1
-§ 7 Abs. 2
-§ 11 Abs. 2
-§ 12 Abs. 3
-§ 12 Abs. 4
-§ 12 Abs. 4bis
-§ 13 Abs. 2
-§ 15 Abs. 1bis
-§ 15 Abs. 3
-§ 16 Abs. 1
-§ 16 Abs. 1, a.
-§ 16 Abs. 1, b.
-§ 16 Abs. 1, c.
-§ 17 Abs. 1
-§ 17a
-§ 18 Abs. 2
-§ 18a
-§ 19 Abs. 2
-§ 20 Abs. 2
-§ 20 Abs. 4
-§ 21
-§ 13a Abs. 2
-§3
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 3 Abs. 3
-§ 8 Abs. 1
-§ 8 Abs. 2
-§ 9 Abs. 2
-§ 12 Abs. 1bis
-§ 12 Abs. 2bis
-§ 12 Abs. 4bis
-§ 13 Abs. 2
-§ 18 Abs. 3
-§ 22a
-§ 2 Abs. 3
-§ 12 Abs. 6
-§ 13 Abs. 1
-§ 13 Abs. 1bis
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 11 Abs. 1
-§ 11 Abs. 1, Tabelle, "I"
-§ 11 Abs. 1, Tabelle, "II"
-§ 11 Abs. 1, Tabelle, "III"
-§ 12 Abs. 1bis, a.
-§ 12 Abs. 1bis, b.
-§ 12 Abs. 1bis, bbis.
-§ 12
-§ 12 Abs. 1
-§ 12 Abs. 1bis
-
-Änderung
-Erstfassung
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-
-Fundstelle G
-G 2013 296
-G 2015 22
-G 2015 315
-G 2015 315
-G 2015 315
-G 2015 315
-G 2015 315
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-041
-G 2017-072
-G 2018-037
-G 2018-037
-G 2018-037
-G 2018-037
-G 2019-050
-G 2019-050
-G 2019-050
-G 2019-050
-G 2019-050
-G 2019-050
-G 2019-050
-G 2019-050
-G 2019-050
-G 2020-070
-G 2020-070
-G 2022-038
-G 2022-038
-G 2022-038
-G 2022-038
-G 2023-058
-G 2023-058
-G 2023-058
-G 2023-058
-G 2023-059
-G 2023-059
-G 2023-059
-G 2023-081
-G 2023-081
-G 2023-081
-
-Nr. 444
-Beschlussdatum
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-19.09.2023
-18.11.2025
-
-15
-Inkrafttreten
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.01.2026
-
-Element
-§ 12 Abs. 1bis, a.
-§ 12 Abs. 1bis, b.
-§ 12 Abs. 1bis, bbis.
-§ 12 Abs. 1bis, c.
-§ 12 Abs. 1ter
-§ 12 Abs. 2
-§ 12 Abs. 2bis
-§ 12 Abs. 3
-§ 12 Abs. 4
-§ 12 Abs. 4bis
-§ 12 Abs. 6
-§ 12a
-§ 12b
-§ 15 Abs. 3
-§ 16 Abs. 2
-§ 9 Abs. 1
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-
-Fundstelle G
-G 2023-081
-G 2023-081
-G 2023-081
-G 2023-081
-G 2023-081
-G 2023-081
-G 2023-081
-G 2023-081
-G 2023-081
-G 2023-081
-G 2023-081
-G 2023-081
-G 2023-081
-G 2023-081
-G 2023-081
-G 2025-084
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 02.07.2013 | 01.08.2013 | Erstfassung | G 2013 296 |
+| § 1a | 02.04.2026 | 01.08.2026 | eingefügt | G 2026-021 |
+| § 2 Abs. 2 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 2 Abs. 3 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 2 Abs. 3 | 25.08.2020 | 01.01.2021 | geändert | G 2020-070 |
+| § 3 | 05.06.2018 | 01.08.2018 | Titel geändert | G 2018-037 |
+| § 3 | 02.04.2026 | 01.08.2026 | Titel geändert | G 2026-021 |
+| § 3 Abs. 1 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
+| § 3 Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 3 Abs. 2 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
+| § 3 Abs. 3 | 05.06.2018 | 01.08.2018 | eingefügt | G 2018-037 |
+| § 3 Abs. 3 | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 4 | 10.11.2015 | 01.01.2016 | aufgehoben | G 2015 315 |
+| § 5 | 14.02.2017 | 01.08.2017 | aufgehoben | G 2017-041 |
+| § 6 Abs. 2 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 7 Abs. 1 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 7 Abs. 2 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 8 Abs. 1 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
+| § 8 Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 8 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
+| § 8 Abs. 2 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 9 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
+| § 9 Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 9 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
+| § 9 Abs. 2 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 9 Abs. 3 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 11 Abs. 1 | 13.06.2023 | 01.08.2023 | geändert | G 2023-058 |
+| § 11 Abs. 1, Tabelle, "I" | 13.06.2023 | 01.08.2023 | aufgehoben | G 2023-058 |
+| § 11 Abs. 1, Tabelle, "II" | 13.06.2023 | 01.08.2023 | aufgehoben | G 2023-058 |
+| § 11 Abs. 1, Tabelle, "III" | 13.06.2023 | 01.08.2023 | aufgehoben | G 2023-058 |
+| § 11 Abs. 2 | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
+| § 12 | 19.09.2023 | 01.08.2024 | Titel geändert | G 2023-081 |
+| § 12 Abs. 1 | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
+| § 12 Abs. 1<sup>bis</sup> | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-050 |
+| § 12 Abs. 1<sup>bis</sup> | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
+| § 12 Abs. 1<sup>bis</sup>, a. | 13.06.2023 | 01.08.2023 | geändert | G 2023-059 |
+| § 12 Abs. 1<sup>bis</sup>, a. | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
+| § 12 Abs. 1<sup>bis</sup>, b. | 13.06.2023 | 01.08.2023 | geändert | G 2023-059 |
+| § 12 Abs. 1<sup>bis</sup>, b. | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
+| § 12 Abs. 1<sup>bis</sup>, b<sup>bis</sup>. | 13.06.2023 | 01.08.2023 | eingefügt | G 2023-059 |
+| § 12 Abs. 1<sup>bis</sup>, b<sup>bis</sup>. | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
+| § 12 Abs. 1<sup>bis</sup>, c. | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
+| § 12 Abs. 1<sup>ter</sup> | 19.09.2023 | 01.08.2024 | eingefügt | G 2023-081 |
+| § 12 Abs. 2 | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
+| § 12 Abs. 2<sup>bis</sup> | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-050 |
+| § 12 Abs. 2<sup>bis</sup> | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
+| § 12 Abs. 3 | 10.11.2015 | 01.01.2016 | geändert | G 2015 315 |
+| § 12 Abs. 3 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 12 Abs. 3 | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
+| § 12 Abs. 4 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 12 Abs. 4 | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
+| § 12 Abs. 4<sup>bis</sup> | 14.02.2017 | 01.03.2017 | eingefügt | G 2017-041 |
+| § 12 Abs. 4<sup>bis</sup> | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
+| § 12 Abs. 4<sup>bis</sup> | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
+| § 12 Abs. 4<sup>bis</sup> | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 12 Abs. 6 | 25.08.2020 | 01.01.2021 | eingefügt | G 2020-070 |
+| § 12 Abs. 6 | 19.09.2023 | 01.08.2024 | aufgehoben | G 2023-081 |
+| § 12a | 19.09.2023 | 01.08.2024 | eingefügt | G 2023-081 |
+| § 12a Abs. 4 | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 12b | 19.09.2023 | 01.08.2024 | eingefügt | G 2023-081 |
+| § 12b Abs. 2 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 12b Abs. 4 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 13 Abs. 1 | 05.07.2022 | 01.09.2022 | geändert | G 2022-038 |
+| § 13 Abs. 1<sup>bis</sup> | 05.07.2022 | 01.09.2022 | eingefügt | G 2022-038 |
+| § 13 Abs. 1<sup>bis</sup>, c. | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 13 Abs. 2 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 13 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
+| § 13 Abs. 2 | 05.07.2022 | 01.09.2022 | geändert | G 2022-038 |
+| § 13 Abs. 2 | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 13 Abs. 3 | 05.07.2022 | 01.09.2022 | geändert | G 2022-038 |
+| § 13a | 06.01.2015 | 01.02.2015 | eingefügt | G 2015 22 |
+| § 13a Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 13a Abs. 1, a. | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 13a Abs. 1, b. | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 13a Abs. 1, c. | 02.04.2026 | 01.08.2026 | eingefügt | G 2026-021 |
+| § 13a Abs. 1, d. | 02.04.2026 | 01.08.2026 | eingefügt | G 2026-021 |
+| § 13a Abs. 1<sup>bis</sup> | 02.04.2026 | 01.08.2026 | eingefügt | G 2026-021 |
+| § 13a Abs. 2 | 27.06.2017 | 01.08.2017 | aufgehoben | G 2017-072 |
+| Titel 3 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 14 | 02.04.2026 | 01.08.2026 | Titel geändert | G 2026-021 |
+| § 14 Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 14 Abs. 2 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 14 Abs. 3 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 15 Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 15 Abs. 1, a. | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 15 Abs. 1, b. | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 15 Abs. 1, c. | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 15 Abs. 1<sup>bis</sup> | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
+| § 15 Abs. 1<sup>bis</sup> | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 15 Abs. 2 | 10.11.2015 | 01.01.2016 | aufgehoben | G 2015 315 |
+| § 15 Abs. 3 | 10.11.2015 | 01.01.2016 | geändert | G 2015 315 |
+| § 15 Abs. 3 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 15 Abs. 3 | 19.09.2023 | 01.08.2024 | geändert | G 2023-081 |
+| § 15 Abs. 3 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 15 Abs. 3<sup>bis</sup> | 10.11.2015 | 01.01.2016 | eingefügt | G 2015 315 |
+| § 15 Abs. 3<sup>bis</sup> | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 15 Abs. 4 | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 16 Abs. 1 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 16 Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 16 Abs. 1, a. | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 16 Abs. 1, a. | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 16 Abs. 1, b. | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 16 Abs. 1, b. | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 16 Abs. 1, c. | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 16 Abs. 1, c. | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 16 Abs. 2 | 19.09.2023 | 01.08.2024 | aufgehoben | G 2023-081 |
+| § 17 Abs. 1 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 17 Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 17 Abs. 2 | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 17a | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
+| § 17a Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 17a Abs. 2 | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 17b | 02.04.2026 | 01.08.2026 | eingefügt | G 2026-021 |
+| § 18 | 02.04.2026 | 01.08.2026 | Titel geändert | G 2026-021 |
+| § 18 Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 18 Abs. 2 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 18 Abs. 2 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 18 Abs. 2<sup>bis</sup> | 02.04.2026 | 01.08.2026 | eingefügt | G 2026-021 |
+| § 18 Abs. 3 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
+| § 18 Abs. 3 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 18a | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
+| § 18a Abs. 2 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 19 Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 19 Abs. 2 | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
+| § 19 Abs. 2 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 20 Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 20 Abs. 2 | 14.02.2017 | 01.08.2017 | aufgehoben | G 2017-041 |
+| § 20 Abs. 3 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 20 Abs. 4 | 14.02.2017 | 01.08.2017 | aufgehoben | G 2017-041 |
+| § 21 | 14.02.2017 | 01.08.2017 | aufgehoben | G 2017-041 |
+| § 22a | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-050 |
+| § 22a | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 22b | 02.04.2026 | 01.08.2026 | eingefügt | G 2026-021 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 02.07.2013 | 01.08.2013 | Erlass | Erstfassung | G 2013 296 |
+| 06.01.2015 | 01.02.2015 | § 13a | eingefügt | G 2015 22 |
+| 10.11.2015 | 01.01.2016 | § 4 | aufgehoben | G 2015 315 |
+| 10.11.2015 | 01.01.2016 | § 12 Abs. 3 | geändert | G 2015 315 |
+| 10.11.2015 | 01.01.2016 | § 15 Abs. 2 | aufgehoben | G 2015 315 |
+| 10.11.2015 | 01.01.2016 | § 15 Abs. 3 | geändert | G 2015 315 |
+| 10.11.2015 | 01.01.2016 | § 15 Abs. 3<sup>bis</sup> | eingefügt | G 2015 315 |
+| 14.02.2017 | 01.08.2017 | § 2 Abs. 3 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 5 | aufgehoben | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 7 Abs. 1 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 7 Abs. 2 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 11 Abs. 2 | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 12 Abs. 3 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 12 Abs. 4 | geändert | G 2017-041 |
+| 14.02.2017 | 01.03.2017 | § 12 Abs. 4<sup>bis</sup> | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 13 Abs. 2 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 15 Abs. 1<sup>bis</sup> | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 15 Abs. 3 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 16 Abs. 1 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 16 Abs. 1, a. | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 16 Abs. 1, b. | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 16 Abs. 1, c. | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 17 Abs. 1 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 17a | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 18 Abs. 2 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 18a | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 19 Abs. 2 | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 20 Abs. 2 | aufgehoben | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 20 Abs. 4 | aufgehoben | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 21 | aufgehoben | G 2017-041 |
+| 27.06.2017 | 01.08.2017 | § 13a Abs. 2 | aufgehoben | G 2017-072 |
+| 05.06.2018 | 01.08.2018 | § 3 | Titel geändert | G 2018-037 |
+| 05.06.2018 | 01.08.2018 | § 3 Abs. 1 | geändert | G 2018-037 |
+| 05.06.2018 | 01.08.2018 | § 3 Abs. 2 | geändert | G 2018-037 |
+| 05.06.2018 | 01.08.2018 | § 3 Abs. 3 | eingefügt | G 2018-037 |
+| 12.11.2019 | 01.01.2020 | § 8 Abs. 1 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 8 Abs. 2 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 9 Abs. 2 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 12 Abs. 1<sup>bis</sup> | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 12 Abs. 2<sup>bis</sup> | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 12 Abs. 4<sup>bis</sup> | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 13 Abs. 2 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 18 Abs. 3 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 22a | eingefügt | G 2019-050 |
+| 25.08.2020 | 01.01.2021 | § 2 Abs. 3 | geändert | G 2020-070 |
+| 25.08.2020 | 01.01.2021 | § 12 Abs. 6 | eingefügt | G 2020-070 |
+| 05.07.2022 | 01.09.2022 | § 13 Abs. 1 | geändert | G 2022-038 |
+| 05.07.2022 | 01.09.2022 | § 13 Abs. 1<sup>bis</sup> | eingefügt | G 2022-038 |
+| 05.07.2022 | 01.09.2022 | § 13 Abs. 2 | geändert | G 2022-038 |
+| 05.07.2022 | 01.09.2022 | § 13 Abs. 3 | geändert | G 2022-038 |
+| 13.06.2023 | 01.08.2023 | § 11 Abs. 1 | geändert | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 11 Abs. 1, Tabelle, "I" | aufgehoben | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 11 Abs. 1, Tabelle, "II" | aufgehoben | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 11 Abs. 1, Tabelle, "III" | aufgehoben | G 2023-058 |
+| 13.06.2023 | 01.08.2023 | § 12 Abs. 1<sup>bis</sup>, a. | geändert | G 2023-059 |
+| 13.06.2023 | 01.08.2023 | § 12 Abs. 1<sup>bis</sup>, b. | geändert | G 2023-059 |
+| 13.06.2023 | 01.08.2023 | § 12 Abs. 1<sup>bis</sup>, b<sup>bis</sup>. | eingefügt | G 2023-059 |
+| 19.09.2023 | 01.08.2024 | § 12 | Titel geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12 Abs. 1 | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12 Abs. 1<sup>bis</sup> | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12 Abs. 1<sup>bis</sup>, a. | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12 Abs. 1<sup>bis</sup>, b. | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12 Abs. 1<sup>bis</sup>, b<sup>bis</sup>. | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12 Abs. 1<sup>bis</sup>, c. | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12 Abs. 1<sup>ter</sup> | eingefügt | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12 Abs. 2 | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12 Abs. 2<sup>bis</sup> | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12 Abs. 3 | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12 Abs. 4 | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12 Abs. 4<sup>bis</sup> | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12 Abs. 6 | aufgehoben | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12a | eingefügt | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 12b | eingefügt | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 15 Abs. 3 | geändert | G 2023-081 |
+| 19.09.2023 | 01.08.2024 | § 16 Abs. 2 | aufgehoben | G 2023-081 |
+| 18.11.2025 | 01.01.2026 | § 9 Abs. 1 | geändert | G 2025-084 |
+| 02.04.2026 | 01.08.2026 | § 1a | eingefügt | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 2 Abs. 2 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 3 | Titel geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 3 Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 3 Abs. 3 | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 6 Abs. 2 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 8 Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 8 Abs. 2 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 9 Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 9 Abs. 2 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 9 Abs. 3 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 12 Abs. 4<sup>bis</sup> | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 12a Abs. 4 | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 12b Abs. 2 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 12b Abs. 4 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 13 Abs. 1<sup>bis</sup>, c. | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 13 Abs. 2 | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 13a Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 13a Abs. 1, a. | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 13a Abs. 1, b. | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 13a Abs. 1, c. | eingefügt | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 13a Abs. 1, d. | eingefügt | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 13a Abs. 1<sup>bis</sup> | eingefügt | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | Titel 3 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 14 | Titel geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 14 Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 14 Abs. 2 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 14 Abs. 3 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 15 Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 15 Abs. 1, a. | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 15 Abs. 1, b. | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 15 Abs. 1, c. | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 15 Abs. 1<sup>bis</sup> | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 15 Abs. 3 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 15 Abs. 3<sup>bis</sup> | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 15 Abs. 4 | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 16 Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 16 Abs. 1, a. | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 16 Abs. 1, b. | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 16 Abs. 1, c. | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 17 Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 17 Abs. 2 | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 17a Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 17a Abs. 2 | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 17b | eingefügt | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 18 | Titel geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 18 Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 18 Abs. 2 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 18 Abs. 2<sup>bis</sup> | eingefügt | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 18 Abs. 3 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 18a Abs. 2 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 19 Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 19 Abs. 2 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 20 Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 20 Abs. 3 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 22a | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 22b | eingefügt | G 2026-021 |
+
+[^1]: SRL Nr. 430
+[^2]: SR 412.103.1
+[^3]: SR 412.103.1
+[^4]: SRL Nr. 430
+[^5]: G 2006 143 (SRL Nr. 444)
+[^6]: Die Erlassänderungen, die der Regierungsrat am 2. Juli 2013 zusammen mit dem Reglement über die Berufsmaturität beschlossen hat, bilden gemäss § 24 einen Bestandteil dieses Reglements. Sie wurden in einem Anhang wiedergegeben, der am 13. Juli 2013 in der Gesetzessammlung veröffentlicht wurde (G 2013 303). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^7]: SRL Nr. 438
+[^8]: SRL Nr. 432
