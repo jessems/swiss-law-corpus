@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/1"
 title: "Reglement über die Organisation der Kantonsschule"
 lang: "de"
-version: "2020-06-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/1/versions/2163/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/1/versions/2663/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32612"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Organisation der Kantonsschule
 
 (Organisationsreglement Kantonsschule, KOR)
 
-Vom 30.04.2020 (Stand 01.06.2020)
+Vom 30.04.2020 (Stand 01.08.2026)
 
 Der Kantonsschulrat,
 
@@ -27,13 +27,9 @@ erlässt:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Dieses Reglement bestimmt die Organisation der Kantonsschule, soweit dafür der Kantonsschulrat zuständig ist.
+<sup>1</sup> Dieses Reglement bestimmt die Organisation inklusive Regelungen zur Kostentragung und zum Disziplinarrecht der Kantonsschule samt der zugehörigen Sportschule, soweit dafür der Kantonsschulrat zuständig ist. \*
 
-###### Art. 2 Führungsgrundsatz
-
-<sup>1</sup> Die Schulleitung führt die Schule kooperativ und bezieht die Lehrerschaft bei der Gestaltung der Schule in ihre Entscheidungsprozesse ein.
-
-<sup>2</sup> Sie hat dabei die Bedürfnisse aller Beteiligten (Lehrpersonen, Schülerschaft, Eltern) zu berücksichtigen.
+###### Art. 2 \* …
 
 # 2. Konvente
 
@@ -63,19 +59,20 @@ erlässt:
 
 - a. Beratung der Schulorganisation;
 - b. Beratung pädagogischer und methodischer Fragen;
-- c. Ernennung von Kommissionen und Erteilung der Aufträge;
-- d. Entscheidung über Schulanlässe und Konventionen;
+- c. \* …
+- d. \* Beratung über Schulanlässe und Entscheidung über Konventionen;
 - e. Wahl einer Lehrperson als Vertretung im Kantonsschulrat für vier Jahre sowie Wahl einer Stellvertretung;
 - f. Genehmigung des Protokolls;
 - g. Verfassen von Stellungnahmen zu Anfragen;
-- h. vorgängige Stellungnahme zu Weisungen der Schulleitung, welche die Lehrerschaft betreffen;
+- h. \* Stellungnahme zu Weisungen der Schulleitung, welche die Lehrerschaft betreffen;
 - i. Mitarbeit bei Weisungen, welche den Unterricht betreffen;
-- j. Anhörungsrecht vor der Wahl eines neuen Schulleitungsmitglieds gemäss Artikel 8 der Bildungsangebotsverordnung (BAV)[^2];
-- k. Antragsrecht an den Kantonsschulrat.
+- j. \* Anhörungsrecht vor der Wahl einer neuen Schulleitung gemäss Artikel 8 der Bildungsangebotsverordnung (BAV)[^2];
+- k. \* Antragsrecht an den Kantonsschulrat;
+- l. \* Antragsrecht an die Schulleitung.
 
 ###### Art. 6 Einberufung und Leitung
 
-<sup>1</sup> Der Rektor bzw. die Rektorin beruft den Gesamtkonvent ein und leitet die Verhandlungen.
+<sup>1</sup> Die Schulleitung beruft den Gesamtkonvent ein und leitet die Verhandlungen. \*
 
 <sup>2</sup> Auf Verlangen von fünf Konventsmitgliedern muss ein Gesamtkonvent einberufen werden.
 
@@ -85,7 +82,7 @@ erlässt:
 
 ###### Art. 7 Zusammensetzung
 
-<sup>1</sup> Alle Lehrpersonen, die in einer bestimmten Klasse unterrichten, sowie ein Mitglied der Schulleitung bilden den Klassenkonvent.
+<sup>1</sup> Alle Lehrpersonen, die in einer bestimmten Klasse unterrichten, sowie die Schulleitung oder ein Prorektor bzw. eine Prorektorin bilden den Klassenkonvent. \*
 
 <sup>2</sup> Die Schulleitung kann Experten beiziehen.
 
@@ -157,7 +154,7 @@ erlässt:
 
 <sup>2</sup> Die Beschlüsse werden in einem Protokoll festgehalten und an die Schulleitung weitergeleitet.
 
-<sup>3</sup> Die vorsitzende Lehrperson wirkt bei der Anstellung neuer Lehrpersonen mit.
+<sup>3</sup> Die vorsitzende Lehrperson wirkt auf Anfrage der Schulleitung hin bei der Anstellung neuer Lehrpersonen mit. \*
 
 # 5. Mentorate
 
@@ -171,11 +168,47 @@ erlässt:
 
 # 6. Lehrervertretung
 
-###### Art. 17 Vertretung im Kantonsschulrat und Mitwirkung in der Schulleitung
+###### Art. 17 Vertretung im Kantonsschulrat und Beratung der Schulleitung \*
 
 <sup>1</sup> Die Lehrervertretung orientiert die Lehrerschaft über Beschlüsse des Kantonsschulrates mittels separatem Protokoll.
 
-<sup>2</sup> Die Vertretung kann bei Bedarf zu den Sitzungen der Schulleitung eingeladen werden.
+<sup>2</sup> Die Schulleitung kann die Vertretung bei Bedarf zur Beratung einladen. \*
+
+# 7. Kostentragung \*
+
+###### Art. 18 \* Kostenbeteiligung gemäss Artikel 11 des Bildungsgesetzes[^3]
+
+<sup>1</sup> Die Schulleitung definiert die Höhe der Beiträge nach Artikel 11 Absatz 2 des Bildungsgesetzes.
+
+<sup>2</sup> Die Schulleitung ist die zuständige Behörde im Sinne von Artikel 11 Absätze 3 und 4 des Bildungsgesetzes.
+
+<sup>3</sup> Die Verrechnung der Kosten nach Artikel 11 Absatz 3 des Bildungsgesetzes kann nach Aufwand oder durch eine Pauschale, welche die Schulleitung festlegt, erfolgen.
+
+# 8. Disziplinarrecht \*
+
+###### Art. 19 \* Disziplinarmassnahmen
+
+<sup>1</sup> Im Rahmen des Unterrichtes können die Lehrpersonen unter anderem die folgenden disziplinarischen Massnahmen treffen:
+
+- a. Wegweisung von Prüfung und Unterrichtslektion;
+- b. Ausschluss während ein- bis maximal zweitägigen Ausflügen;
+- c. Nachsitzen;
+- d. Ermahnung mit Meldung an die Schulleitung.
+
+<sup>2</sup> Die Schulleitung kann im Sinne der weitergehenden Massnahmen nach Artikel 45 Absatz 2 des Bildungsgesetzes unter anderem die folgenden Massnahmen treffen:
+
+- a. Arbeit im Dienste der Schule;
+- b. vorübergehender Ausschluss vom Unterricht bis maximal 21 Tage.
+
+###### Art. 20 \* Ausschluss
+
+<sup>1</sup> Für einen definitiven Ausschluss durch die Schulleitung im Wiederholungsfalle gelten als schuldhafte Beanstandungen im Sinne des Bildungsgesetzes nebst Verstössen gegen die Schulordnung unter anderem Prüfungsbetrug, Stören des Unterrichtes, unerlaubte Einnahme von Suchtmitteln, ausstehende Elternbeiträge und Schulgelder sowie generell unsittliches und widerrechtliches Verhalten.
+
+<sup>2</sup> Als schwere Verfehlung für einen sofortigen Ausschluss durch die Schulleitung wird insbesondere der Handel mit Suchtmitteln auf dem Schulareal, Diebstahl, absichtliche Körperverletzungen und generell Widerhandlungen mit strafrechtlichem Charakter behandelt. Eine strafrechtliche Verurteilung wird nicht benötigt.
+
+###### Art. 21 \* Absenzenwesen
+
+<sup>1</sup> Das Absenzenwesen richtet sich nach den Weisungen der Schulleitung.
 
 SBE 2020 18
 
@@ -184,12 +217,51 @@ SBE 2020 18
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 30.04.2020 | 01.06.2020 | Erlass | Erstfassung | SBE 2020 18 |
+| 11.06.2026 | 01.08.2026 | Art. 1 Abs. 1 | geändert | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 2 | aufgehoben | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 5 Abs. 1, c. | aufgehoben | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 5 Abs. 1, d. | geändert | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 5 Abs. 1, h. | geändert | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 5 Abs. 1, j. | geändert | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 5 Abs. 1, k. | geändert | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 5 Abs. 1, l. | eingefügt | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 6 Abs. 1 | geändert | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 7 Abs. 1 | geändert | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 14 Abs. 3 | geändert | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 17 | Sachüberschrift geänd. | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 17 Abs. 2 | geändert | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Titel 7. | eingefügt | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 18 | eingefügt | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Titel 8. | eingefügt | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 19 | eingefügt | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 20 | eingefügt | SBE 2026 31 |
+| 11.06.2026 | 01.08.2026 | Art. 21 | eingefügt | SBE 2026 31 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.04.2020 | 01.06.2020 | Erstfassung | SBE 2020 18 |
+| Art. 1 Abs. 1 | 11.06.2026 | 01.08.2026 | geändert | SBE 2026 31 |
+| Art. 2 | 11.06.2026 | 01.08.2026 | aufgehoben | SBE 2026 31 |
+| Art. 5 Abs. 1, c. | 11.06.2026 | 01.08.2026 | aufgehoben | SBE 2026 31 |
+| Art. 5 Abs. 1, d. | 11.06.2026 | 01.08.2026 | geändert | SBE 2026 31 |
+| Art. 5 Abs. 1, h. | 11.06.2026 | 01.08.2026 | geändert | SBE 2026 31 |
+| Art. 5 Abs. 1, j. | 11.06.2026 | 01.08.2026 | geändert | SBE 2026 31 |
+| Art. 5 Abs. 1, k. | 11.06.2026 | 01.08.2026 | geändert | SBE 2026 31 |
+| Art. 5 Abs. 1, l. | 11.06.2026 | 01.08.2026 | eingefügt | SBE 2026 31 |
+| Art. 6 Abs. 1 | 11.06.2026 | 01.08.2026 | geändert | SBE 2026 31 |
+| Art. 7 Abs. 1 | 11.06.2026 | 01.08.2026 | geändert | SBE 2026 31 |
+| Art. 14 Abs. 3 | 11.06.2026 | 01.08.2026 | geändert | SBE 2026 31 |
+| Art. 17 | 11.06.2026 | 01.08.2026 | Sachüberschrift geänd. | SBE 2026 31 |
+| Art. 17 Abs. 2 | 11.06.2026 | 01.08.2026 | geändert | SBE 2026 31 |
+| Titel 7. | 11.06.2026 | 01.08.2026 | eingefügt | SBE 2026 31 |
+| Art. 18 | 11.06.2026 | 01.08.2026 | eingefügt | SBE 2026 31 |
+| Titel 8. | 11.06.2026 | 01.08.2026 | eingefügt | SBE 2026 31 |
+| Art. 19 | 11.06.2026 | 01.08.2026 | eingefügt | SBE 2026 31 |
+| Art. 20 | 11.06.2026 | 01.08.2026 | eingefügt | SBE 2026 31 |
+| Art. 21 | 11.06.2026 | 01.08.2026 | eingefügt | SBE 2026 31 |
 
 [^1]: GS IV B/1/4
 [^2]: GS IV B/1/5
+[^3]: GS IV B/1/3
