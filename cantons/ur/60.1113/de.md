@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "60.1113"
 title: "Kantonales Landwirtschaftsreglement"
 lang: "de"
-version: "2023-01-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/60.1113/versions/1071/show_as_json"
+version: "2026-08-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/60.1113/versions/1150/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18163"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonales Landwirtschaftsreglement
 
 (KLWR)
 
-Vom 22.10.2002 (Stand 01.01.2023)
+Vom 22.10.2002 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Uri,
 
@@ -31,22 +31,23 @@ beschliesst:
 
 # 2 Produktion, Qualität und Absatz
 
-## 2.1 Beiträge an innovative Projekte
+## 2.1 Beiträge an Projekte \*
 
 ###### Artikel 2 Voraussetzungen
 
-<sup>1</sup> Der Kanton kann Beiträge an innovative Projekte leisten, wenn eine angemessene Selbsthilfe gewährleistet ist und das Vorhaben:
+<sup>1</sup> Der Kanton kann Beiträge an Projekte leisten, wenn eine angemessene Selbsthilfe gewährleistet ist und das Vorhaben: \*
 
 - a) die Wettbewerbsfähigkeit fördert
-- b) zur Steigerung der Wertschöpfung beiträgt oder einen beispielhaften Beitrag zur Verbesserung der Umwelt, des Tierschutzes oder des Natur- und Landschaftsschutzes leistet
-- c) auf Innovation oder Diversifikation ausgerichtet ist, die Impulse mit Vorbildcharakter für andere Betriebe geben können
-- d) den regionalwirtschaftlichen Interessen nicht zuwiderläuft
+- b) \* zur Steigerung der Wertschöpfung beiträgt
+- c) \* einen beispielhaften Beitrag zur Verbesserung des Umweltschutzes, des Klimaschutzes, des Tierschutzes oder des Natur- und Landschaftsschutzes leistet
+- d) \* auf Innovation oder Diversifikation ausgerichtet ist, die Impulse mit Vorbildcharakter für andere Betriebe geben können
+- e) \* den regionalwirtschaftlichen Interessen nicht zuwiderläuft
 
 <sup>2</sup> Die fachliche Begleitung (Coaching) bei der Erarbeitung von gemeinschaftlichen, wertschöpfungsorientierten Projekten mit einem klaren Bezug zur Landwirtschaft können mit einer kantonalen Starthilfe (Coachingbeitrag) unterstützt werden. Die Begleitung kann die Planung bis zur Umsetzung umfassen. \*
 
 <sup>3</sup> (Überbetriebliche) Projektierungskosten zur Entwicklung von Angeboten im landwirtschaftlichen Bereich zur Diversifikation, von der Planung bis zur Umsetzung, mit einem klaren Bezug zur Landwirtschaft, können finanziell unterstützt werden. \*
 
-<sup>4</sup> Beiträge an innovative Projekte werden erst geleistet, wenn die Möglichkeiten zur Unterstützung des Vorhabens durch Investitionskredite nach dem Bundesgesetz über die Landwirtschaft (SR 910.1) und durch Finanzhilfen nach dem Bundesgesetz über Regionalpolitik (SR 901.0) ausgeschöpft sind. \*
+<sup>4</sup> Beiträge an Projekte werden erst geleistet, wenn die Möglichkeiten zur Unterstützung des Vorhabens durch Investitionskredite nach dem Bundesgesetz über die Landwirtschaft (SR 910.1) und durch Finanzhilfen nach dem Bundesgesetz über Regionalpolitik (SR 901.0) ausgeschöpft sind. \*
 
 ###### Artikel 3 Beitragshöhe
 
@@ -82,19 +83,24 @@ beschliesst:
 
 <sup>3</sup> Die Umstellungsbeiträge betragen 300 Franken pro Jahr und pro Hektare landwirtschaftliche Nutzfläche. Sie werden für zwei aufeinanderfolgende Umstellungsjahre gewährt.
 
-###### Artikel 7 \* Beiträge für emissionsmindernde Ausbringung
+###### Artikel 7 \* Beiträge für emissionsmindernde und klimaschonende Produktionsverfahren \*
 
 <sup>1</sup> Der Kanton kann Bewirtschafterinnen und Bewirtschaftern, die auf ihrem Betrieb emissionsmindernde und klimaschonende Produktionsverfahren einsetzen, Beiträge gewähren.
 
-<sup>2</sup> Die Beiträge werden ausgerichtet, wenn die Anforderungen des ökologischen Leistungsnachweises (ÖLN) gemäss der Direktzahlungsverordnung (SR 910.13) eingehalten werden.
+<sup>2</sup> Die Beiträge werden nur an direktzahlungsberechtigte Betriebe ausgerichtet. \*
 
-<sup>3</sup> Beitragsberechtigt sind Güllegaben in einem geeigneten Verfahren gemäss Ziffer 552 des Anhangs 2 zur Luftreinhalteverordnung (SR 814.318.142.1).
+<sup>3–6</sup> … \*
 
-<sup>4</sup> Pro Fläche berechtigen maximal vier Güllegaben pro Jahr zu Beiträgen. Berücksichtigt wird der Zeitraum vom 1. September des Vorjahrs bis zum 31. August des Beitragsjahrs.
+###### Artikel 7a \* Kantonale Beiträge für die längere Nutzungsdauer von Kühen
 
-<sup>5</sup> Für Güllegaben zwischen dem 15. November und dem 15. Februar werden keine Beiträge gewährt.
+<sup>1</sup> Der Kanton gewährt zusätzlich zu den Beiträgen des Bundes eigene Beiträge für die längere Nutzungsdauer von Kühen.
 
-<sup>6</sup> Der Beitrag beträgt 25 Franken pro Hektare und Güllegabe.
+<sup>2</sup> Der kantonale Beitrag beträgt:
+
+- a) zwischen 5 Franken pro Milchkuh bei durchschnittlich drei Abkalbungen und 50 Franken pro Milchkuh bei durchschnittlich sieben Abkalbungen und mehr
+- b) zwischen 5 Franken pro andere Kuh bei durchschnittlich vier Abkalbungen und 50 Franken pro andere Kuh bei durchschnittlich acht Abkalbungen und mehr
+
+<sup>3</sup> Im Übrigen sind die Vorschriften der Direktzahlungsverordnung sinngemäss anwendbar.
 
 ## 2.3 Tierzucht
 
@@ -102,7 +108,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton kann Zuchtverbänden, die kantonale Viehausstellungen organisieren, einen Beitrag gewähren. Hiefür schliesst die Volkswirtschaftsdirektion mit den Zuchtverbänden eine Leistungsvereinbarung ab.
 
-<sup>2</sup> Das Amt für Landwirtschaft kann Teilaufgaben im Zusammenhang mit den kantonalen Viehausstellungen übernehmen.
+<sup>2</sup> … \*
 
 ###### Artikel 9 Andere Viehschauen
 
@@ -112,7 +118,7 @@ beschliesst:
 
 ###### Artikel 11 Andere Förderungsmassnahmen
 
-<sup>1</sup> Der Kanton kann Projekte, die im Dienste der Zuchtförderung stehen, sowie Veranstaltungen und weitere Massnahmen, die der Belehrung und Orientierung über die Tierzucht dienen, mit einem Beitrag unterstützen, soweit diese nicht selbsttragend durchgeführt werden können.
+<sup>1</sup> Der Kanton kann Projekte, die im Dienste der Zuchtförderung stehen, sowie Veranstaltungen und weitere Massnahmen, die der Information über die Tierzucht dienen, mit einem Beitrag unterstützen, soweit diese nicht selbsttragend durchgeführt werden können. \*
 
 ## 2.4 Qualitätsförderung
 
@@ -126,62 +132,56 @@ beschliesst:
 
 <sup>1</sup> Der Kanton kann Bestrebungen zum Schutz der Bezeichnungen von Urner Qualitätsprodukten, insbesondere Ursprungsbezeichnungen und regionale Herkunftsbezeichnungen, unterstützen.
 
-## 2.4a Biodiversität- und Landschaftsqualität \*
+## 2.4a Beiträge für regionale Biodiversität und Landschaftsqualität \*
 
-###### Artikel 13a \* Biodiversitätsbeiträge: Grundsatz
+###### Artikel 13a \* Grundsatz \*
 
-<sup>1</sup> Die Voraussetzungen zur Ausrichtung von Biodiversitätsbeiträgen richten sich nach den Bestimmungen der Direktzahlungsverordnung (SR 910.13), soweit dieses Reglement nichts anderes bestimmt.
+<sup>1</sup> Die Voraussetzungen zur Ausrichtung von Beiträgen für regionale Biodiversität und Landschaftsqualität richten sich nach den Bestimmungen der Direktzahlungsverordnung (SR 910.13), soweit dieses Reglement nichts anderes bestimmt. \*
 
-<sup>2</sup> Das Amt für Landwirtschaft kann im Einvernehmen mit der Fachstelle für Natur- und Landschaftsschutz unter der Voraussetzung von Artikel 59 Absatz 3 der Direktzahlungsverordnung (SR 910.13) andere Grundlagen für die Bewertung der botanischen Qualität und der für die Biodiversität förderlichen Strukturen festlegen.
+<sup>2</sup> Grundlage für die Unterstützung von Massnahmen zur Förderung der regionalen Biodiversität und der Landschaftsqualität ist ein gemäss den Vorgaben der Direktzahlungsverordnung (SR 910.13) vom Bundesamt für Landwirtschaft bewilligtes Projekt. \*
 
-<sup>3</sup> Das Amt für Landwirtschaft erlässt nach Anhörung der kantonalen Fachstelle für Natur- und Landschaftsschutz entsprechende Richtlinien.
+<sup>3</sup> Das Amt für Landwirtschaft kann im Einvernehmen mit der Abteilung für Natur und Landschaft unter der Voraussetzung von Artikel 59 Absatz 3 der Direktzahlungsverordnung (SR 910.13) andere Grundlagen für die Bewertung der floristischen Qualität und der für die Biodiversität förderlichen Strukturen festlegen. \*
 
 <sup>4</sup> Anforderungen an die Qualität, die über die Direktzahlungsverordnung (SR 910.13) hinausgehen, werden im Rahmen der Verordnung über Beiträge für den landwirtschaftlichen Naturschutz (RB 10.5105) abgegolten.
 
-###### Artikel 13b \* Biodiversitätsbeiträge: Vernetzungsbeiträge
+###### Artikel 13b \* Beitragsvoraussetzungen \*
 
-<sup>1</sup> Vernetzungsbeiträge werden ausgerichtet, wenn die Voraussetzungen von Artikel 61und 62 der Direktzahlungsverordnung (SR 910.13) erfüllt sind.
+<sup>1</sup> Beiträge werden ausgerichtet, wenn die Voraussetzungen gemäss Direktzahlungsverordnung (SR 910.13) erfüllt sind. \*
 
-<sup>2</sup> Die Höhe der Beiträge bemisst sich nach den Ansätzen gemäss Anhang 7 Ziffer 3.2.1 der Direktzahlungsverordnung (SR 910.13).
+<sup>2</sup> Der Kanton legt die Beitragsansätze pro Massnahme fest. Der Bund übernimmt gemäss Artikel 78 der Direktzahlungsverordnung höchstens 90 Prozent des vom Kanton festgelegten Beitrags, höchstens jedoch die Beträge nach Anhang 7 Ziffer 5a der Direktzahlungsverordnung (SR 910.13). \*
 
-###### Artikel 13c \* Landschaftsqualitätsbeiträge
+###### Artikel 13c \* Verfahren \*
 
-<sup>1</sup> Die Voraussetzungen zur Ausrichtung von Landschaftsqualitätsbeiträgen richten sich nach Artikel 63 und 64 der Direktzahlungsverordnung (SR 910.13) sowie der Richtlinie für Landschaftsqualitätsbeiträge des Bundesamts für Landwirtschaft.
+<sup>1</sup> Das Verfahren richten sich nach Artikel 80 der Direktzahlungsverordnung (SR 910.13). \*
 
-<sup>2</sup> Die Fachstelle für Natur- und Landschaftsschutz unterstützt das Amt für Landwirtschaft bei der Entwicklung und Umsetzung von kantonalen Landschaftsqualitätsprojekten.
+<sup>2</sup> Die Abteilung für Natur und Landschaft unterstützt das Amt für Landwirtschaft bei der Entwicklung und Umsetzung von regionalen Biodiversitäts- und Landschaftsqualitätsprojekten. \*
 
-<sup>3</sup> Die Höhe der Beiträge bemisst sich nach den Ansätzen gemäss Anhang 7 Ziffer 4.1 der Direktzahlungsverordnung (SR 910.13).
+<sup>3–4</sup> … \*
 
-<sup>4</sup> Übergangsbestimmung: Während der Dauer der Übergangsbestimmung von Artikel 115 Absatz 10 der Direktzahlungsverordnung (SR 910.13) gelten deren Ansätze.
-
-###### Artikel 13d \* Verfahren
+###### Artikel 13d \* Gesuche \*
 
 <sup>1</sup> Die Gesuche sind beim Amt für Landwirtschaft einzureichen.
 
-<sup>2</sup> Das Amt für Landwirtschaft bezeichnet die Unterlagen, die mit dem Gesuch um Biodiversitäts- und Landschaftsqualitätsbeiträge einzureichen sind.
+<sup>2</sup> Das Amt für Landwirtschaft bezeichnet die Unterlagen, die mit dem Gesuch um regionale Biodiversitäts- und Landschaftsqualitätsbeiträge einzureichen sind. \*
 
-<sup>3</sup> Das Amt für Landwirtschaft prüft und beurteilt nach Anhörung der kantonalen Fachstelle für Natur- und Landschaftsschutz die eingereichten Projekte.
+<sup>3</sup> Das Amt für Landwirtschaft regelt die Einzelheiten in einer Vereinbarung mit der Gesuchstellerin oder dem Gesuchsteller. \*
 
-<sup>4</sup> Das Amt für Landwirtschaft regelt die Einzelheiten in einer Vereinbarung mit der Gesuchstellerin oder dem Gesuchsteller.
+<sup>4</sup> … \*
 
 ###### Artikel 13e \* Kontrollen und Verwaltungssanktionen
 
-<sup>1</sup> Die Kontrolle der Anforderungen der Biodiversitäts- und der Landschaftsqualitätsbeiträge sowie allfällige Sanktionen richten sich nach Artikel 101 bis 107 der Direktzahlungsverordnung (SR 910.13) und nach den Vorgaben in den vom Bundesamt für Landwirtschaft bzw. vom Kanton genehmigten Vernetzungsprojekten und Landschaftsqualitätsprojekten.
+<sup>1</sup> Die Kontrolle der Anforderungen der regionalen Biodiversitäts- und der Landschaftsqualitätsbeiträge sowie allfällige Sanktionen richten sich nach Artikel 101 bis 107a der Direktzahlungsverordnung (SR 910.13) und nach den Vorgaben in den vom Bundesamt für Landwirtschaft bzw. vom Kanton genehmigten Projekten zur Förderung der regionalen Biodiversität- und Landschaftsqualität. \*
 
 ## 2.5 Absatzförderung
 
-###### Artikel 14 Absatzveranstaltungen
+###### Artikel 14 \* …
 
-<sup>1</sup> Die Volkswirtschaftsdirektion kann im Rahmen der Schlachtviehverordnung (SR 916.341) für Schlachtvieh periodisch Schlachtviehmärkte durchführen.
-
-<sup>2</sup> Der Kanton kann weitere Absatzveranstaltungen, die der Förderung der Viehwirtschaft dienen, personell oder finanziell unterstützen.
-
-###### Artikel 15 Weitere Massnahmen
+###### Artikel 15 Absatzförderung \*
 
 <sup>1</sup> Der Kanton kann:
 
 - a) Beiträge nach der Verordnung über die Unterstützung der Absatzförderung für Landwirtschaftsprodukte (SR 916.010) gewähren
-- b) weitere Projekte und Massnahmen für den Absatz regionaler Produkte unterstützen
+- b) \* weitere Projekte und Massnahmen für den Absatz regionaler Produkte und die Steigerung der Wertschöpfung der Landwirtschaft unterstützen
 
 ## 2.6 Tiergesundheitsdienste
 
@@ -191,23 +191,29 @@ beschliesst:
 
 <sup>2</sup> Er kann Projekte von Organisationen unterstützen mit dem Ziel, die Tierbestände gesundheitlich zu sanieren bzw. zu verbessern.
 
-## 2.7 Pflanzenbau und ‑schutz
+## 2.7 Pflanzenschutz und ‑gesundheit, Herdenschutz \*
 
-###### Artikel 17 Fachstelle
+###### Artikel 17 Fachstelle für Pflanzenschutz \*
 
-<sup>1</sup> Der landwirtschaftliche Beratungsdienst ist die Fachstelle für Pflanzenschutz (SR 910.1, Art. 150).
+<sup>1</sup> Der landwirtschaftliche Beratungsdienst ist die Fachstelle für Pflanzenschutz (Pflanzenschutzdienst) (SR 910.1, Art. 150). \*
 
-<sup>2</sup> Die Fachstelle erfüllt alle Aufgaben, die das Bundesrecht dem Pflanzenschutzdienst überträgt. Sie hat insbesondere:
+<sup>2</sup> Die Fachstelle erfüllt alle Aufgaben, die das Bundesrecht dem Pflanzenschutzdienst überträgt, insbesondere die Aufgaben gemäss der Pflanzengesundheitsverordnung (SR 916.20) und der Verordnung des BLW über phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden Gartenbau (SR 916.202.1). \*
 
-- a) das Auftreten und die Verbreitung von gemeingefährlichen Krankheiten und Schädlinge zu überwachen und den zuständigen Bundesstellen zu melden
-- b) die notwendigen Massnahmen anzuordnen und zu vollziehen
+<sup>3</sup> Soweit die Massnahmen nicht dem Bund obliegen, hat die Fachstelle insbesondere: \*
+
+- a) das Auftreten und die Verbreitung von gemeingefährlichen Krankheiten und Schädlingen zu überwachen und den zuständigen Bundesstellen zu melden
+- b) die notwendigen Vorsorge-, Bekämpfungs- und Tilgungsmassnahmen anzuordnen und zu vollziehen
 - c) die Anwendung von Erkenntnissen des umweltfreundlichen und biologischen Pflanzenschutzes zu fördern
+
+###### Artikel 17a \* Zuständigkeit für Herdenschutz
+
+<sup>1</sup> Das Amt für Landwirtschaft ist zuständig für alle Aufgaben im Bereich Herdenschutz, die dem Kanton obliegen, insbesondere gestützt auf die Jagdgesetzgebung des Bundes, soweit dieses Reglement nicht den landwirtschaftlichen Beratungsdienst als zuständig bezeichnet.
 
 ## 2.8 Bewirtschaftung und Pflege von Brachland
 
 ###### Artikel 18 Duldungspflicht
 
-<sup>1</sup> Wer Brachland im Sinne von Artikel 71 des Bundesgesetzes über die Landwirtschaft (SR 910.1) bewirtschaften oder pflegen will, hat das dem Amt für Landwirtschaft zu beantragen.
+<sup>1</sup> Wer Brachland im Sinne von Artikel 165b des Bundesgesetzes über die Landwirtschaft (SR 910.1) bewirtschaften oder pflegen will, hat das dem Amt für Landwirtschaft zu beantragen. \*
 
 <sup>2</sup> Das Amt für Landwirtschaft hört den Gemeinderat am Ort der gelegenen Sache und die Eigentümerin oder den Eigentümer der betroffenen Fläche an und entscheidet alsdann über das Gesuch.
 
@@ -221,14 +227,7 @@ beschliesst:
 
 <sup>1</sup> Der landwirtschaftliche Beratungsdienst unterstützt die in der Landwirtschaft und der bäuerlichen Hauswirtschaft Beschäftigten, damit sie ihre berufsbezogenen Probleme lösen und sich den ändernden Verhältnissen anpassen können.
 
-<sup>2</sup> Er ist in folgenden Bereichen tätig: \*
-
-- a) Erhaltung der natürlichen Lebensgrundlagen
-- b) Entwicklung des ländlichen Raums
-- c) Begleitung des Strukturwandels
-- d) Nachhaltige Produktion
-- e) Betriebswirtschaft, Hauswirtschaft und Ausrichtung auf den Markt
-- f) Berufsbezogene Persönlichkeitsentwicklung und Unternehmensschulung
+<sup>2</sup> Die Tätigkeiten richten sich nach der Landwirtschaftsberatungsverordnung (SR 915.1) und der Jagdverordnung (SR 922.01). \*
 
 <sup>3</sup> Er arbeitet in folgenden Leistungskategorien: \*
 
@@ -237,6 +236,7 @@ beschliesst:
 - c) Weiterbildungs- und Informationsveranstaltungen
 - d) Einzelberatung und Kleingruppenmoderation
 - e) Unterstützung bei der Durchführung von Projekten und Prozessen
+- f) \* Vernetzung von Forschung, Bildung und Beratung mit der land- und ernährungswirtschaftlichen Praxis
 
 ###### Artikel 21 Beratung durch Dritte
 
@@ -244,15 +244,11 @@ beschliesst:
 
 <sup>2</sup> Aufträge für eine Beratung durch Dritte, die über den Einzelfall hinausgehen, wie für Bio-Betriebe oder für Bauberatungen, erteilt die Volkswirtschaftsdirektion im Rahmen der bewilligten Kredite.
 
-###### Artikel 22 Kantonsbeiträge an Buchstellen
+###### Artikel 22 Unterstützung durch Fachexpertinnen und ‑experten \*
 
-<sup>1</sup> Der Kanton kann landwirtschaftliche Buchstellen unterstützen.
+<sup>1</sup> Im Rahmen des Voranschlags kann das Amt für Landwirtschaft Fachexpertinnen und Fachexperten Aufträge im Zusammenhang mit der kantonalen Landwirtschaftspolitik und der Beurteilung der kantonalen Fördermassnahmen zugunsten der Landwirtschaft erteilen. \*
 
-<sup>2</sup> Der Kantonsbeitrag setzt voraus, dass die Buchstellen für Landwirtschaftsbetriebe Buchhaltungsabschlüsse vornimmt und ihnen weitere buchhalterische Dienstleistungen anbietet.
-
-<sup>3</sup> Landwirtschaftliche Buchstellen, die Kantonsbeiträge erhalten, sind verpflichtet, jährlich einen Bericht über die Einkommenssituation in der Urner Landwirtschaft zu erstellen und diese Daten dem Kanton zur Verfügung zu stellen.
-
-<sup>4</sup> Die Volkswirtschaftsdirektion regelt die Einzelheiten in einer Vereinbarung.
+<sup>2–4</sup> … \*
 
 ###### Artikel 23 Kantonsbeiträge an weitere Beratungsinstitutionen
 
@@ -282,7 +278,9 @@ beschliesst:
 
 <sup>2</sup> Einzelbetriebliche Projekte und gemeinschaftliche Massnahmen mit Vorbildcharakter und zukunftsweisenden Neuerungen können mit einem Zuschlag von höchstens zehn Prozent zu den ordentlichen Ansätzen unterstützt werden.
 
-###### Artikel 26 \* Kantonale Investitionshilfen ohne Bundesbeteiligung: Form
+<sup>3</sup> Zur Vorfinanzierung der Bundesbeteiligung können kantonale Darlehen gewährt werden. \*
+
+###### Artikel 26 \* Kantonale Investitionshilfen ohne Bundesbeteiligung \*
 
 <sup>1</sup> Kantonale Investitionshilfen ohne Bundesbeteiligung werden im Hochbau als Baubeiträge oder als Darlehen gewährt.
 
@@ -294,7 +292,17 @@ beschliesst:
 
 <sup>1</sup> Die Höhe der Baubeiträge des Kantons bemisst sich nach den Pauschalen gemäss Bundesrecht, höchstens aber 60'000 Franken im Einzelfall.
 
-###### Artikel 28 \* Kantonale Investitionshilfen ohne Bundesbeteiligung: Baubeiträge im Tiefbau
+###### Artikel 27a \* Baubeiträge für die klimaschonende Heutrocknung
+
+<sup>1</sup> Der Kanton leistet Baubeiträge bis 25 Prozent der beitragsberechtigten Kosten, höchstens aber 20'000 Franken im Einzelfall.
+
+<sup>2</sup> Als beitragsberechtigte Kosten werden anerkannt:
+
+- a) die notwendigen Geräte, Baumaterialien und Installationen
+- b) die Löhne für notwendige Fremdarbeiten
+- c) Eigenleistungen
+
+###### Artikel 28 \* Baubeiträge im Tiefbau \*
 
 <sup>1</sup> Der Kanton leistet Baubeiträge bis 25 Prozent der beitragsberechtigten Kosten, höchstens aber 50'000 Franken im Einzelfall.
 
@@ -315,7 +323,9 @@ beschliesst:
 
 <sup>1</sup> Investitionshilfen werden gewährt, wenn die Gesuchstellerin oder der Gesuchsteller mindestens 15 Prozent der Investitionskosten aus eigenen Mitteln finanziert.
 
-<sup>2</sup> Es werden keine Investitionshilfen für Investitionen mit Kosten unter 30'000 Franken gewährt.
+<sup>2</sup> Es werden keine Investitionshilfen für Investitionen mit Kosten unter 40'000 Franken gewährt. \*
+
+<sup>3</sup> Umwelt- und Klimamassnahmen sowie die periodische Wiederinstandstellung (PWI) sind von Absatz 2 ausgenommen. \*
 
 ###### Artikel 30 \* Konzepte und Planungsgrundlagen
 
@@ -323,7 +333,7 @@ beschliesst:
 
 <sup>2</sup> Er kann zur Schliessung von Lücken in der Haupterschliessung der Heimbetriebe projektbezogene oder regionale Landwirtschaftsplanungen einfordern und sich an deren Kosten beteiligen.
 
-<sup>3</sup> Er kann zur Schliessung von Lücken in der innerbetrieblichen Erschliessung von Alpbetrieben projektbezogene oder regionale Alpkonzepte einfordern und sich an deren Kosten beteiligen. \*
+<sup>3</sup> Er kann zur Schliessung von Lücken in der Erschliessung von Alpbetrieben projektbezogene oder regionale Alpkonzepte einfordern und sich an deren Kosten beteiligen. \*
 
 <sup>4</sup> Eine mehrmalige Unterstützung von Viehtrieb- und Bewirtschaftungswegen desselben Betriebs setzt ein Gesamtkonzept der innerbetrieblichen Erschliessung voraus. \*
 
@@ -344,11 +354,11 @@ beschliesst:
 
 <sup>3</sup> Der Betriebsvoranschlag gemäss Absatz 2 Buchstabe e muss mit einer betriebswirtschaftlich aussagekräftigen Buchhaltung der letzten drei Jahre berechnet sein. \*
 
-<sup>4</sup> Das Amt für Landwirtschaft leitet das Gesuch dem Bund, den Korporationen, den Gemeinden und Dritten weiter, sofern diese das Vorhaben ebenfalls finanziell unterstützen können. Es erstrebt dabei eine Koordination der Gesuchsbehandlung.
+<sup>4</sup> Das Amt für Landwirtschaft leitet das Gesuch dem Bund, den Korporationen, den Gemeinden und Dritten weiter, sofern diese das Vorhaben ebenfalls finanziell unterstützen können. Es strebt dabei eine Koordination der Gesuchsbehandlung an. \*
 
 ###### Artikel 32 Grundsatz- und Zusicherungsentscheid
 
-<sup>1</sup> Die Landwirtschaftskommission erlässt in der Regel vor der Projektierung einen Grundsatzentscheid über die Anerkennung des Gesuches, bevor sie die Investitionshilfe frankenmässig und mit den einzelnen Bedingungen und Auflagen in einem Zusicherungsentscheid festlegt.
+<sup>1</sup> Die Landwirtschaftskommission kann vor der Projektierung einen Grundsatzentscheid über die Anerkennung des Gesuches erlassen, bevor sie die Investitionshilfe frankenmässig und mit den einzelnen Bedingungen und Auflagen in einem Zusicherungsentscheid festlegt. \*
 
 <sup>2</sup> Mit dem Grundsatzentscheid kann die Landwirtschaftskommission projektspezifische Rahmenbedingungen festlegen, die bei der weiteren Projektierung zu berücksichtigen sind.
 
@@ -440,7 +450,7 @@ beschliesst:
 
 ###### Artikel 44 Zuständigkeit
 
-<sup>1</sup> Im Rahmen der Kantonalen Landwirtschaftsverordnung und soweit dieses Reglement nichts anderes bestimmt, sind zuständig, Beiträge zuzusichern und auszuzahlen:
+<sup>1</sup> Im Rahmen der Kantonalen Landwirtschaftsverordnung und soweit dieses Reglement nichts anderes bestimmt, sind zuständig, Beiträge zuzusichern: \*
 
 - a) das Amt für Landwirtschaft: für Beiträge, die nach dem Bundesrecht zwingend vorgesehen sind oder die 5'000 Franken nicht übersteigen
 - b) die Volkswirtschaftsdirektion: für wiederkehrende Beiträge bis 10'000 Franken im Jahr oder für Beiträge im Einzelfall bis 20'000 Franken
@@ -518,44 +528,184 @@ AB 01.11.2002
 | 06.09.2022 | 01.01.2023 | Artikel 30 Abs. 4 | eingefügt | AB 16.09.2022 |
 | 06.09.2022 | 01.01.2023 | Artikel 31 Abs. 1 | geändert | AB 16.09.2022 |
 | 06.09.2022 | 01.01.2023 | Artikel 31 Abs. 2 | geändert | AB 16.09.2022 |
+| 30.06.2026 | 01.08.2026 | Titel 2.1 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 2 Abs. 1 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 2 Abs. 1, b) | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 2 Abs. 1, c) | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 2 Abs. 1, d) | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 2 Abs. 1, e) | eingefügt | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 2 Abs. 4 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 7 | Titel geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 7 Abs. 2 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 7 Abs. 3 | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 7 Abs. 4 | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 7 Abs. 5 | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 7 Abs. 6 | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 7a | eingefügt | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 8 Abs. 2 | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 11 Abs. 1 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Titel 2.4a | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13a | Titel geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13a Abs. 1 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13a Abs. 2 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13a Abs. 3 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13b | Titel geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13b Abs. 1 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13b Abs. 2 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13c | Titel geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13c Abs. 1 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13c Abs. 2 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13c Abs. 3 | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13c Abs. 4 | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13d | Titel geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13d Abs. 2 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13d Abs. 3 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13d Abs. 4 | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 13e Abs. 1 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 14 | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 15 | Titel geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 15 Abs. 1, b) | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Titel 2.7 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 17 | Titel geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 17 Abs. 1 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 17 Abs. 2 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 17 Abs. 2, a) | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 17 Abs. 2, b) | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 17 Abs. 2, c) | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 17 Abs. 3 | eingefügt | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 17a | eingefügt | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 18 Abs. 1 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 20 Abs. 2 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 20 Abs. 2, a) | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 20 Abs. 2, b) | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 20 Abs. 2, c) | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 20 Abs. 2, d) | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 20 Abs. 2, e) | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 20 Abs. 2, f) | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 20 Abs. 3, f) | eingefügt | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 22 | Titel geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 22 Abs. 1 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 22 Abs. 2 | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 22 Abs. 3 | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 22 Abs. 4 | aufgehoben | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 25 Abs. 3 | eingefügt | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 26 | Titel geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 27a | eingefügt | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 28 | Titel geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 29 Abs. 2 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 29 Abs. 3 | eingefügt | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 30 Abs. 3 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 31 Abs. 4 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 32 Abs. 1 | geändert | 2026-12 |
+| 30.06.2026 | 01.08.2026 | Artikel 44 Abs. 1 | geändert | 2026-12 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.10.2002 | 01.11.2002 | Erstfassung | AB 01.11.2002 |
+| Titel 2.1 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 2 Abs. 1 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 2 Abs. 1, b) | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 2 Abs. 1, c) | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 2 Abs. 1, d) | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 2 Abs. 1, e) | 30.06.2026 | 01.08.2026 | eingefügt | 2026-12 |
 | Artikel 2 Abs. 2 | 28.02.2012 | 01.06.2012 | geändert | AB 09.03.2012 |
 | Artikel 2 Abs. 3 | 28.02.2012 | 01.06.2012 | eingefügt | AB 09.03.2012 |
 | Artikel 2 Abs. 4 | 28.02.2012 | 01.06.2012 | eingefügt | AB 09.03.2012 |
+| Artikel 2 Abs. 4 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
 | Artikel 3 Abs. 3 | 28.02.2012 | 01.06.2012 | eingefügt | AB 09.03.2012 |
 | Artikel 6 | 19.10.2021 | 01.01.2022 | totalrevidiert | AB 24.12.2021 |
 | Artikel 7 | 19.10.2021 | 01.01.2022 | totalrevidiert | AB 24.12.2021 |
+| Artikel 7 | 30.06.2026 | 01.08.2026 | Titel geändert | 2026-12 |
+| Artikel 7 Abs. 2 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 7 Abs. 3 | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 7 Abs. 4 | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 7 Abs. 5 | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 7 Abs. 6 | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 7a | 30.06.2026 | 01.08.2026 | eingefügt | 2026-12 |
+| Artikel 8 Abs. 2 | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
 | Artikel 10 | 28.02.2012 | 01.06.2012 | aufgehoben | AB 09.03.2012 |
+| Artikel 11 Abs. 1 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
 | Artikel 12 | 28.02.2012 | 01.06.2012 | totalrevidiert | AB 09.03.2012 |
 | Titel 2.4a | 29.04.2003 | 01.05.2003 | eingefügt | AB 16.05.2003 |
 | Titel 2.4a | 16.12.2014 | 01.01.2015 | geändert | AB 09.01.2015 |
+| Titel 2.4a | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
 | Artikel 13a | 29.04.2003 | 01.05.2003 | eingefügt | AB 16.05.2003 |
 | Artikel 13a | 16.12.2014 | 01.01.2015 | totalrevidiert | AB 09.01.2015 |
+| Artikel 13a | 30.06.2026 | 01.08.2026 | Titel geändert | 2026-12 |
+| Artikel 13a Abs. 1 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 13a Abs. 2 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 13a Abs. 3 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
 | Artikel 13b | 29.04.2003 | 01.05.2003 | eingefügt | AB 16.05.2003 |
 | Artikel 13b | 16.12.2014 | 01.01.2015 | totalrevidiert | AB 09.01.2015 |
+| Artikel 13b | 30.06.2026 | 01.08.2026 | Titel geändert | 2026-12 |
+| Artikel 13b Abs. 1 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 13b Abs. 2 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
 | Artikel 13c | 29.04.2003 | 01.05.2003 | eingefügt | AB 16.05.2003 |
 | Artikel 13c | 16.12.2014 | 01.01.2015 | totalrevidiert | AB 09.01.2015 |
+| Artikel 13c | 30.06.2026 | 01.08.2026 | Titel geändert | 2026-12 |
+| Artikel 13c Abs. 1 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 13c Abs. 2 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 13c Abs. 3 | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 13c Abs. 4 | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
 | Artikel 13d | 29.04.2003 | 01.05.2003 | eingefügt | AB 16.05.2003 |
 | Artikel 13d | 16.12.2014 | 01.01.2015 | totalrevidiert | AB 09.01.2015 |
+| Artikel 13d | 30.06.2026 | 01.08.2026 | Titel geändert | 2026-12 |
+| Artikel 13d Abs. 2 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 13d Abs. 3 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 13d Abs. 4 | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
 | Artikel 13e | 29.04.2003 | 01.05.2003 | eingefügt | AB 16.05.2003 |
 | Artikel 13e | 16.12.2014 | 01.01.2015 | totalrevidiert | AB 09.01.2015 |
+| Artikel 13e Abs. 1 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 14 | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 15 | 30.06.2026 | 01.08.2026 | Titel geändert | 2026-12 |
+| Artikel 15 Abs. 1, b) | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Titel 2.7 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 17 | 30.06.2026 | 01.08.2026 | Titel geändert | 2026-12 |
+| Artikel 17 Abs. 1 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 17 Abs. 2 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 17 Abs. 2, a) | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 17 Abs. 2, b) | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 17 Abs. 2, c) | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 17 Abs. 3 | 30.06.2026 | 01.08.2026 | eingefügt | 2026-12 |
+| Artikel 17a | 30.06.2026 | 01.08.2026 | eingefügt | 2026-12 |
+| Artikel 18 Abs. 1 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
 | Artikel 20 Abs. 2 | 28.02.2012 | 01.06.2012 | geändert | AB 09.03.2012 |
+| Artikel 20 Abs. 2 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 20 Abs. 2, a) | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 20 Abs. 2, b) | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 20 Abs. 2, c) | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 20 Abs. 2, d) | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 20 Abs. 2, e) | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 20 Abs. 2, f) | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
 | Artikel 20 Abs. 3 | 28.02.2012 | 01.06.2012 | eingefügt | AB 09.03.2012 |
+| Artikel 20 Abs. 3, f) | 30.06.2026 | 01.08.2026 | eingefügt | 2026-12 |
+| Artikel 22 | 30.06.2026 | 01.08.2026 | Titel geändert | 2026-12 |
+| Artikel 22 Abs. 1 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 22 Abs. 2 | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 22 Abs. 3 | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
+| Artikel 22 Abs. 4 | 30.06.2026 | 01.08.2026 | aufgehoben | 2026-12 |
 | Artikel 24 Abs. 2 | 06.09.2022 | 01.01.2023 | eingefügt | AB 16.09.2022 |
+| Artikel 25 Abs. 3 | 30.06.2026 | 01.08.2026 | eingefügt | 2026-12 |
 | Artikel 26 | 06.09.2022 | 01.01.2023 | totalrevidiert | AB 16.09.2022 |
+| Artikel 26 | 30.06.2026 | 01.08.2026 | Titel geändert | 2026-12 |
 | Artikel 27 | 06.09.2022 | 01.01.2023 | totalrevidiert | AB 16.09.2022 |
+| Artikel 27a | 30.06.2026 | 01.08.2026 | eingefügt | 2026-12 |
 | Artikel 28 | 06.09.2022 | 01.01.2023 | totalrevidiert | AB 16.09.2022 |
+| Artikel 28 | 30.06.2026 | 01.08.2026 | Titel geändert | 2026-12 |
 | Artikel 29 | 06.09.2022 | 01.01.2023 | totalrevidiert | AB 16.09.2022 |
+| Artikel 29 Abs. 2 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 29 Abs. 3 | 30.06.2026 | 01.08.2026 | eingefügt | 2026-12 |
 | Artikel 30 | 28.02.2012 | 01.06.2012 | totalrevidiert | AB 09.03.2012 |
 | Artikel 30 Abs. 3 | 06.09.2022 | 01.01.2023 | eingefügt | AB 16.09.2022 |
+| Artikel 30 Abs. 3 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
 | Artikel 30 Abs. 4 | 06.09.2022 | 01.01.2023 | eingefügt | AB 16.09.2022 |
 | Artikel 31 Abs. 1 | 06.09.2022 | 01.01.2023 | geändert | AB 16.09.2022 |
 | Artikel 31 Abs. 2 | 06.09.2022 | 01.01.2023 | geändert | AB 16.09.2022 |
 | Artikel 31 Abs. 3 | 28.02.2012 | 01.06.2012 | eingefügt | AB 09.03.2012 |
+| Artikel 31 Abs. 4 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 32 Abs. 1 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
+| Artikel 44 Abs. 1 | 30.06.2026 | 01.08.2026 | geändert | 2026-12 |
 
 [^1]: Die Änderung wurde in den entsprechenden Erlass eingefügt.
