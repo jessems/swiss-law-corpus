@@ -3,1106 +3,408 @@ jurisdiction: "SO"
 number: "414.471.12"
 title: "Reglement über die Fachmaturitäten"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/245981/de"
+version: "2026-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.471.12/versions/5625/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16388"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.471.12
+
 Reglement über die Fachmaturitäten
-Vom 26. Juni 2007 (Stand 1. August 2023)
 
-Das Departement für Bildung und Kultur des Kantons Solothurn
-gestützt auf § 10 des Mittelschulgesetzes vom 25. Juni 20051)
-verfügt:
+Vom 26.06.2007 (Stand 01.08.2026)
 
-1. Allgemeines
-§ 1
-Zweck
-1
-Dieses Reglement regelt die Voraussetzungen und das Prüfungsverfahren
-zum Erwerb der Fachmaturität.
-2
-Die Fachmaturität ermöglicht den Zugang zu einer dem Fachbereich verwandten Studienrichtung an einer Fachhochschule respektive an einer
-pädagogischen Hochschule.*
-§ 2
-Geltungsbereich
-1
-Die kantonalen Fachmittelschulen bieten die Fachmaturitätsausbildung in
-den Berufsfeldern Gesundheit, Soziale Arbeit und Pädagogik an.
-2
-Bei ungenügender Nachfrage wird die Fachmaturitätsausbildung nicht
-durchgeführt. Stattdessen wird der Zugang zu ausserkantonalen Angeboten ermöglicht.
-§ 3
-Interkantonale Regelungen
-1
-Der Unterricht, die Ausgestaltung der geforderten Zusatzleistungen und
-die Durchführung der Prüfungen richten sich nach den Vorgaben des Reglements der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der Abschlüsse von Fachmittelschulen
-vom 25. Oktober 2018 2).
-§ 4
-Zuständigkeit der Mittelschulkonferenz
-1
-Die Mittelschulkonferenz setzt Anmeldefristen und Prüfungstermine fest
-und entscheidet über die Durchführung der Fachmaturitäten.
-2
-Sie kann ergänzende Bestimmungen zu den Praktika der Berufsfelder Gesundheit und Soziale Arbeit, zum Praxiseinsatz des Berufsfelds Pädagogik
-und zur Fachmaturitätsarbeit erlassen.*
-§ 5
-Voraussetzungen für die Erteilung des Fachmaturitätszeugnisses*
-1
-Die Fachmittelschule erteilt das Fachmaturitätszeugnis, wenn folgende
-Leistungen erbracht sind:*
-a)
-Erwerb des Fachmittelschulausweises im gewählten Berufsfeld;
-1)
-2)
+Das Departement für Bildung, Kultur und Sport des Kantons Solothurn
 
-BGS 414.11.
-Rechtssammlung EDK 4.2.1.2 (www.edk.ch).
+gestützt auf § 10 des Mittelschulgesetzes vom 25. Juni 2005[^1]
+
+erlässt:
+
+# 1. Allgemeines
+
+###### § 1 Zweck
+
+<sup>1</sup> Dieses Reglement regelt die Voraussetzungen und das Prüfungsverfahren zum Erwerb der Fachmaturität.
+
+<sup>2</sup> Die Fachmaturität ermöglicht den Zugang zu einer dem Fachbereich verwandten Studienrichtung an einer Fachhochschule respektive an einer pädagogischen Hochschule.\*
+
+###### § 2 Geltungsbereich
+
+<sup>1</sup> Die kantonalen Fachmittelschulen bieten die Fachmaturitätsausbildung in den Berufsfeldern Gesundheit, Soziale Arbeit und Pädagogik an.
+
+<sup>2</sup> Bei ungenügender Nachfrage wird die Fachmaturitätsausbildung nicht durchgeführt. Stattdessen wird der Zugang zu ausserkantonalen Angeboten ermöglicht.
+
+###### § 3 Interkantonale Regelungen
+
+<sup>1</sup> Der Unterricht, die Ausgestaltung der geforderten Zusatzleistungen und die Durchführung der Prüfungen richten sich nach den Vorgaben des Reglements der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018 [^2].
+
+###### § 4 Zuständigkeit der Mittelschulkonferenz
+
+<sup>1</sup> Die Mittelschulkonferenz setzt Anmeldefristen und Prüfungstermine fest und entscheidet über die Durchführung der Fachmaturitäten.
+
+<sup>2</sup> Sie kann ergänzende Bestimmungen zu den Praktika der Berufsfelder Gesundheit und Soziale Arbeit, zum Praxiseinsatz des Berufsfelds Pädagogik und zur Fachmaturitätsarbeit erlassen.\*
+
+###### § 5 Voraussetzungen für die Erteilung des Fachmaturitätszeugnisses\*
+
+<sup>1</sup> Die Fachmittelschule erteilt das Fachmaturitätszeugnis, wenn folgende Leistungen erbracht sind:\*
+
+- a) Erwerb des Fachmittelschulausweises im gewählten Berufsfeld;
+- b)\* bestandenes Praktikum im gewählten Berufsfeld beziehungsweise absolvierter Praxiseinsatz und bestandene Abschlussprüfungen in der ergänzten Allgemeinbildung im Berufsfeld Pädagogik; und
+- c) eine mindestens als genügend bewertete Fachmaturitätsarbeit im gewählten Berufsfeld.
+
+###### § 5<sup>bis</sup>\* Berufsfeldwechsel nach Erwerb des Fachmittelschulausweises
+
+<sup>1</sup> Der Schüler oder die Schülerin kann das Berufsfeld nach Erwerb des Fachmittelschulausweises im Hinblick auf das Absolvieren der Fachmaturität in einem anderen Berufsfeld wechseln.
+
+<sup>2</sup> Um den Erwerb der fehlenden berufsfeldspezifischen Kompetenzen sicherzustellen, müssen die berufsfeldspezifischen Ausbildungssemester der Fachmittelschule wiederholt werden.
+
+<sup>3</sup> Bei einem Wechsel des Berufsfeldes nach Erwerb des Fachmittelschulausweises besteht kein Anspruch auf den Besuch der Fachmittelschule am bisherigen Schulort.
+
+###### § 6 Noten
+
+<sup>1</sup> Die Bewertung der schriftlichen und der mündlichen Prüfungen sowie der Fachmaturitätsarbeit wird in ganzen und halben Noten ausgedrückt. 6 ist die beste, 1 die schlechteste Note.
+
+# 2. Berufsfelder Gesundheit und Soziale Arbeit
+
+###### § 7 Praktikum
+
+<sup>1</sup> Das berufsspezifische Praktikum zum Erwerb der Fachmaturität im Berufsfeld Gesundheit beziehungsweise Soziale Arbeit ist ein begleiteter, strukturierter und ausgewerteter vollzeitlicher Einsatz in einer anerkannten Institution des Gesundheitswesens beziehungsweise im Sozialbereich.
+
+###### § 8 Nachweis und Genehmigung des Praktikums
+
+<sup>1</sup> Mit der Anmeldung zur Fachmaturität ist der Praktikumsplatz nachzuweisen.
+
+<sup>2</sup> Der Praktikumsvertrag bedarf der Genehmigung durch die Fachmittelschule.
+
+###### § 9\* Beginn und Dauer des Praktikums
+
+<sup>1</sup> Das Praktikum beginnt nach Erhalt des Fachmittelschulausweises in der Regel im September. Die Praktikumsvorbereitung erfolgt im vorangehenden Monat.
+
+<sup>2</sup> Das Praktikum dauert mindestens 24 Wochen einschliesslich dem gesetzlichen Ferienanspruch.
+
+<sup>3</sup> Die Vorbereitung und Auswertung des Praktikums sowie das Verfassen der Fachmaturitätsarbeit dauern mindestens weitere zwölf Wochen.
+
+###### § 10 Bewertung der praktischen Leistungen
+
+<sup>1</sup> Die Praktikums-Institution bewertet die praktischen Leistungen mit bestanden oder nicht bestanden.
+
+<sup>2</sup> Die Bewertung wird durch die Fachmittelschule eröffnet.
+
+<sup>3</sup> Ein nicht bestandenes Praktikum kann einmal wiederholt werden.
+
+###### § 11 Fachmaturitätsarbeit
+
+<sup>1</sup> Die Fachmaturitätsarbeit beinhaltet in der Regel einen Praktikumsbericht mit Evaluation und greift ein Thema oder eine Fragestellung aus dem Praktikum vertieft auf.\*
+
+<sup>2</sup> Sie ist schriftlich vorzulegen und mündlich zu präsentieren. Für die Gesamtnote zählt die schriftliche Arbeit zu zwei Dritteln, die mündliche Präsentation zu einem Drittel.\*
+
+<sup>3</sup> Die Lehrpersonen der Fachmittelschule bewerten die Fachmaturitätsarbeit unter Beizug von Fachpersonen.\*
+
+###### § 12\* …
+
+# 3. Berufsfeld Pädagogik
+
+###### § 13 Ergänzte Allgemeinbildung
+
+<sup>1</sup> Die Schüler und Schülerinnen eignen sich die ergänzte Allgemeinbildung im Berufsfeld Pädagogik im Klassenunterricht und durch selbstständiges Lernen an.\*
+
+<sup>2</sup> Der Unterricht dauert zwei Semester und umfasst:\*
+
+- a)\* Deutsch
+- b)\* Französisch oder Englisch
+- c)\* Mathematik
+- d)\* Naturwissenschaften: Biologie und Chemie und Physik
+- e)\* …
+- f)\* …
+- g)\* Geistes- und Sozialwissenschaften: Geschichte und Geografie
+- h)\* …
+- i)\* Informatik
+- j)\* Musik und Bildnerisches Gestalten
+- k)\* Angewandte Pädagogik und Psychologie
+
+<sup>3</sup> Ergänzend vertiefen und erweitern die Schüler und Schülerinnen die Inhalte des Unterrichts selbstständig.\*
+
+###### § 13<sup>bis</sup>\* Befreiung vom Unterricht und von der Prüfung
+
+<sup>1</sup> Wer in Französisch oder in Englisch ein international anerkanntes Sprachenzertifikat auf mindestens Niveau B2 des Gemeinsamen Europäischen Referenzrahmens (GER) erworben hat, kann vom Unterricht und von der Prüfung befreit werden. Die im Zertifikat nachgewiesenen Leistungen werden in die Prüfungsnote umgerechnet.
+
+<sup>2</sup> Die Liste der anerkannten Fremdsprachendiplome im Rahmen der Qualifikationsverfahren für die Berufsmaturität und für die kaufmännische Grundbildung findet Anwendung [^3].
+
+###### § 13<sup>ter</sup>\* Praxiseinsatz
+
+<sup>1</sup> Im ersten Semester absolvieren die Schüler und Schülerinnen während zwei Tagen pro Woche einen strukturierten, begleiteten Praxiseinsatz an der Solothurner Volksschule in den Zyklen 1 und 2 (Kindergarten und Primarstufe).
+
+<sup>2</sup> Der Praxiseinsatz ist ein obligatorischer Bestandteil der Fachmaturität Pädagogik.
+
+<sup>3</sup> Ein als besucht attestierter Praxiseinsatz ist Voraussetzung für die Erarbeitung der Fachmaturitätsarbeit.
+
+###### § 14 Fachmaturitätsarbeit
+
+<sup>1</sup> Die Fachmaturitätsarbeit hat einen engen Bezug zum Praxiseinsatz. Sie greift ein Thema oder eine Fragestellung aus dem Praxiseinsatz vertieft auf.\*
+
+<sup>2</sup> Der Schüler oder die Schülerin legt die Fachmaturitätsarbeit schriftlich vor und präsentiert sie mündlich. Für die Gesamtnote zählt die schriftliche Arbeit zu zwei Dritteln, die mündliche Präsentation zu einem Drittel.\*
+
+<sup>3</sup> Die Lehrpersonen der Fachmittelschule betreuen und bewerten die Fachmaturitätsarbeit.\*
+
+###### § 15\* …
+
+###### § 15<sup>bis</sup>\* Anmeldepflicht
+
+<sup>1</sup> Der Schüler oder die Schülerin meldet sich bis spätestens Ende des ersten Semesters des Abschlussjahres zur Abschlussprüfung an.
+
+###### § 16 Prüfungen
+
+<sup>1</sup> Zur Abschlussprüfung werden Schüler und Schülerinnen zugelassen, welche eine mindestens mit der Gesamtnote 4 bewertete Fachmaturitätsarbeit verfasst und die Prüfungsgebühr entrichtet haben.\*
+
+<sup>2</sup> Es werden geprüft:
+
+- a)\* Deutsch: schriftlich (180 Minuten) und mündlich (15 Minuten);
+- b)\* Französisch oder Englisch: schriftlich (120 Minuten) und mündlich (15 Minuten);
+- c)\* Mathematik: schriftlich (120 Minuten) und mündlich (15 Minuten);
+- d) Naturwissenschaften:
+  -  Biologie: schriftlich (60 Minuten) oder mündlich (15 Minuten);
+  -  Chemie: schriftlich (60 Minuten) oder mündlich (15 Minuten);
+  -  Physik: schriftlich (60 Minuten) oder mündlich (15 Minuten);
+- e) Geistes- und Sozialwissenschaften:
+  -  Geschichte: schriftlich (60 Minuten) oder mündlich (15 Minuten);
+  -  Geografie: schriftlich (60 Minuten) oder mündlich (15 Minuten).
+
+<sup>2<sup>bis</sup></sup> Gegenstand der mündlichen Prüfungen können auch persönliche Arbeits- und Lernportfolios sein.\*
+
+<sup>3</sup> Die Abteilungsleitung der Fachmittelschule bestimmt die Form der Prüfungen in den Naturwissenschaften und in den Geistes- und Sozialwissenschaften.\*
+
+###### § 17 Bewertung der Prüfung\*
+
+<sup>1</sup> Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen zusammen. Sie werden auf ganze oder halbe Noten gerundet.\*
+
+###### § 18 Bestehen der Prüfung\*
+
+<sup>1</sup> Die Fachmaturität wird erteilt, wenn
+
+- a)\* der Durchschnitt aller fünf Noten der Prüfungsfächer und der Gesamtnote für die Fachmaturitätsarbeit mindestens 4 beträgt;
+- b)\* höchstens zwei Noten der Prüfungsfächer ungenügend sind;
+- c) die Summe der Notenabweichungen von 4 nach unten nicht mehr als 1 beträgt.
+
+###### § 19 Wiederholung der Prüfung und der Fachmaturitätsarbeit\*
+
+<sup>1</sup> Wer die Fachmaturitätsprüfung nicht bestanden hat, kann sie einmal an der nächsten Prüfungssession wiederholen.\*
+
+<sup>2</sup> Die Wiederholung umfasst sämtliche Prüfungsfächer, in denen keine genügende Prüfungsnote erreicht wurde.\*
+
+<sup>3</sup> Wer die Fachmaturitätsarbeit ungenügend abgeschlossen hat, wiederholt das ganze Fachmaturitätsjahr.\*
+
+# 4. Kosten
+
+###### § 20 Erhebung der Einschreibegebühr\*
+
+<sup>1</sup> Mit der Anmeldung zur Fachmaturität ist eine Einschreibegebühr von 300 Franken zu entrichten.\*
+
+<sup>2</sup> Bei Nichtantreten und Abbruch des Lehrganges, des Praktikums oder des Praxiseinsatzes besteht kein Anspruch auf Rückerstattung.\*
+
+###### § 20<sup>bis</sup>\* Erhebung der Prüfungsgebühr
+
+<sup>1</sup> Der Schüler oder die Schülerin entrichtet nach der Anmeldung zur Abschlussprüfung die Prüfungsgebühr. Die Gebühr richtet sich nach dem Gebührentarif vom 8. März 2016[^4].
+
+<sup>2</sup> Bei Fernbleiben oder Prüfungsabbruch ohne wichtigen Grund besteht kein Anspruch auf Rückerstattung der Prüfungsgebühr; eine Anrechnung für eine spätere Prüfung ist ausgeschlossen.
+
+<sup>3</sup> Für die Wiederholung der Abschlussprüfung ist die Prüfungsgebühr erneut zu entrichten.
+
+###### § 21 Entschädigung\*
+
+<sup>1</sup> Es besteht kein Anspruch auf Entschädigungen während der Praktika für die Fachmaturitäten in den Berufsfeldern Gesundheit und Soziale Arbeit. Eine allfällige Entschädigung ist Sache der Institution, die den Praktikumsplatz anbietet.\*
+
+<sup>2</sup> Der Praxiseinsatz im Berufsfeld Pädagogik wird nicht entschädigt.\*
+
+# 5. Rechtspflege
+
+###### § 22 Rechtsmittel
+
+<sup>1</sup> Gegen Verfügungen aufgrund dieses Reglementes kann innerhalb von zehn Tagen beim Departement Beschwerde geführt werden.\*
+
+<sup>2</sup> Die Bewertung der mündlichen Präsentation der Fachmaturitätsarbeit ist nur im Rahmen der Gesamtnote anfechtbar.
+
+<sup>3</sup> …\*
+
+# 5<sup>bis</sup>. …\*
+
+###### § 22<sup>bis</sup>\* …
+
+# 5<sup>ter</sup> Übergangsbestimmungen\*
+
+###### § 22<sup>ter</sup>\* Übergangsbestimmungen zur Änderung vom 17. Juli 2023
+
+<sup>1</sup> Für die Fachmaturitätsausbildung, welche im Schuljahr 2023/2024 startet, gelten die Bestimmungen des Reglements über die Fachmaturitäten vom 26. Juni 2007 in der Fassung vom 1. September 2020 (bisherige Bestimmungen).
+
+<sup>2</sup> Schüler und Schülerinnen, welche die Prüfung im Frühling 2024 nicht bestehen, können die Prüfung ein Jahr später nach den bisherigen Bestimmungen wiederholen.
+
+<sup>3</sup> Schüler und Schülerinnen, deren Fachmaturitätsarbeit im Schuljahr 2023/2024 als ungenügend bewertet wurde, wiederholen das vollständige Fachmaturitätsjahr nach den neuen Bestimmungen.
+
+# 6. Schlussbestimmung
+
+###### § 23 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt am 1. August 2007 in Kraft.
+
+Publiziert im Amtsblatt vom 13. Juli 2007.
 
 GS 102, 166
 
-1
-
-414.471.12
-b)*
-c)
-
-bestandenes Praktikum im gewählten Berufsfeld beziehungsweise
-absolvierter Praxiseinsatz und bestandene Abschlussprüfungen in
-der ergänzten Allgemeinbildung im Berufsfeld Pädagogik; und
-eine mindestens als genügend bewertete Fachmaturitätsarbeit im
-gewählten Berufsfeld.
-
-§ 5bis* Berufsfeldwechsel nach Erwerb des Fachmittelschulausweises
-1
-Der Schüler oder die Schülerin kann das Berufsfeld nach Erwerb des Fachmittelschulausweises im Hinblick auf das Absolvieren der Fachmaturität in
-einem anderen Berufsfeld wechseln.
-2
-Um den Erwerb der fehlenden berufsfeldspezifischen Kompetenzen sicherzustellen, müssen die berufsfeldspezifischen Ausbildungssemester der
-Fachmittelschule wiederholt werden.
-3
-Bei einem Wechsel des Berufsfeldes nach Erwerb des Fachmittelschulausweises besteht kein Anspruch auf den Besuch der Fachmittelschule am bisherigen Schulort.
-§ 6
-Noten
-1
-Die Bewertung der schriftlichen und der mündlichen Prüfungen sowie der
-Fachmaturitätsarbeit wird in ganzen und halben Noten ausgedrückt. 6 ist
-die beste, 1 die schlechteste Note.
-
-2. Berufsfelder Gesundheit und Soziale Arbeit
-§ 7
-Praktikum
-1
-Das berufsspezifische Praktikum zum Erwerb der Fachmaturität im Berufsfeld Gesundheit beziehungsweise Soziale Arbeit ist ein begleiteter, strukturierter und ausgewerteter vollzeitlicher Einsatz in einer anerkannten Institution des Gesundheitswesens beziehungsweise im Sozialbereich.
-§ 8
-Nachweis und Genehmigung des Praktikums
-1
-Mit der Anmeldung zur Fachmaturität ist der Praktikumsplatz nachzuweisen.
-2
-Der Praktikumsvertrag bedarf der Genehmigung durch die Fachmittelschule.
-§ 9*
-Beginn und Dauer des Praktikums
-1
-Das Praktikum beginnt nach Erhalt des Fachmittelschulausweises in der
-Regel im September. Die Praktikumsvorbereitung erfolgt im vorangehenden Monat.
-2
-Das Praktikum dauert mindestens 24 Wochen einschliesslich dem gesetzlichen Ferienanspruch.
-3
-Die Vorbereitung und Auswertung des Praktikums sowie das Verfassen
-der Fachmaturitätsarbeit dauern mindestens weitere zwölf Wochen.
-§ 10
-Bewertung der praktischen Leistungen
-1
-Die Praktikums-Institution bewertet die praktischen Leistungen mit bestanden oder nicht bestanden.
-2
-
-414.471.12
-Die Bewertung wird durch die Fachmittelschule eröffnet.
-3
-Ein nicht bestandenes Praktikum kann einmal wiederholt werden.
-2
-
-§ 11
-Fachmaturitätsarbeit
-1
-Die Fachmaturitätsarbeit beinhaltet in der Regel einen Praktikumsbericht
-mit Evaluation und greift ein Thema oder eine Fragestellung aus dem Praktikum vertieft auf.*
-2
-Sie ist schriftlich vorzulegen und mündlich zu präsentieren. Für die Gesamtnote zählt die schriftliche Arbeit zu zwei Dritteln, die mündliche Präsentation zu einem Drittel.*
-3
-Die Lehrpersonen der Fachmittelschule bewerten die Fachmaturitätsarbeit unter Beizug von Fachpersonen.*
-§ 12*
-
-…
-
-3. Berufsfeld Pädagogik
-§ 13
-Ergänzte Allgemeinbildung
-1
-Die Schüler und Schülerinnen eignen sich die ergänzte Allgemeinbildung
-im Berufsfeld Pädagogik im Klassenunterricht und durch selbstständiges
-Lernen an.*
-2
-Der Unterricht dauert zwei Semester und umfasst:*
-a)*
-Deutsch
-b)* Französisch oder Englisch
-c)*
-Mathematik
-d)* Naturwissenschaften: Biologie und Chemie und Physik
-e)*
-…
-f)*
-…
-g)* Geistes- und Sozialwissenschaften: Geschichte und Geografie
-h)* …
-i)*
-Informatik
-j)*
-Musik und Bildnerisches Gestalten
-k)*
-Angewandte Pädagogik und Psychologie
-3
-Ergänzend vertiefen und erweitern die Schüler und Schülerinnen die Inhalte des Unterrichts selbstständig.*
-§ 13bis* Befreiung vom Unterricht und von der Prüfung
-1
-Wer in Französisch oder in Englisch ein international anerkanntes Sprachenzertifikat auf mindestens Niveau B2 des Gemeinsamen Europäischen
-Referenzrahmens (GER) erworben hat, kann vom Unterricht und von der
-Prüfung befreit werden. Die im Zertifikat nachgewiesenen Leistungen werden in die Prüfungsnote umgerechnet.
-2
-Die Liste der anerkannten Fremdsprachendiplome im Rahmen der Qualifikationsverfahren für die Berufsmaturität und für die kaufmännische
-Grundbildung findet Anwendung 1).
-
-1)
-
-Berufsmaturität (www.sbfi.admin.ch).
-
-3
-
-414.471.12
-§ 13ter* Praxiseinsatz
-1
-Im ersten Semester absolvieren die Schüler und Schülerinnen während
-zwei Tagen pro Woche einen strukturierten, begleiteten Praxiseinsatz an
-der Solothurner Volksschule in den Zyklen 1 und 2 (Kindergarten und Primarstufe).
-2
-Der Praxiseinsatz ist ein obligatorischer Bestandteil der Fachmaturität Pädagogik.
-3
-Ein als besucht attestierter Praxiseinsatz ist Voraussetzung für die Erarbeitung der Fachmaturitätsarbeit.
-§ 14
-Fachmaturitätsarbeit
-1
-Die Fachmaturitätsarbeit hat einen engen Bezug zum Praxiseinsatz. Sie
-greift ein Thema oder eine Fragestellung aus dem Praxiseinsatz vertieft
-auf.*
-2
-Der Schüler oder die Schülerin legt die Fachmaturitätsarbeit schriftlich vor
-und präsentiert sie mündlich. Für die Gesamtnote zählt die schriftliche
-Arbeit zu zwei Dritteln, die mündliche Präsentation zu einem Drittel.*
-3
-Die Lehrpersonen der Fachmittelschule betreuen und bewerten die Fachmaturitätsarbeit.*
-§ 15*
-
-…
-
-§ 16
-Prüfungen
-1
-Zu den Abschlussprüfungen wird zugelassen, wer eine mindestens mit der
-Gesamtnote 4 bewertete Fachmaturitätsarbeit verfasst hat.
-2
-Es werden geprüft:
-a)*
-Deutsch: schriftlich (180 Minuten) und mündlich (15 Minuten);
-b)* Französisch oder Englisch: schriftlich (120 Minuten) und mündlich
-(15 Minuten);
-c)*
-Mathematik: schriftlich (120 Minuten) und mündlich (15 Minuten);
-d)
-Naturwissenschaften:
-1.*
-Biologie: schriftlich (60 Minuten) oder mündlich (15 Minuten);
-2.*
-Chemie: schriftlich (60 Minuten) oder mündlich (15 Minuten);
-3.*
-Physik: schriftlich (60 Minuten) oder mündlich (15 Minuten);
-e)
-Geistes- und Sozialwissenschaften:
-1.*
-Geschichte: schriftlich (60 Minuten) oder mündlich (15 Minuten);
-2.*
-Geografie: schriftlich (60 Minuten) oder mündlich (15 Minuten).
-2bis
-Gegenstand der mündlichen Prüfungen können auch persönliche
-Arbeits- und Lernportfolios sein.*
-3
-Die Abteilungsleitung der Fachmittelschule bestimmt die Form der Prüfungen in den Naturwissenschaften und in den Geistes- und Sozialwissenschaften.*
-§ 17
-Bewertung der Prüfung*
-1
-Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen zusammen. Sie werden auf ganze oder halbe Noten gerundet.*
-4
-
-414.471.12
-§ 18
-Bestehen der Prüfung*
-1
-Die Fachmaturität wird erteilt, wenn
-a)*
-der Durchschnitt aller fünf Noten der Prüfungsfächer und der Gesamtnote für die Fachmaturitätsarbeit mindestens 4 beträgt;
-b)* höchstens zwei Noten der Prüfungsfächer ungenügend sind;
-c)
-die Summe der Notenabweichungen von 4 nach unten nicht mehr
-als 1 beträgt.
-§ 19
-Wiederholung der Prüfung und der Fachmaturitätsarbeit*
-1
-Wer die Fachmaturitätsprüfung nicht bestanden hat, kann sie einmal an
-der nächsten Prüfungssession wiederholen.*
-2
-Die Wiederholung umfasst sämtliche Prüfungsfächer, in denen keine genügende Prüfungsnote erreicht wurde.*
-3
-Wer die Fachmaturitätsarbeit ungenügend abgeschlossen hat, wiederholt
-das ganze Fachmaturitätsjahr.*
-
-4. Kosten
-§ 20
-Gebühr
-1
-Mit der Anmeldung zur Fachmaturität ist eine Gebühr von 500 Franken
-zu entrichten.
-2
-Bei Abbruch des Lehrganges oder des Praktikums und bei Nichtantreten
-zu den Prüfungen besteht kein Anspruch auf Rückerstattung.
-§ 21
-Entschädigung*
-1
-Es besteht kein Anspruch auf Entschädigungen während der Praktika für
-die Fachmaturitäten in den Berufsfeldern Gesundheit und Soziale Arbeit.
-Eine allfällige Entschädigung ist Sache der Institution, die den Praktikumsplatz anbietet.*
-2
-Der Praxiseinsatz im Berufsfeld Pädagogik wird nicht entschädigt.*
-
-5. Rechtspflege
-§ 22
-Rechtsmittel
-1
-Gegen Verfügungen aufgrund dieses Reglementes kann innerhalb von
-zehn Tagen beim Departement für Bildung und Kultur Beschwerde geführt
-werden.
-2
-Die Bewertung der mündlichen Präsentation der Fachmaturitätsarbeit ist
-nur im Rahmen der Gesamtnote anfechtbar.
-3
-…*
-
-5bis. …*
-§ 22bis* …
-5
-
-414.471.12
-5ter Übergangsbestimmungen*
-§ 22ter* Übergangsbestimmungen zur Änderung vom 17. Juli 2023
-1
-Für die Fachmaturitätsausbildung, welche im Schuljahr 2023/2024 startet,
-gelten die Bestimmungen des Reglements über die Fachmaturitäten vom
-26. Juni 2007 in der Fassung vom 1. September 2020 (bisherige Bestimmungen).
-2
-Schüler und Schülerinnen, welche die Prüfung im Frühling 2024 nicht bestehen, können die Prüfung ein Jahr später nach den bisherigen Bestimmungen wiederholen.
-3
-Schüler und Schülerinnen, deren Fachmaturitätsarbeit im Schuljahr
-2023/2024 als ungenügend bewertet wurde, wiederholen das vollständige
-Fachmaturitätsjahr nach den neuen Bestimmungen.
-
-6. Schlussbestimmung
-§ 23
-Inkrafttreten
-1
-Dieses Reglement tritt am 1. August 2007 in Kraft.
-Publiziert im Amtsblatt vom 13. Juli 2007.
-
-6
-
-414.471.12
-* Änderungstabelle - Nach Beschluss
-Beschluss
-11.03.2009
-30.03.2010
-30.03.2010
-30.03.2010
-30.03.2010
-19.11.2012
-19.11.2012
-19.11.2012
-19.11.2012
-19.11.2012
-19.11.2012
-
-Inkrafttreten
-01.01.2009
-01.08.2010
-01.08.2010
-01.08.2010
-01.08.2010
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-
-19.11.2012
-
-01.08.2013
-
-19.11.2012
-
-01.08.2013
-
-19.11.2012
-
-01.08.2013
-
-19.11.2012
-
-01.08.2013
-
-19.11.2012
-19.11.2012
-
-01.08.2013
-01.08.2013
-
-Element
-§ 22 Abs. 3
-§9
-§ 11 Abs. 1
-§ 12 Abs. 4
-§ 15 Abs. 4
-§ 13 Abs. 2, b)
-§ 13bis
-§ 16 Abs. 2, a)
-§ 16 Abs. 2, b)
-§ 16 Abs. 2, c)
-§ 16 Abs. 2, d),
-1.
-§ 16 Abs. 2, d),
-2.
-§ 16 Abs. 2, d),
-3.
-§ 16 Abs. 2, e),
-1.
-§ 16 Abs. 2, e),
-2.
-§ 16 Abs. 3
-§ 17
-
-19.11.2012
-19.11.2012
-
-01.08.2013
-01.08.2013
-
-§ 17 Abs. 1
-§ 18
-
-19.11.2012
-19.11.2012
-19.11.2012
-
-01.08.2013
-01.08.2013
-01.08.2013
-
-§ 18 Abs. 1, a)
-§ 18 Abs. 1, b)
-§ 19
-
-19.11.2012
-19.11.2012
-18.05.2020
-18.05.2020
-18.05.2020
-18.05.2020
-17.07.2023
-17.07.2023
-17.07.2023
-
-01.08.2013
-01.08.2013
-01.09.2020
-18.05.2020
-18.05.2020
-01.09.2020
-01.08.2023
-01.08.2023
-01.08.2023
-
-§ 19 Abs. 1
-§ 19 Abs. 2
-Titel 5bis.
-Titel 5bis.
-§ 22bis
-§ 22bis
-§ 1 Abs. 2
-§ 4 Abs. 2
-§5
-
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-
-§ 5 Abs. 1
-§ 5 Abs. 1, b)
-§ 5bis
-§ 11 Abs. 2
-§ 11 Abs. 3
-§ 12
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 13 Abs. 2, a)
-§ 13 Abs. 2, b)
-
-Änderung
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-
-geändert
-
-GS 2012, 77
-
-eingefügt
-
-GS 2012, 77
-
-geändert
-
-GS 2012, 77
-
-geändert
-
-GS 2012, 77
-
-geändert
-Sachüberschrift
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2020, 25
-GS 2020, 25
-GS 2020, 25
-GS 2020, 25
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-
-7
-
-414.471.12
-Beschluss
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-
-Inkrafttreten
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-
-Element
-§ 13 Abs. 2, c)
-§ 13 Abs. 2, d)
-§ 13 Abs. 2, e)
-§ 13 Abs. 2, f)
-§ 13 Abs. 2, g)
-§ 13 Abs. 2, h)
-§ 13 Abs. 2, i)
-§ 13 Abs. 2, j)
-§ 13 Abs. 2, k)
-§ 13 Abs. 3
-§ 13ter
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 14 Abs. 3
-§ 15
-§ 16 Abs. 2bis
-§ 19
-
-17.07.2023
-17.07.2023
-
-01.08.2023
-01.08.2023
-
-§ 19 Abs. 3
-§ 21
-
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-
-§ 21 Abs. 1
-§ 21 Abs. 2
-Titel 5ter
-§ 22ter
-
-8
-
-Änderung
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-Sachüberschrift
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-
-414.471.12
-* Änderungstabelle - Nach Artikel
-Element
-§ 1 Abs. 2
-§ 4 Abs. 2
-§5
-
-Beschluss
-17.07.2023
-17.07.2023
-17.07.2023
-
-Inkrafttreten
-01.08.2023
-01.08.2023
-01.08.2023
-
-GS Fundstelle
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2010
-01.08.2010
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2010
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2013
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2013
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2023
-01.08.2010
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-
-Änderung
-eingefügt
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-
-§ 5 Abs. 1
-§ 5 Abs. 1, b)
-§ 5bis
-§9
-§ 11 Abs. 1
-§ 11 Abs. 2
-§ 11 Abs. 3
-§ 12
-§ 12 Abs. 4
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 13 Abs. 2, a)
-§ 13 Abs. 2, b)
-§ 13 Abs. 2, b)
-§ 13 Abs. 2, c)
-§ 13 Abs. 2, d)
-§ 13 Abs. 2, e)
-§ 13 Abs. 2, f)
-§ 13 Abs. 2, g)
-§ 13 Abs. 2, h)
-§ 13 Abs. 2, i)
-§ 13 Abs. 2, j)
-§ 13 Abs. 2, k)
-§ 13 Abs. 3
-§ 13bis
-§ 13ter
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 14 Abs. 3
-§ 15
-§ 15 Abs. 4
-§ 16 Abs. 2, a)
-§ 16 Abs. 2, b)
-§ 16 Abs. 2, c)
-§ 16 Abs. 2, d),
-1.
-§ 16 Abs. 2, d),
-2.
-§ 16 Abs. 2, d),
-3.
-§ 16 Abs. 2, e),
-1.
-§ 16 Abs. 2, e),
-2.
-§ 16 Abs. 2bis
-§ 16 Abs. 3
-
-17.07.2023
-17.07.2023
-17.07.2023
-30.03.2010
-30.03.2010
-17.07.2023
-17.07.2023
-17.07.2023
-30.03.2010
-17.07.2023
-17.07.2023
-17.07.2023
-19.11.2012
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-19.11.2012
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-17.07.2023
-30.03.2010
-19.11.2012
-19.11.2012
-19.11.2012
-19.11.2012
-19.11.2012
-
-01.08.2013
-
-geändert
-
-GS 2012, 77
-
-19.11.2012
-
-01.08.2013
-
-eingefügt
-
-GS 2012, 77
-
-19.11.2012
-
-01.08.2013
-
-geändert
-
-GS 2012, 77
-
-19.11.2012
-
-01.08.2013
-
-geändert
-
-GS 2012, 77
-
-17.07.2023
-19.11.2012
-
-01.08.2023
-01.08.2013
-
-eingefügt
-geändert
-
-GS 2023, 34
-GS 2012, 77
-
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2012, 77
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2012, 77
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-
-9
-
-414.471.12
-Element
-§ 17
-
-Beschluss
-19.11.2012
-
-Inkrafttreten
-01.08.2013
-
-§ 17 Abs. 1
-§ 18
-
-19.11.2012
-19.11.2012
-
-01.08.2013
-01.08.2013
-
-§ 18 Abs. 1, a)
-§ 18 Abs. 1, b)
-§ 19
-
-19.11.2012
-19.11.2012
-19.11.2012
-
-01.08.2013
-01.08.2013
-01.08.2013
-
-§ 19
-
-17.07.2023
-
-01.08.2023
-
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 19 Abs. 3
-§ 21
-
-19.11.2012
-19.11.2012
-17.07.2023
-17.07.2023
-
-01.08.2013
-01.08.2013
-01.08.2023
-01.08.2023
-
-§ 21 Abs. 1
-§ 21 Abs. 2
-§ 22 Abs. 3
-Titel 5bis.
-Titel 5bis.
-§ 22bis
-§ 22bis
-Titel 5ter
-§ 22ter
-
-17.07.2023
-17.07.2023
-11.03.2009
-18.05.2020
-18.05.2020
-18.05.2020
-18.05.2020
-17.07.2023
-17.07.2023
-
-01.08.2023
-01.08.2023
-01.01.2009
-18.05.2020
-01.09.2020
-18.05.2020
-01.09.2020
-01.08.2023
-01.08.2023
-
-10
-
-Änderung
-Sachüberschrift
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-Sachüberschrift
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2012, 77
-GS 2023, 34
-GS 2012, 77
-GS 2012, 77
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2023, 34
-GS 2020, 25
-GS 2020, 25
-GS 2020, 25
-GS 2020, 25
-GS 2023, 34
-GS 2023, 34
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 26.06.2007 | 01.08.2007 | Erlass | Erstfassung | GS 102, 166 |
+| 11.03.2009 | 01.01.2009 | § 22 Abs. 3 | aufgehoben | - |
+| 30.03.2010 | 01.08.2010 | § 9 | totalrevidiert | - |
+| 30.03.2010 | 01.08.2010 | § 11 Abs. 1 | geändert | - |
+| 30.03.2010 | 01.08.2010 | § 12 Abs. 4 | geändert | - |
+| 30.03.2010 | 01.08.2010 | § 15 Abs. 4 | geändert | - |
+| 19.11.2012 | 01.08.2013 | § 13 Abs. 2, b) | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 13<sup>bis</sup> | eingefügt | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, a) | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, b) | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, c) | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, d), 1. | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, d), 2. | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, d), 3. | eingefügt | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, e), 1. | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, e), 2. | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 3 | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 17 | Sachüberschrift geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 17 Abs. 1 | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 18 | Sachüberschrift geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 18 Abs. 1, a) | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 18 Abs. 1, b) | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 19 | Sachüberschrift geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 19 Abs. 1 | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 19 Abs. 2 | geändert | GS 2012, 77 |
+| 18.05.2020 | 18.05.2020 | Titel 5<sup>bis</sup>. | eingefügt | GS 2020, 25 |
+| 18.05.2020 | 01.09.2020 | Titel 5<sup>bis</sup>. | aufgehoben | GS 2020, 25 |
+| 18.05.2020 | 18.05.2020 | § 22<sup>bis</sup> | eingefügt | GS 2020, 25 |
+| 18.05.2020 | 01.09.2020 | § 22<sup>bis</sup> | aufgehoben | GS 2020, 25 |
+| 17.07.2023 | 01.08.2023 | § 1 Abs. 2 | eingefügt | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 4 Abs. 2 | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 5 | Sachüberschrift geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 5 Abs. 1 | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 5 Abs. 1, b) | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 5<sup>bis</sup> | eingefügt | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 11 Abs. 2 | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 11 Abs. 3 | eingefügt | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 12 | aufgehoben | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 1 | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 2 | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 2, a) | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 2, b) | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 2, c) | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 2, d) | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 2, e) | aufgehoben | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 2, f) | aufgehoben | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 2, g) | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 2, h) | aufgehoben | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 2, i) | eingefügt | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 2, j) | eingefügt | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 2, k) | eingefügt | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13 Abs. 3 | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 13<sup>ter</sup> | eingefügt | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 14 Abs. 1 | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 14 Abs. 2 | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 14 Abs. 3 | eingefügt | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 15 | aufgehoben | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 16 Abs. 2<sup>bis</sup> | eingefügt | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 19 | Sachüberschrift geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 19 Abs. 3 | eingefügt | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 21 | Sachüberschrift geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 21 Abs. 1 | geändert | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 21 Abs. 2 | eingefügt | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | Titel 5<sup>ter</sup> | eingefügt | GS 2023, 34 |
+| 17.07.2023 | 01.08.2023 | § 22<sup>ter</sup> | eingefügt | GS 2023, 34 |
+| 03.04.2026 | 01.08.2026 | § 15<sup>bis</sup> | eingefügt | GS 2026, 11 |
+| 03.04.2026 | 01.08.2026 | § 16 Abs. 1 | geändert | GS 2026, 11 |
+| 03.04.2026 | 01.08.2026 | § 20 | Sachüberschrift geändert | GS 2026, 11 |
+| 03.04.2026 | 01.08.2026 | § 20 Abs. 1 | geändert | GS 2026, 11 |
+| 03.04.2026 | 01.08.2026 | § 20 Abs. 2 | geändert | GS 2026, 11 |
+| 03.04.2026 | 01.08.2026 | § 20<sup>bis</sup> | eingefügt | GS 2026, 11 |
+| 03.04.2026 | 01.08.2026 | § 22 Abs. 1 | geändert | GS 2026, 11 |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.06.2007 | 01.08.2007 | Erstfassung | GS 102, 166 |
+| § 1 Abs. 2 | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 4 Abs. 2 | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 5 | 17.07.2023 | 01.08.2023 | Sachüberschrift geändert | GS 2023, 34 |
+| § 5 Abs. 1 | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 5 Abs. 1, b) | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 5<sup>bis</sup> | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 9 | 30.03.2010 | 01.08.2010 | totalrevidiert | - |
+| § 11 Abs. 1 | 30.03.2010 | 01.08.2010 | geändert | - |
+| § 11 Abs. 2 | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 11 Abs. 3 | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 12 | 17.07.2023 | 01.08.2023 | aufgehoben | GS 2023, 34 |
+| § 12 Abs. 4 | 30.03.2010 | 01.08.2010 | geändert | - |
+| § 13 Abs. 1 | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 13 Abs. 2 | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 13 Abs. 2, a) | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 13 Abs. 2, b) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 13 Abs. 2, b) | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 13 Abs. 2, c) | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 13 Abs. 2, d) | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 13 Abs. 2, e) | 17.07.2023 | 01.08.2023 | aufgehoben | GS 2023, 34 |
+| § 13 Abs. 2, f) | 17.07.2023 | 01.08.2023 | aufgehoben | GS 2023, 34 |
+| § 13 Abs. 2, g) | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 13 Abs. 2, h) | 17.07.2023 | 01.08.2023 | aufgehoben | GS 2023, 34 |
+| § 13 Abs. 2, i) | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 13 Abs. 2, j) | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 13 Abs. 2, k) | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 13 Abs. 3 | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 13<sup>bis</sup> | 19.11.2012 | 01.08.2013 | eingefügt | GS 2012, 77 |
+| § 13<sup>ter</sup> | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 14 Abs. 1 | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 14 Abs. 2 | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 14 Abs. 3 | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 15 | 17.07.2023 | 01.08.2023 | aufgehoben | GS 2023, 34 |
+| § 15 Abs. 4 | 30.03.2010 | 01.08.2010 | geändert | - |
+| § 15<sup>bis</sup> | 03.04.2026 | 01.08.2026 | eingefügt | GS 2026, 11 |
+| § 16 Abs. 1 | 03.04.2026 | 01.08.2026 | geändert | GS 2026, 11 |
+| § 16 Abs. 2, a) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 2, b) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 2, c) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 2, d), 1. | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 2, d), 2. | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 2, d), 3. | 19.11.2012 | 01.08.2013 | eingefügt | GS 2012, 77 |
+| § 16 Abs. 2, e), 1. | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 2, e), 2. | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 2<sup>bis</sup> | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 16 Abs. 3 | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 17 | 19.11.2012 | 01.08.2013 | Sachüberschrift geändert | GS 2012, 77 |
+| § 17 Abs. 1 | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 18 | 19.11.2012 | 01.08.2013 | Sachüberschrift geändert | GS 2012, 77 |
+| § 18 Abs. 1, a) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 18 Abs. 1, b) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 19 | 19.11.2012 | 01.08.2013 | Sachüberschrift geändert | GS 2012, 77 |
+| § 19 | 17.07.2023 | 01.08.2023 | Sachüberschrift geändert | GS 2023, 34 |
+| § 19 Abs. 1 | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 19 Abs. 2 | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 19 Abs. 3 | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 20 | 03.04.2026 | 01.08.2026 | Sachüberschrift geändert | GS 2026, 11 |
+| § 20 Abs. 1 | 03.04.2026 | 01.08.2026 | geändert | GS 2026, 11 |
+| § 20 Abs. 2 | 03.04.2026 | 01.08.2026 | geändert | GS 2026, 11 |
+| § 20<sup>bis</sup> | 03.04.2026 | 01.08.2026 | eingefügt | GS 2026, 11 |
+| § 21 | 17.07.2023 | 01.08.2023 | Sachüberschrift geändert | GS 2023, 34 |
+| § 21 Abs. 1 | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
+| § 21 Abs. 2 | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 22 Abs. 1 | 03.04.2026 | 01.08.2026 | geändert | GS 2026, 11 |
+| § 22 Abs. 3 | 11.03.2009 | 01.01.2009 | aufgehoben | - |
+| Titel 5<sup>bis</sup>. | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 25 |
+| Titel 5<sup>bis</sup>. | 18.05.2020 | 01.09.2020 | aufgehoben | GS 2020, 25 |
+| § 22<sup>bis</sup> | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 25 |
+| § 22<sup>bis</sup> | 18.05.2020 | 01.09.2020 | aufgehoben | GS 2020, 25 |
+| Titel 5<sup>ter</sup> | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 22<sup>ter</sup> | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+
+[^1]: BGS 414.11.
+[^2]: Rechtssammlung EDK 4.2.1.2 (www.edk.ch).
+[^3]: Berufsmaturität (www.sbfi.admin.ch).
+[^4]: BGS 615.11.
