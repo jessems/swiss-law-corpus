@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "831.301"
 title: "Verordnung über Ergänzungsleistungen zur AHV und IV"
 lang: "de"
-version: "2025-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/831.301/versions/1922/show_as_json"
+version: "2026-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/831.301/versions/2087/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14435"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über Ergänzungsleistungen zur AHV und IV
 
-Vom 27.11.2007 (Stand 01.01.2025)
+Vom 27.11.2007 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -205,24 +205,24 @@ beschliesst:
 
 <sup>1</sup> Die Ergänzungsleistungen werden monatlich und bargeldlos ausgerichtet.
 
-###### § 22 Aufgaben der Gemeindezweigstellen
+###### § 22 Aufgaben der Gemeinden \*
 
-<sup>1</sup> Auf Anweisung der AHV-Ausgleichskasse prüft die Gemeindezweigstelle die Angaben im Anmeldeformular und bestätigt ihre Richtigkeit.
+<sup>1</sup> Auf Anweisung der AHV-Ausgleichskasse prüft die Gemeinde die Angaben im Anmeldeformular und bestätigt ihre Richtigkeit. \*
 
-<sup>2</sup> Die Gemeindezweigstelle meldet der AHV-Ausgleichskasse von sich aus:
+<sup>2</sup> Die Gemeinde meldet der AHV-Ausgleichskasse von sich aus \*
 
-- a) jede Veränderung in den persönlichen Verhältnissen
-- b) jede Adressänderung
-- c) jede wesentliche Veränderung in Einkommen und Vermögen der oder des Versicherten oder ihrer oder seiner Familienmitglieder
+- a) \* jede Veränderung in den persönlichen Verhältnissen;
+- b) \* jede Adressänderung;
+- c) \* jede wesentliche Veränderung in Einkommen und Vermögen der oder des Versicherten oder ihrer oder seiner Familienmitglieder.
 
-###### § 23 Aufsicht
+###### § 23 Zuständigkeit \*
 
-<sup>1</sup> Kantonale Aufsichtsbehörde ist das Departement des Innern.
+<sup>1</sup> Das zuständige Departement gemäss Art. 8 des Gesetzes ist das Departement des Innern. \*
 
-<sup>2</sup> Dem Departement des Innern obliegt insbesondere:
+<sup>2</sup> Dem Departement des Innern obliegt: \*
 
 - a) die Genehmigung von Jahresrechnung und Jahresbericht betreffend die Durchführung dieses Gesetzes
-- b) die Vereinbarung mit der AHV-Ausgleichskasse über die Deckung der Verwaltungskosten
+- b) \* die Vereinbarung mit der Sozialversicherungsanstalt Schaffhausen über die Deckung der Verwaltungskosten.
 
 # 4 Schlussbestimmungen
 
@@ -268,6 +268,16 @@ Abl. 2007, S. 1773
 | 26.11.2024 | 01.01.2025 | § 1 Abs. 4 | geändert | 2024-06 |
 | 26.11.2024 | 01.01.2025 | § 2 Abs. 1 | geändert | 2024-06 |
 | 26.11.2024 | 01.01.2025 | § 2 Abs. 2 | geändert | 2024-06 |
+| 28.04.2026 | 01.08.2026 | § 22 | Titel geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 22 Abs. 1 | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 22 Abs. 2 | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 22 Abs. 2, a) | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 22 Abs. 2, b) | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 22 Abs. 2, c) | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 23 | Titel geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 23 Abs. 1 | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 23 Abs. 2 | geändert | 2026-08 |
+| 28.04.2026 | 01.08.2026 | § 23 Abs. 2, b) | geändert | 2026-08 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -299,6 +309,16 @@ Abl. 2007, S. 1773
 | § 15 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2239 |
 | § 17 Abs. 1, a) | 19.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2239 |
 | § 17 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2239 |
+| § 22 | 28.04.2026 | 01.08.2026 | Titel geändert | 2026-08 |
+| § 22 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 22 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 22 Abs. 2, a) | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 22 Abs. 2, b) | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 22 Abs. 2, c) | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 23 | 28.04.2026 | 01.08.2026 | Titel geändert | 2026-08 |
+| § 23 Abs. 1 | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 23 Abs. 2 | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
+| § 23 Abs. 2, b) | 28.04.2026 | 01.08.2026 | geändert | 2026-08 |
 
 [^1]: SHR 831.300.
 [^2]: SR 831.30.
