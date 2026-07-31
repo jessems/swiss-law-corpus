@@ -3,17 +3,19 @@ jurisdiction: "BS"
 number: "292.100"
 title: "Notariatsgesetz des Kantons Basel-Stadt"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/292.100/versions/6636/show_as_json"
+version: "2026-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/292.100/versions/6846/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2803"
 format: "lexwork"
 ---
 
 292.100
 
-Notariatsgesetz des Kantons Basel-Stadt
+Notariatsgesetz des Kantons Basel-Stadt \*
 
-Vom 18. Januar 2006 (Stand 1. Juli 2020)
+(Notariatsgesetz, NotG)
+
+Vom 18. Januar 2006 (Stand 1. August 2026)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -149,7 +151,7 @@ beschliesst:
 
 ###### § 15 2. Anzeigen durch Behörden und Dritte
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter des Kantons sind verpflichtet, und jede Person sonst ist berechtigt, bei Kenntnis von Ordnungswidrigkeiten in der Geschäftsführung einer Notarin oder eines Notars der Justizkommission[^3] Anzeige zu erstatten.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter des Kantons sind verpflichtet, und jede Person sonst ist berechtigt, bei Kenntnis von Ordnungswidrigkeiten in der Geschäftsführung einer Notarin oder eines Notars der Notariatsaufsichtskommission Anzeige zu erstatten. \*
 
 # III. Berufspflichten der Notarinnen und Notare
 
@@ -183,7 +185,7 @@ beschliesst:
 
 ###### § 21 6. Geheimhaltungspflicht
 
-<sup>1</sup> Die Notarinnen und Notare sowie ihre Hilfspersonen, die ein Geheimnis offenbaren, das ihnen infolge ihres Berufes anvertraut worden ist, oder das sie in dessen Ausübung wahrgenommen haben, werden gemäss Art. 321 des Schweizerischen Strafgesetzbuches auf Antrag mit Gefängnis oder mit Busse bestraft.
+<sup>1</sup> Die Notarinnen und Notare sowie ihre Hilfspersonen, die ein Geheimnis offenbaren, das ihnen infolge ihres Berufes anvertraut worden ist, oder das sie in dessen Ausübung wahrgenommen haben, werden gemäss Art. 321 des Schweizerischen Strafgesetzbuches bestraft. \*
 
 <sup>2</sup> Das Berufsgeheimnis entfällt, wenn sämtliche Berechtigten oder die Aufsichtsbehörde die Notarin oder den Notar davon entbinden oder wenn die Bekanntgabe einer Tatsache an Dritte bei der Vorbereitung oder beim Vollzug eines Geschäfts erforderlich ist.
 
@@ -346,31 +348,47 @@ beschliesst:
 
 ###### § 38
 
-<sup>1</sup> Die Notarin oder der Notar darf nur Vorgänge beurkunden, die im Gebiet des Kantons Basel-Stadt stattfinden. Wer den Vorgang beurkundet, darf ihn nicht leiten.
+<sup>1</sup> Bei der Beurkundung von Vorgängen muss sich die Notarin oder der Notar auf dem Gebiet des Kantons Basel-Stadt befinden. \*
 
-<sup>2</sup> Die besonderen Voraussetzungen für die Beurkundung von Versammlungen, die mittels audiovisueller Übermittlung gleichzeitig an verschiedenen Orten abgehalten werden, werden in der Verordnung geregelt.
+<sup>2</sup> Wer einen Vorgang beurkundet, darf daran nicht in anderer Weise beteiligt sein. Zulässig ist das Führen bundesrechtlich vorgeschriebener Versammlungsprotokolle. \*
 
-<sup>3</sup> Bestehende Tatsachen sollen nur beurkundet werden, wenn die Notarin oder der Notar sich die Wahrheitsüberzeugung im Wesentlichen durch Ermittlungen innerhalb des Kantons oder aufgrund amtlicher Register und Auskünfte bilden kann.
+<sup>3</sup> Ist nicht gewährleistet, dass die Notarin oder der Notar den Vorgang einwandfrei wahrnehmen kann, hat sie oder er die Beurkundung abzulehnen. \*
 
-<sup>4</sup> Das Ersuchen um die Beurkundung muss von einer Person ausgehen, die daran ein erkennbares schützenswertes Interesse hat.
+<sup>4</sup> Bestehende Tatsachen sollen nur beurkundet werden, wenn die Notarin oder der Notar sich die Wahrheitsüberzeugung im Wesentlichen durch Ermittlungen innerhalb des Kantons oder aufgrund amtlicher Register und Auskünfte bilden kann. \*
 
-<sup>5</sup> Beurkundungen zum Zwecke der Beweissicherung für ein streitiges Verfahren sind mit der notariellen Unparteilichkeit nicht vereinbar.
+<sup>5</sup> Das Ersuchen um die Beurkundung muss von einer Person ausgehen, die daran ein erkennbares schützenswertes Interesse hat. \*
 
-<sup>6</sup> Beurkundungen zur Schaffung von Beweismitteln, die Drittpersonen belasten, sind mit der notariellen Unparteilichkeit nicht vereinbar.
+<sup>6</sup> Beurkundungen zum Zwecke der Beweissicherung für ein streitiges Verfahren sind mit der notariellen Unparteilichkeit nicht vereinbar. \*
+
+<sup>7</sup> Beurkundungen zur Schaffung von Beweismitteln, die Drittpersonen belasten, sind mit der notariellen Unparteilichkeit nicht vereinbar. \*
 
 ## IV.C. 2. Beurkundung von Vorgängen
 
-###### § 39 Beurkundungsbedürftige Versammlungen
+###### § 39 Beschlussfassung an Versammlungen \*
 
-<sup>1</sup> Die Personalien und die verfahrensrechtliche Zuständigkeit der versammlungsleitenden Person sind zu überprüfen und in der Urkunde anzugeben.
+<sup>1</sup> Notarinnen und Notare haben Versammlungen am Ort der versammlungsleitenden Person zu begleiten. Versammlungen, die gemäss Bundesrecht mit elektronischen Mitteln ohne Tagungsort durchgeführt werden, dürfen auch aus der Ferne begleitet werden. Es steht Notarinnen und Notaren frei, Ersuchen um Fernbeurkundung abzulehnen. \*
 
-<sup>2</sup> Die Notarin oder der Notar nimmt von der versammlungsleitenden Person die erforderlichen Erklärungen über die ordnungsgemässe Einberufung und Konstituierung der Versammlung sowie die Angaben über die Anzahl, Stimmenkraft und Gesellschaftereigenschaft der anwesenden und vertretenen Versammlungsteilnehmerinnen und Versammlungsteilnehmer entgegen und hält sie in der Urkunde fest. Die Notarin oder der Notar erteilt der versammlungsleitenden Person die nötigen Belehrungen bezüglich des rechtmässigen Versammlungsablaufs und überprüft diesen, soweit für sie oder ihn ersichtlich.
+<sup>1<sup>bis</sup></sup> Die Personalien und die verfahrensrechtliche Zuständigkeit der versammlungsleitenden Person sind zu überprüfen und in der Urkunde anzugeben. \*
+
+<sup>2</sup> Die Notarin oder der Notar nimmt von der versammlungsleitenden Person die erforderlichen Erklärungen über die ordnungsgemässe Einberufung, Konstituierung und Beschlussfähigkeit der Versammlung entgegen und hält sie in der Urkunde fest. Die Notarin oder der Notar erteilt der versammlungsleitenden Person die nötigen Belehrungen bezüglich des rechtmässigen Versammlungsablaufs und überprüft diesen, soweit für sie oder ihn ersichtlich. \*
 
 <sup>3</sup> Bestehen begründete Zweifel an der Wahrheit der von der versammlungsleitenden Person und ihren allfälligen Hilfspersonen abgegebenen Erklärungen zu rechtlich relevanten Belangen des Verfahrens, so ist weiterer Aufschluss zu verlangen oder die Beurkundung abzulehnen.
 
 <sup>4</sup> Steht der Ablauf im Voraus fest, so kann die Versammlung in gleichzeitiger Anwesenheit der Teilnehmerinnen und Teilnehmer wie eine Vertragsbeurkundung durchgeführt werden.
 
-<sup>5</sup> Andernfalls hält die Notarin oder der Notar den Ablauf in geeigneter Weise fest und erstellt gleichzeitig oder zu einem späteren Zeitpunkt das Protokoll in öffentlicher Urkunde. Verlangt das materielle Recht die Mitunterzeichnung durch bestimmte Personen, so holt die Notarin oder der Notar deren Unterschriften ein, bevor er oder sie selber unterschreibt.
+<sup>5</sup> Andernfalls hält die Notarin oder der Notar den Ablauf in geeigneter Weise fest und erstellt gleichzeitig oder zu einem späteren Zeitpunkt das Protokoll in öffentlicher Urkunde. Ersetzt dieses das vom Bundesrecht vorgeschriebene Versammlungsprotokoll, bleiben die bundesrechtlichen Protokollierungsvorschriften vorbehalten. Unterschriften Dritter holt die Notarin oder der Notar ein, bevor sie oder er selbst unterschreibt. \*
+
+###### § 39a \* Beschlussfassung auf schriftlichem Weg
+
+<sup>1</sup> Die Protokollierung von Beschlüssen, die auf schriftlichem Weg gefasst werden, muss in Anwesenheit der vorgangsleitenden Person erfolgen.
+
+<sup>2</sup> Die Personalien und die verfahrensrechtliche Zuständigkeit der vorgangsleitenden Person sind zu überprüfen und in der Urkunde anzugeben.
+
+<sup>3</sup> Die Notarin oder der Notar nimmt von der vorgangsleitenden Person die erforderlichen Erklärungen über den Ablauf der Beschlussfassung und das Abstimmungsresultat entgegen und hält diese in der Urkunde fest.
+
+<sup>4</sup> Bestehen begründete Zweifel an der Wahrheit der von der vorgangsleitenden Person und ihren Hilfspersonen abgegebenen Erklärungen zu rechtlich relevanten Belangen des Verfahrens, so ist weiterer Aufschluss zu verlangen oder die Beurkundung abzulehnen.
+
+<sup>5</sup> Die Notarin oder der Notar hält den Ablauf in geeigneter Weise fest und erstellt gleichzeitig oder zu einem späteren Zeitpunkt das Protokoll in öffentlicher Urkunde. Ersetzt dieses das vom Bundesrecht vorgeschriebene Versammlungsprotokoll, bleiben die bundesrechtlichen Protokollierungsvorschriften vorbehalten. Unterschriften Dritter holt die Notarin oder der Notar ein, bevor sie oder er selbst unterschreibt.
 
 ###### § 40 Andere Veranstaltungen
 
@@ -434,11 +452,12 @@ beschliesst:
 
 - 1. Die Bezeichnung «öffentliche Urkunde» oder eine gleichbedeutende Bezeichnung, sowie den Namen und Amtssitz der Notarin oder des Notars;
 - 2. Ort und Datum des Beurkundungsvorgangs oder des beurkundeten Vorgangs, bei der Beurkundung bestehender Tatsachen Ort und Datum der Beisetzung der Notarunterschrift;
-- 3. die genaue Bezeichnung der Parteien und allfälliger Vertreterinnen und Vertreter sowie bei Versammlungen und anderen Veranstaltungen der Versammlungsleiterin oder des Versammlungsleiters, und die Art, wie die Notarin oder der Notar die Überzeugung von der Richtigkeit dieser Angaben erlangt hat;
+- 2<sup>bis</sup>. \* bei Versammlungen: auf welche Art die Notarin oder der Notar diese begleitet hat;
+- 3. \* die genaue Bezeichnung der Parteien und allfälliger Vertreterinnen und Vertreter sowie bei Versammlungen und anderen Vorgängen der versammlungs- oder vorgangsleitenden Person und die Art, wie die Notarin oder der Notar die Überzeugung von der Richtigkeit dieser Angaben erlangt hat;
 - 4. die Nennung der verwendeten Vollmachten;
 - 5. die kurze Darstellung des Beurkundungsvorgangs;
-- 6. bei Willens- und Wissenserklärungen: die beurkundungsbedürftigen Erklärungen der Parteien; bei Versammlungen und anderen Vorgängen: die für das Verfahren rechtlich erheblichen Erklärungen der Versammlungsleiterin oder des Versammlungsleiters und die weiteren erheblichen Umstände;
-- 7. bei Willens- und Wissenserklärungen: die Unterschriften der erklärenden Personen; bei beurkundungsbedürftigen Versammlungen: die erforderlichen Unterschriften nach Massgabe des materiellen Rechts, das die Beurkundung des Geschäftes verlangt;
+- 6. \* bei Willens- und Wissenserklärungen: die beurkundungsbedürftigen Erklärungen der Parteien; bei Versammlungen und anderen Vorgängen: die für das Verfahren rechtlich erheblichen Erklärungen der versammlungs- oder vorgangsleitenden Person und die weiteren erheblichen Umstände;
+- 7. \* bei Willens- und Wissenserklärungen: die Unterschriften der erklärenden Personen; bei Vorgängen: sofern erforderlich die Unterschriften Dritter;
 - 8. die Unterschrift und das Siegel der Notarin oder des Notars.
 
 ###### § 48 Textgestaltung
@@ -484,6 +503,10 @@ beschliesst:
 <sup>2</sup> Mehrere Originale können erstellt werden, jedoch höchstens für jede Partei und für das betreffende Registeramt je eines. In diesem Falle ist in der Beurkundungsklausel für jedes Original anzugeben, welches von wie vielen vorliegt. Mehrere Originale werden wie eine einzige Urkunde registriert und aufbewahrt.
 
 <sup>3</sup> Ersucht die Klientschaft darum, dass das Original dauerhaft bei der Notarin oder beim Notar verbleibt, so kann das Original statt einer Kopie in die Urkundensammlung eingefügt werden. Die Notarin oder der Notar erstellt in diesem Falle eine oder mehrere Ausfertigungen, die das Original im Rechtsverkehr vertreten.
+
+###### § 52a \* Elektronische öffentliche Urkunden
+
+<sup>1</sup> Sofern das Bundesrecht die Erstellung elektronischer öffentlicher Urkunden zulässt, erlässt der Regierungsrat die erforderlichen Einführungs- und Vollzugsbestimmungen auf dem Verordnungswege.
 
 ###### § 53 Unterschriftsbeglaubigung
 
@@ -547,7 +570,7 @@ beschliesst:
 
 ###### § 59 Disziplinarwesen
 
-<sup>1</sup> Verletzt eine Notarin oder ein Notar die amtlichen Pflichten oder verstösst sie oder er gegen die Würde, die Ehre und das Vertrauen, welche für die Ausübung des Notariats unerlässlich sind, so schreitet die Justizkommission[^4] auf Anzeige oder von Amtes wegen disziplinarisch ein.
+<sup>1</sup> Verletzt eine Notarin oder ein Notar die amtlichen Pflichten oder verstösst sie oder er gegen die Würde, die Ehre und das Vertrauen, welche für die Ausübung des Notariats unerlässlich sind, so schreitet die Notariatsaufsichtskommission auf Anzeige oder von Amtes wegen disziplinarisch ein. \*
 
 <sup>2</sup> Die Disziplinarmittel sind:
 
@@ -556,11 +579,11 @@ beschliesst:
 - 3. Suspendierung der Beurkundungsbefugnis bis auf die Dauer von zwei Jahren;
 - 4. Entzug der Beurkundungsbefugnis.
 
-<sup>3</sup> Ein Verweis wird von der Justizkommission[^5] verfügt. \*
+<sup>3</sup> Ein Verweis wird von der Notariatsaufsichtskommission verfügt. \*
 
-<sup>4</sup> Geldbusse, Suspendierung und Entzug der Beurkundungsbefugnis werden auf Antrag der Justizkommission[^6] durch den Regierungsrat verfügt. \*
+<sup>4</sup> Geldbusse, Suspendierung und Entzug der Beurkundungsbefugnis werden auf Antrag der Notariatsaufsichtskommission durch den Regierungsrat verfügt. \*
 
-<sup>5</sup> Disziplinarentscheide der Justizkommission[^7] und des Regierungsrates unterliegen dem Rekurs an das Verwaltungsgericht. \*
+<sup>5</sup> Disziplinarentscheide der Notariatsaufsichtskommission und des Regierungsrates unterliegen dem Rekurs an das Verwaltungsgericht. \*
 
 # IX<sup>bis</sup>. Strafbestimmungen \*
 
@@ -583,12 +606,12 @@ beschliesst:
 
 <sup>1</sup>
 
-- a) Das Gesetz vom 27. April 1911[^8] betreffend die Einführung des Schweizerischen Zivilgesetzbuches wird wie folgt geändert:[^9]
+- a) Das Gesetz vom 27. April 1911[^3] betreffend die Einführung des Schweizerischen Zivilgesetzbuches wird wie folgt geändert:[^4]
 - b) Das Notariatsgesetz vom 27. April 1911 wird aufgehoben.
 
 ###### § 62 2. Publikation, Genehmigung, Wirksamkeit
 
-<sup>1</sup> Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Es bedarf der Genehmigung des Bundes. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.[^10]
+<sup>1</sup> Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Es bedarf der Genehmigung des Bundes. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.[^5]
 
 KB 21.01.2006
 
@@ -625,12 +648,38 @@ KB 21.01.2006
 | 03.06.2015 | 01.07.2016 | § 57 Abs. 4 | geändert | KB 06.06.2015 |
 | 13.02.2019 | 01.07.2020 | Titel IX<sup>bis</sup>. | eingefügt | KB 16.02.2019 |
 | 13.02.2019 | 01.07.2020 | § 59a | eingefügt | KB 16.02.2019 |
+| 15.04.2026 | 01.08.2026 | Erlasstitel | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 15 Abs. 1 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 21 Abs. 1 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 38 Abs. 1 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 38 Abs. 2 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 38 Abs. 3 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 38 Abs. 4 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 38 Abs. 5 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 38 Abs. 6 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 38 Abs. 7 | eingefügt | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 39 | Titel geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 39 Abs. 1 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 39 Abs. 1<sup>bis</sup> | eingefügt | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 39 Abs. 2 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 39 Abs. 5 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 39a | eingefügt | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 47 Abs. 1, lit. 2<sup>bis</sup>. | eingefügt | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 47 Abs. 1, lit. 3. | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 47 Abs. 1, lit. 6. | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 47 Abs. 1, lit. 7. | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 52a | eingefügt | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 59 Abs. 1 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 59 Abs. 3 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 59 Abs. 4 | geändert | KB 18.04.2026 |
+| 15.04.2026 | 01.08.2026 | § 59 Abs. 5 | geändert | KB 18.04.2026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.01.2006 | 01.01.2008 | Erstfassung | KB 21.01.2006 |
+| Erlasstitel | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
 | § 4 | 10.12.2008 | 01.01.2009 | eingefügt | - |
 | § 5 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 5 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
@@ -652,21 +701,40 @@ KB 21.01.2006
 | § 14 Abs. 3 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 14 Abs. 4 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
 | § 14 Abs. 5 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 15 Abs. 1 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 21 Abs. 1 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 38 Abs. 1 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 38 Abs. 2 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 38 Abs. 3 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 38 Abs. 4 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 38 Abs. 5 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 38 Abs. 6 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 38 Abs. 7 | 15.04.2026 | 01.08.2026 | eingefügt | KB 18.04.2026 |
+| § 39 | 15.04.2026 | 01.08.2026 | Titel geändert | KB 18.04.2026 |
+| § 39 Abs. 1 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 39 Abs. 1<sup>bis</sup> | 15.04.2026 | 01.08.2026 | eingefügt | KB 18.04.2026 |
+| § 39 Abs. 2 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 39 Abs. 5 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 39a | 15.04.2026 | 01.08.2026 | eingefügt | KB 18.04.2026 |
+| § 47 Abs. 1, lit. 2<sup>bis</sup>. | 15.04.2026 | 01.08.2026 | eingefügt | KB 18.04.2026 |
+| § 47 Abs. 1, lit. 3. | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 47 Abs. 1, lit. 6. | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 47 Abs. 1, lit. 7. | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
+| § 52a | 15.04.2026 | 01.08.2026 | eingefügt | KB 18.04.2026 |
 | § 57 Abs. 3 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 57 Abs. 4 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 59 Abs. 1 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
 | § 59 Abs. 3 | 14.10.2009 | 29.11.2009 | eingefügt | - |
+| § 59 Abs. 3 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
 | § 59 Abs. 4 | 14.10.2009 | 29.11.2009 | geändert | - |
+| § 59 Abs. 4 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
 | § 59 Abs. 5 | 14.10.2009 | 29.11.2009 | eingefügt | - |
+| § 59 Abs. 5 | 15.04.2026 | 01.08.2026 | geändert | KB 18.04.2026 |
 | Titel IX<sup>bis</sup>. | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 | § 59a | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 
 [^1]: SR 210.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-[^3]: Heute: Notariatsaufsichtskommission
-[^4]: Heute: Notariatsaufsichtskommission
-[^5]: Heute: Notariatsaufsichtskommission
-[^6]: Heute: Notariatsaufsichtskommission
-[^7]: Heute: Notariatsaufsichtskommission
-[^8]: SG 211.100.
-[^9]: Die Änderungen werden hier nicht abgedruckt.
-[^10]: Wirksam seit 1. 1. 2008.
+[^3]: SG 211.100.
+[^4]: Die Änderungen werden hier nicht abgedruckt.
+[^5]: Wirksam seit 1. 1. 2008.
