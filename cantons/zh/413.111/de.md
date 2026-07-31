@@ -1,16 +1,16 @@
 ---
 jurisdiction: "ZH"
 number: "413.111"
-title: "Mittelschul- und Berufsschullehrerverordnung"
+title: "Mittel- und Berufsschullehrpersonenverordnung"
 lang: "de"
-version: "2026-01-01"
-source: "https://zh.odat.ch/cc/413.111-132.html"
+version: "2026-08-01"
+source: "https://zh.odat.ch/cc/413.111-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Mittelschul- und Berufsschullehrerverordnung (MBVO)[^1]
+Mittel- und Berufsschullehrpersonenverordnung (MBVO)[^1]
 
 (vom 7. April 1999)[^2]
 
@@ -101,12 +101,14 @@ Nach dem Erwerb eines Diploms erfolgt auf Beginn des folgenden Monats die Umteil
 
 <sup>2</sup> Vikariate werden je erteilte Einzellektion wie folgt vergütet:
 
-- a. an Mittelschulen: Für Fächer mit einer Verpflichtung von 22 oder 23 Wochenlektionen, <sup>1</sup>⁄<sub>900</sub> des Jahresgrundlohns:
+- a. an Mittelschulen:[^1]
+  - 1. für Fächer mit einer Verpflichtung von 23 Wochenlektionen, <sup>1</sup>⁄<sub>920</sub> des Jahresgrundlohns:
 - ohne Fachabschluss: Lohnklasse 17, Stufe 3,
-- mit Fachabschluss: Lohnklasse 20, Stufe 3, Für Fächer mit einer Verpflichtung von 25 oder 26 Wochenlektionen, <sup>1</sup>⁄<sub>1020</sub> des Jahresgrundlohns:
+- mit Fachabschluss: Lohnklasse 20, Stufe 3,
+  - 2. für Fächer mit einer Verpflichtung von 25 oder 26 Wochenlektionen, <sup>1</sup>⁄<sub>1020</sub> des Jahresgrundlohns:
 - ohne Fachabschluss: Lohnklasse 17, Stufe 3,
-- mit Fachabschluss: Lohnklasse 20, Stufe 3. Die Vergütung für Kurzlektionen wird mit dem Faktor 0.91 umgerechnet.
-- b. an Berufsschulen <sup>1</sup>⁄<sub>1020</sub> des Jahresgrundlohns:
+- mit Fachabschluss: Lohnklasse 20, Stufe 3.
+  - b. an Berufsschulen <sup>1</sup>⁄<sub>1020</sub> des Jahresgrundlohns:
 - ohne Fachabschluss: Lohnklasse 17, Stufe 3
 - mit Fachabschluss: an Berufsmittelschulen Lohnklasse 20, Stufe 3 an Berufsschulen Lohnklasse 19, Stufe 3
 
@@ -166,9 +168,9 @@ Die Vollendung der für die Dienstaltersgeschenke der semesterweise ernannten Le
 
 - a. Mittelschullehrerverordnung vom 7. Dezember 1988[^11],
 - b. Berufsschullehrerverordnung vom 1. Oktober 1986[^13],
-- c. Mittelschullehrerreglement vom 13. September 1989[^12].
+- c. Mittelschullehrerreglement vom 13. September 1989[^12].[^7]
 
-# Anhang zur Mittelschul- und Berufsschullehrerverordnung[^1]
+# Anhang zur Mittel- und Berufsschullehrpersonenverordnung (MBVO)[^1]
 
 ## A. Einreihungsplan
 
@@ -180,9 +182,9 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 
 | Klasse 17 | Lehrpersonen ohne Fachabschluss und ohne pädagogische Ausbildung |
 |---|---|
-| Klasse 18 | Lehrpersonen mit Fachabschluss tieferer Stufe als Hochschulabschluss, ohne Lehrdiplom, mit angemessener pädagogischer Ausbildung.<sup>[^1]</sup> |
-| Klasse 19 | a. an Mittelschulen 1. mit Fachabschluss tieferer Stufe als Hochschulabschluss und Ausweis über Lehrbefähigung oder Eidgenössischem Turn- und Sportlehrerdiplom I, Schulmusik I und Zeichnen I 2. mit Lehrdiplom in einem Instrument oder in Sologesang 3.<sup>[^14]</sup> b. an Berufsschulen für Lehrpersonen mit höchstem Fachabschluss und angemessener pädagogischer Ausbildung 1. ohne Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung 2. ohne Diplom der Universität Zürich für das höhere Lehramt im allgemein bildenden Unterricht der Berufsschulen 3. Fachlehrerdiplom der Universität Zürich |
-| Klasse 20 | a. an Mittelschulen 1. mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL) 2.<sup>[^15]</sup> an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden Fach oder mit Fachhochschulabschluss für die Oberstufe oder mit gleichwertiger Ausbildung im zu unterrichtenden Fach |
+| Klasse 18 | Lehrpersonen mit Fachabschluss tieferer Stufe als Hochschulabschluss, ohne Lehrdiplom, mit angemessener pädagogischer Ausbildung.<sup>[^14]</sup> |
+| Klasse 19 | a. an Mittelschulen 1. mit Fachabschluss tieferer Stufe als Hochschulabschluss und Ausweis über Lehrbefähigung oder Eidgenössischem Turn- und Sportlehrerdiplom I, Schulmusik I und Zeichnen I 2. mit Lehrdiplom in einem Instrument oder in Sologesang 3.<sup>[^15]</sup> b. an Berufsschulen für Lehrpersonen mit höchstem Fachabschluss und angemessener pädagogischer Ausbildung 1. ohne Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung 2. ohne Diplom der Universität Zürich für das höhere Lehramt im allgemein bildenden Unterricht der Berufsschulen 3. Fachlehrerdiplom der Universität Zürich |
+| Klasse 20 | a. an Mittelschulen 1. mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL) 2.<sup>[^16]</sup> an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden Fach oder mit Fachhochschulabschluss für die Oberstufe oder mit gleichwertiger Ausbildung im zu unterrichtenden Fach |
 
 - b. an Berufsschulen
   - 1. für berufskundlichen und allgemein bildenden Unterricht mit Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP), Hochschulabschluss oder gleichwertiger Ausbildung
@@ -194,14 +196,14 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 - a. an Mittelschulen
   - 1. mit Hochschulabschluss und Diplom für das Höhere Lehramt (DHL)
   - 2. mit Eidgenössischem Turn- und Sportlehrerdiplom II, Schulmusik II oder Zeichnen II
-  - 3. [^14]
+  - 3. [^15]
 - b. an Berufsmittelschulen und kaufmännischen Berufsschulen
   - 1. für Fächer, bei denen ein abgeschlossenes Hochschulstudium Voraussetzung bildet, mit Diplom für das Höhere Lehramt
   - 2. mit Eidgenössischem Turn- und Sportlehrerdiplom II, die zusätzlich für ein Fach mit abgeschlossenem Hochschulstudium und Diplom für das Höhere Lehramt ausgebildet sind und dieses unterrichten
 - II. Lehrpersonen gemäss § 3 Abs. 1 lit. c Klasse 19
 - b. an Berufsschulen für Lehrpersonen mit Fachabschluss
   - 1. für die Fächer Textverarbeitung und Bürokommunikation
-  - 2. Instruktoren und Instruktorinnen für die praktische Ausbildung an Lehrwerkstätten
+  - 2. Instruktoresn und Instruktorinnen für die praktische Ausbildung an Lehrwerkstätten
   - 3. Turnlehrer I Klasse 21
 - a. an Mittelschulen
   - 1. Lehrpersonen mit Lehrdiplom in einem Instrument oder in Sologesang
@@ -222,7 +224,7 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 
 ## B. Lohnskala
 
-(§ 6)[^16]
+(§ 6)[^17]
 
 |  | Lohnstufen | Klasse<br>17 | Klasse<br>18 | Klasse<br>19 | Klasse<br>20 | Klasse<br>21 | Klasse<br>22 |
 |---|---|---|---|---|---|---|---|
@@ -254,7 +256,7 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 | Anlaufstufen | 2 | 90 383 | 96 307 | 102 779 | 108 947 | 116 581 | 123 972 |
 |  | 1 | 87 167 | 92 881 | 99 113 | 105 026 | 112 382 | 120 343 |
 
-[^1]: Fassung gemäss RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
+[^1]: Fassung gemäss RRB vom 25. August 2021 (OS 77, 101; ABl 2021-09-03). In Kraft seit 1. August 2026.
 [^2]: OS 55, 318.
 [^3]: LS 177.10.
 [^4]: LS 177.11.
@@ -267,9 +269,10 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 [^11]: 30. September 2002 (OS 57, 236).
 [^12]: 30. September 2002 (OS 57, 237).
 [^13]: 16. August 2009 (OS 64, 406).
-[^14]: Aufgehoben durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
-[^15]: Fassung gemäss RRB vom 17. Februar 2016 (OS 71, 371; ABl 2016-02-26). In Kraft seit 1. August 2018.
-[^16]: Fassung gemäss RRB vom 24. September 2025 (OS 81, 9; ABl 2025-10-03). In Kraft seit 1. Januar 2026.
-[^17]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 1006; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
-[^18]: Eingefügt durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
-[^19]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 15; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^14]: Fassung gemäss RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
+[^15]: Aufgehoben durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
+[^16]: Fassung gemäss RRB vom 17. Februar 2016 (OS 71, 371; ABl 2016-02-26). In Kraft seit 1. August 2018.
+[^17]: Fassung gemäss RRB vom 24. September 2025 (OS 81,; ABl 2025-10-03). In Kraft seit 1. Januar 2026.
+[^18]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 1006; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
+[^19]: Eingefügt durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
+[^20]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 15; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
