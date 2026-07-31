@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 lang: "de"
-version: "2026-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/438/versions/4581/show_as_json"
+version: "2026-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/438/versions/4837/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10092"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern
 
-vom 14.12.2004 (Stand 01.01.2026)
+vom 14.12.2004 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -74,7 +74,7 @@ beschliesst:
 
 <sup>2</sup> Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan im gewählten Berufsfeld. \*
 
-<sup>3</sup> Für Lernende mit Berufsfeld Pädagogik oder Musik ist Instrumental- oder Sologesangsunterricht obligatorisch. Die Lernenden können von der Schulleitung verpflichtet werden, in einem Ensemble der Schule mitzuwirken. Der Unterricht wird in der Regel an der kommunalen Musikschule am Standort der Schule belegt. Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. Das Schulgeld beträgt 1030 Franken pro Schuljahr. \*
+<sup>3</sup> Für Lernende mit Berufsfeld Pädagogik oder Musik ist Instrumental- oder Sologesangsunterricht obligatorisch. Die Lernenden können von der Schulleitung verpflichtet werden, in einem Ensemble der Schule mitzuwirken. Der Unterricht wird in der Regel an der kommunalen Musikschule am Standort der Schule belegt. Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. Das Schulgeld richtet sich nach der Schulgeldverordnung des Kantons Luzern[^3]. \*
 
 <sup>4</sup> … \*
 
@@ -125,9 +125,7 @@ beschliesst:
 
 <sup>4</sup> In personellen und betrieblichen Belangen ist für die Schulstandorte Baldegg und Sursee die Dienststelle Gymnasialbildung und für den Schulstandort Luzern die Dienststelle Berufs- und Weiterbildung zuständig. \*
 
-###### § 10a \* Koordinationsgruppe Aufnahmeprüfungen
-
-<sup>1</sup> … \*
+###### § 10a \* …
 
 ###### § 11 Schulleitung
 
@@ -187,9 +185,9 @@ beschliesst:
 <sup>1<sup>quater</sup></sup> Für die Aufnahme gelten die folgenden Zeugnisnoten: \*
 
 - a. Im getrennt geführten Sekundarschulmodell sind für die Aufnahme mindestens drei Zeugnisnoten von mindestens 4,5 und maximal eine Zeugnisnote von mindestens 4 in den Niveaufächern im Niveau A Voraussetzung.
-- b. Im kooperativen und im integriert geführten Sekundarschulmodell sind für die Aufnahme eine Zeugnisnote von mindestens 4,5 in mindestens drei Niveaufächern des Niveaus A und eine Zeugnisnote von mindestens 4,5 in einem Niveaufach im Niveau B Voraussetzung.
+- b. \* Im kooperativen und im integriert geführten Sekundarschulmodell sind für die Aufnahme eine Zeugnisnote von mindestens 4,5 in mindestens drei Niveaufächern des Niveaus A und in einem Niveaufach entweder eine Zeugnisnote von mindestens 4,5 im Niveau B oder von mindestens 4 im Niveau A Voraussetzung.
 - c. In allen Sekundarschulmodellen ist für die Aufnahme die Zeugnisnote von mindestens 4,5 im Anforderungsniveau A/B im Fach Natur und Technik Voraussetzung.
-- d. Im Langzeit- und im Kurzzeitgymnasium ist in den Fächern Deutsch, Französisch, Englisch und Mathematik eine Zeugnisnote von mindestens 4,5 Voraussetzung.
+- d. \* Im Langzeit- und im Kurzzeitgymnasium sind für die Aufnahme in den Fächern Deutsch, Französisch, Englisch und Mathematik bei mindestens dreien eine Zeugnisnote von mindestens 4,5 und bei einem eine Zeugnisnote von mindestens 4 Voraussetzung.
 
 <sup>2</sup> ... \*
 
@@ -199,10 +197,14 @@ beschliesst:
 
 ###### § 16a \* Beschränkte Platzzahl
 
-<sup>1</sup> Bei beschränkter Platzzahl sind für die Aufnahme folgende Kriterien massgebend:
+<sup>1</sup> Bei beschränkter Platzzahl sind für die Aufnahme, neben dem Wohnort im Kanton Luzern oder in einem Vereinbarungskanton, folgende Kriterien zulässig: \*
 
-- a. Wohnort im Kanton Luzern oder in einem Vereinbarungskanton,
-- b. Rangierung in der Aufnahmeprüfung.
+- a. \* …
+- b. \* Rangierung in der Aufnahmeprüfung,
+- c. \* Rangierung in einem zusätzlich durchgeführten Eignungsverfahren,
+- d. \* Auswahl per Losentscheid.
+
+<sup>1<sup>bis</sup></sup> Die zuständige Dienststelle legt für das jeweilige Angebot die massgeblichen Kriterien gemäss Absatz 1 sowie deren Rangfolge fest. Eine Auswahl per Losentscheid ist nur zulässig, wenn anhand der übrigen Kriterien keine geeignete Auswahl erreicht werden kann. Die Dienststelle kann die Aufnahme zudem auf jene Lernenden beschränken, die sich bis zu einem bestimmten Zeitpunkt für das Angebot angemeldet haben. \*
 
 <sup>2</sup> … \*
 
@@ -416,17 +418,15 @@ beschliesst:
 
 ###### § 34 Kosten
 
-<sup>1</sup> Das Schulgeld sowie die Prüfungs- und Diplomgebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^3].
+<sup>1</sup> Das Schulgeld sowie die Prüfungs- und Diplomgebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^4].
 
 ###### § 35 Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen und Entscheide nach diesem Reglement kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung[^4] schriftlich und begründet Beschwerde geführt werden. \*
+<sup>1</sup> Gegen Verfügungen und Entscheide nach diesem Reglement kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung[^5] schriftlich und begründet Beschwerde geführt werden. \*
 
 <sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
-###### § 35a \* Übergangsbestimmung der Änderung vom 12. November 2019
-
-<sup>1</sup> Für Lernende, welche die Fachmittelschule vor dem 1. August 2020 begonnen haben, gilt das Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004 in der Fassung vom 1. August 2018.
+###### § 35a \* …
 
 ###### § 36 Inkraftsetzung
 
@@ -455,6 +455,7 @@ G 2004 612
 | § 6 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
 | § 6 Abs. 3 | 07.06.2005 | 01.08.2005 | geändert | G 2005 129 |
 | § 6 Abs. 3 | 10.03.2020 | 01.08.2020 | geändert | G 2020-017 |
+| § 6 Abs. 3 | 31.03.2026 | 01.08.2026 | geändert | G 2026-016 |
 | § 6 Abs. 4 | 12.11.2019 | 01.01.2020 | aufgehoben | G 2019-050 |
 | § 7 Abs. 2 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
 | § 9 Abs. 1 | 13.06.2023 | 01.08.2023 | geändert | G 2023-058 |
@@ -467,6 +468,7 @@ G 2004 612
 | § 10 Abs. 3, b. | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
 | § 10 Abs. 4 | 05.06.2018 | 01.08.2018 | eingefügt | G 2018-037 |
 | § 10a | 01.07.2008 | 01.08.2008 | eingefügt | G 2008 324 |
+| § 10a | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
 | § 10a Abs. 1 | 05.06.2018 | 01.08.2018 | aufgehoben | G 2018-037 |
 | § 11 Abs. 1 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
 | § 11 Abs. 2 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
@@ -496,9 +498,17 @@ G 2004 612
 | § 16 Abs. 1<sup>bis</sup> | 19.09.2023 | 01.08.2024 | eingefügt | G 2023-081 |
 | § 16 Abs. 1<sup>ter</sup> | 19.09.2023 | 01.08.2024 | eingefügt | G 2023-081 |
 | § 16 Abs. 1<sup>quater</sup> | 19.09.2023 | 01.08.2024 | eingefügt | G 2023-081 |
+| § 16 Abs. 1<sup>quater</sup>, b. | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 16 Abs. 1<sup>quater</sup>, d. | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
 | § 16 Abs. 2 | 13.11.2012 | 01.08.2010 | aufgehoben | G 2012 272 |
 | § 16 Abs. 4 | 12.11.2019 | 01.01.2020 | aufgehoben | G 2019-050 |
 | § 16a | 07.06.2005 | 01.08.2005 | eingefügt | G 2005 129 |
+| § 16a Abs. 1 | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 16a Abs. 1, a. | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
+| § 16a Abs. 1, b. | 02.04.2026 | 01.08.2026 | geändert | G 2026-021 |
+| § 16a Abs. 1, c. | 02.04.2026 | 01.08.2026 | eingefügt | G 2026-021 |
+| § 16a Abs. 1, d. | 02.04.2026 | 01.08.2026 | eingefügt | G 2026-021 |
+| § 16a Abs. 1<sup>bis</sup> | 02.04.2026 | 01.08.2026 | eingefügt | G 2026-021 |
 | § 16a Abs. 2 | 27.06.2017 | 01.08.2017 | aufgehoben | G 2017-072 |
 | § 16b | 13.06.2006 | 01.08.2006 | eingefügt | G 2006 141 |
 | § 16b Abs. 1 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
@@ -565,6 +575,7 @@ G 2004 612
 | § 33 | 13.11.2012 | 01.08.2010 | aufgehoben | G 2012 272 |
 | § 35 Abs. 1 | 03.07.2007 | 01.08.2007 | geändert | G 2007 221 |
 | § 35a | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-050 |
+| § 35a | 02.04.2026 | 01.08.2026 | aufgehoben | G 2026-021 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -697,8 +708,20 @@ G 2004 612
 | 19.09.2023 | 01.08.2024 | § 16 Abs. 1<sup>quater</sup> | eingefügt | G 2023-081 |
 | 19.09.2023 | 01.08.2024 | Titel 4a | eingefügt | G 2023-081 |
 | 18.11.2025 | 01.01.2026 | § 10 Abs. 3, b. | geändert | G 2025-084 |
+| 31.03.2026 | 01.08.2026 | § 6 Abs. 3 | geändert | G 2026-016 |
+| 02.04.2026 | 01.08.2026 | § 10a | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 16 Abs. 1<sup>quater</sup>, b. | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 16 Abs. 1<sup>quater</sup>, d. | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 16a Abs. 1 | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 16a Abs. 1, a. | aufgehoben | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 16a Abs. 1, b. | geändert | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 16a Abs. 1, c. | eingefügt | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 16a Abs. 1, d. | eingefügt | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 16a Abs. 1<sup>bis</sup> | eingefügt | G 2026-021 |
+| 02.04.2026 | 01.08.2026 | § 35a | aufgehoben | G 2026-021 |
 
 [^1]: SRL Nr. 430
 [^2]: vgl. www.edk.ch, Rechtssammlung der EDK, Nr. 4.2.1.2
 [^3]: SRL Nr. 544
-[^4]: SRL Nr. 430
+[^4]: SRL Nr. 544
+[^5]: SRL Nr. 430
