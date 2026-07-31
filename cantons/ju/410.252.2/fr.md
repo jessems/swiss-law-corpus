@@ -3,341 +3,175 @@ jurisdiction: "JU"
 number: "410.252.2"
 title: "Ordonnance sur la direction des écoles obligatoires"
 lang: "fr"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/200181/fr"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9696"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-410.252.2
+Ordonnance sur la direction des écoles obligatoires
 
-Ordonnance
-sur la direction des écoles obligatoires
-du 24 juin 2015
+du 25 novembre 2025
 
 Le Gouvernement de la République et Canton du Jura,
-vu l’article 48, alinéa 6, de la loi du 22 septembre 2010 sur le personnel
-de l’Etat1),
-vu les articles 121 à 123 de la loi du 20 décembre 1990 sur l’école
-obligatoire2),
+
+vu l’article 48, alinéa 6, de la loi du 22 septembre 2010 sur le personnel de l’Etat[^1],
+
+vu les articles 121 à 123 de la loi du 20 décembre 1990 sur l’école obligatoire[^2],
+
 arrête :
 
-SECTION 1 : Dispositions générales
-Objet
+# SECTION 1 : Dispositions générales
 
-Article premier La présente ordonnance règle la composition, les
-tâches et la décharge horaire accordée à l’équipe de direction des
-écoles obligatoires.
+###### Article premier Objet
 
-Terminologie
+La présente ordonnance règle la composition de l’équipe de direction des écoles obligatoires ainsi que de leur décharge horaire.
 
-Art. 2 Les termes utilisés dans la présente ordonnance pour désigner
-des personnes s’appliquent indifféremment aux femmes et aux hommes.
-SECTION 2 : Composition
+###### Art. 2 Terminologie
 
-Membres de
-l’équipe de
-direction
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-Art. 3 1 Le cercle scolaire est dirigé par un directeur, qui est au bénéfice
-de la formation de responsable d’établissement scolaire ou s’engage à
-l’acquérir en cours d’emploi dans les cinq ans.
-2 Si les conditions prévues aux articles 4 et 5 de la présente ordonnance
+# SECTION 2 : Equipe de direction
 
-sont réunies, l’équipe de direction peut être complétée par un directeur
-adjoint et un membre de direction ou par un à deux membres de
-direction. L’équipe de direction se compose de trois personnes au
-maximum, qui dispensent en parallèle chacune au moins 4 leçons
-hebdomadaires d’enseignement.
-3 Le directeur adjoint et les membres de direction se répartissent avec le
+###### Art. 3 Direction et membres de l’équipe de direction
 
-directeur les tâches de direction mentionnées dans la section 3 ci-après
-et dans la législation spéciale. Ils sont subordonnés au directeur.
-1
+<sup>1</sup> Le cercle scolaire est dirigé par un directeur ou une équipe de direction.
 
-410.252.2
+<sup>2</sup> Si les conditions prévues aux articles 4, 5 et 6 de la présente ordonnance sont réunies, le directeur peut constituer une équipe de direction composée par un ou plusieurs vice-directeurs et/ou un ou plusieurs membres de direction.
 
-Conditions de
-désignation
-1. Directeur adjoint
+<sup>3</sup> Le directeur est responsable de la répartition des tâches au sein de l’équipe de direction. Le ou les vice-directeurs et les membres de direction sont subordonnés au directeur.
 
-Art. 4 1 Un directeur adjoint peut être désigné par le Département de la
-Formation, de la Culture et des Sports (dénommé ci-après : "le
-Département") aux conditions cumulatives suivantes :
-a) la décharge globale de direction atteint au moins 29 leçons;
-b) le directeur adjoint se voit attribuer au minimum 10 leçons de
-décharge.
-2 Le
+<sup>4</sup> Le département auquel est rattaché le Service de l'enseignement (ci-après : "le Département") peut autoriser la nomination d’un deuxième poste de directeur au sein d’un même cercle scolaire pour autant que le nombre d’élèves au sein du cercle scolaire soit supérieur à 700 élèves.
 
-directeur adjoint est au bénéfice de la formation de responsable
-d’établissement scolaire ou s’engage à l’acquérir en cours d’emploi dans
-les cinq ans.
-2. Membres de
-direction
+###### Art. 4 Conditions de désignation 1. Directeur
 
-Art. 5 1 Un membre de direction peut être désigné par le Département si
-la décharge globale de direction atteint au moins 10 leçons.
-2 Dans les limites de l'article 3, alinéa 2, de la présente ordonnance, un
+<sup>1</sup> Le directeur est un enseignant désigné par le Département.
 
-second membre de direction peut être désigné par le Département si la
-décharge globale de direction atteint au moins 29 leçons.
-SECTION 3 : Tâches
-Art. 6 Dans sa sphère de compétence, le directeur exerce les tâches
-définies par la législation ainsi que les missions suivantes :
-a) Tâches générales :
-1. assurer l'application des dispositions légales et réglementaires,
-des décisions des autorités scolaires cantonales et du cercle
-scolaire ainsi que de celles du collège des enseignants;
-2. organiser et coordonner les activités de l'école;
-3. organiser les relations entre les parents et l'école;
-4. transmettre au Service de l’enseignement l’ensemble des
-informations nécessaires à l’organisation de l’école;
-5. animer, contrôler et coordonner les activités des enseignants
-chargés de tâches et fonctions particulières, du personnel
-administratif et de conciergerie s'il y a lieu.
-b) Tâches pédagogiques et éducatives :
-1. favoriser et animer la collaboration pédagogique entre les
-enseignants;
-2. promouvoir l'animation culturelle et sportive de l'école;
-3. conseiller la commission d'école sur les mesures éducatives et
-disciplinaires;
-4. surveiller l'activité pédagogique des remplaçants et des
-enseignants qui sont engagés de manière temporaire pour une
-année au maximum;
-2
+<sup>2</sup> Si la décharge globale de direction est égale ou supérieure à 14 leçons, le directeur doit être au bénéfice de la formation de responsable d’établissement scolaire CAS FORDIF, ou s’engager à l’acquérir en cours d’emploi dans les cinq ans qui suivent la nomination.
 
-410.252.2
-5. proposer à la commission d'école la répartition des classes et
-des enseignements entre les enseignants;
-6. mettre en place, gérer et contrôler les classes de devoirs
-surveillés, les cours d'appui et collaborer à la mise en place des
-mesures de soutien.
-c) Tâches administratives et planificatrices :
-1. assurer le secrétariat général de l'école et de la commission
-d'école;
-2. collaborer à l'établissement du budget et à la tenue des
-comptes;
-3. collaborer à l'organisation et à la gestion des transports
-scolaires;
-4. planifier les besoins en locaux et équipements.
-SECTION 4 : Décharge globale de direction
-Principe
+<sup>3</sup> Si la décharge globale de direction est inférieure à 14 leçons, le directeur doit être au bénéfice de la formation jurassienne "Direction HEP-BEJUNE", ou s’engager à l’acquérir en cours d’emploi dans les cinq ans qui suivent la nomination.
 
-Art. 7 1 Par une leçon de décharge, on entend une leçon déduite du
-programme hebdomadaire d’enseignement durant toute l’année scolaire.
-2 La décharge doit servir à effectuer l’ensemble des tâches dévolues à la
+###### Art. 5 2. Vice-directeur
 
-direction.
-Partage de la
-décharge
+<sup>1</sup> Un vice-directeur est un enseignant désigné par le Département aux conditions cumulatives suivantes :
 
-Art. 8 1 Si un directeur adjoint et/ou un ou des membres de direction ont
-été désignés, la décharge globale de direction est partagée entre les
-membres de l’équipe de direction. Si tel n’est pas le cas, elle est
-attribuée en totalité au directeur.
-2 La décharge de chaque membre de direction ne peut pas être égale ou
+- a) la décharge globale de direction atteint au moins 24 leçons;
+- b) le vice-directeur se voit attribuer au minimum 8 leçons de décharge.
 
-supérieure à la moitié de la décharge du directeur, à moins que la
-décharge globale de direction dépasse 28 leçons.
-3 La répartition est communiquée annuellement et jusqu’au 31 mars de
+<sup>2</sup> Si la décharge globale de vice-direction est égale ou supérieure à 14 leçons, le vice-directeur doit être au bénéfice de la formation de responsable d’établissement scolaire CAS FORDIF, ou s’engager à l’acquérir en cours d’emploi dans les cinq ans qui suivent la nomination.
 
-l’année scolaire précédente au Service de l’enseignement.
-4
+<sup>3</sup> Si la décharge globale de vice-direction est inférieure à 14 leçons, le vice-directeur doit être au bénéfice de la formation jurassienne "Direction HEP-BEJUNE", ou s’engager à l’acquérir en cours d’emploi dans les cinq ans qui suivent la nomination.
 
-En cas de désaccord sur le partage de la décharge, le Service de
-l’enseignement décide.
-Décharge de base
-1. Ecole primaire
+###### Art. 6 3. Membre de direction
 
-Art. 9 La décharge globale de direction à l’école primaire est fixée
-comme il suit :
-a) jusqu’à 60 élèves, 4 leçons de décharge;
-b) jusqu’à 90 élèves, 5 leçons de décharge;
-c) jusqu’à 120 élèves, 6 leçons de décharge;
-d) jusqu’à 150 élèves, 7 leçons de décharge;
-e) jusqu’à 180 élèves, 8 leçons de décharge;
-3
+<sup>1</sup> Un membre de direction est un enseignant désigné par le Service de l’enseignement aux conditions cumulatives suivantes :
 
-410.252.2
-f) jusqu’à 210 élèves, 9 leçons de décharge;
-g) jusqu’à 240 élèves, 10 leçons de décharge;
-h) jusqu’à 275 élèves, 11 leçons de décharge;
-i) au-delà et pour chaque nouvelle tranche de 1 à 35 élèves, jusqu’à un
-total de 485 élèves : 1 leçon de décharge supplémentaire;
-j) au-delà et pour chaque nouvelle tranche de 1 à 30 élèves : 1 leçon
-de décharge supplémentaire.
-2. Ecole
-secondaire
+- a) la décharge globale de direction atteint au moins 15 leçons;
+- b) le membre de direction se voit attribuer au minimum 1 leçon de décharge.
 
-Art. 10 La décharge globale de direction à l’école secondaire est fixée
-comme il suit :
-a) jusqu’à 100 élèves, 10 leçons de décharge;
-b) au-delà et pour chaque nouvelle tranche de 1 à 15 élèves : 1 leçon
-de décharge supplémentaire.
+<sup>2</sup> Aucune formation complémentaire n’est exigée pour le membre de direction.
 
-3. Calcul du
-nombre d’élèves
+###### Art. 7 Cahier des charges
 
-Art. 11 1 Le Service de l’enseignement établit tous les trois ans le
-nombre déterminant des élèves au sens des articles 9 et 10.
-2 Pour ce faire, il se fonde sur la moyenne des trois années scolaires
+Le directeur et le vice-directeur exercent les tâches définies dans leur cahier des charges validé par le Département.
 
-écoulées ainsi que sur les perspectives pour les trois années à venir.
-3
+# SECTION 3 : Décharge horaire
 
-Une fois la décharge arrêtée, elle est valable pour les trois années
-scolaires à venir, peu importent les éventuelles fluctuations du nombre
-d’élèves durant cette période.
-Décharge
-supplémentaire
-1. Sites dans des
-localités
-différentes
+###### Art. 8 Principe
 
-Art. 12 Si le cercle scolaire comprend des sites qui se situent dans deux
-localités différentes au moins et que le site secondaire comprend quatre
-classes ou plus, une décharge supplémentaire d’une leçon est accordée.
+<sup>1</sup> Par leçon de décharge, on entend une leçon déduite du programme hebdomadaire d’enseignement durant toute l’année scolaire.
 
-2. Direction des
-écoles primaires et
-secondaires
+<sup>2</sup> Une leçon de décharge par année scolaire correspond à un volume annuel de travail de 65 heures.
 
-Art. 13 Si l’équipe de direction exerce à la fois la direction d’une école
-primaire et d’une école secondaire, une décharge supplémentaire d’une
-leçon est accordée.
+<sup>3</sup> La décharge doit servir à effectuer l’ensemble des tâches dévolues à la direction.
 
-3. Détermination
-annuelle
+<sup>4</sup> En cas de situations particulières, notamment pour la construction de nouveaux bâtiments scolaires ou la réorganisation d’un cercle scolaire, le Service de l’enseignement peut attribuer à la direction une décharge supplémentaire.
 
-Art. 14 Le Service de l’enseignement examine, pour chaque année
-scolaire, l’existence de motifs d’octroi d’une décharge supplémentaire au
-sens des articles 12 et 13.
+###### Art. 9 Décharge de base 1. Ecole primaire
 
-4
+<sup>1</sup> Un socle de base de 3 leçons de décharge est attribué à chaque cercle scolaire primaire.
 
-410.252.2
+<sup>2</sup> En sus, s’ajoute une décharge fixée en fonction du nombre d’élèves et d’enseignants du cercle scolaire comme il suit :
 
-SECTION 4BIS : Rémunération6)
-Directeur
+- a) nombre d’élèves déterminant multiplié par le coefficient de 0.045;
+- b) nombre d’enseignants déterminant multiplié par le coefficient de 0.04.
 
-Art. 14a6)
-suit :
+###### Art. 10 2. Ecole secondaire
 
-Le directeur d'une école obligatoire est rémunéré comme
+<sup>1</sup> Un socle de base de 4.5 leçons de décharge est attribué à chaque établissement scolaire secondaire.
 
-a) si la décharge qui lui est attribuée conformément à la présente
-ordonnance est égale ou supérieure à quinze leçons, la totalité de
-son pensum est rétribuée selon la classe de traitement arrêtée pour
-la fonction de directeur;
-b) si la décharge qui lui est attribuée est comprise entre une et quatorze
-leçons, le directeur bénéficie pour l'équivalent de quatorze leçons de
-la rémunération selon la classe de traitement arrêtée pour la fonction
-de directeur; le solde de son pensum est rémunéré selon la classe de
-traitement applicable à son activité d'enseignant.
-Directeur adjoint
+<sup>2</sup> En sus, s’ajoute une décharge fixée en fonction du nombre d’élèves et d’enseignants du cercle scolaire comme il suit :
 
-Art. 14b6) Le directeur adjoint d'une école obligatoire, qui est au
-bénéfice de la formation de responsable d'établissement scolaire, a droit,
-pour l'ensemble de son pensum, à deux classes de traitement
-supplémentaires par rapport à la classe de traitement applicable à son
-activité d'enseignant.
+- a) nombre d’élèves déterminant multiplié par le coefficient de 0.08;
+- b) nombre d’enseignants déterminant multiplié par le coefficient de 0.04.
 
-Membre de
-direction
+###### Art. 11 3.Structure de soutien et classe de transition
 
-Art. 14c6) Un membre de direction est rémunéré comme il suit :
-a) si la décharge qui lui est attribuée est égale ou supérieure à sept
-leçons, il a droit, pour l'ensemble de son pensum, à une classe de
-traitement supplémentaire par rapport à la classe applicable à son
-activité d'enseignant;
-b) si la décharge est inférieure à sept leçons, il n'y a aucune rétribution
-particulière.
-SECTION 5 : Dispositions transitoires et finales
+<sup>1</sup> Un cercle scolaire ou un établissement scolaire secondaire qui accueille une structure de soutien ou une classe de transition se voit attribuer 0.25 leçon de décharge par structure de soutien ou classe de transition pour l’année scolaire concernée.
 
-Co-direction
+<sup>2</sup> La somme des leçons de décharge accordées à la direction est arrondie à la demie-leçon supérieure.
 
-Art. 15 Durant les deux années scolaires qui suivent l’entrée en vigueur
-de la présente ordonnance, le poste de directeur peut être occupé par
-deux co-directeurs qui se répartissent la décharge accordée à celui-ci.
+###### Art 12 4.Gestion des horaires personnalisés et absences
 
-Modification de
-l'ordonnance
-portant exécution
-de la loi scolaire
+Chaque établissement scolaire secondaire se voit attribuer 0.5 leçon de décharge par tranche entamée de 150 élèves pour gérer via une interface informatique les horaires personnalisés et les absences des élèves.
 
-Art. 16 L'ordonnance du 29 juin 1993 portant exécution de la loi scolaire
-(ordonnance scolaire)3) est modifiée comme il suit :
+###### Art. 13 Calcul du nombre d’élèves et d’enseignants
 
-5
+<sup>1</sup> Le Service de l’enseignement établit tous les trois ans le nombre déterminant d’élèves et d’enseignants du cercle scolaire primaire et de l'établissement scolaire secondaire, qu’il communique à la direction au plus tard le 31 janvier.
 
-410.252.2
+<sup>2</sup> Pour calculer le nombre déterminant d’élèves, il se fonde sur la moyenne de l’année scolaire écoulée, de l’année scolaire en cours et des projections des deux années scolaires à venir. Pour calculer le nombre déterminant d’enseignants, il se fonde sur la moyenne de l’année scolaire écoulée et celle de l’année scolaire en cours.
 
-TITRE SIXIEME/CHAPITRE III
-CHAPITRE III : Collège des enseignants
-Article 240
-…5)
-Article 241, alinéa 3
-…5)
-Articles 244 à 250
-Abrogés.
-Article 256
-Abrogé.
-Modification de
-l'ordonnance sur
-l’indemnisation et
-la diminution du
-temps
-d’enseignement
-des directeurs,
-médiateurs et
-titulaires d’autres
-fonctions dans les
-écoles enfantines,
-primaires et
-secondaires
+<sup>3</sup> Une fois le nombre de leçons de décharge arrêté, il est valable pour les trois années scolaires à venir. En cas de fluctuations importantes, le calcul du nombre déterminant d’élèves et d’enseignants peut toutefois être revu.
 
-Art. 17 L'ordonnance du 29 juin 1993 sur l’indemnisation et la
-diminution du temps d’enseignement des directeurs, médiateurs et
-titulaires d’autres fonctions dans les écoles enfantines, primaires et
-secondaires4) est modifiée comme il suit :
-SECTION 2 : Direction
-Article 8
-…5)
-Article 9
-…5)
-Article 10
-…5)
+###### Art. 14 Partage de la décharge
 
-Entrée en vigueur
+<sup>1</sup> Si un ou des vice-directeurs et/ou un ou des membres de direction ont été désignés, la décharge globale de direction est partagée entre les membres de l’équipe de direction. Si tel n’est pas le cas, elle est attribuée en totalité au directeur.
 
-Art. 18 La présente ordonnance entre en vigueur le 1er août 2015.
-Delémont, le 24 juin 2015
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Michel Thentz
-Le chancelier : Jean-Christophe Kübler
-6
+<sup>2</sup> La décharge d’un vice-directeur ou d’un membre de direction ne peut pas être égale ou supérieure à la décharge du directeur.
 
-410.252.2
+<sup>3</sup> La répartition est communiquée par la direction, annuellement et jusqu’au 31 mars de l’année scolaire précédant la nouvelle année scolaire, au Service de l’enseignement.
 
-1)
-2)
-3)
-4)
-5)
-6)
+<sup>4</sup> En cas de désaccord sur le partage de la décharge, le Service de l’enseignement décide.
 
-RSJU 173.11
-RSJU 410.11
-RSJU 410.111
-RSJU 410.252.24
-Texte inséré dans ladite ordonnance
-Introduit(e) par l'article 32 de l'ordonnance concernant les allègements de
-programme accordés aux enseignants de la scolarité obligatoire (RSJU 410.252.3),
-en vigueur depuis le 1er février 2021
+###### Art. 15 Retour à l’enseignement
 
-7
+Le retour à l’enseignement pour l’intégralité du taux d’occupation auquel le directeur, le vice-directeur ou le membre de direction est engagé est garanti. Un retour à l’enseignement dans le ou les cercles scolaires dans lesquels le personnel de la direction a été engagé est privilégié; il n’est toutefois pas assuré.
 
-410.252.2
+# SECTION 4 : Rémunération
 
-8
+###### Art. 16 Rémunération 1. Directeur
+
+<sup>1</sup> Le directeur est rémunéré dans sa classe de direction en fonction du nombre de leçons de décharge qui lui sont attribuées.
+
+<sup>2</sup> Un maximum de cinq leçons d’enseignement lui sont rétribuées dans la classe correspondant à la fonction de directeur. Le surplus des leçons enseignées sont rétribuées dans celle correspondant à sa fonction d’enseignant.
+
+<sup>3</sup> En cas d’engagement simultané pour une direction primaire et une direction secondaire, le directeur est rémunéré dans les classes de traitement correspondant à chacune de ces deux fonctions.
+
+###### Art. 17 2. Vice-directeur
+
+<sup>1</sup> Le vice-directeur est rémunéré dans sa classe de vice-direction en fonction du nombre de décharges qui lui sont attribuées.
+
+<sup>2</sup> Un maximum de cinq leçons d’enseignement lui sont rétribuées dans la classe correspondant à la fonction de vice-directeur. Le surplus des leçons enseignées sont rétribuées dans celle correspondant à sa fonction d’enseignant.
+
+<sup>3</sup> En cas d’engagement simultané pour une direction primaire et une direction secondaire, le vice-directeur est rémunéré dans les classes de salaire correspondant à chacune de ces deux fonctions.
+
+###### Art. 18 3. Membre de direction
+
+Le membre de direction est un enseignant déchargé qui n’a droit à aucune rémunération complémentaire.
+
+# SECTION 5 : Dispositions finales
+
+###### Art. 19 Abrogation
+
+L’ordonnance du 24 juin 2015 sur la direction des écoles obligatoires est abrogée.
+
+###### Art. 20 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er août 2026.
+
+Delémont, le 25 novembre 2025
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Martial Courtet Le chancelier : Jean-Baptiste Maître
+
+[^1]: RSJU 173.11
+[^2]: RSJU 410.11
