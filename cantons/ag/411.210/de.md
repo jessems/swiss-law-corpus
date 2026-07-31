@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.210"
 title: "Dekret über die Löhne der Lehrpersonen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234668/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1279"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ format: "pdf"
 Dekret
 über die Löhne der Lehrpersonen (Lohndekret
 Lehrpersonen, LDLP)
-Vom 24. August 2004 (Stand 1. Januar 2024)
+Vom 24. August 2004 (Stand 1. August 2026)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung, § 66 Abs. 2 des Schulgesetzes
-vom 17. März 1981 1) sowie die §§ 1 Abs. 2, 18, 28 Abs. 1, 29 Abs. 1, 31 Abs. 4 und
-45 Abs. 3 des Gesetzes über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002 2),
+gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung, § 100 Abs. 1 des Volksschulgesetzes (VSG) vom 23. September 2025 1) sowie die §§ 1 Abs. 2, 18, 28 Abs. 1, 29
+Abs. 1, 31 Abs. 4 und 45 Abs. 3 des Gesetzes über die Anstellung von Lehrpersonen
+(GAL) vom 17. Dezember 2002 2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -41,12 +41,11 @@ Bemessungsbasis des Lohns
 2)
 3)
 
-SAR 401.100
+SAR 421.100
 SAR 411.200
 SAR 411.200
 
 * Änderungstabellen am Schluss des Erlasses
-2004 S. 197
 
 1
 
@@ -182,16 +181,16 @@ die Entwicklung des Indexes der Konsumentenpreise.
 § 12
 Veränderung der Löhne der Lehrpersonen
 1 Die durch den Grossen Rat gemäss § 13 des Gesetzes über die wirkungsorientierte
-Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005 1) beschlossene
+Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005 4) beschlossene
 durchschnittliche prozentuale Veränderung der Löhne (inklusive Anteil für Systempflege) der Lehrpersonen wird durch den Regierungsrat in einen generellen und individuellen Anteil aufgeteilt. Bemessungsstichtag ist der 30. September. *
 2 Die Löhne der Lehrpersonen setzen sich zusammen aus den für die Positionsanteile
 und die Erfahrungsanteile vorgesehenen beiden Teilsummen. Die Summe der veränderten Löhne (inklusive zusätzliche Mittel für die Lohnsystempflege) sowie die Mittel
 für die Veränderung der Stellen sowie allfällige Veränderungen von Arbeitgeberbeiträgen oder Zulagen bilden die Gesamtlohnsumme der Lehrpersonen. *
-3 Die Löhne der Lehrpersonen und des dem Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 2) unterstellten Staatspersonals sind
+3 Die Löhne der Lehrpersonen und des dem Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 5) unterstellten Staatspersonals sind
 in der durchschnittlichen Lohnentwicklung auf die Dauer gleich zu behandeln.
 
-1)
-2)
+4)
+5)
 
 4
 
@@ -213,7 +212,7 @@ Kinder- und Ausbildungszulagen *
 1
 Den Lehrpersonen werden Kinder- und Ausbildungszulagen nach Massgabe der
 kantonalen Ausführungsvorschriften zum Bundesgesetz über die Familienzulagen
-(Familienzulagengesetz, FamZG) vom 24. März 2006 1) ausgerichtet. *
+(Familienzulagengesetz, FamZG) vom 24. März 2006 6) ausgerichtet. *
 2…*
 § 14
 Dienstaltersgeschenke
@@ -231,7 +230,7 @@ Prämien
 1
 Für ausserordentliche Leistungen, spezielle Arbeiten oder für besondere in der Freizeit und ausserhalb des Berufsauftrags geleistete Einsätze zugunsten der Schule können an einzelne Lehrpersonen sowie an Arbeitsteams Anerkennungsprämien ausgerichtet werden.
 
-1)
+6)
 
 SR 836.2
 
@@ -284,7 +283,7 @@ Lohnzahlung bei Schwangerschaft und Mutterschaft
 1 Den Lehrerinnen wird während des Schwangerschafts- und Mutterschaftsurlaubs der
 bisherige Lohn während 13 Schulwochen bezahlt.
 2 Erfolgt die Niederkunft in den ersten 6 Monaten nach Antritt des Anstellungsverhältnisses, erhält die Mitarbeiterin die Leistungen des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG)
-vom 25. September 1952 1) ausbezahlt, im Minimum aber die Hälfte des Lohns. *
+vom 25. September 1952 7) ausbezahlt, im Minimum aber die Hälfte des Lohns. *
 3 Lohnausfallentschädigungen aus einer staatlichen Mutterschaftsversicherung für die
 Zeit, während welcher der Lohn durch den Kanton bezahlt wurde, fallen bis zum Umfang des ausgerichteten Lohns an den Kanton.
 § 22
@@ -307,7 +306,7 @@ Leistungen im Todesfall
 1 Beim Tod einer Lehrperson wird an Hinterbliebene, welche die verstorbene Person
 regelmässig unterstützte, der Lohn für einen weiteren Monat und nach fünf Dienstjahren für zwei weitere Monate, gerechnet vom Todestag an, entrichtet. *
 
-1)
+7)
 
 SR 834.1
 
@@ -326,7 +325,7 @@ Schulbetrieb aufgrund der Art oder Schwere des angezeigten Vergehens oder Verbre
 2 Im Falle einer Einstellung des Strafverfahrens oder eines rechtskräftigen Freispruchs
 erfolgt eine entsprechende Nachzahlung, verzinst zu dem gemäss Verordnung über
 Skonto, Vergütungs- und Verzugszinsen (Zinsverordnung) vom 22. November
-2000 1) geltenden Verzugszinssatz.
+2000 8) geltenden Verzugszinssatz.
 3 Im Falle einer rechtskräftigen Verurteilung entfällt der Lohnanspruch rückwirkend
 für die Zeit der Freistellung, und die betreffende Lehrperson ist verpflichtet, die während der Freistellung erfolgten Löhne zurück zu erstatten, verzinst zu dem gemäss
 Zinsverordnung geltenden Verzugszinssatz.
@@ -344,7 +343,7 @@ Schuljahresbeginn vorangehenden Monats.
 2 Wer während des Schuljahrs ein- oder austritt, oder wer beurlaubt wird, hat nach
 Massgabe seines Beschäftigungsgrads und der effektiv geleisteten Schulwochen Anspruch auf Lohn während der Schulferien.
 
-1)
+8)
 
 8
 
@@ -364,7 +363,7 @@ Versicherungen
 Der Kanton versichert alle durch ihn entlöhnten Lehrpersonen gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der Aargauischen Pensionskasse
 APK, soweit deren Regelungen es zulassen. Der Regierungsrat kann Ausnahmen von
 der Versicherungspflicht in Absprache mit der APK vorsehen.
-2 Der Kanton versichert alle durch ihn entlöhnten Lehrpersonen gegen die Unfallfolgen. Die Lehrpersonen bilden eine Einheit im Sinne von Art. 75 Abs. 2 des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981 1).
+2 Der Kanton versichert alle durch ihn entlöhnten Lehrpersonen gegen die Unfallfolgen. Die Lehrpersonen bilden eine Einheit im Sinne von Art. 75 Abs. 2 des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981 9).
 3 Die Prämien für die Nichtbetriebsunfallversicherung werden von den Lehrpersonen
 getragen.
 4…*
@@ -380,16 +379,16 @@ Beschäftigungsgrad
 Beschäftigungsgrad von 100 % im Rahmen der Jahresarbeitszeit auf der jeweiligen
 Stufe beziehungsweise für die jeweiligen Fächer grundsätzlich zu erteilen sind (Normalpensum).
 2 Er kann für gewisse Funktionen die Regelungen der Arbeitszeitverordnung (AZV)
-vom 1. September 1999 2) sowie Teile der Personal- und Lohnverordnung (PLV) vom
-25. September 2000 3) als sinngemäss anwendbar erklären. *
+vom 1. September 1999 10) sowie Teile der Personal- und Lohnverordnung (PLV) vom
+25. September 2000 11) als sinngemäss anwendbar erklären. *
 
-1)
-2)
-3)
+9)
 
 SR 832.20
 SAR 161.115
+11)
 SAR 165.111
+10)
 
 9
 
@@ -448,30 +447,28 @@ in Kraft.
 Aufhebung geltenden Rechts
 1 Mit dem Inkrafttreten dieses Dekrets werden das Dekret über das Dienstverhältnis
 und die Besoldung der Lehrer an den öffentlichen Schulen (Lehrerbesoldungsdekret
-I) vom 24. November 1971 1) und das Dekret über das Dienstverhältnis und die Besoldung der Fachlehrer, Lehrbeauftragten und Stellvertreter, die Entschädigung für
+I) vom 24. November 1971 12) und das Dekret über das Dienstverhältnis und die Besoldung der Fachlehrer, Lehrbeauftragten und Stellvertreter, die Entschädigung für
 die Schulämter, den freiwilligen Schulsport und die Überstunden an öffentlichen
-Schulen (Lehrerbesoldungsdekret II) vom 5. November 1991 2) aufgehoben.
+Schulen (Lehrerbesoldungsdekret II) vom 5. November 1991 13) aufgehoben.
 § 40
 Änderung bisherigen Rechts
-1 Das Dekret über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 3) wird wie folgt geändert:
+1 Das Dekret über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 14) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 2 Das Dekret über die psychologischen und ärztlichen Schuldienste vom 29. April
-1986 4) wird wie folgt geändert:
+1986 15) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 
-1)
-
-2)
-
-3)
-4)
+12)
 
 AGS Bd. 7 S. 743; Bd. 8 S. 567; Bd. 9 S. 647; Bd. 11 S. 147, 181; Bd. 12 S. 129; Bd. 13
 S. 93, 273, 371, 637; Bd. 14 S. 14, 58, 155, 289, 459, 1995 S. 215; 1996 S. 398; 1997 S. 76,
 179, 295; 1998 S. 121, 262; 1999 S. 151, 406; 2000 S. 11; 2001 S. 85, 191; 2002 S. 21, 327
+13)
 AGS Bd. 13 S. 625; Bd. 14 S. 63, 289, 652; 1997 S. 296; 1998 S. 267; 1999 S. 153; 2001
 S. 193, 195
+14)
 AGS 1999 S. 397; 2000 S. 189; 2001 S. 77 (SAR 165.130)
+15)
 AGS Bd. 12 S. 581; 1997 S. 385; 2002 S. 397 (SAR 405.110)
 
 11
@@ -480,27 +477,27 @@ AGS Bd. 12 S. 581; 1997 S. 385; 2002 S. 397 (SAR 405.110)
 3 Das
 
 Dekret über die Berufsbildung (Berufsbildungsdekret) vom 5. November
-1985 1) wird wie folgt geändert:
+1985 16) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 4 Das Dekret über die Organisation der Kantonalen Schule für Berufsbildung in Aarau
-vom 13. November 1979 2) wird wie folgt geändert:
+vom 13. November 1979 17) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 5 Das Dekret über die Organisation der Schweizerischen Bauschule Aarau (SBA) vom
-7. September 1999 3) wird wie folgt geändert:
+7. September 1999 18) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-6 Das Dekret über die Organisation der Mittelschulen (Mittelschuldekret) vom 20. August 1991 4) wird wie folgt geändert:
+6 Das Dekret über die Organisation der Mittelschulen (Mittelschuldekret) vom 20. August 1991 19) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 7 Das Dekret über die Errichtung und Organisation der Diplommittelschulen vom
-15. März 1988 5) wird wie folgt geändert:
+15. März 1988 20) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-8 Das Dekret über die Errichtung und Organisation der Fachhochschule Aargau Nordwestschweiz (Fachhochschuldekret, AFHD) vom 18. Dezember 2001 6) wird wie folgt
-geändert:
+8 Das Dekret über die Errichtung und Organisation der Fachhochschule Aargau Nordwestschweiz (Fachhochschuldekret, AFHD) vom 18. Dezember 2001 21) wird wie
+folgt geändert:
 Text im betreffenden Erlass eingefügt.
 9 Das Dekret über die Verteilung der Kosten von Sonderschulung und Heimaufenthalt
-vom 19. März 1985 7) wird wie folgt geändert:
+vom 19. März 1985 22) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 10
-Das Dekret über die Errichtung und Organisation der Aargauischen Maturitätsschule für Erwachsene vom 20. August 1991 8) wird wie folgt geändert:
+Das Dekret über die Errichtung und Organisation der Aargauischen Maturitätsschule für Erwachsene vom 20. August 1991 23) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 41 *
 
@@ -509,25 +506,25 @@ Text im betreffenden Erlass eingefügt.
 § 41a * …
 § 41b * …
 § 41c * …
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-12
+16)
 
 AGS Bd. 11 S. 617; aufgehoben (AGS 2007 S. 287)
 AGS Bd. 10 S. 99; aufgehoben (AGS 2004 S. 180)
+18)
 AGS 2000 S. 45; aufgehoben (AGS 2007 S. 315)
+19)
 AGS Bd. 13 S. 581; aufgehoben (AGS 2010 S. 71)
+20)
 AGS Bd. 12 S. 725; aufgehoben (AGS 2010 S. 71)
+21)
 AGS 2002 S. 10; aufgehoben (AGS 2006 S. 27)
+22)
 AGS Bd. 11 S. 545; aufgehoben (AGS 2006 S. 144)
+23)
 AGS Bd. 13 S. 593; aufgehoben (AGS 2010 S. 71)
+17)
+
+12
 
 411.210
 § 41d * …
@@ -539,7 +536,9 @@ abgezogen.
 3 Der verbleibende Rest an Jahren wird wie folgt in Erfahrungsstufen umgerechnet:
 Zone
 
-Potenzielle Erfahrungsjahre Erfahrungsstufen
+Potenzielle Erfahrungsjahre
+
+Erfahrungsstufen
 
 I
 
@@ -606,7 +605,7 @@ des Kantons sowie auf spätere Erhöhungen im Beschäftigungsgrad gewährt.
 § 42
 Ausdehnung des Geltungsbereichs GAL
 1 Der Geltungsbereich des Gesetzes über die Anstellung von Lehrpersonen (GAL)
-vom 17. Dezember 2002 1) wird auf alle Lehrpersonen ausgedehnt, die an den vom
+vom 17. Dezember 2002 24) wird auf alle Lehrpersonen ausgedehnt, die an den vom
 Kanton geführten Bildungseinrichtungen im Bereich Landwirtschaft und Gesundheitswesen unterrichten.
 2 Er wird zudem auf alle im Einreihungsplan dieses Dekrets verzeichneten Assistenzpersonen und externen Fachpersonen der Volksschule ausgedehnt. *
 § 43
@@ -620,7 +619,7 @@ LÜPOLD
 Staatsschreiber
 DR. GRÜNENFELDER
 
-1)
+24)
 
 14
 
@@ -629,6 +628,7 @@ SAR 411.200
 411.210
 Änderungstabelle - Nach Beschluss
 Beschluss
+24.08.2004
 23.02.2005
 22.11.2005
 22.11.2005
@@ -654,6 +654,7 @@ Beschluss
 03.05.2011
 
 Inkrafttreten
+01.01.2005
 01.01.2006
 01.01.2006
 01.01.2006
@@ -743,6 +744,7 @@ Inkrafttreten
 01.08.2011
 
 Element
+Erlass
 § 37
 § 1 Abs. 3
 § 41
@@ -765,9 +767,9 @@ Element
 § 5 Abs. 2bis
 § 6 Abs. 1
 § 6 Abs. 2
-§ 6 Abs. 2, Tabelle, "Erfahrungsstufe"
 § 6 Abs. 2, Tabelle, "I" /
 "Erfahrungsstufe"
+§ 6 Abs. 2, Tabelle, "Erfahrungsstufe"
 § 6 Abs. 2, Tabelle, "II" /
 "Erfahrungsstufe"
 § 6 Abs. 2, Tabelle, "III"
@@ -806,11 +808,9 @@ Anhang II C
 08.11.2011
 08.11.2011
 08.11.2011
-08.11.2011
 
 01.08.2011
 01.08.2011
-01.08.2013
 01.08.2013
 01.08.2013
 01.08.2013
@@ -826,9 +826,9 @@ Anhang IV
 § 42 Abs. 2
 Anhang I
 Anhang II A
-Anhang III
 
 Änderung
+Erstfassung
 aufgehoben
 aufgehoben
 Titel geändert
@@ -851,9 +851,10 @@ aufgehoben
 eingefügt
 geändert
 geändert
-umbenannt
+geändert
 
 AGS Fundstelle
+2004 S. 197
 2005 S. 586
 2005 S. 719
 2005 S. 719
@@ -878,7 +879,7 @@ AGS Fundstelle
 2011/3-24
 2011/3-24
 
-geändert
+umbenannt
 
 2011/3-24
 
@@ -925,7 +926,6 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 2011/3-24
 2011/3-24
@@ -952,7 +952,6 @@ Inhalt geändert
 2011/3-24
 2011/3-24
 2011/3-24
-2013/1-06
 2013/1-06
 2013/1-06
 2013/1-06
@@ -964,6 +963,7 @@ Inhalt geändert
 
 411.210
 Beschluss
+08.11.2011
 25.11.2014
 25.11.2014
 15.09.2015
@@ -985,6 +985,7 @@ Beschluss
 08.12.2020
 
 Inkrafttreten
+01.08.2013
 01.08.2015
 01.08.2015
 01.01.2016
@@ -1065,9 +1066,7 @@ Inkrafttreten
 08.12.2020
 08.12.2020
 08.12.2020
-08.12.2020
 
-01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -1096,6 +1095,7 @@ Inkrafttreten
 16
 
 Element
+Anhang III
 § 9 Abs. 3
 § 9 Abs. 4
 § 32
@@ -1114,9 +1114,9 @@ Anhang II A
 § 5 Abs. 3
 § 6 Abs. 1
 § 6 Abs. 2
-§ 6 Abs. 2, Tabelle, "Erfahrungsstufe"
 § 6 Abs. 2, Tabelle, "I" /
 "Erfahrungsstufe"
+§ 6 Abs. 2, Tabelle, "Erfahrungsstufe"
 § 6 Abs. 2, Tabelle, "I" /
 "Erhöhung gegenüber
 dem Positionslohn"
@@ -1161,9 +1161,9 @@ Anhang 3
 Anhang I
 Anhang II A
 Anhang II B
-Anhang II C
 
 Änderung
+Inhalt geändert
 geändert
 eingefügt
 Titel geändert
@@ -1182,9 +1182,10 @@ aufgehoben
 geändert
 geändert
 geändert
-umbenannt
+geändert
 
 AGS Fundstelle
+2013/1-06
 2014/6-21
 2014/6-21
 2015/6-15
@@ -1205,7 +1206,7 @@ AGS Fundstelle
 2021/18-01
 2021/18-01
 
-geändert
+umbenannt
 
 2021/18-01
 
@@ -1265,9 +1266,7 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
 
-2021/18-01
 2021/18-01
 2021/18-01
 2021/18-01
@@ -1297,48 +1296,60 @@ aufgehoben
 Beschluss
 08.12.2020
 08.12.2020
+08.12.2020
 15.06.2021
 09.11.2021
 14.03.2023
 14.03.2023
+23.09.2025
 
 Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2022
 01.01.2024
 01.01.2024
+01.08.2026
 
 Element
+Anhang II C
 Anhang III
 Anhang IV
 § 29 Abs. 4
 Anhang 3
 § 12 Abs. 1
 § 12 Abs. 2
+Ingress
 
 Änderung
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 Inhalt geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
+2021/18-01
 2021/18-01
 2021/18-01
 2021/18-05
 2021/18-18
 2023/09-03
 2023/09-03
+2026/05-03
 
 17
 
 411.210
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+Ingress
 § 1 Abs. 2
 § 1 Abs. 2
 § 1 Abs. 3
@@ -1363,12 +1374,12 @@ Element
 dem Positionslohn"
 § 6 Abs. 2, Tabelle, "Erhöhung gegenüber dem
 Positionslohn"
-§ 6 Abs. 2, Tabelle, "II" /
-"Erfahrungsstufe"
-§ 6 Abs. 2, Tabelle, "II" /
-"Erfahrungsstufe"
-§ 6 Abs. 2, Tabelle, "II" /
-"Erhöhung gegenüber
+§ 6 Abs. 2, Tabelle, "II"
+/ "Erfahrungsstufe"
+§ 6 Abs. 2, Tabelle, "II"
+/ "Erfahrungsstufe"
+§ 6 Abs. 2, Tabelle, "II"
+/ "Erhöhung gegenüber
 dem Positionslohn"
 § 6 Abs. 2, Tabelle, "III"
 / "Erfahrungsstufe"
@@ -1400,12 +1411,12 @@ dem Positionslohn"
 §7
 § 7 Abs. 1
 § 7 Abs. 2
-§ 8 Abs. 1
-§ 9 Abs. 1
 
 18
 
 Beschluss
+24.08.2004
+23.09.2025
 03.05.2011
 08.11.2011
 22.11.2005
@@ -1422,6 +1433,8 @@ Beschluss
 03.05.2011
 
 Inkrafttreten
+01.01.2005
+01.08.2026
 01.08.2011
 01.08.2013
 01.01.2006
@@ -1438,6 +1451,8 @@ Inkrafttreten
 01.08.2011
 
 Änderung
+Erstfassung
+geändert
 geändert
 geändert
 aufgehoben
@@ -1454,6 +1469,8 @@ geändert
 geändert
 
 AGS Fundstelle
+2004 S. 197
+2026/05-03
 2011/3-24
 2013/1-06
 2005 S. 719
@@ -1597,8 +1614,6 @@ geändert
 08.12.2020
 08.12.2020
 08.12.2020
-03.05.2011
-08.12.2020
 
 01.01.2022
 01.08.2011
@@ -1615,8 +1630,6 @@ geändert
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
-01.08.2011
 01.01.2022
 
 eingefügt
@@ -1635,8 +1648,6 @@ geändert
 Titel geändert
 geändert
 aufgehoben
-geändert
-geändert
 
 2021/18-01
 2011/3-24
@@ -1653,12 +1664,12 @@ geändert
 2021/18-01
 2021/18-01
 2021/18-01
-2021/18-01
-2011/3-24
 2021/18-01
 
 411.210
 Element
+§ 8 Abs. 1
+§ 9 Abs. 1
 § 9 Abs. 2
 § 9 Abs. 3
 § 9 Abs. 3
@@ -1724,9 +1735,10 @@ Anhang II A
 Anhang II A
 Anhang II B
 Anhang II B
-Anhang II C
 
 Beschluss
+03.05.2011
+08.12.2020
 08.12.2020
 04.12.2007
 25.11.2014
@@ -1792,9 +1804,10 @@ Beschluss
 08.12.2020
 03.05.2011
 08.12.2020
-03.05.2011
 
 Inkrafttreten
+01.08.2011
+01.01.2022
 01.01.2022
 01.08.2008
 01.08.2015
@@ -1860,12 +1873,13 @@ Inkrafttreten
 01.01.2022
 01.08.2011
 01.01.2022
-01.08.2011
 
 Änderung
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -1928,9 +1942,10 @@ Inhalt geändert
 aufgehoben
 Inhalt geändert
 aufgehoben
-Name und Inhalt geändert
 
 AGS Fundstelle
+2011/3-24
+2021/18-01
 2021/18-01
 2008 S. 95
 2014/6-21
@@ -1996,12 +2011,19 @@ AGS Fundstelle
 2021/18-01
 2011/3-24
 2021/18-01
-2011/3-24
 
 19
 
 411.210
 Element
+Anhang II C
+
+Beschluss
+03.05.2011
+
+Inkrafttreten
+01.08.2011
+
 Anhang II C
 Anhang III
 Anhang III
@@ -2009,9 +2031,6 @@ Anhang III
 Anhang IV
 Anhang IV
 
-20
-
-Beschluss
 08.12.2020
 03.05.2011
 08.11.2011
@@ -2019,7 +2038,6 @@ Beschluss
 03.05.2011
 08.12.2020
 
-Inkrafttreten
 01.01.2022
 01.08.2011
 01.08.2013
@@ -2027,7 +2045,10 @@ Inkrafttreten
 01.08.2011
 01.01.2022
 
+20
+
 Änderung
+Name und Inhalt geändert
 aufgehoben
 Inhalt geändert
 Inhalt geändert
@@ -2036,6 +2057,7 @@ Inhalt geändert
 aufgehoben
 
 AGS Fundstelle
+2011/3-24
 2021/18-01
 2011/3-24
 2013/1-06
