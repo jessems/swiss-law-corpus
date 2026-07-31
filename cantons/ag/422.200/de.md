@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.200"
 title: "Gesetz über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.200/versions/3834/show_as_json"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.200/versions/3949/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1323"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Berufs- und Weiterbildung
 
 (GBW)
 
-Vom 06.03.2007 (Stand 01.01.2026)
+Vom 06.03.2007 (Stand 01.08.2026)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -133,6 +133,14 @@ beschliesst:
 
 <sup>2</sup> Die Kosten des schulärztlichen Diensts gehen zu Lasten der Schulbetriebsrechnung.
 
+###### § 10a \* Spitalschulung
+
+<sup>1</sup> Für Lernende mit längerem oder wiederkehrendem Spitalaufenthalt ist eine angemessene Beschulung zu gewährleisten.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten zur Nutzung des Angebots durch Verordnung.
+
+<sup>3</sup> Der Kanton übernimmt die Kosten für die Beschulung vollumfänglich.
+
 ###### § 11 Aufsicht
 
 <sup>1</sup> Das Departement Bildung, Kultur und Sport führt die Aufsicht über die Anbieter der beruflichen Grundbildung gemäss Art. 24 BBG. Bei Bedarf können externe Fachpersonen beigezogen werden. \*
@@ -140,6 +148,16 @@ beschliesst:
 <sup>2</sup> … \*
 
 <sup>3</sup> Der Regierungsrat regelt die Aufsichtsmassnahmen; er kann namentlich Zwischenprüfungen vorsehen.
+
+###### § 11a \* Bildungs-Identität
+
+<sup>1</sup> Die Bildungs-Identität ist eine eindeutige und unveränderliche Nutzungs-Identität, die der sicheren Authentisierung der Nutzenden und dem sicheren Zugang zu digitalen Dienstleistungen in der beruflichen Grundbildung dient.
+
+<sup>2</sup> Der Kanton kann Lernende, Lehrpersonen, Mitglieder der Schulleitungen sowie weitere Personen der Anbieter der beruflichen Grundbildung mit einer Bildungs-Identität ausstatten.
+
+<sup>3</sup> Das zuständige Departement kann mit anderen Kantonen oder Dritten zusammenarbeiten. Es stellt sicher, dass die Datenhoheit über die erfassten Daten bei den Nutzenden verbleiben.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten zur Bildungs-Identität durch Verordnung, insbesondere welche weiteren Personen damit ausgestattet werden können.
 
 ## 2.2. Anbieter der beruflichen Grundbildung
 
@@ -391,13 +409,52 @@ beschliesst:
 
 <sup>1</sup> Das Departement Bildung, Kultur und Sport kann Berufsbildungsverantwortliche, namentlich Prüfungsexpertinnen und Prüfungsexperten, zu Kursen aufbieten, sofern sie dazu nicht vom Bund aufgeboten werden.
 
-# 7. Berufs-, Studien- und Laufbahnberatung
+# 7. Beratungsangebote für Ausbildung und Beruf \*
 
 ###### § 42 Kantonales Angebot
 
-<sup>1</sup> Die Berufs-, Studien- und Laufbahnberatung ist in § 61 des Schulgesetzes vom 17. März 1981[^3] geregelt. \*
+<sup>1</sup> Der Kanton sorgt für bedarfsgerechte Beratungsangebote für Ausbildung und Beruf. Dazu gehören die Berufs-, Studien- und Laufbahnberatung sowie die jugendpsychologische Beratung an der Sekundarstufe II. \*
 
-<sup>2</sup> Zusätzlich zu den dort festgehaltenen Aufgaben kann sie Interessierte bei der Erstellung von individuellen Qualifikationsnachweisen unterstützen. Diese Dienstleistung ist gebührenpflichtig. \*
+<sup>1<sup>bis</sup></sup> Die Berufs-, Studien- und Laufbahnberatung \*
+
+- a) unterstützt und berät Jugendliche, Erwachsene und beteiligte Bezugspersonen in Fragen der Bildungs-, Berufs- und Studienwahl, der Weiterbildung, der Neuorientierung, der Laufbahngestaltung und der Anrechnung von Bildungsleistungen,
+- b) informiert umfassend über das Bildungsangebot und sorgt für die Bereitstellung von Informationsmitteln,
+- c) arbeitet mit den Bildungsinstitutionen, den Betrieben und den Organisationen der Arbeitswelt zusammen und
+- d) stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden und anderer Institutionen im Bereich der beruflichen Integration ab.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Die jugendpsychologische Beratung an der Sekundarstufe II beinhaltet insbesondere folgende Aufgaben: \*
+
+- a) Beurteilung, Beratung und Begleitung der Jugendlichen bei Lern- und Leistungsbesonderheiten sowie bei psychischen und psychosozialen Schwierigkeiten, die sich im schulischen oder beruflichen Umfeld zeigen oder sich darauf auswirken,
+- b) Beratung und Unterstützung der Bezugspersonen in Lehrbetrieben, Schulen und Behörden insbesondere in Konflikt- und Krisensituationen sowie in Notfällen und
+- c) Öffentlichkeitsarbeit zu lern- und entwicklungspsychologischen Fragestellungen.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann die Standorte der Beratungsstellen festlegen. \*
+
+###### § 42a \* Unentgeltliches Grundangebot, Kostenpflicht
+
+<sup>1</sup> Der Regierungsrat bestimmt durch Verordnung diejenigen Leistungen, die im Sinne eines Grundangebots unentgeltlich sind.
+
+<sup>2</sup> Er kann durch Verordnung den Bezug von Leistungen begrenzen und für darüberhinausgehende Bezüge eine Kostenpflicht einführen. Zudem kann er vorsehen, dass Personen in bescheidenen wirtschaftlichen Verhältnissen die Kosten teilweise oder ganz erlassen werden.
+
+<sup>3</sup> Leistungen, die nicht zum Grundangebot gehören, sind zu Vollkosten deckenden Preisen anzubieten.
+
+###### § 42b \* Auslagerung
+
+<sup>1</sup> Der Regierungsrat kann die Führung der Beratungsangebote durch Leistungsverträge öffentlichen oder privaten Anbietenden übertragen.
+
+<sup>2</sup> Er regelt die Einzelheiten durch Verordnung.
+
+###### § 42c \* Verschwiegenheit
+
+<sup>1</sup> Die Mitarbeitenden des Jugendpsychologischen Dienstes sind zur Verschwiegenheit verpflichtet.
+
+<sup>2</sup> Die Schweigepflicht wird durch die Einwilligung der dazu berechtigten Person oder mit schriftlicher Ermächtigung durch das zuständige Departement aufgehoben.
+
+<sup>3</sup> Vorbehalten sind gesetzliche Melde- und Mitwirkungsrechte und ‑pflichten sowie Absatz 4.
+
+<sup>4</sup> In Fällen von häuslicher Gewalt kann der Jugendpsychologische Dienst die Anlaufstelle gegen häusliche Gewalt informieren und ihr gegenüber auch ohne Einwilligung der berechtigten Person Akten offenlegen.
 
 # 8. Finanzierung
 
@@ -500,7 +557,7 @@ beschliesst:
 
 <sup>6</sup> Für kantonale Angebote in der beruflichen Grundbildung kann der Regierungsrat Gemeindebeiträge bestimmen, die sich aus dem Durchschnitt der Gemeindebeiträge der nichtkantonalen Berufsfachschulen per 30. Juni 2007 ergeben. \*
 
-<sup>7</sup> Der Regierungsrat passt den gemäss Absatz 6 errechneten Beitrag der Lohnentwicklung nach § 12 Abs. 1 des Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom 24. August 2004[^4] an. \*
+<sup>7</sup> Der Regierungsrat passt den gemäss Absatz 6 errechneten Beitrag der Lohnentwicklung nach § 12 Abs. 1 des Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom 24. August 2004[^3] an. \*
 
 ###### § 50 Gemeindebeiträge bei ausserkantonalem Schulbesuch
 
@@ -759,7 +816,7 @@ i.V. Ommerli
 
 *Ablauf der Referendumsfrist: 16. Juli 2007*
 
-*Inkrafttreten: 1. Januar 2008*[^5]
+*Inkrafttreten: 1. Januar 2008*[^4]
 
 2007 S. 289
 
@@ -889,6 +946,17 @@ i.V. Ommerli
 | 05.11.2024 | 01.08.2025 | § 71 Abs. 1 | aufgehoben | 2025/04-04 |
 | 05.11.2024 | 01.08.2025 | § 71 Abs. 1<sup>bis</sup> | aufgehoben | 2025/04-04 |
 | 05.11.2024 | 01.08.2025 | § 71 Abs. 4 | aufgehoben | 2025/04-04 |
+| 23.09.2025 | 01.08.2026 | § 10a | eingefügt | 2026/05-02 |
+| 23.09.2025 | 01.08.2026 | § 11a | eingefügt | 2026/05-02 |
+| 23.09.2025 | 01.08.2026 | Titel 7. | geändert | 2026/05-02 |
+| 23.09.2025 | 01.08.2026 | § 42 Abs. 1 | geändert | 2026/05-02 |
+| 23.09.2025 | 01.08.2026 | § 42 Abs. 1<sup>bis</sup> | eingefügt | 2026/05-02 |
+| 23.09.2025 | 01.08.2026 | § 42 Abs. 2 | aufgehoben | 2026/05-02 |
+| 23.09.2025 | 01.08.2026 | § 42 Abs. 3 | eingefügt | 2026/05-02 |
+| 23.09.2025 | 01.08.2026 | § 42 Abs. 4 | eingefügt | 2026/05-02 |
+| 23.09.2025 | 01.08.2026 | § 42a | eingefügt | 2026/05-02 |
+| 23.09.2025 | 01.08.2026 | § 42b | eingefügt | 2026/05-02 |
+| 23.09.2025 | 01.08.2026 | § 42c | eingefügt | 2026/05-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -911,8 +979,10 @@ i.V. Ommerli
 | § 9 Abs. 2, lit. d) | 05.11.2024 | 01.08.2025 | geändert | 2025/04-04 |
 | § 9 Abs. 2, lit. e) | 05.11.2024 | 01.08.2025 | eingefügt | 2025/04-04 |
 | § 9 Abs. 2<sup>bis</sup> | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
+| § 10a | 23.09.2025 | 01.08.2026 | eingefügt | 2026/05-02 |
 | § 11 Abs. 1 | 05.11.2024 | 01.08.2025 | geändert | 2025/04-04 |
 | § 11 Abs. 2 | 05.11.2024 | 01.08.2025 | aufgehoben | 2025/04-04 |
+| § 11a | 23.09.2025 | 01.08.2026 | eingefügt | 2026/05-02 |
 | § 12 Abs. 2 | 05.11.2024 | 01.08.2025 | geändert | 2025/04-04 |
 | Titel 2.2.2. | 05.11.2024 | 01.08.2025 | geändert | 2025/04-04 |
 | § 13 Abs. 1 | 05.11.2024 | 01.08.2025 | geändert | 2025/04-04 |
@@ -933,9 +1003,18 @@ i.V. Ommerli
 | § 28 | 05.11.2024 | 01.08.2025 | Titel geändert | 2025/04-04 |
 | § 28 Abs. 1 | 05.11.2024 | 01.08.2025 | geändert | 2025/04-04 |
 | § 28 Abs. 2 | 05.11.2024 | 01.08.2025 | aufgehoben | 2025/04-04 |
+| Titel 7. | 23.09.2025 | 01.08.2026 | geändert | 2026/05-02 |
 | § 42 Abs. 1 | 22.11.2016 | 01.01.2018 | geändert | 2017/8-02 |
+| § 42 Abs. 1 | 23.09.2025 | 01.08.2026 | geändert | 2026/05-02 |
+| § 42 Abs. 1<sup>bis</sup> | 23.09.2025 | 01.08.2026 | eingefügt | 2026/05-02 |
 | § 42 Abs. 2 | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
 | § 42 Abs. 2 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
+| § 42 Abs. 2 | 23.09.2025 | 01.08.2026 | aufgehoben | 2026/05-02 |
+| § 42 Abs. 3 | 23.09.2025 | 01.08.2026 | eingefügt | 2026/05-02 |
+| § 42 Abs. 4 | 23.09.2025 | 01.08.2026 | eingefügt | 2026/05-02 |
+| § 42a | 23.09.2025 | 01.08.2026 | eingefügt | 2026/05-02 |
+| § 42b | 23.09.2025 | 01.08.2026 | eingefügt | 2026/05-02 |
+| § 42c | 23.09.2025 | 01.08.2026 | eingefügt | 2026/05-02 |
 | § 44 Abs. 1 | 20.10.2015 | 01.08.2016 | geändert | 2016/3-02 |
 | § 44 Abs. 1 | 05.11.2024 | 01.08.2025 | geändert | 2025/04-04 |
 | § 45 Abs. 1 | 19.09.2023 | 01.07.2024 | geändert | 2024/04-01 |
@@ -1019,6 +1098,5 @@ i.V. Ommerli
 
 [^1]: SR 412.10
 [^2]: SAR 713.100
-[^3]: SAR 401.100
-[^4]: SAR 411.210
-[^5]: RRB vom 7. November 2007
+[^3]: SAR 411.210
+[^4]: RRB vom 7. November 2007
