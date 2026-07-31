@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.43"
 title: "Verordnung über die Privatschulen und die private Schulung"
 lang: "de"
-version: "2025-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.43/versions/4170/show_as_json"
+version: "2026-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.43/versions/4504/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4196"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Privatschulen und die private Schulung
 
-Vom 26.06.2018 (Stand 01.03.2025)
+Vom 26.06.2018 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -72,6 +72,8 @@ beschliesst:
 <sup>1</sup> Die Schule verpflichtet sich, zur Mehrheit Lehrpersonen anzustellen, die über eine fachliche und pädagogische Ausbildung für die entsprechende Schulstufe oder ein von der Eidgenössischen Erziehungsdirektorenkonferenz anerkanntes und gleichwertiges Diplom verfügen. \*
 
 <sup>2</sup> Die Schule verpflichtet sich weiter, von allen Personen, die regelmässig in Kontakt mit Schülerinnen und Schülern kommen, bei ihrer Anstellung einen Sonderprivatauszug gemäss Art. 371a Strafgesetzbuch[^3] einzuholen.
+
+<sup>2<sup>bis</sup></sup> Die Schule ist verpflichtet, mindestens jährlich zu überprüfen, ob die von ihr eingesetzten Lehrpersonen auf der von der Konferenz der kantonalen Erziehungsdirektoren (EDK) geführten Liste über Lehrpersonen ohne Unterrichtsberechtigung aufgeführt sind. \*
 
 <sup>3</sup> Bei der privaten Schulung müssen die Erziehungsberechtigten selber oder die von ihnen angestellten Lehrpersonen über die Ausbildung gemäss Abs. 1 verfügen. Abs. 2 gilt sinngemäss.
 
@@ -205,6 +207,7 @@ GS 2018.049
 | 04.02.2025 | 01.03.2025 | § 10 Abs. 1 | geändert | GS 2025.004 |
 | 04.02.2025 | 01.03.2025 | § 10 Abs. 3 | geändert | GS 2025.004 |
 | 04.02.2025 | 01.03.2025 | § 14 Abs. 5<sup>bis</sup> | eingefügt | GS 2025.004 |
+| 16.06.2026 | 01.08.2026 | § 6 Abs. 2<sup>bis</sup> | eingefügt | 2026.039 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -213,6 +216,7 @@ GS 2018.049
 | Erlass | 26.06.2018 | 01.08.2018 | Erstfassung | GS 2018.049 |
 | § 2 Abs. 1 | 04.02.2025 | 01.03.2025 | geändert | GS 2025.004 |
 | § 6 Abs. 1 | 04.02.2025 | 01.03.2025 | geändert | GS 2025.004 |
+| § 6 Abs. 2<sup>bis</sup> | 16.06.2026 | 01.08.2026 | eingefügt | 2026.039 |
 | § 9 Abs. 1 | 04.02.2025 | 01.03.2025 | geändert | GS 2025.004 |
 | § 10 Abs. 1 | 19.02.2019 | 01.03.2019 | geändert | GS 2019.009 |
 | § 10 Abs. 1 | 04.02.2025 | 01.03.2025 | geändert | GS 2025.004 |
