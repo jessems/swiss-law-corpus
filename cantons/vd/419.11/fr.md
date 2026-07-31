@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "419.11"
 title: "LOI sur la Haute école pédagogique"
 lang: "fr"
-version: "2018-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/58271638-9bcb-43b1-ac08-2444b2644c87/html"
+version: "2026-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/419.11?id=1b2a954f-1e9c-4498-b6ed-ab2efe862fd4"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24191"
 format: "portal-html"
 ---
@@ -230,6 +230,7 @@ décrète
 - l. définir les besoins en infrastructures ;
 - m. régler la répartition des ressources finanicères entre les différentes unités d'enseignement et de recherche, des unités de service et filières ;
 - n. appuyer les unités d'enseignement et de recherche et les filières dans la réalisation de leurs missions.
+- o. statuer sur les réclamations.
 
 ###### Art. 23a Congé scientifique[^15]
 
@@ -637,25 +638,59 @@ décrète
 - b. la suspension ;
 - c. l'exclusion.
 
-# Chapitre IX Recours[^67]
+# Chapitre IX Voies de droit[^67]
 
-###### Art. 58 Recours[^68]
+###### Art. 57a Réclamation[^68]
 
-<sup>1</sup> Dans les 10 jours dès leur notification, les décisions du Comité de direction peuvent faire l'objet d'un recours auprès de la Commission de recours.
+<sup>1</sup> Les décisions concernant les candidats, les étudiants, les auditeurs et les participants à la formation continue peuvent faire l'objet d'une réclamation auprès du Comité de direction.
+
+<sup>2</sup> La réclamation s'exerce par écrit, dans les dix jours qui suivent la notification de la décision attaquée.
+
+<sup>3</sup> Sauf décision contraire du Comité de direction, la réclamation n'a pas d'effet suspensif.
+
+<sup>4</sup> Le Comité de direction statue dans le délai de quarante jours dès la réception de la réclamation.
+
+<sup>5</sup> Exceptionnellement, ce délai peut faire l'objet d'une unique prolongation de vingt jours si les circonstances particulières du cas l'exigent. Une telle prolongation est communiquée par écrit avec l'indication des motifs au réclamant avant l'expiration du premier délai.
+
+###### Art. 58 Recours[^69]
+
+<sup>1</sup> Les décisions rendues sur réclamation par le Comité de direction sont susceptibles de recours auprès de la Commission de recours prévue à l'article 59.
 
 <sup>2</sup> …
 
 <sup>3</sup> …
 
+<sup>3bis</sup> Le recours s'exerce par écrit, dans les dix jours qui suivent la notification de la décision attaquée.
+
+<sup>3ter</sup> Sauf décision contraire de la Commission de recours, le recours n'a pas d'effet suspensif.
+
+<sup>3quater</sup> La Commission de recours statue dans le délai de six mois dès la réception du recours.
+
+<sup>3quinquies</sup> Exceptionnellement, ce délai peut faire l'objet d'une unique prolongation de trois mois si les circonstances particulières du cas l'exigent. Une telle prolongation est communiquée par écrit avec l'indication des motifs au recourant avant l'expiration du premier délai.
+
 <sup>4</sup> Sont réservées les compétences du Tribunal de Prud'hommes de l'Administration cantonale.
 
-###### Art. 59 Commission de recours[^69]
+<sup>5</sup> Les alinéas 1 à 3quinquies ci-dessus s'appliquent par analogie aux décisions concernant les auditeurs et les participants à la formation continue.
 
-<sup>1</sup> La Commission de recours est indépendante de la HEP.
+###### Art. 58a Procédure[^70]
+
+<sup>1</sup> Sous réserve des règles spéciales prévues aux articles 57a et 58, la loi sur la procédure administrative est applicable aux procédures de réclamation et de recours.
+
+###### Art. 59 Commission de recours[^71]
+
+<sup>1</sup> La Commission de recours est une instance de recours indépendante de la HEP.
 
 <sup>2</sup> Elle est composée de quatre à six membres et d'un président, désignés par le Conseil d'Etat.
 
-<sup>3</sup> La loi sur la procédure administrative[^70] est applicable à la procédure devant la Commission de recours.
+<sup>2bis</sup> Les membres sont désignés pour cinq ans dès le premier janvier de l'année suivant le début de la nouvelle législature.
+
+<sup>2ter</sup> Sauf dérogation expresse du Conseil d'Etat, ils ne peuvent effectuer plus de quatre mandats et sont tenus de résigner leur fonction à l'âge de 75 ans révolus.
+
+<sup>2quater</sup> En cas de démission, le membre sortant peut être remplacé.
+
+<sup>2quinquies</sup> Le remplaçant est désigné pour la période allant jusqu'au 31 décembre suivant la fin de la législature en cours. Cette première période n'est pas comptabilisée comme un mandat au sens de l'alinéa 2ter.
+
+<sup>3</sup> ...
 
 # Chapitre X Dispositions transitoires et finales
 
@@ -667,11 +702,19 @@ décrète
 
 <sup>1</sup> Les étudiants qui ont commencé leur formation avant le 1er septembre 2008 la terminent conformément aux dispositions de la présente loi. Ils reçoivent le titre prévu par la présente loi.
 
-###### Art. 61a Régime transitoire applicable aux professeurs formateurs[^71]
+###### Art. 61a Régime transitoire applicable aux professeurs formateurs[^72]
 
 <sup>1</sup> Les personnes engagées par la HEP en qualité de professeur formateur obtiennent la qualité de professeur HEP associé dès l'entrée en vigueur de la modification de l'article 43 prévoyant ce nouveau statut, si elles satisfont aux exigences requises.
 
 <sup>2</sup> Les personnes engagées en qualité de professeur formateur qui ne satisfont pas aux exigences requises par l'article 43 pour obtenir la qualité de professeur HEP associé conservent leur fonction et leur titre de professeur formateur. Elles continuent à appartenir au corps professoral.
+
+###### Art. 61b Dispositions transitoires des modifications du 31.03.2026[^73]
+
+<sup>1</sup> Les recours pendants devant la Commission de recours lors de l'entrée en vigueur des modifications du 31.03.2026 sont traités selon le droit en vigueur au moment du dépôt du recours.
+
+<sup>2</sup> Les mandats déjà effectués par les membres de la Commission de recours lors de l'entrée en vigueur de la modification du 31.03.2026 sont comptabilisés au sens de l'article 59 alinéa 2ter.
+
+<sup>3</sup> Les décisions d'échec et réussite d'éléments de formation réalisés jusqu'à et y compris la session d'examens d'août-septembre 2026 et liés à l'année académique 2025-2026 restent soumises au droit en vigueur avant la révision du 31.03.2026.
 
 ###### Art. 62 Abrogation
 
@@ -694,7 +737,7 @@ décrète
 [^11]: Historique: Modif. 3 du 01.05.2018 (Modification Al. 3,4; entrée en vigueur au 01.08.2018)
 [^12]: Historique: Modif. 3 du 01.05.2018 (Modification Al. 2; entrée en vigueur au 01.08.2018; Introduction Al. 3; entrée en vigueur au 01.08.2018)
 [^13]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^14]: Historique: Modif. 3 du 01.05.2018 (Modification Al. 1 j; entrée en vigueur au 01.08.2018; Introduction Al. 1 m,n; entrée en vigueur au 01.08.2018) / Modif. 4 du 31.03.2026 (Introduction Al. 1, o; entrée en vigueur au 01.08.2026; Introduction Art. 57a; entrée en vigueur au 01.08.2026; Introduction Art. 58, Al. 3bis,3quater,3quinquies,3ter,5; entrée en vigueur au 01.08.2026; Introduction Art. 58a; entrée en vigueur au 01.08.2026; Introduction Art. 59, Al. 2bis,2quater,2quinquies,2ter; entrée en vigueur au 01.08.2026; Introduction Art. 61b; entrée en vigueur au 01.08.2026)
+[^14]: Historique: Modif. 3 du 01.05.2018 (Modification Al. 1 j; entrée en vigueur au 01.08.2018; Introduction Al. 1 m,n; entrée en vigueur au 01.08.2018) / Modif. 4 du 31.03.2026 (Introduction Al. 1, o; entrée en vigueur au 01.08.2026)
 [^15]: Historique: Modif. 3 du 01.05.2018 (Introduction Art. 23a; entrée en vigueur au 01.08.2018)
 [^16]: Historique: Modif. 3 du 01.05.2018 (Introduction Art. 23b; entrée en vigueur au 01.08.2018)
 [^17]: Historique: Modif. 3 du 01.05.2018 (Modification Al. 1 a,b; entrée en vigueur au 01.08.2018)
@@ -748,9 +791,12 @@ décrète
 [^65]: Historique: Modif. 2 du 09.12.2014 (Introduction Art. 55b; entrée en vigueur au 01.01.2015)
 [^66]: Historique: Modif. 3 du 01.05.2018 (Introduction Art. 56a; entrée en vigueur au 01.08.2018)
 [^67]: Historique: Modif. 4 du 31.03.2026 (Modification ; entrée en vigueur au 01.08.2026)
-[^68]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 4 du 31.03.2026 (Introduction Art. 23, Al. 1, o; entrée en vigueur au 01.08.2026; Introduction Art. 57a; entrée en vigueur au 01.08.2026; Modification Al. 1; entrée en vigueur au 01.08.2026; Introduction Al. 3bis,3quater,3quinquies,3ter,5; entrée en vigueur au 01.08.2026; Introduction Art. 58a; entrée en vigueur au 01.08.2026; Introduction Art. 59, Al. 2bis,2quater,2quinquies,2ter; entrée en vigueur au 01.08.2026; Introduction Art. 61b; entrée en vigueur au 01.08.2026)
-[^69]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 4 du 31.03.2026 (Introduction Art. 23, Al. 1, o; entrée en vigueur au 01.08.2026; Introduction Art. 57a; entrée en vigueur au 01.08.2026; Introduction Art. 58, Al. 3bis,3quater,3quinquies,3ter,5; entrée en vigueur au 01.08.2026; Introduction Art. 58a; entrée en vigueur au 01.08.2026; Modification Al. 1; entrée en vigueur au 01.08.2026; Introduction Al. 2bis,2quater,2quinquies,2ter; entrée en vigueur au 01.08.2026; Abrogation Al. 3; entrée en vigueur au 01.08.2026; Introduction Art. 61b; entrée en vigueur au 01.08.2026)
-[^70]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^71]: Historique: Modif. 3 du 01.05.2018 (Introduction Art. 61a; entrée en vigueur au 01.08.2018)
-[^72]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^73]: Règlement du 19.01.2005 fixant la rémunération des assistants à l'Université de Lausanne (BLV 414.11.1.1.1)
+[^68]: Historique: Modif. 4 du 31.03.2026 (Introduction Art. 57a; entrée en vigueur au 01.08.2026)
+[^69]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 4 du 31.03.2026 (Modification Al. 1; entrée en vigueur au 01.08.2026; Introduction Al. 3bis,3quater,3quinquies,3ter,5; entrée en vigueur au 01.08.2026)
+[^70]: Historique: Modif. 4 du 31.03.2026 (Introduction tArt; entrée en vigueur au 01.08.2026; Introduction Al. 1; entrée en vigueur au 01.08.2026; Introduction Art. 58a; entrée en vigueur au 01.08.2026)
+[^71]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 4 du 31.03.2026 (Modification Al. 1; entrée en vigueur au 01.08.2026; Introduction Al. 2bis,2quater,2quinquies,2ter; entrée en vigueur au 01.08.2026; Abrogation Al. 3; entrée en vigueur au 01.08.2026)
+[^72]: Historique: Modif. 3 du 01.05.2018 (Introduction Art. 61a; entrée en vigueur au 01.08.2018)
+[^73]: Historique: Modif. 4 du 31.03.2026 (Introduction tArt; entrée en vigueur au 01.08.2026; Introduction Al. 1-3; entrée en vigueur au 01.08.2026; Introduction Art. 61b; entrée en vigueur au 01.08.2026)
+[^74]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^75]: Règlement du 19.01.2005 fixant la rémunération des assistants à l'Université de Lausanne (BLV 414.11.1.1.1)
+[^76]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
