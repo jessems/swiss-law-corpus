@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.401"
 title: "Verordnung des Erziehungsrates über Aufnahme, Zeugnisse und Promotion der Schülerinnen und Schüler der Fachmittelschule sowie über den Abschluss mit Fachmittelschulausweis oder mit Fachmaturität"
 lang: "de"
-version: "2022-08-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/413.401/versions/1767/show_as_json"
+version: "2026-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/413.401/versions/2103/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14552"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Erziehungsrates über Aufnahme, Zeugnisse und Promotion der Schü
 
 (FMS-Verordnung)
 
-Vom 24.01.2007 (Stand 01.08.2022)
+Vom 24.01.2007 (Stand 01.08.2026)
 
 Der Erziehungsrat des Kantons Schaffhausen,
 
@@ -112,7 +112,7 @@ beschliesst:
 
 <sup>2</sup> In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Schulleitung empfehlen, die Probezeit für einzelne Schülerinnen und Schüler zu verlängern. Die Schulleitung entscheidet und bestimmt die Dauer der Verlängerung. \*
 
-<sup>3</sup> Bei Nichterfüllung der Promotionsbestimmungen nach verlängertem Provisorium kann die 1. Klasse nicht wiederholt werden.
+<sup>3</sup> Bei Nichterfüllung der Promotionsbestimmungen nach verlängerter Probezeit kann die 1. Klasse nicht wiederholt werden. \*
 
 ## 1.3 Aufnahme in die zweite Klasse
 
@@ -139,6 +139,8 @@ beschliesst:
 ###### § 17 Provisorium
 
 <sup>1</sup> Das Provisorium dauert ein Semester. Die Promotionskonferenz entscheidet nach den Promotionsbestimmungen über die definitive Aufnahme oder Remotion der Schülerin oder des Schülers.
+
+<sup>2</sup> In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Schulleitung empfehlen, das Provisorium für einzelne Schülerinnen und Schüler zu verlängern. Die Schulleitung entscheidet und bestimmt die Dauer der Verlängerung. \*
 
 # 2 Übertritt innerhalb der Kantonsschule
 
@@ -195,9 +197,11 @@ beschliesst:
 
 <sup>4</sup> Das Zeugnis am Ende der 3. Klasse hat keine Promotionswirkung. Die Promotionskonferenz bestätigt die Noten auf dem Zirkularweg. \*
 
+<sup>5</sup> In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Schulleitung empfehlen, das Provisorium für einzelne Schülerinnen und Schüler zu verlängern. Die Schulleitung entscheidet und bestimmt die Dauer der Verlängerung. \*
+
 ###### § 25 Zwischenbericht
 
-<sup>1</sup> Die Leistungen der provisorisch promovierten Schülerinnen und Schüler werden jeweils nach einem Quartal in einem schriftlichen Zwischenbericht beurteilt.
+<sup>1</sup> Die Leistungen der provisorisch promovierten Schülerinnen und Schüler sowie der Schülerinnen und Schüler in der Probezeit werden jeweils nach einem Quartal in einem schriftlichen Zwischenbericht beurteilt. \*
 
 <sup>2</sup> In der 2. und 3. Klasse werden alle Schülerinnen und Schüler jeweils nach dem ersten Semester in einem schriftlichen Zwischenbericht beurteilt.
 
@@ -628,6 +632,10 @@ Abl. 2007, S. 211
 | 22.06.2022 | 01.08.2022 | § 47c<sup>ter</sup> | eingefügt | Abl. 2022, S. 1340 |
 | 22.06.2022 | 01.08.2022 | § 50 Abs. 1 | geändert | Abl. 2022, S. 1340 |
 | 22.06.2022 | 01.08.2022 | § 50 Abs. 2 | geändert | Abl. 2022, S. 1340 |
+| 06.05.2026 | 01.08.2026 | § 12 Abs. 3 | geändert | 2026-14 |
+| 06.05.2026 | 01.08.2026 | § 17 Abs. 2 | eingefügt | 2026-14 |
+| 06.05.2026 | 01.08.2026 | § 24 Abs. 5 | eingefügt | 2026-14 |
+| 06.05.2026 | 01.08.2026 | § 25 Abs. 1 | geändert | 2026-14 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -642,6 +650,8 @@ Abl. 2007, S. 211
 | § 11 Abs. 2 | 12.12.2007 | 01.01.2008 | geändert | Abl. 2008, S. 31 |
 | § 11 Abs. 3 | 23.01.2019 | 01.02.2020 | geändert | Abl. 2019, S. 192 |
 | § 12 Abs. 2 | 05.12.2012 | 01.08.2013 | geändert | Abl. 2013, S. 231 |
+| § 12 Abs. 3 | 06.05.2026 | 01.08.2026 | geändert | 2026-14 |
+| § 17 Abs. 2 | 06.05.2026 | 01.08.2026 | eingefügt | 2026-14 |
 | § 18 Abs. 3 | 05.12.2012 | 01.08.2013 | eingefügt | Abl. 2013, S. 231 |
 | § 22 | 05.12.2012 | 01.08.2013 | totalrevidiert | Abl. 2013, S. 231 |
 | § 22 Abs. 1 | 27.01.2021 | 01.08.2021 | geändert | Abl. 2021, S. 683 |
@@ -649,6 +659,8 @@ Abl. 2007, S. 211
 | § 23 | 05.12.2012 | 01.08.2013 | totalrevidiert | Abl. 2013, S. 231 |
 | § 24 Abs. 2 | 27.01.2021 | 01.08.2021 | geändert | Abl. 2021, S. 683 |
 | § 24 Abs. 4 | 26.01.2011 | 01.02.2011 | geändert | Abl. 2011, S. 149 |
+| § 24 Abs. 5 | 06.05.2026 | 01.08.2026 | eingefügt | 2026-14 |
+| § 25 Abs. 1 | 06.05.2026 | 01.08.2026 | geändert | 2026-14 |
 | § 29 Abs. 2 | 05.12.2012 | 01.08.2013 | geändert | Abl. 2013, S. 231 |
 | § 30 | 05.12.2012 | 01.08.2013 | totalrevidiert | Abl. 2013, S. 231 |
 | § 31 | 27.01.2021 | 01.08.2021 | totalrevidiert | Abl. 2021, S. 683 |
