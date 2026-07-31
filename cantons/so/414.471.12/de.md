@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.471.12"
 title: "Reglement über die Fachmaturitäten"
 lang: "de"
-version: "2023-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.471.12/versions/5388/show_as_json"
+version: "2026-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.471.12/versions/5625/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16388"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Reglement über die Fachmaturitäten
 
-Vom 26.06.2007 (Stand 01.08.2023)
+Vom 26.06.2007 (Stand 01.08.2026)
 
-Das Departement für Bildung und Kultur des Kantons Solothurn
+Das Departement für Bildung, Kultur und Sport des Kantons Solothurn
 
 gestützt auf § 10 des Mittelschulgesetzes vom 25. Juni 2005[^1]
 
-verfügt:
+erlässt:
 
 # 1. Allgemeines
 
@@ -149,9 +149,13 @@ verfügt:
 
 ###### § 15\* …
 
+###### § 15<sup>bis</sup>\* Anmeldepflicht
+
+<sup>1</sup> Der Schüler oder die Schülerin meldet sich bis spätestens Ende des ersten Semesters des Abschlussjahres zur Abschlussprüfung an.
+
 ###### § 16 Prüfungen
 
-<sup>1</sup> Zu den Abschlussprüfungen wird zugelassen, wer eine mindestens mit der Gesamtnote 4 bewertete Fachmaturitätsarbeit verfasst hat.
+<sup>1</sup> Zur Abschlussprüfung werden Schüler und Schülerinnen zugelassen, welche eine mindestens mit der Gesamtnote 4 bewertete Fachmaturitätsarbeit verfasst und die Prüfungsgebühr entrichtet haben.\*
 
 <sup>2</sup> Es werden geprüft:
 
@@ -192,11 +196,19 @@ verfügt:
 
 # 4. Kosten
 
-###### § 20 Gebühr
+###### § 20 Erhebung der Einschreibegebühr\*
 
-<sup>1</sup> Mit der Anmeldung zur Fachmaturität ist eine Gebühr von 500 Franken zu entrichten.
+<sup>1</sup> Mit der Anmeldung zur Fachmaturität ist eine Einschreibegebühr von 300 Franken zu entrichten.\*
 
-<sup>2</sup> Bei Abbruch des Lehrganges oder des Praktikums und bei Nichtantreten zu den Prüfungen besteht kein Anspruch auf Rückerstattung.
+<sup>2</sup> Bei Nichtantreten und Abbruch des Lehrganges, des Praktikums oder des Praxiseinsatzes besteht kein Anspruch auf Rückerstattung.\*
+
+###### § 20<sup>bis</sup>\* Erhebung der Prüfungsgebühr
+
+<sup>1</sup> Der Schüler oder die Schülerin entrichtet nach der Anmeldung zur Abschlussprüfung die Prüfungsgebühr. Die Gebühr richtet sich nach dem Gebührentarif vom 8. März 2016[^4].
+
+<sup>2</sup> Bei Fernbleiben oder Prüfungsabbruch ohne wichtigen Grund besteht kein Anspruch auf Rückerstattung der Prüfungsgebühr; eine Anrechnung für eine spätere Prüfung ist ausgeschlossen.
+
+<sup>3</sup> Für die Wiederholung der Abschlussprüfung ist die Prüfungsgebühr erneut zu entrichten.
 
 ###### § 21 Entschädigung\*
 
@@ -208,7 +220,7 @@ verfügt:
 
 ###### § 22 Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen aufgrund dieses Reglementes kann innerhalb von zehn Tagen beim Departement für Bildung und Kultur Beschwerde geführt werden.
+<sup>1</sup> Gegen Verfügungen aufgrund dieses Reglementes kann innerhalb von zehn Tagen beim Departement Beschwerde geführt werden.\*
 
 <sup>2</sup> Die Bewertung der mündlichen Präsentation der Fachmaturitätsarbeit ist nur im Rahmen der Gesamtnote anfechtbar.
 
@@ -307,6 +319,13 @@ GS 102, 166
 | 17.07.2023 | 01.08.2023 | § 21 Abs. 2 | eingefügt | GS 2023, 34 |
 | 17.07.2023 | 01.08.2023 | Titel 5<sup>ter</sup> | eingefügt | GS 2023, 34 |
 | 17.07.2023 | 01.08.2023 | § 22<sup>ter</sup> | eingefügt | GS 2023, 34 |
+| 03.04.2026 | 01.08.2026 | § 15<sup>bis</sup> | eingefügt | GS 2026, 11 |
+| 03.04.2026 | 01.08.2026 | § 16 Abs. 1 | geändert | GS 2026, 11 |
+| 03.04.2026 | 01.08.2026 | § 20 | Sachüberschrift geändert | GS 2026, 11 |
+| 03.04.2026 | 01.08.2026 | § 20 Abs. 1 | geändert | GS 2026, 11 |
+| 03.04.2026 | 01.08.2026 | § 20 Abs. 2 | geändert | GS 2026, 11 |
+| 03.04.2026 | 01.08.2026 | § 20<sup>bis</sup> | eingefügt | GS 2026, 11 |
+| 03.04.2026 | 01.08.2026 | § 22 Abs. 1 | geändert | GS 2026, 11 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -347,6 +366,8 @@ GS 102, 166
 | § 14 Abs. 3 | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
 | § 15 | 17.07.2023 | 01.08.2023 | aufgehoben | GS 2023, 34 |
 | § 15 Abs. 4 | 30.03.2010 | 01.08.2010 | geändert | - |
+| § 15<sup>bis</sup> | 03.04.2026 | 01.08.2026 | eingefügt | GS 2026, 11 |
+| § 16 Abs. 1 | 03.04.2026 | 01.08.2026 | geändert | GS 2026, 11 |
 | § 16 Abs. 2, a) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
 | § 16 Abs. 2, b) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
 | § 16 Abs. 2, c) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
@@ -367,9 +388,14 @@ GS 102, 166
 | § 19 Abs. 1 | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
 | § 19 Abs. 2 | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
 | § 19 Abs. 3 | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 20 | 03.04.2026 | 01.08.2026 | Sachüberschrift geändert | GS 2026, 11 |
+| § 20 Abs. 1 | 03.04.2026 | 01.08.2026 | geändert | GS 2026, 11 |
+| § 20 Abs. 2 | 03.04.2026 | 01.08.2026 | geändert | GS 2026, 11 |
+| § 20<sup>bis</sup> | 03.04.2026 | 01.08.2026 | eingefügt | GS 2026, 11 |
 | § 21 | 17.07.2023 | 01.08.2023 | Sachüberschrift geändert | GS 2023, 34 |
 | § 21 Abs. 1 | 17.07.2023 | 01.08.2023 | geändert | GS 2023, 34 |
 | § 21 Abs. 2 | 17.07.2023 | 01.08.2023 | eingefügt | GS 2023, 34 |
+| § 22 Abs. 1 | 03.04.2026 | 01.08.2026 | geändert | GS 2026, 11 |
 | § 22 Abs. 3 | 11.03.2009 | 01.01.2009 | aufgehoben | - |
 | Titel 5<sup>bis</sup>. | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 25 |
 | Titel 5<sup>bis</sup>. | 18.05.2020 | 01.09.2020 | aufgehoben | GS 2020, 25 |
@@ -381,3 +407,4 @@ GS 102, 166
 [^1]: BGS 414.11.
 [^2]: Rechtssammlung EDK 4.2.1.2 (www.edk.ch).
 [^3]: Berufsmaturität (www.sbfi.admin.ch).
+[^4]: BGS 615.11.
