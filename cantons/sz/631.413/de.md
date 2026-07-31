@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.413"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/260345/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17532"
 format: "pdf-layout"
 ---
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>2</sup> Es gilt für immatrikulierte Vollzeitstudierende, Teilzeitstudierende, flexibel Studierende und Studierende des Fernstudiums. Gaststudierende, die an einer anderen Hochschule immatrikuliert sind, nehmen zeitlich begrenzt an einem Bachelorstudiengang teil und unterliegen dafür sinngemäss diesem Reglement.
 
-<sup>3</sup> Hörende sind auf Gesuch hin zu den Veranstaltungen zugelassen, wenn entsprechende Kapazitäten verfügbar sind. Sie erwerben keine Credit Points (gemäss European Credit Transfer System). Die §§ 2 bis 12 dieses Reglements gelten nicht für sie.
+<sup>3</sup> Hörende sind auf Gesuch hin zu den Veranstaltungen zugelassen, wenn entsprechende Kapazitäten verfügbar sind. Sie erwerben keine Credit Points (gemäss European Credit Transfer System). Die §§ 2-12 dieses Reglements gelten nicht für sie.
 
 ###### § 2[^4]
 
@@ -78,7 +78,7 @@ Vorleistungen können angerechnet werden.
 - e) Geistes- und Sozialwissenschaften: Geographie und Geschichte
 - f) Musischer Fachbereich: zwei Bereiche aus den Fächern Sport, Musik und Gestalten (technisches und bildnerisches Gestalten).
 
-<sup>4</sup> Die Zulassungsprüfung besteht aus mündlichen, schriftlichen und praktischen Elementen. In allen 6 Fachbereichen (a bis f) wird je eine Note gesetzt, gerundet auf Zehntel. Die Prüfung hat bestanden, wer folgende Bedingungen erfüllt:
+<sup>4</sup> Die Zulassungsprüfung besteht aus mündlichen, schriftlichen und praktischen Elementen. In allen 6 Fachbereichen (a-f) wird je eine Note gesetzt, gerundet auf Zehntel. Die Prüfung hat bestanden, wer folgende Bedingungen erfüllt:
 
 - a) eine Durchschnittsnote von mindestens 4.0 in allen Fachbereichen;
 - b) höchstens zwei Fachbereichsnoten unter 4.0;
@@ -126,7 +126,7 @@ Vorleistungen können angerechnet werden.
 
 <sup>1</sup> Alle Ausbildungsteile der Bachelorstudiengänge werden gemäss dem European Credit Transfer System mittels Credit Points (CP) erfasst.
 
-<sup>2</sup> Ein CP entspricht einer Studienleistung von 25 bis 30 Arbeitsstunden. Das Studienjahr entspricht im Vollzeitstudium einem Arbeitspensum von annähernd 1800 Stunden bzw. 60 CP. Im Teilzeitstudium und im Fernstudium umfasst ein Studienjahr entsprechend weniger CP und Arbeitszeit.
+<sup>2</sup> Ein CP entspricht einer Studienleistung von 25-30 Arbeitsstunden. Das Studienjahr entspricht im Vollzeitstudium einem Arbeitspensum von annähernd 1800 Stunden bzw. 60 CP. Im Teilzeitstudium und im Fernstudium umfasst ein Studienjahr entsprechend weniger CP und Arbeitszeit.
 
 <sup>3</sup> Die Anzahl CP bzw. der zeitliche Aufwand pro Ausbildungsteil wird im Studienplan bzw. Ausbildungsplan ausgewiesen.
 
@@ -136,7 +136,7 @@ Vorleistungen können angerechnet werden.
 
 <sup>1</sup> Der Umfang des Studiums zum Erwerb eines Lehrdiploms für die Primarstufe entspricht jenem eines Bachelors gemäss den Bologna-Richtlinien und umfasst 180 CP.
 
-<sup>2</sup> Das Studienjahr setzt sich aus 2 Semestern und 2 Zwischensemestern zusammen. Die Semester dauern 14 bis 15 Wochen. Sie setzen sich aus 13 Wochen Lehrveranstaltungen und 1 bis 2 Blockwochen zusammen.
+<sup>2</sup> Das Studienjahr setzt sich aus 2 Semestern und 2 Zwischensemestern zusammen. Die Semester dauern 14 bis 15 Wochen. Sie setzen sich aus 13 Wochen Lehrveranstaltungen und 1-2 Blockwochen zusammen.
 
 <sup>3</sup> Die Bachelorstudiengänge des regulären Studiums und des flexiblen Studiums dauern im Vollzeitpensum 6 Semester bzw. 3 Jahre und können im Teilzeitpensum oder bei Beurlaubung bis auf max. 12 Semester bzw. 6 Jahre verlängert werden. Der Bachelorstudiengang des Fernstudiums dauert 8 Semester bzw. 4 Jahre und kann bei Beurlaubung bis auf max. 12 Semester bzw. 6 Jahre verlängert werden. Die Rektorin oder der Rektor kann in begründeten Fällen (Studienunterbruch wegen Unfall oder Krankheit, Verpflichtungen in Beruf, Familie, Militär- oder Zivildienst etc.) Ausnahmen bewilligen.
 
@@ -162,7 +162,7 @@ Vorleistungen können angerechnet werden.
 
 <sup>2</sup> 1. Studienjahr:
 
-Im ersten Studienjahr findet nach transparenten Kriterien eine standardisierte Eignungsabklärung statt. Diese prüft sowohl die berufspraktische als auch die persönliche Eignung für den Lehrberuf. Die Bewertung erfolgt mit «Eignung erfüllt», «Eignung bedingt erfüllt (Mit Auflagen)» oder «Eignung nicht erfüllt». Ist die Eignungsabklärung nicht erfüllt, kann sie einmal wiederholt werden. Ein Nichtbestehen bei der Wiederholung hat den Ausschluss aus dem Studium zur Folge.
+Im ersten Studienjahr findet nach transparenten Kriterien eine standardisierte Eignungsabklärung statt. Diese prüft sowohl die berufspraktische als auch die persönliche Eignung für den Lehrberuf. Die Bewertung erfolgt mit „Eignung erfüllt", „Eignung bedingt erfüllt (Mit Auflagen)" oder „Eignung nicht erfüllt". Ist die Eignungsabklärung nicht erfüllt, kann sie einmal wiederholt werden. Ein Nichtbestehen bei der Wiederholung hat den Ausschluss aus dem Studium zur Folge.
 
 <sup>3</sup> Weitere Praktika:
 
@@ -215,7 +215,7 @@ In den gewählten Fremdsprachen muss bis spätestens Ende des zweiten Semesters 
 
 ###### § 16[^19] Allgemeine Bestimmungen
 
-<sup>1</sup> Die Module und Grossmodule innerhalb des Pflicht- und Wahlpflichtbereichs werden mit einer Modulprüfung abgeschlossen. Ausnahmen sind Pro- und Begleitseminare sowie die fachdidaktischen Ateliers, die präsenzabhängig mit «erfüllt/nicht erfüllt» bewertet werden.
+<sup>1</sup> Die Module und Grossmodule innerhalb des Pflicht- und Wahlpflichtbereichs werden mit einer Modulprüfung abgeschlossen. Ausnahmen sind Pro- und Begleitseminare sowie die fachdidaktischen Ateliers, die präsenzabhängig mit "erfüllt/nicht erfüllt" bewertet werden.
 
 <sup>2</sup> Eine Modulprüfung ist ein im Studium erbrachter Nachweis über das Erreichen von festgesetzten Wissens- und Kompetenzzielen.
 
@@ -231,7 +231,7 @@ In den gewählten Fremdsprachen muss bis spätestens Ende des zweiten Semesters 
 
 <sup>6</sup> Zu Studienbeginn haben die Studierenden eine schriftliche Redlichkeitserklärung abzugeben, mit der sie bestätigen, dass sie alle im Studium anfallenden Arbeiten selbständig, nur mit den angegebenen Quellen, den erlaubten Hilfsmitteln und Hilfen verfasst, dass sie alle Zitate kenntlich gemacht und korrekt angegeben sowie den Einsatz von KI-Tools nachvollziehbar dokumentiert haben.
 
-<sup>7</sup> Pro Studienjahr dürfen Regelstudierende maximal vier Module im ersten Versuch nicht bestehen. Sind es mehr als vier Module, welche im ersten Versuch nicht bestanden sind, werden die Studierenden vom Studium ausgeschlossen. Für Teilzeitstudierende gelten angepasste Vorgaben, welche in den Richtlinien Modulprüfungen, Bachelorarbeit und Diplomnoten aufgeführt sind.
+<sup>7</sup> Im ersten Studienjahr dürfen Regelstudierende maximal vier Module im ersten Versuch nicht bestehen. Sind es mehr als vier Module, welche im ersten Versuch nicht bestanden sind, werden die Studierenden vom Studium ausgeschlossen. Für Teilzeitstudierende gelten angepasste Vorgaben, welche in den Richtlinien Modulprüfungen, Bachelorarbeit und Diplomnoten aufgeführt sind.
 
 <sup>8</sup> Die Prorektorin oder der Prorektor Ausbildung setzt zur Erwahrung der Leistungsbewertungen eine Prüfungskommission ein. Sie setzt sich aus der Prorektorin oder dem Prorektor Ausbildung, der Geschäftsführerin oder dem Geschäftsführer Prüfungs- und Promotionswesen und mind. einer Vertretung der Dozierenden zusammen.
 
@@ -239,7 +239,7 @@ In den gewählten Fremdsprachen muss bis spätestens Ende des zweiten Semesters 
 
 <sup>1</sup> Die Leistungen der Studierenden werden mit Noten bewertet und erfolgen auf einer Skala von 6 bis 1 mit ganzen und halben Noten. 6 ist die beste, 1 ist die geringste Note; 6, 5, 4 sind Noten für genügende Leistungen (sehr gut, gut, genügend), Noten unter 4 für ungenügende Leistungen (ungenügend, schwach, sehr schwach).
 
-<sup>2</sup> In ausgewählten Modulen, die nicht zum Bachelordiplom gerechnet werden, können die Leistungen der Studierenden auch mit «erfüllt/nicht erfüllt» beurteilt werden.
+<sup>2</sup> In ausgewählten Modulen, die nicht zum Bachelordiplom gerechnet werden, können die Leistungen der Studierenden auch mit „erfüllt/nicht erfüllt“ beurteilt werden.
 
 <sup>3</sup> Die Dozierenden unterstützen den Lernprozess der Studierenden durch formative Rückmeldungen. Diese können in verschiedenen Formen erfolgen.
 
@@ -257,7 +257,7 @@ In den gewählten Fremdsprachen muss bis spätestens Ende des zweiten Semesters 
 
 <sup>4</sup> Das Mittel der Noten wird gerundet nach der nächsten halben oder ganzen Zahl. Ist der Bruchteil des Mittels eine Viertelnote, wird aufgerundet.
 
-<sup>5</sup> Neben den Noten werden im Bachelordiplom die im Studium erbrachten Leistungen mit «Grades» des European Credit Transfer Systems ausgewiesen. Die Noten werden folgendermassen in die «Grades» A bis F umgesetzt:
+<sup>5</sup> Neben den Noten werden im Bachelordiplom die im Studium erbrachten Leistungen mit "Grades" des European Credit Transfer Systems ausgewiesen. Die Noten werden folgendermassen in die "Grades" A bis F umgesetzt:
 
 A entspricht der Note 6;
 
@@ -291,12 +291,12 @@ F entspricht den Noten unter 4.
 
 <sup>2</sup> Mindestens 60 CP inkl. Bachelorarbeit müssen an der PHSZ erworben worden sein.
 
-<sup>3</sup> Nach erfolgreichem Abschluss des Studiums wird das Lehrdiplom gemäss Art. 17 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der EDK erteilt. Die Diplomurkunde enthält die in Art. 17 des Reglements genannten Punkte und trägt den Diplomtitel «Lehrdiplom für die Primarstufe» unter Angabe der jeweiligen Schuljahre (1 bis 8) für welche das Diplom gilt. Zudem wird der akademische Titel eines «Bachelor of Arts in Primary Education» verliehen.
+<sup>3</sup> Nach erfolgreichem Abschluss des Studiums wird das Lehrdiplom gemäss Art. 17 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der EDK erteilt. Die Diplomurkunde enthält die in Art. 17 des Reglements genannten Punkte und trägt den Diplomtitel „Lehrdiplom für die Primarstufe“ unter Angabe der jeweiligen Schuljahre (1-8) für welche das Diplom gilt. Zudem wird der akademische Titel eines „Bachelor of Arts in Primary Education“ verliehen.
 
 <sup>4</sup> Gleichzeitig mit dem Lehrdiplom und der Bachelorurkunde werden ausgehändigt:
 
 - a) ein Diplomzusatz / Diploma Supplement nach dem von der Europäischen Kommission, dem Europarat und der UNESCO/CEPES entwickelten Modell, welches über das Profil des Studiengangs, das Bewertungsschema (Noten und/oder ECTS-Grades) und die Hochschule informiert und
-- b) ein «Transcript of records» mit den bestandenen Modulen sowie den erzielten Leistungsbewertungen und dem Thema der Bachelorarbeit.
+- b) ein „Transcript of records“ mit den bestandenen Modulen sowie den erzielten Leistungsbewertungen und dem Thema der Bachelorarbeit.
 
 ###### § 21[^24] Unredlichkeit
 
@@ -310,9 +310,9 @@ F entspricht den Noten unter 4.
 
 <sup>2</sup> Einmal wiederholt werden können:
 
-- – ein nicht bestandenes Praktikum,
-- – eine nicht bestandene Diplomlektion,
-- – eine nicht bestandene Bachelorarbeit.
+- - ein nicht bestandenes Praktikum,
+- - eine nicht bestandene Diplomlektion,
+- - eine nicht bestandene Bachelorarbeit.
 
 <sup>3</sup> Die erste Wiederholung einer Modulprüfung ist zum nächstmöglichen Zeitpunkt zu absolvieren. Den Termin für die zweite Wiederholung der Modulprüfung legt die Prorektorin oder der Prorektor Ausbildung fest.
 
@@ -328,7 +328,7 @@ F entspricht den Noten unter 4.
 - b) ein zweimaliges Nichtbestehen eines Praktikums,
 - c) ein zweimaliges Nichtbestehen der Diplomlektion,
 - d) ein zweimaliges Nichtbestehen der Bachelorarbeit,
-- e) mehr als vier im ersten Versuch nicht bestandene Modulprüfungen pro Studienjahr.
+- e) mehr als vier im ersten Versuch nicht bestandene Modulprüfungen im ersten Studienjahr.
 
 <sup>2</sup> Der Ausschluss wird durch die Prorektorin oder den Prorektor Ausbildung verfügt.
 
@@ -377,15 +377,11 @@ Die Studiengebühren betragen gemäss Verordnung über die Pädagogische Hochsch
 
 <sup>1</sup> Es gelten folgende weitere Gebühren an der PHSZ:
 
-| a) Einschreibegebühr Vorbereitungskur | Fr. 200.-- |
+| a) Einschreibegebühr Vorbereitungskurs | Fr. 200.-- |
 |---|---|
-
-- b) Vorbereitungskurs für Teilnehmer mit mind. 2 Jahren Wohnsitz im Kanton Schwyz oder einem Kanton, der Vereinbarungskanton eines regionalen oder bilateralen
-
-| Abkommens ist. | Fr. 500.-- |
-|---|---|
-| c) Vorbereitungskurs für alle übrigen Teilnehmer | Fr. 10 100.-- |
-| d) Wiederholung Vorbereitungskurs, unabhängig vom Wohnsitz | Fr. 4 200.-- |
+| b) Vorbereitungskurs für Teilnehmer mit mind. 2 Jahren Wohnsitz im Kanton Schwyz oder einem Kanton, der Vereinbarungskanton eines regionalen oder bilateralen Abkommens ist. | Fr. 500.-- |
+| c) Vorbereitungskurs für alle übrigen Teilnehmer | Fr. 10‘100.-- |
+| d) Wiederholung Vorbereitungskurs, unabhängig vom Wohnsitz | Fr. 4200.-- |
 | e) Wiederholung Zulassungsprüfung | Fr. 125.-- |
 | f) Gasthörer pro Semesterwochenstunde | Fr. 150.-- |
 | g) Freiwilliger Instrumentalunterricht pro Semester | Fr. 900.-- |
@@ -471,7 +467,7 @@ Für Zulassungsprüfungen, die vor dem 1. Januar 2017 durchgeführt werden und f
 
 Für Studierende, die vor dem Studienjahr 2021/2022 den Studiengang gestartet haben, gilt bis zum Abschluss des Studiums das bisherige Studien- und Prüfungsreglement.
 
-[^1]: GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99), vom 22. Mai 2014 (GS 24-11), vom 18. Juni 2015 (GS 24-38). vom 8. Juli 2021 (GS 26-54), vom 23. November 2023 (GS 27-22) und vom 3. Juli 2025 (GS 27-71).
+[^1]: GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99), vom 22. Mai 2014 (GS 24-11), vom 18. Juni 2015 (GS 24-38). vom 8. Juli 2021 (GS 26-54), vom 23. November 2023 (GS 27-22), vom 3. Juli 2025 (GS 27-71) und vom 16. April 2026 (GS 28-16).
 [^2]: SRSZ 631.410.
 [^3]: Abs. 2 in der Fassung vom 23. November 2023.
 [^4]: Aufgehoben am 8. Juli 2021.
@@ -489,14 +485,14 @@ Für Studierende, die vor dem Studienjahr 2021/2022 den Studiengang gestartet ha
 [^16]: Überschrift, Abs. 1 bis 4 in der Fassung vom, Abs. 5 und 6 neu eingefügt am 8. Juli 2021.
 [^17]: Neu eingefügt am 8. Juli 2021.
 [^18]: Abs. 1 in der Fassung vom, Abs. 3 Bst. c aufgehoben am 8. Juli 2021.
-[^19]: Abs. 7 und 8 neu eingefügt am 8. Juli 2021; Abs. 6 in der Fassung vom 23. November 2023.
+[^19]: Abs. 7 und 8 neu eingefügt am 8. Juli 2021; Abs. 6 in der Fassung vom 23. November 2023; Abs. 7 in der Fassung vom 16. April 2026.
 [^20]: Abs. 1 in der Fassung vom 22. Mai 2014; Abs. 5 in der Fassung vom 8. Juli 2021.
 [^21]: Abs. 3 in der Fassung vom 8. Juli 2021.
 [^22]: Abs. 3 bis 5 in der Fassung vom, Abs. 6 neu eingefügt am 8. Juli 2021.
 [^23]: Abs. 3 in der Fassung vom 8. Juli 2021.
 [^24]: Abs. 1 in der Fassung vom 23. November 2023.
 [^25]: Abs. 2 in der Fassung vom 18. Juni 2015; Abs. 3 bis 5 in der Fassung vom, Abs. 6 aufgehoben am 8. Juli 2021.
-[^26]: Neu eingefügt am 8. Juli 2021.
+[^26]: Neu eingefügt am 8. Juli 2021; Abs. 1 Bst. e in der Fassung vom 16. April 2026.
 [^27]: Neu eingefügt am 8. Juli 2021.
 [^28]: Haupttitel neu eingefügt am 8. Juli 2021.
 [^29]: Neu eingefügt am 8. Juli 2021.
@@ -513,4 +509,4 @@ Für Studierende, die vor dem Studienjahr 2021/2022 den Studiengang gestartet ha
 [^40]: Abs. 1 in der Fassung vom 29. November 2013.
 [^41]: In Kraft getreten am 1. August 2013 als Verordnung über die Hochschulen.
 [^42]: Fassung vom 8. Juli 2021.
-[^43]: Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3), vom 22. Mai 2014 am 1. August 2014 (Abl 2014 1315), vom 18. Juni 2015 am 1. August 2015 (Abl 2015 1434), vom 8. Juli 2021 am 1. August 2021 (Abl 2021 2158), vom 23. November 2023 am 1. November 2023 (Abl 2023 2766) und vom 3. Juli 2025 am 1. August 2025 (Abl 2025 1797) in Kraft getreten.
+[^43]: Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3), vom 22. Mai 2014 am 1. August 2014 (Abl 2014 1315), vom 18. Juni 2015 am 1. August 2015 (Abl 2015 1434), vom 8. Juli 2021 am 1. August 2021 (Abl 2021 2158), vom 23. November 2023 am 1. November 2023 (Abl 2023 2766), vom 3. Juli 2025 am 1. August 2025 (Abl 2025 1797) und vom 16. April 2026 am 1. August 2026 (Abl RE-SZ16-0000000009) in Kraft getreten.
