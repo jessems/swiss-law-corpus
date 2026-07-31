@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254749/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.211.2
 
 Tagesschulverordnung (TSV)
-vom 28.05.2008 (Stand 01.08.2025)
+vom 28.05.2008 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 14d Absatz 5, 14e Absatz 2, 14f Absatz 3, 14h Absatz 3,
@@ -140,8 +140,8 @@ entsprechende Ernährung zu beachten.
 Art. 8 Normlohnkosten
 1
 Die Normlohnkosten für die Betreuung je Kind und Stunde betragen
-a * 11.14 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
-b * 5.57 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
+a * 11.22 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
+b * 5.61 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
 2
 Die Normlohnkosten für eine Betreuungsstunde von Kindern mit besonderen
 Massnahmen oder besonderen Betreuungsanforderungen können bis zum eineinhalbfachen Ansatz von Absatz 1 Buchstabe a betragen. *
@@ -156,7 +156,7 @@ Kantonspersonal beschlossenen Anhebung der Gehälter anpassen. *
 Art. 9 Anmelde- und Abrechnungsverfahren
 1
 Die Gemeinden melden dem Amt für Kindergarten, Volksschule und Beratung
-(AKVB) die neuen und erweiterten Tagesschulangebote sowie die pädagogischen Ansprüche der Tagesschulangebote bis spätestens zwei Monate vor Beginn des Schuljahrs. *
+(AKVB) die neuen und erweiterten Tagesschulangebote sowie die pädagogischen Ansprüche der Tagesschulangebote bis spätestens zwei Monate vor Beginn des Schuljahres. *
 
 432.211.2
 
@@ -165,7 +165,7 @@ Die Gemeinden melden dem Amt für Kindergarten, Volksschule und Beratung
 2
 
 Sie melden dem AKVB die geleisteten Betreuungsstunden und die Normlohnkosten gemäss Artikel 8 Absatz 1 bis spätestens zwei Monate nach Abschluss
-des Schuljahrs.
+des Schuljahres. *
 3
 
 Bei der Berechnung des lastenausgleichsberechtigten Betrags werden die
@@ -208,7 +208,7 @@ Art. 12 * Massgebendes Einkommen
 1
 Das für die Berechnung der Gebühr massgebende Jahreseinkommen der Eltern, die mit dem Kind in einem gemeinsamen Haushalt wohnen, umfasst
 a * den Nettolohn,
-b * das steuerpflichtige Ersatzeinkommen, wobei dieses bei Selbständigerwerbenden beim Geschäftsgewinn des entsprechenden Jahres angerechnet wird, sofern es die selbständige Tätigkeit betrifft,
+b * das steuerpflichtige Ersatzeinkommen, wobei dieses bei Selbstständigerwerbenden beim Geschäftsgewinn des entsprechenden Jahres angerechnet wird, sofern es die selbstständige Tätigkeit betrifft,
 
 5
 
@@ -219,13 +219,12 @@ c*
 die erhaltenen Unterhaltsbeiträge, soweit sie nach kantonaler Steuergesetzgebung versteuert werden müssen,
 d
 fünf Prozent des Nettovermögens (Bruttovermögen abzüglich Schulden),
-e
-den in der Steuererklärung ausgewiesenen Geschäftsgewinn (Durchschnitt der vergangenen drei Jahre),
+e * den Geschäftsgewinn (Durchschnitt der vergangenen drei Jahre),
 f * Bruttoerträge aus beweglichem und unbeweglichem Vermögen,
 g * weitere steuerbare Einkünfte.
 2
 Zur Ermittlung des massgebenden Einkommens sind die Verhältnisse des
-Vorjahrs zu berücksichtigen.
+Vorjahres zu berücksichtigen. *
 3
 
 Auf Antrag der Eltern und nach Einreichung aller Belege wird ab dem Folgemonat auf das laufende Jahr abgestellt, wenn *
@@ -237,7 +236,8 @@ mehr als 20 Prozent tiefer ist als dasjenige des Vorjahres.
 Vom massgebenden Einkommen abzuziehen sind *
 a * Unterhaltsbeiträge an geschiedene oder gerichtlich oder tatsächlich getrennt lebende Ehegatten,
 b * Unterhaltsbeiträge an einen getrennt lebenden Elternteil für die unter dessen Obhut stehenden Kinder,
-c * die steuerlich berücksichtigten Schuldzinsen und Gewinnungskosten.
+c * die Schuldzinsen, Kosten für die Wertschriftenverwaltung und Grundstückskosten, soweit sie nach kantonaler Steuergesetzgebung steuerlich
+in Abzug gebracht werden können.
 5
 Bei Konkubinatspaaren mit gemeinsamen Kindern werden die beiden Einkommen zusammengerechnet. Bei Konkubinatspaaren ohne gemeinsame Kinder erfolgt die Zusammenrechnung erst nach zwei Jahren faktischen Zusammenlebens. *
 Art. 13 Nachweis
@@ -252,12 +252,12 @@ Art. 14 Abzüge *
 Vom massgebenden Einkommen abgezogen werden kann pro Familienmitglied ein Pauschalbetrag von *
 a * 3800 Franken bei einer Familiengrösse von drei Personen,
 b * 6000 Franken bei einer Familiengrösse von vier Personen,
-c * 7000 Franken bei einer Familiengrösse von fünf Personen,
 
 432.211.2
 
 6
 
+c * 7000 Franken bei einer Familiengrösse von fünf Personen,
 d * 7700 Franken bei einer Familiengrösse von sechs oder mehr Personen.
 2
 Massgebend ist die Anzahl der im gleichen Haushalt lebenden Familienmitglieder (Eltern und Kinder, denen gegenüber sie unterstützungspflichtig sind).
@@ -268,15 +268,15 @@ der Kinderabzug gemäss Artikel 40 Absätze 3 und 4 des Steuergesetzes vom
 21. Mai 2000 (StG2)) zulässig ist.
 Art. 15 * Gebührenansatz
 1
-Der Minimalansatz beträgt 0.83 Franken je verrechenbare Betreuungsstunde. *
+Der Minimalansatz beträgt 0.84 Franken je verrechenbare Betreuungsstunde. *
 2
 
 Der Maximalansatz beträgt je verrechenbare Betreuungsstunde
 
-a * 13.05 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
-b * 6.52 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
+a * 13.14 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
+b * 6.57 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
 3
-Bis zu einem massgebenden Einkommen von 43'000 Franken wird der Minimalansatz erhoben; ab einem massgebenden Einkommen von 160'000 Franken wird der Maximalansatz erhoben. *
+Bis zu einem massgebenden Einkommen von 49'000 Franken wird der Minimalansatz erhoben; ab einem massgebenden Einkommen von 170'000 Franken wird der Maximalansatz erhoben. *
 4
 
 Die Gebühr für eine Betreuungsstunde wird linear zwischen dem Minimalund dem Maximalansatz entsprechend dem massgebenden Einkommen unter
@@ -295,7 +295,6 @@ dieser Verordnung vorgeschrieben von den Eltern verlangen.
 2
 
 Erheben die Gemeinden tiefere Gebühren von den Eltern, haben sie die Differenz zum Ertrag, den sie hätten, wenn sie Gebühren gemäss dieser Verordnung erheben würden, selber zu tragen.
-
 2)
 
 BSG 661.11
@@ -852,6 +851,17 @@ Beschluss
 17.01.2025
 17.01.2025
 17.01.2025
+17.09.2025
+17.09.2025
+17.09.2025
+17.09.2025
+17.09.2025
+17.09.2025
+17.09.2025
+30.01.2026
+30.01.2026
+30.01.2026
+30.01.2026
 
 432.211.2
 Inkrafttreten
@@ -889,6 +899,17 @@ Inkrafttreten
 01.08.2025
 01.08.2025
 01.08.2025
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
 
 Element
 Art. 12 Abs. 1, f
@@ -925,6 +946,17 @@ Art. 8 Abs. 1, b
 Art. 15 Abs. 1
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, b
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 12 Abs. 1, b
+Art. 12 Abs. 1, e
+Art. 12 Abs. 2
+Art. 12 Abs. 4, c
+Art. 15 Abs. 3
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
+Art. 15 Abs. 1
+Art. 15 Abs. 2, a
 
 Änderung
 geändert
@@ -951,6 +983,17 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -997,10 +1040,38 @@ BAG-Fundstelle
 25-011
 25-011
 25-011
+25-075
+25-075
+25-075
+25-075
+25-075
+25-075
+25-075
+26-015
+26-015
+26-015
+26-015
 
 432.211.2
+Beschluss
+30.01.2026
 
 12
+Inkrafttreten
+01.08.2026
+
+Element
+Art. 15 Abs. 2, b
+
+Änderung
+geändert
+
+BAG-Fundstelle
+26-015
+
+13
+
+432.211.2
 
 Änderungstabelle - nach Artikel
 Element
@@ -1017,6 +1088,8 @@ Art. 8 Abs. 1, a
 Art. 8 Abs. 1, a
 Art. 8 Abs. 1, a
 Art. 8 Abs. 1, a
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
@@ -1034,18 +1107,16 @@ Art. 8 Abs. 3
 Art. 8 Abs. 4
 Art. 9 Abs. 1
 Art. 9 Abs. 1
+Art. 9 Abs. 1
+Art. 9 Abs. 2
 Art. 9 Abs. 3
 Art. 9 Abs. 4
 Art. 11 Abs. 3
 Art. 12
 Art. 12 Abs. 1, a
 Art. 12 Abs. 1, b
+Art. 12 Abs. 1, b
 Art. 12 Abs. 1, c
-Art. 12 Abs. 1, f
-Art. 12 Abs. 1, g
-Art. 12 Abs. 3
-Art. 12 Abs. 3
-Art. 12 Abs. 3, a
 
 Beschluss
 28.05.2008
@@ -1061,6 +1132,7 @@ Beschluss
 25.01.2023
 25.01.2024
 17.01.2025
+30.01.2026
 22.04.2009
 18.01.2012
 20.02.2014
@@ -1073,22 +1145,21 @@ Beschluss
 25.01.2023
 25.01.2024
 17.01.2025
+30.01.2026
 18.01.2012
 18.01.2012
 29.01.2020
 18.01.2012
 29.01.2020
+17.09.2025
+17.09.2025
 18.01.2012
 29.01.2020
 18.01.2012
 18.01.2012
 24.11.2021
 15.11.2023
-24.11.2021
-24.11.2021
-24.11.2021
-13.02.2019
-24.11.2021
+17.09.2025
 24.11.2021
 
 Inkrafttreten
@@ -1105,6 +1176,7 @@ Inkrafttreten
 01.08.2023
 01.08.2024
 01.08.2025
+01.08.2026
 01.08.2009
 01.08.2012
 01.08.2014
@@ -1117,22 +1189,21 @@ Inkrafttreten
 01.08.2023
 01.08.2024
 01.08.2025
+01.08.2026
 01.08.2012
 01.08.2012
 01.03.2020
 01.08.2012
 01.03.2020
+01.08.2026
+01.08.2026
 01.08.2012
 01.03.2020
 01.08.2012
 01.08.2012
 01.01.2022
 01.01.2024
-01.01.2022
-01.01.2022
-01.01.2022
-01.04.2019
-01.01.2022
+01.08.2026
 01.01.2022
 
 Änderung
@@ -1166,6 +1237,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1174,10 +1249,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
 08-64
@@ -1193,6 +1264,7 @@ BAG-Fundstelle
 23-008
 24-006
 25-011
+26-015
 09-48
 12-20
 14-30
@@ -1205,30 +1277,37 @@ BAG-Fundstelle
 23-008
 24-006
 25-011
+26-015
 12-20
 12-20
 20-015
 12-20
 20-015
+25-075
+25-075
 12-20
 20-015
 12-20
 12-20
 21-123
 23-077
-21-123
-21-123
-21-123
-19-009
-21-123
+25-075
 21-123
 
-13
+432.211.2
 Element
+Art. 12 Abs. 1, e
+Art. 12 Abs. 1, f
+Art. 12 Abs. 1, g
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 3
+Art. 12 Abs. 3, a
 Art. 12 Abs. 3, b
 Art. 12 Abs. 4
 Art. 12 Abs. 4, a
 Art. 12 Abs. 4, b
+Art. 12 Abs. 4, c
 Art. 12 Abs. 4, c
 Art. 12 Abs. 5
 Art. 14
@@ -1262,22 +1341,22 @@ Art. 15
 Art. 15 Abs. 1
 Art. 15 Abs. 1
 Art. 15 Abs. 1
-Art. 15 Abs. 1
-Art. 15 Abs. 1
-Art. 15 Abs. 1
-Art. 15 Abs. 1
-Art. 15 Abs. 1
-Art. 15 Abs. 1
-Art. 15 Abs. 2, a
-Art. 15 Abs. 2, a
 
-432.211.2
+14
 Beschluss
+17.09.2025
+24.11.2021
+24.11.2021
+17.09.2025
+13.02.2019
 24.11.2021
 24.11.2021
 24.11.2021
 24.11.2021
 24.11.2021
+24.11.2021
+24.11.2021
+17.09.2025
 24.11.2021
 18.01.2012
 03.09.2008
@@ -1310,21 +1389,21 @@ Beschluss
 20.02.2014
 29.01.2016
 06.02.2017
-30.01.2018
-08.02.2019
-03.03.2020
-25.01.2023
-25.01.2024
-17.01.2025
-22.04.2009
-20.02.2014
 
 Inkrafttreten
+01.08.2026
+01.01.2022
+01.01.2022
+01.08.2026
+01.04.2019
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2022
+01.01.2022
+01.08.2026
 01.01.2022
 01.08.2012
 01.08.2008
@@ -1357,21 +1436,21 @@ Inkrafttreten
 01.08.2014
 01.08.2016
 01.08.2017
-01.08.2018
-01.08.2019
-01.08.2020
-01.08.2023
-01.08.2024
-01.08.2025
-01.08.2009
-01.08.2014
 
 Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 Titel geändert
 geändert
@@ -1404,21 +1483,21 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+25-075
+21-123
+21-123
+25-075
+19-009
 21-123
 21-123
 21-123
 21-123
 21-123
+21-123
+21-123
+25-075
 21-123
 12-20
 08-98
@@ -1451,17 +1530,16 @@ BAG-Fundstelle
 14-30
 16-015
 17-016
-18-022
-19-008
-20-042
-23-008
-24-006
-25-011
-09-48
-14-30
 
-432.211.2
+15
 Element
+Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 1
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
@@ -1471,6 +1549,9 @@ Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, a
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
@@ -1482,6 +1563,8 @@ Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
+Art. 15 Abs. 2, b
+Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
@@ -1495,19 +1578,16 @@ Titel T2
 Art. T2-1
 Titel T3
 Art. T3-1
-Anhang 1
 
-14
+432.211.2
 Beschluss
-29.01.2016
-06.02.2017
 30.01.2018
 08.02.2019
 03.03.2020
-27.01.2022
 25.01.2023
 25.01.2024
 17.01.2025
+30.01.2026
 22.04.2009
 20.02.2014
 29.01.2016
@@ -1519,11 +1599,25 @@ Beschluss
 25.01.2023
 25.01.2024
 17.01.2025
+30.01.2026
+22.04.2009
+20.02.2014
+29.01.2016
+06.02.2017
+30.01.2018
+08.02.2019
+03.03.2020
+27.01.2022
+25.01.2023
+25.01.2024
+17.01.2025
+30.01.2026
 20.02.2014
 29.01.2016
 06.02.2017
 30.01.2018
 13.02.2019
+17.09.2025
 29.01.2020
 18.01.2012
 13.02.2019
@@ -1532,18 +1626,15 @@ Beschluss
 23.02.2022
 15.11.2023
 15.11.2023
-18.01.2012
 
 Inkrafttreten
-01.08.2016
-01.08.2017
 01.08.2018
 01.08.2019
 01.08.2020
-01.08.2022
 01.08.2023
 01.08.2024
 01.08.2025
+01.08.2026
 01.08.2009
 01.08.2014
 01.08.2016
@@ -1555,11 +1646,25 @@ Inkrafttreten
 01.08.2023
 01.08.2024
 01.08.2025
+01.08.2026
+01.08.2009
+01.08.2014
+01.08.2016
+01.08.2017
+01.08.2018
+01.08.2019
+01.08.2020
+01.08.2022
+01.08.2023
+01.08.2024
+01.08.2025
+01.08.2026
 01.08.2014
 01.08.2016
 01.08.2017
 01.08.2018
 01.04.2019
+01.08.2026
 01.03.2020
 01.08.2012
 01.04.2019
@@ -1568,7 +1673,6 @@ Inkrafttreten
 01.01.2022
 01.01.2024
 01.01.2024
-01.08.2012
 
 Änderung
 geändert
@@ -1598,24 +1702,33 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
-Inhalt geändert
 
 BAG-Fundstelle
-16-015
-17-016
 18-022
 19-008
 20-042
-22-008
 23-008
 24-006
 25-011
+26-015
 09-48
 14-30
 16-015
@@ -1627,11 +1740,25 @@ BAG-Fundstelle
 23-008
 24-006
 25-011
+26-015
+09-48
+14-30
+16-015
+17-016
+18-022
+19-008
+20-042
+22-008
+23-008
+24-006
+25-011
+26-015
 14-30
 16-015
 17-016
 18-022
 19-009
+25-075
 20-015
 12-20
 19-009
@@ -1640,6 +1767,22 @@ BAG-Fundstelle
 22-015
 23-077
 23-077
+
+432.211.2
+Element
+Anhang 1
+
+16
+Beschluss
+18.01.2012
+
+Inkrafttreten
+01.08.2012
+
+Änderung
+Inhalt geändert
+
+BAG-Fundstelle
 12-20
 
 1
