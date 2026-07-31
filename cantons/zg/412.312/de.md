@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.312"
 title: "Verordnung betreffend Pauschalbeiträge an die Besoldungen des gemeindlichen Lehrpersonals"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.312/versions/2523/show_as_json"
+version: "2026-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.312/versions/2973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend Pauschalbeiträge an die Besoldungen des gemeindlichen 
 
 (Schulsubventions-Verordnung)
 
-Vom 25. November 2008 (Stand 1. Januar 2024)
+Vom 25. November 2008 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -84,19 +84,22 @@ beschliesst:
 <sup>1</sup> Die Direktion für Bildung und Kultur zahlt den Gemeinden die Pauschalen nach folgenden Kriterien aus:
 
 - a) \* Vergütung der Normpauschalen in Berücksichtigung der kantonalen Schülerinnen- und Schülerstatistik (Stichtag 15. November des Vorjahres) zu gleichen Teilen per 1. April, 1. August und 1. Dezember des Kalenderjahres; nicht berücksichtigt werden die ausserkantonalen Schülerinnen und Schüler, für die gemäss § 9 Abs. 3 des Schulgesetzes eine separate vertragliche Regelung besteht.
-- b) Vergütung der Jahreswochenstunden-Pauschale aufgrund der von den Gemeinden auf amtlichem Formular eingereichten Anzahl Jahreswochenstunden, die von der Gemeinde für das betreffende Schuljahr bewilligt worden sind. Die Auszahlung erfolgt an den in Bst. a) erwähnten Terminen.
+- b) \* Vergütung der Jahreswochenstunden-Pauschale aufgrund der von den Gemeinden gemeldeten Anzahl Jahreswochenstunden, die im abgelaufenen Kalenderjahr geleistet worden sind. Die Meldung erfolgt bis zum 31. Januar des neuen Kalenderjahrs und umfasst folgende entschädigungsberechtigten Leistungen in Jahreswochenstunden:
+  -  das Gesamtpensum Unterricht gemäss Meldung an die gemeindliche Lohnbuchhaltung;
+  -  das Gesamtpensum Musikschulleitung (ohne Administration);
+  -  das Pensum aus Stellvertretungen und Projekten. Davon werden das Pensum für Erwachsenenunterricht (Unterricht von Schülerinnen und Schülern, welche das zwanzigste Altersjahr erreicht haben) und das Pensum für Unterricht von Schülerinnen und Schülern mit Wohnsitz ausserhalb des Kantons Zug abgezogen.
+
+<sup>1a</sup> Die Auszahlung erfolgt an den in Abs. 1 Bst. a erwähnten Terminen. \*
 
 <sup>2</sup> … \*
 
 ###### § 6 Kontrolle
 
-<sup>1</sup> Die Finanzkontrolle prüft periodisch die Abrechnungen und Auszahlungen der Pauschalen insbesondere bezüglich Richtigkeit der massgeblichen Anzahl Schülerinnen und Schüler und der Anzahl Jahreswochenstunden.
+<sup>1</sup> Die Direktion für Bildung und Kultur prüft periodisch die massgebliche Anzahl Schülerinnen und Schüler sowie die Anzahl der deklarierten Jahreswochenstunden. \*
 
-<sup>2</sup> Im Übrigen richten sich der Kontrollbereich sowie die der Finanzkontrolle zustehenden Einsichtsrechte bezüglich Zweckverwendung der Kantonsbeiträge nach den Bestimmungen des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltsgesetz) vom 31. August 2006[^2].
+<sup>2</sup> Im Übrigen richten sich der Kontrollbereich sowie die der Finanzkontrolle zustehenden Einsichtsrechte bezüglich Zweckverwendung der Kantonsbeiträge nach den Bestimmungen des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltgesetz) vom 31. August 2006[^2]. \*
 
-###### § 7 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt rückwirkend am 1. Januar 2008 in Kraft.
+###### § 7 \* …
 
 GS 29, 979
 
@@ -126,6 +129,14 @@ GS 29, 979
 | 15.01.2024 | 01.01.2024 | § 1 Abs. 1, a) | geändert | GS 2024/002 |
 | 15.01.2024 | 01.01.2024 | § 1 Abs. 1, b) | geändert | GS 2024/002 |
 | 15.01.2024 | 01.01.2024 | § 3 Abs. 1 | geändert | GS 2024/002 |
+| 13.01.2026 | 01.08.2026 | § 5 Abs. 1, b) | geändert | GS 2026/002 |
+| 13.01.2026 | 01.08.2026 | § 5 Abs. 1, b), 1. | eingefügt | GS 2026/002 |
+| 13.01.2026 | 01.08.2026 | § 5 Abs. 1, b), 2. | eingefügt | GS 2026/002 |
+| 13.01.2026 | 01.08.2026 | § 5 Abs. 1, b), 3. | eingefügt | GS 2026/002 |
+| 13.01.2026 | 01.08.2026 | § 5 Abs. 1a | eingefügt | GS 2026/002 |
+| 13.01.2026 | 01.08.2026 | § 6 Abs. 1 | geändert | GS 2026/002 |
+| 13.01.2026 | 01.08.2026 | § 6 Abs. 2 | geändert | GS 2026/002 |
+| 13.01.2026 | 01.08.2026 | § 7 | aufgehoben | GS 2026/002 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -152,7 +163,15 @@ GS 29, 979
 | § 3 Abs. 1 | 11.08.2009 | 01.01.2009 | geändert | GS 30, 247 |
 | § 3 Abs. 1 | 15.01.2024 | 01.01.2024 | geändert | GS 2024/002 |
 | § 5 Abs. 1, a) | 07.09.2010 | 01.09.2010 | geändert | GS 30, 591 |
+| § 5 Abs. 1, b) | 13.01.2026 | 01.08.2026 | geändert | GS 2026/002 |
+| § 5 Abs. 1, b), 1. | 13.01.2026 | 01.08.2026 | eingefügt | GS 2026/002 |
+| § 5 Abs. 1, b), 2. | 13.01.2026 | 01.08.2026 | eingefügt | GS 2026/002 |
+| § 5 Abs. 1, b), 3. | 13.01.2026 | 01.08.2026 | eingefügt | GS 2026/002 |
+| § 5 Abs. 1a | 13.01.2026 | 01.08.2026 | eingefügt | GS 2026/002 |
 | § 5 Abs. 2 | 27.03.2018 | 01.01.2018 | aufgehoben | GS 2018/013 |
+| § 6 Abs. 1 | 13.01.2026 | 01.08.2026 | geändert | GS 2026/002 |
+| § 6 Abs. 2 | 13.01.2026 | 01.08.2026 | geändert | GS 2026/002 |
+| § 7 | 13.01.2026 | 01.08.2026 | aufgehoben | GS 2026/002 |
 
 [^1]: BGS 412.31
 [^2]: BGS 611.1
