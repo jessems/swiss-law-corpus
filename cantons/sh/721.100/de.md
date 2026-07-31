@@ -3,1390 +3,509 @@ jurisdiction: "SH"
 number: "721.100"
 title: "Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/246306/de"
+version: "2026-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/721.100/versions/2075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14653"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Schaffhausen
 
 721.100
 
 Wasserwirtschaftsgesetz
-Vom 18. Mai 1998 (Stand 1. Oktober 2022)
+
+Vom 18.05.1998 (Stand 01.08.2026)
+
 Der Grosse Rat des Kantons Schaffhausen,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Dieses Gesetz regelt die Nutzung der Gewässer und den Wasserbau. Es
-gilt für alle ober- und unterirdischen Gewässer.
-1
+<sup>1</sup> Dieses Gesetz regelt die Nutzung der Gewässer und den Wasserbau. Es gilt für alle ober- und unterirdischen Gewässer.
 
-Gewässer und ihre Gewässerräume sind als wichtige Lebensräume von
-Tieren und Pflanzen zu schützen. *
-2
+<sup>2</sup> Gewässer und ihre Gewässerräume sind als wichtige Lebensräume von Tieren und Pflanzen zu schützen. \*
 
-Art. 2
-
-Öffentliche Gewässer und öffentliches Wasser
-
-Grundwasser sowie offene und eingedolte Oberflächengewässer sind öffentlich, soweit an ihnen nicht Privateigentum nachgewiesen wird. In Drainageleitungen abgeleitetes Grundwasser bleibt öffentliches Wasser.
-1
-
-Öffentliche Gewässer stehen unter der Hoheit des Kantons. Ausgemarkte
-öffentliche Oberflächengewässer sind Eigentum des Kantons oder der
-Gemeinden. An öffentlichen Gewässern können keine dinglichen Rechte ersessen werden.
-2
+###### Art. 2 Öffentliche Gewässer und öffentliches Wasser
 
-Dauernd oder periodisch wasserführende Oberflächengewässer umfassen
-das Bett mit Uferböschungen und Dämmen, den Gewässerraum, einschliesslich das darunter liegende Erdreich und die Luftsäule. *
-3
+<sup>1</sup> Grundwasser sowie offene und eingedolte Oberflächengewässer sind öffentlich, soweit an ihnen nicht Privateigentum nachgewiesen wird. In Drainageleitungen abgeleitetes Grundwasser bleibt öffentliches Wasser.
 
-Art. 3
-1
-
-Öffentliche Interessen
-
-Bei der Anwendung dieses Gesetzes ist darauf zu achten, dass:
-
-a)
-b)
-c)
-
-die Wasservorkommen haushälterisch genutzt und mengenmässig
-geschont werden
-die Wasserqualität erhalten und wenn möglich verbessert wird
-der natürliche Wasser- und Feststoffhaushalt sowie die Gewässerdynamik erhalten oder wenn möglich wiederhergestellt werden
-1
-
-* Änderungstabellen am Schluss des Erlasses
-
-721.100
-d)
-e)
-f)
-g)
-h)
-i)
+<sup>2</sup> Öffentliche Gewässer stehen unter der Hoheit des Kantons. Ausgemarkte öffentliche Oberflächengewässer sind Eigentum des Kantons oder der Gemeinden. An öffentlichen Gewässern können keine dinglichen Rechte ersessen werden.
 
-Kanton Schaffhausen
+<sup>3</sup> Dauernd oder periodisch wasserführende Oberflächengewässer umfassen das Bett mit Uferböschungen und Dämmen, den Gewässerraum, einschliesslich das darunter liegende Erdreich und die Luftsäule. \*
 
-ein angemessener Schutz vor Hochwasser und Geschiebe sichergestellt wird
-die Versorgung mit Trink-, Brauch- und Löschwasser sichergestellt
-wird
-bestehende Erholungsräume erhalten bleiben und neue geschaffen
-werden
-bestehende Lebensräume von Tieren und Pflanzen erhalten bleiben
-und neue geschaffen werden
-der öffentliche Zugang zu den Gewässern erleichtert wird
-Landschaften und Ortsbilder geschont und bauliche Veränderungen
-gut gestaltet werden
+###### Art. 3 Öffentliche Interessen
 
-Widersprechen sich öffentliche Interessen, sind sie gegeneinander abzuwägen.
-2
+<sup>1</sup> Bei der Anwendung dieses Gesetzes ist darauf zu achten, dass:
 
-Art. 4
+- a) die Wasservorkommen haushälterisch genutzt und mengenmässig geschont werden
+- b) die Wasserqualität erhalten und wenn möglich verbessert wird
+- c) der natürliche Wasser- und Feststoffhaushalt sowie die Gewässerdynamik erhalten oder wenn möglich wiederhergestellt werden
+- d) ein angemessener Schutz vor Hochwasser und Geschiebe sichergestellt wird
+- e) die Versorgung mit Trink-, Brauch- und Löschwasser sichergestellt wird
+- f) bestehende Erholungsräume erhalten bleiben und neue geschaffen werden
+- g) bestehende Lebensräume von Tieren und Pflanzen erhalten bleiben und neue geschaffen werden
+- h) der öffentliche Zugang zu den Gewässern erleichtert wird
+- i) Landschaften und Ortsbilder geschont und bauliche Veränderungen gut gestaltet werden
 
-Gewässerzugang *
+<sup>2</sup> Widersprechen sich öffentliche Interessen, sind sie gegeneinander abzuwägen.
 
-Für Kontroll- und Arbeitsgänge, Unterhalt sowie bauliche Massnahmen an
-Gewässern darf das an das Gewässer angrenzende Gelände schonend
-betreten und befahren werden. Auf Anstösser- und Hinterliegergrundstücken
-ist ausserdem die vorübergehende Ablagerung von Baumaterialien oder -geräten zu dulden.
-1
+###### Art. 4 Gewässerzugang \*
 
-Für Schäden ist angemessener Ersatz zu leisten, wenn die verursachende
-Handlung nicht dem unmittelbaren Vorteil des privaten Eigentums diente.
-2
+<sup>1</sup> Für Kontroll- und Arbeitsgänge, Unterhalt sowie bauliche Massnahmen an Gewässern darf das an das Gewässer angrenzende Gelände schonend betreten und befahren werden. Auf Anstösser- und Hinterliegergrundstücken ist ausserdem die vorübergehende Ablagerung von Baumaterialien oder ‑geräten zu dulden.
 
-Art. 5
-1
+<sup>2</sup> Für Schäden ist angemessener Ersatz zu leisten, wenn die verursachende Handlung nicht dem unmittelbaren Vorteil des privaten Eigentums diente.
 
-Die Oberflächengewässer werden in drei Klassen eingestuft:
+###### Art. 5 Einstufung der Gewässer
 
-a)
+<sup>1</sup> Die Oberflächengewässer werden in drei Klassen eingestuft:
 
-b)
+- a) Zur 1. Klasse gehören:
+  -  der Rhein
+  -  die Wutach und
+  -  die Biber
+- b) Zur 2. Klasse gehören:
+  -  Hemishoferbach / Schienerbach ab Landesgrenze
+  -  Altdorferbach ab Zusammenfluss in der Dorfmitte
+  -  Fulach ab Auslauf Alteweiher, Thayngen
+  -  Durach ab Quelltopf, Oberbargen
+  -  Hemmentaler Bach ab Zusammenfluss in der Dorfmitte
+  -  Begginger- / Schleitheimer Bach ab Zusammenfluss in Beggingen
+  -  Zwärenbach ab Durchlass Hohbrugg
+  -  Halbbach / Landgraben ab Zusammenfluss in Oberhallau
+  -  Seltenbach / Mülibach ab Zusammenfluss in Siblingen
+  -  Seegraben ab Durchlass beim Zollamt Osterfingen
+- c) Zur 3. Klasse gehören alle übrigen Gewässer
 
-2
+###### Art. 6 Ausmarkung
 
-Einstufung der Gewässer
-Zur 1. Klasse gehören:
-1.
-der Rhein
-2.
-die Wutach und
-3.
-die Biber
-Zur 2. Klasse gehören:
-1.
-Hemishoferbach / Schienerbach ab Landesgrenze
-2.
-Altdorferbach ab Zusammenfluss in der Dorfmitte
-3.
-Fulach ab Auslauf Alteweiher, Thayngen
-4.
-Durach ab Quelltopf, Oberbargen
-5.
-Hemmentaler Bach ab Zusammenfluss in der Dorfmitte
-6.
-Begginger- / Schleitheimer Bach ab Zusammenfluss in
-Beggingen
+<sup>1</sup> Oberflächengewässer der 1. Klasse sind durch den Kanton, solche der 2. Klasse durch die Gemeinden auszumarken. Die Ausmarkung erfolgt nach Massgabe der öffentlichen Interessen.
 
-Kanton Schaffhausen
+<sup>2</sup> Das für den Hochwasserabfluss erforderliche Land ist gegen angemessene Entschädigung abzutreten.
 
-c)
+<sup>3</sup> Bei natürlicher Veränderung des Gewässerlaufs ist die Ausmarkung anzupassen. Eine damit zusammenhängende Verbreiterung der Gewässerparzelle ist angemessen zu entschädigen.
 
-721.100
+###### Art. 6a \* Inventarisierung
 
-7.
-Zwärenbach ab Durchlass Hohbrugg
-8.
-Halbbach / Landgraben ab Zusammenfluss in Oberhallau
-9.
-Seltenbach / Mülibach ab Zusammenfluss in Siblingen
-10.
-Seegraben ab Durchlass beim Zollamt Osterfingen
-Zur 3. Klasse gehören alle übrigen Gewässer
+<sup>1</sup> Das zuständige Departement erstellt gemäss den Vorschriften der Geoinformationsgesetzgebung Inventare über Wasserversorgungsanlagen, Grundwasservorkommen und Quellen, die sich für die Trinkwasserversorgung in Notlagen eignen. Diese Eintragungen sind periodisch nachzuführen.
 
-Art. 6
+<sup>2</sup> Zugang zu und Nutzung der Daten richtet sich nach den Vorschriften der Geoinformationsgesetzgebung.
 
-Ausmarkung
+###### Art. 6<sup>bis</sup> \* Gewässerraum
 
-Oberflächengewässer der 1. Klasse sind durch den Kanton, solche der
-2. Klasse durch die Gemeinden auszumarken. Die Ausmarkung erfolgt nach
-Massgabe der öffentlichen Interessen.
-1
+<sup>1</sup> Die Gemeinden legen die erforderlichen Gewässerräume im Sinne der eidgenössischen Gewässerschutzgesetzgebung im Rahmen der Nutzungsplanung fest.
 
-Das für den Hochwasserabfluss erforderliche Land ist gegen angemessene
-Entschädigung abzutreten.
-2
+###### Art. 6<sup>ter</sup> \* Landumlegungen, Enteignung und Besitz
 
-Bei natürlicher Veränderung des Gewässerlaufs ist die Ausmarkung anzupassen. Eine damit zusammenhängende Verbreiterung der Gewässerparzelle ist angemessen zu entschädigen.
-3
+<sup>1</sup> Soweit der Vollzug dieses Gesetzes es erfordert und ein freihändiger Erwerb ausser Betracht fällt, kann der Regierungsrat im Sinne der eidgenössischen Gewässerschutzgesetzgebung Landumlegungen anordnen oder die notwendigen Rechte im Rahmen eines Enteignungsverfahrens erwerben.
 
-Art. 6a *
+# 2 Nutzung der Gewässer im allgemeinen
 
-Inventarisierung
+###### Art. 7 Bewilligungsfreie Nutzung
 
-Das zuständige Departement erstellt gemäss den Vorschriften der Geoinformationsgesetzgebung Inventare über Wasserversorgungsanlagen,
-Grundwasservorkommen und Quellen, die sich für die Trinkwasserversorgung in Notlagen eignen. Diese Eintragungen sind periodisch nachzuführen.
-1
+<sup>1</sup> Jedermann ist berechtigt, innerhalb der Schranken der polizeilichen Ordnung und im Rahmen des Gemeingebrauches öffentliche Gewässer zu benutzen.
 
-Zugang zu und Nutzung der Daten richtet sich nach den Vorschriften der
-Geoinformationsgesetzgebung.
-2
+###### Art. 8 Konzessions und Bewilligungspflicht
 
-Art. 6bis *
+<sup>1</sup> Den Gemeingebrauch beschränkende oder übersteigende Nutzungen der öffentlichen Gewässer, die dazu erforderlichen Bauten und Anlagen sowie deren Änderungen bedürfen je nach Art der Nutzung einer Konzession oder einer Bewilligung des Kantons. Der Bestand altrechtlicher Konzessionen ist vollumfänglich gewährleistet.
 
-Gewässerraum
+<sup>2</sup> Die Nutzung der Gewässer soll haushälterisch und zurückhaltend erfolgen.
 
-Die Gemeinden legen die erforderlichen Gewässerräume im Sinne der eidgenössischen Gewässerschutzgesetzgebung im Rahmen der Nutzungsplanung fest.
-1
+###### Art. 9 Erteilung von Konzessionen und Bewilligungen
 
-Art. 6ter *
+<sup>1</sup> Konzessionen und Bewilligungen zur Nutzung öffentlicher Gewässer dürfen nur erteilt werden, wenn dadurch öffentliche Interessen nicht wesentlich beeinträchtigt werden.
 
-Landumlegungen, Enteignung und Besitz
+<sup>2</sup> Auf die Erteilung einer Konzession oder Bewilligung besteht kein Anspruch.
 
-Soweit der Vollzug dieses Gesetzes es erfordert und ein freihändiger Erwerb ausser Betracht fällt, kann der Regierungsrat im Sinne der eidgenössischen Gewässerschutzgesetzgebung Landumlegungen anordnen oder die
-notwendigen Rechte im Rahmen eines Enteignungsverfahrens erwerben.
-1
+###### Art. 10 Inhalt der Konzession oder Bewilligung
 
-3
+<sup>1</sup> Konzessionen und Bewilligungen bestimmen insbesondere den Umfang, die Art und die Dauer des Nutzungsrechtes sowie die Verpflichtungen bei dessen Beendigung. Sie sind in der Regel widerruflich und befristet.
 
-721.100
+<sup>2</sup> Die zuständige Behörde ordnet weitere Nebenbestimmungen an. Sie kann zudem die Leistung einer angemessenen Sicherheit verlangen. Diese dient insbesondere zur Deckung von Begutachtungskosten, von Schäden, die der Bau, Bestand oder Betrieb einer Anlage verursachen könnte, sowie von Kosten für Massnahmen, die bei der Stillegung des Werkes erforderlich sind.
 
-Kanton Schaffhausen
+###### Art. 11 Beendigung: Erlöschen
 
-2 Nutzung der Gewässer im allgemeinen
-Art. 7
+<sup>1</sup> Die Konzession oder Bewilligung erlischt mit Ablauf ihrer Dauer oder durch schriftlichen Verzicht der Inhaberin oder des Inhabers der Konzession oder der Bewilligung.
 
-Bewilligungsfreie Nutzung
+###### Art. 12 Beendigung: Verwirkung
 
-Jedermann ist berechtigt, innerhalb der Schranken der polizeilichen Ordnung und im Rahmen des Gemeingebrauches öffentliche Gewässer zu benutzen.
-1
+<sup>1</sup> Eine Konzession oder eine Bewilligung kann als verwirkt erklärt werden, wenn:
 
-Art. 8
+- a) die Inhaberin oder der Inhaber von den eingeräumten Rechten innert der angesetzten Frist keinen Gebrauch macht
+- b) die Inhaberin oder der Inhaber den Betrieb zwei Jahre unterbricht und ihn innert der angesetzten Frist nicht wieder aufnimmt
+- c) die Inhaberin oder der Inhaber wichtige Pflichten trotz Mahnung verletzt
+- d) die Frist für die Bauvollendung unbenützt verstrichen ist
 
-Konzessions und Bewilligungspflicht
+###### Art. 13 Beendigung: Rückkauf
 
-Den Gemeingebrauch beschränkende oder übersteigende Nutzungen der
-öffentlichen Gewässer, die dazu erforderlichen Bauten und Anlagen sowie
-deren Änderungen bedürfen je nach Art der Nutzung einer Konzession oder
-einer Bewilligung des Kantons. Der Bestand altrechtlicher Konzessionen ist
-vollumfänglich gewährleistet.
-1
+<sup>1</sup> Der Kanton ist berechtigt, das eingeräumte Recht einschliesslich der Anlagen nach den Konzessionsbestimmungen während der Konzessionsdauer zurückzukaufen. Die Konzessionsbehörde hat das Rückkaufsrecht mindestens fünf Jahre zum voraus geltend zu machen.
 
-2
+###### Art. 14 Beendigung: Heimfall
 
-Die Nutzung der Gewässer soll haushälterisch und zurückhaltend erfolgen.
+<sup>1</sup> Bei Ablauf der Konzessionsdauer ist der Kanton berechtigt, die Anlagen und Einrichtungen unentgeltlich an sich zu ziehen, sofern nicht im Bundesrecht oder in den Konzessionsbestimmungen etwas anderes vorgesehen ist. Die Konzessionsbehörde hat den Heimfall mindestens zwei Jahre zum voraus geltend zu machen.
 
-Art. 9
+<sup>2</sup> Die Konzessionärin oder der Konzessionär ist verpflichtet, Anlagen und Einrichtungen, an denen ein Heimfallsrecht besteht, in betriebsfähigem und den Anforderungen an Sicherheit und Umweltschutz genügendem Zustand zu erhalten.
 
-Erteilung von Konzessionen und Bewilligungen
+<sup>3</sup> Bei Erneuerung einer abgelaufenen Konzession hat die Gesuchstellerin oder der Gesuchsteller eine Heimfallverzichtsentschädigung zu entrichten. Diese bemisst sich nach den in der Konzession festgelegten Bemessungsgrundsätzen.
 
-Konzessionen und Bewilligungen zur Nutzung öffentlicher Gewässer dürfen nur erteilt werden, wenn dadurch öffentliche Interessen nicht wesentlich
-beeinträchtigt werden.
-1
+###### Art. 15 Gebühren
 
-2
+<sup>1</sup> Konzessions- und bewilligungspflichtige Nutzungen öffentlicher Gewässer sind gebührenpflichtig.
 
-Auf die Erteilung einer Konzession oder Bewilligung besteht kein Anspruch.
+<sup>2</sup> Die Nutzungsgebühr bemisst sich insbesondere nach Massgabe der eingeräumten Sondervorteile, namentlich des wirtschaftlichen Nutzens, der für die Öffentlichkeit entstehenden Nachteile, der Art und Dauer, der Menge des beanspruchten Wassers sowie – bei der Inanspruchnahme der Gewässer – des Wertes angrenzender Grundstücke.
 
-Art. 10
+<sup>3</sup> Nutzungsgebühren werden in der Regel periodisch bezogen. Sie können der Veränderung des Geldwertes angepasst werden.
 
-Inhalt der Konzession oder Bewilligung
+<sup>4</sup> Für Konzessionen wird zudem eine einmalige Verleihungsgebühr erhoben. Sie bemisst sich nach den Kriterien von Abs. 2.
 
-Konzessionen und Bewilligungen bestimmen insbesondere den Umfang,
-die Art und die Dauer des Nutzungsrechtes sowie die Verpflichtungen bei
-dessen Beendigung. Sie sind in der Regel widerruflich und befristet.
-1
+<sup>5</sup> Bei erheblichen öffentlichen Interessen können die Gebühren herabgesetzt werden.
 
-Die zuständige Behörde ordnet weitere Nebenbestimmungen an. Sie kann
-zudem die Leistung einer angemessenen Sicherheit verlangen. Diese dient
-insbesondere zur Deckung von Begutachtungskosten, von Schäden, die der
-Bau, Bestand oder Betrieb einer Anlage verursachen könnte, sowie von
-Kosten für Massnahmen, die bei der Stillegung des Werkes erforderlich sind.
-2
+###### Art. 16 Eigenmächtige Nutzung
 
-Art. 11
+<sup>1</sup> Nimmt jemand eine Nutzung ohne Konzession oder Bewilligung vor, kann die ordentliche Nutzungsgebühr für diese Zeit bis auf das Dreifache erhöht werden, auch wenn die Nutzung nachträglich konzessioniert oder bewilligt wird.
 
-Beendigung: Erlöschen
+<sup>2</sup> Wird die Nutzung nicht nachträglich konzessioniert oder bewilligt, ordnet die Behörde die Wiederherstellung des rechtmässigen Zustandes an.
 
-Die Konzession oder Bewilligung erlischt mit Ablauf ihrer Dauer oder durch
-schriftlichen Verzicht der Inhaberin oder des Inhabers der Konzession oder
-der Bewilligung.
-1
+###### Art. 17 Nachträgliche Einschränkung von Nutzungsrechten
 
-4
+<sup>1</sup> Nutzungsrechte können zur Wahrung wichtiger öffentlicher Interessen nachträglich eingeschränkt werden.
 
-Kanton Schaffhausen
-Art. 12
+<sup>2</sup> Vorübergehende Nutzungseinschränkungen sind zu dulden, sofern sie aus im öffentlichen Interesse liegenden Gründen notwendig werden.
 
-721.100
+# 3 Nutzung der Gewässer im Einzelnen
 
-Beendigung: Verwirkung
+## 3.1 Nutzbarmachung der Wasserkraft
 
-Eine Konzession oder eine Bewilligung kann als verwirkt erklärt werden,
-wenn:
-1
+###### Art. 18 Hoheit
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Der Kanton verfügt im Rahmen der eidgenössischen Gesetzgebung über die Wasserkraft auf seinem Hoheitsgebiet.
 
-die Inhaberin oder der Inhaber von den eingeräumten Rechten innert
-der angesetzten Frist keinen Gebrauch macht
-die Inhaberin oder der Inhaber den Betrieb zwei Jahre unterbricht und
-ihn innert der angesetzten Frist nicht wieder aufnimmt
-die Inhaberin oder der Inhaber wichtige Pflichten trotz Mahnung verletzt
-die Frist für die Bauvollendung unbenützt verstrichen ist
+<sup>2</sup> Die zuständige Behörde ist der Regierungsrat.
 
-Art. 13
+###### Art. 19 \* Nutzbarmachung der Wasserkraft im Kanton Schaffhausen
 
-Beendigung: Rückkauf
+<sup>1</sup> Die Nutzbarmachung der Wasserkraft wird mit Ausnahme des Rheinfalls grundsätzlich auf das heutige Mass der Ausnützung beschränkt.
 
-Der Kanton ist berechtigt, das eingeräumte Recht einschliesslich der Anlagen nach den Konzessionsbestimmungen während der Konzessionsdauer
-zurückzukaufen. Die Konzessionsbehörde hat das Rückkaufsrecht mindestens fünf Jahre zum voraus geltend zu machen.
-1
+<sup>2</sup> Eine bessere Ausnützung bestehender Wasserkraftanlagen ohne Höherstau ist zulässig.
 
-Art. 14
+<sup>3</sup> Eine zusätzliche Ausnützung der Wasserkraft am Rheinfall ist innerhalb folgender Rahmenbedingungen zulässig:
 
-Beendigung: Heimfall
+- a) Die Anlagen für die Wasserfassung, Energiegewinnung und Wasserrückgabe dürfen das Landschaftsbild höchstens geringfügig beeinträchtigen
+- b) Biotope und Artenvielfalt dürfen nur geringfügig beeinträchtigt und Rote Listen-Arten nicht zusätzlich gefährdet werden
+- c) Bei einem Rheinabfluss bis 250 m³/s darf keine zusätzliche Wasserentnahme erfolgen
+- d) Bei einem Rheinabfluss von 250 m³/s bis 500 m³/s darf die zusätzliche Wasserentnahme mit linearer Zunahme maximal 0 m³/s bis 125 m³/s betragen
+- e) Ab einem Rheinabfluss von 500 m³/s beträgt die zusätzliche Wasserentnahme maximal 125 m³/s
+- f) Bei geringfügiger Beeinträchtigung der BLN-Schutzziele des Objekts «Rheinfall» kann von Oktober bis März von den Rahmenbedingungen c) bis d) abgewichen werden. Unter 200 m³/s Rheinabfluss darf keine zusätzliche Wasserentnahme erfolgen. Bis zu einem Rheinabfluss von 450 m³/s kann mit linearer Zunahme eine maximale zusätzliche Wasserentnahme von 125 m³/s erfolgen
 
-Bei Ablauf der Konzessionsdauer ist der Kanton berechtigt, die Anlagen
-und Einrichtungen unentgeltlich an sich zu ziehen, sofern nicht im Bundesrecht oder in den Konzessionsbestimmungen etwas anderes vorgesehen ist.
-Die Konzessionsbehörde hat den Heimfall mindestens zwei Jahre zum voraus geltend zu machen.
-1
+<sup>4</sup> Die Verleihung der Wasserrechtskonzession eines zusätzlichen Kraftwerks am Rheinfall untersteht dem obligatorischen Referendum.
 
-Die Konzessionärin oder der Konzessionär ist verpflichtet, Anlagen und
-Einrichtungen, an denen ein Heimfallsrecht besteht, in betriebsfähigem und
-den Anforderungen an Sicherheit und Umweltschutz genügendem Zustand
-zu erhalten.
-2
+<sup>5</sup> Der Kantonsrat genehmigt die Stellungnahme des Kantons zur Verleihung der Wasserrechtskonzession des Bundes für ein zusätzliches Kraftwerk am Rheinfall.
 
-Bei Erneuerung einer abgelaufenen Konzession hat die Gesuchstellerin
-oder der Gesuchsteller eine Heimfallverzichtsentschädigung zu entrichten.
-Diese bemisst sich nach den in der Konzession festgelegten Bemessungsgrundsätzen.
-3
+###### Art. 20 Wasserzins
 
-Art. 15
+<sup>1</sup> Der jährliche Wasserzins für die Nutzung der Wasserkraft wird durch eine Verordnung des Regierungsrates festgelegt.
 
-Gebühren
+<sup>2</sup> Die Bruttoleistung berechnet sich nach der Bundesgesetzgebung über die Nutzung der Gewässer und der Wasserkraft.
 
-Konzessions- und bewilligungspflichtige Nutzungen öffentlicher Gewässer
-sind gebührenpflichtig.
-1
+###### Art. 20<sup>bis</sup> \* Schwall und Sunk, Geschiebehaushalt, Fischgängigkeit
 
-5
+<sup>1</sup> Das zuständige Departement plant im Sinne der eidgenössischen Gewässerschutz- und Fischereigesetzgebung Massnahmen zur Verhinderung oder Beseitigung von wesentlichen Beeinträchtigungen durch Schwall und Sunk, Geschiebehaushaltsdefiziten sowie Massnahmen zur Sanierung der Fischgängigkeit.
 
-721.100
+## 3.2 Grundwassernutzung
 
-Kanton Schaffhausen
+###### Art. 21 Konzessionspflicht
 
-Die Nutzungsgebühr bemisst sich insbesondere nach Massgabe der eingeräumten Sondervorteile, namentlich des wirtschaftlichen Nutzens, der für die
-Öffentlichkeit entstehenden Nachteile, der Art und Dauer, der Menge des
-beanspruchten Wassers sowie – bei der Inanspruchnahme der Gewässer –
-des Wertes angrenzender Grundstücke.
-2
+<sup>1</sup> Grundwasserentnahmen sowie Eingriffe und Veränderungen innerhalb des Grundwasserleiters bedürfen einer Konzession des zuständigen Departementes.
 
-Nutzungsgebühren werden in der Regel periodisch bezogen. Sie können
-der Veränderung des Geldwertes angepasst werden.
-3
+<sup>2</sup> Vorübergehende bauliche Veränderungen im Grundwasserleiter sowie Untersuchungen, insbesondere Sondierungen und Pumpversuche, die nur geringfügige Einwirkungen auf nutzbare Wasservorkommen erwarten lassen, bedürfen einer Bewilligung.
 
-Für Konzessionen wird zudem eine einmalige Verleihungsgebühr erhoben.
-Sie bemisst sich nach den Kriterien von Abs. 2.
-4
+###### Art. 22 Trinkwasser
 
-Bei erheblichen öffentlichen Interessen können die Gebühren herabgesetzt
-werden.
-5
+<sup>1</sup> Die Nutzung des Grundwassers als Trinkwasser hat Vorrang gegenüber anderen Nutzungen.
 
-Art. 16
+## 3.3 Übrige Nutzungen
 
-Eigenmächtige Nutzung
+###### Art. 23 Konzessions und Bewilligungspflicht
 
-Nimmt jemand eine Nutzung ohne Konzession oder Bewilligung vor, kann
-die ordentliche Nutzungsgebühr für diese Zeit bis auf das Dreifache erhöht
-werden, auch wenn die Nutzung nachträglich konzessioniert oder bewilligt
-wird.
-1
+<sup>1</sup> Die Nutzung von Wasser zu Wärme- oder Kühlzwecken, zur Brauchwasserversorgung, zur Grundwasseranreicherung, für Bewässerungen, für Stauanlagen, zur Speisung von Weihern und zu weiteren Zwecken bedürfen je nach Art einer Konzession oder einer Bewilligung des zuständigen Departementes.
 
-Wird die Nutzung nicht nachträglich konzessioniert oder bewilligt, ordnet
-die Behörde die Wiederherstellung des rechtmässigen Zustandes an.
-2
+## 3.4 Inanspruchnahme der Oberflächengewässer
 
-Art. 17
+###### Art. 24 Begriff, Umfang und Zuständigkeit
 
-Nachträgliche Einschränkung von Nutzungsrechten
+<sup>1</sup> Als Inanspruchnahme der Oberflächengewässer gilt deren räumliche Nutzung. Dazu gehören:
 
-Nutzungsrechte können zur Wahrung wichtiger öffentlicher Interessen
-nachträglich eingeschränkt werden.
-1
+- a) Bauten und Anlagen wie Gebäude, Ufermauern, Brücken, Bootsstationierungen und zugehörige Anlagen, Stege, Landeanlagen und Leitungen
+- b) die Auffüllung von Gewässergebiet zur Landgewinnung
+- c) Materialentnahmen
 
-Vorübergehende Nutzungseinschränkungen sind zu dulden, sofern sie aus
-im öffentlichen Interesse liegenden Gründen notwendig werden.
-2
+<sup>2</sup> Das zuständige Departement entscheidet über die Konzession oder die Bewilligung zur Inanspruchnahme von Oberflächengewässern.
 
-3 Nutzung der Gewässer im Einzelnen
-3.1 Nutzbarmachung der Wasserkraft
-Art. 18
+# 4 Fischerei
 
-Hoheit
+###### Art. 25 Fischereiregal
 
-Der Kanton verfügt im Rahmen der eidgenössischen Gesetzgebung über
-die Wasserkraft auf seinem Hoheitsgebiet.
-1
+<sup>1</sup> Das Recht zum Fang von Fischen, Krebsen und anderen Wassertieren steht dem Kanton zu. Vorbehalten bleiben die Sonderrechte von Gemeinden, Korporationen oder Privaten, soweit solche nachgewiesen sind.
 
-2
+<sup>2</sup> Der Fang ist im Rahmen der Vorschriften des Bundes, dieses Gesetzes und der gestützt darauf erlassenen Verordnungen und Verfügungen auszuüben.
 
-6
+<sup>3</sup> Internationale und interkantonale Vereinbarungen bleiben vorbehalten.
 
-Die zuständige Behörde ist der Regierungsrat.
+###### Art. 26 Fischereiberechtigung und Gebühren
 
-Kanton Schaffhausen
-Art. 19 *
+<sup>1</sup> Das zuständige Departement verleiht die Berechtigung zum Fischfang:
 
-721.100
+- a) durch Verpachtung der nach ökologischen und raumrelevanten Gesichtspunkten festgelegten Fischereireviere
+- b) durch Ausgabe von Patenten für bestimmte Uferstrecken
 
-Nutzbarmachung der Wasserkraft im Kanton Schaffhausen
+<sup>2</sup> Die Verpachtung der Fischereireviere erfolgt für einen Zeitraum von höchstens sechs Jahren. Die Pachtzinse werden vom zuständigen Departement unter Berücksichtigung der fischereilichen Interessen festgesetzt.
 
-Die Nutzbarmachung der Wasserkraft wird mit Ausnahme des Rheinfalls
-grundsätzlich auf das heutige Mass der Ausnützung beschränkt.
-1
+<sup>3</sup> Die Fischereiberechtigten dürfen, unter Vorbehalt von entgegenstehenden öffentlichrechtlichen Vorschriften, die Ufer schonend begehen, soweit dies für die Ausübung der Fischerei notwendig ist.
 
-Eine bessere Ausnützung bestehender Wasserkraftanlagen ohne Höherstau ist zulässig.
-2
+# 5 Wasserbau
 
-Eine zusätzliche Ausnützung der Wasserkraft am Rheinfall ist innerhalb folgender Rahmenbedingungen zulässig:
-3
+###### Art. 27 Ziele
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>1</sup> Ziele des Wasserbaues sind die Erhaltung und die Wiederherstellung naturnaher Gewässer sowie ein angemessener Hochwasserschutz.
 
-Die Anlagen für die Wasserfassung, Energiegewinnung und Wasserrückgabe dürfen das Landschaftsbild höchstens geringfügig beeinträchtigen
-Biotope und Artenvielfalt dürfen nur geringfügig beeinträchtigt und
-Rote Listen-Arten nicht zusätzlich gefährdet werden
-Bei einem Rheinabfluss bis 250 m³/s darf keine zusätzliche
-Wasserentnahme erfolgen
-Bei einem Rheinabfluss von 250 m³/s bis 500 m³/s darf die zusätzliche Wasserentnahme mit linearer Zunahme maximal 0 m³/s bis
-125 m³/s betragen
-Ab einem Rheinabfluss von 500 m³/s beträgt die zusätzliche
-Wasserentnahme maximal 125 m³/s
-Bei geringfügiger Beeinträchtigung der BLN-Schutzziele des Objekts
-«Rheinfall» kann von Oktober bis März von den Rahmenbedingungen c) bis d) abgewichen werden. Unter 200 m³/s Rheinabfluss darf
-keine zusätzliche Wasserentnahme erfolgen. Bis zu einem Rheinabfluss von 450 m³/s kann mit linearer Zunahme eine maximale zusätzliche Wasserentnahme von 125 m³/s erfolgen
+<sup>2</sup> Hochwasserschutz erfolgt in erster Linie durch Gewässerunterhalt und Gewässerrevitalisierung. Falls dies nicht ausreicht, sind bauliche Hochwasserschutzmassnahmen zu treffen. \*
 
-Die Verleihung der Wasserrechtskonzession eines zusätzlichen Kraftwerks
-am Rheinfall untersteht dem obligatorischen Referendum.
-4
+###### Art. 28 \* Massnahmen und Zuständigkeiten: Im Allgemeinen
 
-Der Kantonsrat genehmigt die Stellungnahme des Kantons zur Verleihung
-der Wasserrechtskonzession des Bundes für ein zusätzliches Kraftwerk am
-Rheinfall.
-5
+<sup>1</sup> Wasserbauliche Massnahmen, insbesondere Hochwasserschutz, Veränderungen eines Gewässerlaufs, Rampen und Uferverbauungen, obliegen der Eigentümerin oder dem Eigentümer des Gewässers. Für wasserbauliche Massnahmen ist bei Gewässern 1. und 2. Klasse ein Projekt mit Bericht, Plänen und allfälligem Kostenverteiler zu erstellen; bei Gewässern 3. Klasse genügen die üblichen Baugesuchsunterlagen. Bewilligungsbehörde ist das zuständige Departement.
 
-Art. 20
+<sup>2</sup> Die Revitalisierung von Gewässern obliegt dem Kanton bei Gewässern 1. Klasse und den Gemeinden bei Gewässern 2. und 3. Klasse.
 
-Wasserzins
+<sup>3</sup> Unterhalt und Pflege der Gewässer sowie deren Ufer obliegen bei Gewässern 1. Klasse und – vorbehältlich privatrechtlicher Verpflichtungen – bei Gewässern längs der Kantonsgrenze dem Kanton, bei Gewässern 2. Klasse den Gemeinden.
 
-Der jährliche Wasserzins für die Nutzung der Wasserkraft wird durch eine
-Verordnung des Regierungsrates festgelegt.
-1
+<sup>4</sup> Bei revitalisierten Gewässerabschnitten 3. Klasse sind die Gemeinden für Unterhalt und Pflege zuständig, in den übrigen Fällen die Grundeigentümer.
 
-Die Bruttoleistung berechnet sich nach der Bundesgesetzgebung über die
-Nutzung der Gewässer und der Wasserkraft.
-2
+<sup>5</sup> Zum Gewässerunterhalt gehören die zur Erhaltung des Bettes und der Ufer normalerweise erforderlichen Arbeiten, wie kleinere Reparaturen und Ufersicherungen, Pflege der Uferbestockung sowie Räumungs- und Reinigungsarbeiten. Der Gewässerunterhalt ist nach ökologischen Grundsätzen durchzuführen.
 
-7
+###### Art. 29 \* Massnahmen und Zuständigkeiten: Revitalisierungskonzept
 
-721.100
+<sup>1</sup> Der Kanton erstellt nach Massgabe der eidgenössischen Gewässerschutzgesetzgebung ein Gewässerrevitalisierungskonzept, welches in den Richtplan aufzunehmen ist.
 
-Kanton Schaffhausen
+<sup>2</sup> Der Kanton erstellt in Abstimmung mit den Gemeinden ein Hochwasserschutzkonzept. \*
 
-Art. 20bis * Schwall und Sunk, Geschiebehaushalt, Fischgängigkeit
-Das zuständige Departement plant im Sinne der eidgenössischen Gewässerschutz- und Fischereigesetzgebung Massnahmen zur Verhinderung oder
-Beseitigung von wesentlichen Beeinträchtigungen durch Schwall und Sunk,
-Geschiebehaushaltsdefiziten sowie Massnahmen zur Sanierung der Fischgängigkeit.
-1
+###### Art. 29<sup>bis</sup> \* Beiträge: Voraussetzungen
 
-3.2 Grundwassernutzung
-Art. 21
+<sup>1</sup> Der Kanton gewährt den Gemeinden im Rahmen der bewilligten Kredite an bauliche Hochwasserschutzmassnahmen und an Gewässerrevitalisierungen Beiträge, wenn:
 
-Konzessionspflicht
+- a) die Massnahmen im öffentlichen Interesse notwendig und mit den öffentlichen Interessen aus anderen Sachbereichen koordiniert sind
+- b) die Massnahmen auf einer zweckmässigen Planung beruhen
+- c) die Massnahmen den technischen, wirtschaftlichen und ökologischen Anforderungen genügen
+- d) die übrigen Voraussetzungen des Bundesrechts erfüllt sind
+- e) ein rechtskräftiges Bauprojekt vorliegt
+- f) Dritte im Sinne von Art. 30 ebenfalls einen Beitrag leisten
 
-Grundwasserentnahmen sowie Eingriffe und Veränderungen innerhalb des
-Grundwasserleiters bedürfen einer Konzession des zuständigen Departementes.
-1
+<sup>2</sup> Der Kanton gewährt den Gemeinden im Rahmen der bewilligten Kredite an den Unterhalt von Gewässern Beiträge, wenn:
 
-Vorübergehende bauliche Veränderungen im Grundwasserleiter sowie Untersuchungen, insbesondere Sondierungen und Pumpversuche, die nur geringfügige Einwirkungen auf nutzbare Wasservorkommen erwarten lassen,
-bedürfen einer Bewilligung.
-2
+- a) die Massnahmen auf einer zweckmässigen Planung beruhen
+- b) die Massnahmen den technischen, wirtschaftlichen und ökologischen Anforderungen genügen
 
-Art. 22
+<sup>3</sup> Die Gesamtbeträge der jährlich zu vergebenden Beiträge an bauliche Hochwasserschutzmassnahmen sowie der jährlichen Aufwendungen zur Umsetzung des kantonalen Gewässerrevitalisierungskonzepts werden auf dem Budgetweg bewilligt.
 
-Trinkwasser
+<sup>4</sup> Auf Beiträge besteht kein Rechtsanspruch.
 
-Die Nutzung des Grundwassers als Trinkwasser hat Vorrang gegenüber
-anderen Nutzungen.
-1
+###### Art. 29<sup>ter</sup> \* Beiträge: Rahmen
 
-3.3 Übrige Nutzungen
-Art. 23
+<sup>1</sup> An Massnahmen zum baulichen Hochwasserschutz können Beiträge von 40 bis 80 % der beitragsberechtigten Kosten geleistet werden. \*
 
-Konzessions und Bewilligungspflicht
+<sup>2</sup> An Massnahmen zur Gewässerrevitalisierung können Beiträge von 60 bis 80 % der beitragsberechtigten Kosten geleistet werden. \*
 
-Die Nutzung von Wasser zu Wärme- oder Kühlzwecken, zur Brauchwasserversorgung, zur Grundwasseranreicherung, für Bewässerungen, für Stauanlagen, zur Speisung von Weihern und zu weiteren Zwecken bedürfen je
-nach Art einer Konzession oder einer Bewilligung des zuständigen Departementes.
-1
+<sup>3</sup> An Gewässerunterhaltsmassnahmen im Sinne von Art. 29<sup>bis</sup> Abs. 2 können Beiträge von 20 bis 40% der beitragsberechtigten Kosten geleistet werden.
 
-8
+<sup>4</sup> Die Projektplanungen der Gemeinden sind beitragsberechtigt. Sie sind mit dem Kanton abzusprechen.
 
-Kanton Schaffhausen
+###### Art. 29<sup>quater</sup> \* Beiträge: Beitragshöhe
 
-721.100
+<sup>1</sup> Die Höhe der Beiträge für bauliche Hochwasserschutzmassnahmen richtet sich nach:
 
-3.4 Inanspruchnahme der Oberflächengewässer
-Art. 24
+- a) ihrem Anteil an der Zielerfüllung der Programmvereinbarung
+- b) der Reduktion des Gefahren- und Schadenpotenzials
+- c) der Bedeutung des Gewässers für die betroffene Gemeinde
+- d) dem Umfang und der Qualität der Massnahmen sowie deren Planung
+- e) der Bedeutung der Massnahmen für die Gewässerrevitalisierung
 
-Begriff, Umfang und Zuständigkeit
+<sup>2</sup> Die Höhe der Beiträge an Gewässerrevitalisierungen richtet sich nach:
 
-Als Inanspruchnahme der Oberflächengewässer gilt deren räumliche Nutzung. Dazu gehören:
-1
+- a) ihrem Anteil an der Zielerfüllung der Programmvereinbarung
+- b) der Länge des Gewässerabschnittes, der revitalisiert oder durch Beseitigung von Hindernissen durchgängig wird
+- c) der Breite des Gewässerraumes des Gewässers, das revitalisiert wird
+- d) dem Nutzen der Revitalisierung für die Natur und Landschaft im Verhältnis zum voraussichtlichen Aufwand
+- e) dem Nutzen der Revitalisierung für die Erholung
+- f) der Qualität der Massnahmen
+- g) der Bedeutung der Massnahmen für den Hochwasserschutz
 
-a)
-b)
-c)
+<sup>3</sup> Die Höhe der Beiträge an den Gewässerunterhalt richtet sich nach:
 
-Bauten und Anlagen wie Gebäude, Ufermauern, Brücken, Bootsstationierungen und zugehörige Anlagen, Stege, Landeanlagen und Leitungen
-die Auffüllung von Gewässergebiet zur Landgewinnung
-Materialentnahmen
+- a) ihrem Anteil an der Zielerfüllung der Programmvereinbarung
+- b) der Bedeutung der Massnahmen für die biologische Vielfalt
+- c) der Bedeutung der Massnahmen für den Hochwasserschutz
 
-Das zuständige Departement entscheidet über die Konzession oder die
-Bewilligung zur Inanspruchnahme von Oberflächengewässern.
-2
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten der Beitragsgewährung und die Folgen bei ungerechtfertigtem Bezug. \*
 
-4 Fischerei
-Art. 25
+###### Art. 30 \* Kostentragung
 
-Fischereiregal
+<sup>1</sup> Dienen wasserbauliche Massnahmen an Gewässern 1. und 2. Klasse auch den Interessen Dritter, haben sich diese im Verhältnis ihrer Vorteile an den Kosten zu beteiligen. Die Eigentümerin oder der Eigentümer des Gewässers trägt nach Abzug der Beiträge gemäss Art. 29<sup>ter</sup> Abs. 1 und 2 von den Gesamtkosten mindestens ein Viertel der Restkosten.
 
-Das Recht zum Fang von Fischen, Krebsen und anderen Wassertieren
-steht dem Kanton zu. Vorbehalten bleiben die Sonderrechte von Gemeinden, Korporationen oder Privaten, soweit solche nachgewiesen sind.
-1
+<sup>2</sup> Die Eigentümerin oder der Eigentümer des Gewässers hat einen Kostenverteiler aufzustellen. Darin sind die pflichtigen Grundstücke zu bezeichnen und die einzelnen Beiträge aufzuführen, die entsprechend der Länge des Anstosses oder der Grundstücksflächen zu bemessen sind. In Härtefällen sind die Drittbeiträge teilweise oder ganz zu erlassen.
 
-Der Fang ist im Rahmen der Vorschriften des Bundes, dieses Gesetzes
-und der gestützt darauf erlassenen Verordnungen und Verfügungen auszuüben.
-2
+###### Art. 31 \* Bundesbeiträge
 
-3
+<sup>1</sup> Der Regierungsrat ist zuständig für den Abschluss von Programm- beziehungsweise Leistungsvereinbarungen im Sinne von Art. 8 des Bundesgesetzes über den Wasserbau vom 21. Juni 1991.
 
-Internationale und interkantonale Vereinbarungen bleiben vorbehalten.
+<sup>2</sup> Der Kanton leitet die vom Bund erhaltenen Mittel vollumfänglich als Bestandteil der Beiträge gemäss Art. 29<sup>ter</sup> an die Leistungserbringer weiter. \*
 
-Art. 26
-1
+###### Art. 31<sup>bis</sup> \* …
 
-Fischereiberechtigung und Gebühren
+###### Art. 32 Aufhebung von Eindolungen
 
-Das zuständige Departement verleiht die Berechtigung zum Fischfang:
+<sup>1</sup> Eingedolte Gewässer sind wenn möglich wieder offenzulegen und naturnah zu gestalten.
 
-a)
-b)
+<sup>2</sup> Bei anstehenden Unterhaltsarbeiten ist die Aufhebung der Eindolung zu prüfen.
 
-durch Verpachtung der nach ökologischen und raumrelevanten Gesichtspunkten festgelegten Fischereireviere
-durch Ausgabe von Patenten für bestimmte Uferstrecken
+<sup>3…</sup> … \*
 
-Die Verpachtung der Fischereireviere erfolgt für einen Zeitraum von höchstens sechs Jahren. Die Pachtzinse werden vom zuständigen Departement
-unter Berücksichtigung der fischereilichen Interessen festgesetzt.
-2
+# 6 Verfahrensvorschriften
 
-9
+###### Art. 33 Einleitung des Verfahrens
 
-721.100
+<sup>1</sup> Das Konzessions- oder Bewilligungsgesuch ist bei der zuständigen Behörde einzureichen.
 
-Kanton Schaffhausen
+<sup>2</sup> Das Gesuch ist mit den erforderlichen Unterlagen und Plänen während 30 Tagen aufzulegen. \*
 
-Die Fischereiberechtigten dürfen, unter Vorbehalt von entgegenstehenden
-öffentlichrechtlichen Vorschriften, die Ufer schonend begehen, soweit dies
-für die Ausübung der Fischerei notwendig ist.
-3
+###### Art. 34 Massgebliches Verfahren
 
-5 Wasserbau
-Art. 27
+<sup>1</sup> Für bauliche Massnahmen ist das Baubewilligungsverfahren durchzuführen. Ist zugleich eine Konzession erforderlich, gilt das Konzessionsverfahren als koordinierendes Leitverfahren.
 
-Ziele
+<sup>2</sup> Wer schutzwürdige eigene Interessen geltend macht, kann innert 20 Tagen seit der Bekanntmachung Einwendungen gegen das Konzessionsgesuch erheben; ebenso gegen einen allfälligen Kostenverteiler.
 
-Ziele des Wasserbaues sind die Erhaltung und die Wiederherstellung naturnaher Gewässer sowie ein angemessener Hochwasserschutz.
-1
+<sup>3</sup> Soweit kein anderes Rechtsmittel zur Verfügung steht, ist der Konzessionsentscheid beim Regierungsrat anfechtbar. Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes.
 
-Hochwasserschutz erfolgt in erster Linie durch Gewässerunterhalt und
-Gewässerrevitalisierung. Falls dies nicht ausreicht, sind bauliche Hochwasserschutzmassnahmen zu treffen. *
-2
+# 7 Vollzugs- und Strafbestimmungen
 
-Art. 28 *
+###### Art. 35 Ausführungsbestimmungen, Aufsicht
 
-Massnahmen und Zuständigkeiten: Im Allgemeinen
+<sup>1</sup> Der Regierungsrat erlässt die nötigen Ausführungsvorschriften.
 
-Wasserbauliche Massnahmen, insbesondere Hochwasserschutz, Veränderungen eines Gewässerlaufs, Rampen und Uferverbauungen, obliegen der
-Eigentümerin oder dem Eigentümer des Gewässers. Für wasserbauliche
-Massnahmen ist bei Gewässern 1. und 2. Klasse ein Projekt mit Bericht,
-Plänen und allfälligem Kostenverteiler zu erstellen; bei Gewässern 3. Klasse
-genügen die üblichen Baugesuchsunterlagen. Bewilligungsbehörde ist das
-zuständige Departement.
-1
+<sup>2</sup> Er setzt die Gebührentarife nach den Kriterien von Art. 15 im Rahmen von Fr. 20.00 bis Fr. 20'000.00 fest.
 
-Die Revitalisierung von Gewässern obliegt dem Kanton bei Gewässern
-1. Klasse und den Gemeinden bei Gewässern 2. und 3. Klasse.
-2
+<sup>3</sup> Er übt die Aufsicht über den Vollzug dieses Gesetzes aus.
 
-Unterhalt und Pflege der Gewässer sowie deren Ufer obliegen bei Gewässern 1. Klasse und – vorbehältlich privatrechtlicher Verpflichtungen – bei
-Gewässern längs der Kantonsgrenze dem Kanton, bei Gewässern 2. Klasse
-den Gemeinden.
-3
+<sup>4</sup> Die zuständigen Behörden erarbeiten die für den Vollzug erforderlichen Grundlagen. Zu diesem Zweck können sie Messungen und Probeentnahmen in und an Gewässern vornehmen.
 
-Bei revitalisierten Gewässerabschnitten 3. Klasse sind die Gemeinden für
-Unterhalt und Pflege zuständig, in den übrigen Fällen die Grundeigentümer.
-4
+###### Art. 36 Strafbestimmung
 
-Zum Gewässerunterhalt gehören die zur Erhaltung des Bettes und der Ufer
-normalerweise erforderlichen Arbeiten, wie kleinere Reparaturen und Ufersicherungen, Pflege der Uferbestockung sowie Räumungs- und Reinigungsarbeiten. Der Gewässerunterhalt ist nach ökologischen Grundsätzen durchzuführen.
-5
+<sup>1</sup> Wer die Pflicht zur Einholung einer Konzession oder Bewilligung oder Nebenbestimmungen von Konzessionen und Bewilligungen verletzt, wird mit Busse bis Fr. 50'000.00 bestraft. \*
 
-10
+<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis Fr. 5'000.00 bestraft.
 
-Kanton Schaffhausen
-Art. 29 *
+# 8 Schluss- und Übergangsbestimmungen
 
-721.100
+###### Art. 37 Aufhebung bisherigen Rechts
 
-Massnahmen und Zuständigkeiten: Revitalisierungskonzept
+<sup>1</sup> Die folgenden Erlasse werden aufgehoben:
 
-Der Kanton erstellt nach Massgabe der eidgenössischen Gewässerschutzgesetzgebung ein Gewässerrevitalisierungskonzept, welches in den Richtplan aufzunehmen ist.
-1
+- a) das Gesetz über die Gewässer vom 17. Januar 1879
+- b) das Gesetz über den Schutz von Wasserversorgungen und die Förderung von Feuerverhütungs- und Feuerbekämpfungsmassnahmen (Feuerschutzgesetz) vom 21. November 1949
+- c) das Gesetz über die Erhebung von Verleihungsgebühren und Wasserzinsen vom 12. September 1960
 
-Der Kanton erstellt in Abstimmung mit den Gemeinden ein Hochwasserschutzkonzept. *
-2
+###### Art. 38 Gültigkeit von Verordnungen
 
-Art. 29bis * Beiträge: Voraussetzungen
-Der Kanton gewährt den Gemeinden im Rahmen der bewilligten Kredite an
-bauliche Hochwasserschutzmassnahmen und an Gewässerrevitalisierungen
-Beiträge, wenn:
-1
+<sup>1</sup> Die aufgrund bisherigen Rechts erlassenen kantonalen Verordnungen bleiben, soweit sie nicht unmittelbar anwendbaren Bestimmungen dieses Gesetzes widersprechen, solange in Kraft, bis sie durch neue Verordnungen ersetzt oder aufgehoben werden.
 
-a)
-b)
-c)
-d)
-e)
-f)
+###### Art. 39 Anwendung auf bisherige Konzessionen und Bewilligungen
 
-die Massnahmen im öffentlichen Interesse notwendig und mit den öffentlichen Interessen aus anderen Sachbereichen koordiniert sind
-die Massnahmen auf einer zweckmässigen Planung beruhen
-die Massnahmen den technischen, wirtschaftlichen und ökologischen
-Anforderungen genügen
-die übrigen Voraussetzungen des Bundesrechts erfüllt sind
-ein rechtskräftiges Bauprojekt vorliegt
-Dritte im Sinne von Art. 30 ebenfalls einen Beitrag leisten
+<sup>1</sup> Dieses Gesetz findet auf bestehende Konzessionen oder Bewilligungen Anwendung, soweit dadurch nicht wohlerworbene Rechte verletzt werden.
 
-Der Kanton gewährt den Gemeinden im Rahmen der bewilligten Kredite an
-den Unterhalt von Gewässern Beiträge, wenn:
-2
+<sup>2</sup> Nicht befristete Bewilligungen sind innerhalb von fünf Jahren zu überprüfen und zu befristen.
 
-a)
-b)
+###### Art. 40 Inkrafttreten
 
-die Massnahmen auf einer zweckmässigen Planung beruhen
-die Massnahmen den technischen, wirtschaftlichen und ökologischen
-Anforderungen genügen
+<sup>1</sup> Dieses Gesetz tritt nach seiner Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft[^1].
 
-Die Gesamtbeträge der jährlich zu vergebenden Beiträge an bauliche
-Hochwasserschutzmassnahmen sowie der jährlichen Aufwendungen zur
-Umsetzung des kantonalen Gewässerrevitalisierungskonzepts werden auf
-dem Budgetweg bewilligt.
-3
+<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen[^2] und in die kantonale Gesetzessammlung aufzunehmen.
 
-4
+###### Art. T1 \* Übergangsbestimmung zur Änderung vom 10. Dezember 2012
 
-Auf Beiträge besteht kein Rechtsanspruch.
+<sup>1</sup> Wo keine Baulinien bestehen, haben Bauten und Anlagen zu stehenden Gewässern bis 0.5 ha einen Abstand von mindestens 5 m einzuhalten. Art. 16 Abs. 3 und Art. 31 des Baugesetzes vom 1. Dezember 1997 gelten für diese Gewässer sinngemäss.
 
-Art. 29ter * Beiträge: Rahmen
-An Massnahmen zum baulichen Hochwasserschutz können Beiträge von
-40 bis 60% der beitragsberechtigten Kosten geleistet werden. *
-1
-
-An Massnahmen zur Gewässerrevitalisierung können Beiträge von 60 bis
-80% der beitragsberechtigten Kosten geleistet werden. *
-2
-
-11
-
-721.100
-
-Kanton Schaffhausen
-
-An Gewässerunterhaltsmassnahmen im Sinne von Art. 29bis Abs. 2 können
-Beiträge von 20 bis 40% der beitragsberechtigten Kosten geleistet werden.
-3
-
-Die Projektplanungen der Gemeinden sind beitragsberechtigt. Sie sind mit
-dem Kanton abzusprechen.
-4
-
-Art. 29quater *
-
-Beiträge: Beitragshöhe
-
-Die Höhe der Beiträge für bauliche Hochwasserschutzmassnahmen richtet
-sich nach:
-1
-
-a)
-b)
-c)
-d)
-e)
-2
-
-Die Höhe der Beiträge an Gewässerrevitalisierungen richtet sich nach:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-3
-
-ihrem Anteil an der Zielerfüllung der Programmvereinbarung
-der Reduktion des Gefahren- und Schadenpotenzials
-der Bedeutung des Gewässers für die betroffene Gemeinde
-dem Umfang und der Qualität der Massnahmen sowie deren Planung
-der Bedeutung der Massnahmen für die Gewässerrevitalisierung
-ihrem Anteil an der Zielerfüllung der Programmvereinbarung
-der Länge des Gewässerabschnittes, der revitalisiert oder durch Beseitigung von Hindernissen durchgängig wird
-der Breite des Gewässerraumes des Gewässers, das revitalisiert wird
-dem Nutzen der Revitalisierung für die Natur und Landschaft im Verhältnis zum voraussichtlichen Aufwand
-dem Nutzen der Revitalisierung für die Erholung
-der Qualität der Massnahmen
-der Bedeutung der Massnahmen für den Hochwasserschutz
-
-Die Höhe der Beiträge an den Gewässerunterhalt richtet sich nach:
-
-a)
-b)
-c)
-
-ihrem Anteil an der Zielerfüllung der Programmvereinbarung
-der Bedeutung der Massnahmen für die biologische Vielfalt
-der Bedeutung der Massnahmen für den Hochwasserschutz
-
-Der Regierungsrat regelt die Einzelheiten der Beitragsgewährung und die
-Folgen bei ungerechtfertigtem Bezug. *
-4
-
-Art. 30 *
-
-Kostentragung
-
-Dienen wasserbauliche Massnahmen an Gewässern 1. und 2. Klasse auch
-den Interessen Dritter, haben sich diese im Verhältnis ihrer Vorteile an den
-Kosten zu beteiligen. Die Eigentümerin oder der Eigentümer des Gewässers
-trägt nach Abzug der Beiträge gemäss Art. 29ter Abs. 1 und 2 von den Gesamtkosten mindestens ein Viertel der Restkosten.
-1
-
-12
-
-Kanton Schaffhausen
-
-721.100
-
-Die Eigentümerin oder der Eigentümer des Gewässers hat einen Kostenverteiler aufzustellen. Darin sind die pflichtigen Grundstücke zu bezeichnen
-und die einzelnen Beiträge aufzuführen, die entsprechend der Länge des
-Anstosses oder der Grundstücksflächen zu bemessen sind. In Härtefällen
-sind die Drittbeiträge teilweise oder ganz zu erlassen.
-2
-
-Art. 31 *
-
-Bundesbeiträge
-
-Der Regierungsrat ist zuständig für den Abschluss von Programm- beziehungsweise Leistungsvereinbarungen im Sinne von Art. 8 des Bundesgesetzes über den Wasserbau vom 21. Juni 1991.
-1
-
-Der Kanton leitet die vom Bund erhaltenen Mittel vollumfänglich als Bestandteil der Beiträge gemäss Art. 29ter an die Leistungserbringer weiter. *
-2
-
-Art. 31bis * …
-Art. 32
-
-Aufhebung von Eindolungen
-
-Eingedolte Gewässer sind wenn möglich wieder offenzulegen und naturnah zu gestalten.
-1
-
-Bei anstehenden Unterhaltsarbeiten ist die Aufhebung der Eindolung zu
-prüfen.
-2
-
-3…
-
-…*
-
-6 Verfahrensvorschriften
-Art. 33
-
-Einleitung des Verfahrens
-
-Das Konzessions- oder Bewilligungsgesuch ist bei der zuständigen Behörde einzureichen.
-1
-
-Das Gesuch ist mit den erforderlichen Unterlagen und Plänen während
-30 Tagen aufzulegen. *
-2
-
-Art. 34
-
-Massgebliches Verfahren
-
-Für bauliche Massnahmen ist das Baubewilligungsverfahren durchzuführen. Ist zugleich eine Konzession erforderlich, gilt das Konzessionsverfahren
-als koordinierendes Leitverfahren.
-1
-
-13
-
-721.100
-
-Kanton Schaffhausen
-
-Wer schutzwürdige eigene Interessen geltend macht, kann innert 20 Tagen
-seit der Bekanntmachung Einwendungen gegen das Konzessionsgesuch erheben; ebenso gegen einen allfälligen Kostenverteiler.
-2
-
-Soweit kein anderes Rechtsmittel zur Verfügung steht, ist der Konzessionsentscheid beim Regierungsrat anfechtbar. Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes.
-3
-
-7 Vollzugs- und Strafbestimmungen
-Art. 35
-1
-
-Ausführungsbestimmungen, Aufsicht
-
-Der Regierungsrat erlässt die nötigen Ausführungsvorschriften.
-
-Er setzt die Gebührentarife nach den Kriterien von Art. 15 im Rahmen von
-Fr. 20.00 bis Fr. 20'000.00 fest.
-2
-
-3
-
-Er übt die Aufsicht über den Vollzug dieses Gesetzes aus.
-
-Die zuständigen Behörden erarbeiten die für den Vollzug erforderlichen
-Grundlagen. Zu diesem Zweck können sie Messungen und Probeentnahmen in und an Gewässern vornehmen.
-4
-
-Art. 36
-
-Strafbestimmung
-
-Wer die Pflicht zur Einholung einer Konzession oder Bewilligung oder
-Nebenbestimmungen von Konzessionen und Bewilligungen verletzt, wird mit
-Busse bis Fr. 50'000.00 bestraft. *
-1
-
-2
-
-Wer fahrlässig handelt, wird mit Busse bis Fr. 5'000.00 bestraft.
-
-8 Schluss- und Übergangsbestimmungen
-Art. 37
-1
-
-Die folgenden Erlasse werden aufgehoben:
-
-a)
-b)
-
-14
-
-Aufhebung bisherigen Rechts
-
-das Gesetz über die Gewässer vom 17. Januar 1879
-das Gesetz über den Schutz von Wasserversorgungen und die Förderung von Feuerverhütungs- und Feuerbekämpfungsmassnahmen
-(Feuerschutzgesetz) vom 21. November 1949
-
-Kanton Schaffhausen
-c)
-
-721.100
-
-das Gesetz über die Erhebung von Verleihungsgebühren und Wasserzinsen vom 12. September 1960
-
-Art. 38
-
-Gültigkeit von Verordnungen
-
-Die aufgrund bisherigen Rechts erlassenen kantonalen Verordnungen bleiben, soweit sie nicht unmittelbar anwendbaren Bestimmungen dieses Gesetzes widersprechen, solange in Kraft, bis sie durch neue Verordnungen ersetzt oder aufgehoben werden.
-1
-
-Art. 39
-
-Anwendung auf bisherige Konzessionen und Bewilligungen
-
-Dieses Gesetz findet auf bestehende Konzessionen oder Bewilligungen
-Anwendung, soweit dadurch nicht wohlerworbene Rechte verletzt werden.
-1
-
-Nicht befristete Bewilligungen sind innerhalb von fünf Jahren zu überprüfen
-und zu befristen.
-2
-
-Art. 40
-
-Inkrafttreten
-
-Dieses Gesetz tritt nach seiner Annahme durch das Volk auf einen vom
-Regierungsrat festzusetzenden Zeitpunkt in Kraft1).
-1
-
-Es ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
-2
-
-Art. T1 *
-
-Übergangsbestimmung zur Änderung vom 10. Dezember 2012
-
-Wo keine Baulinien bestehen, haben Bauten und Anlagen zu stehenden
-Gewässern bis 0.5 ha einen Abstand von mindestens 5 m einzuhalten.
-Art. 16 Abs. 3 und Art. 31 des Baugesetzes vom 1. Dezember 1997 gelten
-für diese Gewässer sinngemäss.
-1
-
-Die Regelung gemäss Abs. 1 gilt für das betreffende Gewässer bis zur
-Festlegung des erforderlichen Gewässerraumes im Sinne der eidgenössischen Gewässerschutzgesetzgebung.
-2
-
-1)
-2)
-
-In Kraft getreten am 1. Januar 1999 (Amtsblatt 1998, S. 1850).
-Amtsblatt 1998, S. 1851.
-
-15
-
-721.100
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss Inkrafttreten Element
-
-Änderung
-
-Fundstelle
-
-18.05.1998 01.01.1999
-
-Erlass
-
-Erstfassung
+<sup>2</sup> Die Regelung gemäss Abs. 1 gilt für das betreffende Gewässer bis zur Festlegung des erforderlichen Gewässerraumes im Sinne der eidgenössischen Gewässerschutzgesetzgebung.
 
 Abl. 1998, S. 1851
 
-16.08.2004 01.01.2005
-
-Art. 33 Abs. 2
-
-geändert
-
-Abl. 2004, S. 1199, S. 1880
-
-03.07.2006 01.01.2007
-
-Art. 36 Abs. 1
-
-geändert
-
-Abl. 2006, S. 913, S. 1545
-
-04.06.2007 01.01.2008
-
-Art. 31bis
-
-eingefügt
-
-Abl. 2007, S. 817, S. 1800
-
-02.07.2012 01.01.2014
-
-Art. 6a
-
-eingefügt
-
-Abl. 2012, S. 953, 2013, S. 1800
-
-10.12.2012 01.06.2013
-
-Art. 1 Abs. 2
-
-geändert
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 2 Abs. 3
-
-geändert
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 4
-
-Titel geändert Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 6bis
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 6ter
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 20bis
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 27 Abs. 2
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 28
-
-totalrevidiert
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 29
-
-totalrevidiert
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 29bis
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 29ter
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 29quater
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 31
-
-totalrevidiert
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 31bis
-
-aufgehoben
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. 32 Abs. 3…
-
-aufgehoben
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-10.12.2012 01.06.2013
-
-Art. T1
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-23.08.2021 01.01.2022
-
-Art. 29 Abs. 2
-
-eingefügt
-
-Abl. 2021, S. 1573, S. 2185
-
-23.08.2021 01.01.2022
-
-Art. 29ter Abs. 1
-
-geändert
-
-Abl. 2021, S. 1573, S. 2185
-
-23.08.2021 01.01.2022
-
-Art. 29ter Abs. 2
-
-geändert
-
-Abl. 2021, S. 1573, S. 2185
-
-23.08.2021 01.01.2022
-
-Art. 29quater Abs. 4 geändert
-
-Abl. 2021, S. 1573, S. 2185
-
-23.08.2021 01.01.2022
-
-Art. 30
-
-totalrevidiert
-
-Abl. 2021, S. 1573, S. 2185
-
-23.08.2021 01.01.2022
-
-Art. 31 Abs. 2
-
-geändert
-
-Abl. 2021, S. 1573, S. 2185
-
-30.05.2022 01.10.2022
-
-Art. 19
-
-totalrevidiert
-
-Abl. 2022, S. 1011, S. 1683
-
-16
-
-721.100
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
-
-Erlass
-
-18.05.1998 01.01.1999
-
-Erstfassung
-
-Abl. 1998, S. 1851
-
-Art. 1 Abs. 2
-
-10.12.2012 01.06.2013
-
-geändert
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 2 Abs. 3
-
-10.12.2012 01.06.2013
-
-geändert
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 4
-
-10.12.2012 01.06.2013
-
-Titel geändert Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 6a
-
-02.07.2012 01.01.2014
-
-eingefügt
-
-Abl. 2012, S. 953, 2013, S. 1800
-
-Art. 6bis
-
-10.12.2012 01.06.2013
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 6ter
-
-10.12.2012 01.06.2013
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 19
-
-30.05.2022 01.10.2022
-
-totalrevidiert
-
-Abl. 2022, S. 1011, S. 1683
-
-Art. 20bis
-
-10.12.2012 01.06.2013
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 27 Abs. 2
-
-10.12.2012 01.06.2013
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 28
-
-10.12.2012 01.06.2013
-
-totalrevidiert
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 29
-
-10.12.2012 01.06.2013
-
-totalrevidiert
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 29 Abs. 2
-
-23.08.2021 01.01.2022
-
-eingefügt
-
-Abl. 2021, S. 1573, S. 2185
-
-Art. 29bis
-
-10.12.2012 01.06.2013
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 29ter
-
-10.12.2012 01.06.2013
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 29ter Abs. 1
-
-23.08.2021 01.01.2022
-
-geändert
-
-Abl. 2021, S. 1573, S. 2185
-
-Art. 29ter Abs. 2
-
-23.08.2021 01.01.2022
-
-geändert
-
-Abl. 2021, S. 1573, S. 2185
-
-Art. 29quater
-
-10.12.2012 01.06.2013
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 29quater Abs. 4 23.08.2021 01.01.2022
-
-geändert
-
-Abl. 2021, S. 1573, S. 2185
-
-Art. 30
-
-23.08.2021 01.01.2022
-
-totalrevidiert
-
-Abl. 2021, S. 1573, S. 2185
-
-Art. 31
-
-10.12.2012 01.06.2013
-
-totalrevidiert
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 31 Abs. 2
-
-23.08.2021 01.01.2022
-
-geändert
-
-Abl. 2021, S. 1573, S. 2185
-
-Art. 31bis
-
-04.06.2007 01.01.2008
-
-eingefügt
-
-Abl. 2007, S. 817, S. 1800
-
-Art. 31bis
-
-10.12.2012 01.06.2013
-
-aufgehoben
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 32 Abs. 3…
-
-10.12.2012 01.06.2013
-
-aufgehoben
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-Art. 33 Abs. 2
-
-16.08.2004 01.01.2005
-
-geändert
-
-Abl. 2004, S. 1199, S. 1880
-
-Art. 36 Abs. 1
-
-03.07.2006 01.01.2007
-
-geändert
-
-Abl. 2006, S. 913, S. 1545
-
-Art. T1
-
-10.12.2012 01.06.2013
-
-eingefügt
-
-Abl. 2012, S. 1869, 2013, S. 724
-
-17
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 18.05.1998 | 01.01.1999 | Erlass | Erstfassung | Abl. 1998, S. 1851 |
+| 16.08.2004 | 01.01.2005 | Art. 33 Abs. 2 | geändert | Abl. 2004, S. 1199, S. 1880 |
+| 03.07.2006 | 01.01.2007 | Art. 36 Abs. 1 | geändert | Abl. 2006, S. 913, S. 1545 |
+| 04.06.2007 | 01.01.2008 | Art. 31<sup>bis</sup> | eingefügt | Abl. 2007, S. 817, S. 1800 |
+| 02.07.2012 | 01.01.2014 | Art. 6a | eingefügt | Abl. 2012, S. 953, 2013, S. 1800 |
+| 10.12.2012 | 01.06.2013 | Art. 1 Abs. 2 | geändert | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 2 Abs. 3 | geändert | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 4 | Titel geändert | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 6<sup>bis</sup> | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 6<sup>ter</sup> | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 20<sup>bis</sup> | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 27 Abs. 2 | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 28 | totalrevidiert | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 29 | totalrevidiert | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 29<sup>bis</sup> | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 29<sup>ter</sup> | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 29<sup>quater</sup> | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 31 | totalrevidiert | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 31<sup>bis</sup> | aufgehoben | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. 32 Abs. 3… | aufgehoben | Abl. 2012, S. 1869, 2013, S. 724 |
+| 10.12.2012 | 01.06.2013 | Art. T1 | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| 23.08.2021 | 01.01.2022 | Art. 29 Abs. 2 | eingefügt | Abl. 2021, S. 1573, S. 2185 |
+| 23.08.2021 | 01.01.2022 | Art. 29<sup>ter</sup> Abs. 1 | geändert | Abl. 2021, S. 1573, S. 2185 |
+| 23.08.2021 | 01.01.2022 | Art. 29<sup>ter</sup> Abs. 2 | geändert | Abl. 2021, S. 1573, S. 2185 |
+| 23.08.2021 | 01.01.2022 | Art. 29<sup>quater</sup> Abs. 4 | geändert | Abl. 2021, S. 1573, S. 2185 |
+| 23.08.2021 | 01.01.2022 | Art. 30 | totalrevidiert | Abl. 2021, S. 1573, S. 2185 |
+| 23.08.2021 | 01.01.2022 | Art. 31 Abs. 2 | geändert | Abl. 2021, S. 1573, S. 2185 |
+| 30.05.2022 | 01.10.2022 | Art. 19 | totalrevidiert | Abl. 2022, S. 1011, S. 1683 |
+| 01.12.2025 | 01.08.2026 | Art. 29<sup>ter</sup> Abs. 1 | geändert | Abl. 5.12.2025, S. 12, Abl. 20.3.2026, S. 11 |
+| 01.12.2025 | 01.08.2026 | Art. 29<sup>ter</sup> Abs. 2 | geändert | Abl. 5.12.2025, S. 12, Abl. 20.3.2026, S. 11 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.05.1998 | 01.01.1999 | Erstfassung | Abl. 1998, S. 1851 |
+| Art. 1 Abs. 2 | 10.12.2012 | 01.06.2013 | geändert | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 2 Abs. 3 | 10.12.2012 | 01.06.2013 | geändert | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 4 | 10.12.2012 | 01.06.2013 | Titel geändert | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 6a | 02.07.2012 | 01.01.2014 | eingefügt | Abl. 2012, S. 953, 2013, S. 1800 |
+| Art. 6<sup>bis</sup> | 10.12.2012 | 01.06.2013 | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 6<sup>ter</sup> | 10.12.2012 | 01.06.2013 | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 19 | 30.05.2022 | 01.10.2022 | totalrevidiert | Abl. 2022, S. 1011, S. 1683 |
+| Art. 20<sup>bis</sup> | 10.12.2012 | 01.06.2013 | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 27 Abs. 2 | 10.12.2012 | 01.06.2013 | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 28 | 10.12.2012 | 01.06.2013 | totalrevidiert | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 29 | 10.12.2012 | 01.06.2013 | totalrevidiert | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 29 Abs. 2 | 23.08.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 1573, S. 2185 |
+| Art. 29<sup>bis</sup> | 10.12.2012 | 01.06.2013 | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 29<sup>ter</sup> | 10.12.2012 | 01.06.2013 | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 29<sup>ter</sup> Abs. 1 | 23.08.2021 | 01.01.2022 | geändert | Abl. 2021, S. 1573, S. 2185 |
+| Art. 29<sup>ter</sup> Abs. 1 | 01.12.2025 | 01.08.2026 | geändert | Abl. 5.12.2025, S. 12, Abl. 20.3.2026, S. 11 |
+| Art. 29<sup>ter</sup> Abs. 2 | 23.08.2021 | 01.01.2022 | geändert | Abl. 2021, S. 1573, S. 2185 |
+| Art. 29<sup>ter</sup> Abs. 2 | 01.12.2025 | 01.08.2026 | geändert | Abl. 5.12.2025, S. 12, Abl. 20.3.2026, S. 11 |
+| Art. 29<sup>quater</sup> | 10.12.2012 | 01.06.2013 | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 29<sup>quater</sup> Abs. 4 | 23.08.2021 | 01.01.2022 | geändert | Abl. 2021, S. 1573, S. 2185 |
+| Art. 30 | 23.08.2021 | 01.01.2022 | totalrevidiert | Abl. 2021, S. 1573, S. 2185 |
+| Art. 31 | 10.12.2012 | 01.06.2013 | totalrevidiert | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 31 Abs. 2 | 23.08.2021 | 01.01.2022 | geändert | Abl. 2021, S. 1573, S. 2185 |
+| Art. 31<sup>bis</sup> | 04.06.2007 | 01.01.2008 | eingefügt | Abl. 2007, S. 817, S. 1800 |
+| Art. 31<sup>bis</sup> | 10.12.2012 | 01.06.2013 | aufgehoben | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 32 Abs. 3… | 10.12.2012 | 01.06.2013 | aufgehoben | Abl. 2012, S. 1869, 2013, S. 724 |
+| Art. 33 Abs. 2 | 16.08.2004 | 01.01.2005 | geändert | Abl. 2004, S. 1199, S. 1880 |
+| Art. 36 Abs. 1 | 03.07.2006 | 01.01.2007 | geändert | Abl. 2006, S. 913, S. 1545 |
+| Art. T1 | 10.12.2012 | 01.06.2013 | eingefügt | Abl. 2012, S. 1869, 2013, S. 724 |
+
+[^1]: In Kraft getreten am 1. Januar 1999 (Amtsblatt 1998, S. 1850).
+[^2]: Amtsblatt 1998, S. 1851.
