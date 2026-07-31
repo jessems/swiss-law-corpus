@@ -3,206 +3,167 @@ jurisdiction: "ZH"
 number: "413.326"
 title: "Berufsmaturitätsreglement"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219797/de"
+version: "2026-08-01"
+source: "https://zh.odat.ch/cc/413.326-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22975"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
 Berufsmaturitätsreglement (BMR)
 
-413.326
+(vom 8. September 2014)[^1][^2]
 
-Berufsmaturitätsreglement (BMR)
-(vom 8. September 2014)1, 2
 Der Bildungsrat,
-gestützt auf § 3 lit. d EG BBG3,
+
+gestützt auf § 3 lit. d EG BBG[^3],
+
 beschliesst:
 
-A. Allgemeines
-§ 1. 1 Dieses Reglement regelt den Berufsmaturitätsunterricht und Geltungsbereich
-die Abschlussprüfungen der Berufsmaturität von eidgenössisch anerkannten Bildungsgängen zum Erwerb der Berufsmaturität im Kanton
-Zürich.8
-2 Es gilt für alle kantonalen und nichtkantonalen Anbieter von Bildungsgängen gemäss Abs. 1 (Anbieter). Für die kantonalen Handelsund Informatikmittelschulen gilt dieses Reglement, soweit nicht besondere Vorschriften bestehen.
-§ 2. 1 Die Schulleitung entscheidet auf Gesuch hin über Massnah- Nachteilsmen, die dem Ausgleich behinderungsbedingter Erschwernisse dienen. ausgleichsSie gestattet besondere Hilfsmittel oder ordnet besondere Rahmen- massnahmen
-bedingungen an, damit die Leistungsfähigkeit der Kandidatin oder des
-Kandidaten angemessen beurteilt werden kann.
-2 Sie bezeichnet die erforderlichen Gesuchsunterlagen.
-3 Sie kann ein Gutachten einer vom Mittelschul- und Berufsbildungsamt (Amt) gemäss § 7 Abs. 3 des Reglements über die Qualifikationsverfahren der beruflichen Grundbildung vom 20. Dezember 2013 (RQV
-BBG)4 anerkannten Fachstelle verlangen.
-§ 3. 1 Der Anbieter kann auf Gesuch hin und gegen eine Umtriebs- Duplikate von
-entschädigung ein Duplikat des Notenausweises oder des Berufsmatu- Notenausweis
-Berufsritätszeugnisses erstellen. Werden die Prüfungsergebnisse der Berufs- und
-maturitätsmaturitätsprüfung gemäss § 30 Abs. 2 von einer Prüfungskommission zeugnis
-eröffnet, so ist diese zuständig.
-2 Das Duplikat enthält den Vermerk «Duplikat» und das Ausstelldatum.
-3 Zulässig ist die Aktualisierung des Namens, des Geschlechts, des
-Bürgerorts sowie der Nationalität, sofern ein amtlicher Nachweis vorliegt.
+# A. Allgemeines
 
-1. 7. 22 - 117
+###### § 1 Geltungsbereich
 
-1
+<sup>1</sup> Dieses Reglement regelt den Berufsmaturitätsunterricht und die Abschlussprüfungen der Berufsmaturität von eidgenössisch anerkannten Bildungsgängen zum Erwerb der Berufsmaturität im Kanton Zürich.[^4]
 
-413.326
+<sup>2</sup> Es gilt für alle kantonalen und nichtkantonalen Anbieter von Bildungsgängen gemäss Abs. 1 (Anbieter). Für die kantonalen Handels- und Informatikmittelschulen gilt dieses Reglement, soweit nicht besondere Vorschriften bestehen.
 
-Berufsmaturitätsreglement (BMR)
+###### § 2 Nachteils-ausgleichsmassnahmen
 
-4 Die Aufbewahrung der notwendigen Unterlagen obliegt der für
-die Ausstellung der Duplikate zuständigen Stelle.
+<sup>1</sup> Die Schulleitung entscheidet auf Gesuch hin über Massnahmen, die dem Ausgleich behinderungsbedingter Erschwernisse dienen. Sie gestattet besondere Hilfsmittel oder ordnet besondere Rahmenbedingungen an, damit die Leistungsfähigkeit der Kandidatin oder des Kandidaten angemessen beurteilt werden kann.
 
-§§ 4–19.9
+<sup>2</sup> Sie bezeichnet die erforderlichen Gesuchsunterlagen.
 
-D. Berufsmaturitätsunterricht
-Gruppenarbeiten
+<sup>3</sup> Sie kann ein Gutachten einer vom Mittelschul- und Berufsbildungsamt (Amt) gemäss § 7 Abs. 3 des Reglements über die Qualifikationsverfahren der beruflichen Grundbildung vom 20. Dezember 2013 (RQV BBG)[^5] anerkannten Fachstelle verlangen.
 
-§ 20. Bei Gruppenarbeiten kann der gemeinschaftliche Teil der
-Leistung mit einer einheitlichen Note bewertet werden.
+###### § 3 Duplikate von Notenausweis und Berufsmaturitätszeugnis
 
-Projektwochen
+<sup>1</sup> Der Anbieter kann auf Gesuch hin und gegen eine Umtriebsentschädigung ein Duplikat des Notenausweises oder des Berufsmaturitätszeugnisses erstellen. Werden die Prüfungsergebnisse der Berufsmaturitätsprüfung gemäss § 30 Abs. 2 von einer Prüfungskommission eröffnet, so ist diese zuständig.
 
-§ 21. Die Anbieter führen im Bildungsgang während der beruflichen Grundbildung (BM 1) mindestens eine Projektwoche zur Förderung des interdisziplinären Arbeitens oder der Fremdsprachenkompetenzen durch. Diese gilt als schulische Präsenzzeit im Sinne von Art. 5
-Abs. 3 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)5.
+<sup>2</sup> Das Duplikat enthält den Vermerk «Duplikat» und das Ausstelldatum.
 
-Unregelmässigkeiten
+<sup>3</sup> Zulässig ist die Aktualisierung des Namens, des Geschlechts, des Bürgerorts sowie der Nationalität, sofern ein amtlicher Nachweis vorliegt.
 
-§ 22. 1 Wird eine Arbeit nicht fristgemäss abgegeben oder nicht
-selbstständig und entsprechend den Rahmenbedingungen verfasst oder
-erfolgt die Präsentation nicht termingemäss, entscheidet die zuständige Lehrperson nach Anhörung der oder des Lernenden über einen
-angemessenen Notenabzug oder über die Wiederholung der Arbeit
-unter angemessenem Notenabzug.
-2 Verwendet eine Lernende oder ein Lernender bei einer Prüfung
-unerlaubte Hilfsmittel oder versucht, solche zu verwenden, oder kommuniziert während einer Prüfung unerlaubterweise mit Dritten, entscheidet die zuständige Lehrperson über die Wegweisung von der Prüfung und einen angemessenen Notenabzug.
+<sup>4</sup> Die Aufbewahrung der notwendigen Unterlagen obliegt der für die Ausstellung der Duplikate zuständigen Stelle.
 
-E. Berufsmaturitätsprüfung
-Abschlussprüfungen
-a. Allgemeines
+§§ 4–19.[^6]
 
-§ 23. 1 Die Schulleitung ist für die Organisation, die Durchführung und die Administration verantwortlich. Sie bestimmt die Prüfungsleitung.
-2 Die Prüfungsleitung bestimmt Fachexpertinnen und Fachexperten. Diese überwachen die Prüfung und wirken bei der Notengebung
-mit. Sie erstellen zuhanden der Prüfungsleitung ein Protokoll.
-3 Die Prüfungen sind nicht öffentlich.
+# D. Berufsmaturitätsunterricht
 
-2
+###### § 20 Gruppenarbeiten
 
-Berufsmaturitätsreglement (BMR)
+Bei Gruppenarbeiten kann der gemeinschaftliche Teil der Leistung mit einer einheitlichen Note bewertet werden.
 
-413.326
+###### § 21[^7] Projektwochen
 
-§ 24. 1 Der Prüfungsstoff orientiert sich am Rahmenlehrplan des b. Prüfungsstoff
-und PrüfungsBundes für die Berufsmaturität und am kantonalen Lehrplan.
-fächer
-2 Die Anbieter melden der kantonalen Berufsmaturitätskommission,
-welche Fächer vorzeitig abgeschlossen werden (Art. 22 Abs. 2 BMV).
-§ 25. Die kantonale Berufsmaturitätskommission entscheidet über Dispensation
-von AbschlussDispensationsgesuche gemäss Art. 15 Abs. 2 BMV.
-prüfungen
+Die Anbieter führen im Bildungsgang während der beruflichen Grundbildung (BM 1) mindestens eine Projektwoche zur Förderung des interdisziplinären Arbeitens oder der Fremdsprachenkompetenzen durch. Diese gilt als Schulunterricht im Sinne von Art. 5 Abs. 3 der Verordnung vom 13. Juni 2025 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV[^8]).
 
-1
+###### § 22 Unregelmässigkeiten
 
-§ 26.
-Wer Prüfungen aus wichtigen Gründen nicht antreten oder Absenzen und
-zu Ende führen kann, hat die Schulleitung umgehend zu informieren. Unregelmässigkeiten
-2 Der Verhinderungsgrund ist zu belegen. Werden medizinische
-a. Absenz aus
-Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen.
-wichtigen
-3 Die Schulleitung ordnet eine Nachprüfung innert angemessener Gründen
-Frist an.
-4 Gründe, die vor oder während der Prüfung bereits erkennbar
-waren, können nicht nachträglich geltend gemacht werden.
-§ 27. 1 Bleibt eine Kandidatin oder ein Kandidat ohne wichtigen b. Absenz
-Verhinderungsgrund einer Prüfung fern, so gilt die ganze Berufsmatu- ohne wichtigen
-Grund
-ritätsprüfung als nicht bestanden.
-2 Erscheint eine Kandidatin oder ein Kandidat nach Beginn der
-Prüfung, kann die mit der Prüfungsaufsicht betraute Person sie oder
-ihn zur Prüfung zulassen, wenn die übrigen Teilnehmenden dadurch
-nicht gestört werden.
-3 Stört eine Kandidatin oder ein Kandidat trotz Ermahnung durch
-die mit der Prüfungsaufsicht betraute Person andere Teilnehmende,
-kann sie oder er von der Prüfung ausgeschlossen werden. Die bis zum
-Ausschluss erstellte Arbeit wird bewertet.
-§ 28.6 1 Wird die interdisziplinäre Projektarbeit nicht fristgemäss c. Unregelabgegeben oder nicht selbstständig und entsprechend den Rahmen- mässigkeiten
-Plagiat
-bedingungen verfasst oder erfolgt die Präsentation nicht termingemäss, und
-bei der interentscheidet nach Anhörung der Kandidatin oder des Kandidaten
-disziplinären
-a. die zuständige Lehrperson über einen angemessenen Notenabzug, Projektarbeit
-b. die Schulleitung über das Nichtbestehen der Berufsmaturitätsprüfung.
-2 Plagiate führen zum Nichtbestehen der Berufsmaturitätsprüfung
-gemäss Abs. 1 lit. b.
+<sup>1</sup> Wird eine Arbeit nicht fristgemäss abgegeben oder nicht selbstständig und entsprechend den Rahmenbedingungen verfasst oder erfolgt die Präsentation nicht termingemäss, entscheidet die zuständige Lehrperson nach Anhörung der oder des Lernenden über einen angemessenen Notenabzug oder über die Wiederholung der Arbeit unter angemessenem Notenabzug.
 
-1. 7. 22 - 117
+<sup>2</sup> Verwendet eine Lernende oder ein Lernender bei einer Prüfung unerlaubte Hilfsmittel oder versucht, solche zu verwenden, oder kommuniziert während einer Prüfung unerlaubterweise mit Dritten, entscheidet die zuständige Lehrperson über die Wegweisung von der Prüfung und einen angemessenen Notenabzug.
 
-3
+# E. Berufsmaturitätsprüfung
 
-413.326
+###### § 23 Abschlussprüfungen – a. Allgemeines
 
-Berufsmaturitätsreglement (BMR)
+<sup>1</sup> Die Schulleitung ist für die Organisation, die Durchführung und die Administration verantwortlich. Sie bestimmt die Prüfungsleitung.
 
-d. Andere
-Unregelmässigkeiten
+<sup>2</sup> Die Prüfungsleitung bestimmt Fachexpertinnen und Fachexperten. Diese überwachen die Prüfung und wirken bei der Notengebung mit. Sie erstellen zuhanden der Prüfungsleitung ein Protokoll.
 
-§ 29. Die Schulleitung erklärt die Berufsmaturitätsprüfung als nicht
-bestanden, wenn eine Kandidatin oder ein Kandidat unerlaubte Hilfsmittel verwendet oder zu verwenden versucht, während einer Prüfung
-unerlaubterweise mit Dritten kommuniziert oder die Zulassung mit
-unrichtigen oder unvollständigen Angaben erwirkt hat.
+<sup>3</sup> Die Prüfungen sind nicht öffentlich.
 
-Entscheid
+###### § 24 Abschlussprüfungen – b. Prüfungsstoff und Prüfungsfächer
 
-§ 30. 1 Die kantonale Berufsmaturitätskommission erwahrt die
-Prüfungsergebnisse. Die Schulleitung eröffnet den Entscheid.
-2 Zählen die Prüfungsergebnisse sowohl für das EFZ als auch für
-die Berufsmaturität während der beruflichen Grundbildung (BM 1),
-so kann die kantonale Berufsmaturitätskommission die für das EFZ
-zuständige Prüfungskommission ermächtigen, diese zu erwahren und
-zu eröffnen.
-3 Die kantonale Berufsmaturitätskommission oder die zuständige
-Prüfungskommission kann bei ihren Entscheiden über das Bestehen
-der Berufsmaturität besonderen Umständen angemessen Rechnung
-tragen.
+<sup>1</sup> Der Prüfungsstoff orientiert sich am Rahmenlehrplan des Bundes für die Berufsmaturität und am kantonalen Lehrplan.
 
-Wiederholung
+<sup>2</sup> Die Anbieter melden der kantonalen Berufsmaturitätskommission, welche Fächer vorzeitig abgeschlossen werden (Art. 21 Abs. 2 BMV).[^7]
 
-§ 31. Die Berufsmaturitätsprüfung kann frühestens am nächsten
-ordentlichen Prüfungstermin, spätestens nach drei Jahren wiederholt
-werden.
+###### § 24a[^9] c. Fremdsprachendiplome
 
-F. Rechtsmittel
-§ 32. Der Einsprache unterstehen
-a.8 Entscheide der Schulleitung über Promotion, Ausschluss und Wegweisung,
-b. Entscheide der kantonalen Berufsmaturitätskommission über Prüfungsergebnisse der Abschlussprüfungen.
+<sup>1</sup> Die Kantonale Berufsmaturitätskommission bezeichnet die Fremdsprachendiplomprüfungen, die zum Ersatz der Abschlussprüfungen führen, und macht Vorgaben für die Umrechnung von deren Ergebnissen in Prüfungsnoten (Art. 22 Abs. 2 und 3 BMV).
 
-G. Schlussbestimmung
-Übergangsbestimmung
+<sup>2</sup> Sie richtet sich dabei nach den Empfehlungen der Schweizerischen Berufsbildungsämter-Konferenz (SBBK).
 
-§ 33. 1 Kandidatinnen und Kandidaten, welche die Aufnahmeprüfung 2014 bestanden haben, werden zum Berufsmaturitätsunterricht des Kalenderjahrs 2015 zugelassen.
+<sup>3</sup> Diplome, die zu Beginn des Berufsmaturitätsunterrichts anrechenbar waren, ersetzen die Abschlussprüfungen, auch wenn sie die Anrechenbarkeit im Verlauf des Unterrichts verlieren.
 
-4
+###### § 25 Dispensation von Abschlussprüfungen
 
-Berufsmaturitätsreglement (BMR)
+Die kantonale Berufsmaturitätskommission entscheidet über Dispensationsgesuche gemäss Art. 15 Abs. 2 BMV.
 
-413.326
+###### § 26 Absenzen und Unregelmässigkeiten – a. Absenz aus wichtigen Gründen
 
-2 Für Kandidatinnen und Kandidaten, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige
-Recht.
+<sup>1</sup> Wer Prüfungen aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Schulleitung umgehend zu informieren.
 
-1
+<sup>2</sup> Der Verhinderungsgrund ist zu belegen. Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen.
 
-OS 69, 461; Begründung siehe ABl 2014-09-19.
-Inkrafttreten: 1. Januar 2015.
-3 LS 413.31.
-4 LS 413.325.
-5 SR 412.103.1.
-6 Fassung gemäss Beschluss des Bildungsrates vom 12. März 2018 (OS 73, 172;
-ABl 2018-03-23). In Kraft seit 1. August 2018.
-7 Obsolet.
-8 Fassung gemäss Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 284;
-ABl 2022-03-25). In Kraft seit 1. August 2022.
-9 Aufgehoben durch Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 284;
-ABl 2022-03-25). In Kraft seit 1. August 2022.
-2
+<sup>3</sup> Die Schulleitung ordnet eine Nachprüfung innert angemessener Frist an.
 
-1. 7. 22 - 117
+<sup>4</sup> Gründe, die vor oder während der Prüfung bereits erkennbar waren, können nicht nachträglich geltend gemacht werden.
 
-5
+###### § 27 b. Absenz ohne wichtigen Grund
+
+<sup>1</sup> Bleibt eine Kandidatin oder ein Kandidat ohne wichtigen Verhinderungsgrund einer Prüfung fern, so gilt die ganze Berufsmaturitätsprüfung als nicht bestanden.
+
+<sup>2</sup> Erscheint eine Kandidatin oder ein Kandidat nach Beginn der Prüfung, kann die mit der Prüfungsaufsicht betraute Person sie oder ihn zur Prüfung zulassen, wenn die übrigen Teilnehmenden dadurch nicht gestört werden.
+
+<sup>3</sup> Stört eine Kandidatin oder ein Kandidat trotz Ermahnung durch die mit der Prüfungsaufsicht betraute Person andere Teilnehmende, kann sie oder er von der Prüfung ausgeschlossen werden. Die bis zum Ausschluss erstellte Arbeit wird bewertet.
+
+###### § 28[^10] c. Unregelmässigkeiten und Plagiat bei der interdisziplinären Projektarbeit
+
+<sup>1</sup> Wird die interdisziplinäre Projektarbeit nicht fristgemäss abgegeben oder nicht selbstständig und entsprechend den Rahmenbedingungen verfasst oder erfolgt die Präsentation nicht termingemäss, entscheidet nach Anhörung der Kandidatin oder des Kandidaten
+
+- a. die zuständige Lehrperson über einen angemessenen Notenabzug,
+- b. die Schulleitung über das Nichtbestehen der Berufsmaturitätsprüfung.
+
+<sup>2</sup> Plagiate führen zum Nichtbestehen der Berufsmaturitätsprüfung gemäss Abs. 1 lit. b.
+
+###### § 29 d. Andere Unregelmässigkeiten
+
+Die Schulleitung erklärt die Berufsmaturitätsprüfung als nicht bestanden, wenn eine Kandidatin oder ein Kandidat unerlaubte Hilfsmittel verwendet oder zu verwenden versucht, während einer Prüfung unerlaubterweise mit Dritten kommuniziert oder die Zulassung mit unrichtigen oder unvollständigen Angaben erwirkt hat.
+
+###### § 30[^7] Entscheid
+
+<sup>1</sup> Die kantonale Berufsmaturitätskommission erwahrt die Prüfungsergebnisse. Die Schulleitung eröffnet den Entscheid.
+
+<sup>2</sup> Die kantonale Berufsmaturitätskommission kann bei ihren Entscheiden über das Bestehen der Berufsmaturität besonderen Umständen angemessen Rechnung tragen.
+
+###### § 31 Wiederholung
+
+Die Berufsmaturitätsprüfung kann frühestens am nächsten ordentlichen Prüfungstermin, spätestens nach drei Jahren wiederholt werden.
+
+# F. Rechtsmittel
+
+###### § 32
+
+Der Einsprache unterstehen
+
+- a. [^4] Entscheide der Schulleitung über Promotion, Ausschluss und Wegweisung,
+- b. Entscheide der kantonalen Berufsmaturitätskommission über Prüfungsergebnisse der Abschlussprüfungen.
+
+# G. Schlussbestimmung
+
+###### § 33 Übergangsbestimmung
+
+<sup>1</sup> Kandidatinnen und Kandidaten, welche die Aufnahmeprüfung 2014 bestanden haben, werden zum Berufsmaturitätsunterricht des Kalenderjahrs 2015 zugelassen.
+
+<sup>2</sup> Für Kandidatinnen und Kandidaten, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige Recht.
+
+# Übergangsbestimmung zur Änderung vom 2. März 2026
+
+(OS 81, 277)
+
+Für Kandidatinnen und Kandidaten gemäss Art. 31 Abs. 1–3 der Verordnung des SBFI vom 16. August 2021 über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) gilt § 30 Abs. 2 in der Fassung vom 8. September 2014.
+
+[^1]: OS 69, 461; Begründung siehe ABl 2014-09-19.
+[^2]: Inkrafttreten: 1. Januar 2015.
+[^3]: LS 413.31.
+[^4]: Fassung gemäss Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 284; ABl 2022-03-25). In Kraft seit 1. August 2022.
+[^5]: LS 413.325.
+[^6]: Aufgehoben durch Beschluss des Bildungsrates vom 14. März 2022 (OS 77, 284; ABl 2022-03-25). In Kraft seit 1. August 2022.
+[^7]: Fassung gemäss RRB vom 2. März 2026 (OS 81, 277; ABl 2026-03-13). In Kraft seit 1. August 2026.
+[^8]: SR 412.103.1.
+[^9]: Eingefügt durch RRB vom 2. März 2026 (OS 81, 277; ABl 2026-03-13). In Kraft seit 1. August 2026.
+[^10]: Fassung gemäss Beschluss des Bildungsrates vom 12. März 2018 (OS 73, 172; ABl 2018-03-23). In Kraft seit 1. August 2018.
+[^11]: Obsolet.
