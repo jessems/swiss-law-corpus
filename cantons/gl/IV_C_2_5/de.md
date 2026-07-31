@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV C/2/5"
 title: "Berufsauftrag für die Lehrpersonen ab der Sekundarstufe II und des Brückenangebotes"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20C/2/5/versions/1342/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20C/2/5/versions/2638/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7630"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV C/2/5
 
 Berufsauftrag für die Lehrpersonen ab der Sekundarstufe II und des Brückenangebotes
 
-Vom 04.06.2013 (Stand 01.08.2013)
+Vom 04.06.2013 (Stand 01.08.2026)
 
 Das Departement,
 
@@ -23,7 +23,7 @@ legt fest:
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Der Berufsauftrag umschreibt die Tätigkeitsbereiche für Lehrpersonen der kantonalen Schulen der Sekundarstufe II, der Tertiärstufe, sowie alle Bildungsgänge des schulischen Zusatzangebots und der Kantonsschule.
+<sup>1</sup> Der Berufsauftrag umschreibt die Tätigkeitsbereiche für Lehrpersonen der kantonalen Schulen der Sekundarstufe II, der Tertiärstufe sowie aller Bildungsgänge der Brücken- und Integrationsangebote, der Unterstufe und des ersten Teils der Mittelstufe des Gymnasiums sowie der Sportschule. \*
 
 ###### Art. 2 Zweck
 
@@ -35,7 +35,7 @@ legt fest:
 
 ###### Art. 3 Auftrag
 
-<sup>1</sup> Der Berufsauftrag basiert auf den im Bildungsgesetz aufgeführten Bildungszielen, Rechten und Pflichten der Lehrpersonen, der Weiterbildung und der Gesamtarbeitszeit.
+<sup>1</sup> Der Berufsauftrag basiert auf den im Bildungsgesetz aufgeführten Bildungszielen, Rechten und Pflichten der Lehrpersonen, der Weiterbildung und der Jahresarbeitszeit. \*
 
 <sup>2</sup> Bei der Erfüllung des Berufsauftrages sind alle Lehrpersonen verpflichtet:
 
@@ -51,15 +51,21 @@ legt fest:
 - b. allgemeine ausserunterrichtliche Tätigkeiten,
 - c. spezifische ausserunterrichtliche Tätigkeiten.
 
-###### Art. 5 Gesamtarbeitszeit
+###### Art. 5 Jahresarbeitszeit \*
 
 <sup>1</sup> Die Jahresarbeitszeit der Lehrpersonen richtet sich nach den personalrechtlichen Vorgaben der Anstellungsinstanz.
 
 <sup>2</sup> Für das Arbeitsfeld gemäss Artikel 4 Absatz 1 Buchstabe a stehen rund 88 Prozent und für das Arbeitsfeld gemäss Artikel 4 Absatz 1 Buchstabe b rund 12 Prozent der Arbeitszeit zur Verfügung.
 
-<sup>3</sup> Zeitlich definierte Verschiebungen der Arbeitszeiten zwischen den Arbeitsfeldern für einzelne Lehrpersonen bleiben vorbehalten.
+<sup>3</sup> Zeitlich definierte Verschiebungen der Arbeitszeiten zwischen den Arbeitsfeldern für einzelne Lehrpersonen können von der Schulleitung bewilligt oder angeordnet werden. \*
 
 <sup>4</sup> Für spezifische ausserunterrichtliche Tätigkeiten gemäss Artikel 4 Absatz 1 Buchstabe c ist eine angemessene zeitliche Entlastung zu gewähren.
+
+<sup>5</sup> Lehrpersonen können von der Schulleitung ausserhalb der Unterrichtszeit zu zusätzlicher Präsenzzeit verpflichtet werden. Zeitgefässe in den Schulferien sind rechtzeitig anzukündigen. \*
+
+###### Art. 5a \* Unterrichtszeit
+
+<sup>1</sup> Für die Unterrichtszeit gilt Artikel 11 der Bildungsangebotsverordnung[^2].
 
 ###### Art. 6 Inkrafttreten
 
@@ -72,11 +78,24 @@ SBE 2013 28
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 04.06.2013 | 01.08.2013 | Erlass | Erstfassung | SBE 2013 28 |
+| 05.03.2026 | 01.08.2026 | Art. 1 Abs. 1 | geändert | SBE 2026 16 |
+| 05.03.2026 | 01.08.2026 | Art. 3 Abs. 1 | geändert | SBE 2026 16 |
+| 05.03.2026 | 01.08.2026 | Art. 5 | Sachüberschrift geänd. | SBE 2026 16 |
+| 05.03.2026 | 01.08.2026 | Art. 5 Abs. 3 | geändert | SBE 2026 16 |
+| 05.03.2026 | 01.08.2026 | Art. 5 Abs. 5 | eingefügt | SBE 2026 16 |
+| 05.03.2026 | 01.08.2026 | Art. 5a | eingefügt | SBE 2026 16 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.06.2013 | 01.08.2013 | Erstfassung | SBE 2013 28 |
+| Art. 1 Abs. 1 | 05.03.2026 | 01.08.2026 | geändert | SBE 2026 16 |
+| Art. 3 Abs. 1 | 05.03.2026 | 01.08.2026 | geändert | SBE 2026 16 |
+| Art. 5 | 05.03.2026 | 01.08.2026 | Sachüberschrift geänd. | SBE 2026 16 |
+| Art. 5 Abs. 3 | 05.03.2026 | 01.08.2026 | geändert | SBE 2026 16 |
+| Art. 5 Abs. 5 | 05.03.2026 | 01.08.2026 | eingefügt | SBE 2026 16 |
+| Art. 5a | 05.03.2026 | 01.08.2026 | eingefügt | SBE 2026 16 |
 
 [^1]: GS IV B/1/3
+[^2]: GS IV B/1/5
