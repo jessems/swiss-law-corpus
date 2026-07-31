@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260601-it-xml-1.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260801/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260801-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sulle agevolazioni doganali per le merci in base allo scopo
 
 (Ordinanza sulle agevolazioni doganali, OADo)
 
-del 4 aprile 2007 (Stato 1° giugno 2026)
+del 4 aprile 2007 (Stato 1° agosto 2026)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -374,14 +374,14 @@ Allegato 1
 | 1003. 90 49 | Orzo | per la fabbricazione di estratti di malto per alimenti | 1.85 |
 | 1004. 10 00 | *Avena Strigosa* Schreb. | per la concimazione verde | —.10 |
 | 1005. 90 29 | Granoturco | per la fabbricazione di pop-corn per l’alimentazione umana | —.50 |
-| 1007. 90 29 | Sorgo a grani | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 3.00 |
+| 1007. 90 29 | Sorgo a grani | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 2.— |
 | 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, senza residui per il foraggiamento | —.60 |
 | 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 29 29 | Miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 30 20 | Scagliola | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 40 29 | Fonio *(Digitaria spp.)* | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
 | 1008. 50 29 | Quinoa *(Chenopodium quinoa)* | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
-| 1008. 60 39 | Triticale | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 6.00 |
+| 1008. 60 39 | Triticale | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.— |
 | 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
 | 1101. 00 43 | Farina di spelta | per la fabbricazione industriale di amido, glutine e glucosio | —.75 |
 | 1101. 00 48 | Farina di frumento | per la fabbricazione industriale di amido, glutine e glucosio | —.75 |
@@ -594,9 +594,9 @@ La merce fornita è stata importata a un’aliquota di dazio ridotta. Essa può 
 
 Per la merce fornita il dazio d’importazione è stato restituito nell’ambito degli articoli 13–18 dell’ordinanza del 4 aprile 2007 sulle agevolazioni doganali. Tale merce può essere impiegata solo per l’alimentazione di animali diversi da quelli da reddito nell’agricoltura. Un’eventuale modifica dello scopo d’impiego deve essere previamente notificata alla Direzione generale delle dogane e i tributi d’entrata devono essere pagati a posteriori (art. 14 e 26 LD).
 
-Per animali da reddito nell’agricoltura s’intendono gli animali delle specie equina, bovina, ovina, caprina e suina nonché i conigli e il pollame domestico.
+Per animali da reddito nell’agricoltura s’intendono gli animali delle specie equina,
 
-[^1]: RU 2007 1633 RS 631.0
+[^1]: RS 631.0
 [^2]: RS 631.01
 [^3]: RS 632.10
 [^4]: Nuovo testo giusta l’all. 7 n. 2 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
