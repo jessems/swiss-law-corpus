@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "400.01.1"
 title: "RÈGLEMENT d'application de la loi scolaire du 12 juin 1984"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/261090/fr"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20211"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2019 jusqu'au 31.07.2026 (Actuelle)
-Document généré le : 07.07.2026
+Entrée en vigueur dès le 01.08.2026 (Actuelle)
+Document généré le : 01.08.2026
 
 RÈGLEMENT
 d'application de la loi scolaire du 12 juin 1984
@@ -1396,17 +1396,39 @@ Art. 114
 
 Art. 115
 
-Maîtres remplaçants 6
+Maîtres remplaçants 6, 10
 
-1 Les titres requis pour les maîtres remplaçants sont, en principe, les mêmes que ceux qui sont exigés
+1 Les maîtres remplaçants au sens de l'article 88 de la loi doivent en principe disposer des mêmes titres
 
-pour être titulaire du poste. Leur statut horaire et les conditions de rémunération sont alors ceux
-correspondant à leur titre d'enseignement.
+que le titulaire du poste.
 
-2 Si le service doit engager un maître remplaçant non pourvu des titres requis, les conditions relatives à
+2 Pour les remplacements visés à l'article 88, alinéa 3, de la loi qui sont effectués par des personnes
 
-son statut horaire et à sa rémunération sont les mêmes que les conditions initiales prévues pour la
-fonction correspondante de maître auxiliaire, au sens de l'article 117a du présent règlement.
+titulaires d'un titre pédagogique ou en formation pour l'obtenir, les conditions de rémunération sont
+fixées à l'annexe 1.
+
+3 En l'absence de tout titre d'enseignement, les rapports de travail d'un maître qui remplace un maître
+
+titulaire sont régis par l'article 115a.
+
+Art. 115a
+
+Maîtres auxiliaires 10
+
+1 Les maîtres auxiliaires sont ceux qui ne disposent d'aucun titre d'enseignement, qu'ils soient ou non
+
+au bénéfice d'une formation de base et qui ne suivent pas une formation pour obtenir le titre
+d'enseignement requis.
+
+2 Les conditions de rémunération des maîtres auxiliaires effectuant des remplacements visés à l'article
+
+88, alinéa 3, de la loi sont fixées à l'annexe 1. Pour le secteur de la scolarité obligatoire, l'annexe 1 régit
+également les conditions de rémunération des maîtres auxiliaires effectuant des remplacements visés
+à l'article 88, alinéa 2, de la loi.
+
+3 Le contrat de durée déterminée des maîtres auxiliaires n'est renouvelé que si le poste ne peut pas être
+
+occupé par un maître porteur des titres requis. Le contrat ne peut pas être renouvelé plus de deux fois.
 
 Art. 116
 
@@ -1421,6 +1443,18 @@ Art. 117a
 ... 9
 
 1 Cet article n'est jamais entré en vigueur.
+
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+9
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+6
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+10 Modifié par le règlement du 01.07.2026 entré en vigueur le 01.08.2026
+8
+1
+
+20
 
 Art. 117b
 
@@ -1443,19 +1477,6 @@ Maître détaché 6
 1 En cas de détachement partiel au sens de l'article 83, alinéa 1 de la loi [A] , les directeurs concernés se
 
 concertent pour la répartition et l'horaire d'enseignement afin de limiter les déplacements nécessaires.
-
-8
-1
-9
-6
-
-Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
-Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
-
-20
-
 2 Toutefois, si des déplacements ont lieu dans une même demi-journée, le maître bénéficie des
 
 indemnités prévues par le département pour le maître itinérant.
@@ -1493,6 +1514,12 @@ b) Indemnités
 
 1 Le maître itinérant est indemnisé selon les instructions du département.
 
+6
+
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+
+21
+
 Section II
 Art. 121
 
@@ -1522,13 +1549,6 @@ remplacement sont rémunérées, selon des modalités et un tarif fixés par le 
 4 Le maître présente au directeur une demande de congé dès que les dates de la formation continue à
 
 laquelle il s'inscrit sont connues.
-1
-6
-
-Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
-Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
-
-21
 
 5 Le solde de formation continue individuelle obligatoire est pris sur le travail librement géré.
 
@@ -1559,6 +1579,19 @@ Formation organisée par le département 6
 
 d'enseignement, par exemple) peuvent être organisées par le département en partie sur temps
 d'enseignement.
+
+1
+6
+8
+9
+
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+22
+
 2 Dans ce cas, l'accueil des élèves dont les parents en font la demande est assuré par chaque
 
 établissement.
@@ -1596,16 +1629,6 @@ un rapport circonstancié à l'intention du directeur.
 
 2 Les rapports d'accident sont conservés dans les archives des établissements.
 
-6
-8
-9
-
-Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
-Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-
-22
-
 Art. 126
 
 Attitude des maîtres
@@ -1638,6 +1661,12 @@ Leçons privées
 
 1 Les enseignants ne sont pas autorisés à donner des leçons privées à leurs propres élèves.
 
+9
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+23
+
 Art. 131
 
 Travaux scolaires
@@ -1668,16 +1697,6 @@ Art. 134
 
 1 ...
 
-1
-8
-9
-
-Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
-Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-
-23
-
 Section III
 
 Droits des membres du corps enseignant
@@ -1704,6 +1723,18 @@ Art. 137
 3 ...
 4 ...
 
+1
+8
+9
+6
+
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+
+24
+
 Art. 137a
 
 Répartition des six périodes de décharge en fin de carrière 5
@@ -1725,16 +1756,6 @@ suivante.
 cherche avec l'enseignant une autre solution. Si les difficultés persistent, le cas est soumis au service,
 qui tranche.
 [A] Loi scolaire du 12.06.1984 (BLV 400.01)
-
-6
-9
-5
-
-Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-Modifié par le règlement du 19.02.2003 entré en vigueur le 01.03.2003
-
-24
 
 Art. 137b
 
@@ -1784,6 +1805,12 @@ le taux intégral de l'engagement de base qui est pris en compte pour l'octroi d
 La décharge ainsi octroyée est attribuée entièrement à l'activité d'enseignement définie dans le contrat
 de base.
 
+5
+
+Modifié par le règlement du 19.02.2003 entré en vigueur le 01.03.2003
+
+25
+
 Art. 137e
 
 Congés sabbatiques 5
@@ -1804,14 +1831,6 @@ Art. 138
 ...
 
 1 ...
-
-5
-9
-
-Modifié par le règlement du 19.02.2003 entré en vigueur le 01.03.2003
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-
-25
 
 a.
 
@@ -1874,6 +1893,16 @@ Art. 140
 1 ...
 2 ...
 
+5
+9
+1
+
+Modifié par le règlement du 19.02.2003 entré en vigueur le 01.03.2003
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+
+26
+
 Art. 141
 
 ... 6, 9
@@ -1891,16 +1920,6 @@ Art. 143
 ... 9
 
 1 ...
-
-9
-1
-6
-
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
-Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
-
-26
 
 Art. 144
 
@@ -1956,6 +1975,16 @@ Art. 148
 
 1 ...
 
+6
+9
+7
+
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+
+27
+
 Art. 149
 
 ... 8, 9
@@ -1970,10 +1999,6 @@ Art. 150
 1 ...
 2 ...
 
-7
-9
-8
-
 a.
 
 ...
@@ -1981,12 +2006,6 @@ a.
 b.
 
 ...
-
-Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
-
-27
 
 c.
 
@@ -2033,6 +2052,10 @@ Art. 155
 
 1 ...
 
+8
+9
+1
+
 -
 
 ...
@@ -2040,6 +2063,12 @@ Art. 155
 -
 
 ...
+
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+
+28
 
 2 ...
 3 ...
@@ -2057,14 +2086,6 @@ Art. 157
 ...
 
 1 ...
-
-9
-1
-
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
-
-28
 
 Art. 158
 
@@ -2109,6 +2130,14 @@ Art. 163
 2…
 3 ...
 
+9
+5
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 19.02.2003 entré en vigueur le 01.03.2003
+
+29
+
 Section II
 Art. 164
 
@@ -2116,9 +2145,6 @@ Art. 164
 ... 9
 
 1 ...
-
-9
-5
 
 a.
 
@@ -2135,11 +2161,6 @@ c.
 d.
 
 ...
-
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-Modifié par le règlement du 19.02.2003 entré en vigueur le 01.03.2003
-
-29
 
 Art. 165
 
@@ -2193,6 +2214,9 @@ Art. 168
 
 1 ...
 
+9
+8
+
 a.
 
 ...
@@ -2200,6 +2224,11 @@ a.
 b.
 
 ...
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+
+30
 
 c.
 
@@ -2222,14 +2251,6 @@ Art. 171
 ... 9
 
 1 ...
-
-9
-8
-
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
-
-30
 
 Art. 172
 
@@ -2274,6 +2295,12 @@ Art. 177
 
 1 ...
 
+9
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+31
+
 Art. 178
 
 …8
@@ -2290,14 +2317,6 @@ Art. 180
 ... 9
 
 1 ...
-
-9
-8
-
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
-
-31
 
 Section IV
 Art. 181
@@ -2324,6 +2343,9 @@ Art. 184
 ... 9
 
 1 ...
+
+8
+9
 
 a.
 
@@ -2357,6 +2379,11 @@ h.
 
 ...
 
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+32
+
 Art. 185
 
 ... 8, 9
@@ -2372,18 +2399,6 @@ Art. 186
 2 ...
 3 ...
 4 ...
-
-9
-8
-1
-2
-
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
-Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
-Modifié par le règlement du 04.09.2000 entré en vigueur le 04.09.2000
-
-32
 
 Chapitre X
 
@@ -2421,6 +2436,18 @@ Art. 190
 1 ...
 2 ...
 
+8
+9
+1
+2
+
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 04.09.2000 entré en vigueur le 04.09.2000
+
+33
+
 Art. 191
 
 ... 8, 9
@@ -2441,16 +2468,6 @@ Art. 193
 ... 1, 9
 
 1 ...
-
-9
-8
-1
-
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
-Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
-
-33
 
 Art. 194
 
@@ -2494,8 +2511,245 @@ Art. 199
 
 1 ...
 
+8
 9
+1
 
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
 Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
 
 34
+
+Annexes 10
+1. Annexe 1
+
+10
+
+Modifié par le règlement du 01.07.2026 entré en vigueur le 01.08.2026
+
+35
+
+Annexe 1
+
+Annexe 1
+Conditions de rémunération des maîtres remplaçants
+I - Maître remplaçant au bénéfice d’un titre pédagogique ou en cours de formation, non soumis
+à la loi sur le personnel de l'Etat de Vaud (art. 88, al. 3 LS et 115, al. 2 RLS)
+Les conditions de rémunération posées à l’article 6 du règlement du 28 novembre 2008 relatif au
+système de rétribution des collaborateurs de l'Etat de Vaud (RSRC) sont applicables.
+A moins que le remplaçant concerné ne soit titulaire d’un autre poste d’enseignement par
+ailleurs, la rémunération correspond à l’échelon « 0 » de la classe salariale déterminée tant que
+le remplacement effectué de manière ininterrompue dans un même établissement n’excède pas
+trois mois. Dans ces cas, il n’est pas procédé à une fixation du salaire initial valorisant les
+expériences professionnelles antérieures.
+Au-delà de 3 mois, toutes les conditions de rémunération du RSRC trouvent application.
+II – Maître remplaçant auxiliaire (115a, al.2, RLS)
+a) de l’enseignement obligatoire
+Pour les maîtres auxiliaires qui effectuent des remplacements au sein de l’école obligatoire, à
+savoir ceux qui ne sont détenteurs d’aucun titre pédagogique, les conditions de rémunération,
+quelle que soit la durée de l’engagement (article 88, alinéas 2 et 3, LS) sont définies comme suit :
+
+Intitulé emploi
+
+Classes salariales*
+Base de calcul (périodes
+de référence)
+Salaire minimum en
+CHF s/13
+Salaire maximum en
+CHF s/13
+Augmentation annuelle
+en CHF s/13
+Salaire horaire (à la
+période) en CHF**
+Vacances et temps
+librement géré (36.41 %)
+1er août (0.43 %)
+13e salaire (8.333 %)
+Salaire horaire total
+selon décision CE
+Indexation
+Prévoyance
+professionnelle
+
+Secteur primaire
+(1-8 H)
+admissible au
+sans titre,
+bachelor P
+non
+admissible
+
+Maître auxiliaire
+Secteur secondaire
+Secteur enseignement
+(9-11H)
+spécialisé (1-11H)
+admissible au
+sans titre,
+admissible
+non
+MS 1
+non
+au Master ES
+admissible
+(branche
+admissible
+au Master ES
+enseignable)
+8 = 11C
+7 = 11D
+8 = 11C
+7 = 11D
+
+Secteur disciplines spéciales
+(1-11H)
+admissible
+non
+en
+admissible à
+formation
+PIRACEF
+PIRACEF
+7 = 10C
+6 = 10D
+
+6 = 9C
+
+5 = 9D
+
+28
+
+28
+
+25
+
+28
+
+28
+
+28
+
+28
+
+28
+
+61’749
+
+58’440
+
+71’379
+
+66’300
+
+71’379
+
+66’300
+
+66’300
+
+61’749
+
+61’749
+
+58’440
+
+71’379
+
+66’300
+
+71’379
+
+66’300
+
+66’300
+
+61’749
+
+Pas d'augmentation annuelle
+39.15
+
+37.05
+
+50.68
+
+42.03
+
+45.25
+
+42.03
+
+42.03
+
+39.15
+
+14.26
+
+13.49
+
+18.45
+
+15.30
+
+16.48
+
+15.30
+
+15.30
+
+14.26
+
+0.17
+4.46
+
+0.16
+4.23
+
+0.22
+5.78
+
+0.18
+4.79
+
+0.19
+5.16
+
+0.18
+4.79
+
+0.18
+4.79
+
+0.17
+4.46
+
+58.05
+
+54.90
+
+75.15
+
+62.30
+
+67.10
+
+62.30
+
+62.30
+
+58.05
+
+Système LPers (analogie au RA-UL)
+Retraites Populaires
+
+*Le symbole « = » signifie « équivalent »
+**Calcul : salaire annuel sur 12 mois / nb périodes de référence / 52 semaines
+
+b) de l’enseignement postobligatoire
+Les conditions de rémunérations posées à l’article 6 RSRC sont applicables.
+Si le remplacement effectué de manière ininterrompue dans un même établissement n’excède
+pas trois mois, la rémunération correspond à l’échelon « 0 » de la classe salariale déterminée.
+Dans ce cas, il n’est pas procédé à une fixation du salaire initial valorisant les expériences
+professionnelles antérieures.
+Au-delà de 3 mois, toutes les conditions de rémunération du RSRC trouvent application.
