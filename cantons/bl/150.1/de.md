@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2026-04-01"
-source: "https://www.lexfind.ch/tolv/259805/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. April 2026)
+Vom 8. Juni 2000 (Stand 1. August 2026)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 67 Abs. 1 Bst. d der Verfassung des Kantons Basel-Landschaft
 vom
@@ -109,9 +109,10 @@ h. * …
 i.
 Musikschule
 27 Lektionen,
+*
 l.
-Psychomotorik und Logopädie
-27 Lektionen.
+Logopädie
+28 Lektionen.
 Die zeitliche Differenz zwischen wöchentlicher Unterrichtsverpflichtung und
 Jahresarbeitszeit verwenden die Lehrpersonen für die Erfüllung der weiteren
 ihnen übertragenen Aufgaben.
@@ -3375,31 +3376,31 @@ Inhalt geändert
 
 GS 2024.065
 
+10.04.2025
+
+01.08.2026
+
+§ 5 Abs. 1, Bst. l.
+
+geändert
+
+GS 2025.032
+
+10.04.2025
+
+01.08.2026
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2025.032
+
 11.09.2025
 
 01.04.2026
 
 § 33 Abs. 1
-
-geändert
-
-2026.012
-
-11.09.2025
-
-01.04.2026
-
-§ 33 Abs. 1, Bst. a.
-
-geändert
-
-2026.012
-
-11.09.2025
-
-01.04.2026
-
-§ 33 Abs. 1, Bst. b.
 
 geändert
 
@@ -3421,6 +3422,26 @@ Element
 Wirkung
 
 Publiziert mit
+
+11.09.2025
+
+01.04.2026
+
+§ 33 Abs. 1, Bst. a.
+
+geändert
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 33 Abs. 1, Bst. b.
+
+geändert
+
+2026.012
 
 11.09.2025
 
@@ -4151,6 +4172,16 @@ aufgehoben
 
 GS 2023.005
 
+§ 5 Abs. 1, Bst. l.
+
+10.04.2025
+
+01.08.2026
+
+geändert
+
+GS 2025.032
+
 § 5 Abs. 1bis
 
 02.06.2016
@@ -4162,16 +4193,6 @@ aufgehoben
 GS 2016.017
 
 § 5 Abs. 1bis, Bst. c.
-
-28.11.2013
-
-01.01.2014
-
-geändert
-
-GS 38.315
-
-§ 5 Abs. 1bis, Bst. d.
 
 28.11.2013
 
@@ -4197,6 +4218,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 5 Abs. 1bis, Bst. d.
+
+28.11.2013
+
+01.01.2014
+
+geändert
+
+GS 38.315
 
 § 5 Abs. 1bis, Bst. e.
 
@@ -4598,16 +4629,6 @@ geändert
 
 GS 2019.008
 
-§ 14 Abs. 3
-
-14.02.2019
-
-01.01.2021
-
-geändert
-
-GS 2019.008
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -4624,6 +4645,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 14 Abs. 3
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
 
 § 15
 
@@ -5025,16 +5056,6 @@ totalrevidiert
 
 GS 37.209
 
-§ 32a Abs. 1
-
-17.11.2011
-
-01.01.2012
-
-geändert
-
-GS 37.710
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -5051,6 +5072,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 32a Abs. 1
+
+17.11.2011
+
+01.01.2012
+
+geändert
+
+GS 37.710
 
 § 32a Abs. 1, Bst. c.
 
@@ -5452,16 +5483,6 @@ aufgehoben
 
 2026.012
 
-§ 38 Abs. 3
-
-11.09.2025
-
-01.04.2026
-
-aufgehoben
-
-2026.012
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -5478,6 +5499,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 38 Abs. 3
+
+11.09.2025
+
+01.04.2026
+
+aufgehoben
+
+2026.012
 
 § 38 Abs. 4
 
@@ -5879,16 +5910,6 @@ geändert
 
 GS 35.168
 
-§ 79 Abs. 7
-
-17.11.2011
-
-01.01.2012
-
-aufgehoben
-
-GS 37.710
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -5905,6 +5926,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 79 Abs. 7
+
+17.11.2011
+
+01.01.2012
+
+aufgehoben
+
+GS 37.710
 
 Anhang 2
 
@@ -6255,6 +6286,16 @@ Anhang 3
 Inhalt geändert
 
 GS 2024.065
+
+Anhang 3
+
+10.04.2025
+
+01.08.2026
+
+Inhalt geändert
+
+GS 2025.032
 
 Anhang 3
 
@@ -7494,19 +7535,9 @@ Datum
 
 GS-Nr.
 
-In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
-
-27.11.2025 2025.080
-
-01.01.2026 2025/464, Teuerungsausgleich 2026
-
-25.09.2025 2025.054
-
-01.01.2026 2025/354, Teilrevision des Personaldekrets
-betr. Arztpersonal, Teuerung etc.
-
 10.04.2025 2025.032
 
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 01.08.2026 2025/14, Logopädie und Psychomotorik
 
 28.11.2024 2024.065 01.01.2025 2024/653, Teuerungsausgleich 2025
@@ -7530,14 +7561,15 @@ der Lehrpersonen
 01.12.2022 2023.004
 
 01.01.2023 2022/597, Teuerungsausgleich 2023
-1/4
-
-Vademecum SGS 150.1
 
 13.01.2022 2022.010
 
 01.04.2022 2018/158, Änderung des Gesetzes über den
 Ombudsman – Einführung des JobsharingModells
+
+1/4
+
+Vademecum SGS 150.1
 
 02.12.2021 2022.011
 
@@ -7650,15 +7682,15 @@ durch BLPK
 01.08.2012 2011/296, Entlastungspaket 12/15, LRB Ziff.
 14
 
-2/4
-
-Vademecum SGS 150.1
-
 09.02.2012
 
 37.888
 
 01.07.2012 2011/293, Änderung Personalgesetz/Personaldekret betr. flankierende personelle Massnahmen im Entlastungspaket 12/15 etc.
+
+2/4
+
+Vademecum SGS 150.1
 
 17.11.2011
 
@@ -7769,16 +7801,6 @@ Oberärzten sowie der Kaderärztinnen und Kaderärzte in den Kantonsspitälern u
 
 01.01.2006 2005/151, EFFILEX
 
-Vergütungen
-
-Richterinnen
-
-und
-
-3/4
-
-Vademecum SGS 150.1
-
 23.06.2005
 
 35.665
@@ -7790,8 +7812,18 @@ Vademecum SGS 150.1
 35.310
 
 01.08.2005 2004/098, Regelung der Arbeitszeit und des
-Berufsauftrags von Lehrpersonen
 
+Vergütungen
+
+Richterinnen
+
+und
+
+3/4
+
+Vademecum SGS 150.1
+
+Berufsauftrags von Lehrpersonen
 10.06.2004
 
 35.168
