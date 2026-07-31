@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.211"
 title: "Verordnung über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/256942/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261314/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1326"
 format: "pdf"
 ---
@@ -13,18 +13,18 @@ format: "pdf"
 
 Verordnung
 über die Berufs- und Weiterbildung (VBW)
-Vom 7. November 2007 (Stand 1. Januar 2026)
+Vom 7. November 2007 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 4 Abs. 3, 5 Abs. 3, 5a Abs. 2, 5b Abs. 2, 9 Abs. 3, 10 Abs. 1, 11
-Abs. 3, 16 Abs. 2 und 4, 17b Abs. 2, 18 Abs. 2, 18a Abs. 2, 22 Abs. 3, 23 Abs. 3, 35
-Abs. 1, 36 Abs. 3, 37, 40 Abs. 3, 46 Abs. 2, 47 Abs. 2, 48 Abs. 1 und 2, 49 Abs. 5 und
-6, 50 Abs. 3, 51 Abs. 2, 52 Abs. 2, 54 Abs. 5, 57 Abs. 3, 58, 60 Abs. 3, 62 Abs. 2 und
-63 Abs. 3 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März
-2007 1), § 9 Abs. 1 des Gesetzes über die Organisation des Regierungsrates und der
-kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 2) sowie die §§ 4
-Abs. 3 und 6 des Dekrets über Spesen, Sitzungsgelder und übrige Entschädigungen
-vom 14. März 2000 3), *
+gestützt auf die §§ 4 Abs. 3, 5 Abs. 3, 5a Abs. 2, 5b Abs. 2, 9 Abs. 3, 10 Abs. 1, 10a
+Abs. 2, 11 Abs. 3, 16 Abs. 2 und 4, 22 Abs. 3, 23 Abs. 3, 35 Abs. 1, 36 Abs. 3, 37, 40
+Abs. 3, 45 Abs. 2, 46 Abs. 2, 47 Abs. 2, 48 Abs. 1 und 2, 49 Abs. 5 und 6, 50 Abs. 3,
+51 Abs. 2, 52 Abs. 2, 54 Abs. 5, 57 Abs. 3, 58, 60 Abs. 3, 62 Abs. 2 und 63 Abs. 3
+des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007 1), § 9
+Abs. 1 des Gesetzes über die Organisation des Regierungsrates und der kantonalen
+Verwaltung (Organisationsgesetz) vom 26. März 1985 2) sowie die §§ 4 Abs. 3 und 6
+des Dekrets über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März
+2000 3), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -164,9 +164,9 @@ des Lernenden in Frage gestellt, ordnen der Anbietende der Bildung in berufliche
 Praxis und die Berufsfachschule die notwendigen Massnahmen an. Die Abteilung Berufsbildung und Mittelschule ist darüber zu informieren.
 § 11
 
-Anerkennung von Kursen für Berufsbildnerinnen und Berufsbildnern von
+Anerkennung von Kursen für Berufsbildnerinnen und Berufsbildner von
 Anbietenden der Bildung in beruflicher Praxis *
-1 Der Kanton anerkennt Kurse von Institutionen, welche die bundesrechtlichen Vorschriften und den Lehrplan, Ausgabe 2019, der Schweizerischen Berufsbildungsämter-Konferenz (SBBK) 6) erfüllen. Dem Gesuch an die Abteilung Berufsbildung und
+1 Der Kanton anerkennt Kurse von Institutionen, welche die bundesrechtlichen Vorschriften und den Lehrplan, Ausgabe 2025, der Schweizerischen Berufsbildungsämter-Konferenz (SBBK) 6) erfüllen. Dem Gesuch an die Abteilung Berufsbildung und
 Mittelschule sind Kursprogramm, Kursinhalte, Kurskalkulation und Qualitätskonzept
 beizulegen. *
 
@@ -174,8 +174,7 @@ beizulegen. *
 
 4
 
-Der Lehrplan ist veröffentlicht unter www.klbb.berufsbildung.ch. Er kann bei der Abteilung
-Berufsbildung und Mittelschule des Departements Bildung, Kultur und Sport bezogen werden.
+Der Lehrplan ist veröffentlicht unter www.berufsbildung.ch/lehrplan-kurs-40h.
 
 422.211
 2.2. Schulische Bildung
@@ -286,6 +285,8 @@ Erfüllung gesetzlicher Pflichten,
 d)
 auswärtige Arbeit, wenn zufolge der Entfernung des Arbeitsorts der Schulbesuch nicht zugemutet werden kann, jedoch höchstens während zwei Schultagen
 pro Semester.
+1bis Lernende haben auf Verlangen der Lehrperson oder der Schulleitung ein Arztzeugnis oder eine andere Bestätigung vorzulegen, wenn begründete Zweifel am Entschuldigungsgrund bestehen oder bei einer längeren Absenz. Die Schulordnung regelt die
+Einzelheiten. *
 2 Arbeitsbelastung im Betrieb ist kein Grund für eine Schulabsenz.
 3 Der Besuch der Pflichtfächer an den Berufsfachschulen und der Besuch der überbetrieblichen Kurse und vergleichbarer dritter Lernorte ist obligatorisch. Die Organisationen der Arbeitswelt legen Zeitpunkt und Dauer von überbetrieblichen Kursen und
 vergleichbaren dritten Lernorten unter Berücksichtigung der bundesrechtlichen Vorgaben und in Abstimmung mit den übrigen Lernorten fest.
@@ -400,22 +401,42 @@ einen angemessenen Nachteilsausgleich.
 3 Über Art und Umfang der Massnahmen zum Nachteilsausgleich entscheidet die Abteilung Berufsbildung und Mittelschule.
 4 Im Bereich des schulischen Unterrichts können die Schulleitungen mit den Lernenden Vereinbarungen über Massnahmen zum Nachteilsausgleich abschliessen. Kommt
 keine Vereinbarung zustande, fällt die Abteilung Berufsbildung und Mittelschule einen Entscheid.
-§ 26b * Case Management Berufsbildung
-1 Die Abteilung Berufsbildung und Mittelschule führt eine Fachstelle Case Management Berufsbildung.
+§ 26b * Case Management Berufsbildung und Coaching Berufsbildung *
+1 Die Abteilung Berufsbildung und Mittelschule bietet das Case Management Berufsbildung und das Coaching Berufsbildung an. Sie kann dazu Dritte beiziehen. *
 
 10
 
 422.211
-2 Die Fachstelle unterstützt Jugendliche und junge Erwachsene, deren berufliche In-
+1bis Sie unterstützt Jugendliche und junge Erwachsene, deren Einstieg in eine berufli-
 
-tegration nach der Volksschule, einer Zwischenlösung oder einem Lehrabbruch gefährdet ist. Zur Erreichung eines Abschlusses auf der Sekundarstufe II bietet sie insbesondere folgende Dienstleistungen an:
+che Grundbildung gefährdet ist. Zudem unterstützt sie Lernende einer beruflichen
+Grundbildung und Lehrbetriebe in herausfordernden persönlichen Situationen der
+Lernenden. *
+2 Zur Erreichung eines Abschlusses auf der Sekundarstufe II bietet die Abteilung Berufsbildung und Mittelschule insbesondere folgende Dienstleistungen an: *
 a)
 Beratung und Begleitung,
 b)
 Massnahmen- und Förderplanung,
 c)
 Vernetzung mit allen beteiligten Akteuren.
-3 Soweit notwendig und möglich sorgt die Fachstelle über institutionelle Grenzen hinweg für ein planmässiges und koordiniertes Vorgehen.
+3 Soweit notwendig und möglich sorgt die Abteilung Berufsbildung und Mittelschule
+über institutionelle Grenzen hinweg für ein planmässiges und koordiniertes Vorgehen. *
+§ 26c * Zentrale Anlaufstelle Wegweiser
+1 Die Abteilung Berufsbildung und Mittelschule teilt Jugendliche und junge Erwachsene ohne Anschlusslösung nach der Volksschule auf Gesuch hin dem Brückenangebot an der Kantonalen Schule für Berufsbildung (ksb) oder dem Motivationssemester
+(SEMO) zu.
+2 Die Einteilung erfolgt nach den individuellen Lern- und Betreuungsbedürfnissen sowie der persönlichen Eignung.
+3 Die Aufnahmevoraussetzungen für die ksb richten sich nach § 10 der Verordnung
+über die Kantonale Schule für Berufsbildung und das Brückenangebot (V Brückenangebot) vom 13. Mai 2026 8).
+4 In das SEMO aufgenommen werden können Personen, die folgende Voraussetzungen erfüllen:
+a)
+Erfüllung der Schulpflicht,
+b)
+bis vollendetes 21. Altersjahr,
+c)
+in der Regel mindestens abgeschlossenes Sprachniveau A2 in Deutsch nach
+dem Gemeinsamen Europäischen Referenzrahmen für Sprachen (GER),
+d)
+Lern- und Leistungsbereitschaft im Hinblick auf eine Anschlusslösung der Sekundarstufe II.
 § 27
 
 Fachpersonen für fachkundige individuelle Begleitung
@@ -424,6 +445,14 @@ a) Grundsatz *
 Lernenden eine oder mehrere Fachpersonen zur Verfügung.
 2 Die Berufsfachschulen sorgen dafür, dass die für die FIB zuständigen Fachpersonen
 über ausreichende Qualifikationen verfügen.
+
+8)
+
+SAR 422.222
+
+11
+
+422.211
 § 27a * b) Angebot *
 1 Die für die FIB zuständigen Fachpersonen erstellen auf Anfrage der einzelnen Lernenden, eines Anbietenden der Bildung in beruflicher Praxis, einer Lehrperson oder
 einer erziehungsberechtigten Person eine allgemeine Situationsanalyse.
@@ -443,10 +472,6 @@ Fr. 40.– pro Stunde verlangen.
 § 27c * Begabtenförderung
 a) Allgemeines
 1 Berufsfachschulen und Anbietende von überbetrieblichen Kursen fördern und unterstützen Lernende mit besonderen Begabungen.
-
-11
-
-422.211
 § 27d * b) Musik
 1 Lernende können an der Musikschule ihrer Wohngemeinde unentgeltlich eine Lektion Instrumentalunterricht oder Sologesang pro Woche beziehen, wenn sie bereits
 während der Volksschule Begabtenförderung am entsprechenden Instrument oder im
@@ -459,6 +484,10 @@ b)
 zeitliche Verfügbarkeit der Lernenden aufgrund schulischer oder betrieblicher
 Verpflichtungen oder zurückzulegender Fahrten.
 3 Die Abteilung Berufsbildung und Mittelschule entscheidet auf Antrag der Musikschule der Wohngemeinde über die Kostengutsprache gemäss § 70b.
+
+12
+
+422.211
 § 27e * c) Leistungssport mit innerkantonalem Schulbesuch
 1 Zur Absolvierung einer Sportlehre, die auf die Vereinbarkeit von Berufslehre und
 Leistungssport ausgerichtet ist, müssen folgende Zulassungsbedingungen erfüllt sein:
@@ -480,10 +509,6 @@ d)
 auflösende Bedingungen, die zur Aufhebung des Zusatzvertrags führen.
 3 Die Koordinationspersonen für Leistungssport an den Berufsfachschulen koordinieren und vermitteln kantonsweit zwischen Lernenden, Berufsfachschulen, Anbietenden der Bildung in beruflicher Praxis und den Sportverbänden. Die Aufgaben der Koordinationspersonen für Leistungssport werden mittels Leistungsvertrag zwischen
 dem Departement Bildung, Kultur und Sport und der Berufsfachschule festgelegt.
-
-12
-
-422.211
 § 27f * d) Leistungssport mit ausserkantonalem Schulbesuch
 1 Leistungssportlerinnen und Leistungssportler in aargauischen Lehrverhältnissen
 werden auf Gesuch hin einer öffentlichen, ausserkantonalen Berufsfachschule zugewiesen, wenn folgende Bedingungen erfüllt sind:
@@ -495,19 +520,30 @@ c)
 zeitliche Verfügbarkeit aufgrund schulischer oder betrieblicher Verpflichtungen oder zurückzulegender Fahrten.
 2 Absatz 1 gilt sinngemäss für Lernende in Lehrgängen zur eidgenössischen Berufsmaturität für gelernte Berufsleute (BM II) mit stipendienrechtlichem Wohnsitz im
 Kanton Aargau gemäss Art. 4 Abs. 2 und 3 der Interkantonalen Vereinbarung über
-die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006 8).
+die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006 9).
 3 Zwischen Lernenden und Anbietenden der Bildung in beruflicher Praxis wird ein
 Zusatzvertrag zum Lehrvertrag gemäss § 27e Abs. 2 abgeschlossen.
 § 27g * e) schulische oder berufliche Fähigkeiten
 1 Berufsfachschulen und Anbietende von überbetrieblichen Kursen fördern Lernende
 mit besonderen schulischen oder beruflichen Fähigkeiten.
+
+9)
+
+SAR 400.562
+
+13
+
+422.211
 2 Die Begabungsförderung erfolgt
+
 a)
-im Rahmen des Unterrichts,
 b)
-durch Anreicherung des Unterrichtsangebots, insbesondere mit Freikursen,
 c)
+
+im Rahmen des Unterrichts,
+durch Anreicherung des Unterrichtsangebots, insbesondere mit Freikursen,
 durch Unterstützung bei der Teilnahme an nationalen oder internationalen Berufsmeisterschaften.
+
 § 28 *
 
 …
@@ -530,21 +566,22 @@ durch Unterstützung bei der Teilnahme an nationalen oder internationalen Berufs
 
 § 33
 Schulärztlicher Dienst
-1 Für den schulärztlichen Dienst gelten die §§ 19–27 der Verordnung über die Schuldienste vom 3. Mai 2017 9) sinngemäss. *
+1 Für den schulärztlichen Dienst gelten die §§ 19–27 der Verordnung über die Schuldienste vom 3. Mai 2017 10) sinngemäss. *
+2 Bei nicht kantonalen Berufsfachschulen kann der Schulvorstand, bei kantonalen Berufsfachschulen und bei der Kantonalen Schule für Berufsbildung die Abteilung Berufsbildung und Mittelschule eine oder mehrere Schulärztinnen beziehungsweise einen oder mehrere Schulärzte beauftragen. *
+§ 33a * Spitalschulung
+1 Hospitalisierte Lernende werden unterrichtet, falls dies pädagogisch und medizinisch angezeigt ist und ein geeignetes Spitalschulangebot besteht.
+2 Die Karenzfrist für die Aufnahme der Beschulung beträgt sieben Tage nach Spitaleintritt. Die Frist entfällt, wenn der Aufenthalt im Spital mindestens zwei Wochen
+dauert. Bei einem Wechsel des Spitals sowie bei wiederholten Hospitalisierungen aufgrund der gleichen Krankheit wird die Karenzfrist nicht neu berechnet.
+3 Bei ausserkantonalen Lernenden, welche die Spitalschulung besuchen, erfolgt bei
+Aufnahme der Beschulung Meldung an die Herkunftsschule und den zahlungspflichtigen Kanton, in dem die Schülerin oder der Schüler den stipendienrechtlichen Wohnsitz hat.
 
-8)
-9)
+10)
 
-SAR 400.562
+14
+
 SAR 405.112
 
-13
-
 422.211
-2 Bei nicht kantonalen Berufsfachschulen kann der Schulvorstand, bei kantonalen Be-
-
-rufsfachschulen und bei der Kantonalen Schule für Berufsbildung die Abteilung Berufsbildung und Mittelschule eine oder mehrere Schulärztinnen beziehungsweise einen oder mehrere Schulärzte beauftragen. *
-
 3. Qualifikationsverfahren und Ausweise
 3.1. Allgemeines
 § 34
@@ -587,18 +624,14 @@ Durchführung
 1 Die von der Abteilung Berufsbildung und Mittelschule mit der Durchführung des
 Qualifikationsverfahrens Beauftragten verfügen im Rahmen der bundesrechtlichen
 Vorgaben über Weisungsbefugnisse bezüglich Abnahme der Prüfungen und Korrektur der Prüfungsarbeiten.
-
-14
-
-422.211
-2 An der Notengebung sind zwei Prüfungsexpertinnen beziehungsweise Prüfungsex-
-
-perten beteiligt. Bei Uneinigkeit entscheiden die mit der Durchführung der Qualifikationsverfahren Beauftragten.
+2 An der Notengebung sind zwei Prüfungsexpertinnen beziehungsweise Prüfungsexperten beteiligt. Bei Uneinigkeit entscheiden die mit der Durchführung der Qualifikationsverfahren Beauftragten.
 3 Alle am Qualifikationsverfahren beteiligten Personen haben über ihre Tätigkeit Stillschweigen zu wahren.
 § 36 *
 
 …
+15
 
+422.211
 § 36a * Verstösse gegen die Prüfungsordnung und Nichterscheinen zur Prüfung
 1 Verstösse gegen die Prüfungsordnung werden geahndet. In den folgenden Fällen
 gelten die betroffenen Prüfungsteile als nicht bestanden:
@@ -630,10 +663,6 @@ herausgegeben werden. *
 Information der Kandidatinnen und Kandidaten
 1 Die Kandidatinnen und Kandidaten des Qualifikationsverfahrens werden spätestens
 mit dem Prüfungsaufgebot schriftlich durch die Prüfungsorganisation und die Prüfungsleitung der jeweiligen Schule über die Prüfungsordnung gemäss § 34 Abs. 4 informiert. *
-
-15
-
-422.211
 § 39
 Prüfungslokale
 1 Die subventionierten Räumlichkeiten und Einrichtungen von Institutionen der Berufsbildung sind für die Durchführung der Qualifikationsverfahren und Schlussfeiern
@@ -642,7 +671,12 @@ sowie für die Ausstellung der Prüfungsarbeiten unentgeltlich zur Verfügung zu
 Überwachung
 1 Die Chefexpertinnen und -experten, die Prüfungsleitungen der Schulen und die
 Berufsinspektorinnen und -inspektoren haben Zutritt zu den Prüfungen. *
-2 Aus wichtigen Gründen, namentlich bei Befangenheit, kann die Abteilung für Berufsbildung und Mittelschule Expertinnen und Experten vom Einsatz bei den Qualifikationsverfahren ausschliessen.
+16
+
+422.211
+2 Aus wichtigen Gründen, namentlich bei Befangenheit, kann die Abteilung für Be-
+
+rufsbildung und Mittelschule Expertinnen und Experten vom Einsatz bei den Qualifikationsverfahren ausschliessen.
 § 41
 Instruktionskurse für Expertinnen und Experten
 1 Die Abteilung Berufsbildung und Mittelschule kann Instruktionskurse für Expertinnen und Experten anordnen. *
@@ -659,10 +693,6 @@ Nichtbestehen des Qualifikationsverfahrens sowie über allfällige Notenabzüge 
 § 42a * Nachholbildung
 1 Die Abteilung Berufsbildung und Mittelschule entscheidet über die Zulassung zum
 Qualifikationsverfahren der Nachholbildung.
-
-16
-
-422.211
 § 43
 Anerkennung und Validierung nicht formal erworbener Bildung
 1 Die Abteilung Berufsbildung und Mittelschule validiert nicht formal erworbene
@@ -679,6 +709,9 @@ von einer entsprechenden Nachholbildung abhängig machen.
 4 Die Abteilung Berufsbildung und Mittelschule kann die Validierung nicht formal
 erworbener Bildung Dritten übertragen.
 
+17
+
+422.211
 3.3. Ausweise
 § 44
 Abgabe der Ausweise der beruflichen Grundbildung
@@ -691,12 +724,8 @@ derart auf, dass bei Bedarf jederzeit Duplikate erstellt werden können.
 2 Die elektronische Aufbewahrung ist zulässig, wenn wirksame technische und organisatorische Massnahmen getroffen werden, um die Authentizität, Integrität, Verfügbarkeit und Lesbarkeit der Dokumente sicherzustellen.
 § 45
 Diplome an höheren Fachschulen
-1
-Das Diplom wird von der Schule ausgestellt und von der Schulleiterin beziehungsweise dem Schulleiter sowie bei kantonalen Schulen von der Vorsteherin beziehungsweise dem Vorsteher des Departements Bildung, Kultur und Sport unterzeichnet.
+1 Das Diplom wird von der Schule ausgestellt und von der Schulleiterin beziehungsweise dem Schulleiter sowie bei kantonalen Schulen von der Vorsteherin beziehungsweise dem Vorsteher des Departements Bildung, Kultur und Sport unterzeichnet.
 
-17
-
-422.211
 4. Finanzierung
 4.1. … *
 § 46 *
@@ -711,6 +740,9 @@ Das Diplom wird von der Schule ausgestellt und von der Schulleiterin beziehungsw
 
 …
 
+18
+
+422.211
 4.2. Grundbildung und Vorbereitung auf die berufliche
 Grundbildung
 4.2.1. Pauschalbeitrag des Kantons
@@ -735,16 +767,17 @@ Jahrespflichtlektionenzahlen
 1 Die Pflichtlektionenzahlen ergeben sich aus den eidgenössischen Verordnungen
 über die berufliche Grundbildung. Wo solche Verordnungen fehlen, wird der jeweilige Rahmenlehrplan respektive die jeweilige Lektionentafel zur Bestimmung der
 Pflichtlektionenzahl herangezogen. *
-18
-
-422.211
 1bis Bei inhaltlichen Überschneidungen mit dem Berufsmaturitätsunterricht wird nur
-
 die effektiv erteilte Lektionenzahl im jeweiligen Fach berücksichtigt. *
 2 Bei Lehrgängen der beruflichen Grundbildung für Erwachsene (Nachholbildung)
 werden die gemäss Absatz 1 ermittelten Pflichtlektionenzahlen halbiert. *
-3 Für die Berechnung der durchschnittlichen Jahrespflichtlektionenzahl wird die gemäss den Absätzen 1, 1bis und 2 ermittelte Pflichtlektionenzahl durch die Anzahl Jahre
+3
+Für die Berechnung der durchschnittlichen Jahrespflichtlektionenzahl wird die gemäss den Absätzen 1, 1bis und 2 ermittelte Pflichtlektionenzahl durch die Anzahl Jahre
 der ganzen Ausbildungsdauer geteilt. *
+
+19
+
+422.211
 § 51a * Pauschalbeitrag bei Repetierenden
 1 Der Pauschalbeitrag des Kantons für Repetierende berechnet sich wie folgt: Anzahl
 Repetierende multipliziert mit der Anzahl Lektionen der wiederholten Handlungskompetenzbereiche beziehungsweise Fächer und der Pflichtlektionenpauschale.
@@ -770,12 +803,8 @@ Lernende
 Berechnung
 1 Von den nach Abzug aller Beiträge verbleibenden Kosten für Lernende mit ausserkantonalen Lehrverhältnissen und für Lernende mit ausserkantonalem Wohnsitz in
 der Vorbereitung auf die berufliche Grundbildung an einer nach § 15 GBW bezeichneten Berufsfachschule, übernimmt der Kanton 50 %, sofern der Anteil dieser Lernenden mindestens 10 % aller Lernenden der öffentlichen Schule beträgt.
-2
-Die ungedeckten Kosten gemäss Absatz 1 sind in die Gemeindebeiträge einzuberechnen. *
+2 Die ungedeckten Kosten gemäss Absatz 1 sind in die Gemeindebeiträge einzuberechnen. *
 
-19
-
-422.211
 4.2.3. Gemeindebeiträge *
 § 55
 Wohnsitz und Lehrort
@@ -784,7 +813,12 @@ Wohnsitz und Lehrort
 Kanton Aargau haben, ist der letzte zivilrechtliche Wohnsitz massgebend. *
 2 Als Lehrort gilt jene Gemeinde, in der die Betriebsstätte liegt, welche die Lernenden
 mindestens während der Hälfte eines Lehrjahrs beschäftigt. Bei kürzerer Beschäftigungsdauer gilt der Sitz des Unternehmens als Lehrort.
+
+20
+
+422.211
 3 Werden ausserkantonale Lernende mit aargauischen Lehrverhältnissen weniger als
+
 die Hälfte eines Lehrjahrs im gleichen Betrieb beschäftigt, gilt der erste Beschäftigungsort als Lehrort.
 § 56
 Rechnungsstellung im Allgemeinen
@@ -803,21 +837,29 @@ der zweiten Schulwoche jedes Semesters.
 Einsichtsrecht
 1 Die Gemeinden sind befugt, Einsicht in die Voranschläge, die Rechnungen und die
 Kosten- und Leistungsrechnungen der gemäss § 15 GBW bezeichneten Berufsfachschulen zu nehmen. *
-
-20
-
-422.211
 § 59
 Stationäre Einrichtungen und Anstalten *
 1 Stationäre Einrichtungen und Anstalten übernehmen für ihre Berufslernenden bei
 innerkantonalem Schulbesuch die Gemeindebeiträge der besuchten Schule und bei
-ausserkantonalem Schulbesuch die Beiträge gemäss den interkantonalen Vereinbarungen 10). *
+ausserkantonalem Schulbesuch die Beiträge gemäss den interkantonalen Vereinbarungen 11). *
 2 Bei externem Schulbesuch von Berufslernenden vergütet der Kanton den stationären
 Einrichtungen und Anstalten die Beiträge gemäss Absatz 1. *
 § 60
 Kantonale Angebote
 1 Der Gemeindebeitrag für kantonale Angebote berechnet sich nach § 49 Abs. 6 und
 7 GBW. Er beträgt per 30. Juni 2007 Fr. 4'821.–.
+
+11)
+
+Zur Zeit kommen folgende Vereinbarungen in Frage: Das Regionale Schulabkommen über
+die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
+vom 23. November 2007 (SAR 400.300), die Interkantonale Vereinbarung über die Beiträge
+an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung,
+BFSV) vom 22. Juni 2006 (SAR 400.562).
+
+21
+
+422.211
 § 60a * Gemeindebeitrag bei ausserkantonalem Schulbesuch
 1 Der ausserkantonale Schulbeitrag gemäss § 50 GBW ist für das ganze Schuljahr geschuldet.
 
@@ -831,24 +873,8 @@ Aargau wird unter Berücksichtigung der zumutbaren Eigenleistung festgelegt.
 Kanton auf Gesuch hin Beiträge gewähren, wenn ein ausgewiesenes Bedürfnis besteht. *
 § 62
 Überbetriebliche Kurse und vergleichbare Angebote
-1 Der Kanton leistet den Anbietenden von überbetrieblichen Kursen und vergleichbaren Angeboten Beiträge gemäss den in der interkantonalen Berufsfachschulvereinbarung 11) festgelegten Tarifen. *
-
-10)
-
-Zur Zeit kommen folgende Vereinbarungen in Frage: Das Regionale Schulabkommen über
-die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
-vom 23. November 2007 (SAR 400.300), die Interkantonale Vereinbarung über die Beiträge
-an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung,
-BFSV) vom 22. Juni 2006 (SAR 400.562).
-11)
-Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen
-Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006 (SAR 400.562)
-
-21
-
-422.211
+1 Der Kanton leistet den Anbietenden von überbetrieblichen Kursen und vergleichbaren Angeboten Beiträge gemäss den in der interkantonalen Berufsfachschulvereinbarung 12) festgelegten Tarifen. *
 1bis Die Kantonsbeiträge werden auf 120 % der in Absatz 1 genannten Tarife erhöht,
-
 wenn ein Leistungsvertrag gemäss § 58 GBW vorliegt und die Kantonsbeiträge zusammen mit den Beiträgen der Anbietenden der Bildung in beruflicher Praxis die
 Vollkosten der überbetrieblichen Kurse und vergleichbarer Angebote nicht übersteigen. *
 2 Die Anbietenden der Bildung in beruflicher Praxis übernehmen die Kosten pro Lernende beziehungsweise Lernenden, die nach Abzug der Kantonsbeiträge und weiterer
@@ -858,6 +884,15 @@ Absatz 1. *
 3bis Absenzen von Lernenden in überbetrieblichen Kursen und vergleichbaren Angeboten haben keinen Einfluss auf die Kostenverteilung. *
 4 Die Anbietenden von überbetrieblichen Kursen und vergleichbaren Angeboten verfügen den Beitrag gemäss Absatz 2 oder 3, wenn Anbietende der beruflichen Praxis
 oder Lernende ohne Lehrverhältnis dies verlangen oder den Beitrag nicht bezahlen. *
+
+12)
+
+22
+
+Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen
+Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006 (SAR 400.562)
+
+422.211
 § 63
 
 Bildung von Berufsbildnerinnen und Berufsbildnern von Anbietenden der
@@ -878,15 +913,7 @@ Qualifikationsverfahrens gemäss Vorgabe der Abteilung Berufsbildung und
 Mittelschule.
 2…*
 3 Spesen werden nach Massgabe des Dekrets über Spesen, Sitzungsgelder und übrige
-Entschädigungen vom 14. März 2000 12) entschädigt. *
-
-12)
-
-22
-
-SAR 165.170
-
-422.211
+Entschädigungen vom 14. März 2000 13) entschädigt. *
 § 65
 b) Ausnahmen *
 1…*
@@ -901,6 +928,14 @@ Ausserkantonale Qualifikationsverfahren
 die Entschädigungen nach den Bestimmungen dieser Kantone.
 2 Für interkantonal ausgearbeitete Prüfungen und Prüfungsmodule kann der Kanton
 anteilsmässig Kostenbeiträge leisten.
+
+13)
+
+SAR 165.170
+
+23
+
+422.211
 § 68 *
 
 …
@@ -923,24 +958,15 @@ b)
 Fr. 250.– pro Tag für nachgewiesenen Verdienstausfall,
 c)
 Reisespesen gemäss den §§ 4 ff. der Verordnung über Spesen, Sitzungsgelder
-und übrige Entschädigungen vom 31. Januar 2001 13).
-
-13)
-
-SAR 165.171
-
-23
-
-422.211
+und übrige Entschädigungen vom 31. Januar 2001 14).
 2 Führt der Kanton selber Kurse für Expertinnen und Experten durch oder beauftragt
-
 er Organisationen der Arbeitswelt mit der Durchführung, werden die Teilnehmerinnen beziehungsweise Teilnehmer gemäss Absatz 1 entschädigt. Zusätzlich werden
 folgende Beträge ausgerichtet:
 a)
 Entschädigung der Kursleiterinnen beziehungsweise Kursleiter, inkl. Organisation des Kurses mit maximal Fr. 1'500.– pro Kurstag,
 b)
-Entschädigung der Referentinnen beziehungsweise Referenten mit maximal
-Fr. 250.– pro Lektion,
+Entschädigung der Referentinnen beziehungsweise Referenten mit maximal Fr.
+250.– pro Lektion,
 c)
 Weitere kursbedingte Aufwendungen, wie etwa die Miete von Unterrichtshilfen, bis maximal Fr. 2'000.–.
 
@@ -948,11 +974,19 @@ Weitere kursbedingte Aufwendungen, wie etwa die Miete von Unterrichtshilfen, bis
 § 70a * Zentral erstellte Prüfungen
 1 Der Kanton übernimmt die Kosten von Prüfungen, die von einer Institution zentral
 erstellt wurden und von dieser zu beziehen sind.
+
+14)
+
+24
+
+SAR 165.171
+
+422.211
 § 70b * Begabtenförderung
 a) Musik
 1 Der Kanton übernimmt die Elternbeiträge der Musikschule der Wohngemeinde von
 Lernenden, welche die Voraussetzungen gemäss § 27d Abs. 1 erfüllen.
-2 Die Elternbeiträge dürfen gemäss Art. 12a des Bundesgesetzes über die Kulturförderung (Kulturförderungsgesetz, KFG) vom 11. Dezember 2009 14) nicht mehr als
+2 Die Elternbeiträge dürfen gemäss Art. 12a des Bundesgesetzes über die Kulturförderung (Kulturförderungsgesetz, KFG) vom 11. Dezember 2009 15) nicht mehr als
 zwei Drittel des Erwachsenentarifs betragen.
 3 Bei Vorliegen wichtiger Gründe gemäss § 27d Abs. 2 übernimmt der Kanton beim
 Besuch einer auswärtigen Musikschule auch den Gemeindeanteil.
@@ -964,17 +998,7 @@ b)
 Trainingsumfang von durchschnittlich mindestens 10 Stunden pro Woche,
 c)
 Swiss Olympic Label-Schule.
-
-14)
-
-24
-
-SR 442.1
-
-422.211
-2 Lernende ohne Swiss Olympic Talent Card National oder höher müssen die Voraus-
-
-setzungen gemäss Absatz 1 lit. b und c sowie zusätzlich folgende Voraussetzungen
+2 Lernende ohne Swiss Olympic Talent Card National oder höher müssen die Voraussetzungen gemäss Absatz 1 lit. b und c sowie zusätzlich folgende Voraussetzungen
 erfüllen:
 a)
 Swiss Olympic Talent Card Regional und nach der Kaderstruktur des nationalen Sportverbands werden im jeweiligen Alter noch keine Talent Card National
@@ -994,9 +1018,17 @@ b)
 eines Anbietenden in einem Kanton, der nicht der BFSV beigetreten ist, den
 Tarif des jeweiligen Kantons für eine Vollzeitschule.
 4 Lernende eines Lehrgangs zur eidgenössischen Berufsmaturität für gelernte Berufsleute (BM II) müssen die Aufnahmebedingungen des Kantons Aargau gemäss § 2 und
-den §§ 5–10 der Verordnung über die Berufsmaturität an Berufsfachschulen
-(V Berufsmaturität BFS) vom 7. November 2007 15) erfüllen.
+den §§ 5–10 der Verordnung über die Berufsmaturität an Berufsfachschulen (V Berufsmaturität BFS) vom 7. November 2007 16) erfüllen.
 
+15)
+16)
+
+SR 442.1
+SAR 422.251
+
+25
+
+422.211
 4.3. Infrastruktur
 4.3.1. Grosszyklische Sanierungen sowie Neu- und Umbauten
 nichtkantonaler Berufsfachschulen *
@@ -1008,20 +1040,10 @@ um Genehmigung des Bauvorhabens und des Raumprogramms sowie bei Neubauten
 zusätzlich des Standorts zu ersuchen. Sie haben insbesondere einen Bedürfnis- und
 Wirtschaftlichkeitsnachweis beizubringen. *
 2 Nichtkantonale Berufsfachschulen haben vor Ausführung der Bauten bei der für die
-Kreditbewilligung zuständigen Instanz gemäss § 28 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 16) und
+Kreditbewilligung zuständigen Instanz gemäss § 28 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 17) und
 § 54 Abs. 6 GBW um Genehmigung des Bauprojekts sowie um Zusicherung des approximativen Kantonsbeitrags zu ersuchen. Die Beitragszusicherung ist auf zwei
 Jahre befristet und kann auf Gesuch hin erneuert werden. *
-15)
-16)
-
-SAR 422.251
-SAR 612.300
-
-25
-
-422.211
 2bis Das Departement Bildung, Kultur und Sport genehmigt Projekte gemäss Absatz 1
-
 und sichert den approximativen Kantonsbeitrag gemäss Absatz 2 zu, sofern kein Verpflichtungskredit gemäss den §§ 24–28 GAF erforderlich ist. *
 3 Nach Bauvollendung überprüfen die Abteilung Immobilien Aargau den baulichen
 Zustand sowie die Bauabrechnung und die Abteilung Berufsbildung und Mittelschule
@@ -1031,8 +1053,7 @@ und Sport in Zusammenarbeit mit dem Departement Finanzen und Ressourcen fest,
 welche Kosten definitiv angerechnet werden.
 § 72
 Anrechenbare Baukosten
-1
-Grundlagen für die anrechenbaren Baukosten sind der Bedürfnis- und Wirtschaftlichkeitsnachweis sowie das Raumprogramm gemäss § 71 Abs. 1 dieser Verordnung.
+1 Grundlagen für die anrechenbaren Baukosten sind der Bedürfnis- und Wirtschaftlichkeitsnachweis sowie das Raumprogramm gemäss § 71 Abs. 1 dieser Verordnung.
 Art und Umfang der anrechenbaren Gebäudeteile sind im Anhang geregelt. *
 2 Nicht anrechenbar sind
 a)
@@ -1041,6 +1062,14 @@ b)
 Verwaltungskosten, Sitzungsgelder, Provisionen, Trinkgelder, Kosten der Aufrichte und Einweihung,
 c)
 Planungs- und Vorbereitungskosten für nicht ausgeführte Projekte,
+
+17)
+
+26
+
+SAR 612.300
+
+422.211
 d) * bei grosszyklischen Sanierungen sowie Umbauten und Nutzungsanpassungen
 jener Teil der Kosten, der dem Gebäudeunterhalt dient,
 e)
@@ -1062,9 +1091,6 @@ Minergie-Standard
 1 Der Wert der Kosteneinheiten basiert auf dem Minergie-Standard.
 2 Wird auf den Minergie-Standard verzichtet, reduziert sich der Wert einer Kosteneinheit um 6 %.
 3 Er erhöht sich bei Berücksichtigung des Standards Minergie-P um 7 %.
-26
-
-422.211
 § 75
 Effektiv notwendiger Aufwand
 1 Bei grosszyklischen Sanierungen sowie bei Umbauten, wertvermehrenden Renovationen und Ergänzungen, die nicht in Kosteneinheiten erfasst werden können, ist der
@@ -1080,6 +1106,9 @@ Verfahren
 Gesuch um Zusicherung des Kantonsbeitrags zu stellen.
 2 Das Gesuch hat einen Bedürfnis- und Wirtschaftlichkeitsnachweis und den Entwurf
 des Mietvertrags zu enthalten. *
+27
+
+422.211
 § 77
 Anrechenbare Mietzinse
 1 Anrechenbar sind 75 % der marktüblichen Nettomietzinse für die durch die schulische Grundbildung ausgelastete Infrastruktur. *
@@ -1095,9 +1124,6 @@ wenn Berufsfachschulbauten vor Ablauf von 25 Jahren dauernd ihrem Zweck entfremd
 
 …
 
-27
-
-422.211
 4.5. Weiterbildung
 § 80
 Kantonale Förderung
@@ -1106,8 +1132,7 @@ a)
 der Integration in die Gesellschaft, in die Arbeitswelt oder dem Erhalt der Arbeitsmarktfähigkeit dienen, und
 b)
 von längerfristigem Nutzen sind und nachhaltige Wirkung entfalten.
-2 Namentlich fördert der Kanton Angebote zum Erwerb und den Erhalt von Grundkompetenzen Erwachsener gemäss dem Bundesgesetz über die Weiterbildung
-(WeBiG) vom 20. Juni 2014 17). *
+2 Namentlich fördert der Kanton Angebote zum Erwerb und den Erhalt von Grundkompetenzen Erwachsener gemäss dem Bundesgesetz über die Weiterbildung (WeBiG) vom 20. Juni 2014 18). *
 3…*
 § 80a * Beiträge
 1 Beitragsgesuche sind an die Abteilung Berufsbildung und Mittelschule zu richten
@@ -1115,6 +1140,14 @@ und sollen Zweck, Lernziele, Inhalt, Methoden und Organisation darstellen, die A
 Ausgaben und die Kostendeckung enthalten.
 2 Die Abteilung Berufsbildung und Mittelschule entscheidet über die Ausrichtung von
 Beiträgen.
+
+18)
+
+28
+
+SR 419.1
+
+422.211
 § 80b * Bildungsgutscheine
 a) Voraussetzungen zur Einlösung und Auftrag an Dritte *
 1 Teilnehmende an Kursen zum Erwerb und den Erhalt von Grundkompetenzen Erwachsener können bei akkreditierten Bildungsanbietenden im Kanton Aargau oder
@@ -1130,17 +1163,9 @@ e)
 einen von der Abteilung Berufsbildung und Mittelschule bewilligten Grundkompetenzkurs gemäss § 80 Abs. 2 besuchen, und
 f)
 mindestens 60 % des Grundkompetenzkurses besucht haben.
-2
-Pro Kalenderjahr kann ein Bildungsgutschein eingelöst werden. Nach Abschluss eines Grundkompetenzkurses kann ein zweiter Bildungsgutschein im gleichen Kalenderjahr eingelöst werden.
+2 Pro Kalenderjahr kann ein Bildungsgutschein eingelöst werden. Nach Abschluss eines Grundkompetenzkurses kann ein zweiter Bildungsgutschein im gleichen Kalenderjahr eingelöst werden.
 3 Die Abteilung Berufsbildung und Mittelschule kann Dritte mittels Leistungsvertrag
 mit der Konzeption und Umsetzung des Bildungsgutscheinsystems betrauen.
-17)
-
-28
-
-SR 419.1
-
-422.211
 § 80c * b) Akkreditierung von Bildungsanbietenden *
 1 Die Abteilung Berufsbildung und Mittelschule akkreditiert Bildungsanbietende,
 wenn sie
@@ -1160,6 +1185,10 @@ gut erreichbar sind, und
 f) * bereit sind, insbesondere für die Kursbewilligung und -administration sowie die
 Berichterstattung mit Dritten gemäss § 80b Abs. 3 zusammen zu arbeiten.
 2 Die Gesuchsunterlagen zur Akkreditierung richten sich nach den Vorgaben der Abteilung Berufsbildung und Mittelschule.
+
+29
+
+422.211
 § 80d * Aufsicht
 1 Die Abteilung Berufsbildung und Mittelschule beaufsichtigt die kantonal finanzierten Weiterbildungsangebote. Sie kann insbesondere:
 a)
@@ -1182,9 +1211,6 @@ nachweisen und einen Vorschlag über die Ausgaben und die Kostendeckung enthalte
 3 Die Abteilung Berufsbildung und Mittelschule entscheidet über die Ausrichtung von
 Beiträgen. *
 
-29
-
-422.211
 5. Schluss- und Übergangsbestimmungen
 § 82
 Publikation und Inkrafttreten
@@ -2270,6 +2296,17 @@ Beschluss
 21.05.2025
 21.05.2025
 21.05.2025
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
 
 34
 
@@ -2309,6 +2346,17 @@ Inkrafttreten
 01.08.2025
 01.08.2025
 01.08.2025
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
 
 Element
 § 37 Abs. 1
@@ -2346,6 +2394,17 @@ Titel 4.3.1.
 § 82 Abs. 1
 § 82 Abs. 2
 § 82 Abs. 4
+Ingress
+§ 11
+§ 11 Abs. 1
+§ 15 Abs. 1bis
+§ 26b
+§ 26b Abs. 1
+§ 26b Abs. 1bis
+§ 26b Abs. 2
+§ 26b Abs. 3
+§ 26c
+§ 33a
 
 Änderung
 geändert
@@ -2382,6 +2441,17 @@ geändert
 eingefügt
 geändert
 aufgehoben
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -2420,11 +2490,23 @@ AGS Fundstelle
 2025/04-14
 2025/04-14
 2025/04-14
+2026/05-11
+2026/05-10
+2026/05-10
+2026/05-10
+2026/05-10
+2026/05-10
+2026/05-10
+2026/05-10
+2026/05-10
+2026/05-10
+2026/05-11
 
 422.211
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Ingress
 Ingress
 Ingress
 Ingress
@@ -2455,6 +2537,8 @@ Ingress
 § 7b Abs. 2
 § 9 Abs. 2
 § 11
+§ 11
+§ 11 Abs. 1
 § 11 Abs. 1
 § 11 Abs. 1
 § 11a
@@ -2477,6 +2561,7 @@ Ingress
 § 12c
 § 13
 § 13a
+§ 15 Abs. 1bis
 § 16 Abs. 1
 § 16 Abs. 1, lit. b)
 § 16 Abs. 1, lit. d)
@@ -2484,10 +2569,6 @@ Ingress
 § 16 Abs. 2
 § 16 Abs. 2
 § 16 Abs. 2, lit. a)
-§ 16 Abs. 2, lit. b)
-§ 16 Abs. 2, lit. c)
-§ 16 Abs. 2, lit. d)
-§ 18
 
 Beschluss
 07.11.2007
@@ -2495,6 +2576,7 @@ Beschluss
 03.05.2017
 13.03.2024
 21.05.2025
+13.05.2026
 18.03.2020
 18.03.2020
 18.03.2020
@@ -2521,28 +2603,31 @@ Beschluss
 21.05.2025
 18.03.2020
 21.05.2025
+13.05.2026
 18.03.2020
 21.05.2025
-18.03.2020
-21.05.2025
-21.05.2025
-21.05.2025
-18.03.2020
-18.03.2020
-21.05.2025
-18.03.2020
-21.05.2025
-18.03.2020
-21.05.2025
-18.03.2020
-21.05.2025
-18.03.2020
+13.05.2026
 18.03.2020
 21.05.2025
 21.05.2025
 21.05.2025
 18.03.2020
+18.03.2020
 21.05.2025
+18.03.2020
+21.05.2025
+18.03.2020
+21.05.2025
+18.03.2020
+21.05.2025
+18.03.2020
+18.03.2020
+21.05.2025
+21.05.2025
+21.05.2025
+18.03.2020
+21.05.2025
+13.05.2026
 21.05.2025
 21.05.2025
 21.05.2025
@@ -2550,10 +2635,6 @@ Beschluss
 18.03.2020
 21.05.2025
 18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-21.05.2025
 
 Inkrafttreten
 01.01.2008
@@ -2561,6 +2642,7 @@ Inkrafttreten
 01.08.2018
 01.07.2024
 01.08.2025
+01.08.2026
 01.08.2020
 01.08.2020
 01.08.2020
@@ -2587,28 +2669,31 @@ Inkrafttreten
 01.08.2025
 01.08.2020
 01.08.2025
+01.08.2026
 01.08.2020
 01.08.2025
-01.08.2020
-01.08.2025
-01.08.2025
-01.08.2025
-01.08.2020
-01.08.2020
-01.08.2025
-01.08.2020
-01.08.2025
-01.08.2020
-01.08.2025
-01.08.2020
-01.08.2025
-01.08.2020
+01.08.2026
 01.08.2020
 01.08.2025
 01.08.2025
 01.08.2025
 01.08.2020
+01.08.2020
 01.08.2025
+01.08.2020
+01.08.2025
+01.08.2020
+01.08.2025
+01.08.2020
+01.08.2025
+01.08.2020
+01.08.2020
+01.08.2025
+01.08.2025
+01.08.2025
+01.08.2020
+01.08.2025
+01.08.2026
 01.08.2025
 01.08.2025
 01.08.2025
@@ -2616,10 +2701,6 @@ Inkrafttreten
 01.08.2020
 01.08.2025
 01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2025
 
 Änderung
 Erstfassung
@@ -2633,6 +2714,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 aufgehoben
 geändert
@@ -2653,6 +2735,8 @@ geändert
 geändert
 geändert
 Titel geändert
+Titel geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -2675,6 +2759,7 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2682,10 +2767,6 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
 
 AGS Fundstelle
 2007 S. 397
@@ -2693,6 +2774,7 @@ AGS Fundstelle
 2017/8-03
 2024/04-03
 2025/04-14
+2026/05-11
 2020/5-09
 2020/5-09
 2020/5-09
@@ -2719,28 +2801,31 @@ AGS Fundstelle
 2025/04-14
 2020/5-09
 2025/04-14
+2026/05-10
 2020/5-09
 2025/04-14
-2020/5-09
-2025/04-14
-2025/04-14
-2025/04-14
-2020/5-09
-2020/5-09
-2025/04-14
-2020/5-09
-2025/04-14
-2020/5-09
-2025/04-14
-2020/5-09
-2025/04-14
-2020/5-09
+2026/05-10
 2020/5-09
 2025/04-14
 2025/04-14
 2025/04-14
 2020/5-09
+2020/5-09
 2025/04-14
+2020/5-09
+2025/04-14
+2020/5-09
+2025/04-14
+2020/5-09
+2025/04-14
+2020/5-09
+2020/5-09
+2025/04-14
+2025/04-14
+2025/04-14
+2020/5-09
+2025/04-14
+2026/05-10
 2025/04-14
 2025/04-14
 2025/04-14
@@ -2748,15 +2833,15 @@ AGS Fundstelle
 2020/5-09
 2025/04-14
 2020/5-09
-2020/5-09
-2020/5-09
-2020/5-09
-2025/04-14
 
 35
 
 422.211
 Element
+§ 16 Abs. 2, lit. b)
+§ 16 Abs. 2, lit. c)
+§ 16 Abs. 2, lit. d)
+§ 18
 § 19
 § 19 Abs. 1, lit. d)
 § 19 Abs. 1, lit. d)
@@ -2766,6 +2851,12 @@ Element
 Titel 2.3.
 § 26a
 § 26b
+§ 26b
+§ 26b Abs. 1
+§ 26b Abs. 1bis
+§ 26b Abs. 2
+§ 26b Abs. 3
+§ 26c
 § 27
 § 27a
 § 27a
@@ -2784,6 +2875,7 @@ Titel 2.3.
 § 32
 § 33 Abs. 1
 § 33 Abs. 2
+§ 33a
 § 34 Abs. 1
 § 34 Abs. 1
 § 34 Abs. 2
@@ -2813,21 +2905,14 @@ Titel 4.1.
 § 46
 § 46 Abs. 1, lit. a)
 § 46 Abs. 1, lit. b)
-§ 46 Abs. 1, lit. b)
-§ 46 Abs. 1, lit. c)
-§ 46 Abs. 1, lit. f)
-§ 46 Abs. 1, lit. f)
-§ 46 Abs. 1, lit. f)
-§ 46 Abs. 1, lit. i)
-§ 46 Abs. 1, lit. i)
-§ 46 Abs. 1, lit. i)
-§ 47
-§ 48
-§ 49 Abs. 1
 
 36
 
 Beschluss
+18.03.2020
+18.03.2020
+18.03.2020
+21.05.2025
 21.05.2025
 04.05.2016
 21.05.2025
@@ -2837,6 +2922,12 @@ Beschluss
 21.05.2025
 14.05.2014
 18.03.2020
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
+13.05.2026
 21.05.2025
 18.03.2020
 21.05.2025
@@ -2855,6 +2946,7 @@ Beschluss
 18.03.2020
 03.05.2017
 19.05.2010
+13.05.2026
 19.05.2010
 14.05.2014
 14.05.2014
@@ -2884,19 +2976,12 @@ Beschluss
 13.03.2024
 14.05.2014
 09.11.2016
-18.03.2020
-14.01.2015
-07.11.2012
-09.11.2016
-18.03.2020
-07.11.2012
-09.11.2016
-18.03.2020
-14.01.2015
-13.03.2024
-21.05.2025
 
 Inkrafttreten
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2025
 01.08.2025
 01.08.2016
 01.08.2025
@@ -2906,6 +2991,12 @@ Inkrafttreten
 01.08.2025
 01.08.2014
 01.08.2020
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
+01.08.2026
 01.08.2025
 01.08.2020
 01.08.2025
@@ -2924,6 +3015,7 @@ Inkrafttreten
 01.08.2020
 01.08.2018
 01.08.2010
+01.08.2026
 01.08.2010
 01.08.2014
 01.08.2014
@@ -2953,19 +3045,12 @@ Inkrafttreten
 01.07.2024
 01.08.2014
 01.01.2017
-01.08.2020
-01.03.2015
-01.01.2013
-01.01.2017
-01.08.2020
-01.01.2013
-01.01.2017
-01.08.2020
-01.03.2015
-01.07.2024
-01.01.2026
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
 Titel geändert
 geändert
 geändert
@@ -2976,11 +3061,17 @@ geändert
 eingefügt
 eingefügt
 Titel geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 Titel geändert
 eingefügt
 Titel geändert
 eingefügt
+Titel geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2993,6 +3084,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -3021,20 +3113,13 @@ aufgehoben
 totalrevidiert
 aufgehoben
 geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 
 AGS Fundstelle
+2020/5-09
+2020/5-09
+2020/5-09
+2025/04-14
 2025/04-14
 2016/3-24
 2025/04-14
@@ -3044,6 +3129,12 @@ AGS Fundstelle
 2025/04-14
 2014/3-18
 2020/5-09
+2026/05-10
+2026/05-10
+2026/05-10
+2026/05-10
+2026/05-10
+2026/05-10
 2025/04-14
 2020/5-09
 2025/04-14
@@ -3062,6 +3153,7 @@ AGS Fundstelle
 2020/5-09
 2017/8-03
 2010 S. 89
+2026/05-11
 2010 S. 89
 2014/3-18
 2014/3-18
@@ -3091,20 +3183,20 @@ AGS Fundstelle
 2024/04-03
 2014/3-18
 2016/7-43
-2020/5-09
-2015/1-06
-2012/7-29
-2016/7-43
-2020/5-09
-2012/7-29
-2016/7-43
-2020/5-09
-2015/1-06
-2024/04-03
-2025/04-14
 
 422.211
 Element
+§ 46 Abs. 1, lit. b)
+§ 46 Abs. 1, lit. c)
+§ 46 Abs. 1, lit. f)
+§ 46 Abs. 1, lit. f)
+§ 46 Abs. 1, lit. f)
+§ 46 Abs. 1, lit. i)
+§ 46 Abs. 1, lit. i)
+§ 46 Abs. 1, lit. i)
+§ 47
+§ 48
+§ 49 Abs. 1
 § 49 Abs. 1, lit. a)
 § 49 Abs. 1, lit. b)
 § 49 Abs. 1, lit. c)
@@ -3161,19 +3253,19 @@ Titel 4.2.3.
 § 69 Abs. 1
 § 69 Abs. 1
 § 69 Abs. 1, lit. a)
-§ 69 Abs. 1, lit. b)
-§ 69 Abs. 1, lit. c)
-§ 69 Abs. 2
-Titel 4.2.6.
-Titel 4.2.6.
-§ 70a
-§ 70b
-§ 70c
-Titel 4.3.1.
-Titel 4.3.1.
-§ 71 Abs. 1
 
 Beschluss
+18.03.2020
+14.01.2015
+07.11.2012
+09.11.2016
+18.03.2020
+07.11.2012
+09.11.2016
+18.03.2020
+14.01.2015
+13.03.2024
+21.05.2025
 21.05.2025
 21.05.2025
 21.05.2025
@@ -3230,19 +3322,19 @@ Beschluss
 14.05.2014
 03.07.2024
 14.05.2014
-14.05.2014
-14.05.2014
-19.05.2010
-19.05.2010
-21.05.2025
-19.05.2010
-21.05.2025
-21.05.2025
-04.05.2016
-21.05.2025
-04.05.2016
 
 Inkrafttreten
+01.08.2020
+01.03.2015
+01.01.2013
+01.01.2017
+01.08.2020
+01.01.2013
+01.01.2017
+01.08.2020
+01.03.2015
+01.07.2024
+01.01.2026
 01.01.2026
 01.01.2026
 01.01.2026
@@ -3299,19 +3391,19 @@ Inkrafttreten
 01.08.2014
 01.10.2024
 01.08.2014
-01.08.2014
-01.08.2014
-01.08.2010
-01.08.2010
-01.08.2025
-01.08.2010
-01.08.2025
-01.08.2025
-01.08.2016
-01.08.2025
-01.08.2016
 
 Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3368,19 +3460,19 @@ geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 
 AGS Fundstelle
+2020/5-09
+2015/1-06
+2012/7-29
+2016/7-43
+2020/5-09
+2012/7-29
+2016/7-43
+2020/5-09
+2015/1-06
+2024/04-03
+2025/04-14
 2025/04-14
 2025/04-14
 2025/04-14
@@ -3437,22 +3529,22 @@ AGS Fundstelle
 2014/3-18
 2024/07-05
 2014/3-18
-2014/3-18
-2014/3-18
-2010 S. 89
-2010 S. 89
-2025/04-14
-2010 S. 89
-2025/04-14
-2025/04-14
-2016/3-24
-2025/04-14
-2016/3-24
 
 37
 
 422.211
 Element
+§ 69 Abs. 1, lit. b)
+§ 69 Abs. 1, lit. c)
+§ 69 Abs. 2
+Titel 4.2.6.
+Titel 4.2.6.
+§ 70a
+§ 70b
+§ 70c
+Titel 4.3.1.
+Titel 4.3.1.
+§ 71 Abs. 1
 § 71 Abs. 1
 § 71 Abs. 2
 § 71 Abs. 2bis
@@ -3492,6 +3584,17 @@ Element
 38
 
 Beschluss
+14.05.2014
+14.05.2014
+19.05.2010
+19.05.2010
+21.05.2025
+19.05.2010
+21.05.2025
+21.05.2025
+04.05.2016
+21.05.2025
+04.05.2016
 21.05.2025
 21.05.2025
 21.05.2025
@@ -3529,6 +3632,17 @@ Beschluss
 21.05.2025
 
 Inkrafttreten
+01.08.2014
+01.08.2014
+01.08.2010
+01.08.2010
+01.08.2025
+01.08.2010
+01.08.2025
+01.08.2025
+01.08.2016
+01.08.2025
+01.08.2016
 01.08.2025
 01.08.2025
 01.08.2025
@@ -3566,6 +3680,17 @@ Inkrafttreten
 01.08.2025
 
 Änderung
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -3603,6 +3728,17 @@ geändert
 eingefügt
 
 AGS Fundstelle
+2014/3-18
+2014/3-18
+2010 S. 89
+2010 S. 89
+2025/04-14
+2010 S. 89
+2025/04-14
+2025/04-14
+2016/3-24
+2025/04-14
+2016/3-24
 2025/04-14
 2025/04-14
 2025/04-14
