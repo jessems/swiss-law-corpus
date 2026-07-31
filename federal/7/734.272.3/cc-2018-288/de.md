@@ -4,8 +4,8 @@ sr: "734.272.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/288"
 title: "Verordnung des UVEK vom 30. April 2018 über elektrische Niederspannungsinstallationen"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-288-20240101-de-xml-2.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2018-288-20260801-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des UVEK <br>über elektrische Niederspannungsinstallationen
 
-vom 30. April 2018 (Stand am 1. Januar 2024)
+vom 30. April 2018 (Stand am 1. August 2026)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation (UVEK),
 
@@ -59,23 +59,27 @@ Der Anmeldung zur Praxisprüfung sind beizulegen:
   - 1. Modul 1: Sicherheit und Regeln der Technik,
   - 2. Modul 2: Installations- und Sicherheitskontrolle,
   - 3. Modul 3: Installations- und Sicherheitsexpertise;
-- d. die Disposition für die Praxisarbeit.
+- d.[^3] die Beschreibung des Praxisprojekts.
 
-###### Art. 4 Umfang
+###### Art. 4[^4] Umfang
 
-<sup>1</sup> Vor der Prüfung ist eine schriftliche Praxisarbeit einzureichen. Sie ist Bestandteil der Prüfung.
-
-<sup>2</sup>
+<sup>1</sup>
 
 Die Praxisprüfung umfasst:
 
-- a. die Präsentation der Praxisarbeit mit anschliessendem Fachgespräch: 80 Minuten;
-- b. eine Fallarbeit im Bereich Normen und Sicherheit: Arbeitsvorbereitung: 60 Minuten; schriftlich/praktisch/mündlich: 80 Minuten;
-- c. eine Prüfung im Bereich Sicherheit, Installation und praktische Elektrotechnik: schriftlich/praktisch/mündlich, 80 Minuten;
-- d. eine Fallstudie im Bereich Installation und Sicherheit: Arbeitsvorbereitung: 60 Minuten; schriftlich/mündlich: 80 Minuten;
-- e. eine technische Projektanalyse: Arbeitsvorbereitung: 60 Minuten; schriftlich/mündlich, 80 Minuten.
+- a. eine Prüfung im Bereich Sicherheit, Installation und praktische Elektrotechnik;
+- b. die Präsentation des Praxisprojekts mit anschliessendem Fachgespräch;
+- c. eine Fallarbeit im Bereich Normen und Sicherheit;
+- d. eine Fallstudie im Bereich Installation und Sicherheit;
+- e. eine technische Projektanalyse.
 
-<sup>3</sup> Die Kommission für Qualitätssicherung (QSK) des Verbands Schweizerischer Elektro-Installationsfirmen (VSEI) bestimmt die Prüfungsaufgaben sowie den Prüfungsablauf und bezeichnet die Experten und Expertinnen für die einzelnen Prüfungen.
+<sup>2</sup> Jeder Prüfungsteil dauert 60 Minuten.
+
+<sup>3</sup> Die Prüfungteile erfolgen mündlich. Die Prüfungsteile nach Absatz 1 Buchstaben a und c–e können schriftliche und praktische Prüfungselemente enthalten.
+
+<sup>4</sup> Die Unterlagen für die Arbeitsvorbereitung der Prüfungsteile nach Absatz 1 Buchstaben c–e werden mindestens sieben Arbeitstage vor dem Prüfungstermin auf der Prüfungsplattform des Verbands EIT.swiss elektronisch zur Verfügung gestellt.
+
+<sup>5</sup> Die Kommission für Qualitätssicherung des Verbands EIT.swiss bestimmt die Prüfungsaufgaben sowie den Prüfungsablauf und bezeichnet die Experten und Expertinnen für die einzelnen Prüfungen.
 
 # 3. Abschnitt: Prüfungen zur Erlangung der eingeschränkten Installationsbewilligungen
 
@@ -87,7 +91,7 @@ Die Prüfungskommission setzt sich zusammen aus:
 
 - a. dem Geschäftsführer oder der Geschäftsführerin des Eidgenössischen Starkstrominspektorats (Inspektorat);
 - b. zwei vom Geschäftsführer oder der Geschäftsführerin bestimmten fachkundigen oder kontrollberechtigten Mitarbeitern oder Mitarbeiterinnen des Inspektorats;
-- c.[^3] zwei sachverständigen Vertretern oder Vertreterinnen der branchenüblichen Organisationen der Arbeitswelt (OdA).
+- c.[^5] zwei sachverständigen Vertretern oder Vertreterinnen der branchenüblichen Organisationen der Arbeitswelt (OdA).
 
 <sup>2</sup> Den Vorsitz der Prüfungskommission hat der Geschäftsführer oder die Geschäftsführerin des Inspektorats.
 
@@ -118,15 +122,15 @@ Die Prüfung umfasst:
 - b. den sicheren Umgang mit Elektrizität;
 - c. die Installationsvorschriften und -normen;
 - d. die Installationskontrolle und Messkunde;
-- e. die Anschlusstechnik und Materialkunde.[^4]
+- e. die Anschlusstechnik und Materialkunde.[^6]
 
-<sup>3</sup> Die Prüfungskommission legt die Dauer der einzelnen Prüfungsteile fest.[^5]
+<sup>3</sup> Die Prüfungskommission legt die Dauer der einzelnen Prüfungsteile fest.[^7]
 
 ###### Art. 8 Prüfung für das Erstellen besonderer elektrischer Installationen und für das Anschliessen von elektrischen Erzeugnissen
 
 <sup>1</sup> Bei der Prüfung für das Erstellen besonderer elektrischer Installationen und für das Anschliessen von elektrischen Erzeugnissen wird geprüft, ob die betreffende Person über die dafür notwendigen Fähigkeiten und Kenntnisse verfügt.
 
-<sup>2</sup> Bezüglich der Fächerstruktur und der Dauer der einzelnen Prüfungsteile gilt Artikel 7 Absatz 2 und 3 sinngemäss.[^6]
+<sup>2</sup> Bezüglich der Fächerstruktur und der Dauer der einzelnen Prüfungsteile gilt Artikel 7 Absatz 2 und 3 sinngemäss.[^8]
 
 <sup>3</sup> Die Anforderungen und der Prüfungsstoff werden jeweils nach Art der Installation, für welche die Prüfung abgelegt werden soll, von der Prüfungskommission bestimmt.
 
@@ -134,9 +138,9 @@ Die Prüfung umfasst:
 
 <sup>1</sup> Die Prüfungskommission organisiert die Prüfungen mindestens einmal jährlich.
 
-<sup>2</sup> Die Anmeldung zur Prüfung kann schriftlich oder elektronisch erfolgen. Ihr sind die Unterlagen beizufügen, die belegen, dass die Zulassungsvoraussetzungen erfüllt sind, insbesondere Fähigkeitszeugnisse, Diplome, Arbeitszeugnisse zum Praxisnachweis.[^7]
+<sup>2</sup> Die Anmeldung zur Prüfung kann schriftlich oder elektronisch erfolgen. Ihr sind die Unterlagen beizufügen, die belegen, dass die Zulassungsvoraussetzungen erfüllt sind, insbesondere Fähigkeitszeugnisse, Diplome, Arbeitszeugnisse zum Praxisnachweis.[^9]
 
-<sup>3</sup> Die Prüfungskommission entscheidet über die Zulassung der Kandidaten und Kandidatinnen zur Prüfung und teilt ihnen den Entscheid spätestens vier Wochen vor der Prüfung schriftlich mit. Hat der Kandidat oder die Kandidatin einer elektronischen Übermittlung zugestimmt, so kann die Mitteilung auf diesem Weg erfolgen.[^8]
+<sup>3</sup> Die Prüfungskommission entscheidet über die Zulassung der Kandidaten und Kandidatinnen zur Prüfung und teilt ihnen den Entscheid spätestens vier Wochen vor der Prüfung schriftlich mit. Hat der Kandidat oder die Kandidatin einer elektronischen Übermittlung zugestimmt, so kann die Mitteilung auf diesem Weg erfolgen.[^10]
 
 <sup>4</sup> Die Prüfungen werden in Deutsch, Französisch oder Italienisch durchgeführt.
 
@@ -212,9 +216,9 @@ Es ist für folgende Kontrollen zu erstellen:
 
 # 5. Abschnitt: Gebühren
 
-###### Art. 15[^9]
+###### Art. 15[^11]
 
-<sup>1</sup> Das Inspektorat erhebt für die Durchführung der Prüfungen Gebühren nach den Artikeln 9 und 10 der Verordnung vom 7. Dezember 1992[^10] über das Eidgenössische Starkstrominspektorat. Es verlangt bei der Anmeldung die Vorauszahlung der Prüfungsgebühr.
+<sup>1</sup> Das Inspektorat erhebt für die Durchführung der Prüfungen Gebühren nach den Artikeln 9 und 10 der Verordnung vom 7. Dezember 1992[^12] über das Eidgenössische Starkstrominspektorat. Es verlangt bei der Anmeldung die Vorauszahlung der Prüfungsgebühr.
 
 <sup>2</sup> Die Gebühr wird ermässigt, wenn der Kandidat oder die Kandidatin aus triftigen Gründen, die nach der Anmeldung eingetreten sind, nicht an der Prüfung teilnehmen kann. In diesem Fall wird der entsprechende Teil der Vorauszahlung zurückerstattet.
 
@@ -222,7 +226,7 @@ Es ist für folgende Kontrollen zu erstellen:
 
 ###### Art. 16 Aufhebung bisherigen Rechts
 
-Die Verordnung des UVEK vom 15. Mai 2002[^11] über elektrische Niederspannungsinstallationen wird aufgehoben.
+Die Verordnung des UVEK vom 15. Mai 2002[^13] über elektrische Niederspannungsinstallationen wird aufgehoben.
 
 ###### Art. 17 Inkrafttreten
 
@@ -230,12 +234,14 @@ Diese Verordnung tritt am 1. Juni 2018 in Kraft.
 
 [^1]: SR 734.27
 [^2]: SR 412.101
-[^3]: Fassung gemäss Ziff. I der V des UVEK vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 767).
-[^4]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
-[^5]: Eingefügt durch Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
+[^3]: Fassung gemäss Ziff. I der V des UVEK vom 27. Mai 2026, in Kraft seit 1. Aug. 2026 (AS 2026 303).
+[^4]: Fassung gemäss Ziff. I der V des UVEK vom 27. Mai 2026, in Kraft seit 1. Aug. 2026 (AS 2026 303).
+[^5]: Fassung gemäss Ziff. I der V des UVEK vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 767).
 [^6]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
-[^7]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
+[^7]: Eingefügt durch Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
 [^8]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
 [^9]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
-[^10]: SR 734.24
-[^11]: [AS 2002 1367; 2004 2147]
+[^10]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
+[^11]: Fassung gemäss Ziff. I der V des UVEK vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 801).
+[^12]: SR 734.24
+[^13]: [AS 2002 1367; 2004 2147]
