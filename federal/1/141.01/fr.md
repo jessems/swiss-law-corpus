@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/405"
 title: "Ordonnance du 17 juin 2016 sur la nationalité suisse (Ordonnance sur la nationalité, OLN)"
 short: "OLN"
 lang: "fr"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20190709/fr/xml/fedlex-data-admin-ch-eli-cc-2016-405-20190709-fr-xml-2.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2016-405-20260801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la nationalité suisse
 
 (Ordonnance sur la nationalité, OLN)
 
-du 17 juin 2016 (Etat le 9 juillet 2019)
+du 17 juin 2016 (État le 1<sup>er</sup> août 2026)
 
 Le Conseil fédéral suisse,
 
@@ -32,7 +32,7 @@ La présente ordonnance:
 
 - a. fixe les conditions d’octroi de l’autorisation fédérale de naturalisation, ainsi que celles de la naturalisation facilitée et de la réintégration par la Confédération;
 - b. réglemente les procédures qui relèvent de la compétence de la Confédération;
-- c. régit les émoluments perçus pour les décisions du Secrétariat d’Etat aux migrations (SEM) prises en première instance et ressortissant à la LN.
+- c. régit les émoluments perçus pour les décisions du Secrétariat d’État aux migrations (SEM) prises en première instance et ressortissant à la LN.
 
 # Chapitre 2 Critères d’intégration et autres conditions
 
@@ -89,7 +89,7 @@ L’intégration du requérant n’est pas non plus considérée comme réussie 
 
 Comptent notamment parmi les valeurs de la Constitution les principes de base, les droits fondamentaux et les obligations qui suivent:
 
-- a. les principes de l’Etat de droit, de même que l’ordre démocratico-libéral de la Suisse;
+- a. les principes de l’État de droit, de même que l’ordre démocratico-libéral de la Suisse;
 - b. les droits fondamentaux, tels que l’égalité entre les femmes et les hommes, le droit à la vie et à la liberté personnelle, la liberté de conscience et de croyance, ainsi que la liberté d’opinion;
 - c. les obligations liées au service militaire ou civil et la scolarité obligatoire.
 
@@ -246,15 +246,21 @@ Lorsque le requérant séjourne à l’étranger pour une durée maximale d’un
 
 <sup>1</sup>
 
-L’autorité cantonale compétente rédige le rapport d’enquête. Celui-ci comprend l’identité (nom, prénom, date de naissance, état civil, nationalité) du requérant et des informations actuelles sur le respect des conditions de naturalisation, notamment:
+L’autorité cantonale compétente rédige le rapport d’enquête. Celui-ci contient:
 
-- a. le type d’autorisation relevant du droit des étrangers (art. 9, al. 1, let. a, LN);
-- b. la durée du séjour en Suisse (art. 9, al. 1, let. b, et 2, LN);
-- c. le respect de la sécurité et de l’ordre publics (art. 4);
-- d. le respect des valeurs de la Constitution (art. 5);
-- e. les compétences linguistiques (art. 6);
-- f. la participation à la vie économique ou l’acquisition d’une formation (art. 7);
-- g. l’encouragement et le soutien de l’intégration des membres de la famille (art. 8).
+- a.
+  les informations suivantes relatives à l’identité du requérant:
+  - 1. le nom, les prénoms, l’adresse, la date de naissance, l’état civil, la nationalité, le numéro de téléphone, l’adresse électronique, et
+  - 2. le numéro AVS ou, à défaut, le numéro personnel dans le SYMIC;
+- b.
+  des informations actuelles sur le respect des conditions de naturalisation, notamment:
+  - 1. le type d’autorisation relevant du droit des étrangers (art. 9, al. 1, let. a, LN),
+  - 2. la durée du séjour en Suisse (art. 9, al. 1, let. b, et 2, LN),
+  - 3. le respect de la sécurité et de l’ordre publics (art. 4),
+  - 4. le respect des valeurs de la Constitution (art. 5),
+  - 5. les compétences linguistiques (art. 6),
+  - 6. la participation à la vie économique ou l’acquisition d’une formation (art. 7),
+  - 7. l’encouragement et le soutien de l’intégration des membres de la famille (art. 8).[^7]
 
 <sup>2</sup> Le rapport d’enquête renseigne sur le degré de familiarisation avec les conditions de vie en Suisse (art. 2).
 
@@ -317,13 +323,13 @@ Si l’autorité cantonale de naturalisation ou la représentation suisse à l�
 
 <sup>2</sup> Il statue sur une naturalisation facilitée ou une réintégration, en règle générale, dans un délai de douze mois à compter de la réception du rapport d’enquête de l’autorité cantonale compétente ou de la représentation suisse à l’étranger.
 
-## Section 5 Emoluments
+## Section 5 Émoluments
 
 ###### Art. 24 Applicabilité de l’ordonnance générale sur les émoluments
 
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^7] sont applicables, pour autant que la présente ordonnance ne prévoie pas de réglementation particulière.
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^8] sont applicables, pour autant que la présente ordonnance ne prévoie pas de réglementation particulière.
 
-###### Art. 25 Emoluments perçus (art. 35, al. 1 et 2, LN)
+###### Art. 25 Émoluments perçus (art. 35, al. 1 et 2, LN)
 
 <sup>1</sup> Le SEM perçoit les émoluments suivants:
 
@@ -333,8 +339,8 @@ Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu
 | 1. aux personnes qui sont majeures au moment du dépôt de la demande | 100 |
 | 2. aux conjoints qui déposent une demande ensemble | 150 |
 | 3. aux personnes qui sont mineures au moment du dépôt de la demande | 50 |
-| b.[^8] pour les décisions de naturalisation facilitée selon l’art. 21 LN | 500 |
-| c. pour les décisions relatives aux autres types de naturalisation facilitée ainsi que de réintégration de personnes qui sont:[^9] |  |
+| b.[^9] pour les décisions de naturalisation facilitée selon l’art. 21 LN | 500 |
+| c. pour les décisions relatives aux autres types de naturalisation facilitée ainsi que de réintégration de personnes qui sont:[^10] |  |
 | 1. majeures au moment du dépôt de la demande | 500 |
 | 2. mineures au moment du dépôt de la demande | 250 |
 | d. pour le refus d’octroyer une autorisation fédérale de naturalisation | 300 |
@@ -350,9 +356,9 @@ Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu
 | a. pour l’établissement du rapport d’enquête par le canton de domicile, suivant l’ampleur du travail | au plus 400 |
 | b. pour la vérification des faits d’état civil des personnes domiciliées à l’étranger | 100 |
 
-###### Art. 26 Emoluments des représentations suisses à l’étranger
+###### Art. 26 Émoluments des représentations suisses à l’étranger
 
-Pour leurs prestations en lien avec les naturalisations, les représentations suisses à l’étranger perçoivent les émoluments selon l’ordonnance du 7 octobre 2015 sur les émoluments du Département fédéral des affaires étrangères[^10].
+Pour leurs prestations en lien avec les naturalisations, les représentations suisses à l’étranger perçoivent les émoluments selon l’ordonnance du 7 octobre 2015 sur les émoluments du Département fédéral des affaires étrangères[^11].
 
 ###### Art. 27 Encaissement (art. 35, al. 3, LN)
 
@@ -368,7 +374,7 @@ Le SEM perçoit à l’avance:
 
 <sup>3</sup> Il fixe un délai approprié en vue du paiement anticipé des émoluments prévu à l’al. 2. Il n’entre pas en matière sur une demande de naturalisation si le paiement n’est pas effectué dans les délais prescrits.
 
-<sup>4</sup> A l’étranger, les émoluments sont payables dans la monnaie locale. Dans les pays dont la devise n’est pas convertible, la représentation suisse peut percevoir les émoluments dans une autre monnaie après consultation du DFAE.[^11]
+<sup>4</sup> À l’étranger, les émoluments sont payables dans la monnaie locale. Dans les pays dont la devise n’est pas convertible, la représentation suisse peut percevoir les émoluments dans une autre monnaie après consultation du DFAE.[^12]
 
 <sup>5</sup> Les cours de change au titre de l’al. 4 sont fixés par les représentations diplomatiques ou consulaires de la Suisse selon les instructions du DFAE.
 
@@ -390,12 +396,12 @@ Si l’autorité cantonale compétente prélève un émolument pour l’examen d
 
 Porte gravement atteinte aux intérêts ou au renom de la Suisse quiconque:
 
-- a. commet un crime ou un délit visés aux art. 266, 266<sup>bis</sup>, 272 à 274, 275, 275<sup>bis</sup> et 275<sup>ter</sup> du code pénal (CP)[^12];
+- a. commet un crime ou un délit visés aux art. 266, 266<sup>bis</sup>, 272 à 274, 275, 275<sup>bis</sup> et 275<sup>ter</sup> du code pénal (CP)[^13];
 - b. commet un crime grave dans le cadre d’activités terroristes, d’extrémisme violent ou de criminalité organisée;
 - c. commet un génocide (art. 264 CP), un crime contre l’humanité (art. 264*a* CP), une infraction grave aux conventions de Genève du 12 août 1949 (art. 264*c* CP) ou un autre crime de guerre (art. 264*d* à 264*h* CP);
-- d. menace durablement les bonnes relations de la Suisse avec un Etat étranger par la commission d’un outrage à cet Etat (art. 296 CP).
+- d. menace durablement les bonnes relations de la Suisse avec un État étranger par la commission d’un outrage à cet État (art. 296 CP).
 
-<sup>2</sup> Le retrait présuppose une condamnation entrée en force. Sont exceptés les cas où la poursuite pénale ne pourrait pas aboutir, l’Etat dans lequel les actes ont été commis n’ayant pas la volonté ou n’étant pas en mesure de mener à son terme une procédure pénale ou de répondre aux exigences d’une demande d’entraide judiciaire étrangère, du fait notamment du dysfonctionnement de la totalité ou d’une partie substantielle de l’appareil juridique indépendant.
+<sup>2</sup> Le retrait présuppose une condamnation entrée en force. Sont exceptés les cas où la poursuite pénale ne pourrait pas aboutir, l’État dans lequel les actes ont été commis n’ayant pas la volonté ou n’étant pas en mesure de mener à son terme une procédure pénale ou de répondre aux exigences d’une demande d’entraide judiciaire étrangère, du fait notamment du dysfonctionnement de la totalité ou d’une partie substantielle de l’appareil juridique indépendant.
 
 # Chapitre 5 Dispositions finales
 
@@ -417,14 +423,14 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 23 novembre 2005 sur les émoluments perçus en application de la loi sur la nationalité[^13];
-- 2. l’ordonnance du 20 décembre 2000 relative à l’introduction du passeport 2003[^14].
+- 1. l’ordonnance du 23 novembre 2005 sur les émoluments perçus en application de la loi sur la nationalité[^14];
+- 2. l’ordonnance du 20 décembre 2000 relative à l’introduction du passeport 2003[^15].
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^15]
+…[^16]
 
 [^1]: RS 141.0
 [^2]: Nouvelle teneur selon le ch. II de l’O du 15 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3173).
@@ -432,12 +438,13 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^4]: Nouvelle teneur selon le ch. II de l’O du 15 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3173).
 [^5]: Introduit par le ch. I de l’O du 17 janv. 2018, en vigueur depuis le 15 fév. 2018 (RO 2018 533).
 [^6]: Introduit par le ch. I de l’O du 17 janv. 2018, en vigueur depuis le 15 fév. 2018 (RO 2018 533).
-[^7]: RS 172.041.1
-[^8]: Erratum du 9 juil. 2019 (RO 2019 2105).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2026, en vigueur depuis le 1er août 2026 (RO 2026 344).
+[^8]: RS 172.041.1
 [^9]: Erratum du 9 juil. 2019 (RO 2019 2105).
-[^10]: RS 191.11
-[^11]: Nouvelle teneur selon le ch. I de l’O du 17 janv. 2018, en vigueur depuis le 15 fév. 2018 (RO 2018 533).
-[^12]: RS 311.0
-[^13]: [RO 2005 5239]
-[^14]: [RO 2001 187, 2003 553]
-[^15]: Les mod. peuvent être consultées au RO 2016 2577.
+[^10]: Erratum du 9 juil. 2019 (RO 2019 2105).
+[^11]: RS 191.11
+[^12]: Nouvelle teneur selon le ch. I de l’O du 17 janv. 2018, en vigueur depuis le 15 fév. 2018 (RO 2018 533).
+[^13]: RS 311.0
+[^14]: [RO 2005 5239]
+[^15]: [RO 2001 187, 2003 553]
+[^16]: Les mod. peuvent être consultées au RO 2016 2577.

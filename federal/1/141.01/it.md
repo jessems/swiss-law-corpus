@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/405"
 title: "Ordinanza del 17 giugno 2016 sulla cittadinanza svizzera (Ordinanza sulla cittadinanza, OCit)"
 short: "OCit"
 lang: "it"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20190709/it/xml/fedlex-data-admin-ch-eli-cc-2016-405-20190709-it-xml-2.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20260801/it/xml/fedlex-data-admin-ch-eli-cc-2016-405-20260801-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla cittadinanza svizzera
 
 (Ordinanza sulla cittadinanza, OCit)
 
-del 17 giugno 2016 (Stato 9 luglio 2019)
+del 17 giugno 2016 (Stato 1° agosto 2026)
 
 Il Consiglio federale svizzero,
 
@@ -246,15 +246,21 @@ Il soggiorno all’estero su mandato del datore di lavoro o a scopo di formazion
 
 <sup>1</sup>
 
-Il rapporto d’indagine è steso dall’autorità competente nel Cantone. Contiene le generalità (cognome, nome, data di nascita, stato civile, cittadinanza) del richiedente nonché dati aggiornati riguardanti le condizioni di naturalizzazione, segnatamente:
+Il rapporto d’indagine è steso dall’autorità competente nel Cantone. Esso contiene:
 
-- a. il tipo di permesso conformemente al diritto in materia di stranieri (art. 9 cpv. 1 lett. a LCit);
-- b. la durata del soggiorno in Svizzera (art. 9 cpv. 1 lett. b e 2 LCit);
-- c. l’osservanza della sicurezza e dell’ordine pubblici (art. 4);
-- d. il rispetto dei valori della Costituzione federale (art. 5);
-- e. le competenze linguistiche (art. 6);
-- f. la partecipazione alla vita economica o l’acquisizione di una formazione (art. 7);
-- g. l’incoraggiamento e il sostegno all’integrazione dei membri della famiglia (art. 8).
+- a.
+  i seguenti dati riguardanti l’identità del richiedente:
+  - 1. cognome, nome, indirizzo, data di nascita, stato civile, cittadinanza, numero telefonico, indirizzo e-mail, e
+  - 2. numero AVS o, in via sostitutiva, numero personale SIMIC;
+- b.
+  dati aggiornati riguardanti le condizioni di naturalizzazione, segnatamente:
+  - 1. il tipo di permesso conformemente al diritto in materia di stranieri (art. 9 cpv. 1 lett. a LCit),
+  - 2. la durata del soggiorno in Svizzera (art. 9 cpv. 1 lett. b e 2 LCit),
+  - 3. l’osservanza della sicurezza e dell’ordine pubblici (art. 4),
+  - 4. il rispetto dei valori della Costituzione federale (art. 5),
+  - 5. le competenze linguistiche (art. 6),
+  - 6. la partecipazione alla vita economica o l’acquisizione di una formazione (art. 7),
+  - 7. l’incoraggiamento e il sostegno all’integrazione dei membri della famiglia (art. 8).[^7]
 
 <sup>2</sup> Il rapporto d’indagine contiene altresì informazioni sulla familiarità con le condizioni di vita svizzere (art. 2).
 
@@ -321,7 +327,7 @@ Se è incaricata di effettuare indagini per valutare se sono adempiute le condiz
 
 ###### Art. 24 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^7] sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^8] sugli emolumenti.
 
 ###### Art. 25 Emolumenti riscossi (art. 35 cpv. 1 e 2 LCit)
 
@@ -333,7 +339,7 @@ Per quanto la presente ordinanza non disponga altrimenti, si applicano le dispos
 | 1. persone che al momento della domanda sono maggiorenni | 100 |
 | 2. coniugi che presentano una domanda comune | 150 |
 | 3. persone che al momento della domanda sono minorenni | 50 |
-| b.[^8] per le decisioni di naturalizzazione agevolata secondo l’articolo 21 LCit | 500 |
+| b.[^9] per le decisioni di naturalizzazione agevolata secondo l’articolo 21 LCit | 500 |
 | c. per le decisioni inerenti alle restanti naturalizzazioni agevolate e per le decisioni di reintegrazione di persone che: |  |
 | 1. al momento della domanda sono maggiorenni | 500 |
 | 2. al momento della domanda sono minorenni | 250 |
@@ -352,7 +358,7 @@ Per quanto la presente ordinanza non disponga altrimenti, si applicano le dispos
 
 ###### Art. 26 Emolumenti delle rappresentanze svizzere all’estero
 
-Per le loro prestazioni nel contesto delle naturalizzazioni le rappresentanze all’estero riscuotono emolumenti secondo l’ordinanza del 7 ottobre 2015[^9] sugli emolumenti del DFAE.
+Per le loro prestazioni nel contesto delle naturalizzazioni le rappresentanze all’estero riscuotono emolumenti secondo l’ordinanza del 7 ottobre 2015[^10] sugli emolumenti del DFAE.
 
 ###### Art. 27 Incasso (art. 35 cpv. 3 LCit)
 
@@ -368,7 +374,7 @@ La SEM riscuote in anticipo i seguenti emolumenti:
 
 <sup>3</sup> La SEM fissa un termine adeguato per il versamento anticipato degli emolumenti di cui al capoverso 2. Se il versamento anticipato non è effettuato entro tale termine, la SEM non entra nel merito della domanda di naturalizzazione.
 
-<sup>4</sup> All’estero gli emolumenti devono essere versati nella valuta locale. Nei Paesi senza valuta convertibile gli emolumenti possono essere riscossi in un’altra valuta previa intesa con il DFAE.[^10]
+<sup>4</sup> All’estero gli emolumenti devono essere versati nella valuta locale. Nei Paesi senza valuta convertibile gli emolumenti possono essere riscossi in un’altra valuta previa intesa con il DFAE.[^11]
 
 <sup>5</sup> Il tasso di cambio delle valute di cui al capoverso 4 è fissato dalle rappresentanze diplomatiche e consolari svizzere secondo le istruzioni del DFAE.
 
@@ -390,7 +396,7 @@ Se l’autorità cantonale riscuote un emolumento per il trattamento di una doma
 
 Arreca grave pregiudizio agli interessi o alla buona reputazione della Svizzera chi:
 
-- a. commette un crimine o un delitto secondo gli articoli 266, 266<sup>bis</sup>, 272–274, 275, 275<sup>bis</sup> e 275<sup>ter</sup> del Codice penale (CP)[^11];
+- a. commette un crimine o un delitto secondo gli articoli 266, 266<sup>bis</sup>, 272–274, 275, 275<sup>bis</sup> e 275<sup>ter</sup> del Codice penale (CP)[^12];
 - b. commette un grave crimine nel quadro di attività terroristiche, di estremismo violento o di criminalità organizzata;
 - c. commette un genocidio (art. 264 CP), un crimine contro l’umanità (art. 264*a* CP), una grave violazione delle Convenzioni di Ginevra del 12 agosto 1949 (art. 264*c* CP) o un altro crimine di guerra (art. 264*d–*264*h* CP);
 - d. oltraggia un altro Stato compromettendo in tal modo durevolmente i buoni rapporti della Svizzera con tale Stato (art. 296 CP).
@@ -417,26 +423,27 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 23 novembre 2005[^12] sulle tasse LCit;
-- 2. l’ordinanza del 20 dicembre 2000[^13] relativa all’introduzione del passaporto 2003.
+- 1. l’ordinanza del 23 novembre 2005[^13] sulle tasse LCit;
+- 2. l’ordinanza del 20 dicembre 2000[^14] relativa all’introduzione del passaporto 2003.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^14]
+…[^15]
 
 [^1]: RS 141.0
-[^2]: Nuovo testo giusta il n. II dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^2]: Nuovo testo giusta la cifra II dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
 [^3]: RS 121
-[^4]: Nuovo testo giusta il n. II dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^5]: Introdotto dal n. I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018 (RU 2018 533).
-[^6]: Introdotto dal n. I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018 (RU 2018 533).
-[^7]: RS 172.041.1
-[^8]: La correzione del 9 lug. 2019 concerne soltanto il testo francese (RU 2019 2105).
-[^9]: RS 191.11
-[^10]: Nuovo testo giusta il n. I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018 (RU 2018 533).
-[^11]: RS 311.0
-[^12]: [RU 2005 5239]
-[^13]: [RU 2001 187, 2003 553]
-[^14]: Le mod. possono essere consultate alla RU 2016 2577.
+[^4]: Nuovo testo giusta la cifra II dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^5]: Introdotto dalla cifra I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018 (RU 2018 533).
+[^6]: Introdotto dalla cifra I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018 (RU 2018 533).
+[^7]: Nuovo testo giusta la cifra I dell’O del 12 giu. 2026, in vigore dal 1° ago. 2026 (RU 2026 344).
+[^8]: RS 172.041.1
+[^9]: La correzione del 9 lug. 2019 concerne soltanto il testo francese (RU 2019 2105).
+[^10]: RS 191.11
+[^11]: Nuovo testo giusta la cifra I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018 (RU 2018 533).
+[^12]: RS 311.0
+[^13]: [RU 2005 5239]
+[^14]: [RU 2001 187, 2003 553]
+[^15]: Le mod. possono essere consultate alla RU 2016 2577.
