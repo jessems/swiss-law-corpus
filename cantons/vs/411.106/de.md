@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "411.106"
 title: "Verordnung über die Beurteilung der Leistungen der Schülerinnen und Schüler der obligatorischen Schulzeit"
 lang: "de"
-version: "2015-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.106/versions/1724/show_as_json"
+version: "2026-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.106/versions/3610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19087"
 format: "lexwork"
 ---
 
 411.106
 
-Verordnung<br>über die Beurteilung der Leistungen der Schülerinnen und Schüler der obligatorischen Schulzeit
+Verordnung<br>über die Beurteilung der Leistungen der Schülerinnen und Schüler der obligatorischen Schulzeit \*
 
-vom 17.06.2015 (Stand 01.08.2015)
+(VBeurt)
+
+vom 17.06.2015 (Stand 01.08.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -269,7 +271,9 @@ verordnet:[^1]
 
 ###### Art. 28 Zweimaliges Nichtbestehen
 
-<sup>1</sup> Bei zweimaligem Nichtbestehen eines Schuljahres schlägt der Direktor einen Wechsel in die nächste Klasse mit besonderen Massnahmen gemäss den Artikeln 32 bis 35 der vorliegenden Verordnung vor. Der Entscheid wird vom Schulinspektor gefällt.
+<sup>1</sup> Bei zweimaligem Nichtbestehen schlägt der Direktor einen Wechsel in die nächste Klasse mit besonderen Massnahmen gemäss den Artikeln 32 bis 35 der vorliegenden Verordnung vor. \*
+
+<sup>2</sup> Der Entscheid wird vom Schulinspektor gefällt. \*
 
 ###### Art. 29 Sonderbestimmungen für das Absolvieren von Prüfungen
 
@@ -441,11 +445,17 @@ CSW BO/Abl. 26/2015
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 17.06.2015 | 01.08.2015 | Erlass | Erstfassung | BO/Abl. 26/2015 |
+| 20.05.2026 | 01.08.2026 | Erlasstitel | geändert | RO/AGS 2026-067 |
+| 20.05.2026 | 01.08.2026 | Art. 28 Abs. 1 | geändert | RO/AGS 2026-067 |
+| 20.05.2026 | 01.08.2026 | Art. 28 Abs. 2 | eingefügt | RO/AGS 2026-067 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 17.06.2015 | 01.08.2015 | Erstfassung | BO/Abl. 26/2015 |
+| Erlasstitel | 20.05.2026 | 01.08.2026 | geändert | RO/AGS 2026-067 |
+| Art. 28 Abs. 1 | 20.05.2026 | 01.08.2026 | geändert | RO/AGS 2026-067 |
+| Art. 28 Abs. 2 | 20.05.2026 | 01.08.2026 | eingefügt | RO/AGS 2026-067 |
 
 [^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
