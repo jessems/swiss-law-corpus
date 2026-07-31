@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.132"
 title: "Ausführungsbestimmungen über die Sonderpädagogik in den Bereichen Sonderschulung, Förderangebote und Nachteilsausgleich"
 lang: "de"
-version: "2024-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/410.132/versions/1848/show_as_json"
+version: "2026-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.132/versions/2004/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13824"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Sonderpädagogik in den Bereichen Sonderschulung, Förderangebote und Nachteilsausgleich
 
-vom 23.01.2024 (Stand 01.08.2024)
+vom 23.01.2024 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -74,7 +74,7 @@ beschliesst:
 <sup>2</sup> Separative Sonderschulung in einer Sonderschule wird bedarfsgerecht durchgeführt als:
 
 - a. interne Sonderschulung (einschliesslich sozialpädagogische Betreuung mit Übernachtung);
-- b. externe Sonderschulung (einschliesslich sozialpädagogische Tagesbetreuung, jedoch mit Übernachtung bei den Erziehungsberechtigten).
+- b. \* externe Sonderschulung (einschliesslich sozialpädagogische Tagesbetreuung, jedoch mit Übernachtung bei den Eltern bzw. Erziehungsberechtigten).
 
 ###### Art. 7 Angebote der integrativen Sonderschulung
 
@@ -126,7 +126,7 @@ beschliesst:
 
 ###### Art. 11 Sonderschulbedingter Transport
 
-<sup>1</sup> Bei Kindern im Vorschulalter und bei integrativer Sonderschulung organisieren in der Regel die Eltern den Schulweg sowie den Weg zu einer Therapie.
+<sup>1</sup> Bei Kindern im Vorschulalter und bei integrativer Sonderschulung organisieren in der Regel die Eltern bzw. Erziehungsberechtigten den Schulweg sowie den Weg zu einer Therapie. \*
 
 <sup>2</sup> Bei separativer Sonderschulung organisiert die Schule oder das Amt für Volks- und Mittelschulen den Schulweg sowie den Weg zu einer Therapie.
 
@@ -288,6 +288,10 @@ Ursprüngliche Fundstelle: OGS 2024, 1
 
 Ursprüngliches Inkrafttreten: 1. August 2024
 
+Geändert durch:
+
+Mantelerlass über die Änderung von Ausführungsbestimmungen im Bildungsbereich vom 23. März 2026, in Kraft seit 1. August 2026 (OGS 2026, 9)
+
 OGS 2024, 1
 
 # Änderungstabelle - Nach Beschluss
@@ -295,12 +299,16 @@ OGS 2024, 1
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 23.01.2024 | 01.08.2024 | Erlass | Erstfassung | OGS 2024, 1 |
+| 23.03.2026 | 01.08.2026 | Art. 6 Abs. 2, b. | geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 11 Abs. 1 | geändert | 2026, 009 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.01.2024 | 01.08.2024 | Erstfassung | OGS 2024, 1 |
+| Art. 6 Abs. 2, b. | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
+| Art. 11 Abs. 1 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
 
 [^1]: SR 151.3
 [^2]: GDB 410.9
