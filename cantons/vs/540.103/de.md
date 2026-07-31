@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.103"
 title: "Beschluss über das Verbot der Verwendung von Feuerwerkskörpern in Einrichtungen, die der Öffentlichkeit zugänglich sind oder diese beherbergen"
 lang: "de"
-version: "2026-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/540.103/versions/3601/show_as_json"
+version: "2026-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/540.103/versions/3650/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35452"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über das Verbot der Verwendung von Feuerwerkskörpern in Einrichtungen, die der Öffentlichkeit zugänglich sind oder diese beherbergen
 
-vom 29.04.2026 (Stand 01.04.2026)
+vom 29.04.2026 (Stand 01.08.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -43,15 +43,7 @@ beschliesst:
 
 <sup>1</sup> Die Verwendung von Feuerwerkskörpern zu Unterhaltungszwecken ist im gesamten Kantonsgebiet in Einrichtungen, die Publikum empfangen oder beherbergen, verboten.
 
-###### Art. 3 Ausnahme
-
-<sup>1</sup> Eine Ausnahme von Artikel 2 kann ausnahmsweise auf begründeten Antrag gewährt werden, sofern die Sicherheit von Personen und Sachen gewährleistet ist.
-
-<sup>2</sup> Der Antrag auf eine Ausnahmegenehmigung ist spätestens 2 Monate vor dem geplanten Termin an den Gemeinderat der Gemeinde zu richten, in der die Verwendung von Feuerwerkskörpern stattfinden soll. Dem Antrag ist ein vom kantonalen Amt für Feuerwesen begutachtetes Sicherheitskonzept beizufügen.
-
-<sup>3</sup> Der Gemeinderat leitet das Gesuch zusammen mit seiner Stellungnahme an das für die Sicherheit zuständige Departement (nachfolgend: das Departement) weiter.
-
-<sup>4</sup> Das Departement erlässt einen Entscheid, für den eine Gebühr von 90 bis 1'650 Franken erhoben wird; dieser wird dem Gesuchsteller mitgeteilt und dem Gemeinderat sowie allfälligen weiteren betroffenen kantonalen Departementen übermittelt.
+###### Art. 3 \* …
 
 ###### Art. 4 Zusammenarbeit der kantonalen und kommunalen Behörden
 
@@ -87,9 +79,11 @@ CSW RO/AGS 2026-054
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 29.04.2026 | 01.04.2026 | Erlass | Erstfassung | RO/AGS 2026-054 |
+| 19.08.2026 | 01.08.2026 | Art. 3 | aufgehoben | RO/AGS 2026-106 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 29.04.2026 | 01.04.2026 | Erstfassung | RO/AGS 2026-054 |
+| Art. 3 | 19.08.2026 | 01.08.2026 | aufgehoben | RO/AGS 2026-106 |

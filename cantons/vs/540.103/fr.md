@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.103"
 title: "Beschluss über das Verbot der Verwendung von Feuerwerkskörpern in Einrichtungen, die der Öffentlichkeit zugänglich sind oder diese beherbergen"
 lang: "fr"
-version: "2026-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/540.103/versions/3601/show_as_json"
+version: "2026-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/540.103/versions/3650/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35452"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>concernant l'interdiction de l’utilisation d’engins pyrotechniques de divertissement dans les établissements recevant ou hébergeant du public
 
-du 29.04.2026 (état 01.04.2026)
+du 29.04.2026 (état 01.08.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -43,15 +43,7 @@ arrête:
 
 <sup>1</sup> L’utilisation d'engins pyrotechniques de divertissement sur l'ensemble du territoire cantonal est interdite dans les établissements recevant ou hébergeant du public.
 
-###### Art. 3 Dérogation
-
-<sup>1</sup> Une dérogation à l’article 2 peut être exceptionnellement accordée sur demande motivée pour autant que la sécurité des personnes et des biens soit garantie.
-
-<sup>2</sup> La demande de dérogation est adressée au conseil municipal de la commune où aura lieu l’utilisation des engins pyrotechniques de divertissement au plus tard 2 mois avant la date prévue. Elle est accompagnée d’un concept de sécurité évalué par l’Office cantonal du feu.
-
-<sup>3</sup> Le conseil municipal transmet la demande au département en charge de la sécurité (ci-après: le département), accompagnée de son préavis.
-
-<sup>4</sup> Le département rend une décision soumise à un émolument de 90 à 1'650 francs laquelle est notifiée au requérant et communiquée au conseil municipal, ainsi qu’aux éventuels autres départements cantonaux concernés.
+###### Art. 3 \* …
 
 ###### Art. 4 Collaboration des autorités cantonales et communales
 
@@ -87,9 +79,11 @@ RCV RO/AGS 2026-054
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 29.04.2026 | 01.04.2026 | Acte législatif | première version | RO/AGS 2026-054 |
+| 19.08.2026 | 01.08.2026 | Art. 3 | abrogé | RO/AGS 2026-106 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 29.04.2026 | 01.04.2026 | première version | RO/AGS 2026-054 |
+| Art. 3 | 19.08.2026 | 01.08.2026 | abrogé | RO/AGS 2026-106 |
