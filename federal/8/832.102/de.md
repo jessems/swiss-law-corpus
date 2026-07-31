@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV)"
 short: "KVV"
 lang: "de"
-version: "2026-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20260701-de-xml-1.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20260801/de/xml/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20260801-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Krankenversicherung
 
 (KVV)
 
-vom 27. Juni 1995 (Stand am 1. Juli 2026)
+vom 27. Juni 1995 (Stand am 1. August 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -539,17 +539,18 @@ Das Eidgenössische Departement des Innern (EDI) bezeichnet nach Anhören der zu
 - f. den in Artikel 25 Absatz 2 Buchstabe c KVG vorgesehenen Beitrag an die Kosten von Badekuren; dieser Beitrag dient der Deckung von Kosten bei Badekuren, die nicht durch andere Leistungen aus der obligatorischen Krankenpflegeversicherung gedeckt sind; er kann während höchstens 21 Tagen pro Kalenderjahr ausgerichtet werden;
 - g. den in Artikel 25 Absatz 2 Buchstabe g KVG vorgesehenen Beitrag an die Transport- und Rettungskosten; die medizinisch notwendigen Transporte von einem Spital in ein anderes sind Teil der stationären Behandlung;
 - h.[^135] das Verfahren der Bedarfsermittlung;
-- i.[^136] den in Artikel 25*a* Absätze 1 und 4 KVG vorgesehenen und nach Pflegebedarf differenzierten Beitrag an die Pflegeleistungen.
+- i.[^136] den in Artikel 25*a* Absätze 1 und 4 KVG vorgesehenen und nach Pflegebedarf differenzierten Beitrag an die Pflegeleistungen;
+- j.[^137] die nach Artikel 25*a* Absatz 5 KVG jeweils massgebenden höchsten Beiträge an die Pflegeleistungen für die Berechnung der maximalen Beteiligung der Versicherten an den Pflegekosten.
 
 ###### Art. 34 Analysen und Arzneimittel
 
 Die Listen nach Artikel 52 Absatz 1 Buchstabe a Ziffern 1 (Analysenliste) und 2 (Arzneimittelliste) sowie Buchstabe b (Spezialitätenliste) des KVG werden nach Anhören der zuständigen Kommission erstellt.
 
-###### Art. 35[^137] Geburtsgebrechen
+###### Art. 35[^138] Geburtsgebrechen
 
 Das EDI sorgt dafür, dass die bis zum Erreichen der gesetzlichen Altersgrenze von der Invalidenversicherung für Geburtsgebrechen erbrachten medizinischen Massnahmen von der obligatorischen Krankenpflegeversicherung nach Massgabe der Voraussetzungen der Artikel 32–34 und 43–52*a* KVG vergütet werden.
 
-###### Art. 35a[^138] Komplementärmedizin
+###### Art. 35a[^139] Komplementärmedizin
 
 Bei der Beurteilung der Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit komplementärmedizinischer Leistungen stehen insbesondere folgende Kriterien im Vordergrund:
 
@@ -567,11 +568,11 @@ Bei der Beurteilung der Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit kom
 
 <sup>3</sup> Die obligatorische Krankenpflegeversicherung übernimmt im Rahmen von Artikel 29 KVG die Kosten einer Entbindung, die im Ausland stattgefunden hat, weil nur so das Kind die Staatsangehörigkeit der Mutter oder des Vaters erwerben konnte oder weil das Kind, in der Schweiz geboren, staatenlos wäre.
 
-<sup>4</sup> Für Leistungen nach den Absätzen 1 und 2 und für die Behandlung im Ausland von Grenzgängern und Grenzgängerinnen, entsandten Arbeitnehmern und Arbeitnehmerinnen und Personen im öffentlichen Dienst sowie ihren Familienangehörigen (Art. 3–5) wird höchstens der doppelte Betrag der Kosten übernommen, die in der Schweiz vergütet würden, in den Fällen von Absatz 3 höchstens der einfache Betrag. Für Versicherte nach den Artikeln 4 und 5 richtet sich die Kostenübernahme nach den Tarifen und Preisen an ihrem letzten Wohnort in der Schweiz. Sofern die Behandlung für Versicherte nach Artikel 1 Absatz 2 Buchstaben d–e<sup>bis</sup> nicht nach den Regeln über die internationale Leistungsaushilfe erfolgt, richtet sich die Kostenübernahme nach den Tarifen und Preisen an ihrem letzten Wohn- oder Arbeitsort in der Schweiz; lässt sich keiner dieser Orte ermitteln, so richtet sich die Kostenübernahme nach den Tarifen und Preisen des Kantons, in dem der Versicherer seinen Sitz hat.[^139]
+<sup>4</sup> Für Leistungen nach den Absätzen 1 und 2 und für die Behandlung im Ausland von Grenzgängern und Grenzgängerinnen, entsandten Arbeitnehmern und Arbeitnehmerinnen und Personen im öffentlichen Dienst sowie ihren Familienangehörigen (Art. 3–5) wird höchstens der doppelte Betrag der Kosten übernommen, die in der Schweiz vergütet würden, in den Fällen von Absatz 3 höchstens der einfache Betrag. Für Versicherte nach den Artikeln 4 und 5 richtet sich die Kostenübernahme nach den Tarifen und Preisen an ihrem letzten Wohnort in der Schweiz. Sofern die Behandlung für Versicherte nach Artikel 1 Absatz 2 Buchstaben d–e<sup>bis</sup> nicht nach den Regeln über die internationale Leistungsaushilfe erfolgt, richtet sich die Kostenübernahme nach den Tarifen und Preisen an ihrem letzten Wohn- oder Arbeitsort in der Schweiz; lässt sich keiner dieser Orte ermitteln, so richtet sich die Kostenübernahme nach den Tarifen und Preisen des Kantons, in dem der Versicherer seinen Sitz hat.[^140]
 
-<sup>5</sup> Vorbehalten bleiben die Bestimmungen über die internationale Leistungsaushilfe.[^140]
+<sup>5</sup> Vorbehalten bleiben die Bestimmungen über die internationale Leistungsaushilfe.[^141]
 
-###### Art. 36a[^141] Kostenübernahme bei grenzüberschreitender Zusammenarbeit
+###### Art. 36a[^142] Kostenübernahme bei grenzüberschreitender Zusammenarbeit
 
 <sup>1</sup> Das BAG kann Programme zur grenzüberschreitenden Zusammenarbeit bewilligen, die eine Kostenübernahme durch Versicherer für Leistungen vorsehen, die in Grenzgebieten für in der Schweiz wohnhafte Versicherte erbracht werden.
 
@@ -588,19 +589,19 @@ Das Programm muss folgende Anforderungen erfüllen:
 - e. Es sieht vor, dass die Tarife und die Preise für die im Ausland erbrachten Leistungen zwischen den Versicherern und den ausländischen Leistungserbringern vereinbart werden; sie dürfen nicht höher sein als in dem am Programm beteiligten Grenzkanton und müssen die Anforderungen der Artikel 43, 49 und 52 KVG erfüllen.
 - f. Es sieht vor, dass sich die ausländischen Leistungserbringer an die vereinbarten Tarife und Preise halten müssen. Sie dürfen für die Leistungen nach Buchstabe c keine weitergehenden Vergütungen berechnen.
 
-###### Art. 36b[^142] Kostenübernahme für im Ausland wohnhafte Versicherte
+###### Art. 36b[^143] Kostenübernahme für im Ausland wohnhafte Versicherte
 
 <sup>1</sup> Referenzkanton nach Artikel 41 Absatz 2<sup>ter</sup> KVG ist der Kanton Bern.
 
 <sup>2</sup> Bei Versicherten, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen und die eine schweizerische Rente beziehen, sowie bei deren Familienangehörigen überweisen die Versicherer bei stationärer Behandlung in der Schweiz dem Spital ihren Anteil sowie als Vorleistung den gemäss Artikel 49*a* Absatz 3<sup>bis</sup> erster Satz KVG festgelegten kantonalen Anteil. Für die Rückerstattung der Vorleistung reichen die Versicherer ihre Forderungen an die Kantone bei der gemeinsamen Einrichtung ein.
 
-###### Art. 37[^143] Kostenübernahme bei internationaler Leistungsaushilfe für im Ausland versicherte Personen
+###### Art. 37[^144] Kostenübernahme bei internationaler Leistungsaushilfe für im Ausland versicherte Personen
 
 Bei Personen, die in einem Mitgliedstaat der Europäischen Union, in Island, in Liechtenstein, in Norwegen oder im Vereinigten Königreich wohnen und bei einem Aufenthalt in der Schweiz aufgrund von Artikel 95*a* KVG oder internationaler Vereinbarungen Anspruch auf internationale Leistungsaushilfe haben, übernimmt bei stationärer Behandlung in einem Listenspital in der Schweiz der ausländische Versicherer die Vergütungen, die nach Artikel 49 Absatz 1 KVG in Rechnung gestellt werden.
 
-### 3. Kapitel:[^144] Kommissionen
+### 3. Kapitel:[^145] Kommissionen
 
-###### Art. 37a[^145] Beratende Kommissionen
+###### Art. 37a[^146] Beratende Kommissionen
 
 Beratende Kommissionen nach Artikel 33 Absatz 4 KVG sind:
 
@@ -608,7 +609,7 @@ Beratende Kommissionen nach Artikel 33 Absatz 4 KVG sind:
 - b. die Eidgenössische Kommission für Analysen, Mittel und Gegenstände (Analysen-, Mittel- und Gegenständekommission);
 - c. die Eidgenössische Arzneimittelkommission.
 
-###### Art. 37b[^146] Allgemeine Bestimmungen
+###### Art. 37b[^147] Allgemeine Bestimmungen
 
 <sup>1</sup> Der Bundesrat wählt das Präsidium und die weiteren Mitglieder der Kommissionen.
 
@@ -628,11 +629,11 @@ Die Kommissionen geben sich je eine Geschäftsordnung. Diese regeln namentlich f
 
 <sup>6</sup> Das BAG führt das Sekretariat der Kommissionen und sorgt für die Koordination der Arbeiten. Es kann Dritte mit der Führung des Sekretariates beauftragen.
 
-###### Art. 37c[^147]
+###### Art. 37c[^148]
 
-###### Art. 37d[^148] Eidgenössische Kommission für allgemeine Leistungen und Grundsatzfragen
+###### Art. 37d[^149] Eidgenössische Kommission für allgemeine Leistungen und Grundsatzfragen
 
-<sup>1</sup> Die Eidgenössische Kommission für allgemeine Leistungen und Grundsatzfragen berät das EDI bei der Bezeichnung der Leistungen nach Artikel 33, bei der Ausarbeitung der Bestimmungen nach den Artikeln 36 Absatz 1, 77*k* und 104*a* Absatz 4 sowie bei der Beurteilung von Grundsatzfragen in der Krankenversicherung unter Berücksichtigung der ethischen Aspekte bei der Leistungsbezeichnung.[^149]
+<sup>1</sup> Die Eidgenössische Kommission für allgemeine Leistungen und Grundsatzfragen berät das EDI bei der Bezeichnung der Leistungen nach Artikel 33, bei der Ausarbeitung der Bestimmungen nach den Artikeln 36 Absatz 1, 77*k* und 104*a* Absatz 4 sowie bei der Beurteilung von Grundsatzfragen in der Krankenversicherung unter Berücksichtigung der ethischen Aspekte bei der Leistungsbezeichnung.[^150]
 
 <sup>2</sup>
 
@@ -644,7 +645,7 @@ Sie hat insbesondere die folgenden Aufgaben:
 
 <sup>3</sup>
 
-Sie besteht aus 18 Mitgliedern; davon vertreten:[^150]
+Sie besteht aus 18 Mitgliedern; davon vertreten:[^151]
 
 - a. vier Personen die Ärzteschaft, wobei eine Person die Komplementärmedizin vertritt;
 - b. eine Person die Spitäler;
@@ -656,15 +657,15 @@ Sie besteht aus 18 Mitgliedern; davon vertreten:[^150]
 - h. eine Person die Analysen-, Mittel- und Gegenständekommission;
 - i. eine Person die Dozenten und Dozentinnen der Laboranalytik (wissenschaftlicher Experte oder wissenschaftliche Expertin);
 - j. zwei Personen die medizinische Ethik;
-- k. eine Person die Medizintechnikindustrie.[^151]
+- k. eine Person die Medizintechnikindustrie.[^152]
 
 ###### Art. 37e Eidgenössische Arzneimittelkommission
 
-<sup>1</sup> Die Eidgenössische Arzneimittelkommission berät das BAG bei der Erstellung der Spezialitätenliste nach Artikel 34. Sie berät das EDI, in ihrem Bereich, bei der Ausarbeitung der Bestimmungen nach den Artikeln 36 Absatz 1, 75, 77*k* und 104*a* Absatz 4. Sie berät das EDI zudem bei der Zuordnung von Arzneimitteln zu einer pharmazeutischen Kostengruppe der Liste nach Artikel 4 der Verordnung vom 19. Oktober 2016[^152] über den Risikoausgleich in der Krankenversicherung sowie bei der Festlegung der standardisierten Tagesdosen, wenn Arzneimittel neu oder für eine zusätzliche Indikation in die Spezialitätenliste aufgenommen werden.[^153]
+<sup>1</sup> Die Eidgenössische Arzneimittelkommission berät das BAG bei der Erstellung der Spezialitätenliste nach Artikel 34. Sie berät das EDI, in ihrem Bereich, bei der Ausarbeitung der Bestimmungen nach den Artikeln 36 Absatz 1, 75, 77*k* und 104*a* Absatz 4. Sie berät das EDI zudem bei der Zuordnung von Arzneimitteln zu einer pharmazeutischen Kostengruppe der Liste nach Artikel 4 der Verordnung vom 19. Oktober 2016[^153] über den Risikoausgleich in der Krankenversicherung sowie bei der Festlegung der standardisierten Tagesdosen, wenn Arzneimittel neu oder für eine zusätzliche Indikation in die Spezialitätenliste aufgenommen werden.[^154]
 
 <sup>2</sup>
 
-Sie besteht aus 16 Mitgliedern; davon vertreten:[^154]
+Sie besteht aus 16 Mitgliedern; davon vertreten:[^155]
 
 - a. eine Person die Fakultäten der Medizin und Pharmazie (wissenschaftlicher Experte oder wissenschaftliche Expertin);
 - b. drei Personen die Ärzteschaft, wobei eine Person die Komplementärmedizin vertritt;
@@ -673,19 +674,19 @@ Sie besteht aus 16 Mitgliedern; davon vertreten:[^154]
 - e. zwei Personen die Krankenversicherer;
 - f. zwei Personen die Versicherten;
 - g. zwei Personen die Pharmaindustrie;
-- h.[^155] eine Person das Schweizerische Heilmittelinstitut (Swissmedic);
-- i.[^156] eine Person die Kantone.[^157]
+- h.[^156] eine Person das Schweizerische Heilmittelinstitut (Swissmedic);
+- i.[^157] eine Person die Kantone.[^158]
 
-###### Art. 37f Eidgenössische Kommission für Analysen, Mittel und <br>Gegenstände[^158]
+###### Art. 37f Eidgenössische Kommission für Analysen, Mittel und <br>Gegenstände[^159]
 
-<sup>1</sup> Die Eidgenössische Kommission für Analysen, Mittel und Gegenstände berät das EDI bei der Erstellung der Analysenliste nach Artikel 34, bei der Beurteilung und Festsetzung der Vergütung von Mitteln und Gegenständen nach Artikel 33 Buchstabe e sowie bei der Ausarbeitung der Bestimmungen nach den Artikeln 36 Absatz 1, 75, 77*k* und 104*a* Absatz 4, die ihren Bereich betreffen.[^159]
+<sup>1</sup> Die Eidgenössische Kommission für Analysen, Mittel und Gegenstände berät das EDI bei der Erstellung der Analysenliste nach Artikel 34, bei der Beurteilung und Festsetzung der Vergütung von Mitteln und Gegenständen nach Artikel 33 Buchstabe e sowie bei der Ausarbeitung der Bestimmungen nach den Artikeln 36 Absatz 1, 75, 77*k* und 104*a* Absatz 4, die ihren Bereich betreffen.[^160]
 
 <sup>2</sup>
 
-Sie besteht aus 16 Mitgliedern; davon vertreten:[^160]
+Sie besteht aus 16 Mitgliedern; davon vertreten:[^161]
 
 - a. zwei Personen die Dozenten und Dozentinnen der Laboranalytik (wissenschaftliche Experten und Expertinnen);
-- b.[^161] eine Person die Ärzteschaft;
+- b.[^162] eine Person die Ärzteschaft;
 - c. eine Person die Apothekerschaft;
 - d. zwei Personen die Laboratorien;
 - e. zwei Personen die Krankenversicherer;
@@ -694,15 +695,15 @@ Sie besteht aus 16 Mitgliedern; davon vertreten:[^160]
 - h. eine Person die Diagnostica- und Diagnostica-Geräte-Industrie;
 - i. eine Person die Abgabestellen für Mittel und Gegenstände;
 - j. zwei Personen die Hersteller und Vertreiber von Mitteln und Gegenständen;
-- k.[^162] eine Person die Pflegefachfrauen und Pflegefachmänner, die Organisationen der Krankenpflege und Hilfe zu Hause und die Pflegeheime.[^163]
+- k.[^163] eine Person die Pflegefachfrauen und Pflegefachmänner, die Organisationen der Krankenpflege und Hilfe zu Hause und die Pflegeheime.[^164]
 
-###### Art. 37g[^164]
+###### Art. 37g[^165]
 
 ## 4. Titel: Leistungserbringer
 
 ### 1. Kapitel: Zulassung
 
-#### 1. Abschnitt:[^165] Ärzte und Ärztinnen sowie Einrichtungen, die der ambulanten Krankenpflege durch Ärzte und Ärztinnen dienen
+#### 1. Abschnitt:[^166] Ärzte und Ärztinnen sowie Einrichtungen, die der ambulanten Krankenpflege durch Ärzte und Ärztinnen dienen
 
 ###### Art. 38 Ärzte und Ärztinnen
 
@@ -710,7 +711,7 @@ Sie besteht aus 16 Mitgliedern; davon vertreten:[^160]
 
 Ärzte und Ärztinnen werden zugelassen, wenn sie zusätzlich zu den Voraussetzungen nach Artikel 37 Absätze 1 und 3 KVG die folgenden Voraussetzungen erfüllen:
 
-- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Arzt oder Ärztin nach Artikel 34 des Medizinalberufegesetzes vom 23. Juni 2006[^166] (MedBG).
+- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Arzt oder Ärztin nach Artikel 34 des Medizinalberufegesetzes vom 23. Juni 2006[^167] (MedBG).
 - b. Sie verfügen über einen eidgenössischen Weiterbildungstitel im Fachgebiet nach dem MedBG, für das die Zulassung beantragt wird.
 - c. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
@@ -735,49 +736,49 @@ Einrichtungen, die der ambulanten Krankenpflege durch Ärzte und Ärztinnen dien
 
 <sup>2</sup> Die Beschränkungen der Anzahl zugelassener Ärzte und Ärztinnen (Art. 55*a* KVG) durch die Kantone bleiben vorbehalten.
 
-#### 2. Abschnitt:[^167] Apotheker und Apothekerinnen
+#### 2. Abschnitt:[^168] Apotheker und Apothekerinnen
 
-###### Art. 40[^168]
+###### Art. 40[^169]
 
 <sup>1</sup>
 
 Apotheker und Apothekerinnen werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
-- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Apotheker und Apothekerin nach Artikel 34 MedBG[^169];
+- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Apotheker und Apothekerin nach Artikel 34 MedBG[^170];
 - b. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
 <sup>2</sup> Die Kantone legen die Voraussetzungen fest, unter denen Ärzte und Ärztinnen mit einer Bewilligung zur Führung einer Apotheke den zugelassenen Apothekern und Apothekerinnen gleichgestellt sind. Sie berücksichtigen dabei insbesondere die Zugangsmöglichkeiten der Patienten und Patientinnen zu einer Apotheke.
 
-###### Art. 41[^170]
+###### Art. 41[^171]
 
-#### 3. Abschnitt:[^171] Zahnärzte und Zahnärztinnen
+#### 3. Abschnitt:[^172] Zahnärzte und Zahnärztinnen
 
-###### Art. 42[^172]
+###### Art. 42[^173]
 
 Zahnärzte und Zahnärztinnen werden für Leistungen nach Artikel 31 KVG zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
-- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Zahnarzt oder Zahnärztin nach Artikel 34 MedBG[^173].
+- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Zahnarzt oder Zahnärztin nach Artikel 34 MedBG[^174].
 - b. Sie haben während drei Jahren eine praktische Tätigkeit in einer zahnärztlichen Praxis oder einem zahnärztlichen Institut ausgeübt.
 - c. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
-###### Art. 43[^174]
+###### Art. 43[^175]
 
-#### 4. Abschnitt: Chiropraktoren und Chiropraktorinnen sowie Organisationen <br>der Chiropraktik[^175]
+#### 4. Abschnitt: Chiropraktoren und Chiropraktorinnen sowie Organisationen <br>der Chiropraktik[^176]
 
-###### Art. 44 Chiropraktoren und Chiropraktorinnen[^176]
+###### Art. 44 Chiropraktoren und Chiropraktorinnen[^177]
 
 <sup>1</sup>
 
 Chiropraktoren und Chiropraktorinnen werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
-- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Chiropraktor oder Chiropraktorin nach Artikel 34 MedBG[^177].
-- b. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen*.*[^178]
+- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Chiropraktor oder Chiropraktorin nach Artikel 34 MedBG[^178].
+- b. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen*.*[^179]
 
-<sup>2</sup> …[^179]
+<sup>2</sup> …[^180]
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Anwendung von ionisierenden Strahlen zu chiropraktischen Zwecken, insbesondere Artikel 182 Absatz 1 Buchstabe d der Strahlenschutzverordnung vom 26. April 2017[^180] sowie die entsprechenden Ausführungsbestimmungen des Eidgenössischen Departements für Inneres.[^181]
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Anwendung von ionisierenden Strahlen zu chiropraktischen Zwecken, insbesondere Artikel 182 Absatz 1 Buchstabe d der Strahlenschutzverordnung vom 26. April 2017[^181] sowie die entsprechenden Ausführungsbestimmungen des Eidgenössischen Departements für Inneres.[^182]
 
-###### Art. 44a[^182] Organisationen der Chiropraktik
+###### Art. 44a[^183] Organisationen der Chiropraktik
 
 Organisationen der Chiropraktik werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
@@ -787,13 +788,13 @@ Organisationen der Chiropraktik werden zugelassen, wenn sie die folgenden Voraus
 - d. Sie verfügen über die für die Leistungserbringung notwendigen Einrichtungen.
 - e. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
-#### 5. Abschnitt:[^183] Hebammen und Organisationen der Hebammen
+#### 5. Abschnitt:[^184] Hebammen und Organisationen der Hebammen
 
 ###### Art. 45 Hebammen
 
 Hebammen werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
-- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Hebamme nach Artikel 11 des Gesundheitsberufegesetzes vom 30. September 2016[^184] (GesBG) oder eine nach Artikel 34 Absatz 1 GesBG anerkannte Bewilligung.
+- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Hebamme nach Artikel 11 des Gesundheitsberufegesetzes vom 30. September 2016[^185] (GesBG) oder eine nach Artikel 34 Absatz 1 GesBG anerkannte Bewilligung.
 - b.
   Sie haben während zwei Jahren eine praktische Tätigkeit ausgeübt:
   - 1. bei einer nach dieser Verordnung zugelassenen Hebamme;
@@ -813,13 +814,13 @@ Organisationen der Hebammen werden zugelassen, wenn sie die folgenden Voraussetz
 
 #### 6. Abschnitt: Personen, die auf ärztliche Anordnung hin Leistungen erbringen, <br>und Organisationen, die solche Personen beschäftigen
 
-###### Art. 46[^185]
+###### Art. 46[^186]
 
-###### Art. 47[^186] Physiotherapeuten und Physiotherapeutinnen
+###### Art. 47[^187] Physiotherapeuten und Physiotherapeutinnen
 
 Physiotherapeuten und Physiotherapeutinnen werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
-- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Physiotherapeut oder Physiotherapeutin nach Artikel 11 GesBG[^187] oder eine nach Artikel 34 Absatz 1 GesBG anerkannte Bewilligung.
+- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Physiotherapeut oder Physiotherapeutin nach Artikel 11 GesBG[^188] oder eine nach Artikel 34 Absatz 1 GesBG anerkannte Bewilligung.
 - b.
   Sie haben während zwei Jahren eine praktische Tätigkeit ausgeübt:
   - 1. bei einem Physiotherapeuten oder einer Physiotherapeutin, der oder die nach dieser Verordnung zugelassen ist;
@@ -828,11 +829,11 @@ Physiotherapeuten und Physiotherapeutinnen werden zugelassen, wenn sie die folge
 - c. Sie üben ihren Beruf selbstständig und auf eigene Rechnung aus.
 - d. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
-###### Art. 48[^188] Ergotherapeuten und Ergotherapeutinnen
+###### Art. 48[^189] Ergotherapeuten und Ergotherapeutinnen
 
 Ergotherapeuten und Ergotherapeutinnen werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
-- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Ergotherapeut oder Ergotherapeutin nach Artikel 11 GesBG[^189] oder eine nach Artikel 34 Absatz 1 GesBG anerkannte Bewilligung.
+- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Ergotherapeut oder Ergotherapeutin nach Artikel 11 GesBG[^190] oder eine nach Artikel 34 Absatz 1 GesBG anerkannte Bewilligung.
 - b.
   Sie haben während zwei Jahren eine praktische Tätigkeit ausgeübt:
   - 1. bei einem Ergotherapeuten oder einer Ergotherapeutin, der oder die nach dieser Verordnung zugelassen ist;
@@ -841,13 +842,13 @@ Ergotherapeuten und Ergotherapeutinnen werden zugelassen, wenn sie die folgenden
 - c. Sie üben ihren Beruf selbstständig und auf eigene Rechnung aus.
 - d. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
-###### Art. 49[^190] Pflegefachmänner und Pflegefachfrauen
+###### Art. 49[^191] Pflegefachmänner und Pflegefachfrauen
 
 <sup>1</sup>
 
 Pflegefachmänner und Pflegefachfrauen werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
-- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Pflegefachmann oder Pflegefachfrau nach Artikel 11 GesBG[^191] oder eine nach Artikel 34 Absatz 1 GesBG anerkannte Bewilligung.
+- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Pflegefachmann oder Pflegefachfrau nach Artikel 11 GesBG[^192] oder eine nach Artikel 34 Absatz 1 GesBG anerkannte Bewilligung.
 - b.
   Sie haben während zwei Jahren eine praktische Tätigkeit ausgeübt:
   - 1. bei einem Pflegefachmann oder einer Pflegefachfrau, der oder die nach dieser Verordnung zugelassen ist;
@@ -856,9 +857,9 @@ Pflegefachmänner und Pflegefachfrauen werden zugelassen, wenn sie die folgenden
 - c. Sie üben ihren Beruf selbstständig und auf eigene Rechnung aus.
 - d. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
-<sup>2</sup> Die Beschränkungen der Anzahl zugelassener Pflegefachmänner und Pflegefachfrauen (Art. 55*b* KVG) durch die Kantone bleiben vorbehalten.[^192]
+<sup>2</sup> Die Beschränkungen der Anzahl zugelassener Pflegefachmänner und Pflegefachfrauen (Art. 55*b* KVG) durch die Kantone bleiben vorbehalten.[^193]
 
-###### Art. 50[^193] Logopäden und Logopädinnen
+###### Art. 50[^194] Logopäden und Logopädinnen
 
 Die Logopäden und Logopädinnen werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
@@ -875,11 +876,11 @@ Die Logopäden und Logopädinnen werden zugelassen, wenn sie die folgenden Vorau
 - d. Sie üben ihren Beruf selbstständig und auf eigene Rechnung aus.
 - e. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
-###### Art. 50a[^194] Ernährungsberater und Ernährungsberaterinnen
+###### Art. 50a[^195] Ernährungsberater und Ernährungsberaterinnen
 
 Ernährungsberater und Ernährungsberaterinnen werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
-- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Ernährungsberater oder Ernährungsberaterin nach Artikel 11 GesBG[^195] oder eine nach Artikel 34 Absatz 1 GesBG anerkannte Bewilligung.
+- a. Sie verfügen über eine kantonale Bewilligung für die Berufsausübung als Ernährungsberater oder Ernährungsberaterin nach Artikel 11 GesBG[^196] oder eine nach Artikel 34 Absatz 1 GesBG anerkannte Bewilligung.
 - b.
   Sie haben während zwei Jahren eine praktische Tätigkeit ausgeübt:
   - 1. bei einem Ernährungsberater oder einer Ernährungsberaterin, der oder die nach dieser Verordnung zugelassen ist;
@@ -888,36 +889,36 @@ Ernährungsberater und Ernährungsberaterinnen werden zugelassen, wenn sie die f
 - c. Sie üben ihren Beruf selbstständig und auf eigene Rechnung aus.
 - d. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
-###### Art. 50b[^196] Neuropsychologen und Neuropsychologinnen
+###### Art. 50b[^197] Neuropsychologen und Neuropsychologinnen
 
 Neuropsychologen und Neuropsychologinnen werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
 - a. Sie sind nach kantonalem Recht zur Berufsausübung als Neuropsychologe oder Neuropsychologin berechtigt.
 - b.
   Sie verfügen über:
-  - 1. einen anerkannten Abschluss in Psychologie und einen eidgenössischen oder als gleichwertig anerkannten Weiterbildungstitel in Neuropsychologie nach dem Psychologieberufegesetz vom 18. März 2011[^197] (PsyG); oder
+  - 1. einen anerkannten Abschluss in Psychologie und einen eidgenössischen oder als gleichwertig anerkannten Weiterbildungstitel in Neuropsychologie nach dem Psychologieberufegesetz vom 18. März 2011[^198] (PsyG); oder
   - 2. einen anerkannten Abschluss in Psychologie nach dem PsyG und einen Fachtitel Neuropsychologie der Föderation der Schweizer Psychologinnen und Psychologen.
 - c. Sie üben ihren Beruf selbstständig und auf eigene Rechnung aus.
 - d. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
-###### Art. 50c[^198] Psychologische Psychotherapeuten und psychologische Psychotherapeutinnen
+###### Art. 50c[^199] Psychologische Psychotherapeuten und psychologische Psychotherapeutinnen
 
 Psychologische Psychotherapeuten und psychologische Psychotherapeutinnen werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
-- a. Sie verfügen über eine kantonale Bewilligung für die Ausübung des Psychotherapieberufs nach Artikel 22 PsyG[^199].
+- a. Sie verfügen über eine kantonale Bewilligung für die Ausübung des Psychotherapieberufs nach Artikel 22 PsyG[^200].
 - b.
   Sie haben eine klinische Erfahrung von drei Jahren, davon mindestens 12 Monate in psychotherapeutisch-psychiatrischen Einrichtungen, die über eine der folgenden Anerkennungen des Schweizerischen Instituts für ärztliche Weiter- und Fortbildung (SIWF) verfügen:
-  - 1.[^200] ambulante oder stationäre Weiterbildungsstätte der Kategorie A, B oder C nach dem Weiterbildungsprogramm «Fachärztin oder Facharzt für Psychiatrie und Psychotherapie» vom 1. Januar 2024[^201] oder der Kategorien A oder B nach den Schwerpunktprogrammen «Alterspsychiatrie und -psychotherapie», «Konsiliar- und Liaisonpsychiatrie», «Forensische Psychiatrie und Psychotherapie» und «Psychiatrie und Psychotherapie der Abhängigkeitserkrankungen» in der am 1. Januar 2024[^202] geltenden Fassung;
-  - 2. Weiterbildungsstätte der Kategorien A, B oder C nach dem Weiterbildungsprogramm «Facharzt für Kinder- und Jugendpsychiatrie und ‑psychotherapie» vom 1. Juli 2006[^203] in der Fassung vom 20. Dezember 2018.
+  - 1.[^201] ambulante oder stationäre Weiterbildungsstätte der Kategorie A, B oder C nach dem Weiterbildungsprogramm «Fachärztin oder Facharzt für Psychiatrie und Psychotherapie» vom 1. Januar 2024[^202] oder der Kategorien A oder B nach den Schwerpunktprogrammen «Alterspsychiatrie und -psychotherapie», «Konsiliar- und Liaisonpsychiatrie», «Forensische Psychiatrie und Psychotherapie» und «Psychiatrie und Psychotherapie der Abhängigkeitserkrankungen» in der am 1. Januar 2024[^203] geltenden Fassung;
+  - 2. Weiterbildungsstätte der Kategorien A, B oder C nach dem Weiterbildungsprogramm «Facharzt für Kinder- und Jugendpsychiatrie und ‑psychotherapie» vom 1. Juli 2006[^204] in der Fassung vom 20. Dezember 2018.
 - c. Sie üben ihren Beruf selbstständig und auf eigene Rechnung aus.
 - d. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
-###### Art. 50d[^204] Podologen und Podologinnen
+###### Art. 50d[^205] Podologen und Podologinnen
 
 Podologen und Podologinnen werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
 - a. Sie sind nach kantonalem Recht zur Berufsausübung als Podologe oder Podologin berechtigt.
-- b. Sie verfügen über ein Diplom einer höheren Fachschule gemäss Rahmenlehrplan Podologie vom 12. November 2010[^205] in der Fassung vom 12. Dezember 2014 oder eine gleichwertige Ausbildung gemäss Ziffer 7.1 des Rahmenlehrplans.
+- b. Sie verfügen über ein Diplom einer höheren Fachschule gemäss Rahmenlehrplan Podologie vom 12. November 2010[^206] in der Fassung vom 12. Dezember 2014 oder eine gleichwertige Ausbildung gemäss Ziffer 7.1 des Rahmenlehrplans.
 - c.
   Sie haben nach Erhalt ihres Diploms während zwei Jahren eine praktische Tätigkeit ausgeübt:
   - 1. bei einem Podologen oder einer Podologin, der oder die nach dieser Verordnung zugelassen ist;
@@ -926,22 +927,22 @@ Podologen und Podologinnen werden zugelassen, wenn sie die folgenden Voraussetzu
 - d. Sie üben ihren Beruf selbstständig und auf eigene Rechnung aus.
 - e. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
-###### Art. 51[^206] Organisationen der Krankenpflege und Hilfe zu Hause
+###### Art. 51[^207] Organisationen der Krankenpflege und Hilfe zu Hause
 
 <sup>1</sup>
 
 Organisationen der Krankenpflege und Hilfe zu Hause werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
 - a. Sie sind nach der Gesetzgebung des Kantons, in dem sie tätig sind, zugelassen.
-- a<sup>bis</sup>.[^207] Sie verfügen über einen kantonalen Leistungsauftrag nach Artikel 36*a*Absatz 3 KVG.
+- a<sup>bis</sup>.[^208] Sie verfügen über einen kantonalen Leistungsauftrag nach Artikel 36*a*Absatz 3 KVG.
 - b. Sie haben ihren örtlichen, zeitlichen, sachlichen und personellen Tätigkeitsbereich festgelegt.
 - c. Sie verfügen über das erforderliche Fachpersonal, das eine dem Tätigkeitsbereich entsprechende Ausbildung hat.
 - d. Sie verfügen über die für die Leistungserbringung notwendigen Einrichtungen.
 - e. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
-<sup>2</sup> Die Beschränkungen der Anzahl zugelassener Organisationen der Krankenpflege und Hilfe zu Hause (Art. 55*b* KVG) durch die Kantone bleiben vorbehalten.[^208]
+<sup>2</sup> Die Beschränkungen der Anzahl zugelassener Organisationen der Krankenpflege und Hilfe zu Hause (Art. 55*b* KVG) durch die Kantone bleiben vorbehalten.[^209]
 
-###### Art. 52[^209] Organisationen der Physiotherapie
+###### Art. 52[^210] Organisationen der Physiotherapie
 
 Organisationen der Physiotherapie werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
@@ -951,7 +952,7 @@ Organisationen der Physiotherapie werden zugelassen, wenn sie die folgenden Vora
 - d. Sie verfügen über die für die Leistungserbringung notwendigen Einrichtungen.
 - e. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen*.*
 
-###### Art. 52a[^210] Organisationen der Ergotherapie
+###### Art. 52a[^211] Organisationen der Ergotherapie
 
 Organisationen der Ergotherapie werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
@@ -961,7 +962,7 @@ Organisationen der Ergotherapie werden zugelassen, wenn sie die folgenden Voraus
 - d. Sie verfügen über die für die Leistungserbringung notwendigen Einrichtungen.
 - e. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen*.*
 
-###### Art. 52b[^211] Organisationen der Logopädie
+###### Art. 52b[^212] Organisationen der Logopädie
 
 Organisationen der Logopädie werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
@@ -971,7 +972,7 @@ Organisationen der Logopädie werden zugelassen, wenn sie die folgenden Vorausse
 - d. Sie verfügen über die für die Leistungserbringung notwendigen Einrichtungen.
 - e. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen*.*
 
-###### Art. 52c[^212] Organisationen der Ernährungsberatung
+###### Art. 52c[^213] Organisationen der Ernährungsberatung
 
 Organisationen der Ernährungsberatung werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
@@ -981,7 +982,7 @@ Organisationen der Ernährungsberatung werden zugelassen, wenn sie die folgenden
 - d. Sie verfügen über die für die Leistungserbringung notwendigen Einrichtungen.
 - e. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen*.*
 
-###### Art. 52d[^213] Organisationen der Neuropsychologie
+###### Art. 52d[^214] Organisationen der Neuropsychologie
 
 Organisationen der Neuropsychologie werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
@@ -991,7 +992,7 @@ Organisationen der Neuropsychologie werden zugelassen, wenn sie die folgenden Vo
 - d. Sie verfügen über die für die Leistungserbringung notwendigen Einrichtungen.
 - e. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen*.*
 
-###### Art. 52e[^214] Organisationen der psychologischen Psychotherapie
+###### Art. 52e[^215] Organisationen der psychologischen Psychotherapie
 
 Organisationen der psychologischen Psychotherapie werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
@@ -1001,7 +1002,7 @@ Organisationen der psychologischen Psychotherapie werden zugelassen, wenn sie di
 - d. Sie verfügen über die für die Leistungserbringung notwendigen Einrichtungen.
 - e. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen*.*
 
-###### Art. 52f[^215] Organisationen der Podologie
+###### Art. 52f[^216] Organisationen der Podologie
 
 Organisationen der Podologie werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
@@ -1019,27 +1020,27 @@ Als Laboratorien werden Einrichtungen zugelassen, die:
 
 - a. medizinische Analysen durchführen;
 - b. nach kantonalem Recht zugelassen sind;
-- c.[^216] …
+- c.[^217] …
 - d. den übrigen von der Gesetzgebung des Bundes oder des Kantons festgesetzten Anforderungen an Laboratorien entsprechen;
-- e.[^217] über eine entsprechende Bewilligung der Swissmedic verfügen, wenn sie Untersuchungen zur Erkennung übertragbarer Krankheiten durchführen;
-- e<sup>bis</sup>.[^218] über eine entsprechende Bewilligung des BAG verfügen, wenn sie zyto- oder molekulargenetische Untersuchungen durchführen;
+- e.[^218] über eine entsprechende Bewilligung der Swissmedic verfügen, wenn sie Untersuchungen zur Erkennung übertragbarer Krankheiten durchführen;
+- e<sup>bis</sup>.[^219] über eine entsprechende Bewilligung des BAG verfügen, wenn sie zyto- oder molekulargenetische Untersuchungen durchführen;
 - f. über zweckentsprechende Einrichtungen und das erforderliche Fachpersonal verfügen;
 - g. die Zulassungsbedingungen nach Artikel 54 erfüllen.
 
-###### Art. 54 Voraussetzungen[^219]
+###### Art. 54 Voraussetzungen[^220]
 
 <sup>1</sup>
 
-Als Laboratorien sind zugelassen:[^220]
+Als Laboratorien sind zugelassen:[^221]
 
 - a.
   das Praxislaboratorium eines Arztes oder einer Ärztin, wenn:
   - 1. Analysen im Rahmen der Grundversorgung nach Artikel 62 Absatz 1 Buchstabe a für den Eigenbedarf des Arztes oder der Ärztin durchgeführt werden,
   - 2. das Ergebnis der Analysen grundsätzlich im Verlauf der Konsultation vorliegt (Präsenzdiagnostik),
   - 3. das Praxislaboratorium räumlich und rechtlich Teil der Praxis des behandelnden Arztes oder der behandelnden Ärztin ist,
-  - 4.[^221] die Analysen im Praxislaboratorium oder, für separat bezeichnete Analysen nach Ziffer 1, im Rahmen eines Hausbesuches durchgeführt werden;
+  - 4.[^222] die Analysen im Praxislaboratorium oder, für separat bezeichnete Analysen nach Ziffer 1, im Rahmen eines Hausbesuches durchgeführt werden;
 - b. das Spitallaboratorium für Analysen, die nach Artikel 62 Absatz 1 Buchstabe a im Rahmen der Grundversorgung für den Eigenbedarf durchgeführt werden;
-- c. die Offizin eines Apothekers oder einer Apothekerin sowie das Spitallaboratorium für Analysen nach Artikel 62 Absatz 1 Buchstabe a im Rahmen der Grundversorgung, die von einem anderen Leistungserbringer angeordnet sind.[^222]
+- c. die Offizin eines Apothekers oder einer Apothekerin sowie das Spitallaboratorium für Analysen nach Artikel 62 Absatz 1 Buchstabe a im Rahmen der Grundversorgung, die von einem anderen Leistungserbringer angeordnet sind.[^223]
 
 <sup>2</sup> Spitallaboratorien, die für den Eigenbedarf des Spitals Analysen durchführen, sind zugelassen, wenn sie unter der Leitung eines Arztes oder einer Ärztin, eines Apothekers oder einer Apothekerin oder eines Leiters oder einer Leiterin mit einer vom EDI anerkannten Hochschulausbildung naturwissenschaftlicher Richtung oder einer vom EDI anerkannten, für die Durchführung der Analysen geeigneten höheren Fachausbildung stehen.
 
@@ -1048,15 +1049,15 @@ Als Laboratorien sind zugelassen:[^220]
 Laboratorien, die im Auftrage eines anderen zugelassenen Leistungserbringers neben den Analysen der Grundversorgung weitere Analysen durchführen, sind zugelassen, wenn:
 
 - a. sie unter der Leitung eines Arztes oder einer Ärztin, eines Apothekers oder einer Apothekerin oder eines Leiters oder einer Leiterin mit einer vom EDI anerkannten Hochschulausbildung naturwissenschaftlicher Richtung stehen;
-- b.[^223] die leitende Person nach Buchstabe a über einen Weiterbildungstitel in Labormedizin verfügt, der durch den Schweizerischen Verband «Die medizinischen Laboratorien der Schweiz» (FAMH) erteilt wurde oder als mit einem solchen Weiterbildungstitel gleichwertig anerkannt wurde.
+- b.[^224] die leitende Person nach Buchstabe a über einen Weiterbildungstitel in Labormedizin verfügt, der durch den Schweizerischen Verband «Die medizinischen Laboratorien der Schweiz» (FAMH) erteilt wurde oder als mit einem solchen Weiterbildungstitel gleichwertig anerkannt wurde.
 
 <sup>4</sup> Das EDI kann für die Vornahme von bestimmten Analysen weitergehende Anforderungen an Einrichtungen sowie Qualifikation und Weiterbildung von Laborleitung und Laborpersonal vorsehen. Es kann im Weiteren für die Durchführung bestimmter Analysen einzelne Zentren bestimmen und sie mit der Führung von Evaluationsregistern beauftragen.
 
-<sup>4bis</sup> Um nach den Absätzen 1–3 zugelassen zu werden, müssen die Laboratorien nachweisen, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.[^224]
+<sup>4bis</sup> Um nach den Absätzen 1–3 zugelassen zu werden, müssen die Laboratorien nachweisen, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.[^225]
 
-<sup>5</sup> Das EDI kann Ausführungsbestimmungen zu Absatz 1 Buchstabe a erlassen.[^225]
+<sup>5</sup> Das EDI kann Ausführungsbestimmungen zu Absatz 1 Buchstabe a erlassen.[^226]
 
-###### Art. 54a[^226] Verfahren und Gebühren
+###### Art. 54a[^227] Verfahren und Gebühren
 
 <sup>1</sup> Das BAG entscheidet über Gesuche um Anerkennung der Gleichwertigkeit von Weiterbildungstiteln in Labormedizin nach Artikel 54 Absatz 3 Buchstabe b.
 
@@ -1068,11 +1069,11 @@ Laboratorien, die im Auftrage eines anderen zugelassenen Leistungserbringers neb
 
 <sup>5</sup> Es kann ein angemessener Kostenvorschuss in Rechnung gestellt werden.
 
-<sup>6</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^227].
+<sup>6</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^228].
 
 #### 8. Abschnitt: Abgabestellen für Mittel und Gegenstände
 
-###### Art. 55[^228]
+###### Art. 55[^229]
 
 Abgabestellen für Mittel und Gegenstände, die der Untersuchung oder Behandlung dienen, werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
@@ -1080,9 +1081,9 @@ Abgabestellen für Mittel und Gegenstände, die der Untersuchung oder Behandlung
 - b. Sie haben mit den Versicherern, zulasten deren sie tätig sein möchten, einen Vertrag über die Abgabe von Mitteln und Gegenständen, die der Untersuchung oder Behandlung dienen, abgeschlossen.
 - c. Sie weisen nach, dass sie die Qualitätsanforderungen nach Artikel 58*g* erfüllen.
 
-#### 8a. Abschnitt:[^229] Geburtshäuser
+#### 8a. Abschnitt:[^230] Geburtshäuser
 
-###### Art. 55a[^230]
+###### Art. 55a[^231]
 
 Geburtshäuser werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
@@ -1093,7 +1094,7 @@ Geburtshäuser werden zugelassen, wenn sie die folgenden Voraussetzungen erfüll
 
 #### 9. Abschnitt: Transport- und Rettungsunternehmen
 
-###### Art. 56[^231]
+###### Art. 56[^232]
 
 Transport- und Rettungsunternehmen werden zugelassen, wenn sie die folgenden Voraussetzungen erfüllen:
 
@@ -1115,15 +1116,15 @@ Transport- und Rettungsunternehmen werden zugelassen, wenn sie die folgenden Vor
 
 <sup>2</sup> Die chemischen oder physikalischen Eigenschaften sind durch Heilwasseranalysen gutachtlich nachzuweisen und alle drei Jahre durch eine Kontrollanalyse durch die zuständige kantonale Instanz zu überprüfen.
 
-#### 11. Abschnitt:[^232] Planungskriterien
+#### 11. Abschnitt:[^233] Planungskriterien
 
 ###### Art. 58a Grundsatz
 
 <sup>1</sup> Die Planung für eine bedarfsgerechte Versorgung nach Artikel 39 Absatz 1 Buchstabe d KVG umfasst die Sicherstellung der stationären Behandlung im Spital oder in einem Geburtshaus sowie der Behandlung in einem Pflegeheim für die Einwohnerinnen und Einwohner der Kantone, die die Planung erstellen.
 
-<sup>2</sup> Sie wird periodisch überprüft.[^233]
+<sup>2</sup> Sie wird periodisch überprüft.[^234]
 
-###### Art. 58b[^234] Versorgungsplanung
+###### Art. 58b[^235] Versorgungsplanung
 
 <sup>1</sup> Die Kantone ermitteln den Bedarf in nachvollziehbaren Schritten. Sie stützen sich namentlich auf statistisch ausgewiesene Daten und Vergleiche und berücksichtigen namentlich die für die Prognose des Bedarfs relevanten Einflussfaktoren.
 
@@ -1147,7 +1148,7 @@ Die Planung erfolgt:
 - b. für die Versorgung der versicherten Personen in Spitälern zur rehabilitativen und zur psychiatrischen Behandlung leistungsorientiert oder kapazitätsbezogen;
 - c. für die Versorgung der versicherten Personen in Pflegeheimen kapazitätsbezogen.
 
-###### Art. 58d[^235] Beurteilung der Wirtschaftlichkeit und der Qualität
+###### Art. 58d[^236] Beurteilung der Wirtschaftlichkeit und der Qualität
 
 <sup>1</sup> Die Beurteilung der Wirtschaftlichkeit der Spitäler und Geburtshäuser erfolgt namentlich durch Vergleiche der schweregradbereinigten Kosten. Bei Pflegeheimen ist die Wirtschaftlichkeit der Leistungserbringung in angemessener Weise zu berücksichtigen.
 
@@ -1167,7 +1168,7 @@ Bei der Beurteilung der Qualität der Einrichtungen ist insbesondere zu prüfen,
 
 <sup>5</sup> Die Beurteilung der Wirtschaftlichkeit und der Qualität kann sich auf aktuelle Beurteilungen anderer Kantone stützen.
 
-###### Art. 58e[^236] Interkantonale Koordination der Planungen
+###### Art. 58e[^237] Interkantonale Koordination der Planungen
 
 <sup>1</sup>
 
@@ -1186,7 +1187,7 @@ Jeder Kanton koordiniert sich namentlich mit:
 - 4. den Kantonen, aus denen sich eine bedeutende Anzahl Versicherte in Einrichtungen, die ihren Standort auf seinem Gebiet haben, behandeln lassen oder voraussichtlich behandeln lassen werden;
 - 5. anderen Kantonen, wenn die Koordination zu einer Stärkung der Wirtschaftlichkeit und der Qualität der Leistungserbringung im Spital führen kann.
 
-###### Art. 58f[^237] Listen und Leistungsaufträge
+###### Art. 58f[^238] Listen und Leistungsaufträge
 
 <sup>1</sup> Auf der Liste nach Artikel 39 Absatz 1 Buchstabe e KVG sind die inner- und ausserkantonalen Einrichtungen aufzuführen, die notwendig sind, um das nach Artikel 58*b* Absatz 3 bestimmte Angebot sicherzustellen.
 
@@ -1217,7 +1218,7 @@ Sie können vorsehen, dass die Leistungsaufträge namentlich folgende Auflagen e
 
 <sup>7</sup> Sie sehen vor, dass die Leistungsaufträge für Spitäler als Auflage das Verbot ökonomischer Anreizsysteme enthalten, die zu einer medizinisch nicht gerechtfertigten Mengenausweitung zulasten der obligatorischen Krankenpflegeversicherung oder zur Umgehung der Aufnahmepflicht nach Artikel 41*a* KVG führen.
 
-#### 12. Abschnitt:[^238] Qualitätsanforderungen
+#### 12. Abschnitt:[^239] Qualitätsanforderungen
 
 ###### Art. 58g
 
@@ -1230,7 +1231,7 @@ Die Leistungserbringer müssen die folgenden Qualitätsanforderungen erfüllen:
 
 ### 2. Kapitel: Rechnungstellung
 
-###### Art. 59[^239] Rechnungsstellung im Allgemeinen
+###### Art. 59[^240] Rechnungsstellung im Allgemeinen
 
 <sup>1</sup>
 
@@ -1239,22 +1240,22 @@ Die Leistungserbringer haben in ihren Rechnungen alle administrativen und medizi
 - a. Kalendarium der Behandlungen;
 - b. erbrachte Leistungen im Detaillierungsgrad, den der massgebliche Tarif vorsieht;
 - c. Diagnosen und Prozeduren, die zur Berechnung des anwendbaren Tarifs notwendig sind;
-- d. Kennnummer der Versichertenkarte nach Artikel 3 Absatz 1 Buchstabe f der Verordnung vom 14. Februar 2007[^240] über die Versichertenkarte für die obligatorische Krankenpflegeversicherung;
-- e. AHV-Nummer[^241].
+- d. Kennnummer der Versichertenkarte nach Artikel 3 Absatz 1 Buchstabe f der Verordnung vom 14. Februar 2007[^241] über die Versichertenkarte für die obligatorische Krankenpflegeversicherung;
+- e. AHV-Nummer[^242].
 
 <sup>2</sup> Der Leistungserbringer muss für die von der obligatorischen Krankenpflegeversicherung übernommenen Leistungen und die anderen Leistungen zwei getrennte Rechnungen erstellen.
 
-<sup>3</sup> Bei Analysen erfolgt die Rechnungsstellung an den Schuldner der Vergütung aus-schliesslich durch das Laboratorium, das die Analyse durchgeführt hat. Pauschaltarife nach den Artikeln 43 Absätze 5–5<sup>quater</sup> und 49 KVG bleiben vorbehalten.[^242]
+<sup>3</sup> Bei Analysen erfolgt die Rechnungsstellung an den Schuldner der Vergütung aus-schliesslich durch das Laboratorium, das die Analyse durchgeführt hat. Pauschaltarife nach den Artikeln 43 Absätze 5–5<sup>quater</sup> und 49 KVG bleiben vorbehalten.[^243]
 
-<sup>3bis</sup> Für Leistungen nach Artikel 25*a* KVG weist die Rechnung an den Schuldner der Vergütung aus, ob die Leistungen mit oder ohne ärztliche Anordnung oder ärztlichen Auftrag erbracht wurden.[^243]
+<sup>3bis</sup> Für Leistungen nach Artikel 25*a* KVG weist die Rechnung an den Schuldner der Vergütung aus, ob die Leistungen mit oder ohne ärztliche Anordnung oder ärztlichen Auftrag erbracht wurden.[^244]
 
-<sup>4</sup> Die Leistungserbringer stellen sicher, dass die Rechnung für die versicherte Person nachvollziehbar ist und dass insbesondere Art, Dauer und Inhalt der Behandlung verständlich dargestellt werden.[^244]
+<sup>4</sup> Die Leistungserbringer stellen sicher, dass die Rechnung für die versicherte Person nachvollziehbar ist und dass insbesondere Art, Dauer und Inhalt der Behandlung verständlich dargestellt werden.[^245]
 
-###### Art. 59a[^245] Rechnungsstellung bei einem Vergütungsmodell vom Typus DRG
+###### Art. 59a[^246] Rechnungsstellung bei einem Vergütungsmodell vom Typus DRG
 
 <sup>1</sup> Im Falle eines Vergütungsmodells vom Typus DRG *(Diagnosis Related Groups)* muss der Leistungserbringer die Datensätze mit den administrativen und medizinischen Angaben nach Artikel 59 Absatz 1 mit einer einmaligen Identifikationsnummer versehen. Das EDI legt die gesamtschweizerisch einheitliche Struktur der Datensätze fest.
 
-<sup>2</sup> Diagnosen und Prozeduren nach Artikel 59 Absatz 1 Buchstabe c sind entsprechend den Klassifikationen für die Erhebung für die Statistik der Gesundheitsversorgung nach Anhang 1 Ziffer 05.03. der Bundesstatistikverordnung vom 30. April 2025[^246] zu kodieren.[^247]
+<sup>2</sup> Diagnosen und Prozeduren nach Artikel 59 Absatz 1 Buchstabe c sind entsprechend den Klassifikationen für die Erhebung für die Statistik der Gesundheitsversorgung nach Anhang 1 Ziffer 05.03. der Bundesstatistikverordnung vom 30. April 2025[^247] zu kodieren.[^248]
 
 <sup>3</sup> Der Leistungserbringer leitet die Datensätze mit den administrativen und den medizinischen Angaben nach Artikel 59 Absatz 1 gleichzeitig mit der Rechnung an die Datenannahmestelle des Versicherers weiter. Es muss sichergestellt werden, dass ausschliesslich diese Datenannahmestelle Zugang zu den medizinischen Angaben erhält.
 
@@ -1262,27 +1263,27 @@ Die Leistungserbringer haben in ihren Rechnungen alle administrativen und medizi
 
 <sup>5</sup> Verlangt der Versicherer vom Leistungserbringer im Laufe der Prüfung zusätzliche Auskünfte medizinischer Natur im Sinne von Artikel 42 Absatz 4 KVG, so hat der Versicherer die versicherte Person über ihre Wahlmöglichkeit nach Artikel 42 Absatz 5 KVG zu informieren.
 
-<sup>6</sup> Jeder Versicherer muss über eine Datenannahmestelle verfügen. Diese muss nach Artikel 13 des Datenschutzgesetzes vom 25. September 2020[^248] (DSG) zertifiziert sein.[^249]
+<sup>6</sup> Jeder Versicherer muss über eine Datenannahmestelle verfügen. Diese muss nach Artikel 13 des Datenschutzgesetzes vom 25. September 2020[^249] (DSG) zertifiziert sein.[^250]
 
-<sup>7</sup> Der Versicherer informiert den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) nach Artikel 43 DSG unaufgefordert über die Zertifizierung oder Rezertifizierung seiner Datenannahmestelle. Der EDÖB kann von der Datenannahmestelle oder von der Zertifizierungsstelle jederzeit die für die Zertifizierung oder Rezertifizierung relevanten Dokumente einfordern. Er veröffentlicht eine Liste der zertifizierten Datenannahmestellen.[^250]
+<sup>7</sup> Der Versicherer informiert den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) nach Artikel 43 DSG unaufgefordert über die Zertifizierung oder Rezertifizierung seiner Datenannahmestelle. Der EDÖB kann von der Datenannahmestelle oder von der Zertifizierungsstelle jederzeit die für die Zertifizierung oder Rezertifizierung relevanten Dokumente einfordern. Er veröffentlicht eine Liste der zertifizierten Datenannahmestellen.[^251]
 
-###### Art. 59a<sup>bis</sup>[^251] Rechnungsstellung im ambulanten Bereich
+###### Art. 59a<sup>bis</sup>[^252] Rechnungsstellung im ambulanten Bereich
 
 Für den ambulanten Bereich erlässt das EDI ausführende Bestimmungen zur Erhebung, Bearbeitung und Weitergabe der Diagnosen und Prozeduren unter Wahrung des Verhältnismässigkeitsprinzips. Darin legt es die für die Codierung schweizweit anwendbaren Klassifikationen fest.
 
-###### Art. 59a<sup>ter</sup>[^252] Datensichernde Massnahmen und Aufbewahrung
+###### Art. 59a<sup>ter</sup>[^253] Datensichernde Massnahmen und Aufbewahrung
 
-<sup>1</sup> Für die Bearbeitung der medizinischen Angaben nach Artikel 59 Absatz 1 treffen die Versicherer die erforderlichen technischen und organisatorischen datensichernden Massnahmen, insbesondere diejenigen nach den Artikeln 1–4 und 6 DSV[^253].[^254]
+<sup>1</sup> Für die Bearbeitung der medizinischen Angaben nach Artikel 59 Absatz 1 treffen die Versicherer die erforderlichen technischen und organisatorischen datensichernden Massnahmen, insbesondere diejenigen nach den Artikeln 1–4 und 6 DSV[^254].[^255]
 
 <sup>2</sup> Sofern die medizinischen Angaben nach Artikel 59 Absatz 1 nicht verschlüsselt aufbewahrt werden, werden die Personalien der Versicherten zur Aufbewahrung dieser Angaben pseudonymisiert. Die Aufhebung der Pseudonymisierung oder Verschlüsselung darf nur durch den Vertrauensarzt oder die Vertrauensärztin erfolgen.
 
-### 3. Kapitel: Tarife und Preise[^255]
+### 3. Kapitel: Tarife und Preise[^256]
 
-#### 1. Abschnitt: Tarifgestaltung und Fallbeitrag[^256]
+#### 1. Abschnitt: Tarifgestaltung und Fallbeitrag[^257]
 
-###### Art. 59b[^257]
+###### Art. 59b[^258]
 
-###### Art. 59c[^258] Grundsätze für Tarifverträge
+###### Art. 59c[^259] Grundsätze für Tarifverträge
 
 <sup>1</sup>
 
@@ -1302,11 +1303,11 @@ Tarifverträge, die eine Tarifstruktur enthalten, müssen zudem folgenden Grunds
 
 <sup>3</sup> Die Modalitäten zur Anwendung der Tarifstrukturen müssen Bestandteil der Tarifverträge sein.
 
-###### Art. 59c<sup>bis</sup>[^259] Grundsätze für leistungsbezogene Pauschalen im stationären Bereich
+###### Art. 59c<sup>bis</sup>[^260] Grundsätze für leistungsbezogene Pauschalen im stationären Bereich
 
 Der Bezug zur Leistung nach Artikel 49 Absatz 1 KVG ist so herzustellen, dass der Tarif nach Art und Intensität der Leistung differenziert wird.
 
-###### Art. 59c<sup>ter</sup>[^260] Inhalt des Gesuchs um Genehmigung eines Tarifvertrags
+###### Art. 59c<sup>ter</sup>[^261] Inhalt des Gesuchs um Genehmigung eines Tarifvertrags
 
 <sup>1</sup>
 
@@ -1325,19 +1326,19 @@ Ist nach Artikel 43 Absatz 5, 46 Absatz 4, 47*a* Absatz 7 oder 49 Absatz 2 KVG d
 
 <sup>4</sup> Ist der Kanton nach Artikel 46 Absatz 4 KVG für die Genehmigung des Tarifvertrags zuständig, so ist Absatz 1 sinngemäss anwendbar.
 
-###### Art. 59c<sup>quater</sup>[^261] Aufgaben der zuständigen Behörde
+###### Art. 59c<sup>quater</sup>[^262] Aufgaben der zuständigen Behörde
 
 <sup>1</sup> Die Genehmigungsbehörde nach Artikel 46 Absatz 4 KVG prüft, ob der Tarifvertrag den Grundsätzen nach Artikel 43 KVG und nach Artikel 59*c* Absatz 1 entspricht. Ist der Bundesrat für die Genehmigung zuständig, so prüft er zusätzlich, ob der Vertrag den Grundsätzen nach den Artikeln 59*c* Absätze 2 und 3 sowie 59*c*<sup>bis</sup> entspricht.
 
 <sup>2</sup> Setzt die zuständige Behörde die Tarife fest, so wendet sie die Grundsätze nach Artikel 43 KVG und nach Artikel 59*c* Absatz 1 sinngemäss an. Ist der Bundesrat für die Festsetzung einer Tarifstruktur zuständig, so wendet er zusätzlich die Grundsätze nach den Artikeln 59*c* Absätze 2 und 3 sowie 59*c*<sup>bis</sup>sinngemäss an.
 
-###### Art. 59d[^262] Pflicht zur Überprüfung der Tarife
+###### Art. 59d[^263] Pflicht zur Überprüfung der Tarife
 
 <sup>1</sup> Die Tarifpartner und die Organisationen nach den Artikeln 47*a* Absätze 1 und 2 sowie 49 Absatz 2 KVG müssen regelmässig, spätestens aber fünf Jahre nach der letzten Genehmigung des Tarifvertrags oder der letzten umfassenden Überprüfung, prüfen, ob die Tarife die Grundsätze nach Artikel 43 KVG und nach den Artikeln 59*c* und 59*c*<sup>bis</sup>, soweit diese Grundsätze anwendbar sind, weiterhin erfüllen.
 
 <sup>2</sup> Sie informieren die zuständigen Behörden über die Resultate der Überprüfung und legen auf Verlangen die Unterlagen nach Artikel 59*c*<sup>ter</sup> vor.
 
-###### Art. 59d<sup>bis</sup>[^263] Anpassung der Tarifverträge
+###### Art. 59d<sup>bis</sup>[^264] Anpassung der Tarifverträge
 
 <sup>1</sup> Die Tarifpartner und die Organisationen nach den Artikeln 47*a* Absätze 1 und 2 sowie 49 Absatz 2 KVG nehmen die erforderlichen Anpassungen der Tarifverträge vor.
 
@@ -1345,7 +1346,7 @@ Ist nach Artikel 43 Absatz 5, 46 Absatz 4, 47*a* Absatz 7 oder 49 Absatz 2 KVG d
 
 <sup>3</sup> Die Genehmigung geringfügiger Anpassungen von Tarifverträgen löst keine neue Frist zur Überprüfung nach Artikel 59*d* aus, ausser wenn diese Anpassungen das Ergebnis einer umfassenden Überprüfung der entsprechenden Tarifverträge sind.
 
-###### Art. 59e[^264] Fallbeitrag
+###### Art. 59e[^265] Fallbeitrag
 
 <sup>1</sup> Soll ein Fallbeitrag nach Artikel 49 Absatz 2 KVG erhoben werden, so müssen die Tarifpartner dem Bundesrat den entsprechenden Betrag zur Genehmigung unterbreiten. Dem Gesuch sind ein Tätigkeitsbericht der Organisation und ein Budget beizulegen, mit denen die Notwendigkeit des beantragten Betrags begründet wird.
 
@@ -1353,9 +1354,9 @@ Ist nach Artikel 43 Absatz 5, 46 Absatz 4, 47*a* Absatz 7 oder 49 Absatz 2 KVG d
 
 <sup>3</sup> Für die Aufteilung der Finanzierung des Fallbeitrags gilt Artikel 49*a* Absätze 1 und 2 KVG sinngemäss.
 
-#### 1a. Abschnitt: Datenbekanntgabe[^265]
+#### 1a. Abschnitt: Datenbekanntgabe[^266]
 
-###### Art. 59f[^266] Datenbekanntgabe im Tarifwesen für ambulante Behandlungen
+###### Art. 59f[^267] Datenbekanntgabe im Tarifwesen für ambulante Behandlungen
 
 <sup>1</sup>
 
@@ -1389,17 +1390,17 @@ Die Pflicht zur Datenbekanntgabe nach Artikel 47*b* Absatz 1 KVG umfasst folgend
 
 <sup>2</sup> Daten, die vom BFS gestützt auf Artikel 30 erhoben wurden, dürfen nicht aufgrund von Absatz 1 verlangt werden.
 
-###### Art. 59g[^267] Übermittlung der Daten
+###### Art. 59g[^268] Übermittlung der Daten
 
 <sup>1</sup> Die Daten nach Artikel 59*f* müssen dem EDI oder der zuständigen Kantonsregierung korrekt, vollständig, fristgerecht, auf eigene Kosten, unter Wahrung der Anonymität der Patientinnen und Patienten und in verschlüsselter Form elektronisch übermittelt werden.
 
 <sup>2</sup> Stellt das EDI oder die zuständige Kantonsregierung Mängel in der Datenlieferung fest, so ist eine Nachfrist zur Übermittlung korrekter und vollständiger Daten zu setzen, bevor Sanktionen nach Artikel 47*b* Absatz 2 KVG ergriffen werden können.
 
-###### Art. 59h[^268] Kantonale Bearbeitungsreglemente
+###### Art. 59h[^269] Kantonale Bearbeitungsreglemente
 
 Für die Erhebung und Bearbeitung von Daten nach Artikel 47*b* KVG erstellt die zuständige Kantonsregierung ein Bearbeitungsreglement, das die interne Organisation festlegt und insbesondere das Datenbearbeitungs- und Kontrollverfahren in Anwendung der kantonalen Bestimmungen zum Datenschutz umschreibt und alle Unterlagen über die Planung, die Realisierung und den Betrieb der Datenbearbeitungssysteme und der Informatikmittel enthält. Sie aktualisiert das Reglement regelmässig.
 
-###### Art. 59i[^269] Sicherheit und Aufbewahrung der Daten
+###### Art. 59i[^270] Sicherheit und Aufbewahrung der Daten
 
 Soweit die Aufbewahrung, die Löschung und die Vernichtung der Daten nicht anderweitig geregelt sind, müssen die Behörden, denen Daten nach Artikel 47*b* KVG bekannt gegeben werden, folgende Grundsätze einhalten:
 
@@ -1407,9 +1408,9 @@ Soweit die Aufbewahrung, die Löschung und die Vernichtung der Daten nicht ander
 - b. Sie müssen die Daten löschen, sobald diese zur Erreichung des Zwecks, zu dem sie weitergegeben wurden, nicht mehr benötigt werden.
 - c. Sie müssen die Daten spätestens fünf Jahre nach deren Erhalt vernichten, sofern die Daten nicht archiviert werden müssen.
 
-#### 2. Abschnitt:[^270] Analysenliste
+#### 2. Abschnitt:[^271] Analysenliste
 
-###### Art. 60[^271] Veröffentlichung
+###### Art. 60[^272] Veröffentlichung
 
 Die Analysenliste (Art. 52 Abs. 1 Bst. a Ziff. 1 KVG) wird in der Regel jährlich herausgegeben. Ihr Titel und die Fundstelle werden in der Amtlichen Sammlung des Bundesrechts veröffentlicht.
 
@@ -1421,7 +1422,7 @@ Die Analysenliste (Art. 52 Abs. 1 Bst. a Ziff. 1 KVG) wird in der Regel jährlic
 
 <sup>3</sup> Eine in die Analysenliste aufgenommene Analyse ist zu streichen, wenn sie die Aufnahmebedingungen nicht mehr erfüllt.
 
-###### Art. 62[^272] Separate Bezeichnung bestimmter Analysen
+###### Art. 62[^273] Separate Bezeichnung bestimmter Analysen
 
 <sup>1</sup>
 
@@ -1431,9 +1432,9 @@ Das EDI bezeichnet diejenigen Analysen, die:
 - b. von Chiropraktoren und Chiropraktorinnen gestützt auf Artikel 25 Absatz 2 Buchstabe b KVG veranlasst werden können;
 - c. von Hebammen gestützt auf Artikel 29 Absatz 2 Buchstabe a KVG veranlasst werden können.
 
-<sup>2</sup> …[^273]
+<sup>2</sup> …[^274]
 
-#### 3. Abschnitt:[^274] Arzneimittelliste mit Tarif
+#### 3. Abschnitt:[^275] Arzneimittelliste mit Tarif
 
 ###### Art. 63
 
@@ -1441,48 +1442,48 @@ Das EDI bezeichnet diejenigen Analysen, die:
 
 <sup>2</sup> Für die Aufnahme eines Arzneimittels in die Arzneimittelliste mit Tarif finden die Bestimmungen über die Spezialitätenliste sinngemäss Anwendung.
 
-#### 4. Abschnitt:[^275] Spezialitätenliste
+#### 4. Abschnitt:[^276] Spezialitätenliste
 
-###### Art. 64[^276]
+###### Art. 64[^277]
 
-###### Art. 64a[^277] Begriffe
+###### Art. 64a[^278] Begriffe
 
-<sup>1</sup> Als Originalpräparat gilt ein von der Swissmedic als erstes mit einem bestimmten Wirkstoff zugelassenes Arzneimittel, einschliesslich aller zum gleichen Zeitpunkt oder später zugelassenen Darreichungsformen.[^278]
+<sup>1</sup> Als Originalpräparat gilt ein von der Swissmedic als erstes mit einem bestimmten Wirkstoff zugelassenes Arzneimittel, einschliesslich aller zum gleichen Zeitpunkt oder später zugelassenen Darreichungsformen.[^279]
 
-<sup>2</sup> Als Generikum gilt ein von der Swissmedic[^279] zugelassenes Arzneimittel, das im wesentlichen gleich ist wie ein Originalpräparat und das mit diesem aufgrund identischer Wirkstoffe sowie seiner Darreichungsform und Dosierung austauschbar ist.
+<sup>2</sup> Als Generikum gilt ein von der Swissmedic[^280] zugelassenes Arzneimittel, das im wesentlichen gleich ist wie ein Originalpräparat und das mit diesem aufgrund identischer Wirkstoffe sowie seiner Darreichungsform und Dosierung austauschbar ist.
 
 <sup>3</sup> Als Co-Marketing-Arzneimittel gilt ein von der Swissmedic zugelassenes Arzneimittel, das sich von einem anderen von der Swissmedic zugelassenen Arzneimittel (Basispräparat) mit Ausnahme der Bezeichnung und der Packung nicht unterscheidet.
 
-<sup>4</sup> Als Präparat mit bekanntem Wirkstoff gilt ein im vereinfachten Zulassungsverfahren von der Swissmedic zugelassenes Arzneimittel, dessen Wirkstoff in einem Arzneimittel enthalten ist, das von der Swissmedic zugelassen ist oder war.[^280]
+<sup>4</sup> Als Präparat mit bekanntem Wirkstoff gilt ein im vereinfachten Zulassungsverfahren von der Swissmedic zugelassenes Arzneimittel, dessen Wirkstoff in einem Arzneimittel enthalten ist, das von der Swissmedic zugelassen ist oder war.[^281]
 
-<sup>5</sup> Als Biosimilar gilt ein von der Swissmedic zugelassenes biologisches Arzneimittel, das eine genügende Ähnlichkeit mit einem anderen von der Swissmedic zugelassenen biologischen Arzneimittel (Referenzpräparat) aufweist und das auf die Dokumentation des Referenzpräparates Bezug nimmt.[^281]
+<sup>5</sup> Als Biosimilar gilt ein von der Swissmedic zugelassenes biologisches Arzneimittel, das eine genügende Ähnlichkeit mit einem anderen von der Swissmedic zugelassenen biologischen Arzneimittel (Referenzpräparat) aufweist und das auf die Dokumentation des Referenzpräparates Bezug nimmt.[^282]
 
-<sup>6</sup> Als für den Parallelimport zugelassenes Arzneimittel gilt ein Arzneimittel, das direkt aus einem Land mit gleichwertigem Zulassungssystem eingeführt wird, das über eine Zulassung der Swissmedic verfügt und zu dem ein wirkstoffgleiches Arzneimittel in der Spezialitätenliste aufgeführt ist.[^282]
+<sup>6</sup> Als für den Parallelimport zugelassenes Arzneimittel gilt ein Arzneimittel, das direkt aus einem Land mit gleichwertigem Zulassungssystem eingeführt wird, das über eine Zulassung der Swissmedic verfügt und zu dem ein wirkstoffgleiches Arzneimittel in der Spezialitätenliste aufgeführt ist.[^283]
 
-###### Art. 65[^283] Aufnahmebedingungen[^284]
+###### Art. 65[^284] Aufnahmebedingungen[^285]
 
 <sup>1</sup> Ein Arzneimittel kann in die Spezialitätenliste aufgenommen werden, wenn es über eine gültige Zulassung der Swissmedic verfügt.
 
-<sup>1bis</sup> Erfüllt ein Arzneimittel die Voraussetzungen für eine Aufnahme in die Geburtsgebrechen-Spezialitätenliste nach Artikel 3<sup>sexies</sup> der Verordnung vom 17. Januar 1961[^285] über die Invalidenversicherung (IVV), so wird es nicht in die Spezialitätenliste aufgenommen.[^286]
+<sup>1bis</sup> Erfüllt ein Arzneimittel die Voraussetzungen für eine Aufnahme in die Geburtsgebrechen-Spezialitätenliste nach Artikel 3<sup>sexies</sup> der Verordnung vom 17. Januar 1961[^286] über die Invalidenversicherung (IVV), so wird es nicht in die Spezialitätenliste aufgenommen.[^287]
 
-<sup>2</sup> Arzneimittel, für die Publikumswerbung nach Artikel 2 Buchstabe b der Arzneimittel-Werbeverordnung vom 17. Oktober 2001[^287] betrieben wird, werden nicht in die Spezialitätenliste aufgenommen.
+<sup>2</sup> Arzneimittel, für die Publikumswerbung nach Artikel 2 Buchstabe b der Arzneimittel-Werbeverordnung vom 17. Oktober 2001[^288] betrieben wird, werden nicht in die Spezialitätenliste aufgenommen.
 
 <sup>3</sup> Arzneimittel müssen wirksam, zweckmässig und wirtschaftlich sein.
 
-<sup>4</sup> Die Inhaberin der Zulassung für ein Originalpräparat muss dem BAG die Nummern der Patente und der ergänzenden Schutzzertifikate sowie deren Ablaufdatum mit dem Gesuch um Aufnahme in die Spezialitätenliste angeben.[^288]
+<sup>4</sup> Die Inhaberin der Zulassung für ein Originalpräparat muss dem BAG die Nummern der Patente und der ergänzenden Schutzzertifikate sowie deren Ablaufdatum mit dem Gesuch um Aufnahme in die Spezialitätenliste angeben.[^289]
 
 <sup>5</sup>
 
 Das BAG kann die Aufnahme mit Bedingungen und Auflagen verbinden, insbesondere:
 
 - a. die Aufnahme eines Arzneimittels, dessen Wirksamkeit, Zweckmässigkeit oder Wirtschaftlichkeit sich in Abklärung befindet, befristen, wenn therapeutische Alternativen fehlen oder eine bessere Wirksamkeit im Vergleich zu bestehenden Therapien erwartet wird;
-- b. die Aufnahme mit der Auflage verbinden, dass die Zulassungsinhaberin dem BAG meldet, wenn sie mit dem Arzneimittel über einen bestimmten Zeitraum einen Umsatz in einer festgelegten Höhe überschreitet.[^289]
+- b. die Aufnahme mit der Auflage verbinden, dass die Zulassungsinhaberin dem BAG meldet, wenn sie mit dem Arzneimittel über einen bestimmten Zeitraum einen Umsatz in einer festgelegten Höhe überschreitet.[^290]
 
-###### Art. 65a[^290] Beurteilung der Wirksamkeit
+###### Art. 65a[^291] Beurteilung der Wirksamkeit
 
 Die Beurteilung der Wirksamkeit von allopathischen Arzneimitteln muss sich auf klinisch kontrollierte Studien abstützen.
 
-###### Art. 65b[^291] Beurteilung der Wirtschaftlichkeit: Grundsatz
+###### Art. 65b[^292] Beurteilung der Wirtschaftlichkeit: Grundsatz
 
 <sup>1</sup> Ein Arzneimittel gilt als wirtschaftlich, wenn es die indizierte Heilwirkung mit möglichst geringem finanziellem Aufwand gewährleistet.
 
@@ -1495,7 +1496,7 @@ Die Wirtschaftlichkeit eines Arzneimittels wird wie folgt beurteilt:
 
 <sup>3</sup> Zur Ermittlung des Preises, der als wirtschaftlich gilt, werden die nach Absatz 2 Buchstaben a und b ermittelten Preise je hälftig gewichtet.
 
-###### Art. 65b<sup>bis</sup>[^292] Beurteilung der Wirtschaftlichkeit: therapeutischer Quervergleich
+###### Art. 65b<sup>bis</sup>[^293] Beurteilung der Wirtschaftlichkeit: therapeutischer Quervergleich
 
 <sup>1</sup>
 
@@ -1511,7 +1512,7 @@ Nach Patentablauf werden das Originalpräparat und das Nachfolgepräparat, sofer
 - a. anderen patentabgelaufenen Originalpräparaten;
 - b. Präparaten mit bekanntem Wirkstoff, die nicht als Generika in der Spezialitätenliste aufgeführt sind.
 
-###### Art. 65b<sup>ter</sup>[^293] Beurteilung der Wirtschaftlichkeit: Innovationszuschlag beim therapeutischen Quervergleich
+###### Art. 65b<sup>ter</sup>[^294] Beurteilung der Wirtschaftlichkeit: Innovationszuschlag beim therapeutischen Quervergleich
 
 <sup>1</sup>
 
@@ -1522,13 +1523,13 @@ Beim therapeutischen Quervergleich kann auf Antrag hin ein Innovationszuschlag g
 
 <sup>2</sup> Der Innovationszuschlag wird während höchstens 15 Jahren berücksichtigt.
 
-###### Art. 65b<sup>quater</sup>[^294] Beurteilung der Wirtschaftlichkeit: Auslandpreisvergleich
+###### Art. 65b<sup>quater</sup>[^295] Beurteilung der Wirtschaftlichkeit: Auslandpreisvergleich
 
 <sup>1</sup> Beim Auslandpreisvergleich wird der Preis eines Arzneimittels mit dem Fabrikabgabepreis desselben Arzneimittels im Ausland verglichen. Bestehen keine öffentlich zugänglichen Fabrikabgabepreise, so wird der Apothekeneinstandspreis oder, falls auch dieser nicht öffentlich zugänglich ist, der Publikumspreis berücksichtigt. Für diese Fälle legt das EDI zur Ermittlung des Fabrikabgabepreises die Höhe des durchschnittlichen Abzugs vom Apothekeneinstandspreis und vom Publikumspreis fest. Es kann vorsehen, dass statt des von ihm festgelegten Abzugs der effektive Abzug oder ein bestimmter Mindestabzug vorgenommen wird.
 
 <sup>2</sup> Von den Fabrikabgabepreisen der Referenzländer werden in einem Referenzland verbindliche Herstellerrabatte abgezogen. Das EDI legt fest, welche Herstellerrabatte abgezogen werden. Es kann vorsehen, dass statt der von ihm festgelegten Herstellerrabatte die effektiven Herstellerrabatte abgezogen werden.
 
-###### Art. 65c[^295] Beurteilung der Wirtschaftlichkeit bei Generika
+###### Art. 65c[^296] Beurteilung der Wirtschaftlichkeit bei Generika
 
 <sup>1</sup> Bei Generika werden für die Beurteilung der Wirtschaftlichkeit die geringeren Kosten für die Entwicklung im Vergleich zum Originalpräparat berücksichtigt.
 
@@ -1537,18 +1538,18 @@ Beim therapeutischen Quervergleich kann auf Antrag hin ein Innovationszuschlag g
 Ein Generikum gilt bei der Aufnahme in die Spezialitätenliste als wirtschaftlich, wenn sein Fabrikabgabepreis gegenüber dem mit ihm austauschbaren Originalpräparat:
 
 - a. mindestens 20 Prozent tiefer ist, sofern das Schweizer Marktvolumen des Originalpräparates und von dessen Co-Marketing-Arzneimittel während drei Jahren vor Patentablauf im Durchschnitt pro Jahr 4 Millionen Franken nicht übersteigt;
-- b.[^296] mindestens 40 Prozent tiefer ist, sofern das Schweizer Marktvolumen des Originalpräparates und von dessen Co-Marketing-Arzneimittel während drei Jahren vor Patentablauf im Durchschnitt pro Jahr zwischen 4 Millionen und 8 Millionen Franken liegt;
+- b.[^297] mindestens 40 Prozent tiefer ist, sofern das Schweizer Marktvolumen des Originalpräparates und von dessen Co-Marketing-Arzneimittel während drei Jahren vor Patentablauf im Durchschnitt pro Jahr zwischen 4 Millionen und 8 Millionen Franken liegt;
 - c. mindestens 50 Prozent tiefer ist, sofern das Schweizer Marktvolumen des Originalpräparates und von dessen Co-Marketing-Arzneimittel während drei Jahren vor Patentablauf im Durchschnitt pro Jahr zwischen 8 Millionen und 16 Millionen Franken liegt;
 - d. mindestens 60 Prozent tiefer ist, sofern das Schweizer Marktvolumen des Originalpräparates und von dessen Co-Marketing-Arzneimittel während drei Jahren vor Patentablauf im Durchschnitt pro Jahr zwischen 16 Millionen und 25 Millionen Franken liegt;
-- e. mindestens 70 Prozent tiefer ist, sofern das Schweizer Marktvolumen des Originalpräparates und von dessen Co-Marketing-Arzneimittel während drei Jahren vor Patentablauf im Durchschnitt pro Jahr 25 Millionen Franken übersteigt.[^297]
+- e. mindestens 70 Prozent tiefer ist, sofern das Schweizer Marktvolumen des Originalpräparates und von dessen Co-Marketing-Arzneimittel während drei Jahren vor Patentablauf im Durchschnitt pro Jahr 25 Millionen Franken übersteigt.[^298]
 
-<sup>3</sup> Massgebend für die Berechnung des wirtschaftlichen Fabrikabgabepreises des Generikums ist der nach Artikel 65*e* ermittelte Fabrikabgabepreis des Originalpräparates.[^298]
+<sup>3</sup> Massgebend für die Berechnung des wirtschaftlichen Fabrikabgabepreises des Generikums ist der nach Artikel 65*e* ermittelte Fabrikabgabepreis des Originalpräparates.[^299]
 
-<sup>4</sup> Das Schweizer Marktvolumen pro Jahr bemisst sich auf der Basis des Fabrikabgabepreises des Originalpräparates und von dessen Co-Marketing-Arzneimittel und wird je Handelsform desselben Wirkstoffes bestimmt. Das BAG kann bei einem Gesuch um Aufnahme eines Generikums in die Spezialitätenliste von der Zulassungsinhaberin die Meldung des Schweizer Marktvolumens verlangen. Das Marktvolumen muss gestützt auf Umsatzerhebungen eines unabhängigen Instituts erfasst werden.[^299]
+<sup>4</sup> Das Schweizer Marktvolumen pro Jahr bemisst sich auf der Basis des Fabrikabgabepreises des Originalpräparates und von dessen Co-Marketing-Arzneimittel und wird je Handelsform desselben Wirkstoffes bestimmt. Das BAG kann bei einem Gesuch um Aufnahme eines Generikums in die Spezialitätenliste von der Zulassungsinhaberin die Meldung des Schweizer Marktvolumens verlangen. Das Marktvolumen muss gestützt auf Umsatzerhebungen eines unabhängigen Instituts erfasst werden.[^300]
 
 <sup>5</sup> Generika, die vor der Preisüberprüfung des Originalpräparates nach Artikel 65*e* in die Spezialitätenliste aufgenommen werden, werden nach der Preisüberprüfung zur Wahrung des Abstands preislich angepasst.
 
-###### Art. 65c<sup>bis</sup>[^300] Beurteilung der Wirtschaftlichkeit bei Biosimilars
+###### Art. 65c<sup>bis</sup>[^301] Beurteilung der Wirtschaftlichkeit bei Biosimilars
 
 <sup>1</sup> Bei Biosimilars werden für die Beurteilung der Wirtschaftlichkeit die geringeren Kosten für die Entwicklung im Vergleich zum Referenzpräparat berücksichtigt.
 
@@ -1567,7 +1568,7 @@ Ein Biosimilar gilt bei der Aufnahme in die Spezialitätenliste als wirtschaftli
 
 <sup>5</sup> Biosimilars, die vor der Preisüberprüfung des Referenzpräparates nach Artikel 65*e*in die Spezialitätenliste aufgenommen werden, werden nach der Preisüberprüfung zur Wahrung des Abstands preislich angepasst.
 
-###### Art. 65c<sup>ter</sup>[^301] Beurteilung der Wirtschaftlichkeit bei Präparaten mit bekanntem Wirkstoff, die nicht als Generika in der Spezialitätenliste aufgeführt sind
+###### Art. 65c<sup>ter</sup>[^302] Beurteilung der Wirtschaftlichkeit bei Präparaten mit bekanntem Wirkstoff, die nicht als Generika in der Spezialitätenliste aufgeführt sind
 
 <sup>1</sup> Bei der Beurteilung der Wirtschaftlichkeit eines Präparats mit bekanntem Wirkstoff, das nicht als Generikum in der Spezialitätenliste aufgeführt ist, werden die Kosten für Forschung und Entwicklung nicht berücksichtigt.
 
@@ -1580,27 +1581,27 @@ Der therapeutische Quervergleich erfolgt mit:
 
 <sup>3</sup> Ist mindestens ein Generikum mit gleicher Wirkstoffzusammensetzung in der Spezialitätenliste aufgeführt und stellt das Präparat mit bekanntem Wirkstoff keinen therapeutischen Fortschritt dar, so wird die Wirtschaftlichkeit des Präparats mit bekanntem Wirkstoff ausschliesslich anhand eines Vergleichs mit diesem Generikum beurteilt, ohne dass ein Auslandpreisvergleich oder ein therapeutischer Quervergleich mit anderen Arzneimitteln als diesem Generikum durchgeführt wird. Sind mehrere Generika in der Spezialitätenliste aufgeführt, so erfolgt der Vergleich anhand des durchschnittlichen Preises dieser Generika.
 
-###### Art. 65c<sup>quater</sup>[^302] Beurteilung der Wirtschaftlichkeit bei für den Parallelimport zugelassenen Arzneimitteln
+###### Art. 65c<sup>quater</sup>[^303] Beurteilung der Wirtschaftlichkeit bei für den Parallelimport zugelassenen Arzneimitteln
 
 <sup>1</sup> Ein für den Parallelimport zugelassenes Originalpräparat gilt als wirtschaftlich, wenn sein Fabrikabgabepreis mindestens 15 Prozent tiefer ist als der Preis des Originalpräparates in der Schweiz.
 
 <sup>2</sup> Wurde der Preis des Originalpräparats in der Schweiz bereits auf Generika-Preisniveau gesenkt, so hat das für den Parallelimport zugelassene Originalpräparat das Generika-Preisniveau einzuhalten.
 
-###### Art. 65d[^303] Überprüfung der Aufnahmebedingungen alle drei Jahre: Allgemeines[^304]
+###### Art. 65d[^304] Überprüfung der Aufnahmebedingungen alle drei Jahre: Allgemeines[^305]
 
 <sup>1</sup> Das BAG überprüft sämtliche Arzneimittel, die in der Spezialitätenliste aufgeführt sind, alle drei Jahre daraufhin, ob sie die Aufnahmebedingungen noch erfüllen. Die Arzneimittel werden aufgrund ihrer Zugehörigkeit zu einer therapeutischen Gruppe der Spezialitätenliste in drei Einheiten aufgeteilt. Jede Einheit wird alle drei Jahre überprüft.
 
 <sup>2</sup> Der Auslandpreisvergleich wird auf der Basis der umsatzstärksten Packung durchgeführt.
 
-<sup>3</sup> Der therapeutische Quervergleich wird auf der Basis der kleinsten Packung der tiefsten Dosisstärke durchgeführt, es sei denn, die kleinste Packung der tiefsten Dosisstärke erlaubt insbesondere aufgrund unterschiedlicher Dosierungen bei Therapiebeginn, unterschiedlicher Packungsgrössen oder des gleichen Preises der verschiedenen Dosisstärken eines Arzneimittels keinen adäquaten Vergleich.[^305]
+<sup>3</sup> Der therapeutische Quervergleich wird auf der Basis der kleinsten Packung der tiefsten Dosisstärke durchgeführt, es sei denn, die kleinste Packung der tiefsten Dosisstärke erlaubt insbesondere aufgrund unterschiedlicher Dosierungen bei Therapiebeginn, unterschiedlicher Packungsgrössen oder des gleichen Preises der verschiedenen Dosisstärken eines Arzneimittels keinen adäquaten Vergleich.[^306]
 
-<sup>4</sup> Ergibt die Überprüfung, dass der geltende Höchstpreis zu hoch ist, so verfügt das BAG auf den 1. Dezember des Überprüfungsjahres eine Preissenkung auf den nach Artikel 65*b* Absatz 3 ermittelten Preis. Liegt der dem geltenden Höchstpreis zugrunde liegende Fabrikabgabepreis unter dem nach Artikel 65*b* Absatz 3 ermittelten Preis, so rechtfertigt dies keine Preiserhöhung.[^306]
+<sup>4</sup> Ergibt die Überprüfung, dass der geltende Höchstpreis zu hoch ist, so verfügt das BAG auf den 1. Dezember des Überprüfungsjahres eine Preissenkung auf den nach Artikel 65*b* Absatz 3 ermittelten Preis. Liegt der dem geltenden Höchstpreis zugrunde liegende Fabrikabgabepreis unter dem nach Artikel 65*b* Absatz 3 ermittelten Preis, so rechtfertigt dies keine Preiserhöhung.[^307]
 
 <sup>5</sup> Die Zulassungsinhaberin hat dem BAG alle notwendigen Informationen bekannt zu geben.
 
 <sup>6</sup> Das BAG teilt der Inhaberin der Zulassung für ein Generikum den ab 1. Dezember vorgesehenen Preis des Originalpräparates mit.
 
-###### Art. 65d<sup>bis</sup>[^307] Überprüfung der Aufnahmebedingungen alle drei Jahre: Überprüfung der Wirtschaftlichkeit von Generika
+###### Art. 65d<sup>bis</sup>[^308] Überprüfung der Aufnahmebedingungen alle drei Jahre: Überprüfung der Wirtschaftlichkeit von Generika
 
 <sup>1</sup>
 
@@ -1614,7 +1615,7 @@ Ein Generikum gilt bei der Überprüfung nach Artikel 65*d* Absatz 1 als wirtsch
 
 <sup>2</sup> Ist kein entsprechendes Originalpräparat in der Spezialitätenliste aufgeführt, so wird bei der Überprüfung nach Artikel 65*d* Absatz 1 ausschliesslich ein therapeutischer Quervergleich vorgenommen. Dieser Vergleich findet ausschliesslich mit Generika mit anderer Wirkstoffzusammensetzung statt, die ihrerseits wirtschaftlich sind.
 
-###### Art. 65d<sup>ter</sup>[^308] Überprüfung der Aufnahmebedingungen alle drei Jahre: Überprüfung der Wirtschaftlichkeit von Biosimilars
+###### Art. 65d<sup>ter</sup>[^309] Überprüfung der Aufnahmebedingungen alle drei Jahre: Überprüfung der Wirtschaftlichkeit von Biosimilars
 
 Ein Biosimilar gilt bei der Überprüfung nach Artikel 65*d* Absatz 1 als wirtschaftlich, wenn sein Fabrikabgabepreis mindestens um einen der folgenden Prozentsätze tiefer ist als der am 1. Dezember des Überprüfungsjahres geltende Fabrikabgabepreis des entsprechenden Referenzpräparats:
 
@@ -1622,7 +1623,7 @@ Ein Biosimilar gilt bei der Überprüfung nach Artikel 65*d* Absatz 1 als wirtsc
 - b. 15 Prozent, sofern das Schweizer Marktvolumen des Referenzpräparates und von dessen Biosimilars während drei Jahren vor dem Überprüfungsjahr im Durchschnitt pro Jahr zwischen 8 Millionen und 25 Millionen Franken liegt;
 - c. 20 Prozent, sofern das Schweizer Marktvolumen des Referenzpräparates und von dessen Biosimilars während drei Jahren vor dem Überprüfungsjahr im Durchschnitt pro Jahr 25 Millionen Franken übersteigt.
 
-###### Art. 65d<sup>quater</sup>[^309] Überprüfung der Aufnahmebedingungen alle drei Jahre: Überprüfung der Wirtschaftlichkeit von Präparaten mit bekanntem Wirkstoff, die nicht als Generika in der Spezialitätenliste aufgeführt sind
+###### Art. 65d<sup>quater</sup>[^310] Überprüfung der Aufnahmebedingungen alle drei Jahre: Überprüfung der Wirtschaftlichkeit von Präparaten mit bekanntem Wirkstoff, die nicht als Generika in der Spezialitätenliste aufgeführt sind
 
 <sup>1</sup> Die Überprüfung nach Artikel 65*d* Absatz 1 eines Präparats mit bekanntem Wirkstoff, das nicht als Generikum in der Spezialitätenliste aufgeführt ist, richtet sich nach den Bestimmungen zur Beurteilung der Wirtschaftlichkeit nach Artikel 65*c*<sup>ter</sup>.
 
@@ -1633,21 +1634,21 @@ Ein Präparat mit bekanntem Wirkstoff nach Artikel 65*c*<sup>ter</sup> Absatz 3 
 - a. den am 1. Dezember des Überprüfungsjahres geltenden Fabrikabgabepreis des Generikums nicht übersteigt; oder
 - b. die am 1. Dezember des Überprüfungsjahres geltenden durchschnittlichen Fabrikabgabepreise der Generika mit gleicher Wirkstoffzusammensetzung nicht übersteigt.
 
-###### Art. 65d<sup>quinquies</sup>[^310] Überprüfung der Aufnahmebedingungen alle drei Jahre: Überprüfung der Wirtschaftlichkeit von für den Parallelimport zugelassenen Arzneimitteln
+###### Art. 65d<sup>quinquies</sup>[^311] Überprüfung der Aufnahmebedingungen alle drei Jahre: Überprüfung der Wirtschaftlichkeit von für den Parallelimport zugelassenen Arzneimitteln
 
 Die Überprüfung nach Artikel 65*d* Absatz 1 eines für den Parallelimport zugelassenen Arzneimittels richtet sich nach den Bestimmungen zur Beurteilung der Wirtschaftlichkeit nach Artikel 65*c*<sup>quater</sup>.
 
-###### Art. 65e[^311] Überprüfung der Aufnahmebedingungen nach Patentablauf
+###### Art. 65e[^312] Überprüfung der Aufnahmebedingungen nach Patentablauf
 
 <sup>1</sup> Das BAG überprüft Originalpräparate unmittelbar nach Ablauf des Patentschutzes daraufhin, ob sie die Aufnahmebedingungen noch erfüllen.
 
-<sup>2</sup> Im Rahmen des therapeutischen Quervergleichs wird der Vergleich nach Artikel 65*b*<sup>bis</sup> Absatz 1 mit patentabgelaufenen Originalpräparaten durchgeführt. Für den Vergleich werden, sofern vorhanden, auch Präparate mit bekanntem Wirkstoff, die nicht als Generika in der Spezialitätenliste aufgeführt sind, sowie Nachfolgepräparate ohne therapeutischen Fortschritt berücksichtigt. Ein allfälliger Innovationszuschlag wird nicht mehr berücksichtigt.[^312]
+<sup>2</sup> Im Rahmen des therapeutischen Quervergleichs wird der Vergleich nach Artikel 65*b*<sup>bis</sup> Absatz 1 mit patentabgelaufenen Originalpräparaten durchgeführt. Für den Vergleich werden, sofern vorhanden, auch Präparate mit bekanntem Wirkstoff, die nicht als Generika in der Spezialitätenliste aufgeführt sind, sowie Nachfolgepräparate ohne therapeutischen Fortschritt berücksichtigt. Ein allfälliger Innovationszuschlag wird nicht mehr berücksichtigt.[^313]
 
 <sup>3</sup> Bei der Überprüfung der Wirtschaftlichkeit werden die Kosten für Forschung und Entwicklung nicht mehr berücksichtigt.
 
-<sup>4</sup> Ergibt die Beurteilung der Wirtschaftlichkeit, dass der geltende Höchstpreis zu hoch ist, so verfügt das BAG eine Preissenkung auf den nach Artikel 65*b* Absatz 3 und Artikel 67 Absatz 4 ermittelten Höchstpreis.[^313]
+<sup>4</sup> Ergibt die Beurteilung der Wirtschaftlichkeit, dass der geltende Höchstpreis zu hoch ist, so verfügt das BAG eine Preissenkung auf den nach Artikel 65*b* Absatz 3 und Artikel 67 Absatz 4 ermittelten Höchstpreis.[^314]
 
-###### Art. 65f[^314] Indikationserweiterung und Limitierungsänderung
+###### Art. 65f[^315] Indikationserweiterung und Limitierungsänderung
 
 <sup>1</sup> Lässt die Swissmedic für ein Originalpräparat eine neue Indikation zu oder stellt die Zulassungsinhaberin ein Gesuch um Änderung oder Aufhebung einer Limitierung aufgrund einer Indikationserweiterung, so überprüft das BAG das Originalpräparat erneut daraufhin, ob die Aufnahmebedingungen erfüllt sind.
 
@@ -1660,9 +1661,9 @@ Das Originalpräparat gilt bis zur Überprüfung der Aufnahmebedingungen nach Ar
   bei denen die voraussichtliche Erhöhung des Marktvolumens nicht bestimmbar ist, namentlich wenn:
   - 1. das Originalpräparat oder die neue Indikation befristet aufgenommen wurde und die Frist innerhalb der folgenden zwei Jahre abläuft,
   - 2. für dasselbe Originalpräparat mehrere neue Indikationen innert kurzer Zeit aufgenommen werden,
-  - 3. in den bisher vergüteten Indikationen ein Umsatzwachstum von über 10 Prozent erwartet wird.[^315]
+  - 3. in den bisher vergüteten Indikationen ein Umsatzwachstum von über 10 Prozent erwartet wird.[^316]
 
-<sup>3</sup> Nach Ablauf von zwei Jahren prüft das BAG, ob der voraussichtliche Gesamtumsatz, einschliesslich Mehrumsatz, nach Absatz 2 mit dem tatsächlichen Gesamtumsatz, einschliesslich Mehrumsatz, übereinstimmt. Ergibt die Überprüfung, dass der voraussichtliche Gesamtumsatz, einschliesslich Mehrumsatz, überschritten wurde, so verfügt das BAG eine angemessene Preissenkung.[^316]
+<sup>3</sup> Nach Ablauf von zwei Jahren prüft das BAG, ob der voraussichtliche Gesamtumsatz, einschliesslich Mehrumsatz, nach Absatz 2 mit dem tatsächlichen Gesamtumsatz, einschliesslich Mehrumsatz, übereinstimmt. Ergibt die Überprüfung, dass der voraussichtliche Gesamtumsatz, einschliesslich Mehrumsatz, überschritten wurde, so verfügt das BAG eine angemessene Preissenkung.[^317]
 
 <sup>4</sup> Verzichtet die Zulassungsinhaberin auf einen Antrag nach Absatz 2 erster Satz oder liegt eine Ausnahme nach Absatz 2 zweiter Satz vor, so erfolgt eine Beurteilung der Wirtschaftlichkeit nach Artikel 65*b*.
 
@@ -1670,7 +1671,7 @@ Das Originalpräparat gilt bis zur Überprüfung der Aufnahmebedingungen nach Ar
 
 <sup>6</sup> Sind die Aufnahmebedingungen für die neue Indikation nicht erfüllt, so kann das BAG das Originalpräparat auf die bisherige Indikation limitieren.
 
-###### Art. 65g[^317] Indikationseinschränkung
+###### Art. 65g[^318] Indikationseinschränkung
 
 <sup>1</sup> Schränkt die Swissmedic für ein Originalpräparat die Indikation ein, so passt das BAG die Limitierung in der Spezialitätenliste unverzüglich an. Es kann das Originalpräparat danach erneut daraufhin überprüfen, ob die Aufnahmebedingungen erfüllt sind, und von der Zulassungsinhaberin die dafür notwendigen Unterlagen einfordern.
 
@@ -1678,21 +1679,21 @@ Das Originalpräparat gilt bis zur Überprüfung der Aufnahmebedingungen nach Ar
 
 <sup>3</sup> Die Zulassungsinhaberin hat dem BAG innert 30 Tagen jede Einschränkung der Indikation durch die Swissmedic zu melden und ihm die vom EDI festgelegten Unterlagen innert 90 Tagen nachzureichen.
 
-###### Art. 66[^318] Unabhängigkeit der Preisüberprüfungen
+###### Art. 66[^319] Unabhängigkeit der Preisüberprüfungen
 
 Die Preisüberprüfungen nach den Artikeln 65*a*–65*g*werden unabhängig voneinander durchgeführt. Es sind mehrere Preissenkungen innerhalb eines Kalenderjahres möglich.
 
-###### Art. 66a[^319] Zwischenüberprüfung
+###### Art. 66a[^320] Zwischenüberprüfung
 
 Das BAG kann nach der Aufnahme eines Arzneimittels in die Spezialitätenliste jederzeit prüfen, ob die Aufnahmebedingungen noch erfüllt sind.
 
-###### Art. 66b[^320] Co-Marketing-Arzneimittel und Generika
+###### Art. 66b[^321] Co-Marketing-Arzneimittel und Generika
 
 <sup>1</sup> Ist ein nach den Artikeln 65*a*–65*g* zu überprüfendes Originalpräparat auch Basispräparat für ein Co-Marketing-Arzneimittel, so wird das Co-Marketing-Arzneimittel gleichzeitig mit seinem Basispräparat überprüft. Ein Co-Marketing-Arzneimittel ist höchstens zu demselben Preis wirtschaftlich wie das Basispräparat.
 
 <sup>2</sup> Erfährt ein Originalpräparat aufgrund einer Überprüfung nach Artikel 65*f* oder 65*g* eine Limitierung oder eine Limitierungsänderung, so verfügt das BAG für entsprechende Generika und Co-Marketing-Arzneimittel dieselbe Limitierung.
 
-###### Art. 67[^321] Preise
+###### Art. 67[^322] Preise
 
 <sup>1</sup> Die Spezialitätenliste enthält die bei Abgabe durch Apothekerinnen und Apotheker, Ärztinnen und Ärzte sowie Spitäler und Pflegeheime verbindlichen Publikumspreise als Höchstpreise.
 
@@ -1710,7 +1711,7 @@ Der Vertriebsanteil gilt die logistischen Leistungen ab. Er setzt sich wie folgt
   - 2. einem Zuschlag je Packung, namentlich für Transport-, Infrastruktur- und Personalkosten;
 - b. für Arzneimittel, die aufgrund der Einteilung der Swissmedic nicht verschreibungspflichtig sind, aus einem preisbezogenen Zuschlag.
 
-<sup>4bis</sup> Für Arzneimittel mit gleicher Wirkstoffzusammensetzung gilt ein einheitlicher Vertriebsanteil.[^322]
+<sup>4bis</sup> Für Arzneimittel mit gleicher Wirkstoffzusammensetzung gilt ein einheitlicher Vertriebsanteil.[^323]
 
 <sup>5</sup>
 
@@ -1719,18 +1720,18 @@ Für die Erhöhung der in der Spezialitätenliste festgesetzten Preise bedarf es
 - a. das Arzneimittel die Aufnahmebedingungen noch erfüllt; und
 - b. seit der Aufnahme oder der letzten Preiserhöhung mindestens zwei Jahre verstrichen sind.
 
-###### Art. 67a[^323] Rückerstattung von Mehreinnahmen
+###### Art. 67a[^324] Rückerstattung von Mehreinnahmen
 
-<sup>1</sup> Übersteigt der bei der Aufnahme eines Arzneimittels in die Spezialitätenliste dem publizierten Höchstpreis zugrunde gelegte verfügte Fabrikabgabepreis den bei der Überprüfung der Wirtschaftlichkeit ermittelten Fabrikabgabepreis um mehr als 3 Prozent und betragen die dadurch erzielten Mehreinnahmen mindestens 20 000 Franken, so ist die Zulassungsinhaberin verpflichtet, die seit der Aufnahme erzielten Mehreinnahmen an die gemeinsame Einrichtung nach Artikel 18 KVG zurückzuerstatten.[^324]
+<sup>1</sup> Übersteigt der bei der Aufnahme eines Arzneimittels in die Spezialitätenliste dem publizierten Höchstpreis zugrunde gelegte verfügte Fabrikabgabepreis den bei der Überprüfung der Wirtschaftlichkeit ermittelten Fabrikabgabepreis um mehr als 3 Prozent und betragen die dadurch erzielten Mehreinnahmen mindestens 20 000 Franken, so ist die Zulassungsinhaberin verpflichtet, die seit der Aufnahme erzielten Mehreinnahmen an die gemeinsame Einrichtung nach Artikel 18 KVG zurückzuerstatten.[^325]
 
 <sup>2</sup>
 
 Die Zulassungsinhaberin ist zudem verpflichtet, der gemeinsamen Einrichtung die Mehreinnahmen zurückzuerstatten, die sie erzielt hat:
 
-- a.[^325] während der Dauer eines Beschwerdeverfahrens, sofern zwischen dem während des Beschwerdeverfahrens geltenden Preis und dem nach Abschluss des Beschwerdeverfahrens rechtskräftigen neuen Preis eine Differenz besteht und die Zulassungsinhaberin durch diese Preisdifferenz Mehreinnahmen erzielt hat;
+- a.[^326] während der Dauer eines Beschwerdeverfahrens, sofern zwischen dem während des Beschwerdeverfahrens geltenden Preis und dem nach Abschluss des Beschwerdeverfahrens rechtskräftigen neuen Preis eine Differenz besteht und die Zulassungsinhaberin durch diese Preisdifferenz Mehreinnahmen erzielt hat;
 - b. während zwei Jahren nach der Senkung des Fabrikabgabepreises gemäss Artikel 65*f*Absatz 2 erster Satz, sofern der effektive Mehrumsatz höher war als der bei der Senkung angegebene voraussichtliche Mehrumsatz.
 
-<sup>3</sup> Ist ein von Absatz 2 Buchstabe a betroffenes Arzneimittel Originalpräparat für ein Generikum, Basispräparat für ein Co-Marketing-Arzneimittel oder Referenzpräparat für ein Biosimilar, so ist die Zulassungsinhaberin des Generikums, des Co-Marketingarzneimittels oder des Biosimilars verpflichtet, der gemeinsamen Einrichtung die Mehreinnahmen zurückzuerstatten, die sie während der Dauer des Beschwerdeverfahrens im Zusammenhang mit dem Originalpräparat, dem Basispräparat oder dem Referenzpräparat erzielt hat.[^326]
+<sup>3</sup> Ist ein von Absatz 2 Buchstabe a betroffenes Arzneimittel Originalpräparat für ein Generikum, Basispräparat für ein Co-Marketing-Arzneimittel oder Referenzpräparat für ein Biosimilar, so ist die Zulassungsinhaberin des Generikums, des Co-Marketingarzneimittels oder des Biosimilars verpflichtet, der gemeinsamen Einrichtung die Mehreinnahmen zurückzuerstatten, die sie während der Dauer des Beschwerdeverfahrens im Zusammenhang mit dem Originalpräparat, dem Basispräparat oder dem Referenzpräparat erzielt hat.[^327]
 
 ###### Art. 68 Streichung
 
@@ -1740,15 +1741,15 @@ Ein in der Spezialitätenliste aufgeführtes Arzneimittel wird gestrichen, wenn:
 
 - a. es nicht mehr alle Aufnahmebedingungen erfüllt;
 - b. der in der jeweils geltenden Liste enthaltene Preis ohne Zustimmung des BAG erhöht wird;
-- c.[^327] die Inhaberin der Zulassung für ein Originalpräparat die gemäss Artikel 65 Absatz 5 verfügten Auflagen und Bedingungen nicht erfüllt;
-- d.[^328] die Zulassungsinhaberin direkt oder indirekt Publikumswerbung für das Arzneimittel betreibt;
-- e.[^329] die Gebühren oder Kosten nach Artikel 70*b* nicht rechtzeitig entrichtet werden;
-- f.[^330] die Zulassungsinhaberin sich weigert, die für die Überprüfungen nach den Artikeln 65*d*–65*g* notwendigen Unterlagen einzureichen;
-- g.[^331] die Zulassungsinhaberin sich weigert, erzielte Mehreinnahmen nach Artikel 67*a* zurückzuerstatten.
+- c.[^328] die Inhaberin der Zulassung für ein Originalpräparat die gemäss Artikel 65 Absatz 5 verfügten Auflagen und Bedingungen nicht erfüllt;
+- d.[^329] die Zulassungsinhaberin direkt oder indirekt Publikumswerbung für das Arzneimittel betreibt;
+- e.[^330] die Gebühren oder Kosten nach Artikel 70*b* nicht rechtzeitig entrichtet werden;
+- f.[^331] die Zulassungsinhaberin sich weigert, die für die Überprüfungen nach den Artikeln 65*d*–65*g* notwendigen Unterlagen einzureichen;
+- g.[^332] die Zulassungsinhaberin sich weigert, erzielte Mehreinnahmen nach Artikel 67*a* zurückzuerstatten.
 
-<sup>2</sup> …[^332]
+<sup>2</sup> …[^333]
 
-###### Art. 68a[^333] Ende der Vergütungspflicht
+###### Art. 68a[^334] Ende der Vergütungspflicht
 
 <sup>1</sup>
 
@@ -1762,17 +1763,17 @@ Folgende Änderungen der Spezialitätenliste werden drei Monate nach ihrer Verö
 
 <sup>3</sup> Befristungen im Rahmen von Neuaufnahmen, Indikationserweiterungen und Limitierungsänderungen laufen drei Monate nach Ablauf der Befristung gemäss Spezialitätenliste aus.
 
-###### Art. 69[^334] Gesuche
+###### Art. 69[^335] Gesuche
 
 <sup>1</sup> Das Gesuch um Aufnahme eines verwendungsfertigen Arzneimittels in die Spezialitätenliste ist beim BAG einzureichen.
 
-<sup>2</sup> Für jede Änderung eines in die Spezialitätenliste aufgenommenen Arzneimittels oder seines Preises ist ein neues Gesuch einzureichen. Bei Änderung in der Zusammensetzung der Wirkstoffe ist dem Gesuch die geänderte Zulassung der Swissmedic beizulegen.[^335]
+<sup>2</sup> Für jede Änderung eines in die Spezialitätenliste aufgenommenen Arzneimittels oder seines Preises ist ein neues Gesuch einzureichen. Bei Änderung in der Zusammensetzung der Wirkstoffe ist dem Gesuch die geänderte Zulassung der Swissmedic beizulegen.[^336]
 
 <sup>3</sup> Aus den Unterlagen, die dem Gesuch beigelegt sind, muss hervorgehen, dass die Aufnahmebedingungen erfüllt sind.
 
-<sup>4</sup> Das Gesuch um Aufnahme in die Spezialitätenliste oder um Änderung der Spezialitätenliste kann eingereicht werden, wenn die von der Swissmedic im Rahmen des Vorbescheids nach Artikel 8 der Arzneimittelverordnung vom 21. September 2018[^336] bestätigten Angaben zur Indikation und zur Dosierung vorliegen. Das BAG tritt auf das Gesuch ein, sobald ihm die dazu gehörende Dokumentation vollständig vorliegt. Das EDI kann für einzelne Gesuche vorsehen, dass sie erst mit der Zulassung durch die Swissmedic eingereicht werden können.[^337]
+<sup>4</sup> Das Gesuch um Aufnahme in die Spezialitätenliste oder um Änderung der Spezialitätenliste kann eingereicht werden, wenn die von der Swissmedic im Rahmen des Vorbescheids nach Artikel 8 der Arzneimittelverordnung vom 21. September 2018[^337] bestätigten Angaben zur Indikation und zur Dosierung vorliegen. Das BAG tritt auf das Gesuch ein, sobald ihm die dazu gehörende Dokumentation vollständig vorliegt. Das EDI kann für einzelne Gesuche vorsehen, dass sie erst mit der Zulassung durch die Swissmedic eingereicht werden können.[^338]
 
-###### Art. 69a[^338] Vorabklärung und vorzeitige Gesuchseinreichung
+###### Art. 69a[^339] Vorabklärung und vorzeitige Gesuchseinreichung
 
 <sup>1</sup> Für komplexe Gesuche kann vor der Gesuchseinreichung beim BAG eine Vorabklärung beantragt werden. Die Vorabklärung dient der Klärung grundsätzlicher Fragen und führt zu einer unverbindlichen Einschätzung des BAG zum beabsichtigten Gesuch.
 
@@ -1786,7 +1787,7 @@ Das EDI legt fest:
 - b. unter welchen Voraussetzungen das Gespräch im Rahmen der Vorabklärung stattfindet;
 - c. unter welchen Voraussetzungen eine vorzeitige Gesuchseinreichung möglich ist.
 
-###### Art. 69b[^339] Vorübergehend nicht verfügbare Arzneimittel der Spezialitätenliste
+###### Art. 69b[^340] Vorübergehend nicht verfügbare Arzneimittel der Spezialitätenliste
 
 <sup>1</sup>
 
@@ -1798,20 +1799,20 @@ Ist ein in der Spezialitätenliste aufgeführtes Arzneimittel vorübergehend nic
 
 <sup>2</sup> Der Versicherer vergütet die effektiven Kosten. Der Leistungserbringer achtet bei der Auswahl des Landes, aus dem er das Arzneimittel importiert, auf die Kosten.
 
-###### Art. 70[^340] Aufnahme ohne Gesuch
+###### Art. 70[^341] Aufnahme ohne Gesuch
 
 Das BAG kann ein von der Swissmedic zugelassenes Arzneimittel oder eine von der Swissmedic zugelassene Indikation eines Arzneimittels auch ohne Gesuch der Zulassungsinhaberin oder gegen deren Antrag in die Spezialitätenliste aufnehmen oder darin belassen, sofern das Arzneimittel oder die Indikation für die medizinische Versorgung von grosser Bedeutung ist. Es legt den Preis fest.
 
-###### Art. 70a[^341] Nähere Vorschriften
+###### Art. 70a[^342] Nähere Vorschriften
 
 Das EDI erlässt nähere Vorschriften:
 
 - a. zum Verfahren der Aufnahme eines Arzneimittels in die Spezialitätenliste;
 - b. über die Wirksamkeits-, Zweckmässigkeits- und Wirtschaftlichkeitskriterien;
-- c.[^342] zum Verfahren der Überprüfung der Aufnahmebedingungen nach den Artikeln 65*d*–65*g*;
-- d.[^343] zum Verfahren der Rückerstattung von Mehreinnahmen nach Artikel 67*a*.
+- c.[^343] zum Verfahren der Überprüfung der Aufnahmebedingungen nach den Artikeln 65*d*–65*g*;
+- d.[^344] zum Verfahren der Rückerstattung von Mehreinnahmen nach Artikel 67*a*.
 
-###### Art. 70b[^344] Gebühren
+###### Art. 70b[^345] Gebühren
 
 <sup>1</sup>
 
@@ -1820,17 +1821,17 @@ Es werden Gebühren erhoben für:
 - a. Gesuche um Eintragung in die Spezialitätenliste;
 - b. die Vorabklärung beim BAG und die weitere Vorabklärung im Hinblick auf die vorzeitige Gesuchseinreichung unter Beizug von Swissmedic;
 - c. die Überprüfung der Aufnahmebedingungen alle drei Jahre;
-- d. die einzelnen Einträge in die Spezialitätenliste.[^345]
+- d. die einzelnen Einträge in die Spezialitätenliste.[^346]
 
-<sup>1bis</sup> Die Ansätze für die Gebühren sind in Anhang 1 festgelegt.[^346]
+<sup>1bis</sup> Die Ansätze für die Gebühren sind in Anhang 1 festgelegt.[^347]
 
 <sup>2</sup> Ausserordentliche Auslagen, namentlich Auslagen für externe medizinische oder ökonomische Expertisen, können zusätzlich in Rechnung gestellt werden. Der Stundenansatz beträgt 200 Franken.
 
 <sup>3</sup> Für ausserordentliche Aufwendungen kann das BAG nach Massgabe des Zeitaufwandes Gebühren erheben. Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis 100–250 Franken.
 
-<sup>4</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^347].
+<sup>4</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^348].
 
-###### Art. 71[^348] Veröffentlichungen
+###### Art. 71[^349] Veröffentlichungen
 
 <sup>1</sup>
 
@@ -1872,9 +1873,9 @@ Bei hängigen Gesuchen zu Originalpräparaten kann es auf Anfrage von Dritten ü
 
 <sup>4</sup> Die Veröffentlichungen erfolgen über eine öffentlich zugängliche Online-Plattform.
 
-#### 4a. Abschnitt: Vergütung von Arzneimitteln im Einzelfall[^349]
+#### 4a. Abschnitt: Vergütung von Arzneimitteln im Einzelfall[^350]
 
-###### Art. 71a[^350] Übernahme der Kosten eines Arzneimittels der Spezialitätenliste ausserhalb der genehmigten Fachinformation oder Limitierung
+###### Art. 71a[^351] Übernahme der Kosten eines Arzneimittels der Spezialitätenliste ausserhalb der genehmigten Fachinformation oder Limitierung
 
 <sup>1</sup>
 
@@ -1902,7 +1903,7 @@ Der Versicherer darf einen höheren Preisabschlag, als in Absatz 3 festgelegt is
 
 <sup>5</sup> Bei sehr tiefen Jahres- oder Tagestherapiekosten kann der Versicherer von einem Preisabschlag absehen. Das EDI legt fest, welche Jahres- oder Tagestherapiekosten als sehr tief gelten.
 
-###### Art. 71b[^351] Übernahme der Kosten eines von der Swissmedic zugelassenen nicht in die Spezialitätenliste aufgenommenen Arzneimittels
+###### Art. 71b[^352] Übernahme der Kosten eines von der Swissmedic zugelassenen nicht in die Spezialitätenliste aufgenommenen Arzneimittels
 
 <sup>1</sup> Die obligatorische Krankenpflegeversicherung übernimmt die Kosten eines von der Swissmedic zugelassenen verwendungsfertigen Arzneimittels, das nicht in die Spezialitätenliste aufgenommen ist, für eine Anwendung innerhalb oder ausserhalb der Fachinformation, wenn mindestens eine der Voraussetzungen nach Artikel 71*a* Absatz 1 erfüllt ist.
 
@@ -1915,7 +1916,7 @@ Der Versicherer bestimmt nach Absprache mit der Zulassungsinhaberin die Höhe de
 
 <sup>3</sup> Bei sehr tiefen Jahres- oder Tagestherapiekosten kann der Versicherer von einem Preisabschlag absehen. Das EDI legt fest, welche Jahres- oder Tagestherapiekosten als sehr tief gelten.
 
-###### Art. 71c[^352] Übernahme der Kosten eines von der Swissmedic nicht zugelassenen importierten Arzneimittels
+###### Art. 71c[^353] Übernahme der Kosten eines von der Swissmedic nicht zugelassenen importierten Arzneimittels
 
 <sup>1</sup>
 
@@ -1927,27 +1928,27 @@ Die obligatorische Krankenpflegeversicherung übernimmt die Kosten eines von der
 
 <sup>2</sup> Der Versicherer bestimmt nach Absprache mit der Zulassungsinhaberin die Höhe der Vergütung. Der Versicherer kann vom Leistungserbringer verlangen, dass dieser das Arzneimittel aus dem Land importiert, bei dem die tiefsten Kosten für die Vergütung entstehen.
 
-###### Art. 71d[^353] Gemeinsame Bestimmungen
+###### Art. 71d[^354] Gemeinsame Bestimmungen
 
 <sup>1</sup> Die obligatorische Krankenpflegeversicherung übernimmt die Kosten des Arzneimittels nur auf besondere Gutsprache des Versicherers nach vorgängiger Konsultation des Vertrauensarztes oder der Vertrauensärztin.
 
-<sup>2</sup> …[^354]
+<sup>2</sup> …[^355]
 
 <sup>3</sup> Ist das Gesuch um Kostengutsprache vollständig, so entscheidet der Versicherer innert zwei Wochen darüber.
 
-<sup>4</sup> Der Leistungserbringer stellt dem Versicherer die effektiven Kosten in Rechnung. Bei Arzneimitteln nach Artikel 71*a* wird der Höchstpreis der Spezialitätenliste in Rechnung gestellt, bei Arzneimitteln nach den Artikeln 71*b* und 71*c* der Preis, zu dem das Arzneimittel vom Leistungserbringer bezogen wurde, zuzüglich des Vertriebsanteils nach Artikel 67 Absatz 4 und der Mehrwertsteuer.[^355]
+<sup>4</sup> Der Leistungserbringer stellt dem Versicherer die effektiven Kosten in Rechnung. Bei Arzneimitteln nach Artikel 71*a* wird der Höchstpreis der Spezialitätenliste in Rechnung gestellt, bei Arzneimitteln nach den Artikeln 71*b* und 71*c* der Preis, zu dem das Arzneimittel vom Leistungserbringer bezogen wurde, zuzüglich des Vertriebsanteils nach Artikel 67 Absatz 4 und der Mehrwertsteuer.[^356]
 
-<sup>5</sup> Ist absehbar, dass ein Gesuch um Vergütung eines wichtigen Arzneimittels für seltene Krankheiten nach Artikel 4 Absatz 1 Buchstabe a<sup>decies</sup> Ziffer 1 HMG aufgrund Bewertung des therapeutischen Nutzens abgelehnt werden wird, und liegen keine klinischen Studien vor, so hört der Vertrauensarzt oder die Vertrauensärztin mindestens einen klinischen Fachexperten oder eine klinische Fachexpertin an. Dieser oder diese gibt eine Empfehlung ab.[^356]
+<sup>5</sup> Ist absehbar, dass ein Gesuch um Vergütung eines wichtigen Arzneimittels für seltene Krankheiten nach Artikel 4 Absatz 1 Buchstabe a<sup>decies</sup> Ziffer 1 HMG aufgrund Bewertung des therapeutischen Nutzens abgelehnt werden wird, und liegen keine klinischen Studien vor, so hört der Vertrauensarzt oder die Vertrauensärztin mindestens einen klinischen Fachexperten oder eine klinische Fachexpertin an. Dieser oder diese gibt eine Empfehlung ab.[^357]
 
-<sup>6</sup> Bei der Ablehnung eines Gesuchs um Vergütung eines Arzneimittels begründet der Versicherer den Entscheid gegenüber dem behandelnden Arzt oder der behandelnden Ärztin und dem Patienten oder der Patientin. Erfolgt die Ablehnung aufgrund der Bewertung des therapeutischen Nutzens, so ist diese beizufügen.[^357]
+<sup>6</sup> Bei der Ablehnung eines Gesuchs um Vergütung eines Arzneimittels begründet der Versicherer den Entscheid gegenüber dem behandelnden Arzt oder der behandelnden Ärztin und dem Patienten oder der Patientin. Erfolgt die Ablehnung aufgrund der Bewertung des therapeutischen Nutzens, so ist diese beizufügen.[^358]
 
-###### Art. 71e[^358]
+###### Art. 71e[^359]
 
-###### Art. 71f[^359]
+###### Art. 71f[^360]
 
-#### 5. Abschnitt:[^360] Gemeinsame Bestimmungen für die Analysenliste, <br>die Arzneimittelliste mit Tarif und die Spezialitätenliste[^361]
+#### 5. Abschnitt:[^361] Gemeinsame Bestimmungen für die Analysenliste, <br>die Arzneimittelliste mit Tarif und die Spezialitätenliste[^362]
 
-###### Art. 72[^362]
+###### Art. 72[^363]
 
 ###### Art. 73 Limitierungen
 
@@ -1957,11 +1958,11 @@ Die Aufnahme in eine Liste kann unter der Bedingung einer Limitierung erfolgen. 
 
 Das BAG kann, nach Anhören der zuständigen Kommission, Weisungen über die Form, den Inhalt und die Einreichungsfrist von Gesuchen betreffend die Spezialitätenliste und Vorschläge betreffend die Analysenliste oder die Arzneimittelliste mit Tarif erlassen.
 
-###### Art. 75[^363] Nähere Vorschriften
+###### Art. 75[^364] Nähere Vorschriften
 
 Das EDI erlässt, nach Anhören der zuständigen Kommissionen, nähere Vorschriften über die Erstellung der Listen.
 
-### 3a. Kapitel:[^364] Massnahmen zur Eindämmung der Kostenentwicklung
+### 3a. Kapitel:[^365] Massnahmen zur Eindämmung der Kostenentwicklung
 
 #### 1. Abschnitt: Kostenziele
 
@@ -2051,13 +2052,13 @@ Die Versicherer können gemeinsam Angaben über Art und Umfang der von den versc
 - b. Kontrolle und Sicherstellung der Wirtschaftlichkeit der Leistungen im Sinne von Artikel 56 KVG;
 - c. Gestaltung von Tarifverträgen.
 
-###### Art. 76a[^365] Weitergabe der Vergünstigung
+###### Art. 76a[^366] Weitergabe der Vergünstigung
 
 <sup>1</sup> Die Vergünstigung nach Artikel 56 Absatz 3 KVG ist durch den Leistungserbringer in der Rechnung nach Artikel 42 KVG aufzuführen und dem Schuldner der Vergütung weiterzugeben.
 
 <sup>2</sup> Fliessen die Vergünstigungen über niedrigere Kosten bereits in die Berechnung der Tarife und Preise der entsprechenden Leistung ein, so müssen diese nicht mehr im Rahmen der Rechnungsstellung separat ausgewiesen werden.
 
-###### Art. 76b[^366] Vereinbarung über die nicht vollumfängliche Weitergabe von Vergünstigungen
+###### Art. 76b[^367] Vereinbarung über die nicht vollumfängliche Weitergabe von Vergünstigungen
 
 <sup>1</sup> Vereinbarungen nach Artikel 56 Absatz 3<sup>bis</sup> KVG werden in erster Linie zwischen den Verbänden der Leistungserbringer und der Versicherer abgeschlossen.
 
@@ -2073,7 +2074,7 @@ Die Vereinbarungen über die nicht vollumfängliche Weitergabe der Vergünstigun
 
 <sup>4</sup> Die Versicherer und Leistungserbringer müssen das BAG über abgeschlossene Vereinbarungen unverzüglich informieren.
 
-###### Art. 76c[^367] Berichterstattung an das BAG
+###### Art. 76c[^368] Berichterstattung an das BAG
 
 <sup>1</sup> Die Versicherer erstatten dem BAG Bericht über die Einhaltung der Vereinbarung nach Artikel 76*b*. Sie reichen den Bericht unverzüglich nach Beendigung der Vereinbarung dem BAG ein. Bei mehrjährigen Projekten reichen sie jährlich Zwischenberichte ein.
 
@@ -2086,13 +2087,13 @@ Jeder Bericht sowie jeder Zwischenbericht enthält mindestens folgende Angaben:
 
 <sup>3</sup> Die Evaluation muss durch eine unabhängige Organisation unter Anwendung von wissenschaftlichen Methoden nach anerkannten Standards oder Leitlinien durchgeführt werden.
 
-###### Art. 77[^368] Qualitätsverträge
+###### Art. 77[^369] Qualitätsverträge
 
 <sup>1</sup> Die Verbände der Leistungserbringer und der Versicherer müssen die Qualitätsverträge an die Ziele des Bundesrates nach Artikel 58 KVG und die Empfehlungen der Eidgenössischen Qualitätskommission nach Artikel 58*c* Absatz 1 Buchstaben c und h KVG anpassen.
 
 <sup>2</sup> Sie müssen die Qualitätsverträge veröffentlichen.
 
-###### Art. 77a[^369] Eidgenössische Qualitätskommission
+###### Art. 77a[^370] Eidgenössische Qualitätskommission
 
 <sup>1</sup> Der Bundesrat wählt das Präsidium und die weiteren Mitglieder der Eidgenössischen Qualitätskommission.
 
@@ -2112,13 +2113,13 @@ Die Kommission besteht aus 15 Mitgliedern; davon vertreten:
 
 <sup>5</sup> Das Sekretariat der Kommission untersteht fachlich dem Präsidium der Kommission und administrativ dem BAG.
 
-<sup>5bis</sup> Die Kommission koordiniert ihre Arbeiten mit der Eidgenössischen Kommission für das Kosten- und Qualitätsmonitoring in der obligatorischen Krankenpflegeversicherung.[^370]
+<sup>5bis</sup> Die Kommission koordiniert ihre Arbeiten mit der Eidgenössischen Kommission für das Kosten- und Qualitätsmonitoring in der obligatorischen Krankenpflegeversicherung.[^371]
 
 <sup>6</sup> Die Kommission erstellt jährlich einen Bericht zuhanden des Bundesrates und veröffentlicht diesen in geeigneter Form.
 
 <sup>7</sup> Sie veröffentlicht ihre Reglemente und Berichte sowie die Dokumente, die mit den ihr nach Artikel 58*c* KVG zugewiesenen Aufgaben zusammenhängen.
 
-###### Art. 77b[^371] Daten der Kantone, der Leistungserbringer und der Versicherer
+###### Art. 77b[^372] Daten der Kantone, der Leistungserbringer und der Versicherer
 
 <sup>1</sup> Die Kantone, die Leistungserbringer und die Versicherer müssen die Daten korrekt, vollständig, fristgerecht und auf eigene Kosten liefern.
 
@@ -2126,13 +2127,13 @@ Die Kommission besteht aus 15 Mitgliedern; davon vertreten:
 
 <sup>3</sup> Stellen die Dritten bei der Erfüllung der Aufgaben, mit denen sie nach Artikel 58*c* Absatz 1 Buchstaben e und f KVG beauftragt wurden, Mängel in der Datenlieferung fest, so setzen sie dem Kanton, dem Leistungserbringer oder dem Versicherer eine Nachfrist zur Lieferung korrekter und vollständiger Daten und informieren gleichzeitig die Eidgenössische Qualitätskommission.
 
-###### Art. 77c[^372] Aufbewahrung, Löschung und Vernichtung der Daten
+###### Art. 77c[^373] Aufbewahrung, Löschung und Vernichtung der Daten
 
 <sup>1</sup> Für die Aufbewahrung, die Löschung und die Vernichtung der Daten durch die Dritten nach Artikel 77*b* Absatz 3 gilt Artikel 31*a* sinngemäss.
 
 <sup>2</sup> Die Dritten informieren die Datenlieferanten nach Artikel 77*b*Absatz 1 und die Eidgenössische Qualitätskommission über die Löschung und die Vernichtung der Daten.
 
-###### Art. 77d[^373] Auswahlverfahren bei der Übertragung von Aufgaben mit Abgeltung
+###### Art. 77d[^374] Auswahlverfahren bei der Übertragung von Aufgaben mit Abgeltung
 
 <sup>1</sup> Stehen für die Übertragung einer Aufgabe mehrere geeignete Personen oder Organisationen ausserhalb der Bundesverwaltung zur Auswahl, so führt die Eidgenössische Qualitätskommission ein transparentes, objektives und unparteiisches Auswahlverfahren durch.
 
@@ -2146,7 +2147,7 @@ Die Ausschreibungsunterlagen enthalten insbesondere:
 
 <sup>3</sup> Steht für die Übertragung einer Aufgabe nur eine geeignete Person oder Organisation ausserhalb der Bundesverwaltung zur Verfügung, so kann die Aufgabe ohne Ausschreibung übertragen werden.
 
-###### Art. 77e[^374] Finanzhilfen
+###### Art. 77e[^375] Finanzhilfen
 
 <sup>1</sup>
 
@@ -2172,7 +2173,7 @@ Die Gesuche um Finanzhilfen müssen eine umfassende Beurteilung der beabsichtigt
 
 <sup>4</sup> Nach Projektabschluss ist der Eidgenössischen Qualitätskommission ein Bericht über die Ergebnisse des Projekts vorzulegen.
 
-###### Art. 77f[^375] Leistungsvereinbarungen bei Abgeltungen und Finanzhilfen
+###### Art. 77f[^376] Leistungsvereinbarungen bei Abgeltungen und Finanzhilfen
 
 Die Leistungsvereinbarungen nach den Artikeln 58*d* Absatz 2 und 58*e* Absatz 2 KVG regeln insbesondere:
 
@@ -2188,41 +2189,41 @@ Die Leistungsvereinbarungen nach den Artikeln 58*d* Absatz 2 und 58*e* Absatz 2 
 - j. die periodische Vorlage von Budgetierung und Rechnungslegung;
 - k. die Anforderungen an den Bericht nach Artikel 77*e* Absatz 4.
 
-###### Art. 77g[^376] Berechnung der Finanzierungsanteile der Kantone und der Versicherer
+###### Art. 77g[^377] Berechnung der Finanzierungsanteile der Kantone und der Versicherer
 
-<sup>1</sup> Für die Ermittlung der Wohnbevölkerung nach Artikel 58*f* Absatz 4 KVG sind die Zahlen der letzten Erhebung für die Statistik der Bevölkerung und der Haushalte massgebend.[^377]
+<sup>1</sup> Für die Ermittlung der Wohnbevölkerung nach Artikel 58*f* Absatz 4 KVG sind die Zahlen der letzten Erhebung für die Statistik der Bevölkerung und der Haushalte massgebend.[^378]
 
 <sup>2</sup> Die Anzahl der Versicherten nach Artikel 58*f*Absatz 5 KVG bestimmt sich nach den Versichertenbeständen am 1. Januar.
 
 <sup>3</sup> Das BAG berechnet die Anteile der Kantone und der Versicherer.
 
-###### Art. 77h[^378] Einforderung der Beiträge
+###### Art. 77h[^379] Einforderung der Beiträge
 
 <sup>1</sup> Das BAG fordert die Beiträge jeweils bis 30. April des Beitragsjahres bei den Kantonen und den Versicherern ein.
 
 <sup>2</sup> Versicherer und Kantone, die den geschuldeten Beitrag nicht fristgerecht entrichten, schulden einen Verzugszins von fünf Prozent pro Jahr.
 
-###### Art. 77i[^379] Abrechnung
+###### Art. 77i[^380] Abrechnung
 
 Das BAG erstellt die Abrechnung für den Beitrag des Bundes, der Kantone und der Versicherer jeweils auf den 31. März des dem Beitragsjahr folgenden Kalenderjahres. Ergibt sich in der Abrechnung eine Über- oder Unterdeckung, so wird der entsprechende Betrag pro Kanton und Versicherer auf das nächste Beitragsjahr übertragen.
 
-###### Art. 77j[^380] Bussen und Sanktionen
+###### Art. 77j[^381] Bussen und Sanktionen
 
 <sup>1</sup> Finanzielle Mittel aus Bussen und Sanktionen eines kantonalen Schiedsgerichts wegen Nichteinhaltung der Massnahmen nach den Artikeln 58*a* und 58*h* KVG werden für die Finanzierung der Kosten nach Artikel 58*f* Absatz 1 KVG verwendet.
 
 <sup>2</sup> Das kantonale Schiedsgericht leitet die finanziellen Mittel aus Bussen und Sanktionen jeweils auf den 1. Januar des Folgejahres dem BAG weiter.
 
-###### Art. 77k[^381] Qualitätssicherung
+###### Art. 77k[^382] Qualitätssicherung
 
 Das EDI setzt nach Anhören der zuständigen Kommission die Massnahmen nach Artikel 58*h* Absatz 1 KVG fest.
 
-###### Art. 77k<sup>bis</sup>[^382] Zugriff auf den Dienst zur Abfrage der Gesundheitseinrichtungen und Gesundheitsfachpersonen
+###### Art. 77k<sup>bis</sup>[^383] Zugriff auf den Dienst zur Abfrage der Gesundheitseinrichtungen und Gesundheitsfachpersonen
 
-<sup>1</sup> Die Behörden nach Artikel 59*a*<sup>bis</sup> KVG können auf den Dienst zur Abfrage der Gesundheitseinrichtungen und Gesundheitsfachpersonen nach Artikel 39 Buchstabe b der Verordnung vom 22. März 2017[^383] über das elektronische Patientendossier zugreifen.
+<sup>1</sup> Die Behörden nach Artikel 59*a*<sup>bis</sup> KVG können auf den Dienst zur Abfrage der Gesundheitseinrichtungen und Gesundheitsfachpersonen nach Artikel 39 Buchstabe b der Verordnung vom 22. März 2017[^384] über das elektronische Patientendossier zugreifen.
 
 <sup>2</sup> Das BAG vergibt die Zugriffsberechtigungen.
 
-## 4a. Titel:[^384] Pilotprojekte
+## 4a. Titel:[^385] Pilotprojekte
 
 ###### Art. 77l Gesuch
 
@@ -2324,21 +2325,21 @@ Auf der Grundlage dieser Prüfung erstattet es dem Bundesrat Bericht über:
 
 ### 1. Kapitel: …
 
-###### Art. 78[^385]
+###### Art. 78[^386]
 
-###### Art. 78a–78c[^386]
+###### Art. 78a–78c[^387]
 
-###### Art. 79[^387]
+###### Art. 79[^388]
 
-###### Art. 80[^388]
+###### Art. 80[^389]
 
-###### Art. 80a–80i[^389]
+###### Art. 80a–80i[^390]
 
-###### Art. 81–85[^390]
+###### Art. 81–85[^391]
 
-###### Art. 85a[^391]
+###### Art. 85a[^392]
 
-###### Art. 86–88[^392]
+###### Art. 86–88[^393]
 
 ### 2. Kapitel: Prämien der Versicherten
 
@@ -2348,24 +2349,24 @@ Auf der Grundlage dieser Prüfung erstattet es dem Bundesrat Bericht über:
 
 Der Versicherer hat gegenüber jeder versicherten Person klar zu unterscheiden zwischen den Prämien:
 
-- a.[^393] der obligatorischen Krankenpflegeversicherung, wobei der Prämienanteil für den Einschluss des Unfallrisikos gesondert aufzuführen ist;
+- a.[^394] der obligatorischen Krankenpflegeversicherung, wobei der Prämienanteil für den Einschluss des Unfallrisikos gesondert aufzuführen ist;
 - b. der Taggeldversicherung;
 - c. der Zusatzversicherungen;
 - d. der weiteren Versicherungsarten.
 
-###### Art. 90[^394] Prämienbezahlung
+###### Art. 90[^395] Prämienbezahlung
 
 Die Prämien sind im Voraus und in der Regel monatlich zu bezahlen.
 
-###### Art. 90a[^395] Vergütungszinsen
+###### Art. 90a[^396] Vergütungszinsen
 
 <sup>1</sup> Vergütungszinsen nach Artikel 26 Absatz 1 ATSG werden ausgerichtet für nicht geschuldete Prämien, die vom Versicherer zurückerstattet oder verrechnet werden, sowie für vom Versicherer zu ersetzende Prämiendifferenzen nach Artikel 7 Absätze 5 und 6 KVG, sofern die Forderung 3 000 Franken übersteigt und vom Versicherer nicht innert sechs Monaten beglichen wird.
 
-<sup>2</sup> Der Satz für den Vergütungszins beträgt 5 Prozent im Jahr. Für die Berechnung gelten die Vorschriften von Artikel 7 der Verordnung vom 11. September 2002[^396] über den Allgemeinen Teil des Sozialversicherungsrechts sinngemäss.
+<sup>2</sup> Der Satz für den Vergütungszins beträgt 5 Prozent im Jahr. Für die Berechnung gelten die Vorschriften von Artikel 7 der Verordnung vom 11. September 2002[^397] über den Allgemeinen Teil des Sozialversicherungsrechts sinngemäss.
 
-###### Art. 90b[^397]
+###### Art. 90b[^398]
 
-###### Art. 90c[^398] Minimale Prämie
+###### Art. 90c[^399] Minimale Prämie
 
 <sup>1</sup> Die Prämie der besonderen Versicherungsformen nach den Artikeln 93–101 beträgt mindestens 50 Prozent der Prämie der ordentlichen Versicherung mit Unfalldeckung für die Prämienregion und Altersgruppe des Versicherten.
 
@@ -2373,27 +2374,27 @@ Die Prämien sind im Voraus und in der Regel monatlich zu bezahlen.
 
 ###### Art. 91 Abstufung der Prämien
 
-<sup>1</sup> Ein Bestand gilt als sehr klein im Sinne von Artikel 61 Absatz 2 KVG, wenn die Kosten einer einzelnen versicherten Person einen erheblichen Einfluss auf die Prämien der Versicherten des Bestandes ausüben, namentlich wenn der Versichertenbestand weniger als 300 Personen umfasst.[^399]
+<sup>1</sup> Ein Bestand gilt als sehr klein im Sinne von Artikel 61 Absatz 2 KVG, wenn die Kosten einer einzelnen versicherten Person einen erheblichen Einfluss auf die Prämien der Versicherten des Bestandes ausüben, namentlich wenn der Versichertenbestand weniger als 300 Personen umfasst.[^400]
 
-<sup>1bis</sup> Nimmt ein Versicherer seine Tätigkeit neu auf oder erweitert er seinen örtlichen Tätigkeitsbereich, so legt er für die sehr kleinen Bestände seine Prämie so fest, dass sie einen bestimmten Minimalbetrag nicht unterschreitet.[^400]
+<sup>1bis</sup> Nimmt ein Versicherer seine Tätigkeit neu auf oder erweitert er seinen örtlichen Tätigkeitsbereich, so legt er für die sehr kleinen Bestände seine Prämie so fest, dass sie einen bestimmten Minimalbetrag nicht unterschreitet.[^401]
 
-<sup>1ter</sup> Der Minimalbetrag nach Absatz 1<sup>bis</sup> entspricht dem Durchschnitt aller Prämien des laufenden Jahres für die betreffenden Prämienregion und Altersgruppe. Das BAG teilt den Versicherern jährlich diesen Betrag mit.[^401]
+<sup>1ter</sup> Der Minimalbetrag nach Absatz 1<sup>bis</sup> entspricht dem Durchschnitt aller Prämien des laufenden Jahres für die betreffenden Prämienregion und Altersgruppe. Das BAG teilt den Versicherern jährlich diesen Betrag mit.[^402]
 
-<sup>2</sup> Für Personen nach den Artikeln 4 und 5, die ihren Wohnort ausserhalb eines Mitgliedstaats der Europäischen Union, Islands, Norwegens und des Vereinigten Königreichs haben und die in der Schweiz versichert sind, muss der Versicherer eine Prämie nach den ausgewiesenen Kosten festlegen. Ist dies angesichts der Anzahl der betroffenen Personen unverhältnismässig, so kann der Versicherer bei diesen Personen die Prämien am letzten Wohnort in der Schweiz oder am Sitz des Versicherers anwenden.[^402]
+<sup>2</sup> Für Personen nach den Artikeln 4 und 5, die ihren Wohnort ausserhalb eines Mitgliedstaats der Europäischen Union, Islands, Norwegens und des Vereinigten Königreichs haben und die in der Schweiz versichert sind, muss der Versicherer eine Prämie nach den ausgewiesenen Kosten festlegen. Ist dies angesichts der Anzahl der betroffenen Personen unverhältnismässig, so kann der Versicherer bei diesen Personen die Prämien am letzten Wohnort in der Schweiz oder am Sitz des Versicherers anwenden.[^403]
 
 <sup>3</sup> Die Abstufung nach Altersgruppen für Versicherte nach Artikel 61 Absatz 3 KVG erfolgt aufgrund der Geburtsjahre.
 
-###### Art. 91a[^403] Prämienreduktion bei anderweitiger Versicherung
+###### Art. 91a[^404] Prämienreduktion bei anderweitiger Versicherung
 
-<sup>1</sup> …[^404]
+<sup>1</sup> …[^405]
 
-<sup>2</sup> Die Versicherer müssen die Prämien der Krankenpflegeversicherung derjenigen Personen, die eine obligatorische Versicherung nach dem UVG[^405] abgeschlossen haben, während der Dauer der Unfalldeckung reduzieren.[^406]
+<sup>2</sup> Die Versicherer müssen die Prämien der Krankenpflegeversicherung derjenigen Personen, die eine obligatorische Versicherung nach dem UVG[^406] abgeschlossen haben, während der Dauer der Unfalldeckung reduzieren.[^407]
 
-<sup>3</sup> Die Versicherer können die Prämien der Krankenpflegeversicherung derjenigen Personen, die eine freiwillige Versicherung oder eine Abredeversicherung nach dem UVG abgeschlossen haben, während der Dauer der Unfalldeckung reduzieren.[^407]
+<sup>3</sup> Die Versicherer können die Prämien der Krankenpflegeversicherung derjenigen Personen, die eine freiwillige Versicherung oder eine Abredeversicherung nach dem UVG abgeschlossen haben, während der Dauer der Unfalldeckung reduzieren.[^408]
 
-<sup>4</sup> Die Prämien dürfen nur um den Prämienanteil für die Unfalldeckung reduziert werden, höchstens aber um 7 Prozent.[^408]
+<sup>4</sup> Die Prämien dürfen nur um den Prämienanteil für die Unfalldeckung reduziert werden, höchstens aber um 7 Prozent.[^409]
 
-###### Art. 91b[^409] Verfahren zur Festlegung der Prämienregionen
+###### Art. 91b[^410] Verfahren zur Festlegung der Prämienregionen
 
 <sup>1</sup> Das EDI überprüft periodisch, ob die Prämienregionen noch sachgerecht sind. Die Kantone können für ihr Gebiet eine Änderung oder eine Reduktion der Prämienregionen vorschlagen.
 
@@ -2401,7 +2402,7 @@ Die Prämien sind im Voraus und in der Regel monatlich zu bezahlen.
 
 <sup>3</sup> Im Falle einer Gemeindefusion macht der Kanton dem EDI einen Vorschlag, in welche Prämienregion die neue Gemeinde eingeteilt werden soll.
 
-###### Art. 92[^410] Mittlere Prämie
+###### Art. 92[^411] Mittlere Prämie
 
 <sup>1</sup> Das EDI berechnet jährlich die mittlere Prämie eines Kantons, indem es die Summe der in Rechnung gestellten Prämien der Versicherten dieses Kantons durch die durchschnittliche Anzahl der Versicherten dieses Kantons teilt. Analog dazu berechnet es die mittlere Prämie für die Schweiz.
 
@@ -2413,19 +2414,19 @@ Die Prämien sind im Voraus und in der Regel monatlich zu bezahlen.
 
 <sup>5</sup> Es kann Einzelheiten zur Berechnung der mittleren Prämien festlegen.
 
-#### 1a. Abschnitt:[^411] Prämien der Versicherten mit Wohnort in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich[^412]
+#### 1a. Abschnitt:[^412] Prämien der Versicherten mit Wohnort in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich[^413]
 
 ###### Art. 92a Prämienerhebung
 
 Wohnt die versicherte Person im Ausland, so erhebt der Versicherer die Prämien in Schweizer Franken oder in Euro. Der Versicherer kann die Prämien ohne Zustimmung der versicherten Person quartalsweise erheben.
 
-###### Art. 92bund 92c[^413]
+###### Art. 92bund 92c[^414]
 
-#### 1b. Abschnitt:[^414] Prämien von nothilfeberechtigten Personen nach Artikel 82 AsylG[^415]
+#### 1b. Abschnitt:[^415] Prämien von nothilfeberechtigten Personen nach Artikel 82 AsylG[^416]
 
 ###### Art. 92d
 
-<sup>1</sup> Auf nothilfeberechtigte Personen nach Artikel 82 AsylG[^416] sind die Artikel 82*a* AsylG und 105*a* KVG sinngemäss anwendbar.
+<sup>1</sup> Auf nothilfeberechtigte Personen nach Artikel 82 AsylG[^417] sind die Artikel 82*a* AsylG und 105*a* KVG sinngemäss anwendbar.
 
 <sup>2</sup> Die Fälligkeit der Prämien einer nothilfeberechtigten Person wird auf Verlangen des Kantons auf den von diesem angegebenen Zeitpunkt sistiert.
 
@@ -2441,7 +2442,7 @@ Wohnt die versicherte Person im Ausland, so erhebt der Versicherer die Prämien 
 
 Die Sistierung der Fälligkeit der Prämien wird ohne rückwirkende Bezahlung der vorherigen Prämien ab dem ersten Tag des Monats aufgehoben, in dem eine versicherte Person:
 
-- a.[^417] nach Artikel 83 AIG[^418] vorläufig aufgenommen wird;
+- a.[^418] nach Artikel 83 AIG[^419] vorläufig aufgenommen wird;
 - b. nach den Artikeln 66 ff. AsylG als schutzbedürftige Person oder nach Artikel 3 AsylG als Flüchtling anerkannt wird; oder
 - c. eine Aufenthaltsbewilligung erhält.
 
@@ -2453,7 +2454,7 @@ Die Sistierung der Fälligkeit der Prämien wird ohne rückwirkende Bezahlung de
 
 ###### Art. 93 Versicherung mit wählbaren Franchisen <br>a. Wählbare Franchisen
 
-<sup>1</sup> Die Versicherer können neben der ordentlichen Krankenpflegeversicherung eine Versicherung betreiben, bei der Versicherte eine höhere Franchise als nach Artikel 103 Absatz 1 wählen können (wählbare Franchisen). Die wählbaren Franchisen betragen für Erwachsene und junge Erwachsene 500, 1 000, 1 500, 2 000 und 2 500 Franken, für Kinder 100, 200, 300, 400, 500 und 600 Franken. Ein Versicherer kann für Erwachsene und junge Erwachsene unterschiedliche Franchisen anbieten. Die Angebote des Versicherers müssen für den ganzen Kanton gelten.[^419]
+<sup>1</sup> Die Versicherer können neben der ordentlichen Krankenpflegeversicherung eine Versicherung betreiben, bei der Versicherte eine höhere Franchise als nach Artikel 103 Absatz 1 wählen können (wählbare Franchisen). Die wählbaren Franchisen betragen für Erwachsene und junge Erwachsene 500, 1 000, 1 500, 2 000 und 2 500 Franken, für Kinder 100, 200, 300, 400, 500 und 600 Franken. Ein Versicherer kann für Erwachsene und junge Erwachsene unterschiedliche Franchisen anbieten. Die Angebote des Versicherers müssen für den ganzen Kanton gelten.[^420]
 
 <sup>2</sup> Der jährliche Höchstbetrag des Selbstbehalts entspricht jenem von Artikel 103 Absatz 2.
 
@@ -2463,21 +2464,21 @@ Die Sistierung der Fälligkeit der Prämien wird ohne rückwirkende Bezahlung de
 
 <sup>1</sup> Die Versicherung mit wählbaren Franchisen steht sämtlichen Versicherten offen. Die Wahl einer höheren Franchise kann nur auf den Beginn eines Kalenderjahres erfolgen.
 
-<sup>2</sup> Der Wechsel zu einer tieferen Franchise, in eine Bonusversicherung oder zu einem anderen Versicherer ist unter Einhaltung der in Artikel 7 Absätze 1 und 2 KVG festgesetzten Kündigungsfristen auf das Ende eines Kalenderjahres möglich.[^420]
+<sup>2</sup> Der Wechsel zu einer tieferen Franchise, in eine Bonusversicherung oder zu einem anderen Versicherer ist unter Einhaltung der in Artikel 7 Absätze 1 und 2 KVG festgesetzten Kündigungsfristen auf das Ende eines Kalenderjahres möglich.[^421]
 
-<sup>3</sup> Wechselt die versicherte Person den Versicherer auf Grund von Artikel 7 Absatz 2, 3 oder 4 KVG während des Kalenderjahres, so behält sie die beim bisherigen Versicherer gewählte Franchise, sofern der übernehmende Versicherer diese Versicherungsform führt. Artikel 103 Absatz 4 ist sinngemäss anwendbar.[^421]
+<sup>3</sup> Wechselt die versicherte Person den Versicherer auf Grund von Artikel 7 Absatz 2, 3 oder 4 KVG während des Kalenderjahres, so behält sie die beim bisherigen Versicherer gewählte Franchise, sofern der übernehmende Versicherer diese Versicherungsform führt. Artikel 103 Absatz 4 ist sinngemäss anwendbar.[^422]
 
 ###### Art. 95 c. Prämien
 
 <sup>1</sup> Die Prämien für die Versicherung mit wählbaren Franchisen müssen von denjenigen der ordentlichen Versicherung ausgehen. Die Versicherer haben dafür zu sorgen, dass die Versicherten beider Versicherungsformen im versicherungstechnisch erforderlichen Masse an die Reserven und an den Risikoausgleich beitragen.
 
-<sup>1bis</sup> Die Versicherer legen den Betrag, um den sie eine Prämie herabsetzen, aufgrund versicherungsmässiger Erfordernisse fest. Sie halten die in Absatz 2<sup>bis</sup> und Artikel 90*c* vorgeschriebenen maximalen Prämienreduktionen ein.[^422]
+<sup>1bis</sup> Die Versicherer legen den Betrag, um den sie eine Prämie herabsetzen, aufgrund versicherungsmässiger Erfordernisse fest. Sie halten die in Absatz 2<sup>bis</sup> und Artikel 90*c* vorgeschriebenen maximalen Prämienreduktionen ein.[^423]
 
-<sup>2</sup> …[^423]
+<sup>2</sup> …[^424]
 
-<sup>2bis</sup> Die Prämienreduktion je Kalenderjahr darf nicht höher sein als 70 Prozent des von den Versicherten mit der Wahl der höheren Franchise übernommenen Risikos, sich an den Kosten zu beteiligen.[^424]
+<sup>2bis</sup> Die Prämienreduktion je Kalenderjahr darf nicht höher sein als 70 Prozent des von den Versicherten mit der Wahl der höheren Franchise übernommenen Risikos, sich an den Kosten zu beteiligen.[^425]
 
-<sup>3</sup> …[^425]
+<sup>3</sup> …[^426]
 
 ###### Art. 96 Bonusversicherung <br>a. Grundsatz
 
@@ -2493,9 +2494,9 @@ Die Sistierung der Fälligkeit der Prämien wird ohne rückwirkende Bezahlung de
 
 <sup>1</sup> Die Bonusversicherung steht sämtlichen Versicherten offen. Der Wechsel von der ordentlichen Versicherung zur Bonusversicherung ist nur auf den Beginn eines Kalenderjahres möglich.
 
-<sup>2</sup> Der Wechsel zu einer anderen Versicherungsform oder zu einem anderen Versicherer ist unter Einhaltung der in Artikel 7 Absätze 1 und 2 KVG festgesetzten Kündigungsfristen auf das Ende eines Kalenderjahres möglich.[^426]
+<sup>2</sup> Der Wechsel zu einer anderen Versicherungsform oder zu einem anderen Versicherer ist unter Einhaltung der in Artikel 7 Absätze 1 und 2 KVG festgesetzten Kündigungsfristen auf das Ende eines Kalenderjahres möglich.[^427]
 
-<sup>3</sup> Wechselt die versicherte Person den Versicherer auf Grund von Artikel 7 Absatz 2, 3 oder 4 KVG während des Kalenderjahres, so hat der übernehmende Versicherer die leistungsfreie Zeit in der Bonusversicherung des bisherigen Versicherers anzurechnen, sofern er die Bonusversicherung führt und die versicherte Person dieser beitritt.[^427]
+<sup>3</sup> Wechselt die versicherte Person den Versicherer auf Grund von Artikel 7 Absatz 2, 3 oder 4 KVG während des Kalenderjahres, so hat der übernehmende Versicherer die leistungsfreie Zeit in der Bonusversicherung des bisherigen Versicherers anzurechnen, sofern er die Bonusversicherung führt und die versicherte Person dieser beitritt.[^428]
 
 ###### Art. 98 c. Prämien
 
@@ -2521,19 +2522,19 @@ Die Sistierung der Fälligkeit der Prämien wird ohne rückwirkende Bezahlung de
 
 <sup>1</sup> Die Versicherer können neben der ordentlichen Krankenpflegeversicherung Versicherungen betreiben, bei denen die Wahl der Leistungserbringer eingeschränkt ist.
 
-<sup>1bis</sup> Die Versicherungen nach Absatz 1 dürfen nicht die obligatorische Teilnahme an Programmen zur grenzüberschreitenden Zusammenarbeit vorsehen.[^428]
+<sup>1bis</sup> Die Versicherungen nach Absatz 1 dürfen nicht die obligatorische Teilnahme an Programmen zur grenzüberschreitenden Zusammenarbeit vorsehen.[^429]
 
-<sup>2</sup> Bei einer Versicherung mit eingeschränkter Wahl der Leistungserbringer kann der Versicherer auf die Erhebung des Selbstbehaltes und der Franchise ganz oder teilweise verzichten.[^429]
+<sup>2</sup> Bei einer Versicherung mit eingeschränkter Wahl der Leistungserbringer kann der Versicherer auf die Erhebung des Selbstbehaltes und der Franchise ganz oder teilweise verzichten.[^430]
 
 ###### Art. 100 b. Bei- und Austritt
 
 <sup>1</sup> Die Versicherungen mit eingeschränkter Wahl der Leistungserbringer stehen sämtlichen Versicherten mit Wohnsitz im Gebiet offen, in dem der Versicherer die betreffende Versicherungsform betreibt.
 
-<sup>2</sup> Der Wechsel von einer Versicherung ohne eingeschränkte Wahl der Leistungserbringer in eine Versicherung mit eingeschränkter Wahl der Leistungserbringer ist jederzeit möglich. Artikel 97 Absatz 2 bleibt vorbehalten.[^430]
+<sup>2</sup> Der Wechsel von einer Versicherung ohne eingeschränkte Wahl der Leistungserbringer in eine Versicherung mit eingeschränkter Wahl der Leistungserbringer ist jederzeit möglich. Artikel 97 Absatz 2 bleibt vorbehalten.[^431]
 
-<sup>3</sup> Der Wechsel zu einer anderen Versicherungsform oder zu einem anderen Versicherer ist unter Einhaltung der in Artikel 7 Absätze 1 und 2 KVG festgesetzten Kündigungsfristen auf das Ende eines Kalenderjahres möglich.[^431]
+<sup>3</sup> Der Wechsel zu einer anderen Versicherungsform oder zu einem anderen Versicherer ist unter Einhaltung der in Artikel 7 Absätze 1 und 2 KVG festgesetzten Kündigungsfristen auf das Ende eines Kalenderjahres möglich.[^432]
 
-<sup>4</sup> Der Wechsel des Versicherers während des Kalenderjahres auf Grund von Artikel 7 Absatz 2, 3 oder 4 KVG bleibt vorbehalten.[^432]
+<sup>4</sup> Der Wechsel des Versicherers während des Kalenderjahres auf Grund von Artikel 7 Absatz 2, 3 oder 4 KVG bleibt vorbehalten.[^433]
 
 ###### Art. 101 c. Prämien
 
@@ -2545,7 +2546,7 @@ Die Sistierung der Fälligkeit der Prämien wird ohne rückwirkende Bezahlung de
 
 <sup>4</sup> Erbringt eine Institution, die der Durchführung einer Versicherung mit eingeschränkter Wahl der Leistungserbringer dient, ihre Leistungen für Versicherte von mehreren Versicherern, kann für die Versicherten eine einheitliche Prämie festgelegt werden.
 
-###### Art. 101a[^433] Besondere Versicherungsformen für Versicherte <br>mit Wohnort in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich
+###### Art. 101a[^434] Besondere Versicherungsformen für Versicherte <br>mit Wohnort in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich
 
 Die besonderen Versicherungsformen nach den Artikeln 93–101 stehen nicht offen für Versicherte, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen.
 
@@ -2561,21 +2562,21 @@ Die besonderen Versicherungsformen nach den Artikeln 93–101 stehen nicht offen
 
 ###### Art. 103 Franchise und Selbstbehalt
 
-<sup>1</sup> Die Franchise nach Artikel 64 Absatz 2 Buchstabe a KVG beträgt 300 Franken je Kalenderjahr.[^434]
+<sup>1</sup> Die Franchise nach Artikel 64 Absatz 2 Buchstabe a KVG beträgt 300 Franken je Kalenderjahr.[^435]
 
-<sup>2</sup> Der jährliche Höchstbetrag des Selbstbehaltes nach Artikel 64 Absatz 2 Buchstabe b KVG beläuft sich auf 700 Franken für Erwachsene und 350 Franken für Kinder.[^435]
+<sup>2</sup> Der jährliche Höchstbetrag des Selbstbehaltes nach Artikel 64 Absatz 2 Buchstabe b KVG beläuft sich auf 700 Franken für Erwachsene und 350 Franken für Kinder.[^436]
 
 <sup>3</sup> Massgebend für die Erhebung der Franchise und des Selbstbehaltes ist das Behandlungsdatum.
 
 <sup>4</sup> Bei Wechsel des Versicherers im Verlaufe eines Kalenderjahrs rechnet der neue Versicherer die in diesem Jahr bereits in Rechnung gestellte Franchise und den Selbstbehalt an. Wurden keine Franchise und kein Selbstbehalt in Rechnung gestellt, erfolgt eine Anrechnung unter dem Vorbehalt des entsprechenden Nachweises durch die Versicherten.
 
-<sup>5</sup> Die Versicherer können für Erwachsene, bei denen der Versicherungsschutz auf weniger als ein Kalenderjahr angelegt ist, eine Pauschale für Franchise und Selbstbehalt bei Inanspruchnahme von Leistungen erheben. Diese Pauschale beträgt 250 Franken innerhalb eines Zeitraumes von 90 Tagen. Sie darf nicht in Verbindung mit besonderen Versicherungsformen nach den Artikeln 93–101*a* angeboten werden.[^436]
+<sup>5</sup> Die Versicherer können für Erwachsene, bei denen der Versicherungsschutz auf weniger als ein Kalenderjahr angelegt ist, eine Pauschale für Franchise und Selbstbehalt bei Inanspruchnahme von Leistungen erheben. Diese Pauschale beträgt 250 Franken innerhalb eines Zeitraumes von 90 Tagen. Sie darf nicht in Verbindung mit besonderen Versicherungsformen nach den Artikeln 93–101*a* angeboten werden.[^437]
 
-<sup>6</sup> Bei Versicherten, die in einem Mitgliedstaat der Europäischen Union, in Island, in Liechtenstein, in Norwegen oder im Vereinigten Königreich wohnen und die bei einem Aufenthalt in der Schweiz aufgrund von Artikel 95*a* KVG oder internationaler Vereinbarungen Anspruch auf internationale Leistungsaushilfe haben, wird eine Pauschale für Franchise und Selbstbehalt erhoben. Die Pauschale beträgt für Erwachsene 92 Franken und für Kinder 33 Franken innerhalb eines Zeitraumes von 30 Tagen.[^437]
+<sup>6</sup> Bei Versicherten, die in einem Mitgliedstaat der Europäischen Union, in Island, in Liechtenstein, in Norwegen oder im Vereinigten Königreich wohnen und die bei einem Aufenthalt in der Schweiz aufgrund von Artikel 95*a* KVG oder internationaler Vereinbarungen Anspruch auf internationale Leistungsaushilfe haben, wird eine Pauschale für Franchise und Selbstbehalt erhoben. Die Pauschale beträgt für Erwachsene 92 Franken und für Kinder 33 Franken innerhalb eines Zeitraumes von 30 Tagen.[^438]
 
-<sup>7</sup> Für Versicherte, in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen und in der Schweiz versichert sind, gelten die Absätze 1–4 sinngemäss.[^438]
+<sup>7</sup> Für Versicherte, in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen und in der Schweiz versichert sind, gelten die Absätze 1–4 sinngemäss.[^439]
 
-###### Art. 104[^439] Beitrag an die Kosten des Spitalaufenthalts
+###### Art. 104[^440] Beitrag an die Kosten des Spitalaufenthalts
 
 <sup>1</sup> Der tägliche Beitrag an die Kosten des Aufenthalts im Spital nach Artikel 64 Absatz 5 KVG beträgt 15 Franken.
 
@@ -2584,7 +2585,7 @@ Die besonderen Versicherungsformen nach den Artikeln 93–101 stehen nicht offen
 Er ist nicht zu leisten:
 
 - a. für den Austrittstag;
-- b. für Urlaubstage, wobei diese nach den Regeln der anwendbaren Tarifstruktur nach Artikel 49 Absatz 1 KVG, wie sie vom Bundesrat genehmigt oder festgelegt wurden, berechnet werden.[^440]
+- b. für Urlaubstage, wobei diese nach den Regeln der anwendbaren Tarifstruktur nach Artikel 49 Absatz 1 KVG, wie sie vom Bundesrat genehmigt oder festgelegt wurden, berechnet werden.[^441]
 
 <sup>2</sup>
 
@@ -2592,9 +2593,9 @@ Keinen Beitrag haben zu entrichten:
 
 - a. Kinder nach Artikel 61 Absatz 3 KVG;
 - b. junge Erwachsene nach Artikel 61 Absatz 3 KVG, die in Ausbildung sind;
-- c.[^441] Frauen, bei denen die Kostenbeteiligung nach Artikel 64 Absatz 7 KVG entfällt.
+- c.[^442] Frauen, bei denen die Kostenbeteiligung nach Artikel 64 Absatz 7 KVG entfällt.
 
-###### Art. 104a[^442] Erhöhung, Herabsetzung oder Aufhebung der Kostenbeteiligung
+###### Art. 104a[^443] Erhöhung, Herabsetzung oder Aufhebung der Kostenbeteiligung
 
 <sup>1</sup>
 
@@ -2603,17 +2604,17 @@ Das EDI bezeichnet die Leistungen, für die nach Artikel 64 Absatz 6 Buchstabe a
 - a. während einer bestimmten Zeit erbracht worden sind;
 - b. einen bestimmten Umfang erreicht haben.
 
-<sup>1bis</sup> Das EDI bezeichnet die Arzneimittel, für die nach Artikel 64 Absatz 6 Buchstabe a KVG ein höherer Selbstbehalt zu entrichten ist, und bestimmt dessen Höhe.[^443]
+<sup>1bis</sup> Das EDI bezeichnet die Arzneimittel, für die nach Artikel 64 Absatz 6 Buchstabe a KVG ein höherer Selbstbehalt zu entrichten ist, und bestimmt dessen Höhe.[^444]
 
 <sup>2</sup> Ist ein höherer als der in Artikel 64 Absatz 2 Buchstabe b KVG festgelegte Selbstbehalt zu entrichten, wird der den gesetzlichen Ansatz übersteigende Betrag nur zur Hälfte an den Höchstbetrag nach Artikel 103 Absatz 2 angerechnet.
 
 <sup>3</sup> Das EDI bezeichnet die Leistungen, für die nach Artikel 64 Absatz 6 Buchstabe b KVG die Kostenbeteiligung herabgesetzt oder aufgehoben ist. Es bestimmt die Höhe der herabgesetzten Kostenbeteiligung.
 
-<sup>3bis</sup> Das EDI bezeichnet die Leistungen, welche nach Artikel 64 Absatz 6 Buchstabe d KVG von der Franchise ausgenommen sind.[^444]
+<sup>3bis</sup> Das EDI bezeichnet die Leistungen, welche nach Artikel 64 Absatz 6 Buchstabe d KVG von der Franchise ausgenommen sind.[^445]
 
-<sup>4</sup> Vor Erlass der Bestimmungen nach den Absätzen 1, 3 und 3<sup>bis</sup> hört das EDI die zuständige Kommission an.[^445]
+<sup>4</sup> Vor Erlass der Bestimmungen nach den Absätzen 1, 3 und 3<sup>bis</sup> hört das EDI die zuständige Kommission an.[^446]
 
-###### Art. 105[^446] Kostenbeteiligung bei Mutterschaft
+###### Art. 105[^447] Kostenbeteiligung bei Mutterschaft
 
 <sup>1</sup> Die Ärztin oder der Arzt, die oder der die Schwangerschaft begleitet, ermittelt den mutmasslichen Beginn der 13. Schwangerschaftswoche und gibt ihn auf der Rechnung an.
 
@@ -2621,35 +2622,35 @@ Das EDI bezeichnet die Leistungen, für die nach Artikel 64 Absatz 6 Buchstabe a
 
 <sup>3</sup> Die Frist nach Artikel 64 Absatz 7 Buchstabe b KVG endet am 56. Tag nach der Niederkunft um 24 Uhr.
 
-### 3a. Kapitel:[^447] Nichtbezahlung von Prämien und Kostenbeteiligungen
+### 3a. Kapitel:[^448] Nichtbezahlung von Prämien und Kostenbeteiligungen
 
 ###### Art. 105a Verzugszins
 
 Der Satz für den Verzugszins auf fälligen Prämien nach Artikel 26 Absatz 1 ATSG beträgt 5 Prozent im Jahr.
 
-###### Art. 105b[^448] Mahnverfahren
+###### Art. 105b[^449] Mahnverfahren
 
 <sup>1</sup> Der Versicherer muss die Zahlungsaufforderung bei Nichtbezahlung von Prämien und Kostenbeteiligungen spätestens drei Monate ab deren Fälligkeit zustellen. Er muss sie getrennt von allfälligen anderen Zahlungsausständen zustellen.
 
-<sup>2</sup> Verschuldet die versicherte Person Aufwendungen, die bei rechtzeitiger Zahlung nicht entstanden wären, so kann der Versicherer angemessene Bearbeitungsgebühren erheben, sofern er in seinen allgemeinen Bestimmungen über die Rechte und Pflichten der Versicherten eine entsprechende Regelung vorsieht. Das EDI legt die Höchstbeträge dieser Gebühren fest.[^449]
+<sup>2</sup> Verschuldet die versicherte Person Aufwendungen, die bei rechtzeitiger Zahlung nicht entstanden wären, so kann der Versicherer angemessene Bearbeitungsgebühren erheben, sofern er in seinen allgemeinen Bestimmungen über die Rechte und Pflichten der Versicherten eine entsprechende Regelung vorsieht. Das EDI legt die Höchstbeträge dieser Gebühren fest.[^450]
 
-###### Art. 105c[^450] Ausschluss der Verrechnung
+###### Art. 105c[^451] Ausschluss der Verrechnung
 
 Der Versicherer darf die Versicherungsleistungen nicht mit geschuldeten Prämien oder Kostenbeteiligungen verrechnen.
 
-###### Art. 105d[^451] Meldung der zuständigen kantonalen Behörde
+###### Art. 105d[^452] Meldung der zuständigen kantonalen Behörde
 
 Der Kanton meldet dem Versicherer die zuständige kantonale Behörde.
 
-###### Art. 105e[^452] Meldungen über Betreibungen
+###### Art. 105e[^453] Meldungen über Betreibungen
 
-<sup>1</sup> Bei der Bekanntgabe von Betreibungen meldet der Versicherer der zuständigen kantonalen Behörde die Daten nach Artikel 105*g* zu den Schuldnerinnen und Schuldnern. Versichert er diese nicht, so muss er diese Daten nur melden, soweit sie ihm bekannt sind. Betrifft die Betreibung weitere Personen, so meldet der Versicherer zudem die Daten nach Artikel 105*g* zu diesen Personen.[^453]
+<sup>1</sup> Bei der Bekanntgabe von Betreibungen meldet der Versicherer der zuständigen kantonalen Behörde die Daten nach Artikel 105*g* zu den Schuldnerinnen und Schuldnern. Versichert er diese nicht, so muss er diese Daten nur melden, soweit sie ihm bekannt sind. Betrifft die Betreibung weitere Personen, so meldet der Versicherer zudem die Daten nach Artikel 105*g* zu diesen Personen.[^454]
 
-<sup>1bis</sup> Teilt eine versicherte Person ihrem Versicherer mit, dass ihre Prämien von einer juristischen Person bezahlt werden, so meldet der Versicherer der zuständigen kantonalen Behörde den Namen dieser juristischen Person und deren eidgenössische Unternehmensidentifikationsnummer, sofern diese ihm bekannt ist.[^454]
+<sup>1bis</sup> Teilt eine versicherte Person ihrem Versicherer mit, dass ihre Prämien von einer juristischen Person bezahlt werden, so meldet der Versicherer der zuständigen kantonalen Behörde den Namen dieser juristischen Person und deren eidgenössische Unternehmensidentifikationsnummer, sofern diese ihm bekannt ist.[^455]
 
 <sup>2</sup> Der Kanton kann den Versicherer anhalten, das Betreibungsverfahren nicht fortzusetzen, bis er entschieden hat, ob er die Forderungen aus der obligatorischen Krankenpflegeversicherung übernimmt.
 
-###### Art. 105f[^455] Meldungen über Verlustscheine und andere Forderungen
+###### Art. 105f[^456] Meldungen über Verlustscheine und andere Forderungen
 
 <sup>1</sup> Der Versicherer meldet den Verlustschein sowie andere Forderungen nach Artikel 64*a* Absatz 3<sup>bis</sup> KVG dem Kanton, in dem diese ausgestellt wurden.
 
@@ -2664,9 +2665,9 @@ Der Kanton meldet dem Versicherer die zuständige kantonale Behörde.
 Auf Verlangen hat der Versicherer der zuständigen kantonalen Behörde kostenlos:
 
 - a. alle Unterlagen zu übermitteln, die den Bestand und Umfang einer Forderung nachweisen;
-- b. bei einer Abtretung die zur Geltendmachung der Rechte nach Artikel 170 Absatz 2 des Obligationenrechts[^456] erforderlichen Informationen mitzuteilen.
+- b. bei einer Abtretung die zur Geltendmachung der Rechte nach Artikel 170 Absatz 2 des Obligationenrechts[^457] erforderlichen Informationen mitzuteilen.
 
-###### Art. 105f<sup>bis</sup>[^457] Zusätzliche Übernahme der gemeldeten Forderungen
+###### Art. 105f<sup>bis</sup>[^458] Zusätzliche Übernahme der gemeldeten Forderungen
 
 <sup>1</sup> Die zuständige kantonale Behörde informiert die Versicherer vor dem 1. Dezember, wenn sie nach Artikel 64*a* Absatz 5 KVG beschliesst, zusätzlich 5 Prozent aller Forderungen zu übernehmen, die im Folgejahr Gegenstand einer Meldung nach Artikel 64*a* Absätze 3 und 3<sup>bis</sup> KVG sein werden. Der Beschluss gilt für ein Kalenderjahr.
 
@@ -2683,26 +2684,26 @@ Der Versicherer tritt der kantonalen Behörde die Forderungen ab und überträgt
 
 <sup>5</sup> Die zuständige kantonale Behörde informiert die betroffenen Versicherten über den Gläubigerwechsel.
 
-###### Art. 105g[^458] Personendaten
+###### Art. 105g[^459] Personendaten
 
-Nimmt der Versicherer eine Meldung nach Artikel 64*a* Absätze 3 und 3<sup>bis</sup> KVG vor, so muss er zur Identifikation der versicherten Personen und der Schuldnerinnen und Schuldner melden:[^459]
+Nimmt der Versicherer eine Meldung nach Artikel 64*a* Absätze 3 und 3<sup>bis</sup> KVG vor, so muss er zur Identifikation der versicherten Personen und der Schuldnerinnen und Schuldner melden:[^460]
 
 - a. den Namen und den Vornamen;
 - b. das Geschlecht;
 - c. das Geburtsdatum;
-- d.[^460] die Adresse;
+- d.[^461] die Adresse;
 - e. die AHV-Nummer;
-- f.[^461] die Korrespondenzsprache.
+- f.[^462] die Korrespondenzsprache.
 
-###### Art. 105h[^462] Datenaustausch
+###### Art. 105h[^463] Datenaustausch
 
 Das EDI kann nach Anhörung der Kantone und der Versicherer technische und organisatorische Vorgaben für den Datenaustausch und das Datenformat festlegen.
 
-###### Art. 105i[^463] Einem Verlustschein gleichzusetzende Rechtstitel
+###### Art. 105i[^464] Einem Verlustschein gleichzusetzende Rechtstitel
 
 Einem Verlustschein im Sinne von Artikel 64*a* Absatz 3 KVG sind Verfügungen über die Ausrichtung von Ergänzungsleistungen oder gleichwertige Rechtstitel, die das Fehlen von finanziellen Mitteln der versicherten Person belegen, gleichgesetzt. Der Kanton bezeichnet die Verfügungen und die betroffenen Rechtstitel.
 
-###### Art. 105j[^464] Revisionsstelle
+###### Art. 105j[^465] Revisionsstelle
 
 <sup>1</sup>
 
@@ -2722,7 +2723,7 @@ Sie kontrolliert bei Forderungen nach Artikel 64*a* Absatz 3 KVG, ob:
 - d. das Ausstellungsdatum des Verlustscheins oder des gleichwertigen Rechtstitels im Vorjahr liegt;
 - e. der Gesamtbetrag der Forderungen richtig ist;
 - f. die Forderung dem Kanton nach Artikel 105*f* Absatz 1 gemeldet wurde;
-- g. der Verlustschein oder der gleichwertige Rechtstitel nicht eine Forderung nach dem VVG[^465] betrifft.
+- g. der Verlustschein oder der gleichwertige Rechtstitel nicht eine Forderung nach dem VVG[^466] betrifft.
 
 <sup>3</sup>
 
@@ -2731,9 +2732,9 @@ Sie kontrolliert bei Forderungen nach Artikel 64*a* Absatz 3<sup>bis</sup> KVG, 
 - a. die Punkte nach Absatz 2 Buchstaben a, b, e und f erfüllt sind;
 - b. angegeben ist, warum der Versicherer keinen Verlustschein oder keinen gleichwertigen Rechtstitel erwirken konnte.
 
-<sup>4</sup> Der Kanton übernimmt die Kosten der Revisionsstelle, wenn er eine andere als die Revisionsstelle nach Artikel 25 KVAG[^466] bezeichnet.
+<sup>4</sup> Der Kanton übernimmt die Kosten der Revisionsstelle, wenn er eine andere als die Revisionsstelle nach Artikel 25 KVAG[^467] bezeichnet.
 
-###### Art. 105k[^467] Begleichung der von den Versicherern übermittelten Abrechnungen
+###### Art. 105k[^468] Begleichung der von den Versicherern übermittelten Abrechnungen
 
 <sup>1</sup> Bei Eingang der Personendaten und der Meldungen nach Artikel 64*a* Absätze 3 und 3<sup>bis</sup> KVG kann die zuständige kantonale Behörde dem Versicherer die Personendaten nach Artikel 105*g* für die Versicherten übermitteln, für die sie ausstehende Beträge übernimmt.
 
@@ -2752,17 +2753,17 @@ Der Kanton bezahlt dem Versicherer bis zum 30. Juni:
 
 <sup>6</sup> Hat der Versicherer der zuständigen kantonalen Behörde bereits eine Forderung abgetreten und erhält er Beträge zu deren vollständiger oder teilweiser Begleichung, so muss er ihr diese Beträge vollständig zurückerstatten. Die Beträge werden vollumfänglich vom Verlustschein oder dem gleichwertigen Rechtstitel abgezogen.
 
-<sup>7</sup> Der Kanton bezahlt dem Versicherer nichts für Forderungen, die Gegenstand einer Meldung nach Artikel 64*a* Absätze 3 und 3<sup>bis</sup> KVG waren, wenn sie auch Forderungen nach dem VVG[^468] betreffen.
+<sup>7</sup> Der Kanton bezahlt dem Versicherer nichts für Forderungen, die Gegenstand einer Meldung nach Artikel 64*a* Absätze 3 und 3<sup>bis</sup> KVG waren, wenn sie auch Forderungen nach dem VVG[^469] betreffen.
 
 <sup>8</sup> Die zuständige kantonale Behörde kann von den Versicherern innerhalb von drei Jahren nach dem Eingang der Schlussabrechnungen nach Artikel 105*f*Absatz 4 rückwirkende Korrekturen verlangen.
 
-###### Art. 105l[^469] Wechsel des Versicherers bei Säumigkeit
+###### Art. 105l[^470] Wechsel des Versicherers bei Säumigkeit
 
 <sup>1</sup> Säumig im Sinne von Artikel 64*a* Absatz 6 KVG ist die versicherte Person ab Zustellung der Mahnung nach Artikel 105*b* Absatz 1.
 
 <sup>2</sup> Kündigt eine säumige versicherte Person ihr Versicherungsverhältnis, so muss der Versicherer sie informieren, dass die Kündigung keine Wirkung entfaltet, wenn die bis einen Monat vor Ablauf der Kündigungsfrist gemahnten Prämien, Kostenbeteiligungen und Verzugszinse sowie die bis zu diesem Zeitpunkt aufgelaufenen Betreibungskosten bis zum Ablauf der Kündigungsfrist nicht vollständig bezahlt sind.
 
-<sup>2bis</sup> Der Versicherer informiert Versicherte, die das 18. Altersjahr vollenden, dass sie bei vor Erreichen der Volljährigkeit geschuldeten Beträgen nicht als säumig gelten.[^470]
+<sup>2bis</sup> Der Versicherer informiert Versicherte, die das 18. Altersjahr vollenden, dass sie bei vor Erreichen der Volljährigkeit geschuldeten Beträgen nicht als säumig gelten.[^471]
 
 <sup>3</sup> Sind die ausstehenden Beträge nach Absatz 2 beim Versicherer nicht rechtzeitig eingetroffen, so muss dieser die betroffene Person informieren, dass sie weiterhin bei ihm versichert ist und frühestens auf den nächstmöglichen Termin nach Artikel 7 Absätze 1 und 2 KVG den Versicherer wechseln kann. Der Versicherer muss zudem den neuen Versicherer innerhalb von 60 Tagen darüber informieren, dass die versicherte Person weiterhin bei ihm versichert ist.
 
@@ -2771,13 +2772,13 @@ Der Kanton bezahlt dem Versicherer bis zum 30. Juni:
 Versicherte, deren Kanton zusätzlich 5 Prozent der gemeldeten Forderungen übernommen hat, gelten bei diesen Forderungen ab folgendem Zeitpunkt nicht mehr als säumig:
 
 - a. bei jährlicher Übernahme: ab der Zahlung durch den Kanton;
-- b. bei vierteljährlicher Übernahme: ab der Akontozahlung durch den Kanton.[^471]
+- b. bei vierteljährlicher Übernahme: ab der Akontozahlung durch den Kanton.[^472]
 
-###### Art. 105m[^472] in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich
+###### Art. 105m[^473] in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich
 
 <sup>1</sup>
 
-Ist es nach dem Recht eines Mitgliedstaats der Europäischen Union, Islands, Norwegens oder des Vereinigten Königreichs möglich, dass der Schweizer Versicherer die unbezahlten Prämien und Kostenbeteiligungen einbringt, so sind folgende Bestimmungen anwendbar auf Versicherte, die in einem solchen Staat wohnen und die fälligen Prämien oder Kostenbeteiligungen nicht bezahlen:[^473]
+Ist es nach dem Recht eines Mitgliedstaats der Europäischen Union, Islands, Norwegens oder des Vereinigten Königreichs möglich, dass der Schweizer Versicherer die unbezahlten Prämien und Kostenbeteiligungen einbringt, so sind folgende Bestimmungen anwendbar auf Versicherte, die in einem solchen Staat wohnen und die fälligen Prämien oder Kostenbeteiligungen nicht bezahlen:[^474]
 
 - a.
   Artikel 64*a* Absätze 1–7 KVG und die Artikel 105*b*–105*l* auf:
@@ -2786,17 +2787,17 @@ Ist es nach dem Recht eines Mitgliedstaats der Europäischen Union, Islands, Nor
   - 3. Bezüger und Bezügerinnen einer Leistung der schweizerischen Arbeitslosenversicherung sowie deren Familienangehörige;
 - b. Artikel 64*a* Absätze 1, 2 und 6 KVG und die Artikel 105*b* und 105*l* auf Rentnerinnen und Rentnern sowie deren Familienangehörige; der Versicherer übernimmt die Verlustscheine.
 
-<sup>2</sup> Ist es nach dem Recht eines Mitgliedstaats der Europäischen Union, Islands, Norwegens oder des Vereinigten Königreichs nicht möglich, dass der Schweizer Versicherer die unbezahlten Prämien und Kostenbeteiligungen einbringt, so hat der Versicherer der versicherten Person, die die fälligen Prämien oder Kostenbeteiligungen nicht bezahlt, nach mindestens einer schriftlichen Mahnung, eine Zahlungsaufforderung zuzustellen, ihr eine Nachfrist von 30 Tagen einzuräumen und sie auf die Folgen des Zahlungsverzugs hinzuweisen. Bezahlt die versicherte Person trotz Zahlungsaufforderung die Prämien, Kostenbeteiligungen und Verzugszinse nicht innert der gesetzten Frist, so kann der Versicherer die Übernahme der Kosten für die Leistungen aufschieben. Gleichzeitig muss er die versicherte Person und den zuständigen aushelfenden Träger am Wohnort der versicherten Person informieren. Der Aufschub endet, sobald die gemahnten Prämien und Kostenbeteiligungen sowie die angefallenen Verzugszinse bezahlt sind. Der Versicherer darf während eines Aufschubs der Übernahme der Kosten die Versicherungsleistungen mit geschuldeten Prämien oder Kostenbeteiligungen verrechnen.[^474]
+<sup>2</sup> Ist es nach dem Recht eines Mitgliedstaats der Europäischen Union, Islands, Norwegens oder des Vereinigten Königreichs nicht möglich, dass der Schweizer Versicherer die unbezahlten Prämien und Kostenbeteiligungen einbringt, so hat der Versicherer der versicherten Person, die die fälligen Prämien oder Kostenbeteiligungen nicht bezahlt, nach mindestens einer schriftlichen Mahnung, eine Zahlungsaufforderung zuzustellen, ihr eine Nachfrist von 30 Tagen einzuräumen und sie auf die Folgen des Zahlungsverzugs hinzuweisen. Bezahlt die versicherte Person trotz Zahlungsaufforderung die Prämien, Kostenbeteiligungen und Verzugszinse nicht innert der gesetzten Frist, so kann der Versicherer die Übernahme der Kosten für die Leistungen aufschieben. Gleichzeitig muss er die versicherte Person und den zuständigen aushelfenden Träger am Wohnort der versicherten Person informieren. Der Aufschub endet, sobald die gemahnten Prämien und Kostenbeteiligungen sowie die angefallenen Verzugszinse bezahlt sind. Der Versicherer darf während eines Aufschubs der Übernahme der Kosten die Versicherungsleistungen mit geschuldeten Prämien oder Kostenbeteiligungen verrechnen.[^475]
 
-### 4. Kapitel:[^475] Prämienverbilligung durch die Kantone
+### 4. Kapitel:[^476] Prämienverbilligung durch die Kantone
 
-#### 1. Abschnitt: Anspruchsberechtigte[^476]
+#### 1. Abschnitt: Anspruchsberechtigte[^477]
 
-###### Art. 106[^477] Prämienverbilligung durch die Kantone für Versicherte mit einer Aufenthaltsbewilligung, die mindestens drei Monate gültig ist
+###### Art. 106[^478] Prämienverbilligung durch die Kantone für Versicherte mit einer Aufenthaltsbewilligung, die mindestens drei Monate gültig ist
 
 Anspruch auf Prämienverbilligung haben auch versicherungspflichtige Personen nach Artikel 1 Absatz 2 Buchstaben a und f, soweit sie die Anspruchsvoraussetzungen des Kantons erfüllen.
 
-###### Art. 106a Prämienverbilligung durch die Kantone für Versicherte, <br>die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen[^478]
+###### Art. 106a Prämienverbilligung durch die Kantone für Versicherte, <br>die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen[^479]
 
 <sup>1</sup>
 
@@ -2806,9 +2807,9 @@ Die Prämienverbilligung richtet sich nach Artikel 65*a* KVG:
 - b. für versicherte Familienangehörige einer versicherten Person nach Buchstabe a, selbst wenn ein anderer versicherter Familienangehöriger nur eine schweizerische Rente bezieht;
 - c. für versicherte Familienangehörige einer versicherten Person, die in der Schweiz erwerbstätig ist oder eine Leistung der schweizerischen Arbeitslosenversicherung bezieht, selbst wenn ein anderer versicherter Familienangehöriger nur eine schweizerische Rente bezieht.
 
-<sup>2</sup> Die Kantone dürfen bei der Prüfung der bescheidenen wirtschaftlichen Verhältnisse der in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnenden Versicherten das Einkommen und das Reinvermögen derjenigen Familienangehörigen, die dem Verfahren nach Artikel 66*a* KVG unterstellt sind, nicht berücksichtigen.[^479]
+<sup>2</sup> Die Kantone dürfen bei der Prüfung der bescheidenen wirtschaftlichen Verhältnisse der in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnenden Versicherten das Einkommen und das Reinvermögen derjenigen Familienangehörigen, die dem Verfahren nach Artikel 66*a* KVG unterstellt sind, nicht berücksichtigen.[^480]
 
-#### 2. Abschnitt:[^480] Durchführung der Prämienverbilligung
+#### 2. Abschnitt:[^481] Durchführung der Prämienverbilligung
 
 ###### Art. 106b Meldungen des Kantons
 
@@ -2826,13 +2827,13 @@ Er meldet dem Versicherer:
 
 ###### Art. 106c Aufgaben des Versicherers
 
-<sup>1</sup> Der Versicherer teilt dem Kanton mit, ob er die Meldung einer bei ihm versicherten Person zuordnen kann. Er teilt dem Kanton ausserdem die genehmigte Prämie sowie den Ausgleichsbetrag nach Artikel 26 Absatz 4 der Krankenversicherungsaufsichtsverordnung vom 18. November 2015[^481] (KVAV) mit.[^482]
+<sup>1</sup> Der Versicherer teilt dem Kanton mit, ob er die Meldung einer bei ihm versicherten Person zuordnen kann. Er teilt dem Kanton ausserdem die genehmigte Prämie sowie den Ausgleichsbetrag nach Artikel 26 Absatz 4 der Krankenversicherungsaufsichtsverordnung vom 18. November 2015[^482] (KVAV) mit.[^483]
 
-<sup>1bis</sup> Nimmt der Versicherer einen Ausgleich von zu hohen Prämieneinnahmen nach Artikel 17 KVAG[^483] vor, so teilt er dem Kanton zudem die versicherten Personen, deren Prämie vollständig durch die Prämienverbilligung nach Artikel 65 KVG gedeckt ist, sowie den Rückvergütungsbetrag nach Artikel 31*a* KVAV pro versicherte Person mit.[^484]
+<sup>1bis</sup> Nimmt der Versicherer einen Ausgleich von zu hohen Prämieneinnahmen nach Artikel 17 KVAG[^484] vor, so teilt er dem Kanton zudem die versicherten Personen, deren Prämie vollständig durch die Prämienverbilligung nach Artikel 65 KVG gedeckt ist, sowie den Rückvergütungsbetrag nach Artikel 31*a* KVAV pro versicherte Person mit.[^485]
 
 <sup>2</sup> Er meldet dem Kanton wesentliche Änderungen im Verhältnis zwischen der versicherten Person und ihm. Das EDI kann festlegen, welche Änderungen als wesentlich gelten.
 
-<sup>3</sup> Der Versicherer legt dem Kanton eine Jahresrechnung vor. Diese umfasst je berechtigte Person die Personendaten nach Artikel 105*g*, den betroffenen Zeitraum, die Monatsprämien der obligatorischen Krankenpflegeversicherung, die ausgerichteten Beträge und allfällige Rückvergütungsbeträge nach Artikel 31*a* KVAV.[^485]
+<sup>3</sup> Der Versicherer legt dem Kanton eine Jahresrechnung vor. Diese umfasst je berechtigte Person die Personendaten nach Artikel 105*g*, den betroffenen Zeitraum, die Monatsprämien der obligatorischen Krankenpflegeversicherung, die ausgerichteten Beträge und allfällige Rückvergütungsbeträge nach Artikel 31*a* KVAV.[^486]
 
 <sup>4</sup> Der Versicherer gibt die Prämienverbilligung je versicherte Person und Monat auf der Prämienrechnung an. Er darf die Prämienverbilligung nicht auf dem Versicherungsausweis angeben.
 
@@ -2841,9 +2842,9 @@ Er meldet dem Versicherer:
 Er darf seine restlichen Prämienforderungen für das laufende Kalenderjahr und seine anderen fälligen Forderungen aus der obligatorischen Krankenpflegeversicherung unter Vorbehalt von Artikel 105*k* Absatz 5 mit folgenden Beiträgen verrechnen:
 
 - a. der vom Kanton gewährten Prämienverbilligung;
-- b. dem vom Kanton gewährten Pauschalbeitrag für die obligatorische Krankenpflegeversicherung nach Artikel 10 Absatz 3 Buchstabe d des Bundesgesetzes vom 6. Oktober 2006[^486] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.[^487]
+- b. dem vom Kanton gewährten Pauschalbeitrag für die obligatorische Krankenpflegeversicherung nach Artikel 10 Absatz 3 Buchstabe d des Bundesgesetzes vom 6. Oktober 2006[^487] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.[^488]
 
-<sup>5bis</sup> Er bezahlt der versicherten Person den Differenzbetrag innerhalb von 60 Tagen nach der Meldung der Prämienverbilligung durch den Kanton aus. Kantonale Regelungen, wonach die Prämie höchstens bis zu ihrem vollen Umfang verbilligt werden kann und wonach kleine Beträge nicht ausgerichtet werden, bleiben vorbehalten.[^488]
+<sup>5bis</sup> Er bezahlt der versicherten Person den Differenzbetrag innerhalb von 60 Tagen nach der Meldung der Prämienverbilligung durch den Kanton aus. Kantonale Regelungen, wonach die Prämie höchstens bis zu ihrem vollen Umfang verbilligt werden kann und wonach kleine Beträge nicht ausgerichtet werden, bleiben vorbehalten.[^489]
 
 <sup>6</sup> Der Kanton kann vorsehen, dass der Versicherer ihm die Personendaten nach Artikel 105*g* und weitere Daten für seine Versicherten im betreffenden Kanton mitteilt.
 
@@ -2859,9 +2860,9 @@ Die Kantone und die Versicherer tragen die ihnen aus dem Vollzug der Prämienver
 
 # 2. Teil: Freiwillige Taggeldversicherung
 
-###### Art. 107 und 108[^489]
+###### Art. 107 und 108[^490]
 
-###### Art. 108a[^490] Prämienbezahlung, Verzugs- und Vergütungszinsen
+###### Art. 108a[^491] Prämienbezahlung, Verzugs- und Vergütungszinsen
 
 Die Artikel 90, 90*a*, und 105*a* sind sinngemäss anwendbar.
 
@@ -2877,13 +2878,13 @@ Jede Person, welche die Voraussetzungen von Artikel 67 Absatz 1 KVG erfüllt, ka
 
 #### 1. Abschnitt: Abgrenzung der Leistungspflicht
 
-###### Art. 110[^491] Grundsatz
+###### Art. 110[^492] Grundsatz
 
-Soweit in einem Versicherungsfall Leistungen der Krankenversicherung mit gleichartigen Leistungen der Unfallversicherung nach dem UVG[^492], der Militärversicherung, der Alters- und Hinterlassenenversicherung, der Invalidenversicherung oder dem Erwerbsersatzgesetz vom 25. September 1952[^493] für Dienstleistende und bei Mutterschaft zusammentreffen, gehen die Leistungen dieser anderen Sozialversicherungen vor. Artikel 128 der Verordnung vom 20. Dezember 1982[^494] über die Unfallversicherung bleibt vorbehalten.
+Soweit in einem Versicherungsfall Leistungen der Krankenversicherung mit gleichartigen Leistungen der Unfallversicherung nach dem UVG[^493], der Militärversicherung, der Alters- und Hinterlassenenversicherung, der Invalidenversicherung oder dem Erwerbsersatzgesetz vom 25. September 1952[^494] für Dienstleistende und bei Mutterschaft zusammentreffen, gehen die Leistungen dieser anderen Sozialversicherungen vor. Artikel 128 der Verordnung vom 20. Dezember 1982[^495] über die Unfallversicherung bleibt vorbehalten.
 
 ###### Art. 111 Unfallmeldung
 
-Die Versicherten haben Unfälle, die nicht bei einem UVG-Versicherer oder bei der Militärversicherung angemeldet sind, ihrem Krankenversicherer zu melden. Sie haben Auskunft zu geben über:[^495]
+Die Versicherten haben Unfälle, die nicht bei einem UVG-Versicherer oder bei der Militärversicherung angemeldet sind, ihrem Krankenversicherer zu melden. Sie haben Auskunft zu geben über:[^496]
 
 - a. Zeit, Ort, Hergang und Folgen des Unfalles;
 - b. den behandelnden Arzt, die behandelnde Ärztin oder das Spital;
@@ -2893,7 +2894,7 @@ Die Versicherten haben Unfälle, die nicht bei einem UVG-Versicherer oder bei de
 
 ###### Art. 112 Im Verhältnis zur Unfallversicherung und zur Militärversicherung
 
-<sup>1</sup> Ist bei Krankheit oder Unfall die Leistungspflicht der Unfallversicherung nach UVG[^496] oder der Militärversicherung zweifelhaft, so darf der Krankenversicherer die bei ihm versicherten Leistungen ohne Antrag bei voller Wahrung seiner Rückerstattungsrechte von sich aus vorläufig ausrichten.[^497]
+<sup>1</sup> Ist bei Krankheit oder Unfall die Leistungspflicht der Unfallversicherung nach UVG[^497] oder der Militärversicherung zweifelhaft, so darf der Krankenversicherer die bei ihm versicherten Leistungen ohne Antrag bei voller Wahrung seiner Rückerstattungsrechte von sich aus vorläufig ausrichten.[^498]
 
 <sup>2</sup> Ist eine Person bei mehreren Krankenversicherern für Taggeld versichert, so ist jeder dieser Versicherer vorleistungspflichtig.
 
@@ -2901,11 +2902,11 @@ Die Versicherten haben Unfälle, die nicht bei einem UVG-Versicherer oder bei de
 
 Hat sich eine versicherte Person sowohl beim Krankenversicherer als auch bei der Invalidenversicherung zum Leistungsbezug angemeldet, so hat der Krankenversicherer vorläufig für die Krankenpflegekosten Gutsprache zu erteilen oder Zahlungen zu leisten, bis feststeht, welche Versicherung den Fall übernimmt.
 
-###### Art. 114[^498] Informationspflicht
+###### Art. 114[^499] Informationspflicht
 
 Der vorleistende Krankenversicherer macht die versicherte Person auf die Rückerstattungsordnung von Artikel 71 ATSG aufmerksam.
 
-###### Art. 115[^499]
+###### Art. 115[^500]
 
 ###### Art. 116 Unterschiedliche Tarife
 
@@ -2935,7 +2936,7 @@ Der vorleistende Krankenversicherer macht die versicherte Person auf die Rücker
 
 <sup>2</sup> Hat der rückvergütungsberechtigte Versicherer mehr erstattet, als aufgrund der für den rückvergütungspflichtigen Versicherer geltenden Tarife geschuldet gewesen wäre, müssen die Leistungserbringer dem rückvergütungsberechtigten Versicherer die Differenz zurückerstatten.
 
-#### 4. Abschnitt:[^500] Informationspflicht der Versicherer
+#### 4. Abschnitt:[^501] Informationspflicht der Versicherer
 
 ###### Art. 120
 
@@ -2947,7 +2948,7 @@ Aufgehoben
 
 ### 2. Kapitel: Überentschädigung
 
-###### Art. 122[^501]
+###### Art. 122[^502]
 
 <sup>1</sup>
 
@@ -2960,19 +2961,19 @@ Eine Überentschädigung bei Sachleistungen liegt in dem Masse vor, als die jewe
 
 ## 2. Titel: …
 
-###### Art. 123–126[^502]
+###### Art. 123–126[^503]
 
-# 4. Teil: Verfügung, Kosten der Bekanntgabe und Publikation von Daten[^503]
+# 4. Teil: Verfügung, Kosten der Bekanntgabe und Publikation von Daten[^504]
 
-###### Art. 127[^504] Verfügung
+###### Art. 127[^505] Verfügung
 
 Wird eine Verfügung auf Grund von Artikel 51 Absatz 2 ATSG verlangt, so hat der Versicherer sie innerhalb von 30 Tagen zu erlassen.
 
-###### Art. 128–129[^505]
+###### Art. 128–129[^506]
 
-###### Art. 130[^506] Kosten der Bekanntgabe und Publikation von Daten[^507]
+###### Art. 130[^507] Kosten der Bekanntgabe und Publikation von Daten[^508]
 
-<sup>1</sup> In den Fällen nach Artikel 84*a* Absatz 5 KVG wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 1969[^508] über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
+<sup>1</sup> In den Fällen nach Artikel 84*a* Absatz 5 KVG wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 1969[^509] über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 
 <sup>2</sup> Für Publikationen nach Artikel 84*a* Absatz 3 KVG wird eine kostendeckende Gebühr erhoben.
 
@@ -2982,7 +2983,7 @@ Wird eine Verfügung auf Grund von Artikel 51 Absatz 2 ATSG verlangt, so hat der
 
 ## 1. Titel: Übergangsbestimmungen
 
-###### Art. 131[^509]
+###### Art. 131[^510]
 
 ###### Art. 132 Bestehende Versicherungsverhältnisse
 
@@ -2990,28 +2991,28 @@ Wird eine Verfügung auf Grund von Artikel 51 Absatz 2 ATSG verlangt, so hat der
 
 <sup>2</sup> Ein neues Versicherungsverhältnis nach Absatz 1 darf nur begründet werden, wenn damit die Weiterführung bis zum 31. Dezember 1996 einer entsprechenden Versicherungsdeckung gewährleistet wird, die von einem Versicherer gewährt worden war, der auf die Fortführung der sozialen Krankenversicherung verzichtet hat (Art. 99 KVG).
 
-<sup>3</sup> Die Krankenkassen können den Personen nach den Absätzen 1 und 2 auf vertraglicher Basis eine Fortdauer des Versicherungsschutzes nach dem 31. Dezember 1996 anbieten. Der Vertrag kann bei der gleichen Krankenkasse oder bei einem anderen Versicherer nach Artikel 11 KVG abgeschlossen werden. Die Finanzierung von Leistungen, welche denjenigen der obligatorischen Krankenpflegeversicherung entsprechen, richtet sich nach den Grundsätzen der sozialen Krankenversicherung. Die Versicherungsverhältnisse unterliegen dem VVG[^510].[^511]
+<sup>3</sup> Die Krankenkassen können den Personen nach den Absätzen 1 und 2 auf vertraglicher Basis eine Fortdauer des Versicherungsschutzes nach dem 31. Dezember 1996 anbieten. Der Vertrag kann bei der gleichen Krankenkasse oder bei einem anderen Versicherer nach Artikel 11 KVG abgeschlossen werden. Die Finanzierung von Leistungen, welche denjenigen der obligatorischen Krankenpflegeversicherung entsprechen, richtet sich nach den Grundsätzen der sozialen Krankenversicherung. Die Versicherungsverhältnisse unterliegen dem VVG[^511].[^512]
 
-<sup>4</sup> Läuft eine vor dem 1. Januar 1997 begonnene Behandlung nach diesem Datum weiter, so hat die Krankenkasse das Versicherungsverhältnis bis zum Abschluss dieser Behandlung nach altem Recht weiterzuführen.[^512]
+<sup>4</sup> Läuft eine vor dem 1. Januar 1997 begonnene Behandlung nach diesem Datum weiter, so hat die Krankenkasse das Versicherungsverhältnis bis zum Abschluss dieser Behandlung nach altem Recht weiterzuführen.[^513]
 
-###### Art. 133[^513]
+###### Art. 133[^514]
 
 ###### Art. 134 Leistungserbringer
 
 <sup>1</sup> Leistungserbringer im Sinne der Artikel 44–54, die im Zeitpunkt des Inkrafttretens des KVG gestützt auf eine Bewilligung nach altem Recht für die Krankenversicherung tätig sind, bleiben zugelassen, wenn sie innert einem Jahr nach Inkrafttreten des KVG nach kantonalem Recht zugelassen sind.
 
-<sup>2</sup> Logopäden und Logopädinnen sowie Ernährungsberater und Ernährungsberaterinnen, welche die Zulassungsbedingungen dieser Verordnung nur teilweise erfüllen, aber vor dem Inkrafttreten des KVG ihre Ausbildung abgeschlossen und ihren Beruf selbständig ausgeübt haben, können unter dem neuen Recht für die Krankenversicherung tätig sein, wenn sie innert vier Jahren nach Inkrafttreten des KVG nach kantonalem Recht zugelassen werden.[^514]
+<sup>2</sup> Logopäden und Logopädinnen sowie Ernährungsberater und Ernährungsberaterinnen, welche die Zulassungsbedingungen dieser Verordnung nur teilweise erfüllen, aber vor dem Inkrafttreten des KVG ihre Ausbildung abgeschlossen und ihren Beruf selbständig ausgeübt haben, können unter dem neuen Recht für die Krankenversicherung tätig sein, wenn sie innert vier Jahren nach Inkrafttreten des KVG nach kantonalem Recht zugelassen werden.[^515]
 
 <sup>3</sup>
 
 Laboratorien, die bereits nach den Artikeln 53 und 54 als Leistungserbringer für die Durchführung genetischer Untersuchungen zugelassen sind, können solche Untersuchungen bis zum Bewilligungsentscheid des BAG weiter durchführen, wenn sie:
 
 - a. die Zulassungsbedingungen nach den Artikeln 53 und 54 erfüllen; und
-- b. innerhalb von drei Monaten nach Inkrafttreten der Verordnung vom 14. Februar 2007[^515] über genetische Untersuchungen beim Menschen beim BAG ein Bewilligungsgesuch einreichen.[^516]
+- b. innerhalb von drei Monaten nach Inkrafttreten der Verordnung vom 14. Februar 2007[^516] über genetische Untersuchungen beim Menschen beim BAG ein Bewilligungsgesuch einreichen.[^517]
 
-###### Art. 135[^517]
+###### Art. 135[^518]
 
-###### Art. 136[^518]
+###### Art. 136[^519]
 
 ## 2. Titel: Inkrafttreten
 
@@ -3019,49 +3020,49 @@ Laboratorien, die bereits nach den Artikeln 53 und 54 als Leistungserbringer fü
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-# Schlussbestimmungen der Änderung vom 17. September 1997[^519]
+# Schlussbestimmungen der Änderung vom 17. September 1997[^520]
 
-# Schlussbestimmungen der Änderung vom 23. Februar 2000[^520]
+# Schlussbestimmungen der Änderung vom 23. Februar 2000[^521]
 
-# Schlussbestimmungen der Änderung vom 2. Oktober 2000[^521]
+# Schlussbestimmungen der Änderung vom 2. Oktober 2000[^522]
 
-# Schlussbestimmungen der Änderung vom 22. Mai 2002[^522]
+# Schlussbestimmungen der Änderung vom 22. Mai 2002[^523]
 
-# Schlussbestimmungen der Änderung vom 26. Juni 2002[^523]
+# Schlussbestimmungen der Änderung vom 26. Juni 2002[^524]
 
 Für die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Verfahren gilt das neue Recht.
 
-# Schlussbestimmungen der Änderung vom 6. Juni 2003[^524]
+# Schlussbestimmungen der Änderung vom 6. Juni 2003[^525]
 
-# Schlussbestimmungen der Änderung vom 26. Mai 2004[^525]
+# Schlussbestimmungen der Änderung vom 26. Mai 2004[^526]
 
 <sup>1</sup> Die Versicherer haben jede versicherte Person bis spätestens am 31. Oktober 2004 schriftlich über die von ihnen angebotenen neuen wählbaren Franchisen und die dafür gewährten Prämienreduktionen zu informieren.
 
 <sup>2</sup> Für die mit einer wählbaren Franchise versicherten Personen gilt ab dem 1. Januar 2005 die von ihrem Versicherer angebotene wählbare Franchise, die ihrer bisherigen Franchise entspricht oder die dieser am nächsten ist. Haben die nächstliegende höhere Franchise und die nächstliegende tiefere Franchise den gleichen Abstand zur bisherigen Franchise, so gilt die höhere. Die mit einer wählbaren Franchise versicherten Personen können jedoch eine andere Franchise wählen oder in die ordentliche Versicherung wechseln, wenn sie dies dem Versicherer bis spätestens am 30. November 2004 schriftlich mitteilen.
 
-# Schlussbestimmungen der Änderung vom 3. Dezember 2004[^526]
+# Schlussbestimmungen der Änderung vom 3. Dezember 2004[^527]
 
 <sup>1</sup> Als Diplome im Sinne der Artikel 45, 47–49 und 50*a* gelten auch diejenigen Diplome, die von der von den Kantonen gemeinsam oder vom EDI bezeichneten Stelle vor Inkrafttreten dieser Änderung ausgestellt oder als gleichwertig anerkannt worden sind.
 
 <sup>2</sup> Für Versicherungsverhältnisse, die vor Inkrafttreten dieser Änderung von Artikel 103 Absatz 5 abgeschlossen worden sind, gilt die bisherige Regelung für die vereinbarte Vertragsdauer, höchstens aber bis zum 31. Dezember 2005.
 
-# Schlussbestimmungen der Änderung vom 9. November 2005[^527]
+# Schlussbestimmungen der Änderung vom 9. November 2005[^528]
 
-# Schlussbestimmungen der Änderung vom 26. April 2006[^528]
+# Schlussbestimmungen der Änderung vom 26. April 2006[^529]
 
 <sup>1</sup> Die Versicherer müssen die Vorschriften von Artikel 6*a* bis zum 1. August 2006 anwenden.
 
-<sup>2</sup> Für versicherte Personen, deren Versicherungspflicht wegen Militärdienst vor dem 1. Juli 2006 sistiert wird, wird Artikel 10*a* in seiner bisherigen Fassung angewendet[^529].
+<sup>2</sup> Für versicherte Personen, deren Versicherungspflicht wegen Militärdienst vor dem 1. Juli 2006 sistiert wird, wird Artikel 10*a* in seiner bisherigen Fassung angewendet[^530].
 
 <sup>3</sup> Die Artikel 65–65*c* sowie 66*a* gelten für die Arzneimittel, die vor dem Inkrafttreten dieser Änderung in die Spezialitätenliste aufgenommen worden sind.
 
-<sup>4</sup> …[^530]
+<sup>4</sup> …[^531]
 
-<sup>5</sup> …[^531]
+<sup>5</sup> …[^532]
 
-# Schlussbestimmungen der Änderung vom 27. Juni 2007[^532]
+# Schlussbestimmungen der Änderung vom 27. Juni 2007[^533]
 
-<sup>1</sup> Für Originalpräparate, die vor dem Inkrafttreten dieser Änderung in die Spezialitätenliste aufgenommen wurden, gilt Artikel 65*a* in der Fassung vom 26. April 2006[^533].
+<sup>1</sup> Für Originalpräparate, die vor dem Inkrafttreten dieser Änderung in die Spezialitätenliste aufgenommen wurden, gilt Artikel 65*a* in der Fassung vom 26. April 2006[^534].
 
 <sup>2</sup> Originalpräparate und Generika, die zwischen dem 1. Januar 1993 und dem 31. Dezember 2002 in die Spezialitätenliste aufgenommen wurden, werden bis zum 30. Juni 2008 daraufhin überprüft, ob sie die Aufnahmebedingungen noch erfüllen. Das EDI legt das Verfahren der Überprüfung fest.
 
@@ -3073,33 +3074,33 @@ Für die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Verfahren gi
 
 <sup>6</sup> Unbezahlte Prämien und Kostenbeteiligungen sowie Verzugszinse und Betreibungskosten, die vor dem 1. Januar 2006 angefallen sind, verhindern einen Wechsel des Versicherers nicht.
 
-# Schlussbestimmungen der Änderung vom 22. August 2007[^534]
+# Schlussbestimmungen der Änderung vom 22. August 2007[^535]
 
 Die Bestimmungen dieser Verordnung zur Revisionsstelle gelten vom ersten Geschäftsjahr an, das mit Inkrafttreten dieser Änderung oder danach beginnt.
 
-# Schlussbestimmungen der Änderung vom 22. Oktober 2008[^535]
+# Schlussbestimmungen der Änderung vom 22. Oktober 2008[^536]
 
 <sup>1</sup> Die Organisation nach Artikel 49 Absatz 2 KVG muss ihre Tätigkeit spätestens am 31. Januar 2009 aufnehmen. Die Tarifpartner und die Kantone müssen den Bundesrat über das Datum des Beginns der Tätigkeit der Organisation in Kenntnis setzen und ihm die Statuten der Organisation übermitteln.
 
 <sup>2</sup> Das erste Gesuch um Genehmigung des Tarifvertrags nach Artikel 59*d* muss dem Bundesrat spätestens am 30. Juni 2009 unterbreitet werden. Der Tarifvertrag muss zusätzlich zur einheitlichen Tarifstruktur und zu den Anwendungsmodalitäten des Tarifs einen gemeinsamen Vorschlag der Tarifpartner über die bei der Einführung der leistungsbezogenen Pauschalen erforderlichen Begleitmassnahmen enthalten. Dafür vereinbaren die Tarifpartner namentlich Instrumente zur Überwachung der Entwicklung der Kosten und der Leistungsmengen (Monitoring) sowie die Korrekturmassnahmen.
 
-<sup>2bis</sup> Das Monitoring nach Absatz 2 umfasst insbesondere pro Leistungserbringer die Entwicklung der Fallzahl, der abgerechneten Kosten und im Falle eines Vergütungsmodells vom Typus Diagnosis Related Groups (DRG) die Entwicklung des Case Mix Index (CMI). Das Monitoring über sämtliche Bereiche nach Artikel 49 Absatz 1 KVG, einschliesslich der vor- und nachgelagerten Bereiche, muss insbesondere gewährleisten, dass neben dem Korrekturmechanismus nach Absatz 2<sup>ter</sup> zusätzliche Korrekturmassnahmen von den Tarifpartnern durchgeführt werden können. Können sich die Tarifpartner nicht auf ein entsprechendes Monitoring einigen, übermitteln die Leistungserbringer den Versicherern die dazu notwendigen Informationen ab dem Einführungszeitpunkt nach Absatz 1 der Übergangsbestimmungen der Änderung vom 21. Dezember 2007 des KVG bis zum Abschluss der Korrekturmassnahmen quartalsweise. Die Versicherer führen gemeinsam ein Monitoring durch und veröffentlichen halbjährlich eine Auswertung als Grundlage für Korrekturmassnahmen der Tarifpartner.[^536]
+<sup>2bis</sup> Das Monitoring nach Absatz 2 umfasst insbesondere pro Leistungserbringer die Entwicklung der Fallzahl, der abgerechneten Kosten und im Falle eines Vergütungsmodells vom Typus Diagnosis Related Groups (DRG) die Entwicklung des Case Mix Index (CMI). Das Monitoring über sämtliche Bereiche nach Artikel 49 Absatz 1 KVG, einschliesslich der vor- und nachgelagerten Bereiche, muss insbesondere gewährleisten, dass neben dem Korrekturmechanismus nach Absatz 2<sup>ter</sup> zusätzliche Korrekturmassnahmen von den Tarifpartnern durchgeführt werden können. Können sich die Tarifpartner nicht auf ein entsprechendes Monitoring einigen, übermitteln die Leistungserbringer den Versicherern die dazu notwendigen Informationen ab dem Einführungszeitpunkt nach Absatz 1 der Übergangsbestimmungen der Änderung vom 21. Dezember 2007 des KVG bis zum Abschluss der Korrekturmassnahmen quartalsweise. Die Versicherer führen gemeinsam ein Monitoring durch und veröffentlichen halbjährlich eine Auswertung als Grundlage für Korrekturmassnahmen der Tarifpartner.[^537]
 
-<sup>2ter</sup> Können sich die Tarifpartner im Falle eines Vergütungsmodells vom Typus DRG nicht auf gesamtschweizerisch einheitliche Korrekturmassnahmen nach Absatz 2 einigen, so muss der Leistungserbringer in den ersten beiden Jahren nach Einführung des Vergütungsmodells sowohl bei einer ungerechtfertigten Erhöhung um mehr als 2 Prozent, des effektiven CMI im Abrechnungsjahr gegenüber dem vereinbarten CMI als auch der effektiven Fallzahl im Abrechnungsjahr gegenüber der bei der Vereinbarung des CMI berücksichtigten Fallzahl, die Mehrerträge innerhalb des Folgejahres anteilsmässig nach Artikel 49*a* KVG rückvergüten. Die Umsetzungsmodalitäten werden zwischen Leistungserbringern und Versicherern vereinbart.[^537]
+<sup>2ter</sup> Können sich die Tarifpartner im Falle eines Vergütungsmodells vom Typus DRG nicht auf gesamtschweizerisch einheitliche Korrekturmassnahmen nach Absatz 2 einigen, so muss der Leistungserbringer in den ersten beiden Jahren nach Einführung des Vergütungsmodells sowohl bei einer ungerechtfertigten Erhöhung um mehr als 2 Prozent, des effektiven CMI im Abrechnungsjahr gegenüber dem vereinbarten CMI als auch der effektiven Fallzahl im Abrechnungsjahr gegenüber der bei der Vereinbarung des CMI berücksichtigten Fallzahl, die Mehrerträge innerhalb des Folgejahres anteilsmässig nach Artikel 49*a* KVG rückvergüten. Die Umsetzungsmodalitäten werden zwischen Leistungserbringern und Versicherern vereinbart.[^538]
 
 <sup>3</sup> Die Tarifpartner müssen dem Bundesrat den Betrag des Fallbeitrags nach Artikel 59*e* spätestens zusammen mit dem ersten Genehmigungsgesuch nach Absatz 2 zur Genehmigung unterbreiten.
 
-<sup>4</sup> In Abweichung zu den Schlussbestimmungen der Änderung vom 22. Oktober 2008[^538] der Verordnung vom 3. Juli 2002[^539] über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung erfolgt im Jahr 2012 die Abgeltung der Anlagenutzungskosten im Falle eines Vergütungsmodells vom Typus DRG mittels eines Zuschlags auf den in den Tarifverträgen verhandelten Basispreisen. Der Zuschlag beträgt 10 Prozent.[^540]
+<sup>4</sup> In Abweichung zu den Schlussbestimmungen der Änderung vom 22. Oktober 2008[^539] der Verordnung vom 3. Juli 2002[^540] über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung erfolgt im Jahr 2012 die Abgeltung der Anlagenutzungskosten im Falle eines Vergütungsmodells vom Typus DRG mittels eines Zuschlags auf den in den Tarifverträgen verhandelten Basispreisen. Der Zuschlag beträgt 10 Prozent.[^541]
 
-# Schlussbestimmungen der Änderung vom 13. März 2009[^541]
+# Schlussbestimmungen der Änderung vom 13. März 2009[^542]
 
-Die gemeinsame Einrichtung informiert in Zusammenarbeit mit dem BAG, den rentenauszahlenden Stellen und den zuständigen Auslandvertretungen die Rentnerinnen und Rentner, die in einem neuen Mitgliedstaat der Europäischen Gemeinschaft wohnen, bis spätestens drei Monate nach dem Inkrafttreten des Protokolls vom 27. Mai 2008[^542] über die Ausdehnung des Freizügigkeitsabkommens auf Bulgarien und Rumänien im Hinblick auf die Aufnahme von Bulgarien und Rumänien als Vertragsparteien infolge ihres Beitritts zur Europäischen Union über die Versicherungspflicht. Mit diesen Informationen gelten auch die in einem neuen Mitgliedstaat der Europäischen Gemeinschaft wohnhaften Familienangehörigen als informiert. Der Bund übernimmt die der gemeinsamen Einrichtung entstehenden Kosten für die Information.
+Die gemeinsame Einrichtung informiert in Zusammenarbeit mit dem BAG, den rentenauszahlenden Stellen und den zuständigen Auslandvertretungen die Rentnerinnen und Rentner, die in einem neuen Mitgliedstaat der Europäischen Gemeinschaft wohnen, bis spätestens drei Monate nach dem Inkrafttreten des Protokolls vom 27. Mai 2008[^543] über die Ausdehnung des Freizügigkeitsabkommens auf Bulgarien und Rumänien im Hinblick auf die Aufnahme von Bulgarien und Rumänien als Vertragsparteien infolge ihres Beitritts zur Europäischen Union über die Versicherungspflicht. Mit diesen Informationen gelten auch die in einem neuen Mitgliedstaat der Europäischen Gemeinschaft wohnhaften Familienangehörigen als informiert. Der Bund übernimmt die der gemeinsamen Einrichtung entstehenden Kosten für die Information.
 
-# Übergangsbestimmungen der Änderung vom 24. Juni 2009[^543]
+# Übergangsbestimmungen der Änderung vom 24. Juni 2009[^544]
 
 Für Pilotprojekte nach Artikel 36*a*, die vor dem Inkrafttreten der Änderung vom 24. Juni 2009 genehmigt wurden, wird die Projektdauer von vier Jahren um die im Zeitpunkt des Inkrafttretens dieser Änderung bereits abgelaufene Zeit gekürzt.
 
-# Übergangsbestimmungen zur Änderung vom 1. Juli 2009[^544]
+# Übergangsbestimmungen zur Änderung vom 1. Juli 2009[^545]
 
 <sup>1</sup> Das BAG überprüft die Fabrikabgabepreise der Originalpräparate, die zwischen dem 1. Januar 1955 und dem 31. Dezember 2006 in die Spezialitätenliste aufgenommen wurden, daraufhin, ob sie die Aufnahmebedingungen noch erfüllen.
 
@@ -3114,11 +3115,11 @@ Für Pilotprojekte nach Artikel 36*a*, die vor dem Inkrafttreten der Änderung v
 
 <sup>5</sup> Die Preissenkung nach Absatz 4 kann stufenweise erfolgen. Beträgt die Preissenkung mehr als 15 Prozent des Ausgangswertes, so wird der Preis auf den 1. März 2010 auf 85 Prozent des Ausgangswertes und auf den 1. Januar 2011 auf den nach Absatz 3 ermittelten durchschnittlichen Fabrikabgabepreis gesenkt.
 
-<sup>6</sup> Generika, die bis zum Inkrafttreten der Änderung vom 1. Juli 2009 in die Spezialitätenliste aufgenommen wurden, werden bis zum 1. Januar 2010 überprüft und per 1. März 2010 preislich angepasst. Im Zuge dieser ausserordentlichen Preisüberprüfung gelten Generika als wirtschaftlich, wenn ihre Fabrikabgabepreise mindestens 10 Prozent tiefer sind als die am 1. Oktober 2009 gültigen durchschnittlichen Fabrikabgabepreise der dazugehörenden Originalpräparate im Ausland. Berechnet wird der durchschnittliche Fabrikabgabepreis anhand der geltenden Preise des Originalpräparats in Deutschland, Dänemark, Grossbritannien, den Niederlanden, Frankreich und Österreich.[^545]
+<sup>6</sup> Generika, die bis zum Inkrafttreten der Änderung vom 1. Juli 2009 in die Spezialitätenliste aufgenommen wurden, werden bis zum 1. Januar 2010 überprüft und per 1. März 2010 preislich angepasst. Im Zuge dieser ausserordentlichen Preisüberprüfung gelten Generika als wirtschaftlich, wenn ihre Fabrikabgabepreise mindestens 10 Prozent tiefer sind als die am 1. Oktober 2009 gültigen durchschnittlichen Fabrikabgabepreise der dazugehörenden Originalpräparate im Ausland. Berechnet wird der durchschnittliche Fabrikabgabepreis anhand der geltenden Preise des Originalpräparats in Deutschland, Dänemark, Grossbritannien, den Niederlanden, Frankreich und Österreich.[^546]
 
 <sup>7</sup> Der preisbezogene Zuschlag und der Zuschlag je Packung nach Artikel 67 Absatz 1<sup>quater</sup> werden bei allen Präparaten, die vor Inkrafttreten der Änderung vom 1. Juli 2009 in die Spezialitätenliste aufgenommen wurden, bis zum 1. Januar 2010 überprüft und preislich per 1. März 2010 angepasst.
 
-# Übergangsbestimmungen zur Änderung vom 3. Dezember 2010[^546]
+# Übergangsbestimmungen zur Änderung vom 3. Dezember 2010[^547]
 
 <sup>1</sup> Die Versicherer müssen dem BAG das Anlagereglement innerhalb eines Jahres nach dem Inkrafttreten der Änderung vom 3. Dezember 2010 zur Kenntnis bringen.
 
@@ -3126,7 +3127,7 @@ Für Pilotprojekte nach Artikel 36*a*, die vor dem Inkrafttreten der Änderung v
 
 <sup>3</sup> Die Versicherer müssen Anlagen nach Artikel 80*d* Absatz 1 Buchstabe e, die bei Inkrafttreten der Änderung vom 3. Dezember 2010 bestehen, dem BAG innerhalb eines Jahres zur Genehmigung unterbreiten.
 
-# Übergangsbestimmungen zur Änderung vom 22. Juni 2011[^547]
+# Übergangsbestimmungen zur Änderung vom 22. Juni 2011[^548]
 
 <sup>1</sup> Die Versicherer müssen dafür sorgen, dass ihre Reserven innert fünf Jahren nach Inkrafttreten die Mindesthöhe nach Artikel 78*a* erreichen.
 
@@ -3135,33 +3136,33 @@ Für Pilotprojekte nach Artikel 36*a*, die vor dem Inkrafttreten der Änderung v
 - a. über die Sicherheitsreserven nach Artikel 78 Absatz 4 des bisherigen Rechts verfügen; und
 - b. sofern bei ihnen weniger als 50 000 Personen in der obligatorischen Krankenpflegeversicherung versichert sind, über eine Rückversicherung verfügen.
 
-# Übergangsbestimmung zur Änderung vom 6. Juli 2011[^548]
+# Übergangsbestimmung zur Änderung vom 6. Juli 2011[^549]
 
 Erhält ein Versicherer ein Gesuch um Kostenübernahme von einer nothilfeberechtigten Person, deren Asylentscheid vor dem Inkrafttreten dieser Änderung rechtskräftig wurde, so sind die Prämien und der Aufschlag nach dieser Änderung rückwirkend ab dem Inkrafttreten dieser Änderung geschuldet.
 
-# Übergangsbestimmung zur Änderung vom 2. November 2011[^549]
+# Übergangsbestimmung zur Änderung vom 2. November 2011[^550]
 
-In Bezug auf Island, Liechtenstein und Norwegen gilt bis zum Inkrafttreten der Änderung vom …[^550] von Anhang K zum EFTA-Abkommen[^551] das bisherige Recht.
+In Bezug auf Island, Liechtenstein und Norwegen gilt bis zum Inkrafttreten der Änderung vom …[^551] von Anhang K zum EFTA-Abkommen[^552] das bisherige Recht.
 
-# Übergangsbestimmung zur Änderung vom 4. Juli 2012[^552]
+# Übergangsbestimmung zur Änderung vom 4. Juli 2012[^553]
 
 <sup>1</sup> Jeder Versicherer muss bis zum 31. Dezember 2013 über eine zertifizierte Datenannahmestelle nach Artikel 59*a* Absatz 6 verfügen. Solange der Versicherer über keine zertifizierte Datenannahmestelle verfügt, ist eine systematische Weitergabe nach Artikel 59*a*Absatz 3 von medizinischen Angaben nur möglich, wenn diese direkt an den Vertrauensarzt oder die Vertrauensärztin nach Artikel 57 KVG übermittelt werden.
 
-<sup>2</sup> Bis zur Festlegung der für sie anwendbaren Klassifikationen durch das EDI (Art. 59*a*<sup>bis</sup>) geben die Leistungserbringer im ambulanten Bereich sowie in den Bereichen Rehabilitation und Psychiatrie die Diagnosen und Prozeduren nach den in den anwendbaren Tarifverträgen vereinbarten Modalitäten und Codierungen weiter.[^553]
+<sup>2</sup> Bis zur Festlegung der für sie anwendbaren Klassifikationen durch das EDI (Art. 59*a*<sup>bis</sup>) geben die Leistungserbringer im ambulanten Bereich sowie in den Bereichen Rehabilitation und Psychiatrie die Diagnosen und Prozeduren nach den in den anwendbaren Tarifverträgen vereinbarten Modalitäten und Codierungen weiter.[^554]
 
-# Übergangsbestimmung zur Änderung vom 8. Mai 2013[^554]
+# Übergangsbestimmung zur Änderung vom 8. Mai 2013[^555]
 
 Artikel 65*f* gilt auch für Gesuche um Indikationserweiterung oder um Änderung oder Aufhebung einer Limitierung, welche beim Inkrafttreten dieser Änderung noch beim BAG hängig sind.
 
-# Übergangsbestimmungen zur Änderung vom 29. November 2013[^555]
+# Übergangsbestimmungen zur Änderung vom 29. November 2013[^556]
 
 <sup>1</sup> Die von den Kantonen gestützt auf Artikel 2 Absatz 4<sup>bis</sup> ausgesprochenen Befreiungen bleiben bis zu ihrem Ablauf gültig.
 
-<sup>2</sup> Für Leistungen, die vor dem 1. März 2014 erbracht werden, gilt Artikel 104 Absatz 2 Buchstabe c in der Fassung der Änderung vom 3. Dezember 2010[^556]. Massgebend ist das Behandlungsdatum.
+<sup>2</sup> Für Leistungen, die vor dem 1. März 2014 erbracht werden, gilt Artikel 104 Absatz 2 Buchstabe c in der Fassung der Änderung vom 3. Dezember 2010[^557]. Massgebend ist das Behandlungsdatum.
 
-# Übergangsbestimmungen zur Änderung vom 29. April 2015<sup>[^557]</sup>
+# Übergangsbestimmungen zur Änderung vom 29. April 2015<sup>[^558]</sup>
 
-<sup>1</sup> Im Jahr 2016 findet keine Überprüfung der Aufnahmebedingungen nach Artikel 65*d* statt.[^558]
+<sup>1</sup> Im Jahr 2016 findet keine Überprüfung der Aufnahmebedingungen nach Artikel 65*d* statt.[^559]
 
 <sup>2</sup> Die Bestimmungen der Änderung vom 29. April 2015 gelten auch für Gesuche, die beim Inkrafttreten dieser Änderung beim BAG hängig sind.
 
@@ -3171,29 +3172,29 @@ Artikel 65*f* gilt auch für Gesuche um Indikationserweiterung oder um Änderung
 
 <sup>5</sup> Die Rückerstattung von Mehreinnahmen bei Arzneimitteln, die vor dem Inkrafttreten der Änderung vom 29. April 2015 in die Spezialitätenliste aufgenommen und bis dahin noch nicht nach Artikel 65*d* überprüft wurden, wird bei der nächsten Überprüfung der Aufnahmebedingungen alle drei Jahre nach Artikel 67 Absatz 2<sup>ter</sup> in der bisherigen Fassung beurteilt.
 
-# Übergangsbestimmung zur Änderung vom 9. Dezember 2016<sup>[^559]</sup>
+# Übergangsbestimmung zur Änderung vom 9. Dezember 2016<sup>[^560]</sup>
 
 Für Gesuche um Anerkennung der Gleichwertigkeit von Weiterbildungstiteln in Labormedizin nach Artikel 54*a*, die vor dem Inkrafttreten der Änderung vom 9. Dezember 2016 eingereicht wurden, gilt das bisherige Recht.
 
-# Übergangsbestimmungen zur Änderung vom 1. Februar 2017[^560]
+# Übergangsbestimmungen zur Änderung vom 1. Februar 2017[^561]
 
 <sup>1</sup> Die Bestimmungen der Änderung vom 1. Februar 2017 gelten auch für Gesuche, die beim Inkrafttreten dieser Änderung beim BAG hängig sind.
 
 <sup>2</sup> Die erste Überprüfung der Aufnahmebedingungen nach Artikel 65*d* wird im Jahr 2017 durchgeführt.
 
-# Übergangsbestimmung zur Änderung vom 5. April 2017[^561]
+# Übergangsbestimmung zur Änderung vom 5. April 2017[^562]
 
-<sup>1</sup> Apothekerinnen und Apotheker, die sich bei Inkrafttreten der Änderung vom 5. April 2017 in der zweijährigen praktischen Weiterbildung in einer Apotheke befinden und über eine kantonale Bewilligung nach Artikel 65 Absatz 1<sup>bis</sup> MedBG[^562] verfügen, können innerhalb von zwei Jahren nach Inkrafttreten dieser Änderung zulasten der obligatorischen Krankenpflegeversicherung zugelassen werden, wenn sie diese Weiterbildung bis dahin abgeschlossen haben.
+<sup>1</sup> Apothekerinnen und Apotheker, die sich bei Inkrafttreten der Änderung vom 5. April 2017 in der zweijährigen praktischen Weiterbildung in einer Apotheke befinden und über eine kantonale Bewilligung nach Artikel 65 Absatz 1<sup>bis</sup> MedBG[^563] verfügen, können innerhalb von zwei Jahren nach Inkrafttreten dieser Änderung zulasten der obligatorischen Krankenpflegeversicherung zugelassen werden, wenn sie diese Weiterbildung bis dahin abgeschlossen haben.
 
 <sup>2</sup> Apothekerinnen und Apothekern, die bei Inkrafttreten der Änderung vom 5. April 2017 bereits zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassen sind, bleiben zugelassen.
 
-# Übergangsbestimmung zur Änderung vom 19. März 2021[^563]
+# Übergangsbestimmung zur Änderung vom 19. März 2021[^564]
 
-# Übergangsbestimmung zur Änderung vom 26. Mai 2021[^564]
+# Übergangsbestimmung zur Änderung vom 26. Mai 2021[^565]
 
-# Übergangsbestimmungen zur Änderung vom 23. Juni 2021[^565]
+# Übergangsbestimmungen zur Änderung vom 23. Juni 2021[^566]
 
-<sup>1</sup> Die Versicherer müssen den Kantonen innert sechs Monaten nach Inkrafttreten der Änderung vom 23. Juni 2021 die Daten zu den vor Inkrafttreten der Änderung des KVG vom 19. Juni 2020[^566] auf ihrem Gebiet zugelassenen Leistungserbringern zukommen lassen.
+<sup>1</sup> Die Versicherer müssen den Kantonen innert sechs Monaten nach Inkrafttreten der Änderung vom 23. Juni 2021 die Daten zu den vor Inkrafttreten der Änderung des KVG vom 19. Juni 2020[^567] auf ihrem Gebiet zugelassenen Leistungserbringern zukommen lassen.
 
 <sup>2</sup> Die Listen der akutsomatischen Spitäler und der Geburtshäuser müssen innert vier Jahren nach Inkrafttreten der Änderung vom 23. Juni 2021 den Planungskriterien nach dieser Verordnung entsprechen.
 
@@ -3211,15 +3212,15 @@ Für Gesuche um Anerkennung der Gleichwertigkeit von Weiterbildungstiteln in Lab
 
 <sup>7</sup> Bei Podologen und Podologinnen, die beim Inkrafttreten der Änderung vom 23. Juni 2021 einen Abschluss nach Artikel 50*d*Buchstabe b oder nach Absatz 6 besitzen oder innerhalb von zwei Jahren ein Diplom nach Artikel 50*d*Buchstabe b erwerben, wird jede praktische Tätigkeit nach dem Erwerb des Diploms als Podologe oder Podologin vor dem Inkrafttreten der Änderung und während vier Jahren danach für die Beurteilung der Erfüllung des Erfordernisses der zweijährigen praktischen Tätigkeit nach Artikel 50*d*Buchstabe c angerechnet, auch wenn die Tätigkeit die Voraussetzungen nach Artikel 50*d*Buchstabe c nicht erfüllt.
 
-# Übergangsbestimmungen zur Änderung vom 3. November 2021[^567]
+# Übergangsbestimmungen zur Änderung vom 3. November 2021[^568]
 
 <sup>1</sup> Artikel 65 Absatz 1<sup>bis</sup> gilt auch für Gesuche um Aufnahme in die Spezialitätenliste, die beim Inkrafttreten der Änderung vom 3. November 2021 beim BAG hängig sind.
 
-<sup>2</sup> Arzneimittel, die die Voraussetzungen für eine Aufnahme in die Geburtsgebrechen-Spezialitätenliste nach Artikel 3<sup>sexies</sup> IVV[^568] erfüllen und in der Spezialitätenliste aufgeführt sind, werden in Umsetzung von Artikel 65 Absatz 1<sup>bis</sup> im Rahmen der Überprüfung nach Artikel 65*d* in die Geburtsgebrechen-Spezialitätenliste überführt.
+<sup>2</sup> Arzneimittel, die die Voraussetzungen für eine Aufnahme in die Geburtsgebrechen-Spezialitätenliste nach Artikel 3<sup>sexies</sup> IVV[^569] erfüllen und in der Spezialitätenliste aufgeführt sind, werden in Umsetzung von Artikel 65 Absatz 1<sup>bis</sup> im Rahmen der Überprüfung nach Artikel 65*d* in die Geburtsgebrechen-Spezialitätenliste überführt.
 
 <sup>3</sup> Arzneimittel, die in der Geburtsgebrechenmedikamentenliste der Spezialitätenliste aufgeführt sind, werden im Rahmen der Überprüfung nach Artikel 65*d* in die Geburtsgebrechen-Spezialitätenliste nach Artikel 3<sup>sexies</sup> IVV oder die Spezialitätenliste nach Artikel 52 Absatz 1 Buchstabe b KVG überführt.
 
-# Übergangsbestimmungen zur Änderung vom 22. September 2023[^569]
+# Übergangsbestimmungen zur Änderung vom 22. September 2023[^570]
 
 <sup>1</sup> Die Änderung vom 22. September 2023 gilt auch für Verfahren, die beim Inkrafttreten dieser Änderung beim BAG hängig sind.
 
@@ -3229,21 +3230,21 @@ Für Gesuche um Anerkennung der Gleichwertigkeit von Weiterbildungstiteln in Lab
 
 <sup>4</sup> Bei der ersten Überprüfung der Aufnahmebedingungen alle drei Jahre nach dem Inkrafttreten der Änderung vom 22. September 2023 wird die Wirtschaftlichkeit von Biosimilars, die vor dem Inkrafttreten dieser Änderung in die Spezialitätenliste aufgenommen wurden, anhand der Preisabstände der Aufnahme (Art. 65*c*<sup>bis</sup>) beurteilt.
 
-# Übergangsbestimmungen zur Änderung vom 22. November 2023[^570]
+# Übergangsbestimmungen zur Änderung vom 22. November 2023[^571]
 
-<sup>1</sup> Der Kanton informiert den Versicherer innerhalb von zwei Wochen nach Ablauf jedes Quartals über die Übernahme von zusätzlich 3 Prozent einer Forderung, von der er vor dem Inkrafttreten der Änderung vom 18. März 2022[^571] des KVG bereits einen Anteil von 85 Prozent übernommen hatte.
+<sup>1</sup> Der Kanton informiert den Versicherer innerhalb von zwei Wochen nach Ablauf jedes Quartals über die Übernahme von zusätzlich 3 Prozent einer Forderung, von der er vor dem Inkrafttreten der Änderung vom 18. März 2022[^572] des KVG bereits einen Anteil von 85 Prozent übernommen hatte.
 
 <sup>2</sup> Der Versicherer bestätigt die Forderung innerhalb von 30 Tagen nach der Information durch den Kanton oder informiert den Kanton über jede eingegangene Bezahlung seit der Zahlung des Anteils von 85 Prozent durch den Kanton. Hat der Kanton zusätzlich 3 Prozent der Forderung übernommen, so tritt der Versicherer ihm diese Forderung innerhalb von drei Monaten nach der Zahlung durch den Kanton ab, sofern es sich um Prämien, Kostenbeteiligungen, Verzugszinsen oder Betreibungskosten handelt.
 
 <sup>3</sup> Die versicherte Person, deren Kanton zusätzlich 3 Prozent einer gemeldeten Forderung übernommen hat, gilt ab der Zahlung durch den Kanton nicht mehr als säumig.
 
-# Übergangsbestimmung zur Änderung vom 8. Mai 2024[^572]
+# Übergangsbestimmung zur Änderung vom 8. Mai 2024[^573]
 
 Die Kantone erteilen innerhalb von zwei Jahren nach Inkrafttreten der Änderung vom 8. Mai 2024 den Organisationen der Krankenpflege und Hilfe zu Hause, die bei Inkrafttreten dieser Änderung bereits zugelassen sind, einen Leistungsauftrag nach Artikel 36*a* Absatz 3 KVG.
 
-# Übergangsbestimmung zur Änderung vom 7. Juni 2024[^573]
+# Übergangsbestimmung zur Änderung vom 7. Juni 2024[^574]
 
-Bis zum 31. Dezember 2023 angeeignete klinische Erfahrung in psychotherapeutischen-psychiatrischen Einrichtungen, die über eine Anerkennung des SIWF als ambulante oder stationäre Weiterbildungsstätte der Kategorie A, B oder C nach dem Weiterbildungsprogramm «Facharzt für Psychiatrie und Psychotherapie» vom 1. Juli 2009 in der Fassung vom 15. Dezember 2016[^574] verfügten, ist der klinischen Erfahrung nach Artikel 50*c* Buchstabe b Ziffer 1 gleichgestellt.
+Bis zum 31. Dezember 2023 angeeignete klinische Erfahrung in psychotherapeutischen-psychiatrischen Einrichtungen, die über eine Anerkennung des SIWF als ambulante oder stationäre Weiterbildungsstätte der Kategorie A, B oder C nach dem Weiterbildungsprogramm «Facharzt für Psychiatrie und Psychotherapie» vom 1. Juli 2009 in der Fassung vom 15. Dezember 2016[^575] verfügten, ist der klinischen Erfahrung nach Artikel 50*c* Buchstabe b Ziffer 1 gleichgestellt.
 
 Anhang 1
 
@@ -3280,19 +3281,19 @@ Anhang 2
 
 Es werden aufgehoben:
 
-- a. Die Verordnung I vom 22. Dezember 1964[^575] über die Krankenversicherung betreffend das Rechnungswesen und die Kontrolle der vom Bund anerkannten Krankenkassen und Rückversicherungsverbände sowie die Berechnung der Bundesbeiträge;
-- b. die Verordnung II vom 22. Dezember 1964[^576] über die Krankenversicherung betreffend die Kollektivversicherung bei den vom Bund anerkannten Krankenkassen;
-- c. die Verordnung III vom 15. Januar 1965[^577] über die Krankenversicherung betreffend die Leistungen der vom Bund anerkannten Krankenkassen und Rückversicherungsverbände;
-- d. die Verordnung IV vom 15. Januar 1965[^578] über die Krankenversicherung betreffend die Anerkennung kantonaler Befähigungsausweise der Chiropraktoren für die Krankenversicherung;
-- e. die Verordnung V vom 2. Februar 1965[^579] über die Krankenversicherung betreffend die Anerkennung von Krankenkassen und Rückversicherungsverbänden sowie ihre finanzielle Sicherheit;
-- f. die Verordnung VI vom 11. März 1966[^580] über die Krankenversicherung betreffend die Zulassung von medizinischen Hilfspersonen zur Betätigung für die Krankenversicherung;
-- g. die Verordnung VII vom 29. März 1966[^581] über die Krankenversicherung betreffend die Zulassung von Laboratorien zur Betätigung für die Krankenversicherung;
-- h. die Verordnung VIII vom 30. Oktober 1968[^582] über die Krankenversicherung betreffend die Auswahl von Arzneimitteln und Analysen;
-- i die Verordnung vom 22. November 1989[^583] über den Betrieb anderer Versicherungsarten durch anerkannte Krankenkassen.
+- a. Die Verordnung I vom 22. Dezember 1964[^576] über die Krankenversicherung betreffend das Rechnungswesen und die Kontrolle der vom Bund anerkannten Krankenkassen und Rückversicherungsverbände sowie die Berechnung der Bundesbeiträge;
+- b. die Verordnung II vom 22. Dezember 1964[^577] über die Krankenversicherung betreffend die Kollektivversicherung bei den vom Bund anerkannten Krankenkassen;
+- c. die Verordnung III vom 15. Januar 1965[^578] über die Krankenversicherung betreffend die Leistungen der vom Bund anerkannten Krankenkassen und Rückversicherungsverbände;
+- d. die Verordnung IV vom 15. Januar 1965[^579] über die Krankenversicherung betreffend die Anerkennung kantonaler Befähigungsausweise der Chiropraktoren für die Krankenversicherung;
+- e. die Verordnung V vom 2. Februar 1965[^580] über die Krankenversicherung betreffend die Anerkennung von Krankenkassen und Rückversicherungsverbänden sowie ihre finanzielle Sicherheit;
+- f. die Verordnung VI vom 11. März 1966[^581] über die Krankenversicherung betreffend die Zulassung von medizinischen Hilfspersonen zur Betätigung für die Krankenversicherung;
+- g. die Verordnung VII vom 29. März 1966[^582] über die Krankenversicherung betreffend die Zulassung von Laboratorien zur Betätigung für die Krankenversicherung;
+- h. die Verordnung VIII vom 30. Oktober 1968[^583] über die Krankenversicherung betreffend die Auswahl von Arzneimitteln und Analysen;
+- i die Verordnung vom 22. November 1989[^584] über den Betrieb anderer Versicherungsarten durch anerkannte Krankenkassen.
 
 ## 2.‒10.
 
-…[^584]
+…[^585]
 
 [^1]: SR 830.1
 [^2]: SR 832.10
@@ -3430,451 +3431,452 @@ Es werden aufgehoben:
 [^134]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2011 (AS 2009 3525 6847 Ziff. II 2).
 [^135]: Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2011 (AS 2009 3525 6847 Ziff. II 2).
 [^136]: Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2011 (AS 2009 3525 6847 Ziff. II 2).
-[^137]: Fassung gemäss Anhang Ziff. 4 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^138]: Eingefügt durch Ziff. I der V vom 16. Juni 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3687).
-[^139]: Fassung gemäss Ziff. I 1 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
-[^140]: Eingefügt durch Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002 (AS 2002 915).
-[^141]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6723).
-[^142]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 6723).
-[^143]: Fassung gemäss Ziff. I 1 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
-[^144]: Eingefügt durch Ziff. I der V vom 25. Juni 1997, in Kraft seit 1. Jan. 1998 (AS 1997 1639).
-[^145]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3573).
-[^146]: Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^147]: Aufgehoben durch Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 3573).
-[^148]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3573).
-[^149]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
-[^150]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 346).
-[^151]: Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^152]: SR 832.112.1
-[^153]: Fassung gemäss Ziff. II der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 490).
-[^154]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 346).
-[^155]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^156]: Eingefügt durch Ziff. I der V vom 18. Jan. 2012, in Kraft seit 1. Febr. 2012 (AS 2012 459).
-[^157]: Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^158]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3573).
-[^159]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
-[^160]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 346).
+[^137]: Eingefügt durch Ziff. I der V vom 12. Juni 2026, in Kraft seit 1. Aug. 2026 (AS 2026 347).
+[^138]: Fassung gemäss Anhang Ziff. 4 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^139]: Eingefügt durch Ziff. I der V vom 16. Juni 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3687).
+[^140]: Fassung gemäss Ziff. I 1 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
+[^141]: Eingefügt durch Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002 (AS 2002 915).
+[^142]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6723).
+[^143]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2019 (AS 2017 6723).
+[^144]: Fassung gemäss Ziff. I 1 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
+[^145]: Eingefügt durch Ziff. I der V vom 25. Juni 1997, in Kraft seit 1. Jan. 1998 (AS 1997 1639).
+[^146]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3573).
+[^147]: Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^148]: Aufgehoben durch Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 3573).
+[^149]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3573).
+[^150]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
+[^151]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 346).
+[^152]: Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^153]: SR 832.112.1
+[^154]: Fassung gemäss Ziff. II der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 490).
+[^155]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 346).
+[^156]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^157]: Eingefügt durch Ziff. I der V vom 18. Jan. 2012, in Kraft seit 1. Febr. 2012 (AS 2012 459).
+[^158]: Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^159]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3573).
+[^160]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
 [^161]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 346).
-[^162]: Eingefügt durch Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 346).
-[^163]: Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^164]: Aufgehoben durch Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 3573).
-[^165]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^166]: SR 811.11
-[^167]: Fassung gemäss Art. 17 der V vom 27. Juni 2007 über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen, in Kraft seit 1. Sept. 2007 (AS 2007 4055).
-[^168]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^169]: SR 811.11
-[^170]: Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 439).
-[^171]: Fassung gemäss Art. 17 der V vom 27. Juni 2007 über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen, in Kraft seit 1. Sept. 2007 (AS 2007 4055).
-[^172]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^173]: SR 811.11
-[^174]: Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 439).
-[^175]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^176]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^177]: SR 811.11
-[^178]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^179]: Aufgehoben durch Art. 17 der V vom 27. Juni 2007 über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen, mit Wirkung seit 1. Sept. 2007 (AS 2007 4055).
-[^180]: SR 814.501
-[^181]: Fassung gemäss Anhang 11 Ziff. 7 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
-[^182]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^183]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^184]: SR 811.21
-[^185]: Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 439).
-[^186]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^187]: SR 811.21
-[^188]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^189]: SR 811.21
-[^190]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^191]: SR 811.21
-[^192]: Eingefügt durch Ziff. I der V vom 8. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 220).
-[^193]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^194]: Eingefügt durch Ziff. I der V vom 25. Nov. 1996 (AS 1996 3139). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^195]: SR 811.21
-[^196]: Eingefügt durch Ziff. I der V vom 9. Dez. 2016 (AS 2016 4927). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^197]: SR 935.81
-[^198]: Eingefügt durch Ziff. I der V vom 19. März 2021 (AS 2021 188). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Juli 2022 (AS 2021 439). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^199]: SR 935.81
-[^200]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Juli 2024 (AS 2024 265). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^201]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
+[^162]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 346).
+[^163]: Eingefügt durch Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 346).
+[^164]: Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^165]: Aufgehoben durch Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 3573).
+[^166]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^167]: SR 811.11
+[^168]: Fassung gemäss Art. 17 der V vom 27. Juni 2007 über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen, in Kraft seit 1. Sept. 2007 (AS 2007 4055).
+[^169]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^170]: SR 811.11
+[^171]: Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 439).
+[^172]: Fassung gemäss Art. 17 der V vom 27. Juni 2007 über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen, in Kraft seit 1. Sept. 2007 (AS 2007 4055).
+[^173]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^174]: SR 811.11
+[^175]: Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 439).
+[^176]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^177]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^178]: SR 811.11
+[^179]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^180]: Aufgehoben durch Art. 17 der V vom 27. Juni 2007 über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen, mit Wirkung seit 1. Sept. 2007 (AS 2007 4055).
+[^181]: SR 814.501
+[^182]: Fassung gemäss Anhang 11 Ziff. 7 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
+[^183]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^184]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^185]: SR 811.21
+[^186]: Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 439).
+[^187]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^188]: SR 811.21
+[^189]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^190]: SR 811.21
+[^191]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^192]: SR 811.21
+[^193]: Eingefügt durch Ziff. I der V vom 8. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 220).
+[^194]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^195]: Eingefügt durch Ziff. I der V vom 25. Nov. 1996 (AS 1996 3139). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^196]: SR 811.21
+[^197]: Eingefügt durch Ziff. I der V vom 9. Dez. 2016 (AS 2016 4927). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^198]: SR 935.81
+[^199]: Eingefügt durch Ziff. I der V vom 19. März 2021 (AS 2021 188). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Juli 2022 (AS 2021 439). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^200]: SR 935.81
+[^201]: Fassung gemäss Ziff. I der V vom 7. Juni 2024, in Kraft seit 1. Juli 2024 (AS 2024 265). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 [^202]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
 [^203]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
-[^204]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (AS 2021 323). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^205]: Das Dokument kann auf der folgenden Adresse eingesehen werden: www.bag.admin.ch/ref .
-[^206]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^207]: Eingefügt durch Ziff. I der V vom 8. Mai 2024, in Kraft vom 1. Juli 2024 bis zum 30. Juni 2032 (AS 2024 220).
-[^208]: Eingefügt durch Ziff. I der V vom 8. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 220).
-[^209]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^210]: Eingefügt durch Ziff. I der V vom 24. Juni 2009 (AS 2009 3525). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^211]: Eingefügt durch Ziff. I der V vom 4. Juli 2012 (AS 2012 4089). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^212]: Eingefügt durch Ziff. I der V vom 9. Dez. 2016 (AS 2016 4927). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^213]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^214]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (AS 2021 188). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Juli 2022 (AS 2021 439).
-[^215]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (AS 2021 323). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^216]: Aufgehoben durch Ziff. I der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 152).
-[^217]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^218]: Eingefügt durch Art. 37 Ziff. 2 der V vom 14. Febr. 2007 über genetische Untersuchungen beim Menschen, in Kraft seit 1. April 2007 (AS 2007 651).
-[^219]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^204]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
+[^205]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (AS 2021 323). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^206]: Das Dokument kann auf der folgenden Adresse eingesehen werden: www.bag.admin.ch/ref .
+[^207]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^208]: Eingefügt durch Ziff. I der V vom 8. Mai 2024, in Kraft vom 1. Juli 2024 bis zum 30. Juni 2032 (AS 2024 220).
+[^209]: Eingefügt durch Ziff. I der V vom 8. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 220).
+[^210]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^211]: Eingefügt durch Ziff. I der V vom 24. Juni 2009 (AS 2009 3525). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^212]: Eingefügt durch Ziff. I der V vom 4. Juli 2012 (AS 2012 4089). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^213]: Eingefügt durch Ziff. I der V vom 9. Dez. 2016 (AS 2016 4927). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^214]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^215]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (AS 2021 188). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Juli 2022 (AS 2021 439).
+[^216]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (AS 2021 323). Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^217]: Aufgehoben durch Ziff. I der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 152).
+[^218]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^219]: Eingefügt durch Art. 37 Ziff. 2 der V vom 14. Febr. 2007 über genetische Untersuchungen beim Menschen, in Kraft seit 1. April 2007 (AS 2007 651).
 [^220]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^221]: Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4523).
-[^222]: Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3249).
-[^223]: Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4927).
-[^224]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^225]: Eingefügt durch Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3249).
-[^226]: Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4927). Siehe auch die UeB am Schluss dieses Textes.
-[^227]: SR 172.041.1
-[^228]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^229]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5097).
-[^230]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^221]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^222]: Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4523).
+[^223]: Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3249).
+[^224]: Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4927).
+[^225]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^226]: Eingefügt durch Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3249).
+[^227]: Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4927). Siehe auch die UeB am Schluss dieses Textes.
+[^228]: SR 172.041.1
+[^229]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^230]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5097).
 [^231]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^232]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5097).
-[^233]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^232]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^233]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5097).
 [^234]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
 [^235]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
 [^236]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^237]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^237]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
 [^238]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
-[^239]: Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 1. Jan. 2013 (AS 2012 4089).
-[^240]: SR 832.105
-[^241]: Ausdruck gemäss Anhang Ziff. II 36 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^242]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 697).
-[^243]: Eingefügt durch Ziff. I der V vom 8. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 220).
-[^244]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
-[^245]: Eingefügt durch Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2272). Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 1. Jan. 2013 (AS 2012 4089). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
-[^246]: SR 431.011
-[^247]: Fassung gemäss Anhang 3 Ziff. 17 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
-[^248]: SR 235.1
-[^249]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 119 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^250]: Fassung gemäss Anhang 2 Ziff. II 119 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^251]: Eingefügt durch Ziff. I der V vom 4. Juli 2012 (AS 2012 4089). Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 838).
-[^252]: Eingefügt durch Ziff. I der V vom 4. Juli 2012, in Kraft seit 1. Jan. 2013 (AS 2012 4089).
-[^253]: SR 235.11
-[^254]: Fassung gemäss Anhang 2 Ziff. II 119 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^255]: Ursprünglich vor Art. 59a. Fassung gemäss Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2272).
-[^256]: Ursprünglich vor Art. 59a. Eingefügt durch Ziff. I der V vom 17. Sept. 1997 (AS 1997 2272). Fassung gemäss Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
-[^257]: Eingefügt durch Ziff. I 8 der V vom 18. Aug. 2004 (AS 2004 4037). Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1255).
-[^258]: Eingefügt durch Ziff. I der V vom 27. Juni 2007 (AS 2007 3573). Fassung gemäss Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
-[^259]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
+[^239]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 439).
+[^240]: Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 1. Jan. 2013 (AS 2012 4089).
+[^241]: SR 832.105
+[^242]: Ausdruck gemäss Anhang Ziff. II 36 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^243]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 697).
+[^244]: Eingefügt durch Ziff. I der V vom 8. Mai 2024, in Kraft seit 1. Juli 2024 (AS 2024 220).
+[^245]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
+[^246]: Eingefügt durch Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2272). Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 1. Jan. 2013 (AS 2012 4089). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
+[^247]: SR 431.011
+[^248]: Fassung gemäss Anhang 3 Ziff. 17 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^249]: SR 235.1
+[^250]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 119 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^251]: Fassung gemäss Anhang 2 Ziff. II 119 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^252]: Eingefügt durch Ziff. I der V vom 4. Juli 2012 (AS 2012 4089). Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 838).
+[^253]: Eingefügt durch Ziff. I der V vom 4. Juli 2012, in Kraft seit 1. Jan. 2013 (AS 2012 4089).
+[^254]: SR 235.11
+[^255]: Fassung gemäss Anhang 2 Ziff. II 119 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^256]: Ursprünglich vor Art. 59a. Fassung gemäss Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2272).
+[^257]: Ursprünglich vor Art. 59a. Eingefügt durch Ziff. I der V vom 17. Sept. 1997 (AS 1997 2272). Fassung gemäss Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
+[^258]: Eingefügt durch Ziff. I 8 der V vom 18. Aug. 2004 (AS 2004 4037). Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1255).
+[^259]: Eingefügt durch Ziff. I der V vom 27. Juni 2007 (AS 2007 3573). Fassung gemäss Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
 [^260]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
 [^261]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
-[^262]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008 (AS 2008 5097). Fassung gemäss Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
-[^263]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
-[^264]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5097). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-[^265]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
-[^266]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
+[^262]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
+[^263]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008 (AS 2008 5097). Fassung gemäss Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
+[^264]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
+[^265]: Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5097). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+[^266]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
 [^267]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
 [^268]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
 [^269]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
-[^270]: Ursprünglich 1. Abschn.
-[^271]: Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Juli 2002 (AS 2002 2129).
-[^272]: Fassung gemäss Ziff. I der V vom 23. Febr. 2000, in Kraft seit 1. April 2000 (AS 2000 889).
-[^273]: Aufgehoben durch Ziff. I der V vom 4. Juni 2021, mit Wirkung seit 1. Okt. 2021 (AS 2021 346).
-[^274]: Ursprünglich 2. Abschn.
-[^275]: Ursprünglich 3. Abschn.
-[^276]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1255).
-[^277]: Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
-[^278]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^279]: Ausdruck gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^280]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^270]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
+[^271]: Ursprünglich 1. Abschn.
+[^272]: Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Juli 2002 (AS 2002 2129).
+[^273]: Fassung gemäss Ziff. I der V vom 23. Febr. 2000, in Kraft seit 1. April 2000 (AS 2000 889).
+[^274]: Aufgehoben durch Ziff. I der V vom 4. Juni 2021, mit Wirkung seit 1. Okt. 2021 (AS 2021 346).
+[^275]: Ursprünglich 2. Abschn.
+[^276]: Ursprünglich 3. Abschn.
+[^277]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1255).
+[^278]: Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
+[^279]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^280]: Ausdruck gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^281]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
 [^282]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^283]: Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
-[^284]: Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
-[^285]: SR 831.201
-[^286]: Eingefügt durch Anhang Ziff. 4 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^287]: SR 812.212.5
-[^288]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
+[^283]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^284]: Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
+[^285]: Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
+[^286]: SR 831.201
+[^287]: Eingefügt durch Anhang Ziff. 4 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^288]: SR 812.212.5
 [^289]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
-[^290]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
-[^291]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^292]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^290]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
+[^291]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
+[^292]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
 [^293]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
 [^294]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^295]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
-[^296]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^297]: Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
-[^298]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^299]: Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
-[^300]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^301]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^295]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^296]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
+[^297]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^298]: Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
+[^299]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^300]: Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
+[^301]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 [^302]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^303]: Eingefügt durch Ziff. I der V vom 1. Juli 2009 (AS 2009 4245). Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
-[^304]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^305]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^303]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^304]: Eingefügt durch Ziff. I der V vom 1. Juli 2009 (AS 2009 4245). Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
+[^305]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
 [^306]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^307]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^308]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023 AS 2023 570). Fassung gemäss Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 794).
-[^309]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^307]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^308]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^309]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023 AS 2023 570). Fassung gemäss Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 794).
 [^310]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^311]: Eingefügt durch Ziff. I der V vom 1. Juli 2009 (AS 2009 4245 Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
-[^312]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^311]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^312]: Eingefügt durch Ziff. I der V vom 1. Juli 2009 (AS 2009 4245 Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
 [^313]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^314]: Eingefügt durch Ziff. I der V vom 8. Mai 2013 (AS 2013 1353). Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255). Siehe auch die UeB Änd. 8.5.2013 am Schluss des Textes.
-[^315]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^316]: Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
-[^317]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
-[^318]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
-[^319]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
-[^320]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
-[^321]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^322]: Eingefügt durch Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Juli 2024 (AS 2023 794).
-[^323]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
-[^324]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^325]: Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
-[^326]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^327]: Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
-[^328]: Eingefügt durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2129). Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
-[^329]: Eingefügt durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2129). Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
-[^330]: Eingefügt durch Ziff. I der V vom 8. Mai 2013 (AS 2013 1353). Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
+[^314]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^315]: Eingefügt durch Ziff. I der V vom 8. Mai 2013 (AS 2013 1353). Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255). Siehe auch die UeB Änd. 8.5.2013 am Schluss des Textes.
+[^316]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^317]: Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
+[^318]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
+[^319]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
+[^320]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
+[^321]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
+[^322]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^323]: Eingefügt durch Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Juli 2024 (AS 2023 794).
+[^324]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
+[^325]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^326]: Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
+[^327]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^328]: Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
+[^329]: Eingefügt durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2129). Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
+[^330]: Eingefügt durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2129). Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
 [^331]: Eingefügt durch Ziff. I der V vom 8. Mai 2013 (AS 2013 1353). Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
-[^332]: Aufgehoben durch Ziff. I der V vom 22. Sept. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 570).
-[^333]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^334]: Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Juli 2002 (AS 2002 2129).
-[^335]: Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
-[^336]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^337]: Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
-[^338]: Eingefügt durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2129). Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^339]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^340]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
-[^341]: Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
-[^342]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
-[^343]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
-[^344]: Ursprünglich Art. 71. Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1353).
-[^345]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^346]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^347]: SR 172.041.1
-[^348]: Eingefügt durch Ziff. I der V vom 29. April 2015 (AS 2015 1255). Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^349]: Eingefügt durch Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
-[^350]: Eingefügt durch Ziff. I der V vom 2. Febr. 2011 (AS 2011 653). Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^332]: Eingefügt durch Ziff. I der V vom 8. Mai 2013 (AS 2013 1353). Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
+[^333]: Aufgehoben durch Ziff. I der V vom 22. Sept. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 570).
+[^334]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^335]: Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Juli 2002 (AS 2002 2129).
+[^336]: Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
+[^337]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^338]: Fassung gemäss Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
+[^339]: Eingefügt durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2129). Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^340]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^341]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
+[^342]: Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
+[^343]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
+[^344]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
+[^345]: Ursprünglich Art. 71. Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1353).
+[^346]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^347]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^348]: SR 172.041.1
+[^349]: Eingefügt durch Ziff. I der V vom 29. April 2015 (AS 2015 1255). Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^350]: Eingefügt durch Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
 [^351]: Eingefügt durch Ziff. I der V vom 2. Febr. 2011 (AS 2011 653). Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^352]: Eingefügt durch Ziff. I der V vom 1. Febr. 2017 (AS 2017 623). Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^353]: Eingefügt durch Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
-[^354]: Aufgehoben durch Ziff. I der V vom 22. Sept. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^355]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^356]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^352]: Eingefügt durch Ziff. I der V vom 2. Febr. 2011 (AS 2011 653). Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^353]: Eingefügt durch Ziff. I der V vom 1. Febr. 2017 (AS 2017 623). Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^354]: Eingefügt durch Ziff. I der V vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 623).
+[^355]: Aufgehoben durch Ziff. I der V vom 22. Sept. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^356]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 [^357]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^358]: Eingefügt durch Ziff. III der V vom 12. Mai 2021 (AS 2021 274). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022, verlängert bis zum 31. Jan. 2024 (AS 2021 892; 2023 791 Ziff. II 2).
-[^359]: Eingefügt durch Ziff. III der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
-[^360]: Ursprünglich 4. Abschn.
-[^361]: Fassung gemäss Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2272).
-[^362]: Aufgehoben durch Ziff. I der V vom 22. Sept. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 570).
-[^363]: Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
-[^364]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
-[^365]: Eingefügt durch Anhang Ziff. 2 der V vom 10. April 2019 über die Integrität und Transparenz im Heilmittelbereich, in Kraft seit 1. Jan. 2020 (AS 2019 1395).
+[^358]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^359]: Eingefügt durch Ziff. III der V vom 12. Mai 2021 (AS 2021 274). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022, verlängert bis zum 31. Jan. 2024 (AS 2021 892; 2023 791 Ziff. II 2).
+[^360]: Eingefügt durch Ziff. III der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
+[^361]: Ursprünglich 4. Abschn.
+[^362]: Fassung gemäss Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2272).
+[^363]: Aufgehoben durch Ziff. I der V vom 22. Sept. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 570).
+[^364]: Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
+[^365]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
 [^366]: Eingefügt durch Anhang Ziff. 2 der V vom 10. April 2019 über die Integrität und Transparenz im Heilmittelbereich, in Kraft seit 1. Jan. 2020 (AS 2019 1395).
 [^367]: Eingefügt durch Anhang Ziff. 2 der V vom 10. April 2019 über die Integrität und Transparenz im Heilmittelbereich, in Kraft seit 1. Jan. 2020 (AS 2019 1395).
-[^368]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
-[^369]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
-[^370]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
-[^371]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
+[^368]: Eingefügt durch Anhang Ziff. 2 der V vom 10. April 2019 über die Integrität und Transparenz im Heilmittelbereich, in Kraft seit 1. Jan. 2020 (AS 2019 1395).
+[^369]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
+[^370]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
+[^371]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025 (Kosten- und Qualitätsziele), in Kraft seit 1. Jan. 2026 (AS 2025 834).
 [^372]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
 [^373]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
 [^374]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
 [^375]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
 [^376]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
-[^377]: Fassung gemäss Anhang 3 Ziff. 17 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
-[^378]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
+[^377]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
+[^378]: Fassung gemäss Anhang 3 Ziff. 17 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
 [^379]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
 [^380]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
 [^381]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
-[^382]: Eingefügt durch Art. 8 Ziff. 2 der V vom 28. Aug. 2024 über die Finanzhilfen für das elektronische Patientendossier, in Kraft seit 1. Okt. 2024 (AS 2024 461).
-[^383]: SR 816.11
-[^384]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
-[^385]: Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
-[^386]: Eingefügt durch Ziff. I der V vom 22. Juni 2011 (AS 2011 3449). Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
-[^387]: Aufgehoben durch Ziff. I der V vom 22. Juni 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 3449).
-[^388]: Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
-[^389]: Eingefügt durch Ziff. I der V vom 3. Dez. 2010 (AS 2010 6155). Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
-[^390]: Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
-[^391]: Eingefügt durch Ziff. I der V vom 6. Juni 2003 (AS 2003 3249). Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
-[^392]: Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
-[^393]: Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
-[^394]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3573).
-[^395]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
-[^396]: SR 830.11
-[^397]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Aufgehoben durch Ziff. I der V vom 24. Juni 2009, mit Wirkung seit 1. Aug. 2009 (AS 2009 3525).
-[^398]: Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
-[^399]: Fassung gemäss Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
-[^400]: Eingefügt durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
+[^382]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 152).
+[^383]: Eingefügt durch Art. 8 Ziff. 2 der V vom 28. Aug. 2024 über die Finanzhilfen für das elektronische Patientendossier, in Kraft seit 1. Okt. 2024 (AS 2024 461).
+[^384]: SR 816.11
+[^385]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 814).
+[^386]: Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
+[^387]: Eingefügt durch Ziff. I der V vom 22. Juni 2011 (AS 2011 3449). Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
+[^388]: Aufgehoben durch Ziff. I der V vom 22. Juni 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 3449).
+[^389]: Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
+[^390]: Eingefügt durch Ziff. I der V vom 3. Dez. 2010 (AS 2010 6155). Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
+[^391]: Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
+[^392]: Eingefügt durch Ziff. I der V vom 6. Juni 2003 (AS 2003 3249). Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
+[^393]: Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
+[^394]: Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
+[^395]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3573).
+[^396]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
+[^397]: SR 830.11
+[^398]: Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Aufgehoben durch Ziff. I der V vom 24. Juni 2009, mit Wirkung seit 1. Aug. 2009 (AS 2009 3525).
+[^399]: Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
+[^400]: Fassung gemäss Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
 [^401]: Eingefügt durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
-[^402]: Fassung gemäss Ziff. I 1 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
-[^403]: Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3139).
-[^404]: Aufgehoben durch Ziff. I der V vom 11. Dez. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2001 138).
-[^405]: SR 832.20
-[^406]: Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
-[^407]: Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
+[^402]: Eingefügt durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
+[^403]: Fassung gemäss Ziff. I 1 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
+[^404]: Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3139).
+[^405]: Aufgehoben durch Ziff. I der V vom 11. Dez. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2001 138).
+[^406]: SR 832.20
+[^407]: Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
 [^408]: Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
-[^409]: Eingefügt durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
-[^410]: Fassung gemäss Art. 26 Ziff. 1 der V vom 12. Sept. 2025 über die Beiträge der Kantone und des Bundes zur Prämienverbilligung in der Krankenversicherung, in Kraft seit 1. Jan. 2026 (AS 2025 581).
-[^411]: Eingefügt durch Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002 (AS 2002 915).
-[^412]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. April 2012 (AS 2012 955).
-[^413]: Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
-[^414]: Eingefügt durch Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3535). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^415]: SR 142.31
+[^409]: Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
+[^410]: Eingefügt durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
+[^411]: Fassung gemäss Art. 26 Ziff. 1 der V vom 12. Sept. 2025 über die Beiträge der Kantone und des Bundes zur Prämienverbilligung in der Krankenversicherung, in Kraft seit 1. Jan. 2026 (AS 2025 581).
+[^412]: Eingefügt durch Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002 (AS 2002 915).
+[^413]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. April 2012 (AS 2012 955).
+[^414]: Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
+[^415]: Eingefügt durch Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3535). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 [^416]: SR 142.31
-[^417]: Berichtigung vom 29. Nov. 2016 (AS 2016 4195).
-[^418]: SR 142.20
-[^419]: Fassung gemäss Ziff. I der V vom 26. Mai 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3437).
-[^420]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 697).
-[^421]: Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3249).
-[^422]: Eingefügt durch Ziff. I der V vom 23. Febr. 2000 (AS 2000 889). Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
-[^423]: Aufgehoben durch Ziff. I der V vom 26. April 2006, mit Wirkung seit 10. Mai 2006 (AS 2006 1717).
-[^424]: Eingefügt durch Ziff. I der V vom 6. Juni 2003 (AS 2003 3249). Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4245).
-[^425]: Aufgehoben durch Ziff. I der V vom 23. Febr. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 889).
-[^426]: Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3249).
+[^417]: SR 142.31
+[^418]: Berichtigung vom 29. Nov. 2016 (AS 2016 4195).
+[^419]: SR 142.20
+[^420]: Fassung gemäss Ziff. I der V vom 26. Mai 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3437).
+[^421]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 697).
+[^422]: Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3249).
+[^423]: Eingefügt durch Ziff. I der V vom 23. Febr. 2000 (AS 2000 889). Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
+[^424]: Aufgehoben durch Ziff. I der V vom 26. April 2006, mit Wirkung seit 10. Mai 2006 (AS 2006 1717).
+[^425]: Eingefügt durch Ziff. I der V vom 6. Juni 2003 (AS 2003 3249). Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4245).
+[^426]: Aufgehoben durch Ziff. I der V vom 23. Febr. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 889).
 [^427]: Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3249).
-[^428]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6723).
-[^429]: Fassung gemäss Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2272).
-[^430]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 697).
-[^431]: Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3249).
-[^432]: Eingefügt durch Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3249).
-[^433]: Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2002 915). Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. April 2012 (AS 2012 955).
-[^434]: Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3249).
+[^428]: Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3249).
+[^429]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6723).
+[^430]: Fassung gemäss Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2272).
+[^431]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 697).
+[^432]: Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3249).
+[^433]: Eingefügt durch Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3249).
+[^434]: Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2002 915). Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. April 2012 (AS 2012 955).
 [^435]: Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3249).
-[^436]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5075).
-[^437]: Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2002 915). Fassung gemäss Ziff. I 1 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
-[^438]: Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2002 915). Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. April 2012 (AS 2012 955).
-[^439]: Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6161).
-[^440]: Eingefügt durch Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Jan. 2022 (AS 2021 323).
-[^441]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. März 2014 (AS 2013 4523). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^442]: Ursprünglich: Art. 105.
-[^443]: Eingefügt durch Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5639).
-[^444]: Eingefügt durch Ziff. I der V vom 11. Dez. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 138).
-[^445]: Fassung gemäss Ziff. I der V vom 11. Dez. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 138).
-[^446]: Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. März 2014 (AS 2013 4523).
-[^447]: Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3573).
-[^448]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
-[^449]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 751).
-[^450]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
+[^436]: Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3249).
+[^437]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5075).
+[^438]: Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2002 915). Fassung gemäss Ziff. I 1 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
+[^439]: Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2002 915). Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. April 2012 (AS 2012 955).
+[^440]: Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6161).
+[^441]: Eingefügt durch Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Jan. 2022 (AS 2021 323).
+[^442]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. März 2014 (AS 2013 4523). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^443]: Ursprünglich: Art. 105.
+[^444]: Eingefügt durch Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5639).
+[^445]: Eingefügt durch Ziff. I der V vom 11. Dez. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 138).
+[^446]: Fassung gemäss Ziff. I der V vom 11. Dez. 2000, in Kraft seit 1. Jan. 2001 (AS 2001 138).
+[^447]: Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. März 2014 (AS 2013 4523).
+[^448]: Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3573).
+[^449]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
+[^450]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 751).
 [^451]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
 [^452]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
-[^453]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6723).
-[^454]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6723).
-[^455]: Eingefügt durch Ziff. I der V vom 22. Juni 2011 (AS 2011 3527). Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
-[^456]: SR 220
-[^457]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024, Abs. 3–5 in Kraft seit 1. Juli 2025 (AS 2023 751).
-[^458]: Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
-[^459]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
+[^453]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
+[^454]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6723).
+[^455]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6723).
+[^456]: Eingefügt durch Ziff. I der V vom 22. Juni 2011 (AS 2011 3527). Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
+[^457]: SR 220
+[^458]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024, Abs. 3–5 in Kraft seit 1. Juli 2025 (AS 2023 751).
+[^459]: Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
 [^460]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
-[^461]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
-[^462]: Eingefügt durch Ziff. I der V vom 22. Juni 2011 (AS 2011 3527). Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 751).
-[^463]: Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
-[^464]: Eingefügt durch Ziff. I der V vom 22. Juni 2011 (AS 2011 3527). Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
-[^465]: SR 221.229.1
-[^466]: SR 832.12
-[^467]: Eingefügt durch Ziff. I der V vom 22. Juni 2011 (AS 2011 3527). Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
-[^468]: SR 221.229.1
-[^469]: Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
-[^470]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 751).
-[^471]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
-[^472]: Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
-[^473]: Fassung gemäss Ziff. I 1 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
+[^461]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
+[^462]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
+[^463]: Eingefügt durch Ziff. I der V vom 22. Juni 2011 (AS 2011 3527). Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 751).
+[^464]: Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
+[^465]: Eingefügt durch Ziff. I der V vom 22. Juni 2011 (AS 2011 3527). Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
+[^466]: SR 221.229.1
+[^467]: SR 832.12
+[^468]: Eingefügt durch Ziff. I der V vom 22. Juni 2011 (AS 2011 3527). Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
+[^469]: SR 221.229.1
+[^470]: Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
+[^471]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 751).
+[^472]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
+[^473]: Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
 [^474]: Fassung gemäss Ziff. I 1 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
-[^475]: Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002 (AS 2002 915).
-[^476]: Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
-[^477]: Fassung gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1633).
-[^478]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. April 2012 (AS 2012 955).
+[^475]: Fassung gemäss Ziff. I 1 der V vom 26. Okt. 2022 über die Änderung von Verordnungen im Bereich der Krankenversicherung zur Umsetzung des Abkommens zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland, in Kraft seit 1. Jan. 2023 (AS 2022 658).
+[^476]: Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002 (AS 2002 915).
+[^477]: Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
+[^478]: Fassung gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1633).
 [^479]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. April 2012 (AS 2012 955).
-[^480]: Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
-[^481]: SR 832.121
-[^482]: Fassung gemäss Ziff. II der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
-[^483]: SR 832.12
-[^484]: Eingefügt durch Ziff. II der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
-[^485]: Fassung gemäss Ziff. II der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
-[^486]: SR 831.30
-[^487]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 751).
-[^488]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 751).
-[^489]: Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
-[^490]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3908). Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3573).
-[^491]: Fassung gemäss Art. 45 Ziff. I der V vom 24. Nov. 2004 zum Erwerbsersatzgesetz, in Kraft seit 1. Juli 2005 (AS 2005 1251).
-[^492]: SR 832.20
-[^493]: SR 834.1
-[^494]: SR 832.202
-[^495]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
-[^496]: SR 832.20
-[^497]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
+[^480]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. April 2012 (AS 2012 955).
+[^481]: Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
+[^482]: SR 832.121
+[^483]: Fassung gemäss Ziff. II der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
+[^484]: SR 832.12
+[^485]: Eingefügt durch Ziff. II der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
+[^486]: Fassung gemäss Ziff. II der V vom 5. Juni 2026, in Kraft seit 1. Juli 2026 (AS 2026 321).
+[^487]: SR 831.30
+[^488]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 751).
+[^489]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 751).
+[^490]: Aufgehoben durch Anhang Ziff. 3 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5165).
+[^491]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3908). Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3573).
+[^492]: Fassung gemäss Art. 45 Ziff. I der V vom 24. Nov. 2004 zum Erwerbsersatzgesetz, in Kraft seit 1. Juli 2005 (AS 2005 1251).
+[^493]: SR 832.20
+[^494]: SR 834.1
+[^495]: SR 832.202
+[^496]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
+[^497]: SR 832.20
 [^498]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
-[^499]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3908).
-[^500]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
+[^499]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
+[^500]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3908).
 [^501]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
-[^502]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3908).
-[^503]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
+[^502]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
+[^503]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3908).
 [^504]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
-[^505]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3908).
-[^506]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2911).
-[^507]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
-[^508]: SR 172.041.0
-[^509]: Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^510]: SR 221.229.1
-[^511]: Eingefügt durch Ziff. I der V vom 25. Nov. 1996 (AS 1996 3139). Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
-[^512]: Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3139).
-[^513]: Aufgehoben durch Ziff. I der V vom 25. Juni 1997, mit Wirkung seit 1. Jan. 1998 (AS 1997 1639).
-[^514]: Fassung gemäss Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3139).
-[^515]: SR 810.122.1; in Kraft seit 1. April 2007.
-[^516]: Eingefügt durch Art. 37 Ziff. 2 der V vom 14. Febr. 2007 über genetische Untersuchungen beim Menschen, in Kraft seit 1. April 2007 (AS 2007 651).
-[^517]: Aufgehoben durch Ziff. I der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 152).
-[^518]: Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477). Fassung vom 15. Nov. 2017 gültig vom 1. Jan. bis zum 31. Dez. 2018 (AS 2017 6723).
-[^519]: AS 1997 2272. Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^520]: AS 2000 889. Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^521]: AS 2000 2835. Gegenstandslos durch die Änd. vom 22. Sept. 2023 (AS 2023 570).
-[^522]: AS 2002 1633. Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^523]: AS 2002 2129
-[^524]: AS 2003 3249. Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^525]: AS 2004 3437
-[^526]: AS 2004 5075
-[^527]: AS 2005 5639. Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^528]: AS 2006 1717
-[^529]: AS 2001 138
-[^530]: Aufgehoben durch Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Aug. 2007 (AS 2007 3573).
-[^531]: Aufgehoben durch Ziff. I der V vom 22. Juni 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 3449).
-[^532]: AS 2007 3573
-[^533]: AS 2006 1717
-[^534]: AS 2007 3989
-[^535]: AS 2008 5097
-[^536]: Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5037).
+[^505]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
+[^506]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3908).
+[^507]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2911).
+[^508]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3908).
+[^509]: SR 172.041.0
+[^510]: Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^511]: SR 221.229.1
+[^512]: Eingefügt durch Ziff. I der V vom 25. Nov. 1996 (AS 1996 3139). Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Juli 2025 (AS 2023 751).
+[^513]: Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3139).
+[^514]: Aufgehoben durch Ziff. I der V vom 25. Juni 1997, mit Wirkung seit 1. Jan. 1998 (AS 1997 1639).
+[^515]: Fassung gemäss Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3139).
+[^516]: SR 810.122.1; in Kraft seit 1. April 2007.
+[^517]: Eingefügt durch Art. 37 Ziff. 2 der V vom 14. Febr. 2007 über genetische Untersuchungen beim Menschen, in Kraft seit 1. April 2007 (AS 2007 651).
+[^518]: Aufgehoben durch Ziff. I der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 152).
+[^519]: Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477). Fassung vom 15. Nov. 2017 gültig vom 1. Jan. bis zum 31. Dez. 2018 (AS 2017 6723).
+[^520]: AS 1997 2272. Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^521]: AS 2000 889. Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^522]: AS 2000 2835. Gegenstandslos durch die Änd. vom 22. Sept. 2023 (AS 2023 570).
+[^523]: AS 2002 1633. Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^524]: AS 2002 2129
+[^525]: AS 2003 3249. Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^526]: AS 2004 3437
+[^527]: AS 2004 5075
+[^528]: AS 2005 5639. Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^529]: AS 2006 1717
+[^530]: AS 2001 138
+[^531]: Aufgehoben durch Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Aug. 2007 (AS 2007 3573).
+[^532]: Aufgehoben durch Ziff. I der V vom 22. Juni 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 3449).
+[^533]: AS 2007 3573
+[^534]: AS 2006 1717
+[^535]: AS 2007 3989
+[^536]: AS 2008 5097
 [^537]: Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5037).
-[^538]: AS 2008 5105
-[^539]: SR 832.104
-[^540]: Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5037).
-[^541]: AS 2009 1825
-[^542]: SR 0.142.112.681.1
-[^543]: AS 2009 3525
-[^544]: AS 2009 4245
-[^545]: Fassung gemäss Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4759).
-[^546]: AS 2010 6155
-[^547]: AS 2011 3449
-[^548]: AS 2011 3535
-[^549]: AS 2012 955
-[^550]: AS …
-[^551]: SR 0.632.31
-[^552]: AS 2012 4089
-[^553]: Fassung gemäss Ziff. II der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4391, 2015 1177).
-[^554]: AS 2013 1353
-[^555]: AS 2013 4523
-[^556]: AS 2010 6161
-[^557]: AS 2015 1255
-[^558]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Mai 2016 (AS 2016 1175).
-[^559]: AS 2016 4927
-[^560]: AS 2017 623
-[^561]: AS 2017 2705
-[^562]: SR 811.11
-[^563]: AS 2021 188. Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 439).
-[^564]: AS 2021 323. Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 439).
-[^565]: AS 2021 439
-[^566]: AS 2021 413
-[^567]: AS 2021 706
-[^568]: SR 831.201
-[^569]: AS 2023 570
-[^570]: AS 2023 751
-[^571]: AS 2022 701
-[^572]: AS 2024 220
-[^573]: AS 2024 265
-[^574]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
-[^575]: [AS 1964 1289; 1974 978; 1986 685; 1990 1675; 1991 609, 2547; 1992 1738 Art. 18]
-[^576]: [AS 1965 31; 1984 1481; 1990 1674; 1991 606, 2546]
-[^577]: [AS 1965 41; 1968 43 Ziff. V, 1068; 1969 1126 Ziff. II; 1974 978 Ziff. II; 1983 38 Art. 142; 1984 1485; 1986 85]
-[^578]: [AS 1965 55]
-[^579]: [AS 1965 90; 1969 77 Ziff. II Bst. B Ziff. 3, 1220; 1970 1644; 1984 1479; 1986 80 1706; 1990 21 2039; 1991 370 Anhang Ziff. 18]
-[^580]: [AS 1966 499; 1971 1185]
-[^581]: [AS 1966 570]
-[^582]: [AS 1968 1318; 1982 2178; 1984 1486; 1986 89; 1988 1563]
-[^583]: [AS 1989 2430]
-[^584]: Die Änderungen können unter AS 1995 3867 konsultiert werden.
+[^538]: Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5037).
+[^539]: AS 2008 5105
+[^540]: SR 832.104
+[^541]: Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5037).
+[^542]: AS 2009 1825
+[^543]: SR 0.142.112.681.1
+[^544]: AS 2009 3525
+[^545]: AS 2009 4245
+[^546]: Fassung gemäss Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4759).
+[^547]: AS 2010 6155
+[^548]: AS 2011 3449
+[^549]: AS 2011 3535
+[^550]: AS 2012 955
+[^551]: AS …
+[^552]: SR 0.632.31
+[^553]: AS 2012 4089
+[^554]: Fassung gemäss Ziff. II der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4391, 2015 1177).
+[^555]: AS 2013 1353
+[^556]: AS 2013 4523
+[^557]: AS 2010 6161
+[^558]: AS 2015 1255
+[^559]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Mai 2016 (AS 2016 1175).
+[^560]: AS 2016 4927
+[^561]: AS 2017 623
+[^562]: AS 2017 2705
+[^563]: SR 811.11
+[^564]: AS 2021 188. Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 439).
+[^565]: AS 2021 323. Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 439).
+[^566]: AS 2021 439
+[^567]: AS 2021 413
+[^568]: AS 2021 706
+[^569]: SR 831.201
+[^570]: AS 2023 570
+[^571]: AS 2023 751
+[^572]: AS 2022 701
+[^573]: AS 2024 220
+[^574]: AS 2024 265
+[^575]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
+[^576]: [AS 1964 1289; 1974 978; 1986 685; 1990 1675; 1991 609, 2547; 1992 1738 Art. 18]
+[^577]: [AS 1965 31; 1984 1481; 1990 1674; 1991 606, 2546]
+[^578]: [AS 1965 41; 1968 43 Ziff. V, 1068; 1969 1126 Ziff. II; 1974 978 Ziff. II; 1983 38 Art. 142; 1984 1485; 1986 85]
+[^579]: [AS 1965 55]
+[^580]: [AS 1965 90; 1969 77 Ziff. II Bst. B Ziff. 3, 1220; 1970 1644; 1984 1479; 1986 80 1706; 1990 21 2039; 1991 370 Anhang Ziff. 18]
+[^581]: [AS 1966 499; 1971 1185]
+[^582]: [AS 1966 570]
+[^583]: [AS 1968 1318; 1982 2178; 1984 1486; 1986 89; 1988 1563]
+[^584]: [AS 1989 2430]
+[^585]: Die Änderungen können unter AS 1995 3867 konsultiert werden.
