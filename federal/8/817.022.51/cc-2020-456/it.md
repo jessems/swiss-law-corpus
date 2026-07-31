@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Ordinanza del DFI del 27 maggio 2020 concernente le derrate alimentari geneticamente modificate (ODerrGM)"
 short: "ODerrGM"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-456-20260101-it-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20260801/it/xml/fedlex-data-admin-ch-eli-cc-2020-456-20260801-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente le derrate alimentari geneticamente modificate
 
 (ODerrGM)
 
-del 27 maggio 2020 (Stato 1° gennaio 2026)
+del 27 maggio 2020 (Stato 1° agosto 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -166,7 +166,9 @@ L’ordinanza del 23 novembre 2005[^9] concernente le derrate alimentari genetic
 
 ###### Art. 14a[^11]
 
-###### Art. 14b[^12]
+###### Art. 14b[^12] Disposizione transitoria della modifica del 2 giugno 2025
+
+Le derrate alimentari non conformi alla modifica dell’8 dicembre 2023 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 gennaio 2025 e possono essere consegnate ai consumatori fino a esaurimento delle scorte.
 
 ###### Art. 14c[^13] Disposizione transitoria della modifica del 20 novembre 2025
 
@@ -289,8 +291,11 @@ Allegato 2
 | Mais Bt11 x MIR162 x 1507 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × MON‑ØØØ21-9 | nessuna |
 | Mais Bt11 x MIR162 x MIR604 x 1507 x 5307 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS‑Ø15Ø7‑1 × SYN‑Ø53Ø7‑1 × MON‑ØØØ21‑9 | nessuna |
 | Mais Bt11 x MIR162 x MIR604 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON‑ØØØ21-9 | nessuna |
+| Mais DAS1131 | DAS-Ø1131-3 | nessuna |
 | Mais DAS-40278-9 | DAS-4Ø278-9 | nessuna |
 | Mais DP202216 | DP-2Ø2216-6 | nessuna |
+| Mais DP51291 | DP-Ø51291-2 | nessuna |
+| Mais DP910521 | DP-91Ø521-2 | nessuna |
 | Mais DP915635 | DP-915635-4 | nessuna |
 | Mais GA21 | MON-ØØØ21-9 | nessuna |
 | Mais MIR 162 | SYN-IR162-4 | nessuna |
@@ -533,6 +538,6 @@ Allegato 3
 [^9]: [RU 2005 6353, 2006 4987, 2007 2935, 2008 1057, 2013 4139 cifra I n. 1, 2016 3685]
 [^10]: Abrogato dalla cifra I dell’O del DFI del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 811).
 [^11]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023 (RU 2023 844). Abrogato dalla cifra I dell’O del DFI del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 811).
-[^12]: Introdotto dalla cifra I dell’O dell’USAV del 2 giu. 2025 (RU 2025 394). Abrogato dalla cifra I dell’O del DFI del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 811).
+[^12]: Introdotto dalla cifra I dell’O dell’USAV del 2 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 394)
 [^13]: Introdotto dalla cifra I dell’O del DFI del 20 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 823).
 [^14]: Regolamento (UE) 2015/2283 del Parlamento europeo e del Consiglio, del 25 novembre 2015, relativo ai nuovi alimenti e che modifica il regolamento (UE) n. 1169/2011 del Parlamento europeo e del Consiglio e abroga il regolamento (CE) n. 258/97 del Parlamento europeo e del Consiglio e il regolamento (CE) n. 1852/2001 della Commissione GU L 327 dell’1.12.2015, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1381, GU L 231 del 6.9.2019, pag. 1.

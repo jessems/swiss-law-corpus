@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Verordnung des EDI vom 27. Mai 2020 über gentechnisch veränderte Lebensmittel (VGVL)"
 short: "VGVL"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-456-20260101-de-xml.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2020-456-20260801-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über gentechnisch veränderte Lebensmittel
 
 (VGVL)
 
-vom 27. Mai 2020 (Stand am 1. Januar 2026)
+vom 27. Mai 2020 (Stand am 1. August 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -285,8 +285,11 @@ Anhang 2
 | Mais Bt11 x MIR162 x 1507 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × DAS-Ø15Ø7-1 × MON‑ØØØ21-9 | keine |
 | Mais Bt11 x MIR162 x MIR604 x 1507 x 5307 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × DAS‑Ø15Ø7‑1 × SYN‑Ø53Ø7‑1 × MON‑ØØØ21‑9 | keine |
 | Mais Bt11 x MIR162 x MIR604 x GA21 | SYN-BTØ11-1 × SYN-IR162-4 × SYN-IR6Ø4-5 × MON‑ØØØ21-9 | keine |
+| Mais DAS1131 | DAS-Ø1131-3 | keine |
 | Mais DAS-40278-9 | DAS-4Ø278-9 | keine |
 | Mais DP202216 | DP-2Ø2216-6 | keine |
+| Mais DP51291 | DP-Ø51291-2 | keine |
+| Mais DP910521 | DP-91Ø521-2 | keine |
 | Mais DP915635 | DP-915635-4 | keine |
 | Mais GA21 | MON-ØØØ21-9 | keine |
 | Mais MIR 162 | SYN-IR162-4 | keine |
