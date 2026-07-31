@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "513.1"
 title: "Gesetz über die Finanzkontrolle"
 lang: "de"
-version: "2013-03-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/513.1/versions/878/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/513.1/versions/1521/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Finanzkontrolle
 
 (Kantonales Finanzkontrollgesetz, kFKG)
 
-vom 21.10.2009 (Stand 01.03.2013)
+vom 21.10.2009 (Stand 01.08.2026)
 
 Der Landrat von Nidwalden,
 
@@ -132,6 +132,8 @@ beschliesst:
 
 <sup>5</sup> Bei besonderen Aufträgen im Sinne von Art. 8 Abs. 3 erfolgt die Berichterstattung nur an die beauftragende Stelle.
 
+<sup>6</sup> Die Prüfungsberichte der Finanzkontrolle und die dazugehörenden Akten unterstehen nicht dem Öffentlichkeitsgesetz[^3]. \*
+
 ###### Art. 13 Beanstandungen
 
 <sup>1</sup> Werden unwesentliche Mängel, insbesondere Fehler formeller Art, festgestellt, fordert die Finanzkontrolle die geprüfte Stelle auf binnen dreier Monate einen schriftlichen Bericht über die Behebung der Mängel zu erstatten.
@@ -191,13 +193,13 @@ beschliesst:
 
 ###### Art. 22 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 9. Dezember 1992 über die Finanzkontrolle[^3] wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 9. Dezember 1992 über die Finanzkontrolle[^4] wird aufgehoben.
 
 ###### Art. 23 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^4].
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^5].
 
 A 2009, 1815; A 2010, 71
 
@@ -207,6 +209,7 @@ A 2009, 1815; A 2010, 71
 |---|---|---|---|---|
 | 21.10.2009 | 01.01.2010 | Erlass | Erstfassung | A 2009, 1815; A 2010, 71 |
 | 21.11.2012 | 01.03.2013 | Art. 2 Abs. 2 | geändert | A 2012, 1789; A 2013, 322 |
+| 26.11.2025 | 01.08.2026 | Art. 12 Abs. 6 | eingefügt | 2026-026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -214,8 +217,10 @@ A 2009, 1815; A 2010, 71
 |---|---|---|---|---|
 | Erlass | 21.10.2009 | 01.01.2010 | Erstfassung | A 2009, 1815; A 2010, 71 |
 | Art. 2 Abs. 2 | 21.11.2012 | 01.03.2013 | geändert | A 2012, 1789; A 2013, 322 |
+| Art. 12 Abs. 6 | 26.11.2025 | 01.08.2026 | eingefügt | 2026-026 |
 
 [^1]: NG 171.1
 [^2]: NG 511.1
-[^3]: A 1992, 2001; A 1993, 322
-[^4]: Datum des Inkrafttretens: 1. Januar 2010
+[^3]: NG 232.3
+[^4]: A 1992, 2001; A 1993, 322
+[^5]: Datum des Inkrafttretens: 1. Januar 2010
