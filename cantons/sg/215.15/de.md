@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.15"
 title: "Tarif der Schulgelder und Gebühren der staatlichen Mittelschulen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/72104/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261454/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14270"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Tarif
 der Schulgelder und Gebühren der staatlichen Mittelschulen1
-vom 6. Juli 1976 (Stand 1. August 2017)
+vom 6. Juli 1976 (Stand 1. August 2026)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -39,20 +39,20 @@ nGS 39–74; XII. Nachtrag vom 21. Juni 2005, nGS 40–57; XIII. Nachtrag vom 10
 nGS 41–2; Abschnitt II Ziff. 13 des VI. Nachtrags zur GeschR vom 30. Oktober 2007, nGS
 42–101 (sGS 141.3). Wird nicht mehr angewendet für die Pädagogische Hochschule des
 Kantons St.Gallen; vgl. Art. 17 des Gebührentarifs der Pädagogischen Hochschule des Kantons St.Gallen, sGS 216.13; XIV. Nachtrag vom 22. November 2011, nGS 47–2; XV. Nachtrag
-vom 29. Oktober 2013, nGS 2014-049; XVI. Nachtrag vom 6. Juni 2017, nGS 2017-034.
+vom 29. Oktober 2013, nGS 2014-049; XVI. Nachtrag vom 6. Juni 2017, nGS 2017-034;
+XVII. Nachtrag vom 23. Juni 2026, nGS 2026-025.
 
 nGS 11– 44
 
 215.15
 
-I. Schulgeld der Schüler mit stipendienrechtlichem Wohnsitz ausserhalb des
-Kantons St.Gallen5
+I. Schulgeld der Schülerinnen und Schüler mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons St.Gallen5
 Nr.
 
-16	Schüler an den Kantonsschulen mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons St.Gallen bezahlen jährlich ein
-Schulgeld nach Art. 8 der Vereinbarung über die Leistung von
-Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen) vom 1. März 20017 (Tarif
-«mit Aufnahmepflicht»).
+16	Schülerinnen und Schüler an den Kantonsschulen mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons St.Gallen bezahlen jährlich ein Schulgeld nach Art. 8 der Vereinbarung über die
+Leistung von Schulbeiträgen für Auszubildende an Schulen der
+Sekundarstufe II (Regionales Schulabkommen) vom 1. März
+20017 (Tarif «mit Aufnahmepflicht»).
 118
 129
 1310
@@ -64,19 +64,10 @@ Ibis. Schulgeld der Schulgemeinden für den Besuch des Untergymnasiums
 der Kantonsschule am Burggraben St.Gallen14
 Nr.
 
-Fr.
-
-1bis15	Schulgemeinden bezahlen für Schüler, die sich in ihrem Gebiet
-aufhalten und am 15. November bzw. 15. Mai das Untergymnasium der Kantonsschule am Burggraben St.Gallen besuchen,
-je Semester  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-9 450.–
-
-II. Gebühren16
-Nr.
-
-217
-21
+1bis15	Schulgemeinden bezahlen für Schülerinnen und Schüler, die sich
+in ihrem Gebiet aufhalten und am 15. November bzw. 15. Mai das
+Untergymnasium der Kantonsschule am Burggraben St.Gallen
+besuchen, je Semester  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 5
 6
@@ -89,18 +80,11 @@ Nr.
 13
 14
 15
-16
-17
 
 2
 
-Fr.
-
-Als Gebühr für die Anmeldung bezahlen:
-Kandidaten der Kantonsschulen  . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-Geändert durch VI. Nachtrag zum GeschR.
-Geändert XVI. Nachtrag.
+Geändert durch XVII. Nachtrag.
+Geändert durch XVII. Nachtrag.
 sGS 211.81.
 Aufgehoben durch XII. Nachtrag.
 Aufgehoben durch VI. Nachtrag.
@@ -108,18 +92,21 @@ Aufgehoben durch XII. Nachtrag.
 Aufgehoben durch XII. Nachtrag.
 Aufgehoben durch XI. Nachtrag.
 Aufgehoben durch XII. Nachtrag.
-Fassung gemäss IX. Nachtrag.
-Fassung gemäss XV. Nachtrag.
-Geändert durch VI. Nachtrag zum GeschR.
-Geändert XVI. Nachtrag.
-
-200.–
-
-215.15
-Nr.
+Geändert durch IX. Nachtrag.
+Geändert durch XVII. Nachtrag.
 
 Fr.
 
+9 450.–
+
+215.15
+
+II. Gebühren16
+Nr.
+
+2
+Als Gebühr für die Anmeldung bezahlen:
+2117 Kandidatinnen und Kandidaten der Kantonsschulen  . . . . . . . . .
 2218
 22119
 22220
@@ -128,28 +115,21 @@ Fr.
 2523
 324	Als Gebühr für den freiwilligen Unterricht in Instrumentalmusik
 je Jahreswochenstunde bezahlen:
-3125 Schüler der Mittelschulen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3226 der zweite und weitere Schüler einer Familie, auf Gesuch, je . . . .
+3125 Schülerinnen und Schüler der Mittelschulen . . . . . . . . . . . . . . . . .
+3226	die oder der zweite und weitere Schülerinnen und Schüler einer
+Familie, auf Gesuch, je  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 3327
 3428
 4 bis 4429
-4bis30	Schüler der Mittelschulen bezahlen als Gebühr für Dienstleistungen je Jahr  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-531	Schüler der Mittelschulen bezahlen als Gebühr für die Abschluss
-prüfung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4bis30	Schülerinnen und Schüler der Mittelschulen bezahlen als Gebühr
+für Dienstleistungen je Jahr  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+531	Schülerinnen und Schüler der Mittelschulen bezahlen als Gebühr
+für die Abschlussprüfung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 5132
 5233
 
-1450.–
-1040.–
-
-200.–
-200.–
-
-III. Allgemeine Bestimmungen
-1. Schüler, deren Eltern im Kanton St.Gallen gemäss Art. 7 des Steuergesetzes34
-beschränkt steuerpflichtig sind, können am Ende des Schuljahres eine teilweise
-Rückerstattung des Schulgeldes verlangen.
-Diese richtet sich nach dem Verhältnis des auf den Kanton St.Gallen entfallenden Anteils zur gesamten Einkommens- und Vermögenssteuer der Eltern.
+16
+17
 18
 19
 20
@@ -166,51 +146,64 @@ Diese richtet sich nach dem Verhältnis des auf den Kanton St.Gallen entfallende
 31
 32
 33
-34
 
+Fr.
+
+300.–
+
+1450.–
+1040.–
+
+300.–
+300.–
+
+Geändert durch VI. Nachtrag zum GeschR.
+Geändert durch XVII. Nachtrag.
 Aufgehoben durch XII. Nachtrag.
 Aufgehoben durch XII. Nachtrag.
 Aufgehoben durch XII. Nachtrag.
 Aufgehoben durch XII. Nachtrag.
 Aufgehoben durch XI. Nachtrag.
 Aufgehoben durch VIII. Nachtrag.
-Fassung gemäss XIV. Nachtrag.
-Fassung gemäss XIV. Nachtrag.
-Fassung gemäss XIV. Nachtrag.
+Geändert durch XIV. Nachtrag.
+Geändert durch XVII. Nachtrag.
+Geändert durch XVII. Nachtrag.
 Aufgehoben durch VI. Nachtrag zum GeschR.
 Aufgehoben durch VI. Nachtrag zum GeschR.
 Aufgehoben durch VI. Nachtrag zum GeschR.
-Eingefügt durch XI. Nachtrag.
-Eingefügt durch XIII. Nachtrag.
+Geändert durch XVII. Nachtrag.
+Geändert durch XVII. Nachtrag.
 Aufgehoben durch XII. Nachtrag.
 Aufgehoben durch XII. Nachtrag.
-Aufgehoben, nGS 29–70 (sGS 811.1).
 
 3
 
 215.15
+
+III. Allgemeine Bestimmungen
+1.34 Schülerinnen und Schüler, deren Eltern im Kanton St.Gallen gemäss Art. 7
+des Steuergesetzes35 beschränkt steuerpflichtig sind, können am Ende des Schuljahres eine teilweise Rückerstattung des Schulgeldes verlangen.
+Diese richtet sich nach dem Verhältnis des auf den Kanton St.Gallen entfallenden Anteils zur gesamten Einkommens- und Vermögenssteuer der Eltern.
 Für die Berechnung ist die letzte rechtskräftige st.gallische Steuerveranlagung
 massgebend.
 Eine Rückerstattung ist ausgeschlossen, wenn der st.gallische Steueranteil weniger als 20 Prozent beträgt.
-2.35 Das Bildungsdepartement ist ermächtigt, Schüler aus Kantonen, die Gegenrecht halten, ganz oder teilweise vom Schulgeld zu befreien.
-3.36 Der Rektor kann in Härtefällen auf Gesuch hin Schulgeld und Gebühren ganz
-oder teilweise erlassen.
-3bis.37
+2.36 Das Bildungsdepartement ist ermächtigt, Schülerinnen und Schüler aus
+Kantonen, die Gegenrecht halten, ganz oder teilweise vom Schulgeld zu befreien.
+3.37 Die Rektorin oder der Rektor kann in Härtefällen auf Gesuch hin Schulgeld
+und Gebühren ganz oder teilweise erlassen.
+3bis.38
 4. Die Schulgelder werden zur Hälfte jeweils auf Beginn eines Semesters im
-­voraus zur Zahlung fällig.
-5. Besondere Vereinbarungen der Regierung38 mit anderen Kantonen und Staaten bleiben vorbehalten.
+­Voraus zur Zahlung fällig.
+5. Besondere Vereinbarungen der Regierung39 mit anderen Kantonen und Staaten bleiben vorbehalten.
 
 IV. Schlussbestimmungen
-Der Tarif über die Schulgelder und Gebühren der Kantonsschulen, der Lehrerbildungsanstalten und der Verkehrsschule vom 2. September 197539 wird aufgehoben.
-…40
+Der Tarif über die Schulgelder und Gebühren der Kantonsschulen, der Lehrerbildungsanstalten und der Verkehrsschule vom 2. September 197540 wird aufgehoben.
+…41
 
-Schlussbestimmung des XII. Nachtrags vom 21. Juni 200541
+Schlussbestimmung des XII. Nachtrags vom 21. Juni 200542
 II.
 Nr. 1 dieses Erlasses wird ab 1. August 2006 für Schüler angewendet, die im Schuljahr 2006 / 07 eintreten. Die übrigen Bestimmungen werden ab 1. August 2005 angewendet.
-
-Schlussbestimmung des XV. Nachtrags vom 29. Oktober 201342
-II.
-Nr. 1 dieses Erlasses wird ab 1. August 2014 für Schüler angewendet, die im Schuljahr 2014 / 15 eintreten. Nr. 1bis dieses Erlasses wird ab 1. August 2014 angewendet.
+34
 35
 36
 37
@@ -222,11 +215,24 @@ Nr. 1 dieses Erlasses wird ab 1. August 2014 für Schüler angewendet, die im Sc
 
 4
 
-Geändert durch VI. Nachtrag zum GeschR.
-Fassung gemäss XII. Nachtrag.
+Geändert durch XVII. Nachtrag.
+Aufgehoben, nGS 29–70 (sGS 811.1).
+Geändert durch XVII. Nachtrag.
+Geändert durch XVII. Nachtrag.
 Aufgehoben durch XII. Nachtrag.
-Fassung gemäss VIII. Nachtrag.
+Geändert durch VIII. Nachtrag.
 nGS 10–71 (sGS 215.15).
 Gegenstandslos infolge Zeitablaufs.
 nGS 40–57.
+
+215.15
+
+Schlussbestimmung des XV. Nachtrags vom 29. Oktober 201343
+II.
+Nr. 1 dieses Erlasses wird ab 1. August 2014 für Schüler angewendet, die im Schuljahr 2014 / 15 eintreten. Nr. 1bis dieses Erlasses wird ab 1. August 2014 angewendet.
+
+43
+
 nGS 2014-049.
+
+5
