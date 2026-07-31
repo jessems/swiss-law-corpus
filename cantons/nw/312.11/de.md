@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "312.11"
 title: "Verordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2025-08-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/312.11/versions/1395/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/312.11/versions/1502/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Volksschule \*
 
 (Volksschulverordnung, VSV)
 
-vom 01.07.2003 (Stand 01.08.2025)
+vom 01.07.2003 (Stand 01.08.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -300,24 +300,24 @@ beschliesst:
 | Sprachen: Italienisch |  |  |  | 3 |
 | Mathematik | 6 | 5 | 5 |  |
 | Mathematik: Technisches Zeichnen |  |  |  | 2 |
-| Natur, Mensch, Gesellschaft: Natur und Technik | 3 | 3 | 3 | 2 |
+| Natur, Mensch, Gesellschaft: Natur und Technik | 3 | 3 | 2 \* | 3 \* |
 | Natur, Mensch, Gesellschaft: Geografie und Geschichte | 3 | 3 | 4 |  |
 | Natur, Mensch, Gesellschaft: Wirtschaft, Arbeit, Haushalt |  | 4 | 1 | 3 |
-| Natur, Mensch, Gesellschaft: Lebenskunde (einschliesslich Ethik, Religionen, Gemeinschaft und Berufliche Orientierung) | 2 | 2 | 1 |  |
-| Natur, Mensch, Gesellschaft: Medien und Informatik | 1 | 1 |  | 1 |
-| Gestalten, Musik, Sport: Musik | 1 | 1 | 1 | 1 |
-| Gestalten, Musik, Sport: Bildnerisches Gestalten | 2 | 2 | 2[^8] |  |
-| Gestalten, Musik, Sport: Textiles und Technisches Gestalten | 3 | 2 | 3[^9] |  |
+| Natur, Mensch, Gesellschaft: Lebenskunde (einschliesslich Ethik, Religionen, Gemeinschaft und Berufliche Orientierung) | 2 | 2 | \* |  |
+| Natur, Mensch, Gesellschaft: Medien und Informatik | 1 | 1 | 1 \* | \* |
+| Gestalten, Musik, Sport: Musik | 1 | 1 | \* | 2 \* |
+| Gestalten, Musik, Sport: Bildnerisches Gestalten | 2 | 2 | \* | 2 \* |
+| Gestalten, Musik, Sport: Textiles und Technisches Gestalten | 3 | 2 | \* | 3 \* |
 | Gestalten, Musik, Sport: Bewegung und Sport | 3 | 3 | 3 |  |
-| Projektunterricht |  |  | 2 |  |
-| minimale Lektionen je Woche | 35 | 35 | 26–27 (Total: 35) | 8–9 (Total: 35) |
+| Projektunterricht / Lebenskunde \* |  |  | 4 \* |  |
+| minimale Lektionen je Woche | 35 | 35 | 24 (Total: 35) \* | 11 (Total: 35) \* |
 | zusätzlich konfessioneller Religionsunterricht gemäss § 10, höchstens | 1 | 1 | 1 |  |
 
 <sup>2</sup> In der 2. Klasse können Lernende des Niveaus B eine Fremdsprache abwählen. Diese Lernenden besuchen stattdessen im gleichen Umfang die Fächer Deutsch oder Mathematik.
 
 ###### § 33 \* Projektunterricht
 
-<sup>1</sup> Die Begleitung und Betreuung der Lernenden im Projektunterricht wird durch die Lehrperson im Rahmen der vorgegebenen zwei Projektlektionen geleistet.
+<sup>1</sup> Die Begleitung und Betreuung der Lernenden im Projektunterricht wird durch die Lehrperson im Rahmen der Projektlektionen geleistet. \*
 
 <sup>2</sup> Im 2. Semester der 3. Klasse der Orientierungsschule haben die Lernenden eine Abschlussarbeit zu verfassen.
 
@@ -325,15 +325,11 @@ beschliesst:
 
 <sup>4</sup> Ist auf Grund von Unredlichkeiten keine Beurteilung der Abschlussarbeit möglich, wird im Zeugnis für diese Abschlussarbeit keine Note, sondern der Vermerk «keine beurteilbare Abschlussarbeit abgegeben» eingetragen.
 
-###### § 34 \* Wahlpflichtfächer
-
-<sup>1</sup> In der 3. Klasse ist entweder Bildnerisches Gestalten mit zwei Lektionen oder Textiles und Technisches Gestalten mit drei Lektionen zu belegen. Es steht den Lernenden frei, beide Fächer zu belegen.
-
-<sup>2</sup> Die Schulgemeinden sind verpflichtet, diese Wahlpflichtfächer anzubieten.
+###### § 34 \* …
 
 ###### § 35 \* Wahlfächer
 
-<sup>1</sup> In der 3. Klasse sind zusätzlich zu den Wahlpflichtfächern gemäss § 34 mindestens Wahlfächer im Umfang von acht beziehungsweise neun Lektionen zu besuchen.
+<sup>1</sup> In der 3. Klasse sind Wahlfächer im Umfang von mindestens elf Lektionen zu besuchen. \*
 
 <sup>2</sup> Das Wahlfach wird in der Regel nur durchgeführt, wenn sich mindestens sechs Schülerinnen und Schüler einschreiben.
 
@@ -341,7 +337,7 @@ beschliesst:
 
 ###### § 35a \* Sport
 
-<sup>1</sup> Zusätzliche Schulsportangebote, insbesondere Sporttage, Sportlager und Projektwochen zum Thema Sport, können in der 2. und 3. Klasse der Orientierungsschule gemäss Art. 1a der eidgenössischen Verordnung über die Förderung von Turnen und Sport[^10] höchstens zur Hälfte an den Unterricht angerechnet werden.
+<sup>1</sup> Zusätzliche Schulsportangebote, insbesondere Sporttage, Sportlager und Projektwochen zum Thema Sport, können in der 2. und 3. Klasse der Orientierungsschule gemäss Art. 1a der eidgenössischen Verordnung über die Förderung von Turnen und Sport[^8] höchstens zur Hälfte an den Unterricht angerechnet werden.
 
 <sup>2</sup> Je Tag können höchstens vier Lektionen angerechnet werden.
 
@@ -394,7 +390,7 @@ beschliesst:
 - 3. Planung und Förderung der Entwicklung der Schule;
 - 4. Leitung der Schulkonferenz;
 - 5. Information innerhalb der Schule und Öffentlichkeitsarbeit;
-- 6. Entscheid als Anstellungsinstanz für das Personal im Sinne von Art. 11 Abs. 2 des Personalgesetzes[^11];
+- 6. Entscheid als Anstellungsinstanz für das Personal im Sinne von Art. 11 Abs. 2 des Personalgesetzes[^9];
 - 7. Beurteilung und Förderung der Lehrpersonen;
 - 8. Förderung und Koordination der Weiterbildung der Lehrpersonen;
 - 9. Durchführung der Selbstevaluation der Schule;
@@ -420,13 +416,13 @@ beschliesst:
 
 ###### § 35i \* Einzelförderung
 
-<sup>1</sup> Die Schülerinnen und Schüler haben Anspruch auf therapeutische oder sonderpädagogische Einzelförderung, wenn eine Kostengutsprache aufgrund einer Einigung oder eines Entscheides gemäss Art. 68 Abs. 2 des Volksschulgesetzes[^12] vorliegt.
+<sup>1</sup> Die Schülerinnen und Schüler haben Anspruch auf therapeutische oder sonderpädagogische Einzelförderung, wenn eine Kostengutsprache aufgrund einer Einigung oder eines Entscheides gemäss Art. 68 Abs. 2 des Volksschulgesetzes[^10] vorliegt.
 
 ###### § 35k \* Schulweg
 
 <sup>1</sup> Die Schülerinnen und Schüler benutzen nach Möglichkeit öffentliche Verkehrsmittel.
 
-<sup>2</sup> Die Schulleitung organisiert nach erfolgter Kostengutsprache aufgrund einer Einigung oder eines Entscheides gemäss Art. 68 Abs. 2 des Volksschulgesetzes[^13] den Transport.
+<sup>2</sup> Die Schulleitung organisiert nach erfolgter Kostengutsprache aufgrund einer Einigung oder eines Entscheides gemäss Art. 68 Abs. 2 des Volksschulgesetzes[^11] den Transport.
 
 ###### § 35l \* Ausserschulische Betreuung und Verpflegung 1. Angebot
 
@@ -501,7 +497,7 @@ beschliesst:
 
 <sup>4</sup> Förderlehrpersonen für Begabungsförderung benötigen keinen Abschluss in Schulischer Heilpädagogik.
 
-<sup>5</sup> Vorbehalten bleibt Art. 21 Abs. 3 des Bildungsgesetzes[^14].
+<sup>5</sup> Vorbehalten bleibt Art. 21 Abs. 3 des Bildungsgesetzes[^12].
 
 ###### § 36b \* Besondere pädagogische Bedürfnisse
 
@@ -603,7 +599,7 @@ beschliesst:
 
 ###### § 36l \* Sonderschulung 1. Kosten
 
-<sup>1</sup> Die Kosten der Sonderschulung werden durch den Kanton im Rahmen der nachstehenden Bestimmungen, gestützt auf einen rechtskräftigen Entscheid oder eine Einigung gemäss Art. 67 und 68 des Volksschulgesetzes[^15], übernommen.
+<sup>1</sup> Die Kosten der Sonderschulung werden durch den Kanton im Rahmen der nachstehenden Bestimmungen, gestützt auf einen rechtskräftigen Entscheid oder eine Einigung gemäss Art. 67 und 68 des Volksschulgesetzes[^13], übernommen.
 
 ###### § 36m \* 2. integrierte Sonderschulung
 
@@ -638,7 +634,7 @@ beschliesst:
 - 3. Anreicherung der Unterrichtsangebote, die den Interessen und Fähigkeiten der Lernenden Rechnung tragen;
 - 4. beschleunigtes Durcharbeiten des Lernstoffs;
 - 5. klassenübergreifende Projekte;
-- 6 Überspringen einer Klasse gemäss Art. 31 des Volksschulgesetzes[^16].
+- 6 Überspringen einer Klasse gemäss Art. 31 des Volksschulgesetzes[^14].
 
 ###### § 36q \* Deutsch als Zweitsprache
 
@@ -791,7 +787,7 @@ beschliesst:
 
 <sup>1</sup> Massgebend für die Promotion ist die Beurteilung der Leistungen in den Promotionsbereichen.
 
-<sup>2</sup> Den Promotionsentscheid gemäss Art. 31 des Volksschulgesetzes[^17] bereitet die Klassenlehrperson vor.
+<sup>2</sup> Den Promotionsentscheid gemäss Art. 31 des Volksschulgesetzes[^15] bereitet die Klassenlehrperson vor.
 
 <sup>3</sup> Die Klassenlehrperson trägt den Promotionsentscheid am Ende des Schuljahres ins Zeugnis ein.
 
@@ -863,7 +859,7 @@ beschliesst:
 
 <sup>1</sup> In diesem Abschnitt wird als Übertritt der Wechsel von der 6. Klasse der Primarschule oder der Kleinklasse in die 1. Klasse der Kooperativen beziehungsweise der Integrierten Orientierungsschule oder der Werkschule bezeichnet.
 
-<sup>2</sup> Für den Übertritt von der Primarschule oder der Orientierungsschule in die Mittelschule gilt die Mittelschulgesetzgebung[^18].
+<sup>2</sup> Für den Übertritt von der Primarschule oder der Orientierungsschule in die Mittelschule gilt die Mittelschulgesetzgebung[^16].
 
 ###### § 64 Grundsatz
 
@@ -1308,7 +1304,7 @@ beschliesst:
 
 ###### § 143 \* Übertritt in die Orientierungsschule
 
-<sup>1</sup> Entscheide zum Übertritt in die Orientierungsschule mit Wirkung für das Schuljahr 2011/2012 richten sich nach den Bestimmungen der bisherigen §§ 66, 76 und 83[^19].
+<sup>1</sup> Entscheide zum Übertritt in die Orientierungsschule mit Wirkung für das Schuljahr 2011/2012 richten sich nach den Bestimmungen der bisherigen §§ 66, 76 und 83[^17].
 
 ###### § 144 Wechsel der Stammklasse und des Niveaus in der Orientierungsschule
 
@@ -1330,13 +1326,13 @@ beschliesst:
 
 <sup>1</sup> Alle mit dieser Verordnung in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
 
-- 1. das Reglement vom 24. Juni 1997 betreffend den Übertritt in die Orientierungsstufe[^20];
-- 2. das Reglement vom 13. Mai 1997 über die schulärztlichen und schulzahnärztlichen Dienste[^21];
-- 3. das Reglement vom 12. März 1996 betreffend die Fort- und Weiterbildung der Volksschullehrerinnen und ‑lehrer[^22];
-- 4. das Reglement vom 1. Dezember 2000 über die Unterrichtsorganisation der Volksschule[^23];
-- 5. das Reglement vom 23. April 2001 betreffend die Beratung von Lehrpersonen während der Berufseinführung und der Ausbildung[^24];
-- 6. die Weisungen vom 17. September 2002 zum Zeugnis der Primarschule und der Kleinklasse[^25];
-- 7. die Weisungen vom 17. September 2002 zum Zeugnis der Orientierungsschule[^26].
+- 1. das Reglement vom 24. Juni 1997 betreffend den Übertritt in die Orientierungsstufe[^18];
+- 2. das Reglement vom 13. Mai 1997 über die schulärztlichen und schulzahnärztlichen Dienste[^19];
+- 3. das Reglement vom 12. März 1996 betreffend die Fort- und Weiterbildung der Volksschullehrerinnen und ‑lehrer[^20];
+- 4. das Reglement vom 1. Dezember 2000 über die Unterrichtsorganisation der Volksschule[^21];
+- 5. das Reglement vom 23. April 2001 betreffend die Beratung von Lehrpersonen während der Berufseinführung und der Ausbildung[^22];
+- 6. die Weisungen vom 17. September 2002 zum Zeugnis der Primarschule und der Kleinklasse[^23];
+- 7. die Weisungen vom 17. September 2002 zum Zeugnis der Orientierungsschule[^24].
 
 ###### § 146 Inkrafttreten
 
@@ -1525,6 +1521,24 @@ A 2003, 847
 | 10.06.2025 | 01.08.2025 | § 36 Abs. 1, 2. | eingefügt | 2025-028 |
 | 10.06.2025 | 01.08.2025 | § 36 Abs. 2 | aufgehoben | 2025-028 |
 | 10.06.2025 | 01.08.2025 | § 36 Abs. 3 | aufgehoben | 2025-028 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "Natur, Mensch, Gesellschaft: Natur und Technik" / "3. Klasse Pflichtfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "Natur, Mensch, Gesellschaft: Natur und Technik" / "3. Klasse Wahlfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "Natur, Mensch, Gesellschaft: Lebenskunde (einschliesslich Ethik, Religionen, Gemeinschaft und Berufliche Orientierung)" / "3. Klasse Pflichtfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "Natur, Mensch, Gesellschaft: Medien und Informatik" / "3. Klasse Pflichtfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "Natur, Mensch, Gesellschaft: Medien und Informatik" / "3. Klasse Wahlfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "Gestalten, Musik, Sport: Musik" / "3. Klasse Pflichtfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "Gestalten, Musik, Sport: Musik" / "3. Klasse Wahlfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "Gestalten, Musik, Sport: Bildnerisches Gestalten" / "3. Klasse Pflichtfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "Gestalten, Musik, Sport: Bildnerisches Gestalten" / "3. Klasse Wahlfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "Gestalten, Musik, Sport: Textiles und Technisches Gestalten" / "3. Klasse Pflichtfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "Gestalten, Musik, Sport: Textiles und Technisches Gestalten" / "3. Klasse Wahlfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "Projektunterricht / Lebenskunde" | umbenannt | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "Projektunterricht / Lebenskunde" / "3. Klasse Pflichtfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "minimale Lektionen je Woche" / "3. Klasse Pflichtfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 32 Abs. 1, Tabelle, "minimale Lektionen je Woche" / "3. Klasse Wahlfach" | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 33 Abs. 1 | geändert | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 34 | aufgehoben | 2025-030 |
+| 10.06.2025 | 01.08.2026 | § 35 Abs. 1 | geändert | 2025-030 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1558,9 +1572,27 @@ A 2003, 847
 | § 28 Abs. 5 | 27.03.2007 | 01.08.2007 | geändert | A 2007, 501 |
 | § 28a | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
 | § 32 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 32 Abs. 1, Tabelle, "Natur, Mensch, Gesellschaft: Natur und Technik" / "3. Klasse Pflichtfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
+| § 32 Abs. 1, Tabelle, "Natur, Mensch, Gesellschaft: Natur und Technik" / "3. Klasse Wahlfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
+| § 32 Abs. 1, Tabelle, "Natur, Mensch, Gesellschaft: Lebenskunde (einschliesslich Ethik, Religionen, Gemeinschaft und Berufliche Orientierung)" / "3. Klasse Pflichtfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
+| § 32 Abs. 1, Tabelle, "Natur, Mensch, Gesellschaft: Medien und Informatik" / "3. Klasse Pflichtfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
+| § 32 Abs. 1, Tabelle, "Natur, Mensch, Gesellschaft: Medien und Informatik" / "3. Klasse Wahlfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
+| § 32 Abs. 1, Tabelle, "Gestalten, Musik, Sport: Musik" / "3. Klasse Pflichtfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
+| § 32 Abs. 1, Tabelle, "Gestalten, Musik, Sport: Musik" / "3. Klasse Wahlfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
+| § 32 Abs. 1, Tabelle, "Gestalten, Musik, Sport: Bildnerisches Gestalten" / "3. Klasse Pflichtfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
+| § 32 Abs. 1, Tabelle, "Gestalten, Musik, Sport: Bildnerisches Gestalten" / "3. Klasse Wahlfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
+| § 32 Abs. 1, Tabelle, "Gestalten, Musik, Sport: Textiles und Technisches Gestalten" / "3. Klasse Pflichtfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
+| § 32 Abs. 1, Tabelle, "Gestalten, Musik, Sport: Textiles und Technisches Gestalten" / "3. Klasse Wahlfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
+| § 32 Abs. 1, Tabelle, "Projektunterricht / Lebenskunde" | 10.06.2025 | 01.08.2026 | umbenannt | 2025-030 |
+| § 32 Abs. 1, Tabelle, "Projektunterricht / Lebenskunde" / "3. Klasse Pflichtfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
+| § 32 Abs. 1, Tabelle, "minimale Lektionen je Woche" / "3. Klasse Pflichtfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
+| § 32 Abs. 1, Tabelle, "minimale Lektionen je Woche" / "3. Klasse Wahlfach" | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
 | § 33 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 33 Abs. 1 | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
 | § 34 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 34 | 10.06.2025 | 01.08.2026 | aufgehoben | 2025-030 |
 | § 35 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 35 Abs. 1 | 10.06.2025 | 01.08.2026 | geändert | 2025-030 |
 | § 35a | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
 | § 35b | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
 | § 35c | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
@@ -1715,22 +1747,20 @@ A 2003, 847
 [^5]: NG 312.1
 [^6]: NG 921.1
 [^7]: NG 312.1
-[^8]: Wahlpflichtfach gemäss § 34
-[^9]: Wahlpflichtfach gemäss § 34
-[^10]: SR 415.01
-[^11]: NG 165.1
-[^12]: NG 312.1
+[^8]: SR 415.01
+[^9]: NG 165.1
+[^10]: NG 312.1
+[^11]: NG 312.1
+[^12]: NG 311.1
 [^13]: NG 312.1
-[^14]: NG 311.1
+[^14]: NG 312.1
 [^15]: NG 312.1
-[^16]: NG 312.1
-[^17]: NG 312.1
-[^18]: NG 314
-[^19]: A 2003, 847
-[^20]: A 1997, 1115
-[^21]: A 1997, 891
-[^22]: A 1996, 817
-[^23]: NG 312.19
-[^24]: A 2001, 654
-[^25]: A 2002, 1556
-[^26]: A 2002, 1560
+[^16]: NG 314
+[^17]: A 2003, 847
+[^18]: A 1997, 1115
+[^19]: A 1997, 891
+[^20]: A 1996, 817
+[^21]: NG 312.19
+[^22]: A 2001, 654
+[^23]: A 2002, 1556
+[^24]: A 2002, 1560
