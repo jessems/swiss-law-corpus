@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.117"
 title: "Verordnung betreffend die Lehrpersonen"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257309/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261427/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13179"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 betreffend die Lehrpersonen *
 (Lehrpersonalverordnung, LPV)
-vom 24. Juni 2008 (Stand 1. Januar 2026)
+vom 24. Juni 2008 (Stand 1. August 2026)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
@@ -1019,7 +1019,7 @@ b) * mit Lehrdiplom Kindergarten/Unterstufe:
 § A1-4
 
 29 Lektionen
-1 Lektion
+2 Lektionen
 L11
 L12
 
@@ -1129,7 +1129,7 @@ Lohnband:
 § A1-18
 
 29 Lektionen
-1 Lektion
+2 Lektionen
 L12
 
 …
@@ -1228,7 +1228,18 @@ Weiterbildungskurse mit Zertifikatsabschluss
 
 25 Lektionen
 
+3a
+
+1.
+2.
 4
+
+Entlastung für Klassenlehrpersonen: *
+1. bis 3. Klasse
+4. bis 6. Klasse
+
+1 Lektion
+0.5 Lektionen
 
 Lohnband: L16
 
@@ -1251,12 +1262,6 @@ Berufsbildung (Berufsbildungsverordnung, BBV)15) oder eine andere
 pädagogisch gleichwertige Qualifikation. *
 1
 
-Folgende Ausbildungen werden als pädagogisch gleichwertig zu einer
-Lehrbefähigung für die Sekundarstufe I beurteilt: *
-1. * Ausbildnerin und Ausbildner FA;
-2. * Betriebsausbildnerin und Betriebsausbildner HFP;
-2
-
 15)
 
 SR 412.101
@@ -1264,12 +1269,15 @@ SR 412.101
 19
 
 165.117
-3. *
-4. *
-3
+Folgende Ausbildungen werden als pädagogisch gleichwertig zu einer
+Lehrbefähigung für die Sekundarstufe I beurteilt: *
+1. * Ausbildnerin und Ausbildner FA;
+2. * Betriebsausbildnerin und Betriebsausbildner HFP;
+3. * dipl. Erwachsenenbildnerin und dipl. Erwachsenenbildner HF;
+4. * dipl. Ausbildungsleiterin und dipl. Ausbildungsleiter HF.
+2
 
-dipl. Erwachsenenbildnerin und dipl. Erwachsenenbildner HF;
-dipl. Ausbildungsleiterin und dipl. Ausbildungsleiter HF.
+3
 
 Unterrichtsverpflichtung:
 
@@ -1292,6 +1300,10 @@ Weiterbildungskurse mit Zertifikatsabschluss
 alle übrigen Fächer
 
 25 Lektionen *
+
+3a
+
+Entlastung für Klassenlehrpersonen: 0.25 Lektionen *
 
 Lehrperson I:
 1.
@@ -7765,6 +7777,38 @@ geändert
 
 2025-041
 
+28.04.2026 01.08.2026
+
+§ A1-3 Abs. 1, 1a.
+
+geändert
+
+2026-021
+
+28.04.2026 01.08.2026
+
+§ A1-14 Abs. 1, 1a.
+
+geändert
+
+2026-021
+
+28.04.2026 01.08.2026
+
+§ A1-21 Abs. 3a
+
+eingefügt
+
+2026-021
+
+28.04.2026 01.08.2026
+
+§ A1-22 Abs. 3a
+
+eingefügt
+
+2026-021
+
 63
 
 165.117
@@ -8065,6 +8109,14 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
+§ A1-3 Abs. 1, 1a.
+
+28.04.2026 01.08.2026
+
+geändert
+
+2026-021
+
 § A1-3 Abs. 1, 2.
 
 27.06.2023 01.08.2023
@@ -8245,6 +8297,14 @@ eingefügt
 
 2023-027
 
+§ A1-14 Abs. 1, 1a.
+
+28.04.2026 01.08.2026
+
+geändert
+
+2026-021
+
 § A1-15
 
 21.01.2020 01.08.2020
@@ -8329,6 +8389,14 @@ geändert
 
 2025-029
 
+§ A1-21 Abs. 3a
+
+28.04.2026 01.08.2026
+
+eingefügt
+
+2026-021
+
 § A1-21 Abs. 5
 
 27.06.2023 01.08.2023
@@ -8336,6 +8404,15 @@ geändert
 geändert
 
 2023-027
+
+65
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
 
 § A1-21 Abs. 6
 
@@ -8358,15 +8435,6 @@ Titel geändert 2023-027
 geändert
 
 2023-027
-
-65
-
-165.117
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A1-22 Abs. 2
 
@@ -8415,6 +8483,14 @@ eingefügt
 geändert
 
 A 2012, 491
+
+§ A1-22 Abs. 3a
+
+28.04.2026 01.08.2026
+
+eingefügt
+
+2026-021
 
 § A1-22 Abs. 4, 2.
 
@@ -8579,6 +8655,15 @@ geändert
 
 2023-041
 
+66
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-1 Abs. 1, Tabelle, "L 4" / "Funktionslohn, 5/8 des theoretischen Bandmaximums"
 
 14.11.2023 01.01.2024
@@ -8595,15 +8680,6 @@ Höchstbetrag des Erfahrungslohnanteils"
 geändert
 
 2023-041
-
-66
-
-165.117
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-1 Abs. 1, Tabelle, "L 4" / "theoretisches Bandmaximum"
 
@@ -8748,11 +8824,20 @@ geändert
 § A2-1 Abs. 1, Tabelle, "L 10" / "Effektiver
 Höchstbetrag des Erfahrungslohnanteils"
 
-14.11.2023 01.01.2024
-
 geändert
 
 2023-041
+
+14.11.2023 01.01.2024
+
+67
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
 
 § A2-1 Abs. 1, Tabelle, "L 10" / "theoretisches Bandmaximum"
 
@@ -8768,15 +8853,6 @@ lohn, 5/8 des theoretischen Bandmaximums"
 geändert
 
 2023-041
-
-67
-
-165.117
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-1 Abs. 1, Tabelle, "L 11" / "Effektiver
 Höchstbetrag des Erfahrungslohnanteils"
@@ -8929,6 +9005,15 @@ geändert
 
 2023-041
 
+68
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-1 Abs. 2, Tabelle, "L 2" / "Minimallohn 14.11.2023 01.01.2024
 je Monat (62.5%)"
 
@@ -8942,15 +9027,6 @@ je Monat (62.5%)"
 geändert
 
 2023-041
-
-68
-
-165.117
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-1 Abs. 2, Tabelle, "L 4" / "Minimallohn 14.11.2023 01.01.2024
 je Monat (62.5%)"
@@ -9124,20 +9200,6 @@ geändert
 
 2023-041
 
-§ A2-2 Abs. 2, Tabelle, "37" / "Lohnleitlinie" 14.11.2023 01.01.2024
-
-geändert
-
-2023-041
-
-§ A2-2 Abs. 2, Tabelle, "37" / "Bandposition c unten"
-
-geändert
-
-2023-041
-
-14.11.2023 01.01.2024
-
 69
 
 165.117
@@ -9146,6 +9208,20 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A2-2 Abs. 2, Tabelle, "37" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-2 Abs. 2, Tabelle, "37" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
 
 § A2-2 Abs. 2, Tabelle, "44" / "Bandposition c oben"
 
@@ -9331,6 +9407,15 @@ geändert
 
 2023-041
 
+70
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-3 Abs. 2, Tabelle, "37" / "Lohnleitlinie" 14.11.2023 01.01.2024
 
 geändert
@@ -9339,20 +9424,11 @@ geändert
 
 § A2-3 Abs. 2, Tabelle, "37" / "Bandposition c unten"
 
+14.11.2023 01.01.2024
+
 geändert
 
 2023-041
-
-70
-
-14.11.2023 01.01.2024
-
-165.117
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-3 Abs. 2, Tabelle, "44" / "Bandposition c oben"
 
@@ -9538,20 +9614,6 @@ geändert
 
 2023-041
 
-§ A2-4 Abs. 2, Tabelle, "38" / "Lohnleitlinie" 14.11.2023 01.01.2024
-
-geändert
-
-2023-041
-
-§ A2-4 Abs. 2, Tabelle, "38" / "Bandposition c unten"
-
-geändert
-
-2023-041
-
-14.11.2023 01.01.2024
-
 71
 
 165.117
@@ -9560,6 +9622,20 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A2-4 Abs. 2, Tabelle, "38" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-4 Abs. 2, Tabelle, "38" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
 
 § A2-4 Abs. 2, Tabelle, "45" / "Bandposition c oben"
 
@@ -9745,6 +9821,15 @@ geändert
 
 2023-041
 
+72
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-5 Abs. 2, Tabelle, "38" / "Lohnleitlinie" 14.11.2023 01.01.2024
 
 geändert
@@ -9753,20 +9838,11 @@ geändert
 
 § A2-5 Abs. 2, Tabelle, "38" / "Bandposition c unten"
 
+14.11.2023 01.01.2024
+
 geändert
 
 2023-041
-
-72
-
-14.11.2023 01.01.2024
-
-165.117
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-5 Abs. 2, Tabelle, "45" / "Bandposition c oben"
 
@@ -9952,20 +10028,6 @@ geändert
 
 2023-041
 
-§ A2-6 Abs. 2, Tabelle, "39" / "Lohnleitlinie" 14.11.2023 01.01.2024
-
-geändert
-
-2023-041
-
-§ A2-6 Abs. 2, Tabelle, "39" / "Bandposition c unten"
-
-geändert
-
-2023-041
-
-14.11.2023 01.01.2024
-
 73
 
 165.117
@@ -9974,6 +10036,20 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A2-6 Abs. 2, Tabelle, "39" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-6 Abs. 2, Tabelle, "39" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
 
 § A2-6 Abs. 2, Tabelle, "46" / "Bandposition c oben"
 
@@ -10159,6 +10235,15 @@ geändert
 
 2023-041
 
+74
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-7 Abs. 2, Tabelle, "39" / "Lohnleitlinie" 14.11.2023 01.01.2024
 
 geändert
@@ -10167,20 +10252,11 @@ geändert
 
 § A2-7 Abs. 2, Tabelle, "39" / "Bandposition c unten"
 
+14.11.2023 01.01.2024
+
 geändert
 
 2023-041
-
-74
-
-14.11.2023 01.01.2024
-
-165.117
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-7 Abs. 2, Tabelle, "46" / "Bandposition c oben"
 
@@ -10366,20 +10442,6 @@ geändert
 
 2023-041
 
-§ A2-8 Abs. 2, Tabelle, "40" / "Lohnleitlinie" 14.11.2023 01.01.2024
-
-geändert
-
-2023-041
-
-§ A2-8 Abs. 2, Tabelle, "40" / "Bandposition c unten"
-
-geändert
-
-2023-041
-
-14.11.2023 01.01.2024
-
 75
 
 165.117
@@ -10388,6 +10450,20 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A2-8 Abs. 2, Tabelle, "40" / "Lohnleitlinie" 14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-8 Abs. 2, Tabelle, "40" / "Bandposition c unten"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
 
 § A2-8 Abs. 2, Tabelle, "47" / "Bandposition c oben"
 
@@ -10573,6 +10649,15 @@ geändert
 
 2023-041
 
+76
+
+165.117
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-9 Abs. 2, Tabelle, "40" / "Lohnleitlinie" 14.11.2023 01.01.2024
 
 geändert
@@ -10581,20 +10666,11 @@ geändert
 
 § A2-9 Abs. 2, Tabelle, "40" / "Bandposition c unten"
 
+14.11.2023 01.01.2024
+
 geändert
 
 2023-041
-
-76
-
-14.11.2023 01.01.2024
-
-165.117
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-9 Abs. 2, Tabelle, "47" / "Bandposition c oben"
 
@@ -10773,13 +10849,6 @@ geändert
 
 2023-041
 
-§ A2-10 Abs. 2, Tabelle, "40" / "Bandpositi- 14.11.2023 01.01.2024
-on c oben"
-
-geändert
-
-2023-041
-
 77
 
 165.117
@@ -10788,6 +10857,13 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A2-10 Abs. 2, Tabelle, "40" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
 
 § A2-10 Abs. 2, Tabelle, "40" / "Lohnleitlinie"
 
@@ -10946,20 +11022,13 @@ geändert
 
 § A2-11 Abs. 2, Tabelle, "28" / "Lohnleitlinie"
 
-14.11.2023 01.01.2024
-
-geändert
-
-2023-041
-
-§ A2-11 Abs. 2, Tabelle, "28" / "Bandpositi- 14.11.2023 01.01.2024
-on c unten"
-
 geändert
 
 2023-041
 
 78
+
+14.11.2023 01.01.2024
 
 165.117
 Element
@@ -10967,6 +11036,13 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A2-11 Abs. 2, Tabelle, "28" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
 
 § A2-11 Abs. 2, Tabelle, "34" / "Bandpositi- 14.11.2023 01.01.2024
 on c oben"
@@ -11124,18 +11200,11 @@ geändert
 
 § A2-12 Abs. 1, Bild
 
+geändert
+
+2023-041
+
 14.11.2023 01.01.2024
-
-geändert
-
-2023-041
-
-§ A2-12 Abs. 2, Tabelle, "22" / "Bandpositi- 14.11.2023 01.01.2024
-on c oben"
-
-geändert
-
-2023-041
 
 79
 
@@ -11145,6 +11214,13 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A2-12 Abs. 2, Tabelle, "22" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
 
 § A2-12 Abs. 2, Tabelle, "22" / "Lohnleitlinie"
 
@@ -11308,13 +11384,6 @@ geändert
 
 2023-041
 
-§ A2-12 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
-on c oben"
-
-geändert
-
-2023-041
-
 80
 
 165.117
@@ -11323,6 +11392,13 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A2-12 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
 
 § A2-12 Abs. 2, Tabelle, "65" / "Lohnleitlinie"
 
@@ -11481,18 +11557,11 @@ geändert
 
 § A2-13 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
 
+geändert
+
+2023-041
+
 14.11.2023 01.01.2024
-
-geändert
-
-2023-041
-
-§ A2-13 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
-on c unten"
-
-geändert
-
-2023-041
 
 81
 
@@ -11502,6 +11571,13 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A2-13 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
 
 § A2-13 Abs. 2, Tabelle, "65" / "Bandpositi- 14.11.2023 01.01.2024
 on c oben"
@@ -11665,15 +11741,7 @@ geändert
 
 2023-041
 
-§ A2-14 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
-
-geändert
-
-2023-041
-
 82
-
-14.11.2023 01.01.2024
 
 165.117
 Element
@@ -11681,6 +11749,14 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A2-14 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
 
 § A2-14 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
 on c unten"
@@ -11844,13 +11920,6 @@ geändert
 
 2023-041
 
-§ A2-15 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
-on c oben"
-
-geändert
-
-2023-041
-
 83
 
 165.117
@@ -11859,6 +11928,13 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A2-15 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
+on c oben"
+
+geändert
+
+2023-041
 
 § A2-15 Abs. 2, Tabelle, "60" / "Lohnleitlinie"
 
@@ -12017,20 +12093,13 @@ geändert
 
 § A2-16 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
 
-14.11.2023 01.01.2024
-
-geändert
-
-2023-041
-
-§ A2-16 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
-on c unten"
-
 geändert
 
 2023-041
 
 84
+
+14.11.2023 01.01.2024
 
 165.117
 Element
@@ -12038,6 +12107,13 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A2-16 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
+on c unten"
+
+geändert
+
+2023-041
 
 § A2-16 Abs. 2, Tabelle, "60" / "Bandpositi- 14.11.2023 01.01.2024
 on c oben"
@@ -12201,14 +12277,6 @@ geändert
 
 2023-041
 
-§ A2-17 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
-
-geändert
-
-2023-041
-
-14.11.2023 01.01.2024
-
 85
 
 165.117
@@ -12217,6 +12285,14 @@ Element
 Beschluss Inkrafttreten Änderung
 
 Fundstelle
+
+§ A2-17 Abs. 2, Tabelle, "55" / "Lohnleitlinie"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
 
 § A2-17 Abs. 2, Tabelle, "55" / "Bandpositi- 14.11.2023 01.01.2024
 on c unten"
