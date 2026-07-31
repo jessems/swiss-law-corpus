@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/3886/show_as_json"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/3944/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einwohnergemeinden \*
 
 (Gemeindegesetz, GG)
 
-Vom 19.12.1978 (Stand 01.01.2026)
+Vom 19.12.1978 (Stand 01.08.2026)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -388,6 +388,8 @@ beschliesst:
 
 <sup>2</sup> Erklären Betroffene, dass sie mit der Verfügung dieser Stelle nicht einverstanden sind, entscheidet der Gemeinderat selber. Die Erklärung ist innert 10 Tagen nach Zustellung der Verfügung schriftlich beim Gemeinderat einzureichen. \*
 
+<sup>2<sup>bis</sup></sup> Gegen delegierte schulische Entscheide gemäss § 85 Abs. 3 des Volksschulgesetzes (VSG) vom 23. September 2025[^6] ist direkt bei der zuständigen Rechtsmittelinstanz Beschwerde zu führen. \*
+
 <sup>3</sup> Die Einzelheiten der Delegation sind vom Gemeinderat in einem Reglement festzulegen. \*
 
 ###### § 40 6. Gemeindeschreiberin/Gemeindeschreiber \*
@@ -414,7 +416,7 @@ beschliesst:
 
 <sup>1</sup> Der Gemeindeammann leitet die Sitzungen und gibt bei Wahlen und Abstimmungen den Stichentscheid.
 
-<sup>2</sup> Für die Verhandlungen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^6].
+<sup>2</sup> Für die Verhandlungen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^7].
 
 ###### § 44 \* …
 
@@ -541,7 +543,7 @@ beschliesst:
 
 ###### § 61 b) Verfahren aa) Obligatorisches Referendum
 
-<sup>1</sup> Unterliegt der Gegenstand der Initiative dem obligatorischen Referendum, so ist innert eines Jahres seit Einreichung der Initiative die Urnenabstimmung anzuordnen. In Ausnahmefällen kann beim Departement des Innern[^7] um eine Fristverlängerung nachgesucht werden.
+<sup>1</sup> Unterliegt der Gegenstand der Initiative dem obligatorischen Referendum, so ist innert eines Jahres seit Einreichung der Initiative die Urnenabstimmung anzuordnen. In Ausnahmefällen kann beim Departement des Innern[^8] um eine Fristverlängerung nachgesucht werden.
 
 <sup>2</sup> Ist das Initiativbegehren in der Form einer allgemeinen Anregung gestellt und stimmt der Einwohnerrat demselben zu, so ist eine entsprechende Vorlage auszuarbeiten und diese zur Abstimmung zu unterbreiten.
 
@@ -571,7 +573,7 @@ beschliesst:
 
 <sup>4</sup> Die Wahl erfolgt nach den Grundsätzen für die Wahl des Grossen Rates. Die Festlegung eines Quorums ist nicht zulässig. Organisation und Vorverfahren der Wahl regelt der Regierungsrat durch Verordnung. \*
 
-<sup>5</sup> Die Gemeindeordnung kann die Vertretung längerfristig verhinderter Mitglieder des Einwohnerrates vorsehen. Die Bestimmungen über die Vertretung längerfristig verhinderter Mitglieder des Grossen Rates gemäss § 7a des Gesetzes über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung (Geschäftsverkehrsgesetz, GVG) vom 19. Juni 1990[^8] kommen sinngemäss zur Anwendung. \*
+<sup>5</sup> Die Gemeindeordnung kann die Vertretung längerfristig verhinderter Mitglieder des Einwohnerrates vorsehen. Die Bestimmungen über die Vertretung längerfristig verhinderter Mitglieder des Grossen Rates gemäss § 7a des Gesetzes über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung (Geschäftsverkehrsgesetz, GVG) vom 19. Juni 1990[^9] kommen sinngemäss zur Anwendung. \*
 
 ###### § 66 2. Zuständigkeit
 
@@ -622,7 +624,7 @@ beschliesst:
 
 ###### § 71a \* I. Reorganisation der Verwaltung; Versuche
 
-<sup>1</sup> Gemeindeversammlung oder Einwohnerrat können befristete Versuche zur Reorganisation der Verwaltungsführung und ‑organisation (Pilotprojekte) beschliessen. Der Gemeinderat informiert das Departement des Innern[^9] über die Versuche.
+<sup>1</sup> Gemeindeversammlung oder Einwohnerrat können befristete Versuche zur Reorganisation der Verwaltungsführung und ‑organisation (Pilotprojekte) beschliessen. Der Gemeinderat informiert das Departement des Innern[^10] über die Versuche.
 
 <sup>2</sup> Der Regierungsrat kann Ausnahmen von den Bestimmungen dieses Gesetzes zulassen, soweit solche für die Versuche erforderlich sind.
 
@@ -1210,7 +1212,7 @@ beschliesst:
 <sup>1</sup> Das zuständige Departement
 
 - a) vollzieht die staatliche Aufsicht über die kommunalen Haushalte,
-- b) stellt die Kontenpläne nach den Vorgaben des Kontenrahmens des Harmonisierten Rechnungsmodells 2[^10] auf,
+- b) stellt die Kontenpläne nach den Vorgaben des Kontenrahmens des Harmonisierten Rechnungsmodells 2[^11] auf,
 - c) \* prüft die Budgets und Jahresrechnungen sowie die Aufgaben- und Finanzplanungen,
 - d) ordnet die erforderlichen Massnahmen an bei mangelhaften und nicht ordnungsgemässen Budgets und Rechnungen sowie in denjenigen Fällen, in denen aufgrund des Budgets und der Aufgaben- und Finanzplanung Anhaltspunkte dafür bestehen, dass die Einhaltung der Finanzierungsvorschriften in den Folgejahren nicht mehr gewährleistet ist,
 - e) führt in Zusammenarbeit mit den zuständigen Fachorganisationen die erforderlichen Aus- und Weiterbildungskurse durch,
@@ -1328,7 +1330,7 @@ beschliesst:
 
 <sup>1</sup> Entscheide der Organe von Gemeinden, Gemeindeverbänden sowie selbstständigen öffentlich-rechtlichen Gemeindeanstalten und interkommunalen Gemeindeanstalten können innert 30 Tagen seit Eröffnung mit Verwaltungsbeschwerde angefochten werden. \*
 
-<sup>2</sup> Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^11], insbesondere betreffend Legitimation, Beschwerdeschrift und Beschwerdegründe.
+<sup>2</sup> Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^12], insbesondere betreffend Legitimation, Beschwerdeschrift und Beschwerdegründe.
 
 ###### § 106 II. Gemeindebeschwerde, 1. Grundsatz, Beschwerdegründe
 
@@ -1347,7 +1349,7 @@ beschliesst:
 
 <sup>3</sup> Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege sind auf die Gemeindebeschwerde insoweit anwendbar, als dies mit deren besonderer Natur vereinbar ist.
 
-<sup>4</sup> Für Beschwerden gegen nach den Bestimmungen des Gesetzes über Wahlen und Abstimmungen[^12] durchzuführende Wahlen und Abstimmungen gelten die besonderen Vorschriften des genannten Gesetzes.
+<sup>4</sup> Für Beschwerden gegen nach den Bestimmungen des Gesetzes über Wahlen und Abstimmungen[^13] durchzuführende Wahlen und Abstimmungen gelten die besonderen Vorschriften des genannten Gesetzes.
 
 ###### § 108 \* …
 
@@ -1389,28 +1391,28 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse und Bestimmungen aufgehoben, insbesondere:
 
-- a) das Gesetz über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841[^13], unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz 2;
-- b) das Gesetz über die ausserordentliche Gemeindeorganisation vom 15. Mai 1962[^14];
-- c) das Gesetz über die Verwendung der Gemeindegüter vom 30. November 1866[^15];
-- d) § 25 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März 1854[^16];
-- e) § 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung gemäss Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des Gesetzes über Wahlen und Abstimmungen vom 6. September 1937[^17];
-- f) § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971[^18];
-- g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919[^19] sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz[^20];
-- h) § 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936[^21];
-- i) die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die ausserordentliche Gemeindeorganisation[^22];
-- k) die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes über Wahlen und Abstimmungen[^23].
+- a) das Gesetz über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841[^14], unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz 2;
+- b) das Gesetz über die ausserordentliche Gemeindeorganisation vom 15. Mai 1962[^15];
+- c) das Gesetz über die Verwendung der Gemeindegüter vom 30. November 1866[^16];
+- d) § 25 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März 1854[^17];
+- e) § 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung gemäss Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des Gesetzes über Wahlen und Abstimmungen vom 6. September 1937[^18];
+- f) § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971[^19];
+- g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919[^20] sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz[^21];
+- h) § 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936[^22];
+- i) die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die ausserordentliche Gemeindeorganisation[^23];
+- k) die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes über Wahlen und Abstimmungen[^24].
 
-<sup>2</sup> Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz über die Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 und 26–36 des Gesetzes über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841 für die Ortsbürgergemeinden weiter, sinngemäss auch die Vorschriften des vorliegenden Gesetzes über die Gemeinderäte den Finanzhaushalt und die Aufsicht.[^24]
+<sup>2</sup> Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz über die Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 und 26–36 des Gesetzes über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841 für die Ortsbürgergemeinden weiter, sinngemäss auch die Vorschriften des vorliegenden Gesetzes über die Gemeinderäte den Finanzhaushalt und die Aufsicht.[^25]
 
 ###### § 115 IV. Änderung bisherigen Rechts 1. Einführungsgesetz zum Zivilgesetzbuch
 
-<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. März 1911[^25] wird wie folgt geändert:
+<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. März 1911[^26] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
 ###### § 116 2. Bürgerrechtsgesetz
 
-<sup>1</sup> Das Gesetz über das Bürgerrecht vom 29. Oktober 1940[^26] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über das Bürgerrecht vom 29. Oktober 1940[^27] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1420,7 +1422,7 @@ beschliesst:
 
 ###### § 117a \* 4. Finanzausgleichsgesetz
 
-<sup>1</sup> Das Finanzausgleichsgesetz vom 29. Juni 1983[^27] wird wie folgt geändert:
+<sup>1</sup> Das Finanzausgleichsgesetz vom 29. Juni 1983[^28] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1464,7 +1466,7 @@ i.V. Salm
 
 *Angenommen in der Volksabstimmung vom 2. März 1980.*
 
-*Inkrafttreten: 1. Juli 1981*[^28]
+*Inkrafttreten: 1. Juli 1981*[^29]
 
 Bd. 10 S. 169
 
@@ -1749,6 +1751,7 @@ Bd. 10 S. 169
 | 17.06.2025 | 01.01.2026 | § 69 Abs. 2 | eingefügt | 2025/08-04 |
 | 17.06.2025 | 01.01.2026 | § 69 Abs. 3 | eingefügt | 2025/08-04 |
 | 17.06.2025 | 01.01.2026 | § 69 Abs. 4 | eingefügt | 2025/08-04 |
+| 23.09.2025 | 01.08.2026 | § 39 Abs. 2<sup>bis</sup> | eingefügt | 2026/05-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1821,6 +1824,7 @@ Bd. 10 S. 169
 | § 39 | 20.05.2003 | 01.01.2004 | Titel geändert | 2003 S. 300 |
 | § 39 Abs. 1 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 300 |
 | § 39 Abs. 2 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 300 |
+| § 39 Abs. 2<sup>bis</sup> | 23.09.2025 | 01.08.2026 | eingefügt | 2026/05-01 |
 | § 39 Abs. 3 | 20.05.2003 | 01.01.2004 | eingefügt | 2003 S. 300 |
 | § 40 | 21.09.2010 | 01.07.2011 | Titel geändert | 2011/3-08 |
 | § 40 Abs. 1 | 16.05.2000 | 01.04.2001 | geändert | 2000 S. 245 |
@@ -2037,26 +2041,27 @@ Bd. 10 S. 169
 [^3]: Heute: Gesetz über die politischen Rechte vom (GPR) 10. März 1992 (SAR 131.100)
 [^4]: Heute: Departement Volkswirtschaft und Inneres
 [^5]: SAR 531.200
-[^6]: SAR 271.200
-[^7]: Heute: Departement Volkswirtschaft und Inneres
-[^8]: SAR 152.200
-[^9]: Heute: Departement Volkswirtschaft und Inneres
-[^10]: Konferenz der Kantonalen Finanzdirektoren; Handbuch Harmonisiertes Rechnungsmodell für die Kantone und Gemeinden HRM2
-[^11]: SAR 271.200
-[^12]: Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR 131.100)
-[^13]: AGS Bd. 1 S. 57
-[^14]: AGS Bd. 5 S. 359
-[^15]: AGS Bd. 1 S. 232
-[^16]: AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
-[^17]: AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
-[^18]: AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
-[^19]: AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
-[^20]: AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
-[^21]: AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
-[^22]: AGS Bd. 6 S. 139
-[^23]: AGS Bd. 6 S. 475
-[^24]: Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 (SAR 171.200).
-[^25]: SAR 210.100
-[^26]: AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
-[^27]: AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
-[^28]: RRB vom 11. August 1980 (AGS Bd. 10 S. 216).
+[^6]: SAR 421.100
+[^7]: SAR 271.200
+[^8]: Heute: Departement Volkswirtschaft und Inneres
+[^9]: SAR 152.200
+[^10]: Heute: Departement Volkswirtschaft und Inneres
+[^11]: Konferenz der Kantonalen Finanzdirektoren; Handbuch Harmonisiertes Rechnungsmodell für die Kantone und Gemeinden HRM2
+[^12]: SAR 271.200
+[^13]: Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR 131.100)
+[^14]: AGS Bd. 1 S. 57
+[^15]: AGS Bd. 5 S. 359
+[^16]: AGS Bd. 1 S. 232
+[^17]: AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
+[^18]: AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
+[^19]: AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
+[^20]: AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
+[^21]: AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
+[^22]: AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
+[^23]: AGS Bd. 6 S. 139
+[^24]: AGS Bd. 6 S. 475
+[^25]: Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 (SAR 171.200).
+[^26]: SAR 210.100
+[^27]: AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
+[^28]: AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
+[^29]: RRB vom 11. August 1980 (AGS Bd. 10 S. 216).
