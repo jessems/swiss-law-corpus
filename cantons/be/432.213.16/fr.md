@@ -3,160 +3,102 @@ jurisdiction: "BE"
 number: "432.213.16"
 title: "Direktionsverordnung über den Lehrplan 21 des Kantons Bern"
 lang: "fr"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/253816/fr"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24125"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
-
-432.213.16
-
 Direktionsverordnung über den Lehrplan 21 des Kantons Bern (DVLP 21)
-du 23.06.2016 (état au 01.08.2022)
+
+du 23.06.2016 (état au 01.08.2026)
 
 Die Erziehungsdirektion des Kantons Bern,
-gestützt auf Artikel 12 und 74 Absatz 2 des Volksschulgesetzes vom 19. März
-1992 (VSG)1) sowie auf Artikel 27 Buchstabe a der Volksschulverordnung vom
-10. Januar 2013 (VSV)2),
+
+gestützt auf Artikel 12 und 74 Absatz 2 des Volksschulgesetzes vom 19. März 1992 (VSG)[^1] sowie auf Artikel 27 Buchstabe a der Volksschulverordnung vom 10. Januar 2013 (VSV)[^2],
+
 beschliesst:
-Art. 1 Geltungsbereich
-1
-Der im Anhang 1 veröffentlichte Lehrplan 21 des Kantons Bern ist für alle öffentlichen deutschsprachigen Volksschulen im Kanton verbindlich.
-Art. 2 Inkrafttreten
-1
-Der Lehrplan 21 des Kantons Bern tritt wie folgt in Kraft:
-a
-b
-c
 
-für den Kindergarten und das 1. bis 7. Schuljahr: 1. August 2018,
-für das 8. Schuljahr: 1. August 2019,
-für das 9. Schuljahr: 1. August 2020.
+###### Art. 1 Geltungsbereich
 
-Art. 3 Aufhebung bisheriger Lehrpläne
-1
-Der Lehrplan Kindergarten für den deutschsprachigen Teil des Kantons Bern
-vom 22. November 1999 wird auf den 31. Juli 2018 aufgehoben.
-2
+<sup>1</sup> Der im Anhang 1 veröffentlichte Lehrplan 21 des Kantons Bern ist für alle öffentlichen deutschsprachigen Volksschulen im Kanton verbindlich.
 
-Der Lehrplan für die Volksschule des Kantons Bern 1995 wird wie folgt aufgehoben:
-a
-b
-c
+###### Art. 2 Inkrafttreten
 
-1)
+<sup>1</sup> Der Lehrplan 21 des Kantons Bern tritt wie folgt in Kraft:
 
-für die Primarstufe und das 7. Schuljahr: 31. Juli 2018,
-für das 8. Schuljahr: 31. Juli 2019,
-für das 9. Schuljahr: 31. Juli 2020.
+- a für den Kindergarten und das 1. bis 7. Schuljahr: 1. August 2018,
+- b für das 8. Schuljahr: 1. August 2019,
+- c für das 9. Schuljahr: 1. August 2020.
 
-BSG 432.210
-BSG 432.211.1
-* Tableaux des modifications à la fin du document
-16-047
-2)
+###### Art. 3 Aufhebung bisheriger Lehrpläne
 
-432.213.16
+<sup>1</sup> Der Lehrplan Kindergarten für den deutschsprachigen Teil des Kantons Bern vom 22. November 1999 wird auf den 31. Juli 2018 aufgehoben.
 
-2
+<sup>2</sup> Der Lehrplan für die Volksschule des Kantons Bern 1995 wird wie folgt aufgehoben:
 
-A1 Anhang 1: Lehrplan 21 des Kantons Bern
-Art. A1-1
-Erstfassung *
-1
-Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes vom
-18. Januar 1993 (PuG)3) in der Bernischen Amtlichen Gesetzessammlug nur in
-der Form eines Verweises veröffentlicht.
+- a für die Primarstufe und das 7. Schuljahr: 31. Juli 2018,
+- b für das 8. Schuljahr: 31. Juli 2019,
+- c für das 9. Schuljahr: 31. Juli 2020.
+
+# A1 Anhang 1: Lehrplan 21 des Kantons Bern
+
+###### Art. A1-1 Erstfassung \*
+
+<sup>1</sup> Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes vom 18. Januar 1993 (PuG)[^3] in der Bernischen Amtlichen Gesetzessammlug nur in der Form eines Verweises veröffentlicht.
+
 Er kann bei der folgenden Stelle bezogen werden:
+
 Schulverlag plus AG
+
 Belpstrasse 48
+
 Postfach 366
+
 3000 Bern 14
+
 www.schulverlag.ch
+
 Er ist auch auf Internet verfügbar unter:
+
 http://be.lehrplan.ch
 
-Art. A1-2 *
-Änderung vom 30. Juni 2022
-1
-Die Änderung vom 30. Juni 2022 des Anhangs 1 Lehrplan 21 des Kantons
-Bern wird nur in Form eines Verweises veröffentlicht.
+###### Art. A1-2 \* Änderung vom 30. Juni 2022
+
+<sup>1</sup> Die Änderung vom 30. Juni 2022 des Anhangs 1 Lehrplan 21 des Kantons Bern wird nur in Form eines Verweises veröffentlicht.
+
 Sie ist auf Internet verfügbar unter:
+
 http://be.lehrplan.ch
 
-Bern, 23. Juni 2016
+###### Art. A1-3 \* Änderung vom 18. März 2026
 
-3)
+<sup>1</sup> Die Änderung vom 18. März 2026 des Anhangs 1 Lehrplan 21 des Kantons Bern wird nur in Form eines Verweises veröffentlicht.
 
-BSG 103.1
+Sie ist auf Internet verfügbar unter:
 
-Der Erziehungsdirektor: Pulver
+http://be.lehrplan.ch
 
-3
-
-432.213.16
+Bern, 23. Juni 2016 Der Erziehungsdirektor: Pulver
 
 Tableau des modifications par date de décision
-Décision
-23.06.2016
-22.06.2022
-22.06.2022
 
-Entrée en vigueur
-01.08.2018
-01.08.2022
-01.08.2022
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. A1-1
-Art. A1-2
-
-première version
-titre modifié
-introduit
-
-16-047
-22-058
-22-058
-
-432.213.16
-
-4
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 23.06.2016 | 01.08.2018 | Texte législatif | première version | 16-047 |
+| 22.06.2022 | 01.08.2022 | Art. A1-1 | titre modifié | 22-058 |
+| 22.06.2022 | 01.08.2022 | Art. A1-2 | introduit | 22-058 |
+| 18.03.2026 | 01.08.2026 | Art. A1-3 | introduit | 26-014 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 23.06.2016 | 01.08.2018 | première version | 16-047 |
+| Art. A1-1 | 22.06.2022 | 01.08.2022 | titre modifié | 22-058 |
+| Art. A1-2 | 22.06.2022 | 01.08.2022 | introduit | 22-058 |
+| Art. A1-3 | 18.03.2026 | 01.08.2026 | introduit | 26-014 |
 
-Texte législatif
-Art. A1-1
-Art. A1-2
-
-23.06.2016
-22.06.2022
-22.06.2022
-
-Entrée en vigueur
-01.08.2018
-01.08.2022
-01.08.2022
-
-Modification
-
-Référence ROB
-
-première version
-titre modifié
-introduit
-
-16-047
-22-058
-22-058
+[^1]: BSG 432.210
+[^2]: BSG 432.211.1
+[^3]: BSG 103.1
