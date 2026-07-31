@@ -3,23 +3,23 @@ jurisdiction: "BS"
 number: "292.110"
 title: "Verordnung zum Notariatsgesetz des Kantons Basel-Stadt"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/292.110/versions/3874/show_as_json"
+version: "2026-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/292.110/versions/6847/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4649"
 format: "lexwork"
 ---
 
 292.110
 
-Verordnung zum Notariatsgesetz des Kantons Basel-Stadt
+Verordnung zum Notariatsgesetz des Kantons Basel-Stadt \*
 
-(Notariatsverordnung, NoVo)
+(Notariatsverordnung, NotV)
 
-Vom 18. Dezember 2007 (Stand 1. Juli 2016)
+Vom 18. Dezember 2007 (Stand 1. August 2026)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 5a Abs. 2, § 13 Abs. 2, § 14, § 38 Abs. 2, § 56 Abs. 3 und § 57 Abs. 1 des Notariatsgesetzes des Kantons Basel-Stadt vom 18. Januar 2006[^1] und auf Antrag der Justizkommission, \*
+gestützt auf § 5a Abs. 2, § 13 Abs. 2, § 14, § 56 Abs. 3 und § 57 Abs. 1 des Notariatsgesetzes des Kantons Basel-Stadt vom 18. Januar 2006[^1] und auf Antrag der Justizkommission, \*
 
 beschliesst:
 
@@ -99,19 +99,7 @@ beschliesst:
 
 <sup>3</sup> Bei Beurkundungen für das Ausland können auf Begehren der Erschienenen Verfahrenserleichterungen des Staates beachtet werden, dessen materielles Recht die Beurkundung des Geschäfts verlangt.
 
-###### § 12 Audiovisuell koordinierte Versammlungen an verschiedenen Orten
-
-<sup>1</sup> Versammlungen, deren Teilnehmerinnen und Teilnehmer gleichzeitig an verschiedenen Orten tagen und miteinander audiovisuell verbunden sind, können unter den nachgenannten Voraussetzungen öffentlich beurkundet werden.
-
-<sup>2</sup> Für die Durchführung an verschiedenen Orten muss ein sachlicher Grund vorhanden sein. Er ist in der Urkunde anzugeben.
-
-<sup>3</sup> Die Versammlungsleitung muss an einem Versammlungsort innerhalb des Kantons erfolgen.
-
-<sup>4</sup> Befinden sich Tagungsorte in Kantonen oder Staaten, welche keine notarielle Amtstätigkeit auswärtiger Urkundspersonen zulassen, so soll die Notarin oder der Notar sicherstellen, dass keine Hoheitsrechte solcher anderer Gemeinwesen verletzt werden.
-
-<sup>5</sup> Die Notarin oder der Notar begleitet die Versammlung an der Seite der versammlungsleitenden Person. Die technischen Einrichtungen müssen so beschaffen sein, dass die Notarin oder der Notar während der Versammlung alle Wahrnehmungen der leitenden Person mitverfolgen kann. Von deren Standort aus müssen die Teilnehmerinnen und Teilnehmer an allen Tagungsorten überblickt werden können.
-
-<sup>6</sup> Die Notarin oder der Notar hat darauf zu achten, dass die Teilnehmerinnen und Teilnehmer an allen Tagungsorten die leitende Person entweder direkt oder durch audiovisuelle Übermittlung sehen und hören können.
+###### § 12 \* …
 
 ###### § 13 Elektronische Beglaubigungen und andere Vermerkbeurkundungen
 
@@ -281,16 +269,22 @@ KB 22.12.2007
 | 28.06.2016 | 01.07.2016 | § 9 Abs. 3 | geändert | KB 02.07.2016 |
 | 28.06.2016 | 01.07.2016 | § 16 Abs. 1, lit. b) | geändert | KB 02.07.2016 |
 | 28.06.2016 | 01.07.2016 | § 24 Abs. 1 | geändert | KB 02.07.2016 |
+| 30.06.2026 | 01.08.2026 | Erlasstitel | geändert | KB 4.7.2026 |
+| 30.06.2026 | 01.08.2026 | Ingress | geändert | KB 4.7.2026 |
+| 30.06.2026 | 01.08.2026 | § 12 | aufgehoben | KB 4.7.2026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.12.2007 | 01.01.2008 | Erstfassung | KB 22.12.2007 |
+| Erlasstitel | 30.06.2026 | 01.08.2026 | geändert | KB 4.7.2026 |
 | Ingress | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| Ingress | 30.06.2026 | 01.08.2026 | geändert | KB 4.7.2026 |
 | Titel I. | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 7 Abs. 1 | 20.01.2009 | 03.12.2009 | aufgehoben | - |
 | § 9 Abs. 3 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 12 | 30.06.2026 | 01.08.2026 | aufgehoben | KB 4.7.2026 |
 | § 16 | 06.12.2011 | 01.01.2011 | totalrevidiert | - |
 | § 16 Abs. 1, lit. b) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 17 | 06.12.2011 | 01.01.2011 | totalrevidiert | - |
