@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/165"
 title: "Verordnung vom 23. Februar 2022 über die internationale Zusammenarbeit und Mobilität in der Bildung (VIZMB)"
 short: "VIZMB"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/165/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2022-165-20240101-de-xml-3.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/165/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2022-165-20260801-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung <br>über die internationale Zusammenarbeit <br>und Mobilität in der
 
 (VIZMB)
 
-vom 23. Februar 2022 (Stand am 1. Januar 2024)
+vom 23. Februar 2022 (Stand am 1. August 2026)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 4 Absatz 4 und 11 des Bundesgesetzes <br>vom 25. September 2020[^1] <br>über die internationale Zusammenarbeit und Mobilität in der Bildung (BIZMB),
+gestützt auf die Artikel 4 Absatz 4, 6 Absätze 1 und 6 sowie Artikel 11 des Bundesgesetzes vom 25. September 2020[^1] über die internationale Zusammenarbeit und Mobilität in der Bildung (BIZMB),[^2]
 
 verordnet:
 
@@ -30,7 +30,36 @@ verordnet:
 Diese Verordnung regelt:
 
 - a. die Beitragsarten nach Artikel 4 Absätze 1 Buchstaben b–f und 2 BIZMB;
-- b. die Kompetenz zum Abschluss völkerrechtlicher Verträge von beschränkter Tragweite im Bereich der internationalen Zusammenarbeit in der Bildung.
+- b. die Kompetenz zum Abschluss völkerrechtlicher Verträge von beschränkter Tragweite im Bereich der internationalen Zusammenarbeit in der Bildung;
+- c.[^3] die nationale Agentur (Art. 6 BIZMB).
+
+# 1a. Kapitel:[^4] Nationale Agentur
+
+###### Art. 1a Bezeichnung der nationalen Agentur
+
+Die nationale Agentur ist die Stiftung «Movetia – Schweizerische Stiftung für die Förderung von Austausch und Mobilität».
+
+###### Art. 1b Genehmigung von Statuten und Reglementen der nationalen Agentur
+
+<sup>1</sup> Stellt die nationale Agentur bei der Eidgenössischen Stiftungsaufsicht (ESA) Antrag auf Genehmigung ihrer Statuten, holen das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF) und das Eidgenössische Departement des Innern (EDI) vor dem Entscheid der ESA beim Bundesrat das Einverständnis zur Genehmigung der Statuten ein.
+
+<sup>2</sup> Stellt die nationale Agentur bei der ESA Antrag auf Genehmigung von Reglementen, die Aufgaben regeln, für die Bundesmittel verwendet werden, holen das WBF und das EDI vor dem Entscheid der ESA beim Bundesrat das Einverständnis zur Genehmigung dieser Reglemente ein.
+
+###### Art. 1c Leistungsvereinbarung
+
+<sup>1</sup> Das Staatsekretariat für Bildung, Forschung und Innovation (SBFI) schliesst mit der nationalen Agentur eine Leistungsvereinbarung ab.
+
+<sup>2</sup>
+
+In der Leistungsvereinbarung wird insbesondere Folgendes festgelegt:
+
+- a. zu erbringende Leistungen;
+- b. Ziele;
+- c. Prioritäten;
+- d. finanzielle Vorgaben und leistungsbezogene Indikatoren;
+- e. Höchstbetrag der Abgeltung nach Artikel 6 Absatz 4 BIZMB und Auszahlungsmodalitäten;
+- f. Berichterstattung und Rechenschaftslegung über die Verwendung der Bundesmittel;
+- g. Folgen bei mangelhafter Zielerreichung.
 
 # 2. Kapitel: Beiträge für Bundesprogramme
 
@@ -102,14 +131,14 @@ Die nationale Agentur rechnet bei der Festlegung der Beiträge folgende Kostenpa
 
 <sup>4</sup>
 
-Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF) kann den Anhang anpassen aufgrund:
+Das WBF kann den Anhang anpassen aufgrund:[^5]
 
 - a. der Entwicklung der Lebenshaltungskosten an Destinationen der vorgesehenen Mobilitätsaktivitäten;
 - b. der Entwicklung der Pauschalen vergleichbarer internationaler Bildungsprogramme.
 
 ###### Art. 7 Prüfung undEntscheid
 
-<sup>1</sup> Die nationale Agentur prüft die Gesuche und legt sie dem Staatsekretariat für Bildung, Forschung und Innovation (SBFI) zum Entscheid vor. Dieses entscheidet in Form einer Verfügung.
+<sup>1</sup> Die nationale Agentur prüft die Gesuche und legt sie dem SBFI zum Entscheid vor. Dieses entscheidet in Form einer Verfügung.[^6]
 
 <sup>2</sup>
 
@@ -267,7 +296,7 @@ Einer Person kann unabhängig von ihrer Nationalität ein Stipendium zugesproche
 
 Die Kandidatin oder der Kandidat muss sich direkt bei der Hochschulinstitution nach deren Vorgaben um das Stipendium bewerben.
 
-###### Art. 19a[^2] Datenbearbeitung
+###### Art. 19a[^7] Datenbearbeitung
 
 <sup>1</sup> Für die Vergabe der Stipendien kann das SBFI elektronisch auf die betreffenden Bewerbungsdossiers zugreifen.
 
@@ -301,7 +330,7 @@ Es bearbeitet betreffend die Empfehlungsschreiben die folgenden Personendaten ü
 - d. Arbeitgeber;
 - e. Bezug der Referenzperson zur Kandidatin oder zum Kandidaten.
 
-###### Art. 19b[^3] Datenaufbewahrung und Löschung
+###### Art. 19b[^8] Datenaufbewahrung und Löschung
 
 <sup>1</sup> Die Daten betreffend das Collège d’Europe werden fünf Jahre und die Daten betreffend das EUI zehn Jahre nach dem Entscheid über die Vergabe eines Stipendiums anonymisiert oder gelöscht.
 
@@ -334,7 +363,7 @@ Das SBFI legt die Höhe der Stipendien gestützt auf die folgenden Kostenpauscha
 
 <sup>5</sup> Stimmt das SBFI dem Bezug nicht zu, so wird das Stipendium anteilsmässig nicht ausbezahlt oder zurückgefordert.
 
-###### Art. 22 Institutsbeiträge und Studiengebühren[^4]
+###### Art. 22 Institutsbeiträge und Studiengebühren[^9]
 
 <sup>1</sup> Das SBFI verfügt und entrichtet die Institutsbeiträge an das Collège d’Europe und an das EUI jährlich auf deren Antrag hin.
 
@@ -342,7 +371,7 @@ Das SBFI legt die Höhe der Stipendien gestützt auf die folgenden Kostenpauscha
 
 <sup>3</sup> Für das Collège d’Europe gilt das vom Verwaltungsrat des Collège d’Europe verabschiedete Budget während den vorangehenden vier Förderjahren.
 
-<sup>4</sup> Der Institutsbeitrag an das EUI wird auf der Grundlage der Anzahl bewilligter Stipendien pro Kohorte und Jahr festgelegt. Er wird mittels einer pauschalen Studiengebühr pro Stipendiaten und Stipendiatin in der Höhe von 12 000 Euro berechnet. Der Beitrag an die Studiengebühren kann jährlich an die Teuerung in Italien angepasst werden.[^5]
+<sup>4</sup> Der Institutsbeitrag an das EUI wird auf der Grundlage der Anzahl bewilligter Stipendien pro Kohorte und Jahr festgelegt. Er wird mittels einer pauschalen Studiengebühr pro Stipendiaten und Stipendiatin in der Höhe von 12 000 Euro berechnet. Der Beitrag an die Studiengebühren kann jährlich an die Teuerung in Italien angepasst werden.[^10]
 
 ###### Art. 23 Auszahlung
 
@@ -463,7 +492,7 @@ Sie besteht aus den folgenden Mitgliedern:
 
 ###### Art. 34
 
-<sup>1</sup> Das WBF ist befugt, im Rahmen der internationalen Zusammenarbeit in der Bildung völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^6] abzuschliessen.
+<sup>1</sup> Das WBF ist befugt, im Rahmen der internationalen Zusammenarbeit in der Bildung völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^11] abzuschliessen.
 
 <sup>2</sup> Es kann diese Kompetenz dem SBFI übertragen.
 
@@ -471,11 +500,11 @@ Sie besteht aus den folgenden Mitgliedern:
 
 ###### Art. 35 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 18. September 2015[^7] über die internationale Zusammenarbeit im Bereich der Bildung, der Berufsbildung, der Jugend und der Mobilitätsförderung wird aufgehoben.
+Die Verordnung vom 18. September 2015[^12] über die internationale Zusammenarbeit im Bereich der Bildung, der Berufsbildung, der Jugend und der Mobilitätsförderung wird aufgehoben.
 
 ###### Art. 36 Änderung eines anderen Erlasses
 
-…[^8]
+…[^13]
 
 ###### Art. 37 Inkrafttreten
 
@@ -583,10 +612,15 @@ Anhang
 | Pro Mobilität für Einzelpersonen mit besonderen Bedürfnissen (effektive Kosten, maximal) | 12 000 |
 
 [^1]: SR 414.51
-[^2]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 712).
-[^3]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 712).
-[^4]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 712).
-[^5]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 712).
-[^6]: SR 172.010
-[^7]: [AS 2015 3923]
-[^8]: Die Änderung kann unter AS 2022 165 konsultiert werden.
+[^2]: Fassung gemäss Ziff. I der V vom 19. Juni 2026, in Kraft seit 1. Aug. 2026 (AS 2026 362).
+[^3]: Eingefügt durch Ziff. I der V vom 19. Juni 2026, in Kraft seit 1. Aug. 2026 (AS 2026 362).
+[^4]: Eingefügt durch Ziff. I der V vom 19. Juni 2026, in Kraft seit 1. Aug. 2026 (AS 2026 362).
+[^5]: Fassung gemäss Ziff. I der V vom 19. Juni 2026, in Kraft seit 1. Aug. 2026 (AS 2026 362).
+[^6]: Fassung gemäss Ziff. I der V vom 19. Juni 2026, in Kraft seit 1. Aug. 2026 (AS 2026 362).
+[^7]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 712).
+[^8]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 712).
+[^9]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 712).
+[^10]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 712).
+[^11]: SR 172.010
+[^12]: [AS 2015 3923]
+[^13]: Die Änderung kann unter AS 2022 165 konsultiert werden.

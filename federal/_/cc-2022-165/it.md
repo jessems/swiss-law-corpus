@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/165"
 title: "Ordinanza del 23 febbraio 2022 sulla cooperazione e la mobilità internazionali in materia di formazione (OCMIF)"
 short: "OCMIF"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/165/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2022-165-20240101-it-xml-3.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/165/20260801/it/xml/fedlex-data-admin-ch-eli-cc-2022-165-20260801-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza <br>sulla cooperazione e la mobilità internazionali <br>in materia di
 
 (OCMIF)
 
-del 23 febbraio 2022 (Stato 1° gennaio 2024)
+del 23 febbraio 2022 (Stato 1° agosto 2026)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 4 capoverso 4 e 11 della legge federale del 25 settembre 2020[^1] sulla cooperazione e la mobilità internazionali in materia di formazione (LCMIF),
+visti gli articoli 4 capoverso 4, 6 capoversi 1 e 6 nonché l’articolo 11 della legge federale del 25 settembre 2020[^1] sulla cooperazione e la mobilità internazionali in materia di formazione (LCMIF),[^2]
 
 ordina:
 
@@ -30,7 +30,36 @@ ordina:
 La presente ordinanza disciplina:
 
 - a. i tipi di sussidi di cui all’articolo 4 capoversi 1 lettere b–f e 2 LCMIF;
-- b. la competenza di concludere trattati internazionali di portata limitata concernenti la cooperazione internazionale in materia di formazione.
+- b. la competenza di concludere trattati internazionali di portata limitata concernenti la cooperazione internazionale in materia di formazione;
+- c.[^3] l’agenzia nazionale (art. 6 LCMIF).
+
+# Capitolo 1a:[^4] Agenzia nazionale
+
+###### Art. 1a Designazione dell’agenzia nazionale
+
+L’agenzia nazionale è la fondazione «Movetia – Fondazione svizzera per la promozione degli scambi e della mobilità».
+
+###### Art. 1b Approvazione degli statuti e dei regolamenti dell’agenzia nazionale
+
+<sup>1</sup> Quando l’agenzia nazionale sottopone all’Autorità federale di vigilanza sulle fondazioni (AVF) una domanda di approvazione dei propri statuti, prima che l’AVF decida, il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) e il Dipartimento federale dell’interno (DFI) chiedono al Consiglio federale il suo consenso all’approvazione degli statuti.
+
+<sup>2</sup> Quando l’agenzia nazionale sottopone all’AVF una domanda di approvazione di regolamenti che disciplinano compiti per i quali sono impiegati fondi federali, prima che l’AVF decida, il DEFR e il DFI chiedono al Consiglio federale il suo consenso all’approvazione di tali regolamenti.
+
+###### Art. 1c Convenzione sulle prestazioni
+
+<sup>1</sup> La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) conclude con l’agenzia nazionale una convenzione sulle prestazioni.
+
+<sup>2</sup>
+
+La convenzione sulle prestazioni definisce in particolare:
+
+- a. le prestazioni da fornire;
+- b. gli obiettivi;
+- c. le priorità;
+- d. le prescrizioni finanziarie e gli indicatori basati sulle prestazioni;
+- e. l’importo massimo dell’indennità di cui all’articolo 6 capoverso 4 LCMIF e le modalità di versamento;
+- f. la presentazione di rapporti e la rendicontazione sull’utilizzo dei fondi federali;
+- g. le conseguenze in caso di mancato raggiungimento degli obiettivi.
 
 # Capitolo 2: Sussidi per programmi della Confederazione
 
@@ -102,14 +131,14 @@ Nel determinare i sussidi, l’agenzia nazionale computa i costi forfettari segu
 
 <sup>4</sup>
 
-Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) può adeguare l’allegato in base ai criteri seguenti:
+Il DEFR può adeguare l’allegato in base ai criteri seguenti:[^5]
 
 - a. l’evoluzione del costo della vita nelle destinazioni delle attività di mobilità previste;
 - b. l’evoluzione degli importi forfettari di programmi internazionali paragonabili in materia di formazione.
 
 ###### Art. 7 Esame e decisione
 
-<sup>1</sup> L’agenzia nazionale esamina le domande e le sottopone alla Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) per decisione. Quest’ultima si pronuncia mediante decisione.
+<sup>1</sup> L’agenzia nazionale esamina le domande e le sottopone alla SEFRI per decisione. Quest’ultima si pronuncia mediante decisione.[^6]
 
 <sup>2</sup>
 
@@ -267,7 +296,7 @@ Una borsa di studio può essere assegnata a chiunque soddisfi le condizioni segu
 
 I candidati devono presentare la loro candidatura per una borsa di studio direttamente all’istituto universitario conformemente alle sue direttive in materia.
 
-###### Art. 19a[^2] Trattamento dei dati
+###### Art. 19a[^7] Trattamento dei dati
 
 <sup>1</sup> Nell’ambito dell’assegnazione delle borse di studio, la SEFRI può accedere per via elettronica ai relativi dossier di candidatura.
 
@@ -301,7 +330,7 @@ Per quanto riguarda le lettere di raccomandazione, tratta i seguenti dati person
 - d. datore di lavoro;
 - e. rapporto della persona indicata come referenza con il candidato.
 
-###### Art. 19b[^3] Conservazione e cancellazione dei dati
+###### Art. 19b[^8] Conservazione e cancellazione dei dati
 
 <sup>1</sup> I dati sono resi anonimi o cancellati cinque anni dopo la decisione di assegnazione di una borsa di studio presso il Collegio d’Europa e dieci anni dopo la decisione di assegnazione di una borsa di studio presso l’IUE.
 
@@ -334,7 +363,7 @@ La SEFRI stabilisce l’ammontare delle borse di studio sulla base dei costi for
 
 <sup>5</sup> Se la SEFRI non autorizza il ricorso a fonti di finanziamento supplementari, la borsa di studio viene ridotta in modo proporzionale o ne viene chiesta la restituzione proporzionale.
 
-###### Art. 22 Sussidi agli istituti e tasse universitarie[^4]
+###### Art. 22 Sussidi agli istituti e tasse universitarie[^9]
 
 <sup>1</sup> La SEFRI decide e versa annualmente sussidi al Collegio d’Europa e all’IUE su loro richiesta.
 
@@ -342,7 +371,7 @@ La SEFRI stabilisce l’ammontare delle borse di studio sulla base dei costi for
 
 <sup>3</sup> Tiene inoltre conto del preventivo approvato dal Consiglio d’amministrazione del Collegio d’Europa per i quattro anni di promozione precedenti.
 
-<sup>4</sup> Il sussidio destinato all’IUE è calcolato sulla base del numero di borse di studio approvate per coorte e per anno. Il calcolo si fonda su una tassa universitaria forfettaria di 12 000 euro per ogni borsista. L’importo delle tasse universitarie può essere adeguato annualmente al rincaro in Italia.[^5]
+<sup>4</sup> Il sussidio destinato all’IUE è calcolato sulla base del numero di borse di studio approvate per coorte e per anno. Il calcolo si fonda su una tassa universitaria forfettaria di 12 000 euro per ogni borsista. L’importo delle tasse universitarie può essere adeguato annualmente al rincaro in Italia.[^10]
 
 ###### Art. 23 Versamento
 
@@ -463,7 +492,7 @@ Sono impiegati per:
 
 ###### Art. 34
 
-<sup>1</sup> Il DEFR è autorizzato a concludere, nel quadro della cooperazione internazionale in materia di formazione, trattati internazionali di portata limitata ai sensi dell’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^6] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>1</sup> Il DEFR è autorizzato a concludere, nel quadro della cooperazione internazionale in materia di formazione, trattati internazionali di portata limitata ai sensi dell’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^11] sull’organizzazione del Governo e dell’Amministrazione.
 
 <sup>2</sup> Il DEFR può delegare tale competenza alla SEFRI.
 
@@ -471,11 +500,11 @@ Sono impiegati per:
 
 ###### Art. 35 Abrogazione di un altro atto normativo
 
-L’ordinanza del 18 settembre 2015[^7] sulla cooperazione internazionale in materia di educazione, formazione professionale, gioventù e mobilità è abrogata.
+L’ordinanza del 18 settembre 2015[^12] sulla cooperazione internazionale in materia di educazione, formazione professionale, gioventù e mobilità è abrogata.
 
 ###### Art. 36 Modifica di un altro atto normativo
 
-...[^8]
+...[^13]
 
 ###### Art. 37 Entrata in vigore
 
@@ -583,10 +612,15 @@ Allegato
 | Per mobilità per singole persone con esigenze particolari (costi effettivi, importo massimo) | 12 000 |
 
 [^1]: RS 414.51
-[^2]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 712).
-[^3]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 712).
-[^4]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 712).
-[^5]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 712).
-[^6]: RS 172.010
-[^7]: [RU 2015 3923]
-[^8]: La mod. può essere consultata alla RU 2022 165.
+[^2]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2026, in vigore dal 1° ago. 2026 (RU 2026 362).
+[^3]: Introdotta dalla cifra I dell’O del 19 giu. 2026, in vigore dal 1° ago. 2026 (RU 2026 362).
+[^4]: Introdotto dalla cifra I dell’O del 19 giu. 2026, in vigore dal 1° ago. 2026 (RU 2026 362).
+[^5]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2026, in vigore dal 1° ago. 2026 (RU 2026 362).
+[^6]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2026, in vigore dal 1° ago. 2026 (RU 2026 362).
+[^7]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 712).
+[^8]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 712).
+[^9]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 712).
+[^10]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 712).
+[^11]: RS 172.010
+[^12]: [RU 2015 3923]
+[^13]: La mod. può essere consultata alla RU 2022 165.

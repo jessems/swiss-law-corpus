@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/165"
 title: "Ordonnance du 23 février 2022 sur la coopération et la mobilité internationales en matière de formation (OCMIF)"
 short: "OCMIF"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/165/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-165-20240101-fr-xml-3.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/165/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2022-165-20260801-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance <br>sur la coopération et la mobilité internationales <br>en matiè
 
 (OCMIF)
 
-du 23 février 2022 (État le 1<sup>er</sup> janvier 2024)
+du 23 février 2022 (État le 1<sup>er</sup> août 2026)
 
 Le Conseil fédéral suisse,
 
-vu les art. 4, al. 4, et 11 de la loi fédérale du 25 septembre 2020 sur la coopération <br>et la mobilité internationales en matière de formation (LCMIF)[^1],
+vu les art. 4, al. 4, 6, al. 1 et 6, et l’art. 11 de la loi fédérale du 25 septembre 2020 sur la coopération et la mobilité internationales en matière de formation (LCMIF)[^1],[^2]
 
 arrête:
 
@@ -30,7 +30,36 @@ arrête:
 La présente ordonnance règle:
 
 - a. les types de soutien visés à l’art. 4, al. 1, let. b à f, et 2, LCMIF;
-- b. la compétence de conclure des traités internationaux de portée mineure dans le domaine de la coopération internationale en matière de formation.
+- b. la compétence de conclure des traités internationaux de portée mineure dans le domaine de la coopération internationale en matière de formation;
+- c.[^3] l’agence nationale (art. 6 LCMIF).
+
+# Chapitre 1a[^4] Agence nationale
+
+###### Art. 1a Désignation de l’agence nationale
+
+L’agence nationale est «Movetia – Fondation suisse pour la promotion des échanges et de la mobilité».
+
+###### Art. 1b Approbation des statuts et de règlements de l’agence nationale
+
+<sup>1</sup> Si l’agence nationale soumet une demande d’approbation de ses statuts à l’Autorité fédérale de surveillance des fondations (ASF), le Département fédéral de l’économie, de la formation et de la recherche (DEFR) et le Département fédéral de l’intérieur (DFI) demandent l’accord du Conseil fédéral concernant l’approbation des statuts avant que l’ASF ne rende sa décision.
+
+<sup>2</sup> Si l’agence nationale soumet à l’ASF une demande d’approbation de règlements qui portent sur des tâches pour lesquelles des contributions fédérales sont utilisées, le DEFR et le DFI demandent l’accord du Conseil fédéral concernant l’approbation de ces règlements avant que l’ASF ne rende sa décision.
+
+###### Art. 1c Convention de prestations
+
+<sup>1</sup> Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) conclut une convention de prestations avec l’agence nationale.
+
+<sup>2</sup>
+
+La convention de prestations définit en particulier:
+
+- a. les prestations à fournir;
+- b. les objectifs;
+- c. les priorités;
+- d. les directives financières et les indicateurs axés sur les prestations;
+- e. le montant maximal des indemnisations au sens de l’art. 6, al. 4, LCMIF et les modalités de versement;
+- f. l’établissement de rapports et l’obligation de rendre des comptes sur l’utilisation des contributions fédérales;
+- g. les conséquences en cas de réalisation insuffisante des objectifs.
 
 # Chapitre 2 C <br>Contributions dans le cadre de programmes de la Confédération
 
@@ -102,14 +131,14 @@ L’agence nationale prend en compte les coûts forfaitaires ci-après lors de l
 
 <sup>4</sup>
 
-Le Département fédéral de l’économie, de la formation et de la recherche (DEFR) peut adapter l’annexe en fonction des critères suivants:
+Le DEFR peut adapter l’annexe en fonction des critères suivants:[^5]
 
 - a. l’évolution du coût de la vie sur les lieux de destination prévus pour les activités de mobilité;
 - b. l’évolution des forfaits de programmes internationaux comparables en matière de formation.
 
 ###### Art. 7 Examen et décision
 
-<sup>1</sup> L’agence nationale examine les demandes et les soumet au Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI). Celui-ci statue par voie de décision.
+<sup>1</sup> L’agence nationale examine les demandes et les soumet SEFRI. Celui-ci statue par voie de décision.[^6]
 
 <sup>2</sup>
 
@@ -267,7 +296,7 @@ Toute personne qui remplit les conditions ci-après peut prétendre à une bours
 
 Les candidats doivent déposer leur demande de bourse directement auprès des instituts universitaires en tenant compte de leurs directives en la matière.
 
-###### Art. 19a[^2] Traitement des données
+###### Art. 19a[^7] Traitement des données
 
 <sup>1</sup> Dans le cadre de l’octroi des bourses, le SEFRI peut accéder électroniquement aux dossiers de candidature concernés.
 
@@ -301,7 +330,7 @@ En ce qui concerne les lettres de recommandation, il traite les données personn
 - d. employeur;
 - e. lien de la personne de référence avec le candidat.
 
-###### Art. 19b[^3] Conservation et effacement des données
+###### Art. 19b[^8] Conservation et effacement des données
 
 <sup>1</sup> Les données sont anonymisées ou effacées cinq ans après la décision d’octroi d’une bourse au Collège d’Europe et dix ans après la décision d’octroi d’une bourse à l’IUE.
 
@@ -334,7 +363,7 @@ Le SEFRI fixe le montant des bourses sur la base des coûts forfaitaires suivant
 
 <sup>5</sup> Si le SEFRI refuse le recours à des sources de financements supplémentaires, il met fin au versement de la bourse d’excellence ou exige son remboursement au *prorata*.
 
-###### Art. 22 Contributions aux instituts et taxes d’études[^4]
+###### Art. 22 Contributions aux instituts et taxes d’études[^9]
 
 <sup>1</sup> Le SEFRI fixe par voie de décision et octroie chaque année, à leur demande, des contributions au Collège d’Europe et à l’IUE.
 
@@ -342,7 +371,7 @@ Le SEFRI fixe le montant des bourses sur la base des coûts forfaitaires suivant
 
 <sup>3</sup> Il tient également compte du budget adopté par le Conseil d’administration du Collège d’Europe pour les quatre années d’encouragement précédentes.
 
-<sup>4</sup> La contribution à l’IUE est calculée sur la base du nombre de bourses approuvées par cohorte et par année. Le calcul se fonde sur une taxe d’études forfaitaire de 12 000 euros par personne bénéficiant d’une bourse. Le montant des taxes d’études peut être adapté annuellement au renchérissement en Italie.[^5]
+<sup>4</sup> La contribution à l’IUE est calculée sur la base du nombre de bourses approuvées par cohorte et par année. Le calcul se fonde sur une taxe d’études forfaitaire de 12 000 euros par personne bénéficiant d’une bourse. Le montant des taxes d’études peut être adapté annuellement au renchérissement en Italie.[^10]
 
 ###### Art. 23 Versement des bourses
 
@@ -463,7 +492,7 @@ Elle est composée des membres suivants:
 
 ###### Art. 34
 
-<sup>1</sup> Le DEFR est autorisé à conclure, dans le cadre de la coopération internationale en matière de formation, des traités internationaux de portée mineure au sens de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^6].
+<sup>1</sup> Le DEFR est autorisé à conclure, dans le cadre de la coopération internationale en matière de formation, des traités internationaux de portée mineure au sens de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^11].
 
 <sup>2</sup> Il peut déléguer cette compétence au SEFRI.
 
@@ -471,11 +500,11 @@ Elle est composée des membres suivants:
 
 ###### Art. 35 Abrogation d’un autre acte
 
-L’ordonnance du 18 septembre 2015 relative à la coopération internationale en matière d’éducation, de formation professionnelle, de jeunesse et de mobilité[^7] est abrogée.
+L’ordonnance du 18 septembre 2015 relative à la coopération internationale en matière d’éducation, de formation professionnelle, de jeunesse et de mobilité[^12] est abrogée.
 
 ###### Art. 36 Modification d’un autre acte
 
-…[^8]
+…[^13]
 
 ###### Art. 37 Entrée en vigueur
 
@@ -583,10 +612,15 @@ Annexe
 | Par activité de mobilité pour les particuliers ayant des besoins particuliers (coûts effectifs, au maximum) | 12 000 |
 
 [^1]: RS 414.51
-[^2]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 712).
-[^3]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 712).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 712).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 712).
-[^6]: RS 172.010
-[^7]: [RO 2015 3923]
-[^8]: La mod. peut être consultée au RO 2022 165.
+[^2]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2026, en vigueur depuis le 1er août 2026 (RO 2026 362).
+[^3]: Introduite par le ch. I de l’O du 19 juin 2026, en vigueur depuis le 1er août 2026 (RO 2026 362).
+[^4]: Introduit par le ch. I de l’O du 19 juin 2026, en vigueur depuis le 1er août 2026 (RO 2026 362).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2026, en vigueur depuis le 1er août 2026 (RO 2026 362).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2026, en vigueur depuis le 1er août 2026 (RO 2026 362).
+[^7]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 712).
+[^8]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 712).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 712).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 712).
+[^11]: RS 172.010
+[^12]: [RO 2015 3923]
+[^13]: La mod. peut être consultée au RO 2022 165.
