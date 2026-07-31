@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "222.58.1"
 title: "ARRÊTÉ établissant un contrat-type de travail pour les stages dans les institutions d'accueil de jour collectif préscolaire et parascolaire"
 lang: "fr"
-version: "2023-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2176469/html"
+version: "2026-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/222.58.1?id=99e30bf3-1b75-4478-b13e-93d93e4ace50"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34360"
 format: "portal-html"
 ---
@@ -48,7 +48,9 @@ arrête
 
 - a. les préapprentissages au sens des articles 82 et suivants de la Loi sur la formation professionnelle[^5] et 122a et suivants de son règlement d'application[^6],
 - b. les stages qui doivent obligatoirement être effectués dans le cadre d'un cursus de formation menant à un titre reconnu dans le Canton de Vaud de professionnel de l'enfance et
-- c. les stages d'observation ou de découverte d'une durée de deux semaines au maximum.
+- c. les stages effectués par les candidat·e·s à l'admission dans un établissement de formation tertiaire, en vue d'une reconnaissance de l'expérience professionnelle,
+- d. les stages d'insertion et de réinsertion professionnelle ou sociale et
+- e. les stages d'observation ou de découverte d'une durée de deux semaines au maximum.
 
 ###### Art. 2 Effets
 
@@ -92,10 +94,12 @@ arrête
 
 <sup>1</sup> Le présent arrêté établissant un contrat-type de travail entre en vigueur le 1<sup>er</sup> août 2023 et sa durée de validité est de 3 ans.
 
+<sup>2</sup> La durée de validité du présent arrêté est prolongée jusqu'au 31 juillet 2031.
+
 [^1]: Code des obligations du 30 mars 1911, RS 220
 [^2]: Loi fédérale du 08.10.1999 sur les mesures d'accompagnement applicables aux travailleurs détachés et aux contrôles des salaires minimaux prévus par les contrats-types de travail, RS 823.20
 [^3]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
-[^4]: Historique: Modif. 1 du 24.06.2026 (Modification Al. 3, c; entrée en vigueur au 01.08.2026; Introduction Al. 3, d-e; entrée en vigueur au 01.08.2026; Introduction Art. 8, Al. 2; entrée en vigueur au 01.08.2026)
+[^4]: Historique: Modif. 1 du 24.06.2026 (Modification Al. 3, c; entrée en vigueur au 01.08.2026; Introduction Al. 3, d-e; entrée en vigueur au 01.08.2026)
 [^5]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
 [^6]: Règlement du 30.06.2010 d'application de la loi du 09.06.2009 sur la formation professionnelle (BLV 413.01.1)
-[^7]: Historique: Modif. 1 du 24.06.2026 (Introduction Art. 1, Al. 3, d-e; entrée en vigueur au 01.08.2026; Introduction Al. 2; entrée en vigueur au 01.08.2026)
+[^7]: Historique: Modif. 1 du 24.06.2026 (Introduction Al. 2; entrée en vigueur au 01.08.2026)
