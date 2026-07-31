@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.201"
 title: "Verordnung des Erziehungsrates über Aufnahme, Promotionen und Zeugnisse der Schülerinnen und Schüler der Maturitätsschule sowie über die Maturitätsprüfungen an der Kantonsschule Schaffhausen"
 lang: "de"
-version: "2022-08-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/413.201/versions/1836/show_as_json"
+version: "2026-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/413.201/versions/2122/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14473"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Erziehungsrates über Aufnahme, Promotionen und Zeugnisse der Sch
 
 (Promotions- und Maturitätsverordnung)
 
-Vom 12.12.1996 (Stand 01.08.2022)
+Vom 12.12.1996 (Stand 01.08.2026)
 
 Der Erziehungsrat des Kantons Schaffhausen,
 
@@ -108,13 +108,15 @@ beschliesst:
 
 ###### § 12 \* Probezeit
 
-<sup>1</sup> Die Probezeit dauert höchstens ein Semester und verläuft in zwei Phasen.
+<sup>1</sup> Die Probezeit dauert ein Semester. \*
 
-<sup>2</sup> Nach 11 bis 13 Schulwochen erfolgt die erste Promotion. Die Schulleitung bestimmt die Dauer dieser ersten Phase. Erreicht eine Schülerin oder ein Schüler in den Aufnahmeprüfungsfächern Deutsch und Mathematik nicht mindestens eine Notensumme von 8 Punkten, so gilt die Probezeit als nicht bestanden und die Maturitätsschule muss verlassen werden. Bei einer günstigen Prognose kann die Promotionskonferenz auf Antrag einer Fachlehrerin oder eines Fachlehrers jedoch den weiteren Verbleib in der Probezeit beschliessen. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Auf Ende des ersten Semesters entscheidet die Promotionskonferenz über die definitive Aufnahme oder Abweisung nach den ordentlichen Promotionsbedingungen (§ 23 und § 24).
 
 <sup>4</sup> In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Schulleitung empfehlen, die Probezeit für einzelne Schülerinnen und Schüler zu verlängern. Die Schulleitung entscheidet und bestimmt die Dauer der Verlängerung. \*
+
+<sup>5</sup> Bei Nichterfüllung der Promotionsbestimmungen nach verlängerter Probezeit kann die 1. Klasse nicht wiederholt werden. \*
 
 ## 1.3 Aufnahme in die zweite Klasse
 
@@ -160,7 +162,7 @@ beschliesst:
 
 <sup>1</sup> Das Provisorium dauert ein Semester. Die Promotionskonferenz entscheidet nach den ordentlichen Promotionsbestimmungen über definitive Aufnahme oder Remotion.
 
-<sup>2</sup> In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz das Provisorium für einzelne Schülerinnen und Schüler verlängern. Die Schulleitung bestimmt die Dauer der Verlängerung. \*
+<sup>2</sup> In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Schulleitung empfehlen, das Provisorium für einzelne Schülerinnen und Schüler zu verlängern. Die Schulleitung entscheidet und bestimmt die Dauer der Verlängerung. \*
 
 ## 1.4 Hospitantinnen und Hospitanten \*
 
@@ -209,6 +211,8 @@ beschliesst:
 - a) in den Promotionsfächern die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben und
 - b) \* nicht mehr als vier Noten unter 4 erteilt wurden
 
+<sup>2</sup> Im ersten Semester (Probezeit) und im zweiten Semester muss in den Fächern Deutsch und Mathematik zudem mindestens eine Notensumme von 7 Punkten erreicht werden. \*
+
 ###### § 25 Promotion, Remotion
 
 <sup>1</sup> Die Promotion erfolgt aufgrund der Zeugnisnoten in den Promotionsfächern durch Beschluss der Promotionskonferenz.
@@ -227,7 +231,7 @@ beschliesst:
 
 ###### § 26 Zwischenbericht
 
-<sup>1</sup> Die Leistungen der provisorisch promovierten Schülerinnen und Schüler werden jeweils nach einem Quartal in einem schriftlichen Zwischenbericht beurteilt.
+<sup>1</sup> Die Leistungen der provisorisch promovierten Schülerinnen und Schüler sowie der Schülerinnen und Schüler in der Probezeit werden jeweils nach einem Quartal in einem schriftlichen Zwischenbericht beurteilt. \*
 
 <sup>2</sup> In der 3. und 4. Klasse werden alle Schülerinnen und Schüler jeweils nach dem ersten Semester in einem schriftlichen Zwischenbericht beurteilt.
 
@@ -497,6 +501,12 @@ Abl. 1996, S. 1855
 | 22.06.2022 | 01.08.2022 | § 44a | totalrevidiert | Abl. 2022, S. 1335 |
 | 22.06.2022 | 01.08.2022 | § 45 Abs. 1 | geändert | Abl. 2022, S. 1335 |
 | 22.06.2022 | 01.08.2022 | § 45 Abs. 2 | geändert | Abl. 2022, S. 1335 |
+| 06.05.2026 | 01.08.2026 | § 12 Abs. 1 | geändert | 2026-13 |
+| 06.05.2026 | 01.08.2026 | § 12 Abs. 2 | aufgehoben | 2026-13 |
+| 06.05.2026 | 01.08.2026 | § 12 Abs. 5 | eingefügt | 2026-13 |
+| 06.05.2026 | 01.08.2026 | § 18 Abs. 2 | geändert | 2026-13 |
+| 06.05.2026 | 01.08.2026 | § 24 Abs. 2 | eingefügt | 2026-13 |
+| 06.05.2026 | 01.08.2026 | § 26 Abs. 1 | geändert | 2026-13 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -516,8 +526,11 @@ Abl. 1996, S. 1855
 | § 11 Abs. 2 | 12.12.2007 | 01.01.2008 | geändert | Abl. 2008, S. 29 |
 | § 11 Abs. 3 | 23.01.2019 | 01.02.2020 | geändert | Abl. 2019, S. 190 |
 | § 12 | 17.12.2003 | 01.01.2004 | totalrevidiert | Abl. 2003, S. 1885 |
+| § 12 Abs. 1 | 06.05.2026 | 01.08.2026 | geändert | 2026-13 |
 | § 12 Abs. 2 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
+| § 12 Abs. 2 | 06.05.2026 | 01.08.2026 | aufgehoben | 2026-13 |
 | § 12 Abs. 4 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
+| § 12 Abs. 5 | 06.05.2026 | 01.08.2026 | eingefügt | 2026-13 |
 | § 13 | 05.07.2017 | 01.08.2018 | totalrevidiert | Abl. 2017, S. 1145 |
 | § 14 | 05.07.2017 | 01.08.2018 | totalrevidiert | Abl. 2017, S. 1145 |
 | § 16 Abs. 2 | 05.07.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1145 |
@@ -525,6 +538,7 @@ Abl. 1996, S. 1855
 | § 17 | 05.07.2017 | 01.08.2018 | totalrevidiert | Abl. 2017, S. 1145 |
 | § 18 Abs. 2 | 24.10.2001 | 01.01.2002 | eingefügt | Abl. 2001, S. 1635 |
 | § 18 Abs. 2 | 05.07.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1145 |
+| § 18 Abs. 2 | 06.05.2026 | 01.08.2026 | geändert | 2026-13 |
 | Titel 1.4 | 24.10.2001 | 01.01.2002 | geändert | Abl. 2001, S. 1635 |
 | § 20 | 24.10.2001 | 01.01.2002 | aufgehoben | Abl. 2001, S. 1635 |
 | § 21 Abs. 6 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
@@ -532,10 +546,12 @@ Abl. 1996, S. 1855
 | § 23 | 09.04.2008 | 01.08.2008 | totalrevidiert | Abl. 2008, S. 497 |
 | § 23 Abs. 2 | 23.06.2021 | 01.08.2022 | geändert | Abl. 2022, S. 723 |
 | § 24 Abs. 1, b) | 09.04.2008 | 01.08.2008 | geändert | Abl. 2008, S. 497 |
+| § 24 Abs. 2 | 06.05.2026 | 01.08.2026 | eingefügt | 2026-13 |
 | § 25 Abs. 4 | 26.01.2011 | 01.02.2011 | geändert | Abl. 2011, S. 147 |
 | § 25 Abs. 5 | 22.06.2022 | 01.08.2022 | geändert | Abl. 2022, S. 1335 |
 | § 25 Abs. 6 | 24.10.2001 | 01.01.2002 | eingefügt | Abl. 2001, S. 1635 |
 | § 25 Abs. 7 | 07.03.2007 | 08.03.2007 | eingefügt | Abl. 2007, S. 399 |
+| § 26 Abs. 1 | 06.05.2026 | 01.08.2026 | geändert | 2026-13 |
 | § 29a | 07.03.2007 | 08.03.2007 | eingefügt | Abl. 2007, S. 399 |
 | § 29a | 22.06.2022 | 01.08.2022 | totalrevidiert | Abl. 2022, S. 1335 |
 | § 30 | 21.11.2001 | 01.01.2002 | totalrevidiert | Abl. 2001, S. 1789 |
