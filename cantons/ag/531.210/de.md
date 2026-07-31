@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.210"
 title: "Dekret über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.210/versions/3749/show_as_json"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.210/versions/3952/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1257"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Gewährleistung der öffentlichen Sicherheit
 
 (Polizeidekret, PolD)
 
-Vom 06.12.2005 (Stand 01.01.2016)
+Vom 06.12.2005 (Stand 01.08.2026)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -125,7 +125,7 @@ beschliesst:
 - i) Nichtgenügen der Meldepflicht im Zusammenhang mit Parkiermanövern gemäss Art. 51 in Verbindung mit Art. 90 des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1985[^12],
 - k) Diebstähle und Sachbeschädigungen von Fahrrädern sowie Motorfahrrädern gemäss den Art. 139 und 144 StGB,
 - l) unrechtmässiges Erwirken von Leistungen gemäss § 59 Abs. 1 des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^13],
-- m) Übertretungen gemäss den §§ 36a und 37 des Schulgesetzes vom 17. März 1981[^14].
+- m) \* Übertretungen gemäss den §§ 125 und 126 des Volksschulgesetzes (VSG) vom 23. September 2025[^14].
 
 ###### § 5 3. Einkauf bei der Kantonspolizei
 
@@ -181,6 +181,7 @@ Schmid
 | 25.08.2015 | 01.01.2016 | § 6 Abs. 1, lit. b) | aufgehoben | 2015/6-13 |
 | 25.08.2015 | 01.01.2016 | § 6 Abs. 1, lit. c) | aufgehoben | 2015/6-13 |
 | 25.08.2015 | 01.01.2016 | § 6 Abs. 1, lit. d) | eingefügt | 2015/6-13 |
+| 23.09.2025 | 01.08.2026 | § 4b Abs. 1, lit. m) | geändert | 2026/05-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -196,6 +197,7 @@ Schmid
 | § 4 Abs. 2 | 25.08.2015 | 01.01.2016 | aufgehoben | 2015/6-13 |
 | § 4a | 25.08.2015 | 01.01.2016 | eingefügt | 2015/6-13 |
 | § 4b | 25.08.2015 | 01.01.2016 | eingefügt | 2015/6-13 |
+| § 4b Abs. 1, lit. m) | 23.09.2025 | 01.08.2026 | geändert | 2026/05-03 |
 | § 5 Abs. 1 | 25.08.2015 | 01.01.2016 | geändert | 2015/6-13 |
 | § 6 Abs. 1 | 25.08.2015 | 01.01.2016 | geändert | 2015/6-13 |
 | § 6 Abs. 1, lit. b) | 25.08.2015 | 01.01.2016 | aufgehoben | 2015/6-13 |
@@ -215,7 +217,7 @@ Schmid
 [^11]: SR 272
 [^12]: SR 741.01
 [^13]: SAR 851.200
-[^14]: SAR 401.100
+[^14]: SAR 421.100
 [^15]: SAR 531.200
 [^16]: AGS Bd. 9 S. 304; 2001 S. 106
 [^17]: AGS 2006 S. 77 (SAR 531.200)
