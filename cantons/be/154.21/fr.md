@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2026-05-01"
-source: "https://www.lexfind.ch/tolv/260028/fr"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261342/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.05.2026)
+du 22.02.1995 (état au 01.08.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -2997,6 +2997,8 @@ Annexe 04A
 19.11.2025
 19.11.2025
 04.03.2026
+10.06.2026
+10.06.2026
 
 01.04.2025
 01.04.2025
@@ -3005,6 +3007,8 @@ Annexe 04A
 01.01.2026
 01.01.2026
 01.05.2026
+01.08.2026
+01.08.2026
 
 Annexe 02H
 Annexe 05A
@@ -3013,6 +3017,8 @@ Annexe 03A
 Annexe 02B
 Annexe 02C
 Annexe 05A
+Annexe 05A
+Annexe 05B
 
 introduit
 Contenu modifié
@@ -3041,6 +3047,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
 
 24-019
 24-034
@@ -3052,6 +3060,8 @@ Contenu modifié
 25-101
 25-101
 26-010
+26-027
+26-027
 
 29
 
@@ -4468,15 +4478,15 @@ Annexe 05A
 
 Annexe 05A
 Annexe 05A
-Annexe 05B
+Annexe 05A
 
 19.02.2025
 04.03.2026
-20.12.1995
+10.06.2026
 
 01.04.2025
 01.05.2026
-01.03.1996
+01.08.2026
 
 Modification
 
@@ -4565,7 +4575,7 @@ Contenu modifié
 24-019
 25-018
 26-010
-96-10
+26-027
 
 154.21
 
@@ -4594,7 +4604,9 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
+Annexe 05B
 
+20.12.1995
 24.04.1996
 20.11.1996
 28.10.1998
@@ -4616,6 +4628,7 @@ Annexe 05B
 24.04.2024
 
 Entrée en vigueur
+01.03.1996
 01.07.1996
 01.01.1997
 01.01.1999
@@ -4636,6 +4649,7 @@ Entrée en vigueur
 01.01.2022
 01.06.2024
 
+Annexe 05B
 Annexe 05B
 Annexe 05C
 Annexe 05C
@@ -4658,10 +4672,9 @@ Annexe 06
 Annexe 06
 Annexe 06
 Annexe 06
-Annexe 06
-Annexe 06
 
 19.02.2025
+10.06.2026
 26.02.1997
 17.09.2003
 23.03.2005
@@ -4683,10 +4696,9 @@ Annexe 06
 09.11.2011
 21.05.2014
 05.11.2014
-16.09.2015
-20.01.2021
 
 01.04.2025
+01.08.2026
 01.05.1997
 01.01.2004
 01.06.2005
@@ -4708,8 +4720,6 @@ Annexe 06
 01.01.2012
 01.08.2014
 01.01.2015
-01.01.2016
-01.03.2021
 
 Modification
 
@@ -4733,8 +4743,10 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
+Contenu modifié
 Contenu modifié
 Titre modifié
 Contenu modifié
@@ -4757,9 +4769,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
 
+96-10
 96-35
 97-1
 98-77
@@ -4780,6 +4791,7 @@ Contenu modifié
 21-127
 24-019
 25-018
+26-027
 97-28
 03-88
 05-25
@@ -4801,8 +4813,6 @@ Contenu modifié
 11-134
 14-52
 14-109
-15-64
-21-006
 
 37
 
@@ -4815,6 +4825,8 @@ Décision
 Annexe 06
 Annexe 06
 Annexe 06
+Annexe 06
+Annexe 06
 Annexe 07
 Annexe 07
 Annexe 07
@@ -4835,6 +4847,8 @@ Annexe 07
 Annexe 07
 Annexe 07
 
+16.09.2015
+20.01.2021
 17.11.2021
 01.12.2021
 02.03.2022
@@ -4859,6 +4873,8 @@ Annexe 07
 23.10.2019
 
 Entrée en vigueur
+01.01.2016
+01.03.2021
 01.02.2022
 01.01.2022
 01.02.2022
@@ -4901,8 +4917,6 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
-Annexe 08
-Annexe 08
 
 24.11.2021
 20.03.2024
@@ -4923,8 +4937,6 @@ Annexe 08
 14.10.2009
 22.09.2010
 24.11.2010
-04.05.2011
-26.10.2011
 
 01.01.2022
 01.04.2024
@@ -4945,13 +4957,13 @@ Annexe 08
 01.01.2010
 01.01.2011
 01.02.2011
-01.08.2011
-01.01.2012
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4994,9 +5006,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
 
+15-64
+21-006
 21-111
 21-127
 22-022
@@ -5038,8 +5050,6 @@ Contenu modifié
 09-118
 10-76
 10-104
-11-44
-11-125
 
 154.21
 
@@ -5061,6 +5071,8 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -5077,6 +5089,8 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+04.05.2011
+26.10.2011
 09.11.2011
 25.01.2012
 17.10.2012
@@ -5106,6 +5120,8 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.08.2011
+01.01.2012
 01.01.2012
 01.04.2012
 01.01.2013
@@ -5148,6 +5164,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
 Titre modifié
 Contenu modifié
 abrogé
@@ -5166,6 +5184,8 @@ Contenu modifié
 introduit
 Contenu modifié
 
+11-44
+11-125
 11-134
 12-22
 12-86
@@ -8228,7 +8248,7 @@ RSB 215.326.2
 
 Annexe 5A: Émoluments de la Direction de la sécurité (sans l'OCRN et la
 Police cantonale)
-(état au 01.05.2026)
+(état au 01.08.2026)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
 obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
 régis par l'article 8 de la partie générale.
@@ -8336,16 +8356,14 @@ Points
 3.2.2
 4.
 4.1
+4.2
+4.3
+4.4
+4.4.1
+4.4.2
+4.5
 5.
 5.1
-5.1.1
-5.1.2 à 5.1.4
-5.1.5
-5.1.6
-5.1.7
-5.2
-5.2.1
-5.2.2
 
 1
 2
@@ -8377,19 +8395,18 @@ Apposition d'un certificat de conformité sur une copie de document d'identité
 Office de l'exécution judiciaire
 Examen de demandes d'octroi d'autorisation d'exécuter des peines et mesures
 ou d'exploiter à un établissement privé (art. 14, al. 1 et 2 LEJ5)
+Gestion de l'expédition d'objets interdits appartenant à une personne détenue
+Entreposage d'objets interdits en lieu et place de leur expédition aux frais de la
+personne détenue
+Nettoyage de la cellule
+Nettoyage partiel de la cellule par le personnel de l'établissement d'exécution
+(exécution par substitution)
+Nettoyage intégral de la cellule par le personnel de l'établissement d'exécution
+(exécution par substitution)
+Personnalisation d'appareils électroniques pour l'usage personnel de la personne détenue à des fins récréatives
 Office de la sécurité civile, du sport et des affaires militaires
 Étude des demandes de permis de construire des abris, conformément aux
 «Instructions techniques pour la construction d'abris privés, ITAP 1984»
-Par abri, pour des abris contenant:
-jusqu'à 50 places
-...
-de 51 à 200 places
-...
-…
-Étude de demandes de permis de construire des abris, conformément aux
-«Instructions techniques abris privés spéciaux, ITAS 1982», par abri
-...
-...
 
 RS 210
 RS 211.112.2
@@ -8413,25 +8430,41 @@ gratuit
 17
 
 100 à 1000
+10
+20
 
-240
-360
-
-480
+45
+90
+selon le temps
+nécessité
 
 3
 
 154.21-A5A
 Points
+5.1.1
+5.1.2 à 5.1.4
+5.1.5
+5.1.6
+5.1.7
+5.2
+5.2.1
+5.2.2
 5.3
 5.3.1
-5.3.2 à 5.3.4
+5.3.2
+5.3.3
+5.3.4
 5.3.5
 5.3.6
 5.3.7
 5.4
 5.4.1
 5.4.2
+5.4.3
+5.4.4
+5.4.5
+5.4.6
 5.5
 
 5.6
@@ -8443,26 +8476,34 @@ Points
 5.10
 5.11
 5.12
-5.13
-5.13.1
-5.13.2
-5.13.3
-5.13.4
-5.14
-5.14.1
-5.14.2
-5.14.3
 
-Réception d'abris construits et équipés, conformément aux «Instructions techniques pour la construction d'abris privés, ITAP 1984»
 Par abri, pour des abris contenant:
 jusqu'à 50 places
 ...
 de 51 à 200 places
 ...
 …
+Étude de demandes de permis de construire des abris, conformément aux
+«Instructions techniques abris privés spéciaux, ITAS 1982», par abri
+...
+...
+Réception d'abris construits et équipés, conformément aux «Instructions techniques pour la construction d'abris privés, ITAP 1984»
+Par abri, pour des abris contenant:
+jusqu'à 25 places
+de 26 à 50 places
+de 51 à 100 places
+de 101 à 200 places
+de 201 à 400 places
+de 401 à 800 places
+801 places ou plus
 Réception d'abris construits et équipés, conformément aux «Instructions techniques pour abris spéciaux, ITAS 1982», par abri
-...
-...
+Par abri, pour des abris contenant:
+jusqu'à 50 places
+de 51 à 100 places
+de 101 à 200 places
+de 201 à 400 places
+de 401 à 800 places
+801 places ou plus
 Pour les modifications de projet intervenues après coup ou les demandes de
 modification d'abris existants, soit pour des demandes de réception exceptionnelles, les tarifs des chiffres 5.1 à 5.4 peuvent être augmentés jusqu'à concurrence du double de ces montants.
 Examen des demandes de libération de l'obligation de construire des abris, par
@@ -8475,6 +8516,66 @@ suppression d'installations de tir sportif permanentes, par installation
 Autorisation d'exploiter pour installations de tir sportif non permanentes, par
 installation
 …
+
+240
+360
+
+480
+
+160
+250
+350
+550
+1120
+1670
+2000
+
+450
+570
+790
+1120
+1670
+2000
+
+90
+90
+90
+
+250
+100
+
+4
+
+154.21-A5A
+Points
+5.13
+5.13.1
+5.13.2
+5.13.3
+5.13.4
+5.14
+5.14.1
+5.14.2
+5.14.3
+5.15
+5.15.1
+5.15.2
+5.15.2.1
+
+5.15.2.2
+5.16
+5.16.1
+
+5.16.2
+5.16.2.1
+5.16.2.2
+5.16.2.3
+5.16.2.4
+5.16.2.5
+5.16.3
+
+1
+
 Formations et cours spécialisés dans le domaine de la protection de la population et la protection civile
 Intervention, par jour, d'un instructeur professionnel ou d'une instructrice professionnelle / d'un formateur ou d'une formatrice en faveur de tiers
 Les émoluments perçus pour les formations de tiers sur la base de la convention de prestations conclue entre les cantons de Berne, Soleure, Bâle-Campagne, Bâle-Ville et Argovie s'alignent sur les tarifs fixés dans cette convention.
@@ -8488,18 +8589,31 @@ Fiches de conduite en noir et blanc, un jeu gratuit par année civile, frais de 
 exclus
 Fiches de conduite en noir et blanc, par fiche supplémentaire, frais de port exclus
 Bloc de feuilles d'annonce, par unité, frais de port inclus
+Immeubles situés sur le site de la caserne
+Les émoluments perçus pour la location d'immeubles situés sur le site de la caserne s'alignent sur la «Liste des prix pour les locations de courte durée» établie par armasuisse (Département fédéral de la défense, de la protection de la
+population et des sports, DDPS).
+Tarifs particuliers
+Une remise de 50 pour cent au maximum peut être accordée sur les frais de location nets pour les manifestations prévues par des associations de jeunesse,
+des écoles, des scouts ou J+S et par des organisations caritatives, d'utilité publique ou des organisations de personnes handicapées.
+Les réservations pour des manifestations en dehors du service sont gratuites,
+sous réserve de l'accord du domaine Tir et activités hors du service du DDPS
+au moment de la remise de l'infrastructure.
+Places de stationnement
+Les émoluments perçus pour la location de places de stationnement situées
+sur le site de la caserne s'alignent sur la «Liste des prix pour les locations de
+courte durée» établie par armasuisse (DDPS).
+Les émoluments perçus pour la location de places de stationnement situées
+sur le site de l'arsenal, la Kasernenstrasse et la Papiermühlestrasse sont fixés
+en fonction de l'usage local, conformément à l'article 7, alinéa 2, lettres b et c
+OGPS1.
+…
+…
+…
+…
+…
+Indemnité de dédommagement pour non-respect du règlement de stationnement (TVA comprise)
 
-180
-240
-
-300
-
-90
-90
-90
-
-250
-100
+RSB 761.612.1
 
 1000
 
@@ -8509,24 +8623,12 @@ Bloc de feuilles d'annonce, par unité, frais de port inclus
 10
 8
 
-4
+50
+
+5
 
 154.21-A5A
 Points
-5.15
-5.15.1
-5.15.2
-5.15.2.1
-
-5.15.2.2
-5.16
-5.16.1
-5.16.2
-5.16.2.1
-5.16.2.2
-5.16.2.3
-5.16.2.4
-5.16.2.5
 5.17
 5.17.1
 5.17.2
@@ -8544,27 +8646,11 @@ Points
 5.20.2
 5.21
 5.21.1
+5.21.2
+5.21.3
+5.21.4
 
-Immeubles situés sur le site de la caserne
-Les émoluments perçus pour la location d'immeubles situés sur le site de la caserne s'alignent sur la «Liste des prix pour les locations de courte durée» établie par armasuisse (Département fédéral de la défense, de la protection de la
-population et des sports, DDPS).
-Tarifs particuliers
-Une remise de 50 pour cent au maximum peut être accordée sur les frais de location nets pour les manifestations prévues par des associations de jeunesse,
-des écoles, des scouts ou J+S et par des organisations caritatives, d'utilité publique ou des organisations de personnes handicapées.
-Les réservations pour des manifestations en dehors du service sont gratuites,
-sous réserve de l'accord du domaine Tir et activités hors du service du DDPS
-au moment de la remise de l'infrastructure.
-Places de stationnement
-Les émoluments perçus pour la location de places de stationnement situées
-sur le site de la caserne s'alignent sur la «Liste des prix pour les locations de
-courte durée» établie par armasuisse (DDPS).
-…
-…
-…
-…
-…
-…
-Autres émoluments en lien avec le site de la caserne
+Autres émoluments en lien avec les sites de la caserne et de l'arsenal
 Émolument perçu en cas de perte d'une carte blanche servant de badge, par
 carte
 Émolument perçu en cas de perte d’un badge Rondo bleu, par badge
@@ -8572,14 +8658,13 @@ carte
 Émolument perçu en cas de perte d'une clé mécanique, pour 1 cylindre et
 3 clés
 Tâches militaires cantonales: émoluments perçus pour l'établissement de duplicatas
-Duplicata du livret de service avant l'école de recrues
-Duplicata du livret de service après l'école de recrues
+…
+…
 Duplicata du livret de performances militaires
 Installations sportives mobiles
-Frais de location et de transport du pumptrack, par location de 4 semaines,
-hors TVA
+Frais de location et de transport du pumptrack, par location jusqu'à 8 semaines, hors TVA
 Frais de location et de transport de l'installation de Street Floorball, par location
-de 4 semaines, hors TVA
+jusqu'à 8 semaines, hors TVA
 Remorques sportives
 Location d'une remorque sportive, forfait de base, hors TVA
 Location d'une remorque sportive, par demi-journée, hors TVA; la demi-journée
@@ -8588,30 +8673,6 @@ Exposés et présentations donnés par des collaborateurs et des collaboratrices
 de l'OSSM pour des tiers
 Exposé ou présentation, durée d'intervention d'une heure au maximum, dans le
 canton de Berne, frais inclus, hors TVA
-
-30
-50
-100
-200
-
-100
-200
-20
-1000
-600
-80
-10
-
-150-200
-
-5
-
-154.21-A5A
-Points
-5.21.2
-5.21.3
-5.21.4
-
 Exposé ou présentation, durée d'intervention d'une heure au maximum, hors
 du canton de Berne, frais inclus, hors TVA
 Exposé ou présentation, durée d'intervention d'une à quatre heures, dans le
@@ -8619,6 +8680,18 @@ canton de Berne, frais inclus, hors TVA
 Exposé ou présentation, durée d'intervention d'une à quatre heures, hors du
 canton de Berne, frais inclus, hors TVA
 
+30
+50
+150
+200
+
+100
+1000
+600
+80
+10
+
+150-200
 250-300
 250-300
 300-350
@@ -8629,7 +8702,7 @@ canton de Berne, frais inclus, hors TVA
 
 Annexe 5B: Émoluments de l'Office de la circulation routière et de la
 navigation (OCRN)
-(état au 01.04.2025)
+(état au 01.08.2026)
 Les émoluments suivants sont exprimés en francs.
 CHF
 1.
@@ -8701,14 +8774,12 @@ RS 741.521
 80.– à 400.–
 80.– à 400.–
 80.– à 400.–
-
 100.– à 300.–
 400.– à 800.–
 selon l'émolument
 d'examen de la catégorie
 concernée
 80.– à 400.–
-
 20.– à 100.–
 30.– à 150.–
 
@@ -8800,7 +8871,6 @@ Inspections de bateaux
 120.– à 600.–
 60.– à 300.–
 60.– à 300.–
-
 30.– à 150.–
 tarif selon l'émolument
 applicable à l'expertise
@@ -8856,13 +8926,16 @@ Réception de l'avis annonçant une mise hors circulation d'un véhicule
 après le délai expressément notifié sur la convocation
 
 1.13.4 Non-respect du délai pour un contrôle subséquent, sans excuse
+Non-exécution, interruption ou retrait d'un examen, d'une expertise, d'une
+1.14
+inspection ou d'une course de contrôle
 Non-exécution ou interruption d'un examen de conduite, d'une expertise de
 véhicule ou d'une inspection de bateau en conséquence de faits
-1.14
+1.14.1
 imputables à la personne concernée ou en raison de dommages au
 véhicule ou au bateau empêchant la tenue de l'examen
 Préparation et planification d'un examen de contrôle ou d'une course de
-1.14.1 contrôle lorsque la personne concernée décide de ne pas effectuer
+1.14.2 contrôle lorsque la personne concernée décide de ne pas effectuer
 l'examen ou la course
 Report de date ou traitement de demandes en rapport avec des mandats
 1.15
@@ -8879,8 +8952,6 @@ Entreprise autorisée à réceptionner des véhicules neufs
 2.1.2 Autorisation (entreprise)
 2.1.3 Autorisation (personne)
 2.1.4 Contrôle ou mutation
-2.2
-Écoles de conduite, moniteurs et monitrices de conduite
 
 50.– à 300.–
 150.– à 750.–
@@ -8893,7 +8964,7 @@ tarif selon l'émolument
 applicable à l'examen,
 l'expertise ou l'inspection
 
-30.− à 150.−
+20.− à 100.−
 tarif selon l'émolument
 applicable à l'inspection
 ou l'examen
@@ -8901,6 +8972,7 @@ tarif selon l'émolument
 applicable au contrôle
 concerné
 20.– à 100.–
+
 tarif selon la taxe
 correspondante
 
@@ -8918,6 +8990,7 @@ gratuit
 
 154.21-A5B
 CHF
+2.2
 2.2.1
 2.2.2
 2.2.3
@@ -8939,6 +9012,7 @@ CHF
 
 3.1.4
 
+Écoles de conduite, moniteurs et monitrices de conduite
 Contrôle du respect par les écoles de conduite des prescriptions relatives à
 l'exercice de la profession
 Inspection de cours de sensibilisation
@@ -9204,7 +9278,6 @@ b autorisations valables durant plusieurs mois
 20.– à 100.–
 60.– à 300.–
 40.– à 100.–
-
 50.– à 250.–
 100.– à 500.–
 
@@ -9304,7 +9377,6 @@ contre un permis de conduire au format carte de crédit)
 5 à 15% du montant,
 mais au moins 50.–
 60.– à 200.–
-
 30.– à 150.–
 20.– à 100.–
 
@@ -9399,7 +9471,6 @@ b pour les cas complexes
 100.– à 400.–
 80.– à 400.–
 100.– à 500.–
-
 100.– à 500.–
 200.– à 1000.–
 150.– à 750.–
@@ -9499,7 +9570,6 @@ selon l'accord contractuel
 en fonction des frais
 effectifs
 selon l'accord contractuel
-
 0.20 à 2.– par
 renseignement
 selon convention
