@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.302"
 title: "Verordnung des Erziehungsrates über die Lehrerkonferenzen"
 lang: "de"
-version: "2024-08-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/410.302/versions/1843/show_as_json"
+version: "2026-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/410.302/versions/2076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14081"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Erziehungsrates über die Lehrerkonferenzen
 
 (Konferenzreglement)
 
-Vom 01.11.1984 (Stand 01.08.2024)
+Vom 01.11.1984 (Stand 01.08.2026)
 
 Der Erziehungsrat des Kantons Schaffhausen,
 
@@ -53,9 +53,7 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Für alle konferenzpflichtigen Lehrpersonen finden Kantonaltagungen statt. \*
 
-<sup>2</sup> … \*
-
-<sup>3</sup> Die beiden Fachkonferenzen sind mit je drei Delegierten an den Stufenkonferenzen vertreten. Der Vorstand der jeweiligen Fachkonferenz ordnet die Delegierten dazu ab. \*
+<sup>2–3</sup> … \*
 
 ###### § 4 Teilnahmepflicht
 
@@ -297,6 +295,7 @@ Abl. 1985, S. 221
 | 16.03.2022 | 01.04.2022 | § 20 Abs. 5 | geändert | Abl. 2022, S. 610 |
 | 26.06.2024 | 01.08.2024 | § 2 Abs. 2 | geändert | Abl. 05.07.2024, S. 12 |
 | 26.06.2024 | 01.08.2024 | § 16 Abs. 1, f) | aufgehoben | Abl. 05.07.2024, S. 12 |
+| 18.03.2026 | 01.08.2026 | § 3 Abs. 3 | aufgehoben | 2026-04 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -320,6 +319,7 @@ Abl. 1985, S. 221
 | § 3 Abs. 1<sup>bis</sup> | 16.03.2022 | 01.04.2022 | eingefügt | Abl. 2022, S. 610 |
 | § 3 Abs. 2 | 07.05.2014 | 23.05.2014 | aufgehoben | Abl. 2014, S. 765 |
 | § 3 Abs. 3 | 31.05.2006 | 01.07.2006 | geändert | Abl. 2006, S. 752 |
+| § 3 Abs. 3 | 18.03.2026 | 01.08.2026 | aufgehoben | 2026-04 |
 | § 4 Abs. 1 | 16.03.2022 | 01.04.2022 | geändert | Abl. 2022, S. 610 |
 | § 4 Abs. 2 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 999 |
 | § 4 Abs. 3, b) | 17.06.2020 | 01.08.2020 | geändert | Abl. 2020, S. 1164 |
