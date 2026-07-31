@@ -4,8 +4,8 @@ sr: "414.205.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/722"
 title: "Verordnung des Hochschulrates vom 29. November 2019 über die Koordination der Lehre an den Schweizer Hochschulen"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/722/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2019-722-20240101-de-xml-2.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/722/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2019-722-20260801-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des Hochschulrates <br>über die Koordination der Lehre <br>an den Schweizer Hochschulen
 
-vom 29. November 2019 (Stand am 1. Januar 2024)
+vom 29. November 2019 (Stand am 1. August 2026)
 
 Der Hochschulrat,
 
@@ -120,6 +120,10 @@ Für die Zulassung zu den Bachelorstudiengängen im Regelungsbereich der Schweiz
 
 <sup>3</sup> Die universitären Hochschulen und die anderen universitären Institutionen des Hochschulbereichs legen für die Zulassung zum Doktoratsstudium fest, welche zusätzlichen Kenntnisse und Fähigkeiten vor Aufnahme oder während dieses Studiums erworben und nachgewiesen werden müssen.
 
+###### Art. 10a[^10] Ablehnung der Zulassung
+
+Die Hochschulen und die anderen Institutionen des Hochschulbereichs können zur Wahrung der Wissenssicherheit oder anderer Sicherheitsinteressen die Zulassung ablehnen, sofern sie dafür über eine ausreichende Rechtsgrundlage verfügen.
+
 # 4. Abschnitt: Titel
 
 ###### Art. 11 Von universitären Institutionen verliehene Titel
@@ -193,8 +197,8 @@ Die pädagogischen Hochschulen können folgende Titel verleihen:
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. die Bologna-Richtlinien UH vom 28. Mai 2015[^10];
-- 2. die Bologna-Richtlinien FH und PH vom 28. Mai 2015[^11].
+- 1. die Bologna-Richtlinien UH vom 28. Mai 2015[^11];
+- 2. die Bologna-Richtlinien FH und PH vom 28. Mai 2015[^12].
 
 ###### Art. 16 Inkrafttreten
 
@@ -207,7 +211,8 @@ Diese Verordnung tritt am 1. Januar 2020 in Kraft.
 [^5]: www.edk.ch > Dokumentation > Rechtstexte und Beschlüsse > Rechtssammlung > 4.2.2
 [^6]: Fassung gemäss Ziff. I der V des Hochschulrates vom 23. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 684).
 [^7]: Eingefügt durch Ziff. I der V des Hochschulrates vom 23. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 684).
-[^8]: www.swissuniversities.ch> Themen > Lehre > Verordnung Koordination Lehre > Studienrichtungen
+[^8]: www.swissuniversities.ch > Themen > Lehre > Verordnung Koordination Lehre > Studienrichtungen
 [^9]: www.swissuniversities.ch > Themen > Lehre > Verordnung Koordination Lehre > Konkordanzliste
-[^10]: [AS 2015 1627]
-[^11]: [AS 2015 1631]
+[^10]: Eingefügt durch Ziff. I der V des Hochschulrats vom 22. Mai 2026, in Kraft seit 1. Aug. 2026 (AS 2026 361).
+[^11]: [AS 2015 1627]
+[^12]: [AS 2015 1631]

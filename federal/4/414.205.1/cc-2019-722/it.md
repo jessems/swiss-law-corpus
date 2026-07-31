@@ -4,8 +4,8 @@ sr: "414.205.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/722"
 title: "Ordinanza del Consiglio delle scuole universitarie del 29 novembre 2019 sul coordinamento dell'insegnamento nelle scuole universitarie svizzere"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/722/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2019-722-20240101-it-xml-2.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/722/20260801/it/xml/fedlex-data-admin-ch-eli-cc-2019-722-20260801-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>del Consiglio delle scuole universitarie<br>sul coordinamento dell’insegnamento nelle scuole universitarie svizzere
 
-del 29 novembre 2019 (Stato 1° gennaio 2024)
+del 29 novembre 2019 (Stato 1° agosto 2026)
 
 Il Consiglio delle scuole universitarie,
 
@@ -120,6 +120,10 @@ Per l’ammissione ai livelli di studio bachelor di competenza della Conferenza 
 
 <sup>3</sup> Le università cantonali, i politecnici federali e gli altri istituti universitari definiscono, per l’ammissione agli studi di dottorato, quali ulteriori conoscenze e capacità devono essere acquisite e comprovate prima dell’inizio o nel corso di tali studi.
 
+###### Art. 10a[^10] Rifiuto dell’ammissione
+
+Le scuole universitarie e agli altri istituti accademici possono rifiutare l’ammissione al fine di tutelare la sicurezza delle conoscenze o altri interessi in materia di sicurezza, purché dispongano di una base legale sufficiente a tale scopo.
+
 # Sezione 4: Titoli
 
 ###### Art. 11 Titoli rilasciati dagli istituti universitari
@@ -193,8 +197,8 @@ Le alte scuole pedagogiche possono rilasciare i seguenti titoli:
 
 Sono abrogate:
 
-- 1. le direttive di Bologna U del 28 maggio 2015[^10];
-- 2. le direttive di Bologna SUP e ASP del 28 maggio 2015[^11].
+- 1. le direttive di Bologna U del 28 maggio 2015[^11];
+- 2. le direttive di Bologna SUP e ASP del 28 maggio 2015[^12].
 
 ###### Art. 16 Entrata in vigore
 
@@ -205,9 +209,10 @@ La presente ordinanza entra in vigore il 1° gennaio .
 [^3]: ECTS = European Credit Transfer and Accumulation System
 [^4]: RS 412.10
 [^5]: www.cdpe.ch > Documentazione > Atti normativi > Raccolta delle basi giuridiche > 4.2.2
-[^6]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 684).
-[^7]: Introdotta dal n. I dell’O del Consiglio delle scuole universitarie del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 684).
+[^6]: Nuovo testo giusta la cifra I dell’O del Consiglio delle scuole universitarie del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 684).
+[^7]: Introdotta dalla cifra I dell’O del Consiglio delle scuole universitarie del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 684).
 [^8]: www.swissuniversities.ch > Themen > Lehre > Verordnung Koordination Lehre > Studienrichtungen
 [^9]: www.swissuniversities.ch > Themen > Lehre > Verordnung Koordination Lehre > Konkordanzliste
-[^10]: [RU 2015 1627]
-[^11]: [RU 2015 1631]
+[^10]: Introdotto dalla cifra I dell’O del Consiglio delle scuole universitarie del 22 mag. 2026, in vigore dal 1° ago. 2026 (RU 2026 361).
+[^11]: [RU 2015 1627]
+[^12]: [RU 2015 1631]
