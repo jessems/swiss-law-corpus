@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/3867/show_as_json"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/3968/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbed
 
 (Betreuungsverordnung, BeV)
 
-Vom 08.11.2006 (Stand 01.01.2026)
+Vom 08.11.2006 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2, 17a Abs. 3, 19 Abs. 5, 21 Abs. 2, 22a Abs. 2, 23 Abs. 2<sup>bis</sup>, 24 Abs. 1<sup>bis</sup>, 25 Abs. 1, 1<sup>bis</sup>, 2 und 4, 27 Abs. 1, 1<sup>bis</sup>, 2 und 5, 29a Abs. 5, 29b Abs. 3, 32 Abs. 4, 32a Abs. 3, 33 Abs. 2 und 34 Abs. 2 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BeG) vom 2. Mai 2006[^1], § 18 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^2], die §§ 28 Abs. 5 und 91 des Schulgesetzes vom 17. März 1981[^3] sowie § 3 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994[^4], \*
+gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2, 17a Abs. 3, 19 Abs. 5, 21 Abs. 2, 22a Abs. 2, 23 Abs. 2<sup>bis</sup>, 24 Abs. 1<sup>bis</sup>, 25 Abs. 1, 1<sup>bis</sup>, 2 und 4, 27 Abs. 1, 1<sup>bis</sup>, 2 und 5, 29a Abs. 5, 29b Abs. 3, 32 Abs. 4, 32a Abs. 3, 33 Abs. 2 und 34 Abs. 2 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BeG) vom 2. Mai 2006[^1], § 18 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^2] sowie § 3 des Gesetzes über die SVA Aargau (SVAG) vom 15. März 1994[^3], \*
 
 beschliesst:
 
@@ -27,17 +27,17 @@ beschliesst:
 
 ## 1.1. Einrichtungen für Kinder, Jugendliche, junge Erwachsene und Familien \*
 
-###### § 1 Einrichtungen für besondere Förder- und Stützmassnahmen \*
+###### § 1 Einrichtungen mit Angeboten der Sonderschulung \*
 
-<sup>1</sup> Als Einrichtungen für besondere Förder- und Stützmassnahmen gemäss Schulgesetzgebung gelten \*
+<sup>1</sup> Als Einrichtungen mit Angeboten der Sonderschulung gemäss § 25 des Volksschulgesetzes (VSG) vom 23. September 2025[^4] gelten \*
 
 - a) \* Fachstellen für heilpädagogische Früherziehung,
 - b) \* Fachstellen für Psychomotorik-Therapie,
-- c) \* Fachstellen für Beratung und Begleitung von Kindern und Jugendlichen mit Behinderungen,
+- c) \* Fachstellen für Beratung und Begleitung für den Unterricht von Kindern und Jugendlichen mit Behinderungen,
 - d) \* Fachstellen für Logopädie bei Säuglingen und Kleinkindern,
 - e) \* Fachstellen für Sozialberatung von Eltern mit Kindern und Jugendlichen mit Behinderungen.
 
-<sup>2</sup> Die behinderungsspezifischen Voraussetzungen für den Leistungsbezug sind in der Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen (VSBF) vom 8. November 2006[^5] geregelt. \*
+<sup>2</sup> Die Voraussetzungen für den Leistungsbezug sind in der Volksschulverordnung (V VSG) vom 18. Februar 2026[^5] geregelt. \*
 
 ###### § 1a \* Einrichtungen mit Angeboten der aufsuchenden Familienarbeit
 
@@ -55,9 +55,9 @@ beschliesst:
 
 ###### § 2 Sonderschulen
 
-<sup>1</sup> Stationäre Sonderschulen und Tagessonderschulen einschliesslich Sonderkindergärten sind Einrichtungen, die vier und mehr Kindern und Jugendlichen mit Behinderungen Bildung und Förderung im Sinne von § 28 des Schulgesetzes anbieten.
+<sup>1</sup> Stationäre Sonderschulen und Tagessonderschulen einschliesslich Sonderkindergärten sind Einrichtungen, die vier und mehr Kindern und Jugendlichen mit Behinderungen Bildung und Förderung gemäss § 24 VSG anbieten. \*
 
-<sup>2</sup> Die behinderungsspezifischen Voraussetzungen für die Zuweisung in eine Sonderschule sind in der VSBF geregelt. \*
+<sup>2</sup> … \*
 
 ###### § 3 Stationäre Kinder- und Jugendeinrichtungen
 
@@ -79,7 +79,7 @@ beschliesst:
 
 ###### § 3b \* Kinder oder Jugendliche mit Behinderungen
 
-<sup>1</sup> Kinder und Jugendliche mit Behinderungen sind minderjährige Personen, bei denen eine Behinderung gemäss § 2a VSBF nachgewiesen ist.
+<sup>1</sup> Kinder und Jugendliche mit Behinderungen sind minderjährige Personen, bei denen eine Behinderung gemäss § 16 V VSG nachgewiesen ist. \*
 
 ## 1.2. Einrichtungen für Erwachsene
 
@@ -267,11 +267,11 @@ beschliesst:
 
 ###### § 22 \* …
 
-###### § 23 Gesuche von Sonderschulen und Einrichtungen für besondere Förder- und Stützmassnahmen mit privatrechtlicher Trägerschaft \*
+###### § 23 Gesuche von Sonderschulen und Einrichtungen mit Angeboten der Sonderschulung mit privatrechtlicher Trägerschaft \*
 
-<sup>1</sup> Betriebsbewilligungsgesuche von Sonderschulen mit privatrechtlicher Trägerschaft müssen zusätzlich zu den §§ 21 und 22 Angaben zu den nach der Schulgesetzgebung für die Privatschulen geltenden Bewilligungsvoraussetzungen enthalten. \*
+<sup>1</sup> Betriebsbewilligungsgesuche von Sonderschulen mit privatrechtlicher Trägerschaft müssen zusätzlich zu § 21 Angaben zu den nach der Volksschulgesetzgebung für die Privatschulen geltenden Bewilligungsvoraussetzungen enthalten. \*
 
-<sup>2</sup> Anerkennungsgesuche von Sonderschulen und Einrichtungen für besondere Förder- und Stützmassnahmen gemäss § 1 Abs. 1 lit. c und d mit privatrechtlicher Trägerschaft müssen zusätzlich zu den §§ 21 und 22 Angaben zur Ausgestaltung der Anstellungsverhältnisse und Entlöhnung ihrer Lehrpersonen und Sprachheilfachpersonen enthalten. \*
+<sup>2</sup> Anerkennungsgesuche von Sonderschulen und Einrichtungen mit Angeboten der Sonderschulung gemäss § 1 Abs. 1 lit. c und d mit privatrechtlicher Trägerschaft müssen zusätzlich zu § 21 Angaben zur Ausgestaltung der Anstellungsverhältnisse und Entlöhnung ihrer Lehrpersonen und Sprachheilfachpersonen enthalten. \*
 
 ###### § 24 Änderung der Verhältnisse
 
@@ -1145,6 +1145,17 @@ Dr. Grünenfelder
 | 13.08.2025 | 01.01.2026 | § 1a Abs. 1<sup>bis</sup> | eingefügt | 2025/06-10 |
 | 13.08.2025 | 01.01.2026 | § 63e | eingefügt | 2025/06-10 |
 | 13.08.2025 | 01.01.2026 | § 64 Abs. 2 | eingefügt | 2025/06-10 |
+| 18.02.2026 | 01.08.2026 | Ingress | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 1 | Titel geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 1 Abs. 1 | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 1 Abs. 1, lit. c) | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 1 Abs. 2 | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 2 Abs. 1 | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 2 Abs. 2 | aufgehoben | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 3b Abs. 1 | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 23 | Titel geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 23 Abs. 1 | geändert | 2026/05-05 |
+| 18.02.2026 | 01.08.2026 | § 23 Abs. 2 | geändert | 2026/05-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1157,23 +1168,30 @@ Dr. Grünenfelder
 | Ingress | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | Ingress | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| Ingress | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 | Titel 1.1. | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 1 | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
+| § 1 | 18.02.2026 | 01.08.2026 | Titel geändert | 2026/05-05 |
 | § 1 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 1 Abs. 1 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 | § 1 Abs. 1, lit. a) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 1 Abs. 1, lit. b) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 1 Abs. 1, lit. c) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 1 Abs. 1, lit. c) | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 | § 1 Abs. 1, lit. d) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 1 Abs. 1, lit. e) | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
 | § 1 Abs. 1, lit. e) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 1 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
 | § 1 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 1 Abs. 2 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 | § 1a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 1a Abs. 1<sup>bis</sup> | 13.08.2025 | 01.01.2026 | eingefügt | 2025/06-10 |
 | § 1b | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 1b Abs. 2 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 2 Abs. 1 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 | § 2 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
 | § 2 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 2 Abs. 2 | 18.02.2026 | 01.08.2026 | aufgehoben | 2026/05-05 |
 | § 3 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 3 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 3 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
@@ -1189,6 +1207,7 @@ Dr. Grünenfelder
 | § 3a Abs. 2 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
 | § 3a Abs. 3 | 26.10.2022 | 01.01.2023 | eingefügt | 2022/18-11 |
 | § 3b | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 3b Abs. 1 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 | § 4 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 4 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 4a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
@@ -1272,8 +1291,11 @@ Dr. Grünenfelder
 | § 21 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 22 | 26.06.2019 | 01.01.2020 | aufgehoben | 2019/6-03 |
 | § 23 | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
+| § 23 | 18.02.2026 | 01.08.2026 | Titel geändert | 2026/05-05 |
 | § 23 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 23 Abs. 1 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 | § 23 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 23 Abs. 2 | 18.02.2026 | 01.08.2026 | geändert | 2026/05-05 |
 | § 24 Abs. 1, lit. d) | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
 | § 25 Abs. 1 | 26.06.2019 | 01.01.2020 | geändert | 2019/6-03 |
 | § 25 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
@@ -1535,9 +1557,9 @@ Dr. Grünenfelder
 
 [^1]: SAR 428.500
 [^2]: SAR 210.300
-[^3]: SAR 401.100
-[^4]: SAR 831.100
-[^5]: SAR 428.513
+[^3]: SAR 831.100
+[^4]: SAR 421.100
+[^5]: SAR 421.315
 [^6]: SR 831.20
 [^7]: SR 211.222.338
 [^8]: SR 831.201
