@@ -3,200 +3,149 @@ jurisdiction: "GL"
 number: "IV B/1/6"
 title: "Verordnung über den privaten Einzelunterricht und die Privatschulen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/243596/de"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/6/versions/2635/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34102"
-format: "pdf"
+format: "lexwork"
 ---
 
 IV B/1/6
-Verordnung über den privaten Einzelunterricht und die
-Privatschulen
+
+Verordnung über den privaten Einzelunterricht und die Privatschulen
+
 (Privatbeschulungsverordnung, PSchuV)
-Vom 22. November 2022 (Stand 1. Januar 2023)
+
+Vom 22.11.2022 (Stand 01.08.2026)
 
 Der Regierungsrat,
-gestützt auf Artikel 6 und 9 des Bildungsgesetzes1),
+
+gestützt auf Artikel 6 und 9 des Bildungsgesetzes[^1],
+
 erlässt:
 
-1. Allgemeine Bestimmungen
-Art. 1
+# 1. Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Diese Verordnung regelt Vollzugsfragen der Bewilligung von Privatschulen
-und privatem Einzelunterricht im Kanton, insbesondere betreffend Gleichwertigkeit und Aufsicht.
-1
+<sup>1</sup> Diese Verordnung regelt Vollzugsfragen der Bewilligung von Privatschulen und privatem Einzelunterricht im Kanton, insbesondere betreffend Gleichwertigkeit und Aufsicht.
 
-Art. 2
+###### Art. 2 Zuständigkeiten
 
-Zuständigkeiten
+<sup>1</sup> Das Departement kann die Bearbeitung der Bewilligungsgesuche und den Vollzug der Aufsicht an eine Abteilung oder Fachstelle delegieren.
 
-Das Departement kann die Bearbeitung der Bewilligungsgesuche und den
-Vollzug der Aufsicht an eine Abteilung oder Fachstelle delegieren.
-1
+# 2. Grundsätze der privaten Beschulung
 
-2. Grundsätze der privaten Beschulung
-Art. 3
+###### Art. 3 Gleichwertigkeit
 
-Gleichwertigkeit
+<sup>1</sup> Bildung gilt gegenüber den öffentlichen Schulen als gleichwertig, wenn der angebotene Unterricht geeignet ist:
 
-Bildung gilt gegenüber den öffentlichen Schulen als gleichwertig, wenn der
-angebotene Unterricht geeignet ist:
-a.
-die Bildungsziele zu erreichen;
-b.
-dem Lehrplan zu entsprechen; sowie
-c.
-den Lernenden den Wechsel in die öffentliche Schule oder in anschliessende Bildungsgänge zu ermöglichen.
-1
+- a. die Bildungsziele zu erreichen;
+- b. dem Lehrplan zu entsprechen; sowie
+- c. den Lernenden den Wechsel in die öffentliche Schule oder in anschliessende Bildungsgänge zu ermöglichen.
 
-Art. 4
+###### Art. 4 Abweichungen von Organisation und Lehrplan
 
-Abweichungen von Organisation und Lehrplan
+<sup>1</sup> Das Departement kann im Rahmen der Bewilligung Abweichungen zulassen:
 
-Das Departement kann im Rahmen der Bewilligung Abweichungen zulassen:
-a.
-bei der Organisation, wenn Grösse und Profil der Schule dies erfordern;
-b.
-vom Lehrplan, um damit Schwerpunkte zu ermöglichen.
-1
+- a. bei der Organisation, wenn Grösse und Profil der Schule dies erfordern;
+- b. vom Lehrplan, um damit Schwerpunkte zu ermöglichen.
 
-1)
+###### Art. 5 Unterrichtsort
 
-GS IV B/1/3
+<sup>1</sup> Der Schulunterricht erfolgt in physischer Form und im Kanton.
+
+<sup>2</sup> Das Departement kann Ausnahmen zulassen.
+
+###### Art. 6 Trägerschaft und Organisation von Privatschulen
+
+<sup>1</sup> Die Trägerschaft stellt sicher, dass die Verantwortlichkeit gegenüber den Erziehungsberechtigten und weiteren Dritten sowie der Bewilligungsinstanz geklärt ist.
+
+<sup>2</sup> Struktur und Organisation der Schule sind klar und eindeutig. Sie gewährleisten einen verlässlichen und geregelten Schulbetrieb.
+
+###### Art. 7 Meldepflicht
+
+<sup>1</sup> Nimmt eine Privatschule Schülerinnen und Schüler auf oder entlässt sie solche, meldet sie dies der Schule der Wohngemeinde.
+
+###### Art. 8 Logopädie und Psychomotorik
+
+<sup>1</sup> Schülerinnen und Schüler, die eine Privatschule besuchen oder privat unterrichtet werden, können an ihrem Wohnort Logopädie und Psychomotorik einschliesslich der dafür notwendigen Abklärungen besuchen.
+
+<sup>2</sup> Die Hauptschulleitung entscheidet über Art und Umfang dieser Leistungen. \*
+
+<sup>3</sup> Im Übrigen besteht kein Anspruch auf die ausserhalb des ordentlichen Unterrichts von der öffentlichen Volksschule oder im Rahmen der Sonderschulung im Unterricht zur Verfügung gestellten Leistungen.
+
+# 3. Verfahren
+
+###### Art. 9 Antragsberechtigung
+
+<sup>1</sup> Zur Beantragung einer Bewilligung sind berechtigt:
+
+- a. die Erziehungsberechtigten für den privaten Einzelunterricht;
+- b. die Trägerschaft der Privatschulen.
+
+###### Art. 10 Bewilligungsgesuch
+
+<sup>1</sup> Die Gesuchstellerinnen und Gesuchsteller reichen das Gesuch mit allen erforderlichen Angaben in der Regel bis Ende Februar ein.
+
+<sup>2</sup> Alle Gesuchstellerinnen und Gesuchsteller machen im Unterrichtskonzept Angaben über:
+
+- a. den Unterricht;
+- b. die eingesetzten Lehrpersonen;
+- c. die unterrichteten Schülerinnen und Schüler.
+
+<sup>3</sup> Für Privatschulen ist zusätzlich ein Betriebskonzept nötig mit Angaben zu:
+
+- a. Trägerschaft;
+- b. Organisation;
+- c. Kosten und Ertrag.
+
+<sup>4</sup> Das Departement kann zusätzliche Angaben einfordern.
+
+###### Art. 11 Erteilung und Entzug der Bewilligung
+
+<sup>1</sup> Eine Bewilligung kann befristet erteilt oder mit Auflagen verbunden werden, wenn im Zeitpunkt des Entscheides noch nicht alle Voraussetzungen vollständig erfüllt sind.
+
+<sup>2</sup> Fallen die Voraussetzungen für eine Bewilligung weg, so wird diese entzogen.
+
+<sup>3</sup> Die Kosten des Bewilligungsverfahrens richten sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^2].
+
+###### Art. 12 Anpassung der Bewilligung
+
+<sup>1</sup> Bewilligungsinhaberinnen und Bewilligungsinhaber melden dem Departement vorgängig Änderungen im Unterrichts- oder Betriebskonzept sowie Wechsel im Lehrköper.
+
+<sup>2</sup> Erhebliche Änderungen bedingen eine Neubeurteilung der Bewilligung.
+
+<sup>3</sup> Das Departement eröffnet das Verfahren zur Neubeurteilung, falls dies nötig erscheint.
+
+# 4. Aufsicht
+
+###### Art. 13 Berichterstattung und Aufsicht
+
+<sup>1</sup> Die Bewilligungsinhaberinnen und Bewilligungsinhaber erstatten dem Departement jährlich per Ende Juli Bericht über das Schuljahr und das Erreichen der Lernziele der Schülerinnen und Schüler.
+
+<sup>2</sup> Bei privatem Einzelunterricht genügt ein jährlicher Lernbericht.
+
+<sup>3</sup> Das Departement kann:
+
+- a. weitere Vorgaben zur Berichterstattung machen;
+- b. Schulbesuche durchführen; und
+- c. sich zu bestimmten Aspekten vertieft Bericht erstatten lassen.
 
 SBE 2022 49
 
-1
+# Änderungstabelle - Nach Beschluss
 
-IV B/1/6
-Art. 5
-1
-2
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 22.11.2022 | 01.01.2023 | Erlass | Erstfassung | SBE 2022 49 |
+| 10.03.2026 | 01.08.2026 | Art. 8 Abs. 2 | geändert | SBE 2026 13 |
 
-Unterrichtsort
+# Änderungstabelle - Nach Artikel
 
-Der Schulunterricht erfolgt in physischer Form und im Kanton.
-Das Departement kann Ausnahmen zulassen.
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.11.2022 | 01.01.2023 | Erstfassung | SBE 2022 49 |
+| Art. 8 Abs. 2 | 10.03.2026 | 01.08.2026 | geändert | SBE 2026 13 |
 
-Art. 6
-
-Trägerschaft und Organisation von Privatschulen
-
-Die Trägerschaft stellt sicher, dass die Verantwortlichkeit gegenüber den
-Erziehungsberechtigten und weiteren Dritten sowie der Bewilligungsinstanz
-geklärt ist.
-2
-Struktur und Organisation der Schule sind klar und eindeutig. Sie
-gewährleisten einen verlässlichen und geregelten Schulbetrieb.
-1
-
-Art. 7
-
-Meldepflicht
-
-Nimmt eine Privatschule Schülerinnen und Schüler auf oder entlässt sie
-solche, meldet sie dies der Schule der Wohngemeinde.
-1
-
-Art. 8
-
-Logopädie und Psychomotorik
-
-Schülerinnen und Schüler, die eine Privatschule besuchen oder privat unterrichtet werden, können an ihrem Wohnort Logopädie und Psychomotorik
-einschliesslich der dafür notwendigen Abklärungen besuchen.
-2
-Die Schulkommission entscheidet über Art und Umfang dieser Leistungen.
-3
-Im Übrigen besteht kein Anspruch auf die ausserhalb des ordentlichen Unterrichts von der öffentlichen Volksschule oder im Rahmen der Sonderschulung im Unterricht zur Verfügung gestellten Leistungen.
-1
-
-3. Verfahren
-Art. 9
-
-Antragsberechtigung
-
-Zur Beantragung einer Bewilligung sind berechtigt:
-a.
-die Erziehungsberechtigten für den privaten Einzelunterricht;
-b.
-die Trägerschaft der Privatschulen.
-1
-
-Art. 10
-
-Bewilligungsgesuch
-
-Die Gesuchstellerinnen und Gesuchsteller reichen das Gesuch mit allen erforderlichen Angaben in der Regel bis Ende Februar ein.
-2
-Alle Gesuchstellerinnen und Gesuchsteller machen im Unterrichtskonzept
-Angaben über:
-a.
-den Unterricht;
-b.
-die eingesetzten Lehrpersonen;
-c.
-die unterrichteten Schülerinnen und Schüler.
-3
-Für Privatschulen ist zusätzlich ein Betriebskonzept nötig mit Angaben zu:
-a.
-Trägerschaft;
-1
-
-2
-
-IV B/1/6
-b.
-Organisation;
-c.
-Kosten und Ertrag.
-4
-Das Departement kann zusätzliche Angaben einfordern.
-Art. 11
-
-Erteilung und Entzug der Bewilligung
-
-Eine Bewilligung kann befristet erteilt oder mit Auflagen verbunden werden, wenn im Zeitpunkt des Entscheides noch nicht alle Voraussetzungen
-vollständig erfüllt sind.
-2
-Fallen die Voraussetzungen für eine Bewilligung weg, so wird diese entzogen.
-3
-Die Kosten des Bewilligungsverfahrens richten sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes2).
-1
-
-Art. 12
-
-Anpassung der Bewilligung
-
-Bewilligungsinhaberinnen und Bewilligungsinhaber melden dem Departement vorgängig Änderungen im Unterrichts- oder Betriebskonzept sowie
-Wechsel im Lehrköper.
-2
-Erhebliche Änderungen bedingen eine Neubeurteilung der Bewilligung.
-3
-Das Departement eröffnet das Verfahren zur Neubeurteilung, falls dies nötig erscheint.
-1
-
-4. Aufsicht
-Art. 13
-
-Berichterstattung und Aufsicht
-
-Die Bewilligungsinhaberinnen und Bewilligungsinhaber erstatten dem Departement jährlich per Ende Juli Bericht über das Schuljahr und das Erreichen der Lernziele der Schülerinnen und Schüler.
-2
-Bei privatem Einzelunterricht genügt ein jährlicher Lernbericht.
-3
-Das Departement kann:
-a.
-weitere Vorgaben zur Berichterstattung machen;
-b.
-Schulbesuche durchführen; und
-c.
-sich zu bestimmten Aspekten vertieft Bericht erstatten lassen.
-1
-
-2)
-
-GS III G/1
-
-3
+[^1]: GS IV B/1/3
+[^2]: GS III G/1
