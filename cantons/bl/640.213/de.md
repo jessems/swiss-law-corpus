@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.213"
 title: "Reglement über die Leistungsbeurteilung an den basellandschaftlichen Gymnasien"
 lang: "de"
-version: "2025-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.213/versions/4264/show_as_json"
+version: "2026-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.213/versions/4501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34328"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Leistungsbeurteilung an den basellandschaftlichen Gymnasien \*
 
-Vom 10.08.2005 (Stand 01.08.2025)
+Vom 10.08.2005 (Stand 01.08.2026)
 
 Die Bildungs-, Kultur- und Sportdirektion,
 
@@ -93,7 +93,7 @@ beschliesst auf Antrag der Hauptabteilung Berufs- und Mittelschulen der Dienstst
 
 <sup>1</sup> Pro Beurteilungsperiode und Fach mit bis zu 2 Wochenlektionen sind mindestens 4 Noten, mit mehr als 2 Wochenlektionen mindestens 5 Noten zu setzen. Ausnahmen beschliesst die Schulleitung. \*
 
-<sup>1<sup>bis</sup></sup> Bis zum Standortgespräch in der Mitte der Beurteilungsperiode muss das Gewicht der gesetzten Noten zwischen 40 % und 60 % des Gewichts aller Noten der Beurteilungsperiode liegen. \*
+<sup>1<sup>bis</sup></sup> Bis zur Notenabgabe für die Standortbestimmung in der Mitte der Beurteilungsperiode muss das Gewicht der gesetzten Noten zwischen 40 % und 60 % des Gewichts aller Noten der Beurteilungsperiode liegen. \*
 
 <sup>2</sup> Im Klassen- und Kursverbund dürfen pro Tag nicht mehr als 2, pro Woche nicht mehr als 4 Leistungserhebungen gemäss § 4 Abs. 1 Bst. a und b durchgeführt werden. \*
 
@@ -219,6 +219,7 @@ GS 35.0628
 | 26.03.2025 | 01.08.2025 | § 8 Abs. 1 | geändert | GS 2025.018 |
 | 26.03.2025 | 01.08.2025 | § 8 Abs. 2<sup>bis</sup> | geändert | GS 2025.018 |
 | 26.03.2025 | 01.08.2025 | § 8 Abs. 4 | geändert | GS 2025.018 |
+| 08.06.2026 | 01.08.2026 | § 6 Abs. 1<sup>bis</sup> | geändert | 2026.037 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -262,6 +263,7 @@ GS 35.0628
 | § 6 Abs. 1 | 26.03.2025 | 01.08.2025 | geändert | GS 2025.018 |
 | § 6 Abs. 1<sup>bis</sup> | 12.06.2014 | 01.08.2014 | eingefügt | GS 2014.083 |
 | § 6 Abs. 1<sup>bis</sup> | 12.06.2014 | 01.08.2014 | eingefügt | GS 2014.083 |
+| § 6 Abs. 1<sup>bis</sup> | 08.06.2026 | 01.08.2026 | geändert | 2026.037 |
 | § 6 Abs. 2 | 12.06.2014 | 01.08.2014 | geändert | GS 2014.083 |
 | § 6 Abs. 2 | 12.06.2014 | 01.08.2014 | geändert | GS 2014.083 |
 | § 6 Abs. 2 | 26.03.2025 | 01.08.2025 | geändert | GS 2025.018 |
