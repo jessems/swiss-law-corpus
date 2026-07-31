@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.133"
 title: "Ausführungsbestimmungen zur Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit einer Behinderung"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/410.133/versions/1620/show_as_json"
+version: "2026-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.133/versions/2005/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13845"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zur Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit einer Behinderung
 
-vom 30.11.2010 (Stand 01.01.2018)
+vom 30.11.2010 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -93,7 +93,7 @@ beschliesst:
 
 <sup>4</sup> Fällt ein regulärer Ein- oder Austritt nicht auf den Monatsanfang bzw. das Monatsende, wird der Selbstbehalt gemäss Absatz 1 und Absatz 3 anteilmässig abgerechnet.
 
-<sup>5</sup> Die beherbergende Institution ist beim Aufnahmeverfahren sowie mindestens einmal jährlich verpflichtet abzuklären, ob eine Anspruchsberechtigung für Hilflosenentschädigung und weitere Beiträge gemäss Art. 42ter Abs. 2 des Bundesgesetzes über die Invalidenversicherung[^5] besteht und falls ja, sind diese Beiträge bei den Erziehungsberechtigten zusätzlich zu erheben.
+<sup>5</sup> Die beherbergende Institution ist beim Aufnahmeverfahren sowie mindestens einmal jährlich verpflichtet abzuklären, ob eine Anspruchsberechtigung für Hilflosenentschädigung und weitere Beiträge gemäss Art. 42ter Abs. 2 des Bundesgesetzes über die Invalidenversicherung[^5] besteht und falls ja, sind diese Beiträge bei den Eltern bzw. Erziehungsberechtigten zusätzlich zu erheben. \*
 
 ###### Art. 7 Selbstbehalt Erwachsene
 
@@ -125,6 +125,7 @@ geändert durch:
 
 - Nachtrag vom 31. Mai 2016, in Kraft seit 1. August 2016 (OGS 2016, 39),
 - Nachtrag vom 12. Juni 2017, in Kraft seit 1. Januar 2018 (OGS 2017, 41)
+- Mantelerlass über die Änderung von Ausführungsbestimmungen im Bildungsbereich vom 23. März 2026, in Kraft seit 1. August 2026 (OGS 2026, 9)
 
 OGS 2010, 82
 
@@ -138,6 +139,7 @@ OGS 2010, 82
 | 12.06.2017 | 01.01.2018 | Art. 7 Abs. 2 | geändert | OGS 2017, 41 |
 | 12.06.2017 | 01.01.2018 | Art. 7 Abs. 3 | eingefügt | OGS 2017, 41 |
 | 12.06.2017 | 01.01.2018 | Art. 7 Abs. 4 | eingefügt | OGS 2017, 41 |
+| 23.03.2026 | 01.08.2026 | Art. 6 Abs. 5 | geändert | 2026, 009 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -146,6 +148,7 @@ OGS 2010, 82
 | Erlass | 30.11.2010 | 01.01.2011 | Erstfassung | OGS 2010, 82 |
 | Art. 6 Abs. 1, a. | 31.05.2016 | 01.08.2016 | geändert | OGS 2016, 39 |
 | Art. 6 Abs. 1, b. | 31.05.2016 | 01.08.2016 | geändert | OGS 2016, 39 |
+| Art. 6 Abs. 5 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
 | Art. 7 Abs. 2 | 12.06.2017 | 01.01.2018 | geändert | OGS 2017, 41 |
 | Art. 7 Abs. 3 | 12.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 41 |
 | Art. 7 Abs. 4 | 12.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 41 |
