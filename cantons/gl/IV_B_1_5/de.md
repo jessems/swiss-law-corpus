@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/5"
 title: "Verordnung über das kantonale Bildungsangebot"
 lang: "de"
-version: "2019-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/5/versions/2120/show_as_json"
+version: "2026-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/5/versions/2636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7691"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über das kantonale Bildungsangebot
 
 (Bildungsangebotsverordnung, BAV)
 
-Vom 18.06.2019 (Stand 01.08.2019)
+Vom 18.06.2019 (Stand 01.08.2026)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 30 des Regierungs- und Verwaltungsorganisationsgesetzes[^1], Artikel 22a Absatz 4 des Bildungsgesetzes[^2], Artikel 6 Absatz 1 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung[^3] und Artikel 3 der Berufsbildungsverordnung[^4]
+gestützt auf Artikel 30 des Regierungs- und Verwaltungsorganisationsgesetzes[^1], Artikel 22a Absatz 4 des Bildungsgesetzes[^2], Artikel 6 Absatz 1 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung[^3] und Artikel 3 der Berufsbildungsverordnung[^4], \*
 
 erlässt:
 
@@ -37,17 +37,7 @@ erlässt:
 
 <sup>1</sup> Die Berufsbildungskommission und die Aufsichtsgremien der Schulen können zum ausserordentlichen Besuch von Bildungsgängen Regelungen erlassen, namentlich zum Zugang, zum Umfang der Teilnahme und zur allfälligen Tragung von Kosten.
 
-###### Art. 3 Disziplinarrecht
-
-<sup>1</sup> Für den Erlass der Disziplinarordnung sind die Aufsichtsgremien zuständig.
-
-<sup>2</sup> Als Mittel zur Ahndung von disziplinarischen Verstössen dienen in einfachen Fällen Ermahnung, Verweis, Geldbusse oder der vorübergehende Ausschluss vom Unterricht sowie die Wegweisung von einer Prüfung.
-
-<sup>3</sup> In schweren Fällen kann, je nach Typ des Bildungsgangs, auch die Auflösung des Ausbildungsverhältnisses als Sanktion vorgesehen werden.
-
-###### Art. 4 Kostenbeteiligung gemäss Artikel 11 Absatz 3 des Bildungsgesetzes
-
-<sup>1</sup> Die Aufsichtsgremien bestimmen über die Einzelheiten der Kostentragung für ihre Schule.
+###### Art. 3–4 \* …
 
 ###### Art. 5 Mitwirkung der Lernenden
 
@@ -79,11 +69,13 @@ erlässt:
 
 ###### Art. 9 Aufgaben der Schulleitung
 
-<sup>1</sup> Die Schulleitung ist neben den Aufgaben gemäss Artikel 3 der Schulorganisationsverordnung (SOV)[^5] zuständig für:
+<sup>1</sup> Die Schulleitung ist neben den Aufgaben gemäss Artikel 3 der Schulorganisationsverordnung (SOV)[^5] insbesondere zuständig für: \*
 
 - a. Entscheide gegenüber Lernenden und Studierenden;
 - b. den Einsatz der Lehrpersonen;
-- c. die befristete Anstellung von Lehrpersonen.
+- c. \* die befristete Anstellung von Lehrpersonen;
+- d. \* die Zuweisung von Aufgaben an den Konvent der Lehrpersonen;
+- e. \* die Festlegung von internen Zuständigkeiten der Prorektorate.
 
 ###### Art. 10 Konvent der Lehrpersonen
 
@@ -93,7 +85,7 @@ erlässt:
 
 <sup>3</sup> Er wählt eine Vertretung der Lehrerschaft, die mit beratender Stimme an den Sitzungen des Aufsichtsgremiums teilnimmt.
 
-<sup>4</sup> Das zuständige Aufsichtsgremium kann dem Konvent weitere Aufgaben zuweisen.
+<sup>4</sup> … \*
 
 ## 2.4. Ergänzende personalrechtliche Bestimmungen für Lehrpersonen
 
@@ -102,17 +94,15 @@ erlässt:
 <sup>1</sup> Das Vollzeitpensum für Lehrpersonen beträgt in Lektionen zu 45 Minuten:
 
 - a. am Gymnasium und der Fachmittelschule:
-- b. an den Berufsfachschulen:
+- b. \* an den Berufsfachschulen:
+- c. \* an den Brücken- und Integrationsangeboten:
+- d. \* an der Sportschule:
 
-<sup>2</sup> An der Sportschule sowie bei Brücken- und Integrationsangeboten gelten die Bestimmungen für die Volksschule sinngemäss.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Schulleitung entscheidet über die Entlastung der Lehrpersonen mit Zusatzaufgaben.
+<sup>3</sup> Die Schulleitung legt allfällige Abweichungen der Lektionenzahl für Lehrpersonen mit Zusatzaufgaben fest. \*
 
-###### Art. 12 Altersentlastung
-
-<sup>1</sup> Lehrpersonen werden ab dem 60. Altersjahr mit zwei Lektionen entlastet, wenn ihr Pensum mindestens zwei Drittel des Vollzeitpensums umfasst.
-
-<sup>2</sup> Bei einem Pensum von mindestens einem Drittel des Vollumfangs wird mit einer Lektion entlastet.
+###### Art. 12 \* …
 
 ## 2.5. Bestimmungen zur Aufsicht
 
@@ -130,9 +120,7 @@ erlässt:
 
 <sup>2</sup> Der Kantonsschulrat kann einen Beirat aus Vertretungen der involvierten Sportverbände einsetzen.
 
-<sup>3</sup> Für die Sportschule wird eine eigene Rechnung geführt.
-
-<sup>4</sup> Die Rechnung wird jährlich durch die Finanzkontrolle revidiert, welche jeweils zuhanden des Departements einen Revisionsbericht erstellt.
+<sup>3–4</sup> … \*
 
 ###### Art. 15 Betrieb der Sportschule
 
@@ -258,12 +246,44 @@ SBE 2019 27
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 18.06.2019 | 01.08.2019 | Erlass | Erstfassung | SBE 2019 27 |
+| 10.03.2026 | 01.08.2026 | Ingress | geändert | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 3 | aufgehoben | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 4 | aufgehoben | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 9 Abs. 1 | geändert | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 9 Abs. 1, c. | geändert | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 9 Abs. 1, d. | eingefügt | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 9 Abs. 1, e. | eingefügt | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 10 Abs. 4 | aufgehoben | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 11 Abs. 1, b. | geändert | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 11 Abs. 1, c. | eingefügt | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 11 Abs. 1, d. | eingefügt | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 11 Abs. 2 | aufgehoben | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 11 Abs. 3 | geändert | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 12 | aufgehoben | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 14 Abs. 3 | aufgehoben | SBE 2026 14 |
+| 10.03.2026 | 01.08.2026 | Art. 14 Abs. 4 | aufgehoben | SBE 2026 14 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.06.2019 | 01.08.2019 | Erstfassung | SBE 2019 27 |
+| Ingress | 10.03.2026 | 01.08.2026 | geändert | SBE 2026 14 |
+| Art. 3 | 10.03.2026 | 01.08.2026 | aufgehoben | SBE 2026 14 |
+| Art. 4 | 10.03.2026 | 01.08.2026 | aufgehoben | SBE 2026 14 |
+| Art. 9 Abs. 1 | 10.03.2026 | 01.08.2026 | geändert | SBE 2026 14 |
+| Art. 9 Abs. 1, c. | 10.03.2026 | 01.08.2026 | geändert | SBE 2026 14 |
+| Art. 9 Abs. 1, d. | 10.03.2026 | 01.08.2026 | eingefügt | SBE 2026 14 |
+| Art. 9 Abs. 1, e. | 10.03.2026 | 01.08.2026 | eingefügt | SBE 2026 14 |
+| Art. 10 Abs. 4 | 10.03.2026 | 01.08.2026 | aufgehoben | SBE 2026 14 |
+| Art. 11 Abs. 1, b. | 10.03.2026 | 01.08.2026 | geändert | SBE 2026 14 |
+| Art. 11 Abs. 1, c. | 10.03.2026 | 01.08.2026 | eingefügt | SBE 2026 14 |
+| Art. 11 Abs. 1, d. | 10.03.2026 | 01.08.2026 | eingefügt | SBE 2026 14 |
+| Art. 11 Abs. 2 | 10.03.2026 | 01.08.2026 | aufgehoben | SBE 2026 14 |
+| Art. 11 Abs. 3 | 10.03.2026 | 01.08.2026 | geändert | SBE 2026 14 |
+| Art. 12 | 10.03.2026 | 01.08.2026 | aufgehoben | SBE 2026 14 |
+| Art. 14 Abs. 3 | 10.03.2026 | 01.08.2026 | aufgehoben | SBE 2026 14 |
+| Art. 14 Abs. 4 | 10.03.2026 | 01.08.2026 | aufgehoben | SBE 2026 14 |
 
 [^1]: GS II A/3/2
 [^2]: GS IV B/1/3
