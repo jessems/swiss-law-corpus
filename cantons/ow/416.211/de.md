@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.211"
 title: "Ausführungsbestimmungen über die Brückenangebote"
 lang: "de"
-version: "2020-05-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/416.211/versions/1421/show_as_json"
+version: "2026-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/416.211/versions/2010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12903"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Brückenangebote
 
-vom 22.08.2006 (Stand 01.05.2020)
+vom 22.08.2006 (Stand 01.08.2026)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### Art. 1 Ziel, Inhalte
 
-<sup>1</sup> Ziel der Brückenangebote ist es, Lernende mit individuellen Bildungsdefiziten, die nach der obligatorischen Schulzeit keinen Ausbildungsplatz gefunden haben, auf die Berufsbildung vorzubereiten. Gefördert werden Fach-, Methoden-, Selbst- und Sozialkompetenzen. Zudem werden die Lernenden bei der Berufswahl begleitet und bei der Lehrstellensuche unterstützt.
+<sup>1</sup> Ziel der Brückenangebote ist es, Schülerinnen und Schüler mit individuellen Bildungsdefiziten, die nach der obligatorischen Schulzeit keinen Ausbildungsplatz gefunden haben, auf die Berufsbildung vorzubereiten. Gefördert werden Fach-, Methoden-, Selbst- und Sozialkompetenzen. Zudem werden die Schülerinnen und Schüler bei der Berufswahl begleitet und bei der Lehrstellensuche unterstützt. \*
 
 <sup>2</sup> Der Unterricht richtet sich nach dem Zentralschweizer Rahmenlehrplan „Brückenangebote“.
 
@@ -55,31 +55,29 @@ beschliesst:
 
 <sup>3</sup> Bei beschränkten Ausbildungsplätzen nimmt das Amt für Berufsbildung Umteilungen an andere Brückenangebote und Standorte vor. Die Kriterien dafür werden vom Amt für Berufsbildung festgelegt.
 
-###### Art. 5 Begriffe
-
-<sup>1</sup> Lernende im Sinne dieser Ausführungsbestimmungen entsprechen der Bezeichnung Studierende gemäss Art. 17 des Bildungsgesetzes[^4].
+###### Art. 5 \* …
 
 ###### Art. 6 Leistungsbeurteilung
 
-<sup>1</sup> Die Leistungen der Lernenden sind einmal je Semester in Form eines Zeugnisses mit Noten zu bewerten. Es können auch Aussagen über das Arbeitsverhalten der Lernenden gemacht werden.
+<sup>1</sup> Die Leistungen der Schülerinnen und Schüler sind einmal je Semester in Form eines Zeugnisses mit Noten zu bewerten. Es können auch Aussagen über das Arbeitsverhalten der Schülerinnen und Schüler gemacht werden. \*
 
 ###### Art. 7 Ausbildungsvereinbarung und Ausschluss
 
-<sup>1</sup> Mit den Lernenden wird eine Ausbildungsvereinbarung abgeschlossen.
+<sup>1</sup> Mit den Schülerinnen und Schülern wird eine Ausbildungsvereinbarung abgeschlossen. \*
 
-<sup>2</sup> Die Ausbildungsvereinbarung wird von der Schulleitung, der oder dem Lernenden und den Erziehungsberechtigten unterschrieben.
+<sup>2</sup> Die Ausbildungsvereinbarung wird von der Schulleitung, der Schülerin oder dem Schüler und den Eltern bzw. Erziehungsberechtigten unterschrieben. \*
 
 <sup>3</sup> Werden Vereinbarungen trotz schriftlicher Ermahnung nicht eingehalten, so entscheidet die Schulleitung nach Anhörung der Beteiligten über den Ausschluss aus dem Brückenangebot.
 
-###### Art. 8 Schulgeld und Kostentragung durch die Lernenden
+###### Art. 8 Schulgeld und Kostentragung durch die Schülerinnen und Schüler \*
 
 <sup>1</sup> Für den Besuch des schulischen Brückenangebots ist ein Schulgeld zu entrichten. Dieses entspricht demjenigen an der Kantonsschule.
 
 <sup>2</sup> Der Besuch des kombinierten und des integrativen Brückenangebots ist unentgeltlich.
 
-<sup>3</sup> Für ausserkantonale Lernende ist ein Schulgeld zu entrichten, das den Ansätzen der interkantonalen Vereinbarungen entspricht.
+<sup>3</sup> Für ausserkantonale Schülerinnen und Schüler ist ein Schulgeld zu entrichten, das den Ansätzen der interkantonalen Vereinbarungen entspricht. \*
 
-<sup>4</sup> Die Lernenden tragen die Kosten für Lehrmittel, Schulmaterial, Exkursionen sowie die Reisespesen für den Schulbesuch.
+<sup>4</sup> Die Schülerinnen und Schüler tragen die Kosten für Lehrmittel, Schulmaterial, Exkursionen sowie die Reisespesen für den Schulbesuch. \*
 
 # 2. Aufnahmekriterien
 
@@ -169,7 +167,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufnahmekommission prüft die Unterlagen.
 
-<sup>2</sup> Sie kann die Lernenden, die Erziehungsberechtigten und Fachpersonen zu einem Aufnahmegespräch einladen.
+<sup>2</sup> Sie kann die Schülerinnen und Schüler, die Eltern bzw. Erziehungsberechtigten und Fachpersonen zu einem Aufnahmegespräch einladen. \*
 
 ###### Art. 18 Entscheid
 
@@ -199,7 +197,7 @@ beschliesst:
 
 ###### Art. 22 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Ausführungsbestimmungen über die Brückenangebote am Berufs- und Weiterbildungszentrum vom 19. Oktober 2004[^5] werden aufgehoben.
+<sup>1</sup> Die Ausführungsbestimmungen über die Brückenangebote am Berufs- und Weiterbildungszentrum vom 19. Oktober 2004[^4] werden aufgehoben.
 
 ###### Art. 23 Inkrafttreten
 
@@ -214,7 +212,8 @@ Ursprüngliche Fundstelle: OGS 2006, 63
 Geändert durch:
 
 - Nachtrag vom 1. Mai 2018, in Kraft seit 1. August 2018 (OGS 2018, 11),
-- Nachtrag vom 30. März 2020, in Kraft seit 1. Mai 2020 (OGS 2020, 10)
+- Nachtrag vom 30. März 2020, in Kraft seit 1. Mai 2020 (OGS 2020, 10),
+- Mantelerlass über die Änderung von Ausführungsbestimmungen im Bildungsbereich vom 23. März 2026, in Kraft seit 1. August 2026 (OGS 2026, 9)
 
 OGS 2006, 63
 
@@ -225,17 +224,34 @@ OGS 2006, 63
 | 22.08.2006 | 01.08.2006 | Erlass | Erstfassung | OGS 2006, 63 |
 | 01.05.2018 | 01.08.2018 | Art. 12 Abs. 1, d. | geändert | OGS 2018, 11 |
 | 30.03.2020 | 01.05.2020 | Art. 4 Abs. 1 | geändert | OGS 2020, 10 |
+| 23.03.2026 | 01.08.2026 | Art. 1 Abs. 1 | geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 5 | aufgehoben | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 6 Abs. 1 | geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 7 Abs. 1 | geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 7 Abs. 2 | geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 8 | Titel geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 8 Abs. 3 | geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 8 Abs. 4 | geändert | 2026, 009 |
+| 23.03.2026 | 01.08.2026 | Art. 17 Abs. 2 | geändert | 2026, 009 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.08.2006 | 01.08.2006 | Erstfassung | OGS 2006, 63 |
+| Art. 1 Abs. 1 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
 | Art. 4 Abs. 1 | 30.03.2020 | 01.05.2020 | geändert | OGS 2020, 10 |
+| Art. 5 | 23.03.2026 | 01.08.2026 | aufgehoben | 2026, 009 |
+| Art. 6 Abs. 1 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
+| Art. 7 Abs. 1 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
+| Art. 7 Abs. 2 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
+| Art. 8 | 23.03.2026 | 01.08.2026 | Titel geändert | 2026, 009 |
+| Art. 8 Abs. 3 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
+| Art. 8 Abs. 4 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
 | Art. 12 Abs. 1, d. | 01.05.2018 | 01.08.2018 | geändert | OGS 2018, 11 |
+| Art. 17 Abs. 2 | 23.03.2026 | 01.08.2026 | geändert | 2026, 009 |
 
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: GDB 410.1
-[^4]: GDB 410.1
-[^5]: OGS 2004, 64
+[^4]: OGS 2004, 64
