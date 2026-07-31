@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/405"
 title: "Verordnung vom 17. Juni 2016 über das Schweizer Bürgerrecht (Bürgerrechtsverordnung, BüV)"
 short: "BüV"
 lang: "de"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20190709/de/xml/fedlex-data-admin-ch-eli-cc-2016-405-20190709-de-xml-2.xml"
+version: "2026-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2016-405-20260801-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Schweizer Bürgerrecht
 
 (Bürgerrechtsverordnung, BüV)
 
-vom 17. Juni 2016 (Stand am 9. Juli 2019)
+vom 17. Juni 2016 (Stand am 1. August 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -246,15 +246,21 @@ Der Aufenthalt im Ausland für höchstens ein Jahr im Auftrag des Arbeitgebers o
 
 <sup>1</sup>
 
-Die im Kanton zuständige Behörde erstellt den Erhebungsbericht. Dieser enthält die Personalien (Name, Vorname, Geburtsdatum, Zivilstand, Staatsangehörigkeit) der Bewerberin oder des Bewerbers sowie aktuelle Angaben über die Einbürgerungsvoraussetzungen, namentlich die:
+Die im Kanton zuständige Behörde erstellt den Erhebungsbericht. Dieser enthält:
 
-- a. Art der ausländerrechtlichen Bewilligung (Art. 9 Abs. 1 Bst. a BüG);
-- b. Aufenthaltsdauer in der Schweiz (Art. 9 Abs. 1 Bst. b und Abs. 2 BüG);
-- c. Beachtung der öffentlichen Sicherheit und Ordnung (Art. 4);
-- d. Respektierung der Werte der Bundesverfassung (Art. 5);
-- e. Sprachkompetenzen (Art. 6);
-- f. Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung (Art. 7);
-- g. Förderung und Unterstützung der Integration der Familienmitglieder (Art. 8).
+- a.
+  folgende Angaben zur Identität der Bewerberin oder des Bewerbers:
+  - 1. Name, Vornamen, Adresse, Geburtsdatum, Zivilstand, Staatsangehörigkeit, Telefonnummer, E-Mail-Adresse, und
+  - 2. die AHV-Nummer, oder ersatzweise die Personennummer im ZEMIS;
+- b.
+  aktuelle Angaben über die Einbürgerungsvoraussetzungen, namentlich die:
+  - 1. Art der ausländerrechtlichen Bewilligung (Art. 9 Abs. 1 Bst. a BüG),
+  - 2. Aufenthaltsdauer in der Schweiz (Art. 9 Abs. 1 Bst. b und Abs. 2 BüG),
+  - 3. Beachtung der öffentlichen Sicherheit und Ordnung (Art. 4),
+  - 4. Respektierung der Werte der Bundesverfassung (Art. 5),
+  - 5. Sprachkompetenzen (Art. 6),
+  - 6. Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung (Art. 7),
+  - 7. Förderung und Unterstützung der Integration der Familienmitglieder (Art. 8).[^7]
 
 <sup>2</sup> Der Erhebungsbericht gibt zudem Auskunft über das Vertrautsein mit den schweizerischen Lebensverhältnissen (Art. 2).
 
@@ -321,7 +327,7 @@ Werden die kantonale Einbürgerungsbehörde oder die Schweizer Vertretung im Aus
 
 ###### Art. 24 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^7].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^8].
 
 ###### Art. 25 Gebührensätze (Art. 35 Abs. 1 und 2 BüG)
 
@@ -333,7 +339,7 @@ Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmung
 | 1. Personen, die im Zeitpunkt der Gesuchstellung volljährig sind | 100 |
 | 2. Ehegatten, die gemeinsam ein Gesuch stellen | 150 |
 | 3. Personen, die im Zeitpunkt der Gesuchstellung minderjährig sind | 50 |
-| b.[^8] für Entscheide über die erleichterte Einbürgerung nach Artikel 21 BüG | 500 |
+| b.[^9] für Entscheide über die erleichterte Einbürgerung nach Artikel 21 BüG | 500 |
 | c. für Entscheide über die übrigen erleichterten Einbürgerungen sowie über Wiedereinbürgerungen von Personen, die: |  |
 | 1. im Zeitpunkt der Gesuchstellung volljährig sind | 500 |
 | 2. im Zeitpunkt der Gesuchstellung minderjährig sind | 250 |
@@ -352,7 +358,7 @@ Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmung
 
 ###### Art. 26 Gebühren der Schweizer Vertretungen im Ausland
 
-Für ihre Dienstleistungen im Zusammenhang mit Einbürgerungen erheben die Auslandvertretungen Gebühren nach der Verordnung vom 7. Oktober 2015[^9] über die Gebühren des Eidgenössischen Departements für auswärtige Angelegenheiten.
+Für ihre Dienstleistungen im Zusammenhang mit Einbürgerungen erheben die Auslandvertretungen Gebühren nach der Verordnung vom 7. Oktober 2015[^10] über die Gebühren des Eidgenössischen Departements für auswärtige Angelegenheiten.
 
 ###### Art. 27 Inkasso (Art. 35 Abs. 3 BüG)
 
@@ -368,7 +374,7 @@ Das SEM fordert die folgenden Gebühren im Voraus ein:
 
 <sup>3</sup> Das SEM setzt zur Vorauszahlung der Gebühren nach Absatz 2 eine angemessene Frist. Wird die Vorauszahlung der Gebühren nicht innert Frist geleistet, so tritt das SEM auf das Einbürgerungsgesuch nicht ein.
 
-<sup>4</sup> Im Ausland sind die Gebühren in der entsprechenden Landeswährung zu bezahlen. In Ländern mit nicht konvertierbarer Währung können die Gebühren nach Rück-sprache mit dem EDA in einer anderen Währung erhoben werden.[^10]
+<sup>4</sup> Im Ausland sind die Gebühren in der entsprechenden Landeswährung zu bezahlen. In Ländern mit nicht konvertierbarer Währung können die Gebühren nach Rück-sprache mit dem EDA in einer anderen Währung erhoben werden.[^11]
 
 <sup>5</sup> Die Umrechnungskurse nach Absatz 4 legen die diplomatischen und konsularischen Vertretungen der Schweiz nach Weisung des EDA fest.
 
@@ -390,7 +396,7 @@ Erhebt die zuständige kantonale Behörde eine Gebühr für die Behandlung eines
 
 Die Interessen oder das Ansehen der Schweiz beeinträchtigt in erheblicher Weise, wer:
 
-- a. ein Verbrechen oder Vergehen gemäss Artikel 266, 266<sup>bis</sup>, 272–274, 275, 275<sup>bis</sup> und 275<sup>ter</sup> des Strafgesetzbuches (StGB)[^11] begeht;
+- a. ein Verbrechen oder Vergehen gemäss Artikel 266, 266<sup>bis</sup>, 272–274, 275, 275<sup>bis</sup> und 275<sup>ter</sup> des Strafgesetzbuches (StGB)[^12] begeht;
 - b. ein schweres Verbrechen im Rahmen von terroristischen Aktivitäten, gewalttätigem Extremismus oder der organisierten Kriminalität begeht;
 - c. Völkermord (Art. 264 StGB), ein Verbrechen gegen die Menschlichkeit (Art. 264*a* StGB), eine schwere Verletzung der Genfer Konventionen vom 12. August 1949 (Art. 264*c* StGB) oder ein anderes Kriegsverbrechen (Art. 264*d–*264*h* StGB) begeht;
 - d. die guten Beziehungen der Schweiz zu einem fremden Staat dauerhaft durch die Beleidigung dieses Staates (Art. 296 StGB) gefährdet.
@@ -417,14 +423,14 @@ I
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 23. November 2005[^12] über die Gebühren zum Bürgerrechtsgesetz;
-- 2. Verordnung vom 20. Dezember 2000[^13] über die Einführung des Passes 2003.
+- 1. Verordnung vom 23. November 2005[^13] über die Gebühren zum Bürgerrechtsgesetz;
+- 2. Verordnung vom 20. Dezember 2000[^14] über die Einführung des Passes 2003.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^14]
+…[^15]
 
 [^1]: SR 141.0
 [^2]: Fassung gemäss Ziff. II der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3173).
@@ -432,11 +438,12 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^4]: Fassung gemäss Ziff. II der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3173).
 [^5]: Eingefügt durch Ziff. I der V vom 17. Jan. 2018, in Kraft seit 15. Febr. 2018 (AS 2018 533).
 [^6]: Eingefügt durch Ziff. I der V vom 17. Jan. 2018, in Kraft seit 15. Febr. 2018 (AS 2018 533).
-[^7]: SR 172.041.1
-[^8]: Die Berichtigung vom 9. Juli 2019 betrifft nur den französischen Text (AS 2019 2105).
-[^9]: SR 191.11
-[^10]: Fassung gemäss Ziff. I der V vom 17. Jan. 2018, in Kraft seit 15. Febr. 2018 (AS 2018 533).
-[^11]: SR 311.0
-[^12]: [AS 2005 5239]
-[^13]: [AS 2001 187, 2003 553]
-[^14]: Die Änderungen können unter AS 2016 2577 konsultiert werden.
+[^7]: Fassung gemäss Ziff. I der V vom 12. Juni 2026, in Kraft seit 1. Aug. 2026 (AS 2026 344).
+[^8]: SR 172.041.1
+[^9]: Die Berichtigung vom 9. Juli 2019 betrifft nur den französischen Text (AS 2019 2105).
+[^10]: SR 191.11
+[^11]: Fassung gemäss Ziff. I der V vom 17. Jan. 2018, in Kraft seit 15. Febr. 2018 (AS 2018 533).
+[^12]: SR 311.0
+[^13]: [AS 2005 5239]
+[^14]: [AS 2001 187, 2003 553]
+[^15]: Die Änderungen können unter AS 2016 2577 konsultiert werden.
