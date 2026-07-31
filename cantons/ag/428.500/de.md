@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.500"
 title: "Gesetz über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.500/versions/3456/show_as_json"
+version: "2026-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.500/versions/3947/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1249"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbedürf
 
 (Betreuungsgesetz, BeG)
 
-Vom 02.05.2006 (Stand 01.07.2024)
+Vom 02.05.2006 (Stand 01.08.2026)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>1</sup> Das Gesetz gilt für folgende Einrichtungen:
 
-- a) \* Einrichtungen für besondere Förder- und Stützmassnahmen gemäss Schulgesetz vom 17. März 1981[^1],
+- a) \* Einrichtungen mit Angeboten gemäss § 25 des Volksschulgesetzes (VSG) vom 23. September 2025[^1],
 - a<sup>bis</sup>) \* Einrichtungen mit ambulanten Angeboten für Kinder, Jugendliche, junge Erwachsene und Familien,
 - b) stationäre Sonderschulen und Tagessonderschulen einschliesslich Sonderkindergärten,
 - c) stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen,
@@ -45,7 +45,7 @@ beschliesst:
 - d<sup>ter</sup>) \* Einrichtungen mit ambulanten Angeboten für erwachsene Menschen mit Behinderungen,
 - e) stationäre Einrichtungen für erwachsene Menschen in familiären oder sozialen Notlagen.
 
-<sup>2</sup> Der Regierungsrat regelt die Einrichtungen und ihre Angebote näher. \*
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten zu den Einrichtungen und ihrer Angebote durch Verordnung. \*
 
 <sup>3</sup> … \*
 
@@ -140,7 +140,7 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 ###### § 12 Lehrpersonen und Sprachheilfachpersonen
 
-<sup>1</sup> Sonderschulen und Einrichtungen für besondere Förder- und Stützmassnahmen gemäss Schulgesetz mit privater Trägerschaft richten sich bei der Ausgestaltung der Anstellungsverhältnisse und Entlöhnung ihrer Lehrpersonen und Sprachheilfachpersonen nach der Gesetzgebung über die Anstellung von Lehrpersonen. \*
+<sup>1</sup> Sonderschulen und Einrichtungen gemäss § 2 Abs. 1 lit. a mit privater Trägerschaft richten sich bei der Ausgestaltung der Anstellungsverhältnisse und Entlöhnung ihrer Lehrpersonen und Sprachheilfachpersonen nach der Gesetzgebung über die Anstellung von Lehrpersonen. \*
 
 ## 2.4. Gemeinsame Bestimmungen
 
@@ -239,7 +239,9 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 <sup>1</sup> Das zuständige Departement kann die anerkannten Einrichtungen zur Koordination und Zusammenarbeit verpflichten.
 
-<sup>2</sup> Das Departement kann anerkannte Einrichtungen im Einzelfall verpflichten, Menschen mit besonderen Betreuungsbedürfnissen aufzunehmen.
+<sup>2</sup> Es kann anerkannte Einrichtungen für Leistungen im Zusammenhang mit Sonderschulung verpflichten, Kinder und Jugendliche mit besonderen Betreuungsbedürfnissen aufzunehmen. \*
+
+<sup>3</sup> Es kann anerkannte Einrichtungen in Bezug auf alle anderen Leistungen im Einzelfall verpflichten, Menschen mit besonderen Betreuungsbedürfnissen aufzunehmen. \*
 
 ###### § 22a \* Pilotprojekte
 
@@ -255,14 +257,14 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 ###### § 23 Grundsatz
 
-<sup>1</sup> Die nachfolgenden Bestimmungen zu Finanzierung und Kostenverteilung gelten für alle Leistungen, die anerkannte und kantonale Einrichtungen im Rahmen ihres Leistungsauftrags für Menschen mit besonderen Betreuungsbedürfnissen mit zivilrechtlichem Wohnsitz beziehungsweise bei Einrichtungen für besondere Förder- und Stützmassnahmen gemäss Schulgesetz und bei Tagessonderschulen mit Aufenthalt im Kanton Aargau erbringen. \*
+<sup>1</sup> Die nachfolgenden Bestimmungen zu Finanzierung und Kostenverteilung gelten für alle Leistungen, die anerkannte und kantonale Einrichtungen im Rahmen ihres Leistungsauftrags für Menschen mit besonderen Betreuungsbedürfnissen mit zivilrechtlichem Wohnsitz beziehungsweise bei Einrichtungen gemäss § 2 Abs. 1 lit. a und bei Tagessonderschulen mit Aufenthalt im Kanton Aargau erbringen. \*
 
 <sup>2</sup> Diese Bestimmungen finden auch Anwendung für \*
 
 - a) \* Leistungen anerkannter Dienstleistungsanbieter in der Familienpflege für Kinder und Jugendliche mit Unterstützungswohnsitz im Kanton Aargau und ausserkantonalem zivilrechtlichem Wohnsitz,
 - b) \* die vom zuständigen Departement bewilligten Leistungen ausserkantonaler Einrichtungen.
 
-<sup>2<sup>bis</sup></sup> Der Regierungsrat regelt, welche ausserkantonalen Leistungen gemäss Absatz 2 lit. b bewilligt werden können, deren Bewilligungsvoraussetzungen sowie das Verfahren. \*
+<sup>2<sup>bis</sup></sup> Der Regierungsrat regelt durch Verordnung, welche ausserkantonalen Leistungen gemäss Absatz 2 lit. b bewilligt werden können, deren Bewilligungsvoraussetzungen sowie das Verfahren. \*
 
 <sup>3</sup> Von diesen Bestimmungen ausgenommen sind die Vollzugskosten von Massnahmen und Strafen nach Bundesgesetz über das Jugendstrafrecht (Jugendstrafgesetz, JStG) vom 20. Juni 2003[^2] und Schweizerischem Strafgesetzbuch vom 21. Dezember 1937[^3], deren Deckung sich nach den Bestimmungen dieser Erlasse und des Strafprozessrechts richtet. \*
 
@@ -364,7 +366,7 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 <sup>1</sup> Zuweisungen und Unterbringungen von Kindern, Jugendlichen und jungen Erwachsenen in Einrichtungen gemäss § 2 Abs. 1 lit. b, c und c<sup>bis</sup> erfolgen nach den Bestimmungen des Schul-, Jugendstraf- und Kindesschutzrechts. \*
 
-<sup>2</sup> Zuweisungen und Unterbringungen in ausserkantonalen Einrichtungen bedürfen der Zustimmung des zuständigen Departements.
+<sup>2</sup> Unterbringungen in ausserkantonalen Einrichtungen bedürfen der Zustimmung des zuständigen Departements. \*
 
 <sup>3</sup> Für Kostengutsprachen zur Nutzung von Einrichtungen gemäss § 2 Abs. 1 lit. c und c<sup>bis</sup> im Einverständnis mit den Inhabern der elterlichen Sorge ist der Gemeinderat der Wohnsitzgemeinde zuständig. Die Kostengutsprache setzt eine Abklärung bei einer Fachstelle voraus. \*
 
@@ -537,6 +539,14 @@ Schmid
 | 15.12.2020 | 01.01.2022 | § 39 Abs. 3 | aufgehoben | 2021/12-07 |
 | 19.09.2023 | 01.07.2024 | § 3a | eingefügt | 2024/04-01 |
 | 19.09.2023 | 01.07.2024 | § 16a | eingefügt | 2024/04-01 |
+| 23.09.2025 | 01.08.2026 | § 2 Abs. 1, lit. a) | geändert | 2026/05-01 |
+| 23.09.2025 | 01.08.2026 | § 2 Abs. 2 | geändert | 2026/05-01 |
+| 23.09.2025 | 01.08.2026 | § 12 Abs. 1 | geändert | 2026/05-01 |
+| 23.09.2025 | 01.08.2026 | § 22 Abs. 2 | geändert | 2026/05-01 |
+| 23.09.2025 | 01.08.2026 | § 22 Abs. 3 | eingefügt | 2026/05-01 |
+| 23.09.2025 | 01.08.2026 | § 23 Abs. 1 | geändert | 2026/05-01 |
+| 23.09.2025 | 01.08.2026 | § 23 Abs. 2<sup>bis</sup> | geändert | 2026/05-01 |
+| 23.09.2025 | 01.08.2026 | § 32 Abs. 2 | geändert | 2026/05-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -545,12 +555,14 @@ Schmid
 | Erlass | 02.05.2006 | 01.01.2007 | Erstfassung | 2006 S. 119 |
 | Erlasstitel | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 2 Abs. 1, lit. a) | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 2 Abs. 1, lit. a) | 23.09.2025 | 01.08.2026 | geändert | 2026/05-01 |
 | § 2 Abs. 1, lit. a<sup>bis</sup>) | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
 | § 2 Abs. 1, lit. c<sup>bis</sup>) | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
 | § 2 Abs. 1, lit. d) | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 2 Abs. 1, lit. d<sup>bis</sup>) | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
 | § 2 Abs. 1, lit. d<sup>ter</sup>) | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
 | § 2 Abs. 2 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 2 Abs. 2 | 23.09.2025 | 01.08.2026 | geändert | 2026/05-01 |
 | § 2 Abs. 3 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
 | § 3 Abs. 1, lit. a), 2. | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 3a | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
@@ -560,6 +572,7 @@ Schmid
 | § 6 Abs. 1, lit. c) | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 6 Abs. 3 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 12 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 12 Abs. 1 | 23.09.2025 | 01.08.2026 | geändert | 2026/05-01 |
 | § 16a | 19.09.2023 | 01.07.2024 | eingefügt | 2024/04-01 |
 | Titel 3. | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 17 | 15.12.2020 | 01.01.2022 | Titel geändert | 2021/12-07 |
@@ -572,12 +585,16 @@ Schmid
 | § 20 | 15.12.2020 | 01.01.2022 | Titel geändert | 2021/12-07 |
 | § 20 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 20 Abs. 2 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
+| § 22 Abs. 2 | 23.09.2025 | 01.08.2026 | geändert | 2026/05-01 |
+| § 22 Abs. 3 | 23.09.2025 | 01.08.2026 | eingefügt | 2026/05-01 |
 | § 22a | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
 | § 23 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 23 Abs. 1 | 23.09.2025 | 01.08.2026 | geändert | 2026/05-01 |
 | § 23 Abs. 2 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 23 Abs. 2, lit. a) | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
 | § 23 Abs. 2, lit. b) | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
 | § 23 Abs. 2<sup>bis</sup> | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 23 Abs. 2<sup>bis</sup> | 23.09.2025 | 01.08.2026 | geändert | 2026/05-01 |
 | § 23 Abs. 3 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 24 | 15.12.2020 | 01.01.2022 | Titel geändert | 2021/12-07 |
 | § 24 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
@@ -608,6 +625,7 @@ Schmid
 | § 31 Abs. 2 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
 | § 32 | 15.12.2020 | 01.01.2022 | Titel geändert | 2021/12-07 |
 | § 32 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 32 Abs. 2 | 23.09.2025 | 01.08.2026 | geändert | 2026/05-01 |
 | § 32 Abs. 3 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 32 Abs. 3 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 32 Abs. 4 | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
@@ -624,7 +642,7 @@ Schmid
 | § 39 Abs. 3 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
 | § 40 | 26.06.2007 | 01.01.2008 | aufgehoben | 2007 S. 333 |
 
-[^1]: SAR 401.100
+[^1]: SAR 421.100
 [^2]: SR 311.1
 [^3]: SR 311.0
 [^4]: SAR 831.300
