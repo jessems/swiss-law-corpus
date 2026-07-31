@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.441.5"
 title: "Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2020-11-13"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.441.5/versions/4991/show_as_json"
+version: "2026-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.441.5/versions/5608/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15959"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitä
 
 (Promotionsreglement Maturitätsschulen)
 
-Vom 30.03.1998 (Stand 13.11.2020)
+Vom 30.03.1998 (Stand 01.08.2026)
 
 Das Erziehungs-Departement[^1] des Kantons Solothurn
 
@@ -82,8 +82,8 @@ verfügt:
 <sup>1</sup> Die Aufnahme in die Maturitätsschule stützt sich\*
 
 - a)\* für Schüler und Schülerinnen der Sekundarschule P: auf die Zeugnisnoten am Ende der zweiten Sekundarschule P;
-- b)\* für Schüler und Schülerinnen der Sekundarschule E: auf die Zeugnisnoten im ersten Zeugnis des dritten Schuljahres der Sekundarschule E oder auf Prüfung und Globalurteil;
-- c)\* für alle anderen Schüler und Schülerinnen: auf Prüfung und Globalurteil.
+- b)\* für Schüler und Schülerinnen der Sekundarschule E: auf die Zeugnisnoten im ersten Zeugnis des dritten Schuljahres der Sekundarschule E oder auf die Prüfung;
+- c)\* für alle anderen Schüler und Schülerinnen: auf die Prüfung.
 
 <sup>2</sup> Schüler oder Schülerinnen, die in einem anderen Kanton ein Verfahren bestanden haben, das zum Eintritt in die Maturitätsschule berechtigt, werden ohne weiteres Verfahren aufgenommen.\*
 
@@ -91,13 +91,7 @@ verfügt:
 
 <sup>4</sup> Für die Aufnahme in die Sonderklasse für sportlich oder musisch besonders Begabte muss zusätzlich eine qualifizierte Bestätigung der besonderen Begabung eingereicht werden.\*
 
-###### § 12 Globalurteil
-
-<sup>1</sup> Die bisherige Schule bewertet die Eignung der Schülerin oder des Schülers für eine Maturitätsausbildung anhand von vorgegebenen Kriterien mit den Punktzahlen 1 (empfohlen) und 0 (nicht empfohlen).\*
-
-<sup>2</sup> Die Mittelschulkonferenz bezeichnet die Kriterien.\*
-
-<sup>3</sup> Kann ein Kandidat oder eine Kandidatin aus triftigen Gründen ein aussagekräftiges Globalurteil nicht beibringen, so wird auf dessen Beizug verzichtet.
+###### § 12\* …
 
 ###### § 13\* …
 
@@ -112,14 +106,14 @@ verfügt:
 
 <sup>2</sup> Schüler und Schülerinnen der dritten Klasse der Sekundarschule E werden prüfungsfrei aufgenommen, wenn sie im ersten Zeugnis des dritten Sekundarschuljahres die Promotionsbedingungen erfüllen und in den Fächern Deutsch, Fremdsprachen (ungerundeter Durchschnitt aus Französisch und Englisch) und Mathematik (doppelt gezählt) einen Notendurchschnitt von mindestens 5.20 aufweisen.\*
 
-###### § 15 Aufnahmeprüfung und Globalurteil\*
+###### § 15 Aufnahmeprüfung\*
 
-<sup>1</sup> Das Verfahren mit Aufnahmeprüfung und Globalurteil haben zu bestehen:\*
+<sup>1</sup> Das Verfahren mit Aufnahmeprüfung haben zu bestehen:\*
 
 - a)\* Schüler und Schülerinnen der Sekundarschule E, welche die Voraussetzungen für die prüfungsfreie Aufnahme nicht erfüllen;
 - b)\* alle anderen Schüler und Schülerinnen, für welche keine prüfungsfreie Aufnahme vorgesehen ist.
 
-<sup>2</sup> Die Aufnahmeprüfung hat bestanden, wer in der Prüfung und im Globalurteil zusammen mindestens 18 Punkte erreicht oder, sofern ein Globalurteil nicht beigebracht werden kann, wer in der Prüfung allein mindestens 18 Punkte erreicht.\*
+<sup>2</sup> Die Aufnahmeprüfung hat bestanden, wer in der Prüfung mindestens 18 Punkte erreicht.\*
 
 ###### § 16 Prüfungsfächer
 
@@ -131,7 +125,7 @@ verfügt:
 
 ###### § 18\* Zuständige Instanzen
 
-<sup>1</sup> Bei Aufnahmen aufgrund eines Aufnahmeverfahrens mit Aufnahmeprüfung und Globalurteil entscheidet die Prüfungskonferenz.\*
+<sup>1</sup> Bei Aufnahmen aufgrund eines Aufnahmeverfahrens mit Aufnahmeprüfung entscheidet die Prüfungskonferenz.\*
 
 <sup>2</sup> …\*
 
@@ -431,6 +425,13 @@ GS 94, 440
 | 10.12.2018 | 01.08.2019 | § 31 Abs. 2 | geändert | GS 2018, 31 |
 | 10.12.2018 | 01.08.2019 | § 33 Abs. 1 | geändert | GS 2018, 31 |
 | 04.11.2020 | 13.11.2020 | § 41 | eingefügt | GS 2020, 70 |
+| 01.03.2026 | 01.08.2026 | § 11 Abs. 1, b) | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 11 Abs. 1, c) | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 12 | aufgehoben | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 15 | Sachüberschrift geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 15 Abs. 1 | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 15 Abs. 2 | geändert | GS 2026, 3 |
+| 01.03.2026 | 01.08.2026 | § 18 Abs. 1 | geändert | GS 2026, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -452,12 +453,15 @@ GS 94, 440
 | § 11 Abs. 1 | 23.05.2017 | 01.08.2017 | geändert | GS 2017, 28 |
 | § 11 Abs. 1, a) | 23.05.2017 | 01.08.2017 | eingefügt | GS 2017, 28 |
 | § 11 Abs. 1, b) | 23.05.2017 | 01.08.2017 | eingefügt | GS 2017, 28 |
+| § 11 Abs. 1, b) | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
 | § 11 Abs. 1, c) | 23.05.2017 | 01.08.2017 | eingefügt | GS 2017, 28 |
+| § 11 Abs. 1, c) | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
 | § 11 Abs. 2 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 11 Abs. 3 | 31.05.2006 | 01.08.2006 | eingefügt | - |
 | § 11 Abs. 3 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 11 Abs. 3 | 21.05.2012 | 01.08.2013 | aufgehoben | GS 2012, 33 |
 | § 11 Abs. 4 | 16.03.2015 | 01.08.2015 | eingefügt | GS 2015, 9 |
+| § 12 | 01.03.2026 | 01.08.2026 | aufgehoben | GS 2026, 3 |
 | § 12 Abs. 1 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 12 Abs. 1 | 23.05.2017 | 01.08.2017 | geändert | GS 2017, 28 |
 | § 12 Abs. 2 | 10.12.2001 | 01.08.2002 | geändert | - |
@@ -476,11 +480,14 @@ GS 94, 440
 | § 14 Abs. 1, d) | 21.05.2012 | 01.08.2012 | aufgehoben | GS 2012, 33 |
 | § 14 Abs. 2 | 23.05.2017 | 01.08.2017 | eingefügt | GS 2017, 28 |
 | § 15 | 21.05.2012 | 01.08.2012 | Sachüberschrift geändert | GS 2012, 33 |
+| § 15 | 01.03.2026 | 01.08.2026 | Sachüberschrift geändert | GS 2026, 3 |
 | § 15 Abs. 1 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 15 Abs. 1 | 23.05.2017 | 01.08.2017 | geändert | GS 2017, 28 |
+| § 15 Abs. 1 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
 | § 15 Abs. 1, a) | 23.05.2017 | 01.08.2017 | eingefügt | GS 2017, 28 |
 | § 15 Abs. 1, b) | 23.05.2017 | 01.08.2017 | eingefügt | GS 2017, 28 |
 | § 15 Abs. 2 | 23.05.2017 | 01.08.2017 | eingefügt | GS 2017, 28 |
+| § 15 Abs. 2 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
 | § 16 Abs. 1 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 16 Abs. 2 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 17 | 23.05.2017 | 01.08.2017 | aufgehoben | GS 2017, 28 |
@@ -490,6 +497,7 @@ GS 94, 440
 | § 17 Abs. 2 | 21.05.2012 | 01.08.2013 | aufgehoben | GS 2012, 33 |
 | § 18 | 31.05.2006 | 01.08.2006 | totalrevidiert | - |
 | § 18 Abs. 1 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
+| § 18 Abs. 1 | 01.03.2026 | 01.08.2026 | geändert | GS 2026, 3 |
 | § 18 Abs. 2 | 21.05.2012 | 01.08.2013 | aufgehoben | GS 2012, 33 |
 | § 18 Abs. 3 | 16.03.2015 | 01.08.2015 | eingefügt | GS 2015, 9 |
 | § 19 | 06.04.2000 | 01.08.2000 | totalrevidiert | - |
