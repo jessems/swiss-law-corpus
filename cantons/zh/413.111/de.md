@@ -1,20 +1,20 @@
 ---
 jurisdiction: "ZH"
 number: "413.111"
-title: "Mittelschul- und Berufsschullehrerverordnung"
+title: "Mittel- und Berufsschullehrpersonenverordnung"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258550/de"
+version: "2026-08-01"
+source: "https://www.lexfind.ch/tolv/261726/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "pdf"
 ---
 
-Mittelschul- und Berufsschullehrerverordnung (MBVO)
+Mittel- und Berufsschullehrpersonenverordnung (MBVO)
 
 413.111
 
-Mittelschul- und Berufsschullehrerverordnung
-(MBVO)14
+Mittel- und Berufsschullehrpersonenverordnung
+(MBVO)20
 (vom 7. April 1999)1
 Der Regierungsrat beschliesst:
 
@@ -45,13 +45,13 @@ aufweist.
 5 Die Anstellung erfolgt befristet, wenn die Lehrperson die Voraussetzungen von Abs. 3 nicht erfüllt oder wenn das Ende des Arbeitsverhältnisses bereits bei der Anstellung feststeht. Sofern die fachliche
 oder pädagogische Ausbildung nicht abgeschlossen ist, darf die Anstellung insgesamt längstens für sechs Jahre erfolgen.
 
-1. 4. 26 - 132
+1. 7. 26 - 133
 
 1
 
 413.111
 
-Mittelschul- und Berufsschullehrerverordnung (MBVO)
+Mittel- und Berufsschullehrpersonenverordnung (MBVO)
 
 Besondere
 Aufgaben
@@ -91,17 +91,16 @@ sie innerhalb von zwei Jahren in die Lohnstufe 3 zu führen.
 a. Voll angerechnet wird unabhängig vom tatsächlichen Beschäftigungsgrad der Schuldienst, den die Person nach Abschluss der
 Fachausbildung an einer öffentlichen Mittel- oder Berufsschule des
 Kantons Zürich oder einer andern gleichwertigen Schule als Lehrperson geleistet hat.
-
-2
-
-Mittelschul- und Berufsschullehrerverordnung (MBVO)
-
-413.111
-
 b. Angemessen angerechnet werden namentlich Unterricht auf einer
 unteren Schulstufe oder Assistenztätigkeit an Hochschulen, anderweitige Berufserfahrungen, die im unmittelbaren Zusammenhang
 mit der Unterrichtstätigkeit stehen, Erfahrungen in Erziehungs- und
-Betreuungsarbeit sowie die praktische Berufstätigkeit nach abgeschlossener Ausbildung in wissenschaftlichen, technischen, kaufmännischen oder künstlerischen Berufen.
+Betreuungsarbeit sowie die praktische Berufstätigkeit nach abge2
+
+Mittel- und Berufsschullehrpersonenverordnung (MBVO)
+
+413.111
+
+schlossener Ausbildung in wissenschaftlichen, technischen, kaufmännischen oder künstlerischen Berufen.
 3 Beim Wechsel der Schule oder beim Wiedereintritt an einer Mittel- und Berufsschule innert zwei Jahren wird die bisherige Einstufung
 übernommen. Bei einem späteren Wiedereintritt wird mindestens die
 bisherige Einstufung gewährt.
@@ -119,28 +118,27 @@ unterrichten, richtet sich der Lohn nach den entsprechenden Lektionenverpflichtu
 § 10. 1 Für die Stellvertretung von unbefristet oder befristet ange- Vikariatslöhne
 stellten Lehrpersonen können Vikariate eingerichtet werden.
 2 Vikariate werden je erteilte Einzellektion wie folgt vergütet:
-a. an Mittelschulen:
-Für Fächer mit einer Verpflichtung von 22 oder 23 Wochenlektionen, 1/900 des Jahresgrundlohns:
+a. an Mittelschulen:20
+1. für Fächer mit einer Verpflichtung von 23 Wochenlektionen,
+1/920 des Jahresgrundlohns:
 – ohne Fachabschluss: Lohnklasse 17, Stufe 3,
 – mit Fachabschluss: Lohnklasse 20, Stufe 3,
-Für Fächer mit einer Verpflichtung von 25 oder 26 Wochenlektionen, 1/1020 des Jahresgrundlohns:
+2. für Fächer mit einer Verpflichtung von 25 oder 26 Wochenlektionen, 1/1020 des Jahresgrundlohns:
 – ohne Fachabschluss: Lohnklasse 17, Stufe 3,
 – mit Fachabschluss: Lohnklasse 20, Stufe 3.
-Die Vergütung für Kurzlektionen wird mit dem Faktor 0.91 umgerechnet.
-
-1. 4. 26 - 132
-
-3
-
-413.111
-
-Mittelschul- und Berufsschullehrerverordnung (MBVO)
-
 b. an Berufsschulen 1/1020 des Jahresgrundlohns:
 – ohne Fachabschluss: Lohnklasse 17, Stufe 3
 – mit Fachabschluss: an Berufsmittelschulen Lohnklasse 20, Stufe
 3 an Berufsschulen Lohnklasse 19, Stufe 3
 § 11.11
+
+1. 7. 26 - 133
+
+3
+
+413.111
+
+Mittel- und Berufsschullehrpersonenverordnung (MBVO)
 
 IV. Zulagen
 Zulagen der
@@ -175,15 +173,18 @@ ausserhalb der normalen Arbeitszeit stattfindet, kann das Mittelschulund Berufsb
 2 Für Unterricht an Technikerschulen sowie an Vorbereitungskursen auf Berufsprüfungen und höhere Fachprüfungen oder an gleichwertigen Weiterbildungslehrgängen kann das Mittelschul- und Berufsbildungsamt eine Zulage zur Grundbesoldung festsetzen. Die Besoldung
 einschliesslich Zulage darf 1/880 der Ansätze der Klasse 22 gemäss Anhang zur Verordnung nicht überschreiten.
 
+V. Übergangs- und Schlussbestimmungen
+Überführung
+
+§ 15. 1 Die Überführung erfolgt auf Beginn des Schuljahres 2000/01.
+2 Hauptlehrpersonen und Lehrbeauftragte IV und III an Mittelschulen sowie Hauptlehrpersonen an Berufsschulen werden unbefristet gemäss § 3 Abs.1 lit. c angestellt.
+
 4
 
-Mittelschul- und Berufsschullehrerverordnung (MBVO)
+Mittel- und Berufsschullehrpersonenverordnung (MBVO)
 
 413.111
 
-V. Übergangs- und Schlussbestimmungen
-§ 15. 1 Die Überführung erfolgt auf Beginn des Schuljahres 2000/01. Überführung
-2 Hauptlehrpersonen und Lehrbeauftragte IV und III an Mittelschulen sowie Hauptlehrpersonen an Berufsschulen werden unbefristet gemäss § 3 Abs.1 lit. c angestellt.
 3 Lehrbeauftragte II und I an Mittelschulen, die die Bedingungen
 für eine unbefristete Anstellung erfüllen, sowie Lehrbeauftragte III
 und II an Berufsschulen werden unbefristet gemäss § 3 Abs. 1 lit. b
@@ -194,6 +195,7 @@ gemäss § 3 Abs. 1 lit. a angestellt.
 6 Die Überführung erfolgt aufgrund der bisher angerechneten
 Dienstjahre. Der heutige Besitzstand bezüglich des Lohns bleibt gewahrt, sofern keine Reduktion der Zusatzaufgaben gemäss § 4 Abs. 1
 erfolgt.
+
 § 16. Die Vollendung der für die Dienstaltersgeschenke der semes- Dienstaltersterweise ernannten Lehrpersonen erforderlichen Dienstjahre vor dem geschenk
 1. Januar 1994 berechtigt nicht zu einem Nachbezug.
 § 17. 1 Diese Verordnung tritt unter Vorbehalt der Genehmigung Inkrafttreten
@@ -203,15 +205,6 @@ Kraft.
 und das Mittelschullehrerreglement vom 13. September 19896 in Kraft.
 Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
 3 Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 1986 in Kraft.
-
-1. 4. 26 - 132
-
-5
-
-413.111
-
-Mittelschul- und Berufsschullehrerverordnung (MBVO)
-
 4 Der Regierungsrat bestimmt den Zeitpunkt der Aufhebung der
 folgenden Erlasse:
 a. Mittelschullehrerverordnung vom 7. Dezember 19885,
@@ -224,8 +217,20 @@ OS 55, 318.
 LS 177.10.
 3 LS 177.11.
 4 LS 177.111.
-5 30. September 2002 (OS 57, 236).
-6 30. September 2002 (OS 57, 237).
+2
+
+1. 7. 26 - 133
+
+5
+
+413.111
+
+5
+
+Mittel- und Berufsschullehrpersonenverordnung (MBVO)
+
+30. September 2002 (OS 57, 236).
+30. September 2002 (OS 57, 237).
 7 16. August 2009 (OS 64, 406).
 8 Genehmigt am 7. Juni 1999.
 9 Eingefügt durch RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft
@@ -250,15 +255,19 @@ seit 1. August 2012.
 Kraft seit 1. August 2018.
 19 Fassung gemäss RRB vom 24. September 2025 (OS 81, 9; ABl 2025-10-03). In
 Kraft seit 1. Januar 2026.
-2
+20 Fassung gemäss RRB vom 25. August 2021 (OS 77, 101; ABl 2021-09-03). In
+Kraft seit 1. August 2026.
+6
 
 6
 
-Mittelschul- und Berufsschullehrerverordnung (MBVO)
+Mittel- und Berufsschullehrpersonenverordnung (MBVO)
 
 413.111
 
-Anhang zur Mittelschul- und Berufsschullehrerverordnung14
+Anhang
+zur Mittel- und Berufsschullehrpersonenverordnung
+(MBVO)20
 A. Einreihungsplan (§ 6 a)10
 Folgende Lohnklassen der Personalverordnung (PVO)3 ergeben
 die Basis für den Jahresgrundlohn von Lehrpersonen am Mittelschulen, Berufsschulen und Berufsmittelschulen:
@@ -272,26 +281,25 @@ Eidgenössischem Turn- und Sportlehrerdiplom I,
 Schulmusik I und Zeichnen I
 2. mit Lehrdiplom in einem Instrument oder in Sologesang
 3.15
-b. an Berufsschulen für Lehrpersonen mit höchstem
-Fachabschluss und angemessener pädagogischer Ausbildung
+b. an Berufsschulen für Lehrpersonen mit höchstem Fachabschluss und angemessener pädagogischer Ausbildung
 1. ohne Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung
 2. ohne Diplom der Universität Zürich für das höhere Lehramt im allgemein bildenden Unterricht
 der Berufsschulen
 3. Fachlehrerdiplom der Universität Zürich
 Klasse 20 a. an Mittelschulen
 1. mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL)
-2.18 an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden
+18
+2. an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden
 Fach oder mit Fachhochschulabschluss für die
 Oberstufe oder mit gleichwertiger Ausbildung im
 zu unterrichtenden Fach
-
-1. 4. 26 - 132
+1. 7. 26 - 133
 
 7
 
 413.111
 
-Mittelschul- und Berufsschullehrerverordnung (MBVO)
+Mittel- und Berufsschullehrpersonenverordnung (MBVO)
 
 b. an Berufsschulen
 1. für berufskundlichen und allgemein bildenden
@@ -319,18 +327,13 @@ Höhere Lehramt ausgebildet sind und dieses unterrichten
 II. Lehrpersonen gemäss § 3 Abs. 1 lit. c
 Klasse 19 b. an Berufsschulen für Lehrpersonen mit Fachabschluss
 1. für die Fächer Textverarbeitung und Bürokommunikation
-
+2. Instruktoresn und Instruktorinnen für die praktische Ausbildung an Lehrwerkstätten
+3. Turnlehrer I
 8
 
-Mittelschul- und Berufsschullehrerverordnung (MBVO)
-
-2.
-3.
+Mittel- und Berufsschullehrpersonenverordnung (MBVO)
 
 413.111
-
-Instruktoren und Instruktorinnen für die praktische Ausbildung an Lehrwerkstätten
-Turnlehrer I
 
 Klasse 21 a. an Mittelschulen
 1. Lehrpersonen mit Lehrdiplom in einem Instrument oder in Sologesang
@@ -360,13 +363,13 @@ und dieses unterrichten
 c. Schulleitungsmitglieder
 III.11
 
-1. 4. 26 - 132
+1. 7. 26 - 133
 
 9
 
 413.111
 
-Mittelschul- und Berufsschullehrerverordnung (MBVO)
+Mittel- und Berufsschullehrpersonenverordnung (MBVO)
 
 B. Lohnskala (§ 6)19
 Lohnstufen
