@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Internationales Übereinkommen vom 18. Mai 2007 von Nairobi von 2007 über die Beseitigung von Wracks (mit Anhang)"
 lang: "de"
-version: "2025-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20250225/de/xml/fedlex-data-admin-ch-eli-cc-2016-454-20250225-de-xml-1.xml"
+version: "2026-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20260804/de/xml/fedlex-data-admin-ch-eli-cc-2016-454-20260804-de-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Beitrittsurkunde von der Schweiz hinterlegt am 16. Mai 2016
 
 In Kraft getreten für die Schweiz am 16. August 2016
 
-(Stand am 25. Februar 2025)
+(Stand am 4. August 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -426,17 +426,20 @@ Ausgestellt von:
 
 5. Die Eintragung «Anschrift» des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) hat die Anschrift des Hauptgeschäftssitzes des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) zu enthalten. Gegebenenfalls ist der Geschäftssitz anzugeben, an dem die Versicherung oder sonstige Sicherheit abgeschlossen wurde.
 
-Geltungsbereich am 25. Februar 2025
+Geltungsbereich am 4. August 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien* | 27. April | 2015 B | 27. Juli | 2015 |
 | Antigua und Barbuda* | 9. Januar | 2015 B | 14. April | 2015 |
+| Äquatorialguinea* | 3. Dezember | 2025 B | 3. März | 2026 |
 | Bahamas* | 5. Juni | 2015 B | 5. September | 2015 |
+| Bangladesch* | 6. Juli | 2026 B | 6. Oktober | 2026 |
 | Barbados* | 23. Juli | 2024 B | 23. Oktober | 2024 |
 | Belarus | 5. September | 2019 B | 5. Dezember | 2019 |
 | Belgien | 17. Januar | 2017 B | 17. April | 2017 |
 | Belize* | 17. Januar | 2018 B | 17. April | 2018 |
+| Brasilien | 9. Juli | 2026 B | 9. Oktober | 2026 |
 | Bulgarien* | 8. Februar | 2012 B | 14. April | 2015 |
 | China* <sup>a</sup> | 11. November | 2016 B | 11. Februar | 2017 |
 | Cook-Inseln | 22. Dezember | 2014 B | 14. April | 2015 |
@@ -477,7 +480,7 @@ Geltungsbereich am 25. Februar 2025
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 20. Dezember | 2017 | 20. Dezember | 2017 |
 | Nigeria | 23. Juli | 2009 B | 14. April | 2015 |
 | Niue* | 27. April | 2015 B | 27. Juli | 2015 |
-| Norwegen | 11. November | 2024 B | 11. Februar | 2025 |
+| Norwegen* | 11. November | 2024 B | 11. Februar | 2025 |
 | Oman | 30. April | 2020 B | 30. Juli | 2020 |
 | Pakistan | 17. Juni | 2022 B | 17. September | 2022 |
 | Palau | 29. September | 2011 B | 14. April | 2015 |
@@ -485,6 +488,7 @@ Geltungsbereich am 25. Februar 2025
 | Portugal | 19. Oktober | 2017 B | 19. Januar | 2018 |
 | Rumänien | 20. September | 2016 B | 20. Dezember | 2016 |
 | Russland | 3. Februar | 2022 B | 3. Mai | 2022 |
+| Salomoninseln | 27. November | 2025 B | 27. Februar | 2026 |
 | San Marino | 11. April | 2022 B | 11. Juli | 2022 |
 | São Tomé und Príncipe | 15. August | 2022 B | 15. November | 2022 |
 | Saudi-Arabien | 18. Juli | 2019 B | 18. Oktober | 2019 |
@@ -493,6 +497,7 @@ Geltungsbereich am 25. Februar 2025
 | Seychellen | 28. November | 2023 B | 28. Februar | 2024 |
 | Sierra Leone | 22. November | 2019 B | 22. Februar | 2020 |
 | Singapur | 8. Juni | 2017 B | 8. September | 2017 |
+| Somalia* | 26. Juni | 2026 B | 26. September | 2026 |
 | St. Kitts und Nevis | 31. März | 2016 B | 30. Juni | 2016 |
 | St. Lucia | 2. Dezember | 2020 B | 2. März | 2021 |
 | St. Vincent und die Grenadinen | 2. Juli | 2020 B | 2. Oktober | 2020 |
@@ -500,6 +505,8 @@ Geltungsbereich am 25. Februar 2025
 | Togo | 20. März | 2015 B | 20. Juni | 2015 |
 | Tonga | 17. Mai | 2022 B | 17. August | 2022 |
 | Tuvalu | 17. Februar | 2015 B | 17. Mai | 2015 |
+| Vanuatu* | 16. Oktober | 2025 B | 16. Januar | 2026 |
+| Vereinigte Arabische Emirate* | 24. September | 2025 B | 24. Dezember | 2025 |
 | Vereinigtes Königreich* | 30. November | 2012 B | 14. April | 2015 |
 | Bermudas | 31. März | 2021 | 31. März | 2021 |
 | Falklandinseln | 19. Dezember | 2024 | 19. Dezember | 2024 |
@@ -507,7 +514,7 @@ Geltungsbereich am 25. Februar 2025
 | Insel Man | 14. April | 2015 | 14. April | 2015 |
 | Kaimaninseln | 7. Februar | 2017 | 7. Februar | 2017 |
 | Zypern* | 22. Juli | 2015 B | 22. Oktober | 2015 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereink. gilt nicht für die Besonderen Verwaltungsregionen (SAR) Hong Kong und Macao.<sup>b</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>c</sup> Das Übereink. gilt nur für den europäischen Teil der Niederlande. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationale Seeschifffahrts-Organisation (IMO): www.imo.org/fr > A propos de l’OMI > Conventions > Statut des conventions > Carnet de suivi eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereink. gilt nicht für die Besonderen Verwaltungsregionen (SAR) Hong Kong und Macao.<sup>b</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>c</sup> Das Übereink. gilt nur für den europäischen Teil der Niederlande. |  |  |  |  |
 
 [^1]: SR 0.747.305.15
 [^2]: SR 0.814.289
