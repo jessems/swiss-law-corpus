@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Convention internationale du 18 mai 2007 de Nairobi sur l'enlèvement des épaves, 2007 (avec annexe)"
 lang: "fr"
-version: "2025-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20250225/fr/xml/fedlex-data-admin-ch-eli-cc-2016-454-20250225-fr-xml-1.xml"
+version: "2026-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20260804/fr/xml/fedlex-data-admin-ch-eli-cc-2016-454-20260804-fr-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument d’adhésion déposé par la Suisse le 16 mai 2016
 
 Entrée en vigueur pour la Suisse le 16 août 2016
 
-(État le 25 février 2025)
+(État le 4 août 2026)
 
 Les États parties à la présente Convention,
 
@@ -410,7 +410,7 @@ Par
 |---|---|---|
 | (lieu) |  | (date) |
 
-*(signature et titre du fonctionnaire qui délivré ou vise le**certificat)*
+*(signature et titre du fonctionnaire qui délivré ou vise le certificat)*
 
 ## Notes explicatives:
 
@@ -424,7 +424,7 @@ Par
 
 5. Dans la rubrique «Adresse de l’assureur (ou des assureurs) et/ou du garant (ou des garants)», il convient d’indiquer l’adresse de l’établissement principal de l’assureur (ou des assureurs) et/ou du garant (ou des garants). Si nécessaire, il convient d’indiquer le lieu de l’établissement auprès duquel l’assurance ou la garantie a été souscrite.
 
-Champ d’application le 25 février 2025
+Champ d’application le 4 août 2026
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -434,10 +434,12 @@ Champ d’application le 25 février 2025
 | Antigua-et-Barbuda* | 9 janvier | 2015 A | 14 avril | 2015 |
 | Arabie Saoudite | 18 juillet | 2019 A | 18 octobre | 2019 |
 | Bahamas* | 5 juin | 2015 A | 5 septembre | 2015 |
+| Bangladesh* | 6 juillet | 2026 A | 6 octobre | 2026 |
 | Barbade* | 23 juillet | 2024 A | 23 octobre | 2024 |
 | Bélarus | 5 septembre | 2019 A | 5 décembre | 2019 |
 | Belgique | 17 janvier | 2017 A | 17 avril | 2017 |
 | Belize* | 17 janvier | 2018 A | 17 avril | 2018 |
+| Brésil | 9 juillet | 2026 A | 9 octobre | 2026 |
 | Bulgarie* | 8 février | 2012 A | 14 avril | 2015 |
 | Canada* | 30 avril | 2019 A | 30 juillet | 2019 |
 | Chine* <sup>a</sup> | 11 novembre | 2016 A | 11 février | 2017 |
@@ -448,15 +450,18 @@ Champ d’application le 25 février 2025
 | Côte d’Ivoire | 17 mars | 2023 A | 17 juin | 2023 |
 | Croatie* | 11 juillet | 2017 A | 11 octobre | 2017 |
 | Danemark* <sup>b</sup> | 14 avril | 2014 | 14 avril | 2015 |
+| Émirats arabes unis* | 24 septembre | 2025 A | 24 décembre | 2025 |
 | Estonie | 29 juin | 2020 | 29 septembre | 2020 |
 | Finlande* | 27 octobre | 2016 A | 27 janvier | 2017 |
 | France* | 4 février | 2016 | 4 mai | 2016 |
 | Gabon | 17 avril | 2019 A | 17 juillet | 2019 |
 | Guinée-Bissau | 12 mai | 2022 A | 12 août | 2022 |
+| Guinée équatoriale* | 3 décembre | 2025 A | 3 mars | 2026 |
 | Guyana | 20 février | 2019 A | 20 mai | 2019 |
 | Honduras | 15 février | 2022 A | 15 mai | 2022 |
 | Îles Cook | 22 décembre | 2014 A | 14 avril | 2015 |
 | Îles Marshall* | 27 octobre | 2014 A | 14 avril | 2015 |
+| Îles Salomon | 27 novembre | 2025 A | 27 février | 2026 |
 | Inde | 23 mars | 2011 A | 14 avril | 2015 |
 | Indonésie | 14 décembre | 2020 A | 14 mars | 2021 |
 | Iran | 19 avril | 2011 A | 14 avril | 2015 |
@@ -476,7 +481,7 @@ Champ d’application le 25 février 2025
 | Nauru | 23 mars | 2020 A | 23 juin | 2020 |
 | Nigéria | 23 juillet | 2009 A | 14 avril | 2015 |
 | Nioué* | 27 avril | 2015 A | 27 juillet | 2015 |
-| Norvège | 11 novembre | 2024 A | 11 février | 2025 |
+| Norvège* | 11 novembre | 2024 A | 11 février | 2025 |
 | Oman | 30 avril | 2020 A | 30 juillet | 2020 |
 | Pakistan | 17 juin | 2022 A | 17 septembre | 2022 |
 | Palaos | 29 septembre | 2011 A | 14 avril | 2015 |
@@ -500,12 +505,14 @@ Champ d’application le 25 février 2025
 | Seychelles | 28 novembre | 2023 A | 28 février | 2024 |
 | Sierra Leone | 22 novembre | 2019 A | 22 février | 2020 |
 | Singapour | 8 juin | 2017 A | 8 septembre | 2017 |
+| Somalie* | 26 juin | 2026 A | 26 septembre | 2026 |
 | Suisse | 16 mai | 2016 A | 16 août | 2016 |
 | Suède* | 3 novembre | 2017 A | 3 février | 2018 |
 | Togo | 20 mars | 2015 A | 20 juin | 2015 |
 | Tonga | 17 mai | 2022 A | 17 août | 2022 |
 | Tuvalu | 17 février | 2015 A | 17 mai | 2015 |
-| * Réserves et déclarations. <br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Conv. ne s’applique pas aux régions administratives spéciales (SAR) de Hong Kong et Macao.<sup>b</sup> La Conv. ne s’applique pas aux Îles Féroé et au Groenland.<sup>c</sup> La Conv. ne s’applique qu’à la partie européenne des Pays-Bas. |  |  |  |  |
+| Vanuatu* | 16 octobre | 2025 A | 16 janvier | 2026 |
+| * Réserves et déclarations. <br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org/fr > A propos de l’OMI > Conventions > Statut des conventions > Carnet de suivi, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Conv. ne s’applique pas aux régions administratives spéciales (SAR) de Hong Kong et Macao.<sup>b</sup> La Conv. ne s’applique pas aux Îles Féroé et au Groenland.<sup>c</sup> La Conv. ne s’applique qu’à la partie européenne des Pays-Bas. |  |  |  |  |
 
 [^1]: RS 0.747.305.15
 [^2]: RS 0.814.289
