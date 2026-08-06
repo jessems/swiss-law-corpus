@@ -4,8 +4,8 @@ sr: "0.975.224.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/146"
 title: "Accord du 24 septembre 1999 entre la Confédération suisse et la République du Chili concernant la promotion et la protection réciproque des investissements (avec prot.)"
 lang: "fr"
-version: "2002-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/146/20020502/fr/xml/fedlex-data-admin-ch-eli-cc-2003-146-20020502-fr-xml-6.xml"
+version: "2026-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/146/20260807/fr/xml/fedlex-data-admin-ch-eli-cc-2003-146-20260807-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,9 +19,9 @@ Accord <br>entre la Confédération suisse et la République du Chili concernant
 
 Conclu le 24 septembre 1999<br>Entré en vigueur par échange de notes le 2 mai 2002
 
-(État le 2 mai 2002)
+(État le 7 août 2026)
 
-Préambule
+*Préambule*
 
 La Confédération suisse<br>et<br>la République du Chili,
 
@@ -29,7 +29,7 @@ désireuses d’intensifier la coopération économique dans l’intérêt mutue
 
 dans l’intention de créer et de maintenir des conditions favorables aux investissements des investisseurs d’une Partie contractante sur le territoire de l’autre Partie contractante,
 
-reconnaissant la nécessité d’encourager et de protéger les investissements étrangers en vue de promouvoir la prospérité économique des deux États,
+reconnaissant la nécessité d’encourager et de protéger les investissements étrangers en vue de promouvoir la prospérité économique des deux États,[^1]
 
 sont convenues de ce qui suit:
 
@@ -114,7 +114,7 @@ Dans le cas où une Partie contractante a accordé une garantie financière quel
 
 Si ces consultations n’apportent pas de solution dans les six mois à compter de la demande de les engager, l’investisseur pourra soumettre le différend soit à la juridiction nationale de la Partie contractante sur le territoire de laquelle l’investissement a été effectué, soit à l’arbitrage international. Dans ce dernier cas, l’investisseur aura le choix entre:
 
-- (a) le Centre international pour le règlement des différends relatifs aux investissements (CIRDI), institué par la Convention pour le règlement des différends relatifs aux investissements entre États et ressortissants d’autres États[^1], ouverte à la signature à Washington le 18 mars 1965; et
+- (a) le Centre international pour le règlement des différends relatifs aux investissements (CIRDI), institué par la Convention pour le règlement des différends relatifs aux investissements entre États et ressortissants d’autres États[^2], ouverte à la signature à Washington le 18 mars 1965; et
 - (b) un tribunal arbitral ad hoc qui, à moins que les parties au différend n’en conviennent autrement, sera constitué conformément au règlement d’arbitrage de la Commission des Nations Unies pour le droit commercial international (CNUDCI).
 
 <sup>(3)</sup> Au cas où l’investisseur a soumis le différend à la juridiction nationale, il ne pourra recourir aux tribunaux arbitraux visés à l’al. (2) du présent article que si l’instance nationale compétente n’a rendu aucun jugement sur le fond dans les 18 mois.
@@ -177,4 +177,5 @@ Fait à Berne, le 24 septembre 1999, en six originaux, dont deux en allemand, de
 | Pour le<br>Conseil fédéral suisse: David Syz | Pour le Gouvernement<br>de la République du Chili: Alejandro Jara Puga |
 |---|---|
 
-[^1]: RS 0.975.2
+[^1]: Erratum du 7 août 2026, ne concerne que le texte italien (RO 2026 409).
+[^2]: RS 0.975.2
