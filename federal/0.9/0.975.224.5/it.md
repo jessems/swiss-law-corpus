@@ -4,8 +4,8 @@ sr: "0.975.224.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/146"
 title: "Accordo del 24 settembre 1999 tra la Confederazione Svizzera e la Repubblica del Cile concernente la promozione e la protezione reciproche degli investimenti (con Protocollo)"
 lang: "it"
-version: "2002-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/146/20020502/it/xml/fedlex-data-admin-ch-eli-cc-2003-146-20020502-it-xml-6.xml"
+version: "2026-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/146/20260807/it/xml/fedlex-data-admin-ch-eli-cc-2003-146-20260807-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,9 +19,9 @@ Accordo <br>tra la Confederazione Svizzera e la Repubblica del Cile concernente 
 
 Concluso il 24 settembre 1999<br>Entrato in vigore con scambio di note il 2 maggio 2002
 
-(Stato 2 maggio 2002)
+(Stato 7 agosto 2026)
 
-Preambolo
+*Preambolo*
 
 La Confederazione Svizzera<br>e<br>la Repubblica del Cile,
 
@@ -29,7 +29,7 @@ animati dal desiderio di rafforzare la cooperazione economica nel reciproco inte
 
 nell’intento di creare e mantenere condizioni favorevoli agli investimenti effettuati da investitori di una Parte contraente sul territorio dell’altra Parte,
 
-nell’intento di creare e mantenere condizioni favorevoli agli investimenti effettuati da investitori di una Parte contraente sul territorio dell’altra Parte,
+consapevoli della necessità di incoraggiare e proteggere gli investimenti esteri allo scopo di promuovere la prosperità economica dei due Stati,[^1]
 
 hanno convenuto quanto segue:
 
@@ -114,7 +114,7 @@ Se una Parte contraente ha accordato una garanzia finanziaria qualsiasi contro i
 
 Se tali consultazioni non giungono ad alcuna soluzione entro sei mesi dalla domanda della loro apertura, l’investitore può sottoporre la controversia alla giurisdizione nazionale della Parte contraente sul cui territorio è stato effettuato l’investimento o all’arbitrato internazionale. In quest’ultimo caso l’investitore può scegliere tra:
 
-- (a) l’Ufficio internazionale per la composizione delle controversie relative agli investimenti, istituito dalla Convenzione per la composizione delle controversie relative agli investimenti fra Stati e soggetti d’altri Stati, aperta alla firma il 18 marzo 1965[^1] a Washington, e
+- (a) l’Ufficio internazionale per la composizione delle controversie relative agli investimenti, istituito dalla Convenzione per la composizione delle controversie relative agli investimenti fra Stati e soggetti d’altri Stati, aperta alla firma il 18 marzo 1965[^2] a Washington, e
 - (b) un tribunale arbitrale ad hoc che, salvo accordo contrario delle parti in causa, è costituito secondo le norme d’arbitrato della Commissione delle Nazioni Unite per il Diritto commerciale internazionale (UNCITRAL).
 
 <sup>(3)</sup> L’investitore che ha sottoposto la controversia alla giurisdizione nazionale può adire i tribunali arbitrali di cui al paragrafo 2 del presente articolo soltanto se l’istanza nazionale competente non ha emesso una decisione nel merito entro 18 mesi.
@@ -177,4 +177,5 @@ Fatto a Berna, il 24 settembre 1999, in sei originali, di cui due in tedesco, du
 | Per il<br>Consiglio federale svizzero: David Syz | Per il Governo <br>della Repubblica del Cile: Alejandro Jara Puga |
 |---|---|
 
-[^1]: RS 0.975.2
+[^1]: Correzione del 7 ago. 2026 (RU 2026 409).
+[^2]: RS 0.975.2
