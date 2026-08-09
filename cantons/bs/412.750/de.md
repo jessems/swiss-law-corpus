@@ -1,21 +1,21 @@
 ---
 jurisdiction: "BS"
 number: "412.750"
-title: "Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf sowie die Spitalschulung"
+title: "Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf"
 lang: "de"
-version: "2024-08-12"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/6551/show_as_json"
+version: "2026-08-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/6826/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4671"
 format: "lexwork"
 ---
 
 412.750
 
-Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf sowie die Spitalschulung \*
+Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf \*
 
-(Sonderpädagogik- und Spitalschulverordnung, SPSSV)
+(Sonderpädagogikverordnung, SPV)
 
-Vom 21. Dezember 2010 (Stand 12. August 2024)
+Vom 21. Dezember 2010 (Stand 10. August 2026)
 
 Der Regierungsrat,
 
@@ -343,13 +343,9 @@ beschliesst:
 - d) die Leistungsanbieterin oder der Leistungsanbieter verfolgt einen gemeinnützigen Zweck;
 - e) die operative und strategische Leitung der nichtstaatlichen Leistungsanbieterin oder des nichtstaatlichen Leistungsanbieters sind personell getrennt.
 
-# VIII<sup>bis</sup>. Spitalschulung \*
+# VIII<sup>bis</sup>. … \*
 
-###### § 26a \*
-
-<sup>1</sup> Für Schülerinnen und Schüler mit Aufenthaltsort im Kanton Basel-Stadt ist der Besuch eines Spitalschulangebots kostenlos.
-
-<sup>2</sup> In ihrem Zuständigkeitsbereich erteilen die Leiterin oder der Leiter Volksschulen, die Leiterin oder der Leiter Mittelschulen und Berufsbildung oder die zuständige Stelle der Gemeinden auf begründetes Gesuch der Spitalschulleitung hin Kostengutsprache für die Schulung und Förderung einer Schülerin oder eines Schülers mit Aufenthalt im Kanton Basel-Stadt in einem ausserkantonalen Spital oder einer ausserkantonalen Klinik.
+###### § 26a \* …
 
 # IX. Zuständigkeiten
 
@@ -467,6 +463,9 @@ KB 29.12.2010
 | 28.01.2025 | 12.08.2024 | § 4 Abs. 1, lit. j) | eingefügt | KB 01.02.2025 |
 | 28.01.2025 | 12.08.2024 | § 4 Abs. 2 | geändert | KB 01.02.2025 |
 | 28.01.2025 | 12.08.2024 | § 6a Abs. 2 | geändert | KB 01.02.2025 |
+| 12.05.2026 | 10.08.2026 | Erlasstitel | geändert | KB 16.05.2026 |
+| 12.05.2026 | 10.08.2026 | Titel VIII<sup>bis</sup>. | aufgehoben | KB 16.05.2026 |
+| 12.05.2026 | 10.08.2026 | § 26a | aufgehoben | KB 16.05.2026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -474,6 +473,7 @@ KB 29.12.2010
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 01.01.2011 | Erstfassung | KB 29.12.2010 |
 | Erlasstitel | 10.12.2019 | 19.12.2019 | geändert | KB 14.12.2019 |
+| Erlasstitel | 12.05.2026 | 10.08.2026 | geändert | KB 16.05.2026 |
 | § 1 Abs. 1 | 10.12.2019 | 19.12.2019 | geändert | KB 14.12.2019 |
 | § 3 Abs. 3 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 4 Abs. 1 | 18.06.2013 | 23.06.2013 | geändert | - |
@@ -537,7 +537,9 @@ KB 29.12.2010
 | § 25 Abs. 1 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 26 Abs. 1 | 18.06.2013 | 23.06.2013 | geändert | - |
 | Titel VIII<sup>bis</sup>. | 10.12.2019 | 19.12.2019 | eingefügt | KB 14.12.2019 |
+| Titel VIII<sup>bis</sup>. | 12.05.2026 | 10.08.2026 | aufgehoben | KB 16.05.2026 |
 | § 26a | 10.12.2019 | 19.12.2019 | eingefügt | KB 14.12.2019 |
+| § 26a | 12.05.2026 | 10.08.2026 | aufgehoben | KB 16.05.2026 |
 | § 27 | 18.06.2013 | 23.06.2013 | Titel geändert | - |
 | § 27 Abs. 1 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 29 Abs. 2 | 18.06.2013 | 23.06.2013 | geändert | - |
