@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.31"
 title: "Règlement de l'enseignement secondaire II et tertiaire B"
 lang: "fr"
-version: "2025-08-18"
-source: "https://www.lexfind.ch/tolv/260293/fr"
+version: "2026-08-10"
+source: "https://www.lexfind.ch/tolv/261691/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32006"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 août 2025
+Dernières modifications au 10 août 2026
 
 Règlement de l'enseignement
 secondaire II et tertiaire B
@@ -188,21 +188,22 @@ Etablissement Lullin
 éducatif, social, psychologique ou médical visant à la consolidation d'un projet de formation.
 2 Cet établissement s’adresse aux élèves qui, pour diverses raisons, connaissent des difficultés temporaires ou
 durables à engager ou poursuivre, leur parcours de formation au sein de l'enseignement secondaire II.
-Art. 7A(7) Dispense du cours d'éducation physique
-1 La dispense du cours d'éducation physique peut être octroyée aux élèves pratiquant une discipline artistique
-ou sportive à haute intensité physique, participant régulièrement à des compétitions ou concours de niveau
-régional ou national qui impliquent une charge importante d'entraînement.
-2 Les critères sportifs ou artistiques permettant l'octroi d'une dispense du cours d'éducation physique sont
-publiés chaque année sur le site Internet du département.
-3 L'élève remplissant les critères de l'alinéa 2 peut déposer une demande de dispense du cours d'éducation
-physique auprès du service écoles et sport, art, citoyenneté.(11)
+Art. 7A(15) Dispense du cours d'éducation physique
+1 La dispense du cours d'éducation physique peut être octroyée aux élèves pratiquant, à haute intensité
+physique, une discipline sportive, la danse ou les arts du cirque et participant régulièrement à des compétitions
+ou concours de niveau régional ou national qui impliquent une charge importante d'entraînement.
+2 Les critères permettant l'octroi d'une dispense du cours d'éducation physique sont définis par le département
+et publiés chaque année sur le site Internet de ce dernier.
+3 La demande de dispense du cours d’éducation physique doit être déposée par l’élève auprès du service écoles
+et sport, art, citoyenneté qui instruit et rend une décision. La dispense du cours d’éducation physique est
+octroyée pour une année scolaire et la demande doit être renouvelée chaque année.
 4 L'élève dispensé du cours d'éducation physique n’est pas soumis aux évaluations et cette discipline n’est pas
 prise en compte pour le calcul de sa promotion annuelle ou de sa certification.
 5 Les élèves inscrits en option complémentaire sport au collège de Genève ne peuvent obtenir de dispense que
 pour les cours d'éducation physique dispensés en discipline fondamentale.
-6 L'élève qui cesse sa pratique artistique ou sportive de haut niveau doit en informer immédiatement le service
-écoles et sport, art, citoyenneté. La dispense est alors annulée et l'élève est tenu de réintégrer le cours
-d'éducation physique.
+6 L'élève qui cesse sa pratique de haut niveau, ou la réduit de manière à ne plus remplir les critères visés à
+l’alinéa 2, doit en informer immédiatement le service écoles et sport, art, citoyenneté. La dispense du cours
+d’éducation physique est alors retirée et, en principe, l'élève réintègre le cours d'éducation physique.
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
@@ -654,12 +655,11 @@ la note ou de l'appréciation.
 l'objet du recours.
 5 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative,
 du 12 septembre 1985.
-Art. 40
-Recours à la chambre administrative de la Cour de justice
+Art. 40(15) Recours à la chambre administrative de la Cour de justice
 Le recours à la chambre administrative de la Cour de justice est ouvert contre les décisions de la direction
-générale de l’enseignement secondaire II et celles de l'office pour l'orientation, la formation professionnelle et
-continue. Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions
-incidentes.
+générale de l’enseignement secondaire II, celles de l'office pour l'orientation, la formation professionnelle et
+continue, et celles du service écoles et sport, art, citoyenneté. Le délai de recours est de 30 jours pour les
+décisions finales et de 10 jours pour les décisions incidentes.
 
 Titre III
 
@@ -805,9 +805,8 @@ peuvent être sollicités à cet effet.(13)
 Source SILGENEVE PUBLIC, 12
 
 rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
-6 Une exclusion d'un élève
+6 Une exclusion d'un élève mineur de plus de 10 jours scolaires d'affilée pour la voie plein temps et de 2
 
-mineur de plus de 10 jours scolaires d'affilée pour la voie plein temps et de 2
 semaines scolaires d'affilée pour la voie duale doit obligatoirement être assortie d'une mesure visée à l'alinéa
 5.(4)
 7 Les sanctions disciplinaires sont consignées dans le dossier de l'élève. (4)
@@ -1048,6 +1047,7 @@ a. : 53, 54, 55, 56, 57
 (6/3a, 66/2)
 13. n.t. : 49/5, 51/2
 14. n. : 24, 25; n.t. : 26/1
+15. n.t. : 7A, 40
 
 04.09.2018
 
@@ -1077,8 +1077,10 @@ a. : 53, 54, 55, 56, 57
 
 18.12.2024
 18.06.2025
+17.06.2026
 
 01.01.2025
 18.08.2025
+10.08.2026
 
 Source SILGENEVE PUBLIC, 16
