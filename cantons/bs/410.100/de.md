@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2024-08-12"
-source: "https://www.lexfind.ch/tolv/248137/de"
+version: "2026-08-10"
+source: "https://www.lexfind.ch/tolv/262734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2736"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Schulen
 
 Schulgesetz
-Vom 4. April 1929 (Stand 12. August 2024)
+Vom 4. April 1929 (Stand 10. August 2026)
 Der Grosse Rat des Kantons Basel-Stadt
 beschliesst in Ausführung der §§ 12 und 13 der Kantonsverfassung vom 2. Dezember 1889 1) was
 folgt:
@@ -669,7 +669,8 @@ Die Schülerin oder der Schüler kann provisorisch aufgenommen werden.
 3
 Es kann eine Aufnahmeprüfung angeordnet werden. *
 4
-Vorbehalten bleibt die Möglichkeit besonderer Vereinbarungen mit andern Kantonen oder Gemeinden. *
+Vorbehalten bleibt die Möglichkeit besonderer Vereinbarungen mit andern Kantonen oder
+Gemeinden. *
 1
 
 § 63
@@ -690,6 +691,10 @@ Er basiert auf den Grundsätzen der Individualisierung und der Gemeinschaftsbild
 3
 Er wird so gestaltet, dass den Schülerinnen und Schülern grundlegende Kenntnisse und Kompetenzen
 gleichzeitig in fachspezifischen und in überfachlichen Bildungsbereichen vermittelt werden.
+4
+Er findet in Jahrgangs- oder Mehrjahrgangsklassen statt. *
+5
+Er kann in den Sekundarschulen in anderen, insbesondere auch in leistungszugübergreifenden Lerngruppen erteilt werden. *
 1
 
 § 63b *
@@ -698,12 +703,6 @@ Förderangebote
 
 Im Rahmen der Regelschule werden Förderangebote bereitgestellt, die Schülerinnen und Schüler mit
 besonderem Bildungsbedarf unterstützen und ihre individuellen Begabungen stärken.
-1bis
-Förderangebote sind: *
-a)
-Unterricht in Deutsch als Zweitsprache;
-b)
-Förderangebote für besonders leistungsfähige Schülerinnen und Schüler;
 1
 
 4)
@@ -719,23 +718,28 @@ Förderangebote für besonders leistungsfähige Schülerinnen und Schüler;
 410.100
 
 Schulen
+1bis
 
+Förderangebote sind: *
+a)
+Unterricht in Deutsch als Zweitsprache;
+b)
+Förderangebote für besonders leistungsfähige Schülerinnen und Schüler;
 c)
-d)
-e)
-f) *
-g) *
-h) *
-i) *
-j) *
-
 Schulische Heilpädagogik;
+d)
 Logopädie;
+e)
 Psychomotorik;
+f) *
 Einführungsklassen;
+g) *
 Heilpädagogisch geführte klassenübergreifende Fördergruppen;
+h) *
 Heilpädagogisch geführte Förderklassen;
+i) *
 Interventionsangebote (Lerninseln);
+j) *
 Klassen, die von einer zusätzlichen Lehr - oder Fachperson unterstützt werden.
 
 Der Förderbedarf wird durch das zuständige pädagogische Team der Schule festgestellt.
@@ -789,10 +793,6 @@ Die Schülerinnen und Schüler sind zur Teilnahme am Unterricht in allen obligat
 zur Teilnahme an den von der Schule angeordneten auswärtigen Schulanlässen verpflichtet. *
 2
 Verstärkte Massnahmen sind Teil des obligatorischen Unterrichts. *
-3
-Eine Schülerin oder ein Schüler kann zu zusätzlichem Unterricht verpflichtet werden, wenn es für das
-schulische Fortkommen notwendig ist. Dabei muss der Anspruch der Schülerin oder des Schülers auf
-ausreichend Freizeit berücksichtigt werden. *
 1
 
 6)
@@ -805,6 +805,10 @@ Der im Kantonsblatt publizierte Begriff «hergestellt» wurde auf Anweisung des 
 
 Schulen
 
+Eine Schülerin oder ein Schüler kann zu zusätzlichem Unterricht verpflichtet werden, wenn es für das
+schulische Fortkommen notwendig ist. Dabei muss der Anspruch der Schülerin oder des Schülers auf
+ausreichend Freizeit berücksichtigt werden. *
+4
 Eine Schülerin oder ein Schüler kann zur Teilnahme an Förderangeboten verpflichtet werden, wenn
 es für das schulische Fortkommen notwendig ist. Die Förderangebote sind, wenn immer möglich, in
 den Regelunterricht zu integrieren. *
@@ -812,7 +816,7 @@ den Regelunterricht zu integrieren. *
 Eine Schülerin oder ein Schüler kann vom Unterricht, von einzelnen Unterrichtsfächern oder -stunden oder von auswärtigen Schulanlässen dispensiert werden. Der Regierungsrat regelt die Einzelheiten. *
 6
 Die Schulleitung entscheidet auf Antrag des Lehrpersonenteams oder auf Antrag der Erziehungsberechtigten. *
-4
+3
 
 § 67 *
 1
@@ -875,6 +879,12 @@ der Schülerinnen und Schüler pro Klasse oder Angebot nach dem Bildungsbedarf.
 Der Regierungsrat legt fest, in welchen Fällen die Klassengrössen ausnahmsweise überschritten werden dürfen.
 2
 
+11
+
+410.100
+
+Schulen
+
 § 68
 
 Lehrpläne *
@@ -882,16 +892,9 @@ Lehrpläne *
 Der Erziehungsrat erlässt für die Volksschule und für jede Mittelschule den Lehrplan mit der Beschreibung der Lernziele, den obligatorischen und fakultativen Fächern und der Stundentafel. *
 2
 Die Lehrpläne richten sich nach den sprachregional harmonisierten Lehrplänen. *
-1
-
-11
-
-410.100
-
-Schulen
-
-In der Volksschule enthält der Lehrplan die Bereiche Sprachen, Mathematik und Naturwissenschaften, Sozial- und Geisteswissenschaften, Musik, Kunst und Gestaltung sowie Bewegung und Gesundheit. *
 3
+In der Volksschule enthält der Lehrplan die Bereiche Sprachen, Mathematik und Naturwissenschaften, Sozial- und Geisteswissenschaften, Musik, Kunst und Gestaltung sowie Bewegung und Gesundheit. *
+1
 
 § 68a *
 Im Kindergarten enthält der Lehrplan im Bereich Sprachen für Dialekt und Standarddeutsch gleich wertige Lernziele.
@@ -912,15 +915,8 @@ Das zuständige Departement bezeichnet eine Schule im Einvernehmen mit der Schul
 Der Entscheid muss vom Regierungsrat genehmigt werden, wenn beim Konzept der Erfahrungsschule von Bestimmungen dieses Gesetzes abgewichen werden soll. Der Regierungsrat holt vor seinem
 Entscheid die Stellungnahme des Erziehungsrats ein.
 4
-Keine Genehmigung des Regierungsrates ist erforderlich, wenn neue Konzepte in den folgenden Bereichen erprobt werden sollen:
-a)
-Einführung von neuen Kulturtechniken im Kindergarten;
-b)
-Altersgemischtes Lernen in der Primarstufe;
-c)
-Erhöhung der Durchlässigkeit in der Sekundarschule.
-1
-
+…*
+5
 Erfahrungsschulen müssen das Erreichen der Bildungs- und Lernziele und den Übertritt an die An schlussschulen gewährleisten.
 6
 Die Bezeichnung als Erfahrungsschule ist befristet. Die Befristung kann verlängert oder verkürzt
@@ -929,7 +925,7 @@ werden.
 Das zuständige Departement legt die Ausführungsbestimmungen für eine Erfahrungsschule in Richtlinien fest.
 8
 Die Erfahrungsschulen werden evaluiert.
-5
+1
 
 § 70 *
 
@@ -1396,8 +1392,8 @@ Mitte je zwei ständige Vertretungen in die Schulkommission sowie je einen Ersat
 3
 Die Schülerschaft kann aus ihrem Kreis zwei Vertretungen in die Schulkommission wählen. *
 4
-Die Vertretungen der Schulleitung, der Lehr- und Fachperson und der Schülerschaft haben in den Sitzungen der Schulkommission beratende Stimme. Die Vertretungen der Schulleitung und der Lehr- und
-Fachpersonen befinden sich im Ausstand, soweit ihre eigenen Dienstverhältnisse zur Behandlung
+Die Vertretungen der Schulleitung, der Lehr- und Fachpersonen und der Schülerschaft haben in den
+Sitzungen der Schulkommission beratende Stimme. Die Vertretungen der Schulleitung und der Lehrund Fachpersonen befinden sich im Ausstand, soweit ihre eigenen Dienstverhältnisse zur Behandlung
 kommen. Die Vertretungen der Schülerschaft nehmen an den Beratungen von Personalangelegenheiten nicht teil. *
 5
 Eine Vertretung der Lehr- und Fachperson kann nicht mehr als eine vollständige Amtsperiode als solche in die Schulkommission abgeordnet werden; nach vierjährigem Unterbruch ist dagegen eine frühere Vertretung wieder wählbar. *
@@ -2533,6 +2529,21 @@ Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Di
 
 Schulen
 
+§ 140b *
+
+Spitalschulung
+
+Der Kanton sorgt für ein bedarfsgerechtes Spitalschulangebot für längerfristig oder wiederholt hospitalisierte Schülerinnen und Schüler der Primarstufe sowie der Sekundarstufe I und II.
+2
+Das zuständige Departement schliesst zu diesem Zweck Leistungsvereinbarungen mit den öffentlichen Spitälern im Kanton ab.
+3
+Das Spitalschulangebot ist für im Kanton schulpflichtige Schülerinnen und Schüler sowie für Schülerinnen und Schüler der Schulen der Sekundarstufe II mit stipendienrechtlichem Wohnsitz im Kanton
+unentgeltlich.
+4
+Kanton oder Gemeinden können im Rahmen einer interkantonalen Vereinbarung oder in besonderen
+Fällen eine ausserkantonale Spitalschulung finanzieren.
+1
+
 IXbis. Unterstützung der Schülerinnen und Schüler und ihrer Erziehungsberechtigten *
 § 141 *
 1
@@ -2595,6 +2606,12 @@ Weitere Unterstützungsangebote
 Der Kanton sorgt an den Schulen der Volksschule und der Sekundarstufe II für weitere Unterstüt zungsangebote, welche die Schülerinnen und Schüler in ihrer Entwicklung unterstützen.
 1
 
+33
+
+410.100
+
+Schulen
+
 § 145a *
 
 Anmeldung zu Abklärungen, Beratungen und Behandlungen
@@ -2607,16 +2624,6 @@ Volksschulleitung bzw. die zuständige Stelle der Gemeinden Abklärungen, Beratu
 Angeboten für Krisensituationen in den Volksschulen (§ 142) und für abschlussgefährdete Jugendliche
 (§ 143) anordnen. *
 1
-
-13)
-
-Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Dienst» per 1. August 2023.
-
-33
-
-410.100
-
-Schulen
 
 § 146 *
 
@@ -2672,6 +2679,16 @@ und die Verwendung ihres Ertrages ist die im Gesetz betreffend Ausbildungsbeitr�
 …*
 1
 
+13)
+
+Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Dienst» per 1. August 2023.
+
+34
+
+410.100
+
+Schulen
+
 § 150 *
 
 …
@@ -2680,21 +2697,10 @@ XI. Einführungs- und Übergangsbestimmungen
 § 151
 Die Bestimmungen der Abschnitte II - VI gelten sinngemäss für die Allgemeine Gewerbeschule und
 für die Berufs- und Frauenfachschule 14) sowie für die an diesen Schulanstalten tätigen Lehrer und Lehrerinnen.
-1
-
-14)
-
-§ 151 Abs. 1: Seit 12. 10. 2005: Berufsfachschule Basel (BFS Basel).
-
-34
-
-410.100
-
-Schulen
-
+2
 Abweichungen von den in den oben erwähnten Abschnitten aufgestellten Vorschriften dieses Gesetzes für die in Abs. 1 genannten Schulen können nur durch besondere gesetzliche Erlasse getroffen
 werden.
-2
+1
 
 § 152
 Der Regierungsrat wird den Zeitpunkt festsetzen, auf welchen die Bestimmungen dieses Gesetzes in
@@ -2739,15 +2745,24 @@ Richtlinie.
 3
 Allfällige Weiterbildungen, deren Abschluss nicht mehr als sechs Jahre zurückliegt, können an die
 Nachqualifikation angerechnet werden. Die Volksschulleitung entscheidet über Gleichwertigkeiten.
-4
-Die Nachqualifikation muss spätestens Ende des Schuljahres 2021/22 abgeschlossen sein.
 1
 
+14)
 15)
 
+§ 151 Abs. 1: Seit 12. 10. 2005: Berufsfachschule Basel (BFS Basel).
 Wirksam seit 1. 10. 1929 bzw. 15. 4. 1930.
 
 35
+
+Schulen
+4
+
+410.100
+
+Die Nachqualifikation muss spätestens Ende des Schuljahres 2021/22 abgeschlossen sein.
+
+36
 
 410.100
 
@@ -3234,7 +3249,7 @@ aufgehoben
 
 -
 
-36
+37
 
 410.100
 
@@ -3749,7 +3764,7 @@ aufgehoben
 
 -
 
-37
+38
 
 410.100
 
@@ -4264,7 +4279,7 @@ totalrevidiert
 
 -
 
-38
+39
 
 410.100
 
@@ -4779,7 +4794,7 @@ aufgehoben
 
 -
 
-39
+40
 
 410.100
 
@@ -5294,7 +5309,7 @@ Titel geändert
 
 -
 
-40
+41
 
 410.100
 
@@ -5809,7 +5824,7 @@ geändert
 
 -
 
-41
+42
 
 410.100
 
@@ -6324,7 +6339,7 @@ aufgehoben
 
 -
 
-42
+43
 
 410.100
 
@@ -6834,521 +6849,6 @@ geändert
 11.08.2008
 
 § 13 Abs. 1
-
-geändert
-
--
-
-43
-
-410.100
-
-Schulen
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-01.06.2008
-
-11.08.2008
-
-§ 13 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-11.08.2008
-
-§ 18 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-11.08.2008
-
-§ 18 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-11.08.2008
-
-§ 18 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-11.08.2008
-
-§ 18 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-11.08.2008
-
-§ 18 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 29 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 29 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 29 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 29 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 29 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 39 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 39 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 39 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 39 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 39 Abs. 1
-
-geändert
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 39 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 39 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 39 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 39 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 39 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 41 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 41 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 41 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 41 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 41 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 41 Abs. 3
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 41 Abs. 3
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 41 Abs. 3
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 41 Abs. 3
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 41 Abs. 3
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 42 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 42 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 42 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 42 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 42 Abs. 2
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 42 Abs. 3
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 42 Abs. 3
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 42 Abs. 3
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 42 Abs. 3
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 42 Abs. 3
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 53
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 53
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 53
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 53
-
-aufgehoben
-
--
-
-01.06.2008
-
-10.08.2009
-
-§ 53
-
-aufgehoben
-
--
-
-01.06.2008
-
-11.08.2008
-
-Titel II.
-
-geändert
-
--
-
-01.06.2008
-
-11.08.2008
-
-Titel II.
-
-geändert
-
--
-
-01.06.2008
-
-11.08.2008
-
-Titel II.
-
-geändert
-
--
-
-01.06.2008
-
-11.08.2008
-
-Titel II.
 
 geändert
 
@@ -7373,6 +6873,521 @@ Fundstelle
 
 11.08.2008
 
+§ 13 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+11.08.2008
+
+§ 18 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+11.08.2008
+
+§ 18 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+11.08.2008
+
+§ 18 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+11.08.2008
+
+§ 18 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+11.08.2008
+
+§ 18 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 29 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 29 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 29 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 29 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 29 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 39 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 39 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 39 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 39 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 39 Abs. 1
+
+geändert
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 39 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 39 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 39 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 39 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 39 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 41 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 41 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 41 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 41 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 41 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 41 Abs. 3
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 41 Abs. 3
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 41 Abs. 3
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 41 Abs. 3
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 41 Abs. 3
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 42 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 42 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 42 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 42 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 42 Abs. 2
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 42 Abs. 3
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 42 Abs. 3
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 42 Abs. 3
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 42 Abs. 3
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 42 Abs. 3
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 53
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 53
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 53
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 53
+
+aufgehoben
+
+-
+
+01.06.2008
+
+10.08.2009
+
+§ 53
+
+aufgehoben
+
+-
+
+01.06.2008
+
+11.08.2008
+
+Titel II.
+
+geändert
+
+-
+
+01.06.2008
+
+11.08.2008
+
+Titel II.
+
+geändert
+
+-
+
+01.06.2008
+
+11.08.2008
+
+Titel II.
+
+geändert
+
+-
+
+01.06.2008
+
+11.08.2008
+
+Titel II.
+
+geändert
+
+-
+
+45
+
+410.100
+
+Schulen
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+01.06.2008
+
+11.08.2008
+
 Titel II.
 
 geändert
@@ -7869,7 +7884,7 @@ geändert
 
 -
 
-45
+46
 
 410.100
 
@@ -8384,7 +8399,7 @@ geändert
 
 -
 
-46
+47
 
 410.100
 
@@ -8899,7 +8914,7 @@ geändert
 
 -
 
-47
+48
 
 410.100
 
@@ -9414,7 +9429,7 @@ geändert
 
 -
 
-48
+49
 
 410.100
 
@@ -9929,7 +9944,7 @@ totalrevidiert
 
 -
 
-49
+50
 
 410.100
 
@@ -10444,7 +10459,7 @@ aufgehoben
 
 -
 
-50
+51
 
 410.100
 
@@ -10959,7 +10974,7 @@ aufgehoben
 
 -
 
-51
+52
 
 410.100
 
@@ -11474,7 +11489,7 @@ totalrevidiert
 
 -
 
-52
+53
 
 410.100
 
@@ -11989,7 +12004,7 @@ geändert
 
 -
 
-53
+54
 
 410.100
 
@@ -12504,7 +12519,7 @@ eingefügt
 
 -
 
-54
+55
 
 410.100
 
@@ -13019,7 +13034,7 @@ aufgehoben
 
 -
 
-55
+56
 
 410.100
 
@@ -13534,7 +13549,7 @@ aufgehoben
 
 -
 
-56
+57
 
 410.100
 
@@ -14049,7 +14064,7 @@ geändert
 
 -
 
-57
+58
 
 410.100
 
@@ -14564,7 +14579,7 @@ geändert
 
 -
 
-58
+59
 
 410.100
 
@@ -15079,7 +15094,7 @@ geändert
 
 -
 
-59
+60
 
 410.100
 
@@ -15594,7 +15609,7 @@ geändert
 
 -
 
-60
+61
 
 410.100
 
@@ -16105,532 +16120,7 @@ Titel geändert
 
 § 87c
 
-Titel geändert
-
--
-
-61
-
-410.100
-
-Schulen
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-26.06.2013
-
-12.08.2013
-
-§ 87c
-
 totalrevidiert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 1
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 1
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 1
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 1
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 1
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 2
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 2
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 2
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 2
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 2
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 4
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 4
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 4
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 4
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 87c Abs. 4
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 88
-
-bis
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 88bis
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 88
-
-bis
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 88bis
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 88
-
-bis
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 88ter
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 88ter
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 88
-
-ter
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 88ter
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 88
-
-ter
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91 Abs. 5
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91 Abs. 5
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91 Abs. 5
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91 Abs. 5
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91 Abs. 5
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91 Abs. 8, lit. c)
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91 Abs. 8, lit. c)
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91 Abs. 8, lit. c)
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91 Abs. 8, lit. c)
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91 Abs. 8, lit. c)
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91a Abs. 2, lit. c)
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91a Abs. 2, lit. c)
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91a Abs. 2, lit. c)
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91a Abs. 2, lit. c)
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 91a Abs. 2, lit. c)
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 2.
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 2.
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 2.
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 2.
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 2.
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 93 Abs. 2
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 93 Abs. 2
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 93 Abs. 2
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 93 Abs. 2
-
-geändert
 
 -
 
@@ -16653,6 +16143,476 @@ Fundstelle
 
 12.08.2013
 
+§ 87c
+
+Titel geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 1
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 1
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 1
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 1
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 1
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 2
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 2
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 2
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 2
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 2
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 4
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 4
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 4
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 4
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 87c Abs. 4
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 88
+
+bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 88bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 88
+
+bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 88bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 88
+
+bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 88ter
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 88ter
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 88
+
+ter
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 88ter
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 88
+
+ter
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91 Abs. 5
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91 Abs. 5
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91 Abs. 5
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91 Abs. 5
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91 Abs. 5
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91 Abs. 8, lit. c)
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91 Abs. 8, lit. c)
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91 Abs. 8, lit. c)
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91 Abs. 8, lit. c)
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91 Abs. 8, lit. c)
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91a Abs. 2, lit. c)
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91a Abs. 2, lit. c)
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91a Abs. 2, lit. c)
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91a Abs. 2, lit. c)
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 91a Abs. 2, lit. c)
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 2.
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 2.
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 2.
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 2.
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 2.
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
 § 93 Abs. 2
 
 geändert
@@ -16663,9 +16623,9 @@ geändert
 
 12.08.2013
 
-§ 93 Abs. 2bis
+§ 93 Abs. 2
 
-eingefügt
+geändert
 
 -
 
@@ -16675,19 +16635,7 @@ eingefügt
 
 § 93 Abs. 2
 
-bis
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 93 Abs. 2bis
-
-eingefügt
+geändert
 
 -
 
@@ -16697,465 +16645,9 @@ eingefügt
 
 § 93 Abs. 2
 
-bis
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 93 Abs. 2bis
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 94 Abs. 2
-
 geändert
 
 -
-
-26.06.2013
-
-12.08.2013
-
-§ 94 Abs. 2
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 94 Abs. 2
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 94 Abs. 2
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 94 Abs. 2
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 3.
-
-aufgehoben
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 3.
-
-aufgehoben
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 3.
-
-aufgehoben
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 3.
-
-aufgehoben
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 3.
-
-aufgehoben
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 3a.
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 3a.
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 3a.
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 3a.
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 3a.
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 97bis
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 97bis
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 97
-
-bis
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 97bis
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 97
-
-eingefügt
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 5.
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 5.
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 5.
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 5.
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 5.
-
-geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 7.
-
-aufgehoben
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 7.
-
-aufgehoben
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 7.
-
-aufgehoben
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 7.
-
-aufgehoben
-
--
-
-26.06.2013
-
-12.08.2013
-
-Titel 7.
-
-aufgehoben
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 99
-
-Titel geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 99
-
-Titel geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 99
-
-Titel geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 99
-
-Titel geändert
-
--
-
-26.06.2013
-
-12.08.2013
-
-§ 99
-
-Titel geändert
-
--
-
-26.06.2013
-
-01.08.2013
-
-§ 101 Abs. 1, lit. 4.1.
-
-geändert
-
--
-
-26.06.2013
-
-01.08.2013
-
-§ 101 Abs. 1, lit. 4.1.
-
-geändert
-
--
-
-26.06.2013
-
-01.08.2013
-
-§ 101 Abs. 1, lit. 4.1.
-
-geändert
-
--
-
-26.06.2013
-
-01.08.2013
-
-§ 101 Abs. 1, lit. 4.1.
-
-geändert
-
--
-
-26.06.2013
-
-01.08.2013
-
-§ 101 Abs. 1, lit. 4.1.
-
-geändert
-
--
-
-26.06.2013
-
-01.08.2013
-
-§ 101 Abs. 1, lit. 7.1.
-
-geändert
-
--
-
-26.06.2013
-
-01.08.2013
-
-§ 101 Abs. 1, lit. 7.1.
-
-geändert
-
--
-
-26.06.2013
-
-01.08.2013
-
-§ 101 Abs. 1, lit. 7.1.
-
-geändert
-
--
-
-26.06.2013
-
-01.08.2013
-
-§ 101 Abs. 1, lit. 7.1.
-
-geändert
-
--
-
-bis
 
 63
 
@@ -17174,6 +16666,529 @@ Fundstelle
 
 26.06.2013
 
+12.08.2013
+
+§ 93 Abs. 2
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 93 Abs. 2bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 93 Abs. 2
+
+bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 93 Abs. 2bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 93 Abs. 2
+
+bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 93 Abs. 2bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 94 Abs. 2
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 94 Abs. 2
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 94 Abs. 2
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 94 Abs. 2
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 94 Abs. 2
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 3.
+
+aufgehoben
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 3.
+
+aufgehoben
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 3.
+
+aufgehoben
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 3.
+
+aufgehoben
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 3.
+
+aufgehoben
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 3a.
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 3a.
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 3a.
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 3a.
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 3a.
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 97bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 97bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 97
+
+bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 97bis
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 97
+
+eingefügt
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 5.
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 5.
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 5.
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 5.
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 5.
+
+geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 7.
+
+aufgehoben
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 7.
+
+aufgehoben
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 7.
+
+aufgehoben
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 7.
+
+aufgehoben
+
+-
+
+26.06.2013
+
+12.08.2013
+
+Titel 7.
+
+aufgehoben
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 99
+
+Titel geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 99
+
+Titel geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 99
+
+Titel geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 99
+
+Titel geändert
+
+-
+
+26.06.2013
+
+12.08.2013
+
+§ 99
+
+Titel geändert
+
+-
+
+26.06.2013
+
+01.08.2013
+
+§ 101 Abs. 1, lit. 4.1.
+
+geändert
+
+-
+
+26.06.2013
+
+01.08.2013
+
+§ 101 Abs. 1, lit. 4.1.
+
+geändert
+
+-
+
+26.06.2013
+
+01.08.2013
+
+§ 101 Abs. 1, lit. 4.1.
+
+geändert
+
+-
+
+26.06.2013
+
+01.08.2013
+
+§ 101 Abs. 1, lit. 4.1.
+
+geändert
+
+-
+
+26.06.2013
+
+01.08.2013
+
+§ 101 Abs. 1, lit. 4.1.
+
+geändert
+
+-
+
+26.06.2013
+
+01.08.2013
+
+§ 101 Abs. 1, lit. 7.1.
+
+geändert
+
+-
+
+26.06.2013
+
+01.08.2013
+
+§ 101 Abs. 1, lit. 7.1.
+
+geändert
+
+-
+
+26.06.2013
+
+01.08.2013
+
+§ 101 Abs. 1, lit. 7.1.
+
+geändert
+
+-
+
+26.06.2013
+
+01.08.2013
+
+§ 101 Abs. 1, lit. 7.1.
+
+geändert
+
+-
+
+bis
+
+64
+
+410.100
+
+Schulen
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+26.06.2013
+
 01.08.2013
 
 § 101 Abs. 1, lit. 7.1.
@@ -17672,7 +17687,7 @@ totalrevidiert
 
 -
 
-64
+65
 
 410.100
 
@@ -18196,521 +18211,6 @@ geändert
 -
 
 ter
-
-65
-
-410.100
-
-Schulen
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.) 1.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 3a
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 3a
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 3a
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 3a
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 3a
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) B.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) B.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) B.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) B.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) B.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) C.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) C.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) C.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) C.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) C.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) D.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) D.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) D.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) D.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) D.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) E.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) E.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) E.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) E.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) E.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) G.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) G.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) G.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) G.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) G.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 35
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 35
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 35
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 35
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 35
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) I.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) I.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) I.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) I.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) I.
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 41
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 41
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 41
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 41
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 41
-
-aufgehoben
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 42 Abs. 2
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 42 Abs. 2
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 42 Abs. 2
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 42 Abs. 2
-
-eingefügt
-
--
 
 66
 
@@ -18731,6 +18231,466 @@ Fundstelle
 
 18.08.2014
 
+Titel (I.) 1.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 3a
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 3a
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 3a
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 3a
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 3a
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) B.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) B.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) B.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) B.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) B.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) C.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) C.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) C.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) C.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) C.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) D.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) D.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) D.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) D.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) D.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) E.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) E.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) E.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) E.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) E.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) G.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) G.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) G.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) G.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) G.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 35
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 35
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 35
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 35
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 35
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) I.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) I.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) I.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) I.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) I.
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 41
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 41
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 41
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 41
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 41
+
+aufgehoben
+
+-
+
+22.10.2014
+
+18.08.2014
+
 § 42 Abs. 2
 
 eingefügt
@@ -18741,7 +18701,7 @@ eingefügt
 
 18.08.2014
 
-Titel (I.1.) K.
+§ 42 Abs. 2
 
 eingefügt
 
@@ -18751,7 +18711,7 @@ eingefügt
 
 18.08.2014
 
-Titel (I.1.) K.
+§ 42 Abs. 2
 
 eingefügt
 
@@ -18761,477 +18721,9 @@ eingefügt
 
 18.08.2014
 
-Titel (I.1.) K.
+§ 42 Abs. 2
 
 eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) K.
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) K.
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 43a
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 43a
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 43a
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 43a
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 43a
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) L.
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) L.
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) L.
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) L.
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.1.) L.
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.) 2.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.) 2.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.) 2.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.) 2.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.) 2.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52bis
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52bis
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52
-
-bis
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52bis
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52
-
-bis
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52ter
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52
-
-ter
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52ter
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52
-
-ter
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52ter
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52a Abs. 1, lit. d)
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52a Abs. 1, lit. d)
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52a Abs. 1, lit. d)
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52a Abs. 1, lit. d)
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 52a Abs. 1, lit. d)
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.) 4.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.) 4.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.) 4.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.) 4.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-Titel (I.) 4.
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 54
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 54
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 54
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 54
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 54
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 58 Abs. 4
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 58 Abs. 4
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 58 Abs. 4
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 58 Abs. 4
-
-geändert
 
 -
 
@@ -19254,6 +18746,474 @@ Fundstelle
 
 18.08.2014
 
+§ 42 Abs. 2
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) K.
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) K.
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) K.
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) K.
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) K.
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 43a
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 43a
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 43a
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 43a
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 43a
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) L.
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) L.
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) L.
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) L.
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.1.) L.
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.) 2.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.) 2.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.) 2.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.) 2.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.) 2.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52bis
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52bis
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52
+
+bis
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52bis
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52
+
+bis
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52ter
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52
+
+ter
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52ter
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52
+
+ter
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52ter
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52a Abs. 1, lit. d)
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52a Abs. 1, lit. d)
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52a Abs. 1, lit. d)
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52a Abs. 1, lit. d)
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 52a Abs. 1, lit. d)
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.) 4.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.) 4.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.) 4.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.) 4.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+Titel (I.) 4.
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 54
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 54
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 54
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 54
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 54
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
 § 58 Abs. 4
 
 geändert
@@ -19264,107 +19224,7 @@ geändert
 
 18.08.2014
 
-§ 58 Abs. 5
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 58 Abs. 5
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 58 Abs. 5
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 58 Abs. 5
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 58 Abs. 5
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 59
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 59
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 59
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 59
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 59
-
-totalrevidiert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 61 Abs. 2
+§ 58 Abs. 4
 
 geändert
 
@@ -19374,7 +19234,7 @@ geändert
 
 18.08.2014
 
-§ 61 Abs. 2
+§ 58 Abs. 4
 
 geändert
 
@@ -19384,367 +19244,7 @@ geändert
 
 18.08.2014
 
-§ 61 Abs. 2
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 61 Abs. 2
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 61 Abs. 2
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 64 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 64 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 64 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 64 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 64 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-17.08.2015
-
-§ 67b
-
-eingefügt
-
--
-
-22.10.2014
-
-17.08.2015
-
-§ 67b
-
-eingefügt
-
--
-
-22.10.2014
-
-17.08.2015
-
-§ 67b
-
-eingefügt
-
--
-
-22.10.2014
-
-17.08.2015
-
-§ 67b
-
-eingefügt
-
--
-
-22.10.2014
-
-17.08.2015
-
-§ 67b
-
-eingefügt
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 68 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 68 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 68 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 68 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 68 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 74 Abs. 2
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 74 Abs. 2
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 74 Abs. 2
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 74 Abs. 2
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 74 Abs. 2
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 74a Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 74a Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 74a Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 74a Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 74a Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 75 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 75 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 75 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 75 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 75 Abs. 1
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 75 Abs. 2
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 75 Abs. 2
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 75 Abs. 2
-
-geändert
-
--
-
-22.10.2014
-
-18.08.2014
-
-§ 75 Abs. 2
+§ 58 Abs. 4
 
 geändert
 
@@ -19769,6 +19269,521 @@ Fundstelle
 
 18.08.2014
 
+§ 58 Abs. 4
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 58 Abs. 5
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 58 Abs. 5
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 58 Abs. 5
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 58 Abs. 5
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 58 Abs. 5
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 59
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 59
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 59
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 59
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 59
+
+totalrevidiert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 61 Abs. 2
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 61 Abs. 2
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 61 Abs. 2
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 61 Abs. 2
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 61 Abs. 2
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 64 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 64 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 64 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 64 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 64 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+17.08.2015
+
+§ 67b
+
+eingefügt
+
+-
+
+22.10.2014
+
+17.08.2015
+
+§ 67b
+
+eingefügt
+
+-
+
+22.10.2014
+
+17.08.2015
+
+§ 67b
+
+eingefügt
+
+-
+
+22.10.2014
+
+17.08.2015
+
+§ 67b
+
+eingefügt
+
+-
+
+22.10.2014
+
+17.08.2015
+
+§ 67b
+
+eingefügt
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 68 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 68 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 68 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 68 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 68 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 74 Abs. 2
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 74 Abs. 2
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 74 Abs. 2
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 74 Abs. 2
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 74 Abs. 2
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 74a Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 74a Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 74a Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 74a Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 74a Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 75 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 75 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 75 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 75 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 75 Abs. 1
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 75 Abs. 2
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 75 Abs. 2
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 75 Abs. 2
+
+geändert
+
+-
+
+22.10.2014
+
+18.08.2014
+
+§ 75 Abs. 2
+
+geändert
+
+-
+
+69
+
+410.100
+
+Schulen
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+22.10.2014
+
+18.08.2014
+
 § 75 Abs. 2
 
 geändert
@@ -20265,7 +20280,7 @@ geändert
 
 -
 
-69
+70
 
 410.100
 
@@ -20780,7 +20795,7 @@ geändert
 
 -
 
-70
+71
 
 410.100
 
@@ -21309,7 +21324,7 @@ bis
 
 bis
 
-71
+72
 
 410.100
 
@@ -21826,7 +21841,7 @@ aufgehoben
 
 bis
 
-72
+73
 
 410.100
 
@@ -22341,7 +22356,7 @@ totalrevidiert
 
 -
 
-73
+74
 
 410.100
 
@@ -22862,7 +22877,7 @@ Titel geändert
 
 bis
 
-74
+75
 
 410.100
 
@@ -23385,7 +23400,7 @@ eingefügt
 
 ter
 
-75
+76
 
 410.100
 
@@ -23914,7 +23929,7 @@ quater
 
 .
 
-76
+77
 
 410.100
 
@@ -24361,11 +24376,51 @@ eingefügt
 
 KB 28.09.2024
 
-bis
+22.10.2025
+
+10.08.2026
+
+§ 63a Abs. 4
+
+eingefügt
+
+KB 25.10.2025
+
+22.10.2025
+
+10.08.2026
+
+§ 63a Abs. 5
+
+eingefügt
+
+KB 25.10.2025
+
+22.10.2025
+
+10.08.2026
+
+§ 69 Abs. 4
+
+aufgehoben
+
+KB 25.10.2025
+
+22.10.2025
+
+10.08.2026
+
+§ 140b
+
+eingefügt
+
+KB 25.10.2025
 
 bis
 
-77
+bis
+
+78
 
 410.100
 
@@ -24862,7 +24917,7 @@ geändert
 
 -
 
-78
+79
 
 410.100
 
@@ -25377,7 +25432,7 @@ aufgehoben
 
 -
 
-79
+80
 
 410.100
 
@@ -25892,7 +25947,7 @@ aufgehoben
 
 -
 
-80
+81
 
 410.100
 
@@ -26407,7 +26462,7 @@ geändert
 
 -
 
-81
+82
 
 410.100
 
@@ -26922,7 +26977,7 @@ aufgehoben
 
 -
 
-82
+83
 
 410.100
 
@@ -27437,7 +27492,7 @@ geändert
 
 -
 
-83
+84
 
 410.100
 
@@ -27952,7 +28007,7 @@ aufgehoben
 
 -
 
-84
+85
 
 410.100
 
@@ -28467,7 +28522,7 @@ aufgehoben
 
 -
 
-85
+86
 
 410.100
 
@@ -28982,7 +29037,7 @@ eingefügt
 
 -
 
-86
+87
 
 410.100
 
@@ -29497,7 +29552,7 @@ aufgehoben
 
 -
 
-87
+88
 
 410.100
 
@@ -30022,7 +30077,7 @@ aufgehoben
 
 -
 
-88
+89
 
 410.100
 
@@ -30537,521 +30592,6 @@ eingefügt
 
 -
 
-89
-
-410.100
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 57b
-
-19.05.2010
-
-13.08.2014
-
-eingefügt
-
--
-
-§ 57b
-
-19.05.2010
-
-13.08.2014
-
-eingefügt
-
--
-
-§ 57b
-
-19.05.2010
-
-13.08.2014
-
-eingefügt
-
--
-
-§ 57b
-
-19.05.2010
-
-13.08.2014
-
-eingefügt
-
--
-
-§ 57b
-
-19.05.2010
-
-13.08.2014
-
-eingefügt
-
--
-
-§ 57c
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 57c
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 57c
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 57c
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 57c
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 57d
-
-19.05.2010
-
-17.08.2015
-
-eingefügt
-
--
-
-§ 57d
-
-19.05.2010
-
-17.08.2015
-
-eingefügt
-
--
-
-§ 57d
-
-19.05.2010
-
-17.08.2015
-
-eingefügt
-
--
-
-§ 57d
-
-19.05.2010
-
-17.08.2015
-
-eingefügt
-
--
-
-§ 57d
-
-19.05.2010
-
-17.08.2015
-
-eingefügt
-
--
-
-§ 58
-
-19.05.2010
-
-08.08.2010
-
-Titel geändert
-
--
-
-§ 58
-
-19.05.2010
-
-08.08.2010
-
-Titel geändert
-
--
-
-§ 58
-
-19.05.2010
-
-08.08.2010
-
-Titel geändert
-
--
-
-§ 58
-
-19.05.2010
-
-08.08.2010
-
-Titel geändert
-
--
-
-§ 58
-
-19.05.2010
-
-08.08.2010
-
-Titel geändert
-
--
-
-§ 58 Abs. 1
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 58 Abs. 1
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 58 Abs. 1
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 58 Abs. 1
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 58 Abs. 1
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 58 Abs. 2
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 58 Abs. 2
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 58 Abs. 2
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 58 Abs. 2
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 58 Abs. 2
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 58 Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 58 Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 58 Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 58 Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 58 Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 58 Abs. 4
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 58 Abs. 4
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 58 Abs. 4
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 58 Abs. 4
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 58 Abs. 4
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 58 Abs. 5
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 58 Abs. 5
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 58 Abs. 5
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 58 Abs. 5
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 58 Abs. 5
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 59
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 59
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 59
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 59
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 59
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
 90
 
 410.100
@@ -31067,407 +30607,57 @@ Inkrafttreten
 
 Fundstelle
 
-§ 60
+§ 57b
 
 19.05.2010
 
-08.08.2010
+13.08.2014
 
-aufgehoben
+eingefügt
 
 -
 
-§ 60
+§ 57b
 
 19.05.2010
 
-08.08.2010
+13.08.2014
 
-aufgehoben
+eingefügt
 
 -
 
-§ 60
+§ 57b
 
 19.05.2010
 
-08.08.2010
+13.08.2014
 
-aufgehoben
+eingefügt
 
 -
 
-§ 60
+§ 57b
 
 19.05.2010
 
-08.08.2010
+13.08.2014
 
-aufgehoben
+eingefügt
 
 -
 
-§ 60
+§ 57b
 
 19.05.2010
 
-08.08.2010
+13.08.2014
 
-aufgehoben
-
--
-
-§ 61 Abs. 1
-
-12.09.2012
-
-01.01.2013
-
-geändert
+eingefügt
 
 -
 
-§ 61 Abs. 1
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 61 Abs. 1
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 61 Abs. 1
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 61 Abs. 1
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 61 Abs. 2
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 61 Abs. 2
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 61 Abs. 2
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 61 Abs. 2
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 61 Abs. 2
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 61 Abs. 3
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 61 Abs. 3
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 61 Abs. 3
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 61 Abs. 3
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 61 Abs. 3
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 62 Abs. 1
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 1
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 1
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 1
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 1
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 62 Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 62 Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 62 Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 62 Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 62 Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 4
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 4
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 4
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 4
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 62 Abs. 4
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 63a
+§ 57c
 
 19.05.2010
 
@@ -31477,7 +30667,7 @@ eingefügt
 
 -
 
-§ 63a
+§ 57c
 
 19.05.2010
 
@@ -31487,7 +30677,7 @@ eingefügt
 
 -
 
-§ 63a
+§ 57c
 
 19.05.2010
 
@@ -31497,7 +30687,7 @@ eingefügt
 
 -
 
-§ 63a
+§ 57c
 
 19.05.2010
 
@@ -31507,7 +30697,7 @@ eingefügt
 
 -
 
-§ 63a
+§ 57c
 
 19.05.2010
 
@@ -31517,51 +30707,401 @@ eingefügt
 
 -
 
-§ 63b
+§ 57d
 
 19.05.2010
 
-01.01.2011
+17.08.2015
+
+eingefügt
+
+-
+
+§ 57d
+
+19.05.2010
+
+17.08.2015
+
+eingefügt
+
+-
+
+§ 57d
+
+19.05.2010
+
+17.08.2015
+
+eingefügt
+
+-
+
+§ 57d
+
+19.05.2010
+
+17.08.2015
+
+eingefügt
+
+-
+
+§ 57d
+
+19.05.2010
+
+17.08.2015
+
+eingefügt
+
+-
+
+§ 58
+
+19.05.2010
+
+08.08.2010
+
+Titel geändert
+
+-
+
+§ 58
+
+19.05.2010
+
+08.08.2010
+
+Titel geändert
+
+-
+
+§ 58
+
+19.05.2010
+
+08.08.2010
+
+Titel geändert
+
+-
+
+§ 58
+
+19.05.2010
+
+08.08.2010
+
+Titel geändert
+
+-
+
+§ 58
+
+19.05.2010
+
+08.08.2010
+
+Titel geändert
+
+-
+
+§ 58 Abs. 1
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 58 Abs. 1
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 58 Abs. 1
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 58 Abs. 1
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 58 Abs. 1
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 58 Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 58 Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 58 Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 58 Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 58 Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 58 Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 58 Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 58 Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 58 Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 58 Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 58 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 58 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 58 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 58 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 58 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 58 Abs. 5
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 58 Abs. 5
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 58 Abs. 5
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 58 Abs. 5
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 58 Abs. 5
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 59
+
+22.10.2014
+
+18.08.2014
 
 totalrevidiert
 
 -
 
-§ 63b
+§ 59
 
-19.05.2010
+22.10.2014
 
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 63b
-
-19.05.2010
-
-01.01.2011
+18.08.2014
 
 totalrevidiert
 
 -
 
-§ 63b
+§ 59
 
-19.05.2010
+22.10.2014
 
-01.01.2011
+18.08.2014
 
 totalrevidiert
 
 -
 
-§ 63b
+§ 59
 
-19.05.2010
+22.10.2014
 
-01.01.2011
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 59
+
+22.10.2014
+
+18.08.2014
 
 totalrevidiert
 
@@ -31581,6 +31121,541 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+§ 60
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 60
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 60
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 60
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 60
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 61 Abs. 1
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 61 Abs. 1
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 61 Abs. 1
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 61 Abs. 1
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 61 Abs. 1
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 61 Abs. 2
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 61 Abs. 2
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 61 Abs. 2
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 61 Abs. 2
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 61 Abs. 2
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 61 Abs. 3
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 61 Abs. 3
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 61 Abs. 3
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 61 Abs. 3
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 61 Abs. 3
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 62 Abs. 1
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 1
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 1
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 1
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 1
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 62 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 62 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 62 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 62 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 62 Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 4
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 4
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 4
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 4
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 62 Abs. 4
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 63a
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 63a
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 63a
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 63a
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 63a
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 63a Abs. 4
+
+22.10.2025
+
+10.08.2026
+
+eingefügt
+
+KB 25.10.2025
+
+§ 63a Abs. 5
+
+22.10.2025
+
+10.08.2026
+
+eingefügt
+
+KB 25.10.2025
+
+§ 63b
+
+19.05.2010
+
+01.01.2011
+
+totalrevidiert
+
+-
+
+§ 63b
+
+19.05.2010
+
+01.01.2011
+
+totalrevidiert
+
+-
+
+§ 63b
+
+19.05.2010
+
+01.01.2011
+
+totalrevidiert
+
+-
+
+92
+
+410.100
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 63b
+
+19.05.2010
+
+01.01.2011
+
+totalrevidiert
+
+-
+
+§ 63b
+
+19.05.2010
+
+01.01.2011
+
+totalrevidiert
+
+-
 
 bis
 
@@ -32064,6 +32139,27 @@ geändert
 
 -
 
+bis
+
+bis
+
+bis
+
+93
+
+410.100
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 66 Abs. 2
 
 19.05.2010
@@ -32084,13 +32180,487 @@ geändert
 
 -
 
-bis
+§ 66 Abs. 3
 
-bis
+19.05.2010
 
-bis
+01.01.2011
 
-92
+geändert
+
+-
+
+§ 66 Abs. 3
+
+19.05.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 66 Abs. 3
+
+19.05.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 66 Abs. 3
+
+19.05.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 66 Abs. 4
+
+19.05.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 66 Abs. 4
+
+19.05.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 66 Abs. 4
+
+19.05.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 66 Abs. 4
+
+19.05.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 66 Abs. 4
+
+19.05.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 66 Abs. 5
+
+26.06.2013
+
+11.08.2013
+
+geändert
+
+-
+
+§ 66 Abs. 5
+
+26.06.2013
+
+11.08.2013
+
+geändert
+
+-
+
+§ 66 Abs. 5
+
+26.06.2013
+
+11.08.2013
+
+geändert
+
+-
+
+§ 66 Abs. 5
+
+26.06.2013
+
+11.08.2013
+
+geändert
+
+-
+
+§ 66 Abs. 5
+
+26.06.2013
+
+11.08.2013
+
+geändert
+
+-
+
+§ 66 Abs. 6
+
+19.05.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 66 Abs. 6
+
+19.05.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 66 Abs. 6
+
+19.05.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 66 Abs. 6
+
+19.05.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 66 Abs. 6
+
+19.05.2010
+
+01.01.2011
+
+geändert
+
+-
+
+§ 67
+
+23.04.1987
+
+07.06.1987
+
+totalrevidiert
+
+-
+
+§ 67
+
+23.04.1987
+
+07.06.1987
+
+totalrevidiert
+
+-
+
+§ 67
+
+23.04.1987
+
+07.06.1987
+
+totalrevidiert
+
+-
+
+§ 67
+
+23.04.1987
+
+07.06.1987
+
+totalrevidiert
+
+-
+
+§ 67
+
+23.04.1987
+
+07.06.1987
+
+totalrevidiert
+
+-
+
+§ 67a
+
+06.06.2007
+
+01.08.2009
+
+Titel geändert
+
+-
+
+§ 67a
+
+06.06.2007
+
+01.08.2009
+
+Titel geändert
+
+-
+
+§ 67a
+
+06.06.2007
+
+01.08.2009
+
+Titel geändert
+
+-
+
+§ 67a
+
+06.06.2007
+
+01.08.2009
+
+Titel geändert
+
+-
+
+§ 67a
+
+06.06.2007
+
+01.08.2009
+
+Titel geändert
+
+-
+
+§ 67a
+
+19.05.2010
+
+15.08.2016
+
+totalrevidiert
+
+-
+
+§ 67a
+
+19.05.2010
+
+15.08.2016
+
+totalrevidiert
+
+-
+
+§ 67a
+
+19.05.2010
+
+15.08.2016
+
+totalrevidiert
+
+-
+
+§ 67a
+
+19.05.2010
+
+15.08.2016
+
+totalrevidiert
+
+-
+
+§ 67a
+
+19.05.2010
+
+15.08.2016
+
+totalrevidiert
+
+-
+
+§ 67b
+
+22.10.2014
+
+17.08.2015
+
+eingefügt
+
+-
+
+§ 67b
+
+22.10.2014
+
+17.08.2015
+
+eingefügt
+
+-
+
+§ 67b
+
+22.10.2014
+
+17.08.2015
+
+eingefügt
+
+-
+
+§ 67b
+
+22.10.2014
+
+17.08.2015
+
+eingefügt
+
+-
+
+§ 67b
+
+22.10.2014
+
+17.08.2015
+
+eingefügt
+
+-
+
+§ 68
+
+19.05.2010
+
+04.12.2011
+
+Titel geändert
+
+-
+
+§ 68
+
+19.05.2010
+
+04.12.2011
+
+Titel geändert
+
+-
+
+§ 68
+
+19.05.2010
+
+04.12.2011
+
+Titel geändert
+
+-
+
+§ 68
+
+19.05.2010
+
+04.12.2011
+
+Titel geändert
+
+-
+
+§ 68
+
+19.05.2010
+
+04.12.2011
+
+Titel geändert
+
+-
+
+§ 68 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 68 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 68 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 68 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+94
 
 410.100
 
@@ -32105,486 +32675,6 @@ Inkrafttreten
 
 Fundstelle
 
-§ 66 Abs. 3
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 66 Abs. 3
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 66 Abs. 3
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 66 Abs. 3
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 66 Abs. 4
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 66 Abs. 4
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 66 Abs. 4
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 66 Abs. 4
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 66 Abs. 4
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 66 Abs. 5
-
-26.06.2013
-
-11.08.2013
-
-geändert
-
--
-
-§ 66 Abs. 5
-
-26.06.2013
-
-11.08.2013
-
-geändert
-
--
-
-§ 66 Abs. 5
-
-26.06.2013
-
-11.08.2013
-
-geändert
-
--
-
-§ 66 Abs. 5
-
-26.06.2013
-
-11.08.2013
-
-geändert
-
--
-
-§ 66 Abs. 5
-
-26.06.2013
-
-11.08.2013
-
-geändert
-
--
-
-§ 66 Abs. 6
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 66 Abs. 6
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 66 Abs. 6
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 66 Abs. 6
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 66 Abs. 6
-
-19.05.2010
-
-01.01.2011
-
-geändert
-
--
-
-§ 67
-
-23.04.1987
-
-07.06.1987
-
-totalrevidiert
-
--
-
-§ 67
-
-23.04.1987
-
-07.06.1987
-
-totalrevidiert
-
--
-
-§ 67
-
-23.04.1987
-
-07.06.1987
-
-totalrevidiert
-
--
-
-§ 67
-
-23.04.1987
-
-07.06.1987
-
-totalrevidiert
-
--
-
-§ 67
-
-23.04.1987
-
-07.06.1987
-
-totalrevidiert
-
--
-
-§ 67a
-
-06.06.2007
-
-01.08.2009
-
-Titel geändert
-
--
-
-§ 67a
-
-06.06.2007
-
-01.08.2009
-
-Titel geändert
-
--
-
-§ 67a
-
-06.06.2007
-
-01.08.2009
-
-Titel geändert
-
--
-
-§ 67a
-
-06.06.2007
-
-01.08.2009
-
-Titel geändert
-
--
-
-§ 67a
-
-06.06.2007
-
-01.08.2009
-
-Titel geändert
-
--
-
-§ 67a
-
-19.05.2010
-
-15.08.2016
-
-totalrevidiert
-
--
-
-§ 67a
-
-19.05.2010
-
-15.08.2016
-
-totalrevidiert
-
--
-
-§ 67a
-
-19.05.2010
-
-15.08.2016
-
-totalrevidiert
-
--
-
-§ 67a
-
-19.05.2010
-
-15.08.2016
-
-totalrevidiert
-
--
-
-§ 67a
-
-19.05.2010
-
-15.08.2016
-
-totalrevidiert
-
--
-
-§ 67b
-
-22.10.2014
-
-17.08.2015
-
-eingefügt
-
--
-
-§ 67b
-
-22.10.2014
-
-17.08.2015
-
-eingefügt
-
--
-
-§ 67b
-
-22.10.2014
-
-17.08.2015
-
-eingefügt
-
--
-
-§ 67b
-
-22.10.2014
-
-17.08.2015
-
-eingefügt
-
--
-
-§ 67b
-
-22.10.2014
-
-17.08.2015
-
-eingefügt
-
--
-
-§ 68
-
-19.05.2010
-
-04.12.2011
-
-Titel geändert
-
--
-
-§ 68
-
-19.05.2010
-
-04.12.2011
-
-Titel geändert
-
--
-
-§ 68
-
-19.05.2010
-
-04.12.2011
-
-Titel geändert
-
--
-
-§ 68
-
-19.05.2010
-
-04.12.2011
-
-Titel geändert
-
--
-
-§ 68
-
-19.05.2010
-
-04.12.2011
-
-Titel geändert
-
--
-
-§ 68 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 68 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 68 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 68 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
 § 68 Abs. 1
 
 22.10.2014
@@ -32604,21 +32694,6 @@ geändert
 geändert
 
 -
-
-93
-
-410.100
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 68 Abs. 2
 
@@ -32859,6 +32934,16 @@ eingefügt
 eingefügt
 
 -
+
+§ 69 Abs. 4
+
+22.10.2025
+
+10.08.2026
+
+aufgehoben
+
+KB 25.10.2025
 
 § 70
 
@@ -33090,37 +33175,7 @@ aufgehoben
 
 KB 09.03.2024
 
-§ 74
-
-19.05.2010
-
-08.08.2010
-
-Titel geändert
-
--
-
-§ 74
-
-19.05.2010
-
-08.08.2010
-
-Titel geändert
-
--
-
-§ 74
-
-19.05.2010
-
-08.08.2010
-
-Titel geändert
-
--
-
-94
+95
 
 410.100
 
@@ -33134,6 +33189,36 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+§ 74
+
+19.05.2010
+
+08.08.2010
+
+Titel geändert
+
+-
+
+§ 74
+
+19.05.2010
+
+08.08.2010
+
+Titel geändert
+
+-
+
+§ 74
+
+19.05.2010
+
+08.08.2010
+
+Titel geändert
+
+-
 
 § 74
 
@@ -33605,6 +33690,21 @@ eingefügt
 
 -
 
+96
+
+410.100
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 75 Abs. 5
 
 19.05.2010
@@ -33634,21 +33734,6 @@ KB 09.03.2024
 geändert
 
 -
-
-95
-
-410.100
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 76 Abs. 1
 
@@ -34120,37 +34205,7 @@ geändert
 
 -
 
-§ 79 Abs. 4
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 79 Abs. 4
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 79 Abs. 5
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-96
+97
 
 410.100
 
@@ -34165,6 +34220,36 @@ Inkrafttreten
 
 Fundstelle
 
+§ 79 Abs. 4
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 79 Abs. 4
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 79 Abs. 5
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
 § 79 Abs. 5
 
 19.05.2010
@@ -34634,6 +34719,21 @@ totalrevidiert
 totalrevidiert
 
 -
+
+98
+
+410.100
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 79b
 
@@ -34665,21 +34765,6 @@ geändert
 
 KB 09.03.2024
 
-97
-
-410.100
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 79b Abs. 1, lit. b)
 
 11.03.2009
@@ -35150,551 +35235,6 @@ geändert
 
 -
 
-§ 80 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 80 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 80 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-98
-
-410.100
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 80 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 80 Abs. 2
-
-20.02.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 80 Abs. 2
-
-20.02.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 80 Abs. 2
-
-20.02.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 80 Abs. 2
-
-20.02.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 80 Abs. 2
-
-20.02.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 80 Abs. 3
-
-20.02.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 80 Abs. 3
-
-20.02.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 80 Abs. 3
-
-20.02.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 80 Abs. 3
-
-20.02.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 80 Abs. 3
-
-20.02.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 80 Abs. 4
-
-20.02.2008
-
-10.08.2009
-
-aufgehoben
-
--
-
-§ 80 Abs. 4
-
-20.02.2008
-
-10.08.2009
-
-aufgehoben
-
--
-
-§ 80 Abs. 4
-
-20.02.2008
-
-10.08.2009
-
-aufgehoben
-
--
-
-§ 80 Abs. 4
-
-20.02.2008
-
-10.08.2009
-
-aufgehoben
-
--
-
-§ 80 Abs. 4
-
-20.02.2008
-
-10.08.2009
-
-aufgehoben
-
--
-
-§ 81
-
-20.02.2008
-
-11.08.2008
-
-totalrevidiert
-
--
-
-§ 81
-
-20.02.2008
-
-11.08.2008
-
-totalrevidiert
-
--
-
-§ 81
-
-20.02.2008
-
-11.08.2008
-
-totalrevidiert
-
--
-
-§ 81
-
-20.02.2008
-
-11.08.2008
-
-totalrevidiert
-
--
-
-§ 81
-
-20.02.2008
-
-11.08.2008
-
-totalrevidiert
-
--
-
-§ 82
-
-20.02.2008
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 82
-
-20.02.2008
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 82
-
-20.02.2008
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 82
-
-20.02.2008
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 82
-
-20.02.2008
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 83 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 83 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 83 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 83 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 83 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 83 Abs. 1, lit. a)
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 83 Abs. 1, lit. a)
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 83 Abs. 1, lit. a)
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 83 Abs. 1, lit. a)
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 83 Abs. 1, lit. a)
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 83 Abs. 1, lit. b)
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 83 Abs. 1, lit. b)
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 83 Abs. 1, lit. b)
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 83 Abs. 1, lit. b)
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 83 Abs. 1, lit. b)
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 84 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 84 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 84 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 84 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 84 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 84 Abs. 1, lit. a)
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 84 Abs. 1, lit. a)
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 84 Abs. 1, lit. a)
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 84 Abs. 1, lit. a)
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
 99
 
 410.100
@@ -35710,6 +35250,496 @@ Inkrafttreten
 
 Fundstelle
 
+§ 80 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 80 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 80 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 80 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 80 Abs. 2
+
+20.02.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 80 Abs. 2
+
+20.02.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 80 Abs. 2
+
+20.02.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 80 Abs. 2
+
+20.02.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 80 Abs. 2
+
+20.02.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 80 Abs. 3
+
+20.02.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 80 Abs. 3
+
+20.02.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 80 Abs. 3
+
+20.02.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 80 Abs. 3
+
+20.02.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 80 Abs. 3
+
+20.02.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 80 Abs. 4
+
+20.02.2008
+
+10.08.2009
+
+aufgehoben
+
+-
+
+§ 80 Abs. 4
+
+20.02.2008
+
+10.08.2009
+
+aufgehoben
+
+-
+
+§ 80 Abs. 4
+
+20.02.2008
+
+10.08.2009
+
+aufgehoben
+
+-
+
+§ 80 Abs. 4
+
+20.02.2008
+
+10.08.2009
+
+aufgehoben
+
+-
+
+§ 80 Abs. 4
+
+20.02.2008
+
+10.08.2009
+
+aufgehoben
+
+-
+
+§ 81
+
+20.02.2008
+
+11.08.2008
+
+totalrevidiert
+
+-
+
+§ 81
+
+20.02.2008
+
+11.08.2008
+
+totalrevidiert
+
+-
+
+§ 81
+
+20.02.2008
+
+11.08.2008
+
+totalrevidiert
+
+-
+
+§ 81
+
+20.02.2008
+
+11.08.2008
+
+totalrevidiert
+
+-
+
+§ 81
+
+20.02.2008
+
+11.08.2008
+
+totalrevidiert
+
+-
+
+§ 82
+
+20.02.2008
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 82
+
+20.02.2008
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 82
+
+20.02.2008
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 82
+
+20.02.2008
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 82
+
+20.02.2008
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 83 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 83 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 83 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 83 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 83 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 83 Abs. 1, lit. a)
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 83 Abs. 1, lit. a)
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 83 Abs. 1, lit. a)
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 83 Abs. 1, lit. a)
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 83 Abs. 1, lit. a)
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 83 Abs. 1, lit. b)
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 83 Abs. 1, lit. b)
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 83 Abs. 1, lit. b)
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 83 Abs. 1, lit. b)
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 83 Abs. 1, lit. b)
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 84 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 84 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 84 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 84 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 84 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
 § 84 Abs. 1, lit. a)
 
 14.01.2009
@@ -35717,496 +35747,6 @@ Fundstelle
 10.08.2009
 
 geändert
-
--
-
-§ 85 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 2
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 2
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 2
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 2
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 2
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 3
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 3
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 3
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 3
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 3
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 85 Abs. 4
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 85 Abs. 4
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 85 Abs. 4
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 85 Abs. 4
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 85 Abs. 4
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 85 Abs. 5
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 85 Abs. 5
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 85 Abs. 5
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 85 Abs. 5
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 85 Abs. 5
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 86
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 86
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 86
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 86
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 86
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 86
-
-14.01.2009
-
-10.08.2009
-
-Titel geändert
-
--
-
-§ 86
-
-14.01.2009
-
-10.08.2009
-
-Titel geändert
-
--
-
-§ 86
-
-14.01.2009
-
-10.08.2009
-
-Titel geändert
-
--
-
-§ 86
-
-14.01.2009
-
-10.08.2009
-
-Titel geändert
-
--
-
-§ 86
-
-14.01.2009
-
-10.08.2009
-
-Titel geändert
-
--
-
-§ 86 Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 86 Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 86 Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 86 Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 86 Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 86 Abs. 2, lit. 1.
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-§ 86 Abs. 2, lit. 1.
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-§ 86 Abs. 2, lit. 1.
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-§ 86 Abs. 2, lit. 1.
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-§ 86 Abs. 2, lit. 1.
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-§ 86 Abs. 2, lit. 2.
-
-01.06.2008
-
-11.08.2008
-
-eingefügt
-
--
-
-§ 86 Abs. 2, lit. 2.
-
-01.06.2008
-
-11.08.2008
-
-eingefügt
-
--
-
-§ 86 Abs. 2, lit. 2.
-
-01.06.2008
-
-11.08.2008
-
-eingefügt
-
--
-
-§ 86 Abs. 2, lit. 2.
-
-01.06.2008
-
-11.08.2008
-
-eingefügt
 
 -
 
@@ -36225,6 +35765,551 @@ Inkrafttreten
 
 Fundstelle
 
+§ 84 Abs. 1, lit. a)
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 84 Abs. 1, lit. a)
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 84 Abs. 1, lit. a)
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 84 Abs. 1, lit. a)
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 2
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 2
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 2
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 2
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 2
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 3
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 3
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 3
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 3
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 3
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 85 Abs. 4
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 85 Abs. 4
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 85 Abs. 4
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 85 Abs. 4
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 85 Abs. 4
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 85 Abs. 5
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 85 Abs. 5
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 85 Abs. 5
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 85 Abs. 5
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 85 Abs. 5
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 86
+
+17.11.1999
+
+01.07.2000
+
+totalrevidiert
+
+-
+
+§ 86
+
+17.11.1999
+
+01.07.2000
+
+totalrevidiert
+
+-
+
+§ 86
+
+17.11.1999
+
+01.07.2000
+
+totalrevidiert
+
+-
+
+§ 86
+
+17.11.1999
+
+01.07.2000
+
+totalrevidiert
+
+-
+
+§ 86
+
+17.11.1999
+
+01.07.2000
+
+totalrevidiert
+
+-
+
+§ 86
+
+14.01.2009
+
+10.08.2009
+
+Titel geändert
+
+-
+
+§ 86
+
+14.01.2009
+
+10.08.2009
+
+Titel geändert
+
+-
+
+§ 86
+
+14.01.2009
+
+10.08.2009
+
+Titel geändert
+
+-
+
+§ 86
+
+14.01.2009
+
+10.08.2009
+
+Titel geändert
+
+-
+
+§ 86
+
+14.01.2009
+
+10.08.2009
+
+Titel geändert
+
+-
+
+§ 86 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 86 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 86 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 86 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 86 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 86 Abs. 2, lit. 1.
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
+
+-
+
+§ 86 Abs. 2, lit. 1.
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
+
+-
+
+§ 86 Abs. 2, lit. 1.
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
+
+-
+
+§ 86 Abs. 2, lit. 1.
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
+
+-
+
+§ 86 Abs. 2, lit. 1.
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
+
+-
+
+§ 86 Abs. 2, lit. 2.
+
+01.06.2008
+
+11.08.2008
+
+eingefügt
+
+-
+
+101
+
+410.100
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 86 Abs. 2, lit. 2.
+
+01.06.2008
+
+11.08.2008
+
+eingefügt
+
+-
+
+§ 86 Abs. 2, lit. 2.
+
+01.06.2008
+
+11.08.2008
+
+eingefügt
+
+-
+
+§ 86 Abs. 2, lit. 2.
+
+01.06.2008
+
+11.08.2008
+
+eingefügt
+
+-
+
 § 86 Abs. 2, lit. 2.
 
 01.06.2008
@@ -36690,551 +36775,6 @@ geändert
 14.01.2009
 
 10.08.2009
-
-geändert
-
--
-
-§ 86 Abs. 2, lit. 13.
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 86 Abs. 2, lit. 13.
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 86 Abs. 2, lit. 13.
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-101
-
-410.100
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 86 Abs. 2, lit. 13.
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 87
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87a
-
-20.02.2008
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 87a
-
-20.02.2008
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 87a
-
-20.02.2008
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 87a
-
-20.02.2008
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 87a
-
-20.02.2008
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 87a Abs. 2
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87a Abs. 2
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87a Abs. 2
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87a Abs. 2
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87a Abs. 2
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87a Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87a Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87a Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87a Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87a Abs. 3
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 87b
-
-22.10.2014
-
-18.08.2014
-
-Titel geändert
-
--
-
-§ 87b
-
-22.10.2014
-
-18.08.2014
-
-Titel geändert
-
--
-
-§ 87b
-
-22.10.2014
-
-18.08.2014
-
-Titel geändert
-
--
-
-§ 87b
-
-22.10.2014
-
-18.08.2014
-
-Titel geändert
-
--
-
-§ 87b
-
-22.10.2014
-
-18.08.2014
-
-Titel geändert
-
--
-
-§ 87b Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 87b Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 87b Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 87b Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 87b Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 87c
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
-
--
-
-§ 87c
-
-26.06.2013
-
-12.08.2013
-
-Titel geändert
-
--
-
-§ 87c
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
-
--
-
-§ 87c
-
-26.06.2013
-
-12.08.2013
-
-Titel geändert
-
--
-
-§ 87c
-
-26.06.2013
-
-12.08.2013
-
-Titel geändert
-
--
-
-§ 87c
-
-26.06.2013
-
-12.08.2013
-
-Titel geändert
-
--
-
-§ 87c
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
-
--
-
-§ 87c
-
-26.06.2013
-
-12.08.2013
-
-Titel geändert
-
--
-
-§ 87c
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
-
--
-
-§ 87c
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
-
--
-
-§ 87c Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 87c Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 87c Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 87c Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 87c Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 87c Abs. 2
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 87c Abs. 2
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 87c Abs. 2
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 87c Abs. 2
-
-26.06.2013
-
-12.08.2013
 
 geändert
 
@@ -37255,6 +36795,551 @@ Inkrafttreten
 
 Fundstelle
 
+§ 86 Abs. 2, lit. 13.
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 86 Abs. 2, lit. 13.
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 86 Abs. 2, lit. 13.
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 86 Abs. 2, lit. 13.
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 87
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87a
+
+20.02.2008
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 87a
+
+20.02.2008
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 87a
+
+20.02.2008
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 87a
+
+20.02.2008
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 87a
+
+20.02.2008
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 87a Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87a Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87a Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87a Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87a Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87a Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87a Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87a Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87a Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87a Abs. 3
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 87b
+
+22.10.2014
+
+18.08.2014
+
+Titel geändert
+
+-
+
+§ 87b
+
+22.10.2014
+
+18.08.2014
+
+Titel geändert
+
+-
+
+§ 87b
+
+22.10.2014
+
+18.08.2014
+
+Titel geändert
+
+-
+
+§ 87b
+
+22.10.2014
+
+18.08.2014
+
+Titel geändert
+
+-
+
+§ 87b
+
+22.10.2014
+
+18.08.2014
+
+Titel geändert
+
+-
+
+§ 87b Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 87b Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 87b Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 87b Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 87b Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 87c
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 87c
+
+26.06.2013
+
+12.08.2013
+
+Titel geändert
+
+-
+
+§ 87c
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 87c
+
+26.06.2013
+
+12.08.2013
+
+Titel geändert
+
+-
+
+§ 87c
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 87c
+
+26.06.2013
+
+12.08.2013
+
+Titel geändert
+
+-
+
+§ 87c
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 87c
+
+26.06.2013
+
+12.08.2013
+
+Titel geändert
+
+-
+
+§ 87c
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 87c
+
+26.06.2013
+
+12.08.2013
+
+Titel geändert
+
+-
+
+§ 87c Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 87c Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 87c Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 87c Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 87c Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 87c Abs. 2
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+103
+
+410.100
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 87c Abs. 2
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 87c Abs. 2
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 87c Abs. 2
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
 § 87c Abs. 2
 
 26.06.2013
@@ -37615,16 +37700,6 @@ geändert
 
 -
 
-§ 88bis
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
 § 88
 
 bis
@@ -37671,7 +37746,7 @@ eingefügt
 
 § 88
 
-ter
+bis
 
 26.06.2013
 
@@ -37725,558 +37800,23 @@ eingefügt
 
 -
 
-§ 88a
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 88a
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 88a
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 88a
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-103
-
-410.100
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 88a
-
-19.05.2010
-
-08.08.2010
-
-eingefügt
-
--
-
-§ 88a Abs. 2
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 88a Abs. 2
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 88a Abs. 2
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 88a Abs. 2
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 88a Abs. 2
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 89
-
-20.02.2008
-
-15.08.2011
-
-eingefügt
-
--
-
-§ 89
-
-20.02.2008
-
-15.08.2011
-
-eingefügt
-
--
-
-§ 89
-
-20.02.2008
-
-15.08.2011
-
-eingefügt
-
--
-
-§ 89
-
-20.02.2008
-
-15.08.2011
-
-eingefügt
-
--
-
-§ 89
-
-20.02.2008
-
-15.08.2011
-
-eingefügt
-
--
-
-§ 90
-
-23.09.2007
-
-01.08.2009
-
-eingefügt
-
--
-
-§ 90
-
-23.09.2007
-
-01.08.2009
-
-eingefügt
-
--
-
-§ 90
-
-23.09.2007
-
-01.08.2009
-
-eingefügt
-
--
-
-§ 90
-
-23.09.2007
-
-01.08.2009
-
-eingefügt
-
--
-
-§ 90
-
-23.09.2007
-
-01.08.2009
-
-eingefügt
-
--
-
-§ 91 Abs. 1
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 1
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 1
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 1
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 1
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. a)
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. a)
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. a)
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. a)
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. a)
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. b)
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. b)
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. b)
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. b)
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. b)
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. c)
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. c)
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. c)
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. c)
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 2, lit. c)
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 3
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 3
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 3
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 3
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 3
-
-11.03.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 91 Abs. 4
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91 Abs. 4
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91 Abs. 4
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91 Abs. 4
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91 Abs. 4
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91 Abs. 5
+§ 88ter
 
 26.06.2013
 
 12.08.2013
 
-geändert
+eingefügt
 
 -
 
-§ 91 Abs. 5
+§ 88a
 
-26.06.2013
+19.05.2010
 
-12.08.2013
+08.08.2010
 
-geändert
-
--
-
-§ 91 Abs. 5
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 91 Abs. 5
-
-26.06.2013
-
-12.08.2013
-
-geändert
+eingefügt
 
 -
 
@@ -38294,6 +37834,551 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+§ 88a
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 88a
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 88a
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 88a
+
+19.05.2010
+
+08.08.2010
+
+eingefügt
+
+-
+
+§ 88a Abs. 2
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 88a Abs. 2
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 88a Abs. 2
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 88a Abs. 2
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 88a Abs. 2
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 89
+
+20.02.2008
+
+15.08.2011
+
+eingefügt
+
+-
+
+§ 89
+
+20.02.2008
+
+15.08.2011
+
+eingefügt
+
+-
+
+§ 89
+
+20.02.2008
+
+15.08.2011
+
+eingefügt
+
+-
+
+§ 89
+
+20.02.2008
+
+15.08.2011
+
+eingefügt
+
+-
+
+§ 89
+
+20.02.2008
+
+15.08.2011
+
+eingefügt
+
+-
+
+§ 90
+
+23.09.2007
+
+01.08.2009
+
+eingefügt
+
+-
+
+§ 90
+
+23.09.2007
+
+01.08.2009
+
+eingefügt
+
+-
+
+§ 90
+
+23.09.2007
+
+01.08.2009
+
+eingefügt
+
+-
+
+§ 90
+
+23.09.2007
+
+01.08.2009
+
+eingefügt
+
+-
+
+§ 90
+
+23.09.2007
+
+01.08.2009
+
+eingefügt
+
+-
+
+§ 91 Abs. 1
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 1
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 1
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 1
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 1
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. a)
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. a)
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. a)
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. a)
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. a)
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. b)
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. b)
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. b)
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. b)
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. b)
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. c)
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. c)
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. c)
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. c)
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 2, lit. c)
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 3
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 3
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 3
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 3
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 3
+
+11.03.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 91 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 91 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 91 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 91 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 91 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 91 Abs. 5
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+105
+
+410.100
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 91 Abs. 5
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 91 Abs. 5
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 91 Abs. 5
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
 
 § 91 Abs. 5
 
@@ -38765,557 +38850,6 @@ geändert
 
 -
 
-§ 91a Abs. 5
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91a Abs. 5
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91a Abs. 5
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-105
-
-410.100
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 91a Abs. 5
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91a Abs. 5
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 91b
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 91b
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 91b
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 91b
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 91b
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-Titel IV.
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-Titel IV.
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-Titel IV.
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-Titel IV.
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-Titel IV.
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 92
-
-17.11.1999
-
-01.07.2000
-
-eingefügt
-
--
-
-§ 92
-
-17.11.1999
-
-01.07.2000
-
-eingefügt
-
--
-
-§ 92
-
-17.11.1999
-
-01.07.2000
-
-eingefügt
-
--
-
-§ 92
-
-17.11.1999
-
-01.07.2000
-
-eingefügt
-
--
-
-§ 92
-
-17.11.1999
-
-01.07.2000
-
-eingefügt
-
--
-
-§ 92 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 92 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 92 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 92 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 92 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-Titel 2.
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-Titel 2.
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-Titel 2.
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-Titel 2.
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-Titel 2.
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 93
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 93
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 93
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 93
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 93
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 93 Abs. 2
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 93 Abs. 2
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 93 Abs. 2
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 93 Abs. 2
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 93 Abs. 2
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-bis
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-§ 93 Abs. 2bis
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-§ 93 Abs. 2
-
-bis
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-§ 93 Abs. 2bis
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-§ 93 Abs. 2
-
-§ 93 Abs. 2
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-§ 93 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 93 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 93 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 93 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 93 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 93 Abs. 4
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 93 Abs. 4
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 93 Abs. 4
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-bis
-
 106
 
 410.100
@@ -39331,27 +38865,7 @@ Inkrafttreten
 
 Fundstelle
 
-§ 93 Abs. 4
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 93 Abs. 4
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 94 Abs. 1
+§ 91a Abs. 5
 
 22.10.2014
 
@@ -39361,7 +38875,7 @@ geändert
 
 -
 
-§ 94 Abs. 1
+§ 91a Abs. 5
 
 22.10.2014
 
@@ -39371,7 +38885,7 @@ geändert
 
 -
 
-§ 94 Abs. 1
+§ 91a Abs. 5
 
 22.10.2014
 
@@ -39381,7 +38895,7 @@ geändert
 
 -
 
-§ 94 Abs. 1
+§ 91a Abs. 5
 
 22.10.2014
 
@@ -39391,7 +38905,7 @@ geändert
 
 -
 
-§ 94 Abs. 1
+§ 91a Abs. 5
 
 22.10.2014
 
@@ -39401,107 +38915,57 @@ geändert
 
 -
 
-§ 94 Abs. 2
+§ 91b
 
-26.06.2013
+22.10.2014
 
-12.08.2013
+18.08.2014
 
-geändert
-
--
-
-§ 94 Abs. 2
-
-26.06.2013
-
-12.08.2013
-
-geändert
+eingefügt
 
 -
 
-§ 94 Abs. 2
+§ 91b
 
-26.06.2013
+22.10.2014
 
-12.08.2013
+18.08.2014
 
-geändert
-
--
-
-§ 94 Abs. 2
-
-26.06.2013
-
-12.08.2013
-
-geändert
+eingefügt
 
 -
 
-§ 94 Abs. 2
+§ 91b
 
-26.06.2013
+22.10.2014
 
-12.08.2013
+18.08.2014
 
-geändert
-
--
-
-§ 94 Abs. 3
-
-14.01.2009
-
-10.08.2009
-
-aufgehoben
+eingefügt
 
 -
 
-§ 94 Abs. 3
+§ 91b
 
-14.01.2009
+22.10.2014
 
-10.08.2009
+18.08.2014
 
-aufgehoben
-
--
-
-§ 94 Abs. 3
-
-14.01.2009
-
-10.08.2009
-
-aufgehoben
+eingefügt
 
 -
 
-§ 94 Abs. 3
+§ 91b
 
-14.01.2009
+22.10.2014
 
-10.08.2009
+18.08.2014
 
-aufgehoben
-
--
-
-§ 94 Abs. 3
-
-14.01.2009
-
-10.08.2009
-
-aufgehoben
+eingefügt
 
 -
 
-§ 94 Abs. 4
+Titel IV.
 
 22.10.2014
 
@@ -39511,7 +38975,7 @@ geändert
 
 -
 
-§ 94 Abs. 4
+Titel IV.
 
 22.10.2014
 
@@ -39521,7 +38985,7 @@ geändert
 
 -
 
-§ 94 Abs. 4
+Titel IV.
 
 22.10.2014
 
@@ -39531,7 +38995,7 @@ geändert
 
 -
 
-§ 94 Abs. 4
+Titel IV.
 
 22.10.2014
 
@@ -39541,7 +39005,7 @@ geändert
 
 -
 
-§ 94 Abs. 4
+Titel IV.
 
 22.10.2014
 
@@ -39551,207 +39015,257 @@ geändert
 
 -
 
-§ 95
+§ 92
 
-22.10.2014
+17.11.1999
 
-12.08.2019
+01.07.2000
 
-totalrevidiert
-
--
-
-§ 95
-
-22.10.2014
-
-12.08.2019
-
-totalrevidiert
+eingefügt
 
 -
 
-§ 95
+§ 92
 
-22.10.2014
+17.11.1999
 
-12.08.2019
+01.07.2000
 
-totalrevidiert
-
--
-
-§ 95
-
-22.10.2014
-
-12.08.2019
-
-totalrevidiert
+eingefügt
 
 -
 
-§ 95
+§ 92
 
-22.10.2014
+17.11.1999
 
-12.08.2019
+01.07.2000
 
-totalrevidiert
+eingefügt
 
 -
 
-Titel 3.
+§ 92
+
+17.11.1999
+
+01.07.2000
+
+eingefügt
+
+-
+
+§ 92
+
+17.11.1999
+
+01.07.2000
+
+eingefügt
+
+-
+
+§ 92 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 92 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 92 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 92 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 92 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+Titel 2.
 
 26.06.2013
 
 12.08.2013
 
-aufgehoben
+geändert
 
 -
 
-Titel 3.
+Titel 2.
 
 26.06.2013
 
 12.08.2013
 
-aufgehoben
+geändert
 
 -
 
-Titel 3.
+Titel 2.
 
 26.06.2013
 
 12.08.2013
 
-aufgehoben
+geändert
 
 -
 
-Titel 3.
+Titel 2.
 
 26.06.2013
 
 12.08.2013
 
-aufgehoben
+geändert
 
 -
 
-Titel 3.
+Titel 2.
 
 26.06.2013
 
 12.08.2013
 
-aufgehoben
+geändert
 
 -
 
-§ 96
+§ 93
 
-22.10.2014
+17.11.1999
 
-12.08.2019
+01.07.2000
 
 totalrevidiert
 
 -
 
-§ 96
+§ 93
 
-22.10.2014
+17.11.1999
 
-12.08.2019
-
-totalrevidiert
-
--
-
-§ 96
-
-22.10.2014
-
-12.08.2019
+01.07.2000
 
 totalrevidiert
 
 -
 
-§ 96
+§ 93
 
-22.10.2014
+17.11.1999
 
-12.08.2019
-
-totalrevidiert
-
--
-
-§ 96
-
-22.10.2014
-
-12.08.2019
+01.07.2000
 
 totalrevidiert
 
 -
 
-§ 97
+§ 93
 
-22.10.2014
+17.11.1999
 
-12.08.2019
+01.07.2000
 
-aufgehoben
-
--
-
-§ 97
-
-22.10.2014
-
-12.08.2019
-
-aufgehoben
+totalrevidiert
 
 -
 
-§ 97
+§ 93
 
-22.10.2014
+17.11.1999
 
-12.08.2019
+01.07.2000
 
-aufgehoben
-
--
-
-§ 97
-
-22.10.2014
-
-12.08.2019
-
-aufgehoben
+totalrevidiert
 
 -
 
-§ 97
+§ 93 Abs. 2
 
-22.10.2014
+26.06.2013
 
-12.08.2019
+12.08.2013
 
-aufgehoben
+geändert
 
 -
 
-Titel 3a.
+§ 93 Abs. 2
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 93 Abs. 2
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 93 Abs. 2
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 93 Abs. 2
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 93 Abs. 2bis
 
 26.06.2013
 
@@ -39761,47 +39275,7 @@ eingefügt
 
 -
 
-Titel 3a.
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-Titel 3a.
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-Titel 3a.
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-Titel 3a.
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
-
-§ 97
+§ 93 Abs. 2
 
 bis
 
@@ -39813,7 +39287,7 @@ eingefügt
 
 -
 
-§ 97bis
+§ 93 Abs. 2bis
 
 26.06.2013
 
@@ -39823,17 +39297,77 @@ eingefügt
 
 -
 
-§ 97
-
-26.06.2013
-
-12.08.2013
-
-eingefügt
-
--
+§ 93 Abs. 2
 
 bis
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
+
+-
+
+§ 93 Abs. 2bis
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
+
+-
+
+§ 93 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 93 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 93 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 93 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 93 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
 
 107
 
@@ -39850,6 +39384,521 @@ Inkrafttreten
 
 Fundstelle
 
+§ 93 Abs. 4
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 93 Abs. 4
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 93 Abs. 4
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 93 Abs. 4
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 93 Abs. 4
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 94 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 94 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 94 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 94 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 94 Abs. 1
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 94 Abs. 2
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 94 Abs. 2
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 94 Abs. 2
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 94 Abs. 2
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 94 Abs. 2
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 94 Abs. 3
+
+14.01.2009
+
+10.08.2009
+
+aufgehoben
+
+-
+
+§ 94 Abs. 3
+
+14.01.2009
+
+10.08.2009
+
+aufgehoben
+
+-
+
+§ 94 Abs. 3
+
+14.01.2009
+
+10.08.2009
+
+aufgehoben
+
+-
+
+§ 94 Abs. 3
+
+14.01.2009
+
+10.08.2009
+
+aufgehoben
+
+-
+
+§ 94 Abs. 3
+
+14.01.2009
+
+10.08.2009
+
+aufgehoben
+
+-
+
+§ 94 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 94 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 94 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 94 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 94 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 95
+
+22.10.2014
+
+12.08.2019
+
+totalrevidiert
+
+-
+
+§ 95
+
+22.10.2014
+
+12.08.2019
+
+totalrevidiert
+
+-
+
+§ 95
+
+22.10.2014
+
+12.08.2019
+
+totalrevidiert
+
+-
+
+§ 95
+
+22.10.2014
+
+12.08.2019
+
+totalrevidiert
+
+-
+
+§ 95
+
+22.10.2014
+
+12.08.2019
+
+totalrevidiert
+
+-
+
+Titel 3.
+
+26.06.2013
+
+12.08.2013
+
+aufgehoben
+
+-
+
+Titel 3.
+
+26.06.2013
+
+12.08.2013
+
+aufgehoben
+
+-
+
+Titel 3.
+
+26.06.2013
+
+12.08.2013
+
+aufgehoben
+
+-
+
+Titel 3.
+
+26.06.2013
+
+12.08.2013
+
+aufgehoben
+
+-
+
+Titel 3.
+
+26.06.2013
+
+12.08.2013
+
+aufgehoben
+
+-
+
+§ 96
+
+22.10.2014
+
+12.08.2019
+
+totalrevidiert
+
+-
+
+§ 96
+
+22.10.2014
+
+12.08.2019
+
+totalrevidiert
+
+-
+
+§ 96
+
+22.10.2014
+
+12.08.2019
+
+totalrevidiert
+
+-
+
+§ 96
+
+22.10.2014
+
+12.08.2019
+
+totalrevidiert
+
+-
+
+§ 96
+
+22.10.2014
+
+12.08.2019
+
+totalrevidiert
+
+-
+
+§ 97
+
+22.10.2014
+
+12.08.2019
+
+aufgehoben
+
+-
+
+§ 97
+
+22.10.2014
+
+12.08.2019
+
+aufgehoben
+
+-
+
+§ 97
+
+22.10.2014
+
+12.08.2019
+
+aufgehoben
+
+-
+
+§ 97
+
+22.10.2014
+
+12.08.2019
+
+aufgehoben
+
+-
+
+§ 97
+
+22.10.2014
+
+12.08.2019
+
+aufgehoben
+
+-
+
+Titel 3a.
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
+
+-
+
+Titel 3a.
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
+
+-
+
+Titel 3a.
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
+
+-
+
+Titel 3a.
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
+
+-
+
+Titel 3a.
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
+
+-
+
+108
+
+410.100
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 97
 
 bis
@@ -39872,13 +39921,35 @@ eingefügt
 
 -
 
-§ 97 Abs. 2
+§ 97
 
-22.10.2014
+bis
 
-18.08.2014
+26.06.2013
 
-geändert
+12.08.2013
+
+eingefügt
+
+-
+
+§ 97bis
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
+
+-
+
+§ 97
+
+26.06.2013
+
+12.08.2013
+
+eingefügt
 
 -
 
@@ -39922,7 +39993,7 @@ geändert
 
 -
 
-§ 97bis Abs. 3
+§ 97bis Abs. 2
 
 22.10.2014
 
@@ -39972,7 +40043,7 @@ geändert
 
 -
 
-§ 97 Abs. 4
+§ 97 Abs. 3
 
 22.10.2014
 
@@ -40022,6 +40093,16 @@ geändert
 
 -
 
+§ 97bis Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
 Titel 4.
 
 22.10.2014
@@ -40322,36 +40403,6 @@ totalrevidiert
 
 -
 
-§ 98
-
-22.10.2014
-
-18.08.2014
-
-Titel geändert
-
--
-
-§ 98
-
-22.10.2014
-
-18.08.2014
-
-Titel geändert
-
--
-
-§ 98
-
-22.10.2014
-
-18.08.2014
-
-Titel geändert
-
--
-
 bis
 
 bis
@@ -40367,521 +40418,6 @@ bis
 bis
 
 bis
-
-108
-
-410.100
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 98
-
-22.10.2014
-
-18.08.2014
-
-Titel geändert
-
--
-
-§ 98
-
-22.10.2014
-
-18.08.2014
-
-Titel geändert
-
--
-
-Titel 7.
-
-26.06.2013
-
-12.08.2013
-
-aufgehoben
-
--
-
-Titel 7.
-
-26.06.2013
-
-12.08.2013
-
-aufgehoben
-
--
-
-Titel 7.
-
-26.06.2013
-
-12.08.2013
-
-aufgehoben
-
--
-
-Titel 7.
-
-26.06.2013
-
-12.08.2013
-
-aufgehoben
-
--
-
-Titel 7.
-
-26.06.2013
-
-12.08.2013
-
-aufgehoben
-
--
-
-§ 99
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 99
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 99
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 99
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 99
-
-17.11.1999
-
-01.07.2000
-
-totalrevidiert
-
--
-
-§ 99
-
-26.06.2013
-
-12.08.2013
-
-Titel geändert
-
--
-
-§ 99
-
-26.06.2013
-
-12.08.2013
-
-Titel geändert
-
--
-
-§ 99
-
-26.06.2013
-
-12.08.2013
-
-Titel geändert
-
--
-
-§ 99
-
-26.06.2013
-
-12.08.2013
-
-Titel geändert
-
--
-
-§ 99
-
-26.06.2013
-
-12.08.2013
-
-Titel geändert
-
--
-
-§ 100
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 100
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 100
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 100
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 100
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 101
-
-19.05.2010
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 101
-
-19.05.2010
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 101
-
-19.05.2010
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 101
-
-19.05.2010
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 101
-
-19.05.2010
-
-15.08.2011
-
-totalrevidiert
-
--
-
-§ 101 Abs. 1
-
-19.05.2010
-
-15.08.2011
-
-geändert
-
--
-
-§ 101 Abs. 1
-
-19.05.2010
-
-15.08.2011
-
-geändert
-
--
-
-§ 101 Abs. 1
-
-19.05.2010
-
-15.08.2011
-
-geändert
-
--
-
-§ 101 Abs. 1
-
-19.05.2010
-
-15.08.2011
-
-geändert
-
--
-
-§ 101 Abs. 1
-
-19.05.2010
-
-15.08.2011
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 2.1.
-
-19.05.2010
-
-12.08.2013
-
-aufgehoben
-
--
-
-§ 101 Abs. 1, lit. 2.1.
-
-19.05.2010
-
-12.08.2013
-
-aufgehoben
-
--
-
-§ 101 Abs. 1, lit. 2.1.
-
-19.05.2010
-
-12.08.2013
-
-aufgehoben
-
--
-
-§ 101 Abs. 1, lit. 2.1.
-
-19.05.2010
-
-12.08.2013
-
-aufgehoben
-
--
-
-§ 101 Abs. 1, lit. 2.1.
-
-19.05.2010
-
-12.08.2013
-
-aufgehoben
-
--
-
-§ 101 Abs. 1, lit. 4.
-
-19.05.2010
-
-17.08.2015
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 4.
-
-19.05.2010
-
-17.08.2015
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 4.
-
-19.05.2010
-
-17.08.2015
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 4.
-
-19.05.2010
-
-17.08.2015
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 4.
-
-19.05.2010
-
-17.08.2015
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 4.1.
-
-26.06.2013
-
-01.08.2013
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 4.1.
-
-26.06.2013
-
-01.08.2013
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 4.1.
-
-26.06.2013
-
-01.08.2013
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 4.1.
-
-26.06.2013
-
-01.08.2013
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 4.1.
-
-26.06.2013
-
-01.08.2013
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 7.1.
-
-26.06.2013
-
-01.08.2013
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 7.1.
-
-26.06.2013
-
-01.08.2013
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 7.1.
-
-26.06.2013
-
-01.08.2013
-
-geändert
-
--
 
 109
 
@@ -40898,177 +40434,457 @@ Inkrafttreten
 
 Fundstelle
 
-§ 101 Abs. 1, lit. 7.1.
-
-26.06.2013
-
-01.08.2013
-
-geändert
-
--
-
-§ 101 Abs. 1, lit. 7.1.
-
-26.06.2013
-
-01.08.2013
-
-geändert
-
--
-
-§ 101 Abs. 2
-
-19.05.2010
-
-15.08.2011
-
-eingefügt
-
--
-
-§ 101 Abs. 2
-
-19.05.2010
-
-15.08.2011
-
-eingefügt
-
--
-
-§ 101 Abs. 2
-
-19.05.2010
-
-15.08.2011
-
-eingefügt
-
--
-
-§ 101 Abs. 2
-
-19.05.2010
-
-15.08.2011
-
-eingefügt
-
--
-
-§ 101 Abs. 2
-
-19.05.2010
-
-15.08.2011
-
-eingefügt
-
--
-
-§ 101 Abs. 3
-
-19.05.2010
-
-15.08.2011
-
-geändert
-
--
-
-§ 101 Abs. 3
-
-19.05.2010
-
-15.08.2011
-
-geändert
-
--
-
-§ 101 Abs. 3
-
-19.05.2010
-
-15.08.2011
-
-geändert
-
--
-
-§ 101 Abs. 3
-
-19.05.2010
-
-15.08.2011
-
-geändert
-
--
-
-§ 101 Abs. 3
-
-19.05.2010
-
-15.08.2011
-
-geändert
-
--
-
-§ 101 Abs. 4
+§ 98
 
 22.10.2014
 
 18.08.2014
 
-geändert
+Titel geändert
 
 -
 
-§ 101 Abs. 4
+§ 98
 
 22.10.2014
 
 18.08.2014
 
-geändert
+Titel geändert
 
 -
 
-§ 101 Abs. 4
+§ 98
 
 22.10.2014
 
 18.08.2014
 
-geändert
+Titel geändert
 
 -
 
-§ 101 Abs. 4
+§ 98
 
 22.10.2014
 
 18.08.2014
 
-geändert
+Titel geändert
 
 -
 
-§ 101 Abs. 4
+§ 98
 
 22.10.2014
 
 18.08.2014
 
+Titel geändert
+
+-
+
+Titel 7.
+
+26.06.2013
+
+12.08.2013
+
+aufgehoben
+
+-
+
+Titel 7.
+
+26.06.2013
+
+12.08.2013
+
+aufgehoben
+
+-
+
+Titel 7.
+
+26.06.2013
+
+12.08.2013
+
+aufgehoben
+
+-
+
+Titel 7.
+
+26.06.2013
+
+12.08.2013
+
+aufgehoben
+
+-
+
+Titel 7.
+
+26.06.2013
+
+12.08.2013
+
+aufgehoben
+
+-
+
+§ 99
+
+17.11.1999
+
+01.07.2000
+
+totalrevidiert
+
+-
+
+§ 99
+
+17.11.1999
+
+01.07.2000
+
+totalrevidiert
+
+-
+
+§ 99
+
+17.11.1999
+
+01.07.2000
+
+totalrevidiert
+
+-
+
+§ 99
+
+17.11.1999
+
+01.07.2000
+
+totalrevidiert
+
+-
+
+§ 99
+
+17.11.1999
+
+01.07.2000
+
+totalrevidiert
+
+-
+
+§ 99
+
+26.06.2013
+
+12.08.2013
+
+Titel geändert
+
+-
+
+§ 99
+
+26.06.2013
+
+12.08.2013
+
+Titel geändert
+
+-
+
+§ 99
+
+26.06.2013
+
+12.08.2013
+
+Titel geändert
+
+-
+
+§ 99
+
+26.06.2013
+
+12.08.2013
+
+Titel geändert
+
+-
+
+§ 99
+
+26.06.2013
+
+12.08.2013
+
+Titel geändert
+
+-
+
+§ 100
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 100
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 100
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 100
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 100
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 101
+
+19.05.2010
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 101
+
+19.05.2010
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 101
+
+19.05.2010
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 101
+
+19.05.2010
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 101
+
+19.05.2010
+
+15.08.2011
+
+totalrevidiert
+
+-
+
+§ 101 Abs. 1
+
+19.05.2010
+
+15.08.2011
+
 geändert
 
 -
 
-§ 101 Abs. 5
+§ 101 Abs. 1
+
+19.05.2010
+
+15.08.2011
+
+geändert
+
+-
+
+§ 101 Abs. 1
+
+19.05.2010
+
+15.08.2011
+
+geändert
+
+-
+
+§ 101 Abs. 1
+
+19.05.2010
+
+15.08.2011
+
+geändert
+
+-
+
+§ 101 Abs. 1
+
+19.05.2010
+
+15.08.2011
+
+geändert
+
+-
+
+§ 101 Abs. 1, lit. 2.1.
+
+19.05.2010
+
+12.08.2013
+
+aufgehoben
+
+-
+
+§ 101 Abs. 1, lit. 2.1.
+
+19.05.2010
+
+12.08.2013
+
+aufgehoben
+
+-
+
+§ 101 Abs. 1, lit. 2.1.
+
+19.05.2010
+
+12.08.2013
+
+aufgehoben
+
+-
+
+§ 101 Abs. 1, lit. 2.1.
+
+19.05.2010
+
+12.08.2013
+
+aufgehoben
+
+-
+
+§ 101 Abs. 1, lit. 2.1.
+
+19.05.2010
+
+12.08.2013
+
+aufgehoben
+
+-
+
+§ 101 Abs. 1, lit. 4.
+
+19.05.2010
+
+17.08.2015
+
+geändert
+
+-
+
+§ 101 Abs. 1, lit. 4.
+
+19.05.2010
+
+17.08.2015
+
+geändert
+
+-
+
+§ 101 Abs. 1, lit. 4.
+
+19.05.2010
+
+17.08.2015
+
+geändert
+
+-
+
+§ 101 Abs. 1, lit. 4.
+
+19.05.2010
+
+17.08.2015
+
+geändert
+
+-
+
+§ 101 Abs. 1, lit. 4.
+
+19.05.2010
+
+17.08.2015
+
+geändert
+
+-
+
+§ 101 Abs. 1, lit. 4.1.
 
 26.06.2013
 
@@ -41078,7 +40894,7 @@ geändert
 
 -
 
-§ 101 Abs. 5
+§ 101 Abs. 1, lit. 4.1.
 
 26.06.2013
 
@@ -41088,7 +40904,7 @@ geändert
 
 -
 
-§ 101 Abs. 5
+§ 101 Abs. 1, lit. 4.1.
 
 26.06.2013
 
@@ -41098,7 +40914,7 @@ geändert
 
 -
 
-§ 101 Abs. 5
+§ 101 Abs. 1, lit. 4.1.
 
 26.06.2013
 
@@ -41108,293 +40924,13 @@ geändert
 
 -
 
-§ 101 Abs. 5
+§ 101 Abs. 1, lit. 4.1.
 
 26.06.2013
 
 01.08.2013
 
 geändert
-
--
-
-§ 101 Abs. 5
-
-13.04.2016
-
-01.01.2016
-
-geändert
-
--
-
-§ 101 Abs. 5
-
-13.04.2016
-
-01.01.2016
-
-geändert
-
--
-
-§ 101 Abs. 5
-
-13.04.2016
-
-01.01.2016
-
-geändert
-
--
-
-§ 101 Abs. 5
-
-13.04.2016
-
-01.01.2016
-
-geändert
-
--
-
-§ 101 Abs. 5
-
-13.04.2016
-
-01.01.2016
-
-geändert
-
--
-
-§ 101 Abs. 6
-
-13.04.2016
-
-01.01.2016
-
-geändert
-
--
-
-§ 101 Abs. 6
-
-13.04.2016
-
-01.01.2016
-
-geändert
-
--
-
-§ 101 Abs. 6
-
-13.04.2016
-
-01.01.2016
-
-geändert
-
--
-
-§ 101 Abs. 6
-
-13.04.2016
-
-01.01.2016
-
-geändert
-
--
-
-§ 101 Abs. 6
-
-13.04.2016
-
-01.01.2016
-
-geändert
-
--
-
-§ 103
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 103
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 103
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 103
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 103
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 104
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 104
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 104
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 104
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 104
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 105
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 105
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 105
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 105
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 105
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 106
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 106
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 106
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
 
 -
 
@@ -41413,501 +40949,501 @@ Inkrafttreten
 
 Fundstelle
 
-§ 106
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 106
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 107
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 107
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 107
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 107
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 107
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 108
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 108
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 108
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 108
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 108
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 109
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 109
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 109
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 109
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 109
-
-17.11.1999
-
-01.07.2000
-
-aufgehoben
-
--
-
-§ 110
-
-01.06.2008
-
-11.08.2008
-
-aufgehoben
-
--
-
-§ 110
-
-01.06.2008
-
-11.08.2008
-
-aufgehoben
-
--
-
-§ 110
-
-01.06.2008
-
-11.08.2008
-
-aufgehoben
-
--
-
-§ 110
-
-01.06.2008
-
-11.08.2008
-
-aufgehoben
-
--
-
-§ 110
-
-01.06.2008
-
-11.08.2008
-
-aufgehoben
-
--
-
-§ 111
-
-17.11.1999
-
-01.07.2000
-
-Titel geändert
-
--
-
-§ 111
-
-17.11.1999
-
-01.07.2000
-
-Titel geändert
-
--
-
-§ 111
-
-17.11.1999
-
-01.07.2000
-
-Titel geändert
-
--
-
-§ 111
-
-17.11.1999
-
-01.07.2000
-
-Titel geändert
-
--
-
-§ 111
-
-17.11.1999
-
-01.07.2000
-
-Titel geändert
-
--
-
-§ 111 Abs. 1
+§ 101 Abs. 1, lit. 7.1.
 
 26.06.2013
 
-12.08.2013
+01.08.2013
 
 geändert
 
 -
 
-§ 111 Abs. 1
+§ 101 Abs. 1, lit. 7.1.
 
 26.06.2013
 
-12.08.2013
+01.08.2013
 
 geändert
 
 -
 
-§ 111 Abs. 1
+§ 101 Abs. 1, lit. 7.1.
 
 26.06.2013
 
-12.08.2013
+01.08.2013
 
 geändert
 
 -
 
-§ 111 Abs. 1
+§ 101 Abs. 1, lit. 7.1.
 
 26.06.2013
 
-12.08.2013
+01.08.2013
 
 geändert
 
 -
 
-§ 111 Abs. 1
+§ 101 Abs. 1, lit. 7.1.
 
 26.06.2013
 
-12.08.2013
+01.08.2013
 
 geändert
 
 -
 
-§ 111 Abs. 2
-
-11.12.2013
-
-26.01.2014
-
-geändert
-
--
-
-§ 111 Abs. 2
-
-11.12.2013
-
-26.01.2014
-
-geändert
-
--
-
-§ 111 Abs. 2
-
-11.12.2013
-
-26.01.2014
-
-geändert
-
--
-
-§ 111 Abs. 2
-
-11.12.2013
-
-26.01.2014
-
-geändert
-
--
-
-§ 111 Abs. 2
-
-11.12.2013
-
-26.01.2014
-
-geändert
-
--
-
-§ 112
-
-17.11.1999
-
-01.07.2000
-
-Titel geändert
-
--
-
-§ 112
-
-17.11.1999
-
-01.07.2000
-
-Titel geändert
-
--
-
-§ 112
-
-17.11.1999
-
-01.07.2000
-
-Titel geändert
-
--
-
-§ 112
-
-17.11.1999
-
-01.07.2000
-
-Titel geändert
-
--
-
-§ 112
-
-17.11.1999
-
-01.07.2000
-
-Titel geändert
-
--
-
-§ 112 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 112 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 112 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 112 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 112 Abs. 1
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 112 Abs. 2
+§ 101 Abs. 2
 
 19.05.2010
 
-08.08.2010
+15.08.2011
+
+eingefügt
+
+-
+
+§ 101 Abs. 2
+
+19.05.2010
+
+15.08.2011
+
+eingefügt
+
+-
+
+§ 101 Abs. 2
+
+19.05.2010
+
+15.08.2011
+
+eingefügt
+
+-
+
+§ 101 Abs. 2
+
+19.05.2010
+
+15.08.2011
+
+eingefügt
+
+-
+
+§ 101 Abs. 2
+
+19.05.2010
+
+15.08.2011
+
+eingefügt
+
+-
+
+§ 101 Abs. 3
+
+19.05.2010
+
+15.08.2011
+
+geändert
+
+-
+
+§ 101 Abs. 3
+
+19.05.2010
+
+15.08.2011
+
+geändert
+
+-
+
+§ 101 Abs. 3
+
+19.05.2010
+
+15.08.2011
+
+geändert
+
+-
+
+§ 101 Abs. 3
+
+19.05.2010
+
+15.08.2011
+
+geändert
+
+-
+
+§ 101 Abs. 3
+
+19.05.2010
+
+15.08.2011
+
+geändert
+
+-
+
+§ 101 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 101 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 101 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 101 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 101 Abs. 4
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 101 Abs. 5
+
+26.06.2013
+
+01.08.2013
+
+geändert
+
+-
+
+§ 101 Abs. 5
+
+26.06.2013
+
+01.08.2013
+
+geändert
+
+-
+
+§ 101 Abs. 5
+
+26.06.2013
+
+01.08.2013
+
+geändert
+
+-
+
+§ 101 Abs. 5
+
+26.06.2013
+
+01.08.2013
+
+geändert
+
+-
+
+§ 101 Abs. 5
+
+26.06.2013
+
+01.08.2013
+
+geändert
+
+-
+
+§ 101 Abs. 5
+
+13.04.2016
+
+01.01.2016
+
+geändert
+
+-
+
+§ 101 Abs. 5
+
+13.04.2016
+
+01.01.2016
+
+geändert
+
+-
+
+§ 101 Abs. 5
+
+13.04.2016
+
+01.01.2016
+
+geändert
+
+-
+
+§ 101 Abs. 5
+
+13.04.2016
+
+01.01.2016
+
+geändert
+
+-
+
+§ 101 Abs. 5
+
+13.04.2016
+
+01.01.2016
+
+geändert
+
+-
+
+§ 101 Abs. 6
+
+13.04.2016
+
+01.01.2016
+
+geändert
+
+-
+
+§ 101 Abs. 6
+
+13.04.2016
+
+01.01.2016
+
+geändert
+
+-
+
+§ 101 Abs. 6
+
+13.04.2016
+
+01.01.2016
+
+geändert
+
+-
+
+§ 101 Abs. 6
+
+13.04.2016
+
+01.01.2016
+
+geändert
+
+-
+
+§ 101 Abs. 6
+
+13.04.2016
+
+01.01.2016
+
+geändert
+
+-
+
+§ 103
+
+17.11.1999
+
+01.07.2000
 
 aufgehoben
 
 -
 
-§ 112 Abs. 2
+§ 103
 
-19.05.2010
+17.11.1999
 
-08.08.2010
+01.07.2000
 
 aufgehoben
 
 -
 
-§ 112 Abs. 2
+§ 103
 
-19.05.2010
+17.11.1999
 
-08.08.2010
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 103
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 103
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 104
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 104
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 104
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 104
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 104
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 105
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 105
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 105
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 105
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 105
+
+17.11.1999
+
+01.07.2000
 
 aufgehoben
 
@@ -41928,327 +41464,307 @@ Inkrafttreten
 
 Fundstelle
 
-§ 112 Abs. 2
+§ 106
 
-19.05.2010
+17.11.1999
 
-08.08.2010
-
-aufgehoben
-
--
-
-§ 112 Abs. 2
-
-19.05.2010
-
-08.08.2010
+01.07.2000
 
 aufgehoben
 
 -
 
-Titel V.
+§ 106
 
-26.06.2013
+17.11.1999
 
-12.08.2013
-
-geändert
-
--
-
-Titel V.
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-Titel V.
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-Titel V.
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-Titel V.
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 113
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 113
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 113
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 113
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 113
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 114
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 114
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 114
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 114
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 114
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 115
-
-22.10.2014
-
-18.08.2014
+01.07.2000
 
 aufgehoben
 
 -
 
-§ 115
+§ 106
 
-22.10.2014
+17.11.1999
 
-18.08.2014
-
-aufgehoben
-
--
-
-§ 115
-
-22.10.2014
-
-18.08.2014
+01.07.2000
 
 aufgehoben
 
 -
 
-§ 115
+§ 106
 
-22.10.2014
+17.11.1999
 
-18.08.2014
-
-aufgehoben
-
--
-
-§ 115
-
-22.10.2014
-
-18.08.2014
+01.07.2000
 
 aufgehoben
 
 -
 
-§ 116
+§ 106
 
-22.10.2014
+17.11.1999
 
-18.08.2014
-
-aufgehoben
-
--
-
-§ 116
-
-22.10.2014
-
-18.08.2014
+01.07.2000
 
 aufgehoben
 
 -
 
-§ 116
+§ 107
 
-22.10.2014
+17.11.1999
 
-18.08.2014
-
-aufgehoben
-
--
-
-§ 116
-
-22.10.2014
-
-18.08.2014
+01.07.2000
 
 aufgehoben
 
 -
 
-§ 116
+§ 107
 
-22.10.2014
+17.11.1999
 
-18.08.2014
+01.07.2000
 
 aufgehoben
 
 -
 
-§ 117
+§ 107
 
-14.01.2009
+17.11.1999
 
-10.08.2009
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 107
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 107
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 108
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 108
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 108
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 108
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 108
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 109
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 109
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 109
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 109
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 109
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 110
+
+01.06.2008
+
+11.08.2008
+
+aufgehoben
+
+-
+
+§ 110
+
+01.06.2008
+
+11.08.2008
+
+aufgehoben
+
+-
+
+§ 110
+
+01.06.2008
+
+11.08.2008
+
+aufgehoben
+
+-
+
+§ 110
+
+01.06.2008
+
+11.08.2008
+
+aufgehoben
+
+-
+
+§ 110
+
+01.06.2008
+
+11.08.2008
+
+aufgehoben
+
+-
+
+§ 111
+
+17.11.1999
+
+01.07.2000
 
 Titel geändert
 
 -
 
-§ 117
+§ 111
 
-14.01.2009
+17.11.1999
 
-10.08.2009
-
-Titel geändert
-
--
-
-§ 117
-
-14.01.2009
-
-10.08.2009
+01.07.2000
 
 Titel geändert
 
 -
 
-§ 117
+§ 111
 
-14.01.2009
+17.11.1999
 
-10.08.2009
-
-Titel geändert
-
--
-
-§ 117
-
-14.01.2009
-
-10.08.2009
+01.07.2000
 
 Titel geändert
 
 -
 
-§ 117 Abs. 1
+§ 111
+
+17.11.1999
+
+01.07.2000
+
+Titel geändert
+
+-
+
+§ 111
+
+17.11.1999
+
+01.07.2000
+
+Titel geändert
+
+-
+
+§ 111 Abs. 1
 
 26.06.2013
 
@@ -42258,7 +41774,7 @@ geändert
 
 -
 
-§ 117 Abs. 1
+§ 111 Abs. 1
 
 26.06.2013
 
@@ -42268,7 +41784,7 @@ geändert
 
 -
 
-§ 117 Abs. 1
+§ 111 Abs. 1
 
 26.06.2013
 
@@ -42278,7 +41794,7 @@ geändert
 
 -
 
-§ 117 Abs. 1
+§ 111 Abs. 1
 
 26.06.2013
 
@@ -42288,7 +41804,7 @@ geändert
 
 -
 
-§ 117 Abs. 1
+§ 111 Abs. 1
 
 26.06.2013
 
@@ -42298,7 +41814,107 @@ geändert
 
 -
 
-§ 117 Abs. 2
+§ 111 Abs. 2
+
+11.12.2013
+
+26.01.2014
+
+geändert
+
+-
+
+§ 111 Abs. 2
+
+11.12.2013
+
+26.01.2014
+
+geändert
+
+-
+
+§ 111 Abs. 2
+
+11.12.2013
+
+26.01.2014
+
+geändert
+
+-
+
+§ 111 Abs. 2
+
+11.12.2013
+
+26.01.2014
+
+geändert
+
+-
+
+§ 111 Abs. 2
+
+11.12.2013
+
+26.01.2014
+
+geändert
+
+-
+
+§ 112
+
+17.11.1999
+
+01.07.2000
+
+Titel geändert
+
+-
+
+§ 112
+
+17.11.1999
+
+01.07.2000
+
+Titel geändert
+
+-
+
+§ 112
+
+17.11.1999
+
+01.07.2000
+
+Titel geändert
+
+-
+
+§ 112
+
+17.11.1999
+
+01.07.2000
+
+Titel geändert
+
+-
+
+§ 112
+
+17.11.1999
+
+01.07.2000
+
+Titel geändert
+
+-
+
+§ 112 Abs. 1
 
 22.10.2014
 
@@ -42308,7 +41924,7 @@ geändert
 
 -
 
-§ 117 Abs. 2
+§ 112 Abs. 1
 
 22.10.2014
 
@@ -42318,7 +41934,7 @@ geändert
 
 -
 
-§ 117 Abs. 2
+§ 112 Abs. 1
 
 22.10.2014
 
@@ -42328,7 +41944,7 @@ geändert
 
 -
 
-§ 117 Abs. 2
+§ 112 Abs. 1
 
 22.10.2014
 
@@ -42338,91 +41954,11 @@ geändert
 
 -
 
-§ 117 Abs. 2
+§ 112 Abs. 1
 
 22.10.2014
 
 18.08.2014
-
-geändert
-
--
-
-§ 117 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 117 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 117 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 117 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 117 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-geändert
-
--
-
-§ 117 Abs. 4
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 117 Abs. 4
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 117 Abs. 4
-
-14.01.2009
-
-10.08.2009
 
 geändert
 
@@ -42443,427 +41979,357 @@ Inkrafttreten
 
 Fundstelle
 
-§ 117 Abs. 4
+§ 112 Abs. 2
 
-14.01.2009
+19.05.2010
 
-10.08.2009
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 112 Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 112 Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 112 Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 112 Abs. 2
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+Titel V.
+
+26.06.2013
+
+12.08.2013
 
 geändert
 
 -
 
-§ 117 Abs. 4
+Titel V.
 
-14.01.2009
+26.06.2013
 
-10.08.2009
+12.08.2013
 
 geändert
 
 -
 
-§ 118
+Titel V.
 
-20.02.2008
+26.06.2013
 
-11.08.2008
+12.08.2013
+
+geändert
+
+-
+
+Titel V.
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+Titel V.
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 113
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 113
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 113
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 113
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 113
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 114
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 114
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 114
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 114
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 114
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 115
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 115
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 115
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 115
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 115
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 116
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 116
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 116
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 116
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 116
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 117
+
+14.01.2009
+
+10.08.2009
 
 Titel geändert
 
 -
 
-§ 118
+§ 117
 
-20.02.2008
+14.01.2009
 
-11.08.2008
+10.08.2009
 
 Titel geändert
 
 -
 
-§ 118
+§ 117
 
-20.02.2008
+14.01.2009
 
-11.08.2008
+10.08.2009
 
 Titel geändert
 
 -
 
-§ 118
+§ 117
 
-20.02.2008
+14.01.2009
 
-11.08.2008
+10.08.2009
 
 Titel geändert
 
 -
 
-§ 118
+§ 117
 
-20.02.2008
+14.01.2009
 
-11.08.2008
+10.08.2009
 
 Titel geändert
 
 -
 
-§ 118 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 1
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 1, lit. 1.
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 1, lit. 1.
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 1, lit. 1.
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 1, lit. 1.
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 1, lit. 1.
-
-14.01.2009
-
-10.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 3
-
-06.06.2007
-
-01.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 3
-
-06.06.2007
-
-01.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 3
-
-06.06.2007
-
-01.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 3
-
-06.06.2007
-
-01.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 3
-
-06.06.2007
-
-01.08.2009
-
-geändert
-
--
-
-§ 118 Abs. 4
-
-20.02.2008
-
-11.08.2008
-
-aufgehoben
-
--
-
-§ 118 Abs. 4
-
-20.02.2008
-
-11.08.2008
-
-aufgehoben
-
--
-
-§ 118 Abs. 4
-
-20.02.2008
-
-11.08.2008
-
-aufgehoben
-
--
-
-§ 118 Abs. 4
-
-20.02.2008
-
-11.08.2008
-
-aufgehoben
-
--
-
-§ 118 Abs. 4
-
-20.02.2008
-
-11.08.2008
-
-aufgehoben
-
--
-
-§ 119
-
-19.05.2010
-
-15.08.2011
-
-aufgehoben
-
--
-
-§ 119
-
-19.05.2010
-
-15.08.2011
-
-aufgehoben
-
--
-
-§ 119
-
-19.05.2010
-
-15.08.2011
-
-aufgehoben
-
--
-
-§ 119
-
-19.05.2010
-
-15.08.2011
-
-aufgehoben
-
--
-
-§ 119
-
-19.05.2010
-
-15.08.2011
-
-aufgehoben
-
--
-
-§ 120
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 120
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 120
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 120
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 120
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 121
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 121
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 121
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 121
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 121
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-Titel VI.
+§ 117 Abs. 1
 
 26.06.2013
 
@@ -42873,7 +42339,7 @@ geändert
 
 -
 
-Titel VI.
+§ 117 Abs. 1
 
 26.06.2013
 
@@ -42883,7 +42349,7 @@ geändert
 
 -
 
-Titel VI.
+§ 117 Abs. 1
 
 26.06.2013
 
@@ -42893,7 +42359,7 @@ geändert
 
 -
 
-Titel VI.
+§ 117 Abs. 1
 
 26.06.2013
 
@@ -42903,7 +42369,7 @@ geändert
 
 -
 
-Titel VI.
+§ 117 Abs. 1
 
 26.06.2013
 
@@ -42913,33 +42379,103 @@ geändert
 
 -
 
-§ 122
+§ 117 Abs. 2
 
-26.06.2013
+22.10.2014
 
-12.08.2013
+18.08.2014
 
-totalrevidiert
-
--
-
-§ 122
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
+geändert
 
 -
 
-§ 122
+§ 117 Abs. 2
 
-26.06.2013
+22.10.2014
 
-12.08.2013
+18.08.2014
 
-totalrevidiert
+geändert
+
+-
+
+§ 117 Abs. 2
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 117 Abs. 2
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 117 Abs. 2
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 117 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 117 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 117 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 117 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+geändert
+
+-
+
+§ 117 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+geändert
 
 -
 
@@ -42958,277 +42494,457 @@ Inkrafttreten
 
 Fundstelle
 
-§ 122
+§ 117 Abs. 4
 
-26.06.2013
+14.01.2009
 
-12.08.2013
+10.08.2009
 
-totalrevidiert
-
--
-
-§ 122
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
+geändert
 
 -
 
-§ 123
+§ 117 Abs. 4
 
-26.06.2013
+14.01.2009
 
-12.08.2013
+10.08.2009
 
-totalrevidiert
-
--
-
-§ 123
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
+geändert
 
 -
 
-§ 123
+§ 117 Abs. 4
 
-26.06.2013
+14.01.2009
 
-12.08.2013
+10.08.2009
 
-totalrevidiert
-
--
-
-§ 123
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
+geändert
 
 -
 
-§ 123
+§ 117 Abs. 4
 
-26.06.2013
+14.01.2009
 
-12.08.2013
+10.08.2009
 
-totalrevidiert
-
--
-
-§ 124
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
+geändert
 
 -
 
-§ 124
+§ 117 Abs. 4
 
-26.06.2013
+14.01.2009
 
-12.08.2013
+10.08.2009
 
-totalrevidiert
-
--
-
-§ 124
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
+geändert
 
 -
 
-§ 124
+§ 118
 
-26.06.2013
+20.02.2008
 
-12.08.2013
+11.08.2008
 
-totalrevidiert
-
--
-
-§ 124
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
+Titel geändert
 
 -
 
-§ 125
+§ 118
 
-26.06.2013
+20.02.2008
 
-12.08.2013
+11.08.2008
 
-totalrevidiert
-
--
-
-§ 125
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
+Titel geändert
 
 -
 
-§ 125
+§ 118
 
-26.06.2013
+20.02.2008
 
-12.08.2013
+11.08.2008
 
-totalrevidiert
-
--
-
-§ 125
-
-26.06.2013
-
-12.08.2013
-
-totalrevidiert
+Titel geändert
 
 -
 
-§ 125
+§ 118
 
-26.06.2013
+20.02.2008
 
-12.08.2013
+11.08.2008
 
-totalrevidiert
+Titel geändert
 
 -
 
-§ 126
+§ 118
 
-19.05.2010
+20.02.2008
 
-08.08.2010
+11.08.2008
+
+Titel geändert
+
+-
+
+§ 118 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 1
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 1, lit. 1.
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 1, lit. 1.
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 1, lit. 1.
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 1, lit. 1.
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 1, lit. 1.
+
+14.01.2009
+
+10.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 3
+
+06.06.2007
+
+01.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 3
+
+06.06.2007
+
+01.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 3
+
+06.06.2007
+
+01.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 3
+
+06.06.2007
+
+01.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 3
+
+06.06.2007
+
+01.08.2009
+
+geändert
+
+-
+
+§ 118 Abs. 4
+
+20.02.2008
+
+11.08.2008
 
 aufgehoben
 
 -
 
-§ 126
+§ 118 Abs. 4
 
-19.05.2010
+20.02.2008
 
-08.08.2010
-
-aufgehoben
-
--
-
-§ 126
-
-19.05.2010
-
-08.08.2010
+11.08.2008
 
 aufgehoben
 
 -
 
-§ 126
+§ 118 Abs. 4
 
-19.05.2010
+20.02.2008
 
-08.08.2010
-
-aufgehoben
-
--
-
-§ 126
-
-19.05.2010
-
-08.08.2010
+11.08.2008
 
 aufgehoben
 
 -
 
-§ 127
+§ 118 Abs. 4
 
-26.06.2013
+20.02.2008
 
-12.08.2013
+11.08.2008
+
+aufgehoben
+
+-
+
+§ 118 Abs. 4
+
+20.02.2008
+
+11.08.2008
+
+aufgehoben
+
+-
+
+§ 119
+
+19.05.2010
+
+15.08.2011
+
+aufgehoben
+
+-
+
+§ 119
+
+19.05.2010
+
+15.08.2011
+
+aufgehoben
+
+-
+
+§ 119
+
+19.05.2010
+
+15.08.2011
+
+aufgehoben
+
+-
+
+§ 119
+
+19.05.2010
+
+15.08.2011
+
+aufgehoben
+
+-
+
+§ 119
+
+19.05.2010
+
+15.08.2011
+
+aufgehoben
+
+-
+
+§ 120
+
+22.10.2014
+
+18.08.2014
 
 totalrevidiert
 
 -
 
-§ 127
+§ 120
 
-26.06.2013
+22.10.2014
 
-12.08.2013
-
-totalrevidiert
-
--
-
-§ 127
-
-26.06.2013
-
-12.08.2013
+18.08.2014
 
 totalrevidiert
 
 -
 
-§ 127
+§ 120
 
-26.06.2013
+22.10.2014
 
-12.08.2013
-
-totalrevidiert
-
--
-
-§ 127
-
-26.06.2013
-
-12.08.2013
+18.08.2014
 
 totalrevidiert
 
 -
 
-§ 128 Abs. 1
+§ 120
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 120
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 121
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 121
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 121
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 121
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 121
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+Titel VI.
 
 26.06.2013
 
@@ -43238,7 +42954,7 @@ geändert
 
 -
 
-§ 128 Abs. 1
+Titel VI.
 
 26.06.2013
 
@@ -43248,7 +42964,7 @@ geändert
 
 -
 
-§ 128 Abs. 1
+Titel VI.
 
 26.06.2013
 
@@ -43258,7 +42974,7 @@ geändert
 
 -
 
-§ 128 Abs. 1
+Titel VI.
 
 26.06.2013
 
@@ -43268,193 +42984,13 @@ geändert
 
 -
 
-§ 128 Abs. 1
+Titel VI.
 
 26.06.2013
 
 12.08.2013
 
 geändert
-
--
-
-§ 128 Abs. 2
-
-16.09.1992
-
-01.01.1993
-
-aufgehoben
-
--
-
-§ 128 Abs. 2
-
-16.09.1992
-
-01.01.1993
-
-aufgehoben
-
--
-
-§ 128 Abs. 2
-
-16.09.1992
-
-01.01.1993
-
-aufgehoben
-
--
-
-§ 128 Abs. 2
-
-16.09.1992
-
-01.01.1993
-
-aufgehoben
-
--
-
-§ 128 Abs. 2
-
-16.09.1992
-
-01.01.1993
-
-aufgehoben
-
--
-
-§ 129
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 129
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 129
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 129
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 129
-
-19.05.2010
-
-08.08.2010
-
-aufgehoben
-
--
-
-§ 130
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 130
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 130
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 130
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 130
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 131
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 131
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 131
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
 
 -
 
@@ -43472,6 +43008,551 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+§ 122
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 122
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 122
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 122
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 122
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 123
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 123
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 123
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 123
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 123
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 124
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 124
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 124
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 124
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 124
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 125
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 125
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 125
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 125
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 125
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 126
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 126
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 126
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 126
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 126
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 127
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 127
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 127
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 127
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 127
+
+26.06.2013
+
+12.08.2013
+
+totalrevidiert
+
+-
+
+§ 128 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 128 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 128 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 128 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 128 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 128 Abs. 2
+
+16.09.1992
+
+01.01.1993
+
+aufgehoben
+
+-
+
+§ 128 Abs. 2
+
+16.09.1992
+
+01.01.1993
+
+aufgehoben
+
+-
+
+§ 128 Abs. 2
+
+16.09.1992
+
+01.01.1993
+
+aufgehoben
+
+-
+
+§ 128 Abs. 2
+
+16.09.1992
+
+01.01.1993
+
+aufgehoben
+
+-
+
+§ 128 Abs. 2
+
+16.09.1992
+
+01.01.1993
+
+aufgehoben
+
+-
+
+§ 129
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 129
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 129
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 129
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 129
+
+19.05.2010
+
+08.08.2010
+
+aufgehoben
+
+-
+
+§ 130
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 130
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 130
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 130
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 130
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+115
+
+410.100
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 131
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 131
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 131
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
 
 § 131
 
@@ -43903,18 +43984,6 @@ eingefügt
 
 -
 
-bis
-
-Titel VII .
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
 Titel VIIbis.
 
 22.10.2014
@@ -43957,29 +44026,9 @@ eingefügt
 
 -
 
-§ 134b
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 134b
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
 bis
 
-115
+116
 
 410.100
 
@@ -43993,6 +44042,36 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+Titel VII .
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 134b
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 134b
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
 
 § 134b
 
@@ -44464,554 +44543,7 @@ geändert
 
 -
 
-§ 140 Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 140 Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 140 Abs. 1
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-116
-
-410.100
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 140 Abs. 1
-
-18.09.2019
-
-01.01.2021
-
-geändert
-
-19.10.2019
-
-§ 140 Abs. 2
-
-17.11.1999
-
-01.07.2000
-
-geändert
-
--
-
-§ 140 Abs. 2
-
-17.11.1999
-
-01.07.2000
-
-geändert
-
--
-
-§ 140 Abs. 2
-
-17.11.1999
-
-01.07.2000
-
-geändert
-
--
-
-§ 140 Abs. 2
-
-17.11.1999
-
-01.07.2000
-
-geändert
-
--
-
-§ 140 Abs. 2
-
-17.11.1999
-
-01.07.2000
-
-geändert
-
--
-
-§ 140 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-aufgehoben
-
--
-
-§ 140 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-aufgehoben
-
--
-
-§ 140 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-aufgehoben
-
--
-
-§ 140 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-aufgehoben
-
--
-
-§ 140 Abs. 3
-
-22.10.2014
-
-18.08.2014
-
-aufgehoben
-
--
-
-§ 140 Abs. 4
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 140 Abs. 4
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 140 Abs. 4
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 140 Abs. 4
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 140 Abs. 4
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 140 Abs. 4
-
-18.09.2019
-
-01.01.2021
-
-geändert
-
-19.10.2019
-
-§ 140 Abs. 4, lit. d)
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 140 Abs. 4, lit. d)
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 140 Abs. 4, lit. d)
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 140 Abs. 4, lit. d)
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 140 Abs. 4, lit. d)
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 140 Abs. 4, lit. e)
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 140 Abs. 4, lit. e)
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 140 Abs. 4, lit. e)
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 140 Abs. 4, lit. e)
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 140 Abs. 4, lit. e)
-
-26.06.2013
-
-12.08.2013
-
-geändert
-
--
-
-§ 140 Abs. 5
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 140 Abs. 5
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 140 Abs. 5
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 140 Abs. 5
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 140 Abs. 5
-
-19.05.2010
-
-08.08.2010
-
-geändert
-
--
-
-§ 140 Abs. 6
-
-17.11.1999
-
-01.07.2000
-
-geändert
-
--
-
-§ 140 Abs. 6
-
-17.11.1999
-
-01.07.2000
-
-geändert
-
--
-
-§ 140 Abs. 6
-
-17.11.1999
-
-01.07.2000
-
-geändert
-
--
-
-§ 140 Abs. 6
-
-17.11.1999
-
-01.07.2000
-
-geändert
-
--
-
-§ 140 Abs. 6
-
-17.11.1999
-
-01.07.2000
-
-geändert
-
--
-
-§ 140a
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 140a
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 140a
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 140a
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 140a
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-Titel IXbis.
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
 bis
-
-Titel IX .
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-Titel IXbis.
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-bis
-
-Titel IX .
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-Titel IXbis.
-
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 141
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 141
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
-
-§ 141
-
-22.10.2014
-
-18.08.2014
-
-totalrevidiert
-
--
 
 117
 
@@ -45027,6 +44559,565 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+§ 140 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 140 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 140 Abs. 1
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 140 Abs. 1
+
+18.09.2019
+
+01.01.2021
+
+geändert
+
+19.10.2019
+
+§ 140 Abs. 2
+
+17.11.1999
+
+01.07.2000
+
+geändert
+
+-
+
+§ 140 Abs. 2
+
+17.11.1999
+
+01.07.2000
+
+geändert
+
+-
+
+§ 140 Abs. 2
+
+17.11.1999
+
+01.07.2000
+
+geändert
+
+-
+
+§ 140 Abs. 2
+
+17.11.1999
+
+01.07.2000
+
+geändert
+
+-
+
+§ 140 Abs. 2
+
+17.11.1999
+
+01.07.2000
+
+geändert
+
+-
+
+§ 140 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 140 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 140 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 140 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 140 Abs. 3
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 140 Abs. 4
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 140 Abs. 4
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 140 Abs. 4
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 140 Abs. 4
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 140 Abs. 4
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 140 Abs. 4
+
+18.09.2019
+
+01.01.2021
+
+geändert
+
+19.10.2019
+
+§ 140 Abs. 4, lit. d)
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 140 Abs. 4, lit. d)
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 140 Abs. 4, lit. d)
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 140 Abs. 4, lit. d)
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 140 Abs. 4, lit. d)
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 140 Abs. 4, lit. e)
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 140 Abs. 4, lit. e)
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 140 Abs. 4, lit. e)
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 140 Abs. 4, lit. e)
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 140 Abs. 4, lit. e)
+
+26.06.2013
+
+12.08.2013
+
+geändert
+
+-
+
+§ 140 Abs. 5
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 140 Abs. 5
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 140 Abs. 5
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 140 Abs. 5
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 140 Abs. 5
+
+19.05.2010
+
+08.08.2010
+
+geändert
+
+-
+
+§ 140 Abs. 6
+
+17.11.1999
+
+01.07.2000
+
+geändert
+
+-
+
+§ 140 Abs. 6
+
+17.11.1999
+
+01.07.2000
+
+geändert
+
+-
+
+§ 140 Abs. 6
+
+17.11.1999
+
+01.07.2000
+
+geändert
+
+-
+
+§ 140 Abs. 6
+
+17.11.1999
+
+01.07.2000
+
+geändert
+
+-
+
+§ 140 Abs. 6
+
+17.11.1999
+
+01.07.2000
+
+geändert
+
+-
+
+§ 140a
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 140a
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 140a
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 140a
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 140a
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 140b
+
+22.10.2025
+
+10.08.2026
+
+eingefügt
+
+KB 25.10.2025
+
+Titel IXbis.
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+bis
+
+Titel IX .
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+Titel IXbis.
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+Titel IX .
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+bis
+
+118
+
+410.100
+
+Schulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Titel IX .
+
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
+§ 141
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 141
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
+
+§ 141
+
+22.10.2014
+
+18.08.2014
+
+totalrevidiert
+
+-
 
 § 141
 
@@ -45462,6 +45553,8 @@ totalrevidiert
 
 -
 
+bis
+
 ter
 
 Titel IX
@@ -45488,7 +45581,35 @@ eingefügt
 
 Titel IX
 
+22.10.2014
+
+18.08.2014
+
+eingefügt
+
+-
+
 quater
+
+quater
+
+.
+
+119
+
+410.100
+
+Schulen
+Element
+Titel IX
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 .
 
@@ -45510,488 +45631,459 @@ eingefügt
 
 -
 
-Titel IX
+§ 147a
+
+19.05.2010
+
+08.08.2010
+
+totalrevidiert
+
+-
+
+§ 147a
+
+19.05.2010
+
+08.08.2010
+
+totalrevidiert
+
+-
+
+§ 147a
+
+19.05.2010
+
+08.08.2010
+
+totalrevidiert
+
+-
+
+§ 147a
+
+19.05.2010
+
+08.08.2010
+
+totalrevidiert
+
+-
+
+§ 147a
+
+19.05.2010
+
+08.08.2010
+
+totalrevidiert
+
+-
+
+§ 147b
+
+19.05.2010
+
+01.01.2011
+
+totalrevidiert
+
+-
+
+§ 147b
+
+19.05.2010
+
+01.01.2011
+
+totalrevidiert
+
+-
+
+§ 147b
+
+19.05.2010
+
+01.01.2011
+
+totalrevidiert
+
+-
+
+§ 147b
+
+19.05.2010
+
+01.01.2011
+
+totalrevidiert
+
+-
+
+§ 147b
+
+19.05.2010
+
+01.01.2011
+
+totalrevidiert
+
+-
+
+§ 148
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 148
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 148
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 148
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 148
+
+22.10.2014
+
+18.08.2014
+
+aufgehoben
+
+-
+
+§ 148 Abs. 1
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 148 Abs. 1
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 148 Abs. 1
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 148 Abs. 1
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 148 Abs. 1
+
+12.09.2012
+
+01.01.2013
+
+geändert
+
+-
+
+§ 149 Abs. 1
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 149 Abs. 1
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 149 Abs. 1
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 149 Abs. 1
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 149 Abs. 1
+
+01.06.2008
+
+11.08.2008
+
+geändert
+
+-
+
+§ 149 Abs. 2
+
+12.10.1967
+
+keine Angabe
+
+geändert
+
+-
+
+§ 149 Abs. 2
+
+12.10.1967
+
+keine Angabe
+
+geändert
+
+-
+
+§ 149 Abs. 2
+
+12.10.1967
+
+keine Angabe
+
+geändert
+
+-
+
+§ 149 Abs. 2
+
+12.10.1967
+
+keine Angabe
+
+geändert
+
+-
+
+§ 149 Abs. 2
+
+12.10.1967
+
+keine Angabe
+
+geändert
+
+-
+
+§ 149 Abs. 3
+
+23.09.2007
+
+01.08.2009
+
+aufgehoben
+
+-
+
+§ 149 Abs. 3
+
+23.09.2007
+
+01.08.2009
+
+aufgehoben
+
+-
+
+§ 149 Abs. 3
+
+23.09.2007
+
+01.08.2009
+
+aufgehoben
+
+-
+
+§ 149 Abs. 3
+
+23.09.2007
+
+01.08.2009
+
+aufgehoben
+
+-
+
+§ 149 Abs. 3
+
+23.09.2007
+
+01.08.2009
+
+aufgehoben
+
+-
+
+§ 150
+
+12.10.1967
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 150
+
+12.10.1967
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 150
+
+12.10.1967
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 150
+
+12.10.1967
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 150
+
+12.10.1967
+
+keine Angabe
+
+aufgehoben
+
+-
+
+§ 156
+
+08.02.2017
+
+01.01.2017
+
+eingefügt
+
+-
+
+§ 156
+
+08.02.2017
+
+01.01.2017
+
+eingefügt
+
+-
+
+§ 156
+
+08.02.2017
+
+01.01.2017
+
+eingefügt
+
+-
+
+§ 156
+
+08.02.2017
+
+01.01.2017
+
+eingefügt
+
+-
+
+§ 156
+
+08.02.2017
+
+01.01.2017
+
+eingefügt
+
+-
 
 quater
 
-22.10.2014
-
-18.08.2014
-
-eingefügt
-
--
-
-§ 147a
-
-19.05.2010
-
-08.08.2010
-
-totalrevidiert
-
--
-
-§ 147a
-
-19.05.2010
-
-08.08.2010
-
-totalrevidiert
-
--
-
-quater
-
-.
-
-118
-
-410.100
-
-Schulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-§ 147a
-
-19.05.2010
-
-08.08.2010
-
-totalrevidiert
-
--
-
-§ 147a
-
-19.05.2010
-
-08.08.2010
-
-totalrevidiert
-
--
-
-§ 147a
-
-19.05.2010
-
-08.08.2010
-
-totalrevidiert
-
--
-
-§ 147b
-
-19.05.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 147b
-
-19.05.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 147b
-
-19.05.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 147b
-
-19.05.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 147b
-
-19.05.2010
-
-01.01.2011
-
-totalrevidiert
-
--
-
-§ 148
-
-22.10.2014
-
-18.08.2014
-
-aufgehoben
-
--
-
-§ 148
-
-22.10.2014
-
-18.08.2014
-
-aufgehoben
-
--
-
-§ 148
-
-22.10.2014
-
-18.08.2014
-
-aufgehoben
-
--
-
-§ 148
-
-22.10.2014
-
-18.08.2014
-
-aufgehoben
-
--
-
-§ 148
-
-22.10.2014
-
-18.08.2014
-
-aufgehoben
-
--
-
-§ 148 Abs. 1
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 148 Abs. 1
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 148 Abs. 1
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 148 Abs. 1
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 148 Abs. 1
-
-12.09.2012
-
-01.01.2013
-
-geändert
-
--
-
-§ 149 Abs. 1
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 149 Abs. 1
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 149 Abs. 1
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 149 Abs. 1
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 149 Abs. 1
-
-01.06.2008
-
-11.08.2008
-
-geändert
-
--
-
-§ 149 Abs. 2
-
-12.10.1967
-
-keine Angabe
-
-geändert
-
--
-
-§ 149 Abs. 2
-
-12.10.1967
-
-keine Angabe
-
-geändert
-
--
-
-§ 149 Abs. 2
-
-12.10.1967
-
-keine Angabe
-
-geändert
-
--
-
-§ 149 Abs. 2
-
-12.10.1967
-
-keine Angabe
-
-geändert
-
--
-
-§ 149 Abs. 2
-
-12.10.1967
-
-keine Angabe
-
-geändert
-
--
-
-§ 149 Abs. 3
-
-23.09.2007
-
-01.08.2009
-
-aufgehoben
-
--
-
-§ 149 Abs. 3
-
-23.09.2007
-
-01.08.2009
-
-aufgehoben
-
--
-
-§ 149 Abs. 3
-
-23.09.2007
-
-01.08.2009
-
-aufgehoben
-
--
-
-§ 149 Abs. 3
-
-23.09.2007
-
-01.08.2009
-
-aufgehoben
-
--
-
-§ 149 Abs. 3
-
-23.09.2007
-
-01.08.2009
-
-aufgehoben
-
--
-
-§ 150
-
-12.10.1967
-
-keine Angabe
-
-aufgehoben
-
--
-
-§ 150
-
-12.10.1967
-
-keine Angabe
-
-aufgehoben
-
--
-
-§ 150
-
-12.10.1967
-
-keine Angabe
-
-aufgehoben
-
--
-
-§ 150
-
-12.10.1967
-
-keine Angabe
-
-aufgehoben
-
--
-
-§ 150
-
-12.10.1967
-
-keine Angabe
-
-aufgehoben
-
--
-
-§ 156
-
-08.02.2017
-
-01.01.2017
-
-eingefügt
-
--
-
-§ 156
-
-08.02.2017
-
-01.01.2017
-
-eingefügt
-
--
-
-§ 156
-
-08.02.2017
-
-01.01.2017
-
-eingefügt
-
--
-
-§ 156
-
-08.02.2017
-
-01.01.2017
-
-eingefügt
-
--
-
-§ 156
-
-08.02.2017
-
-01.01.2017
-
-eingefügt
-
--
-
-119
+120
 
 Schulgesetz
 
