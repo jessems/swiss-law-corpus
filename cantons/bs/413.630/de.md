@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.630"
 title: "Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt"
 lang: "de"
-version: "2025-08-11"
-source: "https://www.lexfind.ch/tolv/255014/de"
+version: "2026-08-10"
+source: "https://www.lexfind.ch/tolv/261685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4126"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Mittelschulen
 
 Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt
 (Abschlussverordnung FMS)
-Vom 5. April 2005 (Stand 11. August 2025)
+Vom 5. April 2005 (Stand 10. August 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 des Schulgesetzes vom 4. April 1929 1), auf Antrag des Erziehungsrates,
 beschliesst:
@@ -56,10 +56,11 @@ zusätzliche Leistungen für die Fachmaturität *
 
 Zeitpunkt der Prüfungen
 
-Die Abschlussprüfungen zur Erlangung des Fachmittelschulausweises finden am Ende des 2. Semesters der 3. Klasse statt.
+Die Abschlussprüfungen zur Erlangung des Fachmittelschulausweises finden am Ende der 3. Klasse
+statt. *
 2
-Vorgezogene Prüfungen zum Fachmittelschulausweis am Ende des 2. Semesters der 2. Klasse sind in
-Geographie möglich.
+Vorgezogene Prüfungen zum Fachmittelschulausweis am Ende der 2. Klasse sind in Geographie
+möglich. *
 1
 
 § 2a *
@@ -101,7 +102,7 @@ Fachmaturität in einem Reglement fest. *
 
 Examinatorinnen und Examinatoren
 
-Die Examinatorinnen und Examinatoren sind die Lehrkräfte der zu prüfenden Fächer an der Fachma turitätsschule Basel-Stadt oder beigezogene Fachpersonen.
+Die Examinierenden sind die Lehrpersonen der zu prüfenden Fächer an der Fachmaturitätsschule Ba sel-Stadt oder beigezogene Fachpersonen. *
 2
 Die Examinatorinnen und Examinatoren stellen die Aufgaben für die schriftlichen, mündlichen und
 praktischen Prüfungen und unterbreiten diese zur Genehmigung der Prüfungsleitung.
@@ -214,8 +215,7 @@ In der Aufgabenstellung und Bewertung der Prüfungen soll Einheitlichkeit angest
 
 Prüfungsdauer
 
-Die schriftlichen Prüfungen dauern mindestens 1 Stunde, maximal 4 Stunden. Die mündlichen Prü fungen dauern pro Kandidatin oder Kandidat mindestens 15, maximal 20 Minuten. Die praktischen
-Prüfungen dauern mindestens 1 Stunde, maximal 4 Stunden.
+Die schriftlichen Prüfungen dauern mindestens 1 Stunde, maximal 4 Stunden. Die mündlichen Prü fungen dauern für die Kandidierenden mindestens 15, maximal 30 Minuten. Die praktischen Prüfungen dauern mindestens 1 Stunde, maximal 4 Stunden. *
 2
 Die Prüfungsleitung legt die Prüfungsdauer für die einzelnen Fächer fest.
 3
@@ -227,8 +227,9 @@ wird von der Prüfungsleitung festgelegt und rechtzeitig bekanntgegeben.
 
 Leistungsbewertung
 
-Die Noten der Abschlussprüfungen, die Noten im Fachmittelschulausweis und im Fachmaturitätszeugnis werden durch ganze Noten (6 = sehr gut; 5 = gut; 4 = genügend; 3 = ungenügend, 2 =
-schlecht; 1 = sehr schlecht) und durch halbe Noten (5,5; 4,5; 3,5; 2,5; 1,5) bewertet. Noten unter 4 ste hen für ungenügende Leistungen.
+Für die Beurteilung der Leistungen in den Abschlussprüfungen, im Fachmittelschulausweis und im
+Fachmaturitätszeugnis werden ganze Noten (6 = sehr gut; 5 = gut; 4 = genügend; 3 = ungenügend,
+2 = schlecht; 1 = sehr schlecht) und halbe Noten (5,5; 4,5; 3,5; 2,5; 1,5) verwendet. Noten unter 4 ste hen für ungenügende Leistungen. *
 1bis
 International anerkannte Sprachzertifikate können angerechnet werden. Die Prüfungsleitung legt die
 Modalitäten der Anrechnung fest. *
@@ -240,10 +241,9 @@ Modalitäten der Anrechnung fest. *
 
 Mittelschulen
 
-Bei Besonderen Schulanlässen ohne notenmässige Beurteilung (Projektwoche, Kulturprojekt, Studienreise, fachrichtungsspezifisches Praktikum) lauten die Bewertungen: «mit Auszeichnung erfüllt»,
-«erfüllt» oder «nicht erfüllt». Das Prädikat «nicht erfüllt» steht für ungenügende Leistungen.
+Bei Besonderen Schulanlässen ohne notenmässige Beurteilung (Projektwoche, Kulturprojekt, Studienreise) lauten die Bewertungen: «mit Auszeichnung erfüllt», «erfüllt» oder «nicht erfüllt». Das Prädikat «nicht erfüllt» steht für ungenügende Leistungen. *
 3
-Das berufsfeldbezogene Praktikum der 2. Klasse wird mit dem Prädikat «absolviert» bestätigt.
+Das berufsfeldbezogene Praktikum der 2. Klasse wird mit dem Prädikat «erfüllt» bestätigt. *
 2
 
 § 13
@@ -251,7 +251,8 @@ Das berufsfeldbezogene Praktikum der 2. Klasse wird mit dem Prädikat «absolvie
 Noten der geprüften Fächer im Fachmittelschulausweis
 
 Die Noten im Fachmittelschulausweis der Fächer, in denen eine Prüfung stattfindet, errechnen sich
-aus dem arithmetischen Mittel der Erfahrungsnote und der Prüfungsnote des betreffenden Faches.
+aus dem arithmetischen Mittel der Erfahrungsnote und der Prüfungsnote des betreffenden Faches. In
+schriftlich und mündlich geprüften Fächern zählt die Erfahrungsnote doppelt. *
 2
 Für die geprüften Fächerkombinationen wird im Fachmittelschulausweis eine Note pro Fächerkombination eingetragen.
 3
@@ -262,10 +263,11 @@ Für die geprüften Fächerkombinationen wird im Fachmittelschulausweis eine Not
 
 Zustandekommen der Noten der geprüften Fächer *
 
-Die Erfahrungsnote eines geprüften Faches ist das ungerundete arithmetische Mittel aus den letzten
-beiden Zeugnisnoten des betreffenden Faches. Bei geprüften Fächerkombinationen ist die Erfahrungsnote das ungerundete arithmetische Mittel der jeweils zwei letzten Zeugnisnoten beider Fächer.
+Die Erfahrungsnote eines geprüften Faches ist die letzte Zeugnisnote des betreffenden Faches. Bei
+geprüften Fächerkombinationen ist die Erfahrungsnote das ungerundete arithmetische Mittel der letzten Zeugnisnote jeden Faches. *
 2
-Die Prüfungsnote ist die Note der praktischen Prüfung, der schriftlichen Prüfung oder das ungerundete arithmetische Mittel aus der schriftlichen und mündlichen Prüfung.
+Die Prüfungsnote ist die Note der mündlichen oder praktischen Prüfung, der schriftlichen Prüfung
+oder das ungerundete arithmetische Mittel aus der schriftlichen und mündlichen Prüfung. *
 3
 Ergibt die Berechnung der Note im Fachmittelschulausweis ein arithmetisches Mittel von ,25
 bzw. ,75, wird auf die nächste halbe bzw. ganze Note aufgerundet.
@@ -286,32 +288,23 @@ Fachmittelschulausweis eingetragen.
 1
 
 § 16
+1
+2
 
 Zustandekommen der Noten der nicht geprüften Fächer *
 
-Die Erfahrungsnote ist das arithmetische Mittel der beiden letzten Zeugnisnoten im betreffenden
-Fach.
-2
-Ergibt die Berechnung der Note für den Fachmittelschulausweis ein arithmetisches Mittel von ,25
-bzw. ,75, wird auf die nächste halbe bzw. ganze Note aufgerundet.
-1
+Die Erfahrungsnote ist die letzte Zeugnisnote im betreffenden Fach. *
+…*
 
 § 17
 
-Erfahrungsnote und Noten im Fachmittelschulausweis bei Dispensation
+Eintrag im Fachmittelschulausweis bei Dispensation *
 
-Ist eine Schülerin oder ein Schüler während des ganzen Schuljahres oder im 2. Semester des ab schliessenden Unterrichtes eines Faches oder von den Besonderen Schulanlässen (Projektwoche, Kulturprojekt, Studienreise) dispensiert, erfolgt keine Leistungsbewertung. Der Eintrag im Fachmittelschulausweis lautet: dispensiert.
+Kann aufgrund einer Dispensation im abschliessenden Schuljahr in einem Fach oder einem Besonderen Schulanlass (Projektwoche, Kulturprojekt, Studienreise) keine Leistungsbewertung erfolgen, lautet
+der Eintrag im Fachmittelschulausweis bei nicht geprüften Fächern und bei Besonderen Schulanlässen: dispensiert. *
 2
-Ist eine Schülerin oder ein Schüler nur während des 1. Semesters des abschliessenden Unterrichtes
-eines Faches oder einer Fächerkombination dispensiert, wird bei nicht geprüften Fächern die letzte
-Zeugnisnote im betreffenden Fach als Note in den Fachmittelschulausweis gesetzt. Bei geprüften Fächern wird die letzte Zeugnisnote im betreffenden Fach zur Erfahrungsnote.
+…*
 1
-
-4
-
-413.630
-
-Mittelschulen
 
 § 18
 
@@ -322,8 +315,15 @@ selbstständige Arbeit, welche zu präsentieren ist. Der Kommentar erläutert de
 der Arbeit.
 2
 Als eine Bedingung zur Erlangung der Fachmaturität wird eine Fachmaturitätsarbeit erstellt, welche
-aus einem schriftlichen/praktischen Teil und einer mündlichen Präsentation besteht. *
-3
+aus einem schriftlichen/praktischen Teil und einer mündlichen Präsentation mit Fachgespräch besteht. *
+1
+
+4
+
+413.630
+
+Mittelschulen
+
 Die selbstständige Arbeit bzw. die Fachmaturitätsarbeit kann alleine oder bei einem geeigneten Thema zu zweit erstellt werden. Über die Zulassung der gemeinsamen Erstellung einer selbstständigen
 Arbeit bzw. Fachmaturitätsarbeit entscheidet die Prüfungsleitung.
 4
@@ -332,14 +332,14 @@ Die weiteren Rahmenbedingungen, insbesondere bezüglich der Wahl des Themas und 
 Die Schülerinnen und Schüler haben mit ihrer Unterschrift zu bestätigen, dass die selbstständige
 Arbeit bzw. die Fachmaturitätsarbeit selbstständig, ohne Verwendung unerlaubter Hilfsmittel, unter
 korrekter Angabe der benutzten Quellen und unter Nennung der beigezogenen Auskunftspersonen erstellt wurde.
-1
+3
 
 § 19
 
 Bewertung der selbstständigen Arbeit/Fachmaturitätsarbeit
 
 Die selbstständige Arbeit bzw. die Fachmaturitätsarbeit wird mit einer Note bewertet. Die Note der
-Fachmaturitätsarbeit setzt sich zusammen aus je einer Note für den schriftlichen/praktischen Teil so wie für die Präsentation. *
+Fachmaturitätsarbeit setzt sich zusammen aus je einer Note für den schriftlichen/praktischen Teil so wie für die Präsentation bzw. Präsentation mit Fachgespräch. *
 2
 …*
 3
@@ -347,10 +347,10 @@ Wer den Abgabetermin aus triftigem Grunde nicht einhalten kann, hat vor Ablauf d
 ein Gesuch um Fristverlängerung an die Prüfungsleitung einzureichen. Nicht oder zu spät eingereichte
 selbstständige Arbeiten bzw. Fachmaturitätsarbeiten werden mit der Note 1 bewertet. Bei zu spät eingereichten selbstständigen Arbeiten bzw. Fachmaturitätsarbeiten bleiben begründete Ausnahmen vorbehalten.
 4
-Wer die Präsentation der Fachmaturitätsarbeit aus triftigen Gründen nicht antreten kann, hat dies der
-Prüfungsleitung umgehend mitzuteilen und im Falle von gesundheitlichen Gründen umgehend ein
-Arztzeugnis einzureichen. Ohne triftigen Grund nicht angetretene Präsentationen werden mit der Note
-1 bewertet. *
+Wer die Präsentation der Fachmaturitätsarbeit mit Fachgespräch aus triftigen Gründen nicht antreten
+kann, hat dies der Prüfungsleitung umgehend mitzuteilen und im Falle von gesundheitlichen Gründen
+umgehend ein ärztliches Zeugnis einzureichen. Ohne triftigen Grund nicht angetretene Präsentationen
+mit Fachgespräch werden mit der Note 1 bewertet. *
 1
 
 § 20
@@ -359,16 +359,16 @@ Bestehen des Fachmittelschulabschlusses *
 
 1
 
-Der Fachmittelschulausweis wird erteilt, wenn 2): *
+Der Fachmittelschulausweis wird erteilt, wenn: *
 a) *
 der Durchschnitt aus allen Abschlussnoten inkl. der Note der selbstständigen Arbeit mindestens 4,0 beträgt
 b)
 höchstens drei Noten ungenügend sind
 c) *
 die Summe aller Notenabweichungen von 4,0 nach unten nicht mehr als 2,0 beträgt und
-d)
-die Besonderen Schulanlässe (Projektwoche, Land- und Sozialpraktikum, Kulturprojekt,
-berufsfeldbezogenes Praktikum, Studienreise) absolviert worden sind.
+d) *
+die Besonderen Schulanlässe (Projektwoche, allgemeine Praxiswochen, Kulturprojekt,
+Studienreise) absolviert und das berufsfeldbezogene Praktikum erfüllt wurden.
 
 2
 
@@ -376,8 +376,6 @@ Dispensationen haben keinen Einfluss auf das Bestehen.
 
 § 21
 1
-
-2)
 
 Bestehen der Fachmaturität *
 
@@ -390,7 +388,15 @@ mindestens mit genügend bewertet wurden und
 c) *
 der schriftliche/praktische Teil sowie die Präsentation der Fachmaturitätsarbeit jeweils
 mindestens mit genügend bewertet wurden.
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
+
+§ 22
+
+Abschlusskonferenz, Validierung der Noten *
+
+Nach der Prüfung führt die Prüfungsleitung mit den Examinierenden, den Expertinnen und Experten,
+den Betreuungspersonen der selbstständigen Arbeiten sowie denjenigen Lehrpersonen, die in den nicht
+geprüften Fächern den abschliessenden Unterricht erteilt haben, eine Abschlusskonferenz durch. *
+1
 
 5
 
@@ -398,16 +404,10 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstabe
 
 Mittelschulen
 
-§ 22
-
-Abschlusskonferenz, Validierung der Noten *
-
-Nach der Prüfung führt die Prüfungsleitung mit den Examinatorinnen und Examinatoren, den Expertinnen und Experten, den Betreuungspersonen der selbstständigen Arbeiten sowie denjenigen Lehrkräften, die in den nicht geprüften Fächern den abschliessenden Unterricht erteilt haben, eine Abschlusskonferenz durch.
-2
 An der Abschlusskonferenz werden die Leistungsbewertungen für den Fachmittelschulausweis überprüft und validiert.
 3
 Eine Aussprache hat über all jene Kandidatinnen und Kandidaten zu erfolgen, deren Fachmittelschulabschluss in Frage gestellt ist.
-1
+2
 
 § 23
 
@@ -428,7 +428,7 @@ Frage gestellt ist.
 
 Unerlaubte Hilfsmittel und andere Unredlichkeiten
 
-Die erlaubten Hilfsmittel werden von den prüfenden Lehrkräften rechtzeitig bekanntgegeben.
+Die erlaubten Hilfsmittel werden von den prüfenden Lehrpersonen rechtzeitig bekanntgegeben. *
 Bei der selbstständigen Arbeit bzw. der Fachmaturitätsarbeit und den Abschlussprüfungen können
 die Benutzung unerlaubter Hilfsmittel, die versuchte Benutzung unerlaubter Hilfsmittel sowie jede
 andere Unredlichkeit zu Massnahmen bis zur Verweigerung des Fachmittelschulausweises bzw. Fachmaturitätszeugnisses führen. *
@@ -464,6 +464,13 @@ Wer die Bedingungen für die Erlangung des Fachmittelschulausweises nicht erfül
 wiederholen.
 2
 Werden nur die Prüfungen wiederholt, werden die letztmaligen Erfahrungsnoten, die Note der selbstständigen Arbeit und die Noten der Prüfungsfächer von 5 und besser übernommen.
+3
+Wird die 3. Klasse wiederholt, sind für die Abschlussnoten die neuen Erfahrungsnoten massgebend.
+Es ist keine neue selbstständige Arbeit zu erstellen, wenn in der bisherigen mindestens die Note 4 erreicht wurde.
+4
+Wird nur die selbstständige Arbeit wiederholt, werden die Erfahrungs- und Prüfungsnoten übernommen.
+5
+Zur Erlangung des Fachmittelschulausweises sind nur zwei Versuche zulässig.
 1
 
 6
@@ -472,15 +479,8 @@ Werden nur die Prüfungen wiederholt, werden die letztmaligen Erfahrungsnoten, d
 
 Mittelschulen
 
-Wird die 3. Klasse wiederholt, sind für die Abschlussnoten die neuen Erfahrungsnoten massgebend.
-Es ist keine neue selbstständige Arbeit zu erstellen, wenn in der bisherigen mindestens die Note 4 erreicht wurde.
-4
-Wird nur die selbstständige Arbeit wiederholt, werden die Erfahrungs- und Prüfungsnoten übernommen.
-5
-Zur Erlangung des Fachmittelschulausweises sind nur zwei Versuche zulässig.
+Erfolgt in der 3. Klasse eine freiwillige Repetition nach den Herbstferien, so gilt dies als erster ge scheiterter Versuch, den Fachmittelschulausweis zu erlangen. *
 6
-Erfolgt in der 3. Klasse eine freiwillige Repetition nach dem 1. Semester, so gilt dies als erster gescheiterter Versuch, den Fachmittelschulausweis zu erlangen.
-3
 
 § 27
 
@@ -536,8 +536,8 @@ IV. Fachmaturitätszeugnis
 Das Fachmaturitätszeugnis enthält: *
 a)
 die Bezeichnung der Schule und die gewählte Fachrichtung,
-b)
-den Vermerk «gesamtschweizerisch anerkannter Fachmaturität»,
+b) *
+den Vermerk «gesamtschweizerisch anerkannte Fachmaturität»,
 c)
 den Namen, Vornamen, Bürgerort/Staatsangehörigkeit und Geburtsdatum der Absolventin oder des Absolventen,
 d)
@@ -548,28 +548,28 @@ f)
 den Titel und die Note der selbstständigen Arbeit,
 g)
 den Titel und die Note der Fachmaturitätsarbeit,
+h) *
+den Ausweis von weiteren Leistungen:
+1. *
+Informatik (2. Klasse),
+2. *
+die Besonderen Schulanlässe (Projektwoche, Kulturprojekt, Studienreise) mit Prädikat,
+3. *
+die Bestätigung der absolvierten allgemeinen Praxiswochen,
+4. *
+die Bestätigung des berufsfeldbezogenen Praktikums,
 7
 
 413.630
 
 Mittelschulen
 
-h) *
-1. *
-2. *
-3. *
-4. *
 i) *
 j) *
 k) *
 l)
 m)
 
-den Ausweis von weiteren Leistungen:
-Informatik (2. Klasse),
-die Besonderen Schulanlässe (Projektwoche, Kulturprojekt, Studienreise) mit Prädikat,
-die Bestätigung der absolvierten allgemeinen Praxiswochen,
-die Bestätigung des berufsfeldbezogenen Praktikums,
 …
 die Bestätigung und Beurteilung der absolvierten zusätzlichen Leistungen,
 …
@@ -597,6 +597,14 @@ der bisherigen Verordnung über die Diplomprüfungen der Diplommittelschule Base
 4
 Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schuljahres 2005/2006 am 15. August
 2005 wirksam.
+1
+
+§ 32 *
+
+Übergangsregelung zur Einführung der Jahrespromotion an der FMS
+
+Schülerinnen und Schüler, die die Abschlussprüfung am Ende des Schuljahres 2025/26 nicht bestehen und diese im Schuljahr 2026/27 wiederholen, absolvieren die Wiederholungsprüfung nach den
+neuen Bestimmungen.
 1
 
 8
@@ -1082,7 +1090,7 @@ KB 29.05.2021
 
 Anhang 413.630
 
-aufgehoben
+eingefügt
 
 KB 29.05.2021
 
@@ -1107,7 +1115,7 @@ Fundstelle
 
 Anhang 413.630
 
-eingefügt
+aufgehoben
 
 KB 29.05.2021
 
@@ -1130,6 +1138,266 @@ Anhang 413.630
 eingefügt
 
 KB 29.05.2021
+
+09.01.2024
+
+10.08.2026
+
+§ 2 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 2 Abs. 2
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 4 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 11 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 12 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 12 Abs. 2
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 12 Abs. 3
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 13 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 14 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 14 Abs. 2
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 16 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 16 Abs. 2
+
+aufgehoben
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 17
+
+Titel geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 17 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 17 Abs. 2
+
+aufgehoben
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 18 Abs. 2
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 19 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 19 Abs. 4
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 20 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 20 Abs. 1, lit. d)
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 22 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 24 Abs. 1
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 26 Abs. 6
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 29 Abs. 1, lit. b)
+
+geändert
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+§ 32
+
+eingefügt
+
+KB 13.01.2024
+
+09.01.2024
+
+10.08.2026
+
+Anhang 1
+
+Inhalt geändert
+
+KB 13.01.2024
 
 15.04.2025
 
@@ -1285,7 +1553,7 @@ KB 19.04.2025
 
 11.08.2025
 
-§ 12 Abs. 1
+§ 12 Abs. 1bis
 
 eingefügt
 
@@ -1340,6 +1608,21 @@ KB 19.04.2025
 geändert
 
 KB 19.04.2025
+
+10
+
+413.630
+
+Mittelschulen
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
 
 15.04.2025
 
@@ -1481,9 +1764,7 @@ Name und Inhalt geändert
 
 KB 19.04.2025
 
-bis
-
-10
+11
 
 413.630
 
@@ -1570,6 +1851,26 @@ geändert
 
 KB 29.05.2021
 
+§ 2 Abs. 1
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
+§ 2 Abs. 2
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
 § 2a
 
 19.03.2019
@@ -1629,6 +1930,16 @@ KB 19.04.2025
 geändert
 
 KB 29.05.2021
+
+§ 4 Abs. 1
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
 
 § 8 Abs. 1
 
@@ -1810,7 +2121,27 @@ aufgehoben
 
 KB 19.04.2025
 
+§ 11 Abs. 1
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
 § 12 Abs. 1
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
+§ 12 Abs. 1bis
 
 15.04.2025
 
@@ -1819,6 +2150,36 @@ KB 19.04.2025
 eingefügt
 
 KB 19.04.2025
+
+§ 12 Abs. 2
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
+§ 12 Abs. 3
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
+§ 13 Abs. 1
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
 
 § 13 Abs. 3
 
@@ -1840,6 +2201,26 @@ Titel geändert
 
 KB 29.05.2021
 
+§ 14 Abs. 1
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
+§ 14 Abs. 2
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
 § 15 Abs. 1
 
 15.04.2025
@@ -1860,7 +2241,92 @@ Titel geändert
 
 KB 29.05.2021
 
+§ 16 Abs. 1
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
+12
+
+413.630
+
+Mittelschulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 16 Abs. 2
+
+09.01.2024
+
+10.08.2026
+
+aufgehoben
+
+KB 13.01.2024
+
+§ 17
+
+09.01.2024
+
+10.08.2026
+
+Titel geändert
+
+KB 13.01.2024
+
+§ 17 Abs. 1
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
+§ 17 Abs. 2
+
+09.01.2024
+
+10.08.2026
+
+aufgehoben
+
+KB 13.01.2024
+
 § 18 Abs. 2
+
+03.03.2015
+
+17.08.2015
+
+geändert
+
+KB 07.03.2015
+
+§ 18 Abs. 2
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
+§ 19 Abs. 1
 
 03.03.2015
 
@@ -1872,13 +2338,13 @@ KB 07.03.2015
 
 § 19 Abs. 1
 
-03.03.2015
+09.01.2024
 
-17.08.2015
+10.08.2026
 
 geändert
 
-KB 07.03.2015
+KB 13.01.2024
 
 § 19 Abs. 2
 
@@ -1900,6 +2366,16 @@ eingefügt
 
 KB 29.05.2021
 
+§ 19 Abs. 4
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
 § 20
 
 25.05.2021
@@ -1920,6 +2396,16 @@ geändert
 
 KB 29.05.2021
 
+§ 20 Abs. 1
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
 § 20 Abs. 1, lit. a)
 
 15.04.2025
@@ -1939,6 +2425,16 @@ KB 19.04.2025
 geändert
 
 KB 29.05.2021
+
+§ 20 Abs. 1, lit. d)
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
 
 § 21
 
@@ -1969,23 +2465,6 @@ KB 29.05.2021
 geändert
 
 KB 29.05.2021
-
-bis
-
-11
-
-413.630
-
-Mittelschulen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 21 Abs. 1, lit. b)
 
@@ -2027,6 +2506,16 @@ Titel geändert
 
 KB 29.05.2021
 
+§ 22 Abs. 1
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
 § 23
 
 25.05.2021
@@ -2046,6 +2535,16 @@ KB 29.05.2021
 geändert
 
 KB 29.05.2021
+
+§ 24 Abs. 1
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
 
 § 24 Abs. 2
 
@@ -2086,6 +2585,16 @@ KB 29.05.2021
 Titel geändert
 
 KB 29.05.2021
+
+§ 26 Abs. 6
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
 
 § 27
 
@@ -2197,6 +2706,16 @@ geändert
 
 KB 29.05.2021
 
+§ 29 Abs. 1, lit. b)
+
+09.01.2024
+
+10.08.2026
+
+geändert
+
+KB 13.01.2024
+
 § 29 Abs. 1, lit. h)
 
 15.04.2025
@@ -2246,6 +2765,21 @@ KB 19.04.2025
 eingefügt
 
 KB 19.04.2025
+
+13
+
+413.630
+
+Mittelschulen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 29 Abs. 1, lit. i)
 
@@ -2297,6 +2831,16 @@ geändert
 
 -
 
+§ 32
+
+09.01.2024
+
+10.08.2026
+
+eingefügt
+
+KB 13.01.2024
+
 Anhang 1
 
 25.05.2021
@@ -2306,6 +2850,16 @@ Anhang 1
 eingefügt
 
 KB 29.05.2021
+
+Anhang 1
+
+09.01.2024
+
+10.08.2026
+
+Inhalt geändert
+
+KB 13.01.2024
 
 Anhang 1
 
@@ -2316,26 +2870,6 @@ Anhang 1
 Name und Inhalt geändert
 
 KB 19.04.2025
-
-Anhang 413.630
-
-25.05.2021
-
-14.08.2023
-
-eingefügt
-
-KB 29.05.2021
-
-Anhang 413.630
-
-25.05.2021
-
-14.08.2023
-
-eingefügt
-
-KB 29.05.2021
 
 Anhang 413.630
 
@@ -2367,9 +2901,29 @@ eingefügt
 
 KB 29.05.2021
 
-12
+Anhang 413.630
 
-Anhang 1 413.630
+25.05.2021
+
+14.08.2023
+
+eingefügt
+
+KB 29.05.2021
+
+Anhang 413.630
+
+25.05.2021
+
+14.08.2023
+
+eingefügt
+
+KB 29.05.2021
+
+14
+
+Anhang 413.630
 
 Abschlussverordnung FMS
 
@@ -2448,40 +3002,39 @@ Weitere berufsfeldbezogene Fächer
 – Physik / Chemie
 – Psychologie
 
-– Gesundheitsfragen
 – Ernährungslehre
+– Gesundheitsfragen
 – Philosophie
 – Kommunikation
 – Politische Bildung
-– Textiles Gestalten
-– Musik
 – Fotografie
+– Musik
 – Theater Werkstatt
+– Textiles Gestalten
 – Bildnerisches Gestalten
 
 Weitere Fächer
 
 – Geografie
 – Geschichte
-– Sport
 – Psychologie
 – Philosophie
 – Recht und Gesellschaft
-– Politische Bildung
-– Textiles Gestalten
 – Bildnerisches
 Gestalten
 – Grafisches Gestalten
+– Textiles Gestalten
 – Kunstbetrachtung
+– Fotografie
 – Film
 – Musik
 – Tanz
-– Fotografie
 – Theater Werkstatt
+– Politische Bildung
+– Sport
 
 – Geografie
 – Geschichte
-– Sport
 – Ernährungslehre
 – Naturwissenschaftliches
 Arbeiten
@@ -2501,11 +3054,11 @@ Arbeiten
 – Film
 – Tanz
 – Theater Werkstatt
+– Sport
 – Trainingslehre
 
 – Geografie
 – Geschichte
-– Sport
 – Physik / Chemie
 – Naturwissenschaftliches
 Arbeiten
@@ -2517,36 +3070,34 @@ Arbeiten
 – Kunstbetrachtung
 – Film
 – Tanz
+– Sport
 – Trainingslehre
 
 Erläuterung zur Tabelle:
-In allen Fachrichtungen werden sechs Fächer geprüft. Die Prüfung umfasst:
-a) erste Landessprache (Deutsch)
-b) eine weitere mindestens zwei Jahre belegte Sprache
-c) Mathematik
-d) ein berufsfeldbezogenes Fach
-e) zwei weitere Fächer, wovon mindestens eines ein nicht-berufsfeldbezogenes Fach sein muss («2. Sprache» oder «Weitere Fächer»).
+Es müssen sechs Prüfungsfächer aus folgenden Lernbereichen gewählt werden:
+- erste Landessprache (Deutsch)
+- zweite Landessprache oder Fremdsprache
+- Mathematik
+- berufsfeldbezogenes Fach
+- zwei zusätzliche Fächer, wovon eines ein berufsfeldbezogenes Fach und/oder eine dritte Sprache sein kann.
 Geprüfte Sprachen müssen mindestens zwei Jahre belegt worden sein.
 Das Prüfungsfach muss im 3. Schuljahr belegt worden sein (ausser Geografie, das vorgezogen am Ende des 2. Schuljahrs geprüft wird).
 
-1)
-
-Fassung vom 15. April 2025, in Kraft seit 11. August 2025 (KB 19.04.2025)
+1) Fassung vom 9. Januar 2024, in Kraft seit 10. August 2026 (KB 13.1.2024)
 
 1
 
-Anhang 1 413.630
+Anhang 413.630
 
 Abschlussverordnung FMS
 Fachrichtung
-Gestaltung und Kunst
+Gestaltung / Kunst
 
 Fachrichtung
-Musik und Theater
+Musik / Theater
 
 Fachrichtung
-Kommunikation
-und Information
+Kommunikation und Information
 
 1. Sprache
 
@@ -2592,24 +3143,24 @@ Gestalten
 Kommunikation
 
 – Musik
-– Körper / Stimme /
-Bewegung
-
 – Medienwissen
+– Körper / Stimme /
 – Betriebswirtschaftslehre
+Bewegung
+– Instrumental- / Gesangs- /
+Theater- / Tanzunterricht
 
 Weitere berufsfeldbezogene Fächer
 
-– Räumliches Gestalten
-Informatikprojekte
+– Informatikprojekte
 – Textiles Gestalten
-– Film
-– Fotografie
 – Theater Werkstatt
+– Fotografie
+– Film
 – Kunstbetrachtung
 – Grafisches Gestalten
+– Räumliches Gestalten
 
-– Instrumental- / Gesangs/ Tanzunterricht
 – Grafisches Gestalten
 – Textiles Gestalten
 – Film
@@ -2622,17 +3173,21 @@ Informatikprojekte
 –
 –
 
-Grafisches Gestalten
 Informatikprojekte
 Psychologie
 Recht und Gesellschaft
 Politische Bildung
+Grafisches Gestalten
 
 Weitere Fächer
 
 – Geografie
 – Geschichte
-– Sport
+– Psychologie
+– Philosophie
+– Recht und Gesellschaft
+– Kommunikation
+– Politische Bildung
 – Physik / Chemie
 – Ernährungslehre
 – Naturwissenschaftliches Arbeiten
@@ -2640,18 +3195,18 @@ Weitere Fächer
 – Humanbiologie
 – Gesundheitsfragen
 – Umweltbildung
+– Musik
+– Tanz
+– Sport
+– Trainingslehre
+
+– Geografie
+– Geschichte
 – Psychologie
 – Philosophie
 – Recht und Gesellschaft
 – Kommunikation
 – Politische Bildung
-– Musik
-– Tanz
-– Trainingslehre
-
-– Geografie
-– Geschichte
-– Sport
 – Physik / Chemie
 – Ernährungslehre
 – Naturwissenschaftliches
@@ -2661,14 +3216,10 @@ Arbeiten
 – Humanbiologie
 – Gesundheitsfragen
 – Umweltbildung
-– Psychologie
-– Philosophie
-– Recht und Gesellschaft
-– Kommunikation
-– Politische Bildung
 – Bildnerisches Gestalten
 – Kunstbetrachtung
 – Fotografie
+– Sport
 – Trainingslehre
 
 –
@@ -2680,7 +3231,7 @@ Arbeiten
 
 Geografie
 Geschichte
-Sport
+Philosophie
 Physik / Chemie
 Ernährungslehre
 Naturwissenschaftliches
@@ -2689,7 +3240,6 @@ Anwendungen der Mathematik
 Gesundheitsfragen
 Humanbiologie
 Umweltbildung
-Philosophie
 Bildnerisches Gestalten
 Textiles Gestalten
 Kunstbetrachtung
@@ -2698,6 +3248,7 @@ Film
 Musik
 Tanz
 Theater Werkstatt
+Sport
 Trainingslehre
 
 –
@@ -2716,12 +3267,12 @@ Trainingslehre
 –
 
 Erläuterung zur Tabelle:
-In allen Fachrichtungen werden sechs Fächer geprüft. Die Prüfung umfasst:
-a) erste Landessprache (Deutsch)
-b) eine weitere mindestens zwei Jahre belegte Sprache
-c) Mathematik
-d) ein berufsfeldbezogenes Fach
-e) zwei weitere Fächer, wovon mindestens eines ein nicht-berufsfeldbezogenes Fach sein muss («2. Sprache» oder «Weitere Fächer»).
+Es müssen sechs Prüfungsfächer aus folgenden Lernbereichen gewählt werden:
+- erste Landessprache (Deutsch)
+- zweite Landessprache oder Fremdsprache
+- Mathematik
+- berufsfeldbezogenes Fach
+- zwei zusätzliche Fächer, wovon eines ein berufsfeldbezogenes Fach und/oder eine dritte Sprache sein kann.
 Geprüfte Sprachen müssen mindestens zwei Jahre belegt worden sein.
 Das Prüfungsfach muss im 3. Schuljahr belegt worden sein (ausser Geografie, das vorgezogen am Ende des 2. Schuljahrs geprüft wird).
 
