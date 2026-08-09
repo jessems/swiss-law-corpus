@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.910"
 title: "Verordnung über die auswärtigen Schulanlässe der Schulen des Kantons Basel-Stadt"
 lang: "de"
-version: "2014-08-18"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/410.910/versions/2997/show_as_json"
+version: "2026-08-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/410.910/versions/6878/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5195"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die auswärtigen Schulanlässe der Schulen des Kantons Basel-St
 
 (Verordnung auswärtige Schulanlässe)
 
-Vom 1. Juli 2014 (Stand 18. August 2014)
+Vom 1. Juli 2014 (Stand 10. August 2026)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -183,9 +183,9 @@ beschliesst:
 
 ###### § 20 Finanzierung der auswärtigen Schulanlässe
 
-<sup>1</sup> Die Kosten für die Teilnahme an einem auswärtigen Schulanlass sind von den Erziehungsberechtigten, den Schülerinnen, Schülern und Lernenden zu tragen.
+<sup>1</sup> In den Volksschulen können für die Teilnahme an einem obligatorischen auswärtigen Schulanlass den Erziehungsberechtigten die Kosten für die Verpflegung der Schülerinnen und Schüler in Rechnung gestellt werden. \*
 
-<sup>2</sup> An die Kosten für Projekttage mit auswärtiger Übernachtung, Schulkolonien und Schulsportlager werden staatliche Beiträge ausgerichtet und bei der Festsetzung der Höhe der nach Abs. 1 zu bezahlenden Beiträge angerechnet.
+<sup>2</sup> In den weiterführenden Schulen werden von den Erziehungsberechtigten bzw. den Schülerinnen und Schülern oder den Lernenden angemessene Beiträge an die Kosten für die Teilnahme an einem auswärtigen Schulanlass erhoben. \*
 
 ###### § 21 Beitragsreduktion für Schulkolonien und Schulsportlager
 
@@ -239,12 +239,16 @@ KB 05.07.2014
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 01.07.2014 | 18.08.2014 | Erlass | Erstfassung | KB 05.07.2014 |
+| 11.08.2026 | 10.08.2026 | § 20 Abs. 1 | geändert | KB 15.08.2026 |
+| 11.08.2026 | 10.08.2026 | § 20 Abs. 2 | geändert | KB 15.08.2026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.07.2014 | 18.08.2014 | Erstfassung | KB 05.07.2014 |
+| § 20 Abs. 1 | 11.08.2026 | 10.08.2026 | geändert | KB 15.08.2026 |
+| § 20 Abs. 2 | 11.08.2026 | 10.08.2026 | geändert | KB 15.08.2026 |
 
 [^1]: SG 410.100.
 [^2]: SG 411.400.
