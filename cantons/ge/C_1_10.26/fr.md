@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.26"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2026-04-29"
-source: "https://www.lexfind.ch/tolv/260008/fr"
+version: "2026-08-10"
+source: "https://www.lexfind.ch/tolv/261690/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31862"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 avril 2026
+Dernières modifications au 10 août 2026
 
 Règlement du cycle d'orientation
 (RCO)
@@ -908,6 +908,29 @@ Art. 63(18) Obligation de suivre les cours
 du cycle d’orientation.
 2 En cas de modification exceptionnelle et/ou temporaire et prévisible de l'horaire de l'élève, la direction du cycle
 d’orientation prend les mesures nécessaires pour informer les parents.
+Art. 63A(19) Dispense du cours d’éducation physique
+1 La dispense du cours d'éducation physique peut être octroyée aux élèves pratiquant, à haute intensité
+physique, une discipline sportive, la danse ou les arts du cirque et participant régulièrement à des compétitions
+ou concours de niveau régional ou national qui impliquent une charge importante d'entraînement.
+2 Les critères permettant l'octroi d'une dispense du cours d'éducation physique sont définis par le département
+et publiés chaque année sur le site Internet de ce dernier.
+3 La demande de dispense du cours d’éducation physique doit être déposée par l’élève auprès du service écoles
+et sport, art, citoyenneté qui instruit et rend une décision. La dispense du cours d’éducation physique est
+octroyée pour une année scolaire et la demande doit être renouvelée chaque année.
+Source SILGENEVE PUBLIC, 14
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+4 L'élève dispensé du cours d'éducation physique n’est pas soumis aux évaluations et cette discipline n’est pas
+
+prise en compte pour le calcul de sa promotion annuelle.
+5 Durant les heures de cours d’éducation physique desquelles il a été dispensé, l’élève est placé sous la
+responsabilité de ses parents.
+6 L'élève qui cesse sa pratique de haut niveau, ou la réduit de manière à ne plus remplir les critères visés à
+l’alinéa 2, doit en informer immédiatement le service écoles et sport, art, citoyenneté. La dispense est alors
+retirée et l'élève réintègre le cours d'éducation physique.
+7 En cas de violation des devoirs de l’élève durant les heures de cours d’éducation physique desquelles il a été
+dispensé, le service écoles et sport, art, citoyenneté peut retirer la dispense du cours d’éducation physique.
+L’élève réintègre alors le cours d’éducation physique.
 Art. 64(8) Contrôle de la fréquentation scolaire
 Les enseignants contrôlent la fréquentation scolaire, en conservent la trace et peuvent en rendre compte tout
 au long de l'année.
@@ -916,11 +939,7 @@ Art. 65(18) Absences des élèves
 par délégation, assurent le contrôle de la fréquentation scolaire.
 2 Toute absence doit être annoncée par les parents à la maîtresse ou au maître de classe selon des modalités
 définies et communiquées par l'établissement.
-Source SILGENEVE PUBLIC, 14
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 3 Les élèves sont tenus de fournir, à leur retour en classe, un message écrit des parents, indiquant le motif
-
 précis et la durée de l'absence.
 4 Il appartient à la maîtresse ou au maître de classe d'apprécier le motif invoqué pour excuser l'absence.
 5 Sont notamment considérés comme des motifs valables :
@@ -956,7 +975,11 @@ certificat médical à son maître d'éducation physique.
 Art. 66(18) Demandes de congé
 1 Pour toute absence prévisible, l’autorisation doit être demandée suffisamment à l’avance, par lettre motivée,
 le cas échéant avec pièces justificatives à l’appui, à la direction de l’établissement.
+Source SILGENEVE PUBLIC, 15
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 2 Un congé peut exceptionnellement être accordé par la direction de l'établissement, après examen de son
+
 bien-fondé dans l’intérêt de l’élève et de l’institution.
 3 La demande doit parvenir à la direction du cycle d’orientation au moins 2 semaines à l'avance, sauf cas
 d'urgence.
@@ -975,9 +998,6 @@ Art. 67A(18) Infractions aux dispositions sur la scolarité obligatoire
 En cas d'infraction aux dispositions sur la fréquentation scolaire obligatoire, un rapport d'infraction peut être
 adressé par la direction du cycle d’orientation à la direction générale, compétente pour prononcer les amendes
 selon l'article 39 de la loi sur l'instruction publique.
-Source SILGENEVE PUBLIC, 15
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 Art. 68(8) Dégâts aux lieux, aux locaux et au matériel
 En cas de violation intentionnelle ou par négligence des règles et usages en matière de respect des lieux, du
 bâtiment, du mobilier et du matériel de l'école, les élèves peuvent, selon la gravité de l'infraction, faire l'objet
@@ -1013,13 +1033,16 @@ d'autres institutions peuvent être sollicités à cet effet.(16)
 Art. 72(1) Direction du cycle d'orientation(18)
 Sont de la compétence de la direction de l'établissement les sanctions suivantes :(18)
 a) la retenue à l'école hors du temps scolaire, d'une durée maximum de 4 heures;
+Source SILGENEVE PUBLIC, 16
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 b) une activité d'intérêt général hors du temps ou de l'année scolaire, d'une durée maximale de 10 jours;
 c) l’exclusion temporaire d'un ou de plusieurs cours, d'une durée maximale d'un trimestre;
 d) l’exclusion temporaire du cycle d'orientation d'une demi-journée à 10 jours scolaires d'affilée.(18)
 Art. 73(1)
 Direction générale(5)
 1 Est de la compétence de la direction générale l'exclusion du cycle d’orientation d'une durée de plus de 10
-jours scolaires jusqu'à 20 jours scolaires d'affilée, au cours de la même année scolaire.(18)
+jours scolaires jusqu'à 20 jours scolaires d'affilée, au cours de la même année scolaire. (18)
 2 L'exclusion peut être en tout ou partie convertie en activité d'intérêt général qui sera, le cas échéant, effectuée
 en dehors du temps ou de l'année scolaire.
 Art. 74(1) Conseil de discipline
@@ -1031,14 +1054,8 @@ après la commission des faits ou la prise de connaissance de ceux-ci par la dir
 3 Le conseil de discipline statue dans les 30 jours dès sa saisine.
 4 Les conditions de la rémunération de l'activité déployée par les membres du conseil de discipline au sein du
 conseil et de remboursement de leurs frais sont fixées par un arrêté du Conseil d'Etat.
-Art. 75(1)
-
-Suspension provisoire
-Source SILGENEVE PUBLIC, 16
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+Art. 75(1) Suspension provisoire
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la
-
 direction du cycle d’orientation, à compter du jour où elle apprend les faits, dans l'attente du prononcé d'une
 sanction disciplinaire.(18)
 2 La suspension provisoire ne peut excéder 10 jours scolaires d’affilée.
@@ -1069,16 +1086,20 @@ c) de l'obtention du certificat.
 6 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative,
 du 12 septembre 1985.
 Art. 77(1) Recours à la chambre administrative de la Cour de justice(2)
-1 Les décisions de la direction générale et celles du conseil de discipline peuvent faire l'objet d'un recours à la
-chambre administrative de la Cour de justice.(5)
+1 Les décisions de la direction générale, celles du service écoles et sport, art, citoyenneté, ainsi que celles du
+conseil de discipline, peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice. (19)
 2 Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
 3 L'article 76, alinéas 4 et 5, est applicable.
 
 Chapitre XIV
+Art. 78(1)
 
 Dispositions finales et transitoires
 
-Art. 78(1) Clause abrogatoire
+Clause abrogatoire
+Source SILGENEVE PUBLIC, 17
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 Le règlement du cycle d'orientation 2001, du 10 octobre 2001, est abrogé le 26 août 2013.
 Art. 79(1) Dispositions transitoires
 1 Pendant l'année scolaire 2010-2011, le présent règlement ne s'applique qu'aux conditions d'admission en
@@ -1097,9 +1118,6 @@ scolaire 2025-2026 sont autorisés à y poursuivre leur scolarité jusqu'à la f
 obligatoire. Aucune poursuite de scolarité n'est accordée au-delà de cette échéance.(17)
 6 Les élèves qui sont domiciliés en France, dont l'un des parents au moins est assujetti à Genève à l'impôt sur
 le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton, et qui fréquentent le cycle
-Source SILGENEVE PUBLIC, 17
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 d'orientation pendant l'année scolaire 2025-2026 sont autorisés à y poursuivre leur scolarité jusqu'à la fin de la
 11e année de scolarité obligatoire. Aucune poursuite de scolarité n'est accordée au-delà de cette échéance.(17)
 7 L'article 25A, dans sa nouvelle teneur du 18 juin 2025, prend effet le jour de la rentrée scolaire 2026-2027.(17)
@@ -1140,25 +1158,6 @@ phr. 1, 15/1a, 15/1b, 15/2, 16, 17 (note),
 20/2, 21/1, 21/5, 22/1, 22/2, 23 (note),
 23/2, 24/2, 25/1b, 25/3, 25A, 28, 30/1
 phr. 1, 30/1b, 30/1d, 31/2, 31/3, 32, 35/2,
-36/4, 36/5, 37/1, 38, 39/1, 39/2, 40/1,
-40/3, 40/4, 40/6, 41/3, 42/4, 43/4, 44,
-45/2, 45/4, 46/3, 49/2, 49/3, 50/3, 51/3,
-52/4, 52/5, 52/6, 52/7, 56/4, 59/3b, 61,
-62/1, 62/3, 63/2, 64, 65, 66, 68, 70/1,
-71/2, 71/4, 73/1, 74/2, 75/3a, 75/4, 76/2,
-76/5b;
-a. : 18, 26, 33, 67/3
-9. n.t. : 4°cons.
-10. n. : 4/3
-11. n. : (d. : 25-25A >> 25A-26) 25, 25B,
-79/4;
-n.t. : 25A (note)
-12. n.t. : rectification selon 7C/1, B 2 05
-(2B/1 phr. 1)
-13. n.t. : 22/2, 26/6; a. : 24/3e
-14. n.t. : 14/2, 52
-15. n. : 25C
-16. n.t. : 50/2b, 62/4, 71/3, 75/4
 
 Date
 d'adoption
@@ -1196,6 +1195,40 @@ vigueur
 27.01.2016
 29.08.2016
 
+Source SILGENEVE PUBLIC, 18
+
+rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+36/4, 36/5, 37/1, 38, 39/1, 39/2, 40/1,
+40/3, 40/4, 40/6, 41/3, 42/4, 43/4, 44,
+45/2, 45/4, 46/3, 49/2, 49/3, 50/3, 51/3,
+52/4, 52/5, 52/6, 52/7, 56/4, 59/3b, 61,
+62/1, 62/3, 63/2, 64, 65, 66, 68, 70/1,
+71/2, 71/4, 73/1, 74/2, 75/3a, 75/4, 76/2,
+76/5b;
+a. : 18, 26, 33, 67/3
+9. n.t. : 4°cons.
+10. n. : 4/3
+11. n. : (d. : 25-25A >> 25A-26) 25, 25B,
+79/4;
+n.t. : 25A (note)
+12. n.t. : rectification selon 7C/1, B 2 05
+(2B/1 phr. 1)
+13. n.t. : 22/2, 26/6; a. : 24/3e
+14. n.t. : 14/2, 52
+15. n. : 25C
+16. n.t. : 50/2b, 62/4, 71/3, 75/4
+17. n. : 79/5, 79/6, 79/7;
+n.t. : 25, 25A;
+a. : 25B (d. : 25C >> 25B)
+18. n.t : 2/2b, 5/1, 8, 10, 11, 24/3, 30, 32,
+44/1, 44/2, 44/3, 46/2, 47/1, 47/5, 61/1,
+61/2, 61/5, 62/1, 62/3a, 62/4, 63, 65, 66,
+67A, 70/1, 70/3, 72 (note), 72 phr. 1,
+72/d, 73/1, 74/1, 74/2, 75/1, 75/3a, 75/4,
+76/1;
+a. : 9
+19. n. : 63A; n.t. : 77/1
+
 29.06.2016
 11.01.2017
 07.02.2018
@@ -1212,31 +1245,20 @@ vigueur
 09.06.2021
 23.06.2021
 18.12.2024
+18.06.2025
 
 02.09.2020
 16.06.2021
 30.06.2021
 01.01.2025
-Source SILGENEVE PUBLIC, 18
-
-rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-17. n. : 79/5, 79/6, 79/7;
-n.t. : 25, 25A;
-a. : 25B (d. : 25C >> 25B)
-18. n.t : 2/2b, 5/1, 8, 10, 11, 24/3, 30, 32,
-44/1, 44/2, 44/3, 46/2, 47/1, 47/5, 61/1,
-61/2, 61/5, 62/1, 62/3a, 62/4, 63, 65, 66,
-67A, 70/1, 70/3, 72 (note), 72 phr. 1,
-72/d, 73/1, 74/1, 74/2, 75/1, 75/3a, 75/4,
-76/1;
-a. : 9
-
-18.06.2025
-
 18.08.2025
 
 22.04.2026
 
 29.04.2026
+
+17.06.2026
+
+10.08.2026
 
 Source SILGENEVE PUBLIC, 19
