@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Ordinanza del 12 agosto 2015 che istituisce provvedimenti nei confronti della Repubblica del Sudan del Sud"
 lang: "it"
-version: "2025-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20250820/it/xml/fedlex-data-admin-ch-eli-cc-2015-532-20250820-it-xml.xml"
+version: "2026-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20260811/it/xml/fedlex-data-admin-ch-eli-cc-2015-532-20260811-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>della Repubblica del Sudan del Sud
 
-del 12 agosto 2015 (Stato 20 agosto 2025)
+del 12 agosto 2015 (Stato 11 agosto 2026)
 
 Il Consiglio federale svizzero,
 
@@ -196,4 +196,4 @@ Allegato 2
 [^22]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/26 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^23]: Le liste sono consultabili al seguente indirizzo Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > South Sudan Sanctions Committee > Sanctions List Materials.
 [^24]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^25]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/516 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^25]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/411 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
