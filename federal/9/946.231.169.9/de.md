@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Verordnung vom 12. August 2015 über Massnahmen gegenüber der Republik Südsudan"
 lang: "de"
-version: "2025-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20250820/de/xml/fedlex-data-admin-ch-eli-cc-2015-532-20250820-de-xml.xml"
+version: "2026-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20260811/de/xml/fedlex-data-admin-ch-eli-cc-2015-532-20260811-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber der Republik Südsudan
 
-vom 12. August 2015 (Stand am 20. August 2025)
+vom 12. August 2015 (Stand am 11. August 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -196,4 +196,4 @@ Anhang 2
 [^22]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/26 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^23]: Die Listen sind im Internet unter folgender Adresse abrufbar: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions concernant le Soudan du Sud > Matériaux relatifs à la liste de sanctions.
 [^24]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
-[^25]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/516 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^25]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/411 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
