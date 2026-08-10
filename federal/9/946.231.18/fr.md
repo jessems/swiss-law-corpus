@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordonnance du 25 mai 2005 instituant des mesures à l'encontre du Soudan"
 lang: "fr"
-version: "2026-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20260605/fr/xml/fedlex-data-admin-ch-eli-cc-2005-371-20260605-fr-xml-1.xml"
+version: "2026-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20260811/fr/xml/fedlex-data-admin-ch-eli-cc-2005-371-20260811-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre du Soudan
 
-du 25 mai 2005 (État le 5 juin 2026)
+du 25 mai 2005 (État le 11 août 2026)
 
 Le Conseil fédéral suisse,
 
@@ -191,4 +191,4 @@ Annexe 2
 [^21]: Introduit par le le ch. I 9 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 [^22]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/securitycouncil/fr/ > Organes subsidiaires > Sanctions > Comité des sanctions concernant le Soudan > Matériaux relatifs à la liste de sanctions.
 [^23]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch/seco > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-[^24]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/283 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^24]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/413 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
