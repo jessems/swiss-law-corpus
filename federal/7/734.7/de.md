@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)"
 short: "StromVG"
 lang: "de"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2007-418-20260401-de-xml-1.xml"
+version: "2026-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20260813/de/xml/fedlex-data-admin-ch-eli-cc-2007-418-20260813-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Stromversorgung
 
 (Stromversorgungsgesetz, StromVG)
 
-vom 23. März 2007 (Stand am 1. April 2026)
+vom 23. März 2007 (Stand am 13. August 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1160,7 +1160,7 @@ Neuer Speichersee Trift, neue Fassung des Steingletschers, neue unterirdische Ze
 [^11]: Fassung gemäss Ziff. I 2 des BG vom 23. Dez. 2011, in Kraft seit 1. Juli 2012 (AS 2012 3229; BBl 2011 2901 3907).
 [^12]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
 [^13]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
-[^14]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
+[^14]: Eingefügt durch Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666). Die Berichtigung der RedK der BVers vom 12. Aug. 2026, publiziert am 13. Aug. 2026 betrifft nur den italienischen Text (AS 2026 418).
 [^15]: Fassung gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
 [^16]: Fassung des ersten und zweiten Satzes gemäss Ziff. I 2 des BG vom 29. Sept. 2023 über eine sichere Stromversorgung mit erneuerbaren Energien, in Kraft seit 1. Jan. 2025 (AS 2024 679; BBl 2021 1666).
 [^17]: Fassung gemäss Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
