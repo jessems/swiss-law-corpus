@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl)"
 short: "LAEl"
 lang: "it"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20260401/it/xml/fedlex-data-admin-ch-eli-cc-2007-418-20260401-it-xml-1.xml"
+version: "2026-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20260813/it/xml/fedlex-data-admin-ch-eli-cc-2007-418-20260813-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sull’approvvigionamento elettrico
 
 (LAEl)
 
-del 23 marzo 2007 (Stato 1° aprile 2026)
+del 23 marzo 2007 (Stato 13 agosto 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -96,11 +96,11 @@ Nella presente legge s’intende per:[^4]
 
 <sup>2</sup> Sono consumatori fissi finali ai sensi del presente articolo le economie domestiche e gli altri consumatori finali con un consumo annuo inferiore a 100 MWh per centro di consumo.
 
-<sup>2bis</sup> Nel servizio universale i gestori delle reti di distribuzione offrono come standard un prodotto elettrico basato in particolare sull’impiego delle energie rinnovabili (prodotto elettrico standard).[^14]
+<sup>2bis</sup> Nel servizio universale i gestori delle reti di distribuzione offrono come standard un prodotto elettrico basato in particolare sull’impiego delle energie rinnovabili indigene (prodotto elettrico standard).[^14]
 
 <sup>3</sup> I gestori delle reti di distribuzione fissano, nei loro comprensori, un tariffario unitario per i consumatori fissi finali che hanno un profilo di consumo equivalente e ricevono energia elettrica dello stesso livello di tensione. I tariffari per l’energia elettrica sono fissi per almeno un anno e sono pubblicati suddivisi in «utilizzazione della rete», «fornitura di energia», «tasse» e «prestazioni a enti pubblici».
 
-<sup>4</sup> Per determinare la componente tariffaria relativa all’utilizzazione della rete si applicano gli articoli 14 e 15.[^15] Per determinare la componente tariffaria relativa all’utilizzazione della rete si applicano gli articoli 14–15*a*. Per la componente tariffaria relativa alla fornitura di energia il gestore della rete di distribuzione tiene una contabilità per unità finali di imputazione.[^16]
+<sup>4</sup> Per determinare la componente tariffaria relativa all’utilizzazione della rete si applicano gli articoli 14–15*a*. Per la componente tariffaria relativa alla fornitura di energia il gestore della rete di distribuzione tiene una contabilità per unità finali di imputazione.[^15] L’eventuale immissione di energia da parte deiconsumatori finali fissi non può essere presa in considerazione nel fissare la componente tariffaria relativa alla fornitura di energia.[^16]
 
 <sup>5</sup>
 
@@ -1160,9 +1160,9 @@ Nuovo bacino di accumulazione di Trift, nuova captazione Steingletscher, nuova c
 [^11]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
 [^12]: Nuovo testo giusta la cifra I n. 2 della LF del 23 dic. 2011, in vigore dal 1° lug. 2012 (RU 2012 3229; FF 2011 2641 3551).
 [^13]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^14]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^15]: Nuovo testo giusta l’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^16]: Nuovo testo del secondo e terzo per. giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^14]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666). Correzione della CdR dell’AF del 12 ago. 2026, pubblicata il 13 ago. 2026 (RU 2026 418).
+[^15]: Nuovo testo del secondo e terzo per. giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^16]: Nuovo testo giusta l’all. n. II 9 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
 [^17]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
 [^18]: RS 730.0
 [^19]: Introdotto dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche (RU 2019 1349; FF 2016 3393). Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).

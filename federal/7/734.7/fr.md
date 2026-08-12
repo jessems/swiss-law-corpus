@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Loi du 23 mars 2007 sur l'approvisionnement en électricité (LApEl)"
 short: "LApEl"
 lang: "fr"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20260401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-418-20260401-fr-xml-1.xml"
+version: "2026-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20260813/fr/xml/fedlex-data-admin-ch-eli-cc-2007-418-20260813-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi <br>sur l’approvisionnement en électricité
 
 (LApEl)
 
-du 23 mars 2007 (État le 1<sup>er</sup> avril 2026)
+du 23 mars 2007 (État le 13 août 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1160,7 +1160,7 @@ Nouveau lac d’accumulation de Trift, nouveau captage dans le Steingletscher, n
 [^9]: Introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
 [^10]: Nouvelle teneur selon le ch. I 2 de la LF du 23 déc. 2011, en vigueur depuis le 1er juillet 2012 (RO 2012 3229; FF 2011 2711 3659).
 [^11]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^12]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^12]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666). Erratum de la CdR de l’Ass. féd. du 12 août 2026, publié le 13 août 2026, ne concerne que le texte italien (RO 2026 418).
 [^13]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
 [^14]: Nouvelle teneur selon l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
 [^15]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
