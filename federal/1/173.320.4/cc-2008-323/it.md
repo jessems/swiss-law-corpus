@@ -4,8 +4,8 @@ sr: "173.320.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/323"
 title: "Regolamento del 21 febbraio 2008 del Tribunale amministrativo federale concernente l'informazione"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2008-323-20220701-it-xml-6.xml"
+version: "2026-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20260815/it/xml/fedlex-data-admin-ch-eli-cc-2008-323-20260815-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Regolamento<br>del Tribunale amministrativo federale<br>concernente l’informazione
 
-del 21 febbraio 2008 (Stato 1° luglio 2022)
+del 21 febbraio 2008 (Stato 15 agosto 2026)
 
 Il Tribunale amministrativo federale,
 
@@ -51,7 +51,7 @@ Il Tribunale dispone di un ufficio stampa in seno al segretariato generale.
 
 <sup>1</sup> Il Tribunale pubblica le proprie decisioni sia in una banca dati elettronica delle decisioni sia in una raccolta ufficiale. Le decisioni pronunciate in applicazione dell’articolo 36*b* LTAF e dell’articolo 43*b* LPGA[^5] non vengono pubblicate.[^6]
 
-<sup>2</sup> La raccolta ufficiale delle decisioni del Tribunale «Decisioni del Tribunale amministrativo federale (DTAF)» è messa a disposizione su carta stampata e in formato elettronico.
+<sup>2</sup> La raccolta ufficiale delle decisioni del Tribunale «Decisioni del Tribunale amministrativo federale (DTAF)» è messa a disposizione in formato elettronico. Il volume annuale può essere messo a disposizione su carta stampata.[^7]
 
 ###### Art. 6 Banca dati delle decisioni
 
@@ -70,7 +70,7 @@ Il Tribunale dispone di un ufficio stampa in seno al segretariato generale.
 Nella raccolta ufficiale delle decisioni del Tribunale sono pubblicate le decisioni passate in giudicato:
 
 - a. riguardanti questioni di diritto giudicate in base alla procedura di cui all’articolo 25 LTAF; oppure
-- b. che hanno una notevole importanza per l’elaborazione del diritto giudiziale o per altri motivi.[^7]
+- b. che hanno una notevole importanza per l’elaborazione del diritto giudiziale o per altri motivi.[^8]
 
 <sup>1bis</sup>
 
@@ -78,9 +78,9 @@ Devono essere rispettati i seguenti principi:
 
 - a. ogni decisione è preceduta da un riassunto del contenuto (regesto) nelle tre lingue ufficiali; le decisioni in romancio sono precedute anche da un regesto in romancio;
 - b. gli elementi di fatto necessari per la comprensione dei considerandi di diritto sono presentati in forma essenziale;
-- c. i considerandi di diritto sono, se necessario, abbreviati oppure pubblicati solo parzialmente.[^8]
+- c. i considerandi di diritto sono, se necessario, abbreviati oppure pubblicati solo parzialmente.[^9]
 
-<sup>2</sup> L’accesso alla raccolta ufficiale delle decisioni del Tribunale è soggetto a pagamento. L’accesso alla raccolta ufficiale delle decisioni del Tribunale in forma elettronica può essere soggetto a pagamento.
+<sup>2</sup> L’accesso alla raccolta ufficiale delle decisioni del Tribunale in formato elettronico è gratuito. Il volume annuale su carta stampata è a pagamento.[^10]
 
 ###### Art. 8 Anonimizzazione
 
@@ -94,13 +94,13 @@ Devono essere rispettati i seguenti principi:
 
 <sup>1</sup> La Conferenza dei presidenti istituisce una commissione di redazione al fine di garantire l’uniformità della raccolta ufficiale delle decisioni del Tribunale. La commissione di redazione si compone di un rappresentante di ciascuna corte. La Conferenza dei presidenti elegge i rappresentanti per un periodo di due anni su proposta delle corti. La rappresentanza linguistica deve essere equilibrata. La commissione di redazione si costituisce autonomamente.
 
-<sup>2</sup> ...[^9]
+<sup>2</sup> ...[^11]
 
-<sup>3</sup> La commissione di redazione si adopera affinché le decisioni siano pubblicate in modo coordinato e uniforme. A tal fine emana delle direttive che sottopone per approvazione alla Conferenza dei presidenti.[^10]
+<sup>3</sup> La commissione di redazione si adopera affinché le decisioni siano pubblicate in modo coordinato e uniforme. A tal fine emana delle direttive che sottopone per approvazione alla Conferenza dei presidenti.[^12]
 
 <sup>4</sup> I membri della commissione di redazione sono sgravati dall’attività giurisprudenziale nella misura in cui lo richiedono i compiti che sono chiamati a svolgere nella commissione stessa.
 
-###### Art. 9a[^11] Competenze e procedura per la pubblicazione nella raccolta ufficiale delle decisioni del Tribunale
+###### Art. 9a[^13] Competenze e procedura per la pubblicazione nella raccolta ufficiale delle decisioni del Tribunale
 
 <sup>1</sup> Le decisioni riguardanti questioni di diritto giudicate in base alla procedura di cui all’articolo 25 LTAF devono essere sottoposte alla commissione di redazione ai fini della pubblicazione. Negli altri casi decidono le corti se sottoporre una decisione alla commissione di redazione ai fini della pubblicazione. La commissione di redazione può proporre essa stessa la pubblicazione di una determinata decisione.
 
@@ -112,19 +112,19 @@ Devono essere rispettati i seguenti principi:
 
 ###### Art. 10 Informazioni
 
-Chi desidera un’informazione può rivolgere una richiesta all’ufficio stampa in seno al segretariato generale. L’ufficio stampa rilascia l’informazione auspicata oppure trasmette la richiesta al servizio competente.
+Chi desidera un’informazione può rivolgere una richiesta all’ufficio stampa in seno al segretariato generale. L’ufficio stampa risponde alla richiesta o la trasmette al servizio competente.[^14]
 
 ###### Art. 11 Accesso a documenti ufficiali
 
-<sup>1</sup> L’organo competente riguardo a un documento ufficiale può permetterne la consultazione ai sensi della legge del 17 dicembre 2004[^12] sulla trasparenza. Di regola, la risposta è data oralmente alle richieste orali e per scritto alle richieste scritte.
+<sup>1</sup> L’organo competente riguardo a un documento ufficiale può permetterne la consultazione ai sensi della legge del 17 dicembre 2004[^15] sulla trasparenza. Di regola, la risposta è data oralmente alle richieste orali e per scritto alle richieste scritte.
 
 <sup>2</sup> Se il diritto di accesso è limitato, differito o negato, la richiesta viene trasmessa alla Commissione amministrativa. Non si compie alcun tentativo di conciliazione.
 
-<sup>3</sup> La Commissione amministrativa evade le richieste scritte mediante una decisione ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^13] sulla procedura amministrativa.
+<sup>3</sup> La Commissione amministrativa evade le richieste scritte mediante una decisione ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^16] sulla procedura amministrativa.
 
-<sup>4</sup> L’incaricato della protezione dei dati del Tribunale funge da consulente e da interlocutore ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 2006[^14] sulla trasparenza. Egli è anche responsabile della redazione del rapporto previsto dall’articolo 19 della legge del 17 dicembre 2004 sulla trasparenza.
+<sup>4</sup> L’incaricato della protezione dei dati del Tribunale funge da consulente e da interlocutore ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 2006[^17] sulla trasparenza. Egli è anche responsabile della redazione del rapporto previsto dall’articolo 19 della legge del 17 dicembre 2004 sulla trasparenza.
 
-<sup>5</sup> La riscossione delle tasse di giustizia è retta dalle disposizioni del Regolamento del 21 febbraio 2008[^15] sulle tasse amministrative del Tribunale amministrativo federale. Laddove il regolamento è silente, le tasse di giustizia si basano sulla Tariffa degli emolumenti in allegato all’ordinanza del 24 maggio 2006 sulla trasparenza.
+<sup>5</sup> La riscossione delle tasse di giustizia è retta dalle disposizioni del Regolamento del 21 febbraio 2008[^18] sulle tasse amministrative del Tribunale amministrativo federale. Laddove il regolamento è silente, le tasse di giustizia si basano sulla Tariffa degli emolumenti in allegato all’ordinanza del 24 maggio 2006 sulla trasparenza.
 
 <sup>6</sup> Per il resto, l’ordinanza del 24 maggio 2006 sulla trasparenza si applica per analogia.
 
@@ -136,7 +136,7 @@ Chi informa sulla giurisprudenza del Tribunale deve avere riguardo nei confronti
 
 ###### Art. 13 Accreditamento
 
-<sup>1</sup> I giornalisti che vogliono riferire con regolarità sull’attività giudiziaria del Tribunale per dei media pubblicati o con sede in Svizzera, possono presentare richiesta scritta di accreditamento al segretariato generale. La richiesta può limitarsi alla cronaca sulla giurisprudenza di singole corti.
+<sup>1</sup> I giornalisti che vogliono riferire con regolarità sull’attività giudiziaria del Tribunale per dei media pubblicati o con sede in Svizzera, possono presentare richiesta di accreditamento al segretariato generale.[^19]
 
 <sup>2</sup>
 
@@ -147,36 +147,34 @@ L’accreditamento è concesso se:
 
 <sup>3</sup> L’accreditamento può essere negato se sussistono seri dubbi quanto alla fidatezza del richiedente.
 
+<sup>4</sup> Il Tribunale gestisce un sistema d’informazione per l’accreditamento.[^20]
+
 ###### Art. 14 Durata e revoca dell’accreditamento
 
-<sup>1</sup> L’accreditamento è concesso per un periodo di quattro anni, oppure nel corso di un tale periodo per il resto del quadriennio. I giornalisti devono presentare tempestivamente una domanda di rinnovo dell’accreditamento.
+<sup>1</sup> L’accreditamento è concesso a tempo indeterminato. I giornalisti sono responsabili dell’aggiornamento dei propri dati di accreditamento.[^21]
 
 <sup>2</sup> Il segretariato generale revoca l’accreditamento quando i presupposti dell’accreditamento non sono più dati.
 
-###### Art. 15 Tessera di legittimazione
+###### Art. 15[^22]
 
-<sup>1</sup> I giornalisti accreditati ricevono una tessera di legittimazione.
-
-<sup>2</sup> La tessera deve essere riconsegnata subito dopo la scadenza o la revoca dell’accreditamento.
-
-###### Art. 16 Prestazioni del Tribunale
+###### Art. 16[^23] Prestazioni del Tribunale
 
 <sup>1</sup>
 
 I giornalisti accreditati ricevono dal Tribunale le seguenti prestazioni:
 
 - a. la comunicazione delle date delle pubbliche udienze;
-- b. su richiesta, la comunicazione della fattispecie delle cause per le quali è previsto un dibattimento pubblico oppure la deliberazione pubblica della sentenza;
-- c. l’invio delle decisioni di cui è prevista la pubblicazione nella raccolta ufficiale delle decisioni del Tribunale;
-- d. l’invio delle decisioni che, secondo i giornalisti o il Tribunale, presentano un particolare interesse per il pubblico;
-- e. su richiesta, la comunicazione dello stadio in cui si trova la procedura (effetto sospensivo, sospensione, riapertura), nella misura in cui il presidente della corte rispettivamente della camera ha dato il proprio accordo;
-- f. l’invio del rapporto di gestione prima della sua pubblicazione;
-- g. l’invio dei comunicati stampa;
-- h. l’accesso gratuito mediante codice personale alle banche dati normalmente soggette a pagamento.
+- b. la comunicazione della fattispecie delle cause per le quali è previsto un dibattimento pubblico oppure la deliberazione pubblica della sentenza;
+- c. la messa a disposizione delle decisioni di cui è prevista la pubblicazione nella raccolta ufficiale delle decisioni del Tribunale;
+- d. la messa a disposizione delle decisioni che, secondo i giornalisti o il Tribunale, presentano un particolare interesse per il pubblico;
+- e. l’invio del rapporto di gestione prima della sua pubblicazione;
+- f. l’invio dei comunicati stampa.
 
-<sup>2</sup> L’invio delle decisioni ai sensi del capoverso 1 lettera c avviene prima della loro pubblicazione nella banca dati elettronica; se necessario deve essere fissato un periodo di attesa.
+<sup>2</sup> La messa a disposizione delle decisioni ai sensi del capoverso 1 lettera c avviene prima della loro pubblicazione nella banca dati elettronica; se necessario deve essere fissato un periodo di attesa.
 
-<sup>3</sup> L’invio delle decisioni ai sensi del capoverso 1 lettera d avviene, di regola, contemporaneamente alla spedizione delle decisioni alle parti e mediante fissazione di un periodo di attesa.
+<sup>3</sup> La messa a disposizione delle decisioni ai sensi del capoverso 1 lettera d avviene, di regola, contemporaneamente alla spedizione delle decisioni alle parti e mediante fissazione di un periodo di attesa.
+
+<sup>4</sup> Il Tribunale può gestire un sistema d’informazione per prestare i servizi di cui al capoverso 1.
 
 ###### Art. 17 Periodo di attesa
 
@@ -190,13 +188,13 @@ I giornalisti accreditati ricevono dal Tribunale le seguenti prestazioni:
 
 <sup>1</sup> I giornalisti accreditati che violano colpevolmente il presente regolamento possono essere ammoniti.
 
-<sup>2</sup> In casi gravi, l’accreditamento può essere revocato temporaneamente o definitivamente.
+<sup>2</sup> In casi gravi o a seguito di ripetute violazioni, l’accreditamento può essere revocato temporaneamente o a tempo indeterminato.[^24]
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 19 Diritto previgente: abrogazione
 
-Il regolamento del Tribunale amministrativo federale dell’11 dicembre 2006[^16] concernente l’informazione è abrogato.
+Il regolamento del Tribunale amministrativo federale dell’11 dicembre 2006[^25] concernente l’informazione è abrogato.
 
 ###### Art. 20 Entrata in vigore
 
@@ -204,17 +202,26 @@ Il presente regolamento entra in vigore il 1° giugno 2008.
 
 [^1]: RS 173.32
 [^2]: RS 830.1
-[^3]: Nuovo testo giusta il n. I della D del TAF del 2 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 677).
-[^4]: Nuovo testo giusta il n. I della D del TAF del 21 mar. 2017, in vigore dal 1° set. 2017 (RU 2017 3809).
+[^3]: Nuovo testo giusta la cifra I della D del TAF del 2 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 677).
+[^4]: Nuovo testo giusta la cifra I della D del TAF del 21 mar. 2017, in vigore dal 1° set. 2017 (RU 2017 3809).
 [^5]: RS 830.1
-[^6]: Nuovo testo giusta il n. I della D del TAF del 2 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 677).
-[^7]: Nuovo testo giusta il n. I della D del TAF del 22 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 360).
-[^8]: Introdotto dal n. I della D del TAF del 22 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 360).
-[^9]: Abrogato dal n. I della D del TAF del 22 mar. 2022, con effetto dal 1° lug. 2022 (RU 2022 360).
-[^10]: Nuovo testo giusta il n. I della D del TAF del 22 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 360).
-[^11]: Introdotto dal n. I della D del TAF del 22 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 360).
-[^12]: RS 152.3
-[^13]: RS 172.021
-[^14]: RS 152.31
-[^15]: RS 173.320.3
-[^16]: [RU 2006 5315]
+[^6]: Nuovo testo giusta la cifra I della D del TAF del 2 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 677).
+[^7]: Nuovo testo giusta la cifra I della D del TAF del 1° lug. 2026, in vigore dal 15 ago. 2026 (RU 2026 378).
+[^8]: Nuovo testo giusta la cifra I della D del TAF del 22 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 360).
+[^9]: Introdotto dalla cifra I della D del TAF del 22 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 360).
+[^10]: Nuovo testo giusta la cifra I della D del TAF del 1° lug. 2026, in vigore dal 15 ago. 2026 (RU 2026 378).
+[^11]: Abrogato dalla cifra I della D del TAF del 22 mar. 2022, con effetto dal 1° lug. 2022 (RU 2022 360).
+[^12]: Nuovo testo giusta la cifra I della D del TAF del 22 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 360).
+[^13]: Introdotto dalla cifra I della D del TAF del 22 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 360).
+[^14]: Nuovo testo del secondo periodo giusta la cifra I della D del TAF del 1° lug. 2026, in vigore dal 15 ago. 2026 (RU 2026 378).
+[^15]: RS 152.3
+[^16]: RS 172.021
+[^17]: RS 152.31
+[^18]: RS 173.320.3
+[^19]: Nuovo testo giusta la cifra I della D del TAF del 1° lug. 2026, in vigore dal 15 ago. 2026 (RU 2026 378).
+[^20]: Introdotto dalla cifra I della D del TAF del 1° lug. 2026, in vigore dal 15 ago. 2026 (RU 2026 378).
+[^21]: Nuovo testo giusta la cifra I della D del TAF del 1° lug. 2026, in vigore dal 15 ago. 2026 (RU 2026 378).
+[^22]: Abrogato dalla cifra I della D del TAF del 1° lug. 2026, con effetto dal 15 ago. 2026 (RU 2026 378).
+[^23]: Nuovo testo giusta la cifra I della D del TAF del 1° lug. 2026, in vigore dal 15 ago. 2026 (RU 2026 378).
+[^24]: Nuovo testo giusta la cifra I della D del TAF del 1° lug. 2026, in vigore dal 15 ago. 2026 (RU 2026 378).
+[^25]: [RU 2006 5315]

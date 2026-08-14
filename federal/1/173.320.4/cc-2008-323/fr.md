@@ -4,8 +4,8 @@ sr: "173.320.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/323"
 title: "Règlement du 21 février 2008 du Tribunal administratif fédéral relatif à l'information"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-323-20220701-fr-xml-6.xml"
+version: "2026-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20260815/fr/xml/fedlex-data-admin-ch-eli-cc-2008-323-20260815-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Règlement<br>du Tribunal administratif fédéral relatif à l’information
 
-du 21 février 2008 (État le 1<sup>er</sup> juillet 2022)
+du 21 février 2008 (État le 15 août 2026)
 
 Le Tribunal administratif fédéral,
 
@@ -51,7 +51,7 @@ Le tribunal dispose d’un service de presse rattaché au Secrétariat général
 
 <sup>1</sup> Le tribunal publie ses arrêts dans une banque de données électronique et dans un recueil officiel. Les arrêts rendus en application de l’art. 36*b* LTAF et de l’art. 43*b* LPGA[^5] ne sont pas publiés.[^6]
 
-<sup>2</sup> Le recueil officiel des arrêts du tribunal «Arrêts du Tribunal administratif fédéral suisse (ATAF)» est publié sur papier et sous forme électronique.
+<sup>2</sup> Le recueil officiel des arrêts du tribunal «Arrêts du Tribunal administratif fédéral suisse (ATAF)» est publié sous forme électronique. Le volume annuel peut être publié sous forme imprimée.[^7]
 
 ###### Art. 6 Banque de données des arrêts
 
@@ -70,7 +70,7 @@ Le tribunal dispose d’un service de presse rattaché au Secrétariat général
 Sont publiés dans le recueil officiel des arrêts du tribunal les arrêts entrés en force:
 
 - a. qui portent sur une question juridique tranchée conformément à l’art. 25 LTAF, ou
-- b. qui ont une portée significative, notamment pour le développement du droit.[^7]
+- b. qui ont une portée significative, notamment pour le développement du droit.[^8]
 
 <sup>1bis</sup>
 
@@ -78,9 +78,9 @@ Les principes suivants s’appliquent:
 
 - a. la décision est précédée d’un sommaire (regeste) dans les trois langues officielles; s’agissant des arrêts rendus en romanche, le sommaire doit également être publié dans cette langue;
 - b. les éléments de l’état de fait nécessaires à la compréhension des considérants en droit sont résumés à l’essentiel;
-- c. les considérants en droit sont abrégés si nécessaire ou ne sont que partiellement publiés.[^8]
+- c. les considérants en droit sont abrégés si nécessaire ou ne sont que partiellement publiés.[^9]
 
-<sup>2</sup> L’accès au recueil officiel des arrêts du tribunal sur papier est payant. L’accès au recueil officiel des arrêts du tribunal sous forme électronique peut être payant.
+<sup>2</sup> L’accès au recueil officiel des arrêts du tribunal sous forme électronique est gratuit. Le volume annuel sous forme imprimée est payant.[^10]
 
 ###### Art. 8 Anonymisation
 
@@ -94,13 +94,13 @@ Les principes suivants s’appliquent:
 
 <sup>1</sup> La Conférence des présidents nomme une Commission de rédaction, chargée de veiller à l’uniformité du recueil officiel des arrêts du tribunal. La commission est constituée d’un représentant de chaque cour. Ses membres sont proposés par la cour à laquelle ils appartiennent et nommés par la Conférence des présidents pour une période de deux ans. La représentation linguistique doit être équilibrée. La commission s’organise elle-même.
 
-<sup>2</sup> ...[^9]
+<sup>2</sup> ...[^11]
 
-<sup>3</sup> La Commission de rédaction veille à ce que les arrêts soient publiés de manière coordonnée et uniforme. Elle édicte à cet effet des directives qu’elle soumet pour approbation à la Conférence des présidents.[^10]
+<sup>3</sup> La Commission de rédaction veille à ce que les arrêts soient publiés de manière coordonnée et uniforme. Elle édicte à cet effet des directives qu’elle soumet pour approbation à la Conférence des présidents.[^12]
 
 <sup>4</sup> Les membres de la Commission de rédaction sont déchargés de leurs tâches judiciaires, dans la mesure où l’accomplissement de leur activité l’exige.
 
-###### Art. 9a[^11] Compétences et procédure relatives à la publication dans le recueil officiel des arrêts du tribunal
+###### Art. 9a[^13] Compétences et procédure relatives à la publication dans le recueil officiel des arrêts du tribunal
 
 <sup>1</sup> Les arrêts portant sur les questions juridiques tranchées conformément à l’art. 25 LTAF sont transmis à la Commission de rédaction, en vue de leur publication. Dans tous les autres cas, il revient aux cours de décider des arrêts qu’elles proposent à la Commission de rédaction de publier. La Commission de rédaction peut elle-même proposer la publication d’un arrêt déterminé.
 
@@ -116,15 +116,15 @@ Quiconque souhaite un renseignement doit en faire la demande au service de press
 
 ###### Art. 11 Accès aux documents officiels
 
-<sup>1</sup> L’organe responsable d’un document officiel peut en autoriser l’accès conformément à la loi du 17 décembre 2004 sur la transparence[^12]. En règle générale, il est répondu par oral aux demandes orales et par écrit aux demandes écrites.
+<sup>1</sup> L’organe responsable d’un document officiel peut en autoriser l’accès conformément à la loi du 17 décembre 2004 sur la transparence[^14]. En règle générale, il est répondu par oral aux demandes orales et par écrit aux demandes écrites.
 
 <sup>2</sup> Si l’accès doit être limité, différé ou refusé, la demande est transmise à la Commission administrative. La procédure de médiation est exclue.
 
-<sup>3</sup> La Commission administrative se prononce sur les demandes écrites en rendant une décision au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^13].
+<sup>3</sup> La Commission administrative se prononce sur les demandes écrites en rendant une décision au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^15].
 
-<sup>4</sup> Le préposé à la protection des données du tribunal exerce la fonction de conseiller à la transparence au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transparence[^14]. Il lui incombe également de faire rapport au sens de l’art. 19 de la loi du 17 décembre 2004 sur la transparence.
+<sup>4</sup> Le préposé à la protection des données du tribunal exerce la fonction de conseiller à la transparence au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transparence[^16]. Il lui incombe également de faire rapport au sens de l’art. 19 de la loi du 17 décembre 2004 sur la transparence.
 
-<sup>5</sup> La perception d’émoluments est régie par le règlement du 21 février 2008 sur les émoluments administratifs du Tribunal administratif fédéral[^15]. Si le règlement ne prévoit aucune disposition applicable en la matière, le tarif des émoluments annexé à l’ordonnance du 24 mai 2006 sur la transparence s’applique.
+<sup>5</sup> La perception d’émoluments est régie par le règlement du 21 février 2008 sur les émoluments administratifs du Tribunal administratif fédéral[^17]. Si le règlement ne prévoit aucune disposition applicable en la matière, le tarif des émoluments annexé à l’ordonnance du 24 mai 2006 sur la transparence s’applique.
 
 <sup>6</sup> Pour le reste, l’ordonnance du 24 mai 2006 sur la transparence s’applique par analogie.
 
@@ -136,7 +136,7 @@ Quiconque tient la chronique de l’activité judiciaire du tribunal est tenu de
 
 ###### Art. 13 Accréditation
 
-<sup>1</sup> Les journalistes qui entendent tenir régulièrement la chronique de l’activité judiciaire du tribunal pour les médias paraissant ou établis en Suisse doivent demander leur accréditation par écrit au Secrétariat général. La demande peut se limiter à la chronique de l’activité judiciaire de certaines cours.
+<sup>1</sup> Les journalistes qui entendent tenir régulièrement la chronique de l’activité judiciaire du tribunal pour les médias paraissant ou établis en Suisse doivent demander leur accréditation au Secrétariat général.[^18]
 
 <sup>2</sup>
 
@@ -147,36 +147,34 @@ L’accréditation est accordée si:
 
 <sup>3</sup> L’accréditation peut être refusée lorsqu’il existe de sérieux doutes que celui qui la sollicite n’est pas digne de confiance.
 
+<sup>4</sup> Le tribunal gère un système d’information pour l’accréditation.[^19]
+
 ###### Art. 14 Durée et révocation de l’accréditation
 
-<sup>1</sup> L’accréditation est accordée pour une période de quatre ans ou, si celle-ci a déjà commencé, pour la durée restante. Les journalistes doivent demander à temps le renouvellement de leur accréditation.
+<sup>1</sup> L’accréditation est accordée pour une durée indéterminée. Les journalistes sont responsables de l’actualité des données relatives à leur accréditation.[^20]
 
 <sup>2</sup> Le Secrétariat général révoque l’accréditation lorsque les conditions de son octroi ne sont plus remplies.
 
-###### Art. 15 Carte de légitimation
+###### Art. 15[^21]
 
-<sup>1</sup> Les journalistes accrédités reçoivent une carte de légitimation.
-
-<sup>2</sup> La carte de légitimation doit être rendue immédiatement après la révocation ou l’expiration de l’accréditation.
-
-###### Art. 16 Prestations de services du tribunal
+###### Art. 16[^22] Prestations de services du tribunal
 
 <sup>1</sup>
 
 Le tribunal fournit les prestations de services suivantes aux journalistes accrédités:
 
 - a. communication des dates des audiences publiques;
-- b. sur demande, communication des faits concernant des affaires pour lesquelles des débats ou des délibérations publics sont inscrits à l’ordre du jour;
-- c. remise des arrêts dont la publication dans le recueil officiel des arrêts du tribunal est prévue;
-- d. remise des arrêts qui, du point de vue des journalistes ou du tribunal, présentent un intérêt particulier pour le public;
-- e. sur demande, renseignements sur l’avancement de la procédure (effet suspensif, désistement, reprise de cause), pour autant que le président de cour ou de chambre compétent ait donné son accord;
-- f. remise du rapport de gestion avant sa publication;
-- g. remise de communiqués de presse;
-- h. accès gratuit aux banques de données payantes, à l’aide d’un code personnel.
+- b. communication des faits concernant des affaires pour lesquelles des débats ou des délibérations publics sont inscrits à l’ordre du jour;
+- c. mise à disposition des arrêts dont la publication dans le recueil officiel des arrêts du tribunal est prévue;
+- d. mise à disposition des arrêts qui, du point de vue des journalistes ou du tribunal, présentent un intérêt particulier pour le public;
+- e. remise du rapport de gestion avant sa publication;
+- f. remise de communiqués de presse.
 
-<sup>2</sup> Les arrêts prévus à l’al. 1, let. c, sont remis avant leur publication dans la banque de données électronique; le cas échéant, un embargo est mis.
+<sup>2</sup> La mise à disposition des arrêts prévue à l’al. 1, let. c, a lieu avant leur publication dans la banque de données électronique; le cas échéant, un embargo est mis.
 
-<sup>3</sup> La remise des arrêts prévue à l’al. 1, let. d, a lieu en même temps que l’envoi des arrêts aux parties; un embargo est mis.
+<sup>3</sup> La mise à disposition des arrêts prévue à l’al. 1, let. d, a lieu en même temps que l’envoi des arrêts aux parties; un embargo est mis.
+
+<sup>4</sup> Le tribunal peut gérer un système d’information pour fournir les prestations prévues à l’al. 1.
 
 ###### Art. 17 Embargo
 
@@ -190,13 +188,13 @@ Le tribunal fournit les prestations de services suivantes aux journalistes accr�
 
 <sup>1</sup> Les journalistes accrédités qui enfreignent les dispositions du présent règlement de manière fautive peuvent faire l’objet d’un avertissement.
 
-<sup>2</sup> Dans les cas graves, l’accréditation peut être provisoirement suspendue ou définitivement révoquée.
+<sup>2</sup> En cas de violations graves ou répétées, l’accréditation peut être provisoirement suspendue ou révoquée pour une durée indéterminée.[^23]
 
 # Section 5 Dispositions finales
 
 ###### Art. 19 Abrogation du droit en vigueur
 
-Le règlement du 11 décembre 2006 du Tribunal administratif fédéral relatif à l’information[^16] est abrogé.
+Le règlement du 11 décembre 2006 du Tribunal administratif fédéral relatif à l’information[^24] est abrogé.
 
 ###### Art. 20 Entrée en vigueur
 
@@ -208,13 +206,21 @@ Le présent règlement entre en vigueur le 1<sup>er</sup> juin 2008.
 [^4]: Nouvelle teneur selon le ch. I du R du TAF du 21 mars 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3809).
 [^5]: RS 830.1
 [^6]: Nouvelle teneur selon le ch. I du R du TAF du 2 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 677).
-[^7]: Nouvelle teneur selon le ch. I du R du TAF du 22 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 360).
-[^8]: Introduit par le ch. I du R du TAF du 22 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 360).
-[^9]: Abrogé par le ch. I du R du TAF du 22 mars 2022, avec effet au 1er juil. 2022 (RO 2022 360).
-[^10]: Nouvelle teneur selon le ch. I du R du TAF du 22 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 360).
-[^11]: Introduit par le ch. I du R du TAF du 22 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 360).
-[^12]: RS 152.3
-[^13]: RS 172.021
-[^14]: RS 152.31
-[^15]: RS 173.320.3
-[^16]: [RO 2006 5315]
+[^7]: Nouvelle teneur selon le ch. I du R du TAF du 1er juil. 2026, en vigueur depuis le 15 août 2026 (RO 2026 378).
+[^8]: Nouvelle teneur selon le ch. I du R du TAF du 22 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 360).
+[^9]: Introduit par le ch. I du R du TAF du 22 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 360).
+[^10]: Nouvelle teneur selon le ch. I du R du TAF du 1er juil. 2026, en vigueur depuis le 15 août 2026 (RO 2026 378).
+[^11]: Abrogé par le ch. I du R du TAF du 22 mars 2022, avec effet au 1er juil. 2022 (RO 2022 360).
+[^12]: Nouvelle teneur selon le ch. I du R du TAF du 22 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 360).
+[^13]: Introduit par le ch. I du R du TAF du 22 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 360).
+[^14]: RS 152.3
+[^15]: RS 172.021
+[^16]: RS 152.31
+[^17]: RS 173.320.3
+[^18]: Nouvelle teneur selon le ch. I du R du TAF du 1er juil. 2026, en vigueur depuis le 15 août 2026 (RO 2026 378).
+[^19]: Introduit par le ch. I du R du TAF du 1er juil. 2026, en vigueur depuis le 15 août 2026 (RO 2026 378).
+[^20]: Nouvelle teneur selon le ch. I du R du TAF du 1er juil. 2026, en vigueur depuis le 15 août 2026 (RO 2026 378).
+[^21]: Abrogé par le ch. I du R du TAF du 1er juil. 2026, avec effet au 15 août 2026 (RO 2026 378).
+[^22]: Nouvelle teneur selon le ch. I du R du TAF du 1er juil. 2026, en vigueur depuis le 15 août 2026 (RO 2026 378).
+[^23]: Nouvelle teneur selon le ch. I du R du TAF du 1er juil. 2026, en vigueur depuis le 15 août 2026 (RO 2026 378).
+[^24]: [RO 2006 5315]
