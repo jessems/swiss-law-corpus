@@ -4,8 +4,8 @@ sr: "173.320.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/323"
 title: "Informationsreglement vom 21. Februar 2008 für das Bundesverwaltungsgericht"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2008-323-20220701-de-xml-6.xml"
+version: "2026-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20260815/de/xml/fedlex-data-admin-ch-eli-cc-2008-323-20260815-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Informationsreglement<br>für das Bundesverwaltungsgericht
 
-vom 21. Februar 2008 (Stand am 1. Juli 2022)
+vom 21. Februar 2008 (Stand am 15. August 2026)
 
 Das Bundesverwaltungsgericht,
 
@@ -51,7 +51,7 @@ Das Bundesverwaltungsgericht verfügt über eine Medienstelle im Generalsekretar
 
 <sup>1</sup> Das Bundesverwaltungsgericht veröffentlicht seine Entscheide sowohl in einer elektronischen Entscheiddatenbank als auch in einer amtlichen Entscheidsammlung. Entscheide aufgrund von Artikel 36*b* VGG und Artikel 43*b*ATSG[^5] werden nicht veröffentlicht.[^6]
 
-<sup>2</sup> Die amtliche Entscheidsammlung «Entscheide des Schweizerischen Bundesverwaltungsgerichts (BVGE)» wird in Papierform und in elektronischer Form zur Verfügung gestellt.
+<sup>2</sup> Die amtliche Entscheidsammlung «Entscheide des Schweizerischen Bundesverwaltungsgerichts (BVGE)» wird in elektronischer Form zur Verfügung gestellt. Der Jahresband kann in gedruckter Form zur Verfügung gestellt werden.[^7]
 
 ###### Art. 6 Entscheiddatenbank
 
@@ -70,7 +70,7 @@ Das Bundesverwaltungsgericht verfügt über eine Medienstelle im Generalsekretar
 In der amtlichen Entscheidsammlung werden rechtskräftige Entscheide veröffentlicht, die:
 
 - a. Rechtsfragen betreffen, über die im Verfahren nach Artikel 25 VGG entschieden wurde; oder
-- b. für die Rechtsfortbildung oder aus anderen Gründen eine wichtige Bedeutung haben.[^7]
+- b. für die Rechtsfortbildung oder aus anderen Gründen eine wichtige Bedeutung haben.[^8]
 
 <sup>1bis</sup>
 
@@ -78,9 +78,9 @@ Dabei werden die folgenden Grundsätze beachtet:
 
 - a. Den Entscheiden werden Leitsätze (Regesten) in den drei Amtssprechen vorangestellt; bei Entscheiden in rätoromanischer Sprache werden die Leitsätze zusätzlich in Rätoromanisch veröffentlicht.
 - b. Die für das Verständnis der rechtlichen Erwägungen notwendigen Sachverhaltselemente werden in einer auf das Wesentliche reduzierten Form dargestellt.
-- c. Die rechtlichen Erwägungen werden soweit nötig gekürzt oder nur teilweise veröffentlicht.[^8]
+- c. Die rechtlichen Erwägungen werden soweit nötig gekürzt oder nur teilweise veröffentlicht.[^9]
 
-<sup>2</sup> Der Zugang zur amtlichen Entscheidsammlung in Papierform ist kostenpflichtig. Für den Zugang zur amtlichen Entscheidsammlung in elektronischer Form können Gebühren erhoben werden.
+<sup>2</sup> Der Zugang zur amtlichen Entscheidsammlung in elektronischer Form ist kostenlos. Der Jahresband in gedruckter Form ist kostenpflichtig.[^10]
 
 ###### Art. 8 Anonymisierung
 
@@ -94,13 +94,13 @@ Dabei werden die folgenden Grundsätze beachtet:
 
 <sup>1</sup> Zur Gewährleistung der Einheitlichkeit der amtlichen Entscheidsammlung bestellt die Präsidentenkonferenz eine Redaktionskommission. Diese setzt sich aus je einem Vertreter oder einer Vertreterin der Abteilungen zusammen. Die Präsidentenkonferenz wählt die Vertreter und Vertreterinnen auf Antrag der Abteilungen für zwei Jahre. Es ist auf eine ausgewogene Vertretung der Sprachen zu achten. Die Redaktionskommission konstituiert sich selbst.
 
-<sup>2</sup> …[^9]
+<sup>2</sup> …[^11]
 
-<sup>3</sup> Die Redaktionskommission stellt sicher, dass die Entscheide koordiniert und in einheitlicher Form veröffentlicht werden. Sie erlässt dazu Richtlinien, die sie der Präsidentenkonferenz zur Genehmigung unterbreitet.[^10]
+<sup>3</sup> Die Redaktionskommission stellt sicher, dass die Entscheide koordiniert und in einheitlicher Form veröffentlicht werden. Sie erlässt dazu Richtlinien, die sie der Präsidentenkonferenz zur Genehmigung unterbreitet.[^12]
 
 <sup>4</sup> Die Mitglieder der Redaktionskommission werden im Umfang, in dem sie für die Redaktionskommission arbeiten, von der Mitwirkung bei der Rechtsprechung entlastet.
 
-###### Art. 9a[^11] Zuständigkeiten und Verfahren für die Veröffentlichung in der amtlichen Entscheidsammlung
+###### Art. 9a[^13] Zuständigkeiten und Verfahren für die Veröffentlichung in der amtlichen Entscheidsammlung
 
 <sup>1</sup> Entscheide zu Rechtsfragen, über die im Verfahren nach Artikel 25 VGG entschieden wurde, sind der Redaktionskommission zur Veröffentlichung vorzulegen. In den übrigen Fällen entscheiden die Abteilungen darüber, ob sie der Redaktionskommission einen Entscheid zur Veröffentlichung vorlegen. Die Redaktionskommission kann von sich aus anregen, einen bestimmten Entscheid zu veröffentlichen.
 
@@ -112,19 +112,19 @@ Dabei werden die folgenden Grundsätze beachtet:
 
 ###### Art. 10 Auskünfte
 
-Wünscht eine Person eine Auskunft, so kann sie eine Anfrage an die Medienstelle im Generalsekretariat richten. Diese erteilt die gewünschte Auskunft oder leitet die Anfrage an die zuständige Stelle weiter.
+Wünscht eine Person eine Auskunft, so kann sie eine Anfrage an die Medienstelle im Generalsekretariat richten. Diese beantwortet die Anfrage oder leitet sie an die zuständige Stelle weiter.[^14]
 
 ###### Art. 11 Zugang zu amtlichen Dokumenten
 
-<sup>1</sup> Das für ein amtliches Dokument zuständige Organ kann für dieses Dokument Zugang im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^12] gewähren. In der Regel werden mündliche Gesuche mündlich, schriftliche Gesuche schriftlich beantwortet.
+<sup>1</sup> Das für ein amtliches Dokument zuständige Organ kann für dieses Dokument Zugang im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^15] gewähren. In der Regel werden mündliche Gesuche mündlich, schriftliche Gesuche schriftlich beantwortet.
 
 <sup>2</sup> Soll der Zugang beschränkt, aufgeschoben oder verweigert werden, so wird das Gesuch der Verwaltungskommission übermittelt. Es wird kein Schlichtungsverfahren durchgeführt.
 
-<sup>3</sup> Die Verwaltungskommission beantwortet schriftliche Gesuche in Form einer Verfügung nach Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^13] über das Verwaltungsverfahren.
+<sup>3</sup> Die Verwaltungskommission beantwortet schriftliche Gesuche in Form einer Verfügung nach Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^16] über das Verwaltungsverfahren.
 
-<sup>4</sup> Beratungs- und Anlaufstelle im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom 24. Mai 2006[^14] ist der oder die Datenschutzbeauftragte des Bundesverwaltungsgerichts. Er oder sie ist auch für die Berichterstattung im Sinne von Artikel 19 des Öffentlichkeitsgesetzes vom 17. Dezember 2004 zuständig.
+<sup>4</sup> Beratungs- und Anlaufstelle im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom 24. Mai 2006[^17] ist der oder die Datenschutzbeauftragte des Bundesverwaltungsgerichts. Er oder sie ist auch für die Berichterstattung im Sinne von Artikel 19 des Öffentlichkeitsgesetzes vom 17. Dezember 2004 zuständig.
 
-<sup>5</sup> Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 21. Februar 2008[^15] über die Verwaltungsgebühren des Bundesverwaltungsgerichts. Soweit dieses keine Bestimmungen enthält, richten sich die Gebühren nach dem Gebührentarif im Anhang zur Öffentlichkeitsverordnung vom 24. Mai 2006.
+<sup>5</sup> Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 21. Februar 2008[^18] über die Verwaltungsgebühren des Bundesverwaltungsgerichts. Soweit dieses keine Bestimmungen enthält, richten sich die Gebühren nach dem Gebührentarif im Anhang zur Öffentlichkeitsverordnung vom 24. Mai 2006.
 
 <sup>6</sup> Im Übrigen gilt die Öffentlichkeitsverordnung vom 24. Mai 2006 sinngemäss.
 
@@ -136,7 +136,7 @@ Wer über die Rechtsprechung des Bundesverwaltungsgerichts Bericht erstattet, ha
 
 ###### Art. 13 Akkreditierung
 
-<sup>1</sup> Journalistinnen und Journalisten, die regelmässig für in der Schweiz erscheinende oder niedergelassene Medien über die Rechtsprechung des Bundesverwaltungsgerichts Bericht erstatten wollen, können beim Generalsekretariat ein schriftliches Gesuch um Akkreditierung einreichen. Das Gesuch kann sich auf die Berichterstattung über die Rechtsprechung einzelner Abteilungen beschränken.
+<sup>1</sup> Journalistinnen und Journalisten, die regelmässig für in der Schweiz erscheinende oder niedergelassene Medien über die Rechtsprechung des Bundesverwaltungsgerichts Bericht erstatten wollen, können beim Generalsekretariat ein Gesuch um Akkreditierung einreichen.[^19]
 
 <sup>2</sup>
 
@@ -147,36 +147,34 @@ Die Akkreditierung wird erteilt, wenn:
 
 <sup>3</sup> Die Akkreditierung kann verweigert werden, wenn begründete Zweifel an der Vertrauenswürdigkeit des Gesuchstellers oder der Gesuchstellerin bestehen.
 
+<sup>4</sup> Das Bundesverwaltungsgericht betreibt ein Informationssystem für die Akkreditierung.[^20]
+
 ###### Art. 14 Dauer und Aufhebung der Akkreditierung
 
-<sup>1</sup> Die Akkreditierung erfolgt für eine Dauer von vier Jahren oder während einer laufenden Vierjahresperiode für deren Rest. Die Journalisten und Journalistinnen haben rechtzeitig um Erneuerung der Akkreditierung nachzusuchen.
+<sup>1</sup> Die Akkreditierung erfolgt auf unbestimmte Dauer. Die Journalisten und Journalistinnen sind für die Aktualität ihrer Akkreditierungsdaten verantwortlich.[^21]
 
 <sup>2</sup> Das Generalsekretariat hebt die Akkreditierung auf, wenn die Voraussetzungen für deren Erteilung nicht mehr gegeben sind.
 
-###### Art. 15 Ausweis
+###### Art. 15[^22]
 
-<sup>1</sup> Die akkreditierten Journalistinnen und Journalisten erhalten einen Ausweis.
-
-<sup>2</sup> Der Ausweis ist unmittelbar nach dem Ablauf der Akkreditierung oder deren Aufhebung zurückzugeben.
-
-###### Art. 16 Dienstleistungen des Bundesverwaltungsgerichts
+###### Art. 16[^23] Dienstleistungen des Bundesverwaltungsgerichts
 
 <sup>1</sup>
 
 Die akkreditierten Journalisten und Journalistinnen erhalten vom Bundesverwaltungsgericht die folgenden Dienstleistungen:
 
-- a. die Mitteilung der Termine, an denen öffentliche Sitzungen stattfinden;
-- b. auf Anfrage: die Bekanntgabe des Sachverhalts von Geschäften, die für eine öffentliche Parteiverhandlung oder Urteilsberatung traktandiert sind;
-- c. die Zustellung der Entscheide, die für die Veröffentlichung in der amtlichen Entscheidsammlung vorgesehen sind;
-- d. die Zustellung der Entscheide, die aus Sicht der Journalisten und Journalistinnen oder nach Auffassung des Bundesverwaltungsgerichts für die Öffentlichkeit von besonderem Interesse sind;
-- e. auf Anfrage: die Mitteilung über den Verfahrensstand (aufschiebende Wirkung, Sistierung, Wiederaufnahme), soweit der Präsident oder die Präsidentin der Abteilung beziehungsweise der Kammer das Einverständnis erteilt;
-- f. die Zustellung des Geschäftsberichts vor dessen Veröffentlichung;
-- g. die Zustellung von Pressemitteilungen;
-- h. den kostenlosen Zugang mit einem persönlichen Code zu den kostenpflichtigen Datenbanken.
+- a. Mitteilung der Termine, an denen öffentliche Sitzungen stattfinden;
+- b. Bekanntgabe des Sachverhalts von Geschäften, die für eine öffentliche Parteiverhandlung oder Urteilsberatung traktandiert sind;
+- c. Bereitstellung der Entscheide, die für die Veröffentlichung in der amtlichen Entscheidsammlung vorgesehen sind;
+- d. Bereitstellung der Entscheide, die aus Sicht der Journalisten und Journalistinnen oder nach Auffassung des Bundesverwaltungsgerichts für die Öffentlichkeit von besonderem Interesse sind;
+- e. Zustellung des Geschäftsberichts vor dessen Veröffentlichung;
+- f. Zustellung von Medienmitteilungen.
 
-<sup>2</sup> Die Zustellung der Entscheide nach Absatz 1 Buchstabe c erfolgt vor der Veröffentlichung in der elektronischen Entscheiddatenbank; gegebenenfalls ist eine Sperrfrist anzusetzen.
+<sup>2</sup> Die Bereitstellung der Entscheide nach Absatz 1 Buchstabe c erfolgt vor der Veröffentlichung in der elektronischen Entscheiddatenbank; gegebenenfalls ist eine Sperrfrist anzusetzen.
 
-<sup>3</sup> Die Zustellung der Entscheide nach Absatz 1 Buchstabe d erfolgt in der Regel zusammen mit dem Versand an die Parteien und unter Ansetzung einer Sperrfrist.
+<sup>3</sup> Die Bereitstellung der Entscheide nach Absatz 1 Buchstabe d erfolgt in der Regel zusammen mit dem Versand an die Parteien und unter Ansetzung einer Sperrfrist.
+
+<sup>4</sup> Das Bundesverwaltungsgericht kann zur Gewährleistung der Dienstleistungen nach Absatz 1 ein Informationssystem betreiben.
 
 ###### Art. 17 Sperrfrist
 
@@ -190,13 +188,13 @@ Die akkreditierten Journalisten und Journalistinnen erhalten vom Bundesverwaltun
 
 <sup>1</sup> Akkreditierte Journalisten und Journalistinnen, die schuldhaft gegen Vorschriften dieses Reglements verstossen, können verwarnt werden.
 
-<sup>2</sup> In schweren Fällen kann die Akkreditierung vorübergehend oder für immer entzogen werden.
+<sup>2</sup> In schweren Fällen oder bei wiederholten Verstössen kann die Akkreditierung vorübergehend oder auf unbestimmte Zeit entzogen werden.[^24]
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 19 Aufhebung bisherigen Rechts
 
-Das Informationsreglement vom 11. Dezember 2006[^16] für das Bundesverwaltungsgericht wird aufgehoben.
+Das Informationsreglement vom 11. Dezember 2006[^25] für das Bundesverwaltungsgericht wird aufgehoben.
 
 ###### Art. 20 Inkrafttreten
 
@@ -208,13 +206,22 @@ Dieses Reglement tritt am 1. Juni 2008 in Kraft.
 [^4]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 21. März 2017, in Kraft seit 1. Sept. 2017 (AS 2017 3809).
 [^5]: SR 830.1
 [^6]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 2. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 677).
-[^7]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 22. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 360).
-[^8]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 22. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 360).
-[^9]: Aufgehoben durch Ziff. I des Beschlusses des BVGer vom 22. März 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 360).
-[^10]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 22. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 360).
-[^11]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 22. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 360).
-[^12]: SR 152.3
-[^13]: SR 172.021
-[^14]: SR 152.31
-[^15]: SR 173.320.3
-[^16]: [AS 2006 5315]
+[^7]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 1. Juli 2026, in Kraft seit 15. Aug. 2026 (AS 2026378).
+[^8]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 22. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 360).
+[^9]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 22. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 360).
+[^10]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 1. Juli 2026, in Kraft seit 15. Aug. 2026 (AS 2026 378).
+[^11]: Aufgehoben durch Ziff. I des Beschlusses des BVGer vom 22. März 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 360).
+[^12]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 22. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 360).
+[^13]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 22. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 360).
+[^14]: Fassung des zweiten Satzes gemäss Ziff. I des Beschlusses des BVGer vom 1. Juli 2026, in Kraft seit 15. Aug. 2026 (AS 2026 378).
+[^15]: SR 152.3
+[^16]: SR 172.021
+[^17]: SR 152.31
+[^18]: SR 173.320.3
+[^19]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 1. Juli 2026, in Kraft seit 15. Aug. 2026 (AS 2026 378).
+[^20]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 1. Juli 2026, in Kraft seit 15. Aug. 2026 (AS 2026 378).
+[^21]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 1. Juli 2026, in Kraft seit 15. Aug. 2026 (AS 2026 378).
+[^22]: Aufgehoben durch Ziff. I des Beschlusses des BVGer vom 1. Juli 2026, mit Wirkung seit 15. Aug. 2026 (AS 2026 378).
+[^23]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 1. Juli 2026, in Kraft seit 15. Aug. 2026 (AS 2026 378).
+[^24]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 1. Juli 2026, in Kraft seit 15. Aug. 2026 (AS 2026 378).
+[^25]: [AS 2006 5315]
