@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.58"
 title: "Règlement du centre de formation professionnelle commerce"
 lang: "fr"
-version: "2025-08-18"
-source: "https://www.lexfind.ch/tolv/260601/fr"
+version: "2026-08-17"
+source: "https://www.lexfind.ch/tolv/261820/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32033"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFP
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 août 2025
+Dernières modifications au 17 août 2026
 
 Règlement du centre de
 formation professionnelle
@@ -33,7 +33,7 @@ vu l'ordonnance du Département fédéral de l’économie, de la formation et d
 conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles
 supérieures, du 11 septembre 2017;
 vu l'ordonnance du Secrétariat d’Etat à la formation, à la recherche et à l’innovation concernant les conditions
-minimales relatives à la culture générale dans la formation professionnelle initiale, du 27 avril 2006;
+minimales relatives à la culture générale dans la formation professionnelle initiale, du 9 avril 2025; (5)
 vu la loi sur l'instruction publique, du 17 septembre 2015;
 vu la loi sur la formation professionnelle, du 15 juin 2007;
 vu la loi sur la formation continue des adultes, du 18 mai 2000;
@@ -86,10 +86,10 @@ Chapitre II
 
 Offre de formation et titres délivrés
 
-Art. 4
-Classes préparatoires
-Le centre peut ouvrir des classes préparatoires pour les élèves n'ayant pas atteint le niveau suffisant pour entrer
-en formation professionnelle initiale à plein temps.
+Art. 4(5)
+Formation préqualifiante
+Le centre peut dispenser des cours de la formation préqualifiante pour les élèves n'ayant pas atteint le niveau
+suffisant pour entrer en formation professionnelle initiale.
 Art. 5
 Formation professionnelle initiale
 Le centre dispense en voie duale ou plein temps l'enseignement professionnel obligatoire relatif aux professions
@@ -185,12 +185,12 @@ membres du corps enseignant.
 
 Titre II
 
-Préparatoire, formation professionnelle initiale, maturité
-professionnelle et formations complémentaires à un titre du degré
-secondaire II
+(5)
 
 Chapitre I
 
+Formation professionnelle initiale, maturité professionnelle et
+formations complémentaires à un titre du degré secondaire II
 Admission
 
 Art. 15
@@ -206,15 +206,12 @@ Economie d'entreprise
 économie d'entreprise, toute personne en possession d'un certificat de maturité gymnasiale ou d'un titre jugé
 équivalent.
 Informatique de gestion
-
+3 Est admissible, sur dossier, en formation complémentaire à un titre du degré secondaire II, orientation
+informatique de gestion, toute personne en possession d'un certificat fédéral de capacité d'employée ou
+employé de commerce, d'un certificat de maturité gymnasiale ou d'un titre jugé équivalent.
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
-3 Est
-
-admissible, sur dossier, en formation complémentaire à un titre du degré secondaire II, orientation
-informatique de gestion, toute personne en possession d'un certificat fédéral de capacité d'employée ou
-employé de commerce, d'un certificat de maturité gymnasiale ou d'un titre jugé équivalent.
 
 Chapitre II
 
@@ -268,21 +265,11 @@ Bulletin
 son travail.
 2 Le bulletin doit être signé par les parents de l’apprentie ou de l'apprenti mineur ou par l’apprentie ou l'apprenti
 majeur, et en voie duale par l'entreprise formatrice.
-Art. 23
-Conditions de promotion en année préparatoire
-Est promu en 1re année de formation professionnelle initiale d'employée ou employé de commerce (certificat
-fédéral de capacité – CFC), l'apprentie ou l'apprenti qui obtient les résultats suivants :
-a) une moyenne générale égale ou supérieure à 4,0 pour l’ensemble des disciplines;
-b) un total égal ou supérieur à 16,0 pour les disciplines : français, mathématiques, anglais et bureautique;(1)
-c) au maximum 2 notes inférieures à 4,0;
-d) une moyenne de français ou une moyenne de mathématiques supérieure ou égale à 4,0.
+Art. 23(5)
 Art. 24
 
 Conditions de promotion en formation professionnelle initiale d'assistante ou assistant du
 commerce de détail (attestation fédérale de formation professionnelle – AFP)
-Source SILGENEVE PUBLIC, 4
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 Est promu en 2e année l'apprentie ou l'apprenti qui obtient une moyenne générale d'école égale ou supérieure
 à 4,0.
 Art. 25
@@ -296,7 +283,11 @@ Art. 26
 Conditions de promotion en formation professionnelle initiale de gestionnaire du commerce
 de détail (certificat fédéral de capacité – CFC)
 De 1re en 2e année
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 1 Est promu l’apprentie ou l'apprenti qui obtient les résultats suivants :
+
 a) une moyenne générale d'école égale ou supérieure à 4,0;
 b) au maximum 2 disciplines inférieures à 4,0.
 De 2e en 3e année
@@ -348,9 +339,6 @@ Obtention du certificat semestriel en formation professionnelle initiale d'emplo
 employé de commerce
 Un certificat est décerné à l’apprentie ou l'apprenti promu sans dérogation au terme de la 1 re et de la 2e année,
 qui obtient une moyenne générale annuelle supérieure ou égale à 5,0.
-Source SILGENEVE PUBLIC, 5
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 Art. 31
 Conditions de promotion en maturité professionnelle
 Les conditions de promotion pour la filière maturité professionnelle sont régies par le règlement relatif à la
@@ -366,7 +354,9 @@ secondaire II.
 Chapitre IV
 
 Procédure de qualification, conditions de réussite, échec au titre
+Source SILGENEVE PUBLIC, 5
 
+rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 Art. 33
 Certificat fédéral de capacité et attestation fédérale de formation professionnelle
 La procédure de qualification et les conditions de réussite sont régies conformément à la loi fédérale sur la
@@ -422,14 +412,11 @@ Le titre décerné, reconnu et protégé par la Confédération, est « Informat
 Informaticien de gestion diplômé ES ».
 
 Chapitre II
-Art. 39
 
 Admission
 
+Art. 39
 Modalités d'inscription
-Source SILGENEVE PUBLIC, 6
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 L'école publie chaque année les modalités d'inscription à la procédure d'admission.
 Art. 40
 Conditions d’admission
@@ -439,7 +426,12 @@ plans d'études cadre fédéraux, dont la liste est publiée chaque année par l
 l'enseignement secondaire II et tertiaire B, du 29 juin 2016.(4)
 3 Les personnes qui préparent un titre du degré secondaire II peuvent être admises « sous réserve de l'obtention
 du titre ».(4)
+
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 4 Dans le cas où le nombre de candidates et candidats admissibles dépasse le nombre de places disponibles,
+
 la sélection se fait sur dossier, en tenant compte notamment des résultats obtenus au certificat fédéral de
 capacité.(4)
 
@@ -497,12 +489,8 @@ Déroulement de la procédure de qualification
 Examens finaux
 1 Les examens finaux portent sur tous les modules théoriques et pratiques de 2 e année et leur réussite est une
 condition préalable à la soutenance orale du travail de diplôme.
-Source SILGENEVE PUBLIC, 7
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 Travail de diplôme
 2 Le travail de diplôme peut être un travail de recherche ou le développement d'une application qui doit être utile
-
 à sa mandante ou son mandant.
 3 Le travail de diplôme fait l'objet :
 a) d'un document écrit complété, le cas échéant, par l'application développée;
@@ -510,6 +498,9 @@ b) d'une soutenance orale.
 4 Le travail de diplôme est évalué de la manière suivante :
 a) par une évaluation du document écrit, et de l’application le cas échéant, selon les directives énoncées
 dans le « Guide du travail de diplôme »;
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 b) par un jury composé d'au moins une enseignante ou un enseignant de l'école et d'une professionnelle ou
 d'un professionnel, lors d'une soutenance orale. Un membre de la direction de l'école fait partie de droit de
 ce jury.
@@ -562,6 +553,9 @@ Modifications :
 1. n.t. : 23/b
 2. n.t. : rectification selon 7C/1, B 2 05
 (13/m)
+3. n.t. : 49, 50 phr. 1, 50/b, 51
+4. n. : 15A, (d. : 40/2-3 >> 40/3-4) 40/2
+5. n.t. : 5°cons., 4, titre II; a. : 23
 
 Date
 d'adoption
@@ -578,16 +572,13 @@ vigueur
 
 29.05.2024
 27.08.2024
-Source SILGENEVE PUBLIC, 8
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
-3. n.t. : 49, 50 phr. 1, 50/b, 51
-4. n. : 15A, (d. : 40/2-3 >> 40/3-4) 40/2
 
 15.01.2025
 18.06.2025
+29.04.2026
 
 22.01.2025
 18.08.2025
+17.08.2026
 
-Source SILGENEVE PUBLIC, 9
+Source SILGENEVE PUBLIC, 8
