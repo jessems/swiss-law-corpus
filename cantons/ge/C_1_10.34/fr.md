@@ -3,250 +3,192 @@ jurisdiction: "GE"
 number: "C 1 10.34"
 title: "Règlement relatif au service de l'accueil du degré secondaire II"
 lang: "fr"
-version: "2025-08-18"
-source: "https://www.lexfind.ch/tolv/255110/fr"
+version: "2026-08-17"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_c1_10p34.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32013"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE C 1 10.34: Règlement relatif au service de l'accueil du degré secondaire II(3) (RSADS-II)
+**Dernières modifications au 17 août 2026**
 
-Source SILGENEVE PUBLIC
-
-Dernières modifications au 18 août 2025
-
-Règlement relatif au service de
-l'accueil du degré secondaire II
-(RSADS-II)
-
-C 1 10.34
-(3)
+Règlement relatif au service de l'accueil du degré secondaire II[^1]<br>(RSADS-II)
 
 du 29 juin 2016
+
 (Entrée en vigueur : 29 août 2016)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et son ordonnance, du 19 novembre
-2003;
+
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et son ordonnance, du 19 novembre 2003;
+
 vu l'ordonnance sur la maturité professionnelle fédérale, du 24 juin 2009;
-vu l'ordonnance du Secrétariat d’Etat à la formation, à la recherche et à l’innovation concernant les conditions
-minimales relatives à la culture générale dans la formation professionnelle initiale, du 27 avril 2006;
+
+vu l'ordonnance du Secrétariat d’Etat à la formation, à la recherche et à l’innovation concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale, du 9 avril 2025;[^2]
+
 vu la loi sur l'instruction publique, du 17 septembre 2015;
+
 vu la loi sur la formation professionnelle, du 15 juin 2007;
+
 vu la loi sur l'information et l'orientation scolaires et professionnelles, du 15 juin 2007;
+
 vu le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016;
+
 vu le règlement d'application de la loi sur la formation professionnelle, du 17 mars 2008,
+
 arrête :
 
-Chapitre I
+# Chapitre I Dispositions générales
 
-Dispositions générales
+###### Art. 1 Définition du service de l'accueil du degré secondaire II[^1]
 
-Art. 1
-Définition du service de l'accueil du degré secondaire II(3)
-Le service de l'accueil du degré secondaire II(3) (ci-après : service) est un établissement de l'enseignement
-secondaire II au sens de l'article 84 de la loi sur l'instruction publique, du 17 septembre 2015, ayant pour but
-de permettre aux élèves allophones de l'enseignement secondaire II l'insertion en formation professionnelle ou
-scolaire.
-Art. 2
-Terminologie
-1 Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
-indifféremment aux femmes et aux hommes.
-2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant
-légal.
+Le service de l'accueil du degré secondaire II[^1] (ci-après : service) est un établissement de l'enseignement secondaire II au sens de l'article 84 de la loi sur l'instruction publique, du 17 septembre 2015, ayant pour but de permettre aux élèves allophones de l'enseignement secondaire II l'insertion en formation professionnelle ou scolaire.
 
-Chapitre II
+###### Art. 2 Terminologie
 
-Offre de formation
+<sup>1</sup> Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique indifféremment aux femmes et aux hommes.
 
-Art. 3
-Classes d'accueil
-1 Les classes d'accueil reçoivent des élèves migrants allophones récemment arrivés à Genève désirant suivre
-une formation scolaire qui leur permettra soit de continuer des études, soit d'entrer dans une filière
-professionnelle.
-2 Les classes d’accueil peuvent varier de l'alphabétisation à la préparation d'une 12e année.
-Art. 4
-Classes d'insertion scolaire
-Les classes d’insertion scolaire sont des classes qui reçoivent des élèves allophones qui n’ont pas un niveau
-scolaire suffisant, en particulier en français, pour envisager directement une intégration dans une école de leur
-choix.
-Art. 5
-Classes d'insertion professionnelle
-Les classes d'insertion professionnelle reçoivent des élèves allophones qui n’ont pas un niveau scolaire
-suffisant pour une intégration dans une formation professionnelle.
-Source SILGENEVE PUBLIC, 1
+<sup>2</sup> Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant légal.
 
-rsGE C 1 10.34: Règlement relatif au service de l'accueil du degré secondaire II(3) (RSADS-II)
+# Chapitre II Offre de formation
 
-Art. 6
-Accueil scolaire
-L'accueil scolaire est une structure offerte à mi-temps à des jeunes francophones (jusqu'aux vacances
-d'octobre) et allophones récemment arrivés à Genève et qui ne peuvent pas être intégrés directement dans une
-classe du secondaire II ou dans une classe d'accueil, faute de place, pour des raisons personnelles ou parce
-que leur niveau scolaire n'a pas encore été évalué.
-Art. 6A(5) Classes d'orientation professionnelle
-1 Les classes d'orientation professionnelle reçoivent des élèves qui n'ont pas acquis le niveau scolaire et
-l'autonomie exigée pour une entrée en formation professionnelle.
-2 Ces classes ont pour but de permettre aux élèves d'améliorer leur niveau scolaire, d'évaluer leur potentiel
-d'apprentissage et de leur enseigner les codes de socialisation en usage dans le canton.
+###### Art. 3 Classes d'accueil
 
-Chapitre III
+<sup>1</sup> Les classes d'accueil reçoivent des élèves migrants allophones récemment arrivés à Genève désirant suivre une formation scolaire qui leur permettra soit de continuer des études, soit d'entrer dans une filière professionnelle.
 
-Coordination interne et liens avec l'extérieur
+<sup>2</sup> Les classes d’accueil peuvent varier de l'alphabétisation à la préparation d'une 12<sup>e</sup> année.
 
-Art. 7
-Coordination interne
-1 La coordination interne du service est assumée par la direction en collaboration avec :
-a) les doyens;
-b) l’administrateur;
-c) les maîtres adjoints à la direction;
-e) la conférence générale des maîtres;
-f) les conseils de classe qui arrêtent notamment les résultats relatifs à l'obtention du certificat et participent
-à l'orientation des élèves;
-g) les groupes d'études de disciplines;
-h) les conférences partielles par structure d’enseignement;
-i) les commissions d'études mandatées par la direction.
-2 Le directeur peut organiser des demi-journées ou journées d'études.
-Art. 8
-Liens avec l'extérieur
+###### Art. 4 Classes d'insertion scolaire
+
+Les classes d’insertion scolaire sont des classes qui reçoivent des élèves allophones qui n’ont pas un niveau scolaire suffisant, en particulier en français, pour envisager directement une intégration dans une école de leur choix.
+
+###### Art. 5 Classes d'insertion professionnelle
+
+Les classes d'insertion professionnelle reçoivent des élèves allophones qui n’ont pas un niveau scolaire suffisant pour une intégration dans une formation professionnelle.
+
+###### Art. 6 Accueil scolaire
+
+L'accueil scolaire est une structure offerte à mi-temps à des jeunes francophones (jusqu'aux vacances d'octobre) et allophones récemment arrivés à Genève et qui ne peuvent pas être intégrés directement dans une classe du secondaire II ou dans une classe d'accueil, faute de place, pour des raisons personnelles ou parce que leur niveau scolaire n'a pas encore été évalué.
+
+###### Art. 6A[^3] Classes d'orientation professionnelle
+
+<sup>1</sup> Les classes d'orientation professionnelle reçoivent des élèves qui n'ont pas acquis le niveau scolaire et l'autonomie exigée pour une entrée en formation professionnelle.
+
+<sup>2</sup> Ces classes ont pour but de permettre aux élèves d'améliorer leur niveau scolaire, d'évaluer leur potentiel d'apprentissage et de leur enseigner les codes de socialisation en usage dans le canton.
+
+# Chapitre III Coordination interne et liens avec l'extérieur
+
+###### Art. 7 Coordination interne
+
+<sup>1</sup> La coordination interne du service est assumée par la direction en collaboration avec :
+
+- a) les doyens;
+- b) l’administrateur;
+- c) les maîtres adjoints à la direction;
+- e) la conférence générale des maîtres;
+- f) les conseils de classe qui arrêtent notamment les résultats relatifs à l'obtention du certificat et participent à l'orientation des élèves;
+- g) les groupes d'études de disciplines;
+- h) les conférences partielles par structure d’enseignement;
+- i) les commissions d'études mandatées par la direction.
+
+<sup>2</sup> Le directeur peut organiser des demi-journées ou journées d'études.
+
+###### Art. 8 Liens avec l'extérieur
+
 De manière générale, le service travaille en collaboration avec :
-a) la conférence des directeurs du service et du centre de formation pré-professionnelle;(1)
-b) la conférence des directeurs des centres de formation professionnelle;
-c) la direction générale de l'enseignement secondaire II;
-d) l'office pour l'orientation, la formation professionnelle et continue;
-e) les organes représentatifs du monde du travail local, régional, cantonal et fédéral;
-f) l'Institut universitaire de formation pour l'enseignement(3);
-g) l'Institut fédéral des hautes études en formation professionnelle;
-h) la direction générale de l’enseignement obligatoire;
-i) l’office médico-pédagogique;
-j) le service de santé de l'enfance et de la jeunesse;
-k) l’office cantonal de l’enfance et de la jeunesse;(4)
-l) le service de protection des mineurs.
 
-Chapitre IV
+- a) la conférence des directeurs du service et du centre de formation pré‑professionnelle;[^4]
+- b) la conférence des directeurs des centres de formation professionnelle;
+- c) la direction générale de l'enseignement secondaire II;
+- d) l'office pour l'orientation, la formation professionnelle et continue;
+- e) les organes représentatifs du monde du travail local, régional, cantonal et fédéral;
+- f) l'Institut universitaire de formation pour l'enseignement[^1];
+- g) l'Institut fédéral des hautes études en formation professionnelle;
+- h) la direction générale de l’enseignement obligatoire;
+- i) l’office médico-pédagogique;
+- j) le service de santé de l'enfance et de la jeunesse;
+- k) l’office cantonal de l’enfance et de la jeunesse;[^5]
+- l) le service de protection des mineurs.
 
-Stages
+# Chapitre IV Stages
 
-Art. 9
-Stages
-Les élèves de classes d'insertion professionnelle sont encouragés à effectuer un ou des stages en entreprise
-conformément à l’objectif d’orientation professionnelle de la classe.
+###### Art. 9 Stages
 
-Chapitre V
+Les élèves de classes d'insertion professionnelle sont encouragés à effectuer un ou des stages en entreprise conformément à l’objectif d’orientation professionnelle de la classe.
 
-Admission
+# Chapitre V Admission
 
-Art. 10(2) Admission
-Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
-du 14 avril 2021.
+###### Art. 10[^6] Admission
 
-Chapitre VI
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II, du 14 avril 2021.
 
-Evaluation du travail, certificat et lettre de recommandation
+# Chapitre VI Evaluation du travail, certificat et lettre de recommandation
 
-Art. 11
-Evaluation du travail
-1 Les modalités d'évaluation du travail sont les suivantes :
-a) les travaux sont établis sous la forme de récitations, d'épreuves ou de rapports;
-b) la récitation ne porte que sur un champ restreint et récent. Elle ne doit pas être obligatoirement annoncée;
-Source SILGENEVE PUBLIC, 2
+###### Art. 11 Evaluation du travail
 
-rsGE C 1 10.34: Règlement relatif au service de l'accueil du degré secondaire II(3) (RSADS-II)
-c) l'épreuve est de plus grande envergure et doit obligatoirement être annoncée. Elle a une pondération plus
-élevée qu'une récitation;
-d) le rapport ou dossier est un travail non ponctuel exécuté par l'élève pour une échéance fixée par
-l'enseignant;
-e) les épreuves et récitations sont corrigées au plus vite et restituées aux élèves avec le corrigé et les critères
-de correction.
-2 L'appréciation de comportement est remise trimestriellement et prend en compte les arrivées tardives, les
-absences injustifiées et la conduite générale de l'élève durant les cours.
-Art. 12
-Bulletins scolaires
+<sup>1</sup> Les modalités d'évaluation du travail sont les suivantes :
+
+- a) les travaux sont établis sous la forme de récitations, d'épreuves ou de rapports;
+- b) la récitation ne porte que sur un champ restreint et récent. Elle ne doit pas être obligatoirement annoncée;
+- c) l'épreuve est de plus grande envergure et doit obligatoirement être annoncée. Elle a une pondération plus élevée qu'une récitation;
+- d) le rapport ou dossier est un travail non ponctuel exécuté par l'élève pour une échéance fixée par l'enseignant;
+- e) les épreuves et récitations sont corrigées au plus vite et restituées aux élèves avec le corrigé et les critères de correction.
+
+<sup>2</sup> L'appréciation de comportement est remise trimestriellement et prend en compte les arrivées tardives, les absences injustifiées et la conduite générale de l'élève durant les cours.
+
+###### Art. 12 Bulletins scolaires
+
 Les bulletins scolaires sont édités trimestriellement.
-Art. 12A(5) Orientation à l'issue des classes d'insertion
-Classes d'insertion scolaire
-1 A l'issue de la classe d'insertion scolaire, l'élève est généralement orienté vers le collège de Genève, l'école
-de culture générale ou la formation professionnelle initiale d'employée ou employé de commerce (certificat
-fédéral de capacité – CFC), après analyse de ses résultats et de sa capacité d'apprentissage. Si ces derniers
-sont satisfaisants, le service fournit à l'élève une lettre de recommandation précisant la filière dans laquelle
-celui-ci peut s'orienter.
-Classes d'insertion professionnelle
-2 A l'issue de la classe d'insertion professionnelle, l'élève est orienté vers la formation pré-professionnelle ou
-professionnelle correspondant à son choix et à ses résultats scolaires. L'élève doit se soumettre à la procédure
-d'admission relative à la filière choisie.
-Art. 13
-Répétition de l'année
-1 Un élève ne peut pas redoubler la classe d'accueil à moins qu'il soit issu d'une classe d'alphabétisation.
-2 Dans la limite des places disponibles et sur préavis du conseil de classe, la direction du service peut autoriser
-un élève à redoubler :
-a) s’il n'a pas effectué l'entier de l'année scolaire;
-b) pour un juste motif.
-Art. 14
-Obtention du certificat
-1 Sur préavis du conseil de classe, le service délivre aux élèves ayant effectué au moins 1 semestre au sein
-d'une de ses classes un certificat attestant de la régularité aux cours, de l'assiduité dans le travail scolaire et
-de la bonne conduite de l'élève.
-2 Un élève ayant été suspendu des cours en raison de son comportement ne peut prétendre à l'octroi du
-certificat.
-Art. 15
-Lettre de recommandation
-1 Une lettre de recommandation peut être rédigée par la direction de l'école, sur préavis des maîtres.
-2 Cette lettre atteste que l'élève a effectué l'entier de son année scolaire en obtenant de bons résultats scolaires
-et qu'il possède les qualités nécessaires pour commencer une formation.
 
-Chapitre VII
+###### Art. 12A[^3] Orientation à l'issue des classes d'insertion
 
-Dispositions finales et transitoires
+*Classes d'insertion scolaire*
 
-Art. 16
-Règlement de l'enseignement secondaire II et tertiaire B
-Le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016, est applicable à titre subsidiaire
-pour toute problématique non traitée par le présent règlement.
-Art. 17
-Entrée en vigueur
+<sup>1</sup> A l'issue de la classe d'insertion scolaire, l'élève est généralement orienté vers le collège de Genève, l'école de culture générale ou la formation professionnelle initiale d'employée ou employé de commerce (certificat fédéral de capacité – CFC), après analyse de ses résultats et de sa capacité d'apprentissage. Si ces derniers sont satisfaisants, le service fournit à l'élève une lettre de recommandation précisant la filière dans laquelle celui-ci peut s'orienter.
+
+*Classes d'insertion professionnelle*
+
+<sup>2</sup> A l'issue de la classe d'insertion professionnelle, l'élève est orienté vers la formation préqualifiante ou professionnelle correspondant à son choix et à ses résultats scolaires. L'élève doit se soumettre à la procédure d'admission relative à la filière choisie.[^2]
+
+###### Art. 13 Répétition de l'année
+
+<sup>1</sup> Un élève ne peut pas redoubler la classe d'accueil à moins qu'il soit issu d'une classe d'alphabétisation.
+
+<sup>2</sup> Dans la limite des places disponibles et sur préavis du conseil de classe, la direction du service peut autoriser un élève à redoubler :
+
+- a) s’il n'a pas effectué l'entier de l'année scolaire;
+- b) pour un juste motif.
+
+###### Art. 14 Obtention du certificat
+
+<sup>1</sup> Sur préavis du conseil de classe, le service délivre aux élèves ayant effectué au moins 1 semestre au sein d'une de ses classes un certificat attestant de la régularité aux cours, de l'assiduité dans le travail scolaire et de la bonne conduite de l'élève.
+
+<sup>2</sup> Un élève ayant été suspendu des cours en raison de son comportement ne peut prétendre à l'octroi du certificat.
+
+###### Art. 15 Lettre de recommandation
+
+<sup>1</sup> Une lettre de recommandation peut être rédigée par la direction de l'école, sur préavis des maîtres.
+
+<sup>2</sup> Cette lettre atteste que l'élève a effectué l'entier de son année scolaire en obtenant de bons résultats scolaires et qu'il possède les qualités nécessaires pour commencer une formation.
+
+# Chapitre VII Dispositions finales et transitoires
+
+###### Art. 16 Règlement de l'enseignement secondaire II et tertiaire B
+
+Le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016, est applicable à titre subsidiaire pour toute problématique non traitée par le présent règlement.
+
+###### Art. 17 Entrée en vigueur
+
 Le présent règlement entre en vigueur le 29 août 2016.
 
-RSG
+# Tableau des modifications
 
-Intitulé
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| C 1 10.34 R relatif au service de l'accueil du degré secondaire II | 29.06.2016 | 29.08.2016 |
 
-C 1 10.34 R relatif au service de l'accueil
-du degré secondaire II
-Modifications :
-1. n.t. : 8/a
-2. n.t. : 10
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-29.06.2016
-
-29.08.2016
-
-26.08.2020
-14.04.2021
-
-02.09.2020
-21.04.2021
-Source SILGENEVE PUBLIC, 3
-
-rsGE C 1 10.34: Règlement relatif au service de l'accueil du degré secondaire II(3) (RSADS-II)
-3. n.t. : rectification selon 7C/1, B 2 05
-(intitulé du règlement, 1 (note), 1, 8/f)
-4. n.t. : 8/k
-5. n. : 6A, 12A
-
-27.08.2024
-
-27.08.2024
-
-18.12.2024
-25.06.2025
-
-01.01.2025
-18.08.2025
-
-Source SILGENEVE PUBLIC, 4
+[^1]: *n.t.* : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1 (note), 1, 8/f) (adopté 27.08.2024, en vigueur 27.08.2024)
+[^2]: *n.t.* : 3°cons., 12A/2 (adopté 29.04.2026, en vigueur 17.08.2026)
+[^3]: *n.* : 6A, 12A (adopté 25.06.2025, en vigueur 18.08.2025)
+[^4]: *n.t.* : 8/a (adopté 26.08.2020, en vigueur 02.09.2020)
+[^5]: *n.t.* : 8/k (adopté 18.12.2024, en vigueur 01.01.2025)
+[^6]: *n.t.* : 10 (adopté 14.04.2021, en vigueur 21.04.2021)
