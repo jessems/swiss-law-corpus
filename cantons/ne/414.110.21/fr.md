@@ -1,392 +1,295 @@
 ---
 jurisdiction: "NE"
 number: "414.110.21"
-title: "Règlement concernant la filière créateur, créatrice de vêtements CFC à plein temps en trois ans"
+title: "Règlement concernant les formations CFC à plein temps du pôle Arts Appliqués (CPNE-AA) – École d’arts appliqués et du pôle Technologies et Industrie (CPNE-TI) du Centre de formation professionnelle neuchâtelois"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258620/fr"
+version: "2026-08-17"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.110.21.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12137"
-format: "pdf"
+format: "portal-html"
 ---
 
-414.110.21
-8
-juillet
-2022
+18 mai 2026
 
-Règlement
-concernant la filière créateur, créatrice de vêtements CFC
-à plein temps en trois ans
+Règlement concernant les formations CFC à plein temps du pôle Arts Appliqués (CPNE-AA) – École d’arts appliqués et du pôle Technologies et Industrie (CPNE-TI) du Centre de formation professionnelle neuchâtelois
 
-État au
-1er janvier 2026
+[^1]
 
-La conseillère d’État, cheffe du Département de la formation, de la digitalisation
-et des sports,
-vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021) ;
-vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20052) ;
-vu le règlement d'application de la loi sur la formation professionnelle, du 16 août
-20063) ;
-vu le décret portant sur les établissements scolaires de la formation
-professionnelle, du 22 février 2005 ;
-vu le règlement général du Centre de formation professionnelle neuchâtelois, du
-22 juin 20224) ;
+État en août 2026
+
+La conseillère d’État, cheffe du Département de la formation et des finances,
+
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 2002[^2] ;
+
+vu l’ordonnance fédérale sur la formation professionnelle (OFPr), du 19 novembre 2003[^3] ;
+
+vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 2005[^4] ;
+
+vu le règlement d'application de la loi sur la formation professionnelle, du 16 août 2006[^5] ;
+
+vu le décret portant sur les établissements scolaires de la formation professionnelle, du 22 février 2005[^6] ;
+
+vu le règlement général du Centre de formation professionnelle neuchâtelois (RG-CPNE), du 22 juin 2022[^7] ;
+
 sur la proposition du service des formations postobligatoires et de l'orientation,
+
 arrête :
 
-Section 1 : Dispositions générales
-Objet
+# Section 1: Dispositions générales
 
-Article premier 1Le présent règlement définit les conditions d'admission, le
-système de notation, les conditions de promotion et d'obtention du certificat
-fédéral de capacité (ci-après : CFC) pour la formation à plein temps de créateur,
-créatrice de vêtements du pôle Arts Appliqués du Centre de formation
-professionnelle neuchâtelois (ci-après : pôle).
-2
+###### Article premier Objet
 
-La durée de la formation est de trois ans et ne peut excéder cinq ans.
+<sup>1</sup> Le présent règlement régit les filières de formation à plein temps menant à l’obtention du certificat fédéral de capacité (CFC) du pôle Arts Appliqués (CPNE-AA) – École d’arts appliqués et du pôle Technologies et Industrie (CPNE-TI) du Centre de formation professionnelle neuchâtelois (CPNE).
 
-Section 2 : Admission
-Conditions
-d’admission
+<sup>2</sup> Il définit les conditions d'admission, l'organisation de l'année scolaire, le système de notation, les conditions de promotion et d’obtention des titres.
 
-Art. 2 1Pour être admis-e dans cette formation, la ou le candidat-e doit remplir
-les conditions cumulatives suivantes :
-a) être libéré-e de la scolarité obligatoire ;
-b) avoir réussi le concours d'entrée.
-2
+###### Art. 2 Formation
 
-Les modalités du concours d'entrée sont fixées dans une directive du pôle.
+<sup>1</sup> Les personnes en formation disposent d’un contrat de formation.
 
-Temps d’essai
+<sup>2</sup> La formation se compose de deux volets :
 
-Art. 3
+- a) une formation pratique, acquise en école, et en entreprise sous forme de stages, selon la formation suivie ;
+- b) un enseignement comprenant les branches de connaissances professionnelles, l’enseignement de culture générale ainsi que l’éducation physique et sportive.
 
-1
+<sup>3</sup> Des branches supplémentaires peuvent être mises à l’horaire des formations.
 
-Les trois premiers mois de la formation constituent un temps d'essai.
+###### Art. 3 Plan de formation
 
-2
+La répartition des objectifs de formation entre la formation pratique et l’enseignement est définie dans les ordonnances de formation et les plans de formation soumis à l’approbation du Secrétariat d’État à la formation, à la recherche et à l’innovation (ci-après : SEFRI).
 
-Durant le temps d'essai, le contrat de formation peut être résilié par chacune
-des parties par écrit au moins sept jours à l'avance.
+###### Art. 4 Règlement d’établissement
 
-FO 2022 No 30
-1) RS 412.10
-2) RSN 414.10
-3) RSN 414.110
-4) RSN 414.110.01
+Les personnes en formation sont soumises, à titre supplétif, au règlement interne du Centre de formation professionnelle neuchâtelois, du 5 septembre 2022 (ci-après : le règlement interne du CPNE).
 
-1
+# Section 2: Admission et fréquentation des cours
 
-414.110.21
-3
+###### Art. 5 Conditions d’admission en formation à plein temps au pôle CPNE-TI
 
-Les conditions de réussite du temps d'essai ont trait à la fréquentation régulière
-des cours prévus au plan d'études cadre, à l'attitude ainsi qu'aux résultats
-intermédiaires obtenus par la personne en formation.
-4
+<sup>1</sup> Peuvent s’inscrire en formation CFC à plein temps les élèves qui comptabilisent 16 points dans les 4 disciplines suivantes : français, mathématiques, allemand et sciences de la nature à la fin du premier semestre de 11<sup>ème</sup>.
 
-Si, au terme du temps d'essai, la personne en formation rencontre des
-difficultés manifestes, la direction du pôle peut, sur préavis du conseil de classe
-et avec l'approbation du service des formations postobligatoires et de
-l'orientation (ci-après : SFPO), prolonger le temps d'essai jusqu'à la fin du
-premier semestre. Dans ce cas, la poursuite de la formation ne peut être
-envisagée que si les conditions de promotion prévues à l'article 15 du présent
-règlement sont satisfaites à l'issue du premier semestre.
-Obligation de
-fréquentation des
-cours
-
-Art. 4 1La personne en formation a l'obligation de suivre tous les cours prévus
-au plan d'études cadre.
-2
-
-En cas d'absences trop fréquentes ou de manque d'assiduité manifeste, des
-mesures disciplinaires peuvent être prises (avertissement, suspension,
-exclusion).
-3
-
-Les modalités de gestion des absences sont fixées dans une directive du pôle.
-
-Dispenses
-
-Art. 5 La personne en formation pouvant justifier de connaissances étendues
-dans une ou plusieurs branches figurant au plan d'études cadre peut être mise
-au bénéfice de dispenses accordées par le SFPO sur préavis de la directrice ou
-du directeur du pôle.
-
-Transfert en cours
-d’études
-
-Art. 6 1Une éventuelle réorientation dans une autre filière de formation en
-cours d'études est possible conformément à la législation en vigueur.
-2
-
-Les modalités de transfert internes au pôle sont fixées dans une directive du
-pôle.
-
-Section 3 : Système de notation
-Notation
-
-Art. 7 1Toutes les branches qui figurent au plan d'études cadre font l'objet
-d'une évaluation continue et notée au moyen d'épreuves écrites, d'interrogations
-orales ou de travaux personnels.
-2
-
-L'éducation physique et sportive fait l'objet d'une évaluation sous forme de note
-qui figurent sur les bulletins scolaires, mais qui n'interviennent pas dans la
-promotion.
-3
-
-En première et deuxième année, la branche "Atelier" du plan d'études cadre fait
-obligatoirement l'objet d'un examen en fin d'année.
-4
-
-Les épreuves écrites, les interrogations orales et les travaux personnels ont un
-caractère obligatoire. La personne en formation absente est astreinte à des
-épreuves de rattrapage qui peuvent se dérouler en dehors de l'horaire régulier
-des cours.
-5
-
-En cas d'absences trop fréquentes aux épreuves, des mesures disciplinaires
-peuvent être prises (avertissement, suspension, exclusion).
-Échelle de notes
-
-Art. 8
-
-1
-
-L'échelle des notes est la suivante :
-
-6 = très bon, qualitativement et quantitativement ;
-5 = bon, répondant bien aux objectifs ;
-2
-
-414.110.21
-4 = satisfaisant aux exigences minimales ;
-3 = faible, incomplet ;
-2 = très faible ;
-1 = inutilisable ou non exécuté.
-2
-
-Les notes sont attribuées au demi-point ou à l'entier. La première note
-suffisante est 4.0.
-Calcul des
-moyennes
-
-Art. 9 1À l'exception de la moyenne générale annuelle de toutes les branches,
-toutes les moyennes sont calculées au centième de point et sont arrondies au
-demi-point supérieur à partir de vingt-cinq centièmes ou à l'entier supérieur à
-partir de septante-cinq centièmes.
-2La moyenne générale annuelle de toutes les branches est calculée au centième
-
-de point et arrondie au dixième supérieur à partir de cinq centièmes.
-Moyenne
-semestrielle de
-branche
-
-Art. 10 Au terme du premier semestre et dans chaque branche, une moyenne
-semestrielle de branche est calculée sur la base des notes obtenues durant le
-premier semestre.
-
-Moyenne générale Art. 11 1Au terme du premier semestre, une moyenne générale semestrielle
-semestrielle de
-de toutes les branches est calculée sur la base des moyennes semestrielles de
-toutes les
-branche.
-branches
-2La moyenne générale semestrielle de toutes les branches s'obtient en calculant
-
-la moyenne de toutes les moyennes semestrielles de branche.
-Moyennes
-annuelles de
-branche
-
-Art. 12 1Dans chaque branche, une moyenne annuelle de branche est calculée
-sur la base des notes obtenues durant l'année. Cinq notes au minimum sont
-requises.
-2
-
-En première et deuxième année, la moyenne annuelle de la branche "Atelier"
-est calculée sur la base de la moyenne des notes obtenues durant l'année
-affectée du coefficient 4 et de la note de l'examen de fin d'année selon la formule
-suivante :
-MAA = (4 x MN + NE) / 5.
-MAA : moyenne annuelle de la branche "Atelier" ;
-MN : moyenne des notes obtenues durant l'année dans la branche "Atelier" ;
-NE : note de l'examen de fin d'année dans la branche "Atelier".
-3En troisième année, la moyenne annuelle de la branche "Atelier" est calculée
-
-sur la base des notes obtenues durant l'année.
-Moyenne générale Art. 13 1Au terme de chaque année scolaire, une moyenne générale annuelle
-annuelle de toutes de toutes les branches est calculée sur la base des moyennes annuelles de
-les branches
-
-branche.
-
-2La moyenne générale annuelle de toutes les branches s'obtient en calculant la
-
-moyenne de toutes les moyennes annuelles de branche.
-Bulletin scolaire
-
-Art. 14 1Un bulletin est délivré au terme de chaque semestre de chaque année
-scolaire.
-3
-
-414.110.21
-2
-
-Au terme de chaque premier semestre, il contient :
-
-a) les moyennes semestrielles de branche ;
-b) la moyenne générale semestrielle de toutes les branches ;
-c) les observations éventuelles à valeur promotionnelle ou indicative.
-3
-
-Au terme de chaque année scolaire, il contient :
-
-a) les moyennes annuelles de branche ;
-b) la moyenne générale annuelle de toutes les branches ;
-c) la décision de promotion.
-
-Section 4 : Pormotion
-Conditions de
-promotion
-
-Art. 15 Pour être promue dans une année subséquente d'études, la personne
-en formation doit satisfaire aux conditions cumulatives suivantes :
-a) obtenir une moyenne générale annuelle de toutes les branches de 4.0 au
-moins ;
-b) obtenir une moyenne annuelle dans la branche "Atelier" de 4.0 au moins ;
-c) ne pas avoir plus de trois moyennes annuelles de branche inférieures à 4.0 ;
-d) la somme des écarts entre les moyennes annuelles de branche insuffisantes
-et 4.0 doit être inférieure ou égale à 3.0 ;
-e) ne pas avoir de moyenne annuelle de branche inférieure à 2.0.
-
-Pouvoir de
-décision
-
-Art. 16 Le conseil de classe décide de la promotion en se référant au présent
-règlement.
-
-Promotion
-conditionnelle
-
-Art. 17 1Le conseil de classe peut accorder la promotion conditionnelle
-lorsque, pour cause de maladie ou de circonstances indépendantes de la
-volonté de la personne en formation, les résultats ne répondraient pas à l'une
-ou l'autre des conditions de promotion prévues à l'article 15 du présent
-règlement.
-2
-
-La directrice ou le directeur du pôle, sur préavis du conseil de classe, peut
-soumettre la personne en formation à un examen pratique d'atelier dans le
-courant du premier semestre de l'année dans laquelle elle a été promue
-conditionnellement.
-3
-
-La promotion devient définitive si la personne en formation satisfait aux
-conditions de promotion au terme du premier semestre de l'année dans laquelle
-elle a été promue conditionnellement. Si la personne en formation a subi un
-examen pratique d'atelier, la moyenne semestrielle de la branche "Atelier" est
-calculée sur la base de la moyenne des notes obtenues durant le premier
-semestre et la note d'examen pratique d'atelier selon la formule suivante :
-MSA = (MSA1 + NE) / 2.
-MSA : moyenne semestrielle de la branche "Atelier" ;
-MSA1 : moyenne des notes obtenues durant le premier semestre dans la
-branche "Atelier" ;
-NE : note de l'examen pratique d'atelier.
-
-4
-
-414.110.21
-4Si les conditions de promotion ne sont pas remplies au terme de ce premier
-
-semestre, la personne en formation doit retourner au degré inférieur ou rompre
-son contrat de formation.
-Répétition
-
-Art. 18 1En cas de non-promotion, la personne en formation peut répéter
-l'année ou rompre son contrat de formation. La répétition successive de deux
-années consécutives n'est pas autorisée, sous réserve d'un échec à l'examen
-de fin de formation.
-2La
-
-répétition d'une année peut être refusée lorsque l'échec est dû à des
-absences fréquentes et délibérées ou à des résultats très nettement insuffisants.
-Le conseil de classe se prononce dans chaque cas.
-
-Section 5 : Examen CFC
-Examen de fin de
-formation
-
-Art. 19 Au terme de sa formation, la personne en formation passe les examens
-pour l'obtention du CFC.
-
-Conditions de
-réussite
-
-Art. 20 1Les conditions de réussite sont fixées par les règlements d'examens
-de fin de formation édictés par le Secrétariat d'État à la Formation, à la
-Recherche et à l'Innovation.
-2
-
-En cas d'échec à l'examen de fin de formation, la personne en formation peut
-répéter l'année et suivre tout ou partie des cours. La directrice ou le directeur du
-pôle, sur préavis du conseil de classe, se prononce dans chaque cas.
-3Les modalités de répétition de la dernière année d'études suite à un échec à
-
-l'examen de fin de formation sont fixées dans une directive du pôle.
-
-Section 6 : Dispositions finales
-Recours
-
-Art. 215) 1Les décisions rendues en application du présent règlement, hormis
-celles relatives à l'examen de fin de formation, peuvent faire l'objet d'un recours
-auprès de la ou du directeur général-e du CPNE.
-2
-
-Les décisions prises dans le cadre de l'examen de fin de formation peuvent
-faire l'objet d'un recours auprès du Département de la formation et des finances.
-3
-
-La loi sur la procédure administrative (LPA), du 18 mars 20256), s'applique pour
-le surplus.
-Abrogation
-
-Art. 22 Le présent règlement abroge le règlement des études pour la formation
-à plein temps (trois ans, voie CFC, créateur-créatrice de vêtements) de l’Ecole
-d’arts appliqués du Centre interrégional de formation des Montagnes
-neuchâteloises, du 14 février 20077).
-
-Entrée en vigueur
-
-Art. 23
-
-5)
-
-6)
-7)
-
-1
-
-Le présent règlement entre en vigueur le 1er août 2022.
-
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
-immédiat.
-RSN 152.130
-FO 2008 N° 28
-
-5
-
-414.110.21
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-6
+<sup>2</sup> Peuvent être admis-es comme personnes en formation régulières les élèves promu-e-s en fin de 11<sup>ème</sup>, pendant l’année civile en cours ou précédente, et qui comptabilisent 16 points en fin de 11<sup>ème</sup>dans les 4 disciplines suivantes : français, mathématiques, allemand et sciences de la nature.
+
+<sup>3</sup> Pour calculer le nombre de points requis, les moyennes du premier semestre et de fin d’année sont pondérées comme suit :
+
+| **Niveau** | **Facteur de pondération** |
+|---|---|
+| 1 | 1 |
+| 2 | 1,5 |
+
+<sup>4</sup> Pour ces formations, la réussite d’un concours d’entrée est requise. Les modalités du concours d’entrée sont fixées dans une directive du pôle.
+
+###### Art. 6 Admission tardive en formation à plein temps au pôle CPNE-TI
+
+<sup>1</sup> L’élève qui ne remplissait pas les conditions d’inscription au semestre (art. 5, al. 1) mais qui remplit celles fixées en fin de 11<sup>ème</sup> année (art. 5, al. 2) peut déposer une demande d’admission tardive.
+
+<sup>2</sup> Si la capacité d’accueil le permet et sous réserve de la réussite du concours d’entrée, l’admission est accordée à titre provisoire.
+
+<sup>3</sup> Le statut provisoire implique que les conditions de promotion doivent être atteintes à la fin du premier semestre pour pouvoir continuer le cursus. En cas de non-atteinte des conditions, la personne en formation ne peut pas poursuivre sa formation et elle ou il ne peut pas se présenter dans une filière présentant des conditions d’accès au moins équivalentes.
+
+<sup>4</sup> L’admission tardive ne peut être demandée qu’une seule fois.
+
+###### Art. 7 Conditions d’admission en formation à plein temps au pôle CPNE-AA
+
+<sup>1</sup> Peuvent s’inscrire en formation CFC à plein temps les élèves qui remplissent les conditions cumulatives suivantes :
+
+- a) être libéré-e de la scolarité obligatoire ;
+- b) avoir réussi le concours d’entrée.
+
+<sup>2</sup> Les modalités du concours d'entrée sont fixées dans une directive du pôle.
+
+###### Art. 8 Maturité professionnelle
+
+Les conditions d’admission en filière de maturité professionnelle sont régies par le règlement général des filières de maturité professionnelle, du 1<sup>er</sup> juillet 2015[^8].
+
+###### Art. 9 Cas particuliers
+
+<sup>1</sup> Toutes et tous les élèves avec un statut particulier doivent avoir réussi le concours d’entrée.
+
+<sup>2</sup> Les élèves provenant d’une école officielle d’un autre canton sont admis-es en qualité de personnes en formation régulières si elles ou ils satisfont aux conditions de leur canton pour la filière visée.
+
+<sup>3</sup> Les conditions d’accès pour les élèves issu-e-s d’une école privée suisse sont réglées dans une directive du département en charge de la formation postobligatoire (ci-après : le département).
+
+<sup>4</sup> Les élèves provenant de l’étranger sont admis-es sur la base d’un dossier.
+
+###### Art. 10 Admission provisoire
+
+<sup>1</sup> Les personnes en formation admises selon les modalités définies à l’article 9, alinéa 4, le sont de manière provisoire.
+
+<sup>2</sup> L’admission définitive est décidée, sous réserve de situation exceptionnelle, après un semestre par la direction du pôle (ci-après : la direction). Les résultats, notamment, doivent satisfaire aux conditions de promotion. En cas de décision négative, la personne en formation doit quitter l'école.
+
+###### Art. 11 Capacité d’accueil
+
+<sup>1</sup> Le nombre de personnes en formation en école à plein temps est fixé par le département.
+
+<sup>2</sup> Si le nombre de candidat-e-s remplissant les conditions d’admission est supérieur à la capacité d’accueil, la direction décide des mesures jugées adéquates en s’appuyant sur les résultats du concours d’entrée.
+
+<sup>3</sup> Sauf circonstances exceptionnelles, l'entrée se fait au début de l'année scolaire.
+
+<sup>4</sup> La direction peut décider de l’enclassement des personnes admises en formation régulière sur un autre site du même pôle, en fonction du nombre de personnes en formation et de la capacité d’accueil, y compris en cours de formation.
+
+###### Art. 12 Clause d’âge et deuxième formation
+
+<sup>1</sup> Pour pouvoir être admis-es en formation CFC à plein temps, les personnes en formation ainsi que les auditrices ou auditeurs doivent avoir moins de 18 ans le jour de la rentrée scolaire. La direction se prononce sur d’éventuelles exceptions.
+
+<sup>2</sup> Les personnes titulaires d’un titre du secondaire 2, hors AFP, ne sont pas admissibles en formation CFC à plein temps. La direction se prononce sur d’éventuelles exceptions avec l’accord du service des formations postobligatoires et de l’orientation (ci-après : le service).
+
+###### Art. 13 Contrat
+
+<sup>1</sup> L’inscription n’est définitive qu’après la signature d’un contrat de formation établi conformément aux dispositions légales en la matière.
+
+<sup>2</sup> Le contrat est signé au plus tard à la rentrée scolaire. Il ne peut être modifié ou résilié que par écrit.
+
+<sup>3</sup> Le contrat est approuvé par le service.
+
+###### Art. 14 Période probatoire
+
+<sup>1</sup> Le premier semestre de la formation constitue une période probatoire au terme de laquelle les conditions de promotion prévues par le présent règlement doivent être remplies.
+
+<sup>2</sup> Si, au terme de la période probatoire, cette condition n’est pas réalisée, la personne en formation ne peut pas poursuivre la formation, sauf dérogation de la direction pour des cas exceptionnels.
+
+<sup>3</sup> La direction statue sur chaque dossier en fonction des résultats des personnes en formation et de leur investissement. Le préavis du conseil de classe peut être requis.
+
+<sup>4</sup> Durant la période probatoire, le contrat de formation peut être résilié par chacune des parties par écrit au moins sept jours à l'avance.
+
+###### Art. 15 Auditrices et Auditeurs
+
+<sup>1</sup> La direction peut, dans certains cas, admettre des élèves en qualité d'auditrices ou d’auditeurs, dans la mesure de la capacité d’accueil.
+
+<sup>2</sup> Les auditrices et les auditeurs sont soumis-es au règlement interne du CPNE.
+
+<sup>3</sup> La direction peut en tout temps exclure la personne dont le comportement ou le travail ne donnerait pas satisfaction.
+
+<sup>4</sup> Les auditrices et les auditeurs doivent s'acquitter de l’émolument, conformément au droit en vigueur.
+
+###### Art. 16 Dispense
+
+La personne en formation peut être mise au bénéfice de dispenses de cours, accordées par la direction, ou de dispenses de procédures de qualification, accordées par le service, si elle peut justifier de connaissances étendues dans une ou plusieurs branches figurant au plan de formation.
+
+###### Art. 17 Rupture du contrat ou exclusion
+
+En cas de résultats insuffisants, d’absences trop fréquentes, de manque d’assiduité manifeste ou de problèmes disciplinaires, la direction peut rompre le contrat de formation en tout temps.
+
+# Section 3 : Système d’évaluation du travail scolaire et conditions de promotion
+
+###### Art. 18 Évaluations
+
+<sup>1</sup> Les compétences de la personne en formation sont évaluées de manière continue pour chaque branche figurant au programme d’enseignement par des épreuves écrites, des interrogations orales ou par des travaux pratiques.
+
+<sup>2</sup> L'éducation physique et sportive fait l'objet d'une évaluation sous forme de notes qui figurent sur les bulletins scolaires, mais qui n'interviennent pas dans la promotion.
+
+<sup>3</sup> Le nombre de notes par branche et par semestre est défini dans une directive du pôle.
+
+###### Art. 19 Échelle des notes
+
+<sup>1</sup> Les évaluations exprimées par des notes le sont selon l'échelle :
+
+6 = très bien, qualitativement et quantitativement
+
+5 = bien, correspond au but fixé
+
+4 = travail satisfaisant aux exigences
+
+3 = faible, incomplet
+
+2 = très faible
+
+1 = inutilisable, non exécuté ou résultant d’une situation de tricherie ou de plagiat
+
+<sup>2</sup> Les notes sont attribuées au demi-point ou à l'entier. La première note suffisante est 4.0.
+
+###### Art. 20 Calcul des moyennes
+
+<sup>1</sup> Calcul des moyennes au demi-point : les moyennes sont calculées au centième de point et arrondies au demi supérieur à partir de vingt-cinq centièmes ou à l’entier supérieur à partir de septante-cinq centièmes.
+
+<sup>2</sup> Calcul des moyennes au dixième : les moyennes sont calculées au centième de point et arrondies au dixième supérieur à partir de cinq centièmes.
+
+<sup>3</sup> Pour les branches de l’enseignement de la culture générale (« société » et « langue et communication »), en dernière année de formation la note semestrielle équivaut à la note annuelle.
+
+###### Art. 21 Conditions de promotion
+
+<sup>1</sup> Pour être promue dans l’année suivante, la personne en formation doit remplir au minimum les conditions cumulatives suivantes :
+
+- a) une moyenne générale annuelle de 4.0 au moins ;
+- b) une moyenne des connaissances professionnelles annuelle de 4.0 au moins ;
+- c) une moyenne de la pratique professionnelle annuelle de 4.0 au moins.
+
+<sup>2</sup> Lecalcul de la moyenne générale est basé sur les principes de calculs de la note globale déterminés par les ordonnances du SEFRI propres à chaque formation.
+
+<sup>3</sup> Le calcul de la moyenne des connaissances professionnelles est basé sur les principes déterminés par les ordonnances du SEFRI propres à chaque formation.
+
+<sup>4</sup> L’ajout d’un critère de promotion cumulatif à ceux listés à l’alinéa 1 doit être défini par voie de directives propres à chaque pôle ou formation.
+
+###### Art. 22 Promotion
+
+<sup>1</sup> Sur la base du bulletin semestriel et du préavis du conseil de classe, la direction décide :
+
+- a) de la promotion ;
+- b) de la promotion conditionnelle dans le semestre suivant ;
+- c) de la non-promotion impliquant une répétition ;
+- d) de la non-promotion impliquant une exclusion de la formation.
+
+<sup>2</sup> La promotion conditionnelle peut être accordée lorsque, pour cause de maladie ou de circonstances indépendantes de la volonté de la personne en formation, les résultats ne répondent pas à l'une ou l'autre des conditions de promotion.
+
+<sup>3</sup> En cas de promotion conditionnelle, la formation peut être poursuivie si la personne en formation est promue à la fin du semestre suivant. Si tel n’est pas le cas, la répétition ou l’exclusion est décidée.
+
+###### Art. 23 Répétition d’une année
+
+<sup>1</sup> En cas de non-promotion, une année scolaire ne peut être répétée qu’une seule fois.
+
+<sup>2</sup> La répétition de deux années successives n’est pas autorisée.
+
+<sup>3</sup> La répétition d'une année peut être refusée lorsque l'échec est dû à des absences fréquentes et délibérées ou à des résultats très nettement insuffisants. Le conseil de classe se prononce dans chaque cas.
+
+# Section 4 : Procédures de qualification
+
+###### Art. 24 Procédures de qualification
+
+Au terme de leur apprentissage, les personnes en formation se présentent aux procédures de qualification pour l’obtention du CFC.
+
+###### Art. 25 Admission à l’examen de culture générale
+
+<sup>1</sup> Pour être admis-es à l’examen final de culture générale, les candidat-e-s doivent avoir déposé leur travail personnel d’approfondissement (TPA) dans les délais fixés. Le CFC n’est délivré qu’aux candidat-e-s qui se sont présenté-e-s à la procédure de qualification complète.
+
+<sup>2</sup> Pour qu’un TPA soit considéré comme déposé, il doit être rendu dans les délais. En cas de fraude ou de tentative de fraude, un TPA est considéré comme travail déposé, mais sanctionné par la note finale de 1. En outre, tout travail non conforme aux consignes des guides méthodiques sera également sanctionné par la note de 1.
+
+###### Art. 26 Répétition de la procédure de qualification
+
+Les conditions de répétition de la procédure de qualification sont régies par l’ordonnance fédérale sur la formation professionnelle (OFPr), du 19 novembre 2003, ainsi que par les ordonnances sur la formation professionnelle initiale.
+
+# Section 5 : Voies de recours
+
+###### Art. 27 Voies de recours
+
+<sup>1</sup> Les décisions concernant l'application du présent règlement peuvent faire l'objet d'un recours auprès du département.
+
+<sup>2</sup> Le recours doit être adressé par écrit conformément à la loi sur la procédure administrative (LPA), du 18 mars 2025[^9].
+
+# Section 6 : Dispositions finales
+
+###### Art. 28 Abrogation
+
+Le présent règlement abroge :
+
+- a) le règlement concernant la filière créateur, créatrice de vêtements CFC à plein temps en trois ans, du 8 juillet 2022[^10] ;
+- b) le règlement concernant les filières CFC à plein temps en quatre ans du pôle Arts Appliqués, du 8 juillet 2022[^11] ;
+- c) le règlement concernant les filières de formation initiale du pôle Technologies et Industrie, du 8 juillet 2022[^12].
+
+###### Art. 29 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement entre en vigueur pour la rentrée 2026-2027.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2026 No 22
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RSN 414.10
+[^5]: RSN 414.110
+[^6]: RSN 414.11
+[^7]: RSN 414.110.01
+[^8]: RSN 414.110.1
+[^9]: RSN 152.130
+[^10]: FO 2022 N° 30
+[^11]: FO 2022 N° 30
+[^12]: FO 2022 N° 30
