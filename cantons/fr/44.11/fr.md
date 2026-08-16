@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Reglement über die Stipendien und Studiendarlehen"
 lang: "fr"
-version: "2025-08-19"
-source: "https://www.lexfind.ch/tolv/255209/fr"
+version: "2026-08-17"
+source: "https://www.lexfind.ch/tolv/261804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
 
 44.11
 Règlement sur les bourses et les prêts d'études (RBPE)
-du 08.07.2008 (version entrée en vigueur le 19.08.2025)
+du 08.07.2008 (version entrée en vigueur le 17.08.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 14 février 2008 sur les bourses et les prêts d'études (LBPE);
@@ -447,11 +447,19 @@ b) les éventuelles rentes et prestations d'assurances, avec une déduction de
 montants sont ajoutés au revenu déterminant des parents;
 c) les éventuelles pensions alimentaires et prestations complémentaires.
 Toutefois, si la personne en formation loge chez ses parents, ces montants sont ajoutés au revenu déterminant des parents;
-d) une participation minimale de 2000 francs pour les personnes en formation secondaire du deuxième degré et de 3000 francs pour les personnes
-en formation de degré tertiaire. En cas d'un revenu dépassant le double
-de la participation minimale, 65 % du montant excédentaire sont retenus et ajoutés à la participation minimale. La participation minimale
-exigible des personnes qui effectuent une formation à temps partiel ou
-par modules peut être adaptée;
+d) pour les personnes en préformation ou en formation secondaire du
+deuxième degré (S2), une participation annuelle minimale de 2200
+francs;
+d1) pour les personnes en formation de degré tertiaire à plein temps, une
+participation annuelle minimale de 3300 francs;
+d2) pour les personnes en formation au S2 ou au tertiaire effectuant un
+stage rémunéré obligatoire, ainsi que pour les personnes en formation
+duale et en cours d'emploi ou à temps partiel, la participation annuelle
+minimale (let. d et d1), augmentée des 65% du revenu qui dépasse le
+double de cette dernière;
+d3) pour les personnes qui effectuent une formation à temps partiel, en
+cours d'emploi ou par modules et qui ne travaillent pas ou peu, une participation annuelle minimale fixée par les directives de la Commission
+des subsides de formation;
 e) le cas échéant, les revenus bruts du conjoint ou de la conjointe, du ou de
 la partenaire enregistré-e, ou du concubin ou de la concubine avec enfant(s) commun(s) à raison de 70 %.
 Art. 27
@@ -464,6 +472,13 @@ de son concubin ou de sa concubine avec enfant(s) commun(s).
 2
 En l'absence d'avis de taxation, il est procédé conformément à l'article 17 al.
 5.
+
+10
+
+44.11
+
+Bourses et prêts d'études – R
+
 Art. 28
 Frais de la personne en formation
 1
@@ -477,12 +492,6 @@ peut pas avoir son domicile chez ses parents pour des motifs impérieux.
 Constituent en particulier des motifs impérieux les déplacements de plus
 d'une heure entre le domicile des parents et le lieu de formation, la gestion
 d'un ménage incluant les enfants de la personne en formation ainsi qu'une situation familiale conflictuelle nécessitant la médiation d'une instance officielle.
-10
-
-44.11
-
-Bourses et prêts d'études – R
-
 Art. 29
 Supplément d'intégration
 1
@@ -518,10 +527,17 @@ Présentation des demandes
 1
 La demande de prêt doit être présentée annuellement, à l'aide de la formule
 officielle.
-2
+11
+
+44.11
+
+Bourses et prêts d'études – R
+
 Aucun prêt n'est accordé lorsque la demande est déposée durant les deux
 mois précédant la fin des cours de l'année de formation ou de la formation
 elle-même.
+2
+
 Art. 34
 Devoirs de la personne en formation (art. 14 LBPE)
 1
@@ -529,12 +545,6 @@ Par sa signature, la personne en formation atteste:
 a) que les indications fournies sont complètes et conformes à la vérité;
 b) avoir pris acte que toute modification de sa situation personnelle ou financière doit être communiquée au Service;
 c) s'engager à utiliser le prêt perçu dans le seul but de la formation envisagée.
-11
-
-44.11
-
-Bourses et prêts d'études – R
-
 Art. 35
 Décision (art. 20 LBPE)
 1
@@ -564,6 +574,13 @@ En principe, le prêt ne porte pas d'intérêts.
 2
 Lorsque les délais de remboursement ne sont pas respectés, un intérêt de
 5 % peut être exigé.
+
+12
+
+44.11
+
+Bourses et prêts d'études – R
+
 6
 
 Commission des subsides de formation
@@ -581,13 +598,6 @@ b) la formation secondaire du deuxième degré;
 c) l'Université;
 d) les hautes écoles spécialisées;
 e) les services sociaux;
-
-12
-
-44.11
-
-Bourses et prêts d'études – R
-
 f)
 le secteur privé;
 g) l'orientation professionnelle, universitaire et de carrière.
@@ -617,6 +627,13 @@ Les sous-commissions se réunissent chaque fois que cela est nécessaire, sur
 convocation de leur président ou présidente nommé-e par la Commission.
 3
 Les délibérations des sous-commissions font l'objet d'un procès-verbal.
+
+13
+
+44.11
+
+Bourses et prêts d'études – R
+
 7
 
 Dispositions finales
@@ -633,12 +650,6 @@ Art. 43
 Entrée en vigueur
 1
 Le présent règlement entre en vigueur le 1er septembre 2008.
-
-13
-
-44.11
-
-Bourses et prêts d'études – R
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
@@ -678,6 +689,10 @@ Elément touché
 19.08.2025
 19.08.2025
 19.08.2025
+08.07.2026
+08.07.2026
+08.07.2026
+08.07.2026
 
 Acte
 Art. 17
@@ -702,6 +717,10 @@ Art. 25 al. 1
 Art. 26 al. 1, e)
 Art. 27 al. 1
 Art. 29 al. 1
+Art. 26 al. 1, d)
+Art. 26 al. 1, d1)
+Art. 26 al. 1, d2)
+Art. 26 al. 1, d3)
 
 Type de
 modification
@@ -728,6 +747,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -754,6 +777,10 @@ vigueur
 19.08.2025
 19.08.2025
 19.08.2025
+17.08.2026
+17.08.2026
+17.08.2026
+17.08.2026
 
 Source (ROF depuis 2002)
 
@@ -772,10 +799,6 @@ vigueur
 01.09.2009
 01.09.2016
 04.07.2025
-04.07.2025
-01.09.2016
-19.08.2025
-01.09.2013
 04.07.2025
 
 Source (ROF depuis 2002)
@@ -803,6 +826,10 @@ Source (ROF depuis 2002)
 2025_061
 2025_061
 2025_061
+2026_059
+2026_059
+2026_059
+2026_059
 
 Tableau des modifications – Par article
 Elément touché
@@ -820,18 +847,10 @@ Art. 17
 Art. 17
 Art. 17 al. 4
 Art. 17 al. 6
-Art. 18
-Art. 25 al. 1
-Art. 26
-Art. 26 al. 1, e)
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -861,10 +880,6 @@ Adoption
 12.09.2016
 04.07.2025
 04.07.2025
-12.09.2016
-19.08.2025
-01.07.2013
-04.07.2025
 
 15
 
@@ -882,15 +897,19 @@ Adoption
 2016_109
 2025_054
 2025_054
-2016_109
-2025_061
-2013_048
-2025_054
 
 44.11
 
 Bourses et prêts d'études – R
 Elément touché
+Art. 18
+Art. 25 al. 1
+Art. 26
+Art. 26 al. 1, d)
+Art. 26 al. 1, d1)
+Art. 26 al. 1, d2)
+Art. 26 al. 1, d3)
+Art. 26 al. 1, e)
 Art. 26 al. 1, e)
 Art. 27 al. 1
 Art. 29 al. 1
@@ -903,9 +922,25 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 contenu modifié
 
 Adoption
+12.09.2016
+19.08.2025
+01.07.2013
+08.07.2026
+08.07.2026
+08.07.2026
+08.07.2026
+04.07.2025
 19.08.2025
 19.08.2025
 19.08.2025
@@ -916,6 +951,14 @@ Adoption
 
 Entrée en
 vigueur
+01.09.2016
+19.08.2025
+01.09.2013
+17.08.2026
+17.08.2026
+17.08.2026
+17.08.2026
+04.07.2025
 19.08.2025
 19.08.2025
 19.08.2025
@@ -923,6 +966,14 @@ vigueur
 04.07.2025
 
 Source (ROF depuis 2002)
+2016_109
+2025_061
+2013_048
+2026_059
+2026_059
+2026_059
+2026_059
+2025_054
 2025_061
 2025_061
 2025_061
