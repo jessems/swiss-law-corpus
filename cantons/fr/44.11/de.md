@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Reglement über die Stipendien und Studiendarlehen"
 lang: "de"
-version: "2025-08-19"
-source: "https://www.lexfind.ch/tolv/255209/de"
+version: "2026-08-17"
+source: "https://www.lexfind.ch/tolv/261804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
 
 44.11
 Reglement über die Stipendien und Studiendarlehen (StiR)
-vom 08.07.2008 (Fassung in Kraft getreten am 19.08.2025)
+vom 08.07.2008 (Fassung in Kraft getreten am 17.08.2026)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 14. Februar 2008 über die Stipendien und Studiendarlehen (StiG);
@@ -444,20 +444,27 @@ jedoch die Person in Ausbildung bei ihren Eltern, so werden diese Beträge zum a
 c) allfälligen Unterhaltsbeiträgen und Ergänzungsleistungen; wohnt die
 Person in Ausbildung jedoch bei ihren Eltern, so werden diese Beträge
 zum anrechenbaren Einkommen der Eltern hinzugerechnet;
-d) einer minimalen Beteiligung von 2000 Franken für Personen in Ausbildung auf Sekundarstufe II und von 3000 Franken für Personen in Ausbildung auf Tertiärstufe; übersteigt das Einkommen das Doppelte der
-minimalen Beteiligung, so werden 65 % des Einkommensüberschusses
-angerechnet und zur minimalen Beteiligung hinzugefügt; die zumutbare
-minimale Beteiligung der Personen, die eine Ausbildung in Teilzeit
-oder in Modulen absolvieren, kann angepasst werden;
-e) gegebenenfalls 70 % der Bruttoeinkommen der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners
-oder der Konkubinatspartnerin oder des Konkubinatspartners mit einem
-oder mehreren gemeinsamen Kindern.
+d) einem jährlichen Mindestbeitrag von 2200 Franken für Personen in
+Vorbereitung auf eine Ausbildung oder in Ausbildung auf der Sekundarstufe 2 (S2);
+d1) einem jährlichen Mindestbeitrag von 3300 Franken für Personen in
+Vollzeitausbildung auf Tertiärstufe;
+d2) dem jährlichen Mindestbeitrag (Bst. d und d1), erhöht um 65 % des
+Einkommens, welches das Doppelte dieses Betrags übersteigt, für Personen in Ausbildung auf der Sekundarstufe 2 oder der Tertiärstufe, die
+ein obligatorisches bezahltes Praktikum absolvieren, sowie für Personen in der dualen, berufsbegleitenden oder Teilzeitausbildung;
+d3) einem jährlichen Mindestbeitrag, der in den Richtlinien der Kommission für Ausbildungsbeiträge festgelegt ist, für Personen, die eine Ausbildung in Teilzeit oder in Modulen absolvieren und nicht oder wenig
+arbeiten;
 
 10
 
 44.11
 
 Stipendien und Studiendarlehen – R
+
+e)
+
+gegebenenfalls 70 % der Bruttoeinkommen der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners
+oder der Konkubinatspartnerin oder des Konkubinatspartners mit einem
+oder mehreren gemeinsamen Kindern.
 
 Art. 27
 Vermögen
@@ -494,17 +501,16 @@ Gemäss Artikel 8 Abs. 2 StiG wird der Ausbildungsbeitrag in folgenden
 Fällen in Form eines Darlehens gewährt:
 a) für eine nicht innerhalb der regulären Dauer gemäss den Artikeln 7 und
 8 abgeschlossene Ausbildung;
-b) für ein Doktorat oder ein Praktikum nach abgeschlossener Ausbildung.
-2
-Für eine Ausbildung im Fernstudium wird der Ausbildungsbetrag ebenfalls
-in Form eines Darlehens gewährt.
-
 11
 
 44.11
 
 Stipendien und Studiendarlehen – R
 
+b) für ein Doktorat oder ein Praktikum nach abgeschlossener Ausbildung.
+2
+Für eine Ausbildung im Fernstudium wird der Ausbildungsbetrag ebenfalls
+in Form eines Darlehens gewährt.
 Art. 31
 Alter der Person in Ausbildung
 1
@@ -546,10 +552,6 @@ ausbezahlt, die zweite auf Vorweisen einer offiziellen Bescheinigung über
 den regelmässigen Besuch der Ausbildung und, je nach Bedarf, weiterer vom
 Amt verlangter Unterlagen. Diese sind innert der im Gewährungsentscheid
 festgelegten Frist vorzuweisen.
-Art. 37
-Rückzahlungsfrist
-1
-Die Rückzahlung des Darlehens beginnt grundsätzlich ein Jahr nach Abschluss der Ausbildung und muss nach spätestens zehn Jahren beendet sein.
 
 12
 
@@ -557,14 +559,17 @@ Die Rückzahlung des Darlehens beginnt grundsätzlich ein Jahr nach Abschluss de
 
 Stipendien und Studiendarlehen – R
 
+Art. 37
+Rückzahlungsfrist
+1
+Die Rückzahlung des Darlehens beginnt grundsätzlich ein Jahr nach Abschluss der Ausbildung und muss nach spätestens zehn Jahren beendet sein.
+2
 Die Rückzahlung erfolgt in Monatsraten.
+3
 Werden die Fristen im Rückzahlungsplan nicht eingehalten, so wird der gesamte restliche Darlehensbetrag sofort fällig.
 4
 Bei einem vorzeitigen Abbruch der Ausbildung muss das Darlehen sofort
 zurückerstattet werden.
-2
-3
-
 Art. 38
 Zinsen
 1
@@ -600,19 +605,18 @@ Sitzungen
 1
 Die Kommission tritt jährlich mindestens einmal auf Einberufung durch den
 Präsidenten zusammen.
-2
-Sie ist entscheidungsfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-
 13
 
 44.11
 
 Stipendien und Studiendarlehen – R
 
+Sie ist entscheidungsfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 Die Mehrheit der stimmenden Mitglieder entscheidet. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid. Auf Verlangen
 eines Mitglieds wird geheim abgestimmt.
 4
 Über die Beratungen der Kommission wird Protokoll geführt.
+2
 3
 
 Art. 41
@@ -675,6 +679,10 @@ Beschluss
 19.08.2025
 19.08.2025
 19.08.2025
+08.07.2026
+08.07.2026
+08.07.2026
+08.07.2026
 
 Berührtes Element
 Erlass
@@ -700,6 +708,10 @@ Art. 25 Abs. 1
 Art. 26 Abs. 1, e)
 Art. 27 Abs. 1
 Art. 29 Abs. 1
+Art. 26 Abs. 1, d)
+Art. 26 Abs. 1, d1)
+Art. 26 Abs. 1, d2)
+Art. 26 Abs. 1, d3)
 
 Änderungstyp
 Grunderlass
@@ -725,6 +737,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.09.2008
@@ -750,6 +766,10 @@ Inkrafttreten
 19.08.2025
 19.08.2025
 19.08.2025
+17.08.2026
+17.08.2026
+17.08.2026
+17.08.2026
 
 Quelle (ASF seit 2002)
 2008_086
@@ -775,6 +795,10 @@ Quelle (ASF seit 2002)
 2025_061
 2025_061
 2025_061
+2026_059
+2026_059
+2026_059
+2026_059
 
 Inkrafttreten
 01.09.2008
@@ -793,10 +817,6 @@ Inkrafttreten
 04.07.2025
 01.09.2016
 19.08.2025
-01.09.2013
-04.07.2025
-19.08.2025
-19.08.2025
 
 Quelle (ASF seit 2002)
 2008_086
@@ -814,10 +834,6 @@ Quelle (ASF seit 2002)
 2025_054
 2025_054
 2016_109
-2025_061
-2013_048
-2025_054
-2025_061
 2025_061
 
 Änderungstabelle – Nach Artikel
@@ -838,17 +854,9 @@ Art. 17 Abs. 4
 Art. 17 Abs. 6
 Art. 18
 Art. 25 Abs. 1
-Art. 26
-Art. 26 Abs. 1, e)
-Art. 26 Abs. 1, e)
-Art. 27 Abs. 1
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -882,10 +890,6 @@ Beschluss
 04.07.2025
 12.09.2016
 19.08.2025
-01.07.2013
-04.07.2025
-19.08.2025
-19.08.2025
 
 15
 
@@ -893,6 +897,14 @@ Beschluss
 
 Stipendien und Studiendarlehen – R
 Berührtes Element
+Art. 26
+Art. 26 Abs. 1, d)
+Art. 26 Abs. 1, d1)
+Art. 26 Abs. 1, d2)
+Art. 26 Abs. 1, d3)
+Art. 26 Abs. 1, e)
+Art. 26 Abs. 1, e)
+Art. 27 Abs. 1
 Art. 29 Abs. 1
 Art. 31
 Anhang 1
@@ -900,9 +912,25 @@ Anhang 1
 Änderungstyp
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 Inhalt geändert
 
 Beschluss
+01.07.2013
+08.07.2026
+08.07.2026
+08.07.2026
+08.07.2026
+04.07.2025
+19.08.2025
+19.08.2025
 19.08.2025
 18.12.2012
 04.07.2025
@@ -910,11 +938,27 @@ Beschluss
 16
 
 Inkrafttreten
+01.09.2013
+17.08.2026
+17.08.2026
+17.08.2026
+17.08.2026
+04.07.2025
+19.08.2025
+19.08.2025
 19.08.2025
 01.01.2013
 04.07.2025
 
 Quelle (ASF seit 2002)
+2013_048
+2026_059
+2026_059
+2026_059
+2026_059
+2025_054
+2025_061
+2025_061
 2025_061
 2012_129
 2025_054
