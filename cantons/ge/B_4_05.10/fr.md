@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l’organisation de l’administration cantonale"
 lang: "fr"
-version: "2026-04-29"
-source: "https://www.lexfind.ch/tolv/260006/fr"
+version: "2026-08-17"
+source: "https://www.lexfind.ch/tolv/261806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Règlement sur l'organisation de l'administration cantonale (ROAC)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 avril 2026
+Dernières modifications au 17 août 2026
 
 Règlement sur l'organisation de
 l'administration cantonale
@@ -173,7 +173,7 @@ g) la direction générale de l'enseignement secondaire II, qui comprend :
 2° les établissements de l'école de culture générale y compris l'école de culture générale pour adultes,
 3° les établissements de la transition scolaire et professionnelle, qui comprennent :
 – le service de l’accueil du degré secondaire II,
-– le centre de formation pré-professionnelle,(1)
+– le service de la formation préqualifiante,(14)
 4° les centres de formation professionnelle;
 h) la direction générale de l'office pour l'orientation, la formation professionnelle et continue, qui comprend :
 1° le service d'information scolaire et professionnelle,
@@ -506,6 +506,7 @@ a. : 6/1h (d. : 6/1i-k >> 6/1h-j), 6/2g
 12. n : (d. : 6/1j 1°-6° >> 6/1j 2°-7°) 6/1j 1°;
 a. : 7/1a 4° (d. : 7/1a 5° >> 7/1a 4°)
 13. n.t. : 5/1f
+14. n.t. : 4/1g 3°
 
 Date
 d'adoption
@@ -552,7 +553,9 @@ vigueur
 08.04.2026
 
 22.04.2026
+29.04.2026
 
 29.04.2026
+17.08.2026
 
 Source SILGENEVE PUBLIC, 8
