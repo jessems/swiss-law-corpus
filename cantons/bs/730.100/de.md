@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.100"
 title: "Bau- und Planungsgesetz"
 lang: "de"
-version: "2025-11-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.100/versions/6680/show_as_json"
+version: "2026-08-18"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.100/versions/6877/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4252"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bau- und Planungsgesetz
 
 (BPG)
 
-Vom 17. November 1999 (Stand 1. November 2025)
+Vom 17. November 1999 (Stand 18. August 2026)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -1343,6 +1343,8 @@ In den Zonen 2 und 2a 8 m
 
 ##### 3.A.IV. Bebauungspläne
 
+##### 3.A.IV.1. Allgemeines \*
+
 ###### § 101 \*
 
 <sup>1</sup> Bebauungspläne sollen in begrenzten Gebieten bessere Bebauungen gewährleisten als die baurechtliche Grundordnung oder die Koordination der Nutzungsplanung erleichtern. Sie sind in der Regel das Ergebnis von Planungsverfahren wie Testplanungen, Studienaufträgen, Wettbewerben, welche die städtebauliche Qualität sichern. Sie gehen allgemeineren Regelungen vor. \*
@@ -1361,9 +1363,26 @@ In den Zonen 2 und 2a 8 m
 - h) frühere Stichtage für die Festsetzung und die Erhebung von Mehrwertabgaben, wenn die Abgabepflichtigen darum ersuchen;
 - i) Landschafts- und Ortsbilder, geschichtliche Stätten sowie Natur- und Kulturdenkmäler, die erhalten werden müssen;
 - j) die Gestaltung von Strassenräumen;
+- j)<sup>bis</sup> \* Massnahmen zur Erreichung des Zielwerts von mindestens 25 % preisgünstigem Wohnraum bis 2050;
 - k) den Zweck oder wesentliche Eigenschaften des Planes, von denen Pläne unterer Stufen und Verfügungen nicht abweichen dürfen.
 
 <sup>3</sup> In einem Bebauungsplan kann vorgesehen werden, dass der Regierungsrat oder der Gemeinderat in einem weiteren Planungsverfahren ergänzende Bestimmungen über das Mass der baulichen Nutzung oder die Bebauung zu erlassen hat.
+
+##### 3.A.IV.2. Transformationsareale \*
+
+###### § 101a \*
+
+<sup>1</sup> Für Bahnareale, Industrie- und Gewerbezonen sowie überwiegend gewerblich genutzte Areale in anderen Zonen, die einen Planungsperimeter von mehr als 15'000 m² umfassen und für die ein Anteil Wohnen festgelegt wird, sind Bebauungspläne zu erlassen.
+
+<sup>2</sup> Bebauungspläne gemäss Abs. 1 haben mindestens Folgendes zu enthalten:
+
+- a) die Verpflichtung der Eigentümerschaft, mindestens einen Drittel der neu für Wohnen geplanten Bruttogeschossfläche dauerhaft gemeinnützig gemäss den Vorgaben der §§ 6a - 6e des Gesetzes über die Wohnraumförderung (Wohnraumfördergesetz, WRFG) vom 5. Juni 2013 zu vermieten;
+- b) die Realisierungsabfolge des dauerhaft gemeinnützig zu vermietenden Wohnraumes;
+- c) die Verpflichtung der Eigentümerschaft, für den dauerhaft gemeinnützig zu vermietenden Wohnraum die Vorgaben zur Nutzfläche des enthaltenen Wohnraums gemäss § 10 Abs. 2 lit. b der Verordnung über die Wohnraumförderung (Wohnraumförderungsverordnung, WRFV) vom 17. Juni 2014 einzuhalten;
+- d) die Verpflichtung der Eigentümerschaft, das gesamte Areal in städtebaulich und architektonisch guter Qualität zu realisieren;
+- e) die Verpflichtung der Eigentümerschaft, dass das gesamte Areal im Rahmen der wirtschaftlichen und technischen Möglichkeiten klimafreundlich erstellt wird und im Betrieb das Ziel der Klimaneutralität erreicht.
+
+<sup>3</sup> Quartierdienliche Nutzungen sind angemessen zu berücksichtigen.
 
 ##### 3.A.V. Nutzungsüberlagerungen
 
@@ -2529,6 +2548,10 @@ KB 20.11.1999
 | 24.06.2021 | 01.08.2022 | § 74 Abs. 3 | geändert | KB 26.06.2021 |
 | 24.06.2021 | 01.08.2022 | § 74 Abs. 4 | eingefügt | KB 26.06.2021 |
 | 24.06.2021 | 01.08.2022 | § 178 Abs. 7 | eingefügt | KB 26.06.2021 |
+| 15.05.2024 | 18.08.2026 | Titel 3.A.IV.1. | eingefügt | KB 12.06.2024 |
+| 15.05.2024 | 18.08.2026 | § 101 Abs. 2, lit. j)<sup>bis</sup> | eingefügt | KB 12.06.2024 |
+| 15.05.2024 | 18.08.2026 | Titel 3.A.IV.2. | eingefügt | KB 12.06.2024 |
+| 15.05.2024 | 18.08.2026 | § 101a | eingefügt | KB 12.06.2024 |
 | 15.05.2024 | 17.02.2025 | Titel 3.5.1.b<sup>bis</sup> | eingefügt | KB 12.06.2024 |
 | 15.05.2024 | 17.02.2025 | § 121a | eingefügt | KB 12.06.2024 |
 | 11.12.2024 | 01.11.2025 | § 161 Abs. 2 | geändert | KB 14.12.2024 |
@@ -2617,9 +2640,13 @@ KB 20.11.1999
 | Titel 3.A.II.2. | 20.01.2005 | 06.03.2005 | eingefügt | - |
 | § 99 | 20.01.2005 | 06.03.2005 | eingefügt | - |
 | § 100 | 14.11.2018 | 01.01.2019 | aufgehoben | KB 24.11.2018 |
+| Titel 3.A.IV.1. | 15.05.2024 | 18.08.2026 | eingefügt | KB 12.06.2024 |
 | § 101 | 20.01.2005 | 06.03.2005 | Titel geändert | - |
 | § 101 Abs. 1 | 13.05.2020 | 09.07.2020 | geändert | KB 16.05.2020 |
 | § 101 Abs. 1<sup>bis</sup> | 13.05.2020 | 09.07.2020 | eingefügt | KB 16.05.2020 |
+| § 101 Abs. 2, lit. j)<sup>bis</sup> | 15.05.2024 | 18.08.2026 | eingefügt | KB 12.06.2024 |
+| Titel 3.A.IV.2. | 15.05.2024 | 18.08.2026 | eingefügt | KB 12.06.2024 |
+| § 101a | 15.05.2024 | 18.08.2026 | eingefügt | KB 12.06.2024 |
 | § 104 Abs. 2 | 20.01.2005 | 06.03.2005 | eingefügt | - |
 | § 105 Abs. 1, lit. c) | 20.01.2005 | 06.03.2005 | eingefügt | - |
 | § 105 Abs. 1, lit. d) | 15.01.2014 | 02.03.2014 | eingefügt | - |
