@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/838"
 title: "Ordonnance du 12 décembre 2025 instituant des mesures à l’encontre de la République islamique d’Iran"
 lang: "fr"
-version: "2026-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/838/20260414/fr/xml/fedlex-data-admin-ch-eli-cc-2025-838-20260414-fr-xml.xml"
+version: "2026-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/838/20260818/fr/xml/fedlex-data-admin-ch-eli-cc-2025-838-20260818-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre de la République islamique d’Iran
 
-du 12 décembre 2025 (État le 14 avril 2026)
+du 12 décembre 2025 (État le 18 août 2026)
 
 Le Conseil fédéral suisse,
 
@@ -152,7 +152,7 @@ Il peut autoriser des dérogations aux interdictions prévues à l’al. 2 dans 
 
 <sup>2</sup> La fourniture de services de toute sorte, y compris les services financiers, les services de courtage et les conseils techniques, l’octroi de moyens financiers et les investissements en rapport avec la vente, la livraison, l’exportation, le transit, le développement, la fabrication, l’entretien ou l’utilisation des biens visés à l’annexe 7 sont interdits.
 
-<sup>3</sup> Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas à l’exécution de contrats en lien avec l’art. 19, al. 3, let. b.
+<sup>3</sup> Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas à l’exécution de contrats en lien avec l’art. 9, al. 3, let. b.
 
 ###### Art. 9 Interdictions concernant le pétrole brut et les produits pétroliers en provenance d’Iran
 
@@ -384,7 +384,7 @@ L’interdiction prévue à l’al. 1 ne s’applique pas aux navires qui ont be
 
 <sup>5</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés;pour les versements, elle doit également mentionner le nom de l’émetteur.
 
-# Section 5 <br>Restrictions des transferts d’avoirs et des services financiers
+# Section 5 Restrictions des transferts d’avoirs et des services financiers
 
 ###### Art. 21 Déclaration obligatoire et régime de l’autorisation pour les transferts d’avoirs
 
@@ -1319,6 +1319,6 @@ Annexe 15
 [^17]: RS 946.202.1
 [^18]: RS 514.511
 [^19]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO à l’adresse suivante: www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^20]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/147 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^21]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/111 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^22]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/147 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^20]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/422 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^21]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/422 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^22]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/422 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
