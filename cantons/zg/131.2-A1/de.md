@@ -3,15 +3,15 @@ jurisdiction: "ZG"
 number: "131.2-A1"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz (Anhang 1)"
 lang: "de"
-version: "2026-02-20"
-source: "https://www.lexfind.ch/tolv/260264/de"
+version: "2026-08-20"
+source: "https://www.lexfind.ch/tolv/261912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21578"
 format: "pdf"
 ---
 
 BGS 131.2-A1
 
-Staatskanzlei, 12. Mai 2026 (Muster)
+Staatskanzlei, 19. August 2026 (Muster)
 105 mm
 
 165 mm, (max. 170 mm, passend für Stimmkuvert B6, 176 mm breit)
