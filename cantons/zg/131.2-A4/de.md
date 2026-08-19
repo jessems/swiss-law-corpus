@@ -3,13 +3,13 @@ jurisdiction: "ZG"
 number: "131.2-A4"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz (Anhang 4)"
 lang: "de"
-version: "2026-02-20"
-source: "https://www.lexfind.ch/tolv/260267/de"
+version: "2026-08-20"
+source: "https://www.lexfind.ch/tolv/261913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21582"
 format: "pdf"
 ---
 
-Staatskanzlei, 12. Juni 2025 (Muster)
+Staatskanzlei, 19. August 2026 (Muster)
 
 Hier falzen!
 
@@ -61,7 +61,7 @@ Gültig wählen
 06 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
 
 – Ich darf den Wahlzettel ganz oder teilweise mit
-Namen von kandiererenden Personen ausfüllen.
+Namen von kandidierenden Personen ausfüllen.
 
 07 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
 
