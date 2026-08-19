@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordinanza del 14 novembre 2012 concernente il rilascio di documenti di viaggio per stranieri (ODV)"
 short: "ODV"
 lang: "it"
-version: "2025-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2012-713-20251101-it-xml.xml"
+version: "2026-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20260820/it/xml/fedlex-data-admin-ch-eli-cc-2012-713-20260820-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente il rilascio di documenti <br>di viaggio per stranieri
 
 (ODV)
 
-del 14 novembre 2012 (Stato 1° novembre 2025)
+del 14 novembre 2012 (Stato 20 agosto 2026)
 
 Il Consiglio federale svizzero,
 
@@ -32,7 +32,7 @@ La Segreteria di Stato della migrazione (SEM)[^6] rilascia i seguenti documenti 
 
 - a. titoli di viaggio per rifugiati;
 - b. passaporti per stranieri;
-- c.[^7] ...
+- c.[^7] …
 - d.[^8] documenti di viaggio sostitutivi per stranieri per l’esecuzione dell’allontanamento, dell’espulsione o dell’espulsione ai sensi dell’articolo 66*a*o 66*a*<sup>bis</sup>del Codice penale[^9] oppure dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^10] (espulsione giudiziaria).
 
 <sup>2</sup> La SEM può rilasciare un’autorizzazione al ritorno sotto forma di visto di ritorno.
@@ -133,9 +133,9 @@ Una persona ammessa provvisoriamente può ottenere un documento di viaggio o un 
 
 <sup>7</sup> I capoversi 1–6 si applicano per analogia alle persone bisognose di protezione.
 
-<sup>8</sup> Le persone bisognose di protezione secondo la decisione di portata generale del Consiglio federale dell’8 ottobre 2025[^25] concernente la concessione della protezione provvisoria in relazione alla situazione in Ucraina possono recarsi all’estero e tornare in Svizzera senza autorizzazione di viaggio.[^26]
+<sup>8</sup> Le persone bisognose di protezione che soddisfano i criteri per la concessione della protezione provvisoria in relazione alla situazione in Ucraina fissati dal Consiglio federale in virtù dell’articolo 66 della legge sull’asilo possono recarsi all’estero e tornare in Svizzera senza autorizzazione di viaggio, fintantoché la protezione provvisoria non sia stata revocata.[^25]
 
-###### Art. 9a[^27] Autorizzazione di viaggio per rifugiati (art. 59c cpv. 2 LStrI)
+###### Art. 9a[^26] Autorizzazione di viaggio per rifugiati (art. 59c cpv. 2 LStrI)
 
 <sup>1</sup> In caso di malattia grave, infortunio grave o di decesso di un congiunto, la SEM può autorizzare un rifugiato a recarsi in uno Stato per il quale è stato disposto un divieto di viaggio secondo l’articolo 59*c* capoverso 1 secondo periodo LStrI.
 
@@ -174,9 +174,9 @@ Una persona ammessa provvisoriamente può ottenere un documento di viaggio o un 
 
 <sup>2</sup> Chi possiede un titolo di viaggio per rifugiati o un passaporto per stranieri è autorizzato a ritornare in Svizzera durante il periodo di validità del documento di viaggio, purché nel frattempo il permesso di dimora o l’ammissione provvisoria non abbia perso ogni validità.
 
-<sup>3</sup> Il titolo di viaggio per rifugiati non autorizza viaggi nello Stato d’origine o di provenienza o in uno Stato per il quale è stato disposto nei loro confronti un divieto di viaggio.[^28]
+<sup>3</sup> Il titolo di viaggio per rifugiati non autorizza viaggi nello Stato d’origine o di provenienza o in uno Stato per il quale è stato disposto nei loro confronti un divieto di viaggio.[^27]
 
-<sup>4</sup> ...[^29]
+<sup>4</sup> …[^28]
 
 ###### Art. 13 Durata di validità
 
@@ -184,12 +184,12 @@ Una persona ammessa provvisoriamente può ottenere un documento di viaggio o un 
 
 I documenti di viaggio sono validi:
 
-- a.[^30] il titolo di viaggio per rifugiati e il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 1, se al momento di presentare la domanda le persone interessate hanno compiuto 18 anni: dieci anni;
-- b.[^31] il titolo di viaggio per rifugiati e il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 1, se al momento di presentare la domanda le persone interessate non hanno compiuto 18 anni: cinque anni;
-- b<sup>bis</sup>.[^32] il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 2 lettera a: cinque anni;
+- a.[^29] il titolo di viaggio per rifugiati e il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 1, se al momento di presentare la domanda le persone interessate hanno compiuto 18 anni: dieci anni;
+- b.[^30] il titolo di viaggio per rifugiati e il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 1, se al momento di presentare la domanda le persone interessate non hanno compiuto 18 anni: cinque anni;
+- b<sup>bis</sup>.[^31] il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 2 lettera a: cinque anni;
 - c. il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 2 lettera b: dieci mesi; dopo il viaggio autorizzato conformemente all’articolo 9 il passaporto per stranieri perde la propria validità;
 - d. il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 2 lettera c: dopo l’entrata nello Stato di destinazione il passaporto per stranieri perde la propria validità;
-- e. il documento di viaggio sostitutivo: unicamente per una partenza, un ritorno o un’entrata. [^33]
+- e. il documento di viaggio sostitutivo: unicamente per una partenza, un ritorno o un’entrata. [^32]
 
 <sup>2</sup> Il visto di ritorno è rilasciato per la durata di validità massima di dieci mesi.
 
@@ -197,7 +197,7 @@ I documenti di viaggio sono validi:
 
 <sup>4</sup> La durata di validità di un documento di viaggio non può essere prorogata.
 
-<sup>5</sup> ...[^34]
+<sup>5</sup> …[^33]
 
 ###### Art. 14 Procedura di rilascio di un documento di viaggio
 
@@ -205,7 +205,7 @@ I documenti di viaggio sono validi:
 
 <sup>2</sup> Se possibile, la domanda deve essere presentata sei settimane prima della scadenza della durata di validità del vecchio documento o prima dell’inizio del viaggio previsto.
 
-<sup>3</sup> La competente autorità cantonale registra la domanda nella banca dati del sistema d’informazione centrale sulla migrazione (SIMIC) e la trasmette alla SEM.[^35]
+<sup>3</sup> La competente autorità cantonale registra la domanda nella banca dati del sistema d’informazione centrale sulla migrazione (SIMIC) e la trasmette alla SEM.[^34]
 
 <sup>4</sup> Il richiedente o il rappresentante legale dello straniero minorenne o interdetto deve confermare con la propria firma la correttezza dei dati.
 
@@ -225,17 +225,17 @@ I documenti di viaggio sono validi:
 
 <sup>3</sup> L’articolo 14 capoversi 3 e 4 è applicabile per analogia.
 
-<sup>4</sup> La SEM decide in merito al rilascio del visto di ritorno e ne informa il richiedente.[^36]
+<sup>4</sup> La SEM decide in merito al rilascio del visto di ritorno e ne informa il richiedente.[^35]
 
-<sup>5</sup> Previo versamento dell’emolumento, il richiedente si presenta alla competente autorità nel luogo di domicilio per la registrazione della fotografia e delle impronte digitali secondo l’articolo 6 dell’ordinanza VIS del 18 dicembre 2013[^37].[^38]
+<sup>5</sup> Previo versamento dell’emolumento, il richiedente si presenta alla competente autorità nel luogo di domicilio per la registrazione della fotografia e delle impronte digitali secondo l’articolo 6 dell’ordinanza VIS del 18 dicembre 2013[^36].[^37]
 
-<sup>6</sup> Una volta informata dell’avvenuto rilevamento dei dati, la SEM rilascia il visto di ritorno. Fa pervenire al richiedente il documento di viaggio munito del visto di ritorno.[^39]
+<sup>6</sup> Una volta informata dell’avvenuto rilevamento dei dati, la SEM rilascia il visto di ritorno. Fa pervenire al richiedente il documento di viaggio munito del visto di ritorno.[^38]
 
-<sup>7</sup> Il Cantone è indennizzato per l’onere occasionato dal rilevamento biometrico.[^40]
+<sup>7</sup> Il Cantone è indennizzato per l’onere occasionato dal rilevamento biometrico.[^39]
 
-###### Art. 16 Registrazione della fotografia e delle impronte digitali per i documenti di viaggio[^41]
+###### Art. 16 Registrazione della fotografia e delle impronte digitali per i documenti di viaggio[^40]
 
-<sup>1</sup> L’autorità cantonale competente scatta una fotografia digitale del richiedente.[^42]
+<sup>1</sup> L’autorità cantonale competente scatta una fotografia digitale del richiedente.[^41]
 
 <sup>2</sup> L’autorità cantonale competente registra due impronte digitali del richiedente sotto forma di impronta piatta dell’indice sinistro e destro. Se manca un indice, se la qualità dell’impronta digitale non è sufficiente o il polpastrello è ferito, in via sostitutiva è possibile registrare l’impronta piatta del dito medio, dell’anulare o del pollice.
 
@@ -243,7 +243,7 @@ I documenti di viaggio sono validi:
 
 <sup>4</sup> Se le impronte digitali non possono essere registrate per motivi medici di natura temporanea, è rilasciato un documento di viaggio la cui validità non può superare 12 mesi. Una durata di validità ridotta non influisce sull’importo degli emolumenti.
 
-###### Art. 17[^43] Messa fuori uso e distruzione di documenti di viaggio
+###### Art. 17[^42] Messa fuori uso e distruzione di documenti di viaggio
 
 <sup>1</sup> I documenti di viaggio restituiti sono resi inutilizzabili e successivamente distrutti dalla SEM.
 
@@ -263,7 +263,7 @@ La SEM rifiuta il rilascio di un documento di viaggio o di un visto di ritorno, 
 - b. il rilascio di un documento di viaggio o di un visto di ritorno sarebbe in contrasto con una decisione pronunciata da un’autorità svizzera in base al diritto federale o cantonale;
 - c. la competente autorità federale o cantonale lo chiede perché lo straniero è perseguito penalmente in Svizzera per un crimine o un delitto;
 - d. la competente autorità federale o cantonale lo chiede perché lo straniero è stato condannato da un tribunale svizzero con sentenza passata in giudicato e la pena o la misura non è né prescritta né scontata;
-- d<sup>bis</sup>.[^44] lo straniero è stato condannato, con sentenza passata in giudicato, all’espulsione giudiziaria;
+- d<sup>bis</sup>.[^43] lo straniero è stato condannato, con sentenza passata in giudicato, all’espulsione giudiziaria;
 - e. lo straniero è segnalato per arresto nel sistema informatizzato di ricerca di polizia (RIPOL) o nel Sistema d’informazione Schengen (SIS) per un crimine o un delitto;
 - f. l’ammissione provvisoria, il permesso di dimora o il permesso di domicilio su cui si basa lo statuto di soggiorno attuale dello straniero non sono più validi.
 
@@ -323,7 +323,7 @@ Se si applica l’articolo 19 capoverso 2, la SEM può prelevare un emolumento f
 
 ###### Art. 25 Accertamenti all’estero
 
-Per accertamenti approfonditi all’estero, la SEM calcola l’emolumento in base al dispendio di tempo. Allo scopo applica la tariffa dell’ordinanza del 29 novembre 2006[^45] sulle tasse delle rappresentanze diplomatiche e consolari svizzere.
+Per accertamenti approfonditi all’estero, la SEM calcola l’emolumento in base al dispendio di tempo. Allo scopo applica la tariffa dell’ordinanza del 29 novembre 2006[^44] sulle tasse delle rappresentanze diplomatiche e consolari svizzere.
 
 ###### Art. 26 Riscossione degli emolumenti e delle spese
 
@@ -331,13 +331,13 @@ Eccezion fatta per l’emolumento riscosso dai Cantoni per la ricezione della do
 
 ###### Art. 27 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Nella misura in cui la presente ordinanza non comporta disciplinamenti speciali, vigono le disposizioni dell’ordinanza generale dell’8 settembre 2004[^46] sugli emolumenti.
+Nella misura in cui la presente ordinanza non comporta disciplinamenti speciali, vigono le disposizioni dell’ordinanza generale dell’8 settembre 2004[^45] sugli emolumenti.
 
-###### Art. 28 a 30[^47]
+###### Art. 28–30[^46]
 
 ###### Art. 31 Abrogazione e modifica del diritto vigente
 
-<sup>1</sup> L’ordinanza del 20 gennaio 2010[^48] concernente il rilascio di documenti di viaggio per stranieri è abrogata.
+<sup>1</sup> L’ordinanza del 20 gennaio 2010[^47] concernente il rilascio di documenti di viaggio per stranieri è abrogata.
 
 <sup>2</sup> La modifica del diritto vigente è disciplinata nell’allegato 4.
 
@@ -370,7 +370,7 @@ Allegato 2
 
 |  | EUR |
 |---|---|
-| 2.1 bambini minori di sei anni (art. 13 dell’O del 24 ott. 2007[^49] sugli emolumenti LStrI) | Esente da emolumento |
+| 2.1 bambini minori di sei anni (art. 13 dell’O del 24 ott. 2007[^48] sugli emolumenti LStrI) | Esente da emolumento |
 | 2.2 bambini di età tra i sei e i 12 anni | 40.– |
 | 2.3 persone a partire dai 13 anni | 80.– |
 
@@ -383,7 +383,7 @@ Allegato 2
 |  | CHF |
 |---|---|
 | 4.1 Emolumento per la ricezione della domanda | 25.– |
-| 4.2 Emolumento per la notifica di una decisione di rifiuto della domanda (art. 2 dell’O generale dell’8 set. 2004[^50] sugli emolumenti) | 150.– |
+| 4.2 Emolumento per la notifica di una decisione di rifiuto della domanda (art. 2 dell’O generale dell’8 set. 2004[^49] sugli emolumenti) | 150.– |
 
 Allegato 3
 
@@ -404,8 +404,8 @@ Allegato 3
 | Persone a partire dai 13 anni |  | EUR 80.– | CHF 25.– | – |
 | Visto di ritorno con dati biometrici |  |  |  |  |
 | Bambini minori di sei anni |  | – | – | – |
-| Bambini di età tra i sei e i 12 anni |  | Importo <br>residuo[^51] | – | CHF 20.– |
-| Persone a partire dai 13 anni |  | Importo <br>residuo<sup>[^52]</sup> | CHF 25.– | CHF 20.– |
+| Bambini di età tra i sei e i 12 anni |  | Importo <br>residuo[^50] | – | CHF 20.– |
+| Persone a partire dai 13 anni |  | Importo <br>residuo<sup>[^51]</sup> | CHF 25.– | CHF 20.– |
 
 Allegato 4
 
@@ -415,7 +415,7 @@ Allegato 4
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^53]
+…[^52]
 
 [^1]: RS 142.20
 [^2]: RS 142.31
@@ -441,32 +441,31 @@ Le ordinanze qui appresso sono modificate come segue:
 [^22]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 12 mar. 2022 (RU 2022 168).
 [^23]: Decisione 94/795/GAI del Consiglio, del 30 nov. 1994, relativa a un’azione comune adottata dal Consiglio sulla base dell’art. K.3 par. 2 lett. b) del trattato sull’Unione europea in materia di agevolazioni per i viaggi compiuti da scolari di paesi terzi residenti in uno Stato membro, GU L 327 del 19.12.1994, pag. 1.
 [^24]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
-[^25]: FF 2025 3074
-[^26]: Introdotto dalla cifra I dell’O dell’11 mar. 2022 (RU 2022 168). Nuovo testo giusta la cifra I l’O dell’8 ott. 2025, in vigore dal 1° nov. 2025 (RU 2025 625).
-[^27]: Introdotto dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
-[^28]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
-[^29]: Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
+[^25]: Introdotto dalla cifra I dell’O dell’11 mar. 2022 (RU 2022 168). Nuovo testo giusta la cifra I dell’O del 19 ago. 2026, in vigore dal 20 ago. 2026 (RU 2026 423).
+[^26]: Introdotto dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
+[^27]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
+[^28]: Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
+[^29]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 15 ott. 2023 (RU 2023 248).
 [^30]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 15 ott. 2023 (RU 2023 248).
-[^31]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 15 ott. 2023 (RU 2023 248).
-[^32]: Introdotta dalla cifra I dell’O del 10 mag. 2023, in vigore dal 15 ott. 2023 (RU 2023 248).
-[^33]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
-[^34]: Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
-[^35]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 552).
-[^36]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
-[^37]: RS 142.512
+[^31]: Introdotta dalla cifra I dell’O del 10 mag. 2023, in vigore dal 15 ott. 2023 (RU 2023 248).
+[^32]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
+[^33]: Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
+[^34]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 552).
+[^35]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
+[^36]: RS 142.512
+[^37]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
 [^38]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
 [^39]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
-[^40]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
-[^41]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
-[^42]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
-[^43]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
-[^44]: Introdotta dalla cifra I n. 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^45]: [RU 2006 5321. RU 2015 3849 art. 17]. Vedi ora: l’O del 7 ott. 2015 sugli emolumenti del DFAE (RS 191.11).
-[^46]: RS 172.041.1
-[^47]: Abrogati dalla cifra I dell’O del 15 set. 2023, con effetto dal 15 ott. 2023 (RU 2023 552).
-[^48]: [RU 2010 621]
-[^49]: RS 142.209
-[^50]: RS 172.041.1
-[^51]: I 20 franchi versati al Cantone sono dedotti dai 40 euro prelevati per il visto.
-[^52]: I 20 franchi versati al Cantone sono dedotti dagli 80 euro prelevati per il visto.
-[^53]: Le mod. possono essere consultate alla RU 2012 6049.
+[^40]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
+[^41]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
+[^42]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
+[^43]: Introdotta dalla cifra I n. 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^44]: [RU 2006 5321. RU 2015 3849 art. 17]. Vedi ora: l’O del 7 ott. 2015 sugli emolumenti del DFAE (RS 191.11).
+[^45]: RS 172.041.1
+[^46]: Abrogati dalla cifra I dell’O del 15 set. 2023, con effetto dal 15 ott. 2023 (RU 2023 552).
+[^47]: [RU 2010 621]
+[^48]: RS 142.209
+[^49]: RS 172.041.1
+[^50]: I 20 franchi versati al Cantone sono dedotti dai 40 euro prelevati per il visto.
+[^51]: I 20 franchi versati al Cantone sono dedotti dagli 80 euro prelevati per il visto.
+[^52]: Le mod. possono essere consultate alla RU 2012 6049.
