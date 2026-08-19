@@ -3,13 +3,13 @@ jurisdiction: "ZG"
 number: "131.2-A5"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz (Anhang 5)"
 lang: "de"
-version: "2026-02-20"
-source: "https://www.lexfind.ch/tolv/260268/de"
+version: "2026-08-20"
+source: "https://www.lexfind.ch/tolv/261914/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35467"
 format: "pdf"
 ---
 
-Staatskanzlei, 12. Juni 2025 (Muster)
+Staatskanzlei, 19. August 2026 (Muster)
 
 Hier falzen!
 
@@ -72,7 +72,7 @@ pro kandidierende Person]
 pro kandidierende Person]
 
 – Ich darf den Wahlzettel ganz oder teilweise mit
-Namen von kandiererenden Personen ausfüllen.
+Namen von kandidierenden Personen ausfüllen.
 
 07 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
 pro kandidierende Person]
