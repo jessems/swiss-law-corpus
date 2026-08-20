@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2026-06-19"
-source: "https://www.lexfind.ch/tolv/260677/it"
+version: "2026-08-21"
+source: "https://www.lexfind.ch/tolv/261919/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.220
 Regolamento
 sulle deleghe di competenze decisionali
-del 24 agosto 1994 (stato 19 giugno 2026)
+del 24 agosto 1994 (stato 21 agosto 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l'art. 4 della legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928, giusta la modifica
@@ -1381,6 +1381,19 @@ giustizia
 
 no
 
+LF
+
+RS 351.1
+
+Art. 94 AIMP Autorità cantonale competente in maeria di esecuzione
+di decisioni penali straniere per risarcimenti equivalenti
+
+CdS
+
+Divisione della giustizia
+
+sì
+
 L
 
 520.100
@@ -1533,8 +1546,11 @@ CdS
 
 SMPP
 
+12
+
 no
 
+172.220
 L
 
 520.100
@@ -1563,20 +1579,11 @@ SMPP
 
 no
 
-12
-
-172.220
 L
 
 520.100
 
 29 cpv. 1
-
-L
-
-520.100
-
-L
 
 sorveglia e disciplina la costruzione di rifugi
 
@@ -1586,6 +1593,10 @@ DI
 
 no
 
+L
+
+520.100
+
 29 cpv. 2 e 3 decisioni in materia di rifugi
 
 DI
@@ -1593,6 +1604,8 @@ DI
 SMPP
 
 sì
+
+L
 
 520.100
 
@@ -1775,21 +1788,6 @@ generale
 
 sì
 
-L
-
-520.100
-
-53 lett. a
-
-perseguimento delle infrazioni alla legislazione sulla
-protezione civile
-
-DI
-
-SMPP
-
-sì
-
 dei
 
 rifugi
@@ -1803,9 +1801,23 @@ dalla CdS
 13
 
 172.220
+L
+
+520.100
+
+53 lett. a
+
 R
 
 520.110
+
+R
+
+DI
+
+SMPP
+
+sì
 
 2 cpv. 2 lett. organizzazione e coordinamento degli enti che
 a
@@ -1816,8 +1828,6 @@ DI
 SMPP
 
 no
-
-R
 
 520.110
 
@@ -1986,14 +1996,20 @@ R
 
 16 cpv. 3
 
-decisioni sull’alienazione di materiale
-
 DI
 
 SMPP
 
 no
 
+14
+
+perseguimento delle infrazioni alla legislazione sulla
+protezione civile
+
+decisioni sull’alienazione di materiale
+
+172.220
 R
 
 520.110
@@ -2009,9 +2025,6 @@ SMPP
 
 no
 
-14
-
-172.220
 R
 
 520.110
@@ -2166,9 +2179,24 @@ risorse
 
 no
 
+no
+
+15
+
+172.220
 R
 
 561.110
+
+R
+
+561.110
+
+R
+
+561.360
+
+L
 
 41
 
@@ -2183,15 +2211,6 @@ risorse
 - fino a fr. 100’000: Dipartimento
 
 no
-
-no
-
-15
-
-172.220
-R
-
-561.110
 
 spese detenuti, rimpatrio stranieri e servizio di
 sorveglianza strade nazionali, indennità a interpreti,
@@ -2209,10 +2228,6 @@ risorse
 
 no
 
-R
-
-561.360
-
 2
 
 acquisto e manutenzione apparecchi tecnici
@@ -2225,8 +2240,6 @@ risorse
 - fino a fr. 100’000: Dipartimento
 
 no
-
-L
 
 600.100
 
@@ -2287,8 +2300,7 @@ R
 
 173.170
 
-L
-L
+4
 
 16
 
@@ -2309,8 +2321,6 @@ Sezione delle risorse umane
 
 no
 
-4
-
 la responsabilità per l’assunzione, la gestione e la firma di SRU
 tutti i rapporti contrattuali di lavoro con gli stagiaires della
 struttura dell’Organizzazione socio-psichiatrica cantonale
@@ -2319,6 +2329,9 @@ Organizzazione sociopsichiatrica
 cantonale
 
 no
+
+172.220
+L
 
 482.100
 
@@ -2333,6 +2346,8 @@ Divisione della salute pubblica
 
 no
 
+L
+
 482.100
 
 11 cpv. 2
@@ -2345,7 +2360,6 @@ Ufficio del veterinario cantonale
 
 no
 
-172.220
 R
 
 482.110
@@ -2460,6 +2474,9 @@ Medico cantonale, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
+17
+
+172.220
 L
 
 801.100
@@ -2485,9 +2502,6 @@ Medico cantonale, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
-17
-
-172.220
 L
 
 801.100
@@ -2495,16 +2509,6 @@ L
 L
 
 801.100
-
-L
-
-801.100
-
-L
-
-L
-
-18
 
 13 cpv. 1
 legge
@@ -2523,6 +2527,12 @@ sanitaria in
 combinazio
 ne con 34
 LPMed
+
+L
+
+801.100
+
+18
 
 contravvenzioni alla legge sulla medicina sulla
 procreazione
@@ -2544,6 +2554,13 @@ Ufficio di sanità
 
 no
 
+DSS
+
+DSS, sentito il preavviso della
+Commissione di vigilanza sanitaria
+
+no
+
 23 cpv. 1
 revoca delle autorizzazioni al libero esercizio di una
 legge
@@ -2553,12 +2570,8 @@ combinazio
 ne con 38
 LPMed
 
-DSS
-
-DSS, sentito il preavviso della
-Commissione di vigilanza sanitaria
-
-no
+172.220
+L
 
 801.100
 
@@ -2572,6 +2585,8 @@ DSS
 Medico cantonale
 
 no
+
+L
 
 801.100
 
@@ -2590,7 +2605,6 @@ Ufficio di sanità
 
 no
 
-172.220
 L
 
 801.100
@@ -2608,6 +2622,8 @@ DSS
 
 DSS, sentito il preavviso della
 Commissione di vigilanza sanitaria
+
+no
 
 L
 
@@ -2674,6 +2690,9 @@ competenza del Ministero pubblico
 
 no
 
+19
+
+172.220
 L
 
 801.100
@@ -2687,22 +2706,17 @@ ne con
 35 cpv. 3
 LPMed
 
+nulla osta al libero esercizio di una professione medica
+universitaria da parte di cittadini esteri che, in virtù di un
+trattato internazionale, possono esercitare
+liberamente per un periodo non superiore ai 90 giorni
+
 DSS
 
 Ufficio di sanità
 
 no
 
-nulla osta al libero esercizio di una professione medica
-universitaria da parte di cittadini esteri che, in virtù di un
-trattato internazionale, possono esercitare
-liberamente per un periodo non superiore ai 90 giorni
-
-no
-
-19
-
-172.220
 L
 
 801.100
@@ -2727,8 +2741,8 @@ L
 801.100
 
 23 cpv. 1, vigilanza sulle persone che esercitano una professione
-26 legge
 medica universitaria
+26 legge
 sanitaria in
 combinazio
 ne con 41
@@ -2785,6 +2799,9 @@ Veterinario cantonali, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
+20
+
+172.220
 L
 
 801.100
@@ -2802,11 +2819,8 @@ DSS
 
 Ufficio di sanità
 
-20
-
 no
 
-172.220
 L
 
 801.100
@@ -2892,6 +2906,9 @@ esercizio abusivo
 
 no
 
+21
+
+172.220
 L
 
 801.100
@@ -2912,9 +2929,6 @@ Medico cantonale, salvo i casi di
 particolare gravità,
 di competenza del Ministero pubblico
 
-21
-
-172.220
 L
 
 801.100
@@ -3032,6 +3046,9 @@ cantonale
 
 no
 
+22
+
+172.220
 L
 
 801.100
@@ -3040,28 +3057,12 @@ L
 
 promozione dell’informazione sugli effetti nocivi del fumo
 
-CdS
-
-Ufficio del medico cantonale
-
-no
-
 L
 
 801.100
 
 53 cpv. 3
 
-applicazione delle leggi federali concernenti le professioni CdS
-sanitarie
-
-Ufficio di sanità
-
-no
-
-22
-
-172.220
 L
 
 801.100
@@ -3071,6 +3072,27 @@ L
 L
 
 801.100
+
+L
+
+CdS
+
+Ufficio del medico cantonale
+
+no
+
+applicazione delle leggi federali concernenti le professioni CdS
+sanitarie
+
+Ufficio di sanità
+
+no
+
+DSS
+
+Ufficio di sanità
+
+no
 
 53b
 
@@ -3084,14 +3106,6 @@ DSS
 Ufficio di sanità
 
 no
-
-DSS
-
-Ufficio di sanità
-
-no
-
-L
 
 801.100
 
@@ -3252,6 +3266,9 @@ Ufficio di sanità
 
 no
 
+23
+
+172.220
 L
 
 801.100
@@ -3265,9 +3282,6 @@ Ufficio di sanità
 
 no
 
-23
-
-172.220
 L
 
 801.100
@@ -5711,6 +5725,7 @@ BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 47
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
 2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43; BU 2022, 124; BU 2023, 65; BU 2023,
-71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140; BU 2025, 18; BU 2025, 175; BU 2025, 270; BU 2026, 28; BU 2026, 181.
+71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140; BU 2025, 18; BU 2025, 175; BU 2025, 270; BU 2026, 28; BU 2026, 181;
+BU 2026, 290; BU 2026, 291.
 
 39
