@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/878"
 title: "Ordinanza del DFGP del 7 dicembre 2012 sugli strumenti di misurazione delle radiazioni ionizzanti (OSMRI)"
 short: "OSMRI"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/878/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2012-878-20130101-it-xml-14.xml"
+version: "2026-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/878/20260826/it/xml/fedlex-data-admin-ch-eli-cc-2012-878-20260826-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFGP<br>sugli strumenti di misurazione delle radiazioni ionizzanti
 
 (OSMRI)
 
-del 7 dicembre 2012 (Stato 1° gennaio 2013)
+del 7 dicembre 2012 (Stato 26 agosto 2026)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -682,7 +682,7 @@ Allegato 9
 - 1.6 riproducibilità: deviazione standard s ≤ 5 %.
 
 [^1]: RS 941.210
-[^2]: RS 814.501
+[^2]: [RU 1994 1947; 1995 4959 cifra II n. 2; 1996 2129; 2000 107 cifra I, II, 934, 2829 cifra II, III; 2001 3294 cifra II n. 7; 2005 601 all. 7 n. 3, 2885 all. n. 7, 2007 1469 all. 4 n. 44, 5651 cifra I, III, 2008 3153 art. 10 n. 2, 5747 all. n. 22; 2010 5191 art. 20 n. 4, 5395 all. 2 cifra II n. 3; 2011 5227; 2012 7065, 7157; 2013 3041, 3407 all. 6 n. 3; 2017 4261 art. 200]. Vedi ora l’O del 26 apr. 2017 (RS 814.501).
 [^3]: [RU 2009 179]
 [^4]: IEC 60325ed3.0 (2002–06): Alpha, beta and alpha/beta (beta energy > 60 keV) contamination meters and monitors. La norma può essere consultata gratuitamente presso l’Istituto federale di metrologia, 3003 Berna, o richiesta all’Associazione Svizzera di Normalizzazione (SNV), 8400 Winterthur, www.snv.ch.
 [^5]: ISO 8769:2010, Reference sources for the calibration of surface contamination monitors – Alpha-, beta- and photon emitters. La norma può essere consultata gratuitamente presso l’Istituto federale di metrologia, 3003 Berna, o richiesta all’Associazione Svizzera di Normalizzazione (SNV), 8400 Winterthur, www.snv.ch.

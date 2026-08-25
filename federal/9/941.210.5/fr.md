@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/878"
 title: "Ordonnance du DFJP du 7 décembre 2012 sur les instruments de mesure des rayonnements ionisants (OIMRI)"
 short: "OIMRI"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/878/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-878-20130101-fr-xml-14.xml"
+version: "2026-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/878/20260826/fr/xml/fedlex-data-admin-ch-eli-cc-2012-878-20260826-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFJP<br>sur les instruments de mesure des rayonnements ionisants
 
 (OIMRI)
 
-du 7 décembre 2012 (État le 1<sup>er</sup> janvier 2013)
+du 7 décembre 2012 (État le 26 août 2026)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -245,6 +245,7 @@ Au sens de la présente ordonnance, on entend par:
 - – *fantôme d’eau:* récipient en plexiglas rempli d’eau, tenant le rôle du tissu biologique lors de la définition de la dose en radiothérapie;
 - – *Gray (Gy):* unité SI de la dose absorbée de rayonnement ionisant;
 - – *indication de contrôle:* indication correspondant au courant de contrôle d’un dispositif de contrôle comprenant une source radioactive;
+- – *installations de radiodiagnostic:* installations radiologiques et les systèmes correspondants d’imagerie ou de traitement d’images;
 - – *intensité de la source:* activité d’une source radioactive, exprimée en becquerels (Bq);
 - – *kerma dans l’air:* énergie libérée dans l’air par irradiation photonique par unité de masse;
 - – *keV:* kilo-électronvolt, unité d’énergie valant 1,602 10<sup>-16</sup> joule;
@@ -678,7 +679,7 @@ Annexe 9
 - 1.6 reproductibilité: écart-type s ≤ 15 %.
 
 [^1]: RS 941.210
-[^2]: RS 814.501
+[^2]: [RO 1994 1947; 1995 4959 ch. II 2; 1996 2129; 2000 107, 934, 2894; 2001 3294 ch. II 7; 2005 601 annexe 7 ch. 3, 2885 annexe ch. 7; 2007 1469 annexe 4 ch. 44, 5651 ch. I et III; 2008 3153 art. 10 ch. 2, 5747 annexe ch. 22; 2010 5191 art. 20 ch. 4, 5395 annexe 2 ch. II 3; 2011 5227 ch. I 2.7; 2012 7065 ch. I 5, 7157; 2013 3041 ch. I 5, 3407 annexe 6 ch. 3. RO 2017 4261 art. 105 let. b]. Voir actuellement l’O du 26 avr. 2017 (RS 814.501).
 [^3]: [RO 2009 179]
 [^4]: CEI 60325 3e éd. (2002–06): Contaminamètres et moniteurs de contamination alpha, bêta et alpha/bêta (énergie des bêta > 60 keV). Cette norme peut être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 [^5]: ISO 8769:2010, Sources de référence – Étalonnage des contrôleurs de contamination de surface – Emetteurs alpha, bêta et photoniques. Cette norme peut être gratuitement consultée auprès de l’Institut fédéral de métrologie, 3003 Berne ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
