@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/152"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d'origine animale (ODAlAn)"
 short: "ODAlAn"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-152-20240201-fr-xml-2.xml"
+version: "2026-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20260826/fr/xml/fedlex-data-admin-ch-eli-cc-2017-152-20260826-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>sur les denrées alimentaires d’origine animale
 
 (ODAlAn)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> février 2024)
+du 16 décembre 2016 (État le 26 août 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -297,11 +297,11 @@ La gélatine et le collagène destinés à être utilisés dans des denrées ali
 
 <sup>4</sup> Les matières premières énumérées à l’al. 1, let. f, doivent provenir d’animaux sauvages déclarés propres à la consommation.
 
-<sup>5</sup> <sup></sup>Les matières premières n’ayant subi aucun traitement de conservation autre que la réfrigération, la congélation ou la surgélation, doivent provenir d’établissements annoncés conformément à l’art. 20 ODAlOUs ou autorisés en vertu de l’art. 21 ODAlOUs.
+<sup>5<sup></sup></sup> Les matières premières n’ayant subi aucun traitement de conservation autre que la réfrigération, la congélation ou la surgélation, doivent provenir d’établissements annoncés conformément à l’art. 20 ODAlOUs ou autorisés en vertu de l’art. 21 ODAlOUs.
 
-<sup>6</sup>
+<sup>6<sup></sup></sup>
 
-<sup></sup>Les matières premières traitées suivantes peuvent être utilisées:
+Les matières premières traitées suivantes peuvent être utilisées:
 
 - a.
   les os, en dehors des matériels à risque spécifiés au sens de l’art. 179*d*, al. 1, OFE, provenant d’établissements inscrits sur une liste par l’autorité compétente et placés sous son contrôle, et qui ont subi l’un des traitements suivants:
@@ -316,11 +316,11 @@ La gélatine et le collagène destinés à être utilisés dans des denrées ali
   - 4. un traitement alcalin maintenant un pH > 12 pendant au moins 8 heures;
 - c. les os, en dehors des matériels à risque spécifiés au sens de l’art. 179*d*, al. 1, OFE, les peaux de ruminants d’élevage, les peaux de porc, les peaux de volaille, les peaux de poisson et les peaux de gibier sauvage qui ont subi d’autres traitements que ceux visés aux let. a et b et qui proviennent d’établissements annoncés conformément à l’art. 20 ODAlOUs ou autorisés en vertu de l’art. 21 ODAlOUs.
 
-<sup>7</sup> <sup></sup>La durée des traitements au sens de l’al. 6, let. b, ch. 1 et 2, peut inclure le temps de transport.
+<sup>7<sup></sup></sup> La durée des traitements au sens de l’al. 6, let. b, ch. 1 et 2, peut inclure le temps de transport.
 
-<sup>8</sup>
+<sup>8<sup></sup></sup>
 
-<sup></sup>Les matières premières traitées visées à l’al. 6 doivent être tirées:
+Les matières premières traitées visées à l’al. 6 doivent être tirées:
 
 - a. de ruminants de rente, de porcs et de volaille qui ont été abattus dans un abattoir autorisé et déclarés propres à la consommation à l’issue du contrôle des viandes, ou
 - b. de gibier sauvage mis à mort dont les carcasses ont été jugées propres à la consommation à l’issue du contrôle des viandes.
@@ -1338,7 +1338,7 @@ Les mentions obligatoires visées à l’art. 3 OIDAl[^61] doivent être complé
 
 <sup>1</sup> Les œufs qui ne proviennent pas de poules (*Gallus domesticus*) doivent porter, en sus des indications requises à l’art. 92, la mention de l’espèce concernée, comme par ex. œufs de cane ou œufs de caille.
 
-<sup>2</sup> Les emballages, les conditionnements et les récipients qui contiennent des œufs de cane doivent porter une mention telle que: «à ne consommer qu’après au moins dix minutes de cuisson !».
+<sup>2</sup> Les emballages, les conditionnements et les récipients qui contiennent des œufs de cane doivent porter une mention telle que: «à ne consommer qu’après au moins dix minutes de cuisson!».
 
 ## Section 3 Colorants admis
 
@@ -1594,28 +1594,28 @@ Le miel consiste essentiellement en différents sucres mais surtout en fructose 
 | 3.1.1 teneur en fructose et en glucose (total des deux): |  |
 | a) miel de fleurs | pas moins de 60 g/100 g |
 | b) miel de miellat, mélange de miel de miellat avec du miel de fleurs | pas moins de 45 g/100 g |
-| 3.1.2 teneur en saccharose: | [tab] |
+| 3.1.2 teneur en saccharose: |  |
 | a) en général | pas plus de 5 g/100 g |
 | b) faux acacia (*Robinia pseudoacacia*), luzerne (*Medicago sativa*), banksie de Menzies (Banksia menziesii), hedysaron (*Hedysarum*), eucalyptus rouge (*Eucalyptus camadulensis*), *Eucryphia lucida*, *Eucryphia milliganii*, agrumes spp. | pas plus de 10 g/100 g |
 | c) lavande (*Lavandula* spp.), bourrache (*Borago officinalis*) | pas plus de 15 g/100 g |
-| 3.2 Teneur en eau: | [tab] |
+| 3.2 Teneur en eau: |  |
 | a) en général | au maximum 20 % |
 | b) miel de bruyère (*Calluna*) et miel de pâtisserie en général | au maximum 23 % |
 | c) miel de pâtisserie de bruyère (*Calluna*) | au maximum 25 % |
-| 3.3 Teneur en matières insolubles dans l’eau: | [tab] |
+| 3.3 Teneur en matières insolubles dans l’eau: |  |
 | a) en général | pas plus de 0,1 g/100 g |
 | b) miel pressé | pas plus de 0,5 g/100 g |
-| 3.4 Conductivité électrique: | [tab] |
+| 3.4 Conductivité électrique: |  |
 | a) miels en général et mélanges de ces miels | pas plus de 0,8 mS[^79]/cm |
 | b) miel de miellat et miel de châtaignier et mélanges de ces miels | pas moins de 0,8 mS/cm |
 | Les exigences fixées aux let. a et b ne s’appliquent pas aux miels suivants ainsi qu’aux mélanges de ces miels:miels d’arbousier (*Arbutus unedo*), de bruyère cendrée (*Erica*), d’eucalyptus, de tilleul (*Tilia* spp.), de bruyère commune (*Calluna vulgaris*), de manuka ou *jelly bush* (*leptospermum*), de théier (*Melaleuca* spp.). |  |
-| 3.5. Teneur en acides libres: | [tab] |
+| 3.5. Teneur en acides libres: |  |
 | a) en général | pas plus de 50 milli-équivalents d’acides par kg |
 | b) miel de pâtisserie | pas plus de 80 milli-équivalents d’acides par kg |
-| 3.6. Teneur en hydroxyméthylfurfural (HMF), déterminé après traitement et mélange: | [tab] |
+| 3.6. Teneur en hydroxyméthylfurfural (HMF), déterminé après traitement et mélange: |  |
 | a) en général, à l’exception du miel de pâtisserie | pas plus de 40 mg/kg (sous réserve des dispositions visées au ch. 3.7, let. b) |
 | b) miel d’origine déclarée en provenance de régions ayant un climat tropical et mélanges de ces miels | max. 80 mg/kg |
-| 3.7. Indice diastasique selon Schade, déterminé après traitement et mélange: | [tab] |
+| 3.7. Indice diastasique selon Schade, déterminé après traitement et mélange: |  |
 | a) en général, à l’exception du miel de pâtisserie | pas moins de 8 |
 | b) miels ayant une faible teneur naturelle en enzymes, comme les miels d’agrumes, et une teneur en HMF non supérieure à 15 mg/kg | pas moins de 3 |
 
@@ -1628,7 +1628,7 @@ Le miel consiste essentiellement en différents sucres mais surtout en fructose 
 [^7]: Abrogé par le ch. I de l’O du DFI du 8 déc. 2023, avec effet au 1er fév. 2024 (RO 2023 825).
 [^8]: Erratum du 26 fév. 2019 (RO 2019 761).
 [^9]: RS 817.022.16
-[^10]: [RO 2005 5493, 2006 4807 4809, 2007 561 annexe 2 ch. 2 2711 II 1, 2008 5169, 2011 2699 annexe 8 ch. II 2 5453 annexe 2 ch. II 2 5803 annexe 2 ch. II 4, 2013 3041 I 8, 2014 1691 annexe 3 ch. II 6 5201 annexe ch. II 3. RO 2017 411 art. 62 al. 1]. Voir aujourd'hui: O du 16 déc. 2016 (RS 817.190).
+[^10]: [RO 2005 5493, 2006 4807 4809, 2007 561 annexe 2 ch. 2 2711 II 1, 2008 5169, 2011 2699 annexe 8 ch. II 2 5453 annexe 2 ch. II 2 5803 annexe 2 ch. II 4, 2013 3041 I 8, 2014 1691 annexe 3 ch. II 6 5201 annexe ch. II 3. RO 2017 411 art. 62 al. 1]. Voir aujourd’hui: O du 16 déc. 2016 (RS 817.190).
 [^11]: Abrogé par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2281).
 [^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2281).
 [^13]: RS 916.401
