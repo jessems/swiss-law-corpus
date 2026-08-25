@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/152"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari di origine animale (ODOA)"
 short: "ODOA"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-152-20240201-it-xml-2.xml"
+version: "2026-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20260826/it/xml/fedlex-data-admin-ch-eli-cc-2017-152-20260826-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>sulle derrate alimentari di origine animale
 
 (ODOA)
 
-del 16 dicembre 2016 (Stato 1° febbraio 2024)
+del 16 dicembre 2016 (Stato 26 agosto 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -1594,7 +1594,7 @@ Il miele è essenzialmente composto da diversi zuccheri, soprattutto da fruttosi
 | 3.1.1 Tenore di fruttosio e glucosio (somma dei due): |  |
 | a) miele di fiori | almeno 60 g/100 g |
 | b) miele di mielata puro o mischiato al miele di fiori | almeno 45 g/100 g |
-| 3.1.2 Tenore di saccarosio: | [tab] |
+| 3.1.2 Tenore di saccarosio: |  |
 | a) in generale | al massimo 5 g/100 g |
 | b) miele di acacia (*Robinia pseudoacacia*), erba medica (*Medicago sativa*), Banksia menziesii, sulla spontanea (*Hedysarum*), eucalipto rosso (*Eucalyptus camadulensis*), *Eucryphia lucida*, *Eucryphia milliganii*, *Citrus* spp. | al massimo 10 g/100 g |
 | c) miele di lavanda (*Lavandula*spp.), borragine (*Borago officinalis*) | al massimo 15 g/100 g |
@@ -1607,7 +1607,7 @@ Il miele è essenzialmente composto da diversi zuccheri, soprattutto da fruttosi
 | b) miele torchiato | al massimo 0,5 g/100 g |
 | 3.4 Conduttività elettrica: |  |
 | a) tipi di miele in generale e miscele di questi tipi di miele | al massimo 0,8 mS[^76]/cm |
-| b) miele di mielata, miele di castagna e miscele di questi tipi di miele | al massimo 0,8 mS/cm |
+| b) miele di mielata, miele di castagna e miscele di questi tipi di miele | almeno 0,8 mS/cm |
 | I seguenti tipi di miele e le miscele con questi tipi di miele non devono soddisfare i requisiti di cui alle lettere a e b: Miele di corbezzolo (*Arbutus unedo*), erica, eucalipto, tiglio (*Tilia* spp.), brugo (*Calluna vulgaris*), Leptospermum, albero del tè (*Melaleuca* spp.). |  |
 | 3.5. Acido libero: |  |
 | a) in generale | al massimo 50 mEq per kg |
@@ -1620,71 +1620,71 @@ Il miele è essenzialmente composto da diversi zuccheri, soprattutto da fruttosi
 | b) tipi di miele con un tenore ridotto di enzimi naturali, come il miele di agrumi, e un tenore di HMF non superiore a 15 mg/kg | almeno 3 |
 
 [^1]: RS 817.02
-[^2]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^2]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
 [^3]: RS 817.022.16
-[^4]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
+[^4]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
 [^5]: RS 916.401
-[^6]: Abrogato dal n. I dell’O del DFI dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 825).
+[^6]: Abrogato dalla cifra I dell’O del DFI dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 825).
 [^7]: La correzione del 26 feb. 2019 concerne soltanto il testo francese (RU 2019 761).
 [^8]: RS 817.022.16
-[^9]: [RU 2005 5493, 2006 4807, 2007 561 all. 2 n. 2 2711 n. II 1, 2008 5169, 2011 2699 all. 8 n. II 2 5453 all. 2 n. II 2, 2013 3041, 2014 1691 all. 3 n. II 6, 2015 3629 5201all. n. II 3. RU 2017 411 art. 62 cpv. 1].Ora l’O del 16 dic. 2016 (RS 817.190).
-[^10]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2281).
-[^11]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
+[^9]: [RU 2005 5493; 2006 4807; 2007 561 all. 2 n. 2, 2711 cifra II n. 1; 2008 5169; 2011 2699 all. 8 cifra II n. 2, 5453 all. 2 cifra II n. 2; 2013 3041; 2014 1691 all. 3 cifra II n. 6; 2015 3629, 520 all. cifra II n. 3. RU 2017 411 art. 62 cpv. 1].Ora l’O del 16 dic. 2016 (RS 817.190).
+[^10]: Abrogato dalla cifra I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2281).
+[^11]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
 [^12]: RS 916.401
 [^13]: RS 817.022.31
 [^14]: RS 817.024.1
-[^15]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^15]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
 [^16]: Regolamento (UE) n. 1379/2013 del Parlamento europeo e del Consiglio, dell’11 dicembre 2013, relativo all’organizzazione comune dei mercati nel settore dei prodotti della pesca e dell’acquacoltura, recante modifica ai regolamenti (CE) n. 1184/2006 e (CE) n. 1224/2009 del Consiglio e che abroga il regolamento (CE) n. 104/2000 del Consiglio, GU L 354 del 28.12.2013, pag. 1; modificato da ultimo dal regolamento (UE) 2020/560, GU L 130 del 23.4.2020, pag. 11.
 [^17]: Cfr. nota a piè di pagina relativa all’art. 18 lett. a.
 [^18]: RS 817.022.16
-[^19]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
-[^20]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
+[^19]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^20]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
 [^21]: RS 817.024.1
-[^22]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2281).
+[^22]: Abrogato dalla cifra I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2281).
 [^23]: Regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, che stabilisce norme specifiche in materia di igiene per gli alimenti di origine animale, GU L 139 del 30.4.2004, pag. 55; da ultimo modificato dal regolamento (UE) n. 2016/355, GU L 67 del 12.3.2016, pag. 22.
-[^24]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
-[^25]: Introdotta dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
-[^26]: Introdotta dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
-[^27]: Introdotta dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
-[^28]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
-[^29]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^24]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^25]: Introdotta dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^26]: Introdotta dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^27]: Introdotta dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^28]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^29]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
 [^30]: RS 817.024.1
-[^31]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
+[^31]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
 [^32]: RS 817.024.1
-[^33]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
-[^34]: Nuova espressione giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825). Di detta mod. é tenuto conto in tutto il presente testo.
+[^33]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
+[^34]: Nuova espressione giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825). Di detta mod. é tenuto conto in tutto il presente testo.
 [^35]: RS 817.022.16
 [^36]: RS 817.022.16
-[^37]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^37]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
 [^38]: RS 817.022.16
 [^39]: Correzione del 5 feb. 2019 (RU 2019 519).
-[^40]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
-[^41]: Abrogato dal n. I dell’O del DFI dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 825).
-[^42]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^40]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
+[^41]: Abrogato dalla cifra I dell’O del DFI dell’8 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 825).
+[^42]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
 [^43]: RS 817.022.12
-[^44]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^44]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
 [^45]: RS 910.12
 [^46]: RS 817.022.16
-[^47]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
-[^48]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^47]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^48]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
 [^49]: RS 817.024.1
 [^50]: RS 817.022.31
 [^51]: RS 910.12
 [^52]: RS 232.11
 [^53]: RS 817.022.16
 [^54]: RS 817.024.1
-[^55]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
-[^56]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
+[^55]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^56]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
 [^57]: RS 817.022.16
 [^58]: La tariffa d’uso è consultabile o ottenibile presso la Direzione generale delle dogane, Monbijoustrasse 40, 3003 Berna.
 [^59]: RS 817.022.16
-[^60]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
-[^61]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^60]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^61]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
 [^62]: RS 817.024.1
 [^63]: RS 910.12
-[^64]: [RU 2005 6043, 2006 4949, 2008 1009 6037, 2009 2019, 2010 4637, 2013 4969]
-[^65]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
-[^66]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
+[^64]: [RU 2005 6043; 2006 4949; 2008 1009, 6037; 2009 2019; 2010 4637; 2013 4969]
+[^65]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2281).
+[^66]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 825).
 [^67]: Il tenore di collagene o proteine del tessuto connettivo è pari a 8 volte il tenore di idrossiprolina.
 [^68]: Il tenore di proteina di carne è pari al tenore di azoto moltiplicato per il fattore 6,25.
 [^69]: X = specie animale

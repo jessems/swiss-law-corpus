@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/152"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel tierischer Herkunft (VLtH)"
 short: "VLtH"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-152-20240201-de-xml-2.xml"
+version: "2026-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20260826/de/xml/fedlex-data-admin-ch-eli-cc-2017-152-20260826-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über Lebensmittel tierischer Herkunft
 
 (VLtH)
 
-vom 16. Dezember 2016 (Stand am 1. Februar 2024)
+vom 16. Dezember 2016 (Stand am 26. August 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -1203,7 +1203,6 @@ Es sind die folgenden Sachbezeichnungen zu verwenden:
 |---|---|
 | b. fettreduziertes oder teilentrahmtes Milchpulver | mehr als 15 g/kg und weniger als 260 g/kg; |
 | c. Vollmilchpulver | mindestens 260 g/kg und weniger als 420 g/kg; |
-| [tab] |  |
 | d. Milchpulver mit hohem Fettgehalt, fettangereichertes Milchpulver oder Rahmpulver | mindestens 420 g/kg. |
 
 <sup>3</sup> Artikel 82 Absatz 3 gilt sinngemäss.
