@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.111"
 title: "Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung"
 lang: "de"
-version: "2026-08-01"
-source: "https://www.lexfind.ch/tolv/261520/de"
+version: "2026-08-28"
+source: "https://www.lexfind.ch/tolv/261991/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20190"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Ausführungsbestimmungen 1 zum Einführungsgesetz
 Berufsbildung
-Vom 13. Juli 2026 (Stand 1. August 2026)
+Vom 13. Juli 2026 (Stand 28. August 2026)
 
 Das Amt für Berufsbildung des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. a–c des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung)
@@ -266,8 +266,7 @@ Repetenten ohne Lehrvertrag
 1
 Die Kosten für den Schulbesuch von Repetentinnen und Repetenten ohne
 Lehrvertrag, welche die ursprüngliche Lehrzeit im Kanton Zug absolviert
-haben, werden vom Kanton Zug übernommen. Die Materialkosten für das
-Qualifikationsverfahren gehen zu Lasten der Lernenden.
+haben, werden vom Kanton Zug übernommen. *
 § 13
 
 Kosten bei Schulortwechsel aufgrund einer
@@ -285,37 +284,47 @@ Lernenden bzw. dem Lernenden weiter verrechnen.
 Änderungstabelle - Nach Beschluss
 Beschluss
 13.07.2026
+25.08.2026
 
 8
 
 Inkrafttreten
 01.08.2026
+28.08.2026
 
 Element
 Erlass
+§ 12 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2026/036
+GS 2026/043
 
 413.111
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 12 Abs. 1
 
 Beschluss
 13.07.2026
+25.08.2026
 
 Inkrafttreten
 01.08.2026
+28.08.2026
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2026/036
+GS 2026/043
 
 9
