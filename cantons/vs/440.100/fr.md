@@ -3,946 +3,451 @@ jurisdiction: "VS"
 number: "440.100"
 title: "Reglement zur Kulturförderung"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/244609/fr"
+version: "2026-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/440.100/versions/3645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19253"
-format: "pdf"
+format: "lexwork"
 ---
 
 440.100
 
-Règlement
-sur la promotion de la culture
+Règlement<br>sur la promotion de la culture
+
 (RPrC)
-du 10.11.2010 (état 01.04.2021)
+
+du 22.07.2026 (état 01.09.2026)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 57 de la Constitution cantonale;
+
 vu la loi sur la promotion de la culture du 15 novembre 1996 (LPrC);
-sur la proposition du Département de l'éducation, de la culture et du sport,
+
+sur la proposition du département en charge de la culture,
+
 ordonne:
 
-1 Dispositions générales
-Art. 1
+# 1 Dispositions générales
 
-But et compétences
+###### Art. 1 But et compétences
 
-Le présent règlement fixe les modalités d'application de la loi sur la promotion de la culture (LPrC).
-1
+<sup>1</sup> Le présent règlement fixe les modalités d'application de la loi sur la promotion de la culture (LPrC), sous réserve des dispositions d'exécution prévues par des règlements spécialisés en vertu de l'article 2.
 
-L'exécution de la LPrC est confiée au département chargé de la culture (ciaprès: le département).
-2
+<sup>2</sup> L'exécution de la LPrC est confiée au département en charge de la culture (ci-après: le département).
 
-Le département peut déléguer ses compétences à ses services et faire appel à la collaboration d'autres services de l'Etat.
-3
+<sup>3</sup> Le département peut déléguer ses compétences à ses services et faire appel à la collaboration d'autres services de l'Etat.
 
-Art. 2
+###### Art. 2 Coordination avec les règlements spécialisés
 
-Mission de l'Etat (art. 3 à 5 LPrC)
+<sup>1</sup> Les modalités relatives aux écoles de musique et de formation culturelle dans le domaine des arts de la scène (théâtre, danse et cirque), notamment la reconnaissance, la commission consultative, la définition de l'unité de cours, celle de jeune élève ainsi que le calcul des coûts standards, sont réglées par le règlement sur les écoles de musique et de formation culturelle dans le domaine des arts de la scène (théâtre, danse et cirque).
 
-L'Etat exerce un rôle prioritaire en matière d'aide à la création et assure la
-gestion des institutions culturelles cantonales.
-1
+<sup>2</sup> Les modalités relatives à la sauvegarde du patrimoine culturel mobilier, documentaire, immatériel et linguistique, notamment l’organisation des compétences, la commission du patrimoine, la reconnaissance de l’intérêt cantonal, les conventions et le droit de préemption, sont réglées par le règlement sur la sauvegarde du patrimoine culturel mobilier, documentaire, immatériel et linguistique.
 
-Il peut encourager une animation culturelle lorsque son rayonnement est
-supralocal et que des personnes privées et/ou les collectivités publiques
-concernées la soutiennent.
-2
+<sup>3</sup> Les directives du département règlent les aspects opérationnels.
 
-Il prend l'initiative d'organiser lui-même ou par délégation à ses institutions
-ou à des tiers, des manifestations ayant un caractère cantonal.
-3
+###### Art. 3 Mission de l'Etat (art. 3 à 5 LPrC)
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> L'Etat exerce un rôle prioritaire en matière d'aide ponctuelle, périodique ou renouvelable à la création et assure la gestion des institutions culturelles cantonales.
 
-1
+<sup>2</sup> Il peut encourager une animation culturelle lorsque son rayonnement est régional, cantonal, intercantonal, national et international et que des personnes privées et/ou les collectivités publiques concernées la soutiennent.
 
-440.100
-Il conseille et encourage les communes et leurs associations en vue d'un
-développement cohérent des activités et équipements culturels dans le canton.
-4
+<sup>3</sup> Il prend l'initiative d'organiser lui-même ou par délégation à ses institutions ou à des tiers, des manifestations ayant un caractère cantonal.
 
-Il conseille les institutions publiques et privées en vue d'une conservation
-et d'une mise en valeur optimale des biens culturels qu'elles détiennent.
-5
+<sup>4</sup> Il conseille et encourage les communes et leurs associations en vue d'un développement cohérent des activités et équipements culturels dans le canton ou au niveau d'une région culturelle au sens de la loi.
 
-Art. 3
+<sup>5</sup> Il conseille les institutions publiques et privées en vue d'une conservation et d'une mise en valeur conformes aux pratiques et normes professionnelles des biens culturels qu'elles détiennent.
 
-Mission des communes (art. 6 LPrC)
+###### Art. 4 Mission des communes (art. 6 LPrC)
 
-Les communes exercent un rôle prioritaire dans le soutien aux activités
-culturelles qui se déroulent sur leur territoire.
-1
+<sup>1</sup> Les communes exercent un rôle prioritaire dans le soutien aux activités culturelles professionnelles et amateures qui se déroulent sur leur territoire.
 
-Les communes coopèrent entre elles lors d'animations culturelles d'importance régionale de même que pour la création et la gestion d'institutions
-culturelles telles que bibliothèques de lecture publique, musées, ludothèques ou salles de spectacles d'importance intercommunale ou régionale.
-2
+<sup>2</sup> Les communes coopèrent entre elles lors d'animations culturelles d'importance régionale de même que pour la création et la gestion d'institutions culturelles telles que bibliothèques de lecture publique, musées, ludothèques ou salles de spectacles d'importance intercommunale ou régionale.
 
-Art. 4
+###### Art. 5 Le conseil de la culture (art. 18 LPrC)
 
-Le Conseil de la culture (art. 18 LPrC)
+<sup>1</sup> Sur proposition du département, le président, le vice-président et les autres membres du conseil de la culture (ci-après: le conseil) sont nommés par le Conseil d'Etat pour une période administrative. Leur mandat est renouvelable deux fois.
 
-Sur proposition du département, le président, le vice-président et les autres
-membres du conseil de la culture (ci-après: le conseil) sont nommés par le
-Conseil d'Etat pour une période administrative. Leur mandat est renouvelable deux fois.
-1
+<sup>2</sup> Le conseil se réunit au moins deux fois par an et aussi souvent que son président l'estime nécessaire. Il doit être convoqué si cinq de ses membres en font la demande.
 
-Le conseil se réunit au moins deux fois par an et aussi souvent que son
-président l'estime nécessaire. Il doit être convoqué si cinq de ses membres
-en font la demande.
-2
+<sup>3</sup> Il prend ses décisions à la majorité des membres présents. Le président prend part au vote; en cas d'égalité des voix, il départage. A la demande d'un membre, le vote a lieu au bulletin secret.
 
-Il prend ses décisions à la majorité des membres présents. Le président
-prend part au vote; en cas d'égalité des voix, il départage. A la demande
-d'un membre, le vote a lieu au bulletin secret.
-3
+<sup>4</sup> Les décisions peuvent aussi être prises par voie de circulation, pour autant qu’aucun membre ne demande des délibérations orales. Les décisions ainsi prises requièrent la majorité des membres et sont consignées au procès-verbal de la séance suivante.
 
-Le conseil statue sur dossier. Il peut, à titre exceptionnel, entendre un requérant.
-4
+<sup>5</sup> Le conseil statue sur dossier. Il peut, à titre exceptionnel, entendre un requérant.
 
-Il peut constituer en son sein des groupes de travail non permanents qui
-soumettent leurs propositions au conseil pour décision. Le secrétariat du
-conseil est assuré par le département.
-5
+<sup>6</sup> Il peut constituer en son sein des groupes de travail non permanents qui soumettent leurs propositions au conseil pour décision. Le secrétariat du conseil est assuré par le service en charge de la culture (ci-après: le service).
 
-Il peut consulter un ou plusieurs experts. Les membres et les experts du
-conseil sont indemnisés par le département conformément aux prescriptions
-en vigueur.
-6
+<sup>7</sup> Il peut consulter un ou plusieurs experts. Les membres et les experts du conseil sont indemnisés par le service conformément aux prescriptions en vigueur.
 
-Pendant la durée de leur mandat, les membres du conseil ne peuvent, à
-titre personnel, bénéficier d'aucune des subventions prévues par la LPrC.
-En cas de vote concernant une association ou une institution au sein de la quelle ils exercent des responsabilités, ils doivent se récuser.
-7
+<sup>8</sup> Pendant la durée de leur mandat, les membres du conseil ne peuvent, à titre personnel, bénéficier d'aucune des subventions prévues par la LPrC. En cas de vote concernant une association ou une institution au sein de laquelle ils exercent des responsabilités, ils doivent se récuser. Demeurent réservés les remboursements de frais et indemnités liés à l’accomplissement du mandat, ainsi que les prestations dues en vertu d’un rapport de travail sans lien avec une décision d’octroi de subvention.
 
-2
+<sup>9</sup> Les membres sont tenus au secret des délibérations et au devoir de discrétion, sous peine de résiliation du mandat par l’autorité de nomination.
 
-440.100
-Art. 5
+###### Art. 6 Les commissions spécialisées (art. 18a LPrC)
 
-Fonds pour les manifestations culturelles ayant un impact touristique notoire (art. 7 LPrC)
+<sup>1</sup> Sur proposition du service, le président et les autres membres des commissions spécialisées (ci-après: les commissions) sont nommés par le département pour une période administrative. Leur mandat est renouvelable une fois. Au moins un membre de chaque commission spécialisée est également membre du Conseil de la culture.
 
-Le fonds spécial pour la promotion de manifestations culturelles ayant un
-impact touristique notoire au sens de l'article 7 al. 1 de la LPrC a pour but de
-soutenir les manifestations culturelles:
-1
+<sup>2</sup> Les commissions se réunissent au moins une fois par an et aussi souvent que son président l’estime nécessaire. Elles doivent être convoquées si trois de leurs membres en font la demande.
 
-a)
-b)
-c)
-2
+<sup>3</sup> Elles prennent leurs décisions à la majorité des membres présents. Le président prend part au vote ; en cas d’égalité des voix, il départage. A la demande d’un membre, le vote a lieu au bulletin secret.
 
-dont la qualité et la notoriété contribuent de manière importante à la
-promotion du tourisme valaisan;
-qui sont susceptibles d'acquérir une notoriété contribuant de manière
-importante à la promotion du tourisme valaisan;
-qui contribuent à diversifier de manière innovative et/ou importante
-l'offre touristique valaisanne.
+<sup>4</sup> Les décisions peuvent aussi être prises par voie de circulation pour autant qu’aucun membre ne demande des délibérations orales. Les décisions ainsi prises requièrent la majorité des membres et sont consignées au procès-verbal de la séance suivante.
 
-Le fonds est alimenté par:
+<sup>5</sup> Les commissions statuent sur dossier. Elles peuvent, à titre exceptionnel, entendre un requérant.
 
-a)
-b)
-c)
-d)
+<sup>6</sup> Pendant la durée de leur mandat, les membres des commissions ne peuvent, à titre personnel, bénéficier d’aucune des subventions prévues par la LPrC. En cas de vote concernant une association ou une institution au sein de laquelle ils exercent des responsabilités, ils doivent se récuser. Demeurent réservés les remboursements de frais et indemnités liés à l’accomplissement du mandat, ainsi que les prestations dues en vertu d’un rapport de travail sans lien avec une décision d’octroi de subvention.
 
-les legs, dons et libéralités consentis en sa faveur;
-les montants prévus à cet effet au budget du département et à celui du
-département en charge du tourisme;
-le produit de la fortune du fonds;
-toutes les autres sources qui peuvent lui être affectées.
+###### Art. 7 Fonds pour les manifestations culturelles ayant un impact touristique notoire (art. 7 LPrC)
 
-Le département fixe, en accord avec le département en charge du tourisme, les directives quant à l'utilisation des ressources du fonds.
-3
+<sup>1</sup> Le fonds spécial pour la promotion de manifestations culturelles ayant un impact touristique notoire au sens de l'article 7 alinéa 1 LPrC a pour but de soutenir les manifestations culturelles:
 
-Le département, en accord avec le département en charge du tourisme et
-dans le respect des dispositions de la loi sur la gestion et le contrôle administratifs et financiers du canton, décide de l'utilisation du fonds.
-4
+- a) dont la qualité et la notoriété contribuent de manière importante à la promotion du tourisme valaisan;
+- b) qui sont susceptibles d'acquérir une notoriété contribuant de manière importante à la promotion du tourisme valaisan;
+- c) qui contribuent à diversifier de manière innovative et/ou importante l'offre touristique valaisanne.
 
-2 Promotion des activités culturelles par l'Etat
-2.1 Forme (art. 8 à 15 LPrC)
-Art. 6
+<sup>2</sup> Le fonds est alimenté par:
 
-Subventions
+- a) les legs, dons et libéralités consentis en sa faveur;
+- b) les montants prévus à cet effet au budget du département et à celui du département en charge du tourisme;
+- c) le produit de la fortune du fonds;
+- d) toutes les autres sources qui peuvent lui être affectées.
 
-Après consultation du Conseil de la culture, le département fixe dans des
-directives les types de subventions qu'il peut octroyer ainsi que la forme, le
-contenu et les délais pour la remise des requêtes en vue de leur obtention.
-Le requérant a l'obligation de fournir, sur demande, tous les renseignements
-et pièces justificatives nécessaires.
-1
+<sup>3</sup> Le département fixe, en accord avec le département en charge du tourisme, les directives quant à l'utilisation des ressources du fonds.
 
-3
+<sup>4</sup> Le département, en accord avec le département en charge du tourisme et dans le respect des dispositions de la loi sur la gestion et le contrôle administratifs et financiers du canton (LGCAF), décide de l'utilisation du fonds.
 
-440.100
-Après consultation du Conseil de la culture ou d'un autre organe prévu
-dans ses directives, le département décide de l'octroi et du montant de la
-subvention.
-2
+###### Art. 8 Soutien aux industries culturelles et créatives (art. 7a LPrC)
 
-Une demande de subvention concernant le projet dont la réalisation a déjà
-commencé au moment du dépôt de la requête est irrecevable.
-3
+<sup>1</sup> Le département fixe, en accord avec le département en charge de l’économie, les directives quant aux critères de soutien aux projets dans le domaine des industries culturelles et créatives.
 
-Art. 7
+<sup>2</sup> Le département, en accord avec le département en charge de l’économie et dans le respect des dispositions de la LGCAF, décide de l’attribution des aides financières.
 
-Achats et commandes
+# 2 Promotion des activités culturelles par l'Etat
 
-Après consultation du Conseil de la culture ou d'un autre organe prévu
-dans ses directives, le département peut procéder à des achats ou a des
-commandes au titre de l'aide à la création.
-1
+## 2.1 Forme (art. 8 à 15 LPrC)
 
-Les oeuvres d'art ainsi acquises font partie du Fonds cantonal de décoration.
-2
+###### Art. 9 Subventions
 
-Art. 8
-1
+<sup>1</sup> Après consultation du Conseil de la culture, le département fixe dans des directives les types de subventions qu'il peut octroyer ainsi que la forme, le contenu et les délais pour la remise des requêtes en vue de leur obtention. Le requérant a l'obligation de fournir, sur demande, tous les renseignements et pièces justificatives nécessaires.
 
-Fonds cantonal de décoration
+<sup>2</sup> Après consultation du Conseil de la culture, des commissions spécialisées ou d'un autre organe prévu dans ses directives, le département décide de l'octroi et du montant de la subvention.
 
-Le Fonds cantonal de décoration est constitué des:
+<sup>3</sup> Une demande de subvention concernant le projet dont la réalisation a déjà commencé au moment du dépôt de la requête est irrecevable.
 
-a)
-b)
-c)
+###### Art. 10 Achats et commandes
 
-oeuvres d'art acquises par le département conformément aux dispositions de l'article 7 du présent règlement;
-oeuvres d'art acquises par l'Etat au titre de l'animation artistique des
-bâtiments;
-de tout autre oeuvre d'art qui peut lui être affectée.
+<sup>1</sup> Après consultation du Conseil de la culture, de la commission spécialisée concernée ou d'un autre organe prévu dans ses directives, le département peut procéder à des achats ou à des commandes au titre de l'aide à la création.
 
-Les oeuvres d'art du Fonds cantonal de décoration servent à orner les bâtiments et les locaux publics à caractère représentatif.
-2
+###### Art. 11 Fonds cantonal d'art contemporain
 
-Sous réserve des dispositions de l'alinéa 4 du présent article, les oeuvres
-du fonds cantonal de décoration sont inventoriées et gérées par le Musée
-d'art du Valais de manière distincte de ses propres collections
-3
+<sup>1</sup> Le Fonds cantonal d'art contemporain est constitué des:
 
-Les oeuvres d'art acquises par l'Etat au titre de l'animation artistique des
-bâtiments sont inventoriées et gérées par le département en charge des bâtiments. Une copie de l'inventaire est régulièrement communiquée au Musée
-d'art du Valais.
-4
+- a) oeuvres d'art acquises par le département conformément aux dispositions de l'article 10 du présent règlement;
+- b) oeuvres d'art acquises par l'Etat au titre de l'intervention artistique sur les constructions;
+- c) de toute autre oeuvre d'art qui peut lui être affectée.
 
-2.2 Moyens
-Art. 9
+<sup>2</sup> La collection du Fonds cantonal d'art contemporain sert à orner les bâtiments et les locaux publics de l'Etat du Valais.
 
-Activités ordinaires
+<sup>3</sup> Sous réserve des dispositions de l'alinéa 4 du présent article, les œuvres du fonds cantonal d'art contemporain sont inventoriées et gérées par le Musée d'art du Valais de manière distincte de ses propres collections.
 
-Les moyens nécessaires aux activités ordinaires en matière de promotion
-de la culture sont arrêtés dans le cadre du budget annuel du canton.
-1
+<sup>4</sup> Les œuvres d'art acquises par l'Etat au titre de l'intervention artistique sur les constructions sont inventoriées, gérées et conservées par le département en charge des bâtiments en collaboration avec les institutions culturelles de l'Etat. Une copie de l'inventaire est régulièrement communiquée au Musée d'art du Valais.
 
-4
+## 2.2 Moyens
 
-440.100
-Art. 10
-1
+###### Art. 12 Activités ordinaires
 
-Le fonds cantonal de la culture a pour buts:
+<sup>1</sup> Les moyens nécessaires aux activités ordinaires en matière de promotion de la culture sont arrêtés dans le cadre du budget annuel du canton.
 
-a)
-b)
-c)
-2
+###### Art. 13 Fonds cantonal de la culture (art. 14 LPrC)
 
-de subventionner des manifestations ou animations culturelles qui revêtent un caractère extraordinaire;
-de contribuer au financement de manifestations culturelles qui revêtent
-un caractère extraordinaire et qui sont organisées par l'Etat;
-de financer des achats ou des commandes d'oeuvres de nature extraordinaire.
+<sup>1</sup> Le fonds cantonal de la culture a pour buts:
 
-Le fonds est alimenté par:
+- a) de subventionner des manifestations ou animations culturelles qui revêtent un caractère extraordinaire;
+- b) de contribuer au financement de manifestations culturelles qui revêtent un caractère extraordinaire et qui sont organisées par l'Etat;
+- c) de financer des achats ou des commandes d'oeuvres de nature extraordinaire.
 
-a)
-b)
-c)
-d)
-e)
-3
+<sup>2</sup> Le fonds est alimenté par:
 
-Fonds cantonal de la culture (art. 14 LPrC)
+- a) les legs, dons et libéralités consentis en sa faveur;
+- b) les montants prévus au budget du département à cet effet;
+- c) le produit de la fortune du fonds;
+- d) toutes les autres sources qui peuvent lui être affectées.
 
-les legs, dons et libéralités consentis en sa faveur;
-les montants prévus au budget du département à cet effet;
-les montants découlant de l'application de l'article 11 alinéa 4 du présent règlement;
-le produit de la fortune du fonds;
-toutes les autres sources qui peuvent lui être affectées.
+<sup>3</sup> Le département décide de l'utilisation du fonds.
 
-Le département décide de l'utilisation du fonds.
+###### Art. 14 Intervention artistique sur les constructions (art. 15 LPrC)
 
-Art. 11
+<sup>1</sup> Pour toutes les constructions ou rénovations importantes de bâtiments par l’Etat dont les crédits doivent figurer au budget d’investissement, un montant proportionnel au coût de construction ou de rénovation proprement dit est réservé pour une intervention artistique sur la construction (IAC).
 
-Intervention artistique sur les constructions (art. 15 LPrC) *
+<sup>2</sup> Une intervention artistique sur la construction consiste dans l’intégration, à l’intérieur ou à l’extérieur de la construction, d’œuvres, de gestes, de marquages ou de toutes formes artistiques qui entrent en interaction avec son architecture, sa fonction, ses utilisateurs et le public en général.
 
-Pour toutes les constructions de bâtiments ou de travaux de génie civil édi fiées ou rénovées par l’Etat dont les crédits doivent figurer au budget d’investissement, un montant proportionnel au coût de construction ou de rénovation proprement dit est réservé pour une Intervention Artistique sur la
-Construction (IAC). *
-1
+<sup>3</sup> Lorsque l’Etat fait construire un bâtiment ou fait procéder à des travaux de rénovation d’un coût supérieur à 500'000 francs, il réserve de 0,5 à 1,5 pour cent du coût des travaux à l’intervention artistique. La somme réservée à cette intervention n’est cependant jamais supérieure à 500’000 francs. Le devis général des travaux comporte un poste spécifique à cet effet.
 
-Une intervention artistique consiste dans l’intégration, à l’intérieur ou à l’extérieur de la construction, d’œuvres, de gestes, de marquages ou de toutes
-formes artistiques qui entrent en interaction avec son architecture, sa fonction, ses utilisateurs et le public en général. *
-2
+<sup>4</sup> Le service en charge de la maîtrise d’ouvrage et le service, dans le respect des dispositions de la LGCAF, définissent les procédures applicables à l’intervention artistique.
 
-Lorsque l’Etat fait construire un bâtiment ou ordonne un travail de génie civil ou fait procéder à des travaux de rénovation d’un coût supérieur à
-500'000 francs, il réserve de 0,5 à 2 pour cent du coût des travaux à l’inter vention artistique. Le plafond de la somme réservée à cette intervention est
-de 600'000 francs. Le devis général des travaux comporte un poste spécifique à cet effet. *
-3
+<sup>5</sup> Le service, en collaboration avec le service en charge de la maîtrise d’ouvrage, tient à jour un inventaire des interventions artistiques.
 
-Les services en charge de la maîtrise d’ouvrage et le Service de la culture,
-dans le respect des dispositions de la loi sur la gestion et le contrôle administratifs et financiers du canton, définissent les procédures applicables à
-l’intervention artistique. *
-4
+<sup>6</sup> Les dispositions ci-dessus s’appliquent aux institutions de droit public et aux communes qui bénéficient d’une subvention de l’Etat pour la construction ou la rénovation d’un bâtiment.
 
-5
+###### Art. 15 Institutions culturelles de formation (art. 22 LPrC)
 
-440.100
-Le Service de la culture, en collaboration avec les services en charge de la
-maîtrise d’ouvrage, tient à jour un inventaire des interventions artistiques. *
-5
+<sup>1</sup> La participation de l'Etat au financement ou à la gestion d'une institution de formation culturelle peut prendre la forme d'un mandat, d'un partenariat ou d'une reconnaissance de la formation. L'Etat réserve son soutien aux institutions déployant leur activité à l'échelle d'une région au sens de loi sur la politique régionale.
 
-a) *
-b) *
-c) *
-d) *
+<sup>2</sup> Pour déterminer la nature et l'importance de sa participation, l'Etat tient compte:
 
-…
-…
-…
-…
+- a) des besoins et des attentes de formation dans le canton et hors canton;
+- b) de la complémentarité de la formation concernée par rapport aux filières de formation existantes et de sa cohérence par rapport au système éducatif général;
+- c) de l'intérêt général du canton sur les plans culturel, éducatif et socio-économique;
+- d) de la nature, des modalités et du niveau des enseignements dispensés;
+- e) de la participation des communes de domicile des élèves;
+- f) de la participation des bénéficiaires de la formation ou de leurs parents ou de leurs représentants légaux.
 
-Compte tenu de la localisation, de l’usage ou de la nature de la construc tion concernée, l’Etat peut renoncer à réaliser une intervention artistique sur
-la construction elle-même. Dans ce cas, une somme correspondant au 0,5
-pour cent du coût des travaux est versé au Fonds cantonal de la culture
-pour l’achat d’œuvres d’art pour le Fonds cantonal d’art contemporain. De
-plus, si la somme prévue pour l’intervention artistique n’est pas utilisée dans
-sa totalité, le solde est transféré dans le Fonds cantonal de la culture. *
-6
+<sup>3</sup> La participation de l'Etat fait l'objet d'une convention limitée dans le temps entre l'institution bénéficiaire et le département.
 
-Les dispositions ci-dessus s’appliquent aux institutions de droit public et
-aux communes qui bénéficient d’une subvention de l’Etat pour la construction ou la rénovation d’un bâtiment ou d’un ouvrage de génie civil d’utilité publique. *
-7
+## 2.3 Prix d'encouragement et Prix culturel de l'Etat du Valais
 
-Art. 12
+###### Art. 16 But
 
-Institutions culturelles de formation (art. 22 LPrC)
+<sup>1</sup> Dans le but d'encourager de jeunes talents, le Conseil d'Etat décerne chaque année un ou plusieurs prix d'encouragement à des personnes ou à des groupes engagés dans la création, l'interprétation ou la recherche.
 
-La participation de l'Etat au financement ou à la gestion d'une institution de
-formation culturelle peut prendre la forme d'un mandat, d'un partenariat ou
-d'une reconnaissance de la formation. L'Etat réserve son soutien aux institutions déployant leur activité à l'échelle d'une région au sens de loi sur la politique régionale.
-1
+<sup>2</sup> Dans le but d'honorer des personnes qui se sont distinguées dans le domaine de la culture, le Conseil d'Etat décerne chaque année le Prix culturel de l'Etat du Valais à une personnalité ou à un groupe pour l'ensemble de son oeuvre.
 
-Pour déterminer la nature et l'importance de sa participation, l'Etat tient
-compte:
-2
+<sup>3</sup> Dans le but de reconnaître et d'encourager les métiers au service du développement culturel, le Conseil d'Etat peut décerner un prix spécial à une personne ou à un groupe innovant en matière de médiation ou de réalisation culturelles.
 
-a)
-b)
+###### Art. 17 Compétence
 
-c)
-d)
-e)
-f)
+<sup>1</sup> Le Conseil d'Etat désigne les lauréats des prix mentionnés à l'article 13 sur proposition du Conseil de la Culture. A la demande de ce dernier, il peut surseoir à leur attribution.
 
-6
+<sup>2</sup> Les prix sont attribués à un ou des lauréats qui sont originaires ou domiciliés dans le canton, ou qui entretiennent des liens réguliers, durables et significatifs avec lui.
 
-des besoins et des attentes de formation dans le canton et hors canton;
-de la complémentarité de la formation concernée par rapport aux filières de formation existantes et de sa cohérence par rapport au système éducatif général;
-de l'intérêt général du canton sur les plans culturel, éducatif et socioéconomique;
-de la nature, des modalités et du niveau des enseignements dispensés;
-de la participation des communes de domicile des élèves;
-de la participation des bénéficiaires de la formation ou de leur parents
-ou de leurs représentants légaux.
+###### Art. 18 Montants
 
-440.100
-La participation de l'Etat fait l'objet d'une convention limitée dans le temps
-entre l'institution bénéficiaire et le département.
-3
+<sup>1</sup> Les prix comportent:
 
-2.3 Prix d'encouragement et prix culturel de l'Etat du Valais
-Art. 13
+- a) la remise d'un diplôme;
+- b) un montant fixé par le département sur proposition du Conseil de la culture;
+- c) une publication sur le lauréat.
 
-But
+<sup>2</sup> Les montants nécessaires à l'attribution des prix et à leur organisation sont prélevés sur le crédit budgétaire de l'encouragement aux activités culturelles.
 
-Dans le but d'encourager de jeunes talents, le Conseil d'Etat décerne
-chaque année un ou plusieurs "prix d'encouragement" à des personnes ou à
-des groupes engagés dans la création, l'interprétation ou la recherche.
-1
+<sup>3</sup> Les prix sont délivrés dans le cadre d'une manifestation organisée par les soins du département; leur remise est présidée par le chef du département.
 
-Dans le but d'honorer des personnes qui se sont distinguées dans le domaine de la culture, le Conseil d'Etat décerne chaque année le "Prix culturel
-de l'Etat du Valais" à une personnalité ou à un groupe pour l'ensemble de
-son oeuvre.
-2
+## 2.4 Prix Culture et Economie Valais
 
-Dans le but de reconnaître et d'encourager les métiers au service du développement culturel, le Conseil d'Etat peut décerner un prix spécial à une personne ou à un groupe innovant en matière de médiation ou de réalisation
-culturelles.
-3
+###### Art. 19 But
 
-Art. 14
+<sup>1</sup> Dans le but d’honorer et d’encourager une institution, une entreprise ou une manifestation qui inscrit son action dans le développement conjoint de la culture et de l’économie, le Conseil d’Etat décerne chaque année le Prix Culture et Economie Valais.
 
-Compétence
+###### Art. 20 Compétences
 
-Le Conseil d'Etat désigne les lauréats des prix mentionnés à l'article 13 sur
-proposition du Conseil de la Culture. A la demande de ce dernier, il peut surseoir à leur attribution.
-1
+<sup>1</sup> Le Conseil d’Etat désigne le lauréat du prix mentionné à l’article 19 sur proposition du Comité de pilotage culture et économie. A la demande de ce dernier, il peut surseoir à leur attribution.
 
-Les prix sont attribués à un ou des lauréats qui sont originaires ou domiciliés dans le canton, ou qui entretiennent des relations étroites avec lui.
-2
+<sup>2</sup> Le prix est attribué à un lauréat qui est originaire ou domicilié dans le canton, ou qui entretient des liens réguliers, durables et significatifs avec lui.
 
-Art. 15
-1
+###### Art. 21 Montants
 
-Montants
+<sup>1</sup> Le prix comporte:
 
-Les prix comportent:
+- a) la remise d’un diplôme;
+- b) un montant fixé par les départements en charge de la culture et de l’économie sur proposition du Comité de pilotage culture et économie.
 
-a)
-b)
-c)
+<sup>2</sup> Le montant nécessaire à l’attribution du prix et à son organisation est prélevé sur le crédit budgétaire des services en charge de la culture et de l’économie.
 
-la remise d'un diplôme;
-un montant fixé par le département sur proposition du Conseil de la
-culture;
-une publication sur le lauréat.
+<sup>3</sup> Le prix est délivré dans le cadre d’une manifestation organisée par les soins du récipiendaire et en présence alternativement des chefs des départements en charge de la culture et de l’économie.
 
-Les montants nécessaires à l'attribution des prix et à leur organisation sont
-prélevés sur le crédit budgétaire d'encouragement aux activités culturelles.
-2
+# 3 Institutions culturelles de l'Etat
 
-Les prix sont délivrés dans le cadre d'une manifestation organisée par les
-soins du département; leur remise est présidée par le chef du département.
-3
+## 3.1 Dispositions générales
 
-7
+###### Art. 22 Fonds (art. 28 LPrC)
 
-440.100
-3 Institutions culturelles
-3.1 Dispositions générales
-Art. 16
+<sup>1</sup> Les institutions culturelles de l'Etat, à savoir les Archives cantonales, la Médiathèque Valais (Bibliothèque cantonale), les Musées cantonaux et l'Archéologie cantonale sont dotées, chacune séparément et pour elle-même, d'un fonds qui a pour but de faciliter des acquisitions, des mesures de traitement, de conservation ou de restauration des collections, des publications, des recherches ainsi que l'organisation de manifestations culturelles ayant un caractère exceptionnel et qui n'ont pas été prévues au budget annuel. Ces fonds ont également pour but de gérer le financement de projets annuels ou pluriannuels partiellement financés par des tiers.
 
-Fonds (art. 28 LPrC)
+<sup>2</sup> Les fonds sont alimentés, sauf dispositions particulières, par:
 
-Les institutions culturelles cantonales, à savoir les Archives cantonales, la
-Médiathèque Valais (Bibliothèque cantonale) et les Musées cantonaux sont
-dotées, chacune séparément et pour elle-même, d'un fonds qui a pour
-but de faciliter des acquisitions, des mesures de traitement, conservation ou
-restauration des collections, des publications, des recherches ainsi que l'organisation de manifestations culturelles ayant un caractère exceptionnel et
-qui n'ont pas été prévues au budget annuel. Ces fonds ont également pour
-but de gérer le financement de projets annuels ou pluriannuels partiellement
-financés par des tiers.
-1
+- a) les legs, dons et libéralités consentis en leur faveur;
+- b) les montants prévus au budget du département à cet effet;
+- c) les recettes qui leur sont affectées par le Conseil d'Etat;
+- d) le produit de la fortune des fonds;
+- e) toutes les autres sources qui peuvent leur être affectées.
 
-2
+<sup>3</sup> Le fonds est géré par l'institution bénéficiaire qui décide de son affectation dans le respect des dispositions de la LGCAF et des règlements spécifiques à chaque fonds.
 
-Les fonds sont alimentés par:
+###### Art. 23 Partenariat
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Lorsqu'ils sont sur le point de se séparer d'un élément du patrimoine culturel mobilier ou documentaire qui pourrait avoir une importance culturelle ou historique, les services et établissements cantonaux doivent informer:
 
-les legs, dons et libéralités consentis en leur faveur;
-les montants prévus au budget du département à cet effet;
-les recettes qui leur sont affectées par le Conseil d'Etat;
-le produit de la fortune des fonds;
-toutes les autres sources qui peuvent leur être affectées.
+- a) les Archives cantonales lorsqu'il s'agit de fonds d'archives;
+- b) la Médiathèque Valais (Bibliothèque cantonale) lorsqu'il s'agit de documents imprimés ou audiovisuels;
+- c) les Musées cantonaux lorsqu'il s'agit d'un objet mobilier.
 
-Le fonds est géré par l'institution bénéficiaire qui décide de son affectation
-dans le respect des dispositions de la loi sur la gestion et le contrôle administratifs et financiers du canton.
-3
+<sup>2</sup> Les services cantonaux en charge de la conservation et de la restauration ou de l'intervention sur le patrimoine immobilier privé ainsi que les communes et autres corporations de droit public agissent de même concernant des éléments ou des parties d'éléments du patrimoine culturel mobilier et documentaire destinés à disparaître, afin que l'institution culturelle compétente puisse se prononcer sur l'acquisition éventuelle de ces éléments.
 
-Art. 17
+<sup>3</sup> Les institutions culturelles de l'Etat travaillent en collaboration avec les services cantonaux, les communes et les particuliers. Elles s'emploient à promouvoir leur domaine d'activité et collaborent avec les organisations nationales de leur secteur.
 
-Partenariat
+<sup>4</sup> Elles recherchent entre elles une étroite collaboration, notamment en matière de mandat de collection.
 
-Lorsqu'ils sont sur le point de se séparer d'un objet ou de documents qui
-pourraient avoir une importance culturelle ou historique, les services et établissements cantonaux informent:
-1
+<sup>5</sup> Elles peuvent abriter des activités d'associations scientifiques, culturelles et/ou patrimoniales poursuivant des buts similaires aux leurs.
 
-a)
-b)
-c)
+###### Art. 24 Dépôt d'une publication
 
-8
+<sup>1</sup> Un ou plusieurs exemplaires justificatifs des travaux et publications qui se fondent entièrement ou partiellement sur les collections ou fonds d'une institution culturelle de l'Etat seront remis gratuitement à l'institution concernée ainsi qu'à la Médiathèque Valais (Bibliothèque cantonale).
 
-les Archives cantonales lorsqu'il s'agit de fonds d'archives;
-la Médiathèque Valais (Bibliothèque cantonale) lorsqu'il s'agit de documents imprimés ou audiovisuels;
-les Musées cantonaux lorsqu'il s'agit d'un objet mobilier.
+## 3.2 Archives cantonales (art. 29 à 31 LPrC)
 
-440.100
-Les services cantonaux en charge de la conservation et de la restauration
-ou de l'intervention sur le patrimoine immobilier privé ainsi que les communes et autres corporations de droit public agissent de même concernant
-des objets, partie de mobilier ou documents destinés à disparaître, afin que
-l'institution culturelle compétente puisse se prononcer sur l'acquisition éventuelle de ces objets ou documents.
-2
+###### Art. 25 Organisation, développement, traitement et conservation des fonds d'archives
 
-Les institutions culturelles cantonales travaillent en collaboration avec les
-services cantonaux, les communes et les particuliers. Elles s'emploient à
-promouvoir leur domaine d'activité et collaborent avec les organisations nationales de leur secteur.
-3
+<sup>1</sup> Les Archives cantonales conservent:
 
-Les institutions culturelles recherchent entre elles une étroite collaboration,
-notamment en matière de mandat de collection.
-4
+- a) les archives du Moyen Age et de l'Epoque moderne ainsi que les archives historiques de la République des sept dizains et des époques de la République helvétique, de la Médiation, du Département du Simplon et de la Transition;
+- b) les archives des organismes de l'Etat dès 1815;
+- c) des archives et documents provenant de personnes de droit privé ou publique et qui revêtent un intérêt cantonal ou régional.
 
-Les institutions culturelles cantonales peuvent abriter des activités d'associations scientifiques, culturelles et/ou patrimoniales poursuivant des buts similaires aux leurs.
-5
+<sup>2</sup> Dans le respect du mandat de collection défini à l’article 30 LPrC, le directeur des Archives cantonales est responsable de la collecte des fonds d’archives mis à la disposition du public. Il accomplit cette tâche conformément aux pratiques et normes professionnelles en vigueur et au code de déontologie de la profession.
 
-Art. 18
+<sup>3</sup> Les fonds des Archives cantonales sont conservés et traités conformément aux pratiques et normes professionnelles en vigueur.
 
-Dépôt d'une publication
+<sup>4</sup> La collecte, le traitement et la consultation des fonds d’archives légués, donnés ou déposés par des autorités communales et des personnes physiques ou morales sont régis par les dispositions d’un contrat passé entre le légataire, le donateur ou le déposant et les Archives cantonales.
 
-Un ou plusieurs exemplaires justificatifs des travaux et publications qui se
-fondent entièrement ou partiellement sur les collections ou fonds d'une institution cantonale seront remis gratuitement à l'institution concernée ainsi qu'à
-la Médiathèque Valais (Bibliothèque cantonale).
-1
+###### Art. 26 Consultation
 
-3.2 Archives cantonales (art. 29 à 31 LPrC)
-Art. 19
-1
+<sup>1</sup> La consultation des archives par le public est gratuite, elle intervient conformément aux dispositions de directives d'utilisation arrêtées par le département.
 
-Organisation
+<sup>2</sup> Conformément à un tarif approuvé par le département, les Archives cantonales peuvent percevoir des émoluments pour des prestations particulières, tels que recherches généalogiques, transcriptions et traductions, renseignements scientifiques exigeant des recherches approfondies.
 
-Les Archives cantonales conservent:
+<sup>3</sup> Les Archives cantonales peuvent imposer des conditions particulières à la consultation de documents originaux pour assurer leur sauvegarde ou pour des raisons touchant à l'organisation de leurs activités.
 
-a)
+###### Art. 27 Dépôts
 
-b)
-c)
+<sup>1</sup> Le traitement et la consultation de documents légués, donnés ou déposés par des personnes physiques ou morales (fonds de familles, d'associations, de communes, etc.) sont régis par les dispositions des contrats de reprise.
 
-les archives historiques de la République des sept dizains et des
-époques de la République helvétique, de la Médiation, du Département du Simplon et de la Transition;
-les archives des organismes de l'Etat dès 1815;
-des archives et documents provenant de personnes de droit privé ou
-publique et qui revêtent un intérêt cantonal ou régional.
+<sup>2</sup> Si de telles dispositions font défaut, celles qui régissent les Archives cantonales sont applicables.
 
-Art. 20
+###### Art. 28 Vallesia
 
-Consultation
+<sup>1</sup> Les Archives cantonales assurent l'édition de "Vallesia", bulletin annuel destiné à mettre en valeur les documents et les trésors conservés dans les collections publiques et privées du canton, et à réunir des matériaux pour servir à l'histoire du Valais.
 
-La consultation des archives par le public est gratuite, elle intervient conformément aux dispositions de directives d'utilisation arrêtées par le département.
-1
+## 3.3 Médiathèque Valais (Bibliothèque cantonale) (art. 32 à 34 LPrC)
 
-9
+###### Art. 29 Organisation
 
-440.100
-Conformément à un tarif approuvé par le département, les Archives cantonales peuvent percevoir des émoluments pour des prestations particulières,
-tels que recherches généalogiques, transcriptions et traductions, renseignements scientifiques exigeant des recherches approfondies.
-2
+<sup>1</sup> La dénomination publique de la Bibliothèque cantonale est Médiathèque Valais. Elle a son siège à Sion et dispose de sites décentralisés à Brigue, Martigny et Saint-Maurice.
 
-Les Archives cantonales peuvent imposer des conditions particulières à la
-consultation de documents originaux pour assurer leur sauvegarde ou pour
-des raisons touchant à l'organisation de leurs activités.
-3
+<sup>2</sup> Les collections au sens de l'article 33 lettre a LPrC dont la Médiathèque est détentrice ou dépositaire sont conservées, gérées et mises en valeur à la Médiathèque de Martigny lorsqu'il s'agit de documents audiovisuels et au siège de Sion pour les documents manuscrits et imprimés.
 
-Art. 21
+<sup>3</sup> A son siège de Sion et dans ses sites décentralisés de Brigue et Saint-Maurice, la Médiathèque Valais offre les prestations d'une bibliothèque/médiathèque d'information et de culture générale, notamment à travers les prestations prévues à l'article 33 lettre b LPrC.
 
-Dépôts
+<sup>4</sup> Les sites de Brigue et Saint-Maurice assurent la coordination et le soutien aux bibliothèques de lecture publique et aux bibliothèques scolaires situées, pour le premier, dans la partie germanophone et, pour le second, dans la partie francophone du canton.
 
-Le traitement et la consultation de documents légués ou déposés par des
-personnes physiques ou morales (fonds de familles, d'associations, de communes, etc.) sont régies par les dispositions des contrats de reprise.
-1
+<sup>5</sup> Le siège de Sion assure la coordination et l’animation du réseau des bibliothèques scientifiques en lien avec la formation tertiaire.
 
-Si de telles dispositions font défaut, celles qui régissent les Archives cantonales sont applicables.
-2
+<sup>6</sup> Le département peut conclure une convention avec des communes ainsi que des institutions afin de fixer les modalités de coopération en vue de leur assurer des prestations particulières de la Médiathèque.
 
-Art. 22
+###### Art. 30 Développement des collections
 
-Vallesia
+<sup>1</sup> Dans le respect du mandat de collection défini à l'article 33 LPrC, le directeur de la Médiathèque Valais est responsable de la sélection et de l'acquisition des documents et des sources d'information mises à disposition du public. Il accomplit cette tâche conformément aux pratiques et normes professionnelles en vigueur et au code de déontologie de la profession.
 
-Les Archives cantonales assurent l'édition de "Vallesia", bulletin annuel
-destiné à mettre en valeur les documents et les trésors conservés dans les
-collections publiques et privées du canton, et à réunir des matériaux pour
-servir à l'histoire du Valais.
-1
+###### Art. 31 Prestations
 
-3.3 Médiathèque Valais (Bibliothèque cantonale) (art. 32 à 34 LPrC)
-Art. 23
+<sup>1</sup> La Médiathèque Valais fournit ses prestations conformément à des directives d'utilisation arrêtées par le département.
 
-Organisation
+<sup>2</sup> La consultation et le prêt à domicile des documents de la Médiathèque Valais sont gratuits. Demeurent réservés les cas particuliers mentionnés aux alinéas suivants.
 
-La dénomination publique de la Bibliothèque cantonale est Médiathèque
-Valais. Elle a son siège à Sion et dispose d‘offices décentralisés à Brigue,
-Martigny et Saint-Maurice.
-1
+<sup>3</sup> Afin d'en garantir la conservation, la Médiathèque Valais peut restreindre ou interdire le prêt à domicile de certains documents ou fixer des conditions particulières pour l'accès à certains types d'information.
 
-Les collections patrimoniales, au sens de l'article 33 lettre a de la LPrC,
-dont la Médiathèque est détentrice ou dépositaire sont conservées, gérées
-et mises en valeur à la Médiathèque de Martigny lorsqu'il s'agit de documents audiovisuels et au siège de Sion pour les autres documents.
-2
+<sup>4</sup> Conformément à des directives arrêtées par le département, la Médiathèque Valais peut percevoir des émoluments pour la mise à disposition de documents qui ne sont pas en sa possession, qui requièrent une prestation particulière de la part de la Médiathèque Valais telle que la mise à disposition d'appareils ou de personnel ou pour la fourniture de renseignements exigeant une recherche approfondie.
 
-A son siège de Sion et dans ses sites décentralisés de Brigue et SaintMaurice, la Médiathèque Valais offre les prestations d'une bibliothèque/médiathèque d'information et de culture générale, notamment à travers les
-prestations prévues à l'article 33 lettre b de la LPrC.
-3
+###### Art. 32 Traitement et conservation des collections
 
-10
+<sup>1</sup> Les collections de la Médiathèque Valais sont traitées et conservées conformément aux pratiques et normes professionnelles en vigueur.
 
-440.100
-Les sites de Brigue et Saint-Maurice assurent la coordination et le soutien
-aux bibliothèques de lecture publique et aux bibliothèques scolaires situées,
-pour le premier, dans la partie germanophone et, pour le second, dans la
-partie francophone du canton.
-4
+<sup>2</sup> Le traitement et la consultation des documents légués, donnés ou déposés par des personnes physiques ou morales sont régis par les dispositions d'un contrat passé entre le légataire, le donateur ou le déposant et la Médiathèque Valais.
 
-Le département peut conclure une convention avec des communes ainsi
-que des institutions afin de fixer les modalités de coopération en vue de leur
-assurer des prestations particulières de la Médiathèque.
-5
+<sup>3</sup> Si de telles dispositions font défaut, celles qui régissent la Médiathèque Valais sont applicables.
 
-Art. 24
+###### Art. 33 Coordination des bibliothèques, des centres de documentation et des ludothèques
 
-Développement des collections
+<sup>1</sup> Le département arrête:
 
-Dans le respect du mandat de collection défini à l'article 33 de la LPrC, le
-directeur de la Médiathèque Valais est responsable de la sélection et de
-l'acquisition des documents et des sources d'information mises à disposition
-du public. Il accomplit cette tâche conformément aux pratiques et normes
-professionnelles en vigueur.
-1
+- a) les principes d'organisation et de gestion applicables aux bibliothèques, aux centres de documentation, aux ludothèques et aux fonds iconographiques qui sont propriétés du canton ou subventionnés par lui;
+- b) le plan directeur des bibliothèques, centres de documentation et fonds iconographiques qui sont propriétés du canton ou subventionnés par lui;
+- c) le champ d’application de la coordination et de l’animation du réseau des bibliothèques scientifiques.
 
-Art. 25
+<sup>2</sup> La Médiathèque Valais est chargée de veiller à l'application des directives arrêtées par le département et de la mise en oeuvre du plan directeur.
 
-Prestations
+## 3.4 Musées cantonaux (art. 35 et 36 LPrC)
 
-La Médiathèque Valais fournit ses prestations conformément à des directives d'utilisation arrêtées par le département.
-1
+###### Art. 34 Désignation
 
-La consultation et le prêt à domicile des documents de la Médiathèque Valais sont gratuits. Demeurent réservés les cas particuliers mentionnés aux
-alinéas suivants.
-2
+<sup>1</sup> Les Musées cantonaux du Valais sont:
 
-Afin d'en garantir la conservation, la bibliothèque Médiathèque Valais peut
-restreindre ou interdire le prêt à domicile de certains documents ou fixer des
-conditions particulières pour l'accès à certains types d'information.
-3
+- a) le Musée d'histoire du Valais à Sion et son annexe le Musée gallo-romain d'Octodure à Martigny;
+- b) le Musée d'art du Valais à Sion;
+- c) le Musée de la nature du Valais à Sion.
 
-Conformément à des directives arrêtées par le département, la bibliothèque Médiathèque Valais peut percevoir des émoluments pour la mise à
-disposition de documents qui ne sont pas en sa possession, qui requièrent
-une prestation particulière de la part de la bibliothèque Médiathèque Valais
-telle que la mise à disposition d'appareils ou de personnel ou pour la fourniture de renseignements exigeant un recherche approfondie.
-4
+###### Art. 35 Organisation
 
-Art. 26
+<sup>1</sup> Les trois musées cantonaux sont réunis dans une structure centralisée placée sous la responsabilité d'un directeur. Ils disposent d'une logistique administrative, technique et documentaire commune.
 
-Traitement et conservation des collections
+<sup>2</sup> Dans le respect du mandat de collection défini à l’article 36 LPrC, le directeur des Musées cantonaux est responsable de la collecte des objets mobiliers présentés au public. Il accomplit cette tâche conformément aux pratiques et normes professionnelles en vigueur et au code de déontologie de la profession. Il élabore par ailleurs les politiques, fixe les objectifs, programmes et budgets, assure la coordination des activités et la direction du personnel. Il représente l'institution.
 
-Les collections de la bibliothèque Médiathèque sont traitées et conservées
-conformément aux pratiques et normes professionnelles en vigueur.
-1
+<sup>3</sup> Chaque musée est pourvu d'un ou de plusieurs conservateurs suivant son importance. Le conservateur en charge du musée assume devant le directeur la responsabilité de l'état de conservation des collections et de la qualité scientifique de leur mise en valeur. Il participe à l'élaboration des instruments de direction, gère le budget, le personnel et les équipements qui sont attribués au musée. Il représente le musée.
 
-Le traitement et la consultation des documents légués ou déposés par des
-personnes physiques ou morales sont régis par les dispositions d'un contrat
-passé entre le légataire ou le déposant et la Médiathèque Valais.
-2
+###### Art. 36 Gestion des collections
 
-11
+<sup>1</sup> Les collections des Musées cantonaux sont développées, inventoriées, conservées, étudiées et mises en valeur selon les pratiques et les normes professionnelles en vigueur dans la communauté des musées. Les dépôts et prêts faits par des tiers sont traités avec le même soin que les collections propriété de l'Etat. Ils font l'objet de contrats spécifiques.
 
-440.100
-Si de telles dispositions font défaut, celles qui régissent la Médiathèque
-Valais sont applicables.
-3
+<sup>2</sup> Le développement, l’inventaire, la conservation, l’étude et la mise en valeur des objets mobiliers légués, donnés ou déposés par des autorités communales et des personnes physiques ou morales sont régis par les dispositions d’un contrat passé entre le légataire, le donateur ou le déposant et les Musées cantonaux.
 
-Art. 27
-1
+<sup>3</sup> Les collections propriété de l'Etat et conservées par les Musées cantonaux sont en principe inaliénables. D'éventuels doublets peuvent faire l'objet d'échanges avec d'autres institutions comparables.
 
-Coordination des bibliothèques et centres de documentation
+<sup>4</sup> Les Musées cantonaux ne peuvent accepter de dépôts ou de donations assorties de charges autres qu'usuelles (conservation, sécurité et mise en valeur scientifique).
 
-Le département arrête:
+<sup>5</sup> Le directeur des Musées cantonaux peut autoriser la consultation des collections en réserve, des inventaires, des fonds spéciaux, de la documentation scientifique et administrative à des fins scientifiques, sur présentation d'une demande motivée.
 
-a)
+<sup>6</sup> Les collections sont présentées au public ou rendues accessibles en principe au siège des musées, selon l'horaire officiel. Des prêts peuvent être envisagés, de cas en cas, dans les locaux d'institutions aux buts comparables. Ils font l'objet de contrats ad hoc. Ces prêts sont liés à l'examen des conditions de conservation des locaux en question. Aucune institution ne peut prétendre à des prêts de droit.
 
-b)
+<sup>7</sup> Les collections propriété ou confiées à l'Etat selon l'article 36 lettre c LPrC, et placées sous la responsabilité des Musées cantonaux font l'objet d'un inventaire et d'une gestion séparée.
 
-les principes d'organisation et de gestion applicables aux bibliothèques, aux centres de documentation et aux fonds iconographiques
-qui sont propriétés du canton ou subventionnés par lui;
-le plan directeur des bibliothèques, centres de documentation et fonds
-iconographiques qui sont propriétés du canton ou subventionnés par
-lui.
+###### Art. 37 Bourg fortifié de Valère et château de Tourbillon
 
-La Médiathèque Valais est chargée de veiller à l'application des directives
-arrêtées par le département et de la mise en oeuvre du plan directeur.
-2
+<sup>1</sup> Le bourg fortifié de Valère et le château de Tourbillon sont confiés à la garde des Musées cantonaux, cas échéant d'une fondation, selon des conventions passées avec les propriétaires.
 
-3.4 Musées cantonaux (art. 35 et 36 LPrC)
-Art. 28
-1
+###### Art. 38 Directives sur les prestations spéciales
 
-Désignation
+<sup>1</sup> Le département arrête des directives sur:
 
-Les Musées cantonaux du Valais sont:
+- a) l'utilisation des locaux des musées par des tiers;
+- b) la perception des émoluments pour des prestations qui requièrent un engagement particulier de l'institution tels que prêt de matériel, conseils, recherches, expertises scientifiques, participation à des jurys;
+- c) l'utilisation, à titre publicitaire, de reproductions d'objets des collections des Musées cantonaux; cette utilisation est réservée aux associations culturelles à caractère public.
 
-a)
-b)
-c)
+## 3.5 Archéologie cantonale (art. 36.1 et 36.2 LPrC)
 
-le Musée d'histoire du Valais à Sion et son annexe le Musée gallo-romain d'Octodure à Martigny;
-le Musée d'art du Valais à Sion;
-le Musée de la nature du Valais à Sion.
+###### Art. 39 Organisation
 
-Art. 29
+<sup>1</sup> L’Archéologie cantonale réalise ses missions à travers deux entités :
 
-Organisation
+- a) un centre de compétences en archéologie alpine en charge de la collecte, de l’étude, de la conservation et de la mise en valeur du matériel et de la documentation issus des fouilles jusqu’à leur transfert dans des collections publiques;
+- b) une fondation en charge de l’étude, de la conservation et de la mise en valeur du site romain de Martigny.
 
-Les trois musées cantonaux sont réunis dans une structure centralisée placée sous la responsabilité d'un directeur. Ils disposent d'une logistique administrative, technique et documentaire commune.
-1
+###### Art. 40 Collecte du matériel et de la documentation issue des fouilles
 
-Le directeur est responsable de la conduite générale de l'institution sur les
-plans déontologique, administratif et scientifique. Il élabore les politiques,
-fixe les objectifs, programmes et budgets, assure la coordination des activités et la direction du personnel. Il représente l'institution.
-2
+<sup>1</sup> Dans le respect du mandat de collection défini à l’article 36.2 LPrC, le directeur de l’Archéologie cantonale est responsable de la collecte, de l’étude, de la conservation et de la mise en valeur du matériel et de la documentation issue des fouilles jusqu’à leur transfert dans des collections publiques. Il accomplit cette tâche conformément aux pratiques et normes professionnelles en vigueur.
 
-12
+<sup>2</sup> Le transfert du matériel issu des fouilles après études aux Musées cantonaux est réglé par voie conventionnelle entre l’Archéologie cantonale et les Musées cantonaux.
 
-440.100
-Chaque musée est pourvu d'un ou de plusieurs conservateurs suivant son
-importance. Le conservateur en charge du musée assume devant le directeur la responsabilité de l'état de conservation des collections et de la qualité
-scientifique de leur mise en valeur. Il participe à l'élaboration des instruments de direction, gère le budget, le personnel et les équipements qui sont
-attribués au musée. Il représente le musée.
-3
+<sup>3</sup> Le transfert de la documentation issue des fouilles après études aux Archives de l’Etat du Valais est réglé par voie conventionnelle entre l’Archéologie cantonale et les Archives cantonales.
 
-4
+RCV RO/AGS 2026-100
 
-Chaque musée est régi par une charte approuvée par le département.
+# Tableau des modifications par date de décision
 
-Dans le but de renforcer la coopération et la complémentarité avec les musées, propriétés de tiers, qui détiennent des collections d'intérêt cantonal,
-les Musées cantonaux organisent et gèrent le Réseau Musées Valais selon
-la charte adoptée par le Département.
-5
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 22.07.2026 | 01.09.2026 | Acte législatif | première version | RO/AGS 2026-100 |
 
-Art. 30
+# Tableau des modifications par disposition
 
-Gestion des collections
-
-Les collections des Musées cantonaux sont développées, inventoriées,
-conservées, étudiées et mises en valeur selon les pratiques et les normes
-professionnelles en vigueur dans la communauté des musées. Les dépôts et
-prêts faits par des tiers sont traités avec le même soin que les collections
-propriété de l'Etat. Ils font l'objet de contrats spécifiques.
-1
-
-Les collections propriété de l'Etat et conservées par les Musées cantonaux
-sont en principe inaliénables. D'éventuels doublets peuvent faire l'objet
-d'échanges avec d'autres institutions comparables.
-2
-
-Les Musées cantonaux ne peuvent accepter de dépôts ou de donations assorties de charges autres qu'usuelles (conservation, sécurité, mise en valeur
-scientifique).
-3
-
-Le directeur des Musées cantonaux peut autoriser la consultation des collections en réserve, des inventaires, des fonds spéciaux, de la documentation scientifique et administrative à des fins scientifiques, sur présentation
-d'une demande motivée.
-4
-
-Les collections sont présentées au public ou rendues accessibles en principe au siège des musées, selon l'horaire officiel. Des prêts peuvent être envisagés, de cas en cas, dans les locaux d'institutions aux buts comparables.
-Ils feront l'objet de contrats ad hoc. Ces prêts sont liés à l'examen des conditions de conservation des locaux en question. Aucune institution ne peut
-prétendre à des prêts de droit.
-5
-
-Les collections propriété ou confiées à l'Etat selon l'article 36 lettre c de la
-LPrC, et placées sous la responsabilité des Musées cantonaux font l'objet
-d'un inventaire et d'une gestion séparée.
-6
-
-13
-
-440.100
-Art. 31
-
-Châteaux de Valère et de Tourbillon
-
-Les châteaux de Valère et de Tourbillon sont confiés à la garde des Musées cantonaux, cas échéant d'une fondation, selon des conventions passées avec les propriétaires.
-1
-
-Art. 32
-1
-
-Directives sur les prestations spéciales
-
-Le département arrête des directives sur:
-
-a)
-b)
-
-c)
-
-l'utilisation des locaux des musées par des tiers;
-la perception des émoluments pour des prestations qui requièrent un
-engagement particulier de l'institution tels que prêt de matériel,
-conseils, recherches, expertises scientifiques, participation à des jurys;
-l'utilisation, à titre publicitaire, de reproductions d'objets des collections
-des Musées cantonaux; cette utilisation est réservée aux associations
-culturelles à caractère public.
-
-Art. 33
-
-Dispositions finales
-
-Le présent règlement annule et remplace le règlement sur la promotion de
-la culture du 7 juillet 1999.
-1
-
-2
-
-14
-
-Il entre en vigueur avec sa publication dans le Bulletin officiel.
-
-440.100
-
-Tableau des modifications par date de décision
-Adoption
-10.11.2010
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-
-Entrée en vigueur
-19.11.2010
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-
-Elément
-Acte législatif
-Art. 11
-Art. 11 al. 1
-Art. 11 al. 2
-Art. 11 al. 3
-Art. 11 al. 4
-Art. 11 al. 5
-Art. 11 al. 5, a)
-Art. 11 al. 5, b)
-Art. 11 al. 5, c)
-Art. 11 al. 5, d)
-Art. 11 al. 6
-Art. 11 al. 7
-
-Modification
-première version
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-
-Source publication
-BO/Abl. 46/2010
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-
-15
-
-440.100
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Art. 11
-Art. 11 al. 1
-Art. 11 al. 2
-Art. 11 al. 3
-Art. 11 al. 4
-Art. 11 al. 5
-Art. 11 al. 5, a)
-Art. 11 al. 5, b)
-Art. 11 al. 5, c)
-Art. 11 al. 5, d)
-Art. 11 al. 6
-Art. 11 al. 7
-
-16
-
-Adoption
-10.11.2010
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-
-Entrée en vigueur
-19.11.2010
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-
-Modification
-première version
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-
-Source publication
-BO/Abl. 46/2010
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 22.07.2026 | 01.09.2026 | première version | RO/AGS 2026-100 |

@@ -3,928 +3,451 @@ jurisdiction: "VS"
 number: "440.100"
 title: "Reglement zur Kulturförderung"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/244609/de"
+version: "2026-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/440.100/versions/3645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19253"
-format: "pdf"
+format: "lexwork"
 ---
 
 440.100
 
-Reglement
-zur Kulturförderung
+Reglement<br>zur Kulturförderung
+
 (RKF)
-vom 10.11.2010 (Stand 01.04.2021)
+
+vom 22.07.2026 (Stand 01.09.2026)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen Artikel 57 der kantonalen Verfassung;
+
 eingesehen das Kulturförderungsgesetz vom 15. November 1996 (KFG);
-auf Antrag des Departements für Erziehung, Kultur und Sport,
+
+auf Antrag des für die Kultur zuständigen Departements,
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Zweck und Zuständigkeiten
+###### Art. 1 Zweck und Zuständigkeiten
 
-Das vorliegende Reglement regelt die Ausführungsbestimmungen des Kulturförderungsgesetzes (KFG).
-1
+<sup>1</sup> Das vorliegende Reglement regelt die Ausführungsbestimmungen des Kulturförderungsgesetzes (KFG), vorbehaltlich der Ausführungsbestimmungen, die in spezifischen Reglementen gemäss Artikel 2 vorgesehen sind.
 
-Die Anwendung des KFG obliegt dem Departement für Erziehung, Kultur
-und Sport (nachstehend: Departement).
-2
+<sup>2</sup> Die Anwendung des KFG obliegt dem für Kultur zuständigen Departement (nachstehend: Departement).
 
-Das Departement kann seine Entscheidungsbefugnisse seinen Dienststellen übertragen und andere Dienststellen des Staates zur Mitarbeit heranziehen.
-3
+<sup>3</sup> Das Departement kann seine Entscheidungsbefugnisse seinen Dienststellen übertragen und andere Dienststellen des Staates zur Mitarbeit heranziehen.
 
-Art. 2
+###### Art. 2 Koordination mit spezifischen Reglementen
 
-Aufgaben des Staates (Art. 3 bis 5 KFG)
+<sup>1</sup> Die Modalitäten für Musikschulen und Ausbildungsstätten im Bereich der darstellenden Künste (Theater, Tanz und Zirkus), insbesondere die Anerkennung, die beratende Kommission, die Definition der Unterrichtseinheit, die Definition des Begriffs junger Schüler sowie die Berechnung der Standardkosten, sind im Reglement für die Musikschulen und Ausbildungsstätten im Bereich der darstellenden Künste geregelt (Theater, Tanz und Zirkus).
 
-Der Staat unterstützt in erster Linie das Kulturschaffen und ist für die Führung der kantonalen, kulturellen Institutionen verantwortlich.
-1
+<sup>2</sup> Die Modalitäten für die Bewahrung des beweglichen, dokumentarischen, immateriellen und sprachlichen Kulturerbes, insbesondere die Zuständigkeitsregelung, die Kommission für Kulturerbe, die Anerkennung des kantonalen Interesses, die Vereinbarungen und das Vorkaufsrecht, sind im Reglement über die Bewahrung des beweglichen, dokumentarischen, immateriellen und sprachlichen Kulturerbes geregelt.
 
-Er kann kulturelle, überregionale Veranstaltungen fördern, wenn Privatpersonen und/oder betroffene öffentliche Gemeinschaften sie unterstützen.
-2
+<sup>3</sup> Die operativen Aspekte sind in den Richtlinien des Departements geregelt.
 
-Er organisiert selbst oder durch Delegation an seine Institutionen oder an
-Dritte Veranstaltungen von kantonaler Bedeutung.
-3
+###### Art. 3 Aufgaben des Staates (Art. 3 bis 5 KFG)
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Der Staat übernimmt eine vorrangige Rolle bei der einmaligen, regelmässigen oder wiederkehrenden Förderung kultureller Produktionen und ist für die Verwaltung der kantonalen kulturellen Institutionen zuständig.
 
-1
+<sup>2</sup> Er kann kulturelle, überregionale Veranstaltungen fördern, wenn diese regionale, kantonale, interkantonale, nationale und internationale Ausstrahlung haben und von Privatpersonen und/oder den betroffenen öffentlichen Gemeinschaften unterstützt werden.
 
-440.100
-Er berät und fördert die Gemeinden und deren Verbände hinsichtlich einer
-gemeinsamen Entwicklung der kulturellen Aktivitäten und Investitionen im
-Kanton.
-4
+<sup>3</sup> Er organisiert selbst oder durch Delegation an seine Institutionen oder an Dritte Veranstaltungen von kantonaler Bedeutung.
 
-Er berät öffentliche und private Institutionen und Verbände hinsichtlich der
-bestmöglichen Erhaltung und Erschliessung ihrer Kulturgüter.
-5
+<sup>4</sup> Er berät und unterstützt die Gemeinden und deren Vereinigungen hinsichtlich einer kohärenten Entwicklung der kulturellen Aktivitäten und Einrichtungen im Kanton oder auf Ebene einer Kulturregion im Sinne des Gesetzes.
 
-Art. 3
+<sup>5</sup> Er berät öffentliche und private Institutionen hinsichtlich der Erhaltung und Aufwertung ihres Kulturgutsbestands gemäss aktuellen Praktiken und Standards.
 
-Aufgaben der Gemeinden (Art. 6 KFG)
+###### Art. 4 Aufgaben der Gemeinden (Art. 6 KFG)
 
-Die Gemeinden unterstützen in erster Linie kulturelle Aktivitäten auf ihrem
-Hoheitsgebiet.
-1
+<sup>1</sup> Die Gemeinden unterstützen in erster Linie kulturelle Aktivitäten von Professionellen und von Amateuren auf ihrem Hoheitsgebiet.
 
-Bei regionalen kulturellen Veranstaltungen, bei der Errichtung und Führung
-von kulturellen Institutionen wie Bibliotheken, Museen, Ludotheken oder
-Theatersälen streben die Gemeinden eine enge interkommunale oder regionale Zusammenarbeit an.
-2
+<sup>2</sup> Bei regionalen kulturellen Veranstaltungen, bei der Errichtung und Führung von kulturellen Institutionen wie Bibliotheken, Museen, Ludotheken oder Theatersälen streben die Gemeinden eine enge interkommunale oder regionale Zusammenarbeit an.
 
-Art. 4
+###### Art. 5 Der Kulturrat (Art. 18 KFG)
 
-Der Kulturrat (Art. 18 KFG)
+<sup>1</sup> Auf Vorschlag des Departements ernennt der Staatsrat den Präsidenten, den Vize-Präsidenten und die übrigen Mitglieder des Kulturrates für die Dauer einer Amtsperiode. Ihr Mandat kann zweimal erneuert werden.
 
-Auf Vorschlag des Departements ernennt der Staatsrat den Präsidenten,
-den Vize-Präsidenten und die übrigen Mitglieder des Kulturrates für die Dauer einer Amtsperiode. Ihr Mandat kann zweimal erneuert werden.
-1
+<sup>2</sup> Der Kulturrat vereinigt sich so oft es der Präsident als nötig erachtet, mindestens zweimal jährlich. Er muss einberufen werden, wenn fünf Mitglieder dies verlangen.
 
-Der Kulturrat vereinigt sich so oft es der Präsident als nötig erachtet, mindestens zweimal jährlich. Er muss einberufen werden, wenn fünf Mitglieder
-dies verlangen.
-2
+<sup>3</sup> Der Kulturrat entscheidet mit Mehrheitsbeschluss der anwesenden Mitglieder. Der Präsident nimmt an den Abstimmungen teil; im Falle von Stimmengleichheit obliegt ihm die Entscheidung. Auf Antrag eines Mitglieds erfolgt die Abstimmung mittels Stimmzettel.
 
-Der Kulturrat entscheidet mit Mehrheitsbeschluss der anwesenden Mitglieder. Der Präsident ist stimmberechtigt; bei Stimmengleichheit gibt er den
-Stichentscheid. Auf Antrag eines Mitgliedes wird die Abstimmung geheim
-durchgeführt.
-3
+<sup>4</sup> Beschlüsse können auch auf dem Zirkulationsweg gefasst werden, sofern kein Mitglied eine mündliche Beratung beantragt. Die auf diese Weise gefassten Beschlüsse bedürfen der Mehrheit der Stimmen aller Mitglieder und werden im Protokoll der nächsten Sitzung festgehalten.
 
-Der Kulturrat entscheidet aufgrund der eingereichten Unterlagen. Er kann
-ausnahmsweise einen Gesuchsteller anhören.
-4
+<sup>5</sup> Der Kulturrat entscheidet aufgrund der eingereichten Unterlagen. Er kann ausnahmsweise einen Gesuchsteller anhören.
 
-Der Kulturrat kann nicht ständige Arbeitsgruppen einsetzen, die ihm ihre
-Vorschläge unterbreiten. Das Sekretariat wird durch das Departement geführt.
-5
+<sup>6</sup> Der Kulturrat kann nicht ständige Arbeitsgruppen einsetzen, die ihm ihre Vorschläge unterbreiten. Das Sekretariat wird durch die für die Kultur zuständige Dienststelle geführt (nachstehend: Dienststelle).
 
-Der Kulturrat kann einen oder mehrere Experten beiziehen. Die Mitglieder
-des Kulturrates sowie die Experten werden nach den geltenden Vorschriften
-durch das Departement entschädigt.
-6
+<sup>7</sup> Der Kulturrat kann einen oder mehrere Experten beiziehen. Die Mitglieder des Kulturrates sowie die Experten werden nach den geltenden Vorschriften durch die Dienststelle entschädigt.
 
-Während der Dauer ihres Mandates dürfen die Mitglieder des Kulturrates
-persönlich keine Unterstützung gemäss KFG beanspruchen. Bei der Abstimmung über Dossiers eines Verbandes oder einer Institution, bei der sie Verantwortung tragen, müssen sie in den Ausstand treten.
-7
+<sup>8</sup> Während der Dauer ihres Mandates dürfen die Mitglieder des Kulturrates persönlich keine Unterstützung gemäss KFG beanspruchen. Bei der Abstimmung über Dossiers einer Vereinigung oder einer Institution, bei der sie Verantwortung tragen, müssen sie in den Ausstand treten. Vorbehalten bleiben die Erstattung von Kosten und Entschädigungen, die im Zusammenhang mit der Erfüllung des Mandats entstehen, sowie Leistungen, die aufgrund eines Arbeitsverhältnisses geschuldet sind, das nicht im Zusammenhang mit einem Beschluss über die Gewährung einer Subvention steht.
 
-2
+<sup>9</sup> Die Mitglieder sind zur Geheimhaltung der Beratungen sowie zur Verschwiegenheit verpflichtet. Bei Verstössen kann ihr Mandat von der Ernennungsbehörde widerrufen werden.
 
-440.100
-Art. 5
+###### Art. 6 Die Fachkommissionen (Art. 18a KFG)
 
-Kulturelle Anlässe mit nachhaltiger Wirkung auf den Tourismus
-(Art. 7 KFG)
+<sup>1</sup> Der Präsident und die anderen Mitglieder der Fachkommissionen (nachstehend: Kommissionen) werden auf Vorschlag der Dienststelle vom Departement für eine Amtsperiode ernannt. Ihre Amtszeit kann einmal verlängert werden. Mindestens ein Mitglied jeder Fachkommission ist zugleich Mitglied des Kulturrats.
 
-Der Spezialfonds zur Förderung kultureller Anlässe mit nachhaltiger Wirkung auf den Tourismus laut Artikel 7 KFG unterstützt kulturelle Anlässe:
-1
+<sup>2</sup> Die Kommissionen tagen mindestens einmal jährlich und so oft, wie es ihr Präsident für erforderlich hält. Sie müssen einberufen werden, wenn dies von drei ihrer Mitglieder beantragt wird.
 
-a)
-b)
-c)
-2
+<sup>3</sup> Die Entscheide werden nach dem Mehrheitsprinzip der anwesenden Mitglieder gefällt. Der Präsident nimmt an den Abstimmungen teil; im Falle von Stimmengleichheit obliegt ihm die Entscheidung. Auf Antrag eines Mitglieds erfolgt die Abstimmung mittels Stimmzettel.
 
-deren Qualität und Bekanntheit wesentlich zur Förderung des Walliser
-Tourismus beitragen;
-die einen Bekanntheitsgrad erreichen könnten, der in starkem Masse
-zur Förderung des Walliser Tourismus beiträgt;
-die auf innovative und bedeutende Weise zur Ausweitung des touristischen Angebotes im Wallis beitragen.
+<sup>4</sup> Beschlüsse können auch auf dem Zirkulationsweg gefasst werden, sofern kein Mitglied eine mündliche Beratung beantragt. Die auf diese Weise gefassten Beschlüsse bedürfen der Mehrheit der Stimmen aller Mitglieder und werden im Protokoll der nächsten Sitzung festgehalten.
 
-Der Fonds wird gespeist durch:
+<sup>5</sup> Die Kommissionen entscheiden aufgrund der eingereichten Unterlagen. Sie können ausnahmsweise einen Gesuchsteller anhören.
 
-a)
-b)
-c)
-d)
+<sup>6</sup> Während der Dauer ihres Mandates dürfen die Kommissionsmitglieder persönlich keine Unterstützung gemäss KFG beanspruchen. Bei der Abstimmung über Dossiers einer Vereinigung oder einer Institution, bei der sie Verantwortung tragen, müssen sie in den Ausstand treten. Vorbehalten bleiben die Erstattung von Kosten und Entschädigungen, die im Zusammenhang mit der Erfüllung des Mandats entstehen, sowie Leistungen, die aufgrund eines Arbeitsverhältnisses geschuldet sind, das nicht im Zusammenhang mit einem Beschluss über die Gewährung einer Subvention steht.
 
-Vermächtnisse, Schenkungen und Zuwendungen;
-vorgesehene Beträge im Voranschlag der für die Kultur und den Tourismus zuständigen Departemente;
-Vermögenserträge;
-weitere Mittel, die ihm zugewiesen werden können.
+###### Art. 7 Fonds für kulturelle Anlässe mit nachhaltiger Wirkung auf den Tourismus (Art. 7 KFG)
 
-Die beiden für die Kultur und den Tourismus zuständigen Departemente
-bestimmen gemeinsam über die Verwendung der Mittel des Fonds.
-3
+<sup>1</sup> Der Spezialfonds zur Förderung kultureller Anlässe mit nachhaltiger Wirkung auf den Tourismus laut Artikel 7 Absatz 1 KFG unterstützt kulturelle Anlässe:
 
-Die beiden zuständigen Departemente entscheiden gemäss den Bestimmungen des Gesetzes über die Geschäftsführung und den Finanzhaushalt
-des Kantons und deren Kontrolle über die Verwendung des Fonds.
-4
+- a) deren Qualität und Bekanntheit wesentlich zur Förderung des Walliser Tourismus beitragen;
+- b) die einen Bekanntheitsgrad erreichen könnten, der in starkem Masse zur Förderung des Walliser Tourismus beiträgt;
+- c) die auf innovative und/oder bedeutende Weise zur Ausweitung des touristischen Angebotes im Wallis beitragen.
 
-2 Förderung der kulturellen Aktivitäten durch den Staat
-2.1 Form (Art. 8 bis 15 KFG)
-Art. 6
+<sup>2</sup> Der Fonds wird gespeist durch:
 
-Subventionen
+- a) Vermächtnisse, Schenkungen und Zuwendungen;
+- b) vorgesehene Beträge im Voranschlag der für die Kultur und den Tourismus zuständigen Departemente;
+- c) Vermögenserträge;
+- d) weitere Mittel, die ihm zugewiesen werden können.
 
-Auf Anhören des Kulturrates erlässt das Departement Bestimmungen
-betreffend Art, Form, Inhalt und Fristen der Einreichung von Subventionsgesuchen. Der Gesuchsteller ist verpflichtet, auf Verlangen dem Departement
-die nötigen Auskünfte zu erteilen und ihm die gewünschten Unterlagen zur
-Verfügung zu stellen.
-1
+<sup>3</sup> Die für Kultur zuständige Dienststelle legt im Einvernehmen mit der für Tourismus zuständigen Dienststelle die Richtlinien über die Verwendung der Mittel des Fonds fest.
 
-Nach Absprache mit dem Kulturrat oder eines anderen, durch die Richtlinien vorgesehenen Organs entscheidet das Departement über die Vergabe
-und die Höhe der Subvention.
-2
+<sup>4</sup> Die beiden zuständigen Departemente entscheiden gemäss den Bestimmungen des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle (FHG) über die Verwendung des Fonds.
 
-3
+###### Art. 8 Unterstützung der Kultur- und Kreativwirtschaft (Art. 7a KFG)
 
-440.100
-Auf ein Subventionsgesuch für ein Vorhaben, dessen Verwirklichung schon
-begonnen hat im Zeitpunkt der Eingabe des Gesuches, kann nicht eingetreten werden.
-3
+<sup>1</sup> Das Departement legt in Abstimmung mit dem für Wirtschaft zuständigen Departement die Richtlinien für die Förderkriterien von Projekten im Bereich der Kultur- und Kreativwirtschaft fest.
 
-Art. 7
+<sup>2</sup> Das Departement entscheidet in Absprache mit dem für Wirtschaft zuständigen Departement und unter Einhaltung der Bestimmungen des FHG über die Gewährung von Finanzhilfen.
 
-Käufe und Aufträge
+# 2 Förderung der kulturellen Aktivitäten durch den Staat
 
-Nach Absprache mit dem Kulturrat oder eines anderen, durch die Richtlinien vorgesehen Organs kann das Departement zur Unterstützung Kulturschaffender Käufe tätigen oder Aufträge erteilen.
-1
+## 2.1 Form (Art. 8 bis 15 KFG)
 
-Die auf diese Weise erworbenen Kunstwerke sind Bestandteil des kantonalen Fonds für Dekoration.
-2
+###### Art. 9 Subventionen
 
-Art. 8
-1
+<sup>1</sup> Auf Anhören des Kulturrates erlässt das Departement Bestimmungen betreffend Art, Form, Inhalt und Fristen der Einreichung von Subventionsgesuchen. Der Gesuchsteller ist verpflichtet, auf Verlangen dem Departement die nötigen Auskünfte zu erteilen und ihm die gewünschten Unterlagen zur Verfügung zu stellen.
 
-Kantonaler Fonds für Dekoration
+<sup>2</sup> Nach Absprache mit dem Kulturrat, den Fachkommissionen oder einem anderen, durch die Richtlinien vorgesehenen Organ entscheidet das Departement über die Vergabe und die Höhe der Subvention.
 
-Der kantonale Fonds für Dekoration besteht aus:
+<sup>3</sup> Auf ein Subventionsgesuch für ein Vorhaben, dessen Verwirklichung zum Zeitpunkt der Eingabe des Gesuches schon begonnen hat, kann nicht eingetreten werden.
 
-a)
-b)
-c)
+###### Art. 10 Käufe und Aufträge
 
-Kunstwerken, die gemäss Artikel 7 des vorliegenden Reglementes
-durch das Departement erworben wurden;
-Kunstwerken, die für die künstlerische Gestaltung von Gebäuden
-durch den Staat erworben wurden;
-weiteren Kunstwerken, die ihm einverleibt werden.
+<sup>1</sup> Nach Absprache mit dem Kulturrat, den Fachkommissionen oder einem anderen, durch die Richtlinien vorgesehenen Organ kann das Departement zur Unterstützung Kulturschaffender Käufe tätigen oder Aufträge erteilen.
 
-Die Kunstwerke des kantonalen Fonds für Dekoration dienen zum
-Schmuck öffentlicher Gebäude und Räumlichkeiten mit repräsentativem
-Charakter in der kantonalen Verwaltung.
-2
+###### Art. 11 Kantonaler Fonds für zeitgenössische Kunst
 
-Unter Vorbehalt der Bestimmungen in Absatz 4 dieses Artikels werden die
-erworbenen Kunstwerke des kantonalen Fonds für Dekoration vom Kunstmuseum Wallis getrennt von seinen übrigen Sammlungen inventarisiert und
-verwaltet.
-3
+<sup>1</sup> Der Kantonale Fonds für zeitgenössische Kunst besteht aus:
 
-Die Kunstwerke des Staates, die für die künstlerische Gestaltung von Gebäuden bestimmt sind, werden vom Departement, das für die Gebäude zuständig ist, inventarisiert und verwaltet. Das Kunstmuseum Wallis erhält regelmässig eine Kopie des Inventars.
-4
+- a) Kunstwerken, die gemäss Artikel 10 des vorliegenden Reglementes durch das Departement erworben wurden;
+- b) Kunstwerken, die durch den Staat für die künstlerische Gestaltung von Bauwerken erworben wurden;
+- c) weiteren Kunstwerken, die ihm einverleibt werden.
 
-2.2 Mittel
-Art. 9
+<sup>2</sup> Die Sammlung des Kantonalen Fonds für zeitgenössische Kunst dient der Verschönerung der Gebäude und öffentlichen Räume des Kantons Wallis.
 
-Allgemeine Aktivitäten
+<sup>3</sup> Unter Vorbehalt der Bestimmungen in Absatz 4 dieses Artikels werden die erworbenen Kunstwerke des kantonalen Fonds für zeitgenössische Kunst vom Kunstmuseum Wallis getrennt von seinen übrigen Sammlungen inventarisiert und verwaltet.
 
-Die für die allgemeine Kulturförderung benötigten Mittel werden im Rahmen des jährlichen Voranschlags des Kantons beschlossen.
-1
+<sup>4</sup> Die Kunstwerke des Staates, die für die künstlerische Gestaltung von Gebäuden bestimmt sind, werden vom Departement, das für die Gebäude zuständig ist, in Zusammenarbeit mit den kulturellen Institutionen des Staates inventarisiert und verwaltet. Das Kunstmuseum Wallis erhält regelmässig eine Kopie des Inventars.
 
-4
+## 2.2 Mittel
 
-440.100
-Art. 10
-1
+###### Art. 12 Allgemeine Aktivitäten
 
-Der kantonale Kulturfonds bezweckt:
+<sup>1</sup> Die für die allgemeine Kulturförderung benötigten Mittel werden im Rahmen des jährlichen Voranschlags des Kantons beschlossen.
 
-a)
-b)
-c)
-2
+###### Art. 13 Kantonaler Kulturfonds (Art. 14 KFG)
 
-die Subventionierung ausserordentlicher, kultureller Veranstaltungen
-oder Animationen;
-die Subventionierung ausserordentlicher, vom Staat organisierter, kultureller Veranstaltungen;
-die Finanzierung ausserordentlicher Käufe oder Aufträge.
+<sup>1</sup> Der kantonale Kulturfonds bezweckt:
 
-Der kantonale Kulturfonds wird gespeist durch:
+- a) die Subventionierung ausserordentlicher, kultureller Veranstaltungen oder Animationen;
+- b) die Subventionierung ausserordentlicher, vom Staat organisierter, kultureller Veranstaltungen;
+- c) die Finanzierung ausserordentlicher Käufe oder Aufträge.
 
-a)
-b)
-c)
-d)
-e)
-3
+<sup>2</sup> Der kantonale Kulturfonds wird gespeist durch:
 
-Kantonaler Kulturfonds (Art. 14 KFG)
+- a) ihm zugewiesene Vermächtnisse, Schenkungen und Spenden;
+- b) die im Voranschlag des Departements vorgesehenen Beträge;
+- c) den Ertrag seines Vermögens;
+- d) alle weiteren Mittel, die ihm zugewiesen werden können.
 
-ihm zugewiesene Vermächtnisse, Schenkungen und Spenden;
-die im Voranschlag des Departements vorgesehenen Beträge;
-die Beträge betreffend die Anwendung von Artikel 11 Absatz 4 des
-vorliegenden Reglements;
-den Ertrag seines Vermögens;
-alle weiteren Mittel, die ihm zugewiesen werden können.
+<sup>3</sup> Das Departement entscheidet über die Benutzung des Fonds.
 
-Das Departement entscheidet über die Benutzung des Fonds.
+###### Art. 14 Kunst am Bau (Art. 15 KFG)
 
-Art. 11
+<sup>1</sup> Für sämtliche vom Staat errichteten oder in bedeutendem Umfang renovierten Gebäude, für die im Investitionsbudget entsprechende Mittel veranschlagt werden müssen, wird ein proportional zu den eigentlichen Bau- oder Renovationskosten stehender Betrag für Kunst am Bau-Interventionen (KAB) reserviert.
 
-Kunst am Bau (Art. 15 KFG) *
+<sup>2</sup> Als Kunst am Bau-Intervention gilt die Integration von Werken, Schöpfungen, Beschriftungen oder anderen künstlerischen Formen innerhalb oder ausserhalb des Bauwerks, die mit dessen Architektur, seiner Funktion, seinem Publikum und der Öffentlichkeit im Allgemeinen interagieren.
 
-Für sämtliche Neubauten oder Tiefbaukonstruktionen und -anlagen, bei denen der Staat als Bauherr auftritt und für die im Investitionsbudget entsprechende Mittel veranschlagt werden müssen, wird ein den tatsächlichen Bauoder Renovierungskosten entsprechender Betrag für Kunst am Bau-Interventionen reserviert (KAB). *
-1
+<sup>3</sup> Lässt der Staat ein Gebäude bauen oder lässt Renovierungsarbeiten durchführen, deren Kosten die Summe von 500'000 Franken übersteigen, werden 0,5 bis 1,5 Prozent der Kosten für die Kunst am Bau-Intervention vorgesehen. Die Summe für Kunst am Bau beträgt jedoch nie mehr als 500’000 Franken. Im allgemeinen Kostenvoranschlag der Arbeiten ist ein entsprechender Posten vorgesehen.
 
-Als Kunst am Bau-Intervention gilt die Integration von Werken, Schöpfungen, Beschriftungen oder anderen künstlerischen Formen innerhalb oder
-ausserhalb des Bauwerks, die mit dessen Architektur, seiner Funktion, seinem Publikum und der Öffentlichkeit im Allgemeinen interagieren. *
-2
+<sup>4</sup> Die Dienststelle, welche die Bauherrschaft innehat und die Dienststelle legen die zur Anwendung kommenden Verfahren in Anlehnung an das FHG fest.
 
-Lässt der Staat ein Gebäude bauen oder gibt Tiefbauarbeiten in Auftrag
-oder lässt Renovierungsarbeiten durchführen, deren Kosten die Summe von
-500'000 Franken übersteigen, werden 0,5 bis 2 Prozent der Kosten für die
-Kunst am Bau-Intervention vorgesehen. Der für diese Intervention vorgesehene Höchstbetrag beträgt 600'000 Franken. Im allgemeinen Voranschlag
-ist ein entsprechender Posten vorgesehen. *
-3
+<sup>5</sup> Die Dienststelle unterhält in Zusammenarbeit mit der Dienststelle, welche die Bauherrschaft innehat, ein Inventar der Kunst am Bau-Interventionen.
 
-Die Dienststellen, welche die Bauherrschaft innehaben und die Dienststelle
-für Kultur legen die zur Anwendung kommenden Verfahren in Anlehnung an
-das Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons
-fest. *
-4
+<sup>6</sup> Die vorstehenden Bestimmungen gelangen für die Einrichtungen des öffentlichen Rechts sowie für die Gemeinden, die für den Bau oder die Renovation eines Gebäudes eine Unterstützung des Staates beanspruchen, zur Anwendung.
 
-5
+###### Art. 15 Kulturelle Bildungsstätten (Art. 22 KFG)
 
-440.100
-Die Dienststelle für Kultur unterhält in Zusammenarbeit mit den Dienststellen, welche die Bauherrschaft innehaben, ein Inventar der Kunst am BauInterventionen *
-5
+<sup>1</sup> Die Beteiligung an der Finanzierung oder Führung einer kulturellen Bildungsstätte kann mittels Mandat, Partnerschaft oder Anerkennung der Ausbildung erfolgen. Der Staat behält seine Unterstützung für Institutionen vor, welche ihre Tätigkeit auf eine Region ausbreiten, im Sinne des Gesetzes über die Regionalpolitik.
 
-a) *
-b) *
-c) *
-d) *
+<sup>2</sup> Bei der Festsetzung der Art und Höhe seiner Beteiligung richtet sich der Staat nach:
 
-…
-…
-…
-…
+- a) den Bedürfnissen und Erwartungen der Ausbildung innerhalb und ausserhalb des Kantons;
+- b) der Komplementarität der entsprechenden Ausbildung bezüglich des bestehenden Ausbildungsangebotes und in ihrer Übereinstimmung zum allgemeinen Schulsystem;
+- c) dem Gesamtinteresse des Kantons in kultureller, erzieherischer und sozio-ökonomischer Hinsicht;
+- d) der Art, der Modalitäten und des Niveaus des erteilten Unterrichts;
+- e) der Beteiligung der Wohngemeinden der Schüler;
+- f) der Beteiligung der Begünstigten der Ausbildung oder ihrer Eltern oder gesetzlichen Vertreter.
 
-Angesichts der Lage, der Nutzung und der Art des betreffenden Gebäudes
-kann der Staat auf die Verwirklichung einer Kunst am Bau-Intervention verzichten. In diesem Fall werden 0,5 Prozent der Baukosten an den kantonalen Kulturfonds entrichtet. Dieser Betrag dient dem Ankauf von Kunstwerken
-zugunsten des Kantonalen Fonds für zeitgenössische Kunst. Wird der für die
-Kunst am Bau-Intervention vorgesehene Betrag nicht in vollem Umfang verwendet, wird der Restbetrag dem Kantonalen Fonds für zeitgenössische
-Kunst zugeführt. *
-6
+<sup>3</sup> Die Beteiligung des Staates wird in einer zeitlich befristeten Vereinbarung zwischen den beteiligten Institutionen und dem Departement festgehalten.
 
-Die vorstehenden Bestimmungen gelangen für die Einrichtungen des öffentlichen Rechts sowie für die Gemeinden, die für den Bau oder die Renovation eines Gebäudes oder eines Tiefbauprojekts von öffentlichem Nutzen
-eine Unterstützung des Staates beanspruchen, zur Anwendung. *
-7
+## 2.3 Förderpreis und Kulturpreis des Staates Wallis
 
-Art. 12
+###### Art. 16 Ziel
 
-Kulturelle Bildungsstätten (Art. 22 KFG)
+<sup>1</sup> Der Staatsrat vergibt jedes Jahr einen oder mehrere Förderpreise an Personen oder Gruppen im Bereich des Kulturschaffens, der Interpretation oder der Forschung, mit dem Ziel, dadurch junge Talente zu fördern.
 
-Die Beteiligung an der Finanzierung oder Führung einer kulturellen Bildungsstätte kann mittels Mandat, Partnerschaft oder Anerkennung der Ausbildung erfolgen. Der Staat behält seine Unterstützung für Institutionen vor,
-welche ihre Tätigkeit auf eine Region ausbreiten, im Sinne des Gesetzes
-über die Regionalpolitik.
-1
+<sup>2</sup> Der Staatsrat vergibt alljährlich einen Kulturpreis an verdiente Persönlichkeiten und Gruppen des Walliser Kulturlebens als Auszeichnung für ihr künstlerisches Gesamtwerk. Damit werden Personen geehrt, die sich auf kulturellem Gebiet hervorgetan haben.
 
-Bei der Festsetzung der Art und Höhe seiner Beteiligung richtet sich der
-Staat nach:
-2
+<sup>3</sup> Mit dem Ziel, die Berufe im Dienste der Kulturentwicklung anzuerkennen und zu fördern, kann der Staatsrat einer besonders innovativen Person oder Gruppe in den Bereichen der Kulturvermittlung oder des Kulturschaffens einen Spezialpreis verleihen.
 
-a)
-b)
+###### Art. 17 Zuständigkeit
 
-c)
-d)
-e)
+<sup>1</sup> Der Staatsrat bestimmt die unter Artikel 13 erwähnten Preisträger auf Vorschlag des Kulturrates. Er kann auf Antrag desselben auf die Vergabe der Preise verzichten.
 
-6
+<sup>2</sup> Die Preise werden an einen oder mehrere Preisträger vergeben, die im Kanton heimatberechtigt oder wohnsässig sind oder regelmässige, dauerhafte und bedeutende Verbindungen zu ihm pflegen.
 
-den Bedürfnissen und Erwartungen der Ausbildung innerhalb und ausserhalb des Kantons;
-der Komplementarität der entsprechenden Ausbildung bezüglich des
-bestehenden Ausbildungsangebotes und in ihrer Übereinstimmung
-zum allgemeinen Schulsystem;
-dem Gesamtinteresse des Kantons in kultureller, erzieherischer und
-sozio-ökonomischer Hinsicht;
-der Art, der Modalitäten und des Niveaus des erteilten Unterrichts;
-der Beteiligung der Wohngemeinden der Schüler;
+###### Art. 18 Beträge
 
-440.100
-f)
+<sup>1</sup> Die Preise beinhalten:
 
-der Beteiligung der Begünstigten der Ausbildung oder ihrer Eltern oder
-gesetzlichen Vertreter.
+- a) die Übergabe eines Diploms;
+- b) einen vom Kulturrat vorgeschlagenen und vom Departement festgesetzten Betrag;
+- c) eine Publikation über den Preisträger.
 
-Die Beteiligung des Staates wird in einer zeitlich befristeten Vereinbarung
-zwischen den beteiligten Institutionen und dem Departement festgehalten.
-3
+<sup>2</sup> Die für die Preise sowie für die Organisation der Übergabe benötigten Mittel werden dem im Voranschlag des Staates vorgesehenen Budgetposten Kulturelle Aktivitäten belastet.
 
-2.3 Förderpreis und Kulturpreis des Staates Wallis
-Art. 13
+<sup>3</sup> Die Preise werden anlässlich einer eigens dafür vom Departement organisierten Übergabefeier ausgehändigt. Der Departementschef steht den Feierlichkeiten vor.
 
-Ziel
+## 2.4 Kultur- und Wirtschaftspreis Wallis
 
-Der Staatsrat vergibt jedes Jahr einen oder mehrere Förderpreise an Personen oder Gruppen im Bereich des Kulturschaffens, der Interpretation oder
-der Forschung, mit dem Ziel, dadurch junge Talente zu fördern.
-1
+###### Art. 19 Ziel
 
-Der Staatsrat vergibt alljährlich einen Kulturpreis an verdiente Persönlichkeiten und Gruppen des Walliser Kulturlebens als Auszeichnung für ihr
-künstlerisches Gesamtwerk. Damit werden Personen geehrt, die sich auf
-kulturellem Gebiet hervorgetan haben.
-2
+<sup>1</sup> Um eine Institution, ein Unternehmen oder eine Veranstaltung zu ehren und zu fördern, die sich für die gemeinsame Entwicklung von Kultur und Wirtschaft einsetzt, verleiht der Staatsrat jedes Jahr den Kultur- und Wirtschaftspreis Wallis.
 
-Mit dem Ziel, die Berufe im Dienste der Kulturentwicklung anzuerkennen
-und zu fördern, kann der Staatsrat einer besonders innovativen Person oder
-Gruppe in den Bereichen der Kulturvermittlung oder des Kulturschaffens
-einen Spezialpreis verleihen.
-3
+###### Art. 20 Zuständigkeit
 
-Art. 14
+<sup>1</sup> Der Staatsrat bestimmt den Preisträger gemäss Artikel 19 auf Vorschlag des Steuerungsausschusses Kultur und Wirtschaft. Auf Antrag dieses Ausschusses kann er auf die Verleihung verzichten.
 
-Zuständigkeit
+<sup>2</sup> Der Preis wird an einen Preisträger vergeben, der im Kanton heimatberechtigt oder wohnsässig ist oder regelmässige, dauerhafte und bedeutende Verbindungen zu ihm pflegt.
 
-Der Staatsrat bestimmt die unter Artikel 13 erwähnten Preisträger auf Vorschlag des Kulturrates. Er kann auf Antrag desselben auf die Vergabe der
-Preise verzichten.
-1
+###### Art. 21 Beträge
 
-Die Preise werden an einen oder mehrere Preisträger vergeben, die im
-Wallis heimatberechtigt oder wohnsässig sind oder in enger Beziehung zum
-Wallis stehen.
-2
+<sup>1</sup> Der Preis umfasst:
 
-Art. 15
-1
+- a) die Übergabe eines Diploms,
+- b) einen von den für Kultur und Wirtschaft zuständigen Departementen auf Vorschlag des Steuerungsausschusses Kultur und Wirtschaft festgesetzten Betrag.
 
-Beträge
+<sup>2</sup> Der für die Verleihung des Preises und dessen Organisation erforderliche Betrag wird aus den Budgetkrediten der für Kultur und Wirtschaft zuständigen Dienststellen entnommen.
 
-Die Preise beinhalten:
+<sup>3</sup> Die Preisverleihung findet im Rahmen einer vom Preisträger organisierten Veranstaltung statt, an der abwechselnd die Chefs der für Kultur respektive Wirtschaft zuständigen Departemente teilnehmen.
 
-a)
-b)
-c)
+# 3 Kulturelle Institutionen des Staates
 
-die Übergabe eines Diploms;
-einen vom Kulturrat vorgeschlagenen und vom Departement festgesetzten Betrag;
-eine Publikation über den Preisträger.
+## 3.1 Allgemeine Bestimmungen
 
-7
+###### Art. 22 Fonds (Art. 28 KFG)
 
-440.100
-Die für die Preise sowie für die Organisation der Übergabe benötigten Mittel werden dem im Voranschlag des Staates vorgesehenen Budgetposten
-"Kulturelle Aktivitäten" belastet.
-2
+<sup>1</sup> Die kulturellen Institutionen des Staates, d.h. das Staatsarchiv, die Mediathek Wallis (Kantonsbibliothek), die Kantonsmuseen und die Kantonsarchäologie verfügen je über einen Fonds, der ihnen ausserordentliche Anschaffungen, Konservierungs- oder Restaurierungsmassnahmen, Veröffentlichungen, Forschungen sowie die Durchführung kultureller Anlässe von grosser Wichtigkeit erleichtern soll und die im Jahresbudget nicht vorgesehen waren. Diese Fonds haben ebenfalls als Ziel, die Finanzierung von jährlichen oder Mehrjahres-Projekten zu verwalten, die teilweise durch Dritte finanziert werden.
 
-Die Preise werden anlässlich einer eigens dafür vom Departement organisierten Übergabefeier ausgehändigt. Der Departementschef steht den Feierlichkeiten vor.
-3
+<sup>2</sup> Sofern keine besonderen Bestimmungen vorliegen, werden diese Fonds gespiesen durch:
 
-3 Kulturelle Institutionen
-3.1 Allgemeine Bestimmungen
-Art. 16
+- a) Vermächtnisse, Schenkungen und Zuwendungen;
+- b) die im Voranschlag des Departements diesbezüglich vorgesehenen Beträge;
+- c) die Einkünfte, die ihnen durch den Staatsrat zugeteilt werden;
+- d) den Ertrag des Vermögens der einzelnen Fonds;
+- e) alle weiteren Mittel, die ihnen zugewiesen werden können.
 
-Fonds (Art. 28 KFG)
+<sup>3</sup> Der Fonds wird durch die nutzniessende Institution verwaltet. Sie entscheidet über die Verwendung der Mittel in Übereinstimmung mit dem FHG sowie der für den jeweiligen Fonds geltenden spezifischen Reglemente.
 
-Die kulturellen Institutionen des Staates, das heisst das Staatsarchiv, die
-Mediathek Wallis und die Kantonsmuseen verfügen je über einen Fonds, der
-ihnen ausserordentliche Anschaffungen, Konservierungs- oder Restaurierungsmassnahmen, Veröffentlichungen, Forschungen sowie die Durchführung kultureller Anlässe von grosser Wichtigkeit erleichtern soll und die im
-Jahresbudget nicht vorgesehen waren. Diese Fonds haben ebenfalls als
-Ziel, die Finanzierung von jährlichen oder Mehrjahres-Projekten zu verwalten, die teilweise durch Dritte finanziert werden.
-1
+###### Art. 23 Partnerschaft
 
-2
+<sup>1</sup> Kantonale Dienststellen und Anstalten, die sich von einem Element des beweglichen oder dokumentarischen Kulturerbes entledigen wollen, das von kultureller oder historischer Bedeutung sein könnte, benachrichtigen:
 
-Die Fonds werden gespeist durch:
+- a) das Staatsarchiv, wenn es sich um Archivbestände handelt;
+- b) die Mediathek Wallis (Kantonsbibliothek), wenn es sich um Drucksachen oder audiovisuelle Dokumente handelt;
+- c) die Kantonsmuseen, wenn es sich um Gegenstände handelt.
 
-a)
-b)
-c)
-d)
-e)
+<sup>2</sup> Die mit der Konservierung und Restaurierung oder dem Eingriff in private unbewegliche Kulturgüter betrauten kantonalen Dienststellen, aber auch die Gemeinden und andere öffentlich-rechtliche Körperschaften handeln ebenso, wenn es sich um Elemente oder Teile von Elementen des beweglichen und des dokumentarischen Kulturerbes handelt, die zur Vernichtung bestimmt sind, damit sich die entsprechende kulturelle Institution über einen eventuellen Erwerb dieser Elemente äussern kann.
 
-Vermächtnisse, Schenkungen und Zuwendungen;
-die im Voranschlag des Departements diesbezüglich vorgesehenen
-Beträge;
-die Einkünfte, die ihnen durch den Staatsrat zugeteilt werden;
-den Ertrag des Vermögens der einzelnen Fonds;
-alle weiteren Mittel, die ihnen zugewiesen werden können.
+<sup>3</sup> Die kulturellen Institutionen des Staates arbeiten mit den kantonalen Dienststellen, den Gemeinden und Privatpersonen zusammen. Sie bemühen sich, ihren Tätigkeitsbereich zu fördern und arbeiten auch mit nationalen Organisationen ihres Sektors zusammen.
 
-Der Fonds wird durch die nutzniessende Institution verwaltet. Sie entscheidet über die Verwendung der Mittel in Übereinstimmung mit dem Gesetz
-über die Geschäftsführung und den Finanzhaushalt des Kantons und deren
-Kontrolle.
-3
+<sup>4</sup> Sie bemühen sich um eine enge Zusammenarbeit hinsichtlich ihrer Sammelaufträge.
 
-8
+<sup>5</sup> Sie können wissenschaftlichen, kulturellen und/oder sich mit Kulturgut befassenden Vereinigungen Gastrecht gewähren, sofern diese ähnlichen Ziele verfolgen.
 
-440.100
-Art. 17
+###### Art. 24 Abgabe von Veröffentlichungen
 
-Partnerschaft
+<sup>1</sup> Ein oder mehrere Belegexemplare von Arbeiten und Veröffentlichungen, die vollständig oder teilweise auf Sammlungen oder Fonds einer kulturellen Institution des Staates beruhen, müssen der betreffenden Institution sowie der Mediathek Wallis (Kantonsbibliothek) kostenlos abgegeben werden.
 
-Kantonale Dienststellen und Anstalten, die sich von Gegenständen oder
-Dokumenten entledigen wollen, die von kultureller oder historischer Bedeutung sein könnten, benachrichtigen:
-1
+## 3.2 Das Staatsarchiv (Art. 29 bis 31 KFG)
 
-a)
-b)
-c)
+###### Art. 25 Organisation, Entwicklung, Bearbeitung und Erhaltung von Archivbeständen
 
-das Staatsarchiv, wenn es sich um Archivbestände handelt;
-die Mediathek Wallis, wenn es sich um Drucksachen oder audiovisuelle Dokumente handelt;
-die Kantonsmuseen, wenn es sich um Gegenstände handelt.
+<sup>1</sup> Das Staatsarchiv hütet:
 
-Die mit der Konservierung und Restaurierung oder dem Eingriff in private
-unbewegliche Kulturgüter betrauten kantonalen Dienststellen, aber auch die
-Gemeinden und andere öffentlich-rechtliche Körperschaften handeln ebenso, wenn es sich um Gegenstände, Mobiliarteile und Dokumente handelt,
-die zur Vernichtung bestimmt sind, damit sich die entsprechende kulturelle
-Institution über einen eventuellen Erwerb dieser Gegenstände oder Dokumente äussern kann.
-2
+- a) die Archivbestände des Mittelalters und der Frühen Neuzeit sowie die historischen Archive der Republik der sieben Zenden und aus den Epochen der Helvetischen Republik, der Mediation, des Département du Simplon und der Übergangszeit;
+- b) die Archivbestände des Staates von 1815 an;
+- c) Archivbestände und Dokumente von Personen öffentlichen und privaten Rechts, die von kantonalem oder regionalem Interesse sind.
 
-Die kantonalen kulturellen Institutionen arbeiten mit den kantonalen Dienststellen, den Gemeinden und Privatpersonen zusammen. Sie bemühen sich,
-ihren Tätigkeitsbereich zu fördern und arbeiten auch mit nationalen Organisationen ihres Sektors zusammen.
-3
+<sup>2</sup> Unter Einhaltung des in Artikel 30 KFG definierten Sammelauftrags ist der Direktor des Staatsarchivs für die Erfassung der dem Publikum zugänglichen Archivbestände verantwortlich. Er führt diese Aufgabe gemäss den geltenden beruflichen Praktiken und Normen sowie dem Berufskodex aus.
 
-Die kulturellen Institutionen bemühen sich um eine enge Zusammenarbeit
-hinsichtlich ihrer Sammelaufträge.
-4
+<sup>3</sup> Die Bestände des Staatsarchivs werden gemäss den geltenden beruflichen Praktiken und Normen erhalten und bearbeitet.
 
-Die kantonalen kulturellen Institutionen können wissenschaftlichen, kulturellen und/oder mit Kulturgut sich befassenden Vereinigungen Gastrecht
-gewähren, sofern diese ähnliche Ziele verfolgen.
-5
+<sup>4</sup> Die Erfassung, Bearbeitung und Einsichtnahme in Archivbestände, die von Gemeindebehörden sowie natürlichen oder juristischen Personen vermacht, geschenkt oder hinterlegt wurden, unterliegen den Bestimmungen eines zwischen dem Vermächtnisgeber, Schenker oder Hinterleger und dem Staatsarchiv geschlossenen Vertrags.
 
-Art. 18
+###### Art. 26 Einsichtnahme
 
-Abgabe von Veröffentlichungen
+<sup>1</sup> Das Archivgut steht der Öffentlichkeit unentgeltlich zur Einsichtnahme zur Verfügung. Sie erfolgt gemäss Benutzungsbestimmungen und Weisungen des Departements.
 
-Ein oder mehrere Belegexemplare von Arbeiten und Veröffentlichungen,
-die vollständig oder teilweise auf Sammlungen oder Fonds einer kantonalen
-Institution beruhen, müssen der betreffenden Institution sowie der Mediathek
-Wallis kostenlos abgegeben werden.
-1
+<sup>2</sup> Entsprechend einem durch das Departement bestimmten Tarif kann das Staatsarchiv für besondere Dienstleistungen wie Familienforschung, Transkriptionen, Übersetzungen und besonders arbeitsintensive wissenschaftliche Forschungen Gebühren erheben.
 
-9
+<sup>3</sup> Das Staatsarchiv kann für die Benutzung von Originaldokumenten besondere Auflagen erlassen, wenn der Schutz der Archivalien oder dienstinterne organisatorische Gründe dies erfordern.
 
-440.100
-3.2 Das Staatsarchiv (Art. 29 bis 31 KFG)
-Art. 19
-1
+###### Art. 27 Deposita
 
-Organisation
+<sup>1</sup> Die Bearbeitung und die Einsichtnahme in Legate, Schenkungen und Deposita von natürlichen oder juristischen Personen richten sich nach den Bestimmungen der Übernahmeverträge.
 
-Das Staatsarchiv hütet:
+<sup>2</sup> Fehlen solche Bestimmungen, so gelten diejenigen für das Archivgut des Staates.
 
-a)
+###### Art. 28 Vallesia
 
-b)
-c)
+<sup>1</sup> Das Staatsarchiv ist für die Herausgabe des Jahresbuches "Vallesia" verantwortlich. Es dient dazu, Dokumente und Schätze, die in öffentlichen und privaten Sammlungen des Kantons aufbewahrt werden, zur Geltung zu bringen und Grundlagen für die Erarbeitung der Walliser Geschichte zu vereinigen.
 
-die historischen Archivbestände der Republik der sieben Zenden, der
-Epoche der helvetischen Republik, der Mediation, des Département du
-Simplon und der Übergangszeit;
-die Archivbestände des Staates von 1815 an;
-Archivbestände und Dokumente von Personen öffentlichen und privaten Rechts, die von kantonalem oder regionalem Interesse sind.
+## 3.3 Die Mediathek Wallis (Kantonsbibliothek) (Art. 32 bis 34 KFG)
 
-Art. 20
+###### Art. 29 Organisation
 
-Einsichtnahme
+<sup>1</sup> Die öffentliche Bezeichnung der Kantonsbibliothek ist Mediathek Wallis. Sie hat ihren Sitz in Sitten und verfügt über dezentrale Standorte in Brig, Martinach und Saint-Maurice.
 
-Das Archivgut steht der Öffentlichkeit unentgeltlich zur Einsichtnahme zur
-Verfügung. Sie erfolgt gemäss Benutzungsbestimmungen und Weisungen
-des Departements.
-1
+<sup>2</sup> Die mediathekeigenen oder bei ihr hinterlegten Sammlungen im Sinne von Artikel 33 Buchstabe a KFG werden, wenn es sich um audiovisuelle Dokumente handelt, in der Mediathek von Martinach aufbewahrt, erschlossen und ausgewertet; die handschriftlichen und gedruckten Dokumente werden am Hauptsitz in Sitten aufbewahrt.
 
-Entsprechend einem durch das Departement bestimmten Tarif kann das
-Staatsarchiv kann für besondere Dienstleistungen wie Familienforschung,
-Transkriptionen, Übersetzungen und besonders arbeitsintensive wissenschaftliche Forschungen Gebühren erheben.
-2
+<sup>3</sup> Am Sitz in Sitten und in den dezentralen Standorten in Brig und St-Maurice bietet die Mediathek Wallis die Dienstleistungen einer Bibliothek und Mediathek für Information und Allgemeinbildung. Es handelt sich namentlich um die in Artikel 33 Buchstabe b KFG vorgesehenen Dienstleistungen.
 
-Das Staatsarchiv kann für die Benutzung von Originaldokumenten besondere Auflagen erlassen, wenn der Schutz der Archivalien oder dienstinterne
-organisatorische Gründe dies erfordern.
-3
+<sup>4</sup> Die Standorte in Brig und Saint-Maurice stellen die Koordination und die Unterstützung an die Lese- und Schulbibliotheken sicher, erstere im deutschsprachigen, letztere im französischsprachigen Kantonsteil.
 
-Art. 21
+<sup>5</sup> Der Sitz in Sitten stellt die Koordination und die Pflege des Netzwerks der wissenschaftlichen Bibliotheken im Bereich der tertiären Bildung sicher.
 
-Deposita
+<sup>6</sup> Das Departement kann mit den Standortgemeinden sowie den Institutionen eine Vereinbarung treffen, um die Modalitäten der Zusammenarbeit hinsichtlich Sonderleistungen der Mediathek festzulegen.
 
-Die Bearbeitung und die Einsichtnahme in Legate und Deposita von natürlichen oder juristischen Personen richten sich nach den Bestimmungen der
-Übernahmeverträge.
-1
+###### Art. 30 Weiterentwicklung der Sammlungen
 
-Fehlen solche Bestimmungen, so gelten diejenigen für das Archivgut des
-Staates.
-2
+<sup>1</sup> Gemäss Sammelauftrag laut Artikel 33 KFG ist der Direktor der Mediathek Wallis für die Auswahl und die Anschaffung der Dokumente und Informationsquellen verantwortlich, die der Öffentlichkeit zur Verfügung gestellt werden. Er erfüllt diese Aufgabe gemäss den geltenden beruflichen Praktiken und Normen sowie dem Berufskodex.
 
-Art. 22
+###### Art. 31 Dienstleistungen
 
-Vallesia
+<sup>1</sup> Die Mediathek Wallis erbringt ihre Dienstleistungen gemäss den vom Departement genehmigten Benutzungsvorschriften.
 
-Das Staatsarchiv ist für die Herausgabe des Jahresbuches "Vallesia" verantwortlich. Es dient dazu, Dokumente und Schätze, die in öffentlichen und
-privaten Sammlungen des Kantons aufbewahrt werden, zur Geltung zu bringen und Grundlagen für die Erarbeitung der Walliser Geschichte zu vereinigen.
-1
+<sup>2</sup> Benutzung und Ausleihe der Dokumente der Mediathek Wallis sind unentgeltlich, vorbehalten die Sonderfälle, die in den folgenden Ziffern aufgeführt werden.
 
-10
+<sup>3</sup> Die Mediathek Wallis kann zur Sicherung gewisser Dokumente deren Ausleihe einschränken oder verbieten, oder besondere Bedingungen für den Zugriff zu gewissen Informationstypen erlassen.
 
-440.100
-3.3 Die Mediathek Wallis (Kantonsbibliothek) (Art. 32 bis 34 KFG)
-Art. 23
+<sup>4</sup> Die Mediathek Wallis kann für die Zurverfügungstellung von Dokumenten, die nicht in ihrem Besitz sind oder von ihr eine besondere Dienstleistung erfordert, wie etwa Zurverfügungstellung von Apparaturen und Personal, oder für Auskünfte, die eine längere Nachforschung voraussetzen, Gebühren erheben. Diese richten sich nach einer vom Departement genehmigten Gebührenordnung.
 
-Organisation
+###### Art. 32 Bearbeitung und Aufbewahrung der Sammlungen
 
-Die öffentliche Bezeichnung der Kantonsbibliothek ist Mediathek Wallis.
-Sie hat ihren Sitz in Sitten und verfügt über dezentralisierte Amtsstellen in
-Brig, Martigny und St-Maurice.
-1
+<sup>1</sup> Die Sammlungen der Mediathek Wallis werden gemäss den geltenden beruflichen Praktiken und Normen bearbeitet und aufbewahrt.
 
-Die mediathekeigenen oder bei ihr hinterlegten Walliser Sammlungen im
-Sinne von Artikel 33 Buchstabe a des KFG werden, wenn es sich um audiovisuelle Dokumente handelt, in der Mediathek von Martigny aufbewahrt,
-erschlossen und ausgewertet; die übrigen Dokumente werden am Hauptsitz
-in Sitten aufbewahrt.
-2
+<sup>2</sup> Die Bearbeitung und die Einsichtnahme in Legate, Schenkungen oder Deposita von natürlichen oder juristischen Personen richten sich nach den Vereinbarungen zwischen dem Vermächtnisgeber, Schenker oder Hinterleger und der Mediathek Wallis.
 
-Am Sitz in Sitten und in den dezentralisierten Amtsstellen in Brig und StMaurice bietet die Mediathek Wallis die Dienstleistungen einer Bibliothek
-und Mediathek für Information und Allgemeinbildung. Es handelt sich namentlich um die Artikel 33 Buchstabe b des KFG vorgesehenen Dienstleistungen.
-3
+<sup>3</sup> Fehlen solche Bestimmungen, so gelten diejenigen für die Mediathek Wallis.
 
-Die Amtsstellen in Brig und St-Maurice stellen die Koordination und die Unterstützung an die Lese- und Schulbibliotheken sicher, erstere im deutschsprachigen, letztere im französischsprachigen Kantonsteil.
-4
+###### Art. 33 Koordination der Bibliotheken, Dokumentationszentren und Ludotheken
 
-Das Departement kann mit den Standortgemeinden sowie den Institutionen
-eine Vereinbarung treffen, um die Modalitäten der Zusammenarbeit hinsichtlich Sonderleistungen der Mediathek festzulegen.
-5
+<sup>1</sup> Das Departement beschliesst:
 
-Art. 24
+- a) die Organisations- und Verwaltungsgrundsätze für die Bibliotheken, Dokumentationszentren, Ludotheken und Ikonographiebestände, die Eigentum des Kantons sind oder von ihm subventioniert werden;
+- b) den Leitplan für die Bibliotheken, Dokumentationszentren und Ikonographiebestände, die Eigentum des Kantons sind oder von ihm subventioniert werden;
+- c) c) den Anwendungsbereich für die Koordination und Betreuung des Netzwerks wissenschaftlicher Bibliotheken.
 
-Weiterentwicklung der Sammlungen
+<sup>2</sup> Die Mediathek Wallis sorgt für die Einhaltung der Departementsbeschlüsse und die Durchführung des Leitplanes.
 
-Gemäss Sammelauftrag laut Artikel 33 des KFG ist der Direktor der Mediathek Wallis für die Auswahl und die Anschaffung der Dokumente und Informationsquellen verantwortlich, die der Öffentlichkeit zur Verfügung gestellt werden. Er erfüllt diese Aufgabe gemäss geltender Praxis und beruflichen Grundsätzen.
-1
+## 3.4 Kantonsmuseen (Art. 35 bis 36 KFG)
 
-Art. 25
+###### Art. 34 Benennung
 
-Dienstleistungen
+<sup>1</sup> Die Walliser Kantonsmuseen sind:
 
-Die Mediathek Wallis erbringt ihre Dienstleistungen gemäss den vom Departement genehmigten Benutzungsvorschriften.
-1
+- a) das Geschichtsmuseum Wallis, Sitten, und seine Zweigstelle, das gallorömische Museum von Octodurus in Martigny;
+- b) das Kunstmuseum Wallis in Sitten;
+- c) das Naturmuseum Wallis in Sitten.
 
-Benutzung und Ausleihe der Dokumente der Mediathek Wallis sind unentgeltlich, vorbehalten die Sonderfälle, die in den folgenden Ziffern aufgeführt
-werden.
-2
+###### Art. 35 Organisation
 
-11
+<sup>1</sup> Die drei kantonalen Museen sind unter einer gemeinsamen Verwaltung zusammengeschlossen und stehen unter der Leitung eines Direktors. Sie verfügen über eine gemeinsame administrative, technische und dokumentarische Infrastruktur.
 
-440.100
-Die Mediathek Wallis kann zur Sicherung gewisser Dokumente deren Ausleihe einschränken oder verbieten, oder besondere Bedingungen für den Zugriff zu gewissen Informationstypen erlassen.
-3
+<sup>2</sup> Im Einklang mit dem in Artikel 36 KFG festgelegten Sammelauftrag ist der Direktor der Kantonsmuseen für die Sammlung der der Öffentlichkeit präsentierten beweglichen Kulturgüter verantwortlich. Er erfüllt diese Aufgabe unter Einhaltung der geltenden beruflichen Praktiken und Normen sowie des Berufskodex. Er bestimmt zudem die Leitlinien, die Programme und Ziele sowie das Budget, koordiniert die Aktivitäten und ist für die Personalführung verantwortlich. Er vertritt die Institution.
 
-Die Mediathek Wallis kann für die Zurverfügungstellung von Dokumenten,
-die nicht in ihrem Besitz sind oder von ihr eine besondere Dienstleistung erfordert, wie etwa Zurverfügungstellung von Apparaturen und Personal, oder
-für Auskünfte, die eine längere Nachforschung voraussetzen, Gebühren erheben. Diese richten sich nach einer vom Departement genehmigten Gebührenordnung.
-4
+<sup>3</sup> Jedes Museum verfügt je nach Bedeutung über einen oder mehrere Konservatoren. Der verantwortliche Konservator ist dem Direktor gegenüber für den Konservierungszustand der Sammlungen und die wissenschaftliche Auswertung verantwortlich. Er beteiligt sich an der Ausarbeitung der Führungsinstrumente, verwaltet das Budget, das Personal und die dem Museum zugeteilte Ausstattung. Er vertritt das Museum.
 
-Art. 26
+###### Art. 36 Verwaltung der Sammlungen
 
-Bearbeitung und Aufbewahrung der Sammlungen
+<sup>1</sup> Die Sammlungen der Kantonsmuseen werden gemäss beruflicher Praxis und Grundsätzen der Museumsgemeinschaft weiterentwickelt, inventarisiert, aufbewahrt, studiert und zur Geltung gebracht. Deposita und Leihgaben werden mit der gleichen Sorgfalt behandelt, wie die staatseigenen Sammlungen. Sie unterliegen spezifischen Verträgen.
 
-Die Sammlungen der Mediathek Wallis werden gemäss allgemein geltenden Grundsätzen und Gebräuchen der Berufsgattung bearbeitet und aufbewahrt.
-1
+<sup>2</sup> Die Erfassung, Inventarisierung, Erhaltung, Erforschung und Präsentation von beweglichen Objekten, die von Gemeindebehörden sowie natürlichen oder juristischen Personen vermacht, geschenkt oder hinterlegt wurden, unterliegen den Bestimmungen eines Vertrags zwischen dem Vermächtnisgeber, dem Schenker oder dem Hinterleger und den Kantonsmuseen.
 
-Die Bearbeitung und die Einsichtnahme in Legate oder Deposita von natürlichen oder juristischen Personen richten sich nach den Vereinbarungen zwischen den Deponenten und der Mediathek Wallis.
-2
+<sup>3</sup> Die staatseigenen Sammlungen der Kantonsmuseen sind in der Regel unveräusserlich. Sind gewisse Objekte im Doppel vorhanden, können sie als Tauschobjekte im Handel mit anderen vergleichbaren Institutionen dienen.
 
-Fehlen solche Bestimmungen, so gelten diejenigen für die Mediathek Wallis.
-3
+<sup>4</sup> Die Kantonsmuseen können keine Deposita oder Schenkungen annehmen, an die andere als die üblichen Bedingungen geknüpft wären (Aufbewahrung und Sicherheit, wissenschaftliche Auswertung).
 
-Art. 27
-1
+<sup>5</sup> Auf begründete Anfrage hin und zu wissenschaftlichen Zwecken kann die Direktion der Kantonsmuseen die Einsichtnahme in eingelagerte Sammlungen, in Inventare und Spezialfonds sowie in die wissenschaftliche und administrative Dokumentation gewähren.
 
-Koordination der Bibliotheken und Dokumentationszentren
+<sup>6</sup> Die Sammlungen werden grundsätzlich am Sitz der Museen und zu den offiziellen Öffnungszeiten der Öffentlichkeit vorgestellt oder zugänglich gemacht. Über Ausleihen an Institutionen mit vergleichbaren Zielen wird von Fall zu Fall entschieden. Ausleihen unterliegen ad hoc-Verträgen. Sie erfolgen nach Prüfung der Aufbewahrungsbedingungen in den fraglichen Ausstellungsräumen. Ein Rechtsanspruch auf Ausleihen besteht für keine Institution.
 
-Das Departement beschliesst:
+<sup>7</sup> Die staatseigenen oder dem Staat anvertrauten Sammlungen gemäss Artikel 36 Buchstabe c KFG, die den Kantonsmuseen anvertraut sind, werden gesondert inventarisiert und verwaltet.
 
-a)
+###### Art. 37 Befestigte Burg Valeria und Schloss Tourbillon
 
-b)
+<sup>1</sup> Die befestigte Burg Valeria und das Schloss Tourbillon sind gemäss Übereinkommen mit den Besitzern der Aufsicht der Kantonsmuseen, gegebenenfalls einer Stiftung, anvertraut.
 
-die Organisations- und Verwaltungsgrundsätze für die Bibliotheken,
-Dokumentationszentren und Ikonographiebestände, die Eigentum des
-Kantons sind oder von ihm subventioniert werden;
-den Leitplan für die Bibliotheken, Dokumentationszentren und Ikonographiebestände, die Eigentum des Kantons sind oder von ihm subventioniert werden.
+###### Art. 38 Weisungen betreffend Sonderleistungen
 
-Die Mediathek Wallis sorgt für die Einhaltung der Departementsbeschlüsse
-und die Durchführung des Leitplanes.
-2
+<sup>1</sup> Das Departement erlässt Weisungen betreffend:
 
-12
+- a) die Benutzung von Museumsräumlichkeiten durch Drittpersonen;
+- b) die Erhebung von Gebühren für Dienstleistungen, die einen Sondereinsatz der Institutionen erfordern wie etwa Materialausleihe, Beratung, Nachforschungen, wissenschaftliche Expertisen, Teilnahme an Prüfungsausschüssen;
+- c) die Benutzung von Reproduktionen von Objekten aus Museumsammlungen zu Werbezwecken; diese Benutzung bleibt kulturellen Vereinigungen mit öffentlichem Charakter vorbehalten.
 
-440.100
-3.4 Kantonsmuseen (Art. 35 bis 36 KFG)
-Art. 28
-1
+## 3.5 Kantonsarchäologie (Art. 36.1 und 36.2 KFG)
 
-Benennung
+###### Art. 39 Organisation
 
-Die Walliser Kantonsmuseen sind:
+<sup>1</sup> Die Kantonsarchäologie erfüllt ihre Aufgaben über zwei Einheiten:
 
-a)
-b)
-c)
+- a) Ein Kompetenzzentrum für alpine Archäologie, welches für die Erfassung, Untersuchung, Erhaltung und Aufwertung des Materials und der Dokumentation aus Ausgrabungen bis zu deren Überführung in öffentliche Sammlungen zuständig ist;
+- b) Eine Stiftung, welche für die Untersuchung, Erhaltung und Aufwertung der römischen Stätte von Martinach zuständig ist.
 
-das Geschichtsmuseum Wallis, Sitten, und seine Zweigstelle, das gallorömische Museum von Octodurus in Martigny;
-das Kunstmuseum Wallis in Sitten;
-das Naturmuseum Wallis in Sitten.
+###### Art. 40 Sammlung des Fundmaterials und der Dokumentation aus den Ausgrabungen
 
-Art. 29
+<sup>1</sup> Im Einklang mit dem in Artikel 36.2 KFG festgelegten Sammelauftrag ist der Direktor der Kantonsarchäologie für die Sammlung, Untersuchung, Erhaltung und Aufwertung des Materials und der Dokumentation aus den Ausgrabungen bis zu deren Übergabe an öffentliche Sammlungen verantwortlich. Er erfüllt diese Aufgabe unter Einhaltung der geltenden beruflichen Praktiken und Normen.
 
-Organisation
+<sup>2</sup> Die Übergabe des nach der Untersuchung gewonnenen Ausgrabungsmaterials an die Kantonsmuseen wird durch eine Vereinbarung zwischen der Kantonsarchäologie und den Kantonsmuseen geregelt.
 
-Die drei kantonalen Museen sind unter einer gemeinsamen Verwaltung zusammengeschlossen und stehen unter der Leitung eines Direktors. Sie verfügen über eine gemeinsame administrative, technische und dokumentarische Infrastruktur.
-1
+<sup>3</sup> Die Übergabe der Ausgrabungsdokumentation an das Staatsarchiv des Wallis nach Abschluss der Untersuchungen wird durch eine Vereinbarung zwischen der Kantonsarchäologie und dem Staatsarchiv geregelt.
 
-Der Direktor ist für die allgemeine Führung der Institution, namentlich hinsichtlich Deontologie, Verwaltung und Wissenschaftlichkeit, verantwortlich.
-Er bestimmt die Leitlinien, die Programme und Ziele sowie das Budget, koordiniert die Aktivitäten und ist für die Personalführung verantwortlich. Er vertritt die Institution.
-2
+CSW RO/AGS 2026-100
 
-Jedes Museum verfügt je nach Bedeutung über einen oder mehrere Konservatoren. Der verantwortliche Konservator ist dem Direktor gegenüber für
-den Konservierungszustand der Sammlungen und die wissenschaftliche
-Auswertung verantwortlich. Er beteiligt sich an der Ausarbeitung der Führungsinstrumente, verwaltet das Budget, das Personal und die dem Museum
-zugeteilte Ausstattung. Er vertritt das Museum.
-3
+# Änderungstabelle - Nach Beschluss
 
-4
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 22.07.2026 | 01.09.2026 | Erlass | Erstfassung | RO/AGS 2026-100 |
 
-Jedes Museum steht unter einer vom Departement genehmigten Charta.
+# Änderungstabelle - Nach Artikel
 
-Mit dem Ziel, die Zusammenarbeit und die Komplementarität der Museen,
-welche Dritten gehören und Kollektionen von kantonalem Interesse besitzen,
-zu verstärken, organisieren und verwalten die Kantonsmuseen das MuseumsNetz.Wallis, entsprechend der vom Departement verabschiedeten Charta.
-5
-
-13
-
-440.100
-Art. 30
-
-Verwaltung der Sammlungen
-
-Die Sammlungen der Kantonsmuseen werden gemäss beruflicher Praxis
-und Grundsätzen der Museumsgemeinschaft weiterentwickelt, inventarisiert,
-aufbewahrt, studiert und zur Geltung gebracht. Deposita und Leihgaben werden mit der gleichen Sorgfalt behandelt, wie die staatseigenen Sammlungen. Sie unterliegen spezifischen Verträgen.
-1
-
-Die staatseigenen Sammlungen der Kantonsmuseen sind in der Regel unveräusserlich. Sind gewisse Objekte im Doppel vorhanden, können sie als
-Tauschobjekte im Handel mit anderen vergleichbaren Institutionen dienen.
-2
-
-Die Kantonsmuseen können keine Deposita oder Schenkungen annehmen, an die andere als die üblichen Bedingungen geknüpft wären (Aufbewahrung, Sicherheit, wissenschaftliche Auswertung).
-3
-
-Auf begründete Anfrage hin und zu wissenschaftlichen Zwecken kann die
-Direktion der Kantonsmuseen die Einsichtnahme in eingelagerte Sammlungen, in Inventare und Spezialfonds sowie in die wissenschaftliche und
-administrative Dokumentation gewähren.
-4
-
-Die Sammlungen werden grundsätzlich am Sitz der Museen und zu den offiziellen Öffnungszeiten der Öffentlichkeit vorgestellt oder zugänglich gemacht. Über Ausleihen an Institutionen mit vergleichbaren Zielen wird von
-Fall zu Fall entschieden. Ausleihen unterliegen ad hoc-Verträgen. Sie erfolgen nach Prüfung der Aufbewahrungsbedingungen in den fraglichen Ausstellungsräumen. Keine Institution kann ein Recht auf Ausleihe geltend machen.
-5
-
-Die staatseigenen oder dem Staat anvertrauten Sammlungen gemäss Artikel 36 Buchstabe c der KFG, die den Kantonsmuseen anvertraut sind, werden gesondert inventarisiert und verwaltet.
-6
-
-Art. 31
-
-Valeria und Tourbillon
-
-Die Schlösser Valeria und Tourbillon sind gemäss Übereinkommen mit den
-Besitzern der Aufsicht der Kantonsmuseen, gegebenenfalls einer Stiftung,
-anvertraut.
-1
-
-Art. 32
-1
-
-Das Departement erlässt Weisungen betreffend:
-
-a)
-
-14
-
-Weisungen betreffend Sonderleistungen
-
-die Benutzung von Museumsräumlichkeiten durch Drittpersonen;
-
-440.100
-b)
-
-c)
-
-die Erhebung von Gebühren für Dienstleistungen, die einen Sondereinsatz der Institutionen erfordern wie etwa Materialausleihe, Beratung, Nachforschungen, wissenschaftliche Expertisen, Teilnahme an
-Prüfungsausschüssen;
-die Benutzung von Reproduktionen von Objekten aus Museumsammlungen zu Werbezwecken; diese Benutzung bleibt kulturellen Vereinigungen mit öffentlichem Charakter vorbehalten.
-
-Art. 33
-
-Schlussbestimmungen
-
-Dieses Reglement ersetzt das Reglement zur Kulturförderung vom 7. Juli
-1999.
-1
-
-2
-
-Es tritt mit seiner Veröffentlichung im Amtsblatt in Kraft.
-
-15
-
-440.100
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-10.11.2010
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-
-16
-
-Inkrafttreten
-19.11.2010
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-
-Element
-Erlass
-Art. 11
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 11 Abs. 5
-Art. 11 Abs. 5, a)
-Art. 11 Abs. 5, b)
-Art. 11 Abs. 5, c)
-Art. 11 Abs. 5, d)
-Art. 11 Abs. 6
-Art. 11 Abs. 7
-
-Änderung
-Erstfassung
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 46/2010
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-
-440.100
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 11
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 11 Abs. 5
-Art. 11 Abs. 5, a)
-Art. 11 Abs. 5, b)
-Art. 11 Abs. 5, c)
-Art. 11 Abs. 5, d)
-Art. 11 Abs. 6
-Art. 11 Abs. 7
-
-Beschluss
-10.11.2010
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-21.04.2021
-
-Inkrafttreten
-19.11.2010
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-
-Änderung
-Erstfassung
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 46/2010
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-RO/AGS 2021-050
-
-17
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 22.07.2026 | 01.09.2026 | Erstfassung | RO/AGS 2026-100 |
