@@ -3,388 +3,194 @@ jurisdiction: "VS"
 number: "440.102"
 title: "Reglement über die Bewahrung des beweglichen, dokumentarischen, immateriellen und sprachlichen Kulturerbes"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/244868/fr"
+version: "2026-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/440.102/versions/3646/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18977"
-format: "pdf"
+format: "lexwork"
 ---
 
 440.102
 
-Règlement
-sur la sauvegarde du patrimoine culturel
-mobilier, documentaire, immatériel et
-linguistique
-du 19.06.2019 (état 01.07.2019)
+Règlement<br>sur la sauvegarde du patrimoine culturel mobilier, documentaire, immatériel et linguistique
+
+(RSPC)
+
+du 22.07.2026 (état 01.09.2026)
 
 Le Conseil d'Etat du canton du Valais
-vu les articles 19 et 20e de la loi sur la promotion de la culture du 15 no vembre 1996 (LPrC);
+
+vu les articles 19 et 20e de la loi sur la promotion de la culture du 15 novembre 1996 (LPrC);
+
 vu l'article 57 de la Constitution cantonale;
+
 sur la proposition du département en charge de la culture,
+
 arrête:
 
-1 Dispositions générales
-Art. 1
+# 1 Dispositions générales
 
-But, organisation et compétences
+###### Art. 1 But, organisation et compétences
 
-Le présent règlement fixe les modalités d’application des dispositions de la
-LPrC concernant la sauvegarde du patrimoine culturel mobilier, documentaire, immatériel et linguistique inscrites au chapitre 3 de la LPrC.
-1
+<sup>1</sup> Le présent règlement fixe les modalités d’application des dispositions de la loi sur la promotion de la culture (LPrC) concernant la sauvegarde du patrimoine culturel mobilier, documentaire, immatériel et linguistique inscrites au chapitre 3 de la LPrC.
 
-Le département en charge de la culture (ci-après: le département) est compétent pour l'application de la législation concernant la sauvegarde du patrimoine culturel mobilier, documentaire, immatériel et linguistique, sous réserve des compétences expressément attribuées à une autre autorité.
-2
+<sup>2</sup> Le département en charge de la culture (ci-après: le département) est compétent pour l'application de la législation concernant la sauvegarde du patrimoine culturel mobilier, documentaire, immatériel et linguistique, sous réserve des compétences expressément attribuées à une autre autorité.
 
-Le département peut déléguer ses compétences à son service en charge
-de la culture (ci-après: le service) et faire appel à la collaboration d’autres
-services de l’Etat.
-3
+<sup>3</sup> Le département peut déléguer ses compétences à son service en charge de la culture (ci-après: le service) et faire appel à la collaboration d’autres services de l’Etat.
 
-* Tableaux des modifications à la fin du document
+# 2 Commission du patrimoine culturel
 
-1
+###### Art. 2 Statut et mandat
 
-440.102
-2 Commission du patrimoine culturel
-Art. 2
+<sup>1</sup> La commission du patrimoine culturel (ci-après: la commission) conseille le département en matière de sauvegarde du patrimoine culturel de manière générale et du patrimoine mobilier, documentaire, immatériel et linguistique de manière spécifique.
 
-Statut et mandat
+<sup>2</sup> Elle est un organe de préavis du département pour toutes les décisions qui lui incombent en la matière. Elle peut également, de son propre chef, lui proposer des mesures visant à atteindre les buts fixés par la loi.
 
-La commission du patrimoine culturel (ci-après: la commission) conseille le
-département en matière de sauvegarde du patrimoine culturel de manière
-générale et du patrimoine mobilier, documentaire, immatériel et linguistique
-de manière spécifique.
-1
+<sup>3</sup> Spécifiquement, elle se détermine à l’attention du département:
 
-Elle est un organe de préavis du département pour toutes les décisions qui
-lui incombent en la matière. Elle peut également, de son propre chef, lui proposer des mesures visant à atteindre les buts fixés par la loi.
-2
+- a) sous la forme d’une proposition, sur:
+  -  la portée et le périmètre du patrimoine culturel mobilier, documentaire, immatériel et linguistique définis dans la loi,
+  -  les critères pour établir l’intérêt cantonal d’un élément du patrimoine culturel,
+  -  les éléments et institutions à reconnaître d’intérêt cantonal,
+  -  les éléments d’intérêt cantonal pour lesquels elle propose l’exercice du droit de préemption;
+- b) sous la forme d’un préavis, sur les soutiens financiers et patronages apportés en application de la législation sur le patrimoine culturel mobilier, documentaire, immatériel et linguistique.
 
-3
+###### Art. 3 Composition et nomination
 
-Spécifiquement, elle se détermine à l’attention du département
+<sup>1</sup> La commission est composée de onze à treize membres désignés par le Conseil d’Etat sur proposition du département.
 
-a)
+<sup>2</sup> La commission est constituée:
 
-b)
+- a) du chef du service en charge de la culture (ci-après: le chef de service);
+- b) des directeurs respectifs des institutions culturelles de l’Etat;
+- c) d’un représentant du département en charge des monuments historiques et des sites, et
+- d) de cinq à sept autres membres choisis en raison de leurs compétences avérées en matière de patrimoine culturel mobilier, documentaire, immatériel ou linguistique.
 
-sous la forme d’une proposition, sur:
-1.
-la portée et le périmètre du patrimoine culturel mobilier, documentaire, immatériel et linguistique données dans la loi,
-2.
-les critères pour établir l’intérêt cantonal d’un élément du patrimoine culturel,
-3.
-les éléments et institutions à reconnaître d’intérêt cantonal,
-4.
-les éléments d’intérêt cantonal pour lesquels elle propose l’exercice du droit de préemption;
-sous la forme d’un préavis, sur les soutiens financiers et patronages
-apportés en application de la législation sur le patrimoine culturel mobilier, documentaire, immatériel et linguistique.
+<sup>3</sup> Le collaborateur du service en charge du patrimoine culturel mobilier, documentaire, immatériel et linguistique assiste aux séances avec voix consultative.
 
-Art. 3
+<sup>4</sup> A l’exception de ceux désignés ès fonction, les membres sont nommés pour la durée d’une période administrative. Leur mandat est renouvelable deux fois.
 
-Composition et nomination
+###### Art. 4 Fonctionnement
 
-La commission est composée de 11 membres désignés par le Conseil
-d’Etat sur proposition du département.
-1
+<sup>1</sup> La commission est convoquée et présidée au moins deux fois par année par le chef de service. Ses avis sont pris à la majorité des membres présents. En cas d’égalité, la voix du président est prépondérante.
 
-La commission est constituée du chef du service en charge de la culture
-(ci-après: le chef de service), des directeurs respectifs des institutions culturelles de l’Etat, d’un représentant du département en charge des monuments historiques, des sites et de l’archéologie, et de 4 autres membres
-choisis en raison de leurs compétences avérées en matière de patrimoine
-culturel mobilier, documentaire, immatériel ou linguistique.
-2
+<sup>2</sup> Les décisions peuvent aussi être prises par voie de circulation, pour autant qu’aucun membre ne demande des délibérations orales. Les décisions ainsi prises requièrent la majorité des membres et sont consignées au procès-verbal de la séance suivante.
 
-Le collaborateur du service en charge du patrimoine culturel mobilier, documentaire, immatériel et linguistique assiste aux séances avec voix consultative.
-3
+<sup>3</sup> La commission statue sur dossier. Elle peut, à titre exceptionnel, entendre un requérant.
 
-2
+<sup>4</sup> Le secrétariat de la commission, la mise en œuvre et le suivi de ses décisions sont assurés par le service.
 
-440.102
-A l’exception de ceux désignés ès fonction, les membres sont nommés
-pour la durée d’une période administrative. Leur mandat est renouvelable
-deux fois.
-4
+<sup>5</sup> Les membres sont tenus au secret des délibérations et au devoir de discrétion.
 
-Art. 4
+<sup>6</sup> La commission peut constituer des sous-commissions pour accomplir son mandat.
 
-Fonctionnement
+<sup>7</sup> La commission ou les sous-commissions peuvent faire appel à des experts externes avec l’accord du chef de service. Les membres et les experts sont indemnisés par le service conformément aux prescriptions en vigueur.
 
-La commission est convoquée et présidée au moins deux fois par année
-par le chef de service. Ses avis sont pris à la majorité, en cas d’égalité, la
-voix du président est prépondérante.
-1
+# 3 Reconnaissance de l'intérêt cantonal et soutien de l'Etat
 
-Le secrétariat de la commission, la mise en œuvre et le suivi de ses déci sions sont assurés par le service.
-2
+###### Art. 5 Reconnaissance de l'intérêt cantonal
 
-Les membres sont tenus au secret des délibérations et au devoir de discrétion.
-3
+<sup>1</sup> La reconnaissance d’intérêt cantonal (ci-après: la reconnaissance) peut concerner un élément pris isolément ou un groupe d’éléments considérés dans leur ensemble.
 
-La commission peut constituer des sous-commissions pour accomplir son
-mandat.
-4
+<sup>2</sup> L’initiative de la proposition de reconnaissance peut être le fait du propriétaire légitime ou détenteur du bien concerné, de la commission ou du service.
 
-La commission ou les sous-commissions peuvent faire appel à des experts
-externes avec l’accord du chef de service.
-5
+<sup>3</sup> Le service requiert les observations du propriétaire légitime du bien culturel mobilier ou documentaire respectivement, lorsque cela est possible, des représentants qualifiés du porteur de l’élément du patrimoine immatériel ou linguistique. Il peut procéder à d’autres investigations nécessaires à l’instruction de la proposition.
 
-3 Reconnaissance de l'intérêt cantonal et soutien de l'Etat
-Art. 5
+<sup>4</sup> Le service fait rapport à la commission qui formule une proposition de reconnaissance à l’attention du département qui décide.
 
-Reconnaissance de l'intérêt cantonal
+<sup>5</sup> Un bien mobilier ou documentaire qui n’est pas propriété de l’Etat ne peut être reconnu d’intérêt cantonal qu’avec l’accord de son propriétaire légitime. Sa reconnaissance fait l’objet d’une convention entre son propriétaire légitime, respectivement son détenteur, et l’Etat. Cette convention contient les éléments suivants:
 
-La reconnaissance d’intérêt cantonal (ci-après: la reconnaissance) peut
-concerner un élément pris isolément ou un groupe d’éléments considérés
-dans leur ensemble.
-1
+- a) la description du bien culturel mobilier ou documentaire établie conformément aux normes et standards du domaine concerné;
+- b) les mesures de sauvegarde nécessaires et souhaitables;
+- c) l’engagement du propriétaire légitime concernant les modalités de mise en œuvre des mesures de sauvegarde;
+- d) la nature, la portée et les conditions d’un éventuel soutien de l’Etat;
+- e) les conséquences de son inobservation;
+- f) les conditions de sa modification et de sa résiliation.
 
-L’initiative de la proposition de reconnaissance peut être le fait du propriétaire ou détenteur du bien concerné, de la commission ou du service.
-2
+<sup>6</sup> A l’exception des documents acquis par la Médiathèque Valais aux seules fins d’information et de formation de la population, les éléments du patrimoine culturel intégrés aux collections et fonds des institutions culturelles de l’Etat en pleine propriété ou à titre de dépôt sont automatiquement reconnus d’intérêt cantonal. La décision d’intégration est de la compétence de la direction de l’institution concernée et ne requiert pas le préavis de la commission.
 
-Le service requiert les observations du propriétaire du bien culturel mobilier
-ou documentaire respectivement, lorsque cela est possible, des représentants qualifiés du porteur de l’élément du patrimoine immatériel ou linguistique. Il peut procéder à d’autres investigations nécessaires à l’instruction de
-la proposition.
-3
+<sup>7</sup> Le service peut requérir périodiquement un contrôle de l'état de conservation d'un bien mobilier ou documentaire reconnu.
 
-Le service fait rapport à la commission qui formule une proposition de reconnaissance à l’attention du département qui décide.
-4
+###### Art. 6 Fonds cantonal
 
-3
+<sup>1</sup> Le fonds cantonal pour le patrimoine culturel mobilier, documentaire, immatériel et linguistique a pour but d’apporter les soutiens prévus à l’article 20a LPrC.
 
-440.102
-Un bien mobilier ou documentaire qui n’est pas propriété de l’Etat ne peut
-être reconnu d’intérêt cantonal qu’avec l’accord de son propriétaire. Sa reconnaissance fait l’objet d’une convention entre son propriétaire, respectivement son détenteur, et l’Etat qui contient les éléments suivants:
-5
+<sup>2</sup> Il est géré par le service sur délégation du département.
 
-a)
-b)
-c)
-d)
-e)
-f)
+###### Art. 7 Principes
 
-la description du bien culturel mobilier ou documentaire établie conformément aux normes et standards du domaine concerné;
-les mesures de sauvegarde nécessaires et souhaitables;
-l’engagement du propriétaire concernant les modalités de mise en
-œuvre des mesures de sauvegarde;
-la nature, la portée et les conditions d’un éventuel soutien de l’Etat;
-les conséquences de son inobservation;
-les conditions de sa modification et de sa résiliation.
+<sup>1</sup> Le département, respectivement le service selon les compétences qui lui sont déléguées, décide de l’attribution des soutiens financiers et des patronages après consultation et sur préavis de la commission.
 
-A l’exception des documents acquis par la Médiathèque Valais aux seules
-fins d’information et de formation de la population, les éléments du patrimoine culturel intégrés aux collections et fonds des institutions culturelles de
-l’Etat en pleine propriété ou à titre de dépôt sont automatiquement reconnus
-d’intérêt cantonal. La décision d’intégration est de la compétence de la direction de l’institution concernée et ne requière pas le préavis de la commission.
-6
+<sup>2</sup> Le bénéficiaire d’une aide financière ou d’un patronage de l’Etat conclut avec le service une convention déterminant les conditions d’octroi du soutien ainsi que l’engagement du bénéficiaire à permettre à l’Etat d’exercer son droit de préemption au cas où il souhaiterait se dessaisir du bien qui fait l’objet de la convention.
 
-Art. 6
+###### Art. 8 Soutien à une institution détentrice de collections
 
-Fonds cantonal
+<sup>1</sup> Le département peut soutenir une institution (musée, archives ou bibliothèque) qui, de manière cumulative:
 
-Le fonds cantonal pour le patrimoine culturel mobilier, documentaire, immatériel et linguistique a pour buts d’apporter les soutiens prévus à l’article
-20a de la LPrC.
-1
+- a) est détentrice de collections reconnues d’intérêt cantonal dont elle est propriétaire ou pour lesquelles elle a la garantie de pouvoir les détenir durant au moins 50 ans;
+- b) ne poursuit pas de but lucratif;
+- c) dispose d’une direction scientifique professionnelle et permanente;
+- d) dispose d’un concept et d’un plan de développement des collections et d’une stratégie d’exploitation qui prévoit, notamment, une ouverture adéquate au public;
+- e) dispose d’un inventaire à jour de ses collections établi conformément aux normes et standards du domaine d’activité et les met en valeur de manière systématique;
+- f) dispose d’un financement assuré au moins équivalent à celui du Canton, les prestations en biens et en services n’étant pas prises en compte;
+- g) se conforme aux règles de l’art de son domaine d’activité, en particulier reconnaît et met en œuvre le code de déontologie adopté par les instances professionnelles nationales de son domaine d’activité.
 
-2
+<sup>2</sup> L’aide financière peut prendre la forme d’une contribution à l’exploitation ou à des projets.
 
-Il est géré par le département.
+<sup>3</sup> L’aide à l’exploitation est accordée, en principe, pour une période de 4 ans sur la base d’une mise au concours. Elle peut être renouvelée. Le soutien est attribué sur la base des critères suivants:
 
-Art. 7
+- a) le rayonnement et la qualité de l’institution qui se mesurent notamment au nombre d’utilisateurs de ses prestations, à ses publications et aux coopérations mises en œuvre;
+- b) l’importance de la collection en termes d’originalité, de volume et de valeur culturelle pour le Valais;
+- c) la qualité et l’intensité du traitement, de la conservation, de l’inventorisation et de la mise en valeur de la collection;
+- d) la qualité et l’importance du travail de médiation avec le public.
 
-Principes
+<sup>4</sup> L’aide à projet est attribuée ponctuellement sur la base des critères suivants:
 
-Le département, respectivement le service selon les compétences qui lui
-sont déléguées, décide de l’attribution des soutiens financiers et des patronages après consultation et sur préavis de la Commission.
-1
+- a) l’importance culturelle et historique des biens culturels concernés;
+- b) l’urgence des mesures faisant l’objet de la demande;
+- c) le rapport coût-utilité des mesures;
+- d) le niveau d’autofinancement et des contributions de tiers.
 
-Le bénéficiaire d’une aide financière ou d’un patronage de l’Etat conclut
-avec le service une convention déterminant les conditions d’octroi du soutien
-et de son engagement à permettre à l’Etat d’exercer son droit de préemption
-au cas où il souhaiterait se dessaisir du bien qui fait l’objet de la convention.
-2
+###### Art. 9 Soutien à une institution s'engageant pour la sauvegarde du patrimoine culturel
 
-4
+<sup>1</sup> Le département peut soutenir une association ou une fondation qui s’engage pour la sauvegarde d’éléments significatifs du patrimoine culturel mobilier, documentaire, immatériel et linguistique d’intérêt cantonal qui remplit au moins l’une des conditions suivantes:
 
-440.102
-Art. 8
+- a) encourage, soutient, coordonne ou conseille des détenteurs de biens culturels en matière de traitement, d’étude, de conservation et de mise en valeur;
+- b) établit des relevés ou de la documentation;
+- c) conduit des recherches scientifiques;
+- d) réalise des actions de mise en valeur, de promotion ou de médiation.
 
-Soutien à une institution détentrice de collections
+<sup>2</sup> Pour pouvoir bénéficier d’un soutien, l’association ou la fondation doit:
 
-Le département peut soutenir une institution (musée, archives ou bibliothèque) qui, de manière cumulative:
-1
+- a) disposer d’un statut juridique reconnu;
+- b) ne pas poursuivre de but lucratif;
+- c) être active sur l’ensemble du territoire cantonal ou, dans le cas du patrimoine linguistique, dans l’une des deux parties linguistiques du Canton;
+- d) disposer d’un financement assuré au moins équivalent à celui du Canton, les prestations en biens et en services n’étant pas prises en compte;
+- e) ne pas faire double-emploi avec une ou d’autres institutions également soutenues.
 
-a)
+<sup>3</sup> L’aide est destinée à soutenir les projets de l’association ou de la fondation. Elle est attribuée annuellement sur la base d’une mise au concours et en application des critères suivants:
 
-b)
-c)
-d)
+- a) le rayonnement, la qualité et l’efficience de l’association ou de la fondation;
+- b) l’extension du champ d’intervention en privilégiant les institutions agissant dans un champ d’intervention étendu;
+- c) le niveau scientifique et professionnel des projets.
 
-e)
+# 4 Droit de préemption
 
-f)
+###### Art. 10 Droit de préemption
 
-g)
+<sup>1</sup> Le propriétaire d’un bien culturel mobilier ou documentaire reconnu d’intérêt cantonal doit en annoncer la vente ainsi que le prix et les modalités de celle-ci au service et fournir toutes les pièces justificatives requises par celui-ci.
 
-est détentrice de collections reconnues d’intérêt cantonal dont elle est
-propriétaire ou pour lesquelles elle a la garantie de pouvoir les détenir
-durant au moins cinquante ans;
-ne poursuit pas de but lucratif;
-dispose d’une direction scientifique professionnelle et permanente;
-dispose d’un concept et d’un plan de développement des collections et
-d’une stratégie d’exploitation qui prévoit, notamment, une ouverture
-adéquate au public;
-dispose d’un inventaire à jour de ses collections établi conformément
-aux normes et standards du domaine d’activité et les met en valeur de
-manière systématique;
-dispose d’un financement assuré au moins équivalent à celui du Canton, les prestations en biens et en services n’étant pas prises en
-compte;
-se conforme aux règles de l’art de son domaine d’activité, en particulier reconnaît et met en œuvre le code de déontologie adopté par les
-instances professionnelles nationales de son domaine d’activité.
+<sup>2</sup> Le délai pour exercer le droit de préemption par l’Etat est de 3 mois à compter du jour où le service a été informé de la vente par son propriétaire.
 
-L’aide financière peut prendre la forme d’une contribution à l’exploitation ou
-à projets.
-2
+RCV RO/AGS 2026-101
 
-L’aide à l’exploitation est accordée, en principe, pour une période de quatre
-ans sur la base d’une mise au concours, elle peut être renouvelée. Le soutien est attribué sur la base des critères suivants:
-3
+# Tableau des modifications par date de décision
 
-a)
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 22.07.2026 | 01.09.2026 | Acte législatif | première version | RO/AGS 2026-101 |
 
-b)
-c)
-d)
+# Tableau des modifications par disposition
 
-le rayonnement et la qualité de l’institution qui se mesurent notamment
-au nombre d’utilisateurs de ses prestations, à ses publications et aux
-coopérations mises en œuvre;
-l’importance de la collection en termes d’originalité, de volume et de
-valeur culturelle pour le Valais;
-la qualité et l’intensité du traitement, de la conservation, de l’inventorisation et de la mise en valeur de la collection;
-la qualité et l’importance du travail de médiation avec le public.
-
-L’aide à projet est attribuée ponctuellement sur la base des critères suivants:
-4
-
-a)
-b)
-
-l’importance culturelle et historique des biens culturels concernés;
-l’urgence des mesures faisant l’objet de la demande;
-5
-
-440.102
-c)
-d)
-
-le rapport coût-utilité des mesures;
-le niveau d’autofinancement et des contributions de tiers.
-
-Art. 9
-
-Soutien à une institution s'engageant pour la sauvegarde du patrimoine culturel
-
-Le département peut soutenir une association ou une fondation qui s’engage pour la sauvegarde d’éléments significatifs du patrimoine culturel mobilier, documentaire, immatériel et linguistique d’intérêt cantonal et qui, de manière non-cumulative:
-1
-
-a)
-
-b)
-c)
-d)
-2
-
-encourage, soutient, coordonne ou conseille des détenteurs de biens
-culturels en matière de traitement, d’étude, de conservation et de mise
-en valeur;
-établit des relevés ou de la documentation;
-conduit des recherches scientifiques;
-réalise des actions de mise en valeur de promotion ou de médiation.
-
-Pour pouvoir bénéficier d’un soutien, l’association ou la fondation doit
-
-a)
-b)
-c)
-
-d)
-
-e)
-
-disposer d’un statut juridique reconnu;
-ne pas poursuivre de but lucratif;
-être active sur l’ensemble du territoire cantonal ou, dans le cas du patrimoine linguistique, dans l’une des deux parties linguistiques du Canton;
-disposer d’un financement assuré au moins équivalent à celui du Canton, les prestations en biens et en services n’étant pas prises en
-compte;
-ne pas faire double-emploi avec une ou d’autres institutions également
-soutenues.
-
-L’aide est destinée à soutenir les projets de l’association ou de la fondation. Elle est attribuée annuellement sur la base d’une mise au concours et
-en application des critères suivants:
-3
-
-a)
-b)
-c)
-
-6
-
-le rayonnement, la qualité et l’efficience de l’association ou de la fondation;
-l’extension du champ d’intervention en privilégiant les institutions agissant sur un large champ;
-le niveau scientifique et professionnel de ses projets.
-
-440.102
-4 Droit de préemption
-Art. 10
-
-Droit de préemption
-
-Le propriétaire d’un bien culturel mobilier ou documentaire reconnu d’intérêt cantonal doit en annoncer la vente ainsi que le prix et les modalités de
-celle-ci au service et fournir toutes les pièces justificatives requises par lui.
-1
-
-Le délai pour exercer le droit de préemption par l’Etat est de trois mois à
-compter du jour où le service a été informé de la vente par son propriétaire.
-2
-
-7
-
-440.102
-
-Tableau des modifications par date de décision
-Adoption
-19.06.2019
-
-8
-
-Entrée en vigueur
-01.07.2019
-
-Elément
-Acte législatif
-
-Modification
-première version
-
-Source publication
-RO/AGS 2019-061
-
-440.102
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-
-Adoption
-19.06.2019
-
-Entrée en vigueur
-01.07.2019
-
-Modification
-première version
-
-Source publication
-RO/AGS 2019-061
-
-9
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 22.07.2026 | 01.09.2026 | première version | RO/AGS 2026-101 |
