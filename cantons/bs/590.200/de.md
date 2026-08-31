@@ -3,338 +3,117 @@ jurisdiction: "BS"
 number: "590.200"
 title: "Verordnung über die von der Feuerwehr zu erhebenden Gebühren"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/240284/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2941"
 format: "pdf"
 ---
 
-590.200
-
 Gebühren der Feuerwehr: Verordnung
+
+590.200
 
 Verordnung über die von der Feuerwehr zu erhebenden Gebühren
 (FWGeV)
-Vom 3. September 2013 (Stand 1. Januar 2020)
+Vom 23. Juni 2026 (Stand 1. September 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 4 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972 1) und auf die Verordnung zum Gesetz über die Verwaltungsgebühren vom 20. Juni 1972 2) sowie § 4 des Gesetzes
-betreffend die Feuerwehr des Kantons Basel- Stadt (Feuerwehrgesetz, FWG) vom 6. Juni 2012 3),
+betreffend die Feuerwehr des Kantons Basel- Stadt (Feuerwehrgesetz, FWG) vom 6. Juni 2012 3), unter
+Verweis auf seine Erläuterungen P260918,
 beschliesst:
 § 1
 
 Gebührenerhebung
 
-Die Feuerwehr stellt ihren Aufwand nach folgenden Ansätzen zuzüglich Mehrwertsteuer in Rechnung:
-Personalkosten pro Std. / pro angefangene 1/4 Std.
-1.
-Offizier/Offizierin
-Fr. 140 / 35
-2.
-Unteroffizier/Unteroffizierin
-Fr. 120 / 30
-3.
-Personal der Mannschaft
-Fr. 108 / 27
-4.
-Administrative Mitarbeiter/Mitarbeiterin
-Fr. 108 / 27
+Die Feuerwehr stellt ihren Aufwand nach dem Gebührentarif im Anhang zu dieser Verordnung in
+Rechnung.
 1
 
-2
-
-3
-
-4
-
-1)
-2)
-3)
-
-Fahrzeuge, Anhänger, Wechselladebehälter (ohne Personalkosten)
-5.
-Anschaffungskosten des Fahrzeugs bis Fr. 100'000
-5.1.
-Grundgebühr pro Einsatz
-5.2.
-pro angefangene 1/4 Std.
-6.
-Anschaffungskosten des Fahrzeugs von Fr. 100'001 bis Fr. 300'000
-6.1.
-Grundgebühr pro Einsatz
-6.2.
-pro angefangene 1/4 Std.
-7.
-Anschaffungskosten des Fahrzeugs von Fr. 300'001 bis Fr. 800'000
-7.1.
-Grundgebühr pro Einsatz
-7.2.
-pro angefangene 1/4 Std.
-8.
-Anschaffungskosten des Fahrzeugs ab Fr. 800'001
-8.1.
-Grundgebühr pro Einsatz
-8.2.
-pro angefangene 1/4 Std.
-Wasserfahrzeuge
-9.
-Feuerlöschboot
-9.1.
-Grundgebühr pro Einsatz
-9.2.
-pro angefangene 1/4 Stunde
-10.
-Beiboot zu Feuerlöschboot
-10.1.
-Grundgebühr pro Einsatz
-10.2.
-pro angefangene 1/4 Stunde
-11.
-Mehrzweckboot
-11.1.
-Grundgebühr pro Einsatz
-11.2.
-pro angefangene 1/4 Stunde
-Retablierungen/Revisionen
-12.
-Pumpe/Sauger
-
-Fr. 80
-Fr. 30
-Fr. 100
-Fr. 45
-Fr. 170
-Fr. 80
-Fr. 180
-Fr. 100
-
-Fr. 1'200
-Fr. 300
-Fr. 100
-Fr. 25
-Fr. 100
-Fr. 25
-pro Stk. und Einsatz Fr. 40
-
-SG 153.800.
-SG 153.810.
-SG 590.100.
-
+§ 2
 1
 
-Gebühren der Feuerwehr: Verordnung
+Mehrwertsteuer
 
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-5
+Die Gebührenansätze werden zuzüglich Mehrwertsteuer in Rechnung gestellt.
 
-Chemikalien Pumpe/Sauger
-Chemievollschutzanzug
-Chemieschutzanzug leicht
-Atemschutzgeräte
-Kreislaufgeräte
-Pressluftatmer und Filtermasken
-Bindemittel
-Pulverfüllungen
-
-Automatische Gefahrenmeldeanlagen (GMA)
-21.
-Erstellung eines Einsatzplanes
-22.
-Anschluss inkl. Datenaufnahme
-23.
-Schlüsseldepot
-24.
-Fehlalarmeinsatz bei GMA
-24.1.
-25.
-
-6
-
-7
-
-8
-
-nach 30 Min. Wartezeit pro angef. 1/4 Std.
-Abnahme einer GMA
-
-Instruktionen/Führungen/Besichtigungen
-26.
-Instruktion Handfeuerlöscher
-26.1.
-bis 10 teilnehmende Personen
-26.2.
-ab 11. teilnehmende Person pro
-27.
-Führungen Wache
-27.1.
-bis 20 Personen
-27.2.
-bis 40 Personen
-27.3.
-für Feuerwehren und staatl. Institutionen
-28.
-Besichtigung Löschboot
-28.1.
-pauschal
-28.2.
-für Feuerwehren und staatl. Institutionen
-29.
-Fahrt mit Löschboot
-29.1.
-pauschal
-29.2.
-für Feuerwehren und staatl. Institutionen
-30.
-diverse Instruktionen und Kursangebote
-Raummieten
-31.
-Theoriesaal gross
-31.1.
-ganzer Tag
-31.2.
-halber Tag
-32.
-Theoriesaal klein
-32.1.
-ganzer Tag
-32.2.
-halber Tag
-Diverses
-33.
-34.
-35.
-36.
-37.
-38.
-39.
-40.
-41.
-
-590.200
-pro Stk. und Einsatz Fr. 100
-pro Stk. und Einsatz Fr. 800
-pro Stk. und Einsatz Fr. 50
-Fr. 55
-Fr. 250
-nach Aufwand
-gemäss Rechnung des Lieferanten
-gemäss Rechnung des Lieferanten
-pro Std. Fr. 108
-Pauschale einmalig Fr. 500
-jährlich pauschal Fr. 200
-pauschal Fr. 1'500
-Fr. 375
-nach Aufwand
-
-Fr. 1'400
-zusätzliche Person Fr. 50
-Fr. 200
-Fr. 400
-frei
-Fr. 300
-frei
-Fr. 1'000
-Fr. 500
-nach Aufwand
-
-(8 Std.) pauschal Fr. 400
-(4 Std.) pauschal Fr. 200
-(8 Std.) pauschal Fr. 200
-(4 Std.) pauschal Fr. 100
-
-Wärmebildkamera
-pauschal Fr. 30
-Werkzeuge/Material
-pro Einsatz pauschal Fr. 50
-Materialentsorgung
-gemäss Rechnung des Lieferanten
-Insektenbekämpfung pro Einsatz
-pauschal Fr. 150
-Feuersicherheitswachen
-nach Aufwand gemäss Abs. 1 und 2
-Unfugalarm
-nach Aufwand gemäss Abs. 1 und 2
-Abnahme von bewilligungspflichtigen In- und Outdoor Feuerwerken
-nach Aufwand
-Beratungen und Vorträge
-nach Aufwand
-Evakuierungsübungen
-nach Aufwand
-
-2
-
-Gebühren der Feuerwehr: Verordnung
-
-§ 1a *
-
-590.200
+§ 3
 
 Sport- und Konzertveranstaltungen
 
 Leistungen der Feuerwehr im Zusammenhang mit Sport- und Konzertveranstaltungen werden nach
-Massgabe von § 18 Abs. 1 Ziff. 7 der Verordnung betreffend die Kantonspolizei des Kantons BaselStadt (Polizeiverordnung, PolV) vom 3. Juni 1997 in Rechnung gestellt.
-1
-
-§ 2
-
-Gebührenbefreiung
-
-Für folgende Hilfe- und Dienstleistungen werden gestützt auf § 4 Abs. 5 des Gesetzes keine Gebühren erhoben:
-1. *
-Bewässerung von öffentlichen Grünanlagen durch die Milizfeuerwehr ab Gefahrenstufe 5
-im Bereich Wald (sehr grosse Waldbrandgefahr)
-2.
-Hilfeleistungen im Zoologischen Garten oder im Tierpark Lange Erlen
-3.
-Hilfeleistungen bei gemeinnützigen Anlässen
-4.
-Transporte für Museen des Kantons Basel-Stadt
-1
-
-§ 3
-
-Kaution
-
-Die Feuerwehr kann eine Kaution im Betrag der mutmasslich zu erwartenden Gebührenhöhe erheben, wenn die Bezahlung der Gebühren als nicht gesichert erscheint oder wenn die gebührenpflichtige
-Person keinen Wohnsitz in der Schweiz hat.
+Massgabe von § 18d Abs. 3 der Verordnung betreffend die Kantonspolizei des Kantons BaselStadt (Polizeiverordnung, PolV) vom 3. Juni 1997 4) in Rechnung gestellt.
 1
 
 § 4
+1
+
+Gebührenbefreiung
+
+Für folgende Hilfe- und Dienstleistungen werden keine Gebühren erhoben:
+a)
+Bewässerung von öffentlichen Grünanlagen durch die Milizfeuerwehr ab Gefahrenstufe 5
+im Bereich Wald (sehr grosse Waldbrandgefahr);
+b)
+Hilfeleistungen im Zoologischen Garten oder im Tierpark Lange Erlen;
+c)
+Hilfeleistungen bei gemeinnützigen Anlässen;
+d)
+Transporte für Museen des Kantons Basel-Stadt.
+
+§ 5
+
+Kostenvorschuss
+
+Die Feuerwehr kann einen Kostenvorschuss bis zur Höhe der mutmasslich zu erwartenden Gebühren
+erheben, wenn die Bezahlung der Gebühren als nicht gesichert erscheint oder wenn die gebührenpflichtige Person keinen Wohnsitz in der Schweiz hat.
+1
+
+§ 6
 
 Verzugszins, Mahngebühren
 
 Die Zahlungsfrist von Gebühren beträgt 30 Tage.
-Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
+Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5 % erhoben werden.
 3
 Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden. Diese betragen:
 a)
 erste Mahnung
-gratis
-b)
-ab zweiter Mahnung
-je Fr. 40
-c)
-Umtriebsgebühr für Inkassomassnahmen
-Fr. 50
+kostenlos
 1
 2
+
+1)
+2)
+3)
+4)
+
+SG 153.800
+SG 153.810
+SG 590.100
+SG 510.110
+
+1
+
+Gebühren der Feuerwehr: Verordnung
+
+b)
+c)
+
+ab zweiter Mahnung
+Umtriebsgebühr für Inkassomassnahmen
+
+590.200
+je Fr. 40
+Fr. 50
 
 Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 4
 
-Diese Verordnung ist zu publizieren. Sie wird sofort wirksam. 4)
+Schlussbestimmung
+Diese Verordnung ist zu publizieren; sie tritt am 1. September 2026 in Kraft. Auf den gleichen Zeit punkt wird die Verordnung über die von der Feuerwehr zu erhebenden Gebühren (FWGeV) vom
+3. September 2013 aufgehoben.
 
-4)
-
-Wirksam seit 8. 9. 2013. Diese Verordnung ersetzt die Verordnung über die von der Feuerwehr zu erhebenden Gebühren vom 30. 4. 2002.
-
-3
+2
 
 590.200
 
@@ -351,37 +130,17 @@ Element
 
 Fundstelle
 
-03.09.2013
+23.06.2026
 
-08.09.2013
+01.09.2026
 
 Erlass
 
 Erstfassung
 
-KB 07.09.2013
+KB 27.06.2026
 
-29.08.2017
-
-01.07.2018
-
-§ 1a
-
-eingefügt
-
-KB 02.09.2017
-
-10.12.2019
-
-01.01.2020
-
-§ 2 Abs. 1, lit. 1.
-
-geändert
-
-KB 14.12.2019
-
-4
+3
 
 590.200
 
@@ -400,32 +159,328 @@ Fundstelle
 
 Erlass
 
-03.09.2013
+23.06.2026
 
-08.09.2013
+01.09.2026
 
 Erstfassung
 
-KB 07.09.2013
+KB 27.06.2026
 
-§ 1a
+4
 
-29.08.2017
+Verordnung Feuerwehrgebühren
 
-01.07.2018
+Anhang
 
-eingefügt
+590.200
 
-KB 02.09.2017
+Anhang: Gebührentarif
+A. Personalkosten
+pro Std. / pro angefangene ¼ Std.
+1.
 
-§ 2 Abs. 1, lit. 1.
+Offizierin / Offizier
 
-10.12.2019
+Fr. 180 / 45
 
-01.01.2020
+2.
 
-geändert
+Unteroffizierin / Unteroffizier
 
-KB 14.12.2019
+Fr. 160 / 40
 
-5
+3.
+
+Schiffsführerin / Schiffsführer
+
+Fr. 160 / 40
+
+4.
+
+Einsatzpersonal
+
+Fr. 140 / 35
+
+5.
+
+übriger Personalaufwand (einsatzunabhängig)
+
+Fr. 112 / 28
+
+B. Fahrzeuge, Wasserfahrzeuge, Anhänger, Wechselbehälter (ohne Personalkosten)
+Die Gebühren berücksichtigen die Anschaffungs- und Betriebskosten sowie den Wiederverkaufswert.
+6.
+
+Preiskategorie 1 (Anschaffungskosten bis Fr. 150’000)
+a) Grundgebühr
+b) pro angefangene ¼ Std.
+
+7.
+
+Preiskategorie 2 (Anschaffungskosten von Fr. 150’001 bis Fr. 400’000)
+a) Grundgebühr
+b) pro angefangene ¼ Std.
+
+8.
+
+Fr. 130
+Fr. 55
+
+Preiskategorie 3 (Anschaffungskosten von Fr. 400’001 bis Fr. 900’000)
+a) Grundgebühr
+b) pro angefangene ¼ Std.
+
+9.
+
+Fr. 90
+Fr. 30
+
+Fr. 140
+Fr. 70
+
+Preiskategorie 4 (Anschaffungskosten von Fr. 900’001 bis Fr. 1’200’000)
+a) Grundgebühr
+b) pro angefangene ¼ Std.
+
+Fr. 170
+Fr. 80
+
+10. Preiskategorie 5 (Anschaffungskosten ab Fr. 1’200’001)
+a) Grundgebühr
+b) pro angefangene ¼ Std.
+
+Fr. 180
+Fr. 105
+
+11. Feuerlöschboot
+a) Grundgebühr
+b) pro angefangene ¼ Std.
+
+Fr. 1’200
+Fr. 300
+
+C. Retablieren nach Einsatz
+12. Pumpe
+
+Fr. 37 pro Stk.
+
+13. Sauger
+
+Fr. 72 pro Stk.
+
+14. Atemschutzgerät
+
+Fr. 140 pro Stk.
+
+15. Kettensäge
+
+Fr. 39 pro Stk.
+
+16. Rettsäge
+
+Fr. 73 pro Stk.
+
+1
+
+Verordnung Feuerwehrgebühren
+
+Anhang
+
+590.200
+
+17. Absturzsicherungsset
+
+Fr. 35 pro Stk.
+
+18. Skimmer (ölverschmutzt)
+
+Fr. 700 pro Stk.
+
+19. Lüfter (interne Reinigung)
+
+Fr. 280 pro Stk.
+
+20. Chemieschutzvollanzug schwer (mehrfacher Gebrauch)
+
+Fr. 1’620 pro Stk.
+
+21. sonstige Retablierungen
+
+nach Aufwand
+
+D. Verbrauchsmaterial, Ersatzteile, Neuteile oder Nachfüllungen
+22. Ölbindemittel
+23. Schliesszylinder kurz / lang
+
+Fr. 13 pro Sack
+Fr. 118 / 155 pro Stk.
+
+24. Wasserschutzkissen
+
+Fr. 14 pro Stk.
+
+25. Chemiefliess
+
+Fr. 3 pro Meter
+
+26. Chemiebindemittel
+
+Fr. 44 pro Sack
+
+27. Chemieschutzvollanzug leicht
+
+Fr. 34 pro Stk.
+
+28. Chemieschutzvollanzug mittel
+
+Fr. 457 pro Stk.
+
+29. Chemieschutzhandschuhe
+
+Fr. 5 pro Stk.
+
+30. Filter zu Filtermasken
+
+Fr. 35 pro Stk.
+
+31. Schaumextrakt
+
+Fr. 7 pro Liter
+
+32. Pavatex
+
+Fr. 13 pro m2
+
+33. Dachlatten
+
+Fr. 6 pro Stk.
+
+34. Sonstige Verbrauchsmaterialien, Ersatzteile, Neuteile oder gemäss Rechnung Lieferant
+Nachfüllungen
+zzgl. 10 % Umtriebsentschädigung
+
+E. Automatische Gefahrenmeldeanlagen (GMA)
+35. Erstellung eines Einsatzplanes
+
+nach Aufwand
+
+36. Anschluss inkl. Datenaufnahme
+a) 3 Kriterien
+b) jedes weitere Kriterium
+
+Fr. 840 Pauschale
+Fr. 224 Pauschale
+
+37. Schlüsselwechsel
+
+Fr. 112 Pauschale
+
+38. Mutation Daten
+
+Fr. 56 Pauschale
+
+39. Erkundungseinsatz
+a) Grundgebühr
+b) nach 30 Min. Wartezeit pro angefangene ¼ Std.
+40. Arbeiten zu Gunsten GMA (einsatzunabhängig)
+
+Fr. 1’600 Pauschale
+Fr. 400
+nach Aufwand
+
+2
+
+Verordnung Feuerwehrgebühren
+
+Anhang
+
+590.200
+
+F. Besichtigung
+41. Besichtigung Wache
+a) bis 20 Personen
+b) bis 40 Personen
+c) für Feuerwehren, Behörden und Organisationen für Rettung und
+Sicherheit (BORS) und staatliche Institutionen
+
+Fr. 250
+Fr. 450
+kostenlos
+
+42. Besichtigung Feuerlöschboot
+a) pauschal
+b) für Feuerwehren, BORS und staatliche Institutionen
+
+Fr. 500
+kostenlos
+
+43. Fahrt mit Feuerlöschboot
+a) pauschal
+b) für Feuerwehren, BORS und staatliche Institutionen
+
+Fr. 1’400
+Fr. 700
+
+G. Raummiete
+44. Theoriesaal klein
+a) halber Tag
+b) ganzer Tag
+
+Fr. 107
+Fr. 214
+
+45. Theoriesaal gross
+a) halber Tag
+b) ganzer Tag
+
+Fr. 214
+Fr. 428
+
+H. Diverses
+46. Reinigungskosten durch externe Anbieter
+
+gemäss Rechnung Anbieter
+zzgl. 3 % Umtriebsentschädigung
+
+47. Materialentsorgung durch externe Anbieter
+
+gemäss Rechnung Anbieter
+zzgl. 3 % Umtriebsentschädigung
+
+48. weitere Dienstleistungen durch externe
+Anbieter (Pannendienst, etc.)
+
+gemäss Rechnung Anbieter
+zzgl. 3 % Umtriebsentschädigung
+
+49. Werkzeuge / Material
+
+pro Einsatz pauschal Fr. 50
+
+50. Bearbeitungsgebühr / Rapportierungskosten
+
+pro Einsatz pauschal Fr. 50
+
+51. Leihgeräte Kleinpumpe
+
+pro Tag pauschal Fr. 45
+
+52. Verlust von Leihgeräten Kleinpumpen
+
+gemäss Rechnung Anbieter
+zzgl. 3 % Umtriebsentschädigung
+
+53. Sicherungswachen
+
+nach Aufwand
+
+54. Unfugalarmierung
+
+nach Aufwand
+
+55. Evakuierungsübung
+
+nach Aufwand
+
+3
