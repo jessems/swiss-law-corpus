@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.200"
 title: "Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.200/versions/6449/show_as_json"
+version: "2026-09-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.200/versions/6854/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3323"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Base
 
 (Arbeitszeitverordnung, AZV)
 
-Vom 6. Juli 2004 (Stand 1. Januar 2025)
+Vom 6. Juli 2004 (Stand 1. September 2026)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -232,9 +232,9 @@ beschliesst:
 
 ###### § 24
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter die Nachtarbeit leisten, erhalten eine Nachtarbeitszulage von CHF 7.35 pro Stunde. \*
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter die Nachtarbeit leisten, erhalten eine Nachtarbeitszulage von Fr. 9.20 pro Stunde. \*
 
-<sup>2</sup> Mitarbeiterinnen und Mitarbeiter, die Nachtbereitschaft leisten, erhalten eine Nachtbereitschaftszulage von Fr. 5.30 pro Stunde, Mitarbeiterinnen und Mitarbeiter der Berufsfeuerwehr eine solche von Fr. 6.40 pro Stunde. \*
+<sup>2</sup> Mitarbeiterinnen und Mitarbeiter, die Nachtbereitschaft leisten, erhalten eine Nachtbereitschaftszulage von Fr. 6.60 pro Stunde, Mitarbeiterinnen und Mitarbeiter der Berufsfeuerwehr eine solche von Fr. 8.00 pro Stunde. \*
 
 ###### § 25
 
@@ -250,9 +250,9 @@ beschliesst:
 
 <sup>1</sup> Die Vergütungen betragen:
 
-– an Sonntagen Fr. 7.35 pro Stunde
+– an Sonntagen Fr. 9.20 pro Stunde
 
-– an Feiertagen Fr. 14.70 pro Stunde \*
+– an Feiertagen Fr. 18.40 pro Stunde \*
 
 ###### § 29 Pikett
 
@@ -279,9 +279,9 @@ beschliesst:
 
 <sup>1</sup> Wird Pikett geleistet, betragen die Vergütungen:
 
-– für Pikett an Werktagen Fr. 3.05 pro Stunde
+– für Pikett an Werktagen Fr. 3.80 pro Stunde
 
-– für Pikett an geplanten Ruhetagen sowie an Sonn- und Feiertagen Fr. 4.55 pro Stunde. \*
+– für Pikett an geplanten Ruhetagen sowie an Sonn- und Feiertagen Fr. 5.70 pro Stunde. \*
 
 <sup>2</sup> Mitarbeitende in den Lohnklassen 18–28 haben keinen Anspruch auf eine Pikettdienstzulage.
 
@@ -472,6 +472,10 @@ KB 10.07.2004
 | 06.12.2022 | 01.01.2023 | § 28 Abs. 1 | geändert | KB 17.12.2022 |
 | 06.12.2022 | 01.01.2023 | § 31 Abs. 1 | geändert | KB 17.12.2022 |
 | 19.11.2024 | 01.01.2025 | § 8 Abs. 3 | aufgehoben | KB 23.11.2024 |
+| 30.06.2026 | 01.09.2026 | § 24 Abs. 1 | geändert | KB 04.07.2026 |
+| 30.06.2026 | 01.09.2026 | § 24 Abs. 2 | geändert | KB 04.07.2026 |
+| 30.06.2026 | 01.09.2026 | § 28 Abs. 1 | geändert | KB 04.07.2026 |
+| 30.06.2026 | 01.09.2026 | § 31 Abs. 1 | geändert | KB 04.07.2026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -492,14 +496,18 @@ KB 10.07.2004
 | § 20 | 24.06.2008 | 01.01.2012 | aufgehoben | - |
 | § 24 Abs. 1 | 08.01.2008 | 01.01.2008 | geändert | - |
 | § 24 Abs. 1 | 06.12.2022 | 01.01.2023 | geändert | KB 17.12.2022 |
+| § 24 Abs. 1 | 30.06.2026 | 01.09.2026 | geändert | KB 04.07.2026 |
 | § 24 Abs. 2 | 11.05.2010 | 20.05.2010 | geändert | - |
 | § 24 Abs. 2 | 06.12.2022 | 01.01.2023 | geändert | KB 17.12.2022 |
+| § 24 Abs. 2 | 30.06.2026 | 01.09.2026 | geändert | KB 04.07.2026 |
 | § 26 | 23.10.2007 | 01.01.2008 | aufgehoben | - |
 | § 28 | 08.01.2008 | 01.01.2008 | Titel geändert | - |
 | § 28 Abs. 1 | 06.12.2022 | 01.01.2023 | geändert | KB 17.12.2022 |
+| § 28 Abs. 1 | 30.06.2026 | 01.09.2026 | geändert | KB 04.07.2026 |
 | § 30 | 11.05.2010 | 20.05.2010 | Titel geändert | - |
 | § 31 | 08.01.2008 | 01.01.2008 | Titel geändert | - |
 | § 31 Abs. 1 | 06.12.2022 | 01.01.2023 | geändert | KB 17.12.2022 |
+| § 31 Abs. 1 | 30.06.2026 | 01.09.2026 | geändert | KB 04.07.2026 |
 | § 39 | 22.05.2012 | 01.06.2012 | totalrevidiert | - |
 | Titel 4. | 22.05.2012 | 01.01.2012 | eingefügt | - |
 | § 39a | 22.05.2012 | 01.01.2012 | eingefügt | - |
