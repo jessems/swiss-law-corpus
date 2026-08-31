@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "940.12"
 title: "Verordnung zum Wirtschafts- und Arbeitsgesetz"
 lang: "de"
-version: "2021-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/940.12/versions/5064/show_as_json"
+version: "2026-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/940.12/versions/5660/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16487"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Wirtschafts- und Arbeitsgesetz
 
 (VWAG)
 
-Vom 22.09.2015 (Stand 01.03.2021)
+Vom 22.09.2015 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -430,6 +430,8 @@ beschliesst:
 - d) Sexarbeit;
 - e)\* Kleinspiele;
 - f) Arbeit in Industrie, Gewerbe und Handel;
+- f)<sup>bis</sup>\* Standortförderung;
+- f)<sup>ter</sup>\* Tourismusförderung;
 - g)\* …
 - h)\* …
 - i)\* …
@@ -446,10 +448,7 @@ beschliesst:
 - b) die Anordnung von Sanktionen gemäss Artikel 13 Absatz 1 Bundesgesetz gegen die Schwarzarbeit [^26];
 - c)\* …
 
-<sup>2<sup>bis</sup></sup> Das Departementssekretariat des Volkswirtschaftsdepartementes ist zuständige Behörde für:\*
-
-- a) Standortförderung;
-- b) Tourismusförderung.
+<sup>2<sup>bis</sup></sup> …\*
 
 <sup>3</sup> Das Volkswirtschaftsdepartement ist zudem Beschwerdeinstanz im Sinne von § 84 Absatz 2 und § 87 WAG[^27].
 
@@ -502,6 +501,9 @@ GS 2015, 48
 | 24.11.2020 | 01.03.2021 | § 42 Abs. 1<sup>ter</sup> | eingefügt | GS 2020, 75 |
 | 24.11.2020 | 01.03.2021 | § 42 Abs. 2 | geändert | GS 2020, 75 |
 | 24.11.2020 | 01.03.2021 | § 42 Abs. 2<sup>bis</sup> | eingefügt | GS 2020, 75 |
+| 22.06.2026 | 01.09.2026 | § 41 Abs. 1, f)<sup>bis</sup> | eingefügt | GS 2026, 21 |
+| 22.06.2026 | 01.09.2026 | § 41 Abs. 1, f)<sup>ter</sup> | eingefügt | GS 2026, 21 |
+| 22.06.2026 | 01.09.2026 | § 41 Abs. 2<sup>bis</sup> | aufgehoben | GS 2026, 21 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -516,12 +518,15 @@ GS 2015, 48
 | § 34<sup>ter</sup> | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
 | Titel 3.1.3.3 | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
 | § 41 Abs. 1, e) | 24.11.2020 | 01.03.2021 | geändert | GS 2020, 75 |
+| § 41 Abs. 1, f)<sup>bis</sup> | 22.06.2026 | 01.09.2026 | eingefügt | GS 2026, 21 |
+| § 41 Abs. 1, f)<sup>ter</sup> | 22.06.2026 | 01.09.2026 | eingefügt | GS 2026, 21 |
 | § 41 Abs. 1, g) | 24.11.2020 | 01.03.2021 | aufgehoben | GS 2020, 75 |
 | § 41 Abs. 1, h) | 24.11.2020 | 01.03.2021 | aufgehoben | GS 2020, 75 |
 | § 41 Abs. 1, i) | 24.11.2020 | 01.03.2021 | aufgehoben | GS 2020, 75 |
 | § 41 Abs. 1<sup>bis</sup> | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
 | § 41 Abs. 2, c) | 24.11.2020 | 01.03.2021 | aufgehoben | GS 2020, 75 |
 | § 41 Abs. 2<sup>bis</sup> | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
+| § 41 Abs. 2<sup>bis</sup> | 22.06.2026 | 01.09.2026 | aufgehoben | GS 2026, 21 |
 | § 42 Abs. 1<sup>bis</sup> | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
 | § 42 Abs. 1<sup>ter</sup> | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
 | § 42 Abs. 2 | 24.11.2020 | 01.03.2021 | geändert | GS 2020, 75 |
