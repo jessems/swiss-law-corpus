@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.100"
 title: "Jagd- und Wildschutzgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/245263/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16762"
 format: "pdf-layout"
 ---
@@ -602,7 +602,7 @@ Das zuständige Amt sorgt dafür, dass die Bevölkerung über die Lebensweise de
 
 <sup>3</sup> Das zuständige Amt kann Ausnahmen für Fütterungsstellen von Schalenwild bewilligen, wenn dies für das Überleben der Wildtiere oder der Reduktion von Wildschäden unumgänglich ist und die Zustimmung des Grundeigentümers vorliegt.
 
-###### § 60 Konzepte zum Umgang mit Grossraubtieren
+###### § 60[^25] Umgang mit Grossraubtieren
 
 <sup>1</sup> Der Regierungsrat erlässt Konzepte zum Umgang mit Grossraubtieren. Er richtet sich dabei nach den Konzepten des Bundes.
 
@@ -610,17 +610,19 @@ Das zuständige Amt sorgt dafür, dass die Bevölkerung über die Lebensweise de
 
 <sup>3</sup> Er regelt die Rechte und Pflichten von Nutztierhaltern in Bezug auf Präventionsmassnahmen und Entschädigungen.
 
+<sup>4</sup> Der Regierungsrat trifft geeignete Massnahmen zum Schutz vor Grossraubtieren und zur Beschränkung und Regelung des Bestandes. Die Förderung des Grossraubtierbestandes ist verboten.
+
 # VI. Verfahren und Rechtsschutz
 
 ###### § 61
 
-<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz vom 6. Juni 1974 (VRP).[^25]
+<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz vom 6. Juni 1974 (VRP).[^26]
 
 <sup>2</sup> Abweichende Bestimmungen dieses Gesetzes und des Bundesrechts bleiben vorbehalten.
 
 # VII. Strafbestimmungen
 
-###### § 62[^26] Übertretungen
+###### § 62[^27] Übertretungen
 
 <sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 
@@ -656,7 +658,7 @@ Das zuständige Amt sorgt dafür, dass die Bevölkerung über die Lebensweise de
 
 <sup>2</sup> Das zuständige Amt hat von Strafbehörden verfügte Entzüge der Jagdberechtigung dem Bundesamt mitzuteilen.
 
-###### § 63a[^27] Administrative Massnahmen
+###### § 63a[^28] Administrative Massnahmen
 
 Bei Verstössen gegen die kantonale Jagdgesetzgebung können die folgenden administrativen Massnahmen ergriffen werden:
 
@@ -671,14 +673,14 @@ Bei Verstössen gegen die kantonale Jagdgesetzgebung können die folgenden admin
 
 Mit dem Inkrafttreten dieses Erlasses werden folgende Erlasse aufgehoben:
 
-- a) Gesetz über die Jagd vom 23. März 1972;[^28]
-- b) Jagd- und Wildschutzgesetz (JWG) vom 20. Dezember 1989.[^29]
+- a) Gesetz über die Jagd vom 23. März 1972;[^29]
+- b) Jagd- und Wildschutzgesetz (JWG) vom 20. Dezember 1989.[^30]
 
 ###### § 65 Änderung von Erlassen
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Kantonales Fischereigesetz (KFG) vom 18. März 2009[^30]
+- a) Kantonales Fischereigesetz (KFG) vom 18. März 2009[^31]
 
 § 20 Bst. g und h (neu)
 
@@ -693,12 +695,16 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 - l) bei der Fischereiausübung das Fischereipatent oder die Gästekarte nicht mitführt;
 - m) die maximalen Tagesfangzahlen missachtet.
+- b) Kantonales Ordnungsbussengesetz (KOBG)[^32]
 
-### b) Kantonales Ordnungsbussengesetz (KOBG)[^31]
+Anhang
 
-## Anhang
+- 3.1 Verstoss gegen das Lagerungs- oder Campierverbot (§ 3 Abs. 2 Bst. b i.V.m. § 19 Bst. c der Verordnung zum Schutze des Frauenwinkels vom 5. Mai 1980 [VSF][^33]; § 4 Bst. a i.V.m. § 15 Bst. a der Verordnung zum Schutze des Aahorns vom 18. Februar 2009 [VSA][^34]; § 3 Abs. 3 Bst. b i.V.m. § 12 der Verordnung zum Schutze des Nuoler Riedes vom 5. Mai 1980 [VSN][^35]; § 3 Abs. 4 Bst. b i.V.m. § 12 der Verordnung zum Schutze der Bätzimatt vom 11. Oktober 1983 [VSB][^36]; § 3 Abs. 2 Bst. b i.V.m. § 14 Abs. 1 der Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees vom 16. Dezember 1986 [VSS][^37]; § 4 Abs. 1 Bst. a i.V.m. § 26 Bst. c der Verordnung betreffend die Moorlandschaft Rothenthurm vom 6. September 2007 [VMR][^38]; § 4 Bst. a i.V.m. § 21 der Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig vom 29. August 1994 [VSR][^39]; § 4 Abs. 1 Bst. b i.V.m. § 21 Bst. d der Verordnung betreffend Nutzung und Schutz der Ibergeregg
 
-- 3.1 Verstoss gegen das Lagerungs- oder Campierverbot (§ 3 Abs. 2 Bst. b i.V.m. § 19 Bst. c der Verordnung zum Schutze des Frauenwinkels vom 5. Mai 1980 [VSF][^32]; § 4 Bst. a i.V.m. § 15 Bst. a der Verordnung zum Schutze des Aahorns vom 18. Februar 2009 [VSA][^33]; § 3 Abs. 3 Bst. b i.V.m. § 12 der Verordnung zum Schutze des Nuoler Riedes vom 5. Mai 1980 [VSN][^34]; § 3 Abs. 4 Bst. b i.V.m. § 12 der Verordnung zum Schutze der Bätzimatt vom 11. Oktober 1983 [VSB][^35]; § 3 Abs. 2 Bst. b i.V.m. § 14 Abs. 1 der Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees vom 16. Dezember 1986 [VSS][^36]; § 4 Abs. 1 Bst. a i.V.m. § 26 Bst. c der Verordnung betreffend die Moorlandschaft Rothenthurm vom 6. September 2007 [VMR][^37]; § 4 Bst. a i.V.m. § 21 der Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig vom 29. August 1994 [VSR][^38]; § 4 Abs. 1 Bst. b i.V.m. § 21 Bst. d der Verordnung betreffend Nutzung und Schutz der Ibergeregg vom 18. Dezember 2008 [VSI][^39]) 150.-- 3.2 Verstoss gegen das Feuerungsverbot (§ 3 Abs. 2 Bst. d i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. b i.V.m. § 26 Bst. c VMR; § 4 Bst. b i.V.m. § 21 VSR; § 4 Bst. b
+| vom 18. Dezember 2008 [VSI][^40]) | 150.-- |
+|---|---|
+
+- 3.2 Verstoss gegen das Feuerungsverbot (§ 3 Abs. 2 Bst. d i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. b i.V.m. § 26 Bst. c VMR; § 4 Bst. b i.V.m. § 21 VSR; § 4 Bst. b
 
 | i.V.m. § 15 Bst. a VSA) | 250.-- |
 |---|---|
@@ -707,8 +713,11 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 | § 4 Abs. 1 Bst. d i.V.m. § 21 Bst. d VSI) | 100.-- |
 |---|---|
-| 3.4 Verstoss gegen das Reitverbot (§ 4 Bst. e i.V.m. § 15 Bst. a VSA; § 4 Abs. 1 Bst. e i.V.m. § 26 Bst. c VMR; § 4 Bst. f i.V.m. § 21 VSR; |  |
+
+- 3.4 Verstoss gegen das Reitverbot (§ 4 Bst. e i.V.m. § 15 Bst. a VSA; § 4 Abs. 1 Bst. e i.V.m. § 26 Bst. c VMR; § 4 Bst. f i.V.m. § 21 VSR;
+
 | § 4 Abs. 1 Bst. e i.V.m. § 21 Bst. d VSI) | 100.-- |
+|---|---|
 
 - 3.5 Verstoss gegen das Betretungsverbot oder das Befahrungsverbot mit einem nicht motorisierten Fahrzeug (§ 3 Abs. 3 i.V.m. § 19 Bst. b und c VSF; § 4 Bst. f und § 7 Abs. 2 und 3 i.V.m. § 15 Bst. a und c VSA; § 6 Abs. 3 i.V.m. § 12 VSN; § 3 Abs. 3 i.V.m. § 12 VSB; § 3 Abs. 2 Bst. k und § 4 Abs. 1 und 2 i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. e und § 13 i.V.m. § 26 Bst. b und c VMR; § 5 Abs. 1, 2 und 3 i.V.m. § 21 VSR;
 
@@ -735,25 +744,42 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 | § 4 Abs. 1 Bst. g i.V.m. § 21 Bst. d VSI) | 50.-- |
 |---|---|
 
-- 4.1 Nichtmitführen des Jagdpatents oder der Gästekarte bei der Jagdausübung (§§ 14 Abs. 3 und 21 i.V.m. § 62 Abs. 1 Bst. a des Jagd- und Wildschutzgesetzes vom 25. Mai 2016 [JWG][^40]) 50.--
+- 4.1 Nichtmitführen des Jagdpatents oder der Gästekarte bei der Jagdausübung (§§ 14 Abs. 3 und 21 i.V.m. § 62 Abs. 1 Bst. a des Jagd- und
 
-## 4.2 Unterlassung der rechtzeitigen Abschussmeldung (§ 19 Bst. a i.V.m. § 62 Abs. 1 Bst. c JWG) 50.--
+| Wildschutzgesetzes vom 25. Mai 2016 [JWG][^41]) | 50.-- |
+|---|---|
+
+| 4.2 | Unterlassung der rechtzeitigen Abschussmeldung (§ 19 Bst. a i.V.m. § 62 Abs. 1 Bst. c JWG) | 50.-- |
+|---|---|---|
 
 - 4.3 Unvollständiges oder fehlerhaftes Ausfüllen der Abschussmeldung (§ 19 Bst. a i.V.m.
 
-| § 62 Abs. 1 Bst. d JWG) | 50.-- |
-|---|---|
-| 4.4 Nicht vorschriftsgemässe Kennzeichnung der Jagdteilnehmenden (§ 31 i.V.m. § 62 Abs. 1 Bst. hJWG) | 100.-- |
-| 4.5 Unerlaubtes Mitführen eines nicht zugelassenen Hundes auf der Jagd (§ 33 i.V.m. |  |
-| § 62 Abs. 1 Bst. i JWG) | 150.-- |
-| 4.6 Unerlaubtes Jagenlassen eines Hundes während der Jagdausübung (§ 33 i.V.m. |  |
-| § 62 Abs. 1 Bst. j JWG) | 150.-- |
-| 4.7 Mitnehmen eines Hundes auf die Jagd, der im Jagdpatent nicht eingetragen oder nicht vorschriftsgemäss gekennzeichnet ist (§§ 31und 33Abs. 2 i.V.m. § 62 Abs. 1 Bst. k JWG) | 150.-- |
+|  | § 62 Abs. 1 Bst. d JWG) | 50.-- |
+|---|---|---|
+| 4.4 | Nicht vorschriftsgemässe Kennzeichnung der Jagdteilnehmenden (§ 31 i.V.m. § 62 Abs. 1 Bst. hJWG) | 100.-- |
 
-| 4.8 Missachtung des Verbots der Beizjagd oder des freien Fliegenlassens von Greifvögeln (§ 35 i.V.m. § 62 Abs. 1 Bst. l JWG) | 100.-- |
+- 4.5 Unerlaubtes Mitführen eines nicht zugelassenen Hundes auf der Jagd (§ 33 i.V.m.
+
+| § 62 Abs. 1 Bst. i JWG) | 150.-- |
 |---|---|
-| 4.9 Nichtkennzeichnen des Motorfahrzeuges bei der Ausübung der Jagd (§ 37 Abs. 1 i.V.m. |  |
+
+- 4.6 Unerlaubtes Jagenlassen eines Hundes während der Jagdausübung (§ 33 i.V.m.
+
+| § 62 Abs. 1 Bst. j JWG) | 150.-- |
+|---|---|
+
+- 4.7 Mitnehmen eines Hundes auf die Jagd, der im Jagdpatent nicht eingetragen oder nicht vorschriftsgemäss gekennzeichnet ist (§§ 31und
+
+| 33Abs. 2 i.V.m. § 62 Abs. 1 Bst. k JWG) | 150.-- |
+|---|---|
+
+| 4.8 | Missachtung des Verbots der Beizjagd oder des freien Fliegenlassens von Greifvögeln (§ 35 i.V.m. § 62 Abs. 1 Bst. l JWG) | 100.-- |
+|---|---|---|
+
+- 4.9 Nichtkennzeichnen des Motorfahrzeuges bei der Ausübung der Jagd (§ 37 Abs. 1 i.V.m.
+
 | § 62 Abs. 1 Bst. m JWG) | 50.-- |
+|---|---|
 
 - 4.10 Missachtung der Verwendungsvorschriften für Transportmittel hinsichtlich der Verwendung bestimmter Fahrzeuge, des Verwendungszeitpunkts oder des Verwendungsorts
 
@@ -770,7 +796,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 | § 62 Abs. 1 Bst. s JWG) | 50.-- |
 |---|---|
 
-- 5.1 Nichtmitführen des Fischereipatents oder der Gästekarte bei der Fischereiausübung (§ 11 des Kantonalen Fischereigesetzes vom 18. März 2009 [KFG][^41]
+- 5.1 Nichtmitführen des Fischereipatents oder der Gästekarte bei der Fischereiausübung (§ 11 des Kantonalen Fischereigesetzes vom 18. März 2009 [KFG][^42]
 
 | i.V.m. § 33 Abs. 1 Bst. l KFG) | 50.-- |
 |---|---|
@@ -779,15 +805,19 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 | § 2 Abs. 2 KFG) | 100.-- |
 |---|---|
-| 5.3 Fischen mit unerlaubten Gerätschaften oder mittels unerlaubter Fangmethoden (§ 20 Bst. a i.V.m. § 33 Abs. 1 Bst. f KFG und Ausführungsbestimmungen der Konkordate i.V.m. § 2 Abs. 2 KFG) | 100.-- |
+
+- 5.3 Fischen mit unerlaubten Gerätschaften oder mittels unerlaubter Fangmethoden (§ 20 Bst. a i.V.m. § 33 Abs. 1 Bst. f KFG und Ausführungsbestimmungen
+
+| der Konkordate i.V.m. § 2 Abs. 2 KFG) | 100.-- |
+|---|---|
 
 - 5.4 Fischen während der Schonzeiten, in Schutz- oder Schongebieten oder unter Missachtung der Schonmasse (§ 20 Bst. c i.V.m. § 33 Abs. 1 Bst. c KFG und Ausführungsbestimmungen der Konkordate i.V.m.
 
-| § 2 Abs. 2 KFG) | 200.-- |
-|---|---|
-| 5.5 Nichteinhalten der maximalen Tagesfangzahlen (§ 20 Bst. e i.V.m. § 33 Abs. 1 Bst. m KFG und Ausführungsbestimmungen der Konkordate i.V.m. § 2 Abs. 2 KFG) | 200.-- |
-| 5.6 wird aufgehoben |  |
-| 5.7 Nicht oder nicht vorschriftsgemässes Führen der Fangstatistik bei der Ausübung der Fischerei (§ 20 Bst. h i.V.m. § 33 Abs. 1 Bst. h KFG) | 50.-- |
+|  | § 2 Abs. 2 KFG) | 200.-- |
+|---|---|---|
+| 5.5 | Nichteinhalten der maximalen Tagesfangzahlen (§ 20 Bst. e i.V.m. § 33 Abs. 1 Bst. m KFG und Ausführungsbestimmungen der Konkordate i.V.m. § 2 Abs. 2 KFG) | 200.-- |
+| 5.6 | wird aufgehoben |  |
+| 5.7 | Nicht oder nicht vorschriftsgemässes Führen der Fangstatistik bei der Ausübung der Fischerei (§ 20 Bst. h i.V.m. § 33 Abs. 1 Bst. h KFG) | 50.-- |
 
 ###### § 66 Referendum, Publikation, Inkrafttreten
 
@@ -795,9 +825,9 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt nach der Genehmigung durch den Bund den Zeitpunkt des Inkrafttretens.[^42]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt nach der Genehmigung durch den Bund den Zeitpunkt des Inkrafttretens.[^43]
 
-[^1]: GS 24-72 mit Änderungen vom 17. November 2021 (KOBG, GS 26-56d) und vom 26. April 2023 (GS 27-5).
+[^1]: GS 24-72 mit Änderungen vom 17. November 2021 (KOBG, GS 26-56d), vom 26. April 2023 (GS 27-5) und vom 11. Dezember 2024 (Gegenvorschlag zur Initiative «Wolfs-Initiative – Kantonale Volksinitiative zum Schutz vor Grossraubtieren», GS 27-59).
 [^2]: Abs. 2 Bst. a aufgehoben am 26. April 2023, bisherige Bst. b bis j werden zu Bst. a bis i.
 [^3]: Abs. 2 Bst. a aufgehoben am 26. April 2023, bisherige Bst. b bis e werden zu Bst. a bis d.
 [^4]: Abs. 2 Bst. d in der Fassung vom 26. April 2023.
@@ -821,21 +851,22 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^22]: Bst. f in der Fassung vom 26. April 2023.
 [^23]: Abs. 2 neu eingefügt am 26. April 2023.
 [^24]: Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 26. April 2023.
-[^25]: SRSZ 234.110.
-[^26]: Abs. 1 Bst. a aufgehoben am 17. November 2021; Abs. 1 Bst. g und i bis t sowie Abs. 3 in der Fassung vom, Bst. u neu eingefügt am 26. April 2023.
-[^27]: Neu eingefügt am 26. April 2023.
-[^28]: GS 16-132.
-[^29]: GS 18-1.
-[^30]: SRSZ 771.110.
-[^31]: SRSZ 233.210.
-[^32]: SRSZ 722.111.
-[^33]: SRSZ 722.112.
-[^34]: SRSZ 722.113.
-[^35]: SRSZ 722.114.
-[^36]: SRSZ 722.211.
-[^37]: SRSZ 722.311.
-[^38]: SRSZ 722.313.
-[^39]: SRSZ 722.314.
-[^40]: SRSZ 761.100.
-[^41]: SRSZ 771.110.
-[^42]: 1. Mai 2018 (Abl 2018 689); Änderungen vom 17. November 2021 am 1. April 2022 (Abl 2022 821) und vom 26. April 2023 am 1. Januar 2024 (Abl 2023 2834) in Kraft getreten.
+[^25]: Überschrift in der Fassung vom, Abs. 4 neu eingefügt am 11. Dezember 2024.
+[^26]: SRSZ 234.110.
+[^27]: Abs. 1 Bst. a aufgehoben am 17. November 2021; Abs. 1 Bst. g und i bis t sowie Abs. 3 in der Fassung vom, Bst. u neu eingefügt am 26. April 2023.
+[^28]: Neu eingefügt am 26. April 2023.
+[^29]: GS 16-132.
+[^30]: GS 18-1.
+[^31]: SRSZ 771.110.
+[^32]: SRSZ 233.210.
+[^33]: SRSZ 722.111.
+[^34]: SRSZ 722.112.
+[^35]: SRSZ 722.113.
+[^36]: SRSZ 722.114.
+[^37]: SRSZ 722.211.
+[^38]: SRSZ 722.311.
+[^39]: SRSZ 722.313.
+[^40]: SRSZ 722.314.
+[^41]: SRSZ 761.100.
+[^42]: SRSZ 771.110.
+[^43]: 1. Mai 2018 (Abl 2018 689); Änderungen vom 17. November 2021 am 1. April 2022 (Abl 2022 821), vom 26. April 2023 am 1. Januar 2024 (Abl 2023 2834) und vom 11. Dezember 2024 am 1. September 2026 (RE-SZ19-0000000068) in Kraft getreten.
