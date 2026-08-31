@@ -3,29 +3,31 @@ jurisdiction: "VS"
 number: "414.701"
 title: "Verordnung betreffend das Statut des Personals der Fachhochschule Westschweiz Valais/Wallis"
 lang: "de"
-version: "2022-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/414.701/versions/3577/show_as_json"
+version: "2026-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.701/versions/3668/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19612"
 format: "lexwork"
 ---
 
 414.701
 
-Verordnung<br>betreffend das Statut des Personals der Fachhochschule Westschweiz Valais/Wallis
+Verordnung<br>betreffend das Statut des Personals der Fachhochschule Westschweiz Valais/Wallis \*
 
-vom 16.12.2014 (Stand 01.04.2022)
+(VSP-HES-SO Ws)
+
+vom 16.12.2014 (Stand 01.09.2026)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen Artikel 57 der Kantonsverfassung;
 
-eingesehen die Interkantonale Vereinbarung über die Fachhochschule Westschweiz vom 26. Mai 2011 (HES-SO);
+eingesehen die Interkantonale Vereinbarung über die Fachhochschule Westschweiz (HES-SO) vom 26. Mai 2011;
 
 eingesehen das Gesetz über die Fachhochschule Westschweiz Valais/Wallis vom 16. November 2012;
 
 auf Antrag des für die Bildung zuständigen Departements, \*
 
-verordnet:
+verordnet:[^1]
 
 # 1 Allgemeine Bestimmungen
 
@@ -37,9 +39,7 @@ verordnet:
 
 <sup>1</sup> Die vorliegende Verordnung regelt, unter Vorbehalt der namentlich vom Staatsrat erlassenen Sonderbestimmungen, das Statut aller Angestellten der HES-SO Valais/Wallis.
 
-###### Art. 3 Gleichstellung
-
-<sup>1</sup> Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
+###### Art. 3 \* …
 
 ###### Art. 4 Personalpolitische Grundsätze
 
@@ -67,13 +67,13 @@ verordnet:
 
 <sup>1</sup> Die Dienstverhältnisse des Personals werden durch das öffentliche Recht geregelt.
 
-<sup>2</sup> Die Bestimmungen des Obligationenrechts und die nicht zwingenden Bestimmungen des Bundesgesetzes über die Arbeit vom 13. März 1964 sind bei ausdrücklichem Verweis oder einer Gesetzeslücke als ergänzendes kantonales öffentliches Recht analog anwendbar.
+<sup>2</sup> Für die in der vorliegenden Verordnung nicht geregelten Fälle gelten für das Personal der HES-SO Valais/Wallis sinngemäss die Bestimmungen des Gesetzes über das Personal des Staates Wallis (kGPers) und der Verordnung über das Personal des Staates Wallis (kVPers). \*
 
-<sup>3</sup> Vorbehalten bleiben die zwingenden Bestimmungen des Bundesgesetzes über die Arbeit.
+<sup>3</sup> … \*
 
-###### Art. 6 Sozialpartner
+###### Art. 6 Personalvebände \*
 
-<sup>1</sup> Die anerkannten Personalverbände müssen von der Generaldirektion über die Entscheide und gesetzliche Bestimmungen, die wesentliche Auswirkungen auf das Personal haben, vorgängig informiert und miteinbezogen werden.
+<sup>1</sup> Die anerkannten Personalverbände müssen von der Generaldirektion über die Entscheide und gesetzliche Bestimmungen, die wesentliche Auswirkungen auf das Personal haben, vorgängig informiert und miteinbezogen werden. Ihre Meinungen müssen dem Dossier beigelegt werden. \*
 
 <sup>2</sup> Das mit der Aufsicht über die HES-SO Valais/Wallis beauftragte Departement muss über alle Entscheide informiert werden, die wesentliche Auswirkungen auf das Personal haben.
 
@@ -107,40 +107,37 @@ verordnet:
 
 ###### Art. 11 Organisation der Teilzeitarbeit
 
-<sup>1</sup> Im Rahmen der Vereinbarkeit von Berufs- und Privatleben unterstützt die Generaldirektion die Möglichkeit, den Beschäftigungsgrad der Angestellten anzupassen.
+<sup>1</sup> Im Rahmen der Vereinbarkeit von Berufs- und Privatleben unterstützt die Generaldirektion so weit wie möglich eine Anpassung des Beschäftigungsgrads der Angestellten. \*
 
-<sup>2</sup> Die Anstellungsbehörde kann eine Stelle in mehrere Teilzeitstellen aufteilen, sofern die Organisation der Arbeit dies erlaubt und die Arbeitsleistung der Organisationseinheit nicht beeinträchtigt wird.
+<sup>2</sup> Nach Anhörung des betroffenen Angestellten kann die Anstellungsbehörde eine Stelle in mehrere Teilzeitstellen aufteilen, falls die Arbeitsorganisation dies zulässt und die Effizienz sowie der reibungslose Betrieb der Institution nicht beeinträchtigt werden. \*
 
 <sup>3</sup> Teilzeitangestellte dürfen gegenüber Vollzeitangestellten nicht benachteiligt werden.
 
-<sup>4</sup> Es existiert kein Anrecht auf eine Änderung des Beschäftigungsgrades.
+<sup>4</sup> Unter Vorbehalt gegenteiliger Bestimmungen existiert kein Anrecht auf eine Änderung des Beschäftigungsgrads. \*
 
 ###### Art. 12 Umwandlung und Transfer einer Stelle
 
-<sup>1</sup> Die Generaldirektion ist für die Umwandlung und den Transfer einer Stelle innerhalb der HES-SO Valais/Wallis zuständig, wobei die Annahme durch die Klassifikationskommission vorbehalten bleibt, falls es sich um eine neuzuschaffende Funktion handelt.
+<sup>1</sup> Die Generaldirektion ist für die Umwandlung und den Transfer einer Stelle innerhalb der HES-SO Valais/Wallis zuständig, auf Vormeinung der Klassifikationskommission, falls es sich um eine neu zu schaffende Funktion handelt. \*
 
 ###### Art. 13 Reorganisation
 
 <sup>1</sup> Die Generaldirektion setzt im Rahmen der budgetären Möglichkeiten alle notwendigen Mittel ein, um die Auswirkungen von Reorganisationen zu mindern.
 
-<sup>2</sup> Die folgenden Massnahmen müssen einer Kündigung des Dienstverhältnisses vorausgehen und grundsätzlich integrierender Bestandteil eines jeden Sozialplans sein:
+<sup>2</sup> … \*
 
-- a) Zuteilung einer anderen Stelle für den Angestellten im Rahmen des Möglichen und unter der Bedingung, dass der Angestellte volle Zufriedenheit in Bezug auf die Leistungen und das Verhalten gibt;
-- b) Stellensuche ausserhalb der HES-SO Valais/Wallis für Angestellte, denen eine Kündigung droht;
-- c) Ausbildung und berufliche Weiterbildung;
-- d) Frühpensionierung und Pensionierung.
+<sup>3</sup> … \*
 
-<sup>3</sup> Die Angestellten unterstützen die Bemühungen des Arbeitgebers. Sie beteiligen sich aktiv an den getroffenen Massnahmen und zeigen Initiative, insbesondere bei der Suche nach einer neuen Arbeitsstelle.
-
-<sup>4</sup> Die Generaldirektion entscheidet falls notwendig, für welche Organisationseinheiten ein Sozialplan angewendet werden muss. Zusammen mit den anerkannten Personalverbänden ist sie für die Ausarbeitung und die Unterzeichnung des Sozialplans zuständig.
+<sup>4</sup> Die Generaldirektion entscheidet, falls notwendig, für welche Organisationseinheiten ein Sozialplan angewendet werden muss. Zusammen mit den anerkannten Personalverbänden ist die Generaldirektion für die Ausarbeitung und die Unterzeichnung des Sozialplans zuständig. \*
 
 <sup>5</sup> Jede Reorganisation muss dem mit der Aufsicht über die HES-SO Valais/Wallis beauftragten Departement gemeldet werden.
+
+<sup>6</sup> Darüber hinaus ist Artikel 11 Absätze 2 und 3 kVPers anwendbar. \*
 
 ###### Art. 14 Arbeitsplätze und Pflichtenhefte
 
 <sup>1</sup> Ein informatikgestütztes Organigramm beinhaltet die in der HES-SO Valais/Wallis existierenden Stellen, die Funktion, die Budgetzuteilung, die Vollzeitäquivalenz sowie den Beschäftigungsgrad der Stelleninhaber.
 
-<sup>2</sup> Alle Angestellten verfügen über ein unterschriebenes Pflichtenheft, in dem insbesondere die Funktionsbezeichnung, die Hauptaufgaben, die Verantwortungsbereiche und die finanziellen Kompetenzen sowie die hierarchische Unterordnung und die Stellvertretung festgelegt sind. \*
+<sup>2</sup> Alle Angestellten verfügen über ein unterschriebenes Pflichtenheft, in dem insbesondere die Funktionsbezeichnung, die Hauptaufgaben, die Verantwortungsbereiche und die finanziellen Kompetenzen sowie die hierarchische Unterordnung festgelegt sind. \*
 
 <sup>3</sup> In der Stellenbeschreibung sind grundsätzlich alle Bestandteile eines Pflichtenheftes sowie zusätzlich das Anforderungsprofil des Stelleninhabers enthalten.
 
@@ -255,7 +252,7 @@ verordnet:
 
 ###### Art. 33 Stellenausschreibung und Stellenbeschreibung
 
-<sup>1</sup> Bevor eine neue oder eine vakante Stelle besetzt wird, müssen die Anstellungsbehörde und der direkte Vorgesetzte die Stellenbedarfsentwicklung und die damit verbundenen organisatorischen und persönlichen Massnahmen prüfen.
+<sup>1</sup> Bevor eine neue Stelle besetzt oder eine vakante Stelle neu besetzt wird, müssen die Anstellungsbehörde und der direkte Vorgesetzte die Stellenbedarfsentwicklung und die damit verbundenen organisatorischen und personellen Massnahmen prüfen. \*
 
 <sup>2</sup> Die Generaldirektion definiert und garantiert einen methodischen und standardisierten Stellenausschreibungsprozess.
 
@@ -321,7 +318,7 @@ verordnet:
 - a) die Art der Anstellung (provisorisch, befristet, unbefristet);
 - b) die Dauer der Probezeit;
 - c) die zugeteilte Stelle;
-- d) den Beschäftigungsgrad, gegebenenfalls die möglichen Schwankungen (Unter-/Obergrenze);
+- d) \* den Beschäftigungsgrad, gegebenenfalls mögliche Schwankungen (Unter-/Obergrenze);
 - e) das Datum des Stellenantritts;
 - f) die Besoldungsklasse sowie die anfängliche Erhöhung;
 - g) die Aufnahme in die Pensionskasse;
@@ -331,19 +328,13 @@ verordnet:
 
 <sup>1</sup> Die Mitglieder der Generaldirektion und des Lehrkörpers werden auf unbefristete Zeit angestellt und unterliegen einer Probezeit von grundsätzlich 2 Jahren. \*
 
-<sup>2</sup> Ihre Anstellung auf Probe als solche kann, sofern hinreichende Gründe vorhanden sind, für maximal ein Jahr verlängert werden.
+<sup>2</sup> Die Probezeit kann, sofern dies durch hinreichende Gründe gerechtfertigt wird, um maximal ein Jahr verlängert werden. \*
 
-<sup>3</sup> Während der Dauer der Probezeit des in Absatz 1 erwähnten Personals ist die Kündigung von beiden Seiten auf Ende des akademischen Jahrs unter Einhaltung einer Kündigungsfrist von 3 Monaten zulässig.
+<sup>3</sup> … \*
 
-###### Art. 37a \* Probezeit für den Mittelbau und das administrative und technische Personal
+###### Art. 37a \* …
 
-<sup>1</sup> Die Mitglieder des Mittelbaus und das administrative und technische Personal unterliegen einer Probezeit von 3 Monaten. Nach Ablauf der Probezeit wird die Anstellung de facto unbefristet, unter Vorbehalt einer Kündigung.
-
-<sup>2</sup> Bei Zweifeln über die Eignung, die Leistung oder das Verhalten des Angestellten kann die Anstellungsbehörde entscheiden, die Probezeit um maximal 3 Monate zu verlängern.
-
-<sup>3</sup> Im Verlaufe der Probezeit findet mit dem zuständigen Vorgesetzten ein Beurteilungsgespräch statt.
-
-###### Art. 38 Anstellung auf unbefristete Zeit
+###### Art. 38 Unbefristete Anstellung der Generaldirektion und des Lehrkörpers \*
 
 <sup>1</sup> Die zuständige Behörde teilt der betroffenen Person aus der Generaldirektion oder dem Lehrkörper gestützt auf den Bericht ihres Vorgesetzten bis spätestens 3 Monate vor Ablauf der Probezeit folgendes mit:
 
@@ -351,11 +342,19 @@ verordnet:
 - b) Verlängerung der Anstellung auf Probe;
 - c) Entscheid über die Auflösung des Dienstverhältnisses.
 
+###### Art. 38a \* Probezeit für den Mittelbau und das administrative und technische Personal und unbefristete Anstellung
+
+<sup>1</sup> Die Mitglieder des Mittelbaus und des administrativen und technischen Personals, die auf unbefristete Zeit angestellt sind, unterliegen einer Probezeit von 3 Monaten. Nach Ablauf der Probezeit wird die Anstellung de facto unbefristet, unter Vorbehalt einer Kündigung.
+
+<sup>2</sup> Bei Zweifeln über die Eignung, die Leistung oder das Verhalten des Angestellten kann die Anstellungsbehörde entscheiden, die Probezeit um maximal 3 Monate zu verlängern.
+
+<sup>3</sup> Im Verlaufe der Probezeit findet mit dem zuständigen Vorgesetzten ein Beurteilungsgespräch statt.
+
 ###### Art. 39 \* …
 
 ###### Art. 40 Erhöhung des Beschäftigungsgrads
 
-<sup>1</sup> Die Anstellungsbehörde kann den Beschäftigungsgrad eines Angestellten nach Absprache mit diesem und dessen Vorgesetzten erhöhen, sofern die budgetären Möglichkeiten dies erlauben.
+<sup>1</sup> Die Anstellungsbehörde kann den Beschäftigungsgrad eines Angestellten nach Absprache mit diesem und dessen Vorgesetztem erhöhen, sofern der Bedarf es rechtfertigt und die budgetären Möglichkeiten es erlauben. \*
 
 <sup>2</sup> Falls mehrere Teilzeitangestellte der HES-SO Valais/Wallis das entsprechende Profil besitzen und ihren Beschäftigungsgrad erhöhen möchten, muss diese Stelle innerhalb der Schule intern ausgeschrieben werden.
 
@@ -378,7 +377,7 @@ verordnet:
 
 <sup>1</sup> Während der Probezeit kann die Anstellung von beiden Seiten nur wie folgt gekündigt werden:
 
-- a) auf Ende des akademischen Jahrs unter Einhaltung einer Kündigungsfrist von 3 Monaten für die Mitglieder der Generaldirektion und des Lehrkörpers;
+- a) \* auf Ende eines Monats unter Einhaltung einer Kündigungsfrist von 3 Monaten für die Mitglieder der Generaldirektion und des Lehrkörpers;
 - b) auf Ende eines Monats unter Einhaltung einer Kündigungsfrist von 2 Wochen für alle anderen Angestellten.
 
 ###### Art. 44 Ordentliche Kündigung einer unbefristeten Anstellung durch den Angestellten
@@ -386,7 +385,7 @@ verordnet:
 <sup>1</sup> Nach der Probezeit kann der Angestellte seine Kündigung wie folgt einreichen:
 
 - a) \* unter Wahrung einer Frist von 6 Monaten auf Ende eines Monats, falls er Mitglied der Generaldirektion oder des Lehrkörpers ist;
-- b) \* unter Wahrung einer Frist von 3 Monaten auf Ende eines akademischen Jahres, falls er Lehrbeauftragter ist – andernfalls wird die Verlängerung als stillschweigend erachtet;
+- b) \* unter Wahrung einer Frist von 3 Monaten auf Ende eines akademischen Jahres, falls er Lehrbeauftragter ist;
 - c) \* unter Wahrung einer Frist von 3 Monaten auf Ende eines Monats, falls er zum übrigen Personal gehört.
 
 <sup>2</sup> Unter Wahrung derselben Frist hat der Angestellte das Recht auf Rücktritt nach Erreichen des vorzeitigen Rücktrittsalters gemäss den Bestimmungen der PKWAL.
@@ -395,11 +394,11 @@ verordnet:
 
 ###### Art. 45 Ordentliche Kündigung einer unbefristeten Anstellung durch die zuständige Behörde
 
-<sup>1</sup> Bei unbefristeten Anstellungen kann die zuständige Behörde das Arbeitsverhältnis nach der Probezeit aus stichhaltigen objektiven Gründen unter Wahrung der unter Artikel 44 Absatz 1 erwähnten Kündigungsfristen kündigen.
+<sup>1</sup> Bei unbefristeten Anstellungen kann die zuständige Behörde das Arbeitsverhältnis nach der Probezeit aus stichhaltigen objektiven Gründen unter Wahrung der in Artikel 44 Absatz 1 dieser Verordnung genannten Fristen kündigen. \*
 
 <sup>2</sup> Ein solcher Kündigungsgrund besteht insbesondere in folgenden Fällen:
 
-- a) wiederholte oder dauerhafte Mängel in der Leistung und/oder im Verhalten;
+- a) \* wiederholte oder dauerhafte Mängel in der Leistung und/oder im Verhalten trotz der vom Arbeitgeber ergriffenen Massnahmen;
 - b) mangelnde Eignung oder Fähigkeit, die mit der Funktion verbundenen Aufgaben zu erfüllen;
 - c) Wegfall einer der Anstellungsbedingungen gemäss Verordnung oder Anstellungsentscheid.
 
@@ -417,24 +416,24 @@ verordnet:
 
 ###### Art. 47 Auflösung des Dienstverhältnisses aus Altersgründen
 
-<sup>1</sup> Das Dienstverhältnis endet am Ende des Monats, in dem der Angestellte das gesetzliche AHV-Alter erreicht. \*
+<sup>1</sup> Das Dienstverhältnis endet am Ende des Monats, in dem der Angestellte das AHV-Referenzalter erreicht. \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Im Falle eines besonderen Bedürfnisses (angespannter Arbeitsmarkt, gesuchtes Profil usw.) und falls der Angestellte volle Zufriedenheit in Bezug auf das Verhalten und die erbrachten Leistungen gibt, kann die Anstellungsbehörde das Arbeitsverhältnis ganz oder teilweise über das gesetzliche AHV-Alter hinaus, aber im Maximum bis zur Vollendung des 70. Lebensjahres verlängern. In diesem Falle kann der Angestellte wählen, ob die Besoldung um den Betrag der von PKWAL bezahlten Renten reduziert werden soll oder ob die von PKWAL bezahlte Rente bis zum Anstellungsende aufgeschoben werden soll. Der Antrag auf Verlängerung der Anstellung muss 6 Monate vor Erreichen des gesetzlichen AHV-Alters gestellt werden. Der Entscheid gilt für ein Jahr und kann auf Antrag des Angestellten jährlich erneuert werden. \*
+<sup>3</sup> Im Falle eines besonderen Bedürfnisses (angespannter Arbeitsmarkt, gesuchtes Profil usw.) und falls der Angestellte volle Zufriedenheit in Bezug auf das Verhalten und die erbrachten Leistungen gibt, kann die Anstellungsbehörde das Ar-beitsverhältnis ganz oder teilweise über das AHV-Referenzalter hinaus, aber höchstens bis zur Vollendung des 70. Lebensjahres verlängern. In diesem Falle kann der Angestellte wählen, ob die Besoldung um den Betrag der von der PKWAL bezahlten Renten reduziert werden soll oder ob die von der PKWAL bezahlte Rente bis zum Anstellungsende aufgeschoben werden soll. Der Antrag auf Verlängerung der Anstellung muss 6 Monate vor Erreichen des AHV-Referenzalters gestellt werden und der Entscheid gilt für höchstens ein Jahr und kann auf Antrag des Angestellten jährlich erneuert werden. \*
 
 <sup>4</sup> … \*
 
 <sup>5</sup> … \*
 
-###### Art. 47a \* Versetzung in den vorzeitigen Ruhestand durch die Anstellungsbehörde
+###### Art. 47a \* Versetzung in den Ruhestand durch die Anstellungsbehörde \*
 
-<sup>1</sup> Die Anstellungsbehörde kann einen Mitarbeitenden, der das 62. Lebensjahr vollendet hat, unter folgenden alternativen Bedingungen, ganz oder teilweise in den vorzeitigen Ruhestand versetzen:
+<sup>1</sup> Die Anstellungsbehörde kann einen Angestellten, der das 62. Lebensjahr vollendet hat, unter folgenden alternativen Bedingungen, ganz oder teilweise in den Ruhestand versetzen: \*
 
 - a) Mängel in der Leistung und/oder beim Verhalten, oder
 - b) mangelnde Eignung oder Fähigkeit, die mit der Funktion verbundenen Aufgaben zu erfüllen, oder
 - c) fehlende Motivation, oder
-- d) Beeinträchtigung der geistigen und/oder körperlichen Gesundheit, oder
+- d) \* ärztlich attestierte Beeinträchtigung der geistigen und/oder körperlichen Gesundheit, oder
 - e) Weigerung, an obligatorischen Schulungen teilzunehmen, die für die Ausübung der Funktion erforderlich sind, oder
 - f) Aufhebung oder Änderung der Stelle.
 
@@ -446,7 +445,11 @@ verordnet:
 
 <sup>3</sup> Die Kündigungsfrist beträgt 6 Monate auf Ende eines Monats.
 
-<sup>4</sup> Unter Vorbehalt des nachfolgenden Absatzes hat der Angestellte, dessen Dienstverhältnis aufgehoben wird, Anspruch auf eine Entschädigung, die aufgrund des Alters und der Anzahl Dienstjahre berechnet wird und deren Betrag höchstens einem Jahresgehalt entspricht.
+<sup>4</sup> Unter Vorbehalt der Absätze 4<sup>bis</sup> und 5 hat der Angestellte, dessen Dienstverhältnis gekündigt wird, Anspruch auf eine Entschädigung, die auf der Grundlage des Alters und der Anzahl Dienstjahre berechnet wird und deren Betrag höchstens einem Gehalt von 6 Monaten entspricht. \*
+
+<sup>4<sup>bis</sup></sup> Die Entschädigung wird anteilig gekürzt oder gestrichen, wenn der Angestellte während der Entschädigungsdauer eine neue Stelle findet. \*
+
+<sup>4<sup>ter</sup></sup> Die Entschädigung, die höchstens einem Gehalt von 6 Monaten entspricht, wird unter Berücksichtigung einer allfälligen Leistungsprämie sowie des durchschnittlichen Beschäftigungsgrads während der letzten 5 Jahre festgelegt (analoge Anwendung der für den Staat Wallis geltenden Tabelle). Der 13. Monatslohn und die allfälligen Zulagen oder Entschädigungen werden für die Berechnung der Entschädigung nicht berücksichtigt. Diese Entschädigung, die in einer einzigen Summe ausbezahlt wird, unterliegt den Sozialversicherungsabzügen (mit Ausnahme der beruflichen Vorsorge). \*
 
 <sup>5</sup> Die Entschädigung ist nicht geschuldet, wenn der Angestellte das Angebot einer Stelle, deren Entlöhnung jener der aufgehobenen Stelle entspricht, ausgeschlagen hat, oder wenn die Anstellungsbehörde dem Angestellten eine Stelle mit vergleichbaren Bedingungen wie bisher bei einem anderen öffentlichen oder privaten Arbeitgeber verschafft hat.
 
@@ -492,9 +495,11 @@ verordnet:
 
 <sup>1</sup> Erweist sich eine Kündigung als rechtlich unbegründet, wird der Angestellte wieder in die Funktion eingegliedert, falls er selbst und die Anstellungsbehörde dieser Wiedereingliederung zustimmen.
 
-<sup>2</sup> Verweigert eine der Parteien die Wiedereingliederung, hat der Angestellte Anspruch auf eine Entschädigung, die aufgrund des Alters und der Anzahl Dienstjahre berechnet wird, und deren Betrag höchstens einem Jahresgehalt entspricht, falls der Arbeitgeber die Wiedereingliederung ablehnt bzw. Anspruch auf höchstens 6 Monatsgehälter, falls der Angestellte seine Wiedereingliederung ablehnt.
+<sup>2</sup> Verweigert eine der Parteien die Wiedereingliederung, hat der Angestellte Anspruch auf eine Entschädigung, die auf der Grundlage des Alters und der Anzahl Dienstjahre berechnet wird, und deren Betrag höchstens einem Gehalt von 6 Monaten entspricht, falls der Arbeitgeber die Wiedereingliederung ablehnt beziehungsweise auf höchstens 4 Monatsgehälter, falls der Angestellte seine Wiedereingliederung ablehnt. \*
 
-<sup>3</sup> Die Höhe der Entschädigung legt die Anstellungsbehörde im Rahmen des vorangehenden Absatzes des vorliegenden Artikels und der betreffenden Rechentabelle (vgl. Beilage) fest.
+<sup>3</sup> Die Höhe der Entschädigung legt die Anstellungsbehörde im Rahmen des vo-rangehenden Absatzes des vorliegenden Artikels und der betreffenden Tabelle fest. \*
+
+<sup>4</sup> Die Bezahlung einer Entschädigung, die höchstens einem Gehalt von 6 Monaten entspricht und die bei einer rechtlich unbegründeten Kündigung entrichtet wird, erfolgt nur bei einer rechtskräftigen Verfügung einer Verwaltungsbehörde oder eines Gerichts, in der die Rechtswidrigkeit dieser Kündigung festgestellt wird. Der monatliche Bruttolohn wird unter Berücksichtigung einer allfälligen Leistungsprämie sowie des durchschnittlichen Beschäftigungsgrades während der letzten 5 Jahre festgelegt (analoge Anwendung der für den Staat Wallis gelten-den Tabelle). Der 13. Monatslohn und die allfälligen Zulagen oder Entschädigungen werden bei der Berechnung der Entschädigung nicht berücksichtigt. Diese Entschädigung, die in einer einzigen Summe ausbezahlt wird, unterliegt nicht den Sozialversicherungsabzügen (einschliesslich der beruflichen Vorsorge). \*
 
 ###### Art. 55 Abänderung und Auflösung einer Anstellung mit einem öffentlich-rechtlichen Vertrag
 
@@ -540,7 +545,7 @@ verordnet:
 
 ###### Art. 60 Arbeitsformen
 
-<sup>1</sup> Die Generaldirektion kann verschiedene Arbeitsformen vorsehen, an die sich der Angestellte zu halten hat.
+<sup>1</sup> Die Generaldirektion kann verschiedene Arbeitsformen wie Telearbeit vorsehen, an die sich der Angestellte zu halten hat. Diese Elemente werden in einem Reglement der Generaldirektion beschrieben. \*
 
 ###### Art. 61 Zuwendungen Dritter
 
@@ -548,11 +553,13 @@ verordnet:
 
 ###### Art. 62 Geschenke oder andere Vorteile
 
-<sup>1</sup> Dem Angestellten ist es untersagt, für sich oder für andere Geschenke oder sonstige Vorteile zu beanspruchen, anzunehmen oder sich versprechen zu lassen, wenn dies auf Grund seiner amtlichen Stellung geschieht.
+<sup>1</sup> Die Annahme von Geschenken oder anderen Vorteilen von geringem Wert gilt nicht als Annahme eines Geschenks oder Vorteils im Sinne des Gesetzes. Als Geschenke oder Vorteile von geringem Wert gelten Höflichkeitsgeschenke, deren Marktwert gesamthaft 200 Franken nicht übersteigt. \*
 
 <sup>2</sup> Es ist ihm überdies untersagt, sich an Warenlieferungen, Submissionen oder Werken, die die HES-SO Valais/Wallis, den Staat Wallis oder seine Anstalten betreffen, mittelbar oder unmittelbar zu beteiligen.
 
 <sup>3</sup> Vorbehalten bleiben die Vorteile und die Leistungen im Zusammenhang mit der Zugehörigkeit zu einem Personalverband.
+
+<sup>4</sup> Die Generaldirektion erlässt die nötigen Bestimmungen in Form von Weisungen. \*
 
 ###### Art. 63 Unterstützung für die Wirtschaft, Organisationen und sozialmedizinischen, kulturellen und wissenschaftlichen Institutionen
 
@@ -576,7 +583,7 @@ verordnet:
 
 <sup>3</sup> Der gewählte Angestellte muss die Anstellungsbehörde von seiner Wahl und von seiner Annahme der Wahl unterrichten.
 
-<sup>4</sup> Die Anstellungsbehörde beschliesst für das betroffene Personal die notwendigen Massnahmen aufgrund einer allfälligen tatsächlichen oder rechtlichen Unvereinbarkeit.
+<sup>4</sup> Die Anstellungsbehörde beschliesst für das betroffene Personal die notwendigen Massnahmen aufgrund einer allfälligen tatsächlichen oder rechtlichen Unvereinbarkeit gemäss dem Gesetz über die Unvereinbarkeiten (GU) und seiner Verordnung. \*
 
 <sup>5</sup> Die Anstellungsbehörde regelt den Sonderurlaub für die Angestellten, die ein öffentliches Amt bekleiden.
 
@@ -586,7 +593,7 @@ verordnet:
 
 <sup>2</sup> Die Anstellungsbehörde kann verlangen, dass der Angestellte sich bei der Anstellung oder während der Anstellungsdauer einer ärztlichen Untersuchung unterzieht, wenn ein triftiger Grund diese Massnahme rechtfertigt, dies unter Vorbehalt der Bestimmungen über den Schutz der Persönlichkeit. Eine solche Massnahme kann namentlich bei wiederholter Abwesenheit, Verdacht auf Missbrauch oder Sucht, bei erheblichem Leistungsabfall und unangebrachtem Verhalten getroffen werden.
 
-<sup>3</sup> Die Weigerung des Angestellten, sich bei der Anstellung oder später dieser ärztlichen Untersuchung zu unterziehen, kann ein Grund für eine sofortige Auflösung der Anstellung darstellen.
+<sup>3</sup> Die Weigerung des Angestellten, sich bei der Anstellung oder später dieser ärztlichen Untersuchung zu unterziehen, kann einen Grund für administrative Massnahmen bis hin zu einer sofortigen Auflösung der Anstellung darstellen. \*
 
 <sup>4</sup> Der arbeitsunfähige Angestellte, dessen Lohnanspruch bald zu Ende geht, muss sich einer medizinischen Untersuchung durch den Vertrauensarzt von PKWAL unterziehen.
 
@@ -641,7 +648,7 @@ verordnet:
 - c) unterstützt sie falls nötig Angestellte, welche die Pflicht haben eventuelle Straftaten, welche von Amtes wegen geahndet werden, zur Anzeige zu bringen;
 - d) trifft sie alle Massnahmen, um den Schutz der persönlichen Daten zu gewährleisten;
 - e) stellt sie den Angestellten einen Rechtsschutz zur Verfügung;
-- f) bietet sie ihren Mitarbeitenden Unterstützungs-, Hilfs- und Beratungsleistungen an.
+- f) \* bietet sie den Mitarbeitenden interne oder externe Unterstützungs-, Hilfs- und Beratungsleistungen an.
 
 <sup>3</sup> Der Angestellte, der Opfer eines widerrechtlichen Angriffs durch andere Angestellte der HES-SO Valais/Wallis wurde, hat auf seinen Wunsch Parteistellung im Disziplinarverfahren gegen den Urheber des Angriffs.
 
@@ -663,6 +670,14 @@ verordnet:
 <sup>3</sup> Um diese Massnahmen umzusetzen, stattet sich die HES-SO Valais/Wallis mit den entsprechenden internen und externen Kompetenzen aus (z.B. in den Bereichen der Ergonomie, der Gesundheit, der Hygiene, der Sicherheit und der Arbeitsmedizin).
 
 <sup>4</sup> Die Generaldirektion erlässt die nötigen Bestimmungen.
+
+###### Art. 72a \* Meldung von Unregelmässigkeiten und Missständen
+
+<sup>1</sup> Die Angestellten melden der Whistleblowing-Stelle der HES-SO Valais/Wallis Unregelmässigkeiten und Missstände, von denen sie in Ausübung ihrer Tätigkeit Kenntnis erhalten haben. Hinweise Dritter dürfen nur dann gemeldet werden, wenn ausreichende Beweise vorliegen oder die Tatsachen glaubhaft behauptet werden.
+
+<sup>2</sup> Die Whistleblowing-Stelle der HES-SO Valais/Wallis ermittelt den Sachverhalt und ergreift die notwendigen Massnahmen. Sie gewährleistet insbesondere die Anonymität der Angestellten.
+
+<sup>3</sup> Niemand darf beruflich benachteiligt werden, weil er gutgläubig eine Unregelmässigkeit gemeldet hat.
 
 ###### Art. 73 Sozialberatung
 
@@ -745,7 +760,7 @@ verordnet:
 
 <sup>2</sup> Auf ausdrücklichen Wunsch des Angestellten kann das Zeugnis nur über die Art und die Dauer des Dienstverhältnisses Auskunft geben.
 
-<sup>3</sup> Vor dem Austritt des Angestellten teilt der Vorgesetzte der HR-Abteilung die für das Erstellen des Arbeitszeugnisses nötigen Angaben mit. Er führt mit dem Angestellten ein Austrittsgespräch. Ein Angestellter der HR-Abteilung kann mit dem Angestellten ebenfalls ein Austrittsgespräch führen.
+<sup>3</sup> Vor dem Austritt des Angestellten teilt der Vorgesetzte der HR-Abteilung die für das Erstellen des Arbeitszeugnisses nötigen Angaben mit. Er führt mit dem An-gestellten ein Austrittsgespräch. Ein Angestellter der HR-Abteilung kann mit dem Angestellten bei Bedarf ebenfalls ein Austrittsgespräch führen. \*
 
 <sup>4</sup> Das Arbeitszeugnis wird grundsätzlich durch den Vorgesetzten beim Austrittsgespräch übergeben.
 
@@ -825,19 +840,15 @@ verordnet:
 
 <sup>1</sup> Die beim Inkrafttreten der Änderung der vorliegenden Verordnung hängigen Verfahren werden nach altem Recht zu Ende geführt.
 
-# A1 Anhang 1 zu Artikel 54
+# A1 … \*
 
-###### Art. A1-1
-
-<sup>1</sup> Betrag der Entschädigung in Lohnmonaten (vgl. Anhang).
-
-<sup>2</sup> Bedingungen und Berechnungsgrundlage: Die Bezahlung einer Entschädigung, welche bei einer rechtlich unbegründeten Kündigung entrichtet wird, erfolgt nur bei einer sich in Kraft befindenden Verfügung einer Verwaltungsbehörde oder eines Gerichtes. Der monatliche Bruttolohn wird unter Berücksichtigung einer allfälligen Leistungsprämie sowie des durchschnittlichen Anstellungsgrades während der 5 letzten Jahre festgelegt. Der 13. Monatslohn und die allfälligen Zulagen und Entschädigungen werden bei der Berechnung der Entschädigung nicht berücksichtigt. Diese Entschädigung, die in einer einzigen Summe ausbezahlt wird, unterliegt nicht den Abzügen durch die Sozialversicherungen einschliesslich der beruflichen Vorsorge).
+###### Art. A1-1 \* …
 
 CSW BO/Abl. 52/2014
 
 # Anhänge
 
-- [Anhang 1: Tabelle](https://lex.vs.ch/api/annex_document_dictionaries/3816)
+- [Anhang 1: Tabelle](#)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -881,16 +892,83 @@ CSW BO/Abl. 52/2014
 | 30.03.2022 | 01.04.2022 | Art. 67a | eingefügt | RO/AGS 2022-028 |
 | 30.03.2022 | 01.04.2022 | Titel T1 | eingefügt | RO/AGS 2022-028 |
 | 30.03.2022 | 01.04.2022 | Art. T1-1 | eingefügt | RO/AGS 2022-028 |
+| 02.12.2026 | 01.09.2026 | Erlasstitel | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Ingress | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 3 | aufgehoben | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 5 Abs. 2 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 5 Abs. 3 | aufgehoben | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 6 | Titel geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 6 Abs. 1 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 11 Abs. 1 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 11 Abs. 2 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 11 Abs. 4 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 12 Abs. 1 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 13 Abs. 2 | aufgehoben | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 13 Abs. 3 | aufgehoben | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 13 Abs. 4 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 13 Abs. 6 | eingefügt | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 14 Abs. 2 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 33 Abs. 1 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 36 Abs. 1, d) | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 37 Abs. 2 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 37 Abs. 3 | aufgehoben | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 37a | aufgehoben | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 38 | Titel geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 38a | eingefügt | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 40 Abs. 1 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 43 Abs. 1, a) | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 44 Abs. 1, b) | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 45 Abs. 1 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 45 Abs. 2, a) | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 47 Abs. 1 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 47 Abs. 3 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 47a | Titel geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 47a Abs. 1 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 47a Abs. 1, d) | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 48 Abs. 4 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 48 Abs. 4<sup>bis</sup> | eingefügt | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 48 Abs. 4<sup>ter</sup> | eingefügt | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 54 Abs. 2 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 54 Abs. 3 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 54 Abs. 4 | eingefügt | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 60 Abs. 1 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 62 Abs. 1 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 62 Abs. 4 | eingefügt | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 65 Abs. 4 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 66 Abs. 3 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 71 Abs. 2, f) | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 72a | eingefügt | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. 81 Abs. 3 | geändert | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Titel A1 | aufgehoben | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Art. A1-1 | aufgehoben | RO/AGS 2026-135 |
+| 02.12.2026 | 01.09.2026 | Anhang 1 | aufgehoben | RO/AGS 2026-135 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | BO/Abl. 52/2014 |
+| Erlasstitel | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
 | Ingress | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Ingress | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 3 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-135 |
+| Art. 5 Abs. 2 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 5 Abs. 3 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-135 |
+| Art. 6 | 02.12.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-135 |
+| Art. 6 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 11 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 11 Abs. 2 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 11 Abs. 4 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 12 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 13 Abs. 2 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-135 |
+| Art. 13 Abs. 3 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-135 |
+| Art. 13 Abs. 4 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 13 Abs. 6 | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-135 |
 | Art. 14 Abs. 2 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 14 Abs. 2 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
 | Art. 20 Abs. 1 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 27 | 30.03.2022 | 01.04.2022 | aufgehoben | RO/AGS 2022-028 |
+| Art. 33 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
 | Art. 33 Abs. 3 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 33 Abs. 4 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 33 Abs. 4, a) | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
@@ -899,28 +977,63 @@ CSW BO/Abl. 52/2014
 | Art. 33 Abs. 5 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 33a | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
 | Art. 35 Abs. 2 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 36 Abs. 1, d) | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
 | Art. 37 | 30.03.2022 | 01.04.2022 | Titel geändert | RO/AGS 2022-028 |
 | Art. 37 Abs. 1 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 37 Abs. 2 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 37 Abs. 3 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-135 |
 | Art. 37a | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 37a | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-135 |
+| Art. 38 | 02.12.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-135 |
+| Art. 38a | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-135 |
 | Art. 39 | 30.03.2022 | 01.04.2022 | aufgehoben | RO/AGS 2022-028 |
+| Art. 40 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
 | Art. 42 Abs. 1, a) | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 43 Abs. 1, a) | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
 | Art. 44 Abs. 1, a) | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 44 Abs. 1, b) | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 44 Abs. 1, b) | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
 | Art. 44 Abs. 1, c) | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 45 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 45 Abs. 2, a) | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
 | Art. 45 Abs. 3 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 47 Abs. 1 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 47 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
 | Art. 47 Abs. 2 | 30.03.2022 | 01.04.2022 | aufgehoben | RO/AGS 2022-028 |
 | Art. 47 Abs. 3 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 47 Abs. 3 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
 | Art. 47 Abs. 4 | 30.03.2022 | 01.04.2022 | aufgehoben | RO/AGS 2022-028 |
 | Art. 47 Abs. 5 | 30.03.2022 | 01.04.2022 | aufgehoben | RO/AGS 2022-028 |
 | Art. 47a | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 47a | 02.12.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-135 |
+| Art. 47a Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 47a Abs. 1, d) | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 48 Abs. 4 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 48 Abs. 4<sup>bis</sup> | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-135 |
+| Art. 48 Abs. 4<sup>ter</sup> | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-135 |
 | Art. 53 Abs. 2<sup>bis</sup> | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
 | Art. 53 Abs. 2<sup>ter</sup> | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
 | Art. 53 Abs. 3 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 54 Abs. 2 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 54 Abs. 3 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 54 Abs. 4 | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-135 |
+| Art. 60 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 62 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 62 Abs. 4 | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-135 |
+| Art. 65 Abs. 4 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 66 Abs. 3 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
 | Art. 67 Abs. 2 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 67 Abs. 3 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 67 Abs. 4 | 17.08.2016 | 01.09.2016 | geändert | BO/Abl. 35/2016 |
 | Art. 67 Abs. 4 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 67a | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 71 Abs. 2, f) | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
+| Art. 72a | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-135 |
+| Art. 81 Abs. 3 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-135 |
 | Titel T1 | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
 | Art. T1-1 | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Titel A1 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-135 |
+| Art. A1-1 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-135 |
+| Anhang 1 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-135 |
+
+[^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
