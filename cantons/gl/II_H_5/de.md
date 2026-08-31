@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II H/5"
 title: "Verordnung über das elektronische Verwaltungsverfahren"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249140/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34760"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II H/5
 Verordnung über das elektronische
 Verwaltungsverfahren
 (EVRV)
-Vom 20. August 2024 (Stand 1. Januar 2025)
+Vom 20. August 2024 (Stand 1. September 2026)
 
 Der Regierungsrat,
 gestützt auf das Gesetz über die digitale Verwaltung (DVG)1) und das
@@ -351,6 +351,16 @@ Inhalt geändert
 
 SBE 2024 34
 
+18.08.2026
+
+01.09.2026
+
+Anhang 1
+
+Inhalt geändert
+
+SBE 2026 40
+
 7
 
 II H/5
@@ -375,6 +385,16 @@ Anhang 1
 Inhalt geändert
 
 SBE 2024 34
+
+Anhang 1
+
+18.08.2026
+
+01.09.2026
+
+Inhalt geändert
+
+SBE 2026 40
 
 8
 
@@ -433,8 +453,12 @@ Verein Swissdec, Fluhmattstrasse 1, 6004 Luzern
 SwissdecAdapter
 
 Dr. Tax Professional und Privat
+cymo-ebau
 
 Ringler Informatik AG, Baarermattstrasse 10, 6340 Baar
+Gemdat AG, House of IT,
+Bahnhofstrasse 6, 9000
+St. Gallen
 
 Anerkennungsbeschluss
 20. August 2024
@@ -461,6 +485,7 @@ Elektronische Rechnungszustellung
 Empfang von Lohnausweisen und
 Quellensteuer-Abrechnungen
 Elektronische Einreichung der Steuererklärung
+Elektronische Einreichung von Baugesuchen
 
 29. Oktober 2024
 
@@ -479,3 +504,5 @@ Elektronische Einreichung der Steuererklärung
 20. August 2024
 
 29. Oktober 2024
+
+18. August 2026
