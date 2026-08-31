@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "414.702"
 title: "Verordnung betreffend die Besoldung des Personals der Fachhochschule Westschweiz Valais/Wallis"
 lang: "de"
-version: "2022-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/414.702/versions/3023/show_as_json"
+version: "2026-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.702/versions/3669/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19606"
 format: "lexwork"
 ---
 
 414.702
 
-Verordnung<br>betreffend die Besoldung des Personals der Fachhochschule Westschweiz Valais/Wallis
+Verordnung<br>betreffend die Besoldung des Personals der Fachhochschule Westschweiz Valais/Wallis \*
 
-vom 16.12.2014 (Stand 01.04.2022)
+(VBP-HES-SO Ws)
+
+vom 16.12.2014 (Stand 01.09.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -53,7 +55,7 @@ verordnet:
 
 ###### Art. 5 Anspruch
 
-<sup>1</sup> Der Angestellte hat Anspruch auf eine Besoldung. Diese wird mit Ausnahme des dreizehnten Monatslohns am Monatsende ausbezahlt und setzt sich zusammen aus:
+<sup>1</sup> Der Angestellte hat Anspruch auf eine Besoldung. Diese wird mit Ausnahme des 13. Monatslohns und der Leistungsprämie am Monatsende ausbezahlt und setzt sich zusammen aus: \*
 
 - a) Grundbesoldung;
 - b) Erfahrungsanteile/individuelle Erhöhung aufgrund der Leistung;
@@ -84,7 +86,7 @@ verordnet:
 
 ###### Art. 8 Besoldung bei Krankheit
 
-<sup>1</sup> Jede krankheitsbedingte Abwesenheit des Angestellten ist durch eine Krankheitsmeldung (ab dem 3. Tag durch ein ärztliches Zeugnis) zu rechtfertigen.
+<sup>1</sup> Jede krankheitsbedingte Abwesenheit ist nach 3 Abwesenheitstagen durch ein ärztliches Zeugnis zu rechtfertigen. \*
 
 <sup>2</sup> Die HES-SO Valais/Wallis schliesst für das unter Artikel 1 der vorliegenden Verordnung aufgeführte Personal eine Krankentaggeldversicherung ab.
 
@@ -102,7 +104,7 @@ verordnet:
 
 <sup>1</sup> Die HES-SO Valais/Wallis schliesst für das unter Artikel 1 der vorliegenden Verordnung aufgeführte Personal eine Taggeldversicherung bei Unfall ab.
 
-<sup>1<sup>bis</sup></sup> Jede Abwesenheit infolge Unfall des Angestellten ist durch eine Unfallmeldung (ab dem 3. Tag durch ein ärztliches Zeugnis) zu rechtfertigen. \*
+<sup>1<sup>bis</sup></sup> Jede Abwesenheit infolge Unfalls ist nach 3 Abwesenheitstagen durch ein ärztliches Zeugnis zu rechtfertigen. \*
 
 <sup>2</sup> Die Besoldung wird während 720 Tagen voll ausbezahlt.
 
@@ -124,7 +126,7 @@ verordnet:
 
 <sup>2</sup> Sofern es die Finanzlage der HES-SO Valais/Wallis erfordert, kann die Anstellungsbehörde beschliessen, die Teuerungszulage ausnahmsweise nicht oder nur teilweise auszubezahlen.
 
-<sup>3</sup> Die nicht vorgenommene Anpassung an die Teuerung kann je nach finanzieller Situation der Institution ohne Kompensation ganz oder teilweise nachgeholt werden.
+<sup>3</sup> Die nicht vorgenommene Anpassung an die Teuerung kann je nach finanzieller Lage der Institution und im Rahmen des Budgetverfahrens ohne Kompensation ganz oder teilweise nachgeholt werden. \*
 
 ## 2.2 Verfahren zur Beurteilung von Leistung und Verhalten
 
@@ -163,7 +165,7 @@ verordnet:
 
 <sup>5</sup> Der Angestellte, der gleichzeitig in mehreren Abteilungen arbeitet, wird in jeder Abteilung beurteilt. Die einzelnen Beurteilungen werden je nach Beschäftigungsgrad gewichtet und das Resultat wird auf ein einziges Beurteilungsformular übertragen.
 
-<sup>6</sup> Das Beurteilungsblatt wird von dem/den Beurteilenden und dem Angestellten unterzeichnet. Letzterer bestätigt mit seiner Unterschrift, dass er von der Beurteilung Kenntnis genommen und das Beurteilungsgespräch stattgefunden hat. Bevor diese Formalität erfüllt ist, wird über die finanziellen Auswirkungen der Beurteilung nicht entschieden.
+<sup>6</sup> Das Beurteilungsblatt wird von dem/den Beurteilenden und dem Angestellten elektronisch validiert. Mit dieser Validierung bestätigt Letzterer, dass er von der Beurteilung Kenntnis genommen und das Beurteilungsgespräch stattgefunden hat. Bevor diese Formalität erfüllt ist, wird nicht über die finanziellen Auswirkungen der Beurteilung entschieden. \*
 
 ###### Art. 14 Überprüfungsgesuch
 
@@ -273,7 +275,7 @@ verordnet:
 
 <sup>3</sup> Die Gewährung der alljährlich neu zugeteilten Leistungsprämie stellt kein erworbenes Recht dar.
 
-<sup>4</sup> Die Leistungsprämie ist Bestandteil der Besoldung und wird je hälftig in den Monaten Januar und Juni ausbezahlt.
+<sup>4</sup> Die Leistungsprämie ist Bestandteil der Besoldung und wird prorata temporis je hälftig in den Monaten Januar und Juni ausbezahlt. \*
 
 <sup>5</sup> Die Bestimmungen der PKWAL zu Beiträgen auf Leistungsprämien bleiben vorbehalten.
 
@@ -327,15 +329,19 @@ verordnet:
 
 ## 2.6 Verschiedene Zulagen
 
-###### Art. 30 Besoldung bei Mutterschaft und Adoption
+###### Art. 30 Besoldung bei Mutterschaft \*
 
 <sup>1</sup> Bei Mutterschaft besteht Anspruch auf Besoldung während der Dauer von sechzehn Wochen Arbeitsunterbruch, sofern das Arbeitsverhältnis nach der Niederkunft noch während mindestens sechs Monaten weitergeführt wird.
 
-<sup>2</sup> Endet das Arbeitsverhältnis auf den Zeitpunkt der Niederkunft, besteht ein Besoldungsanspruch von höchstens acht Wochen.
+<sup>1<sup>bis</sup></sup> Bei einem längeren Spitalaufenthalt des Neugeborenen wird die Besoldung entsprechend der in Artikel 16c Absatz 3 EOG vorgesehenen Dauer verlängert, sofern die Voraussetzungen erfüllt sind. \*
 
-<sup>3</sup> Endet das Arbeitsverhältnis sechs Monate nach der Niederkunft, wird der Besoldungsanspruch um den entsprechenden prorata Anteil gekürzt.
+<sup>2</sup> Endet das Arbeitsverhältnis während des Zeitraums, in dem eine Besoldung bei Mutterschaft entrichtet wird, beträgt der Besoldungsanspruch 8 Wochen. \*
 
-<sup>4</sup> Dem Angestellten, der ein noch nicht schulpflichtiges Kind zur Adoption aufnimmt, wird Urlaub zur Adoption gewährt.
+<sup>3</sup> Endet das Arbeitsverhältnis zwischen dem Ende der Besoldung bei Mutterschaft und 6 Monaten nach der Niederkunft, wird der Besoldungsanspruch prorata temporis gekürzt. \*
+
+<sup>3<sup>bis</sup></sup> Hat die Angestellte eine höhere Besoldung bei Mutterschaft erhalten, als ihr nach vorliegendem Artikel zusteht, so muss sie den Überschuss zurückerstatten, wobei ihr eine allfällige Mutterschaftsentschädigung verbleibt. \*
+
+<sup>4</sup> … \*
 
 <sup>5</sup> Falls die Abwesenheit aus medizinischen Gründen, welche durch ein ärztliches Zeugnis belegt werden, länger als sechzehn Wochen dauert, gelten die Regelungen bezüglich der Besoldung bei Krankheit ab dem ersten Tag der Abwesenheit.
 
@@ -344,6 +350,8 @@ verordnet:
 <sup>7</sup> Falls eine Angestellte für eine befristete Dauer angestellt ist und die Geburt vor dem Ende des Arbeitsverhältnisses stattfindet, wird die Besoldung bei Mutterschaft bis Ende des Arbeitsverhältnisses ausgerichtet.
 
 <sup>8</sup> Die Angestellte, die einen Besoldungsanspruch bei Mutterschaft von sechzehn Wochen hat, kann eine Vorleistung der Besoldung bei Mutterschaft bis zu höchstens zwei Wochen verlangen.
+
+<sup>9</sup> Stirbt der Vater des Kindes oder die Ehefrau der Mutter innerhalb von 6 Monaten nach der Geburt des Kindes, so hat die Mutter Anspruch auf einen zusätzlichen Urlaub, der dem Urlaub des anderen Elternteils gemäss Artikel 37 der vorliegenden Verordnung entspricht. \*
 
 ###### Art. 31 Mutterschaftsentschädigung
 
@@ -355,7 +363,7 @@ verordnet:
 
 <sup>1</sup> Die Familienzulagen werden durch die Spezialgesetzgebung des Bundes und des Kantons geregelt.
 
-<sup>2</sup> Die Verwaltung der Familienzulagen ist durch die CIVAF sichergestellt.
+<sup>2</sup> Die Verwaltung und Ausrichtung der Familienzulagen werden durch die CIVAF sichergestellt. \*
 
 ###### Art. 33 Sozialzulage für erwerbsunfähige Kinder
 
@@ -363,7 +371,7 @@ verordnet:
 
 <sup>2</sup> Der Betrag dieser Zulage entspricht jener der Kinderzulage gemäss der kantonalen Gesetzgebung über die Familienzulagen.
 
-<sup>3</sup> Die Verwaltung und Ausrichtung der Sozialzulage für ein erwerbsunfähiges Kind ist durch die HES-SO Valais/Wallis sichergestellt.
+<sup>3</sup> Die Verwaltung und Ausrichtung der Sozialzulage für ein erwerbsunfähiges Kind ist durch die HES-SO Valais/Wallis sichergestellt. \*
 
 ###### Art. 34 Einrichtung der Arbeitsbedingungen in der Schwangerschaft
 
@@ -375,27 +383,39 @@ verordnet:
 
 <sup>2</sup> Wenn sich die Angestellte für das Stillen von ihrem Kind während dem 1. Lebensjahr vom Arbeitsort entfernt, so hat sie das Recht auf einen bezahlten Urlaub, welcher 50 Prozent der Abwesenheit zum Stillen entspricht, aber maximal 1 Stunde pro Stillperiode. Die Arbeitszeiten der Angestellten sind so festzulegen, dass die Abwesenheiten während der Arbeitszeit so gering wie möglich gehalten werden können.
 
-###### Art. 36 Urlaub bei Adoption
+###### Art. 36 Urlaub bei gemeinschaftlicher Adoption oder Einzeladoption \*
 
-<sup>1</sup> Der in Artikel 30 Absatz 4 der vorliegenden Verordnung vorgesehene Urlaub zur Adoption gilt gleichermassen für männliches und weibliches Personal.
+<sup>1</sup> Dem Angestellten, der ein noch nicht schulpflichtiges Kind zur Adoption aufnimmt, wird Urlaub zur Adoption gewährt. \*
 
 <sup>2</sup> Seine Dauer beträgt drei Viertel des Mutterschaftsurlaubs.
 
-<sup>3</sup> Der Adoptionsurlaub wird wirksam, sobald sich das Kind am Wohnsitz in der Schweiz befindet.
+<sup>3</sup> Der Adoptionsurlaub wird zum Zeitpunkt der Aufnahme des Kindes wirksam. \*
 
 <sup>4</sup> Der Urlaub kann bis höchstens zwei Wochen vorbezogen werden, um Vorkehrungen im Hinblick auf die Adoption zu treffen.
 
-<sup>5</sup> Abgesehen von den zwei Wochen, welche vorbezogen werden können, um Adoptionsvorkehrungen zu treffen, kann der Adoptionsurlaub nicht aufgeteilt werden.
+<sup>5</sup> Der Adoptionsurlaub muss zum Zeitpunkt der Aufnahme des Kindes am Stück bezogen werden. Im ersten Jahr nach der Aufnahme des Kindes können jedoch 10 Arbeitstage in Form von Tagen oder Wochen bezogen werden. \*
 
 <sup>6</sup> Falls beide Adoptiveltern Anspruch auf einen Adoptionsurlaub im Sinne der Walliser Gesetzgebung haben, so wird die Höchstdauer beider Urlaube gesamthaft auf sechzehn Wochen festgelegt. Ein Minimum von vier Wochen sollte von jedem der beiden Elternteile genommen werden.
 
-###### Art. 37 Vaterschaftsurlaub
+<sup>7</sup> Falls die Ausgleichskasse eine Entschädigung (EO) entrichtet, gehört diese dem Arbeitgeber, der weiterhin den vollen Lohn auszahlt. \*
 
-<sup>1</sup> Ein Vaterschaftsurlaub von 10 Arbeitstagen wird gegen Vorweisung einer Kopie der Geburtsurkunde oder der Vaterschaftsanerkennung gewährt, wobei der Sonderurlaub spätestens in den 6 auf das Datum der Niederkunft folgenden Monaten oder der Rückkehr des Kindes bei verlängertem Spitalaufenthalt desselben an den Familienwohnsitz zu beziehen ist. \*
+<sup>8</sup> Werden gleichzeitig mehrere Kinder aufgenommen, so entsteht nur ein Anspruch auf eine Zulage. \*
+
+###### Art. 37 Urlaub des anderen Elternteils \*
+
+<sup>1</sup> Gegen Vorweisung der Kopie der Geburts- oder Elternschaftsurkunde wird für den anderen Elternteil ein Urlaub von 10 Arbeitstagen gewährt, der in den 6 Monaten nach der Niederkunft oder im Falle eines verlängerten Spitalaufenthalts nach der Rückkehr des Kindes an den Familienwohnsitz zu beziehen ist. \*
 
 <sup>2</sup> Diese Tage können unter Berücksichtigung der Organisation der Abteilung wochenweise oder einzeln bezogen werden. \*
 
 <sup>3</sup> Die Entschädigung der Ausgleichskasse gehört dem Arbeitgeber, der weiterhin den vollen Lohn auszahlt. \*
+
+<sup>4</sup> Stirbt die Mutter innerhalb von 14 Wochen nach der Geburt des Kindes, hat der Vater des Kindes oder die Ehefrau der Mutter neben dem in diesem Artikel vorgesehenen Urlaub Anspruch auf einen zusätzlichen Urlaub von 14 Wochen. \*
+
+<sup>5</sup> Dieser Urlaub muss ab dem Folgetag des Todes am Stück bezogen werden. \*
+
+<sup>6</sup> Wenn das Kind nach der Geburt im Spital bleiben muss, gilt Artikel 30 Absatz 1<sup>bis</sup> dieser Verordnung sinngemäss. \*
+
+<sup>7</sup> Während der Ausübung des Urlaubsanspruchs gemäss den Absätzen 4 bis 6 wird die in Absatz 1 vorgesehene sechsmonatige Rahmenfrist ausgesetzt. \*
 
 ###### Art. 37a \* Urlaub für die Betreuung eines Kindes, das durch Krankheit oder Unfall in seiner Gesundheit stark beeinträchtigt ist
 
@@ -429,7 +449,7 @@ verordnet:
 
 ## 2.7 Ausserordentliche Anerkennung
 
-###### Art. 40 Ausserordentliche Anerkennung
+###### Art. 40 Ausserordentliche Anerkennung für Mitglieder des administrativen und technischen Personals oder des Mittelbaus \*
 
 <sup>1</sup> Als Zeichen einer ausserordentlichen Anerkennung kann einem Mitglied des administrativen und technischen Personals oder des Mittelbaus eine Prämie bis maximal 1'000 Franken oder zusätzlicher Urlaub bis maximal drei Tage gewährt werden.
 
@@ -443,13 +463,27 @@ verordnet:
 
 <sup>6</sup> Es besteht kein Anrecht auf eine ausserordentliche Anerkennung und deren Gewährung bzw. Nicht-Gewährung kann nicht angefochten werden.
 
+###### Art. 40a \* Ausserordentliche Anerkennung für Mitglieder der Professorenschaft
+
+<sup>1</sup> Als Zeichen einer ausserordentlichen Anerkennung kann einem Mitglied der Professorenschaft eine Prämie bis maximal 5’000 Franken gewährt werden.
+
+<sup>2</sup> Die ausserordentliche Anerkennung wird für ausserordentliche Leistungen oder ausserordentliches Verhalten gewährt.
+
+<sup>3</sup> in Angestellter oder maximal 5 Prozent der Gesamtheit der angestellten Mitglieder der Professorenschaft einer Hochschule können pro Jahr eine ausserordentliche Anerkennung erhalten.
+
+<sup>4</sup> Auf Vorschlag der betreffenden Vorgesetzten wird diese Anerkennung von der Anstellungsbehörde im Rahmen des dazu zur Verfügung stehenden Globalbudgets gewährt.
+
+<sup>5</sup> Die Anstellungsbehörde kann eine ausserordentliche Anerkennung auch zwischen mehreren Angestellten aufteilen, wobei pro Angestellten mindestens 1'000 Franken gewährt werden. In diesem Fall kann von der Höchstzahl der Begünstigten, wie in Absatz 3 des vorliegenden Artikels definiert, unter Vorbehalt des dazu zur Verfügung stehenden Globalbudgets abgewichen werden.
+
+<sup>6</sup> Es besteht kein Anspruch auf eine ausserordentliche Anerkennung und deren Gewährung beziehungsweise Nicht-Gewährung kann nicht angefochten werden.
+
 ## 2.8 Andere Entschädigungen
 
 ###### Art. 41 Vertretung bei Abwesenheit eines Mitglieds des administrativen oder technischen Personals oder des Mittelbaus, befristete Vertretung und Entschädigung für die Stellvertretung \*
 
 <sup>1</sup> Im Falle vorübergehender Abwesenheit eines Mitglieds des administrativen oder technischen Personals oder des Mittelbaus infolge Krankheit, Unfall, Militärdienst, Ferien, bezahltem Urlaub oder ähnlichen Gründen hat der für die Vertretung bezeichnete Angestellte die Arbeit des Abwesenden ohne Anspruch auf besonderes Entgelt zu erledigen. Ausgenommen ist die Ausübung einer Führungsaufgabe.
 
-<sup>2</sup> Für Vertretungen von mehr als sechs Monaten kann ab dem siebten Monat eine Entschädigung gewährt werden. Zusätzliche Führungsaufgaben können ab dem 1. Monat entschädigt werden.
+<sup>2</sup> Für Vertretungen von mehr als 3 Monaten kann ab dem vierten Monat eine Entschädigung gewährt werden. Zusätzliche Führungsaufgaben können ab dem ersten Monat entschädigt werden. \*
 
 <sup>3</sup> Im Allgemeinen entspricht der Betrag der Entschädigung der Differenz zwischen dem Minimum der für die Grundfunktion vorgesehenen Entlöhnung und dem Minimum des Lohnes der Funktion, in welcher die Vertretung stattfindet.
 
@@ -463,27 +497,23 @@ verordnet:
 
 <sup>3</sup> Die Gewährung einer Entschädigung wird von der Anstellungsbehörde auf Vorschlag der HR-Abteilung der HES-SO Valais/Wallis entschieden.
 
-###### Art. 42 \* Ausserordentliche Anerkennung
-
-<sup>1</sup> Als Zeichen einer ausserordentlichen Anerkennung kann einem Angestellten, der Mitglied des Lehrkörpers ist, eine Prämie bis maximal 5'000 Franken gewährt werden.
-
-<sup>2</sup> Die ausserordentliche Anerkennung wird für aussergewöhnliche Leistungen oder aussergewöhnliches Verhalten gewährt.
-
-<sup>3</sup> Ein Angestellter oder maximal fünf Prozent der Angestellten, die Mitglieder des Lehrkörpers einer Hochschule sind, können pro Jahr in den Genuss einer ausserordentlichen Anerkennung kommen.
-
-<sup>4</sup> Auf Vorschlag der betreffenden Vorgesetzten wird diese Anerkennung von der Anstellungsbehörde im Rahmen des dazu zur Verfügung stehenden Budgetbetrags gewährt.
-
-<sup>5</sup> Die Anstellungsbehörde kann eine aussergewöhnliche Anerkennung ebenfalls zwischen mehreren Angestellten aufteilen, wobei pro Angestellter mindestens 1'000 Franken gewährt werden. In diesem Fall kann von der Höchstzahl der Begünstigten, wie in Absatz 3 des vorliegenden Artikels definiert, unter Vorbehalt des dazu zur Verfügung stehenden Budgetbetrags abgewichen werden.
-
-<sup>6</sup> Es besteht kein Anrecht auf eine ausserordentliche Anerkennung und deren Gewährung bzw. Nicht-Gewährung kann nicht angefochten werden.
+###### Art. 42 \* …
 
 ###### Art. 43 Entschädigungen für zusätzliche Verantwortlichkeiten
 
-<sup>1</sup> Die FH-Professoren, welche die Verantwortung für einen Studiengang oder ein Institut tragen, können für die zusätzliche Verantwortung entschädigt werden, wobei diese Entschädigung höchstens 5 Prozent des Lohnmaximums eines ordentlichen FH-Professors, exkl. 13. Monatslohn, beträgt. Sie wird in in zwölf Monatsraten ausbezahlt. \*
+<sup>1</sup> FH-Professoren, welche die Verantwortung für einen Studiengang oder ein Institut tragen, können für die zusätzliche Verantwortung entschädigt werden, wobei diese Entschädigung höchstens 8 Prozent des Grundlohns, zuzüglich der Erfahrungsanteile eines ordentlichen FH-Professors, exklusive 13. Monatslohn, prorata temporis zum Beschäftigungsgrad in der Funktion, beträgt. Sie wird in zwölf Monatsraten ausbezahlt. \*
+
+<sup>1<sup>bis</sup></sup> Angestellte, die zusätzlich zu ihrem Pflichtenheft weitere Verantwortungen übernehmen, insbesondere die Führung eines Teams, können für die zusätzliche Verantwortung entschädigt werden, wobei diese Entschädigung höchstens 5 Prozent des Grundlohns, zuzüglich der Erfahrungsanteile der entsprechenden Funktion, exklusive 13. Monatslohn, prorata temporis zum Beschäftigungsgrad, beträgt. Sie wird in zwölf Monatsraten ausbezahlt. Diese Entschädigung kann von der Anstellungsbehörde jederzeit entzogen werden. Sie wird in jedem Fall nur für die Zeit ausbezahlt, in der die Verantwortung vom Angestellten wahrgenommen wird. \*
 
 <sup>2</sup> Die von der Anstellungsbehörde festgelegte Entschädigung ist kein Lohnbestandteil und daher auch nicht pensionskassenbeitragspflichtig. \*
 
 <sup>3</sup> … \*
+
+###### Art. 43a \* Einkünfte aus der Verwertung von Forschungsergebnissen
+
+<sup>1</sup> Die Modalitäten zur Verteilung der Einkünfte aus der Verwertung von Forschungsergebnissen sind in einem vom Staatsrat genehmigten Reglement festgelegt.
+
+<sup>2</sup> Diese Auszahlung wird gleich behandelt wie der 13. Monatslohn.
 
 ###### Art. 44 Überzeit
 
@@ -498,6 +528,16 @@ verordnet:
 <sup>5</sup> Angestellte, die in den Besoldungsklassen 1 bis 6 eingereiht sind, dürfen Überzeit nur durch Freizeit kompensieren.
 
 <sup>6</sup> Beim Tod eines Angestellten ist der Saldo der Überzeit vollumfänglich geschuldet und wird mit einem Zuschlag von 25 Prozent ausbezahlt.
+
+###### Art. 44a \* Gleitzeit
+
+<sup>1</sup> Der Begriff Gleitzeit findet für die Generaldirektion, die Professorenschaft, Bereichsleiter, Stellvertreter von Direktionen der Hochschulen und der Generaldirektion sowie Doktoranden keine Anwendung.
+
+<sup>2</sup> Am 31. Dezember jeden Jahres darf der Gleitzeitsaldo des Personals mit einer Vollzeitanstellung insgesamt nicht mehr als plus 60 Stunden beziehungsweise nicht weniger als minus 20 Stunden betragen.
+
+<sup>3</sup> Beim Tod eines Mitglieds des administrativen und technischen Personals wird der Gleitzeitsaldo zu 100 Prozent ausbezahlt.
+
+<sup>4</sup> Bei der Beendigung des Arbeitsverhältnisses muss das Mitglied des administrativen und technischen Personals seinen Gleitzeitsaldo kompensieren. Die nicht kompensierten Stunden werden ohne Entschädigung und ohne Kompensation in irgendeiner Art und Weise gestrichen.
 
 ###### Art. 45 Pikettdienst - Definition
 
@@ -521,7 +561,9 @@ verordnet:
 
 ###### Art. 47 Herabsetzung des Beschäftigungsgrades vor der Pensionierung
 
-<sup>1</sup> Derm Angestellten, der in den 5 Jahren vor Erreichen des flexiblen Rentenalters einen durchschnittlichen Beschäftigungsgrad von mindestens 50 Prozent hatte, kann erlaubt werden, seine Tätigkeit während höchstens 5 aufeinanderfolgenden Jahren um höchstens 20 Prozent im Vergleich zu seinem ordentlichen Beschäftigungsgrad herabzusetzen. \*
+<sup>1</sup> Dem Angestellten, der in den 5 Jahren vor Erreichen des flexiblen Rentenalters einen durchschnittlichen Beschäftigungsgrad von mindestens 50 Prozent hatte, kann auf sein Gesuch hin erlaubt werden, seine Tätigkeit ab Beginn des flexiblen Rentenalters, jedoch höchstens bis zum Erreichen des AHV-Referenzalters, um höchstens 20 Prozent pro Woche herabzusetzen. \*
+
+<sup>1<sup>bis</sup></sup> Entscheidend ist der Beschäftigungsgrad der letzten 5 Jahre (Durchschnitt der 5 Jahre). \*
 
 <sup>2</sup> Nach der Herabsetzung muss der Beschäftigungsgrad mindestens 50 Prozent betragen.
 
@@ -535,17 +577,17 @@ verordnet:
 
 <sup>2</sup> Der Anspruch auf Herabsetzung des Beschäftigungsgrades muss innerhalb von 12 Monaten nach der Geburt oder der Adoption des Kindes geltend gemacht werden.
 
-<sup>3</sup> Die Arbeit mit herabgesetztem Beschäftigungsgrad beginnt spätestens am ersten Tag nach Ablauf der in Absatz 2 erwähnten Frist von 12 Monaten.
+<sup>3</sup> Die Arbeit mit herabgesetztem Beschäftigungsgrad beginnt spätestens am ersten Tag nach Ablauf der in Absatz 2 dieses Artikels erwähnten Frist von 12 Monaten. \*
 
-<sup>4</sup> Die Anstellungsbehörde kann mittels Richtlinie Kategorien von Mitarbeitenden festlegen, die von der Anwendung der Bestimmungen dieses Artikels ausgenommen sind.
+<sup>4</sup> … \*
 
 <sup>5</sup> Falls die Organisation es erlaubt, kann die Anstellungsbehörde einen Beschäftigungsgrad von weniger als 60 Prozent genehmigen.
 
-# 3 Spesenentschädigung
+# 3 Berufskosten \*
 
-###### Art. 48 Spesenentschädigung
+###### Art. 48 Berufskosten \*
 
-<sup>1</sup> Die Generaldirektion ist dafür zuständig, auf dem Reglementsweg die für die Spesenentschädigung des Personals geltenden Bestimmungen festzulegen.
+<sup>1</sup> Die Generaldirektion ist dafür zuständig, auf dem Reglementsweg die für die Berufskosten des Personals geltenden Modalitäten festzulegen. \*
 
 # 4 Klassifikation
 
@@ -562,23 +604,27 @@ verordnet:
 
 <sup>3</sup> Das Sekretariat der Kommission wird von der HES-SO Valais/Wallis geführt.
 
-###### Art. 50 Zuordnung und Neubewertung einer bestehenden Funktion
+###### Art. 50 Zuordnung einer Funktion \*
 
 <sup>1</sup> Jede Funktion wird in eine Funktionskette eingereiht.
 
 <sup>2</sup> Die Einreihung wird bestimmt durch die verlangte Ausbildung und Erfahrung, die geistige Anforderung, die mit der Funktion verbundene Verantwortung, die psychische und körperliche Anforderung und Belastung sowie die Umwelteinflüsse, denen der Angestellte ausgesetzt ist.
 
-<sup>3</sup> Eine Neubewertung einer bestehenden Funktion kann vorgenommen werden, wenn sich die für die Einreihung bestimmenden Elemente in erheblicher Weise geändert haben.
+<sup>3</sup> … \*
 
-###### Art. 51 Lohnbegehren
+###### Art. 50a \* Neubewertung einer Funktion
 
-<sup>1</sup> Sämtliche Lohnbegehren werden einmal jährlich geprüft. Diese Begehren sind bis zum 31. Januar bei der HR-Abteilung der HES-SO Valais/Wallis einzureichen. Sie werden durch die Klassifikationskommission zuhanden der Anstellungsbehörde behandelt, womit eine allfällige Änderung auf den 1. Januar des Folgejahres in Kraft treten kann.
+<sup>1</sup> Eine Neubewertung einer bestehenden Funktion kann vorgenommen werden, wenn sich die für die Einreihung bestimmenden Elemente in erheblicher Weise geändert haben.
 
-###### Art. 52 Zuständigkeit für die Einreihung einer Funktion
+###### Art. 51 Begehren betreffend die Klassifikation \*
 
-<sup>1</sup> Die Anstellungsbehörde reiht die neuen und die neu zu bewertenden Funktionen auf Vormeinung der Klassifikationskommission in die zutreffenden Besoldungsklassen ein.
+<sup>1</sup> Sämtliche Lohnbegehren werden einmal jährlich geprüft. Diese Begehren sind bis zum 31. Januar bei der HR-Abteilung der HES-SO Valais/Wallis einzureichen. Sie werden durch die Klassifikationskommission behandelt und der Anstellungsbehörde zum Entscheid und zur Inkraftsetzung spätestens per 1. Januar des Folgejahres übergeben. \*
 
-<sup>2</sup> Die Anstellungsbehörde ist dafür zuständig, die Funktionsketten der Institution umzusetzen und anzupassen. Dabei stützt sie sich grundsätzlich auf die entsprechenden Funktionsketten des Staates Wallis und holt die Vormeinung der Klassifikationskommission ein.
+###### Art. 52 Zuständigkeiten \*
+
+<sup>1</sup> Die Anstellungsbehörde ist für die Klassifikation der Funktionen in die entsprechenden Besoldungsklassen zuständig. Jede Änderung, Ergänzung und Streichung von Funktionsklassifikationen wird der Klassifikationskommission zur Vormeinung unterbreitet. Das für die Bildung zuständige Departement wird darüber informiert. \*
+
+<sup>2</sup> … \*
 
 # 5 Arbeitszeit, Ferien, Sonderurlaube und andere Urlaube
 
@@ -586,7 +632,7 @@ verordnet:
 
 <sup>1</sup> Die wöchentliche Arbeitsdauer der Mitglieder der Generaldirektion, der Professorenschaft, des Mittelbaus sowie des administrativen und technischen Personals mit einer Vollzeitanstellung beträgt 41 Stunden.
 
-<sup>2</sup> Teilzeitangestellte, deren Beschäftigungsgrad in einer Anstellungsverfügung festgelegt ist, widmen ihren Aufgaben jene Zeit, für die sie angestellt wurden.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Direktoren der Hochschulen und die Mitglieder der Professorenschaft, mit Ausnahme der Lehrbeauftragten, setzen mindestens 160 Stunden ihres massgebenden Jahresaufwands gemäss Pflichtenblatt für ihre individuelle Weiterbildung ein. Dieser Anspruch ist proportional zum Beschäftigungsgrad und kann sich gestützt auf die von der HES-SO erlassenen Bestimmungen ändern. \*
 
@@ -607,27 +653,44 @@ verordnet:
 
 <sup>4</sup> Um die gute Ausführung der Arbeit nicht zu stören, werden Absenzen und Ferien im Einverständnis mit der Direktion festgelegt.
 
+###### Art. 54a \* Kürzung des Ferienanspruchs
+
+<sup>1</sup> Bei Militärdienst erfolgt keine Herabsetzung, sofern die Abwesenheit aufgrund des Dienstes nicht einen Monat übersteigt; in den anderen Fällen erfolgt die Herabsetzung im Verhältnis zur Abwesenheit.
+
+<sup>2</sup> Bei Krankheit und Unfall erfolgt eine verhältnismässige Herabsetzung des Ferienanspruchs vom 60. Tage an, Samstage, Sonntage und Feiertage inbegriffen.
+
+<sup>3</sup> Bei einem unbezahlten Urlaub erfolgt eine verhältnismässige Herabsetzung des Ferienanspruchs vom 1. Abwesenheitstag an, Samstage, Sonntage und Feiertage inbegriffen.
+
+<sup>4</sup> Die Ferien dürfen nicht gekürzt werden, wenn:
+
+- a) eine Angestellte wegen Schwangerschaft bis zu 2 Monaten an der Arbeitsleistung verhindert ist;
+- b) eine Angestellte einen Mutterschaftsurlaub bezogen hat;
+- c) ein Angestellter einen Urlaub des anderen Elternteils bezogen hat;
+- d) ein Angestellter einen Adoptionsurlaub bezogen hat, oder
+- e) ein Angestellter einen Betreuungsurlaub nach Artikel 37a bezogen hat.
+
 ###### Art. 55 Sonderurlaube
 
 <sup>1</sup> Den Angestellten werden Sonderurlaube, die im Zusammenhang mit dem Ereignis zu beziehen sind, gemäss folgender Tabelle gewährt:
 
 - a) im Todesfall:
-  -  fünf Arbeitstage: Ehegatte, Konkubinatspartner, eigene Kinder,
+  -  fünf Arbeitstage: Ehepartner, eingetragener Partner, Konkubinatspartner, eigenes Kind,
   -  drei Arbeitstage: Vater, Mutter,
   -  zwei Arbeitstage: Bruder, Schwester, Schwiegervater, Schwiegermutter;
-- b) im Todesfall, wenn die Beerdigung auf einen Arbeitstag fällt:
-  -  in Tag: Grosskinder, Grosseltern, Urgrosseltern, Schwager oder Schwägerin, Onkel, Tante, Neffe, Nichte,
+- b) \* im Todesfall, wenn die Beerdigung auf einen Arbeitstag fällt:
+  -  ein Tag: Grosskinder, Grosseltern, Urgrosseltern, Schwager, Schwägerin, Onkel, Tante, Neffe, Nichte, Stiefsohn, Stieftochter, Schwiegersohn, Schwiegertochter,
   -  ein halber Tag: Vetter oder Base im 1. Grad, Pate, Patin, Patenkind;
 - c) bei Hochzeit:
-  -  sechs Arbeitstage: bei der eigenen Heirat (zu beziehen spätestens ein Jahr nach der zivilen Hochzeit),
-  -  ein Tag: bei Familienangehörigen in aufsteigender und absteigen der Linie (Kinder und Grosskinder, Bruder oder Schwester, Schwager oder Schwägerin), unter der Bedingung, dass die Feier an einem Arbeitstag stattfindet;
-- d) Umzug der Hauptwohnung: ein Tag.
+  -  sechs Arbeitstage welche in den folgenden zwölf Monaten nach der eigenen zivilischen Heirat zu beziehen sind,
+  -  ein Arbeitstag: standesamtliche Heirat eines Verwandten bis einschliesslich zweiten Grades, sofern die Feier an einem Arbeitstag stattfindet;
+- c<sup>bis</sup>) \* Adoptionsurlaub für das Kind des Ehepartners, eingetragenen Partners oder Konkubinatspartner: ein Arbeitstag;
+- d) \* Umzug der Hauptwohnung höchstens einmal pro Jahr: ein Arbeitstag.
 
-<sup>2</sup> Bei Krankheit oder Unfall eines nahen Verwandten ist der Direktor der betreffenden Hochschule oder der Direktor der HES-SO Valais/Wallis ermächtigt, einen Sonderurlaub von höchstens fünf Arbeitstagen für ein und dieselbe Krankheit oder ein und denselben Unfall zu gewähren. Diese Anzahl Tage wird aufgrund der Bedürfnisse und der Schwere der Krankheit oder des Unfalls festgelegt. Einem Angestellten können allerdings maximal zehn Tage pro Jahr bewilligt werden.
+<sup>2</sup> Bei Krankheit oder Unfall eines nahen Verwandten ist der Direktor der betreffenden Hochschule oder der Direktor der HES-SO Valais/Wallis ermächtigt, einen Sonderurlaub von höchstens fünf Arbeitstagen für ein und dieselbe Krankheit oder ein und denselben Unfall zu gewähren. Diese Anzahl Tage wird je nach Bedarf und Schwere der Krankheit oder des Unfalls festgelegt. Jedoch können einem Angestellten bis zu zehn Tage pro Jahr gewährt werden, falls in einem Jahr mehrere Krankheiten oder Unfälle eines oder mehrerer Angehöriger auftreten sollten. Die Anstellungsbehörde kann die Anwendungsmodalitäten in einer Weisung festlegen. \*
 
 <sup>3</sup> Alle übrigen Urlaube werden von den reglementarischen Ferien in Abzug gebracht.
 
-<sup>4</sup> Sonderurlaube werden pro rata zum Beschäftigungsgrad des Angestellten gewährt. Für Teilzeitangestellte werden Sonderurlaube gewährt, sofern das Ereignis auf einen geplanten Arbeitstag fällt. \*
+<sup>4</sup> Sonderurlaube werden pro rata zum Beschäftigungsgrad des Angestellten gewährt. Für Teilzeitangestellte werden Sonderurlaube gewährt, sofern das Ereignis auf einen planmässig vorgesehenen Arbeitstag fällt und entsprechend der für den betreffenden Tag üblichen Arbeitszeit. Dabei werden jedoch maximal 8h12 pro Tag Sonderurlaub angerechnet. \*
 
 <sup>5</sup> Konkubinatspartner erhalten dieselben vorerwähnten Sonderurlaube wie Ehepaare oder eingetragene Partner. Als Konkubinatspartner gelten Paare, welche im gleichen Haushalt leben.
 
@@ -670,7 +733,7 @@ verordnet:
 
 ###### Art. 60 Öffentliches Amt
 
-<sup>1</sup> Der Angestellte, der ein öffentliches Amt bekleidet, hat Anspruch auf Sonderurlaub von höchstens zehn Tagen pro Jahr, berechnet pro rata temporis, sofern er diese Aufgabe nicht ausserhalb der ordentlichen Arbeitszeit erfüllen kann.
+<sup>1</sup> Der Angestellte, der ein öffentliches Amt oder mehrere öffentliche Ämter bekleidet, hat Anspruch auf Sonderurlaub von höchstens 10 Tagen pro Jahr, berechnet prorata temporis, sofern er diese Aufgabe nicht ausserhalb der ordentlichen Arbeitszeit erfüllen kann. \*
 
 <sup>2</sup> Als öffentliches Amt gilt jenes, das Gegenstand einer Wahl und nicht einer Ernennung bildet. \*
 
@@ -679,6 +742,28 @@ verordnet:
 <sup>4</sup> Ist der Anspruch von zehn Tagen erschöpft, so werden allfällige zusätzliche Absenzen als Ferien oder unbezahlter Urlaub betrachtet.
 
 <sup>5</sup> Wenn ersichtlich ist, dass das öffentliche Amt ein beachtliches Arbeitsvolumen erfordert, so wird eine angemessene Herabsetzung des Beschäftigungsgrades mit einer entsprechenden Kürzung der Besoldung vorgenommen.
+
+###### Art. 60a \* J+S-Urlaube
+
+<sup>1</sup> Die Anstellungsbehörde ist zuständig für die Gewährung von Sonderurlauben von maximal 12 Tagen pro Jahr (prorata temporis):
+
+- a) für die Teilnahme als Kursleiter, Lehrperson oder Teilnehmer an Aus- und Weiterbildungsmodulen für J+S-Experten und J+S-Leiter;
+- b) für die Aufsichtsaufgaben der Experten für die J+S-Angebote;
+- c) für die Funktion als Kursleiter, Coach oder Leiter der Angebote.
+
+<sup>2</sup> Die Verdienstausfallentschädigung geht an den Arbeitgeber.
+
+###### Art. 60b \* Engagement bei der Feuerwehr
+
+<sup>1</sup> Die Anstellungsbehörde ist zuständig für die Gewährung von Sonderurlauben für Feuerwehreinsätze (prorata temporis) bei:
+
+- a) Beteiligung an einem Ausbildungskurs auf kantonaler oder nationaler Ebene;
+- b) Durchführung einer Inspektion des Materials und der Einrichtungen für den Feuerschutz, die vom Staat angeordnet wurde;
+- c) Beteiligung an einem kommunalen Feuerwehrkurs, der durch die Wohnsitzgemeinde des Betroffenen organisiert wird.
+
+<sup>2</sup> Der Angestellte, der im Rahmen der unter Absatz 1 genannten Aktivitäten entlöhnt wird, kann keinen Sonderurlaub beziehen.
+
+<sup>3</sup> Für andere Aktivitäten und die Beteiligung an einer örtlichen Feuerwehrkommission muss ein ordentlicher Urlaub auf Kosten der Ferien beantragt werden, wobei den Bedürfnissen und Anforderungen der HES-SO Valais/Wallis Rechnung getragen werden muss.
 
 ###### Art. 61 Personalverbände
 
@@ -694,15 +779,15 @@ verordnet:
 
 <sup>1</sup> Um die Vereinbarkeit von Berufs- und Privatleben zu fördern, unterstützt die HES-SO Valais/Wallis für ihr gesamtes Personal die Gewährung von unbezahlten Urlauben. \*
 
-<sup>2</sup> Für die Angestellten, die nach einem Mutterschafts-, Vaterschafts- oder Adoptionsurlaub einen unbezahlten Urlaub beziehen, übernimmt der Arbeitgeber für die Dauer eines solchen unbezahlten Urlaubs die Bezahlung sämtlicher Beiträge an die berufliche Vorsorge, nämlich Arbeitgeber- und Arbeitnehmerbeiträge, aber im Maximum während 3 Monaten. \*
+<sup>2</sup> Für Angestellte, die nach einem Mutterschaftsurlaub, Adoptionsurlaub oder Urlaub des anderen Elternteils unbezahlten Urlaub beziehen, übernimmt der Arbeitgeber für die Dauer eines solchen unbezahlten Urlaubs die Bezahlung sämtlicher Beiträge an die berufliche Vorsorge, nämlich Arbeitgeber- und Arbeitnehmerbeiträge, aber höchstens während 3 Monaten. Die in Artikel 30 Absatz 3 der vorliegenden Verordnung vorgesehene sechsmonatige Frist wird für die Dauer dieses unbezahlten Urlaubs ausgesetzt. \*
 
-<sup>3</sup> Die Dauer eines unbezahlten Urlaubs wird im Einvernehmen mit dem Vorgesetzten per Entscheid der Anstellungsbehörde festgelegt. \*
+<sup>3</sup> Die Dauer dieser unbezahlten Urlaube wird im Einvernehmen mit dem Vorgesetzten per Entscheid der Anstellungsbehörde festgelegt, sofern die Tätigkeit der Abteilung nicht merklich beeinträchtigt wird. \*
 
 <sup>4</sup> Für den Antragsteller ist Artikel 5 und folgende der vorliegenden Verordnung für die Dauer des unbezahlten Urlaubs nicht anwendbar. Während dieser Zeitspanne ebenfalls aufgehoben sind die gesetzlichen Bestimmungen über die Haftpflicht der HES-SO Valais/Wallis.
 
 <sup>5</sup> Während seines unbezahlten Urlaubs muss der Angestellte alle notwendigen Schritte zur Deckung der Sozialversicherungen unternehmen, namentlichin SachenUnfallversicherung, oder allenfalls Berufsvorsorgeversicherung.
 
-###### Art. 63 Elternurlaub
+###### Art. 63 Unbezahlter Elternurlaub \*
 
 <sup>1</sup> Angestellte mit Kindern zwischen 0 und 12 Jahren haben Anspruch auf einen unbezahlten Elternurlaub von maximal zehn Tagen pro Jahr (prorata temporis).
 
@@ -863,38 +948,178 @@ CSW BO/Abl. 52/2014, 52/2014
 | 30.03.2022 | 01.04.2022 | Art. T1-1 | eingefügt | RO/AGS 2022-028 |
 | 30.03.2022 | 01.04.2022 | Art. A1-1 | Titel geändert | RO/AGS 2022-028 |
 | 30.03.2022 | 01.04.2022 | Art. A2-2 | Titel geändert | RO/AGS 2022-028 |
+| 02.12.2026 | 01.09.2026 | Erlasstitel | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 5 Abs. 1 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 8 Abs. 1 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 9 Abs. 1<sup>bis</sup> | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 11 Abs. 3 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 13 Abs. 6 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 24 Abs. 4 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 | Titel geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 Abs. 2 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 Abs. 3 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 Abs. 3<sup>bis</sup> | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 Abs. 4 | aufgehoben | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 Abs. 9 | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 32 Abs. 2 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 33 Abs. 3 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 36 | Titel geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 36 Abs. 1 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 36 Abs. 3 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 36 Abs. 5 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 36 Abs. 7 | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 36 Abs. 8 | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 37 | Titel geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 37 Abs. 1 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 37 Abs. 4 | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 37 Abs. 5 | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 37 Abs. 6 | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 37 Abs. 7 | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 40 | Titel geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 40a | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 41 Abs. 2 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 42 | aufgehoben | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 43 Abs. 1 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 43 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 43a | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 44a | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 47 Abs. 1 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 47 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 47a Abs. 3 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 47a Abs. 4 | aufgehoben | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Titel 3 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 48 | Titel geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 48 Abs. 1 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 50 | Titel geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 50 Abs. 3 | aufgehoben | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 50a | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 51 | Titel geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 51 Abs. 1 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 52 | Titel geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 52 Abs. 1 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 52 Abs. 2 | aufgehoben | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 53 Abs. 2 | aufgehoben | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 54a | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 Abs. 1, a), 1. | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 Abs. 1, a), 2. | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 Abs. 1, a), 3. | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 Abs. 1, b) | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 Abs. 1, b), 1. | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 Abs. 1, c), 1. | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 Abs. 1, c), 2. | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 Abs. 1, c<sup>bis</sup>) | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 Abs. 1, d) | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 Abs. 2 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 Abs. 4 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 60 Abs. 1 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 60a | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 60b | eingefügt | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 62 Abs. 2 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 62 Abs. 3 | geändert | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 63 | Titel geändert | RO/AGS 2026-136 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | BO/Abl. 52/2014, 52/2014 |
+| Erlasstitel | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
 | Ingress | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 5 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 8 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
 | Art. 8 Abs. 5 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 9 Abs. 1<sup>bis</sup> | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 9 Abs. 1<sup>bis</sup> | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
 | Art. 9 Abs. 3 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 9 Abs. 5 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 11 Abs. 3 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 13 Abs. 6 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 24 Abs. 4 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 30 | 02.12.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-136 |
+| Art. 30 Abs. 1<sup>bis</sup> | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
+| Art. 30 Abs. 2 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 30 Abs. 3 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 30 Abs. 3<sup>bis</sup> | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
+| Art. 30 Abs. 4 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-136 |
+| Art. 30 Abs. 9 | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
+| Art. 32 Abs. 2 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 33 Abs. 3 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 36 | 02.12.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-136 |
+| Art. 36 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 36 Abs. 3 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 36 Abs. 5 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 36 Abs. 7 | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
+| Art. 36 Abs. 8 | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
+| Art. 37 | 02.12.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-136 |
 | Art. 37 Abs. 1 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 37 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
 | Art. 37 Abs. 2 | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
 | Art. 37 Abs. 3 | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 37 Abs. 4 | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
+| Art. 37 Abs. 5 | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
+| Art. 37 Abs. 6 | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
+| Art. 37 Abs. 7 | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
 | Art. 37a | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 40 | 02.12.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-136 |
+| Art. 40a | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
 | Art. 41 | 30.03.2022 | 01.04.2022 | Titel geändert | RO/AGS 2022-028 |
+| Art. 41 Abs. 2 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
 | Art. 41a | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
 | Art. 42 | 17.08.2016 | 01.09.2016 | totalrevidiert | BO/Abl. 35/2016 |
+| Art. 42 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-136 |
 | Art. 43 Abs. 1 | 17.08.2016 | 01.09.2016 | geändert | BO/Abl. 35/2016 |
+| Art. 43 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 43 Abs. 1<sup>bis</sup> | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
 | Art. 43 Abs. 2 | 17.08.2016 | 01.09.2016 | geändert | BO/Abl. 35/2016 |
 | Art. 43 Abs. 3 | 17.08.2016 | 01.09.2016 | aufgehoben | BO/Abl. 35/2016 |
+| Art. 43a | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
+| Art. 44a | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
 | Art. 46a | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
 | Art. 47 Abs. 1 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 47 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 47 Abs. 1<sup>bis</sup> | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
 | Art. 47a | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 47a Abs. 3 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 47a Abs. 4 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-136 |
+| Titel 3 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 48 | 02.12.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-136 |
+| Art. 48 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
 | Art. 49 Abs. 1, b) | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 49 Abs. 1, c) | 30.03.2022 | 01.04.2022 | aufgehoben | RO/AGS 2022-028 |
+| Art. 50 | 02.12.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-136 |
+| Art. 50 Abs. 3 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-136 |
+| Art. 50a | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
+| Art. 51 | 02.12.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-136 |
+| Art. 51 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 52 | 02.12.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-136 |
+| Art. 52 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 52 Abs. 2 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-136 |
+| Art. 53 Abs. 2 | 02.12.2026 | 01.09.2026 | aufgehoben | RO/AGS 2026-136 |
 | Art. 53 Abs. 3 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 54a | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
+| Art. 55 Abs. 1, a), 1. | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 55 Abs. 1, a), 2. | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 55 Abs. 1, a), 3. | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 55 Abs. 1, b) | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 55 Abs. 1, b), 1. | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 55 Abs. 1, c), 1. | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 55 Abs. 1, c), 2. | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 55 Abs. 1, c<sup>bis</sup>) | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
+| Art. 55 Abs. 1, d) | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 55 Abs. 2 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
 | Art. 55 Abs. 4 | 17.08.2016 | 01.09.2016 | geändert | BO/Abl. 35/2016 |
+| Art. 55 Abs. 4 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 60 Abs. 1 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
 | Art. 60 Abs. 2 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 60a | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
+| Art. 60b | 02.12.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-136 |
 | Art. 62 Abs. 1 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 62 Abs. 2 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 62 Abs. 2 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
 | Art. 62 Abs. 3 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 62 Abs. 3 | 02.12.2026 | 01.09.2026 | geändert | RO/AGS 2026-136 |
+| Art. 63 | 02.12.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-136 |
 | Art. 68 Abs. 6 | 17.08.2016 | 01.09.2016 | eingefügt | BO/Abl. 35/2016 |
 | Titel T1 | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
 | Art. T1-1 | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
