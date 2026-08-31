@@ -1,185 +1,120 @@
 ---
 jurisdiction: "VS"
 number: "440.104"
-title: "Reglement für die Musikschulen"
+title: "Reglement über die Musikschulen und Ausbildungsstätten im Bereich der darstellenden Künste"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/244866/de"
+version: "2026-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/440.104/versions/3647/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19734"
-format: "pdf"
+format: "lexwork"
 ---
 
 440.104
 
-Reglement
-für die Musikschulen
-vom 16.08.2017 (Stand 01.01.2018)
+Reglement<br>über die Musikschulen und Ausbildungsstätten im Bereich der darstellenden Künste
+
+(RMADK)
+
+vom 22.07.2026 (Stand 01.09.2026)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen den Artikel 57 der Kantonsverfassung;
-eingesehen die Artikel 36a bis 36e des Kulturförderungsgesetzes vom 15.
-November 1996,
-beschliesst:1)
-Art. 1
 
-Zuständige Behörden
+eingesehen die Artikel 36a bis 36e des Kulturförderungsgesetzes vom 15. November 1996 (KFG);
 
-Die Anerkennung einer Schule im Sinne des Artikels 36a des Kulturförderungsgesetzes vom 15. November 1996 (nachstehend: Gesetz) wird durch
-den Staatsrat nach Stellungnahme der Konsultativkommission bestimmt.
-1
+auf Antrag des für die Kultur zuständigen Departements,
 
-Das für die Kultur zuständige Departement (nachstehend: Departement)
-achtet darauf, dass die Politik des Staates zugunsten des nicht professionell
-orientierten und ausserschulischen Musikunterrichts eingehalten und umgesetzt wird.
-2
+verordnet:[^1]
 
-Die Konsultativkommission wird vom Vorsteher des Departements präsidiert. Ausserdem besteht sie aus zwei vom Departement ernannten Mitgliedern, zwei vom Verband der Walliser Gemeinden ernannten Mitgliedern,
-ausgewählt unter den Gemeinden, die sich an der Finanzierung anerkannter
-Musikschulen beteiligen, zwei vom Verband der Walliser Musikschulen ernannten Mitgliedern und einem Mitglied, das gemeinsam vom Kantonalen
-Musikverband Wallis und dem Verband Walliser Gesangvereine bezeichnet
-wird.
-3
+###### Art. 1 Gegenstand und Anwendungsbereich
 
-Der Verband der Walliser Musikschulen (nachstehend: Verband) achtet
-darauf, dass die Musikschulen, aus denen er zusammengesetzt ist, die Voraussetzungen und Kriterien für die Anerkennung im Sinne von Artikel 36a
-Absatz 1 des Gesetzes respektieren.
-4
+<sup>1</sup> Das vorliegende Reglement regelt die Ausführungsbestimmungen des Kulturförderungsgesetzes (KFG) betreffend die Anerkennung und die Subventionierung:
 
-Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status oder der
-Funktion in gleicher Weise für Mann und Frau.
-* Änderungstabellen am Schluss des Erlasses
-1)
+- a) der Musikschulen;
+- b) der Ausbildungsstätten im Bereich der darstellenden Künste (Theater, Tanz und Zirkus) (nachstehend: Ausbildungsstätten für darstellende Künste).
 
-1
+<sup>2</sup> Die Bestimmungen gelten sinngemäss für beide Bereiche, vorbehaltlich der spezifischen Bestimmungen des KFG und der in Artikel 7 genannten Vereinbarungen.
 
-440.104
-Die Statuten des Verbands und ihre Änderung müssen vom Departement
-genehmigt werden.
-5
+###### Art. 2 Zuständige Behörden
 
-Art. 2
+<sup>1</sup> Das für Kultur zuständige Departement (nachstehend: das Departement) ist für die Umsetzung und Einhaltung der staatlichen Politik zur Förderung der nichtberuflichen und ausserschulischen musikalischen Bildung in den Bereichen Musik sowie darstellende Künste (Theater, Tanz und Zirkus) verantwortlich.
 
-Voraussetzungen und Kriterien für die Anerkennung einer Musikschule
+<sup>2</sup> Die Konsultativkommission (nachstehend: die Kommission) wird vom Vorsteher des Departements präsidiert. Ausserdem besteht sie aus:
 
-Die Voraussetzungen für die Anerkennung einer Musikschule beziehen
-sich insbesondere auf ihre Rechtsstellung, ihre finanzielle Situation und ihre
-Fähigkeit, die Kriterien für die Anerkennung umzusetzen.
-1
+- a) einem vom Departement benannten Mitglied;
+- b) einem vom Verband der Walliser Gemeinden benannten Mitglied;
+- c) einem vom Verband der Musikschulen benannten Mitglied;
+- d) einem von den auf kantonaler oder regionaler Ebene im Musikbereich tätigen Verbänden benannten Mitglied;
+- e) je einem von den Verbänden der Ausbildungsstätten im Bereich der darstellenden Künste benannten Mitglied, und
+- f) einem von den auf kantonaler oder regionaler Ebene im Bereich der darstellenden Künste tätigen Verbänden bennanten Mitglied.
 
-Die Kriterien für die Anerkennung einer Musikschule beziehen sich insbesondere auf:
-2
+<sup>3</sup> Die Kommission tagt auf Einberufung des Präsidenten so oft wie nötig und mindestens einmal pro Schuljahr. Das Quorum ist erreicht, wenn die Mehrheit der Mitglieder anwesend ist. Beschlüsse werden mit der Mehrheit der anwesenden Mitglieder gefasst; bei Stimmengleichheit entscheidet der Präsident.
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>4</sup> Die Mitglieder der Kommission sind zur Verschwiegenheit verpflichtet. Sie müssen sich für befangen erklären, wenn sie ein unmittelbares persönliches Interesse an einer Angelegenheit haben oder eine Institution vertreten, die von der Entscheidung unmittelbar betroffen ist. Die Befangenheitserklärung wird im Protokoll festgehalten.
 
-das Kursangebot und den Lehrplan;
-die territoriale Organisation des Unterrichts;
-die Qualifikation, den Status und die Besoldung des Lehr- und Verwaltungspersonals;
-den Evaluationsmodus der Schüler und der Lehrerschaft;
-die jährlichen Kosten pro Lektion;
-die Höhe des Schulgelds.
+<sup>5</sup> Der Verband der Musikschulen des Wallis und die Verbände der Ausbildungsstätten für darstellenden Künste (nachstehend: die Verbände) sorgen dafür, dass die Musikschulen und Ausbildungsstätten im Bereich der darstellenden Künste, aus denen sie sich zusammensetzen, die in Artikel 36a Absatz 1 und 1<sup>bis</sup> KFG festgelegten Bedingungen und Kriterien für die Anerkennung einhalten.
 
-Die Höhe des Schulgelds berücksichtigt die wirtschaftliche Situation der Eltern oder anderer Unterhaltspflichtiger sowie den erhöhten Ausbildungsbedarf musikalisch Begabter.
-3
+<sup>6</sup> Die Statuten der Verbände und ihre Änderungen müssen vom Departement genehmigt werden.
 
-Art. 3
+###### Art. 3 Voraussetzungen und Kriterien für die Anerkennung einer Musikschule oder einer Ausbildungsstätte im Bereich der darstellenden Künste
 
-Berechnung der Kosten einer Lektion
+<sup>1</sup> Die Voraussetzungen für die Anerkennung einer Musikschule oder einer Ausbildungsstätte für darstellende Kunst beziehen sich insbesondere auf ihre Rechtsstellung, ihre finanzielle Situation und ihre Fähigkeit, die Kriterien für die Anerkennung umzusetzen.
 
-Eine Lektion dauert 30 Minuten. Die Berechnung der Subventionen erfolgt
-auf der Grundlage der Standardkosten, welche aufgrund des Referenzindexes erstellt werden und Folgendes berücksichtigen:
-1
+<sup>2</sup> Die Kriterien für die Anerkennung einer Musikschule oder einer Ausbildungsstätte für darstellende Kunst beziehen sich insbesondere auf:
 
-a)
-b)
+- a) das Kursangebot und den Lehrplan;
+- b) die territoriale Organisation des Unterrichts;
+- c) die Qualifikation, den Status und die Besoldung des Lehr- und Verwaltungspersonals;
+- d) den Evaluationsmodus der Schüler und der Lehrerschaft;
+- e) die jährlichen Kosten pro Lektion;
+- f) die Höhe des Schulgelds.
 
-c)
+<sup>3</sup> Die Höhe des Schulgelds berücksichtigt die wirtschaftliche Situation der Eltern oder anderer Unterhaltspflichtiger sowie den erhöhten Ausbildungsbedarf Begabter im Bereich der Musik und der darstellenden Kunst.
 
-die Lohnkosten der Lehrerschaft;
-die Weiterbildungskosten des Lehrpersonals, die Verwaltungskosten,
-die Kosten zur Anschaffung der für den Unterricht notwendigen Lehrmittel und Instrumente;
-die Reinigungs-, Abwarts- und Heizkosten der Räumlichkeiten proportional zur Benützung durch die betroffene Schule. Nicht inbegriffen
-sind Mieten und andere Bereitstellungs- und Unterhaltskosten.
+###### Art. 4 Berechnung der Kosten einer Lektion
 
-Nach Absprache mit dem Verband legt das Departement die Standardkosten und die effektiven Lektion fest, die im folgenden Schuljahr subventioniert
-werden können.
-2
+<sup>1</sup> Eine Lektion dauert 30 Minuten. Die Berechnung der Subventionen erfolgt auf der Grundlage der Standardkosten, welche aufgrund des Referenzindexes erstellt werden und Folgendes berücksichtigen:
 
-2
+- a) die Lohnkosten des Lehr- und Verwaltungspersonals sowie der Schulleitung;
+- b) die Weiterbildungskosten des Lehr- und Verwaltungspersonals sowie der Schulleitung, die Verwaltungskosten, die Kosten für die Anschaffung und Instandhaltung von Lehrmaterial, Instrumenten der Musikschule und Material der Ausbildungsstätte für darstellende Künste, die für den Unterricht erforderlich sind;
+- c) die Reinigungs-, Abwarts- und Heizkosten der Räumlichkeiten proportional zur Benützung durch die betroffene Schule. Nicht inbegriffen sind Mieten und andere Bereitstellungs- und Unterhaltskosten.
 
-440.104
-Art. 4
+<sup>2</sup> Nach Absprache mit den Verbänden legt das Departement die Standardkosten und die effektive Lektion fest, die im folgenden Schuljahr subventioniert werden können.
 
-Junger Schüler
+###### Art. 5 Junger Schüler
 
-Als junger Schüler gilt jede Person, die das 18. Altersjahr, beziehungsweise bei Studierenden und Lernenden das 25. Altersjahr, noch nicht vollendet
-hat.
-1
+<sup>1</sup> Als junger Schüler gilt jede Person, die das 18. Altersjahr, beziehungsweise bei Studierenden und Lernenden das 25. Altersjahr, noch nicht vollendet hat.
 
-Art. 5
+###### Art. 6 Dezentraler Unterrichtsort
 
-Dezentraler Unterrichtsort
+<sup>1</sup> Auf Ersuchen einer Gemeinde oder einer Gruppe von Gemeinden kann eine anerkannte Musikschule oder Ausbildungsstätte für darstellende Kunst einen dezentralen Unterrichtsort schaffen. Er wird vom Staat und den betroffenen Gemeinden im Sinne von Artikel 36c KFG subventioniert, insofern folgende Bedingungen erfüllt sind:
 
-Auf Ersuchen einer Gemeinde oder einer Gruppe von Gemeinden kann eine anerkannte Musikschule einen dezentralen Unterrichtsort schaffen. Er
-wird vom Staat im Sinne von Artikel 36e Absatz 1 des Gesetzes subventioniert, insofern folgende Bedingungen erfüllt sind:
-1
+- a) die Musikschule oder die Ausbildungsstätte für darstellende Kunst verfügt über das nötige Lehrpersonal;
+- b) die Gemeinde oder die Gruppe von Gemeinden stellt die nötigen Räumlichkeiten zur Verfügung.
 
-a)
-b)
+<sup>2</sup> Betrifft der Antrag Ausbildungsgänge für eine Musikgesellschaft oder einen Chor, geht die Musikschule nach Möglichkeit auf deren Bedürfnisse bezüglich Unterrichtsangebot und Auswahl der Lehrpersonen ein.
 
-die Musikschule verfügt über das nötige Lehrpersonal;
-die Gemeinde oder die Gruppe von Gemeinden stellt die nötigen
-Räumlichkeiten zur Verfügung.
+<sup>3</sup> Betrifft der Antrag Ausbildungsgänge für eine Theater-, Tanz- oder Zirkustruppe, geht die Ausbildungsstätte für darstellende Kunst nach Möglichkeit auf deren Bedürfnisse bezüglich Unterrichtsangebot und Auswahl der Lehrpersonen ein.
 
-Betrifft der Antrag Ausbildungsgänge für eine Musikgesellschaft oder einen
-Chor, geht die Musikschule nach Möglichkeit auf deren Bedürfnisse bezüglich Unterrichtsangebot und Auswahl der Lehrpersonen ein.
-2
+<sup>4</sup> Der Staat beteiligt sich an den Reisespesen der Lehrpersonen eines dezentralen Unterrichtsortes, gemäss einem Ansatz und einer spezifischen Abrechnung, die vom Departement, nach Absprache mit dem betreffenden Verband, festgelegt werden.
 
-Der Staat beteiligt sich an den Reisespesen der Lehrpersonen eines dezentralen Unterrichtsortes, gemäss einem Ansatz und einer spezifischen Abrechnung, die vom Departement, nach Absprache mit dem Verband, festgelegt werden.
-3
+###### Art. 7 Entscheidung zur Anerkennung
 
-3
+<sup>1</sup> Über die Anerkennung einer Schule im Sinne von Artikel 36a Absatz 2 KFG entscheidet der Staatsrat auf Antrag der Kommission. Grundlage ist ein von der Dienststelle für Kultur und der betreffenden Schule ausgearbeiteter Entwurf für eine Anerkennungsvereinbarung.
 
-440.104
+CSW RO/AGS 2026-102
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-16.08.2017
+# Änderungstabelle - Nach Beschluss
 
-4
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 22.07.2026 | 01.09.2026 | Erlass | Erstfassung | RO/AGS 2026-102 |
 
-Inkrafttreten
-01.01.2018
+# Änderungstabelle - Nach Artikel
 
-Element
-Erlass
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 22.07.2026 | 01.09.2026 | Erstfassung | RO/AGS 2026-102 |
 
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 34/2017
-
-440.104
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-16.08.2017
-
-Inkrafttreten
-01.01.2018
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 34/2017
-
-5
+[^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
