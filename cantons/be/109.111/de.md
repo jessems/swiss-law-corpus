@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "109.111"
 title: "Verordnung über die digitale Verwaltung"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/253904/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34211"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die digitale Verwaltung (DVV)
-vom 11.01.2023 (Stand 01.03.2023)
+vom 11.01.2023 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 11 Absatz 2, Artikel 14, Artikel 17, Artikel 18 Absatz 2, Artikel 19 Absatz 2, Artikel 21 Absatz 2, Artikel 32 Absatz 4, Artikel 33 und Artikel
@@ -170,10 +170,8 @@ Dieser Standard ist abrufbar unter http://www.ech.ch.
 4
 
 c
-d
-
 Verfügungen oder Entscheide eröffnet werden, oder
-Personendaten bearbeitet werden, die besonders schützenswert sind
+d * Personendaten bearbeitet werden, die besonders schützenswert sind
 oder einer besonderen gesetzlichen Geheimhaltungspflicht unterliegen.
 3
 Vorbehalten bleiben Vorschriften der besonderen Gesetzgebung oder des
@@ -295,8 +293,8 @@ Wird kein Konsens erreicht, legen die Vorsitzenden den Entscheid des Organs auf 
 konsultative Abstimmung durchführen.
 3
 
-Vertretungen der Finanzkontrolle und der Datenschutzaufsichtsstelle sind an
-den Entscheiden nicht beteiligt.
+Vertretungen der Finanzkontrolle und der kantonalen Datenschutzbehörde
+sind an den Entscheiden nicht beteiligt. *
 Art. 14 Hierarchie und besondere Zuständigkeiten
 1
 Bei den Organen besteht eine Hierarchie in der folgenden Reihenfolge:
@@ -468,10 +466,8 @@ von Aufgaben im Bereich der digitalen Verwaltung und der ICT ein.
 Den Fachgruppen gehören an:
 
 a
-b
-
 Vertretungen aller Direktionen, der Staatskanzlei und der Justizbehörden,
-gegebenenfalls Vertretungen der Finanzkontrolle und der Datenschutzaufsichtsstelle,
+b * gegebenenfalls Vertretungen der Finanzkontrolle und der kantonalen Datenschutzbehörde,
 c
 gegebenenfalls Vertretungen der Gemeinden,
 d
@@ -845,18 +841,33 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 11.01.2023
+24.06.2026
+24.06.2026
+24.06.2026
 
 Inkrafttreten
 01.03.2023
+01.09.2026
+01.09.2026
+01.09.2026
 
 Element
 Erlass
+Art. 9 Abs. 2, d
+Art. 13 Abs. 3
+Art. 19 Abs. 2, b
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 23-006
+26-047
+26-047
+26-047
 
 109.111
 
@@ -865,15 +876,30 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 9 Abs. 2, d
+Art. 13 Abs. 3
+Art. 19 Abs. 2, b
 
 Beschluss
 11.01.2023
+24.06.2026
+24.06.2026
+24.06.2026
 
 Inkrafttreten
 01.03.2023
+01.09.2026
+01.09.2026
+01.09.2026
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 23-006
+26-047
+26-047
+26-047

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "109.111"
 title: "Verordnung über die digitale Verwaltung"
 lang: "fr"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/253904/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34211"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l’administration numérique (OAN)
-du 11.01.2023 (état au 01.03.2023)
+du 11.01.2023 (état au 01.09.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 11, alinéa 2, 14, 17, 18, alinéa 2, 19, alinéa 2, 21, alinéa 2, 32,
@@ -167,13 +167,12 @@ règle générale requise pour les prestations numériques qui permettent
 a
 b
 c
-d
+d*
 
 d’effectuer des paiements à des tiers;
 d'établir des droits ou des obligations d'importance;
 de notifier des décisions ou des décisions sur recours ou
-de traiter des données personnelles particulièrement dignes de protection
-ou soumises à une obligation légale particulière de garder le secret.
+de traiter des données sensibles ou soumises à une obligation légale particulière de garder le secret.
 3
 Les prescriptions de la législation spéciale ou du droit fédéral sont réservées.
 
@@ -316,8 +315,8 @@ vote consultatif à cet effet.
 3
 
 Les représentantes et représentants du Contrôle des finances et du Bureau
-pour la surveillance de la protection des données au sein de ces organes ne
-participent pas aux décisions.
+pour la protection des données au sein de ces organes ne participent pas aux
+décisions. *
 Art. 14 Hiérarchie et compétences particulières
 1
 La hiérarchie des organes est la suivante:
@@ -478,11 +477,11 @@ La CNT ou la législation spéciale institue des groupes spécialisés pour acco
 2
 
 a
-b
 
 Les groupes spécialisés comprennent
+
 des personnes chargées de représenter chacune des Directions, la Chancellerie d’Etat et les autorités de justice;
-si nécessaire des représentantes et représentants du Contrôle des finances et du Bureau pour la surveillance de la protection des données;
+b * si nécessaire des représentantes et représentants du Contrôle des finances et du Bureau pour la protection des données;
 
 9
 
@@ -874,9 +873,15 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 11.01.2023
+24.06.2026
+24.06.2026
+24.06.2026
 
 Entrée en vigueur
 01.03.2023
+01.09.2026
+01.09.2026
+01.09.2026
 
 Elément
 
@@ -885,10 +890,19 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 9 al. 2, d
+Art. 13 al. 3
+Art. 19 al. 2, b
 
 première version
+modifié
+modifié
+modifié
 
 23-006
+26-047
+26-047
+26-047
 
 17
 
@@ -900,16 +914,31 @@ Elément
 Décision
 
 Texte législatif
+Art. 9 al. 2, d
+Art. 13 al. 3
+Art. 19 al. 2, b
 
 11.01.2023
+24.06.2026
+24.06.2026
+24.06.2026
 
 Entrée en vigueur
 01.03.2023
+01.09.2026
+01.09.2026
+01.09.2026
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
 
 23-006
+26-047
+26-047
+26-047
