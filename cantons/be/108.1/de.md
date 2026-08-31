@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "108.1"
 title: "Archivierungsgesetz"
 lang: "de"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/253343/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23598"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 108.1
 
 Archivierungsgesetz * (ArchG)
-vom 31.03.2009 (Stand 01.02.2025)
+vom 31.03.2009 (Stand 01.09.2026)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -175,12 +175,13 @@ während laufender Aufbewahrungsfrist übernehmen.
 
 Die Verantwortung für die Organisation, Verwaltung und Aufbewahrung der
 Unterlagen sowie für die Wahrung der Rechte von betroffenen Personen nach
-den Artikeln 21 ff. des Datenschutzgesetzes vom 19. Februar 1986 (KDSG)3)
-bleibt bis zum Ablauf der Aufbewahrungsfrist bei der abliefernden Behörde.
+den Artikeln 28 ff. des Kantonalen Datenschutzgesetzes vom 3. Dezember
+2025 (KDSG)3) bleibt bis zum Ablauf der Aufbewahrungsfrist bei der abliefernden Behörde.4)
 3
 
 Das Staatsarchiv sorgt für die Sicherheit der von ihm übernommenen Kopien.
 
+Art. 9b * …
 Art. 10 Hochschulen *
 1
 Die Universität Bern, die Berner Fachhochschule und die Pädagogische
@@ -198,20 +199,25 @@ Gemeindegesetz unterstellt sind.
 2
 
 Er kann diese Befugnis ganz oder teilweise der Direktion für Inneres und Justiz übertragen. *
+
+3)
+4)
+
+BSG 152.04
+Der Verweis auf das KDSG vom 3.12.2025 wurde fälschlicherweise in Abs. 2 eines neuen Art.
+9b eingefügt, dessen Wortlaut mit dem von Art. 9a identisch war. Dieser versehentlich eingeführte Art. 9b wird am 5.10.2026 durch Berichtigung ohne formelles Verfahren aufgehoben.
+BAG 26-046
+
+5
+
+108.1
+
 Art. 12 Gerichtsbehörden und Staatsanwaltschaft *
 1
 Das Obergericht regelt im Einvernehmen mit dem Staatsarchiv die Organisation, Verwaltung und Aufbewahrung der Unterlagen der erst- und oberinstanzlichen Zivil- und Strafgerichte in einem Reglement. *
 2
 
 Das Verwaltungsgericht regelt im Einvernehmen mit dem Staatsarchiv die Organisation, Verwaltung und Aufbewahrung der Unterlagen des Verwaltungsgerichts und der verwaltungsunabhängigen Justizbehörden in einem Reglement. *
-3)
-
-BSG 152.04
-
-5
-
-108.1
-
 3
 
 Die Generalstaatsanwaltschaft regelt im Einvernehmen mit dem Staatsarchiv
@@ -230,7 +236,7 @@ Die Archive vernichten keine Unterlagen ohne Zustimmung der abliefernden
 Stelle.
 Art. 14 Archivierung von Personendaten
 1
-Im Sinne von Artikel 19 KDSG nicht mehr benötigte Personendaten dürfen
+Im Sinne von Artikel 16 KDSG nicht mehr benötigte Personendaten dürfen
 dem zuständigen Archiv überlassen werden, soweit eine Archivierung nach
 diesem Gesetz angezeigt ist. *
 2
@@ -247,20 +253,20 @@ b * zur Bearbeitung der Daten für einen nicht personenbezogenen Zweck
 nach Artikel 20 oder nach der besonderen Gesetzgebung,
 c * zu Beweiszwecken oder
 d * zum Nachvollzug der ursprünglichen Aufgabenerfüllung, wenn es im Einzelfall erforderlich ist.
-4
-Bestreitet eine betroffene Person die Richtigkeit von Personendaten nach Absatz 1, kann sie den Unterlagen eine Gegendarstellung beilegen lassen. Das
-Archivgut selbst darf nicht verändert werden.
-Art. 15 Aufgaben des Staatsarchivs
-1
-Das Staatsarchiv erfüllt namentlich folgende Aufgaben: *
-a * es übernimmt, ordnet und bewahrt alle archivwürdigen Unterlagen der anbietepflichtigen Behörden auf und restauriert sie bei Bedarf,
 
 108.1
 
 6
 
-b
+4
 
+Bestreitet eine betroffene Person die Richtigkeit von Personendaten nach Absatz 1, kann sie den Unterlagen einen Bestreitungsvermerk anbringen lassen.
+Das Archivgut selbst darf nicht verändert werden. *
+Art. 15 Aufgaben des Staatsarchivs
+1
+Das Staatsarchiv erfüllt namentlich folgende Aufgaben: *
+a * es übernimmt, ordnet und bewahrt alle archivwürdigen Unterlagen der anbietepflichtigen Behörden auf und restauriert sie bei Bedarf,
+b
 es trägt zur Vermittlung historischen Wissens und zur historischen Forschung für die Bedürfnisse des Kantons, der Wissenschaft und der Kultur
 bei,
 c
@@ -290,7 +296,13 @@ b
 
 finanziert den Aufbau des dLZA,
 stellt den Gemeinden die Kosten für den Betrieb und die Weiterentwicklung entsprechend dem Anteil ihrer Nutzung in Rechnung.
+
+7
+
+108.1
+
 2
+
 Das dLZA steht den Einwohnergemeinden und den gemischten Gemeinden
 für die Archivierung ihrer nicht unter Absatz 1 fallenden Daten zur freiwilligen
 Nutzung zur Verfügung, sofern die Daten die Vorgaben für die Ablieferung erfüllen. Diese Gemeinden tragen sämtliche Kosten für ihre Anbindung an das
@@ -303,15 +315,11 @@ und die Nutzung.
 
 Der Regierungsrat erlässt die Ausführungsbestimmungen. Er regelt namentlich die Vorgaben für die Ablieferung der Daten.
 
-7
-
-108.1
-
 3 Zugänglichkeit des Archivguts
 Art. 16 Grundsatz
 1
 Das Archivgut der Behörden steht der Öffentlichkeit nach den Bestimmungen
-des Gesetzes vom 2. November 1993 über die Information und die Medienförderung (IMG)4) sowie des Datenschutzgesetzes zur Einsichtnahme zur Verfügung. *
+des Gesetzes vom 2. November 1993 über die Information und die Medienförderung (IMG)5) sowie des Datenschutzgesetzes zur Einsichtnahme zur Verfügung. *
 2
 
 Der Zugang der Öffentlichkeit zu Archivgut anderer Herkunft richtet sich nach
@@ -329,6 +337,15 @@ Unterlagen, die nach Artikel 16 Absatz 1 nicht zur Einsichtnahme durch die
 
 Die Frist von 30 Jahren beginnt mit dem Datum der letzten Bearbeitung eines
 Dossiers oder der betreffenden Unterlage zu laufen. *
+
+5)
+
+BSG 107.1
+
+108.1
+
+8
+
 Art. 18 Besondere Schutzfristen *
 1
 Unterlagen, die Personendaten enthalten und deren Zugänglichkeit nach Artikel 16 Absatz 1 beschränkt oder ausgeschlossen ist, stehen der Öffentlichkeit
@@ -350,14 +367,6 @@ des Bundesrechts oder des kantonalen Rechts dies verlangt. *
 
 Die Frist nach Absatz 3 beginnt mit dem Datum der letzten Bearbeitung eines
 Dossiers oder der betreffenden Unterlage zu laufen. *
-4)
-
-BSG 107.1
-
-108.1
-
-8
-
 Art. 18a *
 Besondere Geheimhaltungspflichten
 1
@@ -371,13 +380,16 @@ Art. 19 Benützung durch die abliefernden Stellen
 1
 Die abliefernde Stelle darf Archivgut, das sie einem Archiv abgeliefert hat,
 weiterhin benützen. Vorbehalten bleibt Artikel 14 Absatz 3.
-Art. 20 Einsichtnahme zu wissenschaftlichen oder andern nicht personenbezogenen Zwecken
+Art. 20 Bekanntgabe zu wissenschaftlichen oder andern nicht personenbezogenen Zwecken *
 1
 Ein Archiv kann Personendaten während laufender Schutzfrist für einen nicht
 personenbezogenen Zweck, namentlich für Forschung, Praxisbildung, Statistik
-oder Planung, bekannt geben, wenn die Voraussetzungen nach Artikel 15
-KDSG erfüllt sind. Vorbehalten bleiben besondere Geheimhaltungspflichten
-des Bundesrechts und des kantonalen Rechts. *
+oder Planung, bekannt geben, wenn die Voraussetzungen nach der Datenschutzgesetzgebung erfüllt sind. Vorbehalten bleiben besondere Geheimhaltungspflichten des Bundesrechts und des kantonalen Rechts. *
+
+9
+
+108.1
+
 Art. 21 Beschränkung der Einsichtnahme
 1
 Die Einsichtnahme in bestimmte Kategorien von Archivgut kann aus konservatorischen Gründen oder wegen unverhältnismässigen Aufwands beschränkt
@@ -408,11 +420,6 @@ Art. 24 Gewerbliche Nutzung
 1
 Die Nutzung des Archivguts der Behörden zu gewerblichen Zwecken bedarf
 einer Bewilligung des zuständigen Archivs. *
-
-9
-
-108.1
-
 2
 
 Die Bewilligung kann von einer vertraglichen Regelung des Nutzungsumfangs
@@ -431,7 +438,15 @@ Art. 25a *
 Grundsätze
 1
 Der Kanton kann zur Förderung der Wirkungsziele nach Artikel 2 Staatsbeiträge an Forschungseinrichtungen von nationaler Bedeutung nach Artikel 15
-des Bundesgesetzes vom 14. Dezember 2012 über die Förderung der Forschung und der Innovation (FIFG)5) gewähren.
+des Bundesgesetzes vom 14. Dezember 2012 über die Förderung der Forschung und der Innovation (FIFG)6) gewähren.
+6)
+
+SR 420.1
+
+108.1
+
+10
+
 2
 
 Beiträge nach Absatz 1 werden nur gewährt an Forschungseinrichtungen von
@@ -459,15 +474,6 @@ höchstens 50 Prozent der anrechenbaren Kosten beschränkt.
 3
 
 Auf die Gewährung von Beiträgen nach diesem Gesetz besteht kein Rechtsanspruch.
-
-5)
-
-SR 420.1
-
-108.1
-
-10
-
 Art. 25c *
 Vollzug
 1
@@ -489,6 +495,10 @@ Wer vorsätzlich eine als archivwürdig bewertete Unterlage beschädigt, verheim
 Wer vorsätzlich Personendaten aus Archivgut offenbart, das nach Artikel 18
 nicht öffentlich zugänglich ist und in das sie oder er zu nicht personenbezogenen Zwecken Einsicht nehmen durfte, wird mit Busse bestraft.
 
+11
+
+108.1
+
 5 Vollzug
 Art. 27
 1
@@ -509,10 +519,6 @@ die Archivierung von Unterlagen durch Private, soweit ihnen öffentlichrechtlich
 die Zugangsbeschränkungen zu Archivgut im Sinne von Artikel 21,
 die Gebühren für besondere Dienstleistungen.
 
-11
-
-108.1
-
 6 Schlussbestimmungen
 Art. 28 Änderung von Erlassen
 1
@@ -521,9 +527,9 @@ Folgende Erlasse werden geändert:
 2.
 3.
 
-Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz, IG)6)
-Datenschutzgesetz vom 19. Februar 1986 (KDSG)7)
-Gemeindegesetz vom 16. März 1998 (GG)8)
+Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz, IG)7)
+Datenschutzgesetz vom 19. Februar 1986 (KDSG)8)
+Gemeindegesetz vom 16. März 1998 (GG)9)
 
 Art. 29 Inkrafttreten
 1
@@ -538,24 +544,27 @@ Absatz 1.
 
 Bern, 31. März 2009
 
-Im Namen des Grossen Rates
-Die Präsidentin: Loosli-Amstutz
-Der Vizestaatsschreiber: Krähenbühl
-
-RRB Nr.1898 vom 4. November 2009:
-Inkraftsetzung auf den 1. Januar 2010
-
-6)
 7)
 8)
+9)
 
 BSG 107.1
 BSG 152.04
 BSG 170.11
 
+Im Namen des Grossen Rates
+Die Präsidentin: Loosli-Amstutz
+Der Vizestaatsschreiber: Krähenbühl
+
 108.1
+RRB Nr.1898 vom 4. November 2009:
+Inkraftsetzung auf den 1. Januar 2010
 
 12
+
+13
+
+108.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -778,7 +787,7 @@ BAG-Fundstelle
 25-001
 25-001
 
-13
+108.1
 Beschluss
 03.06.2024
 03.06.2024
@@ -821,8 +830,12 @@ Beschluss
 03.06.2024
 03.06.2024
 03.06.2024
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
 
-108.1
+14
 Inkrafttreten
 01.02.2025
 01.02.2025
@@ -865,6 +878,10 @@ Inkrafttreten
 01.02.2025
 01.02.2025
 01.02.2025
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 
 Element
 Art. 12 Abs. 1
@@ -908,6 +925,10 @@ Art. 27 Abs. 1, b
 Art. 27 Abs. 1, d
 Titel T1
 Art. T1-1
+Art. 9b
+Art. 14 Abs. 1
+Art. 14 Abs. 3, b
+Art. 14 Abs. 4
 
 Änderung
 geändert
@@ -951,6 +972,10 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 25-001
@@ -994,10 +1019,36 @@ BAG-Fundstelle
 25-001
 25-001
 25-001
+26-046
+26-046
+26-046
+26-046
+
+15
+Beschluss
+03.12.2025
+03.12.2025
+
+108.1
+Inkrafttreten
+01.09.2026
+01.09.2026
+
+Element
+Art. 20
+Art. 20 Abs. 1
+
+Änderung
+Titel geändert
+geändert
+
+BAG-Fundstelle
+26-046
+26-046
 
 108.1
 
-14
+16
 
 Änderungstabelle - nach Artikel
 Element
@@ -1035,6 +1086,7 @@ Art. 9 Abs. 2, b
 Art. 9 Abs. 3
 Art. 9 Abs. 4
 Art. 9a
+Art. 9b
 Art. 10
 Art. 10 Abs. 1
 Art. 10 Abs. 2
@@ -1042,7 +1094,6 @@ Art. 11
 Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 12
-Art. 12 Abs. 1
 
 Beschluss
 31.03.2009
@@ -1079,13 +1130,13 @@ Beschluss
 03.06.2024
 03.06.2024
 03.06.2024
+03.12.2025
 03.06.2024
 03.06.2024
 03.06.2024
 03.06.2024
 03.06.2024
 07.04.2021
-03.06.2024
 03.06.2024
 
 Inkrafttreten
@@ -1123,13 +1174,13 @@ Inkrafttreten
 01.02.2025
 01.02.2025
 01.02.2025
+01.09.2026
 01.02.2025
 01.02.2025
 01.02.2025
 01.02.2025
 01.02.2025
 01.07.2021
-01.02.2025
 01.02.2025
 
 Änderung
@@ -1167,6 +1218,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 Titel geändert
 geändert
 aufgehoben
@@ -1174,7 +1226,6 @@ Titel geändert
 totalrevidiert
 geändert
 Titel geändert
-geändert
 
 BAG-Fundstelle
 09-146
@@ -1211,6 +1262,7 @@ BAG-Fundstelle
 25-001
 25-001
 25-001
+26-046
 25-001
 25-001
 25-001
@@ -1218,20 +1270,23 @@ BAG-Fundstelle
 25-001
 21-033
 25-001
-25-001
 
-15
+17
 Element
+Art. 12 Abs. 1
 Art. 12 Abs. 2
 Art. 12 Abs. 3
 Art. 12a
+Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 2
 Art. 14 Abs. 3
 Art. 14 Abs. 3, a
 Art. 14 Abs. 3, b
+Art. 14 Abs. 3, b
 Art. 14 Abs. 3, c
 Art. 14 Abs. 3, d
+Art. 14 Abs. 4
 Art. 15 Abs. 1
 Art. 15 Abs. 1, a
 Art. 15 Abs. 1, f
@@ -1249,6 +1304,8 @@ Art. 18 Abs. 2
 Art. 18 Abs. 4
 Art. 18 Abs. 5
 Art. 18a
+Art. 20
+Art. 20 Abs. 1
 Art. 20 Abs. 1
 Art. 23 Abs. 1
 Art. 23 Abs. 2
@@ -1261,8 +1318,6 @@ Art. 25b
 Art. 25c
 Art. 27 Abs. 1, b
 Art. 27 Abs. 1, d
-Titel T1
-Art. T1-1
 
 108.1
 Beschluss
@@ -1271,11 +1326,15 @@ Beschluss
 03.06.2024
 03.06.2024
 03.06.2024
+03.12.2025
 03.06.2024
 03.06.2024
 03.06.2024
 03.06.2024
+03.12.2025
 03.06.2024
+03.06.2024
+03.12.2025
 03.06.2024
 03.06.2024
 03.06.2024
@@ -1293,9 +1352,9 @@ Beschluss
 03.06.2024
 03.06.2024
 03.06.2024
+03.12.2025
 03.06.2024
-03.06.2024
-03.06.2024
+03.12.2025
 03.06.2024
 03.06.2024
 03.06.2024
@@ -1314,11 +1373,15 @@ Inkrafttreten
 01.02.2025
 01.02.2025
 01.02.2025
+01.09.2026
 01.02.2025
 01.02.2025
 01.02.2025
 01.02.2025
+01.09.2026
 01.02.2025
+01.02.2025
+01.09.2026
 01.02.2025
 01.02.2025
 01.02.2025
@@ -1336,9 +1399,9 @@ Inkrafttreten
 01.02.2025
 01.02.2025
 01.02.2025
+01.09.2026
 01.02.2025
-01.02.2025
-01.02.2025
+01.09.2026
 01.02.2025
 01.02.2025
 01.02.2025
@@ -1354,14 +1417,18 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 aufgehoben
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1379,6 +1446,8 @@ geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1391,8 +1460,6 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 25-001
@@ -1400,11 +1467,15 @@ BAG-Fundstelle
 25-001
 25-001
 25-001
+26-046
 25-001
 25-001
 25-001
 25-001
+26-046
 25-001
+25-001
+26-046
 25-001
 25-001
 25-001
@@ -1422,6 +1493,9 @@ BAG-Fundstelle
 25-001
 25-001
 25-001
+26-046
+25-001
+26-046
 25-001
 25-001
 25-001
@@ -1433,6 +1507,25 @@ BAG-Fundstelle
 25-001
 25-001
 25-001
-25-001
+
+108.1
+Element
+Titel T1
+Art. T1-1
+
+18
+Beschluss
+03.06.2024
+03.06.2024
+
+Inkrafttreten
+01.02.2025
+01.02.2025
+
+Änderung
+eingefügt
+eingefügt
+
+BAG-Fundstelle
 25-001
 25-001
