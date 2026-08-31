@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "10"
 title: "Stimmrechtsgesetz"
 lang: "de"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253143/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10788"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 10
 Stimmrechtsgesetz
 (StRG)
-vom 25. Oktober 1988 (Stand 1. Juni 2025)
+vom 25. Oktober 1988 (Stand 1. September 2026)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 16. April 19851, *
@@ -61,25 +61,30 @@ Nr. 10
 b.
 
 Volksbegehren: Volksinitiativen, Referenden und alle andern verbindlichen Begehren, mit denen Stimmberechtigte eine Abstimmung oder einen referendumspflichtigen Parlamentsbeschluss verlangen können (§§ 128–146),
-c. * Verfassungsinitiative: Volksinitiative auf Teilrevision der Kantonsverfassung (§
+Verfassungsinitiative: Volksinitiative auf Teilrevision der Kantonsverfassung (§
 20 der Kantonsverfassung2),
-d. * Gesetzesinitiative: Volksinitiative auf Erlass, Änderung oder Aufhebung eines
+Gesetzesinitiative: Volksinitiative auf Erlass, Änderung oder Aufhebung eines
 Gesetzes (§ 21 der Kantonsverfassung),
-e. * Gemeindeinitiative: Volksinitiative auf Anordnung einer Gemeindeabstimmung
+Gemeindeinitiative: Volksinitiative auf Anordnung einer Gemeindeabstimmung
 (§§ 38 ff. des Gemeindegesetzes3),
-f. * Verbandsinitiative: Volksinitiative auf Anordnung einer Abstimmung eines
+Verbandsinitiative: Volksinitiative auf Anordnung einer Abstimmung eines
 Gemeindeverbandes (§ 51 Absatz 3 des Gemeindegesetzes),
-g.
 Wahllisten: die amtlich bereinigten Wahlvorschläge für Verhältniswahlen (§ 97),
-h.
 Blankolisten: Wahlzettel ohne vorgedruckte Kandidatennamen im Urnenverfahren
 (§ 33 Absatz 2),
-i.
 Kandidatenlisten: Wahlzettel mit vorgedruckten Kandidatennamen im Urnenverfahren (§ 33 Absätze 3 und 4),
-k. * Gemeindebehörde: Gemeinderat, Stadtrat, Kirchenrat oder Korporationsrat.
+Gemeindebehörde: Gemeinderat, Stadtrat, Kirchenrat oder Korporationsrat.
+
+c. *
+d. *
+e. *
+f. *
+g.
+h.
+i.
+k. *
 2
-Soweit im vorliegenden Gesetz für Personenbezeichnungen die männliche Form
-gewählt wird, ist auch die weibliche miteingeschlossen.
+…*
 
 § 3*
 
@@ -106,7 +111,8 @@ Stimmfähig sind Schweizer und Schweizerinnen, die das 18. Altersjahr vollendet 
 3
 
 Die Kirchgemeinden können für ihre Angelegenheiten die Stimmfähigkeit auch auf
-Ausländer ausdehnen.
+Ausländerinnen und Ausländer ausdehnen. *
+
 2
 3
 
@@ -125,34 +131,33 @@ vertreten wird. *
 § 5
 
 Politischer Wohnsitz
-Der Stimmfähige hat seinen politischen Wohnsitz in der Gemeinde, wo er wohnt und
-nach den Vorschriften des Niederlassungsgesetzes4 seit mindestens 5 Tagen angemeldet
-ist. Fahrende haben den politischen Wohnsitz in ihrer Heimatgemeinde. *
+Die stimmfähige Person hat ihren politischen Wohnsitz in der Gemeinde, in der sie
+wohnt und nach den Vorschriften des Niederlassungsgesetzes4 seit mindestens 5 Tagen
+angemeldet ist. Fahrende haben den politischen Wohnsitz in ihrer Heimatgemeinde. *
 1
 
 2
 
-Wer bei der Anmeldung anstelle des Heimatscheins einen andern Ausweis (Interimsausweis, Heimatausweis) hinterlegt, erwirbt politischen Wohnsitz nur, wenn er es verlangt und nachweist, dass er am Ort, wo der Heimatschein hinterlegt ist, im Stimmregister nicht eingetragen ist.
+Wer bei der Anmeldung anstelle des Heimatscheins einen anderen Ausweis (Interimsausweis, Heimatausweis) hinterlegt, erwirbt politischen Wohnsitz nur, wenn er oder sie
+es verlangt und nachweist, dass am Ort, wo der Heimatschein hinterlegt ist, keine Eintragung ins Stimmregister vorliegt. *
 3
 
 Politischen Wohnsitz nach Absatz 2 können namentlich begründen
-a. * Ehepartner und in eingetragener Partnerschaft lebende Personen,
-b.
-Studenten,
+a. * verheiratete und in eingetragener Partnerschaft lebende Personen,
+b. * Studierende,
 c. * Personen, die unter umfassender Beistandschaft stehen.
 
 § 6*
 
 Wohnsitzwechsel vor kantonalen Wahlen und Abstimmungen
-Wer während der letzten vier Wochen vor einem kantonalen Urnengang den politischen Wohnsitz innerhalb des Kantons wechselt, erhält am neuen Wohnsitz das Stimmmaterial für diesen Urnengang nur gegen den Nachweis, dass er das Stimmrecht nicht
-bereits am bisherigen politischen Wohnsitz ausgeübt hat.
+Wer während der letzten vier Wochen vor einem kantonalen Urnengang den politischen Wohnsitz innerhalb des Kantons wechselt, erhält am neuen Wohnsitz das Stimmmaterial für diesen Urnengang nur gegen den Nachweis, das Stimmrecht nicht bereits
+am bisherigen politischen Wohnsitz ausgeübt zu haben. *
 1
 
 § 7
 
 Stimmberechtigung in der Korporation5
-In der Personalkorporationsgemeinde sind die Korporationsbürger stimmberechtigt, die
-in der Einwohnergemeinde stimmberechtigt sind.
+In der Personalkorporationsgemeinde sind die Korporationsbürgerinnen und Korporationsbürger stimmberechtigt, die in der Einwohnergemeinde stimmberechtigt sind. *
 1
 
 2
@@ -167,7 +172,7 @@ a.
 Wer stimmfähig ist und in der Schweiz politischen Wohnsitz hat, übt seine
 Stimmrechte persönlich aus.
 b. * Wer minderjährig ist oder wegen dauernder Urteilsunfähigkeit unter umfassender
-Beistandschaft steht, wird durch den Inhaber der elterlichen Sorge oder den Beistand vertreten. Ist dieser in eidgenössischen Angelegenheiten nicht stimmberechtigt, kann er einen Vertreter bevollmächtigen.
+Beistandschaft steht, wird durch die sorgeberechtigte Person oder die Beistandsperson vertreten. Ist diese in eidgenössischen Angelegenheiten nicht stimmberechtigt, kann sie eine Vertretung bevollmächtigen.
 4
 5
 
@@ -179,12 +184,11 @@ Gemäss Gesetz über die Korporationen vom 9. Dezember 2013, in Kraft seit dem 1
 
 Nr. 10
 
-c.
+c. *
 
 Handlungsfähige natürliche Personen, die in eidgenössischen Angelegenheiten
-nicht stimmberechtigt sind, Personengesellschaften, juristische Personen, Miteigentümer und Gesamteigentümer üben ihre Stimmrechte durch einen bevollmächtigten Vertreter aus.
-d.
-Bevollmächtigte Vertreter müssen in eidgenössischen Angelegenheiten stimmberechtigt sein und sich durch eine schriftliche Vollmacht ausweisen.
+nicht stimmberechtigt sind, Personengesellschaften, juristische Personen, Miteigentümerinnen und Miteigentümer sowie Gesamteigentümerinnen und Gesamteigentümer üben ihre Stimmrechte durch eine bevollmächtigte Vertretung aus.
+d. * Wer zur Vertretung bevollmächtigt wurde, muss in eidgenössischen Angelegenheiten stimmberechtigt sein und sich durch eine schriftliche Vollmacht ausweisen.
 4
 In der gemischten Korporation gelten für die Personalberechtigten Absatz 1 und für die
 Realberechtigten die Absätze 2 und 3.
@@ -194,8 +198,9 @@ Realberechtigten die Absätze 2 und 3.
 § 8
 
 Inhalt
-In das Stimmregister der Einwohnergemeinde werden alle Einwohner eingetragen, die
-in Angelegenheiten der Einwohnergemeinde, des Kantons und des Bundes stimmberechtigt sind.
+In das Stimmregister der Einwohnergemeinde werden alle Einwohnerinnen und
+Einwohner eingetragen, die in Angelegenheiten der Einwohnergemeinde, des Kantons
+und des Bundes stimmberechtigt sind. *
 1
 
 2
@@ -205,8 +210,8 @@ eingetragen.
 
 § 9*
 
-Stimmregisterführer
-Stimmregisterführer ist der Gemeindeschreiber oder eine von der Gemeinde bezeichnete Fachperson der Gemeindeverwaltung.
+Stimmregisterführer und Stimmregisterführerin *
+Der Gemeindeschreiber oder die Gemeindeschreiberin oder eine von der Gemeinde bezeichnete Fachperson der Gemeindeverwaltung führt das Stimmregister. *
 1
 
 2
@@ -216,8 +221,7 @@ Die Gemeinde regelt die Stellvertretung.
 § 10
 
 Führung der Stimmregister
-Der Stimmregisterführer hat das Stimmregister zu erstellen und von Amtes wegen alle
-Änderungen fortlaufend nachzutragen.
+Der Stimmregisterführer oder die Stimmregisterführerin hat das Stimmregister zu erstellen und von Amtes wegen alle Änderungen fortlaufend nachzutragen. *
 1
 
 2
@@ -242,7 +246,8 @@ Nr. 10
 
 2
 
-Sie können vom Stimmregisterführer Auskunft verlangen, ob sie im Stimmregister eingetragen sind.
+Sie können beim Stimmregisterführer oder bei der Stimmregisterführerin Auskunft
+verlangen, ob sie im Stimmregister eingetragen sind. *
 3
 
 Das bei der Wahl oder Abstimmung bearbeitete Stimmregister oder eine Abschrift davon kann nicht eingesehen werden. *
@@ -250,20 +255,19 @@ Das bei der Wahl oder Abstimmung bearbeitete Stimmregister oder eine Abschrift d
 § 12
 
 Stimmrechtsgesuche und Stimmrechtsentscheide
-Wer geltend macht, er sei im Stimmregister zu Unrecht nicht eingetragen, kann beim
-Stimmregisterführer durch Stimmrechtsgesuch seine Eintragung verlangen.
+Wer geltend macht, im Stimmregister zu Unrecht nicht eingetragen zu sein, kann beim
+Stimmregisterführer oder bei der Stimmregisterführerin durch Stimmrechtsgesuch eine
+Eintragung verlangen. *
 1
 
 2
 
 Die Stimmberechtigten und die in der Gemeinde organisierten politischen Parteien
-können beim Stimmregisterführer durch Stimmrechtsgesuch Eintragung oder Streichung
-beantragen.
+können beim Stimmregisterführer oder bei der Stimmregisterführerin durch Stimmrechtsgesuch Eintragung oder Streichung beantragen. *
 3
 
-Entspricht der Stimmregisterführer einem Stimmrechtsgesuch nicht, teilt er es dem Gesuchsteller schriftlich mit. Die Mitteilung enthält eine summarische Begründung und
-den Hinweis, dass der Gesuchsteller innert drei Tagen bei der Gemeindebehörde einen
-Stimmrechtsentscheid verlangen kann.
+Kann einem Stimmrechtsgesuch nicht entsprochen werden, teilt der Stimmregisterführer oder die Stimmregisterführerin dies der gesuchstellenden Person schriftlich mit. Die
+Mitteilung enthält eine summarische Begründung und den Hinweis, dass innert drei Tagen bei der Gemeindebehörde ein Stimmrechtsentscheid verlangt werden kann. *
 4
 
 Wird ein Stimmrechtsentscheid verlangt, entscheidet die Gemeindebehörde über das
@@ -272,15 +276,14 @@ Stimmrechtsgesuch in einem raschen Verfahren.
 § 13
 
 Abschriften
-Beim Stimmregisterführer können eine Abschrift des Stimmregisters beziehen
+Beim Stimmregisterführer oder bei der Stimmregisterführerin können eine Abschrift
+des Stimmregisters beziehen *
 a.
 jeweils im Januar die in der Gemeinde organisierten politischen Parteien,
 b.
 vor einer Wahl die in der Gemeinde organisierten politischen Parteien,
-c.
-vor einer Gemeindewahl der Vertreter der Unterzeichner eines Wahlvorschlages,
-d. * der Vertreter der Unterzeichner eines Wahlvorschlags vor der Wahl der folgenden
-Behörden: Kantonsrat6, Regierungsrat, Nationalrat und Ständerat.
+c. * vor einer Gemeindewahl die Vertretung der Unterzeichnenden eines Wahlvorschlags,
+d. * die Vertretung der Unterzeichnenden eines Wahlvorschlags vor der Wahl der folgenden Behörden: Kantonsrat6, Regierungsrat, Nationalrat und Ständerat.
 1
 
 2.2.2 Vorschriften für Wahlen und Abstimmungen
@@ -310,16 +313,14 @@ Vor einer Wahl oder Abstimmung im Urnen- oder Versammlungsverfahren sind Eintrag
 2
 
 Das abgeschlossene Stimmregister hält die Gesamtzahl der Stimmberechtigten fest. Es
-ist vom Stimmregisterführer zu unterzeichnen.
+ist vom Stimmregisterführer oder von der Stimmregisterführerin zu unterzeichnen. *
 
 § 16
 
 Nachträgliche Änderungen
 Die folgenden Änderungen im Stimmregister haben für die betreffende Wahl oder Abstimmung Geltung, auch wenn sie erst nach Abschluss des Stimmregisters vorzunehmen
 sind:
-a.
-Streichungen, sofern der Stimmberechtigte das Stimmrecht noch nicht ausgeübt
-hat und im Stimmregister zu streichen ist wegen
+a. * Streichungen, sofern die stimmberechtigte Person das Stimmrecht noch nicht ausgeübt hat und im Stimmregister zu streichen ist wegen
 1.
 Tod,
 2. * rechtskräftiger Errichtung einer umfassenden Beistandschaft wegen dauernder Urteilsunfähigkeit (Art. 398 ZGB7) oder
@@ -406,6 +407,9 @@ Die Wahlen und Abstimmungen finden in öffentlichen Lokalen statt.
 
 Die Urnenlokale sind so einzurichten, dass die Stimmenden die Stimm- und Wahlzettel
 unter Wahrung des Stimmgeheimnisses ausfüllen können.
+4
+
+Gemeindeversammlungen können auch an anderen geeigneten Orten durchgeführt werden. *
 
 § 21
 
@@ -417,11 +421,7 @@ Bei kantonalen Wahlen, Abstimmungen, Volksbegehren und Referenden der Gemeinden 
 
 Die Anordnung von Neuwahlen der Gemeindebehörden und der Gemeindeparlamente
 wird im Kantonsblatt veröffentlicht. *
-3
 
-Im Übrigen erfolgen die öffentlichen Bekanntmachungen bei Wahlen, Abstimmungen
-und Volksbegehren der Gemeinden durch öffentlichen Anschlag, Mitteilung an die
-Stimmberechtigten oder Veröffentlichung in einem von der Gemeinde bezeichneten Publikationsorgan. Die Gemeinde gibt die Form der Bekanntmachung zum Voraus öffentlich bekannt. *
 8
 
 SRL Nr. 855
@@ -430,6 +430,11 @@ SRL Nr. 855
 
 Nr. 10
 
+3
+
+Im Übrigen erfolgen die öffentlichen Bekanntmachungen bei Wahlen, Abstimmungen
+und Volksbegehren der Gemeinden durch öffentlichen Anschlag, Mitteilung an die
+Stimmberechtigten oder Veröffentlichung in einem von der Gemeinde bezeichneten Publikationsorgan. Die Gemeinde gibt die Form der Bekanntmachung zum Voraus öffentlich bekannt. *
 4
 
 Bei Wahlen, Abstimmungen und Volksbegehren der Gemeindeverbände erfolgen die
@@ -446,7 +451,16 @@ Amtsgeheimnisses es zulässt.
 2
 
 Um die Bevölkerung der Gemeinde über Gemeindegeschäfte zu informieren, kann die
-Gemeinde Orientierungsversammlungen abhalten.
+Gemeinde Orientierungsversammlungen abhalten. § 103 ist sinngemäss anwendbar. *
+3
+
+Orientierungsversammlungen können live mit Bild und Ton ins Internet übertragen
+werden. Dabei sind die Bestimmungen der kantonalen Datenschutzgesetzgebung zu beachten. *
+4
+
+Werden Orientierungsversammlungen aufgezeichnet, können sie bis zur Urnenabstimmung im Internet zur Einsicht bereitgestellt werden. Die Bestimmungen der kantonalen
+Datenschutzgesetzgebung sind dabei zu beachten. Nach rechtsverbindlicher Feststellung
+des Wahl- und Abstimmungsergebnisses sind die Aufnahmen zu löschen. *
 
 3.2 Anordnung der Wahlen und Abstimmungen
 § 23 *
@@ -462,7 +476,12 @@ d.
 die Ersatzwahlen von Mitgliedern des Regierungsrates und des Ständerates,
 e. * die Neuwahlen der Gemeindebehörden und der Gemeindeparlamente (Grosser
 Stadtrat, Einwohnerrat usw.).
-2
+1
+
+Nr. 10
+
+9
+
 Das Justiz- und Sicherheitsdepartement9 bestimmt die Wahl- und Abstimmungstage
 der
 a.
@@ -471,7 +490,7 @@ b. * …
 3
 Das Justiz- und Sicherheitsdepartement erlässt die Anordnungen für die Wahlen und
 Abstimmungen gemäss den Absätzen 1 und 2.
-1
+2
 
 4
 
@@ -480,17 +499,6 @@ Die Ersatzwahlen der in Absatz 1e aufgeführten Behörden sowie die übrigen Gem
 
 Die Wahlen und Abstimmungen der Gemeindeverbände werden von ihren Vorständen
 angeordnet und zeitlich festgelegt.
-
-9
-
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde in den §§ 23, 25, 29, 31, 33, 36, 37, 62, 74, 75, 80, 82, 83–83b, 87, 97,
-135, 140, 147–149 und 154 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch
-«Justiz- und Sicherheitsdepartement» ersetzt.
-
-Nr. 10
-
-9
 
 § 24
 
@@ -516,13 +524,25 @@ Urnenzeiten und Urnenlokale oder den Ort und Beginn der Gemeindeversammlung beka
 
 3
 
-Mit der Wahl von Mitgliedern einer Kollegialbehörde ist auf den gleichen Abstimmungstag die den Stimmberechtigten zustehende Ämterverteilung (Wahl des Präsidenten usw.) anzuordnen.
+Mit der Wahl von Mitgliedern einer Kollegialbehörde ist auf den gleichen Abstimmungstag die den Stimmberechtigten zustehende Ämterverteilung (Wahl des Präsidiums
+usw.) anzuordnen. *
 
 § 25
 
 Veröffentlichung
 Wer eine Wahl- oder Abstimmungsanordnung erlässt, sorgt für ihre rechtzeitige Veröffentlichung. Die Gemeinden haben die vom Regierungsrat oder Justiz- und Sicherheitsdepartement angeordneten Veröffentlichungen vorzunehmen. *
 1
+
+9
+
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde in den §§ 23, 25, 29, 31, 33, 36, 37, 62, 74, 75, 80, 82, 83–83b, 87, 97,
+135, 140, 147–149 und 154 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch
+«Justiz- und Sicherheitsdepartement» ersetzt.
+
+10
+
+Nr. 10
 
 2
 
@@ -533,10 +553,6 @@ c.
 Abstimmungen der Gemeinden im Urnenverfahren: am 41. Tag vor dem Abstimmungstag (6. Montag),
 d.
 Gemeindeversammlungen am 16. Tag vor dem Abstimmungstag.
-
-10
-
-Nr. 10
 
 4 Urnenabstimmungen
 4.1 Vorbereitung der Urnenabstimmungen
@@ -554,7 +570,7 @@ Die gültigen Wahlvorschläge bilden die Grundlage für eine stille Wahl und, fa
 nicht zulässig ist oder nicht zustande kommt, für den Druck der Kandidatenlisten.
 3
 
-Vorbehalten bleiben die besondern Vorschriften für die Verhältniswahlen (§ 97).
+Das Justiz- und Sicherheitsdepartement legt die Mindestangaben für die Wahlvorschläge fest. *
 
 § 27
 
@@ -572,32 +588,30 @@ Der Wahlvorschlag darf eine geeignete Bezeichnung tragen, die ihn von den andern
 Wahlvorschlägen unterscheidet.
 4
 
-Der gleiche Kandidat kann für die Mehrheitswahl auf mehreren Wahlvorschlägen aufgeführt werden, auf dem gleichen Wahlvorschlag jedoch nur einmal. *
+…*
+
 5
 
-Wer sich bei einer Mehrheitswahl mit einem Wahlvorschlag einverstanden erklärt,
-kann ohne neue Zustimmungserklärung auf anderen Wahlvorschlägen aufgeführt werden. *
+…*
 
 § 28
 
-Unterzeichner, Vertreter
+Unterzeichnung, Vertretung *
 Bei kantonalen Wahlen sind die Wahlvorschläge durch 30 Stimmberechtigte zu unterzeichnen. Bei Gemeindewahlen genügen 10 oder, wenn die Gemeinde nicht mehr als
 200 Stimmberechtigte zählt, 5 Unterschriften.
 1
 
-2
-
-Jeder Stimmberechtigte kann nur einen Wahlvorschlag unterzeichnen. Er kann seine
-Unterschrift nach Einreichung des Wahlvorschlags nicht mehr zurückziehen.
-3
-
-Die Unterzeichner bezeichnen für den Verkehr mit den zuständigen Amtsstellen einen
-Vertreter und einen Stellvertreter. Geschieht dies nicht, gilt der erste Unterzeichner als
-Vertreter und der zweite als Stellvertreter.
-
 Nr. 10
 
 11
+
+2
+
+Jede stimmberechtigte Person kann nur einen Wahlvorschlag unterzeichnen. Sie kann
+ihre Unterschrift nach Einreichung des Wahlvorschlags nicht mehr zurückziehen. *
+3
+
+Die Unterzeichnenden bezeichnen für den Verkehr mit den zuständigen Amtsstellen eine Vertretung und deren Stellvertretung. Geschieht dies nicht, gilt die erstunterzeichnende Person als Vertretung und die zweitunterzeichnende als deren Stellvertretung. *
 
 § 29 *
 
@@ -618,12 +632,12 @@ Für die Mehrheitswahlen, die gleichzeitig mit Verhältniswahlen durchgeführt w
 bestimmt die Behörde in der Anordnung die Einreichungsfrist.
 4
 
-Die Einreichungsstelle vermerkt auf jedem Wahlvorschlag den Zeitpunkt des Eintreffens und bestätigt ihn dem Absender oder Überbringer. *
+Die Einreichungsstelle vermerkt auf jedem Wahlvorschlag den Zeitpunkt des Eintreffens und bestätigt ihn der Person, die ihn abgeschickt oder überbracht hat. *
 
 § 30
 
 Einsicht
-Die Stimmberechtigten können bei der Einreichungsstelle die eingereichten Wahlvorschläge und die Namen der Unterzeichner einsehen.
+Die Stimmberechtigten können bei der Einreichungsstelle die eingereichten Wahlvorschläge und die Namen der Unterzeichnenden einsehen. *
 1
 
 § 31
@@ -647,12 +661,15 @@ vorliegt.
 4
 
 Gibt die Bezeichnung des Wahlvorschlages zu Verwechslungen Anlass oder weist sie
-andere Mängel auf, setzt die Behörde dem Vertreter eine kurze Frist zur Behebung des
-Mangels. Wird der Mangel nicht fristgemäss behoben, erklärt die Behörde den Wahlvorschlag als ungültig.
+andere Mängel auf, setzt die Behörde der Vertretung eine kurze Frist zur Behebung des
+Mangels. Wird der Mangel nicht fristgemäss behoben, erklärt die Behörde den Wahlvorschlag als ungültig. *
 5
 
-Die Bereinigung wird am Donnerstag nach Einreichung der Wahlvorschläge um 12
-Uhr abgeschlossen. *
+Die Bereinigung wird eine Woche nach Ablauf der Einreichungsfrist für die Wahlvorschläge um 12 Uhr abgeschlossen. *
+
+12
+
+Nr. 10
 
 4.1.2 Inhalt und Beschaffenheit der Stimm- und Wahlzettel
 § 32
@@ -661,12 +678,6 @@ Stimmzettel
 Der Stimmzettel enthält folgende Angaben:
 a.
 zuständiges Gemeinwesen,
-1
-
-12
-
-Nr. 10
-
 b.
 Gegenstand,
 c.
@@ -675,6 +686,7 @@ d.
 Abstimmungsfragen.
 2
 Er kann kurze Erläuterungen für die Stimmabgabe enthalten.
+1
 
 § 33
 
@@ -687,24 +699,33 @@ Art und Gegenstand der Wahl,
 c.
 Abstimmungstag.
 2
-Die Blankoliste enthält überdies die erforderlichen Zeilen für das Eintragen so vieler
-Kandidaten, als zu wählen sind.
+Die Blankoliste enthält überdies leere Linien in der Anzahl der Sitze, die zu verteilen
+sind. *
 1
 
 3
 
-Die Kandidatenliste für Mehrheitswahlen enthält überdies den Namen mindestens eines wählbaren Kandidaten. *
+Die Kandidatenliste für Mehrheitswahlen enthält: *
+a. * die auf den gültigen Wahlvorschlägen aufgeführten Namen jeweils alphabetisch in
+folgender Reihenfolge:
+1.
+bisherige Mitglieder der Behörde,
+2.
+Kandidierende für Parteien, die bereits im Kantonsrat vertreten sind,
+3.
+übrige Kandidierende,
+b. * leere Linien in der Anzahl der Sitze, die zu verteilen sind,
+c. * ein Kästchen zum Ankreuzen neben jedem Namen und jeder leeren Linie.
 4
-
 Die Kandidatenliste für Verhältniswahlen enthält überdies die Kandidatennamen einer
 amtlich veröffentlichten Wahlliste.
 5
 
-In den Kandidatenlisten dürfen zusätzlich zum Familien- und Vornamen der Kandidaten nur noch angegeben werden
-a.
-der Rufname des Kandidaten und, soweit notwendig, weitere Angaben zur Vermeidung von Verwechslungen,
-b.
-Beruf und Wohnort der Kandidaten,
+In den Kandidatenlisten dürfen nur angegeben werden *
+a. * der Name und Vorname der Kandidierenden, anstelle des Vornamens auch der
+Rufname,
+b. * Beruf und Wohnort der Kandidierenden und, soweit notwendig, weitere Angaben
+zur Vermeidung von Verwechslungen,
 c.
 bei Wiederwahl «bisher» und bei erstmaliger Wahl «neu»,
 d.
@@ -712,6 +733,10 @@ die Urheber des Wahlvorschlags oder der Wahlliste.
 6
 Das Justiz- und Sicherheitsdepartement bestimmt die Papierqualität, das Format und
 die Farbe des Wahlzettels. *
+
+Nr. 10
+
+13
 
 § 34 *
 
@@ -727,10 +752,6 @@ Um die maschinelle Ermittlung der Ergebnisse zu ermöglichen, kann der Regierung
 durch Verordnung von diesem Gesetz abweichende Vorschriften erlassen.
 1
 
-Nr. 10
-
-13
-
 4.1.3 Beschaffung und Zustellung der Abstimmungsunterlagen
 § 36 *
 
@@ -742,25 +763,38 @@ Bei eidgenössischen Abstimmungen und Wahlen haben die Gemeinden die vom Justizu
 
 Kantonale Wahlen und Abstimmungen
 Bei kantonalen Wahlen und Abstimmungen erhalten die Stimmberechtigten spätestens
-drei Wochen vor dem Abstimmungstag einen Stimmrechtsausweis sowie für die briefliche Stimmabgabe ein amtliches Stimm- und Wahlkuvert10 und ein Rücksendekuvert.
+drei Wochen vor dem Abstimmungstag einen Stimmrechtsausweis und mindestens einen
+Stimm- oder Wahlzettel sowie für die briefliche Stimmabgabe ein amtliches Stimm- und
+Wahlkuvert10 und ein Rücksendekuvert. *
 1
 
 2
 
 Bei kantonalen Abstimmungen erhalten die Stimmberechtigten spätestens drei Wochen
-vor dem Abstimmungstag zusätzlich
-a.
-die Abstimmungsvorlage,
-b.
-den Stimmzettel,
-c. * einen erläuternden Bericht des Regierungsrates, worin auch die Standpunkte beachtlicher Minderheiten des Kantonsrates, der Initiativ- oder Referendumskomitees sowie der Vertretung der referendumsführenden Gemeinden darzustellen
-sind.
+vor dem Abstimmungstag zusätzlich einen erläuternden Bericht des Regierungsrates, *
+a. * der mit den wesentlichen Informationen über die Abstimmungsvorlage die Willensbildung der Stimmberechtigten über die Vorlage ermöglicht,
+b. * worin auch die Standpunkte beachtlicher Minderheiten des Kantonsrates, der Initiativ- oder Referendumskomitees sowie der Vertretung der referendumsführenden Gemeinden angemessen darzustellen sind,
+c. * der auf allfällige weitere ausführende Informationen und Unterlagen auf einer Internetseite des Kantons verweist.
 3
 Bei kantonalen Wahlen erhalten die Stimmberechtigten spätestens drei Wochen vor
-dem Abstimmungstag zusätzlich eine Blankoliste und alle Kandidatenlisten aufgrund
-der gültigen Wahlvorschläge.
-4
+dem Abstimmungstag zusätzlich *
+a. * eine Wahlanleitung,
+b. * bei Verhältniswahlen: eine Blankoliste und alle Kandidatenlisten aufgrund der
+gültigen Wahlvorschläge,
+10
 
+Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurde in
+den §§ 37, 38, 62, 63 und 73 die Bezeichnung «amtliches Stimmkuvert» durch «amtliches Stimmund Wahlkuvert» ersetzt.
+
+14
+
+Nr. 10
+
+c. *
+
+bei Mehrheitswahlen: eine Kandidatenliste aufgrund der gültigen Wahlvorschläge.
+Sind keine Wahlvorschläge eingegangen, erhalten sie eine Blankoliste.
+4
 Das Justiz- und Sicherheitsdepartement liefert den Gemeinden auf Kosten des Kantons
 die Abstimmungs- und Wahlunterlagen. Die Gemeinden haben diese den Stimmberechtigten rechtzeitig zuzustellen. *
 
@@ -772,34 +806,25 @@ die Abstimmungs- und Wahlunterlagen. Die Gemeinden haben diese den Stimmberechti
 
 Gemeindeabstimmungen
 Bei Gemeindewahlen und -abstimmungen im Urnenverfahren erhalten die Stimmberechtigten der Gemeinden spätestens drei Wochen vor dem Abstimmungstag einen
-Stimmrechtsausweis sowie für die briefliche Stimmabgabe ein amtliches Stimm- und
-Wahlkuvert und ein Rücksendekuvert.
+Stimmrechtsausweis und mindestens einen Stimm- oder Wahlzettel sowie für die briefliche Stimmabgabe ein amtliches Stimm- und Wahlkuvert und ein Rücksendekuvert. *
 1
 
 2
 
 Bei Gemeindeabstimmungen im Urnenverfahren erhalten die Stimmberechtigten der
-Gemeinde spätestens drei Wochen vor dem Abstimmungstag zusätzlich
-a. * die Abstimmungsvorlage, vom Jahresbericht mit der Jahresrechnung und vom
-Budget jedoch nur einen Auszug,
-10
-
-Gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193), wurde in
-den §§ 37, 38, 62, 63 und 73 die Bezeichnung «amtliches Stimmkuvert» durch «amtliches Stimmund Wahlkuvert» ersetzt.
-
-14
-
-Nr. 10
-
-b.
-c.
-
-den Stimmzettel,
-einen erläuternden Bericht der Gemeindebehörde, worin auch die Standpunkte beachtlicher Minderheiten des Gemeindeparlamentes sowie eines Initiativ- oder Referendumskomitees angemessen darzustellen sind.
+Gemeinde spätestens drei Wochen vor dem Abstimmungstag zusätzlich einen erläuternden Bericht der Gemeindebehörde, *
+a. * der mit den wesentlichen Informationen über die Abstimmungsvorlage die Willensbildung der Stimmberechtigten über die Vorlage ermöglicht,
+b. * worin auch die Standpunkte beachtlicher Minderheiten des Gemeindeparlamentes
+sowie eines Initiativ- oder Referendumskomitees angemessen darzustellen sind.
+c. * der auf allfällige weitere ausführende Informationen und Unterlagen auf einer Internetseite der Gemeinde verweist.
 3
-Bei Gemeindewahlen im Urnenverfahren erhalten die Stimmberechtigten der Gemeinde spätestens drei Wochen vor dem Abstimmungstag zusätzlich eine Blankoliste und alle Kandidatenlisten aufgrund der gültigen Wahlvorschläge.
+Bei Gemeindewahlen im Urnenverfahren erhalten die Stimmberechtigten der Gemeinde spätestens drei Wochen vor dem Abstimmungstag zusätzlich *
+a. * eine Wahlanleitung,
+b. * bei Verhältniswahlen: eine Blankoliste und alle Kandidatenlisten aufgrund der
+gültigen Wahlvorschläge,
+c. * bei Mehrheitswahlen: eine Kandidatenliste aufgrund der gültigen Wahlvorschläge.
+Sind keine Wahlvorschläge eingegangen, erhalten sie eine Blankoliste.
 4
-
 Die Gemeinden beschaffen die Abstimmungsunterlagen für ihre Abstimmungen auf
 eigene Kosten.
 
@@ -816,6 +841,10 @@ Die Gemeinden haben die vom Vorstand gelieferten Abstimmungs- und Wahlunterlagen
 
 Im übrigen gilt § 38 sinngemäss.
 
+Nr. 10
+
+15
+
 § 40
 
 Lieferung von amtlichen Kandidatenlisten
@@ -829,31 +858,15 @@ Die Bestellungen sind innert einer in der Wahlanordnung anzugebenden Frist einzu
 
 Die Behörde kann Vorauszahlung verlangen.
 
-§ 41
+§ 41 *
 
-Nichtamtliche Kandidatenlisten
-Kandidatenlisten für Mehrheitswahlen können auch von privater Seite herausgegeben
-werden. *
-1
-
-2
-
-Die Bestimmungen des § 33 gelten sinngemäss. *
-
-3
-
-Die nichtamtlichen Kandidatenlisten müssen die Papierqualität und die Farbe gemäss
-der Anordnung nach § 24 Absatz 1g haben. *
+…
 
 § 41a *
 
 Fristen und Termine
 Um einen gemeinsamen Versand der eidgenössischen, der kantonalen und der kommunalen Abstimmungsunterlagen sicherzustellen, kann der Regierungsrat durch Verordnung von den in diesem Gesetz festgelegten Fristen und Terminen für die Veröffentlichung der Wahl- und Abstimmungsanordnungen, für die Einreichung der Wahlvorschläge und für die Zustellung der Abstimmungsunterlagen abweichen.
 1
-
-Nr. 10
-
-15
 
 4.2 Durchführung der Urnenabstimmungen
 4.2.1 Urnenkreise und Urnenbüros
@@ -879,8 +892,9 @@ Ein Urnenbüro leitet in jedem Urnenkreis die Stimmabgabe und ermittelt die Wahl
 
 2
 
-Das amtierende Urnenbüro besteht bei der Ermittlung der Ergebnisse aus einem Präsidenten und mindestens zwei Mitgliedern, die jeweils von der Gemeinde aufgeboten werden. Personen, die als Kandidaten an einer Wahl beteiligt sind, dürfen bei der Ermittlung
-der Ergebnisse nicht mitwirken. *
+Das amtierende Urnenbüro besteht bei der Ermittlung der Ergebnisse aus einem Präsidenten oder einer Präsidentin und mindestens zwei Mitgliedern, die jeweils von der
+Gemeinde aufgeboten werden. Personen, die als Kandidierende an einer Wahl beteiligt
+sind, dürfen bei der Ermittlung der Ergebnisse nicht mitwirken. *
 3
 
 Die Gemeinde kann für die Ermittlung der Wahl- und Abstimmungsergebnisse zusätzliches Personal einsetzen, das dem Urnenbüro nicht angehört. *
@@ -888,40 +902,40 @@ Die Gemeinde kann für die Ermittlung der Wahl- und Abstimmungsergebnisse zusät
 
 Den politischen Parteien ist in den amtierenden Urnenbüros, soweit möglich, eine
 angemessene Vertretung einzuräumen.
+
+16
 5
+
+Nr. 10
 
 …*
 
 § 44 *
 
 Bestellung der Urnenbüros
-Die Gemeinde bestimmt die Zahl der Urnenbüropräsidenten und der Urnenbüromitglieder. Sie ernennt die Urnenbüropräsidenten aus den Urnenbüromitgliedern und regelt
-den Amtsantritt des Urnenbüros. *
+Die Gemeinde bestimmt die Mitgliederzahl des Urnenbüropräsidiums sowie die Zahl
+der Urnenbüromitglieder. Sie ernennt die Urnenbüropräsidentinnen und -präsidenten aus
+den Urnenbüromitgliedern und regelt den Amtsantritt des Urnenbüros. *
 1
 
 2
 
-Der Stimmregisterführer ist von Amtes wegen Urnenbüromitglied der Einwohnergemeinde.
+Der Stimmregisterführer oder die Stimmregisterführerin ist von Amtes wegen Urnenbüromitglied der Einwohnergemeinde. *
 3
 
 Die übrigen Urnenbüromitglieder werden von den Stimmberechtigten spätestens im
 ersten Jahr nach der Neuwahl des Gemeinderates gewählt. Wählbar ist nur, wer stimmberechtigt ist und in der Gemeinde Wohnsitz hat.
 4
 
-In der Gemeindeordnung kann die Gemeinde die Ernennung der Urnenbüropräsidenten
-und die Wahl der Urnenbüromitglieder abweichend regeln.
+In der Gemeindeordnung kann die Gemeinde die Ernennung des Urnenbüropräsidiums
+und die Wahl der Urnenbüromitglieder abweichend regeln. *
 5
 
 Den politischen Parteien ist bei der Bestellung der Urnenbüros eine angemessene Vertretung einzuräumen.
-
-16
-
-Nr. 10
-
 6
 
-Kann bei einer Katastrophe, in einer Notlage oder in einer vergleichbaren Situation wegen einer unmittelbar drohenden schweren Gefährdung oder Störung der öffentlichen Sicherheit und Ordnung oder der öffentlichen Gesundheit die ordentliche Zusammensetzung des Urnenbüros nicht auf andere Weise sichergestellt werden, so kann die Gemeindebehörde für deren Dauer zusätzliche Urnenbüromitglieder wählen und aus den Mitgliedern weitere Urnenbüropräsidenten ernennen. Sie strebt dabei nach Möglichkeit eine
-Zusammensetzung des Urnenbüros nach Absatz 5 an. *
+Kann bei einer Katastrophe, in einer Notlage oder in einer vergleichbaren Situation wegen einer unmittelbar drohenden schweren Gefährdung oder Störung der öffentlichen Sicherheit und Ordnung oder der öffentlichen Gesundheit die ordentliche Zusammensetzung des Urnenbüros nicht auf andere Weise sichergestellt werden, so kann die Gemeindebehörde für deren Dauer zusätzliche Urnenbüromitglieder wählen und aus den Mitgliedern weitere Urnenbüropräsidentinnen und -präsidenten ernennen. Sie strebt dabei
+nach Möglichkeit eine Zusammensetzung des Urnenbüros nach Absatz 5 an. *
 
 § 45 *
 
@@ -943,6 +957,11 @@ Die Urnenöffnungszeiten sind so festzulegen, dass sie den Gewohnheiten der Stim
 
 Am Abstimmungstag ist die Urne während mindestens einer halben Stunde zu öffnen,
 spätestens um 12.00 Uhr ist sie zu schliessen.
+
+Nr. 10
+
+17
+
 4
 
 Die Gemeinden haben zusätzlich zum Abstimmungstag eine vorzeitige Stimmabgabe
@@ -968,17 +987,14 @@ Bei Abstimmungen dürfen die Stimmenden nur die amtlichen Stimmzettel benützen.
 Sie haben die Abstimmungsfragen handschriftlich zu beantworten.
 1
 
-Nr. 10
 2
-
-17
 
 Vorbehalten bleiben die Bestimmungen über die elektronische Stimmabgabe. *
 
 § 52
 
-Wahlzettel
-Auf der Kandidatenliste können gedruckte Kandidatennamen gestrichen und in leserlicher Handschrift Namen anderer wählbarer Kandidaten aufgeführt werden.
+Wahlzettel bei Verhältniswahlen *
+Auf der Kandidatenliste können gedruckte Kandidatennamen gestrichen und in leserlicher Handschrift Namen anderer wählbarer Personen aufgeführt werden. *
 1
 
 2
@@ -987,11 +1003,30 @@ Wer bei Wahlen die Blankoliste verwendet, hat die Kandidatennamen in leserlicher
 Handschrift einzutragen.
 3
 
-Der Wahlzettel soll mindestens einen und höchstens so viele Kandidaten, als zu wählen
-sind, eindeutig angeben.
+Der Wahlzettel soll mindestens eine und höchstens so viele Personen, als zu wählen
+sind, eindeutig angeben. *
 4
 
 Vorbehalten bleiben die Bestimmungen über die elektronische Stimmabgabe. *
+
+§ 52a *
+
+Wahlzettel bei Mehrheitswahlen
+Auf dem Wahlzettel ist das jeweilige gedruckte Kästchen neben den gedruckten oder
+handschriftlich hinzugefügten Kandidatennamen anzukreuzen.
+1
+
+2
+
+Der Wahlzettel soll mindestens eine und höchstens so viele Personen, als zu wählen
+sind, eindeutig angeben. Keiner Person darf mehr als eine Stimme gegeben werden.
+3
+
+Vorbehalten bleiben die Bestimmungen über die elektronische Stimmabgabe.
+
+18
+
+Nr. 10
 
 4.2.4 Stimmabgabe im Urnenlokal
 § 53 *
@@ -1002,8 +1037,9 @@ Während der Urnenzeiten haben im Urnenlokal mindestens zwei Mitglieder des Urne
 
 2
 
-Das Urnenbüro sorgt dafür, dass sich die Stimmabgabe geordnet vollzieht und jeder
-Stimmberechtigte unter Wahrung des Stimmgeheimnisses unbeeinflusst stimmen kann.
+Das Urnenbüro sorgt dafür, dass sich die Stimmabgabe geordnet vollzieht und jede
+stimmberechtigte Person unter Wahrung des Stimmgeheimnisses unbeeinflusst stimmen
+kann. *
 3
 
 Das Urnenbüro kann zur Wahrung der Ordnung polizeiliche Hilfe anfordern.
@@ -1031,23 +1067,18 @@ Zu Beginn der folgenden Urnenzeit hat sich das Urnenbüro zu vergewissern, dass 
 Verschluss von Urneneinwurf und Urne noch uneröffnet ist.
 4
 
-Ausserhalb der Urnenzeiten verwahrt der Stimmregisterführer das Stimmregister und
-die Kontrollstempel so, dass jede missbräuchliche Verwendung ausgeschlossen ist. *
-
-18
-
-Nr. 10
+Ausserhalb der Urnenzeiten verwahrt der Stimmregisterführer oder die Stimmregisterführerin das Stimmregister und die Kontrollstempel so, dass jede missbräuchliche Verwendung ausgeschlossen ist. *
 
 § 56 *
 
 Stimmrechtskontrolle
-Der Stimmende übergibt dem Urnenbüro seinen Stimmrechtsausweis, den er von der
-Gemeinde erhalten hat. *
+Wer abstimmen will, übergibt dem Urnenbüro den Stimmrechtsausweis, der von der
+Gemeinde zugestellt wurde. *
 1
 
 2
 
-Kann der Stimmende seinen Stimmrechtsausweis nicht vorweisen, erhält er vom Urnenbüro eine entsprechende Erklärung zur Unterzeichnung.
+Wer den Stimmrechtsausweis nicht vorweisen kann, erhält vom Urnenbüro eine entsprechende Erklärung zur Unterzeichnung. *
 
 § 57 *
 
@@ -1056,41 +1087,47 @@ Bei Wahlen und Abstimmungen sind im Urnenlokal folgende Stimm- und Wahlzettel
 so aufzulegen, dass die Stimmenden sich unter Wahrung des Stimmgeheimnisses bedienen können:
 a.
 bei Verhältniswahlen die Blankoliste und alle Kandidatenlisten des Wahlkreises,
-b.
-bei Mehrheitswahlen die Blankoliste, die amtlichen Kandidatenlisten und die privaten Kandidatenlisten, soweit sie dem Urnenbüro zu diesem Zweck von privater
-Seite übergeben wurden,
-c.
-bei Sachabstimmungen alle Stimmzettel.
 1
+
+Nr. 10
+b. *
+c.
+
+19
+
+bei Mehrheitswahlen die amtliche Kandidatenliste oder eine Blankoliste, sofern
+kein gültiger Wahlvorschlag vorliegt,
+bei Sachabstimmungen alle Stimmzettel.
 
 § 58 *
 
 Stimmabgabe
-Der Stimmende hat seine Stimmabgabe im Urnenlokal persönlich zu vollziehen. Er
-kann die Stimm- und Wahlzettel zu Hause oder im Urnenlokal ausfüllen. *
+Die Stimmenden haben ihre Stimmabgabe im Urnenlokal persönlich zu vollziehen. Sie
+können die Stimm- und Wahlzettel zu Hause oder im Urnenlokal ausfüllen. *
 1
 
 2
 
-Nachdem das Urnenbüro die Stimmberechtigung des Stimmenden festgestellt hat, legt
-dieser dem Urnenbüro seine Stimm- und Wahlzettel vor.
+Nachdem das Urnenbüro die Stimmberechtigung der stimmenden Person festgestellt
+hat, legt diese dem Urnenbüro ihre Stimm- und Wahlzettel vor. *
 3
 
 Das Urnenbüro bringt auf der Rückseite jedes Stimm- oder Wahlzettels jener Wahlen
-und Abstimmungen, bei denen der Stimmende stimmberechtigt ist, den Kontrollstempel
-an.
+und Abstimmungen, bei denen die stimmende Person stimmberechtigt ist, den Kontrollstempel an. *
 4
 
-Beim Abstempeln achtet das Urnenbüro darauf, dass der Stimmende das Stimmrecht
-nicht mehrfach ausüben kann und dass das Stimmgeheimnis gewahrt bleibt.
+Beim Abstempeln achtet das Urnenbüro darauf, dass die Stimmenden das Stimmrecht
+nicht mehrfach ausüben können und dass das Stimmgeheimnis gewahrt bleibt. *
 5
 
-Der Stimmende legt die abgestempelten Stimm- und Wahlzettel in die Urne.
+Die Stimmenden legen die abgestempelten Stimm- und Wahlzettel in die Urne. *
 
 § 59
 
 Mithilfe des Urnenbüros
-Ist der Stimmende ausserstande, die Stimmabgabe persönlich zu vollziehen, hat an seiner Stelle ein Mitglied des Urnenbüros nach seinen Weisungen zu handeln. Andern Personen ist die Mitwirkung bei der Stimmabgabe untersagt.
+Ist die stimmende Person ausserstande, die Stimmabgabe persönlich zu vollziehen, hat
+an ihrer Stelle ein Mitglied des Urnenbüros nach ihren Weisungen zu handeln. Andern
+Personen ist die Mitwirkung bei der Stimmabgabe untersagt. *
 1
 
 2
@@ -1105,24 +1142,23 @@ Stimmberechtigte, die sich vor Ablauf der Urnenzeit im Urnenlokal einfinden, kö
 noch stimmen. Unter Vorbehalt dieser Ausnahme darf nach Ablauf der Urnenzeit niemand mehr zur Stimmabgabe zugelassen werden.
 1
 
-Nr. 10
-
-19
-
 4.2.5 Briefliche Stimmabgabe
 § 61 *
 1
+2
 
 Zulässigkeit
 Die Stimmberechtigten können ihr Stimmrecht brieflich ausüben.
 
-2
-
 Schreibunfähige Stimmberechtigte können das Ausfüllen der Stimm- und Wahlzettel
-und die Unterzeichnung des Stimmrechtsausweises durch einen Stimmberechtigten ihrer
-Wahl vornehmen lassen. Dieser setzt seine eigene Unterschrift zum Namenszug der
+und die Unterzeichnung des Stimmrechtsausweises durch eine stimmberechtigte Person
+ihrer Wahl vornehmen lassen. Diese setzt ihre eigene Unterschrift zum Namenszug der
 schreibunfähigen Person und bewahrt über den Inhalt der empfangenen Anweisungen
 Stillschweigen. *
+
+20
+
+Nr. 10
 
 § 62 *
 
@@ -1146,7 +1182,7 @@ stattfindende Wahlen und Abstimmungen der Gemeinden liefert das Justiz- und Sich
 
 § 63 *
 
-Vorgehen des Stimmenden
+Vorgehen der Stimmenden *
 Wer brieflich stimmen will, legt die Stimm- und Wahlzettel in das amtliche Stimmund Wahlkuvert und klebt es zu.
 1
 
@@ -1159,9 +1195,9 @@ Das amtliche Stimm- und Wahlkuvert darf keine Kennzeichnungen aufweisen.
 Es ist zusammen mit dem unterzeichneten Stimmrechtsausweis in das Rücksendekuvert zu legen.
 4
 
-Das Rücksendekuvert kann dem Stimmregisterführer überbracht, per Post an die von
-der Gemeinde bestimmte Einreichungsstelle gesandt oder dem Urnenbüro übergeben
-werden. *
+Das Rücksendekuvert kann dem Stimmregisterführer oder der Stimmregisterführerin
+überbracht, per Post an die von der Gemeinde bestimmte Einreichungsstelle gesandt
+oder dem Urnenbüro übergeben werden. *
 5
 
 Das Rücksendekuvert muss vor Ende der letzten Urnenzeit bei der Einreichungsstelle
@@ -1171,10 +1207,6 @@ oder beim Urnenbüro eintreffen. *
 § 65 *
 
 …
-
-20
-
-Nr. 10
 
 § 66 *
 
@@ -1186,28 +1218,36 @@ Nr. 10
 
 § 68 *
 
-Vorgehen der Einreichungsstelle und des Stimmregisterführers
-Die Einreichungsstelle übergibt die eingetroffenen Rücksendekuverts sofort und ungeöffnet dem Stimmregisterführer.
+Vorgehen der Einreichungsstelle und des Stimmregisterführers oder der
+Stimmregisterführerin *
 1
+Die Einreichungsstelle übergibt die eingetroffenen Rücksendekuverts sofort und ungeöffnet dem Stimmregisterführer oder der Stimmregisterführerin. *
+
+Nr. 10
+
+21
 
 2
 
-Unter der Aufsicht des Stimmregisterführers werden die Rücksendekuverts in Anwesenheit von mindestens zwei Urnenbüromitgliedern geöffnet. *
+Unter der Aufsicht des Stimmregisterführers oder der Stimmregisterführerin werden
+die Rücksendekuverts in Anwesenheit von mindestens zwei Urnenbüromitgliedern geöffnet. *
 3
 
-Fehlt die Unterschrift auf dem Stimmrechtsausweis, wird dem Stimmenden in geeigneter Form die Möglichkeit gegeben, den Mangel zu beheben, sofern die Zeit dazu noch
-ausreicht. *
+Fehlt die Unterschrift auf dem Stimmrechtsausweis, wird der stimmenden Person in
+geeigneter Form die Möglichkeit gegeben, den Mangel zu beheben, sofern die Zeit dazu
+noch ausreicht. *
 4
 
-Der Stimmregisterführer übergibt die ungeöffneten amtlichen Stimm- und Wahlkuverts
-zusammen mit den Rücksendekuverts und den Stimmrechtsausweisen für die Ermittlung
-der Ergebnisse dem Urnenbüro. Bis zu diesem Zeitpunkt sind die Unterlagen der brieflichen Stimmabgaben unter Wahrung des Stimmgeheimnisses sicher und getrennt von
-den persönlichen Stimmabgaben aufzubewahren. *
+Der Stimmregisterführer oder die Stimmregisterführerin übergibt die ungeöffneten
+amtlichen Stimm- und Wahlkuverts zusammen mit den Rücksendekuverts und den
+Stimmrechtsausweisen für die Ermittlung der Ergebnisse dem Urnenbüro. Bis zu diesem
+Zeitpunkt sind die Unterlagen der brieflichen Stimmabgaben unter Wahrung des Stimmgeheimnisses sicher und getrennt von den persönlichen Stimmabgaben aufzubewahren. *
 
 § 69 *
 
 Vorgehen des Urnenbüros
-Der Stimmregisterführer bestätigt dem Urnenbüro die Korrektheit der Vorbereitungsarbeiten gemäss § 68. *
+Der Stimmregisterführer oder die Stimmregisterführerin bestätigt dem Urnenbüro die
+Korrektheit der Vorbereitungsarbeiten gemäss § 68. *
 1
 
 2
@@ -1238,16 +1278,15 @@ Voraussetzungen für deren ordnungsgemässe Durchführung erfüllt sind.
 Die Kontrolle der Stimmberechtigung, das Stimmgeheimnis und die Erfassung aller
 Stimmen müssen gewährleistet und Missbräuche ausgeschlossen sein. Der Wille der
 Stimmberechtigten muss eindeutig festgestellt werden können.
-
-Nr. 10
-
-21
-
 3
 
 Der Regierungsrat kann die Ausübung der elektronischen Stimmabgabe örtlich, zeitlich
 und sachlich eingrenzen. Er erlässt die notwendigen Ausführungsbestimmungen für deren Ausübung und kann für die Durchführung von Versuchen von den Bestimmungen
 des Gesetzes abweichen.
+
+22
+
+Nr. 10
 
 4.2.7 Leere und ungültige Stimmen *
 § 70 *
@@ -1267,9 +1306,10 @@ Bei Wahlen ist die Stimme leer, wenn
 a.
 auf der Kandidatenliste alle gedruckten Kandidatennamen ohne handschriftlichen
 Ersatz gestrichen sind,
-b.
-in der Blankoliste keine Kandidatennamen eingetragen sind.
+b. * in der Blankoliste keine Kandidatennamen eingetragen sind,
 c.* …
+d. * bei Mehrheitswahlen auf der Kandidatenliste kein Kandidatenname angekreuzt
+worden ist.
 
 § 72 *
 
@@ -1277,8 +1317,7 @@ Ungültige Stimmen im allgemeinen
 Stimm- und Wahlzettel sind ungültig, wenn sie *
 a. * bei der persönlichen oder der brieflichen Stimmabgabe anders als handschriftlich
 ausgefüllt oder abgeändert sind,
-b.
-den Willen des Stimmenden nicht eindeutig erkennen lassen,
+b. * den Willen der stimmenden Person nicht eindeutig erkennen lassen,
 c.
 ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten,
 d. * bei der persönlichen Stimmabgabe nicht mit dem Kontrollstempel des Urnenbüros
@@ -1287,8 +1326,8 @@ e. * bei Verhältniswahlen und bei Abstimmungen nicht amtlich oder nicht für di
 Wahl oder die Abstimmung bestimmt sind,
 f. * bei der elektronischen Stimmabgabe nicht einwandfrei gelesen werden können.
 2
-Wahlzettel sind überdies ungültig, wenn von den eingetragenen Kandidaten niemand
-wählbar ist.
+Wahlzettel sind überdies ungültig, wenn von den eingetragenen Personen niemand
+wählbar ist. *
 1
 
 § 73 *
@@ -1298,31 +1337,26 @@ Bei der brieflichen Stimmabgabe ist die Stimme überdies ungültig, wenn
 a.
 zusammen mit dem Stimmrechtsausweis mehr als ein amtliches Stimm- und
 Wahlkuvert eingesandt wurde,
-b.
-die briefliche Stimmabgabe ohne Beilage des Stimmrechtsausweises erfolgte oder
-der Stimmrechtsausweis nicht vom Stimmenden unterschrieben ist,
+b. * die briefliche Stimmabgabe ohne Beilage des Stimmrechtsausweises erfolgte oder
+der Stimmrechtsausweis nicht von der stimmenden Person unterschrieben ist,
 c.
 für die gleiche Abstimmung oder Wahl mehrere nicht gleichlautende Stimm- oder
 Wahlzettel im amtlichen Stimm- und Wahlkuvert sind,
+d.
+das amtliche Stimm- und Wahlkuvert mit Angaben versehen ist, die das Stimmgeheimnis aufheben,
+e. * eine Drittperson sich nachweisbar unbefugterweise in die Stimmabgabe eingemischt hat,
 1
 
-22
-
 Nr. 10
-
-d.
-
-das amtliche Stimm- und Wahlkuvert mit Angaben versehen ist, die das Stimmgeheimnis aufheben,
-ein Dritter sich nachweisbar unbefugterweise in die Stimmabgabe eingemischt
-hat,
-die Stimm- und Wahlzettel sich im Rücksendekuvert, jedoch nicht im amtlichen
-Stimm- und Wahlkuvert befinden,
-die Stimm- und Wahlzettel erst nach Schluss der letzten Urnenzeit bei der Einreichungsstelle oder beim Urnenbüro eintreffen.
-
-e.
 f. *
 g. *
 2
+
+23
+
+die Stimm- und Wahlzettel sich im Rücksendekuvert, jedoch nicht im amtlichen
+Stimm- und Wahlkuvert befinden,
+die Stimm- und Wahlzettel erst nach Schluss der letzten Urnenzeit bei der Einreichungsstelle oder beim Urnenbüro eintreffen.
 
 …*
 
@@ -1336,12 +1370,11 @@ Wird eine Stimme sowohl im Urnenlokal als auch brieflich oder elektronisch abgeg
 
 Ungültige Kandidatenstimmen
 Als Kandidatenstimmen des Wahlzettels sind ungültig
-a.
-Namen nicht wählbarer Kandidaten,
+a. * Namen nicht wählbarer Kandidierender,
 b.
 unleserliche oder ungenügende Kandidatenbezeichnungen,
-c.
-bei Mehrheitswahlen Wiederholungen des gleichen Kandidatennamens.
+c. * bei Mehrheitswahlen Wiederholungen des gleichen Kandidatennamens,
+d. * bei Mehrheitswahlen Kandidatennamen, die angekreuzt und gestrichen sind.
 2
 Enthält ein Wahlzettel mehr gültige Kandidatenstimmen, als Sitze zu vergeben sind,
 werden die überzähligen nach der vom Justiz- und Sicherheitsdepartement festzulegenden Reihenfolge gestrichen.
@@ -1369,12 +1402,13 @@ Das Urnenbüro ermittelt das Ergebnis gesondert nach persönlichen, brieflichen 
 elektronischen Stimmabgaben.
 1
 
-Nr. 10
-
 § 77 *
 
-23
 …
+
+24
+
+Nr. 10
 
 § 78
 
@@ -1410,6 +1444,10 @@ Bei Abstimmungen ist die Vorlage angenommen, wenn die Zahl der Ja-Stimmen gröss
 
 Bei Urnenwahlen ist gewählt, wer die erforderliche Stimmenzahl (§§ 88, 91 oder 96)
 erzielt hat.
+4
+
+Bei Stimmengleichheit entscheidet das Los. Der Regierungsrat ordnet das Verfahren an
+und beauftragt das Justiz- und Sicherheitsdepartement mit der Durchführung. Die Auslosung ist öffentlich. *
 
 § 80
 1
@@ -1419,8 +1457,8 @@ Das Urnenbüro stellt das Ergebnis des Urnenkreises fest.
 
 2
 
-Ist die Gemeinde in mehrere Urnenkreise aufgeteilt, haben ein Urnenbüropräsident und
-der Stimmregisterführer aufgrund der Verbale das Gesamtergebnis der Gemeinde festzustellen. *
+Ist die Gemeinde in mehrere Urnenkreise aufgeteilt, haben ein Urnenbüropräsident
+oder eine Urnenbüropräsidentin und der Stimmregisterführer oder die Stimmregisterführerin aufgrund der Verbale das Gesamtergebnis der Gemeinde festzustellen. *
 3
 
 Das Justiz- und Sicherheitsdepartement stellt aufgrund der Verbale und der übrigen
@@ -1438,25 +1476,23 @@ a.
 Gemeinde und Urnenkreis,
 b.
 Gegenstand und Datum der Wahl oder Abstimmung,
-c.
-Besetzung des Urnenbüros während den einzelnen Urnenzeiten und bei der Erwahrung,
-d.
-Ergebnis der Ermittlungen (§ 78),
 1
-
-24
 
 Nr. 10
 
-e.
+25
 
+c.
+
+Besetzung des Urnenbüros während den einzelnen Urnenzeiten und bei der Erwahrung,
+d.
+Ergebnis der Ermittlungen (§ 78),
+e.
 bei Gemeindewahlen oder -abstimmungen das Wahl- oder Abstimmungsergebnis
 (§ 80),
-f.
-allfällige Beschwerden (§ 164) und Bemerkungen des Urnenbüros oder der einzelnen Präsidenten und Mitglieder.
+f. * allfällige Beschwerden (§ 164) und Bemerkungen des Urnenbüros oder der einzelnen Präsidentinnen und Präsidenten sowie Mitglieder.
 2
-Das Verbal ist von allen bei der Erwahrung mitwirkenden Präsidenten und Mitgliedern
-zu unterzeichnen.
+Das Verbal ist von allen bei der Erwahrung mitwirkenden Präsidentinnen und Präsidenten sowie den Mitgliedern zu unterzeichnen. *
 
 § 82
 
@@ -1513,25 +1549,27 @@ die Pakete und vermerkt darauf den Inhalt. *
 Bei allen kantonalen Wahlen und Abstimmungen und bei Gemeindewahlen, die der
 Genehmigung des Regierungsrates oder des Justiz- und Sicherheitsdepartementes bedürfen, schickt das Urnenbüro das Verbal an das Justiz- und Sicherheitsdepartement.
 
-Nr. 10
+26
 
-25
+Nr. 10
 
 3
 
 Bei Kantonsratswahlen sind das Verbal und das Wahlmaterial dem Justiz- und Sicherheitsdepartement zuzustellen. Im Wahlkreis Luzern-Stadt sind sie dem Stadtschreiber
-zuzustellen, der sie an das Justiz- und Sicherheitsdepartement sendet. *
+oder der Stadtschreiberin zuzustellen, die sie an das Justiz- und Sicherheitsdepartement
+senden. *
 4
 
 Im Übrigen hat die Gemeinde die Verbale sowie die eingelegten Stimm- und Wahlzettel bis zur rechtsverbindlichen Feststellung des Wahl- oder Abstimmungsergebnisses,
 mindestens aber während zweier Monate, aufzubewahren, soweit nicht der Regierungsrat oder das Justiz- und Sicherheitsdepartement die Weiterleitung oder die Verlängerung
 der Aufbewahrungsfrist anordnet. *
 
-4.3 Besondere Vorschriften für Auslandschweizer *
+4.3 Besondere Vorschriften für Auslandschweizerinnen
+und Auslandschweizer *
 § 83a *
 
 Stimmberechtigung
-Auslandschweizer sind in eidgenössischen Angelegenheiten nach Massgabe des Bundesrechts stimmberechtigt.
+Auslandschweizerinnen und Auslandschweizer sind in eidgenössischen Angelegenheiten nach Massgabe des Bundesrechts stimmberechtigt. *
 1
 
 2
@@ -1539,19 +1577,31 @@ Auslandschweizer sind in eidgenössischen Angelegenheiten nach Massgabe des Bund
 Sie üben ihr Stimmrecht beim Justiz- und Sicherheitsdepartement aus.
 
 § 83b * Aufgaben des Justiz- und Sicherheitsdepartementes
-Die Aufgaben, die dieses Gesetz und das Bundesgesetz über die Auslandschweizer11
-den Gemeinden übertragen, werden vom Justiz- und Sicherheitsdepartement wahrgenommen, wenn es um das Stimmrecht der Auslandschweizer geht.
 1
 
+Die Aufgaben, die dieses Gesetz und das Bundesgesetz über Schweizer Personen und
+Institutionen im Ausland vom 26. September 201411 den Gemeinden übertragen, werden
+vom Justiz- und Sicherheitsdepartement wahrgenommen, wenn es um das Stimmrecht
+der Auslandschweizerinnen und Auslandschweizer geht. *
 2
 
 Die Gemeinden melden die in eidgenössischen Angelegenheiten stimmberechtigten
-Auslandschweizer dem Justiz- und Sicherheitsdepartement und leiten die bei ihnen eingehenden Meldungen der schweizerischen Vertretung und der Bundeskanzlei unverzüglich dem Justiz- und Sicherheitsdepartement zur Bearbeitung weiter.
+Auslandschweizerinnen und Auslandschweizer dem Justiz- und Sicherheitsdepartement
+und leiten die bei ihnen eingehenden Meldungen der schweizerischen Vertretung und
+der Bundeskanzlei unverzüglich dem Justiz- und Sicherheitsdepartement zur Bearbeitung weiter. *
 3
 
 Das Justiz- und Sicherheitsdepartement führt insbesondere das Stimmregister für die in
-eidgenössischen Angelegenheiten stimmberechtigten Auslandschweizer und verschickt
-das Stimm- und Wahlmaterial spätestens drei Wochen vor dem jeweiligen Abstimmungstag direkt an ihre Adresse.
+eidgenössischen Angelegenheiten stimmberechtigten Auslandschweizerinnen und Auslandschweizer und verschickt das Stimm- und Wahlmaterial spätestens drei Wochen vor
+dem jeweiligen Abstimmungstag direkt an ihre Adresse. *
+
+11
+
+SR 195.1
+
+Nr. 10
+
+27
 
 4.4 Besondere Vorschriften für Abstimmungen
 § 84
@@ -1560,14 +1610,7 @@ Teilung der Abstimmungsvorlage
 Die Behörde, die eine Abstimmungsvorlage beschlossen hat, kann sie für das fakultative Referendum oder die Volksabstimmung aufteilen, sofern die Teilvorlagen für sich allein vollziehbar bleiben.
 1
 
-11
-
-SR 161.5
-
-26
 2
-
-Nr. 10
 
 Über jede Teilvorlage wird gesondert abgestimmt.
 
@@ -1586,8 +1629,7 @@ a.
 Der Stimmzettel enthält die Hauptfragen «1. Wollen Sie die Initiative ... annehmen?» und «2. Wollen Sie den Gegenentwurf annehmen?» sowie die Stichfrage
 «3. Falls sowohl die Initiative als auch der Gegenentwurf angenommen werden:
 Soll die Initiative oder der Gegenentwurf in Kraft treten?».
-b.
-Die Hauptfragen kann der Stimmende mit Ja oder Nein beantworten oder unbeantwortet lassen; er kann auch beiden Vorlagen zustimmen oder beide ablehnen.
+b. * Die Hauptfragen können die Stimmenden mit Ja oder Nein beantworten oder unbeantwortet lassen; sie können auch beiden Vorlagen zustimmen oder beide ablehnen.
 c.
 Das Mehr wird für jede Frage getrennt ermittelt; dabei fallen unbeantwortete Fragen ausser Betracht.
 d.
@@ -1601,6 +1643,10 @@ erzielt.
 Die für den Erlass zuständige Behörde kann den Stimmberechtigten auch in andern
 Fällen zwei Vorlagen, die einander ausschliessen, wahlweise zur Abstimmung unterbreiten. Absatz 1 gilt sinngemäss.
 1
+
+28
+
+Nr. 10
 
 4.5 Besondere Vorschriften für Mehrheitswahlen
 § 87
@@ -1618,15 +1664,10 @@ Werden auf allen bereinigten Wahlvorschlägen (§§ 26–31) höchstens so viele
 Die Einreichungsstelle (§ 29) stellt das Zustandekommen der stillen Wahl in einem
 Protokoll fest und macht das Ergebnis öffentlich bekannt. Werden alle Sitze durch stille
 Wahl besetzt, gibt sie ferner bekannt, dass der erste Wahlgang nicht stattfindet.
-
-Nr. 10
-
-27
-
 4
 
 Bei Gemeindewahlen, die der Genehmigung des Justiz- und Sicherheitsdepartementes
-oder des Regierungsrates bedürfen, übermittelt die Gemeinde dem Justiz- und Sicherheitsdepartement sofort ein Doppel der Wahlvorschläge und des Protokolls. *
+oder des Regierungsrates bedürfen, übermittelt die Gemeinde dem Justiz- und Sicherheitsdepartement sofort ein Doppel des Protokolls. *
 
 § 88
 
@@ -1644,8 +1685,8 @@ Im ersten Wahlgang ist gewählt, wer die absolute Mehrheit der gültigen Stimmen
 
 3
 
-Erzielen mehr Kandidaten, als zu wählen sind, die absolute Mehrheit, entscheidet die
-grössere Stimmenzahl und bei Stimmengleichheit das Los, das von einer vom Justizund Sicherheitsdepartement beauftragten Vertrauensperson gezogen wird. *
+Erzielen mehr Kandidierende, als zu wählen sind, die absolute Mehrheit, entscheidet
+die grössere Stimmenzahl und bei Stimmengleichheit das Los. *
 4
 
 Sind gleichzeitig mehrere Behörden oder Beamte zu wählen, ist das absolute Mehr für
@@ -1655,8 +1696,7 @@ berechnen.
 § 89
 
 Ankündung des zweiten Wahlgangs
-Hat im ersten Wahlgang niemand oder haben nicht so viele Kandidaten, als zu wählen
-sind, das absolute Mehr erreicht, ist das Wahlverfahren nach den §§ 90 und 91 fortzusetzen, was sofort nach Ermittlung der endgültigen Ergebnisse in geeigneter Form öffentlich bekanntgemacht wird.
+Hat im ersten Wahlgang niemand oder haben nicht so viele Kandidierende, als zu wählen sind, das absolute Mehr erreicht, ist das Wahlverfahren nach den §§ 90 und 91 fortzusetzen, was sofort nach Ermittlung der endgültigen Ergebnisse in geeigneter Form öffentlich bekanntgemacht wird. *
 1
 
 § 90
@@ -1666,10 +1706,15 @@ Die im ersten Wahlgang nicht besetzten Sitze können durch stille Nachwahl beset
 werden.
 1
 
+Nr. 10
+
+29
+
 2
 
 Die Wahlvorschläge müssen spätestens am Donnerstag nach dem ersten Wahlgang um
-12 Uhr bei der Einreichungsstelle (§ 29) eintreffen. Für Kandidaten des ersten Wahlgangs genügt eine schriftliche Erklärung des Kandidaten und des Vertreters des Wahlvorschlags. *
+12 Uhr bei der Einreichungsstelle (§ 29) eintreffen. Für Kandidierende des ersten Wahlgangs genügt eine schriftliche Erklärung der kandidierenden Person und der Vertretung
+des Wahlvorschlags. *
 3
 
 Das Ergebnis einer stillen Nachwahl wird sofort öffentlich bekanntgemacht. Sind alle
@@ -1684,10 +1729,6 @@ Zweiter Wahlgang
 Für die Sitze, die nicht durch stille Nachwahl besetzt werden, findet in der Regel am
 5. Sonntag nach dem ersten Wahlgang ein zweiter Wahlgang im Urnenverfahren statt. *
 1
-
-28
-
-Nr. 10
 
 2
 
@@ -1709,8 +1750,9 @@ zehn Tage vor dem Wahltag. *
 § 92
 
 Ämterverteilung
-Sind gleichzeitig Mitglieder einer Kollegialbehörde und unter diesen die Inhaber bestimmter Ämter (Präsident usw.) zu wählen, kann der Wähler einem Kandidaten als
-Amtsinhaber die Stimme geben, ohne ihm als Mitglied zu stimmen, und umgekehrt.
+Sind gleichzeitig Mitglieder einer Kollegialbehörde und unter diesen die Inhaberinnen
+und Inhaber bestimmter Ämter (Präsidium usw.) zu wählen, können die Wählenden einer Person für ein Amt die Stimme geben, ohne für sie als Mitglied zu stimmen, und
+umgekehrt. *
 1
 
 2
@@ -1719,12 +1761,21 @@ Das massgebende Mehr für die Mitgliedschaft und die einzelnen Ämter wird nach 
 Zahl der hiefür abgegebenen gültigen Stimmen gesondert ermittelt.
 3
 
-Als Inhaber eines Amtes kann nur gewählt erklärt werden, wer auch als Mitglied
-gewählt ist.
+In ein Amt kann nur gewählt erklärt werden, wer auch als Mitglied gewählt ist. *
+
+§ 92bis * Rechtsverweis
+1
+
+Soweit dieses Gesetz keine Regelungen enthält und es mit den Besonderheiten der
+Mehrheitswahlen vereinbar ist, sind die Bestimmungen über die Verhältniswahlen sinngemäss anwendbar.
 
 § 93 *
 
 …
+
+30
+
+Nr. 10
 
 4.6 Besondere Vorschriften für Verhältniswahlen
 4.6.1 Allgemeines *
@@ -1750,11 +1801,6 @@ Hochdorf, Sursee, Willisau und Entlebuch gemäss Anhang.
 
 Ändert infolge Gemeindevereinigungen oder -teilungen der Gemeindebestand, passt
 der Kantonsrat den Anhang dieses Gesetzes durch Kantonsratsbeschluss an.
-
-Nr. 10
-
-29
-
 3
 
 Der Kantonsrat verteilt die Sitze vor der Wahl durch Kantonsratsbeschluss nach der
@@ -1780,13 +1826,12 @@ Das Nähere wird in der Wahlanordnung geregelt. *
 Vorschlagsverfahren
 Zuständig für die Entgegennahme, Prüfung und Bereinigung der Wahllisten ist
 a. * bei den Kantonsratswahlen das Justiz- und Sicherheitsdepartement, im Wahlkreis
-Luzern-Stadt der Stadtschreiber,
+Luzern-Stadt der Stadtschreiber oder die Stadtschreiberin,
 b.
 in den Gemeinden bei der Wahl des Gemeindeparlaments die Gemeindebehörde.
 2
-Die bereinigten Wahllisten sind im Kantonsblatt zu veröffentlichen. Hiefür ist bei
-kantonalen Wahlen das Justiz- und Sicherheitsdepartement und bei Gemeindewahlen die
-Gemeinde zuständig. *
+Die bereinigten Wahllisten sind mit den Angaben, die auf dem Wahlzettel aufgeführt
+werden, im Kantonsblatt zu veröffentlichen. Hierfür ist bei kantonalen Wahlen das Justiz- und Sicherheitsdepartement und bei Gemeindewahlen die Gemeinde zuständig. *
 1
 
 3
@@ -1794,17 +1839,29 @@ Gemeinde zuständig. *
 Die Fristen und Termine für die Einreichung, Bereinigung und Veröffentlichung der
 Wahllisten bestimmt das Justiz- und Sicherheitsdepartement in der Wahlanordnung. *
 
+Nr. 10
+
+31
+
+4
+
+Die Listennummern für die eidgenössischen und kantonalen Wahlen werden öffentlich
+durch das Justiz- und Sicherheitsdepartement ausgelost. Die ersten Listennummern werden unter den bisher im Kantonsrat vertretenen Parteien und Gruppierungen zugelost.
+Die nächsten Nummern werden unter den übrigen Parteien und Gruppierungen, die sich
+innert Frist beim Justiz- und Sicherheitsdepartement gemeldet haben, zugelost. Danach
+werden die Listennummern fortlaufend nach Eingang der Wahlvorschläge vergeben. *
+
 § 98 *
 
 Kontrolle
 Bei den Kantonsratswahlen ist das Justiz- und Sicherheitsdepartement, im Wahlkreis
-Luzern-Stadt der Stadtschreiber für die Kontrolle der Ermittlung der Ergebnisse zuständig. *
+Luzern-Stadt der Stadtschreiber oder die Stadtschreiberin für die Kontrolle der Ermittlung der Ergebnisse zuständig. *
 1
 
 2
 
-Das Justiz- und Sicherheitsdepartement und der Stadtschreiber unterstützen die
-Gemeinden bei der Vorbereitung und Durchführung der Wahlen und stellen das Ergebnis des Wahlkreises aufgrund der Verbale der Gemeinden fest. *
+Das Justiz- und Sicherheitsdepartement und der Stadtschreiber oder die Stadtschreiberin unterstützen die Gemeinden bei der Vorbereitung und Durchführung der Wahlen und
+stellen das Ergebnis des Wahlkreises aufgrund der Verbale der Gemeinden fest. *
 3
 
 Sie können für diese Aufgabe Fachpersonen beiziehen.
@@ -1815,10 +1872,6 @@ Sie können für diese Aufgabe Fachpersonen beiziehen.
 Wahlkreisverbund
 Die Wahlkreise Willisau und Entlebuch bilden für die Kantonsratswahlen einen Wahlkreisverbund.
 1
-
-30
-
-Nr. 10
 
 § 98b * Verteilung der Sitze im Wahlkreisverbund
 1
@@ -1840,6 +1893,11 @@ Verteilung der Sitze auf die Wahlkreise
 a. Grundsatz
 1
 Ist ermittelt, wie viele Sitze die Listen oder Listengruppen im Wahlkreisverbund erhalten haben, sind diese auf die Wahlkreise zu verteilen.
+
+32
+
+Nr. 10
+
 2
 
 Zu diesem Zweck wird die Wählerzahl der Listen oder Listengruppen der einzelnen
@@ -1869,12 +1927,7 @@ c.
 Die Teilung des ersten durch den zweiten Quotienten ergibt für jede Liste oder
 Listengruppe eine Verhältniszahl (Doppelquotient). Die Umverteilung erfolgt in
 der Liste oder Listengruppe mit der höchsten Verhältniszahl. Bei gleichen Verhältniszahlen entscheidet das Los.
-
-Nr. 10
 d.
-
-31
-
 Bei der Umverteilung weiterer Sitze wird dieses Verfahren unter Berücksichtigung der bereits umverteilten Sitze wiederholt.
 
 § 98e *
@@ -1889,71 +1942,79 @@ auf die Wahlkreise beziehungsweise nach der allfälligen Umverteilung gemäss §
 § 99
 
 Zusammensetzung
-Das Versammlungsbüro besteht aus dem Präsidenten, dem Protokollführer und mindestens zwei Stimmenzählern.
+Das Versammlungsbüro besteht aus einem Präsidenten oder einer Präsidentin, einem
+Protokollführer oder einer Protokollführerin und mindestens zwei Stimmenzählerinnen
+oder Stimmenzählern. *
 1
+
+Nr. 10
+
+33
 
 § 100 *
 
-Präsident
-Präsident der Gemeindeversammlung ist das von der Gemeindebehörde als zuständig
-erklärte Mitglied.
+Präsident oder Präsidentin *
+Präsident oder Präsidentin der Gemeindeversammlung ist das von der Gemeindebehörde als zuständig erklärte Mitglied. *
 1
 
 2
 
-Der Präsident wird im Verhinderungsfall durch ein anderes, von der Gemeindebehörde
-bezeichnetes Mitglied vertreten.
+Der Präsident oder die Präsidentin wird im Verhinderungsfall durch ein anderes, von
+der Gemeindebehörde bezeichnetes Mitglied vertreten. *
 3
 
-Sind alle Mitglieder der Gemeindebehörde im Ausstand oder sonstwie verhindert,
-wählt die Gemeindeversammlung einen Tagespräsidenten.
+Sind alle Mitglieder der Gemeindebehörde im Ausstand oder sonst wie verhindert,
+wählt die Gemeindeversammlung einen Tagespräsidenten oder eine Tagespräsidentin. *
 
 § 101 *
 
-Protokollführer
+Protokollführer oder Protokollführerin *
 Die Beschlüsse und Rechtsgeschäfte der Gemeindeversammlung sind in einem Protokoll festzuhalten und zu dokumentieren.
 1
 
 § 102
+
+Stimmenzählerinnen oder Stimmenzähler *
+Die Gemeindeversammlung wählt nach der Eröffnung die Stimmenzählerinnen und
+Stimmenzähler. *
 1
+
 2
 
-Stimmenzähler
-Die Gemeindeversammlung wählt nach der Eröffnung die Stimmenzähler.
-
 Sind zur Bestellung des Versammlungsbüros Abstimmungen vorzunehmen, ernennt
-der Präsident hiefür provisorisch zwei Stimmenzähler.
-
-32
-
-Nr. 10
+der Präsident oder die Präsidentin hiefür provisorisch zwei Stimmenzählerinnen oder
+Stimmenzähler. *
 
 5.2 Allgemeine Verfahrensordnung
 § 103
 
 Versammlungsleitung
-Der Präsident leitet die Verhandlungen und sorgt für einen geordneten Versammlungsverlauf.
+Der Präsident oder die Präsidentin leitet die Verhandlungen und sorgt für einen geordneten Versammlungsverlauf. *
 1
 
 2
 
-Stimmberechtigte, die sich ungehörig äussern oder die Verhandlungen sonstwie stören,
-ruft der Präsident zur Ordnung; er kann ihnen ferner das Wort entziehen oder sie nach
-erfolglosem Ordnungsruf aus der Versammlung wegweisen.
+Stimmberechtigte, die sich ungehörig äussern oder die Verhandlungen sonst wie stören, ruft der Präsident oder die Präsidentin zur Ordnung; er oder sie kann ihnen ferner
+das Wort entziehen oder sie nach erfolglosem Ordnungsruf aus der Versammlung wegweisen. *
 3
 
 Lässt sich im Fall einer Störung die Ruhe und Ordnung nicht sofort wiederherstellen,
-hebt der Präsident die Versammlung auf und erstattet dem Regierungsrat sofort Bericht.
+hebt der Präsident oder die Präsidentin die Versammlung auf und erstattet dem Regierungsrat sofort Bericht. *
 4
 
 Radio- und Fernsehaufnahmen sind nur mit Zustimmung des Gemeinderates zulässig.
 Dieser eröffnet den Entscheid zu Beginn der Versammlung, die auf Antrag selber darüber befinden kann. Bis zu diesem Zeitpunkt sind Aufnahmen für Radio und Fernsehen
 nicht gestattet.
 
+34
+
+Nr. 10
+
 § 104
 
 Teilnehmerkontrolle
-Der Präsident erkundigt sich bei Versammlungsbeginn, ob jemand in der Versammlung nicht stimmberechtigt ist oder nichtstimmberechtigte Bürger festgestellt hat; er fordert diese auf, die Plätze der Stimmberechtigten zu verlassen.
+Der Präsident oder die Präsidentin erkundigt sich bei Versammlungsbeginn, ob jemand
+in der Versammlung nicht stimmberechtigt ist oder nichtstimmberechtigte Personen festgestellt hat; er oder sie fordert diese auf, die Plätze der Stimmberechtigten zu verlassen. *
 1
 
 2
@@ -1962,7 +2023,7 @@ In streitigen Fällen entscheidet das Versammlungsbüro auf Grund des Stimmregis
 und trifft die nötigen Anordnungen.
 3
 
-Die Stimmenzähler ermitteln nach der Versammlungseröffnung die Zahl der Teilnehmer und geben sie bekannt.
+Die Stimmenzählenden ermitteln nach der Versammlungseröffnung die Zahl der Teilnehmenden und geben sie bekannt. *
 4
 
 Personen, die nicht stimmberechtigt sind, können der Versammlung auf besondern
@@ -1971,7 +2032,8 @@ Plätzen folgen, soweit es die räumlichen Verhältnisse gestatten; sie dürfen 
 § 105
 
 Ordnungsanträge
-Der Präsident und jeder Teilnehmer können Anträge zum Beratungs- und Abstimmungsverfahren stellen.
+Der Präsident oder die Präsidentin und jede teilnehmende Person können Anträge zum
+Beratungs- und Abstimmungsverfahren stellen. *
 1
 
 2
@@ -1981,23 +2043,19 @@ Ordnungsanträge sind sofort vor allen andern Anträgen zu beraten und zur Absti
 § 106
 
 Diskussionsordnung
-Jeder Teilnehmer kann sich zu den Verhandlungsgegenständen äussern und Anträge
-stellen. Beleidigende, sachfremde und weitschweifige Äusserungen sind untersagt.
+Jede teilnehmende Person kann sich zu den Verhandlungsgegenständen äussern und
+Anträge stellen. Beleidigende, sachfremde und weitschweifige Äusserungen sind untersagt. *
 1
 
 2
 
-Der Präsident erteilt den Teilnehmern grundsätzlich das Wort in der Reihenfolge, in
-der sie sich melden. Zu einem Ordnungsantrag wird das Wort sofort erteilt.
-
-Nr. 10
-
-33
-
+Der Präsident oder die Präsidentin erteilt den Teilnehmenden grundsätzlich das Wort in
+der Reihenfolge, in der sie sich melden. Zu einem Ordnungsantrag wird das Wort sofort
+erteilt. *
 3
 
 Hat die Gemeindeversammlung auf einen Ordnungsantrag hin Schluss der Diskussion
-beschlossen, kommen nur noch die Teilnehmer zum Wort, die sich vor dem Ordnungsantrag gemeldet haben.
+beschlossen, kommen nur noch die Teilnehmenden zum Wort, die sich vor dem Ordnungsantrag gemeldet haben. *
 
 § 107
 
@@ -2008,10 +2066,13 @@ Abstimmung beschlossen wird (§§ 121 Absatz 2, 122 und 125).
 
 § 108
 
-Stimmrecht des Präsidenten
-Der Präsident kann mitstimmen; seine Stimme gibt aber bei Stimmengleichheit nicht
-den Ausschlag.
+Stimmrecht des Präsidenten oder der Präsidentin *
+Der Präsident oder die Präsidentin kann mitstimmen; deren Stimme gibt aber bei Stimmengleichheit nicht den Ausschlag. *
 1
+
+Nr. 10
+
+35
 
 § 109
 
@@ -2027,25 +2088,26 @@ Ordnungsanträge, Sachanträge und Wahlvorschläge erreichen das zur Annahme erf
 1
 
 Feststellen des Mehrs
-Die Stimmenzähler schätzen vorerst die Ergebnisse.
+Die Stimmenzählenden schätzen vorerst die Ergebnisse. *
 
 2
 
-Können die Stimmenzähler das Ergebnis nicht eindeutig abschätzen oder wird ihre
-Schätzung in Zweifel gezogen, haben sie das Mehr und, wenn es die Hälfte der Teilnehmer nicht eindeutig übersteigt, auch das Gegenmehr abzuzählen.
+Können die Stimmenzählenden das Ergebnis nicht eindeutig abschätzen oder wird ihre
+Schätzung in Zweifel gezogen, haben sie das Mehr und, wenn es die Hälfte der Teilnehmenden nicht eindeutig übersteigt, auch das Gegenmehr abzuzählen. *
 3
 
-Je zwei Stimmenzähler zählen gemeinsam, wobei einer den andern kontrolliert.
-
+Je zwei Stimmenzählende zählen gemeinsam, wobei die eine Person die andere
+kontrolliert. *
 4
 
 Einwendungen gegen die Abzählergebnisse sind sofort vorzubringen. Nötigenfalls lässt
-der Präsident Mehr und Gegenmehr nochmals feststellen.
+der Präsident oder die Präsidentin Mehr und Gegenmehr nochmals feststellen. *
 
 § 111
 
 Umfrage
-Nach Erledigung der angekündigten Geschäfte können die Teilnehmer in einer Umfrage zu den Gemeindeangelegenheiten Fragen stellen, Auskünfte verlangen und Anregungen, Wünsche oder Kritik vorbringen.
+Nach Erledigung der angekündigten Geschäfte können die Teilnehmenden in einer
+Umfrage zu den Gemeindeangelegenheiten Fragen stellen, Auskünfte verlangen und Anregungen, Wünsche oder Kritik vorbringen. *
 1
 
 2
@@ -2055,35 +2117,38 @@ Abstimmungen zur Erledigung von Geschäften sind im Rahmen der Umfrage unzuläss
 § 112 *
 
 Veröffentlichung der Abstimmungsergebnisse
-Der Präsident (§ 100) und der Protokollführer (§ 101) veröffentlichen am nächstfolgenden Werktag die Abstimmungsergebnisse (§ 21).
+Der Präsident oder die Präsidentin (§ 100) und der Protokollführer oder die Protollführerin (§ 101) veröffentlichen am nächstfolgenden Werktag die Abstimmungsergebnisse
+(§ 21). *
 1
-
-34
-
-Nr. 10
 
 5.3 Protokoll
 § 113
 
 Inhalt
-Der Protokollführer erstellt für jede Gemeindeversammlung innert 10 Tagen ein Verhandlungsprotokoll mit folgendem Inhalt:
+Der Protokollführer oder die Protokollführerin erstellt für jede Gemeindeversammlung
+innert 10 Tagen ein Verhandlungsprotokoll mit folgendem Inhalt: *
 a.
 Ort und Zeit der Gemeindeversammlung,
 b.
 Liste der angekündigten Geschäfte,
 c.
 Zusammensetzung des Versammlungsbüros,
-d.
-Zahl der Teilnehmer,
+1
+
+36
+
+Nr. 10
+
+d. *
 e.
+
+Zahl der Teilnehmenden,
 für jedes Sachgeschäft
 1.
 eine kurze Umschreibung des Gegenstandes,
 2.
 alle Anträge und ihre Erledigung,
-3.
-Verlauf der Beratung: Redner, Protokollerklärungen (Absatz 2), Inhalt der
-Voten (Absatz 3),
+3. * Verlauf der Beratung: Rednerinnen und Redner, Protokollerklärungen (Absatz 2), Inhalt der Voten (Absatz 3),
 4.
 im Wortlaut die gefassten Beschlüsse, die dem Protokoll auch separat beigeheftet werden können,
 5.
@@ -2098,13 +2163,10 @@ Art des Abstimmungsverfahrens,
 Ergebnisse der einzelnen Wahlgänge,
 4.
 die Gewählten,
-g.
-Unterschrift des Protokollführers.
+g. * Unterschrift des Protokollführers oder der Protokollführerin.
 2
-Durch kurze Protokollerklärungen können die Teilnehmer ihre gegensätzliche Meinungsäusserung zum Verfahren zu Protokoll geben. Die betroffenen Teilnehmer können
-in gleicher Weise eine kurze Gegenerklärung zu Protokoll geben.
-1
-
+Durch kurze Protokollerklärungen können die Teilnehmenden ihre gegensätzliche Meinungsäusserung zum Verfahren zu Protokoll geben. Die betroffenen Teilnehmenden
+können in gleicher Weise eine kurze Gegenerklärung zu Protokoll geben. *
 3
 
 Vom Inhalt der Voten (Absatz 1e) sind in das Protokoll nur aufzunehmen
@@ -2118,7 +2180,7 @@ Zum Zweck der Protokollführung können Tonaufnahmen erstellt werden.
 § 114
 
 Genehmigung
-Das Versammlungsbüro prüft und genehmigt das Protokoll unter Ausstand des Protokollführers.
+Das Versammlungsbüro prüft und genehmigt das Protokoll unter Ausstand des Protokollführers oder der Protokollführerin. *
 1
 
 2
@@ -2130,15 +2192,12 @@ Mitglieder, die das Protokoll beanstanden, haben es innert 10 Tagen seit Vorlage
 Stimmrechtsbeschwerde beim Regierungsrat anzufechten; nach unbenutztem Ablauf der
 Beschwerdefrist gelten ihre Beanstandungen als gegenstandslos.
 
-Nr. 10
-
-35
-
 § 115
-1
 
 Anfechtung, Einsichtnahme
-Der Protokollführer gibt die Auflage des Protokolls durch Anschlag bekannt.
+Der Protokollführer oder die Protokollführerin gibt die Auflage des Protokolls durch
+Anschlag bekannt. *
+1
 
 2
 
@@ -2146,6 +2205,15 @@ Die Protokollführung kann innert 10 Tagen seit diesem Anschlag durch Stimmrecht
 3
 
 Die Protokolle der Gemeindeversammlung können jederzeit bei der Gemeinde eingesehen werden. *
+
+Nr. 10
+
+37
+
+4
+
+Die Gemeinde kann die Protokolle unter Wahrung der Bestimmungen der kantonalen
+Datenschutzgesetzgebung auch im Internet zur Einsicht bereitstellen. *
 
 5.4 Sachgeschäfte
 § 116
@@ -2157,7 +2225,8 @@ Verlangen weitere Auskünfte.
 
 2
 
-Initiativen können zu Beginn der Beratung von den Vertretern der Unterzeichner erläutert und begründet werden.
+Initiativen können zu Beginn der Beratung von der Vertretung der Unterzeichnenden
+erläutert und begründet werden. *
 3
 
 Zur Erläuterung von Fragen, die besondere Fachkenntnisse erfordern, können die
@@ -2174,7 +2243,7 @@ Anträge sind als Ordnungsanträge (§ 105) zu behandeln.
 
 2
 
-Beantragt kein Teilnehmer Nichteintreten, ist Eintreten stillschweigend beschlossen.
+Beantragt kein Teilnehmer oder keine Teilnehmerin Nichteintreten, ist Eintreten stillschweigend beschlossen. *
 
 § 118
 
@@ -2195,17 +2264,18 @@ unter dem Vorbehalt der Schlussabstimmung.
 § 119
 
 Abstimmung über mehrere Anträge
-Liegen zum gleichen Gegenstand mehrere Anträge vor, gibt der Präsident vor dem Abstimmen bekannt, wie er darüber abstimmen lässt.
+Liegen zum gleichen Gegenstand mehrere Anträge vor, gibt der Präsident oder die Präsidentin vor dem Abstimmen bekannt, wie darüber abgestimmt wird. *
 1
-
-36
-
-Nr. 10
 
 2
 
 Werden zum vorgeschlagenen Abstimmungsverfahren anderslautende Anträge gestellt,
-lässt der Präsident sofort darüber abstimmen.
+lässt der Präsident oder die Präsidentin sofort darüber abstimmen. *
+
+38
+
+Nr. 10
+
 3
 
 Liegen zum gleichen Gegenstand mehr als zwei Anträge der gleichen Art vor, wird
@@ -2230,13 +2300,12 @@ nach der Einzelberatung vorgenommen.
 
 2
 
-Ein Fünftel der Teilnehmer kann verlangen, dass die Schlussabstimmung an der
-Gemeindeversammlung nach den folgenden Vorschriften geheim durchgeführt wird:
-a.
-Jeder Teilnehmer erhält vom Versammlungsbüro einen Stimmzettel, der mit einem Amtsstempel gekennzeichnet und handschriftlich auszufüllen ist.
-b.
-Die Stimmenzähler sammeln die ausgefüllten Stimmzettel ein und ermitteln sofort
-während der Versammlung das Ergebnis.
+Ein Fünftel der Teilnehmenden kann verlangen, dass die Schlussabstimmung an der
+Gemeindeversammlung nach den folgenden Vorschriften geheim durchgeführt wird: *
+a. * Alle Teilnehmenden erhalten vom Versammlungsbüro einen Stimmzettel, der mit
+einem Amtsstempel gekennzeichnet und handschriftlich auszufüllen ist.
+b. * Die Stimmenzählerinnen und Stimmenzähler sammeln die ausgefüllten
+Stimmzettel ein und ermitteln sofort während der Versammlung das Ergebnis.
 c.
 Im übrigen gelten die Vorschriften über das Urnenverfahren sinngemäss.
 
@@ -2244,7 +2313,7 @@ Im übrigen gelten die Vorschriften über das Urnenverfahren sinngemäss.
 
 Schlussabstimmung an der Urne
 Solange die Schlussabstimmung an der Versammlung nicht begonnen hat, können zwei
-Fünftel der Teilnehmer die Schlussabstimmung im Urnenverfahren verlangen.
+Fünftel der Teilnehmenden die Schlussabstimmung im Urnenverfahren verlangen. *
 1
 
 2
@@ -2266,7 +2335,7 @@ Die Gemeindeversammlung kann das Verfahren nach den Absätzen 2 und 3 für besti
 
 Nr. 10
 
-37
+39
 
 5.5 Wahlen
 § 123
@@ -2278,61 +2347,58 @@ Gemeindeversammlung Wahlvorschläge einreichen. *
 
 2
 
-Die Gemeinde erstellt aufgrund der Wahlvorschläge eine Kandidatenliste und lässt sie
-an der Gemeindeversammlung austeilen. *
+…*
+
 3
 
-An der Gemeindeversammlung können die Stimmberechtigten weitere Kandidaten vorschlagen.
+An der Gemeindeversammlung können die Stimmberechtigten weitere Personen zur
+Wahl vorschlagen. *
 4
 
-Die Teilnehmer können zu den Wahlvorschlägen Stellung nehmen.
+Die Teilnehmenden können zu den Wahlvorschlägen Stellung nehmen. *
 
 § 124
 
 Offene Wahl
-Die Gemeindeversammlung stimmt über die vorgeschlagenen Kandidaten ab, bis einer
-gewählt ist.
+Die Gemeindeversammlung stimmt über die zur Wahl vorgeschlagenen Personen ab,
+bis eine gewählt ist. *
 1
 
 2
 
-Werden für die gleiche Stelle mehrere Kandidaten vorgeschlagen, wird der Reihe nach
-über die einzelnen Kandidaten abgestimmt.
+Werden für die gleiche Stelle mehrere Kandidierende vorgeschlagen, wird der Reihe
+nach über die einzelnen Kandidierenden abgestimmt. *
 3
 
-Massgebend für die Reihenfolge der Abstimmungen sind der Eingang der Wahlvorschläge und innerhalb der schriftlichen Wahlvorschläge die Reihenfolge ihrer Kandidaten.
+Massgebend für die Reihenfolge der Abstimmungen sind der Eingang der Wahlvorschläge und innerhalb der schriftlichen Wahlvorschläge die Reihenfolge ihrer Kandidierenden. *
 4
 
-Erreicht ein Kandidat das absolute Mehr, ist er gewählt, und die weitern Kandidaten
-gelangen nicht mehr zur Abstimmung.
+Erreicht eine kandidierende Person das absolute Mehr, ist sie gewählt, und die weitern
+Kandidierenden gelangen nicht mehr zur Abstimmung. *
 
 § 125
 
 Geheime Wahl
-Ein Fünftel der Teilnehmer kann verlangen, dass bestimmte Wahlgänge an der
-Gemeindeversammlung nach folgenden Vorschriften geheim durchgeführt werden:
-a.
-Jeder Teilnehmer erhält vom Versammlungsbüro für jeden Wahlgang einen Wahlzettel, der mit einem Amtsstempel gekennzeichnet ist.
-b.
-Über alle Kandidaten, die für den Wahlgang vorgeschlagen sind, wird mit dem
-gleichen Wahlzettel abgestimmt.
+Ein Fünftel der Teilnehmenden kann verlangen, dass bestimmte Wahlgänge an der
+Gemeindeversammlung nach folgenden Vorschriften geheim durchgeführt werden: *
+a. * Alle Teilnehmenden erhalten vom Versammlungsbüro für jeden Wahlgang einen
+Wahlzettel, der mit einem Amtsstempel gekennzeichnet ist.
+b. * Über alle Kandidierenden, die für den Wahlgang vorgeschlagen sind, wird mit
+dem gleichen Wahlzettel abgestimmt.
 c.
 Wer für den Wahlgang nicht vorgeschlagen wurde, ist nicht wählbar.
-d. * Kandidaten, die vor der Gemeindeversammlung bei der Gemeinde vorgeschlagen
-wurden, sind auf dem Wahlzettel aufgeführt.
-e.
-Der Stimmende kann Kandidaten streichen und handschriftlich andere Kandidaten
-eintragen.
-f.
-Der ausgefüllte Wahlzettel darf höchstens so viele Namen enthalten, als Kandidaten zu wählen sind, sonst ist er ungültig.
-g.
-Die Stimmenzähler sammeln die ausgefüllten Wahlzettel ein und ermitteln sofort
-während der Versammlung das Ergebnis.
+d. * Kandidierende, die vor der Gemeindeversammlung bei der Gemeinde vorgeschlagen wurden, sind auf dem Wahlzettel aufgeführt.
+e. * Die stimmende Person kann Kandidierende streichen und handschriftlich andere
+Kandidierende eintragen.
+f. * Enthält ein Wahlzettel mehr gültige Kandidatenstimmen als zu vergeben sind,
+werden die überzähligen nach der vom Justiz- und Sicherheitsdepartement festzulegenden Reihenfolge gestrichen.
+g. * Die Stimmenzählerinnen und Stimmenzähler sammeln die ausgefüllten Wahlzettel
+ein und ermitteln sofort während der Versammlung das Ergebnis.
 h.
 Im übrigen gelten die Vorschriften über das Urnenverfahren sinngemäss.
 1
 
-38
+40
 
 Nr. 10
 
@@ -2344,22 +2410,22 @@ Im ersten Wahlgang entscheidet das absolute Mehr.
 
 2
 
-Wird im ersten Wahlgang kein Kandidat gewählt, wird sofort ein zweiter Wahlgang
-durchgeführt, bei dem ebenfalls das absolute Mehr entscheidet.
+Wird im ersten Wahlgang keine Person gewählt, wird sofort ein zweiter Wahlgang
+durchgeführt, bei dem die grössere Stimmenzahl (relatives Mehr) entscheidet. *
 3
 
-Wird auch im zweiten Wahlgang kein Kandidat gewählt, wird sofort ein dritter Wahlgang durchgeführt, bei dem die grössere Stimmenzahl (relatives Mehr) entscheidet.
+Vor dem zweiten Wahlgang können die Stimmberechtigten neue Vorschläge machen. *
 4
 
-Im offenen Verfahren wird der dritte Wahlgang nur durchgeführt, wenn mehr Kandidaten vorgeschlagen werden, als zu wählen sind. Andernfalls sind die Vorgeschlagenen
-still gewählt. *
+…*
+
 5
 
-Vor jedem Wahlgang können die Stimmberechtigten neue Vorschläge machen. *
+…*
 
 6
 
-Im übrigen gilt § 117 sinngemäss. *
+…*
 
 § 127
 
@@ -2370,11 +2436,12 @@ freien Stellen der Reihe nach das Einzelverfahren (§§ 123–126) durchgeführt
 
 2
 
-Die Wahlvorschläge gelten für alle zu besetzenden Stellen. Kandidaten, die bei der Besetzung einer Stelle nicht gewählt werden, bleiben für die Besetzung der übrigen freien
-Stellen in der Wahl.
+Die Wahlvorschläge gelten für alle zu besetzenden Stellen. Kandidierende, die bei der
+Besetzung einer Stelle nicht gewählt werden, bleiben für die Besetzung der übrigen freien Stellen in der Wahl. *
 3
 
-An Stelle des Einzelwahlverfahrens kann die Gemeindeversammlung über alle Wahlvorschläge gesamthaft abstimmen, wenn insgesamt nicht mehr Kandidaten vorgeschlagen sind, als zu wählen sind, und auf Anfrage des Präsidenten nicht mehr als zwei Fünftel der Teilnehmer Einzelwahlen verlangen.
+Anstelle des Einzelwahlverfahrens kann die Gemeindeversammlung über alle Wahlvorschläge gesamthaft abstimmen, wenn insgesamt nicht mehr Kandidierende vorgeschlagen sind, als zu wählen sind, und auf Anfrage des Präsidenten oder der Präsidentin
+nicht mehr als zwei Fünftel der Teilnehmenden Einzelwahlen verlangen. *
 
 6 Volksbegehren
 6.1 Form und Inhalt
@@ -2382,8 +2449,7 @@ An Stelle des Einzelwahlverfahrens kann die Gemeindeversammlung über alle Wahlv
 
 Text der Unterschriftenlisten: notwendige Angaben
 Alle Unterschriftenlisten (Bogen, Blatt, Karte) eines Volksbegehrens müssen den gleichen Text mit den folgenden Angaben enthalten:
-a.
-bei Volksbegehren des Kantons und der Gemeindeverbände eine Linie für die Angabe der Einwohnergemeinde, in der die Unterzeichner stimmberechtigt sind,
+a. * bei Volksbegehren des Kantons und der Gemeindeverbände eine Linie für die Angabe der Einwohnergemeinde, in der die Unterzeichnenden stimmberechtigt sind,
 b.
 einen Titel,
 c. * das Begehren sowie bei Initiativen das Datum der Veröffentlichung im Kantonsblatt,
@@ -2391,20 +2457,19 @@ c. * das Begehren sowie bei Initiativen das Datum der Veröffentlichung im Kanto
 
 Nr. 10
 
-39
+41
 
 d. *
 
 den Hinweis «Wer das Ergebnis einer Unterschriftensammlung für ein Volksbegehren fälscht (Art. 282 des Strafgesetzbuches12) oder wer bei der Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 des Strafgesetzbuches),
 macht sich strafbar»,
 e. * Kolonnen für Name und Vorname, Geburtsdatum, Wohnadresse und Unterschrift
-der Unterzeichner sowie den Kontrollvermerk des Stimmregisterführers,
-f.
-den Text der Stimmrechtsbescheinigung «Diese Unterschriftenliste enthält ... (in
+der Unterzeichnenden sowie den Kontrollvermerk des Stimmregisterführers oder
+der Stimmregisterführerin,
+f. * den Text der Stimmrechtsbescheinigung «Diese Unterschriftenliste enthält ... (in
 Worten: ...) gültige Unterschriften von Stimmberechtigten der angegebenen
-Gemeinde. Der Stimmregisterführer»,
-g.
-die Namen und Adressen von mindestens drei Mitgliedern des Initiativ- oder Referendumskomitees,
+Gemeinde. Der Stimmregisterführer bzw. die Stimmregisterführerin»,
+g. * die Namen, Wohnorte und Geburtsjahre von mindestens drei Mitgliedern des Initiativ- oder Referendumskomitees,
 h.
 den Hinweis auf das gesetzliche Rückzugsrecht und die Angabe, wem das Rückzugsrecht zusteht (§ 146 Absatz 2).
 2
@@ -2444,12 +2509,11 @@ Verfassungs- und Gesetzesinitiativen können in der Form der Anregung (nicht-for
 
 Gemeindeinitiativen können in Form der Anregung eingereicht werden. Für Gemeindeinitiativen, die den Erlass, die Änderung oder Aufhebung von Reglementen und die
 Änderung oder Aufhebung der Gemeindeordnung verlangen, ist auch die Form des Entwurfs zulässig.
-
 12
 
 SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-40
+42
 
 Nr. 10
 
@@ -2517,7 +2581,7 @@ b. * in den Gemeinden die von der Gemeinde bezeichnete Stelle,
 
 Nr. 10
 
-41
+43
 
 c.
 in den Gemeindeverbänden der Vorstand.
@@ -2556,60 +2620,55 @@ ff. und 51 Absatz 3 des Gemeindegesetzes).
 § 137 *
 
 Unterzeichnung
-Der Unterzeichner muss seinen Namen handschriftlich und leserlich auf die Unterschriftenliste schreiben und sie unterzeichnen. Er muss ferner die zur Feststellung seiner
-Identität nötigen Angaben, wie Vorname, Geburtsdatum und Adresse, machen. *
+Die Unterzeichnenden müssen ihre Namen und ihre Vornamen handschriftlich und leserlich auf die Unterschriftenliste schreiben und sie unterzeichnen. Sie müssen ferner die
+zur Feststellung ihrer Identität nötigen Angaben, wie Geburtsdatum und Adresse, machen. *
 1
 
 2
 
-Schreibunfähige Stimmberechtigte können die Unterzeichnung nach Absatz 1 durch
-einen Stimmberechtigten ihrer Wahl vornehmen lassen. Dieser setzt seine eigene Unterschrift zum Namenszug der schreibunfähigen Person und bewahrt über den Inhalt der
+Schreibunfähige Stimmberechtigte können die Unterzeichnung nach Absatz 1 durch eine stimmberechtigte Person ihrer Wahl vornehmen lassen. Diese setzt ihre eigene Unterschrift zum Namenszug der schreibunfähigen Person und bewahrt über den Inhalt der
 empfangenen Anweisungen Stillschweigen. *
 3
-
-Der Unterzeichner darf das gleiche Volksbegehren nur einmal unterzeichnen.
-
 4
+
+Jede Person darf das gleiche Volksbegehren nur einmal unterzeichnen. *
 
 Eine Unterschriftenliste darf nur von Stimmberechtigten jener Gemeinde unterzeichnet
 werden, die auf der Unterschriftenliste angegeben ist.
+
+44
+
+Nr. 10
 
 § 138
 
 Stimmrechtsbescheinigung
 Das Initiativ- oder Referendumskomitee hat die Unterschriftenlisten so frühzeitig vor
-Ablauf der Sammlungsfrist dem zuständigen Stimmregisterführer zuzustellen, dass die
-Stimmrechtsbescheinigung noch während der Sammlungsfrist erfolgen kann. *
+Ablauf der Sammlungsfrist dem Stimmregisterführer oder der Stimmregisterführerin zuzustellen, dass die Stimmrechtsbescheinigung noch während der Sammlungsfrist erfolgen kann. *
 1
-
-42
-
-Nr. 10
 
 2
 
-Der Stimmregisterführer bescheinigt, dass die Unterzeichner in der auf der Unterschriftenliste angegebenen Gemeinde für den Gegenstand des Volksbegehrens stimmberechtigt sind, und gibt die Listen unverzüglich dem Komitee zurück.
+Der Stimmregisterführer oder die Stimmregisterführerin bescheinigt, dass die Unterzeichnenden in der auf der Unterschriftenliste angegebenen Gemeinde für den Gegenstand des Volksbegehrens stimmberechtigt sind, und gibt die Listen unverzüglich dem
+Komitee zurück. *
 3
 
-Die Bescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben; sie ist zu datieren, vom Stimmregisterführer zu unterzeichnen und mit
-dem Amtsstempel zu versehen.
+Die Bescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben; sie ist zu datieren, vom Stimmregisterführer oder von der Stimmregisterführerin zu unterzeichnen und mit dem Amtsstempel zu versehen. *
 4
 
-Das Stimmrecht der Unterzeichner kann für mehrere Unterschriftenlisten gesamthaft
-bescheinigt werden.
+Das Stimmrecht der Unterzeichnenden kann für mehrere Unterschriftenlisten gesamthaft bescheinigt werden. *
 
 § 139
 
 Verweigerung der Stimmrechtsbescheinigung
 Die Stimmrechtsbescheinigung für eine Unterschrift wird verweigert, wenn
-a.
-die Angaben auf der Unterschriftenliste nicht ausreichen, um den Unterzeichner
-zu identifizieren,
-b.
-der Unterzeichner für das Volksbegehren oder in der angegebenen Gemeinde
-nicht stimmberechtigt ist.
+a. * die Angaben auf der Unterschriftenliste nicht ausreichen, um die unterzeichnende
+Person zu identifizieren,
+b. * die unterzeichnende Person für das Volksbegehren oder in der angegebenen
+Gemeinde nicht stimmberechtigt ist.
 2
-Hat der Stimmberechtigte mehrmals unterschrieben, wird nur eine Unterschrift bescheinigt.
+Hat die stimmberechtigte Person mehrmals unterschrieben, wird nur eine Unterschrift
+bescheinigt. *
 1
 
 3
@@ -2633,12 +2692,14 @@ für den Kanton das Justiz- und Sicherheitsdepartement,
 b. * für die Gemeinde die Gemeindekanzlei oder die von der Gemeinde bezeichnete
 Stelle,
 c. * für den Gemeindeverband die Verbandsleitung.
-3
-Eingereichte Unterschriftenlisten werden nicht zurückgegeben und können nicht eingesehen werden. *
 
 Nr. 10
 
-43
+45
+
+3
+
+Eingereichte Unterschriftenlisten werden nicht zurückgegeben und können nicht eingesehen werden. *
 
 6.3 Erwahrung und Rückzug
 § 141 *
@@ -2683,27 +2744,27 @@ die Unterschriftenliste, ausgenommen bei Volksreferenden, nicht amtlich datiert
 ist,
 d.
 die Stimmberechtigung nicht bescheinigt ist,
-e.
-der Unterzeichner nicht in der Gemeinde stimmberechtigt ist, die auf der Unterschriftenliste angegeben ist.
+e. * die unterzeichnenden Person nicht in der Gemeinde stimmberechtigt ist, die auf
+der Unterschriftenliste angegeben ist.
 2
 Die Gültigkeit einer Unterschrift beurteilt sich nach dem Stand des Stimmregisters am
 Tag, an dem die Unterschriftenliste zur Bescheinigung eingereicht wurde.
-1
-
-§ 144
-
-Behebung von Bescheinigungsmängeln
-Die Erwahrungsbehörde lässt fehlerhafte Stimmrechtsbescheinigungen durch den
-Stimmregisterführer berichtigen, soweit das Zustandekommen des Volksbegehrens davon abhängt.
 1
 
 13
 
 SRL Nr. 30. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-44
+46
 
 Nr. 10
+
+§ 144
+
+Behebung von Bescheinigungsmängeln
+Die Erwahrungsbehörde lässt fehlerhafte Stimmrechtsbescheinigungen durch den
+Stimmregisterführer oder die Stimmregisterführerin berichtigen, soweit das Zustandekommen des Volksbegehrens davon abhängt. *
+1
 
 § 145
 
@@ -2719,8 +2780,7 @@ a.
 das angerufene Gemeinwesen für den Gegenstand nicht zuständig ist,
 b.
 es nach der Zuständigkeitsordnung des Gemeinwesens nicht zulässig ist,
-c.
-es den Willen der Unterzeichner nicht eindeutig erkennen lässt,
+c. * es den Willen der unterzeichnenden Person nicht eindeutig erkennen lässt,
 d.
 die Einheit der Form nicht gewahrt ist (§ 132),
 e.
@@ -2754,6 +2814,10 @@ Die Erwahrungsbehörde erklärt das Volksbegehren auf Grund einer gültigen Rüc
 Die Gemeinden können durch übereinstimmende Begehren eine Abstimmung über ein
 Gesetz oder einen anderen Beschluss des Kantonsrates verlangen, welcher dem fakultativen Referendum unterliegt (§ 25 Absatz 1 in Verbindung mit § 24 der Kantonsverfassung).
 
+Nr. 10
+
+47
+
 § 146b * Begehren der Gemeinde
 1
 
@@ -2764,14 +2828,8 @@ b.
 das Organ der Gemeinde, welches das Referendum ergriffen hat,
 c.
 die Bestimmungen der Gemeinde über die Zuständigkeit zum Ergreifen des Referendums.
-
-Nr. 10
 2
-
-45
-
 Dem Begehren ist das Protokoll des Beschlusses des zuständigen Organs beizulegen.
-
 3
 
 Die Gemeinden bestimmen aus ihrer Mitte eine Vertretung, die ermächtigt ist, die
@@ -2815,16 +2873,16 @@ Das Referendum kann nicht zurückgezogen werden.
 Aufsichtsbehörden
 Aufsichtsbehörden sind der Regierungsrat und das Justiz- und Sicherheitsdepartement.
 
+48
+
+Nr. 10
+
 § 148
 
 Weisungen
 Das Justiz- und Sicherheitsdepartement erlässt die notwendigen Weisungen, soweit der
 Regierungsrat nicht selber Vollziehungsverordnungen und Weisungen erlässt.
 1
-
-46
-
-Nr. 10
 
 § 149
 
@@ -2866,16 +2924,16 @@ nicht selber in der Lage sind, deren ordnungsgemässe Ausübung sicherzustellen.
 Anordnung, Überprüfung und Aufhebung solcher Massnahmen hat er die Gemeinden im
 Voraus anzuhören.
 
+Nr. 10
+
+49
+
 § 150
 
 Nachprüfung von Wahl- und Abstimmungsergebnissen
 Gibt ein Wahl- oder Abstimmungsergebnis zu begründeten Zweifeln Anlass, kann der
 Regierungsrat von Amtes wegen eine Nachprüfung des Wahl- oder Stimmmaterials anordnen.
 1
-
-Nr. 10
-
-47
 
 2
 
@@ -2889,13 +2947,14 @@ Die §§ 160 und 165 gelten sinngemäss.
 
 Ausserordentliche Stellvertretung
 Lassen sich freie Stellen in Behörden wegen Anfechtung oder Nichtgenehmigung von
-Wahlen oder aus andern Gründen nicht rechtzeitig wieder besetzen, kann der Regierungsrat bis zum Amtsantritt der Neugewählten ausserordentliche Stellvertreter ernennen.
+Wahlen oder aus andern Gründen nicht rechtzeitig wieder besetzen, kann der Regierungsrat bis zum Amtsantritt der Neugewählten ausserordentliche Stellvertreterinnen
+und Stellvertreter ernennen. *
 1
 
 2
 
-Sprechen nicht besondere Gründe dagegen, werden die bisherigen Amtsinhaber als
-ausserordentliche Stellvertreter ernannt.
+Sprechen nicht besondere Gründe dagegen, werden die bisherigen Amtsinhaberinnen
+und Amtsinhaber als ausserordentliche Stellvertreterinnen und Stellvertreter ernannt. *
 
 § 152
 
@@ -2905,7 +2964,7 @@ Verletzt jemand seine amtlichen Pflichten nach diesem Gesetz, kann ihm der Regie
 
 2
 
-Die gleiche Befugnis steht der Gemeinde gegen die Präsidenten und Mitglieder der Urnenbüros zu. *
+Die gleiche Befugnis steht der Gemeinde gegen die Präsidentinnen und Präsidenten sowie Mitglieder der Urnenbüros zu. *
 3
 
 Vorbehalten bleiben Strafverfahren. *
@@ -2920,23 +2979,19 @@ die Wahl angeordnet hat.
 
 2
 
-Wer in ein Amt gewählt wird, das er nicht gleichzeitig mit einem andern Amt oder einer andern Tätigkeit ausüben darf, hat innert angesetzter Frist zu erklären, wofür er sich
-entscheidet. Gibt er keine Erklärung ab, wird Verzicht auf die zuletzt erfolgte Wahl
-angenommen.
-Werden Fälle von Unvereinbarkeit nach § 17 der Staatsverfassung14 (Verwandtschaft
-und Schwägerschaft) nicht durch freiwilligen Verzicht der Beteiligten erledigt, verbleibt
-das Amt dem Gewählten, der früher gewählt wurde oder bei gleichzeitiger Wahl die
-grössere Stimmenzahl erzielt hat.
-3
+Wird eine Person in ein Amt gewählt, das nicht gleichzeitig mit einem andern Amt
+oder einer andern Tätigkeit ausgeübt werden darf, hat sie innert angesetzter Frist zu erklären, wofür sie sich entscheidet. Wird keine Erklärung abgegeben, wird Verzicht auf
+die zuletzt erfolgte Wahl angenommen. *
 
-14
-
-G VI 79 und Z I 41 (SRL Nr. 1 alt). § 17 der Staatsverfassung von 1875 gilt übergangsrechtlich weiter
-(§ 84 Absatz 6 Kantonsverfassung vom 17. Juni 2007, SRL Nr. 1).
-
-48
+50
 
 Nr. 10
+
+Werden Fälle von Unvereinbarkeit nach § 17 der Staatsverfassung14 (Verwandtschaft
+und Schwägerschaft) nicht durch freiwilligen Verzicht der Beteiligten erledigt, verbleibt
+das Amt der gewählten Person, die früher gewählt wurde oder bei gleichzeitiger Wahl
+die grössere Stimmenzahl erzielt hat. *
+3
 
 § 154
 
@@ -2979,32 +3034,38 @@ vorzugehen. Vorbehalten bleibt ferner § 150.
 § 156
 
 Ablehnung der Wahl
-Will ein Gewählter die Wahl nicht annehmen, hat er innert 10 Tagen seit dem Abstimmungstag bei der Behörde, welche die Wahl anordnete, ein Entlassungsgesuch einzureichen.
+Will eine gewählte Person die Wahl nicht annehmen, hat sie innert 10 Tagen seit dem
+Abstimmungstag bei der Behörde, welche die Wahl anordnete, ein Entlassungsgesuch
+einzureichen. *
 1
 
 2
 
 Dem Entlassungsgesuch ist zu entsprechen, wenn es sich um eine hauptamtliche Stelle
-handelt oder wenn der Gesuchsteller
+handelt oder wenn die gesuchstellende Person *
 a.
 das 65. Altersjahr zurückgelegt hat,
 b.
 das gleiche Amt schon während einer vollen Amtsdauer ausgeübt hat oder
-c.
-glaubhaft macht, dass ihm die Ausübung des Amtes gesundheitlich oder
-wirtschaftlich zum Nachteil gereichen würde.
-3
-Hat sich der Gesuchsteller auf einem Wahlvorschlag mit der Wahl einverstanden erklärt, kann er sich nur auf Gründe berufen, die seit der Annahmeerklärung eingetreten
-sind.
+14
 
 15
 
+G VI 79 und Z I 41 (SRL Nr. 1 alt). § 17 der Staatsverfassung von 1875 gilt übergangsrechtlich weiter
+(§ 84 Absatz 6 Kantonsverfassung vom 17. Juni 2007, SRL Nr. 1).
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in
 den §§ 154 und 167 die Bezeichnung «Grossratsgesetz» durch «Kantonsratsgesetz» ersetzt.
 
 Nr. 10
 
-49
+51
+
+c. *
+
+glaubhaft macht, dass ihr die Ausübung des Amtes gesundheitlich oder wirtschaftlich zum Nachteil gereichen würde.
+3
+Hat sich die gesuchstellende Person auf einem Wahlvorschlag mit der Wahl einverstanden erklärt, kann sie sich nur auf Gründe berufen, die seit der Annahmeerklärung
+eingetreten sind. *
 
 § 157
 
@@ -3016,8 +3077,8 @@ einzureichen.
 
 2
 
-Der Gesuchsteller hat nur Anspruch auf Entlassung, wenn ein Entlassungsgrund nach
-§ 156 Absatz 2a oder c gegeben ist oder wenn die Entlassung im Interesse des Gemeinwesens liegt. *
+Die gesuchstellende Person hat nur Anspruch auf Entlassung, wenn ein Entlassungsgrund nach § 156 Absatz 2a oder c gegeben ist oder wenn die Entlassung im Interesse
+des Gemeinwesens liegt. *
 3
 
 Über Entlassungsgesuche von Mitgliedern des Kantonsrates entscheidet der Kantonsrat. *
@@ -3040,12 +3101,16 @@ Die Stimmrechtsbeschwerde ist zulässig gegen Stimmrechtsentscheide der Gemeinde
 Die Beschwerdefrist beträgt 10 Tage. Vorbehalten bleibt Artikel 77 Absatz 2 des Bundesgesetzes über die politischen Rechte. *
 3
 
-Berechtigt zur Stimmrechtsbeschwerde sind der Betroffene, der Gesuchsteller, die in
-der Gemeinde Stimmberechtigten und die in der Gemeinde organisierten politischen
-Parteien.
+Berechtigt zur Stimmrechtsbeschwerde sind die Betroffenen, die Gesuchstellerinnen
+und Gesuchsteller und die Stimmberechtigten der Gemeinde sowie die in der Gemeinde
+organisierten politischen Parteien. *
 4
 
 Stimmrechtsbeschwerden, die der Regierungsrat bis zum Abstimmungstag nicht entschieden hat, sind wie Beschwerden nach § 160 weiter zu behandeln.
+
+52
+
+Nr. 10
 
 § 160
 
@@ -3056,16 +3121,11 @@ Verfahrensmängel und andere Unregelmässigkeiten bei der Vorbereitung und
 Durchführung,
 b.
 Fehler im Stimmregister, sofern die Änderung vor dessen Abschluss verlangt worden ist.
-1
-
-50
-
-Nr. 10
-
 2
-
 Tritt der Beschwerdegrund vor dem Abstimmungstag ein, ist die Stimmrechtsbeschwerde innert 3 Tagen seit der Entdeckung einzureichen. Ist diese Frist am Abstimmungstag noch nicht abgelaufen, wird sie bis zum 10. Tag nach dem Abstimmungstag
 verlängert.
+1
+
 3
 
 In allen übrigen Fällen beträgt die Beschwerdefrist 10 Tage seit dem Abstimmungstag.
@@ -3093,60 +3153,46 @@ Die Vorschriften über die Stimmrechtsbeschwerde bei Wahlen und Abstimmungen
 
 § 162 *
 
-Stimmrechtsbeschwerde bei Volksbegehren und Referenden der Gemeinden
-Bei Volksbegehren ist die Stimmrechtsbeschwerde zulässig
-a.
-gegen Beschlüsse von Behörden der Gemeinden oder Gemeindeverbände, die ein
-Geschäft der Volksabstimmung oder dem fakultativen Referendum nicht unterstellen,
-b.
-gegen die Ungültigerklärung oder Änderung einer Unterschriftenliste bei ihrer
-Vorprüfung (§ 135),
-c.
-gegen die Verweigerung einer Stimmrechtsbescheinigung durch den Gemeinderat
-(§ 139),
-d.
-gegen Entscheide und Beschlüsse der Behörden von Gemeinden und Gemeindeverbänden, die das Nichtzustandekommen (§ 141), die Ungültigkeit (§ 141; §§ 39
-und 43 des Gemeindegesetzes) oder den Rückzug eines Volksbegehrens (§ 146)
-feststellen,
-e.
-wegen andern Unregelmässigkeiten bei der Behandlung von Volksbegehren.
-2
-Bei Referenden der Gemeinden ist die Stimmrechtsbeschwerde zulässig
-a.
-gegen den Entscheid des Regierungsrates, der das Nichtzustandekommen des Referendums feststellt (§ 146d),
-b.
-wegen anderen Unregelmässigkeiten bei der Behandlung des Referendums.
-3
-Die Beschwerdefrist beträgt in den Fällen der Absätze 1a und b 10 Tage und im übrigen 20 Tage.
+Stimmrechtsbeschwerde und Einsprache bei Volksbegehren und Referenden
+der Gemeinden *
 1
+Mit Stimmrechtsbeschwerde können gerügt werden: *
+a. * Unregelmässigkeiten bei der Behandlung von Volksbegehren und Referenden der
+Gemeinden durch die Organe der Gemeinden oder Gemeindeverbände sowie
+durch das Justiz- und Sicherheitsdepartement,
+b. * die Nichtunterstellung eines Beschlusses unter das fakultative oder obligatorische
+Referendum durch die Organe der Gemeinden oder Gemeindeverbände.
+c. * …
+d. * …
+e. * …
+2
+Gegen Unregelmässigkeiten bei der Behandlung von Volksbegehren und Referenden
+der Gemeinden durch den Regierungsrat kann bei diesem Einsprache erhoben werden. *
+a. * …
+b. * …
+3
+Die Beschwerdefrist für die Stimmrechtsbeschwerde oder Einsprache beträgt 20 Tage.
+§ 163 gilt für Einsprachen sinngemäss. *
+
+Nr. 10
+
+53
 
 4
 
-Zur Stimmrechtsbeschwerde sind berechtigt
-a.
-wegen Ausschluss der Volksabstimmung oder des fakultativen Referendums jeder
-Stimmberechtigte der Gemeinde oder des Gemeindeverbandes,
-
-Nr. 10
-b.
-c.
-d.
-e.
-
-51
-
-wegen Ungültigerklärung oder Änderung einer Unterschriftenliste bei der Vorprüfung das Initiativ- oder Referendumskomitee,
-wegen Verweigerung der Stimmrechtsbescheinigung der Betroffene und das Initiativ- oder Referendumskomitee,
-wegen Feststellung des Nichtzustandekommens, der Ungültigkeit oder des Rückzugs eines Volksbegehrens das Initiativ- oder Referendumskomitee und jeder Unterzeichner,
-wegen Unregelmässigkeiten bei der Behandlung des Referendums der Gemeinden
-die betroffenen Gemeinden.
+Zur Stimmrechtsbeschwerde und Einsprache sind die Stimmberechtigten sowie das Initiativ- oder Referendumskomitee berechtigt. Wegen Unregelmässigkeiten bei der Behandlung des Referendums der Gemeinden sind zudem die betroffenen Gemeinden einspracheberechtigt. *
+a. * …
+b. * …
+c. * …
+d. * …
+e. * …
 
 § 163
 
 Beginn der Beschwerdefrist
 Die Beschwerdefrist für Stimmrechtsbeschwerden beginnt wie folgt zu laufen:
-a.
-für Empfänger von Entscheiden oder Anordnungen mit der Zustellung,
+a. * für Empfängerinnen und Empfänger von Entscheiden oder Anordnungen mit der
+Zustellung,
 b.
 bei öffentlich bekanntgemachten Entscheiden oder Anordnungen in jedem Fall
 mit der öffentlichen Bekanntmachung.
@@ -3162,8 +3208,8 @@ Die Stimmrechtsbeschwerden sind schriftlich beim Regierungsrat einzureichen.
 
 2
 
-Die Urnenbüros, ihre Präsidenten und Mitglieder können Stimmrechtsbeschwerden
-wegen Unregelmässigkeiten während ihrer Amtsausübung auf dem Verbal anbringen.
+Die Urnenbüros, ihre Präsidentinnen und Präsidenten sowie Mitglieder können Stimmrechtsbeschwerden wegen Unregelmässigkeiten während ihrer Amtsausübung auf dem
+Verbal anbringen. *
 3
 
 Die Stimmrechtsbeschwerden müssen einen Antrag und zur Begründung eine kurze
@@ -3189,7 +3235,7 @@ eine Berichtigung durch den Beschwerdeentscheid nicht möglich ist.
 3
 Bei Aufhebung einer Wahl oder Abstimmung trifft der Regierungsrat die nötigen Anordnungen.
 
-52
+54
 
 Nr. 10
 
@@ -3201,10 +3247,10 @@ Soweit dieses Gesetz die Stimmrechtsbeschwerden nicht ordnet, gilt das Verwaltun
 
 2
 
-Die Stimmrechtsbeschwerde, die Einsprache gemäss § 161 und die Verwaltungsgerichtsbeschwerde haben keine aufschiebende Wirkung. *
+Die Stimmrechtsbeschwerde, die Einsprache gemäss den §§ 161 und 162 und die Verwaltungsgerichtsbeschwerde haben keine aufschiebende Wirkung. *
 3
 
-Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen gegen Massnahmen des Regierungsrates, welche mit Einsprache gemäss § 161 anfechtbar sind. *
+Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen gegen Massnahmen des Regierungsrates, welche mit Einsprache gemäss den §§ 161 und 162 anfechtbar sind. *
 
 § 167
 
@@ -3228,7 +3274,8 @@ Für Amtshandlungen aufgrund dieses Gesetzes dürfen keine Kosten erhoben werden
 
 2
 
-Bei mutwilliger oder trölerischer Beschwerdeführung können die Kosten dem Beschwerdeführer überbunden werden.
+Die Kostenregelung in Einsprache- und Beschwerdeverfahren richtet sich nach dem
+Verwaltungsrechtspflegegesetz. *
 
 10 Schlussbestimmungen
 § 168
@@ -3250,7 +3297,7 @@ G XVII 729
 
 Nr. 10
 
-53
+55
 
 b.
 
@@ -3275,6 +3322,11 @@ Gemeindegesetz vom 9. Oktober 196224.
 …
 
 § 169a * …
+§ 169b * Übergangsbestimmung zur Änderung vom 22. Juni 2026
+1
+
+Für Wahlen, deren Wahltag vor Ende 2026 liegt, sind die bisherigen Regelungen anwendbar.
+
 § 170
 
 Inkrafttreten
@@ -3304,7 +3356,7 @@ Vom Bundesrat mit Ausnahme des § 140 Absatz 3 Satz 2 genehmigt am 23. März 198
 wurde mit Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189), aufgehoben.
 Die Referendumsfrist lief am 28. Dezember 1988 unbenützt ab (K 1988 1831).
 
-54
+56
 
 Nr. 10
 
@@ -3329,56 +3381,56 @@ Titel 1
 § 2 Abs. 1, e.
 § 2 Abs. 1, f.
 § 2 Abs. 1, k.
+§ 2 Abs. 2
 §3
 § 3a
 § 4 Abs. 1
 § 4 Abs. 2
+§ 4 Abs. 3
 § 4 Abs. 4
 § 5 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 2
 § 5 Abs. 3, a.
+§ 5 Abs. 3, a.
+§ 5 Abs. 3, b.
 § 5 Abs. 3, c.
 §6
+§ 6 Abs. 1
+§ 7 Abs. 1
 § 7 Abs. 3, b.
+§ 7 Abs. 3, b.
+§ 7 Abs. 3, c.
+§ 7 Abs. 3, d.
+§ 8 Abs. 1
 §9
+§9
+§ 9 Abs. 1
+§ 10 Abs. 1
 § 11 Abs. 1
+§ 11 Abs. 2
 § 11 Abs. 3
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 3
+§ 13 Abs. 1
+§ 13 Abs. 1, c.
+§ 13 Abs. 1, d.
 § 13 Abs. 1, d.
 § 14
 § 15
+§ 15 Abs. 2
+§ 16 Abs. 1, a.
 § 16 Abs. 1, a., 2.
 § 18 Abs. 2bis
 § 18 Abs. 3
 § 18 Abs. 3
 § 19 Abs. 1
 § 20 Abs. 2
+§ 20 Abs. 4
 § 21 Abs. 1
 § 21 Abs. 2
 § 21 Abs. 2
-§ 21 Abs. 3
-§ 21 Abs. 4
-§ 22
-§ 23
-§ 23 Abs. 1, b .
-§ 23 Abs. 1, e.
-§ 23 Abs. 1, e.
-§ 23 Abs. 2, b.
-§ 23 Abs. 4
-§ 24 Abs. 1, e.
-§ 24 Abs. 1, g.
-§ 24 Abs. 2
-§ 25 Abs. 1
-§ 25 Abs. 2, a.
-§ 25 Abs. 2, b.
-§ 27 Abs. 2
-§ 27 Abs. 4
-§ 27 Abs. 5
-§ 29
-§ 29 Abs. 1
-§ 29 Abs. 4
-§ 31 Abs. 5
-§ 33 Abs. 1
-§ 33 Abs. 3
-§ 33 Abs. 6
 
 28.04.2008
 19.03.2007
@@ -3388,56 +3440,56 @@ Titel 1
 04.05.2004
 04.05.2004
 28.04.2008
+22.06.2026
 10.05.2010
 19.03.2007
 11.03.1991
 11.03.1991
+22.06.2026
 13.12.2011
 27.05.2002
+22.06.2026
+22.06.2026
 11.09.2006
+22.06.2026
+22.06.2026
 13.12.2011
 27.05.2002
+22.06.2026
+22.06.2026
 13.12.2011
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
 19.03.2007
+22.06.2026
+22.06.2026
+22.06.2026
 21.03.1994
+22.06.2026
 21.03.1994
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+27.05.2002
+22.06.2026
 27.05.2002
 27.05.2002
-27.05.2002
+22.06.2026
+22.06.2026
 12.12.2016
 28.11.2022
 01.02.1999
 10.05.2010
 10.05.2010
 27.05.2002
+22.06.2026
 28.04.2008
 27.05.2002
 10.05.2010
-19.03.2007
-19.03.2007
-19.03.2007
-21.03.1994
-27.05.2002
-01.02.1999
-10.05.2010
-27.05.2002
-27.05.2002
-27.05.2002
-21.03.1994
-19.03.2007
-19.03.2007
-21.03.1994
-21.03.1994
-21.03.1994
-21.03.1994
-21.03.1994
-21.03.1994
-19.03.2007
-19.03.2007
-21.03.1994
-21.03.1994
-21.03.1994
-21.03.1994
 
 01.08.2008
 01.01.2008
@@ -3447,56 +3499,56 @@ Titel 1
 01.01.2005
 01.01.2005
 01.08.2008
+01.09.2026
 01.01.2011
 01.01.2008
 01.08.1991
 01.08.1991
+01.09.2026
 01.01.2013
 01.10.2002
+01.09.2026
+01.09.2026
 01.01.2007
+01.09.2026
+01.09.2026
 01.01.2013
 01.10.2002
+01.09.2026
+01.09.2026
 01.01.2013
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.01.2008
+01.09.2026
+01.09.2026
+01.09.2026
 01.10.1994
+01.09.2026
 01.10.1994
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.10.2002
+01.09.2026
 01.10.2002
 01.10.2002
-01.10.2002
+01.09.2026
+01.09.2026
 01.07.2017
 01.03.2023
 01.05.1999
 01.01.2011
 01.08.2010
 01.10.2002
+01.09.2026
 01.08.2008
 01.10.2002
 01.01.2011
-01.01.2008
-01.01.2008
-01.01.2008
-01.10.1994
-01.10.2002
-01.05.1999
-01.01.2011
-01.10.2002
-01.10.2002
-01.10.2002
-01.10.1994
-01.01.2008
-01.01.2008
-01.10.1994
-01.10.1994
-01.10.1994
-01.10.1994
-01.10.1994
-01.10.1994
-01.01.2008
-01.01.2008
-01.10.1994
-01.10.1994
-01.10.1994
-01.10.1994
 
 geändert
 geändert
@@ -3507,6 +3559,7 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
 eingefügt
 geändert
 aufgehoben
@@ -3518,7 +3571,30 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3528,34 +3604,10 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
 eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 
 Fundstelle G
 K 1988 1430 | 1765 | G
@@ -3568,34 +3620,334 @@ G 2008 247
 G 2004 381
 G 2004 381
 G 2008 294
+2026-051
 G 2010 129
 G 2007 108
 G 1991 122
 G 1991 122
+2026-051
 G 2012 45
 G 2002 193
+2026-051
+2026-051
 G 2006 316
+2026-051
+2026-051
 G 2012 45
 G 2002 193
+2026-051
+2026-051
 G 2012 45
+2026-051
+2026-051
+2026-051
+2026-051
 G 2007 108
+2026-051
+2026-051
+2026-051
 G 1994 189
+2026-051
 G 1994 189
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+G 2002 193
+2026-051
 G 2002 193
 G 2002 193
-G 2002 193
+2026-051
+2026-051
 G 2017-017
 G 2023-019
 G 1999 73
 G 2010 129
 G 2010 193
 G 2002 193
+2026-050
 G 2008 247
 G 2002 193
 G 2010 129
+
+Nr. 10
+Element
+§ 21 Abs. 3
+§ 21 Abs. 4
+§ 22
+§ 22 Abs. 2
+§ 22 Abs. 3
+§ 22 Abs. 4
+§ 23
+§ 23 Abs. 1, b .
+§ 23 Abs. 1, e.
+§ 23 Abs. 1, e.
+§ 23 Abs. 2, b.
+§ 23 Abs. 4
+§ 24 Abs. 1, e.
+§ 24 Abs. 1, g.
+§ 24 Abs. 2
+§ 24 Abs. 3
+§ 25 Abs. 1
+§ 25 Abs. 2, a.
+§ 25 Abs. 2, b.
+§ 26 Abs. 3
+§ 27 Abs. 2
+§ 27 Abs. 4
+§ 27 Abs. 4
+§ 27 Abs. 5
+§ 27 Abs. 5
+§ 28
+§ 28 Abs. 2
+§ 28 Abs. 3
+§ 29
+§ 29 Abs. 1
+§ 29 Abs. 4
+§ 29 Abs. 4
+§ 30 Abs. 1
+§ 31 Abs. 4
+§ 31 Abs. 5
+§ 31 Abs. 5
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 33 Abs. 3
+§ 33 Abs. 3
+§ 33 Abs. 3, a.
+§ 33 Abs. 3, b.
+§ 33 Abs. 3, c.
+§ 33 Abs. 5
+§ 33 Abs. 5, a.
+§ 33 Abs. 5, b.
+§ 33 Abs. 6
+§ 34
+§ 36
+§ 37
+§ 37 Abs. 1
+§ 37 Abs. 2
+§ 37 Abs. 2, a.
+§ 37 Abs. 2, b.
+§ 37 Abs. 2, c.
+§ 37 Abs. 2, c.
+§ 37 Abs. 3
+§ 37 Abs. 3, a.
+§ 37 Abs. 3, b.
+§ 37 Abs. 3, c.
+§ 37 Abs. 4
+§ 37a
+§ 38
+§ 38 Abs. 1
+§ 38 Abs. 2
+
+57
+Beschlussdatum
+19.03.2007
+19.03.2007
+19.03.2007
+22.06.2026
+22.06.2026
+22.06.2026
+21.03.1994
+27.05.2002
+01.02.1999
+10.05.2010
+27.05.2002
+27.05.2002
+27.05.2002
+21.03.1994
+19.03.2007
+22.06.2026
+19.03.2007
+21.03.1994
+21.03.1994
+22.06.2026
+21.03.1994
+21.03.1994
+22.06.2026
+21.03.1994
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+21.03.1994
+19.03.2007
+19.03.2007
+22.06.2026
+22.06.2026
+22.06.2026
+21.03.1994
+22.06.2026
+21.03.1994
+22.06.2026
+21.03.1994
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+21.03.1994
+21.03.1994
+19.03.2007
+21.03.1994
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+28.04.2008
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+19.03.2007
+20.11.2000
+21.03.1994
+22.06.2026
+22.06.2026
+
+Inkrafttreten
+01.01.2008
+01.01.2008
+01.01.2008
+01.09.2026
+01.09.2026
+01.09.2026
+01.10.1994
+01.10.2002
+01.05.1999
+01.01.2011
+01.10.2002
+01.10.2002
+01.10.2002
+01.10.1994
+01.01.2008
+01.09.2026
+01.01.2008
+01.10.1994
+01.10.1994
+01.09.2026
+01.10.1994
+01.10.1994
+01.09.2026
+01.10.1994
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.10.1994
+01.01.2008
+01.01.2008
+01.09.2026
+01.09.2026
+01.09.2026
+01.10.1994
+01.09.2026
+01.10.1994
+01.09.2026
+01.10.1994
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.10.1994
+01.10.1994
+01.01.2008
+01.10.1994
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.08.2008
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.01.2008
+01.04.2001
+01.10.1994
+01.09.2026
+01.09.2026
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+Fundstelle G
 G 2007 108
 G 2007 108
 G 2007 108
+2026-050
+2026-050
+2026-050
 G 1994 189
 G 2002 193
 G 1999 73
@@ -3605,31 +3957,69 @@ G 2002 193
 G 2002 193
 G 1994 189
 G 2007 108
+2026-051
 G 2007 108
 G 1994 189
 G 1994 189
+2026-050
 G 1994 189
 G 1994 189
+2026-050
 G 1994 189
+2026-050
+2026-051
+2026-051
+2026-051
 G 1994 189
 G 2007 108
 G 2007 108
+2026-051
+2026-051
+2026-051
+G 1994 189
+2026-050
+G 1994 189
+2026-051
+G 1994 189
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
 G 1994 189
 G 1994 189
+G 2007 108
 G 1994 189
+2026-050
+2026-050
+2026-050
+2026-050
+G 2008 247
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+G 2007 108
+G 2001 67
 G 1994 189
+2026-050
+2026-050
 
-Nr. 10
+58
 Element
-§ 34
-§ 36
-§ 37
-§ 37 Abs. 2, c.
-§ 37 Abs. 4
-§ 37a
-§ 38
 § 38 Abs. 2, a.
+§ 38 Abs. 2, a.
+§ 38 Abs. 2, b.
+§ 38 Abs. 2, c.
+§ 38 Abs. 3
+§ 38 Abs. 3, a.
+§ 38 Abs. 3, b.
+§ 38 Abs. 3, c.
 § 39 Abs. 2
+§ 41
 § 41 Abs. 1
 § 41 Abs. 2
 § 41 Abs. 3
@@ -3639,11 +4029,16 @@ Element
 § 43
 § 43 Abs. 2
 § 43 Abs. 2
+§ 43 Abs. 2
 § 43 Abs. 3
 § 43 Abs. 3
 § 43 Abs. 5
 § 44
 § 44 Abs. 1
+§ 44 Abs. 1
+§ 44 Abs. 2
+§ 44 Abs. 4
+§ 44 Abs. 6
 § 44 Abs. 6
 § 45
 § 46
@@ -3654,50 +4049,45 @@ Element
 § 49
 § 50
 § 51 Abs. 2
+§ 52
+§ 52 Abs. 1
+§ 52 Abs. 3
 § 52 Abs. 4
+§ 52a
 § 53
+§ 53 Abs. 2
+§ 55 Abs. 4
 § 55 Abs. 4
 § 56
 § 56 Abs. 1
+§ 56 Abs. 1
+§ 56 Abs. 2
 § 57
 § 57
+§ 57 Abs. 1, b.
 § 58
 § 58 Abs. 1
+§ 58 Abs. 1
+§ 58 Abs. 2
+§ 58 Abs. 3
+§ 58 Abs. 4
+§ 58 Abs. 5
+§ 59 Abs. 1
 § 61
 § 61 Abs. 2
-§ 62
-§ 62
-§ 62 Abs. 1
-§ 63
-§ 63 Abs. 4
-§ 63 Abs. 5
-§ 64
-§ 65
-§ 66
-§ 67
-§ 68
-§ 68 Abs. 2
-§ 68 Abs. 3
-§ 68 Abs. 4
-§ 69
-§ 69 Abs. 1
-§ 69 Abs. 3
-§ 69 Abs. 4
-§ 69 Abs. 5
-Titel 4.2.6
-§ 69a
 
-55
+Nr. 10
 Beschlussdatum
-21.03.1994
-19.03.2007
-21.03.1994
-28.04.2008
-19.03.2007
-20.11.2000
-21.03.1994
 20.06.2016
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
 19.03.2007
+22.06.2026
 27.05.2002
 21.03.1994
 21.03.1994
@@ -3707,12 +4097,17 @@ Beschlussdatum
 27.05.2002
 27.05.2002
 19.03.2007
+22.06.2026
 27.05.2002
 19.03.2007
 27.05.2002
 27.05.2002
 19.03.2007
+22.06.2026
+22.06.2026
+22.06.2026
 28.11.2022
+22.06.2026
 27.05.2002
 27.05.2002
 27.05.2002
@@ -3722,49 +4117,44 @@ Beschlussdatum
 27.05.2002
 27.05.2002
 10.05.2010
+22.06.2026
+22.06.2026
+22.06.2026
 10.05.2010
+22.06.2026
 27.05.2002
+22.06.2026
 21.03.1994
+22.06.2026
 21.03.1994
 19.03.2007
+22.06.2026
+22.06.2026
 21.03.1994
 27.05.2002
+22.06.2026
 21.03.1994
 27.05.2002
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
 21.03.1994
 27.05.2002
-21.03.1994
-01.02.1999
-19.03.2007
-21.03.1994
-27.05.2002
-27.05.2002
-21.03.1994
-21.03.1994
-21.03.1994
-21.03.1994
-21.03.1994
-27.05.2002
-27.05.2002
-27.05.2002
-21.03.1994
-27.05.2002
-27.05.2002
-27.05.2002
-27.05.2002
-10.05.2010
-10.05.2010
 
 Inkrafttreten
-01.10.1994
-01.01.2008
-01.10.1994
-01.08.2008
-01.01.2008
-01.04.2001
-01.10.1994
 01.01.2018
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.01.2008
+01.09.2026
 01.10.2002
 01.10.1994
 01.10.1994
@@ -3774,12 +4164,17 @@ Inkrafttreten
 01.10.2002
 01.10.2002
 01.01.2008
+01.09.2026
 01.10.2002
 01.01.2008
 01.10.2002
 01.10.2002
 01.01.2008
+01.09.2026
+01.09.2026
+01.09.2026
 01.03.2023
+01.09.2026
 01.10.2002
 01.10.2002
 01.10.2002
@@ -3789,38 +4184,32 @@ Inkrafttreten
 01.10.2002
 01.10.2002
 01.08.2010
+01.09.2026
+01.09.2026
+01.09.2026
 01.08.2010
+01.09.2026
 01.10.2002
+01.09.2026
 01.10.1994
+01.09.2026
 01.10.1994
 01.01.2008
+01.09.2026
+01.09.2026
 01.10.1994
 01.10.2002
+01.09.2026
 01.10.1994
 01.10.2002
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.10.1994
 01.10.2002
-01.10.1994
-01.05.1999
-01.01.2008
-01.10.1994
-01.10.2002
-01.10.2002
-01.10.1994
-01.10.1994
-01.10.1994
-01.10.1994
-01.10.1994
-01.10.2002
-01.10.2002
-01.10.2002
-01.10.1994
-01.10.2002
-01.10.2002
-01.10.2002
-01.10.2002
-01.08.2010
-01.08.2010
 
 Änderung
 geändert
@@ -3828,10 +4217,11 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 aufgehoben
-geändert
-geändert
-geändert
 geändert
 eingefügt
 eingefügt
@@ -3843,10 +4233,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -3856,7 +4251,15 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+Titel geändert
+geändert
+geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3866,39 +4269,26 @@ Titel geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
 eingefügt
 
 Fundstelle G
-G 1994 189
-G 2007 108
-G 1994 189
-G 2008 247
-G 2007 108
-G 2001 67
-G 1994 189
 G 2016 173
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
 G 2007 108
+2026-050
 G 2002 193
 G 1994 189
 G 1994 189
@@ -3908,12 +4298,17 @@ G 2002 193
 G 2002 193
 G 2002 193
 G 2007 108
+2026-051
 G 2002 193
 G 2007 108
 G 2002 193
 G 2002 193
 G 2007 108
+2026-051
+2026-051
+2026-051
 G 2023-019
+2026-051
 G 2002 193
 G 2002 193
 G 2002 193
@@ -3923,56 +4318,89 @@ G 2002 193
 G 2002 193
 G 2002 193
 G 2010 193
+2026-050
+2026-051
+2026-051
 G 2010 193
+2026-050
 G 2002 193
+2026-051
 G 1994 189
+2026-051
 G 1994 189
 G 2007 108
+2026-051
+2026-051
 G 1994 189
 G 2002 193
+2026-050
 G 1994 189
 G 2002 193
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
 G 1994 189
 G 2002 193
-G 1994 189
-G 1999 73
-G 2007 108
-G 1994 189
-G 2002 193
-G 2002 193
-G 1994 189
-G 1994 189
-G 1994 189
-G 1994 189
-G 1994 189
-G 2002 193
-G 2002 193
-G 2002 193
-G 1994 189
-G 2002 193
-G 2002 193
-G 2002 193
-G 2002 193
-G 2010 193
-G 2010 193
 
-56
+Nr. 10
 Element
+§ 61 Abs. 2
+§ 62
+§ 62
+§ 62 Abs. 1
+§ 63
+§ 63
+§ 63 Abs. 4
+§ 63 Abs. 4
+§ 63 Abs. 5
+§ 64
+§ 65
+§ 66
+§ 67
+§ 68
+§ 68
+§ 68 Abs. 1
+§ 68 Abs. 2
+§ 68 Abs. 2
+§ 68 Abs. 3
+§ 68 Abs. 3
+§ 68 Abs. 4
+§ 68 Abs. 4
+§ 69
+§ 69 Abs. 1
+§ 69 Abs. 1
+§ 69 Abs. 3
+§ 69 Abs. 4
+§ 69 Abs. 5
+Titel 4.2.6
+§ 69a
 Titel 4.2.7
 § 70
+§ 71 Abs. 2, b.
 § 71 Abs. 2, c .
+§ 71 Abs. 2, d.
 § 72
 § 72 Abs. 1
 § 72 Abs. 1, a.
+§ 72 Abs. 1, b.
 § 72 Abs. 1, d.
 § 72 Abs. 1, e.
 § 72 Abs. 1, f.
+§ 72 Abs. 2
 § 73
 § 73
+§ 73 Abs. 1, b.
+§ 73 Abs. 1, e.
 § 73 Abs. 1, f.
 § 73 Abs. 1, g.
 § 73 Abs. 2
 § 73a
+§ 74 Abs. 1, a.
+§ 74 Abs. 1, c.
+§ 74 Abs. 1, d.
 § 75 Abs. 2
 § 75 Abs. 2
 § 75 Abs. 3
@@ -3980,8 +4408,284 @@ Titel 4.2.7
 § 77
 § 78 Abs. 2, c.
 § 78 Abs. 2, d.
+§ 79 Abs. 4
+§ 80 Abs. 2
 § 80 Abs. 2
 § 80 Abs. 3
+
+59
+Beschlussdatum
+22.06.2026
+21.03.1994
+01.02.1999
+19.03.2007
+21.03.1994
+22.06.2026
+27.05.2002
+22.06.2026
+27.05.2002
+21.03.1994
+21.03.1994
+21.03.1994
+21.03.1994
+21.03.1994
+22.06.2026
+22.06.2026
+27.05.2002
+22.06.2026
+27.05.2002
+22.06.2026
+27.05.2002
+22.06.2026
+21.03.1994
+27.05.2002
+22.06.2026
+27.05.2002
+27.05.2002
+27.05.2002
+10.05.2010
+10.05.2010
+27.05.2002
+27.05.2002
+22.06.2026
+27.05.2002
+22.06.2026
+21.03.1994
+27.05.2002
+10.05.2010
+22.06.2026
+27.05.2002
+27.05.2002
+10.05.2010
+22.06.2026
+21.03.1994
+27.05.2002
+22.06.2026
+22.06.2026
+27.05.2002
+27.05.2002
+27.05.2002
+10.05.2010
+22.06.2026
+22.06.2026
+22.06.2026
+27.05.2002
+10.05.2010
+27.05.2002
+10.05.2010
+27.05.2002
+10.05.2010
+21.03.1994
+22.06.2026
+27.05.2002
+22.06.2026
+21.03.1994
+
+Inkrafttreten
+01.09.2026
+01.10.1994
+01.05.1999
+01.01.2008
+01.10.1994
+01.09.2026
+01.10.2002
+01.09.2026
+01.10.2002
+01.10.1994
+01.10.1994
+01.10.1994
+01.10.1994
+01.10.1994
+01.09.2026
+01.09.2026
+01.10.2002
+01.09.2026
+01.10.2002
+01.09.2026
+01.10.2002
+01.09.2026
+01.10.1994
+01.10.2002
+01.09.2026
+01.10.2002
+01.10.2002
+01.10.2002
+01.08.2010
+01.08.2010
+01.10.2002
+01.10.2002
+01.09.2026
+01.10.2002
+01.09.2026
+01.10.1994
+01.10.2002
+01.08.2010
+01.09.2026
+01.10.2002
+01.10.2002
+01.08.2010
+01.09.2026
+01.10.1994
+01.10.2002
+01.09.2026
+01.09.2026
+01.10.2002
+01.10.2002
+01.10.2002
+01.08.2010
+01.09.2026
+01.09.2026
+01.09.2026
+01.10.2002
+01.08.2010
+01.10.2002
+01.08.2010
+01.10.2002
+01.08.2010
+01.10.1994
+01.09.2026
+01.10.2002
+01.09.2026
+01.10.1994
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+Fundstelle G
+2026-051
+G 1994 189
+G 1999 73
+G 2007 108
+G 1994 189
+2026-051
+G 2002 193
+2026-051
+G 2002 193
+G 1994 189
+G 1994 189
+G 1994 189
+G 1994 189
+G 1994 189
+2026-051
+2026-051
+G 2002 193
+2026-051
+G 2002 193
+2026-051
+G 2002 193
+2026-051
+G 1994 189
+G 2002 193
+2026-051
+G 2002 193
+G 2002 193
+G 2002 193
+G 2010 193
+G 2010 193
+G 2002 193
+G 2002 193
+2026-050
+G 2002 193
+2026-050
+G 1994 189
+G 2002 193
+G 2010 193
+2026-051
+G 2002 193
+G 2002 193
+G 2010 193
+2026-051
+G 1994 189
+G 2002 193
+2026-051
+2026-051
+G 2002 193
+G 2002 193
+G 2002 193
+G 2010 193
+2026-050
+2026-050
+2026-050
+G 2002 193
+G 2010 193
+G 2002 193
+G 2010 193
+G 2002 193
+G 2010 193
+G 1994 189
+2026-050
+G 2002 193
+2026-051
+G 1994 189
+
+60
+Element
+§ 81 Abs. 1, f.
+§ 81 Abs. 2
 § 82 Abs. 2
 § 82 Abs. 3
 § 82 Abs. 4
@@ -3990,17 +4694,31 @@ Titel 4.2.7
 § 82a Abs. 2
 § 83 Abs. 1
 § 83 Abs. 3
+§ 83 Abs. 3
 § 83 Abs. 4
 Titel 4.3
+Titel 4.3
 § 83a
+§ 83a Abs. 1
 § 83b
+§ 83b Abs. 1
+§ 83b Abs. 2
+§ 83b Abs. 3
+§ 86 Abs. 1, b.
 § 87 Abs. 1
 § 87 Abs. 4
+§ 87 Abs. 4
 § 88 Abs. 3
+§ 88 Abs. 3
+§ 89 Abs. 1
+§ 90 Abs. 2
 § 90 Abs. 2
 § 91 Abs. 1
 § 91 Abs. 2
 § 91 Abs. 5
+§ 92 Abs. 1
+§ 92 Abs. 3
+§ 92bis
 § 93
 Titel 4.6.1
 § 94 Abs. 1
@@ -4010,10 +4728,15 @@ Titel 4.6.1
 § 96 Abs. 1
 § 96 Abs. 3
 § 97 Abs. 1, a.
+§ 97 Abs. 1, a.
+§ 97 Abs. 2
 § 97 Abs. 2
 § 97 Abs. 3
+§ 97 Abs. 4
 § 98
 § 98 Abs. 1
+§ 98 Abs. 1
+§ 98 Abs. 2
 § 98 Abs. 2
 Titel 4.6.2
 § 98a
@@ -4021,35 +4744,16 @@ Titel 4.6.2
 § 98c
 § 98d
 § 98e
+§ 99 Abs. 1
 § 100
-§ 101
+§ 100
+§ 100 Abs. 1
+§ 100 Abs. 2
 
 Nr. 10
 Beschlussdatum
-27.05.2002
-27.05.2002
-27.05.2002
-21.03.1994
-27.05.2002
-10.05.2010
-27.05.2002
-27.05.2002
-10.05.2010
-21.03.1994
-27.05.2002
-27.05.2002
-27.05.2002
-27.05.2002
-10.05.2010
-27.05.2002
-10.05.2010
-27.05.2002
-10.05.2010
-27.05.2002
-10.05.2010
-21.03.1994
-27.05.2002
-21.03.1994
+22.06.2026
+22.06.2026
 21.03.1994
 19.03.2007
 04.05.2004
@@ -4058,17 +4762,31 @@ Beschlussdatum
 19.03.2007
 10.05.2010
 17.06.2013
+22.06.2026
 19.03.2007
 21.03.1994
+22.06.2026
 21.03.1994
+22.06.2026
 21.03.1994
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
 27.05.2002
 19.03.2007
+22.06.2026
 17.06.2013
+22.06.2026
+22.06.2026
 21.03.1994
+22.06.2026
 27.05.2002
 27.05.2002
 21.03.1994
+22.06.2026
+22.06.2026
+22.06.2026
 27.05.2002
 25.01.2010
 25.01.2010
@@ -4078,45 +4796,31 @@ Beschlussdatum
 25.01.2010
 21.03.1994
 17.06.2013
+22.06.2026
 19.03.2007
+22.06.2026
 21.03.1994
+22.06.2026
 27.05.2002
 17.06.2013
+22.06.2026
 17.06.2013
+22.06.2026
 25.01.2010
 25.01.2010
 25.01.2010
 25.01.2010
 25.01.2010
 25.01.2010
+22.06.2026
 04.05.2004
-19.03.2007
+22.06.2026
+22.06.2026
+22.06.2026
 
 Inkrafttreten
-01.10.2002
-01.10.2002
-01.10.2002
-01.10.1994
-01.10.2002
-01.08.2010
-01.10.2002
-01.10.2002
-01.08.2010
-01.10.1994
-01.10.2002
-01.10.2002
-01.10.2002
-01.10.2002
-01.08.2010
-01.10.2002
-01.08.2010
-01.10.2002
-01.08.2010
-01.10.2002
-01.08.2010
-01.10.1994
-01.10.2002
-01.10.1994
+01.09.2026
+01.09.2026
 01.10.1994
 01.01.2008
 01.01.2005
@@ -4125,17 +4829,31 @@ Inkrafttreten
 01.01.2008
 01.08.2010
 01.07.2014
+01.09.2026
 01.01.2008
 01.10.1994
+01.09.2026
 01.10.1994
+01.09.2026
 01.10.1994
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.10.2002
 01.01.2008
+01.09.2026
 01.07.2014
+01.09.2026
+01.09.2026
 01.10.1994
+01.09.2026
 01.10.2002
 01.10.2002
 01.10.1994
+01.09.2026
+01.09.2026
+01.09.2026
 01.10.2002
 26.09.2010
 26.09.2010
@@ -4145,112 +4863,98 @@ Inkrafttreten
 26.09.2010
 01.10.1994
 01.07.2014
+01.09.2026
 01.01.2008
+01.09.2026
 01.10.1994
+01.09.2026
 01.10.2002
 01.07.2014
+01.09.2026
 01.07.2014
+01.09.2026
 26.09.2010
 26.09.2010
 26.09.2010
 26.09.2010
 26.09.2010
 26.09.2010
+01.09.2026
 01.01.2005
-01.01.2008
+01.09.2026
+01.09.2026
+01.09.2026
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
 aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 Titel geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
 geändert
 
 Fundstelle G
-G 2002 193
-G 2002 193
-G 2002 193
-G 1994 189
-G 2002 193
-G 2010 193
-G 2002 193
-G 2002 193
-G 2010 193
-G 1994 189
-G 2002 193
-G 2002 193
-G 2002 193
-G 2002 193
-G 2010 193
-G 2002 193
-G 2010 193
-G 2002 193
-G 2010 193
-G 2002 193
-G 2010 193
-G 1994 189
-G 2002 193
-G 1994 189
+2026-051
+2026-051
 G 1994 189
 G 2007 108
 G 2004 381
@@ -4259,17 +4963,31 @@ G 2007 108
 G 2007 108
 G 2010 193
 G 2014 41
+2026-051
 G 2007 108
 G 1994 189
+2026-051
 G 1994 189
+2026-051
 G 1994 189
+2026-050
+2026-051
+2026-051
+2026-051
 G 2002 193
 G 2007 108
+2026-050
 G 2014 41
+2026-050
+2026-051
 G 1994 189
+2026-051
 G 2002 193
 G 2002 193
 G 1994 189
+2026-051
+2026-051
+2026-050
 G 2002 193
 G 2010 217
 G 2010 217
@@ -4279,37 +4997,382 @@ G 2010 217
 G 2010 217
 G 1994 189
 G 2014 41
+2026-051
 G 2007 108
+2026-050
 G 1994 189
+2026-050
 G 2002 193
 G 2014 41
+2026-051
 G 2014 41
+2026-051
 G 2010 217
 G 2010 217
 G 2010 217
 G 2010 217
 G 2010 217
 G 2010 217
+2026-051
 G 2004 381
-G 2007 108
+2026-051
+2026-051
+2026-051
 
 Nr. 10
 Element
+§ 100 Abs. 3
+§ 101
+§ 101
+§ 102
+§ 102 Abs. 1
+§ 102 Abs. 2
+§ 103 Abs. 1
+§ 103 Abs. 2
+§ 103 Abs. 3
+§ 104 Abs. 1
+§ 104 Abs. 3
+§ 105 Abs. 1
+§ 106 Abs. 1
+§ 106 Abs. 2
+§ 106 Abs. 3
+§ 108
+§ 108 Abs. 1
+§ 110 Abs. 1
+§ 110 Abs. 2
+§ 110 Abs. 3
+§ 110 Abs. 4
+§ 111 Abs. 1
 § 112
+§ 112 Abs. 1
+§ 113 Abs. 1
+§ 113 Abs. 1, d.
+§ 113 Abs. 1, e., 3.
+§ 113 Abs. 1, g.
+§ 113 Abs. 2
+§ 114 Abs. 1
+§ 115 Abs. 1
 § 115 Abs. 3
 § 115 Abs. 3
+§ 115 Abs. 4
+§ 116 Abs. 2
+§ 117 Abs. 2
 § 118 Abs. 1
+§ 119 Abs. 1
+§ 119 Abs. 2
+§ 121 Abs. 2
+§ 121 Abs. 2, a.
+§ 121 Abs. 2, b.
 § 122
+§ 122 Abs. 1
 § 122 Abs. 3
 § 123 Abs. 1
 § 123 Abs. 2
+§ 123 Abs. 2
+§ 123 Abs. 3
+§ 123 Abs. 4
+§ 124 Abs. 1
+§ 124 Abs. 2
+§ 124 Abs. 3
+§ 124 Abs. 4
+§ 125 Abs. 1
+§ 125 Abs. 1, a.
+§ 125 Abs. 1, b.
 § 125 Abs. 1, d.
+§ 125 Abs. 1, d.
+§ 125 Abs. 1, e.
+§ 125 Abs. 1, f.
+§ 125 Abs. 1, f.
+§ 125 Abs. 1, g.
+§ 126 Abs. 2
+§ 126 Abs. 3
+
+61
+Beschlussdatum
+22.06.2026
+19.03.2007
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+21.03.1994
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+19.03.2007
+21.10.2024
+22.06.2026
+22.06.2026
+22.06.2026
+20.06.2016
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+21.03.1994
+22.06.2026
+27.05.2002
+19.03.2007
+19.03.2007
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+19.03.2007
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+
+Inkrafttreten
+01.09.2026
+01.01.2008
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.10.1994
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.01.2008
+01.06.2025
+01.09.2026
+01.09.2026
+01.09.2026
+01.01.2018
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.10.1994
+01.09.2026
+01.10.2002
+01.01.2008
+01.01.2008
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.01.2008
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+
+Änderung
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+2026-051
+G 2007 108
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+G 1994 189
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+G 2007 108
+G 2025-001
+2026-050
+2026-051
+2026-051
+G 2016 173
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+G 1994 189
+2026-051
+G 2002 193
+G 2007 108
+G 2007 108
+2026-050
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+G 2007 108
+2026-051
+2026-051
+2026-050
+2026-051
+2026-051
+2026-050
+2026-050
+
+62
+Element
+§ 126 Abs. 4
 § 126 Abs. 4
 § 126 Abs. 5
+§ 126 Abs. 5
 § 126 Abs. 6
+§ 126 Abs. 6
+§ 127 Abs. 2
+§ 127 Abs. 3
+§ 128 Abs. 1, a.
 § 128 Abs. 1, c.
 § 128 Abs. 1, d.
 § 128 Abs. 1, e.
+§ 128 Abs. 1, e.
+§ 128 Abs. 1, f.
+§ 128 Abs. 1, g.
 § 128 Abs. 2
 § 131 Abs. 1
 § 131 Abs. 3
@@ -4325,8 +5388,18 @@ Element
 § 136
 § 137
 § 137 Abs. 1
+§ 137 Abs. 1
 § 137 Abs. 2
+§ 137 Abs. 2
+§ 137 Abs. 3
 § 138 Abs. 1
+§ 138 Abs. 1
+§ 138 Abs. 2
+§ 138 Abs. 3
+§ 138 Abs. 4
+§ 139 Abs. 1, a.
+§ 139 Abs. 1, b.
+§ 139 Abs. 2
 § 139 Abs. 4
 § 140 Abs. 1
 § 140 Abs. 2, b.
@@ -4335,6 +5408,9 @@ Element
 § 141
 § 141 Abs. 2
 § 141 Abs. 3
+§ 143 Abs. 1, e.
+§ 144 Abs. 1
+§ 145 Abs. 2, c.
 § 146 Abs. 1
 Titel 7
 § 146a
@@ -4344,40 +5420,27 @@ Titel 7
 § 149
 § 149 Abs. 3
 § 149a
+§ 151 Abs. 1
+§ 151 Abs. 2
 § 152 Abs. 1
-§ 152 Abs. 2
-§ 152 Abs. 3
-§ 154 Abs. 1
-§ 154 Abs. 2
-§ 154 Abs. 3
-§ 157 Abs. 2
-§ 157 Abs. 3
-§ 159 Abs. 2
-§ 160 Abs. 5
-§ 162
-§ 166 Abs. 2
-§ 166 Abs. 3
-§ 167
-§ 167 Abs. 1
-§ 167 Abs. 1
 
-57
+Nr. 10
 Beschlussdatum
 21.03.1994
-19.03.2007
-21.10.2024
-20.06.2016
+22.06.2026
 21.03.1994
-27.05.2002
-19.03.2007
-19.03.2007
-19.03.2007
+22.06.2026
 21.03.1994
-21.03.1994
-21.03.1994
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
 27.05.2002
 27.05.2002
 27.05.2002
+22.06.2026
+22.06.2026
+22.06.2026
 27.05.2002
 28.04.2008
 28.04.2008
@@ -4393,8 +5456,18 @@ Beschlussdatum
 28.04.2008
 21.03.1994
 27.05.2002
+22.06.2026
 27.05.2002
+22.06.2026
+22.06.2026
 21.03.1994
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
 21.03.1994
 21.03.1994
 19.03.2007
@@ -4403,6 +5476,9 @@ Beschlussdatum
 04.05.2004
 28.04.2008
 19.03.2007
+22.06.2026
+22.06.2026
+22.06.2026
 28.04.2008
 28.04.2008
 28.04.2008
@@ -4412,39 +5488,26 @@ Beschlussdatum
 28.11.2022
 17.06.2013
 28.11.2022
+22.06.2026
+22.06.2026
 16.03.2015
-19.03.2007
-26.06.2001
-21.03.1994
-27.05.2002
-27.05.2002
-21.03.1994
-16.03.2015
-21.03.1994
-21.03.1994
-28.04.2008
-16.06.2008
-16.06.2008
-27.05.2002
-27.05.2002
-27.05.2002
 
 Inkrafttreten
 01.10.1994
-01.01.2008
-01.06.2025
-01.01.2018
+01.09.2026
 01.10.1994
-01.10.2002
-01.01.2008
-01.01.2008
-01.01.2008
+01.09.2026
 01.10.1994
-01.10.1994
-01.10.1994
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.10.2002
 01.10.2002
 01.10.2002
+01.09.2026
+01.09.2026
+01.09.2026
 01.10.2002
 01.08.2008
 01.08.2008
@@ -4460,8 +5523,18 @@ Inkrafttreten
 01.08.2008
 01.10.1994
 01.10.2002
+01.09.2026
 01.10.2002
+01.09.2026
+01.09.2026
 01.10.1994
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.10.1994
 01.10.1994
 01.01.2008
@@ -4470,6 +5543,9 @@ Inkrafttreten
 01.01.2005
 01.08.2008
 01.01.2008
+01.09.2026
+01.09.2026
+01.09.2026
 01.08.2008
 01.08.2008
 01.08.2008
@@ -4479,47 +5555,17 @@ Inkrafttreten
 01.03.2023
 01.07.2014
 01.03.2023
+01.09.2026
+01.09.2026
 01.09.2015
-01.01.2008
-01.01.2003
-01.10.1994
-01.10.2002
-01.10.2002
-01.10.1994
-01.06.2015
-01.10.1994
-01.10.1994
-01.08.2008
-01.01.2009
-01.01.2009
-01.10.2002
-01.10.2002
-01.10.2002
 
 Änderung
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -4530,55 +5576,72 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 eingefügt
 Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 
 Fundstelle G
 G 1994 189
-G 2007 108
-G 2025-001
-G 2016 173
+2026-050
 G 1994 189
-G 2002 193
-G 2007 108
-G 2007 108
-G 2007 108
+2026-050
 G 1994 189
-G 1994 189
-G 1994 189
+2026-050
+2026-051
+2026-051
+2026-051
 G 2002 193
 G 2002 193
 G 2002 193
+2026-051
+2026-051
+2026-050
 G 2002 193
 G 2008 247
 G 2008 247
@@ -4594,8 +5657,18 @@ G 2007 108
 G 2008 247
 G 1994 189
 G 2002 193
+2026-050
 G 2002 193
+2026-051
+2026-051
 G 1994 189
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
 G 1994 189
 G 1994 189
 G 2007 108
@@ -4604,6 +5677,9 @@ G 1994 189
 G 2004 381
 G 2008 247
 G 2007 108
+2026-051
+2026-051
+2026-051
 G 2008 247
 G 2008 247
 G 2008 247
@@ -4613,78 +5689,305 @@ G 2008 247
 G 2023-019
 G 2014 41
 G 2023-019
+2026-051
+2026-051
 G 2015 197
-G 2007 108
-G 2002 305
-G 1994 189
-G 2002 193
-G 2002 193
-G 1994 189
-G 2015 161
-G 1994 189
-G 1994 189
-G 2008 247
-G 2008 333
-G 2008 333
-G 2002 193
-G 2002 193
-G 2002 193
-
-58
-Element
-Titel 9
-§ 167a
-§ 169
-§ 169a
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
 
 Nr. 10
+Element
+§ 152 Abs. 2
+§ 152 Abs. 2
+§ 152 Abs. 3
+§ 153 Abs. 2
+§ 153 Abs. 3
+§ 154 Abs. 1
+§ 154 Abs. 2
+§ 154 Abs. 3
+§ 156 Abs. 1
+§ 156 Abs. 2
+§ 156 Abs. 2, c.
+§ 156 Abs. 3
+§ 157 Abs. 2
+§ 157 Abs. 2
+§ 157 Abs. 3
+§ 159 Abs. 2
+§ 159 Abs. 3
+§ 160 Abs. 5
+§ 162
+§ 162
+§ 162 Abs. 1
+§ 162 Abs. 1, a.
+§ 162 Abs. 1, b.
+§ 162 Abs. 1, c.
+§ 162 Abs. 1, d.
+§ 162 Abs. 1, e.
+§ 162 Abs. 2
+§ 162 Abs. 2, a.
+§ 162 Abs. 2, b.
+§ 162 Abs. 3
+§ 162 Abs. 4
+§ 162 Abs. 4, a.
+§ 162 Abs. 4, b.
+§ 162 Abs. 4, c.
+§ 162 Abs. 4, d.
+§ 162 Abs. 4, e.
+§ 163 Abs. 1, a.
+§ 164 Abs. 2
+§ 166 Abs. 2
+§ 166 Abs. 2
+§ 166 Abs. 3
+§ 166 Abs. 3
+§ 167
+§ 167 Abs. 1
+§ 167 Abs. 1
+Titel 9
+§ 167a
+§ 167a Abs. 2
+§ 169
+§ 169a
+§ 169b
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+63
 Beschlussdatum
+19.03.2007
+22.06.2026
+26.06.2001
+22.06.2026
+22.06.2026
+21.03.1994
+27.05.2002
+27.05.2002
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+21.03.1994
+22.06.2026
+16.03.2015
+21.03.1994
+22.06.2026
+21.03.1994
+28.04.2008
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+16.06.2008
+22.06.2026
+16.06.2008
+22.06.2026
 27.05.2002
 27.05.2002
 27.05.2002
 27.05.2002
+27.05.2002
+22.06.2026
+27.05.2002
+27.05.2002
+22.06.2026
 18.06.2012
 18.06.2019
 22.06.2020
 22.06.2020
+17.06.2024
 
 Inkrafttreten
+01.01.2008
+01.09.2026
+01.01.2003
+01.09.2026
+01.09.2026
+01.10.1994
+01.10.2002
+01.10.2002
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.10.1994
+01.09.2026
+01.06.2015
+01.10.1994
+01.09.2026
+01.10.1994
+01.08.2008
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.01.2009
+01.09.2026
+01.01.2009
+01.09.2026
 01.10.2002
 01.10.2002
 01.10.2002
 01.10.2002
+01.10.2002
+01.09.2026
+01.10.2002
+01.10.2002
+01.09.2026
 01.01.2013
 01.01.2020
 01.01.2021
 01.01.2021
+01.01.2025
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
-eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
+G 2007 108
+2026-051
+G 2002 305
+2026-051
+2026-051
+G 1994 189
+G 2002 193
+G 2002 193
+2026-051
+2026-051
+2026-051
+2026-051
+G 1994 189
+2026-051
+G 2015 161
+G 1994 189
+2026-051
+G 1994 189
+G 2008 247
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-051
+2026-051
+G 2008 333
+2026-050
+G 2008 333
+2026-050
 G 2002 193
 G 2002 193
 G 2002 193
 G 2002 193
+G 2002 193
+2026-050
+G 2002 193
+G 2002 193
+2026-050
 G 2012 166, 168, 170
 K 2019 2018
 K 2020 2082
 K 2020 2088
+K 2024 1890
+
+64
 
 Nr. 10
-
-59
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -4997,7 +6300,7 @@ G 1994 189
 G 1994 189
 G 1994 189
 
-60
+Nr. 10
 Beschlussdatum
 21.03.1994
 21.03.1994
@@ -5065,7 +6368,7 @@ Beschlussdatum
 27.05.2002
 27.05.2002
 
-Nr. 10
+65
 Inkrafttreten
 01.10.1994
 01.10.1994
@@ -5334,7 +6637,7 @@ G 2002 193
 G 2002 193
 G 2002 193
 
-Nr. 10
+66
 Beschlussdatum
 27.05.2002
 27.05.2002
@@ -5402,7 +6705,7 @@ Beschlussdatum
 19.03.2007
 19.03.2007
 
-61
+Nr. 10
 Inkrafttreten
 01.10.2002
 01.10.2002
@@ -5671,7 +6974,7 @@ G 2007 108
 G 2007 108
 G 2007 108
 
-62
+Nr. 10
 Beschlussdatum
 28.04.2008
 28.04.2008
@@ -5739,7 +7042,7 @@ Beschlussdatum
 20.06.2016
 12.12.2016
 
-Nr. 10
+67
 Inkrafttreten
 01.08.2008
 01.08.2008
@@ -6008,7 +7311,7 @@ G 2016 173
 G 2016 173
 G 2017-017
 
-Nr. 10
+68
 Beschlussdatum
 18.06.2019
 22.06.2020
@@ -6017,9 +7320,66 @@ Beschlussdatum
 28.11.2022
 28.11.2022
 28.11.2022
+17.06.2024
 21.10.2024
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
 
-63
+Nr. 10
 Inkrafttreten
 01.01.2020
 01.01.2021
@@ -6028,7 +7388,64 @@ Inkrafttreten
 01.03.2023
 01.03.2023
 01.03.2023
+01.01.2025
 01.06.2025
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 
 Element
 Anhang 1
@@ -6038,7 +7455,64 @@ Anhang 1
 § 44 Abs. 6
 § 149
 § 149a
+Anhang 1
 § 115 Abs. 3
+§ 2 Abs. 2
+§ 4 Abs. 3
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3, a.
+§ 5 Abs. 3, b.
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 3, b.
+§ 7 Abs. 3, c.
+§ 7 Abs. 3, d.
+§ 8 Abs. 1
+§9
+§ 9 Abs. 1
+§ 10 Abs. 1
+§ 11 Abs. 2
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 3
+§ 13 Abs. 1
+§ 13 Abs. 1, c.
+§ 13 Abs. 1, d.
+§ 15 Abs. 2
+§ 16 Abs. 1, a.
+§ 20 Abs. 4
+§ 22 Abs. 2
+§ 22 Abs. 3
+§ 22 Abs. 4
+§ 24 Abs. 3
+§ 26 Abs. 3
+§ 27 Abs. 4
+§ 27 Abs. 5
+§ 28
+§ 28 Abs. 2
+§ 28 Abs. 3
+§ 29 Abs. 4
+§ 30 Abs. 1
+§ 31 Abs. 4
+§ 31 Abs. 5
+§ 33 Abs. 2
+§ 33 Abs. 3
+§ 33 Abs. 3, a.
+§ 33 Abs. 3, b.
+§ 33 Abs. 3, c.
+§ 33 Abs. 5
+§ 33 Abs. 5, a.
+§ 33 Abs. 5, b.
+§ 37 Abs. 1
+§ 37 Abs. 2
+§ 37 Abs. 2, a.
+§ 37 Abs. 2, b.
+§ 37 Abs. 2, c.
+§ 37 Abs. 3
+§ 37 Abs. 3, a.
+§ 37 Abs. 3, b.
+§ 37 Abs. 3, c.
 
 Änderung
 Inhalt geändert
@@ -6048,7 +7522,64 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
+Inhalt geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 K 2019 2018
@@ -6058,13 +7589,1036 @@ G 2023-019
 G 2023-019
 G 2023-019
 G 2023-019
+K 2024 1890
 G 2025-001
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-050
+2026-050
+2026-050
+2026-050
+2026-051
+2026-050
+2026-050
+2026-050
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-050
+2026-051
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+
+Nr. 10
+Beschlussdatum
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+
+69
+Inkrafttreten
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+
+Element
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 38 Abs. 2, a.
+§ 38 Abs. 2, b.
+§ 38 Abs. 2, c.
+§ 38 Abs. 3
+§ 38 Abs. 3, a.
+§ 38 Abs. 3, b.
+§ 38 Abs. 3, c.
+§ 41
+§ 43 Abs. 2
+§ 44 Abs. 1
+§ 44 Abs. 2
+§ 44 Abs. 4
+§ 44 Abs. 6
+§ 52
+§ 52 Abs. 1
+§ 52 Abs. 3
+§ 52a
+§ 53 Abs. 2
+§ 55 Abs. 4
+§ 56 Abs. 1
+§ 56 Abs. 2
+§ 57 Abs. 1, b.
+§ 58 Abs. 1
+§ 58 Abs. 2
+§ 58 Abs. 3
+§ 58 Abs. 4
+§ 58 Abs. 5
+§ 59 Abs. 1
+§ 61 Abs. 2
+§ 63
+§ 63 Abs. 4
+§ 68
+§ 68 Abs. 1
+§ 68 Abs. 2
+§ 68 Abs. 3
+§ 68 Abs. 4
+§ 69 Abs. 1
+§ 71 Abs. 2, b.
+§ 71 Abs. 2, d.
+§ 72 Abs. 1, b.
+§ 72 Abs. 2
+§ 73 Abs. 1, b.
+§ 73 Abs. 1, e.
+§ 74 Abs. 1, a.
+§ 74 Abs. 1, c.
+§ 74 Abs. 1, d.
+§ 79 Abs. 4
+§ 80 Abs. 2
+§ 81 Abs. 1, f.
+§ 81 Abs. 2
+§ 83 Abs. 3
+Titel 4.3
+§ 83a Abs. 1
+§ 83b Abs. 1
+§ 83b Abs. 2
+§ 83b Abs. 3
+§ 86 Abs. 1, b.
+§ 87 Abs. 4
+§ 88 Abs. 3
+§ 89 Abs. 1
+§ 90 Abs. 2
+§ 92 Abs. 1
+§ 92 Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-050
+2026-051
+2026-051
+2026-050
+2026-051
+2026-051
+2026-051
+2026-051
+2026-050
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-050
+2026-050
+2026-051
+2026-051
+2026-051
+2026-051
+2026-050
+2026-050
+2026-050
+2026-050
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-050
+2026-051
+2026-051
+2026-051
+2026-050
+2026-050
+2026-051
+2026-051
+2026-051
+2026-051
+
+70
+Beschlussdatum
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+
+Nr. 10
+Inkrafttreten
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+
+Element
+§ 92bis
+§ 97 Abs. 1, a.
+§ 97 Abs. 2
+§ 97 Abs. 4
+§ 98 Abs. 1
+§ 98 Abs. 2
+§ 99 Abs. 1
+§ 100
+§ 100 Abs. 1
+§ 100 Abs. 2
+§ 100 Abs. 3
+§ 101
+§ 102
+§ 102 Abs. 1
+§ 102 Abs. 2
+§ 103 Abs. 1
+§ 103 Abs. 2
+§ 103 Abs. 3
+§ 104 Abs. 1
+§ 104 Abs. 3
+§ 105 Abs. 1
+§ 106 Abs. 1
+§ 106 Abs. 2
+§ 106 Abs. 3
+§ 108
+§ 108 Abs. 1
+§ 110 Abs. 1
+§ 110 Abs. 2
+§ 110 Abs. 3
+§ 110 Abs. 4
+§ 111 Abs. 1
+§ 112 Abs. 1
+§ 113 Abs. 1
+§ 113 Abs. 1, d.
+§ 113 Abs. 1, e., 3.
+§ 113 Abs. 1, g.
+§ 113 Abs. 2
+§ 114 Abs. 1
+§ 115 Abs. 1
+§ 115 Abs. 4
+§ 116 Abs. 2
+§ 117 Abs. 2
+§ 119 Abs. 1
+§ 119 Abs. 2
+§ 121 Abs. 2
+§ 121 Abs. 2, a.
+§ 121 Abs. 2, b.
+§ 122 Abs. 1
+§ 123 Abs. 2
+§ 123 Abs. 3
+§ 123 Abs. 4
+§ 124 Abs. 1
+§ 124 Abs. 2
+§ 124 Abs. 3
+§ 124 Abs. 4
+§ 125 Abs. 1
+§ 125 Abs. 1, a.
+§ 125 Abs. 1, b.
+§ 125 Abs. 1, d.
+§ 125 Abs. 1, e.
+§ 125 Abs. 1, f.
+§ 125 Abs. 1, f.
+§ 125 Abs. 1, g.
+§ 126 Abs. 2
+§ 126 Abs. 3
+
+Änderung
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+2026-050
+2026-051
+2026-050
+2026-050
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-050
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-050
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-050
+2026-051
+2026-051
+2026-050
+2026-050
+
+Nr. 10
+Beschlussdatum
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+22.06.2026
+
+71
+Inkrafttreten
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+
+Element
+§ 126 Abs. 4
+§ 126 Abs. 5
+§ 126 Abs. 6
+§ 127 Abs. 2
+§ 127 Abs. 3
+§ 128 Abs. 1, a.
+§ 128 Abs. 1, e.
+§ 128 Abs. 1, f.
+§ 128 Abs. 1, g.
+§ 137 Abs. 1
+§ 137 Abs. 2
+§ 137 Abs. 3
+§ 138 Abs. 1
+§ 138 Abs. 2
+§ 138 Abs. 3
+§ 138 Abs. 4
+§ 139 Abs. 1, a.
+§ 139 Abs. 1, b.
+§ 139 Abs. 2
+§ 143 Abs. 1, e.
+§ 144 Abs. 1
+§ 145 Abs. 2, c.
+§ 151 Abs. 1
+§ 151 Abs. 2
+§ 152 Abs. 2
+§ 153 Abs. 2
+§ 153 Abs. 3
+§ 156 Abs. 1
+§ 156 Abs. 2
+§ 156 Abs. 2, c.
+§ 156 Abs. 3
+§ 157 Abs. 2
+§ 159 Abs. 3
+§ 162
+§ 162 Abs. 1
+§ 162 Abs. 1, a.
+§ 162 Abs. 1, b.
+§ 162 Abs. 1, c.
+§ 162 Abs. 1, d.
+§ 162 Abs. 1, e.
+§ 162 Abs. 2
+§ 162 Abs. 2, a.
+§ 162 Abs. 2, b.
+§ 162 Abs. 3
+§ 162 Abs. 4
+§ 162 Abs. 4, a.
+§ 162 Abs. 4, b.
+§ 162 Abs. 4, c.
+§ 162 Abs. 4, d.
+§ 162 Abs. 4, e.
+§ 163 Abs. 1, a.
+§ 164 Abs. 2
+§ 166 Abs. 2
+§ 166 Abs. 3
+§ 167a Abs. 2
+§ 169b
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+Fundstelle G
+2026-050
+2026-050
+2026-050
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-050
+2026-050
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-051
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-050
+2026-051
+2026-051
+2026-050
+2026-050
+2026-050
+2026-050
 
 Nr. 10-A1
 
 1
 Anhang 1
-(Stand 01.01.2021)
+(Stand 01.01.2025)
 
 Zuteilung der Gemeinden zu den Wahlkreisen (§ 95)
 Wahlkreis Luzern-Stadt
@@ -6077,18 +8631,17 @@ Ebikon
 Gisikon
 
 Greppen
-Honau
 Horw
 Kriens
 Malters
-
 Meggen
+
 Meierskappel
 Root
 Schwarzenberg
 Udligenswil
-
 Vitznau
+
 Weggis
 
 Eschenbach
