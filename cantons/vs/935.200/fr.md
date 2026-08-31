@@ -3,550 +3,397 @@ jurisdiction: "VS"
 number: "935.200"
 title: "Verordnung über das Bergführerwesen und das Anbieten weiterer Risikoaktivitäten"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/243834/fr"
+version: "2026-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.200/versions/3619/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19387"
-format: "pdf"
+format: "lexwork"
 ---
 
 935.200
 
-Ordonnance
-sur les guides de montagne et les
-organisateurs d'autres activités à risque
+Ordonnance<br>sur les guides de montagne et les organisateurs d'autres activités à risque
+
 (OGAR)
-du 18.12.2013 (état 01.01.2014)
+
+du 17.06.2026 (état 01.09.2026)
 
 Le Conseil d'Etat du canton du Valais
-vu l'article 57 alinéa 2 de la constitution cantonale;
-vu la loi sur les guides de montagne et les organisateurs d'autres activités
-du 11 octobre 2007 (LGAR);
-sur la proposition du Département de l'économie, de l'énergie et du territoire,
-ordonne:
 
-1 Organisation
-Art. 1
+vu la loi fédérale sur les guides de montagne et les organisateurs d'autres activités à risque du 17 décembre 2010;
 
-Autorité compétente
+vu l’ordonnance fédérale sur les guides de montagne et les organisateurs d’autres activités à risque du 30 janvier 2019;
 
-L'autorité cantonale compétente est le service chargé du tourisme (ciaprès: service).
-1
+vu l'article 57 alinéa 2 de la Constitution cantonale;
 
-Art. 2
+vu la loi cantonale sur les guides de montagne et les organisateurs d'autres activités à risque du 1<sup>er</sup> janvier 2014 (LGAR);
 
-Commission cantonale
+sur la proposition du département en charge de l'économie,
 
-Le service s'appuie sur la compétence d'une commission cantonale, organe consultatif de l'Etat en la matière.
-1
+ordonne [^1]:
 
-Après consultation des organisations professionnelles concernées, le
-Conseil d'Etat nomme la commission, appelée "Commission cantonale sur
-les guides de montagne et les organisateurs d'autres activités à risque
-(CGAR)" en tenant compte des différentes professions concernées et en
-veillant à une répartition linguistique et géographique équilibrée de ses
-membres.
-2
+# 1 Organisation
 
-La commission procède pour le service à des contrôles auprès des personnes morales ou physiques exerçant une activité définie par la loi.
-3
+###### Art. 1 Autorité compétente
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> L'autorité cantonale compétente est le service en charge du tourisme (ci-après: le service).
 
-1
+<sup>2</sup> Le service s'appuie sur la compétence d'une commission cantonale, organe consultatif de l'Etat en la matière.
 
-935.200
-2 Autorisations
-2.1 Généralités
-Art. 3
+###### Art. 2 Commission cantonale
 
-Autorisation d'exercer
+<sup>1</sup> Après consultation des organisations professionnelles concernées, le Conseil d'Etat nomme la commission, appelée Commission cantonale sur les guides de montagne et les organisateurs d'autres activités à risque (ci-après: CGAR), en tenant compte des différentes professions concernées et en veillant à une répartition linguistique et géographique équilibrée de ses membres.
 
-Le service délivre aux professionnels l'autorisation d'exercer les prestations
-listées à l'article 2 de la loi cantonale.
-1
+<sup>2</sup> La CGAR est l'organe de contrôle chargé de vérifier le respect des obligations imposées par la loi cantonale (LGAR), la présente ordonnance (OGAR) et l'arrêté y relatif.
 
-Le service délivre l'autorisation d'exercer à la personne physique ou morale
-qui apporte la preuve qu'il a suivi les cours de formation ainsi que de formation continue exigés et offre toute garantie de remplir les devoirs imposés
-par la législation sur les guides de montagne et les organisateurs d'autres
-activités à risque.
-2
+# 2 Autorisations
 
-La durée de l'autorisation des activités non soumises à la loi fédérale est limitée à la durée de couverture de l'assurance correspondante.
-3
+## 2.1 Généralités
 
-4
+###### Art. 3 Autorisation d'exercer
 
-Une vignette atteste de la délivrance de l'autorisation d'exercer.
+<sup>1</sup> Le service délivre aux professionnels l'autorisation d'exercer personnelle (ci-après: autorisation d’exercer) les prestations listées à l'article 2 LGAR.
 
-Art. 4
+<sup>2</sup> Le service délivre l'autorisation d'exercer à la personne physique qui apporte la preuve qu'elle a suivi les cours de formation ainsi que de formation continue exigés et offre toute garantie de remplir les devoirs imposés par la LGAR.
 
-Autorisation d'exploiter - Entreprises et organisations
+<sup>3</sup> Pour les activités soumises à la loi fédérale sur les guides de montagne et les organisateurs d’autres activités à risque (LRisque), la durée de l'autorisation d'exercer est régie par l'article 9 alinéa 1 LRisque.
 
-Le service délivre une autorisation d'exploiter aux entreprises et organisations, au sens de l'article 7 alinéa 2 de la loi cantonale.
-1
+<sup>4</sup> Pour les activités non soumises à la LRisque, notamment celle de professeur de sport de neige, la durée est fixée à 2 ans.
 
-La durée de l'autorisation des activités non soumises à la loi fédérale est limitée à la durée de couverture de l'assurance correspondante.
-2
+<sup>5</sup> L'annuaire des autorisations, disponible sur la plateforme informatique officielle, atteste de la délivrance de l'autorisation d'exercer.
 
-Une vignette atteste de la délivrance de l'autorisation d'exploiter. Elle devra
-être disposée dans les locaux de l'entreprise ou organisation de manière à
-être visible par la clientèle.
-3
+<sup>6</sup> Toute demande d’autorisation d’exercer doit être déposée via la plateforme officielle avant le début de l'activité. En aucun cas, la personne physique n'a le droit de travailler avant d'avoir reçu son autorisation formelle.
 
-2.2 Exigences spécifiques selon la prestation offerte
-Art. 5
+###### Art. 4 Autorisation d'exploiter - Entreprises et organisations
 
-Exigences pour l'exploitation d'une école d'alpinisme ou d'un
-bureau de guides
+<sup>1</sup> Le service délivre une autorisation d'exploiter aux entreprises et organisations, au sens de l'article 7 alinéa 2 LGAR.
 
-Pour obtenir une autorisation d'exploiter une école d'alpinisme ou un bureau de guides, le demandeur doit être en possession du brevet fédéral de
-guide de montagne.
-1
+<sup>2</sup> Pour les activités soumises à la LRisque, la durée de l'autorisation d'exploiter est régie par l'article 9 alinéa 2 LRisque.
 
-2
+<sup>3</sup> Pour les activités non soumises à la LRisque, la durée est fixée à 1 an, à l’exception des écoles de sport de neige (ci-après: ESN) pour lesquelles la durée est limitée au 31 octobre suivant la date de la demande d’autorisation.
 
-La demande doit contenir les informations suivantes:
+<sup>4</sup> L'annuaire des autorisations, disponible sur la plateforme informatique officielle, atteste de la délivrance de l'autorisation d'exploiter. L'autorisation doit être disposée dans les locaux de l'entreprise ou organisation de manière à être visible par la clientèle.
 
-a)
+<sup>5</sup> Toute demande d’autorisation d’exploiter doit être déposée via la plateforme informatique officielle avant le début de l'activité. En aucun cas, l’entreprise ou l’organisation n'a le droit de travailler avant d'avoir reçu son autorisation formelle.
 
-2
+## 2.2 Exigences spécifiques selon la prestation offerte
 
-relatives à l'organisation: membres responsables, directeur, personnel,
-formation et remplaçant;
+###### Art. 5 Exigences pour l'exploitation d'une école d'alpinisme ou d'un bureau de guides
 
-935.200
-b)
-c)
-d)
+<sup>1</sup> Pour obtenir une autorisation d'exploiter une école d'alpinisme ou un bureau de guides, le demandeur doit être en possession du brevet fédéral et de l’autorisation fédérale de guide de montagne.
 
-relatives aux structures: bureau, points de vente;
-relatives aux activités: programme, documentation;
-administratives: attestation d'assurance responsabilité civile professionnelle.
+<sup>2</sup> La demande doit contenir les informations suivantes:
 
-Le demandeur doit être actif au sein de l'école d'alpinisme et du bureau
-des guides.
-3
+- a) relatives à l'organisation: membres responsables, directeur, personnel, formation et remplaçant;
+- b) relatives aux structures: bureau, points de vente;
+- c) relatives aux activités: programme, documentation;
+- d) relatives à l'administration: assurance responsabilité civile professionnelle.
 
-Art. 6
+<sup>3</sup> Le demandeur doit être actif au sein de l'école d'alpinisme et du bureau des guides.
 
-Exigences pour l'exploitation d'un bureau d'escalade
+###### Art. 6 Exigences pour l'exploitation d'un bureau d'escalade
 
-Pour obtenir une autorisation d'exploiter un bureau d'escalade, le demandeur doit être en possession du brevet fédéral de moniteur d'escalade.
-1
+<sup>1</sup> Pour obtenir une autorisation d'exploiter un bureau d'escalade, le demandeur doit être en possession du brevet fédéral et de l’autorisation fédérale de professeur d’escalade.
 
-2
+<sup>2</sup> La demande doit contenir les informations suivantes:
 
-La demande doit contenir les informations suivantes:
+- a) relatives à l'organisation: membres responsables, directeur, personnel, formation et remplaçant;
+- b) relatives aux structures: bureau, points de vente;
+- c) relatives aux activités: programme, documentation;
+- d) relatives à l'administration: assurance responsabilité civile professionnelle.
 
-a)
-b)
-c)
-d)
-3
+<sup>3</sup> Le demandeur doit être actif au sein du bureau d'escalade.
 
-relatives à l'organisation: membres responsables, directeur, personnel,
-formation et remplaçant;
-relatives aux structures: bureau, points de vente;
-relatives aux activités: programme, documentation;
-administratives: attestation d'assurance responsabilité civile professionnelle.
+###### Art. 7 Exigences pour l'exploitation d'une école de sports de neige (ESN)
 
-Le demandeur doit être actif au sein du bureau d'escalade.
+<sup>1</sup> Pour obtenir une autorisation d'exploiter une ESN, le demandeur doit être en possession du brevet fédéral et de l’autorisation fédérale de professeur de sports de neige.
 
-Art. 7
+<sup>2</sup> La demande doit contenir les informations suivantes:
 
-Exigences pour l'exploitation d'une école de sports de neige, de
-ski alpin, de ski de fond, de snowboard ou de télémark
+- a) relatives à l'organisation: membres responsables, directeur, personnel, formation et remplaçant;
+- b) relatives aux structures: bureau, points de vente;
+- c) relatives aux activités: programme, documentation;
+- d) relatives à l'administration: assurance responsabilité civile professionnelle.
 
-Pour obtenir une autorisation d'exploiter une école de sports de neige, de
-ski alpin, de ski de fond, de snowboard ou de télémark, le demandeur doit
-être en possession du brevet fédéral de professeur de sports de neige.
-1
+<sup>3</sup> Le directeur doit avoir suivi et réussi le cours de directeur délivré par SSSA ou SSBS.
 
-2
+<sup>4</sup> L'école doit également apporter les preuves qu'au moins 20 pour cent des personnes qu'elle emploie sont au bénéfice de l'autorisation cantonale d'exercer de Professeur de sport de neige (catégorie A), et ceci par discipline, et qu'au moins 50 pour cent des personnes sont en possession d'une formation (SSSA, SSBS, J+S, ISIA) (catégorie B, incluant la catégorie A).
 
-La demande doit contenir les informations suivantes:
+<sup>5</sup> Le personnel restant qui n'est pas en possession d'une des formations citées à l'alinéa 4 (catégorie C) doit disposer d'une formation interne de base de 5 jours et d'une formation continue d'au minimum 2 jours par saison, donnée sous la responsabilité d'un professeur de sports de neige titulaire d'un brevet fédéral.
 
-a)
-b)
-c)
-d)
-3
+<sup>6</sup> Les professeurs de sports de neige doivent renouveler leur autorisation cantonale d'exercer (obligation de cours de perfectionnement); les autres employés formés (instructeur, moniteur enfants, ISIA) doivent avoir suivi leurs cours de perfectionnement.
 
-relatives à l'organisation: membres responsables, directeur, personnel,
-formation et remplaçant;
-relatives aux structures: bureau, points de vente, places de rassemblement;
-relatives aux activités: genre d'enseignement, programme, documentation;
-administratives: attestation d'assurance responsabilité civile professionnelle.
+<sup>7</sup> L'autorisation d'exploiter est valable uniquement pour le secteur de contrôle pour lequel la demande a été formulée. Le Conseil d'Etat définit par voie d'arrêté la liste de ces secteurs, les stations de ski y relatives ainsi que leurs critères et limites de rattachement.
 
-Le directeur doit avoir suivi et réussi le cours de candidat directeur.
+<sup>8</sup> Le cumul des fonctions de directeur ou de responsable technique dans plusieurs écoles visées aux articles 7 et 8 OGAR est interdit. Ces personnes ne peuvent être rattachées qu'à une seule autorisation d'exploiter.
 
-3
+<sup>9</sup> Les prestations fournies hors du secteur de rattachement sont interdites, sauf dérogations exceptionnelles définies par arrêté du Conseil d'Etat, notamment en cas de manque d'enneigement ou d'accompagnement exclusif d'un client pour une prestation unique.
 
-935.200
-L'école doit également apporter les preuves qu'au moins 20 pour cent des
-personnes qu'elle emploie sont au bénéfice du brevet fédéral de professeur
-de sports de neige, du brevet d'instructeur +VT+TR (SSSA) ou du brevet
-d'instructeur (SSBS), et ceci par discipline, et qu'au moins 50 pour cent des
-personnes soient en possession d'une formation (ISIA, SSSA, SSBS, J+S).
-4
+<sup>10</sup> L'autorisation d'exploiter une ESN englobe également l'enseignement du ski de fond.
 
-Le personnel qui n'est pas en possession d'une des formations citées à
-l'alinéa 4 du présent article doit disposer d'une formation interne d'au minimum cinq jours, donnée sous la responsabilité d'un professeur de sports de
-neige titulaire d'un brevet fédéral ou d'un possesseur du brevet d'instructeur
-+VT+TR.
-5
+###### Art. 8 Exigences pour l'exploitation d'une école de ski de fond
 
-Les professeurs de sports de neige, instructeurs +VT+TR (SSSA) et instructeurs (SSBS) doivent renouveler leur autorisation d'exercer (obligation
-de cours de perfectionnement); les autres employés formés (instructeur, moniteur enfants, ISIA) doivent avoir suivi leurs cours de perfectionnement.
-6
+<sup>1</sup> Pour obtenir une autorisation d'exploiter une école de ski de fond, le demandeur doit être en possession du niveau d'instructeur 3 de ski de fond.
 
-Art. 8
+<sup>2</sup> La demande doit contenir les informations suivantes:
 
-Exigences pour l'exploitation d'un bureau d'accompagnateurs
-de randonnée
+- a) relatives à l’organisation: membres responsables, directeur, personnel, formation et remplaçant;
+- b) relatives aux structures: bureau, points de vente;
+- c) relatives aux activités: programme, documentation;
+- d) relatives à l'administration: assurance responsabilité civile professionnelle.
 
-Pour obtenir une autorisation d'exploiter un bureau d'accompagnateurs de
-randonnée, le demandeur doit être en possession du brevet fédéral d'accompagnateur en montagne.
-1
+<sup>3</sup> Le directeur doit avoir suivi et réussi le cours de directeur délivré par SSSA ou SSBS.
 
-2
+<sup>4</sup> L'école doit également apporter les preuves qu'au moins 20 pour cent des personnes qu'elle emploie sont au bénéfice du niveau d'instructeur 3 de ski de fond (catégorie A), et qu'au moins 50 pour cent des personnes sont en possession d'une formation spécifique (SSSA, SSBS, J+S, ISIA) (catégorie B, incluant la catégorie A).
 
-La demande doit contenir les informations suivantes:
+<sup>5</sup> Le personnel qui n'est pas en possession d'une des formations citées à l'alinéa 4 du présent article (catégorie C) doit disposer d'une formation interne de base de 5 jours et d'une formation continue d'au minimum 2 jours par saison, donnée sous la responsabilité d'un instructeur 3 de ski de fond.
 
-a)
-b)
-c)
-d)
+<sup>6</sup> Les instructeurs 3 de ski de fond doivent suivre les cours de perfectionnement chaque 2 ans.
 
-relatives à l'organisation: membres responsables, directeur, personnel,
-formation et remplaçant;
-relatives aux structures: bureau, points de vente;
-relatives aux activités: programme, documentation;
-administratives: attestation d'assurance responsabilité civile professionnelle.
+<sup>7</sup> L'autorisation d'exploiter est valable uniquement pour le secteur de contrôle pour lequel la demande a été formulée. Le Conseil d'Etat définit par voie d'arrêté la liste de ces secteurs, les stations de ski y relatives ainsi que leurs critères et limites de rattachement.
 
-Le demandeur doit être actif au sein du bureau d'accompagnateurs de randonnée.
-3
+<sup>8</sup> Le cumul des fonctions de directeur ou de responsable technique dans plusieurs écoles visées aux articles 7 et 8 OGAR est interdit. Ces personnes ne peuvent être rattachées qu'à une seule autorisation d'exploiter.
 
-Art. 9
+<sup>9</sup> Les prestations fournies hors du secteur de rattachement sont interdites, sauf dérogations exceptionnelles définies par arrêté du Conseil d'Etat, notamment en cas de manque d'enneigement ou d'accompagnement exclusif d'un client pour une prestation unique.
 
-Exigences pour l'exploitation des autres activités commerciales
+###### Art. 9 Gestion de la liste du personnel de l’ESN
 
-Pour obtenir l'autorisation d'exploiter une autre activité commerciale, au
-sens de l'article 2 alinéa 2 de la loi cantonale, le demandeur doit être en
-possession des brevets respectifs, reconnus par le SEFRI.
-1
+<sup>1</sup> Pour les exploitations visées aux articles 7 et 8 OGAR, la liste des employés et de leurs qualifications doit être tenue à jour par le titulaire de l'autorisation sur la plateforme informatique spécifique.
 
-2
+<sup>2</sup> Cette liste doit refléter la réalité du terrain et de l'exploitation en tout temps et doit être mise à jour sans délai en cas de modification du personnel, des affectations ou des qualifications.
 
-La demande doit contenir les informations suivantes:
+<sup>3</sup> Le respect de cette obligation fait l'objet de contrôles par la CGAR et sert en particulier à la vérification des pourcentages de personnel qualifié requis par la présente ordonnance.
 
-a)
+###### Art. 10 Exigences pour l'exploitation d'un bureau d'accompagnateurs en montagne
 
-4
+<sup>1</sup> Pour obtenir une autorisation d'exploiter un bureau d'accompagnateurs en montagne, le demandeur doit être en possession du brevet fédéral et de l’autorisation fédérale d'accompagnateur en montagne.
 
-relatives à l'organisation: membres responsables, directeur, personnel,
-formation et remplaçant;
+<sup>2</sup> La demande doit contenir les informations suivantes:
 
-935.200
-b)
-c)
-d)
-3
+- a) relatives à l’organisation: membres responsables, directeur, personnel, formation et remplaçant;
+- b) relatives aux structures: bureau, points de vente;
+- c) relatives aux activités: programme, documentation;
+- d) relatives à l'administration: assurance responsabilité civile professionnelle.
 
-relatives aux structures: bureau, points de vente;
-relatives aux activités: programme, documentation;
-administratives: attestation d'assurance responsabilité civile professionnelle.
+<sup>3</sup> Le demandeur doit être actif au sein du bureau d'accompagnateurs en montagne.
 
-Le demandeur doit être actif au sein des entités commerciales respectives.
+###### Art. 11 Exigences pour l'exploitation des autres activités commerciales
 
-Les activités de canyoning, de rafting, les descentes en eaux vives et le
-saut à l'élastique, à l'exclusion des activités proposées par les forains disposant d'une autorisation conformément à l'article 25 de l'ordonnance sur le
-commerce itinérant du 4 septembre 2002 sont soumises à certification selon
-la loi fédérale.
-4
+<sup>1</sup> Pour obtenir l'autorisation d'exploiter une autre activité commerciale, au sens de l'article 2 alinéa 2 LGAR et de l'article 1 alinéa 2 lettre c à e LRisque, le demandeur doit satisfaire aux exigences de l'article 6 LRisque.
 
-2.3 Procédure d'obtention des autorisations
-Art. 10
+## 2.3 Procédure d'obtention des autorisations
 
-Demande d'autorisation
+###### Art. 12 Demande d'autorisation
 
-Les demandes d'obtention d'autorisation d'exercer ou d'exploiter doivent
-être soumises au service en utilisant le formulaire cantonal officiel respectif.
-1
+<sup>1</sup> Les demandes d'obtention d'autorisation d'exercer ou d'exploiter doivent être soumises au service en utilisant la plateforme informatique spécifique.
 
-Art. 11
+###### Art. 13 Emoluments
 
-Emoluments
+<sup>1</sup> Les émoluments pour l'octroi, le renouvellement et le retrait d'une autorisation sont fixés par l'article 11 LRisque pour les activités qui y sont soumises.
 
-Les émoluments pour l'octroi, le renouvellement et le retrait d'une autorisation concernant les activités non soumises à la loi fédérale sont fixés à 25
-francs par année, sauf pour les personnes au bénéfice d'une autorisation fédérale.
-1
+<sup>2</sup> Les émoluments pour l’octroi, le renouvellement et le retrait d’une autorisation concernant les activités non soumises à la loi fédérale sont fixés comme suit:
 
-2.4 Registre des autorisations
-Art. 12
-1
+- a) autorisation cantonale d'exercer de Professeur de sports de neige (valable 2 ans):
+- b) autorisation cantonale d'exploiter une ESN (saisonnière):
+- c) autorisation cantonale d'exploiter d'un bureau de guides, d'escalade ou d'accompagnateurs en montagne (valable 1 an):
 
-Contenu
+## 2.4 Contrôle et sanctions
 
-Le registre contient les données suivantes:
+###### Art. 14 Contrôle
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> La CGAR est l'organe de contrôle chargé de vérifier le respect des obligations imposées par la LGAR, la présente ordonnance et l'arrêté y relatif.
 
-nom et prénom ou raison sociale du titulaire de l'autorisation;
-adresse postale;
-type d'autorisation;
-date d'échéance de l'autorisation;
-site Internet du titulaire de l'autorisation pour autant que ce dernier l'ait
-indiqué volontairement.
+<sup>2</sup> La CGAR peut organiser des contrôles auprès des titulaires d'une autorisation d'exercer ou d'exploiter en tout temps, y compris sur le terrain.
 
-Le registre est publié sur le site Internet du canton du Valais et une fois par
-an au Bulletin officiel. Il est tenu à jour par le service.
-2
+<sup>3</sup> Les contrôles portent notamment sur le respect:
 
-5
+- a) des exigences de qualification et de formation continue du personnel;
+- b) des conditions d'exploitation et de l'état du matériel;
+- c) de l'obligation de disposer d'une assurance responsabilité civile professionnelle valide et suffisante;
+- d) de la présence effective et active du personnel qualifié sur le terrain.
 
-935.200
-3 Formation initiale et formation continue
-Art. 13
+<sup>4</sup> Les personnes contrôlées sont tenues de collaborer avec la CGAR et de lui présenter immédiatement tous les documents requis (par ex.: attestations, contrats de travail, preuves de formation). Le personnel de contrôle est notamment habilité à exiger la présentation de ces documents ainsi que des plannings détaillés des moniteurs, des clients et des cours.
 
-Guide de montagne
+<sup>5</sup> Les plannings doivent être transmis sans délai, si possible dans un format électronique exploitable par l'autorité de contrôle (PDF ou un export de logiciel de gestion) ou à défaut sur papier; ils doivent impérativement faire apparaître l'identité complète des moniteurs, les horaires de travail et la discipline enseignée.
 
-Est guide de montagne la personne au bénéfice de l'une des formations
-suivantes:
-1
+<sup>6</sup> Le refus de coopérer, la rétention intentionnelle d'informations ou la transmission de documents partiels, illisibles ou dans un format non exploitable sont considérés comme des manquements graves et constituent un motif de sanction.
 
-a)
-b)
+###### Art. 15 Suspension immédiate de l'activité
 
-brevet fédéral de guide de montagne;
-licence de l'UIAGM.
+<sup>1</sup> L'opposition au contrôle ou le refus de collaborer au sens de l'article 14 alinéa 6 OGAR peut entraîner la suspension immédiate de l'activité.
 
-Art. 14
+<sup>2</sup> On entend par opposition au contrôle le fait que l'entreprise ou le professionnel contrôlés refuse à un agent de la CGAR l'accès à tout ou partie du lieu d'exercice ou des locaux considérés.
 
-Aspirant guide
+<sup>3</sup> On entend par refus de collaborer le fait que l'entreprise ou le professionnel contrôlés ne fournisse pas les documents et informations nécessaires à l'établissement des faits.
 
-Est aspirant guide de montagne, la personne au bénéfice du brevet provisoire d'aspirant guide délivré par l'ASGM.
-1
+<sup>4</sup> La suspension immédiate consiste en l'arrêt sans délai de l'activité de l'entreprise ou du professionnel sur le lieu de travail contrôlé.
 
-Art. 15
+###### Art. 16 Sanctions administratives
 
-Moniteur d'escalade
+<sup>1</sup> Le non-respect des conditions et obligations relatives à l'autorisation d'exercer ou d'exploiter entraîne des sanctions administratives.
 
-Est moniteur d'escalade la personne qui justifie d'un titre de "moniteur d'escalade avec brevet fédéral" au sens de l'article 43 LFPr ou d'un certificat de
-capacité étranger reconnu comme équivalent par le SEFRI.
-1
+<sup>2</sup> Le service peut prononcer les sanctions suivantes, en fonction de la gravité du manquement:
 
-Art. 16
+- a) l’avertissement;
+- b) la suspension immédiate de l'activité au sens de l'article 16 LGAR;
+- c) le retrait de l'autorisation d'exercer ou d'exploiter pour une durée déterminée ou définitive;
+- d) l'interdiction d'exercer ou d'exploiter l'activité;
 
-Professeur de sports de neige, professeur de ski alpin, de ski de
-fond, de snowboard et de télémark
+<sup>3</sup> L'agression, l'intimidation ou l'entrave physique à l'encontre des agents de la CGAR dans l'exercice de leurs fonctions est considérée comme une faute grave et justifie le retrait immédiat de l'autorisation d'exploiter de l'entreprise et de l'autorisation d'exercer du professionnel impliqué, sous réserves d’éventuelles poursuites pénales ou civiles.
 
-Est professeur de sports de neige, professeur de ski alpin, de ski de fond,
-de snowboard et de télémark, la personne au bénéfice de l'une des formations suivantes:
-1
+<sup>4</sup> En cas de retrait de l'autorisation, l'entreprise ou le professionnel doit cesser immédiatement toute activité soumise à la LGAR.
 
-a)
-b)
-c)
+<sup>5</sup> L'utilisation de publicité fausse ou trompeuse quant à l'existence, la nature ou la catégorie de l'autorisation requise, ainsi que sur les qualifications professionnelles ou les prestations offertes, constitue un manquement grave et donne lieu à l'application des sanctions prévues à l'alinéa 2 du présent article.
 
-brevet fédéral de professeur de sports de neige;
-brevet d'instructeur +VT+TR délivré par la SSSA;
-brevet d'instructeur de la SSBS.
+###### Art. 17 Mesures provisionnelles
 
-Le brevet fédéral de professeur de sports de neige permet l'enseignement
-de la discipline pour laquelle la personne a obtenu le brevet d'instructeur
-+VT+TR, et occasionnellement, pour la discipline pour laquelle elle a obtenu
-le module "deuxième engin".
-2
+<sup>1</sup> Le service peut en tout temps arrêter des mesures provisionnelles.
 
-Le brevet d'instructeur délivré par la SSBS permet uniquement l'enseignement du snowboard.
-3
+<sup>2</sup> Ces mesures sont prononcées après une pesée des divers intérêts en présence et doivent répondre à un intérêt public prépondérant.
 
-Le brevet d'instructeur +VT+TR de ski délivré par la SSSA permet uniquement l'enseignement du ski.
-4
+<sup>3</sup> Sous réserve de l’urgence, la personne physique, l’entreprise ou l’organisation doit avoir été préalablement informée des mesures envisagées la concernant et avoir eu l’occasion de se déterminer sur celles-ci.
 
-Le brevet d'instructeur +VT+TR de snowboard délivré par la SSSA permet
-uniquement l'enseignement du snowboard.
-5
+###### Art. 18 Amende
 
-6
+<sup>1</sup> La poursuite pénale et les amendes sont régies par les articles 17 et suivants LGAR.
 
-935.200
-Le brevet d'instructeur +VT+TR de télémark délivré par la SSSA permet
-uniquement l'enseignement du Télémark.
-6
+<sup>2</sup> Le service est compétent pour prononcer les amendes prévues à l’article 17 LGAR.
 
-Le brevet d'instructeur +VT+TR de ski de fond délivré par la SSSA permet
-uniquement l'enseignement du ski de fond.
-7
+## 2.5 Registre des autorisations
 
-Art. 17
+###### Art. 19 Contenu
 
-Accompagnateur de randonnée
+<sup>1</sup> Le registre contient les données suivantes:
 
-Est accompagnateur de randonnée la personne qui justifie d'un titre d'accompagnateur de randonnée avec brevet fédéral au sens de l'article 43 LFPr ou d'un certificat de capacité étranger reconnu comme équivalent par
-l'UIMLA.
-1
+- a) nom et prénom ou raison sociale du titulaire de l’autorisation;
+- b) localité;
+- c) type d’autorisation;
+- d) date d’échéance de l’autorisation;
+- e) site internet du titulaire de l’autorisation pour autant que ce dernier l’ait indiqué volontairement.
 
-Art. 18
+<sup>2</sup> Le registre est disponible en tout temps sur la plateforme informatique spécifique officielle. Périodiquement, l'information du nombre d'autorisations est publiée au Bulletin officiel.
 
-Guide ou moniteur de canyoning
+# 3 Formation initiale et formation continue
 
-Est guide ou moniteur de canyoning la personne au bénéfice de l'une des
-formations suivantes:
-1
+###### Art. 20 Guide de montagne
 
-a)
-b)
+<sup>1</sup> Est guide de montagne la personne au bénéfice de l'une des formations suivantes:
 
-brevet de moniteur de canyoning reconnu par le SEFRI;
-brevet de guide de montagne avec formation complémentaire en canyoning reconnu par l'ASGM et l'UIAGM.
+- a) brevet fédéral de guide de montagne;
+- b) licence de l’UIAGM.
 
-Art. 19
+###### Art. 21 Aspirant guide
 
-Rafting et descente en eaux vives
+<sup>1</sup> Est aspirant guide de montagne, la personne au bénéfice du brevet provisoire d'aspirant guide délivré par l'ASGM.
 
-Est guide ou moniteur de rafts, la personne au bénéfice d'une formation reconnue par le SEFRI.
-1
+###### Art. 22 Professeur d’escalade
 
-Art. 20
+<sup>1</sup> Est professeur d’escalade la personne qui justifie d'un titre de "professeur d’escalade avec brevet fédéral" au sens de l'article 43 de la loi fédérale sur la formation professionnelle (LFPr) ou d'un certificat de capacité étranger reconnu comme équivalent par le SEFRI.
 
-Cours de formation continue
+###### Art. 23 Professeur de sports de neige, professeur de ski alpin, de ski de fond, de snowboard et de télémark
 
-Les cours de formation continue sont les cours dispensés ou reconnus par
-leurs associations professionnelles respectives.
-1
+<sup>1</sup> Est professeur de sports de neige, professeur de ski alpin, de ski de fond, de snowboard et de télémark, la personne au bénéfice du Brevet fédéral de professeur de sports de neige.
 
-Les personnes soumises à autorisation ont l'obligation de suivre une formation continue selon l'article 15 de l'ordonnance fédérale.
-2
+###### Art. 24 Accompagnateur en montagne
 
-Art. 21
+<sup>1</sup> Est accompagnateur en montagne la personne qui justifie d'un titre d'accompagnateur en montagne avec brevet fédéral au sens de l'article 43 LFPr ou d'un certificat de capacité étranger reconnu comme équivalent par l'UIMLA.
 
-Contrat de prestations
+###### Art. 25 Guide ou moniteur de canyoning
 
-En l'absence d'offre de formation et de formation continue adéquate, le service confie l'exécution de la formation et la formation continue à des tiers par
-le biais de contrats de prestations.
-1
+<sup>1</sup> Est guide ou moniteur de canyoning la personne au bénéfice de l'une des formations suivantes:
 
-Le contrat de prestations précisera les types et les modalités de formation,
-de formation continue, d'examen et de recours.
-2
+- a) brevet de moniteur de canyoning reconnu par le SEFRI;
+- b) brevet de guide de montagne avec formation complémentaire en canyoning reconnu par l'ASGM et l'UIAGM.
 
-7
+###### Art. 26 Rafting et descente en eaux vives
 
-935.200
-4 Dispositions finales
-Art. 22
+<sup>1</sup> Est guide ou moniteur de rafts, la personne au bénéfice d'une formation reconnue par le SEFRI.
 
-Abrogations
+###### Art. 27 Cours de formation continue
 
-Sont abrogées toutes dispositions contraires à la présente ordonnance, en
-particulier l'ordonnance sur l'exercice des professions de guide de montagne, de professeur de sports de neige et d'accompagnateur en montagne,
-ainsi que sur l'offre commerciale d'activités sportives nécessitant des exigences élevées en matière de sécurité du 15 avril 2008.
-1
+<sup>1</sup> Les cours de formation continue sont les cours dispensés ou reconnus par leurs associations professionnelles respectives.
 
-Art. 23
+<sup>2</sup> Les personnes soumises à autorisation ont l'obligation de suivre une formation continue selon l'article 7 LRisque et l'article 19 de l’ordonnance fédérale sur les guides de montagne et les organisateurs d’autres activités à risque (ORisque).
 
-Entrée en vigueur
+###### Art. 28 Contrats de prestations
 
-La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueur le 1er janvier 2014.
-1
+<sup>1</sup> En l'absence d'offre de formation et de formation continue adéquate, le service confie l'exécution de la formation et la formation continue à des tiers par le biais de contrats de prestations.
 
-A1 Annexe 1
-Art. A1-1
+<sup>2</sup> Le contrat de prestations précisera les types et les modalités de formation, de formation continue, d'examen et de recours.
 
-Lexique
+# 4 Traitement des données personnelles
 
-1
+###### Art. 29 Traitement des données personnelles
 
-Abréviation Signification
-ASGM
+<sup>1</sup> Le service est fondé à obtenir auprès des professionnels, les documents, les renseignements et les données personnelles nécessaires à l’application de la présente ordonnance ainsi qu’à les traiter.
 
-Association suisse des guides de montagne
+<sup>2</sup> Le service est autorisé à publier l’identité, la localité, le site Internet et l’autorisation d’exercer des professionnels.
 
-ISIA
+<sup>3</sup> Les données des personnes morales peuvent être collectées, traitées selon les mêmes conditions qu'au premier alinéa du présent article. La raison sociale, la localité, le site Internet et les autorisations d'exploiter des personnes morales peuvent être publiés par le service.
 
-International Ski Instructors Association
+# 5 Voies de droit
 
-J+S
+###### Art. 30 Voies de droit
 
-Jeunesse & Sport
+<sup>1</sup> Les décisions du service peuvent faire l'objet d'une réclamation écrite et motivée auprès de ce dernier dans les 30 jours dès leur notification.
 
-LFPr
+<sup>2</sup> La décision sur réclamation est susceptible de recours auprès du Conseil d'Etat dans les 30 jours dès sa notification, sous réserve de l’alinéa 4.
 
-Loi fédérale sur la formation professionnelle
+<sup>3</sup> La procédure est au surplus régie par la loi sur la procédure et la juridiction administratives (LPJA).
 
-SEFRI
+<sup>4</sup> Un recours au Tribunal cantonal peut être déposé contre les amendes prévues à l’article 18 OGAR , conformément à l’article 11 alinéa 3 de la loi d’application du code de procédure pénale (LACPP).
 
-Secrétariat d'état à la formation, la recherche et l'innovation
+# 6 Disposition d'application
 
-SSBS
+###### Art. 31 Disposition d'application
 
-Association suisse des écoles de snowboard
+<sup>1</sup> Le Conseil d'Etat édicte un arrêté précisant l'application de la présente ordonnance.
 
-SSSA
+<sup>2</sup> Cet arrêté détaille notamment les conditions d'octroi et de renouvellement des autorisations d'exercer et d'exploiter, ainsi que les modalités de contrôle par la CGAR.
 
-Swiss Snow Sports Association
+# 7 Dispositions transitoires
 
-TR
+###### Art. 32 Dispositions transitoires relatives aux professeurs de sports de neige (PSN)
 
-module Tourisme et loi dans les sports de neige
+<sup>1</sup> Les personnes qui, avant le 1<sup>er</sup> janvier 2026, étaient titulaires de la formation de professeur de sports de neige ou de l'une des formations équivalentes reconnues par le canton selon l'ancien droit (notamment le Brevet d'instructeur +VT+TR délivré par la SSSA ou le Brevet d'instructeur de la SSBS), conservent le droit d'obtenir ou de renouveler leur autorisation cantonale d'exercer pour les activités soumises et non soumises à la loi fédérale, pour autant qu'elles remplissent les conditions de perfectionnement et d'assurance responsabilité civile exigées par l'ancien droit.
 
-UIAGM
+<sup>2</sup> Pour l'application de l'article 7 alinéa 4 OGAR, les titulaires d'une autorisation cantonale d'exercer délivrée en vertu du présent alinéa sont comptabilisés dans le pourcentage de 20 pour cent de professionnels formés.
 
-Union internationale des associations de guides de montagne
+<sup>3</sup> Les professionnels qui ont obtenu le titre de "Level 3" (moniteur de sports de neige) après le 1<sup>er</sup> janvier 2026 peuvent solliciter une autorisation cantonale d'exercer. Cette autorisation n'est délivrée qu'une seule fois dès la date de la demande, pour une durée de 2 ans, non renouvelable. À l'échéance de ce délai, le professionnel doit solliciter une nouvelle autorisation d'exercer en suivant la voie standard par l'obtention du Brevet fédéral pour être à nouveau comptabilisé dans le quota des 20 pour cent visé à l'article 7 alinéa 4 OGAR.
 
-UIMLA
+# A1 Annexe 1
 
-Union internationale des associations d'accompagnateurs en
-montagne
+###### Art. A1-1 Lexique
 
-VT
+<sup>1</sup> L'annexe 1 fait partie intégrante de la présente ordonnance et définit les abréviations utilisées dans la présente ordonnance:
 
-module Hors-piste et randonnée
+| Abréviation | Signification |
+|---|---|
+| ASGM | Association suisse des guides de montagne |
+| ISIA | International Ski Instructors Association |
+| J + S | Jeunesse & Sport |
+| LFPr | Loi fédérale sur la formation professionnelle |
+| LRisque | Loi fédérale sur les guides de montagne et les organisateurs d’autres activités à risque |
+| ORrisque | Ordonnance fédérale sur les guides de montagne et les organisateurs d’autres activités à risque |
+| SEFRI | Secrétariat d'état à la formation, la recherche et l'innovation |
+| SSBS | Association suisse des écoles de snowboard |
+| SSSA | Swiss Snowsports Association |
+| TR | module Tourisme et loi dans les sports de neige |
+| UIAGM | Union internationale des associations de guides de montagne |
+| UIMLA | Union of International Mountain Leaders Associations |
+| VT | module Hors-piste et randonnée |
 
-8
+RCV RO/AGS 2026-072
 
-935.200
+# Tableau des modifications par date de décision
 
-Tableau des modifications par date de décision
-Adoption
-18.12.2013
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 17.06.2026 | 01.09.2026 | Acte législatif | première version | RO/AGS 2026-072 |
 
-Entrée en vigueur
-01.01.2014
+# Tableau des modifications par disposition
 
-Elément
-Acte législatif
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 17.06.2026 | 01.09.2026 | première version | RO/AGS 2026-072 |
 
-Modification
-première version
-
-Source publication
-BO/Abl. 52/2013
-
-9
-
-935.200
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-
-10
-
-Adoption
-18.12.2013
-
-Entrée en vigueur
-01.01.2014
-
-Modification
-première version
-
-Source publication
-BO/Abl. 52/2013
+[^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
