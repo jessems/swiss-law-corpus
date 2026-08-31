@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.402"
 title: "Reglement über die verschiedenen Einrichtungen für die Jugend"
 lang: "fr"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245478/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262117/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19305"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Règlement
 sur les différentes structures en faveur de la
 jeunesse *
 (RDSJe)
-du 09.05.2001 (état 01.09.2024)
+du 09.05.2001 (état 01.09.2026)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 alinéa 1 de la Constitution cantonale;
@@ -178,9 +178,9 @@ Art. 4c *
 
 Composition
 
-Le Parlement des jeunes se compose de 60 membres issus des différents
+Le Parlement des jeunes se compose de 65 membres issus des différents
 établissements de formation du secondaire II, élus pour un mandat de 2 ans,
-selon une répartition au prorata du nombre d’élèves.
+selon une répartition au prorata du nombre d’élèves. *
 1
 
 Les membres sont élus par les personnes en formation selon un dispositif
@@ -1596,6 +1596,12 @@ Art. 4f al. 3
 
 abrogé
 
+26.08.2026 01.09.2026
+
+Art. 4c al. 1
+
+modifié
+
 Source
 publication
 RO/AGS 2023104
@@ -1619,6 +1625,7 @@ RO/AGS 2023104
 RO/AGS 2023104
 RO/AGS 2024090
 RO/AGS 2024090
+RO/AGS 2026108
 
 23
 
@@ -1661,6 +1668,10 @@ Art. 4b
 Art. 4c
 
 08.11.2023 01.09.2023
+
+Art. 4c al. 1
+
+26.08.2026 01.09.2026
 
 Art. 4d
 
@@ -1722,10 +1733,6 @@ Art. 10 al. 1, b)
 
 08.11.2023 01.09.2023
 
-Art. 10 al. 1, j)
-
-08.11.2023 01.09.2023
-
 24
 
 Source
@@ -1747,6 +1754,8 @@ introduit
 RO/AGS 2023104
 introduit
 RO/AGS 2023104
+modifié
+RO/AGS 2026108
 introduit
 RO/AGS 2023104
 introduit
@@ -1777,8 +1786,6 @@ modifié
 RO/AGS 2023104
 modifié
 RO/AGS 2023104
-modifié
-RO/AGS 2023104
 
 850.402
 Elément
@@ -1786,6 +1793,12 @@ Elément
 Adoption
 
 Entrée en vigueur Modification
+
+Art. 10 al. 1, j)
+
+08.11.2023 01.09.2023
+
+modifié
 
 Art. 10 al. 1, k)
 
@@ -1943,12 +1956,6 @@ Art. 20 al. 1, c)
 
 modifié
 
-Art. 21
-
-08.11.2023 01.09.2023
-
-abrogé
-
 Source
 publication
 RO/AGS 2023104
@@ -1985,6 +1992,12 @@ RO/AGS 2023104
 Elément
 
 Adoption
+
+Art. 21
+
+08.11.2023 01.09.2023
+
+abrogé
 
 Art. 22
 
@@ -2118,6 +2131,7 @@ Entrée en vigueur Modification
 
 Source
 publication
+RO/AGS 2023104
 RO/AGS 2023104
 RO/AGS 2023104
 RO/AGS 2023104

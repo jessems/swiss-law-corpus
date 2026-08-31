@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.402"
 title: "Reglement über die verschiedenen Einrichtungen für die Jugend"
 lang: "de"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245478/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19305"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement
 über die verschiedenen Einrichtungen für die
 Jugend *
 (RüvEJ)
-vom 09.05.2001 (Stand 01.09.2024)
+vom 09.05.2001 (Stand 01.09.2026)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 1 der Kantonsverfassung;
@@ -172,10 +172,10 @@ Art. 4c *
 
 Zusammensetzung
 
-Das Jugendparlament setzt sich aus 60 Mitgliedern aus den verschiedenen
+Das Jugendparlament setzt sich aus 65 Mitgliedern aus den verschiedenen
 Bildungseinrichtungen der Sekundarstufe II zusammen, die für ein 2-jähriges
 Mandat gewählt werden und deren Verteilung im Verhältnis zur Anzahl
-Schülerinnen und Schüler erfolgt.
+Schülerinnen und Schüler erfolgt. *
 1
 
 Die Mitglieder werden von den Personen in Ausbildung jeweils nach einem
@@ -1438,6 +1438,7 @@ Beschluss
 08.11.2023
 21.08.2024
 21.08.2024
+26.08.2026
 
 22
 
@@ -1464,6 +1465,7 @@ Inkrafttreten
 01.09.2023
 01.09.2024
 01.09.2024
+01.09.2026
 
 Element
 Art. 23
@@ -1488,6 +1490,7 @@ Art. 33c
 Art. 33d
 Art. 4f Abs. 2
 Art. 4f Abs. 3
+Art. 4c Abs. 1
 
 Änderung
 aufgehoben
@@ -1512,6 +1515,7 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+geändert
 
 Quelle Publikation
 RO/AGS 2023-104
@@ -1536,6 +1540,7 @@ RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2024-090
 RO/AGS 2024-090
+RO/AGS 2026-108
 
 850.402
 
@@ -1550,6 +1555,7 @@ Titel 1a
 Art. 4a
 Art. 4b
 Art. 4c
+Art. 4c Abs. 1
 Art. 4d
 Art. 4e
 Art. 4f
@@ -1591,7 +1597,6 @@ Titel 4.2
 Art. 20
 Art. 20 Abs. 1, a)
 Art. 20 Abs. 1, b)
-Art. 20 Abs. 1, c)
 
 Beschluss
 09.05.2001
@@ -1603,12 +1608,12 @@ Beschluss
 08.11.2023
 08.11.2023
 08.11.2023
+26.08.2026
 08.11.2023
 08.11.2023
 08.11.2023
 21.08.2024
 21.08.2024
-08.11.2023
 08.11.2023
 08.11.2023
 08.11.2023
@@ -1656,12 +1661,12 @@ Inkrafttreten
 01.09.2023
 01.09.2023
 01.09.2023
+01.09.2026
 01.09.2023
 01.09.2023
 01.09.2023
 01.09.2024
 01.09.2024
-01.09.2023
 01.09.2023
 01.09.2023
 01.09.2023
@@ -1709,6 +1714,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1748,7 +1754,6 @@ geändert
 geändert
 aufgehoben
 Titel geändert
-geändert
 geändert
 geändert
 
@@ -1762,12 +1767,12 @@ RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2023-104
+RO/AGS 2026-108
 RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2024-090
 RO/AGS 2024-090
-RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2023-104
@@ -1809,6 +1814,7 @@ RO/AGS 2023-104
 
 850.402
 Element
+Art. 20 Abs. 1, c)
 Art. 21
 Art. 22
 Art. 23
@@ -1857,6 +1863,7 @@ Beschluss
 08.11.2023
 08.11.2023
 08.11.2023
+08.11.2023
 
 Inkrafttreten
 01.09.2023
@@ -1881,8 +1888,10 @@ Inkrafttreten
 01.09.2023
 01.09.2023
 01.09.2023
+01.09.2023
 
 Änderung
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1907,6 +1916,7 @@ eingefügt
 eingefügt
 
 Quelle Publikation
+RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2023-104
 RO/AGS 2023-104
