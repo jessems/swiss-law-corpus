@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.052"
 title: "Verordnung über die Zentrale Personenverwaltung"
 lang: "de"
-version: "2024-11-01"
-source: "https://www.lexfind.ch/tolv/253869/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262078/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33371"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Zentrale Personenverwaltung (ZPV V)
-vom 20.01.2021 (Stand 01.11.2024)
+vom 20.01.2021 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 215 des Steuergesetzes vom 21. Mai 2000 (StG)1) und die
@@ -29,7 +29,8 @@ Art. 1 Gegenstand
 Diese Verordnung regelt den Bestand und Betrieb der Zentralen Personenverwaltung (ZPV).
 Art. 2 Geltungsbereich
 1
-Diese Verordnung gilt für die Behörden nach Artikel 2 Absatz 6 des Datenschutzgesetzes vom 19. Februar 1986 (KDSG)3).
+Diese Verordnung gilt für die Behörden nach Artikel 2 Absatz 1 Buchstabe i
+des Kantonalen Datenschutzgesetzes vom 3. Dezember 2025 (KDSG)3). *
 2
 
 Diese Behörden sind entweder Lieferantinnen und Lieferanten oder Bezügerinnen und Bezüger von Personendaten der ZPV.
@@ -68,7 +69,7 @@ kantonalen und kommunalen Behörden nach Anhang 2 im Abruf- oder Meldeverfahren.
 3
 
 Zulässig ist auch eine Bearbeitung und Bekanntgabe von Personendaten für
-Forschung, Praxisbildung, Statistik oder Planung nach Artikel 15 KDSG.
+Forschung, Praxisbildung, Statistik oder Planung nach Artikel 17 KDSG. *
 Art. 5 Betrieb und Verantwortung
 1
 Die Steuerverwaltung betreibt die ZPV und trägt damit die Verantwortung
@@ -120,11 +121,11 @@ diese bestimmten Profilen (Basisprofil, Standardprofile) zu.
 2
 
 Das Basisprofil (Profil Nr. 0) enthält keine besonders schützenswerten Personendaten und keine Funktionalitäten, die ein Profiling ermöglichen oder in
-anderer Form besonders schützenswerte Personendaten erzeugen können.
+anderer Form besonders schützenswerte Personendaten erzeugen können. *
 3
 
 Die Standardprofile (Profile Nr. 1 bis 9) können auch besonders schützenswerte Personendaten oder mittels Funktionalitäten generierte Personenprofile
-enthalten.
+enthalten. *
 4
 
 In der ZPV wird die Versichertennummer nach dem Bundesgesetz vom 20.
@@ -145,8 +146,8 @@ zugeteilt werden und
 b
 welche Behördenmitglieder bei der Steuerverwaltung die Eröffnung, Änderung und Aufhebung von Benutzerkonten beantragen können.
 2
-Die Berechtigungsregeln sind vor dem Erlass der zuständigen Datenschutzaufsichtsstelle zur Stellungnahme vorzulegen (Art. 11 Abs. 1 PDSG) und das
-Datum der Stellungnahme ist in den Berechtigungsregeln zu vermerken.
+Die Berechtigungsregeln sind vor dem Erlass der zuständigen Datenschutzbehörde zur Stellungnahme vorzulegen (Art. 11 Abs. 1 PDSG) und das Datum
+der Stellungnahme ist in den Berechtigungsregeln zu vermerken. *
 
 4)
 
@@ -170,10 +171,10 @@ das ganze Kantonsgebiet bereitgestellt werden.
 
 Die ZPV historisiert die Personendaten.
 
-Art. 13 Besonders schützenswerte Personendaten
+Art. 13 Besonders schützenswerte Personendaten *
 1
 In der ZPV werden die folgenden besonders schützenswerten Personendaten
-(Art. 3 KDSG) geführt:
+(Art. 2 Absatz 1 Buchstabe c KDSG) geführt: *
 a
 b
 c
@@ -186,7 +187,7 @@ der Personenidentifikator einer Beiständin oder eines Beistandes bei Volljähri
 Art. 14 Funktionalitäten
 1
 Die ZPV umfasst folgende Funktionalitäten, die ein Profiling ermöglichen oder
-die in anderer Form besonders schützenswerte Personendaten erzeugen können:
+die in anderer Form besonders schützenswerte Personendaten erzeugen können: *
 a
 b
 c
@@ -206,10 +207,10 @@ SR 210
 152.052
 
 Art. 15 Bearbeitung von besonders schützenswerten Personendaten und
-Einsatz von Funktionalitäten
+Einsatz von Funktionalitäten *
 1
 Die Bearbeitung von besonders schützenswerten Personendaten und der
-Einsatz der Funktionalitäten sind zulässig, soweit es die Erfüllung der gesetzlichen Aufgaben zwingend erfordert.
+Einsatz der Funktionalitäten sind zulässig, soweit es die Erfüllung der gesetzlichen Aufgaben zwingend erfordert. *
 
 3 Organisation
 Art. 16 Informationssicherheit und Datenschutz
@@ -269,12 +270,12 @@ Für Systeme, die Personendaten mit der ZPV austauschen, können unpersönliche 
 Die Benutzerkonten sind im Rahmen der Berechtigungen der jeweiligen Behörde mit Zugriffsmöglichkeiten in der Form von Detailprofilen verbunden.
 Art. 19 Datenbekanntgabe nach KDSG
 1
-Die Steuerverwaltung kann einzelfallweise im Rahmen der Amtshilfe nach Artikel 10 und für Forschung, Praxisbildung, Statistik oder Planung nach Artikel
-15 KDSG Personendaten aus der ZPV bekannt geben.
+Die Steuerverwaltung kann einzelfallweise im Rahmen der Amtshilfe nach Artikel 14 und für Forschung, Praxisbildung, Statistik oder Planung nach Artikel
+17 KDSG Personendaten aus der ZPV bekannt geben. *
 2
 
-Die Datenbekanntgabe nach Artikel 15 KDSG ist nur gestattet, wenn die Datenempfängerinnen und Datenempfänger in einer Verfügung ausreichend zur
-Informationssicherheit und zum Datenschutz verpflichtet werden.
+Die Datenbekanntgabe nach Artikel 17 KDSG ist nur gestattet, wenn die Datenempfängerinnen und Datenempfänger in einer Verfügung ausreichend zur
+Informationssicherheit und zum Datenschutz verpflichtet werden. *
 Art. 20 Datenlieferung
 1
 Die Nutzung der ZPV erfolgt
@@ -345,14 +346,77 @@ Element
 Erlass
 Anhang 2
 
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+
+Art. 2 Abs. 1
+Art. 4 Abs. 3
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 11 Abs. 2
+Art. 13
+Art. 13 Abs. 1
+Art. 14 Abs. 1
+Art. 15
+Art. 15 Abs. 1
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+
 Änderung
 Erstfassung
 Name und Inhalt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
 21-007
 24-045
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
 
 9
 
@@ -361,23 +425,83 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1
+Art. 4 Abs. 3
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 11 Abs. 2
+Art. 13
+Art. 13 Abs. 1
+Art. 14 Abs. 1
+Art. 15
+Art. 15 Abs. 1
+Art. 19 Abs. 1
+Art. 19 Abs. 2
 Anhang 2
 
 Beschluss
 20.01.2021
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 18.09.2024
 
 Inkrafttreten
 01.03.2021
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.11.2024
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 Name und Inhalt
 geändert
 
 BAG-Fundstelle
 21-007
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
 24-045
 
 1
