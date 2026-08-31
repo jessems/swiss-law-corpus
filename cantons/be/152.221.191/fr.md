@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau- und Verkehrsdirektion"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258048/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262050/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction des travaux publics et des
 transports * (Ordonnance d'organisation DTT, OO DTT)
-du 18.10.1995 (état au 01.01.2026)
+du 18.10.1995 (état au 01.09.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2 et 50 alinéa 1, lettre b
@@ -180,8 +180,8 @@ sous réserve de l'article 15;
 d
 fournit une assistance juridique aux offices et coordonne l'application du
 droit;
-e * est l’interlocuteur du Secrétariat général et des offices pour les questions
-relatives à la protection des données.
+e * assume les tâches de conseiller à la protection des données pour toutes
+les questions de cet ordre à l'égard du Secrétariat général et des offices.
 2
 Dans les affaires où l'Office juridique aurait à instruire un éventuel recours,
 tout conseil ou toute intervention lui sont interdits.
@@ -818,6 +818,7 @@ Décision
 26.11.2025
 26.11.2025
 26.11.2025
+24.06.2026
 
 10
 Entrée en vigueur
@@ -833,6 +834,7 @@ Entrée en vigueur
 01.01.2026
 01.01.2026
 01.01.2026
+01.09.2026
 
 Elément
 
@@ -852,6 +854,7 @@ Art. 2 al. 3
 Art. 3 al. 1, a
 Art. 3 al. 1, b
 Art. 3 al. 2
+Art. 7 al. 1, e
 
 abrogé
 modifié
@@ -865,6 +868,7 @@ modifié
 abrogé
 abrogé
 modifié
+modifié
 
 19-057
 19-057
@@ -878,6 +882,7 @@ modifié
 25-110
 25-110
 25-110
+26-047
 
 11
 
@@ -1121,6 +1126,7 @@ Art. 7 al. 1, c
 Art. 7 al. 1, c
 Art. 7 al. 1, e
 Art. 7 al. 1, e
+Art. 7 al. 1, e
 Art. 8
 Art. 8
 Art. 9
@@ -1153,7 +1159,6 @@ Art. 13
 Art. 14 al. 1, a
 Art. 14 al. 1, a
 Art. 14 al. 1, c
-Art. 14 al. 1, d
 
 26.11.2025
 10.11.1999
@@ -1166,6 +1171,7 @@ Art. 14 al. 1, d
 23.10.2019
 20.10.2004
 23.10.2019
+24.06.2026
 23.10.2013
 23.10.2019
 26.01.2005
@@ -1198,7 +1204,6 @@ Art. 14 al. 1, d
 29.10.2014
 18.01.2017
 29.10.2014
-29.10.2014
 
 Entrée en vigueur
 01.01.2026
@@ -1212,6 +1217,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2005
 01.01.2020
+01.09.2026
 01.01.2014
 01.01.2020
 01.04.2005
@@ -1244,7 +1250,6 @@ Entrée en vigueur
 01.01.2015
 01.03.2017
 01.01.2015
-01.01.2015
 
 Modification
 
@@ -1262,6 +1267,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 titre modifié
@@ -1293,7 +1299,6 @@ modifié
 modifié
 modifié
 modifié
-abrogé
 
 25-110
 00-1
@@ -1306,6 +1311,7 @@ abrogé
 19-057
 04-86
 19-057
+26-047
 13-84
 19-057
 05-11
@@ -1338,7 +1344,6 @@ abrogé
 14-100
 17-004
 14-100
-14-100
 
 13
 
@@ -1348,6 +1353,7 @@ Elément
 
 Décision
 
+Art. 14 al. 1, d
 Art. 14 al. 1, f
 Art. 14 al. 1, f
 Art. 14 al. 1, g
@@ -1361,6 +1367,7 @@ Art. 16 al. 1, c
 Annexe 1
 Annexe 1
 
+29.10.2014
 05.11.2014
 17.02.2016
 17.02.2016
@@ -1375,6 +1382,7 @@ Annexe 1
 23.10.2019
 
 Entrée en vigueur
+01.01.2015
 01.01.2015
 01.04.2016
 01.04.2016
@@ -1392,6 +1400,7 @@ Modification
 
 Référence ROB
 
+abrogé
 introduit
 modifié
 introduit
@@ -1405,6 +1414,7 @@ modifié
 Contenu modifié
 Contenu modifié
 
+14-100
 14-109
 16-019
 16-019

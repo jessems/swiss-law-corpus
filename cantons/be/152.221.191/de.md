@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau- und Verkehrsdirektion"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258048/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Bau- und Verkehrsdirektion *
 (Organisationsverordnung BVD, OrV BVD)
-vom 18.10.1995 (Stand 01.01.2026)
+vom 18.10.1995 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, Artikel 25 Absatz 2a, Artikel 25a Absatz 2
@@ -182,8 +182,7 @@ b * leitet die Beschwerdeverfahren für die Direktion und den Regierungsrat;
 c * vertritt die Direktion und den Regierungsrat im Geschäftsbereich der Bauund Verkehrsdirektion vor kantonalen und eidgenössischen Verwaltungsjustizbehörden und Gerichten, unter Vorbehalt von Art 15;
 d
 leistet den Ämtern rechtliche Unterstützung und koordiniert die Rechtsanwendung;
-e * ist Anlaufstelle für Datenschutzfragen des Generalsekretariats und der
-Ämter.
+e * nimmt die Aufgaben der Datenschutzberaterin oder des Datenschutzberaters für Datenschutzfragen des Generalsekretariats und der Ämter wahr.
 2
 In Geschäften, in denen dem Rechtsamt im Beschwerdefall die Instruktion
 des Verfahrens obliegen würde, ist ihm jede Mitwirkung oder Beratung untersagt.
@@ -804,6 +803,7 @@ Beschluss
 26.11.2025
 26.11.2025
 26.11.2025
+24.06.2026
 
 10
 Inkrafttreten
@@ -816,6 +816,7 @@ Inkrafttreten
 01.01.2026
 01.01.2026
 01.01.2026
+01.09.2026
 
 Element
 Art. 10 Abs. 1, e
@@ -827,6 +828,7 @@ Art. 2 Abs. 3
 Art. 3 Abs. 1, a
 Art. 3 Abs. 1, b
 Art. 3 Abs. 2
+Art. 7 Abs. 1, e
 
 Änderung
 geändert
@@ -837,6 +839,7 @@ Inhalt geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 
 BAG-Fundstelle
@@ -849,6 +852,7 @@ BAG-Fundstelle
 25-110
 25-110
 25-110
+26-047
 
 11
 
@@ -1086,6 +1090,7 @@ Art. 7 Abs. 1, c
 Art. 7 Abs. 1, c
 Art. 7 Abs. 1, e
 Art. 7 Abs. 1, e
+Art. 7 Abs. 1, e
 Art. 8
 Art. 8
 Art. 9
@@ -1121,7 +1126,6 @@ Art. 14 Abs. 1, c
 Art. 14 Abs. 1, d
 Art. 14 Abs. 1, f
 Art. 14 Abs. 1, f
-Art. 14 Abs. 1, g
 
 12
 Beschluss
@@ -1134,6 +1138,7 @@ Beschluss
 23.10.2019
 20.10.2004
 23.10.2019
+24.06.2026
 23.10.2013
 23.10.2019
 26.01.2005
@@ -1169,7 +1174,6 @@ Beschluss
 29.10.2014
 05.11.2014
 17.02.2016
-17.02.2016
 
 Inkrafttreten
 01.01.1998
@@ -1181,6 +1185,7 @@ Inkrafttreten
 01.01.2020
 01.01.2005
 01.01.2020
+01.09.2026
 01.01.2014
 01.01.2020
 01.04.2005
@@ -1216,7 +1221,6 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.04.2016
-01.04.2016
 
 Änderung
 geändert
@@ -1229,6 +1233,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 Titel geändert
@@ -1263,7 +1268,6 @@ geändert
 aufgehoben
 eingefügt
 geändert
-eingefügt
 
 BAG-Fundstelle
 97-54
@@ -1275,6 +1279,7 @@ BAG-Fundstelle
 19-057
 04-86
 19-057
+26-047
 13-84
 19-057
 05-11
@@ -1310,10 +1315,10 @@ BAG-Fundstelle
 14-100
 14-109
 16-019
-16-019
 
 13
 Element
+Art. 14 Abs. 1, g
 Art. 15
 Art. 15 Abs. 1
 Art. 15 Abs. 2
@@ -1326,6 +1331,7 @@ Anhang 1
 
 152.221.191
 Beschluss
+17.02.2016
 26.10.2005
 23.10.2019
 18.01.2017
@@ -1337,6 +1343,7 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.04.2016
 01.01.2006
 01.01.2020
 01.03.2017
@@ -1348,6 +1355,7 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1359,6 +1367,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+16-019
 05-129
 19-057
 17-004
