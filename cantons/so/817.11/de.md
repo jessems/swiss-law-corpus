@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "817.11"
 title: "Spitalgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/817.11/versions/5466/show_as_json"
+version: "2026-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/817.11/versions/5664/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15460"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Spitalgesetz
 
 (SpiG)
 
-Vom 12.05.2004 (Stand 01.07.2024)
+Vom 12.05.2004 (Stand 01.09.2026)
 
 Der Kantonsrat von Solothurn
 
@@ -107,7 +107,7 @@ beschliesst:
 
 ###### § 3<sup>quinquies</sup>\* Aus- und Weiterbildung
 
-<sup>1</sup> Die auf der Spitalliste aufgeführten Spitäler mit innerkantonalem Standort sind verpflichtet, sich angemessen an der Aus- und Weiterbildung der nicht-universitären Gesundheitsberufe zu beteiligen. Der Regierungsrat kann beschliessen, dass der Vollzug der Aus- und Weiterbildungsverpflichtung für die Jahre 2024 und 2025 ganz oder teilweise ausgesetzt wird oder in bestimmten Bereichen von den rechtlichen Vorgaben betreffend die Aus- und Weiterbildungsverpflichtung abgewichen werden darf.\*
+<sup>1</sup> Die auf der Spitalliste aufgeführten Spitäler mit innerkantonalem Standort sind verpflichtet, sich angemessen an der Aus- und Weiterbildung der nicht-universitären Gesundheitsberufe zu beteiligen. Der Regierungsrat kann beschliessen, dass der Vollzug der Aus- und Weiterbildungsverpflichtung für die Jahre 2024, 2025, 2026 und 2027 ganz oder teilweise ausgesetzt wird oder in bestimmten Bereichen von den rechtlichen Vorgaben betreffend die Aus- und Weiterbildungsverpflichtung abgewichen werden darf.\*
 
 <sup>2</sup> Der Umfang der Aus- und Weiterbildungsverpflichtung wird insbesondere unter Berücksichtigung der Grösse und des Angebots des Betriebs sowie im Verhältnis zum Bedarf festgelegt.\*
 
@@ -133,6 +133,21 @@ beschliesst:
 <sup>5</sup> Übertrifft ein Spital die festgelegte Aus- und Weiterbildungsleistung, erhält es einen Beitrag aus dem Ausgleichsfonds.\*
 
 <sup>6</sup> Überschüsse im Ausgleichsfonds können für die Finanzierung von Massnahmen und Projekten zugunsten der nicht-universitären Gesundheitsberufe im Kanton Solothurn eingesetzt werden.\*
+
+###### § 3<sup>sexies</sup><sup>bis</sup>\* Mitwirkungspflichten und Datenaustausch
+
+<sup>1</sup> Die Betriebe sind verpflichtet:
+
+- a) dem Departement und den mit Vollzugsaufgaben nach diesem Gesetz betrauten Fachorganisationen und Branchenverbänden die für die Festlegung der Aus- und Weiterbildungsleistung und der Ausgleichszahlung sowie die weiteren für den Vollzug der Aus- und Weiterbildungsverpflichtung erforderlichen Daten unentgeltlich und elektronisch zur Verfügung zu stellen und
+- b) für den Datenaustausch mit den Vollzugsbehörden gemäss Buchstabe a ausschliesslich die vom Kanton betriebene Webapplikation, mit welcher die Aus- und Weiterbildungsverpflichtung abgewickelt wird, zu verwenden, wobei das Departement in besonderen Fällen Ausnahmen vorsehen kann.
+
+<sup>2</sup> Bei Nichterfüllung oder nicht ordnungsgemässer Erfüllung der Pflichten gemäss Absatz 1 trotz Mahnung kann das Departement eine Festlegung gemäss pflichtgemässem Ermessen vornehmen. In diesem Rahmen können Erfahrungswerte und die Entwicklungen in den Vorjahren berücksichtigt werden.
+
+<sup>3</sup> Es kann bei Nichterfüllung oder nicht ordnungsgemässer Erfüllung der Pflichten gemäss Absatz 1 trotz Mahnung zudem eine Ordnungsbusse bis zu 1'000 Franken erheben.
+
+<sup>4</sup> Das Departement kann von den Berufsbildungszentren pro Betrieb die Anzahl Lernender der Sekundarstufe II und die Anzahl Studierender der Tertiärstufe elektronisch erheben.
+
+<sup>5</sup> Der Datenaustausch gemäss den Absätzen 1 und 3 kann im Rahmen eines elektronischen Abrufverfahrens erfolgen.
 
 ###### § 3<sup>septies</sup>\* Pflegefachpersonen der Tertiärstufe
 
@@ -452,6 +467,8 @@ GS 99, 127
 | 15.05.2024 | 01.07.2024 | § 3<sup>sexies</sup> Abs. 6 | eingefügt | GS 2024, 13 |
 | 15.05.2024 | 01.07.2024 | § 3<sup>septies</sup> | eingefügt | GS 2024, 13 |
 | 15.05.2024 | 01.07.2024 | § 22<sup>ter</sup> | eingefügt | GS 2024, 13 |
+| 05.05.2026 | 01.09.2026 | § 3<sup>quinquies</sup> Abs. 1 | geändert | GS 2026, 16 |
+| 05.05.2026 | 01.09.2026 | § 3<sup>sexies</sup><sup>bis</sup> | eingefügt | GS 2026, 16 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -490,6 +507,7 @@ GS 99, 127
 | § 3<sup>quater</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
 | § 3<sup>quinquies</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 35 |
 | § 3<sup>quinquies</sup> Abs. 1 | 15.05.2024 | 01.07.2024 | geändert | GS 2024, 13 |
+| § 3<sup>quinquies</sup> Abs. 1 | 05.05.2026 | 01.09.2026 | geändert | GS 2026, 16 |
 | § 3<sup>quinquies</sup> Abs. 2 | 15.05.2024 | 01.07.2024 | geändert | GS 2024, 13 |
 | § 3<sup>quinquies</sup> Abs. 2<sup>bis</sup> | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
 | § 3<sup>sexies</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 35 |
@@ -498,6 +516,7 @@ GS 99, 127
 | § 3<sup>sexies</sup> Abs. 4 | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
 | § 3<sup>sexies</sup> Abs. 5 | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
 | § 3<sup>sexies</sup> Abs. 6 | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
+| § 3<sup>sexies</sup><sup>bis</sup> | 05.05.2026 | 01.09.2026 | eingefügt | GS 2026, 16 |
 | § 3<sup>septies</sup> | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
 | § 4 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
 | § 5 Abs. 1 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
