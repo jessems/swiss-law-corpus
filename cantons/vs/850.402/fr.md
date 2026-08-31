@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.402"
 title: "Reglement über die verschiedenen Einrichtungen für die Jugend"
 lang: "fr"
-version: "2024-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3344/show_as_json"
+version: "2026-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3651/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>sur les différentes structures en faveur de la jeunesse \*
 
 (RDSJe)
 
-du 09.05.2001 (état 01.09.2024)
+du 09.05.2001 (état 01.09.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -94,7 +94,7 @@ arrête:
 
 ###### Art. 4c \* Composition
 
-<sup>1</sup> Le Parlement des jeunes se compose de 60 membres issus des différents établissements de formation du secondaire II, élus pour un mandat de 2 ans, selon une répartition au prorata du nombre d’élèves.
+<sup>1</sup> Le Parlement des jeunes se compose de 65 membres issus des différents établissements de formation du secondaire II, élus pour un mandat de 2 ans, selon une répartition au prorata du nombre d’élèves. \*
 
 <sup>2</sup> Les membres sont élus par les personnes en formation selon un dispositif d’élection propre à chaque établissement.
 
@@ -627,6 +627,7 @@ RCV BO/Abl. 20/2001
 | 08.11.2023 | 01.09.2023 | Art. 33d | introduit | RO/AGS 2023-104 |
 | 21.08.2024 | 01.09.2024 | Art. 4f al. 2 | modifié | RO/AGS 2024-090 |
 | 21.08.2024 | 01.09.2024 | Art. 4f al. 3 | abrogé | RO/AGS 2024-090 |
+| 26.08.2026 | 01.09.2026 | Art. 4c al. 1 | modifié | RO/AGS 2026-108 |
 
 # Tableau des modifications par disposition
 
@@ -641,6 +642,7 @@ RCV BO/Abl. 20/2001
 | Art. 4a | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
 | Art. 4b | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
 | Art. 4c | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4c al. 1 | 26.08.2026 | 01.09.2026 | modifié | RO/AGS 2026-108 |
 | Art. 4d | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
 | Art. 4e | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
 | Art. 4f | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
