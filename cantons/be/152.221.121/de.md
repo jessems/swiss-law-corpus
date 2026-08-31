@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254045/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Gesundheits-, Sozial- und
 Integrationsdirektion (Organisationsverordnung GSI, OrV GSI)
-vom 30.06.2021 (Stand 01.07.2025)
+vom 30.06.2021 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, 25 Absatz 2a, 25a Absatz 2 und 50 Absatz 1
@@ -252,9 +252,12 @@ Betriebe des Gesundheitswesens, die Betreuung des Gesundheits- und
 Sozialberichts sowie die Beratung der Ämter in Fragen der Datenerhebung und der Evaluationsmethodik.
 2
 Das Generalsekretariat ist Kontaktstelle für
-a * den Datenschutz gemäss der Datenschutzgesetzgebung,
+a* …
 b
 die Grundversorgung gemäss der Gesetzgebung über die Informationsund Telekommunikationstechnik der Kantonsverwaltung.
+3
+Das Generalsekretariat nimmt die Aufgaben der Datenschutzberaterin oder
+des Datenschutzberaters gemäss der Datenschutzgesetzgebung wahr. *
 Art. 9 Gesundheitsamt
 1
 Das Gesundheitsamt bearbeitet alle Geschäfte, die ihm die Gesetzgebung
@@ -715,6 +718,8 @@ Beschluss
 13.11.2024
 20.11.2024
 20.11.2024
+24.06.2026
+24.06.2026
 
 Inkrafttreten
 01.08.2021
@@ -751,6 +756,8 @@ Inkrafttreten
 01.07.2025
 01.01.2025
 01.01.2025
+01.09.2026
+01.09.2026
 
 Element
 Erlass
@@ -787,6 +794,8 @@ Art. 4 Abs. 1, f
 Art. 4 Abs. 1, i
 Art. 9 Abs. 2, r
 Art. 9 Abs. 2, s
+Art. 8 Abs. 2, a
+Art. 8 Abs. 3
 
 Änderung
 Erstfassung
@@ -822,6 +831,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+aufgehoben
 eingefügt
 
 BAG-Fundstelle
@@ -859,6 +870,8 @@ BAG-Fundstelle
 24-060
 24-059
 24-059
+26-047
+26-047
 
 15
 
@@ -889,6 +902,8 @@ Art. 8 Abs. 1, f
 Art. 8 Abs. 1, g
 Art. 8 Abs. 1, l
 Art. 8 Abs. 2, a
+Art. 8 Abs. 2, a
+Art. 8 Abs. 3
 Art. 9 Abs. 2, r
 Art. 9 Abs. 2, s
 Art. 10 Abs. 1, f
@@ -925,6 +940,8 @@ Beschluss
 06.04.2022
 06.04.2022
 06.04.2022
+24.06.2026
+24.06.2026
 20.11.2024
 20.11.2024
 24.11.2021
@@ -961,6 +978,8 @@ Inkrafttreten
 01.05.2022
 01.05.2022
 01.05.2022
+01.09.2026
+01.09.2026
 01.01.2025
 01.01.2025
 01.01.2022
@@ -997,6 +1016,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1033,6 +1054,8 @@ BAG-Fundstelle
 22-037
 22-037
 22-037
+26-047
+26-047
 24-059
 24-059
 21-123
