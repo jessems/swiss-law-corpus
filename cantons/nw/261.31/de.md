@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.31"
 title: "Verordnung zum Kantonalen Ordnungsbussengesetz"
 lang: "de"
-version: "2026-05-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/261.31/versions/1498/show_as_json"
+version: "2026-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/261.31/versions/1536/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35083"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Kantonalen Ordnungsbussengesetz
 
 (Kantonale Ordnungsbussenverordnung, kOBV)
 
-vom 31.03.2026 (Stand 01.05.2026)
+vom 31.03.2026 (Stand 01.09.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -84,9 +84,9 @@ beschliesst:
 - 1. die Leitung des Einwohneramtes bei Übertretungen gemäss § A1-2 Abs. 1;
 - 2. die Mitarbeitenden des Amtes für Umwelt und Energie bei Übertretungen gemäss § A1-2 Abs. 3;
 - 3. die Mitarbeitenden der Hundekontrolle bei Übertretungen gemäss § A1-2 Abs. 5 Ziff. 1 und 2;
-- 4. die Wildschutzorgane bei Übertretungen gemäss § A1-2 Abs. 5 bis 7;
+- 4. \* die Wildschutzorgane bei Übertretungen gemäss § A1-2 Abs. 2a und 5 bis 7;
 - 5. die Oberförsterin oder der Oberförster sowie die Revierförsterinnen und Revierförster bei Übertretungen gemäss § A1-2 Abs. 6;
-- 6. die Fischereiaufseherin oder der Fischereiaufseher bei Übertretungen gemäss § A1-2 Abs. 7.
+- 6. \* die Mitarbeitenden des Amtes für Wald und Naturgefahren bei Übertretungen gemäss § A1-2 Abs. 7.
 
 ###### § A1-2 Ordnungsbussenliste
 
@@ -111,21 +111,28 @@ beschliesst:
 | 9 | Vorsätzliche und unbefugte Verunreinigung und Verunstaltung von Gebäuden und Anlagen sowie dadurch Beeinträchtigung ihres Aussehens oder ihres bestimmungsgemässen Gebrauchs (Art. 13 Ziff. 1 kStG) | 200.– |
 | 10 | Vorsätzliches und unbefugtes Anbringen oder Anbringen lassen von Werbe- oder Informationsmaterial an Gebäuden, Anlagen oder Bäumen (Art. 13 Ziff. 2 kStG) | 200.– |
 
+<sup>2a</sup> \*
+
+| Ziffer | Fuss-, Wander- und Mountainbikeweggesetz (FWMG)[^7] | Betrag in Fr. |
+|---|---|---|
+| 1 | Verstoss gegen gekennzeichnete Nutzungseinschränkungen auf Fuss-, Wander- und Mountainbikewegen (Art. 31 Abs. 1 i.V.m. Art. 19 Abs. 2 Ziff. 2 und Art. 27 FWMG) | 100.- |
+| 2 | Widerrechtliche Benutzung des Mountainbikes abseits der Wander- und Moun-tainbikewege (Art. 31 Abs. 2 i.V.m. Art. 19 Abs. 4 FMWG) | 100.- |
+
 <sup>3</sup>
 
-| Ziffer | Tatbestand gemäss Gewässergesetz (GewG)[^7] | Betrag in Fr. |
+| Ziffer | Tatbestand gemäss Gewässergesetz (GewG)[^8] | Betrag in Fr. |
 |---|---|---|
 | 1 | Befüllung von Tankanlagen ohne gültige Vignette oder mit offensichtlichen Mängeln (Art. 146 Abs. 2 Ziff. 7 GewG) | 300.– |
 
 <sup>4</sup>
 
-| Ziffer | Tatbestand gemäss Gesundheitsgesetz (GesG)[^8] | Betrag in Fr. |
+| Ziffer | Tatbestand gemäss Gesundheitsgesetz (GesG)[^9] | Betrag in Fr. |
 |---|---|---|
 | 1 | Verkauf von Tabak und Tabakerzeugnissen an Personen unter 18 Jahren (Art. 72 Abs. 1 Ziff. 1 i.V.m. Art. 90 GesG) | 200.– |
 
 <sup>5</sup>
 
-| Ziffer | Tatbestand gemäss Hundegesetz (HuG)[^9] | Betrag in Fr. |
+| Ziffer | Tatbestand gemäss Hundegesetz (HuG)[^10] | Betrag in Fr. |
 |---|---|---|
 | 1 | Verletzung der Meldepflicht (Art. 19 Ziff. 1 HuG) | 100.– |
 | 2 | Nichtkennzeichnung (Art. 19 Ziff. 2 HuG) | 100.– |
@@ -136,7 +143,7 @@ beschliesst:
 
 <sup>6</sup>
 
-| Ziffer | Tatbestand gemäss Kantonalem Waldgesetz (kWaG)[^10] | Betrag in Fr. |
+| Ziffer | Tatbestand gemäss Kantonalem Waldgesetz (kWaG)[^11] | Betrag in Fr. |
 |---|---|---|
 | 1 | Unbewilligtes Durchführen von Veranstaltungen (Art. 52 Abs. 1 Ziff. 1 kWaG) | 300.– |
 | 2 | Reiten oder Velofahren abseits von Waldstrassen, Wegen oder bewilligten Sportpfaden oder Missachten von weitergehenden Anordnungen der Direktion (Art. 52 Abs. 1 Ziff. 2 kWaG) | 100.– |
@@ -144,7 +151,7 @@ beschliesst:
 
 <sup>7</sup>
 
-| Ziffer | Tatbestand gemäss Fischereigesetz (kFG)[^11] | Betrag in Fr. |
+| Ziffer | Tatbestand gemäss Fischereigesetz (kFG)[^12] | Betrag in Fr. |
 |---|---|---|
 | 1 | Fischfang ohne ausreichende Berechtigung (Art. 6 kFG) | 50.– |
 | 2 | Fischfang mit einem fremden Patent (Art. 11 kFG) | 50.– |
@@ -160,7 +167,7 @@ beschliesst:
 
 <sup>8</sup>
 
-| Ziffer | Tatbestand gemäss Gastgewerbegesetz (GGG)[^12] | Betrag in Fr. |
+| Ziffer | Tatbestand gemäss Gastgewerbegesetz (GGG)[^13] | Betrag in Fr. |
 |---|---|---|
 | 1 | Abgabe alkoholhaltiger Getränke an offensichtlich betrunkene oder an offensichtlich unter anderen Drogen stehende Personen sowie an Jugendliche unter 16 Jahren (Art. 46 Abs. 1 i.V.m. Art. 27 Abs. 1 GGG) | 300.– |
 | 2 | Abgabe gebrannter Wasser oder verdünnter alkoholhaltiger Getränke auf der Basis von gebrannten Wassern an Jugendliche unter 18 Jahren (Art. 46 Abs. 1 i.V.m. Art. 27 Abs. 2 GGG) | 300.– |
@@ -172,7 +179,7 @@ beschliesst:
 
 <sup>1</sup> Zusätzlich zu den Polizeiorganen sind die folgenden kantonalen und kommunalen Organe zur Erhebung von Ordnungsbussen nach der eidgenössischen Bussenliste berechtigt:
 
-- 1. die Wildschutzorgane bei Übertretungen gemäss Ziffer 5002 (Kapitel V.), Ziffer 7301 und 7302 (Kapitel VII.) sowie Kapitel XI. – XIII. von Anhang 2 zur OBV [^13];
+- 1. die Wildschutzorgane bei Übertretungen gemäss Ziffer 5002 (Kapitel V.), Ziffer 7301 und 7302 (Kapitel VII.) sowie Kapitel XI. – XIII. von Anhang 2 zur OBV [^14];
 - 2. die Mitarbeitenden des Amtes für Umwelt und Energie bei Übertretungen gemäss Kapitel IX. von Anhang 2 zur OBV;
 - 3. die kommunalen Hilfskräfte bei Übertretungen des ruhenden Verkehrs gemäss Anhang 1 zur OBV.
 
@@ -183,12 +190,18 @@ beschliesst:
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 31.03.2026 | 01.05.2026 | Erlass | Erstfassung | 2026-017 |
+| 18.08.2026 | 01.09.2026 | § A 1-1 Abs. 1, 4. | geändert | 2026-032 |
+| 18.08.2026 | 01.09.2026 | § A 1-1 Abs. 1, 6. | geändert | 2026-032 |
+| 18.08.2026 | 01.09.2026 | § A1-2 Abs. 2a | eingefügt | 2026-032 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.03.2026 | 01.05.2026 | Erstfassung | 2026-017 |
+| § A 1-1 Abs. 1, 4. | 18.08.2026 | 01.09.2026 | geändert | 2026-032 |
+| § A 1-1 Abs. 1, 6. | 18.08.2026 | 01.09.2026 | geändert | 2026-032 |
+| § A1-2 Abs. 2a | 18.08.2026 | 01.09.2026 | eingefügt | 2026-032 |
 
 [^1]: SR 314.1
 [^2]: NG 261.3
@@ -196,10 +209,11 @@ beschliesst:
 [^4]: SR 314.1
 [^5]: NG 122.1
 [^6]: NG 251.1
-[^7]: NG 631.1
-[^8]: NG 721.1
-[^9]: NG 826.3
-[^10]: NG 831.1
-[^11]: NG 842.1
-[^12]: NG 854.1
-[^13]: SR 314.11
+[^7]: NG 614.1
+[^8]: NG 631.1
+[^9]: NG 721.1
+[^10]: NG 826.3
+[^11]: NG 831.1
+[^12]: NG 842.1
+[^13]: NG 854.1
+[^14]: SR 314.11
