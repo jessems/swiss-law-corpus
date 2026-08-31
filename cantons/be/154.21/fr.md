@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2026-08-01"
-source: "https://www.lexfind.ch/tolv/261342/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.08.2026)
+du 22.02.1995 (état au 01.09.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -552,17 +552,32 @@ Tout travail particulier occasionné (recherches approfondies, traitement d'info
 …*
 
 Art. 31 Protection des données
-1 Conformément à l'article 20 de la loi sur la protection des données
+1 Conformément à l'article 21 de la loi cantonale sur la protection des données *
 1
 La consultation du registre des fichiers est gratuite.
-Art. 32 * 2 Conformément à l'article 21 de la loi sur la protection des données
+Art. 32 * 2 Conformément à l'article 29 de la loi cantonale sur la protection des
+données *
 1
-La communication de renseignements et la consultation de données conformément à l’article 21 de la loi du 19 février 1986 sur la protection des données
-(LCPD)8) sont gratuites.
-Art. 33 3 Conformément aux articles 23 s. de la loi sur la protection des données
+La communication de renseignements et la consultation de données conformément à l’article 29 de la loi cantonale du 3 décembre 2025 sur la protection
+des données (LCPD)8) sont gratuites. *
+2
+
+L’autorité peut percevoir un émolument lorsque la personne concernée
+exerce ses droits en faisant preuve de mauvaise foi ou en agissant à la légère. *
+Art. 33 3 Conformément aux articles 32 à 34 de la loi cantonale sur la protection des données *
 1
-Les décisions positives prises conformément aux articles 23 et 24 de la loi sur
-la protection des données9) sont en principe gratuites.
+Les décisions positives prises conformément aux articles 32 à 34 LCPD sont
+en principe gratuites. *
+7)
+8)
+
+RSB 107.1
+RSB 152.04
+
+11
+
+154.21
+
 2
 
 Un émolument de traitement de 30 à 200 points est exigé de la personne requérante qui a été à l'origine d'un traitement de données illicite.
@@ -570,18 +585,6 @@ Un émolument de traitement de 30 à 200 points est exigé de la personne requé
 
 Un émolument de traitement de 100 à 400 points est perçu pour les décisions
 de rejet.
-7)
-8)
-9)
-
-RSB 107.1
-RSB 152.04
-RSB 152.04
-
-11
-
-154.21
-
 Art. 34 Cours et exposés
 1
 Pour assister aux cours et aux exposés organisés par l'administration cantonale, les tiers versent un émolument de 125 à 400 points par demi-journée.
@@ -616,19 +619,13 @@ Art. 37 Modification de textes législatifs
 Les textes suivants sont modifiés:
 1.
 2.
-3.
-
-10)
 
 Ordonnance du 3 mars 1982 sur l'admission de travailleurs étrangers
 (RSB 122.27):
 Ordonnance du 30 novembre 1977 sur les communes (RSB 170.111):
-Ordonnance du 10 novembre 1993 concernant la surveillance des fondations et des institutions de prévoyance (Ordonnance sur les fondations;
-RSB 212.223.1)10):
-
-Abrogée par O du 22. 10. 2009 sur la surveillance des fondations et des institutions de prévoyance (OSFI); RSB 212.223.1
 
 154.21
+3.
 4.
 5.
 6.
@@ -640,25 +637,25 @@ Abrogée par O du 22. 10. 2009 sur la surveillance des fondations et des institu
 12.
 13.
 14.
-15.
-
-11)
+9)
 
 12
 
+Ordonnance du 10 novembre 1993 concernant la surveillance des fondations et des institutions de prévoyance (Ordonnance sur les fondations;
+RSB 212.223.1)9):
 Ordonnance du 21 août 1985 concernant l'Ecole normale de pédagogie
 spécialisée pour la partie germanophone du canton de Berne (RSB
-430.210.511)11):
+430.210.511)10):
 Ordonnance du 28 mai 1986 sur les examens du brevet d'enseignement
 secondaire pour la partie de langue allemande du canton de Berne (RSB
-430.213.311)12):
+430.213.311)11):
 Ordonnance du 7 juillet 1982 sur la formation et les examens du brevet
 secondaire (RSB 430.213.321.1):
 Ordonnance du 22 novembre 1977 sur la formation, les examens et le
 brevet des maîtres de l'enseignement supérieur (OBES) (RSB
-430.214.11)13):
+430.214.11)12):
 Ordonnance du 16 septembre 1992 concernant la formation, les examens
-et le diplôme des maîtres et maîtresses de branches économiques (magister rerum politicarum) (RSB 430.215.1)14):
+et le diplôme des maîtres et maîtresses de branches économiques (magister rerum politicarum) (RSB 430.215.1)13):
 Ordonnance du 18 septembre 1974 sur la formation et les examens de
 maîtres et de spécialistes des sciences de l'éducation et de la formation
 (RSB 430.218.61):
@@ -667,49 +664,48 @@ conseillers en matière d'éducation – psychologues scolaires (RSB
 431.51):
 Ordonnance du 17 août 1988 concernant les examens ordinaires de maturité dans les gymnases du canton de Berne (RSB 433.351):
 Ordonnance du 15 août 1990 concernant les examens de diplôme dans
-les écoles cantonales du degré diplôme (RSB 433.520)15):
+les écoles cantonales du degré diplôme (RSB 433.520)14):
 Ordonnance du 14 décembre 1983 sur l'apprentissage (RSB 435.211):
 Ordonnance du 17 août 1988 concernant les examens extraordinaires de
 maturité dans le canton de Berne (RSB 436.722):
-Ordonnance du 23 avril 1986 sur la réclame extérieure et la réclame routière (RSB 722.51)16):
 
+Abrogée par O du 22. 10. 2009 sur la surveillance des fondations et des institutions de prévoyance (OSFI); RSB 212.223.1
+10)
 Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP): RSB
 436.911
-12)
+11)
 Abrogée par la modification du 28. 6. 2006 de l'O sur la Haute école pédagogique germanophone (OHEP); RSB 436.911; ROB 06–77
+12)
+Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP): RSB
+436.911
 13)
 Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP): RSB
 436.911
 14)
-Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP): RSB
-436.911
-15)
 Abrogée, actuellement O du 7. 11. 2007 sur les écoles moyennes (OEM); RSB 433.121
-16)
-Abrogée au 31. 12. 2009, actuellement D concernant la procédure d'octroi du permis de
-construire (DPC); RSB 725.1
 
 13
 
 154.21
 
+15. Ordonnance du 23 avril 1986 sur la réclame extérieure et la réclame routière (RSB 722.51)15):
 16. Ordonnance du 15 novembre 1989 sur l'aménagement des eaux (RSB
 751.111.1):
 17. Ordonnance du 24 octobre 1990 sur la perception de redevances pour
 l'usage commun accru ou l'usage particulier des voies d'eau publiques
 (RSB 767.25):
 18. Ordonnance du 18 décembre 1985 sur les titres de médecin spécialiste
-(RSB 811.114)17):
+(RSB 811.114)16):
 19. Ordonnance du 10 août 1988 sur les techniciennes-dentistes et les techniciens-dentistes (RSB 811.132):
 20. Ordonnance du 5 septembre 1990 sur les chiropraticiens et les chiropraticiennes (RSB 811.21):
 21. Ordonnance du 4 mai 1988 sur les physiothérapeutes (RSB 811.61):
 22. Ordonnance du 14 septembre 1988 sur les psychothérapeutes (RSB
 811.67):
-23. Ordonnance du 2 octobre 1985 sur l'autorisation d'exploiter un hôpital privé ou une autre institution de soins aux malades (RSB 812.131.11)18):
+23. Ordonnance du 2 octobre 1985 sur l'autorisation d'exploiter un hôpital privé ou une autre institution de soins aux malades (RSB 812.131.11)17):
 24. Ordonnance du 1er mai 1985 relative à la loi fédérale sur les stupéfiants
-(RSB 813.131)19):
+(RSB 813.131)18):
 25. Ordonnance d'introduction du 27 octobre 1993 de la loi fédérale sur le
-commerce des toxiques (RSB 813.151)20):
+commerce des toxiques (RSB 813.151)19):
 26. Ordonnance du 21 mars 1990 sur les pharmacies publiques et privées
 ainsi que les pharmacies d'hôpitaux (Ordonnance sur les pharmacies)
 (RSB 813.41):
@@ -718,35 +714,39 @@ ainsi que les pharmacies d'hôpitaux (Ordonnance sur les pharmacies)
 (RSB 815.171):
 29. Ordonnance du 21 septembre 1994 portant introduction de la loi fédérale
 sur les denrées alimentaires (OiLDA) (RSB 817.0):
-30. Ordonnance du 19 mai 1993 sur l'exploitation de distributeurs automatiques de marchandises et de prestations de services (Ordonnance sur
-les distributeurs automatiques; RSB 817.015):
-31. Ordonnance du 10 mars 1993 sur les emballages pour boissons (OCEB)
-(RSB 817.016)21):
-17)
 
+15)
+
+Abrogée au 31. 12. 2009, actuellement D concernant la procédure d'octroi du permis de
+construire (DPC); RSB 725.1
+16)
 Abrogée le 18. 9. 2002; ROB 02–62
+17)
 Abrogée, actuellement O du 23. 10. 2013 sur les soins hospitaliers (OSH); RSB 812.112
+18)
 Abrogée par O du 20. 6. 2012 portant introduction de la législation fédérale sur les stupéfiants
 (OiLStup); RSB 813.131
-20)
+19)
 Abrogée par O du 24. 5. 2006 portant introduction de la loi fédérale sur les produits chimiques
 (OiLChim); RSB 813.151
-18)
-19)
 
 154.21
 
 14
 
+30. Ordonnance du 19 mai 1993 sur l'exploitation de distributeurs automatiques de marchandises et de prestations de services (Ordonnance sur
+les distributeurs automatiques; RSB 817.015):
+31. Ordonnance du 10 mars 1993 sur les emballages pour boissons (OCEB)
+(RSB 817.016)20):
 32. Ordonnance du 1er décembre 1982 sur le commerce des vins (RSB
 817.421):
-33. Ordonnance du 16 mai 1990 relative à l'étude d'impact sur l'environnement (OCEIE) (RSB 820.111)22):
-34. Ordonnance du 16 mai 1990 sur les substances (RSB 820.121)23):
+33. Ordonnance du 16 mai 1990 relative à l'étude d'impact sur l'environnement (OCEIE) (RSB 820.111)21):
+34. Ordonnance du 16 mai 1990 sur les substances (RSB 820.121)22):
 35. Ordonnance du 22 septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents majeurs (OiOPAM; RSB 820.131):
 36. Ordonnance du 23 mai 1990 d'exécution de la loi sur la protection de l'air
 (OCPAIR) (RSB 823.111):
 37. Ordonnance du 16 mai 1990 sur la protection contre le bruit (OCPB) (RSB
-824.761)24):
+824.761)23):
 38. Ordonnance du 4 juillet 1990 sur la protection du sol (OPS) (RSB
 825.111):
 39. Ordonnance d'exécution du 22 décembre 1982 de l'ordonnance fédérale
@@ -759,35 +759,32 @@ sur les épizooties (RSB 916.51):
 42. ACE du 2 décembre 1960 concernant les taxes pour commerce de bétail
 (RSB 916.761):
 43. Ordonnance du 24 avril 1985 portant introduction de la législation fédérale
-sur la protection des animaux (RSB 916.812)25):
+sur la protection des animaux (RSB 916.812)24):
 44. Ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier
-et des oiseaux (RSB 922.111)26):
-45. Ordonnance du 4 juin 1975 concernant les examens d'aptitude des chasseurs (RSB 922.21)27):
-
-21)
+et des oiseaux (RSB 922.111)25):
+20)
 
 Abrogée par la modification du 23. 10. 2002 de l'O sur l'organisation et les tâches de la Direction de la santé publique et de la prévoyance sociale (OO SAP), RSB 152.221.121; ROB 02–75
-22)
+21)
 Abrogée par O du 14. 10. 2009 relative à l'étude d'impact sur l'environnement (OCEIE); RSB
 820.111
-23)
+22)
 Abrogée par O du 24. 5. 2006 portant introduction de la loi fédérale sur les produits chimiques
 (OiLChim); RSB 813.151
-24)
+23)
 Abrogée par O cantonale du 14. 10. 2009 sur la protection contre le bruit (OCPB); RSB 824.761
-25)
+24)
 Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
-26)
-Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
-27)
+25)
 Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
 
 15
 
 154.21
 
+45. Ordonnance du 4 juin 1975 concernant les examens d'aptitude des chasseurs (RSB 922.21)26):
 46. Ordonnance du 14 octobre 1992 sur l'examen complémentaire pour les
-chasseurs (RSB 922.25)28) :
+chasseurs (RSB 922.25)27) :
 47. Ordonnance du 17 mai 1977 sur la pêche professionnelle (RSB 923.21):
 48. Ordonnance du 23 décembre 1981 concernant les guides de montagne
 (RSB 935.221):
@@ -797,7 +794,7 @@ chasseurs (RSB 922.25)28) :
 sur la projection des films (RSB 935.411):
 51. Ordonnance du 30 mai 1990 sur les appareils de jeu (RSB 935.551):
 52. Ordonnance du 19 décembre 1990 sur les opticiens et les opticiennes
-(RSB 935.981.1)29):
+(RSB 935.981.1)28):
 53. Ordonnance du 30 juillet 1968 concernat l'exercice du métier de nettoyeur
 d'onglons (RSB 935.991.1):
 54. Ordonnance du 19 mai 1993 sur l'industrie ambulante (RSB 935.993.4):
@@ -815,10 +812,8 @@ Les textes suivants sont abrogés:
 2.
 3.
 4.
-5.
 
-28)
-29)
+26)
 
 Ordonnance du 9 septembre 1992 fixant les émoluments de la Chancellerie d'Etat (RSB 154.210)
 Ordonnance du 17 juin 1992 fixant les émoluments de la Direction de
@@ -826,12 +821,15 @@ l'économie publique (RSB 154.211)
 Ordonnance du 20 mai 1992 sur les émoluments de la Direction de l'hygiène publique et des oeuvres sociales (RSB 154.212)
 Ordonnance du 12 décembre 1992 fixant les émoluments de la Direction
 de la justice (RSB 154.213)
-Ordonnance (1) du 10 décembre 1975 fixant les émoluments de la Direction de la police et des affaires militaires (RSB 154.214)
 
 Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
+Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
+28)
 Abrogée par modification du 26. 10. 2005 de l'O sur les activités professionnelles dans le secteur sanitaire (OSP), RSB 811.111; ROB 05–124
+27)
 
 154.21
+5.
 6.
 7.
 8.
@@ -847,6 +845,7 @@ Abrogée par modification du 26. 10. 2005 de l'O sur les activités professionne
 
 16
 
+Ordonnance (1) du 10 décembre 1975 fixant les émoluments de la Direction de la police et des affaires militaires (RSB 154.214)
 Ordonnance (2) du 13 novembre 1984 fixant les émoluments de la Direction de la police et des affaires militaires (RSB 154.215)
 Ordonnance du 18 décembre 1991 sur les émoluments de la Direction
 des finances (RSB 154.217)
@@ -2999,6 +2998,12 @@ Annexe 04A
 04.03.2026
 10.06.2026
 10.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 
 01.04.2025
 01.04.2025
@@ -3009,6 +3014,12 @@ Annexe 04A
 01.05.2026
 01.08.2026
 01.08.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 
 Annexe 02H
 Annexe 05A
@@ -3019,6 +3030,12 @@ Annexe 02C
 Annexe 05A
 Annexe 05A
 Annexe 05B
+Art. 31
+Art. 32
+Art. 32 al. 1
+Art. 32 al. 2
+Art. 33
+Art. 33 al. 1
 
 introduit
 Contenu modifié
@@ -3049,6 +3066,12 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+titre modifié
+titre modifié
+modifié
+introduit
+titre modifié
+modifié
 
 24-019
 24-034
@@ -3062,6 +3085,12 @@ Contenu modifié
 26-010
 26-027
 26-027
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
 
 29
 
@@ -3457,7 +3486,13 @@ Art. 30 al. 2
 Art. 30 al. 3
 Art. 30 al. 3
 Art. 30 al. 3
+Art. 31
 Art. 32
+Art. 32
+Art. 32 al. 1
+Art. 32 al. 2
+Art. 33
+Art. 33 al. 1
 Art. 36 al. 1
 Titre T1
 Art. T1-1
@@ -3471,12 +3506,6 @@ Titre T5
 Art. T5-1
 Titre T6
 Art. T6-1
-Annexe 01
-Annexe 01
-Annexe 01
-Annexe 01
-Annexe 01
-Annexe 01
 Annexe 01
 
 modifié
@@ -3529,7 +3558,13 @@ modifié
 26.06.1996
 17.05.2006
 15.11.2023
+24.06.2026
 22.10.2008
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 09.11.2011
 18.10.1995
 18.10.1995
@@ -3544,12 +3579,6 @@ modifié
 09.11.2011
 09.11.2011
 07.05.2003
-06.08.2003
-02.07.2008
-27.05.2009
-22.09.2010
-09.11.2011
-16.11.2022
 
 01.01.2024
 01.01.2024
@@ -3557,7 +3586,13 @@ modifié
 01.08.1996
 01.08.2006
 01.01.2024
+01.09.2026
 01.01.2009
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.01.2012
 01.01.1996
 01.01.1996
@@ -3572,12 +3607,6 @@ modifié
 01.01.2012
 01.01.2012
 01.08.2003
-01.01.2004
-01.08.2008
-01.08.2009
-01.01.2011
-01.01.2012
-01.01.2023
 
 titre modifié
 modifié
@@ -3585,6 +3614,12 @@ modifié
 introduit
 modifié
 abrogé
+titre modifié
+modifié
+titre modifié
+modifié
+introduit
+titre modifié
 modifié
 modifié
 introduit
@@ -3599,12 +3634,6 @@ introduit
 introduit
 introduit
 introduit
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 Contenu modifié
 
 23-075
@@ -3613,7 +3642,13 @@ Contenu modifié
 96-49
 06-63
 23-075
+26-047
 08-119
+26-047
+26-047
+26-047
+26-047
+26-047
 11-134
 95-86
 95-86
@@ -3628,12 +3663,6 @@ Contenu modifié
 11-134
 11-134
 03-40
-03-79
-08-73
-09-57
-10-71
-11-134
-22-099
 
 154.21
 
@@ -3644,12 +3673,30 @@ Elément
 Décision
 
 Annexe 01
+Annexe 01
+Annexe 01
+Annexe 01
+Annexe 01
+Annexe 01
+Annexe 01
 Annexe 02A
 
+06.08.2003
+02.07.2008
+27.05.2009
+22.09.2010
+09.11.2011
+16.11.2022
 15.11.2023
 23.10.2019
 
 Entrée en vigueur
+01.01.2004
+01.08.2008
+01.08.2009
+01.01.2011
+01.01.2012
+01.01.2023
 01.01.2024
 01.01.2020
 
@@ -3688,12 +3735,6 @@ Annexe 02B
 Annexe 02B
 Annexe 02B
 Annexe 02B
-Annexe 02B
-Annexe 02C
-Annexe 02C
-Annexe 02C
-Annexe 02C
-Annexe 02C
 
 23.10.1996
 23.10.1996
@@ -3730,12 +3771,6 @@ Annexe 02C
 14.11.2018
 20.03.2019
 24.08.2022
-19.11.2025
-20.09.1995
-23.10.1996
-26.11.1997
-21.10.1998
-27.10.1999
 
 01.01.1997
 01.01.1997
@@ -3772,17 +3807,17 @@ Annexe 02C
 01.01.2019
 01.05.2019
 01.10.2022
-01.01.2026
-01.01.1996
-01.01.1997
-01.02.1998
-01.01.1999
-01.01.2000
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Titre et contenu
 modifiés
@@ -3821,13 +3856,13 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+03-79
+08-73
+09-57
+10-71
+11-134
+22-099
 23-075
 19-062
 96-96
@@ -3865,12 +3900,6 @@ Contenu modifié
 18-079
 19-017
 22-074
-25-101
-95-63
-96-97
-98-2
-98-75
-99-92
 
 33
 
@@ -3880,6 +3909,12 @@ Elément
 
 Décision
 
+Annexe 02B
+Annexe 02C
+Annexe 02C
+Annexe 02C
+Annexe 02C
+Annexe 02C
 Annexe 02C
 Annexe 02C
 Annexe 02C
@@ -3890,6 +3925,12 @@ Annexe 02C
 Annexe 02C
 Annexe 02C
 
+19.11.2025
+20.09.1995
+23.10.1996
+26.11.1997
+21.10.1998
+27.10.1999
 25.10.2000
 24.10.2001
 20.10.2004
@@ -3901,6 +3942,12 @@ Annexe 02C
 23.10.2019
 
 Entrée en vigueur
+01.01.2026
+01.01.1996
+01.01.1997
+01.02.1998
+01.01.1999
+01.01.2000
 01.01.2001
 01.01.2002
 01.01.2005
@@ -3981,11 +4028,6 @@ Annexe 02F
 Annexe 02F
 Annexe 02F
 Annexe 02F
-Annexe 02F
-Annexe 02F
-Annexe 02G
-Annexe 02H
-Annexe 02H
 
 23.10.2019
 24.08.2022
@@ -3994,11 +4036,6 @@ Annexe 02H
 25.10.2000
 24.10.2001
 26.02.2003
-22.10.2003
-09.11.2011
-23.10.2019
-23.10.2019
-24.08.2022
 
 01.01.2020
 01.10.2022
@@ -4007,16 +4044,17 @@ Annexe 02H
 01.01.2001
 01.01.2002
 01.05.2003
-01.01.2004
-01.01.2012
-01.01.2020
-01.01.2020
-01.10.2022
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4055,13 +4093,13 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-introduit
-introduit
-Titre et contenu
-modifiés
 
+25-101
+95-63
+96-97
+98-2
+98-75
+99-92
 00-114
 01-75
 04-77
@@ -4098,11 +4136,6 @@ modifiés
 00-114
 01-75
 03-31
-03-96
-11-134
-19-062
-19-062
-22-074
 
 154.21
 
@@ -4111,6 +4144,25 @@ modifiés
 Elément
 
 Décision
+
+Annexe 02F
+Annexe 02F
+Annexe 02G
+Annexe 02H
+Annexe 02H
+
+22.10.2003
+09.11.2011
+23.10.2019
+23.10.2019
+24.08.2022
+
+Entrée en vigueur
+01.01.2004
+01.01.2012
+01.01.2020
+01.01.2020
+01.10.2022
 
 Annexe 02H
 Annexe 02I
@@ -4162,7 +4214,6 @@ Annexe 03
 14.11.2018
 23.10.2019
 
-Entrée en vigueur
 01.04.2025
 01.10.2022
 01.01.1998
@@ -4201,12 +4252,6 @@ Annexe 04A
 Annexe 04A
 Annexe 04A
 Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
-Annexe 04A
 
 30.06.2021
 30.06.2021
@@ -4221,12 +4266,6 @@ Annexe 04A
 18.09.2002
 25.06.2003
 17.09.2008
-24.06.2009
-21.10.2009
-25.08.2010
-26.10.2011
-09.11.2011
-08.02.2017
 
 01.08.2021
 01.08.2021
@@ -4241,17 +4280,17 @@ Annexe 04A
 22.08.2002
 01.09.2003
 01.01.2009
-01.09.2009
-01.01.2010
-01.11.2010
-01.01.2012
-01.01.2012
-01.04.2017
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
+introduit
+introduit
+Titre et contenu
+modifiés
 Contenu modifié
 introduit
 Contenu modifié
@@ -4290,13 +4329,12 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+03-96
+11-134
+19-062
+19-062
+22-074
 25-017
 22-074
 97-103
@@ -4334,12 +4372,6 @@ Contenu modifié
 02-58
 03-70
 08-107
-09-71
-09-127
-10-68
-11-129
-11-134
-17-006
 
 35
 
@@ -4351,11 +4383,29 @@ Décision
 
 Annexe 04A
 Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
 
+24.06.2009
+21.10.2009
+25.08.2010
+26.10.2011
+09.11.2011
+08.02.2017
 14.11.2018
 23.10.2019
 
 Entrée en vigueur
+01.09.2009
+01.01.2010
+01.11.2010
+01.01.2012
+01.01.2012
+01.04.2017
 01.01.2019
 01.01.2020
 
@@ -4467,55 +4517,11 @@ Annexe 05A
 
 01.01.2022
 
-Annexe 05A
-Annexe 05A
-
-23.11.2022
-24.04.2024
-
-01.01.2023
-01.06.2024
-
-Annexe 05A
-Annexe 05A
-Annexe 05A
-
-19.02.2025
-04.03.2026
-10.06.2026
-
-01.04.2025
-01.05.2026
-01.08.2026
-
 Modification
 
 Référence ROB
 
 Contenu modifié
-Titre et contenu
-modifiés
-Contenu modifié
-Titre et contenu
-modifiés
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4524,6 +4530,35 @@ Contenu modifié
 Contenu modifié
 Titre et contenu
 modifiés
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
 Titre et contenu
 modifiés
 Contenu modifié
@@ -4531,13 +4566,13 @@ Titre et contenu
 modifiés
 Titre et contenu
 modifiés
-Contenu modifié
-Titre et contenu
-modifiés
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+09-71
+09-127
+10-68
+11-129
+11-134
+17-006
 18-081
 19-062
 21-060
@@ -4571,11 +4606,6 @@ Contenu modifié
 19-084
 20-133
 21-127
-22-109
-24-019
-25-018
-26-010
-26-027
 
 154.21
 
@@ -4585,6 +4615,19 @@ Elément
 
 Décision
 
+Annexe 05A
+Annexe 05A
+
+23.11.2022
+24.04.2024
+
+Entrée en vigueur
+01.01.2023
+01.06.2024
+
+Annexe 05A
+Annexe 05A
+Annexe 05A
 Annexe 05B
 Annexe 05B
 Annexe 05B
@@ -4606,6 +4649,9 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 
+19.02.2025
+04.03.2026
+10.06.2026
 20.12.1995
 24.04.1996
 20.11.1996
@@ -4627,7 +4673,9 @@ Annexe 05B
 01.12.2021
 24.04.2024
 
-Entrée en vigueur
+01.04.2025
+01.05.2026
+01.08.2026
 01.03.1996
 01.07.1996
 01.01.1997
@@ -4666,12 +4714,6 @@ Annexe 05C
 Annexe 05C
 Annexe 06
 Annexe 06
-Annexe 06
-Annexe 06
-Annexe 06
-Annexe 06
-Annexe 06
-Annexe 06
 
 19.02.2025
 10.06.2026
@@ -4690,12 +4732,6 @@ Annexe 06
 23.11.2022
 18.10.1995
 27.11.2002
-20.10.2004
-27.04.2005
-30.06.2010
-09.11.2011
-21.05.2014
-05.11.2014
 
 01.04.2025
 01.08.2026
@@ -4714,17 +4750,17 @@ Annexe 06
 01.01.2023
 01.01.1996
 01.01.2003
-01.01.2005
-01.07.2005
-01.09.2010
-01.01.2012
-01.08.2014
-01.01.2015
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4763,13 +4799,12 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+22-109
+24-019
+25-018
+26-010
+26-027
 96-10
 96-35
 97-1
@@ -4807,12 +4842,6 @@ Contenu modifié
 22-109
 95-86
 03-4
-04-86
-05-35
-10-60
-11-134
-14-52
-14-109
 
 37
 
@@ -4827,6 +4856,12 @@ Annexe 06
 Annexe 06
 Annexe 06
 Annexe 06
+Annexe 06
+Annexe 06
+Annexe 06
+Annexe 06
+Annexe 06
+Annexe 06
 Annexe 07
 Annexe 07
 Annexe 07
@@ -4847,6 +4882,12 @@ Annexe 07
 Annexe 07
 Annexe 07
 
+20.10.2004
+27.04.2005
+30.06.2010
+09.11.2011
+21.05.2014
+05.11.2014
 16.09.2015
 20.01.2021
 17.11.2021
@@ -4873,6 +4914,12 @@ Annexe 07
 23.10.2019
 
 Entrée en vigueur
+01.01.2005
+01.07.2005
+01.09.2010
+01.01.2012
+01.08.2014
+01.01.2015
 01.01.2016
 01.03.2021
 01.02.2022
@@ -4911,12 +4958,6 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
 
 24.11.2021
 20.03.2024
@@ -4931,12 +4972,6 @@ Annexe 08
 24.08.2005
 26.10.2005
 16.08.2006
-20.06.2007
-29.10.2008
-29.10.2008
-14.10.2009
-22.09.2010
-24.11.2010
 
 01.01.2022
 01.04.2024
@@ -4951,17 +4986,17 @@ Annexe 08
 01.11.2005
 01.01.2006
 01.11.2006
-01.09.2007
-01.01.2009
-01.01.2009
-01.01.2010
-01.01.2011
-01.02.2011
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -5000,13 +5035,13 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+04-86
+05-35
+10-60
+11-134
+14-52
+14-109
 15-64
 21-006
 21-111
@@ -5044,12 +5079,6 @@ Contenu modifié
 05-104
 05-129
 06-91
-07-75
-08-124
-08-125
-09-118
-10-76
-10-104
 
 154.21
 
@@ -5073,6 +5102,12 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -5089,6 +5124,12 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+20.06.2007
+29.10.2008
+29.10.2008
+14.10.2009
+22.09.2010
+24.11.2010
 04.05.2011
 26.10.2011
 09.11.2011
@@ -5120,6 +5161,12 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.09.2007
+01.01.2009
+01.01.2009
+01.01.2010
+01.01.2011
+01.02.2011
 01.08.2011
 01.01.2012
 01.01.2012
@@ -5166,6 +5213,12 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Titre modifié
 Contenu modifié
 abrogé
@@ -5184,6 +5237,12 @@ Contenu modifié
 introduit
 Contenu modifié
 
+07-75
+08-124
+08-125
+09-118
+10-76
+10-104
 11-44
 11-125
 11-134
