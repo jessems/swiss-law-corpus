@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "214.21"
 title: "Vollzugsverordnung zum kantonalen Geoinformationsgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234695/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13089"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 zum kantonalen Geoinformationsgesetz
 (Kantonale Geoinformationsverordnung, kGeoIV)
-vom 25. September 2012 (Stand 1. Januar 2024)
+vom 25. September 2012 (Stand 1. September 2026)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung der Art. 9, 10,
@@ -28,7 +28,7 @@ Geodaten Dritter von allgemeinem Interesse können in das Geoinformationssystem 
 den Geodaten der geodätische Bezugsrahmen der Landesvermessung zu Grunde liegt;
 2.
 den Geodaten ein systemunabhängiges Datenmodell zu Grunde
-liegt, das den allgemein anerkannten Normen (INTERLIS 2)) entspricht; und
+liegt, das den allgemein anerkannten Normen (INTERLIS2)) entspricht; und
 3.
 die Dateneigentümerin oder der Dateneigentümer:
 a)
@@ -174,7 +174,7 @@ Sie erteilen sich gegenseitig unentgeltlich die zur Erfüllung ihrer Aufgaben er
 3
 
 214.21
-Im Übrigen richtet sich der Geschäftsverkehr zwischen der Nachführungsgeometerin oder dem Nachführungsgeometer und dem Grundbuchamt nach der kantonalen Grundbuchgesetzgebung 4).
+Im Übrigen richtet sich der Geschäftsverkehr zwischen der Nachführungsgeometerin oder dem Nachführungsgeometer und dem Grundbuchamt nach der kantonalen Grundbuchgesetzgebung4).
 3
 
 § 9
@@ -252,6 +252,9 @@ grundlage
 Kanton
 (NG) *
 
+ÖREBK ZB DS
+*
+
 8
 
 Grundbuch: übrige Daten gemäss eGRISDM
@@ -281,11 +284,10 @@ Ja
 
 17
 
-Inventar der historischen 614.1,
+Inventar der historischen 322.2;
 Verkehrswege der
-Art. 8
-Schweiz regional und lo- ff. *
-kal
+Art. 4 *
+Schweiz regional und lokal
 
 Amt für
 Wald
@@ -315,19 +317,6 @@ Gemeinde *
 A
 
 Ja
-
-…
-
-ÖREBK ZB DS
-*
-
-23B * …
-
-…
-
-…
-
-… …
 
 26
 
@@ -660,6 +649,27 @@ A
 
 Ja
 
+67C * Mountainbikewegnetz
+(Mountainbikewegrichtplan)
+
+614.1,
+Art. 9 ff.
+
+A
+
+Ja
+
+67D * Mountainbikewegnetz
+(Mountainbikewegplan)
+
+614.1,
+AWN
+Art. 15 ff.
+
+A
+
+Ja
+
 68
 
 Fruchtfolgeflächen *
@@ -676,9 +686,7 @@ Ja
 
 69
 
-Richtpläne der Kantone
-
-611.1
+Richtpläne der Kantone 611.1
 ARE
 Art. 9 ff.;
 611.19 *
@@ -724,6 +732,10 @@ Ja
 
 ÖREBK ZB DS
 *
+
+AWN
+
+X
 
 214.21
 ID
@@ -816,27 +828,46 @@ Kanton
 
 79A
 
-Wanderwegnetze
+Wanderwegnetz (Wanderwegrichtplan) *
 
 614.1,
-AWN *
-Art. 15 ff.
-und 22
+Art. 9
 ff. *
+
+79B
+
+Fusswegnetz (Fussweg- 614.1,
+richtplan) *
+Art. 9
+ff. *
+
+ÖREBK ZB DS
+*
+
+AWN *
 
 A
 
 Ja
 
-79B
-
-Fusswegnetze
-
-614.1,
-GemeinArt. 15 ff. de
-und 22
+Gemeinde
 [AMO] *
-ff. *
+
+A
+
+Ja
+
+X
+
+A
+
+Ja
+
+79D * Fusswegnetz (Fussweg- 614.1,
+Gemein- X
+plan)
+Art. 15 ff. de
+[AMO]
 
 A
 
@@ -889,33 +920,26 @@ B
 
 Abfallanlagen
 
+AUE *
+
+A
+
+79C * Wanderwegnetz (Wanderwegplan)
+
+10
+
+614.1,
+AWN
+Art. 15 ff.
+
 721.1,
 Art. 18;
 721.11,
 § 11 *
 
-AUE *
-
-A
-
-…
-
-…
-
-115 * …
-
-10
-
-ÖREBK ZB DS
-*
-
-…
-
 Ja
 
 Ja
-
-… …
 
 214.21
 ID
@@ -1066,6 +1090,7 @@ Art. 70 *
 X*
 
 A*
+
 11
 
 214.21
@@ -1157,20 +1182,20 @@ Rebbaukataster
 821.12,
 §2*
 
-Amt für
-Landwirtschaft
-(ALW)
-
 A
 
 Ja
 
-…
-
-…
-
-152 * …
 153
+
+Landwirtschaftliche Kul- 821.1,
+ALW
+turflächen
+Art. 27 *
+
+A
+
+Ja
 
 12
 
@@ -1185,19 +1210,11 @@ Kanton
 Gemeinde
 [AUE] *
 
-Landwirtschaftliche Kul- 821.1,
-ALW
-turflächen
-Art. 27 *
-
-…
+Amt für
+Landwirtschaft
+(ALW)
 
 Ja
-
-Ja
-
-… …
-A
 
 Ja
 
@@ -1225,24 +1242,14 @@ Art. 5;
 821.113
 *
 
-156 * …
-
-…
-
-…
+157
 
 ÖREBK ZB DS
 *
 
 A
 
-…
-
 Ja
-
-… …
-
-157
 
 Statische Waldgrenzen * 831.1,
 Gemein- X *
@@ -1580,6 +1587,7 @@ ff. *
 Legende:
 
 ID = Identifikator
+
 15
 
 214.21
@@ -1605,49 +1613,11 @@ ID
 
 Bezeichnung
 
-Rechts- Stelle
-grundlage
-Kanton
-(NG) *
-
-ÖREBK ZB * DS *
-*
-
-1-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-2-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
 3-NW
 
-Kirch- und Kapellgemeinden
-(römisch-katholisch)
-
-111, Art. STK
-88;
+Kirch- und Kapellge- 111, Art. STK
+meinden (römisch- 88;
+katholisch)
 171.1,
 Art. 1, 2
 und 6;
@@ -1656,11 +1626,31 @@ Art. 2 *
 
 *
 
-A*
+A * Ja
 
-Ja
+4-NW
+
+Kirchgemeinden und 111, Art. STK
+Kirchkreise (evange- 88;
+lisch-reformiert)
+171.1,
+Art. 1, 2
+und 6;
+191.2,
+Art. 5 *
+
+*
+
+A * Ja
 
 16
+
+Rechts- Stelle
+grundlage
+Kanton
+(NG)
+
+ÖREBK ZB DS
 
 214.21
 ID
@@ -1670,30 +1660,9 @@ Bezeichnung
 Rechts- Stelle
 grundlage
 Kanton
-(NG) *
+(NG)
 
-ÖREBK ZB * DS *
-*
-
-4-NW
-
-Kirchgemeinden
-und Kirchkreise
-(evangelischreformiert)
-
-111, Art. STK
-88;
-171.1,
-Art. 1, 2
-und 6;
-191.2,
-Art. 5 *
-
-*
-
-A*
-
-Ja
+ÖREBK ZB DS
 
 5-NW
 
@@ -1706,191 +1675,104 @@ Art. 3 *
 
 *
 
-A*
-
-Ja
+A * Ja
 
 6-NW
 
-Fischereigemein- 112.2,
+Fischereigemeinschaft Nidwalden /
+Luzern
+
+112.2,
 Amt für
-schaft Nidwalden §§ 2 und Justiz
-/ Luzern
+§§ 2 und Justiz
 10 *
 (AFJ)
 
 *
 
-A*
-
-Ja
+A * Ja
 
 7-NW
 
-Flurgenossenschaften
-
-211.4 *
+Flurgenossenschaf- 211.4 *
+ten
 
 Gemein- *
 de [STK]
 
-A*
-
-Ja
-
-8-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-9-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-10-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-11-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-12-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-13-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-14-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-15-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-16-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-17-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
+A * Ja
 
 18-NW
 
-Kulturgüterschutz 322.1,
+Kulturgüterschutz
+322.1,
 Amt für
-(kantonales InArt. 2 f. * Kultur
-ventar und kanto(AFK) *
-naler Massnahmenplan)
+(kantonales Inventar Art. 2 f. * Kultur
+und kantonaler
+(AFK) *
+Massnahmenplan)
 
 *
 
-A*
+A * Ja
 
-Ja
+19-NW
+
+Kulturgüterschutz
+322.1,
+Gemein(kommunales Inven- Art. 2 f. * de
+tar und kommunaler
+[AFK] *
+Massnahmenplan)
+
+*
+
+A * Ja
+
+20-NW
+
+Inventar der Ortsbildschutzobjekte
+von nationaler und
+regionaler Bedeutung *
+
+322.2,
+AFK *
+Art. 5 ff.;
+322.21,
+§1*
+
+*
+
+A * Ja
+
+21-NW
+
+Inventar der Ortsbildschutzobjekte
+von nationaler und
+regionaler Bedeutung *
+
+322.2,
+Gemein- *
+Art. 5 ff.; de [AFK]
+322.21,
+§1*
+
+A * Ja
+
+22-NW
+
+Inventar der geschützten Kulturdenkmäler von nationaler, regionaler
+und lokaler Bedeutung *
+
+322.2,
+AFK
+Art. 5 ff.;
+322.21,
+§1*
+
+A * Ja
+
+X*
 
 17
 
@@ -1899,202 +1781,76 @@ ID
 
 Bezeichnung
 
-19-NW
-
-Kulturgüterschutz 322.1,
-Gemein(kommunales In- Art. 2 f. * de
-ventar und kom[AFK] *
-munaler Massnahmenplan)
-
-*
-
-A*
-
-Ja
-
-20-NW
-
-Inventar der Orts- 322.2,
-AFK *
-bildschutzobjekte Art. 5 ff.;
-von nationaler
-322.21,
-und regionaler
-§1*
-Bedeutung *
-
-*
-
-A*
-
-Ja
-
-21-NW
-
-Inventar der Orts- 322.2,
-Gemein- *
-bildschutzobjekte Art. 5 ff.; de [AFK]
-von nationaler
-322.21,
-und regionaler
-§1*
-Bedeutung *
-
-A*
-
-Ja
-
-22-NW
-
-Inventar der geschützten Kulturdenkmäler von
-nationaler, regionaler und lokaler
-Bedeutung *
-
-322.2,
-AFK
-Art. 5 ff.;
-322.21,
-§1*
-
-X*
-
-A*
-
-Ja
-
-23-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-23a-NW * …
-
-…
-
-…
-
-…
-
-…
-
-…
-
 24-NW
 
-Inventar der Bodenaltertümer
-
-322.2,
+Inventar der Boden- 322.2,
 Staatsar- *
+altertümer
 Art. 4 ff.; chiv
 322.21, (STAR) *
 §1*
 
-A*
-
-Ja
+A * Ja
 
 25-NW
 
-Archäologische 322.2,
+Archäologische Bo- 322.2,
 STAR *
-Bodenfunde
-Art. 32
-(Fundstellenplan) und 36,
+denfunde (Fundstel- Art. 32
+lenplan)
+und 36,
 322.21,
 §§ 1 und
 13 *
-
-18
-
-Rechts- Stelle
-grundlage
-Kanton
-(NG) *
-
-ÖREBK ZB * DS *
-*
 
 *
 
 B*
 
-214.21
-ID
-
-Bezeichnung
-
-Rechts- Stelle
-grundlage
-Kanton
-(NG) *
-
 26-NW
 
-Grabungsschutz- 322.2,
+Grabungsschutzge- 322.2,
 STAR *
-gebiete
+biete
 Art. 34 *
-
-27-NW
-
-Inventar der Naturschutzobjekte
-von nationaler
-und regionaler
-Bedeutung *
-
-331.1,
-Art. 6 ff.;
-331.11,
-§ 10 *
-
-28-NW
-
-Inventar der Naturschutzobjekte
-von lokaler Bedeutung *
-
-331.1,
-GemeinArt. 6 ff.; de
-331.11, [FNL] *
-§ 10 *
-
-29-NW
-
-Landschaftsschutz von nationaler und regionaler Bedeutung
-
-30-NW *
-
-ÖREBK ZB * DS *
-*
 
 X*
 
-A*
+A * Ja
 
-Ja
+27-NW
+
+Inventar der Natur- 331.1,
+schutzobjekte von
+Art. 6 ff.;
+nationaler und regio- 331.11,
+naler Bedeutung *
+§ 10 *
 
 Fachstel- *
 le Naturund
 Landschaftsschutz
 (FNL) *
 
-A*
+A * Ja
 
-Ja
+28-NW
+
+Inventar der Natur- 331.1,
+Gemeinschutzobjekte von
+Art. 6 ff.; de
+lokaler Bedeutung * 331.11, [FNL] *
+§ 10 *
 
 *
 
-A*
+A * Ja
 
-Ja
+29-NW
+
+Landschaftsschutz
+von nationaler und
+regionaler Bedeutung
 
 331.1,
 FNL *
@@ -2107,21 +1863,7 @@ Art. 11,
 
 X*
 
-A*
-
-Ja
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
+A * Ja
 
 31-NW
 
@@ -2132,20 +1874,37 @@ Art. 21;
 331.13,
 §5*
 
-FNL *
-
 *
 
-A*
+A * Ja
 
-Ja
+18
+
+Rechts- Stelle
+grundlage
+Kanton
+(NG)
+
+FNL *
+
+ÖREBK ZB DS
+
+214.21
+ID
+
+Bezeichnung
+
+Rechts- Stelle
+grundlage
+Kanton
+(NG)
+
+ÖREBK ZB DS
 
 32-NW
 
-Schutzgebiet
-Gnappiried
-
-NG
+Schutzgebiet Gnap- NG
+piried
 332.12
 §§ 1, 3
 
@@ -2157,10 +1916,8 @@ A*
 
 33-NW
 
-Schutzgebiet
-Stansstaderried
-
-NG
+Schutzgebiet Stans- NG
+staderried
 332.14
 §§ 1, 2
 
@@ -2170,17 +1927,11 @@ ARE
 
 A*
 
-19
-
-214.21
-ID
-
-Bezeichnung
-
 34-NW
 
-Zivilschutzkatas- 421.1,
-ter
+Zivilschutzkataster
+
+421.1,
 Art. 14
 Abs. 2 *
 
@@ -2201,19 +1952,15 @@ Steueramt *
 
 *
 
-A*
-
-Ja
+A * Ja
 
 36-NW
 
-Kommunale
-611.1,
-Richtpläne (Sied- Art. 9 f.
-lungsleitbilder,
-und 13
-Verkehrsrichtplä- ff.;
-ne) *
+Kommunale Richt- 611.1,
+pläne (Siedlungsleit- Art. 9 f.
+bilder, Verkehrsricht- und 13
+pläne) *
+ff.;
 622.1,
 Art. 21 *
 
@@ -2224,176 +1971,60 @@ ARE] *
 
 *
 
-A*
-
-Ja
-
-37-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-38-NW *
-
-…
-
-…
-
-…*
-
-…
-
-…
-
-…
-
-39-NW *
-
-…
-
-…
-
-…*
-
-…
-
-…
-
-…
-
-40-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-41-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-42-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-43-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
+A * Ja
 
 44-NW
 
-Beitragsperime- 611.11,
-ter für öffentliche § 55 *
-Werke oder Werke in öffentlichem
-Interesse
+Beitragsperimeter
+611.11,
+für öffentliche Werke § 55 *
+oder Werke in öffentlichem Interesse
 
 Gemeinde
 
 *
 
-A*
-
-Ja
+A * Ja
 
 45-NW
 
-Leitungskataster 622.1,
+Leitungskataster
+622.1,
 Amt für
-Elektrizität ÖfArt. 58 * Mobilität
-fentliche Be(AMO) *
-leuchtung (Kantonsstrassen) *
+Elektrizität Öffentli- Art. 58 * Mobilität
+che Beleuchtung
+(AMO) *
+(Kantonsstrassen) *
 
 *
 
-B*
+B * (Ja)
 
-(Ja)
+46-NW
 
-20
+Leitungskataster
+622.1,
+GemeinElektrizität Öffentli- Art. 58 * de
+che Beleuchtung
+[AMO] *
+(Gemeindestrassen)
 
-Rechts- Stelle
-grundlage
-Kanton
-(NG) *
-
-ÖREBK ZB * DS *
 *
+
+B * (Ja)
+
+19
 
 214.21
 ID
 
 Bezeichnung
 
-Rechts- Stelle
-grundlage
-Kanton
-(NG) *
-
-46-NW
-
-Leitungskataster 622.1,
-GemeinElektrizität ÖfArt. 58 * de
-fentliche Be[AMO] *
-leuchtung
-(Gemeindestrassen)
-
-*
-
-B*
-
-(Ja)
-
 47-NW
 
-Leitungskataster 641.2,
-übrige LeitunArt. 7 *
-gen *
+Leitungskataster üb- 641.2,
+rige Leitungen *
+Art. 7 *
 
 Gemeinde [Amt
 für Umwelt und
@@ -2402,14 +2033,14 @@ AUE] *
 
 *
 
-B*
-
-(Ja)
+B * (Ja)
 
 48-NW
 
-Leitungskataster 641.2,
+Leitungskataster
 Fernwärme
+
+641.2,
 Art. 7 *
 
 Gemeinde
@@ -2417,48 +2048,40 @@ Gemeinde
 
 *
 
-B*
-
-(Ja)
+B * (Ja)
 
 49-NW
 
-Leitungskataster 641.2,
-Elektrizität
+Leitungskataster
+Elektrizität Stromversorgung
+
+641.2,
 Art. 7 *
-Stromversorgung
 
 Gemeinde
 [AUE] *
 
 *
 
-B*
-
-(Ja)
+B * (Ja)
 
 50-NW
 
 Anlagenkataster
-Siedlungsentwässerung *
-
 631.1,
-GemeinArt. 88 * de
+GemeinSiedlungsentwässe- Art. 88 * de
+rung *
 [AUE] *
 
 *
 
-A*
-
-(Ja)
+A * (Ja)
 
 51-NW
 
 Anlagenkataster
-Wasserversorgung *
-
 611.1,
-Art.
+Wasserversorgung * Art.
 136 *
 
 Gemeinde
@@ -2466,58 +2089,65 @@ Gemeinde
 
 *
 
-B*
-
-(Ja)
+B * (Ja)
 
 52-NW
 
-Leitungskataster 611.11,
-Telekommunika- § 55 *
-tion
+Leitungskataster Te- 611.11,
+lekommunikation
+§ 55 *
 
 Gemeinde
 [AUE] *
 
 *
 
-B*
-
-(Ja)
+B * (Ja)
 
 53-NW
 
-Leitungskataster 611.11,
-Kabelkommuni- § 55 *
-kation
+Leitungskataster Ka- 611.11,
+belkommunikation
+§ 55 *
 
 Gemeinde
 [AUE] *
 
 *
 
-B*
+B * (Ja)
 
-(Ja)
+55-NW
 
-54-NW *
+Feuerschutzplanung 613.1 *
 
-…
+Nidwald- *
+ner
+Sachversicherung
+(NSV) *
 
-…
+56-NW
 
-…
+Feuerungskontrolle
 
-…
+20
 
-…
+Rechts- Stelle
+grundlage
+Kanton
+(NG)
 
-…
+721.1,
+AUE *
+Art. 35 *
 
-ÖREBK ZB * DS *
+ÖREBK ZB DS
+
 *
 
-21
+A*
+
+B*
 
 214.21
 ID
@@ -2527,44 +2157,14 @@ Bezeichnung
 Rechts- Stelle
 grundlage
 Kanton
-(NG) *
-
-55-NW
-
-Feuerschutzplanung
-
-613.1 *
-
-56-NW
-
-Feuerungskontrolle
-
-721.1,
-AUE *
-Art. 35 *
+(NG)
 
 57-NW
 
-Löschwasserver- 613.1,
-sorgung
+Löschwasserversor- 613.1,
+gung
 §§ 44
 ff. *
-
-58-NW
-
-ÖREBK ZB * DS *
-*
-
-Nidwald- *
-ner
-Sachversicherung
-(NSV) *
-
-A*
-
-*
-
-B*
 
 NSV
 
@@ -2572,9 +2172,11 @@ NSV
 
 A*
 
-Strassenver622.1,
-zeichnis für Kan- Art. 5 ff.
-tonsstrassen *
+58-NW
+
+Strassenverzeichnis 622.1,
+für KantonsstrasArt. 5 ff.
+sen *
 und 12;
 622.11,
 §§ 4 f. *
@@ -2583,37 +2185,29 @@ AMO *
 
 *
 
-A*
-
-Ja
+A * Ja
 
 59-NW
 
-Strassenver622.1,
-zeichnis für
-Art. 8
-Gemeindestras- ff. *
+Strassenverzeichnis 622.1,
+für Gemeindestras- Art. 8
 sen, öffentliche
+ff. *
 Strassen privater
-Eigentümer und
-Privatstrassen
+Eigentümer und Privatstrassen
 
 Gemeinde
 [AMO] *
 
 *
 
-A*
-
-Ja
+A * Ja
 
 60-NW
 
 Projektierung
-622.1,
-Strassen (allge- Art. 22a
-meine Linienfüh- ff. *
-rung und Regelquerschnitt) Kantonsstrassen *
+Strassen (allgemeine Linienführung
+und Regelquerschnitt) Kantonsstrassen *
 
 AMO *
 
@@ -2621,138 +2215,72 @@ AMO *
 
 A*
 
-61-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
 62-NW
 
-Projektierungszo- 622.1,
+Projektierungszonen 622.1,
 AMO *
-nen KantonsArt. 23 *
-strassen
+Kantonsstrassen
+Art. 23 *
 
 X*
 
-A*
+A * Ja
 
-Ja
+63-NW
 
-22
+Baulinien Kantonsstrassen
 
-…
+X*
+
+A * Ja
+
+65-NW
+
+Projektierung
+622.1,
+GemeinStrassen (allgemei- Art. 20 * de
+ne Linienführung
+[AMO] *
+und Regelquerschnitt) Gemeindestrassen, öffentliche
+Strassen privater
+Eigentümer und Privatstrassen *
+
+*
+
+A * Ja
+
+622.1,
+Art. 22a
+ff. *
+
+622.1,
+AMO *
+Art. 28 *
+
+ÖREBK ZB DS
+
+21
 
 214.21
 ID
 
 Bezeichnung
 
-Rechts- Stelle
-grundlage
-Kanton
-(NG) *
-
-ÖREBK ZB * DS *
-*
-
-63-NW
-
-Baulinien Kantonsstrassen
-
-622.1,
-AMO *
-Art. 28 *
-
-X*
-
-A*
-
-Ja
-
-64-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-65-NW
-
-Projektierung
-622.1,
-GemeinStrassen (allge- Art. 20 * de
-meine Linienfüh[AMO] *
-rung und Regelquerschnitt)
-Gemeindestrassen, öffentliche
-Strassen privater
-Eigentümer und
-Privatstrassen *
-
-*
-
-A*
-
-Ja
-
 66-NW
 
-Projektierungszo- 622.1,
+Projektierungszonen 622.1,
 Gemein- X *
-nen Gemeinde- Art. 23 * de
-strassen, öffentli[AMO] *
-che Strassen privater Eigentümer
+Gemeindestrassen, Art. 23 * de
+öffentliche Strassen
+[AMO] *
+privater Eigentümer
 und Privatstrassen
 
-A*
-
-Ja
-
-67-NW *
-
-…
-
-…
-
-…*
-
-…
-
-…
-
-…
-
-68-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
+A * Ja
 
 69-NW
 
-Gewässerkataster *
-
-631.1,
+Gewässerkataster * 631.1,
 Art. 8;
 631.11,
 §2*
@@ -2763,51 +2291,13 @@ Wald
 und Naturgefahren
 (AWN) *
 
-A*
-
-Ja
-
-70-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-71-NW *
-
-…
-
-…
-
-…*
-
-…
-
-…
-
-…
-
-…
-
-23
-
-214.21
-ID
-
-Bezeichnung
+A * Ja
 
 72-NW
 
-Wasserrechtsver- 631.1,
-zeichnis
+Wasserrechtsverzeichnis
+
+631.1,
 Art. 8;
 631.11,
 §3*
@@ -2816,178 +2306,85 @@ AUE *
 
 *
 
-A*
-
-Ja
-
-73-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
+A * Ja
 
 74-NW
 
-Parkierungsflächen des
-Kantons *
+Parkierungsflächen
+des Kantons *
 
 651.112, Hochbau *
 §3*
 amt *
 
-A*
-
-Ja
+A * Ja
 
 75-NW
 
-Öffentlicher Ver- 652.1 *
-kehr: Tarifzonen,
-Linien, Haltestellen, ÖV-Güteklassen *
+Öffentlicher Verkehr: 652.1 *
+Tarifzonen, Linien,
+Haltestellen, ÖVGüteklassen *
 
 AMO *
 
 *
 
-A*
-
-Ja
+A * Ja
 
 76-NW
 
-Nicht eidgenös- 653.11,
-sisch konzessio- Art. 2 *
-nierte Seilbahnen
-und Skilifte
+Nicht eidgenössisch 653.11,
+konzessionierte Seil- Art. 2 *
+bahnen und Skilifte
 
 AWN *
 
 *
 
-A*
-
-Ja
-
-77-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
+A * Ja
 
 78-NW
 
-Schifffahrt:
-Wasserflächen
-für Fahrten mit
-Wasserski und
+Schifffahrt: Wasser- 654.11,
+flächen für Fahrten § 1 *
+mit Wasserski und
 ähnlichen Geräten
-
-654.11,
-§1*
 
 Kantons- *
 polizei
 (KAPO) *
 
-A*
-
-Ja
-
-79-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-80-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-81-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
+A * Ja
 
 82-NW
 
-Abfallsammel721.1,
-Gemeinstellen und Sam- Art. 16 * de
-meltouren
+Abfallsammelstellen 721.1,
+Gemeinund Sammeltouren Art. 16 * de
 [AUE] *
 
 *
 
-A*
-
-Ja
+A * Ja
 
 83-NW
 
 Wärmenutzung
-(Erdsondenkataster)
+631.1,
+AUE *
+(Erdsondenkataster) Art. 71 *
 
 *
 
-A*
+A * Ja
 
-Ja
-
-24
+22
 
 Rechts- Stelle
 grundlage
 Kanton
-(NG) *
+(NG)
 
-631.1,
-AUE *
-Art. 71 *
-
-ÖREBK ZB * DS *
-*
+ÖREBK ZB DS
 
 214.21
 ID
@@ -2997,10 +2394,9 @@ Bezeichnung
 Rechts- Stelle
 grundlage
 Kanton
-(NG) *
+(NG)
 
-ÖREBK ZB * DS *
-*
+ÖREBK ZB DS
 
 84-NW
 
@@ -3014,65 +2410,10 @@ Art. 94 *
 
 B*
 
-85-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-86-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-87-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-88-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
 89-NW
 
-Landwirtschaftliche Pacht
+Landwirtschaftliche
+Pacht
 
 825.11,
 §8*
@@ -3085,8 +2426,7 @@ A*
 
 90-NW
 
-Forstliche
-Betriebspläne
+Forstliche Betriebspläne
 
 831.1,
 Art. 27;
@@ -3114,9 +2454,7 @@ AWN *
 
 *
 
-A*
-
-Ja
+A * Ja
 
 92-NW
 
@@ -3128,28 +2466,11 @@ Art. 25 *
 
 *
 
-A*
-
-Ja
-
-93-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
+A * Ja
 
 94-NW
 
-Patent- und
-Pachtkreise (Fischerei)
+Patent- und Pachtkreise (Fischerei)
 
 842.1
 Art. 6,
@@ -3159,114 +2480,29 @@ AFJ
 
 *
 
-A*
-
-Ja
+A * Ja
 
 95-NW
 
-Fischschongebie- 842.1,
+Fischschongebiete * 842.1,
 AFJ
-te *
 Art. 43 *
 
 *
 
-A*
-
-Ja
+A * Ja
 
 96-NW
 
 Erdbebenmikrozonierung
 
+*
+
+A * Ja
+
 867.1 *
 
 NSV
-
-*
-
-A*
-
-Ja
-
-97-NW *
-
-…
-
-…
-
-…*
-
-…
-
-…
-
-…
-
-98-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-
-99-NW *
-
-…
-
-…
-
-…
-
-…
-
-…
-
-…
-25
-
-214.21
-ID
-
-Rechts- Stelle
-grundlage
-Kanton
-(NG) *
-
-ÖREBK ZB * DS *
-*
-
-100-NW * …
-
-…
-
-…
-
-…
-
-…
-
-…
-
-101-NW * …
-
-…
-
-…
-
-…
-
-…
-
-…
 
 102-NW * Baugesuche
 
@@ -3277,24 +2513,34 @@ GemeinArt. 143; de [ARE]
 
 B
 
-103-NW * Kataster über
-umweltrelevante
-Anlagen und
-Betriebe (Industrie- und Gewerbekataster)
+103-NW * Kataster über umweltrelevante Anlagen und Betriebe
+(Industrie- und
+Gewerbekataster)
 
 721.1,
 Art. 12
 
-AUE
-
 B
 
-104-NW * Baulinien
-622.1,
-Gemeindestras- Art. 28
-sen, öffentliche
-Strassen privater
-Eigentümer, Privatstrassen
+AUE
+
+23
+
+214.21
+ID
+
+Bezeichnung
+
+Rechts- Stelle
+grundlage
+Kanton
+(NG)
+
+ÖREBK ZB DS
+
+104-NW * Baulinien Gemein- 622.1,
+destrassen, öffentli- Art. 28
+che Strassen privater Eigentümer, Privatstrassen
 
 Gemein- X
 de
@@ -3304,10 +2550,9 @@ A
 
 Ja
 
-105-NW * Kataster der Ge- 631.1,
-fahrengebiete
-Art. 9
-und Abflusskorridore
+105-NW * Kataster der Gefah- 631.1,
+rengebiete und Ab- Art. 9
+flusskorridore
 
 AWN
 
@@ -3322,58 +2567,39 @@ AWN
 
 A
 
-107-NW * Versorgungsge- 631.1,
-biete der öffentli- Art. 134
-chen Wasserversorgungsorganisationen
+107-NW * Versorgungsgebiete 631.1,
+der öffentlichen
+Art. 134
+Wasserversorgungsorganisationen
 
 Gemeinde [AUE]
 
 A
 
-108-NW * Wasserversorgungsplan
-
-Gemeinde [AUE]
-
-A
-
-26
-
-Bezeichnung
-
-631.1,
-Art. 10
-
-631.1,
+108-NW * Wasserversorgungs- 631.1,
+plan
 Art. 135
 
-Ja
+Gemeinde [AUE]
 
-214.21
-ID
+A
 
-Bezeichnung
-
-109-NW * Inventar der
-schutzwürdigen
-Gebäude und
-Baugruppen
-2
-
-Rechts- Stelle
-grundlage
-Kanton
-(NG) *
-322.2,
-Art. 5;
+109-NW * Inventar der schutz- 322.2,
+würdigen Gebäude Art. 5;
+und Baugruppen
 322.21,
 §1
 
 AFK
 
-ÖREBK ZB * DS *
-*
-
 A
+
+2
+
+631.1,
+Art. 10
+
+Ja
 
 Ja
 
@@ -3389,13 +2615,17 @@ C = nicht öffentlich
 DS = Download Service
 Ja = generell
 (Ja) = nur für Berechtigte *
+24
+
+214.21
 3
 
 …*
 
-27
+25
 
 214.21
+
 Änderungstabelle - Nach Beschluss
 Beschluss Inkrafttreten Element
 
@@ -3657,14 +2887,12 @@ geändert
 
 12.12.2023 01.01.2024
 
-§ A1-1 Abs. 1, Tabelle, "Rechtsgrundlage
-Kanton (NG)"
-
-umbenannt
+§ A1-1 Abs. 1, Tabelle, "7" / "Rechtsgrundla- geändert
+ge Kanton (NG)"
 
 2023-047
 
-28
+26
 
 Fundstelle
 
@@ -3677,14 +2905,18 @@ Fundstelle
 
 12.12.2023 01.01.2024
 
-§ A1-1 Abs. 1, Tabelle, "7" / "Rechtsgrundla- geändert
-ge Kanton (NG)"
+§ A1-1 Abs. 1, Tabelle, "Rechtsgrundlage
+Kanton (NG)"
+
+umbenannt
 
 2023-047
 
 12.12.2023 01.01.2024
 
 § A1-1 Abs. 1, Tabelle, "ÖREBK"
+
+umbenannt
 
 2023-047
 
@@ -3901,9 +3133,7 @@ geändert
 
 2023-047
 
-umbenannt
-
-29
+27
 
 214.21
 Beschluss Inkrafttreten Element
@@ -4120,7 +3350,7 @@ eingefügt
 
 2023-047
 
-30
+28
 
 214.21
 Beschluss Inkrafttreten Element
@@ -4351,7 +3581,7 @@ geändert
 
 2023-047
 
-31
+29
 
 214.21
 Beschluss Inkrafttreten Element
@@ -4592,7 +3822,7 @@ geändert
 
 2023-047
 
-32
+30
 
 214.21
 Beschluss Inkrafttreten Element
@@ -4821,7 +4051,7 @@ geändert
 
 2023-047
 
-33
+31
 
 214.21
 Beschluss Inkrafttreten Element
@@ -5054,7 +4284,7 @@ eingefügt
 
 2023-047
 
-34
+32
 
 214.21
 Beschluss Inkrafttreten Element
@@ -5310,7 +4540,7 @@ aufgehoben 2023-047
 
 aufgehoben 2023-047
 
-35
+33
 
 214.21
 Beschluss Inkrafttreten Element
@@ -5559,7 +4789,7 @@ geändert
 
 2023-047
 
-36
+34
 
 Fundstelle
 
@@ -5832,7 +5062,7 @@ geändert
 
 2023-047
 
-37
+35
 
 214.21
 Beschluss Inkrafttreten Element
@@ -6083,7 +5313,7 @@ geändert
 
 2023-047
 
-38
+36
 
 214.21
 Beschluss Inkrafttreten Element
@@ -6346,7 +5576,7 @@ geändert
 
 2023-047
 
-39
+37
 
 214.21
 Beschluss Inkrafttreten Element
@@ -6603,7 +5833,7 @@ aufgehoben 2023-047
 
 aufgehoben 2023-047
 
-40
+38
 
 214.21
 Beschluss Inkrafttreten Element
@@ -6858,7 +6088,7 @@ geändert
 
 aufgehoben 2023-047
 
-41
+39
 
 214.21
 Beschluss Inkrafttreten Element
@@ -7123,7 +6353,7 @@ geändert
 
 aufgehoben 2023-047
 
-42
+40
 
 Fundstelle
 
@@ -7322,9 +6552,91 @@ geändert
 
 aufgehoben 2023-047
 
-43
+18.08.2026 01.09.2026
+
+§ A1-1 Abs. 1, Tabelle, "17" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2026-032
+
+18.08.2026 01.09.2026
+
+§ A1-1 Abs. 1, Tabelle, "67C"
+
+eingefügt
+
+2026-032
+
+18.08.2026 01.09.2026
+
+§ A1-1 Abs. 1, Tabelle, "67D"
+
+eingefügt
+
+2026-032
+
+18.08.2026 01.09.2026
+
+§ A1-1 Abs. 1, Tabelle, "79A" / "Bezeichnung"
+
+geändert
+
+2026-032
+
+18.08.2026 01.09.2026
+
+§ A1-1 Abs. 1, Tabelle, "79A" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2026-032
+
+18.08.2026 01.09.2026
+
+§ A1-1 Abs. 1, Tabelle, "79B" / "Bezeichnung"
+
+geändert
+
+2026-032
+
+18.08.2026 01.09.2026
+
+§ A1-1 Abs. 1, Tabelle, "79B" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2026-032
+
+41
 
 214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+18.08.2026 01.09.2026
+
+§ A1-1 Abs. 1, Tabelle, "79C"
+
+eingefügt
+
+2026-032
+
+18.08.2026 01.09.2026
+
+§ A1-1 Abs. 1, Tabelle, "79D"
+
+eingefügt
+
+2026-032
+
+42
+
+214.21
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -7392,6 +6704,14 @@ geändert
 geändert
 
 2023-047
+
+§ A1-1 Abs. 1, Tabelle, "17" / "Rechtsgrundlage Kanton (NG)"
+
+18.08.2026 01.09.2026
+
+geändert
+
+2026-032
 
 § A1-1 Abs. 1, Tabelle, "17" / "Stelle"
 
@@ -7535,6 +6855,15 @@ geändert
 
 2023-047
 
+43
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A1-1 Abs. 1, Tabelle, "51" / "Rechtsgrundlage Kanton (NG)"
 
 12.12.2023 01.01.2024
@@ -7550,15 +6879,6 @@ geändert
 geändert
 
 2023-047
-
-44
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A1-1 Abs. 1, Tabelle, "52" / "Bezeichnung"
 
@@ -7728,6 +7048,22 @@ geändert
 
 2022-023
 
+§ A1-1 Abs. 1, Tabelle, "67C"
+
+18.08.2026 01.09.2026
+
+eingefügt
+
+2026-032
+
+§ A1-1 Abs. 1, Tabelle, "67D"
+
+18.08.2026 01.09.2026
+
+eingefügt
+
+2026-032
+
 § A1-1 Abs. 1, Tabelle, "68" / "Bezeichnung"
 
 12.12.2023 01.01.2024
@@ -7743,6 +7079,15 @@ geändert
 geändert
 
 2023-047
+
+44
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
 
 § A1-1 Abs. 1, Tabelle, "69" / "Rechtsgrundlage Kanton (NG)"
 
@@ -7767,15 +7112,6 @@ geändert
 geändert
 
 2023-047
-
-45
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A1-1 Abs. 1, Tabelle, "73A" / "Stelle"
 
@@ -7873,6 +7209,14 @@ geändert
 
 2023-047
 
+§ A1-1 Abs. 1, Tabelle, "79A" / "Bezeichnung"
+
+18.08.2026 01.09.2026
+
+geändert
+
+2026-032
+
 § A1-1 Abs. 1, Tabelle, "79A" / "Rechtsgrundlage Kanton (NG)"
 
 12.12.2023 01.01.2024
@@ -7880,6 +7224,14 @@ geändert
 geändert
 
 2023-047
+
+§ A1-1 Abs. 1, Tabelle, "79A" / "Rechtsgrundlage Kanton (NG)"
+
+18.08.2026 01.09.2026
+
+geändert
+
+2026-032
 
 § A1-1 Abs. 1, Tabelle, "79A" / "Stelle"
 
@@ -7889,6 +7241,14 @@ geändert
 
 2023-047
 
+§ A1-1 Abs. 1, Tabelle, "79B" / "Bezeichnung"
+
+18.08.2026 01.09.2026
+
+geändert
+
+2026-032
+
 § A1-1 Abs. 1, Tabelle, "79B" / "Rechtsgrundlage Kanton (NG)"
 
 12.12.2023 01.01.2024
@@ -7897,6 +7257,14 @@ geändert
 
 2023-047
 
+§ A1-1 Abs. 1, Tabelle, "79B" / "Rechtsgrundlage Kanton (NG)"
+
+18.08.2026 01.09.2026
+
+geändert
+
+2026-032
+
 § A1-1 Abs. 1, Tabelle, "79B" / "Stelle"
 
 21.06.2022 01.07.2022
@@ -7904,6 +7272,22 @@ geändert
 geändert
 
 2022-023
+
+§ A1-1 Abs. 1, Tabelle, "79C"
+
+18.08.2026 01.09.2026
+
+eingefügt
+
+2026-032
+
+§ A1-1 Abs. 1, Tabelle, "79D"
+
+18.08.2026 01.09.2026
+
+eingefügt
+
+2026-032
 
 § A1-1 Abs. 1, Tabelle, "81" / "Bezeichnung"
 
@@ -7928,6 +7312,15 @@ geändert
 geändert
 
 2022-023
+
+45
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
 
 § A1-1 Abs. 1, Tabelle, "81" / "Stelle"
 
@@ -8014,15 +7407,6 @@ geändert
 geändert
 
 2023-047
-
-46
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A1-1 Abs. 1, Tabelle, "116" / "ÖREBK"
 
@@ -8168,6 +7552,15 @@ geändert
 
 2023-047
 
+46
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A1-1 Abs. 1, Tabelle, "132" / "ÖREBK"
 
 12.12.2023 01.01.2024
@@ -8255,15 +7648,6 @@ geändert
 geändert
 
 2023-047
-
-47
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A1-1 Abs. 1, Tabelle, "139" / "Rechtsgrundlage Kanton (NG)"
 
@@ -8397,6 +7781,15 @@ geändert
 
 aufgehoben 2023-047
 
+47
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A1-1 Abs. 1, Tabelle, "157" / "Bezeichnung"
 
 12.12.2023 01.01.2024
@@ -8484,15 +7877,6 @@ geändert
 geändert
 
 2023-047
-
-48
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A1-1 Abs. 1, Tabelle, "161" / "Stelle"
 
@@ -8622,6 +8006,15 @@ geändert
 
 2023-047
 
+48
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A1-1 Abs. 1, Tabelle, "184" / "Rechtsgrundlage Kanton (NG)"
 
 12.12.2023 01.01.2024
@@ -8701,15 +8094,6 @@ geändert
 geändert
 
 2023-047
-
-49
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A1-1 Abs. 1, Tabelle, "190" / "Rechtsgrundlage Kanton (NG)"
 
@@ -8865,6 +8249,15 @@ aufgehoben 2023-047
 
 aufgehoben 2023-047
 
+49
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-1 Abs. 1, Tabelle, "Rechtsgrundlage
 Kanton (NG)"
 
@@ -8967,15 +8360,6 @@ geändert
 geändert
 
 2023-047
-
-50
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-1 Abs. 1, Tabelle, "5-NW" / "ZB"
 
@@ -9125,6 +8509,15 @@ geändert
 
 2023-047
 
+50
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-1 Abs. 1, Tabelle, "19-NW" / "Rechtsgrundlage Kanton (NG)"
 
 12.12.2023 01.01.2024
@@ -9220,15 +8613,6 @@ geändert
 geändert
 
 2023-047
-
-51
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-1 Abs. 1, Tabelle, "21-NW" / "ZB"
 
@@ -9384,6 +8768,17 @@ geändert
 
 2023-047
 
+2022-029
+
+51
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-1 Abs. 1, Tabelle, "27-NW" / "Bezeichnung"
 
 12.12.2023 01.01.2024
@@ -9479,17 +8874,6 @@ geändert
 geändert
 
 2023-047
-
-52
-
-2022-029
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-1 Abs. 1, Tabelle, "29-NW" / "ÖREBK"
 
@@ -9649,6 +9033,15 @@ geändert
 
 2023-047
 
+52
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-1 Abs. 1, Tabelle, "36-NW" / "Bezeichnung"
 
 12.12.2023 01.01.2024
@@ -9742,18 +9135,6 @@ aufgehoben 2023-047
 12.12.2023 01.01.2024
 
 aufgehoben 2023-047
-
-2022-023
-2022-023
-
-53
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-1 Abs. 1, Tabelle, "44-NW" / "Rechtsgrundlage Kanton (NG)"
 
@@ -9899,6 +9280,18 @@ geändert
 
 2023-047
 
+2022-023
+2022-023
+
+53
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-1 Abs. 1, Tabelle, "48-NW" / "Rechtsgrundlage Kanton (NG)"
 
 12.12.2023 01.01.2024
@@ -10002,15 +9395,6 @@ geändert
 geändert
 
 2023-047
-
-54
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-1 Abs. 1, Tabelle, "51-NW" / "Bezeichnung"
 
@@ -10162,6 +9546,15 @@ geändert
 
 2023-047
 
+54
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-1 Abs. 1, Tabelle, "56-NW" / "Stelle"
 
 12.12.2023 01.01.2024
@@ -10265,15 +9658,6 @@ geändert
 geändert
 
 2022-023
-
-55
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-1 Abs. 1, Tabelle, "59-NW" / "ÖREBK"
 
@@ -10423,6 +9807,15 @@ geändert
 
 2023-047
 
+55
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-1 Abs. 1, Tabelle, "65-NW" / "Stelle"
 
 21.06.2022 01.07.2022
@@ -10520,17 +9913,6 @@ geändert
 geändert
 
 2022-023
-
-56
-
-2022-023
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-1 Abs. 1, Tabelle, "69-NW" / "Stelle"
 
@@ -10686,6 +10068,17 @@ geändert
 
 2023-047
 
+56
+
+2022-023
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-1 Abs. 1, Tabelle, "75-NW" / "ZB"
 
 12.12.2023 01.01.2024
@@ -10781,15 +10174,6 @@ aufgehoben 2023-047
 12.12.2023 01.01.2024
 
 aufgehoben 2023-047
-
-57
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-1 Abs. 1, Tabelle, "82-NW" / "Rechtsgrundlage Kanton (NG)"
 
@@ -10951,6 +10335,15 @@ geändert
 
 2023-047
 
+57
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-1 Abs. 1, Tabelle, "90-NW" / "Stelle"
 
 12.12.2023 01.01.2024
@@ -11043,16 +10436,7 @@ aufgehoben 2023-047
 
 geändert
 
-58
-
 2023-046
-
-214.21
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 § A2-1 Abs. 1, Tabelle, "94-NW" / "Rechtsgrundlage Kanton (NG)"
 
@@ -11218,6 +10602,17 @@ eingefügt
 
 2023-047
 
+58
+
+2022-023
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 § A2-1 Abs. 1, Tabelle, "108-NW"
 
 12.12.2023 01.01.2024
@@ -11247,7 +10642,5 @@ geändert
 12.12.2023 01.01.2024
 
 aufgehoben 2023-047
-
-2022-023
 
 59
