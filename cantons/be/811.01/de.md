@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/253528/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262027/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 811.01
 
 Gesundheitsgesetz * (GesG)
-vom 02.12.1984 (Stand 01.08.2024)
+vom 02.12.1984 (Stand 01.09.2026)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -391,16 +391,16 @@ Die für die Führung des Gesundheitsbetriebs verantwortlichen Personen und
 die im Gesundheitsbetrieb mitwirkenden Personen sind verpflichtet, soweit dies
 für die Wahrnehmung der Aufsicht erforderlich ist,
 a
-b
-c
-d
-5)
 
 der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion
 oder den von ihr beauftragten Personen unentgeltlich Auskünfte zu erteilen,
-ihnen unentgeltlich Einsicht in Akten, wenn nötig auch in besonders schützenswerte Personendaten, zu gewähren,
+b * ihnen unentgeltlich Einsicht in Akten, wenn nötig auch in besonders schützenswerte Personendaten, zu gewähren,
+c
 ihnen Zutritt zu den Räumlichkeiten und Einrichtungen zu verschaffen,
+d
 sie in allen Belangen zu unterstützen.
+5)
+
 SR 811.21
 
 9
@@ -1995,6 +1995,7 @@ Beschluss
 28.11.2023
 28.11.2023
 28.11.2023
+03.12.2025
 
 811.01
 Inkrafttreten
@@ -2025,6 +2026,7 @@ Inkrafttreten
 01.08.2024
 01.08.2024
 01.08.2024
+01.09.2026
 
 Element
 Art. 19a Abs. 1
@@ -2054,6 +2056,8 @@ Art. 28 Abs. 2
 Art. 28 Abs. 2, a
 Art. 28 Abs. 2, b
 Art. 28 Abs. 4
+Art. 17b1 Abs. 2,
+b
 
 Änderung
 geändert
@@ -2082,6 +2086,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 
 BAG-Fundstelle
@@ -2112,6 +2117,7 @@ BAG-Fundstelle
 24-036
 24-036
 24-036
+26-046
 
 811.01
 
@@ -2373,6 +2379,8 @@ Art. 17b
 Art. 17b
 Art. 17b Abs. 1
 Art. 17b1
+Art. 17b1 Abs. 2,
+b
 Art. 17c
 Art. 17c Abs. 1
 Art. 18
@@ -2383,8 +2391,6 @@ Art. 19
 Art. 19a
 Art. 19a
 Art. 19a Abs. 1
-Art. 19a Abs. 1
-Art. 19a Abs. 2
 
 811.01
 Beschluss
@@ -2448,18 +2454,7 @@ eingefügt
 16.12.2020
 16.12.2020
 02.12.2021
-13.06.2013
-16.12.2020
-19.01.2010
-13.06.2013
-02.12.2021
-02.12.2021
-06.02.2001
-06.02.2001
-02.12.2021
-16.12.2020
-02.12.2021
-16.12.2020
+03.12.2025
 
 01.01.2011
 01.01.2011
@@ -2486,18 +2481,7 @@ eingefügt
 01.03.2021
 01.03.2021
 01.01.2023
-01.01.2014
-01.03.2021
-01.01.2011
-01.01.2014
-01.01.2023
-01.01.2023
-01.01.2002
-01.01.2002
-01.01.2023
-01.03.2021
-01.01.2023
-01.03.2021
+01.09.2026
 
 aufgehoben
 aufgehoben
@@ -2524,17 +2508,6 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
 geändert
 
 10-86
@@ -2562,6 +2535,41 @@ geändert
 21-001
 21-001
 22-073
+26-046
+
+13.06.2013
+16.12.2020
+19.01.2010
+13.06.2013
+02.12.2021
+02.12.2021
+06.02.2001
+06.02.2001
+02.12.2021
+16.12.2020
+
+01.01.2014
+01.03.2021
+01.01.2011
+01.01.2014
+01.01.2023
+01.01.2023
+01.01.2002
+01.01.2002
+01.01.2023
+01.03.2021
+
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+
 13-89
 21-001
 10-86
@@ -2572,11 +2580,11 @@ geändert
 01-83
 22-073
 21-001
-22-073
-21-001
 
 811.01
 Element
+Art. 19a Abs. 1
+Art. 19a Abs. 2
 Art. 20
 Art. 20 Abs. 1
 Art. 20 Abs. 1
@@ -2620,11 +2628,11 @@ Art. 29
 Art. 30
 Art. 30a
 Art. 30a
-Art. 30a Abs. 1
-Art. 30a Abs. 3
 
 30
 Beschluss
+02.12.2021
+16.12.2020
 06.02.2001
 16.12.2020
 02.12.2021
@@ -2668,10 +2676,10 @@ Beschluss
 19.01.2010
 06.02.2001
 02.12.2021
-02.12.2021
-16.12.2020
 
 Inkrafttreten
+01.01.2023
+01.03.2021
 01.01.2002
 01.03.2021
 01.01.2023
@@ -2715,10 +2723,10 @@ Inkrafttreten
 01.01.2011
 01.01.2002
 01.01.2023
-01.01.2023
-01.03.2021
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2762,10 +2770,10 @@ aufgehoben
 aufgehoben
 eingefügt
 Titel geändert
-geändert
-geändert
 
 BAG-Fundstelle
+22-073
+21-001
 01-83
 21-001
 22-073
@@ -2809,11 +2817,11 @@ BAG-Fundstelle
 10-86
 01-83
 22-073
-22-073
-21-001
 
 31
 Element
+Art. 30a Abs. 1
+Art. 30a Abs. 3
 Art. 30a Abs. 3
 Art. 30b
 Art. 30b
@@ -2857,11 +2865,11 @@ Titel 3.2
 Art. 41
 Art. 41a
 Art. 41b
-Art. 41c
-Art. 41d
 
 811.01
 Beschluss
+02.12.2021
+16.12.2020
 02.12.2021
 06.02.2001
 02.12.2021
@@ -2905,10 +2913,10 @@ Beschluss
 01.02.2012
 01.02.2012
 01.02.2012
-01.02.2012
-01.02.2012
 
 Inkrafttreten
+01.01.2023
+01.03.2021
 01.01.2023
 01.01.2002
 01.01.2023
@@ -2952,27 +2960,9 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
 
 Änderung
 geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -2980,6 +2970,24 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -2995,14 +3003,14 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+22-073
+21-001
 22-073
 01-83
 22-073
@@ -3046,11 +3054,11 @@ BAG-Fundstelle
 12-47
 12-47
 12-47
-12-47
-12-47
 
 811.01
 Element
+Art. 41c
+Art. 41d
 Art. 41e
 Titel 4
 Art. 43
@@ -3082,6 +3090,8 @@ Art. T2-1
 32
 Beschluss
 01.02.2012
+01.02.2012
+01.02.2012
 06.02.2001
 27.11.2000
 27.11.2000
@@ -3110,6 +3120,8 @@ Beschluss
 06.02.2001
 
 Inkrafttreten
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2002
 01.01.2002
@@ -3140,6 +3152,8 @@ Inkrafttreten
 
 Änderung
 aufgehoben
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -3168,6 +3182,8 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+12-47
+12-47
 12-47
 01-83
 01-48
