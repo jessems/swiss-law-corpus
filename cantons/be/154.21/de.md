@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2026-08-01"
-source: "https://www.lexfind.ch/tolv/261342/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.08.2026)
+vom 22.02.1995 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -540,32 +540,31 @@ Informationen u. ä.) wird nach Zeitaufwand in Rechnung gestellt. *
 …*
 
 Art. 31 Datenschutz
-1 gemäss Art. 20 Datenschutzgesetz
+1 gemäss Artikel 21 des Kantonalen Datenschutzgesetzes *
 1
 Die Einsichtnahme in das Register der Datensammlungen ist gebührenfrei.
-Art. 32 * 2 gemäss Art. 21 Datenschutzgesetz
+Art. 32 * 2 gemäss Artikel 29 des Kantonalen Datenschutzgesetzes *
 1
-Auskünfte und Dateneinsicht gemäss Artikel 21 des Datenschutzgesetzes
-vom 19. Februar 1986 (KDSG)7) sind gebührenfrei.
-Art. 33 3 gemäss Art. 23 f. Datenschutzgesetz
-1
-Gutheissende Verfügungen gemäss Art. 23 und 24 Datenschutzgesetz8) sind
-grundsätzlich gebührenfrei.
+Auskünfte und Dateneinsicht gemäss Artikel 29 des Kantonalen Datenschutzgesetzes vom 3. Dezember 2025 (KDSG)7) sind gebührenfrei. *
 2
 
-Hat die ersuchende Person zur widerrechtlichen Bearbeitung Anlass gegeben, so wird eine Bearbeitungsgebühr von 30 bis 200 Taxpunkten erhoben.
+Die Behörde kann Gebühren erheben, wenn die betroffene Person ihre Rechte mutwillig oder leichtfertig ausübt. *
+Art. 33 3 gemäss Artikel 32 bis 34 des Kantonalen Datenschutzgesetzes *
+1
+Gutheissende Verfügungen gemäss Artikel 32 bis 34 KDSG sind grundsätzlich gebührenfrei. *
 6)
 7)
-8)
 
 BSG 107.1
-BSG 152.04
 BSG 152.04
 
 11
 
 154.21
 
+2
+
+Hat die ersuchende Person zur widerrechtlichen Bearbeitung Anlass gegeben, so wird eine Bearbeitungsgebühr von 30 bis 200 Taxpunkten erhoben.
 3
 
 Für abweisende Verfügungen wird eine Bearbeitungsgebühr von 100 bis 400
@@ -603,12 +602,10 @@ Art. 37 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1.
 2.
+8)
 
-9)
-
-Verordnung vom 3. März 1982 über die Zulassung ausländischer Erwerbstätiger9):
+Verordnung vom 3. März 1982 über die Zulassung ausländischer Erwerbstätiger8):
 Gemeindeverordnung vom 30. November 1977 (BSG 170.111):
-
 Aufgehoben durch Arbeitsmarktverordnung vom 29. 10. 2003, BSG 836.111
 
 154.21
@@ -625,61 +622,61 @@ Aufgehoben durch Arbeitsmarktverordnung vom 29. 10. 2003, BSG 836.111
 13.
 14.
 
-10)
+9)
 
 12
 
-Verordnung vom 10. November 1993 betreffend die Aufsicht über die Stiftungen und Vorsorgeeinrichtungen (Stiftungsverordnung10)):
+Verordnung vom 10. November 1993 betreffend die Aufsicht über die Stiftungen und Vorsorgeeinrichtungen (Stiftungsverordnung9)):
 Verordnung vom 21. August 1985 über das Sonderpädagogische Seminar
-für den deutschsprachigen Teil des Kantons Bern11):
+für den deutschsprachigen Teil des Kantons Bern10):
 Verordnung vom 28. Mai 1986 über die Sekundarlehrer/innenprüfungen
-im deutschsprachigen Teil des Kantons Bern12):
+im deutschsprachigen Teil des Kantons Bern11):
 Verordnung vom 7. Juli 1982 über die Ausbildung und die Prüfungen von
 Sekundarlehrern im französischsprachigen Teil des Kantons Bern (BSG
 430.213.321.1):
 Verordnung vom 22. November 1977 über die Ausbildung, Prüfung und
-Diplomierung von Kandidaten des Höheren Lehramtes (VHL)13):
+Diplomierung von Kandidaten des Höheren Lehramtes (VHL)12):
 Verordnung vom 16. September 1992 über die Ausbildung, Prüfung und
-Diplomierung von Handelslehrerinnen und Handelslehrern (magister rerum politicarum) 14):
+Diplomierung von Handelslehrerinnen und Handelslehrern (magister rerum politicarum) 13):
 Verordnung vom 18. September 1974 über die Ausbildung und Prüfung
-von Lehrern und Sachverständigen der Erziehungs- und Bildungswissenschaften 15):
-Verordnung vom 12. April 1978 über die Ausbildung und Prüfung von Erziehungsberater-Schulpsychologen16):
+von Lehrern und Sachverständigen der Erziehungs- und Bildungswissenschaften 14):
+Verordnung vom 12. April 1978 über die Ausbildung und Prüfung von Erziehungsberater-Schulpsychologen15):
 Verordnung vom 17. August 1988 über die ordentlichen Maturitätsprüfungen an den Gymnasien des Kantons Bern (BSG 433.351):
-Verordnung vom 15. August 1990 über die Diplomprüfungen an den staatlichen Diplommittelschulen17):
+Verordnung vom 15. August 1990 über die Diplomprüfungen an den staatlichen Diplommittelschulen16):
 Verordnung vom 14. Dezember 1983 über die Berufslehre (BSG
 435.211):
 Verordnung vom 17. August 1988 über die ausserordentlichen Maturitätsprüfungen des Kantons Bern (gültig bis 31. 12. 1998):
 
 Aufgehoben durch V vom 21. 10. 2009 über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BSG 212.223.1
-11)
+10)
 Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule;
 BSG 436.911
-12)
+11)
 Aufgehoben durch Änderung vom 28. 6. 2006 der V über die deutschsprachige Pädagogische
 Hochschule, BSG 436.911; BAG 06–77
+12)
+Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
+BSG 436.911
 13)
 Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
 BSG 436.911
 14)
-Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
-BSG 436.911
-15)
 gültig bis 31. 12. 2003 BAG 00–52
-16)
+15)
 Aufgehoben; jetzt Verordnung vom 25. 6. 2003 über die Ausbildung und die Diplomierung in Erziehungsberatung-Schulpsychologie, BSG 431.51
-17)
+16)
 Aufgehoben; jetzt Mittelschulverordnung vom 7. 11. 2007, BSG 433.121
 
 13
 
 154.21
 
-15. Verordnung vom 23. April 1986 über die Aussen- und Strassenreklame 18):
+15. Verordnung vom 23. April 1986 über die Aussen- und Strassenreklame 17):
 16. Wasserbauverordnung vom 15. November 1989 (BSG 751.111.1):
 17. Verordnung vom 24. Oktober 1990 über die Erhebung von Abgaben bei
 gesteigertem Gemeingebrauch oder Sondernutzung von öffentlichen
 Gewässern (BSG 767.25):
-18. Verordnung vom 18. Dezember 1985 über die Spezialarzttitel 19):
+18. Verordnung vom 18. Dezember 1985 über die Spezialarzttitel 18):
 19. Verordnung vom 10. August 1988 über die Zahntechnikerinnen und die
 Zahntechniker (BSG 811.132):
 20. Verordnung vom 5. September 1990 über die Chiropraktorinnen und die
@@ -688,9 +685,9 @@ Chiropraktoren (BSG 811.21):
 22. Verordnung vom 14. September 1988 über die Psychotherapeutinnen und
 die Psychotherapeuten (BSG 811.67):
 23. Verordnung vom 2. Oktober 1985 über die Bewilligung zur Führung eines
-Privatspitals oder einer anderen Krankenpflegeeinrichtung 20) :
-24. Verordnung vom 1. Mai 1985 zum Bundesgesetz über die Betäubungsmittel (BSG 813.131)21):
-25. Einführungsverordnung vom 27. Oktober 1993 zum eidgenössischen Giftgesetz (EV GiftG) 22):
+Privatspitals oder einer anderen Krankenpflegeeinrichtung 19) :
+24. Verordnung vom 1. Mai 1985 zum Bundesgesetz über die Betäubungsmittel (BSG 813.131)20):
+25. Einführungsverordnung vom 27. Oktober 1993 zum eidgenössischen Giftgesetz (EV GiftG) 21):
 26. Verordnung vom 21. März 1990 über die öffentlichen und die privaten
 Apotheken sowie über die Spitalapotheken (Apothekenverordnung) (BSG
 813.41):
@@ -699,24 +696,24 @@ Apotheken sowie über die Spitalapotheken (Apothekenverordnung) (BSG
 815.171):
 29. Einführungsverordnung vom 21. September 1994 zum eidgenössischen
 Lebensmittelgesetz (EV LMG) (BSG 817.0):
-30. Verordnung vom 19. Mai 1993 über den Betrieb von Waren- und Dienstleistungsautomaten (Automatenverordnung)23):
-31. Verordnung vom 10. März 1993 über Getränkeverpackungen (KVGV)24):
-18)
+30. Verordnung vom 19. Mai 1993 über den Betrieb von Waren- und Dienstleistungsautomaten (Automatenverordnung)22):
+31. Verordnung vom 10. März 1993 über Getränkeverpackungen (KVGV)23):
+17)
 
 Aufgehoben per 31. 12. 2009; jetzt Dekret über das Baubewilligungsverfahren, BSG 725.1
 Aufgehoben per 1. 12. 2002 durch BAG 02–62
-20)
+19)
 Aufgehoben, jetzt Spitalversorgungsverordnung vom 23. 10. 2013; BSG 812.112
-21)
+20)
 Aufgehoben durch EinführungsV vom 20. 6. 2012 zur eidgenössischen Betäubungsmittelgesetzgebung, BSG 813.131
-22)
+21)
 Aufgehoben durch EinführungsV vom 24. 5. 2006 zur eidgenössischen Chemikaliengesetzgebung, BSG 813.151
-23)
+22)
 Aufgehoben durch V vom 24. 1. 2007 über Handel und Gewerbe, BSG 930.11
-24)
+23)
 Aufgehoben durch Änderung vom 23. 10. 2002 der Organisationsverordnung GEF, BSG
 152.221.121, BAG 02–75
-19)
+18)
 
 154.21
 
@@ -725,12 +722,12 @@ Aufgehoben durch Änderung vom 23. 10. 2002 der Organisationsverordnung GEF, BSG
 32. Verordnung vom 1. Dezember 1982 über den Handel mit Wein (BSG
 817.421):
 33. Verordnung vom 16. Mai 1990 über die Umweltverträglichkeitsprüfung
-(KPUPV)25):
-34. Stoffverordnung vom 16. Mai 1990 26):
+(KPUPV)24):
+34. Stoffverordnung vom 16. Mai 1990 25):
 35. Einführungsverordnung vom 22. September 1993 zur eidgenössischen
 Störfallverordnung (EV StFV) (BSG 820.131):
 36. Verordnung vom 23. Mai 1990 über den Vollzug des Gesetzes zur Reinhaltung der Luft (LHV) (BSG 823.111):
-37. Lärmschutz-Verordnung (KLSV) vom 16. Mai 1990 27):
+37. Lärmschutz-Verordnung (KLSV) vom 16. Mai 1990 26):
 38. Bodenschutzverordnung (BSV) vom 4. Juli 1990 (BSG 825.111):
 39. Verordnung vom 22. Dezember 1982 über den Vollzug der eidgenössischen Verordnung über die Arbeits- und Ruhezeit der berufsmässigen
 Motorfahrzeugführer (BSG 832.521):
@@ -738,41 +735,41 @@ Motorfahrzeugführer (BSG 832.521):
 von Betagten und Behinderten in Heimen und Familien (BSG 862.51):
 41. Verordnung vom 25. November 1981 über den Vollzug der Bundesgesetzgebung über die Tierseuchenbekämpfung (BSG 916.51):
 42. Beschluss vom 2. Dezember 1960 des Regierungsrates betreffend Viehhandelsgebühren (BSG 916.761):
-43. Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung 28):
-44. Verordnung vom 25. März 1992 über Jagd-, Wild- und Vogelschutz 29)
-45. Verordnung vom 4. Juni 1975 über die Eignungsprüfung für Jäger 30):
-46. Verordnung vom 14. Oktober 1992 über die Zusatzprüfung für Jäger 31):
+43. Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung 27):
+44. Verordnung vom 25. März 1992 über Jagd-, Wild- und Vogelschutz 28)
+45. Verordnung vom 4. Juni 1975 über die Eignungsprüfung für Jäger 29):
+46. Verordnung vom 14. Oktober 1992 über die Zusatzprüfung für Jäger 30):
 47. Berufsfischereiverordnung vom 17. Mai 1977 (BSG 923.21):
-48. Verordnung vom 23. Dezember 1981 über die Bergführer32):
+48. Verordnung vom 23. Dezember 1981 über die Bergführer31):
 49. Skilehrerverordnung vom 25. Juni 1986 (BSG 935.222):
 50. Vollziehungsverordnung vom 7. März 1967 zum Gesetz vom 17. April
-1966 über die Vorführung von Filmen 33)
+1966 über die Vorführung von Filmen 32)
 51. Spielapparateverordnung vom 30. Mai 1990 (BSG 935.551):
-25)
+24)
 
 Aufgehoben durch V vom 14. 10. 2009 über die Umweltverträglichkeitsprüfung, BSG 820.111
 Aufgehoben durch EinführungsV vom 24. 5. 2006 zur eidgenössischen Chemikaliengesetzgebung, BSG 813.151
-27)
+26)
 Aufgehoben durch Kantonale Lärmschutzverordnung vom 14. 10. 2009 , BSG 824.761
-28)
+27)
 Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812
+28)
+Aufgehoben durch Jagdverordnung vom 26. 2. 2003; BSG 922.111
 29)
 Aufgehoben durch Jagdverordnung vom 26. 2. 2003; BSG 922.111
 30)
 Aufgehoben durch Jagdverordnung vom 26. 2. 2003; BSG 922.111
 31)
-Aufgehoben durch Jagdverordnung vom 26. 2. 2003; BSG 922.111
-32)
 Aufgehoben durch V vom 24. 1. 2007 über Handel und Gewerbe, BSG 930.11
-33)
+32)
 Aufgehoben durch BAG 03–121
-26)
+25)
 
 15
 
 154.21
 
-52. Verordnung vom 19. Dezember 1990 über die Augenoptikerinnen und Augenoptiker 34):
+52. Verordnung vom 19. Dezember 1990 über die Augenoptikerinnen und Augenoptiker 33):
 53. Verordnung vom 30. Juli 1968 über die Ausübung des KlauenpflegerGewerbes (BSG 935.991.1):
 54. Verordnung vom 19. Mai 1993 über das Wandergewerbe (BSG
 935.993.4):
@@ -780,7 +777,7 @@ Aufgehoben durch BAG 03–121
 56. Verordnung vom 23. Dezember 1981 über das Mass- und Gewichtswesen
 (BSG 941.11):
 57. Vollziehungsverordnung vom 28. Februar 1961 zum Konkordat über den
-Handel mit Waffen und Munition vom 20. Juli 194435):
+Handel mit Waffen und Munition vom 20. Juli 194434):
 Art. 38 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
@@ -799,10 +796,10 @@ Verordnung vom 9. September 1992 über die Gebühren der Staatskanzlei
 der Baudirektion (BSG 154.219)
 10. Verordnung vom 13. März 1991 über die Gebühren der Direktion für Verkehr, Energie und Wasser (BSG 154.220)
 
-34)
+33)
 
 Aufgehoben durch Änderung vom 26. 10. 2005 der V über die beruflichen Tätigkeiten im Ge sundheitswesen, BSG 811.111; BAG 05–124
-35)
+34)
 Aufgehoben, jetzt V vom 15. 12. 2004 über den Vollzug des eidg. Waffenrechts; BSG 943.511.1
 
 154.21
@@ -2925,6 +2922,12 @@ Anhang 04A
 04.03.2026
 10.06.2026
 10.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 
 01.04.2025
 01.04.2025
@@ -2935,6 +2938,12 @@ Anhang 04A
 01.05.2026
 01.08.2026
 01.08.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 
 Anhang 02H
 Anhang 05A
@@ -2945,6 +2954,12 @@ Anhang 02C
 Anhang 05A
 Anhang 05A
 Anhang 05B
+Art. 31
+Art. 32
+Art. 32 Abs. 1
+Art. 32 Abs. 2
+Art. 33
+Art. 33 Abs. 1
 
 Änderung
 Inhalt geändert
@@ -2981,6 +2996,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Titel geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
 
 BAG-Fundstelle
 22-040
@@ -3013,6 +3034,12 @@ BAG-Fundstelle
 26-010
 26-027
 26-027
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
 
 154.21
 
@@ -3395,16 +3422,16 @@ Art. 30 Abs. 2
 Art. 30 Abs. 3
 Art. 30 Abs. 3
 Art. 30 Abs. 3
+Art. 31
 Art. 32
+Art. 32
+Art. 32 Abs. 1
+Art. 32 Abs. 2
+Art. 33
+Art. 33 Abs. 1
 Art. 36 Abs. 1
 Titel T1
 Art. T1-1
-Titel T2
-Art. T2-1
-Titel T3
-Art. T3-1
-Titel T4
-Art. T4-1
 
 30
 Beschluss
@@ -3481,16 +3508,16 @@ geändert
 26.06.1996
 17.05.2006
 15.11.2023
+24.06.2026
 22.10.2008
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 09.11.2011
 18.10.1995
 18.10.1995
-24.06.1998
-24.06.1998
-24.10.2001
-24.10.2001
-24.08.2005
-24.08.2005
 
 01.01.2024
 01.01.2024
@@ -3498,16 +3525,16 @@ geändert
 01.08.1996
 01.08.2006
 01.01.2024
+01.09.2026
 01.01.2009
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.01.2012
 01.01.1996
 01.01.1996
-01.10.1998
-01.10.1998
-01.01.2002
-01.01.2002
-01.11.2005
-01.11.2005
 
 Titel geändert
 geändert
@@ -3515,14 +3542,14 @@ geändert
 eingefügt
 geändert
 aufgehoben
+Titel geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
@@ -3532,22 +3559,28 @@ eingefügt
 96-49
 06-63
 23-075
+26-047
 08-119
+26-047
+26-047
+26-047
+26-047
+26-047
 11-134
 95-86
 95-86
-98-45
-98-45
-01-75
-01-75
-05-104
-05-104
 
 31
 
 154.21
 
 Element
+Titel T2
+Art. T2-1
+Titel T3
+Art. T3-1
+Titel T4
+Art. T4-1
 Titel T5
 Art. T5-1
 Titel T6
@@ -3563,6 +3596,12 @@ Anhang 01
 Anhang 02A
 
 Beschluss
+24.06.1998
+24.06.1998
+24.10.2001
+24.10.2001
+24.08.2005
+24.08.2005
 20.06.2007
 20.06.2007
 09.11.2011
@@ -3578,6 +3617,12 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.10.1998
+01.10.1998
+01.01.2002
+01.01.2002
+01.11.2005
+01.11.2005
 01.09.2007
 01.09.2007
 01.01.2012
@@ -3592,12 +3637,6 @@ Inkrafttreten
 01.01.2024
 01.01.2020
 
-Anhang 02B
-Anhang 02B
-Anhang 02B
-Anhang 02B
-Anhang 02B
-Anhang 02B
 Anhang 02B
 Anhang 02B
 Anhang 02B
@@ -3649,12 +3688,6 @@ Anhang 02B
 29.06.2011
 21.09.2011
 09.11.2011
-04.07.2012
-19.09.2012
-18.09.2013
-21.10.2015
-21.10.2015
-21.10.2015
 
 01.01.1997
 01.01.1997
@@ -3681,14 +3714,14 @@ Anhang 02B
 01.08.2011
 01.01.2012
 01.01.2012
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2016
-01.03.2016
-01.01.2016
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3728,14 +3761,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+98-45
+98-45
+01-75
+01-75
+05-104
+05-104
 07-75
 07-75
 11-134
@@ -3774,18 +3807,18 @@ BAG-Fundstelle
 11-63
 11-111
 11-134
-12-60
-12-92
-13-73
-15-81
-15-81
-15-82
 
 154.21
 
 32
 
 Element
+Anhang 02B
+Anhang 02B
+Anhang 02B
+Anhang 02B
+Anhang 02B
+Anhang 02B
 Anhang 02B
 Anhang 02B
 Anhang 02B
@@ -3807,6 +3840,12 @@ Anhang 02C
 Anhang 02C
 
 Beschluss
+04.07.2012
+19.09.2012
+18.09.2013
+21.10.2015
+21.10.2015
+21.10.2015
 04.11.2015
 14.11.2018
 20.03.2019
@@ -3828,6 +3867,12 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2014
+01.01.2016
+01.03.2016
+01.01.2016
 01.01.2016
 01.01.2019
 01.05.2019
@@ -3867,7 +3912,6 @@ Anhang 02E
 Anhang 02E
 Anhang 02E
 Anhang 02E
-Anhang 02E
 
 19.11.2025
 26.11.1997
@@ -3888,7 +3932,6 @@ Anhang 02E
 22.06.2016
 31.08.2016
 26.10.2016
-20.03.2019
 
 01.01.2026
 01.02.1998
@@ -3909,24 +3952,14 @@ Anhang 02E
 01.09.2016
 01.11.2016
 01.01.2017
-01.05.2019
-
-Anhang 02E
-Anhang 02E
-Anhang 02F
-Anhang 02F
-
-23.10.2019
-24.08.2022
-26.11.1997
-21.10.1998
-
-01.01.2020
-01.10.2022
-01.02.1998
-01.01.1999
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3966,14 +3999,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Name und Inhalt
-geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+12-60
+12-92
+13-73
+15-81
+15-81
+15-82
 15-91
 18-079
 19-017
@@ -4012,17 +4045,24 @@ BAG-Fundstelle
 16-044
 16-057
 16-069
-19-017
-19-062
-22-074
-98-2
-98-75
 
 33
 
 154.21
 
 Element
+Anhang 02E
+
+Beschluss
+20.03.2019
+
+Inkrafttreten
+01.05.2019
+
+Anhang 02E
+Anhang 02E
+Anhang 02F
+Anhang 02F
 Anhang 02F
 Anhang 02F
 Anhang 02F
@@ -4032,7 +4072,10 @@ Anhang 02G
 Anhang 02H
 Anhang 02H
 
-Beschluss
+23.10.2019
+24.08.2022
+26.11.1997
+21.10.1998
 25.10.2000
 24.10.2001
 26.02.2003
@@ -4042,7 +4085,10 @@ Beschluss
 23.10.2019
 24.08.2022
 
-Inkrafttreten
+01.01.2020
+01.10.2022
+01.02.1998
+01.01.1999
 01.01.2001
 01.01.2002
 01.05.2003
@@ -4132,38 +4178,26 @@ Anhang 03A
 Anhang 03A
 Anhang 03A
 Anhang 03A
-Anhang 03A
-Anhang 03A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
 
 30.06.2021
 30.06.2021
 24.11.2021
 23.11.2022
 15.11.2023
-22.11.2023
-12.11.2025
-25.10.1995
-20.10.1999
-25.10.2000
-18.09.2002
 
 01.08.2021
 01.08.2021
 01.01.2022
 01.01.2023
 01.01.2024
-01.01.2024
-01.01.2026
-01.01.1996
-01.01.2000
-01.01.2001
-22.08.2002
 
 Änderung
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4203,14 +4237,13 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+19-017
+19-062
+22-074
+98-2
+98-75
 00-114
 01-75
 03-31
@@ -4248,18 +4281,18 @@ BAG-Fundstelle
 21-123
 22-105
 23-077
-23-087
-25-096
-95-102
-99-90
-00-110
-02-58
 
 154.21
 
 34
 
 Element
+Anhang 03A
+Anhang 03A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
 Anhang 04A
 Anhang 04A
 Anhang 04A
@@ -4272,6 +4305,12 @@ Anhang 04A
 Anhang 04A
 
 Beschluss
+22.11.2023
+12.11.2025
+25.10.1995
+20.10.1999
+25.10.2000
+18.09.2002
 25.06.2003
 17.09.2008
 24.06.2009
@@ -4284,6 +4323,12 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2024
+01.01.2026
+01.01.1996
+01.01.2000
+01.01.2001
+22.08.2002
 01.09.2003
 01.01.2009
 01.09.2009
@@ -4328,7 +4373,6 @@ Anhang 05A
 Anhang 05A
 Anhang 05A
 Anhang 05A
-Anhang 05A
 
 29.08.2007
 14.10.2009
@@ -4354,7 +4398,6 @@ Anhang 05A
 11.12.2013
 11.12.2013
 20.09.2017
-23.10.2019
 
 01.11.2007
 01.01.2010
@@ -4380,22 +4423,6 @@ Anhang 05A
 01.03.2014
 01.03.2014
 01.01.2018
-01.01.2020
-
-Anhang 05A
-
-20.11.2019
-
-01.01.2020
-
-Anhang 05A
-Anhang 05A
-
-20.11.2019
-02.12.2020
-
-01.01.2020
-01.01.2021
 
 Änderung
 Inhalt geändert
@@ -4407,29 +4434,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Name und Inhalt
-geändert
-Inhalt geändert
-Name und Inhalt
-geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4438,13 +4442,41 @@ Inhalt geändert
 Inhalt geändert
 Name und Inhalt
 geändert
-Name und Inhalt
-geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
+23-087
+25-096
+95-102
+99-90
+00-110
+02-58
 03-70
 08-107
 09-71
@@ -4481,10 +4513,6 @@ BAG-Fundstelle
 14-15
 14-15
 17-046
-19-062
-19-076
-19-084
-20-133
 
 35
 
@@ -4494,9 +4522,30 @@ Element
 Anhang 05A
 
 Beschluss
-01.12.2021
+23.10.2019
 
 Inkrafttreten
+01.01.2020
+
+Anhang 05A
+
+20.11.2019
+
+01.01.2020
+
+Anhang 05A
+Anhang 05A
+
+20.11.2019
+02.12.2020
+
+01.01.2020
+01.01.2021
+
+Anhang 05A
+
+01.12.2021
+
 01.01.2022
 
 Anhang 05A
@@ -4590,12 +4639,6 @@ Anhang 05C
 Anhang 05C
 Anhang 05C
 Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 06
 
 19.02.2025
 10.06.2026
@@ -4607,12 +4650,6 @@ Anhang 06
 23.12.2009
 27.10.2010
 03.12.2014
-23.10.2019
-20.11.2019
-20.11.2019
-01.12.2021
-23.11.2022
-18.10.1995
 
 01.04.2025
 01.08.2026
@@ -4624,14 +4661,15 @@ Anhang 06
 01.03.2010
 01.01.2011
 01.02.2015
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2023
-01.01.1996
 
 Änderung
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Name und Inhalt
+geändert
 Name und Inhalt
 geändert
 Inhalt geändert
@@ -4671,14 +4709,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+19-062
+19-076
+19-084
+20-133
 21-127
 22-109
 24-019
@@ -4715,18 +4751,18 @@ BAG-Fundstelle
 10-10
 10-108
 15-4
-19-062
-19-078
-19-084
-21-127
-22-109
-95-86
 
 154.21
 
 36
 
 Element
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 06
 Anhang 06
 Anhang 06
 Anhang 06
@@ -4760,6 +4796,12 @@ Anhang 07
 Anhang 07
 
 Beschluss
+23.10.2019
+20.11.2019
+20.11.2019
+01.12.2021
+23.11.2022
+18.10.1995
 27.11.2002
 20.10.2004
 27.04.2005
@@ -4793,6 +4835,12 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2022
+01.01.2023
+01.01.1996
 01.01.2003
 01.01.2005
 01.07.2005
@@ -4832,12 +4880,6 @@ Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
 
 24.11.2021
 20.03.2024
@@ -4846,12 +4888,6 @@ Anhang 08
 21.01.1998
 24.06.1998
 14.10.1998
-17.03.2004
-20.10.2004
-26.01.2005
-24.08.2005
-26.10.2005
-16.08.2006
 
 01.01.2022
 01.04.2024
@@ -4860,14 +4896,14 @@ Anhang 08
 01.04.1998
 01.10.1998
 28.12.1998
-01.07.2004
-01.01.2005
-01.04.2005
-01.11.2005
-01.01.2006
-01.11.2006
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4907,14 +4943,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+19-062
+19-078
+19-084
+21-127
+22-109
+95-86
 03-4
 04-86
 05-35
@@ -4953,15 +4989,15 @@ BAG-Fundstelle
 98-7
 98-45
 98-74
-04-24
-04-86
-05-11
-05-104
-05-129
-06-91
 
 37
 Element
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -5000,6 +5036,12 @@ Anhang 10
 
 154.21
 Beschluss
+17.03.2004
+20.10.2004
+26.01.2005
+24.08.2005
+26.10.2005
+16.08.2006
 20.06.2007
 29.10.2008
 29.10.2008
@@ -5037,6 +5079,12 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.07.2004
+01.01.2005
+01.04.2005
+01.11.2005
+01.01.2006
+01.11.2006
 01.09.2007
 01.01.2009
 01.01.2009
@@ -5092,6 +5140,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Name geändert
 Inhalt geändert
 aufgehoben
@@ -5111,6 +5165,12 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+04-24
+04-86
+05-11
+05-104
+05-129
+06-91
 07-75
 08-124
 08-125
