@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.052"
 title: "Verordnung über die Zentrale Personenverwaltung"
 lang: "fr"
-version: "2024-11-01"
-source: "https://www.lexfind.ch/tolv/253869/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262078/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33371"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le système de gestion centrale des personnes (O GCP)
-du 20.01.2021 (état au 01.11.2024)
+du 20.01.2021 (état au 01.09.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 215 de la loi du 21 mai 2000 sur les impôts (LI) 1) et les articles 7 et
@@ -29,7 +29,7 @@ Art. 1 Objet
 La présente ordonnance règle le système appelé Gestion centrale des personnes (GCP) et son exploitation.
 Art. 2 Champ d'application
 1
-La présente ordonnance s'applique aux autorités au sens de l'article 2, alinéa 6 de la loi du 19 février 1986 sur la protection des données (LCPD)3).
+La présente ordonnance s'applique aux autorités au sens de l'article 2, alinéa 1, lettre i de la loi cantonale du 3 décembre 2025 sur la protection des données (LCPD)3). *
 2
 
 Ces autorités sont soit transmetteuses, soit interrogatrices de données personnelles figurant dans la GCP.
@@ -37,16 +37,14 @@ Art. 3 Définitions
 1
 Dans la présente ordonnance,
 a
+b
+
+1)
 
 WAN (wide area network) désigne le réseau étendu de l'administration
 cantonale;
-b
 Sedex est la plate-forme informatique centrale de communication, que la
 Confédération met à la disposition des services autorisés pour la transmission sécurisée de données (secure data exchange).
-2
-Au surplus, les termes utilisés dans la présente ordonnance sont définis dans
-la LFDP.
-1)
 
 RSB 661.11
 RSB 152.05
@@ -60,6 +58,10 @@ RSB 152.04
 
 2
 
+2
+
+Au surplus, les termes utilisés dans la présente ordonnance sont définis dans
+la LFDP.
 Art. 4 But
 1
 La GCP est un fichier centralisé de données personnelles au sens de l'article 4, alinéa 1, lettre b LFDP.
@@ -71,7 +73,7 @@ en procédure d'appel ou en procédure d'annonce.
 3
 
 Le traitement et la communication de données personnelles sont également
-autorisés à des fins de recherche, d'élaboration de la jurisprudence, d'établissement de statistiques ou de planification au sens de l'article 15 LCPD.
+autorisés à des fins de recherche, d'élaboration de la jurisprudence, d'établissement de statistiques ou de planification au sens de l'article 17 LCPD. *
 Art. 5 Exploitation et responsabilité
 1
 L'Intendance des impôts est chargée de l'exploitation de la GCP et en est, à
@@ -125,11 +127,11 @@ Art. 9 Données personnelles et profils
 L'annexe 1 définit les caractères personnels gérés dans la GCP et les regroupe dans différents profils (profil de base, profils standard).
 2
 
-Le profil de base (profil n° 0) ne contient aucune donnée personnelle particulièrement digne de protection et ne dispose d'aucune fonctionnalité permettant
-un profilage ou l'édition, sous une autre forme, de données personnelles particulièrement dignes de protection.
+Le profil de base (profil n° 0) ne contient aucune donnée sensible et ne dispose d'aucune fonctionnalité permettant un profilage ou l'édition, sous une
+autre forme, de données sensibles. *
 3
 
-Les profils standard (profils n° 1 à n° 9) peuvent contenir des données personnelles particulièrement dignes de protection et des profils de personnes édités à l'aide de fonctionnalités.
+Les profils standard (profils n° 1 à n° 9) peuvent contenir des données sensibles et des profils de personnes édités à l'aide de fonctionnalités. *
 4
 
 Le numéro d'assuré au sens de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)4) figure dans la GCP.
@@ -148,11 +150,14 @@ par voie de règlement,
 a
 b
 
-4)
-
 les profils attribués à leurs membres et systèmes d’information,
 ceux de leurs membres qui peuvent demander à l’Intendance des impôts
 de créer, modifier ou supprimer un compte d'utilisateur.
+2
+Avant d'être édictée, la réglementation des droits d'accès doit être soumise,
+pour avis, à l'autorité de protection des données compétente (art. 11, al. 1
+LFDP) et la date de prise de position doit être mentionnée dans la réglementation. *
+4)
 
 RS 831.10
 
@@ -160,12 +165,6 @@ RS 831.10
 
 4
 
-2
-
-Avant d'être édictée, la réglementation des droits d'accès doit être soumise,
-pour avis, à l'autorité de surveillance de la protection des données compétente
-(art. 11, al. 1 LFDP) et la date de prise de position doit être mentionnée dans la
-réglementation.
 3
 
 L’autorité fiscale communale déposent les demandes de création, de modification ou de suppression de comptes d’utilisateur par l'intermédiaire des responsables de l’autorité fiscale communale, de l’administrateur ou de l’administratrice des finances de la commune ou du ou de la secrétaire communale, sachant que les droits d’accès peuvent être attribués au ou à la responsable, ainsi qu'aux collaborateurs et collaboratrices de l’autorité fiscale.
@@ -176,9 +175,9 @@ La GCP permet d'interroger ou d'annoncer des données relatives à des personnes
 
 Elle historise les données personnelles.
 
-Art. 13 Données personnelles particulièrement dignes de protection
+Art. 13 Données sensibles *
 1
-La GCP héberge les données personnelles particulièrement dignes de protection suivantes (art. 3 LCPD):
+La GCP héberge les données sensibles suivantes (art. 2, al. 1, lit. c LCPD): *
 a
 b
 c
@@ -193,27 +192,28 @@ l'identificateur de la personne exerçant la curatelle des personnes majeures so
 Art. 14 Fonctionnalités
 1
 La GCP dispose de fonctionnalités permettant un profilage ou l'édition, sous
-une autre forme, de données personnelles particulièrement dignes de protection. Ces fonctionnalités sont les suivantes:
+une autre forme, de données sensibles. Ces fonctionnalités sont les suivantes: *
 a
 b
 c
 d
-5)
 
 historisation des événements,
 identité de l'époux ou de l'épouse,
 identité de la personne exerçant la tutelle,
 identité de la personne exerçant la curatelle de portée générale.
+
+Art. 15 Traitement de données sensibles et utilisation des fonctionnalités *
+1
+Le traitement de données sensibles et l'utilisation des fonctionnalités sont autorisés à la condition qu'ils soient impérativement nécessaires à l'accomplissement des tâches légales. *
+
+5)
+
 RS 210
 
 5
 
 152.052
-
-Art. 15 Traitement de données personnelles particulièrement dignes de protection et utilisation des fonctionnalités
-1
-Le traitement de données personnelles particulièrement dignes de protection
-et l'utilisation des fonctionnalités sont autorisés à la condition qu'ils soient impérativement nécessaires à l'accomplissement des tâches légales.
 
 3 Organisation
 Art. 16 Sécurité de l'information et protection des données
@@ -249,11 +249,6 @@ disponibilité: l’exploitant ou l'exploitante technique de la GCP s'engage
 par contrat à sauvegarder régulièrement les données, à garantir le fonctionnement permanent de la GCP et, en cas de panne, à remettre le système rapidement en état de fonctionnement.
 2
 A la demande écrite des personnes concernées, l'Intendance des impôts insère et supprime les mentions de blocage dans la GCP.
-
-152.052
-
-6
-
 3
 
 Le numéro GCP ne peut être géré que par les registres disposant d'un droit
@@ -262,6 +257,11 @@ Art. 18 Gestion des droits d'accès
 1
 L'Intendance des impôts paramètre des comptes d'utilisateur conférant des
 droits individuels.
+
+152.052
+
+6
+
 2
 
 Les autorités disposant de droits d'accès à la GCP les exercent par l'intermédiaire de leurs organes et membres disposant d'un compte d'utilisateur individuel.
@@ -274,13 +274,13 @@ Les comptes d'utilisateur sont paramétrés en fonction des droits d'accès des
 différentes autorités, regroupés sous forme de profils détaillés.
 Art. 19 Communication de données selon la LCPD
 1
-Au cas par cas, l'Intendance des impôts peut communiquer des données personnelles extraites de la GCP dans le cadre de l'assistance administrative prévue à l'article 10 et à des fins de recherche, de formation de la jurisprudence,
-d'établissement de statistiques ou de planification selon l'article 15 LCPD.
+Au cas par cas, l'Intendance des impôts peut communiquer des données personnelles extraites de la GCP dans le cadre de l'assistance administrative prévue à l'article 14 et à des fins de recherche, de formation de la jurisprudence,
+d'établissement de statistiques ou de planification selon l'article 17 LCPD. *
 2
 
-La communication de données au sens de l'article 15 LCPD n'est autorisée
+La communication de données au sens de l'article 17 LCPD n'est autorisée
 que si le ou la destinataire est soumise, par voie de décision, à une obligation
-suffisante de garantir la sécurité de l'information et la protection des données.
+suffisante de garantir la sécurité de l'information et la protection des données. *
 Art. 20 Fourniture de données
 1
 La CGP est utilisée sur le WAN via l'un des moyens techniques ci-après:
@@ -296,11 +296,6 @@ Art. 21 Synchronisation des données avec GERES
 1
 L'Intendance des impôts synchronise les données de la GCP avec celles qui
 sont enregistrées sur la plate-forme GERES.
-
-7
-
-152.052
-
 2
 
 Si elle constate que les données à jour sont celles de la GCP, et non celles
@@ -308,6 +303,10 @@ qui sont enregistrées sur la plate-forme GERES, elle en informe les communes.
 3
 
 La transmission des données se fait via Sedex.
+
+7
+
+152.052
 
 Art. 22 Destruction des données
 1
@@ -347,12 +346,6 @@ le chancelier: Auer
 
 Tableau des modifications par date de décision
 Décision
-20.01.2021
-18.09.2024
-
-Entrée en vigueur
-01.03.2021
-01.11.2024
 
 Elément
 
@@ -360,15 +353,86 @@ Modification
 
 Référence ROB
 
+20.01.2021
+18.09.2024
+
+Entrée en vigueur
+01.03.2021
+01.11.2024
+
 Texte législatif
 Annexe 2
+
+21-007
+24-045
+
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+
+Art. 2 al. 1
+Art. 4 al. 3
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 11 al. 2
+Art. 13
+Art. 13 al. 1
+Art. 14 al. 1
+Art. 15
+Art. 15 al. 1
+Art. 19 al. 1
+Art. 19 al. 2
 
 première version
 Titre et contenu
 modifiés
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
 
-21-007
-24-045
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
 
 9
 
@@ -380,13 +444,49 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 1
+Art. 4 al. 3
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 11 al. 2
+Art. 13
+Art. 13 al. 1
+Art. 14 al. 1
+Art. 15
+Art. 15 al. 1
+Art. 19 al. 1
+Art. 19 al. 2
 Annexe 2
 
 20.01.2021
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 18.09.2024
 
 Entrée en vigueur
 01.03.2021
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.11.2024
 
 Modification
@@ -394,10 +494,34 @@ Modification
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
 Titre et contenu
 modifiés
 
 21-007
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
 24-045
 
 1
