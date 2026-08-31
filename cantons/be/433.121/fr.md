@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "fr"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/253706/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles moyennes (OEM)
-du 07.11.2007 (état au 01.08.2024)
+du 07.11.2007 (état au 01.09.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 69 de la loi du 27 mars 2007 sur les écoles moyennes (LEM)1),
@@ -1593,12 +1593,7 @@ nature et l’étendue des données personnelles saisies dans les écoles
 moyennes. *
 Art. 86 Traitement des données personnelles
 1
-La direction d’école est responsable de l’observation des dispositions de la loi
-du 19 février 1986 sur la protection des données (LCPD)8) lors du traitement
-des données personnelles à l’école.
-8)
-
-RSB 152.04
+La direction d’école est responsable de l’observation de la législation cantonale sur la protection des données lors du traitement des données personnelles à l’école. *
 
 433.121
 
@@ -1718,14 +1713,14 @@ Les actes législatifs suivants sont modifiés:
 
 Ordonnance du 27 novembre 2002 sur l’organisation et les tâches de la
 Direction de l’instruction publique (Ordonnance d’organisation INS, OO
-INS):9)
+INS):8)
 Ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (Ordonnance sur les émoluments; OEmo):10)
-Ordonnance du 23 mai 2001 sur les écolages (OE):11)
-Ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE):12)
-Ordonnance du 4 août 1993 sur l’école obligatoire (OEO):13)
-Ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP):14)
-Ordonnance du 5 avril 2006 sur l’octroi de subsides de formation (OSF):15)
+cantonale (Ordonnance sur les émoluments; OEmo):9)
+Ordonnance du 23 mai 2001 sur les écolages (OE):10)
+Ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE):11)
+Ordonnance du 4 août 1993 sur l’école obligatoire (OEO):12)
+Ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP):13)
+Ordonnance du 5 avril 2006 sur l’octroi de subsides de formation (OSF):14)
 
 Art. 94 Abrogation d’actes législatifs
 1
@@ -1750,21 +1745,21 @@ Art. T1-1 *
 La période de fonction des membres de la Commission cantonale de maturité
 et de la Commission cantonale d'examen pour les écoles de culture générale
 commencée le 1er août 2011 est prolongée jusqu'au 31 décembre 2015.
-9)
+8)
 
 RSB 152.221.181
 RSB 154.21
-11)
-Abrogée, actuellement O du 10.1.2013 sur l'école obligatoire (OEO); RSB 432.211.1
-12)
-RSB 430.251.0
-13)
-Abrogée, actuellement O du 10.1.2013 sur l'école obligatoire (OEO); RSB 432.211.1
-14)
-RSB 435.111
-15)
-RSB 438.312
 10)
+Abrogée, actuellement O du 10.1.2013 sur l'école obligatoire (OEO); RSB 432.211.1
+11)
+RSB 430.251.0
+12)
+Abrogée, actuellement O du 10.1.2013 sur l'école obligatoire (OEO); RSB 432.211.1
+13)
+RSB 435.111
+14)
+RSB 438.312
+9)
 
 35
 
@@ -2356,8 +2351,8 @@ modifié
 modifié
 introduit
 modifié
-titre modifié
 modifié
+titre modifié
 modifié
 abrogé
 titre modifié
@@ -2706,8 +2701,8 @@ Entrée en vigueur
 16.09.2020
 16.09.2020
 
-01.08.2020
 07.05.2020
+01.08.2020
 01.11.2020
 01.11.2020
 01.11.2020
@@ -2806,8 +2801,8 @@ modifié
 18-059
 18-059
 
-abrogé
 introduit
+abrogé
 modifié
 modifié
 modifié
@@ -3279,6 +3274,7 @@ Décision
 22.11.2023
 22.11.2023
 22.11.2023
+24.06.2026
 
 433.121
 Entrée en vigueur
@@ -3287,6 +3283,7 @@ Entrée en vigueur
 01.08.2024
 01.08.2024
 01.08.2024
+01.09.2026
 
 Elément
 
@@ -3299,18 +3296,21 @@ Art. 73 al. 3, a1
 Art. 88 al. 1, k
 Art. 88 al. 1, l
 Art. 88 al. 1, m
+Art. 86 al. 1
 
 modifié
 introduit
 modifié
 modifié
 introduit
+modifié
 
 23-088
 23-088
 23-088
 23-088
 23-088
+26-047
 
 433.121
 
@@ -4280,6 +4280,7 @@ Art. 84 al. 2
 Art. 84 al. 2
 Art. 84 al. 3
 Art. 85 al. 1
+Art. 86 al. 1
 Art. 88 al. 1
 Art. 88 al. 1, f
 Art. 88 al. 1, k
@@ -4322,6 +4323,7 @@ Art. A1-1
 16.09.2020
 16.09.2020
 16.09.2020
+24.06.2026
 16.09.2020
 15.02.2017
 22.11.2023
@@ -4365,13 +4367,14 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.09.2026
 01.11.2020
 01.08.2017
 01.08.2024
 01.08.2024
 01.08.2024
-01.08.2020
 07.05.2020
+01.08.2020
 01.01.2012
 01.01.2012
 01.08.2014
@@ -4415,9 +4418,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
 introduit
 abrogé
-introduit
 introduit
 introduit
 introduit
@@ -4453,6 +4457,7 @@ modifié
 20-098
 20-098
 20-098
+26-047
 20-098
 17-010
 23-088
