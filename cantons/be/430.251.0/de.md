@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257018/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung der Lehrkräfte (LAV)
-vom 28.03.2007 (Stand 01.01.2026)
+vom 28.03.2007 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 des Gesetzes vom 20. Januar 1993 über die Anstellung
@@ -1291,7 +1291,7 @@ vereinbar sind.
 3
 
 Die Lehrkräfte sind verpflichtet, der Anstellungsbehörde alle entschädigten
-Nebenbeschäftigungen zu melden sowie über Tatsachen zu informieren, welche eine Bewilligungspflicht begründen können. Einer gesetzlichen Schweigepflicht unterliegende oder besonders schützenswerte Daten sind nicht offenzulegen.
+Nebenbeschäftigungen zu melden sowie über Tatsachen zu informieren, welche eine Bewilligungspflicht begründen können. Einer gesetzlichen Schweigepflicht unterliegende oder besonders schützenswerte Daten sind nicht offenzulegen. *
 Art. 86 Bewilligungspflicht
 1
 Meldepflichtige Nebenbeschäftigungen müssen durch die Anstellungsbehörde
@@ -3544,19 +3544,24 @@ BAG-Fundstelle
 430.251.0
 Beschluss
 19.11.2025
+24.06.2026
 
 46
 Inkrafttreten
 01.01.2026
+01.09.2026
 
 Element
 Art. 49 Abs. 1, e
+Art. 85 Abs. 3
 
 Änderung
 eingefügt
+geändert
 
 BAG-Fundstelle
 25-100
+26-047
 
 47
 
@@ -4771,13 +4776,13 @@ Art. 80 Abs. 3, c
 Art. 80 Abs. 3, d
 Art. 80 Abs. 3, e
 Art. 80 Abs. 4
+Art. 85 Abs. 3
 Titel 9
 Art. 89 Abs. 1
 Titel 9.2
 Art. 90
 Art. 90 Abs. 1
 Art. 90 Abs. 2
-Titel 9.2a
 
 52
 Beschluss
@@ -4819,9 +4824,9 @@ Beschluss
 10.01.2013
 10.01.2013
 01.09.2021
+24.06.2026
 26.02.2014
 03.03.2010
-26.02.2014
 26.02.2014
 26.02.2014
 26.02.2014
@@ -4866,9 +4871,9 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.11.2021
+01.09.2026
 01.08.2015
 01.08.2010
-01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -4915,11 +4920,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
 21-067
@@ -4960,9 +4965,9 @@ BAG-Fundstelle
 13-9
 13-9
 21-067
+26-047
 14-31
 10-27
-14-31
 14-31
 14-31
 14-31
@@ -4970,6 +4975,7 @@ BAG-Fundstelle
 
 53
 Element
+Titel 9.2a
 Art. 91
 Art. 91 Abs. 1
 Art. 91 Abs. 1
@@ -5014,10 +5020,10 @@ Art. 95 Abs. 3, a
 Art. 95 Abs. 3, b
 Art. 95 Abs. 4
 Art. 95 Abs. 4
-Art. 95 Abs. 4
 
 430.251.0
 Beschluss
+26.02.2014
 26.02.2014
 03.03.2010
 10.01.2013
@@ -5062,9 +5068,9 @@ Beschluss
 11.12.2024
 10.01.2013
 26.02.2014
-01.09.2021
 
 Inkrafttreten
+01.08.2015
 01.08.2015
 01.08.2010
 01.08.2013
@@ -5109,9 +5115,9 @@ Inkrafttreten
 01.08.2025
 01.08.2013
 01.08.2015
-01.11.2021
 
 Änderung
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -5156,9 +5162,9 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
 
 BAG-Fundstelle
+14-31
 14-31
 10-27
 13-9
@@ -5203,10 +5209,10 @@ BAG-Fundstelle
 24-072
 13-9
 14-31
-21-067
 
 430.251.0
 Element
+Art. 95 Abs. 4
 Art. 95 Abs. 5
 Art. 96 Abs. 1
 Art. 97 Abs. 1
@@ -5251,10 +5257,10 @@ Anhang 4
 Anhang 4
 Anhang 4
 Anhang 4
-Anhang 4
 
 54
 Beschluss
+01.09.2021
 26.02.2014
 01.09.2021
 01.09.2021
@@ -5299,9 +5305,9 @@ Beschluss
 26.02.2014
 26.10.2016
 19.09.2018
-22.11.2023
 
 Inkrafttreten
+01.11.2021
 01.08.2015
 01.11.2021
 01.11.2021
@@ -5346,12 +5352,12 @@ Inkrafttreten
 01.08.2015
 01.08.2017
 01.08.2019
-01.08.2024
 
 Änderung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -5373,7 +5379,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -5396,6 +5401,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+21-067
 14-31
 21-067
 21-067
@@ -5440,23 +5446,27 @@ BAG-Fundstelle
 14-31
 16-071
 18-067
-23-088
 
 55
 Element
 Anhang 4
+Anhang 4
 
 430.251.0
 Beschluss
+22.11.2023
 11.12.2024
 
 Inkrafttreten
+01.08.2024
 01.08.2025
 
 Änderung
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
+23-088
 24-072
 
 1

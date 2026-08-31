@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257018/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le statut du corps enseignant (OSE)
-du 28.03.2007 (état au 01.01.2026)
+du 28.03.2007 (état au 01.09.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 27 de la loi du 20 janvier 1993 sur le statut du corps enseignant
@@ -1396,8 +1396,8 @@ l’enseignante est mise à contribution durablement et considérablement. Sont
 3
 
 Les membres du corps enseignant sont tenus d’aviser l’autorité d’engagement de toutes les activités annexes rémunérées et de tous les faits pouvant
-nécessiter une autorisation. Les données particulièrement dignes de protection
-ou soumises au secret de fonction ne doivent pas être communiquées.
+nécessiter une autorisation. Les données sensibles ou soumises au secret de
+fonction ne doivent pas être communiquées. *
 Art. 86 Autorisation obligatoire
 1
 Les activités annexes devant être annoncées doivent être autorisées par l’autorité d’engagement. Sont réservés l’alinéa 2 et l’article 87.
@@ -3667,6 +3667,7 @@ Décision
 19.11.2025
 19.11.2025
 19.11.2025
+24.06.2026
 
 48
 Entrée en vigueur
@@ -3679,6 +3680,7 @@ Entrée en vigueur
 01.01.2026
 01.01.2026
 01.01.2026
+01.09.2026
 
 Elément
 
@@ -3695,6 +3697,7 @@ Art. 49 al. 1, a
 Art. 49 al. 1, b
 Art. 49 al. 1, d
 Art. 49 al. 1, e
+Art. 85 al. 3
 
 modifié
 modifié
@@ -3705,6 +3708,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 
 24-072
 24-072
@@ -3715,6 +3719,7 @@ introduit
 25-100
 25-100
 25-100
+26-047
 
 49
 
@@ -4943,7 +4948,7 @@ Art. 80 al. 3, c
 Art. 80 al. 3, d
 Art. 80 al. 3, e
 Art. 80 al. 4
-Titre 9
+Art. 85 al. 3
 
 03.03.2010
 10.01.2013
@@ -4988,7 +4993,7 @@ Titre 9
 10.01.2013
 10.01.2013
 01.09.2021
-26.02.2014
+24.06.2026
 
 Entrée en vigueur
 01.08.2010
@@ -5034,7 +5039,7 @@ Entrée en vigueur
 01.08.2013
 01.08.2013
 01.11.2021
-01.08.2015
+01.09.2026
 
 Modification
 
@@ -5128,7 +5133,7 @@ modifié
 13-9
 13-9
 21-067
-14-31
+26-047
 
 55
 
@@ -5138,6 +5143,7 @@ Elément
 
 Décision
 
+Titre 9
 Art. 89 al. 1
 Titre 9.2
 Art. 90
@@ -5181,8 +5187,8 @@ Art. 94 al. 1, b
 Art. 94 al. 1, b
 Art. 95 al. 1
 Art. 95 al. 2
-Art. 95 al. 2
 
+26.02.2014
 03.03.2010
 26.02.2014
 26.02.2014
@@ -5226,9 +5232,9 @@ Art. 95 al. 2
 01.09.2021
 01.09.2021
 10.01.2013
-01.09.2021
 
 Entrée en vigueur
+01.08.2015
 01.08.2010
 01.08.2015
 01.08.2015
@@ -5272,46 +5278,45 @@ Entrée en vigueur
 01.11.2021
 01.11.2021
 01.08.2013
-01.11.2021
 
 Modification
 
 Référence ROB
 
 modifié
-abrogé
-titre modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
 modifié
 abrogé
+titre modifié
 modifié
 modifié
 introduit
 titre modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+titre modifié
 modifié
 modifié
 modifié
@@ -5323,6 +5328,7 @@ modifié
 modifié
 modifié
 
+14-31
 10-27
 14-31
 14-31
@@ -5366,7 +5372,6 @@ modifié
 21-067
 21-067
 13-9
-21-067
 
 430.251.0
 
@@ -5376,6 +5381,7 @@ Elément
 
 Décision
 
+Art. 95 al. 2
 Art. 95 al. 3
 Art. 95 al. 3
 Art. 95 al. 3, a
@@ -5419,8 +5425,8 @@ Annexe 3A
 Annexe 3A
 Annexe 3A
 Annexe 3A
-Annexe 3A
 
+01.09.2021
 26.02.2014
 11.12.2024
 11.12.2024
@@ -5464,9 +5470,9 @@ Annexe 3A
 26.02.2014
 26.10.2016
 15.02.2017
-23.11.2022
 
 Entrée en vigueur
+01.11.2021
 01.08.2015
 01.08.2025
 01.08.2025
@@ -5510,7 +5516,6 @@ Entrée en vigueur
 01.08.2014
 01.08.2017
 01.08.2017
-01.01.2023
 
 Modification
 
@@ -5518,6 +5523,7 @@ Référence ROB
 
 modifié
 modifié
+modifié
 introduit
 introduit
 modifié
@@ -5547,7 +5553,6 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 introduit
-Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -5561,6 +5566,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+21-067
 14-31
 24-072
 24-072
@@ -5604,7 +5610,6 @@ Contenu modifié
 14-31
 16-071
 17-010
-22-110
 
 57
 
@@ -5614,6 +5619,7 @@ Elément
 
 Décision
 
+Annexe 3A
 Annexe 3B
 Annexe 4
 Annexe 4
@@ -5624,6 +5630,7 @@ Annexe 4
 Annexe 4
 Annexe 4
 
+23.11.2022
 26.02.2014
 18.09.2007
 28.05.2008
@@ -5635,6 +5642,7 @@ Annexe 4
 11.12.2024
 
 Entrée en vigueur
+01.01.2023
 01.08.2014
 01.01.2008
 01.08.2008
@@ -5658,7 +5666,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
+22-110
 14-31
 07-99
 08-63
