@@ -3,1321 +3,767 @@ jurisdiction: "VS"
 number: "440.1"
 title: "Kulturförderungsgesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249499/de"
+version: "2026-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/440.1/versions/3644/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19167"
-format: "pdf"
+format: "lexwork"
 ---
 
 440.1
 
 Kulturförderungsgesetz
+
 (KFG)
-vom 15.11.1996 (Stand 01.01.2025)
+
+vom 15.11.1996 (Stand 01.09.2026)
 
 Der Grosse Rat des Kantons Wallis
+
 eingesehen die Artikel 31 und 42 der Kantonsverfassung;
-auf Antrag des Staatsrates, *
+
+auf Antrag des Staatsrates, \*
+
 verordnet:
-Art. 1
 
-Zweck und Gegenstand des Gesetzes
+###### Art. 1 Zweck und Gegenstand des Gesetzes
 
-Das Gesetz will durch die Förderung einer lebendigen und vielseitigen Kultur zur Entwicklung des Einzelnen und der Gemeinschaft beitragen.
-1
+<sup>1</sup> Das Gesetz will durch die Förderung einer lebendigen und vielseitigen Kultur zur Entwicklung des Einzelnen und der Gemeinschaft beitragen.
 
-2
+<sup>2</sup> Es bezweckt die Kulturförderung in folgenden Bereichen: \*
 
-Es bezweckt die Kulturförderung in den folgenden Bereichen: *
+- a) \* Recherche, schöpferischer Bereich, Verbreitung, Kulturvermittlung, Kulturteilhabe und Bildung;
+- b) \* Bewahrung, Erforschung und Weitergabe des beweglichen, dokumentarischen, immateriellen und sprachlichen Kulturerbes.
 
-a) * schöpferischer Bereich, Verbreitung, Kulturvermittlung, Kulturteilhabe
-und Bildung;
-b) * Bewahrung, Erforschung und Weitergabe des beweglichen, dokumentarischen, immateriellen und sprachlichen Kulturerbes.
+# 1 Allgemeine Bestimmungen
 
-1 Allgemeine Bestimmungen
-Art. 2
+###### Art. 1a \* Begriffsbestimmungen
 
-Grundsatz
+<sup>1</sup> In diesem Gesetz werden die nachstehenden Begriffe wie folgt definiert:
 
-Staat und Gemeinden unterstützen die kulturellen Tätigkeiten von Personen und privaten Institutionen; sie handeln gemäss der ihnen im Rahmen
-des Gesetzes übertragenen Aufgaben, ohne die künstlerische Gestaltungsund Ausdrucksfreiheit einzuschränken.
-1
+- a) Zugang zu Kultur: Gesamtheit der Massnahmen zur Förderung des Kontakts zwischen Kultur und Öffentlichkeit, die insbesondere die öffentliche Präsentation, die Sensibilisierung, die Kulturvermittlung und -teilhabe umfassen;
+- b) Kulturschaffender: Natürliche Person, die kulturelle Aktivitäten durchführt;
+- c) kulturelle Institution: Einrichtung mit einer Infrastruktur oder, in Ermangelung dieser, dauerhafte Organisation, die regelmässig eine kulturelle Tätigkeit ausübt oder der Öffentlichkeit ein kulturelles Programm anbietet;
+- d) kulturelle Aktivitäten: Alle Massnahmen, welche die Kulturproduktion und den Zugang zur Kultur umfassen, ob einmalig oder dauerhaft, auf Amateur- oder Profiebene, sowie die Bewahrung und Aufwertung des beweglichen, dokumentarischen, immateriellen und sprachlichen Kulturerbes;
+- e) kulturelle Infrastruktur: Gebäude oder dauerhafte Einrichtungen, die hauptsächlich für kulturelle Aktivitäten genutzt werden;
+- f) Kultur- und Kreativwirtschaft: Gesamtheit der Wirtschaftssektoren, deren Hauptziel das künstlerische Schaffen, die Entwicklung, die Produktion, die Reproduktion, die Förderung, die Verbreitung oder der Vertrieb von Gütern, Dienstleistungen und Tätigkeiten ist, die einen kulturellen, künstlerischen und/oder kulturerblichen Inhalt aufweisen;
+- g) Kulturproduktion: Prozess zur Realisierung eines kulturellen Werks.
 
-Art. 3
+###### Art. 2 Grundsätze \*
 
-Aufgaben des Staates
-a) Im allgemeinen
+<sup>1</sup> Staat und Gemeinden unterstützen die Aktivitäten von Privatpersonen und privaten Institutionen; sie fördern und unterstützen kulturelle Aktivitäten, geben Impulse und handeln gemäss der ihnen im Rahmen des Gesetzes übertragenen Aufgaben. \*
 
-Der Staat unterstützt die Kulturförderung besonders im schöpferischen Bereich.
-1
+<sup>2</sup> Im Rahmen dieser Aufgabe achten der Staat und die Gemeinden insbesondere auf die Einhaltung folgender Grundsätze: \*
 
-* Änderungstabellen am Schluss des Erlasses
+- a) die Vielfalt der kulturellen Aktivitäten, unabhängig davon, ob sie von Amateuren oder professionellen Kulturschaffenden ausgeübt werden;
+- b) die Kunstfreiheit und die Meinungsfreiheit;
+- c) die kulturellen Rechte, insbesondere der Zugang zu Kultur und die kulturelle Teilhabe für alle Menschen;
+- d) die soziale, wirtschaftliche und ökologische Nachhaltigkeit der kulturellen Aktivitäten;
+- e) die Einhaltung fairer Arbeitsbedingungen für Kulturschaffende.
 
-1
+<sup>3</sup> Der Staat und die Gemeinden sorgen auch dafür, dass ihre Massnahmen zur Kulturpolitik und zur Kulturförderung, insbesondere in den Bereichen Bildung, sozialer Zusammenhalt, Gesundheit, wirtschaftliche und touristische Entwicklung, kohärent sind. \*
 
-440.1
-Er trägt auch zur Bewahrung, Erforschung und Weitergabe des Kulturerbes
-bei und bringt dieses der Öffentlichkeit näher. *
-2
+###### Art. 3 Aufgaben des Staates a) Im allgemeinen
 
-3
+<sup>1</sup> Der Staat trägt insbesondere in folgenden Bereichen zur Kulturförderung bei: Literatur, bildende Kunst, Musik, darstellende Kunst, audiovisuelle und digitale Kunst, Kulturerbe und interdisziplinäre Aktivitäten. \*
 
-Er fördert den Zugang zur Kultur und beteiligt sich am kulturellen Leben.
+<sup>2</sup> Er trägt auch zur Bewahrung, Erforschung und Weitergabe des Kulturerbes bei und bringt dieses der Öffentlichkeit näher. \*
 
-Art. 4
-1
+<sup>3</sup> Er fördert den Zugang zur Kultur und beteiligt sich am kulturellen Leben.
 
-Bei der Wahrnehmung seiner Aufgaben:
+<sup>4</sup> Der Staat hat in erster Linie folgende Aufgaben und Verantwortlichkeiten: \*
 
-a)
-b)
-c)
-d)
+- a) Unterstützung der professionellen kulturellen Produktion;
+- b) Unterstützung von kulturellen Aktivitäten und Förderprogrammen von kantonaler Bedeutung;
+- c) Förderung der kulturellen Kooperation und Zusammenarbeit auf kantonaler, interkantonaler, nationaler und internationaler Ebene, insbesondere im Rahmen von gemeinsamen Förderprogrammen oder gemeinsamen Institutionen, sowie Unterstützung der Verbreitung professioneller kultureller Werke innerhalb und ausserhalb des Kantons;
+- d) Unterstützung und Förderung von interdisziplinären Kulturprojekten;
+- e) Unterstützung und Förderung der Gemeinden, die dies wünschen, sich als Kulturregionen zusammenzuschliessen, um lokale Synergien zu stärken und die regionale kulturelle Aktivität zu fördern.
 
-trägt der Staat den regionalen und gesellschaftlichen Gegebenheiten
-Rechnung;
-berücksichtigt er die unterschiedlichen kulturellen Sparten und Ausdrucksformen;
-achtet er auf eine angemessene Aufteilung der kulturellen Aktivitäten
-im Kanton;
-fördert er den kulturellen Austausch innerhalb des Kantons und nach
-aussen.
+###### Art. 4 b) Leitlinien
 
-Art. 5
-1
+<sup>1</sup> Bei der Wahrnehmung seiner Aufgaben:
 
-b) Leitlinien
+- a) \* respektiert der Staat die regionalen und sozialen Besonderheiten und fördert die Zweisprachigkeit und das gegenseitige Verständnis zwischen den Gemeinschaften;
+- a<sup>bis</sup>) \* unterstützt der Staat mit konkreten und nachhaltigen Massnahmen kulturelle Aktivitäten, die sich mit der Zweisprachigkeit befassen;
+- b) berücksichtigt er die unterschiedlichen kulturellen Sparten und Ausdrucksformen;
+- c) achtet er auf eine angemessene Aufteilung der kulturellen Aktivitäten im Kanton;
+- d) fördert er den kulturellen Austausch innerhalb des Kantons und nach aussen.
 
-c) Mittel
+###### Art. 5 c) Mittel
 
-Bei der Wahrnehmung seiner Aufgaben:
+<sup>1</sup> Bei der Wahrnehmung seiner Aufgaben:
 
-a)
-b)
-c)
-d)
-e)
+- a) gewährt der Staat Finanzhilfen und setzt alle zur Förderung geeigneten Mittel ein;
+- b) schafft und führt der Staat öffentliche Institutionen, wie Archiv, Bibliotheken und Museen;
+- c) \* sorgt der Staat dafür, dass die Ausbildung in den Schulen auf allen Ebenen das kulturelle Leben durch gemeinsam von den Dienststellen für Kultur, Unterrichtswesen und Berufsbildung finanzierte Massnahmen einbezieht;
+- d) unterstützt der Staat die Ausbildung im kulturellen Bereich;
+- e) \* kann der Staat Finanzhilfen für kulturelle Investitionen von regionalem oder kantonalem Interesse gewähren;
+- f) \* stellt der Staat über die für die Kultur zuständige Dienststelle oder über öffentliche oder private Organisationen, denen er diese Aufgabe übertragen kann, die Unterstützung und Beratung von Kulturschaffenden sicher.
 
-gewährt der Staat Finanzhilfen und setzt alle zur Förderung geeigneten Mittel ein;
-schafft und führt der Staat öffentliche Institutionen, wie Archiv,
-Bibliotheken und Museen;
-ist der Staat dafür besorgt, mittels Ausbildung und Erziehung in den
-Schulen aller Stufen das kulturelle Leben zu fördern;
-unterstützt der Staat die Ausbildung im kulturellen Bereich;
-kann der Staat Investitionsbeiträge für kulturelle Belange von gesamtkantonaler Bedeutung gewähren.
+###### Art. 6 Aufgaben der Gemeinden
 
-Art. 6
+<sup>1</sup> Die Gemeinden tragen zur Förderung der Kultur bei, indem sie insbesondere lokale kulturelle Aktivitäten von Amateur- und Berufskünstlern unterstützen, insbesondere in den Bereichen Animation, Bildung sowie lokale kulturelle Institutionen und Infrastrukturen. Sie handeln autonom und treffen die notwendigen organisatorischen Massnahmen. \*
 
-Aufgaben der Gemeinden
+<sup>2</sup> Bei der Durchführung regionaler Projekte streben sie untereinander eine möglichst enge Zusammenarbeit an. \*
 
-Die Gemeinden beteiligen sich an der Kulturförderung, namentlich im Bereich der kulturellen Animation und Bildung. Sie handeln autonom und treffen die notwendigen organisatorischen Massnahmen.
-1
+<sup>3</sup> Sie sorgen für die Bewahrung und die Förderung des Kulturerbes von lokalem Interesse und erfüllen insbesondere die ihnen durch die Spezialgesetzgebung zugewiesenen Obliegenheiten. \*
 
-Bei der Durchführung regionaler Projekte streben sie eine möglichst enge
-Zusammenarbeit an.
-2
+###### Art. 6a \* Unterstützungsmodalitäten
 
-Sie sorgen für die Bewahrung und die Förderung des Kulturerbes und erfüllen insbesondere die ihnen durch die Spezialgesetzgebung zugewiesenen
-Obliegenheiten. *
-3
+<sup>1</sup> Um die gesetzten Ziele zu erreichen, können der Staat und die Gemeinden ihre Unterstützung in folgenden Formen gewähren:
 
-2
+- a) Vergabe von einmaligen, regelmässigen oder erneuerbaren Finanzhilfen wie zinslose Darlehen, Subventionen, Preise und Stipendien;
+- b) Ankäufe von oder Aufträge für Werke, Wettbewerbe, Finanzierung von künstlerischen Interventionen in öffentlichen Infrastrukturen;
+- c) direkte Leistungen und logistische Unterstützung;
+- d) jede andere geeignete Form der Unterstützung.
 
-440.1
-Art. 7
+<sup>2</sup> Bei der Vergabe dieser Fördermittel berücksichtigen der Staat und die Gemeinden die in Artikel 2 Absatz 2 genannten Grundsätze. Sie können zudem folgende Kriterien berücksichtigen:
 
-Kulturelle Anlässe mit nachhaltiger Wirkung auf den Tourismus
+- a) die Qualität und die künstlerische, kulturelle und wissenschaftliche Relevanz;
+- b) die kulturelle Wirkung;
+- c) den Einbezug von unterrepräsentierten kulturellen Bereichen;
+- d) die Zugehörigkeit zur professionellen oder zur Amateurkultur;
+- e) die wirtschaftliche Tragfähigkeit und Nachhaltigkeit;
+- f) die Einhaltung von Vergütungsbedingungen gemäss den Richtlinien der Dachverbände, die vom für die Kultur zuständigen Departement anerkannt sind, insbesondere in Bezug auf die Lohngleichheit und die berufliche Vorsorge;
+- g) die Verankerung im kulturellen Leben des betreffenden Gebiets, etwa durch Wohnsitz, Geschäftssitz, Herkunft oder das Bestehen einer nachweisbaren Verbindung;
+- h) die kulturelle Ausstrahlung;
+- i) die Notwendigkeit, die Zweckmässigkeit und die Wirksamkeit einer Unterstützung;
+- j) die Barrierefreiheit für Menschen mit Behinderungen.
 
-Der Staat errichtet einen Spezialfonds zur Förderung kultureller Anlässe
-mit nachhaltiger Wirkung auf den Tourismus.
-1
+<sup>3</sup> Bei der Anwendung dieser Grundsätze und Kriterien wird der Art und dem Zweck der kulturellen Aktivität Rechnung getragen.
 
-Dieser Fonds kann namentlich durch die im Tourismusgesetz vorgesehenen Einnahmen finanziert werden.
-2
+###### Art. 7 Kulturelle Anlässe mit nachhaltiger Wirkung auf den Tourismus
 
-Bei kulturellen Anlässen mit nachhaltiger Wirkung auf den Tourismus kann
-die in Artikel 32 Absatz 2 des Tourismusgesetzes vorgesehene öffentliche
-Unterstützung angefordert werden.
-3
+<sup>1</sup> Der Staat errichtet einen Spezialfonds zur Förderung kultureller Anlässe mit nachhaltiger Wirkung auf den Tourismus.
 
-2 Förderung der kulturellen Aktivitäten durch den Staat
-2.1 Mittel
-Art. 8
-Der Staat trägt durch wiederkehrende oder einmalige Subventionen, Stipendien, Käufe, Aufträge, Wettbewerbe und sonstige geeignete Mittel, sowie
-durch die Tätigkeiten seiner kulturellen Institutionen, zur Kulturförderung bei.
-1
+<sup>2</sup> Dieser Fonds kann namentlich durch die im Tourismusgesetz vorgesehenen Einnahmen finanziert werden.
 
-Er kann sich auch an der Organisation von Veranstaltungen beteiligen und
-solche selbst organisieren.
-2
+<sup>3</sup> Bei kulturellen Anlässen mit nachhaltiger Wirkung auf den Tourismus kann die in Artikel 32 Absatz 2 des Tourismusgesetzes vorgesehene öffentliche Unterstützung angefordert werden.
 
-Das vorliegende Gesetz begründet keinen Rechtsanspruch auf staatliche
-Unterstützung.
-3
+###### Art. 7a \* Unterstützung der Kultur- und Kreativwirtschaft
 
-Art. 9
+<sup>1</sup> Der Staat kann einmalige, regelmässige oder erneuerbare Finanzhilfen als Impuls für die Lancierung oder Umsetzung von Projekten mit positiven kulturellen und wirtschaftlichen Auswirkungen im Bereich der Kultur- und Kreativwirtschaft bereitstellen.
 
-Subventionen
+<sup>2</sup> Der Staat handelt in Ergänzung und in enger Zusammenarbeit mit allen Akteuren des Bereichs.
 
-Die Subventionen können in Form von finanziellen Zuwendungen und/oder
-Defizitgarantien gewährt werden.
-1
+<sup>3</sup> Die Unterstützung für Projekte in diesem Bereich wird insbesondere von den für Kultur und für Wirtschaft zuständigen Dienststellen finanziert.
 
-Art. 10
+<sup>4</sup> Die Finanzhilfen werden gemeinsam von den für Kultur und für Wirtschaft zuständigen Dienststellen beschlossen.
 
-Bedingungen und Auflagen
+# 2 Förderung der kulturellen Aktivitäten durch den Staat
 
-Der Subventionsentscheid kann von Bedingungen, wie der Einreichung eines Budgets oder der finanziellen Beteiligung von Gemeinden oder Dritter,
-abhängig gemacht werden.
-1
+## 2.1 Mittel
 
-Er kann auch mit Auflagen, wie dem Vorlegen von Abrechnungen und Tätigkeitsberichten oder dem Erbringen von Leistungen, verbunden werden.
-2
+###### Art. 8 Förderung kultureller Aktivitäten durch den Staat \*
 
-3
+<sup>1</sup> Der Staat trägt durch Unterstützung in den in Artikel 6a Absatz 1 dieses Gesetzes vorgesehenen Formen, sowie durch die Aktivitäten seiner Institutionen zur Kulturförderung bei. \*
 
-440.1
-Art. 11
+<sup>2</sup> Er kann sich auch an der Organisation von Veranstaltungen beteiligen und solche selbst organisieren.
 
-Widerruf der Subvention
+<sup>3</sup> Das vorliegende Gesetz begründet keinen Rechtsanspruch auf staatliche Unterstützung.
 
-Die Subvention wird ganz oder teilweise widerrufen, wenn das Vorhaben,
-für das sie gewährt wurde, nicht oder nur teilweise verwirklicht wird, wenn
-sie zu Unrecht bezogen wurde oder wenn eine Bedingung oder eine Auflage
-nicht erfüllt wird.
-1
+###### Art. 9 Subventionen
 
-Art. 12
+<sup>1</sup> Die Subventionen können in Form von finanziellen Zuwendungen und/oder Defizitgarantien gewährt werden.
 
-Rechtsmittel
+###### Art. 9a \* Bearbeitung von Personendaten
 
-Gegen einen Subventionsentscheid kann bei der Instanz, die ihn erlassen
-hat, Einspruch erhoben werden.
-1
+<sup>1</sup> Die für die Kultur zuständigen Mitarbeitenden des Staates, die mit der Erfüllung der in diesem Gesetz vorgesehenen Aufgaben von öffentlichem Interesse beauftragten externen Partner sowie die Gemeinden können im Rahmen der Vergabe der in diesem Gesetz vorgesehenen Unterstützung sowie der Förderung kultureller Aktivitäten oder der Organisation kultureller Veranstaltungen folgende Personendaten und besonders schützenswerte Personendaten erheben:
 
-Wenn der Einspracheentscheid nicht vom Staatsrat gefällt wurde, kann dieser gemäss dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege durch Beschwerde angefochten werden. Die Prüfung beschränkt sich auf Verfahrensmängel und Willkür.
-2
+- a) Kontaktdaten von natürlichen oder juristischen Personen;
+- b) Daten über die finanzielle Situation einer natürlichen oder juristischen Person, und
+- c) alle weiteren Daten, die zur Erfüllung der Aufgaben im Sinne von Absatz 2 dieses Artikels erforderlich sind.
 
-Art. 13
-1
+<sup>2</sup> Die für die Kultur zuständigen Mitarbeitenden des Staates, die externen Partner im Sinne von Absatz 1 dieser Bestimmung und die Gemeinden können auch Informationen, einschliesslich Personendaten und besonders schützenswerter Personendaten, austauschen, wenn sie im Rahmen eines Förderantrags, der Förderung kultureller Aktivitäten oder der Organisation kultureller Veranstaltungen zusammenarbeiten.
 
-Die Subventionen, Käufe und Aufträge werden finanziert durch:
+###### Art. 10 Bedingungen und Auflagen
 
-a)
-b)
+<sup>1</sup> Der Subventionsentscheid muss an Bedingungen, dazu gehören die Einreichung eines Budgets sowie die Angabe anderer Finanzierungsquellen, geknüpft sein. \*
 
-die jährlich zu diesem Zweck im Staatsvoranschlag vorgesehenen Beträge;
-den kantonalen Kulturfonds.
+<sup>2</sup> Er kann auch mit Auflagen, wie dem Vorlegen von Abrechnungen und Tätigkeitsberichten oder dem Erbringen von Leistungen, verbunden werden.
 
-Art. 14
-1
+###### Art. 11 Widerruf der Subvention
 
-Finanzierung
+<sup>1</sup> Die Subvention wird ganz oder teilweise widerrufen, wenn das Vorhaben, für das sie gewährt wurde, nicht oder nur teilweise verwirklicht wird, wenn sie zu Unrecht bezogen wurde oder wenn eine Bedingung oder eine Auflage nicht erfüllt wird.
 
-Kantonaler Kulturfonds
+###### Art. 11a \* Elektronische Zustellung
 
-Der Staat errichtet einen kantonalen Kulturfonds, der gespeist wird durch: *
+<sup>1</sup> Entscheide können mit Zustimmung der betroffenen Person elektronisch zugestellt werden. Sie sind mit einer elektronischen Signatur im Sinne des Bundesgesetzes über die elektronische Signatur versehen.
 
-a)
+###### Art. 12 Rechtsmittel
 
-Vermächtnisse, Schenkungen und weitere Mittel, die ihm zugewiesen
-werden können;
-b) * …
-Art. 15
+<sup>1</sup> Gegen einen Subventionsentscheid kann bei der Instanz, die ihn erlassen hat, Einspruch erhoben werden.
 
-Kunst am Bau *
+<sup>2</sup> Wenn der Einspracheentscheid nicht vom Staatsrat gefällt wurde, kann dieser gemäss dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege durch Beschwerde angefochten werden. Die Prüfung beschränkt sich auf Verfahrensmängel und Willkür.
 
-Treten der Staat, seine Institutionen oder Anstalten als Bauherr auf, so ist
-im Budget für den Bau oder die bedeutende Renovierung von Gebäuden,
-Kunstbauten sowie Tiefbauarbeiten, die von sozialem, kulturellem oder touristischem Interesse sind, ein Betrag für Kunst am Bau vorzusehen. Dieser
-Betrag entspricht einem Prozentsatz des gesamten Baubudgets, der im Reglement zur Kulturförderung festgehalten ist. Die Summe für Kunst am Bau
-beträgt jedoch nie mehr als 600'000 Franken (LIK Mai 2020 = 100). *
-1
+###### Art. 13 Finanzierung
 
-4
+<sup>1</sup> Die Subventionen, Stipendien, Ankäufe, Aufträge, Preise und Wettbewerbe werden finanziert durch: \*
 
-440.1
-Ist der Bauherr eines vom Staat subventionierten Bauvorhabens oder einer
-bedeutenden Renovierung gemäss Absatz 1 eine Gemeinde, ein Gemeindeverband oder eine öffentlich-rechtliche Institution, so kann der Bauherr eine
-Kunst-am-Bau-Intervention vorsehen. In diesem Fall wird die staatliche Subvention für Kunst am Bau zum gleichen Satz wie für den Rest des Bauwerkes berechnet. *
-2
+- a) die jährlich zu diesem Zweck im Staatsvoranschlag vorgesehenen Beträge;
+- b) den kantonalen Kulturfonds.
 
-Der Staatsrat erlässt ein Reglement über die Berechnungsweise der vorzusehenden Beträge sowie über die Ansätze und die Art der Bauwerke und
-Arbeiten, die subventioniert werden können. *
-3
+###### Art. 14 Kantonaler Kulturfonds
 
-Der Staatsrat legt auf dem Reglementsweg die Modalitäten für die Erhaltung von Kunst am Bau fest. *
-4
+<sup>1</sup> Der Staat errichtet einen kantonalen Kulturfonds, der gespeist wird durch: \*
 
-2.2 Organisation
-Art. 16
-1
+- a) Vermächtnisse, Schenkungen und weitere Mittel, die ihm zugewiesen werden können;
+- b) \* …
 
-Staatsrat
+###### Art. 15 Kunst am Bau \*
 
-Der Staatsrat übt folgende Befugnisse aus:
+<sup>1</sup> Treten der Staat, seine Institutionen oder Anstalten als Bauherr auf, so ist im Budget für den Bau oder die bedeutende Renovierung von Gebäuden, die von sozialem, kulturellem oder touristischem Interesse sind, ein Betrag für Kunst am Bau vorzusehen. Dieser Betrag entspricht einem Prozentsatz zwischen 0,5 und 1,5 des gesamten Baubudgets, der im Reglement zur Kulturförderung festgehalten ist. Die Summe für Kunst am Bau beträgt jedoch nie mehr als 500’000 Franken (Landesindex der Konsumentenpreise Mai 2020 = 100). \*
 
-a)
-b)
+<sup>2</sup> Ist der Bauherr eines vom Staat subventionierten Bauvorhabens oder einer bedeutenden Renovierung gemäss Absatz 1 eine Gemeinde, ein Gemeindeverband oder eine öffentlich-rechtliche Institution, so kann dieser eine Kunst-am-Bau-Intervention vorsehen. In diesem Fall wird die staatliche Subvention für Kunst am Bau zum gleichen Satz wie für den Rest des Bauwerkes berechnet. \*
 
-c)
-d)
-e)
+<sup>3</sup> Der Staatsrat erlässt ein Reglement über die Berechnungsweise der vorzusehenden Beträge sowie über die Ansätze und die Art der Bauwerke und Arbeiten, die subventioniert werden können. Er muss dabei die Verankerung des Künstlers im kulturellen Leben des betreffenden Gebiets berücksichtigen, etwa durch Wohnsitz, Geschäftssitz, Herkunft oder dem Bestehen einer nachweisbaren Verbindung, vorbehaltlich der Gesetzgebung über das öffentliche Beschaffungswesen. \*
 
-er erlässt Richtlinien zur Kulturförderung in Übereinstimmung mit dem
-vorliegenden Gesetz;
-er regelt die Organisation und die Arbeitsweise des Kulturrats; er ernennt den Präsidenten, den Vizepräsidenten und die übrigen Mitglieder dieses Rates;
-er legt die Bedingungen für die Subventionsgewährung fest;
-er koordiniert mit andern kantonalen Stellen die Gewährung allfälliger
-Subventionen für kulturelle Belange;
-er entscheidet über ausserordentliche kulturelle Leistungen des
-Kantons.
+<sup>4</sup> Der Staatsrat legt auf dem Reglementsweg die Modalitäten für die Erhaltung von Kunst am Bau fest. \*
 
-Art. 17
+## 2.2 Organisation
 
-Mit den kulturellen Angelegenheiten beauftragtes Departement
+###### Art. 16 Staatsrat
 
-Das mit den kulturellen Angelegenheiten beauftragte Departement (nachstehend: Departement) übt folgende Befugnisse aus:
-1
+<sup>1</sup> Der Staatsrat übt folgende Befugnisse aus:
 
-a)
-b)
-c)
-d)
+- a) \* er erlässt, am Anfang jeder Legislaturperiode und auf der Grundlage des Regierungsprogramms, Richtlinien zur Kulturförderung in Übereinstimmung mit dem vorliegenden Gesetz und seinen Grundsätzen;
+- b) er regelt die Organisation und die Arbeitsweise des Kulturrats; er ernennt den Präsidenten, den Vizepräsidenten und die übrigen Mitglieder dieses Rates;
+- c) er legt die Bedingungen für die Subventionsgewährung fest;
+- d) er koordiniert mit andern kantonalen Stellen die Gewährung allfälliger Subventionen für kulturelle Belange;
+- e) er entscheidet über ausserordentliche kulturelle Leistungen des Kantons.
 
-es behandelt innerhalb des Staates alle Fragen im Zusammenhang mit
-der Kulturförderung;
-es verwirklicht die allgemeine Kulturförderungspolitik;
-es entscheidet im Rahmen seiner finanziellen Kompetenzen über die
-Anträge des Kulturrates;
-es kann jederzeit Fachleute oder Jurys zur Beurteilung von Sonderfällen beiziehen;
-5
+###### Art. 17 Mit den kulturellen Angelegenheiten beauftragtes Departement
 
-440.1
-e)
+<sup>1</sup> Das mit den kulturellen Angelegenheiten beauftragte Departement (nachstehend: Departement) übt folgende Befugnisse aus:
 
-es ist im Bereich der Kulturförderung für alle Belange zuständig, die
-nicht einem anderen Organ übertragen wurden.
+- a) es behandelt innerhalb des Staates alle Fragen im Zusammenhang mit der Kulturförderung;
+- b) es verwirklicht die allgemeine Kulturförderungspolitik;
+- c) \* es entscheidet im Rahmen seiner finanziellen Kompetenzen und stützt sich dabei auf die Anträge des Kulturrates oder der Fachkommissionen;
+- d) \* es kann, wenn dies erforderlich ist, Fachkommissionen einsetzen oder Spezialisten hinzuziehen, um besondere Fälle zu beurteilen;
+- e) es ist im Bereich der Kulturförderung für alle Belange zuständig, die nicht einem anderen Organ übertragen wurden.
 
-In Sonderfällen kann es seine Entscheidungsbefugnis dem Kulturrat oder
-einer Jury übertragen.
-2
+<sup>2</sup> In Sonderfällen kann es seine Entscheidungsbefugnis dem Kulturrat oder einer Fachkommission übertragen. \*
 
-Art. 18
+###### Art. 18 Kulturrat
 
-Kulturrat
+<sup>1</sup> Der Kulturrat ist ein beratendes Organ, das verwaltungsmässig dem Departement angegliedert ist.
 
-Der Kulturrat ist ein beratendes Organ, das verwaltungsmässig dem Departement angegliedert ist.
-1
+<sup>2</sup> Er besteht aus einem Präsidenten, einem Vizepräsidenten, die jeweils eine der beiden Amtssprachen vertreten, und aus 11 bis 13 weiteren Mitgliedern. Der Vorsteher des Departements oder ein von ihm ernannter Vertreter nimmt mit beratender Stimme an den Sitzungen teil. Bei der Zusammensetzung des Kulturrats werden die unterschiedlichen kulturellen und sprachlichen Eigenheiten des Kantons sowie die Vertretung der nicht-professionellen Kulturschaffenden berücksichtigt. \*
 
-Er besteht aus einem Präsidenten, einem Vizepräsidenten, die je eine der
-beiden Landessprachen vertreten und elf bis dreizehn weiteren Mitgliedern.
-Der Departementsvorsteher oder der von ihm ernannte Vertreter nimmt mit
-beratender Stimme an den Sitzungen teil. Bei der Zusammensetzung des
-Kulturrats wird den kulturellen Eigenheiten im Kanton Rechnung getragen.
-2
+<sup>3</sup> Es gibt, insbesondere zuhanden des Departements, eine Vormeinung für die Zuteilung von punktuellen Fördermitteln und Preisen ab. \*
 
-Der Kulturrat unterbreitet dem Departement die Anträge für die Zuteilung
-von Subventionen und Stipendien sowie für Käufe und Aufträge.
-3
+<sup>4</sup> Der Kulturrat wird angehört:
 
-4
+- a) zum Entwurf der Regierungsrichtlinien im Bereich der Kulturförderung;
+- b) zum Entwurf des Voranschlags für die Förderung der kulturellen Aktivitäten;
+- c) zu den Gesetzes- und Reglementsentwürfen im Zusammenhang mit der Kulturförderung;
+- d) zu allen die Kultur betreffenden Fragen von allgemeiner Bedeutung, die ihm vom Staatsrat oder dem Departement unterbreitet werden.
 
-Der Kulturrat wird angehört:
+###### Art. 18a \* Fachkommissionen
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Auf Vorschlag der für die Kultur zuständigen Dienststelle kann das Departement Fachkommissionen einsetzen, die sich aus Fachleuten des betreffenden Bereichs zusammensetzen und von denen mindestens ein Mitglied auch Mitglied des Kulturrats ist.
 
-zum Entwurf der Regierungsrichtlinien im Bereich der Kulturförderung;
-zum Entwurf des Voranschlags für die Förderung der kulturellen Aktivitäten;
-zu den Gesetzes- und Reglementsentwürfen im Zusammenhang mit
-der Kulturförderung;
-zu allen die Kultur betreffenden Fragen von allgemeiner Bedeutung,
-die ihm vom Staatsrat oder dem Departement unterbreitet werden.
+<sup>2</sup> Die Fachkommissionen geben dem Departement Vormeinungen zu punktuellen, regelmässigen oder erneuerbaren Fördermitteln ab.
 
-3 Bewahrung des Kulturerbes *
-Art. 19
+# 3 Bewahrung des Kulturerbes \*
 
-Bewegliches, dokumentarisches, immaterielles und sprachliches Kulturerbe *
+###### Art. 19 Bewegliches, dokumentarisches, immaterielles und sprachliches Kulturerbe \*
 
-Das bewegliche Kulturerbe besteht aus beweglichen Gegenständen oder
-Gruppen beweglicher Gegenstände von archäologischem, historischem,
-geologischem, biologischem, ästhetischem, wissenschaftlichem, technischem, ethnologischem, anthropologischem, künstlerischem oder erzieherischem Interesse, religiöser oder weltlicher Art, als Erbe der Vergangenheit
-oder Zeugnis der heutigen Welt. *
-1
+<sup>1</sup> Das bewegliche Kulturerbe besteht aus beweglichen Gegenständen oder Gruppen beweglicher Gegenstände von archäologischem, historischem, geologischem, biologischem, ästhetischem, wissenschaftlichem, technischem, ethnologischem, anthropologischem, künstlerischem oder erzieherischem Interesse, religiöser oder weltlicher Art, als Erbe der Vergangenheit oder Zeugnis der heutigen Welt. \*
 
-6
+<sup>2</sup> Das dokumentarische Kulturerbe besteht aus Informationen zur Walliser Geschichte und Bevölkerung, unabhängig von Datum und Informationsträger: Pergament, Papier, audiovisuell, digital oder anderes. \*
 
-440.1
-Das dokumentarische Kulturerbe besteht aus Informationen zur Walliser
-Geschichte und Bevölkerung, unabhängig von Datum und Informationsträger: Pergament, Papier, audiovisuell, digital oder anderes. *
-2
+<sup>3</sup> Das immaterielle Kulturerbe besteht aus den Praktiken, Darbietungen, Ausdrucksweisen, Kenntnissen und Fähigkeiten sowie den damit verbundenen Instrumenten, Objekten, Artefakten und Kulturräumen, die Gemeinschaften, Gruppen und gegebenenfalls Individuen seit mehreren Generationen als Bestandteil ihres Kulturerbes ansehen. \*
 
-Das immaterielle Kulturerbe besteht aus den Praktiken, Darbietungen, Ausdrucksweisen, Kenntnissen und Fähigkeiten sowie den damit verbundenen
-Instrumenten, Objekten, Artefakten und Kulturräumen, die Gemeinschaften,
-Gruppen und gegebenenfalls Individuen seit mehreren Generationen als Bestandteil ihres Kulturerbes ansehen. *
-3
+<sup>4</sup> Das sprachliche Kulturerbe besteht aus den seit jeher auf dem Gebiet des Kantons Wallis gesprochenen Sprachen und Dialekten. \*
 
-Das sprachliche Kulturerbe besteht aus den seit jeher auf dem Gebiet des
-Kantons Wallis gesprochenen Sprachen und Dialekten. *
-4
+###### Art. 20 Kulturerbe von kantonalem Interesse \*
 
-Art. 20
+<sup>1</sup> Bestandteile des beweglichen, dokumentarischen, immateriellen und sprachlichen Kulturerbes (nachstehend: Bestandteile des Kulturerbes) mit einer bedeutenden Verbindung zum Kanton Wallis und von erheblichem Interesse für das Wallis können als von kantonalem Interesse anerkannt werden. \*
 
-Kulturerbe von kantonalem Interesse *
+<sup>2</sup> Als von kantonalem Interesse gelten die Bestandteile des Kulturerbes, die von der Kantonalen Kommission für Kulturerbe gemäss Artikel 20d (nachstehend: Kommission) als solche anerkannt werden sowie sämtliche Bestände der Sammlungen der kulturellen Institutionen des Staates, ausgenommen der Dokumente der Mediathek Wallis, die einzig der Information und Bildung der Bevölkerung dienen. \*
 
-Bestandteile des beweglichen, dokumentarischen, immateriellen und
-sprachlichen Kulturerbes (nachstehend: Bestandteile des Kulturerbes) mit
-einer bedeutenden Verbindung zum Kanton Wallis und von erheblichem Interesse für das Wallis können als von kantonalem Interesse anerkannt werden. *
-1
+<sup>3</sup> Die Bestandteile des Kulturerbes von kantonalem Interesse im Eigentum des Staates sind grundsätzlich unveräusserlich. \*
 
-Als von kantonalem Interesse gelten die Bestandteile des Kulturerbes, die
-von der Kantonalen Kommission für Kulturerbe gemäss Artikel 20d (nachstehend: Kommission) als solche anerkannt werden sowie sämtliche Bestände
-der Sammlungen der kulturellen Institutionen des Staates, ausgenommen
-der Dokumente der Mediathek Wallis, die einzig der Information und Bildung
-der Bevölkerung dienen. *
-2
+<sup>4</sup> Der Staat trägt prioritär zur Bewahrung des Kulturerbes von kantonalem Interesse bei, die Gemeinden tragen zur Bewahrung des Kulturerbes von lokalem Interesse bei. \*
 
-Die Bestandteile des Kulturerbes von kantonalem Interesse im Eigentum
-des Staates sind grundsätzlich unveräusserlich. *
-3
+<sup>5</sup> Vorbehalten bleiben die Bestimmungen der Bundesgesetzgebung zu den Bestandteilen des Kulturerbes von gesamtschweizerischem Interesse. \*
 
-Der Staat trägt prioritär zur Bewahrung des Kulturerbes von kantonalem Interesse bei, die Gemeinden tragen zur Bewahrung des Kulturerbes von lokalem Interesse bei. *
-4
+###### Art. 20a \* Staatliche Unterstützung
 
-Vorbehalten bleiben die Bestimmungen der Bundesgesetzgebung zu den
-Bestandteilen des Kulturerbes von gesamtschweizerischem Interesse. *
-5
+<sup>1</sup> Nach Anhörung der Kommission kann der Staat eine finanzielle Unterstützung ausrichten oder sein Patronat anbieten, um zur Bewahrung, Erforschung und Weitergabe eines Bestandteils des Kulturerbes von kantonalem Interesse beizutragen.
 
-Art. 20a * Staatliche Unterstützung
-Nach Anhörung der Kommission kann der Staat eine finanzielle Unterstützung ausrichten oder sein Patronat anbieten, um zur Bewahrung, Erforschung und Weitergabe eines Bestandteils des Kulturerbes von kantonalem
-Interesse beizutragen.
-1
+<sup>2</sup> Diese Unterstützung oder dieses Patronat wird dem Besitzer des betreffenden Kulturguts unter dem Vorbehalt gewährt, dass er sich für dessen gänzliche Erhaltung einsetzt und dem Staat im Falle einer freiwilligen Veräusserung ein Vorkaufsrecht gewährt.
 
-7
+<sup>3</sup> Nach Anhörung und auf Vormeinung der Kommission kann der Staat eine finanzielle Unterstützung ausrichten oder sein Patronat anbieten an:
 
-440.1
-Diese Unterstützung oder dieses Patronat wird dem Besitzer des betreffenden Kulturguts unter dem Vorbehalt gewährt, dass er sich für dessen gänzliche Erhaltung einsetzt und dem Staat im Falle einer freiwilligen Veräusserung ein Vorkaufsrecht gewährt.
-2
+- a) Gedächtnisinstitutionen oder -institutionsnetze im Besitz von Bestandteilen des Kulturerbes von kantonalem Interesse für ihre Arbeiten in den Bereichen Inventarisierung, Aufbewahrung, Erforschung und Weitergabe, sofern sie den gebräuchlichen Berufsnormen entsprechen;
+- b) juristische Personen, die sich für die Bewahrung von und die Zugänglichkeit zu bedeutenden Bestandteilen des Kulturerbes von kantonalem Interesse einsetzen.
 
-Nach Anhörung und auf Vormeinung der Kommission kann der Staat eine
-finanzielle Unterstützung ausrichten oder sein Patronat anbieten an:
-3
+<sup>4</sup> Zur Finanzierung der im vorliegenden Artikel vorgesehenen Unterstützungen wird ein kantonaler Fonds für Kulturerbe errichtet, der vom Departement verwaltet wird. Der Fonds wird gespeist durch:
 
-a)
+- a) einen im Staatsbudget vorgesehenen Kredit;
+- b) Spenden oder Legate;
+- c) alle anderen vom Staatsrat beschlossenen Zuwendungen.
 
-b)
+###### Art. 20b \* Vorkaufsrecht
 
-Gedächtnisinstitutionen oder -institutionsnetze im Besitz von Bestandteilen des Kulturerbes von kantonalem Interesse für ihre Arbeiten in
-den Bereichen Inventarisierung, Aufbewahrung, Erforschung und Weitergabe, sofern sie den gebräuchlichen Berufsnormen entsprechen;
-juristische Personen, die sich für die Bewahrung von und die Zugänglichkeit zu bedeutenden Bestandteilen des Kulturerbes von kantonalem Interesse einsetzen.
+<sup>1</sup> Der Staat kann ein Vorkaufsrecht auf die Bestandteile des Kulturerbes von kantonalem Interesse geltend machen. Er fällt seinen Entscheid auf Vorschlag der Kommission oder auf Anfrage einer kulturellen Institution des Staates.
 
-Zur Finanzierung der im vorliegenden Artikel vorgesehenen Unterstützungen wird ein kantonaler Fonds für Kulturerbe errichtet, der vom Departement
-verwaltet wird. Der Fonds wird gespeist durch:
-4
+###### Art. 20c \* Umsetzung
 
-a)
-b)
-c)
+<sup>1</sup> In Bezug auf das Kulturerbe handelt der Staat prioritär durch die in den Artikeln 21 bis 36 vorgesehenen kulturellen Institutionen des Staates.
 
-einen im Staatsbudget vorgesehenen Kredit;
-Spenden oder Legate;
-alle anderen vom Staatsrat beschlossenen Zuwendungen.
+<sup>2</sup> Die allgemeinen Aufgaben der für die Kultur zuständigen Dienststelle sind:
 
-Art. 20b * Vorkaufsrecht
-Der Staat kann ein Vorkaufsrecht auf die Bestandteile des Kulturerbes von
-kantonalem Interesse geltend machen. Er fällt seinen Entscheid auf Vorschlag der Kommission oder auf Anfrage einer kulturellen Institution des
-Staates.
-1
+- a) den Betrieb und die Zusammenarbeit der kulturellen Institutionen des Staates sicherstellen;
+- b) die Erfassung und Dokumentierung der Bestandteile des Kulturerbes von kantonalem Interesse sicherstellen und für deren Bewahrung sorgen;
+- c) die Besitzer von Bestandteilen des Kulturerbes hinsichtlich deren Bewahrung beraten und unterstützen;
+- d) durch Forschungsarbeiten und Verbreitung der Forschungsergebnisse zur Erweiterung des Wissens über das Kulturerbe beitragen;
+- e) zur Sensibilisierung, Information und Bildung der Öffentlichkeit beitragen.
 
-Art. 20c * Umsetzung
-In Bezug auf das Kulturerbe handelt der Staat prioritär durch die in den Artikeln 21 bis 36 vorgesehenen kulturellen Institutionen des Staates.
-1
+<sup>3</sup> Sie arbeitet mit den Dienststellen zusammen, die für die Gesetzgebung in den Bereichen Natur- und Heimatschutz sowie Kulturgüterschutz bei bewaffneten Konflikten, bei Katastrophen und in Notlagen zuständig sind.
 
-2
+<sup>4</sup> Sie trägt dazu bei und sorgt für die Zusammenarbeit und Vernetzung der von beweglichem, dokumentarischem, immateriellem und sprachlichem Kulturerbe betroffenen Institutionen sowie für deren Zusammenarbeit und Vernetzung mit den für das bauliche und archäologische Kulturgut zuständigen Institutionen.
 
-Die allgemeinen Aufgaben der für die Kultur zuständigen Dienststelle sind:
+###### Art. 20d \* Kantonale Kommission für Kulturerbe
 
-a)
-b)
+<sup>1</sup> Die Kantonale Kommission für Kulturerbe ist ein beratendes Organ, das administrativ dem Departement angegliedert ist und das für die Beratung des Staatsrates und des Departements in Bezug auf die Bewahrung, Erforschung und Weitergabe des Kulturerbes zuständig ist.
 
-c)
+<sup>2</sup> Sie ist aus Vertretern des Staates und Fachleuten zusammengesetzt. Die kulturellen Institutionen des Staates und die in Artikel 20c Absatz 3 genannten Dienststellen sind in dieser Kommission vertreten.
 
-8
+<sup>3</sup> Das Ernennungsverfahren der Kommissionsmitglieder und die Arbeitsweise der Kommission sind in einem Reglement festgelegt.
 
-den Betrieb und die Zusammenarbeit der kulturellen Institutionen des
-Staates sicherstellen;
-die Erfassung und Dokumentierung der Bestandteile des Kulturerbes
-von kantonalem Interesse sicherstellen und für deren Bewahrung sorgen;
-die Besitzer von Bestandteilen des Kulturerbes hinsichtlich deren Bewahrung beraten und unterstützen;
+###### Art. 20e \* Informationssystem zum Kulturerbe
 
-440.1
-d)
-e)
+<sup>1</sup> Die für die Kultur zuständige Dienststelle macht eine Bestandsaufnahme des Kulturerbes von kantonalem Interesse.
 
-durch Forschungsarbeiten und Verbreitung der Forschungsergebnisse
-zur Erweiterung des Wissens über das Kulturerbe beitragen;
-zur Sensibilisierung, Information und Bildung der Öffentlichkeit beitragen.
+<sup>2</sup> Die Ergebnisse der Bestandsaufnahme werden im Informationssystem zum Kulturerbe (nachstehend: Informationssystem) erfasst. Sie sind regelmässig Gegenstand wissenschaftlicher Arbeiten und von Mitteilungen an die Öffentlichkeit. Die Bedingungen für die Benutzung des Informationssystems durch die Öffentlichkeit sind im Reglement festgelegt.
 
-Sie arbeitet mit den Dienststellen zusammen, die für die Gesetzgebung in
-den Bereichen Natur- und Heimatschutz sowie Kulturgüterschutz bei bewaffneten Konflikten, bei Katastrophen und in Notlagen zuständig sind.
-3
+<sup>3</sup> Das Departement kann diese Arbeiten selbst durchführen oder die Arbeiten Dritter unterstützen, sofern diese die erforderliche wissenschaftliche Exaktheit sowie die Einfügung ihrer Ergebnisse in das Informationssystem gewährleisten.
 
-Sie trägt dazu bei und sorgt für die Zusammenarbeit und Vernetzung der
-von beweglichem, dokumentarischem, immateriellem und sprachlichem Kulturerbe betroffenen Institutionen sowie für deren Zusammenarbeit und Vernetzung mit den für das bauliche und archäologische Kulturgut zuständigen
-Institutionen.
-4
+<sup>4</sup> Die Aufnahme eines Bestandteils des Kulturerbes in das Informationssystem bedeutet für den Besitzer keinerlei Verpflichtung gegenüber dem Staat und umgekehrt.
 
-Art. 20d * Kantonale Kommission für Kulturerbe
-Die Kantonale Kommission für Kulturerbe ist ein beratendes Organ, das
-administrativ dem Departement angegliedert ist und das für die Beratung
-des Staatsrates und des Departements in Bezug auf die Bewahrung, Erforschung und Weitergabe des Kulturerbes zuständig ist.
-1
+<sup>5</sup> Die für die Kultur zuständige Dienststelle und die in Artikel 20c Absatz 3 genannten Dienststellen arbeiten bei der Erstellung, Verwaltung und beim Betrieb des Informationssystems zusammen, namentlich um sämtliche Bestandteile des Kulturerbes darin aufzunehmen.
 
-Sie ist aus Vertretern des Staates und Fachleuten zusammengesetzt. Die
-kulturellen Institutionen des Staates und die in Artikel 20c Absatz 3 genannten Dienststellen sind in dieser Kommission vertreten.
-2
+# 4 Kulturelle Institutionen des Staates
 
-Das Ernennungsverfahren der Kommissionsmitglieder und die Arbeitsweise der Kommission sind in einem Reglement festgelegt.
-3
+## 4.1 Allgemeine Bestimmungen
 
-Art. 20e * Informationssystem zum Kulturerbe
-Die für die Kultur zuständige Dienststelle macht eine Bestandsaufnahme
-des Kulturerbes von kantonalem Interesse.
-1
+###### Art. 21 Bezeichnung
 
-Die Ergebnisse der Bestandsaufnahme werden im Informationssystem
-zum Kulturerbe (nachstehend: Informationssystem) erfasst. Sie sind regelmässig Gegenstand wissenschaftlicher Arbeiten und von Mitteilungen an die
-Öffentlichkeit. Die Bedingungen für die Benutzung des Informationssystems
-durch die Öffentlichkeit sind im Reglement festgelegt.
-2
+<sup>1</sup> Die kulturellen Institutionen des Staates im Sinne dieses Gesetzes sind:
 
-Das Departement kann diese Arbeiten selbst durchführen oder die Arbeiten
-Dritter unterstützen, sofern diese die erforderliche wissenschaftliche Exaktheit sowie die Einfügung ihrer Ergebnisse in das Informationssystem
-gewährleisten.
-3
+- a) das Staatsarchiv;
+- b) die Kantonsbibliothek;
+- c) die kantonalen Museen;
+- c<sup>bis</sup>) \* die Kantonsarchäologie;
+- d) jede andere Institution, welcher der Staatsrat den Status einer kantonalen Institution gewährt.
 
-9
+###### Art. 22 Kulturelle Bildungsstätten
 
-440.1
-Die Aufnahme eines Bestandteils des Kulturerbes in das Informationssystem bedeutet für den Besitzer keinerlei Verpflichtung gegenüber dem Staat
-und umgekehrt.
-4
+<sup>1</sup> Der Staat beteiligt sich an der Finanzierung und Führung der durch den Staatsrat anerkannten kulturellen Bildungsstätten. Diese Beteiligung wird durch eine Vereinbarung geregelt.
 
-Die für die Kultur zuständige Dienststelle und die in Artikel 20c Absatz 3
-genannten Dienststellen arbeiten bei der Erstellung, Verwaltung und beim
-Betrieb des Informationssystems zusammen, namentlich um sämtliche Bestandteile des Kulturerbes darin aufzunehmen.
-5
+###### Art. 23 Andere kulturelle Institutionen
 
-4 Kulturelle Institutionen des Staates
-4.1 Allgemeine Bestimmungen
-Art. 21
-1
+<sup>1</sup> Der Staatsrat kann beschliessen, dass sich der Staat an der Errichtung, Finanzierung oder Führung kultureller Institutionen beteiligt, die durch Dritte gegründet werden.
 
-Bezeichnung
+###### Art. 24 Öffentliche Dienstleistungen, kulturelle Animation und Forschung
 
-Die kulturellen Institutionen des Staates im Sinne dieses Gesetzes sind:
+<sup>1</sup> Zusätzlich zu ihren besonderen Aufgaben stellen die kulturellen Institutionen des Staates der Öffentlichkeit ihre Dienste zur Verfügung.
 
-a)
-b)
-c)
-d)
+<sup>2</sup> Jede Institution trägt je nach ihrer Besonderheit und Zielsetzung durch Ausstellungen, Publikationen, Vorträge, Führungen, Ausbildungskurse, Konzerte, Veranstaltungen oder durch alle anderen geeigneten Mittel ebenfalls zum kulturellen Leben bei.
 
-das Staatsarchiv;
-die Kantonsbibliothek;
-die kantonalen Museen;
-jede andere Institution, welcher der Staatsrat den Status einer kantonalen Institution gewährt.
+<sup>3</sup> Die Institutionen beteiligen sich an der Erforschung des kulturellen und wissenschaftlichen Erbes des Wallis. In diesem Sinne arbeiten sie mit Institutionen und Personen zusammen, die ähnliche Ziele verfolgen.
 
-Art. 22
+<sup>4</sup> Sie bieten Personen in Ausbildung, Lehrpersonen aller Stufen und Forschenden günstige Zugangsmöglichkeiten zu Information und Forschung. \*
 
-Kulturelle Bildungsstätten
+<sup>5</sup> Sie bieten der Öffentlichkeit alle ihr zur Verfügung stehenden Informationen an und benützen hierfür die geeignetsten und modernsten, ihnen zur Verfügung stehenden Kommunikationsmittel.
 
-Der Staat beteiligt sich an der Finanzierung und Führung der durch den
-Staatsrat anerkannten kulturellen Bildungsstätten. Diese Beteiligung wird
-durch eine Vereinbarung geregelt.
-1
+###### Art. 24a \* Bearbeitung von Personendaten
 
-Art. 23
+<sup>1</sup> Die für staatliche Kulturinstitutionen im Sinne von Artikel 21 dieses Gesetzes tätigen Mitarbeitenden des Staates und externe Partner, die von diesen mit der Verwaltung der für die Erfüllung ihrer Aufgaben erforderlichen Fachdatenbanken beauftragt sind, sind berechtigt, folgende Personendaten und besonders schützenswerte Personendaten zu erheben und zu bearbeiten:
 
-Andere kulturelle Institutionen
+- a) Kontaktdaten von natürlichen oder juristischen Personen;
+- b) Daten über die finanzielle Situation einer natürlichen oder juristischen Person, und
+- c) alle weiteren Daten, die zur Erfüllung der Aufgaben im Sinne von Absatz 2 dieses Artikels erforderlich sind.
 
-Der Staatsrat kann beschliessen, dass sich der Staat an der Errichtung, Finanzierung oder Führung kultureller Institutionen beteiligt, die durch Dritte
-gegründet werden.
-1
+<sup>2</sup> Die für staatliche Kulturinstitutionen im Sinne von Artikel 21 dieses Gesetzes tätigen Mitarbeitenden des Staates und externer Partner, die von diesen mit der Verwaltung der für die Erfüllung ihrer Aufgaben erforderlichen Fachdatenbanken beauftragt sind, können ebenfalls Informationen, einschliesslich Personendaten und besonders schützenswerter Personendaten, austauschen.
 
-Art. 24
+## 4.2 Organisation
 
-Öffentliche Dienstleistungen, kulturelle Animation und Forschung
+###### Art. 25 Staatsrat
 
-Zusätzlich zu ihren besonderen Aufgaben stellen die kulturellen Institutionen des Staates der Öffentlichkeit ihre Dienste zur Verfügung.
-1
+<sup>1</sup> Der Staatsrat:
 
-10
+- a) erlässt die entsprechenden Ausführungsreglemente; im besonderen legt er die Organisation der Institutionen fest;
+- b) übt die Aufsicht über die Institutionen aus;
+- c) nimmt die anderen Aufgaben wahr, die ihm die Gesetze und Reglemente übertragen.
 
-440.1
-Jede Institution trägt je nach ihrer Besonderheit und Zielsetzung durch
-Ausstellungen, Publikationen, Vorträge, Führungen, Ausbildungskurse, Konzerte, Veranstaltungen oder durch alle anderen geeigneten Mittel ebenfalls
-zum kulturellen Leben bei.
-2
+###### Art. 26 Das mit den kulturellen Aufgaben beauftragte Departement
 
-Die Institutionen beteiligen sich an der Erforschung des kulturellen und wissenschaftlichen Erbes des Wallis. In diesem Sinne arbeiten sie mit Institutionen und Personen zusammen, die ähnliche Ziele verfolgen.
-3
+<sup>1</sup> Das Departement: \*
 
-Sie bieten Schülern, Lehrlingen und Studenten, Lehrpersonen aller Stufen
-und Forschern besondere Informations- und Forschungsmöglichkeiten.
-4
+- a) \* achtet darauf, dass die Aktivitäten der Institutionen mit den Zielen und Grundsätzen dieses Gesetzes übereinstimmen;
+- b) gewährleistet die Koordination unter den Institutionen und fördert deren Zusammenarbeit;
+- c) kann den Institutionen besondere Aufgaben übertragen, die mit ihren eigenen Obliegenheiten in Verbindung stehen;
+- d) kann die Benutzung von Räumlichkeiten und Grundstücken durch Dritte bewilligen, sofern dies der Institution nicht nachteilig ist;
+- e) erfüllt die anderen, ihm durch Gesetze und Reglemente zugewiesenen Aufgaben.
 
-Sie bieten der Öffentlichkeit alle ihr zur Verfügung stehenden Informationen
-an und benützen hierfür die geeignetsten und modernsten, ihnen zur Verfügung stehenden Kommunikationsmittel.
-5
+###### Art. 27 Einsichtnahme, Ausleihe, Aufbewahrung, Austausch und Veräusserung
 
-4.2 Organisation
-Art. 25
-1
+<sup>1</sup> Der Staatsrat erlässt die Bestimmungen betreffend Einsichtnahme, Ausleihe, Aufbewahrung, Austausch und Veräusserung von Gegenständen, Dokumenten und Sammlungen der Institutionen.
 
-Der Staatsrat:
+<sup>2</sup> Er kann diese Geschäfte einschränken oder verbieten, wenn dies der Erhaltung des Kulturerbes und dem Persönlichkeitsschutz förderlich ist, dem Willen des Hinterlegers entspricht oder wenn die Verwaltung der Institution dies erfordert.
 
-a)
-b)
-c)
+###### Art. 28 Fonds
 
-erlässt die entsprechenden Ausführungsreglemente; im besonderen
-legt er die Organisation der Institutionen fest;
-übt die Aufsicht über die Institutionen aus;
-nimmt die anderen Aufgaben wahr, die ihm die Gesetze und Reglemente übertragen.
+<sup>1</sup> Die Institutionen können durch Staatsratsentscheid ermächtigt werden, Fonds für Gaben, Legate und andere Zuwendungen einzurichten.
 
-Art. 26
-1
+<sup>2</sup> Diese Spezialfonds sind für ausserordentliche Aktionen und Aktivitäten bestimmt.
 
-Staatsrat
+<sup>3</sup> Der Staatsrat regelt die Verwendung dieses Fonds.
 
-Das mit den kulturellen Aufgaben beauftragte Departement
+## 4.3 Aufgaben und Zweck der Institutionen
 
-Das Departement:
+###### Art. 29 Staatsarchiv a) Aufgabe
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Das Staatsarchiv trifft die notwendigen Massnahmen, damit alle rechtlich, politisch, wirtschaftlich, historisch, sozial und kulturell wertvollen Unterlagen des Staates archiviert werden.
 
-achtet darauf, dass die Tätigkeit der Institutionen mit den Zielen des
-Gesetzes übereinstimmt;
-gewährleistet die Koordination unter den Institutionen und fördert deren Zusammenarbeit;
-kann den Institutionen besondere Aufgaben übertragen, die mit ihren
-eigenen Obliegenheiten in Verbindung stehen;
-kann die Benutzung von Räumlichkeiten und Grundstücken durch Dritte bewilligen, sofern dies der Institution nicht nachteilig ist;
-erfüllt die anderen, ihm durch Gesetze und Reglemente zugewiesenen
-Aufgaben.
+<sup>2</sup> Die Archivierung dient der Rechtssicherung sowie der kontinuierlichen und rationellen Verwaltungsführung. Sie soll eine umfassende historische und sozialwissenschaftliche Forschung ermöglichen.
 
-11
+###### Art. 30 b) Zweck
 
-440.1
-Art. 27
+<sup>1</sup> Zweck des Archivs ist:
 
-Einsichtnahme, Ausleihe, Aufbewahrung, Austausch und Veräusserung
+- a) die Archivbestände des Staates, seiner Institutionen, der Zentralverwaltung und ihrer dezentralisierten Dienststellen zu sammeln, aufzubewahren, zu erschliessen und öffentlich zugänglich zu machen;
+- b) \* die Verfahren und Instrumente zur Verwaltung von Dokumenten und Archiven in den kantonalen Institutionen und Dienststellen der Verwaltung zu überwachen;
+- c) die Gemeinden, Burgerschaften, Pfarreien und andere juristische Personen des öffentlichen Rechts sowie die Institutionen von öffentlichem Nutzen in Archivierungsfragen zu beraten;
+- d) Gemeinde- und Burgerarchive zu beaufsichtigen;
+- e) Archivgut und Nachlässe von Personen des privaten oder öffentlichen Rechts von regionaler oder kantonaler Bedeutung zu übernehmen und dies vertraglich zu regeln;
+- f) Dokumente zu erwerben, die sich im Besitz Dritter befinden und für die Walliser Geschichte von Bedeutung sind;
+- g) seine Bestände durch Veröffentlichungen oder auf anderem Weg zur Geltung zu bringen.
 
-Der Staatsrat erlässt die Bestimmungen betreffend Einsichtnahme, Ausleihe, Aufbewahrung, Austausch und Veräusserung von Gegenständen, Dokumenten und Sammlungen der Institutionen.
-1
+###### Art. 31 \* …
 
-Er kann diese Geschäfte einschränken oder verbieten, wenn dies der Erhaltung des Kulturerbes und dem Persönlichkeitsschutz förderlich ist, dem
-Willen des Hinterlegers entspricht oder wenn die Verwaltung der Institution
-dies erfordert.
-2
+###### Art. 32 Kantonsbibliothek a) Auftrag
 
-Art. 28
+<sup>1</sup> Die Kantonsbibliothek, auch Mediathek Wallis genannt (nachstehend: Bibliothek): \*
 
-Fonds
+- a) bewahrt und erschliesst die ihr anvertraute Dokumentensammlung und macht sie der Öffentlichkeit zugänglich;
+- b) \* macht die für die Öffentlichkeit nützlichen Informationsquellen zugänglich und erleichtert deren Verwendung;
+- c) \* stellt die Koordination des Netzwerks der wissenschaftlichen Bibliotheken des Wallis sicher.
 
-Die Institutionen können durch Staatsratsentscheid ermächtigt werden,
-Fonds für Gaben, Legate und andere Zuwendungen einzurichten.
-1
+###### Art. 33 b) Zweck
 
-Diese Spezialfonds sind für ausserordentliche Aktionen und Aktivitäten bestimmt.
-2
+<sup>1</sup> Zweck der Bibliothek ist:
 
-3
+- a) Bücher und Drucksachen, Bild- und Tondokumente, insbesondere Foto-, Filmmaterial und Tonaufnahmen sowie andere das Wallis betreffende Informationsträger zu sammeln, zu erwerben, zu verzeichnen, aufzubewahren, zu erschliessen und zugänglich zu machen;
+- b) \* Dokumentensammlungen, andere Informationsquellen, Arbeitsbereiche und einen für die Aus- und Allgemeinbildung notwendigen Informationsdienst öffentlich zugänglich zu machen;
+- c) ihre Sammlungen durch Veröffentlichungen, Ausstellungen oder andere Mittel zur Geltung zu bringen;
+- d) die Verbreitung literarischer und audiovisueller Walliser Werke zu fördern;
+- e) sich durch Anschluss an Datennetze am Austausch von Informationen und der Zusammenarbeit mit anderen Bibliotheken auf nationaler und internationaler Ebene zu beteiligen und der Öffentlichkeit den Zugriff zu den Datennetzen zu ermöglichen;
+- f) die Entwicklung und Koordination der öffentlichen Bibliotheken im Kanton zu fördern;
+- g) \* die Zusammenarbeit zwischen den Bibliotheken, den Dokumentationsstellen und den ikonographischen Zentren des Staates zu gewährleisten;
+- h) \* die Koordination und Animation eines Netzwerks von wissenschaftlichen Bibliotheken im Zusammenhang mit der tertiären Bildung sicherzustellen.
 
-Der Staatsrat regelt die Verwendung dieses Fonds.
+###### Art. 34 c) Dezentralisation
 
-4.3 Aufgaben und Zweck der Institutionen
-Art. 29
+<sup>1</sup> Die Bibliothek bietet dezentralisierte Dienste in beiden Sprachregionen an.
 
-Staatsarchiv
-a) Aufgabe
+<sup>2</sup> Die Dezentralisierung darf die Einheit der Sammlungen und Dienste nicht in Frage stellen.
 
-Das Staatsarchiv trifft die notwendigen Massnahmen, damit alle rechtlich,
-politisch, wirtschaftlich, historisch, sozial und kulturell wertvollen Unterlagen
-des Staates archiviert werden.
-1
+###### Art. 35 Museen a) Aufgabe und Organisation
 
-Die Archivierung dient der Rechtssicherung sowie der kontinuierlichen und
-rationellen Verwaltungsführung. Sie soll eine umfassende historische und
-sozialwissenschaftliche Forschung ermöglichen.
-2
+<sup>1</sup> Die kantonalen Museen haben die staatseigenen und die ihnen anvertrauten beweglichen Kulturgütersammlungen zu verwalten und wirkungsvoll zur Geltung zu bringen, namentlich in den Bereichen Archäologie, Kunst, Ethnographie, Geschichte, Numismatik und Naturwissenschaft.
 
-Art. 30
-1
+<sup>2</sup> Der Staatsrat erlässt Bestimmungen über die Organisation und den Betrieb jedes einzelnen kantonalen Museums.
 
-Zweck des Archivs ist:
+###### Art. 36 b) Zweck
 
-a)
+<sup>1</sup> Zweck der kantonalen Museen ist:
 
-b)
+- a) Kulturgüter, namentlich solche, die zum Walliser Kulturerbe gehören, zusammenzutragen, zu erwerben und zu inventarisieren, die Sammlungen zu erhalten und der Öffentlichkeit zugänglich zu machen;
+- b) ihre Sammlungen durch Konservierungs- und Restaurierungsmassnahmen, durch Forschung und Veröffentlichung, durch Ausstellungen oder andere geeignete Mittel zur Geltung zu bringen;
+- c) die dem Staat gehörenden oder unter seiner Verantwortung stehenden und keiner anderen Institution anvertrauten beweglichen Kulturgüter zu inventarisieren, für deren Sicherheit, deren Wartung und gegebenenfalls für deren Restaurierung zu sorgen;
+- d) die Zusammenarbeit zwischen den kantonalen Museen und Institutionen mit ähnlicher Zielsetzung zu fördern, insbesondere um die ihnen anvertrauten Kulturgüter zu erhalten und sie geeignet zur Geltung zu bringen.
 
-12
+###### Art. 36.1 \* Kantonsarchäologie a) Aufgabe
 
-b) Zweck
+<sup>1</sup> Die Kantonsarchäologie ist für die administrative und rechtliche Betreuung von Bauten in archäologischen Schutzbereichen zuständig. Sie sammelt, untersucht, bewahrt und verwertet das Material und die Dokumentation aus den Ausgrabungen bis zu ihrer Überführung, grundsätzlich nach ihrer Erforschung, in die öffentlichen Sammlungen der kantonalen Museen. Diese Aufgaben können an Dritte vergeben werden.
 
-die Archivbestände des Staates, seiner Institutionen, der Zentralverwaltung und ihrer dezentralisierten Dienststellen zu sammeln, aufzubewahren, zu erschliessen und öffentlich zugänglich zu machen;
-die Vorarchivierung der Unterlagen in den kantonalen Institutionen und
-Dienststellen der Verwaltung zu überwachen;
+###### Art. 36.2 \* b) Ziele
 
-440.1
-c)
+<sup>1</sup> Die Kantonsarchäologie verfolgt folgende Ziele:
 
-d)
-e)
+- a) das Material und die Dokumente aus archäologischen Ausgrabungen auf dem Kantonsgebiet bis zu deren Überführung, grundsätzlich nach ihrer Erforschung, in die öffentlichen Sammlungen der Kantonsmuseen für Gegenstände und in das Kantonsarchiv für Dokumente, zu sammeln, zu untersuchen, aufzubewahren und aufzuwerten;
+- b) die wissenschaftlichen Forschungsarbeiten aufzuwerten, namentlich durch Veröffentlichungen oder jedes andere Mittel;
+- c) die in der kantonalen Gesetzgebung über das Bauwesen sowie den Natur- und Heimatschutz festgelegten Ziele einzuhalten.
 
-f)
-g)
+## 4.4 Musikschulen und Ausbildungsstätten im Bereich der darstellenden Künste – Theater, Tanz und Zirkus (im Folgenden zusammengefasst als «darstellende Künste») \*
 
-die Gemeinden, Burgerschaften, Pfarreien und andere juristische Personen des öffentlichen Rechts sowie die Institutionen von öffentlichem
-Nutzen in Archivierungsfragen zu beraten;
-Gemeinde- und Burgerarchive zu beaufsichtigen;
-Archivgut und Nachlässe von Personen des privaten oder öffentlichen
-Rechts von regionaler oder kantonaler Bedeutung zu übernehmen und
-dies vertraglich zu regeln;
-Dokumente zu erwerben, die sich im Besitz Dritter befinden und für die
-Walliser Geschichte von Bedeutung sind;
-seine Bestände durch Veröffentlichungen oder auf anderem Weg zur
-Geltung zu bringen.
+###### Art. 36a \* Anerkennung
 
-Art. 31 *
+<sup>1</sup> Der Staat anerkennt, im Sinne des vorliegenden Gesetzes, gemeinnützige Musikschulen, die keine Berufsabschlüsse verleihen (nachstehend: Musikschulen), welche die Voraussetzungen und Kriterien für die Anerkennung erfüllen, die auf dem Vereinbarungsweg zwischen dem Staat und dem Verband der Walliser Musikschulen festgelegt wurden. \*
 
-…
+<sup>1<sup>bis</sup></sup> Der Staat anerkennt, im Sinne des vorliegenden Gesetzes, gemeinnützige Schulen für kulturelle Ausbildung im Bereich der darstellenden Künste, die keine Berufsabschlüsse verleihen (nachstehend: Schulen für kulturelle Ausbildung), welche die Voraussetzungen und Kriterien für die Anerkennung erfüllen, die auf dem Vereinbarungsweg zwischen dem Staat und dem Verband der Schule für kulturelle Ausbildung im Bereich der darstellenden Künste festgelegt wurden. \*
 
-Art. 32
+<sup>2</sup> Um anerkannt zu werden, müssen die Musikschulen oder die Schulen für kulturelle Ausbildung in der Lage sein, ein breites und vielfältiges Bildungsangebot mindestens auf regionaler Ebene mit dezentralen Unterrichtsorten anzubieten. Ab dem Zeitpunkt ihrer Anerkennung durch den Staatsrat werden die Schulen von Amtes wegen Mitglied des Verbands der Walliser Musikschulen und des Verbands der Schulen für kulturelle Ausbildung der betreffenden Bereiche. \*
 
-Kantonsbibliothek
-a) Auftrag
+<sup>3</sup> Diese Anerkennung bildet Gegenstand einer Vereinbarung zwischen dem Staat und den betreffenden Schulen. \*
 
-1
+###### Art. 36b \* Konsultativkommission
 
-Die Kantonsbibliothek (nachstehend: Bibliothek):
+<sup>1</sup> Es wird eine Konsultativkommission eingesetzt, in welcher der Staat, die Gemeinden, der Verband der kantonalen Musikschulen, der Verband der Schulen für kulturelle Ausbildung der betreffenden Bereiche und die auf kantonaler oder regionaler Ebene im Bereich der Musik und der darstellenden Künste aktiven Verbände vertreten sind. Diese wird vor jedem Anerkennungsentscheid durch den Staatsrat konsultiert und nimmt Stellung zu den Vereinbarungsentwürfen zwischen dem Staat und einem Verband sowie zwischen dem Staat und einer Musikschule oder einer Schule für kulturelle Ausbildung. Überdies wird sie zum Modus der Berechnung der durch den Kanton und die Gemeinden subventionierbaren Kosten angehört. Der Staat kann die Kommission ausserdem zu allen Fragen im Zusammenhang mit der Ausbildung in Musik oder in den darstellenden Künsten konsultieren. \*
 
-a)
-b)
+<sup>2</sup> Die Arbeitsweise der Kommission wird in Ausführungsbestimmungen festgelegt.
 
-bewahrt und erschliesst die ihr anvertraute Dokumentensammlung und
-macht sie der Öffentlichkeit zugänglich;
-macht die für die Öffentlichkeit notwendigen Informationsquellen zugänglich und erleichtert deren Gebrauch.
+###### Art. 36c \* Finanzierung
 
-Art. 33
-1
+<sup>1</sup> Der Staat und die Gemeinden beteiligen sich an der Finanzierung der anerkannten Musikschulen und der Schulen für kulturelle Ausbildung im Bereich der darstellenden Künste. \*
 
-b) Zweck
+<sup>2</sup> Die finanzielle Beteiligung des Staates beträgt 50 Prozent der gemäss Absatz 4 berücksichtigten Kosten. \*
 
-Zweck der Bibliothek ist:
+<sup>3</sup> Der finanzielle Beitrag der Gemeinden für Schüler mit Wohnsitz auf ihrem Gebiet beträgt mindestens 10 Prozent der gemäss Absatz 4 berücksichtigten Kosten. Ihr Beitrag wird von den Studiengebühren der auf ihrem Gebiet wohnhaften Schüler abgezogen. \*
 
-a)
+<sup>4</sup> Nach Stellungnahme der Konsultativkommission legt der Staatsrat die Berechnungsart der Kosten fest, die im Sinne des vorliegenden Gesetztes subventioniert werden können, nämlich die Personalkosten, die Weiterbildungskosten des Lehrpersonals, die Verwaltungskosten, die Anschaffungs- und Unterhaltskosten der für den Unterricht notwendigen Lehrmittel und Instrumente sowie die Unterhaltskosten der Räumlichkeiten, mit Ausnahme der Miet- und Bereitstellungskosten. Die Kategorien der berücksichtigten Kosten sind im Reglement aufgeführt.
 
-b)
+<sup>5</sup> Die Beteiligung des Staates und der Gemeinden wird anhand der Anzahl Lektionen pro jungen Schüler mit Wohnsitz auf dem entsprechenden Gemeindegebiet berechnet. Die Begriffe Lektion und junger Schüler sind im Reglement definiert. \*
 
-c)
-d)
+<sup>6</sup> Nach Anhörung des Verbands des entsprechenden Bereichs bestimmt der Staat vor Beginn jedes Schuljahres die Zahl der subventionierten Lektionen für sämtliche Musikschulen und Schulen für kulturelle Ausbildung. \*
 
-Bücher und Drucksachen, Bild- und Tondokumente, insbesondere
-Foto-, Filmmaterial und Tonaufnahmen sowie andere das Wallis
-betreffende Informationsträger zu sammeln, zu erwerben, zu verzeichnen, aufzubewahren, zu erschliessen und zugänglich zu machen;
-Dokumentensammlungen, andere Informationsquellen und einen für
-die Aus- und Allgemeinbildung notwendigen Informationsdienst öffentlich zugänglich zu machen;
-ihre Sammlungen durch Veröffentlichungen, Ausstellungen oder andere Mittel zur Geltung zu bringen;
-die Verbreitung literarischer und audiovisueller Walliser Werke zu fördern;
+###### Art. 36d \* Räumlichkeiten
 
-13
+<sup>1</sup> Die Gemeinden stellen die für den Unterricht notwendigen Räumlichkeiten zur Verfügung. Die Kosten können unter Berücksichtigung des Wohnortes der Schüler unter den Gemeinden aufgeteilt werden.
 
-440.1
-e)
+###### Art. 36e \* Dezentralisierung des Unterrichts
 
-f)
-g)
+<sup>1</sup> Der Staat animiert die Musikschulen und die Schulen für kulturelle Ausbildung im Bereich der darstellenden Künste nach Rücksprache mit den Gemeinden, dezentrale Unterrichtsorte zu schaffen. \*
 
-sich durch Anschluss an Datennetze am Austausch von Informationen
-und der Zusammenarbeit mit anderen Bibliotheken auf nationaler und
-internationaler Ebene zu beteiligen und der Öffentlichkeit den Zugriff
-zu den Datennetzen zu ermöglichen;
-die Entwicklung und Koordination der öffentlichen Bibliotheken im
-Kanton zu fördern;
-die Zusammenarbeit zwischen Bibliotheken und Dokumentationsstellen und ikonographischen Zentren des Staates zu gewährleisten.
+# 5 Schlussbestimmungen
 
-Art. 34
-1
+###### Art. 37 Aufhebung
 
-c) Dezentralisation
+<sup>1</sup> Dieses Gesetz hebt auf:
 
-Die Bibliothek bietet dezentralisierte Dienste in beiden Sprachregionen an.
+- a) die Artikel 29 und 121 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962;
+- b) alle anderen ihm widersprechenden Bestimmungen.
 
-Die Dezentralisierung darf die Einheit der Sammlungen und Dienste nicht
-in Frage stellen.
-2
+###### Art. 38 Vollzug und Inkrafttreten
 
-Art. 35
+<sup>1</sup> Der Staatsrat ist mit dem Vollzug des Gesetzes beauftragt und wird zu diesem Zweck die notwendigen Anordnungen erlassen; er bestimmt dessen Inkrafttreten.
 
-Museen
-a) Aufgabe und Organisation
+<sup>2</sup> Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 
-Die kantonalen Museen haben die staatseigenen und die ihnen anvertrauten beweglichen Kulturgütersammlungen zu verwalten und wirkungsvoll zur
-Geltung zu bringen, namentlich in den Bereichen Archäologie, Kunst, Ethnographie, Geschichte, Numismatik und Naturwissenschaft.
-1
+CSW RO/AGS 1997 f 43, 336 | d 46, 345
 
-Der Staatsrat erlässt Bestimmungen über die Organisation und den Betrieb
-jedes einzelnen kantonalen Museums.
-2
+# Änderungstabelle - Nach Beschluss
 
-Art. 36
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 15.11.1996 | 01.07.1997 | Erlass | Erstfassung | RO/AGS 1997 f 43, 336 \| d 46, 345 |
+| 09.10.2008 | 01.01.2011 | Art. 31 | aufgehoben | BO/Abl. 51/2010 |
+| 12.03.2014 | 01.01.2015 | Art. 14 Abs. 1, b) | aufgehoben | BO/Abl. 15/2014 |
+| 10.11.2016 | 01.01.2018 | Art. 14 Abs. 1, b) | wieder in Kraft | BO/Abl. 49/2016, 34/2017 |
+| 10.11.2016 | 01.01.2018 | Titel 4.4 | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| 10.11.2016 | 01.01.2018 | Art. 36a | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| 10.11.2016 | 01.01.2018 | Art. 36b | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| 10.11.2016 | 01.07.2018 | Art. 36c | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| 10.11.2016 | 01.01.2018 | Art. 36d | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| 10.11.2016 | 01.01.2018 | Art. 36e | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| 15.06.2018 | 01.01.2019 | Art. 1 Abs. 2 | geändert | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 1 Abs. 2, a) | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 1 Abs. 2, b) | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 3 Abs. 2 | geändert | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 6 Abs. 3 | geändert | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Titel 3 | geändert | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 19 | Titel geändert | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 19 Abs. 1 | geändert | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 19 Abs. 2 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 19 Abs. 3 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 19 Abs. 4 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 20 | Titel geändert | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 20 Abs. 1 | geändert | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 20 Abs. 2 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 20 Abs. 3 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 20 Abs. 4 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 20 Abs. 5 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 20a | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 20b | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 20c | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 20d | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.01.2019 | Art. 20e | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.04.2021 | Ingress | geändert | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 | Titel geändert | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 Abs. 1 | geändert | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 Abs. 2 | geändert | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 Abs. 3 | geändert | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 Abs. 4 | eingefügt | RO/AGS 2021-048, 2021-049 |
+| 14.11.2024 | 01.01.2025 | Art. 14 Abs. 1 | geändert | RO/AGS 2024-147 |
+| 14.11.2024 | 01.01.2025 | Art. 14 Abs. 1, b) | aufgehoben | RO/AGS 2024-147 |
+| 13.03.2026 | 01.09.2026 | Art. 1 Abs. 2 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 1 Abs. 2, a) | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 1a | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 2 | Titel geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 2 Abs. 1 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 2 Abs. 2 | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 2 Abs. 3 | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 3 Abs. 1 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 3 Abs. 4 | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 4 Abs. 1, a) | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 4 Abs. 1, a<sup>bis</sup>) | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 5 Abs. 1, c) | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 5 Abs. 1, e) | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 5 Abs. 1, f) | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 6 Abs. 1 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 6 Abs. 2 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 6 Abs. 3 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 6a | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 7a | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 8 | Titel geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 8 Abs. 1 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 9a | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 10 Abs. 1 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 11a | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 13 Abs. 1 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 15 Abs. 1 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 15 Abs. 2 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 15 Abs. 3 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 16 Abs. 1, a) | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 17 Abs. 1, c) | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 17 Abs. 1, d) | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 17 Abs. 2 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 18 Abs. 2 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 18 Abs. 3 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 18a | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 21 Abs. 1, c<sup>bis</sup>) | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 24 Abs. 4 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 24a | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 26 Abs. 1 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 26 Abs. 1, a) | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 30 Abs. 1, b) | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 32 Abs. 1 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 32 Abs. 1, b) | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 32 Abs. 1, c) | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 33 Abs. 1, b) | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 33 Abs. 1, g) | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 33 Abs. 1, h) | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 36.1 | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 36.2 | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Titel 4.4 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 36a Abs. 1 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 36a Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 36a Abs. 2 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 36a Abs. 3 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 36b Abs. 1 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 36c Abs. 1 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 36c Abs. 2 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 36c Abs. 3 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 36c Abs. 5 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 36c Abs. 6 | geändert | RO/AGS 2026-099 |
+| 13.03.2026 | 01.09.2026 | Art. 36e Abs. 1 | geändert | RO/AGS 2026-099 |
 
-Zweck der kantonalen Museen ist:
+# Änderungstabelle - Nach Artikel
 
-a)
-
-b)
-
-c)
-
-14
-
-b) Zweck
-
-Kulturgüter, namentlich solche, die zum Walliser Kulturerbe gehören,
-zusammenzutragen, zu erwerben und zu inventarisieren, die Sammlungen zu erhalten und der Öffentlichkeit zugänglich zu machen;
-ihre Sammlungen durch Konservierungs- und Restaurierungsmassnahmen, durch Forschung und Veröffentlichung, durch Ausstellungen
-oder andere geeignete Mittel zur Geltung zu bringen;
-die dem Staat gehörenden oder unter seiner Verantwortung stehenden
-und keiner anderen Institution anvertrauten beweglichen Kulturgüter zu
-inventarisieren, für deren Sicherheit, deren Wartung und gegebenenfalls für deren Restaurierung zu sorgen;
-
-440.1
-d)
-
-die Zusammenarbeit zwischen den kantonalen Museen und Institutionen mit ähnlicher Zielsetzung zu fördern, insbesondere um die ihnen
-anvertrauten Kulturgüter zu erhalten und sie geeignet zur Geltung zu
-bringen.
-
-4.4 Musikschulen *
-Art. 36a * Anerkennung
-Der Staat anerkennt, im Sinne des vorliegenden Gesetzes, die nicht professionell zertifizierenden Musikschulen (nachstehend: Musikschulen), welche die Voraussetzungen und Kriterien für die Anerkennung erfüllen, die auf
-dem Vereinbarungsweg zwischen dem Staat und dem Verband der Walliser
-Musikschulen (nachstehend: Verband) festgelegt wurden.
-1
-
-Um anerkannt zu werden, muss eine Musikschule mindestens auf Ebene
-einer Region im Sinne des Gesetzes über die Regionalpolitik mit dezentralen Unterrichtsorten breite und vielfältige Ausbildungsmöglichkeiten anbieten
-können. Vom Zeitpunkt ihrer Anerkennung durch den Staatsrat an wird die
-Schule von Amtes wegen Mitglied des Verbands.
-2
-
-Diese Anerkennung bildet Gegenstand einer Vereinbarung zwischen dem
-Staat und der Musikschule.
-3
-
-Art. 36b * Konsultativkommission
-Es wird eine Konsultativkommission eingesetzt, in welcher der Staat, die
-Gemeinden, der Verband und die kantonalen Musikverbände vertreten sind.
-Diese wird vor jedem Anerkennungsentscheid durch den Staatsrat zu Rate
-gezogen. Sie nimmt ebenfalls Stellung zu den Vereinbarungsprojekten zwischen dem Staat und dem Verband sowie zwischen dem Staat und einer
-Musikschule. Überdies wird sie zum Modus der Berechnung der Subventionen durch den Kanton und die Gemeinden angehört. Der Staat kann die
-Kommission ausserdem zu allen Fragen im Zusammenhang mit der nicht
-professionell orientierten Musikausbildung konsultieren.
-1
-
-Die Arbeitsweise der Kommission wird in Ausführungsbestimmungen festgelegt.
-2
-
-Art. 36c * Finanzierung
-Der Staat beteiligt sich an der Finanzierung der anerkannten Musikschulen.
-Die Gemeinden können sich für eine Beteiligung entscheiden.
-1
-
-15
-
-440.1
-Die finanzielle Beteiligung des Staates beläuft sich auf 40 Prozent der subventionsberechtigten Kosten im Sinne von Absatz 4.
-2
-
-Die Gemeinden entrichten auf freiwilliger Basis einen prozentualen Beitrag,
-den sie mit den Musikschulen vereinbaren und der auf der Grundlage der
-berücksichtigt Kosten gemäss Absatz 4 berechnet wird. Dieser Beitrag wird
-von den Kursgebühren der Schüler, die auf ihrem Gemeindegebiet wohnen,
-abgezogen.
-3
-
-Nach Stellungnahme der Konsultativkommission legt der Staatsrat die Berechnungsart der Kosten fest, die im Sinne des vorliegenden Gesetztes subventioniert werden können, nämlich die Personalkosten, die Weiterbildungskosten des Lehrpersonals, die Verwaltungskosten, die Anschaffungs- und
-Unterhaltskosten der für den Unterricht notwendigen Lehrmittel und Instrumente sowie die Unterhaltskosten der Räumlichkeiten, mit Ausnahme der
-Miet- und Bereitstellungskosten. Die Kategorien der berücksichtigten Kosten
-sind im Reglement aufgeführt.
-4
-
-Die Beteiligung des Staates und der freiwillige Beitrag der Gemeinden werden anhand der Anzahl Lektionen pro jungen Schüler mit Wohnsitz in der
-entsprechenden Gemeinde berechnet. Die Begriffe Lektion und junger Schüler sind im Reglement definiert.
-5
-
-Nach Anhörung des Verbands bestimmt der Staat vor Beginn jedes Schuljahres die Zahl der subventionierten Lektionen für sämtliche Musikschulen.
-6
-
-Art. 36d * Räumlichkeiten
-Die Gemeinden stellen die für den Unterricht notwendigen Räumlichkeiten
-zur Verfügung. Die Kosten können unter Berücksichtigung des Wohnortes
-der Schüler unter den Gemeinden aufgeteilt werden.
-1
-
-Art. 36e * Dezentralisierung des Unterrichts
-Der Staat animiert die Musikschulen nach Rücksprache mit den Gemeinden dezentrale Unterrichtsorte zu schaffen.
-1
-
-16
-
-440.1
-5 Schlussbestimmungen
-Art. 37
-1
-
-Aufhebung
-
-Dieses Gesetz hebt auf:
-
-a)
-b)
-
-die Artikel 29 und 121 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962;
-alle anderen ihm widersprechenden Bestimmungen.
-
-Art. 38
-
-Vollzug und Inkrafttreten
-
-Der Staatsrat ist mit dem Vollzug des Gesetzes beauftragt und wird zu diesem Zweck die notwendigen Anordnungen erlassen; er bestimmt dessen Inkrafttreten.
-1
-
-2
-
-Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
-
-17
-
-440.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss Inkrafttreten Element
-15.11.1996 01.07.1997
-Erlass
-09.10.2008
-12.03.2014
-10.11.2016
-10.11.2016
-10.11.2016
-10.11.2016
-10.11.2016
-10.11.2016
-10.11.2016
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-14.11.2024
-14.11.2024
-
-18
-
-01.01.2011
-01.01.2015
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.07.2018
-01.01.2018
-01.01.2018
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.01.2025
-01.01.2025
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 1997 f 43, 336 | d 46,
-345
-Art. 31
-aufgehoben
-BO/Abl. 51/2010
-Art. 14 Abs. 1, b) aufgehoben
-BO/Abl. 15/2014
-Art. 14 Abs. 1, b) wieder in Kraft BO/Abl. 49/2016, 34/2017
-Titel 4.4
-eingefügt
-BO/Abl. 49/2016, 34/2017
-Art. 36a
-eingefügt
-BO/Abl. 49/2016, 34/2017
-Art. 36b
-eingefügt
-BO/Abl. 49/2016, 34/2017
-Art. 36c
-eingefügt
-BO/Abl. 49/2016, 34/2017
-Art. 36d
-eingefügt
-BO/Abl. 49/2016, 34/2017
-Art. 36e
-eingefügt
-BO/Abl. 49/2016, 34/2017
-Art. 1 Abs. 2
-geändert
-RO/AGS 2019-006, 2019-007
-Art. 1 Abs. 2, a)
-eingefügt
-RO/AGS 2019-006, 2019-007
-Art. 1 Abs. 2, b)
-eingefügt
-RO/AGS 2019-006, 2019-007
-Art. 3 Abs. 2
-geändert
-RO/AGS 2019-006, 2019-007
-Art. 6 Abs. 3
-geändert
-RO/AGS 2019-006, 2019-007
-Titel 3
-geändert
-RO/AGS 2019-006, 2019-007
-Art. 19
-Titel geändert RO/AGS 2019-006, 2019-007
-Art. 19 Abs. 1
-geändert
-RO/AGS 2019-006, 2019-007
-Art. 19 Abs. 2
-eingefügt
-RO/AGS 2019-006, 2019-007
-Art. 19 Abs. 3
-eingefügt
-RO/AGS 2019-006, 2019-007
-Art. 19 Abs. 4
-eingefügt
-RO/AGS 2019-006, 2019-007
-Art. 20
-Titel geändert RO/AGS 2019-006, 2019-007
-Art. 20 Abs. 1
-geändert
-RO/AGS 2019-006, 2019-007
-Art. 20 Abs. 2
-eingefügt
-RO/AGS 2019-006, 2019-007
-Art. 20 Abs. 3
-eingefügt
-RO/AGS 2019-006, 2019-007
-Art. 20 Abs. 4
-eingefügt
-RO/AGS 2019-006, 2019-007
-Art. 20 Abs. 5
-eingefügt
-RO/AGS 2019-006, 2019-007
-Art. 20a
-eingefügt
-RO/AGS 2019-006, 2019-007
-Art. 20b
-eingefügt
-RO/AGS 2019-006, 2019-007
-Art. 20c
-eingefügt
-RO/AGS 2019-006, 2019-007
-Art. 20d
-eingefügt
-RO/AGS 2019-006, 2019-007
-Art. 20e
-eingefügt
-RO/AGS 2019-006, 2019-007
-Ingress
-geändert
-RO/AGS 2021-048, 2021-049
-Art. 15
-Titel geändert RO/AGS 2021-048, 2021-049
-Art. 15 Abs. 1
-geändert
-RO/AGS 2021-048, 2021-049
-Art. 15 Abs. 2
-geändert
-RO/AGS 2021-048, 2021-049
-Art. 15 Abs. 3
-geändert
-RO/AGS 2021-048, 2021-049
-Art. 15 Abs. 4
-eingefügt
-RO/AGS 2021-048, 2021-049
-Art. 14 Abs. 1
-geändert
-RO/AGS 2024-147
-Art. 14 Abs. 1, b) aufgehoben
-RO/AGS 2024-147
-
-440.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss Inkrafttreten Änderung
-15.11.1996 01.07.1997
-Erstfassung
-
-Ingress
-Art. 1 Abs. 2
-Art. 1 Abs. 2, a)
-Art. 1 Abs. 2, b)
-Art. 3 Abs. 2
-Art. 6 Abs. 3
-Art. 14 Abs. 1
-Art. 14 Abs. 1, b)
-Art. 14 Abs. 1, b)
-Art. 14 Abs. 1, b)
-Art. 15
-Art. 15 Abs. 1
-Art. 15 Abs. 2
-Art. 15 Abs. 3
-Art. 15 Abs. 4
-Titel 3
-Art. 19
-Art. 19 Abs. 1
-Art. 19 Abs. 2
-Art. 19 Abs. 3
-Art. 19 Abs. 4
-Art. 20
-Art. 20 Abs. 1
-Art. 20 Abs. 2
-Art. 20 Abs. 3
-Art. 20 Abs. 4
-Art. 20 Abs. 5
-Art. 20a
-Art. 20b
-Art. 20c
-Art. 20d
-Art. 20e
-Art. 31
-Titel 4.4
-Art. 36a
-Art. 36b
-Art. 36c
-Art. 36d
-Art. 36e
-
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-14.11.2024
-12.03.2014
-10.11.2016
-14.11.2024
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-15.06.2018
-09.10.2008
-10.11.2016
-10.11.2016
-10.11.2016
-10.11.2016
-10.11.2016
-10.11.2016
-
-01.04.2021
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2025
-01.01.2015
-01.01.2018
-01.01.2025
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2011
-01.01.2018
-01.01.2018
-01.01.2018
-01.07.2018
-01.01.2018
-01.01.2018
-
-Quelle Publikation
-RO/AGS 1997 f 43, 336 | d 46,
-345
-geändert
-RO/AGS 2021-048, 2021-049
-geändert
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-geändert
-RO/AGS 2019-006, 2019-007
-geändert
-RO/AGS 2019-006, 2019-007
-geändert
-RO/AGS 2024-147
-aufgehoben
-BO/Abl. 15/2014
-wieder in Kraft BO/Abl. 49/2016, 34/2017
-aufgehoben
-RO/AGS 2024-147
-Titel geändert RO/AGS 2021-048, 2021-049
-geändert
-RO/AGS 2021-048, 2021-049
-geändert
-RO/AGS 2021-048, 2021-049
-geändert
-RO/AGS 2021-048, 2021-049
-eingefügt
-RO/AGS 2021-048, 2021-049
-geändert
-RO/AGS 2019-006, 2019-007
-Titel geändert RO/AGS 2019-006, 2019-007
-geändert
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-Titel geändert RO/AGS 2019-006, 2019-007
-geändert
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-eingefügt
-RO/AGS 2019-006, 2019-007
-aufgehoben
-BO/Abl. 51/2010
-eingefügt
-BO/Abl. 49/2016, 34/2017
-eingefügt
-BO/Abl. 49/2016, 34/2017
-eingefügt
-BO/Abl. 49/2016, 34/2017
-eingefügt
-BO/Abl. 49/2016, 34/2017
-eingefügt
-BO/Abl. 49/2016, 34/2017
-eingefügt
-BO/Abl. 49/2016, 34/2017
-
-19
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 15.11.1996 | 01.07.1997 | Erstfassung | RO/AGS 1997 f 43, 336 \| d 46, 345 |
+| Ingress | 15.06.2018 | 01.04.2021 | geändert | RO/AGS 2021-048, 2021-049 |
+| Art. 1 Abs. 2 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2019-006, 2019-007 |
+| Art. 1 Abs. 2 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 1 Abs. 2, a) | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 1 Abs. 2, a) | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 1 Abs. 2, b) | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 1a | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 2 | 13.03.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-099 |
+| Art. 2 Abs. 1 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 2 Abs. 2 | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 2 Abs. 3 | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 3 Abs. 1 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 3 Abs. 2 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2019-006, 2019-007 |
+| Art. 3 Abs. 4 | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 4 Abs. 1, a) | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 4 Abs. 1, a<sup>bis</sup>) | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 5 Abs. 1, c) | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 5 Abs. 1, e) | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 5 Abs. 1, f) | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 6 Abs. 1 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 6 Abs. 2 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 6 Abs. 3 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2019-006, 2019-007 |
+| Art. 6 Abs. 3 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 6a | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 7a | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 8 | 13.03.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-099 |
+| Art. 8 Abs. 1 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 9a | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 10 Abs. 1 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 11a | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 13 Abs. 1 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 14 Abs. 1 | 14.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-147 |
+| Art. 14 Abs. 1, b) | 12.03.2014 | 01.01.2015 | aufgehoben | BO/Abl. 15/2014 |
+| Art. 14 Abs. 1, b) | 10.11.2016 | 01.01.2018 | wieder in Kraft | BO/Abl. 49/2016, 34/2017 |
+| Art. 14 Abs. 1, b) | 14.11.2024 | 01.01.2025 | aufgehoben | RO/AGS 2024-147 |
+| Art. 15 | 15.06.2018 | 01.04.2021 | Titel geändert | RO/AGS 2021-048, 2021-049 |
+| Art. 15 Abs. 1 | 15.06.2018 | 01.04.2021 | geändert | RO/AGS 2021-048, 2021-049 |
+| Art. 15 Abs. 1 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 15 Abs. 2 | 15.06.2018 | 01.04.2021 | geändert | RO/AGS 2021-048, 2021-049 |
+| Art. 15 Abs. 2 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 15 Abs. 3 | 15.06.2018 | 01.04.2021 | geändert | RO/AGS 2021-048, 2021-049 |
+| Art. 15 Abs. 3 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 15 Abs. 4 | 15.06.2018 | 01.04.2021 | eingefügt | RO/AGS 2021-048, 2021-049 |
+| Art. 16 Abs. 1, a) | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 17 Abs. 1, c) | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 17 Abs. 1, d) | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 17 Abs. 2 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 18 Abs. 2 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 18 Abs. 3 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 18a | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Titel 3 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2019-006, 2019-007 |
+| Art. 19 | 15.06.2018 | 01.01.2019 | Titel geändert | RO/AGS 2019-006, 2019-007 |
+| Art. 19 Abs. 1 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2019-006, 2019-007 |
+| Art. 19 Abs. 2 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 19 Abs. 3 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 19 Abs. 4 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 20 | 15.06.2018 | 01.01.2019 | Titel geändert | RO/AGS 2019-006, 2019-007 |
+| Art. 20 Abs. 1 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2019-006, 2019-007 |
+| Art. 20 Abs. 2 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 20 Abs. 3 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 20 Abs. 4 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 20 Abs. 5 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 20a | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 20b | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 20c | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 20d | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 20e | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
+| Art. 21 Abs. 1, c<sup>bis</sup>) | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 24 Abs. 4 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 24a | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 26 Abs. 1 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 26 Abs. 1, a) | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 30 Abs. 1, b) | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 31 | 09.10.2008 | 01.01.2011 | aufgehoben | BO/Abl. 51/2010 |
+| Art. 32 Abs. 1 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 32 Abs. 1, b) | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 32 Abs. 1, c) | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 33 Abs. 1, b) | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 33 Abs. 1, g) | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 33 Abs. 1, h) | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 36.1 | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 36.2 | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Titel 4.4 | 10.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| Titel 4.4 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 36a | 10.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| Art. 36a Abs. 1 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 36a Abs. 1<sup>bis</sup> | 13.03.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-099 |
+| Art. 36a Abs. 2 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 36a Abs. 3 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 36b | 10.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| Art. 36b Abs. 1 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 36c | 10.11.2016 | 01.07.2018 | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| Art. 36c Abs. 1 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 36c Abs. 2 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 36c Abs. 3 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 36c Abs. 5 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 36c Abs. 6 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
+| Art. 36d | 10.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| Art. 36e | 10.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| Art. 36e Abs. 1 | 13.03.2026 | 01.09.2026 | geändert | RO/AGS 2026-099 |
