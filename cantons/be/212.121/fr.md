@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.121"
 title: "Kantonale Zivilstandsverordnung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/253426/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22030"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur l'état civil (OCEC)
-du 03.11.2021 (état au 01.01.2022)
+du 03.11.2021 (état au 01.09.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 19 de la loi du 28 mai 1911 sur l'introduction du Code civil suisse
@@ -387,8 +387,8 @@ les systèmes électroniques cantonaux de traitement des données.
 3
 
 Le traitement, la conservation et la destruction de données dans les systèmes
-électroniques de traitement des données sont régis par la loi du 19 février 1986
-sur la protection des données (LCPD)5).
+électroniques de traitement des données sont régis par la législation cantonale
+sur la protection des données. *
 
 9 Dispositions finales
 Art. 29 Modification d'actes législatifs
@@ -398,21 +398,20 @@ Les actes législatifs suivants sont modifiés:
 2.
 
 ordonnance du 20 septembre 2017 sur le droit de cité cantonal et le droit
-de cité communal (ordonnance sur le droit de cité, ODC)6),
-ordonnance du 9 décembre 2015 portant introduction de la législation fédérale sur les épidémies (OiLEp)7).
+de cité communal (ordonnance sur le droit de cité, ODC)5),
+ordonnance du 9 décembre 2015 portant introduction de la législation fédérale sur les épidémies (OiLEp)6).
 
 Art. 30 Abrogation d'un acte législatif
 1
-L'ordonnance du 3 juin 2009 sur l'état civil (OCEC)8) est abrogée.
+L'ordonnance du 3 juin 2009 sur l'état civil (OCEC)7) est abrogée.
 Art. 31 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2022.
+
 5)
 6)
 7)
-8)
 
-RSB 152.04
 RSB 121.111
 RSB 815.122
 RSB 212.121
@@ -434,9 +433,11 @@ Approuvé par le Département fédéral de justice et police le 2 décembre 2021
 Tableau des modifications par date de décision
 Décision
 03.11.2021
+24.06.2026
 
 Entrée en vigueur
 01.01.2022
+01.09.2026
 
 Elément
 
@@ -445,10 +446,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 28 al. 3
 
 première version
+modifié
 
 21-101
+26-047
 
 11
 
@@ -460,19 +464,24 @@ Elément
 Décision
 
 Texte législatif
+Art. 28 al. 3
 
 03.11.2021
+24.06.2026
 
 Entrée en vigueur
 01.01.2022
+01.09.2026
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 
 21-101
+26-047
 
 1
 
