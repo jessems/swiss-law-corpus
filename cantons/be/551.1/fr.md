@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "fr"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/253756/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la police (LPol)
-du 10.02.2019 (état au 01.08.2024)
+du 10.02.2019 (état au 01.09.2026)
 
 Le Grand Conseil du canton de Berne,
 en application de l'article 37 de la Constitution cantonale1),
@@ -916,7 +916,8 @@ collaborateurs et collaboratrices disposant des connaissances techniques requise
 2
 
 Les collaborateurs et collaboratrices de la Police cantonale et des organisations visées à l'alinéa 1 actifs au sein de la centrale cantonale d'alarme et d'engagement peuvent, au cas par cas, se transmettre des données personnelles,
-y compris des données particulièrement dignes de protection, ou les communiquer à des tiers, dans la mesure où une telle divulgation est nécessaire à l'accomplissement de leurs tâches ou de celles du ou de la destinataire.
+y compris des données sensibles, ou les communiquer à des tiers, dans la mesure où une telle divulgation est nécessaire à l'accomplissement de leurs
+tâches ou de celles du ou de la destinataire. *
 3
 
 Ils sont soumis au secret de fonction.
@@ -1756,8 +1757,8 @@ le nombre de saisies automatiques effectuées,
 les concordances établies grâce à la comparaison automatisée,
 l'analyse, la communication et la destruction de données.
 2
-L'autorité cantonale de surveillance de la protection des données contrôle régulièrement si les dispositions de la présente sous-section sont respectées et
-publie ses constatations.
+L'autorité cantonale de protection des données contrôle régulièrement si les
+dispositions de la présente sous-section sont respectées et publie ses constatations. *
 
 7.2.13 Surveillance discrète et contrôle ciblé
 Art. 110
@@ -2292,11 +2293,12 @@ Au surplus, les dispositions de la LFP sont applicables.
 9 Protection et traitement des données
 Art. 141 Traitement des données
 1
-Le traitement des données est régi par les dispositions de la LCPD, pour autant que la présente loi n'en dispose pas autrement. Le droit fédéral et la législation spéciale sont réservés. *
+Le traitement des données est régi par la législation sur la protection des données, pour autant que la présente loi n'en dispose pas autrement. Le droit fédéral et la législation spéciale sont réservés. *
 2
 
-Les autorités visées à l'article 2, alinéa 1 sont autorisées à traiter des données personnelles, y compris des données particulièrement dignes de protection, dans la mesure où cela est nécessaire à l'accomplissement des tâches
-qui leur sont attribuées par la présente loi.
+Les autorités visées à l'article 2, alinéa 1 sont autorisées à traiter des données personnelles, y compris des données sensibles, dans la mesure où cela
+est nécessaire à l'accomplissement des tâches qui leur sont attribuées par la
+présente loi. *
 3
 
 La Police cantonale peut procéder au profilage, s'il y a lieu de croire qu'une
@@ -2332,7 +2334,10 @@ données de la Confédération, les dispositions du droit fédéral sont applica
 Art. 144 Transmission de données personnelles
 1. Par la Police cantonale
 1
-La Police cantonale peut, au cas par cas, communiquer des données personnelles, y compris des données particulièrement dignes de protection, à des autorités de la Confédération ou d'autres cantons et à d'autres autorités du canton et des communes, dans la mesure où cela est nécessaire à l'accomplissement, par elle-même ou par l'autorité destinataire, de tâches au sens de la présente loi.
+La Police cantonale peut, au cas par cas, communiquer des données personnelles, y compris des données sensibles, à des autorités de la Confédération
+ou d'autres cantons et à d'autres autorités du canton et des communes, dans
+la mesure où cela est nécessaire à l'accomplissement, par elle-même ou par
+l'autorité destinataire, de tâches au sens de la présente loi. *
 2
 
 En matière internationale, les dispositions spéciales du droit fédéral, notamment celles du CPP relatives à l'entraide judiciaire et celles de la loi fédérale du
@@ -2342,16 +2347,18 @@ pénale internationale, EIMP)13), sont réservées.
 
 L'échange direct de données, sur demande ou spontané, avec des autorités
 étrangères de police ou de poursuite pénale liées à la Suisse par l'un des accords d'association à Schengen (Etats Schengen) est régi par la loi fédérale du
-12 juin 2009 sur l'échange d'informations entre les autorités de poursuite pénale de la Confédération et celles des autres Etats Schengen (loi sur l'échange
-d'informations Schengen, LEIS)14) et l'article 355c CP.
+21 mars 2025 sur l'échange d'informations entre les autorités de poursuite pénale de la Suisse et celles des autres Etats Schengen (loi sur l'échange d'informations Schengen, LEIS)14) et l'article 355c CP. *
 Art. 145 2. Par d'autres autorités cantonales et par des autorités communales
 1
 Les autorités visées à l'article 2, alinéa 1, lettre b peuvent, au cas par cas,
-communiquer des données personnelles, y compris des données particulièrement dignes de protection, dans la mesure où cela est nécessaire à l'accomplissement, par elles-mêmes ou par l'autorité destinataire, de tâches au sens
-de la présente loi.
+communiquer des données personnelles, y compris des données sensibles,
+dans la mesure où cela est nécessaire à l'accomplissement, par elles-mêmes
+ou par l'autorité destinataire, de tâches au sens de la présente loi. *
 Art. 146 3. Droits et obligations généraux de transmission
 1
-Les autorités cantonales et communales sont habilitées, sous réserve d'obligations particulières de garder le secret, à communiquer des données personnelles, y compris des données particulièrement dignes de protection, à la Police cantonale et aux organes de police des communes en vue de l'accomplissement de tâches au sens de la présente loi.
+Les autorités cantonales et communales sont habilitées, sous réserve d'obligations particulières de garder le secret, à communiquer des données personnelles, y compris des données sensibles, à la Police cantonale et aux organes
+de police des communes en vue de l'accomplissement de tâches au sens de la
+présente loi. *
 
 13)
 14)
@@ -2420,8 +2427,7 @@ dispositions cantonales régissant la sûreté de l'information et la protection
 données, pour autant que le droit supérieur n'en dispose pas autrement.
 Art. 148 5. Communication à des personnes privées
 1
-La Police cantonale peut, au cas par cas, communiquer des données personnelles à des personnes privées, y compris des données particulièrement
-dignes de protection, dans la mesure nécessaire et pour autant
+La Police cantonale peut, au cas par cas, communiquer des données personnelles à des personnes privées, y compris des données sensibles, dans la mesure nécessaire et pour autant *
 a
 
 que la personne concernée ou son représentant légal ou sa représentante
@@ -2461,8 +2467,8 @@ consulter de manière autonome les données traitées par la Police cantonale.
 La procédure prévue aux articles 160 et suivants est applicable par analogie.
 Art. 150 Surveillance
 1
-La personne chargée de la protection des données au sein de la Police cantonale surveille l'organisation, la procédure et les installations techniques utilisées en matière de traitement des données et veille au respect des principes
-de légalité et d'opportunité.
+La conseillère ou le conseiller à la protection des données au sein de la Police cantonale surveille l'organisation, la procédure et les installations techniques utilisées en matière de traitement des données et veille au respect des
+principes de légalité et d'opportunité. *
 2
 
 Elle n'est pas liée par des instructions dans l'accomplissement de cette fonction.
@@ -2624,9 +2630,8 @@ Art. 160 Conditions
 La Police cantonale peut soumettre en tout temps ses collaborateurs et collaboratrices et les personnes avec lesquelles elle envisage d'instaurer des rapports de travail à un contrôle de sécurité relatif aux personnes pour s'assurer
 qu'ils ont une bonne réputation et sont dignes de confiance lorsque, dans le
 cadre de leurs activités,
-a
-
-ils ont accès à des données personnelles particulièrement dignes de protection, dont la révélation pourrait porter un grave préjudice aux droits individuels des personnes concernées ou
+a * ils ont accès à des données sensibles, dont la révélation pourrait porter
+un grave préjudice aux droits individuels des personnes concernées ou
 b
 qu'ils ont une connaissance approfondie d'importants dossiers de la politique de sécurité sur lesquels ils peuvent exercer une influence.
 2
@@ -3809,12 +3814,34 @@ Décision
 28.11.2023
 28.11.2023
 28.11.2023
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
 
 68
 Entrée en vigueur
 01.08.2024
 01.08.2024
 01.08.2024
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 
 Elément
 
@@ -3825,14 +3852,47 @@ Référence ROB
 Art. 178 al. 2
 Art. 184 al. 2
 Art. 184a
+Art. 66 al. 2
+Art. 109f al. 2
+Art. 141 al. 1
+Art. 141 al. 2
+Art. 144 al. 1
+Art. 144 al. 3
+Art. 145 al. 1
+Art. 146 al. 1
+Art. 148 al. 1
+Art. 150 al. 1
+Art. 160 al. 1, a
 
 abrogé
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 24-036
 24-036
 24-036
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
 
 69
 
@@ -3868,6 +3928,7 @@ Art. 53 al. 3
 Art. 59 al. 2
 Art. 60 al. 2
 Art. 60 al. 3
+Art. 66 al. 2
 Art. 74 al. 2, a
 Art. 74 al. 2, b
 Art. 74 al. 2, c
@@ -3883,7 +3944,6 @@ Art. 81 al. 1, e
 Art. 81 al. 1, f
 Art. 83 al. 1, f
 Art. 83 al. 1, g
-Art. 83 al. 1, h
 
 10.02.2019
 28.11.2023
@@ -3910,7 +3970,7 @@ Art. 83 al. 1, h
 24.02.2021
 24.02.2021
 24.02.2021
-28.11.2023
+03.12.2025
 28.11.2023
 28.11.2023
 28.11.2023
@@ -3953,7 +4013,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
-01.08.2024
+01.09.2026
 01.08.2024
 01.08.2024
 01.08.2024
@@ -4001,20 +4061,20 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
 modifié
 modifié
-abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 
 19-077
 24-036
@@ -4041,7 +4101,7 @@ abrogé
 21-020
 21-020
 21-020
-24-036
+26-046
 24-036
 24-036
 24-036
@@ -4066,6 +4126,7 @@ Elément
 
 Décision
 
+Art. 83 al. 1, h
 Art. 83 al. 3
 Art. 83 al. 3, a
 Art. 83 al. 3, b
@@ -4096,6 +4157,7 @@ Art. 109c
 Art. 109d
 Art. 109e
 Art. 109f
+Art. 109f al. 2
 Titre 7.2.16
 Art. 118
 Art. 118 al. 1
@@ -4108,8 +4170,6 @@ Art. 120 al. 2
 Art. 120 al. 3
 Art. 122a
 Art. 124
-Art. 124 al. 1
-Art. 124 al. 1, a
 
 28.11.2023
 28.11.2023
@@ -4142,7 +4202,7 @@ Art. 124 al. 1, a
 28.11.2023
 28.11.2023
 28.11.2023
-28.11.2023
+03.12.2025
 28.11.2023
 28.11.2023
 28.11.2023
@@ -4188,7 +4248,7 @@ Entrée en vigueur
 01.08.2024
 01.08.2024
 01.08.2024
-01.08.2024
+01.09.2026
 01.08.2024
 01.08.2024
 01.08.2024
@@ -4206,6 +4266,7 @@ Modification
 
 Référence ROB
 
+abrogé
 modifié
 introduit
 introduit
@@ -4237,6 +4298,7 @@ introduit
 introduit
 introduit
 modifié
+modifié
 titre modifié
 modifié
 abrogé
@@ -4248,8 +4310,6 @@ modifié
 introduit
 introduit
 titre modifié
-modifié
-introduit
 
 24-036
 24-036
@@ -4282,7 +4342,7 @@ introduit
 24-036
 24-036
 24-036
-24-036
+26-046
 24-036
 24-036
 24-036
@@ -4304,6 +4364,8 @@ Elément
 
 Décision
 
+Art. 124 al. 1
+Art. 124 al. 1, a
 Art. 124 al. 1, b
 Art. 124 al. 2
 Art. 124a
@@ -4318,6 +4380,12 @@ Art. 137 al. 3
 Art. 137a
 Art. 138 al. 1
 Art. 141 al. 1
+Art. 141 al. 1
+Art. 141 al. 2
+Art. 144 al. 1
+Art. 144 al. 3
+Art. 145 al. 1
+Art. 146 al. 1
 Art. 146a
 Art. 147 al. 1
 Art. 147 al. 2
@@ -4331,6 +4399,8 @@ Art. 147 al. 3, c
 Art. 147 al. 3, d
 Art. 147 al. 3, e
 Art. 147 al. 3, f
+Art. 148 al. 1
+Art. 150 al. 1
 Art. 152 al. 3
 Art. 154 al. 1, c
 Art. 154 al. 1, d
@@ -4338,17 +4408,9 @@ Art. 154 al. 1, e
 Art. 156 al. 1
 Art. 159 al. 1
 Art. 159 al. 2
-Art. 159 al. 3
-Art. 159 al. 4
-Art. 163 al. 1
-Art. 163 al. 2
-Art. 163 al. 2
-Art. 163 al. 3
-Art. 169 al. 4
-Art. 174 al. 1
-Art. 175 al. 1, b
-Art. 176 al. 3
 
+28.11.2023
+28.11.2023
 28.11.2023
 28.11.2023
 28.11.2023
@@ -4363,6 +4425,12 @@ Art. 176 al. 3
 28.11.2023
 15.06.2022
 28.11.2023
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
 28.11.2023
 28.11.2023
 28.11.2023
@@ -4376,6 +4444,8 @@ Art. 176 al. 3
 28.11.2023
 28.11.2023
 28.11.2023
+03.12.2025
+03.12.2025
 24.02.2021
 28.11.2023
 28.11.2023
@@ -4383,18 +4453,10 @@ Art. 176 al. 3
 28.11.2023
 28.11.2023
 28.11.2023
-28.11.2023
-28.11.2023
-24.02.2021
-24.02.2021
-28.11.2023
-28.11.2023
-24.02.2021
-28.11.2023
-28.11.2023
-24.02.2021
 
 Entrée en vigueur
+01.08.2024
+01.08.2024
 01.08.2024
 01.08.2024
 01.08.2024
@@ -4409,6 +4471,12 @@ Entrée en vigueur
 01.08.2024
 01.01.2023
 01.08.2024
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.08.2024
 01.08.2024
 01.08.2024
@@ -4422,6 +4490,8 @@ Entrée en vigueur
 01.08.2024
 01.08.2024
 01.08.2024
+01.09.2026
+01.09.2026
 01.04.2021
 01.08.2024
 01.08.2024
@@ -4429,21 +4499,13 @@ Entrée en vigueur
 01.08.2024
 01.08.2024
 01.08.2024
-01.08.2024
-01.08.2024
-01.04.2021
-01.04.2021
-01.08.2024
-01.08.2024
-01.04.2021
-01.08.2024
-01.08.2024
-01.04.2021
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
 introduit
 modifié
 introduit
@@ -4458,6 +4520,12 @@ abrogé
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -4474,21 +4542,15 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 
+24-036
+24-036
 24-036
 24-036
 24-036
@@ -4503,6 +4565,12 @@ modifié
 24-036
 22-098
 24-036
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
 24-036
 24-036
 24-036
@@ -4516,6 +4584,8 @@ modifié
 24-036
 24-036
 24-036
+26-046
+26-046
 21-020
 24-036
 24-036
@@ -4523,16 +4593,6 @@ modifié
 24-036
 24-036
 24-036
-24-036
-24-036
-21-020
-21-020
-24-036
-24-036
-21-020
-24-036
-24-036
-21-020
 
 551.1
 
@@ -4542,15 +4602,48 @@ Elément
 
 Décision
 
+Art. 159 al. 3
+Art. 159 al. 4
+Art. 160 al. 1, a
+Art. 163 al. 1
+Art. 163 al. 2
+Art. 163 al. 2
+Art. 163 al. 3
+Art. 169 al. 4
+Art. 174 al. 1
+Art. 175 al. 1, b
+Art. 176 al. 3
 Art. 178 al. 2
 Art. 184 al. 2
 Art. 184a
 
 28.11.2023
 28.11.2023
+03.12.2025
+24.02.2021
+24.02.2021
+28.11.2023
+28.11.2023
+24.02.2021
+28.11.2023
+28.11.2023
+24.02.2021
+28.11.2023
+28.11.2023
 28.11.2023
 
 Entrée en vigueur
+01.08.2024
+01.08.2024
+01.09.2026
+01.04.2021
+01.04.2021
+01.08.2024
+01.08.2024
+01.04.2021
+01.08.2024
+01.08.2024
+01.04.2021
 01.08.2024
 01.08.2024
 01.08.2024
@@ -4559,10 +4652,32 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 introduit
 
+24-036
+24-036
+26-046
+21-020
+21-020
+24-036
+24-036
+21-020
+24-036
+24-036
+21-020
 24-036
 24-036
 24-036
