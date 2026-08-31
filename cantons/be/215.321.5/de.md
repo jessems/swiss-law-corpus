@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/253719/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262040/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Grundstückdateninformationssystem (GRUDIS-Verordnung)
-vom 18.12.2002 (Stand 01.01.2023)
+vom 18.12.2002 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 bis 30 der Grundbuchverordnung des Bundesrates vom
@@ -132,8 +132,8 @@ Universitäten, Fachhochschulen und vergleichbaren Bildungseinrichtungen
 kann auf begründetes Gesuch hin zu wissenschaftlichen Forschungszwecken
 ein Zugriffsrecht auf GRUDIS erteilt werden. Das Gesuch muss grundlegende
 Angaben zum wissenschaftlichen Forschungsprojekt, dessen geografischer
-Ausdehnung sowie dessen zeitliche Dauer enthalten. Im Gesuch ist zu begründen, auf welche Daten gemäss Anhang 1 dieser Verordnung ein Zugriff notwendig ist. Artikel 15 des kantonalen Datenschutzgesetzes vom 19. Februar
-1986 (KDSG8)) bleibt vorbehalten.
+Ausdehnung sowie dessen zeitliche Dauer enthalten. Im Gesuch ist zu begründen, auf welche Daten gemäss Anhang 1 dieser Verordnung ein Zugriff notwendig ist. Artikel 17 des Kantonalen Datenschutzgesetzes vom 3. Dezember
+2025 (KDSG)8) bleibt vorbehalten. *
 2
 
 Für die Weiterentwicklung, den Betrieb und den Support von GRUDIS kann
@@ -878,6 +878,7 @@ Beschluss
 23.10.2019
 23.10.2019
 16.11.2022
+24.06.2026
 
 215.321.5
 Inkrafttreten
@@ -925,6 +926,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2023
+01.09.2026
 
 Element
 Art. 3
@@ -971,6 +973,7 @@ Art. 15a Abs. 1
 Anhang 2
 Anhang 2
 Art. 12 Abs. 1, w
+Art. 11b Abs. 1
 
 Änderung
 aufgehoben
@@ -1016,6 +1019,7 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -1063,6 +1067,7 @@ BAG-Fundstelle
 19-062
 19-069
 22-099
+26-047
 
 215.321.5
 
@@ -1095,6 +1100,7 @@ Art. 11a Abs. 1
 Art. 11a Abs. 2
 Art. 11a Abs. 2
 Art. 11b
+Art. 11b Abs. 1
 Art. 12 Abs. 1, a
 Art. 12 Abs. 1, b
 Art. 12 Abs. 1, c
@@ -1110,7 +1116,6 @@ Art. 12 Abs. 1, l
 Art. 12 Abs. 1, m
 Art. 12 Abs. 1, n
 Art. 12 Abs. 1, n
-Art. 12 Abs. 1, o
 Art. 12 Abs. 1, o
 
 Beschluss
@@ -1139,6 +1144,7 @@ Beschluss
 25.01.2012
 04.09.2013
 14.10.2009
+24.06.2026
 20.06.2007
 20.06.2007
 27.10.2004
@@ -1155,7 +1161,6 @@ Beschluss
 27.10.2004
 20.06.2007
 27.10.2004
-20.06.2007
 
 Inkrafttreten
 01.03.2003
@@ -1183,6 +1188,7 @@ Inkrafttreten
 01.04.2012
 01.01.2014
 01.01.2010
+01.09.2026
 01.09.2007
 01.09.2007
 01.01.2005
@@ -1199,7 +1205,6 @@ Inkrafttreten
 01.01.2005
 01.09.2007
 01.01.2005
-01.09.2007
 
 Änderung
 Erstfassung
@@ -1240,10 +1245,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
 
 BAG-Fundstelle
 03-15
@@ -1271,6 +1276,7 @@ BAG-Fundstelle
 12-22 | 12-25
 13-72
 09-118 | 10-14
+26-047
 07-75 | 07-94
 07-75 | 07-94
 04-93 | 05-51
@@ -1287,10 +1293,10 @@ BAG-Fundstelle
 04-93 | 05-51
 07-75 | 07-94
 04-93 | 05-51
-07-75 | 07-94
 
 13
 Element
+Art. 12 Abs. 1, o
 Art. 12 Abs. 1, p
 Art. 12 Abs. 1, p
 Art. 12 Abs. 1, q
@@ -1335,10 +1341,10 @@ Art. 14 Abs. 2
 Art. 14 Abs. 3
 Art. 14 Abs. 3
 Art. 14 Abs. 4
-Art. 14 Abs. 4
 
 215.321.5
 Beschluss
+20.06.2007
 27.10.2004
 20.06.2007
 27.10.2004
@@ -1383,9 +1389,9 @@ Beschluss
 27.10.2004
 17.10.2012
 27.10.2004
-20.06.2007
 
 Inkrafttreten
+01.09.2007
 01.01.2005
 01.09.2007
 01.01.2005
@@ -1430,9 +1436,9 @@ Inkrafttreten
 01.01.2005
 01.01.2013
 01.01.2005
-01.09.2007
 
 Änderung
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1477,9 +1483,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 BAG-Fundstelle
+07-75 | 07-94
 04-93 | 05-51
 07-75 | 07-94
 04-93 | 05-51
@@ -1524,10 +1530,10 @@ BAG-Fundstelle
 04-93 | 05-51
 12-86 | 13-4
 04-93 | 05-51
-07-75 | 07-94
 
 215.321.5
 Element
+Art. 14 Abs. 4
 Art. 14 Abs. 4
 Art. 14 Abs. 4
 Art. 14 Abs. 5
@@ -1575,6 +1581,7 @@ Anhang 2
 
 14
 Beschluss
+20.06.2007
 21.10.2015
 23.10.2019
 20.06.2007
@@ -1621,6 +1628,7 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.09.2007
 01.01.2016
 01.01.2020
 01.09.2007
@@ -1676,6 +1684,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1713,6 +1722,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+07-75 | 07-94
 15-82
 19-062
 07-75 | 07-94
@@ -1757,6 +1767,10 @@ BAG-Fundstelle
 17-026
 19-062
 19-069
+
+15
+
+215.321.5
 
 1
 
