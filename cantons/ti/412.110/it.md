@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "412.110"
 title: "Regolamento della scuola media"
 lang: "it"
-version: "2026-02-06"
-source: "https://www.lexfind.ch/tolv/258894/it"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262567/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20253"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.110
 Regolamento
 della scuola media
-del 30 maggio 2018 (stato 6 febbraio 2026)
+del 30 maggio 2018 (stato 1° settembre 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sulla scuola media del 21 ottobre 1974;
@@ -653,8 +653,7 @@ d) 1/3 ore-lezione per la conduzione di ogni corso di alfabetizzazione informati
 di cui alla lett. c) e per i docenti di educazione civica, alla cittadinanza e alla democrazia delle
 classi I e II;
 e) 2 ore-lezione per la presenza di sottosedi.
-f) ¼ ore lezione per la gestione da parte di un docente delle attrezzature e del materiale per
-l’educazione fisica.31
+f) …31
 Capitolo terzo
 Attività didattica e valutazione
 Programmazione dell’insegnamento
@@ -671,7 +670,8 @@ Frase introduttiva modificata dal R 8.3.2023; in vigore dal 1.8.2023 - BU 2023, 
 Cpv. modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
 29 Cpv. introdotto dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
 30 Frase introduttiva modificata dal R 13.3.2019; in vigore dal 15.3.2019 - BU 2019, 95.
-31 Lett. introdotta dal R 5.2.2020; in vigore dal 1.8.2020 - BU 2020, 30.
+31 Lett. abrogata dal R 30.9.2026; in vigore dal 1.9.2026 - BU 2026, 317; precedente modifica: BU 2020,
+30.
 27
 28
 
