@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.3"
 title: "Gesetz über das kantonale Ordnungsbussenverfahren"
 lang: "de"
-version: "2025-07-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/261.3/versions/1388/show_as_json"
+version: "2026-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/261.3/versions/1530/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35082"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das kantonale Ordnungsbussenverfahren
 
 (Kantonales Ordnungsbussengesetz, kOBG)
 
-vom 19.02.2025 (Stand 01.07.2025)
+vom 19.02.2025 (Stand 01.09.2026)
 
 Der Landrat von Nidwalden,
 
@@ -37,16 +37,17 @@ beschliesst:
 
 - 1. Gesetz über Niederlassung und Aufenthalt[^2];
 - 2. kantonales Strafgesetz[^3];
-- 3. Gewässergesetz[^4];
-- 4. Gesundheitsgesetz[^5];
-- 5. Hundegesetz[^6];
-- 6. kantonales Waldgesetz[^7];
-- 7. Fischereigesetz[^8];
-- 8. Gastgewerbegesetz[^9].
+- 2a. \* Fuss-, Wander- und Mountainbikeweggesetz[^4];
+- 3. Gewässergesetz[^5];
+- 4. Gesundheitsgesetz[^6];
+- 5. Hundegesetz[^7];
+- 6. kantonales Waldgesetz[^8];
+- 7. Fischereigesetz[^9];
+- 8. Gastgewerbegesetz[^10].
 
 <sup>2</sup> Der Regierungsrat regelt in einer Verordnung, welche Übertretungstatbestände durch Ordnungsbussen zu ahnden sind.
 
-<sup>3</sup> Das kantonale Ordnungsbussenverfahren im Bereich der Jagd richtet sich nach der Jagdgesetzgebung[^10].
+<sup>3</sup> Das kantonale Ordnungsbussenverfahren im Bereich der Jagd richtet sich nach der Jagdgesetzgebung[^11].
 
 ###### Art. 3 Höhe der Ordnungsbusse
 
@@ -60,7 +61,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat bezeichnet in einer Verordnung weitere Organe, die in ihrem Sachbereich für die Erhebung kantonaler Ordnungsbussen zuständig sind.
 
-<sup>3</sup> Die für die Erhebung von kantonalen Ordnungsbussen zuständigen Organe haben sich gegenüber der beschuldigten Person über ihre Funktion auszuweisen; vorbehalten bleibt Art. 52 Abs. 1 Polizeigesetz[^11].
+<sup>3</sup> Die für die Erhebung von kantonalen Ordnungsbussen zuständigen Organe haben sich gegenüber der beschuldigten Person über ihre Funktion auszuweisen; vorbehalten bleibt Art. 52 Abs. 1 Polizeigesetz[^12].
 
 ###### Art. 5 Voraussetzung
 
@@ -73,7 +74,7 @@ beschliesst:
 - 1. sie von einer beschuldigten Person begangen worden ist, die im Zeitpunkt der Übertretung das 15. Altersjahr noch nicht vollendet hat;
 - 2. die beschuldigte Person im Zusammenhang mit der Übertretung jemanden gefährdet oder verletzt oder Schaden verursacht hat;
 - 3. der beschuldigten Person zusätzlich eine Übertretung vorgeworfen wird, die nicht in der Ordnungsbussenliste aufgeführt ist;
-- 4. Verfahrenshandlungen nach der Strafprozessordnung[^12] erforderlich sind, die in diesem Gesetz nicht genannt sind.
+- 4. Verfahrenshandlungen nach der Strafprozessordnung[^13] erforderlich sind, die in diesem Gesetz nicht genannt sind.
 
 ###### Art. 7 Konkurrenz von Straftaten
 
@@ -97,7 +98,7 @@ beschliesst:
 
 ###### Art. 9 Sicherstellung, Einziehung
 
-<sup>1</sup> Mit der Erhebung der Ordnungsbusse werden Gegenstände und Vermögenswerte, die nach den Art. 69 und 70 StGB[^13] einzuziehen sind, sichergestellt.
+<sup>1</sup> Mit der Erhebung der Ordnungsbusse werden Gegenstände und Vermögenswerte, die nach den Art. 69 und 70 StGB[^14] einzuziehen sind, sichergestellt.
 
 <sup>2</sup> Sichergestellte Gegenstände und Vermögenswerte gelten mit der Bezahlung der Ordnungsbusse als eingezogen.
 
@@ -126,23 +127,26 @@ beschliesst:
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.02.2025 | 01.07.2025 | Erlass | Erstfassung | 2025-026 |
+| 13.05.2026 | 01.09.2026 | Art. 2 Abs. 1, 2a. | eingefügt | 2026-031 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.02.2025 | 01.07.2025 | Erstfassung | 2025-026 |
+| Art. 2 Abs. 1, 2a. | 13.05.2026 | 01.09.2026 | eingefügt | 2026-031 |
 
 [^1]: SR 311.0
 [^2]: NG 122.1
 [^3]: NG 251
-[^4]: NG 631.1
-[^5]: NG 721.1
-[^6]: NG 826.3
-[^7]: NG 831.1
-[^8]: NG 842.1
-[^9]: NG 854.1
-[^10]: NG 841.1
-[^11]: 911.1
-[^12]: SR 312.0
-[^13]: SR 311.0
+[^4]: NG 614.1
+[^5]: NG 631.1
+[^6]: NG 721.1
+[^7]: NG 826.3
+[^8]: NG 831.1
+[^9]: NG 842.1
+[^10]: NG 854.1
+[^11]: NG 841.1
+[^12]: 911.1
+[^13]: SR 312.0
+[^14]: SR 311.0
