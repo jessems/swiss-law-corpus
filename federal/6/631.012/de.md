@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2026-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260801-de-xml-1.xml"
+version: "2026-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260901/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260901-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über Zollerleichterungen für Waren <br>je nach Verwendu
 
 (Zollerleichterungsverordnung, ZEV)
 
-vom 4. April 2007 (Stand am 1. August 2026)
+vom 4. April 2007 (Stand am 1. September 2026)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -402,8 +402,8 @@ Anhang 1
 | 1104. 12 90 | Körner von Hafer, gequetscht oder in Flocken | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 19 29 | Körner von Gerste, gequetscht oder in Flocken | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 19 99 | Körner von anderem Getreide, gequetscht oder in Flocken | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
-| 1104. 22 20 | Anders bearbeitete Körner von Hafer | zur Herstellung von Nahrungsmitteln ohne Futtermittelanfall | 10.— |
-| 1104. 22 20 | Anders bearbeitete Körner<br>von Hafer | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 14.40 |
+| 1104. 22 20 | Anders bearbeitete Körner von Hafer | zur Herstellung von <br>Nahrungsmitteln ohne Futtermittelanfall | 10.— |
+| 1104. 22 20 | Anders bearbeitete Körner von Hafer | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 13.20 |
 | 1104. 22 20 | Mahlhafer, geschält, noch circa 10 % ungeschälte Körner enthaltend | zur Herstellung von fertigen Haferprodukten für die menschliche Ernährung | —.60 |
 | 1104. 23 90 | Anders bearbeitete Körner von Mais | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 23 90 | Maisgrütze, d.h. grob gebrochene <br>(geschrotete) Maiskörner, entkeimt und geschält | zur Herstellung von Cornflakes | —.20 |

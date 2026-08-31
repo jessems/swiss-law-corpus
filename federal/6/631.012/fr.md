@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2026-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260801-fr-xml-1.xml"
+version: "2026-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260901-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (État le 1<sup>er</sup> août 2026)
+du 4 avril 2007 (État le 1<sup>er</sup> septembre 2026)
 
 Le Département fédéral des finances (DFF),
 
@@ -403,7 +403,7 @@ Annexe 1
 | 1104. 19 29 | Grains aplatis ou en flocons d’orge | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 19 99 | Grains aplatis ou en flocons d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 22 20 | Autres grains travaillés d’avoine | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
-| 1104. 22 20 | Autres grains travaillés d’avoine | pour la fabrication <br>de denrées alimentaires avec résidus pour l’affouragement | 14.40 |
+| 1104. 22 20 | Autres grains travaillés d’avoine | pour la fabrication <br>de denrées alimentaires <br>avec résidus pour <br>l’affouragement | 13.20 |
 | 1104. 22 20 | Avoine de mouture, décortiquée, contenant environ 10 % de grains non décortiqués | pour la fabrication de produits de mouture finis pour l’alimentation humaine | —.60 |
 | 1104. 23 90 | Autres grains travaillés de maïs | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 23 90 | Gruaux de maïs, c.-à-d. grains de maïs grossièrement cassés (concassés) dégermés et mondés | pour la fabrication de corn flakes | —.20 |
