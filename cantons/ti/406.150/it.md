@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "406.150"
 title: "Regolamento sull'onere d'insegnamento dei docenti"
 lang: "it"
-version: "2026-02-13"
-source: "https://www.lexfind.ch/tolv/258981/it"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262559/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19753"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 406.150
 Regolamento
 sull'onere d'insegnamento dei docenti
-del 23 maggio 2018 (stato 13 febbraio 2026)
+del 23 maggio 2018 (stato 1° settembre 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 (LORD),
@@ -170,25 +170,35 @@ Art. 93
 Ai fini del saldo orario e del salario, nel contesto del rapporto di nomina o di incarico, le
 ore attribuite per attività di non insegnamento o per attività particolari hanno il seguente
 denominatore unico riferito all’onere a tempo pieno:
-Genere di attività di non insegnamento o
-attività particolari
+Genere di attività di non
+Denominatore di riferimento
+insegnamento o attività particolari Scuole
+Scuole
+Scuole
+comunali medie
+speciali
 
 abilitazione scuole professionali
 accompagnamento individuale
 alfabetizzazione informatica
 assistente scuole comunali
+RL
 assistenza lavoro di diploma
 attività a favore di terzi
-attività corali, teatrali e musica d’insieme
+attività corali, teatrali e musica
+d’insieme
 attività parascolastiche
 autore d’esame
-collaborazione unità dipartimentali*
-commissione o gruppi di lavoro interni alla
-sede*
+Collaborazione unità
+dipartimentali*
+commissione o gruppi di lavoro
+interni alla sede*
 consulenza per l’alimentazione
+RL
 coordinamento stages
 direttore/trice
 docente Centro federale d’asilo
+40
 docente di classe
 docente di laboratorio di didattica
 disciplinare SUPSI/DFA
@@ -196,77 +206,16 @@ docente di pratica professionale
 SUPSI/DFA
 docente mediatore
 docente mentore SUPSI/DFA
-esperto di materia scuola media e scuola
-professionale
+esperto di materia scuola media e
+scuola professionale
 formazione a distanza
-gestione casi difficili
-ispettorato scuole professionali
-lavoro di maturità
-membro CDD eletto dai docenti
-monte ore*
-ora di classe
 
 Scuole
-comunali
-
 Scuole
 medie
-
-RL
-
+professiosuperiori nali sec. II
 25
 25
-RL
-
-Denominatore di riferimento
-Scuole
-Scuole
-Scuole
-speciali
-medie
-professionali
-superiori
-sec. II
-25
-32
-24
-25
-RL
-
-RL
-
-RL
-
-RL
-24
-
-RL
-25
-
-RL
-32
-
-RL
-24
-
-RL
-
-RL
-
-RL
-
-RL
-40
-25
-24
-
-RL
-40
-32
-
-RL
-
-RL
 
 Scuole
 specializzate
@@ -282,22 +231,16 @@ RL
 40
 RL
 
-25
 RL
-25
 
-RL
-25
-
-RL
 25
 RL
 
 RL
-25
-RL
 
-25
+32
+
+24
 
 25
 
@@ -305,11 +248,61 @@ RL
 
 RL
 
+RL
+
+RL
+
+RL
 40
+25
+24
+
+RL
+40
+32
+
+RL
+
+RL
+25
+RL
+
+RL
+25
+RL
+
+25
+
+25
+
+25
+25
+RL
 
 32
 
 24
+
+RL
+
+RL
+
+RL
+
+RL
+
+RL
+24
+
+RL
+
+RL
+
+25
+
+25
+
+24
 24
 
 25
@@ -335,47 +328,51 @@ RL
 
 RL
 
-RL
-25
-25
-25
-
-RL
-
-24
-24
-24
-
-25
-
-25
-25
-25
-
-32
-32
-
-25
-25
-
-Art. modificato dal R 19.10.2022; in vigore dal 1.8.2023 - BU 2022, 244; precedenti modifiche: BU 2019,
-93; BU 2020, 28.
+Art. modificato dal R 30.9.2026; in vigore dal 1.9.2026 - BU 2026, 315; precedenti modifiche: BU 2019,
+93; BU 2020, 28; BU 2022, 244.
 
 3
 
 3
 
 406.150
+gestione casi difficili
+ispettorato scuole professionali
+lavoro di maturità
+membro CDD eletto dai docenti
+monte ore*
+ora di classe
 preparazione corsi*
 responsabile audiovisivi
-responsabile di area/formazione/sezione
+responsabile di
+area/formazione/sezione
 responsabile informatica
 responsabile laboratorio materie
 scientifiche
-responsabile materiale sportivo
 tutore talenti sportivi
 vicedirettore/trice
 
+32
+
+25
+
+25
+25
+25
+
+32
+32
+
+RL
+25
+25
+25
+
+RL
+
+24
+24
+24
 24
 
 25
@@ -383,6 +380,16 @@ vicedirettore/trice
 25
 
 25
+
+25
+
+24
+24
+
+25
+25
+
+25
 25
 
 24
@@ -390,26 +397,16 @@ vicedirettore/trice
 
 25
 25
-25
 
-25
-25
-25
-
-25
-
-24
-24
-24
-
-25
 25
 25
 
 25
 25
+
 25
 
+25
 25
 
 25
@@ -417,7 +414,7 @@ vicedirettore/trice
 32
 
 RL denominatore in base al rapporto di lavoro
-* dettagli da specificare nella banca dati sotto materie e attività
+*dettagli da specificare nella banca dati sotto materie e attività
 Variazioni dell’orario per i docenti nominati
 1Per esigenze organizzative dell’orario scolastico, l’orario dei docenti nominati può
 Art. 10
@@ -463,7 +460,6 @@ Art. 14
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
 il 1° agosto 2018.
 Pubblicato nel BU 2018, 183.
-
 Cpv. modificato dal R 11.2.2026; in vigore dal 13.2.2026 - BU 2026, 46; precedente modifica: BU 2025,
 332.
 
