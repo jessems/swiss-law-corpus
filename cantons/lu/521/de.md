@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2025-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/521/versions/4523/show_as_json"
+version: "2026-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/521/versions/4905/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studienordnung<br>für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz
 
-vom 13.06.2014 (Stand 01.09.2025)
+vom 13.06.2014 (Stand 01.09.2026)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
@@ -212,7 +212,8 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 
 <sup>1</sup> Die Bachelor-Ausbildung ist abgeschlossen, wenn
 
-- a. \* alle gemäss Studienplan definierten Module beziehungsweise Modulgruppen bestanden und die erforderlichen 180 Credits erworben sind und
+- a. \* alle gemäss Studienplan definierten Module beziehungsweise Modulgruppen bestanden und die erforderlichen 180 Credits erworben wurden,
+- a.<sup>bis</sup> \* davon mindestens 60 Credits an der Hochschule Luzern erworben wurden, und
 - b. die Bachelor-Arbeit mindestens mit dem Grade «E» oder äquivalent bewertet wurde.
 
 ###### Art. 20 Titel
@@ -240,7 +241,8 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 
 <sup>1</sup> Die Master-Ausbildung ist abgeschlossen, wenn
 
-- a. alle gemäss Studienplan definierten Module bestanden und die erforderlichen 90 beziehungsweise 120 Credits erworben wurden und
+- a. \* alle gemäss Studienplan definierten Module bestanden und die erforderlichen 90 beziehungsweise 120 Credits erworben wurden,
+- a.<sup>bis</sup> \* davon mindestens 30 Credits an der Hochschule Luzern erworben wurden, und
 - b. die Master-Thesis mindestens mit dem Grade «E» oder äquivalent bewertet wurde.
 
 ###### Art. 24 Titel
@@ -591,7 +593,7 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 - c. ein anerkannter Fachmaturitätsabschluss für das Berufsfeld Soziale Arbeit,
 - d. ein Ausbildungsabschluss, der mit der Berufsmaturität oder mit der gymnasialen Maturität vergleichbar ist, oder
 - e. das Bestehen eines Äquivalenzverfahrens, wodurch die Bewerberinnen und Bewerber nachweisen, dass sie fehlende formale Aufnahmequalifikationen durch materielle Leistungen kompensieren,
-- f. und in jedem Fall das Bestehen einer schulinternen Eignungsabklärung.
+- f. \* und in jedem Fall das Bestehen einer hochschulinternen Eignungsabklärung.
 
 <sup>2</sup> In Ergänzung zu den Voraussetzungen gemäss a–e wird von Bewerberinnen und Bewerbern nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des deutschsprachigen Raums abgeschlossen haben, ein anerkanntes Sprachdiplom in Deutsch auf Niveau C1 (Goethe-Zertifikat) vorausgesetzt. \*
 
@@ -607,11 +609,13 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 - b. \* eine anerkannte gymnasiale Maturität,
 - c. \* ein anerkannter Fachmaturitätsabschluss für das Berufsfeld Gesundheit,
 - d. \* ein Ausbildungsabschluss, der mit der Berufsmaturität oder mit der gymnasialen Maturität vergleichbar ist,
-- e. \* und in jedem Fall das Bestehen einer schulinternen Eignungsabklärung.
+- e. \* und das Bestehen einer hochschulinternen Eignungsabklärung, sofern kein Fähigkeitszeugnis im Gesundheitsbereich, eine Berufsmaturität oder eine Fachmaturität Gesundheit nachgewiesen werden kann.
 
-<sup>2</sup> In Ergänzung zu den Voraussetzungen gemäss a–e müssen Bewerberinnen und Bewerber nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des deutschsprachigen Raums abgeschlossen haben, einen Nachweis guter Deutschkenntnisse (mindestens Niveau C1) erbringen. \*
+<sup>2</sup> In Ergänzung zu den Voraussetzungen gemäss a–e müssen Bewerberinnen und Bewerber nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des deutschsprachigen Raums abgeschlossen haben, einen Nachweis guter Deutschkenntnisse (mindestens Goethe-Zertifikat C1) erbringen. \*
 
-<sup>3</sup> Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/Soziales, anerkannte Fachmaturität für das Berufsfeld Gesundheit oder Diplom) muss in jedem Fall der Nachweis einer mindestens einjährigen qualifizierten Arbeitswelterfahrung erbracht werden, die vor, während und/oder nach dem Studium erlangt werden kann. Der Nachweis der Arbeitswelterfahrung ist Bedingung für die Aushändigung des Diploms. \*
+<sup>3</sup> Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/Soziales, anerkannte Fachmaturität für das Berufsfeld Gesundheit oder Diplom) muss in jedem Fall der Nachweis einer mindestens einjährigen qualifizierten Arbeitswelterfahrung erbracht werden, die vor (mindestens zwei Monate) und während des Studiums erlangt werden kann. Der Nachweis der Arbeitswelterfahrung ist Bedingung für die Aushändigung des Diploms. \*
+
+<sup>4</sup> Es kann ein Selektionsverfahren zur Verteilung der verfügbaren Studienplätze stattfinden. Das Selektionsverfahren wird durch das Department festgelegt. \*
 
 ###### Art. A3-3 Bachelor in Pflege für dipl. Pflegefachpersonen \*
 
@@ -625,9 +629,9 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 
 <sup>2</sup> Personen ohne Maturität nach den Unterabsätzen b–e müssen über gute Mathematikkenntnisse verfügen (Niveau Berufsmaturität Gesundheit) und zusätzlich den Nachweis von ausreichenden Englischkenntnissen (mindestens Niveau B1) erbringen. \*
 
-<sup>3</sup> In Ergänzung zu den Voraussetzungen gemäss a–e müssen Bewerberinnen und Bewerber nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des deutschsprachigen Raums abgeschlossen haben, einen Nachweis guter Deutschkenntnisse (Niveau C1) erbringen. \*
+<sup>3</sup> In Ergänzung zu den Voraussetzungen gemäss a–e müssen Bewerberinnen und Bewerber nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des deutschsprachigen Raums abgeschlossen haben, einen Nachweis guter Deutschkenntnisse (Goethe-Zertifikat C1) erbringen. \*
 
-<sup>4</sup> Es kann eine Eignungsabklärung stattfinden. Das Abklärungsverfahren wird durch das Departement festgelegt. \*
+<sup>4</sup> Es kann ein Selektionsverfahren zur Verteilung der verfügbaren Studienplätze stattfinden. Das Selektionsverfahren wird durch das Departement festgelegt. \*
 
 # A4 Anhang 4: Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design Film Kunst \*
 
@@ -712,6 +716,10 @@ G 2014 299
 | Art. 16 Abs. 3 | 30.08.2018 | 01.09.2018 | eingefügt | G 2018-049 |
 | Art. 16 Abs. 4 | 30.08.2018 | 01.09.2018 | eingefügt | G 2018-049 |
 | Art. 19 Abs. 1, a. | 30.08.2018 | 01.09.2018 | geändert | G 2018-049 |
+| Art. 19 Abs. 1, a. | 24.08.2026 | 01.09.2026 | geändert | 2026-054 |
+| Art. 19 Abs. 1, a.<sup>bis</sup> | 24.08.2026 | 01.09.2026 | eingefügt | 2026-054 |
+| Art. 23 Abs. 1, a. | 24.08.2026 | 01.09.2026 | geändert | 2026-054 |
+| Art. 23 Abs. 1, a.<sup>bis</sup> | 24.08.2026 | 01.09.2026 | eingefügt | 2026-054 |
 | Art. 26 | 25.11.2021 | 01.01.2022 | aufgehoben | G 2021-089 |
 | Art. 29 Abs. 1 | 18.06.2020 | 01.09.2020 | geändert | G 2020-048 |
 | Art. 33 Abs. 1, b. | 14.06.2018 | 01.08.2018 | geändert | G 2018-042 |
@@ -747,6 +755,7 @@ G 2014 299
 | Art. A2a-5 Abs. 1, h. | 27.08.2024 | 01.09.2024 | geändert | G 2024-057 |
 | Art. A3-1 | 18.06.2020 | 01.09.2020 | geändert | G 2020-048 |
 | Art. A3-1 | 27.08.2024 | 01.09.2024 | Titel geändert | G 2024-057 |
+| Art. A3-1 Abs. 1, f. | 24.08.2026 | 01.09.2026 | geändert | 2026-054 |
 | Art. A3-1 Abs. 2 | 27.08.2024 | 01.09.2024 | geändert | G 2024-057 |
 | Art. A3-1 Abs. 3 | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
 | Art. A3-1 Abs. 3 | 28.08.2025 | 01.09.2025 | geändert | G 2025-68 |
@@ -758,8 +767,12 @@ G 2014 299
 | Art. A3-2 Abs. 1, c. | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
 | Art. A3-2 Abs. 1, d. | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
 | Art. A3-2 Abs. 1, e. | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
+| Art. A3-2 Abs. 1, e. | 24.08.2026 | 01.09.2026 | geändert | 2026-054 |
 | Art. A3-2 Abs. 2 | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
+| Art. A3-2 Abs. 2 | 24.08.2026 | 01.09.2026 | geändert | 2026-054 |
 | Art. A3-2 Abs. 3 | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
+| Art. A3-2 Abs. 3 | 24.08.2026 | 01.09.2026 | geändert | 2026-054 |
+| Art. A3-2 Abs. 4 | 24.08.2026 | 01.09.2026 | eingefügt | 2026-054 |
 | Art. A3-3 | 27.08.2024 | 01.09.2024 | Titel geändert | G 2024-057 |
 | Art. A3-3 Abs. 1 | 27.08.2024 | 01.09.2024 | geändert | G 2024-057 |
 | Art. A3-3 Abs. 1, a. | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
@@ -769,7 +782,9 @@ G 2014 299
 | Art. A3-3 Abs. 1, e. | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
 | Art. A3-3 Abs. 2 | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
 | Art. A3-3 Abs. 3 | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
+| Art. A3-3 Abs. 3 | 24.08.2026 | 01.09.2026 | geändert | 2026-054 |
 | Art. A3-3 Abs. 4 | 27.08.2024 | 01.09.2024 | eingefügt | G 2024-057 |
+| Art. A3-3 Abs. 4 | 24.08.2026 | 01.09.2026 | geändert | 2026-054 |
 | Titel A4 | 31.08.2023 | 01.01.2024 | geändert | G 2023-084 |
 | Art. A4-1 | 18.06.2020 | 01.09.2020 | geändert | G 2020-048 |
 | Art. A4-1 Abs. 1 | 25.11.2021 | 01.01.2022 | geändert | G 2021-089 |
@@ -863,6 +878,17 @@ G 2014 299
 | 28.08.2025 | 01.09.2025 | Art. A2-1 Abs. 1, a., 5. | eingefügt | G 2025-68 |
 | 28.08.2025 | 01.09.2025 | Art. A2a-2 | Titel geändert | G 2025-68 |
 | 28.08.2025 | 01.09.2025 | Art. A3-1 Abs. 3 | geändert | G 2025-68 |
+| 24.08.2026 | 01.09.2026 | Art. 19 Abs. 1, a. | geändert | 2026-054 |
+| 24.08.2026 | 01.09.2026 | Art. 19 Abs. 1, a.<sup>bis</sup> | eingefügt | 2026-054 |
+| 24.08.2026 | 01.09.2026 | Art. 23 Abs. 1, a. | geändert | 2026-054 |
+| 24.08.2026 | 01.09.2026 | Art. 23 Abs. 1, a.<sup>bis</sup> | eingefügt | 2026-054 |
+| 24.08.2026 | 01.09.2026 | Art. A3-1 Abs. 1, f. | geändert | 2026-054 |
+| 24.08.2026 | 01.09.2026 | Art. A3-2 Abs. 1, e. | geändert | 2026-054 |
+| 24.08.2026 | 01.09.2026 | Art. A3-2 Abs. 2 | geändert | 2026-054 |
+| 24.08.2026 | 01.09.2026 | Art. A3-2 Abs. 3 | geändert | 2026-054 |
+| 24.08.2026 | 01.09.2026 | Art. A3-2 Abs. 4 | eingefügt | 2026-054 |
+| 24.08.2026 | 01.09.2026 | Art. A3-3 Abs. 3 | geändert | 2026-054 |
+| 24.08.2026 | 01.09.2026 | Art. A3-3 Abs. 4 | geändert | 2026-054 |
 
 [^1]: SRL Nr. 520
 [^2]: SR 151.3. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
