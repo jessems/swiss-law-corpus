@@ -3,276 +3,157 @@ jurisdiction: "BE"
 number: "341.12"
 title: "Verordnung über den Vollzug von Electronic Monitoring"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/253500/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262081/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33784"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur l'exécution de la surveillance électronique (OESurvE)
 
-341.12
-
-Ordonnance
-sur l'exécution de la surveillance électronique (OESurvE)
-du 15.09.2021 (état au 01.01.2022)
+du 15.09.2021 (état au 01.09.2026)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 88, alinéa 3 de la Constitution du canton de Berne du 6 juin 1993
-(ConstC)1), l'article 28c du Code civil suisse du 10 décembre 1907 (CC)2) et les
-articles 23q et 23r, alinéa 1 de la loi fédérale du 21 mars 1997 instituant des
-mesures visant au maintien de la sûreté intérieure (LMSI)3),
+
+vu l'article 88, alinéa 3 de la Constitution du canton de Berne du 6 juin 1993 (ConstC)[^1], l'article 28c du Code civil suisse du 10 décembre 1907 (CC)[^2] et les articles 23q et 23r, alinéa 1 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)[^3],
+
 sur proposition de la Direction de la sécurité,
+
 arrête:
 
-1 Champ d'application
-Art. 1
-1
-La présente ordonnance règle l'exécution de la surveillance électronique sur
-la base
-a
-b
+# 1 Champ d'application
 
-de l'article 28c CC,
-des articles 23q et 23r, alinéa 1 LMSI.
+###### Art. 1
 
-2 Organisation et tâches
-Art. 2 Autorité ordonnant la surveillance électronique
-1
-La compétence de l'autorité ordonnant la surveillance électronique découle de
-la législation spéciale.
-2
+<sup>1</sup> La présente ordonnance règle l'exécution de la surveillance électronique sur la base
 
-L'autorité ordonnant la surveillance électronique effectue un examen préalable au sujet de la personne concernée et vérifie si les conditions légales pour
-l'ordre de surveillance électronique sont remplies.
-3
+- a de l'article 28c CC,
+- b des articles 23q et 23r, alinéa 1 LMSI.
 
-Elle est responsable de la légalité de l'ordre de surveillance électronique et
-des charges qui y sont liées.
+# 2 Organisation et tâches
 
-1)
+###### Art. 2 Autorité ordonnant la surveillance électronique
 
-RSB 101.1
-RS 210
-3)
-RS 120
-* Tableaux des modifications à la fin du document
-21-085
-2)
+<sup>1</sup> La compétence de l'autorité ordonnant la surveillance électronique découle de la législation spéciale.
 
-341.12
+<sup>2</sup> L'autorité ordonnant la surveillance électronique effectue un examen préalable au sujet de la personne concernée et vérifie si les conditions légales pour l'ordre de surveillance électronique sont remplies.
 
-2
+<sup>3</sup> Elle est responsable de la légalité de l'ordre de surveillance électronique et des charges qui y sont liées.
 
-Art. 3 Service d'exécution
-1
-L'Office de l'exécution judiciaire exécute la surveillance électronique à la demande de l'autorité qui l'ordonne à titre d'entraide judiciaire dans les cas visés
-à l'article 1, alinéa 1.
-2
+###### Art. 3 Service d'exécution
 
-Il est responsable de la protection des données durant le déroulement de la
-surveillance électronique.
-3
+<sup>1</sup> L'Office de l'exécution judiciaire exécute la surveillance électronique à la demande de l'autorité qui l'ordonne à titre d'entraide judiciaire dans les cas visés à l'article 1, alinéa 1.
 
-Il peut faire appel à des tiers pour l'accomplissement des tâches visées aux
-articles 4 à 9 et les charger du traitement de données personnelles, y compris
-de données personnelles particulièrement dignes de protection.
-4
+<sup>2</sup> Il est responsable de la protection des données durant le déroulement de la surveillance électronique.
 
-Dans le cas où il fait appel à des tiers, il conclut avec eux une convention administrative et les oblige à garantir la protection des données et la sécurité de
-l'information conformément à la présente ordonnance et à la législation sur la
-protection des données.
+<sup>3</sup> Il peut faire appel à des tiers pour l'accomplissement des tâches visées aux articles 4 à 9 et les charger du traitement de données personnelles, y compris de données sensibles. \*
 
-3 Réalisation
-Art. 4 Examen de la possibilité de la surveillance électronique
-1
-Le service d'exécution examine s'il est possible de mettre en place la surveillance électronique pour contrôler les charges imposées par l'autorité qui
-l'ordonne; à cette fin, il vérifie la faisabilité technique et situationnelle.
-2
+<sup>4</sup> Dans le cas où il fait appel à des tiers, il conclut avec eux une convention administrative et les oblige à garantir la protection des données et la sécurité de l'information conformément à la présente ordonnance et à la législation sur la protection des données.
 
-Il établit un rapport à l'intention de l'autorité ordonnant la surveillance électronique.
-3
+# 3 Réalisation
 
-Si la mise en place de la surveillance électronique n'est pas possible ou n'est
-objectivement pas faisable, le service d'exécution rejette la demande après
-avoir consulté l'autorité ordonnant la surveillance électronique.
-Art. 5 Installation
-1
-Le service d'exécution de la surveillance électronique installe les appareils
-techniques auprès de la personne concernée conformément aux directives de
-l'autorité ordonnant la surveillance électronique.
-2
+###### Art. 4 Examen de la possibilité de la surveillance électronique
 
-Il est responsable de l'installation et de la programmation correctes de la surveillance électronique.
-Art. 6 Surveillance
-1
-Le service d'exécution de la surveillance électronique contrôle que les
-charges soient respectées conformément aux directives de l'autorité ordonnant
-la surveillance électronique.
+<sup>1</sup> Le service d'exécution examine s'il est possible de mettre en place la surveillance électronique pour contrôler les charges imposées par l'autorité qui l'ordonne; à cette fin, il vérifie la faisabilité technique et situationnelle.
 
-3
+<sup>2</sup> Il établit un rapport à l'intention de l'autorité ordonnant la surveillance électronique.
 
-341.12
+<sup>3</sup> Si la mise en place de la surveillance électronique n'est pas possible ou n'est objectivement pas faisable, le service d'exécution rejette la demande après avoir consulté l'autorité ordonnant la surveillance électronique.
 
-2
+###### Art. 5 Installation
 
-La surveillance effectuée par le service d'exécution de la surveillance électronique est passive, sous réserve de dispositions fédérales contraires, et comprend les caractéristiques suivantes:
-a
-b
-c
-d
-e
+<sup>1</sup> Le service d'exécution de la surveillance électronique installe les appareils techniques auprès de la personne concernée conformément aux directives de l'autorité ordonnant la surveillance électronique.
 
-examen rétrospectif du respect des charges,
-interventions durant les heures de bureau usuelles,
-interventions limitées pendant les fins de semaine dans des cas exceptionnels,
-pas de surveillance en temps réel ni de surveillance 24 heures sur 24,
-pas d'alarme immédiate de la Police cantonale.
+<sup>2</sup> Il est responsable de l'installation et de la programmation correctes de la surveillance électronique.
 
-Art. 7 Obligation d'informer et mesures
-1
-Dans le cadre de l'exécution de la surveillance électronique, le service d'exécution est tenu de rapporter les faits importants à l'autorité ordonnant la surveillance électronique et, dans les cas visés à l'article 1, alinéa 1, lettre b, à la
-Police cantonale.
-2
+###### Art. 6 Surveillance
 
-Sont en particulier considérés comme des faits importants
+<sup>1</sup> Le service d'exécution de la surveillance électronique contrôle que les charges soient respectées conformément aux directives de l'autorité ordonnant la surveillance électronique.
 
-a
+<sup>2</sup> La surveillance effectuée par le service d'exécution de la surveillance électronique est passive, sous réserve de dispositions fédérales contraires, et comprend les caractéristiques suivantes:
 
-toute violation des charges liées à l'exécution de la surveillance électronique prononcées par l'autorité ordonnant la surveillance électronique,
-b
-les événements déterminés par l'autorité ordonnant la surveillance électronique ou par le service d'exécution.
-3
-L'autorité ordonnant la surveillance électronique décide
-a
-b
+- a examen rétrospectif du respect des charges,
+- b interventions durant les heures de bureau usuelles,
+- c interventions limitées pendant les fins de semaine dans des cas exceptionnels,
+- d pas de surveillance en temps réel ni de surveillance 24 heures sur 24,
+- e pas d'alarme immédiate de la Police cantonale.
 
-des charges, des mesures ou des sanctions supplémentaires à ordonner,
-de la fin ou de l'interruption de la surveillance électronique.
+###### Art. 7 Obligation d'informer et mesures
 
-Art. 8 Désinstallation
-1
-Le service d'exécution désinstalle la surveillance électronique
-a
-b
+<sup>1</sup> Dans le cadre de l'exécution de la surveillance électronique, le service d'exécution est tenu de rapporter les faits importants à l'autorité ordonnant la surveillance électronique et, dans les cas visés à l'article 1, alinéa 1, lettre b, à la Police cantonale.
 
-sur demande de l'autorité ordonnant la surveillance électronique,
-à la fin de la durée de surveillance ordonnée.
+<sup>2</sup> Sont en particulier considérés comme des faits importants
 
-Art. 9 Dispositions complémentaires
-1
-Au surplus, l'article 103 de l'ordonnance du 22 août 2018 sur l'exécution judiciaire (OEJ)4) relatif à l'exécution de la surveillance électronique est applicable
-par analogie, dans la mesure où la législation spéciale n'en dispose pas autrement.
+- a toute violation des charges liées à l'exécution de la surveillance électronique prononcées par l'autorité ordonnant la surveillance électronique,
+- b les événements déterminés par l'autorité ordonnant la surveillance électronique ou par le service d'exécution.
 
-4)
+<sup>3</sup> L'autorité ordonnant la surveillance électronique décide
 
-RSB 341.11
+- a des charges, des mesures ou des sanctions supplémentaires à ordonner,
+- b de la fin ou de l'interruption de la surveillance électronique.
 
-341.12
+###### Art. 8 Désinstallation
 
-4
+<sup>1</sup> Le service d'exécution désinstalle la surveillance électronique
 
-4 Protection des données et sécurité de l'information
-Art. 10
-1
-Lors de l'exécution de la surveillance électronique, les dispositions de la législation sur la protection des données et les articles 23 ss de la loi du 23 janvier
-2018 sur l'exécution judiciaire (LEJ)5) et 126 ss OEJ s'appliquent.
-2
+- a sur demande de l'autorité ordonnant la surveillance électronique,
+- b à la fin de la durée de surveillance ordonnée.
 
-Les dispositions contraires de la législation spéciale sont réservées.
+###### Art. 9 Dispositions complémentaires
 
-3
+<sup>1</sup> Au surplus, l'article 103 de l'ordonnance du 22 août 2018 sur l'exécution judiciaire (OEJ)[^4] relatif à l'exécution de la surveillance électronique est applicable par analogie, dans la mesure où la législation spéciale n'en dispose pas autrement.
 
-L'autorité ordonnant la surveillance électronique communique au service
-d'exécution des informations et des données personnelles, y compris des données personnelles particulièrement dignes de protection, dans la mesure où
-cela est impérativement nécessaire à l'exécution de la surveillance électronique.
+# 4 Protection des données et sécurité de l'information
 
-5 Coûts
-Art. 11
-1
-L'autorité ordonnant la surveillance électronique, ou la Police cantonale dans
-les cas visés à l'article 1, alinéa 1, lettre b, indemnise le service d'exécution
-pour les frais de matériel et de personnel engendrés par l'exécution de la surveillance électronique.
-2
+###### Art. 10
 
-Les frais de personnel sont calculés en fonction du temps requis et selon les
-taux horaires prévus dans l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (ordonnance sur les émoluments; OEmo)6).
-Ils peuvent être fixés de façon forfaitaire.
-3
+<sup>1</sup> Lors de l'exécution de la surveillance électronique, les dispositions de la législation sur la protection des données et les articles 23 ss de la loi du 23 janvier 2018 sur l'exécution judiciaire (LEJ)[^5] et 126 ss OEJ s'appliquent.
 
-L'autorité ordonnant la surveillance électronique, ou la Police cantonale dans
-les cas visés à l'article 1, alinéa 1, lettre b, et le service d'exécution règlent les
-détails dans une convention.
+<sup>2</sup> Les dispositions contraires de la législation spéciale sont réservées.
 
-6 Dispositions transitoires et dispositions finales
-Art. 12 Application des articles 23q et 23r, alinéa 1 LMSI
-1
-L'article 1, alinéa 1, lettre b ne sera applicable qu'à partir d'une date ultérieure
-qui sera arrêtée par le Conseil-exécutif.
+<sup>3</sup> L'autorité ordonnant la surveillance électronique communique au service d'exécution des informations et des données personnelles, y compris des données sensibles, dans la mesure où cela est impérativement nécessaire à l'exécution de la surveillance électronique. \*
 
-5)
-6)
+# 5 Coûts
 
-RSB 341.1
-RSB 154.21
+###### Art. 11
 
-5
+<sup>1</sup> L'autorité ordonnant la surveillance électronique, ou la Police cantonale dans les cas visés à l'article 1, alinéa 1, lettre b, indemnise le service d'exécution pour les frais de matériel et de personnel engendrés par l'exécution de la surveillance électronique.
 
-341.12
+<sup>2</sup> Les frais de personnel sont calculés en fonction du temps requis et selon les taux horaires prévus dans l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (ordonnance sur les émoluments; OEmo)[^6]. Ils peuvent être fixés de façon forfaitaire.
 
-Art. 13 Entrée en vigueur et durée de validité
-1
-La présente ordonnance entre en vigueur le 1er janvier 2022 et est valable jusqu'au 31 décembre 2026.
+<sup>3</sup> L'autorité ordonnant la surveillance électronique, ou la Police cantonale dans les cas visés à l'article 1, alinéa 1, lettre b, et le service d'exécution règlent les détails dans une convention.
 
-Berne, le 15 septembre 2021
+# 6 Dispositions transitoires et dispositions finales
 
-Au nom du Conseil-exécutif,
-la présidente: Simon
-le chancelier: Auer
+###### Art. 12 Application des articles 23q et 23r, alinéa 1 LMSI
 
-341.12
+<sup>1</sup> L'article 1, alinéa 1, lettre b ne sera applicable qu'à partir d'une date ultérieure qui sera arrêtée par le Conseil-exécutif.
 
-6
+###### Art. 13 Entrée en vigueur et durée de validité
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2022 et est valable jusqu'au 31 décembre 2026.
+
+Berne, le 15 septembre 2021 Au nom du Conseil-exécutif, la présidente: Simon le chancelier: Auer
 
 Tableau des modifications par date de décision
-Décision
-15.09.2021
 
-Entrée en vigueur
-01.01.2022
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-21-085
-
-7
-
-341.12
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 15.09.2021 | 01.01.2022 | Texte législatif | première version | 21-085 |
+| 24.06.2026 | 01.09.2026 | Art. 3 al. 3 | modifié | 26-047 |
+| 24.06.2026 | 01.09.2026 | Art. 10 al. 3 | modifié | 26-047 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 15.09.2021 | 01.01.2022 | première version | 21-085 |
+| Art. 3 al. 3 | 24.06.2026 | 01.09.2026 | modifié | 26-047 |
+| Art. 10 al. 3 | 24.06.2026 | 01.09.2026 | modifié | 26-047 |
 
-Texte législatif
-
-15.09.2021
-
-Entrée en vigueur
-01.01.2022
-
-Modification
-
-Référence ROB
-
-première version
-
-21-085
+[^1]: RSB 101.1
+[^2]: RS 210
+[^3]: RS 120
+[^4]: RSB 341.11
+[^5]: RSB 341.1
+[^6]: RSB 154.21
