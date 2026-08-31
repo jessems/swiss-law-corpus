@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2026-07-04"
-source: "https://www.lexfind.ch/tolv/261189/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262181/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31663"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 05: Loi sur les eaux (LEaux-GE)
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 1er septembre 2026
 
 Loi sur les eaux
 (LEaux-GE)
@@ -1241,9 +1241,10 @@ au moyen des ressources à sa disposition.
 Art. 92
 Utilité publique
 Le fonds est déclaré d’utilité publique et exonéré de tous les impôts directs, cantonaux ou communaux.
-Art. 93
-Organisation et régime juridique
-L’organisation, les modalités de fonctionnement et la surveillance du fonds sont réglées par le Conseil d’Etat.
+Art. 93(1) Organisation et régime juridique
+1 L’organisation, les modalités de fonctionnement et la surveillance du fonds sont définies par ses statuts.
+2 Pour le surplus, la loi sur les institutions autonomes communales et intercommunales de droit public, du 11
+décembre 2025, est applicable.
 
 Titre V
 
@@ -1279,11 +1280,11 @@ b) obstruer ou porter atteinte d’une autre manière aux systèmes d’évacuat
 c) déplacer, enlever ou détériorer des instruments ou installations de mesures et de surveillance des eaux;
 d) détériorer ou déplacer des ouvrages ou parties d’ouvrages de protection établis dans le lac, les cours d’eau
 ou sur leurs rives;
-e) faire, sans autorisation préalable de l’autorité compétente, des constructions, des dépôts ou déblais de
-matériaux et dresser des clôtures dans le lac, les cours d’eau ou sur leurs rives;
 Source SILGENEVE PUBLIC, 19
 
 rsGE L 2 05: Loi sur les eaux (LEaux-GE)
+e) faire, sans autorisation préalable de l’autorité compétente, des constructions, des dépôts ou déblais de
+matériaux et dresser des clôtures dans le lac, les cours d’eau ou sur leurs rives;
 f) faire, sans autorisation préalable, des excavations pouvant porter préjudice aux eaux ainsi qu’aux rives ou
 au régime des cours d’eau;
 g) modifier, sans autorisation préalable, la topographie du lac, des cours d’eau ou de leurs rives ou porter
@@ -1342,13 +1343,13 @@ Art. 103 Responsabilités
 L’exécution des décisions du département ne libère pas les personnes concernées de leurs responsabilités
 pour les dommages causés à des tiers ou aux eaux, avant, pendant ou après l’exécution des travaux, ni ne les
 libère des conséquences civiles, pénales ou administratives qu’elles peuvent encourir.
+Source SILGENEVE PUBLIC, 20
+
+rsGE L 2 05: Loi sur les eaux (LEaux-GE)
 
 Chapitre III
 
 Sanctions
-Source SILGENEVE PUBLIC, 20
-
-rsGE L 2 05: Loi sur les eaux (LEaux-GE)
 
 Art. 104 Amendes administratives
 1 Est passible d’une amende administrative allant de 100 francs à 100 000 francs toute contrevenante ou tout
@@ -1413,12 +1414,10 @@ Plans régionaux d’évacuation des eaux
 4 Les mesures fixées par les plans régionaux d’évacuation des eaux encore non réalisées lors de l’entrée en
 vigueur de la loi restent valides jusqu’à leur intégration formelle dans les schémas de protection,
 d’aménagement et de gestion des eaux correspondants, afin de garantir leur exécution.
-Installations privées d’approvisionnement en eau potable
 Source SILGENEVE PUBLIC, 21
 
 rsGE L 2 05: Loi sur les eaux (LEaux-GE)
-5 L’article 49,
-
+Installations privées d’approvisionnement en eau potable
 alinéa 2, ne s’applique pas aux projets de construction ou de rénovation de bâtiments pour
 lesquels une requête en autorisation de construire a été déposée avant l’entrée en vigueur de la présente loi.
 Tarification transitoire de l’eau potable
@@ -1437,6 +1436,7 @@ Gestion transitoire du financement du réseau secondaire
 9 Le fonds verse aux communes concernées le solde des amortissements des investissements afférents à la
 réalisation, à l’extension et à la transformation du réseau secondaire réalisés avant le 1 er janvier 2015, dont
 l’échéance est postérieure à l’entrée en vigueur de la présente loi.
+5 L’article 49,
 
 RSG
 
@@ -1444,7 +1444,8 @@ Intitulé
 
 L 2 05
 L sur les eaux
-Modification : néant
+Modification :
+1. n.t. : 93
 
 Date
 d'adoption
@@ -1455,5 +1456,9 @@ vigueur
 19.03.2026
 
 04.07.2026
+
+11.12.2025
+
+01.09.2026
 
 Source SILGENEVE PUBLIC, 22
