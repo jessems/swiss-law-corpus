@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.051"
 title: "Verordnung über die Gemeinderegistersysteme-Plattform"
 lang: "fr"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/260740/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/263535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la plate-forme des systèmes des registres communaux (O GERES)
-du 20.01.2021 (état au 01.02.2024)
+du 20.01.2021 (état au 01.09.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 7, 8, 10, 12, 13, alinéa 2, 16 et 17 à 22 de la loi du 10 mars 2020
@@ -36,8 +36,7 @@ sens de l'article 4, alinéa 1, lettre b LFDP.
 Art. 2 Champ d'application
 1
 La présente ordonnance s'applique aux autorités au sens de l'article 2, alinéa
-6 et à leurs mandataires au sens de l'article 16 de la loi du 19 février 1986 sur
-la protection des données (LCPD)4).
+1, lettre i et aux tiers qu'elles mandatent au sens de l'article 12 de la loi cantonale du 3 décembre 2025 sur la protection des données (LCPD)4). *
 2
 
 Les autorités et leurs mandataires sont soit transmetteurs ou transmetteuses,
@@ -148,20 +147,18 @@ au sens des articles 3 et 4 LES et de l'article 12 LEI. *
 Elle contient les caractères suivants sur les personnes mentionnées à l'alinéa 1:
 a
 b
-c
-d
-e
-f
-
-10)
 
 les caractères énoncés aux articles 6 et 7 LHR,
 les caractères énoncés à l'article 8 en relation avec l'article 49 de l'ordonnance fédérale du 28 avril 2004 sur l'état civil (OEC)10),
+c
 la langue de correspondance conformément à l'article 6 de la Constitution
 cantonale du 6 juin 1993 (ConstC)11),
-le blocage d'adresses et de renseignements selon l'article 13 LCPD,
-la communication limitée de données selon l'article 14 LCPD,
+d * le blocage d'adresses et de renseignements selon l'article 34 LCPD,
+e * la communication limitée de données selon l'article 14, alinéa 3 LCPD,
+f
 la saisie des documents d'identité et autres documents officiels selon l'article 237, alinéa 2, lettre b du Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP)12),
+
+10)
 
 RS 211.112.2
 RSB 101.1
@@ -182,32 +179,28 @@ La plate-forme GERES permet d'interroger ou d'annoncer des données relatives à
 2
 
 Grâce à l'historisation, la plate-forme GERES permet d'afficher les annonces
-d'événements antérieurs, dans la limite de celles des cinq années précédant la
-plus récente.
-Art. 9 Données personnelles particulièrement dignes de protection
+d'événements antérieurs, depuis le 1er janvier 2010 au plus tôt. *
+Art. 9 Données sensibles *
 1
-La plate-forme GERES héberge les données personnelles et les caractères
-particulièrement dignes de protection suivants (art. 3 LCPD):
+La plate-forme GERES héberge les données et les caractères sensibles suivants (art. 2, al. 1, lit. c LCPD): *
 a
-b
-c
-d
-e
-f
 
 l'appartenance à une Eglise nationale ou à une communauté religieuse
 reconnue de droit public (confession),
+b
 la saisie des documents d'identité et autres documents officiels,
+c
 les parents nourriciers,
+d
 la curatelle de portée générale,
-la tutelle,
+e * la tutelle,
+f
 l'identificateur de la relation avec l'APEA.
-
 Art. 10 Fonctionnalités
 1
 La plate-forme GERES dispose de fonctionnalités permettant un profilage ou
-l'édition de données personnelles particulièrement dignes de protection sous
-une autre forme. Ces fonctionnalités sont les suivantes:
+l'édition de données sensibles sous une autre forme. Ces fonctionnalités sont
+les suivantes: *
 a
 b
 c
@@ -217,8 +210,6 @@ f
 g
 h
 
-13)
-
 historisation des événements;
 affichage des personnes vivant dans le même ménage;
 identité de l'époux ou de l'épouse;
@@ -227,42 +218,38 @@ identité de la personne exerçant la tutelle;
 identité de la personne exerçant la curatelle de portée générale;
 identité de la personne titulaire d'un mandat pour cause d'inaptitude;
 mention de la saisie des documents d'identité et autres documents officiels.
+2
+Les autres fonctionnalités sont énumérées et décrites à l'annexe 2.
+13)
+
 RSB 122.161
 
 5
-2
 
 152.051
-Les autres fonctionnalités sont énumérées et décrites à l'annexe 2.
 
 Art. 11 Nécessité impérative
 1
-Le traitement de données personnelles particulièrement dignes de protection
-et l'utilisation des fonctionnalités sont autorisés à la condition qu'ils soient impérativement nécessaires à l'accomplissement des tâches légales (art. 5, al. 4
-LFDP).
+Le traitement de données sensibles et l'utilisation des fonctionnalités sont autorisés à la condition qu'ils soient impérativement nécessaires à l'accomplissement des tâches légales (art. 5, al. 4 LFDP). *
 Art. 12 Profil de base
 1
 La plate-forme GERES dispose d'un profil de base regroupant les caractères
 figurant à l'annexe 1.
 2
 
-a
-b
-c
-
 Le profil de base
-ne comprend aucune fonctionnalité permettant un profilage ou l'édition de
-données personnelles particulièrement dignes de protection sous une
-autre forme;
-est accessible à toutes les autorités ayant besoin de ces données personnelles pour accomplir leurs tâches légales;
-n'indique les personnes dont la communication des données est limitée
-conformément à l'article 14 LCPD qu'aux autorités habilitées par la loi.
 
+a * ne comprend aucune fonctionnalité permettant un profilage ou l'édition de
+données sensibles sous une autre forme;
+b
+est accessible à toutes les autorités ayant besoin de ces données personnelles pour accomplir leurs tâches légales;
+c * n'indique les personnes dont la communication des données est limitée
+conformément à l'article 14, alinéa 3 LCPD qu'aux autorités habilitées par
+la loi.
 Art. 13 Profils standard
 1
 La plate-forme GERES dispose de profils standard pouvant comprendre des
-caractères personnels particulièrement dignes de protection ou des profils de
-personnes générés à l'aide de fonctionnalités.
+caractères sensibles ou des profils de personnes générés à l'aide de fonctionnalités. *
 2
 
 Les profils standard comprennent les caractères figurant à l'annexe 1.
@@ -270,15 +257,16 @@ Les profils standard comprennent les caractères figurant à l'annexe 1.
 3
 
 Ils n'indiquent les personnes dont la communication des données est limitée
-conformément à l'article 14 LCPD qu'aux autorités habilitées par la loi.
+conformément à l'article 14, alinéa 3 LCPD qu'aux autorités habilitées par la
+loi. *
 Art. 14 Utilisation systématique du NAVS
 1
 Les autorités sont autorisées à utiliser systématiquement le NAVS comme numéro d'identification des personnes, à condition qu'elles en aient besoin pour
 accomplir leurs tâches légales.
 Art. 15 Blocages et limitations de la communication de données
 1
-Les blocages d'adresses et de renseignements au sens de l'article 13 LCPD
-vis-à-vis des particuliers sont mentionnés sur la plate-forme GERES.
+Les blocages d'adresses et de renseignements au sens de l'article 34 LCPD
+vis-à-vis des particuliers sont mentionnés sur la plate-forme GERES. *
 
 152.051
 
@@ -287,7 +275,8 @@ vis-à-vis des particuliers sont mentionnés sur la plate-forme GERES.
 2
 
 Les données personnelles dont la communication est limitée conformément à
-l'article 14 LCPD ne sont pas communiquées aux autorités, ni à leurs mandataires ou à leurs systèmes en procédure d'appel ou en procédure d'annonce.
+l'article 14, alinéa 3 LCPD ne sont pas communiquées aux autorités, ni à leurs
+mandataires ou à leurs systèmes en procédure d'appel ou en procédure d'annonce. *
 Art. 16 Accès malgré la communication limitée des données
 1
 Les autorités suivantes ont accès à la plate-forme GERES en procédure d'appel ou en procédure d'annonce, soit directement soit via leurs propres systèmes, même en cas de communication limitée des données:
@@ -321,21 +310,22 @@ de la protection des données (SIPD) de la plate-forme GERES, conformément
 
 a
 b
+c
 
 L'OIO
-
 définit les mesures de SIPD à mettre en place dans un plan SIPD;
 édicte les instructions ou décisions techniques de mise en œuvre des mesures de SIPD et conclut les contrats nécessaires;
-c
 veille à ce que les utilisateurs et utilisatrices de la plate-forme GERES
 soient formés correctement.
-3
-La mise en œuvre des mesures de SIPD est périodiquement contrôlée par
-audits réalisés par des tiers externes.
 
 7
 
 152.051
+
+3
+
+La mise en œuvre des mesures de SIPD est périodiquement contrôlée par
+audits réalisés par des tiers externes.
 
 3.2 Réglementation et gestion des droits d'accès
 Art. 18 Forme et champ d'application
@@ -369,8 +359,6 @@ a
 b
 c
 d
-e
-f
 14)
 15)
 
@@ -380,9 +368,6 @@ d'accès;
 les mandataires disposant d'un droit d'accès;
 le but du traitement de données selon les lettres a et b,
 les fonctions des autorités ou de leurs mandataires habilitant à l'accès;
-les systèmes des autorités ou de leurs mandataires disposant d'un droit
-d'accès;
-l'attribution du profil de base ou des profils standard par fonction ou système;
 RSB 170.11
 RSB 410.11
 
@@ -390,10 +375,15 @@ RSB 410.11
 
 8
 
-g
-h
+e
 
+les systèmes des autorités ou de leurs mandataires disposant d'un droit
+d'accès;
+f
+l'attribution du profil de base ou des profils standard par fonction ou système;
+g
 l'attribution des fonctionnalités par fonction ou système;
+h
 les fonctions des autorités ou mandataires habilitant à demander la création, la modification ou la suppression d'un compte d'utilisateur.
 2
 Seuls les responsables d'une unité administrative, d'une section, d'un service
@@ -401,8 +391,7 @@ ou d'un domaine d'une autorité ou de mandataires peuvent être habilités à de
 l'alinéa 1, lettre h pour les fonctions ou systèmes relevant de leur responsabilité.
 Art. 20 Procédure
 1
-Avant d'être édictée et avant toute révision, la règlementation des droits d'accès doit être soumise, pour avis, à l'autorité de surveillance de la protection des
-données compétente (art. 11, al. 1 LFDP). La date de l'avis doit être mentionnée dans la règlementation.
+Avant d'être édictée et avant toute révision, la règlementation des droits d'accès doit être soumise, pour avis, à l'autorité de protection des données compétente (art. 11, al. 1 LFDP). La date de l'avis doit être mentionnée dans la règlementation. *
 2
 
 Une fois que la règlementation des droit d'accès ou sa révision est entrée en
@@ -425,20 +414,20 @@ Art. 22 Règles spéciales de traitement
 Les règles spéciales de traitement suivantes s'appliquent aux autorités de
 groupes de personnes sans limite territoriale précise selon l'article 8, alinéa 1:
 a
-b
-c
 
 communes bourgeoises,
-autorité bourgeoisiale de protection de l'enfant et de l'adulte,
-paroisses et paroisses générales, dont les frontières ne suivent pas celles
-des communes municipales.
 
 9
 
 152.051
 
-2
+b
+c
 
+autorité bourgeoisiale de protection de l'enfant et de l'adulte,
+paroisses et paroisses générales, dont les frontières ne suivent pas celles
+des communes municipales.
+2
 Ces autorités sont exclusivement autorisées à traiter les données personnelles concernant les membres de leur groupe. Elles doivent procéder de la
 manière suivante:
 a
@@ -605,10 +594,10 @@ Il transmet aux autorités habilitées les données personnelles figurant sur la
 plate-forme GERES, dans le respect du droit fédéral et de la législation spéciale.
 Art. 32 Communication de données
 1
-Dans le cadre de l'assistance administrative selon l'article 10 LCPD, l’OIO
+Dans le cadre de l'assistance administrative selon l'article 14 LCPD, l’OIO
 peut, au cas par cas, communiquer des données personnelles provenant de la
 plate-forme GERES à des fins de recherche, d'élaboration de la jurisprudence,
-de statistiques ou de planification conformément à l'article 15 LCPD.
+de statistiques ou de planification conformément à l'article 17 LCPD. *
 2
 
 Toute communication de données intervenant plusieurs fois dans l'année ou
@@ -939,6 +928,12 @@ Décision
 06.12.2023
 06.12.2023
 06.12.2023
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 
 Entrée en vigueur
 01.03.2021
@@ -976,6 +971,12 @@ Entrée en vigueur
 01.02.2024
 01.02.2024
 01.02.2024
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 
 Elément
 
@@ -1018,6 +1019,12 @@ Art. 37 al. 1
 Art. 37 al. 1, a
 Art. 37 al. 1, b
 Art. 38 al. 2
+Art. 2 al. 1
+Art. 7 al. 2, d
+Art. 7 al. 2, e
+Art. 8 al. 2
+Art. 9
+Art. 9 al. 1
 
 première version
 modifié
@@ -1054,6 +1061,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
 
 21-006
 23-068
@@ -1071,6 +1084,311 @@ modifié
 24-009
 24-009
 24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+24-009
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+
+152.051
+Décision
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+
+20
+Entrée en vigueur
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 9 al. 1, e
+Art. 10 al. 1
+Art. 11 al. 1
+Art. 12 al. 2, a
+Art. 12 al. 2, c
+Art. 13 al. 1
+Art. 13 al. 3
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 20 al. 1
+Art. 32 al. 1
+Annexe 02
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+Contenu modifié
+
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+
+21
+
+152.051
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+Préambule
+Art. 2 al. 1
+Art. 7 al. 1
+Art. 7 al. 2, d
+Art. 7 al. 2, e
+Art. 7 al. 2, g
+Art. 8 al. 2
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 1, e
+Art. 10 al. 1
+Art. 11 al. 1
+Art. 12 al. 2, a
+Art. 12 al. 2, c
+Art. 13 al. 1
+Art. 13 al. 3
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 18 al. 1
+Art. 20 al. 1
+Art. 32 al. 1
+Art. 33 al. 1
+Art. 33 al. 2, a
+Art. 33 al. 2, b
+Art. 33 al. 2, c
+Titre 5.2
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 35 al. 1, a
+Art. 35 al. 1, b
+Art. 36
+Art. 36 al. 1
+Art. 36 al. 1, a
+Art. 36 al. 1, b
+Art. 36 al. 1, c
+Art. 36 al. 1, d
+Art. 36 al. 1, e
+Art. 36 al. 1, f
+Art. 36 al. 1, g
+
+20.01.2021
+06.12.2023
+24.06.2026
+06.12.2023
+24.06.2026
+24.06.2026
+06.12.2023
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+25.10.2023
+24.06.2026
+24.06.2026
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+
+Entrée en vigueur
+01.03.2021
+01.02.2024
+01.09.2026
+01.02.2024
+01.09.2026
+01.09.2026
+01.02.2024
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.01.2024
+01.09.2026
+01.09.2026
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+
+21-006
+24-009
+26-047
+24-009
+26-047
+26-047
+24-009
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+23-068
+26-047
+26-047
 24-009
 24-009
 24-009
@@ -1093,37 +1411,12 @@ modifié
 
 152.051
 
-20
+22
 
-Tableau des modifications par disposition
 Elément
 
 Décision
 
-Texte législatif
-Préambule
-Art. 7 al. 1
-Art. 7 al. 2, g
-Art. 18 al. 1
-Art. 33 al. 1
-Art. 33 al. 2, a
-Art. 33 al. 2, b
-Art. 33 al. 2, c
-Titre 5.2
-Art. 34 al. 1
-Art. 34 al. 2
-Art. 34 al. 3
-Art. 35 al. 1, a
-Art. 35 al. 1, b
-Art. 36
-Art. 36 al. 1
-Art. 36 al. 1, a
-Art. 36 al. 1, b
-Art. 36 al. 1, c
-Art. 36 al. 1, d
-Art. 36 al. 1, e
-Art. 36 al. 1, f
-Art. 36 al. 1, g
 Art. 36 al. 1, h
 Art. 36 al. 1, i
 Art. 36 al. 1, k
@@ -1135,12 +1428,8 @@ Art. 37 al. 1
 Art. 37 al. 1, a
 Art. 37 al. 1, b
 Art. 38 al. 2
+Annexe 02
 
-20.01.2021
-06.12.2023
-06.12.2023
-06.12.2023
-25.10.2023
 06.12.2023
 06.12.2023
 06.12.2023
@@ -1152,32 +1441,9 @@ Art. 38 al. 2
 06.12.2023
 06.12.2023
 06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
+24.06.2026
 
 Entrée en vigueur
-01.03.2021
-01.02.2024
-01.02.2024
-01.02.2024
-01.01.2024
 01.02.2024
 01.02.2024
 01.02.2024
@@ -1189,54 +1455,12 @@ Entrée en vigueur
 01.02.2024
 01.02.2024
 01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
+01.09.2026
 
 Modification
 
 Référence ROB
 
-première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
 abrogé
 abrogé
 abrogé
@@ -1248,12 +1472,8 @@ modifié
 modifié
 modifié
 modifié
+Contenu modifié
 
-21-006
-24-009
-24-009
-24-009
-23-068
 24-009
 24-009
 24-009
@@ -1265,25 +1485,7 @@ modifié
 24-009
 24-009
 24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
-24-009
+26-047
 
 1.9
 
@@ -1823,7 +2025,7 @@ Annexe 2 à l’article 10 O GERES
 
 152.051-A2
 
-(état au 01.03.21)
+(état au 01.09.2026)
 Fonctionnalités de la plate-forme GERES
 N°
 
@@ -1847,7 +2049,7 @@ Historisation
 
 Afficher les événements et leur modification par personne
 
-Par année, 5 dernières années au plus
+Par année, depuis le 1er janvier 2010 au plus tôt
 
 3.
 
@@ -1894,8 +2096,7 @@ Une, plusieurs, toutes
 
 8.
 
-Statut des personnes (active,
-partie, décédée)
+Statut des personnes (active, partie, décédée)
 
 Personne domiciliée dans la commune municipale, l'ayant
 quittée ou décédée

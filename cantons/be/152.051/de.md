@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.051"
 title: "Verordnung über die Gemeinderegistersysteme-Plattform"
 lang: "de"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/260740/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/263535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gemeinderegistersysteme-Plattform (GERES V)
-vom 20.01.2021 (Stand 01.02.2024)
+vom 20.01.2021 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 7, 8, 10, 12, 13 Absatz 2, 16, 17 bis 22 des Gesetzes
@@ -36,9 +36,8 @@ Die GERES-Plattform ist eine zentrale Personendatensammlung im Sinne
 von Artikel 4 Absatz 1 Buchstabe b PDSG.
 Art. 2 Geltungsbereich
 1
-Diese Verordnung gilt für die Behörden nach Artikel 2 Absatz 6 sowie deren
-Beauftragten nach Artikel 16 des Datenschutzgesetzes vom 19. Februar 1986
-(KDSG)4).
+Diese Verordnung gilt für die Behörden nach Artikel 2 Absatz 1 Buchstabe i
+sowie deren beauftragte Dritte nach Artikel 12 des Kantonalen Datenschutzgesetzes vom 3. Dezember 2025 (KDSG)4). *
 2
 
 Die Behörden und Beauftragten sind entweder Lieferantinnen und Lieferanten
@@ -137,22 +136,20 @@ Die GERES-Plattform beinhaltet zu den in Absatz 1 genannten Personen die
 folgenden Merkmale:
 a
 b
-c
-d
-e
-f
-
-10)
 
 Merkmale nach Artikel 6 und 7 RHG,
 Merkmale nach Artikel 8 in Verbindung mit Artikel 49 der eidgenössischen
 Zivilstandsverordnung vom 28. April 2004 (ZStV)10),
+c
 Korrespondenzsprache nach Artikel 6 Kantonsverfassung vom 6. Juni
 1993 (KV)11),
-Adress- und Auskunftssperre nach Artikel 13 KDSG,
-Einschränkung der Datenbekanntgabe nach Artikel 14 KDSG,
+d * Adress- und Auskunftssperre nach Artikel 34 KDSG,
+e * Einschränkung der Datenbekanntgabe nach Artikel 14 Absatz 3 KDSG,
+f
 Ausweis- und Schriftensperre nach Artikel 237 Absatz 2 Buchstabe b der
 Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)12),
+
+10)
 
 SR 211.112.2
 BSG 101.1
@@ -174,29 +171,26 @@ Kirchgemeinde, als Kombination verschiedener Einwohner- oder Kirchgemeinden oder
 2
 
 Die GERES-Plattform ermöglicht aufgrund der Historisierung die Darstellung
-der früheren Ereignismeldungen, maximal über die letzten fünf Jahre seit der
-jüngsten Ereignismeldung.
-Art. 9 Besonders schützenswerte Personendaten
+der früheren Ereignismeldungen, maximal ab dem 1. Januar 2010. *
+Art. 9 Besonders schützenswerte Personendaten *
 1
 In der GERES-Plattform werden die folgenden besonders schützenswerten
-Personendaten bzw. Merkmale geführt (Art. 3 KDSG):
+Personendaten bzw. Merkmale geführt (Art. 2 Abs. 1 Bst. c KDSG): *
 a
-b
-c
-d
-e
-f
 
 die Zugehörigkeit zu einer Landeskirche oder einer öffentlich-rechtlich anerkannten Religionsgemeinschaft (Konfession),
+b
 Ausweis- und Schriftensperre,
+c
 Pflegeeltern,
+d
 umfassende Beistandschaft,
-Vormund oder Vormundin,
+e * Vormundin oder Vormund,
+f
 Identifikator der KESB-Beziehung.
-
 Art. 10 Funktionalitäten
 1
-Die GERES-Plattform umfasst folgende Funktionalitäten, die ein Profiling ermöglichen oder in anderer Form besonders schützenswerte Personendaten erzeugen können:
+Die GERES-Plattform umfasst folgende Funktionalitäten, die ein Profiling ermöglichen oder in anderer Form besonders schützenswerte Personendaten erzeugen können: *
 a
 b
 c
@@ -227,27 +221,24 @@ BSG 122.161
 Art. 11 Zwingende Erforderlichkeit
 1
 Die Bearbeitung von besonders schützenswerten Personendaten und der
-Einsatz der Funktionalitäten sind zulässig, soweit es die Erfüllung der gesetzlichen Aufgaben zwingend erfordert (Art. 5 Abs. 4 PDSG).
+Einsatz der Funktionalitäten sind zulässig, soweit es die Erfüllung der gesetzlichen Aufgaben zwingend erfordert (Art. 5 Abs. 4 PDSG). *
 Art. 12 Basisprofil
 1
 Die GERES-Plattform verfügt über ein Basisprofil, das die Merkmale nach Anhang 1 umfasst.
 2
 
-a
-b
-c
-
 Das Basisprofil
-umfasst keine Funktionalitäten, die ein Profiling ermöglichen oder in anderer Form besonders schützenswerte Personendaten erzeugen,
-steht allen Behörden zur Verfügung, die diese Personendaten zur Erfüllung ihrer gesetzlichen Aufgaben benötigen,
-zeigt die Personen, die der eingeschränkten Datenbekanntgabe nach Artikel 14 KDSG unterliegen, nur den dazu gesetzlich berechtigen Behörden
-an.
 
+a * umfasst keine Funktionalitäten, die ein Profiling ermöglichen oder in anderer Form besonders schützenswerte Personendaten erzeugen,
+b
+steht allen Behörden zur Verfügung, die diese Personendaten zur Erfüllung ihrer gesetzlichen Aufgaben benötigen,
+c * zeigt die Personen, die der eingeschränkten Datenbekanntgabe nach Artikel 14 Absatz 3 KDSG unterliegen, nur den dazu gesetzlich berechtigen
+Behörden an.
 Art. 13 Standardprofile
 1
 Die GERES-Plattform verfügt über Standardprofile, die auch besonders
 schützenswerte Personenmerkmale oder durch Funktionalitäten generierte
-Personenprofile enthalten können.
+Personenprofile enthalten können. *
 2
 
 Die Standardprofile umfassen die Merkmale nach Anhang 1.
@@ -255,17 +246,17 @@ Die Standardprofile umfassen die Merkmale nach Anhang 1.
 3
 
 Sie zeigen diejenigen Personen, die der eingeschränkten Datenbekanntgabe
-nach Artikel 14 KDSG unterliegen, nur den dazu gesetzlich berechtigen Behörden an.
+nach Artikel 14 Absatz 3 KDSG unterliegen, nur den dazu gesetzlich berechtigen Behörden an. *
 Art. 14 Systematische Verwendung der AHVN
 1
 Die AHVN steht den Behörden zur systematischen Verwendung als Personen-Identifikationsnummer zur Verfügung, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.
 Art. 15 Sperren und Einschränkungen der Datenbekanntgabe
 1
-Adress- und Auskunftssperren nach Artikel 13 KDSG gegenüber privaten Personen werden in der GERES-Plattform vermerkt.
+Adress- und Auskunftssperren nach Artikel 34 KDSG gegenüber privaten Personen werden in der GERES-Plattform vermerkt. *
 2
 
 Die Daten von Personen mit Einschränkungen der Datenbekanntgabe nach
-Artikel 14 KDSG werden den Behörden, ihren Beauftragten oder deren Systemen nicht im Abruf- oder Meldeverfahren bekanntgegeben.
+Artikel 14 Absatz 3 KDSG werden den Behörden, ihren Beauftragten oder deren Systemen nicht im Abruf- oder Meldeverfahren bekanntgegeben. *
 
 152.051
 
@@ -385,8 +376,8 @@ den Antrag auf Eröffnung, Änderung oder Aufhebung eines Benutzerkontos zu
 stellen.
 Art. 20 Verfahren
 1
-Die Berechtigungsregeln sind vor dem Erlass und jeder Revision der zuständigen Datenschutzaufsichtsstelle zur Stellungnahme vorzulegen (Art. 11 Abs. 1
-PDSG). Das Datum der Stellungnahme ist in den Berechtigungsregeln zu vermerken.
+Die Berechtigungsregeln sind vor dem Erlass und jeder Revision der zuständigen Datenschutzbehörde zur Stellungnahme vorzulegen (Art. 11 Abs. 1
+PDSG). Das Datum der Stellungnahme ist in den Berechtigungsregeln zu vermerken. *
 2
 
 Die Berechtigungsregeln sind nach deren rechtskräftigen Erlass oder Revision dem KAIO zur Publikation im Internet zuzustellen, sofern sie nicht in der
@@ -587,9 +578,9 @@ Es übermittelt nach Massgabe des Bundesrechts und der besonderen Gesetzgebung d
 Behörden.
 Art. 32 Datenbekanntgabe
 1
-Das KAIO kann einzelfallweise im Rahmen der Amtshilfe nach Artikel 10
-KDSG und für Forschung, Praxisbildung, Statistik oder Planung nach Artikel 15
-KDSG Personendaten aus der GERES-Plattform bekannt geben.
+Das KAIO kann einzelfallweise im Rahmen der Amtshilfe nach Artikel 14
+KDSG und für Forschung, Praxisbildung, Statistik oder Planung nach Artikel 17
+KDSG Personendaten aus der GERES-Plattform bekannt geben. *
 2
 
 Die mehrmalige unterjährige oder laufende Datenbekanntgabe setzt Berechtigungsregeln nach Artikel 18 ff. voraus.
@@ -902,6 +893,13 @@ Beschluss
 06.12.2023
 06.12.2023
 06.12.2023
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 
 Inkrafttreten
 01.03.2021
@@ -939,6 +937,13 @@ Inkrafttreten
 01.02.2024
 01.02.2024
 01.02.2024
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 
 Element
 Erlass
@@ -976,6 +981,13 @@ Art. 37 Abs. 1
 Art. 37 Abs. 1, a
 Art. 37 Abs. 1, b
 Art. 38 Abs. 2
+Art. 2 Abs. 1
+Art. 7 Abs. 2, d
+Art. 7 Abs. 2, e
+Art. 8 Abs. 2
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 1, e
 
 Änderung
 Erstfassung
@@ -1011,6 +1023,13 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 
@@ -1050,18 +1069,109 @@ BAG-Fundstelle
 24-009
 24-009
 24-009
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
 
 19
+Beschluss
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 
 152.051
+Inkrafttreten
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+
+Element
+Art. 10 Abs. 1
+Art. 11 Abs. 1
+Art. 12 Abs. 2, a
+Art. 12 Abs. 2, c
+Art. 13 Abs. 1
+Art. 13 Abs. 3
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 20 Abs. 1
+Art. 32 Abs. 1
+Anhang 02
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+
+BAG-Fundstelle
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+
+152.051
+
+20
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Ingress
+Art. 2 Abs. 1
 Art. 7 Abs. 1
+Art. 7 Abs. 2, d
+Art. 7 Abs. 2, e
 Art. 7 Abs. 2, g
+Art. 8 Abs. 2
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 1, e
+Art. 10 Abs. 1
+Art. 11 Abs. 1
+Art. 12 Abs. 2, a
+Art. 12 Abs. 2, c
+Art. 13 Abs. 1
+Art. 13 Abs. 3
+Art. 15 Abs. 1
+Art. 15 Abs. 2
 Art. 18 Abs. 1
+Art. 20 Abs. 1
+Art. 32 Abs. 1
 Art. 33 Abs. 1
 Art. 33 Abs. 2, a
 Art. 33 Abs. 2, b
@@ -1082,33 +1192,30 @@ Art. 36 Abs. 1, e
 Art. 36 Abs. 1, f
 Art. 36 Abs. 1, g
 Art. 36 Abs. 1, h
-Art. 36 Abs. 1, i
-Art. 36 Abs. 1, k
-Art. 36 Abs. 1, l
-Art. 36 Abs. 1a
-Art. 36 Abs. 1b
-Art. 36 Abs. 2
-Art. 37 Abs. 1
-Art. 37 Abs. 1, a
-Art. 37 Abs. 1, b
-Art. 38 Abs. 2
 
 Beschluss
 20.01.2021
 06.12.2023
+24.06.2026
 06.12.2023
+24.06.2026
+24.06.2026
 06.12.2023
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 25.10.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
-06.12.2023
+24.06.2026
+24.06.2026
 06.12.2023
 06.12.2023
 06.12.2023
@@ -1133,19 +1240,26 @@ Beschluss
 Inkrafttreten
 01.03.2021
 01.02.2024
+01.09.2026
 01.02.2024
+01.09.2026
+01.09.2026
 01.02.2024
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.01.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
-01.02.2024
+01.09.2026
+01.09.2026
 01.02.2024
 01.02.2024
 01.02.2024
@@ -1176,6 +1290,23 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1193,23 +1324,30 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 21-006
 24-009
+26-047
 24-009
+26-047
+26-047
 24-009
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
+26-047
 23-068
+26-047
+26-047
 24-009
 24-009
 24-009
@@ -1230,6 +1368,62 @@ BAG-Fundstelle
 24-009
 24-009
 24-009
+
+21
+Element
+Art. 36 Abs. 1, i
+Art. 36 Abs. 1, k
+Art. 36 Abs. 1, l
+Art. 36 Abs. 1a
+Art. 36 Abs. 1b
+Art. 36 Abs. 2
+Art. 37 Abs. 1
+Art. 37 Abs. 1, a
+Art. 37 Abs. 1, b
+Art. 38 Abs. 2
+Anhang 02
+
+152.051
+Beschluss
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+06.12.2023
+24.06.2026
+
+Inkrafttreten
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.02.2024
+01.09.2026
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+
+BAG-Fundstelle
 24-009
 24-009
 24-009
@@ -1240,6 +1434,7 @@ BAG-Fundstelle
 24-009
 24-009
 24-009
+26-047
 
 1
 
@@ -1789,7 +1984,7 @@ Anhang 2 zu Artikel 10 GERES V
 
 152.051-A2
 
-(Stand 01.03.21)
+(Stand 01.09.2026)
 Funktionalitäten der GERES-Plattform
 Nr.
 
@@ -1813,7 +2008,7 @@ Historisierung
 
 Abbilden der Ereignisse bzw. deren Veränderung pro Person
 
-Jährlich, max. 5 Jahre zurück
+Jährlich, max. ab dem 1. Januar 2010
 
 3.
 
@@ -1847,9 +2042,7 @@ Abbilden der Personendaten nach Konfession
 
 Alle, unbekannt, evangelisch-reformierte Kirche,
 französisch-reformierte Kirche, römisch-katholische Kirche,
-französisch-römisch-katholische Kirche, christkatholische
-Kirche, israelitische/jüdische Gemeinde, keiner staatlich
-anerkannten Religionsgemeinschaft angehörend
+französisch-römisch-katholische Kirche, christkatholische Kirche, israelitische/jüdische Gemeinde, keiner staatlich anerkannten Religionsgemeinschaft angehörend
 
 7.
 
@@ -1874,8 +2067,7 @@ Aktiv (wohnhaft), inaktiv (weggezogen, verstorben), alle
 Meldeverhältnis (Niederlassung,
 Aufenthalt, anderer Wohnsitz)
 
-Information über das Meldeverhältnis gemäss amtlichem
-Katalog der Merkmale des BFS
+Information über das Meldeverhältnis gemäss amtlichem Katalog der Merkmale des BFS
 
 Alle, Niederlassung, Wochenaufenthalt, anderer Wohnsitz
 
